@@ -2,7 +2,7 @@
 
 Daftar ini mencatat **proyek dengan MP4 di repo**, bukan status publikasi di Instagram/TikTok. Judul diambil dari README proyek; jika belum ada, dipakai nama folder. Jalankan `python3 scripts/video/update_catalog.py` setelah menambah video. CI menolak perubahan yang membuat katalog tertinggal.
 
-Total: **40 video**.
+Total: **42 video**.
 
 | Jenis | Judul | Folder sumber |
 | --- | --- | --- |
@@ -31,6 +31,7 @@ Total: **40 video**.
 | Edukasi | [Kenapa Kopi Bikin Kita Nggak Ngantuk?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kopi-kafein-adenosin) | `video/kopi-kafein-adenosin` |
 | Edukasi | [Kenapa lutut diketuk, kaki bergerak?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/refleks-lutut) | `video/refleks-lutut` |
 | Edukasi | [Kenapa malam-malam lapar?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/malam-lapar) | `video/malam-lapar` |
+| Edukasi | [Kenapa masih terasa berputar setelah berhenti?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/masih-berputar-setelah-berhenti) | `video/masih-berputar-setelah-berhenti` |
 | Edukasi | [Kenapa memar berubah warna?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kenapa-memar-berubah-warna) | `video/kenapa-memar-berubah-warna` |
 | Edukasi | [Kenapa test pack bisa menunjukkan dua garis?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/test-pack-dua-garis) | `video/test-pack-dua-garis` |
 | Edukasi | [Kenapa waktu menekan inhaler penting?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/inhaler-waktu-tarikan) | `video/inhaler-waktu-tarikan` |
@@ -42,6 +43,7 @@ Total: **40 video**.
 | Edukasi | [Telinga penuh lalu pop saat pesawat turun](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/telinga-penuh-pop) | `video/telinga-penuh-pop` |
 | Promo fitur | [Besok Praktikum Anatomi, Tapi Masih Bingung?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/besok-praktikum-anatomi) | `video/besok-praktikum-anatomi` |
 | Promo fitur | [FEATURE UNLOCKED: 3D ANATOMY](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/human-anatomy-3d) | `video/human-anatomy-3d` |
+| Promo fitur | [Kaki Kesemutan Ketindihan](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kaki-kesemutan-ketindihan) | `video/kaki-kesemutan-ketindihan` |
 | Promo fitur | [Kirim PDF Soalmu](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/brand/video/ad) | `brand/video/ad` |
 | Promo fitur | [Kuis Anatomi 3D MEDCOEL](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kuis-anatomi-3d) | `video/kuis-anatomi-3d` |
 | Promo fitur | [Latihan Soal MEDCOEL](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/brand/video/ad3) | `brand/video/ad3` |
