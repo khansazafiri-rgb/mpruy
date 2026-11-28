@@ -23,6 +23,8 @@ EDUCATION = {
     "termometer-raksa-tertahan", "usg-gema-gambar", "inhaler-waktu-tarikan",
     "test-pack-dua-garis", "mekanisme-keringat", "autoinjektor-anafilaksis", "ekg-jeda-pr", "crt-kuku-pucat", "kenapa-memar-berubah-warna", "refleks-lutut", "bawang-mata-berair", "cegukan-hik",
     "kenapa-kulit-merinding",
+=======
+    "test-pack-dua-garis", "mekanisme-keringat", "autoinjektor-anafilaksis", "ekg-jeda-pr", "crt-kuku-pucat", "kenapa-memar-berubah-warna", "masih-berputar-setelah-berhenti", "kaki-kesemutan-ketindihan", "refleks-lutut", "bawang-mata-berair", "cegukan-hik", "bius-lokal-mekanisme",
 }
 STUDENT_STORIES = {
     "ada-satu-yang-kamu-lupa", "bayangin-jadi-anak-fk",

@@ -3,6 +3,8 @@
 Daftar ini mencatat **proyek dengan MP4 di repo**, bukan status publikasi di Instagram/TikTok. Judul diambil dari README proyek; jika belum ada, dipakai nama folder. Jalankan `python3 scripts/video/update_catalog.py` setelah menambah video. CI menolak perubahan yang membuat katalog tertinggal.
 
 Total: **40 video**.
+=======
+Total: **42 video**.
 
 | Jenis | Judul | Folder sumber |
 | --- | --- | --- |
@@ -13,6 +15,7 @@ Total: **40 video**.
 | Cerita anak FK | [Tab Dua Puluh](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/tab-dua-puluh) | `video/tab-dua-puluh` |
 | Edukasi | [Apa bedanya introvert & ekstrovert?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/introvert-ekstrovert) | `video/introvert-ekstrovert` |
 | Edukasi | [Bagaimana EKG menghasilkan garis di layar?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/ekg-garis-layar) | `video/ekg-garis-layar` |
+| Edukasi | [Bagaimana obat bius lokal bekerja?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/bius-lokal-mekanisme) | `video/bius-lokal-mekanisme` |
 | Edukasi | [Bagaimana penjepit jari bisa membaca SpO₂?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/spo2-pulse-oximeter) | `video/spo2-pulse-oximeter` |
 | Edukasi | [Bagaimana satu tetes darah bisa menghasilkan angka Hb?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/hb-satu-tetes) | `video/hb-satu-tetes` |
 | Edukasi | [Bagaimana USG membentuk gambar dari pantulan suara?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/usg-gema-gambar) | `video/usg-gema-gambar` |
@@ -26,11 +29,13 @@ Total: **40 video**.
 | Edukasi | [Kenapa ada jeda setelah gelombang P?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/ekg-jeda-pr) | `video/ekg-jeda-pr` |
 | Edukasi | [Kenapa angka termometer air raksa tidak langsung turun?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/termometer-raksa-tertahan) | `video/termometer-raksa-tertahan` |
 | Edukasi | [Kenapa bawang bikin mata berair?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/bawang-mata-berair) | `video/bawang-mata-berair` |
+| Edukasi | [Kenapa kaki kesemutan setelah ketindihan?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kaki-kesemutan-ketindihan) | `video/kaki-kesemutan-ketindihan` |
 | Edukasi | [Kenapa Kalau Dingin Jadi Lebih Sering Ingin Pipis?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/dingin-pengen-pipis) | `video/dingin-pengen-pipis` |
 | Edukasi | [Kenapa Kopi Bikin Kita Nggak Ngantuk?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kopi-kafein-adenosin) | `video/kopi-kafein-adenosin` |
 | Edukasi | [Kenapa kulit merinding saat dingin?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kenapa-kulit-merinding) | `video/kenapa-kulit-merinding` |
 | Edukasi | [Kenapa lutut diketuk, kaki bergerak?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/refleks-lutut) | `video/refleks-lutut` |
 | Edukasi | [Kenapa malam-malam lapar?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/malam-lapar) | `video/malam-lapar` |
+| Edukasi | [Kenapa masih terasa berputar setelah berhenti?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/masih-berputar-setelah-berhenti) | `video/masih-berputar-setelah-berhenti` |
 | Edukasi | [Kenapa memar berubah warna?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kenapa-memar-berubah-warna) | `video/kenapa-memar-berubah-warna` |
 | Edukasi | [Kenapa test pack bisa menunjukkan dua garis?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/test-pack-dua-garis) | `video/test-pack-dua-garis` |
 | Edukasi | [Kenapa waktu menekan inhaler penting?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/inhaler-waktu-tarikan) | `video/inhaler-waktu-tarikan` |
