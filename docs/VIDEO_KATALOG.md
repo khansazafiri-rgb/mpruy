@@ -2,6 +2,8 @@
 
 Daftar ini mencatat **proyek dengan MP4 di repo**, bukan status publikasi di Instagram/TikTok. Judul diambil dari README proyek; jika belum ada, dipakai nama folder. Jalankan `python3 scripts/video/update_catalog.py` setelah menambah video. CI menolak perubahan yang membuat katalog tertinggal.
 
+Total: **40 video**.
+=======
 Total: **42 video**.
 
 | Jenis | Judul | Folder sumber |
@@ -30,6 +32,7 @@ Total: **42 video**.
 | Edukasi | [Kenapa kaki kesemutan setelah ketindihan?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kaki-kesemutan-ketindihan) | `video/kaki-kesemutan-ketindihan` |
 | Edukasi | [Kenapa Kalau Dingin Jadi Lebih Sering Ingin Pipis?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/dingin-pengen-pipis) | `video/dingin-pengen-pipis` |
 | Edukasi | [Kenapa Kopi Bikin Kita Nggak Ngantuk?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kopi-kafein-adenosin) | `video/kopi-kafein-adenosin` |
+| Edukasi | [Kenapa kulit merinding saat dingin?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kenapa-kulit-merinding) | `video/kenapa-kulit-merinding` |
 | Edukasi | [Kenapa lutut diketuk, kaki bergerak?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/refleks-lutut) | `video/refleks-lutut` |
 | Edukasi | [Kenapa malam-malam lapar?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/malam-lapar) | `video/malam-lapar` |
 | Edukasi | [Kenapa masih terasa berputar setelah berhenti?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/masih-berputar-setelah-berhenti) | `video/masih-berputar-setelah-berhenti` |
