@@ -27,6 +27,7 @@ Total: **42 video**.
 | Edukasi | [Kenapa ada jeda setelah gelombang P?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/ekg-jeda-pr) | `video/ekg-jeda-pr` |
 | Edukasi | [Kenapa angka termometer air raksa tidak langsung turun?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/termometer-raksa-tertahan) | `video/termometer-raksa-tertahan` |
 | Edukasi | [Kenapa bawang bikin mata berair?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/bawang-mata-berair) | `video/bawang-mata-berair` |
+| Edukasi | [Kenapa kaki kesemutan setelah ketindihan?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kaki-kesemutan-ketindihan) | `video/kaki-kesemutan-ketindihan` |
 | Edukasi | [Kenapa Kalau Dingin Jadi Lebih Sering Ingin Pipis?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/dingin-pengen-pipis) | `video/dingin-pengen-pipis` |
 | Edukasi | [Kenapa Kopi Bikin Kita Nggak Ngantuk?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kopi-kafein-adenosin) | `video/kopi-kafein-adenosin` |
 | Edukasi | [Kenapa lutut diketuk, kaki bergerak?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/refleks-lutut) | `video/refleks-lutut` |
@@ -43,7 +44,6 @@ Total: **42 video**.
 | Edukasi | [Telinga penuh lalu pop saat pesawat turun](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/telinga-penuh-pop) | `video/telinga-penuh-pop` |
 | Promo fitur | [Besok Praktikum Anatomi, Tapi Masih Bingung?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/besok-praktikum-anatomi) | `video/besok-praktikum-anatomi` |
 | Promo fitur | [FEATURE UNLOCKED: 3D ANATOMY](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/human-anatomy-3d) | `video/human-anatomy-3d` |
-| Promo fitur | [Kaki Kesemutan Ketindihan](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kaki-kesemutan-ketindihan) | `video/kaki-kesemutan-ketindihan` |
 | Promo fitur | [Kirim PDF Soalmu](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/brand/video/ad) | `brand/video/ad` |
 | Promo fitur | [Kuis Anatomi 3D MEDCOEL](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kuis-anatomi-3d) | `video/kuis-anatomi-3d` |
 | Promo fitur | [Latihan Soal MEDCOEL](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/brand/video/ad3) | `brand/video/ad3` |
