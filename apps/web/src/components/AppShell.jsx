@@ -30,7 +30,7 @@ const ALL_NAV = [
 
 export default function AppShell() {
   const { me, logout, isAdmin, refresh } = useAuth();
-  // Menu Kampusmu hanya tampil bila admin menyalakannya dan kampus pengguna sudah punya materi atau soalnya.
+  // Menu Kampusmu selalu tampil (server mengirim drillingAvailable = true); isinya tetap hanya milik kampus pengguna.
   const NAV = ALL_NAV.filter((n) => !n.drilling || me?.drillingAvailable);
   const [menu, setMenu] = useState(false);
   const [drawer, setDrawer] = useState(false);

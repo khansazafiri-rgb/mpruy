@@ -3,8 +3,10 @@ import { Link } from 'react-router-dom';
 import Illustration from './Illustration';
 import { useApi } from '@/lib/useApi';
 
-export default function CampusMaterials() {
-  const { data, error, reload } = useApi('campus-materials');
+export default function CampusMaterials({ data: given }) {
+  const own = useApi(given ? null : 'campus-materials');
+  const data = given || own.data;
+  const { error, reload } = own;
   if (error) return <div className="text-xs text-ink-muted">Materi kampus belum dapat dimuat. <button type="button" onClick={reload} className="font-semibold text-brand underline">Coba lagi</button></div>;
   if (!data?.items?.length) return null;
   return (

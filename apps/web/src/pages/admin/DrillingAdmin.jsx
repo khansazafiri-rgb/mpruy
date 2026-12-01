@@ -32,10 +32,6 @@ export default function DrillingAdmin() {
     setBusy(true); setError(''); setNote('');
     try { await fn(); await load(); if (done) setNote(done); } catch (e) { setError(errorText(e)); } finally { setBusy(false); }
   };
-  const toggle = () => run(async () => {
-    const rec = (await pb.collection('app_settings').getList(1, 1)).items[0];
-    await pb.collection('app_settings').update(rec.id, { drillingEnabled: !data.enabled });
-  });
   const hideSubject = (s) => run(() => pb.collection('chapters').update(s.chapter, { hidden: !s.hidden }));
   const bulk = (s, action, label, extra = {}) => {
     if (action === 'delete' && !window.confirm(`Hapus SEMUA soal Drilling ${s.name} (${s.published + s.draft} soal)? Riwayat jawaban untuk soal ini ikut terhapus dan tidak bisa dikembalikan.`)) return;
@@ -55,16 +51,14 @@ export default function DrillingAdmin() {
   const shown = useMemo(() => (data?.subjects || []).filter((s) => (!onlyFilled || s.published + s.draft > 0) && (!q || s.name.toLowerCase().includes(q.toLowerCase()))), [data, q, onlyFilled]);
 
   if (!data) return error ? <Alert>{error}</Alert> : <PageLoader />;
-  const status = data.available ? { cls: 'bg-mint-soft text-brand', label: 'Tampil untuk pengguna' }
-    : data.enabled ? { cls: 'bg-gold-soft text-[#6b4f00]', label: 'Menyala, tetapi tersembunyi: belum ada materi atau soal Drilling yang tayang' }
-      : { cls: 'bg-page text-ink-muted', label: 'Tersembunyi untuk pengguna' };
+  const status = { cls: 'bg-mint-soft text-brand', label: 'Selalu tampil untuk semua pengguna' };
   const withQuestions = data.subjects.filter((s) => s.published > 0 || s.deckPublished > 0).length;
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="page-title">Drilling</h1>
-          <p className="mt-1 text-sm text-ink-muted">Menu Kampusmu (dulu Drilling) berisi materi (slide PPT dengan penjelasan) dan soal tanpa BAB per mata kuliah. Pengguna hanya melihat yang milik kampusnya: khusus kampusnya, atau dikirim lewat pengajuan dari kampusnya (juga yang dipilih General), atau pengajuannya sendiri. Menu tampil di sebelah Simulasi bila sakelar menyala dan ada isinya untuk kampus itu. Kamu, sebagai admin, selalu bisa membukanya dan melihat semua kampus.</p>
+          <p className="mt-1 text-sm text-ink-muted">Menu Kampusmu (dulu Drilling) berisi materi (slide PPT dengan penjelasan) dan soal tanpa BAB per mata kuliah. Pengguna hanya melihat yang milik kampusnya: khusus kampusnya, atau dikirim lewat pengajuan dari kampusnya (juga yang dipilih General), atau pengajuannya sendiri. Menu Kampusmu selalu tampil di sebelah Simulasi untuk semua pengguna (tanpa sakelar); bila kampusnya belum punya isi, halamannya menjelaskan cara mengirim. Kamu, sebagai admin, selalu bisa membukanya dan melihat semua kampus.</p>
         </div>
         <div className="flex flex-wrap gap-2">
           <button type="button" className="btn-primary" onClick={() => setAdding({ kind: 'import', subject: '' })}><FilePlus2 size={18} /> Impor soal Drilling</button>
@@ -79,9 +73,6 @@ export default function DrillingAdmin() {
             <p className="font-semibold">Menu Kampusmu untuk pengguna</p>
             <Badge className={status.cls}>{status.label}</Badge>
           </div>
-          <button type="button" className={data.enabled ? 'btn-secondary' : 'btn-primary'} onClick={toggle} disabled={busy}>
-            {data.enabled ? <><EyeOff size={17} /> Sembunyikan Drilling</> : <><Eye size={17} /> Tampilkan Drilling</>}
-          </button>
         </div>
         <dl className="grid grid-cols-2 gap-3 text-center sm:grid-cols-4">
           <div className="rounded-xl bg-page p-3"><dt className="text-xs text-ink-muted">Materi tayang</dt><dd className="font-display text-2xl font-bold">{data.deckPublished || 0}</dd></div>

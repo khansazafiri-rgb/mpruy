@@ -23,7 +23,7 @@ routerAdd("GET", "/api/medcoel/drilling/subject/{subject}", (e) => {
   // "Kampusmu": pengguna hanya melihat milik kampusnya (tanpa General). Admin melihat semuanya.
   const kampusOnly = !admin;
   const open = admin ? st.enabled : st.kampusAvailable;
-  if (!open && !admin) throw new NotFoundError("Drilling belum dibuka.");
+  if (!open && !admin) throw new NotFoundError("Belum ada file dari kampusmu untuk mata kuliah ini.");
   const s = decks.subjectFor(e.app, e.request.pathValue("subject"), admin);
   // Admin melihat semua berkas tayang (pratinjau); pengguna hanya yang terbuka untuk kampusnya.
   const list = admin

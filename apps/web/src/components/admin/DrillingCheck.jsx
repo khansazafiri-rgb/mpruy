@@ -23,7 +23,7 @@ export default function DrillingCheck() {
   return (
     <section className="card space-y-3 p-5">
       <div>
-        <h2 className="font-display text-lg font-semibold">Cek akun: kenapa Kampusmu tidak muncul?</h2>
+        <h2 className="font-display text-lg font-semibold">Cek akun: kenapa Kampusmu kosong?</h2>
         <p className="mt-1 text-sm text-ink-muted">Isi ID masuk, email, atau nama siswa. Hasilnya menunjukkan apa yang terlihat olehnya dan alasannya bila tidak ada.</p>
       </div>
       <form className="flex flex-wrap gap-2" onSubmit={(e) => { e.preventDefault(); look(); }}>
@@ -44,7 +44,7 @@ export default function DrillingCheck() {
       {res?.user && (
         <div className="space-y-3">
           <div className="flex flex-wrap items-center gap-2">
-            {res.visible ? <Badge className="bg-brand-soft text-brand-dark"><CheckCircle2 size={14} aria-hidden /> Menu Kampusmu tampil</Badge> : <Badge className="bg-coral-soft text-coral"><XCircle size={14} aria-hidden /> Menu Kampusmu TIDAK tampil</Badge>}
+            {res.visible ? <Badge className="bg-brand-soft text-brand-dark"><CheckCircle2 size={14} aria-hidden /> Kampusmu berisi untuk akun ini</Badge> : <Badge className="bg-coral-soft text-coral"><XCircle size={14} aria-hidden /> Kampusmu masih kosong untuk akun ini</Badge>}
             <span className="text-sm text-ink-muted">{res.user.name} ({res.user.loginId}) · {res.user.campus || 'kampus belum diisi'} · terlihat: {res.deckCount} materi, {res.questionCount} soal</span>
           </div>
           {res.reasons.length > 0 && <ul className="list-disc space-y-1 pl-5 text-sm">{res.reasons.map((r) => <li key={r}>{r}</li>)}</ul>}

@@ -680,12 +680,12 @@ await langkah('akun tanpa kampus (mis. siswa SMA): semester tidak wajib, soal di
 });
 
 console.log('Drilling');
-await langkah('drilling: tersembunyi sampai ada soal dan sakelar admin menyala; BAB biasa, simulasi, dan paket tidak ikut terpengaruh', async () => {
+await langkah('drilling (Kampusmu): menu selalu tampil, isi hanya milik kampus; sakelar lama diabaikan; BAB biasa, simulasi, dan paket tidak ikut terpengaruh', async () => {
   const dsub = subjects[3];
   const kosong = (await call('GET', '/api/medcoel/drilling', undefined, userA.token, 200)).data;
   assert.equal(kosong.available, false);
   assert.deepEqual(kosong.subjects, []);
-  assert.equal((await call('GET', '/api/medcoel/me', undefined, userA.token, 200)).data.drillingAvailable, false);
+  assert.equal((await call('GET', '/api/medcoel/me', undefined, userA.token, 200)).data.drillingAvailable, true); // menu Kampusmu selalu tampil
   await call('POST', '/api/medcoel/attempts/drilling', { subject: dsub.id }, userA.token, 404);
 
   const before = (await call('GET', `/api/medcoel/subjects/${dsub.slug}`, undefined, userA.token, 200)).data.chapters.length;
@@ -710,31 +710,31 @@ await langkah('drilling: tersembunyi sampai ada soal dan sakelar admin menyala; 
   const again = (await call('POST', '/api/medcoel/agent/import', { subject: dsub.slug, drilling: true, scope: 'campus', campuses: [kampusB.id], questions: [{ type: 'A', text: 'Drilling 4?', options: ['a', { text: 'b', correct: true }] }] }, agent.token, 200)).data;
   assert.equal(again.created, 1);
 
-  // Ada soal tetapi sakelar mati: tetap tersembunyi. Admin melihat hitungannya.
+  // Ada soal: Kampusmu langsung terbuka (tanpa sakelar). Admin melihat hitungannya.
   const adm = (await call('GET', '/api/medcoel/admin/drilling', undefined, admin.token, 200)).data;
-  assert.equal(adm.enabled, false);
-  assert.equal(adm.available, false);
+  assert.equal(adm.enabled, true);
+  assert.equal(adm.available, true);
   assert.equal(adm.total, 0); // total = soal General; keempat soal khusus kampus B
   assert.equal(adm.campusPublished, 4);
   assert.equal(adm.subjects.find((x) => x.id === dsub.id).published, 4);
   assert.equal(adm.published, 4);
-  // Admin boleh mencoba Drilling walau belum dibuka untuk pengguna (pratinjau).
+  // Admin melihat semua kampus; tidak ada lagi mode pratinjau karena Kampusmu selalu aktif.
   const prev = (await call('GET', '/api/medcoel/drilling', undefined, admin.token, 200)).data;
-  assert.equal(prev.preview, true);
+  assert.equal(prev.preview, false);
   assert.deepEqual(prev.subjects.map((x) => x.slug), [dsub.slug]);
   const meAdmin = (await call('GET', '/api/medcoel/me', undefined, admin.token, 200)).data;
   assert.equal(meAdmin.drillingAvailable, true);
-  assert.equal(meAdmin.drillingPreview, true);
+  assert.equal(meAdmin.drillingPreview, false);
   assert.equal((await call('POST', '/api/medcoel/attempts/drilling', { subject: dsub.id, count: 2 }, admin.token, 200)).data.questions.length, 2);
   // Mata kuliah baru langsung punya BAB Drilling.
   const baru = (await call('POST', '/api/collections/subjects/records', { name: `Mata Kuliah Uji ${RUN}`, slug: `mk-uji-${RUN}`, order: 99 }, admin.token, 200)).data;
   const bab = (await call('GET', `/api/collections/chapters/records?filter=${encodeURIComponent(`subject='${baru.id}' && drilling=true`)}`, undefined, admin.token, 200)).data.items;
   assert.equal(bab.length, 1);
-  assert.equal((await call('GET', '/api/medcoel/drilling', undefined, userA.token, 200)).data.available, false);
-  assert.equal((await call('GET', '/api/medcoel/me', undefined, userA.token, 200)).data.drillingAvailable, false);
-  await call('POST', '/api/medcoel/attempts/drilling', { subject: dsub.id }, userA.token, 404);
+  // Sakelar lama (drillingEnabled) masih mati di sini, tetapi diabaikan: soal khusus kampus A langsung terbuka untuk userA.
+  assert.equal((await call('GET', '/api/medcoel/drilling', undefined, userA.token, 200)).data.available, true);
+  assert.equal((await call('GET', '/api/medcoel/me', undefined, userA.token, 200)).data.drillingAvailable, true);
 
-  // Sakelar menyala: tampil, hanya mata kuliah yang punya soal.
+  // Sakelar dinyalakan pun hasilnya sama: tampil, hanya mata kuliah yang punya soal.
   const rec = (await call('GET', '/api/collections/app_settings/records?perPage=1', undefined, admin.token, 200)).data.items[0];
   await call('PATCH', `/api/collections/app_settings/records/${rec.id}`, { drillingEnabled: true }, admin.token, 200);
   try {
@@ -755,10 +755,10 @@ await langkah('drilling: tersembunyi sampai ada soal dan sakelar admin menyala; 
     assert.equal(small.questions.length, 2);
     assert.ok(!('answer' in small.questions[0]), 'kunci tidak dikirim sebelum dijawab');
     await call('POST', '/api/medcoel/attempts/drilling', { subject: mk.id }, userA.token, 400); // mata kuliah tanpa soal Drilling
-    // Akun tanpa kampus tidak punya Kampusmu: menu tersembunyi dan sesi ditolak.
+    // Akun tanpa kampus: menu tetap tampil, tetapi isinya kosong dan sesi ditolak.
     const sma = await daftar(`ujid${RUN}`, '', { campusOther: 'Tidak memiliki kampus', semester: undefined });
     assert.equal((await call('GET', '/api/medcoel/drilling', undefined, sma.token, 200)).data.available, false);
-    assert.equal((await call('GET', '/api/medcoel/me', undefined, sma.token, 200)).data.drillingAvailable, false);
+    assert.equal((await call('GET', '/api/medcoel/me', undefined, sma.token, 200)).data.drillingAvailable, true); // menu Kampusmu selalu tampil
     await call('POST', '/api/medcoel/attempts/drilling', { subject: dsub.id, count: 3 }, sma.token, 404);
 
     // BAB biasa, simulasi, dan paket tidak melihat soal Drilling.
@@ -821,8 +821,8 @@ await langkah('drilling khusus kampus: pengajuan "kampus saja" lewat /drilling-i
   const rec = (await call('GET', '/api/collections/app_settings/records?perPage=1', undefined, admin.token, 200)).data.items[0];
   await call('PATCH', `/api/collections/app_settings/records/${rec.id}`, { drillingEnabled: true }, admin.token, 200);
   try {
-    // Belum ada soal Drilling sama sekali: menu tersembunyi untuk semua.
-    for (const u of [userA, userC]) assert.equal((await call('GET', '/api/medcoel/me', undefined, u.token, 200)).data.drillingAvailable, false);
+    // Belum ada soal Drilling sama sekali: menu tetap tampil (kosong) untuk semua.
+    for (const u of [userA, userC]) assert.equal((await call('GET', '/api/medcoel/me', undefined, u.token, 200)).data.drillingAvailable, true); // menu Kampusmu selalu tampil
 
     // Pengajuan "kampus saja" dari userA (kampus B), dikirim dan dikonfirmasi seperti biasa.
     const s = (await call('POST', '/api/medcoel/submissions', { subject: dsub.id, hasKey: false, language: 'id', scope: 'campus', pdfCount: 1 }, userA.token, 200)).data;
@@ -837,7 +837,7 @@ await langkah('drilling khusus kampus: pengajuan "kampus saja" lewat /drilling-i
     // Rute yang dipanggil Hermes Agent (/put lalu /confirm ke tujuan Drilling); dry-run tidak menyimpan apa pun.
     const dry = (await call('POST', `/api/medcoel/agent/submissions/${s.id}/drilling-import`, { questions: soal, dryRun: true }, agent.token, 200)).data;
     assert.equal(dry.valid, 2);
-    assert.equal((await call('GET', '/api/medcoel/me', undefined, userA.token, 200)).data.drillingAvailable, false);
+    assert.equal((await call('GET', '/api/medcoel/me', undefined, userA.token, 200)).data.drillingAvailable, true); // menu Kampusmu selalu tampil
     await call('POST', `/api/medcoel/agent/submissions/${s.id}/drilling-import`, { questions: soal }, userA.token, 403);
     const imp = (await call('POST', `/api/medcoel/agent/submissions/${s.id}/drilling-import`, { questions: soal }, agent.token, 200)).data;
     assert.equal(imp.created, 2);
@@ -851,11 +851,11 @@ await langkah('drilling khusus kampus: pengajuan "kampus saja" lewat /drilling-i
     assert.equal((await call('GET', '/api/medcoel/me', undefined, userA.token, 200)).data.drillingAvailable, true);
     assert.equal((await call('POST', '/api/medcoel/attempts/drilling', { subject: dsub.id }, userA.token, 200)).data.questions.length, 2);
 
-    // Kampus lain (userC) tidak melihat apa pun: menu tersembunyi dan sesi ditolak.
+    // Kampus lain (userC) tidak melihat isi apa pun: daftar kosong dan sesi ditolak (menu tetap tampil).
     const b = (await call('GET', '/api/medcoel/drilling', undefined, userC.token, 200)).data;
     assert.equal(b.available, false);
     assert.deepEqual(b.subjects, []);
-    assert.equal((await call('GET', '/api/medcoel/me', undefined, userC.token, 200)).data.drillingAvailable, false);
+    assert.equal((await call('GET', '/api/medcoel/me', undefined, userC.token, 200)).data.drillingAvailable, true); // menu Kampusmu selalu tampil
     await call('POST', '/api/medcoel/attempts/drilling', { subject: dsub.id }, userC.token, 404);
 
     // Admin melihat siapa saja yang bisa melihat: kelompok kampus B berisi userA dan userB; userC (kampus A) tidak termasuk.
