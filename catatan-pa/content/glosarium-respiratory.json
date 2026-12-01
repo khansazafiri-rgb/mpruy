@@ -1,0 +1,60 @@
+{
+ "istilah": [
+  {
+   "k": "atelektasis",
+   "t": "Atelektasis",
+   "a": "Kolaps/hilangnya volume paru; tipe resorptif (obstruktif) terjadi karena sumbatan lumen bronkus (mis. mukus) sehingga udara distal diserap habis.",
+   "cari": [
+    "Atelektasis"
+   ]
+  },
+  {
+   "k": "ards",
+   "t": "ARDS (Diffuse Alveolar Damage)",
+   "a": "Gagal napas akut berat dengan hipoksemia refrakter dan infiltrat difus bilateral; histologi khas: penebalan septa alveoli dilapisi membran hialin eosinofilik.",
+   "cari": [
+    "ARDS"
+   ]
+  },
+  {
+   "k": "emfisema",
+   "t": "Emfisema sentrilobular",
+   "a": "Destruksi dinding alveoli dan pelebaran permanen ruang udara (lobus atas) pada perokok berat akibat kelebihan enzim elastase neutrofil/makrofag; khas barrel chest.",
+   "cari": [
+    "Emfisema sentrilobular"
+   ]
+  },
+  {
+   "k": "bronkiektasis",
+   "t": "Bronkiektasis",
+   "a": "Dilatasi permanen abnormal bronkus dan bronkiolus akibat destruksi lapisan otot dan jaringan elastis terkait infeksi nekrotikans kronis.",
+   "cari": [
+    "Bronkiektasis"
+   ]
+  },
+  {
+   "k": "pneumokoniosis",
+   "t": "Pneumokoniosis",
+   "a": "Penyakit paru restriktif akibat inhalasi debu mineral kerja (batu bara/antrakosis, silika/silikosis, asbes/asbestosis) yang memicu fibrosis paru.",
+   "cari": [
+    "Pneumokoniosis"
+   ]
+  },
+  {
+   "k": "bronkopneumonia",
+   "t": "Bronkopneumonia",
+   "a": "Pola pneumonia berupa fokus-fokus konsolidasi supuratif berbercak yang tersebar di sekitar bronkiolus.",
+   "cari": [
+    "Bronkopneumonia"
+   ]
+  },
+  {
+   "k": "papiloma-laring",
+   "t": "Papiloma skuamosa laring",
+   "a": "Neoplasma jinak pita suara terkait HPV 6/11 yang menyebabkan suara serak; mikroskopis berupa proyeksi papilar bertangkai berinti fibrovaskular berlapis epitel skuamosa.",
+   "cari": [
+    "Papiloma skuamosa laring"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "epidemiologi",
+ "judul": "Epidemiologi dan faktor risiko",
+ "slides": [
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66
+ ],
+ "soal": [],
+ "pemicu": "Kanker payudara lebih sering di Amerika, kanker lambung di Jepang. Genetik atau gaya hidup?",
+ "dariNol": "**Epidemiologi** = studi kanker pada populasi untuk mengetahui etiologi, faktor risiko, dan hubungan dengan lingkungan, keturunan, dan gaya hidup.",
+ "standar": "{{tabel:0}}\n**Usia**: kejadian naik karena akumulasi mutasi somatik dan imunitas menurun; kematian terbanyak 55-75 tahun. Pada anak < 15 tahun terbanyak: leukemia, tumor SSP, limfoma, sarkoma jaringan lunak dan tulang.\n**Faktor herediter**: (1) **sindrom kanker autosomal dominan**: mutasi satu gen meningkatkan risiko (retinoblastoma 40% familial, FAP, MEN, neurofibromatosis 1 dan 2); (2) **kanker familial dengan pewarisan tak pasti** (kolon, payudara, ovarium: onset muda, ≥2 kerabat dekat, bilateral/multipel); (3) **sindrom autosomal resesif kerusakan perbaikan DNA** (xeroderma pigmentosum → kanker kulit).\n**Lesi preneoplastik didapat**: peningkatan risiko akibat jejas/radang kronik → proliferasi regeneratif → mutasi somatik. Contoh: metaplasia/displasia skuamosa, hiperplasia endometrium, leukoplakia/eritroplakia, adenoma vilosa kolon, esofagus Barrett.\n",
+ "ringkas": [
+  "Faktor risiko: rokok (paru), sirih (mulut), asin-asap (nasofaring), alkohol (hati), lemak (kolon), estrogen (endometrium), infeksi (serviks, lambung).",
+  "Herediter: AD (Rb, FAP, MEN, NF), familial, AR perbaikan DNA (XP). Preneoplastik: metaplasia, displasia, Barrett, leukoplakia."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Faktor lingkungan dan kanker (slide 54, 55)",
+   "kolom": [
+    "Faktor",
+    "Kanker"
+   ],
+   "baris": [
+    [
+     "Merokok",
+     "Paru"
+    ],
+    [
+     "Sirih",
+     "Lidah/rongga mulut"
+    ],
+    [
+     "Makanan diasap/diasinkan",
+     "Nasofaring"
+    ],
+    [
+     "Alkohol berlebih",
+     "Hati"
+    ],
+    [
+     "Diet tinggi lemak",
+     "Kolon"
+    ],
+    [
+     "Estrogen berlebih",
+     "Endometrium"
+    ],
+    [
+     "Agen infeksi",
+     "Serviks, lambung"
+    ],
+    [
+     "Geografi",
+     "Payudara (AS dan Eropa), lambung (Jepang), hati (Afrika), nasofaring (Tiongkok)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Sebut tiga lesi preneoplastik didapat.",
+   "jawab": "Contoh: displasia/metaplasia skuamosa, hiperplasia endometrium, esofagus Barrett, leukoplakia, adenoma vilosa kolon."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Xeroderma pigmentosum",
+   "belakang": "Cacat gen perbaikan DNA (autosomal resesif) → kanker kulit"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "cell-injury#metaplasia",
+  "inflammation#kronik"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

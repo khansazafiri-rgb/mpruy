@@ -1,0 +1,34 @@
+{
+  "id": "kalsifikasi",
+  "judul": "Kalsifikasi patologis",
+  "slides": [96, 97, 98],
+  "pemicu": "Katup jantung bisa mengeras seperti batu kapur pada lansia. Apakah itu karena kalsium darahnya tinggi? (Tidak selalu.)",
+  "dariNol": "**Kalsifikasi** = pengendapan garam kalsium di jaringan yang **seharusnya tidak mengapur**. Cara membedakannya hanya satu: lihat **kadar kalsium di darah (serum)** dan **keadaan jaringan** tempat kalsium mengendap.",
+  "standar": "Pembeda klinis bergantung pada **kadar kalsium serum sistemik** dan keadaan dasar jaringan target:\n\n- **Kalsifikasi distrofik**: kalsium mengendap di **jaringan yang rusak/nekrotik**; kadar kalsium serum **normal**. Penyebab: plak aterosklerotik, stenosis aorta kalsifik, granuloma TB kaseosa lama.\n- **Kalsifikasi metastatik**: kalsium mengendap di **jaringan sehat**; kadar kalsium serum **tinggi (hiperkalsemia)**. Penyebab: hiperparatiroidisme primer, destruksi tulang (metastasis), toksisitas vitamin D, gagal ginjal.\n\n{{img:kalsifikasi-jenis}}\n\n{{img:kalsifikasi-katup}}\n\n{{tabel:0}}\n\n{{kotak:0}}",
+  "ringkas": [
+    "Distrofik: jaringan rusak, kalsium serum normal (aterosklerosis, stenosis aorta, granuloma TB lama).",
+    "Metastatik: jaringan sehat, kalsium serum tinggi (hiperparatiroid, destruksi tulang, vit D, gagal ginjal)."
+  ],
+  "rantai": [],
+  "kotak": [
+    {"jenis": "intuisi", "isi": "Distrofik = ‘jaringan sudah rusak, kalsium mengendap di reruntuhan’. Metastatik = ‘darah kebanyakan kalsium, jaringan sehat pun ikut mengapur’."}
+  ],
+  "tabel": [
+    {"judul": "Kalsifikasi distrofik vs metastatik (slide 96)", "kolom": ["", "Distrofik", "Metastatik"], "baris": [
+      ["Target", "Jaringan mati/rusak", "Jaringan sehat"],
+      ["Kalsium serum", "Normal", "Tinggi (hiperkalsemia)"],
+      ["Penyebab", "Plak aterosklerotik, stenosis aorta kalsifik, granuloma TB kaseosa lama", "Hiperparatiroid primer, destruksi tulang (metastasis), toksisitas vit D, gagal ginjal"]
+    ]}
+  ],
+  "cekDiri": [
+    {"tanya": "Katup aorta kalsifik pada lansia dengan kalsium serum normal. Jenis kalsifikasi?", "jawab": "Distrofik."},
+    {"tanya": "Kalsifikasi di paru dan ginjal sehat pada pasien hiperparatiroid. Jenis?", "jawab": "Metastatik (hiperkalsemia)."}
+  ],
+  "flashcard": [
+    {"depan": "Kalsifikasi distrofik", "belakang": "Jaringan rusak, kalsium serum normal"},
+    {"depan": "Kalsifikasi metastatik", "belakang": "Jaringan sehat, kalsium serum tinggi"}
+  ],
+  "istilah": ["kalsifikasi", "hiperkalsemia"],
+  "tautan": ["heart-pathology", "pathology-of-infection#tb"],
+  "perluDicek": []
+}

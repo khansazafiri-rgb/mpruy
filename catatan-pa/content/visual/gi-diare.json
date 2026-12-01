@@ -1,0 +1,42 @@
+{
+ "id": "gi-diare",
+ "jenis": "hierarki",
+ "judul": "Empat kategori diare",
+ "caption": "Soal #286: ‘diare infeksiosa’ BUKAN kategori patofisiologis. Soal #287: Giardia = malabsorptif.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Contoh kuman/penyakit pada tiap kategori dari Robbins.",
+ "cek": [
+  "sekretorik",
+  "osmotik",
+  "malabsorptif",
+  "eksudatif",
+  "Giardia"
+ ],
+ "akar": {
+  "t": "Diare (menurut mekanisme)",
+  "anak": [
+   {
+    "t": "Sekretorik",
+    "nada": "info",
+    "d": "Sekresi cairan usus berlebih, mis. kolera."
+   },
+   {
+    "t": "Osmotik",
+    "nada": "info",
+    "d": "Zat tak terserap menarik air, mis. intoleransi laktosa."
+   },
+   {
+    "t": "Malabsorptif",
+    "nada": "warn",
+    "d": "Penyerapan zat gizi terganggu, mis. ***Giardia lamblia***."
+   },
+   {
+    "t": "Eksudatif",
+    "nada": "bad",
+    "d": "Radang merusak mukosa: darah, nanah, lendir; mis. amebiasis, penyakit radang usus."
+   }
+  ]
+ }
+}

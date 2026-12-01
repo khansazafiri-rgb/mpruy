@@ -1,0 +1,52 @@
+{
+  "id": "akumulasi",
+  "judul": "Akumulasi intrasel: sel menjadi ‘gudang’",
+  "slides": [84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95],
+  "pemicu": "Pasien alkoholik hatinya membesar dan kekuningan padahal tidak ada infeksi. Pasien diabetes jangka panjang menumpuk glikogen di ginjal. Apa persamaan keduanya?",
+  "dariNol": "Sel normal mengerjakan metabolisme (membuat, memakai, dan membuang zat). Kalau jalur ini macet, zat yang tak bisa dibuang **menumpuk di dalam sel**, seperti pabrik yang tidak bisa membuang sampah. Inilah **akumulasi intrasel**. Zat yang menumpuk ada tiga kategori:\n\n1. **Komponen normal sel** yang berlebihan (mis. lemak, glikogen, protein).\n2. **Zat abnormal**, bisa dari luar (eksogen, mis. debu karbon) atau dibuat tubuh sendiri (endogen).\n3. **Pigmen** (zat berwarna).\n\nEmpat mekanisme umum (slide 85): **metabolisme abnormal** (bahan dibuat normal tapi pembuangan tidak cukup, contoh perlemakan hati); **cacat pelipatan protein** (protein salah lipat, contoh defisiensi α1-antitripsin); **defisiensi enzim** (zat tak tercerna karena enzim lisosom kurang, contoh Gaucher/Tay-Sachs); **bahan tak tercerna eksogen** (karbon/antrakosis di paru).",
+  "standar": "{{img:mekanisme-akumulasi}}\n\n### 1. Fatty change (steatosis)\n\nAkumulasi **trigliserida** abnormal pada sel parenkim. Terutama di **hati**, juga jantung, otot rangka, ginjal. Penyebab: **toksin, defisiensi protein (malnutrisi), diabetes mellitus, obesitas, anoksia, alkohol** (penyebab tersering perlemakan hati di negara maju).\n\n{{img:steatosis-hati}}\n\n### 2. Kolesterol dan ester kolesterol\n\n**Aterosklerosis**: vakuola lipid (kolesterol/ester kolesterol) pada **makrofag di intima** pembuluh darah membentuk **ateroma**. Makrofag penuh lemak pecah → ester kolesterol ekstrasel → mengkristal berbentuk jarum panjang.\n\n### 3. Protein\n\n- **Sindrom nefrotik**: reabsorpsi albumin berlebih di tubulus proksimal → **tetesan eosinofilik**.\n- **Mieloma multipel**: imunoglobulin berlebih di sel plasma → **Russell bodies**.\n- **Hepatitis alkoholik**: agregat filamen intermediet sitokeratin → **Mallory-Denk bodies**.\n- **Alzheimer**: **neurofibrillary tangles** (tau terfosforilasi berlebih) dan plak amiloid-β.\n\n### 4. Glikogen\n\nGlikogen = sumber energi siap pakai di sitoplasma. Deposisi berlebih terjadi pada gangguan metabolisme glukosa. **Contoh: diabetes mellitus**: glikogen di sel epitel **tubulus proksimal ginjal**, hati, dan otot jantung.\n\n### 5. Pigmen\n\nPigmen = zat berwarna, bisa normal atau abnormal.\n\n**Eksogen**: **karbon (debu batu bara)** ditelan makrofag alveolar → dibawa limfatik paru → paru dan kelenjar getah bening menghitam (**antrakosis**; bisa berlanjut ke pneumokoniosis pekerja tambang). **Tato**: pigmen disuntik, difagositosis makrofag dermis, menetap tanpa radang.\n\n{{img:pigmen-hemosiderin-lipofuscin}}\n\n**Endogen**:\n- **Lipofuscin** (lipokrom, ‘pigmen penuaan’): tak larut, hasil peroksidasi lipid; kuning kecokelatan, granuler halus, di sitoplasma/perinuklear.\n- **Hemosiderin**: dari hemoglobin, mengandung **besi**; kuning keemasan–cokelat, granuler. Lokal (perdarahan) atau sistemik (kelebihan besi: anemia hemolitik, transfusi, diet kaya Fe).\n- **Melanin**: pigmen cokelat kehitaman, disintesis melanosit di epidermis, melindungi dari sinar UV.\n- **Bilirubin**: pigmen normal pada empedu, dari hemoglobin, **tidak mengandung besi**. Bilirubin berlebih → **ikterus (jaundice)**.\n\n{{tabel:0}}\n\n{{kotak:0}}",
+  "ringkas": [
+    "Akumulasi: komponen normal (lemak, glikogen, protein), zat abnormal, pigmen.",
+    "Fatty change: trigliserida di hepatosit; penyebab tersering di negara maju = alkohol.",
+    "Diabetes → glikogen di tubulus proksimal ginjal, hati, otot jantung.",
+    "Pigmen: lipofuscin (penuaan), hemosiderin (besi), melanin, bilirubin (tanpa besi); karbon → antrakosis."
+  ],
+  "rantai": [],
+  "kotak": [
+    {"jenis": "ujian", "isi": "‘DM jangka panjang → akumulasi intrasel di tubulus proksimal ginjal?’ → **glikogen**. ‘Mekanisme akumulasi di steatosis hepar?’ → **trigliserida di hepatosit**. Hati-hati: *hidropik* itu air, *steatosis* itu lemak, keduanya tampak sebagai vakuola jernih di H&E."},
+    {"jenis": "mikroskop", "isi": "Fatty change: vakuola jernih bulat (lemak larut saat pewarnaan sehingga tampak kosong). Hemosiderin: butiran keemasan–cokelat di sitoplasma; lipofuscin: butir cokelat di dekat inti."}
+  ],
+  "tabel": [
+    {"judul": "Akumulasi intrasel dan penyakit yang khas (slide 86–95)", "kolom": ["Zat", "Contoh kondisi", "Temuan khas"], "baris": [
+      ["Trigliserida", "Alkohol, DM, obesitas, malnutrisi, toksin, anoksia", "Vakuola lemak (steatosis) di hepatosit"],
+      ["Kolesterol/ester kolesterol", "Aterosklerosis", "Makrofag berbusa; kristal jarum"],
+      ["Protein", "Sindrom nefrotik", "Tetesan eosinofilik di tubulus proksimal"],
+      ["Protein", "Mieloma multipel", "Russell bodies"],
+      ["Protein", "Hepatitis alkoholik", "Mallory-Denk bodies"],
+      ["Protein", "Alzheimer", "Neurofibrillary tangles, plak amiloid-β"],
+      ["Glikogen", "Diabetes mellitus", "Epitel tubulus proksimal, hati, otot jantung"],
+      ["Karbon", "Paparan debu batu bara", "Antrakosis (paru dan KGB menghitam)"],
+      ["Lipofuscin", "Penuaan, atrofi coklat", "Granul kuning-cokelat perinuklear"],
+      ["Hemosiderin", "Perdarahan lokal; kelebihan besi", "Granul keemasan–cokelat; mengandung besi"],
+      ["Melanin", "Normal pada epidermis", "Cokelat kehitaman; pelindung UV"],
+      ["Bilirubin", "Gangguan metabolisme empedu", "Ikterus; tidak mengandung besi"]
+    ]}
+  ],
+  "cekDiri": [
+    {"tanya": "Apa beda hidropik dan fatty change?", "jawab": "Hidropik = sel bengkak oleh air (influks Na⁺/air); fatty change = penumpukan trigliserida (vakuola lemak). Keduanya reversibel dan tampak vakuola jernih di H&E."},
+    {"tanya": "Pigmen mana yang mengandung besi, dan mana yang tidak?", "jawab": "Hemosiderin mengandung besi; bilirubin tidak mengandung besi."},
+    {"tanya": "Pada DM jangka panjang apa yang menumpuk pada tubulus proksimal ginjal?", "jawab": "Glikogen."}
+  ],
+  "flashcard": [
+    {"depan": "Penyebab tersering fatty liver di negara maju", "belakang": "Alkohol"},
+    {"depan": "Mallory-Denk bodies", "belakang": "Hepatitis alkoholik (agregat filamen sitokeratin)"},
+    {"depan": "Russell bodies", "belakang": "Mieloma multipel (imunoglobulin berlebih di sel plasma)"},
+    {"depan": "Pigmen penuaan", "belakang": "Lipofuscin"},
+    {"depan": "Pigmen yang mengandung besi", "belakang": "Hemosiderin"},
+    {"depan": "Antrakosis", "belakang": "Penumpukan karbon (debu batu bara) di makrofag alveolar dan KGB"},
+    {"depan": "Akumulasi pada DM di tubulus proksimal ginjal", "belakang": "Glikogen"}
+  ],
+  "istilah": ["steatosis", "hemosiderin", "lipofuscin", "melanin", "bilirubin", "ikterus", "antrakosis", "mallory-denk", "russell-bodies", "glikogen"],
+  "tautan": ["liver#steatosis", "kidney", "respiratory#pneumokoniosis"],
+  "perluDicek": []
+}

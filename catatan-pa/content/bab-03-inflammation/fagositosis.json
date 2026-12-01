@@ -1,0 +1,81 @@
+{
+ "id": "fagositosis",
+ "judul": "Fagositosis dan membunuh mikroba",
+ "slides": [
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62
+ ],
+ "soal": [
+  49
+ ],
+ "pemicu": "Fagosit memakai zat yang berbahaya bagi dirinya sendiri. Bagaimana ia mengurungnya?",
+ "dariNol": "",
+ "standar": "{{rantai:0}}\n{{img:s57}}\n**NETs (neutrophil extracellular traps)**: jaring kromatin inti berisi peptida antimikroba yang memerangkap mikroba (bakteri, jamur) tanpa fagositosis; neutrofil kehilangan inti dan mati (**NETosis**). NET juga ditemukan di darah pada sepsis.\n{{img:s59}}\n**Leukosit juga bisa merusak jaringan normal**: kerusakan kolateral pada pertahanan normal (mis. TB dan hepatitis, respons berkepanjangan lebih merusak daripada kumannya), respons yang salah arah (**autoimun**), dan respons berlebihan terhadap zat lingkungan (**alergi**, reaksi obat).\nMakrofag teraktivasi juga: membuat sitokin (memperkuat atau membatasi radang), faktor tumbuh untuk endotel dan fibroblas, serta kolagen dan enzim remodeling jaringan.\n**Penghentian radang akut**: mediator dibuat dalam semburan singkat selama rangsangan ada, berumur pendek dan didegradasi; neutrofil mati apoptosis dalam jam sampai 1-2 hari.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Fagositosis: pengenalan (opsonin IgG, C3b) → penelanan (fagolisosom) → pembunuhan (ROS, NO, enzim lisosom).",
+  "NETs: jaring kromatin neutrofil (NETosis); leukosit juga merusak jaringan sehat."
+ ],
+ "rantai": [
+  {
+   "langkah": "Leukosit teraktivasi (setelah mengenali mikroba)",
+   "kenapa": "Aktivasi dibutuhkan agar bisa bekerja."
+  },
+  {
+   "langkah": "Pengenalan dan perlekatan partikel (reseptor manosa, scavenger, reseptor opsonin).",
+   "kenapa": "Partikel yang **diopsonisasi** (IgG, C3b, lektin plasma) ditelan jauh lebih efisien.",
+   "tanya": "Apa langkah pertama?"
+  },
+  {
+   "langkah": "Penelanan: pseudopod membungkus → **fagosom** menyatu dengan lisosom → **fagolisosom**.",
+   "kenapa": "Isi lisosom dilepas ke dalam fagolisosom.",
+   "tanya": "Lalu?"
+  },
+  {
+   "langkah": "**ROS** (fagosit oksidase → superoksida dan H₂O₂; **mieloperoksidase** menjadikan hipoklorit), **spesies nitrogen reaktif (NO)**, dan **enzim lisosom**.",
+   "kenapa": "Semua dikurung di lisosom agar sitoplasma dan inti fagosit aman.",
+   "tanya": "Bagaimana mikroba dibunuh?"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Manfaat utama aktivasi leukosit membunuh mikroba = menghasilkan **reactive oxygen species (ROS)** (selain NO dan enzim lisosom)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebut tiga langkah fagositosis dan tiga cara membunuh mikroba.",
+   "jawab": "Pengenalan-perlekatan, penelanan, pembunuhan/degradasi; ROS, spesies nitrogen reaktif (NO), enzim lisosom."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Opsonin utama",
+   "belakang": "IgG, C3b, dan lektin plasma tertentu"
+  },
+  {
+   "depan": "NETs",
+   "belakang": "Jaring kromatin neutrofil yang memerangkap dan membunuh mikroba tanpa fagositosis (NETosis)"
+  }
+ ],
+ "istilah": [
+  "opsonin",
+  "ros"
+ ],
+ "tautan": [
+  "immune-system",
+  "cell-injury#jejas-lanjut"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

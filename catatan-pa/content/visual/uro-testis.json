@@ -1,0 +1,29 @@
+{
+ "id": "uro-testis",
+ "jenis": "hierarki",
+ "judul": "Klasifikasi tumor testis",
+ "caption": "Tumor sel germinal jauh lebih sering daripada non-germinal.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Contoh tumor tiap kelompok dari Robbins.",
+ "cek": [
+  "seminoma",
+  "germinal"
+ ],
+ "akar": {
+  "t": "Tumor testis",
+  "anak": [
+   {
+    "t": "Sel germinal",
+    "nada": "bad",
+    "d": "Seminoma dan non-seminoma (karsinoma embrional, tumor yolk sac, koriokarsinoma, teratoma)."
+   },
+   {
+    "t": "Non-germinal (stroma gonad)",
+    "nada": "info",
+    "d": "Tumor sel Leydig dan sel Sertoli."
+   }
+  ]
+ }
+}

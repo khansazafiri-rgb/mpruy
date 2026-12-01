@@ -1,0 +1,107 @@
+{
+ "id": "dampak-klinis",
+ "judul": "Dampak tumor pada pasien",
+ "slides": [
+  90,
+  91,
+  92,
+  93
+ ],
+ "soal": [
+  161,
+  166
+ ],
+ "pemicu": "Adenoma hipofisis hanya 1 cm tetapi bisa membuat pasien buta sebagian. Ukuran bukan segalanya.",
+ "dariNol": "**Lokasi** sangat penting (jinak maupun ganas): tumor menekan dan merusak organ sekitar, menghasilkan **hormon** (tumor endokrin), berdarah dan terinfeksi saat berulserasi, menimbulkan gejala saat pecah atau infark, serta **kaheksia**.",
+ "standar": "{{tabel:0}}\n{{tabel:1}}\n**Sindrom paraneoplastik**: gejala pada pasien kanker yang tidak dapat dijelaskan oleh penyebaran tumor atau hormon asal jaringannya; muncul pada **10-15%** pasien; penting karena bisa menjadi **manifestasi paling dini** kanker tersembunyi dan bisa fatal.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Dampak: kompresi lokal, hormon, perdarahan/infeksi, kaheksia (sitokin), paraneoplastik (10-15%)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Operasi massa besar yang menekan organ sekitar → dampak = **efek kompresi lokal**. Hiperkalsemia pada kanker paru perokok = **PTHrP**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Efek lokal dan metabolik (slide 91, 92)",
+   "kolom": [
+    "Efek",
+    "Contoh"
+   ],
+   "baris": [
+    [
+     "Kompresi lokal",
+     "Adenoma hipofisis 1 cm → hipopituitarisme; menekan kiasma optikum → ketajaman penglihatan turun; leiomioma 0,5 cm di arteri renalis → iskemia dan hipertensi; karsinoma kecil di duktus koledokus → obstruksi bilier; ameloblastoma → destruksi tulang"
+    ],
+    [
+     "Hormon",
+     "Adenoma/karsinoma sel β pulau pankreas → hiperinsulinisme; korteks adrenal → kortikosteroid ↑ (retensi Na, hipertensi, hipokalemia); paratiroid → PTH ↑"
+    ],
+    [
+     "**Kaheksia kanker**",
+     "Berat turun, anoreksia, anemia pada stadium lanjut; **bukan** karena kebutuhan nutrisi tumor, melainkan **sitokin** dari tumor dan pejamu"
+    ]
+   ]
+  },
+  {
+   "judul": "Sindrom paraneoplastik (slide 93)",
+   "kolom": [
+    "Kanker",
+    "Sindrom (mediator)"
+   ],
+   "baris": [
+    [
+     "Karsinoma bronkogenik",
+     "Cushing (ACTH)"
+    ],
+    [
+     "Hepatoma",
+     "Hipoglikemia (insulin)"
+    ],
+    [
+     "Karsinoma sel ginjal",
+     "Polisitemia (eritropoietin)"
+    ],
+    [
+     "Karsinoma lambung",
+     "Sindrom karsinoid (serotonin, bradikinin)"
+    ],
+    [
+     "Karsinoma prostat",
+     "Hipertiroid (TSH)"
+    ],
+    [
+     "Karsinoma paru sel skuamosa",
+     "Hiperkalsemia (**PTHrP**, ⚠️ dari Robbins)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa penyebab kaheksia kanker?",
+   "jawab": "Sitokin dari tumor dan pejamu, bukan sekadar kebutuhan nutrisi tumor."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Insiden sindrom paraneoplastik",
+   "belakang": "10-15% pasien kanker"
+  },
+  {
+   "depan": "Hiperkalsemia pada kanker paru",
+   "belakang": "PTHrP (parathyroid hormone-related protein)"
+  }
+ ],
+ "istilah": [
+  "paraneoplastik"
+ ],
+ "tautan": [
+  "endocrine"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,122 @@
+{
+ "id": "glomerulopati",
+ "judul": "Penyakit glomerulus: sindrom nefrotik dan nefritik",
+ "slides": [],
+ "soal": [
+  332,
+  333,
+  334,
+  335,
+  336,
+  337
+ ],
+ "pemicu": "Bagaimana glomerulus menyaring darah tanpa membiarkan albumin dan sel darah merah bocor ke urin?",
+ "dariNol": "Glomerulus adalah anyaman kapiler dengan **sawar filtrasi 3 lapis**: (1) **sel endotel berfenestrasi**, (2) **membran basalis glomerulus (GBM)** 3 lapis (lamina rara interna, lamina densa, lamina rara externa), dan (3) **podosit (sel epitel viseral glomerulus)** dengan juluran kaki (foot processes) dan celah filtrasi (slit diaphragm), ditopang oleh **sel mesangial**. Ketiga lapisan sawar ini merupakan \"medan perang\" utama glomerulopati (primer maupun sekunder).",
+ "standar": "\n### 1. Sindrom Nefrotik\n{{img:ximg003}}\nSindrom nefrotik disebabkan oleh jejas dan pendataran kaki prosesus (**foot process effacement**) pada **podosit (sel epitel viseral glomerulus)**, sehingga sawar filtrasi bocor hebat terhadap protein plasma umumnya **tanpa hematuria**.\n{{rantai:0}}\n\nLima ciri klasik sindrom nefrotik: **proteinuria masif (>3,5 g/hari)**, **hipoalbuminemia**, **edema generalisata (anasarka)**, **hiperlipidemia**, dan **lipiduria** (bukan tanpa lipiduria!).\n\n### 2. Sindrom Nefritik & Glomerulonefritis Akut\nDitandai oleh **infiltrat sel radang di dalam glomerulus** yang merusak dinding kapiler sehingga eritrosit lolos ke urin: **hematuria** (urin cokelat kemerahan seperti teh dengan **silinder eritrosit**), proteinuria ringan–sedang (<3,5 g/hari), oliguria, dan hipertensi ringan.\n- **Glomerulonefritis Akut Pascastreptokokus (PSGN)** ⚠️: muncul **1–4 minggu setelah infeksi kulit (impetigo) atau faringitis** oleh strain nefritogenik **Streptococcus pyogenes** akibat **deposisi kompleks imun** pada glomerulus; gejala mual dan urin warna teh.\n- **IgA Nefropati (Penyakit Berger)** ⚠️: deposisi IgA di mesangium; ciri khasnya adalah **hematuria berulang** disertai silinder eritrosit dan proteinuria ringan yang muncul **sangat cepat — hanya 1–2 hari (synpharyngitic) setelah ISPA**, sering dengan tanda vital, BUN, dan kreatinin normal.\n- **Glomerulonefritis Progresif Cepat (RPGN)**: pembentukan **crescents** (bulan sabit, terutama asal monositik) yang menandakan glomerulonefritis berat dan cepat memburuk.\n{{img:ximg020}}\n{{viz:kid-sindrom}}\n{{viz:kid-pohon}}\n\n{{tabel:0}}\n\n{{kotak:0}}\n",
+ "ringkas": [
+  "Sindrom nefrotik = disfungsi podosit → proteinuria masif >3,5 g/24 jam + hipoalbuminemia + edema anasarka + hiperlipidemia + lipiduria.",
+  "PSGN muncul 1–4 minggu pasca-impetigo/faringitis S. pyogenes; IgA nefropati (penyakit Berger) muncul 1–2 hari pasca-ISPA dengan silinder eritrosit."
+ ],
+ "rantai": [
+  {
+   "langkah": "Jejas & effacement podosit (sel epitel viseral glomerulus)",
+   "kenapa": "Sawar filtrasi glomerulus kehilangan integritasnya terhadap protein plasma"
+  },
+  {
+   "langkah": "Proteinuria masif (>3,5 g / 24 jam) tanpa hematuria",
+   "kenapa": "Albumin bocor besar-besaran ke urin, sedangkan eritrosit tetap tertahan"
+  },
+  {
+   "langkah": "Hipoalbuminemia & edema anasarka",
+   "kenapa": "Tekanan onkotik plasma anjlok sehingga cairan berpindah ke ruang interstisial dan pleura"
+  },
+  {
+   "langkah": "Hiperlipidemia & lipiduria (oval fat bodies)",
+   "kenapa": "Hati mengompensasi hipoalbuminemia dengan sintesis lipoprotein berlebih yang sebagian bocor ke urin"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#332–#337**: proteinuria masif >3,5 g/24 jam tanpa hematuria + edema anasarka + efusi pleura = **sindrom nefrotik**; sel yang rusak = **podosit**; wajib ada **hiperlipidemia & lipiduria**. Bedakan **PSGN** (1–4 minggu pasca-impetigo S. pyogenes) vs **penyakit Berger / IgA nefropati** (1–2 hari pasca-ISPA). (Detail PSGN dan IgA nefropati dilengkapi dari Robbins & soal tabulasi ⚠️.)"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan Sindrom Nefrotik vs Sindrom Nefritik",
+   "kolom": [
+    "Fitur",
+    "Sindrom Nefrotik",
+    "Sindrom Nefritik"
+   ],
+   "baris": [
+    [
+     "Sel target utama",
+     "**Podosit** (foot process effacement)",
+     "Endotel / mesangium + infiltrat radang glomerulus"
+    ],
+    [
+     "Proteinuria",
+     "**Masif (>3,5 g / 24 jam)**",
+     "Ringan–sedang (<3,5 g / 24 jam)"
+    ],
+    [
+     "Hematuria & silinder eritrosit",
+     "**Tidak ada** (atau minimal)",
+     "**Menonjol** (urin warna teh, silinder eritrosit)"
+    ],
+    [
+     "Edema",
+     "**Berat / anasarka** + efusi pleura",
+     "Ringan (periorbital) + hipertensi"
+    ],
+    [
+     "Profil lipid",
+     "**Hiperlipidemia & lipiduria**",
+     "Normal"
+    ],
+    [
+     "Contoh klasik",
+     "Minimal change disease, FSGS, membranosa",
+     "**PSGN** (1–4 mgg pasca-S. pyogenes), **IgA nefropati** (1–2 hari pasca-ISPA)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan 5 ciri klasik sindrom nefrotik dan sel glomerulus yang mengalami disfungsi!",
+   "jawab": "Proteinuria masif (>3,5 g/24 jam), hipoalbuminemia, edema anasarka, hiperlipidemia, dan lipiduria; disebabkan disfungsi podosit (sel epitel viseral glomerulus)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Hematuria berulang 1–2 hari pasca-ISPA dengan silinder eritrosit (BUN/kreatinin normal)",
+   "belakang": "Penyakit Berger (IgA nefropati)."
+  }
+ ],
+ "istilah": [
+  "podosit",
+  "sindrom-nefrotik",
+  "iga-nefropati"
+ ],
+ "tautan": [
+  "immune-system",
+  "pathology-of-infection"
+ ],
+ "perluDicek": [
+  "Gambar K18 (img003.jpg, img020.jpg): urutan slide .ppt tidak diketahui; gambar dicocokkan menurut isi."
+ ],
+ "visual": [
+  {
+   "id": "kid-sindrom",
+   "tipe": "spec",
+   "file": "content/visual/kid-sindrom.json"
+  },
+  {
+   "id": "kid-pohon",
+   "tipe": "spec",
+   "file": "content/visual/kid-pohon.json"
+  }
+ ]
+}

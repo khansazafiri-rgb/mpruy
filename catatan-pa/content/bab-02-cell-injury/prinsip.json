@@ -1,0 +1,85 @@
+{
+  "id": "prinsip",
+  "judul": "Tiga prinsip umum jejas sel",
+  "slides": [
+    44,
+    45,
+    46
+  ],
+  "pemicu": "Pasien serangan jantung baru merasa nyeri dada beberapa menit setelah sumbatan. Tapi jaringan jantungnya baru tampak ‘rusak’ di mikroskop berjam-jam kemudian. Kenapa fungsi hilang lebih dulu dari bentuk?",
+  "dariNol": "Prinsip adalah ‘aturan main’ yang berlaku pada hampir semua jejas. Ada tiga, dan semuanya cuma menjawab: *seberapa parah* akibatnya, *tergantung apa*, dan *kapan* terlihat.",
+  "standar": "- **Prinsip 1**: respons sel bergantung pada **jenis, durasi, dan beratnya jejas**. Contoh: iskemia 2 menit pada jantung masih reversibel; iskemia 30 menit menyebabkan kematian sel.\n- **Prinsip 2**: akibat bergantung pada **jenis sel, keadaan, daya adaptasi, dan komposisi genetik**. Contoh: otot lurik bertahan terhadap iskemia 2–3 jam; **neuron otak mati dalam 3–5 menit**.\n- **Prinsip 3**: **hilangnya fungsi terjadi jauh sebelum perubahan morfologi** terlihat di mikroskop.\n\n{{img:fungsi-vs-morfologi}}\n\n{{img:iskemia-waktu}}\n\n{{tabel:0}}",
+  "ringkas": [
+    "Respons tergantung jenis, durasi, berat jejas (iskemia 2 menit reversibel; 30 menit mati).",
+    "Tergantung jenis sel: otot lurik 2–3 jam; neuron 3–5 menit.",
+    "Fungsi hilang dulu, morfologi belakangan."
+  ],
+  "rantai": [],
+  "kotak": [
+    {
+      "jenis": "mikroskop",
+      "isi": "Pada grafik slide 45, urutan kejadian: fungsi sel menurun → kematian sel → perubahan ultrastruktural (mikroskop elektron) → mikroskop cahaya → perubahan makroskopis. Makna praktis: pada infark miokard dini, patolog **belum melihat apa-apa** di H&E meskipun pasien sudah sakit; itulah sebabnya dokter memakai **penanda serum** (troponin, dll.)."
+    }
+  ],
+  "tabel": [
+    {
+      "judul": "Linimasa iskemia pada otot jantung (slide 46)",
+      "kolom": [
+        "Waktu iskemia",
+        "Temuan"
+      ],
+      "baris": [
+        [
+          "0–2 menit",
+          "Hilang kontraktilitas sel (penurunan fungsi mulai)"
+        ],
+        [
+          "20–30 menit",
+          "Ambang kritis: jejas ireversibel, kematian sel dimulai"
+        ],
+        [
+          "30 menit–2 jam",
+          "Mikroskop elektron: densitas amorf mitokondria"
+        ],
+        [
+          "4–12 jam",
+          "Mikroskop cahaya (H&E): pita kontraksi dan eosinofilia"
+        ],
+        [
+          "12–24 jam",
+          "Pemeriksaan kasar (otopsi): fokus miokardium pucat"
+        ]
+      ]
+    }
+  ],
+  "cekDiri": [
+    {
+      "tanya": "Neuron dan otot lurik, mana yang lebih rentan terhadap iskemia?",
+      "jawab": "Neuron (mati dalam 3–5 menit) jauh lebih rentan daripada otot lurik (bertahan 2–3 jam)."
+    },
+    {
+      "tanya": "Mana yang muncul lebih dulu: hilang fungsi atau perubahan morfologi?",
+      "jawab": "Hilang fungsi, jauh sebelum perubahan morfologi terlihat di mikroskop."
+    }
+  ],
+  "flashcard": [
+    {
+      "depan": "Toleransi iskemia neuron vs otot lurik",
+      "belakang": "Neuron 3–5 menit; otot lurik 2–3 jam"
+    },
+    {
+      "depan": "Prinsip 3 jejas sel",
+      "belakang": "Fungsi hilang jauh sebelum perubahan morfologi tampak"
+    }
+  ],
+  "istilah": [
+    "iskemia",
+    "reversibel",
+    "ireversibel"
+  ],
+  "tautan": [
+    "cell-injury#jejas-lanjut",
+    "heart-pathology#infark"
+  ],
+  "perluDicek": []
+}

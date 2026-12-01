@@ -1,0 +1,177 @@
+{
+  "id": "p4",
+  "judul": "P4: Simple Epithelial Neoplasm",
+  "sumber": "Sheet ‘Praktikum PA lesgo’, tab P4 (catatan teman, ‘by aurel’), dirapikan dan dilengkapi. Koreksi substansi medis ditandai ✎.",
+  "pengantar": "Praktikum P4 fokus membedakan **neoplasma epitel jinak** (papiloma skuamosa laring, adenoma tiroid) dari **neoplasma epitel ganas / karsinoma** (adenokarsinoma kolon, IDC payudara, SCC serviks, karsinoma tak berdiferensiasi nasofaring). Ingat kunci emas neoplasma ganas: **tanda anaplasia** (inti pleomorfik, hiperkromatik, nukleolus menonjol, rasio N/C naik, banyak mitosis) dan **pertumbuhan infiltratif** menembus membran basalis.",
+  "lesi": [
+    {
+      "id": "laryngeal-papilloma",
+      "nama": "Laryngeal Squamous Papilloma (Papiloma Skuamosa Laring)",
+      "organ": "Laring (pita suara sejati / true vocal cord)",
+      "kelompok": "Neoplasma epitel jinak",
+      "ciriKunci": "Proyeksi seperti jari (fingerlike projections) dengan tangkai/inti fibrovaskular dilapisi epitel skuamosa berlapis yang teratur tanpa anaplasia (± koilosit HPV 6/11).",
+      "tab": {
+        "deskripsi": "**Apa itu?** Neoplasma epitel **jinak** pada pita suara sejati (true vocal cord) yang disebabkan infeksi **HPV tipe 6 dan 11** (lihat bab Respiratory Tract Pathology).\n\n- Tidak berubah menjadi ganas, namun **angka kekambuhan (*recurrence*) tinggi**.\n- Sering mengenai anak-anak atau remaja (dapat multipel), berupa nodul lunak mirip buah raspberry.",
+        "klinis": "- Suara serak/parau hingga **sesak napas** bila massa menutupi jalan napas laring.",
+        "makro": "- Dapat berupa lesi tunggal (single) atau multipel.\n- **Nodul lunak** menyerupai buah raspberry, ukuran jarang melebihi **1 cm**.",
+        "mikro": "Tiga ciri wajib yang harus dikenali:\n- **Tangkai/inti fibrovaskular (fibrovascular stalk/core)**.\n- **Proyeksi seperti jari (fingerlike projections)**.\n- Dilapisi **epitel skuamosa berlapis** yang menebal namun tetap teratur tanpa tanda anaplasia; pada kasus terkait HPV dapat tampak **sel koilosit**.",
+        "normal": "Pita suara normal dilapisi epitel skuamosa berlapis rata tanpa tonjolan papilar bertangkai."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p4/laryngeal-papilloma-makro-1.webp", "jenis": "makro", "caption": "Ilustrasi laring: letak papiloma pada pita suara (dibandingkan singer's nodule dan kanker pita suara).", "lihat": "Perhatikan nodul papilar kecil bertangkai di tepi pita suara sejati."},
+        {"file": "assets/praktikum/p4/laryngeal-papilloma-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran lemah: massa eksofitik bercabang seperti jari-jari.", "lihat": "Cari tonjolan papilar (fingerlike) dengan inti jaringan ikat-pembuluh darah di tengahnya."},
+        {"file": "assets/praktikum/p4/laryngeal-papilloma-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran kuat: tangkai fibrovaskular dilapisi epitel skuamosa berlapis yang rapi.", "lihat": "Perhatikan susunan epitel skuamosa yang teratur tanpa anaplasia melapisi tangkai fibrovaskular."}
+      ],
+      "pembeda": "Pembeda dengan **SCC**: papiloma memiliki epitel teratur tanpa invasi stroma maupun anaplasia, sedangkan SCC invasif dan anaplastik.",
+      "spot": {
+        "gambar": "assets/praktikum/p4/laryngeal-papilloma-mikro-1.webp",
+        "hintKlinis": "Anak atau remaja dengan suara serak hingga sesak napas; terkait HPV 6 dan 11.",
+        "hintMakro": "Nodul lunak <1 cm mirip raspberry di pita suara sejati.",
+        "hintMikro": "Proyeksi seperti jari berinti fibrovaskular dilapisi epitel skuamosa berlapis teratur.",
+        "penjelasan": "Proyeksi papilar seperti jari dengan inti fibrovaskular berlapis epitel skuamosa tanpa anaplasia adalah tanda khas papiloma skuamosa laring."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "thyroid-adenoma",
+      "nama": "Thyroid Adenoma (Adenoma Folikular Tiroid)",
+      "organ": "Kelenjar tiroid",
+      "kelompok": "Neoplasma epitel jinak",
+      "ciriKunci": "Nodul soliter berkapsul fibrosa utuh; mikroskopis proliferasi folikel tiroid seragam dilapisi epitel kuboid tanpa tanda anaplasia, mendesak jaringan tiroid normal ke tepi.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Neoplasma epitel kelenjar **jinak** pada tiroid (lihat bab Endocrine Pathology).\n\n- Umumnya berupa **nodul dingin (*cold nodule*)** pada sidik tiroid dan lebih sering mengenai perempuan.",
+        "klinis": "- **Massa tiroid unilateral**, tidak nyeri saat dipalpasi.\n- Dapat menimbulkan **gangguan menelan (disfagia)** bila membesar.",
+        "makro": "- **Nodul soliter, padat (solid), berbatas tegas dan berkapsul utuh (encapsulated)**.\n- Warna putih keabu-abuan.",
+        "mikro": "- Tampak jelas **kapsul fibrosa utuh** yang memisahkan tumor dari jaringan sehat.\n- **Proliferasi folikel tiroid** yang lebih padat dilapisi epitel kuboid seragam, **tanpa tanda anaplasia** maupun invasi kapsul.\n- Jaringan tiroid normal di luar kapsul tampak terdesak ke tepi.",
+        "normal": "Folikel tiroid normal di luar kapsul memiliki ukuran lebih besar/bervariasi dan tidak membentuk massa berkapsul."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p4/thyroid-adenoma-makro-1.webp", "jenis": "makro", "caption": "Makroskopis adenoma tiroid: nodul soliter padat berwarna putih keabu-abuan berbatas tegas.", "lihat": "Perhatikan batas tegas (kapsul) yang mengelilingi massa nodul soliter."},
+        {"file": "assets/praktikum/p4/thyroid-adenoma-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran lemah: tampak pita kapsul fibrosa memisahkan nodul folikel padat dari jaringan normal.", "lihat": "Telusuri garis kapsul fibrosa utuh yang membatasi massa tumor."},
+        {"file": "assets/praktikum/p4/thyroid-adenoma-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis berlabel: pita kapsul di tengah memisahkan folikel tumor yang padat dari jaringan tiroid normal.", "lihat": "Bandingkan kepadatan folikel tumor di satu sisi kapsul dengan folikel normal di sisi lain."}
+      ],
+      "pembeda": "Pembeda dengan **karsinoma folikular tiroid**: adenoma memiliki kapsul utuh **tanpa invasi kapsul maupun invasi pembuluh darah**.",
+      "spot": {
+        "gambar": "assets/praktikum/p4/thyroid-adenoma-mikro-2.webp",
+        "hintKlinis": "Perempuan dengan benjolan tiroid unilateral tak nyeri (cold nodule), kadang susah menelan.",
+        "hintMakro": "Nodul soliter padat, putih keabu-abuan, berkapsul tegas.",
+        "hintMikro": "Kapsul fibrosa utuh memisahkan proliferasi folikel tiroid seragam dari jaringan normal tanpa anaplasia.",
+        "penjelasan": "Kapsul fibrosa utuh tanpa invasi dengan proliferasi folikel tiroid yang seragam adalah ciri khas adenoma tiroid jinak."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "adenocarcinoma-colon",
+      "nama": "Adenocarcinoma Colon (Adenokarsinoma Kolon)",
+      "organ": "Kolon (usus besar)",
+      "kelompok": "Neoplasma epitel ganas (karsinoma)",
+      "ciriKunci": "Kelenjar/tubulus ganas anaplastik (inti pleomorfik, hiperkromatik, nukleolus menonjol, banyak mitosis) tumbuh infiltratif menembus membran basalis ke stroma.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Neoplasma epitel **ganas** asal epitel kelenjar (tubular) mukosa kolon (lihat bab Gastrointestinal bagian Tumor kolorektal).",
+        "klinis": "- Umumnya usia **>60 tahun** (20% terjadi pada usia <50 tahun), rasio pria : wanita ≈ 1,2 : 1.\n- Sering asimtomatik pada stadium awal; gejala lanjut: **perubahan pola BAB (bowel habit disturbance)**, **anemia**, dan **penurunan berat badan**.",
+        "makro": "- Massa **padat, rapuh (fragile), tidak berkapsul**, batas tidak tegas.\n- Pertumbuhan menyerupai **jamur (fungating) atau ulseratif**, mudah berdarah (memicu anemia), kadang tampak area gelap kehitaman (**nekrosis**).\n- Dinding usus di proksimal dapat melebar dan menipis akibat obstruksi.",
+        "mikro": "- Menunjukkan **tanda anaplasia ganas**: (1) **inti pleomorfik**, (2) **nukleolus menonjol dan hiperkromatik**, (3) **rasio inti-terhadap-sitoplasma (N/C ratio) meningkat** {{ed:Sheet menulis 'sitoplasma melebar'. Ciri anaplasia klasik justru peningkatan rasio inti-terhadap-sitoplasma (inti membesar relatif terhadap sitoplasma). Kalimat dirapikan.}}, dan (4) **banyak aktivitas mitosis**.\n- Tersusun membentuk **struktur kelenjar/tubulus ganas** dengan pola pertumbuhan **infiltratif** menembus membran basalis masuk ke dalam stroma dan lapisan otot.",
+        "normal": "Mukosa kolon normal (tampak di sisi kiri foto berlabel) memiliki kripta lurus teratur yang berhenti rapi di atas muskularis mukosa."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p4/adenocarcinoma-colon-makro-1.webp", "jenis": "makro", "caption": "Makroskopis adenokarsinoma kolon: massa tak berkapsul, rapuh, ulseratif dengan area gelap nekrosis.", "lihat": "Perhatikan massa ireguler berbatas kabur yang menonjol dan berulserasi pada mukosa usus."},
+        {"file": "assets/praktikum/p4/adenocarcinoma-colon-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran lemah: kelenjar-kelenjar ganas menginfiltrasi lapisan submukosa dan muskularis.", "lihat": "Telusuri kelenjar ireguler yang menerobos jauh ke bawah mukosa normal."},
+        {"file": "assets/praktikum/p4/adenocarcinoma-colon-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis berlabel: kiri mukosa normal, kanan massa malignan dengan formasi kelenjar ireguler infiltratif.", "lihat": "Bandingkan kripta mukosa normal (kiri) dengan kelenjar ganas tak beraturan (kanan)."}
+      ],
+      "pembeda": "Pembeda dengan **IDC mamma**: keduanya membentuk kelenjar/tubulus anaplastik infiltratif, tetapi adenokarsinoma kolon memperlihatkan sisa mukosa kolon normal di tepinya.",
+      "spot": {
+        "gambar": "assets/praktikum/p4/adenocarcinoma-colon-mikro-2.webp",
+        "hintKlinis": "Pasien >60 tahun dengan perubahan pola BAB, anemia, dan berat badan turun.",
+        "hintMakro": "Massa kolon fungating/ulseratif, rapuh, tak berkapsul, mudah berdarah.",
+        "hintMikro": "Kelenjar ganas anaplastik tumbuh infiltratif menembus membran basalis ke stroma usus.",
+        "penjelasan": "Formasi kelenjar anaplastik yang menginfiltrasi dinding usus di sebelah mukosa kolon normal adalah gambaran khas adenokarsinoma kolon."
+      },
+      "perluDicek": ["Koreksi istilah 'sitoplasma melebar' pada sheet menjadi peningkatan rasio N/C."]
+    },
+    {
+      "id": "idc-mamma",
+      "nama": "Infiltrating Ductal Carcinoma (IDC) Mamma",
+      "organ": "Payudara (mamma)",
+      "kelompok": "Neoplasma epitel ganas (karsinoma)",
+      "ciriKunci": "Sel epitel ganas anaplastik membentuk tubulus/asini atau deretan sel yang menginfiltrasi stroma jaringan ikat fibrotik (desmoplastik); klinis peau d'orange dan retraksi puting.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Kanker payudara invasif tersering (**ganas**) yang berasal dari epitel duktus (tubular) payudara dan tumbuh **infiltratif** ke jaringan sekitar (lihat bab Breast Pathology).\n\n- Umumnya pada wanita usia **>50 tahun**, namun bila terdapat faktor genetik (BRCA1/2) dapat muncul di usia lebih muda.",
+        "klinis": "- Massa keras melekat pada jaringan sekitar (otot pektoralis/kulit) → menimbulkan **skin dimpling** dan **retraksi puting susu (nipple retraction)**.\n- Sumbatan saluran limfe kulit menyebabkan kulit edema dan menebal seperti kulit jeruk (**peau d'orange**) disertai tanda radang kulit.",
+        "makro": "- Permukaan kulit tampak tekstur seperti kulit jeruk (**peau d'orange**), kemerahan/radang, dan **retraksi puting**.\n- Irisan jaringan memperlihatkan massa keras tak berkapsul berwarna putih pucat di tengah lemak payudara kuning.",
+        "mikro": "- Sel-sel ganas menunjukkan **tanda anaplasia** (inti pleomorfik, hiperkromatik, nukleolus menonjol, banyak mitosis).\n- Membentuk **struktur tubulus/asini/kelenjar ganas** yang tumbuh **infiltratif di dalam stroma jaringan ikat fibrotik** (reaksi desmoplastik).",
+        "normal": "Duktus dan lobulus payudara normal memiliki dua lapis sel (luminal + mioepitel) dan batas membran basalis yang utuh."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p4/idc-mamma-makro-1.webp", "jenis": "makro", "caption": "Makroskopis irisan payudara: massa tumor infiltratif padat tak berkapsul di antara jaringan lemak payudara.", "lihat": "Perhatikan massa keras pucat dengan batas tak rata menembus jaringan lemak kuning."},
+        {"file": "assets/praktikum/p4/idc-mamma-makro-2.webp", "jenis": "makro", "caption": "Makroskopis permukaan kulit payudara: tampak perubahan kulit menebal berpori (peau d'orange) dan retraksi puting.", "lihat": "Amati permukaan kulit yang tampak berlesung/kasar seperti kulit jeruk."},
+        {"file": "assets/praktikum/p4/idc-mamma-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran lemah: sarang dan tubulus sel ganas menyebar infiltratif dalam stroma fibrotik.", "lihat": "Cari deretan sel epitel ganas yang menyusup tak beraturan di antara stroma fibrosa merah muda."},
+        {"file": "assets/praktikum/p4/idc-mamma-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis berlabel: lingkaran menandai struktur kelenjar/tubulus ganas anaplastik di tengah stroma fibrotik.", "lihat": "Perhatikan inti sel besar pleomorfik yang membentuk lumen tubulus ireguler (lingkaran)."}
+      ],
+      "pembeda": "Pembeda dengan **fibroadenoma mamma** (P6): fibroadenoma berkapsul tegas, kelenjar rapi tanpa anaplasia; IDC tak berkapsul, anaplastik, dan infiltratif.",
+      "spot": {
+        "gambar": "assets/praktikum/p4/idc-mamma-mikro-2.webp",
+        "hintKlinis": "Wanita >50 tahun dengan massa payudara keras, retraksi puting, dan kulit peau d'orange.",
+        "hintMakro": "Massa payudara tak berkapsul dengan peau d'orange dan retraksi puting.",
+        "hintMikro": "Tubulus/asini ganas anaplastik tumbuh infiltratif dalam stroma fibrotik.",
+        "penjelasan": "Struktur kelenjar/tubulus anaplastik yang menginfiltrasi stroma fibrotik disertai peau d'orange dan retraksi puting adalah khas IDC payudara."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "scc-cervix",
+      "nama": "Squamous Cell Carcinoma (SCC) Cervix",
+      "organ": "Serviks uteri",
+      "kelompok": "Neoplasma epitel ganas (karsinoma)",
+      "ciriKunci": "Pulau-pulau (islands) sel epitel skuamosa anaplastik tumbuh infiltratif ke stroma, disertai formasi keratin pearl (pusaran keratin merah muda) pada tipe keratinizing.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Keganasan epitel skuamosa serviks (**ganas**), sangat berkaitan dengan infeksi persisten HPV risiko tinggi (lihat bab Female Reproduction bagian Serviks).\n\n- Secara mikroskopis membentuk **pulau-pulau (*islands*)** sel tumor skuamosa yang menginvasi stroma.",
+        "klinis": "- **Perdarahan vagina abnormal** (termasuk perdarahan pascasenggama).\n- **Keputihan (vaginal discharge) kekuningan dan berbau**.\n- Lemas/anemia; faktor risiko sosioekonomi rendah dan skrining kurang.",
+        "makro": "- **Mikroinvasif**: papul kemerahan atau plak putih ireguler.\n- **Invasif**: tumbuh eksofitik seperti **kembang kol (cauliflower)** atau endofitik, berwarna keabu-abuan, **rapuh (mudah hancur), dan mudah berdarah**.",
+        "mikro": "- Tumbuh **infiltratif** membentuk pulau-pulau sel epitel skuamosa dengan **tanda anaplasia** jelas.\n- Terbagi dua tipe: (1) **Keratinizing** — tampak **keratin pearl formation** (pusaran lapisan keratin konsentris merah muda seperti pusaran air di tengah pulau sel tumor) dan (2) **Non-keratinizing** — tanpa mutiara keratin.",
+        "normal": "Epitel skuamosa ektoserviks normal berhenti tegas pada membran basalis tanpa invasi ke stroma maupun mutiara keratin."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p4/scc-cervix-makro-1.webp", "jenis": "makro", "caption": "Makroskopis serviks: massa tumor eksofitik keabu-abuan rapuh pada mulut rahim.", "lihat": "Perhatikan massa ireguler berbenjol seperti kembang kol di daerah serviks."},
+        {"file": "assets/praktikum/p4/scc-cervix-makro-2.webp", "jenis": "makro", "caption": "Makroskopis irisan uterus dan serviks: massa tumor invasif merusak dinding serviks.", "lihat": "Amati pertumbuhan infiltratif massa keabu-abuan pada bagian bawah uterus (serviks)."},
+        {"file": "assets/praktikum/p4/scc-cervix-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran lemah: pulau-pulau sel skuamosa ganas menginvasi stroma serviks.", "lihat": "Cari pulau-pulau sel tumor yang tersebar tak beraturan menembus stroma."},
+        {"file": "assets/praktikum/p4/scc-cervix-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis berlabel: lingkaran menandai keratin pearl dan panah menunjuk pertumbuhan infiltratif serta stroma normal.", "lihat": "Temukan pusaran merah muda konsentris (keratin pearl) di tengah pulau sel skuamosa ganas."}
+      ],
+      "pembeda": "Pembeda dengan **adenokarsinoma**: SCC membentuk pulau-pulau solid sel skuamosa dengan **keratin pearl**, bukan lumen kelenjar/tubulus.",
+      "spot": {
+        "gambar": "assets/praktikum/p4/scc-cervix-mikro-2.webp",
+        "hintKlinis": "Perdarahan vagina abnormal dan keputihan kekuningan berbau disertai anemia.",
+        "hintMakro": "Massa serviks seperti kembang kol (cauliflower), keabu-abuan, rapuh, mudah berdarah.",
+        "hintMikro": "Pulau-pulau sel skuamosa anaplastik infiltratif dengan keratin pearl.",
+        "penjelasan": "Pulau-pulau sel epitel skuamosa anaplastik yang menginvasi stroma disertai pusaran keratin pearl adalah ciri khas SCC serviks tipe keratinizing."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "undifferentiated-npc",
+      "nama": "Undifferentiated Carcinoma of Nasopharynx (KNF)",
+      "organ": "Nasofaring",
+      "kelompok": "Neoplasma epitel ganas (karsinoma tak berdiferensiasi)",
+      "ciriKunci": "Lembaran sel epitel ganas besar pucat (sinsitial) tanpa diferensiasi skuamosa (tanpa keratin) maupun kelenjar, bercampur latar belakang padat limfosit reaktif (limfoepitelioma).",
+      "tab": {
+        "deskripsi": "**Apa itu?** Karsinoma **ganas tak berdiferensiasi** pada nasofaring yang **tidak menunjukkan diferensiasi** menjadi kelenjar/tubulus maupun pulau skuamosa berkeratin (lihat bab Neoplasia & Pathology of Infection terkait EBV).",
+        "klinis": "Tidak ada keterangan klinis khusus di sheet (secara umum berkaitan dengan infeksi EBV, sering menimbulkan pembesaran KGB leher tanpa nyeri, hidung tersumbat, atau epistaksis ⚠️).",
+        "makro": "Tidak ada foto makroskopis di sheet.",
+        "mikro": "- Latar belakang nasofaring kaya jaringan limfoid (tampak **ungu tua rapat** berupa sel-sel limfosit dan pusat germinal).\n- Massa tumor berupa **lembaran sel epitel ganas yang tampak lebih pucat** (batas sel kabur/sinsitial, inti besar vesikuler dengan nukleolus menonjol) menyusup di antara latar belakang limfosit padat tersebut.",
+        "normal": "Jaringan limfoid nasofaring normal terdiri atas folikel limfoid teratur tanpa lembaran sel epitel besar pucat anaplastik."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p4/undifferentiated-npc-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis preparat lab: lembaran sel tumor anaplastik yang tampak lebih pucat di antara infiltrat limfosit gelap.", "lihat": "Cari kelompok sel besar pucat tanpa struktur tubulus maupun keratin pearl di tengah sel-sel kecil gelap."},
+        {"file": "assets/praktikum/p4/undifferentiated-npc-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis KNF: pulau/lembaran sel epitel pucat (tumor) bercampur erat dengan jaringan limfoid ungu tua.", "lihat": "Bedakan area tumor yang lebih pucat dan lebar dari limfosit kecil ungu tua di sekelilingnya."}
+      ],
+      "pembeda": "Pembeda dengan **SCC** dan **adenokarsinoma**: KNF tak berdiferensiasi tidak membentuk lumen kelenjar maupun keratin pearl, melainkan lembaran sel pucat berlatar limfosit padat.",
+      "spot": {
+        "gambar": "assets/praktikum/p4/undifferentiated-npc-mikro-2.webp",
+        "hintKlinis": "Tumor ganas nasofaring (terkait EBV), sering bermanifestasi massa KGB leher.",
+        "hintMakro": "Lesi di nasofaring (tidak ada foto makro pada praktikum ini).",
+        "hintMikro": "Lembaran sel epitel ganas pucat tanpa diferensiasi kelenjar/skuamosa di tengah latar limfosit ungu tua.",
+        "penjelasan": "Lembaran sel epitel anaplastik pucat tanpa pembentukan tubulus maupun keratin pearl yang dikelilingi limfosit padat adalah ciri khas karsinoma nasofaring tak berdiferensiasi."
+      },
+      "perluDicek": ["Keterangan klinis ditambahkan ringkas dari pengetahuan umum/Robbins karena kosong di sheet."]
+    }
+  ]
+}

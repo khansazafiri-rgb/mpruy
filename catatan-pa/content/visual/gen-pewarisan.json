@@ -1,0 +1,50 @@
+{
+ "id": "gen-pewarisan",
+ "jenis": "banding",
+ "judul": "Pola pewarisan Mendel",
+ "caption": "Ketuk satu baris untuk membandingkan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Contoh resesif dan terkait-X dari Robbins.",
+ "cek": [
+  "dominan",
+  "resesif",
+  "Marfan",
+  "X"
+ ],
+ "baris": [
+  "Aturan",
+  "Contoh",
+  "Risiko pada anak (bila satu orang tua terkena/karier)"
+ ],
+ "panel": [
+  {
+   "judul": "Autosomal dominan",
+   "nada": "bad",
+   "nilai": [
+    "Satu alel mutan sudah cukup",
+    "Marfan, neurofibromatosis 1, hiperkolesterolemia familial",
+    "50%"
+   ]
+  },
+  {
+   "judul": "Autosomal resesif",
+   "nada": "warn",
+   "nilai": [
+    "Perlu dua alel mutan",
+    "Fibrosis kistik, fenilketonuria",
+    "25% bila kedua orang tua karier"
+   ]
+  },
+  {
+   "judul": "Terkait-X resesif",
+   "nada": "info",
+   "nilai": [
+    "Gen pada kromosom X; laki-laki lebih sering sakit",
+    "Hemofilia A, distrofi Duchenne",
+    "Anak laki-laki dari ibu karier: 50%"
+   ]
+  }
+ ]
+}

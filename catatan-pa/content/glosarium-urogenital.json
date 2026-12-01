@@ -1,0 +1,76 @@
+{
+ "istilah": [
+  {
+   "k": "hipospadia",
+   "t": "Hipospadia",
+   "a": "Kelainan kongenital penis tersering (1/300 bayi laki-laki) dengan muara orifisium uretra terletak di permukaan ventral (bawah) penis.",
+   "cari": [
+    "Hipospadia"
+   ]
+  },
+  {
+   "k": "epispadia",
+   "t": "Epispadia",
+   "a": "Kelainan kongenital lebih jarang dengan muara orifisium uretra terletak di permukaan dorsal (atas) penis.",
+   "cari": [
+    "Epispadia"
+   ]
+  },
+  {
+   "k": "bowen-disease",
+   "t": "Bowen disease / Eritroplasia Queyrat",
+   "a": "Karsinoma in situ (displasia berat seluruh ketebalan epitel tanpa invasi stroma) pada penis; Bowen disease di batang penis, eritroplasia Queyrat sebagai plak merah di glans.",
+   "cari": [
+    "Bowen disease / Eritroplasia Queyrat"
+   ]
+  },
+  {
+   "k": "hidrokel",
+   "t": "Hidrokel",
+   "a": "Akumulasi cairan serosa jernih di dalam rongga tunika vaginalis; penyebab non-neoplastik tersering pembesaran skrotum (transiluminasi positif).",
+   "cari": [
+    "Hidrokel"
+   ]
+  },
+  {
+   "k": "kriptorkismus",
+   "t": "Kriptorkismus",
+   "a": "Kegagalan penurunan testis ke skrotum; sering disertai hernia inguinalis dan meningkatkan risiko atrofi, sterilitas, serta kanker testis 4–10×.",
+   "cari": [
+    "Kriptorkismus"
+   ]
+  },
+  {
+   "k": "tinea-kruris",
+   "t": "Tinea kruris",
+   "a": "Infeksi jamur dermatofita superfisial pada lipat paha dan kulit skrotum (plak merah bersisik anular gatal).",
+   "cari": [
+    "Tinea kruris"
+   ]
+  },
+  {
+   "k": "seminoma",
+   "t": "Seminoma",
+   "a": "Tumor sel germinal testis tunggal tersering (30%); makro homogen abu-putih, mikro sitoplasma jernih kaya glikogen dengan infiltrat limfosit, menyebar limfatik.",
+   "cari": [
+    "Seminoma"
+   ]
+  },
+  {
+   "k": "bph",
+   "t": "BPH (Benign Prostatic Hyperplasia)",
+   "a": "Hiperplasia nodular jinak kelenjar dan stroma prostat di zona transisional dan periuretral akibat DHT yang menekan uretra.",
+   "cari": [
+    "BPH"
+   ]
+  },
+  {
+   "k": "skor-gleason",
+   "t": "Skor Gleason",
+   "a": "Sistem derajat histologis adenokarsinoma prostat berdasarkan pola arsitektur diferensiasi kelenjar ganas.",
+   "cari": [
+    "Skor Gleason"
+   ]
+  }
+ ]
+}

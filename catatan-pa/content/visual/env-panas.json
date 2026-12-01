@@ -1,0 +1,42 @@
+{
+ "id": "env-panas",
+ "jenis": "tahap",
+ "judul": "Spektrum cedera akibat panas: dari kram sampai heatstroke",
+ "caption": "Heatstroke adalah kegawatan: termoregulasi gagal dan kulit justru kering.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Pembagian tiga tahap dan ciri heat cramps/exhaustion dari slide K9 (dibaca dari gambar) dan Robbins.",
+ "cek": [
+  "heatstroke",
+  "hipertermia"
+ ],
+ "tahap": [
+  {
+   "label": "Heat cramps",
+   "judul": "Kram panas",
+   "nada": "info",
+   "butir": [
+    "Kram otot setelah berkeringat banyak karena kehilangan elektrolit."
+   ]
+  },
+  {
+   "label": "Heat exhaustion",
+   "judul": "Kelelahan panas",
+   "nada": "warn",
+   "butir": [
+    "Kehilangan cairan: lemas, pusing, berkeringat banyak.",
+    "Suhu tubuh belum sangat tinggi; kesadaran masih baik."
+   ]
+  },
+  {
+   "label": "Heatstroke",
+   "judul": "Heatstroke (gawat)",
+   "nada": "bad",
+   "butir": [
+    "**Termoregulasi gagal**: suhu sangat tinggi.",
+    "**Kulit kering dan panas**, kesadaran terganggu, bisa pingsan mendadak."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "infark",
+ "judul": "Penyakit jantung iskemik dan infark miokard (evolusi jaringan)",
+ "slides": [
+  75,
+  77,
+  78,
+  79,
+  80,
+  81
+ ],
+ "soal": [
+  374
+ ],
+ "pemicu": "Ketika arteri koroner tersumbat total oleh trombus, bagaimana perubahan otot jantung dari jam pertama, hari ke-3, hingga satu bulan setelah serangan?",
+ "dariNol": "Jantung adalah organ aerobik yang sangat bergantung pada fosforilasi oksidatif. **Penyakit jantung iskemik (*Ischemic Heart Disease* / IHD)** terjadi akibat ketidakseimbangan antara kebutuhan oksigen miokard dan pasokan darah beroksigen—paling sering akibat **aterosklerosis arteri koroner** (*coronary artery disease* / CAD). Empat sindrom klinisnya (slide 77): **(1) Angina pektoris** (nyeri dada tanpa kematian sel), **(2) Infark miokard akut (MI)**, **(3) IHD kronis**, dan **(4) Kematian jantung mendadak (*Sudden Cardiac Death*)**.",
+ "standar": "**Infark miokard (serangan jantung)** adalah **nekrosis otot jantung akibat iskemia**, paling sering dipicu **trombosis akut arteri koroner di atas plak aterosklerosis yang ruptur/terganggu**. Karena kardiomiosit adalah sel permanen (*permanent tissue*) yang tidak dapat beregenerasi, otot jantung yang mati akhirnya digantikan oleh **jaringan fibrosis (parut kolagen)**!\n{{tabel:0}}\n{{img:s80}}\n{{img:s81}}\n{{kotak:0}}\n{{viz:ht-infark-waktu}}\n",
+ "ringkas": [
+  "IHD = ketidakseimbangan suplai/kebutuhan O2 akibat aterosklerosis koroner; MI akut = trombosis koroner di atas plak ruptur.",
+  "Jam jaringan MI: 12–24 jam nekrosis koagulatif → 1–3 hari neutrofil → 3–7 hari makrofag (risiko ruptur tertinggi) → 1–2 minggu mulai fibrosis → ≥1–2 bulan = parut kolagen (fibrosis)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#374**: gambaran histopatologis area otot jantung yang terkena infark **setelah 1 bulan** → **Jaringan fibrosis (parut kolagen)** (bukan nekrosis koagulatif akut lagi, dan bukan regenerasi otot jantung baru karena kardiomiosit bersifat permanen!)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Evolusi morfologi infark miokard (*The Tissue Clock*, slide 81 ⚠️ dibaca dari gambar)",
+   "kolom": [
+    "Waktu pasca-infark",
+    "Gambaran makroskopis",
+    "Gambaran mikroskopis & catatan klinis"
+   ],
+   "baris": [
+    [
+     "**0–12 jam**",
+     "Belum tampak kelainan jelas",
+     "Belum jelas (serat bergelombang / *early wavy fibers*)"
+    ],
+    [
+     "**12–24 jam**",
+     "Bercak gelap/pucat samar",
+     "**Nekrosis koagulatif** mulai jelas, *contraction bands*"
+    ],
+    [
+     "**1–3 hari**",
+     "Pucat kekuningan (*pale tan*)",
+     "**Infiltrasi neutrofil masif** (*heavy neutrophil infiltration*)"
+    ],
+    [
+     "**3–7 hari**",
+     "Pusat kuning lunak (*yellow, soft center*)",
+     "**Makrofag** membersihkan debris nekrotik; **risiko ruptur dinding paling tinggi!**"
+    ],
+    [
+     "**1–2 minggu**",
+     "Merah-abu, mulai padat",
+     "**Fibrosis mulai terbentuk** (jaringan granulasi → kolagen)"
+    ],
+    [
+     "**>1–2 bulan**",
+     "**Parut putih padat (*white scar*)**",
+     "**Jaringan fibrosis (parut kolagen padat)** menggantikan otot jantung permanen"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa risiko ruptur dinding jantung paling tinggi pada hari ke-3 hingga ke-7 pasca-infark miokard?",
+   "jawab": "Karena pada fase itu jaringan otot mati sudah melunak dan dibersihkan oleh makrofag, sementara jaringan parut kolagen yang kuat belum terbentuk."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Gambaran histopatologis miokardium 1 bulan setelah infark miokard",
+   "belakang": "Jaringan fibrosis (parut kolagen padat), karena kardiomiosit adalah sel permanen yang tidak beregenerasi."
+  }
+ ],
+ "istilah": [
+  "infark-miokard"
+ ],
+ "tautan": [
+  "cell-injury#nekrosis",
+  "tissue-repair#jaringan-ikat"
+ ],
+ "perluDicek": [
+  "Rincian jam jaringan infark miokard (The Tissue Clock, slide 81) dibaca dari gambar slide."
+ ],
+ "visual": [
+  {
+   "id": "ht-infark-waktu",
+   "tipe": "spec",
+   "file": "content/visual/ht-infark-waktu.json"
+  }
+ ]
+}

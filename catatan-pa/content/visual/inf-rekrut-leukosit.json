@@ -1,0 +1,48 @@
+{
+ "id": "inf-rekrut-leukosit",
+ "jenis": "alur",
+ "judul": "Perekrutan leukosit: dari tengah pembuluh ke lokasi jejas",
+ "caption": "Ketuk kartu untuk rincian. Urutan ini adalah dasar banyak soal: rolling = selektin, adhesi kuat = integrin.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "",
+ "cek": [
+  "selektin",
+  "integrin",
+  "diapedesis",
+  "kemotaksis"
+ ],
+ "langkah": [
+  {
+   "t": "Marginasi",
+   "d": "Aliran darah melambat sehingga leukosit bergeser ke tepi dinding pembuluh.",
+   "nada": "info"
+  },
+  {
+   "t": "Rolling (menggelinding)",
+   "d": "Ikatan lemah dan sesaat oleh **selektin**.",
+   "nada": "info"
+  },
+  {
+   "t": "Adhesi kuat",
+   "d": "Ikatan kokoh oleh **integrin**: leukosit berhenti menempel.",
+   "nada": "info"
+  },
+  {
+   "t": "Transmigrasi (diapedesis)",
+   "d": "Leukosit menembus celah antar-sel endotel keluar ke jaringan.",
+   "nada": "warn"
+  },
+  {
+   "t": "Kemotaksis",
+   "d": "Bergerak mengikuti sinyal kimia (C5a, LTB4) menuju sumber jejas.",
+   "nada": "warn"
+  },
+  {
+   "t": "Fagositosis dan pembunuhan mikroba",
+   "d": "Memakan mikroba lalu membunuhnya dengan **ROS**, NO, dan enzim lisosom.",
+   "nada": "good"
+  }
+ ]
+}

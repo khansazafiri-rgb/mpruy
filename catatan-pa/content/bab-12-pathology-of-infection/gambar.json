@@ -1,0 +1,79 @@
+{
+ "s8": {
+  "slide": 8,
+  "clip": null,
+  "alt": "Struktur dasar virus: genom asam nukleat (DNA/RNA), kapsid protein, dan selubung lipid",
+  "caption": "Struktur dasar virus: genom asam nukleat (DNA/RNA), kapsid protein, dan selubung lipid",
+  "lihat": "Virus adalah parasit obligat intraseluler yang sepenuhnya bergantung pada mesin metabolisme sel inang."
+ },
+ "s11": {
+  "slide": 11,
+  "clip": null,
+  "alt": "Perbandingan dinding sel bakteri Gram positif (peptidoglikan tebal ungu) vs Gram negatif (peptidoglikan tipis + outer membrane merah muda)",
+  "caption": "Perbandingan dinding sel bakteri Gram positif (peptidoglikan tebal ungu) vs Gram negatif (peptidoglikan tipis + outer membrane merah muda)",
+  "lihat": "Keberadaan outer membrane pada Gram negatif adalah lokasi endotoksin LPS."
+ },
+ "s15": {
+  "slide": 15,
+  "clip": null,
+  "alt": "Protozoa utama: Trichomonas vaginalis (saluran genital) dan Entamoeba histolytica (saluran cerna)",
+  "caption": "Protozoa utama: Trichomonas vaginalis (saluran genital) dan Entamoeba histolytica (saluran cerna)",
+  "lihat": "Protozoa adalah organisme eukariotik bersel tunggal."
+ },
+ "s20": {
+  "slide": 20,
+  "clip": null,
+  "alt": "Mekanisme prion: protein salah lipat PrPSc memaksa PrPC normal berubah bentuk lalu menggumpal merusak jaringan otak",
+  "caption": "Mekanisme prion: protein salah lipat PrPSc memaksa PrPC normal berubah bentuk lalu menggumpal merusak jaringan otak",
+  "lihat": "Prion tidak mengandung DNA maupun RNA dan kebal terhadap sterilisasi standar."
+ },
+ "s31": {
+  "slide": 31,
+  "clip": null,
+  "alt": "Endotoksin (LPS) pada membran luar bakteri Gram negatif: Lipid A mengikat CD14 dan TLR4 memicu badai sitokin/inflamasi",
+  "caption": "Endotoksin (LPS) pada membran luar bakteri Gram negatif: Lipid A mengikat CD14 dan TLR4 memicu badai sitokin/inflamasi",
+  "lihat": "LPS adalah pemicu utama syok septik pada infeksi bakteri Gram negatif."
+ },
+ "s32": {
+  "slide": 32,
+  "clip": null,
+  "alt": "Eksotoksin bakteri: enzim litik/toksin eksfoliatif S. aureus (kiri) dan mekanisme toksin A-B (kanan)",
+  "caption": "Eksotoksin bakteri: enzim litik/toksin eksfoliatif S. aureus (kiri) dan mekanisme toksin A-B (kanan)",
+  "lihat": "Komponen B mengantar komponen A yang aktif secara enzimatik masuk ke sitoplasma sel target."
+ },
+ "s35": {
+  "slide": 35,
+  "clip": null,
+  "alt": "Radang granulomatosa pada tuberkulosis: granuloma epiteloid dengan sel datia Langhans dan nekrosis kaseosa",
+  "caption": "Radang granulomatosa pada tuberkulosis: granuloma epiteloid dengan sel datia Langhans dan nekrosis kaseosa",
+  "lihat": "Pola khas terhadap patogen intraseluler yang sulit dieradikasi seperti M. tuberculosis."
+ },
+ "s37": {
+  "slide": 37,
+  "clip": null,
+  "alt": "Reaksi sitopatik-sitoproliferatif akibat HPV: koilositosis (halo perinuklear jernih) dan pertumbuhan massa verukosa",
+  "caption": "Reaksi sitopatik-sitoproliferatif akibat HPV: koilositosis (halo perinuklear jernih) dan pertumbuhan massa verukosa",
+  "lihat": "Koilosit adalah petanda histologis klasik infeksi HPV pada epitel skuamosa."
+ },
+ "s41": {
+  "slide": 41,
+  "clip": null,
+  "alt": "Transformasi keganasan akibat infeksi kronis: limfoma Burkitt terkait EBV (protein LMP mencegah apoptosis limfosit B)",
+  "caption": "Transformasi keganasan akibat infeksi kronis: limfoma Burkitt terkait EBV (protein LMP mencegah apoptosis limfosit B)",
+  "lihat": "Sekitar 15–20% kanker manusia berkaitan dengan infeksi kronis (HBV, HCV, HPV, EBV, H. pylori)."
+ },
+ "s47": {
+  "slide": 47,
+  "clip": null,
+  "alt": "Perbandingan teknik molekuler PCR/RT-PCR dan Next-Generation Sequencing (NGS) untuk deteksi genetik patogen",
+  "caption": "Perbandingan teknik molekuler PCR/RT-PCR dan Next-Generation Sequencing (NGS) untuk deteksi genetik patogen",
+  "lihat": "RT-PCR mengubah RNA virus menjadi DNA terlebih dahulu sebelum diamplifikasi."
+ },
+ "s50": {
+  "slide": 50,
+  "clip": null,
+  "alt": "Sumber zoonosis lintas spesies (hewan ke manusia) sebagai salah satu pendorong utama emerging infectious diseases seperti COVID-19",
+  "caption": "Sumber zoonosis lintas spesies (hewan ke manusia) sebagai salah satu pendorong utama emerging infectious diseases seperti COVID-19",
+  "lihat": "Perubahan ekologi dan interaksi manusia-hewan memicu lompatan patogen antarspesies."
+ }
+}

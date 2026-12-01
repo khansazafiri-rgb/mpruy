@@ -1,0 +1,94 @@
+{
+ "id": "kehamilan-gtd",
+ "judul": "Penyakit kehamilan: plasenta, eklampsia, mola hidatidosa, dan koriokarsinoma",
+ "slides": [
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43
+ ],
+ "soal": [
+  368,
+  369,
+  370
+ ],
+ "pemicu": "Bagaimana kesalahan pembuahan bisa membuat vili plasenta membengkak seperti rangkaian buah anggur (\"hamil anggur\"), dan kapan ia berubah menjadi kanker trofoblas yang agresif?",
+ "dariNol": "Kehamilan dapat mengalami gangguan infeksi plasenta, kelainan letak/perlekatan plasenta, disfungsi endotel vaskular sistemik (**preeklampsia / eklampsia**), hingga proliferasi abnormal jaringan trofoblas (**Gestational Trophoblastic Disease / GTD**).",
+ "standar": "### Gangguan plasenta dan Eklampsia (slide 33–39)\n- **Korioamnionitis**: infeksi selaput ketuban, tersering **asendens bakteri dari jalan lahir** (lebih jarang hematogen/transplasental); cairan ketuban keruh purulen, histologi penuh sel radang.\n- **Plasenta previa**: implantasi plasenta abnormal menutupi ostium uteri (parsial atau total).\n- **PAS (*Placenta Accreta Spectrum*)**: tidak adanya desidua (parsial/komplit) sehingga vili plasenta melekat langsung ke miometrium (**accreta** menempel, **increta** menembus otot, **percreta** menembus serosa) → gagal lepas saat lahir → **perdarahan pascapersalinan masif**. Faktor predisposisi utama: **plasenta previa (hingga 60%)** dan **riwayat seksio sesarea**.\n- **Preeklampsia / Eklampsia**: sindrom sistemik akibat **disfungsi endotel maternal luas** (dipicu vaskulatur plasenta abnormal, ketidakseimbangan faktor angiogenik/antiangiogenik, kelainan koagulasi) → **hipertensi, edema, dan proteinuria** (eklampsia bila disertai kejang).\n{{img:s36}}\n### Gestational Trophoblastic Disease (GTD): Mola Hidatidosa & Koriokarsinoma (slide 40–43)\nGTD mencakup spektrum tumor dan lesi mirip tumor dengan proliferasi trofoblas: **mola hidatidosa**, **mola invasif**, **koriokarsinoma (*choriocarcinoma*)**, dan *placental site trophoblastic tumor*.\n- **Mola hidatidosa (\"hamil anggur\")**: ovum terbuahi yang tidak viabel membuat jaringan plasenta membengkak seperti **gelembung buah anggur** → **ukuran uterus lebih besar dari usia kehamilan**, perdarahan pervaginam, USG menunjukkan gambaran khas ***\"snowstorm appearance\"***, dan kadar **β-hCG meningkat sangat tinggi** melebihi kehamilan normal.\n{{tabel:0}}\n- **Koriokarsinoma (*Choriocarcinoma*)** (⚠️ rincian klinis dari soal #370 / Robbins): **keganasan trofoblas yang sangat agresif** (tanpa vili korialis) dengan **potensi metastasis hematogen sangat tinggi, terutama ke paru** (juga vagina, otak, hati), namun sangat responsif terhadap kemoterapi.\n{{img:s41}}\n{{img:s43}}\n{{kotak:0}}\n{{viz:fem-gtd}}\n",
+ "ringkas": [
+  "PAS (accreta/increta/percreta): tidak ada desidua → plasenta menempel ke miometrium (risiko: plasenta previa & riwayat SC). Eklampsia: disfungsi endotel → hipertensi, edema, proteinuria.",
+  "Mola hidatidosa: uterus > usia kehamilan, USG snowstorm appearance, gelembung anggur, β-hCG ↑↑; Komplit (DNA paternal saja, tanpa janin, 2% ganas) vs Parsial (triploid).",
+  "Choriocarcinoma: keganasan trofoblas agresif dengan metastasis hematogen tinggi (terutama ke paru)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal langsung di sini: **#368** (uterus lebih besar dari usia kehamilan + USG *snowstorm appearance* + kuretase gelembung seperti anggur → **Mola hidatidosa**), **#369** (hormon yang meningkat sangat tinggi pada mola hidatidosa → **Beta-hCG**), dan **#370** (GTD ganas agresif dengan metastasis hematogen tinggi terutama ke paru → **Choriocarcinoma**)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan mola parsial vs mola komplit (slide 42–43)",
+   "kolom": [
+    "Aspek",
+    "Mola Parsial (*Partial Mole*)",
+    "Mola Komplit (*Complete Mole*)"
+   ],
+   "baris": [
+    [
+     "Genetik & pembuahan",
+     "Ovum normal dibuahi 2 sperma (atau 1 sperma duplikasi) → **triploid** (DNA maternal + paternal); kadang ada bagian janin abnormal",
+     "Ovum kosong dibuahi 1–2 sperma → **hanya DNA paternal**, **tidak ada jaringan janin**"
+    ],
+    [
+     "Histopatologi",
+     "Perubahan hidropik vili edematosa, **2 populasi vili (besar & kecil)**",
+     "Perubahan hidropik edematosa luas, **vili besar-besar**"
+    ],
+    [
+     "Risiko mola invasif / ganas",
+     "2% jadi mola invasif; keganasan **jarang**",
+     "**10%** jadi mola invasif; **2%** jadi ganas (**koriokarsinoma**); **β-hCG sangat tinggi**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan genetik dan risiko keganasan antara mola parsial dan mola komplit?",
+   "jawab": "Mola parsial bersifat triploid (DNA maternal + paternal, kadang ada bagian janin, keganasan jarang); mola komplit hanya memiliki DNA paternal tanpa janin dengan risiko 10% mola invasif dan 2% koriokarsinoma."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Gambaran USG dan hormon khas pada mola hidatidosa",
+   "belakang": "USG: snowstorm appearance; Hormon: Beta-hCG meningkat sangat tinggi jauh melebihi kehamilan normal."
+  }
+ ],
+ "istilah": [
+  "mola-hidatidosa",
+  "koriokarsinoma"
+ ],
+ "tautan": [
+  "neoplasia",
+  "hemodynamic"
+ ],
+ "perluDicek": [
+  "Detail agresivitas dan metastasis hematogen ke paru pada choriocarcinoma (soal #370) berasal dari soal tabulasi/Robbins; slide 40 K20 hanya mencantumkannya dalam daftar GTD."
+ ],
+ "visual": [
+  {
+   "id": "fem-gtd",
+   "tipe": "spec",
+   "file": "content/visual/fem-gtd.json"
+  }
+ ]
+}

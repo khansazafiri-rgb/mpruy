@@ -1,0 +1,50 @@
+{
+ "id": "neo-metastasis",
+ "jenis": "alur",
+ "judul": "Cara kanker menyebar (metastasis)",
+ "caption": "Ketuk kartu untuk rincian. Tiap langkah adalah ‘rintangan’ yang harus dilewati sel tumor.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Rincian molekuler (adhesi, protease) dari Robbins.",
+ "cek": [
+  "metastasis",
+  "invasi"
+ ],
+ "langkah": [
+  {
+   "t": "Invasi lokal",
+   "d": "Sel tumor menembus membran basal dan jaringan ikat sekitar.",
+   "nada": "warn"
+  },
+  {
+   "t": "Masuk pembuluh (intravasasi)",
+   "d": "Sel masuk ke pembuluh limfe atau darah.",
+   "nada": "warn"
+  },
+  {
+   "cabang": [
+    {
+     "t": "Jalur limfatik",
+     "d": "Khas **karsinoma**: ke kelenjar getah bening regional.",
+     "nada": "info"
+    },
+    {
+     "t": "Jalur hematogen",
+     "d": "Khas **sarkoma**; juga karsinoma sel ginjal lewat vena renalis.",
+     "nada": "info"
+    }
+   ]
+  },
+  {
+   "t": "Keluar pembuluh (ekstravasasi)",
+   "d": "Menempel dan keluar di organ yang jauh.",
+   "nada": "warn"
+  },
+  {
+   "t": "Tumbuh di organ baru",
+   "d": "Mis. nodul multipel di paru (*cannonball*) atau metastasis di otak.",
+   "nada": "bad"
+  }
+ ]
+}

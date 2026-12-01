@@ -1,0 +1,27 @@
+{
+ "id": "skin",
+ "no": 23,
+ "judul": "Skin Pathology",
+ "judulId": "Patologi Kulit",
+ "sumberPpt": "K24_Skin Pathology.pdf",
+ "kolomSoal": "Skin Pathology",
+ "pembuka": {
+  "pertanyaan": "Tiga pasien sama-sama datang dengan lepuh (bula) di kulit. Pada pasien pertama lepuh sangat tipis tepat di bawah lapisan tanduk; pada pasien kedua lepuh rapuh di dalam epidermis disertai erosi mulut; pada pasien ketiga bula tegang besar di bawah epidermis. Mengapa \"kedalaman\" lepuh di bawah mikroskop langsung membedakan penyakit dan terapinya?",
+  "jawabanDiBagian": "lepuh-imun-genodermatosis"
+ },
+ "urutan": [
+  "lesi-pigmen-melanoma",
+  "tumor-epidermis-dermis",
+  "infeksi-kulit",
+  "dermatosis-radang",
+  "lepuh-imun-genodermatosis"
+ ],
+ "slideTotal": 70,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "daftar topik",
+  "70": "penutup"
+ },
+ "peta": null,
+ "ppt": "K24_Skin Pathology.pdf"
+}

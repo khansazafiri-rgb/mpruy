@@ -1,0 +1,449 @@
+{
+ "bab": "environmental-disease",
+ "judul": "Environmental Disease",
+ "jumlah": 19,
+ "soal": [
+  {
+   "id": "environmental-disease-180",
+   "bab": "environmental-disease",
+   "nomorAsli": 180,
+   "subtopik": "logam-berat",
+   "stem": "Xeno mengalami gangguan penglihatan, ataksia, dan parestesia setelah sering mengonsumsi ikan laut berukuran besar seperti tuna dan swordfish. Logam berat yang paling mungkin menyebabkan keracunan pada Xeno adalah...",
+   "opsi": {
+    "A": "Arsenik organik",
+    "B": "Timbal",
+    "C": "Methyl merkuri",
+    "D": "Besi",
+    "E": "Kadmium"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Konsumsi ikan laut predator besar yang terakumulasi methyl merkuri menyebabkan neurotoksisitas khas berupa gangguan penglihatan, ataksia, dan parestesia (penyakit Minamata).",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#logam-berat"
+  },
+  {
+   "id": "environmental-disease-181",
+   "bab": "environmental-disease",
+   "nomorAsli": 181,
+   "subtopik": "logam-berat",
+   "stem": "Terjadi peningkatan kasus bayi lahir dengan ensefalopati dan cerebral palsy (Zizi) di daerah pesisir yang baru dibuka pertambangan batu bara, di mana para ibu sering mengonsumsi ikan tangkapan perairan setempat. Logam berat yang mencemari perairan tersebut adalah...",
+   "opsi": {
+    "A": "Methyl mercury",
+    "B": "Kadmium",
+    "C": "Timbal",
+    "D": "Arsen",
+    "E": "Berilium"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Methyl mercury dari limbah pencemaran dapat menembus plasenta dan terakumulasi di ikan sehingga memicu ensefalopati berat serta cerebral palsy kongenital pada bayi.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#logam-berat",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "environmental-disease-182",
+   "bab": "environmental-disease",
+   "nomorAsli": 182,
+   "subtopik": "logam-berat",
+   "stem": "Xeno (45 tahun) bekerja sebagai pelebur baterai selama 12 tahun. Ia datang dengan keluhan mudah lelah, nyeri perut kolik, dan neuropati perifer berupa wrist drop. Pemeriksaan darah menunjukkan anemia mikrositik hipokromik dengan basophilic stippling. Zat penyebab keluhan Xeno adalah...",
+   "opsi": {
+    "A": "Arsen",
+    "B": "Merkuri",
+    "C": "Timbal (Plumbum)",
+    "D": "Kadmium",
+    "E": "Ozon"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Paparan kronis timbal (plumbum) pada pekerja baterai memicu anemia mikrositik hipokromik dengan basophilic stippling, kolik abdomen, dan neuropati motorik wrist drop.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#logam-berat",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "environmental-disease-183",
+   "bab": "environmental-disease",
+   "nomorAsli": 183,
+   "subtopik": "logam-berat",
+   "stem": "Temuan hematologis berupa anemia mikrositik hipokromik disertai gambaran basophilic stippling (bintik-bintik biru pada eritrosit) secara khas dijumpai pada keracunan...",
+   "opsi": {
+    "A": "Kadmium",
+    "B": "Merkuri (air raksa)",
+    "C": "Arsen",
+    "D": "Karbon monoksida",
+    "E": "Plumbum (Timbal)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Timbal (plumbum) menghambat enzim sintesis heme (ALA dehidratase dan ferokelatase) serta pirimidin 5'-nukleotidase (penyebab basophilic stippling) sehingga menimbulkan anemia mikrositik hipokromik dengan basophilic stippling.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#logam-berat",
+   "qc": {
+    "pembahasanDikoreksi": "‘ribonuklease’ → ‘pirimidin 5'-nukleotidase (penyebab basophilic stippling)’"
+   }
+  },
+  {
+   "id": "environmental-disease-184",
+   "bab": "environmental-disease",
+   "nomorAsli": 184,
+   "subtopik": "logam-berat",
+   "stem": "Senyawa toksik lingkungan yang dapat menyebabkan penurunan kapasitas intelektual, gangguan pendengaran, gangguan pertumbuhan, serta hiperaktivitas pada keracunan subklinis anak dengan kadar darah < 10 mikrogram/dL adalah...",
+   "opsi": {
+    "A": "Kadmium",
+    "B": "Karbon monoksida",
+    "C": "Timbal (Timah hitam)",
+    "D": "Merkuri",
+    "E": "Arsen"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Keracunan subklinis timbal (timah hitam) pada anak bahkan pada kadar darah rendah (<10 mikrogram/dL) menyebabkan penurunan IQ, gangguan pendengaran, pertumbuhan, dan hiperaktivitas.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#logam-berat"
+  },
+  {
+   "id": "environmental-disease-185",
+   "bab": "environmental-disease",
+   "nomorAsli": 185,
+   "subtopik": "pengantar-polusi",
+   "stem": "Nava (28 tahun) tinggal di kawasan perkotaan padat lalu lintas dan mengeluh batuk kronis, mengi (wheezing), serta sesak napas saat beraktivitas akibat peradangan saluran napas kecil dan eksaserbasi asma. Polutan udara utama yang paling memperburuk kondisi Nava adalah...",
+   "opsi": {
+    "A": "Nitrogen oksida (NOx)",
+    "B": "Ozon (O3)",
+    "C": "Karbon monoksida (CO)",
+    "D": "Partikulat halus (PM2.5)",
+    "E": "Sulfur trioksida (SO3)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Partikulat halus (PM2.5) dari emisi lalu lintas berukuran <2,5 µm sehingga menembus saluran napas kecil dan alveoli, memicu inflamasi kronis serta eksaserbasi asma.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#pengantar-polusi"
+  },
+  {
+   "id": "environmental-disease-186",
+   "bab": "environmental-disease",
+   "nomorAsli": 186,
+   "subtopik": "agen-fisik",
+   "stem": "Xeno (52 tahun), seorang pekerja lapangan di bawah terik matahari, tiba-tiba pingsan dengan suhu tubuh sangat tinggi, kulit kering dan panas, serta gangguan kesadaran akibat kegagalan termoregulasi. Kondisi yang dialami Xeno adalah...",
+   "opsi": {
+    "A": "Heatstroke",
+    "B": "Heat cramps",
+    "C": "Hipotermia sistemik",
+    "D": "Syok anafilaktik",
+    "E": "Frostbite"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Heatstroke ditandai kegagalan termoregulasi akibat paparan panas berlebih, menimbulkan hipertermia berat, kulit panas dan kering akibat berhentinya keringat, serta gangguan kesadaran.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#agen-fisik"
+  },
+  {
+   "id": "environmental-disease-187",
+   "bab": "environmental-disease",
+   "nomorAsli": 187,
+   "subtopik": "rokok-alkohol-obat",
+   "stem": "Xeno (42 tahun), seorang pekerja industri kimia, mengalami paparan benzena kronis. Hasil pemeriksaan darah lengkap menunjukkan pansitopenia berat. Kelainan patologis yang dialami Xeno adalah...",
+   "opsi": {
+    "A": "Depresi sumsum tulang (anemia aplastik)",
+    "B": "Polisitemia vera",
+    "C": "Trombositosis esensial",
+    "D": "Hemolisis intravaskular akut",
+    "E": "Hiperplasia mieloid reaktif"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Paparan benzena kronis bersifat mielotoksik yang menekan hemopoiesis di sumsum tulang sehingga menimbulkan anemia aplastik (pansitopenia) dan meningkatkan risiko leukemia mieloid akut.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#rokok-alkohol-obat"
+  },
+  {
+   "id": "environmental-disease-188",
+   "bab": "environmental-disease",
+   "nomorAsli": 188,
+   "subtopik": "pengantar-polusi",
+   "stem": "Xeno ditemukan tidak sadar di dalam garasi tertutup yang berisi mobil menyala dengan warna kulit dan mukosa tampak merah cerah (cherry-red) akibat pembentukan HbCO. Mekanisme toksisitas utama HbCO adalah...",
+   "opsi": {
+    "A": "CO berikatan dengan hemoglobin jauh lebih kuat daripada oksigen dan menghambat pelepasan oksigen ke jaringan",
+    "B": "CO memicu lisis langsung membran eritrosit di kapiler paru",
+    "C": "CO menghambat sintesis enzim karbonik anhidrase di ginjal",
+    "D": "CO menyebabkan vasokonstriksi koroner masif secara langsung",
+    "E": "CO mengoksidasi zat besi fero menjadi methemoglobin"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Karbon monoksida berikatan dengan hemoglobin sekitar 200 kali lebih kuat daripada oksigen membentuk HbCO, sehingga menghambat pengikatan serta pelepasan oksigen ke jaringan.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#pengantar-polusi",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "environmental-disease-189",
+   "bab": "environmental-disease",
+   "nomorAsli": 189,
+   "subtopik": "pengantar-polusi",
+   "stem": "Bahan kimia beracun yang bersifat tidak berwarna, tidak berbau, tidak berasa, dan tidak mengiritasi, namun jika terhirup dapat menyebabkan kematian diawali rasa lemas dengan kulit serta membran mukosa tampak kemerahan (cherry-red color) adalah...",
+   "opsi": {
+    "A": "Timah",
+    "B": "Jelaga",
+    "C": "Ozon",
+    "D": "Karbon monoksida",
+    "E": "Kadmium"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Karbon monoksida merupakan gas tidak berwarna, tidak berbau, dan tidak mengiritasi yang membentuk karboksihemoglobin, memberikan warna khas merah cerah (cherry-red) pada kulit dan mukosa.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#pengantar-polusi",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "environmental-disease-190",
+   "bab": "environmental-disease",
+   "nomorAsli": 190,
+   "subtopik": "rokok-alkohol-obat",
+   "stem": "Bahan kimia karsinogenik (pemicu kanker) yang terdapat pada asap rokok adalah berikut ini, KECUALI...",
+   "opsi": {
+    "A": "Polycyclic aromatic hydrocarbon (PAH)",
+    "B": "Nitrosamin",
+    "C": "Benzopyrene",
+    "D": "Tar",
+    "E": "Fenol"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "PAH, nitrosamin, benzopyrene, dan tar adalah karsinogen utama dalam asap rokok, sedangkan fenol lebih berperan sebagai iritan saluran napas dan promotor tumor, bukan karsinogen inisiator.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#rokok-alkohol-obat",
+   "qc": {
+    "catatan": "Fenol di asap rokok umumnya dikelompokkan sebagai tumor promoter/ko-karsinogen, bukan karsinogen inisiator; ‘KECUALI’ benar dalam pengertian itu."
+   }
+  },
+  {
+   "id": "environmental-disease-191",
+   "bab": "environmental-disease",
+   "nomorAsli": 191,
+   "subtopik": "rokok-alkohol-obat",
+   "stem": "Di antara komponen asap rokok di bawah ini, senyawa kimia yang terbukti kuat bersifat karsinogenik adalah...",
+   "opsi": {
+    "A": "Oksida nitrogen",
+    "B": "Benzopyrene",
+    "C": "Nikotin",
+    "D": "Karbon dioksida",
+    "E": "Karbon monoksida"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Benzopyrene adalah senyawa polycyclic aromatic hydrocarbon (PAH) dalam asap rokok yang terbukti kuat bersifat karsinogenik dengan membentuk DNA adduct pemicu mutasi.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#rokok-alkohol-obat"
+  },
+  {
+   "id": "environmental-disease-192",
+   "bab": "environmental-disease",
+   "nomorAsli": 192,
+   "subtopik": "rokok-alkohol-obat",
+   "stem": "Wernicke encephalopathy yang ditandai bercak-bercak perdarahan pada corpus mammillare otak akibat defisiensi vitamin B1 (tiamin) merupakan komplikasi klasik dari konsumsi...",
+   "opsi": {
+    "A": "Heroin",
+    "B": "Marijuana",
+    "C": "Alkohol kronis",
+    "D": "Kokain",
+    "E": "Asetaminofen"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Konsumsi alkohol kronis mengganggu asupan dan absorpsi tiamin (vitamin B1), memicu ensefalopati Wernicke dengan lesi perdarahan khas pada corpus mammillare dan batang otak.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#rokok-alkohol-obat"
+  },
+  {
+   "id": "environmental-disease-193",
+   "bab": "environmental-disease",
+   "nomorAsli": 193,
+   "subtopik": "pneumokoniosis-industri",
+   "stem": "Paparan debu mineral kerja yang secara khas menyebabkan efusi pleura, adhesi pleura, serta plak fibrokalsifikasi pada pleura adalah...",
+   "opsi": {
+    "A": "Asbestosis",
+    "B": "Besi (siderosis)",
+    "C": "Karbon (antrakosis)",
+    "D": "Silika",
+    "E": "Kadmium"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Paparan asbes (asbestosis) secara khas menimbulkan efusi pleura, adhesi pleura, serta plak fibrokalsifikasi pada pleura parietalis dan diafragma.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#pneumokoniosis-industri"
+  },
+  {
+   "id": "environmental-disease-194",
+   "bab": "environmental-disease",
+   "nomorAsli": 194,
+   "subtopik": "pneumokoniosis-industri",
+   "stem": "Xeno, seorang pekerja pabrik dan pertambangan, mengeluh sesak napas progresif. Pemeriksaan radiologi toraks menunjukkan nodul-nodul fibrotik pada lobus superior paru disertai gambaran eggshell calcification pada KGB hilus. Zat inhalasi penyebab kelainan tersebut adalah...",
+   "opsi": {
+    "A": "Silika",
+    "B": "Kadmium",
+    "C": "Asbes",
+    "D": "Batu bara",
+    "E": "Berilium"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Silikosis akibat inhalasi debu silika kristalin khas membentuk nodul kolagen fibrotik terutama di lobus superior paru disertai gambaran eggshell calcification pada KGB hilus.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#pneumokoniosis-industri"
+  },
+  {
+   "id": "environmental-disease-195",
+   "bab": "environmental-disease",
+   "nomorAsli": 195,
+   "subtopik": "logam-berat",
+   "stem": "Bahan toksik lingkungan yang larut dalam air, tidak berwarna, tidak berasa, dan tidak berbau sehingga sering mencemari air minum tanpa disadari adalah...",
+   "opsi": {
+    "A": "Arsenik",
+    "B": "Sianida",
+    "C": "Merkuri metalik",
+    "D": "Timbal",
+    "E": "Kadmium"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Arsenik anorganik larut dalam air, tidak berwarna, tidak berbau, dan tidak berasa sehingga sering mencemari air tanah atau air minum tanpa disadari.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#logam-berat"
+  },
+  {
+   "id": "environmental-disease-196",
+   "bab": "environmental-disease",
+   "nomorAsli": 196,
+   "subtopik": "logam-berat",
+   "stem": "Di suatu daerah dekat pertambangan, banyak penduduk (termasuk Nava) mengalami hiperkeratosis dan keratoma pada telapak tangan serta kaki. Analisis air sumur warga menemukan kadar logam berat melebihi ambang batas WHO. Logam berat pencemar tersebut adalah...",
+   "opsi": {
+    "A": "Arsen",
+    "B": "Berilium",
+    "C": "Kadmium",
+    "D": "Timbal",
+    "E": "Merkuri"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Keracunan arsenik kronis melalui air minum tercemar khas menimbulkan kelainan kulit berupa hiperpigmentasi dan hiperkeratosis/keratoma pada telapak tangan serta kaki.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#logam-berat"
+  },
+  {
+   "id": "environmental-disease-197",
+   "bab": "environmental-disease",
+   "nomorAsli": 197,
+   "subtopik": "rokok-alkohol-obat",
+   "stem": "Nava menderita kanker serviks stadium IV dan menjalani kemoterapi dengan keluhan mual muntah hebat. Dokter meresepkan obat antiemetik simptomatik yang diketahui dapat menimbulkan efek samping ketergantungan/candu. Bahan yang dimaksud adalah...",
+   "opsi": {
+    "A": "Heroin",
+    "B": "Kokain",
+    "C": "Metamfetamin",
+    "D": "Ganja (kanabinoid)",
+    "E": "Barbiturat"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Ganja (kanabinoid) dimanfaatkan secara medis sebagai antiemetik untuk mengatasi mual muntah berat akibat kemoterapi, namun memiliki risiko penyalahgunaan dan ketergantungan.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#rokok-alkohol-obat"
+  },
+  {
+   "id": "environmental-disease-198",
+   "bab": "environmental-disease",
+   "nomorAsli": 198,
+   "subtopik": "rokok-alkohol-obat",
+   "stem": "Penyalahgunaan steroid anabolik dengan dosis 10 kali di atas kadar fisiologis normal dapat menimbulkan efek samping klinis berupa...",
+   "opsi": {
+    "A": "Atrofi otot rangka bergaris",
+    "B": "Nekrosis hepatoseluler akut masif",
+    "C": "Jerawat (akne) berat",
+    "D": "Hipertrofi testis bilateral",
+    "E": "Galaktorea pada pria"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Penyalahgunaan steroid anabolik dosis tinggi memicu hiperstimulasi kelenjar sebasea sehingga menimbulkan akne berat, selain menyebabkan atrofi testis, ginekomastia, dan gangguan hati.",
+    "opsi": {}
+   },
+   "tautanBagian": "environmental-disease#rokok-alkohol-obat"
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 19,
+  "meragukan": 0,
+  "tanpaGambar": 0,
+  "cueing": 4
+ }
+}

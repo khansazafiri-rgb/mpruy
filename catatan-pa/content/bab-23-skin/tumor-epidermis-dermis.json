@@ -1,0 +1,107 @@
+{
+ "id": "tumor-epidermis-dermis",
+ "judul": "Tumor epidermis, dermis, dan sel radang (SCC, BCC, DF, CTCL/Sézary)",
+ "slides": [
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "soal": [
+  417,
+  418,
+  424,
+  425,
+  426,
+  427
+ ],
+ "pemicu": "Bagaimana membedakan tumor kulit jinak yang \"menempel seperti koin lilin\" dari karsinoma sel skuamosa, karsinoma sel basal, tumor dermis, hingga limfoma kulit yang membuat seluruh tubuh memerah?",
+ "dariNol": "### 1. Tumor Epidermis (slide 18–25)",
+ "standar": "{{tabel:0}}\n### 2. Tumor Dermis & Tumor Sel Radang (slide 26–34)\n- **Dermatofibroma (*Benign Fibrous Histiocytoma*)**: tumor **jinak** dermis berupa proliferasi **sel fibroblas dan histiosit** (sel gelendong) tidak berkapsul di dermis tengah, disertai hiperplasia epidermis (*pseudoepitheliomatous hyperplasia*) di atasnya.\n- **Dermatofibrosarcoma protuberans (DFSP)**: fibrosarkoma kulit berdiferensiasi baik, lokal agresif, sering kambuh, jarang metastasis; sel fibroblas tersusun radial seperti kincir angin (***storiform pattern***).\n- **Cutaneous T-Cell Lymphoma — *Mycosis Fungoides* & *Sézary Syndrome***: limfoma sel T CD4+ dengan **inti serebriformis (*cerebriform nuclei*)**, *epidermotropism*, dan ***Pautrier microabscesses*** di epidermis. *Mycosis fungoides* melewati fase *patch → plaque → tumor*; bila sel T ganas menyebar ke darah disertai **eritroderma eksfoliatif menyeluruh (>90% permukaan tubuh)** disebut **sindrom Sézary**. Ingat: **psoriasis vulgaris dan sindrom Sézary** adalah pasangan klasik penyebab **eritroderma**!\n- **Mastocytosis**: peningkatan sel mast dermis (*urticaria pigmentosa*, mastositoma soliter, sistemik); pewarnaan metakromatik **toluidine blue / Giemsa** dan IHC **mast cell tryptase**.\n{{img:s21}}\n{{img:s22}}\n{{img:s25}}\n{{img:s26}}\n{{img:s31}}\n{{kotak:0}}\n{{viz:skin-tumor}}\n",
+ "ringkas": [
+  "Seborrheic keratosis: jinak (sel basaloid, melanin, hiperkeratosis, horn cysts). Bowen's disease = SCC in situ (di atas membran basalis). SCC invasif = keratin pearl.",
+  "BCC = pearly papule, rodent ulcer, palisading perifer + retraction cleft. Dermatofibroma = fibroblas & histiosit jinak. DFSP = storiform pattern.",
+  "CTCL (Mycosis Fungoides / Sézary Syndrome): sel T CD4+ serebriformis, Pautrier microabscesses, eritroderma (bersama psoriasis vulgaris)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini **paling padat soal (6 soal: #417, #418, #424–#427)**! Hafalkan keenamnya: **#417** (eritroderma >90% tubuh sebagai ekspresi keganasan → **Limfoma maligna kulit / CTCL / sindrom Sézary**), **#418** (pasangan klasik penyebab eritroderma → **Psoriasis vulgaris dan sindrom Sézary**), **#424** (posisi sel tumor pada **penyakit Bowen / SCC in situ** → **Di atas membran basalis dan tidak menembus membran basalis**), **#425** (histologi *seborrheic keratosis*: melanin + sel basaloid + hiperkeratosis + *horn cysts* → **Semua benar**), **#426** (gambaran khas **mutiara keratin / *keratin pearl*** → **Squamous cell carcinoma**), dan **#427** (sel proliferasi pada **dermatofibroma** → **Sel fibroblas dan histiosit**)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan empat tumor epidermis utama (slide 18–25)",
+   "kolom": [
+    "Tumor",
+    "Sifat & klinis khas",
+    "Histopatologi kunci"
+   ],
+   "baris": [
+    [
+     "**Seborrheic keratosis**",
+     "**Jinak**; plak bulat datar seperti koin lilin (*coin-like, waxy*), coklat–hitam, permukaan beludru/granular",
+     "Eksofitik berbatas tegas: **proliferasi sel keratinosit basaloid**, **pigmen melanin**, **hiperkeratosis permukaan**, dan **kista keratin (*horn cysts / pseudo-horn cysts*)**"
+    ],
+    [
+     "**Actinic keratosis**",
+     "**Premaligna** (<1 cm); kasar seperti amplas (*sandpaper-like*) ± *cutaneous horn*",
+     "Atipia sitologi di lapisan bawah epidermis + hiperplasia basal + parakeratosis"
+    ],
+    [
+     "**Squamous Cell Carcinoma (SCC)**",
+     "**Ganas**; nodul berskuama hiperkeratotik ± ulserasi. **Ca in situ (*Bowen's disease*)**: plak merah berskuama berbatas tegas",
+     "**Bowen's disease (Ca in situ)**: sel tumor atipik **di atas membran basalis dan tidak menembus membran basalis**. **SCC invasif**: sel skuamosa anaplastik menembus dermis dengan **mutiara keratin (*keratin pearl*) konsentris** (⚠️ soal #426/Robbins)"
+    ],
+    [
+     "**Basal Cell Carcinoma (BCC)**",
+     "**Ganas** (lokal invasif, jarang metastasis); papula mutiara (*pearly*) dengan telangiektasia; lanjut = ***rodent ulcer***",
+     "Sarang sel basofilik hiperkromatik dalam matriks musinosa dengan **palisading inti di tepi** dan **celah retraksi stroma (*retraction cleft*)**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan posisi sel tumor pada penyakit Bowen dibanding SCC invasif?",
+   "jawab": "Pada penyakit Bowen (SCC in situ), sel tumor atipik masih berada seluruhnya di atas membran basalis dan tidak menembusnya; pada SCC invasif, sel sudah menembus membran basalis ke dermis."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Gambaran mikroskopis khas BCC vs SCC kulit",
+   "belakang": "BCC: palisading sel basofilik di perifer + celah retraksi stroma. SCC: sel skuamosa anaplastik dengan mutiara keratin (keratin pearl)."
+  }
+ ],
+ "istilah": [
+  "seborrheic-keratosis",
+  "eritroderma"
+ ],
+ "tautan": [
+  "neoplasia"
+ ],
+ "perluDicek": [
+  "Istilah Bowen's disease (soal #424) dan keratin pearl pada SCC (soal #426) dipertegas dari soal tabulasi/Robbins melengkapi slide 22 K24."
+ ],
+ "visual": [
+  {
+   "id": "skin-tumor",
+   "tipe": "spec",
+   "file": "content/visual/skin-tumor.json"
+  }
+ ]
+}

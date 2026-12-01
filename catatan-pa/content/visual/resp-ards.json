@@ -1,0 +1,43 @@
+{
+ "id": "resp-ards",
+ "jenis": "alur",
+ "judul": "ARDS: dari jejas paru sampai membran hialin",
+ "caption": "Kata kunci: hipoksemia refrakter, infiltrat bilateral difus, membran hialin eosinofilik.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Urutan patogenesis dari Robbins.",
+ "cek": [
+  "ARDS",
+  "membran hialin",
+  "hipoksemia",
+  "alveol"
+ ],
+ "langkah": [
+  {
+   "t": "Pencetus",
+   "d": "Sepsis, aspirasi, pneumonia, trauma.",
+   "nada": "warn"
+  },
+  {
+   "t": "Jejas pada epitel alveolus dan endotel kapiler",
+   "d": "Dinding alveolus kapiler menjadi bocor.",
+   "nada": "bad"
+  },
+  {
+   "t": "Cairan kaya protein masuk ke alveolus",
+   "d": "Edema alveolar dan septa menebal.",
+   "nada": "bad"
+  },
+  {
+   "t": "Membran hialin eosinofilik melapisi alveoli",
+   "d": "Pertukaran gas terganggu.",
+   "nada": "bad"
+  },
+  {
+   "t": "Hipoksemia refrakter",
+   "d": "Infiltrat difus bilateral pada foto toraks; sering butuh ventilator.",
+   "nada": "bad"
+  }
+ ]
+}

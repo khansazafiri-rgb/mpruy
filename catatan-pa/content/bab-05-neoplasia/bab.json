@@ -1,0 +1,37 @@
+{
+ "id": "neoplasia",
+ "no": 7,
+ "judul": "Neoplasia",
+ "judulId": "Tumor jinak dan ganas, penyebab, dan diagnosis",
+ "sumberPpt": "K8_Neoplasia.pdf",
+ "kolomSoal": "Neoplasia",
+ "pembuka": {
+  "pertanyaan": "Dua benjolan sama-sama berasal dari sel yang tumbuh berlebihan. Satu bisa diangkat dan selesai, yang lain menyebar ke hati dan paru. Apa yang membedakan keduanya di bawah mikroskop dan di tubuh pasien?",
+  "jawabanDiBagian": "diferensiasi"
+ },
+ "urutan": [
+  "konsep",
+  "nomenklatur",
+  "diferensiasi",
+  "jinak-ganas",
+  "epidemiologi",
+  "karsinogenesis",
+  "karsinogen",
+  "imunitas",
+  "dampak-klinis",
+  "grading-staging",
+  "diagnosis"
+ ],
+ "slideTotal": 130,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "referensi",
+  "6": "daftar topik",
+  "9": "gambar kepiting",
+  "128": "slide kosong",
+  "129": "slide kosong",
+  "130": "penutup"
+ },
+ "peta": null,
+ "ppt": "K8_Neoplasia.pdf"
+}

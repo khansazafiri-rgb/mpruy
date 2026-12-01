@@ -1,0 +1,262 @@
+{
+ "bab": "kidney",
+ "judul": "Kidney Pathology",
+ "jumlah": 11,
+ "soal": [
+  {
+   "id": "kidney-329",
+   "bab": "kidney",
+   "nomorAsli": 329,
+   "subtopik": "tubulointerstisial",
+   "stem": "Penyakit pielonefritis (infeksi parenkim dan pelvis ginjal) secara tersering terjadi akibat jalur infeksi asendens dari...",
+   "opsi": {
+    "A": "Mutasi genetik saluran kemih",
+    "B": "Bakteri Gram negatif yang berasal dari traktus gastrointestinal (seperti E. coli)",
+    "C": "Kelainan kongenital glomerulus murni",
+    "D": "Penyakit autoimun herediter",
+    "E": "Infeksi virus desendens dari paru"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Lebih dari 85% kasus pielonefritis disebabkan oleh infeksi asendens bakteri batang Gram negatif penghuni flora normal saluran cerna, terutama Escherichia coli.",
+    "opsi": {}
+   },
+   "tautanBagian": "kidney#tubulointerstisial",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "kidney-330",
+   "bab": "kidney",
+   "nomorAsli": 330,
+   "subtopik": "vaskular-urolitiasis",
+   "stem": "Urolitiasis adalah proses pembentukan batu kalsifikasi pada saluran kemih. Lokasi anatomis tempat proses pembentukan batu tersebut paling sering bermula adalah...",
+   "opsi": {
+    "A": "Ginjal (kaliks dan pelvis renalis)",
+    "B": "Ureter distal",
+    "C": "Vesika urinaria",
+    "D": "Uretra pars prostatika",
+    "E": "Kelenjar prostat"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Sebagian besar batu saluran kemih (urolitiasis) pertama kali terbentuk dan mengendap di kaliks serta pelvis renalis sebelum bermigrasi ke ureter atau kandung kemih.",
+    "opsi": {}
+   },
+   "tautanBagian": "kidney#vaskular-urolitiasis"
+  },
+  {
+   "id": "kidney-331",
+   "bab": "kidney",
+   "nomorAsli": 331,
+   "subtopik": "vaskular-urolitiasis",
+   "stem": "Nava (60 tahun) dirujuk dalam keadaan kejang dengan riwayat nyeri pinggang, susah kencing 4 bulan terakhir, badan lemas, dan konstipasi. Pemeriksaan BOF menunjukkan batu staghorn mengisi pelvis renalis, serta lab menunjukkan peningkatan kalsium darah dan hormon PTH. Kelainan primer yang mendasari gejala Nava adalah...",
+   "opsi": {
+    "A": "Insulinoma",
+    "B": "Adenoma folikular tiroid",
+    "C": "Adenoma hipofisis",
+    "D": "Adenoma korteks adrenal",
+    "E": "Adenoma paratiroid"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Hiperkalsemia disertai peningkatan hormon PTH, nefrolitiasis (batu staghorn), konstipasi, kelemahan, dan gangguan neurologis merupakan manifestasi hiperparatiroidisme primer yang paling sering disebabkan adenoma paratiroid.",
+    "opsi": {}
+   },
+   "tautanBagian": "kidney#vaskular-urolitiasis"
+  },
+  {
+   "id": "kidney-332",
+   "bab": "kidney",
+   "nomorAsli": 332,
+   "subtopik": "glomerulopati",
+   "stem": "Zizi (12 tahun) mengeluh pembengkakan pada kelopak mata, perut, dan pergelangan kaki disertai kenaikan berat badan serta efusi pleura bilateral tanpa penyakit paru primer. Urinalisis menunjukkan proteinuria masif (8 gram/24 jam) tanpa hematuria. Diagnosis sindrom klinis pada Zizi adalah...",
+   "opsi": {
+    "A": "Gagal jantung kongestif",
+    "B": "Sindrom nefritik akut",
+    "C": "Sindrom nefrotik",
+    "D": "Pielonefritis kronis",
+    "E": "Gagal ginjal pascarenal"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Proteinuria masif (>3,5 g/24 jam) tanpa hematuria yang disertai edema anasarka dan efusi pleura akibat hipoalbuminemia adalah gambaran klinis klasik sindrom nefrotik.",
+    "opsi": {}
+   },
+   "tautanBagian": "kidney#glomerulopati"
+  },
+  {
+   "id": "kidney-333",
+   "bab": "kidney",
+   "nomorAsli": 333,
+   "subtopik": "glomerulopati",
+   "stem": "Xeno menjalani pemeriksaan urin dan didapatkan proteinuria masif lebih dari 3,5 gram/24 jam tanpa ditemukannya eritrosit dalam sedimen urin. Disfungsi sel glomerulus yang secara langsung mendasari kebocoran protein tersebut adalah...",
+   "opsi": {
+    "A": "Sel endotel kapiler peritubular",
+    "B": "Podosit (sel epitel viseral glomerulus)",
+    "C": "Sel mesangial intraglomerular",
+    "D": "Sel epitel parietal kapsula Bowman",
+    "E": "Sel makula densa"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Jejas dan pendataran kaki prosesus (effacement) podosit (sel epitel viseral glomerulus) merusak sawar filtrasi glomerulus sehingga memicu proteinuria masif pada sindrom nefrotik.",
+    "opsi": {}
+   },
+   "tautanBagian": "kidney#glomerulopati"
+  },
+  {
+   "id": "kidney-334",
+   "bab": "kidney",
+   "nomorAsli": 334,
+   "subtopik": "glomerulopati",
+   "stem": "Di antara manifestasi laboratorium di bawah ini, temuan yang merupakan bagian khas dari sindrom nefrotik adalah...",
+   "opsi": {
+    "A": "Anemia megaloblastik",
+    "B": "Lipiduria (dan hiperlipidemia)",
+    "C": "Hiperbilirubinemia direk",
+    "D": "Hipoglikemia berat",
+    "E": "Hiperalbuminemia"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kompensasi hati atas hipoalbuminemia meningkatkan sintesis lipoprotein menyebabkan hiperlipidemia, dan kebocoran lipid ke urin membentuk lipiduria (oval fat bodies) yang khas pada sindrom nefrotik.",
+    "opsi": {}
+   },
+   "tautanBagian": "kidney#glomerulopati"
+  },
+  {
+   "id": "kidney-335",
+   "bab": "kidney",
+   "nomorAsli": 335,
+   "subtopik": "glomerulopati",
+   "stem": "Di bawah ini merupakan ciri-ciri klinis dan laboratorium khas pada sindrom nefrotik, KECUALI...",
+   "opsi": {
+    "A": "Hipoalbuminemia",
+    "B": "Hiperlipidemia",
+    "C": "Tidak terjadi lipiduria",
+    "D": "Proteinuria masif (> 3,5 g/hari)",
+    "E": "Edema generalisata"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Sindrom nefrotik ditandai oleh proteinuria masif (>3,5 g/hari), hipoalbuminemia, edema generalisata, hiperlipidemia, serta lipiduria, sehingga pernyataan tidak terjadi lipiduria adalah salah.",
+    "opsi": {}
+   },
+   "tautanBagian": "kidney#glomerulopati"
+  },
+  {
+   "id": "kidney-336",
+   "bab": "kidney",
+   "nomorAsli": 336,
+   "subtopik": "glomerulopati",
+   "stem": "Zizi menderita impetigo kulit dengan hasil kultur positif Streptococcus pyogenes dan mendapat antibiotik. Seminggu kemudian Zizi mengalami mual dan urin berwarna coklat kemerahan seperti teh. Komplikasi ginjal yang paling sering terjadi pada kasus Zizi adalah...",
+   "opsi": {
+    "A": "Gagal ginjal kronik stadium akhir",
+    "B": "Glomerulonefritis akut pascastreptokokus",
+    "C": "Penyakit jantung reumatik",
+    "D": "Infeksi saluran kemih bawah streptokokus",
+    "E": "Nefrolitiasis asam urat"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Infeksi kulit (impetigo) oleh strain nefritogenik Streptococcus pyogenes diikuti urin berwarna seperti teh (hematuria) merupakan gambaran khas glomerulonefritis akut pascastreptokokus akibat deposisi kompleks imun.",
+    "opsi": {}
+   },
+   "tautanBagian": "kidney#glomerulopati"
+  },
+  {
+   "id": "kidney-337",
+   "bab": "kidney",
+   "nomorAsli": 337,
+   "subtopik": "glomerulopati",
+   "stem": "Xeno (32 tahun) mengeluh hematuria berulang yang selalu muncul 1-2 hari setelah mengalami infeksi saluran pernapasan atas (ISPA). Tanda vital, BUN, dan kreatinin normal, sedangkan urinalisis menunjukkan proteinuria ringan, hematuria, dan silinder eritrosit. Diagnosis kelainan glomerulus yang paling mungkin adalah...",
+   "opsi": {
+    "A": "Nefritis herediter (sindrom Alport)",
+    "B": "Glomerulonefritis membranosa",
+    "C": "Penyakit Berger (IgA nefropati)",
+    "D": "Granulomatosis Wegener",
+    "E": "Penyakit perubahan minimal (minimal change disease)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Hematuria berulang dengan silinder eritrosit yang muncul sangat cepat (1–2 hari, synpharyngitic) setelah ISPA merupakan tanda klasik IgA nefropati (penyakit Berger).",
+    "opsi": {}
+   },
+   "tautanBagian": "kidney#glomerulopati"
+  },
+  {
+   "id": "kidney-338",
+   "bab": "kidney",
+   "nomorAsli": 338,
+   "subtopik": "vaskular-urolitiasis",
+   "stem": "[Soal Gambar] Pada pemeriksaan angiografi arteri renalis tampak gambaran pembuluh darah menyerupai untaian manik-manik ('string of beads') pada kasus hipertensi renovaskular (fibromuscular dysplasia). Kelainan struktural vaskular yang tampak pada gambar tersebut adalah...",
+   "opsi": {
+    "A": "Diseksi aorta torakalis",
+    "B": "Aneurisma berry intrakranial",
+    "C": "Fistula arteriovenosa kongenital",
+    "D": "Stenosis dan dilatasi fokal bergantian pada dinding arteri renalis",
+    "E": "Trombosis vena renalis bilateral"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Gambaran angiografi 'string of beads' pada fibromuscular dysplasia arteri renalis disebabkan oleh penebalan fibromuskular fokal yang menimbulkan area stenosis bergantian dengan dilatasi aneurismal.",
+    "opsi": {}
+   },
+   "tautanBagian": "kidney#vaskular-urolitiasis",
+   "catatanGambar": "Soal bertanda [Soal Gambar] tetapi gambarnya tidak ada di file sumber.",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "kidney-339",
+   "bab": "kidney",
+   "nomorAsli": 339,
+   "subtopik": "neoplasma-ginjal",
+   "stem": "Faktor risiko lingkungan yang terbukti berhubungan sangat kuat dengan terjadinya karsinoma sel ginjal (Renal Cell Carcinoma / RCC) adalah...",
+   "opsi": {
+    "A": "Konsumsi alkohol ringan",
+    "B": "Konsumsi diet tinggi lemak saja",
+    "C": "Penyalahgunaan narkotika inhalasi",
+    "D": "Konsumsi tembakau (merokok)",
+    "E": "Konsumsi garam dapur berlebihan"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Merokok (konsumsi tembakau) merupakan faktor risiko lingkungan paling konsisten dan kuat untuk terjadinya karsinoma sel ginjal (Renal Cell Carcinoma), selain obesitas dan hipertensi.",
+    "opsi": {}
+   },
+   "tautanBagian": "kidney#neoplasma-ginjal"
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 11,
+  "meragukan": 0,
+  "tanpaGambar": 1,
+  "cueing": 2
+ }
+}

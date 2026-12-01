@@ -1,0 +1,69 @@
+{
+ "id": "hasil-akut",
+ "judul": "Hasil radang akut",
+ "slides": [
+  78,
+  79
+ ],
+ "soal": [
+  55
+ ],
+ "pemicu": "Radang akut selesai dengan tiga kemungkinan akhir.",
+ "dariNol": "",
+ "standar": "{{tabel:0}}\n{{img:s79}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Hasil: resolusi, parut (fibrosis), atau menjadi kronik bila penyebab menetap."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Kumpulan pus lokal berbatas tegas di dalam jaringan = **abses** (salah satu bentuk hasil/perjalanan radang akut)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Tiga kemungkinan (slide 78, 79)",
+   "kolom": [
+    "Hasil",
+    "Kapan",
+    "Keterangan"
+   ],
+   "baris": [
+    [
+     "**Resolusi lengkap**",
+     "Jejas terbatas/singkat, sedikit kerusakan, sel parenkim bisa beregenerasi",
+     "Jaringan kembali normal; mediator dibersihkan"
+    ],
+    [
+     "**Penyembuhan dengan jaringan ikat (parut/fibrosis)**",
+     "Kerusakan jaringan luas, jaringan tak bisa beregenerasi, atau eksudat fibrin banyak yang tak bisa dibersihkan (pleura, peritoneum)",
+     "Lihat bab Tissue Repair"
+    ],
+    [
+     "**Progresi ke radang kronik**",
+     "Penyebab menetap atau penyembuhan normal terganggu",
+     "Mis. pneumonia bakterial berlanjut jadi abses paru kronik"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Kapan radang akut berubah menjadi kronik?",
+   "jawab": "Bila penyebab menetap atau proses penyembuhan normal terganggu."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tiga hasil radang akut",
+   "belakang": "Resolusi lengkap, penyembuhan dengan parut/fibrosis, progresi ke radang kronik"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "tissue-repair"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

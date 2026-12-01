@@ -1,0 +1,49 @@
+{
+ "id": "degeneratif",
+ "judul": "Penyakit neurodegeneratif dan demensia (Alzheimer, FTD, Parkinson)",
+ "slides": [
+  98,
+  99,
+  100,
+  101,
+  102
+ ],
+ "soal": [
+  402
+ ],
+ "pemicu": "Apa perubahan makroskopis dan gambaran CT-scan otak yang paling khas pada lansia penderita penyakit Alzheimer, dan bagian otak mana yang memucat pada penyakit Parkinson?",
+ "dariNol": "**Demensia** adalah gangguan memori dan fungsi kognitif lain dengan tingkat kesadaran tetap normal (penyebab: degeneratif, vaskular/multi-infark, infeksi/AIDS, defisiensi tiamin, tumor).",
+ "standar": "- **Penyakit Alzheimer (*Alzheimer disease*, slide 99–100)**: penyebab **demensia tersering pada lansia** (usia >dekade ke-6), progresif lambat. Gambaran autopsi & CT-scan paling khas: **atrofi otak** (kehilangan volume korteks: **sulkus melebar/dalam** dan **girus menipis seperti pisau cukur / *razor-like gyri***) yang **disertai hidrosefalus *ex vacuo*** (pelebaran kompensatorik ventrikel).\n- **Demensia frontotemporal (FTD, slide 101)**: kemunduran bahasa dan perubahan kepribadian mendahului gangguan memori; atrofi lobus frontal & temporal.\n- **Penyakit Parkinson (*Parkinson disease*, slide 102)**: hilangnya **neuron dopaminergik di substansia nigra** → **makroskopis substansia nigra tampak pucat (*pallor*)**; gejala klinis = rigiditas meningkat, langkah terhenti-henti (*halting gait*), tremor, dan 10–15% mengalami demensia.\n{{img:s100c}}\n{{img:s102c}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Alzheimer: demensia tersering lansia → atrofi otak (sulkus dalam, girus tipis) + hidrosefalus ex vacuo.",
+  "FTD: bahasa & kepribadian terganggu lebih dulu. Parkinson: hilangnya neuron dopaminergik → substansia nigra pucat."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#402**: pria 70 tahun sering lupa progresif curiga Alzheimer → gambaran CT-scan kepala yang paling mungkin ditemukan = **Atrofi otak disertai hidrosefalus *ex vacuo***."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa ventrikel otak melebar pada pasien Alzheimer meski tidak ada sumbatan CSS?",
+   "jawab": "Karena hilangnya massa parenkim otak (atrofi korteks) secara pasif menyisakan ruang lebih luas yang terisi CSS (hidrosefalus ex vacuo)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Perubahan makroskopis khas batang otak pada penyakit Parkinson",
+   "belakang": "Pemucatan (pallor) substansia nigra akibat hilangnya neuron dopaminergik berpigmen."
+  }
+ ],
+ "istilah": [
+  "alzheimer"
+ ],
+ "tautan": [
+  "cell-injury#atrofi"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

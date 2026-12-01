@@ -1,0 +1,68 @@
+{
+ "id": "fem-peta",
+ "jenis": "zona",
+ "judul": "Peta penyakit sistem reproduksi wanita",
+ "caption": "Ketuk satu organ untuk melihat kata kunci soal.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Beberapa rincian dari Robbins.",
+ "cek": [
+  "Bartholin",
+  "kondiloma",
+  "HPV",
+  "endometriosis",
+  "ektopik",
+  "teratoma",
+  "mola"
+ ],
+ "tegak": true,
+ "zona": [
+  {
+   "t": "Vulva & vagina",
+   "nada": "info",
+   "butir": [
+    "**Kista Bartholin**: kista di labium mayor.",
+    "**Kondiloma akuminatum**: HPV risiko rendah 6 dan 11; koilosit + papilomatosis."
+   ]
+  },
+  {
+   "t": "Serviks",
+   "nada": "bad",
+   "butir": [
+    "HPV risiko tinggi: **16 dan 18** (juga 52).",
+    "Kanker serviks tersering: ***squamous cell carcinoma***; HSIL = displasia berat tanpa invasi."
+   ]
+  },
+  {
+   "t": "Uterus",
+   "nada": "warn",
+   "butir": [
+    "**Endometritis kronis**: sel plasma di stroma.",
+    "**Endometriosis** (di luar uterus), **adenomiosis** (ke dalam miometrium), **hiperplasia endometrium** (estrogen berlebih)."
+   ]
+  },
+  {
+   "t": "Tuba falopi",
+   "nada": "warn",
+   "butir": [
+    "**Salpingitis (PID)**; faktor risiko tersering kehamilan ektopik tuba."
+   ]
+  },
+  {
+   "t": "Ovarium",
+   "nada": "info",
+   "butir": [
+    "**Teratoma matur** (kista dermoid: sebum, rambut, gigi) jinak; **dysgerminoma** ganas."
+   ]
+  },
+  {
+   "t": "Plasenta & kehamilan",
+   "nada": "bad",
+   "butir": [
+    "**Mola hidatidosa**: β-hCG sangat tinggi, *snowstorm* di USG.",
+    "**Choriocarcinoma**: ganas, metastasis hematogen ke paru."
+   ]
+  }
+ ]
+}

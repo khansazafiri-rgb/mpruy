@@ -1,0 +1,146 @@
+{
+ "id": "kelenjar-saliva",
+ "judul": "Penyakit dan tumor kelenjar saliva",
+ "slides": [
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "soal": [
+  273
+ ],
+ "pemicu": "Kelenjar ludah utama mana yang paling sering ditumbuhi tumor, dan mengapa semakin kecil ukuran kelenjar salivanya justru makin besar peluang tumornya bersifat ganas?",
+ "dariNol": "Kelenjar saliva (parotis, submandibular, sublingual, dan kelenjar minor) dapat mengalami radang (**sialadenitis**) maupun tumor. Uniknya, sekitar **80% tumor kelenjar saliva terjadi di kelenjar parotis** (70–80% di antaranya **jinak**), sedangkan di kelenjar submandibular hanya sekitar separuhnya yang jinak.",
+ "standar": "### Sialadenitis (radang kelenjar saliva)\nDapat disebabkan trauma, virus, bakteri, atau autoimun:\n- **Trauma / mukokel (*mucocele*)**: tersering; akibat sumbatan atau ruptur duktus saliva → saliva bocor ke jaringan sekitar.\n- **Virus**: *mumps* (gondongan), paramyxovirus, influenza, parainfluenza.\n- **Bakteri**: biasanya akibat obstruksi duktus oleh batu (**sialolitiasis**); kuman tersering ***Staphylococcus aureus*** dan ***Streptococcus viridans*** → dapat memicu nekrosis supuratif hingga abses.\n- **Autoimun**: penyebab dominan sialadenitis kronik, hampir selalu **bilateral**.\n### Tumor kelenjar saliva\nMenyerang pria dan wanita sama banyak, tersering dekade ke-6 atau ke-7. Dua tumor jinak tersering (**pleomorphic adenoma** dan **Warthin tumor**) menyumbang tiga perempat seluruh tumor parotis. Bila tumor jinak primer/kambuhan dibiarkan bertahun-tahun (10–20 tahun), dapat mengalami transformasi ganas menjadi **malignant mixed salivary gland tumor**.\n{{tabel:0}}\n{{img:s13c}}\n{{img:s14c}}\n{{tabel:1}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "80% tumor saliva di parotis (70–80% jinak). Jinak tersering = pleomorphic adenoma (50%, campuran epitel + matriks miksoid/kondroid); ganas tersering = mucoepidermoid carcinoma (15%).",
+  "Warthin tumor = epitel dua lapis + jaringan limfoid (berpusat germinal). Sialadenitis: mukokel, mumps, bakteri pascabatu (S. aureus/S. viridans), autoimun bilateral."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#273**: jenis histologis **tumor ganas kelenjar saliva yang paling umum** = **Mucoepidermoid carcinoma** (15%, tersering di parotis) — jangan tertukar dengan pleomorphic adenoma (jinak tersering, 50%)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan dua tumor jinak tersering kelenjar saliva (slide 12–14)",
+   "kolom": [
+    "Aspek",
+    "Pleomorphic Adenoma (Mixed Tumor)",
+    "Warthin Tumor (Papillary Cystadenoma Lymphomatosum)"
+   ],
+   "baris": [
+    [
+     "Frekuensi",
+     ">90% tumor jinak saliva (~50% seluruh tumor saliva)",
+     "Tersering ke-2 (~5–10% seluruh tumor saliva)"
+    ],
+    [
+     "Asal / lokasi",
+     "Paling sering parotis superfisial; bengkak tanpa nyeri, tumbuh lambat, jarang >6 cm",
+     "Berasal dari jaringan saliva heterotopik yang terperangkap di KGB regional saat embriogenesis; massa kecil bulat-oval berkapsul"
+    ],
+    [
+     "Morfologi khas",
+     "**Heterogenitas**: elemen epitel (duktus, asinus, tubulus, sel kuboid–gelendong) bercampur stroma ikat longgar **miksoid** yang kadang berisi **pulau tulang rawan (kondroid)** atau tulang",
+     "Dua ciri khas: **(1) epitel dua lapis** melapisi ruang kistik/celah bercabang berisi musin, dan **(2) jaringan limfoid matang** kadang dengan pusat germinal"
+    ],
+    [
+     "Kekambuhan",
+     "~10% kambuh karena tonjolan tumor menembus kapsul",
+     "~10% kambuh (eksisi tak lengkap, multisentris, atau tumor primer kedua); transformasi ganas jarang"
+    ]
+   ]
+  },
+  {
+   "judul": "Klasifikasi histologi dan perkiraan insidensi tumor kelenjar saliva (slide 15)",
+   "kolom": [
+    "Kelompok",
+    "Jenis tumor",
+    "Perkiraan insidensi"
+   ],
+   "baris": [
+    [
+     "Jinak",
+     "**Pleomorphic adenoma (mixed tumor)**",
+     "**50%**"
+    ],
+    [
+     "Jinak",
+     "Warthin tumor",
+     "5%–10%"
+    ],
+    [
+     "Jinak",
+     "Oncocytoma",
+     "1%"
+    ],
+    [
+     "Jinak",
+     "Adenoma lain (basal cell, canalicular, ductal papilloma)",
+     "5%–10%"
+    ],
+    [
+     "Ganas",
+     "**Mucoepidermoid carcinoma** (ganas tersering, utama di parotis)",
+     "**15%**"
+    ],
+    [
+     "Ganas",
+     "Adenocarcinoma (NOS)",
+     "10%"
+    ],
+    [
+     "Ganas",
+     "Acinic cell carcinoma",
+     "5%"
+    ],
+    [
+     "Ganas",
+     "Adenoid cystic carcinoma",
+     "5%"
+    ],
+    [
+     "Ganas",
+     "Malignant mixed tumor",
+     "3%–5%"
+    ],
+    [
+     "Ganas",
+     "Squamous cell carcinoma / karsinoma lain",
+     "1% / 2%"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan dua ciri histologis khas Warthin tumor!",
+   "jawab": "(1) Lapisan epitel dua tingkat melapisi ruang kistik/bercabang, dan (2) jaringan limfoid matang yang kadang membentuk pusat germinal."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tumor jinak vs tumor ganas tersering kelenjar saliva",
+   "belakang": "Jinak tersering: Pleomorphic adenoma (50%). Ganas tersering: Mucoepidermoid carcinoma (15%)."
+  },
+  {
+   "depan": "Penyebab kekambuhan (~10%) pada pleomorphic adenoma",
+   "belakang": "Penetrasi/tonjolan kecil tumor menembus kapsul sehingga tersisa saat eksisi."
+  }
+ ],
+ "istilah": [
+  "pleomorphic-adenoma",
+  "mucoepidermoid"
+ ],
+ "tautan": [
+  "neoplasia"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

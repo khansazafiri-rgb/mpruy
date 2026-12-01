@@ -1,0 +1,121 @@
+{
+ "id": "hipersensitivitas",
+ "judul": "Reaksi hipersensitivitas Tipe I, II, III, dan IV",
+ "slides": [
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50
+ ],
+ "soal": [
+  223,
+  224,
+  225,
+  226,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232
+ ],
+ "pemicu": "Mengapa alergi debu rumah terjadi dalam hitungan menit lewat sel mast dan IgE, sedangkan transfusi ABO yang salah langsung melisiskan darah lewat komplemen (MAC)?",
+ "dariNol": "**Hipersensitivitas** adalah reaksi imun berlebihan yang merusak jaringan tubuh sendiri, dibagi menjadi **empat tipe**:",
+ "standar": "{{tabel:0}}\n{{img:s29c}}\n{{img:s32c}}\n{{img:s39c}}\n{{img:s43c}}\n{{kotak:0}}\n{{viz:imun-hipersensitivitas}}\n{{viz:imun-tipe1}}\n",
+ "ringkas": [
+  "Tipe I (Alergi): Alergen → Th2 (IL-4; dihambat Th1) → IgE + sel mast → histamin.",
+  "Tipe II: Antibodi terhadap sel target → lisis komplemen (MAC pada salah transfusi ABO) & ADCC.",
+  "Tipe III: Kompleks imun + aktivasi sistem komplemen (SLE, PSGN). Tipe IV: Sel T CD4+/CD8+ (DTH, TB, dermatitis kontak)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini **paling padat soal di seluruh bab (10 soal: #223–#232)**! Hafalkan kesepuluhnya: **#223** (komponen utama reaksi alergi cepat → **Sel mast dan IgE**), **#224** (kelas imunoglobulin alergi → **IgE**), **#225** (ikatan silang IgE sel mast + IL-4 → **Hipersensitivitas tipe I**), **#226** (mediator vasoaktif utama degranulasi sel mast → **Histamin**), **#227** (debu rumah pemicu alergi → **Alergen**), **#228** (sitokin Th2 untuk *class switching* IgE → **IL-4**), **#229** (kegagalan regulasi/inhibisi sel penyebab IL-4 berlebih → **Th1**), **#230** (penghancuran sel target/tumor lewat **ADCC** → **Hipersensitivitas tipe II**), **#231** (lisis eritrosit pada transfusi ABO tak cocok → **Komplemen / MAC**), dan **#232** (komponen humoral utama yang teraktivasi pada Tipe III & reaksi sitotoksik transfusi → **Sistem komplemen**)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Empat tipe reaksi hipersensitivitas (slide 28–50 ⚠️ dibaca dari gambar)",
+   "kolom": [
+    "Tipe",
+    "Mediator utama",
+    "Mekanisme & contoh klinis"
+   ],
+   "baris": [
+    [
+     "**Tipe I (Immediate / Alergi)**",
+     "**IgE + Sel mast** + **Th2 (IL-4)**",
+     "Paparan **alergen** (mis. debu rumah) → **Th2 melepas IL-4** (diregulasi/dihambat oleh **Th1**; bila regulasi Th1 turun, IL-4 meningkat berlebih!) → *class switching* sel B memproduksi **IgE** → IgE menempel pada **sel mast** → paparan ulang memicu ikatan silang IgE & degranulasi sel mast melepaskan mediator vasoaktif utama **histamin** (+ leukotrien, prostaglandin) → rinitis alergi, urtikaria, asma, syok anafilaktik"
+    ],
+    [
+     "**Tipe II (Antibody-mediated)**",
+     "**IgG / IgM** + **Komplemen (MAC)** / **ADCC**",
+     "Antibodi mengikat antigen permukaan sel/matriks → (1) opsonisasi & fagositosis, (2) **aktivasi komplemen (MAC)** melisiskan sel target (mis. **anemia hemolitik intravaskular akibat salah transfusi golongan ABO**), (3) **ADCC (*Antibody-Dependent Cell-Mediated Cytotoxicity*)** melisiskan sel target/tumor, (4) disfungsi reseptor (Myasthenia gravis, Grave's disease)"
+    ],
+    [
+     "**Tipe III (Immune complex)**",
+     "**Kompleks imun (Ag–Ab)** + **Sistem komplemen**",
+     "Kompleks antigen-antibodi mengendap di dinding pembuluh/glomerulus → **mengaktifkan sistem komplemen** & menarik neutrofil → vaskulitis/nefritis (SLE, PSGN, PAN, *serum sickness*, reaksi Arthus)"
+    ],
+    [
+     "**Tipe IV (T-cell mediated / Delayed)**",
+     "**Sel T CD4+ & CD8+** (tanpa antibodi)",
+     "Radang lambat dimediasi sitokin sel T CD4+ (TB, dermatitis kontak, RA, MS, DM tipe 1) atau sitotoksisitas langsung sel T CD8+"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Sitokin apa yang memicu class switching IgE, dan subpopulasi sel T apa yang secara normal menghambat respons Th2/IL-4 berlebihan?",
+   "jawab": "Sitokin IL-4 (dari sel Th2) memicu class switching IgE; sel Th1 secara normal meregulasi/menghambat respons Th2 berlebihan."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Mediator utama lisis eritrosit pada reaksi transfusi ABO tidak cocok",
+   "belakang": "Aktivasi sistem komplemen (Membrane Attack Complex / MAC) — Hipersensitivitas Tipe II."
+  }
+ ],
+ "istilah": [
+  "hipersensitivitas-1",
+  "adcc"
+ ],
+ "tautan": [
+  "inflammation#mediator",
+  "respiratory#penyakit-obstruktif"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "imun-hipersensitivitas",
+   "tipe": "spec",
+   "file": "content/visual/imun-hipersensitivitas.json"
+  },
+  {
+   "id": "imun-tipe1",
+   "tipe": "spec",
+   "file": "content/visual/imun-tipe1.json"
+  }
+ ]
+}

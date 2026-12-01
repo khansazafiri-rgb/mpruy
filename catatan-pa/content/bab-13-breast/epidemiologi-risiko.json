@@ -1,0 +1,103 @@
+{
+ "id": "epidemiologi-risiko",
+ "judul": "Epidemiologi dan faktor risiko karsinoma payudara",
+ "slides": [
+  32,
+  33,
+  34,
+  35,
+  36
+ ],
+ "soal": [
+  269,
+  270
+ ],
+ "pemicu": "Kanker payudara adalah kanker tersering pada perempuan di dunia—tetapi mengapa risiko seorang wanita Jepang meningkat drastis setelah bermigrasi ke Amerika Serikat?",
+ "dariNol": "**Kanker payudara** adalah kanker tersering sekaligus penyebab kematian akibat kanker nomor satu pada wanita di dunia. Hampir seluruh faktor risikonya bermuara pada satu tema besar: **seberapa lama dan seberapa kuat sel epitel payudara terpapar rangsangan hormon estrogen** sepanjang hidup, ditambah faktor genetik dan lingkungan.",
+ "standar": "### Beban global dan Indonesia (GLOBOCAN 2022)\n- **Global (2022)**: sekitar **2,3 juta kasus baru** dan **670.000 kematian/tahun**; kira-kira **1 dari 20 wanita** akan terdiagnosis.\n- **Proyeksi 2050**: kasus baru naik **+38%**, kematian naik **+68%**, terutama di negara dengan Indeks Pembangunan Manusia (HDI) rendah.\n- **Indonesia (2022)**: **66.271 kasus baru** (tertinggi ke-8 di dunia) dan **22.598 kematian** (tertinggi ke-4 di dunia).\n- **Penyebab tren naik di negara berkembang**: perubahan sosial yang menaikkan risiko (**menunda punya anak, kehamilan lebih sedikit, berkurangnya menyusui**) ditambah keterbatasan akses layanan kesehatan optimal.\n### Delapan kelompok faktor risiko\n{{tabel:0}}\n{{kotak:0}}\n{{viz:br-risiko}}\n",
+ "ringkas": [
+  "Global (GLOBOCAN 2022): 2,3 juta kasus baru, 670 ribu kematian/thn; Indonesia: 66.271 kasus baru (peringkat 8), 22.598 kematian (peringkat 4).",
+  "Faktor risiko utama: usia >50 thn (75%), riwayat keluarga (first-degree usia muda >90%), reproduksi (menarke dini, menopause terlambat, nulipara, tidak menyusui, hamil pertama usia tua → estrogen ↑), radiasi dada usia muda, obesitas pascamenopause, HRT, alkohol."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal langsung menguji tabel ini! **#269**: faktor risiko epidemiologis karsinoma payudara = **tidak memiliki riwayat menyusui (atau nulipara)** (bukan fibroadenoma sederhana, bukan menarke terlambat, bukan menopause dini, bukan mastitis akut). **#270**: faktor risiko KECUALI = **Diabetes mellitus** (menarke dini, menopause terlambat, nulipara, dan obesitas pascamenopause semuanya faktor risiko)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Faktor risiko karsinoma payudara (slide 33–36)",
+   "kolom": [
+    "Faktor",
+    "Rincian dan mekanisme"
+   ],
+   "baris": [
+    [
+     "1. Usia dan jenis kelamin",
+     "Jarang di bawah 25 tahun, naik cepat >30 tahun; **75% berusia >50 tahun**, hanya 5% <40 tahun. Insidensi pada pria hanya **1%** dari wanita"
+    ],
+    [
+     "2. Riwayat keluarga",
+     "Risiko tertinggi bila banyak kerabat tingkat pertama (*first-degree relatives*) terkena kanker payudara usia muda (risiko seumur hidup bisa **>90%**)"
+    ],
+    [
+     "3. Geografis",
+     "Jauh lebih tinggi di Amerika dan Eropa dibanding Asia dan Afrika (**5× lebih tinggi di AS daripada Jepang**)"
+    ],
+    [
+     "4. Diet, pola reproduksi, menyusui",
+     "Angka naik di wilayah yang mengadopsi gaya hidup Barat (*Western habits*)"
+    ],
+    [
+     "5. Ras / etnis",
+     "Tertinggi pada wanita keturunan Eropa (karena lebih banyak kanker ER+); wanita Hispanik dan Afrika-Amerika cenderung terkena di usia lebih muda dengan tumor lebih agresif"
+    ],
+    [
+     "6. Riwayat reproduksi",
+     "**Menarke dini**, **menopause terlambat** (⚠️ soal #270/Robbins), **nulipara** (belum pernah melahirkan), **tidak menyusui**, dan **usia kehamilan pertama yang tua** → memperpanjang paparan epitel payudara terhadap **stimulasi estrogen**"
+    ],
+    [
+     "7. Radiasi pengion",
+     "Radiasi ke dada saat payudara masih berkembang: **25–30%** wanita yang mendapat radiasi dada untuk limfoma Hodgkin di usia remaja–20-an mengalami kanker payudara (risiko tidak naik bila radiasi di usia lebih tua)"
+    ],
+    [
+     "8. Faktor lain",
+     "**Obesitas pascamenopause** (jaringan lemak memproduksi estrogen → menaikkan risiko tumor ER+), **terapi sulih hormon pascamenopause**, dan **konsumsi alkohol**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa obesitas pascamenopause terutama meningkatkan risiko kanker payudara yang ER-positif?",
+   "jawab": "Karena jaringan adiposa memproduksi estrogen, sehingga merangsang pertumbuhan tumor yang mengekspresikan reseptor estrogen (ER+)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Mengapa menarke dini, nulipara, dan tidak menyusui meningkatkan risiko kanker payudara?",
+   "belakang": "Semuanya memperpanjang durasi paparan epitel payudara terhadap stimulasi estrogen."
+  },
+  {
+   "depan": "Angka kanker payudara Indonesia (GLOBOCAN 2022)",
+   "belakang": "66.271 kasus baru (ke-8 dunia) dan 22.598 kematian (ke-4 dunia)."
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "neoplasia",
+  "genetic-pediatric"
+ ],
+ "perluDicek": [
+  "Faktor \"menopause terlambat\" (soal #270) dan pengecualian \"diabetes mellitus\" dikonfirmasi dari soal tabulasi/Robbins; slide K14 merinci menarke dini, nulipara, tidak menyusui, hamil pertama usia tua, dan obesitas pascamenopause."
+ ],
+ "visual": [
+  {
+   "id": "br-risiko",
+   "tipe": "spec",
+   "file": "content/visual/br-risiko.json"
+  }
+ ]
+}

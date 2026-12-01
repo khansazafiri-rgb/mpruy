@@ -1,0 +1,139 @@
+{
+  "id": "hipertrofi",
+  "judul": "Hipertrofi: sel membesar, jumlahnya tetap",
+  "slides": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17
+  ],
+  "pemicu": "Otot binaragawan jelas membesar. Tapi apakah ia punya sel otot lebih banyak daripada kita? (Jawabannya mengejutkan: tidak.)",
+  "dariNol": "Ukuran sebuah organ ditentukan oleh dua hal: **berapa banyak selnya** dan **seberapa besar tiap selnya**. Jadi organ bisa membesar dengan dua cara: sel-selnya bertambah banyak (itu **hiperplasia**, bagian berikutnya) atau tiap sel membesar (itu **hipertrofi**, bagian ini).\n\nKenapa sebagian organ hanya bisa memilih cara kedua? Karena sel otot rangka dan sel otot jantung dewasa **tidak bisa membelah lagi** (kita menyebutnya sel yang sudah ‘terminal’). Bayangkan pabrik yang tidak boleh membuka cabang baru. Kalau pesanan naik, satu-satunya jalan adalah memperbesar gedung dan menambah mesin di dalamnya. Begitu juga sel otot: ia menambah protein kontraktil (isi pembuat tenaga) sehingga selnya membesar.\n\nIstilah yang perlu diingat: **beban kerja** (workload) = seberapa berat tugas sebuah sel; **stimulasi hormonal** = perintah dari hormon agar sel tumbuh.",
+  "standar": "Ada empat adaptasi sel. Lihat dulu semuanya dalam satu gambar, lalu kita bahas satu per satu mulai dari hipertrofi:\n\n{{img:empat-adaptasi}}\n\n**Hipertrofi** adalah peningkatan **ukuran sel**, sehingga ukuran organ ikut membesar. Hipertrofi berarti *sel lebih besar, tidak ada sel baru*. Penyebabnya ada dua: **peningkatan kebutuhan (beban kerja)** dan **stimulasi hormonal**.\n\nHipertrofi murni terjadi pada sel yang tidak dapat membelah pada orang dewasa, yaitu **sel otot rangka dan otot jantung**. Hipertrofi dan hiperplasia bisa terjadi bersamaan karena dipicu rangsangan yang sama.\n\n### Fisiologis vs patologis\n\n- **Fisiologis** (normal/wajar): otot membesar pada binaragawan karena beban kerja naik; rahim membesar saat hamil (di sini hipertrofi dan hiperplasia terjadi bersama).\n- **Patologis**: pembesaran jantung pada hipertensi atau penyakit katup aorta.\n\n{{img:hipertrofi-uterus}}\n\n### Mekanisme hipertrofi patologis di jantung (slide 16)\n\n- **Pemicu**: regangan mekanis (beban kerja naik) dan sinyal trofik (ligan reseptor G-protein seperti **angiotensin II, endothelin-1, agonis α-adrenergik**).\n- **Pensinyalan**: jalur **PI3K/Akt** (pada hipertrofi fisiologis) atau sinyal **GPCR** (pada hipertrofi patologis).\n- **Pergeseran ekspresi gen**: gen ‘janin’ muncul kembali, misalnya **ANP** (*atrial natriuretic peptide*) dan **β-myosin heavy chain**, menggantikan isoform dewasa.\n- **Batasnya**: bila beban bertahan, suplai pembuluh darah tidak mengejar kebutuhan sel yang membesar → miosit mengalami degenerasi, apoptosis, dan akhirnya **gagal jantung**.\n\n{{rantai:0}}\n\n{{img:hipertrofi-jantung}}\n\n{{kotak:0}}\n\n{{tabel:0}}",
+  "ringkas": [
+    "Hipertrofi = sel membesar, jumlah sel tetap; terjadi pada sel yang tidak bisa membelah (otot rangka, otot jantung).",
+    "Penyebab: beban kerja ↑ atau stimulasi hormon.",
+    "Fisiologis: binaragawan, rahim hamil. Patologis: jantung pada hipertensi atau penyakit katup aorta.",
+    "Bila beban bertahan, suplai darah tak mengejar → degenerasi, apoptosis, gagal jantung."
+  ],
+  "rantai": [
+    {
+      "langkah": "Tekanan darah tinggi membuat jantung harus memompa melawan tahanan yang lebih besar (beban kerja naik).",
+      "kenapa": "Otot jantung adalah ‘pompa’; makin tinggi tekanan yang harus dilawan, makin berat kerjanya."
+    },
+    {
+      "tanya": "Otot jantung tidak bisa membelah. Apa yang bisa dilakukan sel otot jantung untuk menghadapi beban yang lebih berat?",
+      "langkah": "Regangan mekanis dan sinyal trofik (angiotensin II, endothelin-1, α-adrenergik) mengaktifkan pensinyalan di dalam sel.",
+      "kenapa": "Sel ‘merasakan’ regangan dan menerima perintah untuk tumbuh melalui reseptor GPCR."
+    },
+    {
+      "tanya": "Setelah sel diperintah tumbuh, apa yang ia buat lebih banyak?",
+      "langkah": "Sintesis protein kontraktil meningkat dan gen ‘janin’ (ANP, β-myosin heavy chain) diaktifkan kembali.",
+      "kenapa": "Sel menambah mesin pembuat tenaga di dalam dirinya karena tidak bisa menambah jumlah sel."
+    },
+    {
+      "tanya": "Jika setiap sel bertambah besar, apa akibatnya pada dinding bilik jantung?",
+      "langkah": "Setiap sel membesar sehingga dinding ventrikel kiri menebal (hipertrofi).",
+      "kenapa": "Organ = jumlah sel × ukuran sel. Jumlah tetap, ukuran naik, sehingga organ membesar."
+    },
+    {
+      "tanya": "Kalau hipertensinya tidak diobati dan terus berlangsung, apa yang akan terjadi?",
+      "langkah": "Suplai pembuluh darah tidak mengejar sel yang membesar → miosit degenerasi dan apoptosis → gagal jantung.",
+      "kenapa": "Adaptasi ada batasnya. Sel besar butuh lebih banyak oksigen, tetapi pembuluh darahnya tidak ikut bertambah."
+    }
+  ],
+  "kotak": [
+    {
+      "jenis": "intuisi",
+      "isi": "Binaragawan tidak ‘menambah jumlah sel otot’ saat latihan; sel yang ada **menebal**. Itulah mengapa hipertrofi tidak sama dengan hiperplasia."
+    },
+    {
+      "jenis": "ujian",
+      "isi": "Pertanyaan khas: ‘perubahan adaptasi pada otot jantung hipertensi menahun?’ → **hipertrofi** (bukan hiperplasia). Dan ‘pembesaran uterus saat hamil terutama karena?’ → **hipertrofi otot polos miometrium**."
+    }
+  ],
+  "tabel": [
+    {
+      "judul": "Hipertrofi fisiologis vs patologis",
+      "kolom": [
+        "",
+        "Fisiologis",
+        "Patologis"
+      ],
+      "baris": [
+        [
+          "Contoh",
+          "Otot rangka binaragawan; rahim hamil",
+          "Jantung pada hipertensi atau penyakit katup aorta"
+        ],
+        [
+          "Pemicu",
+          "Beban kerja naik wajar; hormon (kehamilan)",
+          "Beban berlebihan terus-menerus; sinyal trofik berlebih"
+        ],
+        [
+          "Pensinyalan",
+          "PI3K/Akt",
+          "Sinyal GPCR (angiotensin II, endothelin-1, α-adrenergik)"
+        ],
+        [
+          "Akhirnya",
+          "Fungsi baik, reversibel",
+          "Bila bertahan: degenerasi, apoptosis, gagal jantung"
+        ]
+      ]
+    }
+  ],
+  "cekDiri": [
+    {
+      "tanya": "Mengapa otot jantung hanya bisa mengalami hipertrofi, bukan hiperplasia?",
+      "jawab": "Karena sel otot jantung dewasa tidak dapat membelah, jadi satu-satunya cara menambah kapasitas adalah membesarkan sel yang ada."
+    },
+    {
+      "tanya": "Sebutkan dua penyebab hipertrofi dan satu contoh fisiologis serta satu contoh patologis.",
+      "jawab": "Beban kerja ↑ dan stimulasi hormon. Fisiologis: binaragawan/rahim hamil. Patologis: jantung pada hipertensi atau penyakit katup aorta."
+    },
+    {
+      "tanya": "Gen ‘janin’ apa yang aktif kembali pada hipertrofi jantung patologis?",
+      "jawab": "ANP (atrial natriuretic peptide) dan β-myosin heavy chain."
+    }
+  ],
+  "flashcard": [
+    {
+      "depan": "Hipertrofi",
+      "belakang": "Peningkatan ukuran sel (jumlah sel tetap) sehingga organ membesar"
+    },
+    {
+      "depan": "Sel yang hanya bisa hipertrofi (tidak bisa hiperplasia)",
+      "belakang": "Otot rangka dan otot jantung dewasa (tidak dapat membelah)"
+    },
+    {
+      "depan": "Dua pemicu hipertrofi",
+      "belakang": "Peningkatan beban kerja dan stimulasi hormonal"
+    },
+    {
+      "depan": "Contoh hipertrofi patologis",
+      "belakang": "Jantung pada hipertensi atau penyakit katup aorta"
+    },
+    {
+      "depan": "Gen janin yang muncul lagi pada hipertrofi jantung patologis",
+      "belakang": "ANP dan β-myosin heavy chain"
+    }
+  ],
+  "istilah": [
+    "hipertrofi",
+    "hiperplasia",
+    "adaptasi",
+    "gpcr",
+    "anp"
+  ],
+  "tautan": [
+    "heart-pathology#hipertensi",
+    "inflammation"
+  ],
+  "perluDicek": []
+}

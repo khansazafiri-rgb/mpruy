@@ -1,0 +1,130 @@
+{
+ "id": "ikterus-kolestasis",
+ "judul": "Ikterus, metabolisme bilirubin, dan kolestasis",
+ "slides": [
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40
+ ],
+ "soal": [
+  308,
+  309,
+  310
+ ],
+ "pemicu": "Mengapa mata dan kulit bisa sama-sama kuning pada anemia hemolitik, pemakai pil KB estrogen, dan batu saluran empedu—padahal jenis bilirubin yang naik berbeda?",
+ "dariNol": "**Ikterus (*jaundice*)** adalah pewarnaan kuning pada kulit dan sklera akibat retensi bilirubin sistemik hingga kadar bilirubin serum **>2,0 mg/dL** (normal dewasa **<1,2 mg/dL**). **Kolestasis** adalah retensi sistemik bukan hanya bilirubin, melainkan juga zat lain yang seharusnya dibuang lewat empedu (terutama **garam empedu dan kolesterol**). Empedu berfungsi membuang bilirubin, kelebihan kolesterol, dan xenobiotik tak larut air, serta mengemulsi lemak makanan di usus.",
+ "standar": "{{rantai:0}}\n{{img:s26}}\n{{img:s28}}\n### Penyebab utama ikterus (slide 30 ⚠️ dibaca dari gambar)\n{{tabel:0}}\n### Kolestasis: gejala, lab, dan morfologi (slide 32–40)\n- **Gejala**: ikterus, **pruritus** (gatal hebat akibat garam empedu), **xantoma kulit** (penimbunan kolesterol fokal), dan **malabsorpsi vitamin larut lemak (A, D, K)**.\n- **Laboratorium khas**: peningkatan **ALP (*alkaline phosphatase*)**, enzim pada epitel duktus biliaris dan membran kanalikular hepatosit.\n- **Morfologi**: akumulasi pigmen empedu di parenkim, **kanalikuli empedu melebar**, **degenerasi berbusa (*foamy degeneration*)**, **proliferasi duktular empedu**, fibrosis traktus portal, dan sel Kupffer berisi pigmen empedu.\n{{img:s34}}\n{{img:s38}}\n{{kotak:0}}\n{{viz:liv-bilirubin}}\n{{viz:liv-ikterus-pohon}}\n",
+ "ringkas": [
+  "Ikterus: bilirubin >2,0 mg/dL (normal <1,2). Tak terkonjugasi dominan: anemia hemolitik (prehepatik), gangguan konjugasi.",
+  "Terkonjugasi dominan: kolestasis intrahepatik (kontrasepsi oral/estrogen, hepatitis, Dubin-Johnson) & obstruksi bilier (batu, tumor pankreas).",
+  "Kolestasis: ikterus, pruritus, xantoma kulit, malabsorpsi vit A/D/K, ALP ↑; histo: pigmen empedu, kanalikuli dilatasi, foamy degeneration, proliferasi duktular."
+ ],
+ "rantai": [
+  {
+   "langkah": "Eritrosit tua dipecah oleh makrofag (limpa/sistem retikuloendotelial)",
+   "kenapa": "Menghasilkan bilirubin tak terkonjugasi (indirek) yang tidak larut air."
+  },
+  {
+   "langkah": "Berikatan dengan albumin serum dalam darah menuju hati.",
+   "kenapa": "Karena tidak larut air, ia tidak bisa keluar lewat urin.",
+   "tanya": "Bagaimana bilirubin tak terkonjugasi dibawa ke hati?"
+  },
+  {
+   "langkah": "Pengambilan (uptake) oleh hepatosit lalu konjugasi (glukuronidasi di RE) menjadi bilirubin monoglukuronida & diglukuronida (bilirubin direk/terkonjugasi).",
+   "kenapa": "Bentuk terkonjugasi larut air sehingga siap diekskresikan ke empedu.",
+   "tanya": "Apa yang dilakukan hepatosit pada bilirubin?"
+  },
+  {
+   "langkah": "Diekskresikan ke saluran empedu → usus → didekonjugasi bakteri usus menjadi urobilinogen tak berwarna.",
+   "kenapa": "Sebagian besar keluar lewat feses, sebagian kecil diserap ulang dan dibuang lewat urin.",
+   "tanya": "Ke mana bilirubin terkonjugasi dibuang?"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal di sini: **#309** (bilirubin total ↑ drastis, direk ↑ sedikit, fungsi hati normal → ikterus prehepatik = **Anemia hemolitik**), **#310** (bilirubin total & direk ↑ [kolestasis intrahepatik], hematokrit/MCV normal, serologi hepatitis negatif → **Penggunaan kontrasepsi oral / estrogen**), dan **#308** (`[meragukan]` di bank soal: ikterus kronik/herediter dengan fungsi hati hampir normal → kunci bank soal **Dubin-Johnson syndrome**, kelainan genetik ekskresi bilirubin)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Klasifikasi penyebab utama ikterus menurut dominasi bilirubin (slide 30)",
+   "kolom": [
+    "Jenis dominan",
+    "Mekanisme",
+    "Penyebab utama"
+   ],
+   "baris": [
+    [
+     "**Bilirubin Tak Terkonjugasi (Indirek)**",
+     "Produksi berlebih (*prehepatik*)",
+     "**Anemia hemolitik**, resorpsi darah perdarahan internal, eritropoiesis inefektif (talasemia, anemia pernisiosa)"
+    ],
+    [
+     "**Bilirubin Tak Terkonjugasi (Indirek)**",
+     "Penurunan uptake / gangguan konjugasi",
+     "Obat penghambat karier membran; ikterus fisiologis neonatus; penyakit hepatoseluler difus (hepatitis, sirosis)"
+    ],
+    [
+     "**Bilirubin Terkonjugasi (Direk)**",
+     "Penurunan ekskresi hepatoseluler (*kolestasis intrahepatik*)",
+     "**Disfungsi membran kanalikular akibat obat (mis. kontrasepsi oral / estrogen, siklosporin)**; kerusakan hepatoseluler (hepatitis virus/obat, TPN, infeksi sistemik); kelainan ekskresi herediter (mis. **Dubin-Johnson syndrome**, ⚠️ soal #308/Robbins)"
+    ],
+    [
+     "**Bilirubin Terkonjugasi (Direk)**",
+     "Gangguan aliran empedu intra/ekstrahepatik",
+     "Destruksi radang duktus intrahepatik (PBC, PSC, GVHD); **batu empedu**; kompresi eksternal (karsinoma pankreas)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Enzim laboratorium apa yang khas meningkat pada kolestasis dan dari mana asalnya?",
+   "jawab": "Alkaline phosphatase (ALP), berasal dari epitel duktus biliaris dan membran kanalikular hepatosit."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Penyebab utama ikterus prehepatik (bilirubin indirek meningkat drastis, fungsi hati normal)",
+   "belakang": "Anemia hemolitik."
+  },
+  {
+   "depan": "Obat hormonal yang khas memicu kolestasis intrahepatik (disfungsi kanalikular)",
+   "belakang": "Kontrasepsi oral (estrogen)."
+  }
+ ],
+ "istilah": [
+  "kolestasis"
+ ],
+ "tautan": [
+  "hemodynamic"
+ ],
+ "perluDicek": [
+  "Tabel penyebab ikterus (slide 30) dibaca dari gambar slide; Dubin-Johnson syndrome (soal #308, status kunci 'meragukan' di bank soal) berasal dari soal tabulasi/Robbins dan sebaiknya dikonfirmasi ulang."
+ ],
+ "visual": [
+  {
+   "id": "liv-bilirubin",
+   "tipe": "spec",
+   "file": "content/visual/liv-bilirubin.json"
+  },
+  {
+   "id": "liv-ikterus-pohon",
+   "tipe": "spec",
+   "file": "content/visual/liv-ikterus-pohon.json"
+  }
+ ]
+}

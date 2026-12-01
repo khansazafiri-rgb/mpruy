@@ -1,0 +1,102 @@
+{
+ "id": "pola-morfologi",
+ "judul": "Pola morfologi radang akut",
+ "slides": [
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76
+ ],
+ "soal": [
+  54,
+  56,
+  57,
+  71
+ ],
+ "pemicu": "Faring merah, luka melepuh, nanah, dan ‘roti-mentega’ di jantung: semuanya radang akut, tetapi tampilannya berbeda.",
+ "dariNol": "Ciri morfologi radang akut berasal dari reaksi vaskular dan seluler: aliran darah dan permeabilitas naik → edema (rubor, calor, tumor); leukosit teraktivasi → kerusakan dan hilang fungsi; prostaglandin, neuropeptida, sitokin → nyeri. Pola khusus bergantung pada berat, penyebab, dan jaringan.",
+ "standar": "{{tabel:0}}\n{{img:s73}}\n{{img:s74}}\n{{img:s76}}\nPada **ulkus** akut dan kronik sering berdampingan: tahap akut = infiltrasi polimorfonuklear intens dan dilatasi pembuluh di tepi defek; kronik = proliferasi fibroblas, parut, serta limfosit, makrofag, sel plasma di tepi dan dasar.\n{{kotak:0}}\n{{viz:inf-pola}}\n",
+ "ringkas": [
+  "Serosa (cairan jernih), fibrinosa (fibrin), purulen (pus, neutrofil), abses (pus terlokalisasi), ulkus (defek permukaan).",
+  "Ulkus: akut (neutrofil di tepi) + kronik (fibrosis, limfosit, makrofag di dasar)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Eksudat kental berisi nanah dan debris nekrotik kaya neutrofil = **inflamasi purulenta**. Penyebab tersering abses = **bakteri piogenik**. Perikarditis fibrinosa ‘bread and butter’ = **eksudat protein plasma, terutama fibrin**. Ulkus kaki kronik pada diabetes: **neutrofil** di permukaan, **limfosit dan makrofag** di dasar luka."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Empat pola khusus (slide 71-76)",
+   "kolom": [
+    "Pola",
+    "Eksudat/ciri",
+    "Contoh"
+   ],
+   "baris": [
+    [
+     "**Serosa**",
+     "Cairan miskin sel di ruang akibat jejas epitel permukaan atau rongga (peritoneum, pleura, perikardium; efusi); tidak terinfeksi, sedikit leukosit",
+     "Lepuh kulit (luka bakar, infeksi virus)"
+    ],
+    [
+     "**Fibrinosa**",
+     "Kebocoran besar → fibrinogen keluar → fibrin (jaring eosinofilik); bisa dihancurkan fibrinolisis dan difagositosis makrofag; bila tidak, fibroblas dan pembuluh tumbuh → parut",
+     "Meninges, perikardium, pleura"
+    ],
+    [
+     "**Purulen (supuratif)**",
+     "**Pus**: neutrofil + debris sel nekrotik yang mencair + cairan edema; paling sering oleh bakteri penyebab nekrosis likuefaktif (**stafilokokus**)",
+     "Apendisitis akut"
+    ],
+    [
+     "**Abses**",
+     "Kumpulan pus **terlokalisasi** di jaringan/organ/ruang tertutup; pusat massa leukosit dan sel nekrotik; tepi: dilatasi pembuluh, proliferasi parenkim dan fibroblas; drainase bedah bila menetap atau di lokasi kritis (otak)",
+     "Penyemaian bakteri piogenik"
+    ],
+    [
+     "**Ulkus**",
+     "Defek/ekskavasi permukaan organ akibat terlepasnya jaringan nekrotik yang meradang; hanya bila nekrosis dan radang di/dekat permukaan",
+     "Mukosa mulut, lambung, usus, saluran kemih; kulit tungkai pada gangguan sirkulasi"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Pola radang apa pada lepuh kulit akibat luka bakar?",
+   "jawab": "Radang serosa (cairan miskin sel, tidak terinfeksi)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Bread and butter pericarditis",
+   "belakang": "Perikarditis fibrinosa (eksudat fibrin)"
+  },
+  {
+   "depan": "Pus terdiri dari",
+   "belakang": "Neutrofil, debris nekrotik yang mencair, dan cairan edema"
+  }
+ ],
+ "istilah": [
+  "pus",
+  "abses"
+ ],
+ "tautan": [
+  "cell-injury#nekrosis",
+  "tissue-repair"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "inf-pola",
+   "tipe": "spec",
+   "file": "content/visual/inf-pola.json"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "kronik",
+ "judul": "Radang kronik: makrofag, limfosit, dan sel lainnya",
+ "slides": [
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106
+ ],
+ "soal": [
+  39,
+  69
+ ],
+ "pemicu": "Radang yang tidak selesai: sel pertahanan terus datang, jaringan rusak, tubuh menambal, rusak lagi.",
+ "dariNol": "**Radang kronik** = respons berdurasi minggu-bulan di mana **radang, kerusakan jaringan, dan upaya perbaikan** berlangsung bersamaan.",
+ "standar": "- **Penyebab**: infeksi menetap (mikobakteri, virus/jamur/parasit tertentu; reaksi tipe lambat → pola granulomatosa), **penyakit hipersensitivitas** (autoimun: artritis reumatoid; alergi: asma), **paparan toksik berkepanjangan** (silika → **silikosis**; kolesterol dan lipid pada **aterosklerosis**), dan gangguan radang lain (Alzheimer, kanker tertentu).\n- **Morfologi**: infiltrasi **sel mononuklear** (makrofag, limfosit, sel plasma), **kerusakan jaringan**, dan upaya penyembuhan dengan **angiogenesis dan fibrosis**.\n{{img:s88}}\n{{tabel:0}}\n{{tabel:1}}\n{{img:s92}}\n{{img:s97}}\n{{img:s101}}\nMakrofag residen: **Kupffer** (hati), **histiosit sinus** (limpa, KGB), **mikroglia** (otak), **makrofag alveolar** (paru); bersama = **sistem fagosit mononuklear** (nama lama: sistem retikuloendotelial).\nLimfosit dan sel plasma kadang membentuk **tertiary lymphoid organ** mirip folikel KGB: pada sinovium **artritis reumatoid** lama, tiroid **Hashimoto**, mukosa lambung pada infeksi **H. pylori**.\n{{kotak:0}}\n{{viz:inf-kinetika}}\n{{viz:inf-akut-kronik}}\n",
+ "ringkas": [
+  "Kronik: durasi lama; makrofag, limfosit, sel plasma; kerusakan + angiogenesis + fibrosis.",
+  "Makrofag M1 (IFN-γ) membunuh mikroba; M2 (IL-4, IL-13) memperbaiki jaringan. Th1, Th2, Th17."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Radang kronik = dominasi infiltrat **makrofag, limfosit, sel plasma**. Makrofag yang tiba di luka dalam **24-48 jam** berfungsi **fagositosis debris seluler dan mikroba**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Sel pada radang kronik (slide 89-106)",
+   "kolom": [
+    "Sel",
+    "Peran"
+   ],
+   "baris": [
+    [
+     "**Makrofag**",
+     "Sel dominan di sebagian besar radang kronik; sekresi sitokin dan faktor tumbuh, menghancurkan penyerbu dan jaringan, mengaktifkan limfosit T. Berasal dari sel punca sumsum tulang (monosit, waktu paruh sekitar 1 hari); makrofag jaringan hidup bulan sampai tahun"
+    ],
+    [
+     "**Limfosit T dan B**",
+     "Memperkuat dan mempertahankan radang; T CD4⁺: **Th1** (IFN-γ → makrofag klasik), **Th2** (IL-4, IL-5, IL-13 → eosinofil, makrofag alternatif), **Th17** (IL-17 → rekrut neutrofil). Makrofag dan limfosit saling mengaktifkan (siklus)"
+    ],
+    [
+     "**Sel plasma**",
+     "Dari limfosit B, penghasil antibodi"
+    ],
+    [
+     "**Eosinofil**",
+     "Reaksi IgE dan infeksi parasit; **major basic protein** toksik bagi parasit (dan sel epitel pejamu); kemokin eotaksin"
+    ],
+    [
+     "**Sel mast**",
+     "Reseptor IgE; degranulasi (histamin, prostaglandin); ada pada radang akut dan kronik"
+    ],
+    [
+     "**Neutrofil**",
+     "Bisa tetap banyak pada radang kronik (osteomielitis, merokok): *acute on chronic*"
+    ]
+   ]
+  },
+  {
+   "judul": "Dua jalur aktivasi makrofag (slide 94-97)",
+   "kolom": [
+    "Aspek",
+    "Klasik (M1)",
+    "Alternatif (M2)"
+   ],
+   "baris": [
+    [
+     "Pemicu",
+     "Produk mikroba (endotoksin, TLR), **IFN-γ**",
+     "**IL-4, IL-13**"
+    ],
+    [
+     "Fungsi",
+     "Mikrobisidal: NO, ROS, enzim lisosom; sitokin proradang",
+     "Perbaikan jaringan: faktor tumbuh, angiogenesis, aktivasi fibroblas, sintesis kolagen"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Beda makrofag klasik dan alternatif?",
+   "jawab": "Klasik (M1, IFN-γ): mikrobisidal dan proradang. Alternatif (M2, IL-4/IL-13): perbaikan jaringan, fibrosis."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Sel dominan radang kronik",
+   "belakang": "Makrofag (bersama limfosit dan sel plasma)"
+  },
+  {
+   "depan": "Th1, Th2, Th17",
+   "belakang": "Th1: IFN-γ (makrofag klasik). Th2: IL-4/5/13 (eosinofil, makrofag alternatif). Th17: IL-17 (neutrofil)"
+  }
+ ],
+ "istilah": [
+  "makrofag"
+ ],
+ "tautan": [
+  "tissue-repair",
+  "immune-system"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "inf-kinetika",
+   "tipe": "spec",
+   "file": "content/visual/inf-kinetika.json"
+  },
+  {
+   "id": "inf-akut-kronik",
+   "tipe": "spec",
+   "file": "content/visual/inf-akut-kronik.json"
+  }
+ ]
+}

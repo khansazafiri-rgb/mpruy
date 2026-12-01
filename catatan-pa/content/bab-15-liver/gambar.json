@@ -1,0 +1,274 @@
+{
+ "s2": {
+  "slide": 2,
+  "clip": null,
+  "alt": "Anatomi makroskopis hati, kandung empedu, saluran empedu, dan pankreas",
+  "caption": "Anatomi makroskopis hati, kandung empedu, saluran empedu, dan pankreas",
+  "lihat": "Pahami hubungan langsung antara saluran empedu hati, duktus sistikus kandung empedu, duktus pankreatikus, dan duodenum."
+ },
+ "s4": {
+  "slide": 4,
+  "clip": null,
+  "alt": "Hati normal makroskopis: berat 1.200–1.600 gram, permukaan licin coklat kemerahan",
+  "caption": "Hati normal makroskopis: berat 1.200–1.600 gram, permukaan licin coklat kemerahan",
+  "lihat": "Bandingkan permukaan licin ini dengan hati berbenjol-benjol (nodular) pada sirosis di bagian berikutnya."
+ },
+ "s7": {
+  "slide": 7,
+  "clip": null,
+  "alt": "Mikroarsitektur hati: lobulus klasik dan asinus hati (zona 1 dekat triad portal hingga zona 3 dekat vena sentralis)",
+  "caption": "Mikroarsitektur hati: lobulus klasik dan asinus hati (zona 1 dekat triad portal hingga zona 3 dekat vena sentralis)",
+  "lihat": "Zona 3 paling jauh dari pasokan oksigen sehingga paling rentan terhadap iskemia dan toksin."
+ },
+ "s10": {
+  "slide": 10,
+  "clip": null,
+  "alt": "Degenerasi ballooning pada hepatosit: sel tampak membengkak dengan sitoplasma pucat menggumpal",
+  "caption": "Degenerasi ballooning pada hepatosit: sel tampak membengkak dengan sitoplasma pucat menggumpal",
+  "lihat": "Panah menunjuk hepatosit yang membesar dan tampak \"menggelembung\"."
+ },
+ "s11": {
+  "slide": 11,
+  "clip": null,
+  "alt": "Steatosis hepar (fatty liver): vakuola lemak jernih di dalam hepatosit",
+  "caption": "Steatosis hepar (fatty liver): vakuola lemak jernih di dalam hepatosit",
+  "lihat": "Pada steatosis makrovesikular, vakuola lemak besar mendesak inti sel ke pinggir menyerupai sel lemak (adiposit)."
+ },
+ "s13": {
+  "slide": 13,
+  "clip": null,
+  "alt": "Apoptosis hepatosit: Councilman body / Acidophil body (panah)",
+  "caption": "Apoptosis hepatosit: Councilman body / Acidophil body (panah)",
+  "lihat": "Sel hati apoptotik tampak bulat mengecil dan sangat eosinofilik (merah muda terang)."
+ },
+ "s14": {
+  "slide": 14,
+  "clip": null,
+  "alt": "Fibrosis hati (pewarnaan trikrom): pita jaringan ikat kolagen biru mengelilingi pulau-pulau hepatosit merah",
+  "caption": "Fibrosis hati (pewarnaan trikrom): pita jaringan ikat kolagen biru mengelilingi pulau-pulau hepatosit merah",
+  "lihat": "Fibrosis kronis yang meluas akan merusak arsitektur hati dan berujung pada sirosis."
+ },
+ "s24c": {
+  "slide": 24,
+  "clip": [
+   0.05,
+   0.05,
+   0.95,
+   0.95
+  ],
+  "alt": "Gambaran klinis gagal hati/sirosis dengan perut membesar (asites) dan kulit ikterik",
+  "caption": "Gambaran klinis gagal hati/sirosis dengan perut membesar (asites) dan kulit ikterik",
+  "lihat": "Penurunan albumin dan hipertensi portal memicu penumpukan cairan di rongga perut."
+ },
+ "s25": {
+  "slide": 25,
+  "clip": null,
+  "alt": "Tanda kulit khas hiperestrogenisme pada gagal hati/sirosis: spider angiomas (kiri) dan palmar erythema (kanan)",
+  "caption": "Tanda kulit khas hiperestrogenisme pada gagal hati/sirosis: spider angiomas (kiri) dan palmar erythema (kanan)",
+  "lihat": "Terjadi karena hati gagal memetabolisme hormon estrogen sehingga terjadi vasodilatasi lokal."
+ },
+ "s26": {
+  "slide": 26,
+  "clip": null,
+  "alt": "Ikterus pada sklera mata akibat retensi bilirubin >2,0 mg/dL",
+  "caption": "Ikterus pada sklera mata akibat retensi bilirubin >2,0 mg/dL",
+  "lihat": "Sklera kaya elastin yang mudah mengikat bilirubin sehingga perubahan kuning paling cepat terlihat di mata."
+ },
+ "s28": {
+  "slide": 28,
+  "clip": null,
+  "alt": "Lima langkah metabolisme dan eliminasi bilirubin: produksi dari eritrosit → ikatan albumin → uptake & glukuronidasi di hati → ekskresi empedu & urobilinogen usus",
+  "caption": "Lima langkah metabolisme dan eliminasi bilirubin: produksi dari eritrosit → ikatan albumin → uptake & glukuronidasi di hati → ekskresi empedu & urobilinogen usus",
+  "lihat": "Pahami letak hambatan di setiap langkah untuk membedakan ikterus prehepatik, hepatik, dan pascahepatik."
+ },
+ "s34": {
+  "slide": 34,
+  "clip": null,
+  "alt": "Skema parenkim hati pada kolestasis: hepatosit membesar (1), kanalikuli melebar (2), sel apoptotik (3), dan sel Kupffer menelan pigmen empedu (4)",
+  "caption": "Skema parenkim hati pada kolestasis: hepatosit membesar (1), kanalikuli melebar (2), sel apoptotik (3), dan sel Kupffer menelan pigmen empedu (4)",
+  "lihat": "Bandingkan arsitektur normal di kiri dengan kolestasis di kanan."
+ },
+ "s38": {
+  "slide": 38,
+  "clip": null,
+  "alt": "Skema traktus portal pada obstruksi empedu: proliferasi duktular (5), retensi pigmen empedu (6), edema/radang neutrofil, dan degenerasi hepatosit sekitar (7)",
+  "caption": "Skema traktus portal pada obstruksi empedu: proliferasi duktular (5), retensi pigmen empedu (6), edema/radang neutrofil, dan degenerasi hepatosit sekitar (7)",
+  "lihat": "Proliferasi duktular dan fibrosis portal adalah ciri khas obstruksi saluran empedu."
+ },
+ "s42": {
+  "slide": 42,
+  "clip": null,
+  "alt": "Sirosis hepar makroskopis: permukaan hati berubah menjadi nodul-nodul kuning kecoklatan",
+  "caption": "Sirosis hepar makroskopis: permukaan hati berubah menjadi nodul-nodul kuning kecoklatan",
+  "lihat": "Bandingkan dengan permukaan hati normal yang licin pada slide 4."
+ },
+ "s43": {
+  "slide": 43,
+  "clip": null,
+  "alt": "Histologi sirosis hepar (pewarnaan trikrom): nodul regeneratif hepatosit (merah muda) dikelilingi septa fibrosa kolagen (biru)",
+  "caption": "Histologi sirosis hepar (pewarnaan trikrom): nodul regeneratif hepatosit (merah muda) dikelilingi septa fibrosa kolagen (biru)",
+  "lihat": "Menunjukkan dua ciri utama sirosis: bridging fibrous septa dan parenchymal nodules."
+ },
+ "s47": {
+  "slide": 47,
+  "clip": null,
+  "alt": "Patogenesis fibrosis hati: sel stelata (sel Ito) tenang di ruang Disse teraktivasi menjadi miofibroblas penghasil kolagen padat",
+  "caption": "Patogenesis fibrosis hati: sel stelata (sel Ito) tenang di ruang Disse teraktivasi menjadi miofibroblas penghasil kolagen padat",
+  "lihat": "Aktivasi sel stelata + sitokin sel Kupffer (TGF-β, PDGF) menutup fenestrasi sinusoid."
+ },
+ "s53": {
+  "slide": 53,
+  "clip": null,
+  "alt": "Konsekuensi klinis utama hipertensi portal pada sirosis: ensefalopati, spider angioma, varises esofagus, splenomegali, asites, caput medusae, hemoroid, atrofi testis",
+  "caption": "Konsekuensi klinis utama hipertensi portal pada sirosis: ensefalopati, spider angioma, varises esofagus, splenomegali, asites, caput medusae, hemoroid, atrofi testis",
+  "lihat": "Peta lengkap manifestasi klinis pasien sirosis dari ujung kepala hingga pelvis."
+ },
+ "s55": {
+  "slide": 55,
+  "clip": null,
+  "alt": "Mekanisme terbentuknya asites pada sirosis hati",
+  "caption": "Mekanisme terbentuknya asites pada sirosis hati",
+  "lihat": "Gabungan hipertensi portal (hidrostatik ↑), hipoalbuminemia (onkotik ↓), eksudasi limfe, dan aktivasi aldosteron ginjal."
+ },
+ "s60": {
+  "slide": 60,
+  "clip": null,
+  "alt": "Empat faktor pembentuk batu kolesterol: supersaturasi, hipomotilitas kandung empedu, nukleasi kristal, dan akresi dalam lapisan mukus",
+  "caption": "Empat faktor pembentuk batu kolesterol: supersaturasi, hipomotilitas kandung empedu, nukleasi kristal, dan akresi dalam lapisan mukus",
+  "lihat": "Semua mekanisme obat dan hormon (seperti estrogen/obesitas) bekerja pada satu atau lebih dari empat langkah ini."
+ },
+ "s65c": {
+  "slide": 65,
+  "clip": [
+   0.04,
+   0.03,
+   0.94,
+   0.75
+  ],
+  "alt": "Batu empedu kolesterol makroskopis di dalam kandung empedu dengan mukosa kemerahan",
+  "caption": "Batu empedu kolesterol makroskopis di dalam kandung empedu dengan mukosa kemerahan",
+  "lihat": "Batu kolesterol berwarna kekuningan dan hanya terbentuk di dalam kandung empedu."
+ },
+ "s66c": {
+  "slide": 66,
+  "clip": [
+   0.04,
+   0.03,
+   0.94,
+   0.75
+  ],
+  "alt": "Batu empedu pigmen hitam multipel pada pasien hemolisis intravaskular kronis",
+  "caption": "Batu empedu pigmen hitam multipel pada pasien hemolisis intravaskular kronis",
+  "lihat": "Batu pigmen hitam berukuran kecil, rapuh, dan banyak."
+ },
+ "s74": {
+  "slide": 74,
+  "clip": null,
+  "alt": "Kolesistitis akut (dengan empiema) dan kronis disertai batu empedu",
+  "caption": "Kolesistitis akut (dengan empiema) dan kronis disertai batu empedu",
+  "lihat": "Perhatikan dinding kandung empedu yang menebal dan batu besar di dalam lumen."
+ },
+ "s75": {
+  "slide": 75,
+  "clip": null,
+  "alt": "Kolesistitis kronis dengan batu kolesterol multipel: dinding menebal putih-abu akibat fibrosis",
+  "caption": "Kolesistitis kronis dengan batu kolesterol multipel: dinding menebal putih-abu akibat fibrosis",
+  "lihat": "Mukosa mendatar dan lumen penuh batu kolesterol bersegi."
+ },
+ "s77": {
+  "slide": 77,
+  "clip": null,
+  "alt": "Histologi kolesistitis akut: edema dinding, perdarahan, infiltrasi neutrofil, dan nekrosis mukosa",
+  "caption": "Histologi kolesistitis akut: edema dinding, perdarahan, infiltrasi neutrofil, dan nekrosis mukosa",
+  "lihat": "Menunjukkan reaksi radang akut destruktif pada seluruh dinding."
+ },
+ "s78": {
+  "slide": 78,
+  "clip": null,
+  "alt": "Histologi kolesistitis kronis: fibrosis dinding dan invaginasi epitel membentuk sinus Rokitansky-Aschoff",
+  "caption": "Histologi kolesistitis kronis: fibrosis dinding dan invaginasi epitel membentuk sinus Rokitansky-Aschoff",
+  "lihat": "Kantong epitel yang masuk jauh ke dalam lapisan muskularis adalah tanda khas kolesistitis kronis."
+ },
+ "s84": {
+  "slide": 84,
+  "clip": null,
+  "alt": "Skema atresia bilier: destruksi inflamatorik dan striktur fibrotik saluran empedu ekstrahepatik disertai proliferasi duktus dan fibrosis hati",
+  "caption": "Skema atresia bilier: destruksi inflamatorik dan striktur fibrotik saluran empedu ekstrahepatik disertai proliferasi duktus dan fibrosis hati",
+  "lihat": "Obstruksi total saluran empedu ekstrahepatik dengan cepat memicu fibrosis periportal dan sirosis pada bayi."
+ },
+ "s85c": {
+  "slide": 85,
+  "clip": [
+   0.48,
+   0.52,
+   0.96,
+   0.96
+  ],
+  "alt": "Biopsi hati atresia bilier: reaksi duktular mencolok dan radang traktus portal",
+  "caption": "Biopsi hati atresia bilier: reaksi duktular mencolok dan radang traktus portal",
+  "lihat": "Biopsi hati memberi bukti obstruksi duktus biliaris pada 90% kasus atresia bilier."
+ },
+ "s87": {
+  "slide": 87,
+  "clip": null,
+  "alt": "Histologi asinus pankreas normal: sel asinar piramidal tersusun radial mengemas enzim pencernaan menuju lumen sentral",
+  "caption": "Histologi asinus pankreas normal: sel asinar piramidal tersusun radial mengemas enzim pencernaan menuju lumen sentral",
+  "lihat": "Dalam keadaan normal, enzim disimpan sebagai proenzim inaktif agar tidak mencerna pankreas sendiri."
+ },
+ "s91": {
+  "slide": 91,
+  "clip": null,
+  "alt": "Pankreatitis akut makroskopis: area perdarahan gelap di kaput pankreas dan bercak pucat nekrosis lemak peripankreas",
+  "caption": "Pankreatitis akut makroskopis: area perdarahan gelap di kaput pankreas dan bercak pucat nekrosis lemak peripankreas",
+  "lihat": "Nekrosis lemak enzimatik tampak seperti bercak putih kapur (saponifikasi lemak)."
+ },
+ "s92": {
+  "slide": 92,
+  "clip": null,
+  "alt": "Histologi pankreatitis akut: nekrosis lemak (kanan) dan nekrosis fokal parenkim pankreas (tengah)",
+  "caption": "Histologi pankreatitis akut: nekrosis lemak (kanan) dan nekrosis fokal parenkim pankreas (tengah)",
+  "lihat": "Enzim lipase mencerna jaringan adiposa di sekitar pankreas."
+ },
+ "s94": {
+  "slide": 94,
+  "clip": null,
+  "alt": "Tiga jalur patogenesis pankreatitis akut: obstruksi duktus, cedera sel asinar, dan gangguan transpor intraseluler",
+  "caption": "Tiga jalur patogenesis pankreatitis akut: obstruksi duktus, cedera sel asinar, dan gangguan transpor intraseluler",
+  "lihat": "Ketiga jalur bermuara pada aktivasi enzim pencernaan intraseluler dan autodigesti."
+ },
+ "s98": {
+  "slide": 98,
+  "clip": null,
+  "alt": "Pseudokista pankreas makroskopis: rongga kista berbatas kurang tegas dengan dinding nekrotik coklat-kehitaman",
+  "caption": "Pseudokista pankreas makroskopis: rongga kista berbatas kurang tegas dengan dinding nekrotik coklat-kehitaman",
+  "lihat": "Sekuele klasik pankreatitis akut maupun pankreatitis alkoholik."
+ },
+ "s99": {
+  "slide": 99,
+  "clip": null,
+  "alt": "Histologi pseudokista pankreas: dinding terdiri dari fibrin dan jaringan granulasi tanpa lapisan epitel",
+  "caption": "Histologi pseudokista pankreas: dinding terdiri dari fibrin dan jaringan granulasi tanpa lapisan epitel",
+  "lihat": "Ketiadaan lapisan epitel membedakan pseudokista dari kista sejati."
+ },
+ "s103": {
+  "slide": 103,
+  "clip": null,
+  "alt": "Histologi pankreatitis kronis (A): fibrosis luas dan atrofi asinus hanya menyisakan pulau Langerhans (kiri) dan duktus (kanan)",
+  "caption": "Histologi pankreatitis kronis (A): fibrosis luas dan atrofi asinus hanya menyisakan pulau Langerhans (kiri) dan duktus (kanan)",
+  "lihat": "Perhatikan hilangnya kelenjar asinus eksokrin yang digantikan jaringan ikat fibrosa."
+ },
+ "s104": {
+  "slide": 104,
+  "clip": null,
+  "alt": "Histologi pankreatitis kronis alkoholik (B): duktus melebar berisi sumbatan konkremen eosinofilik",
+  "caption": "Histologi pankreatitis kronis alkoholik (B): duktus melebar berisi sumbatan konkremen eosinofilik",
+  "lihat": "Konkremen duktus yang mengeras dapat mengalami kalsifikasi sehingga tampak jelas di CT-scan."
+ },
+ "s105": {
+  "slide": 105,
+  "clip": null,
+  "alt": "Perbandingan sekuele pankreatitis akut (syok, ARDS, DIC, gagal ginjal, abses, pseudokista) vs pankreatitis kronis (pseudokista, obstruksi duktus, malabsorpsi/steatorea, diabetes sekunder)",
+  "caption": "Perbandingan sekuele pankreatitis akut (syok, ARDS, DIC, gagal ginjal, abses, pseudokista) vs pankreatitis kronis (pseudokista, obstruksi duktus, malabsorpsi/steatorea, diabetes sekunder)",
+  "lihat": "Rangkuman visual yang sangat membantu membedakan komplikasi akut dan kronis."
+ }
+}

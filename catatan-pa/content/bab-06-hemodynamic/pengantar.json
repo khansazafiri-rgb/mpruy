@@ -1,0 +1,42 @@
+{
+ "id": "pengantar",
+ "judul": "Peta gangguan hemodinamik",
+ "slides": [
+  2
+ ],
+ "soal": [
+  89
+ ],
+ "pemicu": "",
+ "dariNol": "**Hemodinamik** = hal-hal yang mengatur cairan tubuh dan aliran darah. Tujuh topik bab ini: **edema**, **hiperemia/kongesti**, **perdarahan**, **hemostasis dan trombosis**, **emboli**, **infark**, **syok**. Nekrosis (jaringan mati) adalah *akibat* gangguan aliran, bukan gangguan aliran itu sendiri.",
+ "standar": "{{kotak:0}}\n",
+ "ringkas": [
+  "Tujuh topik: edema, hiperemia/kongesti, perdarahan, trombosis, emboli, infark, syok."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Soal ‘yang TIDAK termasuk gangguan aliran darah/keseimbangan cairan’ → **nekrosis**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebut tujuh topik bab ini.",
+   "jawab": "Edema, hiperemia dan kongesti, perdarahan, hemostasis dan trombosis, emboli, infark, syok."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tujuh topik hemodinamik",
+   "belakang": "Edema, hiperemia/kongesti, perdarahan, trombosis, emboli, infark, syok"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "cell-injury#nekrosis"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

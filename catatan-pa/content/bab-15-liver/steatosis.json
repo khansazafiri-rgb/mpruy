@@ -1,0 +1,69 @@
+{
+ "id": "steatosis",
+ "judul": "Anatomi normal hati, pola respons jejas, steatosis, dan hepatitis alkoholik",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "soal": [
+  296,
+  297,
+  298,
+  299
+ ],
+ "pemicu": "Ketika sel hati (hepatosit) diserang alkohol, virus, atau racun, reaksi dasar apa saja yang bisa terlihat di bawah mikroskop?",
+ "dariNol": "**Hati (hepar)** normal beratnya **1.200–1.600 gram** dan berfungsi sebagai pabrik metabolik sekaligus penyaring racun tubuh. Secara mikroskopis, hati tersusun atas lobulus/asinus (zona 1–3) yang menerima darah kaya oksigen dan nutrien dari **triad portal** (vena porta, arteri hepatika, duktus biliaris) mengalir melewati sinusoid (berisi **sel Kupffer**) menuju vena sentralis.",
+ "standar": "- **Sintesis**: protein (albumin, faktor pembekuan darah), empedu, kolesterol & lipoprotein.\n- **Penyimpanan & sekresi**: glukosa, vitamin larut lemak (A, D, E, K), folat, vitamin B12, tembaga, besi.\n- **Ekskresi**: amonia, bilirubin, hormon steroid, obat-obatan, alkohol, dan toksin.\n{{img:s2}}\n{{img:s4}}\n{{img:s7}}\n### Lima pola respons dasar hati terhadap jejas (slide 8–14)\nApa pun penyebab cedera hatinya, parenkim hati merespons melalui **5 pola dasar**:\n1. **Inflamasi**: infiltrasi sel radang di portal atau parenkim.\n2. **Degenerasi hepatosit dan akumulasi intraseluler**:\n   - **Degenerasi ballooning**: hepatosit membengkak, sitoplasma jernih/kosong menggumpal.\n   - **Steatosis (perlemakan hati / *fatty liver*)**: penimbunan lemak dalam sitoplasma hepatosit.\n     - **Steatosis mikrovesikular**: tetesan lemak kecil-kecil (mis. alkoholisme, *fatty liver*).\n     - **Steatosis makrovesikular**: **vakuola lemak jernih besar yang mendesak inti ke tepi** menyerupai sel adiposit (mis. obesitas, diabetes, alkoholisme kronik).\n3. **Nekrosis dan apoptosis hepatosit**: hepatosit yang mengalami apoptosis tampak mengecil merah terang dan disebut **Councilman body / Acidophil body**.\n4. **Regenerasi hepatosit**: hati memiliki kemampuan regenerasi tinggi.\n5. **Fibrosis**: penumpukan jaringan ikat kolagen bila jejas berlangsung kronis.\n### Hepatitis alkoholik (*Alcoholic hepatitis*)\n(⚠️ Rincian histopatologi hepatitis alkoholik berasal dari soal #299 dan Robbins; slide K16 menyebut alkoholisme pada steatosis dan sirosis). Pada penyalahgunaan alkohol, selain steatosis, biopsi hati khas menunjukkan **infiltrasi neutrofil** di parenkim, **eosinophilic Mallory bodies (Mallory-Denk bodies)** di dalam sitoplasma hepatosit, dan **fibrosis perivenular / periseluler**.\n{{img:s10}}\n{{img:s11}}\n{{img:s13}}\n{{img:s14}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "5 pola respons hati terhadap jejas: inflamasi, degenerasi (ballooning) & akumulasi (steatosis), nekrosis/apoptosis (Councilman body), regenerasi, fibrosis.",
+  "Steatosis makrovesikular = vakuola lemak besar mendesak inti ke tepi seperti adiposit (alkoholisme, obesitas, DM).",
+  "Hepatitis alkoholik: infiltrasi neutrofil + eosinophilic Mallory bodies + fibrosis perivenular."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini **sangat sering keluar (4 soal: #296–#299)**! Hafalkan: (1) **#296**: pola respons dasar hati terhadap jejas = **degenerasi ballooning, regenerasi hepatosit, inflamasi, dan nekrosis** (bukan metaplasia skuamosa/kolumnar atau atrofi menetap). (2) **#297 & #298**: alkoholisme kronik + vakuola lemak jernih besar mendesak inti ke tepi → **Steatosis hepar (degenerasi lemak / fatty liver)**. (3) **#299**: SGOT/SGPT naik + infiltrasi neutrofil + **Mallory bodies** + fibrosis perivenular → **Penyalahgunaan alkohol (*alcoholic hepatitis*)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa nama khusus hepatosit yang mengalami apoptosis pada preparat histologi hati?",
+   "jawab": "Councilman body (atau Acidophil body)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Gambaran mikroskopis khas steatosis makrovesikular hepar",
+   "belakang": "Vakuola lemak jernih besar di sitoplasma hepatosit yang mendesak inti sel ke tepi menyerupai sel adiposit."
+  },
+  {
+   "depan": "Tiga ciri biopsi khas hepatitis alkoholik",
+   "belakang": "Infiltrasi neutrofil parenkim, eosinophilic Mallory bodies dalam hepatosit, dan fibrosis perivenular."
+  }
+ ],
+ "istilah": [
+  "steatosis-hepar",
+  "councilman-body"
+ ],
+ "tautan": [
+  "cell-injury#akumulasi",
+  "cell-injury#reversibel"
+ ],
+ "perluDicek": [
+  "Ciri histopatologi hepatitis alkoholik (Mallory bodies, infiltrasi neutrofil, fibrosis perivenular; soal #299) berasal dari soal tabulasi/Robbins, tidak dirinci di slide K16."
+ ],
+ "visual": []
+}

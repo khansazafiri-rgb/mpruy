@@ -1,0 +1,238 @@
+{
+  "id": "p3",
+  "judul": "P3: Granulation Tissue, Infection, Hemodynamic",
+  "sumber": "Sheet ‘Praktikum PA lesgo’, tab P3 (catatan teman, ‘by aurel’), dirapikan dan dilengkapi. Koreksi substansi medis ditandai ✎.",
+  "pengantar": "Praktikum P3 membahas **proses penyembuhan luka (jaringan granulasi)**, **infeksi** (bakteri, parasit, virus), dan **gangguan hemodinamik** (edema paru, hemoroid, infark usus). Perhatikan perbedaan infiltrat radang akut vs granulomatosa, tanda khas infeksi virus (koilosit), serta bedakan infark hemoragik vs anemik.",
+  "lesi": [
+    {
+      "id": "granulation-tissue",
+      "nama": "Granulation Tissue (Jaringan Granulasi)",
+      "organ": "Kulit / dasar luka",
+      "kelompok": "Penyembuhan luka (Tissue Repair)",
+      "ciriKunci": "Proliferasi pembuluh darah kapiler baru (angiogenesis), proliferasi fibroblas, stroma matriks ekstraseluler edematosa, dan sedikit sel radang.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Jaringan ikat muda dan pembuluh darah kapiler baru yang terbentuk secara mikroskopis di permukaan atau dasar luka selama proses penyembuhan luka (lihat bab Tissue Repair).\n\n- Tumbuh dari dasar luka untuk mengisi defek jaringan.\n- Seiring waktu (tergantung hari penyembuhan), deposisi kolagen meningkat dan jaringan granulasi matang menjadi jaringan parut (scar).",
+        "klinis": "Tidak ada keterangan klinis khusus di sheet; secara klinis tampak pada luka terbuka yang sedang dalam fase penyembuhan (proliferasi) atau dinding abses.",
+        "makro": "- Berwarna **merah atau merah muda (pink)**.\n- Konsistensi **lunak (lembut)**.\n- Permukaan tampak **berbenjol-benjol halus (bumpy/granular)** dan menonjol keluar.\n- Pada abses atau proses radang purulen, tampak kantong berisi nanah dengan dinding jaringan granulasi.",
+        "mikro": "- **Proliferasi pembuluh darah baru (angiogenesis)**: lumen kapiler berisi eritrosit (tampak merah-merah).\n- **Proliferasi fibroblas** (sel berbentuk gelendong/spindel).\n- **Stroma edematosa** (loose interstitial matrix, ditandai bintang hijau di foto berlabel).\n- **Sedikit sel radang** (pada dinding abses, bagian sentral tampak jaringan nekrotik luas berinfiltrat neutrofil, dikelilingi dinding jaringan granulasi).",
+        "normal": "Bandingkan dengan dermis normal yang padat oleh berkas kolagen matang dan jauh lebih sedikit kapiler aktif."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p3/granulation-tissue-makro-1.webp", "jenis": "makro", "caption": "Makroskopis jaringan granulasi pada dasar luka: berwarna merah muda, lunak, dan berpermukaan granular.", "lihat": "Perhatikan warna merah cerah dan permukaan berbintil halus yang tumbuh dari dasar luka."},
+        {"file": "assets/praktikum/p3/granulation-tissue-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran lemah: jaringan granulasi pada dinding lesi dengan stroma longgar.", "lihat": "Amati stroma pucat longgar yang kaya pembuluh darah kecil dan sel radang."},
+        {"file": "assets/praktikum/p3/granulation-tissue-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran sedang: proliferasi kapiler baru dan fibroblas dalam matriks edematosa.", "lihat": "Cari pembuluh darah kecil berjejer bersama sel fibroblas memanjang di antara matriks longgar."},
+        {"file": "assets/praktikum/p3/granulation-tissue-mikro-3.webp", "jenis": "mikro", "caption": "Foto berlabel: bintang hijau = stroma edematosa; panah merah = kapiler baru; panah kuning = fibroblas.", "lihat": "Cocokkan tanda bintang hijau (matriks longgar), panah merah (pembuluh darah berisi eritrosit), dan panah kuning (fibroblas)."}
+      ],
+      "pembeda": "Pembeda dengan **granuloma** (seperti pada TB): jaringan granulasi adalah jaringan penyembuhan luka (kapiler baru + fibroblas + edema), sedangkan granuloma adalah kumpulan makrofag epitelioid + sel datia Langhans pada radang kronis.",
+      "spot": {
+        "gambar": "assets/praktikum/p3/granulation-tissue-mikro-3.webp",
+        "hintKlinis": "Dasar luka terbuka yang sedang dalam fase penyembuhan.",
+        "hintMakro": "Merah muda, lunak, permukaan berbintil (granular).",
+        "hintMikro": "Proliferasi kapiler baru, fibroblas, dan stroma longgar edematosa.",
+        "penjelasan": "Trias mikroskopis proliferasi kapiler baru, fibroblas, dan stroma edematosa longgar adalah ciri khas jaringan granulasi pada penyembuhan luka."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "tuberculosis",
+      "nama": "Tuberculosis (Tuberkulosis)",
+      "organ": "Paru dan testis",
+      "kelompok": "Infeksi (radang kronis granulomatosa)",
+      "ciriKunci": "Granuloma kaseosa: nekrosis kaseosa di tengah, dikelilingi makrofag epitelioid, sel datia Langhans (inti seperti tapal kuda), dan limfosit.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Penyakit granulomatosa kronis menular yang paling sering disebabkan oleh **Mycobacterium tuberculosis** (lihat bab Inflammation bagian Granuloma dan bab Pathology of Infection).\n\n- **TB Primer**: infeksi awal, biasanya di paru bagian bawah/subpleural; dapat laten dan asimtomatik. Membentuk **kompleks Ghon** (fokus Ghon di parenkim paru + keterlibatan KGB hilus) dengan nekrosis di pusatnya.\n- **TB Sekunder**: reaktivasi TB, khas mengenai **apeks paru** (satu atau kedua paru).",
+        "klinis": "- Batuk berdahak persisten, demam terutama malam hari, keringat malam, penurunan berat badan.",
+        "makro": "- **TB Paru**: tampak area **nekrosis kaseosa** (seperti keju pucat/kekuningan) dan kavitas/kerusakan parenkim paru.\n- **TB Testis**: parenkim testis berubah menjadi **massa padat (solid)** akibat radang granulomatosa dan nekrosis.",
+        "mikro": "Granuloma terbagi dua: **kaseosa** (dengan nekrosis) dan **non-kaseosa** (tanpa nekrosis). Tiga elemen kunci yang wajib ditemukan pada TB kaseosa:\n- **Sel datia Langhans** (multinucleated giant cells dengan inti tersusun melingkar/tapal kuda di tepi — panah biru pada foto berlabel).\n- **Sel epitelioid**: makrofag teraktivasi bersitoplasma lebar merah muda menyerupai sel epitel (panah merah).\n- **Nekrosis kaseosa**: massa amorf eosinofilik tanpa struktur sel di pusat granuloma.",
+        "normal": "Alveoli paru normal berdinding tipis dan kosong udara, tanpa kumpulan makrofag epitelioid maupun nekrosis."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p3/tuberculosis-makro-1.webp", "jenis": "makro", "caption": "Makroskopis TB paru: parenkim paru dengan area nekrosis kaseosa luas.", "lihat": "Perhatikan area pucat rapuh (nekrosis) yang merusak struktur spons paru."},
+        {"file": "assets/praktikum/p3/tuberculosis-makro-2.webp", "jenis": "makro", "caption": "Makroskopis TB testis: potongan melintang testis yang tampak padat (solid) dan pucat.", "lihat": "Perhatikan parenkim testis yang memadat menggantikan lobulus normal."},
+        {"file": "assets/praktikum/p3/tuberculosis-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis TB: granuloma dengan area nekrosis kaseosa eosinofilik dan infiltrat radang di tepinya.", "lihat": "Cari area merah muda amorf (nekrosis kaseosa) yang dikelilingi sel epitelioid dan limfosit."},
+        {"file": "assets/praktikum/p3/tuberculosis-mikro-2.webp", "jenis": "mikro", "caption": "Foto berlabel (100×): panah biru menunjuk sel datia Langhans, panah merah menunjuk sel epitelioid.", "lihat": "Perhatikan sel raksasa berinti banyak di tepi (panah biru) di antara deretan sel epitelioid (panah merah)."}
+      ],
+      "pembeda": "Pembeda dengan **pneumonia bakterial**: pneumonia akut penuh neutrofil di rongga alveoli tanpa granuloma, sedangkan TB membentuk granuloma epitelioid + sel datia Langhans + nekrosis kaseosa.",
+      "spot": {
+        "gambar": "assets/praktikum/p3/tuberculosis-mikro-2.webp",
+        "hintKlinis": "Batuk berdahak kronis, demam malam hari, berat badan turun.",
+        "hintMakro": "Area nekrosis pucat seperti keju di apeks paru (atau testis memadat).",
+        "hintMikro": "Granuloma dengan sel datia Langhans, sel epitelioid, dan nekrosis kaseosa.",
+        "penjelasan": "Kombinasi sel datia Langhans, makrofag epitelioid, dan nekrosis kaseosa adalah tanda klasik tuberkulosis."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "bacterial-pneumonia",
+      "nama": "Bacterial Pneumonia (Pneumonia Bakterial)",
+      "organ": "Paru",
+      "kelompok": "Infeksi (radang akut supuratif)",
+      "ciriKunci": "Eksudat supuratif kaya neutrofil mengisi bronkus, bronkiolus, dan rongga alveoli disertai edema serta kongesti kapiler.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Infeksi akut parenkim paru akibat bakteri (lihat bab Respiratory Tract Pathology).\n\n- Mudah terjadi karena banyak mikroba airborne terhirup, aspirasi flora nasofaring saat tidur, atau penurunan daya tahan tubuh.\n- Berdasarkan pola anatomis dan radiologis terbagi dua: **bronkopneumonia** (konsolidasi berbercak mengelilingi bronkiolus) dan **pneumonia lobaris** (konsolidasi merata satu lobus penuh).",
+        "klinis": "- Demam mendadak disertai menggigil (shaking chills).\n- Batuk dengan **sputum mukopurulen**, kadang disertai hemoptisis (batuk darah).\n- Sering mengenai usia ekstrem (anak-anak dan lansia); pada anak, bronkopneumonia sering didahului infeksi saluran napas seperti pertusis (batuk rejan) atau campak (measles).",
+        "makro": "- **Bronkopneumonia**: konsolidasi bersifat **berbercak (patchy)** dan dapat mengenai lebih dari satu lobus.\n- **Pneumonia lobaris**: konsolidasi padat merata pada seluruh satu lobus (mis. stadium hepatisasi kelabu pada foto pembanding).",
+        "mikro": "- **Eksudat supuratif kaya neutrofil** mengisi rongga **bronkus, bronkiolus, dan alveoli**.\n- Tampak pula cairan intraalveolar (edema pada stadium kongesti) dan kongesti pembuluh darah kapiler septum alveoli.",
+        "normal": "Rongga alveoli normal terisi udara (tampak kosong jernih), bukan eksudat sel neutrofil."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p3/bacterial-pneumonia-makro-1.webp", "jenis": "makro", "caption": "Makroskopis pembanding: kiri bronkopneumonia (bercak-bercak konsolidasi), kanan pneumonia lobaris (hepatisasi kelabu merata satu lobus).", "lihat": "Bandingkan bercak konsolidasi tersebar (kiri) dengan pemadatan merata seluruh lobus bawah (kanan)."},
+        {"file": "assets/praktikum/p3/bacterial-pneumonia-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis bronkopneumonia: infiltrat neutrofil padat mengelilingi bronkiolus dan mengisi alveoli sekitar.", "lihat": "Perhatikan rongga alveoli yang penuh oleh sel radang neutrofil."},
+        {"file": "assets/praktikum/p3/bacterial-pneumonia-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis stadium kongesti: cairan intraalveolar (panah putih) dan kongesti kapiler septum alveoli.", "lihat": "Perhatikan cairan pucat di dalam ruang alveoli dan pelebaran kapiler dinding alveoli."}
+      ],
+      "pembeda": "Pembeda dengan **edema paru**: edema paru didominasi cairan merah muda homogen (transudat) dengan sedikit sel radang, sedangkan pneumonia bakterial dipenuhi **neutrofil** (eksudat supuratif).",
+      "spot": {
+        "gambar": "assets/praktikum/p3/bacterial-pneumonia-mikro-1.webp",
+        "hintKlinis": "Demam mendadak, menggigil, batuk berdahak mukopurulen pada lansia atau anak.",
+        "hintMakro": "Konsolidasi berbercak (bronkopneumonia) atau merata satu lobus (lobar).",
+        "hintMikro": "Rongga alveoli dan bronkiolus dipenuhi eksudat neutrofil.",
+        "penjelasan": "Eksudat supuratif penuh neutrofil di dalam bronkiolus dan alveoli merupakan tanda khas pneumonia bakterial akut."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "amoebic-colitis",
+      "nama": "Amoebic Colitis (Kolitis Amebik)",
+      "organ": "Kolon (sekum, kolon asendens, sigmoid, rektum)",
+      "kelompok": "Infeksi parasit",
+      "ciriKunci": "Ditemukan trofozoit Entamoeba histolytica (tampak bulat keunguan di mikroskop) di dinding/mukosa kolon yang mengalami ulserasi.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Infeksi parasit usus besar (amebiasis) yang disebabkan oleh protozoa **Entamoeba histolytica** (lihat bab Gastrointestinal).\n\n- Paling sering mengenai **sekum dan kolon asendens**, juga sering ditemukan pada **kolon sigmoid, rektum**, hingga **apendiks**.",
+        "klinis": "- Nyeri perut, **diare berdarah (disentri)**, dan penurunan berat badan.\n- Komplikasi berat yang dapat terjadi: **kolitis nekrotikans akut** dan **megakolon toksik**.",
+        "makro": "- Mukosa kolon tampak **nodul-nodul kuning** dan area **cokelat menebal** akibat nekrosis dan ulserasi dinding usus.",
+        "mikro": "- Tampak **trofozoit Entamoeba histolytica berwarna keunguan (bulat-oval, kadang mengandung eritrosit yang difagositosis) di dalam jaringan/eksudat mukosa, disertai pembuluh darah yang tampak merah dan infiltrat radang.",
+        "normal": "Mukosa kolon normal memiliki kripta Lieberkühn utuh tanpa ulserasi maupun parasit trofozoit."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p3/amoebic-colitis-makro-1.webp", "jenis": "makro", "caption": "Makroskopis kolon amebiasis: mukosa menunjukkan nodul-nodul kuning dan permukaan kasar.", "lihat": "Cari penonjolan/nodul kekuningan dan area ulserasi pada mukosa usus."},
+        {"file": "assets/praktikum/p3/amoebic-colitis-makro-2.webp", "jenis": "makro", "caption": "Makroskopis spesimen kolon: dinding menebal berwarna cokelat kotor akibat nekrosis.", "lihat": "Perhatikan penebalan dinding dan bercak kecokelatan pada permukaan mukosa."},
+        {"file": "assets/praktikum/p3/amoebic-colitis-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis kolitis amebik: tampak organisme trofozoit Entamoeba sp. keunguan di antara jaringan radang dan pembuluh darah.", "lihat": "Cari badan-badan bulat keunguan (trofozoit ameba) di antara stroma dan pembuluh darah merah."}
+      ],
+      "pembeda": "Pembeda dengan infark usus: infark usus menimbulkan nekrosis hemoragik transmural mendadak tanpa organisme parasit, sedangkan kolitis amebik memperlihatkan trofozoit E. histolytica.",
+      "spot": {
+        "gambar": "assets/praktikum/p3/amoebic-colitis-mikro-1.webp",
+        "hintKlinis": "Nyeri perut dan diare berdarah (disentri) dengan penurunan berat badan.",
+        "hintMakro": "Nodul-nodul kekuningan dan dinding kolon menebal kecokelatan.",
+        "hintMikro": "Tampak trofozoit Entamoeba histolytica bulat keunguan pada mukosa kolon.",
+        "penjelasan": "Identifikasi trofozoit Entamoeba histolytica pada mukosa kolon yang meradang memastikan diagnosis kolitis amebik."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "hpv-cervix",
+      "nama": "HPV in Cervix (Infeksi HPV Serviks)",
+      "organ": "Serviks uteri",
+      "kelompok": "Infeksi virus (lesi prakanker)",
+      "ciriKunci": "Koilosit / koilositosis: sel epitel skuamosa dengan halo jernih perinuklear tegas dan inti membesar, hiperkromatik, serta berkerut (irregular).",
+      "tab": {
+        "deskripsi": "Apa itu? Infeksi Human Papillomavirus (HPV)** yang ditularkan secara seksual dan merupakan penyebab utama karsinoma serviks (lihat bab *Female Reproduction* dan *Exfoliative Cytology*).\n\n- **Faktor risiko**: hubungan seksual pertama pada usia muda, berganti-ganti pasangan, dan infeksi persisten HPV strain risiko tinggi (terutama tipe 16 dan 18).\n- **Spektrum manifestasi**: infeksi subklinis (laten), lesi prakanker (LSIL / HSIL), hingga karsinoma invasif.",
+        "klinis": "Umumnya asimtomatik; paling sering terdeteksi melalui skrining **Pap smear**.",
+        "makro": "Biasanya **tidak tampak kelainan makroskopis** (not usually visible).",
+        "mikro": "Temuan paling penting dan diagnostik adalah **koilosit (koilositosis)** — sel epitel skuamosa yang mengandung partikel HPV:\n- **Vakuola halo perinuklear yang berbatas tegas** mengelilingi inti.\n- **Pembesaran inti** (rasio inti/sitoplasma atau N/C ratio meningkat).\n- **Hiperkromasia inti** dengan membran inti yang **berkerut/ireguler** (raisinoid).",
+        "normal": "Epitel skuamosa serviks normal tersusun teratur dengan inti kecil seragam dan tanpa halo perinuklear."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p3/hpv-cervix-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis serviks dengan infeksi HPV: lapisan superfisial epitel skuamosa menunjukkan sel-sel berhalo jernih.", "lihat": "Perhatikan lapisan atas epitel skuamosa yang tampak banyak ruang jernih melingkari inti gelap."},
+        {"file": "assets/praktikum/p3/hpv-cervix-mikro-2.webp", "jenis": "mikro", "caption": "Ilustrasi LSIL (CIN 1): (A) hiperplasia parabasal sepertiga bawah dan atipia koilositik di atas; (B) pembesaran kuat koilosit.", "lihat": "Pada panel B, amati halo jernih lebar di sekitar inti gelap yang berkerut (koilosit)."}
+      ],
+      "pembeda": "Pembeda dengan **squamous metaplasia** (P2): metaplasia tidak memiliki koilosit maupun atipia inti; infeksi HPV berciri khas koilositosis.",
+      "spot": {
+        "gambar": "assets/praktikum/p3/hpv-cervix-mikro-2.webp",
+        "hintKlinis": "Terdeteksi pada pemeriksaan skrining Pap smear rutin.",
+        "hintMakro": "Biasanya tidak tampak kelainan makroskopis.",
+        "hintMikro": "Koilosit: halo perinuklear tegas dengan inti hiperkromatik berkerut.",
+        "penjelasan": "Koilositosis (halo perinuklear tegas + inti membesar hiperkromatik berkerut) adalah penanda patognomonik infeksi HPV pada epitel skuamosa serviks."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "pulmonary-edema",
+      "nama": "Pulmonary Edema (Edema Paru)",
+      "organ": "Paru",
+      "kelompok": "Gangguan hemodinamik",
+      "ciriKunci": "Paru berat 2–3× normal, berbusa/seperti spons; mikroskopis rongga alveoli terisi cairan eosinofilik homogen (mirip koloid), kapiler kongesti, dan hemosiderofag.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Penimbunan cairan berlebih di ruang interstisial paru dan rongga alveoli (lihat bab Hemodynamic bagian Edema).\n\n- **Patofisiologi**: ketidakseimbangan gaya Starling (mis. gagal jantung kiri), kerusakan sawar alveolus-kapiler, obstruksi limfatik, retensi natrium, atau idiopatik.",
+        "klinis": "- Sesak napas, napas terasa berat, nyeri dada; sering dijumpai pada pasien dewasa (termasuk usia 30–50 tahun ke atas dengan kelainan jantung/paru).",
+        "makro": "- **Berat paru meningkat 2–3× normal**.\n- Konsistensi **seperti spons atau karet busa (foam rubber)**, tepi paru tumpul.\n- Warna **merah pucat (pale-red)** dengan cairan berbusa kemerahan (campuran udara, cairan edema, dan eritrosit) mengalir dari permukaan potong.",
+        "mikro": "- **Rongga alveoli terisi cairan eosinofilik pucat homogen** (bulat-bulat merah muda mirip koloid).\n- **Septum alveoli melebar** karena edema interstisial dan **kapiler alveoli kongesti/melebar**.\n- Ekstravasasi eritrosit ke alveoli yang difagosit makrofag membentuk **hemosiderofag (heart failure cells)**.",
+        "normal": "Rongga alveoli normal kosong berisi udara dengan septum tipis."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p3/pulmonary-edema-makro-1.webp", "jenis": "makro", "caption": "Makroskopis edema paru: paru basah, berat, berwarna merah pucat dengan cairan berbusa keluar saat ditekan/diiris.", "lihat": "Perhatikan cairan berbusa kemerahan pada permukaan potong paru yang tampak basah dan berat."},
+        {"file": "assets/praktikum/p3/pulmonary-edema-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis edema paru pembesaran lemah: rongga alveoli terisi presipitat merah muda homogen.", "lihat": "Cari cairan merah muda halus yang mengisi ruang-ruang alveoli."},
+        {"file": "assets/praktikum/p3/pulmonary-edema-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis berlabel: cairan edema di dalam alveoli, kongesti kapiler septum, dan ekstravasasi eritrosit (hemosiderofag).", "lihat": "Perhatikan ruang alveoli berisi cairan merah muda dan dinding alveoli yang menebal penuh kapiler merah."}
+      ],
+      "pembeda": "Pembeda dengan **pneumonia bakterial**: alveoli pada edema paru terisi cairan merah muda homogen (hampir tanpa neutrofil), sedangkan pneumonia penuh sel neutrofil.",
+      "spot": {
+        "gambar": "assets/praktikum/p3/pulmonary-edema-mikro-2.webp",
+        "hintKlinis": "Sesak napas berat dan rasa tertekan di dada (mis. pada gagal jantung kiri).",
+        "hintMakro": "Paru berat 2–3× normal, seperti spons basah berbusa kemerahan.",
+        "hintMikro": "Rongga alveoli terisi cairan eosinofilik homogen dengan kongesti kapiler dan hemosiderofag.",
+        "penjelasan": "Cairan merah muda homogen di dalam alveoli disertai kongesti kapiler dan ekstravasasi eritrosit adalah ciri khas edema paru."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "hemorrhoids",
+      "nama": "Hemorrhoids (Hemoroid / Wasir)",
+      "organ": "Kanalis analis / rektum distal",
+      "kelompok": "Gangguan hemodinamik (dilatasi vena)",
+      "ciriKunci": "Dilatasi vena mukosa-submukosa dengan trombosis; hemoroid interna dilapisi epitel kolumnar, hemoroid eksterna dilapisi epitel skuamosa.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Pelebaran (varises) pleksus vena hemoroidalis di daerah anorektal.\n\n- **Hemoroid interna**: pelebaran **pleksus vena hemoroidalis superior** (di atas linea dentata).\n- **Hemoroid eksterna**: pelebaran **pleksus vena hemoroidalis inferior** (di bawah linea dentata).\n- **Faktor risiko**: kehamilan, konstipasi kronis/obstipasi, diare persisten, karsinoma rektum, leiomioma uteri, asites, dan hipertensi portal (sirosis hepatis).",
+        "klinis": "- Keluar **darah merah segar** saat buang air besar.\n- Tersering pada pasien dengan konstipasi kronis, wanita multipara/hamil, atau hipertensi portal (sirosis).",
+        "makro": "- Benjolan vena mukosa-submukosa yang melebar berwarna **merah kehitaman (red-black)**.",
+        "mikro": "- **Dilatasi vena submukosa dan ruang sinusoidal** yang tersumbat disertai **trombosis** (massa merah bulat di dalam lumen, kadang sudah mengalami organisasi dan rekanalisasi).\n- **Hemoroid interna**: dilapisi **epitel kolumnar** (mukosa rektum).\n- **Hemoroid eksterna**: dilapisi **epitel skuamosa** (kulit/epitel anus).",
+        "normal": "Pleksus vena anorektal normal berukuran kecil dan tidak menonjol maupun bertrombus."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p3/hemorrhoids-makro-1.webp", "jenis": "makro", "caption": "Skema anatomi: perbandingan letak hemoroid interna (di atas) dan hemoroid eksterna (di bawah).", "lihat": "Perhatikan letak hemoroid interna di dalam mukosa rektum dan eksterna di tepi luar anus."},
+        {"file": "assets/praktikum/p3/hemorrhoids-makro-2.webp", "jenis": "makro", "caption": "Makroskopis spesimen hemoroid: massa vena berbenjol berwarna merah kehitaman.", "lihat": "Perhatikan pembesaran pembuluh vena submukosa yang gelap kemerahan."},
+        {"file": "assets/praktikum/p3/hemorrhoids-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis hemoroid: rongga vena melebar besar berisi massa trombus kemerahan.", "lihat": "Cari lumen vena lebar yang terisi gumpalan merah (trombus)."},
+        {"file": "assets/praktikum/p3/hemorrhoids-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis hemoroid interna berlabel: vena melebar berisi eritrosit dan trombus berorganisasi/rekanalisasi, dilapisi epitel kolumnar.", "lihat": "Perhatikan lapisan epitel kolumnar di tepi atas dan ruang vena besar bertrombus di submukosa."}
+      ],
+      "pembeda": "Pembeda interna vs eksterna di mikroskop: lihat epitel pelapisnya — **kolumnar** = hemoroid interna, **skuamosa** = hemoroid eksterna.",
+      "spot": {
+        "gambar": "assets/praktikum/p3/hemorrhoids-mikro-1.webp",
+        "hintKlinis": "Keluar darah merah segar saat BAB pada pasien konstipasi kronis atau hamil.",
+        "hintMakro": "Benjolan vena mukosa-submukosa berwarna merah kehitaman.",
+        "hintMikro": "Dilatasi vena submukosa berisi trombus, dilapisi epitel kolumnar (interna) atau skuamosa (eksterna).",
+        "penjelasan": "Pelebaran vena submukosa yang besar disertai trombus di bawah epitel anorektal adalah ciri khas hemoroid."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "intestinal-infarction",
+      "nama": "Intestinal Infarction (Infark Usus)",
+      "organ": "Usus halus (tersering)",
+      "kelompok": "Gangguan hemodinamik (infark hemoragik)",
+      "ciriKunci": "Segmen usus tampak gelap/hitam kemerahan (hemoragik); mikroskopis atrofi mukosa, edema lamina propria/submukosa, perdarahan, nekrosis, dan infiltrat PMN/MN.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Nekrosis iskemik dinding usus akibat penurunan mendadak suplai darah arteri (tersering) atau obstruksi aliran balik vena (lebih jarang); lihat bab Hemodynamic bagian Infark dan bab Gastrointestinal.\n\n- Ada dua tipe infark secara umum: **pucat/anemik** (organ padat end-artery) dan **merah/hemoragik** (khas pada usus).\n- **Lebih sering di usus halus** karena pasokan darahnya sangat bergantung pada pembuluh mesenterika (usus besar memiliki lebih banyak pembuluh kolateral/aksesori).",
+        "klinis": "- **Nyeri perut hebat mendadak**, diare berdarah, bising peristaltis berkurang (gambaran **acute abdomen** bersama apendisitis akut, perforasi ulkus peptikum, kolesistitis akut).\n- Jika bakteri menembus dinding usus yang nekrotik dapat memicu **syok** septik.",
+        "makro": "- Segmen usus yang mengalami **infark hemoragik** tampak **gelap kehitaman/merah tua (dusky) dan nekrotik**, kontras tajam dengan segmen usus normal yang berwarna pucat di sebelahnya.",
+        "mikro": "- **Atrofi mukosa** (vili merata/rusak) dan **nekrosis** dinding.\n- **Edema lamina propria dan submukosa**.\n- **Perdarahan (hemorrhage)** luas dan infiltrasi sel radang **PMN/MN**.",
+        "normal": "Usus halus normal memiliki vili mukosa utuh dilapisi epitel kolumnar selapis, lamina propria tipis tanpa perdarahan, kelenjar Brunner (duodenum), muskularis mukosa, submukosa, dan muskularis eksterna yang utuh."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p3/intestinal-infarction-makro-1.webp", "jenis": "makro", "caption": "Makroskopis infark usus: segmen patologis berwarna hitam gelap (atas) dibandingkan segmen usus normal yang pucat (bawah).", "lihat": "Bandingkan segmen usus gelap kehitaman (infark hemoragik) di atas dengan usus pucat normal di bawah."},
+        {"file": "assets/praktikum/p3/intestinal-infarction-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis batas infark (40×): panah menunjuk area nekrosis mukosa di samping mukosa yang masih tampak.", "lihat": "Perhatikan transisi dari mukosa yang masih berstruktur ke area nekrosis pucat kemerahan."},
+        {"file": "assets/praktikum/p3/intestinal-infarction-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis berlabel (40×): atrofi mukosa, edema lamina propria dan submukosa, perdarahan, nekrosis, serta infiltrat PMN dan MN.", "lihat": "Amati ekstravasasi darah merah terang yang membanjiri mukosa dan submukosa."},
+        {"file": "assets/praktikum/p3/intestinal-infarction-mikro-3.webp", "jenis": "mikro", "caption": "Mikroskopis preparat lab: dinding usus dengan nekrosis mukosa dan kongesti/perdarahan submukosa.", "lihat": "Perhatikan hilangnya struktur vili yang tajam dan warna kemerahan akibat perdarahan."},
+        {"file": "assets/praktikum/p3/intestinal-infarction-normal-1.webp", "jenis": "normal", "caption": "Pembanding normal: lapisan dinding usus (mukosa, muskularis mukosa, submukosa, muskularis eksterna).", "lihat": "Gunakan ini untuk mengenali batas lapisan dinding usus yang masih utuh."},
+        {"file": "assets/praktikum/p3/intestinal-infarction-normal-2.webp", "jenis": "normal", "caption": "Pembanding normal pembesaran kuat: epitel kolumnar selapis, lamina propria, dan kelenjar Brunner.", "lihat": "Bandingkan vili mukosa yang utuh rapi ini dengan mukosa atrofi-nekrotik pada infark usus."}
+      ],
+      "pembanding": {"normal": "assets/praktikum/p3/intestinal-infarction-normal-1.webp", "patologis": "assets/praktikum/p3/intestinal-infarction-mikro-2.webp", "catNormal": "Dinding usus normal", "catPato": "Infark usus (hemoragik)"},
+      "pembeda": "Pembeda dengan **kolitis amebik**: infark usus bersifat hemoragik transmural akut tanpa trofozoit parasit.",
+      "spot": {
+        "gambar": "assets/praktikum/p3/intestinal-infarction-mikro-2.webp",
+        "hintKlinis": "Nyeri perut hebat mendadak (acute abdomen), diare berdarah, peristaltis menurun.",
+        "hintMakro": "Segmen usus halus tampak hitam gelap kemerahan (hemoragik) kontras dengan usus pucat.",
+        "hintMikro": "Atrofi mukosa, edema lamina propria/submukosa, perdarahan masif, nekrosis, infiltrat PMN/MN.",
+        "penjelasan": "Nekrosis mukosa disertai perdarahan dan edema luas pada lamina propria/submukosa merupakan gambaran klasik infark hemoragik usus."
+      },
+      "perluDicek": []
+    }
+  ]
+}

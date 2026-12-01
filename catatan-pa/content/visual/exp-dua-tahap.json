@@ -1,0 +1,51 @@
+{
+ "id": "exp-dua-tahap",
+ "jenis": "tahap",
+ "judul": "Karsinogenesis dua tahap pada kulit tikus",
+ "caption": "Satu olesan PAH tidak cukup: tanpa promotor yang berulang, tumor tidak muncul.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Nama tiga tahap (inisiasi, promosi, progresi) dari Robbins.",
+ "cek": [
+  "DMBA",
+  "RAS",
+  "croton"
+ ],
+ "tahap": [
+  {
+   "label": "Inisiasi",
+   "judul": "Inisiasi: mutasi awal",
+   "nada": "bad",
+   "butir": [
+    "Karsinogen (**DMBA**/PAH) dioleskan **sekali**.",
+    "Mengaktifkan onkogen **RAS** (mutasi pada DNA); perubahan menetap."
+   ]
+  },
+  {
+   "label": "Jeda",
+   "judul": "Jeda waktu",
+   "nada": "neutral",
+   "butir": [
+    "Sel termutasi menunggu; belum menjadi tumor."
+   ]
+  },
+  {
+   "label": "Promosi",
+   "judul": "Promosi: dorongan berkembang biak",
+   "nada": "warn",
+   "butir": [
+    "***Croton oil*** (phorbol ester) dioleskan **berulang dan berkala**.",
+    "Promotor merangsang sel termutasi membelah, tapi sendirinya tidak memutasi DNA."
+   ]
+  },
+  {
+   "label": "Progresi",
+   "judul": "Progresi: menjadi ganas",
+   "nada": "bad",
+   "butir": [
+    "Mutasi tambahan menumpuk sampai tumor ganas terbentuk."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "bone-metabolik",
+ "jenis": "banding",
+ "judul": "Penyakit tulang metabolik: tiga yang diujikan",
+ "caption": "Pasangan pemicu → penyakit: vitamin D → rickets; estrogen turun → osteoporosis primer.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Osteomalasia pada dewasa dan sifat Paget dari Robbins.",
+ "cek": [
+  "Rickets",
+  "osteoporosis",
+  "estrogen",
+  "Paget"
+ ],
+ "baris": [
+  "Inti masalah",
+  "Pemicu / pasien"
+ ],
+ "panel": [
+  {
+   "judul": "Rickets (anak) / osteomalasia (dewasa)",
+   "nada": "warn",
+   "nilai": [
+    "Mineralisasi tulang gagal",
+    "Defisiensi **vitamin D** aktif"
+   ]
+  },
+  {
+   "judul": "Osteoporosis",
+   "nada": "bad",
+   "nilai": [
+    "Massa tulang berkurang, tulang rapuh",
+    "Primer: **estrogen turun** pascamenopause. Sekunder: diabetes mellitus, gangguan endokrin, malnutrisi"
+   ]
+  },
+  {
+   "judul": "Penyakit Paget",
+   "nada": "info",
+   "nilai": [
+    "Remodeling tulang kacau: tulang tebal tapi rapuh",
+    "Lansia; predisposisi osteosarkoma sekunder"
+   ]
+  }
+ ]
+}

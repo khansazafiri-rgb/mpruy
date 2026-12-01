@@ -1,0 +1,79 @@
+{
+ "id": "aneurisma-raynaud",
+ "judul": "Aneurisma, diseksi aorta, dan fenomena Raynaud",
+ "slides": [
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39
+ ],
+ "soal": [
+  381
+ ],
+ "pemicu": "Mengapa dinding aorta bisa menggembung seperti balon atau terbelah dua oleh aliran darah, dan mengapa jari tangan sebagian orang mendadak memutih lalu membiru saat terkena udara dingin?",
+ "dariNol": "**Aneurisma** adalah dilatasi lokal abnormal pada pembuluh darah atau jantung akibat melemahnya dinding. Dua penyebab terpenting aneurisma aorta adalah **aterosklerosis** (terutama aorta abdominalis) dan **degenerasi medial kistik (*cystic medial degeneration*)** (mis. sindrom Marfan); penyebab lain: trauma, kongenital (*berry aneurysm*), infeksi (*mycotic aneurysm*), sifilis, dan vaskulitis.",
+ "standar": "{{tabel:0}}\n{{img:s32}}\n{{img:s36}}\n{{img:s37}}\n### Fenomena Raynaud (*Raynaud phenomenon*, slide 38–39)\nDisebabkan oleh **vasokonstriksi berlebihan pada arteri dan arteriol jari tangan/kaki** yang menimbulkan perubahan warna berbatas tegas: **pucat (*pallor*)** akibat iskemia lalu **kebiruan (*cyanosis*)** saat terpapar dingin, kemudian pulih normal saat dihangatkan.\n- **Primer (penyakit Raynaud)**: respons vasomotor berlebihan terhadap **dingin atau stres** tanpa kelainan struktural pembuluh (biasanya bukan perokok, tanpa nyeri iskemik menetap/gangren).\n- **Sekunder**: insufisiensi vaskular akibat penyakit penyerta (**SLE, skleroderma/skrofuloderma, penyakit Buerger, aterosklerosis**).\n{{img:s39}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Aneurisma aorta: penyebab utama = aterosklerosis & degenerasi medial kistik (Marfan). Bedakan true aneurysm (3 lapis utuh), false aneurysm (hematoma luar), dan diseksi (membelah media).",
+  "Fenomena Raynaud: vasokonstriksi jari akibat dingin/stres → pucat → sianosis → pulih saat hangat."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#381**: ujung jari tangan dan kaki berubah **pucat lalu kebiruan** saat terpapar udara dingin, kembali normal saat dihangatkan, bukan perokok, tanpa nyeri iskemik menetap → **Fenomena Raynaud (*Raynaud phenomenon*)**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan aneurisma sejati, pseudoaneurisma, dan diseksi aorta (slide 32–37)",
+   "kolom": [
+    "Jenis",
+    "Struktur dinding",
+    "Ciri & penyebab utama"
+   ],
+   "baris": [
+    [
+     "**Aneurisma sejati (*True aneurysm*)**",
+     "Melibatkan **ketiga lapis dinding utuh** (intima, media, adventisia) yang menipis; bentuk **sakular** (kantong fokal) atau **fusiformis** (sirkumferensial)",
+     "Paling sering di **aorta abdominalis** akibat **aterosklerosis**; lumen sering berisi trombus berlapis, risiko ruptur fatal"
+    ],
+    [
+     "**Aneurisma palsu (*False / pseudoaneurysm*)**",
+     "**Dinding pembuluh robek**, darah keluar membentuk hematoma ekstravaskular yang hanya dibatasi jaringan luar",
+     "Akibat trauma atau ruptur lokal"
+    ],
+    [
+     "**Diseksi aorta (*Aortic dissection*)**",
+     "Darah masuk melalui **robekan intima** (atau ruptur *vasa vasorum*) lalu **membelah lapisan tunika media** membentuk hematoma intramural",
+     "Dipicu **hipertensi** atau **degenerasi medial kistik** (fragmentasi serat elastin pada sindrom Marfan)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan mendasar antara aneurisma sejati dan diseksi aorta?",
+   "jawab": "Aneurisma sejati adalah pelebaran dinding pembuluh dengan ketiga lapis dinding masih utuh, sedangkan diseksi aorta terjadi ketika darah masuk melalui robekan intima dan membelah lapisan tunika media."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Dua penyebab terpenting aneurisma aorta",
+   "belakang": "Aterosklerosis dan degenerasi medial kistik (cystic medial degeneration)."
+  }
+ ],
+ "istilah": [
+  "raynaud"
+ ],
+ "tautan": [
+  "genetic-pediatric",
+  "hemodynamic"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,38 @@
+{
+ "id": "ht-gagal",
+ "jenis": "banding",
+ "judul": "Gagal jantung kiri vs kanan",
+ "caption": "Pola soal #382–#384: sesak saat berbaring → kiri; JVP meningkat dan asites → kanan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Penjelasan kongesti paru vs sistemik dari Robbins.",
+ "cek": [
+  "ortopnea",
+  "JVP",
+  "asites",
+  "PND"
+ ],
+ "baris": [
+  "Akibat",
+  "Keluhan/tanda khas"
+ ],
+ "panel": [
+  {
+   "judul": "Gagal jantung kiri",
+   "nada": "bad",
+   "nilai": [
+    "Darah menumpuk di **paru**",
+    "Sesak saat berbaring (**ortopnea**), terbangun malam sesak (**PND**), batuk dahak bercak darah, ronki basah"
+   ]
+  },
+  {
+   "judul": "Gagal jantung kanan",
+   "nada": "warn",
+   "nilai": [
+    "Darah menumpuk di **sirkulasi sistemik**",
+    "Bengkak kaki, **JVP meningkat**, **asites**, hepar membesar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "istilah": [
+  {
+   "k": "osteoid",
+   "t": "Osteoid",
+   "a": "Matriks organik tulang belum termineralisasi (terutama kolagen tipe I) yang disekresikan oleh osteoblas.",
+   "cari": [
+    "Osteoid"
+   ]
+  },
+  {
+   "k": "riketsia",
+   "t": "Riketsia (Rickets)",
+   "a": "Kelainan mineralisasi osteoid pada anak-anak akibat defisiensi vitamin D aktif, menyebabkan tulang lunak dan deformitas skelet.",
+   "cari": [
+    "Riketsia"
+   ]
+  },
+  {
+   "k": "osteoporosis",
+   "t": "Osteoporosis",
+   "a": "Penurunan massa tulang dan kerusakan mikroarsitektur dengan mineralisasi normal, membuat tulang rapuh; tipe pascamenopause terutama akibat penurunan estrogen.",
+   "cari": [
+    "Osteoporosis"
+   ]
+  },
+  {
+   "k": "paget-bone",
+   "t": "Paget's disease of bone",
+   "a": "Gangguan remodeling tulang 3 fase (osteolitik → campuran → sklerotik) berpola mosaik; merupakan faktor predisposisi utama osteosarkoma sekunder usia lanjut.",
+   "cari": [
+    "Paget's disease of bone"
+   ]
+  },
+  {
+   "k": "pott-disease",
+   "t": "Pott disease (Spondilitis TB)",
+   "a": "Osteomielitis tuberkulosa pada korpus vertebra (sering T12–L2) yang menyebabkan destruksi tulang, fraktur kompresi, abses dingin, dan risiko kompresi medula spinalis.",
+   "cari": [
+    "Pott disease"
+   ]
+  },
+  {
+   "k": "sequestrum",
+   "t": "Sequestrum & Involucrum",
+   "a": "Sequestrum = fragmen tulang mati (nekrotik) pada osteomielitis; Involucrum = selubung tulang baru reaktif yang terbentuk di sekitar sequestrum.",
+   "cari": [
+    "Sequestrum & Involucrum"
+   ]
+  },
+  {
+   "k": "osteoartritis",
+   "t": "Osteoartritis (OA)",
+   "a": "Penyakit degeneratif sendi tersering pada usia lanjut berupa degenerasi/erosi kartilago artikular, osteofit, krepitasi, terutama pada sendi penopang beban (lutut, pinggul).",
+   "cari": [
+    "Osteoartritis"
+   ]
+  },
+  {
+   "k": "pannus",
+   "t": "Pannus",
+   "a": "Massa proliferasi sinovial vaskular dan sel radang kronik pada artritis reumatoid yang menginvasi dan menghancurkan kartilago serta tulang sendi.",
+   "cari": [
+    "Pannus"
+   ]
+  },
+  {
+   "k": "osteoid-osteoma",
+   "t": "Osteoid osteoma",
+   "a": "Neoplasma tulang jinak (<2 cm) di korteks tulang panjang dengan gambaran CT \"nidus\"; nyeri khas memburuk malam hari dan mereda dengan NSAID/aspirin akibat produksi PGE2.",
+   "cari": [
+    "Osteoid osteoma"
+   ]
+  },
+  {
+   "k": "osteokondroma",
+   "t": "Osteokondroma",
+   "a": "Tumor tulang jinak tersering; tonjolan tulang bertangkai di metafisis yang ditutupi tudung kartilago hialin.",
+   "cari": [
+    "Osteokondroma"
+   ]
+  },
+  {
+   "k": "osteosarkoma",
+   "t": "Osteosarkoma",
+   "a": "Keganasan primer tulang tersering (puncak 10–20 thn, dan sekunder usia lanjut pasca-Paget); ditandai Codman triangle dan sel ganas penghasil matriks osteoid.",
+   "cari": [
+    "Osteosarkoma"
+   ]
+  },
+  {
+   "k": "codman-triangle",
+   "t": "Codman triangle",
+   "a": "Bayangan segitiga pada radiologi akibat periosteum yang terangkat oleh tumor tulang ganas yang menembus korteks (klasik pada osteosarkoma).",
+   "cari": [
+    "Codman triangle"
+   ]
+  },
+  {
+   "k": "kondrosarkoma",
+   "t": "Kondrosarkoma",
+   "a": "Keganasan primer tulang penghasil kartilago yang paling banyak menyerang usia dewasa hingga tua (40–60 tahun ke atas), tersering di tulang aksial.",
+   "cari": [
+    "Kondrosarkoma"
+   ]
+  },
+  {
+   "k": "lipoblas",
+   "t": "Lipoblas",
+   "a": "Sel lemak imatur dengan vakuola lipid sitoplasma yang melekukkan inti sel; tanda diagnostik liposarkoma.",
+   "cari": [
+    "Lipoblas"
+   ]
+  },
+  {
+   "k": "rabdomiosarkoma",
+   "t": "Rabdomiosarkoma",
+   "a": "Sarkoma jaringan lunak tersering pada anak dan remaja berdiferensiasi otot rangka (rabdomioblas, desmin+/myogenin+).",
+   "cari": [
+    "Rabdomiosarkoma"
+   ]
+  }
+ ]
+}

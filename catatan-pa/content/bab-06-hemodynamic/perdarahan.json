@@ -1,0 +1,100 @@
+{
+ "id": "perdarahan",
+ "judul": "Perdarahan dan istilahnya",
+ "slides": [
+  19,
+  20,
+  21,
+  22
+ ],
+ "soal": [
+  96,
+  97
+ ],
+ "pemicu": "Bintik kecil di kulit, memar, dan darah yang menggumpal di otak: semuanya ‘perdarahan’, tetapi ukurannya menentukan namanya.",
+ "dariNol": "**Perdarahan (hemorrhage)** = keluarnya darah dari pembuluh ke ruang ekstravaskular. Kapiler berdarah pada kongesti kronik. Ruptur arteri/vena besar hampir selalu akibat **jejas pembuluh** (trauma, aterosklerosis, erosi radang atau tumor). Perdarahan bisa keluar tubuh atau terkurung dalam jaringan (**hematoma** = kumpulan darah di dalam jaringan).",
+ "standar": "{{tabel:0}}\n{{img:s21}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Petekie 1-2 mm, purpura 3-5 mm, ekimosis 1-2 cm; hematoma = kumpulan darah di jaringan."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Perdarahan di bawah kulit/mukosa: **petekie, purpura, ekimosis** (hemoperitoneum dan sejenisnya adalah rongga tubuh). Penumpukan darah terlokalisasi di parenkim otak = **hematoma**. Volume kecil di lokasi kritis/ruang tertutup (kranium) bisa fatal."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Istilah perdarahan (slide 20, 22)",
+   "kolom": [
+    "Istilah",
+    "Arti"
+   ],
+   "baris": [
+    [
+     "**Petekie**",
+     "Perdarahan kecil 1-2 mm di kulit, mukosa, serosa"
+    ],
+    [
+     "**Purpura**",
+     "3-5 mm"
+    ],
+    [
+     "**Ekimosis**",
+     "Hematoma subkutan lebih besar (1-2 cm; memar/lebam)"
+    ],
+    [
+     "Hematoma",
+     "Penumpukan darah terlokalisasi di jaringan (mis. parenkim otak)"
+    ],
+    [
+     "Hemotoraks, hemoperikardium, hemoperitoneum, hemartrosis",
+     "Darah di rongga pleura, perikardium, peritoneum, sendi"
+    ],
+    [
+     "Epistaksis",
+     "Perdarahan hidung"
+    ],
+    [
+     "Hemoptisis",
+     "Perdarahan paru yang dibatukkan"
+    ],
+    [
+     "Hematemesis",
+     "Muntah darah"
+    ],
+    [
+     "Melena",
+     "Tinja hitam (darah tercerna)"
+    ],
+    [
+     "Hematokezia",
+     "Tinja berdarah merah segar"
+    ],
+    [
+     "Hematokel",
+     "Darah dalam kantong (tunika vaginalis)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Beda petekie, purpura, dan ekimosis?",
+   "jawab": "Ukuran: 1-2 mm, 3-5 mm, dan 1-2 cm (hematoma subkutan)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Melena vs hematokezia",
+   "belakang": "Melena: tinja hitam; hematokezia: tinja merah segar"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "cell-injury#penyebab"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

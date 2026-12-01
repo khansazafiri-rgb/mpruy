@@ -1,0 +1,98 @@
+{
+ "s4c": {
+  "slide": 4,
+  "clip": [
+   -0.18,
+   -0.15,
+   1.18,
+   0.95
+  ],
+  "alt": "Empat klasifikasi model eksperimental: in vivo, ex vivo, in vitro, dan in silico",
+  "caption": "Empat klasifikasi model eksperimental: in vivo, ex vivo, in vitro, dan in silico",
+  "lihat": "Keempat pendekatan saling melengkapi untuk menjawab pertanyaan mekanisme penyakit."
+ },
+ "s9c": {
+  "slide": 9,
+  "clip": [
+   -0.18,
+   -0.08,
+   1.18,
+   1.02
+  ],
+  "alt": "SCID mice sebagai model hewan imunodefisiensi (tanpa sel B dan T) untuk penelitian xenograft tumor",
+  "caption": "SCID mice sebagai model hewan imunodefisiensi (tanpa sel B dan T) untuk penelitian xenograft tumor",
+  "lihat": "Berbeda dari nude mice (mutasi Foxn1, tanpa timus/sel T saja), SCID kehilangan sel T maupun sel B."
+ },
+ "s11c": {
+  "slide": 11,
+  "clip": [
+   -0.18,
+   -0.08,
+   1.18,
+   1.02
+  ],
+  "alt": "Pembuatan Transgenic mouse: menyisipkan gen asing ke dalam genom mencit untuk mempelajari ekspresi gen in vivo",
+  "caption": "Pembuatan Transgenic mouse: menyisipkan gen asing ke dalam genom mencit untuk mempelajari ekspresi gen in vivo",
+  "lihat": "Bandingkan: transgenic = tambah gen asing; knockout = matikan gen asli."
+ },
+ "s19c": {
+  "slide": 19,
+  "clip": [
+   -0.18,
+   -0.08,
+   1.18,
+   1.02
+  ],
+  "alt": "Skema karsinogenesis dua tahap (Two-Stage Carcinogenesis): inisiasi DMBA (1×) → promosi TPA/croton oil (berulang) → progresi",
+  "caption": "Skema karsinogenesis dua tahap (Two-Stage Carcinogenesis): inisiasi DMBA (1×) → promosi TPA/croton oil (berulang) → progresi",
+  "lihat": "Urutan sangat menentukan: inisiator sekali dulu, lalu promotor berulang berkala."
+ },
+ "s20c": {
+  "slide": 20,
+  "clip": [
+   -0.18,
+   -0.15,
+   1.18,
+   0.95
+  ],
+  "alt": "Empat model eksperimental kanker kimiawi: payudara (MNU/DMBA), kulit (DMBA + TPA), kolon, dan paru (Benzo[a]pyrene)",
+  "caption": "Empat model eksperimental kanker kimiawi: payudara (MNU/DMBA), kulit (DMBA + TPA), kolon, dan paru (Benzo[a]pyrene)",
+  "lihat": "Setiap organ memiliki senyawa induktor eksperimental yang khas."
+ },
+ "s21c": {
+  "slide": 21,
+  "clip": [
+   -0.18,
+   -0.08,
+   1.18,
+   1.02
+  ],
+  "alt": "Perbandingan karsinogen kanker payudara: MNU (hormone-dependent) dan DMBA (aktivasi MYC/cyclin D1 & Wnt)",
+  "caption": "Perbandingan karsinogen kanker payudara: MNU (hormone-dependent) dan DMBA (aktivasi MYC/cyclin D1 & Wnt)",
+  "lihat": "Kedua senyawa ini (MNU dan DMBA) adalah standar klasik model kanker payudara in vivo."
+ },
+ "s27c": {
+  "slide": 27,
+  "clip": [
+   -0.18,
+   -0.08,
+   1.18,
+   1.02
+  ],
+  "alt": "Keunggulan dan keterbatasan kultur sel (in vitro) dibanding hewan coba (in vivo)",
+  "caption": "Keunggulan dan keterbatasan kultur sel (in vitro) dibanding hewan coba (in vivo)",
+  "lihat": "Lingkungan dan variabel percobaan yang terkendali adalah keunggulan utama metode kultur jaringan."
+ },
+ "s30c": {
+  "slide": 30,
+  "clip": [
+   -0.18,
+   -0.15,
+   1.18,
+   0.95
+  ],
+  "alt": "Prinsip etika 3R (Replacement, Reduction, Refinement) dalam patologi eksperimental",
+  "caption": "Prinsip etika 3R (Replacement, Reduction, Refinement) dalam patologi eksperimental",
+  "lihat": "Setiap penelitian dengan hewan coba wajib mendapat persetujuan komite etik hewan."
+ }
+}

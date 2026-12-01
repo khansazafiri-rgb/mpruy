@@ -1,0 +1,59 @@
+{
+ "id": "kid-pohon",
+ "jenis": "pohon",
+ "judul": "Glomerulopati mana? Telusuri dari gejala",
+ "caption": "Latihan membedakan sindrom nefrotik, PSGN, dan penyakit Berger.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "",
+ "cek": [
+  "nefrotik",
+  "PSGN",
+  "Berger"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Gejala yang dominan?",
+   "opsi": [
+    {
+     "t": "Proteinuria masif tanpa hematuria + edema anasarka",
+     "ke": "nef"
+    },
+    {
+     "t": "Hematuria (urin kemerahan) + hipertensi",
+     "ke": "q2"
+    }
+   ]
+  },
+  "q2": {
+   "tanya": "Berapa lama setelah infeksi?",
+   "opsi": [
+    {
+     "t": "1–4 minggu setelah impetigo/faringitis",
+     "ke": "psgn"
+    },
+    {
+     "t": "1–2 hari setelah infeksi saluran napas atas",
+     "ke": "iga"
+    }
+   ]
+  },
+  "nef": {
+   "hasil": "Sindrom nefrotik",
+   "nada": "info",
+   "alasan": "Podosit rusak; ada hiperlipidemia dan lipiduria."
+  },
+  "psgn": {
+   "hasil": "PSGN (glomerulonefritis pascastreptokokus)",
+   "nada": "bad",
+   "alasan": "Deposisi kompleks imun setelah infeksi *S. pyogenes* strain nefritogenik."
+  },
+  "iga": {
+   "hasil": "IgA nefropati (penyakit Berger)",
+   "nada": "bad",
+   "alasan": "Deposisi IgA di mesangium; hematuria berulang muncul sangat cepat setelah infeksi."
+  }
+ }
+}

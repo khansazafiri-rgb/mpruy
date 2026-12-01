@@ -1,0 +1,90 @@
+{
+ "id": "gagal-hati",
+ "judul": "Gagal hati (akut, kronik, acute-on-chronic) dan hepatitis B vertikal",
+ "slides": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "soal": [
+  300,
+  304,
+  305
+ ],
+ "pemicu": "Seberapa besar cadangan hati manusia sebelum akhirnya gagal berfungsi, dan mengapa gagal hati membuat pasien mengalami koma, memar-memar, serta telapak tangan memerah?",
+ "dariNol": "**Gagal hati (*liver failure*)** adalah konsekuensi klinis terberat dari penyakit hati. Karena hati punya cadangan fungsional besar, **80% hingga 90% fungsi hati harus hilang terlebih dahulu** sebelum gagal hati muncul.",
+ "standar": "{{tabel:0}}\n*Catatan penularan Hepatitis B* (⚠️ dari soal #300/Robbins, bukan slide K16): jalur **penularan vertikal virus Hepatitis B** yang paling sering terjadi dari ibu ke bayinya adalah **paparan darah/cairan selama proses persalinan melalui jalan lahir ibu** (perinatal/intrapartum).\n### Manifestasi klinis gagal hati (slide 23–25)\nSetiap gejala gagal hati bisa ditarik langsung dari hilangnya fungsi normal hati:\n- **Ikterus (*jaundice*)**: gagal mengekskresikan bilirubin.\n- **Edema & asites**: **hipoalbuminemia** (gagal sintesis albumin → tekanan onkotik turun).\n- **Hiperamonemia → Ensefalopati hepatik**: **gangguan siklus urea hati** membuat **amonia serum** menumpuk dan meracuni otak (disorientasi hingga koma).\n- **Eritema palmaris** (vasodilatasi lokal telapak tangan) dan **spider angiomas**: akibat **gangguan metabolisme estrogen** (**hiperestrogenisme**). Pada pria juga memicu **hipogonadisme dan ginekomastia**.\n- **Koagulopati**: gangguan sintesis **faktor pembekuan II, VII, IX, dan X**.\n- **Kegagalan multiorgan** (*multiple organ systems failure*).\n{{img:s24c}}\n{{img:s25}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Gagal hati muncul setelah 80–90% fungsi hati hilang; dibagi akut (nekrosis masif), kronik (tersering, sirosis), dan acute-on-chronic.",
+  "Gejala gagal hati: ikterus, edema (albumin ↓), ensefalopati hepatik (amonia ↑), eritema palmaris & spider angioma (estrogen ↑), koagulopati (faktor II, VII, IX, X).",
+  "Penularan vertikal HBV tersering: paparan darah/cairan saat persalinan melalui jalan lahir."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal di sini: **#300** (penularan vertikal HBV tersering → **paparan darah/cairan selama proses persalinan melalui jalan lahir ibu**), **#304** (tanda fisik kulit akibat hiperestrogenisme pada sirosis → **Eritema palmaris dan spider angioma**), dan **#305** (pasien sirosis alkoholik disorientasi hingga koma → pemeriksaan lab yang menjelaskan ensefalopati = **Amonia serum**)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Tiga skenario klinis gagal hati (slide 17–22)",
+   "kolom": [
+    "Skenario",
+    "Definisi / ciri utama",
+    "Penyebab tersering & histologi"
+   ],
+   "baris": [
+    [
+     "**1. Gagal hati akut** (*Acute liver failure*)",
+     "Penyakit hati yang menimbulkan **ensefalopati hepatik dalam 6 bulan** sejak diagnosis awal (*fulminant*: <2 minggu dari onset ikterus; *subfulminant*: <3 bulan)",
+     "Obat-obatan, hepatitis virus (A, B, E). Gambaran histologi khas: **nekrosis hepar masif**"
+    ],
+    [
+     "**2. Gagal hati kronik** (*Chronic liver failure*)",
+     "Jalur **tersering** menuju gagal hati; ujung dari kerusakan kronis yang berakhir pada **sirosis**",
+     "Hepatitis B kronik, hepatitis C kronik, NAFLD, dan penyakit hati alkoholik"
+    ],
+    [
+     "**3. Acute-on-chronic liver failure**",
+     "Dekompensasi mendadak pada pasien penyakit hati kronis/sirosis yang sebelumnya terkompensasi baik",
+     "Pemicu hepatik: superinfeksi HDV pada HBV kronik, resistensi obat hepatitis, infiltrasi kanker primer/metastasis. Pemicu sistemik: sepsis, gagal jantung akut, cedera toksik tambahan"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pasien sirosis dan gagal hati sering mengalami eritema palmaris, spider angioma, dan ginekomastia?",
+   "jawab": "Karena hati yang rusak gagal memetabolisme estrogen (hiperestrogenisme), sehingga memicu vasodilatasi kulit dan stimulasi jaringan payudara."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Korelasi histologis gagal hati akut",
+   "belakang": "Nekrosis hepar masif (massive hepatic necrosis)."
+  },
+  {
+   "depan": "Faktor pembekuan yang terganggu pada gagal hati",
+   "belakang": "Faktor II, VII, IX, dan X."
+  }
+ ],
+ "istilah": [
+  "ensefalopati-hepatik"
+ ],
+ "tautan": [
+  "hemodynamic",
+  "breast#anatomi-gejala"
+ ],
+ "perluDicek": [
+  "Jalur penularan vertikal HBV melalui paparan darah/cairan saat persalinan jalan lahir (soal #300) berasal dari soal tabulasi/Robbins, tidak dirinci di slide K16."
+ ],
+ "visual": []
+}

@@ -1,0 +1,117 @@
+{
+ "id": "grading-prognosis-terapi",
+ "judul": "Grading Nottingham, faktor prognosis, terapi target, dan konteks khusus",
+ "slides": [
+  56,
+  57,
+  58,
+  59,
+  60,
+  61
+ ],
+ "soal": [],
+ "pemicu": "Setelah diagnosis kanker payudara ditegakkan, angka dan penanda apa yang dipakai patolog dan onkolog untuk memprediksi agresivitas tumor sekaligus memilih obat yang paling tepat?",
+ "dariNol": "Diagnosis \"kanker payudara\" belum cukup untuk menentukan terapi. Dokter butuh **derajat keganasan mikroskopis (grading Nottingham)**, **stadium penyebaran (TNM + AJCC 8th ed.)**, dan **profil biomarker (ER, PR, HER2, Ki-67, BRCA)** agar terapi bersifat presisi (*biomarker-guided therapy*).",
+ "standar": "### Nottingham Score (Grading Histologi)\nMenilai tiga komponen (masing-masing skor 1 sampai 3), lalu dijumlahkan (**A + B + C**, rentang 3–9):\n{{tabel:0}}\n- **Grade I**: total skor **3–5** (diferensiasi baik).\n- **Grade II**: total skor **6 atau 7** (diferensiasi sedang).\n- **Grade III**: total skor **8 atau 9** (diferensiasi buruk / agresif).\n{{img:s56}}\n### Faktor prognosis dan prediktif\n- **Ukuran tumor (pT)**: lebih kecil lebih baik (**<2 cm**).\n- **Status kelenjar getah bening (pN)** dan jumlah KGB positif; **metastasis jauh (pM)**: **stadium TNM**.\n- **Tipe histologi dan grade Nottingham**.\n- **Status ER, PR, dan HER2**: sekaligus **prognostik** dan **prediktif** respons terapi.\n- **Proliferasi** (hitungan mitosis, **Ki-67**) dan uji ekspresi multigen (mis. **Oncotype DX**) pada penyakit ER+/HER2–.\n- **Tumor-infiltrating lymphocytes (TILs)**: prognosis lebih baik, terutama pada **triple-negative** dan **HER2+**.\n- **AJCC edisi ke-8 (*pathological prognostic stage*)**: menggabungkan T, N, M dengan **grade, ER, PR, dan HER2**.\n{{img:s58}}\n### Terapi berbasis biomarker (*Biomarker-guided therapy*)\n{{tabel:1}}\n### Kanker payudara pria dan realitas di Indonesia\n- **Male breast cancer (kanker payudara pria)**: rasio **1 : 100** dibanding wanita; terjadi pada **usia lanjut**; **ulserasi kulit lebih sering** (karena jaringan payudara pria tipis); **50% kasus** sudah melibatkan KGB aksila dan lebih sering bermetastasis jauh ke **paru, otak, tulang, dan hati**.\n- **Situasi di Indonesia**: masih banyak pasien baru datang berobat pada **stadium lanjut (Stage III)** dengan massa besar, ulserasi kulit, atau melibatkan dinding dada, sehingga edukasi deteksi dini sangat krusial.\n{{img:s60}}\n{{img:s61}}\n{{viz:br-nottingham}}\n",
+ "ringkas": [
+  "Nottingham Score = tubulus + pleomorfisme inti + mitosis (Grade I: 3–5, Grade II: 6–7, Grade III: 8–9).",
+  "Prognosis (AJCC 8th ed.): TNM + grade + ER/PR/HER2; plus Ki-67/Oncotype DX dan TILs.",
+  "Terapi: Luminal → endokrin/CDK4-6i; HER2+ → anti-HER2 (trastuzumab); TNBC → kemo ± anti-PD-1; BRCA1/2 → PARP inhibitor (olaparib).",
+  "Kanker payudara pria: rasio 1:100, usia lanjut, ulserasi lebih sering, 50% KGB aksila positif, metastasis ke paru/otak/tulang/hati."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Komponen dan derajat Nottingham Score (slide 56 ⚠️ rincian skor A, B, C dibaca dari gambar)",
+   "kolom": [
+    "Skor",
+    "A. Pembentukan tubulus",
+    "B. Pleomorfisme inti",
+    "C. Aktivitas mitosis (per 10 HPF)"
+   ],
+   "baris": [
+    [
+     "1",
+     "Mayoritas tumor (>75%)",
+     "Kecil, teratur, seragam",
+     "0–8 mitosis / 10 HPF"
+    ],
+    [
+     "2",
+     "Derajat sedang (10–75%)",
+     "Peningkatan ukuran & variasi sedang",
+     "9–17 mitosis / 10 HPF"
+    ],
+    [
+     "3",
+     "Sedikit sampai tidak ada (<10%)",
+     "Variasi sangat mencolok (marked)",
+     "≥18 mitosis / 10 HPF"
+    ]
+   ]
+  },
+  {
+   "judul": "Terapi sistemik dan target menurut subtipe biomarker (slide 59)",
+   "kolom": [
+    "Subtipe",
+    "Biomarker kunci",
+    "Contoh terapi target / sistemik"
+   ],
+   "baris": [
+    [
+     "Luminal (ER+, HER2–)",
+     "ER, PR; grade, Ki-67; uji multigen (mis. Oncotype DX)",
+     "Terapi endokrin; inhibitor CDK4/6; kemoterapi dipandu risiko genomik"
+    ],
+    [
+     "HER2-positif",
+     "HER2 IHC / ISH",
+     "Agen anti-HER2: **trastuzumab**, pertuzumab, T-DM1, trastuzumab deruxtecan"
+    ],
+    [
+     "Triple-negative",
+     "ER–, PR–, HER2–; TILs; PD-L1 (CPS) pada metastasis",
+     "Kemoterapi ± inhibitor PD-1 (pembrolizumab); Trop-2 ADC (sacituzumab govitecan)"
+    ],
+    [
+     "Karier germline BRCA1/2",
+     "Uji germline BRCA1/2",
+     "**Inhibitor PARP (olaparib)**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Sebuah kanker payudara memiliki tubulus 20% (skor 2), pleomorfisme inti mencolok (skor 3), dan 20 mitosis/10 HPF (skor 3). Termasuk Grade berapa?",
+   "jawab": "Total skor = 2 + 3 + 3 = 8 → Grade III."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Obat target utama untuk kanker payudara HER2-positif dan karier BRCA1/2",
+   "belakang": "HER2+: anti-HER2 (trastuzumab, pertuzumab, T-DM1, T-DXd); BRCA1/2: PARP inhibitor (olaparib)."
+  },
+  {
+   "depan": "Rasio dan ciri khas kanker payudara pria",
+   "belakang": "Rasio 1:100 dibanding wanita, usia lanjut, ulserasi lebih sering, 50% keterlibatan KGB aksila."
+  }
+ ],
+ "istilah": [
+  "nottingham"
+ ],
+ "tautan": [
+  "neoplasia"
+ ],
+ "perluDicek": [
+  "Rincian angka skor per komponen Nottingham (slide 56) dibaca dari gambar slide."
+ ],
+ "visual": [
+  {
+   "id": "br-nottingham",
+   "tipe": "spec",
+   "file": "content/visual/br-nottingham.json"
+  }
+ ]
+}

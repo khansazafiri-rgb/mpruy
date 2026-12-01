@@ -1,0 +1,70 @@
+{
+ "id": "faktor-tumbuh",
+ "judul": "Faktor tumbuh dan cara kerjanya",
+ "slides": [
+  16,
+  17,
+  18,
+  19
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana sel tahu kapan harus membelah?",
+ "dariNol": "**Faktor tumbuh (growth factor)** adalah pesan kimia yang menyuruh sel membelah dan bertahan hidup. Nama-namanya biasanya berakhiran ‘GF’: EGF, TGF, PDGF, VEGF, FGF.",
+ "standar": "Proliferasi sel dapat dipicu oleh faktor tumbuh, hormon, dan sitokin yang dibuat leukosit, sel parenkim, dan jaringan ikat. Efeknya: **memperbanyak populasi sel**, **memicu mitosis**, **memperbesar sel**, **melindungi dari apoptosis (survival)**, serta merangsang migrasi, diferensiasi, **angiogenesis**, kontraktilitas, dan fibrogenesis. Faktor tumbuh dapat merangsang atau menghambat, dan bisa bekerja pada banyak jenis sel.\n{{img:s17}}\n{{tabel:0}}\n{{kotak:0}}\nReseptor ada di **permukaan membran** sel; reseptor **di dalam sel** hanya bisa dicapai zat yang **hidrofobik** (vitamin D, hormon steroid, hormon tiroid).\n{{img:s18}}\n",
+ "ringkas": [
+  "Faktor tumbuh: mitosis, survival, migrasi, angiogenesis, fibrogenesis; nama berakhiran GF.",
+  "Pensinyalan: autokrin, parakrin (terpenting untuk perbaikan), endokrin. Reseptor intraseluler hanya untuk zat hidrofobik."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "intuisi",
+   "isi": "Untuk perbaikan jaringan, **parakrin** paling penting: sel radang, endotel, fibroblas, dan sel parenkim ‘mengobrol’ secara lokal."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Tiga cara pensinyalan (slide 18)",
+   "kolom": [
+    "Tipe",
+    "Cara kerja",
+    "Contoh"
+   ],
+   "baris": [
+    [
+     "Autokrin",
+     "Zat bekerja pada sel yang menyekresinya",
+     "Proliferasi limfosit, regenerasi hati"
+    ],
+    [
+     "Parakrin",
+     "Mempengaruhi sel di sekitarnya",
+     "Merekrut sel radang, penyembuhan luka"
+    ],
+    [
+     "Endokrin",
+     "Bekerja pada sel target yang jauh (lewat darah)",
+     "Hormon"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Sebut tiga tipe pensinyalan faktor tumbuh dan satu contoh tiap tipe.",
+   "jawab": "Autokrin (proliferasi limfosit), parakrin (penyembuhan luka), endokrin (hormon)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Pensinyalan terpenting dalam perbaikan jaringan",
+   "belakang": "Parakrin (komunikasi lokal sel radang, endotel, fibroblas, sel parenkim)"
+  }
+ ],
+ "istilah": [
+  "vegf"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

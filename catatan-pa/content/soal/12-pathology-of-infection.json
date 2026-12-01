@@ -1,0 +1,519 @@
+{
+ "bab": "pathology-of-infection",
+ "judul": "Pathology of Infection",
+ "jumlah": 23,
+ "soal": [
+  {
+   "id": "pathology-of-infection-239",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 239,
+   "subtopik": "patogen-utama",
+   "stem": "Agen infeksius obligat intraseluler yang sangat kecil dan hanya mengandung genom asam nukleat (DNA atau RNA) dengan selubung protein adalah...",
+   "opsi": {
+    "A": "Bakteri",
+    "B": "Virus",
+    "C": "Prion",
+    "D": "Protozoa",
+    "E": "Fungi"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Virus adalah agen infeksius obligat intraseluler berukuran sangat kecil yang hanya tersusun atas genom asam nukleat (DNA atau RNA) dan selubung protein (kapsid), bergantung pada mesin sel inang.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#patogen-utama"
+  },
+  {
+   "id": "pathology-of-infection-240",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 240,
+   "subtopik": "patogen-utama",
+   "stem": "Nava terinfeksi mikroba dengan gejala klinis timbul tonjolan bertangkai pada kulit sekitar organ genital. Agen penyebabnya berukuran 20-300 nm dan tersusun atas asam nukleat terbungkus kapsid. Jenis agen infeksius tersebut adalah...",
+   "opsi": {
+    "A": "Helminth",
+    "B": "Bakteri",
+    "C": "Prion",
+    "D": "Virus",
+    "E": "Jamur"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Tonjolan bertangkai pada kulit genital (kondiloma akuminata) disebabkan oleh Human Papillomavirus (HPV), yaitu virus berukuran 20–300 nm dengan genom asam nukleat terbungkus kapsid.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#patogen-utama"
+  },
+  {
+   "id": "pathology-of-infection-241",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 241,
+   "subtopik": "tb",
+   "stem": "Infeksi virus Varicella-Zoster menyebabkan kerusakan langsung sel epitel kulit sehingga lapisan epidermis terpisah dan terbentuk vesikel (blister). Pola reaksi jaringan infeksius tersebut termasuk...",
+   "opsi": {
+    "A": "Radang supuratif",
+    "B": "Radang granulomatosa",
+    "C": "Pembentukan jaringan parut primer",
+    "D": "Reaksi sitopatik (cytopathic-cytoproliferative)",
+    "E": "Radang kronik non-spesifik"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Infeksi virus seperti Varicella-Zoster secara khas menimbulkan pola reaksi sitopatik-sitoproliferatif, berupa kerusakan langsung sel epitel yang membentuk lepuh/vesikel dan badan inklusi.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#tb"
+  },
+  {
+   "id": "pathology-of-infection-242",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 242,
+   "subtopik": "mekanisme-jejas",
+   "stem": "Kemampuan penempelan dan kekhususan suatu virus untuk hanya menginfeksi jenis sel atau jaringan inang tertentu ditentukan oleh...",
+   "opsi": {
+    "A": "Protein F bakteri",
+    "B": "Tropisme virus (virus tropism)",
+    "C": "Protein M streptokokus",
+    "D": "Enzim hialuronidase",
+    "E": "Toll-like receptor makrofag"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Tropisme virus (virus tropism) menentukan spesifisitas jenis sel atau jaringan yang dapat diinfeksi virus, terutama bergantung pada kecocokan protein permukaan virus dengan reseptor sel inang.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#mekanisme-jejas"
+  },
+  {
+   "id": "pathology-of-infection-243",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 243,
+   "subtopik": "mekanisme-jejas",
+   "stem": "Zizi mengalami demam disertai munculnya bintik-bintik/vesikel putih kecil di mukosa mulut (Koplik spots) yang kemudian diikuti ruam makulopapular kemerahan di seluruh tubuhnya. Virus penyebab kondisi Zizi adalah...",
+   "opsi": {
+    "A": "Varicella-zoster virus",
+    "B": "Measles virus (virus campak)",
+    "C": "Cytomegalovirus",
+    "D": "Human papillomavirus",
+    "E": "Herpes simplex virus"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Bercak putih kecil di mukosa bukal (Koplik spots) yang diikuti ruam makulopapular kemerahan merupakan manifestasi patognomonik infeksi Measles virus (virus campak).",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#mekanisme-jejas"
+  },
+  {
+   "id": "pathology-of-infection-244",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 244,
+   "subtopik": "tb",
+   "stem": "Gambaran perubahan seluler berupa inti keriput hiperkromatik dikelilingi halo perinuklear jernih yang menjadi petanda khas infeksi HPV pada epitel skuamosa (termasuk verruca vulgaris) adalah...",
+   "opsi": {
+    "A": "Hipoplasia",
+    "B": "Metaplasia",
+    "C": "Koilositosis (koilosit)",
+    "D": "Ground-glass giant cell",
+    "E": "Hiperkeratosis ortokeratotik"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Koilositosis (koilosit) ditandai inti hiperkromatik keriput (raisinoid) dengan halo perinuklear jernih, merupakan perubahan sitopatik khas akibat infeksi HPV pada epitel skuamosa.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#tb"
+  },
+  {
+   "id": "pathology-of-infection-245",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 245,
+   "subtopik": "patogen-utama",
+   "stem": "Nava (30 tahun, menikah 5 tahun, belum memiliki anak) datang ke klinik untuk pemeriksaan Pap smear dan ditemukan gambaran koilositosis akibat infeksi HPV. Karakteristik agen infeksi penyebabnya adalah...",
+   "opsi": {
+    "A": "Terwarnai ungu oleh kristal violet Gram",
+    "B": "Mikroorganisme terdiri atas untai DNA",
+    "C": "Berada dalam bentukan kista berdinding tebal",
+    "D": "Merupakan organisme eukariotik bersel tunggal",
+    "E": "Memiliki dinding sel yang mengandung karbohidrat kompleks"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Human Papillomavirus (HPV) penyebab koilositosis merupakan virus DNA untai ganda (dsDNA) tak berselubung yang menginfeksi sel epitel skuamosa.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#patogen-utama"
+  },
+  {
+   "id": "pathology-of-infection-246",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 246,
+   "subtopik": "patogen-utama",
+   "stem": "Struktur dinding dan membran sel pada bakteri Gram negatif memiliki ciri spesifik berupa...",
+   "opsi": {
+    "A": "Memiliki lapisan peptidoglikan yang sangat tebal",
+    "B": "Memiliki dinding sel kaku yang mengandung kitin",
+    "C": "Memiliki kemampuan dimorfisme termal",
+    "D": "Memiliki lapisan peptidoglikan tipis yang diliputi membran luar (outer membrane)",
+    "E": "Memiliki filamen helikal panjang tanpa dinding sel"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Bakteri Gram negatif memiliki lapisan peptidoglikan tipis yang dikelilingi membran luar (outer membrane) kaya lipopolisakarida (LPS), berbeda dari Gram positif yang berpeptidoglikan tebal.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#patogen-utama"
+  },
+  {
+   "id": "pathology-of-infection-247",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 247,
+   "subtopik": "mekanisme-jejas",
+   "stem": "Senyawa lipopolisakarida (LPS) yang berperan penting dalam patogenesis syok septik pada infeksi bakteri merupakan...",
+   "opsi": {
+    "A": "Endotoksin yang tersimpan di sitoplasma bakteri",
+    "B": "Endotoksin pada membran bakteri Gram positif",
+    "C": "Endotoksin pada membran luar (outer membrane) bakteri Gram negatif",
+    "D": "Eksotoksin protein yang disekresikan aktif oleh bakteri",
+    "E": "Enzim protease perusak kolagen ekstraseluler"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Lipopolisakarida (LPS) merupakan endotoksin struktural yang terletak pada membran luar (outer membrane) bakteri Gram negatif dan memicu pelepasan sitokin masif pada syok septik.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#mekanisme-jejas"
+  },
+  {
+   "id": "pathology-of-infection-248",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 248,
+   "subtopik": "mekanisme-jejas",
+   "stem": "Zizi (bayi, 6 bulan) mengalami kulit kemerahan dan bernanah akibat infeksi Staphylococcus aureus disertai peningkatan CRP. Mekanisme virulensi utama kuman tersebut dalam merusak jaringan dan memasuki sel inang adalah...",
+   "opsi": {
+    "A": "Menghasilkan enzim litik dan toksin eksfoliatif (A-B)",
+    "B": "Menghasilkan neurotoksin pemblokir asetilkolin",
+    "C": "Menghasilkan endotoksin lipopolisakarida Gram negatif",
+    "D": "Menggunakan flagela untuk penetrasi aktif epidermis",
+    "E": "Membentuk spora intraseluler di dalam makrofag"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Staphylococcus aureus merusak jaringan kulit melalui berbagai enzim litik dan toksin seperti toksin eksfoliatif yang membelah desmoglein-1 pada epidermis serta menimbulkan lesi purulen.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#mekanisme-jejas"
+  },
+  {
+   "id": "pathology-of-infection-249",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 249,
+   "subtopik": "mekanisme-jejas",
+   "stem": "Nava datang ke rumah sakit dengan infeksi saluran napas berat dan pada pewarnaan dahak ditemukan bakteri diplokokus Gram positif (Streptococcus pneumoniae). Mekanisme utama virulensi dan kerusakan jaringan bakteri tersebut antara lain...",
+   "opsi": {
+    "A": "Menghasilkan enzim litik (seperti pneumolisin) dan kapsul antifagositik",
+    "B": "Menghasilkan toksin A-B pemicu diare sekretorik masif",
+    "C": "Menghasilkan neurotoksin penghambat pelepasan GABA",
+    "D": "Memiliki membran luar LPS yang melepaskan endotoksin",
+    "E": "Melakukan invasi langsung pada epitel mukosa kolon"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Faktor virulensi utama Streptococcus pneumoniae meliputi kapsul polisakarida antifagositik dan enzim/toksin litik seperti pneumolisin yang merusak epitel saluran napas.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#mekanisme-jejas"
+  },
+  {
+   "id": "pathology-of-infection-250",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 250,
+   "subtopik": "mekanisme-jejas",
+   "stem": "Spesies bakteri yang dikenal mampu menghindari eliminasi sistem imun inang melalui mekanisme mimikri molekuler (molecular mimicry) dan memicu reaksi silang pascainfeksi adalah...",
+   "opsi": {
+    "A": "Staphylococcus aureus",
+    "B": "Streptococcus pyogenes",
+    "C": "Staphylococcus epidermidis",
+    "D": "Corynebacterium diphtheriae",
+    "E": "Streptococcus pneumoniae"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Streptococcus pyogenes memiliki protein M yang menyerupai antigen jaringan inang (mimikri molekuler), sehingga dapat memicu reaksi silang autoimun pascainfeksi seperti demam reumatik.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#mekanisme-jejas"
+  },
+  {
+   "id": "pathology-of-infection-251",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 251,
+   "subtopik": "tb",
+   "stem": "Xeno memiliki gambaran foto toraks infiltrat perihiler curiga TB, sputum positif Mycobacterium tuberculosis, serta pembesaran KGB leher kiri. Sifat biologis yang sesuai mengenai agen infeksi penyebab tersebut adalah...",
+   "opsi": {
+    "A": "Tidak mampu melewati barier mukosiliaris saluran napas",
+    "B": "Dapat bertahan hidup lama di lingkungan atau debu kering dan tahan asam",
+    "C": "Merupakan parasit obligat intraseluler murni seperti virus",
+    "D": "Mudah dideteksi secara spesifik dengan pewarnaan Gram rutin",
+    "E": "Hanya dapat menular melalui kontak kulit langsung"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Mycobacterium tuberculosis memiliki dinding sel kaya lipid dan asam mikolat sehingga bersifat tahan asam (BTA) serta mampu bertahan hidup lama dalam droplet kering atau debu lingkungan.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#tb"
+  },
+  {
+   "id": "pathology-of-infection-252",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 252,
+   "subtopik": "patogen-utama",
+   "stem": "Agen infeksius golongan jamur (fungi) memiliki karakteristik struktural sebagai berikut...",
+   "opsi": {
+    "A": "Selalu merupakan organisme multiseluler murni",
+    "B": "Tidak memiliki membran inti sel (prokariot)",
+    "C": "Memiliki dinding sel tebal yang mengandung kitin dan ergosterol pada membran sel",
+    "D": "Selalu tumbuh hanya dalam bentuk spora pada suhu tubuh",
+    "E": "Hanya terdiri atas untai asam nukleat tanpa organel"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Jamur (fungi) merupakan organisme eukariotik yang memiliki dinding sel kaku mengandung kitin dan membran sel yang mengandung ergosterol.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#patogen-utama"
+  },
+  {
+   "id": "pathology-of-infection-253",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 253,
+   "subtopik": "patogen-utama",
+   "stem": "Xeno, seorang penderita HIV-AIDS stadium lanjut, mengalami meningitis dengan hasil pemeriksaan cairan serebrospinal (CSF) menunjukkan gambaran meningitis kronik/aseptik akibat infeksi jamur berkapsul. Agen infeksi oportunistik yang paling mungkin adalah...",
+   "opsi": {
+    "A": "Neisseria meningitidis",
+    "B": "Enterovirus",
+    "C": "Mycobacterium leprae",
+    "D": "Cryptococcus neoformans",
+    "E": "Entamoeba histolytica"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Cryptococcus neoformans adalah jamur ragi berkapsul polisakarida tebal yang menjadi penyebab tersering meningitis kronik/aseptik oportunistik pada penderita HIV-AIDS stadium lanjut.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#patogen-utama"
+  },
+  {
+   "id": "pathology-of-infection-254",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 254,
+   "subtopik": "diagnosis-emerging",
+   "stem": "Pemeriksaan serologis non-treponemal RPR (Rapid Plasma Reagin) digunakan sebagai tes skrining untuk mendeteksi infeksi penyakit menular seksual...",
+   "opsi": {
+    "A": "Herpes simpleks genitalis",
+    "B": "Sifilis",
+    "C": "Gonore",
+    "D": "Trikomoniasis",
+    "E": "Kondiloma akuminata"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Rapid Plasma Reagin (RPR) adalah uji serologis non-treponemal untuk mendeteksi antibodi antikardiolipin sebagai skrining awal infeksi sifilis (Treponema pallidum).",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#diagnosis-emerging"
+  },
+  {
+   "id": "pathology-of-infection-255",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 255,
+   "subtopik": "mikrobioma-barier",
+   "stem": "Mekanisme pertahanan alami (barier fisik dan kimiawi) pada kulit sehat terhadap invasi mikroorganisme antara lain...",
+   "opsi": {
+    "A": "Permukaan kulit yang selalu basah dan lembab",
+    "B": "Lapisan keratin yang rapat dan kering disertai pH asam (< 5,5)",
+    "C": "pH permukaan kulit yang bersifat basa (> 7,5)",
+    "D": "Sekresi enzim hialuronidase oleh keratinosit",
+    "E": "Sekresi enzim koagulase oleh kelenjar keringat"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kulit sehat melindungi tubuh dari invasi mikroba melalui barier fisik lapisan keratin yang padat dan kering serta barier kimiawi berupa pH permukaan yang asam (<5,5) dan asam lemak.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#mikrobioma-barier"
+  },
+  {
+   "id": "pathology-of-infection-256",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 256,
+   "subtopik": "mikrobioma-barier",
+   "stem": "Xeno (35 tahun) menderita infeksi kulit pada tungkai bawah berupa kemerahan meluas hingga lutut, bernanah, nyeri, dan demam. Penyebaran mikroorganisme melalui kulit dipercepat oleh kondisi...",
+   "opsi": {
+    "A": "Suhu lingkungan yang sangat rendah",
+    "B": "Kulit yang kering dan intak",
+    "C": "Lapisan keratin yang tebal",
+    "D": "Kulit yang hangat dan lembab",
+    "E": "pH kulit yang sangat asam"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kondisi kulit yang hangat dan lembab melemahkan barier keratin serta mendukung kolonisasi dan proliferasi mikroorganisme sehingga mempercepat penyebaran infeksi kulit.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#mikrobioma-barier"
+  },
+  {
+   "id": "pathology-of-infection-257",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 257,
+   "subtopik": "mikrobioma-barier",
+   "stem": "Terjadinya infeksi patogen melalui jalur saluran pencernaan dipermudah apabila terjadi kondisi berikut, yaitu...",
+   "opsi": {
+    "A": "Produksi lapisan musin mukosa yang tebal",
+    "B": "Diet tinggi serat nabati",
+    "C": "Sekresi enzim litik pankreas dan asam lambung yang normal",
+    "D": "Sekresi peptida antimikroba defensin oleh sel Paneth",
+    "E": "Disbiosis (gangguan keseimbangan flora normal usus)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Disbiosis atau gangguan keseimbangan flora normal usus (misalnya akibat antibiotik) menghilangkan efek proteksi kompetitif sehingga mempermudah kolonisasi dan infeksi patogen enterik.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#mikrobioma-barier"
+  },
+  {
+   "id": "pathology-of-infection-258",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 258,
+   "subtopik": "mikrobioma-barier",
+   "stem": "Golongan mikroorganisme penyebab infeksi menular seksual yang paling sering menimbulkan komplikasi penyakit radang panggul dan infertilitas adalah...",
+   "opsi": {
+    "A": "Streptococcus viridans",
+    "B": "Trichomonas vaginalis",
+    "C": "Gardnerella vaginalis",
+    "D": "Staphylococcus epidermidis",
+    "E": "Neisseria gonorrhoeae (Gonorrhea)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Neisseria gonorrhoeae (bersama Chlamydia trachomatis) merupakan penyebab utama infeksi menular seksual yang sering naik ke traktus genital atas memicu penyakit radang panggul (PID) dan infertilitas.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#mikrobioma-barier"
+  },
+  {
+   "id": "pathology-of-infection-259",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 259,
+   "subtopik": "diagnosis-emerging",
+   "stem": "Emerging infectious diseases erat kaitannya dengan pemanasan global dan perubahan sosial ekonomi masyarakat. Kondisi berikut termasuk dalam emerging infectious diseases, KECUALI...",
+   "opsi": {
+    "A": "Peningkatan insiden penyakit serebrovaskular (stroke)",
+    "B": "Human Immunodeficiency Virus (HIV)",
+    "C": "Severe Acute Respiratory Syndrome (SARS)",
+    "D": "Peningkatan insiden penyakit Dengue Fever",
+    "E": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Stroke (penyakit serebrovaskular) adalah penyakit non-infeksi, sedangkan HIV, SARS, Dengue Fever, dan MRSA termasuk dalam kategori emerging atau re-emerging infectious diseases.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#diagnosis-emerging"
+  },
+  {
+   "id": "pathology-of-infection-260",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 260,
+   "subtopik": "diagnosis-emerging",
+   "stem": "Infeksi bakteri Mycobacterium tuberculosis yang membawa gen resisten berbagai obat (multidrug-resistant / MDR-TB) diklasifikasikan sebagai emerging infectious disease dalam golongan...",
+   "opsi": {
+    "A": "Patogen yang khusus menyerang populasi sapi",
+    "B": "Patogen yang endemik pada spesies hewan lain",
+    "C": "Patogen lama yang baru-baru ini meningkat insidennya tanpa mutasi",
+    "D": "Perkembangan strain atau organisme baru yang resisten",
+    "E": "Patogen komensal kulit normal"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Multidrug-resistant tuberculosis (MDR-TB) muncul akibat mutasi genetik bakteri terhadap obat antituberkulosis sehingga digolongkan sebagai perkembangan strain atau organisme baru yang resisten.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#diagnosis-emerging"
+  },
+  {
+   "id": "pathology-of-infection-261",
+   "bab": "pathology-of-infection",
+   "nomorAsli": 261,
+   "subtopik": "diagnosis-emerging",
+   "stem": "Infeksi virus SARS-CoV-2 penyebab pandemi COVID-19 yang berasal dari penularan zoonosis dikelompokkan sebagai emerging infectious disease dalam golongan...",
+   "opsi": {
+    "A": "Patogen yang endemik pada spesies lain (zoonosis lintas spesies)",
+    "B": "Patogen lama yang hanya meningkat insidennya di daerah tropis",
+    "C": "Bakteri komensal usus yang bermutasi",
+    "D": "Patogen yang terbatas pada populasi unggas domestik saja",
+    "E": "Patogen yang khusus berasal dari populasi sapi"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "SARS-CoV-2 berasal dari transmisi zoonosis lintas spesies (reservoir hewan ke manusia), sehingga diklasifikasikan sebagai patogen yang endemik pada spesies lain.",
+    "opsi": {}
+   },
+   "tautanBagian": "pathology-of-infection#diagnosis-emerging"
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 23,
+  "meragukan": 0,
+  "tanpaGambar": 0,
+  "cueing": 0
+ }
+}

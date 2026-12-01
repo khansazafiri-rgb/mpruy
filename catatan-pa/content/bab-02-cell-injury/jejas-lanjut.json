@@ -1,0 +1,49 @@
+{
+  "id": "jejas-lanjut",
+  "judul": "Kalsium, membran, mitokondria, dan ‘titik tak kembali’",
+  "slides": [48, 49, 50, 51, 52, 58, 59],
+  "pemicu": "Kalau oksigen kembali tepat waktu, sel pulih. Tapi kalau terlambat, justru oksigen yang tiba-tiba datang bisa membunuh lebih banyak sel (reperfusi). Di mana batas ‘terlambat’ itu?",
+  "dariNol": "Selain ATP, ada beberapa ‘bagian’ sel yang jadi sasaran jejas hampir di semua kasus: **kalsium (Ca²⁺)**, **membran sel**, dan **mitokondria**. Cara mudah mengingat: sel normal menjaga kadar Ca²⁺ di dalam (sitosol) **sangat rendah** (jauh lebih rendah daripada di luar). Ia butuh energi (ATP) untuk menjaganya. Begitu ATP habis atau membran bocor, kalsium membanjir masuk, dan Ca²⁺ yang berlebihan adalah ‘racun’ karena mengaktifkan banyak enzim pemecah yang merusak sel dari dalam.",
+  "standar": "### Empat sasaran umum jejas (slide 47–50)\n\n- **Deplesi ATP**: ATP adalah sumber energi semua proses sel; hilangnya sintesis ATP melumpuhkan jalur homeostasis penting (sudah dibahas di bagian sebelumnya).\n- **Hilangnya homeostasis kalsium**: jejas sel → peningkatan Ca²⁺ intrasel → efek merusak. Ca²⁺ mengaktifkan **ATPase** (menghabiskan ATP lebih jauh), **fosfolipase** (merusak membran), **protease** (merusak protein/sitoskeleton), dan **endonuklease** (merusak inti/kromatin).\n- **Cacat permeabilitas membran**: *primer* (toksin bakteri, protein virus, komponen komplemen, dsb.) atau *sekunder* (hilangnya sintesis ATP, aktivitas **fosfolipase**). Akibatnya fosfolipid hilang dan produk pemecahan lipid merusak membran.\n- **Kerusakan mitokondria**: integritas mitokondria penting untuk hidup sel; mitokondria adalah target langsung/tidak langsung dari hampir semua jejas. Pembukaan **pori transisi permeabilitas mitokondria (MPT)** menurunkan ATP dan membocorkan **sitokrom c** yang memicu apoptosis.\n\n{{img:kalsium}}\n\n{{img:membran}}\n\n{{img:mitokondria}}\n\n### Titik tak kembali (slide 58–59)\n\nDua fenomena penentu **ireversibilitas**:\n\n1. **Ketidakmampuan membalikkan disfungsi mitokondria**: fosforilasi oksidatif dan ATP hilang permanen walau oksigen kembali.\n2. **Defek membran plasma yang parah**: membran robek sehingga protein, enzim, dan koenzim intrasel bocor ke cairan ekstrasel, dan Ca²⁺ membanjir ke sitoplasma.\n\n{{img:titik-tak-kembali}}\n\nAplikasi klinis: protein intrasel yang muncul di **serum** menandakan kematian sel di jaringan tertentu.\n\n{{tabel:0}}\n\n### Jejas iskemia-reperfusi (IRI)\n\nPemulihan aliran darah ke jaringan iskemik bisa **paradoks** menyebabkan kematian sel tambahan. Terjadi pada: stenting infark miokard, transplantasi organ, intervensi stroke iskemik.\n\n- **Jejas reoksigenasi**: oksigen mendadak membanjir → **ledakan ROS** (radikal bebas) dari respirasi mitokondria yang tidak sempurna dan dari **xanthine oxidase** pada sel yang sudah rusak.\n- **Kelebihan kalsium**: Ca²⁺ masuk saat reperfusi → pori MPT terbuka.\n- **Radang dan komplemen**: neutrofil teraktivasi melepaskan enzim; komplemen aktif lewat deposisi IgM pada pembuluh yang rusak.\n\n### Stres retikulum endoplasma (ER stress) dan UPR\n\nProtein salah lipat menumpuk di RE (karena stres metabolik, ROS, atau mutasi gen). **Unfolded protein response (UPR)**: respons adaptif yang meningkatkan produksi **chaperone** (mis. BiP), menghentikan translasi protein, dan meningkatkan pembersihan oleh proteasom. Bila penumpukan melebihi kapasitas UPR → aktivasi **CHOP** dan **kaspase-12** → **apoptosis**. Relevan pada Alzheimer, Parkinson, Huntington, diabetes tipe 2, defisiensi α1-antitripsin.\n\n{{rantai:0}}\n\n{{kotak:0}}",
+  "ringkas": [
+    "Sasaran jejas: ATP, Ca²⁺, membran, mitokondria (ROS dan ER stress juga).",
+    "Ca²⁺ ↑ mengaktifkan ATPase, fosfolipase, protease, endonuklease.",
+    "Titik tak kembali: mitokondria tak pulih + membran plasma bocor masif.",
+    "Protein di serum = kematian sel: troponin/CK-MB (jantung), ALT/AST (hati), lipase/amilase (pankreas).",
+    "Reperfusi: ROS ↑, Ca²⁺ ↑, radang/komplemen → jejas tambahan."
+  ],
+  "rantai": [
+    {"langkah": "Jejas membuat mitokondria dan membran sel rusak; kalsium masuk ke sitosol.", "kenapa": "Kadar Ca²⁺ sitosol normalnya sangat rendah dan dijaga oleh ATP serta membran yang utuh."},
+    {"tanya": "Kalsium berlebih mengaktifkan enzim pemecah. Enzim mana saja dan apa yang dirusaknya?", "langkah": "Ca²⁺ mengaktifkan fosfolipase (membran), protease (sitoskeleton), endonuklease (DNA/kromatin), dan ATPase (menghabiskan ATP).", "kenapa": "Sel seolah ‘mencerna dirinya sendiri’."},
+    {"tanya": "Setelah membran dan mitokondria rusak parah, apa yang terjadi pada isi sel?", "langkah": "Membran bocor masif; protein dan enzim intrasel keluar ke cairan ekstrasel.", "kenapa": "Inilah titik tak kembali: sel tak bisa pulih lagi."},
+    {"tanya": "Bagaimana dokter ‘mendengar’ sel yang bocor itu dari luar?", "langkah": "Enzim/protein intrasel terdeteksi di serum darah (troponin, ALT/AST, lipase).", "kenapa": "Jaringan tertentu punya protein khas sehingga bisa dipakai sebagai penanda organ yang rusak."}
+  ],
+  "kotak": [
+    {"jenis": "klinis", "isi": "Penanda serum kematian sel (slide 59): **Troponin I/T dan CK-MB → infark miokard**; **ALT (SGPT) dan AST (SGOT) → nekrosis hepatoselular akut**; **lipase dan amilase → nekrosis pankreas akut**."},
+    {"jenis": "ujian", "isi": "Mekanisme yang langsung merusak membran fosfolipid: **pengaktifan enzim fosfolipase** (bukan ATPase atau endonuklease). Pelepasan **sitokrom c** dari mitokondria memicu apoptosis jalur intrinsik."},
+    {"jenis": "cek", "isi": "Learning objective dosen menyebut 5 mekanisme biokimia: **ATP depletion, ROS, Ca²⁺ influx, kerusakan membran, ER stress**. Semuanya sudah tercakup di bagian ini dan bagian Reversibel."}
+  ],
+  "tabel": [
+    {"judul": "Penanda kematian sel di serum (slide 59)", "kolom": ["Protein/enzim di serum", "Menunjukkan kematian sel di"], "baris": [
+      ["Troponin I/T, CK-MB", "Miokardium (infark miokard)"],
+      ["ALT (SGPT), AST (SGOT)", "Hepatosit (nekrosis hepatoselular akut)"],
+      ["Lipase, amilase", "Pankreas (nekrosis pankreas akut)"]
+    ]}
+  ],
+  "cekDiri": [
+    {"tanya": "Dua tanda jejas yang sudah ireversibel?", "jawab": "Disfungsi mitokondria yang tidak bisa dibalik (ATP hilang permanen) dan defek membran plasma yang parah (kebocoran isi sel dan masuknya Ca²⁺)."},
+    {"tanya": "Mengapa reperfusi bisa menambah kerusakan?", "jawab": "Oksigen mendadak menghasilkan ledakan ROS, Ca²⁺ masuk dan membuka pori MPT, serta neutrofil dan komplemen teraktivasi."},
+    {"tanya": "Enzim apa yang menyebabkan kerusakan membran fosfolipid langsung?", "jawab": "Fosfolipase (diaktifkan oleh Ca²⁺ dan penurunan ATP)."}
+  ],
+  "flashcard": [
+    {"depan": "Enzim yang diaktifkan Ca²⁺ berlebih", "belakang": "ATPase, fosfolipase, protease, endonuklease"},
+    {"depan": "Dua tanda titik tak kembali", "belakang": "Disfungsi mitokondria ireversibel + defek membran plasma berat"},
+    {"depan": "Penanda serum infark miokard", "belakang": "Troponin I/T dan CK-MB"},
+    {"depan": "Penanda serum nekrosis hepatoselular akut", "belakang": "ALT (SGPT), AST (SGOT)"},
+    {"depan": "Penanda serum nekrosis pankreas akut", "belakang": "Lipase, amilase"},
+    {"depan": "UPR yang gagal memicu apakah?", "belakang": "CHOP dan kaspase-12 → apoptosis"}
+  ],
+  "istilah": ["kalsium", "fosfolipase", "mpt", "ros", "reperfusi", "upr", "chaperone", "troponin", "alt-ast"],
+  "tautan": ["cell-injury#apoptosis", "cell-injury#reversibel", "heart-pathology#infark"],
+  "perluDicek": []
+}

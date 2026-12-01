@@ -1,0 +1,117 @@
+{
+ "id": "diagnosis",
+ "judul": "Diagnosis laboratorium kanker",
+ "slides": [
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127
+ ],
+ "soal": [],
+ "pemicu": "Dokter mengambil sedikit jaringan atau sel dari benjolan. Pilihan caranya menentukan seberapa cepat dan seberapa pasti jawabannya.",
+ "dariNol": "Pemeriksaan patologi harus dibaca **bersama data klinis dan radiologi**; spesimen harus **adekuat, representatif, dan terawat**. Cara pengambilan: **eksisi atau biopsi**, **FNAB**, apusan sitologi.",
+ "standar": "{{tabel:0}}\n{{img:s102}}\n{{img:s116}}\n{{img:s127}}\n",
+ "ringkas": [
+  "Histopatologi H&E; frozen section saat operasi; sitologi (eksfoliatif, FNAB); IHC; flow cytometry; penanda; molekuler (FISH, PCR).",
+  "IHC: tipe, asal metastasis, prognosis-terapi. Penanda darah: skrining dan pemantauan, bukan diagnosis pasti."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Metode diagnosis (slide 96-127)",
+   "kolom": [
+    "Metode",
+    "Prinsip dan penggunaan"
+   ],
+   "baris": [
+    [
+     "**Histopatologi**",
+     "Pengambilan jaringan → pemeriksaan makroskopis dan mikroskopis → blok parafin → pewarnaan H&E"
+    ],
+    [
+     "**Frozen section (vries coupe)**",
+     "Sampel dibekukan cepat dan dipotong; hasil dalam menit **saat operasi**; untuk menentukan perluasan lesi, diagnosis untuk penatalaksanaan intraoperatif, imunokimia enzim/imunofluoresens"
+    ],
+    [
+     "**Sitologi eksfoliatif**",
+     "Sel lepas dari permukaan epitel: ginekologi (Pap test), non-ginekologi (sputum, bilasan/sikatan bronkus, urin, efusi pleura/perikardium/asites, cairan puting, sendi, liquor)"
+    ],
+    [
+     "**Sitologi aspirasi (FNAB)**",
+     "Murah dan atraumatik; jarum < 1 mm (25G atau 27G) ke massa teraba (payudara, tiroid, KGB), organ dalam dengan USG/CT; pewarnaan: air-dried (Giemsa, MGG, Diff-Quik), wet fixation (Papanicolaou)"
+    ],
+    [
+     "**Imunohistokimia (IHC)**",
+     "Antibodi mengenali antigen di jaringan: menentukan **tipe kanker** (sitokeratin → karsinoma, bukan limfoma sel besar), **asal tumor metastatik** (PSA → prostat; CK20⁺/CK7⁻), **prognosis dan terapi** (reseptor estrogen payudara), subklasifikasi limfoma, identifikasi mikroorganisme"
+    ],
+    [
+     "**Flow cytometry**",
+     "Klasifikasi leukemia dan limfoma; kandungan DNA (ploidi) → prognosis"
+    ],
+    [
+     "**Penanda biokimia**",
+     "Enzim/hormon tumor di darah; **tidak** untuk diagnosis pasti; untuk skrining (PSA → prostat) dan menilai terapi (CEA tinggi setelah bedah kolon → sisa/kambuh)"
+    ],
+    [
+     "**Diagnosis molekuler**",
+     "**FISH** (translokasi, amplifikasi onkogen, mis. HER2), **PCR** (T monoklonal vs poliklonal; translokasi). Contoh: Ewing t(11;22), CML BCR-ABL, HER2 payudara, mutasi germline BRCA1, ALK (paru), BRAF (melanoma)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Kapan frozen section dipakai?",
+   "jawab": "Saat operasi, untuk mengetahui perluasan lesi dan menentukan penatalaksanaan intraoperatif dengan hasil dalam hitungan menit."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Biopsi aspirasi jarum halus (FNAB)",
+   "belakang": "Sitologi murah dan atraumatik dengan jarum < 1 mm pada massa teraba atau dipandu USG/CT"
+  },
+  {
+   "depan": "Kegunaan IHC",
+   "belakang": "Tentukan tipe tumor, asal metastasis, prognosis dan terapi (mis. reseptor estrogen)"
+  }
+ ],
+ "istilah": [
+  "ihc",
+  "fnab"
+ ],
+ "tautan": [
+  "exfoliative-cytology",
+  "anatomical-pathology-introduction"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

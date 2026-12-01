@@ -1,0 +1,43 @@
+{
+ "id": "paratiroid-adrenal",
+ "judul": "Kelenjar paratiroid dan ikhtisar korteks adrenal",
+ "slides": [],
+ "soal": [
+  433
+ ],
+ "pemicu": "Di mana letak anatomis empat kelenjar kecil pengatur kalsium darah ini, dan mengapa sering tertukar dengan hormon kalsitonin milik tiroid?",
+ "dariNol": "**Kelenjar paratiroid** berjumlah empat kelenjar kecil yang **terletak menempel pada permukaan belakang (posterior) kelenjar tiroid**.",
+ "standar": "- **Fisiologi**: menyekresikan **hormon paratiroid (PTH)** yang **meningkatkan kadar kalsium darah** (lewat resorpsi tulang, reabsorpsi kalsium ginjal, dan aktivasi vitamin D). Jangan tertukar: **kalsitonin** (penurun kalsium) dihasilkan oleh **sel C parafolikular kelenjar tiroid**, BUKAN paratiroid! Selain itu, sintesis PTH **tidak** bergantung pada yodium.\n- **Patologi utama**: **hiperparatiroidisme primer** (tersering adenoma paratiroid → hiperkalsemia, batu ginjal, nyeri tulang/*osteitis fibrosa cystica*) dan **hiperparatiroidisme sekunder** (tersering akibat gagal ginjal kronis).\n- **Ikhtisar kelenjar adrenal**: korteks adrenal menghasilkan aldosteron (hiperaldosteronisme/Conn), kortisol (kelebihan → sindrom Cushing; kekurangan → penyakit Addison), dan androgen; medula adrenal menghasilkan katekolamin (tumor: **feokromositoma** → hipertensi paroksismal).\n{{kotak:0}}\n",
+ "ringkas": [
+  "Kelenjar paratiroid: 4 kelenjar menempel di permukaan belakang kelenjar tiroid; menghasilkan PTH (penaik kalsium darah, tidak butuh yodium; kalsitonin dibuat sel C tiroid)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#433**: pernyataan yang **BENAR** mengenai kelenjar paratiroid → **Terletak menempel pada permukaan belakang kelenjar tiroid** (salah bila dikatakan menghasilkan kalsitonin atau prolaktin, atau terganggu oleh kekurangan yodium)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Hormon apa yang dihasilkan kelenjar paratiroid, dan apa fungsinya terhadap kalsium darah?",
+   "jawab": "Hormon paratiroid (PTH), berfungsi meningkatkan kadar kalsium darah."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Lokasi anatomis kelenjar paratiroid",
+   "belakang": "Menempel pada permukaan belakang (posterior) kelenjar tiroid."
+  }
+ ],
+ "istilah": [
+  "paratiroid"
+ ],
+ "tautan": [
+  "bone-joint-soft-tissue#biologi-metabolik",
+  "kidney"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

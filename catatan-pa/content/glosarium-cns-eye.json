@@ -1,0 +1,84 @@
+{
+ "istilah": [
+  {
+   "k": "hidrosefalus",
+   "t": "Hidrosefalus",
+   "a": "Akumulasi CSS berlebihan di sistem ventrikel; dibagi non-komunikans (obstruktif, mis. sumbatan foramen Monro), komunikans, dan ex vacuo (atrofi otak).",
+   "cari": [
+    "Hidrosefalus"
+   ]
+  },
+  {
+   "k": "avm",
+   "t": "Malformasi arteriovenosa (AVM)",
+   "a": "Jalinan kusut arteri dan vena abnormal di otak; malformasi vaskular SSP tersering dan paling berisiko berdarah, khas memicu kejang pada usia 10–30 tahun.",
+   "cari": [
+    "Malformasi arteriovenosa"
+   ]
+  },
+  {
+   "k": "hematoma-epidural",
+   "t": "Perdarahan epidural",
+   "a": "Penumpukan darah bertekanan arteri antara tengkorak dan duramater akibat robekan arteri meningea media; khas memiliki lucid interval sebelum memburuk cepat.",
+   "cari": [
+    "Perdarahan epidural"
+   ]
+  },
+  {
+   "k": "meningitis",
+   "t": "Meningitis",
+   "a": "Radang leptomeningen dan CSS di ruang subaraknoid; dibagi akut piogenik (bakteri), aseptik (virus), dan kronik (mis. meningitis TB dengan granuloma & sel datia Langhans).",
+   "cari": [
+    "Meningitis"
+   ]
+  },
+  {
+   "k": "glioblastoma",
+   "t": "Glioblastoma (GBM)",
+   "a": "Astrositoma ganas derajat tertinggi (WHO Grade IV) dan tumor otak primer tersering dewasa (50–70 thn); ditandai ring enhancement, pseudopalisading necrosis, dan proliferasi mikrovaskular.",
+   "cari": [
+    "Glioblastoma"
+   ]
+  },
+  {
+   "k": "meningioma",
+   "t": "Meningioma",
+   "a": "Tumor jinak intrakranial (wanita > pria) yang melekat erat pada duramater; histologi khas whorl pattern dan psammoma bodies.",
+   "cari": [
+    "Meningioma"
+   ]
+  },
+  {
+   "k": "meduloblastoma",
+   "t": "Meduloblastoma",
+   "a": "Tumor embrional ganas serebelum pada anak-anak (radiosensitif), sering memicu hidrosefalus; histologi small round cells & Homer-Wright rosettes.",
+   "cari": [
+    "Meduloblastoma"
+   ]
+  },
+  {
+   "k": "melanoma-koroid",
+   "t": "Melanoma koroid (Uveal melanoma)",
+   "a": "Tumor intraokular primer ganas tersering pada orang dewasa, tampak sebagai massa berpigmen pada lapisan koroid mata.",
+   "cari": [
+    "Melanoma koroid"
+   ]
+  },
+  {
+   "k": "alzheimer",
+   "t": "Penyakit Alzheimer",
+   "a": "Penyebab demensia tersering pada lansia; ditandai atrofi korteks otak (sulkus dalam, girus menipis) disertai hidrosefalus ex vacuo.",
+   "cari": [
+    "Penyakit Alzheimer"
+   ]
+  },
+  {
+   "k": "schwannoma",
+   "t": "Schwannoma",
+   "a": "Tumor jinak berkapsul dari sel Schwann (sering di sudut serebelopontin / N. VIII); histologi khas pola bifasik Antoni A (Verocay bodies) dan Antoni B.",
+   "cari": [
+    "Schwannoma"
+   ]
+  }
+ ]
+}

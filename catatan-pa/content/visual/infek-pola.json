@@ -1,0 +1,45 @@
+{
+ "id": "infek-pola",
+ "jenis": "banding",
+ "judul": "Tiga pola respons radang pada infeksi",
+ "caption": "Pola radang membantu menebak kuman penyebabnya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Contoh kuman pada tiap pola dari Robbins.",
+ "cek": [
+  "granulomatosa",
+  "supuratif",
+  "sitopatik"
+ ],
+ "baris": [
+  "Gambaran",
+  "Contoh"
+ ],
+ "panel": [
+  {
+   "judul": "Granulomatosa",
+   "nada": "warn",
+   "nilai": [
+    "Makrofag epiteloid, kadang nekrosis kaseosa",
+    "Tuberkulosis"
+   ]
+  },
+  {
+   "judul": "Supuratif",
+   "nada": "bad",
+   "nilai": [
+    "Nanah kaya neutrofil",
+    "Bakteri piogenik"
+   ]
+  },
+  {
+   "judul": "Sitopatik–sitoproliferatif",
+   "nada": "info",
+   "nilai": [
+    "Sel inang rusak atau berproliferasi langsung oleh virus",
+    "*Varicella-Zoster* (vesikel), HPV (koilositosis)"
+   ]
+  }
+ ]
+}

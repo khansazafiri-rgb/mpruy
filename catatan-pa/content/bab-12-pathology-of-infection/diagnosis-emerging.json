@@ -1,0 +1,57 @@
+{
+ "id": "diagnosis-emerging",
+ "judul": "Teknik diagnosis infeksi dan Emerging / Re-emerging Infectious Diseases",
+ "slides": [
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  50,
+  51
+ ],
+ "soal": [
+  254,
+  259,
+  260,
+  261
+ ],
+ "pemicu": "Bagaimana patolog memilih antara kultur, serologi (seperti RPR sifilis), dan PCR/NGS—serta mengapa penyakit seperti MDR-TB dan COVID-19 digolongkan sebagai *emerging infectious diseases*?",
+ "dariNol": "### Lima teknik diagnosis infeksi (slide 43–48)",
+ "standar": "1. **Kultur**: tetap esensial untuk bakteri dan jamur (menentukan kepekaan antibiotik).\n2. **Histopatologi**: melihat pola jaringan dan mikroba langsung (dengan pewarnaan khusus).\n3. **Serologi**: mendeteksi antibodi spesifik patogen dalam serum (mis. COVID-19, Dengue, Tifoid; serta **tes skrining non-treponemal RPR [*Rapid Plasma Reagin*] untuk mendeteksi Sifilis**, ⚠️ soal #254 / Robbins).\n4. **Molekuler**: mendeteksi materi genetik patogen — **PCR** (*gold standard* amplifikasi DNA), **RT-PCR** (untuk virus RNA seperti COVID-19/influenza), dan **NGS** (*Next-Generation Sequencing* untuk patogen kompleks & mutasi resistensi obat).\n5. **Proteomik**: analisis skala besar profil protein dinamis (banyak dipakai di riset).\n{{img:s47}}\n### Emerging & Re-emerging Infectious Diseases (slide 50–51)\nPenyakit infeksi baru muncul atau muncul kembali akibat deteksi membaik, **zoonosis dari hewan** (seperti **SARS-CoV-2 / COVID-19**, SARS), imunosupresi (AIDS, transplantasi, terapi kanker), perubahan perilaku manusia (HIV), perjalanan global, dan **resistensi antibiotik** (**MDR-TB**, MRSA, *N. gonorrhoeae*).\n- **Pengelompokan penting**:\n  - **Patogen endemik pada spesies hewan lain (zoonosis lintas spesies)**: contoh **SARS-CoV-2 (COVID-19)**.\n  - **Perkembangan strain atau organisme baru yang resisten**: contoh **MDR-TB (*multidrug-resistant M. tuberculosis*)** dan **MRSA**.\n  - **Peningkatan insiden patogen lama**: contoh **Dengue Fever**.\n  - Ingat: penyakit tidak menular seperti **stroke (penyakit serebrovaskular)** **BUKAN** *emerging infectious disease*!\n{{img:s50}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Diagnosis infeksi: kultur, histopatologi, serologi (RPR untuk skrining Sifilis), molekuler (PCR, RT-PCR virus RNA, NGS), proteomik.",
+  "Emerging infectious diseases: zoonosis lintas spesies (SARS-CoV-2/COVID-19), strain resisten baru (MDR-TB, MRSA), HIV, SARS, Dengue—bukan penyakit non-infeksi seperti stroke."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Empat soal di sini: **#254** (tes serologis non-treponemal **RPR** untuk skrining → **Sifilis**), **#259** (termasuk *emerging infectious diseases* **KECUALI** → **Peningkatan insiden penyakit serebrovaskular / stroke**), **#260** (MDR-TB digolongkan sebagai → **Perkembangan strain atau organisme baru yang resisten**), dan **#261** (SARS-CoV-2 / COVID-19 digolongkan sebagai → **Patogen yang endemik pada spesies lain / zoonosis lintas spesies**)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan pengelompokan emerging infectious disease antara MDR-TB dan SARS-CoV-2 (COVID-19)?",
+   "jawab": "MDR-TB termasuk golongan perkembangan strain/organisme baru yang resisten obat, sedangkan SARS-CoV-2 termasuk golongan patogen endemik pada spesies lain (zoonosis lintas spesies)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tes serologis non-treponemal RPR (Rapid Plasma Reagin) digunakan untuk skrining penyakit apa?",
+   "belakang": "Sifilis."
+  }
+ ],
+ "istilah": [
+  "emerging-disease"
+ ],
+ "tautan": [
+  "anatomical-pathology-introduction#ruang-lingkup-teknik"
+ ],
+ "perluDicek": [
+  "Penggunaan RPR untuk skrining sifilis (soal #254) dan pengelompokan spesifik MDR-TB serta SARS-CoV-2 (soal #260–#261) dipertegas dari soal tabulasi/Robbins."
+ ],
+ "visual": []
+}

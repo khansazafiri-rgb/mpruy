@@ -1,0 +1,236 @@
+{
+ "bab": "experimental-pathology",
+ "judul": "Experimental Pathology",
+ "jumlah": 10,
+ "soal": [
+  {
+   "id": "experimental-pathology-199",
+   "bab": "experimental-pathology",
+   "nomorAsli": 199,
+   "subtopik": "pengantar-model-hewan",
+   "stem": "Model hewan coba mencit yang secara genetik mengalami mutasi hingga tidak memiliki kelenjar timus dan mengalami defisiensi sel limfosit T adalah...",
+   "opsi": {
+    "A": "Nude mice",
+    "B": "Inbred mice",
+    "C": "Transgenic mice",
+    "D": "SCID mice",
+    "E": "Knockout mice"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Nude mice mengalami mutasi genetik yang menyebabkan aplasia timus (atimik) sehingga mengalami defisiensi sel limfosit T dan tidak mampu menolak transplantasi tumor (xenograft).",
+    "opsi": {}
+   },
+   "tautanBagian": "experimental-pathology#pengantar-model-hewan"
+  },
+  {
+   "id": "experimental-pathology-200",
+   "bab": "experimental-pathology",
+   "nomorAsli": 200,
+   "subtopik": "pengantar-model-hewan",
+   "stem": "Di laboratorium patologi eksperimental terdapat mencit yang mengalami mutasi pada gen Foxn1 sehingga tidak berbulu dan tidak memiliki timus. Jenis hewan coba tersebut adalah...",
+   "opsi": {
+    "A": "Inbred mice",
+    "B": "Nude mice",
+    "C": "Knockout mice",
+    "D": "Transgenic mice",
+    "E": "Outbred mice"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Mutasi gen Foxn1 pada nude mice mengganggu perkembangan folikel rambut dan epitel timus, menghasilkan fenotipe khas mencit tidak berbulu dan tidak memiliki timus.",
+    "opsi": {}
+   },
+   "tautanBagian": "experimental-pathology#pengantar-model-hewan"
+  },
+  {
+   "id": "experimental-pathology-201",
+   "bab": "experimental-pathology",
+   "nomorAsli": 201,
+   "subtopik": "pengantar-model-hewan",
+   "stem": "Teknik rekayasa genetik sederhana untuk memperoleh model hewan coba dengan menyisipkan gen asing ke dalam genom mencit diperoleh melalui pembuatan...",
+   "opsi": {
+    "A": "Knockout mouse",
+    "B": "Inbred mouse",
+    "C": "Transgenic mouse",
+    "D": "Induksi karsinogen DMBA",
+    "E": "Bukan semuanya"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Transgenic mouse dibuat dengan menyisipkan gen asing (transgen) ke dalam genom mencit untuk mempelajari ekspresi gen atau patogenesis penyakit, sedangkan knockout mouse menonaktifkan gen.",
+    "opsi": {}
+   },
+   "tautanBagian": "experimental-pathology#pengantar-model-hewan"
+  },
+  {
+   "id": "experimental-pathology-202",
+   "bab": "experimental-pathology",
+   "nomorAsli": 202,
+   "subtopik": "kultur-sel-etika",
+   "stem": "Kelebihan utama metode kultur jaringan (tissue culture) dibandingkan dengan penggunaan hewan coba (in vivo) dalam penelitian patologi eksperimental adalah...",
+   "opsi": {
+    "A": "Sel yang dihasilkan jumlahnya lebih sedikit",
+    "B": "Sifat genetik dan lingkungan variabel percobaan lebih terkendali",
+    "C": "Tidak membutuhkan kondisi aseptik",
+    "D": "Mampu mensimulasikan sistem imun utuh secara sempurna",
+    "E": "Semua sel primer dapat dikultur terus-menerus tanpa batas"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kelebihan utama kultur jaringan (in vitro) adalah kondisi fisikokimia, lingkungan, dan sifat genetik sel lebih homogen serta terkendali dibandingkan sistem in vivo yang kompleks.",
+    "opsi": {}
+   },
+   "tautanBagian": "experimental-pathology#kultur-sel-etika"
+  },
+  {
+   "id": "experimental-pathology-203",
+   "bab": "experimental-pathology",
+   "nomorAsli": 203,
+   "subtopik": "karsinogenesis-eksperimental",
+   "stem": "Pembuatan model hewan coba kanker kulit pada tikus secara eksperimental dapat diinduksi menggunakan bahan karsinogen...",
+   "opsi": {
+    "A": "Dimethyl-benzanthracene (DMBA) dan metallothionein",
+    "B": "Metallothionein tunggal",
+    "C": "Methyl-nitroso-urea (MNU) dan metallothionein",
+    "D": "Dimethyl-benzanthracene (DMBA)",
+    "E": "Methyl-nitroso-urea (MNU) tunggal"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Dimethyl-benzanthracene (DMBA) merupakan karsinogen kimia klasik golongan PAH yang digunakan untuk menginduksi model hewan coba kanker kulit secara eksperimental.",
+    "opsi": {}
+   },
+   "tautanBagian": "experimental-pathology#karsinogenesis-eksperimental"
+  },
+  {
+   "id": "experimental-pathology-204",
+   "bab": "experimental-pathology",
+   "nomorAsli": 204,
+   "subtopik": "karsinogenesis-eksperimental",
+   "stem": "Induksi karsinogenesis kulit pada hewan coba menggunakan senyawa DMBA secara molekuler terutama menghasilkan mutasi aktivasi pada...",
+   "opsi": {
+    "A": "Reseptor growth factor permukaan",
+    "B": "Gen supresor tumor APC",
+    "C": "Onkogen (proto-onkogen RAS)",
+    "D": "Gen perbaikan DNA MMR",
+    "E": "Gen pengkode metallothionein"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "DMBA bertindak sebagai inisiator karsinogenesis kulit dengan memicu mutasi titik aktivasi pada proto-onkogen RAS (khususnya H-RAS kodon 61).",
+    "opsi": {}
+   },
+   "tautanBagian": "experimental-pathology#karsinogenesis-eksperimental"
+  },
+  {
+   "id": "experimental-pathology-205",
+   "bab": "experimental-pathology",
+   "nomorAsli": 205,
+   "subtopik": "karsinogenesis-eksperimental",
+   "stem": "Pada eksperimen karsinogenesis kulit dua tahap (two-stage carcinogenesis) pada mencit menggunakan Polycyclic Aromatic Hydrocarbon (PAH) sebagai inisiator dan croton oil (phorbol ester) sebagai promotor, cara aplikasi yang tepat agar terbentuk tumor adalah...",
+   "opsi": {
+    "A": "Dioleskan croton oil saja secara berulang",
+    "B": "Dioleskan PAH dosis tunggal saja tanpa promotor",
+    "C": "Dioleskan PAH satu kali, diberi jeda waktu, lalu dioleskan croton oil/phorbol ester secara berulang dan berkala",
+    "D": "Dioleskan croton oil terlebih dahulu secara rutin lalu diakhiri PAH sekali",
+    "E": "Dioleskan PAH dan croton oil secara bergantian dengan jeda beberapa bulan"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Pada karsinogenesis dua tahap, inisiator (PAH) diberikan sekali untuk menginduksi mutasi ireversibel, lalu diikuti aplikasi promotor (croton oil) berulang agar terjadi ekspansi klonal tumor.",
+    "opsi": {}
+   },
+   "tautanBagian": "experimental-pathology#karsinogenesis-eksperimental"
+  },
+  {
+   "id": "experimental-pathology-206",
+   "bab": "experimental-pathology",
+   "nomorAsli": 206,
+   "subtopik": "karsinogenesis-eksperimental",
+   "stem": "Model hewan coba kanker payudara pada tikus yang bersifat hormonal-dependent dapat dibuat menggunakan bahan karsinogen...",
+   "opsi": {
+    "A": "Dimethyl-benzanthracene (DMBA) saja",
+    "B": "Methyl-nitroso-urea (MNU) atau dimethyl-benzanthracene (DMBA)",
+    "C": "TPA (tetradecanoyl-phorbol-acetate) tunggal",
+    "D": "DMBA dan TPA secara bersamaan",
+    "E": "Metallothionein oral"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Model kanker payudara tikus yang bergantung hormon (hormonal-dependent) secara klasik dapat diinduksi menggunakan karsinogen kimia methyl-nitroso-urea (MNU) maupun dimethyl-benzanthracene (DMBA).",
+    "opsi": {}
+   },
+   "tautanBagian": "experimental-pathology#karsinogenesis-eksperimental"
+  },
+  {
+   "id": "experimental-pathology-207",
+   "bab": "experimental-pathology",
+   "nomorAsli": 207,
+   "subtopik": "karsinogenesis-eksperimental",
+   "stem": "Seorang mahasiswa kedokteran ingin membuat model hewan coba in vivo kanker payudara pada mencit/tikus menggunakan karsinogen kimiawi. Perlakuan yang paling tepat dilakukan adalah...",
+   "opsi": {
+    "A": "Menyuntikkan Benzo(a)pyrene secara intramuskular",
+    "B": "Mengoleskan croton oil pada kulit punggung",
+    "C": "Menyuntikkan Chlorambucil secara intravena",
+    "D": "Memberikan 7,12-Dimethylbenz(a)anthracene (DMBA) pada hewan coba",
+    "E": "Menyuntikkan metallothionein ke jaringan mammae"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Pemberian 7,12-Dimethylbenz(a)anthracene (DMBA) secara oral atau sistemik merupakan metode karsinogen kimiawi standar untuk menginduksi karsinoma mammae pada hewan coba rodentia.",
+    "opsi": {}
+   },
+   "tautanBagian": "experimental-pathology#karsinogenesis-eksperimental"
+  },
+  {
+   "id": "experimental-pathology-208",
+   "bab": "experimental-pathology",
+   "nomorAsli": 208,
+   "subtopik": "karsinogenesis-eksperimental",
+   "stem": "Pembuatan model hewan coba kanker kolon pada tikus yang disertai mutasi gen APC secara eksperimental dapat diinduksi dengan bahan karsinogen...",
+   "opsi": {
+    "A": "Methyl-Nitroso-Urea (MNU)",
+    "B": "Methyl-Nitro-Nitrosoguanidine (MNNG)",
+    "C": "Dimethyl-Benzanthracene (DMBA)",
+    "D": "PhIP (2-amino-1-methyl-6-phenylimidazo[4,5-b]pyridine)",
+    "E": "Semua salah"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "PhIP adalah senyawa amina heterosiklik dari daging matang yang secara eksperimental dapat menginduksi karsinoma kolon disertai mutasi gen supresor tumor APC pada tikus.",
+    "opsi": {}
+   },
+   "tautanBagian": "experimental-pathology#karsinogenesis-eksperimental",
+   "qc": {
+    "catatan": "Model kolon klasik memakai AOM/DMH; PhIP (amina heterosiklik) memang menginduksi karsinoma kolon pada tikus. Pastikan sesuai materi dosen."
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 10,
+  "meragukan": 0,
+  "tanpaGambar": 0,
+  "cueing": 0
+ }
+}

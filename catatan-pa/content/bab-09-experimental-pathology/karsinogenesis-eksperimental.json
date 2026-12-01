@@ -1,0 +1,113 @@
+{
+ "id": "karsinogenesis-eksperimental",
+ "judul": "Karsinogenesis kimiawi dua tahap dan model hewan coba kanker",
+ "slides": [
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "soal": [
+  203,
+  204,
+  205,
+  206,
+  207,
+  208
+ ],
+ "pemicu": "Mengapa mengoleskan karsinogen PAH satu kali saja atau promotor *croton oil* saja tidak menumbuhkan tumor kulit, tetapi menggabungkannya dengan urutan yang tepat langsung memicu kanker?",
+ "dariNol": "Karsinogen kimiawi dibagi menjadi **direct-acting** (tidak perlu aktivasi metabolik, umumnya lemah, mis. agen alkilasi seperti siklofosfamid, klorambusil) dan **indirect-acting** (prokarsinogen yang **memerlukan aktivasi metabolik CYP450**, mis. **PAH: *Benzo[a]pyrene*, *7,12-Dimethylbenz[a]anthracene* [DMBA]**, amina aromatik, aflatoksin B1).",
+ "standar": "### Karsinogenesis Dua Tahap (*Two-Stage Carcinogenesis*, slide 19)\nEksperimen klasik pada kulit mencit membuktikan kanker butuh **Inisiasi → Promosi → Progresi**:\n{{rantai:0}}\n### Model Hewan Coba Kanker Berdasarkan Organ (slide 20–23 + ⚠️ soal #208)\n{{tabel:0}}\n{{img:s19c}}\n{{img:s20c}}\n{{img:s21c}}\n{{kotak:0}}\n{{viz:exp-dua-tahap}}\n",
+ "ringkas": [
+  "Karsinogenesis dua tahap: inisiator (PAH/DMBA) 1× → jeda → promotor (croton oil/TPA) berulang & berkala.",
+  "Induktor: kulit = DMBA (mutasi onkogen RAS); payudara hormonal-dependent = MNU atau DMBA; kolon (mutasi APC) = PhIP (atau AOM/DSS); paru = Benzo[a]pyrene."
+ ],
+ "rantai": [
+  {
+   "langkah": "Tahap 1 — Inisiasi: oleskan inisiator PAH / DMBA SATU KALI saja",
+   "kenapa": "Menimbulkan mutasi DNA permanen ireversibel (terutama aktivasi onkogen / proto-onkogen RAS), tetapi belum cukup membentuk tumor sendiri!"
+  },
+  {
+   "langkah": "Tahap 2 — Jeda waktu lalu Promosi: oleskan promotor croton oil / phorbol ester (TPA) secara BERULANG dan BERKALA",
+   "kenapa": "Promotor bukan mutagen, melainkan memicu proliferasi sel-sel yang sudah terinisiasi (bila promotor diberikan sebelum inisiator, atau inisiator saja/promotor saja → tidak terbentuk tumor)."
+  },
+  {
+   "langkah": "Tahap 3 — Progresi: akumulasi mutasi genetik tambahan",
+   "kenapa": "Papiloma jinak berkembang menjadi karsinoma ganas invasif."
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini **paling padat soal (6 soal: #203–#208)**! Hafalkan keenamnya: **#203** (karsinogen model kanker kulit → **DMBA**), **#204** (target mutasi aktivasi DMBA pada karsinogenesis kulit → **Onkogen / proto-onkogen *RAS***), **#205** (cara aplikasi dua tahap PAH + *croton oil* → **Dioleskan PAH satu kali, diberi jeda waktu, lalu dioleskan *croton oil*/phorbol ester secara berulang dan berkala**), **#206 & #207** (model kanker payudara *hormonal-dependent* → **MNU atau DMBA [7,12-Dimethylbenz(a)anthracene]**), dan **#208** (model kanker kolon disertai mutasi gen *APC* → **PhIP**)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Model eksperimental kanker kimiawi menurut organ target (slide 19–22 + ⚠️ PhIP dari soal #208)",
+   "kolom": [
+    "Model kanker",
+    "Karsinogen induktor khas",
+    "Mekanisme / catatan penting"
+   ],
+   "baris": [
+    [
+     "**Kanker kulit**",
+     "**DMBA (*7,12-Dimethylbenz[a]anthracene*)** (+ promotor *croton oil* / TPA)",
+     "Menginduksi **mutasi aktivasi onkogen (proto-onkogen *RAS*)**; pola aplikasi dua tahap"
+    ],
+    [
+     "**Kanker payudara (*hormonal-dependent*)**",
+     "**MNU (*Methyl-nitroso-urea*)** atau **DMBA (*7,12-Dimethylbenz[a]anthracene*)**",
+     "MNU & DMBA memicu karsinoma payudara bergantung hormon pada tikus/mencit (DMBA meningkatkan MYC & cyclin D1)"
+    ],
+    [
+     "**Kanker kolon**",
+     "**PhIP (*2-amino-1-methyl-6-phenylimidazo[4,5-b]pyridine*)** (⚠️ soal #208/Robbins) atau AOM + DSS (slide 20)",
+     "PhIP menginduksi kanker kolon disertai **mutasi gen supresor tumor *APC***"
+    ],
+    [
+     "**Kanker paru**",
+     "***Benzo[a]pyrene* (B[a]P)** pada mencit strain A/J",
+     "Progresi hiperplasia → adenoma → adenokarsinoma paru"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa mengoleskan croton oil terlebih dahulu secara rutin lalu diakhiri PAH satu kali tidak menghasilkan tumor?",
+   "jawab": "Karena promosi hanya bekerja pada sel yang DNA-nya sudah mengalami mutasi inisiasi terlebih dahulu; promotor sendiri tidak bersifat mutagenik."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Karsinogen eksperimental untuk model kanker payudara (hormonal-dependent) vs kanker kolon (mutasi APC)",
+   "belakang": "Payudara: MNU atau DMBA. Kolon (mutasi APC): PhIP."
+  }
+ ],
+ "istilah": [
+  "dmba"
+ ],
+ "tautan": [
+  "neoplasia#karsinogen",
+  "neoplasia#karsinogenesis"
+ ],
+ "perluDicek": [
+  "Induksi model kanker kolon bermutasi APC dengan PhIP (soal #208) berasal dari soal tabulasi/Robbins; slide 20 K10 menampilkan AOM + DSS."
+ ],
+ "visual": [
+  {
+   "id": "exp-dua-tahap",
+   "tipe": "spec",
+   "file": "content/visual/exp-dua-tahap.json"
+  }
+ ]
+}

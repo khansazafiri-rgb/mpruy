@@ -1,0 +1,97 @@
+{
+ "id": "wilms",
+ "judul": "Tumor Wilms, imprinting, dan sindrom terkait",
+ "slides": [
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110
+ ],
+ "soal": [
+  132,
+  133,
+  134,
+  135
+ ],
+ "pemicu": "Tumor ginjal balita yang bisa muncul dengan satu gen hilang, dua gen hilang, atau gen yang ‘salah dibungkam’. Semua mengarah ke WT1 dan IGF2.",
+ "dariNol": "Usia **2-5 tahun**; gen **WT1 (11p13)** dan **11p15.5**; risiko naik pada malformasi kongenital; **nephrogenic rest** = lesi prekursor (40% tumor unilateral, 100% bilateral). **Makroskopis**: massa soliter besar berbatas tegas, lunak homogen, fokus perdarahan, kista, nekrosis. **Klinis**: massa abdomen teraba ± hematuria; *2-year survival* ~**90%**.",
+ "standar": "**Mikroskopis (trifasik)**: **blastema** (lembaran sel biru kecil), **epitel** (glomerulus dan tubulus abortif), **stroma** (fibrosa/miksoid, otot lurik). **Favorable vs unfavorable** ditentukan oleh **anaplasia**.\n{{tabel:0}}\n**Knudson pada Wilms**: delesi germline WT1 pada WAGR = ‘pukulan pertama’; tumor biasanya terkait mutasi nonsense/frameshift pada alel WT1 kedua (‘pukulan kedua’). WT1 menyandi faktor transkripsi perkembangan ginjal dan gonad; gen supresor tumor.\n{{kotak:0}}\n{{viz:gen-imprinting}}\n",
+ "ringkas": [
+  "Wilms: 2-5 tahun, trifasik (blastema, epitel, stroma), nephrogenic rest, anaplasia = buruk.",
+  "WAGR (WT1+PAX6), Denys-Drash (WT1), BWS (imprinting IGF2, 11p15.5)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**WAGR** = delesi/mutasi germline **WT1 dan PAX6** (11p13). Prognosis **baik** bila **tidak ada anaplasia**; prognosis dipengaruhi **metastasis jauh dan stadium klinis**. Wilms = tumor ginjal ganas anak **tersering** (hematuria tanpa nyeri + massa abdomen besar). **IGF-2**: normal dari alel ayah, hilang imprinting → pertumbuhan berlebih + risiko Wilms."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Sindrom terkait (slide 51-55)",
+   "kolom": [
+    "Sindrom",
+    "Genetik",
+    "Ciri"
+   ],
+   "baris": [
+    [
+     "**WAGR**",
+     "**Delesi germline 11p13** (**WT1 + PAX6**)",
+     "Wilms, **a**niridia, **g**enital anomali, **r**etardasi mental. Delesi PAX6 saja dengan WT1 normal = aniridia sporadik tanpa risiko Wilms ↑"
+    ],
+    [
+     "**Denys-Drash**",
+     "Mutasi germline WT1 (dominan-negatif missense; bialelik → tumor)",
+     "Disgenesis gonad (pseudohermafroditisme pria), nefropati awal (sklerosis mesangial difus) → gagal ginjal; risiko **gonadoblastoma**"
+    ],
+    [
+     "**Beckwith-Wiedemann (BWS)**",
+     "**Genomic imprinting 11p15.5**: **IGF2** normal diekspresikan dari alel **ayah** (alel ibu dibungkam metilasi); **hilang imprinting** (alel ibu aktif) → IGF2 berlebih",
+     "Organomegali, makroglosia, hemihipertrofi, omfalokel, sitomegali adrenal; risiko **Wilms**, hepatoblastoma, tumor korteks adrenal, rabdomiosarkoma, pankreatoblastoma"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Sebut tiga komponen histologi Wilms.",
+   "jawab": "Blastema (sel biru kecil), epitel (glomerulus/tubulus abortif), stroma (fibrosa/miksoid, otot lurik)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "WAGR",
+   "belakang": "Wilms, Aniridia, Genital anomali, Retardasi mental: delesi 11p13 (WT1 + PAX6)"
+  },
+  {
+   "depan": "Beckwith-Wiedemann",
+   "belakang": "Hilang imprinting IGF2 (11p15.5): makroglosia, organomegali, risiko Wilms"
+  }
+ ],
+ "istilah": [
+  "wilms"
+ ],
+ "tautan": [
+  "kidney",
+  "neoplasia#nomenklatur"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "gen-imprinting",
+   "tipe": "spec",
+   "file": "content/visual/gen-imprinting.json"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "retinoblastoma",
+ "judul": "Retinoblastoma dan teori dua pukulan Knudson",
+ "slides": [
+  5,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97
+ ],
+ "soal": [
+  129,
+  130,
+  131
+ ],
+ "pemicu": "Anak yang lahir dengan satu alel RB yang rusak ‘normal’ sampai satu sel retina kehilangan alel kedua. Itu inti hipotesis dua pukulan.",
+ "dariNol": "Tumor **neuroepitel** di retina posterior; massa nodular dengan satelit; **kongenital, <4 tahun** (median 2 tahun), bisa regresi spontan. Klinis: penglihatan buruk, strabismus, **cat’s eye reflex** (mata memantulkan cahaya putih), nyeri dan tegang.",
+ "standar": "- **Gen RB1**: **60-70% mutasi germline**, **30-40% somatik**. Pasien herediter berisiko lebih tinggi **osteosarkoma dan sarkoma jaringan lunak**.\n- **Mikroskopis**: area tak berdiferensiasi (sel bulat kecil, inti hiperkromatik); area berdiferensiasi: **rosette Flexner-Wintersteiner**. Menyebar ke saraf optik/ruang subaraknoid; metastasis ke SSP, tengkorak, tulang distal, KGB.\n{{tabel:0}}\n{{img:s97}}\n{{kotak:0}}\n{{viz:gen-knudson}}\n",
+ "ringkas": [
+  "RB1: 60-70% germline, 30-40% somatik; two-hit; LOH; rosette Flexner-Wintersteiner.",
+  "Herediter: osteosarkoma/sarkoma jaringan lunak ↑."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Retinoblastoma terjadi bila gen **RB mengalami LOH** (kedua alel hilang). RB bisa **herediter (Mendelian)** atau **bukan penyakit gen tunggal** (sporadik somatik); balita dengan mata memantulkan cahaya putih = **retinoblastoma**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Hipotesis dua pukulan Knudson (slide 47, 48)",
+   "kolom": [
+    "Aspek",
+    "Keterangan"
+   ],
+   "baris": [
+    [
+     "Prinsip",
+     "**Kedua alel normal gen RB harus inaktif (dua pukulan)** agar retinoblastoma muncul"
+    ],
+    [
+     "Sporadik",
+     "Dua pukulan somatik pada satu sel retina (mutasi titik atau delesi **13q14**)"
+    ],
+    [
+     "Herediter",
+     "Anak mewarisi satu alel mutan (pukulan 1 di semua sel); pukulan 2 somatik → **loss of heterozygosity (LOH)**"
+    ],
+    [
+     "Anak heterozigot RB",
+     "Normal sampai terjadi LOH; **homozigot mutan (LOH) → kanker**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa anak heterozigot RB tampak sehat?",
+   "jawab": "Masih punya satu alel normal; tumor baru muncul setelah alel normal hilang (LOH)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Rosette retinoblastoma",
+   "belakang": "Flexner-Wintersteiner"
+  },
+  {
+   "depan": "Lokasi delesi RB",
+   "belakang": "13q14"
+  }
+ ],
+ "istilah": [
+  "loh"
+ ],
+ "tautan": [
+  "neoplasia#karsinogenesis",
+  "cns-eye"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "gen-knudson",
+   "tipe": "spec",
+   "file": "content/visual/gen-knudson.json"
+  }
+ ]
+}

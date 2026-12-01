@@ -1,0 +1,102 @@
+{
+ "id": "lepuh-imun-genodermatosis",
+ "judul": "Penyakit lepuh autoimun (pemfigus, pemfigoid, DH) dan genodermatosis",
+ "slides": [
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69
+ ],
+ "soal": [
+  410,
+  413
+ ],
+ "pemicu": "Bagaimana membedakan empat penyakit lepuh kulit hanya dari letak celahnya (subkorneal, intraepidermal, atau subepidermal) dan pola imunofluoresensinya?",
+ "dariNol": "### 1. Penyakit Lepuh Autoimun (slide 57–63)",
+ "standar": "{{tabel:0}}\n### 2. Genodermatosis (Non-inflamasi / genetik, slide 64–69)\n- **Ichthyosis**: penumpukan keratin kronis (hiperkeratosis) akibat gangguan deskuamasi → kulit bersisik seperti ikan tanpa/sedikit radang (*ichthyosis vulgaris* AD, lamelar AR, *X-linked*).\n- **Epidermolysis bullosa**: defek genetik protein struktural kulit → lepuh di lokasi gesekan/trauma sejak lahir: **(1) Tipe epidermal / simplex** (AD, 75–85%, mutasi **keratin 5/14**), **(2) Tipe junctional** (AR, lamina lucida, defek **laminin**), **(3) Tipe dermal / distrofik** (bawah lamina densa, mutasi ***COL7A1*** / kolagen tipe VII).\n{{img:s59}}\n{{img:s61}}\n{{img:s63}}\n{{img:s69}}\n{{kotak:0}}\n{{viz:skin-lepuh}}\n",
+ "ringkas": [
+  "Kedalaman lepuh: Impetigo bulosa (subkorneal) → Eksim akut (intraepidermal spongiotik) & Pemfigus vulgaris (intraepidermal akantolisis) → Pemfigoid bulosa & Dermatitis herpetiformis (subepidermal).",
+  "Pemfigoid bulosa = DIF linear IgG/C di membran basal. Dermatitis herpetiformis = terkait celiac, mikroabses neutrofil di puncak papila dermis, DIF granular IgA."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal langsung menguji tabel lepuh ini! **#410**: kelainan dengan gambaran **lepuh sub-epidermal (*sub-epidermal blister*)** → **Pemfigoid bulosa** (impetigo = subkorneal; pemfigus = intraepidermal!). **#413**: ciri histopatologi khas **dermatitis herpetiformis** (terkait penyakit celiac) → mikroabses berupa akumulasi **neutrofil pada puncak papila dermis (*dermal papillae*)**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan penyakit kulit berlepuh (slide 39, 44, 57–63)",
+   "kolom": [
+    "Penyakit",
+    "Letak lepuh",
+    "Mekanisme & histopatologi / DIF khas"
+   ],
+   "baris": [
+    [
+     "**Impetigo bulosa** (infeksi)",
+     "**Subkorneal** (di bawah stratum korneum)",
+     "Toksin *S. aureus*; neutrofil & kokus Gram+"
+    ],
+    [
+     "**Dermatitis ekzematosa akut**",
+     "**Intraepidermal (spongiotik)**",
+     "Spongiosis (edema interseluler epidermis)"
+    ],
+    [
+     "**Pemfigus vulgaris** (>80% pemfigus)",
+     "**Intraepidermal dengan akantolisis**",
+     "Autoantibodi **anti-keratinosit** (memutus ikatan antarsel / akantolisis); bula rapuh mudah pecah + **erosi mukosa mulut**"
+    ],
+    [
+     "**Pemfigoid bulosa (*Bullous pemphigoid*)**",
+     "**Sub-epidermal (non-akantolitik)**",
+     "Usia lanjut; **bula tegang** berisi cairan jernih; infiltrat eosinofil/limfosit; **DIF: deposit linear IgG & komplemen di membran basal**"
+    ],
+    [
+     "**Dermatitis herpetiformis**",
+     "**Sub-epidermal**",
+     "Autoantibodi **IgA terhadap gluten** (terkait **penyakit celiac**, membaik dengan diet bebas gluten); khas **mikroabses neutrofil pada puncak papila dermis (*dermal papillae*)**; **DIF: deposit granular IgA**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa bula pada pemfigoid bulosa tampak tegang sedangkan pada pemfigus vulgaris mudah pecah?",
+   "jawab": "Pada pemfigoid bulosa lepuh terletak sub-epidermal sehingga atapnya adalah seluruh epidermis yang kuat, sedangkan pada pemfigus vulgaris lepuh terletak intraepidermal dengan akantolisis sehingga atapnya tipis dan rapuh."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Temuan histologi dan DIF khas Dermatitis Herpetiformis",
+   "belakang": "Mikroabses neutrofil pada puncak papila dermis dan deposit granular IgA pada DIF (terkait penyakit celiac)."
+  }
+ ],
+ "istilah": [
+  "pemfigoid-bulosa",
+  "dermatitis-herpetiformis"
+ ],
+ "tautan": [
+  "immune-system",
+  "genetic-pediatric"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "skin-lepuh",
+   "tipe": "spec",
+   "file": "content/visual/skin-lepuh.json"
+  }
+ ]
+}

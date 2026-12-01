@@ -1,0 +1,42 @@
+{
+ "id": "inf-pola",
+ "jenis": "hierarki",
+ "judul": "Pola morfologi radang akut dan contohnya",
+ "caption": "Pasangkan gambaran dengan contoh klinisnya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "",
+ "cek": [
+  "serosa",
+  "fibrinosa",
+  "purulenta",
+  "abses",
+  "ulkus"
+ ],
+ "akar": {
+  "t": "Radang akut",
+  "anak": [
+   {
+    "t": "Serosa",
+    "nada": "info",
+    "d": "Cairan **jernih**, sedikit sel. Contoh: **lepuh** kulit kena minyak panas."
+   },
+   {
+    "t": "Fibrinosa",
+    "nada": "warn",
+    "d": "Eksudat kaya **fibrin**. Contoh: perikarditis ‘bread and butter’."
+   },
+   {
+    "t": "Purulenta (bernanah)",
+    "nada": "bad",
+    "d": "Banyak **neutrofil** dan debris nekrotik. Bila terkumpul dan berbatas tegas: **abses** (penyebab tersering: bakteri piogenik)."
+   },
+   {
+    "t": "Ulkus",
+    "nada": "warn",
+    "d": "Defek permukaan jaringan akibat jaringan nekrotik terkelupas."
+   }
+  ]
+ }
+}

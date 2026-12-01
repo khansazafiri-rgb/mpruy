@@ -1,0 +1,68 @@
+{
+ "istilah": [
+  {
+   "k": "dysplastic-nevus",
+   "t": "Dysplastic nevus (Nevus Clark)",
+   "a": "Nevus melanositik atipik (>5 mm) dengan atipia arsitektural dan sitologis yang merupakan lesi prekursor/predisposisi melanoma maligna.",
+   "cari": [
+    "Dysplastic nevus"
+   ]
+  },
+  {
+   "k": "breslow",
+   "t": "Breslow's depth",
+   "a": "Pengukuran ketebalan vertikal melanoma dari stratum granulosum hingga sel tumor terdalam (faktor prognosis terpenting; <1,7 mm lebih baik).",
+   "cari": [
+    "Breslow's depth"
+   ]
+  },
+  {
+   "k": "seborrheic-keratosis",
+   "t": "Seborrheic keratosis",
+   "a": "Tumor epidermis jinak seperti koin lilin; histologi: proliferasi sel basaloid, pigmen melanin, hiperkeratosis, dan horn cysts.",
+   "cari": [
+    "Seborrheic keratosis"
+   ]
+  },
+  {
+   "k": "eritroderma",
+   "t": "Eritroderma",
+   "a": "Kemerahan dan skuama kulit menyeluruh (>90% luas permukaan tubuh); penyebab klasiknya antara lain psoriasis vulgaris dan limfoma sel T kulit (sindrom Sézary).",
+   "cari": [
+    "Eritroderma"
+   ]
+  },
+  {
+   "k": "subcorneal-blister",
+   "t": "Subcorneal blister",
+   "a": "Lepuh superfisial tepat di bawah lapisan tanduk (stratum korneum); ciri klasik impetigo bulosa akibat S. aureus.",
+   "cari": [
+    "Subcorneal blister"
+   ]
+  },
+  {
+   "k": "spongiosis",
+   "t": "Spongiosis",
+   "a": "Edema interseluler di dalam epidermis yang dapat membentuk lepuh/vesikel intraepidermal; ciri khas dermatitis ekzematosa akut.",
+   "cari": [
+    "Spongiosis"
+   ]
+  },
+  {
+   "k": "pemfigoid-bulosa",
+   "t": "Pemfigoid bulosa",
+   "a": "Penyakit lepuh autoimun usia lanjut berupa bula tegang sub-epidermal (non-akantolitik) dengan deposit linear IgG & komplemen di membran basal.",
+   "cari": [
+    "Pemfigoid bulosa"
+   ]
+  },
+  {
+   "k": "dermatitis-herpetiformis",
+   "t": "Dermatitis herpetiformis",
+   "a": "Penyakit lepuh subepidermal autoimun terkait penyakit celiac (gluten); ditandai mikroabses neutrofil di puncak papila dermis dan deposit granular IgA.",
+   "cari": [
+    "Dermatitis herpetiformis"
+   ]
+  }
+ ]
+}

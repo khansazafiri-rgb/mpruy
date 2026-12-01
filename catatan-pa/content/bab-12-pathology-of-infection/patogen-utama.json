@@ -1,0 +1,113 @@
+{
+ "id": "patogen-utama",
+ "judul": "Kelompok patogen: virus, bakteri, jamur, protozoa, cacing, ektoparasit, dan prion",
+ "slides": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21
+ ],
+ "soal": [
+  239,
+  240,
+  245,
+  246,
+  252,
+  253
+ ],
+ "pemicu": "Apa beda mendasar antara virus yang bukan sel hidup, bakteri prokariot Gram positif vs negatif, jamur eukariot, dan prion yang bahkan tidak punya DNA atau RNA sama sekali?",
+ "dariNol": "**Patogen** adalah mikroorganisme penyebab penyakit yang sangat beragam struktur biologisnya—memahami strukturnya membantu kita memahami cara kerja obat dan pewarnaan patologi anatomi:",
+ "standar": "{{tabel:0}}\n{{img:s8}}\n{{img:s11}}\n{{img:s15}}\n{{img:s20}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Virus: parasit obligat intraseluler (20–300 nm, DNA/RNA + kapsid; HPV = virus DNA). Bakteri Gram negatif: peptidoglikan tipis + outer membrane.",
+  "Jamur (eukariot): dinding sel kitin + membran sel ergosterol; Cryptococcus neoformans → meningitis oportunistik HIV-AIDS.",
+  "Prion: protein salah lipat tanpa DNA/RNA, tahan panas/disinfektan → ensefalopati spongiformis."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini **sangat padat soal (6 soal: #239, #240, #245, #246, #252, #253)**! Hafalkan keenamnya: **#239 & #240** (agen obligat intraseluler 20–300 nm hanya asam nukleat + kapsid → **Virus**), **#245** (karakteristik HPV penyebab koilositosis → **Terdiri atas untai DNA**), **#246** (struktur dinding bakteri Gram negatif → **Peptidoglikan tipis diliputi membran luar / *outer membrane***), **#252** (struktur jamur/fungi → **Dinding sel tebal mengandung kitin dan ergosterol pada membran sel**), dan **#253** (meningitis kronik/aseptik akibat jamur berkapsul pada HIV-AIDS lanjut → ***Cryptococcus neoformans***)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan tujuh kelompok utama agen infeksius (slide 8–21 + ⚠️ jamur dari soal #252–#253 / Robbins)",
+   "kolom": [
+    "Kelompok",
+    "Struktur biologis khas",
+    "Contoh & catatan patologi"
+   ],
+   "baris": [
+    [
+     "**Virus**",
+     "**Parasit obligat intraseluler** sangat kecil (**20–300 nm**), hanya mengandung **genom asam nukleat (DNA atau RNA)** dibungkus **kapsid protein** (± selubung lipid)",
+     "Klasifikasi: DNA/RNA, bentuk kapsid, selubung, replikasi, tropisme, patologi. Bisa transien (influenza), persisten (HBV, laten HZV), atau onkogenik (**HPV = virus DNA** penyebab kutil kelamin & kanker serviks)"
+    ],
+    [
+     "**Bakteri**",
+     "**Prokariot** (tanpa membran inti/organel), dinding sel **peptidoglikan**, punya flagela (gerak) & pili (adhesi)",
+     "**Gram positif**: peptidoglikan **tebal** menahan warna ungu kristal violet. **Gram negatif**: **lapisan peptidoglikan tipis diliputi membran luar (*outer membrane*)**"
+    ],
+    [
+     "**Jamur (*Fungi*)**",
+     "**Eukariot** dengan **dinding sel tebal mengandung kitin** dan **ergosterol pada membran sel** (⚠️ soal #252/Robbins)",
+     "Contoh oportunistik: ***Cryptococcus neoformans*** (jamur berkapsul penyebab **meningitis kronik/aseptik pada penderita HIV-AIDS stadium lanjut**, ⚠️ soal #253/Robbins), *Candida albicans*"
+    ],
+    [
+     "**Protozoa**",
+     "**Eukariot bersel tunggal**; replikasi intraseluler (*Plasmodium* di eritrosit) atau ekstraseluler (usus, urogenital)",
+     "*Trichomonas vaginalis* (IMS berflagela), *Entamoeba histolytica* & *Giardia lamblia* (kista → trofozoit usus), *Plasmodium*, *Toxoplasma gondii* (kotoran kucing / daging kurang matang)"
+    ],
+    [
+     "**Helminths (Cacing)**",
+     "Multiseluler terdiferensiasi tinggi; dewasa tidak memperbanyak diri di manusia melainkan bertelur; **keparahan sebanding jumlah cacing**",
+     "Reproduksi seksual di inang definitif; pada *schistosomiasis*, penyakit dipicu respons radang terhadap telur/larva"
+    ],
+    [
+     "**Ektoparasit**",
+     "Serangga (kutu, pinjal) & araknida (tungau, caplak)",
+     "Menggigit/menempel di kulit → infiltrat campuran limfosit, makrofag, dan eosinofil"
+    ],
+    [
+     "**Prion**",
+     "**Protein infeksius salah lipat ($PrP^{Sc}$)** **tanpa materi genetik (DNA/RNA)**; mengubah $PrP^C$ normal → agregat; sangat tahan panas, radiasi, & disinfektan",
+     "Ensefalopati spongiformis (lubang-lubang mirip spons di otak): **kuru**, **Creutzfeldt-Jakob disease (CJD)**, dan **BSE**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa obat antijamur seperti azol/amfoterisin menarget ergosterol, bukan kolesterol?",
+   "jawab": "Karena membran sel jamur mengandung ergosterol (dan dinding selnya mengandung kitin), berbeda dengan sel manusia yang memakai kolesterol."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Perbedaan struktur dinding sel bakteri Gram positif vs Gram negatif",
+   "belakang": "Gram positif: peptidoglikan tebal (menahan kristal violet). Gram negatif: peptidoglikan tipis diliputi membran luar (outer membrane)."
+  }
+ ],
+ "istilah": [
+  "prion"
+ ],
+ "tautan": [
+  "cns-eye#kongenital-infeksi",
+  "female-reproduction#serviks"
+ ],
+ "perluDicek": [
+  "Karakteristik struktural jamur (dinding kitin & ergosterol, soal #252) serta Cryptococcus neoformans pada meningitis HIV-AIDS (soal #253) berasal dari soal tabulasi/Robbins; slide K13 tidak memiliki slide khusus untuk kelompok jamur."
+ ],
+ "visual": []
+}

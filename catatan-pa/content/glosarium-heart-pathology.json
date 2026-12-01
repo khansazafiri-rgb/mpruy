@@ -1,0 +1,76 @@
+{
+ "istilah": [
+  {
+   "k": "arteri-muskularis",
+   "t": "Arteri muskularis",
+   "a": "Arteri berukuran sedang (mis. koroner, renalis) dengan tunika media kaya otot polos serta lamina elastika interna dan eksterna yang jelas.",
+   "cari": [
+    "Arteri muskularis"
+   ]
+  },
+  {
+   "k": "arteriolosklerosis",
+   "t": "Arteriolosklerosis",
+   "a": "Penebalan dinding arteri kecil dan arteriol (hialin atau hiperplastik/onion-skinning) akibat hipertensi/DM yang memicu iskemia organ hilir.",
+   "cari": [
+    "Arteriolosklerosis"
+   ]
+  },
+  {
+   "k": "aterosklerosis",
+   "t": "Aterosklerosis",
+   "a": "Respons radang kronis dinding arteri terhadap jejas endotel kronis yang membentuk plak ateroma di tunika intima (fibrous cap + inti nekrotik kaya kristal kolesterol).",
+   "cari": [
+    "Aterosklerosis"
+   ]
+  },
+  {
+   "k": "raynaud",
+   "t": "Fenomena Raynaud",
+   "a": "Vasokonstriksi berlebihan arteri/arteriol jari yang memicu pucat lalu sianosis saat terpapar dingin/stres (primer fungsional vs sekunder akibat SLE/Buerger/aterosklerosis).",
+   "cari": [
+    "Fenomena Raynaud"
+   ]
+  },
+  {
+   "k": "angiosarkoma",
+   "t": "Angiosarkoma",
+   "a": "Tumor ganas pembuluh darah yang sangat agresif dengan sel endotel anaplastik dan positif penanda endotel CD31.",
+   "cari": [
+    "Angiosarkoma"
+   ]
+  },
+  {
+   "k": "cor-pulmonale",
+   "t": "Cor pulmonale",
+   "a": "Gagal jantung kanan terisolasi (hipertrofi dan dilatasi ventrikel kanan) akibat hipertensi pulmonal berat dari penyakit paru atau pembuluh paru.",
+   "cari": [
+    "Cor pulmonale"
+   ]
+  },
+  {
+   "k": "ortopnea",
+   "t": "Ortopnea",
+   "a": "Sesak napas yang muncul saat berbaring telentang dan membaik saat duduk/memakai beberapa bantal, tanda khas kongesti/edema paru pada gagal jantung kiri.",
+   "cari": [
+    "Ortopnea"
+   ]
+  },
+  {
+   "k": "infark-miokard",
+   "t": "Infark miokard",
+   "a": "Nekrosis koagulatif otot jantung akibat iskemia akut (tersering trombosis koroner di atas plak aterosklerosis); sembuh menjadi jaringan parut kolagen (fibrosis).",
+   "cari": [
+    "Infark miokard"
+   ]
+  },
+  {
+   "k": "miksoma-atrium",
+   "t": "Miksoma atrium",
+   "a": "Tumor primer jinak jantung tersering, berupa massa gelatinosa bertangkai dari fosa ovalis yang dapat memicu obstruksi katup (wrecking ball effect), emboli, dan gejala konstitusional.",
+   "cari": [
+    "Miksoma atrium"
+   ]
+  }
+ ]
+}

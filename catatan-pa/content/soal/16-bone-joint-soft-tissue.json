@@ -1,0 +1,308 @@
+{
+ "bab": "bone-joint-soft-tissue",
+ "judul": "Bone, Joint & Soft Tissue Pathology",
+ "jumlah": 13,
+ "soal": [
+  {
+   "id": "bone-joint-soft-tissue-316",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 316,
+   "subtopik": "biologi-metabolik",
+   "stem": "Penyakit kelainan mineralisasi tulang pada anak-anak yang dikenal sebagai rickets (riketsia) disebabkan oleh...",
+   "opsi": {
+    "A": "Paparan sinar matahari yang terlalu berlebihan",
+    "B": "Defisiensi vitamin D aktif",
+    "C": "Penyakit jantung kongenital kronis",
+    "D": "Kelebihan asupan kalsium harian",
+    "E": "Hiperparatiroidisme tersier"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Riketsia (rickets) pada anak terjadi akibat defisiensi vitamin D aktif yang mengganggu penyerapan kalsium-fosfat sehingga menyebabkan kegagalan mineralisasi osteoid pada lempeng pertumbuhan.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#biologi-metabolik"
+  },
+  {
+   "id": "bone-joint-soft-tissue-317",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 317,
+   "subtopik": "biologi-metabolik",
+   "stem": "Terjadinya osteoporosis primer (terutama tipe pascamenopause pada wanita) secara utama disebabkan oleh...",
+   "opsi": {
+    "A": "Penurunan hormon kortisol",
+    "B": "Penurunan hormon progesteron",
+    "C": "Penurunan hormon estrogen",
+    "D": "Penurunan hormon tiroksin",
+    "E": "Penurunan enzim LDH"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Osteoporosis primer pascamenopause terutama dipicu oleh penurunan kadar estrogen yang meningkatkan ekspresi RANKL dan aktivitas osteoklas, sehingga resorpsi tulang melebihi formasi.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#biologi-metabolik"
+  },
+  {
+   "id": "bone-joint-soft-tissue-318",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 318,
+   "subtopik": "biologi-metabolik",
+   "stem": "Kondisi penyakit sistemik atau metabolik berikut yang dapat memicu terjadinya osteoporosis sekunder adalah...",
+   "opsi": {
+    "A": "Hiperhidrosis primer",
+    "B": "Hipertensi esensial ringan",
+    "C": "Diabetes mellitus (serta gangguan endokrin/malnutrisi)",
+    "D": "Rinitis alergika kronis",
+    "E": "Asma bronkial intermiten"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Osteoporosis sekunder dapat dipicu oleh berbagai penyakit sistemik seperti gangguan endokrin (termasuk diabetes mellitus dan hiperkortisolisme), malnutrisi, keganasan, atau penggunaan kortikosteroid jangka panjang.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#biologi-metabolik",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "bone-joint-soft-tissue-319",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 319,
+   "subtopik": "infeksi-tulang",
+   "stem": "Pernyataan di bawah ini yang paling tepat mengenai osteomielitis tuberkulosa adalah...",
+   "opsi": {
+    "A": "Sering menyebabkan kerusakan pada sendi dan tulang yang berdekatan",
+    "B": "Hanya menyerang kelompok remaja dan dewasa muda",
+    "C": "Penyembuhannya hanya dapat dicapai melalui tindakan operasi tanpa obat",
+    "D": "Selalu bersifat akut supuratif dengan eksudat neutrofil",
+    "E": "Selalu diawali oleh riwayat fraktur tulang terbuka"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Osteomielitis tuberkulosa bersifat destruktif kronis dengan granuloma kaseosa yang sering menyebar dan merusak sendi serta tulang berdekatan, seperti vertebra dan diskus intervertebralis.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#infeksi-tulang"
+  },
+  {
+   "id": "bone-joint-soft-tissue-320",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 320,
+   "subtopik": "infeksi-tulang",
+   "stem": "Xeno (25 tahun) mengeluh demam ringan (sumer-sumer), menggigil, nyeri punggung, dan kesulitan berjalan. Radiologi menunjukkan fraktur kompresi vertebra T12-L2, dan hasil biopsi patologi anatomi memperlihatkan granuloma dengan sel datia Langhans. Diagnosis yang paling tepat adalah...",
+   "opsi": {
+    "A": "Fibrosarkoma tulang",
+    "B": "Schwannoma spinalis",
+    "C": "Kondrosarkoma vertebra",
+    "D": "Metaplasia adenosarkoma",
+    "E": "Spondilitis tuberkulosa (Pott disease)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Gejala konstitusional kronis, fraktur kompresi vertebra torakolumbal (T12-L2) dengan defisit neurologis, serta granuloma bersel datia Langhans merupakan gambaran klasik spondilitis tuberkulosa (Pott disease).",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#infeksi-tulang",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "bone-joint-soft-tissue-321",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 321,
+   "subtopik": "infeksi-tulang",
+   "stem": "Xeno (25 tahun) datang ke poli ortopedi karena tidak dapat berjalan setelah 1 bulan mengeluh nyeri tulang belakang dengan gambaran radiologis fraktur pada T12-L2. Gambaran histopatologi yang paling mungkin ditemukan pada biopsi tulang belakang Xeno adalah...",
+   "opsi": {
+    "A": "Proliferasi sinovial pannus reumatoid",
+    "B": "Granuloma kaseosa dengan sel datia Langhans",
+    "C": "Defek mineralisasi osteoid luas tanpa inflamasi",
+    "D": "Proliferasi kondrosit ganas atipik",
+    "E": "Jaringan granulasi akut tanpa makrofag epiteloid"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Infeksi Mycobacterium tuberculosis pada tulang belakang (Pott disease) menimbulkan respons hipersensitivitas tipe IV berupa granuloma dengan nekrosis kaseosa sentral, makrofag epiteloid, dan sel datia Langhans.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#infeksi-tulang"
+  },
+  {
+   "id": "bone-joint-soft-tissue-322",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 322,
+   "subtopik": "penyakit-sendi",
+   "stem": "Osteoartritis merupakan penyakit degeneratif sendi yang sangat umum pada usia lanjut. Pernyataan berikut yang sesuai dengan gambaran osteoartritis adalah...",
+   "opsi": {
+    "A": "Terdapat degenerasi dan erosi tulang rawan artikular",
+    "B": "Selain nyeri, umumnya tidak tampak kemerahan atau tanda radang akut mencolok",
+    "C": "Paling sering mengenai sendi penopang beban seperti lutut",
+    "D": "Dapat ditemukan bunyi 'krepitasi' saat sendi digerakkan",
+    "E": "Semua jawaban di atas benar"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Osteoartritis merupakan penyakit degeneratif non-inflamasi kronik progresif yang menyerang sendi penopang beban seperti lutut, ditandai erosi kartilago artikular, nyeri gerak, dan bunyi krepitasi.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#penyakit-sendi",
+   "qc": {
+    "pembahasanDikoreksi": "‘non-inflamasi akut’ → ‘non-inflamasi kronik progresif’"
+   }
+  },
+  {
+   "id": "bone-joint-soft-tissue-323",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 323,
+   "subtopik": "tumor-tulang-jinak",
+   "stem": "Xeno (20 tahun) mengeluh nyeri pada kaki kiri terutama memburuk pada malam hari dan nyeri mereda setelah mengonsumsi obat antiinflamasi nonsteroid (NSAID). Pada pemeriksaan CT-scan ditemukan lesi kortikal kecil berbatas tegas berupa gambaran 'nidus'. Diagnosis yang paling tepat adalah...",
+   "opsi": {
+    "A": "Osteoid osteoma",
+    "B": "Sarkoma Ewing",
+    "C": "Kondrosarkoma",
+    "D": "Osteoblastoma ganas",
+    "E": "Osteosarkoma konvensional"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Osteoid osteoma adalah tumor tulang jinak pada usia muda dengan lesi kortikal berbatas tegas berupa nidus radiolusen (<2 cm) yang menyebabkan nyeri malam hari dan mereda dengan NSAID.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#tumor-tulang-jinak"
+  },
+  {
+   "id": "bone-joint-soft-tissue-324",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 324,
+   "subtopik": "tumor-tulang-jinak",
+   "stem": "Xeno mengeluh nyeri tungkai yang memburuk pada malam hari dan pada pemeriksaan radiologi ditemukan gambaran nidus di korteks tulang (osteoid osteoma). Sifat patologis dan terapi pereda nyeri yang paling khas untuk kelainan tersebut adalah...",
+   "opsi": {
+    "A": "Neoplasma jinak dan nyeri khas mereda dengan NSAID (aspirin)",
+    "B": "Neoplasma ganas dan nyeri hanya mereda dengan kemoterapi",
+    "C": "Efek trauma fraktur dan nyeri hanya mereda dengan pelemas otot",
+    "D": "Inflamasi infeksius dan nyeri mereda dengan antibiotik",
+    "E": "Kelainan metabolik dan nyeri mereda dengan vitamin D"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Osteoid osteoma merupakan neoplasma tulang jinak yang memproduksi prostaglandin E2 berlebihan pada nidusnya, sehingga nyeri nokturnalnya khas mereda secara dramatis dengan NSAID seperti aspirin.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#tumor-tulang-jinak"
+  },
+  {
+   "id": "bone-joint-soft-tissue-325",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 325,
+   "subtopik": "tumor-tulang-ganas",
+   "stem": "Penyakit keganasan primer tulang yang paling banyak menyerang anak-anak dan remaja (usia 10-20 tahun) adalah...",
+   "opsi": {
+    "A": "Osteoblastoma",
+    "B": "Osteoma",
+    "C": "Osteokondroma",
+    "D": "Osteosarkoma",
+    "E": "Osteoid osteoma"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Osteosarkoma adalah keganasan primer tulang paling sering (di luar mieloma/limfoma) dengan puncak insidensi utama pada anak dan remaja usia 10–20 tahun di metafisis tulang panjang.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#tumor-tulang-ganas"
+  },
+  {
+   "id": "bone-joint-soft-tissue-326",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 326,
+   "subtopik": "tumor-tulang-ganas",
+   "stem": "Nava (50 tahun) terjatuh dengan riwayat nyeri lengan sejak 2 minggu sebelumnya. Pemeriksaan radiologi menunjukkan fraktur patologis disertai gambaran Codman triangle, dan biopsi memperlihatkan sel osteoblas anaplastik yang memproduksi matriks osteoid ganas. Diagnosis yang tepat pada Nava adalah...",
+   "opsi": {
+    "A": "Osteosarkoma",
+    "B": "Kondrosarkoma",
+    "C": "Osteomalasia",
+    "D": "Osteomielitis kronis",
+    "E": "Sarkoma Ewing"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Gambaran radiologis Codman triangle (pengangkatan periosteum) disertai histopatologi sel osteoblas anaplastik yang memproduksi matriks osteoid ganas secara definitif menegakkan diagnosis osteosarkoma.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#tumor-tulang-ganas"
+  },
+  {
+   "id": "bone-joint-soft-tissue-327",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 327,
+   "subtopik": "tumor-tulang-ganas",
+   "stem": "Nava (50 tahun) mengalami fraktur patologis dengan gambaran Codman triangle dan hasil histopatologi osteosarkoma sekunder pada usia lanjut. Penyakit tulang sebelumnya yang paling mungkin dimiliki Nava sebagai faktor predisposisi adalah...",
+   "opsi": {
+    "A": "Artritis reumatoid",
+    "B": "Osteomalasia",
+    "C": "Osteomielitis akut",
+    "D": "Paget's disease of bone",
+    "E": "Kondrosarkoma primer"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Osteosarkoma sekunder pada pasien usia lebih tua (puncak distribusi kedua) paling sering berkembang di atas dasar Paget's disease of bone atau tulang yang pernah diradiasi.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#tumor-tulang-ganas"
+  },
+  {
+   "id": "bone-joint-soft-tissue-328",
+   "bab": "bone-joint-soft-tissue",
+   "nomorAsli": 328,
+   "subtopik": "tumor-tulang-ganas",
+   "stem": "Penyakit keganasan primer pada tulang yang paling banyak menyerang kelompok usia dewasa hingga orang tua (usia 40-60 tahun ke atas) adalah...",
+   "opsi": {
+    "A": "Kondrosarkoma",
+    "B": "Kordoma",
+    "C": "Osteosarkoma juvenil",
+    "D": "Osteokondroma",
+    "E": "Kondroblastoma"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kondrosarkoma merupakan keganasan primer tulang penghasil kartilago yang secara khas menyerang kelompok usia dewasa hingga lansia (di atas 40–60 tahun), berbeda dengan osteosarkoma primer.",
+    "opsi": {}
+   },
+   "tautanBagian": "bone-joint-soft-tissue#tumor-tulang-ganas"
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 13,
+  "meragukan": 0,
+  "tanpaGambar": 0,
+  "cueing": 2
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "exf-pap-alur",
+ "jenis": "alur",
+ "judul": "Alur Pap smear: sampel yang benar",
+ "caption": "Lokasi pengambilan penting karena zona transformasi adalah tempat tersering kanker serviks bermula.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Urutan langkah praktis dari slide K11 dan pengetahuan umum.",
+ "cek": [
+  "Pap",
+  "transformasi",
+  "fiksasi"
+ ],
+ "langkah": [
+  {
+   "t": "Persiapan pasien",
+   "d": "Pasien posisi litotomi; spekulum dipasang agar serviks terlihat.",
+   "nada": "info"
+  },
+  {
+   "t": "Ambil sel dari zona transformasi",
+   "d": "Pertemuan ektoserviks dan endoserviks (*squamocolumnar junction*), lokasi tersering transformasi karsinogenik.",
+   "nada": "warn"
+  },
+  {
+   "t": "Fiksasi segera",
+   "d": "Sel difiksasi agar tidak mengering dan strukturnya terjaga.",
+   "nada": "warn"
+  },
+  {
+   "t": "Pewarnaan Papanicolaou dan pembacaan",
+   "d": "Sitolog menilai sel; abnormalitas ditindaklanjuti.",
+   "nada": "good"
+  }
+ ]
+}

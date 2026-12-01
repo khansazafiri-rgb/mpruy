@@ -1,0 +1,62 @@
+<!-- Skema buatan Claude. Sumber: sheet praktikum P2 (kolom Atrophy of Fallopian Tube). Bukan preparat sebenarnya. -->
+<style>
+.vz-row{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.vz-panel{flex:1 1 300px;min-width:0}
+.vz-t{margin:0 0 6px;font:600 15px/1.3 system-ui,sans-serif;color:var(--vz-ink,#1f2430)}
+.vz-panel svg{display:block;width:100%;height:auto}
+.vz-res{margin:6px 0 0;font:600 15px/1.35 system-ui,sans-serif}
+.vz-res.good{color:var(--vz-good-t,#1b7a4b)} .vz-res.bad{color:var(--vz-bad-t,#b4232c)}
+.vz .wall-thick{fill:none;stroke:var(--vz-wall,#c78b9b);stroke-width:26;stroke-linejoin:round}
+.vz .wall-thin{fill:var(--vz-fluid,#d9ecf9);stroke:var(--vz-wall,#c78b9b);stroke-width:6}
+.vz .lumen{fill:var(--vz-lumen,#fff7f8)}
+.vz .folds{fill:none;stroke:var(--vz-mucosa,#7a5aa6);stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
+.vz .folds-low{fill:none;stroke:var(--vz-mucosa,#7a5aa6);stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.vz .fimbria{fill:none;stroke:var(--vz-mucosa,#7a5aa6);stroke-width:7;stroke-linecap:round}
+.vz .seal{fill:none;stroke:var(--vz-bad,#d6454f);stroke-width:5;stroke-dasharray:8 6}
+.vz .ptr{stroke:var(--vz-ink,#1f2430);stroke-width:2.5;fill:none}
+.vz .tx{font:600 19px system-ui,sans-serif;fill:var(--vz-ink,#1f2430)}
+.vz .tx-mute{font:500 18px system-ui,sans-serif;fill:var(--vz-mute,#5a6372)}
+.vz .tx-good{font:700 19px system-ui,sans-serif;fill:var(--vz-good-t,#1b7a4b)} .vz .tx-bad{font:700 19px system-ui,sans-serif;fill:var(--vz-bad-t,#b4232c)}
+</style>
+<div class="vz">
+<div class="vz-row">
+  <div class="vz-panel">
+    <h4 class="vz-t">A. Tuba falopii normal (potongan memanjang)</h4>
+    <svg viewBox="0 0 480 440" role="img" aria-label="Tuba falopii normal: dinding otot tebal, lipatan mukosa banyak dan tinggi, ujung fimbria terbuka">
+      <rect class="lumen" x="40" y="170" width="300" height="100"/>
+      <path class="wall-thick" d="M30 170 L340 170 M30 270 L340 270"/>
+      <path class="folds" d="M50 200 L75 240 L100 200 L125 240 L150 200 L175 240 L200 200 L225 240 L250 200 L275 240 L300 200 L325 240"/>
+      <path class="fimbria" d="M340 190 L420 130 M340 205 L440 175 M340 220 L450 220 M340 235 L440 265 M340 250 L420 310"/>
+      <text class="tx" x="40" y="56">Dinding otot tebal</text>
+      <path class="ptr" d="M120 66 L120 150"/>
+      <text class="tx" x="40" y="352">Lipatan mukosa banyak, tinggi</text>
+      <path class="ptr" d="M150 322 L150 252"/>
+      <text class="tx" x="330" y="368" text-anchor="start">Fimbria</text>
+      <text class="tx" x="330" y="392" text-anchor="start">terbuka</text>
+      <path class="ptr" d="M395 340 L420 320"/>
+      <text class="tx-good" x="240" y="428" text-anchor="middle">Lumen sempit, epitel kolumnar</text>
+    </svg>
+    <p class="vz-res good">Sel telur dapat masuk lewat fimbria dan disalurkan.</p>
+  </div>
+  <div class="vz-panel">
+    <h4 class="vz-t">B. Hidrosalping (setelah peradangan/salpingitis)</h4>
+    <svg viewBox="0 0 480 440" role="img" aria-label="Hidrosalping: tuba melebar berisi cairan bening, dinding menipis, lipatan mukosa memendek, ujung distal tertutup">
+      <path class="wall-thin" d="M30 150 L330 150 Q440 150 440 220 Q440 290 330 290 L30 290 Z"/>
+      <path class="folds-low" d="M45 288 L60 270 L75 288 L90 270 L105 288 L120 270 L135 288 L150 270 L165 288 L180 270 L195 288 L210 270 L225 288 L240 270 L255 288 L270 270 L285 288 L300 270 L315 288"/>
+      <path class="seal" d="M400 160 Q448 190 438 232"/>
+      <text class="tx" x="40" y="56">Dinding menipis</text>
+      <path class="ptr" d="M110 66 L110 144"/>
+      <text class="tx" x="150" y="226">Lumen melebar,</text>
+      <text class="tx" x="150" y="250">berisi cairan bening</text>
+      <text class="tx" x="40" y="352">Lipatan mukosa memendek</text>
+      <path class="ptr" d="M210 322 L210 296"/>
+      <text class="tx-bad" x="330" y="352" text-anchor="start">Ujung distal</text>
+      <text class="tx-bad" x="330" y="376" text-anchor="start">tertutup*</text>
+      <path class="ptr" d="M400 328 L430 296"/>
+      <text class="tx-bad" x="240" y="428" text-anchor="middle">Tuba membesar, epitel jadi kubis-gepeng</text>
+    </svg>
+    <p class="vz-res bad">Cairan terperangkap sehingga tuba menggembung seperti kantung.</p>
+  </div>
+</div>
+<p class="vz-res" style="margin-top:8px;font-weight:500;color:var(--vz-mute,#5a6372)">* Bagian ‘ujung distal tertutup’ adalah penjelasan mekanisme dari pengetahuan umum; tidak tertulis di sheet P2. Status: perlu-dicek ke Robbins.</p>
+</div>

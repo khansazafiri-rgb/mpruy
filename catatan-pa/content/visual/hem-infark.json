@@ -1,0 +1,39 @@
+{
+ "id": "hem-infark",
+ "jenis": "banding",
+ "judul": "Infark putih (pucat) vs infark merah (hemoragik)",
+ "caption": "Daerah merah gelap berbentuk baji dengan dasar pleura di paru adalah infark hemoragik.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Perbedaan organ (padat vs longgar) dari Robbins.",
+ "cek": [
+  "infark",
+  "baji"
+ ],
+ "baris": [
+  "Jaringan",
+  "Contoh organ",
+  "Gambaran"
+ ],
+ "panel": [
+  {
+   "judul": "Infark putih",
+   "nada": "neutral",
+   "nilai": [
+    "Organ padat, sirkulasi satu jalur",
+    "Jantung, ginjal, limpa",
+    "Area pucat"
+   ]
+  },
+  {
+   "judul": "Infark merah",
+   "nada": "bad",
+   "nilai": [
+    "Jaringan longgar atau sirkulasi ganda",
+    "Paru, usus",
+    "Area merah gelap, berbentuk baji bila di paru"
+   ]
+  }
+ ]
+}

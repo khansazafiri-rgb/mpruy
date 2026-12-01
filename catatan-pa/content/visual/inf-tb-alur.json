@@ -1,0 +1,51 @@
+{
+ "id": "inf-tb-alur",
+ "jenis": "alur",
+ "judul": "Tuberkulosis: dari napas sampai granuloma",
+ "caption": "TB adalah contoh radang granulomatosa yang digerakkan respons imun sel T.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Urutan rinci dari Robbins; bab menekankan granuloma dan sifat tahan lama M. tuberculosis di lingkungan.",
+ "cek": [
+  "Mycobacterium",
+  "granuloma",
+  "kaseosa"
+ ],
+ "langkah": [
+  {
+   "t": "Basil terhirup",
+   "d": "*M. tuberculosis* bertahan lama di debu kering dan tahan asam.",
+   "nada": "info"
+  },
+  {
+   "t": "Makrofag alveolus memfagositosis",
+   "d": "Basil tidak mudah dibunuh dan bertahan di dalam makrofag.",
+   "nada": "warn"
+  },
+  {
+   "t": "Sel T mengaktifkan makrofag",
+   "d": "Sitokin sel T mengubah makrofag menjadi sel epiteloid.",
+   "nada": "warn"
+  },
+  {
+   "t": "Granuloma dengan nekrosis kaseosa",
+   "d": "Kumpulan makrofag epiteloid; pusat tampak seperti keju.",
+   "nada": "bad"
+  },
+  {
+   "cabang": [
+    {
+     "t": "Terkendali",
+     "d": "Fibrosis dan kalsifikasi; infeksi laten.",
+     "nada": "good"
+    },
+    {
+     "t": "Reaktivasi",
+     "d": "Penyakit aktif saat imunitas turun.",
+     "nada": "bad"
+    }
+   ]
+  }
+ ]
+}

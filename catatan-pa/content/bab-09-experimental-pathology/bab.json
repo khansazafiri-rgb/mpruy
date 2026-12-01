@@ -1,0 +1,24 @@
+{
+ "id": "experimental-pathology",
+ "no": 9,
+ "judul": "Experimental Pathology",
+ "judulId": "Patologi Eksperimental",
+ "sumberPpt": "K10_Experimental Pathology.pdf",
+ "kolomSoal": "Experimental Pathology",
+ "pembuka": {
+  "pertanyaan": "Bagaimana ilmuwan membuktikan bahwa terjadinya kanker membutuhkan \"dua langkah\"—kerusakan DNA awal diikuti rangsangan proliferasi berulang—tanpa harus melakukan eksperimen pada manusia?",
+  "jawabanDiBagian": "karsinogenesis-eksperimental"
+ },
+ "urutan": [
+  "pengantar-model-hewan",
+  "karsinogenesis-eksperimental",
+  "kultur-sel-etika"
+ ],
+ "slideTotal": 32,
+ "slideDilewati": {
+  "1": "judul",
+  "32": "penutup"
+ },
+ "peta": null,
+ "ppt": "K10_Experimental Pathology.pdf"
+}

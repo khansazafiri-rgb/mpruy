@@ -1,0 +1,227 @@
+{
+  "id": "cell-injury",
+  "no": 2,
+  "judul": "Cell Injury, Cell Death & Adaptation",
+  "judulId": "Jejas Sel, Kematian Sel & Adaptasi",
+  "sumberPpt": "K3_Cell Injury, Cell Death, Adaptation.pdf (dr. Dyah Fauziah & dr. Nila Kurniasari, Departemen Patologi Anatomi FK UNAIR), 99 slide",
+  "kolomSoal": "Cell Injury, Cell Death, & Adaptation",
+  "pembuka": {
+    "pertanyaan": "Dua orang sama-sama kehilangan jutaan sel hari ini. Seorang wanita sedang menstruasi: sel lapisan rahimnya mati dan luruh, tetapi ia tidak demam dan tidak ada radang. Seorang pria 55 tahun terkena serangan jantung: sel otot jantungnya mati, dadanya sakit hebat, dan tubuhnya meradang. Sama-sama ‘sel mati’, tetapi kenapa dampaknya begitu berbeda?",
+    "jawabanDiBagian": "apoptosis"
+  },
+  "urutan": [
+    "kontinum",
+    "hipertrofi",
+    "hiperplasia",
+    "atrofi",
+    "metaplasia",
+    "displasia",
+    "penyebab",
+    "prinsip",
+    "reversibel",
+    "jejas-lanjut",
+    "nekrosis",
+    "apoptosis",
+    "akumulasi",
+    "kalsifikasi"
+  ],
+  "slideTotal": 99,
+  "slideDilewati": {
+    "1": "judul",
+    "2": "daftar pustaka (Robbins & Kumar Basic Pathology 11th ed.)",
+    "14": "foto binaragawan (ilustrasi; konsep tercakup di teks)",
+    "99": "‘Thank You’"
+  },
+  "peta": {
+    "viewBox": [
+      360,
+      520
+    ],
+    "kolom": [
+      {
+        "teks": "Adaptasi (bisa pulih)",
+        "x": 95,
+        "y": 98
+      },
+      {
+        "teks": "Jejas dan kematian sel",
+        "x": 265,
+        "y": 98
+      }
+    ],
+    "nodes": [
+      {
+        "id": "kontinum",
+        "x": 105,
+        "y": 10,
+        "w": 150,
+        "h": 44,
+        "label": "Peta besar",
+        "warna": "dasar"
+      },
+      {
+        "id": "hipertrofi",
+        "x": 20,
+        "y": 110,
+        "w": 150,
+        "h": 40,
+        "label": "Hipertrofi",
+        "warna": "adaptasi"
+      },
+      {
+        "id": "hiperplasia",
+        "x": 20,
+        "y": 170,
+        "w": 150,
+        "h": 40,
+        "label": "Hiperplasia",
+        "warna": "adaptasi"
+      },
+      {
+        "id": "atrofi",
+        "x": 20,
+        "y": 230,
+        "w": 150,
+        "h": 40,
+        "label": "Atrofi",
+        "warna": "adaptasi"
+      },
+      {
+        "id": "metaplasia",
+        "x": 20,
+        "y": 290,
+        "w": 150,
+        "h": 40,
+        "label": "Metaplasia",
+        "warna": "adaptasi"
+      },
+      {
+        "id": "displasia",
+        "x": 20,
+        "y": 350,
+        "w": 150,
+        "h": 40,
+        "label": "Displasia (bukan adaptasi)",
+        "warna": "lain"
+      },
+      {
+        "id": "penyebab",
+        "x": 190,
+        "y": 110,
+        "w": 150,
+        "h": 40,
+        "label": "Penyebab jejas",
+        "warna": "jejas"
+      },
+      {
+        "id": "prinsip",
+        "x": 190,
+        "y": 170,
+        "w": 150,
+        "h": 40,
+        "label": "3 prinsip jejas",
+        "warna": "jejas"
+      },
+      {
+        "id": "reversibel",
+        "x": 190,
+        "y": 230,
+        "w": 150,
+        "h": 40,
+        "label": "Jejas reversibel",
+        "warna": "jejas"
+      },
+      {
+        "id": "jejas-lanjut",
+        "x": 190,
+        "y": 290,
+        "w": 150,
+        "h": 40,
+        "label": "Titik tak kembali",
+        "warna": "jejas"
+      },
+      {
+        "id": "nekrosis",
+        "x": 190,
+        "y": 350,
+        "w": 70,
+        "h": 40,
+        "label": "Nekrosis",
+        "warna": "mati"
+      },
+      {
+        "id": "apoptosis",
+        "x": 270,
+        "y": 350,
+        "w": 80,
+        "h": 40,
+        "label": "Apoptosis",
+        "warna": "mati"
+      },
+      {
+        "id": "akumulasi",
+        "x": 20,
+        "y": 440,
+        "w": 150,
+        "h": 40,
+        "label": "Akumulasi intrasel",
+        "warna": "lain"
+      },
+      {
+        "id": "kalsifikasi",
+        "x": 190,
+        "y": 440,
+        "w": 150,
+        "h": 40,
+        "label": "Kalsifikasi",
+        "warna": "lain"
+      }
+    ],
+    "edges": [
+      [
+        "kontinum",
+        "hipertrofi"
+      ],
+      [
+        "kontinum",
+        "penyebab"
+      ],
+      [
+        "hipertrofi",
+        "hiperplasia"
+      ],
+      [
+        "hiperplasia",
+        "atrofi"
+      ],
+      [
+        "atrofi",
+        "metaplasia"
+      ],
+      [
+        "metaplasia",
+        "displasia"
+      ],
+      [
+        "penyebab",
+        "prinsip"
+      ],
+      [
+        "prinsip",
+        "reversibel"
+      ],
+      [
+        "reversibel",
+        "jejas-lanjut"
+      ],
+      [
+        "jejas-lanjut",
+        "nekrosis"
+      ],
+      [
+        "jejas-lanjut",
+        "apoptosis"
+      ]
+    ]
+  }
+}

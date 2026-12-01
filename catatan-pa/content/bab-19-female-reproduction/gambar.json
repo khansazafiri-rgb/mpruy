@@ -1,0 +1,133 @@
+{
+ "s3c": {
+  "slide": 3,
+  "clip": [
+   0.05,
+   0.02,
+   0.95,
+   0.98
+  ],
+  "alt": "Anatomi sistem reproduksi wanita: vulva, vagina, serviks, uterus, tuba falopi, dan ovarium",
+  "caption": "Anatomi sistem reproduksi wanita: vulva, vagina, serviks, uterus, tuba falopi, dan ovarium",
+  "lihat": "Kenali urutan saluran reproduksi dari bawah ke atas karena banyak infeksi (PID, korioamnionitis) naik dari saluran bawah."
+ },
+ "s6": {
+  "slide": 6,
+  "clip": null,
+  "alt": "Kista Bartholin: tampilan klinis benjolan kistik 3–5 cm di labium mayor dan histologi dinding kista",
+  "caption": "Kista Bartholin: tampilan klinis benjolan kistik 3–5 cm di labium mayor dan histologi dinding kista",
+  "lihat": "Obstruksi duktus Bartholin dapat berlanjut menjadi abses yang sangat nyeri."
+ },
+ "s7": {
+  "slide": 7,
+  "clip": null,
+  "alt": "Lichen sclerosus vulva: plak putih porselen dan histologi penipisan epidermis dengan infiltrat limfosit pita di dermis",
+  "caption": "Lichen sclerosus vulva: plak putih porselen dan histologi penipisan epidermis dengan infiltrat limfosit pita di dermis",
+  "lihat": "Waspadai sedikit peningkatan risiko karsinoma sel skuamosa (SCC)."
+ },
+ "s10": {
+  "slide": 10,
+  "clip": null,
+  "alt": "Anomali vagina: vagina bersepta (gagal fusi Müllerian) dan kista duktus Gartner di dinding lateral vagina (sisa Wolffian)",
+  "caption": "Anomali vagina: vagina bersepta (gagal fusi Müllerian) dan kista duktus Gartner di dinding lateral vagina (sisa Wolffian)",
+  "lihat": "Kista Gartner terletak di dinding lateral vagina dan dilapisi epitel kuboid."
+ },
+ "s12": {
+  "slide": 12,
+  "clip": null,
+  "alt": "Temuan patologi Pap smear vaginitis: Candida (spaghetti and meatballs), Gardnerella/BV (clue cells), dan Trichomonas (pear-shaped)",
+  "caption": "Temuan patologi Pap smear vaginitis: Candida (spaghetti and meatballs), Gardnerella/BV (clue cells), dan Trichomonas (pear-shaped)",
+  "lihat": "Hafalkan pasangan patogen dan ciri mikroskopis khasnya."
+ },
+ "s14": {
+  "slide": 14,
+  "clip": null,
+  "alt": "Servisitis: tampilan endoskopik serviks eritematosa dengan sekret dan perubahan reaktif pada Pap smear",
+  "caption": "Servisitis: tampilan endoskopik serviks eritematosa dengan sekret dan perubahan reaktif pada Pap smear",
+  "lihat": "Selalu waspadai infeksi HPV risiko tinggi di balik servisitis kronis."
+ },
+ "s15": {
+  "slide": 15,
+  "clip": null,
+  "alt": "Polip serviks: massa polipoid jinak di endoserviks dan histologi stroma fibrosa berlapis kelenjar endoserviks",
+  "caption": "Polip serviks: massa polipoid jinak di endoserviks dan histologi stroma fibrosa berlapis kelenjar endoserviks",
+  "lihat": "Penyebab jinak umum perdarahan bercak (spotting) pervaginam."
+ },
+ "s18": {
+  "slide": 18,
+  "clip": null,
+  "alt": "Histologi endometritis kronis: sel plasma (plasma cells) di dalam stroma endometrium",
+  "caption": "Histologi endometritis kronis: sel plasma (plasma cells) di dalam stroma endometrium",
+  "lihat": "Tanpa sel plasma di stroma, endometritis kronis tidak dapat ditegakkan (limfosit saja bisa ada secara normal)."
+ },
+ "s19": {
+  "slide": 19,
+  "clip": null,
+  "alt": "Hiperplasia endometrium: peningkatan rasio kelenjar terhadap stroma (tanpa atipia vs dengan atipia)",
+  "caption": "Hiperplasia endometrium: peningkatan rasio kelenjar terhadap stroma (tanpa atipia vs dengan atipia)",
+  "lihat": "Obesitas merupakan faktor risiko utama karena jaringan adiposa mengubah androgen menjadi estrogen."
+ },
+ "s20": {
+  "slide": 20,
+  "clip": null,
+  "alt": "Endometriosis: lokasi implantasi di luar uterus (ovarium, tuba, usus, toraks) dan dampaknya pada infertilitas",
+  "caption": "Endometriosis: lokasi implantasi di luar uterus (ovarium, tuba, usus, toraks) dan dampaknya pada infertilitas",
+  "lihat": "Jaringan ektopik tetap berdarah mengikuti siklus haid sehingga memicu radang dan perlengketan."
+ },
+ "s24": {
+  "slide": 24,
+  "clip": null,
+  "alt": "Adenomiosis: jaringan endometrium masuk jauh ke dalam miometrium menyebabkan dinding rahim menebal",
+  "caption": "Adenomiosis: jaringan endometrium masuk jauh ke dalam miometrium menyebabkan dinding rahim menebal",
+  "lihat": "Bandingkan: endometriosis = di luar uterus; adenomiosis = di dalam otot miometrium."
+ },
+ "s26": {
+  "slide": 26,
+  "clip": null,
+  "alt": "Tahapan salpingitis: dari tuba normal → salpingitis akut/supuratif → kronis dengan jaringan parut & hidrosalping",
+  "caption": "Tahapan salpingitis: dari tuba normal → salpingitis akut/supuratif → kronis dengan jaringan parut & hidrosalping",
+  "lihat": "Perlengketan akibat salpingitis/PID adalah faktor risiko tersering kehamilan ektopik dan infertilitas."
+ },
+ "s27": {
+  "slide": 27,
+  "clip": null,
+  "alt": "Kehamilan ektopik tuba (90–97% di pars ampullaris): skema lokasi, makroskopis tuba ruptur, dan histologi vili korialis di dinding tuba",
+  "caption": "Kehamilan ektopik tuba (90–97% di pars ampullaris): skema lokasi, makroskopis tuba ruptur, dan histologi vili korialis di dinding tuba",
+  "lihat": "Ruptur tuba adalah kegawatdaruratan obstetri penyebab syok hipovolemik."
+ },
+ "s31": {
+  "slide": 31,
+  "clip": null,
+  "alt": "Kista coklat (endometrioma) ovarium: makroskopis kista berisi darah coklat tua dan histologi kelenjar endometrium serta hemosiderofag",
+  "caption": "Kista coklat (endometrioma) ovarium: makroskopis kista berisi darah coklat tua dan histologi kelenjar endometrium serta hemosiderofag",
+  "lihat": "Warna coklat berasal dari degradasi darah haid yang terperangkap di dalam kista."
+ },
+ "s32": {
+  "slide": 32,
+  "clip": null,
+  "alt": "PCOS: ovarium membesar dengan banyak kista folikel subkortikal",
+  "caption": "PCOS: ovarium membesar dengan banyak kista folikel subkortikal",
+  "lihat": "Berkaitan erat dengan hiperandrogenisme, resistensi insulin/DM tipe 2, dan anovulasi kronis."
+ },
+ "s36": {
+  "slide": 36,
+  "clip": null,
+  "alt": "Placenta Accreta Spectrum (PAS): perbandingan plasenta normal vs accreta, increta, dan percreta",
+  "caption": "Placenta Accreta Spectrum (PAS): perbandingan plasenta normal vs accreta, increta, dan percreta",
+  "lihat": "Tanpa lapisan desidua pelindung, plasenta melekat erat ke miometrium dan memicu perdarahan postpartum hebat."
+ },
+ "s41": {
+  "slide": 41,
+  "clip": null,
+  "alt": "Mola hidatidosa (\"hamil anggur\"): makroskopis gelembung-gelembung menyerupai anggur di dalam kavum uteri",
+  "caption": "Mola hidatidosa (\"hamil anggur\"): makroskopis gelembung-gelembung menyerupai anggur di dalam kavum uteri",
+  "lihat": "Pada USG tampak gambaran khas snowstorm appearance disertai lonjakan β-hCG."
+ },
+ "s43": {
+  "slide": 43,
+  "clip": null,
+  "alt": "Mola komplit: genetika ovum kosong (hanya DNA paternal, tanpa janin) dan histologi vili hidropik raksasa",
+  "caption": "Mola komplit: genetika ovum kosong (hanya DNA paternal, tanpa janin) dan histologi vili hidropik raksasa",
+  "lihat": "Mola komplit memiliki risiko transformasi ganas (2% koriokarsinoma) jauh lebih tinggi daripada mola parsial."
+ }
+}

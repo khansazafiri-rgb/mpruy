@@ -1,0 +1,49 @@
+{
+ "id": "hem-syok",
+ "jenis": "banding",
+ "judul": "Tiga syok yang paling sering diujikan",
+ "caption": "Cari pola dari soal: penyebab → jenis syok.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Contoh kasus dari butir soal dan Robbins.",
+ "cek": [
+  "hipovolemik",
+  "kardiogenik",
+  "septik"
+ ],
+ "baris": [
+  "Masalah pokok",
+  "Contoh penyebab",
+  "Petunjuk khas di soal"
+ ],
+ "panel": [
+  {
+   "judul": "Hipovolemik",
+   "nada": "warn",
+   "nilai": [
+    "Volume darah/cairan berkurang",
+    "Perdarahan (mis. ruptur limpa), luka bakar luas, diare profus",
+    "Riwayat kehilangan cairan banyak"
+   ]
+  },
+  {
+   "judul": "Kardiogenik",
+   "nada": "bad",
+   "nilai": [
+    "Pompa jantung gagal",
+    "Infark miokard, aritmia (bukan angina stabil)",
+    "Penyakit jantung akut + hipotensi"
+   ]
+  },
+  {
+   "judul": "Septik",
+   "nada": "info",
+   "nilai": [
+    "Vasodilatasi luas oleh infeksi",
+    "Bakteremia / endotoksin",
+    "Demam, neutrofil tinggi, bakteri di darah"
+   ]
+  }
+ ]
+}

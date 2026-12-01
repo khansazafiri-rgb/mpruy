@@ -1,0 +1,44 @@
+{
+ "istilah": [
+  {
+   "k": "pm25",
+   "t": "Partikulat halus (PM2.5)",
+   "a": "Partikel polutan udara berdiameter ≤2,5 μm yang menembus alveoli dan memicu inflamasi saluran napas kecil serta eksaserbasi asma.",
+   "cari": [
+    "Partikulat halus"
+   ]
+  },
+  {
+   "k": "hbco",
+   "t": "Karboksihemoglobin (HbCO)",
+   "a": "Ikatan karbon monoksida dengan hemoglobin (~200× lebih kuat dari O2) yang menghambat pelepasan O2 ke jaringan dan memberi warna kulit merah cerah (cherry-red).",
+   "cari": [
+    "Karboksihemoglobin"
+   ]
+  },
+  {
+   "k": "basophilic-stippling",
+   "t": "Basophilic stippling",
+   "a": "Bintik-bintik biru halus di dalam eritrosit akibat agregasi ribosom; temuan hematologis klasik keracunan timbal (Plumbum).",
+   "cari": [
+    "Basophilic stippling"
+   ]
+  },
+  {
+   "k": "wernicke",
+   "t": "Wernicke encephalopathy",
+   "a": "Komplikasi alkoholisme kronis akibat defisiensi vitamin B1 (tiamin), ditandai bercak perdarahan pada corpus mammillare otak.",
+   "cari": [
+    "Wernicke encephalopathy"
+   ]
+  },
+  {
+   "k": "heatstroke",
+   "t": "Heatstroke",
+   "a": "Kegawatdaruratan hipertermia berat akibat kegagalan termoregulasi, ditandai suhu tubuh sangat tinggi, kulit kering dan panas, serta gangguan kesadaran.",
+   "cari": [
+    "Heatstroke"
+   ]
+  }
+ ]
+}

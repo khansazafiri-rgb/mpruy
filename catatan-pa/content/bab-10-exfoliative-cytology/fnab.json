@@ -1,0 +1,53 @@
+{
+ "id": "fnab",
+ "judul": "Biopsi Aspirasi Jarum Halus (FNAB / FNA)",
+ "slides": [
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37
+ ],
+ "soal": [
+  215,
+  216
+ ],
+ "pemicu": "Bagaimana dokter bisa mengetahui apakah benjolan di leher, payudara, atau tiroid bersifat jinak, ganas, atau infeksi TB dalam waktu singkat tanpa harus membedah benjolan itu dulu?",
+ "dariNol": "**Fine Needle Aspiration Biopsy (FNAB / BAJH)** (pertama kali dipublikasikan Martin & Ellis, 1930) mengambil sampel sel menggunakan **jarum halus ukuran 22–27G** pada:",
+ "standar": "- **Lesi superfisial yang teraba**: payudara, tiroid, kelenjar saliva, **kelenjar getah bening superfisial (mis. KGB leher)**, jaringan lunak.\n- **Lesi dalam (tak teraba)** dengan **panduan radiologi (USG/CT)**: paru, mediastinum, abdomen, retroperitoneum.\n### Indikasi, Keunggulan, Keterbatasan, dan *Triple Diagnosis* (slide 31–37)\n- **Indikasi utama**: **(1) diagnosis awal preoperatif untuk membedakan lesi jinak atau ganas**, (2) konfirmasi kecurigaan rekurensi lokal atau metastasis, dan (3) diagnosis **kelainan radang, infeksi (seperti limfadenitis TB KGB leher), dan degeneratif**.\n- **Keunggulan**: **minimal invasif (*less invasive*)**, **diagnosis cepat/segera**, rencana terapi definitif bisa disusun lebih awal, lebih ekonomis, mengurangi kebutuhan *frozen section*, dan memperoleh sel tumor untuk uji khusus/riset.\n- **Keterbatasan & komplikasi**: lesi terlalu kecil (**<1 cm**), lesi sangat besar dengan nekrosis/hematoma/radang, *sampling error*; komplikasi berisiko rendah (perdarahan, pneumotoraks, peritonitis bilier, pankreatitis akut, septikemia).\n- **Prinsip emas (slide 37)**: ***Triple diagnosis*** (gabungan pemeriksaan klinis + pencitraan radiologi + hasil FNA) meningkatkan akurasi secara drastis. Namun ingat: **FNAB BUKAN pengganti histopatologi bedah konvensional!**\n{{img:s33}}\n{{img:s34}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "FNAB (jarum 22–27G): untuk lesi superfisial (KGB leher, payudara, tiroid) & lesi dalam (panduan USG/CT).",
+  "Indikasi utama = diagnosis awal preoperatif jinak vs ganas, infeksi (TB KGB), metastasis; keunggulan = less invasive, cepat, ekonomis; bukan pengganti histopatologi konvensional."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal penting di sini: **#215** (indikasi dan tujuan utama FNAB → **Sebagai diagnosis awal preoperatif untuk membedakan lesi jinak atau ganas**, BUKAN menggantikan histopatologi bedah konvensional!) dan **#216** (pembesaran KGB leher curiga TB → metode diagnostik paling cepat, efektif, dan **minimal invasif / *less invasive*** = **Biopsi aspirasi jarum halus / FNAB**)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa tiga komponen \"triple diagnosis\" yang meningkatkan akurasi diagnosis preoperatif?",
+   "jawab": "Pemeriksaan klinis, pencitraan radiologi, dan hasil FNAB."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Ukuran jarum yang digunakan pada prosedur FNAB",
+   "belakang": "Jarum sekali pakai ukuran 22–27 gauge."
+  }
+ ],
+ "istilah": [
+  "fnab"
+ ],
+ "tautan": [
+  "anatomical-pathology-introduction#ruang-lingkup-teknik",
+  "breast#stroma"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

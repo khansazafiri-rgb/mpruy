@@ -1,0 +1,103 @@
+{
+ "id": "logam-berat",
+ "judul": "Keracunan logam berat: timbal (Pb), metil merkuri (Hg), arsenik (As), dan kadmium (Cd)",
+ "slides": [
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33
+ ],
+ "soal": [
+  180,
+  181,
+  182,
+  183,
+  184,
+  195,
+  196
+ ],
+ "pemicu": "Bagaimana empat logam berat utama meninggalkan \"sidik jari\" klinis yang sama sekali berbeda—mulai dari bintik biru eritrosit, kelumpuhan otak bayi pesisir, hingga penebalan telapak tangan?",
+ "dariNol": "Paparan logam berat dari industri, tambang, air sumur, maupun rantai makanan laut terakumulasi di organ spesifik:",
+ "standar": "{{tabel:0}}\n{{img:s24c}}\n{{img:s26c}}\n{{img:s31c}}\n{{kotak:0}}\n{{viz:env-logam}}\n",
+ "ringkas": [
+  "Timbal (Pb): pelebur baterai → anemia mikrositik hipokromik + basophilic stippling, kolik perut, wrist drop; anak (<10 μg/dL) → IQ ↓, gangguan pendengaran/pertumbuhan, hiperaktif.",
+  "Metil merkuri: ikan laut besar (tuna/swordfish) → gangguan penglihatan, ataksia, parestesia; janin → ensefalopati & cerebral palsy.",
+  "Arsenik: larut air tak berwarna/berbau/berasa → hiperkeratosis & keratoma telapak tangan/kaki. Kadmium → disfungsi tubulus ginjal."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini **paling padat soal (7 soal: #180–#184, #195–#196)**! Hafalkan keempat logam berat: **#180 & #181** (ikan tuna/*swordfish* → ataksia/gangguan penglihatan/parestesia; pesisir tambang → bayi ensefalopati & *cerebral palsy* → **Methyl merkuri**), **#182, #183, #184** (pelebur baterai, kolik perut, *wrist drop*, anemia mikrositik hipokromik + ***basophilic stippling***; anak <10 μg/dL penurunan intelektual/pendengaran/hiperaktif → **Timbal / Plumbum**), dan **#195 & #196** (larut air tak berwarna/berasa/berbau mencemari air minum + **hiperkeratosis & keratoma telapak tangan/kaki** → **Arsen / Arsenik**)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan empat logam berat utama (slide 20–33 ⚠️ dibaca dari gambar)",
+   "kolom": [
+    "Logam berat",
+    "Sumber paparan utama",
+    "Manifestasi klinis & patologi khas"
+   ],
+   "baris": [
+    [
+     "**Timbal / Plumbum (Pb)**",
+     "Peleburan baterai, cat tua, pipa/debu tercemar; 80–85% tersimpan di tulang",
+     "**Anemia mikrositik hipokromik** dengan ***basophilic stippling*** (bintik biru di eritrosit), **nyeri perut kolik**, neuropati perifer (***wrist drop***), *Burton line* (garis biru gusi), *lead lines* di tulang. **Pada anak (kadar darah <10 μg/dL)**: **penurunan intelektual, gangguan pendengaran, gangguan pertumbuhan, dan hiperaktivitas**"
+    ],
+    [
+     "**Metil merkuri (CH₃Hg)**",
+     "**Ikan laut berukuran besar (tuna, *swordfish*)** & perairan tercemar limbah tambang/industri (penyakit **Minamata**)",
+     "Neurotoksik berat: **gangguan penglihatan, ataksia, parestesia**; pada janin ibu hamil → **ensefalopati dan *cerebral palsy***"
+    ],
+    [
+     "**Arsenik (As)**",
+     "**Larut dalam air, tidak berwarna, tidak berasa, tidak berbau** → mencemari air minum/sumur (mis. sekitar pertambangan/Bangladesh)",
+     "Paparan kronis: **hiperkeratosis dan keratoma pada telapak tangan dan kaki**, hiperpigmentasi, serta risiko kanker kulit, paru, dan kandung kemih"
+    ],
+    [
+     "**Kadmium (Cd)**",
+     "Industri baterai/tambang, asap rokok",
+     "Stres oksidatif, **disfungsi tubulus ginjal**, cedera paru, dan penyakit tulang (*itai-itai*)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa temuan hapusan darah tepi paling khas pada keracunan timbal (Plumbum)?",
+   "jawab": "Anemia mikrositik hipokromik disertai gambaran basophilic stippling (bintik-bintik biru pada eritrosit)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Logam berat penyebab hiperkeratosis/keratoma telapak tangan dan kaki akibat air sumur tercemar",
+   "belakang": "Arsenik (As)."
+  }
+ ],
+ "istilah": [
+  "basophilic-stippling"
+ ],
+ "tautan": [
+  "cns-eye",
+  "kidney"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "env-logam",
+   "tipe": "spec",
+   "file": "content/visual/env-logam.json"
+  }
+ ]
+}

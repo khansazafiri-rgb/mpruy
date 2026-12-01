@@ -1,0 +1,87 @@
+{
+ "id": "kolesistitis",
+ "judul": "Kolesistitis akut dan kronis",
+ "slides": [
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79
+ ],
+ "soal": [
+  312,
+  313
+ ],
+ "pemicu": "Bagaimana batu yang menyumbat leher kandung empedu memicu peradangan akut hebat tanpa harus ada infeksi bakteri sejak awal, dan apa tanda mikroskopis khas kolesistitis kronis?",
+ "dariNol": "**Kolesistitis** adalah peradangan kandung empedu yang terbagi menjadi tiga bentuk: **kolesistitis akut kalkulosa** (tersering, ada batu), **kolesistitis akut akalkulosa** (tanpa batu), dan **kolesistitis kronis**.",
+ "standar": "{{tabel:0}}\n{{img:s74}}\n{{img:s75}}\n{{img:s77}}\n{{img:s78}}\n### Komplikasi kolesistitis (slide 79)\nSuperinfeksi bakteri (kolangitis/sepsis), perforasi & abses lokal, ruptur & peritonitis difus, fistula kolesistoenterik (→ *gallstone ileus*), serta dekompensasi penyakit kronik lain.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Kolesistitis akut kalkulosa: obstruksi duktus sistikus → iritasi kimiawi/mekanis & efek detergen empedu → nyeri RUQ + tanda Murphy+; mikro: neutrofil + nekrosis.",
+  "Kolesistitis kronis: nyeri berulang + intoleransi lemak; dinding tebal fibrotik + sinus Rokitansky-Aschoff."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal langsung di bagian ini! **#312**: nyeri RUQ hebat, demam, tanda Murphy+, batu menyumbat duktus sistikus → mekanisme awal pemicu radang = **Iritasi kimiawi dan mekanis mukosa akibat obstruksi duktus sistikus** (bukan infeksi hematogen primer tanpa sumbatan). **#313**: kolik bilier kronis + dinding tebal fibrosis + **sinus Rokitansky-Aschoff** → **Kolesistitis kronis**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan kolesistitis akut kalkulosa, akut akalkulosa, dan kronis (slide 69–78)",
+   "kolom": [
+    "Tipe",
+    "Patogenesis & penyebab",
+    "Klinis khas",
+    "Morfologi makro & mikro"
+   ],
+   "baris": [
+    [
+     "**Akut kalkulosa** (tersering)",
+     "**Iritasi kimiawi dan mekanis mukosa akibat obstruksi duktus sistikus** oleh batu → lapisan mukus rusak → epitel terpapar **efek detergen empedu**",
+     "Nyeri perut atas mendadak makin berat beberapa jam, mual/muntah, demam ringan, **tanda Murphy positif** (napas terhenti saat palpasi RUQ), ikterus ringan",
+     "Makro: dinding tebal edema merah, empedu keruh/fibrin/darah/pus (**empiema**), hijau-hitam (**gangrenosa**). Mikro: **infiltrasi neutrofil** & nekrosis epitel"
+    ],
+    [
+     "**Akut akalkulosa**",
+     "Bedah mayor, trauma berat, luka bakar berat, sepsis → dehidrasi, stasis & *sludging* empedu + insufisiensi vaskular → **iskemia** kandung empedu",
+     "Pasien sakit kritis tanpa batu empedu",
+     "Mirip kolesistitis akut, tinggi risiko gangren/perforasi"
+    ],
+    [
+     "**Kronis**",
+     "Supersaturasi empedu memicu radang kronik & batu; 1/3 kasus biakan empedu positif *E. coli* / enterokokus",
+     "Serangan berulang nyeri epigastrium/RUQ menetap, mual/muntah, **intoleransi makanan berlemak**",
+     "Makro: dinding tebal fibrotik putih-abu. Mikro: radang limfosit, fibrosis, penebalan otot, **sinus Rokitansky-Aschoff** (invaginasi epitel mukosa menembus lapisan otot), kolesterolosis, metaplasia epitel"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa yang dimaksud dengan sinus Rokitansky-Aschoff dan pada kondisi apa ia ditemukan?",
+   "jawab": "Invaginasi epitel mukosa kandung empedu menembus lapisan otot (muskularis); khas pada kolesistitis kronis."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Mekanisme awal kolesistitis akut kalkulosa",
+   "belakang": "Iritasi kimiawi dan mekanis mukosa akibat obstruksi duktus sistikus (rusaknya lapisan mukus membuat epitel terpapar efek detergen empedu)."
+  }
+ ],
+ "istilah": [
+  "rokitansky-aschoff",
+  "murphy-sign"
+ ],
+ "tautan": [
+  "inflammation"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

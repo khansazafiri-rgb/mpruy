@@ -1,0 +1,62 @@
+{
+ "id": "serviks",
+ "judul": "Serviks uteri: servisitis, polip, HPV risiko tinggi, CIN/HSIL, dan karsinoma serviks",
+ "slides": [
+  13,
+  14,
+  15
+ ],
+ "soal": [
+  354,
+  355,
+  356,
+  357,
+  358
+ ],
+ "pemicu": "Mengapa infeksi virus HPV pada zona transformasi serviks bisa diam-diam mengubah sel epitel normal menjadi displasia berat (HSIL) lalu karsinoma invasif?",
+ "dariNol": "**Serviks uteri** adalah leher rahim yang menghubungkan vagina dengan kavum uteri. Slide K20 membahas dua lesi jinak tersering (**servisitis** dan **polip serviks**) serta memperingatkan potensi keganasan **HPV**; sementara rincian **neoplasia serviks** sangat sering diujikan di soal tabulasi (5 soal!) sehingga diuraikan lengkap di bawah ini (⚠️ dari soal tabulasi/Robbins).",
+ "standar": "### Lesi non-neoplastik serviks (slide 13–15)\n- **Servisitis**: gejala utama **leukorea**; disebabkan pergeseran flora normal atau patogen menular seksual (***Chlamydia*, *Neisseria gonorrhoeae*, HSV, HPV**). **HPV** harus diwaspadai karena potensi **transformasi ganas**; pada Pap smear servisitis tampak perubahan reaktif.\n- **Polip serviks (*cervical polyp*)**: pertumbuhan eksofitik jinak di kanalis endoserviks, menyebabkan perdarahan vagina atau *spotting*; histologi = **stroma fibrosa dilapisi kelenjar endoserviks**.\n{{img:s14}}\n{{img:s15}}\n### Neoplasia serviks, HPV risiko tinggi, dan CIN / SIL (⚠️ dari soal #354–#358 / Robbins)\n- **Tipe kanker serviks tersering**: **Squamous cell carcinoma (karsinoma sel skuamosa)** (~80%, jauh lebih sering daripada adenokarsinoma ~15%). Makroskopisnya tampak sebagai **massa eksofitik kemerahan, rapuh, dan berulserasi mengelilingi ostium serviks** (atau tipe infiltratif).\n- **Penyebab utama**: infeksi persisten ***Human Papillomavirus* (HPV) risiko tinggi**:\n  - Paling utama: **HPV tipe 16 dan 18** (~70% kasus kanker serviks).\n  - Tipe risiko tinggi lainnya: **HPV tipe 31, 33, 45, 52, 58** (jangan tertukar dengan HPV risiko rendah **6 dan 11** penyebab kutil/kondiloma!).\n- **Derajat lesi prakanker (SIL / CIN)**:\n  - **LSIL (CIN I)**: displasia ringan (sepertiga bawah ketebalan epitel), banyak koilosit, sebagian besar regresi spontan.\n  - **HSIL (CIN II & CIN III / *Carcinoma in situ*)**: displasia sedang hingga berat; pada **CIN III / Carcinoma in situ**, **displasia berat melibatkan seluruh ketebalan epitel skuamosa tanpa invasi menembus membran basal ke stroma**.\n{{kotak:0}}\n{{viz:fem-hpv}}\n",
+ "ringkas": [
+  "Servisitis (leukorea; Chlamydia, Gonorrhoeae, HSV, HPV) dan polip serviks (stroma fibrosa + kelenjar endoserviks, spotting).",
+  "Kanker serviks tersering = Squamous cell carcinoma; penyebab = HPV risiko tinggi (utama 16 & 18; lain: 31, 33, 45, 52, 58).",
+  "HSIL / Carcinoma in situ (CIN III) = displasia berat seluruh ketebalan epitel skuamosa tanpa invasi stroma."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini **sangat sering keluar (5 soal: #354–#358)**! Hafalkan lima kunci pasti: **#354** (kanker serviks terbanyak → **Squamous cell carcinoma**), **#355** (HPV risiko tinggi utama → **HPV tipe 16 dan 18**), **#356** (HPV risiko tinggi lain selain 16 & 18 → **HPV tipe 52**), **#357** (displasia berat seluruh ketebalan epitel tanpa invasi stroma → **HSIL / Carcinoma in situ [CIN III]**), dan **#358** (massa eksofitik kemerahan rapuh berulserasi mengelilingi ostium serviks → **Karsinoma serviks / SCC**)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan HPV risiko rendah (6, 11) dan HPV risiko tinggi (16, 18, 52)?",
+   "jawab": "HPV 6 dan 11 menyebabkan lesi jinak (kondiloma akuminatum), sedangkan HPV 16, 18, 52 dkk. menyebabkan displasia (HSIL) dan karsinoma sel skuamosa serviks."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Jenis tumor ganas terbanyak pada serviks uteri",
+   "belakang": "Squamous cell carcinoma (karsinoma sel skuamosa)."
+  }
+ ],
+ "istilah": [
+  "hsil"
+ ],
+ "tautan": [
+  "cell-injury#metaplasia",
+  "cell-injury#displasia",
+  "neoplasia"
+ ],
+ "perluDicek": [
+  "Rincian karsinoma sel skuamosa serviks, tipe HPV risiko tinggi (16, 18, 52), dan klasifikasi HSIL/CIN III (soal #354–#358) berasal dari soal tabulasi/Robbins; slide K20 hanya menyebut kewaspadaan transformasi ganas HPV."
+ ],
+ "visual": [
+  {
+   "id": "fem-hpv",
+   "tipe": "spec",
+   "file": "content/visual/fem-hpv.json"
+  }
+ ]
+}

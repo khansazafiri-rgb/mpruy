@@ -1,0 +1,41 @@
+{
+ "id": "inf-dinding-toksin",
+ "jenis": "banding",
+ "judul": "Dinding bakteri dan toksin: Gram positif vs negatif",
+ "caption": "Endotoksin = LPS di membran luar bakteri Gram negatif; pemicu syok septik.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Rincian Gram positif dari Robbins.",
+ "cek": [
+  "endotoksin",
+  "eksotoksin",
+  "Gram negatif",
+  "LPS"
+ ],
+ "baris": [
+  "Dinding",
+  "Toksin khas",
+  "Akibat klinis"
+ ],
+ "panel": [
+  {
+   "judul": "Gram positif",
+   "nada": "warn",
+   "nilai": [
+    "Peptidoglikan **tebal**, tanpa membran luar",
+    "**Eksotoksin**: protein yang dilepas bakteri hidup",
+    "Mis. enzim/ toksin yang meningkatkan virulensi"
+   ]
+  },
+  {
+   "judul": "Gram negatif",
+   "nada": "bad",
+   "nilai": [
+    "Peptidoglikan **tipis** diliputi **membran luar**",
+    "**Endotoksin (LPS)** di membran luar",
+    "Dilepas saat bakteri mati; memicu **syok septik**"
+   ]
+  }
+ ]
+}

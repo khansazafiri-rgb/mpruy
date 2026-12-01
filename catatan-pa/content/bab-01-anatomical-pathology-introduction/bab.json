@@ -1,0 +1,50 @@
+{
+ "id": "anatomical-pathology-introduction",
+ "no": 1,
+ "judul": "Anatomical Pathology Introduction",
+ "judulId": "Pengantar Patologi Anatomi",
+ "sumberPpt": "K2_Anatomical Pathology Introduction.pdf",
+ "kolomSoal": "Anatomical Pathology Introduction",
+ "pembuka": {
+  "pertanyaan": "Seorang pasien kanker payudara baru saja selesai menjalani operasi mastektomi, dan dokternya perlu tahu apakah pasien cocok diberi terapi hormonal atau kemoterapi target. Pemeriksaan patologi anatomi apa yang menentukan pilihan obat tersebut—dan apa bedanya dengan potong beku saat operasi berlangsung?",
+  "jawabanDiBagian": "ruang-lingkup-teknik"
+ },
+ "urutan": [
+  "pengertian-peran",
+  "ruang-lingkup-teknik",
+  "kolaborasi-mdt"
+ ],
+ "slideTotal": 41,
+ "slideDilewati": {
+  "1": "judul",
+  "10": "struktur organisasi",
+  "11": "daftar dosen",
+  "12": "pembatas staf",
+  "13": "profil staf",
+  "14": "profil staf",
+  "15": "profil staf",
+  "16": "profil staf",
+  "17": "profil staf",
+  "18": "profil staf",
+  "19": "profil staf",
+  "20": "profil staf",
+  "21": "profil staf",
+  "22": "profil staf",
+  "23": "profil staf",
+  "24": "profil staf",
+  "25": "profil staf",
+  "26": "foto staf",
+  "32": "foto ruang kuliah",
+  "33": "foto lab",
+  "34": "foto klinik FNAB",
+  "35": "foto RSDS",
+  "36": "foto GDC",
+  "37": "foto kegiatan",
+  "38": "penutup selamat datang",
+  "39": "penutup",
+  "40": "tautan video",
+  "41": "penutup"
+ },
+ "peta": null,
+ "ppt": "K2_Anatomical Pathology Introduction.pdf"
+}

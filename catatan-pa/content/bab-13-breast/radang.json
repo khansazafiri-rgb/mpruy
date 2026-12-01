@@ -1,0 +1,76 @@
+{
+ "id": "radang",
+ "judul": "Proses radang payudara (mastitis akut & abses laktasi)",
+ "slides": [
+  12,
+  13
+ ],
+ "soal": [
+  262
+ ],
+ "pemicu": "Seorang ibu yang baru menyusui berhenti menyusui karena payudaranya nyeri, lalu payudara malah makin bengkak, merah, dan hangat. Kenapa justru memburuk?",
+ "dariNol": "**Mastitis** (radang payudara) sebenarnya **jarang** terjadi. Penyebabnya bisa infeksi, penyakit autoimun, atau reaksi benda asing. Gejalanya berupa **eritema** (kemerahan), **edema** (bengkak), disertai nyeri dan nyeri tekan lokal. Karena mastitis jarang, setiap gambaran payudara merah-bengkak tetap harus mewaspadai **inflammatory breast carcinoma**.",
+ "standar": "Pada ibu menyusui, infeksi payudara hampir selalu terjadi pada **minggu-minggu pertama laktasi** karena kulit puting mudah lecet/retak (*fissures*), membuka pintu masuk bagi bakteri kulit.\n{{rantai:0}}\n{{img:s13}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Mastitis jarang terjadi (infeksi, autoimun, benda asing); selalu bedakan dari inflammatory breast carcinoma.",
+  "Mastitis laktasi akut: disebabkan Staphylococcus aureus lewat fisura puting → abses laktasi (neutrofil + bakteri) → fistula bila tak diobati.",
+  "Tatalaksana: antibiotik + terus memerah ASI; insisi-drainase bedah jarang perlu."
+ ],
+ "rantai": [
+  {
+   "langkah": "Kulit puting retak (fissures) pada minggu-minggu pertama menyusui",
+   "kenapa": "Sumbatan/stasis ASI dan luka kecil di puting melemahkan sawar kulit."
+  },
+  {
+   "langkah": "Staphylococcus aureus (satu-satunya agen infeksi utama pada mastitis laktasi).",
+   "kenapa": "Bakteri ini flora kulit yang agresif dan memicu radang akut purulen.",
+   "tanya": "Bakteri apa yang masuk lewat celah kulit puting ini?"
+  },
+  {
+   "langkah": "Abses laktasi (lactational abscess): kumpulan neutrofil dan bakteri di jaringan fibroadiposa.",
+   "kenapa": "Radang akut menarik banyak neutrofil dan merusak jaringan sekitar.",
+   "tanya": "Apa yang terbentuk di jaringan fibroadiposa payudara?"
+  },
+  {
+   "langkah": "Nekrosis jaringan membentuk saluran fistula yang bermuara ke kulit.",
+   "kenapa": "Nanah mencari jalan keluar menembus kulit.",
+   "tanya": "Jika tidak diobati, apa komplikasinya?"
+  },
+  {
+   "langkah": "Antibiotik dan tetap memerah/mengeluarkan ASI (continued expression of milk); insisi & drainase bedah jarang diperlukan.",
+   "kenapa": "Mengosongkan ASI mencegah stasis yang menjadi media tumbuh bakteri.",
+   "tanya": "Bagaimana tatalaksananya?"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#262**: ibu menyusui nyeri payudara → menghentikan menyusui → nyeri makin berat, kemerahan, bengkak, teraba hangat → **Mastitis akut** (bukan kronik granulomatosa, bukan FAM, bukan IBC). Menghentikan menyusui memperparah stasis ASI!"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa ibu dengan mastitis akut tetap dianjurkan mengeluarkan/memerah ASI?",
+   "jawab": "Agar ASI tidak menumpuk (stasis) yang memperparah peradangan dan menjadi media pertumbuhan Staphylococcus aureus."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Agen infeksi utama mastitis akut laktasi",
+   "belakang": "Staphylococcus aureus (masuk melalui fisura kulit puting pada minggu-minggu pertama menyusui)."
+  },
+  {
+   "depan": "Komplikasi mastitis laktasi jika tidak diobati",
+   "belakang": "Abses laktasi dan nekrosis jaringan yang membentuk saluran fistula ke kulit."
+  }
+ ],
+ "istilah": [
+  "mastitis-akut"
+ ],
+ "tautan": [
+  "inflammation"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

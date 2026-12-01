@@ -1,0 +1,44 @@
+{
+ "istilah": [
+  {
+   "k": "hla",
+   "t": "HLA (MHC)",
+   "a": "Human Leukocyte Antigen: HLA kelas I (A, B, C) mempresentasikan antigen endogen ke sel T CD8+; HLA kelas II (DP, DQ, DR) ke sel T CD4+.",
+   "cari": [
+    "HLA"
+   ]
+  },
+  {
+   "k": "hipersensitivitas-1",
+   "t": "Hipersensitivitas Tipe I",
+   "a": "Reaksi alergi cepat yang dimediasi ikatan silang IgE pada sel mast (dipicu alergen & IL-4 dari Th2) dengan pelepasan mediator utama histamin.",
+   "cari": [
+    "Hipersensitivitas Tipe I"
+   ]
+  },
+  {
+   "k": "adcc",
+   "t": "ADCC",
+   "a": "Antibody-Dependent Cell-Mediated Cytotoxicity: mekanisme penghancuran sel target berlapis antibodi oleh sel NK/efektor; termasuk Hipersensitivitas Tipe II.",
+   "cari": [
+    "ADCC"
+   ]
+  },
+  {
+   "k": "sle",
+   "t": "SLE (Systemic Lupus Erythematosus)",
+   "a": "Penyakit autoimun sistemik kronis dengan produksi autoantibodi (ANA/anti-dsDNA) dan kompleks imun yang menyerang berbagai organ (kulit, ginjal, sendi).",
+   "cari": [
+    "SLE"
+   ]
+  },
+  {
+   "k": "amiloidosis",
+   "t": "Amiloidosis",
+   "a": "Penumpukan ekstraseluler fibril protein salah lipat (AL, AA, ATTR) di jaringan; diagnostik dengan pewarnaan Congo red (apple-green birefringence).",
+   "cari": [
+    "Amiloidosis"
+   ]
+  }
+ ]
+}

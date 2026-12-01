@@ -1,0 +1,51 @@
+{
+ "id": "tr-fase",
+ "jenis": "tahap",
+ "judul": "Fase penyembuhan luka",
+ "caption": "Geser untuk melihat apa yang terjadi di tiap fase. Jaringan granulasi muncul sekitar hari ke-3 sampai 5.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Pembagian empat fase dan kisaran waktunya dari Robbins; bab membahas hari ke-3–5 (granulasi) dan makrofag 24–48 jam.",
+ "cek": [
+  "granulasi",
+  "makrofag",
+  "kolagen"
+ ],
+ "tahap": [
+  {
+   "label": "Hemostasis",
+   "judul": "Bekuan menutup luka",
+   "nada": "bad",
+   "butir": [
+    "Trombosit dan fibrin membentuk **bekuan** yang menghentikan perdarahan dan jadi perancah."
+   ]
+  },
+  {
+   "label": "Inflamasi",
+   "judul": "Membersihkan luka",
+   "nada": "warn",
+   "butir": [
+    "**Neutrofil** lebih dulu, lalu **makrofag** (24–48 jam) memakan debris dan mikroba."
+   ]
+  },
+  {
+   "label": "Proliferasi",
+   "judul": "Jaringan granulasi",
+   "nada": "info",
+   "butir": [
+    "Hari ke-3–5: pembuluh darah baru (**angiogenesis**) dan fibroblas pembentuk **kolagen**.",
+    "Jaringan tampak merah, lembut, berbutir."
+   ]
+  },
+  {
+   "label": "Remodeling",
+   "judul": "Parut matang",
+   "nada": "good",
+   "butir": [
+    "Kolagen disusun ulang dan luka mengerut.",
+    "Hasilnya **parut**; kekuatan luka naik bertahap."
+   ]
+  }
+ ]
+}

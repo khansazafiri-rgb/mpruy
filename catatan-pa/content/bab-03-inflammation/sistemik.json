@@ -1,0 +1,143 @@
+{
+ "id": "sistemik",
+ "judul": "Efek sistemik: demam, protein fase akut, leukositosis",
+ "slides": [
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122
+ ],
+ "soal": [
+  52,
+  58,
+  59,
+  60
+ ],
+ "pemicu": "Radang di satu jari bisa membuat seluruh tubuh demam dan lemas. Siapa kurirnya?",
+ "dariNol": "Radang lokal pun memicu **respons fase akut** lewat sitokin **TNF, IL-1, dan IL-6**, yang dirangsang produk bakteri (LPS), RNA virus untai ganda, dan rangsangan radang lain. Komponennya: **demam, protein fase akut, leukositosis**, dan manifestasi lain.",
+ "standar": "{{rantai:0}}\n{{tabel:0}}\n{{tabel:1}}\n**Manifestasi lain**: nadi dan tekanan darah naik; keringat berkurang (aliran darah dialihkan dari kulit ke dalam untuk mengurangi kehilangan panas); menggigil, anoreksia, somnolen, malaise (aksi sitokin di otak).\n{{kotak:0}}\n",
+ "ringkas": [
+  "Fase akut: TNF, IL-1, IL-6 → demam (PGE2), protein fase akut (CRP, fibrinogen, SAA), leukositosis.",
+  "CRP: hati, opsonin, penanda infeksi dan risiko jantung."
+ ],
+ "rantai": [
+  {
+   "langkah": "Produk bakteri (LPS = pirogen eksogen)",
+   "kenapa": "Memicu leukosit."
+  },
+  {
+   "langkah": "Sitokin **IL-1 dan TNF** (pirogen endogen).",
+   "kenapa": "Menaikkan enzim siklooksigenase.",
+   "tanya": "Siapa yang dilepas?"
+  },
+  {
+   "langkah": "**Prostaglandin (PGE2)**",
+   "kenapa": "Menaikkan titik setel suhu.",
+   "tanya": "Apa yang dibuat di hipotalamus?"
+  },
+  {
+   "langkah": "Demam (naik 1-4°C). **NSAID/aspirin** menurunkan demam dengan menghambat sintesis prostaglandin.",
+   "kenapa": "Pirogen = zat penginduksi demam.",
+   "tanya": "Hasilnya?"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Demam dipicu langsung oleh **prostaglandin (PGE2)** di hipotalamus. Protein fase akut yang mengikat dinding sel mikroba dan jadi opsonin = **CRP**. Pernyataan **salah** tentang CRP: ‘sintesisnya dihambat interferon gamma’ (sebenarnya **dirangsang sitokin/IL-6**, dibuat **hepatosit di hati**)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Protein fase akut (slide 117-119)",
+   "kolom": [
+    "Protein",
+    "Sumber dan fungsi",
+    "Catatan"
+   ],
+   "baris": [
+    [
+     "**CRP**",
+     "Dibuat hepatosit (dirangsang sitokin, terutama IL-6); mengikat dinding sel mikroba, **opsonin**",
+     "Penanda; CRP tinggi = risiko infark miokard pada penyakit arteri koroner"
+    ],
+    [
+     "**Fibrinogen**",
+     "Hati; menyatukan eritrosit (rouleaux)",
+     "Dasar pemeriksaan **LED** (laju endap darah)"
+    ],
+    [
+     "**Serum amyloid A (SAA)**",
+     "Hati; mengikat dinding sel mikroba",
+     "Produksi berkepanjangan → **amiloidosis sekunder**"
+    ],
+    [
+     "Hepcidin",
+     "Peptida pengatur besi",
+     "Kadar kronik tinggi → anemia pada radang kronik"
+    ]
+   ]
+  },
+  {
+   "judul": "Leukositosis (slide 120-121)",
+   "kolom": [
+    "Keadaan",
+    "Perubahan"
+   ],
+   "baris": [
+    [
+     "Leukositosis umum",
+     "15.000-20.000 sel/µL (bisa 40.000-100.000 = reaksi leukemoid)"
+    ],
+    [
+     "Infeksi bakteri",
+     "**Neutrofilia**; pergeseran ke kiri (neutrofil muda)"
+    ],
+    [
+     "Infeksi virus (mononukleosis, gondongan, rubela)",
+     "Limfositosis"
+    ],
+    [
+     "Alergi dan infestasi parasit",
+     "**Eosinofilia**"
+    ],
+    [
+     "Tifoid, virus/rickettsia/protozoa tertentu",
+     "Leukopenia"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana aspirin menurunkan demam?",
+   "jawab": "Menghambat siklooksigenase sehingga sintesis prostaglandin (PGE2) di hipotalamus berkurang."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tempat sintesis CRP",
+   "belakang": "Hepatosit di hati (dirangsang sitokin)"
+  },
+  {
+   "depan": "Dasar tes LED",
+   "belakang": "Fibrinogen membuat eritrosit membentuk rouleaux sehingga mengendap lebih cepat"
+  }
+ ],
+ "istilah": [
+  "pirogen",
+  "crp"
+ ],
+ "tautan": [
+  "immune-system",
+  "cell-injury"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

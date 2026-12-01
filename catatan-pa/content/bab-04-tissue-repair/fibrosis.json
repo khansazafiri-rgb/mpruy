@@ -1,0 +1,95 @@
+{
+ "id": "fibrosis",
+ "judul": "Fibrosis dan pesan penutup dosen",
+ "slides": [
+  44,
+  45,
+  46,
+  48
+ ],
+ "soal": [],
+ "pemicu": "Mengapa radang yang berkepanjangan akhirnya membuat organ kaku?",
+ "dariNol": "**Fibrosis** = penumpukan kolagen berlebihan di organ (paru, hati, ginjal) akibat **rangsangan menetap (radang kronik)**.",
+ "standar": "{{rantai:0}}\n{{img:s44}}\n{{img:s46}}\n{{tabel:0}}\n",
+ "ringkas": [
+  "Fibrosis: rangsangan menetap → makrofag/limfosit → TGF-β dkk → kolagen ↑, degradasi ↓.",
+  "TGF-β = pendorong utama fibrogenesis."
+ ],
+ "rantai": [
+  {
+   "langkah": "Rangsangan menetap (radang kronik)",
+   "kenapa": "Jejas tidak kunjung berhenti."
+  },
+  {
+   "langkah": "Makrofag dan limfosit.",
+   "kenapa": "Mereka melepas faktor tumbuh (PDGF, FGF, TGF-β), sitokin (TNF, IL-1, IL-4, IL-13).",
+   "tanya": "Siapa yang teraktivasi?"
+  },
+  {
+   "langkah": "Sintesis kolagen ↑ dan aktivitas degradasi (metaloproteinase) ↓.",
+   "kenapa": "Kolagen menumpuk lebih cepat daripada dibongkar.",
+   "tanya": "Apa dampaknya pada kolagen?"
+  },
+  {
+   "langkah": "Fibrosis.",
+   "kenapa": "Fibroblas/miofibroblas yang aktif terus-menerus mengubah perbaikan menjadi fibrosis.",
+   "tanya": "Hasilnya?"
+  }
+ ],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Pesan penutup dosen (slide 48, Robbins Basic Pathology 11th ed. Bab 2)",
+   "kolom": [
+    "Poin",
+    "Isi"
+   ],
+   "baris": [
+    [
+     "1",
+     "Repair = regenerasi + parut dalam takaran bervariasi"
+    ],
+    [
+     "2",
+     "Kapasitas proliferasi sel dan integritas ECM menentukan apakah arsitektur normal bisa dipulihkan"
+    ],
+    [
+     "3",
+     "Granulasi = kapiler baru + fibroblas + ECM longgar"
+    ],
+    [
+     "4",
+     "Sekunder: lebih banyak radang, granulasi, kontraksi, parut"
+    ],
+    [
+     "5",
+     "TGF-β = pendorong utama fibrogenesis; aktivasi miofibroblas persisten menghubungkan perbaikan dengan fibrosis"
+    ],
+    [
+     "6",
+     "Penyembuhan baik butuh kontrol infeksi, perfusi cukup, sintesis kolagen yang tepat"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa radang kronik menyebabkan fibrosis?",
+   "jawab": "Faktor tumbuh dan sitokin menambah sintesis kolagen dan mengurangi degradasinya; miofibroblas teraktivasi terus-menerus."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Pendorong utama fibrogenesis",
+   "belakang": "TGF-β (aktivasi miofibroblas persisten)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "inflammation",
+  "liver",
+  "kidney"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

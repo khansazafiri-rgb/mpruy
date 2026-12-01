@@ -1,0 +1,50 @@
+{
+ "id": "gi-barrett",
+ "jenis": "tahap",
+ "judul": "GERD → Barrett → adenokarsinoma esofagus",
+ "caption": "Barrett adalah lesi praganas: epitel berganti jenis akibat asam lambung kronik.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Tahap displasia dari Robbins.",
+ "cek": [
+  "GERD",
+  "Barrett",
+  "goblet",
+  "adenokarsinoma"
+ ],
+ "tahap": [
+  {
+   "label": "GERD",
+   "judul": "Refluks asam kronik",
+   "nada": "warn",
+   "butir": [
+    "Asam lambung naik berulang ke esofagus distal."
+   ]
+  },
+  {
+   "label": "Metaplasia",
+   "judul": "Barrett esophagus",
+   "nada": "warn",
+   "butir": [
+    "Epitel skuamosa digantikan **epitel kolumnar dengan sel goblet**."
+   ]
+  },
+  {
+   "label": "Displasia",
+   "judul": "Displasia",
+   "nada": "bad",
+   "butir": [
+    "Sel atipik di epitel Barrett."
+   ]
+  },
+  {
+   "label": "Kanker",
+   "judul": "Adenokarsinoma esofagus",
+   "nada": "bad",
+   "butir": [
+    "Paling sering di **sepertiga bawah** esofagus."
+   ]
+  }
+ ]
+}

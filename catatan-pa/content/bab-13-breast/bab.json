@@ -1,0 +1,32 @@
+{
+ "id": "breast",
+ "no": 13,
+ "judul": "Breast Pathology",
+ "judulId": "Patologi Payudara",
+ "sumberPpt": "K14_Breast Pathology.pdf",
+ "kolomSoal": "Breast Pathology",
+ "pembuka": {
+  "pertanyaan": "Dua perempuan sama-sama menemukan benjolan di payudaranya. Yang satu berusia 20 tahun dengan benjolan bulat, licin, kenyal, dan mudah digerakkan; yang lain berusia 55 tahun dengan benjolan keras berbatas tidak tegas. Mengapa sebagian kelainan payudara sama sekali tidak meningkatkan risiko kanker, sementara yang lain menjadi alarm keras?",
+  "jawabanDiBagian": "epitel-jinak"
+ },
+ "urutan": [
+  "anatomi-gejala",
+  "radang",
+  "stroma",
+  "epitel-jinak",
+  "epidemiologi-risiko",
+  "klasifikasi-patogenesis",
+  "karsinoma-insitu",
+  "karsinoma-invasif",
+  "grading-prognosis-terapi"
+ ],
+ "slideTotal": 62,
+ "slideDilewati": {
+  "1": "judul",
+  "21": "pembatas bagian lesi epitel jinak",
+  "31": "pembatas bagian lesi epitel ganas",
+  "62": "penutup"
+ },
+ "peta": null,
+ "ppt": "K14_Breast Pathology.pdf"
+}

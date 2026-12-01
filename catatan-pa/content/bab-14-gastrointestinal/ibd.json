@@ -1,0 +1,153 @@
+{
+ "id": "ibd",
+ "judul": "Inflammatory Bowel Disease: Crohn disease vs kolitis ulseratif",
+ "slides": [
+  50,
+  51,
+  52
+ ],
+ "soal": [
+  288,
+  289
+ ],
+ "pemicu": "Dua pasien muda sama-sama mengalami radang usus kronik autoimun, tetapi yang satu radangnya melompat-lompat dan menembus seluruh dinding usus, sedangkan yang lain menyambung rata mulai dari rektum. Bagaimana membedakannya?",
+ "dariNol": "**Inflammatory bowel disease (IBD)** adalah radang usus kronik akibat aktivasi imun mukosa yang tidak semestinya terhadap mikroba atau antigen diri di usus. Dua bentuk utamanya—**Crohn disease** dan **kolitis ulseratif (*ulcerative colitis*)**—sama-sama lebih sering pada wanita, muncul di usia remaja/dewasa muda, dipengaruhi faktor genetik dan *hygiene hypothesis*, serta sama-sama memiliki **potensi ganas** (risiko kanker kolon).",
+ "standar": "{{img:s51c}}\n{{tabel:0}}\n{{kotak:0}}\n{{viz:gi-crohn-uc}}\n",
+ "ringkas": [
+  "Crohn disease: bisa kena ileum/kolon, skip lesions, radang transmural, dinding tebal, ulkus dalam/linear, granuloma (40–60%), fistula/striktur dini.",
+  "Ulcerative colitis: hanya kolon, kontinu/difus mulai rektum (tanpa skip lesions), ulkus superfisial, dinding tipis, tanpa granuloma/fistula, respons operasi baik."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal langsung membandingkan keduanya! **#288**: radang **transmural** berselang-seling dengan mukosa normal (**skip lesions**) → **Crohn disease**. **#289**: diare berdarah kronik + inflamasi mukosa **difus dan kontinu mulai dari rektum** meluas ke kolon distal **tanpa skip lesions** → **Kolitis ulseratif**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan Crohn disease vs Ulcerative colitis (Table 15-9 Robbins, slide 52 ⚠️ dibaca dari gambar)",
+   "kolom": [
+    "Ciri",
+    "Crohn Disease (Usus Halus)",
+    "Crohn Disease (Kolon)",
+    "Ulcerative Colitis"
+   ],
+   "baris": [
+    [
+     "**Lokasi usus**",
+     "Ileum ± kolon",
+     "Kolon ± ileum",
+     "**Kolon saja** (mulai rektum, meluas proksimal)"
+    ],
+    [
+     "**Distribusi**",
+     "**Skip lesions** (lompat-lompat)",
+     "**Skip lesions**",
+     "**Difus / kontinu** (tanpa skip lesions)"
+    ],
+    [
+     "**Striktur**",
+     "Dini (*early*)",
+     "Bervariasi",
+     "Lambat / jarang"
+    ],
+    [
+     "**Dinding usus**",
+     "**Menebal**",
+     "Bervariasi",
+     "**Tipis**"
+    ],
+    [
+     "**Dilatasi**",
+     "Tidak",
+     "Ya",
+     "Ya"
+    ],
+    [
+     "**Pseudopolip**",
+     "Tidak ada–ringan",
+     "Mencolok",
+     "Mencolok"
+    ],
+    [
+     "**Ulkus**",
+     "**Dalam, linear**",
+     "**Dalam, linear**",
+     "**Superfisial** (terbatas mukosa/submukosa)"
+    ],
+    [
+     "**Reaksi limfoid & fibrosis**",
+     "Mencolok / mencolok",
+     "Mencolok / sedang",
+     "Ringan / ringan"
+    ],
+    [
+     "**Serositis**",
+     "Mencolok (radang **transmural**)",
+     "Bervariasi",
+     "Ringan–tidak ada"
+    ],
+    [
+     "**Granuloma**",
+     "**Ya (40%–60%)**",
+     "**Ya (40%–60%)**",
+     "**Tidak**"
+    ],
+    [
+     "**Fistula / sinus**",
+     "**Ya**",
+     "**Ya**",
+     "**Tidak**"
+    ],
+    [
+     "**Malabsorpsi lemak/vitamin**",
+     "Ya",
+     "Ya (bila ileum kena)",
+     "Tidak"
+    ],
+    [
+     "**Potensi keganasan**",
+     "Ya",
+     "Ya",
+     "Ya"
+    ],
+    [
+     "**Respons terhadap operasi**",
+     "Buruk (sering kambuh)",
+     "Cukup",
+     "**Baik** (kolektomi kuratif)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa fistula dan striktur sering terjadi pada Crohn disease tetapi tidak pada kolitis ulseratif?",
+   "jawab": "Karena peradangan pada Crohn bersifat transmural (menembus seluruh ketebalan dinding usus hingga serosa), sedangkan kolitis ulseratif terbatas di mukosa/submukosa."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tiga pembeda mikroskopis/makroskopis kunci Crohn vs Kolitis Ulseratif",
+   "belakang": "Crohn: skip lesions, transmural, granuloma (40–60%) & fistula. UC: kontinu dari rektum, superfisial, tanpa granuloma/fistula."
+  }
+ ],
+ "istilah": [
+  "ibd"
+ ],
+ "tautan": [
+  "inflammation",
+  "immune-system"
+ ],
+ "perluDicek": [
+  "Isi lengkap Table 15-9 (slide 52) dibaca dari gambar slide."
+ ],
+ "visual": [
+  {
+   "id": "gi-crohn-uc",
+   "tipe": "spec",
+   "file": "content/visual/gi-crohn-uc.json"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "jaringan-ikat",
+ "judul": "Perbaikan dengan jaringan ikat: granulasi dan parut",
+ "slides": [
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "soal": [
+  75,
+  82
+ ],
+ "pemicu": "Hari ke-3 sampai ke-5 setelah luka dijahit, celah luka diisi jaringan merah muda yang lunak dan berbutir. Apa itu?",
+ "dariNol": "",
+ "standar": "Regenerasi gagal bila: jejas berat/kronik dengan hilangnya banyak sel parenkim, kerangka **ECM rusak**, atau jaringan tersusun dari sel yang hampir tidak bisa membelah. Contoh: **infark miokard**, **hepatitis kronik lanjut dengan fibrosis**. Tubuh lalu menambal dengan jaringan ikat (parut).\n**Empat proses berurutan**: angiogenesis → migrasi dan proliferasi fibroblas → deposisi ECM (pembentukan parut) → pematangan dan penataan ulang jaringan fibrosa (remodeling).\n{{rantai:0}}\n{{tabel:0}}\n{{img:s26}}\n{{kotak:0}}\n**Angiogenesis**: *vasculogenesis* membentuk jaringan pembuluh baru saat embrio; *angiogenesis* (neovaskularisasi) = pembuluh yang sudah ada menumbuhkan tunas kapiler. Dibutuhkan untuk penyembuhan; ditingkatkan untuk iskemia (jantung); pada tumor dihambat untuk mengendalikan kanker (tumor ikut memakainya untuk tumbuh). **VEGF** = sinyal utama proliferasi dan migrasi endotel serta permeabilitas pembuluh.\n**Pembentukan parut**: dua langkah (migrasi-proliferasi fibroblas, deposisi ECM). Granulasi menjadi parut pucat, sebagian besar **avaskular**, tersusun dari kolagen, fibroblas, jaringan elastik. **Kontraksi** luka = aktivitas **miofibroblas**. **Remodeling** bergantung keseimbangan sintesis dan degradasi ECM.\n{{img:s28}}\n{{img:s27}}\n",
+ "ringkas": [
+  "Parut: angiogenesis → fibroblas → ECM → remodeling. Granulasi hari 3-7 (merah muda, berbutir).",
+  "Infark miokard → parut (bukan regenerasi); granulasi ≠ granuloma."
+ ],
+ "rantai": [
+  {
+   "langkah": "Jejas luas / ECM rusak / sel tak bisa membelah",
+   "kenapa": "Regenerasi tak mungkin, jaringan ikat menggantikan sel."
+  },
+  {
+   "langkah": "Angiogenesis: kapiler baru bertunas dari pembuluh lama (VEGF).",
+   "kenapa": "Jaringan baru butuh nutrisi dan oksigen.",
+   "tanya": "Apa yang pertama dibutuhkan agar ada bahan menambal?"
+  },
+  {
+   "langkah": "Fibroblas bermigrasi dan membelah.",
+   "kenapa": "Mereka pabrik kolagen.",
+   "tanya": "Setelah pembuluh baru ada, sel apa yang datang?"
+  },
+  {
+   "langkah": "Deposisi ECM/kolagen: jaringan granulasi lalu parut.",
+   "kenapa": "Granulasi = kapiler baru + fibroblas + ECM longgar/edematosa.",
+   "tanya": "Apa hasil kerja fibroblas?"
+  },
+  {
+   "langkah": "Remodeling: sintesis dan degradasi ECM diseimbangkan; granulasi menjadi parut pucat, hampir tanpa pembuluh.",
+   "kenapa": "Fibroblas diaktifkan sementara untuk penyembuhan normal; aktivasi persisten → fibrosis.",
+   "tanya": "Dan setelah itu?"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Granulation tissue ≠ granulomatous inflammation.** Hari ke-3–5 luka dijahit = jaringan granulasi. 4 minggu setelah infark miokard = jaringan parut (fibrosis), bukan granulasi dini, karena kardiomiosit tidak beregenerasi."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Garis waktu pembentukan jaringan granulasi (slide 25)",
+   "kolom": [
+    "Waktu",
+    "Yang terjadi"
+   ],
+   "baris": [
+    [
+     "24 jam",
+     "Sel endotel mulai berproliferasi, fibroblas bermigrasi"
+    ],
+    [
+     "3-7 hari",
+     "Jaringan granulasi: makroskopis merah muda, lunak, berbutir; mikroskopis proliferasi fibroblas dan kapiler baru berdinding tipis dalam ECM longgar/edematosa"
+    ],
+    [
+     "Beberapa minggu",
+     "Fibrosis padat (parut), diremodel seiring waktu"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Susun urutan: remodeling, angiogenesis, deposisi ECM, migrasi fibroblas.",
+   "jawab": "Angiogenesis → migrasi/proliferasi fibroblas → deposisi ECM → remodeling."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Jaringan granulasi",
+   "belakang": "Kapiler baru berdinding tipis + fibroblas dalam ECM longgar/edematosa; merah muda, lunak, berbutir (hari 3-7)"
+  },
+  {
+   "depan": "Sel penyebab kontraksi luka",
+   "belakang": "Miofibroblas"
+  }
+ ],
+ "istilah": [
+  "granulasi",
+  "miofibroblas"
+ ],
+ "tautan": [
+  "cell-injury#nekrosis",
+  "heart-pathology"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

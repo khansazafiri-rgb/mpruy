@@ -1,0 +1,44 @@
+{
+  "id": "penyebab",
+  "judul": "Penyebab jejas sel (etiologi)",
+  "slides": [39, 40, 41, 42],
+  "pemicu": "Apa saja yang bisa ‘menyakiti’ sebuah sel? Ternyata hampir semuanya: dari kekurangan oksigen sampai kelebihan makan.",
+  "dariNol": "**Jejas sel** (*cell injury*) = kerusakan pada sel. Sebelum belajar *bagaimana* sel rusak (mekanisme), kenali dulu *apa* yang merusak. Dua kata dasar: **hipoksia** (oksigen kurang) dan **iskemia** (aliran darah ke jaringan berkurang atau terhenti). Karena darah membawa oksigen **dan** nutrisi sekaligus membuang sampah, iskemia lebih parah daripada hipoksia saja.",
+  "standar": "### 1. Kekurangan oksigen\n\n- **Hipoksia** = kekurangan oksigen. **Iskemia** = hilangnya suplai darah akibat aliran arteri terhambat atau drainase vena berkurang. **Iskemia adalah penyebab hipoksia yang paling sering**. Urutannya: iskemia → hipoksia → infark (kematian sel). Jejas akibat iskemia **lebih cepat dan lebih berat** daripada akibat hipoksia saja.\n- Oksigenasi tidak adekuat (mis. gagal kardiorespirasi).\n- Kapasitas pembawa oksigen menurun (mis. **anemia, keracunan CO**).\n\n### 2. Zat kimia\n\nSemua zat kimia bisa melukai sel. **Racun** mengubah permeabilitas membran, keseimbangan osmotik, atau integritas enzim → kematian sel.\n\n### 3. Agen infeksi\n\nDari virus submikroskopis sampai cacing pita sepanjang meter.\n\n### 4. Agen fisik\n\nTrauma, suhu ekstrem, radiasi, sengatan listrik, perubahan tekanan atmosfer mendadak.\n\n### 5. Reaksi imunologik\n\nAnafilaksis dan penyakit autoimun.\n\n### 6. Defek genetik\n\n### 7. Ketidakseimbangan nutrisi\n\nDefisiensi nutrisi maupun kelebihan nutrisi.\n\n### 8. Penuaan\n\n{{tabel:0}}\n\n{{kotak:0}}",
+  "ringkas": [
+    "Hipoksia = O₂ kurang; iskemia = aliran darah berkurang (penyebab hipoksia terbanyak, lebih parah).",
+    "Penyebab: oksigen, zat kimia, infeksi, agen fisik (trauma, suhu, radiasi, listrik), imunologik, genetik, nutrisi, penuaan.",
+    "Anemia dan keracunan CO menurunkan kapasitas angkut O₂."
+  ],
+  "rantai": [],
+  "kotak": [
+    {"jenis": "ujian", "isi": "Soal bentuk ‘(1) iskemia (2) trauma fisik (3) malnutrisi (4) defek genetik’ → **semuanya benar** (jawaban E). Trauma mekanik: abrasi, kontusio, laserasi, lebam (memar). Radioterapi/sinar: jejas fisik (radiasi) ringan–sedang."},
+    {"jenis": "klinis", "isi": "ℹ️ Pada jejas termal atau radiasi ringan–sedang, kebocoran pembuluh bersifat **tertunda dan berkepanjangan (delayed prolonged leakage)**, terjadi pada **venula dan kapiler**. Ini dibahas di bab Inflammation (Robbins), bukan di slide K3, jadi jangan bingung bila soalnya muncul di sini."}
+  ],
+  "tabel": [
+    {"judul": "Penyebab jejas sel dan contohnya", "kolom": ["Kelompok", "Contoh (slide 40–42)"], "baris": [
+      ["Kekurangan oksigen", "Hipoksia, iskemia, gagal kardiorespirasi, anemia, keracunan CO"],
+      ["Zat kimia", "Racun yang mengubah permeabilitas membran, keseimbangan osmotik, integritas enzim"],
+      ["Agen infeksi", "Virus sampai cacing pita"],
+      ["Agen fisik", "Trauma, suhu ekstrem, radiasi, sengatan listrik, perubahan tekanan atmosfer"],
+      ["Reaksi imunologik", "Anafilaksis, penyakit autoimun"],
+      ["Defek genetik", "Mutasi/kelainan genetik"],
+      ["Ketidakseimbangan nutrisi", "Defisiensi nutrisi, kelebihan nutrisi"],
+      ["Penuaan", "Jejas sublethal kumulatif"]
+    ]}
+  ],
+  "cekDiri": [
+    {"tanya": "Apa beda hipoksia dan iskemia, dan mana yang lebih parah?", "jawab": "Hipoksia = O₂ kurang. Iskemia = aliran darah berkurang/terhenti (O₂ dan nutrisi kurang, sampah menumpuk). Iskemia lebih cepat dan berat."},
+    {"tanya": "Sebut dua penyebab jejas karena kapasitas pembawa oksigen menurun.", "jawab": "Anemia dan keracunan karbon monoksida (CO)."},
+    {"tanya": "Radioterapi ringan–sedang menimbulkan kebocoran pembuluh pada bagian mana?", "jawab": "Venula dan kapiler (delayed prolonged leakage; konsep bab Inflammation)."}
+  ],
+  "flashcard": [
+    {"depan": "Penyebab hipoksia yang paling sering", "belakang": "Iskemia"},
+    {"depan": "Iskemia → hipoksia →", "belakang": "Infark (kematian sel)"},
+    {"depan": "Dua contoh penurunan kapasitas pembawa O₂", "belakang": "Anemia, keracunan CO"},
+    {"depan": "Contoh trauma mekanik", "belakang": "Abrasi, kontusio, laserasi, lebam"}
+  ],
+  "istilah": ["hipoksia", "iskemia", "infark", "anemia", "anafilaksis", "autoimun"],
+  "tautan": ["inflammation#tanda-kardinal", "genetic-pediatric", "environmental-disease"],
+  "perluDicek": ["Soal #35 (kebocoran tertunda pada venula/kapiler) dan #36 (jenis trauma mekanik) tidak dibahas di slide K3; kunci disimpulkan dari konsep Robbins/umum."]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "vaskular-urolitiasis",
+ "judul": "Penyakit vaskular ginjal dan urolitiasis",
+ "slides": [],
+ "soal": [
+  330,
+  331,
+  338
+ ],
+ "pemicu": "Mengapa hampir semua penyakit pembuluh darah ginjal memicu hipertensi, dan di mana batu saluran kemih paling sering mulai terbentuk?",
+ "dariNol": "Penurunan perfusi nefron mengaktifkan sistem renin-angiotensin sehingga hampir semua penyakit vaskular primer ginjal memicu hipertensi. Sementara itu, urin yang jenuh garam mineral mengendap pertama kali di kaliks dan pelvis renalis, lalu rentan tersangkut pada 3 titik penyempitan alami ureter (UPJ, pelvic brim, dan muara kandung kemih).",
+ "standar": "\n### 1. Penyakit Vaskular Ginjal\n- Nefrosklerosis Jinak: sangat umum; berupa hialinisasi dinding arteriol dan arteri kecil (arteriolosklerosis hialin).\n- Nefrosklerosis Maligna: terjadi pada hipertensi maligna (1–2% hipertensi dengan lonjakan tekanan darah ekstrem); ciri khasnya nekrosis fibrinoid dinding arteriol dan onion-skinning (proliferasi konsentris) yang mempersempit lumen berat.\n- Stenosis Arteri Renalis: penyebab utama hipertensi renovaskular, terbagi dua: (1) plak aterosklerosis (pria tua) dan (2) Fibromuscular Dysplasia (FMD)** (wanita muda) — penebalan fibromuskular fokal dinding arteri renalis yang menimbulkan gambaran angiografi klasik **\"string of beads\"** berupa **stenosis dan dilatasi aneurismal fokal yang bergantian**.\n- **Mikroangiopati Trombotik (HUS & TTP)**: trias **hemolisis**, **trombosis kapiler ginjal (fibrin plugs)**, dan **trombositopenia** (koagulopati konsumtif).\n- **Infark Ginjal**: berbentuk **baji (wedge-shaped)**, berbatas tegas, berwarna **pucat/putih (infark anemik)** karena minim kolateral, sembuh dengan parut. Korteks jauh lebih rentan iskemia daripada medula (diffuse cortical necrosis).\n{{img:ximg033}}\n{{img:ximg034}}\n\n### 2. Obstruksi & Urolitiasis (Batu Saluran Kemih)\nPrinsip obstruksi saluran: bagian **proksimal (hulu)** mengalami peningkatan tekanan dan **dilatasi**, sedangkan bagian **distal (hilir)** mengalami atrofi, nekrosis, atau radang.\n- **Lokasi awal batu**: batu saluran kemih (**urolitiasis**) paling sering bermula dan mengendap di **ginjal (kaliks dan pelvis renalis)** sebelum bermigrasi ke ureter atau kandung kemih.\n- **Komposisi batu**: **kalsium oksalat/fosfat (70%)**, **magnesium amonium fosfat / struvit (20%**, terkait infeksi bakteri → sering membentuk **batu *staghorn** mengisi pelvis renalis), dan **asam urat (10%)**.\n- **Kaitan hiperparatiroidisme primer (⚠️)**: pasien dengan **batu staghorn / nefrolitiasis**, **hiperkalsemia**, peningkatan **PTH**, konstipasi, badan lemas, dan kejang merupakan manifestasi klasik **hiperparatiroidisme primer**, paling sering akibat **adenoma paratiroid**.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Nefrosklerosis maligna = nekrosis fibrinoid + onion-skinning; FMD arteri renalis = angiografi 'string of beads' (stenosis & dilatasi bergantian).",
+  "Urolitiasis tersering bermula di kaliks & pelvis renalis (70% kalsium, 20% struvit, 10% asam urat); batu staghorn + hiperkalsemia + PTH tinggi → adenoma paratiroid."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#330, #331, #338**: urolitiasis bermula di **kaliks & pelvis renalis**; batu staghorn + Ca²⁺ naik + PTH naik + konstipasi + kejang = **adenoma paratiroid**; angiografi **\"string of beads\"** pada FMD = **stenosis dan dilatasi fokal bergantian pada arteri renalis**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa kelainan struktural di balik gambaran angiografi 'string of beads' pada fibromuscular dysplasia arteri renalis?",
+   "jawab": "Stenosis dan dilatasi fokal bergantian pada dinding arteri renalis akibat penebalan fibromuskular fokal."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Lokasi anatomis tersering bermulanya pembentukan batu saluran kemih (urolitiasis)",
+   "belakang": "Ginjal (kaliks dan pelvis renalis)."
+  }
+ ],
+ "istilah": [
+  "fmd",
+  "batu-staghorn"
+ ],
+ "tautan": [
+  "hemodynamic",
+  "endocrine"
+ ],
+ "perluDicek": [
+  "Gambar K18 (img033.jpg, img034.jpg): urutan slide .ppt tidak diketahui; gambar dicocokkan menurut isi."
+ ],
+ "visual": []
+}
