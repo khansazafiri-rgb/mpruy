@@ -45,9 +45,10 @@ export function PaImage({ path, alt, w, h, className = '', imgClass = '', eager 
     loadBlob(path).then((u) => { if (live) setSrc(u); }).catch(() => { if (live) setFailed(true); });
     return () => { live = false; };
   }, [near, path]);
-  const ratio = w && h ? { aspectRatio: `${w} / ${h}` } : { minHeight: '10rem' };
+  const fixed = !(w && h); // ukuran tak diketahui: kotak 4:3 tetap, gambar dimuat di dalamnya (tanpa lompatan tata letak)
+  const ratio = fixed ? undefined : { aspectRatio: `${w} / ${h}` };
   return (
-    <span ref={box} className={`pa-img ${src ? 'is-ready' : ''} ${className}`} style={src ? undefined : ratio}>
+    <span ref={box} className={`pa-img ${src ? 'is-ready' : ''} ${fixed ? 'is-fixed' : ''} ${className}`} style={src ? undefined : ratio}>
       {failed ? <span className="pa-img-fail"><ImageOff size={20} aria-hidden /> Gambar belum bisa dimuat.</span>
         : src && <img src={src} alt={alt || ''} width={w || undefined} height={h || undefined} loading="lazy" decoding="async" className={imgClass} onClick={onClick} draggable={false} />}
     </span>
@@ -55,36 +56,10 @@ export function PaImage({ path, alt, w, h, className = '', imgClass = '', eager 
 }
 
 // ---------------------------------------------------------------------------
-// Tema: MEDCOEL belum punya mode gelap global, jadi token gelap hanya dipasang selama halaman ini terbuka.
-// ---------------------------------------------------------------------------
-const THEME_KEY = 'medcoel.pa.tema';
-const readLocal = (key, fallback) => { try { return localStorage.getItem(key) || fallback; } catch { return fallback; } };
-const writeLocal = (key, v) => { try { localStorage.setItem(key, v); } catch { /* penyimpanan dimatikan */ } };
-
-export function useTheme() {
-  const [pref, setPref] = useState(() => readLocal(THEME_KEY, 'auto'));
-  const [sys, setSys] = useState(() => (typeof matchMedia === 'function' && matchMedia('(prefers-color-scheme: dark)').matches ? 'gelap' : 'terang'));
-  useEffect(() => {
-    if (typeof matchMedia !== 'function') return undefined;
-    const mq = matchMedia('(prefers-color-scheme: dark)');
-    const on = () => setSys(mq.matches ? 'gelap' : 'terang');
-    mq.addEventListener('change', on);
-    return () => mq.removeEventListener('change', on);
-  }, []);
-  const resolved = pref === 'auto' ? sys : pref;
-  useEffect(() => {
-    const el = document.documentElement;
-    el.dataset.paTheme = resolved === 'gelap' ? 'dark' : 'light';
-    return () => { delete el.dataset.paTheme; };
-  }, [resolved]);
-  const set = useCallback((v) => { setPref(v); writeLocal(THEME_KEY, v); }, []);
-  return { pref, set };
-}
-
-// ---------------------------------------------------------------------------
 // Progres: tersimpan di akun (server); salinan lokal sebagai cadangan bila jaringan putus.
 // ---------------------------------------------------------------------------
 const PROG_KEY = 'medcoel.pa.progres';
+const writeLocal = (key, v) => { try { localStorage.setItem(key, v); } catch { /* penyimpanan dimatikan */ } };
 const EMPTY = { kedalaman: 'standar', paham: {}, kartu: {}, salah: {}, jawab: {} };
 const ProgressCtx = createContext(null);
 
@@ -135,6 +110,13 @@ export function ProgressProvider({ children }) {
       if (paham[k]) delete paham[k]; else paham[k] = 1;
       return { ...p, paham };
     }),
+    // Latihan soal: jawaban terakhir dan penanda "salah" (hilang bila kemudian dijawab benar)
+    answer: (id, letter, correct) => update((p) => {
+      const salah = { ...p.salah };
+      if (correct) delete salah[id]; else salah[id] = 1;
+      return { ...p, jawab: { ...p.jawab, [id]: letter }, salah };
+    }),
+    resetAnswer: (id) => update((p) => { const jawab = { ...p.jawab }; delete jawab[id]; return { ...p, jawab }; }),
     isPaham: (bab, part) => !!data.paham[`${bab}#${part}`],
     countPaham: (bab) => Object.keys(data.paham).filter((k) => k.startsWith(`${bab}#`)).length,
   }), [data, synced, update]);
@@ -142,3 +124,26 @@ export function ProgressProvider({ children }) {
 }
 
 export const useProgress = () => useContext(ProgressCtx);
+
+// ---------------------------------------------------------------------------
+// Soal: dimuat per kelompok (bab atau farmakologi), disimpan di memori selama sesi
+// ---------------------------------------------------------------------------
+const soalCache = new Map();
+export function loadSoal(id) {
+  if (!soalCache.has(id)) soalCache.set(id, api(`catatan-pa/soal/${id}`).catch((e) => { soalCache.delete(id); throw e; }));
+  return soalCache.get(id);
+}
+export function useSoal(ids) {
+  const key = ids.join(',');
+  const [state, setState] = useState({ loading: true, error: null, data: [] });
+  useEffect(() => {
+    if (!ids.length) { setState({ loading: false, error: null, data: [] }); return undefined; }
+    let live = true;
+    setState((s) => ({ ...s, loading: true, error: null }));
+    Promise.all(ids.map(loadSoal)).then((data) => { if (live) setState({ loading: false, error: null, data }); })
+      .catch((error) => { if (live) setState({ loading: false, error, data: [] }); });
+    return () => { live = false; };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  return state;
+}

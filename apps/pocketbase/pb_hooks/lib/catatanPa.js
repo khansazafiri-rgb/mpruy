@@ -62,7 +62,7 @@ function index() {
       const p = tryJson(BASE + '/content/' + d + '/' + pid + '.json', null);
       return { id: pid, judul: p ? p.judul : pid, soal: p ? (p.soal || []).length : 0, kartu: p ? (p.flashcard || []).length : 0, penekanan: core.emphasis(p ? (p.soal || []).length : 0) };
     });
-    return { id: b.id, no: b.no, judul: b.judul, judulId: b.judulId || '', pembuka: b.pembuka || null, bagian: bagian, jumlahSoal: soal ? soal.jumlah : 0, jumlahKartu: bagian.reduce((s, x) => s + x.kartu, 0) };
+    return { id: b.id, no: b.no, judul: b.judul, judulId: b.judulId || '', pembuka: b.pembuka || null, bagian: bagian, jumlahSoal: soal ? soal.jumlah : 0, soalIds: soal ? soal.soal.map((q) => q.id) : [], jumlahKartu: bagian.reduce((s, x) => s + x.kartu, 0) };
   });
   bab.sort((a, b) => a.no - b.no);
   const far = tryJson(BASE + '/content/soal/25-farmakologi.json', null);
@@ -70,7 +70,7 @@ function index() {
     const p = tryJson(BASE + '/content/praktikum-' + n + '.json', null);
     return p ? { id: n, judul: p.judul, jumlahLesi: (p.lesi || []).length } : null;
   }).filter(Boolean);
-  return { bab: bab, farmakologi: far ? { id: 'farmakologi', judul: 'Farmakologi', jumlahSoal: far.jumlah } : null, praktikum: prak };
+  return { bab: bab, farmakologi: far ? { id: 'farmakologi', judul: 'Farmakologi', jumlahSoal: far.jumlah, soalIds: far.soal.map((q) => q.id) } : null, praktikum: prak };
 }
 
 /** Satu bab utuh: metadata, semua bagian, gambar (+ukuran), glosarium, dan spesifikasi visual. Dimuat lazy per bab. */
@@ -99,6 +99,31 @@ function chapter(id) {
     visual: visual,
     petaVisual: peta,
   };
+}
+
+/** Indeks pencarian ringkas lintas bab, bagian, glosarium, dan lesi praktikum. Dibuat sekali lalu disimpan di memori server. */
+function searchIndex() {
+  const hit = $app.store().get('paSearchIndex');
+  if (hit) return JSON.parse(hit);
+  const cut = (t, n) => { const x = String(t || ''); return x.length > n ? x.slice(0, n - 1) + '…' : x; };
+  const idx = index();
+  const glosarium = [];
+  idx.bab.forEach((b) => {
+    const g = tryJson(BASE + '/content/glosarium-' + b.id + '.json', { istilah: [] });
+    (g.istilah || []).forEach((x) => glosarium.push({ b: b.id, k: x.k, t: x.t, a: cut(x.a, 180) }));
+  });
+  const lesi = [];
+  PRAKTIKUM.forEach((n) => {
+    const p = tryJson(BASE + '/content/praktikum-' + n + '.json', null);
+    if (p) (p.lesi || []).forEach((l) => lesi.push({ p: n, id: l.id, nama: l.nama, organ: l.organ || '', kelompok: l.kelompok || '', ciri: cut(l.ciriKunci, 140) }));
+  });
+  const out = {
+    bab: idx.bab.map((b) => ({ id: b.id, no: b.no, judul: b.judul, judulId: b.judulId, bagian: b.bagian.map((x) => ({ id: x.id, judul: x.judul })) })),
+    glosarium: glosarium,
+    lesi: lesi,
+  };
+  $app.store().set('paSearchIndex', JSON.stringify(out));
+  return out;
 }
 
 function soal(id) {
@@ -149,4 +174,4 @@ function handle(e, fn, maxAge) {
   return e.json(200, out);
 }
 
-module.exports = { handle, guard, noStore, index, chapter, soal, praktikum, asset, getProgress, putProgress };
+module.exports = { handle, guard, noStore, index, chapter, searchIndex, soal, praktikum, asset, getProgress, putProgress };

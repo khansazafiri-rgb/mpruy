@@ -1,20 +1,25 @@
 // Pintu masuk Catatan Patologi Anatomi: pilihan mode belajar + daftar 24 bab.
 import clsx from 'clsx';
 import { BookOpen, ClipboardList, FlaskConical, Layers, Lock } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Search } from 'lucide-react';
+import { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import MascotTip from '@/components/MascotTip';
 import { CardSkeleton, ErrorState, ProgressBar } from '@/components/ui';
 import { useProgress, usePaIndex } from './paApi';
 
 const MODES = [
   { key: 'bab', label: 'Bab', desc: 'Catatan bergambar per bagian', icon: BookOpen, to: '#bab' },
-  { key: 'soal', label: 'Latihan soal', desc: 'Soal per bab, kunci dan pembahasan', icon: ClipboardList },
-  { key: 'kartu', label: 'Flashcard', desc: 'Hafalkan istilah dan konsep', icon: Layers },
-  { key: 'praktikum', label: 'Praktikum', desc: 'Lesi, foto, dan Spot Test', icon: FlaskConical },
+  { key: 'soal', label: 'Latihan soal', desc: 'Soal per bab, kunci dan pembahasan', icon: ClipboardList, to: '/catatan-pa/soal', route: true },
+  { key: 'kartu', label: 'Flashcard', desc: 'Hafalkan istilah dan konsep', icon: Layers, to: '/catatan-pa/flashcard', route: true },
+  { key: 'praktikum', label: 'Praktikum', desc: 'Lesi, foto, dan Spot Test', icon: FlaskConical, to: '/catatan-pa/praktikum', route: true },
 ];
 
 export default function Home() {
   const { data, error, loading, reload } = usePaIndex();
   const prog = useProgress();
+  const nav = useNavigate();
+  const [q, setQ] = useState('');
   const bab = data?.bab || [];
   const totalSoal = bab.reduce((s, b) => s + b.jumlahSoal, 0) + (data?.farmakologi?.jumlahSoal || 0);
   return (
@@ -27,13 +32,22 @@ export default function Home() {
         </p>
       </header>
 
+      <MascotTip mascot="kori" mood="wave" size={80}>Halo! Mulai dari <b>Bab</b> untuk membaca catatannya, lalu uji dirimu lewat <b>Latihan soal</b>, <b>Flashcard</b>, dan <b>Spot Test</b> di Praktikum.</MascotTip>
+
+      <form role="search" className="pa-searchbox" onSubmit={(e) => { e.preventDefault(); nav(`/catatan-pa/cari${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`); }}>
+        <label htmlFor="pa-home-q" className="sr-only">Cari di Catatan Patologi Anatomi</label>
+        <Search size={18} aria-hidden className="pa-searchbox-ic" />
+        <input id="pa-home-q" type="search" className="input" placeholder="Cari bab, istilah, atau lesi (mis. nekrosis)" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" enterKeyHint="search" />
+      </form>
+
       <ul className="pa-modes" aria-label="Pilih cara belajar">
         {MODES.map((m) => {
           const Icon = m.icon;
           const body = (<><span className="pa-mode-ic" aria-hidden><Icon size={20} /></span><span className="min-w-0"><b>{m.label}</b><small>{m.desc}</small></span></>);
           return (
             <li key={m.key}>
-              {m.to
+              {m.route ? <Link to={m.to} className="card-link pa-mode">{body}</Link>
+                : m.to
                 ? <a href={m.to} className="card-link pa-mode">{body}</a>
                 : <div className="card pa-mode is-soon" aria-disabled="true">{body}<span className="chip">Segera</span></div>}
             </li>

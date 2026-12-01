@@ -1,27 +1,33 @@
 // Titik masuk fitur (dimuat lazy dari App.jsx): gerbang akses, tema, progres, dan rute dalam.
 import { Lock } from 'lucide-react';
 import { Link, Navigate, Route, Routes } from 'react-router-dom';
-import { EmptyState, ErrorState, PageLoader, Segmented } from '@/components/ui';
+import { EmptyState, ErrorState, PageLoader } from '@/components/ui';
 import '@/styles/cards.css';
 import '@/styles/catatan-pa.css';
 import ChapterPage from './ChapterPage';
 import Home from './Home';
-import { ProgressProvider, useAccess, useTheme } from './paApi';
-
-const THEMES = [{ value: 'auto', label: 'Otomatis' }, { value: 'terang', label: 'Terang' }, { value: 'gelap', label: 'Gelap' }];
+import Cari from './Cari';
+import { FlashcardBab, FlashcardList } from './Flashcard';
+import { PraktikumList, PraktikumModul } from './Praktikum';
+import Soal from './Soal';
+import { ProgressProvider, useAccess } from './paApi';
 
 function Shell() {
-  const theme = useTheme();
   return (
     <ProgressProvider>
       <div className="pa-root">
         <div className="pa-bar">
           <Link to="/catatan-pa" className="pa-bar-t">Catatan Patologi Anatomi</Link>
-          <div className="pa-theme"><Segmented items={THEMES} value={theme.pref} onChange={theme.set} label="Tampilan" /></div>
         </div>
         <Routes>
           <Route index element={<Home />} />
           <Route path="bab/:id" element={<ChapterPage />} />
+          <Route path="soal" element={<Soal />} />
+          <Route path="flashcard" element={<FlashcardList />} />
+          <Route path="flashcard/:id" element={<FlashcardBab />} />
+          <Route path="praktikum" element={<PraktikumList />} />
+          <Route path="praktikum/:n" element={<PraktikumModul />} />
+          <Route path="cari" element={<Cari />} />
           <Route path="*" element={<Navigate to="/catatan-pa" replace />} />
         </Routes>
       </div>

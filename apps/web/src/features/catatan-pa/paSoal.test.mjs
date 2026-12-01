@@ -1,0 +1,67 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { test } from 'node:test';
+import { fileURLToPath } from 'node:url';
+import { filterSoal, idToGroup, keyBadge, parseLink, statsOf, statusOf, toQuestion } from './paSoal.js';
+
+const SOAL = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../../pocketbase/content/catatan-pa/content/soal');
+const load = (f) => JSON.parse(fs.readFileSync(path.join(SOAL, f), 'utf8'));
+
+test('toQuestion: format MEDCOEL, kunci dan penjelasan per opsi dipertahankan', () => {
+  const raw = load('03-inflammation.json').soal[3];
+  const q = toQuestion(raw);
+  assert.equal(q.qtype, 'A');
+  assert.deepEqual(q.options.map((o) => o.label), ['A', 'B', 'C', 'D', 'E']);
+  assert.equal(q.options[1].text, raw.opsi.B);
+  assert.equal(q.answer, raw.kunci);
+  assert.equal(q.explanation, raw.pembahasan.benar);
+  const withExp = load('02-cell-injury.json').soal.find((x) => x.pembahasan.opsi && Object.keys(x.pembahasan.opsi).length);
+  const c = toQuestion(withExp);
+  assert.ok(c.options.some((o) => o.explanation), 'penjelasan per opsi ikut terbawa');
+});
+
+test('toQuestion: tidak mengubah teks soal pada seluruh 460 soal', () => {
+  let n = 0;
+  for (const f of fs.readdirSync(SOAL).filter((x) => /^\d\d-.*\.json$/.test(x))) {
+    for (const raw of load(f).soal) {
+      const q = toQuestion(raw); n += 1;
+      assert.equal(q.stem, raw.stem);
+      assert.equal(q.options.length, 5);
+      assert.ok(q.options.every((o) => o.text === raw.opsi[o.label]));
+      assert.ok(raw.opsi[q.answer], `kunci ${raw.id}`);
+    }
+  }
+  assert.equal(n, 460);
+});
+
+test('lencana kunci: #118 dan #308 tampil peringatan', () => {
+  const warn = [];
+  for (const f of fs.readdirSync(SOAL).filter((x) => /^\d\d-.*\.json$/.test(x))) {
+    for (const q of load(f).soal) if (keyBadge(q)?.chip === 'chip-warn') warn.push(q.id);
+  }
+  assert.deepEqual(warn.sort(), ['genetic-pediatric-118', 'liver-308']);
+  assert.equal(keyBadge({ status_kunci: 'dari-pengguna' }), null);
+});
+
+test('parseLink', () => {
+  assert.deepEqual(parseLink('inflammation#tanda-kardinal'), { bab: 'inflammation', bagian: 'tanda-kardinal' });
+  assert.deepEqual(parseLink('farmakologi'), { bab: 'farmakologi', bagian: '' });
+  assert.equal(parseLink('../x'), null);
+});
+
+test('idToGroup memetakan id ke bab (id tidak seragam, mis. ci-15) dan farmakologi', () => {
+  const m = idToGroup({ bab: [{ id: 'cell-injury', soalIds: ['ci-15'] }, { id: 'inflammation', soalIds: ['inflammation-040'] }], farmakologi: { soalIds: ['farmakologi-437'] } });
+  assert.deepEqual(m, { 'ci-15': 'cell-injury', 'inflammation-040': 'inflammation', 'farmakologi-437': 'farmakologi' });
+});
+
+test('filter, statistik, status', () => {
+  const list = [{ id: 'a', subtopik: 'x' }, { id: 'b', subtopik: 'x' }, { id: 'c', subtopik: 'y' }, { id: 'd', subtopik: null }];
+  const prog = { jawab: { a: 'A', b: 'C', c: 'B' }, salah: { b: 1 } };
+  assert.deepEqual(filterSoal(list, { bagian: 'x' }, prog).map((q) => q.id), ['a', 'b']);
+  assert.deepEqual(filterSoal(list, { mode: 'belum' }, prog).map((q) => q.id), ['d']);
+  assert.deepEqual(filterSoal(list, { mode: 'salah' }, prog).map((q) => q.id), ['b']);
+  assert.deepEqual(statsOf(list, prog), { total: 4, done: 3, wrong: 1, right: 2 });
+  assert.deepEqual(list.map((q) => statusOf(q, prog)), ['benar', 'salah', 'benar', 'kosong']);
+  assert.deepEqual(statsOf(list, {}), { total: 4, done: 0, wrong: 0, right: 0 });
+});

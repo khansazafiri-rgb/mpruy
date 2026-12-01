@@ -1,48 +1,11 @@
 /* Catatan Patologi Anatomi (akses eksklusif FK Universitas Airlangga).
    Hanya memakai token MEDCOEL (index.css). Register "tenang": .card, garis 1px, tanpa hiasan berlebih.
-   Mode gelap: MEDCOEL belum punya mode gelap global, jadi token gelap hanya dipasang selama halaman ini
-   terbuka (useTheme memberi data-pa-theme="dark" pada <html>). */
-
-:root[data-pa-theme='dark'] {
-  color-scheme: dark;
-  --brand: 74 196 174;
-  --brand-dark: 120 214 196;
-  --brand-soft: 20 54 50;
-  --gold: 232 182 70;
-  --gold-soft: 58 48 18;
-  --ink: 233 238 241;
-  --ink-muted: 168 182 190;
-  --ink-faint: 128 144 154;
-  --page: 17 24 29;
-  --surface: 25 34 40;
-  --line: 48 62 71;
-  --academic: 128 184 224;
-  --academic-soft: 24 44 60;
-  --progress: 176 166 226;
-  --progress-soft: 40 38 64;
-  --coral: 240 138 148;
-  --coral-soft: 62 30 36;
-  --ok: 74 196 174;
-  --ok-soft: 20 54 50;
-  --paper: 25 34 40;
-  --paper-2: 38 50 58;
-}
-:root[data-pa-theme='dark'] .card, :root[data-pa-theme='dark'] .input, :root[data-pa-theme='dark'] .btn-secondary { background-color: rgb(var(--surface)); }
-:root[data-pa-theme='dark'] .fc-front, :root[data-pa-theme='dark'] .fc-back .fc-ctx, :root[data-pa-theme='dark'] .fc-keys kbd,
-:root[data-pa-theme='dark'] .fc-tools button:hover, :root[data-pa-theme='dark'] .fc-steps a:hover { background: rgb(var(--surface)); color: rgb(var(--ink)); }
-:root[data-pa-theme='dark'] .btn-primary { color: rgb(var(--page)); }
-:root[data-pa-theme='dark'] .btn-danger { color: rgb(var(--page)); }
-:root[data-pa-theme='dark'] .chip-warn { color: rgb(var(--gold)); }
-:root[data-pa-theme='dark'] .chip-brand { color: rgb(var(--brand)); }
-:root[data-pa-theme='dark'] .modal-overlay { background: rgb(0 0 0 / .6); }
-:root[data-pa-theme='dark'] .modal-panel { box-shadow: 0 24px 80px rgb(0 0 0 / .5); }
+   Tampilan mengikuti MEDCOEL (terang); tidak ada mode gelap. */
 
 .pa-root { --pa-sticky: 64px; min-width: 0; }
 .pa-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 20px; }
 .pa-bar-t { font-size: 13px; font-weight: 600; color: rgb(var(--ink-muted)); min-height: 44px; display: inline-flex; align-items: center; }
 .pa-bar-t:hover { color: rgb(var(--brand)); }
-.pa-theme { width: 100%; max-width: 15rem; }
-.pa-theme .segmented-item { min-height: 40px; padding: 0 6px; font-size: 13px; }
 
 /* ---- Semantik nada: merah/hijau/kuning/biru dipetakan ke token MEDCOEL ---- */
 .pa-n-bad { --n: var(--coral); --ns: var(--coral-soft); }
@@ -303,3 +266,88 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pa-pohon-ops { grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr)); }
 .pa-chapter, .pa-parts, .pa-part, .pa-viz, .pa-viz > *, .pa-rich, .pa-card { min-width: 0; max-width: 100%; }
 .pa-card, .pa-brow, .pa-hh, .pa-panel { overflow-wrap: anywhere; }
+
+/* ---- Gambar tanpa ukuran terdaftar (soal, praktikum): kotak 4:3 tetap, gambar di dalamnya ---- */
+.pa-img.is-fixed { aspect-ratio: 4 / 3; }
+.pa-img.is-fixed img { width: 100%; height: 100%; object-fit: contain; }
+
+/* ---- Latihan soal ---- */
+.pa-soal-page { display: grid; gap: 18px; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.pa-filter { padding: 16px; display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 640px) { .pa-filter { padding: 20px 24px; } }
+.pa-filter-row { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 720px) { .pa-filter-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pa-field { display: grid; gap: 0; min-width: 0; }
+.pa-field select.input { width: 100%; min-height: 44px; text-overflow: ellipsis; }
+.pa-soal-nav { display: flex; gap: 8px; align-items: stretch; }
+.pa-soal-nav .btn-secondary { min-height: 44px; padding-inline: 12px; }
+.pa-soal-count { flex: 1; min-width: 0; min-height: 44px; font-variant-numeric: tabular-nums; }
+.pa-board { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px; max-height: 15rem; overflow-y: auto; }
+.pa-board-n { width: 44px; height: 44px; border-radius: 10px; font-size: 14px; font-weight: 600; background: rgb(var(--surface)); border: 1px solid rgb(var(--line)); color: rgb(var(--ink)); }
+.pa-board-n.is-benar { background: rgb(var(--ok-soft)); border-color: rgb(var(--ok)); color: rgb(var(--brand-dark)); }
+.pa-board-n.is-salah { background: rgb(var(--coral-soft)); border-color: rgb(var(--coral)); color: rgb(var(--coral)); }
+.pa-board-n.is-now { outline: 2px solid rgb(var(--brand)); outline-offset: 1px; }
+.pa-soal { min-width: 0; padding: 20px 16px 22px; }
+@media (min-width: 640px) { .pa-soal { padding: 28px 32px 32px; } }
+.pa-soal .question-stem > .rich, .pa-soal .rich { overflow-wrap: anywhere; }
+.pa-soal-warn { margin: 0 0 14px; padding: 10px 12px; border-radius: 12px; border: 1px solid rgb(var(--gold) / .6); background: rgb(var(--gold-soft) / .8); font-size: 15px; line-height: 1.55; }
+.pa-soal-note { margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; border: 1px solid rgb(var(--academic) / .3); background: rgb(var(--academic-soft) / .6); font-size: 15px; line-height: 1.55; }
+.pa-soal-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+.pa-soal-actions .btn-primary, .pa-soal-actions .btn-secondary, .pa-soal-actions .btn-ghost { min-height: 44px; }
+.pa-soal-extra { margin-top: 12px; padding-top: 12px; border-top: 1px dashed rgb(var(--line)); }
+.pa-soal-src { margin-top: 14px; font-size: 14px; color: rgb(var(--ink-muted)); }
+.pa-soal-src summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
+.pa-soal .pa-fig { margin: 14px 0 4px; }
+.pa-practice { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: 14px; }
+
+/* ---- Pencarian ---- */
+.pa-searchbox { position: relative; }
+.pa-searchbox .input { padding-left: 42px; min-height: 48px; font-size: 16px; }
+.pa-searchbox-ic { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: rgb(var(--ink-muted)); pointer-events: none; }
+.pa-cari { display: grid; gap: 18px; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.pa-results { display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr); }
+.pa-result-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .pa-result-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pa-result { padding: 12px 16px; min-height: 56px; }
+.pa-result-sub { display: block; font-size: 14px; line-height: 1.5; color: rgb(var(--ink-muted)); margin-top: 2px; overflow-wrap: anywhere; }
+
+/* ---- Praktikum ---- */
+.pa-praktikum { display: grid; gap: 18px; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.pa-lesi-list { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+.pa-lesi { padding: 0; scroll-margin-top: calc(var(--pa-sticky) + 12px); min-width: 0; }
+.pa-lesi-head { display: flex; align-items: flex-start; gap: 12px; width: 100%; padding: 16px; text-align: left; background: none; border: 0; border-radius: 18px; color: rgb(var(--ink)); min-height: 64px; }
+.pa-lesi-head .chip { margin-top: 8px; }
+.pa-lesi-ciri { display: block; margin-top: 8px; font-size: 14px; line-height: 1.55; color: rgb(var(--ink-muted)); }
+.pa-lesi-chev { flex-shrink: 0; margin-top: 4px; color: rgb(var(--ink-muted)); transition: transform 160ms; }
+.pa-lesi.is-open .pa-lesi-chev { transform: rotate(180deg); }
+.pa-lesi-body { display: grid; gap: 14px; padding: 0 16px 18px; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 640px) { .pa-lesi-head { padding: 18px 24px; } .pa-lesi-body { padding: 0 24px 24px; } }
+.pa-ciri { font-size: 16px; line-height: 1.6; padding: 10px 12px; border-radius: 12px; background: rgb(var(--brand-soft) / .55); border: 1px solid rgb(var(--brand) / .25); }
+.pa-lesi-tab { display: grid; gap: 14px; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.pa-lesi .ui-tabs { max-width: 100%; }
+.pa-lesi .ui-tab { min-height: 44px; }
+.pa-compare { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); max-width: 46rem; }
+.pa-compare-stage { position: relative; border-radius: 12px; overflow: hidden; }
+.pa-compare-stage .pa-img { border-radius: 12px; }
+.pa-compare-top { position: absolute; inset: 0; }
+.pa-compare-top .pa-img { height: 100%; }
+.pa-compare-line { position: absolute; top: 0; bottom: 0; width: 3px; margin-left: -1.5px; background: rgb(var(--surface)); box-shadow: 0 0 0 1px rgb(var(--ink) / .35); pointer-events: none; }
+.pa-compare-tag { position: absolute; top: 8px; max-width: 46%; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; background: rgb(var(--surface) / .94); color: rgb(var(--ink)); border: 1px solid rgb(var(--line)); line-height: 1.3; }
+.pa-compare-tag.is-left { left: 8px; } .pa-compare-tag.is-right { right: 8px; }
+.pa-compare input[type='range'] { width: 100%; min-height: 44px; }
+.pa-spot { padding: 18px 16px 22px; display: grid; gap: 12px; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 640px) { .pa-spot { padding: 26px 28px; } }
+.pa-spot-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.pa-spot-score { font-size: 28px; }
+.pa-spot-missed { list-style: disc; padding-left: 1.3rem; display: grid; gap: 4px; margin-top: 6px; }
+.pa-spot-missed .pa-link { min-height: 44px; background: none; border: 0; text-align: left; }
+.pa-hints { display: grid; gap: 8px; }
+.pa-hint { padding: 10px 12px; border-radius: 12px; background: rgb(var(--gold-soft) / .7); border: 1px solid rgb(var(--gold) / .5); font-size: 15px; line-height: 1.55; }
+.pa-hints .btn-ghost { justify-self: start; min-height: 44px; }
+.pa-spot .pa-fig { margin: 0; }
+@media (prefers-reduced-motion: reduce) { .pa-lesi-chev { transition: none; } }
+
+/* ---- Penutup bab: ajakan latihan (maskot) ---- */
+.pa-end { display: grid; gap: 4px; grid-template-columns: minmax(0, 1fr); padding: 18px 16px; border: 1px solid rgb(var(--line)); border-radius: 18px; background: rgb(var(--surface)); }
+.pa-end .pa-soal-actions { margin-top: 12px; }
+@media (min-width: 640px) { .pa-end { padding: 22px 28px; } }
