@@ -50,10 +50,11 @@ routerAdd("GET", "/api/medcoel/me", (e) => {
   const changed = u.parseDate(user.getString("campusChangedAt"));
   out.nextCampusChangeAt = changed && days > 0 ? new Date(changed.getTime() + days * 86400000).toISOString() : "";
   const drill = require(`${__hooks}/lib/learn.js`).drillingStatus(e.app, user);
-  // Admin selalu melihat menu Drilling (pratinjau) walau belum dibuka untuk pengguna.
-  // Menu "Kampusmu" (Drilling): hanya muncul bila kampus pengguna punya materi atau soal tayang. Admin selalu melihatnya.
-  out.drillingAvailable = drill.kampusAvailable || u.roleOf(user) === "admin";
-  out.drillingPreview = !drill.available && u.roleOf(user) === "admin";
+  // Menu "Kampusmu" selalu tampil untuk semua akun (tanpa sakelar, tanpa syarat isi). Halamannya menjelaskan bila
+  // kampusnya belum punya isi. Isinya tetap hanya milik kampus pengguna.
+  out.drillingAvailable = true;
+  out.drillingPreview = false;
+  out.kampusHasContent = drill.kampusAvailable;
   out.unreadNotifications = e.app.countRecords("notifications", $dbx.exp("user = {:u} AND read = FALSE", { u: user.id }));
   return e.json(200, out);
 });

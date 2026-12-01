@@ -104,13 +104,13 @@ await langkah('impor General dan khusus kampus; impor ulang judul yang sama memp
   assert.equal(k.slideCount, 2);
 });
 
-await langkah('Kampusmu: hanya milik kampus pengguna. A melihat satu (khusus A), B dan tanpa kampus tidak melihat menunya; admin melihat semua', async () => {
+await langkah('Kampusmu: menu selalu tampil; isi hanya milik kampus pengguna. A melihat satu (khusus A), B dan tanpa kampus kosong; admin melihat semua', async () => {
   const me = async (u) => (await call('GET', '/api/medcoel/me', undefined, u.token, 200)).data.drillingAvailable;
-  for (const u of [userA, userB, userC]) assert.equal(await me(u), false);
+  for (const u of [userA, userB, userC]) assert.equal(await me(u), true); // menu selalu tampil
   await drilling(true);
   assert.equal(await me(userA), true); // materi khusus kampus A (tanpa satu pun soal) sudah cukup
-  assert.equal(await me(userB), false); // General tidak dihitung
-  assert.equal(await me(userC), false);
+  assert.equal(await me(userB), true); // menu tetap tampil; General kampus lain tidak dihitung sebagai isi
+  assert.equal(await me(userC), true); // tanpa kampus: menu tetap tampil, isinya kosong
   assert.equal(await me(admin), true);
   const lihat = async (u, status = 200) => (await call('GET', `/api/medcoel/drilling/subject/${mk.slug}`, undefined, u.token, status)).data;
   assert.deepEqual((await lihat(userA)).decks.map((d) => d.title), ['Khusus A ' + RUN]);
@@ -150,9 +150,9 @@ await langkah('draf tidak terlihat pengguna; admin bisa mengubah status, kampus,
   assert.equal((await call('GET', `/api/medcoel/admin/drilling/decks/${general.id}`, undefined, admin.token, 200)).data.slides.length, 2);
   await call('POST', `/api/medcoel/admin/drilling/decks/${general.id}`, { status: 'published', scope: 'campus', campuses: [kampusB.id] }, admin.token, 200);
   assert.deepEqual((await call('GET', `/api/medcoel/drilling/subject/${mk.slug}`, undefined, userB.token, 200)).data.decks.map((d) => d.title), ['Osteologi ' + RUN]);
-  // Tanpa kampus dan tanpa materi General, menu Drilling tertutup untuknya (sama seperti soal).
+  // Tanpa kampus dan tanpa materi milik kampusnya: halaman mata kuliah ditolak (menu tetap tampil, isinya kosong).
   await call('GET', `/api/medcoel/drilling/subject/${mk.slug}`, undefined, userC.token, 404);
-  assert.equal((await call('GET', '/api/medcoel/me', undefined, userC.token, 200)).data.drillingAvailable, false);
+  assert.equal((await call('GET', '/api/medcoel/me', undefined, userC.token, 200)).data.drillingAvailable, true); // menu selalu tampil
   await call('POST', `/api/medcoel/admin/drilling/decks/${general.id}/delete`, {}, userA.token, 403);
   await call('POST', `/api/medcoel/admin/drilling/decks/${general.id}/delete`, {}, admin.token, 200);
   await call('GET', `/api/medcoel/admin/drilling/decks/${general.id}`, undefined, admin.token, 404);
@@ -363,9 +363,11 @@ await langkah('pengajuan sendiri selalu terlihat walau kampus profil berbeda; ce
   const kosong = await cek(userC.id);
   assert.equal(kosong.visible, false);
   assert.ok(kosong.reasons.some((r) => /belum mengisi kampus/.test(r)));
-  // Sakelar mati: alasan pertama menyebutnya.
+  // Sakelar lama diabaikan: dimatikan pun isi milik kampus tetap terlihat dan tidak ada alasan "sakelar".
   await drilling(false);
-  assert.ok((await cek(userA.id)).reasons.some((r) => /Sakelar Drilling/.test(r)));
+  const mati = await cek(userA.id);
+  assert.ok(!mati.reasons.some((r) => /Sakelar Drilling/.test(r)));
+  assert.equal(mati.visible, true);
   await drilling(true);
 });
 

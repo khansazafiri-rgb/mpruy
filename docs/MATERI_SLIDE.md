@@ -19,7 +19,7 @@ Drilling berisi "file kampusmu" per mata kuliah: **materi** (slide PPT yang suda
 - Judul bisa dipaksa lewat field `title` di permintaan (mengalahkan semuanya). Respons impor memuat `title`, `titleSource` (`pdf` | `json` | `request` | `default`), dan `pdf`.
 - Judul sama di mata kuliah dan cakupan yang sama berarti memperbarui materi yang ada, jadi mengirim ulang PDF yang sama memperbarui, bukan menggandakan.
 
-Materi mengikuti hak lihat yang sama dengan soal Drilling: **General** (semua pengguna) atau **khusus kampus** (pengajuan "hanya prodi dan kampus saya" hanya terlihat pengguna kampus itu). Menu Drilling terbuka bila ada materi atau soal yang bisa dilihat pengguna dan sakelar admin menyala.
+Materi mengikuti hak lihat yang sama dengan soal Drilling: **General** (semua pengguna) atau **khusus kampus** (pengajuan "hanya prodi dan kampus saya" hanya terlihat pengguna kampus itu). Menu Kampusmu (Drilling) selalu tampil; isinya hanya materi atau soal yang bisa dilihat pengguna itu.
 
 ## Format JSON (schemaVersion 1)
 

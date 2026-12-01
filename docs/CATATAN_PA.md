@@ -16,7 +16,7 @@ Catatan interaktif 24 bab + latihan soal + praktikum P2–P6. **Hanya** akun yan
 
 ## Web
 - `apps/web/src/features/catatan-pa/` (dimuat lazy lewat satu rute `/catatan-pa/*`), gaya `src/styles/catatan-pa.css`.
-- Pintu masuk: kartu "Akses eksklusif FK Universitas Airlangga" di halaman Mata kuliah (hanya tampil bila server mengizinkan).
+- Pintu masuk: menu **Kampusmu** > "Akses eksklusif kampusmu" > Catatan Patologi Anatomi (hanya tampil bila server mengizinkan), terpisah dari kiriman mahasiswa lain.
 - Mode gelap: MEDCOEL belum punya mode gelap global, jadi token gelap dipasang hanya selama halaman ini terbuka (Otomatis/Terang/Gelap).
 
 ## Menjalankan

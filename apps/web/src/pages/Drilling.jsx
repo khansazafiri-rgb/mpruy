@@ -1,18 +1,25 @@
 // KAMPUSMU (dulu "Drilling"): file milik kampus pengguna per mata kuliah, yaitu materi (slide PPT dengan penjelasan) dan
 // soal tanpa BAB yang khusus kampusnya. Konten General tidak tampil di sini. Memilih mata kuliah membuka halamannya
-// (materi + latihan soal). Menu ini hanya muncul bila admin menyalakannya dan kampus pengguna sudah punya materi atau soal.
+// (materi + latihan soal). Menu ini selalu tampil untuk semua akun. Di atasnya: akses eksklusif kampus (mis. Catatan Patologi
+// Anatomi untuk FK Universitas Airlangga, hanya tampil bila server mengizinkan) dan "Soal kampusmu" di BAB biasa.
 import clsx from 'clsx';
 import { BookOpenText, Crosshair, Layers, School, Star, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import CampusMaterials from '@/components/CampusMaterials';
 import Illustration from '@/components/Illustration';
 import MascotTip from '@/components/MascotTip';
 import { Alert, EmptyState, PageLoader, ProgressBar } from '@/components/ui';
 import { toneClass } from '@/lib/tone';
 import { useApi } from '@/lib/useApi';
+import CatatanPaEntry from '@/features/catatan-pa/Entry';
 
 export default function Drilling() {
   const { data, error, loading } = useApi('drilling');
+  const campus = useApi('campus-materials');
+  const pa = useApi('catatan-pa/akses');
   const items = data?.subjects || [];
+  const campusSoal = campus.data?.items?.length || 0;
+  const exclusive = !!pa.data?.ok;
   return (
     <div className="space-y-8">
       <header className="page-head flex flex-wrap items-end justify-between gap-5">
@@ -23,11 +30,18 @@ export default function Drilling() {
         </div>
       </header>
       <Alert>{error?.message}</Alert>
-      {data?.preview && <Alert kind="info">Pratinjau admin: menu Kampusmu belum tampil untuk pengguna. Nyalakan sakelarnya dan tayangkan materi atau soal di Admin &gt; Drilling. Admin melihat semua kampus; pengguna hanya melihat milik kampusnya.</Alert>}
-      {loading ? <PageLoader /> : !items.length ? (
-        <EmptyState icon={Crosshair} title="Belum ada file untuk kampusmu">Materi dan soal dari kampusmu akan muncul di sini setelah dikirim dan ditayangkan. Pastikan kampusmu sudah terisi di Profil.<Link to="/mata-kuliah" className="btn-secondary mt-4 inline-flex">Latihan per BAB</Link></EmptyState>
+      {exclusive && (
+        <section className="space-y-3" aria-labelledby="kampus-eksklusif">
+          <h2 id="kampus-eksklusif" className="section-title">Akses eksklusif kampusmu</h2>
+          <CatatanPaEntry />
+        </section>
+      )}
+      {campusSoal > 0 && <CampusMaterials data={campus.data} />}
+      {loading || campus.loading ? <PageLoader /> : !items.length ? (
+        !campusSoal && !exclusive && <EmptyState icon={Crosshair} title="Belum ada file untuk kampusmu">Materi dan soal dari kampusmu akan muncul di sini setelah dikirim dan ditayangkan. Pastikan prodi dan kampusmu sudah terisi di Profil, lalu kirim PDF soal atau PPT lewat Chat Admin.<Link to="/chat-admin" className="btn-secondary mt-4 inline-flex">Kirim lewat Chat Admin</Link></EmptyState>
       ) : (
         <>
+          {(exclusive || campusSoal > 0) && <h2 className="section-title">Kiriman teman sekampus</h2>}
           <MascotTip mascot="kori" mood="wave" title="Punya PPT kuliah?">Kirim lewat Chat Admin &gt; Upload soal, pilih “PPT materi”, dan teman sekampusmu bisa ikut belajar dari slide itu.</MascotTip>
           <div className="subject-wall">
             {items.map((s) => {

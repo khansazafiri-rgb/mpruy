@@ -156,8 +156,8 @@ routerAdd("POST", "/api/medcoel/attempts/practice", (e) => {
   return e.json(200, att.payload(e.app, user, rec));
 });
 
-// Drilling: soal tanpa BAB (General, atau khusus kampus pengguna). Menu hanya terbuka bila sakelar admin menyala dan
-// ada soal yang bisa dikerjakan pengguna ini; mata kuliah tanpa soal Drilling untuknya tidak muncul.
+// Kampusmu (Drilling): soal tanpa BAB dan materi milik kampus pengguna. Menu selalu tampil; mata kuliah tanpa isi untuknya
+// tidak muncul di daftar (available = false bila kampusnya belum punya isi).
 routerAdd("GET", "/api/medcoel/drilling", (e) => {
   const u = require(`${__hooks}/lib/util.js`);
   const learn = require(`${__hooks}/lib/learn.js`);
@@ -222,7 +222,7 @@ routerAdd("POST", "/api/medcoel/attempts/drilling", (e) => {
   const st = learn.drillingStatus(e.app, user);
   // "Kampusmu": latihan hanya dari soal khusus kampus pengguna. Admin tidak dibatasi.
   const kampusOnly = u.roleOf(user) !== "admin";
-  if (!st.kampusAvailable && u.roleOf(user) !== "admin") throw new NotFoundError("Drilling belum dibuka.");
+  if (!st.kampusAvailable && u.roleOf(user) !== "admin") throw new NotFoundError("Belum ada soal dari kampusmu.");
   let subject;
   try { subject = e.app.findRecordById("subjects", String(b.subject || "")); } catch (_) { subject = null; }
   if (!subject || subject.getBool("hidden")) throw new NotFoundError("Mata kuliah tidak ditemukan.");

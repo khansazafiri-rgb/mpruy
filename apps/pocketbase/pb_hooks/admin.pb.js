@@ -95,7 +95,6 @@ routerAdd("GET", "/api/medcoel/admin/drilling/check", (e) => {
   const user = found[0];
   const st = learn.drillingStatus(e.app, user);
   const reasons = [];
-  if (!st.enabled) reasons.push("Sakelar Drilling di halaman ini masih MATI, jadi tidak ada pengguna yang melihat menu Kampusmu. Nyalakan lewat tombol Tampilkan Drilling.");
   if (!user.getString("campus")) reasons.push("Akun ini belum mengisi kampus di Profil. Tanpa kampus, hanya yang dikirim lewat pengajuannya sendiri yang bisa tampil.");
   const cache = {};
   const subs = e.app.findRecordsByFilter("submissions", "user = {:u}", "-created", 30, 0, { u: user.id });

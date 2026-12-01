@@ -292,12 +292,13 @@ function ensureDrillingChapter(app, subjectId) {
 }
 
 /**
- * Menu Drilling/Kampusmu tampil bila sakelar admin menyala dan ada soal Drilling yang bisa dikerjakan PENGGUNA INI:
- * soal General (scope = all) atau soal khusus kampus yang cocok dengan kampusnya. Tanpa `user`, hanya
- * soal General yang dihitung (dipakai ringkasan admin). `total` = soal General, `mine` = soal khusus kampus pengguna.
+ * Isi Drilling/Kampusmu yang bisa dibuka PENGGUNA INI: soal General (scope = all) atau milik kampusnya. Tanpa `user`, hanya
+ * soal General yang dihitung (dipakai ringkasan admin). `total` = soal General, `mine` = milik kampus pengguna.
+ * Kampusmu SELALU aktif: sakelar lama app_settings.drillingEnabled (bawaan mati sejak migrasi 1800001400, sehingga
+ * menu tidak pernah muncul) sengaja diabaikan. Isinya tetap hanya milik kampus pengguna.
  */
 function drillingStatus(app, user) {
-  const enabled = u.settings(app).getBool("drillingEnabled");
+  const enabled = true;
   const base =
     "SELECT COUNT(*) AS n FROM questions q JOIN chapters c ON c.id = q.chapter JOIN subjects s ON s.id = q.subject " +
     "WHERE q.status = 'published' AND c.drilling = TRUE AND c.hidden = FALSE AND s.hidden = FALSE AND ";
