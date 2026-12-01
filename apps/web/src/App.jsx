@@ -30,6 +30,7 @@ const LabEcg = lazy(() => import('./pages/LabEcg'));
 const LabAdmin = lazy(() => import('./pages/admin/LabAdmin'));
 const SubjectNotes = lazy(() => import('./pages/SubjectNotes'));
 const SubjectCards = lazy(() => import('./pages/SubjectCards'));
+const CatatanPa = lazy(() => import('./features/catatan-pa'));
 
 const Runner = lazy(() => import('./pages/Runner'));
 const History = lazy(() => import('./pages/History'));
@@ -101,6 +102,7 @@ export default function App() {
             <Route path="/mata-kuliah/:slug" element={<SubjectDetail />} />
             <Route path="/mata-kuliah/:slug/materi/:chapterId" element={<SubjectNotes />} />
             <Route path="/mata-kuliah/:slug/flashcard/:chapterId" element={<SubjectCards />} />
+            <Route path="/catatan-pa/*" element={<CatatanPa />} />
             <Route path="/riwayat" element={<History />} />
             <Route path="/jadwal" element={<Schedule />} />
             <Route path="/jadwal/:exam/rencana" element={<StudyPlan />} />
