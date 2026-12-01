@@ -1,0 +1,30 @@
+{
+ "id": "koagulasi-fibrinolisis",
+ "no": 4,
+ "judul": "Pemeriksaan Lab. Gangguan Koagulasi & Fibrinolisis",
+ "judulId": "Hemostasis, kaskade koagulasi, fibrinolisis, uji saring (PT, APTT, TT), hemofilia, DIC, trombosis, dan INR",
+ "sumberPpt": "4. Pem. lab.ggn. Koagulasi & Fibrinolisis.pdf",
+ "kolomSoal": "Pem. lab.ggn. Koagulasi & Fibrinolisis",
+ "pembuka": {
+  "pertanyaan": "Dua pasien sama-sama datang dengan memar dan perdarahan. Pasien pertama memiliki PT normal, APTT memanjang hebat, dan trombosit normal; pasien kedua justru memiliki PT normal, APTT normal, tetapi trombosit sangat rendah. Bagaimana kaskade koagulasi dan empat uji saring hemostasis memisahkan keduanya dalam sekejap?",
+  "jawabanDiBagian": "tes-penyaring-sampling-sitrat"
+ },
+ "urutan": [
+  "hemostasis-endotel-no",
+  "kaskade-koagulasi-regulator",
+  "sistem-fibrinolisis",
+  "tes-penyaring-sampling-sitrat",
+  "kelainan-vaskular-hemofilia-vwd-vitk",
+  "dic-koagulopati-konsumsi",
+  "trombosis-dvt-antikoagulan-inr",
+  "pra-analitik-flebotomi-led"
+ ],
+ "slideTotal": 157,
+ "slideDilewati": {
+  "1": "judul",
+  "59": "penutup bagian 1",
+  "152": "penutup bagian 2"
+ },
+ "peta": null,
+ "ppt": "4. Pem. lab.ggn. Koagulasi & Fibrinolisis.pdf"
+}

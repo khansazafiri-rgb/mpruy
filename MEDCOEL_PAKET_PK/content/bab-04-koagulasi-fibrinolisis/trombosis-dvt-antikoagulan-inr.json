@@ -1,0 +1,122 @@
+{
+ "id": "trombosis-dvt-antikoagulan-inr",
+ "judul": "Trombosis (Trias Virchow, DVT, Hiperhomosisteinemia), Aspirin (TxA₂), dan Monitoring INR",
+ "slides": [
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141
+ ],
+ "soal": [
+  75,
+  78,
+  81,
+  86
+ ],
+ "pemicu": "Mengapa pemantauan pasien yang minum Warfarin wajib memakai INR dan bukan PPT biasa, dan bagaimana Aspirin menghambat penggumpalan trombosit?",
+ "dariNol": "Berbeda dari *hemostatic plug* yang terbentuk di luar pembuluh darah (ekstravaskular) untuk menutup luka, **trombosis** adalah pembentukan bekuan patologis di dalam pembuluh darah (**intravaskular**) yang dapat menyumbat atau terlepas menjadi **tromboemboli** (slide 120–122).",
+ "standar": "{{img:s122c}}\n### Trias Virchow, DVT, dan Hiperkoagulabilitas (Slide 51–58, 117–129)\nTrombosis (termasuk **DVT / *Deep Vein Thrombosis*** dengan komplikasi ekstrem mengancam tungkai: *phlegmasia cerulea dolens* [sianosis] dan *phlegmasia alba dolens* [pucat, dingin, tak berdenyut]) dipicu oleh **Trias Virchow**:\n1. **Stasis / turbulensi aliran darah**: tirah baring >4 hari, gips, paralisis, perjalanan jauh, gagal jantung, kelainan katup/irama.\n2. **Jejas dinding pembuluh darah (endotel)**: trauma, hipertensi akut, nikotin, hiperlipidemia, hiperglikemia, endotoksin Gram (−).\n3. **Hiperkoagulabilitas**:\n   - **Bawaan**: defisiensi **Protein S, Protein C, Antitrombin-III**, plasminogen, atau aktivator plasminogen.\n   - **Didapat**: operasi/trauma (40% kasus!), keganasan, peningkatan estrogen (kehamilan, postpartum, pil KB → Protein S ↓), sindrom nefrotik, lupus antikoagulan, MPN, obesitas, DM, dan **hiperhomosisteinemia** (merusak endotel & bersifat protrombotik → **faktor risiko trombosis vena**!).\n### Obat Antitrombotik, Antifibrinolitik, dan Monitoring INR (Slide 131–141)\n{{tabel:0}}\n- **ISI (*International Sensitivity Index*) & INR (*International Normalized Ratio*, slide 138–141)**: reagen tromboplastin berbeda-beda sensitivitasnya (**ISI rendah 1,0–1,8 = sangat sensitif**; ISI tinggi >2 = kurang sensitif), sehingga pemantauan antikoagulan oral (Warfarin) wajib memakai **INR**:\n  **INR = (PPT Penderita ÷ Rata-rata PPT Normal)^ISI**\n  Target BSH: **INR 2–3** (*low intensity* untuk DVT & emboli paru); **INR 3–4,5** (*high intensity* untuk katup jantung mekanik & trombosis berulang).\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Trias Virchow**: stasis aliran, jejas endotel, hiperkoagulabilitas (defisiensi Protein C/S/AT-III, operasi, keganasan, **hiperhomosisteinemia → trombosis vena**).",
+  "**Asam asetilsalisilat (aspirin)** menghambat COX-1 → **menghambat sintesis TxA₂ (PGG₂)** → agregasi trombosit ↓.",
+  "**Warfarin** (antagonis Vit K: II, VII, IX, X) dipantau dengan **INR = (PPT pasien ÷ PPT normal)^ISI**; target DVT/PE **2–3**, katup mekanik **3–4,5**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Empat soal tabulasi langsung: (1) **Tiga soal identik (#75, #78, #81)**: *\"Asam asetilsalisilat (aspirin) menghambat aktivitas...\"* → **Sintesis TxA₂ (PGG₂)**. (2) **Soal #86**: *\"Hiperhomosisteinemia merupakan faktor risiko untuk terjadinya...\"* → **Trombosis vena**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Kelompok Obat Pengatur Hemostasis dan Monitoring Laboratoriumnya (slide 131–141)",
+   "kolom": [
+    "Kelompok & Obat",
+    "Mekanisme Kerja",
+    "Indikasi / Monitoring"
+   ],
+   "baris": [
+    [
+     "**Heparin** (Antikoagulan)",
+     "Bekerja sama dengan **AT-III** menginaktivasi F. IXa, Xa, XIIa, dan trombin",
+     "Operasi jantung terbuka, dialisis, profilaksis/terapi VTE (monitor APTT)"
+    ],
+    [
+     "**Warfarin / Coumarin** (Antikoagulan oral)",
+     "**Antagonis Vitamin K** → menghambat sintesis **F. II, VII, IX, X**",
+     "DVT, emboli paru, katup jantung buatan; **monitor dengan INR**"
+    ],
+    [
+     "**Aspirin (Asam Asetilsalisilat)** (Antiplatelet)",
+     "Mengasetilasi COX-1 trombosit secara ireversibel → **menghambat sintesis TxA₂ (PGG₂)** → agregasi & reaksi pelepasan ↓",
+     "Antiplatelet utama (obat antiplatelet lain: Dipyridamole [adhesi ↓], PGI₂, Sulfinpyrazone)"
+    ],
+    [
+     "**Streptokinase & Urokinase** (Fibrinolitik)",
+     "Mengubah plasminogen → plasmin untuk melarutkan trombus",
+     "Trombolisis akut"
+    ],
+    [
+     "**EACA & Tranexamic acid** (Antifibrinolitik)",
+     "Inhibitor aktivator plasminogen & antiplasmin",
+     "Kasus fibrinolisis meningkat / perdarahan"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pasien terapi Warfarin tidak cukup dipantau dengan angka PPT (detik) saja?",
+   "jawab": "Karena reagen tromboplastin antar laboratorium memiliki sensitivitas (ISI) yang berbeda-beda, sehingga harus distandardisasi menjadi INR agar hasilnya dapat dibandingkan."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Mekanisme kerja asam asetilsalisilat (aspirin) pada trombosit",
+   "belakang": "Menghambat enzim COX-1 sehingga menghambat sintesis TxA₂ (PGG₂) dan agregasi trombosit"
+  },
+  {
+   "depan": "Target INR (BSH) untuk DVT/PE vs katup jantung mekanik",
+   "belakang": "DVT/PE: INR 2–3 (low intensity); Katup jantung mekanik/trombosis berulang: INR 3–4,5 (high intensity)"
+  }
+ ],
+ "istilah": [
+  "inr",
+  "trias-virchow"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Kaitan hiperhomosisteinemia dengan trombosis vena (#86) dan detail mekanisme aspirin menghambat sintesis TxA₂ (#75, #78, #81) melengkapi slide 119 & 135 dari soal tabulasi/textbook. Soal #86 memiliki opsi kembar di tabulasi."
+ ],
+ "visual": []
+}

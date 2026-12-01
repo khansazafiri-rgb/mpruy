@@ -1,0 +1,26 @@
+{
+ "s5c": {
+  "slide": 5,
+  "clip": [
+   0.01,
+   0.01,
+   0.99,
+   0.89
+  ],
+  "alt": "Kurva kadar antibodi selama perjalanan sifilis yang tidak diobati: IgM Treponemal dan Reagin naik tinggi pada fase primer–sekunder lalu turun pada fase laten/lanjut, sedangkan IgG Treponemal tetap tinggi seumur hidup (Gambar 29)",
+  "caption": "Kurva kadar antibodi selama perjalanan sifilis yang tidak diobati: IgM Treponemal dan Reagin naik tinggi pada fase primer–sekunder lalu turun pada fase laten/lanjut, sedangkan IgG Treponemal tetap tinggi seumur hidup (Gambar 29)",
+  "lihat": "Menjelaskan mengapa TPHA/IgG treponemal tetap positif pascaterapi, sedangkan RPR/VDRL dipakai memantau respons terapi."
+ },
+ "s15c": {
+  "slide": 15,
+  "clip": [
+   0.01,
+   0.01,
+   0.99,
+   0.93
+  ],
+  "alt": "Tampilan lempeng mikrotitrasi uji TPHA (hemaglutinasi pasif dengan SDM kalkun berlapis antigen T. pallidum strain Nichol) (Gambar 33)",
+  "caption": "Tampilan lempeng mikrotitrasi uji TPHA (hemaglutinasi pasif dengan SDM kalkun berlapis antigen T. pallidum strain Nichol) (Gambar 33)",
+  "lihat": "Reaksi positif membentuk lapisan sel merata di dasar sumur, sedangkan negatif membentuk tombol titik padat di tengah."
+ }
+}

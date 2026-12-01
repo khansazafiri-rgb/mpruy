@@ -1,0 +1,42 @@
+{
+ "id": "trom-hit",
+ "jenis": "alur",
+ "judul": "HIT: heparin yang justru menurunkan trombosit",
+ "caption": "Jangan lanjutkan heparin bila HIT dicurigai; ganti dengan antikoagulan alternatif non-heparin.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "",
+ "cek": [
+  "HIT",
+  "Argatroban",
+  "Lepirudin"
+ ],
+ "langkah": [
+  {
+   "t": "Pasien menerima heparin",
+   "d": "Pada hari ke-5 sampai 10 biasanya muncul reaksi.",
+   "nada": "info"
+  },
+  {
+   "t": "Terbentuk antibodi anti-kompleks PF4–heparin",
+   "d": "Antibodi IgG.",
+   "nada": "warn"
+  },
+  {
+   "t": "Trombosit teraktivasi dan terkonsumsi",
+   "d": "Trombosit turun > 50% dari awal.",
+   "nada": "bad"
+  },
+  {
+   "t": "Trombositopenia sekaligus trombosis",
+   "d": "Paradoks: risiko bekuan arteri dan vena.",
+   "nada": "bad"
+  },
+  {
+   "t": "Hentikan heparin, ganti Lepirudin atau Argatroban",
+   "d": "Inhibitor trombin langsung; Lepirudin diekskresi ginjal, Argatroban oleh hati.",
+   "nada": "good"
+  }
+ ]
+}

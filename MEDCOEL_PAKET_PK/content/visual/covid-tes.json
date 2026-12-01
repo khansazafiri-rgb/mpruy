@@ -1,0 +1,49 @@
+{
+ "id": "covid-tes",
+ "jenis": "banding",
+ "judul": "Tiga jenis tes COVID-19: untuk apa masing-masing?",
+ "caption": "Pilih tes sesuai tujuan: diagnosis aktif atau riwayat infeksi.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Perbandingan kegunaan dari bab dan textbook.",
+ "cek": [
+  "RT-PCR",
+  "antigen",
+  "antibodi"
+ ],
+ "baris": [
+  "Yang dideteksi",
+  "Kegunaan",
+  "Catatan"
+ ],
+ "panel": [
+  {
+   "judul": "RT-PCR (NAAT)",
+   "nada": "good",
+   "nilai": [
+    "RNA virus",
+    "Baku emas diagnosis infeksi aktif",
+    "Kualitas swab dan pra-analitik menentukan hasil"
+   ]
+  },
+  {
+   "judul": "Rapid antigen",
+   "nada": "warn",
+   "nilai": [
+    "Protein virus (nukleokapsid)",
+    "Skrining cepat saat viral load tinggi",
+    "Sensitivitas lebih rendah dari PCR"
+   ]
+  },
+  {
+   "judul": "Antibodi (serologi)",
+   "nada": "info",
+   "nilai": [
+    "IgM/IgG terhadap virus",
+    "Riwayat infeksi atau respons vaksin",
+    "Tidak untuk diagnosis infeksi aktif"
+   ]
+  }
+ ]
+}

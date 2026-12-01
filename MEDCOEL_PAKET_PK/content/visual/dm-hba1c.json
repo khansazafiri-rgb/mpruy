@@ -1,0 +1,40 @@
+{
+ "id": "dm-hba1c",
+ "jenis": "banding",
+ "judul": "HbA1c palsu: kapan hasilnya tidak mencerminkan gula darah?",
+ "caption": "HbA1c bergantung pada umur eritrosit. Bila umur eritrosit berubah, HbA1c ikut berubah tanpa perubahan gula darah.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "",
+ "cek": [
+  "HbA1c",
+  "anemia defisiensi besi",
+  "hemolitik"
+ ],
+ "baris": [
+  "Arah perubahan",
+  "Penyebab",
+  "Alternatif"
+ ],
+ "panel": [
+  {
+   "judul": "Tinggi palsu",
+   "nada": "bad",
+   "nilai": [
+    "HbA1c lebih tinggi dari sebenarnya",
+    "Anemia defisiensi besi, splenektomi, alkohol, timbal",
+    "Albumin glikat (2–3 minggu)"
+   ]
+  },
+  {
+   "judul": "Rendah palsu",
+   "nada": "info",
+   "nilai": [
+    "HbA1c lebih rendah dari sebenarnya",
+    "Anemia hemolitik, perdarahan, transfusi",
+    "Albumin glikat (2–3 minggu)"
+   ]
+  }
+ ]
+}

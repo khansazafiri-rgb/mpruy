@@ -1,0 +1,46 @@
+{
+ "id": "autoantibodi-tiroid",
+ "judul": "Autoantibodi tiroid: TRAb, TPO-Ab, dan Tg-Ab",
+ "slides": [
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36
+ ],
+ "soal": [],
+ "pemicu": "Apa perbedaan fungsi diagnostik TRAb, TPO-Ab, dan Tg-Ab pada Graves' disease, tiroiditis Hashimoto, tiroiditis postpartum, serta pemantauan kanker tiroid?",
+ "dariNol": "Autoantigen tiroid meliputi tiroglobulin, reseptor TSH, TPO (antigen mikrosomal), dan protein G-4 kDa (tiroid/orbita) (slide 29). Tiga autoantibodi klinis utama (slide 30–36):",
+ "standar": "| Autoantibodi | Karakteristik & Makna Klinis Utama |\n|---|---|\n| **TRAb** (*Anti-TSH Receptor Ab*; dulu TSI/LATS) | 3 tipe: *stimulating* (tersering), *blocking*, neutral; diukur via TBI atau TSI. **Tidak ada di populasi umum → spesifik untuk diagnosis *Graves' disease***. Dipakai untuk DD hipertiroid, **prediksi remisi** pascaterapi ATD (TRAb hilang = remisi), evaluasi oftalmopati, dan **prediksi tirotoksikosis janin/neonatus** (surveilans janin bila TRAb > 3× ULN saat hamil). |\n| **TPO-Ab** (*Anti-Microsomal Ab*) | Ada di 5–20% populasi umum; **hampir selalu meningkat pada Tiroiditis Hashimoto** (juga ada di 85% *Graves' disease*, tapi tidak diagnostik untuk Graves). Memprediksi progresi hipotiroid subklinis → nyata (**4,3%/tahun**) dan **tiroiditis postpartum (50% ibu TPO-Ab +)**. ATA: ibu hamil eutiroid dengan TPO-Ab (+) wajib cek **TSH tiap bulan**. |\n| **Tg-Ab** (*Anti-Thyroglobulin Ab*) | Meningkat pada 10% populasi umum (terutama wanita). Kegunaan utamanya adalah **memastikan keandalan kadar serum Tg** pada *follow-up* DTC; bila Tg-Ab tinggi, **Tg-Ab sendiri dipakai sebagai *surrogate tumor marker* DTC**. |\n{{viz:tiroid-antibodi}}\n",
+ "ringkas": [
+  "**TRAb** = spesifik ***Graves' disease*** & prediksi remisi/tirotoksikosis janin; **TPO-Ab** = khas **Hashimoto** & risiko tiroiditis postpartum 50%; **Tg-Ab** = validasi/pengganti Tg pada DTC."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Kapan surveilans ketat terhadap tirotoksikosis janin direkomendasikan pada ibu hamil dengan riwayat penyakit Graves?",
+   "jawab": "Ketika kadar TRAb ibu melebihi 3× batas atas normal (ULN) kapan pun selama masa kehamilan (dan diulang pada trimester akhir untuk memprediksi risiko tirotoksikosis neonatus)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Autoantibodi spesifik Graves' disease vs hampir selalu positif pada Hashimoto",
+   "belakang": "Graves' disease: TRAb (anti-TSH receptor Ab); Tiroiditis Hashimoto: TPO-Ab (anti-mikrosomal Ab)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "tiroid-antibodi",
+   "tipe": "spec",
+   "file": "content/visual/tiroid-antibodi.json"
+  }
+ ]
+}

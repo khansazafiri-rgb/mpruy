@@ -1,0 +1,59 @@
+{
+ "id": "urin-uretra-pus",
+ "judul": "Spesimen Urin, Swab Uretra, Pus & Jaringan",
+ "slides": [
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana teknik pengambilan dan syarat volume spesimen urin, swab uretra, pus, dan biopsi jaringan agar bebas kontaminasi?",
+ "dariNol": "Walaupun urin di ginjal dan kandung kemih bersifat steril, perjalanannya melewati uretra distal membuat spesimen urin sangat mudah terkontaminasi flora kulit dan perineum. Begitu pula luka superfisial dan saluran reproduksi menuntut pemilihan teknik aspirasi atau media transpor khusus.",
+ "standar": "\n### Metode Pengambilan & Syarat Volume Kultur Urin\n\n| Metode Sampling Urin | Indikasi & Aturan Kunci | Penyimpanan & Batas Waktu |\n| :--- | :--- | :--- |\n| ***Clean voided midstream*** | Standar pasien kooperatif; bersihkan area genital, buang aliran awal, tampung porsi tengah di pot steril | Proses **<2 jam** pada suhu ruang, atau simpan di lemari es (4°C) maksimal **24 jam** |\n| **Urin kateter** | Pungsi port aspirasi kateter secara aseptik (**JANGAN** ambil dari *urine bag*); pada kecurigaan **CAUTI**, ganti kateter lama terlebih dahulu lalu ambil dari kateter baru | Sama dengan urin midstream |\n| **Aspirasi suprapubik** | Anak kecil/bayi, hasil *midstream* meragukan, atau **satu-satunya spesimen urin yang sah untuk kultur anaerob** | Kirim segera dalam spuit/media anaerob |\n| ***Ileal conduit*** | Pasien dengan diversi urin; masukkan kateter steril ke stoma setelah membersihkan lubang stoma | Kirim segera ke laboratorium |\n\n**Volume minimal spesimen urin sesuai jenis pemeriksaan**:\n- Bakteri aerob rutin: **1–5 mL**\n- Kultur anaerob (hanya suprapubik): **>1 mL**\n- *Leptospira*: **~5 mL**\n- Jamur: **>10 mL**\n- *Mycobacterium tuberculosis* (TB): **50 mL** (minimal **>20 mL**, urin pagi hari)\n\n{{img:s47c}}\n\n### Swab Uretra\n\n- Diambil minimal **≥2 jam setelah pasien buang air kecil** agar sekret tidak terbilas urin.\n- Masukkan swab halus sedalam **3–4 cm** ke dalam uretra, putar perlahan, lalu masukkan ke media transpor.\n- Gunakan **swab dakron (*dacron*) atau *charcoal*** — **jangan gunakan kapas biasa** karena asam lemak pada kapas dapat menghambat pertumbuhan *Neisseria gonorrhoeae*. Di media transpor yang sesuai, *N. gonorrhoeae* dapat bertahan hingga **24 jam**.\n- Patogen utama terbagi menjadi **gonokokal** (*N. gonorrhoeae*) dan **non-gonokokal** (*Chlamydia trachomatis*, *Mycoplasma genitalium*, *Trichomonas vaginalis*, *Ureaplasma urealyticum*).\n\n### Spesimen Pus, Abses & Jaringan\n\n- **Aspirasi lebih unggul daripada swab**: pada abses tertutup atau fistula, aspirasi pus dengan spuit steril jauh lebih representatif dan memungkinkan kultur anaerob dibandingkan swab permukaan luka yang penuh flora kulit.\n- **Media transpor swab**: bila swab terpaksa dipakai (luka terbuka/ulserasi), bersihkan eksudat superfisial dahulu lalu masukkan ke media **Stuart**, **Amies**, atau **Cary-Blair**.\n- **Volume minimal**: abses anaerob **5–10 mL**; pemeriksaan BTA/AFB minimal **≥1 mL**.\n- **Spesimen jaringan/biopsi**: letakkan jaringan di atas **kasa steril yang dibasahi salin (NaCl 0,9%)** dalam pot steril dan kirim **<1 jam** — **JANGAN pernah menambahkan formalin** ke spesimen yang ditujukan untuk kultur mikrobiologi.\n\n",
+ "ringkas": [
+  "Ambil urin midstream (<2 jam suhu ruang atau ≤24 jam 4°C) atau aspirasi suprapubik untuk anaerob, pakai swab dakron/charcoal untuk uretra (≥2 jam pasca-BAK), utamakan aspirasi pus dibanding swab, dan simpan biopsi jaringan di kasa salin steril tanpa formalin."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pengambilan kultur urin pada pasien kateter menetap tidak boleh dilakukan dari *urine bag*?",
+   "jawab": "Urin di dalam *urine bag* sudah tergenang lama dan mengalami pertumbuhan berlebih (*overgrowth*) bakteri koloni kateter sehingga tidak lagi mencerminkan kondisi kandung kemih."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Berapa volume minimal spesimen urin untuk kultur bakteri rutin, jamur, dan TB?",
+   "belakang": "Bakteri rutin 1–5 mL, jamur >10 mL, dan TB 50 mL (minimal >20 mL)."
+  }
+ ],
+ "istilah": [
+  "cauti"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,87 @@
+{
+ "id": "protein-glukosa-keton",
+ "judul": "Proteinuria, Glukosuria (carik celup, Fehling, Benedict), dan Ketonuria",
+ "slides": [
+  14,
+  15,
+  16
+ ],
+ "soal": [
+  270,
+  271,
+  272,
+  275,
+  278,
+  283
+ ],
+ "pemicu": "Mengapa seorang mahasiswa sehat yang hasil protein urinnya +1 saat praktikum tidak langsung didiagnosis gagal ginjal, melainkan cukup diminta mengulang pemeriksaan esok hari?",
+ "dariNol": "Ketiga parameter metabolik ini (protein, glukosa, keton) memberi petunjuk langsung tentang fungsi filtrasi-reabsorpsi ginjal dan metabolisme energi tubuh.",
+ "standar": "### 1. Proteinuria & Metode Kuantitatif (Slide 14)\n- **Orang sehat**: ekskresi protein **< 20 mg/24 jam**.\n- **Mikroalbuminuria**: ekskresi protein **30–300 mg/24 jam** (penanda dini nefropati diabetik).\n- **Proteinuria nyata**: ekskresi **> 500 mg/24 jam**.\n- **Positif palsu vs negatif palsu carik celup protein**: urin sangat basa (alkali), kontaminasi detergen/antiseptik, atau hematuria masif dapat menyebabkan **positif palsu**. Sebaliknya, **Berat Jenis rendah (<1,010 / urin encer)** BUKAN penyebab positif palsu — justru menyebabkan **negatif palsu** karena konsentrasi protein ikut terencerkan.\n- **Proteinuria ringan insidental (+1) pada dewasa muda sehat**: sering bersifat **fungsional/transien** (olahraga, stres, demam, atau ortostatik/berdiri lama). Langkah selanjutnya: **diulang besok hari** (sebaiknya urin pertama pagi hari).\n- **Albuminometer Esbach**: metode klasik semikuantitatif memakai reagen asam pikrat–asam sitrat pada urin 24 jam yang diasamkan; tinggi endapan pada tabung Esbach dibaca langsung sebagai kadar protein dalam **gram/liter (g/L)**.\n### 2. Glukosuria: Carik Celup vs Fehling & Benedict (Slide 15)\n- **Nilai ambang ginjal terhadap glukosa**: pada ginjal sehat, seluruh glukosa yang difiltrasi direabsorpsi oleh tubulus proksimal sampai kadar glukosa darah mencapai **≥ 180 mg/dL**; di atas ambang ini, muncul **glukosuria**.\n- **Renal glukosuria**: glukosa keluar di urin meski gula darah normal, akibat kelainan sel tubulus (reabsorpsi glukosa ↓ → nilai ambang ginjal ↓).\n- **Negatif palsu glukosa carik celup**: **Asam askorbat (Vitamin C)** dosis tinggi adalah reduktor kuat yang menghambat reaksi oksidasi kromogen pada strip glukosa oksidase.\n{{tabel:0}}\n### 3. Ketonuria (Slide 16)\n**Badan keton** adalah hasil metabolisme lemak, terdiri dari tiga senyawa: **aseton, asam asetoasetat, dan asam beta-hidroksibutirat**. Pada orang normal, keton tidak terdeteksi di urin. Saat tubuh kekurangan karbohidrat (puasa/kelaparan berat) atau gagal memakai glukosa (Diabetes Mellitus tak terkontrol), tubuh membakar cadangan lemak sehingga keton meningkat. Di klinik, ketonuria sangat penting diperiksa pada pasien **DM dengan penurunan kesadaran** (mencurigai ketoasidosis diabetik / KAD).\n{{kotak:0}}\n",
+ "ringkas": [
+  "Protein urin: sehat **<20 mg/24 jam**, mikroalbuminuria **30–300 mg/24 jam**, proteinuria **>500 mg/24 jam**; **Esbach** dalam **g/L**; **BJ <1,010** → negatif palsu (bukan positif palsu).",
+  "Glukosuria terjadi bila glukosa darah **≥180 mg/dL**; **asam askorbat (Vit C)** menyebabkan **negatif palsu** glukosa carik celup.",
+  "Menurut kunci soal (⚠️ belum terverifikasi ke slide): **Fehling** A 1 mL + B 1 mL + urin 2 mL; **Benedict** 5 mL + urin 5 tetes (takaran baku umumnya 8 tetes).",
+  "**Keton** = aseton, asam asetoasetat, asam β-hidroksibutirat; penting pada pasien **DM dengan penurunan kesadaran**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Enam soal padat hafalan: (1) **Fehling** = **Fehling A 1 mL, Fehling B 1 mL, Urin 2 mL** (#270); **Benedict** = **Benedict 5 mL + urin 5 tetes** menurut kunci #271 (⚠️ takaran baku umumnya 8 tetes; kunci belum terverifikasi). (2) Mahasiswa sehat protein rebus +1 → **diulang besok hari** (#272). (3) **Bukan** penyebab positif palsu protein carik celup = **BJ <1,010** (#275). (4) **Albuminometer Esbach** menunjukkan jumlah protein dalam **gram/liter** (#278). (5) Penyebab **negatif palsu glukosa urin** = **Asam askorbat (Vitamin C)** (#283)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan metode kimia basah glukosa urin: Fehling vs Benedict (dari soal tabulasi #270, #271)",
+   "kolom": [
+    "Metode",
+    "Komposisi & Takaran Reagen",
+    "Volume Urin",
+    "Keterangan"
+   ],
+   "baris": [
+    [
+     "**Metode Fehling**",
+     "**Fehling A 1 mL + Fehling B 1 mL**",
+     "**Urin 2 mL**",
+     "Uji reduksi tembaga (bukan spesifik glukosa saja)"
+    ],
+    [
+     "**Metode Benedict**",
+     "**Reagen Benedict 5 mL**",
+     "**Urin 5 tetes menurut kunci soal #271; takaran baku praktikum umumnya 8 tetes** ⚠️",
+     "Semikuantitatif berdasarkan perubahan warna biru → hijau → kuning → jingga → merah bata"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pasien yang mengonsumsi Vitamin C dosis tinggi bisa mengalami hasil glukosa carik celup negatif palsu?",
+   "jawab": "Karena asam askorbat bersifat reduktor kuat yang menghambat reaksi oksidasi pewarna (kromogen) pada bantalan reagen."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Takaran Fehling vs Benedict menurut kunci soal (belum terverifikasi)",
+   "belakang": "Fehling: A 1 mL + B 1 mL + urin 2 mL. Benedict: 5 mL + urin 5 tetes (baku umum: 8 tetes)"
+  },
+  {
+   "depan": "Tiga komponen badan keton (slide 16)",
+   "belakang": "Aseton, asam asetoasetat, asam beta-hidroksibutirat"
+  }
+ ],
+ "istilah": [
+  "mikroalbuminuria",
+  "nilai-ambang-glukosa",
+  "esbach"
+ ],
+ "tautan": [
+  "diabetes-mellitus",
+  "ginjal"
+ ],
+ "perluDicek": [
+  "⚠️ Detail metode Fehling (#270), Benedict (#271), tindak lanjut proteinuria +1 (#272), BJ <1,010 (#275), Albuminometer Esbach (#278), dan negatif palsu asam askorbat (#283) berasal dari soal tabulasi/textbook, melengkapi slide 14–16. Takaran Fehling (#270) dan Benedict (#271) berstatus 'perlu dicek ke slide' di QC kunci; untuk Benedict takaran baku praktikum umumnya 5 mL reagen + 8 tetes urin."
+ ],
+ "visual": []
+}

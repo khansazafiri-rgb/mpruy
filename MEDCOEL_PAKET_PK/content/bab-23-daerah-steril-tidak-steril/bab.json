@@ -1,0 +1,26 @@
+{
+ "id": "daerah-steril-tidak-steril",
+ "no": 23,
+ "judul": "Pemeriksaan Laboratorium Daerah Steril dan Tidak Steril",
+ "judulId": "Pra-analitik spesimen mikrobiologi: flora normal, kriteria rejeksi, kultur darah, urin, pus, saluran napas, feses, dan cairan steril",
+ "sumberPpt": "21. Pem.lab.daerah steril dan tidak steril.pdf",
+ "kolomSoal": "Infeksi & Mikrobiologi",
+ "pembuka": {
+  "pertanyaan": "Mengapa satu kesalahan kecil saat mengambil atau menyimpan spesimen mikrobiologi — seperti merendam jaringan dalam formalin atau mengirim urin lebih dari 2 jam di suhu ruang — bisa membuat hasil kultur gagal total atau justru menyesatkan terapi antibiotik?",
+  "jawabanDiBagian": "flora-normal-pra-analitik"
+ },
+ "urutan": [
+  "flora-normal-pra-analitik",
+  "kultur-darah",
+  "urin-uretra-pus",
+  "saluran-napas",
+  "pencernaan-cairan-steril-analitik"
+ ],
+ "slideTotal": 97,
+ "slideDilewati": {
+  "1": "judul",
+  "97": "penutup"
+ },
+ "peta": null,
+ "ppt": "21. Pem.lab.daerah steril dan tidak steril.pdf"
+}

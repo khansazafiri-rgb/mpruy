@@ -1,0 +1,54 @@
+{
+ "id": "hpylori-ubt-prosedur",
+ "judul": "Helicobacter pylori, enzim urease, dan prosedur ¹³C-Urea Breath Test (UBT)",
+ "slides": [
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39
+ ],
+ "soal": [
+  327,
+  328
+ ],
+ "pemicu": "Bagaimana H. pylori bertahan hidup di asam lambung yang ekstrem, bagaimana prinsip kerja ¹³C-Urea Breath Test, dan mengapa pasien harus berbaring miring ke kiri 5 menit setelah menelan tablet urea?",
+ "dariNol": "***Helicobacter pylori*** (ditemukan Marshall & Warren — Nobel 2005; slide 28–29) adalah **bakteri Gram negatif, berflagela, mikroaerofilik** (O₂ 5–15%, CO₂ 5%) yang mengolonisasi mukosa lambung (>80% populasi dunia terinfeksi asimtomatik/gastritis kronis; 15–20% berkembang menjadi gastritis atrofik/metaplasia intestinal atau ulkus gaster/duodenum; <1% menjadi kanker lambung/MALT limfoma; slide 33–34).",
+ "standar": "### Peran Enzim Urease (Slide 30–32, #327)\n- *H. pylori* mampu bertahan di lingkungan asam lambung karena menghasilkan **enzim urease** yang sangat aktif untuk **menguraikan urea menjadi amonia (NH₃) dan gas karbon dioksida (CO₂)**.\n- Awan amonia (*ammonia cloud*) menetralkan asam lambung di sekitar bakteri, sementara musinase, sitotoksin, dan amonia memicu kerusakan serta inflamasi mukosa lambung.\n### Prinsip & Prosedur ***¹³C-Urea Breath Test* / Carbon Breath Test** (Slide 35–39, #328)\n{{img:s36c}}\n- **Langkah prosedur baku (slide 37–39)**:\n  1. Ambil sampel napas awal (*pre-dose baseline*): tahan napas 5–10 detik (tanpa menarik napas dalam) lalu hembuskan ke kantong *Baseline*.\n  2. Pasien menelan tablet **¹³C-Urea** (misal UBIT) dalam keadaan perut kosong dengan 100 mL air (jangan dikunyah/dihancurkan).\n  3. **Pasien segera berbaring miring ke KIRI (*lie down on your left side*) selama 5 menit** — disesuaikan dengan anatomi lambung agar larutan urea menyebar merata melapisi seluruh mukosa lambung (**BUKAN miring ke kanan!**).\n  4. Pasien tetap duduk selama **15 menit berikutnya**, lalu mengumpulkan sampel napas *post-dose* pada **menit ke-20**.\n  5. Rasio **¹³CO₂** diukur dengan spektroskopi massa atau spektroskopi inframerah (~2 menit); dinyatakan **positif bila perubahan Δ¹³C > 2,5‰**.\n{{kotak:0}}\n",
+ "ringkas": [
+  "***H. pylori*** mengubah **urea → amonia + CO₂** lewat **enzim urease**; pada **¹³C-UBT** pasien wajib **berbaring miring ke KIRI 5 menit** (positif bila Δ¹³C > 2,5‰)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal dari bagian ini: (1) ***H. pylori* dapat merubah urea menjadi amonia dan CO₂ karena memiliki** (#327) = **Enzim urease (A)**. (2) **Benar mengenai *Carbon/Urea Breath Test*, KECUALI** (#328) = **Setelah meminum tablet urea pasien miring ke kanan (A)** — yang benar sesuai slide 37 adalah **miring ke kiri** selama 5 menit (semua opsi lain benar: non-invasif, pakai ¹³C-urea, prinsip urease uraikan urea → NH₃ + CO₂)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pada prosedur ¹³C-Urea Breath Test pasien tidak boleh mengunyah tablet dan harus berbaring miring ke kiri selama 5 menit?",
+   "jawab": "Tidak boleh dikunyah agar urea tidak dipecah flora mulut; miring ke kiri 5 menit mengikuti anatomi kurvatura lambung supaya agen ¹³C-urea melapisi seluruh mukosa lambung secara merata."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Posisi berbaring pasien setelah menelan tablet ¹³C-Urea pada Urea Breath Test",
+   "belakang": "Miring ke KIRI selama 5 menit (diikuti duduk 15 menit, sampel napas diambil menit ke-20)"
+  }
+ ],
+ "istilah": [
+  "ubt"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

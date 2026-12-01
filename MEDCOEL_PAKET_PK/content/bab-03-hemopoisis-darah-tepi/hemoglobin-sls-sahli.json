@@ -1,0 +1,110 @@
+{
+ "id": "hemoglobin-sls-sahli",
+ "judul": "Pemeriksaan kadar hemoglobin: metode SLS otomatis, metode Sahli, dan lisis sampel",
+ "slides": [
+  26,
+  27,
+  28
+ ],
+ "soal": [
+  38,
+  42,
+  47,
+  56
+ ],
+ "pemicu": "Mengapa sampel darah yang lisis harus ditolak untuk pemeriksaan hematokrit atau kalium, tetapi justru *boleh* (bahkan perlu dilisiskan) untuk pemeriksaan kadar hemoglobin?",
+ "dariNol": "**Hemoglobin (Hb)** berada di dalam eritrosit. Untuk mengukur kadarnya secara akurat, seluruh hemoglobin harus dikeluarkan dulu dari dalam sel dengan cara **melisiskan membran eritrosit**, lalu diubah menjadi kompleks warna yang stabil agar bisa dibaca intensitas warnanya oleh spektrofotometer. Karena itulah sampel yang sudah lisis **masih bisa dipakai untuk pemeriksaan kadar Hb**, berbeda dengan pemeriksaan lain (hematokrit, hitung eritrosit, kalium) yang rusak jika sel pecah.",
+ "standar": "### Metode SLS-Hemoglobin (Otomatis, Bebas Sianida)\nAlat hematologi modern menggunakan **Cyanide-free SLS Hemoglobin Method** dengan reagen **Sulfolyser** yang mengandung **Sodium Lauryl Sulphate (SLS)** — aman karena bebas sianida dan cepat membentuk kompleks stabil berwarna merah (slide 26–28):\n{{rantai:0}}\n### Metode Sahli (Manual) dan Sumber Kesalahannya\nPada metode manual klasik **Sahli**, darah dicampur **HCl 0,1 N** agar Hb berubah menjadi **hematin asam** berwarna cokelat, lalu diencerkan dengan akuades hingga warnanya sama dengan tabung standar pembanding.\n{{tabel:0}}\n### Kondisi Klinis dengan Kadar Hb Rendah vs Tinggi\n- **Hb rendah (anemia)**: ditemukan pada **talasemia** (gangguan sintesis rantai globin) dan **leukemia** (penekanan sumsum tulang normal oleh sel blast).\n- **Hb tinggi (polisitemia / hemokonsentrasi)**: ditemukan pada **polisitemia vera** (produksi eritrosit berlebihan) dan **dehidrasi** (volume plasma berkurang sehingga Hb tampak meningkat relatif).\n{{kotak:0}}\n",
+ "ringkas": [
+  "Metode **SLS-Hb**: lisis → lepas Hb → oksidasi Fe²⁺ → Fe³⁺ (metHb) → kompleks SLS-Hb → spektrofotometer **555 nm**.",
+  "Sampel darah **boleh lisis** pada pemeriksaan **kadar Hb** (karena prinsipnya memang melisiskan eritrosit).",
+  "Soal Sahli KECUALI: kunci tabulasi = membiarkan hematin asam >15 menit (⚠️ belum terverifikasi ke slide).",
+  "Hb rendah: **talasemia, leukemia**; Hb tinggi: **polisitemia vera, dehidrasi**."
+ ],
+ "rantai": [
+  {
+   "langkah": "**Tahap 1**: Reagen Sulfolyser (SLS) **melisiskan membran eritrosit**",
+   "kenapa": "Membuka sel agar isi keluar"
+  },
+  {
+   "langkah": "**Tahap 2**: Molekul **Hb dilepaskan** ke dalam larutan",
+   "kenapa": "Struktur tetramer α₂β₂ dengan ion Fe²⁺ terpapar"
+  },
+  {
+   "langkah": "**Tahap 3**: Ion **Fe²⁺ dioksidasi menjadi Fe³⁺**",
+   "kenapa": "Terbentuk **methemoglobin**"
+  },
+  {
+   "langkah": "**Tahap 4**: Methemoglobin berikatan dengan SLS membentuk **kompleks SLS-Hb** yang stabil berwarna merah",
+   "kenapa": "Siap diukur secara optik"
+  },
+  {
+   "langkah": "**Tahap 5**: Dibaca dengan **spektrofotometer pada panjang gelombang 555 nm**",
+   "kenapa": "Intensitas warna sebanding dengan kadar Hb"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "(1) **Format soal 1-2-3-4** (#38): *\"Kadar Hb rendah ditemukan pada: 1) Talasemia, 2) Polisitemia vera, 3) Leukemia, 4) Dehidrasi\"*. Nilai satu per satu: 1 benar, 2 salah (Hb tinggi), 3 benar, 4 salah (hemokonsentrasi/Hb tinggi) → **1 dan 3 benar = B**. (2) **Soal Sahli KECUALI** (#42, #56): *\"Faktor kesalahan metode Sahli, KECUALI\"* → kunci di tabulasi: **membiarkan larutan hematin asam terlalu lama (>15 menit)**. ⚠️ Ini kunci menurut sumber soal dan belum terverifikasi ke slide; membaca terlalu cepat (hematin belum sempurna) maupun terlalu lama (larutan keruh) sama-sama bisa menimbulkan galat, jadi jangan dihafal sebagai prinsip. (3) **Soal lisis KECUALI** (#47): *\"Sampel darah tidak boleh lisis KECUALI\"* → **Kadar Hb**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan metode SLS-Hb vs metode Sahli & faktor kesalahan Sahli",
+   "kolom": [
+    "Aspek",
+    "Metode SLS-Hb (Slide 26–28)",
+    "Metode Sahli (Dari soal tabulasi #42, #56)"
+   ],
+   "baris": [
+    [
+     "Prinsip",
+     "Lisis eritrosit → oksidasi Fe²⁺ → Fe³⁺ → kompleks **SLS-Hb**",
+     "Darah + **HCl 0,1 N** → **hematin asam** (cokelat), disamakan visual dengan standar"
+    ],
+    [
+     "Pembacaan",
+     "Spektrofotometer **555 nm** (objektif, bebas sianida)",
+     "Visual (subjektif, sangat dipengaruhi pencahayaan & mata pemeriksa)"
+    ],
+    [
+     "Sumber kesalahan",
+     "Sangat minimal bila kalibrasi baik",
+     "Volume pipet tidak tepat (bukan 20 cmm), warna standar pudar/berubah, kadar HCl 0,1 N tidak sesuai, **pembacaan terlalu cepat** (<3–5 menit sebelum hematin asam terbentuk sempurna), tidak semua jenis Hb berubah (HbF/metHb lambat)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Pada panjang gelombang berapa kompleks SLS-Hb dibaca oleh spektrofotometer?",
+   "jawab": "555 nm."
+  },
+  {
+   "tanya": "Mengapa dehidrasi tidak menyebabkan kadar Hb rendah?",
+   "jawab": "Karena kehilangan cairan plasma menyebabkan hemokonsentrasi sehingga kadar Hb justru tampak meningkat."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "5 tahap metode SLS-Hb",
+   "belakang": "Lisis membran → Hb lepas → Fe2+ jadi Fe3+ (metHb) → kompleks SLS-Hb → baca 555 nm"
+  },
+  {
+   "depan": "Sampel darah boleh lisis untuk pemeriksaan apa?",
+   "belakang": "Kadar Hemoglobin (Hb)"
+  }
+ ],
+ "istilah": [
+  "sls-hb",
+  "metode-sahli"
+ ],
+ "tautan": [
+  "anemia"
+ ],
+ "perluDicek": [
+  "⚠️ Materi metode Sahli (#42, #56), syarat lisis sampel (#47), dan kondisi Hb rendah (#38) berasal dari soal tabulasi/textbook (bukan slide bab 3; slide hanya membahas metode SLS-Hb). Kunci #42 dan #56 (membiarkan hematin asam >15 menit bukan kesalahan) belum terverifikasi ke slide dan berstatus 'perlu dicek' di QC kunci."
+ ],
+ "visual": []
+}

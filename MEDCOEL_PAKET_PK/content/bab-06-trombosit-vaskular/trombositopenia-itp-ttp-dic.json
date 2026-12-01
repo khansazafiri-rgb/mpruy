@@ -1,0 +1,105 @@
+{
+ "id": "trombositopenia-itp-ttp-dic",
+ "judul": "Trombositopenia: ITP, Pseudotrombositopenia, Obat, DIC, dan TTP",
+ "slides": [
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48
+ ],
+ "soal": [
+  116,
+  121
+ ],
+ "pemicu": "Pada angka trombosit berapa pasien mulai berisiko perdarahan spontan serius, dan bagaimana membedakan ITP, DIC, TTP, serta trombositopenia palsu akibat EDTA?",
+ "dariNol": "**Trombositopenia** didefinisikan sebagai jumlah trombosit **< 150.000 /µL** (slide 32). Risiko perdarahan sangat bergantung pada derajat penurunannya:",
+ "standar": "- **50.000–150.000 /µL** (tanpa gangguan fungsi): **gejala klinik (−)**.\n- **20.000–50.000 /µL**: **perdarahan spontan ringan** dan **perdarahan pasca-operasi**.\n- **10.000–20.000 /µL**: **perdarahan spontan serius**.\n{{tabel:0}}\n{{img:s38c}}\n### Profil Tiga Penyakit Kunci: ITP, DIC, dan TTP (Slide 39–48)\n- **ITP (*Idiopathic/Immune Thrombocytopenic Purpura*, slide 39–40)**: trombosit dilapisi autoantibodi → destruksi di limpa ↑ (dan produksi di sumsum tulang ↓). Klinis: perdarahan akibat trombositopenia, **pembesaran kelenjar, hepar, dan limpa (−)**; pada anak *self-limiting* 3–6 bulan, pada dewasa 10–15% remisi spontan. Lab: **trombosit ↓**, sel darah lain normal, **sumsum tulang normal**, tes antibodi anti-platelet tak banyak manfaat karena sering positif palsu.\n- **Trombositopenia karena obat (*Drug-Induced*, slide 41)**: terutama **kuinidin/kuinin, sulfonamid, heparin**; diagnosis terutama dari **respons perbaikan setelah penghentian obat** (antibodi anti-kuinidin/anti-heparin +).\n- **DIC (slide 44)**: **trombosit ↓**, **tes koagulasi (PT/aPTT) memanjang**, dan **FDP / D-dimer ↑**.\n- **TTP (*Thrombotic Thrombocytopenic Purpura*, slide 45–48)**: mikroangiopati trombotik ditandai **anemia hemolitik mikroangiopati**, **trombositopenia berat**, dan **iskemia organ** akibat trombus kaya trombosit mikrovaskular. Penyebab: **defisiensi berat ADAMTS13** (protease pemecah vWF), tersering autoantibodi didapat pada dewasa (wanita 2× lebih sering, cenderung relaps), jarang herediter pada anak. Terapi lini pertama: ***therapeutic plasma exchange* harian** (memasok ADAMTS13) ± steroid/rituximab (anti-CD20).\n{{kotak:0}}\n{{viz:trom-pohon}}\n",
+ "ringkas": [
+  "**Trombositopenia (<150.000/µL)**: 50–150 ribu (asimtomatik), 20–50 ribu (perdarahan ringan/pasca-op), **10–20 ribu (perdarahan spontan serius)**.",
+  "**ITP**: autoantibodi → destruksi limpa, **tanpa organomegali**, sel darah lain & sumsum tulang normal.",
+  "**DIC**: trombosit ↓ + koagulasi memanjang + **FDP/D-dimer ↑**. **TTP**: defisiensi **ADAMTS13** → anemia hemolitik mikroangiopati + trombositopenia berat + iskemia organ (terapi: *plasma exchange*).",
+  "Singkirkan **pseudotrombositopenia** (EDTA *clumping*, *platelet satellitism*) dengan apusan darah tepi."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Dua soal tabulasi** (#116, #121): *\"Trombositopenia dapat timbul pada...\"* → **ITP**. Ingat ciri lab ITP: trombosit turun terisolasi, sel darah lain & sumsum tulang normal, tanpa hepatosplenomegali/limfadenopati!"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Empat kategori besar penyebab trombositopenia (slide 33–38)",
+   "kolom": [
+    "Kategori",
+    "Contoh Penyebab di Slide"
+   ],
+   "baris": [
+    [
+     "**A. Gangguan Produksi (*Underproduction*)**",
+     "Hipoplasia/aplasia sumsum tulang, invasi sel ganas ke sumsum tulang, sindroma dismielopoietik"
+    ],
+    [
+     "**B1. Destruksi Imunologis**",
+     "**ITP (*Autoimmune Thrombocytopenic Purpura*)**, **obat-obatan** (**kuinin/kuinidin, sulfonamid, heparin**), **SLE**, **limfoma/limfoproliferatif**, **infeksi HIV-1** (respons terhadap AZT, steroid, IVIG, splenektomi), **trombositopenia pasca-transfusi** (5–10 hari pascatransfusi, terutama wanita pernah hamil/transfusi)"
+    ],
+    [
+     "**B2. Destruksi Non-Imunologis**",
+     "**DIC**, septikemia bakterial, **TTP + HUS**, etanol, perdarahan berat, toksemia, penyakit herediter"
+    ],
+    [
+     "**C. Gangguan Distribusi (*Splenic Sequestration*)**",
+     "Splenomegali, hipersplenisme"
+    ],
+    [
+     "**D. Pseudotrombositopenia**",
+     "***Platelet aggregation / clumping***, ***EDTA-induced thrombocytopenia***, ***platelet satellitism*** (trombosit menempel mengelilingi neutrofil)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa temuan laboratorium khas DIC yang membedakannya dari ITP murni?",
+   "jawab": "Pada DIC terjadi penurunan trombosit disertai pemanjangan tes koagulasi dan peningkatan FDP/D-dimer, sedangkan pada ITP murni hanya trombosit yang turun (koagulasi & sel darah lain normal)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Enzim yang defisiensi pada TTP dan terapi lini pertamanya",
+   "belakang": "Defisiensi ADAMTS13 (protease pemecah vWF); terapi lini pertama: therapeutic plasma exchange harian"
+  },
+  {
+   "depan": "Ciri khas ITP pada pemeriksaan fisik dan lab",
+   "belakang": "Tanpa hepatosplenomegali/limfadenopati; trombosit ↓ terisolasi, sel darah lain & sumsum tulang normal"
+  }
+ ],
+ "istilah": [
+  "itp",
+  "adamts13"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "Catatan QC: soal #121 bertanda QC heuristik otomatis, tetapi kunci C (ITP) identik dengan #116 dan benar secara medis."
+ ],
+ "visual": [
+  {
+   "id": "trom-pohon",
+   "tipe": "spec",
+   "file": "content/visual/trom-pohon.json"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "investigasi-lab-reaksi-transfusi",
+ "judul": "Langkah darurat dan investigasi laboratorium reaksi transfusi",
+ "slides": [
+  38,
+  39,
+  40,
+  41,
+  42,
+  43
+ ],
+ "soal": [],
+ "pemicu": "Begitu pasien dicurigai mengalami reaksi transfusi, apa satu tindakan pertama yang tidak boleh ditunda sedetik pun, dan tiga pemeriksaan cepat apa yang langsung dikerjakan bank darah?",
+ "dariNol": "Penanganan kecurigaan reaksi transfusi selalu dimulai dari satu tindakan mutlak (slide 38, ⚠️ dibaca dari gambar): **STOP TRANSFUSI SEGERA!** (pertahankan jalur IV dengan salin normal), lalu lakukan **Assess** (nilai klinis & ABC), **Check** (cocokkan gelang identitas pasien dengan label kantong darah), **Inspect** (cek visual kantong: keruh, gumpalan, warna abnormal), dan **Talk** (tenangkan pasien).",
+ "standar": "{{img:s38c}}\n### Tiga Pemeriksaan Laboratorium Wajib pada Sampel Pascareaksi (Slide 39–43)\n{{img:s42c}}\n1. ***Clerical check*** (slide 39): periksa seluruh berkas (identitas pasien, formulir permintaan darah, laporan kompatibilitas, label kantong) untuk memastikan darah yang benar diberikan ke pasien yang benar.\n2. **Pemeriksaan visual plasma pre- vs post-transfusi (sampel EDTA, slide 40)**:\n   - Warna **pink atau merah** pada plasma post-transfusi = adanya **hemoglobin bebas** (bukti **hemolisis intravaskular**).\n   - Warna **kuning** pada sampel **6–8 jam pascatransfusi** = peningkatan **bilirubin**.\n3. **DAT / *Direct Coombs Test* (pre- dan post-transfusi, slide 41)**:\n   - **DAT positif** menandakan antibodi resipien telah melapisi permukaan eritrosit donor (*in vivo sensitization*). *(Catatan: bila seluruh sel donor sudah hancur/lisis total, DAT bisa tampak negatif!)*\n4. **Pemeriksaan lanjutan** (slide 41, 43): **urin pascatransfusi** (hemoglobinuria), haptoglobin, bilirubin, **ulang golongan ABO/Rh** (singkirkan *clerical error*), skrining antibodi baru, dan **crossmatch ulang**.\n",
+ "ringkas": [
+  "Langkah pertama wajib pada kecurigaan reaksi transfusi: **STOP transfusi segera!**",
+  "3 cek utama sampel pascareaksi: (1) ***Clerical check***, (2) **Visual plasma EDTA** (pink/merah = Hb bebas; kuning 6–8 jam = bilirubin ↑), (3) **DAT (pre & post)**.",
+  "Lanjutkan dengan cek urin (hemoglobinuria), haptoglobin, ulang ABO/Rh, skrining antibodi, dan crossmatch ulang."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa arti plasma pascatransfusi berwarna pink/merah dibandingkan berwarna kuning 6–8 jam setelah transfusi?",
+   "jawab": "Pink/merah menunjukkan adanya hemoglobin bebas akibat hemolisis intravaskular; kuning setelah 6–8 jam menunjukkan peningkatan bilirubin."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "3 pemeriksaan utama bank darah pada sampel pascareaksi",
+   "belakang": "Clerical check (identitas/label), Visual check plasma (hemolisis), dan DAT/Direct Coombs (pre & post)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "pra-transfusi",
+  "serologi-dasar#aglutinasi"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

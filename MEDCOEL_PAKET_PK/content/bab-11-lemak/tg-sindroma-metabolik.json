@@ -1,0 +1,76 @@
+{
+ "id": "tg-sindroma-metabolik",
+ "judul": "Trigliserida, Sindroma Metabolik (IDF 2005), dan hipertrigliseridemia",
+ "slides": [
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62
+ ],
+ "soal": [],
+ "pemicu": "Apa saja 5 kriteria Sindroma Metabolik (IDF 2005), dan mengapa trigliserida tinggi kini dianggap ikut mendorong aterosklerosis selain pankreatitis akut?",
+ "dariNol": "Dahulu trigliserida (TG) hanya dikaitkan dengan risiko **pankreatitis akut**, namun kini terbukti berperan langsung dalam **aterosklerosis** melalui 4 mekanisme (slide 56): (1) mengganggu transpor oksigen ke jaringan, (2) memacu agregasi trombosit, (3) merangsang pembentukan mikrotrombus, dan (4) **menurunkan kadar HDL**.",
+ "standar": "{{img:s58c}}\n### Kriteria Sindroma Metabolik (IDF 2005, ≥ 3 Kriteria) & Evaluasinya (Slide 59–62)\n{{tabel:0}}\n- **Penyebab hipertrigliseridemia primer** (slide 61): *familial combined hyperlipidemia*, *familial hypertriglyceridemia*, Tipe III, dan kilomikronemia (defisiensi LPL atau defisiensi Apo C-II).\n- **Penyebab hipertrigliseridemia sekunder** (slide 62): resistensi insulin, DM, sindroma metabolik, alkohol, asupan karbohidrat berlebih, sindroma nefrotik, hipotiroidisme, dan obat (beta-blocker, imunosupresan, protease inhibitor, estrogen, isotretinoin).\n",
+ "ringkas": [
+  "**Sindroma metabolik (IDF 2005, ≥3 kriteria)**: lingkar perut >90 cm (L) / >80 cm (P), TG >150, HDL <40 (L) / <50 (P), TD >130/85, glukosa puasa >100 mg/dL.",
+  "Penanda *small-dense LDL* pada sindroma metabolik: **rasio LDL / ApoB < 1,2**."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Lima kriteria Sindroma Metabolik (IDF 2005) dan parameter evaluasinya (slide 59–60)",
+   "kolom": [
+    "Kriteria IDF 2005 (≥3 kriteria)",
+    "Ambang Batas",
+    "Parameter Evaluasi Laboratorium MetS"
+   ],
+   "baris": [
+    [
+     "**Obesitas sentral**",
+     "Lingkar perut **> 90 cm (L)**, **> 80 cm (P)**",
+     "**Dislipidemia aterogenik**: TG puasa ↑, Apo B ↑, *remnant* ↑, **sd-LDL ↑ (rasio LDL/ApoB < 1,2)**"
+    ],
+    [
+     "**Trigliserida**",
+     "**> 150 mg/dL**",
+     "**Resistensi insulin**: hiperinsulinemia, hiperglikemia"
+    ],
+    [
+     "**HDL-C**",
+     "**< 40 mg/dL (L)**; **< 50 mg/dL (P)**",
+     "**Status protrombotik / proinflamasi**: **fibrinogen ↑, adiponektin ↓, hs-CRP ↑**"
+    ],
+    [
+     "**Tekanan darah**",
+     "**> 130/85 mmHg**",
+     "—"
+    ],
+    [
+     "**Glukosa puasa**",
+     "**> 100 mg/dL**",
+     "—"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana menghitung perkiraan keberadaan small-dense LDL dari hasil LDL dan Apo B?",
+   "jawab": "Jika rasio LDL / Apo B < 1,2, berarti jumlah partikel Apo B relatif lebih banyak dibanding massa kolesterol LDL-nya, menandakan dominasi partikel *small-dense LDL*."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "5 kriteria Sindroma Metabolik (IDF 2005)",
+   "belakang": "Lingkar perut >90(L)/>80(P) cm, TG >150, HDL <40(L)/<50(P), TD >130/85, glukosa puasa >100 mg/dL"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

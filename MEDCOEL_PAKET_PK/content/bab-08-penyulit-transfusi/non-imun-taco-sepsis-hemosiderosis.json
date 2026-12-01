@@ -1,0 +1,66 @@
+{
+ "id": "non-imun-taco-sepsis-hemosiderosis",
+ "judul": "Reaksi Non-Imun (Akut & Lambat): Sepsis Bakteri, TACO vs TRALI, Iron Overload, dan IMLTD",
+ "slides": [
+  30,
+  31,
+  32,
+  33,
+  35,
+  36
+ ],
+ "soal": [
+  135,
+  146,
+  148,
+  149,
+  150
+ ],
+ "pemicu": "Bagaimana membedakan sesak napas akibat TRALI dari TACO (oversirkulasi), dan mengapa pasien talasemia yang rutin transfusi membutuhkan *iron chelating agent*?",
+ "dariNol": "Reaksi transfusi **non-imun** tidak disebabkan oleh reaksi antigen-antibodi, melainkan oleh kontaminasi kuman, kelebihan volume cairan, penumpukan besi, atau penularan infeksi (slide 30–36).",
+ "standar": "### 1. Reaksi Non-Imun Akut (Slide 30–33)\n- **Kontaminasi bakteri (sepsis)**: lebih sering dan lebih parah pada **transfusi trombosit** (karena trombosit disimpan pada **suhu kamar** → kuman Gram positif ***Staphylococcus / Streptococcus***), sedangkan pada **PRC** (suhu dingin) → ***Yersinia, Enterobacter***. Terapi: antibiotik spektrum luas. Pencegahan utama reaksi non-imun: **melakukan proses kendali mutu (*quality control*) ketat pada komponen darah** (skrining, aseptik flebotomi, penyimpanan suhu tepat).\n- **TACO (*Transfusion-Associated Circulatory Overload* / Oversirkulasi)**: gagal jantung akut onset cepat (≤12 jam) akibat volume transfusi besar atau laju infus terlalu cepat pada **bayi prematur/neonatus, lansia, gagal jantung, atau gangguan ginjal**. Profilaksis: **laju infus lambat** dan volume transfusi rendah.\n{{img:s33c}}\n### 2. Reaksi Non-Imun Lambat (Slide 35–36)\n- **Transfusion-Induced Hemosiderosis (*Iron Overload* / Akumulasi Fe)**: terjadi pada pasien yang menerima transfusi berulang (misalnya **talasemia**). Setiap **1 unit PRC mengandung 250 mg Fe**. Kelebihan besi menumpuk di makrofag **hepar, jantung, dan kelenjar endokrin** hingga memicu gagal organ. Pencegahan & terapi: **pemberian *iron chelating agent*** (seperti deferoksamin atau deferasiroks).\n- **IMLTD** (Infeksi Menular Lewat Transfusi Darah): **Hepatitis B, Hepatitis C, HIV**, infeksi endemik (**Malaria, CMV, Toxoplasma, Sifilis**), dan *emerging infection* (**Dengue**).\n{{kotak:0}}\n{{viz:reaksi-taco-trali}}\n",
+ "ringkas": [
+  "Reaksi **non-imun akut**: **kontaminasi bakteri** (trombosit → *Staph/Strep*; PRC → *Yersinia/Enterobacter*) dan **oversirkulasi (TACO)**; cegah lewat **kendali mutu komponen darah**.",
+  "**TRALI** (≤6 jam, hipotensi, EF normal, tak respons diuretik) vs **TACO** (≤12 jam, hipertensi/BNP ↑, EF rendah, **sangat respons diuretik**).",
+  "Reaksi **non-imun lambat**: **akumulasi Fe / hemosiderosis** (1 PRC = 250 mg Fe, mis. pada **talasemia** → cegah/terapi dengan ***chelating agent***) dan **IMLTD**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Lima soal tabulasi** (#135, #146, #148, #149, #150) langsung menguji bagian ini! (1) **Penyebab reaksi transfusi non-imun** = **Penumpukan Fe pada talasemia** (#135) dan **Oversirkulasi / TACO** (#148). (2) **Pencegahan reaksi non-imun** (#146) = **Melakukan proses kendali mutu pada komponen darah**. (3) **Tujuan pemberian *chelating agent*** (#149, #150) = mencegah **Akumulasi Fe** (*iron overload*)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana membedakan TRALI dari TACO melalui hasil BNP, ekokardiografi, dan respons terhadap diuretik?",
+   "jawab": "TRALI: EF normal, leukopenia/neutropenia, dan tidak membaik dengan diuretik. TACO: BNP meningkat, EF rendah, dan sangat responsif terhadap diuretik."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Kandungan besi per unit PRC dan terapinya",
+   "belakang": "1 unit PRC = 250 mg Fe; terapi/pencegahan akumulasi Fe: iron chelating agent"
+  },
+  {
+   "depan": "Kuman kontaminan khas pada trombosit vs PRC",
+   "belakang": "Trombosit (suhu kamar): Gram (+) Staph/Strep. PRC (suhu dingin): Yersinia, Enterobacter"
+  }
+ ],
+ "istilah": [
+  "taco",
+  "hemosiderosis"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "Catatan QC: soal #135 dan #146 bertanda QC heuristik otomatis, namun kuncinya sesuai persis dengan klasifikasi slide 30–35."
+ ],
+ "visual": [
+  {
+   "id": "reaksi-taco-trali",
+   "tipe": "spec",
+   "file": "content/visual/reaksi-taco-trali.json"
+  }
+ ]
+}

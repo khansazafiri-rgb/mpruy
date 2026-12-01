@@ -1,0 +1,44 @@
+{
+ "id": "ssc-tiroid-ringkasan",
+ "judul": "Systemic Sclerosis (SSc), penyakit tiroid autoimun, dan ringkasan panel autoimun",
+ "slides": [
+  48,
+  49,
+  50,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57
+ ],
+ "soal": [],
+ "pemicu": "Apa tiga ciri patogenesis Systemic Sclerosis (SSc), bagaimana membedakan Hashimoto's thyroiditis vs Graves' disease dari TSH, fT4, dan autoantibodinya?",
+ "dariNol": "### 1. *Systemic Sclerosis* / Skleroderma (SSc, Slide 48–50)",
+ "standar": "Ditandai **3 *hallmark* patogenesis**: (1) vaskulopati pembuluh kecil, (2) produksi autoantibodi, dan (3) disfungsi fibroblas dengan deposisi matriks ekstraseluler berlebih (penebalan kulit & fibrosis organ dalam). Subtipe: *limited cutaneous*, *diffuse cutaneous*, dan SSc tanpa keterlibatan kulit. Klasifikasi **ACR/EULAR 2013**: definitif SSc bila **skor total ≥ 9**.\n### 2. Penyakit Tiroid Autoimun (Slide 52–56)\n| Penyakit | Fenotipe | TSH | Free T4 (fT4) | Autoantibodi Pembeda |\n|---|---|---|---|---|\n| **Tiroiditis Hashimoto** (≤10% populasi, destruksi sel tiroid) | Hipotiroidisme | Normal atau **↑** | **↓** | **Anti-TPO (90% pasien)** dan Anti-Tiroglobulin (Tg) |\n| ***Graves–Basedow Disease*** (stimulasi reseptor TSH) | Hipertiroidisme (+ goiter, oftalmopati, miksedema pretibial) | **↓** atau tidak terdeteksi | **↑** | **TRAb (pembeda khas)**; Anti-TPO & Anti-Tg dapat ikut (+) |\n### 3. Ringkasan Cepat Panel Laboratorium Autoimun (Slide 57)\n- **RA**: RF, ACPA, CRP, ESR (ACR-EULAR 2010 ≥ 6).\n- **APS**: LAC, aCL, aβ2GPI (positif persisten 2× ≥ 12 minggu).\n- **ANA**: IIF (pola & titer) → konfirmasi *solid-phase* (ELISA, CLIA, *line blot*).\n- **SLE**: ANA *entry*, anti-dsDNA, anti-Sm, anti-Ro/La, komplemen.\n- **SSc**: kriteria ACR/EULAR 2013 (skor ≥ 9), pola sentromer/anti-Scl-70.\n- **Tiroid autoimun**: TSH, fT4, anti-TPO (Hashimoto) vs TRAb (*Graves'*).\n{{viz:oto-peta}}\n",
+ "ringkas": [
+  "**SSc** = skor ACR/EULAR 2013 **≥ 9**; **Hashimoto** = TSH ↑, fT4 ↓, **anti-TPO (90%)**; ***Graves'*** = TSH ↓, fT4 ↑, **TRAb (+)**."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan tiga hallmark patogenesis Systemic Sclerosis (SSc) dan batas skor definitif menurut kriteria ACR/EULAR 2013!",
+   "jawab": "Tiga hallmark: vaskulopati pembuluh kecil, produksi autoantibodi, dan disfungsi fibroblas (deposisi matriks ekstraseluler); skor definitif ACR/EULAR 2013 adalah ≥ 9."
+  }
+ ],
+ "flashcard": [],
+ "istilah": [],
+ "tautan": [
+  "tiroid"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "oto-peta",
+   "tipe": "spec",
+   "file": "content/visual/oto-peta.json"
+  }
+ ]
+}

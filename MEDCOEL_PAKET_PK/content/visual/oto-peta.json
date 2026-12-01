@@ -1,0 +1,49 @@
+{
+ "id": "oto-peta",
+ "jenis": "zona",
+ "judul": "Penyakit otoimun dan penanda serologinya",
+ "caption": "Ketuk untuk melihat penanda yang paling sering dipakai pada tiap penyakit.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Pasangan penyakit–penanda dirangkum dari bab; Anti-Scl-70 dan antisentromer dari textbook.",
+ "cek": [
+  "Anti-dsDNA",
+  "ACPA",
+  "SLE"
+ ],
+ "zona": [
+  {
+   "t": "RA",
+   "sub": "Artritis reumatoid",
+   "nada": "info",
+   "butir": [
+    "**RF** dan **ACPA/anti-CCP** (lebih spesifik)."
+   ]
+  },
+  {
+   "t": "SLE",
+   "sub": "Lupus",
+   "nada": "bad",
+   "butir": [
+    "**ANA** (sensitif), **Anti-dsDNA** dan **Anti-Sm** (spesifik)."
+   ]
+  },
+  {
+   "t": "SSc",
+   "sub": "Skleroderma",
+   "nada": "warn",
+   "butir": [
+    "**Anti-Scl-70** (difus) dan **antisentromer** (terbatas)."
+   ]
+  },
+  {
+   "t": "APS",
+   "sub": "Antiphospholipid",
+   "nada": "neutral",
+   "butir": [
+    "**Lupus antikoagulan, anti-kardiolipin, anti-β2-glikoprotein I**."
+   ]
+  }
+ ]
+}

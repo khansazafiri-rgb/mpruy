@@ -1,0 +1,62 @@
+{
+ "id": "dengue-spesifik-serologi-pcr",
+ "judul": "Diagnosis spesifik Dengue: isolasi virus, HI, Capture ELISA, Rapid Test (NS1/IgM/IgG), dan RT-PCR",
+ "slides": [
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "soal": [
+  400,
+  401,
+  403,
+  408
+ ],
+ "pemicu": "Apa saja uji spesifik untuk mendeteksi virus Dengue, mengapa uji HI membutuhkan sepasang serum, dan bagaimana membaca kombinasi hasil NS1, IgM, serta IgG pada infeksi primer vs sekunder?",
+ "dariNol": "Pemeriksaan laboratorium **spesifik** infeksi virus Dengue meliputi **isolasi virus (kultur)**, **deteksi RNA (RT-PCR)**, serta **serologi (HI, ELISA IgM/IgG, dan Rapid Test/ICT NS1, IgM, IgG, IgA)** — **BUKAN \"CRP Dengue\"** (CRP hanyalah penanda inflamasi non-spesifik; slide 9, 18–34).",
+ "standar": "### 1. Isolasi Virus & Uji HI (Slide 18–20)\n- **Isolasi virus (diagnosis pasti)**: kultur sel AP/61, C6/36, TRA-284-SF dari spesimen dini (≤ 5 hari demam, kirim pada −70°C), identifikasi dengan DFA/IFA; terbatas karena teknik kompleks dan hasil lama (2–3 minggu).\n- **Uji HI (*Haemagglutination Inhibition*)**: ***gold standard* WHO** untuk serologi dengue dan baik untuk sero-epidemiologi karena antibodi HI bertahan bertahun-tahun. Membutuhkan **sepasang serum (*paired sera*)**: serum fase akut (hari ke-3–5) dan konvalesen (hari ke-10–12). Diagnosis ditegakkan bila **titer konvalesen meningkat ≥ 4× titer akut** (primer < 1/1280; sekunder > 1/2560).\n### 2. Respon Imun, Capture ELISA & Rapid Test / ICT (Slide 21–31)\n{{img:s21c}}\n- **Dengue Blot / Dengue Stick**: ELISA indirek/*capture* pada kertas nitroselulosa (positif = titik biru-ungu).\n- **Capture ELISA (paling banyak dipakai di lab)**: sensitivitas serum akut 78% (vs HI 53%), serum berpasangan 97%; Dengue Duo ELISA (Panbio) mendeteksi IgM & IgG sekaligus dari serum tunggal (rasio **IgM > 1,1** = infeksi baru; **IgG > 2,2** = dugaan infeksi sekunder aktif; slide 24–25).\n- **Imunokromatografi / Rapid Test (ICT)**: gabungan *Capture ELISA* + kromatografi, cepat (**5–15 menit**), memakai serum tunggal untuk **IgM, IgG**, maupun paket **triple dengue (NS1 + IgM + IgG)** dengan antigen rekombinan DEN-1, 2, 3, 4 berlabel *colloidal gold* (slide 26–29).\n| IgG | IgM | Interpretasi Kombinasi ICT / ELISA (Slide 30) |\n|---|---|---|\n| **POS** | **POS** | **Dengue Sekunder** |\n| **NEG** | **POS** | **Dengue Primer** |\n| **POS** | **NEG** | **Dugaan Dengue Sekunder** |\n| **NEG** | **NEG** | **Non-Dengue / Primer amat awal** → ulang setelah 4–7 hari |\n{{img:s31c}}\n### 3. Deteksi RNA Virus: RT-PCR (Slide 32–34)\n- **RT-PCR / *nested* PCR** mengamplifikasi cDNA virus melalui 3 tahap (**denaturasi → *annealing* primer → *primer extension***, akumulasi ~2ⁿ) dan mampu **menentukan serotipe virus dengue** (DEN-1 = 482 bp, DEN-2 = 119 bp, DEN-3 = 290 bp, DEN-4 = 389 bp; slide 34).\n{{kotak:0}}\n",
+ "ringkas": [
+  "Uji spesifik Dengue: **NS1**, **ELISA/ICT IgM & IgG**, **HI** (*paired sera*, naik ≥4×), **RT-PCR** (serotyping), dan **isolasi virus** (**BUKAN CRP Dengue**).",
+  "Interpretasi ICT Dengue: **IgM(+)/IgG(−)** = primer; **IgM(+)/IgG(+)** = sekunder; **IgM(−)/IgG(−)** = non-dengue/terlalu dini (ulang 4–7 hari)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Empat soal dari bagian ini: (1) **Uji laboratorium untuk mendeteksi virus Dengue, KECUALI** (#400, #403, #408) = **CRP Dengue** (uji spesifik yang benar adalah NS1, ELISA IgM/IgG, dan HI; catatan QC: di #400/#403 opsi NS1 salah ketik menjadi \"HS1\"). (2) **Soal #401 (sebab-akibat)**: *HI butuh sepasang serum akut dan konvalesen* (**Benar**, untuk melihat kenaikan titer ≥4×) SEBAB *serum akut dipakai anti-dengue NS1, IgM, dan IgG* (**Benar**, namun bukan alasan teknis mengapa HI butuh serum berpasangan) → **B (Benar–Benar–Tidak berhubungan)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pada infeksi dengue sekunder kadar IgG melonjak sangat tinggi jauh lebih cepat dibanding IgM?",
+   "jawab": "Karena sel memori B dari infeksi serotipe sebelumnya segera teraktivasi (*anamnestic response*) sehingga memproduksi IgG dalam jumlah besar sejak fase akut awal."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Interpretasi kombinasi rapid test Dengue: IgM(+) IgG(−) vs IgM(+) IgG(+)",
+   "belakang": "IgM(+) IgG(−) = Dengue Primer; IgM(+) IgG(+) = Dengue Sekunder"
+  }
+ ],
+ "istilah": [
+  "hi-dengue"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,58 @@
+{
+ "id": "abo-banding",
+ "jenis": "banding",
+ "judul": "Sistem ABO: antigen di eritrosit, antibodi di serum",
+ "caption": "Antibodi alamiah di serum selalu melawan antigen yang tidak dimiliki eritrosit. Karena itu forward dan reverse grouping harus cocok.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "",
+ "cek": [
+  "anti-A",
+  "anti-B",
+  "antigen"
+ ],
+ "baris": [
+  "Antigen di eritrosit",
+  "Antibodi di serum",
+  "Bereaksi dengan antiserum (forward)"
+ ],
+ "panel": [
+  {
+   "judul": "Golongan A",
+   "nada": "info",
+   "nilai": [
+    "A",
+    "Anti-B",
+    "Anti-A: aglutinasi"
+   ]
+  },
+  {
+   "judul": "Golongan B",
+   "nada": "warn",
+   "nilai": [
+    "B",
+    "Anti-A",
+    "Anti-B: aglutinasi"
+   ]
+  },
+  {
+   "judul": "Golongan AB",
+   "nada": "good",
+   "nilai": [
+    "A dan B",
+    "Tidak ada",
+    "Anti-A dan anti-B: aglutinasi"
+   ]
+  },
+  {
+   "judul": "Golongan O",
+   "nada": "neutral",
+   "nilai": [
+    "Tidak ada (antigen H)",
+    "Anti-A dan anti-B",
+    "Tidak ada aglutinasi"
+   ]
+  }
+ ]
+}

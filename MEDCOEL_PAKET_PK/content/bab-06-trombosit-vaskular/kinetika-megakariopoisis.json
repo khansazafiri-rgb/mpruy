@@ -1,0 +1,87 @@
+{
+ "id": "kinetika-megakariopoisis",
+ "judul": "Kinetika trombosit, megakariopoisis, regulasi TPO, P-LCR, dan antikoagulan K-EDTA",
+ "slides": [
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "soal": [
+  107,
+  109,
+  111,
+  112,
+  117
+ ],
+ "pemicu": "Bagaimana tubuh secara otomatis tahu kapan harus memacu produksi trombosit di sumsum tulang saat jumlah trombosit darah turun, dan parameter apa di hematology analyzer yang menunjukkan proporsi trombosit berukuran besar?",
+ "dariNol": "**Trombosit (platelet)** bukanlah sel utuh, melainkan **fragmen sitoplasma megakariosit** (ukuran 2–4 µm, tidak berinti; megakariosit sendiri berukuran 30–160 µm dengan inti berlobus, slide 3, 8). Megakariosit berasal dari sel induk pluripoten di sumsum tulang melalui tahap proliferasi progenitor → **poliploidisasi (endoreduplikasi inti)** → maturasi sitoplasma → pelepasan trombosit (slide 7–16).",
+ "standar": "- **Laju produksi**: ± 1 × 10¹¹ trombosit/hari (jika 1 megakariosit menghasilkan ~1000 trombosit, dibutuhkan ± 1 × 10⁸ megakariosit baru per hari).\n- **Masa hidup sirkulasi**: **8–10 hari** pada jumlah trombosit normal.\n- **Nilai rujukan jumlah trombosit**: **150.000–400.000 /µL** (slide 3).\n{{img:s12c}}\n### Peran Endotel & Lima Tahap Respons Hemostasis Normal (Slide 4–5)\nEndotel pembuluh darah mengandung matriks jaringan ikat **kolagen dan elastin** yang mengatur permeabilitas dinding pembuluh darah sekaligus menjadi pemicu utama trombosis bila pembuluh darah cedera. Urutan 5 tahap respons terhadap jejas vaskular: (1) **vasokonstriksi**, (2) **pembentukan sumbat trombosit (*platelet plug*)**, (3) **pembentukan bekuan darah (koagulasi/fibrin)**, (4) pertumbuhan jaringan fibrosa penutup permanen, dan (5) **fibrinolisis** untuk menyingkirkan kelebihan materi hemostatik.\n### Regulasi Produksi Trombosit oleh Trombopoietin (TPO) (Slide 17)\n{{rantai:0}}\n### Antikoagulan K-EDTA dan Indeks Trombosit P-LCR\n- **Antikoagulan terbaik untuk pemeriksaan Hematology Analyzer**: **K-EDTA** (terutama K₂-EDTA/K₃-EDTA, lebih mudah larut daripada Na-EDTA dan menjaga morfologi sel darah dengan baik).\n- **P-LCR (*Platelet Large Cell Ratio*)**: parameter indeks trombosit yang menunjukkan **proporsi (%) trombosit berukuran besar (>12 fL)** terhadap total trombosit. Penentu utama peningkatan P-LCR adalah keberadaan ***giant thrombocyte*** (trombosit raksasa, misalnya pada destruksi perifer atau kelainan herediter).\n{{kotak:0}}\n",
+ "ringkas": [
+  "Trombosit = fragmen sitoplasma megakariosit (anuklear, 2–4 µm), hidup **8–10 hari**, normal **150.000–400.000/µL**.",
+  "**TPO** disintesis konstan oleh **hati & ginjal**; hanya **TPO bebas** yang memicu produksi trombosit (trombosit ↓ → TPO bebas ↑ → produksi ↑).",
+  "Antikoagulan terbaik untuk hematology analyzer = **K-EDTA**; proporsi trombosit besar = **P-LCR** (ditentukan oleh ***giant thrombocyte***)."
+ ],
+ "rantai": [
+  {
+   "langkah": "**Hati dan ginjal** memproduksi **Trombopoietin (TPO)** dengan kecepatan **konstan (statis)**",
+   "kenapa": "Jumlah total produksi TPO tidak berubah-ubah"
+  },
+  {
+   "langkah": "TPO yang beredar diikat oleh megakariosit dan trombosit sirkulasi",
+   "kenapa": "Hanya **TPO bebas** yang mampu menstimulasi produksi trombosit baru"
+  },
+  {
+   "langkah": "Bila jumlah trombosit **meningkat (↑)** → lebih banyak TPO terikat → **TPO bebas ↓**",
+   "kenapa": "Produksi trombosit di sumsum tulang **menurun (↓)**"
+  },
+  {
+   "langkah": "Bila jumlah trombosit **menurun (↓)** → sedikit TPO terikat → **TPO bebas ↑**",
+   "kenapa": "Produksi trombosit di sumsum tulang **meningkat (↑)**"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Lima soal dari bagian ini: (1) **Antikoagulan terbaik untuk hematology analyzer** (#109, #111) = **K-EDTA**. (2) **Proporsi trombosit berukuran besar** diketahui dari (#107, #112) = **P-LCR**. (3) **Penentu P-LCR** (#117) = **Giant thrombocyte**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa produksi trombosit meningkat saat trombositopenia padahal sintesis TPO oleh hati dan ginjal bersifat konstan?",
+   "jawab": "Karena dengan jumlah trombosit sirkulasi yang lebih sedikit, TPO yang terikat menjadi lebih sedikit sehingga kadar TPO bebas meningkat dan merangsang megakariosit di sumsum tulang."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Masa hidup dan nilai rujukan trombosit (slide 3)",
+   "belakang": "Masa hidup 8–10 hari; normal 150.000–400.000/µL"
+  },
+  {
+   "depan": "Parameter proporsi trombosit besar dan penentunya",
+   "belakang": "P-LCR (Platelet Large Cell Ratio), ditentukan oleh giant thrombocyte"
+  }
+ ],
+ "istilah": [
+  "tpo",
+  "p-lcr"
+ ],
+ "tautan": [
+  "hemopoisis-darah-tepi#impedansi-histogram"
+ ],
+ "perluDicek": [
+  "⚠️ Detail K-EDTA (#109, #111) dan P-LCR / giant thrombocyte (#107, #112, #117) berasal dari soal tabulasi/textbook (tidak tertulis eksplisit di slide bab 5). Slide 8–16 berisi tabel karakteristik megakariosit dan ilustrasi tahapan megakariopoisis (`⚠️ dibaca dari gambar`)."
+ ],
+ "visual": []
+}

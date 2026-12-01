@@ -1,0 +1,58 @@
+{
+ "id": "pencernaan-cairan-steril-analitik",
+ "judul": "Spesimen Feses, Cairan Tubuh Steril (CSS, Pleura, Lokea) & Alur Analitik",
+ "slides": [
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana prosedur pengambilan, pembagian tabung, volume minimal, dan suhu simpan spesimen feses, CSS, cairan pleura, serta lokea sebelum masuk ke alur analitik mikrobiologi?",
+ "dariNol": "Spesimen cairan tubuh steril seperti CSS dan cairan pleura adalah sampel bernilai tinggi (*precious specimen*) yang diambil secara invasif oleh klinisi berpengalaman; kesalahan suhu simpan (misalnya memasukkan CSS bakteri ke kulkas) dapat menggagalkan diagnosis meningitis.",
+ "standar": "\n### Spesimen Saluran Pencernaan\n\n| Jenis Spesimen | Prosedur & Volume | Batas Waktu & Suhu |\n| :--- | :--- | :--- |\n| ***Fresh stool* (lebih dianjurkan)** | Minimal **5–10 gram** feses segar di pot steril bersih | **<2 jam** pada suhu ruang, atau **≤24 jam** pada **4–8°C** |\n| **Swab rektum** | Masukkan ujung swab **3 cm** ke dalam lubang anus, putar perlahan, tarik keluar, masukkan ke **media Cary-Blair** | **≤24 jam** pada **25°C**, atau **≤48 jam** pada **4°C** |\n\n### Cairan Serebrospinal (CSS) & Cairan Pleura\n\n- **Cairan Serebrospinal (CSS)**:\n  - **Lokasi pungsi lumbal**: interspinosus **L3–L4** (dewasa) atau **L4–L5** (anak) secara aseptik; total volume **5–10 mL**.\n  - **Pembagian tabung**:\n    - *3 tabung*: **Tabung I** hitung sel, **Tabung II** pemeriksaan biokimia, **Tabung III** kultur mikrobiologi (paling kecil risiko kontaminasi kulit).\n    - *2 tabung*: **Tabung I** hitung sel & biokimia, **Tabung II** kultur.\n  - **Suhu & media**: dapat langsung diinokulasikan ke botol kultur darah aerob/anaerob. Bila tertunda, **inkubasi pada 37°C** untuk bakteri (jangan kulkas!), sedangkan untuk **virus simpan pada 4°C**.\n  - **Volume minimal CSS**: bakteri **1–5 mL**, jamur **5–10 mL**, *M. tuberculosis* **5–10 mL**, virus **1,5–2 mL**, molekular **1,5–2 mL**.\n- **Cairan Pleura**:\n  - Diambil secara aseptik oleh petugas kompeten; dapat langsung dimasukkan ke media botol kultur darah aerob, anaerob, dan jamur.\n  - **Volume minimal**: kultur aerob & anaerob **10 mL**, *M. tuberculosis* minimal **5 mL**, isolasi virus **1–3 mL**. Tanpa media transpor, kirim segera ke laboratorium.\n\n### Lokea & Endometritis Pascapersalinan\n\n- Pengambilan lokea dari vagina **kurang tepat** karena tingginya kontaminasi flora vagina.\n- Pada indikasi **metritis/endometritis pascapersalinan**, gunakan spekulum dan masukkan **kateter berlumen lebar** melewati *cervical os*, lalu masukkan swab melalui lumen kateter ke kavum uteri agar swab tidak menyentuh mukosa serviks.\n- **Patogen endometritis**: *Chlamydia trachomatis*, *Neisseria gonorrhoeae*, *Streptococcus agalactiae* (GBS), *Mycoplasma hominis*, *Mycobacterium tuberculosis*, virus, *Streptococcus zooepidemicus*, *Escherichia coli*, *Pseudomonas aeruginosa*, dan *Klebsiella pneumoniae*.\n\n### Alur Analitik Pemeriksaan Mikrobiologi\n\nSetelah spesimen lulus seleksi pra-analitik, tahap analitik berjalan berurutan:\n**Specimen collection → Microscopic (pewarnaan Gram/BTA) → Culture / isolation → Identification → Antibiotic Susceptibility Test (AST) → Result**.\nKultur konvensional umumnya membutuhkan waktu **1–5 hari**, sedangkan pendekatan **metagenomik / sekuensing 16S rRNA** dapat melengkapi deteksi patogen yang sulit tumbuh (*fastidious*) atau pada pasien yang sudah terlanjur mendapat antibiotik.\n\n\n",
+ "ringkas": [
+  "Utamakan fresh stool 5–10 g (<2 jam suhu ruang) atau swab rektum 3 cm di Cary-Blair; bagi CSS (L3–L4 dewasa, L4–L5 anak) ke 3 tabung dan inkubasi 37°C bila tertunda (4°C khusus virus); ambil cairan pleura 10 mL untuk kultur aerob/anaerob dan lokea uterus via kateter berlumen lebar."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana urutan pembagian 3 tabung CSS dan pada suhu berapa CSS disimpan bila pemeriksaan kultur bakteri tertunda?",
+   "jawab": "Tabung I untuk hitung sel, Tabung II untuk biokimia, Tabung III untuk kultur; bila pemeriksaan kultur bakteri tertunda, inkubasi CSS pada suhu 37°C (bukan kulkas; 4°C hanya untuk pemeriksaan virus)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Media transpor apakah yang digunakan untuk spesimen swab rektum, dan seberapa dalam swab dimasukkan?",
+   "belakang": "Media Cary-Blair; swab dimasukkan sedalam 3 cm dari lubang anus lalu diputar dan ditarik keluar."
+  }
+ ],
+ "istilah": [
+  "pembagian-tabung-css"
+ ],
+ "tautan": [
+  "sepsis",
+  "transudat-eksudat",
+  "urinalisis",
+  "tb-tifoid",
+  "tropik-infeksi",
+  "penyakit-kelamin"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

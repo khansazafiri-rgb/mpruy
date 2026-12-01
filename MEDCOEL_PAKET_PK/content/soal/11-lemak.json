@@ -1,0 +1,450 @@
+{
+ "bab": "lemak",
+ "judul": "Pemeriksaan Lab. Gangguan Lemak",
+ "jumlah": 15,
+ "soal": [
+  {
+   "id": "lemak-180",
+   "bab": "lemak",
+   "nomorAsli": 180,
+   "tipe": "1234",
+   "subtopik": "patokimia-lipoprotein-apoprotein",
+   "stem": "Apoprotein dari HDL yg diberikan pada kilomikron yang baru lahir:\n1) Apo C-II\n2) Apo C-I\n3) Apo E\n4) Apo B",
+   "opsi": {
+    "A": "1, 2, dan 3 benar",
+    "B": "1 dan 3 benar",
+    "C": "2 dan 4 benar",
+    "D": "Hanya 4 yang benar",
+    "E": "Semua benar (1, 2, 3, dan 4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "HDL mentransfer apoprotein Apo C-II (kofaktor lipoprotein lipase) dan Apo E (ligan reseptor hati) ke kilomikron nascent agar dapat dimetabolisme (1 dan 3 benar).",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#patokimia-lipoprotein-apoprotein",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "lemak-181",
+   "bab": "lemak",
+   "nomorAsli": 181,
+   "tipe": "1234",
+   "subtopik": "patokimia-lipoprotein-apoprotein",
+   "stem": "Apo B, ditemukan pada:\n1) Kilomikron\n2) VLDL\n3) HDL\n4) LDL",
+   "opsi": {
+    "A": "1, 2, dan 3 benar",
+    "B": "1 dan 3 benar",
+    "C": "2 dan 4 benar",
+    "D": "Hanya 4 yang benar",
+    "E": "Semua benar (1, 2, 3, dan 4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Apo B terdapat pada kilomikron (Apo B-48), VLDL, IDL, dan LDL (Apo B-100), tidak terdapat pada HDL (opsi paling tepat dari pilihan baku: 2 dan 4 benar untuk Apo B-100).",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#patokimia-lipoprotein-apoprotein",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Kunci C (2 dan 4) sesuai slide hal 48: apo B-100 mewakili LDL dan VLDL. Perlu diketahui kilomikron memuat apo B-48, sehingga pernyataan 1 secara biologis juga benar, tetapi tidak ada opsi '1, 2, 4'.",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Kunci C (2 dan 4) sesuai slide hal 48: apo B-100 mewakili LDL dan VLDL. Perlu diketahui kilomikron memuat apo B-48, sehingga pernyataan 1 secara biologis juga benar, tetapi tidak ada opsi '1, 2, 4'."
+  },
+  {
+   "id": "lemak-182",
+   "bab": "lemak",
+   "nomorAsli": 182,
+   "tipe": "mcq",
+   "subtopik": "dislipidemia-friedewald-fredrickson",
+   "stem": "Oval fat bodies berhubungan dengan:",
+   "opsi": {
+    "A": "Sindroma nefrotik",
+    "B": "Diabete mellitus",
+    "C": "Cedera Berat",
+    "D": "Benar semua",
+    "E": "Bukan salah satu di atas"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Oval fat bodies (sel epitel tubulus ginjal yang terisi tetesan lemak) merupakan temuan sedimen urin khas pada lipiduria akibat sindroma nefrotik.",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#dislipidemia-friedewald-fredrickson",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "lemak-183",
+   "bab": "lemak",
+   "nomorAsli": 183,
+   "tipe": "mcq",
+   "subtopik": "dislipidemia-friedewald-fredrickson",
+   "stem": "Penyakit yg tdk menyebabkan hipertrigliseridemia:",
+   "opsi": {
+    "A": "Diabetes melitus",
+    "B": "Obesitas",
+    "C": "Alkoholisme",
+    "D": "Gagal ginjal kronik",
+    "E": "Sindroma nefrotik"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Sindroma nefrotik secara klasik terutama menimbulkan hiperkolesterolemia berat (peningkatan LDL), sedangkan DM, obesitas, alkoholisme, dan GGK merupakan penyebab utama hipertrigliseridemia sekunder.",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#dislipidemia-friedewald-fredrickson",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Kunci E sesuai slide hal 47 (sindroma nefrotik tercantum pada dislipidemia sekunder HIPERKOLESTEROLEMIA, bukan hipertrigliseridemia). Namun slide hal 62 mencantumkan 'Nephrotic syndrome' pada daftar penyebab sekunder hipertrigliseridemia; slide dosen tidak konsisten.",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Kunci E sesuai slide hal 47 (sindroma nefrotik tercantum pada dislipidemia sekunder HIPERKOLESTEROLEMIA, bukan hipertrigliseridemia). Namun slide hal 62 mencantumkan 'Nephrotic syndrome' pada daftar penyebab sekunder hipertrigliseridemia; slide dosen tidak konsisten."
+  },
+  {
+   "id": "lemak-184",
+   "bab": "lemak",
+   "nomorAsli": 184,
+   "tipe": "mcq",
+   "subtopik": "hiperkolesterolemia-familial-terapi",
+   "stem": "Perempuan 56 tahun melakukukan pemeriksaan. Profil lipid dilakukan dan didapati trigliserida meningkat secara signifikan dari 355 mg/dL. Selain olahraga dan diet juga diberi obat untuk mencoba menurunkan trigliserida. Sebulan kemudian ia datang ke departemen gawat darurat dengan nyeri perut(?) yg intens, mual, dan muntah. Dari pemeriksaan positif nyeri tekan perut kanan atas. Dilakukan USG RUU. Obat yg kemungkinan diberikan 1 bulan yang lalu?",
+   "opsi": {
+    "A": "Colestipol",
+    "B": "Rosuvastatin",
+    "C": "Gemfibrozil",
+    "D": "Cholesthyramin",
+    "E": "Niacin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Gemfibrozil (golongan fibrat) adalah obat penurun trigliserida yang meningkatkan ekskresi kolesterol ke empedu sehingga memiliki efek samping khas berupa batu empedu (kolelitiasis/kolesistitis).",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#hiperkolesterolemia-familial-terapi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "lemak-185",
+   "bab": "lemak",
+   "nomorAsli": 185,
+   "tipe": "mcq",
+   "subtopik": "hiperkolesterolemia-familial-terapi",
+   "stem": "Seorang anak laki-laki berusia 4 tahun, memiliki kedua orang tua riwayat hyperkolesterolemia (300-400 mg/dL) sejak kecil. Profil lipid pasien kadar kolesterol 900 mg/dL. Bila pasien tumbuh dan menikah dengan gadis normal, berapa probabilitas anaknya mengalami hyperkolesterolemia?",
+   "opsi": {
+    "A": "1 banding 1",
+    "B": "1 banding 2",
+    "C": "1 banding 4",
+    "D": "1 banding 5",
+    "E": "Tidak dapat ditentukan"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kolesterol 900 mg/dL pada anak usia 4 tahun menandakan hiperkolesterolemia familial homozigot (autosomal dominan, AA); bila menikah dengan individu normal (aa), 100% (1 banding 1) anaknya akan mewarisi alel mutan (Aa).",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#hiperkolesterolemia-familial-terapi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "lemak-186",
+   "bab": "lemak",
+   "nomorAsli": 186,
+   "tipe": "mcq",
+   "subtopik": "hiperkolesterolemia-familial-terapi",
+   "stem": "Pasien 20 tahun. Keluarga nya ada riwayat hipercholesterolemia. Ada plak di kulit dekat tendon achilles. Pemeriksaan lab kolesterol 750 mg/mL. Yang rusak/hilang?",
+   "opsi": {
+    "A": "Jaringan perifer - reseptor LDL teroksidasi",
+    "B": "Hati - reseptor LDL",
+    "C": "Jaringan adiposa - reseptor sd-LDL",
+    "D": "Familiar Hipercolesterolemia tipe II - reseptop LDL",
+    "E": "Makrofag - scavenger reseptor"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Hiperkolesterolemia familial (xantoma tendon Achilles dan kolesterol sangat tinggi) disebabkan oleh defek atau berkurangnya jumlah reseptor LDL fungsional di hati.",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#hiperkolesterolemia-familial-terapi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "lemak-187",
+   "bab": "lemak",
+   "nomorAsli": 187,
+   "tipe": "mcq",
+   "subtopik": "dislipidemia-friedewald-fredrickson",
+   "stem": "Dislipidemia...",
+   "opsi": {
+    "A": "Total lipid > 250 mg/dL",
+    "B": "Total kolesterol < 250 mg/dL",
+    "C": "LDL > 130 mg/dL",
+    "D": "TG > 100 mg/dL",
+    "E": "HDL > 45 mg/dL"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Sesuai kriteria NCEP ATP III / PERKENI, kadar kolesterol LDL >130 mg/dL termasuk kategori dislipidemia (di atas batas optimal/mendekati tinggi), sedangkan HDL >45 mg/dL dan TG >100 mg/dL masih normal.",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#dislipidemia-friedewald-fredrickson",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "lemak-188",
+   "bab": "lemak",
+   "nomorAsli": 188,
+   "tipe": "mcq",
+   "subtopik": "hiperkolesterolemia-familial-terapi",
+   "stem": "Laki laki 45 thn dirawat di rs untum pengobatan infark miokard. Ayah dan paman dari ayahnya juga mengalami serangan jantung pada usia dini. Kolesterol meningkat, dan elektroforesis lipoprotein menunjukkan ratio tinggi abnormal dari LDL-HDL. Penjelasan yg mungkin?",
+   "opsi": {
+    "A": "Mutan HDL tdk merespon kadar kolesterol yg tinggi",
+    "B": "Protein mutan gua tdk merespon kadar kolesterol yg tinggi",
+    "C": "Kolesterol intraseluler meningkatkan jumlah res. LDL",
+    "D": "Reseptor LDL mutan kurang mendapat asupan kolesterol",
+    "E": "Mutan LDL tidak merespon kadar kolesterol yg tinggi"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Mutasi reseptor LDL menurunkan ambilan kolesterol LDL oleh sel hati sehingga kadar LDL plasma meningkat tajam dan memicu aterosklerosis serta infark miokard dini.",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#hiperkolesterolemia-familial-terapi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "lemak-189",
+   "bab": "lemak",
+   "nomorAsli": 189,
+   "tipe": "mcq",
+   "subtopik": "aterosklerosis-sdldl-oxldl-hdl",
+   "stem": "Yang termasuk teori terjadinya aterosklerosis",
+   "opsi": {
+    "A": "Teori degenerasi",
+    "B": "Teori keseimbangan energi positif dan negatif",
+    "C": "Teori kelarutan lemak",
+    "D": "Teori diferensiasi sel punca alamiah",
+    "E": "Teori radang kronis"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Aterosklerosis dipahami sebagai proses respons terhadap jejas endotel dan teori radang kronis (chronic inflammation) pada dinding tunika intima arteri.",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#aterosklerosis-sdldl-oxldl-hdl",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "lemak-190",
+   "bab": "lemak",
+   "nomorAsli": 190,
+   "tipe": "mcq",
+   "subtopik": "aterosklerosis-sdldl-oxldl-hdl",
+   "stem": "HDL memberi perlindungan terhadap aterosklerosis melalui beberapa mekanisme",
+   "opsi": {
+    "A": "Anti-thrombotic",
+    "B": "Semua benar",
+    "C": "Pro-vasodilatory",
+    "D": "Anti-inflammatory",
+    "E": "Anti-oxidant"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "HDL melindungi pembuluh darah dari aterosklerosis melalui transpor kolesterol balik serta efek antioksidan, antiinflamasi, antitrombotik, dan provazodilatasi (semua benar).",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#aterosklerosis-sdldl-oxldl-hdl",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "lemak-191",
+   "bab": "lemak",
+   "nomorAsli": 191,
+   "tipe": "mcq",
+   "subtopik": "biomarker-kardiovaskular-adiposa",
+   "stem": "Biomarker yang digunakan untuk menilai resiko kardiovaskuler",
+   "opsi": {
+    "A": "Marker stress oksidatif",
+    "B": "Marker inflamasi",
+    "C": "Marker terkait lipid",
+    "D": "Marker fungsi vaskuler",
+    "E": "Semua benar"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Penilaian risiko kardiovaskuler komprehensif mencakup biomarker terkait lipid (LDL/ApoB), inflamasi (hs-CRP), stres oksidatif, dan fungsi vaskuler (semua benar).",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#biomarker-kardiovaskular-adiposa",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "lemak-192",
+   "bab": "lemak",
+   "nomorAsli": 192,
+   "tipe": "mcq",
+   "subtopik": "aterosklerosis-sdldl-oxldl-hdl",
+   "stem": "Yang termasuk pada toeri terjadinya aterosklerosis adalah:",
+   "opsi": {
+    "A": "Teori degenerasi apoptotic",
+    "B": "Teori reseptor LDL dan LDL-teroksidasi",
+    "C": "Toeri diferensiasi stem cell",
+    "D": "Teori kelarutan lemak",
+    "E": "Teori keseimbangan energi positif dan energi negatif"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Modifikasi oksidatif LDL (LDL-teroksidasi) dan interaksi reseptor LDL/scavenger makrofag membentuk sel busa merupakan salah satu teori sentral patogenesis aterosklerosis.",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#aterosklerosis-sdldl-oxldl-hdl",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "lemak-193",
+   "bab": "lemak",
+   "nomorAsli": 193,
+   "tipe": "mcq",
+   "subtopik": "patokimia-lipoprotein-apoprotein",
+   "stem": "Urutan yang benar dari molekul yang hidrofobik ke hidrofilik pada makromolekul lipoprotein adalah sebagai berikut: Pilih salah satu:",
+   "opsi": {
+    "A": "Fatty acid - Gliserol - Phospholipid - Sphyingomyelin- Apoprotein.",
+    "B": "Trigliseride - Phospolipid - Chollesterol ester - Cholesterol - Apoprotein",
+    "C": "Trigliseride - Cholesterol - Cholesterol ester - Phospolipid - Apoprotein.",
+    "D": "Apoprotein - Phospholipid - Fatty acid - Cholesterol - Trigliseride",
+    "E": "Apoprotein - Cholesterol ester - Phospholipid - Cholesterol - Trigliseride"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "pembahasan": {
+    "benar": "Bagian inti lipoprotein paling hidrofobik berisi trigliserida dan kolesterol ester, sedangkan lapisan luar yang semakin hidrofilik tersusun atas kolesterol bebas, fosfolipid, dan apoprotein.",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#patokimia-lipoprotein-apoprotein",
+   "qcKunci": {
+    "hasil": "cek-slide",
+    "catatan": "Urutan hidrofobik→hidrofilik: secara biokimia ester kolesterol lebih hidrofobik daripada kolesterol bebas. Kunci C menaruh kolesterol sebelum ester kolesterol. Cek urutan di slide.",
+    "usulan": "C",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Urutan hidrofobik→hidrofilik: secara biokimia ester kolesterol lebih hidrofobik daripada kolesterol bebas. Kunci C menaruh kolesterol sebelum ester kolesterol. Cek urutan di slide. Usulan kunci: C."
+  },
+  {
+   "id": "lemak-194",
+   "bab": "lemak",
+   "nomorAsli": 194,
+   "tipe": "mcq",
+   "subtopik": "patokimia-lipoprotein-apoprotein",
+   "stem": "Pilihlah fraksi lipoprotein yang paling banyak mengangkut trigliserida endogen:",
+   "opsi": {
+    "A": "LDL",
+    "B": "HDL",
+    "C": "VLDL",
+    "D": "Kilomikron",
+    "E": "IDL"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "VLDL (Very Low-Density Lipoprotein) disintesis di hati untuk mengangkut trigliserida endogen ke jaringan perifer, sedangkan kilomikron mengangkut trigliserida eksogen dari makanan.",
+    "opsi": {}
+   },
+   "tautanBagian": "lemak#patokimia-lipoprotein-apoprotein",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 15,
+  "bertanda": 0,
+  "tanpaPilihan": 0
+ }
+}

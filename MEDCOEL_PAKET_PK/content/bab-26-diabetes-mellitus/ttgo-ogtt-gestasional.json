@@ -1,0 +1,81 @@
+{
+ "id": "ttgo-ogtt-gestasional",
+ "judul": "Tes Toleransi Glukosa Oral (TTGO / OGTT) dewasa, anak, dan kehamilan",
+ "slides": [
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57
+ ],
+ "soal": [
+  354
+ ],
+ "pemicu": "Apa syarat persiapan wajib pasien dewasa sebelum menjalani TTGO, dan berapa dosis beban glukosa untuk dewasa, anak, serta ibu hamil?",
+ "dariNol": "**OGTT / TTGO (*Oral Glucose Tolerance Test*)** mengukur kemampuan tubuh merespons beban glukosa oral (slide 49–57):",
+ "standar": "{{tabel:0}}\n### Syarat Persiapan TTGO Dewasa (Slide 52)\n1. Pasien dalam kondisi **rawat jalan (*ambulatory / outpatient*)** — tidak sedang tirah baring!\n2. Aktivitas fisik minimal saat pemeriksaan.\n3. **Tidak** mengonsumsi kopi, alkohol, rokok, kortikosteroid, diuretik, atau obat hipoglikemik oral.\n4. Tidak sedang stres berat, penyakit berat, atau gangguan absorpsi karbohidrat.\n5. **Diet karbohidrat cukup (>150 g/kkal per hari) selama 3 hari** sebelum tes.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Syarat TTGO dewasa**: ***ambulatory* (rawat jalan)**, diet karbohidrat >150/hari selama 3 hari, hindari rokok/kopi/alkohol/steroid/diuretik/stres.",
+  "Beban TTGO: **dewasa 75 g** (3×), **anak 1,75 g/kgBB** (3×), **ibu hamil 24–28 mgg = 100 g** (4×; GDM bila ≥2 nilai positif)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #354**: *\"Syarat pemeriksaan TTGO pada dewasa adalah...\"* → ***Ambulatory*** (rawat jalan / aktif, bukan tirah baring — sesuai slide 52 `outpatient`!)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan protokol TTGO Dewasa, Anak, dan Ibu Hamil (slide 51–56)",
+   "kolom": [
+    "Kelompok",
+    "Beban Glukosa (dalam 250–300 cc air)",
+    "Jadwal Pengambilan Darah",
+    "Nilai Ambang Khusus"
+   ],
+   "baris": [
+    [
+     "**Dewasa**",
+     "**75 gram**",
+     "3× (**Puasa, 1 jam, 2 jam**)",
+     "DM bila 2 jam **≥ 200 mg/dL**"
+    ],
+    [
+     "**Anak**",
+     "**1,75 gram / kgBB**",
+     "3× (Puasa, 1 jam, 2 jam)",
+     "—"
+    ],
+    [
+     "**Ibu Hamil (24–28 minggu)**",
+     "**100 gram**",
+     "4× (**Puasa, 1 jam, 2 jam, 3 jam**)",
+     "**GDM bila ≥ 2 nilai (+)**; Carpenter-Coustan: >95, >180, >155, >140 mg/dL (NDDG: >105, >190, >165, >145)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pasien rawat inap yang tirah baring lama tidak dianjurkan menjalani TTGO?",
+   "jawab": "Karena imobilisasi/tirah baring dan stres penyakit akut menurunkan sensitivitas insulin sehingga menghasilkan intoleransi glukosa palsu; syarat TTGO adalah pasien *ambulatory* (rawat jalan)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Dosis beban glukosa TTGO dewasa, anak, dan ibu hamil",
+   "belakang": "Dewasa: 75 g; Anak: 1,75 g/kgBB; Ibu hamil: 100 g (usia kehamilan 24–28 minggu)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [
+  "Catatan QC: soal #354 bertanda QC heuristik otomatis, namun kunci D (*Ambulatory*) sesuai persis dengan syarat `outpatient` pada slide 52."
+ ],
+ "visual": []
+}

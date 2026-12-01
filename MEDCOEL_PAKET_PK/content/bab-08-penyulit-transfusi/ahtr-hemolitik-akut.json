@@ -1,0 +1,85 @@
+{
+ "id": "ahtr-hemolitik-akut",
+ "judul": "Reaksi Transfusi Hemolitik Akut (AHTR): IgM ABO, Hemolisis Intravaskular, dan Lab",
+ "slides": [
+  7,
+  8,
+  9,
+  11
+ ],
+ "soal": [
+  136,
+  137,
+  139,
+  140,
+  144,
+  145,
+  147
+ ],
+ "pemicu": "Mengapa hanya 1–2 mL eritrosit yang salah golongan ABO saja sudah mampu memicu reaksi hemolitik intravaskular yang fatal dalam hitungan menit?",
+ "dariNol": "**Reaksi Transfusi Hemolitik Akut (AHTR)** muncul dalam **≤24 jam** setelah transfusi (sering dalam beberapa menit pertama) dengan gejala demam, mual-muntah, nyeri dada/pinggang/infus, dispnea, takikardia, hipotensi, perdarahan (DIC), dan **hemoglobinuria** (slide 8).",
+ "standar": "{{rantai:0}}\n### Temuan Laboratorium Proses Hemolitik (Slide 9 & Soal Tabulasi)\n- **Hemoglobinemia** (plasma merah muda/merah) dan **Hemoglobinuria** (urin gelap kemerahan).\n- **LDH meningkat (↑)** dan **Bilirubin (indirek) meningkat (↑)** → ikterik.\n- **Haptoglobin rendah (↓)** (habis mengikat Hb bebas).\n- **DAT (*Direct Antiglobulin Test* / Direct Coombs) positif (+)**.\n- **Retikulositosis**: sumsum tulang merespons penghancuran eritrosit dengan memacu produksi eritrosit muda (retikulosit ↑).\n- **Pencegahan AHTR** (slide 11): patuhi **SOP** secara ketat untuk menghindari *clerical error* dan lakukan **tes kompatibilitas pretransfusi**.\n{{kotak:0}}\n{{viz:reaksi-ahtr}}\n",
+ "ringkas": [
+  "**AHTR**: ≤24 jam, tersering **inkompatibilitas ABO** (*clerical error*), **hemolisis intravaskular** oleh **IgM (Anti-A & Anti-B)** + komplemen (**bukan IgG**).",
+  "Temuan lab hemolisis: **hemoglobinemia, hemoglobinuria, LDH ↑, bilirubin ↑, haptoglobin ↓, DAT (+), retikulositosis**.",
+  "Penanganan gagal ginjal pada AHTR: **infus salin + diuretik (furosemid)**."
+ ],
+ "rantai": [
+  {
+   "langkah": "Terjadi **inkompatibilitas ABO** (tersering akibat ***clerical error*** / salah label)",
+   "kenapa": "Eritrosit donor masuk bertemu antibodi alamiah resipien"
+  },
+  {
+   "langkah": "**Antibodi IgM (Anti-A dan Anti-B)** mengikat eritrosit donor secara kuat",
+   "kenapa": "Mengaktifkan kaskade **komplemen** penuh hingga *Membrane Attack Complex*"
+  },
+  {
+   "langkah": "Eritrosit donor pecah langsung di dalam pembuluh darah (**hemolisis intravaskular**)",
+   "kenapa": "Hanya **1–2 mL RBC** inkompatibel sudah dapat berakibat **FATAL**"
+  },
+  {
+   "langkah": "Hemoglobin bebas tumpah ke plasma (**hemoglobinemia**) dan urin (**hemoglobinuria**)",
+   "kenapa": "Memicu syok, DIC, dan gagal ginjal akut (cegah dengan infus **salin + furosemid** untuk jaga *urine output*)"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Tujuh soal tabulasi** (#136, #137, #139, #140, #144, #145, #147) keluar dari bagian ini! (1) **Hemolisis intravaskular akut** disebabkan oleh antibodi **Anti-A dan Anti-B (IgM)** (#137, #140). (2) Pernyataan yang **TIDAK benar** tentang reaksi transfusi hemolitik akut (#144) = **\"Disebabkan karena aktivasi IgG\"** (yang benar: aktivasi komplemen oleh **IgM**!). (3) Proses hemolitik sel darah merah ditandai dengan **Retikulositosis** (#136, #147). (4) **Hati-hati soal #139 & #145**: Anti-A (IgM) = penyebab hemolisis **akut/segera**; sedangkan Anti-D, Anti-Fya, Anti-Jka, Anti-Kell (IgG) = penyebab hemolisis **lambat** (lihat `@dicek` di bawah!)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa inkompatibilitas ABO menimbulkan hemolisis intravaskular akut, sedangkan inkompatibilitas Rh/Kidd/Duffy cenderung lambat dan ekstravaskular?",
+   "jawab": "Karena antibodi ABO (anti-A, anti-B) adalah IgM yang langsung mengaktivasi komplemen hingga melisiskan eritrosit di dalam pembuluh darah, sedangkan Rh/Kidd/Duffy/Kell adalah IgG yang melapisi eritrosit lalu difagosit di limpa (ekstravaskular)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Antibodi penyebab reaksi transfusi hemolitik intravaskular akut",
+   "belakang": "Anti-A dan Anti-B (kelas IgM, mengaktifkan komplemen)"
+  },
+  {
+   "depan": "Temuan laboratorium utama AHTR (slide 9)",
+   "belakang": "Hemoglobinemia, hemoglobinuria, LDH ↑, bilirubin ↑, haptoglobin ↓, DAT (+), retikulositosis"
+  }
+ ],
+ "istilah": [
+  "ahtr"
+ ],
+ "tautan": [
+  "golongan-darah",
+  "pra-transfusi"
+ ],
+ "perluDicek": [
+  "⚠️ Kunci soal #139 (K=E: Anti A) dan #145 (K=C: Anti A) bertentangan dengan kalimat stem-nya (\"Reaksi hemolitik segera, kecuali...\"). Sesuai slide 8 & 22 dosen (dan pembahasan soal sendiri), **Anti-A (IgM)** justru penyebab klasik reaksi hemolitik **segera/akut**, sedangkan **Anti-D, Anti-Fya, Anti-Jka, dan Anti-Kell (IgG)** adalah penyebab reaksi hemolitik **lambat (DHTR)** — kemungkinan besar stem soal ujian aslinya salah ketik *\"segera\"* yang seharusnya *\"lambat\"*. Penanda retikulositosis pada hemolisis (#136, #147) melengkapi slide 9 dari soal tabulasi."
+ ],
+ "visual": [
+  {
+   "id": "reaksi-ahtr",
+   "tipe": "spec",
+   "file": "content/visual/reaksi-ahtr.json"
+  }
+ ]
+}

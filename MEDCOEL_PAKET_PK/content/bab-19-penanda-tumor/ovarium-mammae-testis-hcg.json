@@ -1,0 +1,53 @@
+{
+ "id": "ovarium-mammae-testis-hcg",
+ "judul": "Penanda Ca ovarium (CA 125 & HE4), Ca mammae, Ca testis, dan βhCG",
+ "slides": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21
+ ],
+ "soal": [
+  292,
+  293,
+  294,
+  296,
+  298,
+  299
+ ],
+ "pemicu": "Bagaimana kombinasi CA 125 dan HE4 meningkatkan akurasi diagnosis Ca ovarium, penanda apa yang dipakai pada Ca mammae dan Ca testis, serta apa makna klinis βhCG yang tinggi pada wanita tidak hamil atau pascakuretase mola?",
+ "dariNol": "Bagian ini mencakup penanda utama tumor ginekologi, payudara, dan sel germinal (slide 16–21).",
+ "standar": "### 1. Karsinoma Ovarium: CA 125, HE4, & Indeks ROMA (Slide 16–17)\n- **90% Ca ovarium** bersifat **epitelial** (berasal dari epitel permukaan ovarium dan tuba falopi); sisanya berasal dari sel germinal (*sex cord/stromal*).\n- Penanda tumor ovarium mencakup **CA 125**, **HE4** (*Human Epididymis Protein 4*), keluarga hK, osteopontin, prostasin, asam lisofosfatidat, TATI, PAI-1/2, inhibin, dan hCG.\n- **Kombinasi CA 125 + HE4** melalui **rumus ROMA** menghasilkan sensitivitas dan spesifisitas lebih tinggi, mendekati 100%. Penggunaan CA 125 didukung pedoman EGTM, ACP, ESMO, dan NCCN.\n### 2. Karsinoma Payudara / Mammae (Slide 18)\n- NACB, ASCO, dan EGTM merekomendasikan: **ER** (*Estrogen Receptor*), **PR** (*Progesterone Receptor*), **HER-2/neu (c-erbB-2)**, **CA 15-3 & BR 27.29 (CA 27.29)**, serta **CEA**.\n- **CA 15-3 dan BR 27.29** memberi informasi klinis yang sama, mampu memprediksi metastasis pada **70% pasien asimtomatik**, dan direkomendasikan NACB bersama radiologi untuk memantau kemoterapi (kadar meningkat = progresivitas penyakit).\n### 3. Karsinoma Testis, Germ Cell Tumor & βhCG (Slide 19–21)\n- **95% Ca testis** berasal dari sel germinal (*germ cell*), terbagi menjadi **seminoma** dan **nonseminoma (NSGCT)** (juga dapat muncul ekstragonadal di sakrokoksigeal, mediastinum, dan kelenjar pineal).\n- **Tiga penanda utama (NACB, EGTM, NCCN)**: **AFP, hCG (βhCG), dan LDH** untuk diagnosis, *staging*, prognosis, relaps, dan pemantauan.\n  - **Seminoma**: **LDH dan hCG** penting untuk diagnosis.\n  - **Nonseminoma (NSGCT)**: lebih dari satu penanda dapat naik; **AFP** digunakan untuk mendiagnosis NSGCT.\n- **Human Chorionic Gonadotropin (βhCG)**:\n  - Glikoprotein **45 kDa** (rantai α 14 kDa + rantai β 12 kDa); pada kehamilan normal mencapai puncak usia gestasi **10–12 minggu** dari sinsitiotrofoblas plasenta.\n  - **Sensitivitas 100% pada mola hidatidosa**; penanda utama **koriokarsinoma** (gonadal: testis/ovarium, maupun ekstragonadal) dan penyakit trofoblas gestasional.\n  - **Nilai rujukan**: pria dan wanita sehat tidak hamil **≤ 5 IU/mL**; wanita pascamenopause **< 10 IU/mL**.\n  - Bila kadar **βhCG tinggi pada wanita tidak hamil**, atau **tetap tinggi/meningkat pascakuretase mola hidatidosa**, hal itu sangat mencurigakan suatu **koriokarsinoma** (*choriocarcinoma*).\n{{kotak:0}}\n",
+ "ringkas": [
+  "**CA 125 + HE4 (ROMA)** = penanda utama **Ca ovarium**; **CA 15-3 / BR 27.29** (+ ER, PR, HER-2, CEA) = **Ca mammae**.",
+  "**βhCG tinggi** pada wanita tidak hamil atau **tidak turun pascakuretase mola hidatidosa** = curiga **koriokarsinoma** (rujukan tidak hamil ≤ 5 IU/mL)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Enam soal terfokus di sini: (1) **CA 125** (#299) dan kombinasi **CA 125 + HE4** (#294) = penanda tumor utama **Karsinoma ovarium**. (2) **βhCG tinggi pada wanita tidak hamil** (#292, #296) dan **βhCG tetap tinggi pascakuretase mola hidatidosa** (#293, #298) = mencurigakan **Choriocarcinoma** (koriokarsinoma)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan pola penanda tumor antara seminoma dan nonseminoma (NSGCT) pada tumor testis?",
+   "jawab": "Seminoma terutama ditandai oleh peningkatan LDH dan hCG, sedangkan nonseminoma (NSGCT) dapat menaikkan lebih dari satu marker dan khas menggunakan AFP untuk diagnosisnya."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Interpretasi βhCG tetap tinggi pascakuretase mola hidatidosa",
+   "belakang": "Mencurigakan transformasi ganas menjadi koriokarsinoma (neoplasia trofoblas gestasional)"
+  }
+ ],
+ "istilah": [
+  "roma"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

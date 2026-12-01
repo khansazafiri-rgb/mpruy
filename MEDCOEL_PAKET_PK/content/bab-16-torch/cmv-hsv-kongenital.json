@@ -1,0 +1,47 @@
+{
+ "id": "cmv-hsv-kongenital",
+ "judul": "Cytomegalovirus (CMV) dan Herpes Simplex Virus (HSV-1 & HSV-2)",
+ "slides": [
+  20,
+  21,
+  22,
+  23,
+  24,
+  32,
+  33
+ ],
+ "soal": [
+  244
+ ],
+ "pemicu": "Kapan batas waktu emas mendiagnosis CMV kongenital pascalahir, apa beda HSV-1 vs HSV-2 pada neonatus, dan infeksi TORCH mana saja yang menyebabkan katarak kongenital?",
+ "dariNol": "Kedua virus ini merupakan anggota famili *Herpesviridae* yang mampu bersifat laten dan menyebabkan kerusakan berat SSP serta mata janin (slide 20–24, 32–33).",
+ "standar": "### 1. Cytomegalovirus / CMV (Slide 20–21, 32)\n- **Transmisi**: transplasental, ASI terinfeksi, kontak langsung urin/saliva (sering menular di penitipan anak). 90% infeksi primer ibu asimtomatik, tetapi morbiditas janin tinggi.\n- **Gejala bayi**: mikrosefali, **kalsifikasi intrakranial**, atrofi optik, penurunan pendengaran, hipotonia, purpura trombositopenik, dan risiko tinggi **kejang pascanatal**.\n- **Diagnosis**: **PCR** dari **urin atau sekret faring dalam 3 minggu pertama pascalahir** (setelah 3 minggu sulit membedakan infeksi kongenital vs pascanatal).\n- **Serologi ELISA/CLIA**: IgG ≥ 6,0 AU/mL (Pos), IgM ≥ 0,9 Index (Pos). IgG(+)/IgM(−) = laten (risiko transmisi rendah, waspadai reaktivasi bila imun turun); IgG(−)/IgM(+) = primer akut (risiko tinggi); IgG(+)/IgM(+) = konfirmasi dengan **aviditas IgG CMV** atau **PCR urin/cairan amnion**.\n### 2. Herpes Simplex Virus / HSV-1 & HSV-2 (Slide 22–24, 33)\n- **Virus DNA untai ganda**: **HSV-1** terutama gingivostomatitis/faringitis (area mulut/wajah); **HSV-2** terutama **herpes genital**. Neonatus paling sering tertular melalui **jalan lahir vagina yang terinfeksi** saat persalinan (atau kontak pascanatal).\n- **Komplikasi bayi (3 kelompok)**:\n  - **Kulit**: vesikel, vesikulobulosa, ulkus, parut.\n  - **SSP**: kalsifikasi, ensefalomalasia, ventrikulomegali, mikrosefali, kejang, meningoensefalitis.\n  - **Mata**: keratokonjungtivitis, korioretinitis, **katarak** (#244), ablasi retina.\n- **Diagnosis & Tata Laksana**: **ELISA spesifik tipe** (membedakan HSV-1 vs HSV-2; IgG ≥ 21,0 Index Pos, IgM ≥ 1,1 Index Pos), **PCR HSV dari CSS** (waspadai negatif palsu pada 5 hari pertama), dan **kultur virus** lesi kulit/mata/mulut (positif dalam 24–36 jam). Bila terdapat lesi genital aktif / HSV-2 IgM (+) mendekati persalinan → **dianjurkan seksio sesarea**; terapi neonatus = **asiklovir IV 20 mg/kg selama 14–21 hari** dengan hidrasi adekuat.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**CMV kongenital**: wajib **PCR urin/faring ≤ 3 minggu pascalahir**; **HSV-2 aktif** jelang lahir → indikasi **seksio sesarea** + asiklovir IV 20 mg/kg (14–21 hari) bila bayi terinfeksi.",
+  "**Katarak kongenital** merupakan manifestasi okular penting pada infeksi **Rubella dan HSV** (serta VZV)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #244** (katarak mata dapat terjadi pada bayi yang terinfeksi): jawab **Rubella dan HSV (E)** — sesuai persis dengan slide 18 (*ocular cataracts* pada Rubella) dan slide 23 (*cataracts* pada HSV; VZV juga dapat menyebabkan katarak pada slide 11)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pemeriksaan PCR urin/faring untuk menegakkan diagnosis CMV kongenital harus dilakukan dalam 3 minggu pertama setelah bayi lahir?",
+   "jawab": "Karena setelah usia 3 minggu, hasil positif tidak lagi dapat membedakan antara infeksi kongenital (dalam kandungan) dengan infeksi pascanatal (misalnya dari ASI atau lingkungan)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Infeksi TORCH penyebab katarak kongenital pada bayi (soal #244)",
+   "belakang": "Rubella dan Herpes Simplex Virus (HSV) — juga dapat dijumpai pada VZV"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

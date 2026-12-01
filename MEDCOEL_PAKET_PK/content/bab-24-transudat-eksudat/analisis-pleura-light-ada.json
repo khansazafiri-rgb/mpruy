@@ -1,0 +1,102 @@
+{
+ "id": "analisis-pleura-light-ada",
+ "judul": "Analisis cairan pleura: Kriteria Light, Pseudoeksudat, Kilotoraks, dan ADA (TB)",
+ "slides": [
+  14,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36
+ ],
+ "soal": [
+  338,
+  340,
+  344
+ ],
+ "pemicu": "Kapan efusi pleura disebut eksudat menurut Kriteria Light, bagaimana membongkar *pseudoeksudat* akibat diuretik, dan pemeriksaan spesifik apa yang diminta bila mencurigai efusi pleura TB?",
+ "dariNol": "Analisis cairan pleura mengikuti 3 tahap (slide 28–36): **Tahap 1 Makroskopis** (jernih kekuningan = transudat; berdarah = trauma/keganasan/emboli; susu = kilus; cokelat kehijauan = abses hati amuba; hitam = *Aspergillus*; bau busuk = empiema; bau pesing = urinotoraks), **Tahap 2 Kriteria Light**, dan **Tahap 3 Tes terarah**.",
+ "standar": "### Kriteria Light & Pseudoeksudat (Slide 29–31)\n- **Kriteria Light (Se 98%, Sp 70%)** — cairan pleura adalah **EKSUDAT** bila memenuhi **≥ 1 dari 3 kriteria**:\n  1. **Protein cairan / Protein serum > 0,5**\n  2. **LDH cairan / LDH serum > 0,6**\n  3. **LDH cairan > 2/3 batas atas normal (BAN) LDH serum**\n  *(Sedangkan kadar **protein cairan pleura < 3 g/dL** dan tidak memenuhi kriteria Light termasuk **transudat** — 80% gagal jantung, 8% sirosis. Penyebab eksudat: 40% keganasan, 24% pneumonia, 10% TB. Modifikasi Light: Romero, Costa [Se 99%, Sp 98%], Lepine, Vive; kolesterol PF >45 mg/dL = eksudat.)*\n- **Pseudoeksudat** (transudat yang tampak seperti eksudat di kriteria Light akibat **terapi diuretik**, pungsi traumatik, atau pasca-CABG): dikonfirmasi bila **SPAG (albumin serum − cairan) > 1,2 g/dL**, **SPPG (protein serum − cairan) > 3,1 g/dL**, atau **NT-proBNP ≥ 1.500 ng/L**.\n### Kilotoraks vs Pseudokilotoraks & Pemeriksaan Tambahan Pleura (Slide 32–36)\n{{img:s32c}}\n{{img:s33c}}\n{{tabel:0}}\n{{kotak:0}}\n{{viz:tex-light}}\n",
+ "ringkas": [
+  "**Kriteria Light (eksudat ≥1)**: Protein PF/S >0,5; LDH PF/S >0,6; LDH PF >2/3 BAN serum (protein <3 g/dL = **transudat**).",
+  "**Pseudoeksudat** (akibat diuretik): **SPAG >1,2 g/dL**, **SPPG >3,1 g/dL**, **NT-proBNP ≥1.500 ng/L**.",
+  "**Efusi pleura TB** → periksa **ADA (>40 U/L)** & limfosit >50%; **Kilotoraks** = TG >110 mg/dL vs **Pseudokilotoraks** = kolesterol >200 mg/dL + kristal kolesterol."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal langsung: (1) **Akumulasi cairan pleura** (#338) = **Kadar protein < 3 g/dL termasuk transudat**. (2) **Kecurigaan TB pada efusi pleura** (#344) = **Dilakukan pemeriksaan ADA (*Adenosine Deaminase*)**. (3) **Interpretasi cairan pleura** (#340: Light, ADA untuk TB, sitologi/sel) = **A, B, dan C benar**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan Kilotoraks vs Pseudokilotoraks & Tes Tambahan Cairan Pleura (slide 32–34)",
+   "kolom": [
+    "Parameter",
+    "Kilotoraks vs Pseudokilotoraks / Ambang Kritis",
+    "Makna Klinis"
+   ],
+   "baris": [
+    [
+     "**Kilotoraks** vs **Pseudokilotoraks**",
+     "Kilotoraks: **TG > 110 mg/dL**, kolesterol <200, kristal kolesterol (−), Sudan III (+) kuat. Pseudokilotoraks: **kolesterol > 200 mg/dL**, TG <50, **kristal kolesterol (+)**",
+     "Kerusakan duktus torasikus vs inflamasi kronis"
+    ],
+    [
+     "**ADA (*Adenosine Deaminase*)**",
+     "**> 40 U/L** (TB); **> 250 U/L** (curiga empiema / limfoma)",
+     "**Penanda utama kecurigaan efusi pleura TB** (limfosit >50%)"
+    ],
+    [
+     "**pH & Glukosa**",
+     "**pH ≤ 7,2** (risiko tinggi CPPE → **pasang drain**; pH ~6 = ruptur esofagus); **Glukosa < 60 mg/dL**",
+     "Empiema, keganasan, reumatoid, TB"
+    ],
+    [
+     "**Hitung Sel & Hct**",
+     "**Hct cairan > 50% Hct darah** = **Hemotoraks**; Leukosit >10.000 = empiema; Neutrofil >50% = parapneumonia; **Limfosit >50% = TB/keganasan**; Eosinofil >10% = udara/darah/parasit",
+     "Mengarahkan etiologi segera"
+    ],
+    [
+     "**Amilase, Kreatinin, CRP**",
+     "Amilase > BAN serum (pankreas/ruptur esofagus); **Kreatinin PF/S > 1** (urinotoraks); **CRP > 100 mg/L** (CPPE)",
+     "Tes terarah sesuai klinis"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Pasien efusi pleura memiliki pH cairan 6,92 dan ADA 112,8 U/L. Apa maknanya?",
+   "jawab": "ADA >40 U/L sangat kuat mengarah ke efusi pleura tuberkulosis, dan pH ≤7,2 menandakan empiema/efusi parapneumonia terkomplikasi yang memerlukan pemasangan drain."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "3 poin Kriteria Light untuk eksudat pleura",
+   "belakang": "Protein PF/S >0,5; LDH PF/S >0,6; atau LDH PF >2/3 batas atas normal serum"
+  },
+  {
+   "depan": "Pemeriksaan spesifik kecurigaan efusi pleura TB",
+   "belakang": "Adenosine Deaminase / ADA (>40 U/L)"
+  }
+ ],
+ "istilah": [
+  "kriteria-light",
+  "ada"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "tex-light",
+   "tipe": "spec",
+   "file": "content/visual/tex-light.json"
+  }
+ ]
+}

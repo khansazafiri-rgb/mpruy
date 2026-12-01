@@ -1,0 +1,95 @@
+{
+ "id": "tumor-peta",
+ "jenis": "hierarki",
+ "judul": "Peta penanda tumor per organ",
+ "caption": "Ketuk cabang untuk melihat penanda utama tiap jenis kanker. Penanda dipakai untuk pemantauan, bukan skrining tunggal.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Pengelompokan ringkas dari isi bab; CA 15-3 dari textbook.",
+ "cek": [
+  "CEA",
+  "CA 19-9",
+  "PSA",
+  "AFP",
+  "CA 125"
+ ],
+ "akar": {
+  "t": "Penanda tumor",
+  "d": "Pilih penanda sesuai organ",
+  "nada": "info",
+  "anak": [
+   {
+    "t": "Saluran cerna",
+    "d": "",
+    "nada": "warn",
+    "anak": [
+     {
+      "t": "Kolorektal",
+      "d": "CEA",
+      "nada": "neutral"
+     },
+     {
+      "t": "Pankreas",
+      "d": "CA 19-9",
+      "nada": "neutral"
+     },
+     {
+      "t": "Hati (HCC)",
+      "d": "AFP",
+      "nada": "neutral"
+     }
+    ]
+   },
+   {
+    "t": "Reproduksi dan urogenital",
+    "d": "",
+    "nada": "warn",
+    "anak": [
+     {
+      "t": "Prostat",
+      "d": "PSA (total, bebas, velocity)",
+      "nada": "neutral"
+     },
+     {
+      "t": "Ovarium",
+      "d": "CA 125 dan HE4",
+      "nada": "neutral"
+     },
+     {
+      "t": "Testis / koriokarsinoma",
+      "d": "βhCG dan AFP",
+      "nada": "neutral"
+     },
+     {
+      "t": "Payudara",
+      "d": "CA 15-3",
+      "nada": "neutral"
+     }
+    ]
+   },
+   {
+    "t": "Lain",
+    "d": "",
+    "nada": "warn",
+    "anak": [
+     {
+      "t": "Paru non-kecil (NSCLC)",
+      "d": "CYFRA 21-1",
+      "nada": "neutral"
+     },
+     {
+      "t": "Paru sel kecil (SCLC)",
+      "d": "NSE dan Pro-GRP",
+      "nada": "neutral"
+     },
+     {
+      "t": "Nasofaring",
+      "d": "IgA anti-VCA, anti-EA (EBV)",
+      "nada": "neutral"
+     }
+    ]
+   }
+  ]
+ }
+}

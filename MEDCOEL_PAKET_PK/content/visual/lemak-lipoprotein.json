@@ -1,0 +1,59 @@
+{
+ "id": "lemak-lipoprotein",
+ "jenis": "banding",
+ "judul": "Empat lipoprotein utama: asal, apo, dan fungsinya",
+ "caption": "Makin padat lipoproteinnya, makin besar proporsi protein dan makin sedikit trigliseridanya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Ringkasan fungsi dari textbook.",
+ "cek": [
+  "kilomikron",
+  "VLDL",
+  "LDL",
+  "HDL"
+ ],
+ "baris": [
+  "Asal",
+  "Apo utama",
+  "Fungsi"
+ ],
+ "panel": [
+  {
+   "judul": "Kilomikron",
+   "nada": "warn",
+   "nilai": [
+    "Usus (lemak makanan)",
+    "Apo B-48",
+    "Mengangkut trigliserida makanan"
+   ]
+  },
+  {
+   "judul": "VLDL",
+   "nada": "info",
+   "nilai": [
+    "Hati",
+    "Apo B-100",
+    "Mengangkut trigliserida endogen"
+   ]
+  },
+  {
+   "judul": "LDL",
+   "nada": "bad",
+   "nilai": [
+    "Hasil metabolisme VLDL",
+    "Apo B-100",
+    "Mengangkut kolesterol ke jaringan (aterogenik)"
+   ]
+  },
+  {
+   "judul": "HDL",
+   "nada": "good",
+   "nilai": [
+    "Hati dan usus",
+    "Apo A-I",
+    "Mengangkut kolesterol kembali ke hati (protektif)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "istilah": [
+  {
+   "k": "prostasiklin",
+   "t": "Prostasiklin (PGI₂)",
+   "a": "Zat antitrombotik dari endotel sehat yang menghambat agregasi trombosit dan menyebabkan vasodilatasi.",
+   "cari": [
+    "Prostasiklin"
+   ]
+  },
+  {
+   "k": "contact-activation",
+   "t": "Contact activation",
+   "a": "Aktivasi awal jalur koagulasi intrinsik (Faktor XII, XI, HMWK, prekalikrein) akibat kontak darah dengan kolagen subendotel atau permukaan asing.",
+   "cari": [
+    "Contact activation"
+   ]
+  },
+  {
+   "k": "zymogen",
+   "t": "Zymogen",
+   "a": "Bentuk proenzim inaktif dari faktor-faktor koagulasi yang beredar normal di plasma sebelum diaktifkan.",
+   "cari": [
+    "Zymogen"
+   ]
+  },
+  {
+   "k": "d-dimer",
+   "t": "D-Dimer",
+   "a": "Fragmen spesifik hasil pemecahan **fibrin** (bukan fibrinogen) oleh plasmin; positif pada fibrinolisis sekunder (DIC) dan tromboemboli (DVT/PE).",
+   "cari": [
+    "D-Dimer"
+   ]
+  },
+  {
+   "k": "aptt",
+   "t": "APTT / KPTT",
+   "a": "Uji saring koagulasi jalur intrinsik dan bersama (F.XII, XI, IX, VIII, X, V, II, I); normal 30–45 detik; memanjang pada Hemofilia A/B/C dan terapi heparin, tetapi normal pada ITP.",
+   "cari": [
+    "APTT / KPTT"
+   ]
+  },
+  {
+   "k": "ppt",
+   "t": "PPT (Plasma Prothrombin Time)",
+   "a": "Uji saring koagulasi jalur ekstrinsik dan bersama (F.VII, X, V, II, I); normal 11–13 detik.",
+   "cari": [
+    "PPT"
+   ]
+  },
+  {
+   "k": "ristocetin",
+   "t": "Uji agregasi Ristocetin",
+   "a": "Uji fungsi trombosit khusus yang menurun pada Penyakit von Willebrand (vWD) karena vWF dibutuhkan agar ristocetin dapat mengaglutinasi trombosit lewat GP Ib.",
+   "cari": [
+    "Uji agregasi Ristocetin"
+   ]
+  },
+  {
+   "k": "dic",
+   "t": "DIC (Disseminated Intravascular Coagulation)",
+   "a": "Koagulopati konsumsi akibat aktivasi koagulasi dan fibrinolisis sekunder secara sistemik; lab: trombosit ↓, fibrinogen ↓, PT/APTT ↑, FDP ↑, D-dimer (+).",
+   "cari": [
+    "DIC"
+   ]
+  },
+  {
+   "k": "inr",
+   "t": "INR (International Normalized Ratio)",
+   "a": "Rasio terstandardisasi PPT pasien terhadap PPT normal dipangkatkan ISI; dipakai memantau terapi antikoagulan oral (Warfarin).",
+   "cari": [
+    "INR"
+   ]
+  },
+  {
+   "k": "trias-virchow",
+   "t": "Trias Virchow",
+   "a": "Tiga faktor pemicu trombosis: stasis/turbulensi aliran darah, jejas endotel, dan hiperkoagulabilitas.",
+   "cari": [
+    "Trias Virchow"
+   ]
+  },
+  {
+   "k": "led",
+   "t": "LED (Laju Endap Darah / ESR)",
+   "a": "Kecepatan pengendapan eritrosit dalam tabung vertikal selama 1 jam; tahap 1 (rouleaux) dipengaruhi kadar globulin/fibrinogen; tabung miring bikin tinggi palsu.",
+   "cari": [
+    "LED"
+   ]
+  }
+ ]
+}

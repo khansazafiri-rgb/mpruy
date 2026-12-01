@@ -1,0 +1,63 @@
+{
+ "id": "aterosklerosis-sdldl-oxldl-hdl",
+ "judul": "Patogenesis aterosklerosis: 4 teori, small-dense LDL, ox-LDL, dan 5 mekanisme protektif HDL",
+ "slides": [
+  3,
+  5,
+  6,
+  7,
+  8,
+  9,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39
+ ],
+ "soal": [
+  189,
+  190,
+  192
+ ],
+ "pemicu": "Mengapa dua orang dengan kadar kolesterol LDL yang sama persis bisa memiliki risiko serangan jantung yang berbeda jauh, dan bagaimana HDL melindungi dinding pembuluh darah?",
+ "dariNol": "Aterosklerosis adalah penyebab mortalitas dan morbiditas terpenting melalui **PJK (penyakit jantung koroner)** dan **stroke** (faktor risiko: genetik, dislipidemia, DM, hipertensi, merokok, obesitas, inaktivitas fisik, stres mental, kepribadian tipe A — slide 3). Karena mayoritas PJK terjadi pada kelompok risiko terprediksi rendah, **pencegahan primordial** berbasis populasi menempati urutan pertama (slide 6).",
+ "standar": "### Empat Teori Terjadinya Aterosklerosis (Slide 30)\n1. **Hipotesis infiltrasi lipid**: infiltrasi lipoprotein ke lapisan intima pembuluh darah.\n2. **Hipotesis disfungsi endotel**: trombogenesis & pelepasan PDGF.\n3. **Teori reseptor LDL dan radikal bebas (LDL-teroksidasi / ox-LDL)**.\n4. **Teori inflamasi (radang kronis)** pada dinding pembuluh darah.\n### Mengapa *Small-Dense LDL* dan *Oxidized LDL* Sangat Aterogenik? (Slide 31–37)\nPartikel LDL terbagi menjadi ***large buoyant LDL* (pattern A, >255 Å)** dan ***small-dense LDL* (pattern B, <255 Å)** — individu dengan *small-dense LDL* memiliki **risiko PJK meningkat 2–3 kali lipat** karena tiga sifat (slide 33–34): (1) lebih mudah menyusup ke intima, (2) afinitas terhadap reseptor LDL rendah sehingga lebih lama beredar, dan (3) **lebih mudah teroksidasi menjadi *oxidized LDL* (ox-LDL)**.\n- **ox-LDL** merangsang endotel melepas **MCP-1** dan **M-CSF** (menarik monosit masuk ke dinding pembuluh), tidak lagi dikenali reseptor LDL normal melainkan **\"dimakan\" tak terkendali oleh *scavenger receptor* makrofag** → terbentuk sel busa (*foam cells*) dan plak aterosklerosis (besi bebas/feritin turut memicu oksidasi LDL, slide 37).\n{{img:s34c}}\n### Lima Mekanisme Perlindungan HDL terhadap Aterosklerosis (Slide 28)\n{{img:s28c}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "4 teori aterosklerosis: infiltrasi lipid, disfungsi endotel, **reseptor LDL & LDL-teroksidasi**, dan **radang kronis**.",
+  "***Small-dense LDL*** (<255 Å, pattern B) menaikkan risiko PJK **2–3×** dan mudah menjadi **ox-LDL** (dimakan *scavenger receptor* makrofag).",
+  "**5 mekanisme protektif HDL**: *anti-thrombotic*, *anti-inflammatory*, *anti-oxidant*, *cholesterol efflux*, dan *pro-vasodilatory*."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal langsung dari bagian ini: (1) **Teori terjadinya aterosklerosis** (#189) = **Teori radang kronis**; dan (#192) = **Teori reseptor LDL dan LDL-teroksidasi**. (2) **Mekanisme perlindungan HDL terhadap aterosklerosis** (#190: anti-thrombotic, pro-vasodilatory, anti-inflammatory, anti-oxidant) = **Semua benar (B)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa ox-LDL menyebabkan penumpukan lemak tak terkendali di dalam makrofag?",
+   "jawab": "Karena ox-LDL tidak lagi dikenali reseptor LDL yang teregulasi, melainkan dimakan terus-menerus melalui *scavenger receptor* makrofag hingga berubah menjadi sel busa (*foam cell*)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "5 mekanisme protektif HDL (slide 28)",
+   "belakang": "Anti-thrombotic, anti-inflammatory, anti-oxidant, promotes cholesterol efflux, dan pro-vasodilatory"
+  }
+ ],
+ "istilah": [
+  "ox-ldl"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

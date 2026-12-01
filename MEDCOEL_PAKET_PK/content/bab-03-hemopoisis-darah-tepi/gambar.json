@@ -1,0 +1,206 @@
+{
+ "s3c": {
+  "slide": 3,
+  "clip": [
+   0.12,
+   0.07,
+   0.92,
+   0.9
+  ],
+  "alt": "Ontogeni pusat hemopoisis (yolk sac, hati, limpa, sumsum tulang) sejajar dengan perubahan sintesis rantai globin prenatal hingga pascanatal",
+  "caption": "Ontogeni pusat hemopoisis (yolk sac, hati, limpa, sumsum tulang) sejajar dengan perubahan sintesis rantai globin prenatal hingga pascanatal",
+  "lihat": "Ikuti peralihan dominasi rantai γ (HbF) sebelum lahir menjadi rantai β (HbA) setelah lahir."
+ },
+ "s5c": {
+  "slide": 5,
+  "clip": [
+   0.02,
+   0.03,
+   0.97,
+   0.98
+  ],
+  "alt": "Peta sumsum merah aktif pada tulang aksial dewasa dan gambaran biopsi sumsum tulang dewasa normal (50% sel hematopoietik, 50% lemak)",
+  "caption": "Peta sumsum merah aktif pada tulang aksial dewasa dan gambaran biopsi sumsum tulang dewasa normal (50% sel hematopoietik, 50% lemak)",
+  "lihat": "Perhatikan area gelap pada kerangka (sternum, vertebra, pelvis, iga, tengkorak) dan rasio sel vs lemak 1:1 pada biopsi."
+ },
+ "s9c": {
+  "slide": 9,
+  "clip": [
+   0.08,
+   0.09,
+   0.91,
+   0.86
+  ],
+  "alt": "Pohon diferensiasi hemopoisis: Pluripotent stem cell bercabang menjadi jalur mieloid (CFU-GEMM) dan jalur limfoid (Lymphoid stem cell)",
+  "caption": "Pohon diferensiasi hemopoisis: Pluripotent stem cell bercabang menjadi jalur mieloid (CFU-GEMM) dan jalur limfoid (Lymphoid stem cell)",
+  "lihat": "Perhatikan batas tegas antara cabang kiri (mieloid: eritrosit, trombosit, monosit, neutrofil, eosinofil, basofil) dan cabang kanan (limfoid: limfosit B dan T)."
+ },
+ "s11c": {
+  "slide": 11,
+  "clip": [
+   0.11,
+   0.24,
+   0.93,
+   0.69
+  ],
+  "alt": "Skema siklus sel (G1, S, G2, M, G0) dan kurva perubahan kadar DNA selama sintesis DNA dan mitosis",
+  "caption": "Skema siklus sel (G1, S, G2, M, G0) dan kurva perubahan kadar DNA selama sintesis DNA dan mitosis",
+  "lihat": "Perhatikan peningkatan kadar DNA pada fase S hingga puncak di G2 (tetraploid) lalu turun kembali setelah fase M."
+ },
+ "s19c": {
+  "slide": 19,
+  "clip": [
+   0.07,
+   0.09,
+   0.98,
+   0.87
+  ],
+  "alt": "Pembagian kompartemen (pooling) neutrofil di sumsum tulang (mitotic vs post-mitotic pool, 6–10 hari) dan di darah tepi (circulating vs marginating pool, 6–10 jam) beserta faktor pertumbuhannya",
+  "caption": "Pembagian kompartemen (pooling) neutrofil di sumsum tulang (mitotic vs post-mitotic pool, 6–10 hari) dan di darah tepi (circulating vs marginating pool, 6–10 jam) beserta faktor pertumbuhannya",
+  "lihat": "Perhatikan batas antara mitotic pool (sampai mielosit) dan post-mitotic pool (mulai metamielosit), serta panah dua arah antara circulating dan marginating neutrophils."
+ },
+ "s21c": {
+  "slide": 21,
+  "clip": [
+   0.07,
+   0.08,
+   0.96,
+   0.86
+  ],
+  "alt": "Divergensi pematangan dari mielomonoblas menuju deret granulosit (neutrofil) dan deret monosit hingga makrofag jaringan",
+  "caption": "Divergensi pematangan dari mielomonoblas menuju deret granulosit (neutrofil) dan deret monosit hingga makrofag jaringan",
+  "lihat": "Bandingkan jalur atas (berakhir sebagai neutrofil di darah/jaringan) dan jalur bawah (monosit masuk jaringan menjadi makrofag)."
+ },
+ "s20c": {
+  "slide": 20,
+  "clip": [
+   0.24,
+   0.03,
+   0.78,
+   0.96
+  ],
+  "alt": "Diferensiasi monosit darah tepi menjadi berbagai makrofag spesifik organ",
+  "caption": "Diferensiasi monosit darah tepi menjadi berbagai makrofag spesifik organ",
+  "lihat": "Hafalkan nama khusus di tiap organ: sel Kupffer di hati, mikroglia di otak, sel Langerhans di kulit, makrofag alveolar di paru."
+ },
+ "s24c": {
+  "slide": 24,
+  "clip": [
+   0.13,
+   0.07,
+   0.85,
+   0.89
+  ],
+  "alt": "Jaringan interaksi Hemopoietic Growth Factors akibat rangsangan antigen dan endotoksin",
+  "caption": "Jaringan interaksi Hemopoietic Growth Factors akibat rangsangan antigen dan endotoksin",
+  "lihat": "Telusuri panah dari Antigen (T-limfosit → IL-3, IL-5, GM-CSF) dan Endotoksin (Monosit → IL-1, TNF → endotel & fibroblas → IL-6, GM-CSF, G-CSF, M-CSF)."
+ },
+ "s29c": {
+  "slide": 29,
+  "clip": [
+   0.06,
+   0.25,
+   0.98,
+   0.97
+  ],
+  "alt": "Skema optik Fluorescence Flow Cytometry pada Hematology Analyzer (laser 633 nm, flow cell, detektor FSC, SSC, dan SFL)",
+  "caption": "Skema optik Fluorescence Flow Cytometry pada Hematology Analyzer (laser 633 nm, flow cell, detektor FSC, SSC, dan SFL)",
+  "lihat": "Telusuri arah berkas laser menuju flow cell dan posisi ketiga detektor (FSC lurus ke depan, SSC dan SFL ke samping)."
+ },
+ "s31c": {
+  "slide": 31,
+  "clip": [
+   0.2,
+   0.1,
+   0.83,
+   1.0
+  ],
+  "alt": "Scattergram channel WDF (SSC vs SFL): pemisahan limfosit, monosit, neutrofil+basofil, eosinofil, dan granulosit imatur (IG)",
+  "caption": "Scattergram channel WDF (SSC vs SFL): pemisahan limfosit, monosit, neutrofil+basofil, eosinofil, dan granulosit imatur (IG)",
+  "lihat": "Perhatikan eosinofil berada paling kanan (SSC tertinggi karena granulanya kasar) dan IG berada di atas neutrofil (SFL lebih tinggi karena lebih banyak asam nukleat)."
+ },
+ "s33c": {
+  "slide": 33,
+  "clip": [
+   0.07,
+   0.13,
+   0.93,
+   0.97
+  ],
+  "alt": "Scattergram channel WNR (SFL vs FSC): pemisahan basofil, WBC, NRBC, dan debris",
+  "caption": "Scattergram channel WNR (SFL vs FSC): pemisahan basofil, WBC, NRBC, dan debris",
+  "lihat": "Channel ini mengoreksi hitung leukosit bila ada eritrosit berinti (NRBC) agar tidak ikut terhitung sebagai leukosit."
+ },
+ "s37c": {
+  "slide": 37,
+  "clip": [
+   0.04,
+   0.23,
+   0.96,
+   0.88
+  ],
+  "alt": "Scattergram channel WPC (SSC vs SFL dan SSC vs FSC) untuk mendeteksi sel blast dan limfosit abnormal",
+  "caption": "Scattergram channel WPC (SSC vs SFL dan SSC vs FSC) untuk mendeteksi sel blast dan limfosit abnormal",
+  "lihat": "Bandingkan posisi cluster Blast/Abnormal Lymph terhadap granulosit dan monosit normal."
+ },
+ "s39c": {
+  "slide": 39,
+  "clip": [
+   0.07,
+   0.2,
+   0.94,
+   0.94
+  ],
+  "alt": "Diagram Coulter Principle: sel darah melewati aperture di antara elektroda internal dan eksternal dalam pengencer konduktif",
+  "caption": "Diagram Coulter Principle: sel darah melewati aperture di antara elektroda internal dan eksternal dalam pengencer konduktif",
+  "lihat": "Setiap kali satu sel melintasi aperture, hambatan listrik naik sesaat menghasilkan pulsa yang sebanding dengan volume sel."
+ },
+ "s38c": {
+  "slide": 38,
+  "clip": [
+   0.15,
+   0.21,
+   0.84,
+   0.96
+  ],
+  "alt": "Histogram impedansi pemisahan trombosit (amplitudo kecil) dan eritrosit (amplitudo lebih besar)",
+  "caption": "Histogram impedansi pemisahan trombosit (amplitudo kecil) dan eritrosit (amplitudo lebih besar)",
+  "lihat": "Perhatikan dua puncak terpisah berdasarkan amplitudo sinyal: trombosit di kiri, eritrosit di kanan."
+ },
+ "s40c": {
+  "slide": 40,
+  "clip": [
+   0.15,
+   0.27,
+   0.89,
+   0.91
+  ],
+  "alt": "Histogram impedansi leukosit (WBC) berdasarkan ukuran sel: limfosit (kecil), monosit/mid-cell (sedang), granulosit (besar)",
+  "caption": "Histogram impedansi leukosit (WBC) berdasarkan ukuran sel: limfosit (kecil), monosit/mid-cell (sedang), granulosit (besar)",
+  "lihat": "Perhatikan batas ukuran: sekitar 27–92 fL (limfosit), 92–152 fL (monosit/eosinofil/basofil), dan 152–400 fL (granulosit/neutrofil)."
+ },
+ "s41c": {
+  "slide": 41,
+  "clip": [
+   0.02,
+   0.15,
+   0.98,
+   0.85
+  ],
+  "alt": "Histogram trombosit (rentang 2–20 fL) dan sumber interferensi di batas bawah (2 fL) maupun batas atas (20 fL)",
+  "caption": "Histogram trombosit (rentang 2–20 fL) dan sumber interferensi di batas bawah (2 fL) maupun batas atas (20 fL)",
+  "lihat": "Perhatikan interferensi di 2 fL (debu, partikel EDTA) dan interferensi di 20 fL (fragmen eritrosit/RBC, fragmen leukosit/WBC)."
+ },
+ "s44c": {
+  "slide": 44,
+  "clip": [
+   0.28,
+   0.0,
+   0.8,
+   1.0
+  ],
+  "alt": "Contoh lembar Hasil Darah Lengkap RSUD Dr. Soetomo (Sysmex XN-3000) lengkap dengan nilai rujukan dan scattergram/histogram (lembar kecil: baca nilai rujukan pada tabel di bawah)",
+  "caption": "Contoh lembar Hasil Darah Lengkap RSUD Dr. Soetomo (Sysmex XN-3000) lengkap dengan nilai rujukan dan scattergram/histogram (lembar kecil: baca nilai rujukan pada tabel di bawah)",
+  "lihat": "Perhatikan susunan parameter utama: HGB, RBC, HCT, MCV, MCH, MCHC, RDW-CV, WBC, diff count, PLT, MPV, PDW, dan retikulosit."
+ }
+}

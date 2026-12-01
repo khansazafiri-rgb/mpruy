@@ -1,0 +1,44 @@
+{
+ "id": "patogenesis-imunopatologi",
+ "judul": "Ruang lingkup imunopatologi dan patogenesis penyakit autoimun",
+ "slides": [
+  4,
+  5,
+  6
+ ],
+ "soal": [
+  232
+ ],
+ "pemicu": "Empat kelompok kelainan apa yang dipelajari dalam imunopatologi, dan bagaimana mekanisme dasar molekul diri (self-molecules) memicu penyakit autoimun sistemik maupun spesifik organ?",
+ "dariNol": "Dalam ilmu **Imunopatologi**, terdapat **empat kelompok kelainan utama**: **(1) Hipersensitivitas**, **(2) Penyakit Autoimun**, **(3) Defisiensi Imun (Imunodefisiensi)**, dan **(4) Reaksi Penolakan Cangkok (*Graft versus Host*)** — sedangkan **imun seluler** adalah mekanisme fisiologis pertahanan tubuh normal, bukan kelainan imunopatologi (#232).",
+ "standar": "- **Patogenesis autoimunitas (Slide 4–5)**: terjadi ketika *self-molecules* memicu respons inflamasi masif oleh sel T/B autoreaktif dan/atau autoantibodi (melalui fase imunisasi, transisi, dan efektor) yang merekrut sel imun bawaan maupun adaptif. Contoh penyakit autoimun sistemik: **SLE, SSc, MS, IIM, RA, sindrom Sjögren primer (pSS), dan penyakit Crohn**.\n{{img:s6c}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "**4 kelompok kelainan imunopatologi**: hipersensitivitas, autoimun, defisiensi imun, dan *graft vs host* (bukan \"imun seluler\")."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #232** (kelainan yang dipelajari dalam Imunopatologi, **KECUALI**): hipersensitivitas, autoimun, *graft versus host*, dan defisiensi imun semuanya merupakan kelainan imunopatologi → jawab **Imun seluler (C)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan tiga tahapan utama patogenesis gangguan autoimun sistemik menurut slide 4–5!",
+   "jawab": "Pemicuan oleh molekul diri (fase imunisasi), aktivasi sel T/B autoreaktif & autoantibodi (fase transisi), serta rekrutmen sel imun bawaan dan adaptif yang merusak jaringan (fase efektor)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "4 kelompok kelainan utama dalam Imunopatologi",
+   "belakang": "Hipersensitivitas, Autoimun, Defisiensi Imun, dan Graft versus Host (BUKAN imun seluler)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Pembagian 4 kelompok kelainan imunopatologi (#232) merupakan pengantar umum imunologi klinik di luar slide bab 14."
+ ],
+ "visual": []
+}

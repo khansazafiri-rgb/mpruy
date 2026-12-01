@@ -1,0 +1,54 @@
+{
+ "id": "sintesis-hpt-axis-kasus",
+ "judul": "Kasus pembuka, sintesis hormon tiroid, protein pembawa, dan aksis HPT",
+ "slides": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana tahapan sintesis hormon T3/T4 di sel folikel tiroid, berapa persen hormon yang terikat protein pembawa, dan bagaimana membedakan kelainan tiroid primer vs sentral dari arah korelasi TSH dan T3/T4?",
+ "dariNol": "**Kasus Pembuka (Slide 3–10)**: Ny. S (70 th), keluhan berdebar 2 tahun, penurunan berat badan, diare 4×/hari, massa leher 6×5 cm kenyal tidak nyeri, **eksoftalmos (+)**, tremor (+), TD 160/90 mmHg. Lab: **TSH sangat rendah (0,0090 → 0,0040 µIU/mL)** dan **fT4 tinggi (3,28 → 3,37 ng/dL)** disertai anemia mikrositik, trombositopenia, kreatinin 1,4 mg/dL, dan proteinuria 2+ → diagnosis **Hipertiroidisme ec Struma Nodosa**.",
+ "standar": "### Sintesis & Transportasi Hormon Tiroid (Slide 12–14, 16)\n1. **Iodide trapping**: iodida anorganik masuk sel folikel lewat ***sodium-iodide symporter* (NIS)** yang dipacu TSH (defisiensi iodida memacu pompa; kelebihan iodida menghambat ambilan).\n2. **Oksidasi & organifikasi**: iodida dioksidasi oleh ***thyroidal peroxidase* (TPO)** lalu berikatan dengan tirosin pada **tiroglobulin** membentuk MIT/DIT.\n3. **Coupling & sekresi**: penggabungan MIT/DIT membentuk **T3/T4** yang disimpan di koloid folikel; stimulasi **TSH** memicu endositosis koloid dan pelepasan T3/T4 ke sirkulasi.\n4. **Protein pembawa**: karena hidrofobik, **99,97% T4** dan **99,7% T3** beredar terikat pada **TBG** (*thyroxine-binding globulin* — afinitas tertinggi, mengikat 75% T4), **transtiretin (TTR / TBPA)**, dan **albumin**. Hanya fraksi bebas (**fT4, fT3**) yang aktif secara biologis. Kehamilan & estrogen meningkatkan TBG → Total T4/T3 naik tetapi **fT4/fT3 tetap normal**.\n{{img:s12c}}\n### Aksis Hipotalamus–Hipofisis–Tiroid (HPT) & Klasifikasi Kelainan (Slide 15, 17–19)\n- **TRH** (tripeptida hipotalamus; juga merangsang prolaktin) memacu hipofisis anterior menyekresi **TSH** → memacu tiroid memproduksi T4/T3, yang kemudian memberi **umpan balik negatif** ke hipotalamus dan hipofisis.\n- **Kelainan Primer (kelenjar tiroid)**: **TSH berkorelasi negatif** terhadap T3/T4 (hipertiroid primer: TSH ↓, fT4 ↑; hipotiroid primer: TSH ↑, fT4 ↓).\n- **Kelainan Sentral** (sekunder = hipofisis anterior; tersier = hipotalamus): **TSH berkorelasi positif** terhadap T3/T4 (hipotiroid sentral: TSH ↓/N, fT4 ↓).\n{{img:s15c}}\n{{viz:tiroid-aksis}}\n",
+ "ringkas": [
+  "**Kelainan primer**: TSH & fT4 bergerak **berlawanan arah**; **kelainan sentral** (hipofisis/hipotalamus): TSH & fT4 bergerak **searah**. **TBG** mengikat 75% T4 plasma."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa ibu hamil atau pengguna kontrasepsi estrogen memiliki Total T4/T3 meningkat padahal status tiroidnya eutiroid?",
+   "jawab": "Karena estrogen meningkatkan sintesis protein pembawa TBG sehingga fraksi hormon terikat (Total T4/T3) naik, sementara fraksi bebas yang aktif secara biologis (fT4/fT3) tetap normal."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Korelasi TSH vs fT4 pada gangguan tiroid Primer vs Sentral",
+   "belakang": "Primer: berkorelasi negatif (berlawanan arah); Sentral (hipofisis/hipotalamus): berkorelasi positif (searah)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "tiroid-aksis",
+   "tipe": "spec",
+   "file": "content/visual/tiroid-aksis.json"
+  }
+ ]
+}

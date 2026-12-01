@@ -1,0 +1,60 @@
+{
+ "id": "serologi-antibodi-vaksin",
+ "judul": "Serologi antibodi SARS-CoV-2 (Nukleokapsid vs S-RBD) dan batasannya",
+ "slides": [
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79
+ ],
+ "soal": [
+  426
+ ],
+ "pemicu": "Apa perbedaan antibodi anti-Nukleokapsid dan anti-S-RBD, kapan IgM/IgA/IgG muncul, apa kegunaan sah uji antibodi COVID-19, dan mengapa CDC/FDA tidak merekomendasikannya untuk menilai vaksinasi?",
+ "dariNol": "**Pemeriksaan antibodi SARS-CoV-2** mendeteksi respons imun humoral (IgM, IgG, IgA, atau Total Ab) melalui *binding antibody assays* (ICT/rapid test, ELISA, CLIA, IFA) maupun *neutralizing antibody assays* (**PRNT** = *gold standard* netralisasi, *microneutralization*, *pseudotyped virus*, sVNT; slide 59, 72–73).",
+ "standar": "- **Target antigen (slide 61–63)**: **Nukleokapsid (N)** (paling melimpah & imunodominan, sangat sensitif) vs **Spike S1 / S-RBD** (berkorelasi lebih tinggi dengan aktivitas netralisasi terhadap ikatan reseptor ACE-2). Rapid test antibodi IgM/IgG dapat mengalami **reaksi silang (*cross-reactive epitope*) dengan SARS-CoV** (#421).\n- **Kinetika serokonversi (slide 64–68)**: **IgM** serokonversi hari 4–14 (puncak minggu 2–5, turun minggu 3–5); **IgA** hari 4–11 (puncak hari 16–22); **IgG** hari 12–15 (puncak minggu 3–7, bertahan lebih lama). Konfirmasi infeksi baru memakai *paired sera* (jarak ≥14 hari). Pasien rawat jalan (gejala ringan) memiliki titer antibodi lebih rendah dan lebih cepat menghilang dibanding pasien rawat inap.\n{{img:s65c}}\n### Kegunaan & Batasan Uji Antibodi (Slide 60, 74–79, #426)\n- **Kegunaan yang diakui**: (1) **penunjang diagnosis bila NAAT 2× negatif** pada suspek kuat COVID-19 (slide 79), (2) **surveilans** epidemiologi, (3) skrining penelitian/epidemiologi, dan (4) **skrining donor plasma konvalesen**.\n- **Batasan terhadap vaksinasi (CDC & FDA, Slide 74)**: tes antibodi mandiri **TIDAK direkomendasikan** sebagai syarat/evaluasi proteksi pascavaksinasi karena belum ada *cut-off* kadar protektif serologis yang baku, tidak menilai imunitas seluler, dan hasil antar platform (misal vaksin *inactivated* membentuk anti-S + anti-N sedangkan mRNA/vektor hanya anti-S; slide 70, 76) tidak dapat dibandingkan langsung.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Antibodi **anti-S-RBD** berkorelasi dengan netralisasi (**PRNT** = *gold standard*); uji antibodi berguna untuk **NAAT 2× negatif, surveilans, dan plasma konvalesen**, tetapi **BUKAN syarat/evaluasi vaksinasi**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #426** (pemeriksaan antibodi untuk COVID-19 dapat digunakan untuk hal berikut, **KECUALI**): diagnosis pada NAAT 2× negatif, surveilans, skrining, dan plasma konvalesen digunakan → jawab **Vaksinasi (E)** (selaras rekomendasi CDC & FDA slide 74)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa hasil pemeriksaan antibodi pascavaksinasi Sinovac/Sinopharm berbeda profilnya dengan pascavaksinasi Pfizer/Moderna?",
+   "jawab": "Karena vaksin inactivated whole-virus (Sinovac/Sinopharm) menginduksi antibodi terhadap seluruh komponen virus (Spike dan Nukleokapsid), sedangkan vaksin mRNA (Pfizer/Moderna) hanya menginduksi antibodi terhadap protein Spike (anti-S/S-RBD)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Gold standard uji antibodi netralisasi SARS-CoV-2",
+   "belakang": "PRNT (Plaque Reduction Neutralization Test)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

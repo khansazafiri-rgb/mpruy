@@ -1,0 +1,47 @@
+{
+ "id": "prokalsitonin-pct",
+ "judul": "Prokalsitonin (PCT): biologi, kinetika, dan ambang risiko sepsis",
+ "slides": [
+  36,
+  37,
+  38,
+  39
+ ],
+ "soal": [
+  391
+ ],
+ "pemicu": "Mengapa prokalsitonin (PCT) jauh lebih spesifik untuk infeksi bakteri daripada virus, jaringan mana yang memproduksinya saat sepsis, dan bagaimana interpretasi ambang < 0,5 hingga > 2 ng/mL?",
+ "dariNol": "**Prokalsitonin (PCT)** adalah **propeptida (prohormon) dari hormon kalsitonin** yang terdiri dari **116 asam amino (12,3 kDa)** (terdiri dari N-Pro, Kalsitonin, dan Katakalsin; slide 36).",
+ "standar": "- **Sumber produksi (#391)**: dalam keadaan sehat normal, PCT hanya diproduksi oleh sel C kelenjar tiroid lalu diubah menjadi kalsitonin; namun **saat terjadi infeksi bakteri sistemik / sepsis**, PCT diproduksi secara masif oleh **berbagai jaringan ekstratiroid** (hati, paru, usus, leukosit/makrofag) — **bukan oleh sel C tiroid saja**.\n- **Spesifisitas & kinetika (Slide 36–38)**: **diinduksi secara spesifik oleh infeksi bakteri** (kadar tetap rendah/normal pada infeksi virus atau penyakit autoimun); meningkat sangat cepat dalam **3–4 jam** pascapaparan bakteri (rentang < 0,05 hingga 1.000 ng/mL), waktu paruh pendek **~24 jam** yang tidak bergantung fungsi ginjal, dan meningkat sejajar dengan derajat keparahan (sepsis berat → syok septik).\n### Interpretasi Nilai Rujukan PCT (kecuali neonatus < 48 jam; Metode ELFA, Slide 39)\n| Kadar PCT (ng/mL) | Interpretasi Klinis |\n|---|---|\n| **< 0,05** | Individu sehat normal |\n| **< 0,5** | Probabilitas sepsis rendah; kemungkinan infeksi lokal |\n| **0,5 – 2,0** | ***Grey zone*** → wajib diukur ulang **6–12 jam kemudian** |\n| **> 2,0** | **Probabilitas sepsis tinggi** |\n{{kotak:0}}\n",
+ "ringkas": [
+  "**PCT**: prohormon kalsitonin, spesifik **infeksi bakteri** (rendah pada virus), naik cepat **3–4 jam** (t½ ~24 jam), saat sepsis diproduksi **luas di jaringan ekstratiroid**; **> 2 ng/mL** = risiko sepsis tinggi."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #391** (hal yang **tidak benar** tentang prokalsitonin): jawab **Diproduksi oleh sel C kelenjar tiroid saja pada saat terjadi infeksi bakteri (C)** — salah karena saat infeksi bakteri/sepsis, PCT diproduksi luas oleh jaringan ekstratiroid (opsi A, B, D, E semuanya benar sesuai slide 36–37)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Kapan kadar Prokalsitonin (PCT) berada pada grey zone dan apa tindak lanjut yang dianjurkan?",
+   "jawab": "Kadar 0,5–2,0 ng/mL merupakan grey zone; pemeriksaan harus diulang 6–12 jam kemudian untuk melihat tren kenaikan atau penurunan."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Ambang interpretasi Prokalsitonin (PCT) pada kecurigaan sepsis",
+   "belakang": "< 0,05 sehat; < 0,5 risiko sepsis rendah; 0,5–2,0 grey zone (ulang 6–12 jam); > 2,0 ng/mL probabilitas sepsis tinggi"
+  }
+ ],
+ "istilah": [
+  "prokalsitonin"
+ ],
+ "tautan": [
+  "sepsis"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

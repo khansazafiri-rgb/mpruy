@@ -1,0 +1,20 @@
+{
+ "istilah": [
+  {
+   "k": "apl",
+   "t": "Antibodi Antifosfolipid (aPL)",
+   "a": "Tiga penanda laboratorium utama APS: Lupus Antikoagulan (LAC), anti-Kardiolipin (aCL IgG/IgM), dan anti-β2-Glikoprotein I (aβ2GPI IgG/IgM) yang harus positif persisten ≥ 12 minggu.",
+   "cari": [
+    "Antibodi Antifosfolipid"
+   ]
+  },
+  {
+   "k": "ana-iif",
+   "t": "ANA Imunofluoresens Indirek (HEp-2 IIF)",
+   "a": "Metode skrining baku emas ANA (fluoresensi hijau apel) yang menampilkan titer dan pola ICAP (Nuclear, Cytoplasmic, Mitotic), namun butuh ahli, lebih lama, dan berisiko positif palsu.",
+   "cari": [
+    "ANA Imunofluoresens Indirek"
+   ]
+  }
+ ]
+}

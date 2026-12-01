@@ -1,0 +1,113 @@
+{
+ "id": "anemia-pohon-mcv",
+ "jenis": "pohon",
+ "judul": "Anemia apa ini? Mulai dari ukuran eritrosit (MCV)",
+ "caption": "Latihan pendekatan morfologi: MCV memilah anemia mikrositik, normositik, dan makrositik. Langkah berikutnya selalu mencari penyebabnya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Daftar penyebab per kelompok MCV adalah pengetahuan umum hematologi; slide membahas tiap penyakitnya di bagian lain bab ini.",
+ "cek": [
+  "mikrositik",
+  "makrositik",
+  "normositik"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Berapa MCV pasien?",
+   "opsi": [
+    {
+     "t": "MCV < 80 fL (mikrositik)",
+     "ke": "mi"
+    },
+    {
+     "t": "MCV 80–100 fL (normositik)",
+     "ke": "no"
+    },
+    {
+     "t": "MCV > 100 fL (makrositik)",
+     "ke": "ma"
+    }
+   ]
+  },
+  "mi": {
+   "tanya": "Cadangan besi dan TIBC?",
+   "opsi": [
+    {
+     "t": "Besi serum ↓, TIBC ↑, feritin ↓",
+     "ke": "adb"
+    },
+    {
+     "t": "Besi serum ↓, TIBC ↓/N, feritin N/↑",
+     "ke": "acd"
+    },
+    {
+     "t": "Besi/feritin normal, jumlah eritrosit tinggi, Hb elektroforesis abnormal",
+     "ke": "tal"
+    }
+   ]
+  },
+  "adb": {
+   "hasil": "Anemia defisiensi besi",
+   "nada": "info",
+   "alasan": "Cadangan besi habis: feritin turun, tubuh menaikkan TIBC untuk menangkap besi."
+  },
+  "acd": {
+   "hasil": "Anemia penyakit kronis",
+   "nada": "info",
+   "alasan": "Hepsidin tinggi mengurung besi di makrofag: besi serum rendah tetapi cadangan (feritin) cukup."
+  },
+  "tal": {
+   "hasil": "Talasemia",
+   "nada": "info",
+   "alasan": "Masalahnya sintesis globin, bukan besi. Eritrosit kecil tetapi jumlahnya banyak."
+  },
+  "no": {
+   "tanya": "Retikulosit?",
+   "opsi": [
+    {
+     "t": "Retikulosit ↑ (sumsum merespons)",
+     "ke": "he"
+    },
+    {
+     "t": "Retikulosit ↓ / tidak naik",
+     "ke": "pr"
+    }
+   ]
+  },
+  "he": {
+   "hasil": "Anemia hemolitik atau perdarahan akut",
+   "nada": "warn",
+   "alasan": "Sumsum tulang sehat dan berusaha mengganti sel yang hilang, sehingga retikulosit naik."
+  },
+  "pr": {
+   "hasil": "Gagal produksi (aplastik, penyakit kronis awal, infiltrasi sumsum)",
+   "nada": "warn",
+   "alasan": "Sumsum tidak menaikkan produksi, jadi retikulosit rendah."
+  },
+  "ma": {
+   "tanya": "Apakah ada hipersegmentasi neutrofil dan makro-ovalosit?",
+   "opsi": [
+    {
+     "t": "Ya (megaloblastik)",
+     "ke": "mg"
+    },
+    {
+     "t": "Tidak (makrositik non-megaloblastik)",
+     "ke": "nm"
+    }
+   ]
+  },
+  "mg": {
+   "hasil": "Defisiensi vitamin B12 atau folat",
+   "nada": "bad",
+   "alasan": "Sintesis DNA terganggu, inti terlambat matang dibanding sitoplasma (asinkron)."
+  },
+  "nm": {
+   "hasil": "Penyakit hati, hipotiroid, alkohol, retikulositosis, MDS",
+   "nada": "neutral",
+   "alasan": "Membran eritrosit bertambah tanpa gangguan sintesis DNA."
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "id": "presipitasi",
+ "judul": "Presipitasi: antigen larut bertemu antibodi larut",
+ "slides": [
+  8,
+  9,
+  10,
+  11
+ ],
+ "soal": [],
+ "pemicu": "Mengapa dua cairan bening bisa menjadi keruh bila dicampur?",
+ "dariNol": "Pada **presipitasi**, baik antigen maupun antibodi dalam bentuk **terlarut**. Satu antibodi punya dua lengan pengikat, satu antigen punya beberapa tempat pengikatan. Keduanya saling menyambung menjadi jaring besar (**lattice formation**) hingga cukup besar untuk **terlihat mata**, yaitu endapan.",
+ "standar": "- Mekanisme: **lattice formation**.\n- Media: **cairan (liquid)** atau **gel**.\n{{img:s10c}}\nPresipitasi dalam **cairan**: jumlah antigen dibuat tetap, serum berisi antibodi ditambahkan, terbentuk endapan. Contoh di slide: **VDRL** untuk sifilis dan **Widal**.\n{{img:s11}}\nPresipitasi dalam **gel (radial immunodiffusion/RID)**: antigen dan antibodi **berdifusi bebas ke segala arah** di agar. Pada titik tertentu, tergantung kecepatan difusi dan konsentrasi reaktan, terbentuk **zona ekuivalen** berupa garis atau cincin endapan yang terlihat.\n{{kotak:0}}\n{{kotak:1}}\n",
+ "ringkas": [
+  "Presipitasi: antigen **larut** + antibodi **larut** → endapan; mekanisme **lattice formation**.",
+  "Media: cairan atau gel; **RID** = presipitasi dalam gel."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "mikroskop",
+   "isi": "Pada RID, **diameter cincin endapan** berbanding dengan konsentrasi bahan; dengan kurva baku (slide 11) diameter cincin sampel dapat diubah menjadi kadar."
+  },
+  {
+   "jenis": "klinis",
+   "isi": "Slide dosen menyebut VDRL dan Widal sebagai contoh di bagian presipitasi, sedangkan di slide aglutinasi Widal muncul lagi sebagai uji tabung. ⚠️ Pengelompokan ini berbeda dari buku yang memasukkan keduanya ke flokulasi/aglutinasi; ikuti slide dosen untuk ujian dan lihat bab Pemeriksaan Serologi Penyakit Kelamin dan Tuberkulosis & Tifoid."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa yang membuat reaksi presipitasi terlihat?",
+   "jawab": "Antigen dan antibodi terlarut membentuk jaring (lattice) yang cukup besar sebagai endapan terlihat mata."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Mekanisme presipitasi",
+   "belakang": "Lattice formation antara antigen larut dan antibodi larut"
+  }
+ ],
+ "istilah": [
+  "lattice",
+  "rid"
+ ],
+ "tautan": [
+  "penyakit-kelamin",
+  "tb-tifoid"
+ ],
+ "perluDicek": [
+  "Pengelompokan VDRL dan Widal di slide presipitasi vs aglutinasi tidak konsisten antar sumber; ikuti slide dosen untuk ujian."
+ ],
+ "visual": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": "tex-light",
+ "jenis": "pohon",
+ "judul": "Kriteria Light: transudat atau eksudat pada cairan pleura?",
+ "caption": "Cukup satu kriteria terpenuhi untuk menyebut eksudat. Pada pasien gagal jantung yang mendapat diuretik, hasil dapat menyerupai eksudat (pseudoeksudat).",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Ambang kriteria Light dari textbook baku (rasio protein > 0,5; rasio LDH > 0,6).",
+ "cek": [
+  "Light",
+  "pseudoeksudat"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Rasio protein cairan/serum?",
+   "opsi": [
+    {
+     "t": "> 0,5",
+     "ke": "eks"
+    },
+    {
+     "t": "≤ 0,5",
+     "ke": "q2"
+    }
+   ]
+  },
+  "q2": {
+   "tanya": "Rasio LDH cairan/serum, atau LDH cairan > 2/3 batas atas normal serum?",
+   "opsi": [
+    {
+     "t": "Ya, salah satunya terpenuhi",
+     "ke": "eks"
+    },
+    {
+     "t": "Tidak",
+     "ke": "tra"
+    }
+   ]
+  },
+  "eks": {
+   "hasil": "Eksudat",
+   "nada": "bad",
+   "alasan": "Penyebab: pneumonia, TB, keganasan. Bila pasien gagal jantung dan dalam diuretik, pikirkan pseudoeksudat."
+  },
+  "tra": {
+   "hasil": "Transudat",
+   "nada": "good",
+   "alasan": "Tekanan hidrostatik naik atau onkotik turun: gagal jantung, sirosis, sindrom nefrotik."
+  }
+ }
+}

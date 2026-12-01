@@ -1,0 +1,49 @@
+{
+ "id": "hemo-hitung-manual",
+ "jenis": "banding",
+ "judul": "Tiga pemeriksaan hitung sel manual: pengencer dan kegunaannya",
+ "caption": "Setiap jenis sel memakai larutan pengencer sendiri yang menghancurkan sel lain atau mewarnainya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Komposisi larutan dari textbook, bukan hasil baca slide.",
+ "cek": [
+  "Turk",
+  "Hayem",
+  "Rees-Ecker"
+ ],
+ "baris": [
+  "Sel yang dihitung",
+  "Larutan",
+  "Prinsip"
+ ],
+ "panel": [
+  {
+   "judul": "Turk",
+   "nada": "info",
+   "nilai": [
+    "Leukosit",
+    "Asam asetat + gentian violet",
+    "Asam asetat melisiskan eritrosit; inti leukosit terwarnai"
+   ]
+  },
+  {
+   "judul": "Rees-Ecker",
+   "nada": "warn",
+   "nilai": [
+    "Trombosit",
+    "Natrium sitrat + formalin + brilliant cresyl blue",
+    "Trombosit terwarnai dan terfiksasi"
+   ]
+  },
+  {
+   "judul": "Hayem",
+   "nada": "good",
+   "nilai": [
+    "Eritrosit",
+    "Natrium sulfat, NaCl, HgCl₂",
+    "Menjaga bentuk eritrosit; tidak melisiskan sel"
+   ]
+  }
+ ]
+}

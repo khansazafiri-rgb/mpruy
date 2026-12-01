@@ -1,0 +1,331 @@
+{
+ "bab": "asam-basa-elektrolit",
+ "judul": "Gangguan Asam Basa / Elektrolit",
+ "jumlah": 11,
+ "soal": [
+  {
+   "id": "asam-basa-elektrolit-245",
+   "bab": "asam-basa-elektrolit",
+   "nomorAsli": 245,
+   "tipe": "sebab_akibat",
+   "subtopik": "nilai-rujukan-kritis-kalsium",
+   "stem": "Pasca strumektomi dapat terjadi tetani\nSEBAB\nStrumektomi sebabkan hipokalsemia",
+   "opsi": {
+    "A": "Pernyataan benar, alasan benar, berhubungan sebab-akibat",
+    "B": "Pernyataan benar, alasan benar, tidak berhubungan sebab-akibat",
+    "C": "Pernyataan benar, alasan salah",
+    "D": "Pernyataan salah, alasan benar",
+    "E": "Pernyataan salah, alasan salah"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pernyataan dan alasan keduanya benar serta berhubungan sebab-akibat: strumektomi (tiroidektomi) berisiko mencederai/mengangkat kelenjar paratiroid sehingga terjadi hipokalsemia yang memicu tetani.",
+    "opsi": {}
+   },
+   "tautanBagian": "asam-basa-elektrolit#nilai-rujukan-kritis-kalsium",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "asam-basa-elektrolit-246",
+   "bab": "asam-basa-elektrolit",
+   "nomorAsli": 246,
+   "tipe": "1234",
+   "subtopik": "elektrolit-kompartemen",
+   "stem": "Yang jumlahnya lebih banyak di ekstrasel dibanding intrasel:\n1) natrium\n2) klorida\n3) bikarbonat\n4) kalium",
+   "opsi": {
+    "A": "1, 2, dan 3 benar",
+    "B": "1 dan 3 benar",
+    "C": "2 dan 4 benar",
+    "D": "Hanya 4 yang benar",
+    "E": "Semua benar (1, 2, 3, dan 4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Elektrolit utama yang konsentrasinya jauh lebih tinggi di ruang ekstrasel dibanding intrasel adalah natrium (1), klorida (2), dan bikarbonat (3), sedangkan kalium (4) dominan di intrasel.",
+    "opsi": {}
+   },
+   "tautanBagian": "asam-basa-elektrolit#elektrolit-kompartemen",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "asam-basa-elektrolit-247",
+   "bab": "asam-basa-elektrolit",
+   "nomorAsli": 247,
+   "tipe": "mcq",
+   "subtopik": "agd-interpretasi",
+   "stem": "Pemeriksaan asam basa darah dengan cara:",
+   "opsi": {
+    "A": "pemeriksaan darah lengkap",
+    "B": "pemeriksaan urin lengkap",
+    "C": "analisa cairan tubuh",
+    "D": "viskositas darah",
+    "E": "gas darah"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Status keseimbangan asam basa darah dinilai melalui pemeriksaan Analisis Gas Darah (AGD) yang mengukur pH, pCO2, dan HCO3-.",
+    "opsi": {}
+   },
+   "tautanBagian": "asam-basa-elektrolit#agd-interpretasi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "asam-basa-elektrolit-248",
+   "bab": "asam-basa-elektrolit",
+   "nomorAsli": 248,
+   "tipe": "mcq",
+   "subtopik": "agd-interpretasi",
+   "stem": "PH = 7,5 (N: 7,35-7,45), PCO2 = 42 mmhg (N: 35-45), HCO3 = 33 mmol/l (N: 22-26). Interpretasi?",
+   "opsi": {
+    "A": "alkalosis metabolik tanpa kompensasi",
+    "B": "alkalosis metabolik dengan kompensasi acidosis metabolik",
+    "C": "acidosis metabolik tanpa kompensasi",
+    "D": "acidosis metabolik dengan kompensasi alkalosis metabolik",
+    "E": "acidosis metabolik dengan kompensasi alkalosis respiratorik"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "pH meningkat (7,5 = alkalosis), HCO3- meningkat (33 = metabolik), dan pCO2 masih dalam rentang normal (42 mmHg), sehingga interpretasinya adalah alkalosis metabolik tanpa kompensasi.",
+    "opsi": {}
+   },
+   "tautanBagian": "asam-basa-elektrolit#agd-interpretasi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "asam-basa-elektrolit-249",
+   "bab": "asam-basa-elektrolit",
+   "nomorAsli": 249,
+   "tipe": "mcq",
+   "subtopik": "regulasi-asam-basa",
+   "stem": "Organ untuk mengatur asam basa tubuh?",
+   "opsi": {
+    "A": "Lien",
+    "B": "Timus",
+    "C": "Pulmo",
+    "D": "Bone marrow",
+    "E": "Pankreas"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Paru-paru (pulmo) bersama ginjal merupakan dua organ utama pengatur keseimbangan asam basa tubuh melalui regulasi ekskresi CO2.",
+    "opsi": {}
+   },
+   "tautanBagian": "asam-basa-elektrolit#regulasi-asam-basa",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "asam-basa-elektrolit-250",
+   "bab": "asam-basa-elektrolit",
+   "nomorAsli": 250,
+   "tipe": "mcq",
+   "subtopik": "agd-interpretasi",
+   "stem": "Berikut hasil pemeriksaan laboratorium seorang pasien pH = 7,48 ( Normal: 7,35-7,45 ) pCO 2 = 32 mmHg ( Normal: 35-45 mmHg ) HCO 3 - = 21 mmol/l ( Normal: 22-26 mmol/l ) Interpretasi kelainan berdasarkan hasil tersebut adalah",
+   "opsi": {
+    "A": "Asidosis metabolik dengan kompensasi alkalosis respiratorik",
+    "B": "Asidosis metabolik tanpa kompensasi",
+    "C": "Alkalosis respiratorik tanpa kompensasi",
+    "D": "Normal",
+    "E": "Alkalosis respiratorik dengan kompensasi asidosis metabolik *"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "pH naik (7,48 = alkalosis), pCO2 turun (32 = respiratorik primer), dan HCO3- ikut turun (21 = kompensasi metabolik/asidosis metabolik parsial), sehingga hasilnya alkalosis respiratorik dengan kompensasi asidosis metabolik.",
+    "opsi": {}
+   },
+   "tautanBagian": "asam-basa-elektrolit#agd-interpretasi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "asam-basa-elektrolit-251",
+   "bab": "asam-basa-elektrolit",
+   "nomorAsli": 251,
+   "tipe": "mcq",
+   "subtopik": "regulasi-asam-basa",
+   "stem": "Organ yang berperan penting dalam regulasi asam basa tubuh",
+   "opsi": {
+    "A": "Paru",
+    "B": "otot tulang",
+    "C": "Liver",
+    "D": "Usus",
+    "E": "Kulit"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Paru-paru berperan penting dan cepat dalam regulasi asam basa tubuh dengan mengatur ventilasi untuk membuang atau menahan CO2.",
+    "opsi": {}
+   },
+   "tautanBagian": "asam-basa-elektrolit#regulasi-asam-basa",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "asam-basa-elektrolit-252",
+   "bab": "asam-basa-elektrolit",
+   "nomorAsli": 252,
+   "tipe": "mcq",
+   "subtopik": "agd-interpretasi",
+   "stem": "Pemeriksaan laboratorium untuk mengetahui kelainan asam basa darah adalah",
+   "opsi": {
+    "A": "Analisis gas darah",
+    "B": "Osmolalitas darah",
+    "C": "Darah lengkap",
+    "D": "Urine lengkap",
+    "E": "Osmolaritas darah"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Analisis gas darah (AGD) merupakan pemeriksaan laboratorium utama untuk menilai pH, pCO2, pO2, dan bikarbonat guna menentukan gangguan asam basa darah.",
+    "opsi": {}
+   },
+   "tautanBagian": "asam-basa-elektrolit#agd-interpretasi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "asam-basa-elektrolit-253",
+   "bab": "asam-basa-elektrolit",
+   "nomorAsli": 253,
+   "tipe": "mcq",
+   "subtopik": "agd-interpretasi",
+   "stem": "Berikut hasil pemeriksaan laboratorium seorang pasien\npH = 7,48     ( Normal: 7,35-7,45 ) pC02 = 32 mmHg\n( Normal: 35-45 mmHg ) HCO3- = 21 mmolll\n( Normal: 22-26 mmolll )\nInterpretasi kelainan berdasarkan hasil tersebut adalah:",
+   "opsi": {
+    "A": "Asidosis metabolik dengan kompensasi alkalosis respiratorik",
+    "B": "Alkalosis respiratorik tanpa kompensasi",
+    "C": "Alkalosis respiratorik dengan kompensasi asidosis metabolik",
+    "D": "Normal",
+    "E": "Asidosis metabolik tanpa kompensasi"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Dengan pH 7,48 (alkalosis), pCO2 32 mmHg (turun/respiratorik), dan HCO3- 21 mmol/L (turun sebagai kompensasi ginjal), kelainannya adalah alkalosis respiratorik dengan kompensasi asidosis metabolik.",
+    "opsi": {}
+   },
+   "tautanBagian": "asam-basa-elektrolit#agd-interpretasi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "asam-basa-elektrolit-254",
+   "bab": "asam-basa-elektrolit",
+   "nomorAsli": 254,
+   "tipe": "mcq",
+   "subtopik": "regulasi-asam-basa",
+   "stem": "Organ yang berperan penting dalam regulasi asam basa tubuh:",
+   "opsi": {
+    "A": "Kulit",
+    "B": "Usus",
+    "C": "Liver",
+    "D": "Otot tulang",
+    "E": "Paru-Paru"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Paru-paru (bersama ginjal) merupakan organ kunci dalam mempertahankan homeostasis pH darah melalui pengaturan kadar karbon dioksida.",
+    "opsi": {}
+   },
+   "tautanBagian": "asam-basa-elektrolit#regulasi-asam-basa",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "asam-basa-elektrolit-255",
+   "bab": "asam-basa-elektrolit",
+   "nomorAsli": 255,
+   "tipe": "mcq",
+   "subtopik": "agd-interpretasi",
+   "stem": "Pemeriksaan laboratorium untuk mengetahui kelainan asam basa darah adalah:",
+   "opsi": {
+    "A": "Darah lengkap",
+    "B": "Analisis gas darah",
+    "C": "Urine lengkap",
+    "D": "Osmolalitas darah",
+    "E": "Osmolaritas darah"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pemeriksaan Analisis Gas Darah (AGD) arteri digunakan untuk mendiagnosis jenis dan derajat kompensasi kelainan asam basa darah.",
+    "opsi": {}
+   },
+   "tautanBagian": "asam-basa-elektrolit#agd-interpretasi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 11,
+  "bertanda": 0,
+  "tanpaPilihan": 0
+ }
+}

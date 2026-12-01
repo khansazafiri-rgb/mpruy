@@ -1,0 +1,50 @@
+{
+ "s17c": {
+  "slide": 17,
+  "clip": [
+   0.19,
+   0.18,
+   0.88,
+   0.9
+  ],
+  "alt": "Kriteria diagnosis Diabetes Mellitus menurut ADA/PERKENI: FPG ≥126 mg/dL, 2h-PG OGTT ≥200 mg/dL, HbA1c ≥6,5%, atau gejala klasik + GDS ≥200 mg/dL",
+  "caption": "Kriteria diagnosis Diabetes Mellitus menurut ADA/PERKENI: FPG ≥126 mg/dL, 2h-PG OGTT ≥200 mg/dL, HbA1c ≥6,5%, atau gejala klasik + GDS ≥200 mg/dL",
+  "lihat": "Tanpa gejala hiperglikemia yang jelas, diagnosis memerlukan dua hasil uji abnormal."
+ },
+ "s19c": {
+  "slide": 19,
+  "clip": [
+   0.03,
+   0.42,
+   0.62,
+   0.89
+  ],
+  "alt": "Mekanisme kimia pembentukan HbA1c: kondensasi glukosa + hemoglobin → Schiff base → Amadori rearrangement membentuk HbA1c stabil",
+  "caption": "Mekanisme kimia pembentukan HbA1c: kondensasi glukosa + hemoglobin → Schiff base → Amadori rearrangement membentuk HbA1c stabil",
+  "lihat": "Reaksi ini berlangsung sebanding dengan kadar glukosa darah dan lama hidup eritrosit."
+ },
+ "s20c": {
+  "slide": 20,
+  "clip": [
+   0.1,
+   0.28,
+   0.79,
+   0.89
+  ],
+  "alt": "Pembagian fraksi hemoglobin dewasa: HbA (97%) terdiri dari HbA0 (94%) dan HbA1 (6%), di mana HbA1c menyumbang 60–70% dari total HbA1",
+  "caption": "Pembagian fraksi hemoglobin dewasa: HbA (97%) terdiri dari HbA0 (94%) dan HbA1 (6%), di mana HbA1c menyumbang 60–70% dari total HbA1",
+  "lihat": "Indonesia berada di 'Thalassemia Belt' (31% karier) sehingga varian Hb (HbE, talasemia) dapat mengganggu metode ion-exchange HPLC."
+ },
+ "s68c": {
+  "slide": 68,
+  "clip": [
+   0.18,
+   0.09,
+   0.82,
+   0.87
+  ],
+  "alt": "Matriks klasifikasi KDIGO Chronic Kidney Disease (CKD) berdasarkan kategori eGFR (G1–G5) dan kategori Albuminuria (A1 <30, A2 30–299, A3 ≥300 mg/g)",
+  "caption": "Matriks klasifikasi KDIGO Chronic Kidney Disease (CKD) berdasarkan kategori eGFR (G1–G5) dan kategori Albuminuria (A1 <30, A2 30–299, A3 ≥300 mg/g)",
+  "lihat": "Kombinasi GFR dan albuminuria memandu frekuensi pemantauan dan rujukan nefrologi."
+ }
+}

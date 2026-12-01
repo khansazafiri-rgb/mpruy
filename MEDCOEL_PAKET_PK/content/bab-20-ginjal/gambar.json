@@ -1,0 +1,74 @@
+{
+ "s26c": {
+  "slide": 26,
+  "clip": [
+   0.02,
+   0.07,
+   0.46,
+   0.97
+  ],
+  "alt": "Skema anatomi ginjal, pembuluh darah besar (aorta, vena cava inferior), ureter, kandung kemih, dan uretra (⚠️ dibaca dari gambar lampiran .ppt)",
+  "caption": "Skema anatomi ginjal, pembuluh darah besar (aorta, vena cava inferior), ureter, kandung kemih, dan uretra (⚠️ dibaca dari gambar lampiran .ppt)",
+  "lihat": "Saluran kemih dibagi menjadi saluran kemih atas (ginjal, ureter) dan bawah (kandung kemih, uretra)."
+ },
+ "s29c": {
+  "slide": 29,
+  "clip": [
+   0.02,
+   0.07,
+   0.48,
+   0.97
+  ],
+  "alt": "Skema membran filtrasi glomerulus: lumen kapiler dengan fenestrasi, membrana basalis, foot processes (podosit), dan ruang Bowman (⚠️ dibaca dari gambar lampiran .ppt)",
+  "caption": "Skema membran filtrasi glomerulus: lumen kapiler dengan fenestrasi, membrana basalis, foot processes (podosit), dan ruang Bowman (⚠️ dibaca dari gambar lampiran .ppt)",
+  "lihat": "Sawar inilah yang menahan eritrosit dan protein besar agar tidak bocor ke urin."
+ },
+ "s31c": {
+  "slide": 31,
+  "clip": [
+   0.02,
+   0.07,
+   0.25,
+   0.97
+  ],
+  "alt": "Daftar panel pemeriksaan laboratorium faal ginjal di RSUD Dr. Soetomo: BUN, Kreatinin, Kreatinin Urine, Klirens Kreatinin, dan Asam Urat (⚠️ dibaca dari gambar lampiran .ppt)",
+  "caption": "Daftar panel pemeriksaan laboratorium faal ginjal di RSUD Dr. Soetomo: BUN, Kreatinin, Kreatinin Urine, Klirens Kreatinin, dan Asam Urat (⚠️ dibaca dari gambar lampiran .ppt)",
+  "lihat": "Panel ginjal ini berdampingan dengan panel hati pada lembar permintaan lab."
+ },
+ "s32c": {
+  "slide": 32,
+  "clip": [
+   0.02,
+   0.07,
+   0.72,
+   0.97
+  ],
+  "alt": "Penyebab penurunan dan peningkatan kadar Serum Urea berdasarkan tingkat kenaikannya (⚠️ dibaca dari gambar lampiran .ppt)",
+  "caption": "Penyebab penurunan dan peningkatan kadar Serum Urea berdasarkan tingkat kenaikannya (⚠️ dibaca dari gambar lampiran .ppt)",
+  "lihat": "Perhatikan urea tidak spesifik ginjal: dehidrasi, diet tinggi protein, dan perdarahan saluran cerna (GI bleed) dapat menaikkannya, sedangkan penyakit hati berat menurunkannya."
+ },
+ "s33c": {
+  "slide": 33,
+  "clip": [
+   0.02,
+   0.07,
+   0.66,
+   0.97
+  ],
+  "alt": "Penyebab penurunan dan peningkatan Plasma Creatinine (⚠️ dibaca dari gambar lampiran .ppt)",
+  "caption": "Penyebab penurunan dan peningkatan Plasma Creatinine (⚠️ dibaca dari gambar lampiran .ppt)",
+  "lihat": "Penurunan terjadi pada kehamilan, kelaparan, wasting disease, kortikosteroid, diet rendah protein, dialisis; peningkatan pada gagal ginjal, dehidrasi, syok, stasis urin, olahraga berat, diet tinggi protein, GI bleeding."
+ },
+ "s34c": {
+  "slide": 34,
+  "clip": [
+   0.02,
+   0.07,
+   0.41,
+   0.97
+  ],
+  "alt": "Daftar penyebab hiperurisemia (BOX 25-1): pembentukan meningkat (primer & sekunder) vs ekskresi menurun (primer & sekunder) (⚠️ dibaca dari gambar lampiran .ppt)",
+  "caption": "Daftar penyebab hiperurisemia (BOX 25-1): pembentukan meningkat (primer & sekunder) vs ekskresi menurun (primer & sekunder) (⚠️ dibaca dari gambar lampiran .ppt)",
+  "lihat": "Kelompokkan menjadi dua mekanisme besar: overproduction (mis. diet tinggi purin, lisis sel leukemia/mieloma/kemoterapi, alkohol) dan underexcretion (mis. penyakit ginjal akut/kronis, diuretik tiazid, salisilat dosis rendah, asidosis laktat/ketoasidosis)."
+ }
+}

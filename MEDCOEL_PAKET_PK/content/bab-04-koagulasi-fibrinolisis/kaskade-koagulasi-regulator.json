@@ -1,0 +1,155 @@
+{
+ "id": "kaskade-koagulasi-regulator",
+ "judul": "Faktor koagulasi (I–XIII), kaskade intrinsik–ekstrinsik–bersama, dan regulator koagulasi",
+ "slides": [
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  60,
+  153,
+  154,
+  155,
+  156
+ ],
+ "soal": [],
+ "pemicu": "Mengapa faktor koagulasi normalnya beredar sebagai proenzim inaktif (*zymogen*), dan bagaimana jalur ekstrinsik yang cepat saling memperkuat dengan jalur intrinsik?",
+ "dariNol": "Seluruh faktor koagulasi normal beredar dalam bentuk inaktif (**zymogen**); saat ada rangsangan, zymogen berubah berantai menjadi enzim aktif dalam **sistem kaskade (*waterfall*)** (slide 14, 153).",
+ "standar": "{{tabel:0}}\n{{img:s156c}}\n{{img:s23c}}\n### Peran Sentral Trombin & Lima Regulator Alamiah Koagulasi (Slide 13, 21–22, 60)\n- **Trombin**: mengaktifkan **F.V & F.VIII** (memperkuat jalur intrinsik), merangsang sekresi ADP & agregasi trombosit, mengubah fibrinogen → fibrin, mengaktifkan F.XIII → XIIIa, sekaligus mengubah plasminogen → plasmin untuk fibrinolisis.\n- **5 Inhibitor fisiologis koagulasi** (slide 13): (1) **Antitrombin-III (AT-III)** menginaktivasi trombin, VIIa, IXa, Xa, XIa, XIIa, plasmin, kalikrein; (2) **Protein C** (dengan kofaktor Protein S) **memecah faktor Va dan VIIIa**; (3) **α2-makroglobulin**; (4) **C1-inhibitor**; (5) **α1-antitripsin**. Selain itu, **aliran darah** mengencerkan faktor aktif dan **RES/hepatosit hati** membersihkan fibrin serta VIIa, IXa, Xa (slide 60).\n{{viz:koag-jalur}}\n",
+ "ringkas": [
+  "Faktor **dependen Vitamin K** (dibuat di hati): **II, VII, IX, dan X** (juga Protein C & S).",
+  "**Jalur ekstrinsik** (cepat) = TF + F.VII; **jalur intrinsik** (lambat) = XII, XI, IX, VIII; **jalur bersama** = X, V, II, I, XIII.",
+  "Regulator utama: **AT-III** (inaktivasi trombin, IXa, Xa, XIa, XIIa) dan **Protein C/S** (memecah **Va dan VIIIa**)."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Daftar 12 Faktor Koagulasi, Sumber, Jalur, dan Konsentrasi Plasma (slide 15–17)",
+   "kolom": [
+    "Faktor",
+    "Nama Lain",
+    "Sumber & Ketergantungan Vit K",
+    "Jalur",
+    "Konsentrasi Plasma"
+   ],
+   "baris": [
+    [
+     "**I**",
+     "Fibrinogen",
+     "Hati",
+     "Bersama (Intrinsik & Ekstrinsik)",
+     "200–400 mg/dL"
+    ],
+    [
+     "**II**",
+     "Protrombin",
+     "Hati (**Vit K dependent**)",
+     "Bersama",
+     "10–20 mg/dL"
+    ],
+    [
+     "**III**",
+     "Tissue Thromboplastin (TF)",
+     "Sebagian besar jaringan",
+     "Ekstrinsik",
+     "0 (di jaringan)"
+    ],
+    [
+     "**IV**",
+     "Kalsium (Ca²⁺)",
+     "Diet & paratiroid",
+     "Bersama",
+     "8–10 mg/dL"
+    ],
+    [
+     "**V**",
+     "Proakselerin",
+     "Hati",
+     "Bersama",
+     "1 mg/dL"
+    ],
+    [
+     "**VII**",
+     "Prokonvertin",
+     "Hati (**Vit K dependent**)",
+     "**Ekstrinsik**",
+     "0,05–1 mg/dL"
+    ],
+    [
+     "**VIII**",
+     "Antihemophilic Factor (AHF)",
+     "Sistem retikuloendotelial (vWF 1 mg/dL)",
+     "**Intrinsik**",
+     "0,01 mg/dL"
+    ],
+    [
+     "**IX**",
+     "Christmas Factor",
+     "Hati (**Vit K dependent**)",
+     "**Intrinsik**",
+     "0,3–0,4 mg/dL"
+    ],
+    [
+     "**X**",
+     "Stuart Factor",
+     "Hati (**Vit K dependent**)",
+     "**Bersama**",
+     "0,8–1 mg/dL"
+    ],
+    [
+     "**XI**",
+     "Plasma Thromboplastin Antecedent (PTA)",
+     "Hati",
+     "**Intrinsik**",
+     "0,5–0,7 mg/dL"
+    ],
+    [
+     "**XII**",
+     "Contact Factor (Hageman)",
+     "Hati",
+     "**Intrinsik**",
+     "3–4 mg/dL"
+    ],
+    [
+     "**XIII**",
+     "Fibrin Stabilizing Factor",
+     "Hati/trombosit",
+     "Bersama",
+     "1–2 mg/dL"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Faktor koagulasi mana saja yang membutuhkan Vitamin K untuk sintesisnya di hati?",
+   "jawab": "Faktor II, VII, IX, dan X."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Faktor yang dipecah oleh Protein C",
+   "belakang": "Faktor Va dan Faktor VIIIa"
+  }
+ ],
+ "istilah": [
+  "zymogen"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "koag-jalur",
+   "tipe": "spec",
+   "file": "content/visual/koag-jalur.json"
+  }
+ ]
+}

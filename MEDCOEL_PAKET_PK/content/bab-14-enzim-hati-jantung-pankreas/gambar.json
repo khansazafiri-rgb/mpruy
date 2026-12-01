@@ -1,0 +1,62 @@
+{
+ "s12c": {
+  "slide": 12,
+  "clip": [
+   0.04,
+   0.23,
+   0.95,
+   0.94
+  ],
+  "alt": "Kurva aktivitas enzim terhadap waktu pada infark miokard (AST, CK total, CK-MB, LDH)",
+  "caption": "Kurva aktivitas enzim terhadap waktu pada infark miokard (AST, CK total, CK-MB, LDH)",
+  "lihat": "CK dan fraksi CK-MB naik paling awal lalu cepat turun, disusul AST dan LDH yang bertahan hingga ~10 hari."
+ },
+ "s17c": {
+  "slide": 17,
+  "clip": [
+   0.05,
+   0.23,
+   0.94,
+   0.91
+  ],
+  "alt": "Perbandingan kurva kinetika biomarker jantung: Mioglobin, Total CK, CK-MB, LDH, dan Troponin I terhadap jam pasca-onset infark",
+  "caption": "Perbandingan kurva kinetika biomarker jantung: Mioglobin, Total CK, CK-MB, LDH, dan Troponin I terhadap jam pasca-onset infark",
+  "lihat": "Mioglobin naik paling cepat tapi tidak spesifik; Troponin I naik tajam dan bertahan lama dengan spesifisitas tertinggi."
+ },
+ "s18c": {
+  "slide": 18,
+  "clip": [
+   0.02,
+   0.15,
+   0.95,
+   0.87
+  ],
+  "alt": "Spektrum diagnostik nyeri dada akut berdasarkan presentasi klinis, EKG, dan troponin: Non-cardiac, UA (troponin -), Other Cardiac (+), NSTEMI (+/++), dan STEMI (++)",
+  "caption": "Spektrum diagnostik nyeri dada akut berdasarkan presentasi klinis, EKG, dan troponin: Non-cardiac, UA (troponin -), Other Cardiac (+), NSTEMI (+/++), dan STEMI (++)",
+  "lihat": "Troponin membedakan angina tidak stabil (UA) dari NSTEMI."
+ },
+ "s28c": {
+  "slide": 28,
+  "clip": [
+   0.18,
+   0.25,
+   0.8,
+   0.89
+  ],
+  "alt": "Lokasi subseluler enzim hati pada hepatosit: ALT dan ASTc di sitoplasma, ASTm di mitokondria, sedangkan ALP dan GGT pada membran kanalikuli empedu",
+  "caption": "Lokasi subseluler enzim hati pada hepatosit: ALT dan ASTc di sitoplasma, ASTm di mitokondria, sedangkan ALP dan GGT pada membran kanalikuli empedu",
+  "lihat": "Kerusakan parenkim melepaskan AST/ALT, sedangkan kolestasis memicu pelepasan ALP/GGT."
+ },
+ "s33c": {
+  "slide": 33,
+  "clip": [
+   0.06,
+   0.2,
+   0.99,
+   0.87
+  ],
+  "alt": "Anatomi saluran hepatobilier dan pankreas: duktus biliaris intrahepatik, duktus koledokus (common bile duct), pankreas, dan duodenum",
+  "caption": "Anatomi saluran hepatobilier dan pankreas: duktus biliaris intrahepatik, duktus koledokus (common bile duct), pankreas, dan duodenum",
+  "lihat": "Sumbatan pada duktus biliaris (misalnya batu empedu) menyebabkan lonjakan ALP, GGT, dan bilirubin terkonjugasi."
+ }
+}

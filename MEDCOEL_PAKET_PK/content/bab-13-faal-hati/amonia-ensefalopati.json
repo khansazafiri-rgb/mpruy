@@ -1,0 +1,62 @@
+{
+ "id": "amonia-ensefalopati",
+ "judul": "Amonia darah dan Ensefalopati Hepatik",
+ "slides": [
+  45,
+  46,
+  47
+ ],
+ "soal": [
+  214
+ ],
+ "pemicu": "Mengapa pecahnya varises esofagus pada pasien sirosis hati sering langsung memicu penurunan kesadaran dan *flapping tremor*?",
+ "dariNol": "**Amonia darah** sebagian besar berasal dari **saluran cerna (gastrointestinal)**, di mana enzim bakteri usus memecah makanan kaya nitrogen/protein menjadi amonia, lalu dibawa ke hati melalui **vena porta** (slide 45). Di hati yang sehat, amonia yang toksik segera didetoksifikasi menjadi **urea** (lewat siklus urea; kadar urea plasma normal 3,0–6,5 mmol/L) dan glutamin (slide 47).",
+ "standar": "{{rantai:0}}\nPenyebab lain peningkatan amonia darah (slide 46): gagal hati fulminan, sirosis, **sindrom Reye**, *shunting* portal ke sistemik, dan defisiensi herediter enzim siklus urea.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Amonia** berasal dari pemecahan protein oleh bakteri usus → vena porta → diubah hati menjadi **urea**.",
+  "Pada **sirosis hepatis**, **perdarahan GI (pecahnya varises esofagus)** memicu lonjakan amonia → **ensefalopati hepatik** (*flapping tremor*, edema serebri, koma)."
+ ],
+ "rantai": [
+  {
+   "langkah": "Pasien **sirosis hepatis** mengalami **perdarahan gastrointestinal** (misalnya pecahnya **varises esofagus**)",
+   "kenapa": "Darah yang tertelan membawa beban protein sangat tinggi ke usus"
+  },
+  {
+   "langkah": "Enzim bakteri usus memecah protein darah menjadi **amonia** dalam jumlah masif",
+   "kenapa": "Hati sirotik gagal mengubahnya menjadi urea + terjadi *portosystemic shunting*"
+  },
+  {
+   "langkah": "**Hiperamonemia** masuk ke sirkulasi otak dan menghambat **siklus TCA**",
+   "kenapa": "Terjadi neurotoksisitas dan edema serebri"
+  },
+  {
+   "langkah": "Muncul gejala **ensefalopati hepatik**: ***flapping tremor* (asteriksis), mengantuk, pandangan kabur, hingga koma**",
+   "kenapa": "Pemeriksaan amonia darah sangat membantu pada koma tanpa sebab jelas"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #214**: *\"Pada pasien sirosis hepatis, peningkatan kadar amonia darah dapat diakibatkan oleh...\"* → **Perdarahan gastrointestinal karena pecahnya varises esofagus**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Dari mana sumber utama lonjakan amonia darah saat pasien sirosis mengalami hematemesis/melena?",
+   "jawab": "Dari protein darah yang masuk ke saluran cerna dan dipecah oleh bakteri usus menjadi amonia, sementara hati sirotik gagal mendetoksifikasinya menjadi urea."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Pemicu khas lonjakan amonia pada pasien sirosis hepatis",
+   "belakang": "Perdarahan gastrointestinal (mis. pecahnya varises esofagus)"
+  }
+ ],
+ "istilah": [
+  "ensefalopati-hepatik"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

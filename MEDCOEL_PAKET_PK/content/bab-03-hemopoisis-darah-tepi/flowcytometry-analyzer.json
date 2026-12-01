@@ -1,0 +1,92 @@
+{
+ "id": "flowcytometry-analyzer",
+ "judul": "Prinsip Hematology Analyzer: Fluorescence Flow Cytometry (WDF, WNR, WPC)",
+ "slides": [
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37
+ ],
+ "soal": [
+  36,
+  37
+ ],
+ "pemicu": "Bagaimana mesin hematologi otomatis membedakan limfosit, monosit, neutrofil, basofil, hingga sel blast tanpa mata manusia melihat ke mikroskop?",
+ "dariNol": "**Fluorescence Flow Cytometry** bekerja dengan mengalirkan sel darah satu per satu melewati berkas **sinar laser semikonduktor (633 nm)** di dalam *flow cell* (slide 29). Sebelum ditembak laser, sel diberi reagen **Lysercell** (melisiskan eritrosit dan membuat pori pada membran leukosit) dan pewarna fluoresen **Fluorocell (polymethine)** yang mengikat asam nukleat (DNA/RNA) dan organel di dalam sel. Saat satu sel melintasi sinar laser, tiga detektor menangkap tiga sinyal sekaligus:",
+ "standar": "- **FSC (*Forward Scattered Light*)**: hamburan cahaya ke depan → mencerminkan **ukuran sel**.\n- **SSC (*Side Scattered Light*)**: hamburan cahaya ke samping → mencerminkan **kompleksitas internal sel** (granula, bentuk/lobulasi inti).\n- **SFL (*Side Fluorescent Light*)**: pendaran fluoresen ke samping → mencerminkan **kandungan asam nukleat (DNA/RNA)** dan aktivitas sel.\n{{img:s29c}}\nSetiap sel diplot sebagai satu titik pada grafik 2 dimensi yang disebut **scattergram** (slide 30–37). Alat modern (seri Sysmex XN) membagi analisis leukosit menjadi tiga *channel* khusus:\n{{tabel:0}}\n{{img:s31c}}\n{{img:s33c}}\n{{img:s37c}}\nPenelitian Kawauchi et al. (2013, slide 35–36, ⚠️ dibaca dari gambar) memperlihatkan korelasi langsung antara morfologi mikroskop elektron/cahaya dengan posisi cluster di scattergram: **limfosit (L)** paling kecil & sederhana (FSC/SSC rendah), **monosit (M)** berukuran menengah-besar, dan **neutrofil (N)** memiliki granula dan inti berlobus sehingga SSC paling tinggi.\n### Keterbatasan Alat Otomatis vs Hitung Jenis Manual\n- **Alat otomatis (hematology analyzer 5-diff standar)** mampu menghitung limfosit, monosit, eosinofil, basofil, dan neutrofil total, **tetapi TIDAK dapat membedakan neutrofil batang (stab) dari neutrofil segmen** secara rutin (perlu konfirmasi apusan darah tepi manual bila ada *flagging*).\n- Sebaliknya, pada **hitung jenis leukosit manual rutin darah normal** (6 jenis standar: basofil, eosinofil, neutrofil batang, neutrofil segmen, limfosit, monosit), sel muda sumsum tulang seperti **promielosit TIDAK ditemukan** di darah tepi normal (dan bukan bagian hitung jenis normal kecuali patologis/leukemia).\n{{kotak:0}}\n",
+ "ringkas": [
+  "Flow cytometry mengukur 3 sinyal: **FSC** (ukuran), **SSC** (granula/kompleksitas internal), **SFL** (kadar asam nukleat DNA/RNA).",
+  "Tiga channel: **WDF** (diff leukosit + IG), **WNR** (NRBC & basofil), **WPC** (deteksi sel blast/limfosit abnormal).",
+  "Alat otomatis 5-diff **tidak dapat membaca neutrofil batang**; hitung manual darah normal **tidak menemukan promielosit**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal berpasangan yang sering membingungkan: (1) **Soal #36**: *\"Pemeriksaan otomatis (alat elektrik) tidak dapat membaca...\"* → **Neutrofil batang**. (2) **Soal #37**: *\"Tidak dapat ditemukan menggunakan cara manual:\"* → kunci **Promielosit**. ⚠️ Stem soal ambigu (hitung jenis manual sebenarnya bisa mengenali promielosit bila ada); kunci hanya masuk akal bila maksudnya 'tidak ditemukan pada darah tepi normal'. Bedakan baik-baik: alat otomatis gagal membaca **neutrofil batang**, sedangkan manual rutin normal tidak menemukan **promielosit**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Tiga channel Fluorescence Flow Cytometry (slide 30–37, ⚠️ scattergram dibaca dari gambar)",
+   "kolom": [
+    "Channel",
+    "Reagen & Target Utama",
+    "Sumbu Scattergram",
+    "Populasi Sel yang Dipisahkan"
+   ],
+   "baris": [
+    [
+     "**WDF** (*White Cell Differential*)",
+     "Lysercell (surfaktan + garam amonium anorganik) + Fluorocell (polymethine)",
+     "SSC (X) vs SFL (Y)",
+     "**Limfosit**, **Monosit**, **Neutrofil + Basofil**, **Eosinofil**, **IG** (*immature granulocyte*), dan debris"
+    ],
+    [
+     "**WNR** (*White Cell Nucleated*)",
+     "Lysercell (mempertahankan inti NRBC & sel basofil) + Fluorocell",
+     "SFL (X) vs FSC (Y)",
+     "**WBC**, **Basofil** (terpisah sendiri), **NRBC** (*nucleated RBC*), dan debris"
+    ],
+    [
+     "**WPC** (*White Precursor Cell*)",
+     "Lysercell khusus (membedakan permeabilitas membran sel blast) + Fluorocell",
+     "SSC vs SFL dan SSC vs FSC",
+     "Memisahkan **sel blast**, *abnormal/atypical lymphocyte*, monosit, granulosit, dan NRBC"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Sinyal apa pada flow cytometry yang membedakan eosinofil dari limfosit?",
+   "jawab": "Terutama SSC (eosinofil punya banyak granula sehingga hamburan samping/SSC jauh lebih tinggi daripada limfosit)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Arti FSC, SSC, dan SFL",
+   "belakang": "FSC = ukuran sel; SSC = kompleksitas/granula internal; SFL = kandungan asam nukleat (DNA/RNA)"
+  },
+  {
+   "depan": "Sel yang tidak bisa dibaca alat otomatis 5-diff",
+   "belakang": "Neutrofil batang (stab)"
+  }
+ ],
+ "istilah": [
+  "fsc",
+  "ssc",
+  "sfl",
+  "scattergram"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Konsep batas pembacaan alat otomatis (neutrofil batang, #36) dan hitung manual rutin (promielosit, #37) berasal dari soal tabulasi/textbook (tidak tertulis eksplisit di slide bab 3). Soal #37 berstatus meragukan di QC kunci (stem ambigu, lihat kotak ujian)."
+ ],
+ "visual": []
+}

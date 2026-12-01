@@ -1,0 +1,39 @@
+{
+ "id": "trom-primer-sekunder",
+ "jenis": "banding",
+ "judul": "Pola perdarahan: gangguan trombosit atau gangguan faktor?",
+ "caption": "Letak dan bentuk perdarahan sudah memberi petunjuk sebelum hasil lab keluar.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Contoh tempat perdarahan (petekia, purpura, epistaksis) dari textbook.",
+ "cek": [
+  "mukokutan",
+  "hemartrosis"
+ ],
+ "baris": [
+  "Pola perdarahan",
+  "Contoh tempat",
+  "Contoh penyakit"
+ ],
+ "panel": [
+  {
+   "judul": "Hemostasis primer (trombosit/vaskular)",
+   "nada": "warn",
+   "nilai": [
+    "Mukokutan, segera setelah luka",
+    "Petekia, purpura, epistaksis, perdarahan gusi",
+    "Trombositopenia, ITP, vWD, Glanzmann"
+   ]
+  },
+  {
+   "judul": "Hemostasis sekunder (faktor koagulasi)",
+   "nada": "bad",
+   "nilai": [
+    "Dalam, terlambat, sering berulang",
+    "Hemartrosis, hematoma otot",
+    "Hemofilia A/B"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "rubella-kongenital",
+ "judul": "Rubella (Campak Jerman): manifestasi kongenital, serologi, dan vaksinasi",
+ "slides": [
+  17,
+  18,
+  19,
+  31
+ ],
+ "soal": [
+  240
+ ],
+ "pemicu": "Apa gejala khas sindrom Rubella kongenital (termasuk blueberry muffin skin dan katarak), bagaimana interpretasi IgG/IgM Rubella, dan kapan waktu tepat vaksinasi Rubella?",
+ "dariNol": "**Rubella** (*German measles*) adalah virus RNA beramplop famili *Togaviridae*, menular lewat droplet pernapasan dengan masa inkubasi 2–3 minggu dan mampu menembus plasenta (slide 17).",
+ "standar": "### Manifestasi Klinis (Slide 18)\n- **Ibu**: demam, malaise, limfadenopati **suboksipital**, konjungtivitis, ***Forchheimer's spots***, ruam makulopapular (*rubelliform* 1–3 mm), artralgia/artritis.\n- **Bayi (Sindrom Rubella Kongenital)**: sangat berbahaya pada **trimester pertama** — **kelainan jantung** (PDA, stenosis cabang arteri pulmonalis, VSD, koarktasio aorta), **kelainan mata** (**katarak kongenital**, mikroftalmia, glaukoma, retinopati pigmentasi), **tuli/gangguan pendengaran**, mikrosefali, kalsifikasi hepatik, serta **lesi kulit purpura kebiruan (*blueberry muffin skin*, #240)** akibat hematopoiesis ekstrameduler dermal.\n### Diagnosis & Pencegahan (Slide 19, 31)\n- **Metode**: ELISA / CLIA (IgG & IgM), HAI, uji netralisasi, serta *RNA probe*/PCR dari cairan amnion atau vili korionik (IgM janin dapat diperiksa mulai minggu ke-23).\n- **Rujukan ELISA/CLIA**: IgG < 10,0 IU/mL (Neg), 10,0–<15,0 (Equivocal), **≥ 15,0 IU/mL (Pos)**; IgM < 0,8 Index (Neg), 0,8–<1,2 (Equivocal), **≥ 1,2 Index (Pos)**.\n  - **IgG (+), IgM (−)**: kondisi **ideal** (kebal dari infeksi lampau atau vaksin MMR).\n  - **IgG (−), IgM (−)**: belum kebal, berisiko tinggi → **vaksinasi minimal 28 hari sebelum konsepsi** (**tidak boleh diberikan saat hamil**; ibu menyusui boleh divaksinasi).\n  - **IgM (+)**: indikasi kuat infeksi aktif baru.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Rubella kongenital** (paling berbahaya trimester 1): **katarak**, kelainan jantung (PDA), tuli, dan ***blueberry muffin skin***; vaksinasi **≥ 28 hari prakonsepsi** (kontraindikasi saat hamil)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #240** (*Blueberry muffin lesions* pada bayi disebabkan infeksi dari): jawab **Rubella (B)** (sesuai slide 18: *purpuric skin lesions / blueberry muffin skin*)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa interpretasi hasil Rubella IgG (+) dan IgM (−) pada wanita usia subur yang sedang merencanakan kehamilan?",
+   "jawab": "Kondisi ideal: pasien sudah memiliki kekebalan protektif (dari infeksi lampau atau imunisasi MMR) sehingga tidak memerlukan vaksinasi ulang."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Kelainan kulit purpurik klasik pada sindrom Rubella kongenital",
+   "belakang": "Blueberry muffin skin / lesions (bersama katarak, PDA, dan ketulian)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

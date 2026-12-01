@@ -1,0 +1,61 @@
+{
+ "id": "flora-normal-pra-analitik",
+ "judul": "Area Steril vs Non-Steril, Flora Normal & Kriteria Rejeksi",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "soal": [
+  333
+ ],
+ "pemicu": "Apa perbedaan spesimen dari area steril dan non-steril, bagaimana peran ganda flora normal pada tubuh manusia, serta kapan spesimen wajib ditolak laboratorium?",
+ "dariNol": "Mutu pemeriksaan mikrobiologi sangat ditentukan oleh tahap pra-analitik, yakni bagaimana spesimen diambil, disimpan, dan dikirim sebelum mencapai meja analitik. Memahami peta area steril versus non-steril membantu klinisi mencegah kontaminasi flora komensal dan menafsirkan pertumbuhan mikroorganisme secara tepat.",
+ "standar": "\n### Area Steril vs Area Non-Steril\n\n| Kategori Area | Contoh Spesimen / Lokasi Anatomis | Implikasi Klinis Kultur |\n| :--- | :--- | :--- |\n| **Area steril** | Organ dalam, darah, urin di ginjal & vesika urinaria, CSS, cairan pleura, perikard, peritoneum, sendi, amnion | Setiap pertumbuhan mikroorganisme bermakna patologis kecuali terjadi kontaminasi saat pungsi |\n| **Area non-steril** | Kulit, rongga mulut, orofaring, nasofaring, saluran cerna, saluran napas atas, vagina, uretra distal | Mengandung flora normal; perlu teknik sampling tepat & interpretasi kuantitatif/selektif untuk membedakan patogen sejati |\n\n### Flora Normal: Fungsi Fisiologis & Potensi Patogen\n\n**Flora normal (mikrobiota komensal)** adalah mikroorganisme yang menetap di area non-steril tubuh tanpa menimbulkan penyakit pada inang sehat. Komposisinya dipengaruhi oleh umur, geografi, pola makan, stres, dan penggunaan antibiotik.\n\n- **Fungsi protektif & metabolik**: melindungi mukosa dari kolonisasi patogen melalui kompetisi nutrisi dan reseptor, menstimulasi maturasi sistem imun bayi baru lahir, serta **memproduksi vitamin K3** di saluran cerna.\n- **Potensi patogen oportunistik**: flora normal tetap dapat menimbulkan penyakit apabila terjadi penurunan imunitas inang (*immunocompromised*), kerusakan barier jaringan/mukosa (translokasi ke area steril), atau pemakaian antibiotik berkepanjangan yang membunuh flora pesaing (*dysbiosis*).\n\n{{img:s4c}}\n\n{{kotak:0}}\n\n### Tahap Pra-Analitik & Kriteria Rejeksi Spesimen\n\nPrinsip emas pra-analitik mikrobiologi meliputi: pengambilan spesimen **sebelum pemberian antibiotik**, jumlah/volume adekuat, wadah steril dan tertutup rapat, pelabelan lengkap, transportasi sesuai suhu dan batas waktu, serta penerimaan di laboratorium menggunakan **Biosafety Cabinet (BSC)** dan APD standar.\n\n| Kondisi Spesimen | Keputusan Laboratorium | Alasan |\n| :--- | :--- | :--- |\n| Spesimen kultur direndam dalam **formalin** | **Tolak** | Formalin membunuh mikroorganisme sehingga kultur pasti negatif palsu |\n| Urin atau sputum >2 jam pada suhu ruang tanpa pengawet/pendingin | **Tolak** | Overgrowth flora kontaminan mengaburkan jumlah patogen sejati |\n| 1 swab diminta untuk banyak jenis kultur/tes | **Tolak** | Volume inokulum tidak memadai dan risiko kontaminasi silang |\n| Wadah tidak steril, bocor, tanpa label, atau terkontaminasi barium/minyak | **Tolak** | Bahaya biohazard dan merusak viabilitas/identifikasi kuman |\n| Spesimen yang **ditolak untuk kultur anaerob** | **Tolak** | *Gastric washing*, urin *voided*, sekret prostat, feses, swab ileostomi/kolostomi, swab tenggorok/hidung/orofaring, dan swab kulit superfisial sudah penuh anaerob komensal |\n\n{{viz:steril-rejeksi}}\n",
+ "ringkas": [
+  "Bedakan selalu area steril dan non-steril; flora normal bermanfaat (sintesis vitamin K3, proteksi patogen) tetapi bisa menjadi patogen bila barier rusak atau antibiotik mengganggu keseimbangannya, dan tolak spesimen kultur yang terkena formalin, tertunda >2 jam di suhu ruang, atau tidak layak untuk kultur anaerob."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Soal menanyakan sifat flora normal pada tubuh manusia. Pilihan **Benar semua** tepat karena flora normal memiliki peran fisiologis (memproduksi vitamin K3), tetapi juga dapat menimbulkan penyakit/menjadi patogen ketika terjadi kerusakan barier jaringan atau penggunaan antibiotik terus-menerus yang mengganggu keseimbangan mikrobiota (catatan: opsi A di bank soal tertulis \"antibodi/antibiotik\", merujuk pada penggunaan antibiotik jangka panjang yang merusak keseimbangan flora normal)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa swab tenggorok, feses, dan urin midstream ditolak untuk pemeriksaan kultur anaerob?",
+   "jawab": "Karena lokasi-lokasi tersebut secara alami dihuni bakteri anaerob flora normal dalam jumlah besar, sehingga hasil kultur anaerob tidak dapat membedakan infeksi sejati dari komensal."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Sebutkan tiga kondisi yang membuat flora normal dapat berubah menjadi patogen!",
+   "belakang": "Penurunan daya tahan tubuh (immunocompromised), kerusakan barier jaringan/mukosa, dan penggunaan antibiotik berkepanjangan yang memicu disbiosis."
+  }
+ ],
+ "istilah": [
+  "flora-normal",
+  "rejeksi-spesimen"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "steril-rejeksi",
+   "tipe": "spec",
+   "file": "content/visual/steril-rejeksi.json"
+  }
+ ]
+}

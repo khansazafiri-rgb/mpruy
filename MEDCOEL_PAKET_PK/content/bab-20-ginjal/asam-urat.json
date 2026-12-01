@@ -1,0 +1,63 @@
+{
+ "id": "asam-urat",
+ "judul": "Asam Urat dan penyebab hiperurisemia",
+ "slides": [
+  19,
+  20,
+  34
+ ],
+ "soal": [],
+ "pemicu": "Mengapa pasien leukemia yang baru menjalani kemoterapi bisa tiba-tiba mengalami lonjakan asam urat darah yang sangat tinggi?",
+ "dariNol": "**Asam urat** adalah produk akhir **metabolisme purin** (basa penyusun DNA/RNA) yang diekskresikan terutama oleh ginjal. Kadar asam urat tinggi (**hiperurisemia**) erat dikaitkan dengan **gout arthritis** (pengendapan kristal monosodium urat di sendi) dan **batu ginjal (nefrolitiasis urat)** (slide 19).",
+ "standar": "- **Nilai rujukan asam urat** (slide 19): **2–7 mg/dL**.\n{{img:s34c}}\n{{tabel:0}}\n",
+ "ringkas": [
+  "**Asam urat** = hasil metabolisme **purin**; nilai rujukan **2–7 mg/dL**; terkait **gout arthritis** dan **batu ginjal**.",
+  "Hiperurisemia terjadi lewat 2 jalur: **produksi meningkat** (diet purin, kemoterapi/leukemia/mieloma, alkohol) atau **ekskresi menurun** (penyakit ginjal, tiazid, asam laktat/keton, salisilat dosis rendah)."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Dua mekanisme besar penyebab hiperurisemia (halaman 34, ⚠️ dibaca dari gambar)",
+   "kolom": [
+    "Mekanisme",
+    "Primer",
+    "Sekunder"
+   ],
+   "baris": [
+    [
+     "**Pembentukan meningkat (*Increased formation*)**",
+     "Idiopatik, kelainan metabolik herediter",
+     "Diet tinggi purin, **peningkatan *turnover* asam nukleat** (**leukemia, mieloma, radioterapi, kemoterapi, trauma**), psoriasis, hipoksia jaringan, preeklamsia, alkohol"
+    ],
+    [
+     "**Ekskresi menurun (*Decreased excretion*)**",
+     "Idiopatik",
+     "**Penyakit ginjal akut/kronis**, peningkatan reabsorpsi / penurunan sekresi tubulus, keracunan timbal, preeklamsia, **asam organik** (laktat, asetoasetat), **salisilat dosis rendah**, **diuretik tiazid**, sindrom Down"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa kemoterapi pada pasien leukemia sering menyebabkan hiperurisemia?",
+   "jawab": "Karena kehancuran massal sel tumor melepaskan banyak DNA/RNA (peningkatan turnover asam nukleat/purin) yang dimetabolisme menjadi asam urat (*tumor lysis syndrome*)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Nilai rujukan dan asal metabolik asam urat (slide 19)",
+   "belakang": "Asal: metabolisme purin; Nilai rujukan: 2–7 mg/dL"
+  }
+ ],
+ "istilah": [
+  "hiperurisemia"
+ ],
+ "tautan": [
+  "keganasan-hematologi"
+ ],
+ "perluDicek": [
+  "⚠️ Gambar daftar penyebab hiperurisemia (hal. 34) berasal dari halaman lampiran `.ppt` lama (`⚠️ dibaca dari gambar`)."
+ ],
+ "visual": []
+}

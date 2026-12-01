@@ -1,0 +1,74 @@
+{
+ "s4c": {
+  "slide": 4,
+  "clip": [
+   0.01,
+   0.01,
+   0.99,
+   0.99
+  ],
+  "alt": "Struktur permukaan Salmonella typhi: flagela (Antigen H), lapisan luar lipopolisakarida (Antigen O), kapsul (Antigen Vi), fimbriae, serta foto mikroskop elektron",
+  "caption": "Struktur permukaan Salmonella typhi: flagela (Antigen H), lapisan luar lipopolisakarida (Antigen O), kapsul (Antigen Vi), fimbriae, serta foto mikroskop elektron",
+  "lihat": "Ketiga antigen inilah (O, H, Vi) yang menjadi dasar reaksi serologi dan vaksinasi tifoid."
+ },
+ "s11c": {
+  "slide": 11,
+  "clip": [
+   0.06,
+   0.02,
+   0.96,
+   0.97
+  ],
+  "alt": "Siklus patogenesis Salmonella typhi: penetrasi sel M ke plak Peyer, penyebaran limfatik dan hematogen ke hepar/lien, lalu re-ekskresi lewat kandung empedu yang memicu ulkus plak Peyer",
+  "caption": "Siklus patogenesis Salmonella typhi: penetrasi sel M ke plak Peyer, penyebaran limfatik dan hematogen ke hepar/lien, lalu re-ekskresi lewat kandung empedu yang memicu ulkus plak Peyer",
+  "lihat": "Menjelaskan mengapa kultur darah paling tinggi pada minggu pertama, sedangkan kultur feses/urin lebih berguna pada fase lanjut dan deteksi karier."
+ },
+ "s28c": {
+  "slide": 28,
+  "clip": [
+   0.02,
+   0.13,
+   0.98,
+   0.99
+  ],
+  "alt": "Sensitivitas TUBEX TF terhadap kurva respons antibodi (IgM & IgG) pada infeksi primer vs sekunder di daerah endemis",
+  "caption": "Sensitivitas TUBEX TF terhadap kurva respons antibodi (IgM & IgG) pada infeksi primer vs sekunder di daerah endemis",
+  "lihat": "IgM muncul paling awal pada infeksi akut (skor TUBEX 8–10) lalu menurun saat IgG dominan, sehingga TUBEX lebih akurat mendeteksi infeksi akut di daerah endemis."
+ },
+ "s31c": {
+  "slide": 31,
+  "clip": [
+   0.18,
+   0.29,
+   0.82,
+   0.9
+  ],
+  "alt": "Ilustrasi mekanisme inhibisi ikatan antigen–antibodi pada deteksi antibodi (kiri) dan percobaan deteksi antigen (kanan) memakai partikel magnetik O9 LPS dan partikel lateks indikator anti-O9 mAb",
+  "caption": "Ilustrasi mekanisme inhibisi ikatan antigen–antibodi pada deteksi antibodi (kiri) dan percobaan deteksi antigen (kanan) memakai partikel magnetik O9 LPS dan partikel lateks indikator anti-O9 mAb",
+  "lihat": "Kehadiran antibodi pasien memblokade partikel magnetik sehingga partikel indikator biru tetap berada di supernatan."
+ },
+ "s38c": {
+  "slide": 38,
+  "clip": [
+   0.13,
+   0.12,
+   0.9,
+   0.89
+  ],
+  "alt": "Gambaran mikroskopis Basil Tahan Asam (BTA) dahak: tampak kuman berbentuk batang merah-magenta dengan latar sel epitel dan leukosit berwarna biru",
+  "caption": "Gambaran mikroskopis Basil Tahan Asam (BTA) dahak: tampak kuman berbentuk batang merah-magenta dengan latar sel epitel dan leukosit berwarna biru",
+  "lihat": "Cepat, murah, dan spesifik, namun tidak dapat membedakan M. tuberculosis dari Mycobacteria non-TB (NTM)."
+ },
+ "s48c": {
+  "slide": 48,
+  "clip": [
+   0.01,
+   0.01,
+   0.99,
+   0.94
+  ],
+  "alt": "Paradigma Th1–Th2 (Fishman, 2008): APC mengarahkan sel T naif menjadi Th1 (IL-12 → IL-2, IFN-γ, TNF-β) atau Th2 (IL-4 → IL-4, IL-5, IL-9, IL-13, IL-10) dengan regulasi sentral oleh sel T-reg",
+  "caption": "Paradigma Th1–Th2 (Fishman, 2008): APC mengarahkan sel T naif menjadi Th1 (IL-12 → IL-2, IFN-γ, TNF-β) atau Th2 (IL-4 → IL-4, IL-5, IL-9, IL-13, IL-10) dengan regulasi sentral oleh sel T-reg",
+  "lihat": "Pergeseran dominasi dari Th1 (proteksi) ke Th2 (humoral) mendasari timbulnya respons antibodi pada TB aktif."
+ }
+}

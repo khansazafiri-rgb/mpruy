@@ -1,0 +1,50 @@
+{
+ "id": "rapid-test-ict",
+ "judul": "Rapid Test HIV: prinsip imunokromatografi, garis T1/T2, dan interpretasi invalid",
+ "slides": [
+  43,
+  44,
+  45,
+  46
+ ],
+ "soal": [
+  153,
+  155,
+  158
+ ],
+ "pemicu": "Zat apa yang dilapiskan oleh pabrik pada garis uji T1 di kaset rapid test anti-HIV, dan mengapa hasil harus dinyatakan *invalid* jika garis kontrol (C) tidak muncul?",
+ "dariNol": "**Rapid test HIV** bekerja cepat (**10–20 menit**) tanpa alat canggih menggunakan prinsip **imunokromatografi (*lateral flow test*)** (sama seperti uji cepat HBsAg strip!), sehingga sangat memperluas akses layanan VCT/PITC dan PMTCT (slide 43–46).",
+ "standar": "- **Susunan garis pada kaset anti-HIV**: karena tes ini mencari **antibodi** di dalam serum/darah pasien, maka pada membran nitroselulosa **dilekatkan antigen rekombinan HIV**:\n  - **Garis T1** dilekatkan **antigen rekombinan virus HIV-1** (contoh: gp120 & p40 pada Fokus test, atau gp41 & p24 pada Bioline SD).\n  - **Garis T2** dilekatkan **antigen rekombinan virus HIV-2** (gp36).\n  - **Garis C (Kontrol)** menangkap konjugat berlebih sebagai bukti reagen berfungsi.\n- **Tiga kemungkinan interpretasi** (slide 46):\n  1. **Reaktif**: muncul garis uji (T1 dan/atau T2) **DAN** garis kontrol (C).\n  2. **Non-reaktif**: **hanya** garis kontrol (C) yang tampak.\n  3. **Invalid**: **garis kontrol (C) TIDAK tampak** (meskipun garis T1 muncul!) → pemeriksaan gagal dan **WAJIB diulang**.\n{{img:s45c}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Rapid test HIV** (dan HBsAg strip) menggunakan metode **imunokromatografi (*lateral flow*)** (10–20 menit).",
+  "Untuk mendeteksi antibodi pasien, **garis T1** dilapisi **antigen rekombinan virus HIV-1** (dan T2 dilapisi antigen HIV-2).",
+  "**Garis kontrol (C) tidak muncul** = **Invalid** (wajib diulang!)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal langsung: (1) **Metode uji HBsAg strip & HIV rapid test** (#158) = **Imunokromatografi**. (2) **Zat yang dilekatkan pada garis test T1** untuk deteksi antibodi (#153) = **Antigen virus HIV-1**. (3) **Muncul garis pada T1 tetapi garis kontrol tidak muncul** (#155) = **Invalid**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa garis uji T1 pada rapid test anti-HIV dilapisi antigen virus HIV-1, bukan antibodi?",
+   "jawab": "Karena pemeriksaan anti-HIV mencari *antibodi* di dalam darah pasien; antibodi pasien hanya akan tertangkap bila berikatan dengan *antigen* virus HIV-1 yang dilekatkan di garis T1."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Zat yang dilekatkan pada garis T1 rapid test anti-HIV",
+   "belakang": "Antigen rekombinan virus HIV-1 (untuk menangkap antibodi anti-HIV-1 pasien)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "serologi-dasar#imunoasai-berlabel",
+  "hepatitis#metode-lab-hbv-ict"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

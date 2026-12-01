@@ -1,0 +1,89 @@
+{
+ "id": "hit-antikoagulan-alternatif",
+ "judul": "Heparin-Induced Thrombocytopenia (HIT/T) dan Antikoagulan Alternatif",
+ "slides": [
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57
+ ],
+ "soal": [],
+ "pemicu": "Mengapa pasien yang trombositnya turun drastis setelah mendapat obat pengencer darah heparin justru berisiko tinggi mengalami *trombosis* (pembekuan darah), dan apa yang harus segera dilakukan?",
+ "dariNol": "**Heparin-Induced Thrombocytopenia (HIT/T)** adalah komplikasi imun serius pada **1–3% pasien** yang mendapat terapi heparin (⚠️ dibaca dari gambar slide 49–57). Penyebabnya adalah **antibodi terhadap kompleks heparin dan PF4 (*platelet factor 4*)** yang justru mengaktifkan trombosit secara masif sehingga secara paradoks memicu **TROMBOSIS**!",
+ "standar": "- **Kriteria Klasik HIT/T** (slide 50–51):\n  1. **Trombositopenia**: **< 150.000/µL** atau **penurunan ≥ 50% dari nilai awal** (nilai absolut tidak harus di bawah normal jika penurunannya sudah 1/3–1/2 dari awal!).\n  2. **Onset**: **5–14 hari** (biasanya **7–10 hari**) setelah mulai heparin (dosis/jenis/rute apa pun); dapat lebih cepat bila paparan ulang (*re-exposure*).\n  3. **Eksklusi penyebab trombositopenia lain**, dengan atau tanpa komplikasi trombotik.\n- **Tindakan darurat**: **JIKA TROMBOSIT TURUN SAAT TERAPI HEPARIN, HENTIKAN HEPARIN SEGERA!** lalu ganti dengan antikoagulan alternatif non-heparin.\n{{tabel:0}}\n{{viz:trom-hit}}\n",
+ "ringkas": [
+  "**HIT**: antibodi anti-**heparin–PF4** (1–3% pasien heparin), onset **5–14 hari**, trombosit turun **≥50% atau <150.000**, memicu **trombosis** → **hentikan heparin segera**.",
+  "Tes lab HIT: **SRA** (sensitivitas & spesifisitas tinggi), **HIPA**, **ELISA PF4/Heparin** (sensitivitas tinggi, spesifisitas rendah); tetap diagnosis klinis.",
+  "Antikoagulan alternatif HIT: **Lepirudin** (ekskresi ginjal, target aPTT 50–70 dtk) dan **Argatroban** (ekskresi hepatik, target aPTT 50–75 dtk, memperpanjang PT)."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Pemeriksaan laboratorium HIT dan Antikoagulan Alternatif (slide 53–57, ⚠️ dibaca dari gambar)",
+   "kolom": [
+    "Jenis / Obat",
+    "Kelebihan / Mekanisme",
+    "Kekurangan / Pemantauan Lab"
+   ],
+   "baris": [
+    [
+     "**SRA** (*Serotonin-Release Assay*)",
+     "Tes fungsional: sensitivitas tinggi, spesifisitas tinggi (positif palsu jarang)",
+     "Teknis sulit (memakai radioisotop), tidak luas tersedia"
+    ],
+    [
+     "**HIPA** (*Heparin-Induced Platelet Aggregation*)",
+     "Tes fungsional: spesifisitas tinggi, *turnaround time* cepat",
+     "Sensitivitas rendah, tergantung teknik"
+    ],
+    [
+     "**ELISA PF4/Heparin**",
+     "Sensitivitas tinggi, secara teknis mudah",
+     "Spesifisitas rendah (positif palsu tinggi); **tidak ada gold standard tunggal — HIT tetap diagnosis klinis**"
+    ],
+    [
+     "**Lepirudin** (*Refludan*)",
+     "Protein rekombinan lintah; mengikat trombin **ireversibel**; ekskresi **ginjal**",
+     "Risiko perdarahan lebih tinggi, antibodi sering terbentuk; **monitor aPTT (target 50–70 detik)**"
+    ],
+    [
+     "**Argatroban** (*Novastan*)",
+     "Inhibitor trombin langsung sintetik **reversibel**; ekskresi **hepatik** (turunkan dosis 75% pada gagal hati)",
+     "Infus kontinu tanpa dosis muatan (2 mcg/kg/mnt, maks 10); **monitor aPTT (target 50–75 detik, maks 100 dtk)**; **memperpanjang PT**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Obat alternatif HIT mana yang lebih aman pada pasien gagal ginjal berat: Lepirudin atau Argatroban?",
+   "jawab": "Argatroban, karena Argatroban dibersihkan oleh hati (hepatik), sedangkan Lepirudin diekskresikan melalui ginjal."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Target antibodi dan tindakan pertama pada HIT",
+   "belakang": "Antibodi terhadap kompleks heparin–PF4; tindakan pertama: hentikan heparin segera"
+  }
+ ],
+ "istilah": [
+  "hit"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Seluruh materi HIT/T, tes laboratorium HIT (SRA, HIPA, ELISA PF4), serta Lepirudin dan Argatroban berasal dari slide gambar 49–57 (`⚠️ dibaca dari gambar`)."
+ ],
+ "visual": [
+  {
+   "id": "trom-hit",
+   "tipe": "spec",
+   "file": "content/visual/trom-hit.json"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "koag-pohon-tes",
+ "jenis": "pohon",
+ "judul": "Hasil PT dan aPTT: faktor mana yang kurang?",
+ "caption": "Cara cepat membaca uji saring. Pola PT/aPTT menunjuk ke jalur yang terganggu.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Contoh penyakit dari textbook.",
+ "cek": [
+  "PT",
+  "APTT"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Hasil PT dan aPTT?",
+   "opsi": [
+    {
+     "t": "PT memanjang, aPTT normal",
+     "ke": "a"
+    },
+    {
+     "t": "PT normal, aPTT memanjang",
+     "ke": "b"
+    },
+    {
+     "t": "Keduanya memanjang",
+     "ke": "c"
+    },
+    {
+     "t": "Keduanya normal tetapi masa perdarahan memanjang",
+     "ke": "d"
+    }
+   ]
+  },
+  "a": {
+   "hasil": "Jalur ekstrinsik (faktor VII)",
+   "nada": "info",
+   "alasan": "Contoh: defisiensi VII, awal terapi warfarin, defisiensi vitamin K ringan."
+  },
+  "b": {
+   "hasil": "Jalur intrinsik (VIII, IX, XI, XII)",
+   "nada": "info",
+   "alasan": "Contoh: hemofilia A/B, penyakit von Willebrand, terapi heparin."
+  },
+  "c": {
+   "hasil": "Jalur bersama atau gangguan luas",
+   "nada": "bad",
+   "alasan": "Contoh: defisiensi X/V/II/fibrinogen, DIC, penyakit hati berat, warfarin dosis tinggi."
+  },
+  "d": {
+   "hasil": "Gangguan trombosit atau pembuluh darah",
+   "nada": "warn",
+   "alasan": "Hemostasis primer yang terganggu tidak mengubah PT/aPTT."
+  }
+ }
+}

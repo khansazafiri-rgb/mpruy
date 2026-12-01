@@ -1,0 +1,40 @@
+{
+ "id": "sifilis-algoritma",
+ "jenis": "banding",
+ "judul": "Algoritma sifilis: tradisional atau terbalik (reverse)?",
+ "caption": "Algoritma tradisional memulai dengan tes non-treponemal; reverse memulai dengan tes treponemal.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Langkah lanjutan reverse dari textbook; bab membahas 3 kasus klinis.",
+ "cek": [
+  "VDRL",
+  "TPHA",
+  "Reverse"
+ ],
+ "baris": [
+  "Tes awal",
+  "Tes konfirmasi",
+  "Kelebihan"
+ ],
+ "panel": [
+  {
+   "judul": "Tradisional",
+   "nada": "info",
+   "nilai": [
+    "VDRL/RPR (non-treponemal)",
+    "TPHA/FTA-ABS (treponemal)",
+    "Titer dapat dipantau untuk menilai terapi"
+   ]
+  },
+  {
+   "judul": "Reverse",
+   "nada": "warn",
+   "nilai": [
+    "EIA/CIA treponemal",
+    "VDRL/RPR; bila tidak cocok, TPHA/TPPA",
+    "Cocok skrining volume besar, mendeteksi sifilis lama"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "s2": {
+  "slide": 2,
+  "clip": null,
+  "alt": "Slide pengantar: apa itu pemeriksaan serologi, tujuannya, dan poin penting",
+  "caption": "Slide pengantar: apa itu pemeriksaan serologi, tujuannya, dan poin penting",
+  "lihat": "Baca kotak ‘Tujuan Pemeriksaan Serologi’ dan ‘Poin Penting’."
+ },
+ "s3": {
+  "slide": 3,
+  "clip": null,
+  "alt": "Prinsip reaksi antigen-antibodi dan tiga contoh metode: aglutinasi, ELISA, rapid test (imunokromatografi)",
+  "caption": "Prinsip reaksi antigen-antibodi dan tiga contoh metode: aglutinasi, ELISA, rapid test (imunokromatografi)",
+  "lihat": "Perhatikan urutan: Ag + Ab → kompleks Ag-Ab, lalu metode berbeda untuk ‘menampakkannya’."
+ },
+ "s10c": {
+  "slide": 10,
+  "clip": [
+   0.04,
+   0.36,
+   0.97,
+   0.92
+  ],
+  "alt": "Presipitasi dalam cairan: antigen ditambah serum berisi antibodi, diinkubasi, muncul endapan; contoh hasil reaksi pada kartu",
+  "caption": "Presipitasi dalam cairan: antigen ditambah serum berisi antibodi, diinkubasi, muncul endapan; contoh hasil reaksi pada kartu",
+  "lihat": "Lihat perbedaan tabung bening (Ag) dengan tabung yang berisi endapan setelah inkubasi."
+ },
+ "s11": {
+  "slide": 11,
+  "clip": null,
+  "alt": "Presipitasi dalam gel (radial immunodiffusion): zona ekuivalen dan kurva kalibrasi",
+  "caption": "Presipitasi dalam gel (radial immunodiffusion): zona ekuivalen dan kurva kalibrasi",
+  "lihat": "Cari lingkaran endapan (zona ekuivalen) dan kurva diameter terhadap konsentrasi."
+ },
+ "s12": {
+  "slide": 12,
+  "clip": null,
+  "alt": "Ilustrasi uji aglutinasi: antibodi menjembatani partikel sel sehingga menggumpal",
+  "caption": "Ilustrasi uji aglutinasi: antibodi menjembatani partikel sel sehingga menggumpal",
+  "lihat": "Lihat bagaimana antibodi (bentuk Y) menyambung beberapa sel."
+ },
+ "s16": {
+  "slide": 16,
+  "clip": null,
+  "alt": "Aglutinasi tabung: pengenceran serial serum; titer adalah pengenceran tertinggi yang masih menggumpal (contoh titer 1/40)",
+  "caption": "Aglutinasi tabung: pengenceran serial serum; titer adalah pengenceran tertinggi yang masih menggumpal (contoh titer 1/40)",
+  "lihat": "Bandingkan tabung yang menggumpal dengan yang tidak; titer = batas terakhir yang masih menggumpal."
+ },
+ "s17c": {
+  "slide": 17,
+  "clip": [
+   0.03,
+   0.58,
+   1.0,
+   0.97
+  ],
+  "alt": "Aglutinasi pasif: antigen dilapiskan pada partikel lateks sehingga antibodi (misalnya RF) dapat menggumpalkannya",
+  "caption": "Aglutinasi pasif: antigen dilapiskan pada partikel lateks sehingga antibodi (misalnya RF) dapat menggumpalkannya",
+  "lihat": "Perhatikan partikel lateks yang dilapisi IgG lalu menggumpal oleh serum pasien yang mengandung RF."
+ },
+ "s18": {
+  "slide": 18,
+  "clip": null,
+  "alt": "Uji Coombs langsung dan tidak langsung: reagen anti-globulin menjembatani eritrosit yang terlapisi antibodi",
+  "caption": "Uji Coombs langsung dan tidak langsung: reagen anti-globulin menjembatani eritrosit yang terlapisi antibodi",
+  "lihat": "Bedakan: langsung = antibodi sudah menempel di eritrosit pasien; tidak langsung = antibodi di serum."
+ },
+ "s21c": {
+  "slide": 21,
+  "clip": [
+   0.5,
+   0.22,
+   0.96,
+   1.0
+  ],
+  "alt": "Imunofluoresen langsung dan tidak langsung; contoh gambaran mikroskop fluoresen",
+  "caption": "Imunofluoresen langsung dan tidak langsung; contoh gambaran mikroskop fluoresen",
+  "lihat": "Lihat beda skema direct (satu antibodi berlabel) dengan indirect (antibodi kedua yang berlabel)."
+ },
+ "s23": {
+  "slide": 23,
+  "clip": null,
+  "alt": "Empat jenis ELISA: direct, indirect, sandwich, competitive",
+  "caption": "Empat jenis ELISA: direct, indirect, sandwich, competitive",
+  "lihat": "Telusuri di tiap skema letak antigen, antibodi, konjugat enzim, dan substrat."
+ },
+ "s24": {
+  "slide": 24,
+  "clip": null,
+  "alt": "Imunokromatografi: sampel mengalir pada strip dengan conjugate pad, test zone, dan control zone",
+  "caption": "Imunokromatografi: sampel mengalir pada strip dengan conjugate pad, test zone, dan control zone",
+  "lihat": "Ikuti arah aliran sampel dari sample pad ke absorption pad dan cari garis uji/kontrol."
+ },
+ "s25": {
+  "slide": 25,
+  "clip": null,
+  "alt": "Contoh strip tes cepat (kaset dengue rapid) dan cara membaca hasil: invalid, negatif, dan beberapa pola positif",
+  "caption": "Contoh strip tes cepat (kaset dengue rapid) dan cara membaca hasil: invalid, negatif, dan beberapa pola positif",
+  "lihat": "Garis kontrol harus muncul; tanpa garis kontrol hasil **invalid**."
+ }
+}

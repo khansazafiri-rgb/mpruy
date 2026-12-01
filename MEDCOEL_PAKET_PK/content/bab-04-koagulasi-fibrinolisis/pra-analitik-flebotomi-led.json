@@ -1,0 +1,48 @@
+{
+ "id": "pra-analitik-flebotomi-led",
+ "judul": "Pra-analitik flebotomi (darah kapiler & vena) dan Laju Endap Darah (LED)",
+ "slides": [],
+ "soal": [
+  74,
+  76,
+  79,
+  80
+ ],
+ "pemicu": "Mengapa tabung Laju Endap Darah (LED) yang diletakkan miring sedikit saja langsung membuat hasilnya tinggi palsu, dan mengapa pasien kidal tetap boleh diambil darah vena di tangan kirinya?",
+ "dariNol": "Pada tabulasi bab ini terdapat empat soal penting mengenai **pra-analitik pengambilan sampel darah** dan **Laju Endap Darah (LED / ESR)**:",
+ "standar": "1. **Pemilihan darah kapiler (tusuk kulit, #74)**: hanya cocok untuk pemeriksaan yang membutuhkan volume darah sangat kecil seperti **Hb Sahli** (hanya 20 µL), hitung sel manual tertentu, atau glukosa kapiler — **TIDAK** untuk LED atau pemeriksaan koagulasi (karena kontaminasi cairan jaringan/tissue factor!).\n2. **Kontraindikasi lokasi pengambilan darah vena (#76)**: jangan mengambil darah vena pada lengan yang mengalami **hemiplegi/parese**, **pascamastektomi radikal** (risiko limfedema), **fistula arteriovena (AV shunt)** dialisis, terpasang jalur infus, edema berat, atau luka bakar. Sebaliknya, **pasien kidal BUKAN kontraindikasi** pengambilan darah vena di tangan kiri!\n3. **Laju Endap Darah (LED / ESR, #79, #80)**:\n   - **Tahap pertama LED** (10 menit pertama): tahap pembentukan ***rouleaux*** (eritrosit saling menumpuk seperti uang logam), yang sangat dipengaruhi oleh **kadar globulin** (dan fibrinogen) plasma yang menetralkan muatan negatif permukaan eritrosit.\n   - **Penyebab LED tinggi palsu**: **tabung LED tidak diletakkan secara vertikal (miring)** (kemiringan membuat eritrosit meluncur lebih cepat di sepanjang dinding tabung), suhu ruang terlalu tinggi, atau getaran.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Hb Sahli** (20 µL) bisa memakai **darah tusuk kulit (kapiler)**; **pasien kidal BUKAN kontraindikasi** pengambilan darah vena di lengan kiri.",
+  "**Tahap pertama LED** (pembentukan *rouleaux*) dipengaruhi **kadar globulin**; **tabung miring** menyebabkan **LED tinggi palsu**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Empat soal mudah diraih: (1) Pemeriksaan yang bisa memakai **darah tusuk kulit (kapiler)** (#74) = **Hb Sahli**. (2) Lengan kiri tidak dianjurkan untuk flebotomi vena **KECUALI** (#76) = **Pasien kidal**. (3) **Tahap pertama LED** dipengaruhi oleh (#80) = **Kadar globulin**. (4) Penyebab **LED tinggi palsu** (#79) = **Tabung tidak diletakkan secara vertikal (miring)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa kemiringan tabung LED menyebabkan hasil LED menjadi tinggi palsu?",
+   "jawab": "Karena pada tabung yang miring, eritrosit mengendap di dinding bawah dan meluncur ke dasar lebih cepat sementara plasma naik melalui sisi atas tanpa menghambat eritrosit."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Faktor penentu tahap pertama LED & penyebab LED tinggi palsu",
+   "belakang": "Tahap pertama (rouleaux): kadar globulin/fibrinogen; Tinggi palsu: tabung tidak vertikal (miring)"
+  }
+ ],
+ "istilah": [
+  "led"
+ ],
+ "tautan": [
+  "hemopoisis-darah-tepi#hemoglobin-sls-sahli"
+ ],
+ "perluDicek": [
+  "⚠️ Seluruh isi bagian ini (darah kapiler Hb Sahli #74, kontraindikasi flebotomi vena #76, tahap pertama LED #80, dan LED tinggi palsu tabung miring #79) berasal dari soal tabulasi/textbook, BUKAN dari slide bab 4. Soal #79 bertanda QC heuristik tetapi kunci B benar secara medis."
+ ],
+ "visual": []
+}

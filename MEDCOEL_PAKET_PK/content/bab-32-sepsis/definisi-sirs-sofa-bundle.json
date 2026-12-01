@@ -1,0 +1,54 @@
+{
+ "id": "definisi-sirs-sofa-bundle",
+ "judul": "Definisi Sepsis-3, kaskade sepsis (endotoksin), SIRS, SOFA/qSOFA, dan 1-Hour Bundle",
+ "slides": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "soal": [
+  413,
+  417
+ ],
+ "pemicu": "Apa definisi Sepsis-3, bagaimana endotoksin bakteri Gram negatif memicu kaskade sepsis, apa perbedaan kriteria SIRS vs SOFA/qSOFA, dan lima tindakan apa yang wajib selesai dalam 1 jam pertama?",
+ "dariNol": "**Sepsis** adalah **disfungsi organ yang mengancam nyawa (*life-threatening organ dysfunction*)** akibat disregulasi respons imun hospes terhadap infeksi (bakteri, virus, atau jamur; Rhodes et al., 2017; slide 3).",
+ "standar": "{{img:s4c}}\n### 1. *Systemic Inflammatory Response Syndrome* (SIRS, Slide 5–7)\nSIRS adalah respons klinis inflamasi sistemik (infeksi maupun non-infeksi) bila memenuhi **≥ 2 dari 4 kriteria**:\n1. **Suhu tubuh > 38°C atau < 36°C**.\n2. **Denyut jantung (HR) > 90×/menit**.\n3. **Laju napas (RR) > 20×/menit** atau **PaCO₂ < 32 mmHg**.\n4. **Leukosit (WBC) > 12.000/µL atau < 4.000/µL** atau **> 10% sel batang (*band*) imatur**.\n- *Sepsis lama*: infeksi + ≥ 2 kriteria SIRS; *severe sepsis* = disertai disfungsi organ; *septic shock* = hipotensi menetap meski resusitasi cairan adekuat.\n### 2. Skor SOFA & *quick* SOFA (qSOFA, Slide 8–11)\n- **SOFA (*Sequential Organ Failure Assessment*)**: perubahan akut skor total **≥ 2** akibat infeksi mengidentifikasi disfungsi organ. Menilai **6 sistem organ** (respirasi, koagulasi, hepar, kardiovaskular, SSP, ginjal), masing-masing skor 0–4 (total 0–24). Kenaikan SOFA dalam 48 jam pertama ICU berhubungan dengan mortalitas ≥ 50% (vs 27% bila turun).\n- **qSOFA (*quick* SOFA)** untuk skrining cepat di luar ICU sebelum lab tersedia (**skor ≥ 2** = disfungsi organ): (1) **RR ≥ 22×/menit**, (2) **perubahan kesadaran**, (3) **tekanan darah sistolik < 100 mmHg**.\n### 3. *Surviving Sepsis Campaign 1-Hour Bundle* (2018, Slide 12)\n{{img:s12c}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "**SIRS** (≥2): suhu **>38/<36°C**, HR **>90**, RR **>20** (PaCO₂ <32), WBC **>12.000/<4.000** (>10% batang); **SOFA** nilai 6 organ (Δ ≥2 = disfungsi organ); **qSOFA ≥2** (RR ≥22, kesadaran ↓, SBP <100)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal dari bagian ini: (1) **Bagian bakteri batang Gram negatif yang menyebabkan sepsis** (#413) = **Endotoxin (C)** (lipopolisakarida/LPS pemicu badai sitokin). (2) **Kondisi klinis SIRS** (#417) = kunci **E (Temp >38 atau <36°C, WBC >12.000 atau <4.000/mm³)** benar sesuai slide 5; catatan QC: opsi **C (HR >100×/mnt, RR >24×/mnt)** juga memenuhi ≥2 kriteria SIRS."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan 5 langkah dalam Surviving Sepsis Campaign 1-Hour Bundle (2018)!",
+   "jawab": "(1) Ukur laktat darah (ulang jika >2 mmol/L), (2) ambil kultur darah sebelum antibiotik, (3) beri antibiotik spektrum luas, (4) beri kristaloid 30 mL/kg untuk hipotensi atau laktat ≥4 mmol/L, (5) beri vasopresor untuk menjaga MAP ≥65 mmHg."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "3 komponen kriteria qSOFA (skor ≥ 2 = curiga disfungsi organ)",
+   "belakang": "Laju napas ≥ 22×/menit, perubahan kesadaran, dan tekanan darah sistolik < 100 mmHg"
+  }
+ ],
+ "istilah": [
+  "qsofa"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Soal #417 berstatus QC *meragukan*: kunci E (suhu & leukosit) benar sesuai slide 5, namun opsi C (HR >100 & RR >24) juga memenuhi 2 kriteria SIRS (HR >90 & RR >20)."
+ ],
+ "visual": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "kasus-massa-caput-pankreas",
+ "judul": "Studi kasus klinis: massa maligna caput pankreas dengan ikterus obstruktif",
+ "slides": [
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana integrasi hasil penanda tumor, kimia klinik, dan pencitraan pada kasus Ny. I (53 tahun) dengan massa caput pankreas dan ikterus obstruktif?",
+ "dariNol": "**Presentasi Kasus (Slide 42–44)**: Ny. I (53 tahun), keluhan utama lemas disertai mual-muntah memberat 3 hari, feses pucat (*pale stools*), riwayat DM (insulin Humalog 2×32 U), terpasang drainase bilier perkutan (**PTBD**) dengan produksi menurun 2 hari terakhir. Pemeriksaan fisik: TD **81/51 mmHg**, HR **131×/menit** (syok), ikterus (+), hepatomegali ~10 cm di bawah arkus kosta kanan.",
+ "standar": "### Ringkasan Temuan Laboratorium & Pencitraan (Slide 45–56)\n- **Hematologi (Slide 45–47)**: leukositosis berat di IGD (WBC **19,29 × 10³/µL**, neutrofil **93,2%**), anemia mikrositik (Hb 10,6 → 8,8 → 13,5 g/dL, MCV 77,6 fL, RDW 18,5%), trombosit normal (224 × 10³/µL).\n- **Kimia Klinik & Koagulasi (Slide 48–50)**:\n  - **Kolestasis berat**: Bilirubin total **17,87 → 7,15 → 2,39 mg/dL** (didominasi bilirubin direk **12,32 → 6,00 → 2,12 mg/dL**), **ALP 2.562 U/L**, **GGT 527,4 U/L**, transaminase naik moderat (AST 156–158 U/L, ALT 89–90 U/L).\n  - **Pankreas & Metabolik**: **Lipase 200 U/L** (↑, rujukan 16–77), amilase normal (65 U/L), **HbA1c 9,2%** (DM tidak terkontrol), hiponatremia (Na 127–130 mmol/L), hipokalemia (K 3,0–3,2 mmol/L), PT sedikit memanjang (15,3 detik).\n- **Penanda Tumor & Hormon (Slide 51–52)**:\n  - **CA 19-9 > 700.000 U/mL** (sangat ekstrem, rujukan <37) — mendukung kuat keganasan pankreas + diperberat obstruksi bilier.\n  - **CEA 42,71 ng/mL** (↑, rujukan <4,7) dan **CA 125 44,9 U/mL** (↑ ringan, rujukan <30,2).\n  - **AFP normal (2,10 ng/mL)** — menyingkirkan HCC; ANA negatif, TSH & FT4 normal, FSH 83,9 mIU/mL (sesuai pascamenopause).\n- **ERCP & Radiologi (Slide 53–56)**: ERCP menunjukkan massa *caput pancreas* dan ulkus periampula; foto toraks AP tanpa metastasis paru/tulang; **MRI+MRCP** & **CT abdomen kontras** menampilkan massa maligna *caput pancreas* **T3 N0 Mx** (4,2 × 3,8 × 5,3 cm) yang menekan CBD distal disertai kolesistitis dan hepatomegali.\n{{img:s55c}}\n### Diagnosis Akhir (Slide 57)\n1. Massa maligna *caput pancreas* (T3 N0 Mx).\n2. Ikterus obstruktif terpasang PTBD.\n3. Sepsis akibat kolesistitis akut (DD/ kolangitis, SOFA = 6) dan syok septik.\n4. Peningkatan transaminase, hiponatremia hipotonik hipovolemik, DM, dan *low intake*.\n",
+ "ringkas": [
+  "Pada kasus massa *caput pancreas* dengan ikterus obstruktif, **CA 19-9 melonjak ekstrem (>700.000 U/mL)** bersama ALP/GGT & bilirubin direk tinggi, sementara **AFP tetap normal**."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa kadar CA 19-9 pada Ny. I bisa mencapai >700.000 U/mL, dan mengapa AFP-nya normal?",
+   "jawab": "Lonjakan ekstrem CA 19-9 disebabkan oleh massa maligna caput pankreas itu sendiri ditambah efek obstruksi bilier/kolestasis (yang menurunkan klirens bilier CA 19-9), sedangkan AFP normal karena massa bukan karsinoma hepatoseluler (HCC)."
+  }
+ ],
+ "flashcard": [],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

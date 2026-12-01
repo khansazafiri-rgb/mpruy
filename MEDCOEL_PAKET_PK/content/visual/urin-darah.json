@@ -1,0 +1,39 @@
+{
+ "id": "urin-darah",
+ "jenis": "banding",
+ "judul": "Darah di urin: hematuria atau hemoglobinuria?",
+ "caption": "Carik celup positif darah tidak membedakan keduanya; sedimen yang membedakan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Mioglobinuria dan penyebab dari textbook.",
+ "cek": [
+  "hematuria",
+  "hemoglobinuria"
+ ],
+ "baris": [
+  "Sedimen urin",
+  "Warna urin dan plasma",
+  "Penyebab khas"
+ ],
+ "panel": [
+  {
+   "judul": "Hematuria",
+   "nada": "bad",
+   "nilai": [
+    "Eritrosit utuh terlihat",
+    "Urin keruh merah; plasma normal",
+    "Batu ginjal, glomerulonefritis, tumor, ISK"
+   ]
+  },
+  {
+   "judul": "Hemoglobinuria",
+   "nada": "warn",
+   "nilai": [
+    "Eritrosit tidak ada atau sedikit",
+    "Urin merah jernih; plasma merah muda",
+    "Hemolisis intravaskular (reaksi transfusi, G6PD)"
+   ]
+  }
+ ]
+}

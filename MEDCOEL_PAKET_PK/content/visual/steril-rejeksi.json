@@ -1,0 +1,76 @@
+{
+ "id": "steril-rejeksi",
+ "jenis": "pohon",
+ "judul": "Terima atau tolak spesimen kultur?",
+ "caption": "Spesimen buruk memberi hasil yang menyesatkan. Beberapa alasan utama penolakan dari slide.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "",
+ "cek": [
+  "formalin",
+  "anaerob"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Apakah spesimen terpapar formalin, bocor, atau tertunda > 2 jam di suhu ruang?",
+   "opsi": [
+    {
+     "t": "Ya",
+     "ke": "tolak"
+    },
+    {
+     "t": "Tidak",
+     "ke": "q2"
+    }
+   ]
+  },
+  "tolak": {
+   "hasil": "Tolak dan minta spesimen baru",
+   "nada": "bad",
+   "alasan": "Kondisi itu merusak atau mengubah komposisi mikroba."
+  },
+  "q2": {
+   "tanya": "Apakah diminta kultur anaerob dari lokasi non-steril (swab tenggorok, feses, urin midstream)?",
+   "opsi": [
+    {
+     "t": "Ya",
+     "ke": "tolak2"
+    },
+    {
+     "t": "Tidak",
+     "ke": "q3"
+    }
+   ]
+  },
+  "tolak2": {
+   "hasil": "Tolak untuk kultur anaerob",
+   "nada": "bad",
+   "alasan": "Lokasi itu penuh bakteri anaerob komensal sehingga hasil tidak bisa membedakan infeksi dari flora normal."
+  },
+  "q3": {
+   "tanya": "Apakah satu swab diminta untuk banyak jenis kultur/tes?",
+   "opsi": [
+    {
+     "t": "Ya",
+     "ke": "tolak3"
+    },
+    {
+     "t": "Tidak",
+     "ke": "terima"
+    }
+   ]
+  },
+  "tolak3": {
+   "hasil": "Tolak (butuh swab terpisah)",
+   "nada": "bad",
+   "alasan": "Volume inokulum tidak memadai dan risiko kontaminasi silang."
+  },
+  "terima": {
+   "hasil": "Terima dan proses di Biosafety Cabinet",
+   "nada": "good",
+   "alasan": "Spesimen diambil sebelum antibiotik, volume cukup, wadah steril dan berlabel lengkap."
+  }
+ }
+}

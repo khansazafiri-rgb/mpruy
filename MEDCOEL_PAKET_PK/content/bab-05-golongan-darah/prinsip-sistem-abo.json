@@ -1,0 +1,114 @@
+{
+ "id": "prinsip-sistem-abo",
+ "judul": "Prinsip imunologi bank darah dan Sistem Golongan Darah ABO",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  23
+ ],
+ "soal": [
+  90,
+  92,
+  95,
+  96,
+  98,
+  100,
+  101,
+  102
+ ],
+ "pemicu": "Apa perbedaan mendasar antara tempat ditemukannya antigen golongan darah ABO versus antigen golongan darah di luar ABO, serta antibodi mana yang bersifat alamiah?",
+ "dariNol": "Seluruh pemeriksaan bank darah bertumpu pada satu **hukum dasar (*Cardinal Rule in Blood Bank*, slide 2)**:",
+ "standar": "- **Antigen** (aglutinogen) berada di **permukaan sel darah merah (eritrosit)**.\n- **Antibodi** (aglutinin) berada di **dalam serum atau plasma**.\n### Sistem ABO (Karl Landsteiner, Kromosom 9) (Slide 3–6, 23)\n- Ditemukan oleh **Karl Landsteiner**; gennya terletak pada **kromosom 9**; merupakan sistem golongan darah terpenting untuk seleksi dan transfusi darah.\n- **Perbedaan lokasi ekspresi**: antigen **ABO** diekspresikan luas di jaringan dan cairan tubuh (eritrosit, trombosit, sel endotel), sedangkan **antigen golongan darah di luar ABO (non-ABO)** hanya ditemukan pada **permukaan sel darah merah**.\n- **Pewarisan**: antigen A dan B bersifat **autosomal kodominan**, sedangkan fenotipe O bersifat **autosomal resesif** (paling sering dijumpai). Contoh persilangan orang tua AO × AB (slide 23) menghasilkan genotipe anak AA, AO, AB, BO → fenotipe **A, AB, atau B**.\n- **Imunogenisitas antigen** (slide 4): **A, B, dan D (Rh₀ / Rhesus)** adalah yang **paling imunogenik**, diikuti sistem Kell (K), Duffy (Fyᵃ, Fyᵇ), dan Kidd (Jkᵃ, Jkᵇ).\n- **Antibodi alamiah (*naturally occurring antibodies*, umumnya IgM)**: terbentuk tanpa paparan transfusi sebelumnya, ditemukan pada sistem **ABO** dan **Lewis** (bukan sistem Rhesus!).\n- **Peranan klinis golongan darah**: penting pada (1) **transfusi darah**, (2) **transplantasi organ**, (3) ***Hemolytic Disease of the Newborn* (HDN)**, dan (4) ***Autoimmune Hemolytic Anemia* (AIHA)**.\n{{tabel:0}}\n{{kotak:0}}\n{{viz:abo-banding}}\n",
+ "ringkas": [
+  "**Cardinal rule**: **antigen** di permukaan eritrosit; **antibodi** di serum/plasma.",
+  "**ABO** (Karl Landsteiner, kromosom 9): diekspresikan luas di jaringan/cairan tubuh; **antigen non-ABO** hanya di **permukaan sel darah merah**.",
+  "**Golongan O** (45%): tanpa Ag A/B (punya Ag H), memiliki **Anti-A dan Anti-B** di serum.",
+  "Antigen paling imunogenik: **A, B, dan D (Rhesus)**; **antibodi alamiah** ditemukan pada **ABO dan Lewis**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Delapan soal tabulasi** (#90, #92, #95, #96, #98, #100, #101, #102) keluar dari dasar ini! (1) Penemu sistem golongan darah = **Karl Landsteiner** (#95). (2) Antigen di permukaan eritrosit (2) & antibodi di serum/plasma (4) → **2 dan 4 benar (C)** (#101). (3) Golongan darah O: tidak punya Ag A/B tapi punya Ag H (2) & punya anti-A + anti-B di plasma (4) → **2 dan 4 benar (C)** (#102). (4) Antigen di luar ABO hanya di **permukaan sel darah merah** (#90, #96). (5) Antigen paling imunogenik = **Rhesus** (#98). (6) Antibodi alamiah ditemukan pada **ABO dan Lewis** (#100). (7) **Format 1-2-3-4 (#92)**: peran golongan darah (transfusi, transplantasi, HDN, AIHA) → **Semua benar (E)**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Ringkasan sistem golongan darah ABO: frekuensi, antigen, antibodi alamiah, dan genotipe (slide 5–6)",
+   "kolom": [
+    "Fenotipe",
+    "Frekuensi",
+    "Antigen pada Eritrosit",
+    "Antibodi Alamiah (Serum/Plasma)",
+    "Genotipe"
+   ],
+   "baris": [
+    [
+     "**O**",
+     "**45%**",
+     "Tidak ada A maupun B (hanya **antigen H**)",
+     "**Anti-A dan Anti-B**",
+     "OO"
+    ],
+    [
+     "**A**",
+     "**41%**",
+     "Antigen A saja",
+     "**Anti-B**",
+     "AA atau AO"
+    ],
+    [
+     "**B**",
+     "**10%**",
+     "Antigen B saja",
+     "**Anti-A**",
+     "BB atau BO"
+    ],
+    [
+     "**AB**",
+     "**4%**",
+     "Antigen A dan B",
+     "**Tidak ada**",
+     "AB"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa individu golongan darah O tidak memiliki antigen A maupun B, tetapi justru memiliki antibodi anti-A dan anti-B?",
+   "jawab": "Karena genotipe OO tidak menyandi enzim pembentuk antigen A/B (hanya menyisakan antigen H), dan sistem imun secara alamiah membentuk antibodi IgM (anti-A dan anti-B) terhadap antigen yang tidak dimilikinya."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Cardinal rule bank darah",
+   "belakang": "Antigen berada di permukaan eritrosit; antibodi berada di serum/plasma"
+  },
+  {
+   "depan": "Sistem golongan darah yang memiliki antibodi alamiah",
+   "belakang": "Sistem ABO dan sistem Lewis (bukan Rhesus)"
+  }
+ ],
+ "istilah": [
+  "aglutinogen",
+  "aglutinin"
+ ],
+ "tautan": [
+  "pra-transfusi",
+  "penyulit-transfusi"
+ ],
+ "perluDicek": [
+  "⚠️ Detail lokasi eksklusif antigen non-ABO di permukaan eritrosit (#90, #96), keberadaan antibodi alamiah pada sistem Lewis (#100), dan 4 peran klinis golongan darah (#92) melengkapi slide 2–6 dari soal tabulasi/textbook."
+ ],
+ "visual": [
+  {
+   "id": "abo-banding",
+   "tipe": "spec",
+   "file": "content/visual/abo-banding.json"
+  }
+ ]
+}

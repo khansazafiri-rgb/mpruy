@@ -1,0 +1,45 @@
+{
+ "id": "graves-paratiroid-tulang",
+ "judul": "Graves' disease (Morbus Basedow) dan catatan paratiroid serta metabolisme tulang",
+ "slides": [
+  74,
+  75
+ ],
+ "soal": [
+  380,
+  383,
+  385
+ ],
+ "pemicu": "Bagaimana gambaran klinis dan profil laboratorium khas Graves' disease, bagaimana profil lab hiperparatiroid sekunder pada gagal ginjal kronik, dan penanda apa yang mencerminkan bone formation?",
+ "dariNol": "### 1. *Graves' Disease* / Morbus Basedow (Slide 74–75)",
+ "standar": "- Hipertiroidisme primer autoimun dengan manifestasi klinis: **penurunan berat badan**, tidak tahan panas (*heat intolerant*), **takikardia/aritmia → gagal jantung**, **eksoftalmos & diplopia**, gugup/tremor, hiperhidrosis, amenorea, dan osteoporosis. Kondisi berat memicu **krisis tiroid** (demam, penurunan kesadaran, aritmia → blok jantung).\n- **Profil laboratorium khas (#383)**: **TSH menurun**, **fT4 (dan T3/T4) meningkat**, serta **TRAb (anti-TSH reseptor) positif** (TPO-Ab juga dapat positif pada ~85% kasus).\n### 2. Catatan Endokrin Paratiroid & Penanda Tulang (#380, #385)\n- **Hiperparatiroidisme Sekunder (#380)**: penyebab tersering adalah **gagal ginjal kronik (GGK)** akibat gangguan aktivasi vitamin D dan retensi fosfat → memicu **kalsium serum rendah**, peningkatan PTH kompensatorik, dan peningkatan aktivitas tulang (**fosfatase alkali / ALP meningkat**).\n- **Penanda *Bone Formation* vs *Bone Resorption* (#385)**:\n  - **Pembentukan tulang (*bone formation*)**: **Osteocalcin** (disintesis osteoblas), ALP tulang (*bone-specific ALP*), dan P1NP.\n  - **Resorpsi tulang (*bone resorption*)**: **N-telopeptide urin (NTx)**, C-telopeptide (CTx), dan **piridinolin / deoksipiridinolin urin**.\n{{kotak:0}}\n",
+ "ringkas": [
+  "***Graves' disease*** = **TSH ↓ + fT4 ↑ + TRAb (+)**; **hiperparatiroid sekunder** (GGK) = **Ca²⁺ rendah + ALP meningkat**; penanda ***bone formation*** = **Osteocalcin**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal dari bagian ini: (1) **Pemeriksaan yang mendukung *Graves' disease*** (#383) = **TSH menurun, TRAb positif, fT4 meningkat (B)**. (2) **Hiperparatiroid sekunder** (#380) = **Kalsium serum rendah, fosfatase alkali meningkat, gagal ginjal kronik (E)**. (3) **Peningkatan *bone formation* ditandai peningkatan** (#385) = **Osteocalcin (C)** (bukan N-telopeptide atau piridinolin urin yang merupakan penanda resorpsi tulang)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Bedakan penanda biokimia bone formation dan bone resorption yang sering keluar di ujian!",
+   "jawab": "Bone formation (osteoblas): Osteocalcin, ALP tulang, P1NP. Bone resorption (osteoklas): N-telopeptide urin (NTx), C-telopeptide (CTx), dan piridinolin urin."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Profil lab Graves' disease vs Hiperparatiroid sekunder (GGK)",
+   "belakang": "Graves' disease: TSH ↓, fT4 ↑, TRAb (+); Hiperparatiroid sekunder (GGK): Ca²⁺ ↓, ALP ↑, PTH ↑"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Materi hiperparatiroid sekunder pada GGK (#380) dan penanda *bone formation* Osteocalcin (#385) berasal dari soal tabulasi/textbook di luar slide bab 26 (yang khusus membahas tiroid)."
+ ],
+ "visual": []
+}

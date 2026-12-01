@@ -1,0 +1,90 @@
+{
+ "id": "gangguan-fungsi-herediter",
+ "judul": "Gangguan fungsi trombosit (Glanzmann Thrombasthenia) dan trombositopenia herediter",
+ "slides": [
+  58
+ ],
+ "soal": [
+  108,
+  110,
+  119,
+  122
+ ],
+ "pemicu": "Apa perbedaan defek reseptor antara Glanzmann Thrombasthenia dengan Bernard-Soulier Syndrome, dan hasil pemeriksaan lab apa yang memanjang atau negatif pada Glanzmann?",
+ "dariNol": "Gangguan trombosit herediter dapat menyerang **fungsi agregasi** (Glanzmann), **fungsi adhesi** (Bernard-Soulier), maupun ukuran serta jumlah trombosit (Wiskott-Aldrich, May-Hegglin).",
+ "standar": "{{tabel:0}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Glanzmann Thrombasthenia**: defek **GP IIb–IIIa** → **gangguan agregasi**, **masa perdarahan memanjang**, **retraksi bekuan negatif** (jumlah trombosit, PT, aPTT normal).",
+  "**Bernard-Soulier**: autosomal resesif, defisiensi **GP Ib** (gangguan adhesi), ***giant* trombosit (+)**.",
+  "**Wiskott-Aldrich**: X-linked resesif, trombosit kecil-kecil, respons splenektomi (+). **May-Hegglin**: autosomal dominan, *giant* thrombocyte + ***Döhle bodies* (+)**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Empat soal tabulasi** (#108, #110, #119, #122) menanyakan **Glanzmann Thrombasthenia**! Hafalkan 4 ciri mutlaknya: (1) Defek **GP IIb–IIIa** → **penurunan fungsi agregasi trombosit** (#108, #110). (2) **Masa perdarahan (*bleeding time*) memanjang** akibat kelainan agregasi (#122). (3) **Tes retraksi bekuan (*clot retraction*) negatif** dengan kelainan agregasi (#119). Jangan tertukar dengan **Bernard-Soulier** (defek **GP Ib** → gangguan **adhesi** + *giant* trombosit)!"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan Glanzmann Thrombasthenia dan 3 Trombositopenia Herediter (slide 58 ⚠️ dibaca dari gambar & soal tabulasi #108, #110, #119, #122)",
+   "kolom": [
+    "Penyakit",
+    "Pewarisan & Defek Utama",
+    "Morfologi / Jumlah Trombosit",
+    "Temuan Lab & Klinis Khas"
+   ],
+   "baris": [
+    [
+     "**Glanzmann Thrombasthenia**",
+     "Autosomal resesif; **defisiensi/defek GP IIb–IIIa** (reseptor fibrinogen)",
+     "Jumlah trombosit **normal**, PT normal, aPTT normal",
+     "**Penurunan fungsi agregasi trombosit**, **masa perdarahan (*bleeding time*) memanjang**, **tes retraksi bekuan (*clot retraction*) negatif/abnormal**"
+    ],
+    [
+     "**Bernard-Soulier Syndrome**",
+     "Autosomal resesif; **defisiensi GP Ib** (reseptor vWF)",
+     "***Giant* trombosit (+)**, trombositopenia",
+     "**Gangguan fungsi adhesi** trombosit"
+    ],
+    [
+     "**Wiskott-Aldrich Syndrome**",
+     "**X-linked resesif**",
+     "**Trombositopenia berat**, **ukuran trombosit kecil-kecil** (*microthrombocytes*)",
+     "**Respons baik terhadap splenektomi**"
+    ],
+    [
+     "**May-Hegglin Anomaly**",
+     "**Autosomal dominan**",
+     "***Giant* thrombocyte (+)**",
+     "***Döhle bodies* (+)** (inklusi biru muda pada leukosit)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana membedakan Glanzmann Thrombasthenia dari Bernard-Soulier Syndrome dari sisi reseptor dan fungsinya?",
+   "jawab": "Glanzmann: defek GP IIb–IIIa (gangguan **agregasi**, ukuran & jumlah trombosit normal). Bernard-Soulier: defek GP Ib (gangguan **adhesi**, disertai *giant* trombosit)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Ciri lab Glanzmann Thrombasthenia",
+   "belakang": "Defek GP IIb–IIIa, gangguan agregasi, masa perdarahan memanjang, tes retraksi bekuan negatif"
+  },
+  {
+   "depan": "Beda Wiskott-Aldrich, Bernard-Soulier, dan May-Hegglin",
+   "belakang": "Wiskott-Aldrich: X-linked, trombosit kecil. Bernard-Soulier: AR, defek GP Ib, giant platelet. May-Hegglin: AD, giant platelet + Döhle bodies"
+  }
+ ],
+ "istilah": [
+  "glanzmann",
+  "bernard-soulier"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Detail Glanzmann Thrombasthenia (#108, #110, #119, #122) berasal dari soal tabulasi/textbook (melengkapi jalur GP IIb-IIIa di slide 20–22). Tiga sindrom trombositopenia herediter (Wiskott-Aldrich, Bernard-Soulier, May-Hegglin) dibaca dari slide gambar 58 (`⚠️ dibaca dari gambar`). Soal #119 bertanda QC heuristik tetapi kunci E sudah benar secara medis."
+ ],
+ "visual": []
+}

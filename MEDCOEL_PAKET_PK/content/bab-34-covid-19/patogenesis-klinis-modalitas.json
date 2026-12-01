@@ -1,0 +1,50 @@
+{
+ "id": "patogenesis-klinis-modalitas",
+ "judul": "Virologi SARS-CoV-2, patogenesis ACE-2, gejala klinis, dan peta modalitas lab",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  10,
+  11,
+  12,
+  13
+ ],
+ "soal": [
+  421
+ ],
+ "pemicu": "Bagaimana klasifikasi virologi SARS-CoV-2, bagaimana peta perjalanan viral load terhadap respons antibodi, dan bagaimana pembagian modalitas laboratorium COVID-19 berdasarkan tujuannya?",
+ "dariNol": "**SARS-CoV-2** penyebab COVID-19 adalah virus ***positive-sense single-stranded RNA* (+ssRNA)** yang termasuk genus ***betacoronavirus***, famili ***Coronaviridae***, dan ordo ***Nidovirales*** (#421). Virus masuk ke sel inang melalui pengikatan protein *Spike* (S) pada reseptor **ACE-2** yang tersebar luas di saluran napas dan berbagai organ (slide 3–4).",
+ "standar": "- **Manifestasi klinis (masa inkubasi 0–14 hari, slide 2, 5)**: demam (83–99%), batuk (59–82%), lemas (44–70%), anoreksia (40–84%), sesak napas (31–40%), anosmia/ageusia; lansia & komorbid dapat menunjukkan awitan demam tertunda.\n- **Patogenesis berat**: badai sitokin (*cytokine storm*) dan ***hypercoagulable state*** (keadaan hiperkoagulabel yang meningkatkan risiko tromboemboli vena/VTE; #421).\n{{img:s7c}}\n### Peta Modalitas Laboratorium COVID-19 (Slide 6, 10–13)\n| Tujuan Klinis | Modalitas Laboratorium Utama |\n|---|---|\n| **Skrining & *Contact Tracing*** | **NAAT (RT-PCR / TCM)** dan **Rapid Antigen** |\n| **Diagnosis** | **NAAT (*gold standard*)**, Antigen (syarat tertentu), **Antibodi** (pelengkap bila NAAT 2× negatif) |\n| **Monitoring & Prognosis (Non-Spesifik)** | Hematologi (**ALC, NLR**), Inflamasi (**CRP, IL-6, PCT, Ferritin, LDH**), Hemostasis (**D-dimer, PT/aPTT, Fibrinogen**) |\n| **Surveilans** | **Serologi Antibodi** |\n{{kotak:0}}\n",
+ "ringkas": [
+  "**SARS-CoV-2**: `+ssRNA`, *betacoronavirus* (*Coronaviridae*, *Nidovirales*), masuk lewat reseptor **ACE-2**, memicu **keadaan hiperkoagulabel**; modalitas spesifik = **NAAT, Antigen, Antibodi**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #421** (tipe 1-2-3-4 — pernyataan benar mengenai COVID-19): (1) *Hypercoagulable state* terjadi pada COVID-19, (2) SARS-CoV-2 adalah virus `+ssRNA`, (3) *betacoronavirus* famili *Coronaviridae* ordo *Nidovirales*, dan (4) rapid test antibodi IgM/IgG dapat mengalami *cross-reactive epitope* dengan SARS-CoV → **E (Semua benar: 1, 2, 3, dan 4)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pemilihan modalitas laboratorium COVID-19 (PCR/antigen vs antibodi) sangat bergantung pada hari sakit pasien?",
+   "jawab": "Karena viral load dan antigen memuncak pada fase presimtomatik hingga minggu pertama onset gejala (optimal untuk PCR/antigen), sedangkan antibodi baru muncul dan meningkat pada fase konvalesen/minggu kedua."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Klasifikasi virologi SARS-CoV-2",
+   "belakang": "Positive-sense single-stranded RNA (+ssRNA), genus Betacoronavirus, famili Coronaviridae, ordo Nidovirales"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

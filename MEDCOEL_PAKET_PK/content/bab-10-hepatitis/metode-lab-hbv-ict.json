@@ -1,0 +1,112 @@
+{
+ "id": "metode-lab-hbv-ict",
+ "judul": "Metode laboratorium HBV (ELISA, PCR) dan rapid test imunokromatografi (ICT)",
+ "slides": [
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78
+ ],
+ "soal": [
+  166,
+  169
+ ],
+ "pemicu": "Apa prinsip pengujian rapid test HBsAg dan HIV yang sering dipakai di puskesmas, dan bagaimana bila garis uji (T) muncul tetapi garis kontrol (C) tidak tampak?",
+ "dariNol": "Di laboratorium klinik, pemeriksaan Hepatitis B dilakukan dengan metode **imunoasai (ELISA/CLIA)**, **tes cepat imunokromatografi (ICT)**, dan **PCR (HBV-DNA)** (slide 23–32):",
+ "standar": "{{tabel:0}}\n- **Protokol hasil reaktif (slide 28–29)**: hasil reaktif pertama (HBsAg, HBsAb, HBeAg, HBeAb) diulang secara ***duplicate***; jika keduanya reaktif → dilanjutkan ***confirmatory test***. *False reactive* dapat terjadi akibat *carryover*, kontaminasi ion metal pada substrat, *cross-contamination*, atau pencucian/*tapping* kurang baik. Hasil HBsAg negatif tidak sepenuhnya menyingkirkan paparan HBV (ingat *window period* dan *occult HBV*!).\n- **Rapid Test Imunokromatografi (ICT) untuk HBsAg & HIV**: garis **Kontrol (C)** wajib muncul sebagai bukti aliran reagen dan validitas strip. Bila **garis Test (T) positif tetapi garis Kontrol (C) tidak muncul**, hasilnya adalah **INVALID** (harus diulang dengan kaset baru!).\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Rapid test HBsAg dan HIV** memakai metode **imunokromatografi (ICT)**; tanpa garis kontrol (C) = **Invalid**.",
+  "Sampel ELISA marker HBV (serum/plasma) **tidak boleh hemolisis, lipemik, atau keruh**; **HBV-DNA** memakai **PCR** (satuan **IU/mL**)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "(1) **Soal #166**: Uji cepat **HBsAg dan HIV** menggunakan metode = **Imunokromatografi**. (2) **Soal #169**: Tes HBsAg menunjukkan garis test (+) tetapi garis control tidak muncul → interpretasi = **Invalid**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Prinsip metode pemeriksaan laboratorium untuk tiap marker HBV (slide 23–32)",
+   "kolom": [
+    "Pemeriksaan",
+    "Prinsip Metode",
+    "Sampel & Syarat Pra-Analitik"
+   ],
+   "baris": [
+    [
+     "**HBsAg** (ELISA / Rapid)",
+     "***Sandwich immunoassay*** / **Imunokromatografi (ICT)**",
+     "Serum/plasma; **tidak boleh hemolisis, lipemik, atau keruh**"
+    ],
+    [
+     "**Anti-HBs (HBsAb)**",
+     "*Double antigen sandwich immunoassay*",
+     "Serum/plasma; tidak boleh hemolisis, lipemik, keruh"
+    ],
+    [
+     "**HBeAg**",
+     "*Double sandwich immunoassay*",
+     "Serum/plasma; tidak boleh hemolisis, lipemik, keruh"
+    ],
+    [
+     "**Anti-HBe (HBeAb)**",
+     "*Competition immunoassay* (ELISA)",
+     "Serum/plasma; tidak boleh hemolisis, lipemik, keruh"
+    ],
+    [
+     "**Anti-HBc IgM**",
+     "*IgM capture ELISA*",
+     "Serum/plasma; tidak boleh hemolisis, lipemik, keruh"
+    ],
+    [
+     "**Total anti-HBc**",
+     "*Indirect ELISA*",
+     "Serum/plasma; tidak boleh hemolisis, lipemik, keruh"
+    ],
+    [
+     "**HBV-DNA**",
+     "**PCR** (preparasi sampel + amplifikasi target DNA)",
+     "**Plasma EDTA atau serum**; hasil dilaporkan dalam **IU/mL**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa tindakan yang harus dilakukan jika hasil ELISA HBsAg pertama kali menunjukkan reaktif?",
+   "jawab": "Ulangi pemeriksaan secara *duplicate*; bila kedua pengulangan reaktif, lanjutkan dengan *confirmatory test*."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Metode rapid test HBsAg & HIV dan arti tanpa garis kontrol",
+   "belakang": "Metode: imunokromatografi (ICT); tanpa garis kontrol = Invalid"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "serologi-dasar#imunoasai-berlabel",
+  "hiv"
+ ],
+ "perluDicek": [
+  "⚠️ Penerapan metode imunokromatografi pada uji cepat HBsAg/HIV (#166) dan interpretasi hasil invalid tanpa garis kontrol (#169) berasal dari soal tabulasi (juga tercakup di bab Dasar Serologi)."
+ ],
+ "visual": []
+}

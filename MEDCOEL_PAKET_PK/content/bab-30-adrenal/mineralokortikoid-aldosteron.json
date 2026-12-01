@@ -1,0 +1,48 @@
+{
+ "id": "mineralokortikoid-aldosteron",
+ "judul": "Mineralokortikoid (Aldosteron): regulasi RAAS dan hiperaldosteronisme",
+ "slides": [
+  6,
+  7,
+  8,
+  9,
+  36,
+  37,
+  38
+ ],
+ "soal": [
+  393
+ ],
+ "pemicu": "Bagaimana sistem Renin-Angiotensin-Aldosteron (RAAS) mengatur sekresi aldosteron, dan apa trias gejala klinis serta kelainan elektrolit khas hiperaldosteronisme?",
+ "dariNol": "**Aldosteron** (mineralokortikoid utama dari **G-Zone**) terutama diatur oleh **sistem Renin–Angiotensin (RAAS)** serta kenaikan kalium serum (ACTH hanya berperan minor; dibaca dari gambar hal. 36–38). Penurunan perfusi ginjal atau Na⁺ di tubulus distal memicu aparatus jukstaglomerular melepas **renin** → mengubah angiotensinogen menjadi angiotensin I → dikonversi **ACE (paru)** menjadi **angiotensin II** → vasokonstriksi + stimulasi pelepasan **aldosteron**.",
+ "standar": "{{img:s37c}}\n### Kelebihan vs Defisiensi Aldosteron (Hal. 37–38)\n- **Hiperaldosteronisme** (kelebihan aldosteron): retensi Na⁺ dan H₂O disertai pembuangan K⁺ dan H⁺ di tubulus distal ginjal → menimbulkan **hipernatremia, hipokalemia, hipertensi, dan alkalosis metabolik** (#393).\n- **Hipoaldosteronisme** (misal RTA distal tipe IV): pembuangan garam (*renal salt wasting*) → **hipotensi dan hiperkalemia** (disertai asidosis metabolik).\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Hiperaldosteronisme** = **hipernatremia + hipokalemia + hipertensi + alkalosis metabolik**; **hipoaldosteronisme** = hipotensi + hiperkalemia + asidosis."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #393** (gejala yang benar mengenai **Hiperaldosteronisme**): jawab **Hipernatremia, hipokalemia, dan hipertensi (D)** (disertai alkalosis metabolik, sesuai Tabel 54-2 hal. 37)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa kelebihan aldosteron menyebabkan hipokalemia sekaligus alkalosis metabolik?",
+   "jawab": "Karena aldosteron memacu reabsorpsi Na⁺ di tubulus distal ginjal sambil meningkatkan sekresi/pembuangan ion K⁺ (hipokalemia) dan ion H⁺ (alkalosis metabolik) ke dalam urin."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Trias elektrolit & tekanan darah khas Hiperaldosteronisme",
+   "belakang": "Hipernatremia, hipokalemia, dan hipertensi (plus alkalosis metabolik)"
+  }
+ ],
+ "istilah": [
+  "hiperaldosteronisme"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

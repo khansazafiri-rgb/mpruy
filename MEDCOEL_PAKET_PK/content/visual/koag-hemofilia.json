@@ -1,0 +1,52 @@
+{
+ "id": "koag-hemofilia",
+ "jenis": "banding",
+ "judul": "Hemofilia A, hemofilia B, dan penyakit von Willebrand",
+ "caption": "Ketiganya memanjangkan aPTT. Pembeda: faktor yang kurang, pola pewarisan, dan masa perdarahan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Pola pewarisan dari textbook.",
+ "cek": [
+  "hemofilia",
+  "von Willebrand"
+ ],
+ "baris": [
+  "Defek",
+  "Pewarisan",
+  "Masa perdarahan",
+  "aPTT"
+ ],
+ "panel": [
+  {
+   "judul": "Hemofilia A",
+   "nada": "bad",
+   "nilai": [
+    "Faktor VIII ↓",
+    "Terkait X (resesif)",
+    "Normal",
+    "Memanjang"
+   ]
+  },
+  {
+   "judul": "Hemofilia B",
+   "nada": "warn",
+   "nilai": [
+    "Faktor IX ↓ (Christmas)",
+    "Terkait X (resesif)",
+    "Normal",
+    "Memanjang"
+   ]
+  },
+  {
+   "judul": "von Willebrand",
+   "nada": "info",
+   "nilai": [
+    "vWF ↓ atau rusak (adhesi trombosit + pembawa VIII)",
+    "Umumnya autosomal dominan",
+    "Memanjang",
+    "Dapat memanjang (VIII ikut ↓)"
+   ]
+  }
+ ]
+}

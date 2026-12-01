@@ -1,0 +1,44 @@
+{
+ "istilah": [
+  {
+   "k": "tumor-marker",
+   "t": "Penanda tumor (Tumor Marker)",
+   "a": "Substansi yang dihasilkan langsung oleh sel kanker atau jaringan hospes sebagai respons terhadap tumor; utama dipakai untuk pemantauan terapi dan deteksi relaps, bukan diagnosis tunggal.",
+   "cari": [
+    "Penanda tumor"
+   ]
+  },
+  {
+   "k": "cea",
+   "t": "Carcinoembryonic Antigen (CEA)",
+   "a": "Penanda tumor utama untuk pemantauan terapi & relaps karsinoma kolorektal; juga dapat meningkat pada Ca mammae dan Ca paru, tidak direkomendasikan untuk skrining.",
+   "cari": [
+    "Carcinoembryonic Antigen"
+   ]
+  },
+  {
+   "k": "ca-19-9",
+   "t": "CA 19-9",
+   "a": "Penanda tumor utama adenokarsinoma pankreas (cut-off 37 kU/L; sens 81%, spes 90%); dapat positif palsu pada ikterus obstruktif dan kolangitis.",
+   "cari": [
+    "CA 19-9"
+   ]
+  },
+  {
+   "k": "roma",
+   "t": "Rumus ROMA (CA 125 + HE4)",
+   "a": "Algoritma gabungan CA 125 dan Human Epididymis Protein 4 (HE4) yang meningkatkan sensitivitas dan spesifisitas deteksi karsinoma ovarium epitelial.",
+   "cari": [
+    "Rumus ROMA"
+   ]
+  },
+  {
+   "k": "afp",
+   "t": "α-Fetoprotein (AFP)",
+   "a": "Glikoprotein onkofetal yang diproduksi yolk sac & hepatosit janin; kadar > 400 ng/mL sangat mendukung diagnosis karsinoma hepatoseluler (HCC) dan juga naik pada NSGCT/hepatoblastoma.",
+   "cari": [
+    "α-Fetoprotein"
+   ]
+  }
+ ]
+}

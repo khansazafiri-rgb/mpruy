@@ -1,0 +1,86 @@
+{
+ "s6c": {
+  "slide": 6,
+  "clip": [
+   0.24,
+   0.11,
+   0.72,
+   1.0
+  ],
+  "alt": "Pembentukan asam empedu primer (kolat, kenodeoksikolat) dan garam empedu di hati menuju usus serta sirkulasi enterohepatik",
+  "caption": "Pembentukan asam empedu primer (kolat, kenodeoksikolat) dan garam empedu di hati menuju usus serta sirkulasi enterohepatik",
+  "lihat": "Asam empedu berasal dari kolesterol dan mutlak diperlukan untuk pencernaan serta absorpsi lemak dan vitamin larut lemak (A, D, E, K)."
+ },
+ "s11c": {
+  "slide": 11,
+  "clip": [
+   0.18,
+   0.16,
+   0.78,
+   0.98
+  ],
+  "alt": "Bagan lengkap metabolisme bilirubin dari destruksi eritrosit di makrofag, konjugasi di hepatosit, ekskresi ke usus (urobilinogen), hingga ginjal",
+  "caption": "Bagan lengkap metabolisme bilirubin dari destruksi eritrosit di makrofag, konjugasi di hepatosit, ekskresi ke usus (urobilinogen), hingga ginjal",
+  "lihat": "Perhatikan panah ke ginjal hanya berasal dari bilirubin terkonjugasi dan urobilinogen (bukan dari kompleks bilirubin-albumin)."
+ },
+ "s29c": {
+  "slide": 29,
+  "clip": [
+   0.07,
+   0.07,
+   0.92,
+   0.9
+  ],
+  "alt": "Algoritma evaluasi laboratorium ikterus klinis mulai dari pemisahan bilirubin terkonjugasi vs tak terkonjugasi hingga penentuan etiologi",
+  "caption": "Algoritma evaluasi laboratorium ikterus klinis mulai dari pemisahan bilirubin terkonjugasi vs tak terkonjugasi hingga penentuan etiologi",
+  "lihat": "Ikuti cabang kiri (direk → cek ALT/AST vs ALP vs normal [Dubin-Johnson/Rotor]) dan cabang kanan (indirek → cek hemolisis vs Gilbert/Crigler-Najjar)."
+ },
+ "s38c": {
+  "slide": 38,
+  "clip": [
+   0.21,
+   0.04,
+   0.66,
+   1.0
+  ],
+  "alt": "Enam pola khas Elektroforesis Protein Serum (SPEP): normal, inflamasi akut, defisiensi α1-antitripsin, sirosis hati (β–γ bridging), multiple myeloma, dan sindrom nefrotik",
+  "caption": "Enam pola khas Elektroforesis Protein Serum (SPEP): normal, inflamasi akut, defisiensi α1-antitripsin, sirosis hati (β–γ bridging), multiple myeloma, dan sindrom nefrotik",
+  "lihat": "Perhatikan \"jembatan\" antara puncak β dan γ pada kurva Liver cirrhosis dibandingkan puncak tajam sempit pada Multiple myeloma."
+ },
+ "s49c": {
+  "slide": 49,
+  "clip": [
+   0.52,
+   0.2,
+   1.0,
+   0.77
+  ],
+  "alt": "Lokasi subseluler enzim hati pada hepatosit: ALT di sitoplasma, AST di sitoplasma & mitokondria, ALP & GGT di membran kanalikuli/mikrosom",
+  "caption": "Lokasi subseluler enzim hati pada hepatosit: ALT di sitoplasma, AST di sitoplasma & mitokondria, ALP & GGT di membran kanalikuli/mikrosom",
+  "lihat": "Letak enzim di dalam sel menjelaskan mengapa jejas ringan (kebocoran membran) melepas ALT sitoplasma, sedangkan jejas berat/alkoholik merusak mitokondria dan melepas AST."
+ },
+ "s74c": {
+  "slide": 74,
+  "clip": [
+   0.61,
+   0.21,
+   0.94,
+   0.48
+  ],
+  "alt": "Hasil positif uji Fouchet untuk bilirubin urin: endapan pada kertas saring berubah menjadi biru-hijau setelah ditetesi reagen Fouchet (⚠️ dibaca dari gambar)",
+  "caption": "Hasil positif uji Fouchet untuk bilirubin urin: endapan pada kertas saring berubah menjadi biru-hijau setelah ditetesi reagen Fouchet (⚠️ dibaca dari gambar)",
+  "lihat": "Endapan barium sulfat mengikat bilirubin sehingga warna biru-hijau langsung tampak tajam."
+ },
+ "s82c": {
+  "slide": 82,
+  "clip": [
+   0.56,
+   0.23,
+   0.99,
+   0.65
+  ],
+  "alt": "Interpretasi uji Watson-Schwartz dengan ekstraksi kloroform dan butanol untuk membedakan urobilinogen (larut di lapisan kloroform) dari porfobilinogen (tetap di lapisan air) (⚠️ dibaca dari gambar)",
+  "caption": "Interpretasi uji Watson-Schwartz dengan ekstraksi kloroform dan butanol untuk membedakan urobilinogen (larut di lapisan kloroform) dari porfobilinogen (tetap di lapisan air) (⚠️ dibaca dari gambar)",
+  "lihat": "Uji ini krusial bila mencurigai porfiria akut pada hasil reaksi Ehrlich positif."
+ }
+}

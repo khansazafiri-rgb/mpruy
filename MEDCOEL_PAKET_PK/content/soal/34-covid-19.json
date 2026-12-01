@@ -1,0 +1,224 @@
+{
+ "bab": "covid-19",
+ "judul": "Aspek Lab COVID-19: Serologi dan PCR",
+ "jumlah": 7,
+ "soal": [
+  {
+   "id": "covid-19-421",
+   "bab": "covid-19",
+   "nomorAsli": 421,
+   "tipe": "1234",
+   "subtopik": "patogenesis-klinis-modalitas",
+   "stem": "Berikut pernyataan yang benar mengenai COVID-19\n1. Hypercoagulable state terjadi pada COVID-19\n2. SARS-CoV-2 merupakan virus dengan karakteristik positive-sense single-stranded RNA (+ssRNA)\n3. SARS-CoV-2 merupakan betacoronavirus, dan masuk dalam famili Coronaviridae dan ordo Nidovirales\n4. Pemeriksaan dengan rapid test antibodi IgM dan IgG COVID-19 dapat terjadi cross-reactive epitope dengan SARS-CoV",
+   "opsi": {
+    "A": "1, 2, dan 3 benar",
+    "B": "1 dan 3 benar",
+    "C": "2 dan 4 benar",
+    "D": "Hanya 4 yang benar",
+    "E": "Semua benar (1, 2, 3, dan 4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Keempat pernyataan tentang COVID-19 benar: dapat memicu keadaan hiperkoagulabel (1), SARS-CoV-2 adalah virus +ssRNA (2) golongan betacoronavirus ordo Nidovirales (3), dan antibodi rapid test dapat bereaksi silang dengan SARS-CoV (4).",
+    "opsi": {}
+   },
+   "tautanBagian": "covid-19#patogenesis-klinis-modalitas",
+   "qc": {
+    "catatan": "pembahasan lebih cocok ke opsi A (1.0) daripada kunci E (0.5)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "covid-19-422",
+   "bab": "covid-19",
+   "nomorAsli": 422,
+   "tipe": "mcq",
+   "subtopik": "naat-pcr-praanalitik-ct",
+   "stem": "Aspek yang perlu diperhatikan saat pengiriman dan penyimpanan bahan spesimen untuk pemeriksaan virus COVID 19 ke laboratorium molekuler adalah sebagai berikut.",
+   "opsi": {
+    "A": "Media transport virut (VTM) boleh disuhu 30’C",
+    "B": "Menjaga rantai dingin dengan styroform yang berisi ice gel agar mencapai suhu 4’C",
+    "C": "Media transport virus (VTM) yang berisi swab nasofaring pasien disimpan di freezer suhu -70’C",
+    "D": "B dan C benar",
+    "E": "Media transport virus (VTM) dapat dimasukkan dalam plastik klip saja"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Spesimen VTM swab nasofaring dikirim dengan rantai dingin 2–8 °C (ice gel sekitar 4 °C) dan bila disimpan jangka panjang (>72 jam) dibekukan pada suhu −70 °C (B dan C benar).",
+    "opsi": {}
+   },
+   "tautanBagian": "covid-19#naat-pcr-praanalitik-ct",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "covid-19-423",
+   "bab": "covid-19",
+   "nomorAsli": 423,
+   "tipe": "mcq",
+   "subtopik": "naat-pcr-praanalitik-ct",
+   "stem": "Gold standard pemeriksaan laboratorium untuk COVID-19 adalah:",
+   "opsi": {
+    "A": "ELISA",
+    "B": "NLR",
+    "C": "PCR",
+    "D": "ICT",
+    "E": "ALC"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Real-Time Reverse Transcription Polymerase Chain Reaction (RT-PCR) merupakan pemeriksaan baku emas (gold standard) untuk mendeteksi RNA virus SARS-CoV-2 secara langsung.",
+    "opsi": {}
+   },
+   "tautanBagian": "covid-19#naat-pcr-praanalitik-ct",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "covid-19-424",
+   "bab": "covid-19",
+   "nomorAsli": 424,
+   "tipe": "mcq",
+   "subtopik": "naat-pcr-praanalitik-ct",
+   "stem": "Ika terdapat suatu lokasi yang diduga terjangkit infeksi virus Corona (COVID-19), maka perlu dilakukan pemeriksaan (traacing dan testing) terhadap penduduk di lokasi tersebut. Bahan spesimen yang diperlukan untuk pemeriksaan PCR SARS-CoV-2 tersebut diambil dari:",
+   "opsi": {
+    "A": "Saliva",
+    "B": "Dahak",
+    "C": "Swab telinga",
+    "D": "Swab nasofaring dan orofaring",
+    "E": "Sekret hidung"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Spesimen saluran napas atas pilihan utama untuk pemeriksaan RT-PCR SARS-CoV-2 pada tracing dan testing adalah usap (swab) nasofaring dan orofaring.",
+    "opsi": {}
+   },
+   "tautanBagian": "covid-19#naat-pcr-praanalitik-ct",
+   "qc": {
+    "catatan": "kunci jauh lebih panjang dari opsi lain (cueing)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "covid-19-425",
+   "bab": "covid-19",
+   "nomorAsli": 425,
+   "tipe": "mcq",
+   "subtopik": "naat-pcr-praanalitik-ct",
+   "stem": "Jika terdapat suatu lokasi yang diduga terjangkit infeksi virus Corona (COVID-19), maka perlu dilakukan pemeriksaan (tracing dan testing) terhadap penduduk di lokasi tersebut. Peralatan habis pakai untuk menunjang pengambilan spesimen yang diperlukan untuk pemeriksaan PCR SARS-CoV-2 tersebut, yaitu : Pilih salah satu:",
+   "opsi": {
+    "A": "Media Carry-Blair",
+    "B": "Media transport virus (VTM)",
+    "C": "Swab dacron saja",
+    "D": "Sarung tangan medis",
+    "E": "Flocked swab dari bahan dacron, dan media transport virus (VTM)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pengambilan spesimen PCR SARS-CoV-2 memerlukan flocked swab berbahan dakron/nilon (bukan kapas kayu yang menghambat PCR) dan tabung berisi Viral Transport Medium (VTM).",
+    "opsi": {}
+   },
+   "tautanBagian": "covid-19#naat-pcr-praanalitik-ct",
+   "qc": {
+    "catatan": "kunci jauh lebih panjang dari opsi lain (cueing)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "covid-19-426",
+   "bab": "covid-19",
+   "nomorAsli": 426,
+   "tipe": "mcq",
+   "subtopik": "serologi-antibodi-vaksin",
+   "stem": "Pemeriksaan antibodi untuk COVID-19 dapat digunakan untuk beberapa hal di bawah ini, KECUALI:",
+   "opsi": {
+    "A": "Diagnosis pada NAAT 2X negatif pada suspek COVID-19",
+    "B": "Surveilens",
+    "C": "Skrining",
+    "D": "Plasma konvalesen",
+    "E": "Vaksinasi"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pemeriksaan serologi antibodi COVID-19 digunakan untuk surveilans epidemiologi, evaluasi donor plasma konvalesen, atau penunjang diagnosis bila NAAT negatif berulang pada suspek lanjut; bukan syarat/indikasi untuk vaksinasi.",
+    "opsi": {}
+   },
+   "tautanBagian": "covid-19#serologi-antibodi-vaksin",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "covid-19-427",
+   "bab": "covid-19",
+   "nomorAsli": 427,
+   "tipe": "mcq",
+   "subtopik": "tcm-rapid-antigen",
+   "stem": "Istilah Tes Cepat (Rapid test) pada COVID-19 terdiri dari beberapa hal di bawah ini yaitu, KECUALI:",
+   "opsi": {
+    "A": "Tes cepat antigen",
+    "B": "Tes cepat molekuler (PCR)",
+    "C": "Tes cepat antibodi",
+    "D": "Tes cepat D-dimer",
+    "E": "Tes cepat molekuler (TCM)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Tes cepat (rapid test) deteksi COVID-19 mencakup tes cepat antigen, tes cepat antibodi, dan Tes Cepat Molekuler (TCM/PCR cepat), sedangkan D-dimer adalah parameter koagulasi/fibrinolisis.",
+    "opsi": {}
+   },
+   "tautanBagian": "covid-19#tcm-rapid-antigen",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 7,
+  "bertanda": 3,
+  "tanpaPilihan": 0
+ }
+}

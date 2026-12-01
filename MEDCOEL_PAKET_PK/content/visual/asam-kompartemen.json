@@ -1,0 +1,53 @@
+{
+ "id": "asam-kompartemen",
+ "jenis": "zona",
+ "judul": "Cairan tubuh: berapa di dalam sel, berapa di luar?",
+ "caption": "Pria 73 kg dengan total cairan tubuh 40 L sebagai model. Lebar pita menunjukkan urutan besar; bagian kecil sengaja dilebarkan agar label terbaca (angka persen ada di tiap pita).",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "",
+ "cek": [
+  "Interstisial",
+  "plasma"
+ ],
+ "zona": [
+  {
+   "t": "Dalam sel",
+   "sub": "Intraseluler 24 L (60%)",
+   "nada": "info",
+   "bobot": 30,
+   "butir": [
+    "Kalium dan fosfat dominan di dalam sel.",
+    "Natrium rendah (sekitar 13 mmol/L)."
+   ]
+  },
+  {
+   "t": "Interstisial",
+   "sub": "11,2 L (28%)",
+   "nada": "good",
+   "bobot": 36,
+   "butir": [
+    "Bagian ekstraseluler terbesar."
+   ]
+  },
+  {
+   "t": "Plasma",
+   "sub": "3,2 L (8%)",
+   "nada": "bad",
+   "bobot": 16,
+   "butir": [
+    "Cairan dalam pembuluh darah."
+   ]
+  },
+  {
+   "t": "Transel.",
+   "sub": "Transelular 1,6 L (4%)",
+   "nada": "neutral",
+   "bobot": 20,
+   "butir": [
+    "Mis. CSS, cairan sendi, cairan lambung."
+   ]
+  }
+ ]
+}

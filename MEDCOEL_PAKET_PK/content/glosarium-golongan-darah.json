@@ -1,0 +1,68 @@
+{
+ "istilah": [
+  {
+   "k": "aglutinogen",
+   "t": "Aglutinogen (Antigen)",
+   "a": "Struktur antigen pada permukaan membran eritrosit yang menentukan golongan darah.",
+   "cari": [
+    "Aglutinogen"
+   ]
+  },
+  {
+   "k": "aglutinin",
+   "t": "Aglutinin (Antibodi)",
+   "a": "Antibodi golongan darah yang beredar di dalam serum atau plasma.",
+   "cari": [
+    "Aglutinin"
+   ]
+  },
+  {
+   "k": "forward-grouping",
+   "t": "Forward (Cell) Grouping",
+   "a": "Pemeriksaan golongan darah langsung menggunakan eritrosit pasien + reagen antisera (Anti-A, Anti-B, Anti-AB) untuk mendeteksi antigen eritrosit.",
+   "cari": [
+    "Forward"
+   ]
+  },
+  {
+   "k": "reverse-grouping",
+   "t": "Reverse (Serum) Grouping",
+   "a": "Pemeriksaan golongan darah tidak langsung menggunakan serum/plasma pasien + suspensi sel A 5%, sel B 5% (dan sel O) untuk mendeteksi antibodi.",
+   "cari": [
+    "Reverse"
+   ]
+  },
+  {
+   "k": "bombay-oh",
+   "t": "Fenotipe Bombay (Oh)",
+   "a": "Golongan darah langka bergenotipe hh yang tidak memiliki antigen H sehingga memiliki Anti-A, Anti-B, dan Anti-H di serumnya.",
+   "cari": [
+    "Fenotipe Bombay"
+   ]
+  },
+  {
+   "k": "anti-a1-lectin",
+   "t": "Anti-A1 Lectin",
+   "a": "Reagen dari biji *Dolichos biflorus* yang menggumpalkan eritrosit subgrup A1 (+) tetapi tidak menggumpalkan A2 (−).",
+   "cari": [
+    "Anti-A1 Lectin"
+   ]
+  },
+  {
+   "k": "rouleaux",
+   "t": "Rouleaux (Pseudo-agglutination)",
+   "a": "Penumpukan eritrosit menyerupai tumpukan koin akibat protein plasma abnormal (Multiple Myeloma, fibrinogen tinggi, dekstran) yang dapat meniru aglutinasi.",
+   "cari": [
+    "Rouleaux"
+   ]
+  },
+  {
+   "k": "crossmatch-mayor",
+   "t": "Crossmatch Mayor",
+   "a": "Uji kompatibilitas antara eritrosit (RBC) donor dengan serum resipien; hasil positif berarti inkompatibel (darah tidak boleh ditransfusikan).",
+   "cari": [
+    "Crossmatch Mayor"
+   ]
+  }
+ ]
+}

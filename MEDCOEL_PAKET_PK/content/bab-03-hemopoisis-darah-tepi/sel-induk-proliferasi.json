@@ -1,0 +1,103 @@
+{
+ "id": "sel-induk-proliferasi",
+ "judul": "Sel induk hemopoisis, jalur mieloid vs limfoid, dan siklus proliferasi",
+ "slides": [
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "soal": [
+  40,
+  51,
+  65,
+  69
+ ],
+ "pemicu": "Bagaimana satu jenis sel induk di sumsum tulang bisa melahirkan sel darah merah, trombosit, neutrofil, sekaligus limfosit yang fungsinya sangat berbeda?",
+ "dariNol": "Semua sel darah berawal dari satu sel induk serbabisa: **Sel Induk Hemopoietik (SIH / *pluripotent stem cell*)**. Di dalam sumsum tulang, sel-sel darah berkembang di jaringan hematopoietik ekstravaskular di antara sinusoid vaskular lalu masuk ke sirkulasi saat matang (slide 6–7, ⚠️ dibaca dari gambar).",
+ "standar": "Hemopoisis berjalan melalui **tiga tahap utama** (slide 8):\n1. **Proliferasi** (perbanyakan jumlah): SIH → anak-sel.\n2. **Diferensiasi** (penentuan jalur spesialisasi): anak-sel → sel prekursor-prekursor spesifik.\n3. **Maturasi** (pematangan ciri morfologi dan fungsi): sel prekursor → eritrosit, leukosit, dan trombosit matang.\n{{img:s9c}}\n{{tabel:0}}\n**Siklus proliferasi sel (masa generasi)** adalah waktu antara satu mitosis ke mitosis berikutnya (slide 10–11):\n{{img:s11c}}\n{{rantai:0}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Tiga tahap hemopoisis: **proliferasi** → **diferensiasi** → **maturasi**.",
+  "Jalur **mieloid** (CFU-GEMM) menghasilkan eritrosit, megakariosit/trombosit, monosit, neutrofil, eosinofil, basofil.",
+  "Jalur **limfoid** menghasilkan **limfosit B (→ sel plasma)** dan **limfosit T** — bukan dari mieloid.",
+  "Siklus sel: G1 (diploid) → S (sintesis DNA) → G2 (tetraploid) → M (mitosis) → 2 sel anak (G1)."
+ ],
+ "rantai": [
+  {
+   "langkah": "**Fase G1** (*interphase*): sel induk aktif secara metabolik dengan DNA **diploid** (2n)",
+   "kenapa": "Sebagian sel bisa beristirahat di fase G0"
+  },
+  {
+   "langkah": "Masuk **Fase S** (*synthesis*): sel menggandakan materi genetiknya",
+   "kenapa": "Terjadi **sintesis DNA**"
+  },
+  {
+   "langkah": "**Fase G2** (*prophase*): DNA telah menjadi **tetraploid** (4n)",
+   "kenapa": "Sel bersiap membelah"
+  },
+  {
+   "langkah": "**Fase M** (*mitosis*: metafase → anafase → telofase)",
+   "kenapa": "Terbentuk **2 sel anak** yang masing-masing kembali ke fase G1 (DNA diploid)"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Ada **empat soal tabulasi** (#40, #51, #65, #69) yang menanyakan persis hal yang sama: *\"Sel induk/progenitor mieloid menurunkan semua sel berikut, KECUALI...\"*. Jawabannya selalu turunan **jalur limfoid**, yaitu **Limfosit** atau **Sel plasma** (sel plasma adalah bentuk matur limfosit B)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Dua garis keturunan utama dari Pluripotent Stem Cell (slide 9, ⚠️ dibaca dari gambar)",
+   "kolom": [
+    "Jalur Progenitor",
+    "Progenitor Antara",
+    "Sel Darah Matang yang Dihasilkan"
+   ],
+   "baris": [
+    [
+     "**Mieloid** (CFU-GEMM / *mixed myeloid progenitor*)",
+     "BFU-E → CFU-E; CFU-Meg; CFU-GM (CFU-M & CFU-G); CFU-Eo; CFU-Baso",
+     "**Eritrosit**, **Trombosit** (dari megakariosit), **Monosit**, **Neutrofil**, **Eosinofil**, **Basofil**"
+    ],
+    [
+     "**Limfoid** (*Lymphoid stem cell*)",
+     "Prekursor B dan T (T bermigrasi ke timus)",
+     "**Limfosit B** (berdiferensiasi menjadi **sel plasma** penghasil antibodi) dan **Limfosit T**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa sel plasma tidak termasuk turunan progenitor mieloid?",
+   "jawab": "Karena sel plasma berasal dari diferensiasi akhir limfosit B yang diturunkan dari progenitor limfoid."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tiga tahap hemopoisis berurutan",
+   "belakang": "Proliferasi → Diferensiasi → Maturasi"
+  },
+  {
+   "depan": "Sel yang TIDAK berasal dari progenitor mieloid",
+   "belakang": "Limfosit (B, T) dan sel plasma"
+  },
+  {
+   "depan": "Perubahan ploidi DNA dalam siklus sel",
+   "belakang": "G1 diploid → fase S sintesis DNA → G2 tetraploid → fase M mitosis → 2 sel anak diploid"
+  }
+ ],
+ "istilah": [
+  "sih",
+  "cfu-gemm",
+  "masa-generasi"
+ ],
+ "tautan": [
+  "keganasan-hematologi"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

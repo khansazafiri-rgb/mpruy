@@ -1,0 +1,44 @@
+{
+ "istilah": [
+  {
+   "k": "international-unit",
+   "t": "International Unit (U)",
+   "a": "Satuan aktivitas enzim yang mengkatalisis konversi 1 µmol substrat per menit (dibedakan dari Katal = 1 mol substrat per detik).",
+   "cari": [
+    "International Unit"
+   ]
+  },
+  {
+   "k": "ck-mb",
+   "t": "CK-MB",
+   "a": "Isoenzim Creatine Kinase yang paling spesifik terdapat pada otot jantung (naik 4–8 jam, puncak 12–24 jam, normal 48–72 jam pasca-IMA).",
+   "cari": [
+    "CK-MB"
+   ]
+  },
+  {
+   "k": "troponin",
+   "t": "Troponin jantung (cTnI/cTnT)",
+   "a": "Biomarker protein kontraktil jantung paling sensitif dan paling spesifik untuk mendeteksi nekrosis miokard pada penyakit jantung koroner.",
+   "cari": [
+    "Troponin jantung"
+   ]
+  },
+  {
+   "k": "lipase",
+   "t": "Lipase serum",
+   "a": "Enzim pankreas paling spesifik untuk pankreatitis akut (rujukan 0–1 U/mL = 0–1000 U/L); meningkat cepat dan bertahan hingga 5 hari.",
+   "cari": [
+    "Lipase serum"
+   ]
+  },
+  {
+   "k": "ggt",
+   "t": "Gamma Glutamyl Transferase (GGT)",
+   "a": "Enzim membran kanalikuli hepatobilier (rujukan L 6–45, P 5–30 U/L) yang dipakai mengonfirmasi apakah peningkatan ALP berasal dari hati (bukan tulang/kehamilan).",
+   "cari": [
+    "Gamma Glutamyl Transferase"
+   ]
+  }
+ ]
+}

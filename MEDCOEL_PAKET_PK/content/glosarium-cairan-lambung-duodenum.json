@@ -1,0 +1,28 @@
+{
+ "istilah": [
+  {
+   "k": "true-achlorhydria",
+   "t": "True Achlorhydria",
+   "a": "Ketiadaan total sekresi asam lambung meski telah diberi stimulasi maksimal (MAO = 0), khas sebagai temuan diagnostik anemia pernisiosa pada AAG.",
+   "cari": [
+    "True Achlorhydria"
+   ]
+  },
+  {
+   "k": "ifa-tipe1",
+   "t": "IFA Tipe 1 (Blocking Antibody)",
+   "a": "Autoantibodi tersering (~70%) terhadap faktor intrinsik yang memblokade situs ikat vitamin B12 sehingga mencegah penyerapan kobalamin dan memicu anemia pernisiosa.",
+   "cari": [
+    "IFA Tipe 1"
+   ]
+  },
+  {
+   "k": "ubt",
+   "t": "¹³C-Urea Breath Test (UBT)",
+   "a": "Pemeriksaan non-invasif infeksi H. pylori yang mendeteksi ¹³CO₂ pada napas hembusan (positif bila Δ¹³C > 2,5‰) hasil hidrolisis ¹³C-urea oleh enzim urease bakteri.",
+   "cari": [
+    "¹³C-Urea Breath Test"
+   ]
+  }
+ ]
+}

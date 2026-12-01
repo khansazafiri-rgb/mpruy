@@ -1,0 +1,29 @@
+{
+ "id": "ra-crp-rf-aso",
+ "no": 29,
+ "judul": "Pemeriksaan Serologi Reumatoid Artritis, CRP, RF, ASO",
+ "judulId": "C-Reactive Protein (kinetika, CRP vs LED, metode & kurva baku), Prokalsitonin (PCT), Faktor Reumatoid (Rose-Waaler/lateks) & anti-CCP, serta Antistreptolisin O (ASO)",
+ "sumberPpt": "27. Pem.serologi reumatoid artritis, CRP,RF,ASO.pdf",
+ "kolomSoal": "Pem.serologi RA, CRP, RF, ASO",
+ "pembuka": {
+  "pertanyaan": "Seorang anak dengan riwayat nyeri tenggorokan datang dengan keluhan nyeri sendi berpindah dan kecurigaan demam rematik, lalu diperiksa titer ASO. Bakteri apa yang menghasilkan enzim streptolisin O, dan mengapa pemeriksaan ASO satu kali saja belum cukup untuk memastikan diagnosis demam rematik?",
+  "jawabanDiBagian": "aso-streptokokus"
+ },
+ "urutan": [
+  "crp-kinetika-klinis",
+  "crp-metode-pemeriksaan",
+  "prokalsitonin-pct",
+  "rf-anti-ccp-ra",
+  "aso-streptokokus"
+ ],
+ "slideTotal": 55,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "pembatas CRP",
+  "40": "pembatas RF",
+  "47": "pembatas ASO",
+  "55": "penutup"
+ },
+ "peta": null,
+ "ppt": "27. Pem.serologi reumatoid artritis, CRP,RF,ASO.pdf"
+}

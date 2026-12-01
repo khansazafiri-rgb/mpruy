@@ -1,0 +1,145 @@
+{
+ "id": "bilirubin-urobilinogen-urin",
+ "judul": "Bilirubin urin, Delta Bilirubin, Urobilinogen (Watson-Schwartz), Hemosiderin, dan Mioglobin",
+ "slides": [
+  63,
+  64,
+  65,
+  66,
+  67,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87
+ ],
+ "soal": [],
+ "pemicu": "Mengapa pada pasien hepatitis virus akut yang mulai sembuh, bilirubin di urin bisa sudah negatif padahal kadar bilirubin di darahnya masih tinggi?",
+ "dariNol": "Adanya **bilirubin di urin selalu bersifat patologis** dan sering terdeteksi **sebelum ikterus klinis muncul** (slide 63, 66). Hanya **bilirubin terkonjugasi** (larut air) yang difiltrasi glomerulus.",
+ "standar": "### Empat Fraksi Bilirubin Serum & Fenomena Delta Bilirubin (Slide 65, 67)\n1. **Alfa bilirubin**: bilirubin tak terkonjugasi (*unconjugated*).\n2. **Beta bilirubin**: bilirubin monoglukuronida.\n3. **Gamma bilirubin**: bilirubin diglukuronida.\n4. **Delta bilirubin**: bilirubin terkonjugasi yang bertahan lama di darah lalu **berikatan kovalen (ireversibel) dengan albumin** (tetap bereaksi direk dengan diazo). Karena terikat albumin, **delta bilirubin TIDAK dapat dilepaskan ke urin** — itulah sebabnya pada pemulihan hepatitis virus akut, **bilirubin urin menghilang lebih dulu sebelum bilirubin serum turun**!\n### Pemeriksaan Bilirubin Urin & Urobilinogen Urin (Slide 70–83)\n{{tabel:0}}\n{{img:s74c}}\n{{img:s82c}}\n### Hemosiderinuria dan Mioglobinuria (Slide 85–87, ⚠️ dibaca dari gambar)\n- **Hemosiderinuria**: granula biru pada pewarnaan **Prussian blue** di sedimen urin (di dalam sel epitel tubulus atau bebas); menandakan adanya hemoglobin bebas di plasma akibat **hemolisis intravaskular**.\n- **Mioglobinuria**: akibat cedera otot rangka/jantung (*crush injury*, infark miokard, luka bakar listrik). Sama-sama memberi hasil carik celup darah positif. Uji skrining: **kelarutan amonium sulfat 80%** — **mioglobin tetap larut** di supernatan (uji darah supernatan tetap positif), sedangkan **hemoglobin mengendap**.\n{{tabel:1}}\n",
+ "ringkas": [
+  "**Delta bilirubin** (terikat kovalen ke albumin) tak bisa keluar di urin → pada pemulihan hepatitis akut, bilirubin urin negatif lebih dulu daripada bilirubin serum.",
+  "Uji konfirmasi bilirubin urin paling sensitif = **Ictotest**; negatif palsu strip = **asam askorbat >25 mg/dL**, nitrit tinggi, cahaya.",
+  "**Watson-Schwartz**: pink di lapisan **kloroform** = **urobilinogen**; pink tetap di lapisan **air** = **porfobilinogen**.",
+  "**Hemoglobinuria** (plasma pink, haptoglobin ↓) vs **Mioglobinuria** (plasma normal, **CK ↑ tajam**, larut di amonium sulfat 80%)."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Metode uji kimia bilirubin urin dan urobilinogen urin (slide 71–83)",
+   "kolom": [
+    "Pemeriksaan",
+    "Prinsip & Hasil Positif",
+    "Interferensi / Catatan Kunci"
+   ],
+   "baris": [
+    [
+     "**Strip Bilirubin (Diazo)**",
+     "Bilirubin + garam diazonium (suasana asam) → azobilirubin (pink–ungu); sensitivitas ~0,4–0,8 mg/dL",
+     "**Positif palsu**: phenazopyridine (Pyridium), indican, chlorpromazine; **Negatif palsu**: **asam askorbat >25 mg/dL**, nitrit tinggi, **paparan cahaya** (mengoksidasi bilirubin)"
+    ],
+    [
+     "**Gmelin's test**",
+     "5 mL urin + 5 mL asam nitrat pekat → **cincin biru, hijau, ungu** di batas dua lapisan",
+     "Tidak sensitif (positif pasti ada pigmen empedu, negatif belum menyingkirkan)"
+    ],
+    [
+     "**Fouchet's test**",
+     "5 mL urin + 2,5 mL BaCl₂ 10% → saring endapan → +1 tetes reagen Fouchet → **warna biru-hijau**",
+     "Uji kimia basah yang sederhana dan sensitif"
+    ],
+    [
+     "**Ictotest tablet**",
+     "10 tetes urin di mat penyerap + tablet diazonium + 2 tetes air → baca 60 detik",
+     "**Uji konfirmasi paling sensitif** (0,05–0,1 mg/dL)"
+    ],
+    [
+     "**Strip Urobilinogen**",
+     "**Multistix** (Ehrlich, kurang spesifik) vs **Chemstrip** (**Azocoupling**, lebih spesifik)",
+     "Positif palsu: porfobilinogen, sulfonamid, phenazopyridine; Negatif palsu: formalin, penyimpanan buruk (teroksidasi jadi urobilin), antibiotik/ISK"
+    ],
+    [
+     "**Watson-Schwartz test**",
+     "Membedakan **urobilinogen** vs **porfobilinogen** (keduanya pink dengan reagen Ehrlich) memakai **kloroform** & **butanol**",
+     "Pink pindah ke lapisan **kloroform** = **urobilinogen**; pink tetap di lapisan **air** = **porfobilinogen**"
+    ]
+   ]
+  },
+  {
+   "judul": "Perbandingan Hematuria, Hemoglobinuria, dan Mioglobinuria (slide 87, ⚠️ dibaca dari gambar)",
+   "kolom": [
+    "Parameter",
+    "Hematuria",
+    "Hemoglobinuria",
+    "Mioglobinuria"
+   ],
+   "baris": [
+    [
+     "Warna plasma",
+     "**Normal**",
+     "**Pink (merah muda)**",
+     "**Normal**"
+    ],
+    [
+     "Mikroskopis urin",
+     "**Banyak eritrosit**",
+     "Jarang eritrosit",
+     "Jarang eritrosit"
+    ],
+    [
+     "Haptoglobin serum",
+     "Normal",
+     "**Menurun (Low)**",
+     "Normal"
+    ],
+    [
+     "Creatine kinase (CK) serum",
+     "Normal",
+     "Normal",
+     "**Meningkat tajam**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana membedakan hemoglobinuria dari mioglobinuria lewat warna plasma, haptoglobin, dan CK?",
+   "jawab": "Hemoglobinuria: plasma pink, haptoglobin rendah, CK normal. Mioglobinuria: plasma normal, haptoglobin normal, CK meningkat tajam."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Empat fraksi bilirubin serum (slide 65)",
+   "belakang": "Alfa (indirek), Beta (monoglukuronida), Gamma (diglukuronida), Delta (terkonjugasi-albumin kovalen)"
+  },
+  {
+   "depan": "Beda urobilinogen vs porfobilinogen pada Watson-Schwartz",
+   "belakang": "Urobilinogen: warna pink masuk lapisan kloroform; Porfobilinogen: tetap di lapisan air"
+  }
+ ],
+ "istilah": [
+  "delta-bilirubin",
+  "watson-schwartz"
+ ],
+ "tautan": [
+  "urinalisis#bilirubin-urobilinogen-darah"
+ ],
+ "perluDicek": [
+  "⚠️ Rincian Fouchet's test, Ehrlich/Watson-Schwartz, hemosiderinuria, dan tabel banding hematuria/hemoglobinuria/mioglobinuria dibaca dari slide gambar 72, 74, 81–82, 85–87 (`⚠️ dibaca dari gambar`)."
+ ],
+ "visual": []
+}

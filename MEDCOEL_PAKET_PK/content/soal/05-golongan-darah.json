@@ -1,0 +1,582 @@
+{
+ "bab": "golongan-darah",
+ "judul": "Golongan Darah dan Penentuannya",
+ "jumlah": 19,
+ "soal": [
+  {
+   "id": "golongan-darah-087",
+   "bab": "golongan-darah",
+   "nomorAsli": 87,
+   "tipe": "mcq",
+   "subtopik": "reverse-serum-grouping",
+   "stem": "Penentuan goldar pada Reverse grouping:\nGol dar O (B)\nGol dar Oh (A)",
+   "opsi": {
+    "A": "Sel A+ sel B+ sel O+",
+    "B": "Sel A+ sel B+ sel O-",
+    "C": "Sel A- sel B- sel O-",
+    "D": "Sel A+ sel B- sel O-",
+    "E": "Sel A- sel B- sel O+"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pada reverse grouping, golongan darah O memiliki anti-A dan anti-B tanpa anti-H sehingga memberi hasil Sel A (+), Sel B (+), Sel O (-); sedangkan Oh (Bombay) memberi hasil A (+), B (+), O (+) [opsi A].",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#reverse-serum-grouping",
+   "qc": {
+    "catatan": "opsi kembar"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-088",
+   "bab": "golongan-darah",
+   "nomorAsli": 88,
+   "tipe": "mcq",
+   "subtopik": "antigen-h-bombay-subgrup",
+   "stem": "Penentuan goldar pada Cell grouping: Gol dar A1 Gol dar A2",
+   "opsi": {
+    "A": "Anti A +, Anti B -, Anti A1 +",
+    "B": "Anti A +, Anti B -, Anti A1 –",
+    "C": "Anti A -, Anti B +, Anti A1 –",
+    "D": "Anti A -, Anti B +, Anti A1 +",
+    "E": "Anti A -, Anti B -, Anti A1 –"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pada cell grouping, golongan darah A1 bereaksi Anti-A (+), Anti-B (-), dan Anti-A1 (+) [opsi A], sedangkan golongan darah A2 bereaksi Anti-A (+), Anti-B (-), dan Anti-A1 (-) [opsi B].",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#antigen-h-bombay-subgrup",
+   "qc": {
+    "catatan": "opsi kembar"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-089",
+   "bab": "golongan-darah",
+   "nomorAsli": 89,
+   "tipe": "sebab_akibat",
+   "subtopik": "diskrepansi-rhesus-crossmatch",
+   "stem": "Anti D selalu didapatkan pada golongan darah Rhesus negative (D-) [S]\nSEBAB\nAnti D merupakan antibody imun",
+   "opsi": {
+    "A": "Pernyataan benar, alasan benar, berhubungan sebab-akibat",
+    "B": "Pernyataan benar, alasan benar, tidak berhubungan sebab-akibat",
+    "C": "Pernyataan benar, alasan salah",
+    "D": "Pernyataan salah, alasan benar",
+    "E": "Pernyataan salah, alasan salah"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pernyataan salah karena anti-D bukan antibodi alamiah sehingga tidak selalu ada pada individu Rh negatif tanpa paparan/sensitisasi sebelumnya; alasan benar karena anti-D adalah antibodi imun (IgG).",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#diskrepansi-rhesus-crossmatch",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-090",
+   "bab": "golongan-darah",
+   "nomorAsli": 90,
+   "tipe": "mcq",
+   "subtopik": "prinsip-sistem-abo",
+   "stem": "Antigen gol dar di luar ABO, didapat pada:",
+   "opsi": {
+    "A": "Permukaan sel darah merah",
+    "B": "Permukaan sel jaringan",
+    "C": "ASI",
+    "D": "Cairan saliva",
+    "E": "Cairan amnion"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Berbeda dengan antigen ABO yang juga ditemukan di jaringan dan cairan sekresi (pada sekretor), antigen golongan darah di luar ABO (seperti Rh) hanya terdapat pada permukaan eritrosit.",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#prinsip-sistem-abo",
+   "qc": {
+    "catatan": "pembahasan lebih cocok ke opsi B (1.0) daripada kunci A (0.7); soal mirip/duplikat #96"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-091",
+   "bab": "golongan-darah",
+   "nomorAsli": 91,
+   "tipe": "mcq",
+   "subtopik": "reverse-serum-grouping",
+   "stem": "Penentuan gol dar ABO metode ‘reverse grouping’, aglutinasi (+) sel A dan sel B, aglutinasi (-)sel O. Gol dar:",
+   "opsi": {
+    "A": "A",
+    "B": "B",
+    "C": "AB",
+    "D": "O (punya anti-A, anti-B, tidak ada anti-H)",
+    "E": "Oh"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Aglutinasi positif dengan sel A dan sel B menunjukkan adanya anti-A dan anti-B dalam serum, sedangkan negatif dengan sel O menandakan tidak ada anti-H, khas golongan darah O.",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#reverse-serum-grouping",
+   "qc": {
+    "catatan": "kunci jauh lebih panjang dari opsi lain (cueing)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-092",
+   "bab": "golongan-darah",
+   "nomorAsli": 92,
+   "tipe": "1234",
+   "subtopik": "prinsip-sistem-abo",
+   "stem": "Gol dar mempunyai peranan pada:\n1) Transfusi darah\n2) Transplantasi organ\n3) Hemolytic disease of the newborn\n4) Autoimmune Hemolytic Anemia (IgG IgM)",
+   "opsi": {
+    "A": "1, 2, dan 3 benar",
+    "B": "1 dan 3 benar",
+    "C": "2 dan 4 benar",
+    "D": "Hanya 4 yang benar",
+    "E": "Semua benar (1, 2, 3, dan 4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Sistem golongan darah berperan penting pada transfusi darah (1), transplantasi organ (2), hemolytic disease of the newborn (3), dan autoimmune hemolytic anemia (4).",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#prinsip-sistem-abo",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-093",
+   "bab": "golongan-darah",
+   "nomorAsli": 93,
+   "tipe": "sebab_akibat",
+   "subtopik": "forward-cell-grouping",
+   "stem": "Pemeriksaan golongan darah secara forward menggunaan sel eritrosit yang telah diketahui golongan darahnya [S]\nSEBAB\nPenentuan golongan cara ini untuk mendeteksi antigen yang menentukan golongan darah",
+   "opsi": {
+    "A": "Pernyataan benar, alasan benar, berhubungan sebab-akibat",
+    "B": "Pernyataan benar, alasan benar, tidak berhubungan sebab-akibat",
+    "C": "Pernyataan benar, alasan salah",
+    "D": "Pernyataan salah, alasan benar",
+    "E": "Pernyataan salah, alasan salah"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pernyataan salah karena forward grouping menggunakan reagen antisera (anti-A/anti-B), bukan sel eritrosit yang telah diketahui; alasan benar karena tujuannya mendeteksi antigen pada eritrosit pasien.",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#forward-cell-grouping",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-094",
+   "bab": "golongan-darah",
+   "nomorAsli": 94,
+   "tipe": "mcq",
+   "subtopik": "antigen-h-bombay-subgrup",
+   "stem": "Golongan darah yg tidak memiliki antigen H:",
+   "opsi": {
+    "A": "Goldar A",
+    "B": "Goldar B",
+    "C": "Goldar O bombay",
+    "D": "Goldar AB",
+    "E": "Goldar O"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Golongan darah O Bombay (Oh, genotipe hh) tidak mampu membentuk antigen H sebagai prekursor antigen A dan B, sehingga serumnya mengandung anti-A, anti-B, dan anti-H.",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#antigen-h-bombay-subgrup",
+   "qc": {
+    "catatan": "kunci jauh lebih panjang dari opsi lain (cueing)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-095",
+   "bab": "golongan-darah",
+   "nomorAsli": 95,
+   "tipe": "mcq",
+   "subtopik": "prinsip-sistem-abo",
+   "stem": "Sistem golongan darah pertama kali oleh",
+   "opsi": {
+    "A": "Karl Landsteiner",
+    "B": "Karl Marx",
+    "C": "Karl Heinz",
+    "D": "Karl Frankenstein",
+    "E": "Karl von Houten"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Sistem golongan darah ABO pertama kali ditemukan oleh Karl Landsteiner pada tahun 1900.",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#prinsip-sistem-abo",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-096",
+   "bab": "golongan-darah",
+   "nomorAsli": 96,
+   "tipe": "mcq",
+   "subtopik": "prinsip-sistem-abo",
+   "stem": "Antigen gol dar di luar ABO, didapat pada:",
+   "opsi": {
+    "A": "Permukaan sel darah merah",
+    "B": "Permukaan sel jaringan",
+    "C": "ASI",
+    "D": "Cairan saliva",
+    "E": "Cairan amnion"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Antigen golongan darah non-ABO hanya diekspresikan pada permukaan sel darah merah (eritrosit), tidak disekresikan ke dalam saliva, ASI, atau cairan amnion.",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#prinsip-sistem-abo",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-097",
+   "bab": "golongan-darah",
+   "nomorAsli": 97,
+   "tipe": "mcq",
+   "subtopik": "reverse-serum-grouping",
+   "stem": "Penentuan golongan darah dengan cara reverse dengan hasil sebagai berikut",
+   "opsi": {
+    "A": "Sel A (-), sel B(+)= gol darah B",
+    "B": "Sel A2 (-), sel B(+)= gol darah A",
+    "C": "Sel A (-), sel B(-)= gol darah AB",
+    "D": "Sel A (+), sel B(+)= gol darah O",
+    "E": "Sel A (+), sel B(-)= gol darah AB"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pada reverse grouping, aglutinasi positif pada sel A dan sel B menunjukkan adanya anti-A dan anti-B pada golongan darah O (catatan: sel A (-) dan sel B (-) juga sesuai untuk golongan AB).",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#reverse-serum-grouping",
+   "qc": {
+    "catatan": "opsi kembar"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-098",
+   "bab": "golongan-darah",
+   "nomorAsli": 98,
+   "tipe": "mcq",
+   "subtopik": "prinsip-sistem-abo",
+   "stem": "Antigen yg paling immunogenic?",
+   "opsi": {
+    "A": "ABO",
+    "B": "Rhesus",
+    "C": "Kell",
+    "D": "Duffy",
+    "E": "Semua salah"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Di antara sistem golongan darah yang memicu aloimunisasi antibodi imun, antigen D pada sistem Rhesus merupakan antigen yang paling imunogenik.",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#prinsip-sistem-abo",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Slide hal 4: antigen A, B, dan D (Rho) paling imunogenik. Kunci Rhesus benar bila dibandingkan antigen non-ABO; opsi ABO juga disebut paling imunogenik di slide, sehingga soal kurang tegas.",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Slide hal 4: antigen A, B, dan D (Rho) paling imunogenik. Kunci Rhesus benar bila dibandingkan antigen non-ABO; opsi ABO juga disebut paling imunogenik di slide, sehingga soal kurang tegas."
+  },
+  {
+   "id": "golongan-darah-099",
+   "bab": "golongan-darah",
+   "nomorAsli": 99,
+   "tipe": "mcq",
+   "subtopik": "reverse-serum-grouping",
+   "stem": "Hasil penentuan golongan darah dengan metode Reverse grouping sebagai berikut dengan Sel A aglutinasi +; Sel B aglutinasi +; dan Sel O aglutinasi +. Maka golongan darah penderita adalah",
+   "opsi": {
+    "A": "Gol O",
+    "B": "Gol A",
+    "C": "Gol Oh",
+    "D": "Gol B",
+    "E": "Gol AB"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Aglutinasi positif terhadap sel A, sel B, sekaligus sel O menandakan keberadaan anti-A, anti-B, dan anti-H dalam serum, yang khas untuk golongan darah Bombay (Oh).",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#reverse-serum-grouping",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-100",
+   "bab": "golongan-darah",
+   "nomorAsli": 100,
+   "tipe": "mcq",
+   "subtopik": "prinsip-sistem-abo",
+   "stem": "Antibodi alamiah dapat ditemukan pada golongan darah berikut:",
+   "opsi": {
+    "A": "Golongan darah ABO",
+    "B": "Golongan darah rhesus",
+    "C": "Golongan darah lewis",
+    "D": "A dan B",
+    "E": "A dan C"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Antibodi alamiah (naturally occurring antibodies, umumnya IgM) ditemukan secara konsisten pada sistem ABO dan juga dapat ditemukan pada sistem Lewis, bukan pada sistem Rhesus.",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#prinsip-sistem-abo",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-101",
+   "bab": "golongan-darah",
+   "nomorAsli": 101,
+   "tipe": "mcq",
+   "subtopik": "prinsip-sistem-abo",
+   "stem": "Berikut pernyataan yang BENAR mengenai sistem penggolongan darah:\n1) Antigen dapat ditemukan di dalam plasma atau serum\n2) Antigen berada di permukaan eritrosit\n3) Antibodi berada di permukaan eritrosit\n4) Antibodi dapat ditemukan di dalam plasma atau serum\nPilih salah satu:",
+   "opsi": {
+    "A": "Bila pernyataan 1,2,3 benar",
+    "B": "Bila pernyataan 1 dan 3 benar",
+    "C": "Bila pernyataan 2 dan 4 benar",
+    "D": "Bila pernyataan 4 benar",
+    "E": "Bila pernyataan 1,2,3,4 benar"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pada sistem penggolongan darah, antigen golongan darah berada di permukaan membran eritrosit (2), sedangkan antibodi (aglutinin) terdapat di dalam plasma atau serum (4).",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#prinsip-sistem-abo",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-102",
+   "bab": "golongan-darah",
+   "nomorAsli": 102,
+   "tipe": "mcq",
+   "subtopik": "prinsip-sistem-abo",
+   "stem": "Seorang individu dikatakan memiliki golongan darah O ketika:\n1) Antigen AB ditemukan di permukaan eritrosit\n2) Antigen A dan B tidak ditemukan di permukaan eritrosit, tetapi antigen H dapat ditemukan\n3) Tidak ada anti-A atau anti-B yang ditemukan di dalam plasma atau serum\n4) anti-A dan anti-B ditemukan di dalam plasma atau serum\nPilih salah satu:",
+   "opsi": {
+    "A": "Bila pernyataan 1,2,3 benar",
+    "B": "Bila pernyataan 1 dan 3 benar",
+    "C": "Bila pernyataan 2 dan 4 benar",
+    "D": "Bila pernyataan 4 benar",
+    "E": "Bila pernyataan 1,2,3,4 benar"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Individu golongan darah O tidak memiliki antigen A maupun B di permukaan eritrosit melainkan hanya antigen H (2), serta memiliki antibodi anti-A dan anti-B di dalam serum/plasma (4).",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#prinsip-sistem-abo",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-103",
+   "bab": "golongan-darah",
+   "nomorAsli": 103,
+   "tipe": "mcq",
+   "subtopik": "antigen-h-bombay-subgrup",
+   "stem": "Seorang individu dengan golongan darah Oh (Bombay) memiliki:",
+   "opsi": {
+    "A": "Anti-A",
+    "B": "Anti-B",
+    "C": "Anti-H",
+    "D": "Anti-A dan Anti-B",
+    "E": "Anti-A, Anti-B, dan Anti-H"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Karena tidak memiliki antigen H, A, maupun B, individu dengan fenotipe Bombay (Oh) secara alamiah memiliki anti-A, anti-B, dan anti-H dalam serumnya.",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#antigen-h-bombay-subgrup",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-104",
+   "bab": "golongan-darah",
+   "nomorAsli": 104,
+   "tipe": "mcq",
+   "subtopik": "forward-cell-grouping",
+   "stem": "Pada suatu pemeriksaan penggolongan darah ABO dengan metode forward grouping dalam mengidentifikasi antigen, dijumpai hasil aglutinasi positif dengan anti-A, anti-B, dan anti-AB. Maka individu ini memiliki golongan darah :",
+   "opsi": {
+    "A": "O",
+    "B": "B",
+    "C": "AB",
+    "D": "A",
+    "E": "Oh"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Aglutinasi positif dengan anti-A, anti-B, dan anti-AB pada forward grouping menunjukkan eritrosit memiliki antigen A dan antigen B sekaligus, yaitu golongan darah AB.",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#forward-cell-grouping",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "golongan-darah-105",
+   "bab": "golongan-darah",
+   "nomorAsli": 105,
+   "tipe": "mcq",
+   "subtopik": "diskrepansi-rhesus-crossmatch",
+   "stem": "Hasil cross match mayor seorang resipien menunjukkan hasil positif, keadaan terjadi akibat :",
+   "opsi": {
+    "A": "RBC Donor gol darah A + serum Resipien gol darah B",
+    "B": "RBC Donor gol darah A + RBC Resipien gol darah B",
+    "C": "Serum Donor gol darah A + serum Resipien gol darah B",
+    "D": "Serum Donor gol darah A + RBC resipien gol darah A",
+    "E": "Serum Donor gol darah A + RBC Resipien gol darah B"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Crossmatch mayor menguji kecocokan eritrosit (RBC) donor terhadap serum resipien; RBC donor golongan A yang bertemu anti-A pada serum resipien golongan B akan menghasilkan aglutinasi positif.",
+    "opsi": {}
+   },
+   "tautanBagian": "golongan-darah#diskrepansi-rhesus-crossmatch",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 19,
+  "bertanda": 6,
+  "tanpaPilihan": 0
+ }
+}

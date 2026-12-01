@@ -1,0 +1,49 @@
+{
+ "id": "urin-isk",
+ "jenis": "pohon",
+ "judul": "Leukosit esterase dan nitrit: curiga ISK atau bukan?",
+ "caption": "Kedua carik ini menjadi skrining; kepastian ISK tetap melalui sedimen dan kultur.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Contoh bakteri tidak membentuk nitrit dari textbook.",
+ "cek": [
+  "nitrit",
+  "leukosit esterase"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Hasil carik celup?",
+   "opsi": [
+    {
+     "t": "Leukosit esterase +, nitrit +",
+     "ke": "dua"
+    },
+    {
+     "t": "Leukosit esterase +, nitrit −",
+     "ke": "le"
+    },
+    {
+     "t": "Leukosit esterase −, nitrit −",
+     "ke": "neg"
+    }
+   ]
+  },
+  "dua": {
+   "hasil": "Sangat mencurigakan ISK bakteri",
+   "nada": "bad",
+   "alasan": "Ada leukosit (radang) dan bakteri yang mengubah nitrat menjadi nitrit (mis. *E. coli*)."
+  },
+  "le": {
+   "hasil": "Mungkin ISK atau peradangan lain",
+   "nada": "warn",
+   "alasan": "Bakteri tertentu tidak membentuk nitrit, atau urin tidak cukup lama di kandung kemih. Periksa sedimen dan kultur."
+  },
+  "neg": {
+   "hasil": "ISK kecil kemungkinannya",
+   "nada": "good",
+   "alasan": "Negatif palsu tetap mungkin, misalnya vitamin C tinggi."
+  }
+ }
+}

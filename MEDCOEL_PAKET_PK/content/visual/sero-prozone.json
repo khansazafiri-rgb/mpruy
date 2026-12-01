@@ -1,0 +1,96 @@
+{
+ "id": "sero-prozone",
+ "jenis": "kurva",
+ "judul": "Kurva presipitasi: kenapa terlalu banyak antibodi justru negatif?",
+ "caption": "Skema kualitatif. Reaksi paling kuat di zona ekuivalensi; antibodi berlebih (prozone) atau antigen berlebih (postzone) menurunkan reaksi.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Bentuk kurva adalah skema klasik Heidelberger; bukan data pengukuran.",
+ "cek": [
+  "prozone"
+ ],
+ "kualitatif": true,
+ "x": {
+  "label": "Konsentrasi antibodi relatif terhadap antigen",
+  "min": 0,
+  "max": 10,
+  "tanda": [
+   {
+    "x": 1,
+    "t": "prozone"
+   },
+   {
+    "x": 5,
+    "t": "ekuivalensi"
+   },
+   {
+    "x": 9,
+    "t": "postzone"
+   }
+  ]
+ },
+ "y": {
+  "label": "Jumlah presipitat/aglutinasi",
+  "min": 0,
+  "max": 1,
+  "kualitatif": true,
+  "tanda": [
+   {
+    "y": 0,
+    "t": "rendah"
+   },
+   {
+    "y": 1,
+    "t": "tinggi"
+   }
+  ]
+ },
+ "mulai": 5,
+ "sorot": [
+  {
+   "x": 1,
+   "t": "Negatif palsu"
+  },
+  {
+   "x": 5,
+   "t": "Optimal"
+  }
+ ],
+ "seri": [
+  {
+   "nama": "Reaksi terlihat",
+   "nada": "info",
+   "titik": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0.08
+    ],
+    [
+     2.5,
+     0.45
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     7.5,
+     0.5
+    ],
+    [
+     9,
+     0.12
+    ],
+    [
+     10,
+     0.05
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "anemia",
+ "no": 1,
+ "judul": "Anemia (Pengantar Patologi Klinik & Anemia)",
+ "judulId": "Pendekatan anemia, defisiensi besi (ADB), anemia penyakit kronis (hepsidin), megaloblastik, hemolitik, talasemia, dan aplastik",
+ "sumberPpt": "1. Pengantar PK dan Anemia.pdf",
+ "kolomSoal": "Anemia",
+ "pembuka": {
+  "pertanyaan": "Dua pasien sama-sama memiliki anemia hipokromik-mikrositik dengan kadar Serum Iron (SI) rendah. Pasien pertama memiliki TIBC tinggi dan feritin sangat rendah, sedangkan pasien kedua justru memiliki TIBC rendah dan feritin tinggi. Mengapa keduanya tidak boleh diberi terapi yang sama, dan apa peran hepsidin–ferroportin di balik perbedaan ini?",
+  "jawabanDiBagian": "anemia-penyakit-kronis-sideroblastik"
+ },
+ "urutan": [
+  "definisi-pendekatan-klasifikasi",
+  "metabolisme-besi-adb",
+  "anemia-penyakit-kronis-sideroblastik",
+  "anemia-megaloblastik",
+  "hemolitik-dasar-membran-g6pd",
+  "talasemia-alfa-beta",
+  "hemolitik-didapat-aiha-aplastik"
+ ],
+ "slideTotal": 134,
+ "slideDilewati": {
+  "1": "judul",
+  "134": "penutup"
+ },
+ "peta": null,
+ "ppt": "1. Pengantar PK dan Anemia.pdf"
+}

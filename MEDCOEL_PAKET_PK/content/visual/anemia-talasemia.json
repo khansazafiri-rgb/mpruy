@@ -1,0 +1,71 @@
+{
+ "id": "anemia-talasemia",
+ "jenis": "hierarki",
+ "judul": "Peta talasemia: dari pembawa sifat sampai berat",
+ "caption": "Ketuk untuk membuka. Makin banyak rantai globin yang gagal dibuat, makin berat anemianya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Pengelompokan klinis dari textbook; pola HbA2/HbF mengikuti isi bab.",
+ "cek": [
+  "HbH",
+  "Bart",
+  "HbA2"
+ ],
+ "akar": {
+  "t": "Talasemia",
+  "d": "Gangguan sintesis rantai globin",
+  "nada": "info",
+  "anak": [
+   {
+    "t": "Talasemia alfa",
+    "d": "Delesi gen α (4 gen)",
+    "nada": "warn",
+    "anak": [
+     {
+      "t": "1 gen hilang",
+      "d": "Silent carrier, tanpa gejala",
+      "nada": "good"
+     },
+     {
+      "t": "2 gen hilang",
+      "d": "Talasemia alfa minor, mikrositik ringan",
+      "nada": "good"
+     },
+     {
+      "t": "3 gen hilang",
+      "d": "Penyakit HbH (β₄), anemia hemolitik sedang",
+      "nada": "warn"
+     },
+     {
+      "t": "4 gen hilang",
+      "d": "Hb Bart's (γ₄), hidrops fetalis, tidak hidup",
+      "nada": "bad"
+     }
+    ]
+   },
+   {
+    "t": "Talasemia beta",
+    "d": "Mutasi gen β",
+    "nada": "warn",
+    "anak": [
+     {
+      "t": "Minor (trait)",
+      "d": "Anemia ringan, mikrositik; HbA2 meningkat",
+      "nada": "good"
+     },
+     {
+      "t": "Intermedia",
+      "d": "Anemia sedang, transfusi tidak rutin",
+      "nada": "warn"
+     },
+     {
+      "t": "Mayor (Cooley)",
+      "d": "Anemia berat, HbF tinggi, bergantung transfusi",
+      "nada": "bad"
+     }
+    ]
+   }
+  ]
+ }
+}

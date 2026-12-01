@@ -1,0 +1,48 @@
+{
+ "id": "pct-ambang",
+ "jenis": "tahap",
+ "judul": "Membaca kadar prokalsitonin (PCT)",
+ "caption": "Geser dari kadar rendah ke tinggi. Makin tinggi PCT, makin besar kemungkinan infeksi bakteri sistemik berat.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "",
+ "cek": [
+  "PCT",
+  "syok septik"
+ ],
+ "tahap": [
+  {
+   "label": "< 0,5",
+   "judul": "PCT < 0,5 µg/L",
+   "nada": "good",
+   "butir": [
+    "Infeksi sistemik tidak mungkin."
+   ]
+  },
+  {
+   "label": "0,5–2",
+   "judul": "PCT 0,5 sampai < 2,0 µg/L",
+   "nada": "info",
+   "butir": [
+    "Respons inflamasi sistemik moderat; sepsis mungkin terjadi."
+   ]
+  },
+  {
+   "label": "2–10",
+   "judul": "PCT 2,0 sampai < 10,0 µg/L",
+   "nada": "warn",
+   "butir": [
+    "Sepsis berat, risiko disfungsi organ tinggi."
+   ]
+  },
+  {
+   "label": "≥ 10",
+   "judul": "PCT ≥ 10,0 µg/L",
+   "nada": "bad",
+   "butir": [
+    "Hampir eksklusif sepsis bakterial berat atau syok septik."
+   ]
+  }
+ ]
+}

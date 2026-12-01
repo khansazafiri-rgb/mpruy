@@ -1,0 +1,39 @@
+{
+ "id": "hp-tes",
+ "jenis": "banding",
+ "judul": "Tes H. pylori: invasif atau non-invasif?",
+ "caption": "Kultur adalah baku emas mikrobiologis; ¹³C-UBT adalah baku emas non-invasif dan aman untuk anak serta ibu hamil.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Daftar tes dari textbook; angka sensitivitas/spesifisitas dari bab.",
+ "cek": [
+  "kultur",
+  "UBT"
+ ],
+ "baris": [
+  "Contoh tes",
+  "Keunggulan",
+  "Keterbatasan"
+ ],
+ "panel": [
+  {
+   "judul": "Invasif (endoskopi)",
+   "nada": "warn",
+   "nilai": [
+    "Kultur, histologi, tes urease cepat",
+    "Kultur: spesifisitas 100%",
+    "Perlu endoskopi dan biopsi; sampling dapat meleset"
+   ]
+  },
+  {
+   "judul": "Non-invasif",
+   "nada": "good",
+   "nilai": [
+    "¹³C-UBT, antigen feses, serologi",
+    "UBT: sensitivitas 95%, spesifisitas 96%",
+    "Hasil dipengaruhi obat (PPI, antibiotik); serologi tidak menunjukkan infeksi aktif"
+   ]
+  }
+ ]
+}

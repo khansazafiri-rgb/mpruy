@@ -1,0 +1,132 @@
+{
+ "istilah": [
+  {
+   "k": "anuria",
+   "t": "Anuria",
+   "a": "Produksi urin sangat sedikit, ≤100 mL per 24 jam (slide 6).",
+   "cari": [
+    "Anuria"
+   ]
+  },
+  {
+   "k": "oliguria",
+   "t": "Oliguria",
+   "a": "Penurunan produksi urin antara 100–600 mL per 24 jam (slide 6).",
+   "cari": [
+    "Oliguria"
+   ]
+  },
+  {
+   "k": "poliuria",
+   "t": "Poliuria",
+   "a": "Peningkatan produksi urin >1600 mL per 24 jam (slide 6).",
+   "cari": [
+    "Poliuria"
+   ]
+  },
+  {
+   "k": "isostenuria",
+   "t": "Isostenuria",
+   "a": "Kondisi BJ urin menetap di 1,010 (300 mOsm/L), menandakan ginjal gagal memekatkan maupun mengencerkan urin.",
+   "cari": [
+    "Isostenuria"
+   ]
+  },
+  {
+   "k": "hipostenuria",
+   "t": "Hipostenuria",
+   "a": "Kondisi BJ urin selalu <1,008.",
+   "cari": [
+    "Hipostenuria"
+   ]
+  },
+  {
+   "k": "leukosit-esterase",
+   "t": "Leukosit esterase",
+   "a": "Enzim dari leukosit (granulosit) yang dideteksi carik celup sebagai penanda piuria/ISK.",
+   "cari": [
+    "Leukosit esterase"
+   ]
+  },
+  {
+   "k": "nitrat-reduktase",
+   "t": "Nitrat reduktase",
+   "a": "Enzim bakteri Gram negatif (*E. coli, Klebsiella, Proteus*, dll.) yang mereduksi nitrat urin menjadi nitrit.",
+   "cari": [
+    "Nitrat reduktase"
+   ]
+  },
+  {
+   "k": "mikroalbuminuria",
+   "t": "Mikroalbuminuria",
+   "a": "Ekskresi protein/albumin urin 30–300 mg/24 jam; penanda dini kerusakan ginjal (terutama DM).",
+   "cari": [
+    "Mikroalbuminuria"
+   ]
+  },
+  {
+   "k": "nilai-ambang-glukosa",
+   "t": "Nilai ambang ginjal glukosa",
+   "a": "Kadar glukosa darah (≥180 mg/dL) di mana kapasitas reabsorpsi tubulus terlampaui sehingga glukosa keluar ke urin.",
+   "cari": [
+    "Nilai ambang ginjal glukosa"
+   ]
+  },
+  {
+   "k": "esbach",
+   "t": "Albuminometer Esbach",
+   "a": "Tabung ukur kadar protein urin semikuantitatif (reagen asam pikrat-sitrat) dengan satuan hasil gram/liter.",
+   "cari": [
+    "Albuminometer Esbach"
+   ]
+  },
+  {
+   "k": "bilirubin-direk",
+   "t": "Bilirubin terkonjugasi (direk)",
+   "a": "Bentuk bilirubin yang larut air sehingga dapat melewati filtrasi ginjal dan terdeteksi di urin.",
+   "cari": [
+    "Bilirubin terkonjugasi"
+   ]
+  },
+  {
+   "k": "urobilinogen",
+   "t": "Urobilinogen",
+   "a": "Hasil pemecahan bilirubin oleh bakteri usus yang sebagian diserap kembali dan diekskresikan normal di urin; menghilang pada obstruksi bilier.",
+   "cari": [
+    "Urobilinogen"
+   ]
+  },
+  {
+   "k": "torak",
+   "t": "Torak (Silinder / Cast)",
+   "a": "Cetakan silindris dari Tamm-Horsfall mucoprotein yang terbentuk di tubulus distal dan duktus koligentes.",
+   "cari": [
+    "Torak"
+   ]
+  },
+  {
+   "k": "tamm-horsfall",
+   "t": "Tamm-Horsfall mucoprotein",
+   "a": "Glikoprotein yang disekresi sel tubulus ginjal dan menjadi matriks dasar pembentuk semua torak urin.",
+   "cari": [
+    "Tamm-Horsfall mucoprotein"
+   ]
+  },
+  {
+   "k": "beta-hcg",
+   "t": "Beta-hCG",
+   "a": "Subunit spesifik hormon Human Chorionic Gonadotropin yang dihasilkan syncytiotrophoblast untuk deteksi dini kehamilan (ambang >25; satuan di slide IU/mL, kemungkinan mIU/mL).",
+   "cari": [
+    "Beta-hCG"
+   ]
+  },
+  {
+   "k": "ict-kompetitif",
+   "t": "ICT metode kompetitif",
+   "a": "Imunokromatografi untuk molekul kecil (seperti narkoba urin), di mana analit sampel berkompetisi dengan antigen di garis uji (positif = garis T tidak muncul).",
+   "cari": [
+    "ICT metode kompetitif"
+   ]
+  }
+ ]
+}

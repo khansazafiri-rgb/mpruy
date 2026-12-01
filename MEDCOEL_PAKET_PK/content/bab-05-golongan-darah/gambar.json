@@ -1,0 +1,38 @@
+{
+ "s10c": {
+  "slide": 10,
+  "clip": [
+   0.29,
+   0.29,
+   0.72,
+   0.73
+  ],
+  "alt": "Botol reagen antisera untuk forward grouping: Anti-A (biru), Anti-B (kuning), dan Anti-AB (bening)",
+  "caption": "Botol reagen antisera untuk forward grouping: Anti-A (biru), Anti-B (kuning), dan Anti-AB (bening)",
+  "lihat": "Warna standar botol membantu mencegah kesalahan meneteskan reagen di laboratorium."
+ },
+ "s11c": {
+  "slide": 11,
+  "clip": [
+   0.03,
+   0.3,
+   0.96,
+   0.72
+  ],
+  "alt": "Perbandingan hasil slide forward grouping: Golongan O (kiri, tidak ada aglutinasi di ketiga tetesan) vs Golongan AB (kanan, aglutinasi positif di Anti-A, Anti-B, dan Anti-AB)",
+  "caption": "Perbandingan hasil slide forward grouping: Golongan O (kiri, tidak ada aglutinasi di ketiga tetesan) vs Golongan AB (kanan, aglutinasi positif di Anti-A, Anti-B, dan Anti-AB)",
+  "lihat": "Perhatikan homogenitas warna merah pada golongan O dibandingkan butiran gumpalan kasar pada golongan AB."
+ },
+ "s14c": {
+  "slide": 14,
+  "clip": [
+   0.08,
+   0.12,
+   0.86,
+   0.95
+  ],
+  "alt": "Ringkasan pola hasil forward grouping untuk golongan A, B, AB, O, dan Oh beserta tampilan aglutinasi positif dan negatif secara makroskopis maupun mikroskopis",
+  "caption": "Ringkasan pola hasil forward grouping untuk golongan A, B, AB, O, dan Oh beserta tampilan aglutinasi positif dan negatif secara makroskopis maupun mikroskopis",
+  "lihat": "Perhatikan bahwa pada forward grouping saja, Golongan O dan Golongan Oh (Bombay) memberikan pola identik (-, -, -) sehingga wajib dikonfirmasi reverse grouping."
+ }
+}

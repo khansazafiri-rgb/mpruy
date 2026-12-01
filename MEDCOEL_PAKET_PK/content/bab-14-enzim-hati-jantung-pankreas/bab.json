@@ -1,0 +1,34 @@
+{
+ "id": "enzim-hati-jantung-pankreas",
+ "no": 14,
+ "judul": "Pemeriksaan Enzim pada Faal Hati, Jantung & Pankreas",
+ "judulId": "Dasar kinetika enzim, biomarker jantung (Troponin, CK-MB, LDH), enzim pankreas (Lipase & Amilase), serta enzim hati & kolestasis (AST, ALT, ALP, GGT)",
+ "sumberPpt": "13. Pem. Enzim pd faal hati, jantung & pankreas.pdf",
+ "kolomSoal": "Pem. Enzim pd faal hati, jantung & pankreas",
+ "pembuka": {
+  "pertanyaan": "Seorang pria 51 tahun datang dengan keluhan seperti \"maag\" selama 5 hari disertai perubahan EKG. Hasil CK-MB sudah normal (4%), tetapi LDH meningkat (280 U/L) dengan rasio LDH-1 > LDH-2. Mengapa CK-MB bisa sudah normal pada hari ke-5, dan biomarker jantung apa yang paling spesifik untuk memastikan apakah telah terjadi infark miokard?",
+  "jawabanDiBagian": "enzim-jantung"
+ },
+ "urutan": [
+  "dasar-enzim",
+  "enzim-jantung",
+  "enzim-pankreas",
+  "enzim-hati-aminotransferase",
+  "enzim-kolestasis-lainnya",
+  "ringkasan-kasus-klinis"
+ ],
+ "slideTotal": 41,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "referensi",
+  "3": "referensi",
+  "4": "daftar topik",
+  "9": "pembatas jantung",
+  "21": "pembatas pankreas",
+  "26": "pembatas hati",
+  "37": "pembatas kasus",
+  "41": "penutup"
+ },
+ "peta": null,
+ "ppt": "13. Pem. Enzim pd faal hati, jantung & pankreas.pdf"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "demam-tifoid-ringkasan",
+ "judul": "Ringkasan diagnosis laboratorium demam tifoid (WHO 2003) & telur cacing",
+ "slides": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana kriteria WHO 2003 membedakan confirmed case, probable case, dan chronic carrier demam tifoid, serta mengapa uji Widal tidak boleh dipakai untuk menentukan kesembuhan?",
+ "dariNol": "Demam tifoid (*S. typhi*) dan paratifoid (*S. paratyphi* A, B, C) masuk via makanan/minuman → plak Peyer → KGB mesenterika → duktus torasikus → bakteremia primer → organ RES (hati, limpa, sumsum tulang) → bakteremia sekunder + pelepasan endotoksin (slide 16–20).",
+ "standar": "- **Kriteria WHO 2003 (Slide 21)**:\n  - ***Confirmed case***: demam ≥ 38°C > 3 hari + **kultur *S. typhi* positif** (darah, sumsum tulang, urin).\n  - ***Probable case***: demam ≥ 38°C > 3 hari + **serodiagnosis/antigen positif** tetapi kultur negatif.\n  - ***Chronic carrier***: ekskresi *S. typhi* di feses/urin/empedu **> 1 tahun** pascafase akut.\n- **Modalitas lab (Slide 22–29)**: **Kultur darah** = baku emas (4–14 hari, positif pada 45–70% kasus; kultur negatif tidak menyingkirkan); **PCR** (sens 100%, spes 76–97%); **Uji Widal** (aglutinin O menetap 4–6 bulan, H menetap 9 bulan–2 tahun → **TIDAK boleh dipakai menilai kesembuhan**); **Typhidot/Typhidot-M** (OMP 50 kDa); **TUBEX TF** (LPS-O9 mengandung gula α-D-tyvelose sangat spesifik serogrup D); **RDT Antigen LPS** (tidak dipengaruhi antibiotik, hati-hati *prozone*). Slide 30 menampilkan identifikasi mikroskopis telur cacing pada feses.\n",
+ "ringkas": [
+  "**Widal** tidak boleh dipakai menilai kesembuhan (aglutinin O menetap 4–6 bln, H 9 bln–2 th); **TUBEX TF** menargetkan **LPS-O9** (α-D-tyvelose); **Typhidot** menargetkan **OMP 50 kDa**."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan kriteria WHO 2003 antara confirmed case dan probable case demam tifoid?",
+   "jawab": "Confirmed case memiliki demam ≥38°C >3 hari disertai kultur S. typhi positif, sedangkan probable case memiliki serodiagnosis/deteksi antigen positif dengan kultur negatif."
+  }
+ ],
+ "flashcard": [],
+ "istilah": [],
+ "tautan": [
+  "tb-tifoid"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

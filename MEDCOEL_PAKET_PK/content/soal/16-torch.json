@@ -1,0 +1,276 @@
+{
+ "bab": "torch",
+ "judul": "Pemeriksaan Lab. TORCH",
+ "jumlah": 9,
+ "soal": [
+  {
+   "id": "torch-236",
+   "bab": "torch",
+   "nomorAsli": 236,
+   "tipe": "mcq",
+   "subtopik": "pengantar-toxoplasmosis",
+   "stem": "Pemeriksaan tokso pada bayi 3 bulan:",
+   "opsi": {
+    "A": "igM tokso",
+    "B": "igG tokso",
+    "C": "igA tokso",
+    "D": "igM avidity",
+    "E": "igG avidity"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "pembahasan": {
+    "benar": "Pada bayi usia 3 bulan, IgG masih bisa berasal dari transfer transplasental ibu, sehingga deteksi antibodi yang diproduksi sendiri oleh bayi menggunakan IgM toksoplasma (atau IgA/PCR).",
+    "opsi": {}
+   },
+   "tautanBagian": "torch#pengantar-toxoplasmosis",
+   "qcKunci": {
+    "hasil": "cek-slide",
+    "catatan": "Kunci A (IgM toksoplasma untuk bayi 3 bulan). Slide hal 5 dan 34 hanya menyebut kenaikan IgG dan IgM pada darah tali pusat/neonatus dan PCR; tidak ada ketentuan berdasarkan usia bayi. Bandingkan #237 (PCR untuk bayi 1 bulan).",
+    "usulan": "A",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Kunci A (IgM toksoplasma untuk bayi 3 bulan). Slide hal 5 dan 34 hanya menyebut kenaikan IgG dan IgM pada darah tali pusat/neonatus dan PCR; tidak ada ketentuan berdasarkan usia bayi. Bandingkan #237 (PCR untuk bayi 1 bulan). Usulan kunci: A."
+  },
+  {
+   "id": "torch-237",
+   "bab": "torch",
+   "nomorAsli": 237,
+   "tipe": "mcq",
+   "subtopik": "pengantar-toxoplasmosis",
+   "stem": "Pemeriksaan infeksi toxoplasma pada bayi 1 bulan dengan...",
+   "opsi": {
+    "A": "PCR toxoplasma",
+    "B": "IgG toxoplasma",
+    "C": "IgG toxoplasma avidity",
+    "D": "IgM toxoplasma",
+    "E": "IgA toxoplasma"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "pembahasan": {
+    "benar": "PCR Toxoplasma (atau IgM/IgA spesifik) dapat mendeteksi langsung DNA parasit pada bayi usia 1 bulan tanpa terganggu antibodi IgG maternal transplasental.",
+    "opsi": {}
+   },
+   "tautanBagian": "torch#pengantar-toxoplasmosis",
+   "qcKunci": {
+    "hasil": "cek-slide",
+    "catatan": "Kunci A (PCR untuk bayi 1 bulan). Slide hal 34 menyebut PCR hanya untuk cairan amnion bila infeksi janin dicurigai; tidak ada ketentuan per usia bayi (bandingkan #236).",
+    "usulan": "A",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Kunci A (PCR untuk bayi 1 bulan). Slide hal 34 menyebut PCR hanya untuk cairan amnion bila infeksi janin dicurigai; tidak ada ketentuan per usia bayi (bandingkan #236). Usulan kunci: A."
+  },
+  {
+   "id": "torch-238",
+   "bab": "torch",
+   "nomorAsli": 238,
+   "tipe": "mcq",
+   "subtopik": "pengantar-toxoplasmosis",
+   "stem": "Pemeriksaan TORCH dengan uji laboratorium terhadap :",
+   "opsi": {
+    "A": "Toxoplasma, Listeriosis, Rubella, CMV, HSV",
+    "B": "Toxoplasma, Rubella, CMV, HSV1/HSV2",
+    "C": "Toxoplasma, others, Rubella, CMV, HSV",
+    "D": "Toxoplasma, VZV, Rubella, CMV, HSV",
+    "E": "Toxoplasma, Rubella, CMV, HSV"
+   },
+   "kunci": "B",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Panel rutin TORCH di laboratorium klinik umumnya mencakup pemeriksaan serologi terhadap Toxoplasma, Rubella, Cytomegalovirus (CMV), dan Herpes Simplex Virus tipe 1 & 2 (HSV1/HSV2).",
+    "opsi": {}
+   },
+   "tautanBagian": "torch#pengantar-toxoplasmosis",
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Slide hal 2 dan hal 34 mendefinisikan TORCH = Toxoplasma, Other (sifilis, HIV, hepatitis B, varisela, parvovirus B19), Rubella, CMV, HSV (1 dan 2). Opsi C ('Toxoplasma, others, Rubella, CMV, HSV') paling sesuai slide. Kunci B (tanpa 'others') hanya cocok untuk panel rutin laboratorium.",
+    "usulan": "C",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Slide hal 2 dan hal 34 mendefinisikan TORCH = Toxoplasma, Other (sifilis, HIV, hepatitis B, varisela, parvovirus B19), Rubella, CMV, HSV (1 dan 2). Opsi C ('Toxoplasma, others, Rubella, CMV, HSV') paling sesuai slide. Kunci B (tanpa 'others') hanya cocok untuk panel rutin laboratorium. Usulan kunci: C."
+  },
+  {
+   "id": "torch-239",
+   "bab": "torch",
+   "nomorAsli": 239,
+   "tipe": "mcq",
+   "subtopik": "others-sifilis-vzv-hbv-b19",
+   "stem": "Hutchinson teeth merupakan gambaran klinik infeksi",
+   "opsi": {
+    "A": "Listeriosis",
+    "B": "Syphilis",
+    "C": "Rubella",
+    "D": "Varicella-Zooster Virus",
+    "E": "CMV"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Hutchinson's teeth (gigi seri bertakik/berbentuk pasak) merupakan bagian dari trias Hutchinson yang khas pada infeksi sifilis kongenital (Treponema pallidum).",
+    "opsi": {}
+   },
+   "tautanBagian": "torch#others-sifilis-vzv-hbv-b19",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "torch-240",
+   "bab": "torch",
+   "nomorAsli": 240,
+   "tipe": "mcq",
+   "subtopik": "rubella-kongenital",
+   "stem": "Blueberry muffin lesions merupakan kelainan pada bayi yang disebabkan infeksi dari",
+   "opsi": {
+    "A": "Virus Varicella-Zooster",
+    "B": "Rubella",
+    "C": "Toxoplasma",
+    "D": "Parvovirus B19",
+    "E": "Listeriosis"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Lesi kulit purpura kebiruan akibat hematopoiesis ekstramedular dermal ('blueberry muffin rash') merupakan gambaran klinis klasik sindrom Rubella kongenital (serta CMV).",
+    "opsi": {}
+   },
+   "tautanBagian": "torch#rubella-kongenital",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "torch-241",
+   "bab": "torch",
+   "nomorAsli": 241,
+   "tipe": "mcq",
+   "subtopik": "pengantar-toxoplasmosis",
+   "stem": "Trias klasik yang terdiri dari hidrosefalus, chorioretinitis, dan calcification merupakan ciri khas infeksi dari:",
+   "opsi": {
+    "A": "Rubella",
+    "B": "Toxoplasma",
+    "C": "Herpes simplex",
+    "D": "Syphilis",
+    "E": "Cytomegalovirus"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Trias klasik Sabin berupa hidrosefalus, korioretinitis, dan kalsifikasi intrakranial difus merupakan ciri khas toksoplasmosis kongenital.",
+    "opsi": {}
+   },
+   "tautanBagian": "torch#pengantar-toxoplasmosis",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "torch-242",
+   "bab": "torch",
+   "nomorAsli": 242,
+   "tipe": "mcq",
+   "subtopik": "pengantar-toxoplasmosis",
+   "stem": "TORCH merupakan infeksi dari beberapa organisme pathogen yang dapat berdampak negative pada ibu hamil. Organisme di bawah ini yang tidak termasuk dalam TORCH adalah :",
+   "opsi": {
+    "A": "Rubella virus",
+    "B": "Toxoplasmosis",
+    "C": "Onchocerciasis",
+    "D": "Herpes simplex",
+    "E": "Cytomegalovirus"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Onchocerciasis (infeksi cacing Onchocerca volvulus) tidak termasuk dalam kelompok patogen kongenital TORCH (Toxoplasma, Others/Syphilis, Rubella, CMV, HSV).",
+    "opsi": {}
+   },
+   "tautanBagian": "torch#pengantar-toxoplasmosis",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "torch-243",
+   "bab": "torch",
+   "nomorAsli": 243,
+   "tipe": "mcq",
+   "subtopik": "others-sifilis-vzv-hbv-b19",
+   "stem": "Bahan apa yang dideteksi oleh the rapid plasma reagin (RPR) and Venereal Disease Research Laboratory (VDRL) tests for syphilis?",
+   "opsi": {
+    "A": "Reagin",
+    "B": "Treponema pallidum",
+    "C": "Cardiolipin - lecithin",
+    "D": "Specific antibody",
+    "E": "Lecithin - cholesterol"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Uji non-treponemal RPR dan VDRL mendeteksi antibodi non-spesifik yang disebut reagin (antibodi antikardiolipin) yang terbentuk akibat kerusakan jaringan pada infeksi sifilis.",
+    "opsi": {}
+   },
+   "tautanBagian": "torch#others-sifilis-vzv-hbv-b19",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "torch-244",
+   "bab": "torch",
+   "nomorAsli": 244,
+   "tipe": "mcq",
+   "subtopik": "cmv-hsv-kongenital",
+   "stem": "Katarak mata dapat terjadi pada bayi yang terinfeksi :",
+   "opsi": {
+    "A": "Syphilis dan Hepatitis",
+    "B": "Syphilis dan VZV",
+    "C": "Hepatitis B dan Parvo virus B19",
+    "D": "VZV dan Parvo virus B19",
+    "E": "Rubella dan HSV"
+   },
+   "kunci": "E",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): cocok dengan slide torch hal 11, 18, 23 (katarak pada VZV, rubella, HSV kongenital)",
+   "pembahasan": {
+    "benar": "Katarak kongenital merupakan manifestasi okular klasik pada infeksi Rubella kongenital dan juga dapat dijumpai pada infeksi HSV kongenital.",
+    "opsi": {}
+   },
+   "tautanBagian": "torch#cmv-hsv-kongenital",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 9,
+  "bertanda": 0,
+  "tanpaPilihan": 0
+ }
+}

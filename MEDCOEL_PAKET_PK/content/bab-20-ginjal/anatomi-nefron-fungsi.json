@@ -1,0 +1,68 @@
+{
+ "id": "anatomi-nefron-fungsi",
+ "judul": "Anatomi nefron, membran glomerulus, fungsi ginjal, dan pendekatan awal",
+ "slides": [
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "soal": [
+  304,
+  307
+ ],
+ "pemicu": "Mengapa seorang pasien yang gagal jantung atau syok berat bisa mengalami lonjakan ureum-kreatinin padahal ginjalnya sendiri belum tentu rusak secara struktural?",
+ "dariNol": "Unit fungsional terkecil ginjal adalah **nefron** — tiap satu ginjal memiliki sekitar **1 juta nefron** (slide 9). Setiap nefron bekerja lewat dua tugas berurutan: **glomerulus** melakukan **filtrasi** plasma darah melalui membran glomerulus (fenestrasi endotel kapiler, membrana basalis, dan *foot processes* podosit menuju ruang Bowman), lalu **tubulus** (proksimal, lengkung Henle, distal, duktus koligentes) melakukan **reabsorpsi** zat berguna dan **sekresi** zat sisa (slide 6–9).",
+ "standar": "{{img:s26c}}\n{{img:s29c}}\n### Tiga Fungsi Utama Ginjal & Prinsip Gangguan Fungsi Ginjal (Slide 10–12)\n1. **Ekskretori**: membuang sisa metabolisme (urea, kreatinin, asam urat).\n2. **Regulasi**: menjaga keseimbangan **air, elektrolit, dan asam-basa**.\n3. **Hormonal**: memproduksi **renin, angiotensin, bradikinin, prostaglandin, eritropoietin (EPO)**, serta mengaktifkan **Vitamin D aktif**.\nDua prinsip penting dalam menafsirkan tes faal ginjal (slide 11–12):\n- ***Intact Nephron Hypothesis***: penurunan fungsi ginjal didasarkan pada asumsi penurunan jumlah nefron yang masih berfungsi.\n- **Penyakit ginjal tidak selalu langsung menurunkan fungsi ginjal** (karena cadangan nefron besar); sebaliknya, **gangguan fungsi ginjal dapat disebabkan kelainan di luar ginjal (prerenal)** seperti **syok, gagal jantung, anemia berat, atau penyakit berat lain**.\n### Pendekatan Laboratorium Awal Keluhan Saluran Kemih\n- Pada pasien dewasa yang datang dengan keluhan **pinggang pegal dan nyeri berkemih (disuria)**, pemeriksaan laboratorium **pertama (skrining awal)** yang paling cepat, murah, dan informatif adalah **urinalisis**.\n- Bila pada urinalisis ditemukan kombinasi **piuria (leukosit urin ↑), bakteriuria, dan torak (silinder) leukosit**, maka infeksi sudah mengenai parenkim/tubulus ginjal — diagnosis khasnya adalah **pielonefritis** (bukan sekadar infeksi kandung kemih/sistitis).\n{{kotak:0}}\n",
+ "ringkas": [
+  "Satu ginjal punya **~1 juta nefron**: **glomerulus** (filtrasi) + **tubulus** (reabsorpsi & sekresi).",
+  "Tiga fungsi ginjal: **ekskretori**, **regulasi** (air, elektrolit, asam-basa), dan **hormonal** (renin, eritropoietin, Vit D aktif, dll.).",
+  "Gangguan fungsi ginjal bisa berasal dari **luar ginjal** (syok, gagal jantung, anemia berat).",
+  "Keluhan nyeri pinggang + disuria → kerjakan **urinalisis** dulu; piuria + bakteriuria + torak leukosit → **pielonefritis**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "(1) **Soal #304**: Laki-laki 34 tahun keluhan pinggang pegal & kencing nyeri → pemeriksaan pertama yang dikerjakan = **Urinalisis**. (2) **Soal #307**: Piuria + bakteriuria + torak silindris leukosit = **Pielonefritis**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa temuan torak leukosit membedakan pielonefritis dari sistitis?",
+   "jawab": "Karena torak hanya terbentuk di dalam tubulus ginjal (tubulus distal & duktus koligentes), sehingga adanya torak leukosit membuktikan infeksi sudah melibatkan parenkim ginjal (pielonefritis)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tiga fungsi utama ginjal (slide 10)",
+   "belakang": "Ekskretori, regulasi (air/elektrolit/asam-basa), dan hormonal (renin, EPO, Vit D aktif, dll.)"
+  },
+  {
+   "depan": "Kombinasi piuria + bakteriuria + torak leukosit",
+   "belakang": "Pielonefritis"
+  }
+ ],
+ "istilah": [
+  "nefron",
+  "intact-nephron"
+ ],
+ "tautan": [
+  "urinalisis#sedimen-torak-kristal"
+ ],
+ "perluDicek": [
+  "⚠️ Gambar anatomi ginjal (hal. 26) dan membran glomerulus (hal. 29) berasal dari halaman lampiran `.ppt` lama (`⚠️ dibaca dari gambar`). Kasus klinis pendekatan awal urinalisis (#304) dan pielonefritis (#307) berasal dari soal tabulasi/textbook."
+ ],
+ "visual": []
+}

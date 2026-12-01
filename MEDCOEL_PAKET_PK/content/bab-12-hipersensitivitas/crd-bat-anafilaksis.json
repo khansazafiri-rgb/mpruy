@@ -1,0 +1,41 @@
+{
+ "id": "crd-bat-anafilaksis",
+ "judul": "Component-Resolved Diagnostics (CRD), Basophil Activation Test (BAT), dan penanda anafilaksis",
+ "slides": [
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana CRD membedakan alergen genuine dari cross-reactive, bagaimana prinsip Basophil Activation Test (BAT), dan apa perbedaan stabilitas triptase serum vs histamin plasma pada anafilaksis?",
+ "dariNol": "### 1. *Component-Resolved Diagnostics* / CRD (Slide 27–32)",
+ "standar": "Ekstrak alergen konvensional mencampur **alergen *genuine* (Gs)** (spesifik sumber, menandakan sensitisasi primer sejati, misal **Ara h 2** untuk keparahan alergi kacang) dengan **alergen *cross-reactive* (Cs)** (molekul mirip antar sumber tak terkait, misal PR-10 Ara h 8 pada alergi serbuk sari birch).\n- ***Singleplex* (ImmunoCAP FEIA)**: terarah sesuai anamnesis, 1 molekul/tes, kuantitatif (kU/L), ideal untuk konfirmasi penyebab & penanda keparahan.\n- ***Multiplex* (ImmunoCAP ISAC 112 molekul, ALEX2)**: profil luas (*discovery*) dari sedikit serum, semikuantitatif (ISU), ideal untuk pasien polisensitisasi & pemetaan reaksi silang untuk pemilihan **imunoterapi alergen (AIT)** yang tepat sasaran.\n{{img:s29c}}\n### 2. *Basophil Activation Test* / BAT (Slide 33)\nUji fungsional **fase efektor** memakai *flow cytometry* pada darah utuh segar yang diinkubasi alergen: mengukur **% basofil CD63⁺ (CD123⁺ HLA-DR⁻)** (kontrol positif anti-FcεRI; *non-responder basophils* membuat tes tak dapat diinterpretasi).\n### 3. Anafilaksis: Triptase Serum & Histamin Plasma (Slide 34–35)\n- Pemicu obat (~60% kasus fatal): β-laktam, pelumpuh otot (NMBA), NSAID, radiokontras. Skala keparahan Brown: ringan (eritema/urtikaria), sedang (dispnea/sesak tenggorokan), berat (sianosis, hipotensi, penurunan kesadaran).\n- **Triptase serum**: protease sel mast yang **lebih stabil di serum** → ambil **dalam beberapa jam pertama** saat reaksi lalu bandingkan dengan **baseline ≥ 24 jam pascapemulihan** (baseline tinggi → curiga mastositosis).\n- **Histamin plasma**: waktu paruh sangat pendek (butuh sampling sangat dini; metabolit N-asetilhistamin dapat terdeteksi).\n",
+ "ringkas": [
+  "**CRD** pisahkan alergen *genuine* vs *cross-reactive*; **BAT** ukur aktivasi basofil (**CD63⁺**); konfirmasi anafilaksis = **triptase serum** (lebih stabil dibanding histamin) dibanding baseline ≥ 24 jam."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pemeriksaan triptase serum lebih praktis dan andal dibandingkan histamin plasma untuk mengonfirmasi anafilaksis?",
+   "jawab": "Karena triptase (protease preformed sel mast) jauh lebih stabil dalam serum dengan jendela waktu pengambilan beberapa jam pertama pascareaksi, sedangkan histamin plasma memiliki waktu paruh sangat pendek."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Marker flow cytometry pada Basophil Activation Test (BAT) dan penanda lab utama anafilaksis",
+   "belakang": "BAT: % CD63⁺ (pada basofil CD123⁺ HLA-DR⁻); Anafilaksis: Serum Triptase (dibanding baseline ≥ 24 jam)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

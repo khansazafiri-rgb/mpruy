@@ -1,0 +1,37 @@
+{
+ "id": "infeksi-tahap",
+ "jenis": "alur",
+ "judul": "Empat tahap perjalanan penyakit infeksi",
+ "caption": "Tiap tahap punya gejala berbeda, sehingga waktu pengambilan spesimen dan pilihan tes juga berbeda.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "",
+ "cek": [
+  "Inkubasi",
+  "Prodromal",
+  "Penyembuhan"
+ ],
+ "langkah": [
+  {
+   "t": "Inkubasi",
+   "d": "Dari terpapar sampai gejala pertama.",
+   "nada": "neutral"
+  },
+  {
+   "t": "Prodromal",
+   "d": "Rasa tidak nyaman, gejala awal belum spesifik.",
+   "nada": "info"
+  },
+  {
+   "t": "Sakit (illness)",
+   "d": "Tanda dan gejala khas muncul.",
+   "nada": "bad"
+  },
+  {
+   "t": "Penyembuhan (convalescent)",
+   "d": "Gejala berangsur berkurang.",
+   "nada": "good"
+  }
+ ]
+}

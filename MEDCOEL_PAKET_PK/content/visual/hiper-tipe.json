@@ -1,0 +1,54 @@
+{
+ "id": "hiper-tipe",
+ "jenis": "zona",
+ "judul": "Empat tipe klasik hipersensitivitas",
+ "caption": "Ketuk tiap tipe. Kunci pembeda: antibodi apa, atau sel T, dan di mana kerusakannya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Contoh klinis dari textbook; bab memakai klasifikasi EAACI 2023 (Tipe I–VII).",
+ "cek": [
+  "Tipe I",
+  "Tipe II",
+  "Tipe III",
+  "Tipe IV"
+ ],
+ "zona": [
+  {
+   "t": "Tipe I",
+   "sub": "IgE, segera",
+   "nada": "warn",
+   "butir": [
+    "IgE pada mastosit/basofil, histamin dilepas dalam menit.",
+    "Alergi, asma, anafilaksis. Uji: SPT, IgE spesifik."
+   ]
+  },
+  {
+   "t": "Tipe II",
+   "sub": "IgG/IgM sitotoksik",
+   "nada": "bad",
+   "butir": [
+    "Antibodi melawan antigen permukaan sel atau matriks.",
+    "Reaksi transfusi ABO, AIHA, anti-GBM (Goodpasture)."
+   ]
+  },
+  {
+   "t": "Tipe III",
+   "sub": "Kompleks imun",
+   "nada": "info",
+   "butir": [
+    "Kompleks antigen-antibodi mengendap di jaringan dan mengaktifkan komplemen.",
+    "SLE, glomerulonefritis pascastreptokokus."
+   ]
+  },
+  {
+   "t": "Tipe IV",
+   "sub": "Sel T, lambat",
+   "nada": "neutral",
+   "butir": [
+    "Sel T (Th1) mengaktifkan makrofag; muncul 48–72 jam.",
+    "Tes Mantoux, dermatitis kontak."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "fungsi-sintesis-protein-pt-che",
+ "judul": "Fungsi sintesis hati: Albumin, SPEP, Prothrombin Time (PT), dan Cholinesterase (ChE)",
+ "slides": [
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44
+ ],
+ "soal": [
+  204,
+  208,
+  212,
+  213,
+  216
+ ],
+ "pemicu": "Mengapa pada sirosis hati kadar albumin turun tetapi globulin justru naik hingga rasio A/G terbalik, dan tiga keadaan apa saja yang menurunkan enzim kolinesterase (ChE)?",
+ "dariNol": "Tiga parameter utama yang secara langsung mencerminkan **fungsi sintesis hepatosit** adalah **Albumin**, **Prothrombin Time (PT / PPT)**, dan **Enzim Cholinesterase (ChE)** (slide 32–44).",
+ "standar": "### 1. Protein Serum, Albumin, Rasio A/G, dan SPEP (Slide 33–38)\n- Hati adalah satu-satunya tempat sintesis sebagian besar protein plasma (albumin, faktor koagulasi, α1-antitripsin, 80% α+β globulin, apolipoprotein, haptoglobin, ChE), **KECUALI γ-globulin** yang dibuat oleh **sel plasma di jaringan RES**. Kadar protein total dewasa normal: **5,5–8 g/dL**.\n- **Albumin** memiliki **waktu paruh ~20 hari**, sehingga penurunannya baru jelas pada penyakit hati kronis (berkorelasi dengan keparahan asites); diukur dengan metode **Bromcresol green** atau **Bromcresol blue**.\n- Pada **sirosis hepatis** dan hepatitis aktif kronis: sintesis albumin di hepatosit turun, sedangkan inflamasi/kompensasi memicu **peningkatan sintesis γ-globulin di jaringan RES** → **rasio A/G terbalik** (slide 34–35).\n- **Elektroforesis Protein Serum (SPEP, slide 37–38)**:\n  - **Sirosis**: albumin ↓ + peningkatan poliklonal IgG & IgA dengan ***β–γ bridging*** (IgA bermigrasi di antara pita β dan γ).\n  - **Primary biliary cirrhosis (PBC)**: peningkatan poliklonal **IgM**.\n  - **Defisiensi α1-antitripsin**: pita **α1-globulin menurun**.\n  - **Hepatitis aktif kronis**: **IgG meningkat**.\n{{img:s38c}}\n### 2. Prothrombin Time (PT / PPT) dan Uji Vitamin K (Slide 39)\nVitamin K diperlukan hepatosit untuk menyintesis **faktor koagulasi II, VII, IX, dan X** (*vitamin K-dependent factors*). **PT menilai tiga di antaranya (II, VII, dan X)**.\n- Pada **penyakit hepatoseluler**: hepatosit rusak sehingga tidak mampu menyintesis faktor koagulasi → **injeksi Vitamin K IM TIDAK mengoreksi PT**.\n- Pada **ikterus obstruktif**: empedu tidak masuk usus sehingga Vitamin K (larut lemak) gagal diserap → **injeksi Vitamin K IM MENGOREKSI PT** kembali normal!\n### 3. Cholinesterase (ChE / Pseudokolinesterase) (Slide 40–44)\nAda 3 jenis kolinesterase: **Asetilkolinesterase / True ChE** (neuron), **Pseudokolinesterase** (diproduksi di retikulum endoplasma **hepatosit**), dan **RBC cholinesterase** (eritrosit). Aktivitas ChE diukur dengan metode **kinetik kolorimetrik DGKC**.\n- **Tiga penyebab utama penurunan aktivitas ChE** (slide 43): (1) **Penyakit hati kronis / sirosis**, (2) **Malnutrisi**, dan (3) **Intoksikasi organofosfat / karbamat** (pestisida diazinon, malathion, carbaryl — berikatan ireversibel dengan *serine hydrolase* ChE; pada keracunan akut aktivitas ChE turun 20–50%; bila turun hingga >75% penurunan / aktivitas tersisa rendah, pekerja wajib istirahat).\n{{kotak:0}}\n",
+ "ringkas": [
+  "3 penanda utama **fungsi sintesis hati**: **Albumin** (t½ ~20 hari), **PT/PPT** (faktor II, VII, X), dan **Cholinesterase (ChE)**.",
+  "**Sirosis**: albumin ↓ + **γ-globulin ↑ di RES** → rasio A/G terbalik & **β–γ bridging** pada SPEP.",
+  "**Injeksi Vitamin K IM** memperbaiki PT pada **ikterus obstruktif**, tetapi **TIDAK** pada kerusakan **hepatoseluler**.",
+  "**ChE menurun** pada: (1) **penyakit hati kronis/sirosis**, (2) **malnutrisi**, (3) **intoksikasi organofosfat**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Lima soal tabulasi** (#204, #208, #212, #213, #216): (1) **Penanda fungsi sintesis hepatosit** = **Albumin, Cholinesterase (ChE), dan PPT (PT)** (#204 format 1-2-3-4: 1 [ChE] & 3 [PPT] benar → **B**; #208: **PPT** (⚠️ kunci tabulasi B; cholinesterase juga penanda sintesis hati dan #213 memasukkannya, jadi #208 kurang tegas, tanyakan dosen bila opsi ChE ada); #213: **Albumin, ChE, PPT**). (2) **Sirosis hepatis**: albumin turun + globulin naik karena **peningkatan sintesis gamma globulin di RES** (#212). (3) **Penyebab penurunan ChE** = penyakit hati kronis/sirosis, malnutrisi, dan intoksikasi organofosfat → **a, b, dan c benar (E)** (#216)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa injeksi Vitamin K intramuskular gagal memperbaiki PT pada pasien sirosis berat?",
+   "jawab": "Karena masalah pada sirosis bukan kekurangan Vitamin K, melainkan hepatositnya sendiri sudah rusak dan tidak mampu menyintesis faktor koagulasi II, VII, IX, dan X."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tiga pemeriksaan fungsi sintesis hepatosit",
+   "belakang": "Albumin, Enzim Cholinesterase (ChE), dan Prothrombin Time (PT/PPT)"
+  },
+  {
+   "depan": "Tiga penyebab penurunan enzim Cholinesterase (slide 43)",
+   "belakang": "Penyakit hati kronis/sirosis, malnutrisi, dan intoksikasi organofosfat"
+  }
+ ],
+ "istilah": [
+  "beta-gamma-bridging",
+  "pseudokolinesterase"
+ ],
+ "tautan": [
+  "koagulasi-fibrinolisis"
+ ],
+ "perluDicek": [
+  "Catatan QC: soal #212 dan #216 bertanda QC heuristik otomatis, namun kuncinya sesuai persis dengan slide 34–35 dan 43."
+ ],
+ "visual": []
+}

@@ -1,0 +1,74 @@
+{
+ "id": "dic-koagulopati-konsumsi",
+ "judul": "DIC (Disseminated Intravascular Coagulation)",
+ "slides": [
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  112
+ ],
+ "soal": [],
+ "pemicu": "Mengapa aktivasi pembekuan darah yang terlalu hebat di seluruh pembuluh darah (DIC) justru berakhir dengan perdarahan hebat yang sulit berhenti?",
+ "dariNol": "**DIC (*Disseminated Intravascular Coagulation*)** — disebut juga ***consumption coagulopathy*** atau ***defibrination syndrome*** — adalah gangguan didapat sekunder akibat kondisi berat (obstetri: solusio plasenta, emboli cairan amnion, *dead fetus*, mola; trauma/luka bakar/operasi besar; hemolisis/reaksi transfusi; keganasan seperti AML-M3; bisa ular; infeksi/sepsis; sirosis/syok — slide 40–50).",
+ "standar": "{{rantai:0}}\n{{viz:koag-dic}}\n",
+ "ringkas": [
+  "Profil lab **DIC akut**: **Trombosit ↓**, **Fibrinogen ↓**, F.V & VIII ↓, **PPT ↑**, **APTT ↑**, **FDP ↑**, **D-Dimer (+)**.",
+  "Terapi utama DIC: **atasi penyakit penyebab**, suportif komponen darah, dan heparin (bila AT-III cukup & tanpa kontraindikasi)."
+ ],
+ "rantai": [
+  {
+   "langkah": "Pemicu berat (kerusakan endotel luas → intrinsik; tissue factor → ekstrinsik; enzim proteolitik bisa ular/bakteri → fibrinolisis)",
+   "kenapa": "Aktivasi koagulasi intravaskular luas tak terkendali"
+  },
+  {
+   "langkah": "Faktor pembekuan (fibrinogen, protrombin, F.V, F.VIII) dan **trombosit habis terpakai** (*consumption coagulopathy*)",
+   "kenapa": "**Trombosit ↓, Fibrinogen ↓, PPT ↑, APTT ↑**"
+  },
+  {
+   "langkah": "Sistem fibrinolitik teraktivasi sekunder secara masif → plasmin memecah fibrin",
+   "kenapa": "**FDP ↑↑ dan D-Dimer (+)**"
+  },
+  {
+   "langkah": "FDP menghambat polimerisasi fibrin, antitrombin, dan agregasi trombosit",
+   "kenapa": "Klinis berakhir sebagai **PERDARAHAN hebat**, iskemia organ, anemia hemolitik mikroangiopati, dan syok!"
+  },
+  {
+   "langkah": "**Terapi DIC** (slide 46, 112): (1) **obati penyakit penyebabnya** (terpenting!), (2) suportif (platelet concentrate, FFP, kriopresipitat, *fresh blood*), (3) **Heparin** (kofaktor AT-III) bila penyebab jelas & tidak ada kontraindikasi — *catatan slide 112*: bila **AT-III sudah sangat rendah**, heparin tidak banyak menolong.",
+   "kenapa": ""
+  }
+ ],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa heparin tidak banyak menolong pada kasus DIC dengan kadar Antitrombin-III sangat rendah?",
+   "jawab": "Karena heparin bekerja sebagai kofaktor Antitrombin-III; tanpa AT-III yang cukup, heparin tidak dapat menginaktivasi trombin dan faktor koagulasi aktif."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Profil laboratorium lengkap DIC akut (slide 45)",
+   "belakang": "Trombosit ↓, Fibrinogen ↓, F.V & VIII ↓, PPT ↑, APTT ↑, FDP ↑, D-Dimer (+)"
+  }
+ ],
+ "istilah": [
+  "dic"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "koag-dic",
+   "tipe": "spec",
+   "file": "content/visual/koag-dic.json"
+  }
+ ]
+}

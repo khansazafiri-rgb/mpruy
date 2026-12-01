@@ -1,0 +1,39 @@
+{
+ "id": "lemak-friedewald",
+ "jenis": "pohon",
+ "judul": "Menghitung LDL: pakai rumus Friedewald atau ukur langsung?",
+ "caption": "Rumus Friedewald memperkirakan LDL dari kolesterol total, HDL, dan trigliserida; batasannya adalah trigliserida tinggi.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Rumus LDL = TC − HDL − TG/5 (mg/dL) dari textbook.",
+ "cek": [
+  "Friedewald"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Berapa trigliserida pasien?",
+   "opsi": [
+    {
+     "t": "< 400 mg/dL",
+     "ke": "ok"
+    },
+    {
+     "t": "≥ 400 mg/dL",
+     "ke": "ukur"
+    }
+   ]
+  },
+  "ok": {
+   "hasil": "Friedewald dapat dipakai",
+   "nada": "good",
+   "alasan": "LDL = kolesterol total − HDL − TG/5 (mg/dL). Sebaiknya sampel puasa."
+  },
+  "ukur": {
+   "hasil": "Ukur LDL langsung (direct LDL)",
+   "nada": "warn",
+   "alasan": "Perkiraan TG/5 tidak lagi mewakili VLDL-kolesterol sehingga LDL jadi tidak akurat."
+  }
+ }
+}

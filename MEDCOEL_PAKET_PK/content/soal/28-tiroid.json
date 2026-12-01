@@ -1,0 +1,215 @@
+{
+ "bab": "tiroid",
+ "judul": "Pemeriksaan Lab. Gangguan Tiroid",
+ "jumlah": 7,
+ "soal": [
+  {
+   "id": "tiroid-379",
+   "bab": "tiroid",
+   "nomorAsli": 379,
+   "tipe": "mcq",
+   "subtopik": "tsh-ft4-ft3-tiroglobulin",
+   "stem": "Kekambuhan kanker tiroid pasca terapi dapat diketahui dengan pemeriksaan:",
+   "opsi": {
+    "A": "FT4",
+    "B": "Tirodalperoksidase",
+    "C": "TSH",
+    "D": "Tiroglobulin",
+    "E": "Antibodi anti TSH reseptor"
+   },
+   "kunci": "D",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): cocok dengan slide tiroid hal 16 dan 28 (tiroglobulin = penanda relaps kanker tiroid)",
+   "pembahasan": {
+    "benar": "Tiroglobulin (Tg) hanya diproduksi oleh sel folikular tiroid sehingga pascatiroidektomi total, peningkatan tiroglobulin serum menjadi penanda sensitif kekambuhan kanker tiroid berdiferensiasi.",
+    "opsi": {}
+   },
+   "tautanBagian": "tiroid#tsh-ft4-ft3-tiroglobulin",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "tiroid-380",
+   "bab": "tiroid",
+   "nomorAsli": 380,
+   "tipe": "mcq",
+   "subtopik": "graves-paratiroid-tulang",
+   "stem": "Hiperparatiroid sekunder:",
+   "opsi": {
+    "A": "Kalsium serum meningkat, fosfatase alkali meningkat, pasca strumektomi",
+    "B": "Kalsium serum meningkat, fosfatase alkali meningkat, gagal ginjal kronik",
+    "C": "Kalsium serum rendah, fosfatase alkali menurun, pasca strumektomi",
+    "D": "Kalsium serum rendah, fosfatase alkali menurun, gagal ginjal kronik",
+    "E": "Kalsium serum rendah, fosfatase alkali meningkat, gagal ginjal kronik"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Hiperparatiroidisme sekunder paling sering disebabkan gagal ginjal kronik (gangguan aktivasi vitamin D dan retensi fosfat), ditandai kalsium serum rendah/normal-rendah, PTH tinggi, dan peningkatan fosfatase alkali (ALP).",
+    "opsi": {}
+   },
+   "tautanBagian": "tiroid#graves-paratiroid-tulang",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "tiroid-381",
+   "bab": "tiroid",
+   "nomorAsli": 381,
+   "tipe": "mcq",
+   "subtopik": "tsh-ft4-ft3-tiroglobulin",
+   "stem": "Diagnosis terjadinya relaps (kekambuhan) kanker tiroid dengan pemeriksaan",
+   "opsi": {
+    "A": "Tiroksin",
+    "B": "Tirotropin",
+    "C": "Triiodotironin",
+    "D": "Tiroglobulin",
+    "E": "Thyroidal peroxidase"
+   },
+   "kunci": "D",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): cocok dengan slide tiroid hal 16 dan 28 (tiroglobulin = penanda relaps kanker tiroid)",
+   "pembahasan": {
+    "benar": "Kadar tiroglobulin serum merupakan penanda tumor utama untuk mendeteksi relaps atau metastasis kanker tiroid berdiferensiasi setelah tiroidektomi dan ablasi radioiodin.",
+    "opsi": {}
+   },
+   "tautanBagian": "tiroid#tsh-ft4-ft3-tiroglobulin",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "tiroid-382",
+   "bab": "tiroid",
+   "nomorAsli": 382,
+   "tipe": "mcq",
+   "subtopik": "pola-tft-interferensi",
+   "stem": "Kondisi subclinical hyperthyroid ditandai oleh hasil pemeriksaan laboratorium….",
+   "opsi": {
+    "A": "TSH meningkat, fT4 normal",
+    "B": "TSH menurun",
+    "C": "TSH meningkat",
+    "D": "fT4 normal",
+    "E": "TSH menurun, fT4 normal"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Hipertiroidisme subklinis didefinisikan secara biokimia sebagai kadar TSH serum yang menurun (tersupresi) sementara kadar fT4 dan fT3 masih berada dalam rentang normal.",
+    "opsi": {}
+   },
+   "tautanBagian": "tiroid#pola-tft-interferensi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "tiroid-383",
+   "bab": "tiroid",
+   "nomorAsli": 383,
+   "tipe": "mcq",
+   "subtopik": "graves-paratiroid-tulang",
+   "stem": "Pemeriksaan yang mendukung suatu Grave’s disease adalah…",
+   "opsi": {
+    "A": "TRAb positif",
+    "B": "TSH menurun, TRAb positif, fT4 meningkat",
+    "C": "TSH meningkat, TRAb positif, fT4 meningkat",
+    "D": "fT4 meningkat",
+    "E": "TSH menurun"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Penyakit Graves (hipertiroidisme primer autoimun) secara khas menunjukkan profil laboratorium TSH menurun, fT4 meningkat, dan antibodi reseptor TSH (TRAb) positif.",
+    "opsi": {}
+   },
+   "tautanBagian": "tiroid#graves-paratiroid-tulang",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "tiroid-384",
+   "bab": "tiroid",
+   "nomorAsli": 384,
+   "tipe": "mcq",
+   "subtopik": "tsh-ft4-ft3-tiroglobulin",
+   "stem": "Untuk menentukan adanya kelainan fungsi tiroid maka dilakukan pemeriksaan..",
+   "opsi": {
+    "A": "fT4",
+    "B": "TSH",
+    "C": "TRAb",
+    "D": "TSH dan fT4",
+    "E": "Thyroglobulin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kombinasi pemeriksaan TSH (paling sensitif) dan fT4 merupakan panel skrining standar untuk menentukan status dan jenis kelainan fungsi tiroid (primer maupun sekunder).",
+    "opsi": {}
+   },
+   "tautanBagian": "tiroid#tsh-ft4-ft3-tiroglobulin",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "tiroid-385",
+   "bab": "tiroid",
+   "nomorAsli": 385,
+   "tipe": "mcq",
+   "subtopik": "graves-paratiroid-tulang",
+   "stem": "Pada peningkatan bone formation terjadi peningkatan",
+   "opsi": {
+    "A": "N-telopeptide urine",
+    "B": "Vitamin D",
+    "C": "Osteocalcin",
+    "D": "Hormon paratiroid",
+    "E": "Piridinolin urine"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Osteocalcin (bersama ALP tulang dan P1NP) disintesis oleh osteoblas sehingga merupakan penanda biokimia pembentukan tulang (bone formation), sedangkan N-telopeptide dan piridinolin urin adalah penanda resorpsi tulang.",
+    "opsi": {}
+   },
+   "tautanBagian": "tiroid#graves-paratiroid-tulang",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 7,
+  "bertanda": 0,
+  "tanpaPilihan": 0
+ }
+}
