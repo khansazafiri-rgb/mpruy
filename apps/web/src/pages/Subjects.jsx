@@ -5,6 +5,7 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Illustration from '@/components/Illustration';
 import CampusMaterials from '@/components/CampusMaterials';
+import CatatanPaEntry from '@/features/catatan-pa/Entry';
 import { Alert, EmptyState, PageLoader, ProgressBar } from '@/components/ui';
 import { toneClass } from '@/lib/tone';
 import { useApi } from '@/lib/useApi';
@@ -36,6 +37,7 @@ export default function Subjects() {
         </label>
       </header>
       <Alert>{error?.message}</Alert>
+      <CatatanPaEntry />
       <CampusMaterials />
       {loading ? <PageLoader /> : <>
         <div className="flex flex-wrap items-center justify-between gap-3">

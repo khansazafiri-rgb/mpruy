@@ -1,0 +1,33 @@
+# Catatan Patologi Anatomi (akses eksklusif FK Universitas Airlangga)
+
+Catatan interaktif 24 bab + latihan soal + praktikum P2–P6. **Hanya** akun yang terhubung ke record kampus resmi
+"FK Universitas Airlangga" (atau admin) yang bisa membuka; ini terpisah dari soal unggahan mahasiswa lain.
+
+## Akses (diputuskan di server)
+- Setiap endpoint `/api/medcoel/catatan-pa/*` memeriksa `users.campus` pada setiap permintaan (`pb_hooks/lib/catatanPa.js`, logika murni di `catatanPaCore.js`).
+- Ditolak (403): kampus lain, akun tanpa kampus, kampus "tulis sendiri" (`campusOther`), kampus yang belum diverifikasi admin, dan FIKKIA UNAIR (record berbeda).
+- Daftar kampus yang berhak bisa diganti lewat env `MEDCOEL_PA_CAMPUSES` (dipisah koma; bawaan `FK Universitas Airlangga`).
+- Data **tidak** ada di folder publik web. Gambar dilayani lewat `/api/medcoel/catatan-pa/aset/<path>` dengan pemeriksaan yang sama (web mengambilnya dengan header Authorization lalu memasangnya sebagai blob).
+
+## Data
+- Sumber: `apps/pocketbase/content/catatan-pa/` (paket dari branch `data-catatan-pa`, tidak diubah). Skema: `README_DATA.md` di folder itu.
+- Soal tidak dimasukkan ke bank soal umum; dilayani endpoint eksklusif ini.
+- Progres per akun di koleksi `catatan_pa_progress` (migrasi `1800003400`), cadangan localStorage.
+
+## Web
+- `apps/web/src/features/catatan-pa/` (dimuat lazy lewat satu rute `/catatan-pa/*`), gaya `src/styles/catatan-pa.css`.
+- Pintu masuk: kartu "Akses eksklusif FK Universitas Airlangga" di halaman Mata kuliah (hanya tampil bila server mengizinkan).
+- Mode gelap: MEDCOEL belum punya mode gelap global, jadi token gelap dipasang hanya selama halaman ini terbuka (Otomatis/Terang/Gelap).
+
+## Menjalankan
+```bash
+cd apps/pocketbase && bash scripts/download-pocketbase.sh
+./pocketbase migrate up --dir=./pb_data --migrationsDir=./pb_migrations --hooksDir=./pb_hooks
+MEDCOEL_DEV_MODE=1 ./pocketbase serve --http=127.0.0.1:8090 --dir=./pb_data --migrationsDir=./pb_migrations --hooksDir=./pb_hooks --hooksWatch=false
+npm run dev --prefix apps/web   # http://127.0.0.1:3000, lalu masuk dengan akun FK Universitas Airlangga
+```
+
+## Tes
+- `npm test --prefix apps/pocketbase`: logika akses/path/progres + keutuhan paket data (gambar, token, visual, soal, praktikum).
+- `npm run test:catatan-pa --prefix apps/pocketbase`: HTTP ke PocketBase lokal (akses 401/403/200 di semua endpoint, path gambar, progres).
+- `npm test --prefix apps/web`: pengurai markdown/token/glosarium (`paMarkup.test.mjs`).
