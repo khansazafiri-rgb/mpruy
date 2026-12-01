@@ -3,6 +3,7 @@ import clsx from 'clsx';
 import { ArrowLeft, ArrowRight, Check, ListTree } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
+import MascotTip from '@/components/MascotTip';
 import { ErrorState, Modal, PageLoader, ProgressBar, Segmented } from '@/components/ui';
 import { CekDiri, DataTable, Figure, Kotak, PartCards, Rantai, Rich } from './Blocks';
 import { useProgress, usePaChapter, usePaIndex } from './paApi';
@@ -159,7 +160,7 @@ export default function ChapterPage() {
                   </div>
                   <div className="pa-part-chips">
                     <span className={clsx('chip', em.chip)} title={`${n} soal latihan di bagian ini`}><span aria-hidden>{em.emoji}</span> {em.label}</span>
-                    <span className="meta">{n} soal</span>
+                    {n > 0 ? <Link to={`/catatan-pa/soal?bab=${bab.id}&bagian=${p.id}`} className="pa-link pa-practice">Latihan {n} soal <ArrowRight size={14} aria-hidden /></Link> : <span className="meta">0 soal</span>}
                   </div>
                 </header>
                 {p.pemicu && depth !== 'ringkas' && <p className="pa-pemicu">{p.pemicu}</p>}
@@ -175,6 +176,15 @@ export default function ChapterPage() {
               </section>
             );
           })}
+          <section className="pa-end" aria-label="Langkah berikutnya">
+            {done === parts.length
+              ? <MascotTip mascot="nilo" mood="cheer" size={72}>Semua bagian bab ini sudah kamu pahami. Mantap! Kunci ingatanmu dengan latihan soal dan flashcard.</MascotTip>
+              : <MascotTip mascot="kila" mood="happy" size={72}>Sudah selesai membaca? Uji pemahamanmu dengan latihan soal bab ini, pembahasannya muncul per soal.</MascotTip>}
+            <div className="pa-soal-actions">
+              <Link to={`/catatan-pa/soal?bab=${bab.id}`} className="btn-primary">Latihan soal bab ini</Link>
+              {parts.some((p) => (p.flashcard || []).length) && <Link to={`/catatan-pa/flashcard/${bab.id}`} className="btn-secondary">Flashcard bab ini</Link>}
+            </div>
+          </section>
           <nav className="pa-pager" aria-label="Bab lain">
             {prev ? <Link to={`/catatan-pa/bab/${prev.id}`} className="card-link"><span className="meta">Sebelumnya</span><b>{prev.judul}</b></Link> : <span />}
             {next ? <Link to={`/catatan-pa/bab/${next.id}`} className="card-link is-next"><span className="meta">Berikutnya</span><b>{next.judul}</b></Link> : <span />}

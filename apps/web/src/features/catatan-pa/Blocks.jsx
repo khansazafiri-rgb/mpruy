@@ -3,6 +3,7 @@ import clsx from 'clsx';
 import { Eye, EyeOff, Info, Minus, Plus, RotateCcw, ZoomIn } from 'lucide-react';
 import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import FlashcardDeck from '@/components/FlashcardDeck';
+import MascotTip from '@/components/MascotTip';
 import { Modal } from '@/components/ui';
 import { PaImage } from './paApi';
 import { blocks, inline, KOTAK } from './paMarkup';
@@ -76,11 +77,11 @@ export function Rich({ text, glos, inlineOnly = false, className }) {
 }
 
 // ---- Gambar dengan caption, "Yang perlu kamu lihat", dan zoom ----
-export function Figure({ bab, id, meta, size, glos }) {
+export function Figure({ bab, id, meta, size, glos, src }) {
   const [open, setOpen] = useState(false);
   const [zoom, setZoom] = useState(1);
   if (!meta) return null;
-  const path = `${bab}/${id}.webp`;
+  const path = src || `${bab}/${id}.webp`;
   const w = size?.w;
   const h = size?.h;
   return (
@@ -230,7 +231,7 @@ export function PartCards({ bab, part }) {
           <FlashcardDeck cards={cards} chapterKey={`pa.${bab}.${part.id}`}
             finish={({ restart, total }) => (
               <div className="card-quiet p-4 text-center">
-                <p className="font-semibold">Semua {total} kartu sudah hafal 🎉</p>
+                <MascotTip mascot="kila" mood="cheer" size={64} layout="stack">Semua {total} kartu sudah hafal. Hebat!</MascotTip>
                 <button type="button" className="btn-secondary btn-sm mt-3" onClick={restart}><RotateCcw size={15} aria-hidden /> Ulangi</button>
               </div>
             )} />

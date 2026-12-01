@@ -17,7 +17,14 @@ Catatan interaktif 24 bab + latihan soal + praktikum P2–P6. **Hanya** akun yan
 ## Web
 - `apps/web/src/features/catatan-pa/` (dimuat lazy lewat satu rute `/catatan-pa/*`), gaya `src/styles/catatan-pa.css`.
 - Pintu masuk: menu **Kampusmu** > "Akses eksklusif kampusmu" > Catatan Patologi Anatomi (hanya tampil bila server mengizinkan), terpisah dari kiriman mahasiswa lain.
-- Mode gelap: MEDCOEL belum punya mode gelap global, jadi token gelap dipasang hanya selama halaman ini terbuka (Otomatis/Terang/Gelap).
+
+## Fitur
+- **Bab**: 24 bab, tiga kedalaman baca, chip 🔴🟡🟢, "sudah paham", gambar + zoom, tabel, kotak, rantai, cek diri, 7 jenis visual interaktif, tooltip glosarium.
+- **Latihan soal** (`/catatan-pa/soal`): 460 soal (436 bab + 24 Farmakologi), filter bab dan bagian, kunci + pembahasan (termasuk penjelasan per opsi), penanda soal salah, mode "Salah" (review) lintas bab, lencana kunci (#118 dan #308 diberi peringatan), tautan "Lihat bagian terkait". Soal tidak masuk bank soal umum.
+- **Flashcard** (`/catatan-pa/flashcard`): per bab dan per bagian (`FlashcardDeck` MEDCOEL).
+- **Praktikum** P2–P6 (`/catatan-pa/praktikum`): kartu lesi dengan 5 tab, foto + zoom, slider normal vs patologis, dan Spot Test (foto tanpa nama + 3 petunjuk bertahap).
+- **Pencarian** (`/catatan-pa/cari`): bab, bagian, glosarium, dan lesi; indeks ringkas dari server (`cari-indeks`).
+- Maskot MEDCOEL (Kori, Kila, Nilo) memakai `MascotTip` sehingga ikut pengaturan admin "tampilkan maskot".
 
 ## Menjalankan
 ```bash
@@ -30,4 +37,4 @@ npm run dev --prefix apps/web   # http://127.0.0.1:3000, lalu masuk dengan akun 
 ## Tes
 - `npm test --prefix apps/pocketbase`: logika akses/path/progres + keutuhan paket data (gambar, token, visual, soal, praktikum).
 - `npm run test:catatan-pa --prefix apps/pocketbase`: HTTP ke PocketBase lokal (akses 401/403/200 di semua endpoint, path gambar, progres).
-- `npm test --prefix apps/web`: pengurai markdown/token/glosarium (`paMarkup.test.mjs`).
+- `npm test --prefix apps/web`: pengurai markdown/token/glosarium (`paMarkup.test.mjs`), logika Latihan soal (`paSoal.test.mjs`), dan pencarian (`paSearch.test.mjs`).

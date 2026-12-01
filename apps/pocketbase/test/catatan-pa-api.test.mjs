@@ -42,7 +42,7 @@ await step('tanpa login ditolak (401)', async () => { await call('GET', api('aks
 await step('mahasiswa FK Universitas Airlangga boleh', async () => { assert.equal((await call('GET', api('akses'), undefined, U.token)).ok, true); });
 await step('admin boleh (untuk QC)', async () => { await call('GET', api('akses'), undefined, A.token); });
 await step('kampus lain, tanpa kampus, dan "tulis sendiri" ditolak (403) di SEMUA endpoint', async () => {
-  const paths = ['akses', 'index', 'bab/inflammation', 'soal/inflammation', 'soal/farmakologi', 'praktikum/p2', 'progres', 'aset/inflammation/s5.webp'];
+  const paths = ['akses', 'index', 'cari-indeks', 'bab/inflammation', 'soal/inflammation', 'soal/farmakologi', 'praktikum/p2', 'progres', 'aset/inflammation/s5.webp'];
   for (const who of [O, N, T]) for (const p of paths) await call('GET', api(p), undefined, who.token, 403);
   await call('PUT', api('progres'), { kedalaman: 'ringkas' }, O.token, 403);
   if (fikkia) {
@@ -56,10 +56,17 @@ await step('index: 24 bab berurutan + farmakologi + 5 praktikum', async () => {
   assert.deepEqual(d.bab.map((b) => b.no), Array.from({ length: 24 }, (_, i) => i + 1));
   assert.equal(d.bab.reduce((s, b) => s + b.jumlahSoal, 0) + d.farmakologi.jumlahSoal, 460); // 436 soal bab + 24 farmakologi
   assert.equal(d.farmakologi.jumlahSoal, 24);
+  assert.equal(d.bab.reduce((n, b) => n + b.soalIds.length, 0) + d.farmakologi.soalIds.length, 460); // pemetaan id -> bab untuk 'review yang salah'
   assert.equal(d.praktikum.length, 5);
   const inf = d.bab.find((b) => b.id === 'inflammation');
   assert.equal(inf.bagian.length, 11);
   for (const b of inf.bagian) assert.ok(['sering', 'penting', 'dasar'].includes(b.penekanan));
+});
+await step('indeks pencarian: 24 bab, glosarium, 32 lesi praktikum', async () => {
+  const d = await call('GET', api('cari-indeks'), undefined, U.token);
+  assert.equal(d.bab.length, 24); assert.ok(d.glosarium.length > 200); assert.equal(d.lesi.length, 32);
+  assert.ok(d.bab.every((b) => b.bagian.length >= 3));
+  assert.ok(JSON.stringify(d).length < 600000, 'indeks tetap ringan');
 });
 await step('bab: bagian, gambar+ukuran, glosarium, visual dimuat', async () => {
   const d = await call('GET', api('bab/inflammation'), undefined, U.token);
@@ -76,6 +83,13 @@ await step('soal dan praktikum', async () => {
   assert.equal((await call('GET', api('soal/farmakologi'), undefined, U.token)).jumlah, 24);
   assert.ok((await call('GET', api('praktikum/p2'), undefined, U.token)).lesi.length > 3);
   await call('GET', api('praktikum/p9'), undefined, U.token, 404);
+});
+await step('gambar praktikum dan soal dilayani untuk akun berhak', async () => {
+  const p = await call('GET', api('praktikum/p2'), undefined, U.token);
+  const foto = p.lesi[0].spot.gambar.replace(/^assets\//, '');
+  const r = await raw('GET', api('aset/' + foto), undefined, U.token); assert.equal(r.status, 200); assert.equal(r.headers.get('content-type'), 'image/webp'); checks++;
+  const r2 = await raw('GET', api('aset/soal/q015.webp'), undefined, U.token); assert.equal(r2.status, 200); checks++;
+  await call('GET', api('aset/' + foto), undefined, O.token, 403);
 });
 await step('gambar dilayani hanya dengan login berhak, path dibatasi', async () => {
   const r = await raw('GET', api(`aset/inflammation/${img}.webp`), undefined, U.token);

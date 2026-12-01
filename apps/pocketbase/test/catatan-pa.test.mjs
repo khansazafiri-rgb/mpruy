@@ -94,6 +94,28 @@ for (const d of dirs) {
   });
 }
 
+test('paket: id soal unik dan aman dipakai sebagai kunci progres', () => {
+  const seen = new Set(); const bad = [];
+  for (const f of readdirSync(BASE + 'content/soal').filter((x) => /^\d\d-.*\.json$/.test(x))) for (const q of J(`content/soal/${f}`).soal) {
+    if (seen.has(q.id)) bad.push(`dobel ${q.id}`); seen.add(q.id);
+    if (!/^[a-z0-9-]{1,64}$/.test(q.id)) bad.push(`id tidak valid ${q.id}`);
+    if (Object.keys(q.opsi).join('') !== 'ABCDE') bad.push(`opsi ${q.id}`);
+  }
+  assert.equal(seen.size, 460); assert.deepEqual(bad, []);
+});
+
+test('paket: semua jalur gambar praktikum dan soal lolos penjaga path server', () => {
+  const bad = [];
+  const chk = (ref, where) => { const rel = String(ref).replace(/^assets\//, ''); if (core.safeAsset(rel) !== rel) bad.push(`${where}: ${ref}`); };
+  for (const n of ['p2', 'p3', 'p4', 'p5', 'p6']) for (const l of J(`content/praktikum-${n}.json`).lesi) {
+    for (const g of l.gambar || []) chk(g.file, `${n}/${l.id}/gambar`);
+    if (l.pembanding) { chk(l.pembanding.normal, `${n}/${l.id}/normal`); chk(l.pembanding.patologis, `${n}/${l.id}/patologis`); }
+    if (l.spot) chk(l.spot.gambar, `${n}/${l.id}/spot`);
+  }
+  for (const f of readdirSync(BASE + 'content/soal').filter((x) => /^\d\d-.*\.json$/.test(x))) for (const q of J(`content/soal/${f}`).soal) if (q.gambar) chk(q.gambar, q.id);
+  assert.deepEqual(bad, []);
+});
+
 test('paket: praktikum P2-P6, foto ada, spot test lengkap', () => {
   for (const n of ['p2', 'p3', 'p4', 'p5', 'p6']) {
     const p = J(`content/praktikum-${n}.json`);
