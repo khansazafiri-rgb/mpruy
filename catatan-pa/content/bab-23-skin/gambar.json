@@ -1,0 +1,142 @@
+{
+ "s8": {
+  "slide": 8,
+  "clip": null,
+  "alt": "Tiga tipe klasik nevus melanositik: junctional, compound, dan dermal nevus",
+  "caption": "Tiga tipe klasik nevus melanositik: junctional, compound, dan dermal nevus",
+  "lihat": "Nevus jinak memiliki batas tegas dan maturasi sel melanosit ke arah dermis."
+ },
+ "s12": {
+  "slide": 12,
+  "clip": null,
+  "alt": "Melanoma maligna: tanda klinis ABCD (asimetri, tepi ireguler, warna beragam, diameter >6 mm)",
+  "caption": "Melanoma maligna: tanda klinis ABCD (asimetri, tepi ireguler, warna beragam, diameter >6 mm)",
+  "lihat": "Perubahan warna, ukuran, atau bentuk tahi lalat adalah alarm utama melanoma."
+ },
+ "s13": {
+  "slide": 13,
+  "clip": null,
+  "alt": "Fase pertumbuhan horizontal (radial growth phase) melanoma: sel tumor menyebar mendatar di epidermis",
+  "caption": "Fase pertumbuhan horizontal (radial growth phase) melanoma: sel tumor menyebar mendatar di epidermis",
+  "lihat": "Fase ini belum memiliki kapasitas metastasis jauh."
+ },
+ "s14": {
+  "slide": 14,
+  "clip": null,
+  "alt": "Fase pertumbuhan vertikal (vertical growth phase) melanoma: invasi ke dermis dalam sebagai nodul ekspansil",
+  "caption": "Fase pertumbuhan vertikal (vertical growth phase) melanoma: invasi ke dermis dalam sebagai nodul ekspansil",
+  "lihat": "Munculnya klon vertikal menandai dimulainya potensi metastasis melanoma."
+ },
+ "s21": {
+  "slide": 21,
+  "clip": null,
+  "alt": "Seborrheic keratosis (atas, kista keratin / horn cysts) dan Actinic keratosis (bawah, atipia lapisan basal)",
+  "caption": "Seborrheic keratosis (atas, kista keratin / horn cysts) dan Actinic keratosis (bawah, atipia lapisan basal)",
+  "lihat": "Seborrheic keratosis bersifat jinak dan tampak menempel di atas permukaan epidermis."
+ },
+ "s22": {
+  "slide": 22,
+  "clip": null,
+  "alt": "Squamous Cell Carcinoma (SCC): proliferasi sel skuamosa anaplastik menginvasi dermis",
+  "caption": "Squamous Cell Carcinoma (SCC): proliferasi sel skuamosa anaplastik menginvasi dermis",
+  "lihat": "Berbeda dari Bowen's disease (in situ) yang masih di atas membran basalis, SCC invasif menembus dermis dan membentuk keratin pearl."
+ },
+ "s25": {
+  "slide": 25,
+  "clip": null,
+  "alt": "Basal Cell Carcinoma (BCC): sarang sel basofilik dengan palisading inti di tepi dan celah retraksi stroma",
+  "caption": "Basal Cell Carcinoma (BCC): sarang sel basofilik dengan palisading inti di tepi dan celah retraksi stroma",
+  "lihat": "Palisading perifer + retraction cleft adalah ciri patognomonik BCC."
+ },
+ "s26": {
+  "slide": 26,
+  "clip": null,
+  "alt": "Tumor dermis: (1) Dermatofibroma dan (2) Dermatofibrosarcoma protuberans (DFSP) berpola storiform",
+  "caption": "Tumor dermis: (1) Dermatofibroma dan (2) Dermatofibrosarcoma protuberans (DFSP) berpola storiform",
+  "lihat": "Dermatofibroma tersusun dari fibroblas dan histiosit jinak di dermis tengah."
+ },
+ "s31": {
+  "slide": 31,
+  "clip": null,
+  "alt": "Mycosis Fungoides / Sézary Syndrome: agregat limfosit T CD4+ berinti serebriformis di epidermis (Pautrier microabscesses)",
+  "caption": "Mycosis Fungoides / Sézary Syndrome: agregat limfosit T CD4+ berinti serebriformis di epidermis (Pautrier microabscesses)",
+  "lihat": "Dapat bermanifestasi sebagai eritroderma menyeluruh (sindrom Sézary)."
+ },
+ "s36": {
+  "slide": 36,
+  "clip": null,
+  "alt": "Veruka (kutil) akibat infeksi HPV: hiperplasia epidermis papilomatosa",
+  "caption": "Veruka (kutil) akibat infeksi HPV: hiperplasia epidermis papilomatosa",
+  "lihat": "Salah satu infeksi virus kulit tersering pada anak dan remaja."
+ },
+ "s37": {
+  "slide": 37,
+  "clip": null,
+  "alt": "Molluscum contagiosum (poxvirus): hiperplasia epidermis berbentuk cawan berisi badan inklusi besar (molluscum body)",
+  "caption": "Molluscum contagiosum (poxvirus): hiperplasia epidermis berbentuk cawan berisi badan inklusi besar (molluscum body)",
+  "lihat": "Badan inklusi sitoplasma eosinofilik besar adalah tanda patognomonik moluskum."
+ },
+ "s39": {
+  "slide": 39,
+  "clip": null,
+  "alt": "Impetigo bulosa: lepuh superfisial tepat di bawah stratum korneum (subcorneal blister) berisi neutrofil dan keratinosit degeneratif",
+  "caption": "Impetigo bulosa: lepuh superfisial tepat di bawah stratum korneum (subcorneal blister) berisi neutrofil dan keratinosit degeneratif",
+  "lihat": "Letak subkorneal membedakan impetigo bulosa dari pemfigus (intraepidermal) dan pemfigoid (subepidermal)."
+ },
+ "s47": {
+  "slide": 47,
+  "clip": null,
+  "alt": "Dermatitis kontak alergi akut: spongiosis (edema interseluler epidermis) membentuk vesikel intraepidermal",
+  "caption": "Dermatitis kontak alergi akut: spongiosis (edema interseluler epidermis) membentuk vesikel intraepidermal",
+  "lihat": "Spongiosis dan vesikel intraepidermal adalah tanda khas dermatitis ekzematosa akut."
+ },
+ "s48": {
+  "slide": 48,
+  "clip": null,
+  "alt": "Urtikaria: edema interstisial dermis superfisial dengan epidermis yang tampak normal",
+  "caption": "Urtikaria: edema interstisial dermis superfisial dengan epidermis yang tampak normal",
+  "lihat": "Bandingkan: eksim = edema epidermis (spongiosis); urtikaria = edema dermis dengan epidermis normal."
+ },
+ "s52": {
+  "slide": 52,
+  "clip": null,
+  "alt": "Psoriasis vulgaris: akantosis, pemanjangan rete ridges teratur, parakeratosis, dan Munro microabscesses",
+  "caption": "Psoriasis vulgaris: akantosis, pemanjangan rete ridges teratur, parakeratosis, dan Munro microabscesses",
+  "lihat": "Skuama perak pada klinis berasal dari parakeratosis luas di permukaan."
+ },
+ "s56": {
+  "slide": 56,
+  "clip": null,
+  "alt": "Lichen planus: infiltrat limfosit pita rapat sepanjang taut dermoepidermal (interface dermatitis) dan Civatte body",
+  "caption": "Lichen planus: infiltrat limfosit pita rapat sepanjang taut dermoepidermal (interface dermatitis) dan Civatte body",
+  "lihat": "Ingat 5P + Wickham stria + Civatte body."
+ },
+ "s59": {
+  "slide": 59,
+  "clip": null,
+  "alt": "Pemfigus vulgaris: lepuh intraepidermal dengan akantolisis (sel-sel skuamosa terlepas satu sama lain)",
+  "caption": "Pemfigus vulgaris: lepuh intraepidermal dengan akantolisis (sel-sel skuamosa terlepas satu sama lain)",
+  "lihat": "Bandingkan celah di dalam epidermis (pemfigus) dengan celah di bawah epidermis (pemfigoid)."
+ },
+ "s61": {
+  "slide": 61,
+  "clip": null,
+  "alt": "Pemfigoid bulosa: lepuh sub-epidermal non-akantolitik dengan atap epidermis utuh",
+  "caption": "Pemfigoid bulosa: lepuh sub-epidermal non-akantolitik dengan atap epidermis utuh",
+  "lihat": "Karena seluruh ketebalan epidermis menjadi atap lepuh, bula pemfigoid bulosa terasa tegang dan tidak mudah pecah."
+ },
+ "s63": {
+  "slide": 63,
+  "clip": null,
+  "alt": "Dermatitis herpetiformis: mikroabses neutrofil pada puncak papila dermis dan deposit granular IgA pada imunofluoresensi",
+  "caption": "Dermatitis herpetiformis: mikroabses neutrofil pada puncak papila dermis dan deposit granular IgA pada imunofluoresensi",
+  "lihat": "Berkaitan erat dengan penyakit celiac (sensitivitas gluten)."
+ },
+ "s69": {
+  "slide": 69,
+  "clip": null,
+  "alt": "Epidermolysis bullosa: lepuh kulit akibat trauma ringan sejak lahir dan gambaran histologisnya",
+  "caption": "Epidermolysis bullosa: lepuh kulit akibat trauma ringan sejak lahir dan gambaran histologisnya",
+  "lihat": "Diakibatkan mutasi protein struktural (keratin 5/14, laminin, atau kolagen tipe VII)."
+ }
+}

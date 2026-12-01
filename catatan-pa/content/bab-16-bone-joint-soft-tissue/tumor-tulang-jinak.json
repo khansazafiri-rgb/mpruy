@@ -1,0 +1,86 @@
+{
+ "id": "tumor-tulang-jinak",
+ "judul": "Tumor tulang jinak: osteoma, osteoid osteoma, osteokondroma, dan giant cell tumor",
+ "slides": [],
+ "soal": [
+  323,
+  324
+ ],
+ "pemicu": "Seorang mahasiswa berusia 20 tahun selalu terbangun tengah malam karena nyeri tumpul di tungkai kirinya, tetapi nyeri langsung lenyap setelah minum satu tablet aspirin. Lesi tulang apa yang punya ciri seunik ini?",
+ "dariNol": "Dalam patologi tulang, diagnosis tumor selalu membutuhkan **\"segitiga emas\"**: **usia pasien + lokasi anatomis pada tulang (epifisis / metafisis / diafisis, korteks / medula) + gambaran radiologi dan histologi**. Sebagian besar tumor tulang primer bersifat **jinak** dan jauh lebih sering daripada yang ganas.",
+ "standar": "### Osteoid osteoma (sangat sering diujikan!)\n- **Sifat**: **neoplasma pembentuk tulang jinak** berukuran kecil (**diameter <2 cm**), tersering mengenai remaja dan dewasa muda (usia 10–25 tahun), terutama di **korteks** tulang panjang ekstremitas bawah (femur proksimal, tibia).\n- **Gejala khas**: **nyeri tulang yang memburuk pada malam hari** (*nocturnal pain*) dan **sangat khas mereda dengan NSAID (aspirin)**. Penyebabnya adalah produksi **prostaglandin E2 (PGE2)** berlebih oleh sel osteoblas di dalam lesi!\n- **Radiologi & histologi**: pada CT-scan tampak lesi kortikal kecil berbatas tegas berupa **\"nidus\"** (inti radiolusen berisi trabekula osteoid anyaman yang dikelilingi osteoblas jinak dan stroma vaskular) yang dikelilingi zona tebal tulang sklerotik reaktif.\n### Tumor tulang jinak penting lainnya\n{{tabel:0}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Osteoid osteoma: jinak (<2 cm), dewasa muda, korteks tulang panjang, CT tampak \"nidus\" + sklerosis, nyeri malam hari mereda dengan NSAID (aspirin) karena PGE2 ↑.",
+  "Osteoblastoma (>2 cm, vertebra, tak mempan aspirin); Osteokondroma (jinak tersering, tudung kartilago); Giant cell tumor (epifisis, lokal agresif, soap-bubble)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal langsung menguji **osteoid osteoma**! **#323**: pria 20 tahun, nyeri tungkai memburuk malam hari, mereda dengan NSAID, CT-scan lesi kortikal kecil berbatas tegas berupa **\"nidus\"** → **Osteoid osteoma**. **#324**: sifat patologis dan terapi pereda nyeri khasnya → **Neoplasma jinak dan nyeri khas mereda dengan NSAID (aspirin)**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Ringkasan tumor tulang jinak utama (Robbins)",
+   "kolom": [
+    "Tumor",
+    "Asal & lokasi khas",
+    "Ciri klinis, radiologi, dan histologi"
+   ],
+   "baris": [
+    [
+     "**Osteoid osteoma**",
+     "Pembentuk tulang; korteks femur/tibia (<2 cm)",
+     "Usia muda (~20 thn); **nyeri malam hari mereda dengan NSAID (aspirin)**; gambaran CT **\"nidus\"** dikelilingi sklerosis"
+    ],
+    [
+     "**Osteoblastoma**",
+     "Pembentuk tulang; sering di arkus posterior vertebra (>2 cm)",
+     "Histologi mirip osteoid osteoma tetapi lebih besar (>2 cm) dan **nyeri tidak mereda dengan aspirin**"
+    ],
+    [
+     "**Osteoma**",
+     "Pembentuk tulang; tulang wajah & tengkorak (sinus paranasal)",
+     "Massa tulang matur keras, tumbuh lambat; dapat terkait sindrom Gardner"
+    ],
+    [
+     "**Osteokondroma (eksostosis)**",
+     "Pembentuk kartilago; metafisis tulang panjang sekitar lutut",
+     "**Tumor tulang jinak tersering**; tonjolan tulang bertangkai yang bersambung dengan medula tulang dan ditutupi tudung kartilago hialin"
+    ],
+    [
+     "**Enkondroma**",
+     "Pembentuk kartilago; medula tulang kecil tangan dan kaki",
+     "Nodul kartilago hialin jinak di dalam rongga medula"
+    ],
+    [
+     "**Giant cell tumor (osteoklastoma)**",
+     "Epifisis tulang panjang (sekitar lutut), dewasa 20–40 thn",
+     "**Jinak tetapi lokal agresif** (mudah kambuh); rontgen *soap-bubble appearance*; histologi banyak sel datia multinukleat mirip osteoklas di latar sel mononuklear"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa nyeri pada osteoid osteoma sangat khas mereda setelah minum aspirin atau NSAID?",
+   "jawab": "Karena sel tumor di dalam nidus memproduksi prostaglandin E2 (PGE2) secara berlebihan, dan NSAID/aspirin menghambat sintesis prostaglandin."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Gambaran CT-scan khas osteoid osteoma",
+   "belakang": "Lesi kortikal kecil (<2 cm) berbatas tegas berupa \"nidus\" radiolusen yang dikelilingi tulang sklerotik reaktif."
+  }
+ ],
+ "istilah": [
+  "osteoid-osteoma",
+  "osteokondroma"
+ ],
+ "tautan": [
+  "neoplasia"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

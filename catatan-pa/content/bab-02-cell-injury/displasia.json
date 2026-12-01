@@ -1,0 +1,35 @@
+{
+  "id": "displasia",
+  "judul": "Displasia: pertumbuhan yang melanggar aturan (bukan adaptasi)",
+  "slides": [36, 37],
+  "pemicu": "Metaplasia dan displasia kedengarannya mirip. Tapi satu adalah adaptasi yang ‘rapi’, satunya lagi ‘lampu kuning’ menuju kanker. Apa bedanya?",
+  "dariNol": "Kata *displasia* dibentuk dari **dis** (salah/sakit) + **plasia** (pertumbuhan): pertumbuhan yang ‘salah’. Jaringan normal tertata rapi: sel-selnya seragam dan tersusun berlapis dengan arah yang teratur, seperti barisan upacara. Pada displasia barisan itu menjadi kacau.",
+  "standar": "**Displasia tidak termasuk adaptasi!** Displasia adalah pertumbuhan yang **tidak mengikuti aturan normal**:\n\n- Hilangnya **keseragaman** sel-sel individual.\n- Hilangnya **orientasi/susunan** sel dalam jaringan.\n- Derajat: **ringan → sedang → berat**.\n- Pada fase awal, **masih mungkin kembali normal**.\n- Sering menjadi **pendahulu kanker**, contoh: **displasia serviks** (CIN).\n\n{{img:displasia}}\n\n{{kotak:0}}",
+  "ringkas": [
+    "Displasia ≠ adaptasi; pertumbuhan kacau: sel tak seragam, susunan hilang.",
+    "Derajat ringan–sedang–berat; fase awal bisa kembali normal.",
+    "Pendahulu kanker (mis. displasia serviks)."
+  ],
+  "rantai": [],
+  "kotak": [
+    {"jenis": "intuisi", "isi": "Metaplasia = **ganti seragam** dengan rapi (dari kolumnar ke skuamosa, semua tertata). Displasia = **barisan kacau**: sel besar-kecil, inti gelap, susunan acak. Karena itu displasia sudah mendekati kanker."}
+  ],
+  "tabel": [
+    {"judul": "Metaplasia vs displasia", "kolom": ["", "Metaplasia", "Displasia"], "baris": [
+      ["Termasuk adaptasi?", "Ya", "Tidak"],
+      ["Susunan sel", "Teratur (jenis sel dewasa lain)", "Kacau, sel tak seragam"],
+      ["Reversibel?", "Ya", "Bisa pada fase awal"],
+      ["Makna klinis", "Risiko kanker bila pemicu menetap", "Pendahulu kanker (pre-kanker)"]
+    ]}
+  ],
+  "cekDiri": [
+    {"tanya": "Mengapa displasia tidak dianggap adaptasi?", "jawab": "Karena pertumbuhannya melanggar aturan normal (sel tak seragam, susunan kacau) dan sering mengarah ke kanker, bukan menjaga kelangsungan hidup sel."}
+  ],
+  "flashcard": [
+    {"depan": "Displasia", "belakang": "Pertumbuhan tidak teratur: sel tak seragam, susunan hilang; bukan adaptasi; pendahulu kanker"},
+    {"depan": "Contoh displasia sebagai pendahulu kanker", "belakang": "Displasia serviks (CIN)"}
+  ],
+  "istilah": ["displasia", "metaplasia"],
+  "tautan": ["neoplasia", "exfoliative-cytology", "female-reproduction#serviks"],
+  "perluDicek": []
+}

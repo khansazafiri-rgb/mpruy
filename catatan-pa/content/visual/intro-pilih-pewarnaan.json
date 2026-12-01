@@ -1,0 +1,60 @@
+{
+ "id": "intro-pilih-pewarnaan",
+ "jenis": "pohon",
+ "judul": "Pemeriksaan apa yang dipilih? (bagian yang sering diujikan)",
+ "caption": "Latihan memasangkan kebutuhan klinis dengan pemeriksaan PA. Lima soal bab ini menguji pasangan-pasangan ini.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "",
+ "cek": [
+  "Imunohistokimia",
+  "Ziehl",
+  "PAS",
+  "potong beku"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Apa yang kamu butuhkan?",
+   "opsi": [
+    {
+     "t": "Hasil saat operasi masih berlangsung",
+     "ke": "fz"
+    },
+    {
+     "t": "Mencari bakteri tahan asam (Mycobacterium tuberculosis)",
+     "ke": "zn"
+    },
+    {
+     "t": "Mendeteksi dinding sel jamur / zat tertentu di jaringan",
+     "ke": "pas"
+    },
+    {
+     "t": "Menentukan jenis protein tumor untuk terapi hormonal/target",
+     "ke": "ihc"
+    }
+   ]
+  },
+  "fz": {
+   "hasil": "Frozen section (potong beku)",
+   "nada": "info",
+   "alasan": "Jaringan dibekukan lalu diiris cepat, sehingga hasil keluar saat operasi; dipakai untuk memutuskan langkah bedah."
+  },
+  "zn": {
+   "hasil": "Pewarnaan Acid-Fast (Ziehl-Neelsen)",
+   "nada": "info",
+   "alasan": "Dinding sel mikobakteri kaya lemak sehingga bertahan terhadap dekolorisasi asam; bakteri tampak merah."
+  },
+  "pas": {
+   "hasil": "Pewarnaan PAS",
+   "nada": "info",
+   "alasan": "PAS mewarnai karbohidrat kompleks, termasuk dinding sel jamur."
+  },
+  "ihc": {
+   "hasil": "Imunohistokimia (IHC)",
+   "nada": "info",
+   "alasan": "Antibodi spesifik mendeteksi protein pada sel tumor, misalnya reseptor hormon pada kanker payudara, untuk menentukan terapi."
+  }
+ }
+}

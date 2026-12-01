@@ -1,0 +1,59 @@
+{
+ "id": "env-logam",
+ "jenis": "banding",
+ "judul": "Logam berat yang sering diujikan",
+ "caption": "Cocokkan ‘sumber + gejala’ dengan logamnya. Bagian ini punya 7 soal.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Kolom kadmium dan beberapa rincian organ dari Robbins.",
+ "cek": [
+  "Methyl",
+  "Timbal",
+  "basophilic stippling",
+  "Arsenik"
+ ],
+ "baris": [
+  "Sumber khas",
+  "Gejala/organ khas",
+  "Penanda"
+ ],
+ "panel": [
+  {
+   "judul": "Metil merkuri",
+   "nada": "info",
+   "nilai": [
+    "Ikan besar (tuna, *swordfish*); pencemaran pesisir tambang",
+    "Ataksia, gangguan penglihatan, parestesia; pada bayi: ensefalopati dan *cerebral palsy*",
+    "Sasaran: sistem saraf"
+   ]
+  },
+  {
+   "judul": "Timbal (Pb)",
+   "nada": "bad",
+   "nilai": [
+    "Peleburan baterai, cat lama",
+    "Kolik perut, *wrist drop*, gangguan perkembangan anak",
+    "Anemia mikrositik hipokromik dengan **basophilic stippling**"
+   ]
+  },
+  {
+   "judul": "Arsenik (As)",
+   "nada": "warn",
+   "nilai": [
+    "Air sumur tercemar (mis. Bangladesh)",
+    "Kelainan kulit (hiperpigmentasi, penebalan telapak) dan kanker",
+    "Karsinogen"
+   ]
+  },
+  {
+   "judul": "Kadmium (Cd)",
+   "nada": "neutral",
+   "nilai": [
+    "Asap rokok, baterai, industri",
+    "Ginjal (tubulus), paru, tulang",
+    "Nefrotoksik"
+   ]
+  }
+ ]
+}

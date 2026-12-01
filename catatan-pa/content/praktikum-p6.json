@@ -1,0 +1,123 @@
+{
+  "id": "p6",
+  "judul": "P6: Mixed and Compound Neoplasm",
+  "sumber": "Sheet ‘Praktikum PA lesgo’, tab P6 (catatan teman, ‘by aurel’), dirapikan dan dilengkapi. Koreksi ejaan medis ditandai ✎.",
+  "pengantar": "Praktikum P6 membahas **neoplasma campuran (mixed) dan majemuk (compound)** yang memiliki lebih dari satu komponen jaringan: **fibroadenoma mamma** (epitel + stroma fibromiksoid), **pleomorphic adenoma** (epitel + mesenkimal miksoid/kondroid), **Wilms tumor** (trifasik: blastema + epitel + mesenkimal), dan **mature teratoma / kista dermoid** (jaringan matur dari 3 lapisan germinal).",
+  "lesi": [
+    {
+      "id": "fibroadenoma-mamma",
+      "nama": "Fibroadenoma Mamma (FAM)",
+      "organ": "Payudara (mamma)",
+      "kelompok": "Neoplasma campuran jinak (bifasik: epitel + stroma)",
+      "ciriKunci": "Nodul padat kenyal (rubbery) berkapsul mudah digerakkan; mikroskopis proliferasi stroma fibromiksoid dan kelenjar epitel berpola pericanalicular atau intracanalicular (celah/slit-like) tanpa anaplasia.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Tumor **jinak payudara tersering** (mixed tumor komponen epitel + stroma), puncak insidensi pada wanita muda usia **20-an hingga 30-an tahun** (lihat bab Breast Pathology bagian Stroma).",
+        "klinis": "- Benjolan payudara teraba (palpable mass), tegas, mudah digerakkan (mobile), tidak melekat pada jaringan sekitar.\n- Responsif hormon sehingga **biasanya membesar saat hamil**.",
+        "makro": "- Ukuran bervariasi dari <1 cm hingga sangat besar menggantikan sebagian besar payudara (**giant FAM**).\n- **Berbatas tegas, berkapsul**, tidak menempel jaringan sekitar, berbentuk bulat (spheric), konsistensi **padat kenyal (*rubbery*)**.\n- Permukaan potong berwarna **putih keabu-abuan** dengan **celah-celah sempit (slit-like spaces)**.",
+        "mikro": "- **Proliferasi epitel kelenjar** (inti bulat seragam, bentuk tubular/celah sempit) bersama **proliferasi stroma fibromiksoid** tanpa tanda anaplasia.\n- Dua pola susunan klasik: **pericanalicular pattern** {{ed:Ejaan sheet 'perianalicular' diperbaiki menjadi 'pericanalicular'.}} (stroma mengelilingi kelenjar bulat terbuka) dan **intracanalicular pattern** (stroma menekan kelenjar menjadi celah-celah pipih memanjang / slit-like).",
+        "normal": "Lobulus payudara normal tidak mengalami ekspansi stroma fibromiksoid berlebih yang membentuk nodul berkapsul."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p6/fibroadenoma-mamma-makro-1.webp", "jenis": "makro", "caption": "Makroskopis FAM (berlabel 'benign: encapsulated, batas jelas'): nodul bulat padat kenyal putih keabu-abuan.", "lihat": "Perhatikan batas nodul yang sangat halus tegas (berkapsul) dan tidak infiltratif."},
+        {"file": "assets/praktikum/p6/fibroadenoma-mamma-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran lemah: proliferasi stroma fibromiksoid bersama duktus/celah epitel.", "lihat": "Amati pita-pita epitel memanjang yang terjepit di antara stroma fibromiksoid pucat."},
+        {"file": "assets/praktikum/p6/fibroadenoma-mamma-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran sedang: celah-celah epitel sempit (slit-like) tanpa tanda anaplasia.", "lihat": "Perhatikan epitel duktus yang tetap rapi seragam meski tertekan oleh proliferasi stroma."},
+        {"file": "assets/praktikum/p6/fibroadenoma-mamma-mikro-3.webp", "jenis": "mikro", "caption": "Mikroskopis berlabel: menunjukkan stroma fibromiksoid, proliferasi kelenjar, dan pola intracanalicular (celah pipih).", "lihat": "Cocokkan label pola intracanalicular (celah panjang terjepit stroma) di tengah stroma pucat."}
+      ],
+      "pembeda": "Pembeda dengan **IDC mamma** (P4): FAM berkapsul, mobile, tanpa anaplasia; IDC tak berkapsul, melekat (peau d'orange), anaplastik, dan infiltratif.",
+      "spot": {
+        "gambar": "assets/praktikum/p6/fibroadenoma-mamma-mikro-3.webp",
+        "hintKlinis": "Wanita usia 20–30 tahun dengan benjolan payudara kenyal, mobile, membesar saat hamil.",
+        "hintMakro": "Nodul bulat kenyal (rubbery), berkapsul, putih-abu dengan slit-like spaces.",
+        "hintMikro": "Proliferasi epitel kelenjar dan stroma fibromiksoid (pola pericanalicular & intracanalicular) tanpa anaplasia.",
+        "penjelasan": "Kombinasi proliferasi stroma fibromiksoid dan epitel kelenjar membentuk celah sempit (intracanalicular) tanpa anaplasia adalah ciri khas fibroadenoma mamma."
+      },
+      "perluDicek": ["Perbaikan ejaan 'perianalicular' → 'pericanalicular'."]
+    },
+    {
+      "id": "pleomorphic-adenoma",
+      "nama": "Pleomorphic Adenoma (Benign Mixed Tumor)",
+      "organ": "Kelenjar saliva (60% di kelenjar parotis)",
+      "kelompok": "Neoplasma campuran jinak (bifasik: epitel + mesenkimal)",
+      "ciriKunci": "Tumor berkapsul dengan penonjolan seperti lidah (tongue-like protrusion); mikroskopis bifasik: epitel membentuk tubulus/duktus di tengah stroma mesenkimal miksoid dan pulau kartilago (kondroid).",
+      "tab": {
+        "deskripsi": "**Apa itu?** Tumor campuran **jinak** (benign mixed tumor) kelenjar saliva yang tersusun atas diferensiasi **epitelial dan mesenkimal** (lihat bab Gastrointestinal bagian Kelenjar saliva).\n\n- Sekitar **60% terletak di kelenjar parotis**.",
+        "klinis": "- Massa/pembengkakan teraba di **pipi atau leher** (area parotis).\n- Tumbuh lambat (slow-growing) dan mudah digerakkan (mobile); lebih sering pada **wanita usia >40 tahun**.",
+        "makro": "- Padat, **berkapsul**, namun khas memiliki **penonjolan seperti lidah (tongue-like protrusions)** menembus kapsul ke jaringan kelenjar sekitar (penyebab kekambuhan bila reseksi tidak bersih).\n- Permukaan potong **putih keabu-abuan miksoid** dengan area **kebiruan seperti tulang rawan (chondroid / cartilage-like)**.",
+        "mikro": "- Gambaran **bifasik** yang sangat khas:\n  1. **Komponen epitelial** (tampak lebih gelap): membentuk **struktur tubular/duktus**, lembaran, atau pita.\n  2. **Komponen mesenkimal** (tampak lebih pucat): latar belakang **jaringan miksoid longgar** dan **pulau-pulau kartilago (kondroid)** yang berdiferensiasi baik.\n- Umumnya **tidak ada displasia epitel** maupun tanda anaplasia.",
+        "normal": "Kelenjar parotis normal hanya berisi asini serosa dan duktus ekskretorius tanpa stroma miksoid maupun kartilago."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p6/pleomorphic-adenoma-makro-1.webp", "jenis": "makro", "caption": "Makroskopis pleomorphic adenoma: massa berkapsul berbatas tegas dengan permukaan potong putih-abu miksoid dan area translusen kondroid.", "lihat": "Perhatikan area putih keabu-abuan mengilap (miksoid/kondroid) pada permukaan potong."},
+        {"file": "assets/praktikum/p6/pleomorphic-adenoma-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran lemah: kapsul fibrosa di sisi kiri dan massa tumor bifasik dengan tubulus epitel di sisi kanan.", "lihat": "Bedakan kapsul di tepi dari kelompok tubulus epitel dan stroma pucat di dalam massa tumor."},
+        {"file": "assets/praktikum/p6/pleomorphic-adenoma-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran kuat: komponen epitel gelap membentuk tubulus/untaian bercampur komponen mesenkimal miksoid-kondroid yang pucat.", "lihat": "Perhatikan kontras komponen epitel gelap dan latar belakang miksoid/kartilago pucat (bifasik)."}
+      ],
+      "pembeda": "Pembeda dengan **Wilms tumor**: pleomorphic adenoma bersifat **jinak** (bifasik: epitel + miksoid/kartilago di kelenjar saliva dewasa), sedangkan Wilms tumor **ganas** dan **trifasik** (ditambah komponen blastema) pada ginjal anak.",
+      "spot": {
+        "gambar": "assets/praktikum/p6/pleomorphic-adenoma-mikro-2.webp",
+        "hintKlinis": "Wanita >40 tahun dengan benjolan pipi/parotis tumbuh lambat dan mobile.",
+        "hintMakro": "Berkapsul dengan tongue-like protrusions, permukaan potong putih-abu miksoid dan biru kondroid.",
+        "hintMikro": "Gambaran bifasik: tubulus epitel gelap di tengah latar belakang miksoid longgar dan pulau kartilago.",
+        "penjelasan": "Gambaran bifasik epitel tubular gelap yang menyatu dengan stroma miksoid-kondroid pucat tanpa anaplasia adalah ciri khas pleomorphic adenoma."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "wilms-tumor",
+      "nama": "Wilms Tumor (Nefroblastoma)",
+      "organ": "Ginjal (anak-anak)",
+      "kelompok": "Neoplasma embrional ganas (trifasik)",
+      "ciriKunci": "Gambaran trifasik klasik: (1) blastema tak berdiferensiasi (lembaran sel biru kecil hiperkromatik), (2) epitel (tubulus & glomerulus abortif), dan (3) stroma mesenkimal (fibrositik/miksoid/otot).",
+      "tab": {
+        "deskripsi": "**Apa itu?** Tumor ginjal primer **ganas** tersering pada masa kanak-kanak (**nefroblastoma**); dapat mengenai satu atau kedua ginjal (lihat bab Genetic & Pediatric bagian Wilms dan bab Kidney).",
+        "klinis": "- **Massa abdomen berukuran besar** pada anak.\n- Hematuria, kadang obstruksi usus, nyeri setelah trauma ringan, hipertensi, dan dapat bermetastasis ke **paru**.",
+        "makro": "- Massa besar **padat** (dapat disertai pembentukan kista), konsistensi **lunak**, warna **cokelat muda (tan) hingga abu-abu**, sering disertai fokus **nekrosis atau perdarahan**; sisa parenkim ginjal normal terdesak di tepi.",
+        "mikro": "Khas memperlihatkan **3 komponen (trifasik)**:\n- **Blastema tak berdiferensiasi**: lembaran (sheets) sel-sel bulat-lonjong kecil dengan **inti hiperkromatik** dan **sitoplasma sangat tipis (scanty)**.\n- **Komponen epitelial**: membentuk **tubulus abortif** dan **glomerulus abortif**.\n- **Komponen mesenkimal**: stroma **fibrositik/miksoid** (kadang dengan diferensiasi otot polos atau otot lurik).",
+        "normal": "Parenkim ginjal normal memiliki glomerulus dan tubulus matur yang teratur tanpa lembaran sel blastema biru kecil."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p6/wilms-tumor-makro-1.webp", "jenis": "makro", "caption": "Makroskopis Wilms tumor berlabel: massa ginjal besar lunak berwarna tan-abu dengan area nekrosis/perdarahan; sisa ginjal normal terdesak di atas.", "lihat": "Perhatikan massa besar berbatas jelas yang mendesak sisa ginjal normal ke kutub atas."},
+        {"file": "assets/praktikum/p6/wilms-tumor-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran lemah: pulau-pulau padat sel blastema biru gelap dipisahkan stroma mesenkimal pucat.", "lihat": "Perhatikan kontras kelompok sel padat gelap (blastema) dan stroma jaringan ikat di sekitarnya."},
+        {"file": "assets/praktikum/p6/wilms-tumor-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran sedang: lembaran sel blastema bulat kecil hiperkromatik dengan diferensiasi tubulus.", "lihat": "Cari sel-sel biru kecil padat (blastema) yang mulai membentuk rongga-rongga tubulus kecil."},
+        {"file": "assets/praktikum/p6/wilms-tumor-mikro-3.webp", "jenis": "mikro", "caption": "Mikroskopis berlabel: menunjuk komponen blastema, stroma mesenkimal, dan tubulus abortif (lingkaran merah).", "lihat": "Cocokkan ketiga komponen trifasik: blastema padat, stroma mesenkimal, dan tubulus abortif."}
+      ],
+      "pembeda": "Pembeda dengan **pleomorphic adenoma**: Wilms tumor bersifat **ganas**, terjadi pada ginjal anak, dan memiliki komponen ketiga berupa **lembaran blastema biru kecil hiperkromatik** (trifasik).",
+      "spot": {
+        "gambar": "assets/praktikum/p6/wilms-tumor-mikro-3.webp",
+        "hintKlinis": "Anak dengan massa abdomen sangat besar, kadang disertai hematuria atau hipertensi.",
+        "hintMakro": "Massa ginjal besar lunak berwarna tan-abu dengan area nekrosis dan perdarahan.",
+        "hintMikro": "Trifasik: lembaran blastema hiperkromatik, tubulus/glomerulus abortif, dan stroma mesenkimal.",
+        "penjelasan": "Trias histologis blastema + epitel (tubulus/glomerulus abortif) + stroma mesenkimal adalah ciri patognomonik Wilms tumor (nefroblastoma)."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "mature-teratoma",
+      "nama": "Mature Teratoma (Kista Dermoid)",
+      "organ": "Ovarium",
+      "kelompok": "Neoplasma sel germinal jinak (majemuk / compound — 3 lapisan germinal)",
+      "ciriKunci": "Kista unilokular berisi sebum seperti mentega, rambut, dan gigi (dermal plaque); mikroskopis dinding epitel skuamosa + adneksa kulit serta jaringan matur dari 3 lapisan germinal (tulang, kartilago, tiroid, mukosa GI, saraf).",
+      "tab": {
+        "deskripsi": "**Apa itu?** Neoplasma **jinak** asal **sel germinal** yang berdiferensiasi menjadi jaringan **matur** dari **3 lapisan embrional: ektoderm, mesoderm, dan endoderm** (varian ganasnya adalah immature teratoma; lihat bab Female Reproduction bagian Ovarium).\n\n- Bila diferensiasi didominasi unsur ektoderm (kulit & adneksa) disebut **kista dermoid**.\n- **Penting**: mature teratoma = kista dermoid **≠ kista epidermoid** (kista epidermoid hanya berisi epitel skuamosa dan serpihan keratin tanpa adneksa kulit maupun lapisan germinal lain).",
+        "klinis": "- Paling sering ditemukan pada **wanita usia reproduktif** (massa ovarium unilateral/bilateral, berisiko torsio).",
+        "makro": "- Umumnya berupa **kista unilokular** (jarang solid) berdinding tipis/berkapsul.\n- Berisi **bahan sebum kekuningan seperti mentega** dan **gumpalan rambut**.\n- Permukaan dalam dinding halus dengan area menebal tempat tumbuh **gigi atau rambut** (**dermal plaque / Rokitansky protuberance**).",
+        "mikro": "- **Dinding kista** dilapisi **epitel skuamosa berlapis** dengan stroma jaringan ikat di bawahnya mengandung **adneksa kulit** (kelenjar sebasea, folikel rambut, kelenjar keringat, lemak) → ciri **kista dermoid**.\n- Dapat diidentifikasi pula struktur matur dari lapisan germinal lain: **tulang keras (hard bone)**, **kartilago**, jaringan tiroid, mukosa saluran cerna, bronkus, jaringan saraf, dan glia → **mature teratoma**.",
+        "normal": "Ovarium normal tidak mengandung epitel skuamosa beradneksa kulit, rambut, gigi, maupun jaringan tulang/kartilago."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p6/mature-teratoma-makro-1.webp", "jenis": "makro", "caption": "Makroskopis kista dermoid (berlabel 'hair follicle, lemak'): kista dibuka memperlihatkan gumpalan rambut dan bahan sebum kekuningan.", "lihat": "Perhatikan gumpalan rambut dan massa lemak/sebum seperti mentega di dalam rongga kista."},
+        {"file": "assets/praktikum/p6/mature-teratoma-makro-2.webp", "jenis": "makro", "caption": "Makroskopis kista dermoid berlabel: dinding kista berkapsul berisi sebum dan rambut (derivatif ektoderm, mesoderm, endoderm).", "lihat": "Amati kapsul luar yang licin dan isi rongga kista yang penuh rambut serta sebum."},
+        {"file": "assets/praktikum/p6/mature-teratoma-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis mature teratoma: tampak fragmen jaringan tulang keras (hard bone) berwarna ungu-merah gelap di tengah stroma.", "lihat": "Cari fokus keras berwarna gelap (hard bone) sebagai komponen mesodermal matur."},
+        {"file": "assets/praktikum/p6/mature-teratoma-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis kista dermoid: dinding dilapisi epitel skuamosa berlapis disertai adneksa kulit di bawahnya.", "lihat": "Perhatikan lapisan epitel skuamosa di tepi rongga kista dengan struktur kelenjar sebasea/adneksa di bawahnya."}
+      ],
+      "pembeda": "Pembeda dengan **kista epidermoid**: kista epidermoid hanya dilapisi epitel skuamosa berisi keratin tanpa adneksa kulit; **mature teratoma / kista dermoid** memiliki adneksa kulit (rambut, sebasea) dan jaringan dari lapisan germinal lain (tulang, kartilago, gigi).",
+      "spot": {
+        "gambar": "assets/praktikum/p6/mature-teratoma-makro-1.webp",
+        "hintKlinis": "Wanita usia reproduktif dengan massa kistik ovarium.",
+        "hintMakro": "Kista unilokular berdinding tipis berisi sebum seperti mentega, rambut, dan gigi.",
+        "hintMikro": "Epitel skuamosa + adneksa kulit (sebasea, folikel rambut) disertai tulang keras, kartilago, atau jaringan matur lain.",
+        "penjelasan": "Kista ovarium berisi sebum, rambut, dan jaringan matur dari 3 lapisan germinal (epitel skuamosa beradneksa, tulang, kartilago) adalah mature teratoma (kista dermoid)."
+      },
+      "perluDicek": []
+    }
+  ]
+}

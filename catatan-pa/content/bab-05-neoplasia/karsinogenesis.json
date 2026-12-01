@@ -1,0 +1,118 @@
+{
+ "id": "karsinogenesis",
+ "judul": "Karsinogenesis: gen-gen kanker",
+ "slides": [
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76
+ ],
+ "soal": [
+  169,
+  172,
+  173
+ ],
+ "pemicu": "Kenapa satu mutasi tidak cukup untuk menimbulkan kanker?",
+ "dariNol": "Kanker disebabkan **mutasi yang mengubah fungsi gen** manusia. **Empat kelompok gen utama**: **onkogen** (mendorong pertumbuhan), **gen supresor tumor** (menghambat pertumbuhan), **gen pengatur apoptosis**, dan **gen perbaikan DNA**.",
+ "standar": "{{tabel:0}}\n{{img:s71}}\n{{tabel:1}}\n{{img:s74}}\n**Karsinogenesis adalah proses bertahap (multistep)** di tingkat genetik dan fenotip: kanker adalah hasil **akumulasi banyak mutasi**.\n**Senescence replikatif** (⚠️ dari Robbins, tidak di slide): sel normal berhenti membelah setelah sejumlah pasase akibat pemendekan telomer; sel kanker menghindarinya (hallmark ‘abadi’). **Gen APC** (⚠️ Robbins) adalah gen supresor yang paling awal bermutasi pada jalur adenoma-karsinoma kolon.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Empat kelompok gen: onkogen, supresor, apoptosis, perbaikan DNA. Onkogen dominan, supresor resesif (butuh dua alel).",
+  "Lesi: mutasi titik, translokasi (t(8;14) MYC; BCR-ABL), delesi, amplifikasi (HER2)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Kelainan khas Burkitt = **translokasi t(8;14)** → **c-MYC**. Sel primer normal berhenti membelah setelah pasase tertentu = **senescence (penuaan replikatif)**. Gen supresor paling awal pada jalur adenoma-karsinoma kolon = **APC**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Gen kanker (slide 68-70)",
+   "kolom": [
+    "Gen",
+    "Fungsi normal",
+    "Saat berubah"
+   ],
+   "baris": [
+    [
+     "**Proto-onkogen → onkogen**",
+     "Gen seluler normal pendorong pertumbuhan",
+     "Mutasi → onkogen memicu pertumbuhan otonom; umumnya protein faktor transkripsi/pertumbuhan; **dominan** (satu alel cukup)"
+    ],
+    [
+     "**Gen supresor tumor** (RB, TP53)",
+     "Mencegah pertumbuhan tak terkendali",
+     "Mutasi → fenotipe transformasi muncul"
+    ],
+    [
+     "**Gen perbaikan DNA**",
+     "Memperbaiki kerusakan DNA",
+     "Cacat → mutasi menetap → transformasi neoplastik"
+    ],
+    [
+     "**Gen apoptosis**",
+     "Mengatur kematian sel",
+     "Sel menolak mati"
+    ]
+   ]
+  },
+  {
+   "judul": "Jenis lesi genetik (slide 73-75)",
+   "kolom": [
+    "Lesi",
+    "Contoh"
+   ],
+   "baris": [
+    [
+     "Mutasi titik",
+     "Proto-onkogen (RAS, EGFR); gen supresor (RB, TP53)"
+    ],
+    [
+     "Translokasi seimbang",
+     "**t(8;14) limfoma Burkitt** → ekspresi berlebih **MYC**; fusi gen: CML (BCR-ABL)"
+    ],
+    [
+     "Delesi",
+     "Lebih sering pada neoplasma non-hematopoietik; retinoblastoma (13q14)"
+    ],
+    [
+     "Amplifikasi gen",
+     "**HER2/neu (ERBB2)** pada ~20% kanker payudara → terapi anti-HER2"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa onkogen disebut ‘dominan’?",
+   "jawab": "Mutasi pada satu alel sudah cukup menimbulkan efek pro-onkogenik."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "t(8;14)",
+   "belakang": "Limfoma Burkitt: translokasi mengaktifkan MYC"
+  },
+  {
+   "depan": "Amplifikasi HER2/neu",
+   "belakang": "~20% kanker payudara; target terapi anti-HER2"
+  }
+ ],
+ "istilah": [
+  "onkogen",
+  "supresor"
+ ],
+ "tautan": [
+  "cell-injury#apoptosis",
+  "genetic-pediatric"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

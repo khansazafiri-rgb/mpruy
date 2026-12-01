@@ -1,0 +1,49 @@
+{
+ "id": "neo-jinak-ganas",
+ "jenis": "banding",
+ "judul": "Neoplasma jinak vs ganas",
+ "caption": "Tanda pasti keganasan adalah metastasis. Pada soal ‘ciri jinak KECUALI’, jawabannya biasanya menginvasi pembuluh darah.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Contoh jinak: lipoma, adenoma; ganas: karsinoma, sarkoma.",
+ "cek": [
+  "diferensiasi",
+  "metastasis",
+  "invasi",
+  "kapsul"
+ ],
+ "baris": [
+  "Diferensiasi",
+  "Pertumbuhan",
+  "Batas",
+  "Invasi",
+  "Metastasis"
+ ],
+ "panel": [
+  {
+   "judul": "Jinak",
+   "nada": "good",
+   "nilai": [
+    "Baik (mirip jaringan asal)",
+    "Lambat",
+    "Berkapsul, mudah digerakkan",
+    "Tidak menginvasi",
+    "Tidak ada"
+   ],
+   "hasil": "Contoh: lipoma, adenoma"
+  },
+  {
+   "judul": "Ganas",
+   "nada": "bad",
+   "nilai": [
+    "Buruk, bisa **anaplasia**",
+    "Cepat",
+    "Tidak berbatas tegas, infiltratif",
+    "**Menginvasi** jaringan dan pembuluh",
+    "**Ada**: tanda pasti keganasan"
+   ],
+   "hasil": "Contoh: karsinoma, sarkoma"
+  }
+ ]
+}

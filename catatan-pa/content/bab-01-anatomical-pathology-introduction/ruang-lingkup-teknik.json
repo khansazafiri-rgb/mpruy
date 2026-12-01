@@ -1,0 +1,107 @@
+{
+ "id": "ruang-lingkup-teknik",
+ "judul": "Ruang lingkup pemeriksaan PA: histopatologi, potong beku, pewarnaan khusus, dan IHC",
+ "slides": [
+  5
+ ],
+ "soal": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "pemicu": "Kapan dokter memilih potong beku di tengah operasi, kapan memakai imunohistokimia setelah operasi, dan pewarnaan khusus apa yang dipakai untuk melihat kuman TB atau jamur di bawah mikroskop?",
+ "dariNol": "Ruang lingkup pemeriksaan Patologi Anatomi (slide 5) terdiri dari **lima kelompok modalitas**: **Histopatologi** (parafin rutin, **potong beku / *frozen section***, dan **pewarnaan khusus**), **Sitologi** (eksfoliatif dan **FNAB**), **Imunohistokimia (IHC)**, **Uji molekuler**, dan **Mikroskop elektron**.",
+ "standar": "{{tabel:0}}\n{{kotak:0}}\n{{viz:intro-alur-spesimen}}\n{{viz:intro-pilih-pewarnaan}}\n",
+ "ringkas": [
+  "Frozen section = pemeriksaan intraoperatif cepat (saat operasi). Imunohistokimia = menentukan terapi hormonal/kemoterapi target (ER/PR/HER2) & klasifikasi tumor.",
+  "Pewarnaan khusus: Acid-Fast (Ziehl-Neelsen) untuk M. tuberculosis; Periodic Acid-Schiff (PAS) untuk dinding sel jamur dan glikogen."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Seluruh 5 soal bab ini (#1–#5)** menguji tabel di atas! Hafalkan lima pasangan pasti: **#1** (penentuan terapi hormonal & kemoterapi pascamastektomi kanker payudara → **Imunohistokimia**), **#2** (pemeriksaan patologi saat operasi ketika klinis/radiologi jinak tetapi FNAB ganas → **Frozen section / potong beku**), **#3 & #4** (pewarnaan khusus identifikasi *Mycobacterium tuberculosis* / limfadenitis TB → **Pewarnaan Acid-Fast / Ziehl-Neelsen**), dan **#5** (pewarnaan khusus mendeteksi **dinding sel jamur dan glikogen** → **Periodic Acid-Schiff / PAS**)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Modalitas pemeriksaan Patologi Anatomi dan kegunaan klinisnya (slide 5 + ⚠️ rincian dari soal #1–#5 / Robbins)",
+   "kolom": [
+    "Modalitas",
+    "Cara kerja / target",
+    "Kapan digunakan (klinis & ujian)"
+   ],
+   "baris": [
+    [
+     "**Histopatologi rutin (Parafin H&E)**",
+     "Jaringan difiksasi formalin, ditanam parafin, diwarnai Hematoxylin-Eosin",
+     "Standar emas diagnosis morfologi jaringan pascabiopsi/operasi"
+    ],
+    [
+     "**Potong beku (*Frozen section*)**",
+     "Jaringan segar dibekukan cepat dan dipotong saat operasi masih berlangsung (hasil ~15–30 menit)",
+     "**Pemeriksaan intraoperatif**: memastikan jinak vs ganas saat operasi (mis. klinis/radiologi jinak tetapi FNAB ganas) atau menilai batas sayatan bebas tumor"
+    ],
+    [
+     "**Pewarnaan khusus (*Special stainings*)**",
+     "Pewarnaan kimiawi selektif untuk mikroba atau komponen jaringan tertentu",
+     "***Acid-Fast* (Ziehl-Neelsen)**: identifikasi ***Mycobacterium tuberculosis*** (mis. limfadenitis TB). ***Periodic Acid-Schiff* (PAS)**: mendeteksi **dinding sel jamur dan glikogen**. Lainnya: Gram (bakteri), Oil Red O (lemak), Silver (jamur/retikulin)"
+    ],
+    [
+     "**Sitologi (Eksfoliatif & FNAB)**",
+     "Pemeriksaan sel lepas (Pap smear, sputum, urin, efusi) atau aspirasi jarum halus",
+     "Skrining dan diagnosis awal preoperatif yang cepat & minimal invasif"
+    ],
+    [
+     "**Imunohistokimia (IHC)**",
+     "Antibodi spesifik untuk mendeteksi antigen/protein penanda pada jaringan",
+     "Menentukan klasifikasi tumor, **prognosis, dan prediktif terapi** (mis. ER, PR, HER2 pada kanker payudara pascamastektomi untuk menentukan **terapi hormonal dan kemoterapi**)"
+    ],
+    [
+     "**Uji molekuler & Mikroskop elektron**",
+     "Analisis DNA/RNA/mutasi gen & ultrastruktur organel sel",
+     "Diagnosis mutasi target terapi dan kelainan ultrastruktural (mis. glomerulopati)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pasien kanker payudara pascamastektomi perlu pemeriksaan imunohistokimia sebelum memulai terapi hormonal?",
+   "jawab": "Karena imunohistokimia mendeteksi ekspresi reseptor (ER, PR, HER2) pada jaringan tumor untuk memprediksi apakah tumor akan merespons terapi hormonal atau terapi target."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Pewarnaan khusus untuk M. tuberculosis vs dinding sel jamur & glikogen",
+   "belakang": "M. tuberculosis: Acid-Fast (Ziehl-Neelsen). Dinding sel jamur & glikogen: Periodic Acid-Schiff (PAS)."
+  }
+ ],
+ "istilah": [
+  "frozen-section",
+  "imunohistokimia",
+  "ziehl-neelsen"
+ ],
+ "tautan": [
+  "breast#grading-prognosis-terapi",
+  "exfoliative-cytology",
+  "pathology-of-infection#tb"
+ ],
+ "perluDicek": [
+  "Rincian indikasi klinis IHC (soal #1), frozen section (soal #2), serta target pewarnaan Ziehl-Neelsen dan PAS (soal #3–#5) berasal dari soal tabulasi/Robbins; slide 5 K2 mencantumkan daftar modalitasnya."
+ ],
+ "visual": [
+  {
+   "id": "intro-alur-spesimen",
+   "tipe": "spec",
+   "file": "content/visual/intro-alur-spesimen.json"
+  },
+  {
+   "id": "intro-pilih-pewarnaan",
+   "tipe": "spec",
+   "file": "content/visual/intro-pilih-pewarnaan.json"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "liv-bilirubin",
+ "jenis": "alur",
+ "judul": "Perjalanan bilirubin dan di mana ikterus bisa terjadi",
+ "caption": "Ikterus (kuning) muncul bila ada hambatan di salah satu langkah. Ketuk kartu untuk melihat jenis ikterusnya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Urutan metabolisme bilirubin dari Robbins; bab membahas ikterus dan kolestasis.",
+ "cek": [
+  "bilirubin",
+  "kolestasis",
+  "hemolitik"
+ ],
+ "langkah": [
+  {
+   "t": "Eritrosit tua dihancurkan → bilirubin tak terkonjugasi",
+   "d": "Larut lemak, diangkut albumin di darah. **Prehepatik**: hemolisis berlebihan → bilirubin total naik, yang direk sedikit.",
+   "nada": "warn"
+  },
+  {
+   "t": "Hati mengambil dan mengkonjugasi bilirubin",
+   "d": "Menjadi bilirubin terkonjugasi (larut air). **Hepatik**: sel hati rusak sehingga langkah ini terganggu.",
+   "nada": "info"
+  },
+  {
+   "t": "Diekskresi ke empedu",
+   "d": "Lewat kanalikulus dan duktus. **Kolestasis**: aliran empedu terhambat, bilirubin direk dan ALP naik.",
+   "nada": "bad"
+  },
+  {
+   "t": "Di usus diubah menjadi pigmen tinja",
+   "d": "Memberi warna feses; sebagian kembali ke darah dan keluar lewat urin.",
+   "nada": "good"
+  }
+ ]
+}

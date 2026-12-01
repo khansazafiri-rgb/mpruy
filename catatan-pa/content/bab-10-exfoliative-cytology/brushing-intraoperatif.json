@@ -1,0 +1,48 @@
+{
+ "id": "brushing-intraoperatif",
+ "judul": "Bronchial brushing, bilasan peritoneum, dan sitologi intraoperatif",
+ "slides": [
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "soal": [
+  209
+ ],
+ "pemicu": "Ketika dokter paru menemukan massa di dalam bronkus saat bronkoskopi lalu menyikat permukaannya, termasuk teknik sitologi apa tindakan tersebut?",
+ "dariNol": "Selain Pap smear, sitologi abrasif banyak dipakai pada saluran napas dan rongga perut, serta dapat melengkapi potong beku saat operasi berlangsung:",
+ "standar": "- **Saluran napas bawah via bronkoskop serat optik (slide 26–27)**:\n  - ***Bronchial brushing*** (**sitologi eksfoliatif / abrasif**): menyikat langsung permukaan lesi endobronkial, dioleskan ke kaca objek lalu **segera difiksasi etanol 95%** (atau dibilas ke media cair).\n  - ***Bronchial washing***: membilas mukosa dengan 3–10 mL salin lalu diaspirasi.\n  - ***Bronchoalveolar lavage* (BAL)**: bronkoskop dimasukkan sejauh mungkin untuk membilas saluran napas distal dengan salin steril.\n- **Bilasan peritoneum (*Peritoneal washing*, slide 28)**: untuk *staging* keganasan ginekologi & non-ginekologi (pankreas, lambung), menyingkirkan kanker tersembunyi, dan evaluasi terapi (*second look*); memakai 50–200 mL salin steril + **heparin**.\n- **Sitologi intraoperatif (slide 29–30)**: melengkapi atau menggantikan *frozen section* lewat teknik ***touch preparation*** (tempel), ***scrape preparation*** (kerok), dan ***crush preparation*** (tekan).\n{{img:s27}}\n{{img:s29}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Bronchial brushing = sitologi eksfoliatif (abrasif) pada lesi endobronkial, fiksasi segera etanol 95%; BAL membilas saluran napas distal.",
+  "Peritoneal washing (50–200 mL salin + heparin) untuk staging kanker. Sitologi intraoperatif: touch, scrape, crush preparation."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#209**: penyikatan (*brushing*) permukaan massa endobronkial saat bronkoskopi untuk pemeriksaan mikroskopis sel → tergolong **Sitologi eksfoliatif (abrasif)** (bukan sitologi efusi, bukan FNAB, bukan potong beku)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan tiga teknik sitologi intraoperatif yang mendampingi potong beku!",
+   "jawab": "Touch preparation, scrape preparation, dan crush preparation."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Golongan metode pemeriksaan bronchial brushing pada massa endobronkial",
+   "belakang": "Sitologi eksfoliatif (abrasif)."
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "anatomical-pathology-introduction#ruang-lingkup-teknik",
+  "respiratory"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,25 @@
+{
+ "id": "exfoliative-cytology",
+ "no": 10,
+ "judul": "Exfoliative Cytology",
+ "judulId": "Sitologi Eksfoliatif, Abrasif, dan FNAB",
+ "sumberPpt": "K11_Exfoliative Cytology.pdf",
+ "kolomSoal": "Exfoliative Cytology",
+ "pembuka": {
+  "pertanyaan": "Mengapa sampel apusan Pap smear harus langsung dicelupkan ke etanol 95% dalam hitungan detik—sedangkan urin pagi pertama justru harus dihindari untuk sitologi urin?",
+  "jawabanDiBagian": "pap-smear"
+ },
+ "urutan": [
+  "eksfoliatif",
+  "pap-smear",
+  "brushing-intraoperatif",
+  "fnab"
+ ],
+ "slideTotal": 38,
+ "slideDilewati": {
+  "1": "judul",
+  "38": "penutup"
+ },
+ "peta": null,
+ "ppt": "K11_Exfoliative Cytology.pdf"
+}

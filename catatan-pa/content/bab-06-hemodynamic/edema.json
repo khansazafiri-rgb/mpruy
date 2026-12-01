@@ -1,0 +1,123 @@
+{
+ "id": "edema",
+ "judul": "Cairan tubuh dan edema",
+ "slides": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "soal": [
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95
+ ],
+ "pemicu": "Kaki bengkak pada gagal jantung, perut besar pada sirosis, lengan bengkak setelah mastektomi. Tiga penyakit berbeda, satu keluhan ‘bengkak’. Mengapa mekanismenya berbeda?",
+ "dariNol": "Air adalah sekitar **60% berat badan**: **40% cairan intrasel** dan **20% cairan ekstrasel** (15% **interstisial**, 5% **plasma darah**). **Edema** = bertambahnya cairan di **ruang interstisial**. **Dehidrasi** = keluaran cairan melebihi asupan sehingga cairan tubuh berkurang.",
+ "standar": "Di dinding kapiler, **tekanan hidrostatik** (mendorong cairan keluar) dan **tekanan osmotik koloid plasma/onkotik** (menahan cairan di dalam) normalnya seimbang. Bila tekanan hidrostatik naik atau tekanan onkotik turun, cairan menumpuk di luar pembuluh. Sebagian dibuang pembuluh limfe (ke duktus torasikus); bila kapasitas limfe terlampaui terjadilah edema.\n{{img:s5}}\n{{tabel:0}}\nEdema bisa berupa **transudat** (kaya air, protein rendah) atau **eksudat** (kaya protein; permeabilitas naik). **Anasarka** = edema berat generalisasi (jaringan subkutan dan rongga tubuh). **Edema subkutan** mengikuti gravitasi (*dependent edema*) dan menonjol di bagian bertekanan hidrostatik tinggi; pada gagal jantung kanan, disfungsi ginjal, atau sindrom nefrotik tampak sebagai **edema pitting** (periorbital pada nefrotik).\n{{kotak:0}}\n**Edema paru**: akibat gagal jantung kiri (juga gagal ginjal, ARDS, infeksi, reaksi hipersensitivitas). Paru **2-3× berat normal**, sayatan mengalir cairan berbusa (kadang bercampur darah); histologi: alveoli terisi cairan **merah muda homogen**. Pada kongesti kronik, kapiler pecah → fokus perdarahan kecil → makrofag penuh **hemosiderin** (**‘heart failure cells’**).\n**Edema otak** (ensefalitis, krisis hipertensi, sumbatan aliran vena, trauma, atau lokal di infark/abses/tumor): otak bengkak, sulkus menyempit, girus menggepeng menempel pada tengkorak.\n{{kotak:1}}\n{{viz:hem-edema}}\n",
+ "ringkas": [
+  "Edema: hidrostatik ↑, onkotik ↓, limfe tersumbat, retensi Na⁺, permeabilitas ↑.",
+  "Anasarka paling sering pada gagal jantung; limfedema pada pascamastektomi; edema paru 2-3× berat normal."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "intuisi",
+   "isi": "Mudah mengingat: **hidrostatik ↑** = cairan terdorong keluar (jantung gagal); **onkotik ↓** = ‘lem’ albumin berkurang sehingga cairan bocor (hati/ginjal); **limfe tersumbat** = saluran pembuangan macet (pascamastektomi); **Na⁺ + air tertahan** = ginjal menahan cairan."
+  },
+  {
+   "jenis": "ujian",
+   "isi": "Edema generalisata (anasarka) paling sering pada **gagal jantung kongestif**. **Edema lokal** terjadi pada obstruksi vena/limfe, radang; **malnutrisi berat** menyebabkan edema **generalisata** (bukan lokal). Penurunan tekanan onkotik: sindrom nefrotik, sirosis, malnutrisi, enteropati; **hipoperfusi ginjal** justru menyebabkan **retensi Na⁺/air**. Retensi Na⁺ dan air: garam berlebih + gagal ginjal, hipoperfusi ginjal, RAA ↑; **angiogenesis** termasuk penyebab permeabilitas naik, bukan retensi Na. Edema paru pada CHF = **tekanan hidrostatik intravaskular ↑**. Asites + edema pitting dengan albumin rendah = **tekanan onkotik plasma ↓**. Lengan bengkak setelah mastektomi + diseksi aksila = **edema obstruksi limfe (limfedema)**. Pecandu alkohol kronis dengan perdarahan varises (sirosis) → **asites**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Lima penyebab edema (slide 6, 7, 9)",
+   "kolom": [
+    "Mekanisme",
+    "Penyebab",
+    "Contoh"
+   ],
+   "baris": [
+    [
+     "**Tekanan hidrostatik naik**",
+     "Obstruksi/kompresi vena (trombosis, tekanan massa, tungkai lama menggantung), vasodilatasi arteriol (panas), **gagal jantung kongestif**, perikarditis konstriktif, asites (sirosis)",
+     "Edema lokal (trombosis vena), edema **anasarka** (gagal jantung)"
+    ],
+    [
+     "**Tekanan onkotik turun (hipoproteinemia)**",
+     "**Sindrom nefrotik** (glomerulopati kehilangan protein), **sirosis hati**, malnutrisi, enteropati kehilangan protein",
+     "Anasarka, asites, edema pitting"
+    ],
+    [
+     "**Obstruksi limfatik**",
+     "Radang (elefantiasis, edema skrotum/tungkai), tumor, **pascabedah (mastektomi + diseksi KGB aksila)**, pascairadiasi",
+     "**Limfedema** (lokal)"
+    ],
+    [
+     "**Retensi natrium dan air**",
+     "Asupan garam berlebih + insufisiensi ginjal, reabsorpsi tubulus ↑, **hipoperfusi ginjal**, sistem renin-angiotensin-aldosteron ↑",
+     "Anasarka"
+    ],
+    [
+     "**Permeabilitas vaskular naik**",
+     "Radang akut/kronik, angiogenesis, reaksi anafilaksis, intoksikasi obat/kimia, anoksia",
+     "Edema lokal"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa lengan bengkak setelah mastektomi dengan diseksi KGB aksila?",
+   "jawab": "Saluran limfe terputus/terhambat sehingga cairan interstisial tak terdrainase (limfedema)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Penyebab edema pada sindrom nefrotik",
+   "belakang": "Hipoproteinemia: tekanan onkotik plasma turun"
+  },
+  {
+   "depan": "Heart failure cells",
+   "belakang": "Makrofag berhemosiderin pada kongesti paru kronik"
+  }
+ ],
+ "istilah": [
+  "edema",
+  "anasarka",
+  "limfedema"
+ ],
+ "tautan": [
+  "inflammation#tanda-kardinal",
+  "kidney",
+  "liver",
+  "heart-pathology"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "hem-edema",
+   "tipe": "spec",
+   "file": "content/visual/hem-edema.json"
+  }
+ ]
+}

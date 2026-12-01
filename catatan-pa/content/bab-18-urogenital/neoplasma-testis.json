@@ -1,0 +1,91 @@
+{
+ "id": "neoplasma-testis",
+ "judul": "Neoplasma testis: sel germinal dan non-germinal",
+ "slides": [],
+ "soal": [],
+ "pemicu": "Mengapa pembesaran testis tanpa nyeri pada pria muda berusia 15–34 tahun harus langsung dicurigai ganas?",
+ "dariNol": "**Neoplasma testis** adalah penyebab terpenting **pembesaran testis tanpa nyeri (painless enlargement)**, dengan puncak insidensi usia **15–34 tahun** dan mayoritas bersifat ganas. Sebanyak **95% berasal dari sel germinal** — sering membawa kelainan khas **isokromosom 12p (i(12p))** dan berawal dari intratubular germ cell neoplasia. Faktor risikonya meliputi **kriptorkismus** dan disgenesis testis (**Klinefelter XXY**). Tumor sel Sertoli/Leydig jarang dan umumnya jinak; pada pria **>60 tahun**, tumor testis tersering adalah **limfoma**.",
+ "standar": "\n### Klasifikasi WHO Tumor Sel Germinal Testis\nSekitar **40%** berpola histologis tunggal dan **60%** berupa **tumor sel germinal campuran (mixed germ cell tumor)**, tersering *embryonal carcinoma* + *teratoma* (*teratocarcinoma*).\n- **Seminoma (30%)**: identik disgerminoma ovarium. Makroskopis: besar, lunak, berbatas tegas, **homogen abu-putih**, tunika albuginea utuh, minim perdarahan/nekrosis. Mikroskopis: sel besar berbatas tegas, **sitoplasma jernih kaya glikogen**, inti bulat, nukleolus menonjol, septa fibrosa ber-**infiltrat limfosit** (± reaksi granulomatosa). Bertahan lama di testis dan menyebar lewat **limfatik** (KGB retroperitoneal).\n{{img:xs54_1}}\n{{img:xs55_1}}\n{{img:xs56_1}}\n{{img:xs57_1}}\n- **Non-Seminomatous Germ Cell Tumors (NSGCT)** — bermetastasis **lebih dini** lewat **limfatik maupun hematogen** meski tumor primer masih kecil:\n- **Embryonal Carcinoma**: kecil tidak berbatas tegas dengan **perdarahan dan nekrosis**; sel besar primitif, sitoplasma basofilik, membentuk lembaran solid/kelenjar/papila ireguler.\n{{img:xs60_1}}\n{{img:xs62_1}}\n- **Yolk Sac Tumor**: tersering pada anak usia ~3 tahun; **100% memproduksi AFP**.\n- **Choriocarcinoma**: diferensiasi trofoblas; tumor primer kecil namun **metastasis sistemik masif**; mikroskopis terdiri dari **sitotrofoblas** (kuboidal jernih) + **sinsitiotrofoblas** (besar eosinofilik berinti banyak gelap pleomorfik) dengan perdarahan & nekrosis luas; **100% memproduksi hCG**.\n{{img:xs65_1}}\n- **Teratoma**: massa padat berkista dengan **kartilago**, kelenjar, dan otot polos (varian: matur, imatur, dan dengan transformasi ganas).\n{{img:xs67_1}}\n{{img:xs68_1}}\n{{img:xs70_1}}\n\n{{tabel:0}}\n\n### Staging Tumor Testis (Pencitraan + Penanda Tumor)\n**Stadium I**: terbatas di testis; **Stadium II**: metastasis KGB retroperitoneal; **Stadium III**: metastasis melampaui KGB retroperitoneal.\n{{viz:uro-testis}}\n",
+ "ringkas": [
+  "95% tumor testis berasal dari sel germinal (i(12p)); bermanifestasi sebagai pembesaran testis tanpa nyeri pada usia 15–34 tahun.",
+  "Seminoma menyebar lambat lewat limfatik; NSGCT bermetastasis dini (limfatik & hematogen); penanda kunci: AFP 100% (Yolk Sac), hCG 100% (Choriocarcinoma)."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Ringkasan Tumor Sel Germinal Testis (Usia, Penanda Tumor & Sifat)",
+   "kolom": [
+    "Jenis Tumor",
+    "Usia Puncak",
+    "Penanda Serum",
+    "Ciri Khas"
+   ],
+   "baris": [
+    [
+     "**Seminoma**",
+     "40–50 tahun",
+     "10% hCG",
+     "Homogen abu-putih, infiltrat limfosit, sebaran limfatik"
+    ],
+    [
+     "**Embryonal Ca**",
+     "20–30 tahun",
+     "90% hCG atau AFP",
+     "Hemoragik & nekrotik, primitif agresif"
+    ],
+    [
+     "**Yolk Sac Tumor**",
+     "~3 tahun",
+     "**100% AFP**",
+     "Tumor testis tersering pada balita"
+    ],
+    [
+     "**Choriocarcinoma**",
+     "20–30 tahun",
+     "**100% hCG**",
+     "Sitotrofoblas + sinsitiotrofoblas, metastasis hematogen dini"
+    ],
+    [
+     "**Teratoma**",
+     "Semua usia",
+     "50% hCG atau AFP",
+     "Kista & kartilago (3 lapisan germinal)"
+    ],
+    [
+     "**Mixed Germ Cell**",
+     "25–30 tahun",
+     "90% hCG dan AFP",
+     "Paling sering (60%), mis. teratocarcinoma"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan utama penyebaran seminoma vs NSGCT, dan penanda tumor khas Choriocarcinoma vs Yolk Sac Tumor?",
+   "jawab": "Seminoma terbatas lama di testis dan menyebar lewat limfatik, sedangkan NSGCT bermetastasis dini lewat limfatik dan hematogen; Choriocarcinoma 100% hCG, Yolk Sac Tumor 100% AFP."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Kelainan kromosom khas pada sebagian besar tumor sel germinal testis",
+   "belakang": "Isokromosom 12p — i(12p)."
+  }
+ ],
+ "istilah": [
+  "seminoma"
+ ],
+ "tautan": [
+  "neoplasia",
+  "female-reproduction"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "uro-testis",
+   "tipe": "spec",
+   "file": "content/visual/uro-testis.json"
+  }
+ ]
+}

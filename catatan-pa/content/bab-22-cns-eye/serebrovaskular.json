@@ -1,0 +1,94 @@
+{
+ "id": "serebrovaskular",
+ "judul": "Penyakit serebrovaskular: iskemia, perdarahan intrakranial, dan malformasi vaskular",
+ "slides": [
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "soal": [
+  398,
+  399,
+  400
+ ],
+ "pemicu": "Stroke bisa disebabkan pembuluh tersumbat (infark) atau pembuluh pecah (perdarahan)—di lokasi otak mana hipertensi paling sering memecahkan pembuluh kecil, dan di ruang mana aneurisma berry pecah?",
+ "dariNol": "**Penyakit serebrovaskular (stroke)** berasal dari tiga proses dasar: **trombosis**, **emboli** (keduanya menyebabkan **infark serebri**), dan **ruptur pembuluh darah** (**perdarahan intrakranial**).",
+ "standar": "### 1. Hipoksia, Iskemia, dan Infark Serebri (slide 18–23)\n- **Iskemia serebri global** (henti jantung, syok, hipotensi berat): 12–24 jam = ***red neurons*** & neutrofil; 24 jam–2 minggu = nekrosis, makrofag, proliferasi vaskular, gliosis reaktif; >2 minggu = hilangnya jaringan & gliosis.\n- **Iskemia serebri fokal**: **emboli** lebih sering (trombus mural jantung pada MI/fibrilasi atrium) dibanding **trombosis** (aterosklerosis di bifurkasio karotis, pangkal MCA, arteri basilaris). Terbagi menjadi **infark hemoragik (merah)** dan **infark non-hemoragik (pucat/anemik)** — penting dibedakan karena terapi trombolitik hanya untuk non-hemoragik.\n### 2. Perdarahan Intrakranial dan Malformasi Vaskular (slide 24–30)\n{{tabel:0}}\n*Malformasi vaskular lain (slide 29)*: **hemangioma kavernosa** (serebelum, pons, subkortikal; tanpa jaringan saraf di antaranya), **telangiektasia kapiler** (pons), dan **angioma vena** (umumnya insidental). Hipertensi kronis juga memicu **infark lakunar**, ***slit hemorrhages***, dan **ensefalopati hipertensif** (slide 30).\n{{img:s25c}}\n{{img:s26c}}\n{{img:s28c}}\n{{kotak:0}}\n{{viz:cns-perdarahan}}\n",
+ "ringkas": [
+  "Perdarahan intraserebral (basal ganglia, talamus, pons, serebelum) → tersering ruptur pembuluh kecil hipertensif.",
+  "Perdarahan ruang subaraknoid (SAH) → tersering ruptur aneurisma sakular (berry) sirkulus Willisi.",
+  "AVM: malformasi vaskular tersering & paling berbahaya (usia 10–30 thn, kejang, jalinan kusut pembuluh)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal langsung di sini! **#398**: ruptur aneurisma sakular (*berry aneurysm*) sirkulus Willisi menyebabkan perdarahan pada kompartemen → **Ruang subaraknoid (*subarachnoid space*)**. **#399**: wanita 65 thn hipertensi kronis + hemiparesis mendadak + perdarahan intraserebral luas di **basal ganglia** → **Ruptur pembuluh darah kecil akibat hipertensi**. **#400**: pria 30 thn kejang berulang + MRI jalinan kusut arteri dan vena abnormal di subkortikal lobus temporal → **Malformasi arteriovenosa (AVM)**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan lokasi dan penyebab utama perdarahan intrakranial (slide 24–30)",
+   "kolom": [
+    "Jenis",
+    "Penyebab tersering",
+    "Lokasi & ciri klinis khas"
+   ],
+   "baris": [
+    [
+     "**Perdarahan intraserebral (intraparenkimal)**",
+     "**Ruptur pembuluh darah kecil akibat hipertensi kronis** (arteriolosklerosis hialin melemahkan dinding)",
+     "Usia paruh baya–lanjut; lokasi tersering: **basal ganglia**, talamus, pons, serebelum → hemiparesis mendadak & penurunan kesadaran"
+    ],
+    [
+     "**Perdarahan subaraknoid (SAH)**",
+     "**Ruptur aneurisma sakular (*berry aneurysm*) di sirkulus Willisi** (tersering); darah masuk ke **ruang subaraknoid**",
+     "1/3 kasus pecah saat lonjakan tekanan intrakranial mendadak"
+    ],
+    [
+     "**Malformasi arteriovenosa (AVM)**",
+     "**Malformasi vaskular tersering dan paling berbahaya** (jalinan kusut arteri-vena *wormlike* dipisahkan jaringan gliotik)",
+     "Laki-laki lebih sering, usia **10–30 tahun**; gejala: **kejang berulang**, perdarahan intraserebral / subaraknoid"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan lokasi perdarahan akibat hipertensi kronis vs ruptur aneurisma berry?",
+   "jawab": "Hipertensi kronis memecahkan pembuluh kecil intraparenkim (tersering di basal ganglia, talamus, pons, serebelum), sedangkan ruptur aneurisma berry sirkulus Willisi mengisi ruang subaraknoid."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Malformasi vaskular otak tersering dan paling berbahaya",
+   "belakang": "Malformasi arteriovenosa (AVM)."
+  }
+ ],
+ "istilah": [
+  "avm"
+ ],
+ "tautan": [
+  "heart-pathology#hipertensi",
+  "hemodynamic"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "cns-perdarahan",
+   "tipe": "spec",
+   "file": "content/visual/cns-perdarahan.json"
+  }
+ ]
+}

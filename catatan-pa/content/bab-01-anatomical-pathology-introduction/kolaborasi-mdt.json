@@ -1,0 +1,39 @@
+{
+ "id": "kolaborasi-mdt",
+ "judul": "Subspesialisasi dan kolaborasi Multidisciplinary Team (MDT)",
+ "slides": [
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "soal": [],
+ "pemicu": "Mengapa diagnosis kanker atau penyakit kompleks hampir tidak pernah diputuskan oleh satu dokter sendirian?",
+ "dariNol": "Di rumah sakit pendidikan seperti RSUD Dr. Soetomo / FK UNAIR, Departemen Patologi Anatomi terbagi dalam berbagai subspesialisasi (neuropatologi, patologi GI, uropatologi, ginekologi, muskuloskeletal, dermatopatologi, hematolimfoid, sitopatologi, patologi paru, dan onkologi bedah).",
+ "standar": "- **Tindakan kolaboratif di rumah sakit**: FNAB dengan panduan pencitraan (*guided USG FNAB* dan *guided CT-scan FNAB*) bersama radiologi.\n- **Pertemuan Tim Multidisiplin (*Multidisciplinary Team / MDT Meeting*)**: forum rutin lintas disiplin (mis. tim muskuloskeletal, diskusi kasus Jumat/DKJ neuro, *tumor board* onkologi ginekologi, pertemuan bedah-PA, biopsi ginjal bersama penyakit dalam/anak, pediatrik, dan tumor paru) untuk menyatukan data klinis, radiologi, dan patologi anatomi demi keputusan terapi terbaik bagi pasien.\n",
+ "ringkas": [
+  "Patologi Anatomi bekerja lintas disiplin lewat FNAB terpandu USG/CT dan rapat MDT (tumor board) bersama bedah, radiologi, dan onkologi."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa tujuan utama pertemuan Multidisciplinary Team (MDT) di rumah sakit?",
+   "jawab": "Menyatukan temuan klinis, radiologi, dan patologi anatomi secara kolaboratif agar pasien mendapatkan diagnosis dan rencana terapi yang paling akurat."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Contoh tindakan diagnostik PA yang dikerjakan bersama radiologi",
+   "belakang": "Guided USG FNAB dan Guided CT-scan FNAB."
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "exfoliative-cytology#fnab"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

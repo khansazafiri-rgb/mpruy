@@ -1,0 +1,64 @@
+{
+ "id": "neo-spektrum",
+ "jenis": "tahap",
+ "judul": "Dari displasia sampai karsinoma invasif",
+ "caption": "Garis pemisah penting: apakah sel sudah menembus membran basal?",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "",
+ "cek": [
+  "displasia",
+  "in situ",
+  "membran basal",
+  "anaplasia"
+ ],
+ "batas": {
+  "setelah": 2,
+  "teks": "Menembus membran basal"
+ },
+ "tahap": [
+  {
+   "label": "Normal",
+   "judul": "Epitel normal",
+   "nada": "good",
+   "butir": [
+    "Sel tersusun teratur dan matang ke permukaan."
+   ]
+  },
+  {
+   "label": "Displasia",
+   "judul": "Displasia",
+   "nada": "warn",
+   "butir": [
+    "Sel atipik dan susunan kacau, belum seluruh ketebalan.",
+    "Masih mungkin kembali bila pemicu hilang."
+   ]
+  },
+  {
+   "label": "Karsinoma in situ",
+   "judul": "Karsinoma in situ",
+   "nada": "bad",
+   "butir": [
+    "Sel atipik pleomorfik di **seluruh ketebalan epitel**.",
+    "**Belum menembus membran basal**."
+   ]
+  },
+  {
+   "label": "Invasif",
+   "judul": "Karsinoma invasif",
+   "nada": "bad",
+   "butir": [
+    "Sel menembus membran basal ke stroma di bawahnya."
+   ]
+  },
+  {
+   "label": "Metastasis",
+   "judul": "Metastasis",
+   "nada": "bad",
+   "butir": [
+    "Tumor menyebar ke tempat jauh: **tanda pasti** keganasan."
+   ]
+  }
+ ]
+}

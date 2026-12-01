@@ -1,0 +1,72 @@
+{
+ "id": "esofagus",
+ "judul": "Esofagus: anomali, gangguan motorik, dan varises esofagus",
+ "slides": [
+  17,
+  18,
+  19,
+  20,
+  21,
+  22
+ ],
+ "soal": [
+  278,
+  279
+ ],
+ "pemicu": "Mengapa hipertensi portal di hati bisa menyebabkan muntah darah merah segar yang fatal di esofagus, dan anomali apa yang langsung memicu regurgitasi pada bayi baru lahir?",
+ "dariNol": "Esofagus adalah pipa berotot berlapis epitel skuamosa yang menyalurkan makanan ke lambung. Penyakit esofagus menimbulkan gejala serupa: **heartburn** (rasa terbakar retrosternal akibat regurgitasi asam), **disfagia** (sulit menelan akibat gangguan motorik atau sumbatan lumen), nyeri, dan **hematemesis** (muntah darah). Diagnosis dibantu esofagoskopi, foto barium, dan manometri.",
+ "standar": "### Anomali kongenital dan gangguan motorik\n- **Atresia dan fistula trakeoesofageal**: tidak kompatibel dengan kehidupan (regurgitasi segera saat menyusu, terdeteksi sesaat setelah lahir). Pada **atresia**, sebagian esofagus hanya berupa tali tipis tanpa lumen; pada **fistula**, kantong esofagus tersambung ke trakea/bronkus. **Tipe C** (kantong atas buntu, kantong bawah berfistula ke trakea) adalah **variasi tersering**.\n- **Gangguan motorik esofagus** (Fig. 17-2): **akalasia**, **hernia hiatal** (*sliding* dan *rolling/paraesophageal*), **divertikulum Zenker** (atas) dan **epifrenik** (bawah), serta **robekan Mallory-Weiss** (robekan mukosa distal akibat muntah hebat).\n{{img:s19c}}\n{{img:s20c}}\n### Varises esofagus (*Esophageal varices*)\nPada **hipertensi portal** (mis. akibat sirosis hati karena alkoholisme kronis, sering disertai splenomegali), darah portal mencari jalan pintas ke sirkulasi sistemik melalui vena-vena kolateral di **submukosa esofagus distal dan lambung proksimal**.\n{{rantai:0}}\n{{img:s22c}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Atresia esofagus + fistula trakeoesofageal: Tipe C paling sering. Gangguan motorik: akalasia, hernia hiatal, divertikulum Zenker/epifrenik, Mallory-Weiss.",
+  "Varises esofagus: vena submukosa distal melebar berkelok (hipertensi portal) → ruptur → hematemesis merah segar masif."
+ ],
+ "rantai": [
+  {
+   "langkah": "Tekanan vena porta meningkat (hipertensi portal)",
+   "kenapa": "Aliran darah ke hati terhambat (mis. sirosis hati)."
+  },
+  {
+   "langkah": "Vena melebar dan berkelok-kelok (dilated tortuous submucosal vessels) membentuk varises esofagus.",
+   "kenapa": "Vena kolateral menampung darah bertekanan tinggi.",
+   "tanya": "Apa yang terjadi pada vena submukosa esofagus distal?"
+  },
+  {
+   "langkah": "Posisinya menonjol dekat lumen sehingga mukosa di atasnya mudah tererosi dan meradang, melemahkan penyangga dinding vena.",
+   "kenapa": "Dinding vena tipis dan teregang.",
+   "tanya": "Mengapa varises mudah pecah?"
+  },
+  {
+   "langkah": "Perdarahan masif berupa muntah darah merah segar (massive hematemesis) tanpa didahului mual/muntah makanan, cepat memicu syok hipovolemik hingga kematian.",
+   "kenapa": "Darah keluar langsung dari vena bertekanan tinggi di esofagus distal.",
+   "tanya": "Apa akibat klinis bila ruptur?"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal klinis penting (**#278, #279**): riwayat alkoholisme kronis / hipertensi portal / splenomegali + **muntah darah merah segar masif** + hipotensi/anemia tanpa mual sebelumnya → **Varises esofagus** (pelebaran vena submukosa berkelok-kelok yang ruptur)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa ruptur varises esofagus menyebabkan muntah darah merah segar yang sangat masif?",
+   "jawab": "Karena darah berasal langsung dari vena kolateral submukosa yang melebar dan bertekanan tinggi akibat hipertensi portal di esofagus distal."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tipe atresia esofagus dan fistula trakeoesofageal tersering",
+   "belakang": "Tipe C (segmen atas buntu, segmen bawah berfistula ke trakea)."
+  }
+ ],
+ "istilah": [
+  "varises-esofagus"
+ ],
+ "tautan": [
+  "liver",
+  "hemodynamic"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

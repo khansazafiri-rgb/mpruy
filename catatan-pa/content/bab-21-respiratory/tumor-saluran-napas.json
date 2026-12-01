@@ -1,0 +1,44 @@
+{
+ "id": "tumor-saluran-napas",
+ "judul": "Tumor saluran napas: papiloma skuamosa laring dan karsinoma paru",
+ "slides": [],
+ "soal": [
+  396
+ ],
+ "pemicu": "Seorang remaja 17 tahun bersuara serak dengan nodul bertangkai di pita suara yang di bawah mikroskop tampak seperti tonjolan jari-jari berlapis epitel skuamosa. Lesi apa itu?",
+ "dariNol": "### 1. Lesi Pita Suara / Laring",
+ "standar": "- **Papiloma skuamosa laring (*Squamous papilloma of the larynx*)**: neoplasma **jinak** pita suara yang disebabkan infeksi **HPV tipe 6 dan 11** (soliter pada dewasa, sering multipel/kambuhan pada anak dan remaja sebagai *juvenile laryngeal papillomatosis*). Gejala utama: **suara serak/parau**. Gambaran mikroskopis khas: **proyeksi papilar bertangkai dengan inti fibrovaskular yang dilapisi epitel skuamosa berlapis** (berbeda dari *singer's nodule* yang hanya berupa nodul fibrosa reaktif tanpa proyeksi papilar sejati).\n### 2. Karsinoma Paru (Ikhtisar Robbins)\nPenyebab kematian kanker nomor satu di dunia (sangat terkait merokok):\n- **Small Cell Lung Carcinoma (SCLC, ~15%)**: sangat agresif, sentral, sel kecil neuroendokrin, bermetastasis dini (terapi utama kemoterapi/radiasi).\n- **Non-Small Cell Lung Carcinoma (NSCLC, ~85%)**: **Adenokarsinoma** (tersering secara keseluruhan & tersering pada bukan perokok, lokasi perifer), **Squamous Cell Carcinoma** (sentral, perokok berat, *keratin pearls*), dan **Large Cell Carcinoma**.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Papiloma skuamosa laring: suara serak, nodul eksofitik pita suara, proyeksi papilar berinti fibrovaskular berlapis epitel skuamosa (HPV 6/11).",
+  "Kanker paru: SCLC (sentral, agresif) vs NSCLC (adenokarsinoma perifer tersering, SCC sentral pada perokok, large cell)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#396**: remaja 17 tahun suara serak + nodul eksofitik pita suara + mikroskopis **proyeksi papilar bertangkai dengan inti fibrovaskular berlapis epitel skuamosa** → **Papiloma skuamosa laring** (bukan *singer's nodule*!)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa ciri mikroskopis yang membedakan papiloma skuamosa laring dari singer's nodule?",
+   "jawab": "Papiloma skuamosa laring memiliki proyeksi papilar bertangkai dengan inti fibrovaskular yang dilapisi epitel skuamosa, sedangkan singer's nodule adalah nodul stroma fibrosa/miksoid reaktif akibat penyalahgunaan suara."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Gambaran mikroskopis khas papiloma skuamosa laring",
+   "belakang": "Proyeksi papilar bertangkai dengan inti fibrovaskular yang dilapisi epitel skuamosa berlapis."
+  }
+ ],
+ "istilah": [
+  "papiloma-laring"
+ ],
+ "tautan": [
+  "neoplasia",
+  "pathology-of-infection"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

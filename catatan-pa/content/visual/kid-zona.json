@@ -1,0 +1,46 @@
+{
+ "id": "kid-zona",
+ "jenis": "zona",
+ "judul": "Di bagian mana ginjal yang rusak?",
+ "caption": "Klasifikasi klasik penyakit ginjal menurut kompartemen.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Contoh penyakit tiap kompartemen dari Robbins.",
+ "cek": [
+  "glomerulus",
+  "tubulus",
+  "pielonefritis",
+  "urolitiasis"
+ ],
+ "zona": [
+  {
+   "t": "Glomerulus",
+   "nada": "bad",
+   "butir": [
+    "Umumnya **imunologis**: sindrom nefrotik dan nefritik."
+   ]
+  },
+  {
+   "t": "Tubulus & interstisium",
+   "nada": "warn",
+   "butir": [
+    "Umumnya **toksin atau infeksi**: nekrosis tubulus akut, pielonefritis."
+   ]
+  },
+  {
+   "t": "Pembuluh darah",
+   "nada": "info",
+   "butir": [
+    "Nefrosklerosis; stenosis arteri renalis (FMD) tampak ‘*string of beads*’."
+   ]
+  },
+  {
+   "t": "Saluran kemih",
+   "nada": "neutral",
+   "butir": [
+    "Urolitiasis bermula di **kaliks dan pelvis renalis**; batu *staghorn*."
+   ]
+  }
+ ]
+}

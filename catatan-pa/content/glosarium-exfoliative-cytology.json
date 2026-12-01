@@ -1,0 +1,28 @@
+{
+ "istilah": [
+  {
+   "k": "sitologi-eksfoliatif",
+   "t": "Sitologi eksfoliatif",
+   "a": "Pemeriksaan sitologi non-abrasif berdasarkan pengelupasan spontan sel epitel ke rongga tubuh (apusan vagina, sputum, urin, cairan efusi).",
+   "cari": [
+    "Sitologi eksfoliatif"
+   ]
+  },
+  {
+   "k": "zona-transformasi",
+   "t": "Zona transformasi (SCJ)",
+   "a": "Area peralihan antara epitel skuamosa ektoserviks dan epitel kolumnar endoserviks; lokasi tersering karsinogenesis serviks dan target utama Pap smear.",
+   "cari": [
+    "Zona transformasi"
+   ]
+  },
+  {
+   "k": "fnab",
+   "t": "FNAB (Fine Needle Aspiration Biopsy)",
+   "a": "Teknik biopsi minimal invasif memakai jarum 22–27G untuk diagnosis awal preoperatif (jinak vs ganas, infeksi seperti TB, metastasis); bukan pengganti histopatologi bedah.",
+   "cari": [
+    "FNAB"
+   ]
+  }
+ ]
+}

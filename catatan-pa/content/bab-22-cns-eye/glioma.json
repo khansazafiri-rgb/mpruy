@@ -1,0 +1,108 @@
+{
+ "id": "glioma",
+ "judul": "Neoplasma SSP I: Glioma (astrositoma, glioblastoma, oligodendroglioma, ependimoma)",
+ "slides": [
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80
+ ],
+ "soal": [
+  407
+ ],
+ "pemicu": "Mengapa tumor otak yang berasal dari sel astrosit punya spektrum sangat lebar—dari yang jinak berkista pada anak hingga glioblastoma paling mematikan pada orang dewasa?",
+ "dariNol": "Neoplasma primer SSP relatif jarang pada dewasa namun sering pada anak-anak, terdiri dari empat kelas besar: **glioma**, **tumor neuronal**, **neoplasma embrional**, dan **meningioma**. **Glioma** berasal dari sel glia dan mencakup **astrositoma** (WHO Grade I–IV), **oligodendroglioma**, dan **ependimoma**.",
+ "standar": "{{tabel:0}}\n{{img:s70c}}\n{{img:s72c}}\n{{img:s75c}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Astrositoma: Grade I Pilocytic (anak, kistik, Rosenthal fibers) → Grade II Diffuse → Grade III Anaplastic (mitosis +) → Grade IV Glioblastoma (dewasa tersering, ring enhancement, pseudopalisading necrosis + proliferasi mikrovaskular).",
+  "Oligodendroglioma: lobus frontal, delesi 1p/19q, perinuclear halo (fried-egg). Ependymoma: ventrikel IV, perivascular pseudorosettes & ependymal rosettes."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#407**: pria 50 tahun dengan CT-scan **ring-enhancing lesion** disertai nekrosis sentral luas dan histopatologi sel pleomorfik dengan **pseudopalisading necrosis** serta **proliferasi mikrovaskular** → **Glioblastoma (*glioblastoma multiforme*)**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Spektrum glioma: astrositoma (Grade I–IV), oligodendroglioma, dan ependimoma (slide 59–80)",
+   "kolom": [
+    "Tumor (WHO Grade)",
+    "Usia & lokasi khas",
+    "Radiologi & histopatologi kunci"
+   ],
+   "baris": [
+    [
+     "**Pilocytic Astrocytoma (Grade I)**",
+     "**Anak & remaja** (2 dekade pertama), sering serebelum",
+     "Batas tegas, **kistik**, menyangat kontras, tanpa edema perifokal; histo **bifasik**: sel bipolar padat + ***Rosenthal fibers*** & area longgar mikrokista"
+    ],
+    [
+     "**Diffuse Astrocytoma (Grade II)**",
+     "Dewasa muda (puncak 30–40 thn); hemisfer (temporal/frontal)",
+     "Batas tak tegas, homogen, **tanpa enhancement**; seluler sedang, **mitosis (–), nekrosis (–), proliferasi mikrovaskular (–)**"
+    ],
+    [
+     "**Anaplastic Astrocytoma (Grade III)**",
+     "Dewasa (rata-rata 45 thn); hemisfer",
+     "Penyangatan bercak difus; selularitas ↑, atipia inti, **mitosis (+)**, namun **nekrosis & proliferasi mikrovaskular masih (–)**"
+    ],
+    [
+     "**Glioblastoma / GBM (Grade IV)**",
+     "**Tumor otak primer tersering pada dewasa** (puncak **50–70 thn**); frontal/temporal",
+     "**Lesi penyangatan cincin (*ring enhancement*)** + edema perifokal berat; histo: pleomorfisme, mitosis, **proliferasi mikrovaskular**, dan **nekrosis (*pseudopalisading necrosis*)**"
+    ],
+    [
+     "**Oligodendroglioma (Grade II–III)**",
+     "Dekade ke-4–5; hemisfer (50–65% **lobus frontal**)",
+     "Prognosis lebih baik (**delesi 1p/19q**); kalsifikasi sering; histo: sel monomorfik inti bulat dengan ***perinuclear halo*** (*fried-egg*), jaringan kapiler bercabang (*chicken-wire*), mikrokalsifikasi"
+    ],
+    [
+     "**Ependymoma (Grade II–III)**",
+     "Anak & dewasa muda; **ventrikel IV** & medula spinalis",
+     "Batas tegas; histo: inti monomorfik, ***perivascular pseudorosettes*** dan ***ependymal rosettes***"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Dua temuan histopatologis apa yang memastikan suatu astrositoma sudah mencapai WHO Grade IV (Glioblastoma)?",
+   "jawab": "Ditemukannya nekrosis (khas pseudopalisading necrosis) dan proliferasi mikrovaskular."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Gambaran CT/MRI dan histologi khas Glioblastoma (WHO Grade IV)",
+   "belakang": "Ring-enhancing lesion dengan edema perifokal; histologi: pleomorfisme, mitosis, pseudopalisading necrosis, dan proliferasi mikrovaskular."
+  }
+ ],
+ "istilah": [
+  "glioblastoma"
+ ],
+ "tautan": [
+  "neoplasia"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

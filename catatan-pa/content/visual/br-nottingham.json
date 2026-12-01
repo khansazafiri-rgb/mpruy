@@ -1,0 +1,61 @@
+{
+ "id": "br-nottingham",
+ "jenis": "alur",
+ "judul": "Grading Nottingham: cara menghitung",
+ "caption": "Tiga komponen, masing-masing diberi skor 1–3, lalu dijumlah.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Rentang skor per grade dari Robbins.",
+ "cek": [
+  "Nottingham",
+  "tubulus",
+  "mitosis",
+  "pleomorfisme"
+ ],
+ "langkah": [
+  {
+   "cabang": [
+    {
+     "t": "Pembentukan tubulus",
+     "d": "Skor 1–3",
+     "nada": "info"
+    },
+    {
+     "t": "Pleomorfisme inti",
+     "d": "Skor 1–3",
+     "nada": "info"
+    },
+    {
+     "t": "Jumlah mitosis",
+     "d": "Skor 1–3",
+     "nada": "info"
+    }
+   ]
+  },
+  {
+   "t": "Jumlahkan skor (3–9)",
+   "d": "Makin tinggi, makin tidak berdiferensiasi.",
+   "nada": "warn"
+  },
+  {
+   "cabang": [
+    {
+     "t": "Grade I",
+     "d": "Skor 3–5: berdiferensiasi baik.",
+     "nada": "good"
+    },
+    {
+     "t": "Grade II",
+     "d": "Skor 6–7.",
+     "nada": "warn"
+    },
+    {
+     "t": "Grade III",
+     "d": "Skor 8–9: berdiferensiasi buruk.",
+     "nada": "bad"
+    }
+   ]
+  }
+ ]
+}

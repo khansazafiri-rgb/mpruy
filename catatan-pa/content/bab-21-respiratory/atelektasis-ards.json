@@ -1,0 +1,55 @@
+{
+ "id": "atelektasis-ards",
+ "judul": "Atelektasis paru dan Acute Respiratory Distress Syndrome (ARDS)",
+ "slides": [],
+ "soal": [
+  385,
+  386,
+  392
+ ],
+ "pemicu": "Mengapa sumbatan mukus pada bronkus membuat sebagian paru mengempis (kolaps), dan mengapa tersedak makanan atau sepsis berat di ICU memicu terbentuknya \"membran hialin\" di dinding alveoli?",
+ "dariNol": "⚠️ **Catatan sumber**: Bab 21 ini **tanpa PPT dosen** (nomor K21 tidak tersedia di folder kuliah), sehingga seluruh materi disusun dari **Robbins Basic Pathology** dan dikalibrasi penuh terhadap 12 soal tabulasi bab ini.",
+ "standar": "### 1. Atelektasis (Kolaps Paru)\n**Atelektasis** adalah hilangnya volume paru akibat pengembangan rongga udara yang tidak adekuat. Tiga tipe utama:\n- **Atelektasis resorptif (obstruktif)**: terjadi akibat **obstruksi total jalan napas** (mis. **sumbatan penumpukan mukus pada perokok berat / pascaoperasi**, benda asing, atau tumor bronkus) → udara di sebelah distal sumbatan perlahan diserap ke darah sehingga parenkim paru kolaps dan mediastinum tertarik ke sisi kolaps.\n- **Atelektasis kompresif**: rongga pleura terisi cairan (efusi), darah, atau udara (pneumotoraks) yang menekan paru dari luar (mediastinum terdorong menjauh).\n- **Atelektasis kontraksi**: fibrosis lokal/difus menarik jaringan paru sehingga tidak bisa mengembang (ireversibel).\n### 2. Acute Respiratory Distress Syndrome (ARDS / *Diffuse Alveolar Damage*)\n**ARDS** adalah sindrom gagal napas akut berat akibat kerusakan difus membran kapiler-alveoli (*diffuse alveolar damage* / DAD) yang dipicu **sepsis, pneumonia berat, aspirasi isi lambung/makanan (tersedak), trauma berat, pankreatitis akut, atau perawatan ventilator ICU**.\n- **Klinis & radiologi**: sesak napas berat mendadak, **hipoksemia refrakter** (tidak membaik dengan oksigen biasa), dan **infiltrat difus bilateral** pada foto toraks (*white-out*).\n- **Histopatologi khas (fase eksudatif akut)**: **septa alveoli menebal** (edema & inflamasi) dan dinding alveoli dilapisi **membran hialin eosinofilik** (tersusun dari cairan edema kaya fibrin bercampur debris sel epitel nekrotik — bukan transudat jernih seperti edema kardiogenik!).\n{{kotak:0}}\n{{viz:resp-ards}}\n",
+ "ringkas": [
+  "Atelektasis: resorptif/obstruktif (sumbatan mukus/tumor bronkus), kompresif (efusi/pneumotoraks), kontraksi (fibrosis).",
+  "ARDS (DAD): dipicu sepsis, aspirasi/tersedak, trauma; klinis hipoksemia refrakter + infiltrat difus bilateral; histo = septa alveoli menebal + membran hialin eosinofilik."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal langsung di sini: **#385** (pasien ICU ventilator + hipoksemia refrakter + infiltrat difus bilateral + biopsi **membran hialin eosinofilik** melapisi dinding alveoli → **ARDS**), **#386** (lansia Alzheimer tersedak makanan lalu sesak berat meninggal → histopatologi paru = **Septa alveoli menebal dan dilapisi membran hialin eosinofilik**), dan **#392** (perokok berat dengan kolaps sebagian paru kanan akibat **sumbatan mukus di lumen bronkus** → **Atelektasis resorptif / obstruktif**)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa gambaran histopatologi patognomonik pada fase akut ARDS?",
+   "jawab": "Penebalan septa alveoli disertai lapisan membran hialin eosinofilik yang melapisi dinding alveoli."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tipe atelektasis akibat sumbatan mukus di dalam lumen bronkus",
+   "belakang": "Atelektasis resorptif (obstruktif)."
+  }
+ ],
+ "istilah": [
+  "atelektasis",
+  "ards"
+ ],
+ "tautan": [
+  "heart-pathology#gagal-jantung",
+  "liver#pankreatitis-akut"
+ ],
+ "perluDicek": [
+  "Seluruh bab Respiratory disusun dari Robbins Basic Pathology (tanpa PPT dosen)."
+ ],
+ "visual": [
+  {
+   "id": "resp-ards",
+   "tipe": "spec",
+   "file": "content/visual/resp-ards.json"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "urogenital",
+ "no": 18,
+ "judul": "Urogenital Tract Pathology",
+ "judulId": "Patologi Saluran Urogenital (Genitalia Pria)",
+ "sumberPpt": "K19_Male Gen Path.pptx (ekstraksi teks 116 slide dosen)",
+ "kolomSoal": "Urogenital Tract Pathology",
+ "pembuka": {
+  "pertanyaan": "Dua kelainan kongenital penis sama-sama berupa salah letak lubang uretra (ventral vs dorsal), sementara pada pria lanjut usia dua penyakit prostat yang berbeda (BPH vs adenokarsinoma) tumbuh pada zona anatomis yang berlawanan. Mengapa detail anatomi lokal sangat menentukan gejala klinis seluruh sistem urogenital pria?",
+  "jawabanDiBagian": "penis"
+ },
+ "urutan": [
+  "penis",
+  "skrotum-testis-non-neoplasma",
+  "neoplasma-testis",
+  "prostat"
+ ],
+ "slideTotal": 0,
+ "slideDilewati": {},
+ "peta": null,
+ "ppt": "K19_Male Gen Path.pptx (ekstraksi teks 116 slide dosen)"
+}

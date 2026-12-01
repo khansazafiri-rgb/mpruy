@@ -1,0 +1,106 @@
+{
+ "id": "stroma",
+ "judul": "Neoplasma stroma: fibroadenoma dan tumor filodes",
+ "slides": [
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "soal": [
+  265,
+  266,
+  267,
+  268
+ ],
+ "pemicu": "Mengapa benjolan payudara pada mahasiswi usia 20 tahun hampir selalu jinak dan \"licin mudah kabur saat diraba\", sedangkan benjolan serupa yang tumbuh raksasa dan berpola seperti daun harus diwaspadai?",
+ "dariNol": "Di payudara ada dua jenis stroma (jaringan penopang): **stroma intralobular** (di dalam lobulus, sangat responsif terhadap hormon) dan **stroma interlobular** (di antara lobulus, penghasil tumor pembuluh/lemak seperti hemangioma atau angiosarkoma). Dua tumor penting yang lahir dari **stroma intralobular** adalah **fibroadenoma** (jinak, sangat sering pada wanita muda) dan **tumor filodes** (lebih seluler, bisa kambuh, dan sebagian kecil ganas).",
+ "standar": "{{img:s14}}\n### Fibroadenoma mammae (FAM)\n**Fibroadenoma** adalah **tumor jinak payudara tersering pada remaja dan dewasa muda** (usia 15–35 tahun).\n- **Klinis**: benjolan soliter, **bulat, licin, kenyal (*rubbery*), berbatas tegas, sangat mudah digerakkan (*movable*)** — sering disebut \"breast mouse\" — umumnya tidak nyeri, meski kadang bisa nyeri.\n- **Hormon pemicu** (⚠️ dari soal tabulasi/Robbins, bukan slide K14): pertumbuhan fibroadenoma dirangsang terutama oleh **estrogen** (karena itu muncul di usia reproduktif muda, bisa membesar saat hamil, dan mengecil pascamenopause).\n- **Histologi**: stroma fibroblastik longgar berisi ruang mirip duktus yang dilapisi sel epitel satu atau beberapa lapis (umumnya duktuli berlapis dua: epitel luminal + mioepitel) dengan **membran basal utuh**.\n  - **Tipe perikanalikular**: ruang duktus tetap terbuka, bulat–oval, dan cukup teratur.\n  - **Tipe intrakanalikular**: ruang duktus tertekan oleh proliferasi stroma yang luas sehingga tampak seperti **celah sempit (*slits*)** atau bentuk bintang ireguler.\n- **Sifat dan penanganan**: **hampir tidak pernah menjadi ganas**. Penanganan definitif bila benjolan diangkat adalah **pembedahan (eksisi tumor)** (⚠️ dari soal tabulasi/Robbins, bukan slide K14).\n{{img:s16}}\n{{img:s18}}\n### Tumor filodes (Phyllodes tumor)\nSeperti fibroadenoma, **tumor filodes** juga berasal dari **stroma intralobular**, biasanya jinak tetapi **dapat kambuh setelah eksisi** dan **sebagian kecil menjadi ganas**.\n- **Makroskopis**: bisa kecil (diameter 3–4 cm), tetapi kebanyakan tumbuh **besar hingga masif** sehingga meregangkan payudara. Pada potongan melintang tampak **celah dan lipatan mirip daun (*leaflike clefts and slits*)** — kata *phyllodes* berasal dari bahasa Yunani yang berarti \"seperti daun\".\n- **Mikroskopis**: dibanding fibroadenoma, terjadi **peningkatan selularitas stroma**, **atipia sitologi**, **aktivitas mitosis**, dan **pertumbuhan berlebih stroma (*stromal overgrowth*)** yang membentuk arsitektur seperti daun. Dinilai derajatnya menjadi **jinak (*benign*), *borderline*, atau ganas (*malignant*)**.\n{{img:s19}}\n{{img:s20c}}\n{{tabel:0}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Stroma intralobular → fibroadenoma (jinak, dewasa muda 15–35 thn) dan tumor filodes (lebih seluler, pola daun, bisa kambuh/ganas).",
+  "Fibroadenoma: bulat, licin, kenyal, mobile; histologi perikanalikular (terbuka) vs intrakanalikular (celah tertekan); dirangsang estrogen; terapi = eksisi bedah.",
+  "Tumor filodes: massa besar, celah leaflike; selularitas stroma ↑, atipia, mitosis, stromal overgrowth; derajat benign/borderline/malignant."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini **paling sering keluar di soal (4 soal: #265–#268)**! Hafalkan paket lengkap **Fibroadenoma mammae**: (1) tumor jinak tersering wanita muda **15–35 tahun**, (2) klinis bulat, batas tegas, **mobile**, tidak nyeri, mikroskopis duktuli berlapis dua + stroma fibrosa, (3) hormon perangsang utama = **estrogen**, (4) terapi definitif bila diangkat = **eksisi bedah** (bukan kemoterapi/radioterapi/anti-hormonal)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan fibroadenoma vs tumor filodes (slide 15–20)",
+   "kolom": [
+    "Aspek",
+    "Fibroadenoma mammae",
+    "Tumor filodes"
+   ],
+   "baris": [
+    [
+     "Asal",
+     "Stroma intralobular",
+     "Stroma intralobular"
+    ],
+    [
+     "Usia / klinis",
+     "Remaja & dewasa muda (15–35 thn); kecil, bulat, licin, kenyal, mudah digerakkan",
+     "Lebih sering tumbuh besar hingga masif, meregangkan payudara"
+    ],
+    [
+     "Makroskopis",
+     "Berbatas tegas, homogen",
+     "Celah dan lipatan seperti daun (leaflike clefts/slits)"
+    ],
+    [
+     "Histologi stroma",
+     "Stroma fibroblastik longgar; pola perikanalikular atau intrakanalikular; membran basal utuh",
+     "Selularitas stroma meningkat, atipia, mitosis, stromal overgrowth"
+    ],
+    [
+     "Perilaku",
+     "Jinak; hampir tidak pernah ganas; eksisi bedah kuratif",
+     "Dapat kambuh pascaeksisi; dibagi benign, borderline, malignant"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan pola perikanalikular dan intrakanalikular pada fibroadenoma?",
+   "jawab": "Perikanalikular: ruang duktus terbuka, bulat-oval teratur. Intrakanalikular: ruang duktus tertekan proliferasi stroma sehingga berbentuk celah sempit (slits) atau bintang ireguler."
+  },
+  {
+   "tanya": "Apa ciri pembeda histologi tumor filodes dari fibroadenoma?",
+   "jawab": "Selularitas stroma meningkat, atipia sitologi, mitosis, dan stromal overgrowth yang membentuk pola seperti daun (leaflike)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Hormon perangsang utama fibroadenoma",
+   "belakang": "Estrogen"
+  },
+  {
+   "depan": "Terapi definitif fibroadenoma bila diangkat",
+   "belakang": "Pembedahan (eksisi tumor)"
+  },
+  {
+   "depan": "Arti kata \"phyllodes\" pada tumor filodes",
+   "belakang": "\"Seperti daun\" (leaflike) — mengacu pada celah dan tonjolan mirip daun pada makroskopis dan mikroskopis."
+  }
+ ],
+ "istilah": [
+  "fibroadenoma",
+  "phyllodes"
+ ],
+ "tautan": [
+  "neoplasia"
+ ],
+ "perluDicek": [
+  "Hormon perangsang fibroadenoma (estrogen, soal #267) dan terapi eksisi bedah (soal #268) berasal dari soal tabulasi dan Robbins, tidak tertulis eksplisit di slide K14."
+ ],
+ "visual": []
+}

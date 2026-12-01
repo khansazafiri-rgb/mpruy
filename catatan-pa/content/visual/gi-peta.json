@@ -1,0 +1,75 @@
+{
+ "id": "gi-peta",
+ "jenis": "zona",
+ "judul": "Peta penyakit saluran cerna dari mulut sampai anus",
+ "caption": "Ketuk satu bagian untuk melihat penyakit yang sering diujikan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Beberapa rincian organ dari Robbins.",
+ "cek": [
+  "leukoplakia",
+  "Barrett",
+  "Helicobacter",
+  "Crohn",
+  "apendisitis",
+  "hemoroid"
+ ],
+ "tegak": true,
+ "zona": [
+  {
+   "t": "Mulut & kelenjar saliva",
+   "nada": "info",
+   "butir": [
+    "**Leukoplakia** (plak putih, batas jelas): lesi praganas.",
+    "Tumor saliva: *pleomorphic adenoma* jinak tersering; *mucoepidermoid carcinoma* ganas tersering."
+   ]
+  },
+  {
+   "t": "Esofagus",
+   "nada": "warn",
+   "butir": [
+    "**GERD → Barrett esophagus** (epitel kolumnar bersel goblet) → adenokarsinoma sepertiga bawah.",
+    "**Varises esofagus**: muntah darah masif pada hipertensi portal/alkoholisme."
+   ]
+  },
+  {
+   "t": "Lambung",
+   "nada": "bad",
+   "butir": [
+    "**Gastritis akut**: NSAID (ibuprofen) menurunkan prostaglandin pelindung.",
+    "**Ulkus peptikum**: penyebab tersering *Helicobacter pylori*."
+   ]
+  },
+  {
+   "t": "Usus halus",
+   "nada": "info",
+   "butir": [
+    "**Crohn disease**: bisa di ileum, *skip lesions*, transmural.",
+    "Obstruksi mekanis: hernia, adhesi, intususepsi, volvulus."
+   ]
+  },
+  {
+   "t": "Kolon & rektum",
+   "nada": "bad",
+   "butir": [
+    "**Kolitis ulseratif**: kontinu dari rektum.",
+    "**Polip adenoma → adenokarsinoma**: kanker kolon tersering di antara pilihan organ tunggal."
+   ]
+  },
+  {
+   "t": "Apendiks",
+   "nada": "warn",
+   "butir": [
+    "**Apendisitis akut**: nyeri periumbilikal lalu RLQ, leukositosis dengan *left shift*."
+   ]
+  },
+  {
+   "t": "Anus",
+   "nada": "neutral",
+   "butir": [
+    "Hemoroid dan fisura ani: gatal, nyeri, pelebaran pembuluh."
+   ]
+  }
+ ]
+}

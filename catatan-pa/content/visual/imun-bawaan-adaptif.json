@@ -1,0 +1,41 @@
+{
+ "id": "imun-bawaan-adaptif",
+ "jenis": "banding",
+ "judul": "Imunitas bawaan vs adaptif",
+ "caption": "Bawaan cepat tapi umum; adaptif lambat tapi spesifik dan punya memori.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Daftar sel dan sifat memori dari Robbins.",
+ "cek": [
+  "bawaan",
+  "adaptif",
+  "NK",
+  "komplemen"
+ ],
+ "baris": [
+  "Kecepatan",
+  "Kekhasan",
+  "Pelaku"
+ ],
+ "panel": [
+  {
+   "judul": "Bawaan (innate)",
+   "nada": "info",
+   "nilai": [
+    "Cepat (menit–jam)",
+    "Umum, tanpa memori",
+    "Fagosit, **sel NK**, **komplemen** (C5a menarik makrofag)"
+   ]
+  },
+  {
+   "judul": "Adaptif",
+   "nada": "good",
+   "nilai": [
+    "Lambat (hari)",
+    "**Spesifik**, punya **memori**",
+    "Limfosit T dan B, antibodi (IgG, IgA, IgM, IgE)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "bab": "cns-eye",
+ "judul": "Central Nervous System & Eye Pathology",
+ "jumlah": 13,
+ "soal": [
+  {
+   "id": "cns-eye-397",
+   "bab": "cns-eye",
+   "nomorAsli": 397,
+   "subtopik": "trauma-ssp",
+   "stem": "Xeno (17 tahun) mengalami benturan pada sisi temporal kepala saat bermain baseball (atau kecelakaan motor). Awalnya ia tidak kehilangan kesadaran (lucid interval), namun beberapa jam kemudian mengeluh pusing hebat dan muntah akibat perdarahan epidural. Kondisi yang paling mungkin ditemukan saat operasi adalah...",
+   "opsi": {
+    "A": "Robekan pada cabang arteri meningea media",
+    "B": "Robekan pada vena jembatan (bridging veins)",
+    "C": "Ruptur aneurisma berry sirkulus Willisi",
+    "D": "Ruptur malformasi arteriovenosa kortikal",
+    "E": "Perdarahan kontusio pada korteks serebri langsung"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Hematoma epidural klasik terjadi akibat trauma regio temporal yang merobek arteri meningea media, sering disertai lucid interval sebelum penurunan kesadaran.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#trauma-ssp"
+  },
+  {
+   "id": "cns-eye-398",
+   "bab": "cns-eye",
+   "nomorAsli": 398,
+   "subtopik": "serebrovaskular",
+   "stem": "Ruptur aneurisma sakular (berry aneurysm) pada pembuluh darah sirkulus Willisi paling sering menyebabkan perdarahan pada kompartemen...",
+   "opsi": {
+    "A": "Ruang epidural",
+    "B": "Parenkim serebelum",
+    "C": "Ruang subdural",
+    "D": "Nukleus talamus",
+    "E": "Ruang subaraknoid (subarachnoid space)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Ruptur aneurisma sakular (berry aneurysm) di sirkulus Willisi merupakan penyebab tersering perdarahan subaraknoid spontan non-traumatik.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#serebrovaskular",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "cns-eye-399",
+   "bab": "cns-eye",
+   "nomorAsli": 399,
+   "subtopik": "serebrovaskular",
+   "stem": "Nava (65 tahun) dengan riwayat hipertensi kronis tiba-tiba mengalami hemiparesis mendadak dan penurunan kesadaran. Pemeriksaan CT-scan kepala menunjukkan perdarahan intraserebral luas di area basal ganglia. Penyebab tersering kondisi tersebut adalah...",
+   "opsi": {
+    "A": "Infark embolik kardiogenik",
+    "B": "Trauma kepala tumpul ringan",
+    "C": "Ruptur aneurisma sakular arteri serebri anterior",
+    "D": "Angioma kavernosa kongenital",
+    "E": "Ruptur pembuluh darah kecil akibat hipertensi (hypertensive small vessel rupture)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Hipertensi kronis merusak arteriol kecil (arteriolosklerosis/mikroaneurisma Charcot-Bouchard) yang mudah ruptur dan menyebabkan perdarahan intraserebral di ganglia basalis.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#serebrovaskular",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "cns-eye-400",
+   "bab": "cns-eye",
+   "nomorAsli": 400,
+   "subtopik": "serebrovaskular",
+   "stem": "Xeno (30 tahun) sering mengalami kejang berulang. Hasil MRI otak menunjukkan adanya kelainan pembuluh darah berupa jalinan kusut arteri dan vena abnormal di area subkortikal lobus temporalis. Kelainan vaskular yang paling mungkin adalah...",
+   "opsi": {
+    "A": "Telangiektasia kapiler",
+    "B": "Hemangioma kavernosa",
+    "C": "Varises vena kortikal",
+    "D": "Angioma vena sederhana",
+    "E": "Malformasi arteriovenosa (arteriovenous malformation)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Malformasi arteriovenosa (AVM) adalah kelainan vaskular berupa jalinan kusut arteri dan vena abnormal tanpa kapiler perantara yang sering memicu kejang atau perdarahan.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#serebrovaskular",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "cns-eye-401",
+   "bab": "cns-eye",
+   "nomorAsli": 401,
+   "subtopik": "histologi-edema-hidrosefalus",
+   "stem": "Zizi (6 tahun) mengalami kejang dan muntah proyektil. Pemeriksaan CT-scan kepala menunjukkan adanya sumbatan pada foramen Monro yang menyebabkan pelebaran ventrikel lateral. Jenis hidrosefalus yang dialami Zizi adalah...",
+   "opsi": {
+    "A": "Hidrosefalus idiopatik tekanan normal",
+    "B": "Hidrosefalus komunikans",
+    "C": "Hidrosefalus non-komunikans (obstruktif)",
+    "D": "Hidrosefalus ex vacuo",
+    "E": "Hidrosefalus kompensatorik"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Sumbatan pada sistem ventrikel seperti foramen Monro menghambat aliran cairan serebrospinal sehingga menimbulkan hidrosefalus non-komunikans (obstruktif).",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#histologi-edema-hidrosefalus"
+  },
+  {
+   "id": "cns-eye-402",
+   "bab": "cns-eye",
+   "nomorAsli": 402,
+   "subtopik": "degeneratif",
+   "stem": "Xeno (70 tahun) dibawa anaknya ke dokter karena sering lupa secara progresif dan dicurigai menderita penyakit Alzheimer. Untuk menyingkirkan kemungkinan tumor, dilakukan CT-scan kepala. Gambaran CT-scan yang paling mungkin ditemukan adalah...",
+   "opsi": {
+    "A": "Atrofi otak saja tanpa perubahan ventrikel",
+    "B": "Hidrosefalus ex vacuo saja tanpa penyusutan girus",
+    "C": "Hidrosefalus komunikans obstruktif",
+    "D": "Atrofi otak disertai hidrosefalus ex vacuo",
+    "E": "Atrofi otak disertai hidrosefalus non-komunikans"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Penyakit Alzheimer menyebabkan atrofi korteks serebri difus (pelebaran sulkus, penyempitan girus) disertai pelebaran ventrikel kompensatorik yang disebut hidrosefalus ex vacuo.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#degeneratif"
+  },
+  {
+   "id": "cns-eye-403",
+   "bab": "cns-eye",
+   "nomorAsli": 403,
+   "subtopik": "kongenital-infeksi",
+   "stem": "Gambaran histopatologi khas pada selaput meningen yang menandai diagnosis meningitis tuberkulosa adalah...",
+   "opsi": {
+    "A": "Granuloma dengan sel epiteloid dan sel datia Langhans (serta eksudat fibrinosa basal)",
+    "B": "Infiltrat purulen eksklusif sel neutrofil saja",
+    "C": "Proliferasi sel histiosit busa tanpa nekrosis",
+    "D": "Infiltrat limfosit murni tanpa makrofag epiteloid",
+    "E": "Jaringan granulasi benda asing"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Meningitis tuberkulosa secara histopatologis khas menunjukkan eksudat fibrinosa di basis otak dengan radang granulomatosa berisi sel epiteloid dan sel datia Langhans.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#kongenital-infeksi",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "cns-eye-404",
+   "bab": "cns-eye",
+   "nomorAsli": 404,
+   "subtopik": "tumor-ssp-lain",
+   "stem": "Nava (45 tahun) mengeluh sering pusing. Hasil CT-scan kepala menunjukkan massa tumor pada lobus parietal kanan yang melekat erat pada duramater dan berbatas tegas. Jenis tumor intrakranial yang paling mungkin pada Nava adalah...",
+   "opsi": {
+    "A": "Astrocytoma difus",
+    "B": "Oligodendroglioma",
+    "C": "Ependymoma",
+    "D": "Meningioma",
+    "E": "Limfoma primer SSP"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Meningioma adalah tumor intrakranial jinak tersering pada dewasa yang berasal dari sel meningotelial araknoid, berbatas tegas, dan melekat erat pada duramater.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#tumor-ssp-lain"
+  },
+  {
+   "id": "cns-eye-405",
+   "bab": "cns-eye",
+   "nomorAsli": 405,
+   "subtopik": "tumor-ssp-lain",
+   "stem": "[Soal Gambar] Nava (40 tahun) mengeluh pusing sejak 3 bulan terakhir dan setelah dilakukan CT-scan serta operasi tumor otak ditemukan gambaran histopatologi pusaran sel (whorl pattern) dengan psammoma bodies. Diagnosis yang paling tepat adalah...",
+   "opsi": {
+    "A": "Ependymoma",
+    "B": "Astrocytoma",
+    "C": "Oligodendroglioma",
+    "D": "Schwannoma",
+    "E": "Meningioma"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Gambaran histopatologi pusaran sel meningotelial (whorl pattern) disertai kalsifikasi konsentris berupa psammoma bodies merupakan ciri khas meningioma.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#tumor-ssp-lain",
+   "catatanGambar": "Soal bertanda [Soal Gambar] tetapi gambarnya tidak ada di file sumber."
+  },
+  {
+   "id": "cns-eye-406",
+   "bab": "cns-eye",
+   "nomorAsli": 406,
+   "subtopik": "saraf-tepi",
+   "stem": "[Soal Gambar] Nava (45 tahun) memiliki tumor pada sudut serebelopontin (cerebellopontine angle). Pemeriksaan histopatologi menunjukkan pola bifasik area seluler padat (Antoni A dengan Verocay bodies) dan area longgar (Antoni B). Diagnosis yang paling tepat adalah...",
+   "opsi": {
+    "A": "Meningioma",
+    "B": "Schwannoma",
+    "C": "Neurofibroma",
+    "D": "Oligodendroglioma",
+    "E": "Astrocytoma"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Schwannoma sudut serebelopontin (vestibular) memiliki gambaran histopatologis bifasik khas berupa area padat Antoni A dengan Verocay bodies dan area longgar Antoni B.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#saraf-tepi",
+   "catatanGambar": "Soal bertanda [Soal Gambar] tetapi gambarnya tidak ada di file sumber."
+  },
+  {
+   "id": "cns-eye-407",
+   "bab": "cns-eye",
+   "nomorAsli": 407,
+   "subtopik": "glioma",
+   "stem": "[Soal Gambar] Xeno (50 tahun) memiliki tumor otak dengan gambaran CT-scan lesi penyangatan cincin (ring-enhancing lesion) disertai nekrosis sentral luas dan histopatologi sel pleomorfik dengan pseudopalisading necrosis serta proliferasi mikrovaskular. Diagnosis yang paling tepat adalah...",
+   "opsi": {
+    "A": "Oligodendroglioma anaplastik",
+    "B": "Glioblastoma (glioblastoma multiforme)",
+    "C": "Meningioma anaplastik",
+    "D": "Ependymoma anaplastik",
+    "E": "Limfoma serebri primer"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Glioblastoma (WHO grade 4) khas menunjukkan lesi ring-enhancing pada CT serta sel pleomorfik dengan pseudopalisading necrosis dan proliferasi mikrovaskular.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#glioma",
+   "catatanGambar": "Soal bertanda [Soal Gambar] tetapi gambarnya tidak ada di file sumber."
+  },
+  {
+   "id": "cns-eye-408",
+   "bab": "cns-eye",
+   "nomorAsli": 408,
+   "subtopik": "tumor-ssp-lain",
+   "stem": "Zizi (5 tahun) mengalami hidrosefalus akibat adanya tumor ganas berdiferensiasi buruk (embrional) di area serebelum. Jenis tumor otak anak yang paling mungkin pada Zizi adalah...",
+   "opsi": {
+    "A": "Glioblastoma multiforme",
+    "B": "Oligodendroglioma",
+    "C": "Schwannoma akustik",
+    "D": "Medulloblastoma",
+    "E": "Meningioma parasagital"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Meduloblastoma adalah tumor embrional ganas tersering di serebelum anak yang tumbuh cepat di garis tengah dan sering menyumbat aliran CSF menyebabkan hidrosefalus.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#tumor-ssp-lain"
+  },
+  {
+   "id": "cns-eye-409",
+   "bab": "cns-eye",
+   "nomorAsli": 409,
+   "subtopik": "tumor-ssp-lain",
+   "stem": "Xeno (68 tahun) datang dengan keluhan penglihatan kabur. Pemeriksaan funduskopi menemukan massa berpigmen pada lapisan koroid mata. Berdasarkan epidemiologi tumor intraokular primer ganas tersering pada orang dewasa, diagnosis yang paling mungkin adalah...",
+   "opsi": {
+    "A": "Hemangioma koroid",
+    "B": "Nevus koroid jinak",
+    "C": "Metastasis tumor payudara",
+    "D": "Retinoblastoma",
+    "E": "Melanoma koroid (uveal melanoma)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Melanoma uvea/koroid merupakan tumor ganas intraokular primer tersering pada orang dewasa yang tampak sebagai massa berpigmen di lapisan koroid.",
+    "opsi": {}
+   },
+   "tautanBagian": "cns-eye#tumor-ssp-lain"
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 13,
+  "meragukan": 0,
+  "tanpaGambar": 3,
+  "cueing": 4
+ }
+}

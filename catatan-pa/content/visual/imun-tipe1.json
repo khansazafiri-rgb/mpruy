@@ -1,0 +1,48 @@
+{
+ "id": "imun-tipe1",
+ "jenis": "alur",
+ "judul": "Reaksi alergi cepat (tipe I): dari sensitisasi sampai gejala",
+ "caption": "Reaksi baru terjadi pada paparan ulang, setelah tubuh ‘disiapkan’ lebih dulu.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Peran Th2 dan IL-4 dari Robbins.",
+ "cek": [
+  "IgE",
+  "IL-4",
+  "histamin",
+  "sel mast"
+ ],
+ "langkah": [
+  {
+   "t": "Paparan pertama alergen",
+   "d": "Mis. debu rumah. Belum ada gejala.",
+   "nada": "info"
+  },
+  {
+   "t": "Sel T helper (Th2) merangsang sel B",
+   "d": "IL-4 membuat sel B beralih membuat **IgE**.",
+   "nada": "info"
+  },
+  {
+   "t": "IgE menempel pada sel mast (sensitisasi)",
+   "d": "Sel mast kini ‘terisi’ dan siap meledak.",
+   "nada": "warn"
+  },
+  {
+   "t": "Paparan ulang: alergen mengikat silang IgE",
+   "d": "Terjadi **degranulasi** sel mast.",
+   "nada": "bad"
+  },
+  {
+   "t": "Histamin dan mediator lain keluar",
+   "d": "Vasodilatasi, permeabilitas naik, kontraksi otot polos.",
+   "nada": "bad"
+  },
+  {
+   "t": "Gejala",
+   "d": "Urtikaria, bronkospasme, sampai syok anafilaktik.",
+   "nada": "bad"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "hemodynamic",
+ "no": 5,
+ "judul": "Hemodynamic Disorder, Thromboembolism & Shock",
+ "judulId": "Gangguan cairan dan aliran darah: edema, perdarahan, trombosis, emboli, infark, syok",
+ "sumberPpt": "K6_Hemodynamic Disorder, Thromboembolism, Shock.pdf",
+ "kolomSoal": "Hemodynamic Disorder, Thromboembolism, & Shock",
+ "pembuka": {
+  "pertanyaan": "Seseorang mengalami kecelakaan, tekanan darahnya turun, nadi cepat, kulit dingin. Tiga hal berbeda (darah hilang, jantung gagal, infeksi berat) bisa membawa ke keadaan yang sama. Apa kesamaan akhirnya, dan mengapa ia mematikan?",
+  "jawabanDiBagian": "syok"
+ },
+ "urutan": [
+  "pengantar",
+  "edema",
+  "hiperemia",
+  "perdarahan",
+  "trombosis",
+  "emboli",
+  "infark",
+  "syok"
+ ],
+ "slideTotal": 48,
+ "slideDilewati": {
+  "1": "judul",
+  "48": "penutup"
+ },
+ "peta": null,
+ "ppt": "K6_Hemodynamic Disorder, Thromboembolism, Shock.pdf"
+}

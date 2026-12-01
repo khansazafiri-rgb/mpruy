@@ -1,0 +1,322 @@
+{
+ "xs2_1": {
+  "src": "s2_1.jpg",
+  "slide": 2,
+  "clip": null,
+  "alt": "Skema anatomi sistem genitalia pria (irisan sagital penis, testis, prostat, dan kandung kemih).",
+  "caption": "Skema anatomi sistem genitalia pria (irisan sagital penis, testis, prostat, dan kandung kemih).",
+  "lihat": "Kenali hubungan anatomis uretra, prostat, dan korpus penis sebagai dasar lokasi kelainan."
+ },
+ "xs7_1": {
+  "src": "s7_1.jpg",
+  "slide": 7,
+  "clip": null,
+  "alt": "Ilustrasi malformasi kongenital penis (variasi letak muara uretra abnormal).",
+  "caption": "Ilustrasi malformasi kongenital penis (variasi letak muara uretra abnormal).",
+  "lihat": "Bandingkan variasi posisi bukaan uretra sepanjang batang hingga glans penis."
+ },
+ "xs8_1": {
+  "src": "s8_1.jpg",
+  "slide": 8,
+  "clip": null,
+  "alt": "Hipospadia: muara orifisium uretra eksterna terbuka pada permukaan ventral penis.",
+  "caption": "Hipospadia: muara orifisium uretra eksterna terbuka pada permukaan ventral penis.",
+  "lihat": "Perhatikan posisi kateter yang masuk melalui lubang uretra di sisi bawah (ventral) penis."
+ },
+ "xs8_2": {
+  "src": "s8_2.jpg",
+  "slide": 8,
+  "clip": null,
+  "alt": "Hipospadia distal: bukaan uretra terletak di sisi ventral glans penis.",
+  "caption": "Hipospadia distal: bukaan uretra terletak di sisi ventral glans penis.",
+  "lihat": "Amati celah orifisium uretra yang bergeser ke bawah ujung glans."
+ },
+ "xs9_2": {
+  "src": "s9_2.jpg",
+  "slide": 9,
+  "clip": null,
+  "alt": "Epispadia: muara uretra terletak abnormal pada permukaan dorsal (atas) penis.",
+  "caption": "Epispadia: muara uretra terletak abnormal pada permukaan dorsal (atas) penis.",
+  "lihat": "Perhatikan bukaan saluran uretra yang menghadap ke sisi atas (dorsal)."
+ },
+ "xs14_1": {
+  "src": "s14_1.png",
+  "slide": 14,
+  "clip": null,
+  "alt": "Ilustrasi fimosis: cincin preputium menyempit sehingga tidak dapat ditarik ke belakang glans.",
+  "caption": "Ilustrasi fimosis: cincin preputium menyempit sehingga tidak dapat ditarik ke belakang glans.",
+  "lihat": "Perhatikan ujung preputium yang menutupi rapat dan menyempit di depan glans."
+ },
+ "xs14_2": {
+  "src": "s14_2.png",
+  "slide": 14,
+  "clip": null,
+  "alt": "Ilustrasi parafimosis dengan edema: preputium menjepit di belakang glans menimbulkan pembengkakan.",
+  "caption": "Ilustrasi parafimosis dengan edema: preputium menjepit di belakang glans menimbulkan pembengkakan.",
+  "lihat": "Amati jeratan preputium di belakang sulkus koronarius yang menyebabkan glans membengkak."
+ },
+ "xs20_1": {
+  "src": "s20_1.jpg",
+  "slide": 20,
+  "clip": null,
+  "alt": "Mikroskopis kondiloma akuminata (pembesaran lemah): proyeksi papilar bercabang dilapisi epitel skuamosa.",
+  "caption": "Mikroskopis kondiloma akuminata (pembesaran lemah): proyeksi papilar bercabang dilapisi epitel skuamosa.",
+  "lihat": "Cari tonjolan papilar dengan inti fibrovaskular yang dilapisi epitel skuamosa menebal."
+ },
+ "xs20_2": {
+  "src": "s20_2.jpg",
+  "slide": 20,
+  "clip": null,
+  "alt": "Mikroskopis kondiloma akuminata (pembesaran kuat): koilositosis berupa vakuola halo jernih di sekitar inti berkerut.",
+  "caption": "Mikroskopis kondiloma akuminata (pembesaran kuat): koilositosis berupa vakuola halo jernih di sekitar inti berkerut.",
+  "lihat": "Fokus pada sel epitel dengan ruang jernih (halo) tegas mengelilingi inti gelap."
+ },
+ "xs21_1": {
+  "src": "s21_1.jpg",
+  "slide": 21,
+  "clip": null,
+  "alt": "Mikroskopis Bowen disease (karsinoma in situ penis): displasia berat seluruh ketebalan epitel dengan membran basalis utuh (kiri) dan atipia inti serta mitosis (kanan).",
+  "caption": "Mikroskopis Bowen disease (karsinoma in situ penis): displasia berat seluruh ketebalan epitel dengan membran basalis utuh (kiri) dan atipia inti serta mitosis (kanan).",
+  "lihat": "Perhatikan batas bawah epitel yang masih rata tanpa invasi ke stroma meski sel di atasnya sangat atipik."
+ },
+ "xs23_1": {
+  "src": "s23_1.jpg",
+  "slide": 23,
+  "clip": null,
+  "alt": "Makroskopis karsinoma penis: massa infiltratif keras berulserasi pada glans penis.",
+  "caption": "Makroskopis karsinoma penis: massa infiltratif keras berulserasi pada glans penis.",
+  "lihat": "Perhatikan lesi ulseratif destruktif yang menggantikan bentuk normal glans."
+ },
+ "xs23_3": {
+  "src": "s23_3.jpg",
+  "slide": 23,
+  "clip": null,
+  "alt": "Makroskopis SCC penis: massa tumor eksofitik kemerahan dan berulserasi pada distal penis.",
+  "caption": "Makroskopis SCC penis: massa tumor eksofitik kemerahan dan berulserasi pada distal penis.",
+  "lihat": "Amati pertumbuhan massa tidak teratur yang rapuh dan kemerahan di ujung penis."
+ },
+ "xs24_2": {
+  "src": "s24_2.jpg",
+  "slide": 24,
+  "clip": null,
+  "alt": "Mikroskopis SCC penis: pulau-pulau epitel skuamosa ganas menginvasi stroma disertai mutiara keratin (keratin pearl).",
+  "caption": "Mikroskopis SCC penis: pulau-pulau epitel skuamosa ganas menginvasi stroma disertai mutiara keratin (keratin pearl).",
+  "lihat": "Cari pusaran keratin merah muda konsentris di tengah pulau sel epitel ganas yang menyusup ke stroma."
+ },
+ "xs28_1": {
+  "src": "s28_1.jpg",
+  "slide": 28,
+  "clip": null,
+  "alt": "Skema anatomi isi skrotum: testis, epididimis, rongga tunika vaginalis, dan korda spermatika.",
+  "caption": "Skema anatomi isi skrotum: testis, epididimis, rongga tunika vaginalis, dan korda spermatika.",
+  "lihat": "Perhatikan kantung tunika vaginalis yang melapisi sisi anterior testis tempat cairan dapat menumpuk."
+ },
+ "xs30_1": {
+  "src": "s30_1.jpg",
+  "slide": 30,
+  "clip": null,
+  "alt": "Skema hidrokel tunika vaginalis: penimbunan cairan serosa jernih di dalam rongga tunika vaginalis mengelilingi testis.",
+  "caption": "Skema hidrokel tunika vaginalis: penimbunan cairan serosa jernih di dalam rongga tunika vaginalis mengelilingi testis.",
+  "lihat": "Perhatikan testis yang tetap utuh di belakang rongga berisi cairan serosa."
+ },
+ "xs31_1": {
+  "src": "s31_1.jpg",
+  "slide": 31,
+  "clip": null,
+  "alt": "Makroskopis hidrokel: kantung tunika vaginalis yang melebar besar dan berdinding tebal di sekitar testis.",
+  "caption": "Makroskopis hidrokel: kantung tunika vaginalis yang melebar besar dan berdinding tebal di sekitar testis.",
+  "lihat": "Amati ukuran rongga kantung yang jauh lebih besar dibanding parenkim testis di bagian bawah."
+ },
+ "xs32_1": {
+  "src": "s32_1.jpg",
+  "slide": 32,
+  "clip": null,
+  "alt": "Hematokel tunika vaginalis: akumulasi darah dan bekuan cokelat gelap di dalam rongga tunika vaginalis.",
+  "caption": "Hematokel tunika vaginalis: akumulasi darah dan bekuan cokelat gelap di dalam rongga tunika vaginalis.",
+  "lihat": "Bandingkan isi gelap kecokelatan (darah) ini dengan cairan jernih pada hidrokel."
+ },
+ "xs38_1": {
+  "src": "s38_1.jpg",
+  "slide": 38,
+  "clip": null,
+  "alt": "Ilustrasi kriptorkismus: jalur penurunan testis dan lokasi tertahannya testis di abdomen atau kanalis inguinalis.",
+  "caption": "Ilustrasi kriptorkismus: jalur penurunan testis dan lokasi tertahannya testis di abdomen atau kanalis inguinalis.",
+  "lihat": "Perhatikan posisi testis yang tidak mencapai kantung skrotum."
+ },
+ "xs39_1": {
+  "src": "s39_1.jpg",
+  "slide": 39,
+  "clip": null,
+  "alt": "Makroskopis atrofi testis sekunder akibat kriptorkismus: ukuran testis mengecil dan tampak pucat.",
+  "caption": "Makroskopis atrofi testis sekunder akibat kriptorkismus: ukuran testis mengecil dan tampak pucat.",
+  "lihat": "Bandingkan ukuran kecil parenkim testis terhadap penggaris di sampingnya."
+ },
+ "xs40_1": {
+  "src": "s40_1.jpg",
+  "slide": 40,
+  "clip": null,
+  "alt": "Perbandingan histologi: (A) testis normal dengan tubulus berspermatogenesis aktif vs (B) atrofi testis tanpa spermatogenesis, penebalan membran basalis, dan tampak peningkatan sel Leydig interstisial.",
+  "caption": "Perbandingan histologi: (A) testis normal dengan tubulus berspermatogenesis aktif vs (B) atrofi testis tanpa spermatogenesis, penebalan membran basalis, dan tampak peningkatan sel Leydig interstisial.",
+  "lihat": "Bandingkan rongga tubulus padat sel germinal (kiri) dengan tubulus kosong berpenebalan dinding (kanan)."
+ },
+ "xs47_1": {
+  "src": "s47_1.jpg",
+  "slide": 47,
+  "clip": null,
+  "alt": "Makroskopis epididimitis akut gonokokal: epididimis (kiri) membesar dan digantikan abses kuning pucat di samping testis normal (kanan).",
+  "caption": "Makroskopis epididimitis akut gonokokal: epididimis (kiri) membesar dan digantikan abses kuning pucat di samping testis normal (kanan).",
+  "lihat": "Bandingkan jaringan epididimis yang rusak berisi abses di kiri dengan parenkim testis utuh di kanan."
+ },
+ "xs54_1": {
+  "src": "s54_1.jpg",
+  "slide": 54,
+  "clip": null,
+  "alt": "Makroskopis seminoma testis: massa pucat berbatas tegas, homogen, berdaging tanpa perdarahan luas.",
+  "caption": "Makroskopis seminoma testis: massa pucat berbatas tegas, homogen, berdaging tanpa perdarahan luas.",
+  "lihat": "Perhatikan warna pucat homogen dan batas massa yang rapi."
+ },
+ "xs55_1": {
+  "src": "s55_1.jpg",
+  "slide": 55,
+  "clip": null,
+  "alt": "Makroskopis seminoma testis dengan fokus perdarahan dan nekrosis.",
+  "caption": "Makroskopis seminoma testis dengan fokus perdarahan dan nekrosis.",
+  "lihat": "Amati area kemerahan fokal di tengah massa seminoma yang lobular pucat."
+ },
+ "xs56_1": {
+  "src": "s56_1.jpg",
+  "slide": 56,
+  "clip": null,
+  "alt": "Mikroskopis seminoma (pembesaran lemah): lobulus sel tumor pucat dipisahkan septa fibrosa berinfiltrat limfosit.",
+  "caption": "Mikroskopis seminoma (pembesaran lemah): lobulus sel tumor pucat dipisahkan septa fibrosa berinfiltrat limfosit.",
+  "lihat": "Cari pita-pita sel kecil ungu gelap (limfosit) yang membagi kelompok sel tumor pucat."
+ },
+ "xs57_1": {
+  "src": "s57_1.jpg",
+  "slide": 57,
+  "clip": null,
+  "alt": "Mikroskopis seminoma (pembesaran kuat): sel besar berbatas tegas, sitoplasma jernih pucat, nukleolus menonjol, dan infiltrat limfosit.",
+  "caption": "Mikroskopis seminoma (pembesaran kuat): sel besar berbatas tegas, sitoplasma jernih pucat, nukleolus menonjol, dan infiltrat limfosit.",
+  "lihat": "Perhatikan sel besar seragam dengan batas sitoplasma tegas dan inti bulat bernukleolus jelas."
+ },
+ "xs60_1": {
+  "src": "s60_1.jpg",
+  "slide": 60,
+  "clip": null,
+  "alt": "Makroskopis embryonal carcinoma testis: massa hemoragik kemerahan (kontras dengan seminoma yang pucat homogen).",
+  "caption": "Makroskopis embryonal carcinoma testis: massa hemoragik kemerahan (kontras dengan seminoma yang pucat homogen).",
+  "lihat": "Bandingkan warna merah gelap hemoragik ini dengan warna pucat homogen pada seminoma."
+ },
+ "xs62_1": {
+  "src": "s62_1.jpg",
+  "slide": 62,
+  "clip": null,
+  "alt": "Mikroskopis embryonal carcinoma: sel-sel primitif hiperkromatik anaplastik membentuk lembaran dan struktur kelenjar ireguler.",
+  "caption": "Mikroskopis embryonal carcinoma: sel-sel primitif hiperkromatik anaplastik membentuk lembaran dan struktur kelenjar ireguler.",
+  "lihat": "Perhatikan inti gelap pleomorfik yang padat tanpa batas sitoplasma jernih seperti seminoma."
+ },
+ "xs65_1": {
+  "src": "s65_1.jpg",
+  "slide": 65,
+  "clip": null,
+  "alt": "Mikroskopis choriocarcinoma testis: sel sitotrofoblas jernih dan sel sinsitiotrofoblas raksasa eosinofilik berinti banyak gelap, disertai perdarahan luas.",
+  "caption": "Mikroskopis choriocarcinoma testis: sel sitotrofoblas jernih dan sel sinsitiotrofoblas raksasa eosinofilik berinti banyak gelap, disertai perdarahan luas.",
+  "lihat": "Cari sel besar merah muda berinti banyak gelap (sinsitiotrofoblas) di tepi massa sel kuboidal pucat."
+ },
+ "xs67_1": {
+  "src": "s67_1.jpg",
+  "slide": 67,
+  "clip": null,
+  "alt": "Makroskopis teratoma (kista dermoid) testis: rongga kista berbatas tegas berisi materi sebum/keratin.",
+  "caption": "Makroskopis teratoma (kista dermoid) testis: rongga kista berbatas tegas berisi materi sebum/keratin.",
+  "lihat": "Perhatikan rongga kistik bulat berisi massa kekuningan di dalam parenkim testis."
+ },
+ "xs68_1": {
+  "src": "s68_1.jpg",
+  "slide": 68,
+  "clip": null,
+  "alt": "Mikroskopis teratoma testis: campuran tak teratur struktur kelenjar, pulau kartilago kebiruan, otot polos, dan stroma imatur.",
+  "caption": "Mikroskopis teratoma testis: campuran tak teratur struktur kelenjar, pulau kartilago kebiruan, otot polos, dan stroma imatur.",
+  "lihat": "Identifikasi pulau kartilago kebiruan dan lumen-lumen kelenjar dari berbagai lapisan germinal."
+ },
+ "xs70_1": {
+  "src": "s70_1.jpg",
+  "slide": 70,
+  "clip": null,
+  "alt": "Mikroskopis mixed germ cell tumor: campuran teratoma imatur dengan komponen embryonal carcinoma.",
+  "caption": "Mikroskopis mixed germ cell tumor: campuran teratoma imatur dengan komponen embryonal carcinoma.",
+  "lihat": "Amati lebih dari satu pola jaringan tumor yang berdampingan dalam satu sediaan."
+ },
+ "xs80_1": {
+  "src": "s80_1.jpg",
+  "slide": 80,
+  "clip": null,
+  "alt": "Ilustrasi prostatitis: kelenjar prostat membengkak dengan infiltrat sel radang di dalam asini dan stroma prostat.",
+  "caption": "Ilustrasi prostatitis: kelenjar prostat membengkak dengan infiltrat sel radang di dalam asini dan stroma prostat.",
+  "lihat": "Perhatikan posisi prostat di bawah kandung kemih yang menjepit uretra saat meradang."
+ },
+ "xs84_1": {
+  "src": "s84_1.jpg",
+  "slide": 84,
+  "clip": null,
+  "alt": "Skema zona anatomis prostat: zona perifer (PZ, tempat tersering karsinoma), zona sentral (CZ), zona transisional (TZ), dan periuretral (tempat tersering BPH).",
+  "caption": "Skema zona anatomis prostat: zona perifer (PZ, tempat tersering karsinoma), zona sentral (CZ), zona transisional (TZ), dan periuretral (tempat tersering BPH).",
+  "lihat": "Bandingkan letak zona transisional yang mengelilingi uretra dengan zona perifer di bagian posterior."
+ },
+ "xs92_1": {
+  "src": "s92_1.jpg",
+  "slide": 92,
+  "clip": null,
+  "alt": "BPH: (A) nodul-nodul hiperplastik berbatas tegas menekan uretra menjadi celah sempit; (B) irisan mikroskopis utuh menunjukkan nodul kelenjar hiperplastik di kedua sisi uretra.",
+  "caption": "BPH: (A) nodul-nodul hiperplastik berbatas tegas menekan uretra menjadi celah sempit; (B) irisan mikroskopis utuh menunjukkan nodul kelenjar hiperplastik di kedua sisi uretra.",
+  "lihat": "Amati lumen uretra di tengah yang terjepit sempit oleh nodul di kiri dan kanannya."
+ },
+ "xs91_1": {
+  "src": "s91_1.jpg",
+  "slide": 91,
+  "clip": null,
+  "alt": "Makroskopis dan mikroskopis BPH: nodul prostat membesar dengan proliferasi kelenjar hiperplastik dan stroma fibromuskular.",
+  "caption": "Makroskopis dan mikroskopis BPH: nodul prostat membesar dengan proliferasi kelenjar hiperplastik dan stroma fibromuskular.",
+  "lihat": "Perhatikan kelenjar-kelenjar melebar berlipat yang dipisahkan stroma fibromuskular padat."
+ },
+ "xs101_1": {
+  "src": "s101_1.jpg",
+  "slide": 101,
+  "clip": null,
+  "alt": "Makroskopis irisan prostat: fokus adenokarsinoma kuning keabu-abuan di zona perifer (panah).",
+  "caption": "Makroskopis irisan prostat: fokus adenokarsinoma kuning keabu-abuan di zona perifer (panah).",
+  "lihat": "Perhatikan letak tumor di tepi luar (zona perifer) prostat, bukan di sekitar uretra."
+ },
+ "xs102_1": {
+  "src": "s102_1.jpg",
+  "slide": 102,
+  "clip": null,
+  "alt": "Biopsi jarum prostat: potongan jaringan memanjang untuk menegakkan diagnosis histologis karsinoma prostat.",
+  "caption": "Biopsi jarum prostat: potongan jaringan memanjang untuk menegakkan diagnosis histologis karsinoma prostat.",
+  "lihat": "Amati bentuk inti silinder jaringan hasil transrectal needle biopsy."
+ },
+ "xs105_1": {
+  "src": "s105_1.jpg",
+  "slide": 105,
+  "clip": null,
+  "alt": "Mikroskopis adenokarsinoma prostat: kelenjar ganas kecil berdesakan di antara kelenjar jinak besar (kiri), dengan inti membesar dan nukleolus menonjol (kanan).",
+  "caption": "Mikroskopis adenokarsinoma prostat: kelenjar ganas kecil berdesakan di antara kelenjar jinak besar (kiri), dengan inti membesar dan nukleolus menonjol (kanan).",
+  "lihat": "Bandingkan kelenjar jinak yang besar berlipat di atas dengan kelenjar ganas kecil berlapis tunggal di bawahnya."
+ },
+ "xs106_1": {
+  "src": "s106_1.jpg",
+  "slide": 106,
+  "clip": null,
+  "alt": "Derajat histologis Gleason adenokarsinoma prostat: kelenjar kecil seragam berdesakan (atas, derajat rendah) hingga lembaran sel padat tak membentuk kelenjar (bawah, derajat tinggi).",
+  "caption": "Derajat histologis Gleason adenokarsinoma prostat: kelenjar kecil seragam berdesakan (atas, derajat rendah) hingga lembaran sel padat tak membentuk kelenjar (bawah, derajat tinggi).",
+  "lihat": "Bandingkan arsitektur kelenjar yang masih jelas di panel atas dengan lembaran padat anaplastik di panel bawah."
+ },
+ "xs107_1": {
+  "src": "s107_1.jpg",
+  "slide": 107,
+  "clip": null,
+  "alt": "Metastasis osteoblastik karsinoma prostat pada korpus vertebra: tampak nodul-nodul putih padat (pembentukan tulang baru) di sepanjang tulang belakang.",
+  "caption": "Metastasis osteoblastik karsinoma prostat pada korpus vertebra: tampak nodul-nodul putih padat (pembentukan tulang baru) di sepanjang tulang belakang.",
+  "lihat": "Perhatikan bercak putih padat yang menggantikan sumsum tulang merah pada beberapa korpus vertebra."
+ }
+}

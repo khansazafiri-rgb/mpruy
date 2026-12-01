@@ -1,0 +1,103 @@
+{
+ "id": "mekanisme-jejas",
+ "judul": "Mekanisme jejas virus (tropisme) dan bakteri (endotoksin vs eksotoksin)",
+ "slides": [
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33
+ ],
+ "soal": [
+  242,
+  243,
+  247,
+  248,
+  249,
+  250
+ ],
+ "pemicu": "Mengapa HIV hanya menyerang sel limfosit T CD4+ dan makrofag, mengapa endotoksin bakteri Gram negatif memicu syok septik, dan bagaimana *S. aureus*, *S. pneumoniae*, serta *S. pyogenes* merusak jaringan?",
+ "dariNol": "Mikroba merusak jaringan melalui **kematian sel langsung**, **nekrosis iskemik**, atau **respons imun inang** yang berlebihan.",
+ "standar": "### 1. Mekanisme Jejas Virus (slide 25–28)\nManifestasi infeksi virus terutama ditentukan oleh **tropisme virus (*virus tropism*)**—kemampuan khusus virus menempel dan menginfeksi jenis sel/jaringan tertentu berdasarkan: **(1) reseptor sel inang** (mis. HIV gp120 mengikat CD4 + CXCR4/CCR5 pada sel T & makrofag), **(2) faktor transkripsi spesifik jaringan**, dan **(3) karakteristik lingkungan/suhu** (mis. enterovirus tahan asam lambung dan empedu).\nVirus merusak sel lewat 3 cara: **(1) efek sitopatik langsung** (menghentikan sintesis makromolekul, toksin, apoptosis), **(2) respons imun antivirus**, dan **(3) transformasi ganas** (membajak siklus sel, mis. HPV, EBV).\n*Catatan klinis virus* (⚠️ dari soal #243 / Robbins): ***Measles virus* (virus campak)** khas menimbulkan demam, **bintik/vesikel putih kecil di mukosa mulut (*Koplik spots*)**, diikuti ruam makulopapular kemerahan di seluruh tubuh.\n### 2. Mekanisme Jejas Bakteri dan Toksin (slide 29–33)\nBakteri mencederai inang lewat adhesi, invasi, dan **toksin**:\n{{tabel:0}}\n{{img:s31}}\n{{img:s32}}\n{{kotak:0}}\n{{viz:inf-dinding-toksin}}\n",
+ "ringkas": [
+  "Tropisme virus ditentukan reseptor (HIV gp120→CD4), faktor transkripsi, dan lingkungan. Measles virus → Koplik spots + ruam makulopapular.",
+  "Endotoksin (LPS) = membran luar bakteri Gram negatif (Lipid A → CD14 → TLR4 → syok septik). Eksotoksin = enzim litik, toksin eksfoliatif (S. aureus), toksin A-B, neurotoksin.",
+  "S. pneumoniae = pneumolisin + kapsul antifagositik; S. pyogenes = mimikri molekuler."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini juga **sangat padat soal (6 soal: #242, #243, #247–#250)**! Hafalkan: **#242** (kekhususan virus menginfeksi sel/jaringan tertentu → **Tropisme virus**), **#243** (demam + **Koplik spots** di mulut + ruam makulopapular → ***Measles virus***), **#247** (LPS pemicu syok septik → **Endotoksin pada membran luar bakteri Gram negatif**), **#248** (virulensi *S. aureus* → **Menghasilkan enzim litik dan toksin eksfoliatif [A-B]**), **#249** (virulensi *S. pneumoniae* → **Menghasilkan enzim litik [pneumolisin] dan kapsul antifagositik**), dan **#250** (bakteri dengan **mimikri molekuler** → ***Streptococcus pyogenes***)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Endotoksin vs Eksotoksin dan virulensi bakteri utama (slide 30–33 + ⚠️ soal #248–#250 / Robbins)",
+   "kolom": [
+    "Mekanisme / Bakteri",
+    "Komponen & cara kerja"
+   ],
+   "baris": [
+    [
+     "**Endotoksin (LPS)**",
+     "**Lipopolisakarida pada membran luar (*outer membrane*) bakteri Gram negatif**; bagian **Lipid A** mengikat **CD14 → Toll-like receptor 4 (TLR4)** pada leukosit → aktivasi inflamasi masif & **syok septik**"
+    ],
+    [
+     "**Eksotoksin — Enzim & Toksin A-B**",
+     "Enzim litik (protease, hialuronidase, koagulase, fibrinolisin); **toksin eksfoliatif *S. aureus*** memutus ikatan keratinosit epidermis; **toksin A-B** (komponen B mengikat reseptor, komponen A aktif secara enzimatik: *B. anthracis, V. cholerae, C. diphtheriae*)"
+    ],
+    [
+     "**Enterotoksin & Neurotoksin**",
+     "Enterotoksin (diare); neurotoksin menghambat pelepasan neurotransmiter → paralisis otot napas (**tetanus, botulisme**)"
+    ],
+    [
+     "***Staphylococcus aureus***",
+     "Merusak jaringan lewat **enzim litik dan toksin eksfoliatif (A-B)** (kulit merah bernanah / abses)"
+    ],
+    [
+     "***Streptococcus pneumoniae*** (⚠️ soal #249/Robbins)",
+     "Diplokokus Gram positif; virulensi utama = **enzim litik (seperti pneumolisin) dan kapsul antifagositik**"
+    ],
+    [
+     "***Streptococcus pyogenes*** (⚠️ soal #250/Robbins)",
+     "Menghindari eliminasi imun & memicu reaksi silang pascainfeksi (demam rematik / glomerulonefritis) lewat **mimikri molekuler (*molecular mimicry*)**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Di mana letak endotoksin LPS dan reseptor apa yang diaktifkannya pada leukosit inang?",
+   "jawab": "Di membran luar (outer membrane) bakteri Gram negatif; bagian Lipid A mengikat CD14 lalu mengaktifkan Toll-like receptor 4 (TLR4)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Bakteri penyebab reaksi silang pascainfeksi lewat mekanisme mimikri molekuler",
+   "belakang": "Streptococcus pyogenes."
+  }
+ ],
+ "istilah": [
+  "tropisme-virus",
+  "endotoksin"
+ ],
+ "tautan": [
+  "hemodynamic#syok",
+  "immune-system"
+ ],
+ "perluDicek": [
+  "Rincian Koplik spots pada Measles virus (soal #243), pneumolisin & kapsul antifagositik S. pneumoniae (soal #249), dan mimikri molekuler S. pyogenes (soal #250) berasal dari soal tabulasi/Robbins."
+ ],
+ "visual": [
+  {
+   "id": "inf-dinding-toksin",
+   "tipe": "spec",
+   "file": "content/visual/inf-dinding-toksin.json"
+  }
+ ]
+}

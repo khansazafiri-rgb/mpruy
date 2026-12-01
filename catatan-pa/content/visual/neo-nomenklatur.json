@@ -1,0 +1,47 @@
+{
+ "id": "neo-nomenklatur",
+ "jenis": "hierarki",
+ "judul": "Tata nama tumor: lihat asal selnya",
+ "caption": "Epitel → karsinoma, mesenkim → sarkoma. Lalu ingat pengecualian yang sering diujikan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "",
+ "cek": [
+  "karsinoma",
+  "sarkoma",
+  "fibroadenoma",
+  "hamartoma",
+  "choristoma"
+ ],
+ "akar": {
+  "t": "Neoplasma",
+  "anak": [
+   {
+    "t": "Jinak",
+    "nada": "good",
+    "d": "Akhiran **-oma** (epitel: papiloma, adenoma; mesenkim: fibroma, lipoma, leiomioma)."
+   },
+   {
+    "t": "Ganas epitel",
+    "nada": "bad",
+    "d": "**Karsinoma** (skuamosa, adenokarsinoma)."
+   },
+   {
+    "t": "Ganas mesenkim",
+    "nada": "bad",
+    "d": "**Sarkoma** (fibrosarkoma, liposarkoma, angiosarkoma)."
+   },
+   {
+    "t": "Campuran",
+    "nada": "warn",
+    "d": "**Fibroadenoma** (campuran jinak), **tumor Wilms** (campuran ganas)."
+   },
+   {
+    "t": "Mirip tumor, bukan neoplasma sejati",
+    "nada": "info",
+    "d": "**Hamartoma**: jaringan asli organ tumbuh kacau. **Choristoma**: jaringan normal di tempat yang salah (mis. pankreas di dinding lambung)."
+   }
+  ]
+ }
+}

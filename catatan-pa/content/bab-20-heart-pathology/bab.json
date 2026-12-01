@@ -1,0 +1,34 @@
+{
+ "id": "heart-pathology",
+ "no": 20,
+ "judul": "Blood Vessel and Heart Pathology",
+ "judulId": "Patologi Pembuluh Darah dan Jantung",
+ "sumberPpt": "K22_Blood Vessel and Heart.pdf",
+ "kolomSoal": "Heart Pathology",
+ "pembuka": {
+  "pertanyaan": "Seorang pria berusia 45 tahun mengalami serangan jantung akibat sumbatan trombus pada arteri koroner. Satu bulan kemudian, ia bertahan hidup dan kembali beraktivitas—tetapi apakah otot jantung yang mati itu tumbuh kembali menjadi sel otot baru, atau diganti jaringan lain?",
+  "jawabanDiBagian": "infark"
+ },
+ "urutan": [
+  "struktur-anomali",
+  "hipertensi",
+  "aterosklerosis",
+  "aneurisma-raynaud",
+  "vena-tumor-vaskular",
+  "gagal-jantung",
+  "infark",
+  "tumor-jantung"
+ ],
+ "slideTotal": 88,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "pembatas bagian vaskular",
+  "3": "tujuan belajar",
+  "4": "daftar topik vaskular",
+  "63": "pembatas bagian jantung",
+  "68": "daftar topik jantung",
+  "88": "penutup"
+ },
+ "peta": null,
+ "ppt": "K22_Blood Vessel and Heart.pdf"
+}

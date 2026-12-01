@@ -1,0 +1,146 @@
+{
+ "s13c": {
+  "slide": 13,
+  "clip": [
+   -0.18,
+   -0.08,
+   1.18,
+   1.02
+  ],
+  "alt": "Partikulat halus (PM2.5) dan mekanisme inflamasi saluran napas: partikel halus menembus alveoli memicu eksaserbasi asma",
+  "caption": "Partikulat halus (PM2.5) dan mekanisme inflamasi saluran napas: partikel halus menembus alveoli memicu eksaserbasi asma",
+  "lihat": "Semakin kecil ukuran partikel (PM2.5), semakin dalam penetrasinya ke saluran napas kecil."
+ },
+ "s15c": {
+  "slide": 15,
+  "clip": [
+   -0.18,
+   -0.08,
+   1.18,
+   1.02
+  ],
+  "alt": "Mekanisme toksisitas karbon monoksida (CO): pembentukan HbCO (afinitas 200× O2) menghambat transpor dan pelepasan oksigen",
+  "caption": "Mekanisme toksisitas karbon monoksida (CO): pembentukan HbCO (afinitas 200× O2) menghambat transpor dan pelepasan oksigen",
+  "lihat": "CO menyebabkan asfiksia sistemik tanpa memicu refleks batuk atau iritasi."
+ },
+ "s17c": {
+  "slide": 17,
+  "clip": [
+   -0.18,
+   -0.08,
+   1.18,
+   1.02
+  ],
+  "alt": "Keracunan akut karbon monoksida: kulit dan mukosa tampak merah cerah (cherry-red color) akibat kadar HbCO tinggi",
+  "caption": "Keracunan akut karbon monoksida: kulit dan mukosa tampak merah cerah (cherry-red color) akibat kadar HbCO tinggi",
+  "lihat": "Warna merah cerah bukan tanda oksigenasi baik, melainkan tanda karboksihemoglobin tinggi."
+ },
+ "s24c": {
+  "slide": 24,
+  "clip": [
+   -0.18,
+   -0.15,
+   1.18,
+   0.95
+  ],
+  "alt": "Tanda klinis keracunan timbal (Pb): basophilic stippling pada eritrosit, Burton line di gusi, dan lead lines pada radiografi tulang",
+  "caption": "Tanda klinis keracunan timbal (Pb): basophilic stippling pada eritrosit, Burton line di gusi, dan lead lines pada radiografi tulang",
+  "lihat": "Basophilic stippling + anemia mikrositik hipokromik + wrist drop adalah trias klasik keracunan timbal."
+ },
+ "s26c": {
+  "slide": 26,
+  "clip": [
+   -0.18,
+   -0.15,
+   1.18,
+   0.95
+  ],
+  "alt": "Keracunan metil merkuri (Minamata disease): akumulasi di ikan laut besar memicu kerusakan sistem saraf pusat dan cerebral palsy janin",
+  "caption": "Keracunan metil merkuri (Minamata disease): akumulasi di ikan laut besar memicu kerusakan sistem saraf pusat dan cerebral palsy janin",
+  "lihat": "Ibu hamil yang makan ikan tercemar metil merkuri berisiko melahirkan bayi dengan ensefalopati/cerebral palsy."
+ },
+ "s31c": {
+  "slide": 31,
+  "clip": [
+   -0.18,
+   -0.08,
+   1.18,
+   1.02
+  ],
+  "alt": "Keracunan arsenik dari air sumur: hiperkeratosis dan keratoma khas pada telapak tangan dan kaki",
+  "caption": "Keracunan arsenik dari air sumur: hiperkeratosis dan keratoma khas pada telapak tangan dan kaki",
+  "lihat": "Arsenik tak berbau/tak berasa sehingga sering terminum bertahun-tahun tanpa disadari."
+ },
+ "s38c": {
+  "slide": 38,
+  "clip": [
+   -0.18,
+   -0.15,
+   1.18,
+   0.95
+  ],
+  "alt": "Asbestosis: plak fibrokalsifikasi putih tebal di pleura, fibrosis lobus bawah, dan asbestos bodies",
+  "caption": "Asbestosis: plak fibrokalsifikasi putih tebal di pleura, fibrosis lobus bawah, dan asbestos bodies",
+  "lihat": "Plak fibrokalsifikasi pleura adalah petanda klasik paparan asbes."
+ },
+ "s42c": {
+  "slide": 42,
+  "clip": [
+   -0.18,
+   -0.15,
+   1.18,
+   0.95
+  ],
+  "alt": "Silikosis: nodul fibrotik konsentris di lobus atas paru dan eggshell calcification pada KGB hilus",
+  "caption": "Silikosis: nodul fibrotik konsentris di lobus atas paru dan eggshell calcification pada KGB hilus",
+  "lihat": "Ingat: silikosis = lobus superior + eggshell calcification + risiko TB meningkat."
+ },
+ "s48c": {
+  "slide": 48,
+  "clip": [
+   -0.18,
+   -0.15,
+   1.18,
+   0.95
+  ],
+  "alt": "Komponen asap rokok: karsinogen (tar, PAH, benzopyrene, nitrosamin), nikotin, fenol (iritan/promotor), dan CO",
+  "caption": "Komponen asap rokok: karsinogen (tar, PAH, benzopyrene, nitrosamin), nikotin, fenol (iritan/promotor), dan CO",
+  "lihat": "Bedakan bahan karsinogenik sejati (PAH, benzopyrene, nitrosamin, tar) dari fenol atau nikotin."
+ },
+ "s62c": {
+  "slide": 62,
+  "clip": [
+   -0.18,
+   -0.15,
+   1.18,
+   0.95
+  ],
+  "alt": "Komplikasi alkoholisme kronis: Wernicke encephalopathy (defisiensi tiamin/B1), perlemakan & sirosis hati, serta kardiomiopati",
+  "caption": "Komplikasi alkoholisme kronis: Wernicke encephalopathy (defisiensi tiamin/B1), perlemakan & sirosis hati, serta kardiomiopati",
+  "lihat": "Bercak perdarahan di corpus mammillare adalah ciri patologi klasik Wernicke encephalopathy."
+ },
+ "s72c": {
+  "slide": 72,
+  "clip": [
+   -0.18,
+   -0.15,
+   1.18,
+   0.95
+  ],
+  "alt": "Ganja (marijuana / THC): efek psikoaktif, saluran napas, dan manfaat medis terbatas (antiemetik kemoterapi) disertai risiko ketergantungan",
+  "caption": "Ganja (marijuana / THC): efek psikoaktif, saluran napas, dan manfaat medis terbatas (antiemetik kemoterapi) disertai risiko ketergantungan",
+  "lihat": "Ganja/kanabinoid kadang dipakai sebagai antiemetik pada kemoterapi kanker stadium lanjut."
+ },
+ "s77c": {
+  "slide": 77,
+  "clip": [
+   -0.18,
+   -0.08,
+   1.18,
+   1.02
+  ],
+  "alt": "Hipertermia: perbandingan heat cramps, heat exhaustion, dan heatstroke (suhu tinggi, kulit kering panas, gagal termoregulasi)",
+  "caption": "Hipertermia: perbandingan heat cramps, heat exhaustion, dan heatstroke (suhu tinggi, kulit kering panas, gagal termoregulasi)",
+  "lihat": "Kulit kering panas disertai gangguan kesadaran membedakan heatstroke yang gawat darurat dari heat exhaustion."
+ }
+}

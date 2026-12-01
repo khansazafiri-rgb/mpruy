@@ -1,0 +1,45 @@
+{
+ "id": "pengertian-peran",
+ "judul": "Apa itu Patologi Anatomi dan perannya dalam klinis",
+ "slides": [
+  2,
+  3,
+  4,
+  6,
+  7,
+  8,
+  9
+ ],
+ "soal": [],
+ "pemicu": "Mengapa Patologi Anatomi disebut \"jembatan\" antara ilmu kedokteran dasar dan praktik klinis di rumah sakit?",
+ "dariNol": "**Patologi** berasal dari kata *pathos* (penderitaan/penyakit) dan *logos* (ilmu)—yaitu ilmu yang mempelajari kelainan tubuh mulai dari tingkat sistem organ hingga **tingkat molekuler**, menghubungkan ilmu kedokteran dasar dengan aplikasi klinis. Fokus ilmiah patologi mencakup **empat pilar**: **(1) Etiologi** (penyebab), **(2) Patogenesis** (mekanisme terjadinya penyakit), **(3) Perubahan seluler dan molekuler**, serta **(4) Tanda dan gejala klinis**.",
+ "standar": "Seorang **dokter spesialis Patologi Anatomi (Sp.PA)** menilai perubahan **makroskopis** (kasat mata) dan **mikroskopis**, serta memakai modalitas imunologi, genetik, dan molekuler untuk menjalankan **tiga peran besar**:\n1. **Diagnosis**: menentukan penyakit secara pasti (jinak vs ganas, jenis infeksi, klasifikasi tumor).\n2. **Panduan terapi (*treatment guideline*)**: membantu ahli bedah dan onkolog memilih tindakan/obat yang tepat.\n3. **Prognosis dan prediktif**: memperkirakan perjalanan penyakit dan respons terhadap terapi target (mis. status reseptor hormon pada kanker).\n{{img:s7}}\n{{img:s8}}\n{{img:s9}}\n",
+ "ringkas": [
+  "Patologi menghubungkan ilmu dasar dan klinis lewat 4 fokus: etiologi, patogenesis, perubahan seluler/molekuler, tanda & gejala klinis.",
+  "3 peran utama PA: diagnosis, panduan terapi, serta prognosis dan prediktif."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan empat fokus ilmiah utama di bidang Patologi!",
+   "jawab": "Etiologi, patogenesis, perubahan seluler dan molekuler, serta tanda dan gejala klinis."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Asal kata \"Pathology\"",
+   "belakang": "Pathos (penderitaan/penyakit) dan logos (ilmu)."
+  }
+ ],
+ "istilah": [
+  "patologi"
+ ],
+ "tautan": [
+  "cell-injury",
+  "exfoliative-cytology"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,98 @@
+{
+ "id": "saraf-tepi",
+ "judul": "Penyakit saraf tepi, miastenia gravis, dan tumor selubung saraf (Schwannoma & Neurofibroma)",
+ "slides": [
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124
+ ],
+ "soal": [
+  406
+ ],
+ "pemicu": "Mengapa tumor jinak saraf pendengaran di sudut serebelopontin memiliki dua wilayah mikroskopis kontras (Antoni A dan Antoni B), dan apa bedanya dengan neurofibroma?",
+ "dariNol": "**Neuropati perifer** terbagi menurut pola cedera (**aksonal**: kepadatan akson ↓, amplitudo impuls ↓ vs **demielinasi**: mielin/sel Schwann rusak, kecepatan hantar melambat) dan pola anatomis (**polineuropati *stocking-and-glove***, **mononeuritis multipleks** [vaskulitis], dan **mononeuropati** [*carpal tunnel*]):",
+ "standar": "- **Sindrom Guillain-Barré**: dipicu infeksi virus/vaksinasi → kelemahan motorik progresif cepat (risiko gagal napas); demielinasi segmental akson motorik oleh makrofag/limfosit.\n- **Neuropati diabetik**: tersering berupa polineuropati sensorimotor simetris distal (sensorik > motorik → parestesia/baal); terapi terbaik = kontrol glikemik ketat.\n- **Miastenia gravis**: penyakit autoimun *neuromuscular junction* akibat **autoantibodi terhadap reseptor asetilkolin pascasinaps (AChR)** (atau MuSK/LRP4) → kelemahan otot fluktuatif (**ptosis & diplopia**), sering disertai **hiperplasia timus atau timoma**.\n### Tumor Selubung Saraf Tepi: Schwannoma vs Neurofibroma vs MPNST (slide 110–124)\n{{tabel:0}}\n*Neuroma traumatik (slide 124)*: proliferasi reaktif non-neoplastik berupa nodul nyeri berisi campuran kacau akson, sel Schwann, dan jaringan ikat pascacedera saraf.\n{{img:s115c}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Guillain-Barré: demielinasi segmental motorik pascainfeksi; Miastenia gravis: autoantibodi anti-AChR (ptosis, diplopia, timoma).",
+  "Schwannoma: soliter, berkapsul, sudut serebelopontin (NF2 bilateral), pola bifasik Antoni A (Verocay bodies) + Antoni B; tidak jadi MPNST.",
+  "Neurofibroma: tersering, tak berkapsul, NF1 (Lisch nodules, café au lait, glioma optik), dapat bertransformasi menjadi MPNST."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal **#406**: tumor pada **sudut serebelopontin (*cerebellopontine angle*)** dengan pola bifasik area seluler padat (**Antoni A dengan *Verocay bodies***) dan area longgar (**Antoni B**) → **Schwannoma**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan Schwannoma vs Neurofibroma (slide 111–122)",
+   "kolom": [
+    "Aspek",
+    "Schwannoma (*Neurilemmoma*)",
+    "Neurofibroma"
+   ],
+   "baris": [
+    [
+     "Frekuensi & sifat",
+     "Jinak, murni sel Schwann; **soliter**, **berbatas tegas & berkapsul**, eksentrik di saraf proksimal (sering **N. VIII di sudut serebelopontin**)",
+     "**Tumor selubung saraf tersering**; jinak, sering **multipel**, **batas ireguler, tidak berkapsul**, melingkupi saraf distal (kutan)"
+    ],
+    [
+     "Asosiasi genetik",
+     "10% terkait **NF2** (AD: **schwannoma akustik bilateral** + meningioma multipel)",
+     "Terkait **NF1** (AD: neurofibroma pleksiform, glioma optik, **nodul Lisch** iris, ***café au lait spots***)"
+    ],
+    [
+     "Histopatologi khas",
+     "**Pola bifasik**: **Antoni A** (padat, inti sel gelendong berbaris palisading membentuk ***Verocay bodies***) + **Antoni B** (longgar miksoid, mikrokista) + pembuluh hialin tebal",
+     "Campuran sel Schwann, fibroblas, sel mast, akson dalam stroma **berkas kolagen bergelombang (*wavy collagen*)**"
+    ],
+    [
+     "Transformasi ganas",
+     "**Tidak** berubah menjadi MPNST",
+     "**Dapat** berubah menjadi **MPNST** (*Malignant Peripheral Nerve Sheath Tumor*, sarkoma ganas)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan dua area histologis khas pada Schwannoma dan apa arti Verocay bodies!",
+   "jawab": "Area Antoni A (seluler padat dengan inti sel berbaris palisading membentuk pita seluler-aseluler bergantian yang disebut Verocay bodies) dan area Antoni B (area longgar miksoid)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Perbedaan ciri utama NF1 vs NF2",
+   "belakang": "NF1: neurofibroma pleksiform, glioma optik, nodul Lisch, bercak café au lait. NF2: schwannoma akustik bilateral dan meningioma multipel."
+  }
+ ],
+ "istilah": [
+  "schwannoma"
+ ],
+ "tautan": [
+  "immune-system",
+  "neoplasia"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

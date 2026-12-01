@@ -1,0 +1,48 @@
+{
+  "id": "atrofi",
+  "judul": "Atrofi: sel mengecil, belum mati",
+  "slides": [25, 26, 27, 28, 29],
+  "pemicu": "Kaki yang dibungkus gips berminggu-minggu tampak lebih kecil saat gips dibuka. Padahal tidak ada sel yang ‘dibuang’. Apa yang terjadi di dalam selnya?",
+  "dariNol": "Kalau sel tidak dipakai atau kekurangan ‘bahan bakar’, ia tidak langsung mati. Ia **menghemat**: mengecilkan diri dengan membuang bagian-bagian yang tidak terlalu dibutuhkan. Hasilnya sel kecil dengan fungsi menurun, tetapi **masih hidup**. Bila banyak sel mengecil, organnya ikut mengecil. Ini yang disebut **atrofi**.\n\nSupaya mengerti caranya, kenali dua istilah: **organel** (‘organ mini’ di dalam sel: mitokondria, ribosom, dll.) dan **protein sitosol** (protein yang melayang di cairan sel). Saat sel menghemat, ia membongkar dan mendaur ulang kedua hal ini.",
+  "standar": "**Atrofi** = pengecilan ukuran sel akibat **hilangnya substansi sel**. Bila cukup banyak sel terlibat, seluruh jaringan/organ ikut menjadi atrofik. Sel atrofik **fungsinya menurun, tetapi tidak mati**.\n\n### Penyebab atrofi (slide 26)\n\nBeban kerja menurun (**disuse atrophy**, mis. otot saat tirah baring/gips), hilangnya persarafan (**denervation atrophy**), suplai darah berkurang, nutrisi tidak adekuat, hilangnya stimulasi endokrin, penuaan, dan tekanan (*pressure*).\n\n{{img:atrofi-otak}}\n\n{{img:atrofi-ginjal}}\n\n### Mekanisme biokimia (slide 29)\n\n- **Jalur ubiquitin-proteasome**: kekurangan nutrisi atau tidak dipakai mengaktifkan *ubiquitin ligase* → protein sitosol ‘diberi label’ → dicerna di **proteasom**. (Ini penting untuk soal otot yang menyusut.)\n- **Autofagi**: sel yang kelaparan memakan organelnya sendiri dengan membungkusnya dalam **vakuola autofagik** yang lalu menyatu dengan lisosom.\n- **Tanda khas**: sisa debris berselaput membran yang tidak bisa dicerna menjadi granul pigmen **lipofuscin** (‘brown atrophy’).\n\n{{rantai:0}}\n\n{{kotak:0}}\n\n{{tabel:0}}",
+  "ringkas": [
+    "Atrofi = sel mengecil karena kehilangan substansi sel; fungsi menurun, sel tidak mati.",
+    "Penyebab: disuse, denervasi, suplai darah ↓, nutrisi ↓, stimulasi endokrin hilang, penuaan, tekanan.",
+    "Mekanisme: jalur ubiquitin-proteasome + autofagi; sisa tak tercerna = lipofuscin.",
+    "Contoh: otak lansia dengan aterosklerosis; ginjal dengan stenosis arteri renalis."
+  ],
+  "rantai": [
+    {"langkah": "Otot tidak dipakai (tirah baring/gips) atau nutrisi kurang.", "kenapa": "Sel hanya ‘membayar’ biaya perawatan untuk bagian yang dipakai."},
+    {"tanya": "Apa langkah pertama sel untuk menghemat protein yang tidak dipakai?", "langkah": "Ubiquitin ligase aktif dan menandai protein sitosol dengan ubiquitin.", "kenapa": "Label ubiquitin berfungsi sebagai ‘tanda sampah’ untuk dibuang."},
+    {"tanya": "Ke mana protein berlabel itu dibawa?", "langkah": "Protein dipecah di proteasom; sebagian organel dicerna lewat autofagi (vakuola autofagik + lisosom).", "kenapa": "Sel membongkar dan mendaur ulang bahannya demi bertahan hidup."},
+    {"tanya": "Setelah isi sel berkurang, apa yang terlihat pada sel dan organ?", "langkah": "Sel mengecil, organ mengecil, fungsi turun; sisa debris yang tak tercerna menumpuk sebagai lipofuscin.", "kenapa": "Substansi sel hilang, tetapi tidak sampai mati. Bila penyebab dihilangkan, dapat pulih (pada tahap dini)."}
+  ],
+  "kotak": [
+    {"jenis": "ujian", "isi": "‘Mekanisme degradasi protein otot yang menyusut’ → **jalur ubiquitin-proteasome**. Atrofi **patologis**: otot rangka pada tirah baring lama. Atrofi **fisiologis**: struktur embrional, notokord, duktus tiroglosus, uterus/payudara pasca-hamil atau menyusui (⚠️ daftar fisiologis ini dari pemahaman umum; di PPT tertulis contoh ‘post-menopausal uterus’)."}
+  ],
+  "tabel": [
+    {"judul": "Penyebab atrofi (slide 26) dengan contoh", "kolom": ["Penyebab", "Contoh"], "baris": [
+      ["Beban kerja ↓ (disuse)", "Otot kaki di dalam gips; tirah baring lama"],
+      ["Hilang persarafan (denervation)", "Otot pasca-cedera saraf"],
+      ["Suplai darah berkurang", "Ginjal dengan aterosklerosis arteri renalis (slide 28)"],
+      ["Nutrisi tidak adekuat", "Malnutrisi berat"],
+      ["Hilang stimulasi endokrin", "Atrofi organ target hormon"],
+      ["Penuaan", "Otak lansia (slide 27)"],
+      ["Tekanan (pressure)", "Jaringan yang tertekan lama"]
+    ]}
+  ],
+  "cekDiri": [
+    {"tanya": "Apakah sel yang atrofi sudah mati?", "jawab": "Tidak. Sel atrofi mengecil dan fungsinya menurun, tetapi masih hidup."},
+    {"tanya": "Sebut dua mekanisme biokimia atrofi.", "jawab": "Jalur ubiquitin-proteasome dan autofagi."},
+    {"tanya": "Pigmen apa yang terbentuk dari debris yang tidak tercerna pada atrofi?", "jawab": "Lipofuscin (‘brown atrophy’)."}
+  ],
+  "flashcard": [
+    {"depan": "Atrofi", "belakang": "Pengecilan ukuran sel karena hilangnya substansi sel; sel tidak mati, fungsi menurun"},
+    {"depan": "Jalur yang menurunkan protein pada atrofi otot", "belakang": "Ubiquitin-proteasome (ditambah autofagi)"},
+    {"depan": "Pigmen pada atrofi coklat", "belakang": "Lipofuscin"},
+    {"depan": "Disuse atrophy", "belakang": "Atrofi karena beban kerja menurun (mis. tirah baring, gips)"}
+  ],
+  "istilah": ["atrofi", "ubiquitin-proteasome", "autofagi", "lipofuscin", "organel"],
+  "tautan": ["cell-injury#akumulasi"],
+  "perluDicek": ["Daftar contoh atrofi fisiologis (notokord, duktus tiroglosus, uterus pasca-partus) berasal dari pengetahuan umum, bukan dari slide K3."]
+}

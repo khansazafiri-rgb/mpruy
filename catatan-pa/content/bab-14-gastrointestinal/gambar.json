@@ -1,0 +1,266 @@
+{
+ "s4c": {
+  "slide": 4,
+  "clip": [
+   0.02,
+   0.12,
+   0.97,
+   0.92
+  ],
+  "alt": "Ulkus aftosa (sariawan): ulkus dangkal bulat dengan eksudat putih-abu dan tepi merah",
+  "caption": "Ulkus aftosa (sariawan): ulkus dangkal bulat dengan eksudat putih-abu dan tepi merah",
+  "lihat": "Perhatikan ukuran kecil (<5 mm) dan cincin eritematosa yang khas."
+ },
+ "s6c": {
+  "slide": 6,
+  "clip": [
+   0.02,
+   0.08,
+   0.97,
+   0.96
+  ],
+  "alt": "Kandidiasis oral: tipe pseudomembranosa (kiri, plak putih + eritema), tipe eritematosa di bawah gigi tiruan (kanan), dan histologi hifa jamur di permukaan mukosa (kiri atas)",
+  "caption": "Kandidiasis oral: tipe pseudomembranosa (kiri, plak putih + eritema), tipe eritematosa di bawah gigi tiruan (kanan), dan histologi hifa jamur di permukaan mukosa (kiri atas)",
+  "lihat": "Berbeda dengan leukoplakia, plak putih kandidiasis **bisa dikerok**."
+ },
+ "s7c": {
+  "slide": 7,
+  "clip": [
+   0.06,
+   0.26,
+   0.92,
+   0.96
+  ],
+  "alt": "Variasi klinis leukoplakia: (A) licin tipis berbatas tegas, (B) difus tebal, (C) granular ireguler, (D) difus berkerut",
+  "caption": "Variasi klinis leukoplakia: (A) licin tipis berbatas tegas, (B) difus tebal, (C) granular ireguler, (D) difus berkerut",
+  "lihat": "Ingat tiga kunci leukoplakia: warna putih, batas tegas/plak, tidak bisa dikerok (hiperkeratosis)."
+ },
+ "s8c": {
+  "slide": 8,
+  "clip": [
+   0.05,
+   0.44,
+   0.95,
+   0.92
+  ],
+  "alt": "Eritroplakia: plak merah beludru granular dengan risiko keganasan >90%",
+  "caption": "Eritroplakia: plak merah beludru granular dengan risiko keganasan >90%",
+  "lihat": "Walau lebih jarang daripada leukoplakia, eritroplakia jauh lebih tinggi kemungkinan displasia/karsinomanya."
+ },
+ "s13c": {
+  "slide": 13,
+  "clip": [
+   0.01,
+   0.04,
+   0.98,
+   0.98
+  ],
+  "alt": "Pleomorphic adenoma: klinis pembengkakan parotis, makroskopis kuning-putih berbatas tegas, dan histologi campuran sel epitel/mioepitel dalam matriks kondroid",
+  "caption": "Pleomorphic adenoma: klinis pembengkakan parotis, makroskopis kuning-putih berbatas tegas, dan histologi campuran sel epitel/mioepitel dalam matriks kondroid",
+  "lihat": "Ciri khasnya adalah campuran (mixed) elemen epitel dan stroma miksoid/kartilago."
+ },
+ "s14c": {
+  "slide": 14,
+  "clip": [
+   0.02,
+   0.18,
+   0.97,
+   0.98
+  ],
+  "alt": "Warthin tumor: makroskopis beruang kistik dan histologi papila berlapis dua di atas jaringan limfoid padat",
+  "caption": "Warthin tumor: makroskopis beruang kistik dan histologi papila berlapis dua di atas jaringan limfoid padat",
+  "lihat": "Lihat ruang-ruang kistik dan banyak folikel limfoid biru gelap di bawah epitel."
+ },
+ "s19c": {
+  "slide": 19,
+  "clip": [
+   0.04,
+   0.34,
+   0.95,
+   0.94
+  ],
+  "alt": "Atresia esofagus dan fistula trakeoesofageal tipe A–E",
+  "caption": "Atresia esofagus dan fistula trakeoesofageal tipe A–E",
+  "lihat": "Tipe C (ujung atas buntu, ujung bawah berfistula ke trakea) adalah jenis yang paling sering ditemukan."
+ },
+ "s20c": {
+  "slide": 20,
+  "clip": [
+   0.05,
+   0.18,
+   0.95,
+   0.92
+  ],
+  "alt": "Enam kelainan utama gangguan motorik esofagus (Fig. 17-2): akalasia, hernia hiatal sliding/rolling, divertikulum Zenker/epifrenik, dan Mallory-Weiss tear",
+  "caption": "Enam kelainan utama gangguan motorik esofagus (Fig. 17-2): akalasia, hernia hiatal sliding/rolling, divertikulum Zenker/epifrenik, dan Mallory-Weiss tear",
+  "lihat": "Perhatikan letak anatomis masing-masing kelainan terhadap diafragma dan taut esofagogaster."
+ },
+ "s22c": {
+  "slide": 22,
+  "clip": [
+   0.03,
+   0.04,
+   0.96,
+   0.9
+  ],
+  "alt": "Varises esofagus (Fig. 17-4): (A) vena submukosa melebar biru berkelok-kelok, (B) potongan mikroskopis varises yang ruptur menembus mukosa, (C) venogram portal",
+  "caption": "Varises esofagus (Fig. 17-4): (A) vena submukosa melebar biru berkelok-kelok, (B) potongan mikroskopis varises yang ruptur menembus mukosa, (C) venogram portal",
+  "lihat": "Lihat tonjolan vena submukosa tepat di bawah mukosa tipis esofagus distal."
+ },
+ "s25c": {
+  "slide": 25,
+  "clip": [
+   0.04,
+   0.22,
+   0.94,
+   0.94
+  ],
+  "alt": "Anatomi dan zona sekretorik lambung: kardia, fundus/korpus (sel parietal penghasil HCl & faktor intrinsik, sel chief penghasil pepsin), dan antrum/pilorus",
+  "caption": "Anatomi dan zona sekretorik lambung: kardia, fundus/korpus (sel parietal penghasil HCl & faktor intrinsik, sel chief penghasil pepsin), dan antrum/pilorus",
+  "lihat": "Kenali distribusi sel parietal di korpus/fundus—penting untuk memahami gastritis autoimun."
+ },
+ "s33c": {
+  "slide": 33,
+  "clip": [
+   0.01,
+   0.18,
+   0.96,
+   0.94
+  ],
+  "alt": "Divertikulum Meckel: skema, gambaran makroskopis, dan histologi",
+  "caption": "Divertikulum Meckel: skema, gambaran makroskopis, dan histologi",
+  "lihat": "Sisa duktus vitelinus yang menjadi anomali kongenital klasik usus halus."
+ },
+ "s36c": {
+  "slide": 36,
+  "clip": [
+   0.03,
+   0.03,
+   0.96,
+   0.88
+  ],
+  "alt": "Penyakit Hirschsprung (Fig. 14-19): (A) foto barium enema menunjukkan rektum menyempit dan sigmoid melebar; (B) tampilan intraoperatif kolon sigmoid dilatasi",
+  "caption": "Penyakit Hirschsprung (Fig. 14-19): (A) foto barium enema menunjukkan rektum menyempit dan sigmoid melebar; (B) tampilan intraoperatif kolon sigmoid dilatasi",
+  "lihat": "Ingat: bagian yang sempit di bawah justru segmen aganglionik yang sakit!"
+ },
+ "s38c": {
+  "slide": 38,
+  "clip": [
+   0.12,
+   0.12,
+   0.88,
+   0.78
+  ],
+  "alt": "Histologi segmen aganglionik Hirschsprung: tidak ada sel ganglion, tampak berkas serabut saraf hipertrofik >40 μm",
+  "caption": "Histologi segmen aganglionik Hirschsprung: tidak ada sel ganglion, tampak berkas serabut saraf hipertrofik >40 μm",
+  "lihat": "Ketiadaan sel ganglion di pleksus Meissner dan Auerbach memastikan diagnosis."
+ },
+ "s40c": {
+  "slide": 40,
+  "clip": [
+   0.02,
+   0.12,
+   0.98,
+   0.68
+  ],
+  "alt": "Skema empat penyebab utama obstruksi usus mekanis: (1) herniasi umbilikal/inguinal, (2) adhesi antar-lengkung usus, (3) intususepsi, (4) volvulus",
+  "caption": "Skema empat penyebab utama obstruksi usus mekanis: (1) herniasi umbilikal/inguinal, (2) adhesi antar-lengkung usus, (3) intususepsi, (4) volvulus",
+  "lihat": "Hafalkan keempat penyebab utama ini karena sering diuji dengan format KECUALI."
+ },
+ "s49c": {
+  "slide": 49,
+  "clip": [
+   0.14,
+   0.05,
+   0.86,
+   0.88
+  ],
+  "alt": "Histologi Entamoeba histolytica di kolon: tampak trofozoit bulat besar yang menelan eritrosit (eritrofagositosis)",
+  "caption": "Histologi Entamoeba histolytica di kolon: tampak trofozoit bulat besar yang menelan eritrosit (eritrofagositosis)",
+  "lihat": "Kehadiran eritrosit di dalam sitoplasma trofozoit membedakan E. histolytica patogen dari ameba komensal."
+ },
+ "s51c": {
+  "slide": 51,
+  "clip": [
+   0.16,
+   0.0,
+   0.84,
+   0.86
+  ],
+  "alt": "Perbandingan distribusi dan kedalaman radang Crohn disease (kiri: skip lesions, radang transmural, fisura) vs kolitis ulseratif (kanan: kontinu dari rektum, ulkus mukosa dangkal, pseudopolip)",
+  "caption": "Perbandingan distribusi dan kedalaman radang Crohn disease (kiri: skip lesions, radang transmural, fisura) vs kolitis ulseratif (kanan: kontinu dari rektum, ulkus mukosa dangkal, pseudopolip)",
+  "lihat": "Gambar ini merangkum beda utama keduanya dalam sekali lihat."
+ },
+ "s54c": {
+  "slide": 54,
+  "clip": [
+   0.03,
+   0.16,
+   0.95,
+   0.72
+  ],
+  "alt": "Sekuens adenoma-karsinoma: progresi morfologi dan mutasi molekuler dari kolon normal → adenoma → karsinoma",
+  "caption": "Sekuens adenoma-karsinoma: progresi morfologi dan mutasi molekuler dari kolon normal → adenoma → karsinoma",
+  "lihat": "Perhatikan urutan klasiknya: APC (5q21) → K-RAS (12p12) → p53 (17p13) & SMAD2/4 (18q21)."
+ },
+ "s55c": {
+  "slide": 55,
+  "clip": [
+   0.01,
+   0.04,
+   0.98,
+   0.68
+  ],
+  "alt": "Adenoma kolon (Fig. 14-33): (A) polip bertangkai (pedunculated) endoskopik, (B) permukaan beludru, (C) histologi adenoma tubular bertangkai",
+  "caption": "Adenoma kolon (Fig. 14-33): (A) polip bertangkai (pedunculated) endoskopik, (B) permukaan beludru, (C) histologi adenoma tubular bertangkai",
+  "lihat": "Nodul kecil menonjol dan bertangkai di mukosa kolon pada kolonoskopi adalah gambaran khas polip adenoma."
+ },
+ "s56c": {
+  "slide": 56,
+  "clip": [
+   0.02,
+   0.03,
+   0.98,
+   0.98
+  ],
+  "alt": "Karsinoma sekum tipe fungating (kiri, tidak menyumbat) vs karsinoma kolon desendens tipe sirkumferensial berulserasi (kanan)",
+  "caption": "Karsinoma sekum tipe fungating (kiri, tidak menyumbat) vs karsinoma kolon desendens tipe sirkumferensial berulserasi (kanan)",
+  "lihat": "Bandingkan pola tumbuh eksofitik di kolon kanan dengan pola melingkar di kolon kiri."
+ },
+ "s57c": {
+  "slide": 57,
+  "clip": [
+   0.06,
+   0.03,
+   0.92,
+   0.72
+  ],
+  "alt": "Karsinoma kolorektal makroskopis (Fig. 14-38): (A) kanker rektum sirkumferensial berulserasi dekat mukosa anal, (B) kanker sigmoid menginvasi menembus muskularis propria ke lemak subserosa",
+  "caption": "Karsinoma kolorektal makroskopis (Fig. 14-38): (A) kanker rektum sirkumferensial berulserasi dekat mukosa anal, (B) kanker sigmoid menginvasi menembus muskularis propria ke lemak subserosa",
+  "lihat": "Perhatikan kedalaman invasi ke lapisan dinding kolon—dasar penilaian stadium T!"
+ },
+ "s58c": {
+  "slide": 58,
+  "clip": [
+   0.01,
+   0.22,
+   0.98,
+   0.64
+  ],
+  "alt": "Histologi karsinoma kolorektal (Fig. 14-39): (A) diferensiasi baik, (B) diferensiasi buruk, (C) adenokarsinoma musinosa dengan sel cincin stempel (signet ring)",
+  "caption": "Histologi karsinoma kolorektal (Fig. 14-39): (A) diferensiasi baik, (B) diferensiasi buruk, (C) adenokarsinoma musinosa dengan sel cincin stempel (signet ring)",
+  "lihat": "Debris nekrotik di dalam lumen kelenjar (A) adalah ciri khas adenokarsinoma kolon."
+ },
+ "s67c": {
+  "slide": 67,
+  "clip": [
+   0.02,
+   0.3,
+   0.96,
+   0.94
+  ],
+  "alt": "Apendisitis akut: radiografi abdomen dan ilustrasi apendiks meradang di kuadran kanan bawah",
+  "caption": "Apendisitis akut: radiografi abdomen dan ilustrasi apendiks meradang di kuadran kanan bawah",
+  "lihat": "Apendisitis akut merupakan operasi bedah gawat darurat abdomen yang paling sering dilakukan."
+ }
+}

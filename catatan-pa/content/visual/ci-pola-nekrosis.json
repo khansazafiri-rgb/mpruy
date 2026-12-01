@@ -1,0 +1,51 @@
+{
+ "id": "ci-pola-nekrosis",
+ "jenis": "hierarki",
+ "judul": "Pola-pola nekrosis",
+ "caption": "Ketuk tiap pola untuk contoh khasnya. Polanya menggambarkan organ dan penyebab, bukan tingkat keparahan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Contoh organ standar dari Robbins.",
+ "cek": [
+  "koagulatif",
+  "likuefaktif",
+  "kaseosa",
+  "fibrinoid"
+ ],
+ "akar": {
+  "t": "Nekrosis",
+  "anak": [
+   {
+    "t": "Koagulatif",
+    "nada": "info",
+    "d": "Arsitektur jaringan tetap terlihat sementara. Khas **infark** (jantung, ginjal)."
+   },
+   {
+    "t": "Likuefaktif",
+    "nada": "warn",
+    "d": "Jaringan **mencair**. Khas **abses** bakteri dan infark **otak**."
+   },
+   {
+    "t": "Kaseosa",
+    "nada": "warn",
+    "d": "Tampak seperti keju. Khas **tuberkulosis**."
+   },
+   {
+    "t": "Nekrosis lemak",
+    "nada": "warn",
+    "d": "Lemak hancur oleh enzim lipase. Khas **pankreatitis akut**."
+   },
+   {
+    "t": "Fibrinoid",
+    "nada": "bad",
+    "d": "Dinding pembuluh darah tampak seperti fibrin. Khas **reaksi imun/vaskulitis**."
+   },
+   {
+    "t": "Gangren",
+    "nada": "bad",
+    "d": "Nekrosis luas (biasanya tungkai) dengan infeksi sekunder."
+   }
+  ]
+ }
+}

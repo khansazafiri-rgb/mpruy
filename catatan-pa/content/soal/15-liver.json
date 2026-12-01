@@ -1,0 +1,471 @@
+{
+ "bab": "liver",
+ "judul": "Liver Pathology",
+ "jumlah": 20,
+ "soal": [
+  {
+   "id": "liver-296",
+   "bab": "liver",
+   "nomorAsli": 296,
+   "subtopik": "steatosis",
+   "stem": "Pola respon dasar jaringan hati (hepar) terhadap adanya jejas seluler meliputi...",
+   "opsi": {
+    "A": "Degenerasi lemak, metaplasia skuamosa, inflamasi, dan nekrosis",
+    "B": "Degenerasi ballooning, atrofi menetap, inflamasi, dan apoptosis",
+    "C": "Degenerasi lemak, atrofi menetap, inflamasi, dan nekrosis",
+    "D": "Degenerasi ballooning, regenerasi hepatosit, inflamasi, dan nekrosis",
+    "E": "Degenerasi lemak, metaplasia kolumnar, inflamasi, dan apoptosis"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Pola respons dasar hepar terhadap jejas seluler menurut Robbins mencakup degenerasi (seperti ballooning atau steatosis), nekrosis/apoptosis, inflamasi, regenerasi hepatosit, dan fibrosis.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#steatosis"
+  },
+  {
+   "id": "liver-297",
+   "bab": "liver",
+   "nomorAsli": 297,
+   "subtopik": "steatosis",
+   "stem": "Xeno (40 tahun), seorang Anak Buah Kapal, ditemukan meninggal di atas kapal pesiar dengan banyak botol minuman keras di sekitarnya. Heteroanamnesis mengungkap riwayat hipertensi serta alkoholisme kronik. Kelainan mikroskopis hepar yang paling khas dijumpai pada otopsi Xeno adalah...",
+   "opsi": {
+    "A": "Degenerasi lemak hepar (steatosis hepatis)",
+    "B": "Edema paru akut masif",
+    "C": "Karsinoma sel skuamosa laring",
+    "D": "Adenokarsinoma kolon",
+    "E": "Infark hemoragik intestin"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Konsumsi alkohol kronis mengganggu metabolisme lipid hepatosit sehingga perubahan morfologis awal dan paling sering ditemukan pada otopsi adalah steatosis hepatis (degenerasi lemak).",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#steatosis"
+  },
+  {
+   "id": "liver-298",
+   "bab": "liver",
+   "nomorAsli": 298,
+   "subtopik": "steatosis",
+   "stem": "[Soal Gambar] Nava (60 tahun) memiliki riwayat penyakit hati kronis. Pada sediaan biopsi hepar tampak banyak hepatosit yang sitoplasmanya terisi vakuola lemak jernih besar mendesak inti ke tepi menyerupai sel adiposit. Diagnosis gambaran tersebut adalah...",
+   "opsi": {
+    "A": "Steatosis hepar (fatty liver)",
+    "B": "Hemokromatosis primer",
+    "C": "Penyakit Wilson",
+    "D": "Kolangiokarsinoma intrahepatik",
+    "E": "Hepatitis viral fulminan"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Vakuola lemak intraseluler jernih berukuran besar yang mendesak inti hepatosit ke tepi menyerupai sel adiposit merupakan gambaran klasik steatosis makrovesikular hepar.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#steatosis",
+   "gambar": "assets/soal/q298.webp",
+   "gambarStatus": "sesuai",
+   "gambarKeterangan": "Praktikum P2: fatty change hepar, pembesaran lemah"
+  },
+  {
+   "id": "liver-299",
+   "bab": "liver",
+   "nomorAsli": 299,
+   "subtopik": "steatosis",
+   "stem": "Xeno (47 tahun) mengeluh mata kuning, lemas, dan nyeri perut kanan atas dengan kadar SGOT/SGPT 300 U/L. Biopsi hepar menunjukkan infiltrasi sel radang neutrofil pada parenkim, adanya eosinophilic Mallory bodies dalam hepatosit, serta fibrosis perivenular dan perisinusoidal. Etiologi yang paling mungkin adalah...",
+   "opsi": {
+    "A": "Penyalahgunaan alkohol (alcoholic hepatitis)",
+    "B": "Infeksi virus Hepatitis B akut",
+    "C": "Infeksi virus Hepatitis C kronis",
+    "D": "Intoksikasi akut asetaminofen",
+    "E": "Infeksi bakteri piogenik hematogen ke hati"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Trias histopatologi berupa infiltrasi neutrofil, badan Mallory-Denk eosinofilik (filamen keratin), dan fibrosis perivenular/perisinusoidal (chicken-wire fibrosis) sangat khas untuk hepatitis alkoholik.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#steatosis"
+  },
+  {
+   "id": "liver-300",
+   "bab": "liver",
+   "nomorAsli": 300,
+   "subtopik": "gagal-hati",
+   "stem": "Jalur penularan vertikal virus Hepatitis B yang paling sering terjadi dari ibu (Nava) ke janin/bayinya adalah melalui...",
+   "opsi": {
+    "A": "Transplasental pada trimester I",
+    "B": "Transplasental pada trimester III",
+    "C": "Pemberian air susu ibu (ASI)",
+    "D": "Paparan darah/cairan selama proses persalinan melalui jalan lahir ibu",
+    "E": "Deskuamasi kulit janin intrauterin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Transmisi vertikal virus Hepatitis B paling sering terjadi secara perinatal/intrapartum akibat paparan bayi terhadap darah dan cairan tubuh ibu saat melewati jalan lahir.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#gagal-hati",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "liver-301",
+   "bab": "liver",
+   "nomorAsli": 301,
+   "subtopik": "sirosis-hipertensi-portal",
+   "stem": "Nava (52 tahun) penderita Hepatitis C kronis datang dengan asites, spider angioma, dan splenomegali. Biopsi hati menunjukkan jaringan fibrosa membentuk jembatan portal-portal dan portal-sentral disertai nodul regeneratif. Mekanisme utama terjadinya fibrosis hati tersebut adalah...",
+   "opsi": {
+    "A": "Transformasi sel stelata (sel Ito) menjadi miofibroblas",
+    "B": "Inaktivasi sel Kupffer di dalam sinusoid",
+    "C": "Aktivasi langsung sel limfosit T sitotoksik",
+    "D": "Infiltrasi masif sel neutrofil pada ruang Disse",
+    "E": "Nekrosis asinolobular murni tanpa regenerasi"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Fibrosis hati pada sirosis terutama disebabkan oleh aktivasi dan transformasi sel stelata hepar (sel Ito) di ruang Disse menjadi miofibroblas yang memproduksi kolagen tipe I dan III.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#sirosis-hipertensi-portal"
+  },
+  {
+   "id": "liver-302",
+   "bab": "liver",
+   "nomorAsli": 302,
+   "subtopik": "sirosis-hipertensi-portal",
+   "stem": "Xeno masuk UGD karena muntah darah (hematemesis) sejak 3 jam lalu. Pemeriksaan fisik menunjukkan suhu 35,9 derajat C, nadi 112 kali/menit, napas 26 kali/menit, tekanan darah 90/45 mmHg, perut membesar, dan tepi limpa teraba membesar. Kelainan hepar yang paling mungkin mendasari kondisi Xeno adalah...",
+   "opsi": {
+    "A": "Sirosis hepar",
+    "B": "Kolangiokarsinoma",
+    "C": "Nekrosis hepar masif akut",
+    "D": "Degenerasi lemak ringan",
+    "E": "Infeksi Hepatitis A akut"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Hematemesis akibat ruptur varises esofagus disertai asites dan splenomegali menunjukkan hipertensi portal berat yang paling sering disebabkan oleh sirosis hepar.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#sirosis-hipertensi-portal"
+  },
+  {
+   "id": "liver-303",
+   "bab": "liver",
+   "nomorAsli": 303,
+   "subtopik": "sirosis-hipertensi-portal",
+   "stem": "Nava (54 tahun) memiliki riwayat Hepatitis B kronik, lemas selama setahun terakhir, dan pernah dirawat akibat perdarahan saluran cerna atas. Pemeriksaan fisik menunjukkan hepar teraba padat dan nodular, disertai penurunan albumin serum serta gangguan prothrombin time. Temuan pemeriksaan fisik lain yang paling mungkin dijumpai pada Nava adalah...",
+   "opsi": {
+    "A": "Papiledema bilateral",
+    "B": "Pelebaran vena jugularis eksternal",
+    "C": "Hipertensi arterial sistemik berat",
+    "D": "Hilangnya refleks tendon dalam",
+    "E": "Caput medusae"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Hipertensi portal pada sirosis hepar membuka pirau portosistemik vena periumbilikalis yang tampak pada dinding abdomen sebagai pelebaran vena radial disebut caput medusae.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#sirosis-hipertensi-portal"
+  },
+  {
+   "id": "liver-304",
+   "bab": "liver",
+   "nomorAsli": 304,
+   "subtopik": "gagal-hati",
+   "stem": "Nava penderita Hepatitis B kronis dengan riwayat perdarahan saluran cerna atas, hipoalbuminemia, dan gangguan koagulasi datang untuk kontrol rutin. Tanda fisik kulit akibat hiperestrogenisme pada sirosis hati yang paling mungkin ditemukan pada Nava adalah...",
+   "opsi": {
+    "A": "Hipertensi maligna",
+    "B": "Eritema palmaris (dan spider angioma)",
+    "C": "Papiledema",
+    "D": "Ruam malar berbentuk kupu-kupu",
+    "E": "Bercak cafe au lait"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kegagalan hepar memetabolisme estrogen pada sirosis menyebabkan hiperestrogenisme yang bermanifestasi di kulit sebagai eritema palmaris dan spider angioma.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#gagal-hati"
+  },
+  {
+   "id": "liver-305",
+   "bab": "liver",
+   "nomorAsli": 305,
+   "subtopik": "gagal-hati",
+   "stem": "[Soal Gambar] Xeno (60 tahun) dengan kebiasaan minum alkohol ditemukan disorientasi hingga koma. Pemeriksaan fisik tampak kurus, perut membesar, ikterus, asites, serta pembesaran ringan hati dan limpa; biopsi hepar menunjukkan sirosis. Pemeriksaan laboratorium darah yang paling tepat untuk mengonfirmasi diagnosis koma hepatikum (ensefalopati hepatik) adalah...",
+   "opsi": {
+    "A": "Blood urea nitrogen (BUN)",
+    "B": "Alkaline phosphatase (ALP)",
+    "C": "Bilirubin total",
+    "D": "Alanine aminotransferase (ALT)",
+    "E": "Amonia serum"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Ensefalopati hepatik (koma hepatikum) terjadi akibat kegagalan hati mendetoksifikasi amonia dari usus, sehingga peningkatan kadar amonia serum mendukung konfirmasi diagnosis.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#gagal-hati",
+   "catatanGambar": "Soal bertanda [Soal Gambar] tetapi gambarnya tidak ada di file sumber."
+  },
+  {
+   "id": "liver-306",
+   "bab": "liver",
+   "nomorAsli": 306,
+   "subtopik": "sirosis-hipertensi-portal",
+   "stem": "Xeno (61 tahun) mengalami asites sejak setahun lalu dengan hasil parasentesis cairan serosa sedikit keruh. Pemeriksaan fisik teraba nodul padat di hepar, lab menunjukkan HBsAg positif dan peningkatan tajam serum alpha-fetoprotein (AFP). Kelainan hepar yang dialami Xeno adalah...",
+   "opsi": {
+    "A": "Hepatocellular carcinoma (HCC)",
+    "B": "Nekrosis hepatosit iskemik",
+    "C": "Steatosis hepar berat",
+    "D": "Hepatitis autoimun",
+    "E": "Adenoma hepatik jinak"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Massa nodular hepar pada pasien HBsAg positif dengan sirosis/asites disertai peningkatan tajam serum alpha-fetoprotein (AFP) sangat khas untuk hepatocellular carcinoma (HCC).",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#sirosis-hipertensi-portal"
+  },
+  {
+   "id": "liver-307",
+   "bab": "liver",
+   "nomorAsli": 307,
+   "subtopik": "sirosis-hipertensi-portal",
+   "stem": "[Soal Gambar] Xeno didiagnosis menderita kanker hati primer (hepatocellular carcinoma) stadium lanjut. Penyebab kematian utama yang paling sering terjadi pada pasien kanker hati lanjut antara lain...",
+   "opsi": {
+    "A": "Gagal jantung kongestif primer",
+    "B": "Metastasis jauh (ke paru dan otak), gagal hati, atau perdarahan varises",
+    "C": "Obstruksi usus mekanis total",
+    "D": "Gagal ginjal pascarenal akut",
+    "E": "Ruptur aneurisma aorta abdominalis"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kematian pada hepatocellular carcinoma stadium lanjut paling sering diakibatkan oleh gagal hati progresif, perdarahan varises esofagus masif, kaheksia, atau metastasis jauh ke paru dan otak.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#sirosis-hipertensi-portal",
+   "catatanGambar": "Soal bertanda [Soal Gambar] tetapi gambarnya tidak ada di file sumber.",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "liver-308",
+   "bab": "liver",
+   "nomorAsli": 308,
+   "subtopik": "ikterus-kolestasis",
+   "stem": "Xeno (40 tahun) mengeluh kulit dan sklera berwarna kuning tanpa mual atau muntah dengan tanda vital normal. Laboratorium menunjukkan SGOT/SGPT sedikit meningkat, peningkatan bilirubin serum tidak terkonjugasi/gangguan ekskresi bilirubin herediter, ALP normal, dan serologi hepatitis virus negatif. Penyebab yang paling mungkin di antara pilihan berikut adalah...",
+   "opsi": {
+    "A": "Karsinoma kaput pankreas",
+    "B": "Kolangitis supuratif akut",
+    "C": "Hemoroid interna",
+    "D": "Dubin-Johnson syndrome (kelainan genetik metabolisme bilirubin)",
+    "E": "Batu saluran empedu obstruktif"
+   },
+   "kunci": "D",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Ikterus tanpa tanda obstruksi bilier (ALP normal) maupun infeksi hepatitis virus yang berkaitan dengan gangguan ekskresi bilirubin herediter sesuai dengan sindrom Dubin-Johnson (defek transporter MRP2).",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#ikterus-kolestasis",
+   "qc": {
+    "catatan": "Stem menyebut bilirubin ‘tidak terkonjugasi’, sedangkan sindrom Dubin-Johnson menyebabkan hiperbilirubinemia TERKONJUGASI. Opsi D tetap satu-satunya kelainan ekskresi bilirubin herediter di antara pilihan; sebaiknya stem diperbaiki.",
+    "cueing": true
+   }
+  },
+  {
+   "id": "liver-309",
+   "bab": "liver",
+   "nomorAsli": 309,
+   "subtopik": "ikterus-kolestasis",
+   "stem": "Nava mengalami ikterus dengan kadar bilirubin total meningkat drastis, bilirubin direk hanya meningkat sedikit, dan hasil pemeriksaan fungsi hati lainnya dalam batas normal. Penyebab ikterus prehepatik yang paling mungkin adalah...",
+   "opsi": {
+    "A": "Infeksi Hepatitis A akut",
+    "B": "Kolelitiasis obstruktif",
+    "C": "Sirosis hepar dekompensata",
+    "D": "Anemia hemolitik",
+    "E": "Karsinoma duktus biliaris"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Anemia hemolitik menyebabkan pemecahan eritrosit berlebihan sehingga menghasilkan ikterus prehepatik dengan peningkatan dominan bilirubin indirek (tak terkonjugasi) dan fungsi hati normal.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#ikterus-kolestasis"
+  },
+  {
+   "id": "liver-310",
+   "bab": "liver",
+   "nomorAsli": 310,
+   "subtopik": "ikterus-kolestasis",
+   "stem": "Nava datang dengan keluhan kulit kuning, pemeriksaan darah menunjukkan hematokrit dan MCV normal, peningkatan bilirubin total dan bilirubin direk (kolestasis intrahepatik), serta serologi hepatitis virus negatif. Riwayat faktor pemicu yang paling mungkin pada Nava adalah...",
+   "opsi": {
+    "A": "Penggunaan kontrasepsi oral (estrogen)",
+    "B": "Infeksi virus Hepatitis A",
+    "C": "Defisiensi enzim G6PD",
+    "D": "Sferositosis herediter",
+    "E": "Malaria falsiparum akut"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kontrasepsi oral yang mengandung estrogen dapat memicu kolestasis intrahepatik akibat gangguan sekresi empedu kanalikular, ditandai peningkatan bilirubin direk tanpa hemolisis atau hepatitis virus.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#ikterus-kolestasis"
+  },
+  {
+   "id": "liver-311",
+   "bab": "liver",
+   "nomorAsli": 311,
+   "subtopik": "kolelitiasis",
+   "stem": "Nava (47 tahun) mengeluh kulit dan sklera kuning disertai nyeri perut kanan atas sejak 2 minggu lalu. Laboratorium menunjukkan peningkatan bilirubin terkonjugasi, peningkatan ALP, sedikit peningkatan AST/ALT, hiperkolesterolemia, hipertrigliseridemia, dan serologi hepatitis virus negatif. Etiologi kolestasis ekstrahepatik yang paling mungkin adalah...",
+   "opsi": {
+    "A": "Batu empedu (kolelitiasis/koledokolitiasis)",
+    "B": "Apendisitis akut",
+    "C": "Talasemia mayor",
+    "D": "Sindrom Gilbert",
+    "E": "Gastritis erosif akut"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Ikterus dengan dominasi bilirubin terkonjugasi, peningkatan ALP, hiperkolesterolemia, dan nyeri kuadran kanan atas merupakan gambaran kolestasis ekstrahepatik yang paling sering disebabkan batu saluran empedu.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#kolelitiasis",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "liver-312",
+   "bab": "liver",
+   "nomorAsli": 312,
+   "subtopik": "kolesistitis",
+   "stem": "Nava (51 tahun) mengeluh nyeri perut kanan atas hebat, demam, dan tanda Murphy positif. USG menunjukkan batu menyumbat duktus sistikus dengan dinding kandung empedu menebal, edematosa, serta eksudat fibrin dan neutrofil. Mekanisme awal pemicu inflamasi pada kolesistitis akut tersebut adalah...",
+   "opsi": {
+    "A": "Iritasi kimiawi dan mekanis mukosa akibat obstruksi duktus sistikus",
+    "B": "Reaksi autoimun terhadap epitel bilier",
+    "C": "Perforasi spontan kandung empedu sejak awal",
+    "D": "Metastasis tumor pankreas ke mukosa empedu",
+    "E": "Infeksi bakteri primer secara hematogen tanpa sumbatan"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kolesistitis akut kalkulus diawali oleh iritasi kimiawi (fosfolipase mengubah lesitin menjadi lisolesitin toksik) dan distensi mekanis akibat obstruksi duktus sistikus oleh batu.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#kolesistitis"
+  },
+  {
+   "id": "liver-313",
+   "bab": "liver",
+   "nomorAsli": 313,
+   "subtopik": "kolesistitis",
+   "stem": "Nava mengeluh kolik bilier kronis berulang. Pemeriksaan patologi kandung empedu pascakolesistektomi menunjukkan dinding menebal, fibrosis, dan invaginasi epitel mukosa ke dinding otot yang disebut sinus Rokitansky-Aschoff. Diagnosis yang paling tepat adalah...",
+   "opsi": {
+    "A": "Kolesistitis akut",
+    "B": "Kolesistitis kronis",
+    "C": "Kolesistitis xantogranulomatosa",
+    "D": "Adenokarsinoma kandung empedu",
+    "E": "Kolangitis sklerosing primer"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Sinus Rokitansky-Aschoff (herniasi/invaginasi epitel mukosa ke dalam dinding otot yang menebal dan fibrotik) merupakan tanda histopatologi khas kolesistitis kronis.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#kolesistitis"
+  },
+  {
+   "id": "liver-314",
+   "bab": "liver",
+   "nomorAsli": 314,
+   "subtopik": "pankreatitis-akut",
+   "stem": "Nava (38 tahun) dengan riwayat batu empedu datang dengan nyeri abdomen atas hebat. CT-scan menunjukkan edema dan koleksi cairan di sekitar pankreas tanpa udara bebas; keluhan membaik dengan cairan intravena dan dekompresi. Pemeriksaan laboratorium enzim yang paling spesifik membantu menegakkan diagnosis pankreatitis akut pada Nava adalah...",
+   "opsi": {
+    "A": "Alanine aminotransferase (ALT)",
+    "B": "Bilirubin direk",
+    "C": "Amonia darah",
+    "D": "Amilase (dan lipase) serum",
+    "E": "Creatine kinase (CK-MB)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kerusakan sel asini pankreas pada pankreatitis akut melepaskan enzim pencernaan ke sirkulasi, sehingga peningkatan amilase dan lipase serum merupakan pemeriksaan diagnostik utama.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#pankreatitis-akut"
+  },
+  {
+   "id": "liver-315",
+   "bab": "liver",
+   "nomorAsli": 315,
+   "subtopik": "pankreatitis-kronis",
+   "stem": "Xeno (55 tahun) dengan riwayat alkoholisme kronis datang dengan keluhan nyeri epigastrium kronis dan feses berminyak (steatorea). CT-scan menunjukkan pankreas mengecil disertai kalsifikasi, dan histopatologi memperlihatkan hilangnya kelenjar asini digantikan fibrosis. Diagnosis yang paling tepat adalah...",
+   "opsi": {
+    "A": "Infeksi parasit pankreas",
+    "B": "Pankreatitis kronis",
+    "C": "Pankreatitis akut hemoragik",
+    "D": "Pankreatitis bakterial supuratif",
+    "E": "Adenokarsinoma kaput pankreas"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Riwayat alkoholisme kronis, nyeri epigastrium kronis, steatorea (insufisiensi eksokrin), kalsifikasi pankreas, serta hilangnya kelenjar asini digantikan fibrosis sangat khas untuk pankreatitis kronis.",
+    "opsi": {}
+   },
+   "tautanBagian": "liver#pankreatitis-kronis"
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 20,
+  "meragukan": 1,
+  "tanpaGambar": 2,
+  "cueing": 4
+ }
+}

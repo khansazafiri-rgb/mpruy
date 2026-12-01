@@ -1,0 +1,28 @@
+{
+ "id": "female-reproduction",
+ "no": 19,
+ "judul": "Female Reproduction System Pathology",
+ "judulId": "Patologi Sistem Reproduksi Wanita",
+ "sumberPpt": "K20_Female Reproduction System Pathology.pdf",
+ "kolomSoal": "Female Reproduction System Pathology",
+ "pembuka": {
+  "pertanyaan": "Seorang ibu berusia 35 tahun terlambat haid dengan tes kehamilan positif, tetapi ukuran rahimnya jauh lebih besar dari usia kehamilan, USG tampak seperti \"badai salju\", dan keluar gelembung-gelembung seperti buah anggur. Mengapa kehamilan yang tidak membentuk janin ini justru memicu kadar hormon kehamilan melesat sangat tinggi?",
+  "jawabanDiBagian": "kehamilan-gtd"
+ },
+ "urutan": [
+  "vulva-vagina",
+  "serviks",
+  "endometrium",
+  "tuba-falopi",
+  "ovarium",
+  "kehamilan-gtd"
+ ],
+ "slideTotal": 44,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "daftar topik",
+  "44": "penutup"
+ },
+ "peta": null,
+ "ppt": "K20_Female Reproduction System Pathology.pdf"
+}

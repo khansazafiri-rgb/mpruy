@@ -1,0 +1,57 @@
+{
+ "id": "br-subtipe",
+ "jenis": "banding",
+ "judul": "Subtipe molekuler kanker payudara",
+ "caption": "Reseptor yang ada menentukan jenis terapinya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Terapi dan prognosis tiap subtipe dari Robbins.",
+ "cek": [
+  "Luminal",
+  "HER2"
+ ],
+ "baris": [
+  "Reseptor",
+  "Terapi utama",
+  "Perilaku"
+ ],
+ "panel": [
+  {
+   "judul": "Luminal A",
+   "nada": "good",
+   "nilai": [
+    "ER/PR positif, HER2 negatif",
+    "Terapi hormonal",
+    "Tumbuh lambat, prognosis baik"
+   ]
+  },
+  {
+   "judul": "Luminal B",
+   "nada": "info",
+   "nilai": [
+    "ER positif, proliferasi lebih tinggi (HER2 bisa +/−)",
+    "Hormonal ± kemoterapi",
+    "Lebih agresif dari A"
+   ]
+  },
+  {
+   "judul": "HER2-enriched",
+   "nada": "warn",
+   "nilai": [
+    "HER2 positif, ER/PR negatif",
+    "Terapi anti-HER2",
+    "Agresif, respons baik pada terapi target"
+   ]
+  },
+  {
+   "judul": "Basal-like (triple negative)",
+   "nada": "bad",
+   "nilai": [
+    "ER, PR, HER2 semuanya negatif",
+    "Kemoterapi",
+    "Paling agresif"
+   ]
+  }
+ ]
+}

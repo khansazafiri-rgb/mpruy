@@ -1,0 +1,41 @@
+{
+ "id": "kid-sindrom",
+ "jenis": "banding",
+ "judul": "Sindrom nefrotik vs sindrom nefritik",
+ "caption": "Pola soal #332–#337: proteinuria masif tanpa hematuria → nefrotik.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Kolom nefritik dan angka batas dari Robbins.",
+ "cek": [
+  "nefrotik",
+  "nefritik",
+  "podosit",
+  "hematuria"
+ ],
+ "baris": [
+  "Gejala dominan",
+  "Sel/struktur yang rusak",
+  "Contoh"
+ ],
+ "panel": [
+  {
+   "judul": "Sindrom nefrotik",
+   "nada": "info",
+   "nilai": [
+    "Proteinuria masif (> 3,5 g/24 jam) **tanpa hematuria**, edema anasarka, hiperlipidemia dan lipiduria",
+    "**Podosit**",
+    "Penyakit perubahan minimal dan sejenisnya"
+   ]
+  },
+  {
+   "judul": "Sindrom nefritik",
+   "nada": "bad",
+   "nilai": [
+    "**Hematuria**, hipertensi, proteinuria ringan–sedang, oliguria",
+    "Kapiler glomerulus (peradangan)",
+    "**PSGN** (1–4 minggu pasca-impetigo/faringitis *S. pyogenes*); **IgA nefropati** (1–2 hari pasca-ISPA)"
+   ]
+  }
+ ]
+}

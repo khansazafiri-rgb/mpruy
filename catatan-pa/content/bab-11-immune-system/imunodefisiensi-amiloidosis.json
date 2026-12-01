@@ -1,0 +1,69 @@
+{
+ "id": "imunodefisiensi-amiloidosis",
+ "judul": "Imunodefisiensi (primer & HIV/AIDS) serta amiloidosis",
+ "slides": [
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  87,
+  88,
+  89
+ ],
+ "soal": [
+  237,
+  238
+ ],
+ "pemicu": "Reseptor dan koreseptor apa di permukaan limfosit T yang dipakai virus HIV sebagai \"kunci pintu\" untuk masuk dan melumpuhkan sistem imun?",
+ "dariNol": "**Imunodefisiensi** dibagi menjadi **primer (kongenital)** (mis. *X-linked agammaglobulinemia* [sel B], *DiGeorge syndrome* [delesi 22q11.2, hipoplasia timus → sel T], **SCID** [defek gabungan sel B & T]) dan **sekunder (didapat)** (malnutrisi, kemoterapi/radiasi, keganasan, dan **infeksi HIV/AIDS**).",
+ "standar": "### HIV / AIDS (slide 79–81)\n- **Target dan pintu masuk virus**: virus HIV (retrovirus) secara spesifik menginfeksi dan menghancurkan **limfosit T helper yang memiliki reseptor permukaan CD4** (serta makrofag & sel dendritik).\n- **Koreseptor kemokin wajib**: selain mengikat reseptor utama **CD4** lewat glikoprotein gp120, masuknya HIV ke dalam sel inang memerlukan **koreseptor kemokin spesifik: CCR5** (pada makrofag/sel T) **atau CXCR4** (pada sel T)!\n- **Dampak klinis**: penurunan progresif sel T CD4+ (<200 sel/μL → AIDS) memicu **infeksi oportunistik** (*Pneumocystis jirovecii*, *Candida*, CMV, TB, *Cryptococcus*, *Toxoplasma*) dan **keganasan terkait AIDS** (**Sarkoma Kaposi [HHV-8]**, limfoma sel B [EBV], kanker serviks [HPV]).\n### Amiloidosis (slide 82–85)\nPenumpukan ekstraseluler fibril protein salah lipat (*β-pleated sheet*) yang merusak organ (ginjal, jantung, hati, limpa, saraf). Tipe utama: **AL** (rantai ringan imunoglobulin/mieloma), **AA** (*Serum Amyloid A* pada radang kronis), dan **ATTR** (transtiretin). Pewarnaan diagnostik khas: ***Congo red*** yang menunjukkan ***apple-green birefringence*** di bawah cahaya terpolarisasi.\n{{img:s79c}}\n{{img:s84c}}\n{{kotak:0}}\n{{viz:imun-hiv}}\n",
+ "ringkas": [
+  "Imunodefisiensi primer: XLA (sel B), DiGeorge (22q11.2, sel T), SCID (sel B & T). Sekunder terpenting: HIV/AIDS.",
+  "HIV menginfeksi limfosit T CD4+ dengan koreseptor kemokin CCR5 atau CXCR4 → infeksi oportunistik & sarkoma Kaposi/limfoma.",
+  "Amiloidosis (AL, AA, ATTR): pewarnaan Congo red → apple-green birefringence di bawah cahaya terpolarisasi."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal langsung menguji pintu masuk HIV! **#237**: virus HIV secara spesifik menginfeksi dan merusak limfosit T dengan penanda permukaan → **CD4**. **#238**: selain reseptor utama CD4, masuknya HIV memerlukan koreseptor kemokin spesifik → **CCR5 atau CXCR4**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan reseptor utama dan dua koreseptor kemokin yang digunakan HIV untuk masuk ke sel limfosit T!",
+   "jawab": "Reseptor utama: CD4. Koreseptor kemokin: CCR5 atau CXCR4."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Pewarnaan khusus dan hasil diagnostik khas amiloidosis",
+   "belakang": "Pewarnaan Congo red menunjukkan apple-green birefringence di bawah mikroskop cahaya terpolarisasi."
+  }
+ ],
+ "istilah": [
+  "amiloidosis"
+ ],
+ "tautan": [
+  "pathology-of-infection#mekanisme-jejas",
+  "genetic-pediatric"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "imun-hiv",
+   "tipe": "spec",
+   "file": "content/visual/imun-hiv.json"
+  }
+ ]
+}

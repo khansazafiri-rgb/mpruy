@@ -1,0 +1,54 @@
+{
+ "id": "infeksi-kulit",
+ "judul": "Infeksi kulit (veruka, moluskum, impetigo, skabies) dan akne vulgaris",
+ "slides": [
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41
+ ],
+ "soal": [
+  411,
+  416
+ ],
+ "pemicu": "Di lapisan kulit paling atas mana lepuh impetigo bulosa terbentuk, dan struktur kulit mana yang meradang pada jerawat (akne vulgaris)?",
+ "dariNol": "Infeksi kulit dapat disebabkan virus, bakteri, maupun parasit (slide 35–41):",
+ "standar": "- **Verrucae (Kutil / *Warts*)**: anak & remaja, akibat **HPV** — *verruca vulgaris*, *verruca plana*, *verruca plantaris/palmaris*, dan *condyloma acuminatum* (seperti kembang kol).\n- **Molluscum contagiosum**: akibat **poxvirus**; mikroskopis sangat khas: hiperplasia epidermis verukosa berbentuk cawan (*cuplike*) berisi ***molluscum body*** (badan inklusi sitoplasma besar).\n- **Impetigo**: infeksi bakteri ***Staphylococcus aureus*** (*impetigo contagiosa* dan ***impetigo bulosa***); mikroskopis khas berupa **akumulasi neutrofil dan lepuh tepat di bawah stratum korneum (*subcorneal blister / pustule*)** berisi kokus Gram positif!\n- **Scabies**: tungau ***Sarcoptes scabiei* var. *hominis*** (papulovesikular, nodul persisten, atau *Norwegian/crusted scabies*).\n- **Akne vulgaris** (⚠️ dari soal #416 / Robbins, tidak ada di slide K24): peradangan kronis umum pada **kelenjar sebasea dan folikel rambut (unit pilosebasea)** akibat hiperkeratinisasi folikel, produksi sebum berlebih, kolonisasi *Cutibacterium acnes*, dan inflamasi.\n{{img:s36}}\n{{img:s37}}\n{{img:s39}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Impetigo bulosa (S. aureus) = lepuh paling superfisial di bawah stratum korneum (subcorneal blister).",
+  "Veruka (HPV); Molluscum contagiosum (poxvirus, molluscum body); Scabies (Sarcoptes scabiei); Akne vulgaris = radang unit pilosebasea (kelenjar sebasea + folikel rambut)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal di sini: **#411** (pembentukan lepuh paling superfisial **di bawah stratum korneum / *subcorneal blister*** → **Impetigo bulosa**) dan **#416** (struktur utama yang meradang pada **akne vulgaris** → **Kelenjar sebasea dan folikel rambut / unit pilosebasea**)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Di lapisan epidermis mana lepuh impetigo bulosa terbentuk?",
+   "jawab": "Tepat di bawah stratum korneum (subcorneal blister)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Unit struktur kulit yang mengalami peradangan utama pada akne vulgaris",
+   "belakang": "Kelenjar sebasea dan folikel rambut (unit pilosebasea)."
+  }
+ ],
+ "istilah": [
+  "subcorneal-blister"
+ ],
+ "tautan": [
+  "pathology-of-infection"
+ ],
+ "perluDicek": [
+  "Materi akne vulgaris pada unit pilosebasea (soal #416) berasal dari soal tabulasi/Robbins, tidak ada di slide K24."
+ ],
+ "visual": []
+}

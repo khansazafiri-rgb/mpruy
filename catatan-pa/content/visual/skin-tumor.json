@@ -1,0 +1,38 @@
+{
+ "id": "skin-tumor",
+ "jenis": "banding",
+ "judul": "Tumor kulit epidermis: kata kunci",
+ "caption": "Soal #424–#426: Bowen = SCC in situ; *keratin pearl* = SCC.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Kolom BCC dan perilaku metastasis dari Robbins.",
+ "cek": [
+  "Bowen",
+  "keratin pearl",
+  "SCC",
+  "BCC"
+ ],
+ "baris": [
+  "Kata kunci",
+  "Perilaku"
+ ],
+ "panel": [
+  {
+   "judul": "Karsinoma sel skuamosa (SCC)",
+   "nada": "bad",
+   "nilai": [
+    "***Keratin pearl***; bentuk in situ: **penyakit Bowen**",
+    "Dapat bermetastasis"
+   ]
+  },
+  {
+   "judul": "Karsinoma sel basal (BCC)",
+   "nada": "info",
+   "nilai": [
+    "Sarang sel basaloid dengan palisade tepi",
+    "Tumbuh lokal merusak; jarang bermetastasis"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "penyakit-obstruktif",
+ "judul": "Penyakit paru obstruktif: emfisema, bronkitis kronis, asma, dan bronkiektasis",
+ "slides": [],
+ "soal": [
+  387,
+  388,
+  389,
+  390,
+  391
+ ],
+ "pemicu": "Mengapa asap rokok menghancurkan dinding alveoli pada emfisema, sedangkan alergen pada asma memicu sel Th2 memanggil eosinofil dan menyempitkan bronkus?",
+ "dariNol": "**Penyakit paru obstruktif** ditandai peningkatan hambatan aliran udara saat ekspirasi (rasio FEV1/FVC menurun). Empat entitas utamanya sangat sering diujikan:",
+ "standar": "{{tabel:0}}\n{{kotak:0}}\n{{viz:resp-obstruktif}}\n",
+ "ringkas": [
+  "Emfisema sentrilobular: perokok berat, lobus atas, barrel chest; patogenesis = elastase neutrofil & makrofag merusak dinding alveoli.",
+  "Asma bronkial: mengi mendadak, spiral Curschmann & kristal Charcot-Leyden; Th2 (IL-5) merekrut dan mengaktifkan eosinofil.",
+  "Bronkiektasis: dilatasi permanen bronkus/bronkiolus akibat destruksi otot & elastis terkait infeksi nekrotikans kronis."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini **paling padat soal (5 soal: #387–#391)**! Hafalkan kelimanya: **#387** (perokok berat 20 thn + sesak + BB turun + *barrel chest* + hiperlusen lobus atas → **Emfisema sentrilobular**), **#388** (mekanisme patogenesis emfisema sentrilobular perokok → **Produksi berlebihan enzim elastase dari neutrofil dan makrofag yang merusak dinding alveoli**), **#389** (sesak mendadak + *wheezing* + foto hiperlusen + sputum spiral Curschmann/kristal Charcot-Leyden → **Asma bronkial**), **#390** (sel radang utama yang direkrut **IL-5 sel Th2** pada asma → **Eosinofil**), dan **#391** (dilatasi permanen bronkus/bronkiolus akibat destruksi otot & elastis karena infeksi nekrotikans kronis → **Bronkiektasis**)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan empat penyakit paru obstruktif utama (Robbins)",
+   "kolom": [
+    "Penyakit",
+    "Lokasi & morfologi kunci",
+    "Patogenesis & ciri klinis khas"
+   ],
+   "baris": [
+    [
+     "**Emfisema**",
+     "Pelebaran permanen ruang udara distal bronkiolus terminalis + destruksi dinding alveoli tanpa fibrosis mencolok. **Emfisema sentrilobular**: tersering (>95%), mengenai **lobus atas** pada **perokok berat**. (*Panlobular*: lobus bawah pada defisiensi α1-antitripsin)",
+     "Asap rokok menarik neutrofil & makrofag → **produksi berlebihan enzim elastase merusak dinding alveoli** (ketidakseimbangan protease–antiprotease). Klinis: sesak progresif, BB turun (*pink puffer*), ***barrel chest***, suara napas ↓, foto toraks hiperlusen lobus atas"
+    ],
+    [
+     "**Bronkitis kronis**",
+     "Batuk produktif ≥3 bulan/tahun selama ≥2 tahun berturut-turut; hiperplasia kelenjar submukosa (indeks Reid >0,4)",
+     "Iritasi kronis asap rokok/polutan → hipersekresi mukus, hipoksemia/sianosis (*blue bloater*)"
+    ],
+    [
+     "**Asma bronkial**",
+     "Bronkokonstriksi reversibel, hipersekresi mukus, *airway remodeling*; sputum: **spiral Curschmann** & **kristal Charcot-Leyden** (dari protein eosinofil)",
+     "Reaksi hipersensitivitas tipe I (IgE/sel mast) + **sel Th2 menyekresikan IL-5** yang secara spesifik **merekrut dan mengaktifkan eosinofil** (juga IL-4, IL-13). Klinis: sesak mendadak + **mengi (*wheezing*)**, foto toraks hiperlusen bilateral"
+    ],
+    [
+     "**Bronkiektasis**",
+     "**Dilatasi permanen dan abnormal pada bronkus dan bronkiolus** akibat **destruksi lapisan otot dan jaringan penyokong elastis**",
+     "Berkaitan dengan **infeksi nekrotikans kronis** dan obstruksi (mis. fibrosis kistik, sindrom Kartagener, pasca-TB); batuk kronis sputum purulen berbau busuk sangat banyak"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Sitokin apa dari sel Th2 yang secara spesifik merekrut dan mengaktifkan eosinofil pada asma bronkial?",
+   "jawab": "Interleukin-5 (IL-5)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Temuan sitologi sputum khas pada asma bronkial",
+   "belakang": "Spiral Curschmann (cetakan mukus) dan kristal Charcot-Leyden (protein granul eosinofil)."
+  }
+ ],
+ "istilah": [
+  "emfisema",
+  "bronkiektasis"
+ ],
+ "tautan": [
+  "immune-system",
+  "inflammation"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "resp-obstruktif",
+   "tipe": "spec",
+   "file": "content/visual/resp-obstruktif.json"
+  }
+ ]
+}

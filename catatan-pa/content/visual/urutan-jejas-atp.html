@@ -1,0 +1,70 @@
+<!-- Skema buatan Claude. Sumber: PPT K3 slide 43, 47, 53 (+ Robbins Fig. 1-14). Bukan preparat sebenarnya. -->
+<style>
+.vz-row{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.vz-panel{flex:1 1 300px;min-width:0}
+.vz-t{margin:0 0 6px;font:600 15px/1.3 system-ui,sans-serif;color:var(--vz-ink,#1f2430)}
+.vz-panel svg{display:block;width:100%;height:auto}
+.vz-res{margin:6px 0 0;font:600 15px/1.35 system-ui,sans-serif}
+.vz-res.good{color:var(--vz-good-t,#1b7a4b)} .vz-res.bad{color:var(--vz-bad-t,#b4232c)}
+.vz-flow{margin:14px 0 0;padding:10px 12px;border-radius:8px;background:var(--vz-flow-bg,#eef1f6);font:500 15px/1.5 system-ui,sans-serif;color:var(--vz-ink,#1f2430)}
+.vz .cell{fill:var(--vz-cell,#fbe3e6);stroke:var(--vz-memb,#c0516a);stroke-width:6}
+.vz .cell-bad{fill:var(--vz-cell,#fbe3e6);stroke:var(--vz-bad,#d6454f);stroke-width:6;stroke-dasharray:4 0}
+.vz .nuc{fill:var(--vz-nuc,#7a5aa6)}
+.vz .mito{fill:var(--vz-mito,#8c6bb8);stroke:var(--vz-mito-s,#5b3f86);stroke-width:3}
+.vz .water{fill:var(--vz-info,#3f7fbf)}
+.vz .pump-ok{fill:var(--vz-good,#2a9d63)} .vz .pump-bad{fill:var(--vz-bad,#d6454f)}
+.vz .arr-good{stroke:var(--vz-good,#2a9d63);stroke-width:5;fill:none} .vz .arr-bad{stroke:var(--vz-bad,#d6454f);stroke-width:5;fill:none}
+.vz .head-good{fill:var(--vz-good,#2a9d63)} .vz .head-bad{fill:var(--vz-bad,#d6454f)}
+.vz .tx{font:600 19px system-ui,sans-serif;fill:var(--vz-ink,#1f2430)}
+.vz .tx-mute{font:500 18px system-ui,sans-serif;fill:var(--vz-mute,#5a6372)}
+.vz .tx-good{font:700 19px system-ui,sans-serif;fill:var(--vz-good-t,#1b7a4b)} .vz .tx-bad{font:700 19px system-ui,sans-serif;fill:var(--vz-bad-t,#b4232c)}
+.vz .tx-w{font:700 18px system-ui,sans-serif;fill:#fff}
+</style>
+<div class="vz">
+<div class="vz-row">
+  <div class="vz-panel">
+    <h4 class="vz-t">A. Sel normal: ATP cukup</h4>
+    <svg viewBox="0 0 480 460" role="img" aria-label="Sel normal dengan pompa natrium-kalium aktif: Na+ keluar, K+ masuk">
+      <text class="tx-good" x="196" y="30" text-anchor="end">Na⁺ keluar</text>
+      <text class="tx-good" x="284" y="30">K⁺ masuk</text>
+      <path class="arr-good" d="M216 70 L216 46"/><polygon class="head-good" points="205,52 227,52 216,34"/>
+      <path class="arr-good" d="M264 36 L264 56"/><polygon class="head-good" points="253,54 275,54 264,70"/>
+      <circle class="cell" cx="240" cy="245" r="165"/>
+      <rect class="pump-ok" x="206" y="70" width="68" height="26" rx="8" transform="translate(0,0)"/>
+      <text class="tx-w" x="240" y="89" text-anchor="middle">pompa</text>
+      <text class="tx" x="240" y="140" text-anchor="middle">Pompa Na⁺/K⁺ bekerja</text>
+      <circle class="nuc" cx="240" cy="225" r="42"/>
+      <text class="tx-mute" x="240" y="296" text-anchor="middle">inti sel</text>
+      <ellipse class="mito" cx="240" cy="345" rx="52" ry="24"/>
+      <text class="tx-w" x="240" y="352" text-anchor="middle">ATP ✓</text>
+      <text class="tx-mute" x="240" y="392" text-anchor="middle">mitokondria</text>
+      <text class="tx-good" x="240" y="448" text-anchor="middle">Air dan ion seimbang</text>
+    </svg>
+    <p class="vz-res good">✓ Ukuran sel normal.</p>
+  </div>
+  <div class="vz-panel">
+    <h4 class="vz-t">B. Hipoksia/iskemia: ATP habis</h4>
+    <svg viewBox="0 0 480 460" role="img" aria-label="Sel setelah ATP habis: pompa natrium-kalium gagal, Na+, Ca2+ dan air masuk, K+ keluar, sel membengkak">
+      <text class="tx-bad" x="196" y="30" text-anchor="end">Na⁺ Ca²⁺ H₂O masuk</text>
+      <text class="tx-bad" x="290" y="30">K⁺ keluar</text>
+      <path class="arr-bad" d="M196 40 L196 96"/><polygon class="head-bad" points="185,88 207,88 196,108"/>
+      <path class="arr-bad" d="M284 104 L284 48"/><polygon class="head-bad" points="273,56 295,56 284,36"/>
+      <circle class="cell-bad" cx="240" cy="250" r="182"/>
+      <circle class="cell-bad" cx="436" cy="190" r="16"/>
+      <text class="tx-bad" x="418" y="150" text-anchor="end">bleb</text>
+      <rect class="pump-bad" x="206" y="66" width="68" height="26" rx="8"/>
+      <path d="M212 66 L268 92 M268 66 L212 92" stroke="#fff" stroke-width="5"/>
+      <text class="tx" x="240" y="130" text-anchor="middle">Pompa Na⁺/K⁺ mati</text>
+      <circle class="nuc" cx="240" cy="215" r="38"/>
+      <circle class="water" cx="150" cy="215" r="14"/><circle class="water" cx="165" cy="280" r="18"/><circle class="water" cx="320" cy="270" r="16"/><circle class="water" cx="345" cy="205" r="12"/>
+      <text class="tx-bad" x="240" y="285" text-anchor="middle">sel & RE bengkak</text>
+      <ellipse class="mito" cx="240" cy="345" rx="52" ry="24" style="opacity:.55"/>
+      <text class="tx-w" x="240" y="352" text-anchor="middle">ATP ↓</text>
+      <text class="tx-mute" x="240" y="392" text-anchor="middle">glikolisis anaerob ↑ → pH ↓</text>
+      <text class="tx-bad" x="240" y="448" text-anchor="middle">Perubahan hidropik</text>
+    </svg>
+    <p class="vz-res bad">⚠ Sel bengkak, tetapi masih reversibel jika oksigen kembali.</p>
+  </div>
+</div>
+<p class="vz-flow">Hipoksia/iskemia → mitokondria gagal membuat ATP → pompa Na⁺/K⁺ berhenti → Na⁺ (dan Ca²⁺) serta air masuk, K⁺ keluar → sel membengkak (cellular swelling / perubahan hidropik).</p>
+</div>

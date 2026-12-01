@@ -1,0 +1,65 @@
+{
+ "id": "barrett",
+ "judul": "Esofagitis refluks (GERD) dan Barrett esophagus",
+ "slides": [
+  23,
+  24
+ ],
+ "soal": [
+  274,
+  275,
+  276
+ ],
+ "pemicu": "Mengapa refluks asam lambung menahun bisa mengubah epitel esofagus menjadi seperti usus, dan kanker jenis apa yang mengintai di ujung bawah esofagus?",
+ "dariNol": "**Reflux esophagitis (GERD)** adalah radang mukosa esofagus akibat naiknya asam lambung ke esofagus distal. Bila iritasi asam berlangsung kronis, epitel skuamosa esofagus beradaptasi (metaplasia) menjadi epitel kolumnar penghasil mukus mirip usus—suatu perubahan yang disebut **Barrett esophagus** yang menjadi pintu masuk **adenokarsinoma esofagus**.",
+ "standar": "### Tiga ciri histologis esofagitis refluks (GERD, slide 23)\n1. **Eosinofil** (dengan atau tanpa neutrofil) di dalam lapisan epitel.\n2. **Hiperplasia zona basal** (*basal zone hyperplasia*).\n3. **Pemanjangan papila lamina propria**.\n### Barrett esophagus dan Adenokarsinoma esofagus\n**Barrett esophagus** (⚠️ rincian patologis dari soal #274–#276 dan Robbins; slide 16 hanya mencantumkan di daftar topik dan slide 24 menampilkan ilustrasi saluran cerna): komplikasi GERD kronis berupa **metaplasia** epitel skuamosa esofagus distal berubah menjadi **epitel kolumnar tipe intestinal dengan sel goblet**. Kondisi ini adalah **lesi prakanker** penting yang meningkatkan risiko **adenokarsinoma esofagus**, yang paling sering berlokasi di **sepertiga bawah esofagus**.\n{{kotak:0}}\n{{viz:gi-barrett}}\n",
+ "ringkas": [
+  "GERD histologi: eosinofil intraepitel + hiperplasia zona basal + pemanjangan papila lamina propria.",
+  "Barrett esophagus = metaplasia kolumnar dengan sel goblet → risiko adenokarsinoma di sepertiga bawah esofagus."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal langsung menguji paket ini (**#274, #275, #276**): **GERD kronis** + biopsi esofagus distal menunjukkan **epitel kolumnar dengan sel goblet** → **Barrett esophagus** → meningkatkan risiko **adenokarsinoma esofagus** yang paling sering di **sepertiga bawah esofagus** (dan bersama leukoplakia merupakan pasangan lesi praganas klasik GI, soal #277)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan tiga ciri histologis esofagitis refluks (GERD)!",
+   "jawab": "(1) Eosinofil (± neutrofil) di lapisan epitel, (2) hiperplasia zona basal, dan (3) pemanjangan papila lamina propria."
+  },
+  {
+   "tanya": "Apa komplikasi keganasan utama dari Barrett esophagus dan di mana lokasinya?",
+   "jawab": "Adenokarsinoma esofagus, tersering di sepertiga bawah esofagus."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Temuan biopsi diagnostik Barrett esophagus",
+   "belakang": "Metaplasia epitel skuamosa menjadi epitel kolumnar dengan sel goblet pada esofagus distal."
+  },
+  {
+   "depan": "Lokasi anatomis tersering adenokarsinoma esofagus",
+   "belakang": "Sepertiga bawah esofagus."
+  }
+ ],
+ "istilah": [
+  "barrett"
+ ],
+ "tautan": [
+  "cell-injury#metaplasia",
+  "neoplasia"
+ ],
+ "perluDicek": [
+  "Detail definisi metaplasia sel goblet pada Barrett esophagus, risiko adenokarsinoma, dan lokasi sepertiga bawah esofagus (soal #274–#276) berasal dari soal tabulasi dan Robbins (slide K15 hanya menyebut Barrett esophagus di slide 16 dan menampilkan ilustrasi umum di slide 24)."
+ ],
+ "visual": [
+  {
+   "id": "gi-barrett",
+   "tipe": "spec",
+   "file": "content/visual/gi-barrett.json"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "infeksi-tulang",
+ "judul": "Osteomielitis piogenik dan osteomielitis tuberkulosa (Pott disease)",
+ "slides": [],
+ "soal": [
+  319,
+  320,
+  321
+ ],
+ "pemicu": "Mengapa infeksi tuberkulosis di tulang belakang dapat menyebabkan tulang punggung ambruk (fraktur kompresi) dan membuat pasien mendadak tidak bisa berjalan?",
+ "dariNol": "**Osteomielitis** adalah peradangan tulang dan sumsum tulang akibat infeksi mikroba. Dua bentuk utamanya sangat berbeda sifatnya: **osteomielitis piogenik** (akut supuratif, biasanya bakteri piogenik) dan **osteomielitis tuberkulosa** (kronik granulomatosa oleh *Mycobacterium tuberculosis*).",
+ "standar": "### Osteomielitis piogenik vs Osteomielitis tuberkulosa\n{{tabel:0}}\n### Spondilitis tuberkulosa (*Pott disease*)\nSekitar 40% kasus TB tulang mengenai tulang belakang (**spondilitis tuberkulosa / Pott disease**), paling sering di segmen torakal bawah hingga lumbal atas (seperti **T12–L2**).\n{{rantai:0}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Osteomielitis piogenik: tersering S. aureus, akut supuratif neutrofil, sequestrum + involucrum.",
+  "Osteomielitis TB: kronik granulomatosa, sering merusak sendi dan tulang berdekatan, terapi utama OAT; histologi = granuloma kaseosa dengan sel datia Langhans.",
+  "Pott disease (spondilitis TB): fraktur kompresi vertebra (mis. T12–L2), nyeri punggung, demam ringan, kesulitan berjalan."
+ ],
+ "rantai": [
+  {
+   "langkah": "Basil M. tuberculosis menyebar secara hematogen ke korpus vertebra (tersering T12–L2)",
+   "kenapa": "Memicu reaksi radang granulomatosa kronik dengan nekrosis kaseosa dan sel datia Langhans."
+  },
+  {
+   "langkah": "Destruksi korpus vertebra dan sendi/tulang berdekatan → tulang melemah dan mengalami fraktur kompresi (kolaps).",
+   "kenapa": "Menimbulkan nyeri punggung kronik, demam ringan (sumer-sumer), dan deformitas kifosis (gibbus).",
+   "tanya": "Apa yang terjadi pada struktur tulang vertebra dan diskus di sekitarnya?"
+  },
+  {
+   "langkah": "Fragmen tulang yang kolaps, jaringan granulasi, atau abses dingin (cold abscess / abses psoas) menekan medula spinalis dan akar saraf.",
+   "kenapa": "Kompresi saraf spinal mengganggu motorik tungkai bawah.",
+   "tanya": "Mengapa pasien dapat mengalami kesulitan berjalan hingga lumpuh?"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal langsung menguji osteomielitis TB! **#319**: pernyataan tepat mengenai osteomielitis tuberkulosa = **Sering menyebabkan kerusakan pada sendi dan tulang yang berdekatan** (salah bila dikatakan hanya menyerang remaja, hanya sembuh dengan operasi tanpa obat, selalu akut supuratif neutrofil, atau selalu diawali fraktur terbuka). **#320**: demam ringan, nyeri punggung, sulit berjalan, fraktur kompresi T12–L2, biopsi granuloma + sel datia Langhans → **Spondilitis tuberkulosa (*Pott disease*)**. **#321**: gambaran histopatologi biopsi vertebra pada kasus tersebut → **Granuloma kaseosa dengan sel datia Langhans**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan osteomielitis piogenik dan tuberkulosa (Robbins)",
+   "kolom": [
+    "Aspek",
+    "Osteomielitis Piogenik",
+    "Osteomielitis Tuberkulosa"
+   ],
+   "baris": [
+    [
+     "Agen tersering",
+     "***Staphylococcus aureus*** (80–90% kasus); *E. coli*, *Pseudomonas*, *Salmonella* (pada *sickle cell*)",
+     "***Mycobacterium tuberculosis*** (penyebaran hematogen dari fokus paru/visera)"
+    ],
+    [
+     "Sifat radang",
+     "Akut supuratif (eksudat neutrofil) → dapat menjadi kronik",
+     "**Kronik granulomatosa** (bukan akut supuratif neutrofil)"
+    ],
+    [
+     "Kelompok usia & rute",
+     "Anak (metafisis tulang panjang) maupun dewasa (trauma/fraktur terbuka/bedah)",
+     "**Semua kelompok usia** (bukan hanya remaja/dewasa muda); tidak harus diawali fraktur terbuka"
+    ],
+    [
+     "Kerusakan jaringan",
+     "Nekrosis tulang membentuk **sequestrum** yang dibungkus tulang baru reaktif (**involucrum**)",
+     "Destruktif lokal: **sering menyebabkan kerusakan pada sendi dan tulang yang berdekatan** (terutama vertebra, pinggul, lutut)"
+    ],
+    [
+     "Histologi khas",
+     "Infiltrat neutrofil masif, nekrosis tulang, fibrosis pada fase kronik",
+     "**Granuloma kaseosa** (makrofag epiteloid, nekrosis kaseosa sentral, limfosit) dengan **sel datia Langhans**"
+    ],
+    [
+     "Terapi utama",
+     "Antibiotik sistemik ± debridemen bedah",
+     "**Obat antituberkulosis (OAT)** jangka panjang; pembedahan hanya bila ada instabilitas, kompresi saraf, atau abses besar"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa gambaran histopatologi khas biopsi tulang belakang pada Pott disease?",
+   "jawab": "Granuloma kaseosa (makrofag epiteloid dan nekrosis kaseosa) disertai sel datia Langhans."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Nama lain spondilitis tuberkulosa pada vertebra",
+   "belakang": "Pott disease."
+  }
+ ],
+ "istilah": [
+  "pott-disease",
+  "sequestrum"
+ ],
+ "tautan": [
+  "inflammation#granuloma",
+  "pathology-of-infection"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,41 @@
+{
+ "id": "liv-pankreatitis",
+ "jenis": "banding",
+ "judul": "Pankreatitis akut vs kronis",
+ "caption": "Kata kunci: enzim naik pada akut; steatorea dan kalsifikasi pada kronis.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "",
+ "cek": [
+  "amilase",
+  "steatorea",
+  "kalsifikasi",
+  "alkohol"
+ ],
+ "baris": [
+  "Pemicu",
+  "Temuan khas",
+  "Akibat"
+ ],
+ "panel": [
+  {
+   "judul": "Akut",
+   "nada": "bad",
+   "nilai": [
+    "Batu empedu, alkohol",
+    "Nyeri epigastrium hebat; **amilase dan lipase naik**; edema/cairan di sekitar pankreas",
+    "Bisa fatal; nekrosis lemak"
+   ]
+  },
+  {
+   "judul": "Kronis",
+   "nada": "warn",
+   "nilai": [
+    "Alkoholisme kronis",
+    "**Steatorea** (feses berminyak), pankreas mengecil, **kalsifikasi**, asini hilang dan fibrosis",
+    "Insufisiensi pankreas jangka panjang"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "epitel-jinak",
+ "judul": "Lesi epitel jinak dan risiko kanker payudara",
+ "slides": [
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "soal": [
+  263,
+  264
+ ],
+ "pemicu": "Hampir semua lesi epitel jinak ditemukan secara kebetulan saat mamografi. Jika sama-sama jinak, mengapa dokter tetap harus membedakan tiga kelompoknya?",
+ "dariNol": "Mayoritas **lesi epitel jinak payudara** adalah temuan insidental (kebetulan) pada mamografi. Kepentingan klinis utamanya adalah **seberapa besar risikonya berkembang menjadi kanker payudara di masa depan**. Karena itu, lesi epitel jinak dibagi menjadi **tiga kelompok** berdasarkan ada tidaknya proliferasi epitel dan atipia sel.",
+ "standar": "{{img:s23}}\n{{tabel:0}}\n### 1. Penyakit nonproliferatif (*Fibrocystic changes*)\nSecara patologis, **fibrocystic changes (FCC)** adalah kelainan jinak tersering pada wanita usia reproduktif akibat **perubahan jaringan karena fluktuasi hormon** (⚠️ penekanan fluktuasi hormon dari soal #263/Robbins, sejalan dengan slide 2). Terdiri dari tiga perubahan morfologi utama:\n- **Kista (*cysts*)**: tersering **simple cyst** (kista sederhana) yang dilapisi satu lapis sel luminal dan sering mengalami **metaplasia apokrin** (sel besar dengan sitoplasma eosinofilik bergranul).\n- **Fibrosis**: saat kista pecah, isi/debris yang tumpah memicu radang kronik dan fibrosis sehingga teraba benjolan/nodularitas payudara (*fibrocystic changes*).\n- **Adenosis**: pertambahan jumlah kelenjar/asinus lobulus.\n{{img:s24}}\n{{img:s25}}\n### 2. Penyakit proliferatif tanpa atipia\nMencakup **hiperplasia epitel**, **sclerosing adenosis**, **complex sclerosing lesion**, dan **papiloma**. Pada hiperplasia epitel, baik **sel mioepitel berbentuk gelendong (*spindled*)** maupun **sel luminal epitelioid** bertambah jumlahnya dan memperluas ruang duktus/lobulus.\n**Papiloma intraduktal** adalah penyebab jinak tersering dari *nipple discharge* (sering berdarah/jernih). Secara mikroskopis tampak **inti fibrovaskular sentral** yang menjulur bercabang (*arborizing*) dari dinding duktus ke dalam lumen, dilapisi dua lapis sel (mioepitel dan luminal).\n{{img:s28c}}\n### 3. Penyakit proliferatif dengan atipia\nMencakup dua lesi yang sangat mirip karsinoma in situ tetapi **cakupan/luasnya lebih terbatas**:\n- **Atypical lobular hyperplasia (ALH)**: sangat menyerupai *lobular carcinoma in situ* (LCIS).\n- **Atypical ductal hyperplasia (ADH)**: sangat menyerupai *ductal carcinoma in situ* (DCIS); sel-selnya seragam (*uniform*) membentuk ruang berbatas tajam atau jembatan kaku (*rigid bridges*).\n{{img:s30}}\n{{kotak:0}}\n{{viz:br-lesi-jinak}}\n",
+ "ringkas": [
+  "Lesi epitel jinak dibagi 3: nonproliferatif (risiko tak naik), proliferatif tanpa atipia (naik ringan), proliferatif dengan atipia (naik sedang di kedua payudara, 13–17%).",
+  "Nonproliferatif (FCC): kista (simple cyst + metaplasia apokrin), fibrosis (pascaruptur kista), adenosis; akibat fluktuasi hormon.",
+  "Proliferatif tanpa atipia: hiperplasia epitel, sclerosing adenosis, complex sclerosing lesion, papiloma intraduktal (inti fibrovaskular + dua lapis sel).",
+  "Proliferatif dengan atipia: ADH (mirip DCIS, sel uniform, jembatan kaku) dan ALH (mirip LCIS)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal penting di sini: (1) **#263**: *Fibrocystic changes* (FCC) = **perubahan jaringan akibat pengaruh fluktuasi hormon** (bukan radang menahun, bukan neoplasma sejati). (2) **#264**: lesi nonproliferatif dengan risiko minimal/tidak meningkatkan risiko karsinoma = **Simple cyst (kista sederhana)** (sedangkan sclerosing adenosis, hiperplasia florid, papilomatosis = proliferatif tanpa atipia; hiperplasia atipik = proliferatif dengan atipia)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Tiga kelompok lesi epitel jinak payudara (slide 22–30)",
+   "kolom": [
+    "Kelompok",
+    "Gambaran epitel",
+    "Contoh lesi",
+    "Risiko kanker payudara"
+   ],
+   "baris": [
+    [
+     "Nonproliferatif",
+     "Satu lapis sel epitel",
+     "Kista (tersering simple cyst dengan metaplasia apokrin), fibrosis, adenosis (fibrocystic changes)",
+     "**Tidak meningkat** (risiko dasar / minimal)"
+    ],
+    [
+     "Proliferatif tanpa atipia",
+     "Proliferasi poliklonal sel mioepitel gelendong + sel luminal epitelioid",
+     "Hiperplasia epitel, sclerosing adenosis, complex sclerosing lesion, papiloma intraduktal",
+     "**Meningkat ringan**"
+    ],
+    [
+     "Proliferatif dengan atipia",
+     "Proliferasi monoklonal sel atipik (mirip karsinoma in situ tetapi lebih terbatas)",
+     "Atypical ductal hyperplasia (ADH), atypical lobular hyperplasia (ALH)",
+     "**Meningkat sedang di kedua payudara** (13–17% menjadi kanker)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa simple cyst tidak meningkatkan risiko kanker, sedangkan ADH meningkatkan risiko?",
+   "jawab": "Simple cyst bersifat nonproliferatif (satu lapis sel epitel), sedangkan ADH adalah proliferasi monoklonal sel atipik yang secara biologis sudah dekat dengan DCIS."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tiga komponen morfologi fibrocystic changes (nonproliferatif)",
+   "belakang": "Kista (tersering simple cyst + metaplasia apokrin), fibrosis, dan adenosis."
+  },
+  {
+   "depan": "Gambaran mikroskopis khas papiloma intraduktal",
+   "belakang": "Inti fibrovaskular sentral bercabang ke lumen duktus, dilapisi sel mioepitel dan sel luminal."
+  }
+ ],
+ "istilah": [
+  "fibrocystic",
+  "adh-alh"
+ ],
+ "tautan": [
+  "cell-injury",
+  "neoplasia"
+ ],
+ "perluDicek": [
+  "Definisi FCC sebagai perubahan akibat fluktuasi hormon (soal #263) berasal dari soal tabulasi dan Robbins; angka 13–17% risiko kanker pada atipia dibaca dari diagram slide 23."
+ ],
+ "visual": [
+  {
+   "id": "br-lesi-jinak",
+   "tipe": "spec",
+   "file": "content/visual/br-lesi-jinak.json"
+  }
+ ]
+}

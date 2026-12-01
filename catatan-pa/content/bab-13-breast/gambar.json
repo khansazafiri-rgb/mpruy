@@ -1,0 +1,236 @@
+{
+ "s3": {
+  "slide": 3,
+  "clip": null,
+  "alt": "Anatomi payudara wanita: lobus, lobulus, duktus, jaringan lemak, otot dinding dada, dan kelenjar getah bening aksila",
+  "caption": "Anatomi payudara wanita: lobus, lobulus, duktus, jaringan lemak, otot dinding dada, dan kelenjar getah bening aksila",
+  "lihat": "Perhatikan hubungan payudara dengan kelenjar getah bening aksila serta kulit/puting—penting untuk menilai tanda klinis keganasan."
+ },
+ "s4": {
+  "slide": 4,
+  "clip": null,
+  "alt": "Struktur mikroskopis kelenjar mammae: lobus, alveolus, sel epitel sekretorik luminal, sel mioepitel, dan duktus laktiferus",
+  "caption": "Struktur mikroskopis kelenjar mammae: lobus, alveolus, sel epitel sekretorik luminal, sel mioepitel, dan duktus laktiferus",
+  "lihat": "Kenali dua lapis sel pada duktus/lobulus: sel luminal di dalam dan sel mioepitel di luar."
+ },
+ "s7": {
+  "slide": 7,
+  "clip": null,
+  "alt": "Perbandingan mastitis vs inflammatory breast carcinoma dan gambaran klinis inflamasi payudara",
+  "caption": "Perbandingan mastitis vs inflammatory breast carcinoma dan gambaran klinis inflamasi payudara",
+  "lihat": "Bandingkan ciri infeksi (demam, saat menyusui, membaik dengan antibiotik) dengan karsinoma inflamatorik (kulit menebal, puting retraksi, jarang demam)."
+ },
+ "s8": {
+  "slide": 8,
+  "clip": null,
+  "alt": "Sekret puting (nipple discharge): spektrum warna dan tanda klinis",
+  "caption": "Sekret puting (nipple discharge): spektrum warna dan tanda klinis",
+  "lihat": "Sekret spontan, unilateral, dan berdarah menuntut pemeriksaan untuk menyingkirkan keganasan."
+ },
+ "s10": {
+  "slide": 10,
+  "clip": null,
+  "alt": "Ginekomastia pada pria dan derajat pembesarannya",
+  "caption": "Ginekomastia pada pria dan derajat pembesarannya",
+  "lihat": "Pembesaran payudara pria akibat rasio estrogen terhadap androgen meningkat."
+ },
+ "s11": {
+  "slide": 11,
+  "clip": null,
+  "alt": "Presentasi klinis penyakit payudara: gejala pasien (kiri) vs cara ditemukannya kanker payudara (kanan)",
+  "caption": "Presentasi klinis penyakit payudara: gejala pasien (kiri) vs cara ditemukannya kanker payudara (kanan)",
+  "lihat": "Pada pasien yang datang dengan keluhan, mayoritas jinak (hanya ~5% nyeri/massa dan ~7% sekret puting yang kanker); sebaliknya, sebagian besar kanker ditemukan lewat mamografi abnormal atau massa teraba (⚠️ angka dibaca dari gambar slide 11)."
+ },
+ "s13": {
+  "slide": 13,
+  "clip": null,
+  "alt": "Mastitis laktasi dan abses payudara akibat Staphylococcus aureus",
+  "caption": "Mastitis laktasi dan abses payudara akibat Staphylococcus aureus",
+  "lihat": "Perhatikan pintu masuk bakteri dari puting, saluran ASI yang tersumbat, dan rongga abses berisi pus di jaringan payudara."
+ },
+ "s14": {
+  "slide": 14,
+  "clip": null,
+  "alt": "Peta asal kelainan payudara (Fig. 19.22 Robbins): jaringan normal (kiri), lesi jinak (tengah), dan ganas (kanan)",
+  "caption": "Peta asal kelainan payudara (Fig. 19.22 Robbins): jaringan normal (kiri), lesi jinak (tengah), dan ganas (kanan)",
+  "lihat": "Lihat warna hijau (stroma intralobular) yang melahirkan fibroadenoma dan tumor filodes, sedangkan warna biru (epitel luminal) melahirkan hiperplasia, papiloma, DCIS, dan karsinoma invasif."
+ },
+ "s16": {
+  "slide": 16,
+  "clip": null,
+  "alt": "Fibroadenoma mammae: tampilan klinis, USG, dan makroskopis berbatas tegas",
+  "caption": "Fibroadenoma mammae: tampilan klinis, USG, dan makroskopis berbatas tegas",
+  "lihat": "Perhatikan batas tumor yang sangat tegas, bulat/oval, dan berkapsul pada gambaran makroskopis dan USG."
+ },
+ "s18": {
+  "slide": 18,
+  "clip": null,
+  "alt": "Histologi fibroadenoma mammae: pola perikanalikular (duktus bulat terbuka) vs intrakanalikular (duktus tertekan menjadi celah)",
+  "caption": "Histologi fibroadenoma mammae: pola perikanalikular (duktus bulat terbuka) vs intrakanalikular (duktus tertekan menjadi celah)",
+  "lihat": "Bandingkan lumen duktus yang bulat-terbuka (perikanalikular) dengan yang terkompresi membentuk celah (intrakanalikular)."
+ },
+ "s19": {
+  "slide": 19,
+  "clip": null,
+  "alt": "Tumor filodes: massa besar meregangkan payudara dan potongan makroskopis berpola seperti daun",
+  "caption": "Tumor filodes: massa besar meregangkan payudara dan potongan makroskopis berpola seperti daun",
+  "lihat": "Perhatikan ukuran tumor yang besar serta celah-celah lebar mirip lembaran daun pada penampang makroskopis."
+ },
+ "s20c": {
+  "slide": 20,
+  "clip": [
+   0.02,
+   0.06,
+   0.98,
+   0.95
+  ],
+  "alt": "Histologi tumor filodes (Fig. 23-30 Robbins): stroma sangat seluler menonjol membentuk pola seperti daun",
+  "caption": "Histologi tumor filodes (Fig. 23-30 Robbins): stroma sangat seluler menonjol membentuk pola seperti daun",
+  "lihat": "Bandingkan kepadatan sel stroma yang jauh lebih tinggi daripada fibroadenoma (panah biru dan kuning menunjuk tonjolan stroma mirip daun)."
+ },
+ "s23": {
+  "slide": 23,
+  "clip": null,
+  "alt": "Skema tiga kelompok lesi epitel jinak dan tingkat risiko kanker payudara",
+  "caption": "Skema tiga kelompok lesi epitel jinak dan tingkat risiko kanker payudara",
+  "lihat": "Perhatikan progresi dari 1 lapis sel (nonproliferatif, risiko tidak naik) → banyak lapis poliklonal (proliferatif tanpa atipia, risiko naik ringan) → monoklonal \"prakanker\" (proliferatif dengan atipia, risiko sedang di kedua payudara, 13–17% jadi kanker; ⚠️ angka dibaca dari gambar slide 23)."
+ },
+ "s24": {
+  "slide": 24,
+  "clip": null,
+  "alt": "Morfologi penyakit nonproliferatif: kista, fibrosis, dan adenosis (fibrocystic changes)",
+  "caption": "Morfologi penyakit nonproliferatif: kista, fibrosis, dan adenosis (fibrocystic changes)",
+  "lihat": "Kista berisi cairan yang bila pecah memicu fibrosis di sekitarnya sehingga menimbulkan rasa bergerindil/nodular."
+ },
+ "s25": {
+  "slide": 25,
+  "clip": null,
+  "alt": "Histologi fibrocystic change pembesaran rendah: kista, sklerosis stroma, dan adenosis",
+  "caption": "Histologi fibrocystic change pembesaran rendah: kista, sklerosis stroma, dan adenosis",
+  "lihat": "Lihat tiga ciri klasik sekaligus dalam satu lapang pandang: rongga kista lebar, area stroma merah muda padat (sklerosis), dan gugus kelenjar bertambah (adenosis)."
+ },
+ "s28c": {
+  "slide": 28,
+  "clip": [
+   0.03,
+   0.07,
+   0.97,
+   0.94
+  ],
+  "alt": "Histologi papiloma intraduktal (Fig. 23-11 Robbins): inti fibrovaskular bercabang dilapisi sel mioepitel dan luminal",
+  "caption": "Histologi papiloma intraduktal (Fig. 23-11 Robbins): inti fibrovaskular bercabang dilapisi sel mioepitel dan luminal",
+  "lihat": "Panah menunjuk tangkai fibrovaskular di dalam lumen duktus yang dilapisi dua lapis sel epitel."
+ },
+ "s30": {
+  "slide": 30,
+  "clip": null,
+  "alt": "Perbandingan histologi tiga kelompok lesi epitel jinak (Fig. 19.25 Robbins): (A) kista apokrin nonproliferatif, (B) hiperplasia epitel tanpa atipia, (C) hiperplasia dengan atipia",
+  "caption": "Perbandingan histologi tiga kelompok lesi epitel jinak (Fig. 19.25 Robbins): (A) kista apokrin nonproliferatif, (B) hiperplasia epitel tanpa atipia, (C) hiperplasia dengan atipia",
+  "lihat": "Perhatikan perubahan dari satu lapis sel (A) → lumen penuh sel campur (B) → sel monomorfik membentuk ruang kaku berbatas tajam (C)."
+ },
+ "s38": {
+  "slide": 38,
+  "clip": null,
+  "alt": "Empat subtipe utama kanker payudara berdasarkan reseptor ER, PR, dan HER2",
+  "caption": "Empat subtipe utama kanker payudara berdasarkan reseptor ER, PR, dan HER2",
+  "lihat": "Kenali kombinasi reseptor: Luminal A/B (ER+), HER2-enriched (HER2+), dan Triple Negative (ER-, PR-, HER2-)."
+ },
+ "s41": {
+  "slide": 41,
+  "clip": null,
+  "alt": "Tiga jalur utama perkembangan kanker payudara (Fig. 19.27 Robbins): jalur ER+ Luminal, HER2+, dan ER-/HER2- Basal-like",
+  "caption": "Tiga jalur utama perkembangan kanker payudara (Fig. 19.27 Robbins): jalur ER+ Luminal, HER2+, dan ER-/HER2- Basal-like",
+  "lihat": "Ikuti arah panah kuning (ER+ luminal), hijau (HER2+), dan biru (triple negative/basal-like) beserta mutasi dan lesi prekursornya."
+ },
+ "s46": {
+  "slide": 46,
+  "clip": null,
+  "alt": "Perbandingan DCIS dan LCIS serta evolusi histologis karsinoma in situ",
+  "caption": "Perbandingan DCIS dan LCIS serta evolusi histologis karsinoma in situ",
+  "lihat": "Perhatikan bahwa baik DCIS maupun LCIS tetap berada di dalam batas membran basal yang utuh."
+ },
+ "s47": {
+  "slide": 47,
+  "clip": null,
+  "alt": "Subtipe histologi DCIS: comedo, cribriform, micropapillary, papillary, dan solid",
+  "caption": "Subtipe histologi DCIS: comedo, cribriform, micropapillary, papillary, dan solid",
+  "lihat": "Kenali pola comedo dengan inti nekrosis luas di tengah lumen duktus."
+ },
+ "s48": {
+  "slide": 48,
+  "clip": null,
+  "alt": "Penyakit Paget puting: tampilan klinis krusta/ekzematosa unilateral dan histologi sel Paget ber-halo jernih di epidermis",
+  "caption": "Penyakit Paget puting: tampilan klinis krusta/ekzematosa unilateral dan histologi sel Paget ber-halo jernih di epidermis",
+  "lihat": "Panah kuning pada histologi menunjuk sel Paget besar dengan sitoplasma pucat/halo di antara sel epitel skuamosa epidermis."
+ },
+ "s49": {
+  "slide": 49,
+  "clip": null,
+  "alt": "Progresi karsinoma payudara: DCIS derajat rendah → DCIS derajat tinggi → DCIS dengan mikroinvasi → karsinoma invasif",
+  "caption": "Progresi karsinoma payudara: DCIS derajat rendah → DCIS derajat tinggi → DCIS dengan mikroinvasi → karsinoma invasif",
+  "lihat": "Lihat hilangnya lapisan mioepitel dan jebolnya membran basal saat berubah menjadi invasif."
+ },
+ "s50": {
+  "slide": 50,
+  "clip": null,
+  "alt": "Ikhtisar tipe karsinoma payudara invasif",
+  "caption": "Ikhtisar tipe karsinoma payudara invasif",
+  "lihat": "Gambaran umum beberapa subtipe karsinoma invasif yang dibahas berikut ini."
+ },
+ "s51": {
+  "slide": 51,
+  "clip": null,
+  "alt": "IBC-NST makroskopis: massa putih-kuning keras berbatas ireguler menggantikan jaringan lemak payudara",
+  "caption": "IBC-NST makroskopis: massa putih-kuning keras berbatas ireguler menggantikan jaringan lemak payudara",
+  "lihat": "Perhatikan tepi massa yang menancap tidak teratur (stelata/ireguler) ke lemak kuning di sekitarnya akibat respons desmoplastik."
+ },
+ "s52": {
+  "slide": 52,
+  "clip": null,
+  "alt": "Histologi IBC-NST: sarang dan korda sel epitel ganas menginvasi stroma fibrosa padat",
+  "caption": "Histologi IBC-NST: sarang dan korda sel epitel ganas menginvasi stroma fibrosa padat",
+  "lihat": "Sel tumor menembus stroma tanpa dibatasi lapisan mioepitel atau membran basal."
+ },
+ "s54": {
+  "slide": 54,
+  "clip": null,
+  "alt": "Histologi karsinoma lobular invasif: sel tumor kecil berbaris tunggal (\"single-file\") di dalam stroma",
+  "caption": "Histologi karsinoma lobular invasif: sel tumor kecil berbaris tunggal (\"single-file\") di dalam stroma",
+  "lihat": "Bandingkan barisan sel satu-satu dengan ilustrasi barisan prajurit—ciri patognomonik invasive lobular carcinoma."
+ },
+ "s55": {
+  "slide": 55,
+  "clip": null,
+  "alt": "Karsinoma musinosa (koloid): massa makroskopis seperti agar-agar/gelatin dan pulau kecil sel tumor mengapung dalam musin",
+  "caption": "Karsinoma musinosa (koloid): massa makroskopis seperti agar-agar/gelatin dan pulau kecil sel tumor mengapung dalam musin",
+  "lihat": "Perhatikan panah yang menunjuk gugus kecil sel tumor di tengah latar musin pucat luas."
+ },
+ "s56": {
+  "slide": 56,
+  "clip": null,
+  "alt": "Skema Nottingham Score: pembentukan tubulus, pleomorfisme inti, aktivitas mitosis, dan konversi ke Grade I–III",
+  "caption": "Skema Nottingham Score: pembentukan tubulus, pleomorfisme inti, aktivitas mitosis, dan konversi ke Grade I–III",
+  "lihat": "Jumlahkan skor A + B + C: 3–5 = Grade I, 6–7 = Grade II, 8–9 = Grade III."
+ },
+ "s58": {
+  "slide": 58,
+  "clip": null,
+  "alt": "Panel imunohistokimia (IHC) ER, PR, dan HER2 pada empat subtipe kanker payudara",
+  "caption": "Panel imunohistokimia (IHC) ER, PR, dan HER2 pada empat subtipe kanker payudara",
+  "lihat": "Perhatikan pewarnaan inti coklat untuk ER/PR (panah kuning) dan pewarnaan membran sel coklat tebal untuk HER2."
+ },
+ "s60": {
+  "slide": 60,
+  "clip": null,
+  "alt": "Kanker payudara pria: lesi klinis di sekitar puting dengan keterlibatan aksila (panah) dan gambaran histologinya",
+  "caption": "Kanker payudara pria: lesi klinis di sekitar puting dengan keterlibatan aksila (panah) dan gambaran histologinya",
+  "lihat": "Perhatikan jarangnya jaringan parenkim pada pria sehingga tumor cepat mengulserasi kulit dan menyebar ke aksila."
+ },
+ "s61": {
+  "slide": 61,
+  "clip": null,
+  "alt": "Presentasi klinis kanker payudara stadium lanjut (Stage III) yang masih sering dijumpai di Indonesia",
+  "caption": "Presentasi klinis kanker payudara stadium lanjut (Stage III) yang masih sering dijumpai di Indonesia",
+  "lihat": "Massa besar, ulserasi, dan perubahan kulit luas mencerminkan keterlambatan diagnosis."
+ }
+}

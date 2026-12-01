@@ -1,0 +1,200 @@
+{
+  "id": "p5",
+  "judul": "P5: Simple Mesenchymal Neoplasm",
+  "sumber": "Sheet ‘Praktikum PA lesgo’, tab P5 (catatan teman, ‘by aurel’), dirapikan dan dilengkapi.",
+  "pengantar": "Praktikum P5 membahas **neoplasma mesenkimal sederhana** — berasal dari jaringan ikat (fibroma vs fibrosarkoma), otot polos (leiomioma uteri), pembuluh darah (hemangioma), lemak (lipoma), dan saraf tepi (neurofibroma vs schwannoma). Perhatikan pola khas mikroskopis masing-masing: herring-bone (fibrosarkoma), whorled pattern (leiomioma), rongga eritrosit (hemangioma), sel lemak matur (lipoma), inti bergelombang (neurofibroma), dan Antoni A/B + Verocay bodies (schwannoma).",
+  "lesi": [
+    {
+      "id": "fibroma-ovarii",
+      "nama": "Fibroma Ovarii (Fibroma)",
+      "organ": "Ovarium (atau jaringan ikat tubuh lain)",
+      "kelompok": "Neoplasma mesenkimal jinak (jaringan ikat fibrosa)",
+      "ciriKunci": "Massa padat keras putih keabu-abuan berkapsul; mikroskopis proliferasi fibroblas berdiferensiasi baik (inti spindel/lonjong) dengan jaringan ikat kolagen tanpa tanda anaplasia.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Neoplasma mesenkimal **jinak** yang tersusun dari **fibroblas** (lihat bab Female Reproduction & Neoplasia).\n\n- Pada ovarium sekitar **90% bersifat unilateral**.\n- Fibroma secara umum dapat tumbuh di seluruh tubuh (terutama permukaan tubuh/mukosa) dan mengenai segala umur.",
+        "klinis": "Tidak ada keterangan klinis khusus di sheet (secara umum berupa massa adneksa padat unilateral yang tumbuh lambat; kadang terkait sindrom Meigs ⚠️).",
+        "makro": "- **Padat (solid), tekstur keras**, berbatas tegas dan **berkapsul (encapsulated)**.\n- Permukaan potong berwarna **putih keabu-abuan (gray-white)**.",
+        "mikro": "- Proliferasi **fibroblas berdiferensiasi baik** dengan **inti spindel (spindle nuclei / lonjong memanjang)** yang tersusun tak beraturan.\n- Latar belakang **jaringan ikat kolagen** padat.\n- **Tidak ada tanda anaplasia** maupun mitosis atipik.",
+        "normal": "Stroma ovarium normal jauh lebih tipis dan tidak membentuk massa nodul fibrosa besar berkapsul."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p5/fibroma-ovarii-makro-1.webp", "jenis": "makro", "caption": "Makroskopis fibroma ovarii (berlabel 'keras'): massa padat berkapsul berwarna putih keabu-abuan.", "lihat": "Perhatikan konsistensi padat keras dan warna putih keabu-abuan homogen dengan batas tegas."},
+        {"file": "assets/praktikum/p5/fibroma-ovarii-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis fibroma: proliferasi fibroblas berinti spindel seragam dengan serabut kolagen tanpa anaplasia.", "lihat": "Amati sel-sel gelendong (spindle) yang seragam rapi di antara berkas kolagen merah muda."}
+      ],
+      "pembeda": "Pembeda dengan **fibrosarkoma**: fibroma keras, berkapsul, inti seragam tanpa mitosis atipik; fibrosarkoma lunak seperti daging ikan, tak berkapsul, anaplastik, dan membentuk pola **herring-bone**.",
+      "spot": {
+        "gambar": "assets/praktikum/p5/fibroma-ovarii-mikro-1.webp",
+        "hintKlinis": "Massa ovarium padat unilateral (90%) yang tumbuh lambat.",
+        "hintMakro": "Padat, keras, berkapsul, putih keabu-abuan.",
+        "hintMikro": "Proliferasi fibroblas berdiferensiasi baik (spindle nuclei) dan kolagen tanpa anaplasia.",
+        "penjelasan": "Massa padat keras putih-abu berkapsul dengan proliferasi fibroblas spindel seragam tanpa anaplasia adalah ciri khas fibroma."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "fibrosarcoma",
+      "nama": "Fibrosarcoma (Fibrosarkoma)",
+      "organ": "Jaringan lunak (retroperitoneum, paha, lutut, ekstremitas distal)",
+      "kelompok": "Neoplasma mesenkimal ganas (sarkoma)",
+      "ciriKunci": "Massa lunak rapuh seperti daging ikan tanpa kapsul; mikroskopis sel spindel anaplastik dengan banyak mitosis tersusun pola tulang ikan (herring-bone appearance).",
+      "tab": {
+        "deskripsi": "**Apa itu?** Neoplasma mesenkimal **ganas** yang berasal dari sel **fibroblas** (lihat bab Bone, Joint & Soft Tissue dan Neoplasia).",
+        "klinis": "- Umumnya mengenai **orang dewasa**.\n- Berasal dari jaringan ikat superfisial atau profunda; lokasi tersering di **retroperitoneum, paha, lutut, dan ekstremitas distal**.",
+        "makro": "- **Tidak berkapsul** dan tumbuh **infiltratif**.\n- Konsistensi **lunak/rapuh seperti daging ikan (fish-flesh)**, kadang disertai area **perdarahan dan nekrosis**.",
+        "mikro": "- Sel-sel ber-**inti spindel (spindle nuclei) dengan tanda anaplasia jelas** (pleomorfik, hiperkromatik).\n- Tersusun dalam berkas-berkas menyudut menyerupai **tulang ikan (herring-bone appearance)**.\n- **Banyak aktivitas mitosis**, tidak berkapsul, dan infiltratif.",
+        "normal": "Jaringan ikat fibrosa normal memiliki sel fibroblas jarang dan tenang tanpa kepadatan seluler tinggi maupun pola tulang ikan."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p5/fibrosarcoma-makro-1.webp", "jenis": "makro", "caption": "Makroskopis fibrosarkoma (berlabel 'lunak seperti ikan'): massa tak berkapsul, rapuh, dengan area gelap hemoragik/nekrosis.", "lihat": "Perhatikan konsistensi rapuh lunak seperti daging ikan tanpa kapsul tegas."},
+        {"file": "assets/praktikum/p5/fibrosarcoma-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran lemah: proliferasi sangat padat (hiperseluler) sel spindel anaplastik.", "lihat": "Perhatikan kepadatan sel yang jauh lebih tinggi dibanding fibroma jinak."},
+        {"file": "assets/praktikum/p5/fibrosarcoma-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran kuat: berkas sel spindel anaplastik tersusun menyudut membentuk herring-bone appearance.", "lihat": "Amati pertemuan berkas sel lonjong yang saling menyilang seperti tulang ikan (herring-bone)."}
+      ],
+      "pembeda": "Pembeda dengan **fibroma**: fibrosarkoma jauh lebih seluler, inti pleomorfik dengan banyak mitosis, tidak berkapsul, dan memperlihatkan **herring-bone appearance**.",
+      "spot": {
+        "gambar": "assets/praktikum/p5/fibrosarcoma-mikro-2.webp",
+        "hintKlinis": "Massa jaringan lunak dalam pada paha, lutut, atau retroperitoneum orang dewasa.",
+        "hintMakro": "Tidak berkapsul, lunak rapuh seperti daging ikan, ada area nekrosis/perdarahan.",
+        "hintMikro": "Sel spindel anaplastik hiperseluler dengan banyak mitosis membentuk herring-bone appearance.",
+        "penjelasan": "Pola berkas sel spindel anaplastik menyilang seperti tulang ikan (herring-bone appearance) dengan banyak mitosis adalah tanda klasik fibrosarkoma."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "leiomyoma-uteri",
+      "nama": "Leiomyoma Uteri (Mioma Uteri)",
+      "organ": "Uterus (miometrium)",
+      "kelompok": "Neoplasma mesenkimal jinak (otot polos)",
+      "ciriKunci": "Nodul padat putih-abu berbatas tegas dengan gambaran pusaran air (whorled pattern) pada permukaan potong; mikroskopis berkas sel otot polos berinti oval-memanjang tanpa anaplasia.",
+      "tab": {
+        "deskripsi": "**Apa itu?** Tumor **jinak** yang berasal dari **sel otot polos** dinding rahim (miometrium); sangat sering ditemukan — sekitar **75% pada wanita usia reproduktif** (lihat bab Female Reproduction).\n\n- Berdasarkan lokasinya terbagi 3 tipe: **intramural** (di dalam miometrium), **submukosal** (tepat di bawah endometrium), dan **subserosal** (di bawah serosa).",
+        "klinis": "- Sering **asimtomatik**.\n- Bila bergejala: **perdarahan uterus abnormal**, **sering BAK** (karena kandung kemih tertekan uterus), gangguan fertilitas, dan **massa abdomen**.",
+        "makro": "- Nodul padat berbatas tegas (**berkapsul semu / well-circumscribed) berwarna putih keabu-abuan.\n- Permukaan potong sangat khas memperlihatkan whorled pattern (pola berpusar seperti pusaran air).",
+        "mikro": "- Proliferasi berkas-berkas sel otot polos yang saling berpotongan membentuk whorled pattern.\n- Sel berbentuk memanjang dengan inti oval-lonjong (spindle/cigar-shaped nuclei) yang seragam, tanpa tanda anaplasia maupun nekrosis.",
+        "normal": "Miometrium normal tersusun dari otot polos teratur tanpa membentuk nodul bulat berpusar yang mendesak jaringan sekitar."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p5/leiomyoma-uteri-makro-1.webp", "jenis": "makro", "caption": "Makroskopis uterus dibelah: nodul-nodul leiomioma besar berbatas tegas (submukosal, intramural, subserosal) dengan pola pusaran.", "lihat": "Perhatikan batas nodul yang tegas bulat dan guratan berpusar (whorled) pada permukaan potong."},
+        {"file": "assets/praktikum/p5/leiomyoma-uteri-makro-2.webp", "jenis": "makro", "caption": "Makroskopis preparat lab berlabel: nodul intramural memperlihatkan pola pusaran-pusaran (whorled pattern).", "lihat": "Amati garis-garis melingkar seperti pusaran air di dalam massa putih padat."},
+        {"file": "assets/praktikum/p5/leiomyoma-uteri-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis leiomioma: berkas sel otot polos memanjang saling menyilang tanpa tanda anaplasia.", "lihat": "Cari berkas otot polos merah muda dengan inti lonjong seragam yang tersusun saling memotong."}
+      ],
+      "pembeda": "Pembeda dengan fibroma: secara mikroskopis mirip, tetapi leiomioma berasal dari miometrium uterus dengan inti otot polos berujung tumpul (cigar-shaped) dan makroskopis khas whorled pattern.",
+      "spot": {
+        "gambar": "assets/praktikum/p5/leiomyoma-uteri-makro-1.webp",
+        "hintKlinis": "Wanita usia reproduktif dengan perdarahan uterus abnormal dan keluhan sering BAK.",
+        "hintMakro": "Nodul uterus berbatas tegas dengan permukaan potong berpola pusaran air (whorled pattern).",
+        "hintMikro": "Berkas sel otot polos berinti oval-memanjang saling berpotongan tanpa anaplasia.",
+        "penjelasan": "Nodul miometrium berbatas tegas dengan whorled pattern dan proliferasi sel otot polos tanpa anaplasia adalah ciri klasik leiomioma uteri."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "hemangioma",
+      "nama": "Hemangioma (Kapiler & Kavernosa)",
+      "organ": "Kulit, otot, hepar, otak",
+      "kelompok": "Neoplasma mesenkimal jinak (pembuluh darah)",
+      "ciriKunci": "Massa merah-kebiruan seperti spons (spongy); mikroskopis banyak rongga pembuluh darah melebar berisi eritrosit yang dilapisi sel endotel normal.",
+      "tab": {
+        "deskripsi": "Apa itu? Tumor jinak akibat proliferasi sel endotel pembuluh darah (lihat bab Heart Pathology bagian Pembuluh darah).\n\n- Sekitar 70% kasus sudah muncul saat lahir; tersering mengenai kulit, hepar, dan otak (juga otot rangka).\n- Terbagi dua tipe utama: hemangioma kapiler (nodul <1 cm) dan hemangioma kavernosa (massa lunak seperti spons, diameter 2–3 cm).",
+        "klinis": "- Bercak atau benjolan merah-kebiruan lunak sejak lahir/anak; pada organ dalam (hepar/otak) biasanya asimtomatik kecuali pecah.",
+        "makro": "- Permukaan potong tampak seperti spons (spongy) dan berwarna gelap kemerahan/kehitaman karena penuh darah (eritrosit).\n- Hemangioma kapiler: bercak merah-biru datar atau menonjol/bertangkai (<1 cm, kadang mirip port-wine stain).\n- Hemangioma kavernosa: bercak/massa merah-biru, spongy, berbatas jelas (2–3 cm).",
+        "mikro": "- Pada hemangioma kavernosa: tampak banyak rongga vaskular besar melebar yang terisi penuh eritrosit, dipisahkan septa jaringan ikat dan dilapisi sel endotel pipih normal (tanpa anaplasia).",
+        "normal": "Jaringan normal hanya memiliki kapiler kecil tersebar, bukan kumpulan rongga pembuluh darah besar berdesakan penuh eritrosit."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p5/hemangioma-makro-1.webp", "jenis": "makro", "caption": "Makroskopis hemangioma pada otot deltoid (berlabel 'spongy'): massa gelap kemerahan berongga seperti spons.", "lihat": "Perhatikan tekstur berpori/spongy berwarna gelap akibat penimbunan darah."},
+        {"file": "assets/praktikum/p5/hemangioma-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis hemangioma kavernosa: rongga-rongga vaskular lebar berisi penuh eritrosit dilapisi endotel normal.", "lihat": "Cari ruang-ruang besar berisi massa merah (eritrosit) yang dibatasi satu lapis sel endotel pipih."}
+      ],
+      "pembeda": "Pembeda dengan hemoroid (P3): hemoroid adalah dilatasi vena anorektal yang sering bertrombus besar di bawah epitel rektum/anus, sedangkan hemangioma kavernosa adalah neoplasma vaskular jinak berongga banyak seperti spons.",
+      "spot": {
+        "gambar": "assets/praktikum/p5/hemangioma-mikro-1.webp",
+        "hintKlinis": "Massa merah-kebiruan lunak pada kulit, otot, hepar, atau otak (70% muncul sejak lahir).",
+        "hintMakro": "Massa berbatas jelas, berwarna merah-kehitaman dan berongga seperti spons (spongy).",
+        "hintMikro": "Banyak rongga vaskular melebar berisi eritrosit yang dilapisi sel endotel normal.",
+        "penjelasan": "Rongga-rongga vaskular lebar berisi eritrosit yang dilapisi sel endotel jinak merupakan gambaran klasik hemangioma kavernosa."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "lipoma",
+      "nama": "Lipoma",
+      "organ": "Jaringan subkutan (tersering leher dan batang tubuh/trunk)",
+      "kelompok": "Neoplasma mesenkimal jinak (jaringan lemak)",
+      "ciriKunci": "Massa kuning cerah berkapsul tipis; mikroskopis proliferasi sel adiposit matur seragam (vakuola lemak jernih dengan inti pipih di tepi) tanpa tanda anaplasia.",
+      "tab": {
+        "deskripsi": "Apa itu? Tumor jaringan lunak jinak tersering pada orang dewasa, berasal dari proliferasi sel lemak (adiposit) matur.",
+        "klinis": "- Benjolan subkutan (jarang intramuskular) yang lunak, mudah digerakkan (mobile), dan tidak nyeri (painless).\n- Dapat tumbuh di mana saja, tersering di leher dan batang tubuh (trunk).",
+        "makro": "- Biasanya berkapsul tipis (encapsulated), padat lunak, dan berlobus.\n- Berwarna kuning cerah (bright yellow) seperti jaringan lemak normal.",
+        "mikro": "- Proliferasi sel lemak (adiposit) matur yang seragam (tampak bulat kosong jernih karena lemak larut saat pemrosesan, inti kecil pipih di tepi).\n- Tidak ada tanda anaplasia maupun lipoblas atipik.",
+        "normal": "Secara mikroskopis identik dengan jaringan adiposa normal, bedanya lipoma membentuk massa tersendiri yang berkapsul."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p5/lipoma-makro-1.webp", "jenis": "makro", "caption": "Makroskopis lipoma dibelah: massa kuning pucat/cerah berbatas tegas berkapsul tipis.", "lihat": "Perhatikan warna kekuningan merata dan tepi luar yang halus berkapsul."},
+        {"file": "assets/praktikum/p5/lipoma-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis lipoma: lembaran sel adiposit matur seragam tanpa tanda anaplasia.", "lihat": "Amati sel-sel bulat kosong besar seragam seperti gelembung dengan inti kecil di pinggir."}
+      ],
+      "pembeda": "Pembeda dengan fatty change hepar (P2): pada fatty change vakuola lemak berada di dalam hepatosit di samping sel hati dan portal tract; pada lipoma seluruh massa tersusun oleh jaringan adiposit matur murni.",
+      "spot": {
+        "gambar": "assets/praktikum/p5/lipoma-mikro-1.webp",
+        "hintKlinis": "Benjolan subkutan lunak, mobile, tidak nyeri di leher atau punggung orang dewasa.",
+        "hintMakro": "Massa berkapsul berwarna kuning cerah seperti lemak.",
+        "hintMikro": "Proliferasi sel adiposit matur seragam tanpa anaplasia.",
+        "penjelasan": "Massa kuning berkapsul tersusun seluruhnya oleh sel adiposit matur seragam tanpa lipoblas atipik adalah ciri khas lipoma."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "neurofibroma",
+      "nama": "Neurofibroma",
+      "organ": "Saraf tepi (kulit/subkutan atau saraf dalam)",
+      "kelompok": "Neoplasma mesenkimal jinak (selubung saraf tepi)",
+      "ciriKunci": "Massa padat tidak berkapsul; mikroskopis campuran sel Schwann berinti spindel bergelombang (wavy), fibroblas, serabut kolagen bergelombang, dan matriks miksoid.",
+      "tab": {
+        "deskripsi": "Apa itu? Neoplasma jinak yang merupakan proliferasi semua elemen sistem saraf tepi — mencakup akson, sel Schwann, fibroblas, dan sel perineural (lihat bab CNS & Eye bagian Saraf tepi).",
+        "klinis": "Tiga bentuk presentasi klinis:\n- Superfisial (cutaneous neurofibroma): tumor kecil pada dermis atau lemak subkutan.\n- Dalam (plexiform neurofibroma): tumor tumbuh difus di sepanjang berkas saraf dalam.\n- Neurofibromatosis (NF1): neurofibroma multipel disertai bercak hiperpigmentasi kulit café-au-lait.",
+        "makro": "- Massa padat (solid) dan tidak berkapsul (unencapsulated), menyatu dengan serabut saraf asal.",
+        "mikro": "- Tersusun atas campuran sel Schwann berinti spindel bergelombang (wavy) dan sel fibroblas.\n- Latar belakang serabut kolagen (tampak seperti pita merah muda bergelombang) dan matriks miksoid longgar.\n- Tidak terdapat area Antoni A/B maupun Verocay bodies.",
+        "normal": "Saraf tepi normal tersusun rapi dalam fasikulus terbungkus perineurium tanpa pelebaran miksoid-kolagen difus."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p5/neurofibroma-makro-1.webp", "jenis": "makro", "caption": "Makroskopis neurofibroma: massa padat keabu-abuan tidak berkapsul tegas.", "lihat": "Perhatikan massa padat yang menyatu dengan jaringan sekitarnya (unencapsulated)."},
+        {"file": "assets/praktikum/p5/neurofibroma-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis pembesaran lemah: proliferasi sel spindel bergelombang dengan stroma kolagen-miksoid longgar.", "lihat": "Perhatikan pola sel bergelombang yang tersebar merata tanpa pagar palisading."},
+        {"file": "assets/praktikum/p5/neurofibroma-mikro-2.webp", "jenis": "mikro", "caption": "Mikroskopis berlabel: menunjuk sel Schwann bergelombang, fibroblas, dan serabut kolagen.", "lihat": "Cari inti lonjong bergelombang (wavy) di antara pita kolagen merah muda dan stroma miksoid pucat."}
+      ],
+      "pembeda": "Pembeda dengan schwannoma: neurofibroma tidak berkapsul, mengandung campuran semua elemen saraf, dan tidak memiliki Verocay bodies**; schwannoma **berkapsul** dan memiliki **Antoni A/B + Verocay bodies.",
+      "spot": {
+        "gambar": "assets/praktikum/p5/neurofibroma-mikro-2.webp",
+        "hintKlinis": "Tumor saraf tepi superfisial/dalam, bila multipel terkait bercak café-au-lait (NF1).",
+        "hintMakro": "Massa padat, tidak berkapsul (unencapsulated).",
+        "hintMikro": "Sel Schwann berinti spindel bergelombang (wavy), fibroblas, kolagen, dan matriks miksoid tanpa Verocay bodies.",
+        "penjelasan": "Proliferasi campuran sel Schwann bergelombang, fibroblas, kolagen, dan stroma miksoid tanpa kapsul maupun Verocay bodies adalah ciri khas neurofibroma."
+      },
+      "perluDicek": []
+    },
+    {
+      "id": "schwannoma",
+      "nama": "Schwannoma (Neurilemmoma)",
+      "organ": "Nervus VIII (akustikus), radiks saraf spinal, saraf tepi",
+      "kelompok": "Neoplasma mesenkimal jinak (sel Schwann)",
+      "ciriKunci": "Massa berkapsul mudah dipisahkan dari saraf; mikroskopis pola bifasik Antoni A (hiperseluler + Verocay bodies berbaris seperti pagar/palisading) dan Antoni B (hiposeluler miksoid).",
+      "tab": {
+        "deskripsi": "Apa itu? Neoplasma jinak yang murni berasal dari sel Schwann (lihat bab CNS & Eye bagian Saraf tepi).\n\n- Berkaitan dengan mutasi inaktivasi gen NF2 pada kromosom 22.",
+        "klinis": "- Lokasi klasik: nervus kranialis VIII (n. akustikus/vestibulokoklearis) di sudut serebelopontin (menimbulkan tinitus/tuli), radiks saraf spinal, atau saraf tepi.",
+        "makro": "- Umumnya lesi soliter, berkapsul tegas (encapsulated), dan mudah dipisahkan dari jaringan/saraf di sekelilingnya.\n- Warna kuning pucat, kadang disertai area kistik atau perdarahan.",
+        "mikro": "Memiliki 2 area histologis khas yang bergantian:\n- Area Antoni A (Hiperseluler): padat oleh proliferasi sel Schwann; tampak Verocay bodies (+)** yaitu zona eosinofilik tanpa inti yang diapit dua barisan inti sel Schwann tersusun rapi **seperti pagar (nuclear palisading)**.\n- **Area Antoni B (Hiposeluler)**: sel tersusun longgar ireguler di dalam **stroma miksoid**; **Verocay bodies (-).",
+        "normal": "Sel Schwann normal hanya membentuk selubung mielin tipis di sekitar akson saraf tepi."
+      },
+      "gambar": [
+        {"file": "assets/praktikum/p5/schwannoma-makro-1.webp", "jenis": "makro", "caption": "Makroskopis schwannoma: massa soliter berkapsul tegas berwarna pucat kekuningan.", "lihat": "Perhatikan batas kapsul yang sangat tegas sehingga tumor mudah dilepaskan dari jaringan sekitar."},
+        {"file": "assets/praktikum/p5/schwannoma-mikro-1.webp", "jenis": "mikro", "caption": "Mikroskopis schwannoma: area padat Antoni A dengan barisan inti berpagar (palisading / Verocay bodies) dan area longgar Antoni B.", "lihat": "Cari barisan inti sel Schwann yang sejajar seperti pagar mengapit pita merah muda (Verocay bodies)."}
+      ],
+      "pembeda": "Pembeda dengan neurofibroma: schwannoma berkapsul (mudah dilepas dari saraf), terkait NF2 (kromosom 22), dan memiliki Antoni A/B + Verocay bodies**.",
+      "spot": {
+        "gambar": "assets/praktikum/p5/schwannoma-mikro-1.webp",
+        "hintKlinis": "Tumor nervus VIII (akustikus) atau radiks saraf spinal; terkait mutasi NF2 kromosom 22.",
+        "hintMakro": "Lesi soliter berkapsul tegas, mudah dipisahkan, warna kuning pucat.",
+        "hintMikro": "Area Antoni A hiperseluler dengan nuclear palisading (Verocay bodies) bergantian dengan Antoni B hiposeluler miksoid.",
+        "penjelasan": "Kombinasi area Antoni A (palisading / Verocay bodies) dan Antoni B (miksoid hiposeluler) pada tumor berkapsul adalah tanda patognomonik schwannoma."
+      },
+      "perluDicek": []
+    }
+  ]
+}

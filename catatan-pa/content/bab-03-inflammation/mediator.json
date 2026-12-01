@@ -1,0 +1,108 @@
+{
+ "id": "mediator",
+ "judul": "Mediator kimia radang",
+ "slides": [
+  64,
+  65,
+  66,
+  67,
+  68
+ ],
+ "soal": [
+  50,
+  51,
+  53,
+  68
+ ],
+ "pemicu": "Sel mast menyimpan ‘bubuk mesiu’ siap pakai. Apa isinya?",
+ "dariNol": "**Mediator** adalah zat yang memulai dan mengatur radang. Yang terpenting pada radang akut: **amina vasoaktif**, **produk lipid** (prostaglandin, leukotrien), **sitokin (termasuk kemokin)**, dan **produk aktivasi komplemen**.",
+ "standar": "- **Histamin**: melebarkan arteriol dan menaikkan permeabilitas venula; **dilepas dari granula sel mast** (juga basofil, trombosit); sel mast mengikat **IgE**, degranulasi pada hipersensitivitas cepat (alergi makanan, sengatan serangga, obat; syok anafilaktik).\n- **Serotonin**: mediator vasoaktif praformasi dari trombosit dan sel neuroendokrin saluran cerna.\n- **Prostaglandin (PG)**: dari asam arakidonat lewat **COX-1 dan COX-2**; vasodilatasi, nyeri, **demam (PGE2)**.\n- **Leukotrien**: lewat **lipoksigenase**; permeabilitas, kontraksi otot polos, rekrutmen leukosit (**LTB4** = kemoatraktan kuat neutrofil, terkait pembentukan pus).\n- **Sitokin** (TNF, IL-1, IL-6) dan **kemokin** (protein kecil 8-10 kD, kemoatraktan: C-X-C, C-C, C, CX3C).\n- **Komplemen** (protein larut + reseptor): tiga fungsi = **radang, opsonisasi-fagositosis, lisis sel**; **C5a** = kemoatraktan (macrophage chemotactic factor).\n{{tabel:0}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Histamin (sel mast): vasodilatasi + permeabilitas. PG: nyeri, demam. LTB4 dan C5a: kemotaksis.",
+  "Komplemen: radang, opsonisasi, lisis."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Histamin dari **granula sel mast**; sengatan lebah → degranulasi sel mast → **histamin**. **LTB4** = agen kemotaksis neutrofil (pus). **C5a** = macrophage chemotactic factor. Demam dipicu **prostaglandin (PGE2)**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Mediator utama radang (slide 65, ⚠️ dibaca dari gambar)",
+   "kolom": [
+    "Mediator",
+    "Sumber",
+    "Kerja"
+   ],
+   "baris": [
+    [
+     "Histamin",
+     "Sel mast, basofil, trombosit",
+     "Vasodilatasi, permeabilitas naik, aktivasi endotel"
+    ],
+    [
+     "Prostaglandin",
+     "Sel mast, leukosit",
+     "Vasodilatasi, nyeri, demam"
+    ],
+    [
+     "Leukotrien",
+     "Sel mast, leukosit",
+     "Permeabilitas naik, kemotaksis, adhesi dan aktivasi leukosit"
+    ],
+    [
+     "Sitokin (TNF, IL-1, IL-6)",
+     "Makrofag, endotel, sel mast",
+     "Aktivasi endotel lokal; sistemik: demam, kelainan metabolik, hipotensi (syok)"
+    ],
+    [
+     "Kemokin",
+     "Leukosit, makrofag teraktivasi",
+     "Kemotaksis, aktivasi leukosit"
+    ],
+    [
+     "PAF",
+     "Leukosit, sel mast",
+     "Vasodilatasi, permeabilitas, adhesi, kemotaksis, degranulasi"
+    ],
+    [
+     "Komplemen",
+     "Plasma (hati)",
+     "Kemotaksis dan aktivasi leukosit, membunuh langsung (MAC), vasodilatasi"
+    ],
+    [
+     "Kinin",
+     "Plasma (hati)",
+     "Permeabilitas naik, kontraksi otot polos, vasodilatasi, nyeri"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Dari mana histamin dilepas, dan apa kerjanya?",
+   "jawab": "Granula sel mast (juga basofil, trombosit); melebarkan arteriol dan menaikkan permeabilitas venula."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Kemoatraktan kuat neutrofil asal asam arakidonat",
+   "belakang": "Leukotrien B4 (LTB4)"
+  },
+  {
+   "depan": "Tiga fungsi komplemen",
+   "belakang": "Radang, opsonisasi-fagositosis, lisis sel"
+  }
+ ],
+ "istilah": [
+  "histamin",
+  "prostaglandin"
+ ],
+ "tautan": [
+  "immune-system#hipersensitivitas"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

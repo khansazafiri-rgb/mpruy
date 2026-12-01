@@ -1,0 +1,92 @@
+{
+ "id": "endometrium",
+ "judul": "Uterus (endometrium & miometrium): endometritis, hiperplasia, endometriosis, adenomiosis, dan leiomioma",
+ "slides": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "soal": [
+  359,
+  360,
+  361,
+  362,
+  363,
+  364,
+  365
+ ],
+ "pemicu": "Apa bedanya jaringan endometrium yang tumbuh di luar rahim (endometriosis) dengan yang menyusup ke otot rahim (adenomiosis), dan mengapa obesitas serta estrogen begitu kuat memengaruhi kelainan rahim?",
+ "dariNol": "**Uterus** terdiri dari dua komponen utama: **miometrium** (berkas otot polos teranyam rapat membentuk dinding rahim) dan **endometrium** (kelenjar di dalam stroma seluler yang melapisi rongga rahim dan berubah tiap siklus haid).",
+ "standar": "### 1. Endometritis (slide 18)\n- **Endometritis akut**: jarang, terkait infeksi bakteri pascapersalinan/keguguran; dominan **infiltrasi neutrofil**.\n- **Endometritis kronis**: bagian dari PID (atau terkait pemakaian IUD / sisa jaringan); **syarat diagnosis mutlak** = ditemukannya **infiltrasi sel plasma (*plasma cells*) di dalam stroma endometrium**! Infeksi TB menyebabkan **endometritis granulomatosa**.\n{{img:s18}}\n### 2. Hiperplasia endometrium (*Endometrial hyperplasia*, slide 19)\nDisebabkan oleh **paparan estrogen berlebih** (tanpa imbangan progesteron) yang merangsang proliferasi endometrium. Penyebab estrogen berlebih: **obesitas (paling sering)**, penggunaan steroid estrogenik, dan lesi ovarium penghasil estrogen (PCOS, tumor sel granulosa-teka).\n- **Hiperplasia tanpa atipia**: peningkatan rasio kelenjar terhadap stroma.\n- **Hiperplasia dengan atipia**: terdapat sel atipik → **prekursor keganasan endometrium** (berkaitan dengan **hilangnya ekspresi *PTEN***).\n{{img:s19}}\n### 3. Endometriosis vs Adenomiosis & Perdarahan Uterus Abnormal (slide 20–24)\n{{tabel:0}}\n- **Abnormal Uterine Bleeding (AUB, slide 23)**: *menorrhagia* (haid sangat banyak), *metrorrhagia* (perdarahan ireguler antar-haid), perdarahan pascamenopause; diklasifikasikan dengan **PALM-COEIN** (struktural vs non-struktural/ketidakseimbangan hormon).\n{{img:s20}}\n{{img:s24}}\n### 4. Leiomioma uteri / Mioma uteri (⚠️ dari soal #363–#365 / Robbins)\n**Leiomioma uteri** (mioma / fibroid) adalah **tumor jinak tersering pada wanita**, berasal dari proliferasi **otot polos miometrium**. Pertumbuhannya terutama dirangsang oleh hormon **estrogen**—sehingga **biasanya tumbuh lebih cepat selama masa kehamilan** (dan menyusut setelah menopause). Ciri penting lainnya: sering muncul **multipel**, berbatas tegas tetapi **tanpa kapsul sejati**, dan **hampir tidak pernah berubah menjadi leiomiosarkoma ganas**.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Endometritis kronis: syarat mutlak = sel plasma di stroma endometrium.",
+  "Hiperplasia endometrium: estrogen berlebih (obesitas tersering); tipe atipia = prekursor kanker (hilangnya PTEN).",
+  "Endometriosis = endometrium di luar uterus (infertilitas, dismenorea); Adenomiosis = endometrium di dalam miometrium.",
+  "Leiomioma uteri = tumor jinak otot polos miometrium, dirangsang estrogen, tumbuh lebih cepat saat hamil, hampir tak pernah ganas."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini **paling padat soal (7 soal: #359–#365)**! Hafalkan satu per satu: **#359** (tanda histologi endometritis kronis → **Keberadaan sel plasma di stroma endometrium**), **#360** (endometriosis → **Jaringan kelenjar & stroma endometrium di luar uterus**), **#361** (jaringan endometrium masuk ke miometrium → **Adenomiosis**), **#362** (hiperplasia endometrium → **Obesitas merupakan faktor risiko utama karena kelebihan estrogen**), **#363** (asal leiomioma uteri → **Otot polos miometrium**), **#364** (hormon perangsang leiomioma → **Estrogen**), dan **#365** (perilaku leiomioma → **Biasanya tumbuh lebih cepat selama kehamilan**)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan endometriosis dan adenomiosis (slide 20–24)",
+   "kolom": [
+    "Aspek",
+    "Endometriosis",
+    "Adenomiosis"
+   ],
+   "baris": [
+    [
+     "Definisi",
+     "Keberadaan **jaringan kelenjar dan stroma endometrium di luar uterus**",
+     "Pertumbuhan jaringan endometrium (kelenjar/stroma/keduanya) **masuk jauh ke dalam lapisan otot miometrium**"
+    ],
+    [
+     "Lokasi / tampilan",
+     "Tersering **ovarium**, ligamentum uteri, tuba falopi (bisa di usus, umbilikus, toraks); membentuk lesi/kista",
+     "Uterus membesar dengan **dinding miometrium menebal**"
+    ],
+    [
+     "Dampak klinis",
+     "Mengenai 10% wanita usia reproduktif (**1/2 menyebabkan infertilitas**); perdarahan siklik → radang (PG, VEGF, MMP ↑), ruptur, perlengketan, nyeri haid berat (*dismenorea*) & nyeri panggul",
+     "Bereaksi terhadap perubahan hormon → **nyeri haid (dismenorea)** dan perdarahan haid banyak"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa sel radang yang wajib ditemukan untuk menegakkan diagnosis endometritis kronis?",
+   "jawab": "Sel plasma (plasma cells) di dalam stroma endometrium."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Perbedaan lokasi endometriosis vs adenomiosis",
+   "belakang": "Endometriosis: jaringan endometrium di luar uterus. Adenomiosis: jaringan endometrium di dalam lapisan otot miometrium."
+  }
+ ],
+ "istilah": [
+  "endometriosis",
+  "adenomiosis",
+  "leiomioma"
+ ],
+ "tautan": [
+  "cell-injury#hiperplasia",
+  "neoplasia"
+ ],
+ "perluDicek": [
+  "Materi leiomioma uteri (asal otot polos miometrium, stimulasi estrogen, pertumbuhan saat hamil; soal #363–#365) berasal dari soal tabulasi/Robbins, tidak ada di slide K20."
+ ],
+ "visual": []
+}

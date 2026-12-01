@@ -1,0 +1,236 @@
+{
+ "bab": "breast",
+ "judul": "Breast Pathology",
+ "jumlah": 10,
+ "soal": [
+  {
+   "id": "breast-262",
+   "bab": "breast",
+   "nomorAsli": 262,
+   "subtopik": "radang",
+   "stem": "Nava yang sedang menyusui bayinya merasakan nyeri pada salah satu payudaranya. Ia menghentikan kegiatan menyusui, namun keluhan nyeri justru semakin berat disertai kemerahan, bengkak, dan teraba hangat. Diagnosis yang paling mungkin adalah...",
+   "opsi": {
+    "A": "Mastitis akut",
+    "B": "Mastitis kronik granulomatosa",
+    "C": "Fibroadenoma mammae",
+    "D": "Karsinoma mammae inflamatorik",
+    "E": "Perubahan fibrokistik payudara"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Mastitis akut laktasional terjadi pada ibu menyusui akibat stasis ASI dan infeksi bakteri (tersering Staphylococcus aureus) melalui fisura puting, menimbulkan nyeri, eritema, bengkak, dan hangat.",
+    "opsi": {}
+   },
+   "tautanBagian": "breast#radang"
+  },
+  {
+   "id": "breast-263",
+   "bab": "breast",
+   "nomorAsli": 263,
+   "subtopik": "epitel-jinak",
+   "stem": "Fibrocystic changes (FCC) merupakan kelainan jinak payudara yang paling sering dijumpai pada wanita usia reproduktif. Secara patologis, FCC merupakan kelainan berupa...",
+   "opsi": {
+    "A": "Keradangan menahun non-spesifik",
+    "B": "Keradangan spesifik granulomatosa",
+    "C": "Perubahan jaringan akibat pengaruh fluktuasi hormon",
+    "D": "Neoplasma epitelial jinak sejati",
+    "E": "Neoplasma ganas stadium praklinis"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Fibrocystic changes (FCC) merupakan spektrum perubahan morfologi non-neoplastik jinak pada payudara yang timbul akibat respons jaringan terhadap fluktuasi hormon ovarium bulanan.",
+    "opsi": {}
+   },
+   "tautanBagian": "breast#epitel-jinak"
+  },
+  {
+   "id": "breast-264",
+   "bab": "breast",
+   "nomorAsli": 264,
+   "subtopik": "epitel-jinak",
+   "stem": "Di antara lesi payudara jinak di bawah ini, kelainan non-proliferatif yang memiliki risiko minimal (tidak meningkatkan risiko) terjadinya karsinoma mammae adalah...",
+   "opsi": {
+    "A": "Simple cyst (kista sederhana)",
+    "B": "Sclerosing adenosis",
+    "C": "Hiperplasia epitelial atipik",
+    "D": "Hiperplasia duktal florid",
+    "E": "Papilomatosis duktal multipel"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kista sederhana (simple cyst) termasuk perubahan payudara non-proliferatif yang tidak meningkatkan risiko karsinoma mammae (RR 1,0), berbeda dari lesi proliferatif dan hiperplasia atipik.",
+    "opsi": {}
+   },
+   "tautanBagian": "breast#epitel-jinak"
+  },
+  {
+   "id": "breast-265",
+   "bab": "breast",
+   "nomorAsli": 265,
+   "subtopik": "stroma",
+   "stem": "Kelainan tumor jinak payudara yang paling banyak menyerang wanita remaja dan dewasa muda (usia 15-35 tahun) adalah...",
+   "opsi": {
+    "A": "Fibroma kulit",
+    "B": "Fibrohistiositoma",
+    "C": "Fibrosarkoma",
+    "D": "Fibroadenoma",
+    "E": "Fibrocystic change"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Fibroadenoma mammae adalah neoplasma jinak payudara yang paling sering ditemukan pada wanita remaja dan dewasa muda usia 15–35 tahun.",
+    "opsi": {}
+   },
+   "tautanBagian": "breast#stroma"
+  },
+  {
+   "id": "breast-266",
+   "bab": "breast",
+   "nomorAsli": 266,
+   "subtopik": "stroma",
+   "stem": "Nava (20 tahun) mengeluh adanya benjolan pada payudara kanan kuadran atas dalam sejak 2 tahun yang lalu. Benjolan berukuran 2 cm, berbatas tegas, tidak nyeri, dan mudah digerakkan. Pemeriksaan mikroskopis menunjukkan proliferasi duktuli berlapis dua sel epitel di dalam stroma fibromiksoid. Diagnosis yang paling tepat adalah...",
+   "opsi": {
+    "A": "Fibrosarkoma",
+    "B": "Fibroadenoma mammae",
+    "C": "Tumor filodes ganas",
+    "D": "Fibroma subkutan",
+    "E": "Karsinoma duktal invasif"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Massa payudara soliter berbatas tegas, mobile, tidak nyeri pada wanita muda dengan proliferasi duktuli berlapis ganda dalam stroma fibromiksoid adalah gambaran khas fibroadenoma mammae.",
+    "opsi": {}
+   },
+   "tautanBagian": "breast#stroma"
+  },
+  {
+   "id": "breast-267",
+   "bab": "breast",
+   "nomorAsli": 267,
+   "subtopik": "stroma",
+   "stem": "Nava didiagnosis menderita fibroadenoma mammae. Hormon utama yang merangsang pertumbuhan lesi jinak tersebut adalah...",
+   "opsi": {
+    "A": "Estrogen",
+    "B": "Testosteron",
+    "C": "Oksitosin",
+    "D": "Hormon tiroid",
+    "E": "Parathormon"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Fibroadenoma mammae sangat responsif terhadap hormon estrogen, sehingga sering membesar pada masa reproduktif atau kehamilan dan mengalami regresi setelah menopause.",
+    "opsi": {}
+   },
+   "tautanBagian": "breast#stroma"
+  },
+  {
+   "id": "breast-268",
+   "bab": "breast",
+   "nomorAsli": 268,
+   "subtopik": "stroma",
+   "stem": "Nava memiliki benjolan soliter di payudara kiri berukuran 2 cm, mobile, tidak nyeri, dan berkapsul tegas (fibroadenoma). Tindakan penanganan definitif yang paling tepat bila benjolan diangkat adalah...",
+   "opsi": {
+    "A": "Imunoterapi target",
+    "B": "Kemoterapi sistemik",
+    "C": "Terapi anti-hormonal jangka panjang",
+    "D": "Pembedahan (eksisi tumor)",
+    "E": "Radioterapi lokal"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Fibroadenoma adalah tumor jinak berkapsul tegas, sehingga bila diindikasikan pengangkatan, terapi definitif yang tepat adalah pembedahan eksisi lokal (enukleasi/eksisi tumor).",
+    "opsi": {}
+   },
+   "tautanBagian": "breast#stroma"
+  },
+  {
+   "id": "breast-269",
+   "bab": "breast",
+   "nomorAsli": 269,
+   "subtopik": "epidemiologi-risiko",
+   "stem": "[Soal Gambar] Pada sediaan histopatologi karsinoma payudara (breast carcinoma), keganasan ini secara epidemiologis paling berkaitan dengan faktor risiko riwayat...",
+   "opsi": {
+    "A": "Tidak memiliki riwayat menyusui (atau nulipara)",
+    "B": "Riwayat fibroadenoma sederhana sebelumnya",
+    "C": "Usia menarke yang sangat terlambat",
+    "D": "Usia menopause yang sangat dini",
+    "E": "Riwayat infeksi mastitis akut berat"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Nulipara dan tidak menyusui meningkatkan paparan estrogen endogen kumulatif sehingga menjadi faktor risiko epidemiologis penting karsinoma payudara, sedangkan menarke lambat dan menopause dini bersifat protektif.",
+    "opsi": {}
+   },
+   "tautanBagian": "breast#epidemiologi-risiko",
+   "gambar": "assets/soal/q269.webp",
+   "gambarStatus": "sesuai",
+   "gambarKeterangan": "Praktikum P4: karsinoma duktal invasif payudara (IDC), mikroskopis"
+  },
+  {
+   "id": "breast-270",
+   "bab": "breast",
+   "nomorAsli": 270,
+   "subtopik": "epidemiologi-risiko",
+   "stem": "Faktor-faktor di bawah ini diketahui berkaitan dengan peningkatan risiko terjadinya kanker payudara, KECUALI...",
+   "opsi": {
+    "A": "Menarke dini",
+    "B": "Menopause terlambat",
+    "C": "Nulipara",
+    "D": "Diabetes mellitus",
+    "E": "Obesitas pascamenopause"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Menarke dini, menopause terlambat, nulipara, dan obesitas pascamenopause merupakan faktor risiko klasik karsinoma payudara terkait paparan estrogen, sedangkan diabetes mellitus bukan faktor risiko utamanya.",
+    "opsi": {}
+   },
+   "tautanBagian": "breast#epidemiologi-risiko"
+  },
+  {
+   "id": "breast-271",
+   "bab": "breast",
+   "nomorAsli": 271,
+   "subtopik": "karsinoma-insitu",
+   "stem": "Nava mengeluh rasa tidak nyaman, gatal, kemerahan, dan ulserasi ekzematosa pada puting payudaranya (nipple) yang tidak membaik dengan salep biasa. Pada pemeriksaan histopatologi epidermis puting ditemukan sel-sel ganas besar bersitoplasma pucat yang disebut...",
+   "opsi": {
+    "A": "Paget cells",
+    "B": "Reed-Sternberg cells",
+    "C": "Koilosit",
+    "D": "Hurthle cells",
+    "E": "Anitschkow cells"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Penyakit Paget puting (Paget disease of the nipple) ditandai lesi ekzematosa kronis pada puting dengan infiltrasi sel ganas besar bersitoplasma pucat di epidermis yang disebut Paget cells.",
+    "opsi": {}
+   },
+   "tautanBagian": "breast#karsinoma-insitu"
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 10,
+  "meragukan": 0,
+  "tanpaGambar": 0,
+  "cueing": 0
+ }
+}

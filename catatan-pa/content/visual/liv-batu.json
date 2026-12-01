@@ -1,0 +1,40 @@
+{
+ "id": "liv-batu",
+ "jenis": "hierarki",
+ "judul": "Batu empedu: siapa yang berisiko dan jenisnya",
+ "caption": "Mnemonik 4F untuk soal klinis kolelitiasis.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Jenis batu dan 4F dari Robbins/soal #311.",
+ "cek": [
+  "kolelitiasis",
+  "kolesterol",
+  "pigmen"
+ ],
+ "akar": {
+  "t": "Batu empedu",
+  "anak": [
+   {
+    "t": "Faktor risiko (4F)",
+    "nada": "warn",
+    "d": "***Fat, Fertile, Forty, Female***: wanita, usia sekitar 40, subur/banyak anak, gemuk; kadar kolesterol dan trigliserida tinggi."
+   },
+   {
+    "t": "Batu kolesterol",
+    "nada": "info",
+    "d": "Jenis tersering."
+   },
+   {
+    "t": "Batu pigmen",
+    "nada": "info",
+    "d": "Terkait hemolisis kronis; berwarna gelap."
+   },
+   {
+    "t": "Komplikasi",
+    "nada": "bad",
+    "d": "Kolesistitis akut (obstruksi duktus sistikus), koledokolitiasis/ikterus obstruktif, pankreatitis."
+   }
+  ]
+ }
+}

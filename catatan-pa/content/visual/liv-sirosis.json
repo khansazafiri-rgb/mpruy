@@ -1,0 +1,53 @@
+{
+ "id": "liv-sirosis",
+ "jenis": "alur",
+ "judul": "Dari jejas hati kronis ke sirosis dan komplikasinya",
+ "caption": "Sel stelata (Ito) yang berubah menjadi miofibroblas adalah ‘pabrik’ fibrosis (soal #301).",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Beberapa komplikasi dari Robbins.",
+ "cek": [
+  "stelata",
+  "sirosis",
+  "hipertensi portal",
+  "caput medusae",
+  "amonia"
+ ],
+ "langkah": [
+  {
+   "t": "Jejas hati kronis",
+   "d": "Hepatitis B/C kronik, alkohol, perlemakan.",
+   "nada": "warn"
+  },
+  {
+   "t": "Sel stelata menjadi miofibroblas",
+   "d": "Mengendapkan kolagen terus-menerus.",
+   "nada": "warn"
+  },
+  {
+   "t": "Fibrosis dan nodul regenerasi = sirosis",
+   "d": "Arsitektur hati berubah menjadi nodul dikelilingi jaringan parut.",
+   "nada": "bad"
+  },
+  {
+   "cabang": [
+    {
+     "t": "Hipertensi portal",
+     "d": "Varises esofagus (muntah darah), asites, splenomegali, *caput medusae*.",
+     "nada": "bad"
+    },
+    {
+     "t": "Gagal fungsi hati",
+     "d": "Hiperestrogenisme (eritema palmaris, spider angioma), ensefalopati (**amonia** naik), koagulopati.",
+     "nada": "bad"
+    },
+    {
+     "t": "Karsinoma hepatoseluler",
+     "d": "Risiko meningkat pada sirosis.",
+     "nada": "bad"
+    }
+   ]
+  }
+ ]
+}

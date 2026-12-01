@@ -1,0 +1,146 @@
+{
+ "id": "definisi",
+ "judul": "Apa itu radang, akut vs kronik",
+ "slides": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12
+ ],
+ "soal": [
+  61
+ ],
+ "pemicu": "Kata ‘radang’ terdengar seperti penyakit. Benarkah ia sesuatu yang buruk?",
+ "dariNol": "**Inflammation (radang)** adalah respons jaringan yang punya pembuluh darah terhadap infeksi dan kerusakan jaringan: sel dan molekul pertahanan dibawa **dari darah ke tempat yang membutuhkan** untuk menyingkirkan penyebabnya. Radang adalah respons **pelindung** dan penting untuk bertahan hidup: tanpa radang infeksi tak terkendali dan luka tak akan sembuh.",
+ "standar": "Urutan kejadian: makrofag dan sel jaringan lain **mengenali** mikroba/sel rusak → melepas **mediator** → memicu reaksi **vaskular** dan **seluler**.\n{{img:s5}}\n{{tabel:0}}\n{{img:s10}}\nRadang **akut** bila berhasil menyingkirkan penyebab akan mereda dan sisa kerusakan diperbaiki. Bila gagal, radang berlanjut menjadi **kronik**.\n{{tabel:1}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Radang = respons pelindung: bawa sel dan molekul pertahanan dari darah ke jaringan.",
+  "Akut: cepat, singkat, neutrofil, edema. Kronik: lama, makrofag/limfosit, fibrosis."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Radang akut = **respons perlindungan tubuh terhadap jejas**, cepat, singkat, **neutrofil** dominan; radang kronik = lama, **makrofag, limfosit, sel plasma**, ada kerusakan jaringan dan perbaikan (angiogenesis, fibrosis)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Radang akut vs kronik (slide 8, 9)",
+   "kolom": [
+    "Fitur",
+    "Akut",
+    "Kronik"
+   ],
+   "baris": [
+    [
+     "Awitan",
+     "Cepat: menit atau jam",
+     "Lambat: hari (berlangsung minggu-bulan)"
+    ],
+    [
+     "Durasi",
+     "Pendek: beberapa jam sampai beberapa hari",
+     "Panjang"
+    ],
+    [
+     "Infiltrat sel",
+     "Terutama **neutrofil**",
+     "**Monosit/makrofag dan limfosit**; proliferasi pembuluh dan fibrosis"
+    ],
+    [
+     "Kerusakan jaringan dan fibrosis",
+     "Biasanya ringan dan terbatas sendiri",
+     "Bisa berat dan progresif"
+    ],
+    [
+     "Tanda lokal dan sistemik",
+     "Menonjol",
+     "Kurang"
+    ],
+    [
+     "Ciri utama",
+     "Eksudasi cairan dan protein plasma (edema) + emigrasi leukosit",
+     "Kerusakan jaringan, angiogenesis, fibrosis"
+    ]
+   ]
+  },
+  {
+   "judul": "Penyakit akibat reaksi radang (slide 12)",
+   "kolom": [
+    "Jenis",
+    "Penyakit",
+    "Sel/molekul utama"
+   ],
+   "baris": [
+    [
+     "Akut",
+     "Acute respiratory distress syndrome",
+     "Neutrofil"
+    ],
+    [
+     "Akut",
+     "Asma",
+     "Eosinofil; antibodi IgE"
+    ],
+    [
+     "Akut",
+     "Glomerulonefritis",
+     "Antibodi dan komplemen; neutrofil, makrofag, monosit"
+    ],
+    [
+     "Akut",
+     "Syok septik",
+     "Sitokin"
+    ],
+    [
+     "Kronik",
+     "Artritis",
+     "Limfosit, makrofag; antibodi"
+    ],
+    [
+     "Kronik",
+     "Asma",
+     "Eosinofil; IgE"
+    ],
+    [
+     "Kronik",
+     "Aterosklerosis",
+     "Makrofag; limfosit"
+    ],
+    [
+     "Kronik",
+     "Fibrosis paru",
+     "Makrofag; fibroblas"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Sebut tiga beda radang akut dan kronik.",
+   "jawab": "Awitan (cepat vs lambat), sel dominan (neutrofil vs makrofag/limfosit), kerusakan dan fibrosis (ringan vs bisa berat/progresif)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Sel dominan radang akut vs kronik",
+   "belakang": "Akut: neutrofil. Kronik: makrofag, limfosit, sel plasma."
+  }
+ ],
+ "istilah": [
+  "radang",
+  "neutrofil"
+ ],
+ "tautan": [
+  "cell-injury#nekrosis",
+  "tissue-repair"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

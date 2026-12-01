@@ -1,0 +1,264 @@
+{
+ "bab": "urogenital",
+ "judul": "Urogenital Tract Pathology",
+ "jumlah": 11,
+ "soal": [
+  {
+   "id": "urogenital-340",
+   "bab": "urogenital",
+   "nomorAsli": 340,
+   "subtopik": "penis",
+   "stem": "Kelainan kongenital genitalia eksterna laki-laki di mana muara orifisium uretra terletak pada permukaan ventral penis disebut...",
+   "opsi": {
+    "A": "Epispadia",
+    "B": "Hipospadia",
+    "C": "Fimosis",
+    "D": "Parafimosis",
+    "E": "Agenesis penis"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Hipospadia adalah kelainan kongenital akibat kegagalan fusi lipatan uretra sehingga muara orifisium uretra eksterna terletak abnormal pada permukaan ventral (bawah) penis.",
+    "opsi": {}
+   },
+   "tautanBagian": "urogenital#penis"
+  },
+  {
+   "id": "urogenital-341",
+   "bab": "urogenital",
+   "nomorAsli": 341,
+   "subtopik": "penis",
+   "stem": "Kelainan kongenital genitalia eksterna laki-laki di mana muara orifisium uretra terletak pada permukaan dorsal penis disebut...",
+   "opsi": {
+    "A": "Fimosis",
+    "B": "Hipospadia",
+    "C": "Penimismus",
+    "D": "Parafimosis",
+    "E": "Epispadia"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Epispadia adalah malformasi kongenital yang lebih jarang di mana muara orifisium uretra eksterna terletak pada permukaan dorsal (atas) penis, sering terkait ekstrofi kandung kemih.",
+    "opsi": {}
+   },
+   "tautanBagian": "urogenital#penis"
+  },
+  {
+   "id": "urogenital-342",
+   "bab": "urogenital",
+   "nomorAsli": 342,
+   "subtopik": "skrotum-testis-non-neoplasma",
+   "stem": "Zizi (anak laki-laki, 1 tahun 6 bulan) dibawa orang tuanya ke dokter karena terdapat hipospadia pada penisnya, dan pada pemeriksaan ditemukan testis kanan tidak berada di dalam kantung skrotum (kriptorkismus). Kelainan lain yang paling sering menyertai kondisi tersebut adalah...",
+   "opsi": {
+    "A": "Fimosis",
+    "B": "Vaginismus",
+    "C": "Penimismus",
+    "D": "Parafimosis",
+    "E": "Hernia inguinalis"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kriptorkismus sering disertai gagalnya penutupan prosesus vaginalis sehingga kelainan penyerta yang paling sering dijumpai bersama kondisi ini adalah hernia inguinalis indirek.",
+    "opsi": {}
+   },
+   "tautanBagian": "urogenital#skrotum-testis-non-neoplasma"
+  },
+  {
+   "id": "urogenital-343",
+   "bab": "urogenital",
+   "nomorAsli": 343,
+   "subtopik": "skrotum-testis-non-neoplasma",
+   "stem": "Kriptorkidisme (testis tidak turun ke skrotum) yang menetap dapat menyebabkan atrofi tubulus seminiferus dan peningkatan risiko keganasan. Gangguan penurunan testis pada fase transabdominal maupun inguinoskrotal tersebut terutama berkaitan dengan...",
+   "opsi": {
+    "A": "Gangguan faktor hormonal (MIS/androgen) atau anomali mekanis jalur kanalis inguinalis",
+    "B": "Infeksi virus Epstein-Barr pada masa neonatal",
+    "C": "Defisiensi vitamin D kronis pada ibu hamil",
+    "D": "Obstruksi duktus ejakulatorius prostat",
+    "E": "Kalsifikasi dini tunika vaginalis testis"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Penurunan testis terjadi dalam fase transabdominal (dipengaruhi MIS/INSL3) dan inguinoskrotal (dipengaruhi androgen), sehingga kriptorkidisme berkaitan dengan gangguan hormonal tersebut atau anomali mekanis kanalis inguinalis.",
+    "opsi": {}
+   },
+   "tautanBagian": "urogenital#skrotum-testis-non-neoplasma",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "urogenital-344",
+   "bab": "urogenital",
+   "nomorAsli": 344,
+   "subtopik": "skrotum-testis-non-neoplasma",
+   "stem": "Penyebab non-neoplastik yang paling sering menimbulkan kelainan berupa pembesaran ukuran organ skrotum akibat akumulasi cairan serosa dalam tunika vaginalis adalah...",
+   "opsi": {
+    "A": "Kista dermoid",
+    "B": "Seminoma testis",
+    "C": "Hematokel",
+    "D": "Hidrokel (hydrocele)",
+    "E": "Kilokel"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Hidrokel adalah akumulasi cairan serosa jernih di dalam rongga tunika vaginalis yang merupakan penyebab non-neoplastik tersering pembesaran skrotum.",
+    "opsi": {}
+   },
+   "tautanBagian": "urogenital#skrotum-testis-non-neoplasma"
+  },
+  {
+   "id": "urogenital-345",
+   "bab": "urogenital",
+   "nomorAsli": 345,
+   "subtopik": "skrotum-testis-non-neoplasma",
+   "stem": "Mikroorganisme yang paling sering menyebabkan infeksi jamur superfisial pada kulit skrotum dan lipat paha adalah...",
+   "opsi": {
+    "A": "Bakteri batang Gram negatif",
+    "B": "HPV tipe 16 dan 18",
+    "C": "HPV tipe 6 dan 11",
+    "D": "Cacing filaria",
+    "E": "Jamur dermatofita (Tinea kruris)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Infeksi jamur superfisial pada kulit lipat paha dan skrotum (tinea kruris) paling sering disebabkan oleh kelompok jamur dermatofita seperti Trichophyton dan Epidermophyton.",
+    "opsi": {}
+   },
+   "tautanBagian": "urogenital#skrotum-testis-non-neoplasma"
+  },
+  {
+   "id": "urogenital-346",
+   "bab": "urogenital",
+   "nomorAsli": 346,
+   "subtopik": "skrotum-testis-non-neoplasma",
+   "stem": "Xeno (38 tahun) datang ke poli Bedah Urologi mengeluh nyeri dan bengkak pada area genital dan didiagnosis mengalami epididimo-orkitis. Mikroorganisme penyebab yang sering ditemukan (terutama terkait infeksi menular seksual maupun saluran kemih) adalah...",
+   "opsi": {
+    "A": "Chlamydia trachomatis (atau Escherichia coli pada usia lebih tua)",
+    "B": "Mycobacterium leprae",
+    "C": "Clostridium tetani",
+    "D": "Helicobacter pylori",
+    "E": "Vibrio cholerae"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Epididimo-orkitis pada pria dewasa muda/aktif seksual paling sering disebabkan IMS seperti Chlamydia trachomatis dan Neisseria gonorrhoeae, sedangkan pada usia lebih tua oleh patogen ISK seperti E. coli.",
+    "opsi": {}
+   },
+   "tautanBagian": "urogenital#skrotum-testis-non-neoplasma",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "urogenital-347",
+   "bab": "urogenital",
+   "nomorAsli": 347,
+   "subtopik": "penis",
+   "stem": "Xeno mengeluhkan bercak kemerahan menetap pada glans/penis distal. Pewarnaan Gram negatif dan hanya ditemukan flora normal, namun biopsi menunjukkan displasia berat seluruh ketebalan epitel tanpa invasi stroma. Diagnosis yang paling tepat adalah...",
+   "opsi": {
+    "A": "Bowen disease (atau eritroplasia Queyrat)",
+    "B": "Ulkus mole (soft chancre)",
+    "C": "Sifilis primer",
+    "D": "Balanitis bakterial akut",
+    "E": "Kondiloma akuminata"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Displasia berat seluruh ketebalan epitel skuamosa tanpa invasi stroma (karsinoma in situ) pada penis dikenal sebagai Bowen disease (pada batang penis) atau eritroplasia Queyrat (plak merah pada glans).",
+    "opsi": {}
+   },
+   "tautanBagian": "urogenital#penis",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "urogenital-348",
+   "bab": "urogenital",
+   "nomorAsli": 348,
+   "subtopik": "penis",
+   "stem": "Karsinoma sel skuamosa (Squamous Cell Carcinoma) pada penis paling sering dikaitkan dengan infeksi virus risiko tinggi yaitu...",
+   "opsi": {
+    "A": "EBV tipe 16 dan 18",
+    "B": "HPV tipe 16 dan 18",
+    "C": "HPV tipe 6 dan 11",
+    "D": "EBV tipe 6 dan 11",
+    "E": "HPV tipe 11 dan 19"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Karsinoma sel skuamosa penis berkaitan kuat dengan infeksi Human Papillomavirus (HPV) tipe risiko tinggi, terutama HPV tipe 16 dan 18.",
+    "opsi": {}
+   },
+   "tautanBagian": "urogenital#penis"
+  },
+  {
+   "id": "urogenital-349",
+   "bab": "urogenital",
+   "nomorAsli": 349,
+   "subtopik": "prostat",
+   "stem": "Penyakit non-neoplastik pada kelenjar prostat yang sangat sering mengganggu urodinamik dan menyebabkan keluhan sulit buang air kecil pada pria usia lanjut (Xeno) adalah...",
+   "opsi": {
+    "A": "Nodular hyperplasia prostat (BPH)",
+    "B": "Seminoma prostat",
+    "C": "Karsinoma sel skuamosa prostat",
+    "D": "Adenokarsinoma zona perifer dini",
+    "E": "Kista duktus Mullerian"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Hiperplasia prostat nodular jinak (BPH) merupakan kelainan non-neoplastik tersering pada pria lanjut usia yang menekan uretra pars prostatika dan mengganggu aliran urin.",
+    "opsi": {}
+   },
+   "tautanBagian": "urogenital#prostat"
+  },
+  {
+   "id": "urogenital-350",
+   "bab": "urogenital",
+   "nomorAsli": 350,
+   "subtopik": "prostat",
+   "stem": "Kelainan hiperplasia prostat jinak (BPH) yang paling sering menimbulkan keluhan klinis terhambatnya aliran urin terjadi terutama pada regio anatomis prostat...",
+   "opsi": {
+    "A": "Zona perifer",
+    "B": "Zona transisional (dan periuretral)",
+    "C": "Zona sentral",
+    "D": "Zona fibromuskular anterior",
+    "E": "Kapsul fibrosa posterior"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Hiperplasia prostat jinak (BPH) hampir selalu bermula di zona transisional dan periuretral sehingga cepat menyebabkan obstruksi aliran urin, berbeda dengan adenokarsinoma di zona perifer.",
+    "opsi": {}
+   },
+   "tautanBagian": "urogenital#prostat"
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 11,
+  "meragukan": 0,
+  "tanpaGambar": 0,
+  "cueing": 3
+ }
+}

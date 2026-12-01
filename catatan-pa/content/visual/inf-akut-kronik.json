@@ -1,0 +1,44 @@
+{
+ "id": "inf-akut-kronik",
+ "jenis": "banding",
+ "judul": "Radang akut vs radang kronik",
+ "caption": "Soal sering bertanya sel dominannya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "",
+ "cek": [
+  "neutrofil",
+  "makrofag",
+  "limfosit",
+  "sel plasma",
+  "fibrosis"
+ ],
+ "baris": [
+  "Lama",
+  "Sel dominan",
+  "Yang menyertai"
+ ],
+ "panel": [
+  {
+   "judul": "Akut",
+   "nada": "bad",
+   "nilai": [
+    "Cepat dan singkat",
+    "**Neutrofil**",
+    "Eksudat cairan dan protein plasma"
+   ],
+   "hasil": "Respons pelindung cepat"
+  },
+  {
+   "judul": "Kronik",
+   "nada": "info",
+   "nilai": [
+    "Berlangsung lama",
+    "**Makrofag, limfosit, sel plasma**",
+    "Kerusakan jaringan disertai perbaikan (angiogenesis, **fibrosis**)"
+   ],
+   "hasil": "Penyembuhan dan kerusakan berjalan bersamaan"
+  }
+ ]
+}

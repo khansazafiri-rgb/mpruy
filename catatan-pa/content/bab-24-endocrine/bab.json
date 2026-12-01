@@ -1,0 +1,21 @@
+{
+ "id": "endocrine",
+ "no": 24,
+ "judul": "Endocrine Pathology (topik tambahan)",
+ "judulId": "Patologi Sistem Endokrin (tanpa PPT dosen)",
+ "sumberPpt": "Tanpa PPT dosen (Robbins Basic Pathology)",
+ "kolomSoal": "Endocrine Pathology",
+ "pembuka": {
+  "pertanyaan": "Dua wanita sama-sama datang dengan pembesaran kelenjar tiroid yang difus di leher. Yang satu berusia 30 tahun, gelisah, gemetar, jantung berdebar, dan matanya menonjol; yang lain berusia 50 tahun, mudah lelah, kedinginan, berat badan naik, dan biopsinya penuh limfosit serta sel Hürthle. Mengapa dua penyakit autoimun pada kelenjar yang sama menghasilkan kutub gejala yang berlawanan?",
+  "jawabanDiBagian": "tiroid"
+ },
+ "urutan": [
+  "hipofisis",
+  "tiroid",
+  "paratiroid-adrenal"
+ ],
+ "slideTotal": 0,
+ "slideDilewati": {},
+ "peta": null,
+ "ppt": "Tanpa PPT dosen (Robbins Basic Pathology)"
+}

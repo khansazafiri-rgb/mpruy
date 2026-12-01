@@ -1,0 +1,32 @@
+{
+ "id": "tissue-repair",
+ "no": 4,
+ "judul": "Tissue Repair: Regeneration, Healing & Fibrosis",
+ "judulId": "Perbaikan jaringan: regenerasi, penyembuhan luka, fibrosis",
+ "sumberPpt": "K5_Tissue Repair.pdf",
+ "kolomSoal": "Tissue Repair",
+ "pembuka": {
+  "pertanyaan": "Dua orang sama-sama terluka. Luka sayatan bersih di perut dijahit dan sembuh rapi hampir tanpa bekas. Luka bakar luas di lengan sembuh dengan jaringan parut dan tangan sulit diluruskan. Kenapa hasil penyembuhannya begitu berbeda?",
+  "jawabanDiBagian": "luka"
+ },
+ "urutan": [
+  "pengantar",
+  "kapasitas",
+  "faktor-tumbuh",
+  "ecm",
+  "regenerasi",
+  "jaringan-ikat",
+  "luka",
+  "gangguan",
+  "fibrosis"
+ ],
+ "slideTotal": 49,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "tujuan belajar (dirangkum di pengantar)",
+  "4": "gambar tanpa teks",
+  "49": "penutup"
+ },
+ "peta": null,
+ "ppt": "K5_Tissue Repair.pdf"
+}

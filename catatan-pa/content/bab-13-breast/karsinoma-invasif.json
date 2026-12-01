@@ -1,0 +1,84 @@
+{
+ "id": "karsinoma-invasif",
+ "judul": "Karsinoma invasif payudara (IBC-NST, lobular, musinosa)",
+ "slides": [
+  50,
+  51,
+  52,
+  53,
+  54,
+  55
+ ],
+ "soal": [],
+ "pemicu": "Mengapa sebagian besar kanker payudara teraba keras seperti batu, sedangkan karsinoma lobular invasif justru bisa tersembunyi tanpa teraba dan bahkan luput dari pencitraan?",
+ "dariNol": "Ketika sel ganas menembus membran basal dan masuk ke stroma, tubuh sering bereaksi membentuk jaringan ikat fibrosa padat yang disebut **respons desmoplastik** (*desmoplastic response*). Jaringan parut reaktif inilah yang menggantikan lemak payudara sehingga tampak padat di mamografi dan teraba **keras, ireguler**. Namun tidak semua tipe invasif memicu desmoplasia!",
+ "standar": "{{img:s50}}\n### 1. Invasive Breast Carcinoma of No Special Type (IBC-NST)\nDahulu disebut *infiltrating ductal carcinoma*; mencakup **70%–80%** dari seluruh kanker payudara.\n- **Mikroskopis**: sangat bervariasi, mulai dari tumor dengan **tubulus berkembang baik dan inti derajat rendah** hingga tumor berupa **lembaran sel anaplastik**.\n- **Desmoplasia**: sebagian besar memicu **respons desmoplastik** yang menggantikan lemak payudara normal → tampak densitas pada mamografi dan teraba sebagai **massa keras berbatas tidak teratur**.\n- **Profil reseptor**: **50%–65% ER+**, **20% HER2+**, dan **15% negatif untuk ER maupun HER2**.\n{{img:s51}}\n{{img:s52}}\n### 2. Invasive Lobular Carcinoma (ILC)\nMencakup **10%–15%** dari seluruh karsinoma payudara; **2/3 kasus berkaitan dengan LCIS**.\n- **Mikroskopis khas**: sel-sel menginvasi stroma **satu per satu** dan sering berbaris membentuk barisan tunggal **\"single-file\"** (seperti barisan prajurit berjalan beriringan).\n- **Klinis**: meski sebagian besar berupa massa teraba atau densitas mamografi, ada subkelompok signifikan yang **menginvasi tanpa respons desmoplastik** sehingga **tersembunyi secara klinis (*clinically occult*)** dan sulit dideteksi pencitraan.\n- **Pola metastasis unik**: sering menyebar ke **cairan serebrospinal (CSF), permukaan serosa, saluran cerna (GI), ovarium, uterus, dan sumsum tulang**.\n- **Profil reseptor**: hampir semuanya mengekspresikan **reseptor hormon (ER+/PR+)**, sedangkan overekspresi **HER2 jarang**.\n{{img:s54}}\n### 3. Mucinous Carcinoma (Colloid Carcinoma)\nMencakup sekitar **5%** kanker payudara (bersama *tubular carcinoma* 5%).\n- **Klinis**: cenderung terjadi pada **wanita lebih tua**, tumbuh **lambat** selama bertahun-tahun, membentuk **massa besar lunak seperti gelatin**.\n- **Mikroskopis**: sel neoplastik terisolasi atau pulau-pulau kecil sel **mengapung di dalam danau musin amorf**, disertai vakuolasi sel.\n{{img:s55}}\n{{tabel:0}}\n",
+ "ringkas": [
+  "IBC-NST (70–80%): tersering, desmoplasia kuat → massa keras ireguler; 50–65% ER+, 20% HER2+, 15% TNBC.",
+  "Invasive lobular (10–15%): barisan \"single-file\", bisa tanpa desmoplasia (sulit terdeteksi), metastasis unik (CSF, serosa, GI, ovarium, uterus, sumsum tulang), hampir semua HR+.",
+  "Mucinous (5%): wanita tua, tumbuh lambat, massa gelatinosa, pulau sel mengapung dalam musin amorf."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Perbandingan tiga karsinoma invasif utama (slide 45, 51–55)",
+   "kolom": [
+    "Tipe",
+    "Proporsi",
+    "Histologi khas",
+    "Desmoplasia & klinis",
+    "Profil reseptor / metastasis khas"
+   ],
+   "baris": [
+    [
+     "IBC-NST",
+     "70%–80%",
+     "Tubulus baik hingga lembaran anaplastik",
+     "Desmoplasia kuat → massa keras ireguler",
+     "50–65% ER+, 20% HER2+, 15% ER-/HER2-"
+    ],
+    [
+     "Invasive Lobular (ILC)",
+     "10%–15%",
+     "Sel berbaris tunggal (**single-file**); 2/3 terkait LCIS",
+     "Sebagian tanpa desmoplasia → bisa *clinically occult*",
+     "Hampir semua HR+, HER2 jarang; metastasis unik ke CSF, serosa, GI, ovarium, uterus, sumsum tulang"
+    ],
+    [
+     "Mucinous (Colloid)",
+     "5%",
+     "Pulau kecil sel mengapung dalam musin amorf, vakuolasi",
+     "Wanita lebih tua, tumbuh lambat, massa besar gelatinosa",
+     "Umumnya ER+ (lihat Table 19.7)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa karsinoma lobular invasif kadang sulit teraba atau luput di mamografi?",
+   "jawab": "Karena sebagian subkelompoknya menginvasi stroma secara tunggal tanpa memicu respons desmoplastik yang padat."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Pola invasi mikroskopis khas invasive lobular carcinoma",
+   "belakang": "Barisan tunggal (\"single-file\") sel tumor yang menginvasi stroma satu per satu."
+  },
+  {
+   "depan": "Lokasi metastasis unik invasive lobular carcinoma",
+   "belakang": "Cairan serebrospinal (CSF), permukaan serosa, saluran cerna, ovarium, uterus, dan sumsum tulang."
+  }
+ ],
+ "istilah": [
+  "desmoplasia"
+ ],
+ "tautan": [
+  "neoplasia",
+  "gastrointestinal",
+  "female-reproduction"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

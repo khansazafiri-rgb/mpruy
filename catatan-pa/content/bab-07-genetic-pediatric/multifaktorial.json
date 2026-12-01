@@ -1,0 +1,101 @@
+{
+ "id": "multifaktorial",
+ "judul": "Pewarisan multifaktorial: diabetes dan gout",
+ "slides": [
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50
+ ],
+ "soal": [
+  116,
+  117
+ ],
+ "pemicu": "Dua kembar bisa sama-sama punya gen diabetes, tetapi hanya satu yang sakit. Apa yang ‘membuka’ penyakitnya?",
+ "dariNol": "**Pewarisan multifaktorial (poligenik)**: banyak gen mutan (≥2) + **pengaruh lingkungan** yang menampakkan penyakit; familial, distribusi Gaussian kontinu, ada **efek ambang (threshold)**.",
+ "standar": "{{tabel:0}}\n{{tabel:1}}\n**Gout**: serangan artritis akut akibat kristalisasi **urat** di dalam dan sekitar sendi; kronik: **tofus** (agregat kristal urat + reaksi radang) dan **nefropati urat**. Hiperurisemia **perlu tetapi tidak cukup**. Patogenesis: produksi asam urat berlebih dan/atau ekskresi berkurang.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Multifaktorial: poligenik + lingkungan + threshold. DM1 (HLA-D), DM2 (banyak gen), MODY (AD).",
+  "Gout primer 90%; Lesch-Nyhan = HGPRT, X-linked."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola penurunan **diabetes tipe 2** = **pewarisan multifaktorial**; variasi IGF-1 dan tinggi badan = **multifaktorial**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Diabetes melitus (slide 45-47)",
+   "kolom": [
+    "Jenis",
+    "Keterangan"
+   ],
+   "baris": [
+    [
+     "**Tipe 1**",
+     "Destruksi sel β → defisiensi insulin absolut; genetik (**MHC kelas II, HLA-D, kromosom 6**)"
+    ],
+    [
+     "**Tipe 2**",
+     "Resistensi insulin + disfungsi sel β; **banyak gen cacat (multifaktorial)**"
+    ],
+    [
+     "**MODY**",
+     "Cacat gen fungsi sel β; **AD**, penetrasi tinggi"
+    ],
+    [
+     "Sekunder",
+     "Infeksi (CMV, rubela kongenital), obat (glukokortikoid, tiazid), diabetes gestasional, malnutrisi, endokrinopati (Cushing, hipertiroid)"
+    ]
+   ]
+  },
+  {
+   "judul": "Gout (slide 47-49)",
+   "kolom": [
+    "Jenis",
+    "Keterangan"
+   ],
+   "baris": [
+    [
+     "**Primer (90%)**",
+     "Diet, idiopatik (>90%, defek enzim tak diketahui, multifaktorial); **defisiensi HGPRT** (langka) = **Lesch-Nyhan** (X-linked)"
+    ],
+    [
+     "**Sekunder (10%)**",
+     "Leukemia, limfoma, penyakit ginjal kronik, obat"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa hiperurisemia saja tidak cukup untuk gout?",
+   "jawab": "Gout juga butuh kristalisasi urat di sendi dan reaksi radang; tidak semua hiperurisemia menimbulkan gout."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Lesch-Nyhan",
+   "belakang": "Defisiensi HGPRT, X-linked, gout"
+  },
+  {
+   "depan": "Ciri pewarisan multifaktorial",
+   "belakang": "Banyak gen + lingkungan, efek ambang, familial"
+  }
+ ],
+ "istilah": [
+  "multifaktorial"
+ ],
+ "tautan": [
+  "endocrine",
+  "inflammation#definisi"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

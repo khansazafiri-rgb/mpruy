@@ -1,0 +1,62 @@
+{
+ "id": "dermatosis-radang",
+ "judul": "Dermatosis inflamasi non-infeksi: akut (eksim, urtikaria) dan kronis (psoriasis, lichen planus)",
+ "slides": [
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "soal": [
+  412,
+  414,
+  415
+ ],
+ "pemicu": "Mengapa eksim akut menimbulkan lepuh kecil di dalam epidermis (spongiosis), sedangkan biduran (urtikaria) hanya membuat dermis membengkak tanpa merusak epidermis?",
+ "dariNol": "### 1. Dermatosis Inflamasi Akut (slide 42–49)",
+ "standar": "- **Dermatitis ekzematosa akut (*Acute eczematous dermatitis*)**: meliputi dermatitis kontak alergi, atopik, akibat obat, fotoekzematosa, dan iritan primer. Ciri mikroskopis utamanya adalah **spongiosis** (edema interseluler epidermis) yang bila berlanjut membentuk **lepuh/vesikel intraepidermal (*intraepidermal blister*)**, disertai infiltrat limfosit perivaskular ± eosinofil.\n- **Urtikaria (biduran)**: akibat degranulasi sel mast lokal dan hiperpermeabilitas mikrovaskular dermis. Ciri histopatologi utamanya adalah **edema lokal pada lapisan dermis (edema interstisial dermis)** yang melebarkan celah antarserabut kolagen & pembuluh limfe/darah, **dengan epitel epidermis yang tetap normal (tanpa perubahan epidermis mencolok)**!\n- **Eritema multiforme**: infiltrat limfosit perivaskular & sepanjang taut dermoepidermal disertai degenerasi/nekrosis keratinosit (***interface dermatitis***).\n### 2. Dermatosis Inflamasi Kronis (slide 50–56)\nDitandai penebalan epidermis (**akantosis**):\n- **Psoriasis vulgaris**: plak merah muda–salmon berbatas tegas tertutup **skuama putih perak** (siku, lutut, kulit kepala, lumbosakral); mikroskopis: **akantosis + pemanjangan *rete ridges* teratur**, stratum granulosum tipis/hilang, parakeratosis luas, dan agregat neutrofil di stratum korneum (***Munro microabscesses***). Pada kasus luas dapat bermanifestasi sebagai **eritroderma**.\n- **Dermatitis seboroik**: area kaya kelenjar sebasea (kulit kepala/ketombe, glabela, lipat nasolabial); gundukan parakeratosis berisi neutrofil di muara folikel rambut (***follicular lipping***).\n- **Lichen planus**: \"5P\" (*Pruritic, Purple, Polygonal, Planar papules/plaques*) dengan pola renda putih (***Wickham stria***); mikroskopis: infiltrat limfosit padat pita di taut dermoepidermal (*interface dermatitis*) + sel basal nekrotik tanpa inti (***Civatte body***).\n{{img:s47}}\n{{img:s48}}\n{{img:s52}}\n{{img:s56}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Eksim akut = spongiosis → lepuh intraepidermal. Urtikaria = edema interstisial dermis dengan epidermis normal.",
+  "Psoriasis = akantosis + rete ridges teratur + Munro microabscesses (bisa eritroderma). Lichen planus = 5P, Wickham stria, interface dermatitis, Civatte body."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal penting di sini: **#412** (lepuh **intraepidermal / spongiotik** → **Dermatitis ekzematosa akut**), **#414 & #415** (**edema pada lapisan dermis / edema interstisial dermis** yang melebarkan celah kolagen **tanpa perubahan epidermis mencolok** → **Urtikaria**)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan lokasi edema antara dermatitis ekzematosa akut dan urtikaria?",
+   "jawab": "Dermatitis ekzematosa akut mengalami edema interseluler di dalam epidermis (spongiosis → vesikel intraepidermal), sedangkan urtikaria mengalami edema di lapisan dermis (interstisial dermis) dengan epidermis tetap normal."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Temuan mikroskopis khas psoriasis vulgaris di dalam stratum korneum",
+   "belakang": "Munro microabscesses (agregat neutrofil di dalam stratum korneum parakeratotik)."
+  }
+ ],
+ "istilah": [
+  "spongiosis"
+ ],
+ "tautan": [
+  "inflammation",
+  "immune-system"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

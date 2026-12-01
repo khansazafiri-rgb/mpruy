@@ -1,0 +1,126 @@
+{
+ "id": "granuloma",
+ "judul": "Radang granulomatosa",
+ "slides": [
+  107,
+  108,
+  109,
+  110,
+  111
+ ],
+ "soal": [
+  64,
+  65,
+  66,
+  67,
+  70
+ ],
+ "pemicu": "Tubuh tidak bisa membunuh basil TB, jadi ia ‘mengurung’-nya. Bagaimana bentuk kurungannya?",
+ "dariNol": "**Radang granulomatosa** = bentuk radang kronik berupa **kumpulan makrofag teraktivasi**, sering dengan limfosit T, kadang dengan nekrosis di tengah. Makrofag teraktivasi bersitoplasma luas mirip sel epitel disebut **sel epiteloid**; sebagian menyatu menjadi **sel datia berinti banyak**. Granuloma = upaya sel untuk **membatasi penyebab yang sulit disingkirkan**.",
+ "standar": "{{tabel:0}}\n**Morfologi (H&E)**: epiteloid bersitoplasma merah muda berbutir dengan batas tidak jelas; **kerah limfosit** di sekitarnya; granuloma tua punya tepi fibroblas/jaringan ikat; sel datia (sering **Langhans**, 40-50 µm); pada **TB** ada **nekrosis kaseosa** di pusat (makroskopis berbutir seperti keju; mikroskopis debris amorf eosinofilik tanpa struktur). Granuloma pada **Crohn**, **sarkoidosis**, dan benda asing cenderung **tidak berkaseasi**. Penyembuhan granuloma disertai fibrosis yang bisa luas.\n{{img:s110}}\n{{tabel:1}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Granuloma = makrofag teraktivasi (epiteloid, sel datia) + kerah limfosit; TB berkaseasi.",
+  "Imun (T cell, IL-2, IFN-γ) vs benda asing (jahitan, talk)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Agregat makrofag teraktivasi mirip sel epitel = **radang granulomatik**. TB: sel utama granuloma = **makrofag/epiteloid**; mekanisme = **respons imun sel T** (limfosit T melepas sitokin pengaktif makrofag); **C5a** = macrophage chemotactic factor. Benjolan di sisi jahitan = **reaksi benda asing**. Hati-hati: **granulation tissue ≠ granuloma**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Dua jenis granuloma (slide 108)",
+   "kolom": [
+    "Aspek",
+    "Granuloma imun",
+    "Granuloma benda asing"
+   ],
+   "baris": [
+    [
+     "Pemicu",
+     "Agen yang memicu respons imun sel T menetap (mikroba persisten, antigen sendiri)",
+     "Benda inert yang terlalu besar untuk difagosit tetapi tidak imunogenik (talk, jahitan, serat)"
+    ],
+    [
+     "Mekanisme",
+     "Makrofag mengaktifkan sel T → **IL-2** (aktivasi sel T lain) dan **IFN-γ** (aktivasi makrofag)",
+     "Tanpa respons imun sel T"
+    ],
+    [
+     "Contoh",
+     "TBC, sarkoidosis",
+     "Benang jahit pasca operasi"
+    ]
+   ]
+  },
+  {
+   "judul": "Penyakit dengan radang granulomatosa (slide 111, ⚠️ dibaca dari gambar)",
+   "kolom": [
+    "Penyakit",
+    "Penyebab",
+    "Reaksi jaringan"
+   ],
+   "baris": [
+    [
+     "Tuberkulosis",
+     "Mycobacterium tuberculosis",
+     "Granuloma kaseosa: epiteloid, sel Langhans, nekrosis kaseosa pusat"
+    ],
+    [
+     "Kusta",
+     "Mycobacterium leprae",
+     "Granuloma tidak berkaseasi"
+    ],
+    [
+     "Sifilis",
+     "Treponema pallidum",
+     "Gumma: nekrosis koagulatif, infiltrat sel plasma"
+    ],
+    [
+     "Cat-scratch disease",
+     "Bakteri gram negatif",
+     "Granuloma bulat/stelata dengan nekrosis granuler pusat dan neutrofil"
+    ],
+    [
+     "Sarkoidosis",
+     "Tidak diketahui",
+     "Granuloma tidak berkaseasi"
+    ],
+    [
+     "Penyakit Crohn",
+     "Reaksi imun terhadap mikroba usus",
+     "Granuloma tidak berkaseasi di dinding usus"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Beda granuloma imun dan benda asing?",
+   "jawab": "Imun: dipicu respons sel T menetap (TBC). Benda asing: benda inert besar tanpa respons imun sel T (benang jahit)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Sel epiteloid",
+   "belakang": "Makrofag teraktivasi bersitoplasma merah muda berbutir, batas tak jelas, mirip sel epitel"
+  },
+  {
+   "depan": "Granuloma yang tidak berkaseasi",
+   "belakang": "Crohn, sarkoidosis, benda asing"
+  }
+ ],
+ "istilah": [
+  "epiteloid",
+  "granuloma"
+ ],
+ "tautan": [
+  "cell-injury#nekrosis",
+  "pathology-of-infection",
+  "tissue-repair#jaringan-ikat"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

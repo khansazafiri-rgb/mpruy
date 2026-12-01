@@ -1,0 +1,46 @@
+{
+ "id": "vag-pap-infeksi",
+ "jenis": "banding",
+ "judul": "Vaginitis pada Pap smear: tiga pasangan yang harus dihafal",
+ "caption": "Gambaran mikroskopis khas dipasangkan dengan kuman penyebabnya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "",
+ "cek": [
+  "Candida",
+  "Gardnerella",
+  "clue",
+  "Trichomonas"
+ ],
+ "baris": [
+  "Gambaran di preparat",
+  "Agen"
+ ],
+ "panel": [
+  {
+   "judul": "Kandidiasis",
+   "nada": "warn",
+   "nilai": [
+    "Pseudohifa dan spora ‘*spaghetti and meatballs*’",
+    "*Candida*"
+   ]
+  },
+  {
+   "judul": "Vaginosis bakterial",
+   "nada": "info",
+   "nilai": [
+    "***Clue cells*** (sel epitel diselimuti bakteri); keputihan berbau amis",
+    "*Gardnerella vaginalis*"
+   ]
+  },
+  {
+   "judul": "Trikomoniasis",
+   "nada": "bad",
+   "nilai": [
+    "Organisme berbentuk **buah pir** (*pear-shaped*)",
+    "*Trichomonas vaginalis*"
+   ]
+  }
+ ]
+}

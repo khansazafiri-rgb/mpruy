@@ -1,0 +1,56 @@
+{
+ "id": "resp-obstruktif",
+ "jenis": "banding",
+ "judul": "Empat penyakit paru obstruktif",
+ "caption": "Soal #387–#391: perokok + *barrel chest* + hiperlusen lobus atas → emfisema sentrilobular.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Kolom bronkitis kronis, asma, dan bronkiektasis dari Robbins.",
+ "cek": [
+  "emfisema",
+  "sentrilobular",
+  "elastase",
+  "bronkitis",
+  "asma",
+  "bronkiektasis"
+ ],
+ "baris": [
+  "Inti masalah",
+  "Kata kunci"
+ ],
+ "panel": [
+  {
+   "judul": "Emfisema sentrilobular",
+   "nada": "bad",
+   "nilai": [
+    "Dinding alveoli dihancurkan **elastase** dari neutrofil dan makrofag",
+    "Perokok berat, *barrel chest*, hiperlusen lobus atas"
+   ]
+  },
+  {
+   "judul": "Bronkitis kronis",
+   "nada": "warn",
+   "nilai": [
+    "Radang saluran napas besar dengan lendir berlebih",
+    "Batuk berdahak menahun pada perokok"
+   ]
+  },
+  {
+   "judul": "Asma",
+   "nada": "info",
+   "nilai": [
+    "Penyempitan saluran napas yang **reversibel**",
+    "Mengi dan sesak episodik"
+   ]
+  },
+  {
+   "judul": "Bronkiektasis",
+   "nada": "neutral",
+   "nilai": [
+    "Pelebaran bronkus **permanen**",
+    "Infeksi berulang dan dahak banyak"
+   ]
+  }
+ ]
+}

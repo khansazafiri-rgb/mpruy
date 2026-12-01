@@ -1,0 +1,103 @@
+{
+ "id": "pengantar-model-hewan",
+ "judul": "Pengantar patologi eksperimental dan model hewan coba (nude, SCID, transgenic, knockout)",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "soal": [
+  199,
+  200,
+  201
+ ],
+ "pemicu": "Mengapa mencit *nude mice* tidak berbulu dan tidak menolak cangkokan tumor manusia, dan bagaimana cara menyisipkan gen asing ke dalam genom mencit?",
+ "dariNol": "⚠️ **Catatan sumber**: Slide K10 berbentuk infografis gambar (`layout=2up`), seluruh materi dibaca secara visual dari slide dosen dan dikalibrasi terhadap 10 soal tabulasi.",
+ "standar": "**Patologi eksperimental** mempelajari mekanisme penyakit secara terkontrol (menguji sebab-akibat, bukan sekadar mengamati) lewat empat pendekatan komplementer: ***in vivo*** (hewan hidup utuh), ***ex vivo*** (jaringan/organ di luar tubuh), ***in vitro*** (kultur sel/jaringan), dan ***in silico*** (simulasi komputer).\n{{tabel:0}}\n{{img:s4c}}\n{{img:s9c}}\n{{img:s11c}}\n{{kotak:0}}\n{{viz:exp-model}}\n",
+ "ringkas": [
+  "4 model eksperimental: in vivo, ex vivo, in vitro, in silico.",
+  "Nude mice = mutasi Foxn1 (tanpa bulu & tanpa timus → defisiensi sel T). Transgenic mouse = penyisipan gen asing. Knockout = mematikan gen. SCID = tanpa sel B & T."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal langsung di sini: **#199 & #200** (mencit mutasi gen ***Foxn1*** sehingga tidak berbulu, tidak memiliki timus, dan defisiensi limfosit T → ***Nude mice***) dan **#201** (teknik menyisipkan gen asing ke dalam genom mencit → ***Transgenic mouse***)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Model mencit genetik utama dalam patologi eksperimental (slide 7–12 + ⚠️ Nude mice dari soal #199–#200 / Robbins)",
+   "kolom": [
+    "Model mencit",
+    "Modifikasi genetik & ciri utama",
+    "Kegunaan penelitian"
+   ],
+   "baris": [
+    [
+     "***Nude mice*** (⚠️ soal #199–#200)",
+     "**Mutasi gen *Foxn1*** → **tidak berbulu** dan **tidak memiliki kelenjar timus** → **defisiensi sel limfosit T**",
+     "Xenograft tumor manusia tanpa penolakan imun sel T"
+    ],
+    [
+     "***SCID mice***",
+     "Mutasi gen *Prkdc* → defisiensi **sel B dan sel T** berat",
+     "Studi xenograft tumor manusia & terapi antibodi/imun"
+    ],
+    [
+     "***Transgenic mouse***",
+     "**Menyisipkan gen asing (transgen)** ke dalam genom mencit (mis. mikroinjeksi pronukleus/ES cells)",
+     "Mempelajari fungsi gen berlebih (*overexpression*) & pemodelan penyakit"
+    ],
+    [
+     "***Knockout mouse***",
+     "**Menghapus / menonaktifkan gen tertentu** dari genom mencit",
+     "Mempelajari hilangnya fungsi gen (*loss-of-function*)"
+    ],
+    [
+     "***Inbred strain*** (mis. A/J, NZO/HILtJ)",
+     "Perkawinan sedarah ≥20 generasi → identik secara genetik",
+     "Mengurangi variasi genetik (mis. A/J rentan adenoma paru; NZO rentan obesitas/DM)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan genetik utama antara transgenic mouse dan knockout mouse?",
+   "jawab": "Transgenic mouse menyisipkan gen asing tambahan ke dalam genom mencit, sedangkan knockout mouse menonaktifkan/menghapus gen tertentu dari genom mencit."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Gen yang bermutasi pada Nude mice dan dampaknya",
+   "belakang": "Mutasi gen Foxn1 → tidak berbulu dan tidak memiliki kelenjar timus (defisiensi limfosit T)."
+  }
+ ],
+ "istilah": [
+  "nude-mice",
+  "transgenic-mouse"
+ ],
+ "tautan": [
+  "genetic-pediatric",
+  "immune-system"
+ ],
+ "perluDicek": [
+  "Isi bagian ini dibaca secara visual dari slide gambar K10 (layout 2up); detail gen Foxn1 pada Nude mice (soal #199–#200) dipertegas dari soal tabulasi/Robbins."
+ ],
+ "visual": [
+  {
+   "id": "exp-model",
+   "tipe": "spec",
+   "file": "content/visual/exp-model.json"
+  }
+ ]
+}

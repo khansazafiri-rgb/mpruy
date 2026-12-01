@@ -1,0 +1,50 @@
+{
+ "id": "tuba-falopi",
+ "judul": "Tuba falopi: salpingitis (PID) dan kehamilan ektopik",
+ "slides": [
+  25,
+  26,
+  27,
+  28
+ ],
+ "soal": [
+  366,
+  367
+ ],
+ "pemicu": "Mengapa infeksi saluran genital bawah yang tidak tuntas bisa meninggalkan jaringan parut di tuba falopi dan memicu kehamilan di luar rahim yang mengancam nyawa?",
+ "dariNol": "**Tuba falopi** menyalurkan sel telur dari ovarium ke rahim dengan bantuan sel epitel bersilia. Dua kelainan terpentingnya saling berkaitan erat: **salpingitis** (radang tuba) merusak silia dan menyumbat tuba, yang lalu menjadi faktor risiko utama **kehamilan ektopik**.",
+ "standar": "- **Salpingitis (slide 26)**: tersering akibat infeksi asendens dari saluran genital bawah sebagai bagian dari **PID (*pelvic inflammatory disease*)** — agen: ***Gonorrhoeae*, *Chlamydia*, *Syphilis*, *TBC***. Tuba yang meradang membentuk jaringan parut → sumbatan tuba → dapat berkembang menjadi **abses tubo-ovarium** dan menyebabkan **infertilitas pada 45% kasus**.\n- **Kehamilan ektopik (*Ectopic pregnancy*, slide 27)**: implantasi ovum yang telah dibuahi **di luar kavum uteri**, **90%–97% terjadi di tuba falopi (tersering *pars ampullaris*)**.\n  - **Faktor risiko utama**: **riwayat PID / salpingitis dan perlengketan tuba**, gangguan motilitas silia (merokok, penyalahgunaan zat), dan **endometriosis** (slide 28).\n  - **Bahaya klinis**: janin/plasenta tumbuh di dinding tuba yang tipis → nyeri perut bawah hebat → bila **ruptur (kehamilan ektopik terganggu / KET)** memicu **perdarahan intraabdomen masif, pingsan, takikardia, hipotensi/syok, dan bercak perdarahan vagina** yang mengancam nyawa!\n{{img:s26}}\n{{img:s27}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Salpingitis (PID: Gonorrhoeae, Chlamydia, TBC) → parut & sumbatan tuba → abses tubo-ovarium, 45% infertilitas, dan faktor risiko utama kehamilan ektopik.",
+  "Kehamilan ektopik: 90–97% di pars ampullaris tuba; ruptur → nyeri perut bawah hebat + syok (hipotensi, takikardia, pingsan) + bercak darah."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal klinis langsung di sini: **#366** (wanita 30 thn mendadak pingsan, takikardia, TD 90/50 mmHg, nyeri kram hebat perut kanan bawah, bercak perdarahan vagina → **Ruptur kehamilan ektopik tuba / KET**) dan **#367** (faktor risiko paling erat dengan kehamilan ektopik tuba → **Riwayat PID / salpingitis dan perlengketan tuba**)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Di segmen tuba falopi mana kehamilan ektopik paling sering terjadi?",
+   "jawab": "Di pars ampullaris tuba falopi (90%–97% terjadi di tuba)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Faktor risiko utama kehamilan ektopik tuba",
+   "belakang": "Riwayat penyakit radang panggul (PID / salpingitis) dan perlengketan tuba."
+  }
+ ],
+ "istilah": [
+  "kehamilan-ektopik"
+ ],
+ "tautan": [
+  "inflammation",
+  "hemodynamic#syok"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

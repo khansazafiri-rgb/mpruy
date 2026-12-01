@@ -1,0 +1,793 @@
+{
+ "bab": "inflammation",
+ "judul": "Inflammation",
+ "jumlah": 35,
+ "soal": [
+  {
+   "id": "inflammation-037",
+   "bab": "inflammation",
+   "nomorAsli": 37,
+   "subtopik": "leukosit",
+   "stem": "Gambaran karakteristik yang sesuai dengan proses radang akut adalah...",
+   "opsi": {
+    "A": "Gejala lokal dan sistemik tidak mencolok",
+    "B": "Jejas pada jaringan selalu bersifat progresif dan berat",
+    "C": "Infiltrat sel radang utamanya adalah neutrofil",
+    "D": "Terjadi fibrosis jaringan yang luas dan berat",
+    "E": "Radang berkembang lambat dalam beberapa minggu"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Radang akut memiliki onset cepat (menit hingga jam), gejala lokal dan sistemik mencolok, serta didominasi infiltrat sel leukosit polimorfonuklear (neutrofil).",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#leukosit"
+  },
+  {
+   "id": "inflammation-038",
+   "bab": "inflammation",
+   "nomorAsli": 38,
+   "subtopik": "leukosit",
+   "stem": "Jenis sel leukosit yang paling dominan ditemukan pada reaksi radang akut (6-24 jam pertama) adalah...",
+   "opsi": {
+    "A": "Neutrofil",
+    "B": "Makrofag",
+    "C": "Sel NK",
+    "D": "Limfosit T",
+    "E": "Limfosit B"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Neutrofil merupakan leukosit pertama dan paling dominan bermigrasi ke lokasi radang akut pada 6–24 jam pertama karena jumlahnya melimpah di darah dan respons cepat terhadap kemokin.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#leukosit"
+  },
+  {
+   "id": "inflammation-039",
+   "bab": "inflammation",
+   "nomorAsli": 39,
+   "subtopik": "kronik",
+   "stem": "Xeno (35 tahun) mengalami sesak napas yang sudah berlangsung selama 1 bulan. Karakteristik yang paling sesuai dengan proses peradangan kronik adalah...",
+   "opsi": {
+    "A": "Onset radang berlangsung sangat cepat dalam hitungan menit",
+    "B": "Akumulasi dominan leukosit polimorfonuklear (PMN)",
+    "C": "Manifestasi lokal dan sistemik selalu sangat menonjol",
+    "D": "Dominasi infiltrat sel makrofag, limfosit, dan sel plasma",
+    "E": "Ditandai eksklusif oleh ekstravasasi cairan transudat"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Peradangan kronik berlangsung lama (minggu hingga bulan) dan secara histopatologi ditandai dominasi infiltrat sel mononuklear berupa makrofag, limfosit, dan sel plasma disertai kerusakan serta perbaikan jaringan.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#kronik"
+  },
+  {
+   "id": "inflammation-040",
+   "bab": "inflammation",
+   "nomorAsli": 40,
+   "subtopik": "tanda-kardinal",
+   "stem": "Rubor (kemerahan) sebagai salah satu tanda kardinal pada radang akut disebabkan oleh...",
+   "opsi": {
+    "A": "Vasokonstriksi pembuluh darah",
+    "B": "Stasis aliran darah akibat vasodilatasi",
+    "C": "Ikatan yang kuat antara sel radang dan sel endotel",
+    "D": "Pelebaran pembuluh limfe",
+    "E": "Deposisi cairan plasma dan protein di interstisium"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Tanda kardinal rubor (kemerahan) pada radang akut timbul akibat vasodilatasi arteriol yang meningkatkan aliran darah lokal diikuti stasis aliran darah di mikrovaskular.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#tanda-kardinal"
+  },
+  {
+   "id": "inflammation-041",
+   "bab": "inflammation",
+   "nomorAsli": 41,
+   "subtopik": "tanda-kardinal",
+   "stem": "Zizi (9 tahun) mengalami demam dan nyeri telan. Pada pemeriksaan fisik ditemukan faring dan tonsil kemerahan disertai sariawan di mukosa bukal kanan. Kemerahan pada tonsil tersebut disebabkan oleh...",
+   "opsi": {
+    "A": "Vasodilatasi pembuluh darah lokal",
+    "B": "Perpindahan leukosit ke luar pembuluh darah",
+    "C": "Produksi eksudat purulen",
+    "D": "Proliferasi sel fibroblas",
+    "E": "Akumulasi sel radang PMN"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Kemerahan (rubor) pada tonsil dan faring yang meradang akut disebabkan oleh vasodilatasi pembuluh darah lokal yang meningkatkan volume darah di jaringan tersebut.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#tanda-kardinal"
+  },
+  {
+   "id": "inflammation-042",
+   "bab": "inflammation",
+   "nomorAsli": 42,
+   "subtopik": "tanda-kardinal",
+   "stem": "Nava terkena cipratan minyak panas pada tangannya saat memasak. Pemeriksaan fisik menunjukkan kulit kemerahan dan melepuh berisi cairan jernih. Penyebab kulit menjadi kemerahan adalah...",
+   "opsi": {
+    "A": "Peningkatan permeabilitas pembuluh darah semata",
+    "B": "Vasokonstriksi arteriol lokal",
+    "C": "Vasodilatasi pembuluh darah",
+    "D": "Inflamasi serosa",
+    "E": "Inflamasi fibrinosa"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Paparan panas memicu pelepasan mediator inflamasi seperti histamin yang menyebabkan vasodilatasi pembuluh darah lokal, menimbulkan warna kemerahan (eritema/rubor) pada kulit.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#tanda-kardinal"
+  },
+  {
+   "id": "inflammation-043",
+   "bab": "inflammation",
+   "nomorAsli": 43,
+   "subtopik": "tanda-kardinal",
+   "stem": "Zizi (10 tahun) jatuh saat bersepeda sehingga mengalami luka pada lutut disertai bengkak, kulit kemerahan, dan nyeri. Kulit kemerahan pada kasus tersebut disebabkan oleh...",
+   "opsi": {
+    "A": "Akumulasi eritrosit ekstravaskular",
+    "B": "Ekstravasasi dan deposisi cairan plasma serta protein",
+    "C": "Histamin yang menginduksi vasodilatasi pembuluh darah",
+    "D": "Kebocoran pembuluh darah karena sel endotel mengalami nekrosis",
+    "E": "Peran molekul adhesi E-selectin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Pada fase awal radang akut pascatrauma, pelepasan histamin dari sel mast menginduksi vasodilatasi arteriol lokal sehingga meningkatkan aliran darah dan menyebabkan kulit tampak kemerahan.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#tanda-kardinal"
+  },
+  {
+   "id": "inflammation-044",
+   "bab": "inflammation",
+   "nomorAsli": 44,
+   "subtopik": "tanda-kardinal",
+   "stem": "Zizi (10 tahun) jatuh saat bersepeda sehingga mengalami luka pada lutut disertai bengkak, kulit kemerahan, dan nyeri. Pembengkakan (tumor) pada lutut Zizi disebabkan oleh...",
+   "opsi": {
+    "A": "Bertambahnya sel lemak di tempat jejas",
+    "B": "Akumulasi cairan transudat ekstravaskular",
+    "C": "Vasokonstriksi arteriol lokal",
+    "D": "Ekstravasasi dan deposisi cairan plasma serta protein",
+    "E": "Peningkatan tekanan onkotik intravaskular"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Pembengkakan (tumor) pada radang akut terjadi akibat peningkatan permeabilitas vaskular yang menyebabkan ekstravasasi dan penumpukan cairan plasma kaya protein (eksudat) di ruang interstisial.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#tanda-kardinal"
+  },
+  {
+   "id": "inflammation-045",
+   "bab": "inflammation",
+   "nomorAsli": 45,
+   "subtopik": "tanda-kardinal",
+   "stem": "Mekanisme vaskular utama yang paling cepat berperan menimbulkan peningkatan permeabilitas pembuluh darah pada radang akut adalah...",
+   "opsi": {
+    "A": "Vasokonstriksi arteriol",
+    "B": "Hilangnya proses transitosis",
+    "C": "Peningkatan tekanan hidrostatik sistemik",
+    "D": "Proliferasi sel endotel",
+    "E": "Retraksi sel endotel"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Retraksi sel endotel venula akibat mediator seperti histamin dan bradikinin merupakan mekanisme paling cepat (immediate transient response) yang memperlebar celah antar-endotel dan meningkatkan permeabilitas vaskular.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#tanda-kardinal"
+  },
+  {
+   "id": "inflammation-046",
+   "bab": "inflammation",
+   "nomorAsli": 46,
+   "subtopik": "leukosit",
+   "stem": "Molekul adhesi yang berperan utama dalam proses rolling leukosit pada permukaan endotel saat peradangan akut adalah...",
+   "opsi": {
+    "A": "Leukotrien",
+    "B": "Selectin",
+    "C": "CD31 (PECAM-1)",
+    "D": "Lipopolisakarida",
+    "E": "Peptidoglikan"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Selectin (E-selectin, P-selectin, dan L-selectin) memerantarai ikatan lemah dan sementara antara leukosit dan endotel sehingga memicu proses rolling leukosit sepanjang dinding pembuluh darah.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#leukosit"
+  },
+  {
+   "id": "inflammation-047",
+   "bab": "inflammation",
+   "nomorAsli": 47,
+   "subtopik": "leukosit",
+   "stem": "Molekul adhesi yang berperan mengikat kuat (firm adhesion) leukosit ke permukaan sel endotel saat proses ekstravasasi adalah...",
+   "opsi": {
+    "A": "E-selectin",
+    "B": "Integrin",
+    "C": "Leukotrien B4",
+    "D": "Histamin",
+    "E": "Bradikinin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Integrin pada permukaan leukosit yang diaktivasi kemokin berikatan erat dengan ligan endotel (ICAM-1 dan VCAM-1) untuk menghasilkan firm adhesion sebelum leukosit bermigrasi.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#leukosit"
+  },
+  {
+   "id": "inflammation-048",
+   "bab": "inflammation",
+   "nomorAsli": 48,
+   "subtopik": "leukosit",
+   "stem": "Proses migrasi leukosit menembus dinding pembuluh darah melalui celah di antara sel-sel endotel disebut...",
+   "opsi": {
+    "A": "Diapedesis (transmigrasi)",
+    "B": "Emigrasi",
+    "C": "Marginasi",
+    "D": "Kemotaksis",
+    "E": "Engulfment"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Diapedesis (transmigrasi) adalah proses migrasi aktif leukosit menembus dinding pembuluh darah melalui celah antar-sel endotel dengan bantuan molekul adhesi seperti PECAM-1 (CD31).",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#leukosit",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "inflammation-049",
+   "bab": "inflammation",
+   "nomorAsli": 49,
+   "subtopik": "fagositosis",
+   "stem": "Pada proses keradangan terjadi aktivasi leukosit di lokasi jejas. Salah satu manfaat utama dari aktivasi leukosit tersebut dalam membunuh mikroba adalah...",
+   "opsi": {
+    "A": "Netralisasi asam lambung",
+    "B": "Normalisasi tonus vaskular",
+    "C": "Menghasilkan reactive oxygen species (ROS)",
+    "D": "Menghentikan migrasi makrofag",
+    "E": "Menghambat pelepasan enzim lisosom"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Aktivasi leukosit di lokasi infeksi memicu respiratory burst melalui enzim NADPH oksidase yang menghasilkan reactive oxygen species (ROS) untuk membunuh mikroba yang difagositosis.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#fagositosis"
+  },
+  {
+   "id": "inflammation-050",
+   "bab": "inflammation",
+   "nomorAsli": 50,
+   "subtopik": "mediator",
+   "stem": "Histamin merupakan mediator kimiawi penting pada tahap awal keradangan akut yang dilepaskan dari...",
+   "opsi": {
+    "A": "Protein plasma",
+    "B": "Sel hepatosit hati",
+    "C": "Granula sel mast (mast cell granule)",
+    "D": "Protein kaskade koagulasi",
+    "E": "Sistem kinin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Histamin merupakan amina vasoaktif yang disimpan dalam bentuk siap pakai di dalam granula sel mast (serta basofil dan trombosit) dan segera dilepaskan saat degranulasi pada radang akut.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#mediator"
+  },
+  {
+   "id": "inflammation-051",
+   "bab": "inflammation",
+   "nomorAsli": 51,
+   "subtopik": "mediator",
+   "stem": "Zizi disengat lebah sehingga kulitnya membengkak, kemerahan, dan terasa gatal. Sel mast merupakan sel kunci yang mengalami degranulasi dan melepaskan mediator utama berupa...",
+   "opsi": {
+    "A": "Histamin",
+    "B": "Platelet-activating factor (PAF)",
+    "C": "Prostasiklin (PGI2)",
+    "D": "Leukotrien B4 (LTB4)",
+    "E": "Interferon gamma"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Sengatan lebah memicu degranulasi sel mast yang melepaskan histamin sebagai mediator utama penyebab vasodilatasi (kemerahan), peningkatan permeabilitas (bengkak), dan stimulasi ujung saraf (gatal).",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#mediator"
+  },
+  {
+   "id": "inflammation-052",
+   "bab": "inflammation",
+   "nomorAsli": 52,
+   "subtopik": "sistemik",
+   "stem": "Zizi (9 tahun) diantar orang tuanya ke rumah sakit karena demam dan nyeri telan sejak semalam. Demam yang terjadi pada Zizi secara langsung dipicu oleh peningkatan produksi mediator di hipotalamus berupa...",
+   "opsi": {
+    "A": "Serotonin",
+    "B": "Prostaglandin (PGE2)",
+    "C": "Fibrinogen",
+    "D": "Histamin",
+    "E": "L-selectin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Sitokin pirogenik (IL-1, TNF) merangsang sintesis prostaglandin E2 (PGE2) di endotel vaskular hipotalamus yang menaikkan titik patokan suhu tubuh sehingga timbul demam.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#sistemik",
+   "qc": {
+    "cueing": true
+   }
+  },
+  {
+   "id": "inflammation-053",
+   "bab": "inflammation",
+   "nomorAsli": 53,
+   "subtopik": "mediator",
+   "stem": "Mediator inflamasi turunan asam arakidonat yang merupakan agen kemotaktik poten bagi neutrofil dalam pembentukan pus adalah...",
+   "opsi": {
+    "A": "LTB4",
+    "B": "IL-10",
+    "C": "Histamin",
+    "D": "Prostasiklin",
+    "E": "TGF-beta"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Leukotrien B4 (LTB4) adalah metabolit asam arakidonat jalur lipoksigenase yang berperan sebagai agen kemotaktik dan aktivator sangat poten bagi neutrofil.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#mediator"
+  },
+  {
+   "id": "inflammation-054",
+   "bab": "inflammation",
+   "nomorAsli": 54,
+   "subtopik": "pola-morfologi",
+   "stem": "Pola morfologi radang akut yang ditandai oleh eksudat kental berupa nanah dan debris nekrotik yang kaya neutrofil disebut...",
+   "opsi": {
+    "A": "Inflamasi purulenta (supuratif)",
+    "B": "Inflamasi fibrinosa",
+    "C": "Inflamasi serosa",
+    "D": "Inflamasi granulomatosa",
+    "E": "Inflamasi ulseratif"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Inflamasi purulenta (supuratif) ditandai produksi eksudat kental berupa pus (nanah) yang tersusun atas neutrofil dalam jumlah besar, sel nekrotik yang mencair, dan cairan edema.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#pola-morfologi"
+  },
+  {
+   "id": "inflammation-055",
+   "bab": "inflammation",
+   "nomorAsli": 55,
+   "subtopik": "hasil-akut",
+   "stem": "Xeno mengalami infeksi kulit bakterial yang memicu terbentuknya kumpulan pus lokal berbatas tegas di dalam jaringan. Outcome inflamasi akut yang paling mungkin terjadi adalah...",
+   "opsi": {
+    "A": "Abses",
+    "B": "Resolusi sempurna",
+    "C": "Inflamasi fibrinosa",
+    "D": "Efusi serosa",
+    "E": "Granuloma kaseosa"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Abses adalah kumpulan pus terlokalisasi berbatas tegas di dalam jaringan akibat infeksi bakteri piogenik yang memicu nekrosis liquefaktif dan akumulasi neutrofil masif.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#hasil-akut"
+  },
+  {
+   "id": "inflammation-056",
+   "bab": "inflammation",
+   "nomorAsli": 56,
+   "subtopik": "pola-morfologi",
+   "stem": "Nava (47 tahun) mengalami peradangan berupa abses pada regio gluteus. Penyebab tersering dari pola radang tersebut adalah...",
+   "opsi": {
+    "A": "Infeksi Mycobacterium",
+    "B": "Infeksi virus",
+    "C": "Infeksi fungi",
+    "D": "Infeksi bakteri piogenik",
+    "E": "Infeksi parasit"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Pembentukan abses paling sering disebabkan oleh infeksi bakteri piogenik (seperti Staphylococcus aureus) yang secara kuat menarik neutrofil dan memicu supurasi lokal.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#pola-morfologi"
+  },
+  {
+   "id": "inflammation-057",
+   "bab": "inflammation",
+   "nomorAsli": 57,
+   "subtopik": "pola-morfologi",
+   "stem": "Zizi (bayi baru lahir) mengalami perikarditis fibrinosa akibat infeksi bakterial dengan gambaran makroskopis khas 'bread and butter appearance'. Karakteristik inflamasi tersebut disebabkan oleh...",
+   "opsi": {
+    "A": "Infiltrasi masif sel eosinofil",
+    "B": "Proliferasi cepat sel fibroblas",
+    "C": "Penumpukan cairan transudat rendah protein",
+    "D": "Eksudat protein plasma terutama deposisi fibrin",
+    "E": "Nekrosis kaseosa pada lapisan epikardium"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Perikarditis fibrinosa dengan gambaran 'bread and butter' terjadi akibat peningkatan permeabilitas vaskular hebat yang meloloskan fibrinogen plasma sehingga terdeposisi sebagai eksudat fibrin di permukaan epikardium.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#pola-morfologi"
+  },
+  {
+   "id": "inflammation-058",
+   "bab": "inflammation",
+   "nomorAsli": 58,
+   "subtopik": "sistemik",
+   "stem": "Protein fase akut yang mampu berikatan langsung dengan dinding sel mikroba dan berperan sebagai opsonin adalah...",
+   "opsi": {
+    "A": "Hepcidin",
+    "B": "C-reactive protein (CRP)",
+    "C": "Pirogen eksogen",
+    "D": "Kolagen",
+    "E": "Fibrinogen"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "C-reactive protein (CRP) adalah protein fase akut produksi hati yang berikatan langsung dengan komponen dinding sel mikroba dan bekerja sebagai opsonin untuk mempermudah fagositosis.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#sistemik"
+  },
+  {
+   "id": "inflammation-059",
+   "bab": "inflammation",
+   "nomorAsli": 59,
+   "subtopik": "sistemik",
+   "stem": "Pernyataan berikut yang TIDAK BENAR mengenai C-reactive protein (CRP) adalah...",
+   "opsi": {
+    "A": "Dihasilkan oleh sel hepar",
+    "B": "Sintesisnya diinduksi oleh sitokin seperti IL-6 dan TNF-alfa",
+    "C": "Sintesisnya dihambat oleh interferon gamma",
+    "D": "Berfungsi mengikat komponen dinding mikroba dan membantu opsonisasi",
+    "E": "Kadarnya meningkat akibat infeksi bakteri, virus, dan peradangan"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "CRP diproduksi hepatosit atas induksi IL-6 dan TNF-alfa, berfungsi sebagai opsonin, serta meningkat pada infeksi/radang; sintesisnya tidak dihambat oleh interferon gamma.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#sistemik"
+  },
+  {
+   "id": "inflammation-060",
+   "bab": "inflammation",
+   "nomorAsli": 60,
+   "subtopik": "sistemik",
+   "stem": "Zizi (bayi, 6 bulan) mengalami kaki kemerahan, bengkak, bernanah, demam, dan rewel akibat infeksi Staphylococcus aureus disertai peningkatan C-reactive protein (CRP). Pernyataan yang tepat mengenai CRP adalah...",
+   "opsi": {
+    "A": "Menyebabkan pembentukan rouleaux pada eritrosit",
+    "B": "Distimulasi secara langsung oleh eritrosit",
+    "C": "Protein plasma yang hanya dihasilkan pada radang kronik",
+    "D": "Dihasilkan oleh sel hepatosit di hati",
+    "E": "Merupakan pirogen eksogen utama"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "C-reactive protein (CRP) adalah protein fase akut yang disintesis oleh sel hepatosit di hati sebagai respons terhadap sitokin inflamasi (terutama IL-6), bukan penyebab rouleaux seperti fibrinogen.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#sistemik"
+  },
+  {
+   "id": "inflammation-061",
+   "bab": "inflammation",
+   "nomorAsli": 61,
+   "subtopik": "definisi",
+   "stem": "Nava (20 tahun) datang ke dokter dengan keluhan panas badan, batuk berdahak, dan nyeri telan. Dokter menyatakan Nava menderita peradangan akut saluran pernapasan atas. Proses yang terjadi pada Nava tersebut pada hakikatnya merupakan...",
+   "opsi": {
+    "A": "Masuknya mikroorganisme patogen ke dalam host",
+    "B": "Penyembuhan dengan pembentukan jaringan parut",
+    "C": "Respon perlindungan tubuh terhadap jejas",
+    "D": "Pembentukan jaringan granulasi di tempat jejas",
+    "E": "Akumulasi cairan ekstraseluler berkadar protein rendah"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Inflamasi akut pada hakikatnya merupakan respons protektif tubuh yang bertujuan mengerahkan leukosit dan protein plasma ke lokasi jejas untuk mengeliminasi penyebab cedera dan memulai perbaikan.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#definisi"
+  },
+  {
+   "id": "inflammation-062",
+   "bab": "inflammation",
+   "nomorAsli": 62,
+   "subtopik": "leukosit",
+   "stem": "Nava (20 tahun) menderita peradangan akut pada saluran pernapasan atas dengan keluhan demam, batuk, dan nyeri telan. Jenis sel yang berperan dominan dalam proses radang tersebut adalah...",
+   "opsi": {
+    "A": "Neutrofil",
+    "B": "Makrofag",
+    "C": "Trombosit",
+    "D": "Monosit",
+    "E": "Eritrosit"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Neutrofil adalah jenis sel leukosit yang paling dominan berperan pada tahap awal proses peradangan akut saluran pernapasan atas.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#leukosit"
+  },
+  {
+   "id": "inflammation-063",
+   "bab": "inflammation",
+   "nomorAsli": 63,
+   "subtopik": "leukosit",
+   "stem": "Nava (20 tahun) menderita peradangan akut saluran pernapasan atas. Karakteristik histopatologi yang paling sesuai pada proses tersebut adalah...",
+   "opsi": {
+    "A": "Infiltrasi sel radang limfosit serta makrofag",
+    "B": "Proses radang dengan makrofag teraktivasi menyerupai sel epitel",
+    "C": "Eksudat protein plasma dengan dominan sel radang neutrofil",
+    "D": "Proses radang disertai fibrosis jaringan yang luas",
+    "E": "Peradangan kronik disertai proliferasi pembuluh darah baru"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Gambaran histopatologi khas radang akut adalah ekstravasasi cairan eksudat kaya protein plasma disertai dominasi infiltrat sel radang neutrofil (PMN).",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#leukosit"
+  },
+  {
+   "id": "inflammation-064",
+   "bab": "inflammation",
+   "nomorAsli": 64,
+   "subtopik": "granuloma",
+   "stem": "Radang kronik dengan pola khusus yang ditandai agregat makrofag teraktivasi sehingga menyerupai sel epitel disebut...",
+   "opsi": {
+    "A": "Radang granulasi",
+    "B": "Radang granulomatik",
+    "C": "Gangrene",
+    "D": "Radang kronik non-spesifik",
+    "E": "Pseudo-inflamasi"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Radang granulomatik adalah bentuk khusus radang kronik yang ditandai agregasi makrofag teraktivasi yang berubah bentuk menyerupai sel epitel (sel epiteloid), sering disertai sel datia berinti banyak.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#granuloma"
+  },
+  {
+   "id": "inflammation-065",
+   "bab": "inflammation",
+   "nomorAsli": 65,
+   "subtopik": "granuloma",
+   "stem": "Xeno (49 tahun) memiliki riwayat TB paru dan mengalami batuk kronik. Hasil biopsi menunjukkan granuloma dan nekrosis kaseosa. Sel utama penyusun granuloma tersebut adalah...",
+   "opsi": {
+    "A": "Sel mast dan eosinofil",
+    "B": "Sel NK",
+    "C": "Sel neutrofil dan sel plasma",
+    "D": "Sel makrofag yang membentuk sel epiteloid",
+    "E": "Fibrin inaktif dan trombosit"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Komponen seluler utama pembentuk granuloma pada tuberkulosis adalah makrofag teraktivasi yang berdiferensiasi menjadi sel epiteloid serta dapat berfusi membentuk sel datia Langhans.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#granuloma"
+  },
+  {
+   "id": "inflammation-066",
+   "bab": "inflammation",
+   "nomorAsli": 66,
+   "subtopik": "granuloma",
+   "stem": "Xeno mengalami batuk berdarah 2 bulan, foto toraks menunjukkan infiltrat parahiler curiga TB, sputum positif Mycobacterium tuberculosis, dan terdapat pembengkakan KGB leher kanan. Kondisi patologis yang mendasari adalah...",
+   "opsi": {
+    "A": "Radang granulomatik yang merupakan respon imun dimediasi sel T",
+    "B": "Radang granulomatik yang merupakan respon imun dimediasi sel B",
+    "C": "Radang granulomatik yang merupakan respon imun dimediasi sel plasma",
+    "D": "Radang supuratif yang merupakan respon imun dimediasi sel T",
+    "E": "Radang supuratif yang merupakan respon imun dimediasi sel B"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Infeksi Mycobacterium tuberculosis memicu reaksi hipersensitivitas tipe lambat yang dimediasi sel T (Th1) sehingga menghasilkan pola radang kronik granulomatik.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#granuloma"
+  },
+  {
+   "id": "inflammation-067",
+   "bab": "inflammation",
+   "nomorAsli": 67,
+   "subtopik": "granuloma",
+   "stem": "Nava (27 tahun) memiliki benjolan di KGB leher selama 2 bulan dengan hasil histopatologi limfadenitis tuberkulosa. Mekanisme utama yang memicu reaksi radang granulomatosa pada pasien tersebut adalah...",
+   "opsi": {
+    "A": "Leukosit neutrofil bermigrasi masif ke tempat jejas",
+    "B": "Limfosit B teraktivasi menghasilkan IgE",
+    "C": "Limfosit T teraktivasi melepaskan sitokin aktivator makrofag",
+    "D": "Limfosit B bermigrasi membentuk sel epiteloid",
+    "E": "Degranulasi sel mast pada kapsul KGB"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Pada limfadenitis tuberkulosa, limfosit T helper (CD4+ Th1) teraktivasi melepaskan sitokin seperti IFN-gamma yang mengaktifkan makrofag membentuk sel epiteloid dan granuloma.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#granuloma"
+  },
+  {
+   "id": "inflammation-068",
+   "bab": "inflammation",
+   "nomorAsli": 68,
+   "subtopik": "mediator",
+   "stem": "Mediator komplemen yang berperan sebagai Macrophage Chemotactic Factor pada pembentukan granuloma penderita tuberkulosis adalah...",
+   "opsi": {
+    "A": "IL-6",
+    "B": "IL-4",
+    "C": "C2a",
+    "D": "C4a",
+    "E": "C5a"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Fragmen komplemen C5a merupakan kemoatraktan poten (macrophage dan neutrophil chemotactic factor) yang merekrut monosit/makrofag ke lokasi radang dan pembentukan granuloma.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#mediator"
+  },
+  {
+   "id": "inflammation-069",
+   "bab": "inflammation",
+   "nomorAsli": 69,
+   "subtopik": "kronik",
+   "stem": "Zizi (10 tahun) bermain hoki lalu terjatuh sehingga alis kanannya robek. Fungsi utama sel makrofag yang tiba di lokasi luka dalam 24-48 jam adalah...",
+   "opsi": {
+    "A": "Fagositosis debris seluler dan mikroba",
+    "B": "Sintesis antibodi IgM lokal",
+    "C": "Pelepasan histamin untuk vasokonstriksi",
+    "D": "Pembentukan ikatan silang kolagen tipe I",
+    "E": "Aktivasi langsung kaskade koagulasi intrinsik"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Makrofag yang tiba di lokasi luka pada 24–48 jam berperan utama memfagositosis debris seluler, jaringan nekrotik, dan mikroba, serta menyekresikan faktor pertumbuhan untuk perbaikan jaringan.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#kronik"
+  },
+  {
+   "id": "inflammation-070",
+   "bab": "inflammation",
+   "nomorAsli": 70,
+   "subtopik": "granuloma",
+   "stem": "Nava pascaoperasi menemukan benjolan kecil berbatas tegas tepat di sisi bekas jahitan operasinya. Pembentukan granuloma pada kondisi tersebut paling sering disebabkan oleh...",
+   "opsi": {
+    "A": "Infeksi bakteri piogenik akut",
+    "B": "Reaksi terhadap benda asing (benang jahit)",
+    "C": "Infeksi virus laten",
+    "D": "Proses metaplasia skuamosa",
+    "E": "Transformasi keganasan dini"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Benjolan kecil berbatas tegas tepat di bekas jahitan pascaoperasi umumnya merupakan granuloma benda asing (foreign body granuloma) akibat reaksi makrofag terhadap material benang jahit.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#granuloma"
+  },
+  {
+   "id": "inflammation-071",
+   "bab": "inflammation",
+   "nomorAsli": 71,
+   "subtopik": "pola-morfologi",
+   "stem": "[Soal Gambar] Xeno (70 tahun) menderita diabetes mellitus dan memiliki ulkus kronis pada kakinya. Komponen seluler inflamasi yang paling banyak ditemukan pada dasar luka ulkus kronis tersebut adalah...",
+   "opsi": {
+    "A": "Neutrofil pada permukaan disertai limfosit dan makrofag di dasar luka",
+    "B": "Dominasi sel basofil dan sel mast",
+    "C": "Lapisan sel epitel skuamosa yang utuh",
+    "D": "Sel hepatosit dan sel Kupffer",
+    "E": "Agregat trombosit tanpa leukosit"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "pembahasan": {
+    "benar": "Pada ulkus kronis (seperti ulkus diabetikum), permukaan luka mengalami inflamasi akut dengan infiltrat neutrofil dan debris nekrotik, sedangkan dasar luka didominasi limfosit, makrofag, dan fibrosis.",
+    "opsi": {}
+   },
+   "tautanBagian": "inflammation#pola-morfologi",
+   "catatanGambar": "Soal bertanda [Soal Gambar] tetapi gambarnya tidak ada di file sumber.",
+   "qc": {
+    "cueing": true
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 35,
+  "meragukan": 0,
+  "tanpaGambar": 1,
+  "cueing": 3
+ }
+}

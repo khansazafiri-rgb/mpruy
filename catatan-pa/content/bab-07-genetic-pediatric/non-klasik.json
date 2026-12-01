@@ -1,0 +1,86 @@
+{
+ "id": "non-klasik",
+ "judul": "Gen tunggal pewarisan non-klasik",
+ "slides": [
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "soal": [
+  113,
+  115
+ ],
+ "pemicu": "Penyakit yang menular dari ayah tidak sama dengan yang dari ibu, padahal DNA-nya sama. Siapa yang ‘menandai’ gennya?",
+ "dariNol": "",
+ "standar": "{{tabel:0}}\n{{img:s35}}\n{{img:s39}}\n{{img:s40}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Non-klasik: triplet repeat, mitokondria (ibu), imprinting (ayah vs ibu).",
+  "Prader-Willi (ayah), Angelman (ibu): del(15)(q11.2q13)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Fragile X**: ayah karier (normal transmitting male) × ibu normal → **semua anak perempuan menjadi karier**. **IGF-2** secara normal diekspresikan dari alel ayah, alel ibu dibungkam = **genomic imprinting** (hilangnya imprinting → sindrom Beckwith-Wiedemann; lihat bagian Wilms)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Tiga kelompok (slide 33-42)",
+   "kolom": [
+    "Kelompok",
+    "Mekanisme",
+    "Contoh"
+   ],
+   "baris": [
+    [
+     "**Triplet repeat**",
+     "Pengulangan **3 nukleotida** memanjang → fungsi gen berubah (diagnosis: PCR dan Southern blot, analisis panjang amplikon)",
+     "**Fragile X** (juga penyakit Huntington, distrofi miotonik)"
+    ],
+    [
+     "**Gen mitokondria**",
+     "Diturunkan lewat ibu",
+     "**Leber hereditary optic neuropathy (LHON)**"
+    ],
+    [
+     "**Genomic imprinting**",
+     "Satu alel orang tua **dibungkam (metilasi)**",
+     "**Prader-Willi** (delesi kromosom 15 asal **ayah**), **Angelman** (asal **ibu**); keduanya delesi del(15)(q11.2q13)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa Prader-Willi dan Angelman berbeda padahal delesinya sama?",
+   "jawab": "Imprinting: delesi pada alel asal ayah → Prader-Willi, pada alel asal ibu → Angelman."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Genomic imprinting",
+   "belakang": "Pembungkaman (metilasi) alel dari salah satu orang tua"
+  },
+  {
+   "depan": "Penyakit mitokondria diwariskan dari",
+   "belakang": "Ibu"
+  }
+ ],
+ "istilah": [
+  "imprinting"
+ ],
+ "tautan": [
+  "hemodynamic",
+  "genetic-pediatric#wilms"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

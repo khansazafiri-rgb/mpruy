@@ -1,0 +1,35 @@
+{
+ "id": "br-risiko",
+ "jenis": "banding",
+ "judul": "Faktor risiko kanker payudara: mana yang termasuk?",
+ "caption": "Pola soal: ‘faktor risiko KECUALI’ → diabetes mellitus.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini dan Robbins Basic Pathology",
+ "luarBab": "Usia, riwayat keluarga/BRCA, dan obesitas dari Robbins.",
+ "cek": [
+  "menarke",
+  "menopause",
+  "nulipara",
+  "diabetes"
+ ],
+ "baris": [
+  "Contoh"
+ ],
+ "panel": [
+  {
+   "judul": "Meningkatkan risiko",
+   "nada": "bad",
+   "nilai": [
+    "Menarke dini, menopause terlambat, nulipara atau tidak pernah menyusui, obesitas pascamenopause, usia lanjut, riwayat keluarga"
+   ]
+  },
+  {
+   "judul": "Bukan faktor risiko",
+   "nada": "good",
+   "nilai": [
+    "Diabetes mellitus, mastitis akut, fibroadenoma sederhana, menarke terlambat, menopause dini"
+   ]
+  }
+ ]
+}
