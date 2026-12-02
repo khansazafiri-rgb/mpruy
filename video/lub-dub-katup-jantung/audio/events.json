@@ -1,0 +1,372 @@
+{
+ "durasi_edu": 91.1,
+ "potong_narasi": 89.48,
+ "skalar_normalisasi": 1.4207,
+ "catatan": "Bunyi S1/S2 = SINTESIS (ilustrasi audio, bukan rekaman pasien), dibuat dari kode, CC0. Tanpa murmur. Contoh patologi (69,2 - 84,9 dtk) tanpa bunyi jantung.",
+ "peristiwa": [
+  {
+   "t": 0.198,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 0.522,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 0.988,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 1.322,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 1.805,
+   "sfx": "S1 (di bawah narasi, level 0.6)"
+  },
+  {
+   "t": 2.144,
+   "sfx": "S2 (jeda narasi)"
+  },
+  {
+   "t": 2.618,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 2.942,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 3.396,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 3.716,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 4.18,
+   "sfx": "S1 (jeda narasi)"
+  },
+  {
+   "t": 4.515,
+   "sfx": "S2 (di bawah narasi, level 0.6)"
+  },
+  {
+   "t": 5.002,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 5.343,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 5.817,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 6.142,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 6.6,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 6.85,
+   "sfx": "lensa-ke-jantung"
+  },
+  {
+   "t": 6.923,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 7.391,
+   "sfx": "S1 (jeda narasi)"
+  },
+  {
+   "t": 7.726,
+   "sfx": "S2 (jeda narasi)"
+  },
+  {
+   "t": 7.85,
+   "sfx": "percepat-ke-lambat"
+  },
+  {
+   "t": 8.15,
+   "sfx": "judul"
+  },
+  {
+   "t": 14.18,
+   "sfx": "judul"
+  },
+  {
+   "t": 18.42,
+   "sfx": "judul"
+  },
+  {
+   "t": 21.52,
+   "sfx": "judul"
+  },
+  {
+   "t": 25.1,
+   "sfx": "S1 (jeda narasi)"
+  },
+  {
+   "t": 33.16,
+   "sfx": "judul"
+  },
+  {
+   "t": 40.88,
+   "sfx": "judul"
+  },
+  {
+   "t": 44.3,
+   "sfx": "judul"
+  },
+  {
+   "t": 49.45,
+   "sfx": "S2 (jeda narasi)"
+  },
+  {
+   "t": 52.7,
+   "sfx": "judul"
+  },
+  {
+   "t": 54.4,
+   "sfx": "S1 (jeda narasi)"
+  },
+  {
+   "t": 54.726,
+   "sfx": "S2 (jeda narasi)"
+  },
+  {
+   "t": 55.191,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 55.521,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 55.997,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 56.334,
+   "sfx": "S2 (di bawah narasi, level 0.6)"
+  },
+  {
+   "t": 56.813,
+   "sfx": "S1 (jeda narasi)"
+  },
+  {
+   "t": 57.145,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 57.61,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 57.932,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 58.389,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 58.713,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 59.183,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 59.52,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 60.005,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 60.345,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 60.82,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 61.146,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 61.603,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 61.923,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 62.382,
+   "sfx": "S1 (jeda narasi)"
+  },
+  {
+   "t": 62.71,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 63.189,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 63.529,
+   "sfx": "S2 (jeda narasi)"
+  },
+  {
+   "t": 64.013,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 64.348,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 64.815,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 65.137,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 65.595,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 65.918,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 66.385,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 66.719,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 67.199,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 67.535,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 68.01,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 68.338,
+   "sfx": "S2 (di bawah narasi, level 0.6)"
+  },
+  {
+   "t": 68.803,
+   "sfx": "S1 (jeda narasi)"
+  },
+  {
+   "t": 69.13,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 70.75,
+   "sfx": "judul"
+  },
+  {
+   "t": 73.4,
+   "sfx": "judul"
+  },
+  {
+   "t": 76.65,
+   "sfx": "judul"
+  },
+  {
+   "t": 79.98,
+   "sfx": "judul"
+  },
+  {
+   "t": 84.2,
+   "sfx": "lensa-ke-raka"
+  },
+  {
+   "t": 84.97,
+   "sfx": "S1 (jeda narasi)"
+  },
+  {
+   "t": 85.294,
+   "sfx": "S2 (di bawah narasi, level 0.6)"
+  },
+  {
+   "t": 85.759,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 86.091,
+   "sfx": "S2 (jeda narasi)"
+  },
+  {
+   "t": 86.574,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 86.913,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 87.387,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 87.71,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 88.164,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 88.485,
+   "sfx": "S2 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 88.954,
+   "sfx": "S1 (di bawah narasi, level 0.3)"
+  },
+  {
+   "t": 89.292,
+   "sfx": "S2 (jeda narasi)"
+  },
+  {
+   "t": 89.777,
+   "sfx": "S1 (jeda narasi)"
+  },
+  {
+   "t": 90.112,
+   "sfx": "S2 (jeda narasi)"
+  },
+  {
+   "t": 90.579,
+   "sfx": "S1 (jeda narasi)"
+  },
+  {
+   "t": 90.903,
+   "sfx": "S2 (jeda narasi)"
+  }
+ ]
+}

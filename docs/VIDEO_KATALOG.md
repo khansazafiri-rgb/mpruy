@@ -2,7 +2,7 @@
 
 Daftar ini mencatat **proyek dengan MP4 di repo**, bukan status publikasi di Instagram/TikTok. Judul diambil dari README proyek; jika belum ada, dipakai nama folder. Jalankan `python3 scripts/video/update_catalog.py` setelah menambah video. CI menolak perubahan yang membuat katalog tertinggal.
 
-Total: **44 video**.
+Total: **45 video**.
 
 | Jenis | Judul | Folder sumber |
 | --- | --- | --- |
@@ -38,6 +38,7 @@ Total: **44 video**.
 | Edukasi | [Kenapa memar berubah warna?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/kenapa-memar-berubah-warna) | `video/kenapa-memar-berubah-warna` |
 | Edukasi | [Kenapa test pack bisa menunjukkan dua garis?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/test-pack-dua-garis) | `video/test-pack-dua-garis` |
 | Edukasi | [Kenapa waktu menekan inhaler penting?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/inhaler-waktu-tarikan) | `video/inhaler-waktu-tarikan` |
+| Edukasi | [Lub-dub: S1, S2, dan bising jantung](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/lub-dub-katup-jantung) | `video/lub-dub-katup-jantung` |
 | Edukasi | [MEDCOEL — Farmakodinamik parasetamol untuk nyeri kepala](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/parasetamol-nyeri-kepala) | `video/parasetamol-nyeri-kepala` |
 | Edukasi | [MEDCOEL — Mengapa gambar CT dan MRI berbeda?](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/ct-mri-perbedaan-citra) | `video/ct-mri-perbedaan-citra` |
 | Edukasi | [Mekanisme tubuh berkeringat](https://github.com/khansazafiri-rgb/mpruy/tree/claude/focused-wozniak-1ayrxa/video/mekanisme-keringat) | `video/mekanisme-keringat` |
