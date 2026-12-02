@@ -32,9 +32,9 @@ export function PraktikumList() {
       <header className="page-head">
         <Link to={PA_BASE} className="pa-back"><ArrowLeft size={16} aria-hidden /> Patologi Anatomi</Link>
         <h1 className="page-title mt-2">Praktikum</h1>
-        <p className="page-lead mt-2">Kenali lesi dari tampilannya: pelajari tiap lesi, lalu uji dirimu di Spot Test.</p>
+        
       </header>
-      <MascotTip mascot="nilo" mood="think" size={72}>Pilih satu praktikum. Di dalamnya ada kartu tiap lesi dengan foto makroskopis dan mikroskopis, plus Spot Test.</MascotTip>
+      <MascotTip mascot="nilo" mood="think" size={72}>Pilih satu praktikum.</MascotTip>
       <ol className="pa-chap-grid">
         {data.praktikum.map((m) => (
           <li key={m.id}>
@@ -217,7 +217,7 @@ export function PraktikumModul() {
       </header>
       {mode === 'belajar' ? (
         <>
-          <MascotTip mascot="kori" mood="think" size={72}>Semua lesi langsung terbuka di bawah. Ketuk tab <b>Makroskopis</b> atau <b>Mikroskopis</b> pada tiap lesi untuk melihat fotonya, lalu uji dirimu di <b>Spot Test</b>.</MascotTip>
+          <MascotTip mascot="kori" mood="think" size={72}>Ketuk tab <b>Makroskopis</b> atau <b>Mikroskopis</b> untuk melihat foto, lalu coba <b>Spot Test</b>.</MascotTip>
           <section className="card p-5" aria-label="Pengantar"><Rich text={data.pengantar} /></section>
           <nav className="pa-lesi-jump" aria-label="Lompat ke lesi">
             <p className="label">Lompat ke lesi</p>

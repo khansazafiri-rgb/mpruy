@@ -20,7 +20,7 @@ export function FlashcardList() {
       <header className="page-head">
         <Link to={S.base} className="pa-back"><ArrowLeft size={16} aria-hidden /> {S.nama}</Link>
         <h1 className="page-title mt-2">Flashcard</h1>
-        <p className="page-lead mt-2">{bab.reduce((n, b) => n + b.jumlahKartu, 0)} kartu dari {bab.length} bab. Balik kartu, tandai hafal, dan kartu yang belum hafal muncul lagi.</p>
+        <p className="page-lead mt-2">{bab.reduce((n, b) => n + b.jumlahKartu, 0)} kartu dari {bab.length} bab.</p>
       </header>
       <ol className="pa-chap-grid">
         {bab.map((b) => {

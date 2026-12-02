@@ -79,37 +79,50 @@ function readLocalProgress(key) {
 
 export function ProgressProvider({ subject = SUBJECTS.pa, children }) {
   const { mk, storeKey: PROG_KEY } = subject;
+  const DIRTY = `${PROG_KEY}.dirty`; // ada perubahan lokal yang belum terkirim ke server
   const [data, setData] = useState(() => readLocalProgress(PROG_KEY));
   const [synced, setSynced] = useState('loading'); // loading | ok | offline
   const timer = useRef(null);
   const latest = useRef(data);
   latest.current = data;
 
+  const send = useCallback(() => {
+    clearTimeout(timer.current); timer.current = null;
+    return api(`catatan/${mk}/progres`, { method: 'PUT', body: latest.current })
+      .then(() => { try { localStorage.removeItem(DIRTY); } catch { /* abaikan */ } setSynced('ok'); })
+      .catch(() => setSynced('offline'));
+  }, [mk, DIRTY]);
+
   useEffect(() => {
     let live = true;
     api(`catatan/${mk}/progres`).then((s) => {
       if (!live) return;
-      // gabungkan: penanda dari server + penanda lokal yang belum sempat terkirim
-      const local = readLocalProgress(PROG_KEY);
-      const merged = { ...s };
-      ['paham', 'kartu', 'salah', 'jawab'].forEach((k) => { merged[k] = { ...s[k], ...local[k] }; });
-      latest.current = merged;
-      setData(merged);
+      let dirty = false;
+      try { dirty = localStorage.getItem(DIRTY) === '1'; } catch { /* abaikan */ }
+      // Server yang benar, kecuali perangkat ini punya perubahan yang belum terkirim: itu yang terbaru (termasuk "ulangi soal").
+      // Dengan begitu salinan lokal lama tidak menghidupkan lagi jawaban yang sudah di-reset dari perangkat lain.
+      const next = dirty ? readLocalProgress(PROG_KEY) : s;
+      latest.current = next;
+      setData(next);
       setSynced('ok');
+      if (dirty) send();
+      else writeLocal(PROG_KEY, JSON.stringify(s));
     }).catch(() => { if (live) setSynced('offline'); });
-    return () => { live = false; clearTimeout(timer.current); };
-  }, [mk, PROG_KEY]);
+    return () => {
+      live = false;
+      if (timer.current) send(); // keluar dari halaman sebelum 0,9 dtk: kirim sekarang, jangan dibuang
+    };
+  }, [mk, PROG_KEY, DIRTY, send]);
 
   const update = useCallback((fn) => {
     const next = fn(latest.current);
     latest.current = next;
     setData(next);
     writeLocal(PROG_KEY, JSON.stringify(next));
+    writeLocal(DIRTY, '1');
     clearTimeout(timer.current);
-    timer.current = setTimeout(() => {
-      api(`catatan/${mk}/progres`, { method: 'PUT', body: latest.current }).then(() => setSynced('ok')).catch(() => setSynced('offline'));
-    }, 900);
-  }, [mk, PROG_KEY]);
+    timer.current = setTimeout(send, 900);
+  }, [PROG_KEY, DIRTY, send]);
 
   const api2 = useMemo(() => ({
     data,
@@ -127,7 +140,13 @@ export function ProgressProvider({ subject = SUBJECTS.pa, children }) {
       if (correct) delete salah[id]; else salah[id] = 1;
       return { ...p, jawab: { ...p.jawab, [id]: letter }, salah };
     }),
-    resetAnswer: (id) => update((p) => { const jawab = { ...p.jawab }; delete jawab[id]; return { ...p, jawab }; }),
+    resetAnswer: (id) => update((p) => { const jawab = { ...p.jawab }; const salah = { ...p.salah }; delete jawab[id]; delete salah[id]; return { ...p, jawab, salah }; }),
+    // "Ulangi dari awal": hapus jawaban dan penanda salah untuk sekumpulan soal sekaligus
+    resetAnswers: (ids) => update((p) => {
+      const jawab = { ...p.jawab }; const salah = { ...p.salah };
+      ids.forEach((id) => { delete jawab[id]; delete salah[id]; });
+      return { ...p, jawab, salah };
+    }),
     isPaham: (bab, part) => !!data.paham[`${bab}#${part}`],
     countPaham: (bab) => Object.keys(data.paham).filter((k) => k.startsWith(`${bab}#`)).length,
   }), [data, synced, update]);

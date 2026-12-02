@@ -5,10 +5,10 @@
 .pa-root { --pa-sticky: 64px; min-width: 0; }
 .pa-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 20px; }
 .pa-bar { justify-content: flex-start; gap: 4px; }
-.pa-bar-l { font-size: 13px; font-weight: 600; color: rgb(var(--ink-muted)); min-height: 44px; display: inline-flex; align-items: center; }
+.pa-bar-l { font-size: 14px; font-weight: 700; color: rgb(var(--ink-muted)); min-height: 44px; display: inline-flex; align-items: center; }
 .pa-bar-l:hover { color: rgb(var(--brand)); }
 .pa-bar-sep { color: rgb(var(--ink-muted)); opacity: .6; }
-.pa-bar-t { font-size: 13px; font-weight: 600; color: rgb(var(--ink-muted)); min-height: 44px; display: inline-flex; align-items: center; }
+.pa-bar-t { font-size: 14px; font-weight: 700; color: rgb(var(--ink-muted)); min-height: 44px; display: inline-flex; align-items: center; }
 .pa-bar-t:hover { color: rgb(var(--brand)); }
 
 /* ---- Semantik nada: merah/hijau/kuning/biru dipetakan ke token MEDCOEL ---- */
@@ -39,8 +39,9 @@
 
 /* ---- Halaman bab ---- */
 .pa-chapter { display: grid; gap: 20px; min-width: 0; }
-.pa-back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 14px; font-weight: 600; color: rgb(var(--ink-muted)); }
-.pa-back:hover { color: rgb(var(--brand)); }
+.pa-back { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px 8px 12px; border-radius: 999px; border: 1.5px solid rgb(var(--line)); background: rgb(var(--surface)); color: rgb(var(--ink)); font-size: 15px; font-weight: 700; box-shadow: 0 2px 0 rgb(var(--line)); cursor: pointer; transition: border-color 120ms, background-color 120ms, transform 120ms; }
+.pa-back:hover { border-color: rgb(var(--brand)); background: rgb(var(--brand-soft) / .5); color: rgb(var(--brand-dark)); transform: translateY(-1px); }
+.pa-back:active { transform: translateY(1px); box-shadow: none; }
 .pa-chap-meta { display: flex; align-items: center; gap: 12px; margin-top: 18px; }
 .pa-depth { margin-top: 14px; max-width: 26rem; display: grid; gap: 6px; }
 .pa-depth .segmented-item { min-height: 44px; }
@@ -421,3 +422,24 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pa-qc p { margin: 0; }
 .pa-qc p + p { margin-top: 4px; }
 .pa-viz-note { margin: 8px 0 0; font-size: 13px; line-height: 1.5; }
+
+/* Beranda: ubin pilihan belajar (ikon besar + nama + hitungan) */
+.pa-modes.is-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (min-width: 900px) { .pa-modes.is-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.pa-modes.is-tiles .pa-mode { flex-direction: column; justify-content: center; text-align: center; gap: 6px; padding: 18px 12px; min-height: 124px; }
+.pa-modes.is-tiles .pa-mode-ic { width: 52px; height: 52px; border-radius: 16px; margin-bottom: 4px; }
+.pa-modes.is-tiles .pa-mode b { font-size: 17px; }
+.pa-modes.is-tiles .pa-mode small { font-size: 13px; font-weight: 600; }
+/* Latihan soal: pilihan awal singkat */
+.pa-start-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 900px) { .pa-start-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.pa-start { flex-direction: column; justify-content: center; text-align: center; gap: 8px; min-height: 116px; padding: 16px 10px; }
+.pa-start .meta { font-weight: 600; }
+.pa-start.is-primary { grid-column: 1 / -1; flex-direction: row; justify-content: center; text-align: left; min-height: 84px; gap: 14px; }
+@media (min-width: 900px) { .pa-start.is-primary { grid-column: auto; flex-direction: column; text-align: center; min-height: 116px; } }
+.pa-start.is-reset { border-style: dashed; }
+.pa-start.is-reset .pa-start-ic { background: rgb(var(--coral-soft)); color: rgb(var(--coral)); }
+.pa-reset { justify-self: start; min-height: 44px; }
+/* Kembali ke soal (dari halaman bab) */
+.pa-return { position: sticky; top: calc(var(--pa-sticky) + 8px); z-index: 30; display: flex; justify-content: flex-start; margin: 0 0 14px; pointer-events: none; }
+.pa-return .btn-primary { pointer-events: auto; min-height: 48px; padding-inline: 18px; font-weight: 800; box-shadow: 0 8px 22px -8px rgb(var(--brand-dark) / .55); }

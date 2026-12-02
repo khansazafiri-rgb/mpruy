@@ -40,3 +40,10 @@ npm run dev --prefix apps/web   # http://127.0.0.1:3000, lalu masuk dengan akun 
 - `npm test --prefix apps/pocketbase`: logika akses/path/progres + keutuhan paket data (gambar, token, visual, soal, praktikum).
 - `npm run test:catatan-pa --prefix apps/pocketbase`: HTTP ke PocketBase lokal (akses 401/403/200 di semua endpoint, path gambar, progres).
 - `npm test --prefix apps/web`: pengurai markdown/token/glosarium (`paMarkup.test.mjs`), logika Latihan soal (`paSoal.test.mjs`), dan pencarian (`paSearch.test.mjs`).
+
+## Latihan soal: ulangi dan kembali (berlaku untuk PA dan PK)
+- Layar awal hanya pilihan pendek: Semua soal, Lanjutkan, Yang salah, Ulangi dari awal, atau pilih bab.
+- **Ulangi dari awal** (dengan konfirmasi) menghapus jawaban dan penanda salah satu cakupan: semua bab dari layar awal, atau bab/bagian yang sedang dikerjakan. Per soal ada **Kerjakan ulang**.
+- **Lihat bagian terkait** membuka bab dengan tombol **Kembali ke soal N** (mengambang di atas halaman bab); soal yang sama dibuka lagi lewat `?soal=<id>`, walau filter Belum/Salah aktif.
+- Progres: salinan lokal hanya dipakai bila ada perubahan yang belum terkirim (penanda `.dirty`); selain itu server yang benar. Dengan begitu hasil reset tidak hidup lagi dari salinan lama, dan perubahan tidak hilang bila halaman ditutup sebelum 0,9 dtk.
+- Screenshot: `docs/catatan-latsol/`.
