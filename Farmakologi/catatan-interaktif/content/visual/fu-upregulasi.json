@@ -1,0 +1,41 @@
+{
+ "id": "fu-upregulasi",
+ "jenis": "alur",
+ "judul": "Mengapa beta-blocker tidak boleh dihentikan mendadak?",
+ "caption": "Pemakaian antagonis jangka panjang membuat tubuh menambah reseptor (up-regulation). Saat antagonis hilang, reseptor berlebih dirangsang katekolamin.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "up-regulation",
+  "takiaritmia"
+ ],
+ "langkah": [
+  {
+   "t": "Atenolol dipakai lama",
+   "d": "Reseptor beta terus diblok.",
+   "nada": "info"
+  },
+  {
+   "t": "Sel menambah jumlah reseptor beta (up-regulation)",
+   "d": "Kompensasi terhadap blokade yang berkepanjangan.",
+   "nada": "warn"
+  },
+  {
+   "t": "Obat dihentikan mendadak",
+   "d": "Blokade hilang, reseptor yang sudah banyak terpapar epinefrin/norepinefrin.",
+   "nada": "warn"
+  },
+  {
+   "t": "Takiaritmia hebat (rebound)",
+   "d": "Respons berlebihan: nadi cepat, aritmia, bahkan serangan angina.",
+   "nada": "bad"
+  },
+  {
+   "t": "Cegah: turunkan dosis bertahap (tapering)",
+   "d": "Beri waktu reseptor kembali normal.",
+   "nada": "good"
+  }
+ ]
+}

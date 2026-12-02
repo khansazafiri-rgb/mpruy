@@ -1,0 +1,100 @@
+{
+ "id": "antihipertensi-lain",
+ "judul": "Simpatolitik, vasodilator, CCB, dan obat sistem RAS",
+ "slides": [
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60
+ ],
+ "soal": [
+  29,
+  34,
+  35,
+  36,
+  37,
+  38,
+  40,
+  41,
+  85,
+  86
+ ],
+ "pemicu": "Mengapa vasodilator kuat seperti minoxidil selalu memicu takikardia refleks dan retensi garam-air, serta mengapa alfa-bloker harus dimulai pada malam hari?",
+ "dariNol": "Selain diuretik, antihipertensi menurunkan tekanan darah melalui empat jalur utama (slide 25–60): **simpatolitik** (β-blocker, α2-agonis sentral, α1-blocker), **vasodilator langsung**, **Calcium Channel Blocker (CCB)**, dan **penghambat sistem Renin-Angiotensin (RAS)**.",
+ "standar": "\n### Simpatolitik: β-Blocker, α2-Agonis Sentral, & α1-Blocker (slide 25–37, 39–42)\n- **β-Blocker (slide 25–37):** Menurunkan curah jantung (blokade β1 jantung) dan **menghambat sekresi/sintesis renin** di sel jukstaglomerular ginjal (blokade β1 ginjal — contoh klasik: **Propranolol**, soal #86).\n  - *Non-selektif (β1 + β2):* **Propranolol** (lipofilik tinggi, tembus SSP), nadolol, timolol. Waspada bronkospasme pada asma/PPOK dan menutupi gejala hipoglikemia pada DM.\n  - *Kardioselektif (β1):* Metoprolol, atenolol, bisoprolol, esmolol (IV kerja sangat singkat).\n  - *Dengan Intrinsic Sympathomimetic Activity (ISA):* Acebutolol, pindolol, penbutolol.\n  - *Kombinasi α + β blocker:* **Labetalol** (aman pada kehamilan), carvedilol.\n- **α2-Agonis Sentral (slide 39–40):** Menurunkan aliran simpatis dari SSP. **Methyldopa** adalah obat pilihan pada **hipertensi gestasional** (ES khas: sedasi, anemia hemolitik dengan uji Coombs positif). **Clonidine** berisiko **rebound hypertension** bila dihentikan mendadak.\n- **α1-Blocker (slide 41–42):** **Prazosin, Doxazosin, Terazosin**. Vasodilatasi arteri + vena serta relaksasi otot polos prostat (bermanfaat untuk hipertensi + BPH). Efek samping khas: **hipotensi postural/ortostatik (first-dose syncope)** dan sakit kepala (soal #38, #40) — mulai dosis awal pada malam hari sebelum tidur.\n\n### Vasodilator Langsung & Respons Kompensasi (slide 38, 43–48)\n{{img:s38}}\n\n- **Respons kompensasi vasodilator (slide 38, 44):** Penurunan resistensi vaskular sistemik → ↓ tekanan arteri → (1) **menurunkan ekskresi natrium (Na⁺) ginjal** (soal #85) → retensi garam & air; (2) refleks baroreseptor → ↑ aliran simpatis → **takikardia refleks**, ↑ kontraktilitas, ↑ renin. Karena itu vasodilator kuat dikombinasikan dengan β-blocker + diuretik.\n- **Hydralazine (slide 45):** Vasodilator arteriol langsung; metabolisme via **asetilasi** hepatik; aman pada kehamilan. Efek samping: **drug-induced SLE** (pada *slow acetylator*), takikardia refleks, neuritis perifer (cegah dengan piridoksin/vit B6).\n- **Minoxidil (slide 46):** Pembuka kanal K⁺ (*K⁺ channel opener*) → hiperpolarisasi otot polos vaskular (lebih poten daripada hydralazine). Efek samping utama: **takikardia refleks, retensi garam & air berat** (soal #41), serta **hipertrikosis** (dipakai topikal untuk alopesia).\n- **Sodium Nitroprusside (slide 47–48):** Donor NO IV untuk **emergensi hipertensi** (dilatasi arteri & vena). Toksisitas: **keracunan sianida** dan tiosianat pada infus dosis tinggi/lama.\n\n### Calcium Channel Blocker (CCB) & Obat Sistem RAS (slide 49–60)\n- **CCB (slide 49–51):** Memblokade kanal Ca²⁺ tipe-L pada otot polos vaskular dan/atau jantung.\n  - *Non-dihidropiridin:* **Verapamil** (efek kardiak paling kuat: ↓ HR, ↓ konduksi AV, ↑ kadar digoksin; efek samping paling sering: **konstipasi**, soal #34), **Diltiazem** (efek vaskular & kardiak seimbang).\n  - *Dihidropiridin:* **Nifedipine**, **Amlodipine** (t½ panjang), felodipine, nicardipine. Dominan vasodilatasi perifer → edema perifer, *flushing*, hiperplasia gingiva, **konstipasi** (soal #35), serta takikardia refleks (terutama nifedipine kerja cepat). **Peringatan Nifedipine:** menyebabkan **penurunan tekanan darah yang besar dan mendadak**, sehingga harus hati-hati pada hipertensi ringan (soal #36–37).\n- **ACE Inhibitor (slide 52–56):** *Captopril, Enalapril, Lisinopril, Ramipril*. Menghambat konversi Angiotensin I → II dan degradasi bradikinin. Efek samping: **batuk kering** (akumulasi bradikinin), **angioedema**, hiperkalemia, hipotensi. **KI:** kehamilan (teratogenik), stenosis arteri renalis bilateral.\n- **ARB (slide 57–58):** *Losartan, Valsartan, Candesartan, Irbesartan*. Blokade reseptor AT1 selektif → **tidak menyebabkan batuk kering**; tetap **KI pada kehamilan**. **Losartan** memiliki efek urikosurik khas (**meningkatkan ekskresi asam urat**, soal #29).\n- **Direct Renin Inhibitor (slide 59):** *Aliskiren* (langsung menghambat renin; KI kehamilan).\n- **Hipertensi Kehamilan (slide 60):** Pilihan aman: **Methyldopa**, **Labetalol**, **Hydralazine**; hindari ACEi, ARB, dan diuretik rutin.\n\n{{kotak:0}}\n- **Soal #29** (ARB yang meningkatkan ekskresi asam urat): **Losartan**.\n- **Soal #34 & #35** (efek samping CCB Verapamil & Nifedipine): **Konstipasi**.\n- **Soal #36 & #37** (alasan Nifedipine hati-hati pada hipertensi ringan): **Menyebabkan penurunan tekanan darah yang besar**.\n- **Soal #38 & #40** (efek samping khas α1-blocker / Doksazosin): **Hipotensi postural / ortostatik**.\n- **Soal #41** (efek samping utama Minoxidil): **Takikardia refleks serta retensi garam dan air**.\n- **Soal #85** (respons kompensasi ginjal terhadap vasodilator): **Menurunkan ekskresi sodium (natrium)**.\n- **Soal #86** (mekanisme Propranolol pada sistem RAS): **Menghambat sintesis/sekresi renin**.\n{{kotak:1}}\n{{viz:cvs-pilih}}\n",
+ "ringkas": [
+  "**Propranolol** menghambat **sekresi renin**; **α1-blocker (doxazosin/prazosin)** memicu **hipotensi postural** dosis pertama.",
+  "**Vasodilator** memicu **↓ ekskresi Na⁺ ginjal** & refleks simpatis; **Minoxidil** = takikardia refleks + retensi garam/air + hipertrikosis.",
+  "**Verapamil & Nifedipine** → **konstipasi**; **Nifedipine** hati-hati pada HTN ringan (penurunan TD besar); **Losartan** meningkatkan ekskresi asam urat."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal antihipertensi non-diuretik (10 soal):"
+  },
+  {
+   "jenis": "dicek",
+   "isi": "⚠️ dibaca dari gambar (hal 25–60, kuliah AKRP Antihypertensive Drugs berupa slide gambar). Catatan: (1) Slide hal 60 mencantumkan *nifedipine* sekaligus di kolom \"Severe HT\" dan \"Not recommended (teratogenic)\" — secara klinis nifedipine oral kerja panjang dipakai pada hipertensi kehamilan sedangkan sublingual kerja cepat dihindari; (2) Efek urikosurik *losartan* (soal #29) berasal dari farmakologi buku teks yang melengkapi slide ARB hal 57–58."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa minoxidil hampir selalu harus dikombinasikan dengan β-blocker dan loop diuretic?",
+   "jawab": "Karena vasodilatasi kuat minoxidil memicu takikardia refleks (diredam oleh β-blocker) serta retensi garam dan air berat (diatasi oleh loop diuretic)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "ARB yang juga meningkatkan ekskresi asam urat (efek urikosurik)",
+   "belakang": "Losartan"
+  },
+  {
+   "depan": "Efek samping khas dosis pertama Prazosin dan Doxazosin",
+   "belakang": "Hipotensi postural / ortostatik (first-dose syncope)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "cvs-pilih",
+   "tipe": "spec",
+   "file": "content/visual/cvs-pilih.json"
+  }
+ ]
+}

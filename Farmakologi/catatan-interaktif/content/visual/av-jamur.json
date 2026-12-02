@@ -1,0 +1,52 @@
+{
+ "id": "av-jamur",
+ "jenis": "zona",
+ "judul": "Sasaran antijamur: membran, ergosterol, dinding sel, DNA",
+ "caption": "Ketuk tiap sasaran. Amfoterisin B + flusitosin bersinergi; ketokonazol berisiko gangguan hormon dan interaksi obat.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Sasaran obat dari farmakologi baku.",
+ "cek": [
+  "amphotericin",
+  "terbinafine",
+  "ergosterol"
+ ],
+ "zona": [
+  {
+   "t": "Membran: ergosterol",
+   "sub": "Amfoterisin B · nistatin",
+   "nada": "bad",
+   "butir": [
+    "Berikatan dengan ergosterol, membuat lubang → isi sel bocor.",
+    "Amfoterisin B IV: hipomagnesemia/hipokalemia (nefrotoksik); nistatin topikal."
+   ]
+  },
+  {
+   "t": "Sintesis ergosterol",
+   "sub": "Azol · terbinafin",
+   "nada": "warn",
+   "butir": [
+    "Azol (ketokonazol, flukonazol, itrakonazol, vorikonazol): menghambat CYP51; terbinafin: menghambat skualen epoksidase.",
+    "Terbinafin oral: onikomikosis. Ketokonazol: inhibitor CYP, hormon."
+   ]
+  },
+  {
+   "t": "Dinding sel",
+   "sub": "Ekinokandin (mikafungin, kaspofungin)",
+   "nada": "info",
+   "butir": [
+    "Menghambat sintesis β-glukan; IV; aktif terhadap Candida dan Aspergillus."
+   ]
+  },
+  {
+   "t": "DNA / mitosis",
+   "sub": "Flusitosin · griseofulvin",
+   "nada": "good",
+   "butir": [
+    "Flusitosin: mengganggu sintesis DNA (sinergis dengan amfoterisin B).",
+    "Griseofulvin oral: tinea kapitis (gray patch)."
+   ]
+  }
+ ]
+}

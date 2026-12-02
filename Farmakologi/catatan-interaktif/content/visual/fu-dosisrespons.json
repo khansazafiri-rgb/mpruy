@@ -1,0 +1,16 @@
+{
+ "id": "fu-dosisrespons",
+ "jenis": "simulasi",
+ "judul": "Potensi vs efikasi: dua hal yang sering tertukar",
+ "caption": "Geser EC50 untuk menggeser kurva ke kiri/kanan (potensi). Turunkan Emax untuk membuat agonis parsial. Aktifkan antagonis untuk melihat dua jenisnya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "potensi",
+  "efikasi",
+  "agonis parsial"
+ ],
+ "model": "dosisrespons"
+}

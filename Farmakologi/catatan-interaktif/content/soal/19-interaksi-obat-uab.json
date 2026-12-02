@@ -1,0 +1,669 @@
+{
+ "bab": "interaksi-obat-uab",
+ "ujian": "UAB",
+ "judul": "Interaksi Obat (UAB)",
+ "jumlah": 20,
+ "soal": [
+  {
+   "id": "interaksi-obat-uab-001",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 1,
+   "kodeSkimming": "S1",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp-dan-teofilin",
+   "stem": "Pak Umar 40 thn pergi ke dokter kulit karena infeksi jamur, oleh dokter kulit diberi tablet Ketoconazole 2x sehari selama seminggu. 5 hari kemudian karena asmanya kambuh dia diinjeksi aminophylin scr i.v., setengah jam kemudian dia mengalami takiaritmia yg hebat. Hal ini disebabkan karena?",
+   "opsi": {
+    "A": "Aminophylin menyebabkan hipersensitifitas pd otot jantung",
+    "B": "Pergeseran ikatan antara Aminophylin dengan albumin oleh Ketoconazole",
+    "C": "Ketoconazole menghambat sekresi tubulus dari Aminophylin",
+    "D": "Ketoconazole menghambat metabolisme Aminophylin di hepar",
+    "E": "Ketoconazole merupakan inhibitor enzym Fosfodiesterase"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ketoconazole menghambat metabolisme Aminophylin di hepar",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#interaksi-metabolisme-cyp-dan-teofilin",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-002",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 2,
+   "kodeSkimming": "S2",
+   "tipe": "1234",
+   "subtopik": "interaksi-metabolisme-cyp-dan-teofilin",
+   "stem": "Laki-laki 50 tahun dibawa ke IRD karena mengalami kejang yang disertai hipotensi dan sinus takikardia. Pasien diketahui mengkonsumsi obat Theophylline dan Ciprofloxacine. Penatalaksanaan yang tepat: (1) Propanolol (2) Charcoal (3) Phenobarbital (4) Hemodialisis",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#interaksi-metabolisme-cyp-dan-teofilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-003",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 3,
+   "kodeSkimming": "S3",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-19",
+   "stem": "Terapi obat tradisional barengan sama obat modern disebut..",
+   "opsi": {
+    "A": "Terapi suportif",
+    "B": "Terapi cardinal",
+    "C": "Terapi komplementer",
+    "D": "Terapi aditif",
+    "E": "Terapi adjuvant"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Terapi komplementer",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#soal-lintas-bab-19",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-004",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 4,
+   "kodeSkimming": "S4",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-19",
+   "stem": "Obat sudah teruji standar dan keamanan",
+   "opsi": {
+    "A": "Fitofarmaka"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Fitofarmaka",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#soal-lintas-bab-19",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Hanya satu opsi tercatat (fitofarmaka); definisi sesuai: obat tradisional yang telah lolos uji keamanan dan khasiat standar.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Hanya satu opsi tercatat (fitofarmaka); definisi sesuai: obat tradisional yang telah lolos uji keamanan dan khasiat standar."
+  },
+  {
+   "id": "interaksi-obat-uab-006",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 6,
+   "kodeSkimming": "S6",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-19",
+   "stem": "Perempuan 35 tahun, mendadak lumpuh otot wajah kanan, nyeri telinga, kesemutan pada mulut, distorsi dan lateralisasi otot wajah tersenyum. Tekanan darah normal. Obat kombinasiyg diberikan:",
+   "opsi": {
+    "A": "Prednisone dan Acyclovir",
+    "B": "Dexamethasone dan Cetirizine",
+    "C": "Dexamethasone dan Interferon gamma",
+    "D": "Prednison dan Aldesleukin",
+    "E": "Dexamethasone dan Diphenhydramine"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Prednisone dan Acyclovir",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#soal-lintas-bab-19",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-007",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 7,
+   "kodeSkimming": "S7",
+   "tipe": "1234",
+   "subtopik": "interaksi-warfarin-aspirin-dan-digoksin",
+   "stem": "Yang benar tentang interaksi obat (1) Aspirin dan propanolol mengurangi efek antihipertensi Propanolol (2) Aspirin dan Corticosteroid menaikkan efek antiinflamasi dan risiko perdarahan gaster (3) Aspirin dan Thiazide, mengurangi efek antihipertensi Thiazide (4) Aspirin dan Warfarin mengurangi efek antikoagulan Warfarin",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#interaksi-warfarin-aspirin-dan-digoksin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-008",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 8,
+   "kodeSkimming": "S8",
+   "tipe": "1234",
+   "subtopik": "interaksi-warfarin-aspirin-dan-digoksin",
+   "stem": "Obat dibawah ini yg dikombinasikan dengan digoxin akan meningkatkan kadar digoxin (1) Quinidine : inhibitor (2) Itracinazole : inhibitor (3) Atorvastatin :kurang tau maaf ya (4) Rifampin, menurunkan karena merupakan inducer potent",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#interaksi-warfarin-aspirin-dan-digoksin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-009",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 9,
+   "kodeSkimming": "S9",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-19",
+   "stem": "Wanita 36 tahun mengalami paralisis mendadak otot wajah di sebelah kanan, sakit telinga dan mulut geli. Pemfis: distorsi dan lateralisasi otot wajah ketika diminta tersenyum. BP normal. Tx...",
+   "opsi": {
+    "A": "Dexamethasone dan Dipenhydramine",
+    "B": "Dexamethasone dan Diklofenak",
+    "C": "Dexamethasone dan IF gamma",
+    "D": "Prednisone dan Acyclovir",
+    "E": "Prednisone dan Aidesleukin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Prednisone dan Acyclovir",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#soal-lintas-bab-19",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-010",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 10,
+   "kodeSkimming": "S10",
+   "tipe": "1234",
+   "subtopik": "konsep-interaksi-dan-absorpsi",
+   "stem": "Pasien menerima Metoclopramide, Tetrasiklin, Antasid dan Aspirin (1) Antasid menginhibisi absorpsi Tetrasiklin (2) Metoclopramide mempercepat onset absorpsi aspirin turunkan (3) Aspirin dapat merusak mukosa gaster (4) Metoclopramide menaikkan bioavailabilitas Aspirin turunkan",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#konsep-interaksi-dan-absorpsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Pernyataan (4) (metoclopramide menaikkan bioavailabilitas aspirin) lemah: metoclopramide terutama mempercepat absorpsi (onset), bukan menaikkan total bioavailabilitas.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Pernyataan (4) (metoclopramide menaikkan bioavailabilitas aspirin) lemah: metoclopramide terutama mempercepat absorpsi (onset), bukan menaikkan total bioavailabilitas."
+  },
+  {
+   "id": "interaksi-obat-uab-011",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 11,
+   "kodeSkimming": "S11",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-19",
+   "stem": "Pasien 54 thn, dengan TB mengalami acute adrenal insufficiency. Tx?",
+   "opsi": {
+    "A": "Fludrocortisone dan Metyrapone",
+    "B": "Dexamethasone dan Metyrapone",
+    "C": "Cortisol dan fludrocortisone",
+    "D": "Aldosteron dan Fludrocortisone mungkin ini karena perimbangan adanya aldosteron sehingga bisa menggantikan glukokortikoid dan mineralokortikoid",
+    "E": "Triamcinolone dan Dexamethasone"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cortisol dan fludrocortisone",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#soal-lintas-bab-19",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-012",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 12,
+   "kodeSkimming": "S12",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp-dan-teofilin",
+   "stem": "Pak Hasan (60th ) pergi ke dokter kulit karena sakit jamur. Oleh dokter kulit dia diberi tablet Ketoconazole 200mg 2x sehari selama seminggu. Lima hari kemudian karena sakit asthmanya kambuh, dia mendapat injeksi Aminophylline secara intravea. Setengah jam kemudian dia mengalami tachyarrithtmia yang hebat. Hal ini disebabkan",
+   "opsi": {
+    "A": "Ketoconaszole merupakan inhibitor PDE",
+    "B": "Aminophylline menyebabkan hipersensitivitas otot jantung",
+    "C": "Pergeseran ikatan antara Aminophylline dengan albumine oleh Ketoconazole",
+    "D": "Ketoconazole menghambat metabolisme Aminophylline di hepar",
+    "E": "Ketoconazole menghamabt sekresi tubulus dari Aminophylline"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ketoconazole menghambat metabolisme Aminophylline di hepar",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#interaksi-metabolisme-cyp-dan-teofilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-013",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 13,
+   "kodeSkimming": "S13",
+   "tipe": "mcq",
+   "subtopik": "interaksi-warfarin-aspirin-dan-digoksin",
+   "stem": "Obat imunosupresan yang memiliki efek nefrotoksik sehingga tidak boleh dikonsumsi bersamaan dengan aminoglycosides dan amphotericin B adalah",
+   "opsi": {
+    "A": "Tacrolimus",
+    "B": "Cyclosporine",
+    "C": "Azathioprine",
+    "D": "Mycophenolate mofetil",
+    "E": "Rapamycin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Cyclosporine",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#interaksi-warfarin-aspirin-dan-digoksin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Takrolimus (opsi A) juga nefrotoksik dan kontraindikasi dengan aminoglikosida/amfoterisin B; kunci siklosporin adalah contoh klasik.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Takrolimus (opsi A) juga nefrotoksik dan kontraindikasi dengan aminoglikosida/amfoterisin B; kunci siklosporin adalah contoh klasik."
+  },
+  {
+   "id": "interaksi-obat-uab-014",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 14,
+   "kodeSkimming": "S14",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp-dan-teofilin",
+   "stem": "Pak Umar (40 tahun) pergi ke dokter kulit karena infeksi jamur. Oleh dokter kulit dia diberi tablet Ketoconazole 200mg 2 kali sehari selama seminggu. Lima hari kemudian, karena sakit asthmanya kambuh, dia diberi injeksi Aminophylline secara i.v. Setengah jam kemudian dia mengalami tachyarrhytmia yang hebat. Hal ini disebabkan :",
+   "opsi": {
+    "A": "Aminophylline menyebabkan hipersensitisitas otot jantung",
+    "B": "Pergeseran ikatan antara Aminophylline dengan albumin oleh Ketoconazole",
+    "C": "Ketoconazole menghambat sekresi tubulus dari Aminophylline",
+    "D": "Ketoconazole menghambat metabolism Aminophylline di hepar",
+    "E": "Ketoconazole merupakan inhibitor Phosphodiesterase (PDE)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ketoconazole menghambat metabolism Aminophylline di hepar",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#interaksi-metabolisme-cyp-dan-teofilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-015",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 15,
+   "kodeSkimming": "S15",
+   "tipe": "mcq",
+   "subtopik": "konsep-interaksi-dan-absorpsi",
+   "stem": "Seorang wanita, 55 tahun, datang ke praktik anda dengan nyeri perut sejak 2 hari yang lalu. Nyeri dimulai dari perut kemudian menjalar ke pinggang. Pasien juga mengeluhkan demam sejak 2 hari yang lalu. Keluhan mual juga dialami oleh pasien sejak 2 hari yang lalu, yang menyebabkan nafsu makan pasien menurun. Pasien mengeluhkan sering BAK, dan nyeri saat berkemih. Pasien secara rutin mengkonsumsi suplemen kalsium karena memasuki masa menopause. Pada pemeriksaan fisik tekanan darah 120/80, nadi 90 x/menit, RR 20 x/menit, suhu 38,2°C. didapatkan nyeri CVA (costo vertebral angle). Pada pemeriksaan urin lengkap didapatkan leukosituri dan bakteriuri. Diagnosis pielonefritis akut. Dokter meresepkan antibiotic Levofloxacin oral dan paracetamol. Interaksi obat yang mungkin terjadi adalah:",
+   "opsi": {
+    "A": "Levofloxacin mengganggu absorpsi Kalsium",
+    "B": "Kalsium mengganggu absorpsi Levofloxacin",
+    "C": "Parasetamol mengganggu absorpsi Levofloxacin",
+    "D": "Parasetamol mengganggu absorpsi Kalsium",
+    "E": "Kalsium mengganggu absorpsi Paracetamol"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Kalsium mengganggu absorpsi Levofloxacin",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#konsep-interaksi-dan-absorpsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-016",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 16,
+   "kodeSkimming": "S16",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-19",
+   "stem": "Pernyataan yang benar mengenai antidotum pada kasus intoksikasi akut adalah:",
+   "opsi": {
+    "A": "Cyanocobalamin untuk intoksikasi Cyanide",
+    "B": "Naloxone untuk intoksikasi Nalmefene",
+    "C": "Fomepizole untuk intoksikasi Methanol",
+    "D": "Pralidoxime untuk intoksikasi Scopolamine",
+    "E": "Flumazenil untuk intoksikasi Thiopental"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Fomepizole untuk intoksikasi Methanol",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#soal-lintas-bab-19",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-017",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 17,
+   "kodeSkimming": "S17",
+   "tipe": "mcq",
+   "subtopik": "interaksi-warfarin-aspirin-dan-digoksin",
+   "stem": "Seorang pasien yang rutin mengkonsumsi digoksin diberi terapi antibiotik per oral untuk keluhan infeksi gigi. Pernyataan yang benar adalah",
+   "opsi": {
+    "A": "Efektivitas digoksin menurun karena mikrobiota yang menginaktivasi digoksin menurun",
+    "B": "Toksisitas digoksin menurun karena mikrobiota yang mengaktivasi digoksin menurun",
+    "C": "Tidak ada interaksi antara digoksin dan antibiotik yang diberikan",
+    "D": "Toksisitas digoksin meningkat karena mikrobiota yang menginaktivasi digoksin menurun",
+    "E": "Efektivitas digoksin menurun karena mikrobiota yang menginaktivasi digoksin meningkat"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Toksisitas digoksin meningkat karena mikrobiota yang menginaktivasi digoksin menurun",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#interaksi-warfarin-aspirin-dan-digoksin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-018",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 18,
+   "kodeSkimming": "S18",
+   "tipe": "mcq",
+   "subtopik": "konsep-interaksi-dan-absorpsi",
+   "stem": "Salah satu contoh interaksi farmasetikal adalah:",
+   "opsi": {
+    "A": "Phenytoin dan NaCl 0.9%",
+    "B": "Diazepam dan Phenobarbital",
+    "C": "Diazepam dan Propofol",
+    "D": "Phenytoin dan Asam valproat",
+    "E": "Itrakonazole dan Antasida"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Phenytoin dan NaCl 0.9%",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#konsep-interaksi-dan-absorpsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-019",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 19,
+   "kodeSkimming": "S19",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp-dan-teofilin",
+   "stem": "Berikut ini pernyataan yang BENAR terkait intoksikasi akut Theophylline adalah:",
+   "opsi": {
+    "A": "Intoksikasi terjadi akibat metabolit toksik dari Theophylline",
+    "B": "Menimbulkan hipertensi dan bradikardi (hipotensi, takikardi)",
+    "C": "Tidak dapat dilakukan hemodialisis karena volume distribusi yang besar",
+    "D": "Dapat terjadi akibat interaksi Theophylline dengan Erythromycin",
+    "E": "Tidak dapat dlatasi dengan pemberian multiple-dose activated charcoal"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Dapat terjadi akibat interaksi Theophylline dengan Erythromycin",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#interaksi-metabolisme-cyp-dan-teofilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-uab-020",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 20,
+   "kodeSkimming": "S20",
+   "tipe": "1234",
+   "subtopik": "interaksi-metabolisme-cyp-dan-teofilin",
+   "stem": "Interaksi antar obat yang meningkatkan efek samping obat adalah: (1) Azathioprine dan Allopurinol (2) Digoxin dan Erythromycin (3) Simvastatin dan Gemfibrozil (4) Antasida dan Sulfonylurea",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#interaksi-metabolisme-cyp-dan-teofilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Antasida meningkatkan absorpsi sulfonilurea sehingga risiko hipoglikemia naik; (4) bisa dianggap benar, tetapi kunci A mengeluarkannya.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Antasida meningkatkan absorpsi sulfonilurea sehingga risiko hipoglikemia naik; (4) bisa dianggap benar, tetapi kunci A mengeluarkannya."
+  },
+  {
+   "id": "interaksi-obat-uab-021",
+   "bab": "interaksi-obat-uab",
+   "ujian": "UAB",
+   "nomorAsli": 21,
+   "kodeSkimming": "S21",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp-dan-teofilin",
+   "stem": "\"48. Seorang ibu usia 35 tahun secara rutin & teratur mengonsumsi Pil Oral Kombinasi untuk mencegah kehamilan. Ibu tersebut datang ke dokter karena dua minggu terakhir merasakan mual setiap pagi hari, sudah satu bulan tidak menstruasi, hasil tes pack positif. Kegagalan kontrasepsi bisa terjadi karena ibu tersebut juga mengkonsumsi obat yang bersifat enzim inducer, yaitu",
+   "opsi": {
+    "A": "Cimetidine",
+    "B": "Erythromycin",
+    "C": "Streptomycin",
+    "D": "Rifampicin",
+    "E": "Ethambutol \""
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Rifampicin",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat-uab#interaksi-metabolisme-cyp-dan-teofilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Duplikat soal pil KB-rifampisin pada bab endokrin (#62); stem masih memuat nomor \"48.\".",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Duplikat soal pil KB-rifampisin pada bab endokrin (#62); stem masih memuat nomor \"48.\"."
+  }
+ ]
+}

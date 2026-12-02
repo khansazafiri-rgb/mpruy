@@ -1,0 +1,85 @@
+{
+ "id": "sulfonamid-kotrimoksazol",
+ "judul": "Sulfonamid dan kotrimoksazol (antifolats)",
+ "slides": [
+  83,
+  84,
+  85,
+  86,
+  87,
+  88
+ ],
+ "soal": [
+  1,
+  32,
+  39,
+  69,
+  76,
+  82,
+  90
+ ],
+ "pemicu": "Mengapa sulfametoksazol dan trimetoprim digabung dalam rasio 5:1, dan mengapa kombinasinya berubah dari bakteriostatik menjadi bakterisidal?",
+ "dariNol": "Manusia mendapatkan asam folat dari makanan, sedangkan bakteri harus **membuat asam folatnya sendiri** dari PABA (asam para-aminobenzoat) untuk membentuk purin dan DNA. **Sulfonamid** dan **trimetoprim** memblokir jalur produksi folat ini pada **dua enzim yang berbeda dan berurutan** (*sequential blockade*), sehingga efeknya **sinergis** dan sering berubah menjadi **bakterisidal** (slide 84, 86).",
+ "standar": "\n{{rantai:0}}\n\n### Sulfonamid tunggal vs Kotrimoksazol (TMP-SMX) (slide 84-88)\n- **Sulfonamid tunggal** jarang dipakai lagi; contoh: **sulfadiazin** oral 1 g 4×/hari, atau dikombinasi **pirimetamin** (+ asam folinat 10 mg/hari untuk melindungi sumsum tulang) pada **toksoplasmosis akut** (slide 85).\n- **Kotrimoksazol (TMP-SMX)** adalah kombinasi tetap **trimetoprim + sulfametoksazol** dengan rasio **1 : 5** (karena trimetoprim lebih larut lemak dan punya volume distribusi lebih besar daripada sulfametoksazol, rasio 1:5 menghasilkan kadar optimal 1:20 di darah/jaringan, slide 86).\n- **Sediaan & indikasi klinis** (slide 87):\n  - **Oral dewasa (double-strength)**: 160 mg TMP + 800 mg SMX tiap 12 jam untuk **ISK** dan **prostatitis**. (Trimetoprim tunggal oral: 100 mg 2×/hari untuk ISK akut).\n  - **Oral anak**: 8 mg/kg TMP + 40 mg/kg SMX tiap 12 jam untuk **shigelosis, ISK, otitis media**.\n  - **IV** (80 mg TMP + 400 mg SMX per 5 mL dalam 125 mL D5W, infus 60-90 menit): **pneumonia *Pneumocystis*** berat dan sepsis Gram-negatif MDR (*Enterobacter*, *Serratia*).\n- **Efek samping** (slide 85, 88):\n  - **Reaksi kulit & hipersensitivitas berat**: ruam, dermatitis eksfoliatif, fotosensitivitas, urtikaria, hingga **Sindrom Stevens-Johnson (SJS)** (khas sulfonamid/kotrimoksazol).\n  - **Saluran kemih**: **kristaluria**, hematuria, obstruksi (perlu banyak minum), kerusakan ginjal.\n  - **Hematologi (supresi sumsum tulang)**: anemia megaloblastik (akibat defisiensi folat), anemia hemolitik/aplastik, leukopenia, granulositopenia, trombositopenia.\n  - **Lainnya**: mual/muntah, demam obat, vaskulitis, gangguan SSP, dan **hiperkalemia** (trimetoprim memblok kanal Na⁺ ginjal).\n\n{{kotak:0}}\n- **Soal #1, #39, #69** (laki-laki 32 th ISK diterapi antimikroba lalu mengalami **Stevens-Johnson Syndrome**): kunci **Cotrimoxazole** (reaksi kulit berat SJS paling khas disebabkan golongan sulfonamid).\n- **Soal #32** (bayi 10 bulan ISK, tipe 1234): pilihan yang aman untuk bayi adalah **(1) Cotrimoxazole** dan **(3) Amoxicillin-Clavulanic acid**; (2) Ciprofloxacin KI anak < 18 th, (4) Kloramfenikol risiko supresi sumsum tulang/tidak pilihan utama ISK → kunci **B (1), (3)**.\n- **Soal #82** (bayi 10 bulan ISK diberi kombinasi trimetoprim + golongan sulfa): pasangan tetap trimetoprim adalah **Sulfamethoxazole**.\n- **Soal #76** (KECUALI tentang TMP-SMX): kunci **Memiliki target yang sama dalam penghambatan sintesis asam folat** — salah karena targetnya **berbeda dan berurutan** (SMX hambat dihidropteroat sintase, TMP hambat DHFR)!\n- **Soal #90** (tipe 1234 — benar tentang TMP-SMX): (1) kombinasi sinergis, (2) rasio TMP:SMX = 1:5, (3) bakterisidal, (4) dapat diberikan oral → semuanya benar, kunci **E (1), (2), (3), (4)**.\n{{viz:ab2-hamil}}\n",
+ "ringkas": [
+  "**Sulfonamid** (analog PABA) menghambat dihidropteroat sintase; **trimetoprim** menghambat DHFR → **target berbeda, sinergis, bakterisidal**.",
+  "Rasio **TMP : SMX = 1 : 5** (karena Vd trimetoprim lebih besar); tersedia oral (ISK, otitis, shigelosis) dan IV (*Pneumocystis*, sepsis).",
+  "Efek samping khas: **Stevens-Johnson Syndrome (SJS)**, kristaluria, anemia megaloblastik/supresi sumsum tulang, dan **hiperkalemia**."
+ ],
+ "rantai": [
+  {
+   "langkah": "PABA diubah menjadi asam dihidrofolat oleh enzim **dihidropteroat sintase** ← dihambat oleh **sulfonamid** (analog PABA)",
+   "kenapa": "slide 84"
+  },
+  {
+   "langkah": "Asam dihidrofolat diubah menjadi asam tetrahidrofolat oleh **dihidrofolat reduktase (DHFR)** ← dihambat oleh **trimetoprim** (atau pirimetamin)",
+   "kenapa": "slide 84, 86"
+  },
+  {
+   "langkah": "sintesis purin & DNA bakteri lumpuh (**sinergis, bakterisidal**)",
+   "kenapa": "slide 86",
+   "tanya": "Blokade berurutan di dua tahap berbeda"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal kotrimoksazol:"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa rasio trimetoprim terhadap sulfametoksazol dibuat 1:5?",
+   "jawab": "Karena trimetoprim lebih larut lemak sehingga memiliki volume distribusi (Vd) yang lebih besar dibandingkan sulfametoksazol (slide 86)."
+  },
+  {
+   "tanya": "Apa perbedaan target enzim antara sulfametoksazol dan trimetoprim?",
+   "jawab": "Sulfametoksazol menghambat dihidropteroat sintase, sedangkan trimetoprim menghambat dihidrofolat reduktase (DHFR)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Pasangan obat dalam kotrimoksazol & rasionya",
+   "belakang": "Trimetoprim : Sulfametoksazol = 1 : 5"
+  },
+  {
+   "depan": "Antibiotik ISK penyebab khas Stevens-Johnson Syndrome (SJS)",
+   "belakang": "Kotrimoksazol (sulfonamid)"
+  }
+ ],
+ "istilah": [
+  "kotrimoksazol"
+ ],
+ "tautan": [
+  "antibiotik"
+ ],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "ab2-hamil",
+   "tipe": "spec",
+   "file": "content/visual/ab2-hamil.json"
+  }
+ ]
+}

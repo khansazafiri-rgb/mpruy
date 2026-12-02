@@ -1,0 +1,111 @@
+{
+ "id": "hipotalamus-hipofisis",
+ "judul": "Pengantar endokrin, hipotalamus, dan kelenjar hipofisis",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "soal": [
+  8,
+  50
+ ],
+ "pemicu": "Bagaimana kelenjar kecil di dasar otak (hipotalamus dan hipofisis) mengendalikan hampir seluruh hormon tubuh, dan obat apa yang dipakai bila hormon pertumbuhan berlebihan atau rahim gagal berkontraksi pascamelahirkan?",
+ "dariNol": "**Hormon** adalah zat aktif yang dihasilkan kelenjar endokrin dan masuk ke peredaran darah untuk memengaruhi jaringan target secara spesifik (slide 2). Kelenjar endokrin meliputi hipotalamus, pituitari (hipofisis), tiroid, paratiroid, adrenal, pankreas, plasenta, ovarium, dan testis (slide 3). **Hipotalamus** bertindak sebagai \"dirigen\" yang mengirim sinyal ke **pituitari anterior (adenohipofisis)** untuk melepas **GH, TSH, ACTH, FSH, dan LH**, serta ke **pituitari posterior (neurohipofisis)** untuk melepas **oksitosin** dan **vasopresin (ADH)** (slide 4-5).",
+ "standar": "\n{{img:s6c}}\n\n### Obat-obat hipotalamus & hipofisis (slide 6)\n{{tabel:0}}\n\n{{viz:end-pasangan}}\n\n{{kotak:0}}\n- **Soal #8** (akromegali — kelebihan Growth Hormone, tipe 1234): **(1) Somatropin** jelas salah karena itu hormon GH sintetis; **(2) Octreotide** dan **(4) Bromocriptine** menekan sekresi GH → kunci **C (2), (4)**. (Lihat catatan `@dicek` untuk Pegvisomant).\n- **Soal #50** (wanita 28 th pascamelahirkan mengalami perdarahan banyak karena kontraksi rahim tidak adekuat/atonia uteri): kunci **Oxytocin** (merangsang kontraksi otot polos uterus). Pengecoh atosiban justru menghambat kontraksi rahim; desmopressin adalah analog ADH.\n",
+ "ringkas": [
+  "**Adenohipofisis**: GH, TSH, ACTH, FSH, LH; **Neurohipofisis**: oksitosin dan vasopresin (ADH).",
+  "**Akromegali** (kelebihan GH): **octreotide**, **bromocriptine**, dan pegvisomant (bukan somatropin!).",
+  "**Perdarahan pascamelahirkan (atonia uteri)**: terapi hormonal pilihannya adalah **Oxytocin** (antagonisnya = atosiban)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal hipotalamus-hipofisis:"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Agonis dan antagonis hormon hipotalamus-hipofisis (slide 6)",
+   "kolom": [
+    "Sumbu Hormon",
+    "Agonis (meniru)",
+    "Antagonis / Penghambat",
+    "Indikasi klinis utama"
+   ],
+   "baris": [
+    [
+     "**Growth Hormone (GH)**",
+     "Somatropin, mecasermin (defisiensi GH)",
+     "**Octreotide** (analog somatostatin), **Pegvisomant** (antagonis reseptor GH), serta **Bromocriptine** (agonis D2 yang juga menekan sekresi GH & prolaktin)",
+     "**Akromegali** (kelebihan GH) → octreotide, bromocriptine, pegvisomant"
+    ],
+    [
+     "**Gonadotropin (FSH/LH)**",
+     "Menotropins, lutropin, hCG, follitropin",
+     "—",
+     "Induksi ovulasi / infertilitas"
+    ],
+    [
+     "**GnRH**",
+     "Gonadorelin; **Leuprolide** (kontinu → *downregulation*)",
+     "**Ganirelix** (dan abarelix/cetrorelix/degarelix)",
+     "Kanker prostat, endometriosis, hiperstimulasi ovarium terkendali"
+    ],
+    [
+     "**Prolaktin**",
+     "—",
+     "**Bromocriptine** (agonis D2)",
+     "Hiperprolaktinemia, prolaktinoma (dan tambahan akromegali)"
+    ],
+    [
+     "**Oksitosin (pituitari posterior)**",
+     "**Oxytocin**",
+     "**Atosiban** (tokolitik)",
+     "**Oxytocin**: induksi persalinan & menghentikan **perdarahan pascapersalinan akibat atonia uteri** (kontraksi rahim tidak adekuat)"
+    ],
+    [
+     "**Vasopresin / ADH**",
+     "**Desmopressin**",
+     "Conivaptan",
+     "Diabetes insipidus sentral (desmopressin)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa somatropin salah untuk pasien akromegali?",
+   "jawab": "Karena akromegali disebabkan oleh kelebihan Growth Hormone (GH), sedangkan somatropin adalah agonis/hormon GH rekombinan yang justru menambah GH."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Obat perdarahan pascamelahirkan akibat kontraksi rahim lemah",
+   "belakang": "Oxytocin (hormon pituitari posterior)"
+  },
+  {
+   "depan": "Obat akromegali di soal tabulasi",
+   "belakang": "Octreotide dan Bromocriptine (slide 6 juga mencantumkan Pegvisomant)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Pada **soal #8** (akromegali, tipe 1234: `(1) Somatropin (2) Octreotide (3) Pegvisomant (4) Bromocriptine`), kunci tabulasi adalah **C (2), (4)** (Octreotide & Bromocriptine). Perlu dicatat bahwa menurut **slide 6**, **Pegvisomant** (nomor 3) sebenarnya juga merupakan antagonis reseptor GH untuk akromegali; kunci memilih C (2), (4) kemungkinan karena pada format pilihan 1234 tidak ada kombinasi `(2), (3), (4)` (pilihan A mengandung nomor 1 Somatropin yang merupakan GH agonis sehingga salah). Hafalkan kunci C untuk ujian sambil memahami peran Pegvisomant di slide 6."
+ ],
+ "visual": [
+  {
+   "id": "end-pasangan",
+   "tipe": "spec",
+   "file": "content/visual/end-pasangan.json"
+  }
+ ]
+}

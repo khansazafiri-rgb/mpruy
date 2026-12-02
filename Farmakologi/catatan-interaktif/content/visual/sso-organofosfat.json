@@ -1,0 +1,55 @@
+{
+ "id": "sso-organofosfat",
+ "jenis": "alur",
+ "judul": "Keracunan organofosfat: dari semprot kebun ke gagal napas",
+ "caption": "Satu penyebab (AChE diblok), tiga kelompok gejala. Pengobatan: atropin (gejala muskarinik) + pralidoksim (mengaktifkan kembali enzim).",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "organofosfat",
+  "pralidoksim"
+ ],
+ "langkah": [
+  {
+   "t": "Terpapar organofosfat (parathion/malathion)",
+   "d": "Kulit, paru, atau tertelan. Parathion diaktifkan jadi paraoxon.",
+   "nada": "info"
+  },
+  {
+   "t": "AChE terikat dan dilumpuhkan",
+   "d": "Enzim tidak lagi memecah ACh.",
+   "nada": "warn"
+  },
+  {
+   "cabang": [
+    {
+     "t": "Muskarinik",
+     "d": "Air liur, air mata, bradikardia, bronkospasme, diare, miosis",
+     "nada": "warn"
+    },
+    {
+     "t": "Nikotinik",
+     "d": "Fasikulasi lalu paralisis otot (termasuk otot napas)",
+     "nada": "bad"
+    },
+    {
+     "t": "SSP",
+     "d": "Agitasi, kejang, koma",
+     "nada": "bad"
+    }
+   ]
+  },
+  {
+   "t": "Gagal napas: bronkokonstriksi + kelumpuhan otot napas",
+   "d": "Penyebab kematian utama.",
+   "nada": "bad"
+  },
+  {
+   "t": "Terapi: atropin + pralidoksim",
+   "d": "Pralidoksim mengaktifkan AChE bila diberikan dini (sebelum 'aging'); karbamat: atropin saja.",
+   "nada": "good"
+  }
+ ]
+}

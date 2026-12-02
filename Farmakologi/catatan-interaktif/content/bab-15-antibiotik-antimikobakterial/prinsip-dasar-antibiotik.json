@@ -1,0 +1,146 @@
+{
+ "id": "prinsip-dasar-antibiotik",
+ "judul": "Prinsip dasar, klasifikasi, resistensi, dan peresepan antibiotik",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102
+ ],
+ "soal": [
+  8,
+  9,
+  25,
+  30,
+  45,
+  58,
+  83,
+  84
+ ],
+ "pemicu": "Mengapa antibiotik bisa membunuh bakteri tanpa merusak sel manusia, dan kapan antibiotik justru memicu diare berat?",
+ "dariNol": "**Antimikroba** adalah obat untuk memberantas infeksi mikroba (bakteri, virus, jamur, parasit). **Antibiotik** secara khusus adalah zat kimia yang dihasilkan oleh bakteri atau jamur (mikroorganisme) yang pada dosis tertentu membunuh (**bakterisidal**) atau menghambat pertumbuhan (**bakteriostatik**) kuman tanpa toksisitas berbahaya bagi manusia. Bayangkan antibiotik seperti senjata yang menarget bagian khas bakteri (dinding sel, ribosom 30S/50S, enzim folat) yang tidak dimiliki atau berbeda strukturnya pada sel manusia.",
+ "standar": "\nSlide 2 menyoroti beban resistensi global (WHO): sekitar 240.000 orang meninggal tiap tahun karena TB resisten obat, infeksi bakteri resisten menyebabkan kematian dua kali lebih banyak dibanding bakteri sensitif, dan tidak ada kelas antibiotik mayor baru dalam 35 tahun terakhir.\n\n{{img:s6c}}\n\n### Klasifikasi antibiotik (slide 5-12)\nAntibiotik dikelompokkan berdasarkan **mekanisme kerja**, **struktur kimia**, **spektrum aktivitas**, dan **sifat bakterisidal/bakteriostatik**.\n\n{{tabel:0}}\n\nKeberhasilan terapi bergantung pada **kadar antibiotik di lokasi infeksi** yang melampaui kadar hambat minimum namun tetap di bawah ambang toksik bagi manusia. Bila tercapai, kuman disebut **sensitif**; bila tidak, kuman disebut **resisten** (slide 10).\n\n{{viz:ab2-pmc}}\n\n### Tiga tujuan penggunaan & prinsip peresepan (slide 8, 11, 100-102)\n- **Terapi empiris**: diberikan sebelum kuman penyebab teridentifikasi; harus mencakup semua patogen yang mungkin, idealnya satu agen spektrum luas. Ambil spesimen kultur dan pewarnaan Gram sebelum mulai terapi pada infeksi serius.\n- **Terapi definitif**: diberikan setelah kuman teridentifikasi; ganti ke agen **spektrum sempit** dan toksisitas rendah.\n- **Terapi profilaksis**: untuk mencegah infeksi (bukan mengobati), mis. mencegah endokarditis pada kelainan katup jantung atau infeksi luka operasi (durasi singkat, biasanya ≤ 24 jam). Risikonya adalah **resistensi** dan **superinfeksi**.\n- **Faktor pertimbangan** (slide 8, 101): manifestasi klinis & keparahan infeksi, lokasi infeksi, sensitivitas kuman, kondisi pasien (usia, alergi, fungsi ginjal & hati, imunosupresi/malnutrisi/kortikosteroid, kehamilan, faktor genetik), adanya benda asing (katup prostetik), dan biaya.\n\n### Antibiotik tunggal vs kombinasi (slide 93-94, 102)\nAntibiotik **tunggal** lebih dianjurkan untuk kuman spesifik, menekan risiko superinfeksi, resistensi, dan toksisitas. **Kombinasi** dipakai pada: infeksi berat darurat yang belum jelas etiologinya (meningitis, sepsis), infeksi campuran (bakteri + jamur), menunda resistensi (TB, kusta, amoksisilin + asam klavulanat), mencari **efek sinergis** (beta-laktam + aminoglikosida; kotrimoksazol), atau menekan toksisitas (trisulfa + sitostatika). **Kerugian kombinasi**: antagonisme bila bakteriostatik digabung bakterisidal yang bekerja pada fase pertumbuhan.\n\n### Resistensi, kegagalan terapi, komplikasi, dan pemantauan (slide 95-99)\nMekanisme resistensi: obat gagal mencapai target, inaktivasi obat oleh enzim, atau perubahan situs ikat target (akibat mutasi DNA spontan, transfer DNA lewat konjugasi/transduksi/transformasi, atau induksi antibiotik). Pencegahannya: indikasi, dosis, dan durasi tepat; batasi antibiotik spektrum luas; rotasi/pembatasan antibiotik di rumah sakit.\n\nPenyebab **kegagalan terapi** (slide 97): etiologi non-infeksi (kanker, demam obat), obat tidak menembus lokasi infeksi, durasi terlalu singkat, dosis terlalu rendah, salah duga lokasi infeksi, resistensi/superinfeksi/antagonisme, atau komorbid pasien (diabetes).\n\n{{rantai:0}}\n\n**Komplikasi dan toksisitas utama** (slide 98):\n- **Hipersensitivitas**: ruam, urtikaria, hingga syok anafilaksis (khas penisilin).\n- **Toksisitas langsung**: ototoksik (aminoglikosida, eritromisin), nefrotoksik (aminoglikosida, amfoterisin B), hepatotoksik (flukloksasilin, makrolida, tetrasiklin, sulfonamid, ketokonazol).\n- **Superinfeksi**: perubahan flora normal akibat spektrum luas/kombinasi.\n- **Pemantauan** (slide 99): perbaikan klinis infeksi, efek samping/toksisitas, fungsi ginjal, dan kadar obat plasma bila perlu.\n\n\n{{kotak:0}}\n- **Soal #8, #9, #58** (diare cair berlendir/pus setelah 10-14 hari antibiotik parenteral pascaoperasi): diagnosisnya **pseudomembran colitis** (#8, #58) yang terjadi akibat mekanisme **superinfeksi** (#9), bukan hipersensitivitas atau resistensi.\n- **Soal #30** (bakterisidal *concentration-dependent killing*): kunci **Ciprofloxacin**. Tetrasiklin itu bakteriostatik; nafcillin, amoksisilin, dan vankomisin itu *time-dependent*.\n- **Soal #45** (obat berasal dari mikroorganisme): kunci **Streptomycin** (antibiotik dari bakteri *Streptomyces*; kayu manis & morfin dari tumbuhan, lanolin dari hewan, sulfa sintesis).\n- **Soal #25 & #83** (perhitungan dosis berdasar berat badan nyata): kunci **Diazepam** (#25) / **Benzodiazepin** (#83) karena lipofilik; pengecoh kanamisin, gentamisin, streptomisin, digoksin memakai berat badan ideal.\n- **Soal #84** (rute antibiotik otitis media purulenta anak): kunci **Peroral**.\n",
+ "ringkas": [
+  "**Empiris** = spektrum luas sebelum kultur; **definitif** = spektrum sempit setelah kultur; **profilaksis** = pencegahan jangka pendek (≤ 24 jam).",
+  "**Superinfeksi** akibat antibiotik spektrum luas → **kolitis pseudomembran** (diare cair berlendir/pus).",
+  "**Concentration-dependent killing**: aminoglikosida dan fluorokuinolon (ciprofloxacin).",
+  "Obat lipofilik (**diazepam/benzodiazepin**) dihitung dengan **berat badan nyata**; aminoglikosida dengan **berat badan ideal**."
+ ],
+ "rantai": [
+  {
+   "langkah": "Pasien mendapat antibiotik spektrum luas atau parenteral berkepanjangan (mis. 10-14 hari pascaoperasi)",
+   "kenapa": "slide 98"
+  },
+  {
+   "langkah": "kuman oportunistik (Clostridioides difficile) atau jamur tumbuh berlebihan (**superinfeksi**)",
+   "kenapa": "slide 98",
+   "tanya": "Flora normal usus ikut terbunuh"
+  },
+  {
+   "langkah": "diare cair berlendir dan bernanah (**pseudomembranous colitis**)",
+   "kenapa": "kasus klinis soal #8, #9, #58",
+   "tanya": "Toksin merusak mukosa kolon"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal bagian ini:"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Klasifikasi spektrum dan sifat kerja antibiotik (slide 7, 9, 10)",
+   "kolom": [
+    "Kategori",
+    "Penjelasan",
+    "Contoh di slide"
+   ],
+   "baris": [
+    [
+     "Spektrum sempit (Gram-positif)",
+     "Aktif terutama pada kuman Gram-positif",
+     "Penisilin G, penisilin V, eritromisin, klindamisin, kanamisin"
+    ],
+    [
+     "Spektrum sempit (Gram-negatif)",
+     "Aktif khusus pada kuman Gram-negatif",
+     "Streptomisin, gentamisin, polimiksin-B, asam nalidiksat"
+    ],
+    [
+     "Spektrum luas",
+     "Aktif pada Gram-positif maupun Gram-negatif",
+     "Sulfonamid, ampisilin, sefalosporin, kloramfenikol, tetrasiklin, rifampisin"
+    ],
+    [
+     "Bakteriostatik",
+     "Menghambat/menghentikan pertumbuhan bakteri; cukup bila imunitas inang utuh",
+     "Tetrasiklin, kloramfenikol, eritromisin"
+    ],
+    [
+     "Bakterisidal",
+     "Membunuh bakteri secara langsung; wajib bila imunitas inang terganggu",
+     "Penisilin, sefalosporin, gentamisin"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa kombinasi obat bakteriostatik dan bakterisidal sering tidak dianjurkan?",
+   "jawab": "Karena dapat menimbulkan antagonisme: bakterisidal (seperti beta-laktam) memerlukan bakteri yang aktif membelah, sedangkan bakteriostatik menghentikan pembelahan bakteri."
+  },
+  {
+   "tanya": "Apa perbedaan terapi empiris dan definitif?",
+   "jawab": "Terapi empiris diberikan segera sebelum hasil kultur memakai spektrum luas; terapi definitif diberikan setelah kuman diketahui memakai spektrum sempit dengan toksisitas lebih rendah."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Kolitis pseudomembran akibat antibiotik disebabkan oleh mekanisme apa?",
+   "belakang": "Superinfeksi (flora normal mati sehingga C. difficile tumbuh berlebih)"
+  },
+  {
+   "depan": "Antibiotik concentration-dependent killing",
+   "belakang": "Aminoglikosida dan fluorokuinolon (ciprofloxacin)"
+  }
+ ],
+ "istilah": [
+  "bakterisidal",
+  "bakteriostatik",
+  "superinfeksi"
+ ],
+ "tautan": [
+  "antibiotik",
+  "perihal-obat",
+  "dosis"
+ ],
+ "perluDicek": [
+  "⚠️ Slide 9 mencantumkan \"Vankomisin\" di bawah golongan Aminoglikosida. Ini kemungkinan keliru cetak di slide: pada slide 13 dan 45, vankomisin dengan jelas termasuk golongan **glikopeptida** (penghambat dinding sel), bukan aminoglikosida.",
+  "⚠️ Konsep lintas bab pada soal #25, #30, #45, #83, #84 tidak dibahas rinci di slide bab ini: (1) soal #30: **fluorokuinolon (ciprofloxacin)** dan aminoglikosida bersifat *concentration-dependent killing*, sedangkan beta-laktam dan vankomisin bersifat *time-dependent* (dari buku teks/tabulasi); (2) soal #25 & #83: obat sangat lipofilik (diazepam/benzodiazepin) dihitung dosisnya berdasarkan **berat badan nyata (aktual)** karena terdistribusi ke jaringan lemak, sedangkan obat hidrofilik (aminoglikosida, digoksin) berdasarkan **berat badan ideal**; (3) soal #84: otitis media purulenta pada anak diterapi antibiotik **peroral** (sistemik) agar menembus mukosa telinga tengah."
+ ],
+ "visual": [
+  {
+   "id": "ab2-pmc",
+   "tipe": "spec",
+   "file": "content/visual/ab2-pmc.json"
+  }
+ ]
+}

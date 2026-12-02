@@ -1,0 +1,48 @@
+{
+ "id": "rute-banding",
+ "jenis": "banding",
+ "judul": "Tiga rute 'khusus' dan alasan memilihnya",
+ "caption": "Pilih rute dengan menimbang tempat kerja yang dituju dan efek sistemik yang diinginkan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "transdermal",
+  "inhalasi"
+ ],
+ "baris": [
+  "Tujuan",
+  "Keuntungan",
+  "Catatan"
+ ],
+ "panel": [
+  {
+   "judul": "Transdermal (patch)",
+   "nada": "info",
+   "nilai": [
+    "Efek sistemik, kadar stabil",
+    "Menghindari first-pass; dosis kecil",
+    "Contoh: nitrat, fentanil, skopolamin, estradiol, klonidin"
+   ]
+  },
+  {
+   "judul": "Inhalasi",
+   "nada": "good",
+   "nilai": [
+    "Efek lokal di saluran napas",
+    "Dosis kecil, efek sistemik minimal, onset cepat",
+    "Anak kecil: nebulizer/spacer"
+   ]
+  },
+  {
+   "judul": "Tetes telinga/mata",
+   "nada": "warn",
+   "nilai": [
+    "Efek lokal",
+    "Konsentrasi tinggi di tempat radang",
+    "Neomisin tetes telinga: kontraindikasi bila membran timpani perforasi"
+   ]
+  }
+ ]
+}

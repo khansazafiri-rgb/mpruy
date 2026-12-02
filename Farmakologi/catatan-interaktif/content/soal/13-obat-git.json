@@ -1,0 +1,1466 @@
+{
+ "bab": "obat-git",
+ "ujian": "UAB",
+ "judul": "Obat Saluran Cerna (GIT)",
+ "jumlah": 44,
+ "soal": [
+  {
+   "id": "obat-git-001",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 1,
+   "kodeSkimming": "M1",
+   "tipe": "mcq",
+   "subtopik": "antiemetik",
+   "stem": "Obat antiemesis antagonis dopamin:",
+   "opsi": {
+    "A": "Dexamethasone",
+    "B": "Ondansetron",
+    "C": "Scopolamine",
+    "D": "Metoclopramide",
+    "E": "Aprepitant"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Metoclopramide",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antiemetik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-002",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 2,
+   "kodeSkimming": "M2",
+   "tipe": "1234",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Efek samping omeprazole: (1) Hipergastrinemia (2) Rebound hipersekresi HCl (3) Tumor gaster (4) Perdarahan gaster",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Tumor gaster (hiperplasia/karsinoid sel ECL) terbukti pada studi hewan/preklinis, belum pada manusia; kunci memakainya sebagai efek samping.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Tumor gaster (hiperplasia/karsinoid sel ECL) terbukti pada studi hewan/preklinis, belum pada manusia; kunci memakainya sebagai efek samping."
+  },
+  {
+   "id": "obat-git-003",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 3,
+   "kodeSkimming": "M3",
+   "tipe": "1234",
+   "subtopik": "antidiare-dan-adsorben",
+   "stem": "Obat antidiare golongan adsorbent adalah: (1) Atapulgit (2) Bismuth subsalisilat (3) Kombinasi Kaolin dan Pectin (4) Aluminium hidroksida",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antidiare-dan-adsorben",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-004",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 4,
+   "kodeSkimming": "M4",
+   "tipe": "mcq",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Omeprazole",
+   "opsi": {
+    "A": "Bukan proton pump inhibitor",
+    "B": "Diberikan setelah makan",
+    "C": "Dalam studi preklinis : pemakaian jangka panjang Karsinoma gaster",
+    "D": "Block H2 receptor",
+    "E": "Proteksi mukosa gaster"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Dalam studi preklinis : pemakaian jangka panjang Karsinoma gaster",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-005",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 5,
+   "kodeSkimming": "M5",
+   "tipe": "1234",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Efek samping omeprazole (1) Diare (2) absorbsi vit B12 turun (3) Rebound acid hypersecretion (4) galaktorea",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-006",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 6,
+   "kodeSkimming": "M6",
+   "tipe": "1234",
+   "subtopik": "antidiare-dan-adsorben",
+   "stem": "Adsorbent antidiarrheal drugs (1) Attapulgit (2) Kaolin + Pectin (3) Bismuth subsalisilat (4) Aluminium hidroxida antacids",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antidiare-dan-adsorben",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-007",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 7,
+   "kodeSkimming": "M7",
+   "tipe": "mcq",
+   "subtopik": "antiemetik",
+   "stem": "Domperidone bekerja di reseptor...",
+   "opsi": {
+    "A": "D2",
+    "B": "D4",
+    "C": "Histamin 1",
+    "D": "Neurokinin 1",
+    "E": "Serotonin"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: D2",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antiemetik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-008",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 8,
+   "kodeSkimming": "M8",
+   "tipe": "mcq",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Ranitidin",
+   "opsi": {
+    "A": "Melapisi gastric mucosa",
+    "B": "Block proton pump",
+    "C": "Block H2 receptor",
+    "D": "Netralisasi asam",
+    "E": "Blok H1 receptor"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Block H2 receptor",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-009",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 9,
+   "kodeSkimming": "M9",
+   "tipe": "1234",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Tx peptic ulcer karena infeksi H. Pylori (1) H2 receptor inhibitor (2) Proton pump inhibitor (3) Agen protector gastric mucosa (4) Antibiotik",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-010",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 10,
+   "kodeSkimming": "M10",
+   "tipe": "mcq",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Adverse effect cimetidine",
+   "opsi": {
+    "A": "Gynecomastia",
+    "B": "Malaise",
+    "C": "Dyspepsia",
+    "D": "Nocturia",
+    "E": "Flatulence"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Gynecomastia",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-011",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 11,
+   "kodeSkimming": "M11",
+   "tipe": "mcq",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "A man, 25 years old comes to the health center with complaints of heartburn and nausea. The doctors gives a drug of PPI class, namely:",
+   "opsi": {
+    "A": "Cimetidine",
+    "B": "Ranitidine",
+    "C": "Pirenzepine",
+    "D": "Simeticone",
+    "E": "Omeprazole"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Omeprazole",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-012",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 12,
+   "kodeSkimming": "M12",
+   "tipe": "1234",
+   "subtopik": "prokinetik-dan-spasmolitik",
+   "stem": "Seorang wanita, 42 tahun, datang ke dokter dengan keluhan rasa panas seperti terbakar pada perut bagian atas yang menjalar ke dada, yang disertai muntah. Keluhan ini sering muncul pada malam hari dan memberat sesudah makan. Pasien juga mengeluhkan batuk. Pada pemeriksaan fisik TD 120/80, nadi 80 x/menit, RR 20 x/menit. Diagnosis Gastroesophageal reflux disease. Dokter memberi beberapa obat, termasuk Metoclopramide. Yang benar mengenai mekanisme kerja obat tersebut adalah (1) Antiemetik (2) Mempercepat pengosongan lambung (3) Antagonis reseptor D2 (4) Menurunkan tekanan esophageal sphincter",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#prokinetik-dan-spasmolitik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-013",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 13,
+   "kodeSkimming": "M13",
+   "tipe": "mcq",
+   "subtopik": "prokinetik-dan-spasmolitik",
+   "stem": "Laki2 42thn datang dengan keluhan rasa panas dan terbakar di ulu hati dan menjalar di leher. Kadang2 terasa ada cairan aam di mulut, mual dan muntah. Diagnosis dokter adalah reflux gastroesophageal dan memberikan obat gol. 5-HT4 agonis, yaitu:",
+   "opsi": {
+    "A": "Cisapride",
+    "B": "Sumatriptan",
+    "C": "Phenoxybenzamin",
+    "D": "Nitropusside",
+    "E": "Cyproheptadine"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cisapride",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#prokinetik-dan-spasmolitik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-014",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 14,
+   "kodeSkimming": "M14",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-13",
+   "stem": "Perempuan 35thn datang dengan keluhan nyeri kepala derajat sedang dan serasa ditusuk2 kepala sisi kanan disertai mual dan muntah. Dokter memberian ergotamin ditambah kafein. Tujuan pemberian kafein adalah :",
+   "opsi": {
+    "A": "Mempercepat eliminasi ergotamin",
+    "B": "Meningkatkan absorbsi ergotamin",
+    "C": "Meningkatkan kinerja ergotamin",
+    "D": "Mengatasi muntah pada fase prodormal",
+    "E": "Mencegah serangan nyeri kepala berikutnya"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Meningkatkan absorbsi ergotamin",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#soal-lintas-bab-13",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-015",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 15,
+   "kodeSkimming": "M15",
+   "tipe": "mcq",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Tn Y 45 tahun menderita tukak peptik sejak 6 bulan yang lalu dan sering kambuh. Kombinasi obat yang paling sesuai untuk Tn Y adalah (ranitidin, antasida, bismuth)",
+   "opsi": {
+    "A": "Antasida dan amoksisilin",
+    "B": "Antasida dan omeprazol",
+    "C": "Ranitidine dan metronidazol",
+    "D": "Antasida, preparat bismuth, dan omeprazol",
+    "E": "Ranitidine, preparat bismuth, dan omeprazol"
+   },
+   "kunci": "E",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Ranitidine, preparat bismuth, dan omeprazol",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Eradikasi H. pylori pada tukak kambuhan membutuhkan PPI + antibiotik. Kunci E (ranitidin, bismut, omeprazol) tidak memuat antibiotik selain bismut. Bandingkan soal #24.",
+    "usulan": "Perlu dicek ke dosen",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Eradikasi H. pylori pada tukak kambuhan membutuhkan PPI + antibiotik. Kunci E (ranitidin, bismut, omeprazol) tidak memuat antibiotik selain bismut. Bandingkan soal #24. Usulan kunci: Perlu dicek ke dosen."
+  },
+  {
+   "id": "obat-git-016",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 16,
+   "kodeSkimming": "M16",
+   "tipe": "mcq",
+   "subtopik": "laksatif-pencahar",
+   "stem": "Pencahar dibawah ini yang tidak berefek meningkatkan peristaltik usus adalah",
+   "opsi": {
+    "A": "Bisakodil",
+    "B": "Garam magnesium",
+    "C": "Minyak zaitun",
+    "D": "Metilselulosa (membentuk massa)",
+    "E": "Laktulosa"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Minyak zaitun",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#laksatif-pencahar",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-017",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 17,
+   "kodeSkimming": "M17",
+   "tipe": "mcq",
+   "subtopik": "antidiare-dan-adsorben",
+   "stem": "Obat antidiare yang menyerap toksin, bakteri, dan gas adalah",
+   "opsi": {
+    "A": "Papaverin",
+    "B": "Loperamide",
+    "C": "Kaolin pektin",
+    "D": "Dantron",
+    "E": "Diphenoksilat"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Kaolin pektin",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antidiare-dan-adsorben",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-018",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 18,
+   "kodeSkimming": "M18",
+   "tipe": "mcq",
+   "subtopik": "antidiare-dan-adsorben",
+   "stem": "Obat antidiare yang digunakan untuk mengatasi kegawatan pada kasus keracunan obat adalah",
+   "opsi": {
+    "A": "Loperamide",
+    "B": "Activated charcoal = norit",
+    "C": "Activated attapulgite",
+    "D": "Kaolin pectin",
+    "E": "Garam magnesium"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Activated charcoal = norit",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antidiare-dan-adsorben",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-019",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 19,
+   "kodeSkimming": "M19",
+   "tipe": "1234",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Laki laki 35 tahun mengeluh nyeri ulu hati tembus punggung, sering telat makan karena sibuk dengan pekerjaan. Ia juga menyukai makanan pedas. Kondisi lain dalam batas normal. Obat yang bisa diberikan untuk mengurangi keluhan pasien ini adalah (1) Ranitidin (2) Antasida (3) Omeprazol (4) Asam mefenamat (memperberat iritasi)",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-022",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 22,
+   "kodeSkimming": "M22",
+   "tipe": "1234",
+   "subtopik": "laksatif-pencahar",
+   "stem": "Tn. Yulio, 50 tahun, menderita cirrhosis hepatis, dokter memberikan Laktulosa bertujuan untuk (1) Mencegah hepatic encephalopati (2) Mencegah pecahnya varises esophagus (3) Mencegah menignaktnya kadar amoniak dalam darah (4) Mencegah melena",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#laksatif-pencahar",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-023",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 23,
+   "kodeSkimming": "M23",
+   "tipe": "1234",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Preparat Antasida sering dikombinasika dengan Alginate untuk tujuan: (1) Mengurangi pemberntukan gas (2) Membunuh bakteri (3) Mengurangi produksi asam lambung (4) Meningkatkan pertahanan mukosa",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (4) saja",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-024",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 24,
+   "kodeSkimming": "M24",
+   "tipe": "mcq",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Tn. Ranto 35 tahun menderita tukak peptic sejak 6 bulan yang lalu dan sering kambuh. Kombinasi obat yang paling sesuai untuk Tn. Ranto adalah",
+   "opsi": {
+    "A": "Ranitidin dan metronidazol",
+    "B": "Antasida dan omeprazol",
+    "C": "Antasida dan amoxicilin",
+    "D": "Antasida, amoxicilin, omeprazol",
+    "E": "Ranitidin, amoxicilin, omeprazol"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Ranitidin, amoxicilin, omeprazol",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Opsi E (ranitidin, amoksisilin, omeprazol) memuat dua penekan asam + satu antibiotik; regimen baku H. pylori = PPI + 2 antibiotik (tidak ada opsinya), jadi E hanya paling mendekati.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Opsi E (ranitidin, amoksisilin, omeprazol) memuat dua penekan asam + satu antibiotik; regimen baku H. pylori = PPI + 2 antibiotik (tidak ada opsinya), jadi E hanya paling mendekati."
+  },
+  {
+   "id": "obat-git-025",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 25,
+   "kodeSkimming": "M25",
+   "tipe": "mcq",
+   "subtopik": "prokinetik-dan-spasmolitik",
+   "stem": "Seorang laki-laki, 30 tahun, menderita nyeri perut. Dokter memberi obat spasmolitik, yaitu :",
+   "opsi": {
+    "A": "Hyoscine",
+    "B": "Carbachol",
+    "C": "Pilocarpin",
+    "D": "Methacoline",
+    "E": "Pirenzepin"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Hyoscine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#prokinetik-dan-spasmolitik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-026",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 26,
+   "kodeSkimming": "M26",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-13",
+   "stem": "Seorang laki laki 53 tahun bekerja sebagai pengemudi mobil, datang ke dokter sehari sebelum perjalanannya ke luar kota. Pasien mengeluh gatal di seluruh tubuh setelah makan pagi dengan lauk ikan laut. Dokter mendiagnosis pasien ini alergi makanan dan memberi obat untuk mengatasi gejalanya. Obat yang diberikan pada pasien ini adalah",
+   "opsi": {
+    "A": "Cyclicine",
+    "B": "Loratadine",
+    "C": "Promethamine",
+    "D": "Diphenhydramine",
+    "E": "Hydroxyzine"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Loratadine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#soal-lintas-bab-13",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-027",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 27,
+   "kodeSkimming": "M27",
+   "tipe": "mcq",
+   "subtopik": "prokinetik-dan-spasmolitik",
+   "stem": "Seorang laki laki 42 tahun datang ke praktik dokter dengan keluhan rasa panas dan terbakar di ulu hati dan menjalar ke leher. Kadang ada cairan asam di mulut, disertai mual muntah. Dokter mendiagnosis refluks gastroesofageal dan memberi obat 5HT-4 agonist,",
+   "opsi": {
+    "A": "Cisapride",
+    "B": "Sumatriptan",
+    "C": "Phenoxybenzamine",
+    "D": "Nitroprusside",
+    "E": "Cyproheptadine"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cisapride",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#prokinetik-dan-spasmolitik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-028",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 28,
+   "kodeSkimming": "M28",
+   "tipe": "1234",
+   "subtopik": "prokinetik-dan-spasmolitik",
+   "stem": "Seorang wanita, 30 tahun, menderita nyeri perut. Ia mengkonsumsi obat yang mengandung Hyoscine dan Paracetamol untuk meredakan nyerinya. Berikut ini pernyataan yang benar mengenai Hyoscine adalah (1) Spasmolitik (2) Antagonis reseptor kolinergik M3 (3) Menurunkan tonus otot dinding intestine (4) Menembus blood brain barrier",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#prokinetik-dan-spasmolitik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Pernyataan (4) benar untuk hyoscine/scopolamine HBr tetapi salah untuk hyoscine butylbromide (tidak menembus sawar darah otak); kunci A mengandaikan butylbromide.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Pernyataan (4) benar untuk hyoscine/scopolamine HBr tetapi salah untuk hyoscine butylbromide (tidak menembus sawar darah otak); kunci A mengandaikan butylbromide."
+  },
+  {
+   "id": "obat-git-029",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 29,
+   "kodeSkimming": "M29",
+   "tipe": "mcq",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Seorang Perempuan berusia 40 tahun datang ke puskesmas dengan keluhan nyeri perut sejak 2 hari yang lalu, nyeri di perut bagian atas dan kehilangan nafsu makan. Setelah melakukan pemeriksaan fisik dokter memutuskan memberikan obat yang bersifat basa. Contoh bahan obatnya adala",
+   "opsi": {
+    "A": "Natrium Fosfat",
+    "B": "Kalium karbonat",
+    "C": "Magnesium Hidroksida",
+    "D": "Kalium nitrat",
+    "E": "Natrium Klorida"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Magnesium Hidroksida",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-030",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 30,
+   "kodeSkimming": "M30",
+   "tipe": "mcq",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Seorang laki laki berusia 25 tahun datang ke puskesmas dengan keluhan rasa panas pada ulu hati, mual. Dokter memberikan obat golongan PPI, yang termasuk obat tersebut adalah",
+   "opsi": {
+    "A": "Simeticone",
+    "B": "Omeprazole",
+    "C": "Ranitidine",
+    "D": "Cimetidine",
+    "E": "Pirenzepine"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Omeprazole",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-031",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 31,
+   "kodeSkimming": "M31",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-13",
+   "stem": "Ditinjau dari falsafah perkembangan obat, asal obat dapat dari tanaman, binatang, mikroorganisme dan mineral yang ada di bumi. Salah satunya adalah golongan alkaloida yang berasal dari tanaman. Manakah obat dibawah ini yang termasuk golongan tersebut?",
+   "opsi": {
+    "A": "Neomicine",
+    "B": "Potasium Iodine",
+    "C": "Magnesium sulfat",
+    "D": "Digitalis",
+    "E": "Atropin sulfat"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Atropin sulfat",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#soal-lintas-bab-13",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-032",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 32,
+   "kodeSkimming": "M32",
+   "tipe": "1234",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Efek samping Cimetidine antara lain: (1) Gynecomastia (2) Galactorrhea (3) Impotensikerja obat (4) Pansitopenia",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-033",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 33,
+   "kodeSkimming": "M33",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-13",
+   "stem": "Ny. W. berusia 20 tahun datang ke UGD karena overdosis aspirin. Manakah dari sindrom berikut yang kemungkinan besar terjadi akibat overdosis obat ini?",
+   "opsi": {
+    "A": "Ruam, nefritis interstisial, dan gagal ginjal akut",
+    "B": "Hipertermia, asidosis metabolik, dan koma",
+    "C": "Supresi sumsum tulang dan kemungkinan anemia aplastik",
+    "D": "Demam, disfungsi hati, dan ensefalopati",
+    "E": "Kegagalan hati yang cepat dan fulminan"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Hipertermia, asidosis metabolik, dan koma",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#soal-lintas-bab-13",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-034",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 34,
+   "kodeSkimming": "M34",
+   "tipe": "mcq",
+   "subtopik": "antiemetik",
+   "stem": "Seorang Laki laki berusia 40 tahun datang ke puskesmas dengan keluhan mual muntah sejak 3 hari yang lalu, oleh dokter puskesmas pasien diberi obat antiemetik antagonis dopamin, obat apakah yang diberikan ?",
+   "opsi": {
+    "A": "Skopolamin",
+    "B": "Dronadinol",
+    "C": "Domperidone",
+    "D": "Prometazin",
+    "E": "Klorpromazin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Domperidone",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antiemetik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Klorpromazin dan prometazin juga memblok reseptor D2 (antiemetik); domperidon adalah yang paling spesifik sebagai antagonis dopamin perifer.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Klorpromazin dan prometazin juga memblok reseptor D2 (antiemetik); domperidon adalah yang paling spesifik sebagai antagonis dopamin perifer."
+  },
+  {
+   "id": "obat-git-035",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 35,
+   "kodeSkimming": "M35",
+   "tipe": "mcq",
+   "subtopik": "laksatif-pencahar",
+   "stem": "Seorang laki-laki berusia 40 tahun datang ke dokter praktik swasta dengan keluhan sulit BAB sejak 2 hari yang lalu, pasien mengatakan bahwa sejak 3 hari yang lalu mengkonsumsi obat Tetracycline. Kandungan obat pencahar apakah yang tidak boleh diberikan pada pasien tersebut?",
+   "opsi": {
+    "A": "Calcium polycarbophil",
+    "B": "Calsium docusate",
+    "C": "Sennae",
+    "D": "Laktulosa",
+    "E": "Sorbitol"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Calcium polycarbophil",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#laksatif-pencahar",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "\"Calsium docusate\" juga mengandung kalsium sehingga opsi B ikut ambigu; kunci memilih calcium polycarbophil (kalsium mengkelat tetrasiklin).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] \"Calsium docusate\" juga mengandung kalsium sehingga opsi B ikut ambigu; kunci memilih calcium polycarbophil (kalsium mengkelat tetrasiklin)."
+  },
+  {
+   "id": "obat-git-036",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 36,
+   "kodeSkimming": "M36",
+   "tipe": "mcq",
+   "subtopik": "antiemetik",
+   "stem": "Seorang laki laki berusia 40 tahun tahun bekerja sebagai supir bis antar kota, di tengah perjalanan pasien mengeluh mual dan muntah, ingin swamedikasi membeli obat di apotik. obat apakah yang termasuk antiemetik bebas yang dapat dibeli tanpa resep di apotik?",
+   "opsi": {
+    "A": "Domperidone",
+    "B": "Flufenazin",
+    "C": "Dimenhidrinat",
+    "D": "Skopolamin",
+    "E": "Prometazin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Dimenhidrinat",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antiemetik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-037",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 37,
+   "kodeSkimming": "M37",
+   "tipe": "1234",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Seorang wanita, 42 tahun, datang ke dokter dengan keluhan rasa panas seperti terbakar pada perut bagian atas yang menjalar ke dada, yang disertai muntah. Keluhan ini sering muncul pada malam hari dan memberat sesudah makan. Pasien juga mengeluhkan batuk. Pada pemeriksaan fisik TD 120/80, nadi 80 x/menit, RR 20 x/menit. Diagnosis Gastroesophageal reflux disease. Obat di bawah ini yang perlu diberikan adalah (1) Antasida (2) Antiemetik (3) Proton pump inhibitor (4) Ekspektoran",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-038",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 38,
+   "kodeSkimming": "M38",
+   "tipe": "1234",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Seorang laki-laki, 41 tahun, datang ke dokter dengan keluhan rasa panas seperti terbakar pada perut bagian atas yang menjalar ke dada. Ia juga mengeluhkan mulut terasa asam. Keluhan ini sering muncul pada malam hani dan memberat sesudah makan. Pasien juga mengeluhkan mual dan muntah sejak 1 hari yang lalu. Ia juga mengalami batuk kronis. Diagnosis Gastroesophageal reflux disease. Obat di bawah ini yang perlu diberikan adalah: (1) Antasida (2) Prokinetik (3) Proton pump inhibitor (4) Antitusif",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-040",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 40,
+   "kodeSkimming": "M40",
+   "tipe": "1234",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Obat-obat di bawah ini dapat menurunkan sekresi asam lambung. (1) Cimetidine (2) Lansoprazole (3) Ranitidine (4) Omeprazole",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-041",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 41,
+   "kodeSkimming": "M41",
+   "tipe": "1234",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Omeprazole dapat menimbulkan efek samping: (1) Hipergastrinemia (2) Rebound hipersekresi HCI (3) Tumor Gaster (4) Perdarahan Gaster",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-042",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 42,
+   "kodeSkimming": "M42",
+   "tipe": "1234",
+   "subtopik": "antidiare-dan-adsorben",
+   "stem": "Obat antidiare di bawah ini yang termasuk golongan adsorbent adalah (1) Atapulgit (2) Bismuth subsalisilat (3) Kombinasi Kaolin dan Pectin (4) Aluminium hidroksida",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antidiare-dan-adsorben",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-043",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 43,
+   "kodeSkimming": "M43",
+   "tipe": "mcq",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Seorang Perempuan berusia 40 tahun datang ke puskesmas dengan keluhan nyeri perut sejak 2 hari yang lalu, nyeri di perut bagian atas dan kehilangan nafsu makan. Setelah melakukan pemeriksaan fisik dokter memutuskan memberikan obat yang bersifat basa. Contoh bahan obatnya adalah",
+   "opsi": {
+    "A": "Kalium nitrat",
+    "B": "Natrium Klorida",
+    "C": "Natrium Fosfat",
+    "D": "Kalium karbonat",
+    "E": "Magnesium Hidroksida"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Magnesium Hidroksida",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-045",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 45,
+   "kodeSkimming": "M45",
+   "tipe": "mcq",
+   "subtopik": "antiemetik",
+   "stem": "Obat apakah yang termasuk antiemetik bebas yang dapat dibeli tanpa resep di apotik ?",
+   "opsi": {
+    "A": "Domperidone",
+    "B": "Dimenhidrinat",
+    "C": "Prometazin",
+    "D": "Skopolamin",
+    "E": "Flufenazin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Dimenhidrinat",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antiemetik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-047",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 47,
+   "kodeSkimming": "M47",
+   "tipe": "1234",
+   "subtopik": "obat-asam-lambung-dan-tukak-peptik",
+   "stem": "Seorang laki-laki, 41 tahun, datang ke dokter dengan keluhan rasa panas seperti terbakar pada perut bagian atas yang menjalar ke dada. Ia juga mengeluhkan mulut terasa asam. Keluhan ini sering muncul pada malam hari dan memberat sesudah makan. Pasien juga mengeluhkan mual dan muntah sejak 1 hari yang lalu. Ia juga mengalami batuk kronis. Diagnosis Gastroesophageal reflux disease. Dokter memberi obat Omprazole. Pernyataan yang BENAR mengenai obat tersebut: (1) Merupakan pro drug (2) Menghambat enzim H+/K+ ATPase secara ireversibel (3) Dapat menurunkan efektivitas Clopidogrel (4) Meningkatkan sekresi mukus di gaster",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-048",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 48,
+   "kodeSkimming": "M48",
+   "tipe": "mcq",
+   "subtopik": "antiemetik",
+   "stem": "Wanita usia 30 tahun dengan kanker payudara, sedang menjalani kemoterapi. Akibat kemoterapi tersebut dapat menyebabkan nausea dan vomiting. Obat antiemetik untuk mengatasi keluhan tersebut adalah",
+   "opsi": {
+    "A": "Diphenhydramine",
+    "B": "Ranitidine",
+    "C": "Ondansentrone",
+    "D": "Tegaserod",
+    "E": "Bromocriptine"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ondansentrone",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antiemetik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-git-049",
+   "bab": "obat-git",
+   "ujian": "UAB",
+   "nomorAsli": 49,
+   "kodeSkimming": "M49",
+   "tipe": "mcq",
+   "subtopik": "antiemetik",
+   "stem": "Obat antiemesis di bawah ini yang termasuk antagonis dopamin adalah :",
+   "opsi": {
+    "A": "Metoclopramide",
+    "B": "Scopolamine",
+    "C": "Dexamethasone",
+    "D": "Ondansetron",
+    "E": "Aprepitant"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Metoclopramide",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-git#antiemetik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  }
+ ]
+}

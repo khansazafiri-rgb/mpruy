@@ -1,0 +1,34 @@
+{
+ "id": "respirasi",
+ "no": 5,
+ "judul": "Farmakologi Sistem Respirasi",
+ "judulId": "Bronkodilator (β2-agonis, metilxantin, antikolinergik), antiinflamasi asma, alat inhalasi, obat batuk, serta histamin, serotonin, dan alkaloid ergot",
+ "sumberPpt": "pdf-per-bab/05-respirasi.pdf",
+ "kolomSoal": "E. FARMAKOLOGI SISTEM RESPIRASI",
+ "pembuka": {
+  "pertanyaan": "Seorang pasien asma yang mengonsumsi aspirin untuk penyakit jantung tiba-tiba mengalami mengi, sementara pasien asma lain menggunakan inhaler albuterol 3×/minggu. Obat spesifik apa yang menargetkan jalur leukotrien pada asma terinduksi aspirin, dan golongan kontroler apa yang harus ditambahkan bagi pengguna SABA rutin?",
+  "jawabanDiBagian": "antiinflamasi-asma-dan-gina"
+ },
+ "urutan": [
+  "bronkodilator-beta2-agonis",
+  "metilxantin-dan-antikolinergik",
+  "antiinflamasi-asma-dan-gina",
+  "farmakokinetik-dan-alat-inhalasi",
+  "obat-batuk",
+  "histamin-serotonin-dan-ergot"
+ ],
+ "slideTotal": 138,
+ "slideDilewati": {
+  "1": "judul",
+  "66": "judul",
+  "67": "outline",
+  "68": "referensi",
+  "69": "judul",
+  "86": "judul",
+  "108": "judul",
+  "109": "profil",
+  "138": "penutup"
+ },
+ "peta": null,
+ "ppt": "pdf-per-bab/05-respirasi.pdf"
+}

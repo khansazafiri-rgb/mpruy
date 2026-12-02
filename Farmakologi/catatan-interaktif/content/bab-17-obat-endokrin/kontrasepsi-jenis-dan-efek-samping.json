@@ -1,0 +1,134 @@
+{
+ "id": "kontrasepsi-jenis-dan-efek-samping",
+ "judul": "Jenis kontrasepsi hormonal, kandungan, dan efek sampingnya",
+ "slides": [
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94
+ ],
+ "soal": [
+  5,
+  9,
+  11,
+  14,
+  40,
+  52,
+  56,
+  60
+ ],
+ "pemicu": "Mengapa wanita penderita migrain tidak dianjurkan memakai pil KB kombinasi, dan mengapa obat tuberkulosis atau antikejang bisa membuat akseptor pil KB tetap hamil?",
+ "dariNol": "Kontrasepsi mencegah kehamilan melalui pendekatan **hormonal** (oral, parenteral/suntik, implan/susuk, transdermal patch, IUD hormonal) atau **non-hormonal** (Copper-T IUD 10 tahun, kondom, diafragma, sterilisasi vasektomi/tubektomi, slide 79, 95-97).",
+ "standar": "\n### Jenis, kandungan, dan mekanisme kontrasepsi hormonal (slide 80-94)\n{{tabel:0}}\n\n{{viz:end-kontrasepsi}}\n\n{{kotak:0}}\n- **Soal #5** (efek pil oral kombinasi yang banyak dikeluhkan): **Gejala gravid** (mual, muntah, nyeri payudara, retensi cairan — slide 85).\n- **Soal #52** (kontrasepsi darurat *post-coital* oral dalam 72 jam): **Levonorgestrel** (slide 88).\n- **Soal #9 & #11** (*short*, meragukan — isi KB implan/IUD hormonal/susuk): **Levonorgestrel** (progestin, slide 90 & 94).\n- **Soal #14** (wanita 28 th sehat baru 1 tahun menikah, pilihan kontrasepsi, tipe 1234): (1) injeksi medroksiprogesteron, (2) implan levonorgestrel, (3) pil oral kombinasi, (4) IUD → **semuanya bisa diberikan, E (1), (2), (3), (4)**.\n- **Soal #40** (BUKAN efek samping KB suntik 3 bulan): **Libido meningkat** (hiperpigmentasi, amenore, tekanan darah meningkat, dan migrain dapat terjadi).\n- **Soal #56 & #60** (kontrasepsi oral & **migrain**): pil oral kombinasi sebaiknya **tidak diberikan bila mengalami migrain** (#56; catatan: hirsutisme justru *diobati* dengan POK di slide 76!), karena **kandungan estrogen pada kontrasepsi oral dapat memicu migrain** (#60).\n\n",
+ "ringkas": [
+  "**Pil Oral Kombinasi**: estrogen tekan FSH, progestin tekan LH; efek tersering = **gejala gravid**; **hindari pada migrain** (estrogen memicu migrain).",
+  "**Kontrasepsi darurat (< 72 jam)**: **Levonorgestrel oral 0,75 mg**; **Implan (3 th)** & **IUD hormonal (5 th)** juga berisi **levonorgestrel**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal jenis dan efek samping kontrasepsi (8 soal):"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan metode kontrasepsi hormonal (slide 80-94)",
+   "kolom": [
+    "Metode",
+    "Kandungan & aturan pakai",
+    "Mekanisme kerja",
+    "Efek samping & catatan klinis"
+   ],
+   "baris": [
+    [
+     "**Pil Oral Kombinasi (POK)**",
+     "**Estrogen** (etinil estradiol, mestranol) + **Progestin** (noretindron, norgestrel, levonorgestrel). 21 pil aktif + 7 pil plasebo (perdarahan putus obat). Tipe: monofasik, bifasik, trifasik. Efektivitas ~99,9% bila patuh",
+     "Menekan ovulasi lewat umpan balik negatif hipotalamus-hipofisis (**estrogen tekan FSH**, **progestin tekan LH**); menebalkan mukus serviks; membuat endometrium tak cocok implantasi",
+     "**Efek paling banyak dikeluhkan = gejala mirip hamil (gejala gravid)**: mual, muntah, nyeri tekan payudara, flek wajah, retensi air, naik BB (slide 85). **Estrogen dapat memicu/memperburuk MIGRAIN** → hindari POK pada pasien migrain!"
+    ],
+    [
+     "**Minipil (Progestin-Only Pill)**",
+     "Progestin saja (noretindron, norgestrel); diminum **setiap hari tanpa istirahat 7 hari**",
+     "Mengubah mukus serviks & endometrium (mencegah implantasi)",
+     "Efek samping lebih ringan (tanpa estrogen); pemakaian kontinu → amenore & atrofi endometrium."
+    ],
+    [
+     "**Kontrasepsi Darurat Pascasanggama (*post-coital*)**",
+     "**Levonorgestrel oral 0,75 mg** diminum **dalam 72 jam** pascahubungan tanpa pelindung (slide 88)",
+     "Menunda/menghambat ovulasi & implantasi",
+     "Lebih efektif dibanding regimen kombinasi etinilestradiol/levonorgestrel."
+    ],
+    [
+     "**Kontrasepsi Parenteral (Suntik)**",
+     "**DMPA** (*depot medroxyprogesterone acetate*) IM/SC tiap 3 bulan (atau kombinasi tiap 1 bulan)",
+     "Menekan ovulasi & mengentalkan mukus serviks",
+     "*Spotting*/perdarahan tahun pertama lalu **amenore**, hiperpigmentasi, naik TD, migrain (**tidak** meningkatkan libido — soal #40)."
+    ],
+    [
+     "**Implan (KB Susuk)**",
+     "Kapsul polimer subkutan berisi **levonorgestrel** (atau etonogestrel) untuk **3 tahun**",
+     "Pelepasan progestin kontinu dosis rendah",
+     "Perdarahan haid lama, tidak teratur, atau tidak haid."
+    ],
+    [
+     "**Transdermal Patch**",
+     "Estrogen + progestin ditempel **1×/minggu** (lengan atas, punggung atas, bokong, perut — bukan payudara)",
+     "Mencegah ovulasi, ubah mukus serviks, hambat penetrasi sperma",
+     "Efektivitas setara pil kombinasi."
+    ],
+    [
+     "**IUD Hormonal (IUS)**",
+     "IUD berisi **progestin (levonorgestrel)** untuk **5 tahun** (*Copper-T* non-hormonal = **10 tahun**)",
+     "Efek lokal progestin pada endometrium & mukus serviks",
+     "Kontrasepsi jangka panjang reversibel (LARC)."
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa efek samping pil kombinasi yang paling banyak dikeluhkan?",
+   "jawab": "Gejala mirip hamil (mual, muntah, nyeri payudara, retensi cairan) — soal #5, slide 85."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Obat kontrasepsi darurat post-coital (< 72 jam)",
+   "belakang": "Levonorgestrel oral 0,75 mg"
+  },
+  {
+   "depan": "Kondisi yang menjadi kontraindikasi relatif pil KB kombinasi di soal",
+   "belakang": "Migrain (dipicu oleh kandungan estrogen)"
+  },
+  {
+   "depan": "Efek samping KB suntik 3 bulan yang BUKAN terjadi",
+   "belakang": "Libido meningkat (soal #40)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ **Soal #9 dan #11 bertipe `short` (`status_kunci: meragukan`)**: isi KB implan / IUD hormonal (#9) dan KB susuk (#11) → **Levonorgestrel** (progestin; persis slide 90 & 94; sediaan implan modern juga ada yang berisi etonogestrel).",
+  "⚠️ Detail **kandungan estrogen memicu migrain** (soal #56, #60), **interaksi pil KB dengan rifampisin/antibiotik/antikonvulsan** (soal #6, #54, #62), dan profil efek samping KB suntik (#40) melengkapi slide 80-94 dari farmakologi baku/Katzung."
+ ],
+ "visual": [
+  {
+   "id": "end-kontrasepsi",
+   "tipe": "spec",
+   "file": "content/visual/end-kontrasepsi.json"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "ab-alergi",
+ "jenis": "pohon",
+ "judul": "Pasien alergi amoksisilin: antibiotik apa yang dipilih?",
+ "caption": "Beberapa skenario yang berulang di soal tabulasi.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Pilihan disesuaikan dengan kunci soal; lihat catatan QC pada soal #38/#47.",
+ "cek": [
+  "azithromycin",
+  "spectinomycin"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Infeksi pasien?",
+   "opsi": [
+    {
+     "t": "Pneumonia komunitas (batang/kokus Gram positif)",
+     "ke": "p"
+    },
+    {
+     "t": "Gonore pada ibu hamil",
+     "ke": "g"
+    },
+    {
+     "t": "Sifilis primer",
+     "ke": "s"
+    },
+    {
+     "t": "ISK dengan riwayat anafilaksis penisilin",
+     "ke": "i"
+    }
+   ]
+  },
+  "p": {
+   "hasil": "Azitromisin (makrolida)",
+   "nada": "good",
+   "alasan": "Hindari penisilin dan sefalosporin pada riwayat alergi; makrolida aman."
+  },
+  "g": {
+   "hasil": "Spektinomisin (bila tersedia) atau seftriakson",
+   "nada": "info",
+   "alasan": "Tetrasiklin/kuinolon dihindari pada hamil. Kunci soal berbeda tergantung opsi yang tersedia."
+  },
+  "s": {
+   "hasil": "Doksisiklin/tetrasiklin (alternatif penisilin G)",
+   "nada": "info",
+   "alasan": "Jangan diminum bersama antasid atau susu (kelasi)."
+  },
+  "i": {
+   "hasil": "Siprofloksasin",
+   "nada": "good",
+   "alasan": "Hindari beta-laktam bila ada riwayat anafilaksis."
+  }
+ }
+}

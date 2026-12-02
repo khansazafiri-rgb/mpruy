@@ -1,0 +1,117 @@
+{
+ "id": "cns-kurva-sedatif",
+ "jenis": "kurva",
+ "judul": "Benzodiazepin mendatar, barbiturat terus naik (skema kualitatif)",
+ "caption": "Geser untuk membaca. Pada dosis tinggi benzodiazepin berhenti di sedasi-hipnosis, barbiturat terus ke anestesi dan henti napas.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Skema kualitatif dari slide kurva dosis-efek.",
+ "cek": [
+  "barbiturat",
+  "benzodiazepin"
+ ],
+ "kualitatif": true,
+ "x": {
+  "min": 0,
+  "max": 10,
+  "label": "Kadar obat dalam darah",
+  "tanda": [
+   {
+    "x": 0,
+    "t": "rendah"
+   },
+   {
+    "x": 5,
+    "t": "sedang"
+   },
+   {
+    "x": 10,
+    "t": "tinggi"
+   }
+  ]
+ },
+ "y": {
+  "min": 0,
+  "max": 100,
+  "label": "Tingkat depresi SSP",
+  "kualitatif": true,
+  "tanda": [
+   {
+    "y": 20,
+    "t": "ansiolitik"
+   },
+   {
+    "y": 50,
+    "t": "hipnotik"
+   },
+   {
+    "y": 80,
+    "t": "anestesi/paralisis"
+   }
+  ]
+ },
+ "seri": [
+  {
+   "nama": "Benzodiazepin",
+   "nada": "good",
+   "titik": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     4,
+     38
+    ],
+    [
+     6,
+     52
+    ],
+    [
+     8,
+     56
+    ],
+    [
+     10,
+     58
+    ]
+   ]
+  },
+  {
+   "nama": "Barbiturat",
+   "nada": "bad",
+   "titik": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     4,
+     40
+    ],
+    [
+     6,
+     75
+    ],
+    [
+     8,
+     92
+    ],
+    [
+     10,
+     98
+    ]
+   ]
+  }
+ ],
+ "mulai": 6
+}

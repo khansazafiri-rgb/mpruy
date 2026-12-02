@@ -1,0 +1,50 @@
+{
+ "id": "res-beta2",
+ "jenis": "alur",
+ "judul": "Bagaimana salbutamol melapangkan saluran napas?",
+ "caption": "Dari reseptor sampai otot polos: semua jalan bermuara pada naiknya cAMP. Efek samping muncul dari 'bocornya' stimulasi ke jantung dan otot rangka.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Jalur Gs-cAMP dari farmakologi baku.",
+ "cek": [
+  "cAMP",
+  "salbutamol"
+ ],
+ "langkah": [
+  {
+   "t": "Salbutamol/albuterol mengikat reseptor β2 di otot polos bronkus",
+   "d": "Agonis selektif β2 kerja singkat (SABA).",
+   "nada": "info"
+  },
+  {
+   "t": "Protein Gs mengaktifkan adenilil siklase",
+   "d": "ATP diubah menjadi cAMP.",
+   "nada": "info"
+  },
+  {
+   "t": "cAMP naik → otot polos bronkus relaksasi",
+   "d": "Bronkodilatasi: sesak berkurang dalam menit.",
+   "nada": "good"
+  },
+  {
+   "cabang": [
+    {
+     "t": "Tremor otot",
+     "d": "Efek β2 di otot rangka",
+     "nada": "warn"
+    },
+    {
+     "t": "Palpitasi/takikardia",
+     "d": "Selektivitas hilang pada dosis oral/tinggi + refleks vaskular",
+     "nada": "warn"
+    },
+    {
+     "t": "Hipokalemia",
+     "d": "Kalium masuk sel",
+     "nada": "warn"
+    }
+   ]
+  }
+ ]
+}

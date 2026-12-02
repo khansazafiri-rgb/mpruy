@@ -1,0 +1,44 @@
+{
+ "istilah": [
+  {
+   "k": "saba",
+   "t": "SABA",
+   "a": "β2-agonis kerja singkat (salbutamol/albuterol): pelega serangan.",
+   "cari": [
+    "SABA"
+   ]
+  },
+  {
+   "k": "laba",
+   "t": "LABA",
+   "a": "β2-agonis kerja panjang (salmeterol, formoterol); dipakai bersama kortikosteroid inhalasi.",
+   "cari": [
+    "LABA"
+   ]
+  },
+  {
+   "k": "ics",
+   "t": "ICS",
+   "a": "Kortikosteroid inhalasi (flutikason, budesonid): pengontrol asma.",
+   "cari": [
+    "ICS"
+   ]
+  },
+  {
+   "k": "antitusif",
+   "t": "antitusif",
+   "a": "Penekan refleks batuk (dekstrometorfan, kodein).",
+   "cari": [
+    "antitusif"
+   ]
+  },
+  {
+   "k": "mukolitik",
+   "t": "mukolitik",
+   "a": "Obat pengencer dahak (asetilsistein, ambroxol).",
+   "cari": [
+    "mukolitik"
+   ]
+  }
+ ]
+}

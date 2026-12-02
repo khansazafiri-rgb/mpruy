@@ -1,0 +1,73 @@
+{
+ "id": "rute-inhalasi-nasal-rektal-vaginal",
+ "judul": "Rute inhalasi (nebulizer/MDI/DPI), intranasal, rektal (supositoria), dan pervaginam",
+ "slides": [
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75
+ ],
+ "soal": [
+  7,
+  8,
+  9
+ ],
+ "pemicu": "Mengapa eksaserbasi asma akut diobati dengan bronkodilator inhalasi, mengapa balita 2 tahun harus memakai nebulizer, dan bagaimana vena hemoroidalis memengaruhi first-pass pada rute rektal?",
+ "dariNol": "Rute transmukosa (**inhalasi, intranasal, rektal, pervaginam**) tidak memiliki sawar stratum korneum dan kaya vaskularisasi sehingga absorpsinya efisien dan sebagian/seluruhnya menghindari metabolisme lintas pertama di hati (slide 45–75).",
+ "standar": "\n### Rute Inhalasi & Intranasal (slide 45–56)\n- **Inhalasi (slide 45–53):** Luas permukaan paru sangat besar, efek langsung lokal di bronkus, onset sangat cepat, dosis kecil, dan efek samping sistemik minimal → **rute pilihan utama bronkodilator pada eksaserbasi asma akut berat** (soal #9)!\n  - **Alat inhalasi:** *Metered-Dose Inhaler* (MDI), *Dry Powder Inhaler* (DPI — *unit dose / multi dose*), dan **Nebulizer** (ideal untuk **bayi/anak kecil usia 2 tahun** yang belum bisa mengoordinasikan MDI/DPI → **Salbutamol dengan nebulizer**, soal #7, #8!).\n- **Intranasal (slide 54–56):** Nyaman, vaskularisasi kaya, **menghindari *first-pass metabolism***, untuk efek lokal (dekongestan, steroid rinitis) maupun sistemik (kelemahan: biaya formulasi khusus tinggi).\n\n### Rute Rektal (Supositoria) & Pervaginam (slide 57–75)\n- **Mekanisme vena rektal (slide 58):** Vena hemoroidalis **inferior & media** bermuara langsung ke **sirkulasi sistemik** (menghindari *first-pass*), sedangkan vena hemoroidalis **superior** menuju **vena porta** (hati).\n- **Keuntungan & keterbatasan supositoria (slide 61–62):** Berguna untuk **pasien tidak sadar/kejang**, muntah berat, pascaoperasi, bayi/lansia sulit menelan, dan menghindari iritasi lambung. **Tidak cocok untuk pasien diare** (absorpsi tidak lengkap & memicu defekasi).\n- **Jenis & berat baku basis *cocoa butter* (slide 64–70):**\n  - *Supositoria rektal:* dewasa ~**2 g** (anak setengahnya); lokal (bisakodil, gliserin, hidrokortison, mesalamin) & sistemik (parasetamol, ondansetron, klorpromazin, ergotamin).\n  - *Supositoria vaginal (*pessaries*):* bentuk oval/kerucut ~**5 g**; lokal (antijamur *Candida*, antitrikomonas, kontrasepsi nonoksinol-9) & sistemik (hormon estrogen/progesteron, induksi kontraksi uterus) — menghindari *first-pass* (slide 73–75).\n  - *Supositoria uretral (*bougies*):* ramping seperti pensil (pria ~140 mm / 4 g; wanita ~70 mm / 2 g).\n\n{{kotak:0}}\n- **Soal #7 & #8** (anak **2 tahun** eksaserbasi akut asma bronkial ringan): **Inhalasi dengan nebulizer** (#7) — **Salbutamol dengan nebulizer** (#8).\n- **Soal #9** (dewasa eksaserbasi akut asma bronkial derajat berat — rute bronkodilator): **Inhalasi**.\n",
+ "ringkas": [
+  "**Inhalasi** = rute pilihan utama bronkodilator pada eksaserbasi asma akut; untuk **anak usia 2 tahun** gunakan **nebulizer**.",
+  "**Rektal** menghindari sebagian *first-pass* (via vena hemoroidalis inferior & media), cocok untuk pasien muntah/tidak sadar, tetapi **tidak cocok pada diare**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal rute inhalasi (3 soal):"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa rute rektal hanya menghindari sebagian (bukan 100%) first-pass metabolism di hati?",
+   "jawab": "Karena darah dari vena hemoroidalis inferior dan media langsung menuju sirkulasi sistemik, tetapi vena hemoroidalis superior tetap bermuara ke vena porta menuju hati (slide 58)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Nama khusus supositoria vaginal dan supositoria uretral",
+   "belakang": "Vaginal: pessaries (~5 g); Uretral: bougies"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

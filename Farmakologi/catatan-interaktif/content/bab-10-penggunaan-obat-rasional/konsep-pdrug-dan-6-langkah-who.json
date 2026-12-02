@@ -1,0 +1,69 @@
+{
+ "id": "konsep-pdrug-dan-6-langkah-who",
+ "judul": "Konsep P-drug, P-treatment, 6 langkah peresepan rasional WHO, & skoring ESCS",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  23,
+  24
+ ],
+ "soal": [],
+ "pemicu": "Apa perbedaan P-drug dan P-treatment, apa saja 6 langkah peresepan rasional WHO, dan bagaimana cara memberi skor Efficacy, Safety, Suitability, dan Cost (ESCS)?",
+ "dariNol": "**Personal drug (*P-drug*)** adalah obat pilihan yang dikuasai dan biasa digunakan dokter **untuk suatu penyakit tertentu** (bukan khusus untuk satu pasien tertentu), mencakup nama obat, bentuk sediaan, jadwal dosis, dan lama terapi (slide 2–4). Karena tidak semua penyakit harus diobati dengan obat, dikenal pula ***P-treatment*** yang mencakup 4 pendekatan (slide 5): (1) edukasi/nasihat, (2) terapi non-obat (mis. olahraga & serat pada konstipasi), (3) terapi obat bila perlu, dan (4) rujukan.",
+ "standar": "\n{{img:s6}}\n\n### Enam Langkah Peresepan Rasional WHO (slide 6–16, 23–24)\n1. **Definisikan masalah pasien (*Define the patient's problem*, slide 7):** Diagnosis, gejala, tanda penyakit penyerta, dan karakteristik pasien.\n2. **Tentukan tujuan terapi (*Specify the therapeutic objective*, slide 8):** Preventif, profilaksis, simtomatik, kuratif, atau rehabilitatif.\n3. **Verifikasi kesesuaian *P-drug* (*Verify suitability*, slide 9–15):** Periksa ketersediaan (FORNAS, DOEN, formularium RS, PDT, PPAB) dan kesesuaian terhadap pasien (kontraindikasi, interaksi obat, komorbiditas, kehamilan/anak/lansia).\n   - **Empat komponen pemilihan *P-drug* (slide 12–15):** **Efficacy** (efek terapeutik, PK/PD berbasis bukti), **Safety** (efek samping & toksisitas), **Suitability/Convenience** (pediatri, geriatri, hamil/menyusui, fungsi ginjal/hati, interaksi, komorbiditas), dan **Cost** (biaya langsung/tidak langsung).\n   - **Cara skoring berbobot (slide 13–15):** Beri bobot total = `1` (mis. ISK: Efficacy 50%, Safety 20%, Suitability 20%, Cost 10%), nilai tiap golongan 1–10, kalikan dengan bobot, lalu pilih skor total tertinggi!\n4. **Tulis resep (*Write a prescription*, slide 16):** Identitas dokter, tanggal, nama obat & kekuatan, BSO & jumlah total, aturan pakai & peringatan, identitas pasien, serta paraf/tanda tangan (jangan pakai *tip-ex* — cukup dicoret dan diparaf!).\n5. **Berikan informasi, instruksi, dan peringatan (*Give information*, slide 23):** Efek obat, efek samping, cara minum, peringatan bahaya, dan jadwal kontrol.\n6. **Pantau (dan hentikan?) terapi (*Monitor and stop*, slide 24):** Bila sembuh → hentikan; bila belum tuntas & tanpa efek samping berat → lanjutkan; bila muncul efek samping berat atau tidak membaik → evaluasi ulang diagnosis, dosis, atau pilihan obat.\n\n{{img:s15}}\n\n{{kotak:0}}\n{{viz:por-langkah}}\n{{viz:por-skor}}\n",
+ "ringkas": [
+  "**P-drug** dipilih untuk **penyakit tertentu** (bukan individu tertentu) berdasarkan 4 kriteria: **Efficacy, Safety, Suitability, Cost**.",
+  "**6 Langkah WHO:** (1) Masalah → (2) Tujuan → (3) Verifikasi P-drug → (4) Tulis resep → (5) Informasi/edukasi → (6) Pantau/hentikan."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "dicek",
+   "isi": "⚠️ dibaca dari gambar (hal 2–16, 23–24, seluruh handout kuliah AKRP *Rational Drug Use* berupa slide gambar dengan coretan tangan merah)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan antara P-drug dan P-treatment?",
+   "jawab": "P-drug hanya mencakup obat pilihan untuk suatu penyakit, sedangkan P-treatment lebih luas mencakup 4 opsi tata laksana: edukasi/nasihat, terapi non-farmakologis, terapi obat bila perlu, dan rujukan (slide 3–5)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Empat kriteria pembobotan dalam memilih P-drug",
+   "belakang": "Efficacy, Safety, Suitability (Convenience), dan Cost"
+  }
+ ],
+ "istilah": [
+  "p-drug",
+  "suitability"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "por-langkah",
+   "tipe": "spec",
+   "file": "content/visual/por-langkah.json"
+  },
+  {
+   "id": "por-skor",
+   "tipe": "spec",
+   "file": "content/visual/por-skor.json"
+  }
+ ]
+}

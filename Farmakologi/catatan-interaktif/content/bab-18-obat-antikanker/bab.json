@@ -1,0 +1,20 @@
+{
+ "id": "obat-antikanker",
+ "no": 18,
+ "judul": "Obat Antikanker (Kemoterapi)",
+ "judulId": "Prinsip siklus sel kemoterapi, analog platinum, alkaloid vinka, antimetabolit, terapi hormonal, dan antibodi monoklonal",
+ "sumberPpt": "pdf-per-bab/18-obat-antikanker.pdf",
+ "kolomSoal": "Obat anti-kanker",
+ "pembuka": {
+  "pertanyaan": "Mengapa sisplatin pada kanker testis harus diberikan bersama hidrasi cairan agresif, sedangkan metotreksat dipakai mulai dari koriokarsinoma hingga dosis rendah untuk rheumatoid arthritis?",
+  "jawabanDiBagian": "sikluss-sel-dan-sitotoksik-klasik"
+ },
+ "urutan": [
+  "sikluss-sel-dan-sitotoksik-klasik",
+  "terapi-hormonal-dan-target-kanker"
+ ],
+ "slideTotal": 0,
+ "slideDilewati": {},
+ "peta": null,
+ "ppt": "pdf-per-bab/18-obat-antikanker.pdf"
+}

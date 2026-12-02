@@ -1,0 +1,161 @@
+{
+ "id": "simpatomimetik-langsung",
+ "judul": "Simpatomimetik kerja langsung (epinefrin, norepinefrin, dopamin, dobutamin, fenilefrin, isoproterenol)",
+ "slides": [
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  57
+ ],
+ "soal": [
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  116,
+  119,
+  123,
+  130,
+  132,
+  133,
+  137,
+  146
+ ],
+ "pemicu": "Mengapa epinefrin menjadi obat penyelamat nyawa pertama pada syok anafilaktik, mengapa fenilefrin hampir tidak mengubah denyut jantung pasien transplantasi jantung, dan mengapa efek dopamin berubah drastis sesuai dosisnya?",
+ "dariNol": "**Simpatomimetik** meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi **katekolamin** (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — **tidak efektif oral** karena dirusak MAO/COMT di usus/hati, kerja singkat) dan **non-katekolamin** (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36).",
+ "standar": "\n{{img:s31c}}\n\n### Profil Obat Simpatomimetik Utama (slide 30-45, 57)\n{{tabel:0}}\n\n{{kotak:0}}\n- **Syok anafilaktik** (#54, #55, #57, #58, #59, #60, #61, #62, #123): obat pilihan pertama = **Epinefrin / Adrenaline**, mekanisme = **Antagonis fisiologis terhadap histamin**, afinitas reseptor = **`α1 = α2, β1 = β2`** (#59).\n- **Agonis α1 & Fenilefrin**: transduksi sinyal α1 = **Meningkatkan IP3 dan DAG** (#52, #53); midriasis lewat **α1 otot radialis pupil** (#48; tanda anak telan obat flu/dekongestan = **Dilatasi pupil / Mydriasis**, #49, #51); vasopresor tanpa stimulasi β1 = **Phenylephrine** (#130); efek terkecil pada HR pasien **transplantasi jantung** = **Phenylephrine** (#116).\n- **Dopamin, Isoproterenol, Efedrin, Glikogenolisis**: dopamin dosis tinggi vasokonstriksi lewat **α1** (#133); vasopresor tanpa stimulasi α = **Isoproterenol** (#146); kerja langsung + rilis NE = **Efedrin** (#132); benar tentang efedrin = **(1) naikkan TD, (2) takikardi, (3) mudah takifilaksis** (#119 → A); glikogenolisis oleh epinefrin = **Meningkatkan cAMP** (#137).\n{{viz:sso-reseptor-adrenergik}}\n",
+ "ringkas": [
+  "**Epinefrin** (`α1=α2, β1=β2`) = DOC **syok anafilaktik** (**antagonis fisiologis** histamin); glikogenolisis lewat **↑cAMP**.",
+  "**Fenilefrin** (murni α1, **↑IP3/DAG**) = midriasis (**otot radialis pupil**), vasopresor tanpa β1, efek terkecil pada HR transplantasi jantung.",
+  "**Dopamin dosis tinggi** = **α1** (vasokonstriksi); **Isoproterenol** = β1/β2 (tanpa α); **Efedrin** = *mixed-acting*, mudah **takifilaksis**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini mencakup 21 soal!"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan simpatomimetik langsung & campuran (slide 32-45)",
+   "kolom": [
+    "Obat",
+    "Reseptor target",
+    "Mekanisme & efek khas",
+    "Indikasi utama & catatan penting"
+   ],
+   "baris": [
+    [
+     "**Epinefrin (Adrenalin)**",
+     "**α1 = α2, β1 = β2** (#59)",
+     "Vasokonstriksi (α1), kardiostimulan (β1), bronkodilatasi (β2), **glikogenolisis via ↑cAMP** (#137). Bekerja sebagai **antagonis fisiologis terhadap histamin**!",
+     "**Lini pertama (DOC) SYOK ANAFILAKTIK** (IM 0,3-0,5 mg 1:1000, #54-62, #123), henti jantung, perpanjang anestetik lokal."
+    ],
+    [
+     "**Norepinefrin (NA)**",
+     "α1, α2, β1 (lemah β2)",
+     "Vasokonstriksi kuat (TD naik → refleks bradikardi)",
+     "Syok hipotensi / syok septik (IV)."
+    ],
+    [
+     "**Isoproterenol** (*Isoprenaline*)",
+     "**β1, β2** (**TIDAK menstimulasi reseptor α!** #146)",
+     "Kardiostimulan kuat + vasodilatasi (TD diastolik turun)",
+     "Blok jantung / bradikardia berat."
+    ],
+    [
+     "**Dopamin**",
+     "**Tergantung dosis** (slide 34): **rendah → D1** (vasodilatasi ginjal), **sedang → β1** (inotropik+), **tinggi → α1** (**vasokonstriksi**, #133)",
+     "Prekursor NE; t½ 3-5 menit (IV saja)",
+     "Syok kardiogenik / gagal jantung akut berat."
+    ],
+    [
+     "**Dobutamin**",
+     "**Selektif β1**",
+     "Meningkatkan kontraktilitas & curah jantung tanpa efek D1/D2",
+     "Gagal jantung akut & syok kardiogenik (IV)."
+    ],
+    [
+     "**Fenilefrin** (*Phenylephrine*)",
+     "**Selektif α1** (**TIDAK menstimulasi β1!** #130)",
+     "**↑IP3 dan DAG** (#52-53) → vasokonstriksi (TD naik → refleks bradikardi; **pada pasien transplantasi jantung yang ter-denervasi, hampir tidak mengubah HR** [#116]!); stimulasi **α1 otot radialis pupil → midriasis** (#48-51)",
+     "Vasopresor hipotensi anestesi (#130), dekongestan hidung (*rebound congestion* bila >3 hari/minggu), tetes mata midriatik (#48)."
+    ],
+    [
+     "**Klonidin** & **Metildopa**",
+     "**Selektif α2** sentral",
+     "Menekan aliran simpatis dari batang otak → TD turun",
+     "Hipertensi, ADHD, *withdrawal* opioid/alkohol; stop mendadak klonidin → ***rebound hypertension*** (jangan terapi dengan beta-bloker!)."
+    ],
+    [
+     "**Salbutamol (Albuterol)**",
+     "**Selektif β2**",
+     "Bronkodilatasi cepat (1-5 menit)",
+     "Serangan asma akut (inhalasi)."
+    ],
+    [
+     "**Efedrin** (*Ephedrine*)",
+     "***Mixed-acting*** (**langsung α/β + tidak langsung rilis NE**, #132)",
+     "Efektif oral, tembus BBB (stimulasi SSP — bukan depresi!), naikkan TD & takikardi, **mudah menimbulkan takifilaksis** pada pemberian berulang (#119)",
+     "Hipotensi anestesi spinal, dekongestan (pseudoefedrin)."
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa fenilefrin memiliki efek paling kecil pada denyut jantung pasien pasca-transplantasi jantung?",
+   "jawab": "Karena jantung transplantasi tidak memiliki persarafan vagus (denervasi) sehingga refleks bradikardia tidak terjadi, dan fenilefrin adalah agonis α1 murni yang tidak menstimulasi reseptor β1 jantung secara langsung."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Afinitas reseptor & jenis antagonisme Epinefrin pada syok anafilaktik",
+   "belakang": "Afinitas α1 = α2, β1 = β2 · Antagonis fisiologis terhadap histamin"
+  },
+  {
+   "depan": "Reseptor dopamin berdasarkan dosis (rendah / sedang / tinggi)",
+   "belakang": "Rendah: D1 (ginjal) · Sedang: β1 (jantung) · Tinggi: α1 (vasokonstriksi)"
+  }
+ ],
+ "istilah": [
+  "antagonis-fisiologis"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "sso-reseptor-adrenergik",
+   "tipe": "spec",
+   "file": "content/visual/sso-reseptor-adrenergik.json"
+  }
+ ]
+}

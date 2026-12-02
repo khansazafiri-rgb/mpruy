@@ -1,0 +1,1492 @@
+{
+ "error": [],
+ "peringatan": [],
+ "cakupan": {
+  "farmakologi-umum": {
+   "total": 118,
+   "tercakup": 105,
+   "dilewati": {
+    "1": "judul",
+    "24": "pembatas",
+    "37": "pembatas",
+    "56": "penutup",
+    "57": "judul",
+    "58": "profil",
+    "60": "referensi",
+    "76": "pembatas",
+    "79": "pembatas",
+    "86": "pembatas",
+    "101": "pembatas",
+    "117": "penutup",
+    "118": "penutup"
+   },
+   "belumTercakup": []
+  },
+  "interaksi-obat": {
+   "total": 58,
+   "tercakup": 52,
+   "dilewati": {
+    "1": "judul",
+    "32": "referensi",
+    "33": "referensi",
+    "34": "judul bagian",
+    "57": "penutup",
+    "58": "tugas"
+   },
+   "belumTercakup": []
+  },
+  "sistem-saraf-otonom": {
+   "total": 62,
+   "tercakup": 61,
+   "dilewati": {
+    "1": "judul"
+   },
+   "belumTercakup": []
+  },
+  "kardiovaskular": {
+   "total": 215,
+   "tercakup": 208,
+   "dilewati": {
+    "1": "judul",
+    "61": "penutup",
+    "62": "judul",
+    "77": "judul",
+    "85": "penutup",
+    "86": "judul",
+    "108": "penutup",
+    "109": "judul",
+    "170": "judul"
+   },
+   "belumTercakup": []
+  },
+  "respirasi": {
+   "total": 138,
+   "tercakup": 129,
+   "dilewati": {
+    "1": "judul",
+    "66": "judul",
+    "67": "outline",
+    "68": "referensi",
+    "69": "judul",
+    "86": "judul",
+    "108": "judul",
+    "109": "profil",
+    "138": "penutup"
+   },
+   "belumTercakup": []
+  },
+  "antibiotik": {
+   "total": 103,
+   "tercakup": 100,
+   "dilewati": {
+    "1": "judul",
+    "90": "kosong",
+    "103": "penutup"
+   },
+   "belumTercakup": []
+  },
+  "bentuk-sediaan-obat": {
+   "total": 129,
+   "tercakup": 123,
+   "dilewati": {
+    "1": "judul",
+    "51": "kosong",
+    "52": "judul",
+    "90": "penutup",
+    "91": "judul",
+    "129": "penutup"
+   },
+   "belumTercakup": []
+  },
+  "cara-waktu-pemberian": {
+   "total": 82,
+   "tercakup": 78,
+   "dilewati": {
+    "1": "judul",
+    "15": "pembatas",
+    "80": "referensi",
+    "81": "latihan",
+    "82": "latihan"
+   },
+   "belumTercakup": []
+  },
+  "dosis": {
+   "total": 35,
+   "tercakup": 32,
+   "dilewati": {
+    "1": "judul",
+    "26": "penutup",
+    "35": "penutup"
+   },
+   "belumTercakup": []
+  },
+  "penggunaan-obat-rasional": {
+   "total": 25,
+   "tercakup": 23,
+   "dilewati": {
+    "1": "judul",
+    "25": "penutup"
+   },
+   "belumTercakup": []
+  },
+  "penulisan-resep": {
+   "total": 63,
+   "tercakup": 60,
+   "dilewati": {
+    "1": "judul",
+    "58": "kosong",
+    "59": "pembatas"
+   },
+   "belumTercakup": []
+  },
+  "perihal-obat": {
+   "total": 40,
+   "tercakup": 39,
+   "dilewati": {
+    "1": "judul"
+   },
+   "belumTercakup": []
+  },
+  "obat-git": {
+   "total": 0,
+   "tercakup": 19,
+   "dilewati": {},
+   "belumTercakup": []
+  },
+  "obat-cns": {
+   "total": 134,
+   "tercakup": 172,
+   "dilewati": {
+    "1": "judul",
+    "38": "kosong",
+    "55": "penutup",
+    "73": "penutup",
+    "96": "penutup",
+    "109": "penutup",
+    "128": "kosong",
+    "134": "penutup"
+   },
+   "belumTercakup": []
+  },
+  "antibiotik-antimikobakterial": {
+   "total": 103,
+   "tercakup": 111,
+   "dilewati": {
+    "1": "judul",
+    "90": "kosong",
+    "103": "penutup"
+   },
+   "belumTercakup": []
+  },
+  "antiviral-antiparasit-antijamur": {
+   "total": 25,
+   "tercakup": 56,
+   "dilewati": {},
+   "belumTercakup": []
+  },
+  "obat-endokrin": {
+   "total": 98,
+   "tercakup": 96,
+   "dilewati": {
+    "1": "judul",
+    "98": "penutup"
+   },
+   "belumTercakup": []
+  },
+  "obat-antikanker": {
+   "total": 0,
+   "tercakup": 29,
+   "dilewati": {},
+   "belumTercakup": []
+  },
+  "interaksi-obat-uab": {
+   "total": 58,
+   "tercakup": 71,
+   "dilewati": {
+    "1": "judul",
+    "32": "referensi",
+    "33": "referensi",
+    "34": "judul bagian",
+    "57": "penutup",
+    "58": "tugas"
+   },
+   "belumTercakup": []
+  },
+  "farmakoekonomik": {
+   "total": 0,
+   "tercakup": 0,
+   "dilewati": {},
+   "belumTercakup": []
+  },
+  "farmakoimunologi": {
+   "total": 0,
+   "tercakup": 26,
+   "dilewati": {},
+   "belumTercakup": []
+  },
+  "lain-lain-gtau": {
+   "total": 0,
+   "tercakup": 69,
+   "dilewati": {},
+   "belumTercakup": []
+  }
+ },
+ "soal": 850,
+ "frekuensi": {
+  "farmakologi-umum": {
+   "pengantar-permeasi-dan-absorpsi": 10,
+   "distribusi-dan-ikatan-protein": 19,
+   "metabolisme-dan-farmakogenomik": 5,
+   "ekskresi-klirens-dan-kinetika-eliminasi": 12,
+   "farmakodinamik-kurva-dosis-respons": 12,
+   "transduksi-sinyal-regulasi-reseptor": 7
+  },
+  "interaksi-obat": {
+   "konsep-dan-interaksi-absorpsi": 10,
+   "interaksi-metabolisme-cyp450": 15,
+   "interaksi-farmakodinamik-dan-tyramine": 8,
+   "ringkasan-eso-dan-meso": 0
+  },
+  "sistem-saraf-otonom": {
+   "konsep-dasar-sso-dan-reseptor": 9,
+   "parasimpatomimetik-langsung-dan-tidak-langsung": 69,
+   "antikolinergik-dan-antinikotinik": 18,
+   "simpatomimetik-langsung": 52,
+   "simpatomimetik-tidak-langsung": 4,
+   "simpatolitik-alfa-dan-beta-bloker": 8
+  },
+  "kardiovaskular": {
+   "hipertensi-dan-diuretik": 17,
+   "antihipertensi-lain": 12,
+   "antiangina": 8,
+   "gagal-jantung-dan-antiaritmia": 0,
+   "hipolipidemik": 39,
+   "antikoagulan-dan-trombolitik": 6,
+   "antiplatelet-dan-hemostatik": 15
+  },
+  "respirasi": {
+   "bronkodilator-beta2-agonis": 13,
+   "metilxantin-dan-antikolinergik": 10,
+   "antiinflamasi-asma-dan-gina": 20,
+   "farmakokinetik-dan-alat-inhalasi": 0,
+   "obat-batuk": 12,
+   "histamin-serotonin-dan-ergot": 0
+  },
+  "antibiotik": {
+   "ringkasan-beta-laktam-dan-dinding-sel": 24,
+   "ringkasan-penghambat-protein-30s-50s": 43,
+   "ringkasan-antifolat-dan-kuinolon": 20,
+   "tautan-tb-dan-kusta": 17,
+   "tautan-antivirus": 16,
+   "tautan-antijamur": 15,
+   "tautan-antimalaria": 13,
+   "tautan-antikanker-dan-lintas-bab": 18
+  },
+  "bentuk-sediaan-obat": {
+   "bso-padat": 0,
+   "bso-setengah-padat": 1,
+   "bso-cair": 2,
+   "hitung-dosis-sediaan-injeksi": 5
+  },
+  "cara-waktu-pemberian": {
+   "rute-oral-sublingual-dan-parenteral": 11,
+   "rute-topikal-transdermal-telinga-mata": 1,
+   "rute-inhalasi-nasal-rektal-vaginal": 3,
+   "waktu-dan-interval-pemberian": 0
+  },
+  "dosis": {
+   "konsep-posologi-dan-faktor-dosis": 4,
+   "dosis-populasi-khusus": 0,
+   "latihan-hitung-dosis": 0
+  },
+  "penggunaan-obat-rasional": {
+   "konsep-pdrug-dan-6-langkah-who": 0,
+   "kriteria-penggunaan-obat-rasional": 1
+  },
+  "penulisan-resep": {
+   "struktur-resep-dan-pedoman": 7,
+   "singkatan-latin-utama": 26,
+   "iter-ne-iter-dan-apograph": 7,
+   "hitung-resep-dan-bso": 10
+  },
+  "perihal-obat": {
+   "pengertian-obat": 0,
+   "jenis-obat": 0,
+   "sumber-obat": 0,
+   "penggolongan-obat": 1,
+   "psikotropika-narkotika": 1,
+   "kedaluwarsa": 1
+  },
+  "obat-git": {
+   "obat-asam-lambung-dan-tukak-peptik": 26,
+   "prokinetik-dan-spasmolitik": 6,
+   "laksatif-pencahar": 5,
+   "antidiare-dan-adsorben": 6,
+   "antiemetik": 8,
+   "soal-lintas-bab-13": 4
+  },
+  "obat-cns": {
+   "pengantar-cns-dan-sedatif-hipnotik": 17,
+   "antikejang-antiepilepsi": 16,
+   "relaksan-otot-spasmolitik": 3,
+   "antidepresan": 15,
+   "antiparkinson": 5,
+   "antipsikotik": 16,
+   "analgesik-opioid": 9,
+   "anestetik-umum-dan-lokal": 5,
+   "toksikologi-napza-dan-alkohol": 6,
+   "migrain-vertigo-antiemetik": 4
+  },
+  "antibiotik-antimikobakterial": {
+   "prinsip-dasar-antibiotik": 9,
+   "penisilin": 8,
+   "sefalosporin": 15,
+   "karbapenem-monobaktam-glikopeptida": 7,
+   "tetrasiklin": 4,
+   "makrolida-linkosamid-kloramfenikol": 14,
+   "aminoglikosida": 10,
+   "sulfonamid-kotrimoksazol": 7,
+   "fluorokuinolon": 6,
+   "antimikobakterial-tb-kusta": 20,
+   "antijamur-metronidazol-lintas-bab": 3
+  },
+  "antiviral-antiparasit-antijamur": {
+   "antivirus-herpes-influenza-covid": 7,
+   "antivirus-hepatitis-dan-hiv": 8,
+   "antijamur": 12,
+   "antimalaria": 13,
+   "antihelmintik": 10,
+   "ektoparasit-skabies-pedikulosis": 6,
+   "soal-lintas-bab-16": 3
+  },
+  "obat-endokrin": {
+   "hipotalamus-hipofisis": 2,
+   "kortikosteroid-mekanisme-dan-efek-samping": 3,
+   "kortikosteroid-pemilihan-klinis": 7,
+   "pankreas-dan-tipe-diabetes": 2,
+   "insulin-preparat-dan-terapi": 11,
+   "obat-hipoglikemik-oral": 17,
+   "tiroid-dan-antitiroid": 8,
+   "hormon-gonad-dan-antiandrogen": 3,
+   "kontrasepsi-jenis-dan-efek-samping": 9,
+   "kontrasepsi-interaksi-obat-dan-non-hormonal": 3
+  },
+  "obat-antikanker": {
+   "sikluss-sel-dan-sitotoksik-klasik": 8,
+   "terapi-hormonal-dan-target-kanker": 3
+  },
+  "interaksi-obat-uab": {
+   "konsep-interaksi-dan-absorpsi": 3,
+   "interaksi-metabolisme-cyp-dan-teofilin": 8,
+   "interaksi-warfarin-aspirin-dan-digoksin": 4,
+   "efek-samping-obat-dan-meso": 0,
+   "soal-lintas-bab-19": 6
+  },
+  "farmakoekonomik": {
+   "evaluasi-farmakoekonomi": 2
+  },
+  "farmakoimunologi": {
+   "imunosupresan-dan-ivig": 3
+  },
+  "lain-lain-gtau": {
+   "prostaglandin-vitamin-mineral": 7,
+   "toksikologi-alkohol-dan-uji-klinis": 5
+  }
+ },
+ "penekanan": {
+  "farmakologi-umum": {
+   "pengantar-permeasi-dan-absorpsi": "penting",
+   "distribusi-dan-ikatan-protein": "sering",
+   "metabolisme-dan-farmakogenomik": "dasar",
+   "ekskresi-klirens-dan-kinetika-eliminasi": "penting",
+   "farmakodinamik-kurva-dosis-respons": "penting",
+   "transduksi-sinyal-regulasi-reseptor": "dasar"
+  },
+  "interaksi-obat": {
+   "konsep-dan-interaksi-absorpsi": "penting",
+   "interaksi-metabolisme-cyp450": "sering",
+   "interaksi-farmakodinamik-dan-tyramine": "penting",
+   "ringkasan-eso-dan-meso": "dasar"
+  },
+  "sistem-saraf-otonom": {
+   "konsep-dasar-sso-dan-reseptor": "dasar",
+   "parasimpatomimetik-langsung-dan-tidak-langsung": "sering",
+   "antikolinergik-dan-antinikotinik": "dasar",
+   "simpatomimetik-langsung": "sering",
+   "simpatomimetik-tidak-langsung": "dasar",
+   "simpatolitik-alfa-dan-beta-bloker": "dasar"
+  },
+  "kardiovaskular": {
+   "hipertensi-dan-diuretik": "penting",
+   "antihipertensi-lain": "penting",
+   "antiangina": "dasar",
+   "gagal-jantung-dan-antiaritmia": "dasar",
+   "hipolipidemik": "sering",
+   "antikoagulan-dan-trombolitik": "dasar",
+   "antiplatelet-dan-hemostatik": "penting"
+  },
+  "respirasi": {
+   "bronkodilator-beta2-agonis": "penting",
+   "metilxantin-dan-antikolinergik": "penting",
+   "antiinflamasi-asma-dan-gina": "sering",
+   "farmakokinetik-dan-alat-inhalasi": "dasar",
+   "obat-batuk": "penting",
+   "histamin-serotonin-dan-ergot": "dasar"
+  },
+  "antibiotik": {
+   "ringkasan-beta-laktam-dan-dinding-sel": "penting",
+   "ringkasan-penghambat-protein-30s-50s": "sering",
+   "ringkasan-antifolat-dan-kuinolon": "penting",
+   "tautan-tb-dan-kusta": "penting",
+   "tautan-antivirus": "penting",
+   "tautan-antijamur": "dasar",
+   "tautan-antimalaria": "dasar",
+   "tautan-antikanker-dan-lintas-bab": "penting"
+  },
+  "bentuk-sediaan-obat": {
+   "bso-padat": "dasar",
+   "bso-setengah-padat": "dasar",
+   "bso-cair": "penting",
+   "hitung-dosis-sediaan-injeksi": "sering"
+  },
+  "cara-waktu-pemberian": {
+   "rute-oral-sublingual-dan-parenteral": "sering",
+   "rute-topikal-transdermal-telinga-mata": "dasar",
+   "rute-inhalasi-nasal-rektal-vaginal": "penting",
+   "waktu-dan-interval-pemberian": "dasar"
+  },
+  "dosis": {
+   "konsep-posologi-dan-faktor-dosis": "sering",
+   "dosis-populasi-khusus": "dasar",
+   "latihan-hitung-dosis": "dasar"
+  },
+  "penggunaan-obat-rasional": {
+   "konsep-pdrug-dan-6-langkah-who": "dasar",
+   "kriteria-penggunaan-obat-rasional": "dasar"
+  },
+  "penulisan-resep": {
+   "struktur-resep-dan-pedoman": "dasar",
+   "singkatan-latin-utama": "sering",
+   "iter-ne-iter-dan-apograph": "dasar",
+   "hitung-resep-dan-bso": "penting"
+  },
+  "perihal-obat": {
+   "pengertian-obat": "dasar",
+   "jenis-obat": "dasar",
+   "sumber-obat": "dasar",
+   "penggolongan-obat": "dasar",
+   "psikotropika-narkotika": "dasar",
+   "kedaluwarsa": "dasar"
+  },
+  "obat-git": {
+   "obat-asam-lambung-dan-tukak-peptik": "sering",
+   "prokinetik-dan-spasmolitik": "dasar",
+   "laksatif-pencahar": "dasar",
+   "antidiare-dan-adsorben": "dasar",
+   "antiemetik": "penting",
+   "soal-lintas-bab-13": "dasar"
+  },
+  "obat-cns": {
+   "pengantar-cns-dan-sedatif-hipnotik": "sering",
+   "antikejang-antiepilepsi": "sering",
+   "relaksan-otot-spasmolitik": "dasar",
+   "antidepresan": "sering",
+   "antiparkinson": "dasar",
+   "antipsikotik": "sering",
+   "analgesik-opioid": "penting",
+   "anestetik-umum-dan-lokal": "dasar",
+   "toksikologi-napza-dan-alkohol": "dasar",
+   "migrain-vertigo-antiemetik": "dasar"
+  },
+  "antibiotik-antimikobakterial": {
+   "prinsip-dasar-antibiotik": "penting",
+   "penisilin": "penting",
+   "sefalosporin": "sering",
+   "karbapenem-monobaktam-glikopeptida": "dasar",
+   "tetrasiklin": "dasar",
+   "makrolida-linkosamid-kloramfenikol": "penting",
+   "aminoglikosida": "penting",
+   "sulfonamid-kotrimoksazol": "dasar",
+   "fluorokuinolon": "dasar",
+   "antimikobakterial-tb-kusta": "sering",
+   "antijamur-metronidazol-lintas-bab": "dasar"
+  },
+  "antiviral-antiparasit-antijamur": {
+   "antivirus-herpes-influenza-covid": "penting",
+   "antivirus-hepatitis-dan-hiv": "penting",
+   "antijamur": "penting",
+   "antimalaria": "sering",
+   "antihelmintik": "penting",
+   "ektoparasit-skabies-pedikulosis": "dasar",
+   "soal-lintas-bab-16": "dasar"
+  },
+  "obat-endokrin": {
+   "hipotalamus-hipofisis": "dasar",
+   "kortikosteroid-mekanisme-dan-efek-samping": "dasar",
+   "kortikosteroid-pemilihan-klinis": "penting",
+   "pankreas-dan-tipe-diabetes": "dasar",
+   "insulin-preparat-dan-terapi": "sering",
+   "obat-hipoglikemik-oral": "sering",
+   "tiroid-dan-antitiroid": "penting",
+   "hormon-gonad-dan-antiandrogen": "dasar",
+   "kontrasepsi-jenis-dan-efek-samping": "penting",
+   "kontrasepsi-interaksi-obat-dan-non-hormonal": "dasar"
+  },
+  "obat-antikanker": {
+   "sikluss-sel-dan-sitotoksik-klasik": "penting",
+   "terapi-hormonal-dan-target-kanker": "dasar"
+  },
+  "interaksi-obat-uab": {
+   "konsep-interaksi-dan-absorpsi": "dasar",
+   "interaksi-metabolisme-cyp-dan-teofilin": "sering",
+   "interaksi-warfarin-aspirin-dan-digoksin": "penting",
+   "efek-samping-obat-dan-meso": "dasar",
+   "soal-lintas-bab-19": "penting"
+  },
+  "farmakoekonomik": {
+   "evaluasi-farmakoekonomi": "penting"
+  },
+  "farmakoimunologi": {
+   "imunosupresan-dan-ivig": "penting"
+  },
+  "lain-lain-gtau": {
+   "prostaglandin-vitamin-mineral": "penting",
+   "toksikologi-alkohol-dan-uji-klinis": "penting"
+  }
+ },
+ "asetMB": 4.05,
+ "indexKB": 1910,
+ "visual": [
+  {
+   "bagian": "pengantar-permeasi-dan-absorpsi",
+   "id": "fu-ionisasi",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "pengantar-permeasi-dan-absorpsi",
+   "id": "fu-permeasi",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "distribusi-dan-ikatan-protein",
+   "id": "fu-vd",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "distribusi-dan-ikatan-protein",
+   "id": "fu-peluruhan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "metabolisme-dan-farmakogenomik",
+   "id": "fu-farmakogenomik",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "ekskresi-klirens-dan-kinetika-eliminasi",
+   "id": "fu-infus",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "ekskresi-klirens-dan-kinetika-eliminasi",
+   "id": "fu-ordenol",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "ekskresi-klirens-dan-kinetika-eliminasi",
+   "id": "fu-klirens",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "farmakodinamik-kurva-dosis-respons",
+   "id": "fu-dosisrespons",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "farmakodinamik-kurva-dosis-respons",
+   "id": "fu-ti",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "farmakodinamik-kurva-dosis-respons",
+   "id": "fu-antagonis",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "transduksi-sinyal-regulasi-reseptor",
+   "id": "fu-reseptor",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "transduksi-sinyal-regulasi-reseptor",
+   "id": "fu-upregulasi",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "konsep-dan-interaksi-absorpsi",
+   "id": "io-jenis",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "interaksi-metabolisme-cyp450",
+   "id": "io-cyp",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "interaksi-metabolisme-cyp450",
+   "id": "io-ketokonazol",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "interaksi-metabolisme-cyp450",
+   "id": "io-pasangan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "interaksi-farmakodinamik-dan-tyramine",
+   "id": "io-tiramin",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "konsep-dasar-sso-dan-reseptor",
+   "id": "sso-efek-organ",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "parasimpatomimetik-langsung-dan-tidak-langsung",
+   "id": "sso-sinaps",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "parasimpatomimetik-langsung-dan-tidak-langsung",
+   "id": "sso-pupil",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "parasimpatomimetik-langsung-dan-tidak-langsung",
+   "id": "sso-glaukoma",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "parasimpatomimetik-langsung-dan-tidak-langsung",
+   "id": "sso-organofosfat",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "parasimpatomimetik-langsung-dan-tidak-langsung",
+   "id": "sso-pasangan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "simpatomimetik-langsung",
+   "id": "sso-reseptor-adrenergik",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "hipertensi-dan-diuretik",
+   "id": "cvs-nefron",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "hipertensi-dan-diuretik",
+   "id": "cvs-raas",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antihipertensi-lain",
+   "id": "cvs-pilih",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antiangina",
+   "id": "cvs-angina",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "hipolipidemik",
+   "id": "cvs-statin",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "hipolipidemik",
+   "id": "cvs-lipid",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antikoagulan-dan-trombolitik",
+   "id": "cvs-hemostasis",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "bronkodilator-beta2-agonis",
+   "id": "res-beta2",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "metilxantin-dan-antikolinergik",
+   "id": "res-serangan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "metilxantin-dan-antikolinergik",
+   "id": "res-banding",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antiinflamasi-asma-dan-gina",
+   "id": "res-tahap-asma",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antiinflamasi-asma-dan-gina",
+   "id": "res-pasangan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "obat-batuk",
+   "id": "res-batuk",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "ringkasan-beta-laktam-dan-dinding-sel",
+   "id": "ab-target",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "ringkasan-beta-laktam-dan-dinding-sel",
+   "id": "ab-sefalosporin",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "ringkasan-beta-laktam-dan-dinding-sel",
+   "id": "ab-dindingsel",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "ringkasan-beta-laktam-dan-dinding-sel",
+   "id": "ab-alergi",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "ringkasan-penghambat-protein-30s-50s",
+   "id": "ab-ribosom",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "ringkasan-penghambat-protein-30s-50s",
+   "id": "ab-efek",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "ringkasan-antifolat-dan-kuinolon",
+   "id": "ab-folat",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "bso-padat",
+   "id": "bso-peta",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "bso-setengah-padat",
+   "id": "bso-pohon",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "bso-setengah-padat",
+   "id": "bso-banding",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "bso-cair",
+   "id": "bso-persen",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "hitung-dosis-sediaan-injeksi",
+   "id": "bso-injeksi",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "rute-oral-sublingual-dan-parenteral",
+   "id": "rute-firstpass",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "rute-oral-sublingual-dan-parenteral",
+   "id": "rute-pohon",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "rute-oral-sublingual-dan-parenteral",
+   "id": "rute-kurva",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "rute-topikal-transdermal-telinga-mata",
+   "id": "rute-banding",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "dosis-populasi-khusus",
+   "id": "dos-ginjal",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "dosis-populasi-khusus",
+   "id": "dos-bb",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "latihan-hitung-dosis",
+   "id": "dos-sirup",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "konsep-pdrug-dan-6-langkah-who",
+   "id": "por-langkah",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "konsep-pdrug-dan-6-langkah-who",
+   "id": "por-skor",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "kriteria-penggunaan-obat-rasional",
+   "id": "por-isu",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "struktur-resep-dan-pedoman",
+   "id": "rsp-anatomi",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "singkatan-latin-utama",
+   "id": "rsp-singkatan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "iter-ne-iter-dan-apograph",
+   "id": "rsp-iter",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "hitung-resep-dan-bso",
+   "id": "rsp-suspensi",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "penggolongan-obat",
+   "id": "po-lingkaran",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "penggolongan-obat",
+   "id": "po-pohon",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "psikotropika-narkotika",
+   "id": "po-golongan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "kedaluwarsa",
+   "id": "po-shelf",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "obat-asam-lambung-dan-tukak-peptik",
+   "id": "git-parietal",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "obat-asam-lambung-dan-tukak-peptik",
+   "id": "git-pohon",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "laksatif-pencahar",
+   "id": "git-laksatif",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antidiare-dan-adsorben",
+   "id": "git-antidiare",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antiemetik",
+   "id": "git-antiemetik",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "pengantar-cns-dan-sedatif-hipnotik",
+   "id": "cns-gaba",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "pengantar-cns-dan-sedatif-hipnotik",
+   "id": "cns-kurva-sedatif",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antikejang-antiepilepsi",
+   "id": "cns-epilepsi",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antidepresan",
+   "id": "cns-antidepresan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antiparkinson",
+   "id": "cns-parkinson",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antipsikotik",
+   "id": "cns-jalur-dopamin",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "analgesik-opioid",
+   "id": "cns-opioid",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "toksikologi-napza-dan-alkohol",
+   "id": "cns-antidot",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "prinsip-dasar-antibiotik",
+   "id": "ab2-pmc",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "penisilin",
+   "id": "ab2-penisilin",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "sulfonamid-kotrimoksazol",
+   "id": "ab2-hamil",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antimikobakterial-tb-kusta",
+   "id": "ab2-tb",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antimikobakterial-tb-kusta",
+   "id": "ab2-tb-es",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antimikobakterial-tb-kusta",
+   "id": "ab2-kusta",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antivirus-herpes-influenza-covid",
+   "id": "av-siklus",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antivirus-herpes-influenza-covid",
+   "id": "av-asiklovir",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antijamur",
+   "id": "av-jamur",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antijamur",
+   "id": "av-pohon-jamur",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antimalaria",
+   "id": "av-malaria",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "antihelmintik",
+   "id": "av-cacing",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "ektoparasit-skabies-pedikulosis",
+   "id": "av-skabies",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "hipotalamus-hipofisis",
+   "id": "end-pasangan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "kortikosteroid-pemilihan-klinis",
+   "id": "end-steroid",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "insulin-preparat-dan-terapi",
+   "id": "end-kurva-insulin",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "obat-hipoglikemik-oral",
+   "id": "end-betacell",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "obat-hipoglikemik-oral",
+   "id": "end-oho",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "tiroid-dan-antitiroid",
+   "id": "end-tiroid",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "tiroid-dan-antitiroid",
+   "id": "end-antitiroid",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "hormon-gonad-dan-antiandrogen",
+   "id": "end-gnrh",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "kontrasepsi-jenis-dan-efek-samping",
+   "id": "end-kontrasepsi",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "sikluss-sel-dan-sitotoksik-klasik",
+   "id": "kan-siklus",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "sikluss-sel-dan-sitotoksik-klasik",
+   "id": "kan-pasangan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "sikluss-sel-dan-sitotoksik-klasik",
+   "id": "kan-mtx",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "konsep-interaksi-dan-absorpsi",
+   "id": "iu-pasangan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "interaksi-metabolisme-cyp-dan-teofilin",
+   "id": "iu-teofilin",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "interaksi-warfarin-aspirin-dan-digoksin",
+   "id": "iu-warfarin",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "interaksi-warfarin-aspirin-dan-digoksin",
+   "id": "iu-digoksin",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "evaluasi-farmakoekonomi",
+   "id": "eko-icer",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "evaluasi-farmakoekonomi",
+   "id": "eko-jenis",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "imunosupresan-dan-ivig",
+   "id": "imun-ildua",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "imunosupresan-dan-ivig",
+   "id": "imun-banding",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "prostaglandin-vitamin-mineral",
+   "id": "gtau-vitd",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "prostaglandin-vitamin-mineral",
+   "id": "gtau-pasangan",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "toksikologi-alkohol-dan-uji-klinis",
+   "id": "gtau-metanol",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  },
+  {
+   "bagian": "toksikologi-alkohol-dan-uji-klinis",
+   "id": "gtau-uji",
+   "status": "dicek-sumber",
+   "oleh": "claude"
+  }
+ ],
+ "perluDicek": {
+  "interaksi-metabolisme-cyp450": [
+   "⚠️ QC kunci soal #16 (status meragukan): Kalimat stem kontradiktif (\"tidak menghambat sitokrom P450 ... yang tidak boleh diberikan\"). Amiodaron memang menghambat CYP2C9 dan menaikkan efek warfarin sehingga kunci A masuk akal untuk pertanyaan \"tidak boleh diberikan\".",
+   "⚠️ QC kunci soal #17 (status meragukan): Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Procainamide (tidak menghambat/menginduksi CYP450)"
+  ],
+  "antikolinergik-dan-antinikotinik": [
+   "⚠️ **Soal #2 dan #3 berstatus `meragukan`**: (1) pada **soal #2** (bukan efek keracunan atropin → kunci **Diare**, karena atropin justru menyebabkan konstipasi; catatan: opsi B Anemia juga bukan efek atropin, tetapi Diare adalah lawan langsung kerja antikolinergik); (2) pada **soal #3** (intoksikasi akut Atropin, tipe 1234 → kunci **B (1) Hipertermi, (3) Takikardi**; catatan: pernyataan (4) penurunan bising usus sebenarnya juga benar secara klinis, namun format 1234 tidak menyediakan opsi `(1),(3),(4)` karena (2) Miosis salah)."
+  ],
+  "antiinflamasi-asma-dan-gina": [
+   "⚠️ QC kunci soal #15 (status meragukan): Opsi tidak memuat kortikosteroid (kunci teks bebas); soal tidak dapat dinilai dari pilihan yang ada. Kortikosteroid memang menghambat fosfolipase A2 (melalui lipokortin)."
+  ],
+  "ringkasan-beta-laktam-dan-dinding-sel": [
+   "⚠️ **Soal #88 berstatus `meragukan`**: stem tabulasi hanya mencantumkan dua pernyataan `(1) Vancomycin (2) Penisilin G` namun kuncinya **C (2), (4)** (pernyataan 3 & 4 hilang di tabulasi; bandingkan dengan soal #10 bab 15 di mana Penisilin G berada di nomor 4). Pastikan ingat **Penisilin G** sebagai terapi utama sifilis primer."
+  ],
+  "ringkasan-penghambat-protein-30s-50s": [
+   "⚠️ **Soal #104 bertipe `short`** (efek samping Kloramfenikol pada anak tifoid → jawaban `(4) saja — Anemia aplastik`, identik dengan soal #31 bab 15)."
+  ],
+  "tautan-tb-dan-kusta": [
+   "⚠️ Seluruh 15 soal bagian ini berada di luar slide dosen bab 6 (sumber: Katzung bab 47 di Bab 15). Soal **#30 & #42 berstatus `meragukan`**; soal **#45 & #46 bertipe `short`** (identik dengan soal #16 & #17 Bab 15)."
+  ],
+  "tautan-antivirus": [
+   "⚠️ Seluruh 15 soal antivirus ini berada di luar slide bab 6 (slide 4 hanya menyebut ruang lingkup virus); materi lengkap ada di Bab 16."
+  ],
+  "tautan-antijamur": [
+   "⚠️ Seluruh 15 soal antijamur ini berada di luar slide bab 6 (materi lengkap di Bab 16)."
+  ],
+  "tautan-antimalaria": [
+   "⚠️ Seluruh 12 soal antimalaria ini berada di luar slide bab 6 (materi lengkap di Bab 16). Soal **#47 bertipe `short`** dan soal **#146 berstatus `meragukan`** (identik dengan soal #16 & #21 Bab 16)."
+  ],
+  "tautan-antikanker-dan-lintas-bab": [
+   "⚠️ Seluruh 15 soal bagian ini berada di luar slide bab 6; silakan buka bab rujukan di tautan bawah untuk penjelasan lengkapnya."
+  ],
+  "hitung-dosis-sediaan-injeksi": [
+   "⚠️ QC kunci soal #4 (status meragukan): Perhitungan: 5 mg/kg/hari × 4,5 kg = 22,5 mg/hari ÷ 3 = 7,5 mg per kali; pada 50 mg/mL = 0,15 mL. Tidak ada opsi 0,15 mL; kunci A (0,07 mL) hanya cocok bila konsentrasi 100 mg/mL. Soal kembar #5 (75 mg/mL) kuncinya 0,1 mL benar."
+  ],
+  "struktur-resep-dan-pedoman": [
+   "⚠️ QC kunci soal #1 (status disimpulkan): Soal kembar dari bab Perihal Obat (#3): slide Perihal Obat hal 39 hanya menyebut keamanan pemakaian tidak dapat dipertanggungjawabkan; angka 90% tidak ada di slide."
+  ],
+  "iter-ne-iter-dan-apograph": [
+   "⚠️ QC kunci soal #21 (status meragukan): Gambar soal: Spironolactone, Simvastatin, Lisinopril masing-masing No. XXX, S 1 d.d. tabl. I, Iter 2x. Dengan iter 2x total pengambilan 3 kali (3 bulan, sesuai logika soal #26-#27), jadi pernyataan (1) \"2 bulan\" salah; kunci B (1),(3) bermasalah. Pernyataan (4) memang salah (ACE inhibitor + spironolakton menyebabkan hiperkalemia, bukan hipokalemia)."
+  ],
+  "sumber-obat": [
+   "Kategori sumber pada tabel (mis. morfin dan atropin digolongkan ‘daun’/‘bunga’ di slide) disalin persis dari slide; asal-usul tanamannya di buku farmakologi bisa berbeda (morfin berasal dari getah buah opium, Papaver somniferum). Jangan menjawab soal asal tanaman hanya dari tabel ini."
+  ],
+  "psikotropika-narkotika": [
+   "⚠️ Kunci soal #2 (halusinogen = narkotika) **tidak cocok dengan slide**: slide 30-34 menempatkan halusinogen (LSD, DMT, psilosibin) di bawah **psikotropika**, dengan LSD-25 dan psilosibin sebagai psikotropika golongan I. Dasar kunci kemungkinan UU Narkotika yang lebih baru, yang tidak ada di slide. Hafalkan kunci untuk ujian, tetapi tahu bahwa slide dosen mengelompokkannya sebagai psikotropika. Mohon dicek ke dosen."
+  ],
+  "kedaluwarsa": [
+   "⚠️ **Soal #3 bertentangan dengan slide.** Kunci tabulasi: ‘kadar obat tinggal 90%’. Slide 39 hanya menyebut bahwa pada tanggal itu **keamanan pemakaian tidak dapat dipertanggungjawabkan lagi**, yang cocok dengan opsi C (‘efek obat sudah tidak dapat dipertanggungjawabkan’). Angka 90% adalah definisi umum di farmasi (potensi minimum yang masih diterima), tetapi **tidak ada di slide**. Hafalkan kunci tabulasi (90%) untuk ujian, dan catat selisihnya."
+  ],
+  "obat-asam-lambung-dan-tukak-peptik": [
+   "⚠️ **Tidak ada slide dosen untuk bab Obat GIT**; seluruh materi bagian ini bersumber dari **buku Katzung 14e bab 62 (PDF hal. 1-10)** dan soal tabulasi. Bila slide dosen GIT tersedia, mohon unggah untuk verifikasi detail lokal.",
+   "⚠️ **Soal #15 berstatus `meragukan`** (tukak peptik sering kambuh → kunci **Ranitidine, preparat bismuth, dan omeprazol**; catatan di soal asli bahkan menulis \"ranitidin, antasida, bismuth\"). Pada praktik standar Katzung bab 62, kombinasi H2RA (ranitidin) + PPI (omeprazol) + bismut tanpa antibiotik bukan regimen eradikasi *H. pylori* baku (bandingkan dengan soal #24 yang memakai Ranitidin + Amoksisilin + Omeprazol). Hafalkan kunci untuk ujian, sambil pahami prinsip eradikasi *H. pylori* (PPI + antibiotik)."
+  ],
+  "prokinetik-dan-spasmolitik": [
+   "⚠️ **Tidak ada slide dosen**; materi bagian ini bersumber dari **buku Katzung 14e bab 62 (PDF hal. 10-12)** dan farmakologi sistem saraf otonom (untuk hyoscine)."
+  ],
+  "laksatif-pencahar": [
+   "⚠️ **Tidak ada slide dosen**; materi bagian ini bersumber dari **buku Katzung 14e bab 62 (PDF hal. 12-14)** dan pengetahuan interaksi kelasi tetrasiklin (bab 15)."
+  ],
+  "antidiare-dan-adsorben": [
+   "⚠️ **Tidak ada slide dosen**; materi bagian ini bersumber dari **buku Katzung 14e bab 62 (PDF hal. 14-15)** dan soal tabulasi. Di Katzung, bismut subsalisilat terutama dibahas pada kelompok senyawa koloidal/antisekretorik, namun pada soal tabulasi #3, #6, dan #42 dimasukkan dalam golongan **adsorben** bersama atapulgit dan kaolin-pektin — ikuti pengelompokan soal ini untuk ujian."
+  ],
+  "antiemetik": [
+   "⚠️ **Tidak ada slide dosen**; materi bagian ini bersumber dari **buku Katzung 14e bab 62 (PDF hal. 17-20)** dan soal tabulasi."
+  ],
+  "soal-lintas-bab-13": [
+   "⚠️ **Soal #14, #26, #31, dan #33 tidak termasuk isi Katzung bab 62 (GIT)**; penjelasan disusun dari farmakologi baku (Katzung bab 16 & 36) dan lintas bab Perihal Obat / Respirasi."
+  ],
+  "pengantar-cns-dan-sedatif-hipnotik": [
+   "⚠️ Slide 7 hanya berisi teks \"Drug target\" dan `[gambar WMF]` yang tidak terender di PDF rekonstruksi. Materi sedatif-hipnotik di bawah ini menggabungkan slide 9-26 dengan **buku Katzung 14e bab 22 (PDF hal. 135-149)** untuk melengkapi farmakokinetik benzodiazepin, kurva dosis-respons, rebound insomnia, dan flumazenil.",
+   "⚠️ Soal #44 (mula kerja sedatif/narkotik intranasal → distribusi langsung ke SSP) dan soal #70 (singkatan resep `p.r.n. tabl. I a.n.` = bila perlu 1 tablet sebelum tidur malam) merupakan soal lintas bab Cara Pemberian & Penulisan Resep."
+  ],
+  "antikejang-antiepilepsi": [
+   "⚠️ Slide 29 dan 31 hanya berisi `[gambar WMF]` yang tidak terender. Materi detail efek samping fenitoin (hiperplasia gingiva, osteomalasia/defisiensi vitamin D), teratogenisitas OAE, primidon, vigabatrin, dan status epileptikus dilengkapi dari **buku Katzung 14e bab 24 (PDF hal. 150-180)**.",
+   "⚠️ **Slide 34 menulis**: \"Carbamazepin metabolism can be induced by eritromisin\". Secara farmakologi baku (dan Katzung), **eritromisin adalah inhibitor CYP3A4** yang **menghambat** metabolisme karbamazepin (sehingga kadar karbamazepin naik menjadi toksik), sama seperti simetidin. Karbamazepin sendiri bersifat *autoinduction*.",
+   "⚠️ **Soal #29 bertipe `short` (`status_kunci: meragukan`)**: soal meminta memilih satu obat antikejang oral (Obat A-E) setara Fenitoin berdasarkan tabel perbandingan farmakokinetik yang **tidak terlampir di lembar tabulasi asli**. Tidak mungkin menentukan huruf A-E tanpa tabelnya — catat untuk ditanyakan ke dosen/teman kelas."
+  ],
+  "antidepresan": [
+   "⚠️ **Soal #40 bertipe `short` (`status_kunci: meragukan`)**: soal mengacu pada nomor-nomor pada gambar skema sinaps antidepresan yang **tidak terlampir di tabulasi asli**. Sebagai pegangan belajar: **Bupropion** menghambat NET/DAT (NDRI), **Phenelzine** menghambat MAO di intrasel presinaps, **Amitriptyline** menghambat SERT/NET (+ blok M/H1/α1), dan **Fluoxetine** menghambat SERT secara selektif.",
+   "⚠️ Detail efek samping overdosis TCA (koma, konvulsi, depresi napas, takikardi pada soal #25) dan indikasi PMDD/berhenti merokok (soal #12) melengkapi slide 62-65 dari buku teks/Katzung."
+  ],
+  "antiparkinson": [
+   "⚠️ **Soal #41 bertipe `short` (`status_kunci: meragukan`)**: gambar skema mekanisme kerja antiparkinson tidak terlampir di tabulasi asli. Pegangan: Levodopa = prekursor masuk otak → dopamin; Pramipexole & Ropinirole = agonis langsung reseptor dopamin postsinaps; Selegiline = inhibitor MAO-B intrasel/otak; Tolcapone = inhibitor COMT (perifer & sentral).",
+   "⚠️ Nama spesifik **bromokriptin** sebagai agonis dopamin derivat ergot (soal #57; slide 86 hanya menyebut \"ergot-derived agonists\") dan **fisostigmin** sebagai antidotum keracunan antikolinergik trihexyphenidyl (soal #74) berasal dari farmakologi baku/Katzung."
+  ],
+  "antipsikotik": [
+   "⚠️ Detail **Neuroleptic Malignant Syndrome (NMS)** (demam 40 °C, rigiditas, CK naik, mioglobinuria, terapi bromokriptin pada soal #1, #27, #61), klasifikasi **reaksi alergi tipe II** untuk agranulositosis (soal #72), dan afinitas D2 haloperidol vs risperidon (soal #31) berasal dari farmakologi baku/Katzung (tidak diuraikan rinci di slide 98-108)."
+  ],
+  "analgesik-opioid": [
+   "⚠️ Detail efek samping **ileus paralitik** loperamid (soal #91), **mulut kering** morfin (soal #76), dan pilihan sediaan **transdermal** (klonidin, estradiol, fentanil, skopolamin vs amfetamin pada soal #92) melengkapi slide 117-127 dari farmakologi baku/Katzung."
+  ],
+  "anestetik-umum-dan-lokal": [
+   "⚠️ **Tidak ada slide dosen untuk anestetik lokal maupun anestetik inhalasi** pada bab ini; seluruh isi bagian ini disusun dari soal tabulasi (#42, #89, #90, #93) dan pengetahuan farmakologi baku (Katzung bab 25-26)."
+  ],
+  "toksikologi-napza-dan-alkohol": [
+   "⚠️ **Tidak ada slide dosen khusus untuk intoksikasi amfetamin dan metanol** pada bab ini (slide 15 hanya menyebut etanol sebagai sedatif-hipnotik); materi bagian ini disusun dari soal tabulasi (#62, #69, #82, #88, #95, #96) dan farmakologi baku (Katzung bab 23 & 58)."
+  ],
+  "migrain-vertigo-antiemetik": [
+   "⚠️ Rincian terapi abortif vs profilaksis migrain (soal #11, #49) dan penggunaan difenhidramin pada vertigo vestibular (soal #66) berasal dari materi lintas bab (Respirasi/Histamin & Katzung bab 16), melengkapi slide 6 dan 93."
+  ],
+  "prinsip-dasar-antibiotik": [
+   "⚠️ Slide 9 mencantumkan \"Vankomisin\" di bawah golongan Aminoglikosida. Ini kemungkinan keliru cetak di slide: pada slide 13 dan 45, vankomisin dengan jelas termasuk golongan **glikopeptida** (penghambat dinding sel), bukan aminoglikosida.",
+   "⚠️ Konsep lintas bab pada soal #25, #30, #45, #83, #84 tidak dibahas rinci di slide bab ini: (1) soal #30: **fluorokuinolon (ciprofloxacin)** dan aminoglikosida bersifat *concentration-dependent killing*, sedangkan beta-laktam dan vankomisin bersifat *time-dependent* (dari buku teks/tabulasi); (2) soal #25 & #83: obat sangat lipofilik (diazepam/benzodiazepin) dihitung dosisnya berdasarkan **berat badan nyata (aktual)** karena terdistribusi ke jaringan lemak, sedangkan obat hidrofilik (aminoglikosida, digoksin) berdasarkan **berat badan ideal**; (3) soal #84: otitis media purulenta pada anak diterapi antibiotik **peroral** (sistemik) agar menembus mukosa telinga tengah."
+  ],
+  "penisilin": [
+   "⚠️ Pada soal #24 tentang eradikasi *Helicobacter pylori* (amoksisilin, metronidazol, klaritromisin, tinidazol), rincian regimen *H. pylori* berasal dari panduan klinis/textbook (slide 57 hanya menyebut tetrasiklin untuk *H. pylori*)."
+  ],
+  "sefalosporin": [
+   "⚠️ Penjelasan ekskresi hepatobilier ceftriaxone & cefoperazone untuk soal #2 (gagal liver) dan keamanan sefalosporin pada kehamilan untuk soal #11 berasal dari farmakologi baku/Katzung (slide 35 hanya menampilkan tidak adanya penyesuaian dosis ginjal untuk ceftriaxone).",
+   "⚠️ Perhatikan perbedaan kunci antara soal #38 (wanita hamil gonore alergi amoksisilin dosis tunggal → kunci **Ceftriaxone**) dengan soal #47 dan #70 yang stem-nya hampir identik namun kuncinya **Spectinomycin** (lihat bagian Aminoglikosida). Kemungkinan karena di soal #38 pilihan Spectinomycin tidak ada, sedangkan di #47 & #70 pilihan Spectinomycin tersedia."
+  ],
+  "karbapenem-monobaktam-glikopeptida": [
+   "⚠️ Soal #63 menanyakan alasan kombinasi **imipenem + cilastatin** (kunci: menghambat kerusakan imipenem oleh enzim dihidropeptidase/dipeptidase tubulus ginjal). Detail cilastatin tidak tertulis di slide 43-44, melainkan dari buku teks/Katzung (imipenem diinaktivasi oleh dihidropeptidase-1 di tubulus ginjal menjadi metabolit nefrotoksik sehingga selalu dikombinasi cilastatin)."
+  ],
+  "tetrasiklin": [
+   "⚠️ Detail pada soal #37 & #73 (lama terapi sifilis primer 15 hari dan **sindrom Fanconi** akibat tetrasiklin kedaluwarsa/*out of date*) tidak tertulis di slide 54-58, melainkan dari buku teks/tabulasi."
+  ],
+  "makrolida-linkosamid-kloramfenikol": [
+   "⚠️ Beberapa detail pada soal tidak tertulis eksplisit di slide bab ini: (1) **Tiamfenikol** (analog kloramfenikol dengan risiko anemia aplastik jauh lebih rendah) dipakai untuk demam tifoid anak pada soal #7, #23, #51; (2) **Eritromisin** menghambat CYP sehingga meningkatkan kadar karbamazepin pada soal #53 (sedangkan azitromisin tidak); (3) **Azitromisin** sebagai makrolida pilihan untuk uretritis gonore/koinfeksi klamidia pada soal #27. Semua sesuai farmakologi baku/Katzung.",
+   "⚠️ QC kunci soal #19 (status meragukan): Pada tonsilofaringitis (GAS) kotrimoksazol bukan pilihan rasional; kunci C (makrolid + kotrimoksazol) patut dipertanyakan. Alergi amoksisilin biasanya membuat makrolid pilihan, sefalosporin generasi 1 kadang dapat."
+  ],
+  "aminoglikosida": [
+   "⚠️ **Spektinomisin** (soal #47 & #70) hanya disebut pada judul slide 73 tanpa penjelasan isi di slide. Menurut buku teks (Katzung), spektinomisin adalah aminosiklitol (kerabat aminoglikosida) yang diberikan sebagai **injeksi IM dosis tunggal (2 g)** untuk **gonore** pada pasien yang **alergi beta-laktam (penisilin/amoksisilin) atau hamil**. Soal #29 (kontraindikasi tetes telinga neomisin pada perforasi membran timpani) dan soal #20 (IBW untuk kanamisin) juga berasal dari pengetahuan farmakologi baku/tabulasi."
+  ],
+  "fluorokuinolon": [
+   "⚠️ Efek samping **tendinitis/ruptur tendon Achilles** (soal #77), frekuensi pemberian **levofloxacin 1×/hari** (soal #86), dan indikasi **ciprofloxacin untuk tifoid dewasa** (soal #13) berasal dari farmakologi baku/Katzung (slide 92 hanya menulis artropati/kerusakan kartilago)."
+  ],
+  "antimikobakterial-tb-kusta": [
+   "⚠️ **Tidak ada slide dosen untuk antimikobakterial (TB & kusta)**; seluruh materi bagian ini bersumber dari **buku Katzung 14e bab 47 (PDF hal. 104-114)** dan soal tabulasi. Dosis program TB/kusta nasional Indonesia (seperti kombipak, 3HR untuk LTBI, atau MDT kusta WHO) kadang sedikit berbeda dengan regimen AS di Katzung — perhatikan catatan di kotak ujian.",
+   "⚠️ **Soal #16 dan #17 bertipe `short` (`status_kunci: meragukan`)** karena kunci berupa teks bebas tanpa pilihan huruf. Keduanya tetap sesuai dengan prinsip farmakokinetik Katzung hal. 105-109 (RHZ aman di gagal ginjal, hindari streptomisin & sesuaikan ethambutol; hindari PZA pada gangguan hati).",
+   "⚠️ **Soal #54** (kombipak TB 2 bulan pertama: kunci Isoniazid, Rifampin, Pyrazinamide, Pyridoxine), **soal #62 & #67** (dosis spesifik MDT kusta WHO), **soal #75** (LTBI: INH + Rifampin harian 3 bulan), dan **soal #87** (edukasi TB) merujuk pada pedoman program TB/kusta Indonesia/WHO yang melengkapi Katzung 14e.",
+   "⚠️ QC kunci soal #18 (status meragukan): Catatan di dalam stem menyatakan pil KB diganti suntik/susuk/implan, sedangkan kunci A \"terapi non-hormonal\" bertentangan dengan catatan itu. Rifampisin menurunkan efektivitas pil kombinasi, DMPA paling sedikit terpengaruh.",
+   "⚠️ QC kunci soal #44 (status meragukan): Eritema nodosum leprosum (reaksi lepra tipe 2) bukan efek samping dapson; dapson menyebabkan hemolisis/methemoglobinemia/hipersensitivitas. Thalidomid justru terapi ENL. Kunci patut dipertanyakan."
+  ],
+  "antijamur-metronidazol-lintas-bab": [
+   "⚠️ Rincian mekanisme sinergi amfoterisin B + flusitosin (soal #81), efek samping hipokalemia/hipomagnesemia amfoterisin B (soal #88), dan spektrum indikasi metronidazol (soal #48) berasal dari materi bab 16 (antiviral-antiparasit-antijamur) dan Katzung 14e, bukan dari slide bab 15."
+  ],
+  "antivirus-hepatitis-dan-hiv": [
+   "⚠️ Detail **Zidovudine (AZT)** untuk profilaksis ibu hamil HIV (soal #8), efek samping **anemia/trombositopenia/neutropenia** (soal #4, #34), mekanisme **interferon** pada HCV (soal #5), dan pilihan **efavirenz pada koinfeksi HIV-TB** (soal #48) melengkapi slide 9-14 dari panduan ART/Katzung."
+  ],
+  "antijamur": [
+   "⚠️ **Soal #1, #2, #3, dan #27 bertipe `short`** (soal #27 berstatus `meragukan` karena gambar obat tidak terlampir pada sheet tabulasi asli). Untuk #1, #2, #3 jawabannya terverifikasi penuh oleh slide 21-23: #1 = itraconazole tidak menembus BBB & tidak mengganggu hormonal; #2 = voriconazole/itraconazole/posaconazole untuk aspergillosis; #3 = griseofulvin oral untuk *gray patch* tinea kapitis."
+  ],
+  "antimalaria": [
+   "⚠️ **Tidak ada slide dosen untuk antimalaria**; seluruh materi bagian ini bersumber dari **buku Katzung 14e bab 52 (PDF hal. 26-46)** serta pedoman malaria Kemenkes RI (untuk regimen DHP + primakuin).",
+   "⚠️ **Soal #21 berstatus `meragukan`** (ibu hamil 24 minggu *P. falciparum* dari Maluku → kunci **Quinine + Clindamycin**; menurut pedoman WHO/Katzung, Quinine + Clindamycin adalah pilihan utama trimester 1 dan alternatif aman trimester 2-3, sementara ACT juga mulai dipakai pada trimester 2-3). **Soal #16 bertipe `short`** (kemoprofilaksis ibu hamil → Klorokuin/Meflokuin)."
+  ],
+  "antihelmintik": [
+   "⚠️ **Tidak ada slide dosen untuk antihelmintik**; seluruh materi bagian ini bersumber dari **buku Katzung 14e bab 53 (PDF hal. 47-56)** dan pedoman program POMP Filariasis Kemenkes RI.",
+   "⚠️ **Soal #31 berstatus `meragukan`** (anak 5 tahun gatal anus malam hari + cacing kecil di dubur = enterobiasis, tipe 1234): kunci **B (1) Albendazole, (3) Mebendazole** — sepenuhnya sesuai dengan Katzung bab 53 (kedua benzimidazol adalah lini pertama enterobiasis; oxantel pamoate khusus *Trichuris*, bukan *Enterobius*)."
+  ],
+  "ektoparasit-skabies-pedikulosis": [
+   "⚠️ **Tidak ada slide dosen maupun bab Katzung yang memuat antiskabies/pedikulosis di PDF bab ini**; seluruh materi bagian ini disusun dari soal tabulasi (#20, #23, #24, #26, #30, #40) dan farmakologi dermatologi baku."
+  ],
+  "soal-lintas-bab-16": [
+   "⚠️ Soal #22, #52, dan #55 merupakan soal lintas bab (bukan materi slide antivirus/antijamur maupun Katzung bab 52-53); silakan pelajari detail lengkapnya pada bab Antibiotik dan Obat CNS lewat tautan di bawah."
+  ],
+  "hipotalamus-hipofisis": [
+   "⚠️ Pada **soal #8** (akromegali, tipe 1234: `(1) Somatropin (2) Octreotide (3) Pegvisomant (4) Bromocriptine`), kunci tabulasi adalah **C (2), (4)** (Octreotide & Bromocriptine). Perlu dicatat bahwa menurut **slide 6**, **Pegvisomant** (nomor 3) sebenarnya juga merupakan antagonis reseptor GH untuk akromegali; kunci memilih C (2), (4) kemungkinan karena pada format pilihan 1234 tidak ada kombinasi `(2), (3), (4)` (pilihan A mengandung nomor 1 Somatropin yang merupakan GH agonis sehingga salah). Hafalkan kunci C untuk ujian sambil memahami peran Pegvisomant di slide 6."
+  ],
+  "kortikosteroid-mekanisme-dan-efek-samping": [
+   "⚠️ Soal #23 (kondisi yang menurunkan konsentrasi kortikosteroid plasma → kunci **Kurang gizi**), detail **maturasi paru janin** dan **katarak** pada soal #46, serta pilihan **Methylprednisolon & Betamethason** untuk dermatitis kontak iritan (soal #22) merupakan pengetahuan farmakologi klinis baku di luar teks persis slide 15-27."
+  ],
+  "insulin-preparat-dan-terapi": [
+   "⚠️ **Soal #2 bertipe `short` (`status_kunci: meragukan`)**: opsi E tidak lengkap di lembar tabulasi asli (kasus DM tipe 2 dengan ulkus kaki berborok → jawaban **Insulin**, identik dengan soal #4).",
+   "⚠️ Penjelasan keamanan **insulin pada DM gestasional** (soal #32, #58), **komplikasi jangka panjang insulin** (soal #27), dan **fenomena fajar akibat peningkatan growth hormone** (soal #63) berasal dari farmakologi klinis baku/Katzung (tidak tertulis eksplisit di slide 34-41)."
+  ],
+  "obat-hipoglikemik-oral": [
+   "⚠️ Detail farmakokinetik **repaglinide** dengan ekskresi ginjal minimal (soal #61) dan efek samping **gangguan gastrointestinal** metformin (soal #38, #44) berasal dari farmakologi baku/Katzung (slide 47 & 50 tidak mencantumkan rute ekskresi repaglinide maupun efek samping metformin)."
+  ],
+  "tiroid-dan-antitiroid": [
+   "⚠️ **Perbedaan angka potensi T3 vs T4**: slide 56 menulis \"T3 = 10 times more potent than T4\", sedangkan pernyataan (2) pada **soal #30** menulis \"T3 memiliki potensi biologis 4× T4\" dan dianggap benar (kunci C: (2), (4)). Keduanya benar dalam konteks inti bahwa T3 jauh lebih poten daripada T4 (Katzung menyebut T3 sekitar 3-4× hingga 10× lebih poten tergantung afinitas reseptor).",
+   "⚠️ Pada **soal #21** pernyataan (4) tertulis \"Phenylthiouracil\" — ini kemungkinan besar salah ketik di tabulasi untuk **Propylthiouracil (PTU)**, karena penjelasan di opsi itu sendiri menyebut \"lebih dipilih pada ibu hamil daripada metimazole\" (persis slide 57)."
+  ],
+  "hormon-gonad-dan-antiandrogen": [
+   "⚠️ **Soal #7 dan #10 bertipe `short` (`status_kunci: meragukan`)**: soal #7 (kanker prostat perlu tambahan hormonal → **Antiandrogen [Flutamide] / GnRH analog [Leuprolide]**, bukan Metiltestosteron yang justru memperburuk kanker prostat) dan soal #10 (efek progesteron → slide 68 + efek kontraseptif mengentalkan mukus serviks, tekan LH/ovulasi, ubah endometrium)."
+  ],
+  "kontrasepsi-jenis-dan-efek-samping": [
+   "⚠️ **Soal #9 dan #11 bertipe `short` (`status_kunci: meragukan`)**: isi KB implan / IUD hormonal (#9) dan KB susuk (#11) → **Levonorgestrel** (progestin; persis slide 90 & 94; sediaan implan modern juga ada yang berisi etonogestrel).",
+   "⚠️ Detail **kandungan estrogen memicu migrain** (soal #56, #60), **interaksi pil KB dengan rifampisin/antibiotik/antikonvulsan** (soal #6, #54, #62), dan profil efek samping KB suntik (#40) melengkapi slide 80-94 dari farmakologi baku/Katzung."
+  ],
+  "sikluss-sel-dan-sitotoksik-klasik": [
+   "⚠️ **Tidak ada slide dosen untuk bab Obat Antikanker**; seluruh materi bagian ini bersumber dari **buku Katzung 14e bab 54 (PDF hal. 1-16)** dan soal tabulasi. Bila slide dosen antikanker tersedia, mohon unggah untuk verifikasi.",
+   "⚠️ Pada **soal #7** (antikanker *specific cell cycle* → kunci **Vincristine**), perlu dicatat secara jujur bahwa menurut **Katzung Table 54-1 (hal. 4)**, **6-Mercaptopurine** (opsi B) sebenarnya juga termasuk CCS (fase S), bukan hanya Vincristine (fase M). Untuk ujian hafalkan kunci **Vincristine** (spesifik fase M mitosis), sementara Cyclophosphamide, Doxorubicin, dan Prednisone jelas bukan CCS."
+  ],
+  "terapi-hormonal-dan-target-kanker": [
+   "⚠️ **Tidak ada slide dosen**; materi bagian ini bersumber dari **buku Katzung 14e bab 54 (PDF hal. 17-29)** dan soal tabulasi."
+  ],
+  "konsep-interaksi-dan-absorpsi": [
+   "⚠️ Pada **soal #18** (contoh interaksi farmasetikal → kunci **Phenytoin dan NaCl 0,9%**), perlu dicatat bahwa secara praktik farmasi klinis fenitoin IV justru *harus* diencerkan dengan NaCl 0,9% (karena mengendap cepat di D5W/dekstrosa, walau tetap rawan mengendap bila konsentrasi terlalu tinggi atau disimpan lama). Kunci memilih A karena merupakan satu-satunya pasangan obat + cairan infus (interaksi *in vitro*), sedangkan opsi B-E semuanya interaksi *in vivo* (PK/PD)."
+  ],
+  "interaksi-metabolisme-cyp-dan-teofilin": [
+   "⚠️ Detail penatalaksanaan intoksikasi akut teofilin (propranolol, charcoal, fenobarbital, hemodialisis pada soal #2 & #19) serta interaksi ketokonazol-aminofilin (#1, #12, #14) dan simvastatin-gemfibrozil (#20) berasal dari **Katzung bab 66 (hal. 60-77)** dan toksikologi klinis baku (slide 15-31 fokus pada contoh warfarin)."
+  ],
+  "interaksi-warfarin-aspirin-dan-digoksin": [
+   "⚠️ Interaksi **digoksin** dengan quinidine/itraconazole/atorvastatin/rifampin (#8) dan mikrobiota usus (#17), interaksi **aspirin** dengan propranolol/tiazid/kortikosteroid (#7), serta nefrotoksisitas **siklosporin** (#13) bersumber dari **Katzung bab 66** & farmakologi klinis (catatan di #13: tacrolimus secara farmakologis juga nefrotoksik, tetapi kunci resmi memilih **Cyclosporine**)."
+  ],
+  "soal-lintas-bab-19": [
+   "⚠️ Soal #3, #4, #6, #9, #11, dan #16 berasal dari topik lintas bab (Perihal Obat/Herbal, Obat Endokrin, dan Obat CNS/Toksikologi), bukan dari slide Interaksi Obat 1-58."
+  ],
+  "evaluasi-farmakoekonomi": [
+   "⚠️ **Tidak ada slide dosen maupun bab Katzung untuk Farmakoekonomik** (butuh slide dosen). Seluruh isi bab ini disusun ringkas dari soal tabulasi (#1, #2) dan pengetahuan farmakoekonomi baku."
+  ],
+  "imunosupresan-dan-ivig": [
+   "⚠️ **Tidak ada slide dosen untuk bab Farmakoimunologi**; seluruh materi bab ini bersumber dari **buku Katzung 14e bab 55 (PDF hal. 1-26)** dan soal tabulasi. Bila slide dosen tersedia, mohon unggah untuk verifikasi."
+  ],
+  "prostaglandin-vitamin-mineral": [
+   "⚠️ **Tidak ada slide dosen untuk bab ini.** Materi dinoproston (hal. 14-31, Katzung 14e bab 18) dan vitamin D (hal. 32-52, Katzung 14e bab 42) bersumber dari buku Katzung; sedangkan materi vitamin C, *trace mineral*, terapi cairan NaCl 0,9%, dan MgSO₄ bersumber dari soal tabulasi & farmakologi baku.",
+   "⚠️ **Soal #4 berstatus `meragukan`** (vitamin yang jangka panjang menyebabkan gangguan ginjal → kunci **Vitamin C**, karena metabolisme vitamin C dosis tinggi menghasilkan oksalat yang memicu nefrolitiasis/nefropati oksalat; pilihan lain hanya Vitamin B)."
+  ],
+  "toksikologi-alkohol-dan-uji-klinis": [
+   "⚠️ **Tidak ada slide dosen.** Materi alkohol (hal. 1-13, Katzung 14e bab 23) dan toksikologi benzena/CO (hal. 53-69, Katzung 14e bab 56) bersumber dari buku Katzung; materi fase uji klinis dan antagonisme kimia dari farmakologi umum baku.",
+   "⚠️ **Soal #6 berstatus `meragukan` dan perlu diklarifikasi**: stem tertulis *\"Cara atasi intoksikasi etanol adalah\"* dengan kunci **Kompetisi dengan Alkohol dehidrogenase**. Secara farmakologi (Katzung bab 23 hal. 1-13), kompetisi dengan alkohol dehidrogenase (memakai fomepizole atau etanol) adalah tata laksana **intoksikasi METANOL atau etilen glikol**, *bukan* etanol (intoksikasi etanol ditangani secara suportif: jalan napas, cairan, glukosa, tiamin). Kemungkinan besar ada salah ketik \"etanol\" yang seharusnya \"metanol\" pada soal asli; hafalkan kunci untuk ujian sambil memahami perbedaannya!"
+  ]
+ },
+ "perluDicekPraktikum": {},
+ "kunciStatus": {
+  "terverifikasi-sumber": 37,
+  "disimpulkan": 3,
+  "meragukan": 35,
+  "dari-pengguna": 775
+ }
+}

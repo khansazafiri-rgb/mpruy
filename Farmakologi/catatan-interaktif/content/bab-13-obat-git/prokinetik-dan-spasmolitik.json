@@ -1,0 +1,57 @@
+{
+ "id": "prokinetik-dan-spasmolitik",
+ "judul": "Prokinetik saluran cerna dan spasmolitik (antispasmodik)",
+ "slides": [
+  10,
+  11,
+  12
+ ],
+ "soal": [
+  12,
+  13,
+  25,
+  27,
+  28
+ ],
+ "pemicu": "Bagaimana metoklopramid dan cisapride mempercepat pengosongan lambung pada GERD, sementara hyoscine justru meredakan kram perut dengan memperlambat usus?",
+ "dariNol": "Motilitas saluran cerna dikendalikan oleh sistem saraf enterik: **asetilkolin (reseptor M3)** mempercepat kontraksi otot polos usus, sedangkan **dopamin (reseptor D2)** mengerem pelepasan asetilkolin. Jadi:",
+ "standar": "- Untuk mempercepat gerakan lambung pada **GERD / gastroparesis** (**prokinetik**), kita memblok rem dopamin (**metoklopramid, domperidon**) atau mengaktifkan reseptor **5-HT4** yang memicu pelepasan asetilkolin (**cisapride**).\n- Sebaliknya, untuk meredakan kram/kolik perut (**spasmolitik**), kita memblok reseptor kolinergik **M3** (**hyoscine**).\n\n\n- **Metoklopramid** (antagonis **reseptor D2** sentral & perifer): bekerja sebagai **antiemetik**, **mempercepat pengosongan lambung**, dan **MENINGKATKAN tekanan sfingter esofagus bawah (LES)** (bukan menurunkan!) sehingga mencegah refluks asam pada GERD (soal #12). Karena menembus BBB, berisiko menyebabkan **sindrom ekstrapiramidal (EPS)**.\n- **Cisapride** (**agonis reseptor 5-HT4**): merangsang pelepasan ACh di pleksus mienterikus → meningkatkan motilitas esofagus, lambung, dan tekanan LES untuk GERD (soal #13, #27; kini dibatasi secara klinis karena risiko pemanjangan QT/aritmia).\n- **Hyoscine (Hyoscine-N-butylbromide / butilskopolamin)** (soal #25, #28): **spasmolitik** yang merupakan **antagonis reseptor kolinergik M3** di saluran cerna → **menurunkan tonus otot polos dinding usus** dan meredakan nyeri kolik perut. Karena berbentuk amina kuartener (butilskopolamin), **tidak menembus sawar darah otak (BBB)** sehingga efek samping SSP minimal!\n\n{{kotak:0}}\n- **Soal #12** (GERD diberi **Metoclopramide**, tipe 1234): **(1) Antiemetik, (2) Mempercepat pengosongan lambung, (3) Antagonis reseptor D2** benar; (4) \"menurunkan tekanan esophageal sphincter\" SALAH (harusnya *meningkatkan* tekanan LES) → kunci **A (1), (2), (3)**.\n- **Soal #13 & #27** (GERD diberi obat golongan **5-HT4 agonis**): kunci **Cisapride**. (Sumatriptan = agonis 5-HT1B/1D migrain; cyproheptadine = antagonis 5-HT2/H1).\n- **Soal #25** (nyeri perut diberi obat **spasmolitik**): kunci **Hyoscine**. (Karbakol, pilokarpin, metakolin adalah agonis kolinergik yang justru bikin kejang perut; pirenzepin antagonis M1 lambung).\n- **Soal #28** (benar tentang **Hyoscine**, tipe 1234): **(1) Spasmolitik, (2) Antagonis reseptor kolinergik M3, (3) Menurunkan tonus otot dinding intestine** benar; (4) menembus BBB salah (hyoscine butylbromide tidak menembus BBB) → kunci **A (1), (2), (3)**.\n",
+ "ringkas": [
+  "**Metoklopramid**: antagonis D2 → antiemetik, percepat pengosongan lambung, **naikkan tekanan LES** (risiko EPS).",
+  "**Cisapride**: **agonis 5-HT4** → prokinetik GERD.",
+  "**Hyoscine (butylbromide)**: **spasmolitik**, antagonis **M3**, turunkan tonus otot usus, **tidak menembus BBB**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal prokinetik & spasmolitik (5 soal):"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pernyataan \"menurunkan tekanan esophageal sphincter\" salah untuk metoklopramid pada GERD?",
+   "jawab": "Karena GERD terjadi akibat refluks asam ke esofagus; metoklopramid justru *meningkatkan* tonus sfingter esofagus bawah (LES) agar asam tidak naik ke esofagus."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Prokinetik GERD golongan agonis reseptor 5-HT4",
+   "belakang": "Cisapride"
+  },
+  {
+   "depan": "Mekanisme kerja Hyoscine sebagai spasmolitik",
+   "belakang": "Antagonis reseptor muskarinik M3 → menurunkan tonus otot polos dinding usus (tidak menembus BBB)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "sistem-saraf-otonom",
+  "obat-cns"
+ ],
+ "perluDicek": [
+  "⚠️ **Tidak ada slide dosen**; materi bagian ini bersumber dari **buku Katzung 14e bab 62 (PDF hal. 10-12)** dan farmakologi sistem saraf otonom (untuk hyoscine)."
+ ],
+ "visual": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "antibiotik",
+ "no": 6,
+ "judul": "Antibiotik & Kemoterapi (Antimikroba)",
+ "judulId": "Ringkasan cepat antibiotik dan pemetaan 133 soal UTB (terhubung ke bab lengkap UAB 15, 16, 18, dan 21)",
+ "sumberPpt": "pdf-per-bab/06-antibiotik.pdf",
+ "kolomSoal": "F. ANTIBIOTIK",
+ "pembuka": {
+  "pertanyaan": "Bab UTB ini memakai **103 slide dosen yang sama persis** dengan Bab 15 (`antibiotik-antimikobakterial` UAB), ditambah soal UTB dari topik antivirus, antijamur, antimalaria, TB, dan antikanker. Bagaimana cara menguasai semua 133 soalnya tanpa mengulang baca teori yang sama dua kali?",
+  "jawabanDiBagian": "ringkasan-beta-laktam-dan-dinding-sel"
+ },
+ "urutan": [
+  "ringkasan-beta-laktam-dan-dinding-sel",
+  "ringkasan-penghambat-protein-30s-50s",
+  "ringkasan-antifolat-dan-kuinolon",
+  "tautan-tb-dan-kusta",
+  "tautan-antivirus",
+  "tautan-antijamur",
+  "tautan-antimalaria",
+  "tautan-antikanker-dan-lintas-bab"
+ ],
+ "slideTotal": 103,
+ "slideDilewati": {
+  "1": "judul",
+  "90": "kosong",
+  "103": "penutup"
+ },
+ "peta": null,
+ "ppt": "pdf-per-bab/06-antibiotik.pdf"
+}

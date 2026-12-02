@@ -1,0 +1,74 @@
+{
+ "bab": "farmakoekonomik",
+ "ujian": "UAB",
+ "judul": "Farmakoekonomik",
+ "jumlah": 2,
+ "soal": [
+  {
+   "id": "farmakoekonomik-001",
+   "bab": "farmakoekonomik",
+   "ujian": "UAB",
+   "nomorAsli": 1,
+   "kodeSkimming": "T1",
+   "tipe": "mcq",
+   "subtopik": "evaluasi-farmakoekonomi",
+   "stem": "Yang extended dominated adalah (maksud opsi jawaban : harga - QALY):",
+   "opsi": {
+    "A": "30.000 - 25",
+    "B": "56.000 - 40",
+    "C": "78.000 - 42",
+    "D": "115.000 - 62",
+    "E": "150.000 - 74"
+   },
+   "kunci": "C",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan perhitungan ICER: ICER B vs A 1.733, C vs B 11.000, D vs B 2.682 (>) sehingga C memiliki ICER lebih tinggi dari D vs B = extended dominated",
+   "pembahasan": {
+    "benar": "Jawaban: 78.000 - 42",
+    "opsi": {}
+   },
+   "tautanBagian": "farmakoekonomik#evaluasi-farmakoekonomi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "farmakoekonomik-002",
+   "bab": "farmakoekonomik",
+   "ujian": "UAB",
+   "nomorAsli": 2,
+   "kodeSkimming": "T2",
+   "tipe": "mcq",
+   "subtopik": "evaluasi-farmakoekonomi",
+   "stem": "Analisis yang menggunakan QALY dan DALY",
+   "opsi": {
+    "A": "Cost identification analysis",
+    "B": "Cost benefit analysis",
+    "C": "Cost utility analysis",
+    "D": "Cost minimization analysis",
+    "E": "Cost effectiveness analysis"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cost utility analysis",
+    "opsi": {}
+   },
+   "tautanBagian": "farmakoekonomik#evaluasi-farmakoekonomi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  }
+ ]
+}

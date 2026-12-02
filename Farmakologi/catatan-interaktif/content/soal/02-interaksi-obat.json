@@ -1,0 +1,899 @@
+{
+ "bab": "interaksi-obat",
+ "ujian": "UTB",
+ "judul": "Interaksi Obat & Efek Samping Obat",
+ "jumlah": 27,
+ "soal": [
+  {
+   "id": "interaksi-obat-001",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 1,
+   "kodeSkimming": "B1",
+   "tipe": "mcq",
+   "subtopik": "konsep-dan-interaksi-absorpsi",
+   "stem": "Interaksi obat termasuk dalam pertimbangan klinis aspek apa?",
+   "opsi": {
+    "A": "Efficacy",
+    "B": "Safety",
+    "C": "Suitability",
+    "D": "Potency",
+    "E": "Cost"
+   },
+   "kunci": "C",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan slide Rational Drug Use: P-drug step 3 'verify suitability' memuat contraindications, interactions, comedications",
+   "pembahasan": {
+    "benar": "Jawaban: Suitability",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#konsep-dan-interaksi-absorpsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Dalam kerangka P-drug, interaksi dan kontraindikasi termasuk aspek suitability (kecocokan obat untuk pasien); kunci C sesuai slide Rational Drug Use.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Dalam kerangka P-drug, interaksi dan kontraindikasi termasuk aspek suitability (kecocokan obat untuk pasien); kunci C sesuai slide Rational Drug Use."
+  },
+  {
+   "id": "interaksi-obat-002",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 2,
+   "kodeSkimming": "B2",
+   "tipe": "1234",
+   "subtopik": "interaksi-farmakodinamik-dan-tyramine",
+   "stem": "Yang benar tentang interaksi obat: (1) Aspirin dan propranolol mengurangi efek antihipertensi propranolol (2) Aspirin dan kortikosteroid menaikkan efek antiinflamasi dan risiko perdarahan gaster (3) Aspirin dan thiazide mengurangi efek antihipertensi thiazide (4) Aspirin dan warfarin mengurangi efek antikoagulan warfarin",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-farmakodinamik-dan-tyramine",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-003",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 3,
+   "kodeSkimming": "B3",
+   "tipe": "mcq",
+   "subtopik": "konsep-dan-interaksi-absorpsi",
+   "stem": "Obat hipolipidemik yang dapat mengganggu absorpsi furosemide adalah:",
+   "opsi": {
+    "A": "Cholestyramine",
+    "B": "Niacin",
+    "C": "Ezetimibe",
+    "D": "Simvastatin",
+    "E": "Gemfibrozil"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cholestyramine",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#konsep-dan-interaksi-absorpsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-004",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 4,
+   "kodeSkimming": "B4",
+   "tipe": "mcq",
+   "subtopik": "konsep-dan-interaksi-absorpsi",
+   "stem": "Obat hipolipidemik yang dapat mengganggu absorpsi antikoagulan Warfarin adalah:",
+   "opsi": {
+    "A": "Simvastatin",
+    "B": "Niacin",
+    "C": "Ezetimibe",
+    "D": "Cholestyramine",
+    "E": "Gemfibrozil"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cholestyramine",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#konsep-dan-interaksi-absorpsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-005",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 5,
+   "kodeSkimming": "B5",
+   "tipe": "mcq",
+   "subtopik": "konsep-dan-interaksi-absorpsi",
+   "stem": "Nava (55 tahun) datang ke praktik dokter dengan nyeri perut sejak 2 hari yang lalu. Nyeri menjalar ke pinggang. Pasien demam, mual, sering BAK dan nyeri saat berkemih. Pasien rutin mengonsumsi suplemen kalsium. Pemeriksaan fisik: TD 120/80, nadi 90×/menit, RR 20×/menit, suhu 38,2°C, nyeri CVA. Urin lengkap: leukosituri dan bakteriuri. Diagnosis pielonefritis akut. Dokter meresepkan Levofloxacin oral dan paracetamol. Interaksi obat yang mungkin terjadi adalah:",
+   "opsi": {
+    "A": "Levofloxacin mengganggu absorpsi Kalsium",
+    "B": "Kalsium mengganggu absorpsi Levofloxacin",
+    "C": "Parasetamol mengganggu absorpsi Levofloxacin",
+    "D": "Parasetamol mengganggu absorpsi Kalsium",
+    "E": "Kalsium mengganggu absorpsi Paracetamol"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Kalsium mengganggu absorpsi Levofloxacin",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#konsep-dan-interaksi-absorpsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-006",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 6,
+   "kodeSkimming": "B6",
+   "tipe": "mcq",
+   "subtopik": "interaksi-farmakodinamik-dan-tyramine",
+   "stem": "Obat imunosupresan yang memiliki efek nefrotoksik sehingga tidak boleh dikonsumsi bersamaan dengan aminoglycosides dan amphotericin B adalah:",
+   "opsi": {
+    "A": "Tacrolimus",
+    "B": "Cyclosporine",
+    "C": "Azathioprine",
+    "D": "Mycophenolate mofetil",
+    "E": "Rapamycin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cyclosporine",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-farmakodinamik-dan-tyramine",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-007",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 7,
+   "kodeSkimming": "B7",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Obat yang dapat meningkatkan metabolit aktif dari Azathioprine dan juga meningkatkan toksisitasnya adalah:",
+   "opsi": {
+    "A": "Prednisone",
+    "B": "Sirolimus",
+    "C": "Chloroquine",
+    "D": "Allopurinol",
+    "E": "Methotrexate"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Allopurinol",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-008",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 8,
+   "kodeSkimming": "B8",
+   "tipe": "1234",
+   "subtopik": "interaksi-farmakodinamik-dan-tyramine",
+   "stem": "Interaksi antar obat yang meningkatkan efek samping obat adalah: (1) Azathioprine dan Allopurinol (2) Digoxin dan Erythromycin (3) Simvastatin dan Gemfibrozil (4) Antasida dan Sulfonylurea",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-farmakodinamik-dan-tyramine",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-009",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 9,
+   "kodeSkimming": "B9",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Obat imunosupresan apa yang berinteraksi dengan Phenytoin (anti epilepsi) dan menimbulkan neurotoxicity dan seizure?",
+   "opsi": {
+    "A": "Basiliximab",
+    "B": "Mycophenolate mofetil",
+    "C": "Sirolimus (myelosuppressant)",
+    "D": "Tacrolimus (efek neurotoxic)",
+    "E": "Azathioprine"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Tacrolimus (efek neurotoxic)",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Takrolimus memang neurotoksik; interaksi dengan fenitoin sebenarnya penurunan kadar takrolimus (induksi CYP3A4).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Takrolimus memang neurotoksik; interaksi dengan fenitoin sebenarnya penurunan kadar takrolimus (induksi CYP3A4)."
+  },
+  {
+   "id": "interaksi-obat-010",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 10,
+   "kodeSkimming": "B10",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Xeno (40 tahun) pergi ke dokter kulit karena infeksi jamur, oleh dokter kulit diberi tablet Ketoconazole 2× sehari selama seminggu. 5 hari kemudian karena asmanya kambuh dia diinjeksi aminophylin secara IV, setengah jam kemudian dia mengalami takiaritmia yang hebat. Hal ini disebabkan karena?",
+   "opsi": {
+    "A": "Aminophylin menyebabkan hipersensitivitas pada otot jantung",
+    "B": "Pergeseran ikatan antara Aminophylin dengan albumin oleh Ketoconazole",
+    "C": "Ketoconazole menghambat sekresi tubulus dari Aminophylin",
+    "D": "Ketoconazole menghambat metabolisme Aminophylin di hepar",
+    "E": "Ketoconazole merupakan inhibitor enzim Fosfodiesterase"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ketoconazole menghambat metabolisme Aminophylin di hepar",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-011",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 11,
+   "kodeSkimming": "B11",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Xeno (40 tahun) pergi ke dokter kulit karena infeksi jamur. Oleh dokter kulit dia diberi tablet Ketoconazole 200 mg 2 kali sehari selama seminggu. Lima hari kemudian, karena sakit asmanya kambuh, dia diberi injeksi Aminophylline secara IV. Setengah jam kemudian dia mengalami tachyarrhythmia yang hebat. Hal ini disebabkan:",
+   "opsi": {
+    "A": "Aminophylline menyebabkan hipersensitisitas otot jantung",
+    "B": "Pergeseran ikatan antara Aminophylline dengan albumin oleh Ketoconazole",
+    "C": "Ketoconazole menghambat sekresi tubulus dari Aminophylline",
+    "D": "Ketoconazole menghambat metabolisme Aminophylline di hepar",
+    "E": "Ketoconazole merupakan inhibitor Phosphodiesterase (PDE)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ketoconazole menghambat metabolisme Aminophylline di hepar",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-012",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 12,
+   "kodeSkimming": "B12",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Xeno (60 tahun) pergi ke dokter kulit karena sakit jamur. Oleh dokter kulit dia diberi tablet Ketoconazole 200 mg 2× sehari selama seminggu. Lima hari kemudian karena sakit asmanya kambuh, dia mendapat injeksi Aminophylline secara intravena. Setengah jam kemudian dia mengalami tachyarrhythmia yang hebat. Hal ini disebabkan:",
+   "opsi": {
+    "A": "Ketoconazole merupakan inhibitor PDE",
+    "B": "Aminophylline menyebabkan hipersensitivitas otot jantung",
+    "C": "Pergeseran ikatan antara Aminophylline dengan albumin oleh Ketoconazole",
+    "D": "Ketoconazole menghambat metabolisme Aminophylline di hepar",
+    "E": "Ketoconazole menghambat sekresi tubulus dari Aminophylline"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ketoconazole menghambat metabolisme Aminophylline di hepar",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-013",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 13,
+   "kodeSkimming": "B13",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Kardiotoksik dapat terjadi ketika penggunaan antihistamin asetamizole atau terfenadine bersamaan dengan obat antifungal di bawah ini:",
+   "opsi": {
+    "A": "Ketoconazole",
+    "B": "Micafungin",
+    "C": "Terbinafine",
+    "D": "Nystatin",
+    "E": "Griseofulvin"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ketoconazole",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-014",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 14,
+   "kodeSkimming": "B14",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Inhibitor CYP450:",
+   "opsi": {
+    "A": "Phenobarbital",
+    "B": "Phenytoin",
+    "C": "Rifampin",
+    "D": "Erythromycin",
+    "E": "Carbamazepine"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Erythromycin",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-015",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 15,
+   "kodeSkimming": "B15",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Obat yang tidak menginduksi sitokrom:",
+   "opsi": {
+    "A": "Phenobarbital",
+    "B": "Phenytoin",
+    "C": "Amiodarone",
+    "D": "Procainamide",
+    "E": "Carbamazepine"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Amiodarone",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Prokainamid (opsi D) juga tidak menginduksi sitokrom; kunci amiodaron benar sebagai bukan penginduksi (ia penghambat), tetapi D ikut benar.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Prokainamid (opsi D) juga tidak menginduksi sitokrom; kunci amiodaron benar sebagai bukan penginduksi (ia penghambat), tetapi D ikut benar."
+  },
+  {
+   "id": "interaksi-obat-016",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 16,
+   "kodeSkimming": "B16",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Xeno (55 tahun) sedang dirawat di ruang rawat inap rumah sakit bagian penyakit jantung dan mendapatkan terapi obat antikoagulan Warfarin. Bila dokter akan memberikan obat lain untuk pasien ini, maka perlu memperhatikan sifat obat yang tidak menghambat sitokrom P450 yang berperan terhadap metabolisme Warfarin di hepar. Obat berikut ini yang tidak boleh diberikan pada pasien tersebut adalah:",
+   "opsi": {
+    "A": "Amiodarone",
+    "B": "Phenytoin",
+    "C": "Carbamazepine",
+    "D": "Phenobarbital",
+    "E": "Procainamide"
+   },
+   "kunci": "A",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Amiodarone",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Kalimat stem kontradiktif (\"tidak menghambat sitokrom P450 ... yang tidak boleh diberikan\"). Amiodaron memang menghambat CYP2C9 dan menaikkan efek warfarin sehingga kunci A masuk akal untuk pertanyaan \"tidak boleh diberikan\".",
+    "usulan": "Perlu dicek ke dosen",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Kalimat stem kontradiktif (\"tidak menghambat sitokrom P450 ... yang tidak boleh diberikan\"). Amiodaron memang menghambat CYP2C9 dan menaikkan efek warfarin sehingga kunci A masuk akal untuk pertanyaan \"tidak boleh diberikan\". Usulan kunci: Perlu dicek ke dosen."
+  },
+  {
+   "id": "interaksi-obat-017",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 17,
+   "kodeSkimming": "B17",
+   "tipe": "short",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Xeno (50 tahun) dengan warfarin. Obat yang tidak menghambat CYP, buat dikasi kombinasi warfarin?",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Procainamide (tidak menghambat/menginduksi CYP450)",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Procainamide (tidak menghambat/menginduksi CYP450)",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-018",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 18,
+   "kodeSkimming": "B18",
+   "tipe": "1234",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Nava (45 tahun) mendapat terapi warfarin atas indikasi deep vein thrombosis. Obat berikut yang menurunkan efikasi warfarin apabila diberikan bersamaan adalah: (1) Fenilbutazon (2) Fenobarbital (3) Amiodaron (4) Cholestyramine",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-019",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 19,
+   "kodeSkimming": "B19",
+   "tipe": "mcq",
+   "subtopik": "konsep-dan-interaksi-absorpsi",
+   "stem": "Xeno (40 tahun) datang ke dokter praktik swasta dengan keluhan sulit BAB sejak 2 hari yang lalu, pasien mengatakan bahwa sejak 3 hari yang lalu mengonsumsi obat Tetracycline. Kandungan obat pencahar apakah yang tidak boleh diberikan pada pasien tersebut?",
+   "opsi": {
+    "A": "Calcium docusate",
+    "B": "Calcium polycarbophil",
+    "C": "Sennae",
+    "D": "Laktulosa",
+    "E": "Sorbitol"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Calcium polycarbophil",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#konsep-dan-interaksi-absorpsi",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Calcium docusate (opsi A) juga mengandung kalsium; kunci polycarbophil (mengkelat tetrasiklin).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Calcium docusate (opsi A) juga mengandung kalsium; kunci polycarbophil (mengkelat tetrasiklin)."
+  },
+  {
+   "id": "interaksi-obat-021",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 21,
+   "kodeSkimming": "B21",
+   "tipe": "mcq",
+   "subtopik": "interaksi-farmakodinamik-dan-tyramine",
+   "stem": "Xeno (38 tahun) menggunakan tranylcypromine, penghambat MAO, untuk mengatasi depresi. Setelah makan malam perayaan, dia mengalami sakit kepala parah dan nyeri dada. Di rumah sakit tekanan darahnya 190/135 mmHg. Krisis hipertensinya kemungkinan besar karena konsumsi dari:",
+   "opsi": {
+    "A": "Roti gandum",
+    "B": "Salad hijau",
+    "C": "Salmon panggang",
+    "D": "Anggur merah",
+    "E": "Kue cokelat"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Anggur merah",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-farmakodinamik-dan-tyramine",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-023",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 23,
+   "kodeSkimming": "B23",
+   "tipe": "mcq",
+   "subtopik": "interaksi-farmakodinamik-dan-tyramine",
+   "stem": "Obat antidepresan yang dapat menyebabkan krisis hipertensi bila diberikan bersama dengan makanan yang mengandung tyramin adalah:",
+   "opsi": {
+    "A": "Sertraline",
+    "B": "Phenelzine",
+    "C": "Doxepine",
+    "D": "Amitriptyline",
+    "E": "Fluoxetine"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Phenelzine",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-farmakodinamik-dan-tyramine",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-024",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 24,
+   "kodeSkimming": "B24",
+   "tipe": "mcq",
+   "subtopik": "interaksi-farmakodinamik-dan-tyramine",
+   "stem": "Obat antidepresan yang menyebabkan krisis hipertensi bila diberikan bersama dengan makanan yang mengandung tyramin adalah:",
+   "opsi": {
+    "A": "Fluoxetine",
+    "B": "Doxepine",
+    "C": "Phenelzine",
+    "D": "Amitriptyline",
+    "E": "Sertraline"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Phenelzine",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-farmakodinamik-dan-tyramine",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-025",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 25,
+   "kodeSkimming": "B25",
+   "tipe": "mcq",
+   "subtopik": "interaksi-farmakodinamik-dan-tyramine",
+   "stem": "Yang menyebabkan hypertensive crisis bila dimakan bersama tyramine:",
+   "opsi": {
+    "A": "Amitriptyline",
+    "B": "Doxepine",
+    "C": "Fluoxetine",
+    "D": "Sertraline",
+    "E": "Phenelzine"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Phenelzine",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-farmakodinamik-dan-tyramine",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-026",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 26,
+   "kodeSkimming": "B26",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Nava (30 tahun) mendapat terapi metronidazole karena didiagnosis disentri et causa Entamoeba histolytica, tetapi pasien tersebut ternyata juga sedang mengonsumsi obat lain dan tidak menceritakan kepada dokter. Pasien tersebut setelah 2 hari pengobatan mengeluhkan mual, muntah, kram perut, dan nyeri kepala. Keluhan tersebut dicurigai karena interaksi obat akibat penggunaan metronidazole. Senyawa/obat di bawah ini yang memungkinkan terjadi interaksi obat karena keluhan tersebut, adalah:",
+   "opsi": {
+    "A": "Erythromycin",
+    "B": "Warfarin",
+    "C": "Alkohol",
+    "D": "Cimetidine",
+    "E": "Rifampin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Alkohol",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 3,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-027",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 27,
+   "kodeSkimming": "B27",
+   "tipe": "mcq",
+   "subtopik": "interaksi-metabolisme-cyp450",
+   "stem": "Berikut ini pernyataan yang BENAR terkait intoksikasi akut Theophylline adalah:",
+   "opsi": {
+    "A": "Intoksikasi terjadi akibat metabolit toksik dari Theophylline",
+    "B": "Menimbulkan hipertensi dan bradikardi (hipotensi, takikardi)",
+    "C": "Tidak dapat dilakukan hemodialisis karena volume distribusi yang besar",
+    "D": "Dapat terjadi akibat interaksi Theophylline dengan Erythromycin",
+    "E": "Tidak dapat diatasi dengan pemberian multiple-dose activated charcoal"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Dapat terjadi akibat interaksi Theophylline dengan Erythromycin",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-028",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 28,
+   "kodeSkimming": "B28",
+   "tipe": "mcq",
+   "subtopik": "konsep-dan-interaksi-absorpsi",
+   "stem": "Nava (35 tahun) datang dengan keluhan nyeri kepala derajat sedang dan serasa ditusuk-tusuk kepala sisi kanan disertai mual dan muntah. Dokter memberikan ergotamin ditambah kafein. Tujuan pemberian kafein adalah:",
+   "opsi": {
+    "A": "Mempercepat eliminasi ergotamin",
+    "B": "Meningkatkan absorbsi ergotamin",
+    "C": "Meningkatkan kinerja ergotamin",
+    "D": "Mengatasi muntah pada fase prodormal",
+    "E": "Mencegah serangan nyeri kepala berikutnya"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Meningkatkan absorbsi ergotamin",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#konsep-dan-interaksi-absorpsi",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "interaksi-obat-030",
+   "bab": "interaksi-obat",
+   "ujian": "UTB",
+   "nomorAsli": 30,
+   "kodeSkimming": "B30",
+   "tipe": "mcq",
+   "subtopik": "konsep-dan-interaksi-absorpsi",
+   "stem": "Nava (55 tahun) dengan pielonefritis akut, mendapat Levofloxacin oral dan paracetamol. Interaksi obat yang mungkin terjadi adalah:",
+   "opsi": {
+    "A": "Levofloxacin mengganggu absorpsi Kalsium",
+    "B": "Kalsium mengganggu absorpsi Levofloxacin",
+    "C": "Parasetamol mengganggu absorpsi Levofloxacin",
+    "D": "Parasetamol mengganggu absorpsi Kalsium",
+    "E": "Kalsium mengganggu absorpsi Paracetamol"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Kalsium mengganggu absorpsi Levofloxacin",
+    "opsi": {}
+   },
+   "tautanBagian": "interaksi-obat#konsep-dan-interaksi-absorpsi",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  }
+ ]
+}

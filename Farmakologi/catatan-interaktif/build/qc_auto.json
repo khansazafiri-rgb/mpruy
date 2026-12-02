@@ -1,0 +1,192 @@
+{
+ "farmakologi-umum-002": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "interaksi-obat-017": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "sistem-saraf-otonom-005": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "sistem-saraf-otonom-030": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "sistem-saraf-otonom-059": [
+  "opsi kembar"
+ ],
+ "sistem-saraf-otonom-105": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "kardiovaskular-016": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "respirasi-005": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "respirasi-015": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "respirasi-048": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "respirasi-050": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "respirasi-052": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "antibiotik-027": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "antibiotik-029": [
+  "opsi kembar",
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "antibiotik-045": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "antibiotik-046": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "antibiotik-047": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "antibiotik-059": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "antibiotik-096": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "antibiotik-098": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "antibiotik-104": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "penulisan-resep-022": [
+  "opsi kembar"
+ ],
+ "penulisan-resep-030": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "penulisan-resep-036": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "obat-git-004": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "obat-cns-029": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "obat-cns-040": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "obat-cns-041": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "antibiotik-antimikobakterial-016": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "antibiotik-antimikobakterial-017": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "antibiotik-antimikobakterial-029": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "antibiotik-antimikobakterial-076": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "antiviral-antiparasit-antijamur-001": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "antiviral-antiparasit-antijamur-002": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "antiviral-antiparasit-antijamur-003": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "antiviral-antiparasit-antijamur-006": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "antiviral-antiparasit-antijamur-016": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "antiviral-antiparasit-antijamur-027": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "obat-endokrin-002": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "obat-endokrin-007": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "obat-endokrin-009": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "obat-endokrin-010": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "obat-endokrin-011": [
+  "tanpa pilihan/kunci huruf"
+ ],
+ "obat-antikanker-003": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "lain-lain-gtau-008": [
+  "kunci jauh lebih panjang dari opsi lain (cueing)"
+ ],
+ "farmakologi-umum-034": [
+  "SOAL KEMBAR dengan farmakologi-umum-035 tetapi KUNCI BEDA (C vs C)"
+ ],
+ "farmakologi-umum-035": [
+  "SOAL KEMBAR dengan farmakologi-umum-034 tetapi KUNCI BEDA"
+ ],
+ "interaksi-obat-011": [
+  "SOAL KEMBAR dengan interaksi-obat-uab-014 tetapi KUNCI BEDA (D vs D)"
+ ],
+ "interaksi-obat-uab-014": [
+  "SOAL KEMBAR dengan interaksi-obat-011 tetapi KUNCI BEDA"
+ ],
+ "interaksi-obat-023": [
+  "SOAL KEMBAR dengan obat-cns-022 tetapi KUNCI BEDA (B vs B)"
+ ],
+ "obat-cns-022": [
+  "SOAL KEMBAR dengan interaksi-obat-023 tetapi KUNCI BEDA"
+ ],
+ "sistem-saraf-otonom-010": [
+  "SOAL KEMBAR dengan sistem-saraf-otonom-096 tetapi KUNCI BEDA (E vs E)"
+ ],
+ "sistem-saraf-otonom-096": [
+  "SOAL KEMBAR dengan sistem-saraf-otonom-010 tetapi KUNCI BEDA"
+ ],
+ "respirasi-008": [
+  "SOAL KEMBAR dengan respirasi-009 tetapi KUNCI BEDA (C vs B)"
+ ],
+ "respirasi-009": [
+  "SOAL KEMBAR dengan respirasi-008 tetapi KUNCI BEDA"
+ ],
+ "antibiotik-021": [
+  "SOAL KEMBAR dengan obat-antikanker-008 tetapi KUNCI BEDA (A vs A)"
+ ],
+ "obat-antikanker-008": [
+  "SOAL KEMBAR dengan antibiotik-021 tetapi KUNCI BEDA"
+ ],
+ "antibiotik-024": [
+  "SOAL KEMBAR dengan obat-antikanker-002 tetapi KUNCI BEDA (D vs D)"
+ ],
+ "obat-antikanker-002": [
+  "SOAL KEMBAR dengan antibiotik-024 tetapi KUNCI BEDA"
+ ],
+ "antibiotik-032": [
+  "SOAL KEMBAR dengan antibiotik-antimikobakterial-067 tetapi KUNCI BEDA (B vs B)"
+ ],
+ "antibiotik-antimikobakterial-067": [
+  "SOAL KEMBAR dengan antibiotik-032 tetapi KUNCI BEDA"
+ ],
+ "antibiotik-057": [
+  "SOAL KEMBAR dengan antiviral-antiparasit-antijamur-028 tetapi KUNCI BEDA (C vs C)"
+ ],
+ "antiviral-antiparasit-antijamur-028": [
+  "SOAL KEMBAR dengan antibiotik-057 tetapi KUNCI BEDA"
+ ]
+}

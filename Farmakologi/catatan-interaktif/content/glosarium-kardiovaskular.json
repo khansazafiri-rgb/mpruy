@@ -1,0 +1,60 @@
+{
+ "istilah": [
+  {
+   "k": "ace-inhibitor",
+   "t": "ACE inhibitor",
+   "a": "Penghambat enzim pengubah angiotensin (captopril, lisinopril); efek samping batuk kering dan hiperkalemia.",
+   "cari": [
+    "ACE inhibitor"
+   ]
+  },
+  {
+   "k": "arb",
+   "t": "ARB",
+   "a": "Antagonis reseptor angiotensin II (losartan, candesartan).",
+   "cari": [
+    "ARB"
+   ]
+  },
+  {
+   "k": "diuretik-loop",
+   "t": "furosemid",
+   "a": "Diuretik loop kuat; memblok kotransporter Na⁺-K⁺-2Cl⁻ di lengkung Henle.",
+   "cari": [
+    "furosemid"
+   ]
+  },
+  {
+   "k": "tiazid",
+   "t": "tiazid",
+   "a": "Diuretik yang memblok kotransporter Na⁺-Cl⁻ di tubulus distal; menurunkan ekskresi kalsium.",
+   "cari": [
+    "tiazid"
+   ]
+  },
+  {
+   "k": "warfarin",
+   "t": "warfarin",
+   "a": "Antikoagulan oral; antagonis vitamin K.",
+   "cari": [
+    "warfarin"
+   ]
+  },
+  {
+   "k": "statin",
+   "t": "statin",
+   "a": "Penghambat HMG-CoA reduktase; menurunkan LDL-C.",
+   "cari": [
+    "statin"
+   ]
+  },
+  {
+   "k": "heparin",
+   "t": "heparin",
+   "a": "Antikoagulan yang mengaktifkan antitrombin-III.",
+   "cari": [
+    "heparin"
+   ]
+  }
+ ]
+}

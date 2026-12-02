@@ -1,0 +1,50 @@
+{
+ "id": "tautan-antimalaria",
+ "judul": "Ringkasan soal UTB: Antimalaria & Defisiensi G6PD (tautan ke Bab 16)",
+ "slides": [
+  4
+ ],
+ "soal": [
+  15,
+  47,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  149,
+  150
+ ],
+ "pemicu": "Mengapa seorang pria bisa mendadak kuning dan mengalami anemia hemolitik setelah minum obat antimalaria?",
+ "dariNol": "Materi lengkap antimalaria (Katzung bab 52) ada di **Bab 16 (`antiviral-antiparasit-antijamur#antimalaria`)**. Satu soal farmakogenetik khas di UTB (**soal #15**): anemia hemolitik akut (lemas, ikterus/sklera kuning, demam) setelah minum obat oksidan seperti **klorokuin** atau **primakuin** (serta sulfonamid/dapson) terjadi pada pasien dengan polimorfisme genetik **defisiensi enzim G-6-PD (*glucose-6-phosphate dehydrogenase*)**!",
+ "standar": "\n\n{{kotak:0}}\n- **G6PD** (#15): anemia hemolitik setelah klorokuin → polimorfisme enzim **G-6-PD**.\n- **Hipnozoit** (#140): **Primaquine**.\n- **Terapi *P. falciparum***: **ACT** (#149), **Artesunat + Lumefantrin + Primaquin** (#144), **Dihydroartemisinin-piperaquine + Primaquine** (#147); **ibu hamil** = **Quinine + Clindamycin** (#145, #146 `meragukan`).\n- **Terapi *P. vivax*** (#150): **Chloroquin + Primaquin**.\n- **Kemoprofilaksis**: Flores / harian = **Doxycycline** 2 hari sblm – 4 mgg ssdh (#141, #142); #143 → **A (1), (2), (3)**; ibu hamil (#47, *short*) = Klorokuin / Meflokuin.\n",
+ "ringkas": [
+  "Anemia hemolitik pasca-antimalaria (klorokuin/primakuin) = defisiensi **G-6-PD**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pemetaan cepat 12 soal UTB Antimalaria:"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Enzim apa yang mengalami defisiensi genetik bila pasien mengalami anemia hemolitik setelah minum klorokuin atau primakuin?",
+   "jawab": "Enzim G-6-PD (glucose-6-phosphate dehydrogenase)."
+  }
+ ],
+ "flashcard": [],
+ "istilah": [],
+ "tautan": [
+  "antiviral-antiparasit-antijamur#antimalaria"
+ ],
+ "perluDicek": [
+  "⚠️ Seluruh 12 soal antimalaria ini berada di luar slide bab 6 (materi lengkap di Bab 16). Soal **#47 bertipe `short`** dan soal **#146 berstatus `meragukan`** (identik dengan soal #16 & #21 Bab 16)."
+ ],
+ "visual": []
+}

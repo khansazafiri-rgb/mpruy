@@ -1,0 +1,26 @@
+{
+ "s2c": {
+  "slide": 2,
+  "clip": [
+   0.05,
+   0.08,
+   0.92,
+   0.565
+  ],
+  "alt": "Mekanisme fisiologis sekresi asam HCl pada sel parietal lambung (reseptor H2, M3, gastrin/CCK-B, dan pompa proton H⁺/K⁺-ATPase) (Katzung 14e hal. 2 / Fig. 62-1)",
+  "caption": "Mekanisme fisiologis sekresi asam HCl pada sel parietal lambung (reseptor H2, M3, gastrin/CCK-B, dan pompa proton H⁺/K⁺-ATPase) (Katzung 14e hal. 2 / Fig. 62-1)",
+  "lihat": "Amati bahwa pompa H⁺/K⁺-ATPase merupakan jalur akhir bersama, sehingga PPI paling kuat menekan asam lambung."
+ },
+ "s18c": {
+  "slide": 18,
+  "clip": [
+   0.12,
+   0.08,
+   0.88,
+   0.505
+  ],
+  "alt": "Jalur neurologis mual dan muntah beserta reseptor target antiemetik: CTZ (D2, NK1, 5-HT3), sistem vestibular (H1, M), dan saluran cerna (5-HT3) (Katzung 14e hal. 18 / Fig. 62-6)",
+  "caption": "Jalur neurologis mual dan muntah beserta reseptor target antiemetik: CTZ (D2, NK1, 5-HT3), sistem vestibular (H1, M), dan saluran cerna (5-HT3) (Katzung 14e hal. 18 / Fig. 62-6)",
+  "lihat": "Cocokkan penyebab muntah dengan reseptornya: kemoterapi → 5-HT3/NK1; mabuk perjalanan → H1/M; muntah umum/gastroparesis → D2."
+ }
+}

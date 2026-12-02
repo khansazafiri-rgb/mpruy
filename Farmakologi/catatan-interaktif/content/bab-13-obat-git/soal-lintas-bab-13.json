@@ -1,0 +1,50 @@
+{
+ "id": "soal-lintas-bab-13",
+ "judul": "Soal lintas bab: migrain (ergotamin + kafein), antihistamin non-sedatif, alkaloid tanaman, dan overdosis aspirin",
+ "slides": [
+  1
+ ],
+ "soal": [
+  14,
+  26,
+  31,
+  33
+ ],
+ "pemicu": "Mengapa kafein sering dicampur bersama ergotamin untuk migrain, mengapa pengemudi mobil diberi loratadin, dan bagaimana gejala khas overdosis aspirin?",
+ "dariNol": "Empat soal di tabulasi bab GIT ini berasal dari topik farmakologi umum, respirasi/antihistamin, dan analgesik:",
+ "standar": "- **Ergotamin + Kafein pada migrain (soal #14)**: bioavailabilitas oral ergotamin sangat rendah; penambahan **kafein** bertujuan untuk **meningkatkan absorpsi ergotamin** di saluran cerna (sekaligus menambah efek vasokonstriksi).\n- **Alergi pada pengemudi mobil (soal #26)**: pengemudi tidak boleh mengantuk! Pilih **antihistamin H1 generasi 2 (non-sedatif)** yang tidak menembus BBB, yaitu **Loratadine**. (Siklizin, prometazin, difenhidramin, dan hidroksizin semuanya generasi 1 yang bikin mengantuk berat!).\n- **Alkaloid dari tanaman (soal #31)**: **Atropin sulfat** adalah contoh klasik **alkaloid** asal tumbuhan (*Atropa belladonna*). (Neomisin = antibiotik mikroorganisme; KI & MgSO₄ = mineral; digitalis = glikosida jantung, bukan alkaloid).\n- **Overdosis Aspirin / Salisilisme berat (soal #33)**: aspirin dosis toksik melepaskan fosforilasi oksidatif mitokondria dan mengganggu asam-basa sehingga menimbulkan trias khas: **hipertermia, asidosis metabolik, dan koma** (disertai tinitus dan hiperventilasi pada tahap awal). *(Bandingkan: gagal hati fulminan = parasetamol; anemia aplastik = kloramfenikol; sindrom Reye = aspirin pada anak infeksi virus).*\n\n\n{{kotak:0}}\n- **Soal #14** (tujuan kafein ditambahkan pada ergotamin): **Meningkatkan absorpsi ergotamin**.\n- **Soal #26** (supir mobil alergi ikan laut, butuh antihistamin tidak bikin ngantuk): **Loratadine** (H1 generasi 2).\n- **Soal #31** (obat golongan **alkaloid** berasal dari tanaman): **Atropin sulfat**.\n- **Soal #33** (sindrom akibat **overdosis aspirin**): **Hipertermia, asidosis metabolik, dan koma**.\n",
+ "ringkas": [
+  "**Kafein + ergotamin** = **meningkatkan absorpsi ergotamin**.",
+  "**Loratadine** = antihistamin H1 generasi 2 **non-sedatif** (aman untuk pengemudi).",
+  "**Atropin sulfat** = alkaloid tanaman; **overdosis aspirin** = **hipertermia, asidosis metabolik, koma**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Cara cepat menjawab 4 soal lintas bab ini:"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa loratadin lebih tepat daripada difenhidramin atau prometazin bagi seorang pengemudi mobil yang alergi makanan?",
+   "jawab": "Karena loratadin adalah antihistamin H1 generasi kedua yang tidak menembus sawar darah otak sehingga tidak menimbulkan rasa kantuk (non-sedatif)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Sindrom khas overdosis aspirin",
+   "belakang": "Hipertermia, asidosis metabolik, dan koma"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "perihal-obat#sumber-obat",
+  "respirasi"
+ ],
+ "perluDicek": [
+  "⚠️ **Soal #14, #26, #31, dan #33 tidak termasuk isi Katzung bab 62 (GIT)**; penjelasan disusun dari farmakologi baku (Katzung bab 16 & 36) dan lintas bab Perihal Obat / Respirasi."
+ ],
+ "visual": []
+}

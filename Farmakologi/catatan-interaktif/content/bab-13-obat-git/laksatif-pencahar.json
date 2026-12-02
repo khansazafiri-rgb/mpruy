@@ -1,0 +1,72 @@
+{
+ "id": "laksatif-pencahar",
+ "judul": "Obat pencahar (laksatif) dan laktulosa pada ensefalopati hepatik",
+ "slides": [
+  12,
+  13,
+  14
+ ],
+ "soal": [
+  16,
+  22,
+  35
+ ],
+ "pemicu": "Mengapa pasien sirosis hati yang tidak sedang sembelit tetap diberi sirup pencahar laktulosa, dan mengapa pasien yang minum tetrasiklin tidak boleh diberi kalsium polikarbofil?",
+ "dariNol": "**Laksatif (pencahar)** melancarkan buang air besar lewat empat mekanisme utama (Katzung hal. 12-14): (1) **pembentuk massa (*bulk-forming*)** yang menyerap air dan merangsang peristaltik (metilselulosa, psyllium, **kalsium polikarbofil**), (2) **pelunak/pelumas feses** (**minyak mineral / minyak zaitun**, dokusat) yang **tidak meningkatkan peristaltik usus** melainkan melicinkan feses, (3) **osmotik** (**garam magnesium**, **laktulosa**, sorbitol, PEG) yang menarik air ke lumen sehingga meregangkan usus dan memacu peristaltik, dan (4) **stimulan** (**bisakodil**, **senna**) yang langsung merangsang peristaltik kolon.",
+ "standar": "\n{{viz:git-laksatif}}\n\n### Laktulosa pada Sirosis Hepatis & Ensefalopati Hepatik (soal #22)\n{{rantai:0}}\n\n### Interaksi Pencahar dengan Tetrasiklin (soal #35)\n- **Kalsium polikarbofil (*calcium polycarbophil*)** melepaskan ion **Ca²⁺** di saluran cerna. Bila diminum bersamaan dengan **tetrasiklin**, ion Ca²⁺ akan **mengkelasi tetrasiklin** dan menggagalkan penyerapannya (sehingga tidak boleh diberikan bersama!).\n\n{{kotak:0}}\n- **Soal #16** (pencahar yang **TIDAK** berefek meningkatkan peristaltik usus): kunci **Minyak zaitun** (pelumas/emolien feses; bisakodil stimulan, garam magnesium & laktulosa osmotik, metilselulosa pembentuk massa yang meregangkan dinding usus).\n- **Soal #22** (sirosis hepatis diberi **Laktulosa**, tipe 1234): **(1) Mencegah hepatic encephalopathy** dan **(3) Mencegah meningkatnya kadar amonia dalam darah** → kunci **B (1), (3)**. (Laktulosa tidak mencegah pecahnya varises esofagus ataupun melena).\n- **Soal #35** (sembelit + sedang minum **Tetracycline**, pencahar yang tidak boleh diberikan): kunci **Calcium polycarbophil** (kandungan kalsiumnya mengkelasi tetrasiklin).\n",
+ "ringkas": [
+  "**Minyak zaitun/mineral** = pelumas feses (**tidak** meningkatkan peristaltik usus).",
+  "**Laktulosa** pada sirosis hepatis: mengasamkan kolon → ubah NH₃ jadi NH₄⁺ → **menurunkan amonia darah** & **mencegah ensefalopati hepatik**.",
+  "**Calcium polycarbophil** tidak boleh diberikan bersama **tetrasiklin** (kelasi Ca²⁺)."
+ ],
+ "rantai": [
+  {
+   "langkah": "Pasien sirosis hepatis gagal membuang **amonia (NH₃)** → amonia naik di darah lalu meracuni otak (**ensefalopati hepatik**)",
+   "kenapa": "Katzung hal. 13"
+  },
+  {
+   "langkah": "**Laktulosa** tidak diserap di usus halus; di kolon difermentasi bakteri menjadi asam organik (laktat/asetat) sehingga **pH lumen kolon menjadi asam**",
+   "kenapa": "Katzung hal. 13"
+  },
+  {
+   "langkah": "**mencegah meningkatnya kadar amonia darah** dan **mencegah ensefalopati hepatik**",
+   "kenapa": "soal #22",
+   "tanya": "Amonia (NH₃, mudah diserap) berubah menjadi ion amonium (**NH₄⁺**, terperangkap/tidak bisa diserap) lalu dibuang lewat feses"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal pencahar (3 soal):"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana mekanisme laktulosa menurunkan kadar amonia darah pada pasien sirosis hati?",
+   "jawab": "Laktulosa difermentasi bakteri kolon menjadi asam organik yang menurunkan pH lumen kolon, mengubah NH₃ menjadi ion NH₄⁺ yang tidak dapat diserap dan langsung dibuang bersama feses."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tujuan pemberian Laktulosa pada sirosis hepatis",
+   "belakang": "Menurunkan kadar amonia darah dan mencegah ensefalopati hepatik"
+  }
+ ],
+ "istilah": [
+  "laktulosa"
+ ],
+ "tautan": [
+  "antibiotik-antimikobakterial#tetrasiklin"
+ ],
+ "perluDicek": [
+  "⚠️ **Tidak ada slide dosen**; materi bagian ini bersumber dari **buku Katzung 14e bab 62 (PDF hal. 12-14)** dan pengetahuan interaksi kelasi tetrasiklin (bab 15)."
+ ],
+ "visual": [
+  {
+   "id": "git-laksatif",
+   "tipe": "spec",
+   "file": "content/visual/git-laksatif.json"
+  }
+ ]
+}

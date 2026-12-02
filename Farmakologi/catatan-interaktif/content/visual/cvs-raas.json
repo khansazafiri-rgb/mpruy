@@ -1,0 +1,50 @@
+{
+ "id": "cvs-raas",
+ "jenis": "alur",
+ "judul": "Sistem renin-angiotensin-aldosteron: tempat kerja obat",
+ "caption": "Telusuri dari hilir: tiap obat memotong satu mata rantai. ACE inhibitor juga menaikkan bradikinin sehingga menyebabkan batuk kering.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Skema RAAS standar; bradikinin dan batuk ACEi dari farmakologi baku.",
+ "cek": [
+  "ACE inhibitor",
+  "angiotensin"
+ ],
+ "langkah": [
+  {
+   "t": "Tekanan darah/volume turun → ginjal melepas renin",
+   "d": "Penghambat beta-1 mengurangi pelepasan renin.",
+   "nada": "info"
+  },
+  {
+   "t": "Angiotensinogen → angiotensin I",
+   "d": "Dikatalisis renin.",
+   "nada": "info"
+  },
+  {
+   "t": "Angiotensin I → angiotensin II oleh ACE",
+   "d": "ACE inhibitor (captopril, lisinopril) memblok langkah ini.",
+   "nada": "warn"
+  },
+  {
+   "cabang": [
+    {
+     "t": "AT1 → vasokonstriksi",
+     "d": "ARB (losartan, candesartan) memblok reseptor AT1.",
+     "nada": "warn"
+    },
+    {
+     "t": "Aldosteron → retensi Na⁺ & air",
+     "d": "Spironolakton memblok reseptor aldosteron.",
+     "nada": "warn"
+    }
+   ]
+  },
+  {
+   "t": "Tekanan darah naik",
+   "d": "Penurunan lewat obat: ACEi/ARB/penghambat aldosteron.",
+   "nada": "bad"
+  }
+ ]
+}
