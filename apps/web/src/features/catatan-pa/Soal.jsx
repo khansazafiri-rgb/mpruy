@@ -82,7 +82,7 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
 }
 
 // ---- Layar awal: tawaran mengerjakan (semua soal, lanjutkan, ulangi yang salah, atau pilih bab) ----
-function Mulai({ index, groups, prog, onStart }) {
+function Mulai({ groups, prog, onStart }) {
   const stats = useMemo(() => groups.map((g) => ({ g, ...groupStats(g.soalIds, prog.data) })), [groups, prog.data]);
   const total = stats.reduce((n, x) => n + x.total, 0);
   const done = stats.reduce((n, x) => n + x.done, 0);
@@ -237,7 +237,7 @@ export default function Soal() {
           <h1 className="page-title mt-2">Latihan soal</h1>
           <p className="page-lead mt-2">{totalAll} soal dengan kunci dan pembahasan. Soal yang salah dicatat supaya mudah diulang.</p>
         </header>
-        <Mulai index={index} groups={groups} prog={prog} onStart={start} />
+        <Mulai groups={groups} prog={prog} onStart={start} />
       </div>
     );
   }
