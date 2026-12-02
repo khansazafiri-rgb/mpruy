@@ -1,0 +1,49 @@
+{
+ "id": "bso-pohon",
+ "jenis": "pohon",
+ "judul": "Memilih sediaan topikal menurut stadium dermatosis",
+ "caption": "Aturan emas: basah → dikeringkan; kering → dilembapkan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "dermatosis",
+  "lotion"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Stadium lesi kulit?",
+   "opsi": [
+    {
+     "t": "Akut, basah, bulosa",
+     "ke": "a"
+    },
+    {
+     "t": "Subakut",
+     "ke": "s"
+    },
+    {
+     "t": "Kronik, kering, likenifikasi",
+     "ke": "k"
+    }
+   ]
+  },
+  "a": {
+   "hasil": "Kompres / lotion (mis. lotio calamine, larutan Burowi)",
+   "nada": "info",
+   "alasan": "Pendingin dan pengering; salep akan menutup dan memperburuk."
+  },
+  "s": {
+   "hasil": "Krim atau pasta",
+   "nada": "good",
+   "alasan": "Krim mendinginkan; pasta menyerap eksudat dengan serbuk 40–60%."
+  },
+  "k": {
+   "hasil": "Salep (unguentum)",
+   "nada": "warn",
+   "alasan": "Basis lemak mengunci kelembapan (efek emolien dan oklusif)."
+  }
+ }
+}

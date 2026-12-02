@@ -1,0 +1,107 @@
+{
+ "id": "imunosupresan-dan-ivig",
+ "judul": "Imunosupresan (inhibitor kalsineurin: takrolimus) dan imunomodulator (IVIG)",
+ "slides": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26
+ ],
+ "soal": [
+  1,
+  2,
+  3
+ ],
+ "pemicu": "Bagaimana sel T diaktifkan untuk memicu respons imun, di titik mana takrolimus memutus sinyal IL-2, dan bagaimana IVIG bekerja pada penyakit imun berat seperti SJS?",
+ "dariNol": "Sistem imun adaptif bergantung pada aktivasi **sel limfosit T** oleh sel penyaji antigen (APC). Ketika reseptor sel T terangsang, kadar Ca²⁺ intrasel naik dan mengaktifkan enzim **kalsineurin** yang memicu transkripsi gen **interleukin-2 (IL-2)**—bahan bakar utama proliferasi sel T (Katzung hal. 3, 10-12). Obat **imunosupresan** meredam reaksi imun berlebihan (penolakan transplantasi, penyakit autoimun, dermatitis atopik), sedangkan **IVIG** memodulasi dan menetralkan reaksi imun patologis berat.",
+ "standar": "\n{{viz:imun-ildua}}\n{{viz:imun-banding}}\n\n{{img:s3c}}\n\n### 1. Inhibitor Kalsineurin: Takrolimus (*Tacrolimus*) & Siklosporin (Katzung hal. 10-13)\n{{rantai:0}}\n\n- **Indikasi klinis**: pencegahan penolakan transplantasi organ (sistemik) dan **dermatitis atopik** sedang-berat (**sediaan topikal**, tanpa efek atrofi kulit seperti kortikosteroid, soal #3).\n- **Efek samping & interaksi obat**: **nefrotoksisitas** dan **neurotoksisitas** (tremor, sakit kepala, hingga **kejang / *seizure***). Dimetabolisme oleh CYP3A4 → **berinteraksi dengan fenitoin** (dan obat SSP/CYP lain) dengan risiko **neurotoksisitas dan kejang** (soal #2).\n- *Pengecoh imunosupresan lain*: **Basiliximab** = antibodi anti-reseptor IL-2 (CD25); **Sirolimus** = inhibitor mTOR (mielosupresan, hiperlipidemia); **Mycophenolate mofetil** & **Azathioprine** = antimetabolit penghambat sintesis purin (supresi sumsum tulang).\n\n### 2. Imunoglobulin Intravena (IVIG) pada *Stevens-Johnson Syndrome* (Katzung hal. 21-22)\n- **IVIG** (*Intravenous Immunoglobulin*) adalah preparat antibodi IgG poliklonal murni dari plasma donor sehat.\n- Mekanisme imunomodulasi: memblokir reseptor Fc makrofag, menetralkan autoantibodi/sitokin patologis, serta **memblokir reseptor kematian Fas (CD95)** pada keratinosit sehingga menghambat apoptosis epitel kulit yang luas.\n- **Indikasi**: imunodefisiensi primer, ITP, penyakit Kawasaki, sindrom Guillain-Barré, serta **terapi *Stevens-Johnson Syndrome* (SJS) / TEN** (soal #1). *(Pengecoh IFN-γ, BCG, dan IL-2 justru bersifat imunostimulan yang memperburuk reaksi imun!)*.\n\n{{kotak:0}}\n- **Soal #1** (*Stevens-Johnson Syndrome* dapat diobati dengan): **IVIG** (IFN-γ, BCG, dan IL-2 adalah imunostimulan).\n- **Soal #2** (imunosupresan yang berinteraksi dengan **Phenytoin** dan menimbulkan **neurotoxicity dan seizure**): **Tacrolimus** (efek samping khas neurotoksik).\n- **Soal #3** (dermatitis atopik diterapi topikal **Tacrolimus**, mekanisme kerja): **Menginhibisi transkripsi gen dan menghambat produksi sitokin IL-2**.\n",
+ "ringkas": [
+  "**Takrolimus** mengikat FKBP-12 → hambat **kalsineurin** → **menginhibisi transkripsi gen & produksi sitokin IL-2** (dipakai topikal untuk **dermatitis atopik**).",
+  "**Takrolimus** memiliki efek samping khas **neurotoksisitas & kejang** (berinteraksi dengan **fenitoin**) serta nefrotoksisitas.",
+  "**IVIG** dipakai untuk mengobati ***Stevens-Johnson Syndrome* (SJS)** (memodulasi imun & hambat apoptosis keratinosit)."
+ ],
+ "rantai": [
+  {
+   "langkah": "**Takrolimus** (makrolida imunosupresan) masuk ke dalam sel T dan mengikat protein intrasel **FKBP-12** (siklosporin mengikat siklofilin)",
+   "kenapa": "Katzung bab 55"
+  },
+  {
+   "langkah": "faktor transkripsi NFAT gagal didefosforilasi dan gagal masuk inti sel",
+   "kenapa": "Katzung bab 55",
+   "tanya": "Kompleks takrolimus–FKBP-12 menghambat enzim **kalsineurin**"
+  },
+  {
+   "langkah": "aktivasi & proliferasi sel T mereda",
+   "kenapa": "soal #3",
+   "tanya": "**Transkripsi gen terhambat dan produksi sitokin IL-2 (serta sitokin proinflamasi lain) terhenti**"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal Farmakoimunologi (3 soal):"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana mekanisme kerja salep takrolimus pada dermatitis atopik?",
+   "jawab": "Takrolimus mengikat FKBP-12 untuk menghambat enzim kalsineurin, sehingga menghambat transkripsi gen dan produksi sitokin IL-2 oleh sel T."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Mekanisme kerja Takrolimus",
+   "belakang": "Menginhibisi transkripsi gen dan menghambat produksi sitokin IL-2 (via inhibisi kalsineurin)"
+  },
+  {
+   "depan": "Imunomodulator untuk terapi Stevens-Johnson Syndrome (SJS)",
+   "belakang": "IVIG (Intravenous Immunoglobulin)"
+  }
+ ],
+ "istilah": [
+  "kalsineurin",
+  "ivig"
+ ],
+ "tautan": [
+  "interaksi-obat-uab",
+  "antibiotik-antimikobakterial"
+ ],
+ "perluDicek": [
+  "⚠️ **Tidak ada slide dosen untuk bab Farmakoimunologi**; seluruh materi bab ini bersumber dari **buku Katzung 14e bab 55 (PDF hal. 1-26)** dan soal tabulasi. Bila slide dosen tersedia, mohon unggah untuk verifikasi."
+ ],
+ "visual": [
+  {
+   "id": "imun-ildua",
+   "tipe": "spec",
+   "file": "content/visual/imun-ildua.json"
+  },
+  {
+   "id": "imun-banding",
+   "tipe": "spec",
+   "file": "content/visual/imun-banding.json"
+  }
+ ]
+}

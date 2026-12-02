@@ -1,0 +1,2876 @@
+{
+ "bab": "obat-cns",
+ "ujian": "UAB",
+ "judul": "Obat Sistem Saraf Pusat (CNS)",
+ "jumlah": 87,
+ "soal": [
+  {
+   "id": "obat-cns-001",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 1,
+   "kodeSkimming": "N1",
+   "tipe": "mcq",
+   "subtopik": "antipsikotik",
+   "stem": "Tn Akil 36 tahun menderita schizophrenia yang diberi terapi risperidon. Setelah minum obat 1 jam, Tn Akil mengalami demam dengan suhu badan 40oC; tekanan darah 100/60 mmHg; terjadi perubahan mental dan kaku seluruh tubuh. Pada pemeriksaan urin didapatkan myoglobinuria (+++). Ia dibawa ke IRD dan diberi bromokriptin. Tn Akil mengalami efek samping obat yang disebut",
+   "opsi": {
+    "A": "Tardive dyskinesia",
+    "B": "Neuroleptic malignant",
+    "C": "Distonia akut",
+    "D": "Sindroma ekstrapiramidal",
+    "E": "Akatisia"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Neuroleptic malignant",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-002",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 2,
+   "kodeSkimming": "N2",
+   "tipe": "mcq",
+   "subtopik": "antipsikotik",
+   "stem": "Tn Sarwanto 32 tahun mengalami schizophrenia dengan halusinasi auditoridan diberi obat Haloperidol. Dibawah ini pernyataan yang benar tentang haloperidol adalah",
+   "opsi": {
+    "A": "Memiliki afinitas yang kuat terhadap reseptor dopamin",
+    "B": "Merupakan golongan anti psikosis atipical",
+    "C": "Tidak menyebabkan sindroma ekstrapiramidal",
+    "D": "Efek sedasi lebih kuat daripada Chlorpromazin",
+    "E": "Memiliki efek samping hipotensi ortostatik yang kuat"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Memiliki afinitas yang kuat terhadap reseptor dopamin",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-003",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 3,
+   "kodeSkimming": "N3",
+   "tipe": "mcq",
+   "subtopik": "antipsikotik",
+   "stem": "Tn Yoyo 40 tahun mengalami sindrom ekstrapiramidal setelah pemberian chlorpromazine, maka dokter menggantinya dengan clozapine sebagai anti psikosis. Namun clozapine dapat menyebabkan efek samping dibawah ini",
+   "opsi": {
+    "A": "Pemanjangan QT pada pemeriksaan EKG",
+    "B": "Gangguan ginjal",
+    "C": "Agranulositosis",
+    "D": "Deep vein thrombosis",
+    "E": "Hiperkoagulopati"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Agranulositosis",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-004",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 4,
+   "kodeSkimming": "N4",
+   "tipe": "mcq",
+   "subtopik": "antidepresan",
+   "stem": "Ny. Dorby 35 tahun mengalami depresi dan diberi imipramin selama 4 minggu. Efek samping di bawah ini yang TIDAK disebabkan oleh imipramin adalah",
+   "opsi": {
+    "A": "Obstipasi",
+    "B": "Miosis",
+    "C": "Serangan glaukoma",
+    "D": "Penglihatan kabur",
+    "E": "Retensi urin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Miosis",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-005",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 5,
+   "kodeSkimming": "N5",
+   "tipe": "mcq",
+   "subtopik": "antidepresan",
+   "stem": "Ny. Susi 25 tahun mengalami depresi dan diberi obat yang bekerja mempertahankan kadar amina di celah sinaps dengan menghambat uptake serotonin dan norepinefrin adalah",
+   "opsi": {
+    "A": "Fluoksetin",
+    "B": "Trazodon",
+    "C": "Paroksetin",
+    "D": "Venlafaksin",
+    "E": "Sertralin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Venlafaksin",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-006",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 6,
+   "kodeSkimming": "N6",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Diantara pilihan hipnotik yang paling rawan menimbulkan rebound insomnia adalah",
+   "opsi": {
+    "A": "Triazolam",
+    "B": "Fluazepam",
+    "C": "Diazepam",
+    "D": "Quazepam",
+    "E": "Estazolam"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Triazolam",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-007",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 7,
+   "kodeSkimming": "N7",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Seorang laki laki umur 80 tahun, mengeluh terganggu dengan pola tidurnya yang tidak teratur. Karakteristik obat hipnotik yang paling ideal untuk penderita tersebut adalah mula kerja cepat, mempertahankan tidur sepanjang malam, dan tidak meninggalkan efek residu pada keesokan harinya. Pilihan obat hipnotik yang paling sesuai dengan kriteria tersebut adalah",
+   "opsi": {
+    "A": "Triazolam",
+    "B": "Alprazolam",
+    "C": "Diazepam",
+    "D": "Fluazepam",
+    "E": "Quazepam"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Triazolam",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Triazolam paling dekat dengan kriteria, tetapi waktu paruh pendek sehingga kurang mempertahankan tidur sepanjang malam; benzodiazepin umumnya dihindari pada usia lanjut.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Triazolam paling dekat dengan kriteria, tetapi waktu paruh pendek sehingga kurang mempertahankan tidur sepanjang malam; benzodiazepin umumnya dihindari pada usia lanjut."
+  },
+  {
+   "id": "obat-cns-008",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 8,
+   "kodeSkimming": "N8",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Jika digunakan diazepam sebagai pilihan hipnotik, maka pemberian diazepam yang paling rasional",
+   "opsi": {
+    "A": "Diazepam 2 mg 2x/hari + obat golongan fenotiazin",
+    "B": "Diazepam 2,5 mg 3x/hari",
+    "C": "Diazepam 2, mg 2x/hari + obat golongan trisiklik depresan",
+    "D": "Diazepam 2 mg 1x/hari",
+    "E": "Diazepam 2 mg 3x/hari"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Diazepam 2 mg 1x/hari",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-009",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 9,
+   "kodeSkimming": "N9",
+   "tipe": "mcq",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Pak Agus 47 tahun, sudah 2 tahun didiagnosis mengidap epilepsi campuran (mixed epilepsi) yaitu : gradmal psychomotor, dan absence seizure. Obat antiepilepsi di bawah ini yang sesuai untuk pengobatan Pak Agus adalah",
+   "opsi": {
+    "A": "Carbamazepine",
+    "B": "Phenobarbital",
+    "C": "Valproic acid",
+    "D": "Clonazepam",
+    "E": "Diazepam"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Valproic acid",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-010",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 10,
+   "kodeSkimming": "N10",
+   "tipe": "1234",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Ibu Siti 29 tahun penderita epilepsi, hamil 3 bulan. Obat anti epilepsi di bawah ini yang dapat mepengaruhi perkembangan organogenesis janin ibu Siti adalah (1) Fenitoin (2) Diazepam (3) Carbamazepin (4) Valproic acid",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Risiko teratogenik diazepam (benzodiazepin) lebih lemah/kontroversial dibanding fenitoin, karbamazepin, valproat; kunci E menganggap keempatnya.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Risiko teratogenik diazepam (benzodiazepin) lebih lemah/kontroversial dibanding fenitoin, karbamazepin, valproat; kunci E menganggap keempatnya."
+  },
+  {
+   "id": "obat-cns-011",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 11,
+   "kodeSkimming": "N11",
+   "tipe": "1234",
+   "subtopik": "migrain-vertigo-antiemetik",
+   "stem": "Seorang permpuan berusia 26 tahun datang ke poli rawat jalan RS dengan keluhan nyeri kepala karena penyakit migrain yang dideritanya. Dokter memberikanterapi abortif migraine pada pasien ini yaitu (1) Ergotamin (2) Metoclopramide (3) Sumatriptan (4) Aspirin",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#migrain-vertigo-antiemetik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Aspirin/NSAID juga terapi abortif migrain ringan-sedang, dan metoclopramide hanya adjuvan antiemetik. Tidak konsisten dengan soal #49 yang menjadikan ibuprofen terapi abortif.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Aspirin/NSAID juga terapi abortif migrain ringan-sedang, dan metoclopramide hanya adjuvan antiemetik. Tidak konsisten dengan soal #49 yang menjadikan ibuprofen terapi abortif."
+  },
+  {
+   "id": "obat-cns-012",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 12,
+   "kodeSkimming": "N12",
+   "tipe": "1234",
+   "subtopik": "antidepresan",
+   "stem": "Selain mengatasi depresi, obat golongan antidepresan juga dapat digunakan untuk (1) Mengatasi kecemasan (2) Mengatasi nyeri neuropati (3) Mengatasi disforia sebelum menstruasi (Premenstrual Dysphoric Disorder) (4) Penghentian kebiasaan merokok",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-017",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 17,
+   "kodeSkimming": "N17",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "\"38. Seorang laki laki umur 80 tahun, mengeluh terganggu dengan pola tidurnya yang tidak teratur. Karakteristik obat hipnotik yang paling ideal untuk penderita tersebut adalah mula kerja cepat, mempertahankan tidur sepanjang malam, dan tidak meninggalkan efek residu pada keesokan harinya. Pilihan obat hipnotik yang paling sesuai dengan kriteria tersebut adalah",
+   "opsi": {
+    "A": "Triazolam",
+    "B": "Alprazolam",
+    "C": "Diazepam",
+    "D": "Fluazepam",
+    "E": "Quazepam \""
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Triazolam",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Duplikat soal #7 (stem masih memuat nomor \"38.\").",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Duplikat soal #7 (stem masih memuat nomor \"38.\")."
+  },
+  {
+   "id": "obat-cns-020",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 20,
+   "kodeSkimming": "N20",
+   "tipe": "1234",
+   "subtopik": "migrain-vertigo-antiemetik",
+   "stem": "Antiemetik yang dapat menyebabkan efek samping sindrom ekstrapiramidal yaitu (1) Diphenhidramin (2) Ondansetron (3) Dimenhidrinat (4) Metoclopramide",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (4) saja",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#migrain-vertigo-antiemetik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-021",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 21,
+   "kodeSkimming": "N21",
+   "tipe": "mcq",
+   "subtopik": "antipsikotik",
+   "stem": "Di antara obat antipsikotik berikut ini yang afinitasnya baik pada reseptor D2 (tipe klasik), pada pengobatan Psikosis adalah",
+   "opsi": {
+    "A": "Quetiapine",
+    "B": "Risperidone",
+    "C": "Clozapine",
+    "D": "Olanzapine",
+    "E": "Chlorpromazine"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Chlorpromazine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-022",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 22,
+   "kodeSkimming": "N22",
+   "tipe": "mcq",
+   "subtopik": "antidepresan",
+   "stem": "Obat antidepressan yang dapat menyebabkan krisis hipertensi bila diberikan bersama dengan makanan yang mengandung tyramin adalah",
+   "opsi": {
+    "A": "Sertraline",
+    "B": "Phenetzine",
+    "C": "Doxepine",
+    "D": "Amitriptyline",
+    "E": "Fuoxetine"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Phenetzine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-023",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 23,
+   "kodeSkimming": "N23",
+   "tipe": "mcq",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Berikut ini adalah obat yang tepat untuk mengatasi status epileptikus",
+   "opsi": {
+    "A": "Carbamazepine",
+    "B": "Tiagaban",
+    "C": "Asam valproat",
+    "D": "Diazepam (iv)",
+    "E": "Ethosuximide"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Diazepam (iv)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-024",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 24,
+   "kodeSkimming": "N24",
+   "tipe": "1234",
+   "subtopik": "antidepresan",
+   "stem": "Obat dibawah ini termasuk golongan SSRI (1) Clomipramine (2) Sertraline (3) Imipramine (4) Fluoxetine",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-025",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 25,
+   "kodeSkimming": "N25",
+   "tipe": "1234",
+   "subtopik": "antidepresan",
+   "stem": "Hal tersebut berikut ini adalah benar manifestasi dari overdosis obat anti depresi golongan TCA (1) Koma (2) Konvulsi (3) Depresi nafas (4) Bradikardi",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-026",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 26,
+   "kodeSkimming": "N26",
+   "tipe": "1234",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Hal berikut ini adalah efek samping penggunaan phenytoin pada orang dewasa (1) Pada wanita hamil dapat menyebabkan gangguan pertumbuhan pada janin (teratogenesis) (2) Menyebabkan osteomalasia (3) Menyebabkan hyperplasia gingiva (4) Menyebabkan defisiensi vit. D",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-027",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 27,
+   "kodeSkimming": "N27",
+   "tipe": "mcq",
+   "subtopik": "antipsikotik",
+   "stem": "bu norma 43 tahun yang selama ini mendapat obat haloperidol, dibawa ke UGD. Suaminya menjelaskan bahwa suhu tubuhnya meningkat dengan cepat, mengalami otot yang kaku, dan tremor. Kesadaran menurun dan temperatur mencapai 40 C. Kadar serum kreatin kinase (CK) meningkat. Manakah penjelasan berikut ini yang paling tepat untuk kondisi ibu",
+   "opsi": {
+    "A": "alergi",
+    "B": "neuroleptic malignant syndrome (NMS)",
+    "C": "tardive diskinesia",
+    "D": "penggunaan obat yang tidak kontinyu",
+    "E": "parkinsonisme"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: neuroleptic malignant syndrome (NMS)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-028",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 28,
+   "kodeSkimming": "N28",
+   "tipe": "mcq",
+   "subtopik": "antipsikotik",
+   "stem": "Bu Sinta (45 thn) dibawa oleh keluarganya ke RS, karena telah sebulan ini selalu tertawa atau berbicara sendiri. Putra tunggalnya meninggal 4 bln yang lalu dan sejak itu ia tidak mau keluar rumah, walau untuk kegiatan yg dulu sangat digemarinya. Dari anamnesis dan pemeriksaan lainnya ia didiagnosis sebagai schizophrenia. Obat manakah berikut ini yang tepat untuk mengatasi gejala positif dan gejala negatif yg diderita bu Sinta ?",
+   "opsi": {
+    "A": "Haloperidol",
+    "B": "Chlorpromazine",
+    "C": "Thioridazine",
+    "D": "Risperidone",
+    "E": "Fluphenazine"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Risperidone",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-029",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 29,
+   "kodeSkimming": "N29",
+   "tipe": "short",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Seorang perempuan berusia 44 tahun sedang dirawat di rumah sakit dengan gejala kejang dan mendapat terapi obat golongan Hidantoin. Dokter akan memilih salah satu obat anti kejang per oral yang memiliki karakteristik farmakokinetik terbaik diantara beberapa obat yang aktivitas antikonvulsannya setara dengan Phenytoin. Obat yang dipilih oleh dokter adalah  [Pilihan di tabulasi: A. Obat A; B. Obat B; C. Obat C; D. Obat D; E. Obat E]",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Tabel perbandingan Obat A–E tidak terlampir pada sheet asli",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Tabel perbandingan Obat A–E tidak terlampir pada sheet asli",
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Tabel perbandingan Obat A-E tidak terlampir di tabulasi; soal tidak dapat dinilai.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Tabel perbandingan Obat A-E tidak terlampir di tabulasi; soal tidak dapat dinilai."
+  },
+  {
+   "id": "obat-cns-030",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 30,
+   "kodeSkimming": "N30",
+   "tipe": "1234",
+   "subtopik": "analgesik-opioid",
+   "stem": "Mekanisme kerja obat analgesic opioid adalah (1) Menghambat pelepasan glutamat di pre sinap (2) Meningkatkan efflux kalium sehingga terjadi hiperpolarisasi di post sinap (3) Meningkatkan inhibisi serotoninergic di periaquaductul grey (4) Meningkatkan influx calcium di post sinap",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#analgesik-opioid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-031",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 31,
+   "kodeSkimming": "N31",
+   "tipe": "1234",
+   "subtopik": "antipsikotik",
+   "stem": "Pernyataan yang benar tentang haloperidol (1) Termasuk golongan antipsikotik atypical (2) Dapat menimbulkan extrapyramidal syndrome (3) Hanya mengikat reseptor D2 di area mesocortex (4) Afinitasnya terhadap reseptor D2 lebih besar dari pada Risperidone",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-032",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 32,
+   "kodeSkimming": "N32",
+   "tipe": "mcq",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Obat antiepilepsi yang bekerja meningkatkan neurotransmisi inhibitorik di neuron adalah",
+   "opsi": {
+    "A": "Phenytoin",
+    "B": "Vigabatrin",
+    "C": "Levetiracetam",
+    "D": "Felbamate",
+    "E": "Perampanel"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Vigabatrin",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-033",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 33,
+   "kodeSkimming": "N33",
+   "tipe": "mcq",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Seorang anak, 2 tahun (15 kg), dibawa ke rumah sakit dengan keluhan kejang 30 menit yang lalu. Lengan dan kakinya gemetar dan matanya menatap kosong. Kejang berlangsung selama 5 menit. Pasien mengalami demam tinggi sejak 1 hari yang lalu disertai batuk dan pilek. Pasien sudah diberi Paracetamol sirup 1 sendok teh. Pasien tidak mengalami muntah dan diare. Pasien pernah mengalami kejang demam saat umur 1 tahun. Pemeriksaan Fisik: nadi 100 x/menit, RR 26 x/menit, suhu 39̊C. Tanda-tanda Brudzinski dan Kernig negatif. Dokter mendiagnosis kejang demam sederhana. Obat yang dapat diberikan oleh Ibu saat anaknya mengalami kejang dengan rute per rektal adalah",
+   "opsi": {
+    "A": "Carbamazepine",
+    "B": "Asam valproate",
+    "C": "Phenytoin",
+    "D": "Diazepam",
+    "E": "Phenobarbital"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Diazepam",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-034",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 34,
+   "kodeSkimming": "N34",
+   "tipe": "1234",
+   "subtopik": "relaksan-otot-spasmolitik",
+   "stem": "Muscle relaxan yang juga memiliki efek anti cemas adalah : (1) Dantrolen (2) BOTOX (3) Baclofen (4) Diazepam",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (4) saja",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#relaksan-otot-spasmolitik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-035",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 35,
+   "kodeSkimming": "N35",
+   "tipe": "mcq",
+   "subtopik": "analgesik-opioid",
+   "stem": "Berikut pernyataan yang benar mengenai Methadone adalah",
+   "opsi": {
+    "A": "Derivat alkaloid semisintetik",
+    "B": "Merupakan senyawa Phenantrene",
+    "C": "Digunakan untuk terapi substitusi adiksi morphine",
+    "D": "Tidak menimbulkan efek samping konstipasi",
+    "E": "Agonis parsial reseptor opioid"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Digunakan untuk terapi substitusi adiksi morphine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#analgesik-opioid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-036",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 36,
+   "kodeSkimming": "N36",
+   "tipe": "1234",
+   "subtopik": "antidepresan",
+   "stem": "Seorang laki laki berumur 35 tahun mengeluh susah tidur, kurang nafsu makan, kurang semangat dalam beraktifitas, berat badan menurun, pesimistis, serta merasa sedih. Keluhan tersebut sudah dirasakan sejak 3 minggu yang lalu (setiap hari). pasien didiagnosa Depresi. Tanda vital dalam batas normal. Penderita tidak sedang mengkonsumsi obat lain. Pilihan obat yang dapat digunakan untuk penderita tersebut adalah (1) Fluoxetine (2) Carbamazepine (3) Imipramine (4) Phenytoine",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-037",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 37,
+   "kodeSkimming": "N37",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Pernyataan yang benar tentang diazepam",
+   "opsi": {
+    "A": "Aman digunakan pada ibu hamil",
+    "B": "Menurunkan ambang nyeri",
+    "C": "Dapat disekresi lewat ASI",
+    "D": "Tidak dapat digunakan untuk mengurangi spasme otot",
+    "E": "Termasuk kelompok barbiturate"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Dapat disekresi lewat ASI",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-038",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 38,
+   "kodeSkimming": "N38",
+   "tipe": "1234",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Seorang pasien menunjukkan gambaran epilepsy absent. pilihan obat yang ideal untuk penderita tersebut adalah (1) Carbamazepine (2) Valproic acid (3) Gabapentin (4) Ethosuximide",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-039",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 39,
+   "kodeSkimming": "N39",
+   "tipe": "mcq",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Manakah obat berikut ini yg mempunyai metabolit yg aktivitasnya sama dengan obat semula?",
+   "opsi": {
+    "A": "Prednison",
+    "B": "Kortisol",
+    "C": "Fenasetin",
+    "D": "Efedrin",
+    "E": "Primidon"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Primidon",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-040",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 40,
+   "kodeSkimming": "N40",
+   "tipe": "short",
+   "subtopik": "antidepresan",
+   "stem": "Berikut ini pernyataan yang benar mengenai mekanisme kerja antidepresan (1) Buproprion pada No 3 (2) Phenetzine pada No 4 (3) Amitriptyline pada No 5 (4) Fluoxetine pada No 6  [Pilihan di tabulasi: A. (1), (2), (3); B. (1), (3); C. (2), (4); D. (4) saja; E. (1), (2), (3), (4)]",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Gambar skema antidepresan tidak terlampir pada sheet asli",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 1,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Gambar skema antidepresan tidak terlampir pada sheet asli",
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Gambar skema antidepresan tidak terlampir; pilihan tidak dapat dinilai.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Gambar skema antidepresan tidak terlampir; pilihan tidak dapat dinilai."
+  },
+  {
+   "id": "obat-cns-041",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 41,
+   "kodeSkimming": "N41",
+   "tipe": "short",
+   "subtopik": "antiparkinson",
+   "stem": "Perhatikan gambar! Berikut ini yang benar mengenai mekanisme kerja obat antiparkinson pada skema di atas  [Pilihan di tabulasi: A. Levodopa pada No. 4; B. Paramipexole pada No 8; C. Selegiline pada No 5; D. Tolcapone pada No 6; E. Ropinirole pada No 7]",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Gambar skema antiparkinson tidak terlampir pada sheet asli",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antiparkinson",
+   "freq": 2,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Gambar skema antiparkinson tidak terlampir pada sheet asli",
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Gambar skema antiparkinson tidak terlampir; pilihan tidak dapat dinilai.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Gambar skema antiparkinson tidak terlampir; pilihan tidak dapat dinilai."
+  },
+  {
+   "id": "obat-cns-042",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 42,
+   "kodeSkimming": "N42",
+   "tipe": "mcq",
+   "subtopik": "anestetik-umum-dan-lokal",
+   "stem": "Obat anestetik local bekerja mengeblok",
+   "opsi": {
+    "A": "Voltage-gated calcium channel",
+    "B": "Voltage-gated potassium channel",
+    "C": "Voltage-gated sodium channel",
+    "D": "Ligand-gated sodium channel",
+    "E": "GABAA chloride channel"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Voltage-gated sodium channel",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#anestetik-umum-dan-lokal",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-043",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 43,
+   "kodeSkimming": "N43",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Guna klinis Tiophental adalah:",
+   "opsi": {
+    "A": "Terapi gangguan bipolar",
+    "B": "Anestetik umum intravena",
+    "C": "Terapi gangguan konsentrasi pada Attention Deficit Hyperactivity Disorder",
+    "D": "Antidepresan",
+    "E": "Terapi rumatan untuk kejang demam komplek"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Anestetik umum intravena",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-044",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 44,
+   "kodeSkimming": "N44",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Mula kerja obat golongan sedatif dan narkotik melalui mukosa nasal lebih cepat daripada peroral karena",
+   "opsi": {
+    "A": "Distribusi langsung ke sistem saraf pusat",
+    "B": "Tidak dapat diarbsorbsi transneural",
+    "C": "Diarbsorbsi lewat saluran pencernaan",
+    "D": "Susunan pembuluh darah yang unik",
+    "E": "Distribusi ke pembuluh darah di nasal"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Distribusi langsung ke sistem saraf pusat",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Mekanisme (distribusi langsung ke SSP lewat jalur olfaktorius) benar sebagian; opsi E (pembuluh darah nasal) juga dapat dianggap benar.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Mekanisme (distribusi langsung ke SSP lewat jalur olfaktorius) benar sebagian; opsi E (pembuluh darah nasal) juga dapat dianggap benar."
+  },
+  {
+   "id": "obat-cns-045",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 45,
+   "kodeSkimming": "N45",
+   "tipe": "mcq",
+   "subtopik": "analgesik-opioid",
+   "stem": "Methadone digunakan untuk terapi substitusi pada adiksi Heroine, karena:",
+   "opsi": {
+    "A": "Merupakan mixed agonist-antagonist",
+    "B": "Kurang menimbulkan efek depresi napas",
+    "C": "Memiliki struktur kimia yang mirip dengan Heroine",
+    "D": "Menimbulkan efek withdrawal syndrome yang lebih ringan",
+    "E": "Merupakan agonis parsial pada reseptor opioid"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Menimbulkan efek withdrawal syndrome yang lebih ringan",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#analgesik-opioid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-046",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 46,
+   "kodeSkimming": "N46",
+   "tipe": "1234",
+   "subtopik": "antidepresan",
+   "stem": "Seorang laki laki berumur 35 tahun didiagnosis mengalami depresi. Pilihan obat yang tepat untuk penderita tersebut adalah (1) Gabapentin (2) Fluoxetine (3) Phenytoine (4) Imipramine",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-047",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 47,
+   "kodeSkimming": "N47",
+   "tipe": "mcq",
+   "subtopik": "antipsikotik",
+   "stem": "Berikut ini pernyataan yang BENAR mengenai Haloperidol adalah:",
+   "opsi": {
+    "A": "Kurang menimbulkan efek sindrom ekstrapiramidal",
+    "B": "Aktivitas pengeblokan terhadap reseptor serotonin lebih besar dibanding dopamin",
+    "C": "Agonis parsial pada reseptor D2",
+    "D": "Bioavailabilitas pada pemberian oral rendah, sehingga diberikan secara injeksi",
+    "E": "Tergolong antipsikotik tipikal"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Tergolong antipsikotik tipikal",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-048",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 48,
+   "kodeSkimming": "N48",
+   "tipe": "mcq",
+   "subtopik": "antiparkinson",
+   "stem": "Pemberian levodopa yang dikombinasi dengan carbidopa bertujuan untuk.",
+   "opsi": {
+    "A": "Meningkatkan absorpsi levodopa melalui saluran cerna",
+    "B": "Menghambat dopa decarboxylase di otak",
+    "C": "Menghambat ekskresi levodopa sehingga meningkatkan half life nya",
+    "D": "Carbidopa menghambat metabolisme levodopa oleh enzim COMT",
+    "E": "Menghambat perubahan levodopa menjadi dopamine di perifer"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Menghambat perubahan levodopa menjadi dopamine di perifer",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antiparkinson",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-049",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 49,
+   "kodeSkimming": "N49",
+   "tipe": "mcq",
+   "subtopik": "migrain-vertigo-antiemetik",
+   "stem": "Seorang wanita, 30 tahun, datang ke klinik dengan keluhan nyeri kepala yang terjadi sejak sehari yang lalu. Pasien menggambarkannya sebagai rasa sakit berdenyut yang parah di sisi kini kepalanya Dia juga mengeluh mual, muntah dan fotofobia. Pasien telah meminum Parasetamol, namun nyeri kepalanya hanya sedikit berkurang. Dia baru saja beralih metode kontrasepsi dari IUD ke tablet kontrasepsi oral. Dokter memberi terapi migren abortif, yakni.",
+   "opsi": {
+    "A": "Amitriptyline",
+    "B": "Codeine",
+    "C": "Propranolol",
+    "D": "Valproic acid",
+    "E": "Ibuprofen"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ibuprofen",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#migrain-vertigo-antiemetik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-050",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 50,
+   "kodeSkimming": "N50",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Seorang laki laki berumur 78 tahun membutuhkan obat golongan sedatif hipnotik. Pernyataan yang benar apabila obat yang dipilih adalah diazepam:",
+   "opsi": {
+    "A": "Diazepam diberikan setelah makan",
+    "B": "Dosis diazepam perlu dinaikkan",
+    "C": "Diazepam diberikan sebelum makan",
+    "D": "Dosis diazepam perlu diturunkan",
+    "E": "Diazepam harus ditambah obat golongan antidepresan"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Dosis diazepam perlu diturunkan",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-051",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 51,
+   "kodeSkimming": "N51",
+   "tipe": "1234",
+   "subtopik": "antipsikotik",
+   "stem": "Efek terapi obat antipsikotik adalah (1) Menurunkan rasa cemas (2) Memperbaiki mood (3) Memperbaiki gangguan tidur (4) Menurunkan gejala psikotik",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Efek antipsikotik pada kecemasan, mood, dan tidur bersifat tambahan/tidak spesifik; kunci E (semua benar) mengandalkan efek sedatif dan stabilisasi mood antipsikotik.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Efek antipsikotik pada kecemasan, mood, dan tidur bersifat tambahan/tidak spesifik; kunci E (semua benar) mengandalkan efek sedatif dan stabilisasi mood antipsikotik."
+  },
+  {
+   "id": "obat-cns-052",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 52,
+   "kodeSkimming": "N52",
+   "tipe": "mcq",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Berikut ini yang BUKAN indikasi klinis asam valproate",
+   "opsi": {
+    "A": "Sindrom ekstra pyramidal",
+    "B": "Bipolar disorder",
+    "C": "Proflaksis migren",
+    "D": "Status epilepticus",
+    "E": "Absence seizure"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Sindrom ekstra pyramidal",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-054",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 54,
+   "kodeSkimming": "N54",
+   "tipe": "1234",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Efek terapi dari obat sedatif hipnotik golongan benzodiazepine adalah (1) Antikonvulsan (2) Antidepresan (3) Muscle relaxant (4) Anti psikotik",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-055",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 55,
+   "kodeSkimming": "N55",
+   "tipe": "1234",
+   "subtopik": "antipsikotik",
+   "stem": "Obat antipsikotik yang rawan menimbulkan gejala extrapyramidal syndrome: (1) Olanzapine (2) Risperidone (3) Clozapine (4) Haloperidol",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-056",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 56,
+   "kodeSkimming": "N56",
+   "tipe": "mcq",
+   "subtopik": "analgesik-opioid",
+   "stem": "Obat yang dapat digunakan pada kasus overdosis morphine adalah :",
+   "opsi": {
+    "A": "Nalokson",
+    "B": "Papaverin",
+    "C": "Fentanyl",
+    "D": "Codein",
+    "E": "Metadon"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Nalokson",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#analgesik-opioid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-057",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 57,
+   "kodeSkimming": "N57",
+   "tipe": "mcq",
+   "subtopik": "antiparkinson",
+   "stem": "Pasien dengan diagnosis Parkinson. Obat di bawah ini merupakan golongan ergot alkaloid, yang mungkin dapat menggantikan terapi levodopa, adalah..",
+   "opsi": {
+    "A": "Ergonovine",
+    "B": "Bromocriptine",
+    "C": "Dihydroergotamine",
+    "D": "Methysergide",
+    "E": "Lysergic acid diethylamide (LSD)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Bromocriptine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antiparkinson",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-058",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 58,
+   "kodeSkimming": "N58",
+   "tipe": "1234",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Obat antiepilepsi yang memiliki ikatan protein kuat adalah : (1) Asam valproate (2) Carbamazepine (3) Phenythoin (4) Pregabalin",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-059",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 59,
+   "kodeSkimming": "N59",
+   "tipe": "1234",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Kegunaan klinis obat golongan Benzodiazepine adalah: (1) Terapi insomnia (2) Terapi status epilepticus (3) Anti anxietas (4) Skeletal muscle relaxant",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-060",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 60,
+   "kodeSkimming": "N60",
+   "tipe": "mcq",
+   "subtopik": "antidepresan",
+   "stem": "Berikut ini yang tergolong obat anti depresan yang tergolong selective serotonin reuptake inhibitor (SSRI) adalah:",
+   "opsi": {
+    "A": "Duloxetine",
+    "B": "Phenelzine",
+    "C": "Fluoxetine",
+    "D": "Buproprion",
+    "E": "Amitriptylin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Fluoxetine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-061",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 61,
+   "kodeSkimming": "N61",
+   "tipe": "mcq",
+   "subtopik": "antipsikotik",
+   "stem": "Orang HT dan psikosis, ada riwayat alergi. Tbtb dia TD:140/90 dan suhu aga panas. Kenapa? (*Seingatku soalnya Orang tiba-tiba hipertensi, tidak ada riwayat alergi, suhu tubuh tinggi = NMS, efek samping obat antipsikosis)",
+   "opsi": {
+    "A": "Alergi obat HT",
+    "B": "Alergi obat antipsikosis",
+    "C": "Kompensasi HT",
+    "D": "Efek samping obat antipsikosis"
+   },
+   "kunci": "D",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Efek samping obat antipsikosis",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Stem ditulis ulang dari ingatan (HT dan alergi bertentangan dengan catatan dalam kurung); kunci D (NMS karena efek samping antipsikotik) hanya masuk akal menurut catatan itu.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Stem ditulis ulang dari ingatan (HT dan alergi bertentangan dengan catatan dalam kurung); kunci D (NMS karena efek samping antipsikotik) hanya masuk akal menurut catatan itu."
+  },
+  {
+   "id": "obat-cns-062",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 62,
+   "kodeSkimming": "N62",
+   "tipe": "1234",
+   "subtopik": "toksikologi-napza-dan-alkohol",
+   "stem": "Seorang laki-laki dibawa ke IRD karena kejang tonic clonic. Vital sign (HR, RR, tekanan darah, suhu) semuanya meningkat di atas normal. Pupil midriasis. Hal ini karena intoksikasi... (1) Amphetamin (2) Phenobarbital (ini justru termasuk obat anti kejang) (3) MDMA (4) Nitrazepam (*2 sama 3 kemungkinan terbalik)",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#toksikologi-napza-dan-alkohol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Stem berisi catatan penulis (\"2 sama 3 kemungkinan terbalik\"). Amfetamin dan MDMA menyebabkan kejang dengan tanda simpatomimetik; fenobarbital dan nitrazepam justru antikejang/sedatif (kecuali putus obat).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Stem berisi catatan penulis (\"2 sama 3 kemungkinan terbalik\"). Amfetamin dan MDMA menyebabkan kejang dengan tanda simpatomimetik; fenobarbital dan nitrazepam justru antikejang/sedatif (kecuali putus obat)."
+  },
+  {
+   "id": "obat-cns-063",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 63,
+   "kodeSkimming": "N63",
+   "tipe": "mcq",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Anto (14 thn) sering mengalami penurunan kesadaran tiba-tiba, spt melihat banyak bintang dan kemudian ia diam kurang lebih 30 detik, diagnosis absence seizure. Obat yang paling tepat:",
+   "opsi": {
+    "A": "Alprazolam",
+    "B": "Phenytoin",
+    "C": "Midazolam",
+    "D": "Diazepam",
+    "E": "Ethosuximide"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ethosuximide",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-064",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 64,
+   "kodeSkimming": "N64",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Vera (19 thn pulang dari pesta di bar, Ada yg membubuhi sesuatu di minuman beralkoholnya, sangat pusing, sedikit yg diingat sejak ia menghirup sedikit minumannya sampai saat ini. \"Roofies\". Pokoknya diduga minumannya dikasih Flunitrazepam. Dikira aja dugaannya benar, obat yg tepat untuk mengatasi efek flunitrazepam tersebut?",
+   "opsi": {
+    "A": "Triazolam",
+    "B": "Diazepam,",
+    "C": "Flumazenil",
+    "D": "Naltrexone",
+    "E": "Ketamine"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Flumazenil",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-065",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 65,
+   "kodeSkimming": "N65",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Obat untuk yg sukar jatuh tidur namun bila tidur dapat lelap:",
+   "opsi": {
+    "A": "Lorazepam",
+    "B": "Chlordiazepoxide",
+    "C": "Oxazepam",
+    "D": "Triazolam",
+    "E": "Temazepam"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Triazolam",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-066",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 66,
+   "kodeSkimming": "N66",
+   "tipe": "mcq",
+   "subtopik": "migrain-vertigo-antiemetik",
+   "stem": "Laki-laki 50th, nyeri kepala berputar terutama saat melihat atas sejak 1 hari yang lalu, mual dan muntah 1x, sulit untuk berdiri, vital sign normal, neurologis normal, diagnosisnya vertigo vertibular, obat yg tepat:",
+   "opsi": {
+    "A": "Aspirin",
+    "B": "Diphenhydramine",
+    "C": "Ibuprofen",
+    "D": "Paracetamol",
+    "E": "Desloratadine"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Diphenhydramine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#migrain-vertigo-antiemetik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-067",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 67,
+   "kodeSkimming": "N67",
+   "tipe": "mcq",
+   "subtopik": "antidepresan",
+   "stem": "Obat antidepresan yang menyebabkan krisis hipertensi bila diberikan bersama dengan makanan yg mengandung tyramin adalah :",
+   "opsi": {
+    "A": "Fluoxetine",
+    "B": "Doxepine",
+    "C": "Phenelzine",
+    "D": "Amitriptyline",
+    "E": "Sertraline"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Phenelzine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-068",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 68,
+   "kodeSkimming": "N68",
+   "tipe": "mcq",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Anak Tomy (3 thn) kejang 1 kali selama kurang lebih 10 menit. Saat kejang, tangan pasien kanan dan kiri mengepal dan kedua lengan atas serta kedua tungkai bawah bergetar sprt menggigil.... Serangan pertama saat umurnya satu setengah thn. Dx: kejang demam dan diberi obat anti kejang yakni:",
+   "opsi": {
+    "A": "Diazepam",
+    "B": "Fentanyl",
+    "C": "Magnesium sulfat",
+    "D": "Amitriptyline",
+    "E": "Chlorpromazine"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Diazepam",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-069",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 69,
+   "kodeSkimming": "N69",
+   "tipe": "mcq",
+   "subtopik": "toksikologi-napza-dan-alkohol",
+   "stem": "Laki-laki (18 tahun) kejang, beberapa menit stlh menghirup serbuk obat terlarang mjd teragitasi, bertingkah dan berbicara gak karuan, trus terjatuh dan kejang. TD 185/105 mmHg, HR 152 x/menit, respirasi dangkal 28 x/menit, suhu 38 °C, pupil midriasis dan berkeringat, pasien mengalami kejang tonic-clonic. Penyebab intoksikasi tsb:",
+   "opsi": {
+    "A": "Diazepam",
+    "B": "Alprazolam",
+    "C": "Morphine",
+    "D": "Heroine",
+    "E": "Metamphetamine"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Metamphetamine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#toksikologi-napza-dan-alkohol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-070",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 70,
+   "kodeSkimming": "N70",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Diazepam 2 mg sehari kalau perlu untuk obat insomnia",
+   "opsi": {
+    "A": "p.r.n. tabl. I a.n.",
+    "B": "s.n.s. tabl. I a.c.",
+    "C": "s.n.s. tabl. I p.c.",
+    "D": "s.o.s. tabl. I a.c.",
+    "E": "p.r.n. tabl. I a.c."
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: p.r.n. tabl. I a.n.",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-071",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 71,
+   "kodeSkimming": "N71",
+   "tipe": "mcq",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Best drug untuk epileptic status",
+   "opsi": {
+    "A": "Carbamazepine",
+    "B": "Ethosuximide",
+    "C": "Tiagabine",
+    "D": "Diazepam",
+    "E": "As. Valproat"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Diazepam",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-072",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 72,
+   "kodeSkimming": "N72",
+   "tipe": "mcq",
+   "subtopik": "antipsikotik",
+   "stem": "Antipsikotik menyebabkan agranulositosis, merupakan reaksi alergi...",
+   "opsi": {
+    "A": "Steven Johnson syndrome",
+    "B": "Reaksi immediate-type",
+    "C": "reaksi tipe II",
+    "D": "reaksi tipe III yang paling terkenal dari reaksi tipe III adalah agranulocytosis dan steven johnson syndrom",
+    "E": "reaksi tipe IV"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: reaksi tipe II",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-073",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 73,
+   "kodeSkimming": "N73",
+   "tipe": "mcq",
+   "subtopik": "antidepresan",
+   "stem": "Yang menyebabkan hypertensive crisis bila dimakan bersama tyramine",
+   "opsi": {
+    "A": "Amitriptyline",
+    "B": "Doxepine",
+    "C": "Fluoxetine",
+    "D": "Sertraline",
+    "E": "Phenelzine"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Phenelzine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-074",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 74,
+   "kodeSkimming": "N74",
+   "tipe": "mcq",
+   "subtopik": "antiparkinson",
+   "stem": "Pak Amin menderita Drug Induced Parkinson akibat meminum obat golongan neuroleptik. . Dia mencoba minum trihexyphenidil. Akibatnya dia menderita depresi, kebingungan, takikardi dengan denyut jantung 160x/menit, tekanan darah menurun. Obat utk menangani gejala tsb:",
+   "opsi": {
+    "A": "Atropin",
+    "B": "Bethanecol",
+    "C": "Carbamylcholin",
+    "D": "Hyosciamin",
+    "E": "Fisostigmin"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Fisostigmin",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antiparkinson",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-075",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 75,
+   "kodeSkimming": "N75",
+   "tipe": "1234",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Bayi, 6 tahun, mengalami kejang habis demam, obat yg dpt mencegah kambuh kejang adalah? (1) Diazepam (2) Midazolam (3) Phenobarbital (4) Magnesium sulfat",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Stem menyebut bayi 6 tahun (salah ketik). Pencegahan kekambuhan: diazepam intermiten/fenobarbital; midazolam dan MgSO4 bukan profilaksis rumatan.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Stem menyebut bayi 6 tahun (salah ketik). Pencegahan kekambuhan: diazepam intermiten/fenobarbital; midazolam dan MgSO4 bukan profilaksis rumatan."
+  },
+  {
+   "id": "obat-cns-076",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 76,
+   "kodeSkimming": "N76",
+   "tipe": "mcq",
+   "subtopik": "analgesik-opioid",
+   "stem": "Ibu Ani 60 th baru melangami pembedahan karena fraktur multiple. Dia merasa nyeri hebat. Dokter memberikan morphin dosis standar. Efek yg terjadi adalah :",
+   "opsi": {
+    "A": "Diare",
+    "B": "Mulut kering",
+    "C": "Gangguan melihat jarak jauh",
+    "D": "Hipertensi",
+    "E": "Dysphoria"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Mulut kering",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#analgesik-opioid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-077",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 77,
+   "kodeSkimming": "N77",
+   "tipe": "mcq",
+   "subtopik": "antipsikotik",
+   "stem": "Obat untuk menangani positve dan negative symptoms dari skizofren= golongan atypical",
+   "opsi": {
+    "A": "Haloperidol",
+    "B": "Thioridazine",
+    "C": "Chlorpromazine",
+    "D": "Risperidone",
+    "E": "Fluphenazine"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Risperidone",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-078",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 78,
+   "kodeSkimming": "N78",
+   "tipe": "1234",
+   "subtopik": "relaksan-otot-spasmolitik",
+   "stem": "Indikasi neuromuscular blocker untuk (1) Relaksasi otot saat pembedahan (2) Endotracheal tube (3) Kontrol ventilasi (4) Anti kejang",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#relaksan-otot-spasmolitik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-079",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 79,
+   "kodeSkimming": "N79",
+   "tipe": "mcq",
+   "subtopik": "antipsikotik",
+   "stem": "Inhibisi nigrostriatal pathway oleh obat antipsikotik menimbulkan...",
+   "opsi": {
+    "A": "Hyperprolactinemia",
+    "B": "Antiemesis",
+    "C": "Parkinsonism",
+    "D": "Sedasi",
+    "E": "Mental and behavioral disorder"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Parkinsonism",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antipsikotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-080",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 80,
+   "kodeSkimming": "N80",
+   "tipe": "1234",
+   "subtopik": "antidepresan",
+   "stem": "Pria 35 tahun insomnia, nafsu makan turun, entusiasme dalam aktivitas turun, BB turun, merasa sedih; sejak 3 bulan lalu, setiap hari. Vital sign normal. Tx? (gejala depresi) (1) Carbamazepine (2) Fluoxetine (3) Phenytoin (4) Imipramine",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antidepresan",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-081",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 81,
+   "kodeSkimming": "N81",
+   "tipe": "mcq",
+   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
+   "stem": "Obat yang mengobati sukar jatuh tidur tetapi kalau tidur bisa terlelap..",
+   "opsi": {
+    "A": "Triazolam",
+    "B": "Lorazepam",
+    "C": "Oxazepam",
+    "D": "Temazepam",
+    "E": "Chlordiazepoxid"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Triazolam",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-082",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 82,
+   "kodeSkimming": "N82",
+   "tipe": "mcq",
+   "subtopik": "toksikologi-napza-dan-alkohol",
+   "stem": "Laki-laki (18 tahun) dibawa ke IRD dengan kejang setelah berpesta di diskotik. Menurut keterangan temannya, beberapa menit setelah menghirup serbuk obat terlarang ia menjadi teragitasi, berkeringat banyak dan mengeluh badan terasa panas. Selanjutnya mulai bertingkah dan berbicara tidak karuan hingga akhirnya terjatuh dan kejang. Pemeriksaan fisik TD 185/105 mmHg, HR 152 x/menit, respirasi dangkal 28 x/menit, suhu 38 ̊C, pupil midriasis dan kulit tampak berkeringat. Pasien mengalami kejang umum tonic-clonic. Pasien segera diberi Lorazepam. Pernyataan yang benar terkait pemberian Lorazepam adalah",
+   "opsi": {
+    "A": "Lorazepam merupakan alosterik modulator terhadap reseptor yang sama dengan Toksikan",
+    "B": "Lorazepam bekerja sebagai antagonis kompetitif terhadap toksikan.",
+    "C": "Lorazepam merupakan antagonis fisiologis terhadap toksikan",
+    "D": "Lorazepam menginhibisi metabolisme toksikan",
+    "E": "Lorazepam menginduksi metabolisme toksikan"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Lorazepam merupakan antagonis fisiologis terhadap toksikan",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#toksikologi-napza-dan-alkohol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-083",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 83,
+   "kodeSkimming": "N83",
+   "tipe": "mcq",
+   "subtopik": "analgesik-opioid",
+   "stem": "Efek psikotomimetik obat golongan opioid diperantarai oleh reseptor",
+   "opsi": {
+    "A": "Reseptor κ (kappa)",
+    "B": "Reseptor µ (mu)",
+    "C": "Reseptor γ (gamma)",
+    "D": "Reseptor δ (delta)",
+    "E": "Reseptor α (alfa)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Reseptor κ (kappa)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#analgesik-opioid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-084",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 84,
+   "kodeSkimming": "N84",
+   "tipe": "mcq",
+   "subtopik": "antikejang-antiepilepsi",
+   "stem": "Seorang anak, 2 tahun (15 kg), dibawa ke rumah sakit dengan keluhan kejang 30 menit yang lalu. Lengan dan kakinya gemetar dan matanya menatap kosong. Kejang berlangsung selama 5 menit. Pasien mengalami demam tinggi sejak 1 hari yang lalu disertai batuk dan pilek. Pasien sudah diberi Paracetamol sirup 1 sendok teh. Pasien tidak mengalami muntah dan diare. Pasien pernah mengalami kejang demam saat umur 1 tahun. Pemeriksaan Fisik: nadi 100x/menit, RR 26x/menit, suhu 39̊C. Tanda-tanda Brudzinski dan Kernig negatif. Dokter mendiagnosis kejang demam sederhana. Obat anti kejang dapat diberikan oleh Ibu saat anaknya mengalami kejang dengan rute",
+   "opsi": {
+    "A": "Rektal",
+    "B": "Subkutan",
+    "C": "Oral",
+    "D": "Sublingual",
+    "E": "Transdermal"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Rektal",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-087",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 87,
+   "kodeSkimming": "N87",
+   "tipe": "mcq",
+   "subtopik": "analgesik-opioid",
+   "stem": "Seorang laki-laki berusia 20 tahun dilarikan ke IRD karena ditemukan tidak sadar. Laki2 tersebut merupakan pecandu NAPZA. Pada pemeriksaan fisik ditemukan GCS 234, rr 12x/m, tekanan darah 90 palpasi. Kemungkinan yg terjadi",
+   "opsi": {
+    "A": "Overdosis Methamphetamine",
+    "B": "Overdosis Heroin",
+    "C": "Overdosis Cocain",
+    "D": "Withdrawal Syndrome karena Morphine",
+    "E": "Abstinence Syndrome karena Fludinitrat"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Overdosis Heroin",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#analgesik-opioid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-088",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 88,
+   "kodeSkimming": "N88",
+   "tipe": "mcq",
+   "subtopik": "toksikologi-napza-dan-alkohol",
+   "stem": "Keracunan midriasis keringetan pencandu napza, dikasi antidotum, metabolik asidosis",
+   "opsi": {
+    "A": "Pengahambat acetaminofen dehydrogenase",
+    "B": "Inducer acetaminof dehidro",
+    "C": "Penghambat alkohol dehidro",
+    "D": "Inducer alkohol dehidro",
+    "E": "[*Seingatku ada aldehyde dehydro juga(?)]"
+   },
+   "kunci": "C",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Penghambat alkohol dehidro",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#toksikologi-napza-dan-alkohol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Stem tidak lengkap/campur (midriasis, berkeringat, pecandu napza, asidosis metabolik, antidotum) dan opsi E berisi catatan penulis; kunci C (penghambat alkohol dehidrogenase = fomepizol) hanya cocok untuk keracunan metanol/etilen glikol.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Stem tidak lengkap/campur (midriasis, berkeringat, pecandu napza, asidosis metabolik, antidotum) dan opsi E berisi catatan penulis; kunci C (penghambat alkohol dehidrogenase = fomepizol) hanya cocok untuk keracunan metanol/etilen glikol."
+  },
+  {
+   "id": "obat-cns-089",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 89,
+   "kodeSkimming": "N89",
+   "tipe": "mcq",
+   "subtopik": "anestetik-umum-dan-lokal",
+   "stem": "Mekanisme kerja yang utama dari obat anestetik lokal sehingga dapat menghilangkan rasa nyeri yaitu melalui:",
+   "opsi": {
+    "A": "Hambatan voltage-gate kanal natrium",
+    "B": "Hambatan voltage-gate kanal kallum",
+    "C": "Hambatan voltage-gate kanal kalsium",
+    "D": "Hambatan pengeluaran (outward flow) kalsium",
+    "E": "Hambatan influk kalsium"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Hambatan voltage-gate kanal natrium",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#anestetik-umum-dan-lokal",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-090",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 90,
+   "kodeSkimming": "N90",
+   "tipe": "1234",
+   "subtopik": "anestetik-umum-dan-lokal",
+   "stem": "Berikut ini pernyataan yang BENAR mengenai obat anestetik lokal Bupivacaine: (1) Memiliki ikatan amida (2) Dapat menimbulkan efek kardiotoksik (3) Masa kerja panjang (4) Metabolitnya dapat menyebabkan methemoglobinemia",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#anestetik-umum-dan-lokal",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-091",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 91,
+   "kodeSkimming": "N91",
+   "tipe": "mcq",
+   "subtopik": "analgesik-opioid",
+   "stem": "Yang benar tentang loperamide",
+   "opsi": {
+    "A": "Harus dengan resep dokter",
+    "B": "Bukan derivat opioid",
+    "C": "Bisa menyebabkan ileus paralitik",
+    "D": "Penetrasi blood brain barrier",
+    "E": "Bisa adiksi"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Bisa menyebabkan ileus paralitik",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#analgesik-opioid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-092",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 92,
+   "kodeSkimming": "N92",
+   "tipe": "mcq",
+   "subtopik": "analgesik-opioid",
+   "stem": "Manakah obat berikut ini yang tidak lazim diberikan secara transdermal ?",
+   "opsi": {
+    "A": "Clonidin",
+    "B": "Estradiol",
+    "C": "Amphetamin",
+    "D": "Fentanyl",
+    "E": "Scopolamin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Amphetamin",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#analgesik-opioid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-093",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 93,
+   "kodeSkimming": "N93",
+   "tipe": "1234",
+   "subtopik": "anestetik-umum-dan-lokal",
+   "stem": "Faktor yang menentukan kecepatan induksi oleh obat anestetik inhalasi adalah: (1) Nilai Fa:Fi (2) Kelarutan obat dalam darah (3) Cardiac output (4) Alveolar venous partial pressure gradient",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#anestetik-umum-dan-lokal",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-094",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 94,
+   "kodeSkimming": "N94",
+   "tipe": "mcq",
+   "subtopik": "relaksan-otot-spasmolitik",
+   "stem": "Berikut ini pernyataan yang BENAR mengenai mekanisme kerja obat skeletal muscle relaxant:",
+   "opsi": {
+    "A": "Suksinilkolin adalah antagonis kompetitif dari reseptor r nikotinik pada neuro muscular junction",
+    "B": "Tizanidine merupakan agonis reseptor a2 pada medulla spinalis",
+    "C": "Toksin Botulinum meningkatkan eksositosis pada ujung saraf kolinergik",
+    "D": "Baclofen merupakan allosteric modulator pada reseptor GABAA",
+    "E": "Diazepam menyebabkan penutupan kanal Chloride"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Tizanidine merupakan agonis reseptor a2 pada medulla spinalis",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#relaksan-otot-spasmolitik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-095",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 95,
+   "kodeSkimming": "N95",
+   "tipe": "mcq",
+   "subtopik": "toksikologi-napza-dan-alkohol",
+   "stem": "Berikut ini pernyataan yang BENAR terkait penerapan antagonisme dalam penatalaksanaan intoksikasi akut Amphetamine",
+   "opsi": {
+    "A": "Lorazepam merupakan functional antagonist dapat mengatasi kejang yang disebabkan Amphetamine",
+    "B": "Sodium bikarbonat merupakan dispositional antagonis yang dapat meningkatkan ekskresi Amphetamine",
+    "C": "Phentolamine merupakan receptor antagonist yang dapat mengatasi takikardi pada intoksikasi Amphetamine",
+    "D": "Amonium klorida merupakan dispositional antagonist yang dapat meningkatkan ekskresi Amphetamine",
+    "E": "Succimer merupakan chemical antagonist yang dapat membentuk ikatan kowalen dengan Amphetamine"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Amonium klorida merupakan dispositional antagonist yang dapat meningkatkan ekskresi Amphetamine",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#toksikologi-napza-dan-alkohol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "obat-cns-096",
+   "bab": "obat-cns",
+   "ujian": "UAB",
+   "nomorAsli": 96,
+   "kodeSkimming": "N96",
+   "tipe": "1234",
+   "subtopik": "toksikologi-napza-dan-alkohol",
+   "stem": "Seorang laki-laki, 40 tahun, dibawa ke IRD dalam keadaan mabuk, sesak dan gangguan penglihatan. Pasien diketahui baru saja minum miras yang mengandung metanol. Pemeriksaan fisik dan laboratorium menunjukkan asidosis metabolic. Dilakukan pemeriksaan mata dan ditemukan hiperemi optic disc. Tata laksana yang dapat diberikan pada pasien ini adalah (1) Fomepizole (2) Hemodialisis (3) Etanol (4) Lorazepam",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "obat-cns#toksikologi-napza-dan-alkohol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "waktu-dan-interval-pemberian",
+ "judul": "Waktu pemberian, interval dosis, dan lama terapi",
+ "slides": [
+  76,
+  77,
+  78,
+  79
+ ],
+ "soal": [],
+ "pemicu": "Tiga faktor apa yang menentukan pengaturan waktu pemberian obat agar kadar plasma bertahan di dalam jendela terapeutik?",
+ "dariNol": "Pengaturan **waktu pemberian obat** bertujuan mencapai **efek terapeutik optimal** sekaligus **meminimalkan efek samping** (slide 76).",
+ "standar": "\n{{img:s78}}\n\n- **Tiga faktor penentu waktu pemberian (slide 77–79):**\n  1. **Interval pemberian:** Jarak antar-dosis (ditentukan oleh t½ eliminasi & jendela terapeutik agar kadar stabil di *steady state*).\n  2. **Lama pemberian (*Duration*):** Durasi total terapi (mis. antibiotik harus tuntas sesuai indikasi, kortikosteroid jangka panjang diturunkan bertahap).\n  3. **Saat pemakaian (*Time use of drug*):** Disesuaikan dengan irama sirkadian, makanan, atau aktivitas pasien — `mane` (pagi), `vespere` (sore), `a.n.` (malam sebelum tidur), `a.c.` (sebelum makan), `d.c.` (saat makan), `p.c.` (sesudah makan), `post defecatio` (setelah BAB, mis. salep/supositoria hemoroid), `u.e.`, `u.c.`, dan `p.r.n.` (bila perlu).\n\n",
+ "ringkas": [
+  "Tiga pilar waktu pemberian obat: **interval** (berdasar t½ & jendela terapeutik), **durasi/lama terapi**, dan **saat pemakaian** (`a.c./d.c./p.c.`, `mane/a.n.`, `post defecatio`)."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa obat dengan waktu paruh (t½) pendek dan jendela terapeutik sempit harus diberikan dengan interval lebih rapat atau dalam bentuk sediaan lepas lambat?",
+   "jawab": "Agar kadar obat dalam plasma tidak cepat turun di bawah kadar efektif minimum (MEC) maupun melonjak melewati batas toksik (slide 78)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Tiga faktor utama yang dipertimbangkan dalam menentukan waktu pemberian obat",
+   "belakang": "Interval dosis, lama pemberian (durasi), dan saat pemakaian obat (time use)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,396 @@
+{
+ "bab": "lain-lain-gtau",
+ "ujian": "UAB",
+ "judul": "Lain-lain (GTAU): Etanol, Vitamin D, Prostaglandin, Mineral, Toksikologi",
+ "jumlah": 12,
+ "soal": [
+  {
+   "id": "lain-lain-gtau-001",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 1,
+   "kodeSkimming": "V1",
+   "tipe": "mcq",
+   "subtopik": "prostaglandin-vitamin-mineral",
+   "stem": "Pasien ibu hamil, kena rubella. Mau diaborsi. Pakai apa?",
+   "opsi": {
+    "A": "Ergonovin",
+    "B": "Ergotamine",
+    "C": "Oksitosin",
+    "D": "Dinoproston"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Dinoproston",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#prostaglandin-vitamin-mineral",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Dinoproston (PGE2) dipakai untuk terminasi kehamilan trimester 2; oksitosin juga dipakai pada dosis tinggi.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Dinoproston (PGE2) dipakai untuk terminasi kehamilan trimester 2; oksitosin juga dipakai pada dosis tinggi."
+  },
+  {
+   "id": "lain-lain-gtau-002",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 2,
+   "kodeSkimming": "V2",
+   "tipe": "mcq",
+   "subtopik": "prostaglandin-vitamin-mineral",
+   "stem": "Nama lain dari pro-Vitamin D adalah...",
+   "opsi": {
+    "A": "Kalsiferol",
+    "B": "7 Dehydrocholesterol",
+    "C": "Ergosterol",
+    "D": "Kolekalsiferol",
+    "E": "Elgokalsiferol"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: 7 Dehydrocholesterol",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#prostaglandin-vitamin-mineral",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Ergosterol (opsi C) adalah provitamin D2; kunci 7-dehydrocholesterol (provitamin D3) benar untuk manusia.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Ergosterol (opsi C) adalah provitamin D2; kunci 7-dehydrocholesterol (provitamin D3) benar untuk manusia."
+  },
+  {
+   "id": "lain-lain-gtau-003",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 3,
+   "kodeSkimming": "V3",
+   "tipe": "mcq",
+   "subtopik": "prostaglandin-vitamin-mineral",
+   "stem": "Berikut yang tidak termasuk trace mineral adalah",
+   "opsi": {
+    "A": "Cu",
+    "B": "Mn",
+    "C": "P",
+    "D": "Zn"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: P",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#prostaglandin-vitamin-mineral",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "lain-lain-gtau-004",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 4,
+   "kodeSkimming": "V4",
+   "tipe": "mcq",
+   "subtopik": "prostaglandin-vitamin-mineral",
+   "stem": "Vitamin yang jangka waktu ada gangguan ginjal",
+   "opsi": {
+    "A": "Vitamin B",
+    "B": "Vitamin C"
+   },
+   "kunci": "B",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Vitamin C",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#prostaglandin-vitamin-mineral",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Stem tidak terbaca (\"Vitamin yang jangka waktu ada gangguan ginjal\") dan hanya 2 opsi; tidak dapat dinilai.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Stem tidak terbaca (\"Vitamin yang jangka waktu ada gangguan ginjal\") dan hanya 2 opsi; tidak dapat dinilai."
+  },
+  {
+   "id": "lain-lain-gtau-005",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 5,
+   "kodeSkimming": "V5",
+   "tipe": "mcq",
+   "subtopik": "prostaglandin-vitamin-mineral",
+   "stem": "Vitamin pembentuk kolagen",
+   "opsi": {
+    "A": "Vitamin C"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Vitamin C",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#prostaglandin-vitamin-mineral",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "lain-lain-gtau-006",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 6,
+   "kodeSkimming": "V6",
+   "tipe": "mcq",
+   "subtopik": "toksikologi-alkohol-dan-uji-klinis",
+   "stem": "Cara atasi intoksikasi etanol adalah",
+   "opsi": {
+    "A": "Kompetisi dengan Alkohol dehydrogenase",
+    "B": "Kompetisi dengan Aldehyde dehydrogenase"
+   },
+   "kunci": "A",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Kompetisi dengan Alkohol dehydrogenase",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#toksikologi-alkohol-dan-uji-klinis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Mengatasi intoksikasi etanol dengan kompetisi pada alkohol dehidrogenase tidak lazim (itu terapi keracunan metanol/etilen glikol dengan etanol atau fomepizol); stem kemungkinan salah tulis.",
+    "usulan": "Perlu dicek ke dosen",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Mengatasi intoksikasi etanol dengan kompetisi pada alkohol dehidrogenase tidak lazim (itu terapi keracunan metanol/etilen glikol dengan etanol atau fomepizol); stem kemungkinan salah tulis. Usulan kunci: Perlu dicek ke dosen."
+  },
+  {
+   "id": "lain-lain-gtau-007",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 7,
+   "kodeSkimming": "V7",
+   "tipe": "mcq",
+   "subtopik": "prostaglandin-vitamin-mineral",
+   "stem": "Seorang laki-laki (60 tahun) mendapat terapi cairan disebabkan muntah profus dan hipokloremia. Terapi cairan:",
+   "opsi": {
+    "A": "4 % gelatin",
+    "B": "20% albumin",
+    "C": "Ringer lactat",
+    "D": "5% dextrose",
+    "E": "0,9% \"normal\" saline"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: 0,9% \"normal\" saline",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#prostaglandin-vitamin-mineral",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "lain-lain-gtau-008",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 8,
+   "kodeSkimming": "V8",
+   "tipe": "mcq",
+   "subtopik": "toksikologi-alkohol-dan-uji-klinis",
+   "stem": "Di bawah ini senyawa yang bersifat sangat toxic terhadap sutul dan leukimogenik",
+   "opsi": {
+    "A": "DDT",
+    "B": "Cabon monoxide",
+    "C": "Glyphosate",
+    "D": "Pyrethrum",
+    "E": "Benzene dapat menekan sumsumtulang"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Benzene dapat menekan sumsumtulang",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#toksikologi-alkohol-dan-uji-klinis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "lain-lain-gtau-009",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 9,
+   "kodeSkimming": "V9",
+   "tipe": "mcq",
+   "subtopik": "prostaglandin-vitamin-mineral",
+   "stem": "Benar tentang magnesium sulfat, kecuali",
+   "opsi": {
+    "A": "Dapat menyebabkan depresi napas",
+    "B": "Depresan SSP yang mensupresi fungsi otot jantung, skelet dan polos",
+    "C": "Efektif untuk absence seizure",
+    "D": "Untuk prevensi dan tx preeklamsi",
+    "E": "Menurunkan reflex tendon"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Efektif untuk absence seizure",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#prostaglandin-vitamin-mineral",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "lain-lain-gtau-010",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 10,
+   "kodeSkimming": "V10",
+   "tipe": "mcq",
+   "subtopik": "toksikologi-alkohol-dan-uji-klinis",
+   "stem": "Macet di Surabaya, di musim kering, anda merasa kepala berdenyut dan HR naik, karena inhalasi...",
+   "opsi": {
+    "A": "Nikotin",
+    "B": "Ozon",
+    "C": "CO",
+    "D": "SO2",
+    "E": "NO2"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: CO",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#toksikologi-alkohol-dan-uji-klinis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "lain-lain-gtau-011",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 11,
+   "kodeSkimming": "V11",
+   "tipe": "mcq",
+   "subtopik": "toksikologi-alkohol-dan-uji-klinis",
+   "stem": "Manakah dari pernyataan berikut tentang uji klinis fase 2",
+   "opsi": {
+    "A": "Pertama kali obat diberikan kepada manusia",
+    "B": "Fase untuk evaluasi profil farmakokinetik",
+    "C": "Pertama kali obat diberikan kepada pasien",
+    "D": "Efek merugikan yang jarang terjadi dapat terdeteksi",
+    "E": "Dilakukan post-marketing surveillance"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Pertama kali obat diberikan kepada pasien",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#toksikologi-alkohol-dan-uji-klinis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "lain-lain-gtau-012",
+   "bab": "lain-lain-gtau",
+   "ujian": "UAB",
+   "nomorAsli": 12,
+   "kodeSkimming": "V12",
+   "tipe": "1234",
+   "subtopik": "toksikologi-alkohol-dan-uji-klinis",
+   "stem": "Berikut ini contoh pemberian chemical antagonist untuk tata laksana intoksikasi: (1) N-Acetylcysteine pada intoksikasi Acetaminophen (2) Protamin pada intoksikasi Heparin (3) Naloxone pada intoksikasi Heroine (4) Dimecaprol pada intoksikasi Arsen",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "lain-lain-gtau#toksikologi-alkohol-dan-uji-klinis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  }
+ ]
+}

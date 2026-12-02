@@ -1,0 +1,36 @@
+{
+ "id": "end-gnrh",
+ "jenis": "alur",
+ "judul": "Leuprolid pada kanker prostat: lonjakan dulu, lalu penekanan",
+ "caption": "Pemberian GnRH agonis yang kontinu menurunkan (down-regulation) reseptor GnRH. Karena ada lonjakan awal testosteron, ditambahkan flutamid.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "Leuprolide",
+  "Flutamide"
+ ],
+ "langkah": [
+  {
+   "t": "Leuprolid (agonis GnRH) diberikan kontinu",
+   "d": "Berbeda dengan GnRH pulsatil fisiologis.",
+   "nada": "info"
+  },
+  {
+   "t": "Mula-mula LH/FSH dan testosteron naik (tumor flare)",
+   "d": "Tumor bisa memburuk sementara; flutamid (antagonis reseptor androgen) ditambahkan.",
+   "nada": "warn"
+  },
+  {
+   "t": "Reseptor GnRH di hipofisis down-regulation",
+   "d": "Hipofisis tidak lagi merespons.",
+   "nada": "warn"
+  },
+  {
+   "t": "Testosteron turun (kastrasi medis)",
+   "d": "Kanker prostat yang bergantung androgen mereda.",
+   "nada": "good"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "latihan-hitung-dosis",
+ "judul": "Latihan perhitungan dosis langkah demi langkah (Exercise 1–9)",
+ "slides": [
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana cara menghitung jumlah ampul, kapsul, volume sirup, tetesan infus per menit (gtt/menit), dan jumlah botol suspensi anak dari soal latihan kuliah?",
+ "dariNol": "Berikut penyelesaian **langkah demi langkah** seluruh latihan hitung dosis pada slide 27–34 (sering keluar saat ujian praktikum & UTB):",
+ "standar": "\n1. **Exercise 1 — Furosemide injeksi (slide 27):**\n   - Tersedia: `50 mg / 1 mL / ampul`. Diminta: `100 mg`.\n   - Hitung: `100 mg ÷ 50 mg/ampul = 2 ampul` (total `2 mL`).\n2. **Exercise 2 — Ampicillin oral (slide 28):**\n   - Diminta: `500 mg`, 3×/hari selama 5 hari. Tersedia: kapsul `250 mg`.\n   - Per kali minum = `500 mg ÷ 250 mg = 2 kapsul`.\n   - Total kapsul = `2 kapsul × 3 kali/hari × 5 hari = 30 kapsul` (`R/ Caps. Ampicillin 250 mg No. XXX, S. 3 d.d. caps. II`).\n3. **Exercise 3 — Lanoxin / Digoksin IM (slide 29):**\n   - Diminta: `0,25 mg IM` 1×/hari selama 7 hari. Tersedia: `0,5 mg per 2 mL` (per ampul).\n   - Volume per kali = `(0,25 mg ÷ 0,5 mg) × 2 mL = 1 mL` per hari.\n   - Total untuk 7 hari = `7 mL` → jumlah ampul = `7 mL ÷ 2 mL/ampul = 3,5 → 4 ampul` (atau 7 ampul bila 1 ampul sekali buka/single-use).\n4. **Exercise 4 — Theophylline cair (slide 30):**\n   - Diminta: `160 mg` PO, 2×/hari selama 3 hari. Tersedia: `80 mg / 15 mL`.\n   - Volume per kali = `(160 mg ÷ 80 mg) × 15 mL = 30 mL` (2 sendok makan).\n   - Volume per hari = `2 × 30 mL = 60 mL/hari`; total 3 hari = `180 mL` (bila botol 100 mL → butuh **2 botol**).\n5. **Exercise 5 — Morfin IM dari satuan grain (slide 31):**\n   - Diminta: `5 mg IM`, 3×/hari selama 4 hari. Tersedia: `1 grain / 5 mL` (catatan slide: `1 grain = 60 mg` → `60 mg / 5 mL = 12 mg/mL`).\n   - Volume per kali = `5 mg ÷ 12 mg/mL = 0,42 mL` per kali; total 4 hari (`12 kali`) = `12 × 0,42 mL = 5 mL` (`60 mg`).\n6. **Exercise 6 — Tetesan Infus Normal Saline 0,9% (slide 32):**\n   - Diminta: `1000 mL` habis dalam `10 jam`; faktor tetes = `10 tetes (gtt) / mL`.\n   - Rumus: `Tetes/menit = (Volume mL × Faktor tetes) ÷ (Jam × 60 menit)`.\n   - Hitung: `(1000 × 10) ÷ (10 × 60) = 10.000 ÷ 600 = 16,67 ≈ 17 tetes/menit`!\n7. **Exercise 7 — Suspensi Eritromisin Anak (slide 33):**\n   - Anak BB `20 kg`; dosis `30 mg/kgBB/hari` selama `7 hari`; sediaan `200 mg / 5 mL` (`60 mL / flacon`).\n   - Dosis harian = `30 × 20 = 600 mg/hari` → setara `600 ÷ 200 = 3 cth/hari` (`S. 3 d.d. cth. I` = `15 mL/hari`).\n   - Total volume 7 hari = `15 mL/hari × 7 hari = 105 mL` → butuh `105 ÷ 60 = 1,75 → 2 flacon` (`R/ Susp. Erythromycin 200 mg/5 mL fl. No. II, S. 3 d.d. cth. I`).\n8. **Exercise 9 — Krim Mikonazol Dermatomikosis (slide 34):**\n   - Wanita 28 th dermatomikosis aksila → `R/ Cream Miconazole 2% tube No. I, S. 2 d.d. u.e.`.\n\n{{viz:dos-sirup}}\n",
+ "ringkas": [
+  "Rumus tetesan infus: `gtt/menit = (Volume mL × Faktor tetes) ÷ (Jam × 60)`.",
+  "Langkah cepat resep suspensi anak: hitung `mg/hari` → konversi ke `cth/hari` (`1 cth = 5 mL`) → kalikan lama hari → bagi volume botol (bulatkan ke atas)."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Jika 500 mL cairan infus harus habis dalam 5 jam memakai infus set makro (20 tetes/mL), berapa tetes per menit kecepatannya?",
+   "jawab": "(500 mL × 20 tetes/mL) ÷ (5 jam × 60 menit) = 10.000 ÷ 300 = 33,3 ≈ 33 tetes/menit."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Rumus menghitung kecepatan tetesan infus (gtt/menit)",
+   "belakang": "(Volume cairan dalam mL × Faktor tetes) ÷ (Lama pemberian dalam jam × 60)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "dos-sirup",
+   "tipe": "spec",
+   "file": "content/visual/dos-sirup.json"
+  }
+ ]
+}

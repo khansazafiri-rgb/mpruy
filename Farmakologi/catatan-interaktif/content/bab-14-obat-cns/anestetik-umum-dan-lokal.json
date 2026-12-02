@@ -1,0 +1,50 @@
+{
+ "id": "anestetik-umum-dan-lokal",
+ "judul": "Soal lintas topik: anestetik lokal dan anestetik inhalasi (di luar slide)",
+ "slides": [
+  142
+ ],
+ "soal": [
+  42,
+  89,
+  90,
+  93
+ ],
+ "pemicu": "Bagaimana obat bius lokal menghilangkan nyeri tanpa membuat pasien tertidur, dan apa yang menentukan cepat tidaknya pasien terbius oleh gas anestesi?",
+ "dariNol": "**Anestetik lokal** memblokir hantaran impuls saraf secara reversibel di daerah sekitar suntikan (tanpa menghilangkan kesadaran), sedangkan **anestetik inhalasi** dihirup lewat paru lalu masuk darah menuju otak untuk menghasilkan anestesi umum.",
+ "standar": "\n\n### Anestetik lokal (soal #42, #89, #90)\n- **Mekanisme kerja utama**: memblokir **voltage-gated sodium (Na⁺) channel** dari sisi intrasel membran akson → mencegah depolarisasi dan perambatan potensial aksi saraf nyeri.\n- **Klasifikasi ikatan kimia**:\n  - **Ester** (satu huruf \"i\" sebelum \"-kain\"): prokain, tetrakain, benzokain, kokain (dimetabolisme esterase plasma, risiko alergi PABA).\n  - **Amida** (dua huruf \"i\"): lidokain, **bupivakain**, prilokain, ropivakain (dimetabolisme di hati).\n- **Bupivakain (Bupivacaine)**: anestetik lokal golongan **amida** dengan **masa kerja panjang**, tetapi memiliki risiko **kardiotoksisitas** tertinggi (aritmia ventrikel/henti jantung bila tak sengaja masuk pembuluh darah). Metabolit penyebab **methemoglobinemia** bukan ciri bupivakain, melainkan ciri **prilokain** (dan benzokain).\n\n### Anestetik inhalasi: faktor kecepatan induksi (soal #93)\nKecepatan induksi anestesi inhalasi bergantung pada seberapa cepat tekanan parsial gas di otak menyamai gas yang dihirup, yang ditentukan oleh keempat faktor berikut:\n1. **Rasio Fa : Fi** (konsentrasi alveolar dibagi konsentrasi inspirasi) — makin cepat Fa/Fi mendekati 1, makin cepat induksi.\n2. **Kelarutan obat dalam darah (koefisien partisi darah:gas)** — makin *rendah* kelarutan dalam darah (mis. N₂O, desfluran), makin *cepat* induksi.\n3. **Curah jantung (*cardiac output*)** — curah jantung tinggi justru membawa gas menjauh dari alveoli lebih cepat sehingga *memperlambat* kenaikan Fa/Fi.\n4. **Gradien tekanan parsial alveolar-vena** (pengambilan gas oleh jaringan).\n\n{{kotak:0}}\n- **Soal #42 & #89** (mekanisme kerja anestetik lokal): kunci **Voltage-gated sodium channel** / **Hambatan voltage-gate kanal natrium**.\n- **Soal #90** (benar tentang Bupivacaine, tipe 1234): (1) ikatan amida, (2) kardiotoksik, (3) masa kerja panjang benar; (4) methemoglobinemia salah (itu prilokain) → kunci **A (1), (2), (3)**.\n- **Soal #93** (faktor penentu kecepatan induksi anestetik inhalasi, tipe 1234): (1) Nilai Fa:Fi, (2) Kelarutan dalam darah, (3) Cardiac output, (4) Alveolar-venous partial pressure gradient → **semuanya benar, E (1), (2), (3), (4)**.\n",
+ "ringkas": [
+  "Anestetik lokal memblok **voltage-gated Na⁺ channel**; **bupivakain** = amida, kerja panjang, **kardiotoksik** (bukan methemoglobinemia).",
+  "Kecepatan induksi anestetik inhalasi ditentukan oleh **Fa:Fi, kelarutan darah, cardiac output, dan gradien tekanan parsial alveolar-vena**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal anestesi (4 soal):"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa bupivakain sangat berbahaya bila tidak sengaja disuntikkan ke dalam pembuluh darah?",
+   "jawab": "Karena bupivakain bersifat sangat kardiotoksik (mengikat kanal Na⁺ jantung sangat kuat sehingga memicu aritmia berat/henti jantung)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Mekanisme kerja utama anestetik lokal",
+   "belakang": "Menghambat voltage-gated sodium (Na⁺) channel"
+  },
+  {
+   "depan": "Tiga ciri utama Bupivacaine",
+   "belakang": "Ikatan amida, masa kerja panjang, efek kardiotoksik (tidak menyebabkan methemoglobinemia)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ **Tidak ada slide dosen untuk anestetik lokal maupun anestetik inhalasi** pada bab ini; seluruh isi bagian ini disusun dari soal tabulasi (#42, #89, #90, #93) dan pengetahuan farmakologi baku (Katzung bab 25-26)."
+ ],
+ "visual": []
+}

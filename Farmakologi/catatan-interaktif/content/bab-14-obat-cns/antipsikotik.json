@@ -1,0 +1,139 @@
+{
+ "id": "antipsikotik",
+ "judul": "Obat antipsikotik (tipikal dan atipikal)",
+ "slides": [
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108
+ ],
+ "soal": [
+  1,
+  2,
+  3,
+  21,
+  27,
+  28,
+  31,
+  47,
+  51,
+  55,
+  61,
+  72,
+  77,
+  79
+ ],
+ "pemicu": "Mengapa obat skizofrenia bisa membuat pasien kaku seperti penderita Parkinson, atau bahkan memicu demam 40 °C dan kerusakan otot (NMS)?",
+ "dariNol": "**Psikosis** (seperti skizofrenia) ditandai waham, halusinasi, dan pikiran kacau akibat hiperaktivitas dopamin di jalur mesolimbik (reseptor **D2**), stimulasi serotonin **5-HT2A**, dan hipofungsi reseptor glutamat **NMDA** (slide 98-99). Obat antipsikotik meredakan **gejala psikotik**, **memperbaiki mood**, **menurunkan kecemasan**, dan **memperbaiki gangguan tidur** (slide 98). Indikasi non-psikiatri: antiemetik, pruritus (fenotiazin), neuroleptanestesi (slide 105).",
+ "standar": "\n{{img:s103}}\n{{img:s106}}\n\n### Antipsikotik Generasi I (Tipikal) vs Generasi II (Atipikal) (slide 101-108)\n{{tabel:0}}\n\n### Efek samping akibat blokade D2 & kedaruratan NMS (slide 103, 106)\n{{rantai:0}}\n\n- **Farmakokinetik** (slide 102): sangat lipofilik, ikatan protein 92-99%, Vd besar; *first-pass metabolism* besar (chlorpromazine, thioridazine); injeksi kerja panjang memblok D2 3-6 bulan; rata-rata relaps 6 bulan bila obat dihentikan (kecuali clozapine lebih cepat).\n\n{{viz:cns-jalur-dopamin}}\n\n{{kotak:0}}\n- **Soal #1, #27, #61** (pasien minum risperidon/haloperidol/antipsikotik → demam 40 °C, kaku seluruh tubuh, perubahan mental, CK naik/mioglobinuria, diterapi bromokriptin): diagnosisnya **Neuroleptic Malignant Syndrome (NMS)** (#1, #27) — merupakan **efek samping obat antipsikosis** (#61).\n- **Soal #2, #31, #47** (tentang **Haloperidol**): golongan **antipsikotik tipikal** (#47), **afinitas kuat terhadap reseptor dopamin D2** (#2) lebih besar dari risperidon, dan **menimbulkan EPS** (#31 → C (2), (4)). Pengecoh salah: sedasi & hipotensi ortostatik haloperidol lebih *ringan* daripada chlorpromazine.\n- **Soal #21** (antipsikotik tipe klasik afinitas baik D2): **Chlorpromazine** (empat pilihan lain atipikal).\n- **Soal #3 & #72** (**Clozapine**): efek samping khasnya **Agranulositosis** (#3), yang merupakan **reaksi alergi tipe II** (sitotoksik yang diperantarai antibodi terhadap granulosit, #72).\n- **Soal #28 & #77** (mengatasi gejala positif + negatif skizofrenia): pilih atipikal → **Risperidone** (haloperidol, chlorpromazine, thioridazine, fluphenazine semuanya tipikal).\n- **Soal #55** (rawan menimbulkan EPS, tipe 1234): **(2) Risperidone** (pada dosis tinggi, slide 106) dan **(4) Haloperidol** → **C (2), (4)** (olanzapine & clozapine paling rendah EPS-nya).\n- **Soal #51** (efek terapi antipsikotik, tipe 1234): (1) turunkan cemas, (2) perbaiki mood, (3) perbaiki tidur, (4) turunkan gejala psikotik → **E (1), (2), (3), (4)** (persis slide 98!).\n- **Soal #79** (inhibisi jalur nigrostriatal oleh antipsikotik): menimbulkan **Parkinsonism** (hiperprolaktinemia = jalur tuberoinfundibular).\n",
+ "ringkas": [
+  "**Tipikal** (haloperidol, chlorpromazine): blok D2 kuat → tinggi **EPS**, efektif gejala positif.",
+  "**Atipikal** (risperidone, olanzapine, clozapine): efektif **gejala positif & negatif**; **risperidone** dosis tinggi tetap rawan EPS.",
+  "**Clozapine** → **agranulositosis** (reaksi hipersensitivitas **tipe II**).",
+  "**NMS** = demam 40 °C + kaku otot + bingung + CK/mioglobinuria naik → terapi **bromokriptin** / dantrolen."
+ ],
+ "rantai": [
+  {
+   "langkah": "Antipsikotik memblok reseptor **D2 di jalur nigrostriatal**",
+   "kenapa": "slide 103"
+  },
+  {
+   "langkah": "**Sindrom Ekstrapiramidal (EPS)**: **parkinsonisme** (kaku, tremor), distonia akut, akatisia; jangka panjang → *tardive dyskinesia* (supersensitivitas reseptor D2)",
+   "kenapa": "slide 103",
+   "tanya": "Keseimbangan dopamin-asetilkolin di striatum terganggu"
+  },
+  {
+   "langkah": "**Neuroleptic Malignant Syndrome (NMS)**: **demam tinggi (40 °C)**, **kaku otot menyeluruh (*lead-pipe rigidity*)**, perubahan status mental, instabilitas otonom, **kreatin kinase (CK) meningkat & mioglobinuria** → kedaruratan medis, terapi dengan **bromokriptin** (agonis dopamin) / **dantrolen**",
+   "kenapa": "soal #1, #27, #61",
+   "tanya": "Blokade D2 sentral mendadak dan masif"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini mencakup 14 soal!"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan antipsikotik tipikal vs atipikal (slide 101, 106-108)",
+   "kolom": [
+    "Ciri",
+    "Generasi I / Tipikal (Klasik)",
+    "Generasi II / Atipikal"
+   ],
+   "baris": [
+    [
+     "Contoh & dosis",
+     "Fenotiazin (**chlorpromazine** 300-1000 mg/hari, perfenazin, trifluoperazin, fluphenazine, thioridazine), Tioksanten, Butirofenon (**haloperidol** 5-20 mg/hari)",
+     "**Risperidone** (2-8 mg), **olanzapine** (10-30 mg), **clozapine** (150-600 mg), **quetiapine** (300-800 mg), **aripiprazole** (10-30 mg), paliperidone, ziprasidone, zotepin"
+    ],
+    [
+     "Target utama",
+     "**Blokade kuat reseptor D2** (haloperidol afinitas D2 sangat tinggi, lebih kuat dari risperidon; sedasi & hipotensi ortostatik haloperidol lebih rendah daripada chlorpromazine)",
+     "Blokade **5-HT2A** lebih kuat dibanding D2 (aripiprazole: agonis parsial D2)"
+    ],
+    [
+     "Efektivitas gejala",
+     "Baik untuk **gejala positif** (halusinasi, waham)",
+     "Efektif untuk **gejala positif DAN gejala negatif** (menarik diri, afek datar — mis. **risperidone**, **olanzapine**)"
+    ],
+    [
+     "Risiko EPS",
+     "**Tinggi** (terutama **haloperidol**)",
+     "**Minimal/rendah** (kecuali **risperidone** pada dosis tinggi tetap rawan EPS, slide 106)"
+    ],
+    [
+     "Efek samping khas lain",
+     "Sedasi & hipotensi ortostatik kuat pada potensi rendah (chlorpromazine); hiperprolaktinemia",
+     "**Clozapine → agranulositosis (hingga 2%, reaksi alergi tipe II)** & penurunan ambang kejang; olanzapine/clozapine → kenaikan berat badan/metabolik; ziprasidone → pemanjangan QT"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan gejala NMS dengan sindrom ekstrapiramidal biasa?",
+   "jawab": "NMS disertai demam tinggi (hingga 40 °C), perubahan kesadaran, instabilitas otonom, dan kerusakan otot (CK meningkat/mioglobinuria) yang mengancam nyawa, sedangkan EPS biasa hanya berupa gangguan gerak (parkinsonisme, distonia, akatisia) tanpa demam tinggi/rabdomiolisis."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Efek samping khas Clozapine & tipe reaksi alerginya",
+   "belakang": "Agranulositosis — reaksi hipersensitivitas tipe II"
+  },
+  {
+   "depan": "Antipsikotik atipikal yang tetap rawan EPS pada dosis tinggi",
+   "belakang": "Risperidone"
+  },
+  {
+   "depan": "Jalur dopamin yang diblok sehingga memicu parkinsonisme",
+   "belakang": "Jalur nigrostriatal"
+  }
+ ],
+ "istilah": [
+  "nms",
+  "eps",
+  "neuroleptic-malignant",
+  "tardive"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Detail **Neuroleptic Malignant Syndrome (NMS)** (demam 40 °C, rigiditas, CK naik, mioglobinuria, terapi bromokriptin pada soal #1, #27, #61), klasifikasi **reaksi alergi tipe II** untuk agranulositosis (soal #72), dan afinitas D2 haloperidol vs risperidon (soal #31) berasal dari farmakologi baku/Katzung (tidak diuraikan rinci di slide 98-108)."
+ ],
+ "visual": [
+  {
+   "id": "cns-jalur-dopamin",
+   "tipe": "spec",
+   "file": "content/visual/cns-jalur-dopamin.json"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "fu-ti",
+ "jenis": "simulasi",
+ "judul": "Indeks terapi: rapatnya kurva efek dan kurva toksik",
+ "caption": "TI = TD50 ÷ ED50. Rapatkan kedua kurva dan lihat berapa persen pasien yang terkena efek toksik pada dosis terapi.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Daftar obat berindeks terapi sempit dari farmakologi baku.",
+ "cek": [
+  "indeks terapi"
+ ],
+ "model": "indeksterapi"
+}

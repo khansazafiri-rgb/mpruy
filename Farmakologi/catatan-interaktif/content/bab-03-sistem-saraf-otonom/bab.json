@@ -1,0 +1,26 @@
+{
+ "id": "sistem-saraf-otonom",
+ "no": 3,
+ "judul": "Farmakologi Sistem Saraf Otonom (SSO)",
+ "judulId": "Pengantar SSO, kolinomimetik & keracunan organofosfat, antikolinergik, simpatomimetik, dan alfa/beta-bloker",
+ "sumberPpt": "pdf-per-bab/03-sistem-saraf-otonom.pdf",
+ "kolomSoal": "C. FARMAKOLOGI SSO",
+ "pembuka": {
+  "pertanyaan": "Seorang petani tiba-tiba kejang otot, berkeringat deras, air liur mengalir, pupil mengecil, dan sesak napas berat setelah menyemprot pestisida. Mengapa kombinasi atropin dan pralidoksim bisa menyelamatkannya jika racunnya organofosfat, tetapi pralidoksim tidak berguna bila racunnya karbamat?",
+  "jawabanDiBagian": "parasimpatomimetik-langsung-dan-tidak-langsung"
+ },
+ "urutan": [
+  "konsep-dasar-sso-dan-reseptor",
+  "parasimpatomimetik-langsung-dan-tidak-langsung",
+  "antikolinergik-dan-antinikotinik",
+  "simpatomimetik-langsung",
+  "simpatomimetik-tidak-langsung",
+  "simpatolitik-alfa-dan-beta-bloker"
+ ],
+ "slideTotal": 62,
+ "slideDilewati": {
+  "1": "judul"
+ },
+ "peta": null,
+ "ppt": "pdf-per-bab/03-sistem-saraf-otonom.pdf"
+}

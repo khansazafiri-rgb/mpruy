@@ -1,0 +1,109 @@
+{
+ "bab": "perihal-obat",
+ "ujian": "UTB",
+ "judul": "Perihal Obat (Introduction to Medicine)",
+ "jumlah": 3,
+ "soal": [
+  {
+   "id": "perihal-obat-001",
+   "bab": "perihal-obat",
+   "ujian": "UTB",
+   "nomorAsli": 1,
+   "kodeSkimming": "L1",
+   "tipe": "mcq",
+   "subtopik": "penggolongan-obat",
+   "stem": "Berikut ini BENAR tentang OTC (Over The Counter) drug:",
+   "opsi": {
+    "A": "Dapat dibeli tanpa resep",
+    "B": "Tidak dijual bebas di toko/supermarket dan apotek",
+    "C": "Bahan aktif dalam obat berbahaya",
+    "D": "Mengandung obat daftar O",
+    "E": "Pasien dapat membeli dalam jumlah besar bila membutuhkan"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Dapat dibeli tanpa resep",
+    "opsi": {}
+   },
+   "tautanBagian": "perihal-obat#penggolongan-obat",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "perihal-obat-002",
+   "bab": "perihal-obat",
+   "ujian": "UTB",
+   "nomorAsli": 2,
+   "kodeSkimming": "L2",
+   "tipe": "mcq",
+   "subtopik": "psikotropika-narkotika",
+   "stem": "Manakah pernyataan berikut ini yang BENAR:",
+   "opsi": {
+    "A": "Obat golongan narkotika boleh diulang asalkan dokter menulis tanda ITER",
+    "B": "Semua obat baru dimasukkan daftar O",
+    "C": "Halusinogen masuk dalam golongan narkotika",
+    "D": "Narkotika golongan I digunakan untuk terapi",
+    "E": "Cocaine dapat diperoleh dengan resep dokter"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): perlu dicek ke slide",
+   "pembahasan": {
+    "benar": "Jawaban: Halusinogen masuk dalam golongan narkotika",
+    "opsi": {}
+   },
+   "tautanBagian": "perihal-obat#psikotropika-narkotika",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "cek-slide",
+    "catatan": "Slide (hal 30-34) menempatkan halusinogen (LSD, DMT, psilosibin) sebagai psikotropika, bukan narkotika. Kunci C dapat mengikuti UU Narkotika yang lebih baru.",
+    "usulan": "Perlu dicek ke dosen",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Slide (hal 30-34) menempatkan halusinogen (LSD, DMT, psilosibin) sebagai psikotropika, bukan narkotika. Kunci C dapat mengikuti UU Narkotika yang lebih baru. Usulan kunci: Perlu dicek ke dosen."
+  },
+  {
+   "id": "perihal-obat-003",
+   "bab": "perihal-obat",
+   "ujian": "UTB",
+   "nomorAsli": 3,
+   "kodeSkimming": "L3",
+   "tipe": "mcq",
+   "subtopik": "kedaluwarsa",
+   "stem": "Tanggal kadaluarsa obat merupakan waktu yang menunjukkan bahwa pada saat itu:",
+   "opsi": {
+    "A": "Kadar obat tinggal 90%",
+    "B": "Daya kerja obat tinggal 50%",
+    "C": "Efek obat sudah tidak dapat dipertanggungjawabkan",
+    "D": "Merupakan waktu paruh obat diperdagangkan",
+    "E": "Obat sudah rusak sama sekali"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): perlu dicek ke slide",
+   "pembahasan": {
+    "benar": "Jawaban: Kadar obat tinggal 90%",
+    "opsi": {}
+   },
+   "tautanBagian": "perihal-obat#kedaluwarsa",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "cek-slide",
+    "catatan": "Slide hal 39 hanya menyebut keamanan pemakaian tidak dapat dipertanggungjawabkan lagi setelah tanggal kedaluwarsa (opsi C). Angka 90% (kunci A) adalah definisi farmasi umum yang tidak ada di slide.",
+    "usulan": "Perlu dicek ke dosen",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Slide hal 39 hanya menyebut keamanan pemakaian tidak dapat dipertanggungjawabkan lagi setelah tanggal kedaluwarsa (opsi C). Angka 90% (kunci A) adalah definisi farmasi umum yang tidak ada di slide. Usulan kunci: Perlu dicek ke dosen."
+  }
+ ]
+}

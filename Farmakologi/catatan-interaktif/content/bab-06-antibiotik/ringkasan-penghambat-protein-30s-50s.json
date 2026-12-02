@@ -1,0 +1,112 @@
+{
+ "id": "ringkasan-penghambat-protein-30s-50s",
+ "judul": "Ringkasan Penghambat Sintesis Protein (Tetrasiklin, Makrolida, Klindamisin, Kloramfenikol, Aminoglikosida)",
+ "slides": [
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82
+ ],
+ "soal": [
+  5,
+  6,
+  7,
+  81,
+  86,
+  87,
+  89,
+  91,
+  102,
+  103,
+  104,
+  105,
+  106,
+  123,
+  124,
+  125,
+  126,
+  129,
+  130,
+  131,
+  132,
+  134,
+  135,
+  136
+ ],
+ "pemicu": "Antibiotik mana yang paling sering memicu kolitis pseudomembran, bagaimana menghitung penyesuaian dosis gentamisin bila klirens kreatinin tinggal sepertiga, dan antibiotik mana yang dilarang pada ibu hamil?",
+ "dariNol": "Teori lengkap slide 53-82 sudah dibahas di **Bab 15**. Berikut poin penting tambahan dan pemetaan 24 soal UTB bagian ini:",
+ "standar": "- **Antibiotik dihindari pada ibu hamil (soal #5, #6)**: **Fluorokuinolon** (rusak kartilago) dan **Gentamisin/aminoglikosida** (ototoksik janin) harus dihindari; sebaliknya **Ampisilin** dan **Sefalosporin** aman!\n- **Tetrasiklin (30S)**: jangan diminum bersama susu/yogurt (kelasi Ca²⁺, #86, #87, #89).\n- **Makrolida (50S)**: **Azithromycin / Macrolides** = pilihan empiris CAP pada pasien alergi amoksisilin (#123, #124, #125, #126) serta makrolida untuk uretritis gonore (#91).\n- **Klindamisin (50S)**: **antibiotik yang paling sering menyebabkan kolitis pseudomembran (*C. difficile*)** (#129, #130, #131, #132)!\n- **Kloramfenikol & Tiamfenikol (50S)**: pilihan empiris **demam tifoid anak** (#102, #103, #105, #106); efek samping khas kloramfenikol = **anemia aplastik** (#104).\n- **Aminoglikosida (30S ireversibel) & Spektinomisin**: efek samping **ototoksik** (#7) & **nefrotoksik** → terapi gentamisin IV berkepanjangan (>3-5 hari) wajib pantau **fungsi ginjal (*renal function*, #136)**. **Spektinomisin** = dosis tunggal gonore ibu hamil alergi amoksisilin (#81).\n- **Hitungan penyesuaian dosis Gentamisin pada gagal ginjal (soal #135)**:\n  - Dosis normal = `100 mg` 3×/hari. Gentamisin dibersihkan hampir seluruhnya lewat filtrasi glomerulus.\n  - Bila klirens kreatinin turun menjadi **sepertiga (`1/3`)** dari normal → dosis diturunkan sebanding: `100 mg × 1/3 = 33 mg` **3 kali sehari**!\n  - *(Hitungan volume suntik gentamisin soal #134: `3,6 mg/kg × 50 kg = 180 mg/hari ÷ 3 = 60 mg ÷ 40 mg/mL = 1,50 mL`)*\n\n{{viz:ab-ribosom}}\n{{viz:ab-efek}}\n\n{{kotak:0}}\n- **Ibu hamil**: dihindari = **(1) Fluoroquinolon & (3) Gentamicin** (#5, #6 → B); gonore alergi amoksisilin = **Spectinomycin** (#81).\n- **Klindamisin**: paling sering menyebabkan **pseudomembran colitis** (#129, #130, #131, #132).\n- **Makrolida**: CAP alergi amoksisilin = **Azithromycin / Macrolides** (#123-126); uretritis gonore = **Azithromycin** (#91).\n- **Tifoid anak**: **Thiamphenicol** (#102, #103, #105); #106 → **(1) Kotrimoksazol, (2) Kloramfenikol, (3) Tiamfenikol** (A; ciprofloxacin KI anak!); ES kloramfenikol = **(4) Anemia aplastik** (#104).\n- **Tetrasiklin**: TIDAK benar = diminum bersama susu yogurt (#86, #87, #89).\n- **Gentamisin**: ototoksik (#7); pantau **Renal function** (#136); hitungan volume = **1,50 mL** (#134); CrCl 1/3 normal → **33 mg 3×/hari** (#135).\n",
+ "ringkas": [
+  "**Klindamisin** = penyebab tersering **kolitis pseudomembran**; **Gentamisin** = pantau **fungsi ginjal**, CrCl 1/3 → dosis 1/3 (`33 mg 3×/hari`).",
+  "Dihindari pada **ibu hamil**: **fluorokuinolon** dan **aminoglikosida (gentamisin)**; aman = ampisilin & sefalosporin."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Rangkuman kunci 24 soal UTB bagian ini:"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Berapa dosis gentamisin bila dosis normal 100 mg 3×/hari dan klirens kreatinin pasien tinggal sepertiga dari normal?",
+   "jawab": "33 mg 3 kali sehari (dosis diturunkan sebanding dengan penurunan klirens kreatinin)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Antibiotik tersering penyebab kolitis pseudomembran",
+   "belakang": "Clindamycin"
+  }
+ ],
+ "istilah": [
+  "aminoglikosida"
+ ],
+ "tautan": [
+  "antibiotik-antimikobakterial#tetrasiklin",
+  "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+  "antibiotik-antimikobakterial#aminoglikosida"
+ ],
+ "perluDicek": [
+  "⚠️ **Soal #104 bertipe `short`** (efek samping Kloramfenikol pada anak tifoid → jawaban `(4) saja — Anemia aplastik`, identik dengan soal #31 bab 15)."
+ ],
+ "visual": [
+  {
+   "id": "ab-ribosom",
+   "tipe": "spec",
+   "file": "content/visual/ab-ribosom.json"
+  },
+  {
+   "id": "ab-efek",
+   "tipe": "spec",
+   "file": "content/visual/ab-efek.json"
+  }
+ ]
+}

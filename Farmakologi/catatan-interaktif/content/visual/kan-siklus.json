@@ -1,0 +1,49 @@
+{
+ "id": "kan-siklus",
+ "jenis": "zona",
+ "judul": "Siklus sel dan obat spesifik fasenya",
+ "caption": "Ketuk fase. Obat spesifik fase (vinkristin) hanya bekerja pada satu fase; obat nonspesifik (siklofosfamid, doksorubisin) bekerja di semua fase.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Peta fase siklus sel dari farmakologi baku.",
+ "cek": [
+  "Vincristine",
+  "Methotrexate"
+ ],
+ "zona": [
+  {
+   "t": "G1",
+   "sub": "Persiapan",
+   "nada": "info",
+   "butir": [
+    "Sel membuat protein untuk replikasi; kortikosteroid dapat bekerja pada fase ini."
+   ]
+  },
+  {
+   "t": "S",
+   "sub": "Sintesis DNA",
+   "nada": "warn",
+   "butir": [
+    "Antimetabolit: metotreksat (menghambat DHFR), merkaptopurin, sitarabin.",
+    "Aktif hanya pada fase S."
+   ]
+  },
+  {
+   "t": "G2",
+   "sub": "Persiapan mitosis",
+   "nada": "info",
+   "butir": [
+    "Bleomisin bekerja pada fase G2."
+   ]
+  },
+  {
+   "t": "M",
+   "sub": "Mitosis",
+   "nada": "bad",
+   "butir": [
+    "Vinkristin, vinblastin, vinorelbin: menghambat polimerisasi tubulin → gelendong mitosis gagal → sel mati."
+   ]
+  }
+ ]
+}

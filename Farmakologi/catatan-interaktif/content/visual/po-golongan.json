@@ -1,0 +1,42 @@
+{
+ "id": "po-golongan",
+ "jenis": "tahap",
+ "judul": "Narkotika golongan I → III: manfaat terapi naik, risiko ketergantungan turun",
+ "caption": "Geser untuk melihat tiga golongan narkotika menurut slide.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "narkotika",
+  "kokain"
+ ],
+ "tahap": [
+  {
+   "label": "Gol. I",
+   "judul": "Golongan I",
+   "nada": "bad",
+   "butir": [
+    "Hanya ilmu pengetahuan, bukan terapi.",
+    "Potensi ketergantungan tinggi. Contoh: kokain, ganja."
+   ]
+  },
+  {
+   "label": "Gol. II",
+   "judul": "Golongan II",
+   "nada": "warn",
+   "butir": [
+    "Terapi dan ilmu pengetahuan; potensi tinggi.",
+    "Contoh: morfin, hidrokodon."
+   ]
+  },
+  {
+   "label": "Gol. III",
+   "judul": "Golongan III",
+   "nada": "good",
+   "butir": [
+    "Banyak untuk terapi; potensi ketergantungan ringan."
+   ]
+  }
+ ]
+}

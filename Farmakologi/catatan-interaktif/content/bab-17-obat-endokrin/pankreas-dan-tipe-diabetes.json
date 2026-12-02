@@ -1,0 +1,85 @@
+{
+ "id": "pankreas-dan-tipe-diabetes",
+ "judul": "Pankreas, diabetes melitus, dan perbedaan tipe 1 dengan tipe 2",
+ "slides": [
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  38,
+  39,
+  40,
+  41
+ ],
+ "soal": [
+  36
+ ],
+ "pemicu": "Mengapa diabetes tipe 1 mutlak butuh insulin, sedangkan sekitar sepertiga penderita tipe 2 cukup dengan diet dan olahraga?",
+ "dariNol": "**Pulau Langerhans pankreas** terdiri dari **sel alfa (20%)** penghasil **glukagon** (memecah glikogen menjadi glukosa di hati) dan **sel beta (75%)** penghasil **insulin** (slide 30-31). **Diabetes Melitus (DM)** ditandai hiperglikemia kronis dengan gejala klasik **3P (poliuria, polidipsia, polifagia)** (slide 32).",
+ "standar": "- **DM Tipe 1 (IDDM)**: kerusakan autoimun sel beta pankreas → defisiensi insulin absolut, mudah terjadi **ketoasidosis**, **wajib insulin** (slide 39).\n- **DM Tipe 2 (NIDDM)**: resistensi insulin & penurunan jumlah reseptor insulin (sering terkait obesitas); namun **insulin juga diperlukan pada DM tipe 2** bila gagal dengan OHO kombinasi (mis. HbA1c tinggi/11%, BB turun drastis), ada **luka/ulkus kaki berat atau infeksi/stres akut** (GDS tinggi mis. 350 mg/dL), atau **DM gestasional** (aman karena insulin tidak menembus plasenta!).\n\n{{tabel:0}}\n\n{{kotak:0}}\n- **Soal #36** (pernyataan yang TIDAK BENAR tentang insulin): **Hanya untuk pasien diabetes mellitus tipe 1** (salah, karena dipakai juga pada DM tipe 2 gagal OHO, infeksi/ulkus berat, dan DM gestasional).\n\n",
+ "ringkas": [
+  "**Sel β** (75%) membuat insulin; **sel α** (20%) membuat glukagon (slide 31).",
+  "**Tipe 1**: autoimun, ketosis umum, insulin wajib. **Tipe 2**: resistensi insulin, sering obesitas, insulin hanya bila gagal terapi lain."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal tipe diabetes (1 soal):"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Diabetes tipe 1 dibandingkan tipe 2 (slide 38-41)",
+   "kolom": [
+    "Aspek",
+    "DM tipe 1 (IDDM)",
+    "DM tipe 2 (NIDDM)"
+   ],
+   "baris": [
+    [
+     "Penyebab",
+     "Kerusakan sel β yang selektif secara imunologis (berkaitan dengan HLA)",
+     "Penyebab belum diketahui, komponen genetik kuat; resistensi insulin dan jumlah reseptor insulin berkurang"
+    ],
+    [
+     "Ketosis",
+     "**Umum** (ketoasidosis)",
+     "Resistensi insulin justru melindungi dari ketosis"
+    ],
+    [
+     "Berat badan / kaitan",
+     "Lipolisis dan proteolisis otot → berat badan turun dan lemah",
+     "Sering dikaitkan dengan **obesitas**"
+    ],
+    [
+     "Terapi",
+     "**Insulin wajib** (berbagai sediaan dan regimen)",
+     "Turunkan berat badan (diet + olahraga) mengontrol ±1/3 penderita; ±1/3 lagi diet + obat antidiabetik oral"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pernyataan 'insulin hanya untuk DM tipe 1' salah?",
+   "jawab": "Karena insulin juga diperlukan pada DM tipe 2 yang gagal OHO, pada infeksi/ulkus berat, dan pada DM gestasional (soal #36)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Gejala klasik diabetes melitus (3P)",
+   "belakang": "Poliuria, polidipsia, polifagia"
+  },
+  {
+   "depan": "Sel penghasil glukagon dan insulin di pulau Langerhans",
+   "belakang": "Sel α = glukagon; sel β = insulin"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

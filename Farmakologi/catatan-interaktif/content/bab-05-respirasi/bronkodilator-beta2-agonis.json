@@ -1,0 +1,92 @@
+{
+ "id": "bronkodilator-beta2-agonis",
+ "judul": "Bronkodilator β2-agonis (SABA & LABA), mekanisme, dan efek samping",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28
+ ],
+ "soal": [
+  13,
+  14,
+  16,
+  17,
+  19,
+  20,
+  21,
+  35,
+  36,
+  43,
+  44,
+  53
+ ],
+ "pemicu": "Bagaimana agonis β2 merelaksasi otot polos bronkus, mengapa salbutamol oral memicu palpitasi serta tremor, dan mengapa salmeterol tidak boleh dipakai tunggal untuk serangan asma akut?",
+ "dariNol": "**Bronkodilator** merelaksasi otot polos saluran napas yang mengalami konstriksi dan segera membalikkan obstruksi jalan napas pada asma (slide 2–4). Tiga golongan utamanya adalah **simpatomimetik (agonis β2)**, **metilxantin (teofilin/aminofilin)**, dan **antikolinergik (antagonis muskarinik)**.",
+ "standar": "\n### Mekanisme Kerja & Penggolongan β2-Agonis (slide 5–13, 17–28)\n- **Mekanisme utama (slide 7, 12):** Mengaktifkan reseptor β2 → protein **Gs** → **adenilil siklase** → **meningkatkan cAMP intrasel** (soal #16) → aktivasi PKA → menurunkan Ca²⁺ intrasel, menghambat MLCK, mengaktifkan MLCP, dan membuka kanal KCa → **relaksasi otot polos bronkus** (serta mencegah pelepasan mediator sel mast).\n- **Simpatomimetik non-selektif (slide 8–9):** *Epinefrin* (α, β1, β2 — SC/inhalasi, ES takikardia/aritmia); *Efedrin* (tidak lagi dipakai untuk asma).\n- **SABA (*Short-Acting β2-Agonist*, slide 10, 17–24):** Pilihan utama (*reliever*) untuk **eksaserbasi akut asma** (onset ~15 menit, durasi 3–4 jam):\n  - **Salbutamol (= Albuterol)** (soal #13, #14, #43, #53): oral, MDI, DPI, **nebulizer** (pilihan tepat untuk anak kecil usia 2 tahun pada eksaserbasi akut ringan, soal #44!), dan parenteral.\n  - **Terbutaline** (tersedia parenteral untuk status asmatikus), **Fenoterol**, **Metaproterenol (orsiprenalin)**, **Levalbuterol** (R-enansiomer albuterol).\n  - *(Ingat pengecoh ujian: **Dobutamin** = agonis β1 jantung, **Timolol** = β-blocker non-selektif yang justru memicu bronkospasme — bukan bronkodilator, soal #13–14!)*\n- **LABA (*Long-Acting β2-Agonist*, durasi > 12 jam, slide 10, 17, 25–28):**\n  - **Salmeterol:** Sangat lipofilik, selektivitas β2 50× albuterol, **onset lambat** → **BUKAN untuk serangan akut**, dipakai untuk **asma kronik / asma nokturnal** dan **HARUS selalu dikombinasikan dengan ICS** (mis. *Salmeterol + Fluticasone*, soal #35, #36).\n  - **Formoterol:** Durasi > 12 jam dengan **onset cepat**, dikombinasikan dengan *Budesonide*.\n  - *Ultra-LABA (PPOK):* Indacaterol, olodaterol, vilanterol.\n\n### Efek Samping & Toleransi β2-Agonis (slide 14–16)\n- **Tremor otot rangka (efek samping paling sering, soal #17, #21):** Akibat stimulasi reseptor β2 pada otot rangka, terutama pada sediaan oral jangka panjang.\n- **Palpitasi & takikardia (soal #19, #20):** Disebabkan oleh gabungan **(1) stimulasi reseptor β1 miokard** (karena **selektivitas β2 bersifat relatif dan hilang pada dosis tinggi / oral**), **(2) stimulasi langsung reseptor β2 di atrium**, dan **(3) refleks kompensasi simpatis akibat vasodilatasi perifer (↓ tahanan vaskular perifer)**!\n- **Efek lain:** **Hipokalemia** (masuknya K⁺ ke sel otot rangka), **V/Q mismatch** sementara, hiperglikemia pada dosis sistemik besar, dan **toleransi (*down-regulation* reseptor β2)** pada pemakaian berulang.\n\n{{kotak:0}}\n- **Soal #13 & #14** (yang digunakan sebagai bronkodilator, tipe 1234): **(2) Salbutamol & (4) Albuterol** → kunci **C (2, 4)** (*Dobutamin* & *Timolol* salah).\n- **Soal #16** (mekanisme agonis β2): **Meningkatkan cAMP untuk relaksasi pernapasan**.\n- **Soal #17 & #21** (efek samping agonis β2 / salbutamol oral): **Tremor / tremor otot**.\n- **Soal #19 & #20** (penyebab palpitasi/takikardi salbutamol oral 4 mg, tipe 1234): **(1) stimulasi β1 miokard, (2) stimulasi β2 atrium, (3) kompensasi ↓ tahanan vaskular perifer** (#19 → **A (1, 2, 3)** karena (4) \"rilis noradrenalin\" salah; #20 → **E (1, 2, 3, 4)** karena (4) \"berkurangnya selektivitas reseptor\" benar!).\n- **Soal #35 & #36** (LABA dikombinasi dengan kortikosteroid pada asma kronik): **Salmeterol**.\n- **Soal #43** (SABA untuk eksaserbasi akut berat, tipe 1234): **(1) Salbutamol & (3) Albuterol** → kunci **B (1, 3)** (*Salmeterol* & *Formoterol* adalah LABA).\n- **Soal #44** (anak 2 tahun eksaserbasi asma akut ringan): **Salbutamol dengan nebulizer**.\n- **Soal #53** (bronkodilator paling tepat pada eksaserbasi asma akut): **Albuterol**.\n{{kotak:1}}\n{{viz:res-beta2}}\n",
+ "ringkas": [
+  "**β2-agonis** → aktifkan Gs → **↑ cAMP** → relaksasi bronkus. **SABA** (Salbutamol/Albuterol) = serangan akut; **LABA** (Salmeterol) = asma kronik **wajib bersama ICS**.",
+  "Efek samping tersering β2-agonis = **tremor otot**; **palpitasi/takikardia** akibat stimulasi β1 miokard + β2 atrium + kompensasi vasodilatasi perifer + hilangnya selektivitas."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal β2-agonis (12 soal):"
+  },
+  {
+   "jenis": "dicek",
+   "isi": "Slide hal 2 dan 5 merupakan diagram pembuka/skema kerja bronkodilator yang dibaca sejalan dengan teks slide hal 3–7."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa anak usia 2 tahun dengan serangan asma akut diberikan salbutamol lewat nebulizer, bukan MDI biasa?",
+   "jawab": "Karena balita belum mampu melakukan koordinasi napas-semprot yang dibutuhkan pMDI; nebulizer bekerja dengan napas biasa (tidal breathing) (slide 82)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Efek samping tersering dari terapi agonis β2 seperti salbutamol oral",
+   "belakang": "Tremor otot rangka (stimulasi reseptor β2 otot rangka)"
+  }
+ ],
+ "istilah": [
+  "saba",
+  "laba",
+  "ics"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "res-beta2",
+   "tipe": "spec",
+   "file": "content/visual/res-beta2.json"
+  }
+ ]
+}

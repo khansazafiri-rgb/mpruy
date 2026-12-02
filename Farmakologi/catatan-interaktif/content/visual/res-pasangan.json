@@ -1,0 +1,40 @@
+{
+ "id": "res-pasangan",
+ "jenis": "pasangan",
+ "judul": "Obat asma ↔ cara kerja",
+ "caption": "Latihan hafalan mekanisme pengontrol asma.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Mekanisme dari farmakologi baku.",
+ "cek": [
+  "zileuton",
+  "kromolin"
+ ],
+ "pasangan": [
+  {
+   "a": "**Zileuton**",
+   "b": "Menghambat 5-lipoksigenase (aspirin-induced asthma)"
+  },
+  {
+   "a": "**Montelukast / zafirlukast**",
+   "b": "Antagonis reseptor leukotrien"
+  },
+  {
+   "a": "**Kromolin / nedokromil**",
+   "b": "Menstabilkan sel mast; tidak efektif untuk serangan akut"
+  },
+  {
+   "a": "**Omalizumab**",
+   "b": "Antibodi anti-IgE"
+  },
+  {
+   "a": "**Kortikosteroid**",
+   "b": "Menghambat fosfolipase A2 → mediator inflamasi turun"
+  },
+  {
+   "a": "**Ipratropium**",
+   "b": "Antagonis muskarinik inhalasi"
+  }
+ ]
+}

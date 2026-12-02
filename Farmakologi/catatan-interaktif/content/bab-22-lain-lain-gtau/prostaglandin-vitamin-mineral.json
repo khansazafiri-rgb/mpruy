@@ -1,0 +1,147 @@
+{
+ "id": "prostaglandin-vitamin-mineral",
+ "judul": "Prostaglandin (dinoproston), vitamin, mineral renik, dan terapi cairan",
+ "slides": [
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52
+ ],
+ "soal": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  7,
+  9
+ ],
+ "pemicu": "Mengapa dinoproston dipakai untuk terminasi kehamilan, mengapa muntah hebat dengan hipokloremia diterapi NaCl 0,9%, dan apa bedanya makromineral dengan *trace mineral*?",
+ "dariNol": "Bagian ini merangkum tujuh topik penting lintas sistem yang muncul di soal UAB kelompok \"Lain-lain\":",
+ "standar": "\n{{viz:gtau-vitd}}\n{{viz:gtau-pasangan}}\n\n{{tabel:0}}\n\n\n{{kotak:0}}\n- **Soal #1** (ibu hamil kena rubella, terminasi/aborsi): **Dinoproston** (PGE₂).\n- **Soal #2** (nama lain pro-Vitamin D): **7-Dehydrocholesterol**.\n- **Soal #3** (TIDAK termasuk *trace mineral*): **P (Fosfor)** — makromineral!\n- **Soal #4 & #5** (**Vitamin C**): jangka panjang dapat menyebabkan gangguan ginjal (#4, `meragukan`, menurut kunci soal) dan berperan sebagai **vitamin pembentuk kolagen** (#5).\n- **Soal #7** (muntah profus + hipokloremia): terapi cairan paling tepat adalah **0,9% \"normal\" saline** (kaya Cl⁻).\n- **Soal #9** (benar tentang **magnesium sulfat**, KECUALI): **Efektif untuk *absence seizure*** (salah — *absence seizure* diterapi etosuksimid/asam valproat).\n",
+ "ringkas": [
+  "**Dinoproston (PGE₂)** = terminasi kehamilan/pematangan serviks; **7-Dehydrocholesterol** = pro-Vitamin D.",
+  "**Vitamin C** = pembentuk kolagen, dosis tinggi jangka panjang berisiko batu/gangguan ginjal; **Fosfor (P)** = makromineral (bukan *trace mineral*).",
+  "**NaCl 0,9%** = terapi cairan muntah profus + hipokloremia; **MgSO₄** = preeklampsia/eklampsia (bukan *absence seizure*)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal bagian ini (7 soal):"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Ringkasan obat, vitamin, mineral, dan cairan di soal bagian ini",
+   "kolom": [
+    "Topik / Obat",
+    "Mekanisme & peran utama",
+    "Catatan klinis & efek samping khas"
+   ],
+   "baris": [
+    [
+     "**Dinoproston (PGE₂)**",
+     "Analog prostaglandin E₂ → mematangkan/melunakkan serviks dan merangsang kontraksi otot polos uterus",
+     "Dipakai untuk **induksi persalinan / terminasi kehamilan (aborsi medis)** (soal #1). (Oksitosin lebih efektif pada trimester akhir; ergonovin untuk perdarahan pascamelahirkan)."
+    ],
+    [
+     "**Pro-Vitamin D (7-Dehydrocholesterol)**",
+     "Prekursor vitamin D di kulit yang diubah sinar UVB menjadi kolekalsiferol (vitamin D3) → dihidroksilasi hati & ginjal menjadi kalsitriol aktif",
+     "Nama lain pro-vitamin D3 hewan/manusia = **7-Dehydrocholesterol** (soal #2; ergosterol adalah pro-vitamin D2 tumbuhan/jamur)."
+    ],
+    [
+     "**Vitamin C (Asam askorbat)**",
+     "Kofaktor esensial enzim prolil & lisil hidroksilase untuk **pembentukan kolagen** (soal #5)",
+     "Pemakaian dosis tinggi jangka panjang dimetabolisme menjadi **oksalat** → meningkatkan risiko batu ginjal / **gangguan ginjal** (soal #4)."
+    ],
+    [
+     "**Trace Mineral (Mikromineral)**",
+     "Mineral yang dibutuhkan tubuh dalam jumlah sangat kecil: **Cu (tembaga), Mn (mangan), Zn (seng)**, Fe, I, Se",
+     "**P (Fosfor)** adalah **makromineral** (dibutuhkan dalam jumlah besar untuk tulang & ATP), **bukan** *trace mineral* (soal #3)!"
+    ],
+    [
+     "**NaCl 0,9% (*Normal Saline*)**",
+     "Cairan kristaloid isotonik mengandung 154 mEq/L Na⁺ dan **154 mEq/L Cl⁻**",
+     "Pilihan utama terapi cairan pada pasien **muntah profus dengan hipokloremia** (soal #7) untuk mengganti volume intravaskular sekaligus ion klorida yang hilang lewat muntahan HCl lambung."
+    ],
+    [
+     "**Magnesium Sulfat (MgSO₄)**",
+     "Menekan pelepasan ACh neuromuskular & depresan SSP; mensupresi otot jantung, rangka, dan polos",
+     "Dipakai untuk **prevensi dan terapi preeklampsia/eklampsia**; menurunkan refleks tendon dalam; overdosis menyebabkan **depresi napas**. **TIDAK efektif untuk *absence seizure*** (soal #9)!"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa NaCl 0,9% lebih dipilih daripada dextrose 5% atau albumin pada pasien muntah profus dengan hipokloremia?",
+   "jawab": "Karena NaCl 0,9% adalah kristaloid isotonik berkadar klorida tinggi (154 mEq/L) yang langsung mengganti kehilangan cairan dan ion Cl⁻ akibat muntahan asam lambung."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Nama lain pro-Vitamin D",
+   "belakang": "7-Dehydrocholesterol"
+  },
+  {
+   "depan": "Cairan pilihan pada muntah profus dengan hipokloremia",
+   "belakang": "0,9% Normal Saline (NaCl 0,9%)"
+  }
+ ],
+ "istilah": [
+  "dinoproston"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ **Tidak ada slide dosen untuk bab ini.** Materi dinoproston (hal. 14-31, Katzung 14e bab 18) dan vitamin D (hal. 32-52, Katzung 14e bab 42) bersumber dari buku Katzung; sedangkan materi vitamin C, *trace mineral*, terapi cairan NaCl 0,9%, dan MgSO₄ bersumber dari soal tabulasi & farmakologi baku.",
+  "⚠️ **Soal #4 berstatus `meragukan`** (vitamin yang jangka panjang menyebabkan gangguan ginjal → kunci **Vitamin C**, karena metabolisme vitamin C dosis tinggi menghasilkan oksalat yang memicu nefrolitiasis/nefropati oksalat; pilihan lain hanya Vitamin B)."
+ ],
+ "visual": [
+  {
+   "id": "gtau-vitd",
+   "tipe": "spec",
+   "file": "content/visual/gtau-vitd.json"
+  },
+  {
+   "id": "gtau-pasangan",
+   "tipe": "spec",
+   "file": "content/visual/gtau-pasangan.json"
+  }
+ ]
+}

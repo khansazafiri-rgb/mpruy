@@ -1,0 +1,37 @@
+{
+ "id": "av-cacing",
+ "jenis": "pasangan",
+ "judul": "Cacing ↔ obat pilihan",
+ "caption": "Hafalkan pasangan paling sering diujikan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Beberapa pasangan dari farmakologi baku (Katzung bab 53).",
+ "cek": [
+  "Praziquantel",
+  "Pyrantel",
+  "Ivermectin"
+ ],
+ "pasangan": [
+  {
+   "a": "**Schistosoma**",
+   "b": "Praziquantel (oksamniquine juga untuk S. mansoni)"
+  },
+  {
+   "a": "**Taenia (taeniasis)**",
+   "b": "Niclosamide, praziquantel"
+  },
+  {
+   "a": "**Enterobius (cacing kremi)**",
+   "b": "Pirantel pamoat, mebendazol, albendazol, piperazin"
+  },
+  {
+   "a": "**Onchocerca**",
+   "b": "Ivermectin (DEC dikontraindikasikan)"
+  },
+  {
+   "a": "**Filariasis (POMP)**",
+   "b": "Dietilkarbamazin + albendazol"
+  }
+ ]
+}

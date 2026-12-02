@@ -1,0 +1,45 @@
+{
+ "id": "cns-antidot",
+ "jenis": "pasangan",
+ "judul": "Racun ↔ antidotum",
+ "caption": "Pasangan klasik yang diujikan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "Nalokson",
+  "Flumazenil",
+  "Fomepizole"
+ ],
+ "pasangan": [
+  {
+   "a": "Overdosis **morfin/heroin**",
+   "b": "Nalokson"
+  },
+  {
+   "a": "Overdosis **benzodiazepin** (flunitrazepam)",
+   "b": "Flumazenil"
+  },
+  {
+   "a": "Keracunan **antikolinergik/trihexyphenidyl**",
+   "b": "Fisostigmin"
+  },
+  {
+   "a": "Keracunan **organofosfat**",
+   "b": "Atropin + pralidoksim"
+  },
+  {
+   "a": "Keracunan **metanol**",
+   "b": "Fomepizol (± etanol, hemodialisis)"
+  },
+  {
+   "a": "Keracunan **parasetamol**",
+   "b": "Asetilsistein"
+  },
+  {
+   "a": "Kejang akibat **stimulan** (amfetamin/MDMA)",
+   "b": "Lorazepam (antagonis fisiologis)"
+  }
+ ]
+}

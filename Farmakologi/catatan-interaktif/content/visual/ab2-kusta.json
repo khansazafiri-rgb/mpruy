@@ -1,0 +1,39 @@
+{
+ "id": "ab2-kusta",
+ "jenis": "banding",
+ "judul": "Lepra PB vs MB: pilihan obat",
+ "caption": "Lepra multibasiler (MB) menambah klofazimin. Obat 'dibawa pulang' diminum harian oleh pasien.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Dosis rejimen dari soal tabulasi (rujukan: pedoman kusta nasional).",
+ "cek": [
+  "Clofazimine",
+  "Dapsone"
+ ],
+ "baris": [
+  "Obat bulanan (diawasi)",
+  "Obat harian (dibawa pulang)",
+  "Catatan"
+ ],
+ "panel": [
+  {
+   "judul": "Pausibasiler (PB)",
+   "nada": "good",
+   "nilai": [
+    "Rifampisin 600 mg",
+    "Dapson 100 mg",
+    "Soal: Rifampin 2 × 300 mg + Dapson 100 mg"
+   ]
+  },
+  {
+   "judul": "Multibasiler (MB)",
+   "nada": "bad",
+   "nilai": [
+    "Rifampisin 600 mg + klofazimin 300 mg",
+    "Dapson 100 mg + klofazimin 50 mg",
+    "Soal: klofazimin 50 mg + dapson 100 mg dibawa pulang; ENL bukan efek samping klofazimin"
+   ]
+  }
+ ]
+}

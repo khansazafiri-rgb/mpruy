@@ -1,0 +1,42 @@
+{
+ "id": "io-cyp",
+ "jenis": "banding",
+ "judul": "Inhibitor vs induser CYP450: arah kadar substrat berlawanan",
+ "caption": "Inhibitor bekerja cepat dan menaikkan kadar substrat (toksik). Induser bekerja lambat dan menurunkan kadar substrat (gagal terapi).",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Kecepatan onset dan contoh obat dari farmakologi baku.",
+ "cek": [
+  "inhibitor",
+  "induser"
+ ],
+ "baris": [
+  "Efek pada enzim",
+  "Kadar obat substrat",
+  "Risiko klinis",
+  "Contoh"
+ ],
+ "panel": [
+  {
+   "judul": "Inhibitor CYP",
+   "nada": "bad",
+   "nilai": [
+    "Menghambat metabolisme (cepat, hari)",
+    "NAIK",
+    "Toksisitas",
+    "Ketokonazol, eritromisin, simetidin, amiodaron"
+   ]
+  },
+  {
+   "judul": "Induser CYP",
+   "nada": "info",
+   "nilai": [
+    "Menambah sintesis enzim (lambat, minggu)",
+    "TURUN",
+    "Gagal terapi (mis. kontrasepsi gagal)",
+    "Rifampisin, fenobarbital, fenitoin, karbamazepin"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "imun-ildua",
+ "jenis": "alur",
+ "judul": "Aktivasi sel T dan tempat kerja imunosupresan",
+ "caption": "Siklosporin/takrolimus memblok kalsineurin; sirolimus memblok mTOR; basiliksimab memblok reseptor IL-2; mikofenolat/azatioprin memblok sintesis purin.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Skema aktivasi sel T dari imunofarmakologi baku (Katzung bab 55).",
+ "cek": [
+  "Tacrolimus",
+  "IL-2"
+ ],
+ "langkah": [
+  {
+   "t": "Antigen dikenali sel T",
+   "d": "Sinyal kalsium → kalsineurin aktif.",
+   "nada": "info"
+  },
+  {
+   "t": "Kalsineurin → NFAT → transkripsi gen IL-2",
+   "d": "Takrolimus dan siklosporin menghambat langkah ini (nefrotoksik, neurotoksik).",
+   "nada": "warn"
+  },
+  {
+   "t": "IL-2 disekresi dan berikatan reseptornya",
+   "d": "Basiliksimab memblok reseptor IL-2.",
+   "nada": "warn"
+  },
+  {
+   "cabang": [
+    {
+     "t": "Sinyal mTOR",
+     "d": "Sirolimus menghambat (mielosupresi).",
+     "nada": "warn"
+    },
+    {
+     "t": "Sintesis purin",
+     "d": "Mikofenolat, azatioprin (azatioprin + allopurinol → toksik).",
+     "nada": "warn"
+    }
+   ]
+  },
+  {
+   "t": "Proliferasi sel T berhenti",
+   "d": "Dipakai pada transplantasi dan penyakit autoimun.",
+   "nada": "good"
+  }
+ ]
+}

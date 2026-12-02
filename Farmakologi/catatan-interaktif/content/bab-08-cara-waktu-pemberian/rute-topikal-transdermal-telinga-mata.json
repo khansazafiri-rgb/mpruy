@@ -1,0 +1,73 @@
+{
+ "id": "rute-topikal-transdermal-telinga-mata",
+ "judul": "Rute topikal, transdermal, otik (telinga), dan oftalmika (mata)",
+ "slides": [
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44
+ ],
+ "soal": [
+  5
+ ],
+ "pemicu": "Apa bedanya rute topikal dan transdermal, dan mengapa ISDN transdermal memiliki keuntungan efek samping yang lebih minimal?",
+ "dariNol": "Pemberian obat melalui kulit, telinga, maupun mata memungkinkan penghantaran lokal berkonsentrasi tinggi atau penghantaran sistemik terkendali (slide 20–44).",
+ "standar": "\n{{img:s23}}\n\n### Topikal vs Transdermal (slide 20–27)\n- **Topikal:** Melalui kulit untuk **efek lokal** (sediaan: larutan, suspensi, emulsi, aerosol, pulvis, gel, unguentum, krim, pasta).\n- **Transdermal (*Patch / Emplastrum*):** Melalui kulit untuk **efek sistemik** — contoh: **Nitrogliserin / ISDN**, **Scopolamine**, **Estradiol**, **Clonidine**, **Fentanyl**, **Nicotine** (slide 26).\n  - **Keuntungan utama ISDN transdermal (soal #5):** Menghindari *first-pass metabolism*, pelepasan obat lambat-stabil tanpa lonjakan kadar puncak (Cmax) mendadak → **efek samping sistemik minimal** (dan durasi kerja panjang, meningkatkan kepatuhan).\n\n### Rute Otik (Telinga) & Oftalmika (Mata) (slide 28–44)\n- **Otik / Auricularis (slide 28–30):** Efek lokal pada liang telinga luar (antibiotik, antiinflamasi, antijamur, anestetik); **syarat mutlak: membran timpani harus utuh!** Pembawa ideal non-air yang larut air seperti gliserol atau propilen glikol.\n- **Oftalmika / Mata (slide 31–44):**\n  - **Tetes mata (*eye drops*):** Konsentrasi segmen anterior tinggi, efek sistemik minimal. Kornea memiliki 3 lapis (epitel lipofilik, stroma hidrofilik, endotel lipofilik). Waspada **refleks lakrimasi (*reflex tearing*)** bila tetes tidak isotonis/iritatif karena akan membilas obat!\n  - **Salep mata (*eye ointments*, basis petrolatum + minyak mineral):** Memperpanjang waktu kontak obat di mata (mis. kloramfenikol & tetrasiklin mencapai kadar akuos lebih tinggi sebagai salep dibanding tetes).\n  - **Injeksi periokular** (subkonjungtiva, sub-Tenon, retrobulbar) dan **intraokular** (intrakameral, intravitreal seperti triamsinolon/bevacizumab) dipakai untuk mencapai segmen posterior melewati sawar darah-mata (*blood-ocular barrier*).\n\n{{kotak:0}}\n- **Soal #5** (keuntungan terapi **ISDN secara transdermal** pada angina): **Efek samping minimal** (pelepasan stabil tanpa lonjakan kadar puncak & bebas *first-pass*; bukan bioavailabilitas 100% dan bukan onset cepat).\n{{viz:rute-banding}}\n",
+ "ringkas": [
+  "**Topikal** = efek lokal; **Transdermal** (ISDN, nitrogliserin, fentanyl, skopolamin, klonidin) = efek sistemik terkendali dengan **efek samping minimal**.",
+  "**Otik** mensyaratkan membran timpani utuh; **salep mata** memperpanjang waktu kontak dibanding tetes mata."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal transdermal (1 soal):"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa tetes mata yang tidak isotonis atau pH-nya tidak fisiologis menurunkan efektivitas terapi?",
+   "jawab": "Karena iritasi memicu refleks keluarnya air mata (reflex tearing) yang segera mengencerkan dan membilas obat keluar dari permukaan kornea (slide 37)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Keuntungan utama pemberian ISDN secara transdermal dibandingkan oral",
+   "belakang": "Pelepasan stabil bebas first-pass sehingga efek samping minimal"
+  }
+ ],
+ "istilah": [
+  "transdermal"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "rute-banding",
+   "tipe": "spec",
+   "file": "content/visual/rute-banding.json"
+  }
+ ]
+}

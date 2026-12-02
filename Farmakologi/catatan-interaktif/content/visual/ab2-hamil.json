@@ -1,0 +1,36 @@
+{
+ "id": "ab2-hamil",
+ "jenis": "banding",
+ "judul": "Antibiotik pada kehamilan: aman vs dihindari",
+ "caption": "Sumber soal: gonore pada ibu hamil dengan alergi amoksisilin.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Pengelompokan keamanan dari farmakologi baku.",
+ "cek": [
+  "hamil",
+  "aminoglikosida"
+ ],
+ "baris": [
+  "Contoh",
+  "Alasan"
+ ],
+ "panel": [
+  {
+   "judul": "Relatif aman",
+   "nada": "good",
+   "nilai": [
+    "Penisilin, sefalosporin, eritromisin/azitromisin, fosfomisin",
+    "Tidak teratogenik pada dosis terapi"
+   ]
+  },
+  {
+   "judul": "Dihindari",
+   "nada": "bad",
+   "nilai": [
+    "Tetrasiklin, aminoglikosida (streptomisin), fluorokuinolon, kloramfenikol, kotrimoksazol",
+    "Gigi/tulang janin, tuli kongenital, kartilago, sindrom grey baby, antifolat"
+   ]
+  }
+ ]
+}

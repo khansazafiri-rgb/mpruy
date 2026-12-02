@@ -1,0 +1,33 @@
+{
+ "id": "antibiotik-antimikobakterial",
+ "no": 15,
+ "judul": "Antibiotik & Antimikobakterial (UAB)",
+ "judulId": "Cara kerja, spektrum, efek samping, dan pemilihan klinis antibiotik serta obat tuberkulosis dan kusta",
+ "sumberPpt": "pdf-per-bab/15-antibiotik-antimikobakterial.pdf",
+ "kolomSoal": "Antibiotik & Antimikobakterial",
+ "pembuka": {
+  "pertanyaan": "Pak Gendut (67 tahun) datang dengan demam 39 °C, batuk berdahak kuning, konsolidasi paru kanan, dan riwayat alergi amoksisilin. Mengapa kita tidak boleh langsung memberi penisilin atau sefalosporin, dan antibiotik golongan apa yang paling aman sebagai terapi empiris?",
+  "jawabanDiBagian": "makrolida-linkosamid-kloramfenikol"
+ },
+ "urutan": [
+  "prinsip-dasar-antibiotik",
+  "penisilin",
+  "sefalosporin",
+  "karbapenem-monobaktam-glikopeptida",
+  "tetrasiklin",
+  "makrolida-linkosamid-kloramfenikol",
+  "aminoglikosida",
+  "sulfonamid-kotrimoksazol",
+  "fluorokuinolon",
+  "antimikobakterial-tb-kusta",
+  "antijamur-metronidazol-lintas-bab"
+ ],
+ "slideTotal": 103,
+ "slideDilewati": {
+  "1": "judul",
+  "90": "kosong",
+  "103": "penutup"
+ },
+ "peta": null,
+ "ppt": "pdf-per-bab/15-antibiotik-antimikobakterial.pdf"
+}

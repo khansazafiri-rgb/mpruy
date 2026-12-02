@@ -1,0 +1,36 @@
+{
+ "id": "gtau-metanol",
+ "jenis": "alur",
+ "judul": "Keracunan metanol: kenapa etanol dan fomepizol menjadi antidot",
+ "caption": "Alkohol dehidrogenase mengubah metanol menjadi racun. Antidot memblok enzim itu atau bersaing dengan substrat.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "metanol",
+  "fomepizole"
+ ],
+ "langkah": [
+  {
+   "t": "Minum miras mengandung metanol",
+   "d": "Metanol sendiri tidak terlalu toksik.",
+   "nada": "info"
+  },
+  {
+   "t": "Alkohol dehidrogenase mengubahnya menjadi formaldehid → asam format",
+   "d": "Metabolit inilah racunnya.",
+   "nada": "warn"
+  },
+  {
+   "t": "Asidosis metabolik + kerusakan saraf optik",
+   "d": "Gangguan penglihatan, hiperemi diskus optikus, sesak.",
+   "nada": "bad"
+  },
+  {
+   "t": "Terapi: fomepizol (blok ADH), etanol (bersaing sebagai substrat), hemodialisis",
+   "d": "Lorazepam hanya untuk kejang, bukan terapi spesifik.",
+   "nada": "good"
+  }
+ ]
+}

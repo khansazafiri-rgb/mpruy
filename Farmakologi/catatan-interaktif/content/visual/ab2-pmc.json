@@ -1,0 +1,41 @@
+{
+ "id": "ab2-pmc",
+ "jenis": "alur",
+ "judul": "Kolitis pseudomembran: dari antibiotik ke diare berlendir",
+ "caption": "Mekanismenya superinfeksi (bukan alergi, bukan resistensi). Klindamisin penyebab tersering.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Terapi dari farmakologi baku.",
+ "cek": [
+  "pseudomembran",
+  "superinfeksi"
+ ],
+ "langkah": [
+  {
+   "t": "Antibiotik spektrum luas dipakai lama (10–14 hari)",
+   "d": "Klindamisin paling sering; juga sefalosporin, fluorokuinolon.",
+   "nada": "info"
+  },
+  {
+   "t": "Flora normal usus terbunuh",
+   "d": "Pelindung alami hilang.",
+   "nada": "warn"
+  },
+  {
+   "t": "Clostridioides difficile tumbuh (superinfeksi)",
+   "d": "Spora resisten, mengisi relung kosong.",
+   "nada": "warn"
+  },
+  {
+   "t": "Toksin merusak mukosa kolon",
+   "d": "Pseudomembran.",
+   "nada": "bad"
+  },
+  {
+   "t": "Diare cair dengan pus dan lendir",
+   "d": "Terapi: hentikan antibiotik pencetus; metronidazol/vankomisin oral.",
+   "nada": "bad"
+  }
+ ]
+}

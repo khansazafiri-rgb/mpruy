@@ -1,0 +1,52 @@
+{
+ "id": "cvs-angina",
+ "jenis": "banding",
+ "judul": "Tiga pilar terapi angina: menurunkan kebutuhan oksigen",
+ "caption": "Angina = kebutuhan oksigen > suplai. Tiap kelas menurunkan kebutuhan lewat jalan berbeda; kombinasi dipilih agar efek sampingnya saling meredam.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Ringkasan farmakologi baku.",
+ "cek": [
+  "angina",
+  "nitrat"
+ ],
+ "baris": [
+  "Sasaran utama",
+  "Efek pada nadi",
+  "Efek samping khas",
+  "Kapan cocok"
+ ],
+ "panel": [
+  {
+   "judul": "Nitrat (nitrogliserin, ISDN)",
+   "nada": "good",
+   "nilai": [
+    "Venodilatasi → preload turun; dilatasi koroner",
+    "Naik (refleks)",
+    "Sakit kepala, hipotensi; toleransi",
+    "Serangan akut (sublingual, hindari first-pass)"
+   ]
+  },
+  {
+   "judul": "Beta-blocker",
+   "nada": "info",
+   "nilai": [
+    "Nadi dan kontraktilitas turun",
+    "Turun",
+    "Bradikardia, bronkospasme, lelah",
+    "Profilaksis; pasca-infark"
+   ]
+  },
+  {
+   "judul": "CCB (amlodipin / verapamil)",
+   "nada": "warn",
+   "nilai": [
+    "Vasodilatasi arteri (dihidropiridin) atau ↓ nadi (verapamil)",
+    "Tidak turun (amlodipin) / turun (verapamil)",
+    "Edema; verapamil: konstipasi",
+    "Amlodipin: angina dengan bradikardia"
+   ]
+  }
+ ]
+}

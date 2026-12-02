@@ -1,0 +1,54 @@
+{
+ "id": "tautan-antijamur",
+ "judul": "Ringkasan soal UTB: Antijamur (tautan ke Bab 16)",
+ "slides": [
+  4,
+  98
+ ],
+ "soal": [
+  13,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  92
+ ],
+ "pemicu": "Mengapa pemberian tablet ketokonazol 200 mg 2×/hari selama 14 hari pada kandidiasis vulvovaginal dianggap tidak rasional?",
+ "dariNol": "Materi lengkap antijamur (slide dosen Antifungal 2026) sudah dibahas di **Bab 16 (`antiviral-antiparasit-antijamur#antijamur`)**. Satu soal khusus UTB di sini adalah **soal #76**: terapi kandidiasis vulvovaginal akut umumnya cukup jangka pendek (3-5 hari untuk ketokonazol oral bila dipakai, atau dosis tunggal flukonazol), sehingga pemberian ketokonazol 200 mg 2×/hari selama **14 hari** tergolong **tidak tepat lama pengobatan** (memperbesar risiko hepatotoksisitas).",
+ "standar": "\n\n{{kotak:0}}\n- **Amfoterisin B**: IV ikat ergosterol (#69); sinergis dengan **Flucytosine** (#70); ES beberapa hari kemudian = **Hipomagnesia & hipokalemia** (#71).\n- **Azol**: **Fluconazole** = waktu paruh lama (#13); **Itraconazole** vs Ketoconazole = tidak tembus BBB (#74), t½ lebih panjang & tidak ganggu hormonal (#75, #92 → C), terapi **esophageal candidiasis** oral (#64); ketokonazol 14 hari untuk VVC = **Tidak tepat lama pengobatan** (#76).\n- **Aspergillosis**: **Voriconazole** (#73) dan **Micafungin** (#72).\n- **Superfisial/kuku/rambut**: onikomikosis/tinea unguium = **Terbinafine** (#65, #66); *gray patch* rambut = **Griseofulvin oral** (#67); kandidiasis vagina ibu hamil = **Nystatin** (#68).\n",
+ "ringkas": [
+  "Semua materi antijamur dibahas lengkap di Bab 16; ketokonazol 14 hari pada VVC = **tidak tepat lama pengobatan**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pemetaan cepat 15 soal UTB Antijamur:"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Obat antijamur oral mana yang dipilih untuk tinea unguium vs tinea kapitis (*gray patch*)?",
+   "jawab": "Tinea unguium (kuku): Terbinafine; Tinea kapitis (*gray patch* rambut): Griseofulvin."
+  }
+ ],
+ "flashcard": [],
+ "istilah": [],
+ "tautan": [
+  "antiviral-antiparasit-antijamur#antijamur"
+ ],
+ "perluDicek": [
+  "⚠️ Seluruh 15 soal antijamur ini berada di luar slide bab 6 (materi lengkap di Bab 16)."
+ ],
+ "visual": []
+}

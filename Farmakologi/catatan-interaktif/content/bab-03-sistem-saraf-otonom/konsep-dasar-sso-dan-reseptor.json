@@ -1,0 +1,70 @@
+{
+ "id": "konsep-dasar-sso-dan-reseptor",
+ "judul": "Konsep dasar SSO (simpatis vs parasimpatis), neurotransmiter, dan reseptor",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  58
+ ],
+ "soal": [
+  6,
+  7,
+  65,
+  66,
+  97,
+  134
+ ],
+ "pemicu": "Mengapa memahami reseptor α, β, M, dan N membuat kita bisa memprediksi efek puluhan obat tanpa harus menghafal semuanya satu per satu?",
+ "dariNol": "**Sistem Saraf Otonom (SSO)** mengatur kerja otomatis organ dalam (jantung, pembuluh darah, bronkus, saluran cerna, mata, kandung kemih) melalui dua cabang yang umumnya berlawanan (slide 2-5):",
+ "standar": "- **Simpatis (*\"Fight or flight\"*)**: berasal dari torakolumbal, serabut preganglion pendek, memacu respons saat stres/olahraga (**takikardi, bronkodilatasi, midriasis, penurunan motilitas usus, vasokonstriksi pembuluh darah ginjal/kulit → aliran darah ke ginjal turun!**), memakai reseptor **α1, α2, β1, β2, β3** (reseptor **β3 di sel lemak berperan dalam lipolisis** dan di kandung kemih).\n- **Parasimpatis (*\"Rest and digest\"*)**: berasal dari kraniosakral, serabut preganglion panjang, **berkaitan dengan proses pencernaan**, memperlambat jantung, mengecilkan pupil (miosis), dan merangsang sekresi kelenjar.\n- **Aturan emas neurotransmiter** (slide 6-7):\n  - **Semua neuron preganglion** (baik simpatis maupun parasimpatis) melepaskan **asetilkolin (ACh)** pada reseptor nikotinik Nn.\n  - **Postganglion parasimpatis** melepaskan **ACh** pada reseptor muskarinik (M1, M2, M3).\n  - **Postganglion simpatis** melepaskan **norepinefrin (NE)** pada reseptor α/β — dengan **tiga pengecualian** (slide 7): (1) **kelenjar keringat** regulasi suhu melepaskan **ACh**, (2) pembuluh darah **ginjal** memakai **dopamin**, dan (3) **medula adrenal** disarafi langsung neuron preganglion (ACh → reseptor nikotinik → melepas epinefrin ke darah).\n\n{{img:s5c}}\n{{img:s8c}}\n\n### Peran SSO pada Mata & Refleks Baroreseptor (slide 8, 58)\n- **Mata**: stimulasi **M3** (parasimpatis) menyebabkan kontraksi otot sfingter pupil (**miosis**) dan **kontraksi muskulus siliaris** (akomodasi melihat dekat & melancarkan aliran keluar *aqueous humor* → TIO turun, soal #134). Sebaliknya, stimulasi **α1** menyebabkan kontraksi **otot radialis pupil (midriasis)** tanpa memengaruhi akomodasi.\n- **Refleks baroreseptor** (slide 58): bila tekanan darah (MAP) naik mendadak (mis. oleh norepinefrin/fenilefrin), baroreseptor mengaktifkan vagus (parasimpatis ↑, simpatis ↓) → **refleks bradikardia**; bila MAP turun, terjadi **refleks takikardia**.\n\n{{kotak:0}}\n- **Soal #6** (benar tentang SSO, tipe 1234): **(2) Sistem saraf simpatik memiliki reseptor α dan β** dan **(4) ACh adalah neurotransmiter praganglion simpatis dan parasimpatis** benar; (1) tidak hanya NE, (3) muskarinik untuk kolinergik bukan adrenergik → kunci **C (2), (4)**.\n- **Soal #7** (karakteristik parasimpatik): **Berkaitan dengan proses pencernaan** (medula adrenal, preganglion pendek, stres, torakolumbal semuanya ciri *simpatis*).\n- **Soal #65 & #66** (olahraga lari = aktivasi simpatis maksimal): menyebabkan **(1) bronkodilatasi, (2) penurunan motilitas usus halus, (3) midriasis, (4) takikardi** (#66 → E), **KECUALI** **meningkatnya aliran darah menuju ginjal** (#65 — simpatis justru vasokonstriksi ginjal sehingga aliran darah ginjal *menurun*!).\n- **Soal #97** (reseptor adrenergik di sel lemak untuk lipolisis): **Reseptor Beta 3**.\n- **Soal #134** (benar tentang peran SSO pada mata): **Stimulasi reseptor kolinergik M3 menyebabkan kontraksi muskulus siliaris**.\n{{viz:sso-efek-organ}}\n",
+ "ringkas": [
+  "**ACh** = neurotransmiter **semua praganglion** (simpatis & parasimpatis) + postganglion parasimpatis + kelenjar keringat termoregulasi.",
+  "**Aktivasi simpatis** = takikardi, midriasis, bronkodilatasi, motilitas usus turun, aliran darah ginjal turun; **β3** = lipolisis sel lemak.",
+  "**M3 di mata** = miosis + **kontraksi muskulus siliaris** (akomodasi & turunkan TIO)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal konsep dasar SSO (6 soal):"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa aliran darah ke ginjal menurun saat olahraga lari berat (aktivasi simpatis maksimal)?",
+   "jawab": "Karena aktivasi reseptor α1 simpatis menyebabkan vasokonstriksi pembuluh darah ginjal dan visera agar aliran darah dialihkan ke otot rangka."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Neurotransmiter semua saraf preganglion SSO",
+   "belakang": "Asetilkolin (ACh) pada reseptor nikotinik Nn"
+  },
+  {
+   "depan": "Reseptor adrenergik yang berperan dalam lipolisis sel lemak",
+   "belakang": "Reseptor Beta 3 (β3)"
+  }
+ ],
+ "istilah": [
+  "muskarinik",
+  "nikotinik",
+  "miosis",
+  "midriasis"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "sso-efek-organ",
+   "tipe": "spec",
+   "file": "content/visual/sso-efek-organ.json"
+  }
+ ]
+}

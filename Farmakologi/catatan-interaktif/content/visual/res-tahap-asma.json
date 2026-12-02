@@ -1,0 +1,49 @@
+{
+ "id": "res-tahap-asma",
+ "jenis": "tahap",
+ "judul": "Naik tangga terapi asma: dari pelega ke pengontrol",
+ "caption": "Prinsip: jika pelega (SABA) dipakai sering, tambahkan pengontrol antiinflamasi. Pelega hanya melapangkan, tidak meredakan peradangan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Ringkasan tangga terapi dari pedoman GINA (disederhanakan).",
+ "cek": [
+  "kortikosteroid inhalasi",
+  "SABA"
+ ],
+ "tahap": [
+  {
+   "label": "Pelega",
+   "judul": "Gejala jarang: SABA bila perlu",
+   "nada": "good",
+   "butir": [
+    "Salbutamol/albuterol inhalasi saat gejala.",
+    "Bila dipakai ≥ 3×/minggu → naik tangga."
+   ]
+  },
+  {
+   "label": "Pengontrol",
+   "judul": "Tambah kortikosteroid inhalasi dosis rendah",
+   "nada": "info",
+   "butir": [
+    "Flutikason/budesonid/beklometason: mengurangi frekuensi serangan (soal: 'mengurangi frekuensi asthma attack')."
+   ]
+  },
+  {
+   "label": "ICS + LABA",
+   "judul": "Kortikosteroid inhalasi + β2 kerja panjang",
+   "nada": "warn",
+   "butir": [
+    "Salmeterol/flutikason; formoterol/budesonid. LABA tidak boleh tanpa ICS."
+   ]
+  },
+  {
+   "label": "Tambahan",
+   "judul": "Antagonis muskarinik, antileukotrien, biologik",
+   "nada": "bad",
+   "butir": [
+    "Tiotropium (LAMA), montelukast/zileuton, omalizumab (anti-IgE), steroid oral bila berat."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "istilah": [
+  {
+   "k": "beta-laktamase",
+   "t": "beta-laktamase",
+   "a": "Enzim bakteri yang memecah cincin beta-laktam.",
+   "cari": [
+    "beta-laktamase"
+   ]
+  },
+  {
+   "k": "aminoglikosida",
+   "t": "aminoglikosida",
+   "a": "Antibiotik 30S bakterisidal (gentamisin); oto- dan nefrotoksik.",
+   "cari": [
+    "aminoglikosida"
+   ]
+  },
+  {
+   "k": "bakterisidal",
+   "t": "bakterisidal",
+   "a": "Membunuh bakteri langsung.",
+   "cari": [
+    "bakterisidal"
+   ]
+  },
+  {
+   "k": "klavulanat",
+   "t": "klavulanat",
+   "a": "Penghambat beta-laktamase yang dikombinasikan dengan amoksisilin.",
+   "cari": [
+    "klavulanat"
+   ]
+  }
+ ]
+}

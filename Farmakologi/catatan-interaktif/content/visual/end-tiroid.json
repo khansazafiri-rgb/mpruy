@@ -1,0 +1,42 @@
+{
+ "id": "end-tiroid",
+ "jenis": "alur",
+ "judul": "Sintesis hormon tiroid dan tempat kerja tiap obat antitiroid",
+ "caption": "Urutan: iodida masuk → oksidasi → iodinasi tirosin → kopling → pelepasan → T4 menjadi T3 di perifer. Tiap obat memotong satu tahap.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "Methimazole",
+  "Lugol",
+  "Propranolol"
+ ],
+ "langkah": [
+  {
+   "t": "Iodida ditangkap sel folikel",
+   "d": "Penghambat: tiosianat, perklorat (soal sebagai pengecoh).",
+   "nada": "info"
+  },
+  {
+   "t": "Iodinasi residu tirosin pada tiroglobulin",
+   "d": "Metimazol dan PTU menghambat peroksidase tiroid (mencegah iodinasi); PTU juga T4→T3.",
+   "nada": "warn"
+  },
+  {
+   "t": "Kopling MIT + DIT → T3/T4, disimpan",
+   "d": "Tioamida juga menghambat kopling.",
+   "nada": "info"
+  },
+  {
+   "t": "Proteolisis tiroglobulin → pelepasan T3/T4",
+   "d": "Larutan Lugol (iodida dosis tinggi) menghambat pelepasan; onset 2–7 hari.",
+   "nada": "warn"
+  },
+  {
+   "t": "T4 → T3 di jaringan",
+   "d": "PTU, propranolol, diatrizoate menghambat konversi perifer.",
+   "nada": "bad"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "ringkasan-eso-dan-meso",
+ "judul": "Ringkasan Efek Samping Obat (ESO) & Monitoring Efek Samping Obat (MESO)",
+ "slides": [
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55
+ ],
+ "soal": [],
+ "pemicu": "Apa bedanya Efek Samping Obat (ESO) tipe A dan tipe B, serta bagaimana alur pelaporan MESO di rumah sakit?",
+ "dariNol": "Separuh kedua slide bab ini (hal 35–55) membahas **Efek Samping Obat (ESO)** dan sistem **Monitoring Efek Samping Obat (MESO)** secara identik dengan Bab 19.",
+ "standar": "\n\n- **ESO Tipe A (*Augmented*, ~80%):** Terprediksi dari mekanisme farmakologi obat, bergantung dosis, morbiditas tinggi namun mortalitas rendah (mis. hipoglikemia insulin, perdarahan warfarin).\n- **ESO Tipe B (*Bizarre*, ~20%):** Tidak terprediksi, tidak bergantung dosis, terkait hipersensitivitas/alergi atau idiosinkrasi genetik (mis. syok anafilaksis penisilin, SJS/TEN, hemolisis G6PD), mortalitas tinggi.\n- **MESO (slide 48–55):** Pemantauan aktif & pasif setiap kejadian tidak diinginkan pasca-pemasaran obat yang dikoordinasikan oleh **Tim PFT (Panitia Farmasi dan Terapi)** di rumah sakit dan dilaporkan ke **Pusat MESO Nasional (BPOM)** menggunakan formulir kuning.\n\n",
+ "ringkas": [
+  "**ESO Tipe A** = bergantung dosis & terprediksi; **ESO Tipe B** = idiosinkrasi/alergi, tidak bergantung dosis, fatalitas tinggi; pelaporan melalui **MESO (BPOM)**."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa uji klinik fase I–III sebelum izin edar tetap harus diikuti oleh program MESO (fase IV) setelah obat dipasarkan?",
+   "jawab": "Karena jumlah subjek uji klinik terbatas dan durasinya singkat, sehingga ESO tipe B yang jarang terjadi, interaksi pada pasien polifarmasi, atau efek jangka panjang baru terdeteksi saat obat dipakai luas di masyarakat (slide 38–42)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Perbedaan utama ESO Tipe A dan Tipe B",
+   "belakang": "Tipe A: terprediksi dari farmakologi & bergantung dosis; Tipe B: tidak terprediksi (alergi/idiosinkrasi), tidak bergantung dosis"
+  }
+ ],
+ "istilah": [
+  "meso"
+ ],
+ "tautan": [
+  "interaksi-obat-uab#efek-samping-obat-dan-meso"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

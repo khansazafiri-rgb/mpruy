@@ -1,0 +1,38 @@
+{
+ "s10c": {
+  "slide": 10,
+  "clip": [
+   0.1,
+   0.55,
+   0.9,
+   0.88
+  ],
+  "alt": "Struktur virus HIV dan empat tahap target antiretrovirus: reverse transcriptase, integrase, dan protease (slide 10)",
+  "caption": "Struktur virus HIV dan empat tahap target antiretrovirus: reverse transcriptase, integrase, dan protease (slide 10)",
+  "lihat": "Amati alur dari HIV RNA → Reverse Transcriptase → DNA virus → Integrase → Protein virus → Protease → Virion matang."
+ },
+ "s18c": {
+  "slide": 18,
+  "clip": [
+   0.1,
+   0.55,
+   0.9,
+   0.89
+  ],
+  "alt": "Peta target kerja golongan obat antijamur pada membran sel (ergosterol), dinding sel (glukan), mikrotubulus, dan sintesis DNA/RNA jamur (slide 18)",
+  "caption": "Peta target kerja golongan obat antijamur pada membran sel (ergosterol), dinding sel (glukan), mikrotubulus, dan sintesis DNA/RNA jamur (slide 18)",
+  "lihat": "Amati perbedaan lokasi kerja poliena, azol, alilamin, ekinokandin, griseofulvin, dan flusitosin."
+ },
+ "s27c": {
+  "slide": 27,
+  "clip": [
+   0.04,
+   0.08,
+   0.48,
+   0.39
+  ],
+  "alt": "Siklus hidup parasit malaria dan tiga target obat: skizontisida jaringan (hati/hipnozoit), skizontisida darah, dan gametosida (Katzung 14e hal. 27 / Fig. 52-1)",
+  "caption": "Siklus hidup parasit malaria dan tiga target obat: skizontisida jaringan (hati/hipnozoit), skizontisida darah, dan gametosida (Katzung 14e hal. 27 / Fig. 52-1)",
+  "lihat": "Perhatikan bahwa hanya primakuin yang membasmi hipnozoit hati pada P. vivax dan P. ovale."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "av-asiklovir",
+ "jenis": "alur",
+ "judul": "Mengapa asiklovir selektif terhadap sel yang terinfeksi herpes?",
+ "caption": "Obat baru aktif di sel yang memiliki enzim viral; sel sehat nyaris tidak mengaktifkannya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Aktivasi bertahap dari farmakologi baku.",
+ "cek": [
+  "asiklovir",
+  "DNA polimerase"
+ ],
+ "langkah": [
+  {
+   "t": "Asiklovir (analog guanosin) masuk sel",
+   "d": "Masih prodrug.",
+   "nada": "info"
+  },
+  {
+   "t": "Timidin kinase VIRUS mengubahnya menjadi monofosfat",
+   "d": "Enzim sel sehat hampir tidak melakukannya → selektif.",
+   "nada": "warn"
+  },
+  {
+   "t": "Enzim sel menjadi trifosfat",
+   "d": "Bentuk aktif.",
+   "nada": "warn"
+  },
+  {
+   "t": "Menghambat DNA polimerase virus & menghentikan rantai DNA",
+   "d": "Replikasi virus berhenti.",
+   "nada": "good"
+  },
+  {
+   "t": "Resisten asiklovir (mutasi timidin kinase)",
+   "d": "Alternatif: foscarnet, cidofovir (tidak butuh aktivasi timidin kinase).",
+   "nada": "bad"
+  }
+ ]
+}

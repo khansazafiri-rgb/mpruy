@@ -1,0 +1,58 @@
+{
+ "s7": {
+  "slide": 7,
+  "clip": null,
+  "alt": "Peta segmen nefron dan lokasi kerja masing-masing golongan diuretik (slide 7)",
+  "caption": "Peta segmen nefron dan lokasi kerja masing-masing golongan diuretik (slide 7)",
+  "lihat": "Amati perbedaan lokasi kerja: CAI di tubulus proksimal (PCT), Loop di ansa Henle asendens tebal (TAL), Tiazid di tubulus distal awal (DCT), dan K⁺-sparing di duktus koligentes."
+ },
+ "s38": {
+  "slide": 38,
+  "clip": null,
+  "alt": "Respons kompensasi tubuh terhadap vasodilator (slide 38)",
+  "caption": "Respons kompensasi tubuh terhadap vasodilator (slide 38)",
+  "lihat": "Penurunan tekanan darah memicu refleks simpatis (takikardia, ↑ renin) sekaligus penurunan ekskresi natrium ginjal (retensi garam & air)."
+ },
+ "s64": {
+  "slide": 64,
+  "clip": null,
+  "alt": "Skema keseimbangan suplai oksigen koroner dan kebutuhan oksigen miokard pada angina pektoris (slide 64)",
+  "caption": "Skema keseimbangan suplai oksigen koroner dan kebutuhan oksigen miokard pada angina pektoris (slide 64)",
+  "lihat": "Nitrat menurunkan preload & meningkatkan aliran koroner; β-blocker menurunkan HR & kontraktilitas; CCB menurunkan afterload & meningkatkan aliran koroner."
+ },
+ "s83": {
+  "slide": 83,
+  "clip": null,
+  "alt": "Mekanisme kerja inotropik positif digoksin melalui inhibisi pompa Na⁺/K⁺-ATPase (slide 83)",
+  "caption": "Mekanisme kerja inotropik positif digoksin melalui inhibisi pompa Na⁺/K⁺-ATPase (slide 83)",
+  "lihat": "Inhibisi Na⁺/K⁺-ATPase menaikkan Na⁺ intrasel → menurunkan pertukaran NCX → akumulasi Ca²⁺ di retikulum sarkoplasma → meningkatkan kekuatan kontraksi miokard."
+ },
+ "s122": {
+  "slide": 122,
+  "clip": null,
+  "alt": "Lokasi kerja obat hipolipidemik pada jalur metabolisme lipoprotein endogen dan eksogen (slide 122)",
+  "caption": "Lokasi kerja obat hipolipidemik pada jalur metabolisme lipoprotein endogen dan eksogen (slide 122)",
+  "lihat": "Statin menghambat sintesis kolesterol hati (HMG-CoA reduktase) → ↑ reseptor LDL; Resin mengikat asam empedu di usus; Fibrat meningkatkan LPL & menurunkan sekresi VLDL."
+ },
+ "s175": {
+  "slide": 175,
+  "clip": null,
+  "alt": "Kaskade koagulasi darah beserta lokasi kerja heparin, antikoagulan oral (warfarin), dan regulasi Protein C (slide 175)",
+  "caption": "Kaskade koagulasi darah beserta lokasi kerja heparin, antikoagulan oral (warfarin), dan regulasi Protein C (slide 175)",
+  "lihat": "Heparin menginaktivasi faktor IIa/IXa/Xa via antitrombin; Warfarin menghambat sintesis faktor II, VII, IX, X yang bergantung vitamin K."
+ },
+ "s203": {
+  "slide": 203,
+  "clip": null,
+  "alt": "Lokasi kerja obat antiplatelet pada trombosit: Aspirin (COX/TXA₂), Clopidogrel (ADP), Abciximab (GP IIb/IIIa), dan Dipyridamole/Cilostazol (adenosin & PDE) (slide 203)",
+  "caption": "Lokasi kerja obat antiplatelet pada trombosit: Aspirin (COX/TXA₂), Clopidogrel (ADP), Abciximab (GP IIb/IIIa), dan Dipyridamole/Cilostazol (adenosin & PDE) (slide 203)",
+  "lihat": "Setiap golongan memutus jalur agregasi platelet yang berbeda."
+ },
+ "s206": {
+  "slide": 206,
+  "clip": null,
+  "alt": "Peta terpadu tempat kerja antiplatelet, antikoagulan, fibrinolitik, dan antifibrinolitik pada trombus (slide 206)",
+  "caption": "Peta terpadu tempat kerja antiplatelet, antikoagulan, fibrinolitik, dan antifibrinolitik pada trombus (slide 206)",
+  "lihat": "Amati keseimbangan antara obat antitrombotik/fibrinolitik dan agen antifibrinolitik (*tranexamic acid*)."
+ }
+}

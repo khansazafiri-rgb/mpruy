@@ -1,0 +1,53 @@
+{
+ "id": "tautan-tb-dan-kusta",
+ "judul": "Ringkasan soal UTB: Tuberkulosis & Kusta (tautan ke Bab 15)",
+ "slides": [
+  12
+ ],
+ "soal": [
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  37,
+  38,
+  39,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "pemicu": "Mengapa 15 soal TB dan kusta muncul di kolom Antibiotik UTB?",
+ "dariNol": "Slide dosen bab 6 hanya menyebut \"Antimycobacterial\" pada daftar kelas antibiotik (slide 12); materi lengkapnya (dari Katzung bab 47) sudah dibahas tuntas di **Bab 15 (`antibiotik-antimikobakterial#antimikobakterial-tb-kusta`)**.",
+ "standar": "\n\n{{kotak:0}}\n- **TB**: obat inti wajib = **(1) Isoniazid, (3) Rifampicin** (#33 → B); IP 2 bln RHZE & CP 4 bln RH harian (#43 → A); kombipak 2 bln pertama = **INH, RIF, PZA, Pyridoxine** (#42, `meragukan`); PZA memperpendek durasi (#41) → stop PZA = **lama pengobatan memanjang** (#38); LTBI = **INH + RIF harian 3 bln** (#39); edukasi TIDAK benar = kontrol pertama 2 bln lagi (#37); kesemutan = **Isoniazid** (#34); gangguan penglihatan = **Ethambutol** (#35; tidak dikasih ke anak kecil, #44); BUN naik (#45, *short*) = RHZ aman, hindari streptomisin & sesuaikan ethambutol; gangguan hepar (#46, *short*) = hindari pirazinamid.\n- **Kusta**: ENL (bercak merah + nyeri sendi) = **Dapsone** (#30, `meragukan`); MB harian 1 bln = **Clofazimine 50 mg + Dapsone 100 mg** (#31); PB = **Rifampin 2 × 300 mg + Dapsone 100 mg** (#32).\n",
+ "ringkas": [
+  "Semua materi TB & kusta dibahas lengkap di Bab 15; ingat **RHZE**, **INH = kesemutan**, **EMB = mata**, **PZA = perpendek durasi / paling hepatotoksik**, **Dapsone = ENL**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pemetaan cepat 15 soal UTB TB & Kusta (penjelasan lengkap di Bab 15):"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Obat TB mana yang paling hepatotoksik dan bila dihentikan menyebabkan lama pengobatan memanjang?",
+   "jawab": "Pyrazinamide (PZA)."
+  }
+ ],
+ "flashcard": [],
+ "istilah": [],
+ "tautan": [
+  "antibiotik-antimikobakterial#antimikobakterial-tb-kusta"
+ ],
+ "perluDicek": [
+  "⚠️ Seluruh 15 soal bagian ini berada di luar slide dosen bab 6 (sumber: Katzung bab 47 di Bab 15). Soal **#30 & #42 berstatus `meragukan`**; soal **#45 & #46 bertipe `short`** (identik dengan soal #16 & #17 Bab 15)."
+ ],
+ "visual": []
+}
