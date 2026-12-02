@@ -7,12 +7,13 @@ import { Link, useNavigate } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
 import { CardSkeleton, ErrorState, ProgressBar } from '@/components/ui';
 import { useProgress, usePaIndex } from './paApi';
+import { PA_BASE } from './paBase';
 
 const MODES = [
   { key: 'bab', label: 'Bab', desc: 'Catatan bergambar per bagian', icon: BookOpen, to: '#bab' },
-  { key: 'soal', label: 'Latihan soal', desc: 'Soal per bab, kunci dan pembahasan', icon: ClipboardList, to: '/catatan-pa/soal', route: true },
-  { key: 'kartu', label: 'Flashcard', desc: 'Hafalkan istilah dan konsep', icon: Layers, to: '/catatan-pa/flashcard', route: true },
-  { key: 'praktikum', label: 'Praktikum', desc: 'Lesi, foto, dan Spot Test', icon: FlaskConical, to: '/catatan-pa/praktikum', route: true },
+  { key: 'soal', label: 'Latihan soal', desc: 'Soal per bab, kunci dan pembahasan', icon: ClipboardList, to: `${PA_BASE}/soal`, route: true },
+  { key: 'kartu', label: 'Flashcard', desc: 'Hafalkan istilah dan konsep', icon: Layers, to: `${PA_BASE}/flashcard`, route: true },
+  { key: 'praktikum', label: 'Praktikum', desc: 'Lesi, foto, dan Spot Test', icon: FlaskConical, to: `${PA_BASE}/praktikum`, route: true },
 ];
 
 export default function Home() {
@@ -34,7 +35,7 @@ export default function Home() {
 
       <MascotTip mascot="kori" mood="wave" size={80}>Halo! Mulai dari <b>Bab</b> untuk membaca catatannya, lalu uji dirimu lewat <b>Latihan soal</b>, <b>Flashcard</b>, dan <b>Spot Test</b> di Praktikum.</MascotTip>
 
-      <form role="search" className="pa-searchbox" onSubmit={(e) => { e.preventDefault(); nav(`/catatan-pa/cari${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`); }}>
+      <form role="search" className="pa-searchbox" onSubmit={(e) => { e.preventDefault(); nav(`${PA_BASE}/cari${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`); }}>
         <label htmlFor="pa-home-q" className="sr-only">Cari di Catatan Patologi Anatomi</label>
         <Search size={18} aria-hidden className="pa-searchbox-ic" />
         <input id="pa-home-q" type="search" className="input" placeholder="Cari bab, istilah, atau lesi (mis. nekrosis)" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" enterKeyHint="search" />
@@ -65,7 +66,7 @@ export default function Home() {
               const done = prog.countPaham(b.id);
               return (
                 <li key={b.id}>
-                  <Link to={`/catatan-pa/bab/${b.id}`} className="card-link pa-chap-card">
+                  <Link to={`${PA_BASE}/bab/${b.id}`} className="card-link pa-chap-card">
                     <span className="pa-chap-no" aria-hidden>{b.no}</span>
                     <span className="min-w-0 flex-1">
                       <b className="card-title block">{b.judul}</b>

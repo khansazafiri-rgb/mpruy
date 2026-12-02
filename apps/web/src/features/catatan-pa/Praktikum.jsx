@@ -1,22 +1,23 @@
 // Praktikum P2-P6: kartu lesi (5 tab, foto + zoom, slider normal vs patologis) dan Spot Test (foto tanpa nama + 3 petunjuk bertahap).
 import clsx from 'clsx';
-import { ArrowLeft, ArrowRight, CheckCircle2, ChevronDown, Lightbulb, RotateCcw, XCircle } from 'lucide-react';
+import { ArrowLeft, ArrowRight, CheckCircle2, Eye, FileText, Lightbulb, Microscope, MousePointerClick, RotateCcw, Scale, Stethoscope, XCircle } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
 import { OptionList } from '@/components/QuestionView';
-import { EmptyState, ErrorState, PageLoader, Segmented, Tabs } from '@/components/ui';
+import { EmptyState, ErrorState, PageLoader, Segmented } from '@/components/ui';
 import { useApi } from '@/lib/useApi';
 import { DataTable, Figure, Kotak, Rich } from './Blocks';
 import { PaImage, usePaIndex } from './paApi';
+import { PA_BASE } from './paBase';
 
 const rel = (f) => String(f).replace(/^assets\//, '');
 const TABS = [
-  { value: 'deskripsi', label: 'Deskripsi' },
-  { value: 'klinis', label: 'Klinis' },
-  { value: 'makro', label: 'Makroskopis' },
-  { value: 'mikro', label: 'Mikroskopis' },
-  { value: 'normal', label: 'Bentukan normal' },
+  { value: 'deskripsi', label: 'Deskripsi', icon: FileText },
+  { value: 'klinis', label: 'Klinis', icon: Stethoscope },
+  { value: 'makro', label: 'Makroskopis', icon: Eye },
+  { value: 'mikro', label: 'Mikroskopis', icon: Microscope },
+  { value: 'normal', label: 'Bentukan normal', icon: Scale },
 ];
 const PHOTO_TAB = { makro: 'makro', mikro: 'mikro', normal: 'normal' }; // tab -> jenis foto
 const shuffled = (arr) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -29,14 +30,15 @@ export function PraktikumList() {
   return (
     <div className="pa-home">
       <header className="page-head">
-        <Link to="/catatan-pa" className="pa-back"><ArrowLeft size={16} aria-hidden /> Catatan Patologi Anatomi</Link>
+        <Link to={PA_BASE} className="pa-back"><ArrowLeft size={16} aria-hidden /> Patologi Anatomi</Link>
         <h1 className="page-title mt-2">Praktikum</h1>
         <p className="page-lead mt-2">Kenali lesi dari tampilannya: pelajari tiap lesi, lalu uji dirimu di Spot Test.</p>
       </header>
+      <MascotTip mascot="nilo" mood="think" size={72}>Pilih satu praktikum. Di dalamnya ada kartu tiap lesi dengan foto makroskopis dan mikroskopis, plus Spot Test.</MascotTip>
       <ol className="pa-chap-grid">
         {data.praktikum.map((m) => (
           <li key={m.id}>
-            <Link to={`/catatan-pa/praktikum/${m.id}`} className="card-link pa-chap-card">
+            <Link to={`${PA_BASE}/praktikum/${m.id}`} className="card-link pa-chap-card">
               <span className="pa-chap-no" aria-hidden>{m.id.toUpperCase()}</span>
               <span className="min-w-0 flex-1"><b className="card-title block">{m.judul}</b><span className="pa-chap-stats meta">{m.jumlahLesi} lesi · Spot Test</span></span>
             </Link>
@@ -65,36 +67,52 @@ function Pembanding({ p }) {
   );
 }
 
-// ---- Satu lesi ----
-function Lesi({ lesi, open, onToggle }) {
+// ---- Satu lesi: langsung terbuka (tanpa dropdown); tab berupa tombol yang jelas bisa diketuk ----
+function Lesi({ lesi }) {
   const [tab, setTab] = useState('deskripsi');
   const jenis = PHOTO_TAB[tab];
   const fotos = (lesi.gambar || []).filter((g) => g.jenis === jenis);
+  const count = (k) => (lesi.gambar || []).filter((g) => g.jenis === PHOTO_TAB[k]).length + (k === 'normal' && lesi.pembanding ? 1 : 0);
+  const onKey = (e) => {
+    const i = TABS.findIndex((t) => t.value === tab);
+    const n = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : null;
+    if (n === null) return;
+    e.preventDefault();
+    const t = TABS[(n + TABS.length) % TABS.length];
+    setTab(t.value);
+    document.getElementById(`lesi-tab-${lesi.id}-${t.value}`)?.focus();
+  };
   return (
-    <article id={`lesi-${lesi.id}`} className={clsx('card pa-lesi', open && 'is-open')}>
-      <button type="button" className="pa-lesi-head" aria-expanded={open} aria-controls={`lesi-body-${lesi.id}`} onClick={onToggle}>
-        <span className="min-w-0 flex-1">
-          <b className="card-title block">{lesi.nama}</b>
-          <span className="meta block">{lesi.organ}</span>
-          <span className="chip mt-2">{lesi.kelompok}</span>
-          {!open && lesi.ciriKunci && <span className="pa-lesi-ciri"><Rich inlineOnly text={lesi.ciriKunci} /></span>}
-        </span>
-        <ChevronDown size={20} className="pa-lesi-chev" aria-hidden />
-      </button>
-      {open && (
-        <div id={`lesi-body-${lesi.id}`} className="pa-lesi-body">
-          {lesi.ciriKunci && <p className="pa-ciri"><b>Ciri kunci:</b> <Rich inlineOnly text={lesi.ciriKunci} /></p>}
-          <Tabs tabs={TABS} value={tab} onChange={setTab} />
-          <div className="pa-lesi-tab" role="tabpanel">
-            <Rich text={lesi.tab?.[tab] || ''} />
-            {fotos.map((g, i) => <Figure key={`${g.file}-${i}`} src={rel(g.file)} meta={{ alt: g.caption, caption: g.caption, lihat: g.lihat }} />)}
-            {tab === 'normal' && lesi.pembanding && <Pembanding p={lesi.pembanding} />}
-            {tab !== 'deskripsi' && tab !== 'klinis' && !fotos.length && !(tab === 'normal' && lesi.pembanding) && <p className="meta">Belum ada foto untuk tab ini.</p>}
+    <article id={`lesi-${lesi.id}`} className="card pa-lesi">
+      <header className="pa-lesi-head">
+        <b className="card-title block">{lesi.nama}</b>
+        <span className="meta block">{lesi.organ}</span>
+        <span className="chip mt-2">{lesi.kelompok}</span>
+      </header>
+      <div className="pa-lesi-body">
+        {lesi.ciriKunci && <p className="pa-ciri"><b>Ciri kunci:</b> <Rich inlineOnly text={lesi.ciriKunci} /></p>}
+        <div>
+          <p className="pa-tabs-hint"><MousePointerClick size={14} aria-hidden /> Ketuk tab untuk melihat foto dan penjelasannya</p>
+          <div role="tablist" aria-label={`Bagian catatan ${lesi.nama}`} className="pa-tabs" onKeyDown={onKey}>
+            {TABS.map((t) => {
+              const Icon = t.icon; const n = count(t.value); const on = tab === t.value;
+              return (
+                <button key={t.value} id={`lesi-tab-${lesi.id}-${t.value}`} type="button" role="tab" aria-selected={on} aria-controls={`lesi-panel-${lesi.id}`} tabIndex={on ? 0 : -1} className={clsx('pa-tab', on && 'is-on')} onClick={() => setTab(t.value)}>
+                  <Icon size={16} aria-hidden /><span>{t.label}</span>{n > 0 && <span className="pa-tab-n" aria-label={`${n} foto`}>{n}</span>}
+                </button>
+              );
+            })}
           </div>
-          {lesi.pembeda && <aside className="pa-box pa-box-progress" aria-label="Pembeda"><p className="pa-box-h"><span aria-hidden>↔️</span> Pembeda</p><Rich text={lesi.pembeda} /></aside>}
-          {(lesi.perluDicek || []).map((t, i) => <Kotak key={i} k={{ jenis: 'cek', isi: t }} />)}
         </div>
-      )}
+        <div id={`lesi-panel-${lesi.id}`} className="pa-lesi-tab" role="tabpanel" aria-labelledby={`lesi-tab-${lesi.id}-${tab}`}>
+          <Rich text={lesi.tab?.[tab] || ''} />
+          {fotos.map((g, i) => <Figure key={`${g.file}-${i}`} src={rel(g.file)} meta={{ alt: g.caption, caption: g.caption, lihat: g.lihat }} />)}
+          {tab === 'normal' && lesi.pembanding && <Pembanding p={lesi.pembanding} />}
+          {tab !== 'deskripsi' && tab !== 'klinis' && !fotos.length && !(tab === 'normal' && lesi.pembanding) && <p className="meta">Belum ada foto untuk tab ini.</p>}
+        </div>
+        {lesi.pembeda && <aside className="pa-box pa-box-progress" aria-label="Pembeda"><p className="pa-box-h"><span aria-hidden>↔️</span> Pembeda</p><Rich text={lesi.pembeda} /></aside>}
+        {(lesi.perluDicek || []).map((t, i) => <Kotak key={i} k={{ jenis: 'cek', isi: t }} />)}
+      </div>
     </article>
   );
 }
@@ -177,33 +195,36 @@ export function PraktikumModul() {
   const [sp, setSp] = useSearchParams();
   const mode = sp.get('mode') === 'spot' ? 'spot' : 'belajar';
   const { data, error, loading, reload } = useApi(`catatan-pa/praktikum/${n}`);
-  const [openId, setOpenId] = useState(() => (hash.startsWith('#lesi-') ? hash.slice(6) : ''));
   const pending = useRef(hash.startsWith('#lesi-') ? hash.slice(1) : '');
   useEffect(() => {
     if (!data || !pending.current) return;
     const id = pending.current; pending.current = '';
     requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ block: 'start' }));
   }, [data, mode]);
-  useEffect(() => { if (hash.startsWith('#lesi-')) { setOpenId(hash.slice(6)); pending.current = hash.slice(1); } }, [hash]);
+  useEffect(() => { if (hash.startsWith('#lesi-')) pending.current = hash.slice(1); }, [hash]);
   if (loading) return <PageLoader />;
   if (error || !data) return <ErrorState onRetry={reload}>{error?.message || 'Modul belum bisa dimuat.'}</ErrorState>;
   const setMode = (m) => setSp(m === 'spot' ? { mode: 'spot' } : {}, { replace: true });
-  const openLesi = (id) => { setOpenId(id); pending.current = `lesi-${id}`; setSp({}, { replace: true }); };
+  const openLesi = (id) => { pending.current = `lesi-${id}`; setSp({}, { replace: true }); };
   const tables = Object.keys(data).filter((k) => k.startsWith('pembedaTabel')).map((k) => data[k]).filter(Boolean);
   return (
     <div className="pa-praktikum">
       <header className="page-head">
-        <Link to="/catatan-pa/praktikum" className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua praktikum</Link>
+        <Link to={`${PA_BASE}/praktikum`} className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua praktikum</Link>
         <p className="eyebrow mt-3">{data.id.toUpperCase()}</p>
         <h1 className="page-title">{data.judul.replace(/^P\d:\s*/, '')}</h1>
         <div className="pa-depth mt-4"><Segmented items={[{ value: 'belajar', label: 'Pelajari lesi' }, { value: 'spot', label: 'Spot Test' }]} value={mode} onChange={setMode} label="Mode praktikum" /></div>
       </header>
       {mode === 'belajar' ? (
         <>
-          <MascotTip mascot="kori" mood="think" size={72}>Pelajari tiap lesi dulu: buka kartunya, lihat foto di tab Makroskopis dan Mikroskopis, lalu uji dirimu di <b>Spot Test</b>.</MascotTip>
+          <MascotTip mascot="kori" mood="think" size={72}>Semua lesi langsung terbuka di bawah. Ketuk tab <b>Makroskopis</b> atau <b>Mikroskopis</b> pada tiap lesi untuk melihat fotonya, lalu uji dirimu di <b>Spot Test</b>.</MascotTip>
           <section className="card p-5" aria-label="Pengantar"><Rich text={data.pengantar} /></section>
+          <nav className="pa-lesi-jump" aria-label="Lompat ke lesi">
+            <p className="label">Lompat ke lesi</p>
+            <ul>{data.lesi.map((l) => <li key={l.id}><a href={`#lesi-${l.id}`} className="chip pa-jump-chip" onClick={(e) => { e.preventDefault(); document.getElementById(`lesi-${l.id}`)?.scrollIntoView({ block: 'start', behavior: 'smooth' }); }}>{l.nama}</a></li>)}</ul>
+          </nav>
           <section aria-label="Daftar lesi" className="pa-lesi-list">
-            {data.lesi.map((l) => <Lesi key={l.id} lesi={l} open={openId === l.id} onToggle={() => setOpenId(openId === l.id ? '' : l.id)} />)}
+            {data.lesi.map((l) => <Lesi key={l.id} lesi={l} />)}
           </section>
           {tables.length > 0 && <section className="pa-parts" aria-label="Tabel pembeda">{tables.map((t, i) => <div key={i} className="card p-4"><DataTable t={t} /></div>)}</section>}
           {data.sumber && <details className="card-source"><summary className="cursor-pointer font-semibold">Sumber materi</summary><p className="mt-2"><Rich inlineOnly text={data.sumber} /></p></details>}

@@ -1,7 +1,7 @@
 // Latihan soal Catatan PA: filter bab/bagian, satu soal per layar, kunci + pembahasan, penanda salah, "review yang salah".
 // Memakai ulang OptionList, RichContent, dan kelas kartu soal MEDCOEL; jawaban tersimpan di progres akun FK UNAIR.
 import clsx from 'clsx';
-import { ArrowLeft, ArrowRight, CheckCircle2, ChevronLeft, ChevronRight, RotateCcw, XCircle } from 'lucide-react';
+import { ArrowLeft, ArrowRight, CheckCircle2, ChevronLeft, ChevronRight, ClipboardList, ListChecks, RotateCcw, Shuffle, XCircle } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
@@ -10,9 +10,10 @@ import { OptionList } from '@/components/QuestionView';
 import { EmptyState, ErrorState, PageLoader, ProgressBar, Segmented } from '@/components/ui';
 import { Figure } from './Blocks';
 import { useProgress, usePaIndex, useSoal } from './paApi';
-import { filterSoal, keyBadge, MODES, parseLink, statsOf, statusOf, toQuestion } from './paSoal';
+import { PA_BASE } from './paBase';
+import { boardPageOf, boardPages, filterSoal, groupStats, keyBadge, MODES, parseLink, statsOf, statusOf, toQuestion } from './paSoal';
 
-const refTo = (ref) => { const l = parseLink(ref); return l ? `/catatan-pa/bab/${l.bab}${l.bagian ? `#${l.bagian}` : ''}` : null; };
+const refTo = (ref) => { const l = parseLink(ref); return l ? `${PA_BASE}/bab/${l.bab}${l.bagian ? `#${l.bagian}` : ''}` : null; };
 
 function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
   const q = useMemo(() => toQuestion(raw), [raw]);
@@ -80,10 +81,90 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
   );
 }
 
+// ---- Layar awal: tawaran mengerjakan (semua soal, lanjutkan, ulangi yang salah, atau pilih bab) ----
+function Mulai({ index, groups, prog, onStart }) {
+  const stats = useMemo(() => groups.map((g) => ({ g, ...groupStats(g.soalIds, prog.data) })), [groups, prog.data]);
+  const total = stats.reduce((n, x) => n + x.total, 0);
+  const done = stats.reduce((n, x) => n + x.done, 0);
+  const wrong = stats.reduce((n, x) => n + x.wrong, 0);
+  const pending = total - done;
+  const starters = [
+    { key: 'semua', icon: ListChecks, title: 'Kerjakan semua soal', desc: `${total} soal dari semua bab, urut dari bab pertama.`, patch: { bab: 'semua' }, primary: true },
+    done > 0 && pending > 0 && { key: 'belum', icon: Shuffle, title: 'Lanjutkan yang belum', desc: `${pending} soal yang belum pernah kamu jawab.`, patch: { bab: 'semua', mode: 'belum' } },
+    wrong > 0 && { key: 'salah', icon: RotateCcw, title: 'Ulangi yang salah', desc: `${wrong} soal yang pernah kamu jawab salah.`, patch: { bab: 'semua', mode: 'salah' } },
+  ].filter(Boolean);
+  return (
+    <>
+      <MascotTip mascot="kila" mood="cheer" size={80}>Siap latihan? Kerjakan <b>semua soal</b> sekaligus, atau pilih <b>satu bab</b> yang sedang kamu pelajari.</MascotTip>
+      <section aria-label="Cara mengerjakan" className="pa-start-grid">
+        {starters.map((o) => {
+          const Icon = o.icon;
+          return (
+            <button key={o.key} type="button" className={clsx('card-link pa-start', o.primary && 'is-primary')} onClick={() => onStart(o.patch)}>
+              <span className="pa-start-ic" aria-hidden><Icon size={22} /></span>
+              <span className="min-w-0"><b className="card-title block">{o.title}</b><span className="meta block">{o.desc}</span></span>
+              <ArrowRight size={18} aria-hidden className="pa-start-go" />
+            </button>
+          );
+        })}
+      </section>
+      {total > 0 && <div><ProgressBar value={done} max={total} label={`${done} dari ${total} soal dikerjakan`} /><p className="meta mt-1.5">Dikerjakan {done}/{total}{done ? ` · benar ${done - wrong} · salah ${wrong}` : ''}</p></div>}
+      <section aria-labelledby="pa-pilih-bab">
+        <h2 id="pa-pilih-bab" className="section-title">Atau pilih bab</h2>
+        <ol className="pa-chap-grid mt-3">
+          {stats.map(({ g, total: n, done: d }) => (
+            <li key={g.id}>
+              <button type="button" disabled={!n} className="card-link pa-chap-card pa-pick" onClick={() => onStart({ bab: g.id })}>
+                <span className="pa-chap-no" aria-hidden>{g.id === 'farmakologi' ? 'Fk' : g.no}</span>
+                <span className="min-w-0 flex-1 text-left">
+                  <b className="card-title block">{g.title}</b>
+                  <span className="pa-chap-stats meta">{n} soal · {d} dikerjakan</span>
+                  <ProgressBar value={d} max={n || 1} className="mt-2 !h-1.5" label={`Progres ${g.title}`} />
+                </span>
+              </button>
+            </li>
+          ))}
+        </ol>
+      </section>
+    </>
+  );
+}
+
+// ---- Papan nomor: semua nomor bila ≤100 soal, selebihnya per halaman 50 nomor ----
+function Papan({ list, pos, status, onPick }) {
+  const { size, pages } = boardPages(list.length);
+  const [page, setPage] = useState(boardPageOf(pos, list.length));
+  useEffect(() => { setPage(boardPageOf(pos, list.length)); }, [pos, list.length]);
+  const from = page * size;
+  const slice = list.slice(from, from + size);
+  return (
+    <div className="card-quiet pa-board-wrap" role="group" aria-label="Papan nomor soal">
+      <div className="pa-board-head">
+        <b className="text-sm">Nomor soal</b>
+        <span className="pa-legend meta"><i className="is-benar" /> benar <i className="is-salah" /> salah <i /> belum</span>
+      </div>
+      <div className="pa-board">
+        {slice.map((q, k) => {
+          const i = from + k;
+          return <button key={q.id} type="button" className={clsx('pa-board-n', `is-${status(q)}`, i === pos && 'is-now')} aria-current={i === pos ? 'true' : undefined} onClick={() => onPick(i)} aria-label={`Soal ${i + 1}, ${status(q)}`}>{i + 1}</button>;
+        })}
+      </div>
+      {pages > 1 && (
+        <div className="pa-board-pager">
+          <button type="button" className="btn-ghost btn-sm" disabled={page === 0} onClick={() => setPage(page - 1)} aria-label="Halaman nomor sebelumnya"><ChevronLeft size={16} aria-hidden /></button>
+          <span className="pa-board-range" aria-live="polite">Nomor {from + 1}–{Math.min(from + size, list.length)} dari {list.length}</span>
+          <button type="button" className="btn-ghost btn-sm" disabled={page >= pages - 1} onClick={() => setPage(page + 1)} aria-label="Halaman nomor berikutnya"><ChevronRight size={16} aria-hidden /></button>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function Soal() {
   const [sp, setSp] = useSearchParams();
   const index = usePaIndex().data;
   const prog = useProgress();
+  const started = sp.get('mulai') === '1';
   const bab = sp.get('bab') || 'semua';
   const bagian = sp.get('bagian') || '';
   const mode = MODES.some((m) => m.value === sp.get('mode')) ? sp.get('mode') : 'semua';
@@ -91,9 +172,9 @@ export default function Soal() {
   const [board, setBoard] = useState(false);
   const [round, setRound] = useState(0);
 
-  const groups = useMemo(() => (index ? [...index.bab.map((b) => ({ id: b.id, title: b.judul, no: b.no, bagian: b.bagian })), ...(index.farmakologi ? [{ id: 'farmakologi', title: 'Farmakologi', no: 25, bagian: [] }] : [])] : []), [index]);
+  const groups = useMemo(() => (index ? [...index.bab.map((b) => ({ id: b.id, title: b.judul, no: b.no, bagian: b.bagian, soalIds: b.soalIds || [] })), ...(index.farmakologi ? [{ id: 'farmakologi', title: 'Farmakologi', no: 25, bagian: [], soalIds: index.farmakologi.soalIds || [] }] : [])] : []), [index]);
   const ids = useMemo(() => (bab === 'semua' ? groups.map((g) => g.id) : [bab]), [bab, groups]);
-  const { loading, error, data } = useSoal(index ? ids : []);
+  const { loading, error, data } = useSoal(index && started ? ids : []);
   const all = useMemo(() => data.flatMap((d) => d.soal), [data]);
   const groupTitle = useMemo(() => Object.fromEntries(groups.map((g) => [g.id, g.title])), [groups]);
   const partTitle = useMemo(() => Object.fromEntries(groups.flatMap((g) => g.bagian.map((b) => [`${g.id}#${b.id}`, b.judul]))), [groups]);
@@ -107,7 +188,7 @@ export default function Soal() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [all, bagian, mode, bab, round],
   );
-  useEffect(() => { setPos(0); setBoard(false); }, [bab, bagian, mode, round]);
+  useEffect(() => { setPos(0); setBoard(false); }, [bab, bagian, mode, round, started]);
   const cur = byId[queue[Math.min(pos, queue.length - 1)]];
   const scope = useMemo(() => filterSoal(all, { bagian: bab === 'semua' ? '' : bagian }), [all, bab, bagian]);
   const scopeStats = statsOf(scope, prog.data);
@@ -119,11 +200,19 @@ export default function Soal() {
     const next = new URLSearchParams(sp);
     Object.entries(patch).forEach(([k, v]) => { if (v && v !== 'semua') next.set(k, v); else next.delete(k); });
     if ('bab' in patch) next.delete('bagian');
-    setSp(next, { replace: true });
+    setSp(next, { replace: false });
   };
+  const start = (patch) => {
+    const next = new URLSearchParams();
+    Object.entries(patch).forEach(([k, v]) => { if (v && v !== 'semua') next.set(k, v); });
+    next.set('mulai', '1');
+    setSp(next);
+  };
+  const back = () => setSp(new URLSearchParams());
   const go = (d) => setPos((p) => Math.max(0, Math.min(queue.length - 1, p + d)));
 
   useEffect(() => {
+    if (!started) return undefined;
     const onKey = (e) => {
       if (e.target.closest?.('input, select, textarea, [role=dialog]') || e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1);
@@ -131,35 +220,45 @@ export default function Soal() {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [queue.length]);
+  }, [queue.length, started]);
 
   if (!index) return <PageLoader />;
   const parts = bab === 'semua' ? [] : (groups.find((g) => g.id === bab)?.bagian || []);
   const modes = MODES.map((m) => ({ ...m, label: m.value === 'belum' ? `Belum (${pendingCount})` : m.value === 'salah' ? `Salah (${wrongCount})` : `Semua (${scope.length})` }));
+  const totalAll = index.bab.reduce((n, b) => n + b.jumlahSoal, 0) + (index.farmakologi?.jumlahSoal || 0);
+  const scopeName = bab === 'semua' ? 'Semua bab' : groupTitle[bab] || bab;
+  const posNow = Math.min(pos, queue.length - 1);
+
+  if (!started) {
+    return (
+      <div className="pa-soal-page">
+        <header className="page-head">
+          <Link to={PA_BASE} className="pa-back"><ArrowLeft size={16} aria-hidden /> Patologi Anatomi</Link>
+          <h1 className="page-title mt-2">Latihan soal</h1>
+          <p className="page-lead mt-2">{totalAll} soal dengan kunci dan pembahasan. Soal yang salah dicatat supaya mudah diulang.</p>
+        </header>
+        <Mulai index={index} groups={groups} prog={prog} onStart={start} />
+      </div>
+    );
+  }
 
   return (
     <div className="pa-soal-page">
       <header className="page-head">
-        <Link to="/catatan-pa" className="pa-back"><ArrowLeft size={16} aria-hidden /> Catatan Patologi Anatomi</Link>
+        <button type="button" className="pa-back" onClick={back}><ArrowLeft size={16} aria-hidden /> Ganti pilihan soal</button>
         <h1 className="page-title mt-2">Latihan soal</h1>
-        <p className="page-lead mt-2">{index.bab.reduce((n, b) => n + b.jumlahSoal, 0) + (index.farmakologi?.jumlahSoal || 0)} soal. Pilih bab dan bagian, jawab, lalu periksa kunci dan pembahasannya. Soal yang salah dicatat untuk kamu ulang.</p>
+        <p className="page-lead mt-2"><b>{scopeName}</b> · {scope.length} soal</p>
       </header>
 
       <section className="card pa-filter" aria-label="Pilih soal">
-        <div className="pa-filter-row">
-          <label className="pa-field"><span className="label">Bab</span>
-            <select className="input" value={bab} onChange={(e) => set({ bab: e.target.value })}>
-              <option value="semua">Semua bab ({index.bab.length + (index.farmakologi ? 1 : 0)} kelompok)</option>
-              {groups.map((g) => <option key={g.id} value={g.id}>{g.id === 'farmakologi' ? 'Farmakologi' : `${g.no}. ${g.title}`}</option>)}
-            </select>
-          </label>
+        {(parts.length > 0) && (
           <label className="pa-field"><span className="label">Bagian</span>
-            <select className="input" value={bagian} disabled={!parts.length} onChange={(e) => set({ bagian: e.target.value })}>
-              <option value="">{parts.length ? 'Semua bagian' : bab === 'semua' ? 'Pilih satu bab dulu' : 'Tidak ada bagian'}</option>
+            <select className="input" value={bagian} onChange={(e) => set({ bagian: e.target.value })}>
+              <option value="">Semua bagian</option>
               {parts.map((b) => <option key={b.id} value={b.id}>{b.judul} ({b.soal} soal)</option>)}
             </select>
           </label>
-        </div>
+        )}
         <div>
           <p className="label">Tampilkan</p>
           <Segmented items={modes} value={mode} onChange={(v) => set({ mode: v })} label="Filter status soal" />
@@ -176,27 +275,26 @@ export default function Soal() {
       {error && <ErrorState onRetry={() => setRound((r) => r + 1)}>{error.message}</ErrorState>}
       {loading && <PageLoader />}
       {!loading && !error && !queue.length && (
-        <EmptyState title={mode === 'salah' ? 'Tidak ada soal yang salah' : mode === 'belum' ? 'Semua soal di sini sudah kamu kerjakan' : 'Belum ada soal'} action={mode !== 'semua' ? <button type="button" className="btn-secondary" onClick={() => set({ mode: 'semua' })}>Lihat semua soal</button> : null}>
+        <EmptyState title={mode === 'salah' ? 'Tidak ada soal yang salah' : mode === 'belum' ? 'Semua soal di sini sudah kamu kerjakan' : 'Belum ada soal'} action={mode !== 'semua' ? <button type="button" className="btn-secondary" onClick={() => set({ mode: 'semua' })}>Lihat semua soal</button> : <button type="button" className="btn-secondary" onClick={back}>Pilih bab lain</button>}>
           {mode === 'salah' ? 'Bagus. Soal yang kamu jawab salah akan muncul di sini untuk diulang.' : mode === 'belum' ? 'Coba ulang yang salah, atau pilih bab lain.' : 'Pilih bab atau bagian lain.'}
         </EmptyState>
       )}
 
       {!loading && !error && cur && (
-        <>
-          <div className="pa-soal-nav" aria-label="Navigasi soal">
-            <button type="button" className="btn-secondary" onClick={() => go(-1)} disabled={pos === 0} aria-label="Soal sebelumnya"><ChevronLeft size={18} aria-hidden /> Sebelumnya</button>
-            <button type="button" className="btn-ghost pa-soal-count" aria-expanded={board} onClick={() => setBoard((b) => !b)}>{Math.min(pos, queue.length - 1) + 1} / {queue.length}</button>
-            <button type="button" className="btn-secondary" onClick={() => go(1)} disabled={pos >= queue.length - 1} aria-label="Soal berikutnya">Berikutnya <ChevronRight size={18} aria-hidden /></button>
-          </div>
-          {board && (
-            <div className="card-quiet pa-board" role="group" aria-label="Papan nomor soal">
-              {queueList.map((q, i) => (
-                <button key={q.id} type="button" className={clsx('pa-board-n', `is-${statusOf(q, prog.data)}`, i === pos && 'is-now')} onClick={() => { setPos(i); setBoard(false); }} aria-label={`Soal ${i + 1}, ${statusOf(q, prog.data)}`}>{i + 1}</button>
-              ))}
+        <div className="pa-soal-layout">
+          <div className="pa-soal-main">
+            <div className="pa-soal-nav" aria-label="Navigasi soal">
+              <button type="button" className="btn-secondary" onClick={() => go(-1)} disabled={pos === 0} aria-label="Soal sebelumnya"><ChevronLeft size={18} aria-hidden /> Sebelumnya</button>
+              <button type="button" className="btn-ghost pa-soal-count" aria-expanded={board} onClick={() => setBoard((b) => !b)}><ClipboardList size={16} aria-hidden /> {posNow + 1} / {queue.length}</button>
+              <button type="button" className="btn-secondary" onClick={() => go(1)} disabled={pos >= queue.length - 1} aria-label="Soal berikutnya">Berikutnya <ChevronRight size={18} aria-hidden /></button>
             </div>
-          )}
-          <SoalCard key={cur.id} raw={cur} pos={Math.min(pos, queue.length - 1)} total={queue.length} groupTitle={bab === 'semua' ? groupTitle[cur.bab] : ''} partTitle={cur.subtopik ? partTitle[`${cur.bab}#${cur.subtopik}`] : ''} prog={prog} />
-        </>
+            <div className={clsx('pa-board-slot is-mobile', board && 'is-open')}>{board && <Papan list={queueList} pos={posNow} status={(q) => statusOf(q, prog.data)} onPick={(i) => { setPos(i); setBoard(false); }} />}</div>
+            <SoalCard key={cur.id} raw={cur} pos={posNow} total={queue.length} groupTitle={bab === 'semua' ? groupTitle[cur.bab] : ''} partTitle={cur.subtopik ? partTitle[`${cur.bab}#${cur.subtopik}`] : ''} prog={prog} />
+          </div>
+          <aside className="pa-soal-side" aria-label="Papan nomor">
+            <Papan list={queueList} pos={posNow} status={(q) => statusOf(q, prog.data)} onPick={setPos} />
+          </aside>
+        </div>
       )}
     </div>
   );

@@ -1,9 +1,12 @@
 // Titik masuk fitur (dimuat lazy dari App.jsx): gerbang akses, tema, progres, dan rute dalam.
 import { Lock } from 'lucide-react';
-import { Link, Navigate, Route, Routes } from 'react-router-dom';
+import { ChevronRight } from 'lucide-react';
+import { Link, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { EmptyState, ErrorState, PageLoader } from '@/components/ui';
 import '@/styles/cards.css';
 import '@/styles/catatan-pa.css';
+import Hub from './Hub';
+import { HUB, PA_BASE } from './paBase';
 import ChapterPage from './ChapterPage';
 import Home from './Home';
 import Cari from './Cari';
@@ -12,13 +15,15 @@ import { PraktikumList, PraktikumModul } from './Praktikum';
 import Soal from './Soal';
 import { ProgressProvider, useAccess } from './paApi';
 
-function Shell() {
+function PaShell() {
   return (
     <ProgressProvider>
       <div className="pa-root">
-        <div className="pa-bar">
-          <Link to="/catatan-pa" className="pa-bar-t">Catatan Patologi Anatomi</Link>
-        </div>
+        <nav className="pa-bar" aria-label="Lokasi">
+          <Link to={HUB} className="pa-bar-l">Akses eksklusif</Link>
+          <ChevronRight size={14} aria-hidden className="pa-bar-sep" />
+          <Link to={PA_BASE} className="pa-bar-t">Patologi Anatomi</Link>
+        </nav>
         <Routes>
           <Route index element={<Home />} />
           <Route path="bab/:id" element={<ChapterPage />} />
@@ -28,10 +33,27 @@ function Shell() {
           <Route path="praktikum" element={<PraktikumList />} />
           <Route path="praktikum/:n" element={<PraktikumModul />} />
           <Route path="cari" element={<Cari />} />
-          <Route path="*" element={<Navigate to="/catatan-pa" replace />} />
+          <Route path="*" element={<Navigate to={PA_BASE} replace />} />
         </Routes>
       </div>
     </ProgressProvider>
+  );
+}
+
+// Alamat lama (sebelum ada dua mata kuliah) diteruskan ke Patologi Anatomi supaya tautan tersimpan tetap hidup.
+function Legacy() {
+  const { pathname, search, hash } = useLocation();
+  return <Navigate to={`${PA_BASE}${pathname.slice(HUB.length)}${search}${hash}`} replace />;
+}
+
+function Shell() {
+  return (
+    <Routes>
+      <Route index element={<ProgressProvider><div className="pa-root"><Hub /></div></ProgressProvider>} />
+      <Route path="patologi-anatomi/*" element={<PaShell />} />
+      {['bab/*', 'soal', 'flashcard/*', 'praktikum/*', 'cari'].map((p) => <Route key={p} path={p} element={<Legacy />} />)}
+      <Route path="*" element={<Navigate to={HUB} replace />} />
+    </Routes>
   );
 }
 
