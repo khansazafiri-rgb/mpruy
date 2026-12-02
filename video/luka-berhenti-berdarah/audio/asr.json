@@ -1,0 +1,1133 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.88,
+  "text": "Jari tergores. Daraht keluar, lalu berhenti.",
+  "words": [
+   {
+    "w": "Jari",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": "tergores.",
+    "s": 0.24,
+    "e": 0.66
+   },
+   {
+    "w": "Daraht",
+    "s": 1.3,
+    "e": 1.64
+   },
+   {
+    "w": "keluar,",
+    "s": 1.64,
+    "e": 1.88
+   },
+   {
+    "w": "lalu",
+    "s": 2.4,
+    "e": 2.64
+   },
+   {
+    "w": "berhenti.",
+    "s": 2.64,
+    "e": 2.88
+   }
+  ]
+ },
+ {
+  "start": 4.12,
+  "end": 6.32,
+  "text": "Apa yang mencegah tubuh terus kehilangan darah?",
+  "words": [
+   {
+    "w": "Apa",
+    "s": 4.12,
+    "e": 4.32
+   },
+   {
+    "w": "yang",
+    "s": 4.32,
+    "e": 4.48
+   },
+   {
+    "w": "mencegah",
+    "s": 4.48,
+    "e": 4.98
+   },
+   {
+    "w": "tubuh",
+    "s": 4.98,
+    "e": 5.3
+   },
+   {
+    "w": "terus",
+    "s": 5.3,
+    "e": 5.54
+   },
+   {
+    "w": "kehilangan",
+    "s": 5.54,
+    "e": 5.98
+   },
+   {
+    "w": "darah?",
+    "s": 5.98,
+    "e": 6.32
+   }
+  ]
+ },
+ {
+  "start": 7.74,
+  "end": 13.86,
+  "text": "Saat pembulu masih utuh, lapisan dalamnya membantu menjaga darah tetap mengalir tanpa membentuk bekuan sembarangan.",
+  "words": [
+   {
+    "w": "Saat",
+    "s": 7.74,
+    "e": 8.3
+   },
+   {
+    "w": "pembulu",
+    "s": 8.3,
+    "e": 8.54
+   },
+   {
+    "w": "masih",
+    "s": 8.54,
+    "e": 8.76
+   },
+   {
+    "w": "utuh,",
+    "s": 8.76,
+    "e": 9.16
+   },
+   {
+    "w": "lapisan",
+    "s": 9.5,
+    "e": 9.78
+   },
+   {
+    "w": "dalamnya",
+    "s": 9.78,
+    "e": 10.22
+   },
+   {
+    "w": "membantu",
+    "s": 10.22,
+    "e": 10.6
+   },
+   {
+    "w": "menjaga",
+    "s": 10.6,
+    "e": 10.96
+   },
+   {
+    "w": "darah",
+    "s": 10.96,
+    "e": 11.42
+   },
+   {
+    "w": "tetap",
+    "s": 11.42,
+    "e": 11.76
+   },
+   {
+    "w": "mengalir",
+    "s": 11.76,
+    "e": 12.2
+   },
+   {
+    "w": "tanpa",
+    "s": 12.2,
+    "e": 12.58
+   },
+   {
+    "w": "membentuk",
+    "s": 12.58,
+    "e": 13.0
+   },
+   {
+    "w": "bekuan",
+    "s": 13.0,
+    "e": 13.38
+   },
+   {
+    "w": "sembarangan.",
+    "s": 13.38,
+    "e": 13.86
+   }
+  ]
+ },
+ {
+  "start": 14.56,
+  "end": 17.58,
+  "text": "Ketika dinding pembulu terluka, jaringan di bawah lapisan itu terbuka.",
+  "words": [
+   {
+    "w": "Ketika",
+    "s": 14.56,
+    "e": 15.0
+   },
+   {
+    "w": "dinding",
+    "s": 15.0,
+    "e": 15.16
+   },
+   {
+    "w": "pembulu",
+    "s": 15.16,
+    "e": 15.46
+   },
+   {
+    "w": "terluka,",
+    "s": 15.46,
+    "e": 15.84
+   },
+   {
+    "w": "jaringan",
+    "s": 16.32,
+    "e": 16.6
+   },
+   {
+    "w": "di",
+    "s": 16.6,
+    "e": 16.7
+   },
+   {
+    "w": "bawah",
+    "s": 16.7,
+    "e": 16.82
+   },
+   {
+    "w": "lapisan",
+    "s": 16.82,
+    "e": 17.06
+   },
+   {
+    "w": "itu",
+    "s": 17.06,
+    "e": 17.24
+   },
+   {
+    "w": "terbuka.",
+    "s": 17.24,
+    "e": 17.58
+   }
+  ]
+ },
+ {
+  "start": 18.46,
+  "end": 21.42,
+  "text": "Pembulu segera menyempit sehingga aliran yang keluar berkurang.",
+  "words": [
+   {
+    "w": "Pembulu",
+    "s": 18.46,
+    "e": 18.94
+   },
+   {
+    "w": "segera",
+    "s": 18.94,
+    "e": 19.38
+   },
+   {
+    "w": "menyempit",
+    "s": 19.38,
+    "e": 19.84
+   },
+   {
+    "w": "sehingga",
+    "s": 19.84,
+    "e": 20.28
+   },
+   {
+    "w": "aliran",
+    "s": 20.28,
+    "e": 20.52
+   },
+   {
+    "w": "yang",
+    "s": 20.52,
+    "e": 20.68
+   },
+   {
+    "w": "keluar",
+    "s": 20.68,
+    "e": 20.94
+   },
+   {
+    "w": "berkurang.",
+    "s": 20.94,
+    "e": 21.42
+   }
+  ]
+ },
+ {
+  "start": 22.34,
+  "end": 24.1,
+  "text": "Tabarikutnya adalah hemostasis primer.",
+  "words": [
+   {
+    "w": "Tabarikutnya",
+    "s": 22.34,
+    "e": 23.06
+   },
+   {
+    "w": "adalah",
+    "s": 23.06,
+    "e": 23.32
+   },
+   {
+    "w": "hemostasis",
+    "s": 23.32,
+    "e": 23.78
+   },
+   {
+    "w": "primer.",
+    "s": 23.78,
+    "e": 24.1
+   }
+  ]
+ },
+ {
+  "start": 24.74,
+  "end": 28.54,
+  "text": "Faktor phone wille brand membantu trombosit menempel pada area pembulu yang cedera.",
+  "words": [
+   {
+    "w": "Faktor",
+    "s": 24.74,
+    "e": 25.2
+   },
+   {
+    "w": "phone",
+    "s": 25.2,
+    "e": 25.46
+   },
+   {
+    "w": "wille",
+    "s": 25.46,
+    "e": 25.7
+   },
+   {
+    "w": "brand",
+    "s": 25.7,
+    "e": 25.88
+   },
+   {
+    "w": "membantu",
+    "s": 25.88,
+    "e": 26.28
+   },
+   {
+    "w": "trombosit",
+    "s": 26.28,
+    "e": 26.7
+   },
+   {
+    "w": "menempel",
+    "s": 26.7,
+    "e": 27.26
+   },
+   {
+    "w": "pada",
+    "s": 27.26,
+    "e": 27.48
+   },
+   {
+    "w": "area",
+    "s": 27.48,
+    "e": 27.72
+   },
+   {
+    "w": "pembulu",
+    "s": 27.72,
+    "e": 28.04
+   },
+   {
+    "w": "yang",
+    "s": 28.04,
+    "e": 28.22
+   },
+   {
+    "w": "cedera.",
+    "s": 28.22,
+    "e": 28.54
+   }
+  ]
+ },
+ {
+  "start": 28.54,
+  "end": 32.5,
+  "text": "trombosit berubah bentuk, aktif, dan merekrut trombosit lain.",
+  "words": [
+   {
+    "w": "trombosit",
+    "s": 28.54,
+    "e": 29.66
+   },
+   {
+    "w": "berubah",
+    "s": 29.66,
+    "e": 29.96
+   },
+   {
+    "w": "bentuk,",
+    "s": 29.96,
+    "e": 30.34
+   },
+   {
+    "w": "aktif,",
+    "s": 30.56,
+    "e": 31.16
+   },
+   {
+    "w": "dan",
+    "s": 31.28,
+    "e": 31.46
+   },
+   {
+    "w": "merekrut",
+    "s": 31.46,
+    "e": 31.9
+   },
+   {
+    "w": "trombosit",
+    "s": 31.9,
+    "e": 32.3
+   },
+   {
+    "w": "lain.",
+    "s": 32.3,
+    "e": 32.5
+   }
+  ]
+ },
+ {
+  "start": 33.02,
+  "end": 35.28,
+  "text": "Mereka saling berikatan membentuk sumbatan awal.",
+  "words": [
+   {
+    "w": "Mereka",
+    "s": 33.02,
+    "e": 33.42
+   },
+   {
+    "w": "saling",
+    "s": 33.42,
+    "e": 33.6
+   },
+   {
+    "w": "berikatan",
+    "s": 33.6,
+    "e": 34.02
+   },
+   {
+    "w": "membentuk",
+    "s": 34.02,
+    "e": 34.62
+   },
+   {
+    "w": "sumbatan",
+    "s": 34.62,
+    "e": 34.96
+   },
+   {
+    "w": "awal.",
+    "s": 34.96,
+    "e": 35.28
+   }
+  ]
+ },
+ {
+  "start": 35.8,
+  "end": 38.38,
+  "text": "Sumbatan ini cepat terbentuk, tapi belum cukup kuat.",
+  "words": [
+   {
+    "w": "Sumbatan",
+    "s": 35.8,
+    "e": 36.26
+   },
+   {
+    "w": "ini",
+    "s": 36.26,
+    "e": 36.4
+   },
+   {
+    "w": "cepat",
+    "s": 36.4,
+    "e": 36.72
+   },
+   {
+    "w": "terbentuk,",
+    "s": 36.72,
+    "e": 37.22
+   },
+   {
+    "w": "tapi",
+    "s": 37.42,
+    "e": 37.64
+   },
+   {
+    "w": "belum",
+    "s": 37.64,
+    "e": 37.84
+   },
+   {
+    "w": "cukup",
+    "s": 37.84,
+    "e": 38.1
+   },
+   {
+    "w": "kuat.",
+    "s": 38.1,
+    "e": 38.38
+   }
+  ]
+ },
+ {
+  "start": 38.98,
+  "end": 41.06,
+  "text": "Lalu hemostasi sekundar memperkuatnya.",
+  "words": [
+   {
+    "w": "Lalu",
+    "s": 38.98,
+    "e": 39.36
+   },
+   {
+    "w": "hemostasi",
+    "s": 39.36,
+    "e": 39.84
+   },
+   {
+    "w": "sekundar",
+    "s": 39.84,
+    "e": 40.32
+   },
+   {
+    "w": "memperkuatnya.",
+    "s": 40.32,
+    "e": 41.06
+   }
+  ]
+ },
+ {
+  "start": 41.74,
+  "end": 43.76,
+  "text": "Rengkayan faktor pembekuan menghasilkan trombin.",
+  "words": [
+   {
+    "w": "Rengkayan",
+    "s": 41.74,
+    "e": 42.14
+   },
+   {
+    "w": "faktor",
+    "s": 42.14,
+    "e": 42.42
+   },
+   {
+    "w": "pembekuan",
+    "s": 42.42,
+    "e": 42.88
+   },
+   {
+    "w": "menghasilkan",
+    "s": 42.88,
+    "e": 43.36
+   },
+   {
+    "w": "trombin.",
+    "s": 43.36,
+    "e": 43.76
+   }
+  ]
+ },
+ {
+  "start": 44.32,
+  "end": 48.1,
+  "text": "Trombin mengubah vibrinogen yang larut dalam darah menjadi benang vibrin.",
+  "words": [
+   {
+    "w": "Trombin",
+    "s": 44.32,
+    "e": 45.0
+   },
+   {
+    "w": "mengubah",
+    "s": 45.0,
+    "e": 45.36
+   },
+   {
+    "w": "vibrinogen",
+    "s": 45.36,
+    "e": 45.88
+   },
+   {
+    "w": "yang",
+    "s": 45.88,
+    "e": 46.1
+   },
+   {
+    "w": "larut",
+    "s": 46.1,
+    "e": 46.38
+   },
+   {
+    "w": "dalam",
+    "s": 46.38,
+    "e": 46.6
+   },
+   {
+    "w": "darah",
+    "s": 46.6,
+    "e": 46.98
+   },
+   {
+    "w": "menjadi",
+    "s": 46.98,
+    "e": 47.36
+   },
+   {
+    "w": "benang",
+    "s": 47.36,
+    "e": 47.72
+   },
+   {
+    "w": "vibrin.",
+    "s": 47.72,
+    "e": 48.1
+   }
+  ]
+ },
+ {
+  "start": 48.62,
+  "end": 51.66,
+  "text": "Vibrin membentuk jaring yang menstabilkan sumbatan trombosit",
+  "words": [
+   {
+    "w": "Vibrin",
+    "s": 48.62,
+    "e": 49.18
+   },
+   {
+    "w": "membentuk",
+    "s": 49.18,
+    "e": 49.56
+   },
+   {
+    "w": "jaring",
+    "s": 49.56,
+    "e": 49.9
+   },
+   {
+    "w": "yang",
+    "s": 49.9,
+    "e": 50.12
+   },
+   {
+    "w": "menstabilkan",
+    "s": 50.12,
+    "e": 50.74
+   },
+   {
+    "w": "sumbatan",
+    "s": 50.74,
+    "e": 51.12
+   },
+   {
+    "w": "trombosit",
+    "s": 51.12,
+    "e": 51.66
+   }
+  ]
+ },
+ {
+  "start": 51.66,
+  "end": 53.54,
+  "text": "dan menahan sel darah di lokasi luka.",
+  "words": [
+   {
+    "w": "dan",
+    "s": 51.66,
+    "e": 52.06
+   },
+   {
+    "w": "menahan",
+    "s": 52.06,
+    "e": 52.42
+   },
+   {
+    "w": "sel",
+    "s": 52.42,
+    "e": 52.66
+   },
+   {
+    "w": "darah",
+    "s": 52.66,
+    "e": 52.94
+   },
+   {
+    "w": "di",
+    "s": 52.94,
+    "e": 53.04
+   },
+   {
+    "w": "lokasi",
+    "s": 53.04,
+    "e": 53.3
+   },
+   {
+    "w": "luka.",
+    "s": 53.3,
+    "e": 53.54
+   }
+  ]
+ },
+ {
+  "start": 54.52,
+  "end": 58.84,
+  "text": "Setelah pembulu diperbaiki, tubuh tidak membiarkan bekuan itu menetap selamanya.",
+  "words": [
+   {
+    "w": "Setelah",
+    "s": 54.52,
+    "e": 55.24
+   },
+   {
+    "w": "pembulu",
+    "s": 55.24,
+    "e": 55.54
+   },
+   {
+    "w": "diperbaiki,",
+    "s": 55.54,
+    "e": 56.04
+   },
+   {
+    "w": "tubuh",
+    "s": 56.54,
+    "e": 56.72
+   },
+   {
+    "w": "tidak",
+    "s": 56.72,
+    "e": 57.02
+   },
+   {
+    "w": "membiarkan",
+    "s": 57.02,
+    "e": 57.5
+   },
+   {
+    "w": "bekuan",
+    "s": 57.5,
+    "e": 57.92
+   },
+   {
+    "w": "itu",
+    "s": 57.92,
+    "e": 58.06
+   },
+   {
+    "w": "menetap",
+    "s": 58.06,
+    "e": 58.36
+   },
+   {
+    "w": "selamanya.",
+    "s": 58.36,
+    "e": 58.84
+   }
+  ]
+ },
+ {
+  "start": 59.42,
+  "end": 62.82,
+  "text": "Sistem fibrinolisis membantu mengurai fibrin yang sudah tidak diperlukan.",
+  "words": [
+   {
+    "w": "Sistem",
+    "s": 59.42,
+    "e": 59.78
+   },
+   {
+    "w": "fibrinolisis",
+    "s": 59.78,
+    "e": 60.44
+   },
+   {
+    "w": "membantu",
+    "s": 60.44,
+    "e": 61.04
+   },
+   {
+    "w": "mengurai",
+    "s": 61.04,
+    "e": 61.4
+   },
+   {
+    "w": "fibrin",
+    "s": 61.4,
+    "e": 61.9
+   },
+   {
+    "w": "yang",
+    "s": 61.9,
+    "e": 62.04
+   },
+   {
+    "w": "sudah",
+    "s": 62.04,
+    "e": 62.22
+   },
+   {
+    "w": "tidak",
+    "s": 62.22,
+    "e": 62.4
+   },
+   {
+    "w": "diperlukan.",
+    "s": 62.4,
+    "e": 62.82
+   }
+  ]
+ },
+ {
+  "start": 63.96000000000001,
+  "end": 66.9,
+  "text": "Mekanisme ini juga menjelaskan pola gangguan perdaraan.",
+  "words": [
+   {
+    "w": "Mekanisme",
+    "s": 63.96000000000001,
+    "e": 64.68
+   },
+   {
+    "w": "ini",
+    "s": 64.68,
+    "e": 64.86
+   },
+   {
+    "w": "juga",
+    "s": 64.86,
+    "e": 65.08
+   },
+   {
+    "w": "menjelaskan",
+    "s": 65.08,
+    "e": 65.74
+   },
+   {
+    "w": "pola",
+    "s": 65.74,
+    "e": 66.0
+   },
+   {
+    "w": "gangguan",
+    "s": 66.0,
+    "e": 66.32
+   },
+   {
+    "w": "perdaraan.",
+    "s": 66.32,
+    "e": 66.9
+   }
+  ]
+ },
+ {
+  "start": 67.42,
+  "end": 70.1,
+  "text": "Jika terhombosit bermasalah, sumbatan awal sulit terbentuk,",
+  "words": [
+   {
+    "w": "Jika",
+    "s": 67.42,
+    "e": 67.72
+   },
+   {
+    "w": "terhombosit",
+    "s": 67.72,
+    "e": 68.08
+   },
+   {
+    "w": "bermasalah,",
+    "s": 68.08,
+    "e": 68.62
+   },
+   {
+    "w": "sumbatan",
+    "s": 68.92,
+    "e": 69.22
+   },
+   {
+    "w": "awal",
+    "s": 69.22,
+    "e": 69.4
+   },
+   {
+    "w": "sulit",
+    "s": 69.4,
+    "e": 69.68
+   },
+   {
+    "w": "terbentuk,",
+    "s": 69.68,
+    "e": 70.1
+   }
+  ]
+ },
+ {
+  "start": 70.36,
+  "end": 73.48,
+  "text": "dan perdaraan dari kulit atau selaput lendir lebih mudah terjadi.",
+  "words": [
+   {
+    "w": "dan",
+    "s": 70.36,
+    "e": 70.6
+   },
+   {
+    "w": "perdaraan",
+    "s": 70.6,
+    "e": 71.1
+   },
+   {
+    "w": "dari",
+    "s": 71.1,
+    "e": 71.2
+   },
+   {
+    "w": "kulit",
+    "s": 71.2,
+    "e": 71.64
+   },
+   {
+    "w": "atau",
+    "s": 71.64,
+    "e": 71.86
+   },
+   {
+    "w": "selaput",
+    "s": 71.86,
+    "e": 72.22
+   },
+   {
+    "w": "lendir",
+    "s": 72.22,
+    "e": 72.54
+   },
+   {
+    "w": "lebih",
+    "s": 72.54,
+    "e": 72.74
+   },
+   {
+    "w": "mudah",
+    "s": 72.74,
+    "e": 73.12
+   },
+   {
+    "w": "terjadi.",
+    "s": 73.12,
+    "e": 73.48
+   }
+  ]
+ },
+ {
+  "start": 74.12,
+  "end": 77.2,
+  "text": "Jika faktor pembekuan bermasalah, penguatan fibrin terganggu,",
+  "words": [
+   {
+    "w": "Jika",
+    "s": 74.12,
+    "e": 74.48
+   },
+   {
+    "w": "faktor",
+    "s": 74.48,
+    "e": 74.72
+   },
+   {
+    "w": "pembekuan",
+    "s": 74.72,
+    "e": 75.1
+   },
+   {
+    "w": "bermasalah,",
+    "s": 75.1,
+    "e": 75.6
+   },
+   {
+    "w": "penguatan",
+    "s": 76.04,
+    "e": 76.36
+   },
+   {
+    "w": "fibrin",
+    "s": 76.36,
+    "e": 76.76
+   },
+   {
+    "w": "terganggu,",
+    "s": 76.76,
+    "e": 77.2
+   }
+  ]
+ },
+ {
+  "start": 77.46,
+  "end": 81.5,
+  "text": "sehingga perdaraan bisa berlangsung lebih lama atau muncul di jaringan yang lebih dalam.",
+  "words": [
+   {
+    "w": "sehingga",
+    "s": 77.46,
+    "e": 78.02
+   },
+   {
+    "w": "perdaraan",
+    "s": 78.02,
+    "e": 78.5
+   },
+   {
+    "w": "bisa",
+    "s": 78.5,
+    "e": 78.66
+   },
+   {
+    "w": "berlangsung",
+    "s": 78.66,
+    "e": 79.18
+   },
+   {
+    "w": "lebih",
+    "s": 79.18,
+    "e": 79.38
+   },
+   {
+    "w": "lama",
+    "s": 79.38,
+    "e": 79.68
+   },
+   {
+    "w": "atau",
+    "s": 79.68,
+    "e": 80.14
+   },
+   {
+    "w": "muncul",
+    "s": 80.14,
+    "e": 80.5
+   },
+   {
+    "w": "di",
+    "s": 80.5,
+    "e": 80.66
+   },
+   {
+    "w": "jaringan",
+    "s": 80.66,
+    "e": 81.0
+   },
+   {
+    "w": "yang",
+    "s": 81.0,
+    "e": 81.1
+   },
+   {
+    "w": "lebih",
+    "s": 81.1,
+    "e": 81.28
+   },
+   {
+    "w": "dalam.",
+    "s": 81.28,
+    "e": 81.5
+   }
+  ]
+ },
+ {
+  "start": 81.5,
+  "end": 87.82,
+  "text": "Sebaliknya, pembekuan yang terjadi di dalam pembuluh tanpa cedera yang semestinya dapat menjadi trombosis.",
+  "words": [
+   {
+    "w": "Sebaliknya,",
+    "s": 81.5,
+    "e": 82.86
+   },
+   {
+    "w": "pembekuan",
+    "s": 83.12,
+    "e": 83.72
+   },
+   {
+    "w": "yang",
+    "s": 83.72,
+    "e": 83.8
+   },
+   {
+    "w": "terjadi",
+    "s": 83.8,
+    "e": 84.22
+   },
+   {
+    "w": "di",
+    "s": 84.22,
+    "e": 84.36
+   },
+   {
+    "w": "dalam",
+    "s": 84.36,
+    "e": 84.52
+   },
+   {
+    "w": "pembuluh",
+    "s": 84.52,
+    "e": 85.0
+   },
+   {
+    "w": "tanpa",
+    "s": 85.0,
+    "e": 85.38
+   },
+   {
+    "w": "cedera",
+    "s": 85.38,
+    "e": 85.8
+   },
+   {
+    "w": "yang",
+    "s": 85.8,
+    "e": 85.96
+   },
+   {
+    "w": "semestinya",
+    "s": 85.96,
+    "e": 86.48
+   },
+   {
+    "w": "dapat",
+    "s": 86.48,
+    "e": 87.0
+   },
+   {
+    "w": "menjadi",
+    "s": 87.0,
+    "e": 87.36
+   },
+   {
+    "w": "trombosis.",
+    "s": 87.36,
+    "e": 87.82
+   }
+  ]
+ }
+]
