@@ -1,0 +1,1118 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.6,
+  "text": "Dari duduk langsung berdiri, lalu pandangan se saat berkunang-kunang, apa yang berubah dalam beberapa detik itu?",
+  "words": [
+   {
+    "w": "Dari",
+    "s": 0.0,
+    "e": 0.2
+   },
+   {
+    "w": "duduk",
+    "s": 0.2,
+    "e": 0.58
+   },
+   {
+    "w": "langsung",
+    "s": 0.58,
+    "e": 0.92
+   },
+   {
+    "w": "berdiri,",
+    "s": 0.92,
+    "e": 1.32
+   },
+   {
+    "w": "lalu",
+    "s": 1.66,
+    "e": 1.98
+   },
+   {
+    "w": "pandangan",
+    "s": 1.98,
+    "e": 2.38
+   },
+   {
+    "w": "se",
+    "s": 2.38,
+    "e": 2.56
+   },
+   {
+    "w": "saat",
+    "s": 2.56,
+    "e": 2.8
+   },
+   {
+    "w": "berkunang",
+    "s": 2.8,
+    "e": 3.14
+   },
+   {
+    "w": "-kunang,",
+    "s": 3.14,
+    "e": 3.48
+   },
+   {
+    "w": "apa",
+    "s": 3.8,
+    "e": 4.22
+   },
+   {
+    "w": "yang",
+    "s": 4.22,
+    "e": 4.38
+   },
+   {
+    "w": "berubah",
+    "s": 4.38,
+    "e": 4.68
+   },
+   {
+    "w": "dalam",
+    "s": 4.68,
+    "e": 4.82
+   },
+   {
+    "w": "beberapa",
+    "s": 4.82,
+    "e": 5.16
+   },
+   {
+    "w": "detik",
+    "s": 5.16,
+    "e": 5.4
+   },
+   {
+    "w": "itu?",
+    "s": 5.4,
+    "e": 5.6
+   }
+  ]
+ },
+ {
+  "start": 6.46,
+  "end": 10.42,
+  "text": "Saat duduk, darah masih dapat kembali ke jantung dengan relatif mudah.",
+  "words": [
+   {
+    "w": "Saat",
+    "s": 6.46,
+    "e": 7.14
+   },
+   {
+    "w": "duduk,",
+    "s": 7.14,
+    "e": 7.74
+   },
+   {
+    "w": "darah",
+    "s": 7.8,
+    "e": 8.18
+   },
+   {
+    "w": "masih",
+    "s": 8.18,
+    "e": 8.4
+   },
+   {
+    "w": "dapat",
+    "s": 8.4,
+    "e": 8.58
+   },
+   {
+    "w": "kembali",
+    "s": 8.58,
+    "e": 8.94
+   },
+   {
+    "w": "ke",
+    "s": 8.94,
+    "e": 9.06
+   },
+   {
+    "w": "jantung",
+    "s": 9.06,
+    "e": 9.38
+   },
+   {
+    "w": "dengan",
+    "s": 9.38,
+    "e": 9.58
+   },
+   {
+    "w": "relatif",
+    "s": 9.58,
+    "e": 10.0
+   },
+   {
+    "w": "mudah.",
+    "s": 10.0,
+    "e": 10.42
+   }
+  ]
+ },
+ {
+  "start": 10.96,
+  "end": 15.18,
+  "text": "Ketika kipa berdiri, gravitasi menggeser sebagian darah ketungkai dan perut.",
+  "words": [
+   {
+    "w": "Ketika",
+    "s": 10.96,
+    "e": 11.32
+   },
+   {
+    "w": "kipa",
+    "s": 11.32,
+    "e": 11.58
+   },
+   {
+    "w": "berdiri,",
+    "s": 11.58,
+    "e": 12.0
+   },
+   {
+    "w": "gravitasi",
+    "s": 12.56,
+    "e": 13.14
+   },
+   {
+    "w": "menggeser",
+    "s": 13.14,
+    "e": 13.7
+   },
+   {
+    "w": "sebagian",
+    "s": 13.7,
+    "e": 14.08
+   },
+   {
+    "w": "darah",
+    "s": 14.08,
+    "e": 14.32
+   },
+   {
+    "w": "ketungkai",
+    "s": 14.32,
+    "e": 14.74
+   },
+   {
+    "w": "dan",
+    "s": 14.74,
+    "e": 14.88
+   },
+   {
+    "w": "perut.",
+    "s": 14.88,
+    "e": 15.18
+   }
+  ]
+ },
+ {
+  "start": 15.62,
+  "end": 17.94,
+  "text": "Darah yang kembali melalui vena berkurang sementara.",
+  "words": [
+   {
+    "w": "Darah",
+    "s": 15.62,
+    "e": 15.92
+   },
+   {
+    "w": "yang",
+    "s": 15.92,
+    "e": 16.02
+   },
+   {
+    "w": "kembali",
+    "s": 16.02,
+    "e": 16.36
+   },
+   {
+    "w": "melalui",
+    "s": 16.36,
+    "e": 16.7
+   },
+   {
+    "w": "vena",
+    "s": 16.7,
+    "e": 17.04
+   },
+   {
+    "w": "berkurang",
+    "s": 17.04,
+    "e": 17.54
+   },
+   {
+    "w": "sementara.",
+    "s": 17.54,
+    "e": 17.94
+   }
+  ]
+ },
+ {
+  "start": 18.58,
+  "end": 23.18,
+  "text": "Bilik jantung terisi lebih sedikit, sehingga volume darah yang dipompat tiap dengut dapat turun.",
+  "words": [
+   {
+    "w": "Bilik",
+    "s": 18.58,
+    "e": 18.9
+   },
+   {
+    "w": "jantung",
+    "s": 18.9,
+    "e": 19.28
+   },
+   {
+    "w": "terisi",
+    "s": 19.28,
+    "e": 19.64
+   },
+   {
+    "w": "lebih",
+    "s": 19.64,
+    "e": 19.84
+   },
+   {
+    "w": "sedikit,",
+    "s": 19.84,
+    "e": 20.22
+   },
+   {
+    "w": "sehingga",
+    "s": 20.5,
+    "e": 21.1
+   },
+   {
+    "w": "volume",
+    "s": 21.1,
+    "e": 21.3
+   },
+   {
+    "w": "darah",
+    "s": 21.3,
+    "e": 21.68
+   },
+   {
+    "w": "yang",
+    "s": 21.68,
+    "e": 21.78
+   },
+   {
+    "w": "dipompat",
+    "s": 21.78,
+    "e": 22.22
+   },
+   {
+    "w": "tiap",
+    "s": 22.22,
+    "e": 22.36
+   },
+   {
+    "w": "dengut",
+    "s": 22.36,
+    "e": 22.64
+   },
+   {
+    "w": "dapat",
+    "s": 22.64,
+    "e": 22.82
+   },
+   {
+    "w": "turun.",
+    "s": 22.82,
+    "e": 23.18
+   }
+  ]
+ },
+ {
+  "start": 23.9,
+  "end": 25.72,
+  "text": "Tekanan darah pun bisa ikut turun se saat.",
+  "words": [
+   {
+    "w": "Tekanan",
+    "s": 23.9,
+    "e": 24.24
+   },
+   {
+    "w": "darah",
+    "s": 24.24,
+    "e": 24.52
+   },
+   {
+    "w": "pun",
+    "s": 24.52,
+    "e": 24.66
+   },
+   {
+    "w": "bisa",
+    "s": 24.66,
+    "e": 24.84
+   },
+   {
+    "w": "ikut",
+    "s": 24.84,
+    "e": 25.04
+   },
+   {
+    "w": "turun",
+    "s": 25.04,
+    "e": 25.3
+   },
+   {
+    "w": "se",
+    "s": 25.3,
+    "e": 25.4
+   },
+   {
+    "w": "saat.",
+    "s": 25.4,
+    "e": 25.72
+   }
+  ]
+ },
+ {
+  "start": 25.72,
+  "end": 34.4,
+  "text": "Jika aliran darah keotak menurun cukup besar sebelum tubuh menyesuaikan diri, muncul rasa melayang, pandangan menggelap atau berkunang-kunang.",
+  "words": [
+   {
+    "w": "Jika",
+    "s": 25.72,
+    "e": 27.04
+   },
+   {
+    "w": "aliran",
+    "s": 27.04,
+    "e": 27.3
+   },
+   {
+    "w": "darah",
+    "s": 27.3,
+    "e": 27.62
+   },
+   {
+    "w": "keotak",
+    "s": 27.62,
+    "e": 27.96
+   },
+   {
+    "w": "menurun",
+    "s": 27.96,
+    "e": 28.22
+   },
+   {
+    "w": "cukup",
+    "s": 28.22,
+    "e": 28.46
+   },
+   {
+    "w": "besar",
+    "s": 28.46,
+    "e": 28.84
+   },
+   {
+    "w": "sebelum",
+    "s": 28.84,
+    "e": 29.46
+   },
+   {
+    "w": "tubuh",
+    "s": 29.46,
+    "e": 29.7
+   },
+   {
+    "w": "menyesuaikan",
+    "s": 29.7,
+    "e": 30.12
+   },
+   {
+    "w": "diri,",
+    "s": 30.12,
+    "e": 30.78
+   },
+   {
+    "w": "muncul",
+    "s": 30.86,
+    "e": 31.2
+   },
+   {
+    "w": "rasa",
+    "s": 31.2,
+    "e": 31.44
+   },
+   {
+    "w": "melayang,",
+    "s": 31.44,
+    "e": 32.12
+   },
+   {
+    "w": "pandangan",
+    "s": 32.34,
+    "e": 32.74
+   },
+   {
+    "w": "menggelap",
+    "s": 32.74,
+    "e": 33.36
+   },
+   {
+    "w": "atau",
+    "s": 33.36,
+    "e": 33.72
+   },
+   {
+    "w": "berkunang",
+    "s": 33.72,
+    "e": 34.06
+   },
+   {
+    "w": "-kunang.",
+    "s": 34.06,
+    "e": 34.4
+   }
+  ]
+ },
+ {
+  "start": 35.16,
+  "end": 37.18,
+  "text": "Tubuh punya mekanisme kompensasi.",
+  "words": [
+   {
+    "w": "Tubuh",
+    "s": 35.16,
+    "e": 35.86
+   },
+   {
+    "w": "punya",
+    "s": 35.86,
+    "e": 36.1
+   },
+   {
+    "w": "mekanisme",
+    "s": 36.1,
+    "e": 36.56
+   },
+   {
+    "w": "kompensasi.",
+    "s": 36.56,
+    "e": 37.18
+   }
+  ]
+ },
+ {
+  "start": 37.78,
+  "end": 42.2,
+  "text": "Receptor regang di sinus karotis dan lengkung aorta mendeteksi penurunan tekanan.",
+  "words": [
+   {
+    "w": "Receptor",
+    "s": 37.78,
+    "e": 38.28
+   },
+   {
+    "w": "regang",
+    "s": 38.28,
+    "e": 38.62
+   },
+   {
+    "w": "di",
+    "s": 38.62,
+    "e": 38.78
+   },
+   {
+    "w": "sinus",
+    "s": 38.78,
+    "e": 38.96
+   },
+   {
+    "w": "karotis",
+    "s": 38.96,
+    "e": 39.48
+   },
+   {
+    "w": "dan",
+    "s": 39.48,
+    "e": 39.68
+   },
+   {
+    "w": "lengkung",
+    "s": 39.68,
+    "e": 39.98
+   },
+   {
+    "w": "aorta",
+    "s": 39.98,
+    "e": 40.34
+   },
+   {
+    "w": "mendeteksi",
+    "s": 40.34,
+    "e": 41.26
+   },
+   {
+    "w": "penurunan",
+    "s": 41.26,
+    "e": 41.74
+   },
+   {
+    "w": "tekanan.",
+    "s": 41.74,
+    "e": 42.2
+   }
+  ]
+ },
+ {
+  "start": 42.66,
+  "end": 45.52,
+  "text": "Sinyal diteruskan ke pusat pengatur sirkulasi di batang otak.",
+  "words": [
+   {
+    "w": "Sinyal",
+    "s": 42.66,
+    "e": 43.12
+   },
+   {
+    "w": "diteruskan",
+    "s": 43.12,
+    "e": 43.58
+   },
+   {
+    "w": "ke",
+    "s": 43.58,
+    "e": 43.74
+   },
+   {
+    "w": "pusat",
+    "s": 43.74,
+    "e": 44.04
+   },
+   {
+    "w": "pengatur",
+    "s": 44.04,
+    "e": 44.38
+   },
+   {
+    "w": "sirkulasi",
+    "s": 44.38,
+    "e": 44.86
+   },
+   {
+    "w": "di",
+    "s": 44.86,
+    "e": 45.02
+   },
+   {
+    "w": "batang",
+    "s": 45.02,
+    "e": 45.22
+   },
+   {
+    "w": "otak.",
+    "s": 45.22,
+    "e": 45.52
+   }
+  ]
+ },
+ {
+  "start": 46.22,
+  "end": 51.82,
+  "text": "Aktivitas sarap simpatik meningkat, dengut dan kekuatan pompa jantung naik, sementara pembulu darah menyempit.",
+  "words": [
+   {
+    "w": "Aktivitas",
+    "s": 46.22,
+    "e": 46.76
+   },
+   {
+    "w": "sarap",
+    "s": 46.76,
+    "e": 47.0
+   },
+   {
+    "w": "simpatik",
+    "s": 47.0,
+    "e": 47.42
+   },
+   {
+    "w": "meningkat,",
+    "s": 47.42,
+    "e": 47.78
+   },
+   {
+    "w": "dengut",
+    "s": 48.38,
+    "e": 48.7
+   },
+   {
+    "w": "dan",
+    "s": 48.7,
+    "e": 48.86
+   },
+   {
+    "w": "kekuatan",
+    "s": 48.86,
+    "e": 49.22
+   },
+   {
+    "w": "pompa",
+    "s": 49.22,
+    "e": 49.52
+   },
+   {
+    "w": "jantung",
+    "s": 49.52,
+    "e": 49.82
+   },
+   {
+    "w": "naik,",
+    "s": 49.82,
+    "e": 50.12
+   },
+   {
+    "w": "sementara",
+    "s": 50.48,
+    "e": 50.94
+   },
+   {
+    "w": "pembulu",
+    "s": 50.94,
+    "e": 51.2
+   },
+   {
+    "w": "darah",
+    "s": 51.2,
+    "e": 51.42
+   },
+   {
+    "w": "menyempit.",
+    "s": 51.42,
+    "e": 51.82
+   }
+  ]
+ },
+ {
+  "start": 51.82,
+  "end": 56.14,
+  "text": "Dengan begitu, tekanan dan aliran darah keotak biasanya kembali terjaga.",
+  "words": [
+   {
+    "w": "Dengan",
+    "s": 51.82,
+    "e": 52.64
+   },
+   {
+    "w": "begitu,",
+    "s": 52.64,
+    "e": 53.04
+   },
+   {
+    "w": "tekanan",
+    "s": 53.46,
+    "e": 53.94
+   },
+   {
+    "w": "dan",
+    "s": 53.94,
+    "e": 54.08
+   },
+   {
+    "w": "aliran",
+    "s": 54.08,
+    "e": 54.38
+   },
+   {
+    "w": "darah",
+    "s": 54.38,
+    "e": 54.66
+   },
+   {
+    "w": "keotak",
+    "s": 54.66,
+    "e": 55.08
+   },
+   {
+    "w": "biasanya",
+    "s": 55.08,
+    "e": 55.44
+   },
+   {
+    "w": "kembali",
+    "s": 55.44,
+    "e": 55.76
+   },
+   {
+    "w": "terjaga.",
+    "s": 55.76,
+    "e": 56.14
+   }
+  ]
+ },
+ {
+  "start": 56.9,
+  "end": 60.5,
+  "text": "Pada keadaan patologis, kompensasi ini bisa tidak mencukupi.",
+  "words": [
+   {
+    "w": "Pada",
+    "s": 56.9,
+    "e": 57.5
+   },
+   {
+    "w": "keadaan",
+    "s": 57.5,
+    "e": 57.82
+   },
+   {
+    "w": "patologis,",
+    "s": 57.82,
+    "e": 58.42
+   },
+   {
+    "w": "kompensasi",
+    "s": 58.84,
+    "e": 59.2
+   },
+   {
+    "w": "ini",
+    "s": 59.2,
+    "e": 59.44
+   },
+   {
+    "w": "bisa",
+    "s": 59.44,
+    "e": 59.72
+   },
+   {
+    "w": "tidak",
+    "s": 59.72,
+    "e": 59.9
+   },
+   {
+    "w": "mencukupi.",
+    "s": 59.9,
+    "e": 60.5
+   }
+  ]
+ },
+ {
+  "start": 60.86,
+  "end": 67.08,
+  "text": "Misalnya ketika volume cairan tubuh berkurang, ada pengaruh obat tertentu, atau sistem sarap autonom terganggu.",
+  "words": [
+   {
+    "w": "Misalnya",
+    "s": 60.86,
+    "e": 61.22
+   },
+   {
+    "w": "ketika",
+    "s": 61.22,
+    "e": 61.86
+   },
+   {
+    "w": "volume",
+    "s": 61.86,
+    "e": 62.08
+   },
+   {
+    "w": "cairan",
+    "s": 62.08,
+    "e": 62.52
+   },
+   {
+    "w": "tubuh",
+    "s": 62.52,
+    "e": 62.72
+   },
+   {
+    "w": "berkurang,",
+    "s": 62.72,
+    "e": 63.3
+   },
+   {
+    "w": "ada",
+    "s": 63.64,
+    "e": 63.9
+   },
+   {
+    "w": "pengaruh",
+    "s": 63.9,
+    "e": 64.28
+   },
+   {
+    "w": "obat",
+    "s": 64.28,
+    "e": 64.52
+   },
+   {
+    "w": "tertentu,",
+    "s": 64.52,
+    "e": 65.06
+   },
+   {
+    "w": "atau",
+    "s": 65.24,
+    "e": 65.48
+   },
+   {
+    "w": "sistem",
+    "s": 65.48,
+    "e": 65.88
+   },
+   {
+    "w": "sarap",
+    "s": 65.88,
+    "e": 66.24
+   },
+   {
+    "w": "autonom",
+    "s": 66.24,
+    "e": 66.62
+   },
+   {
+    "w": "terganggu.",
+    "s": 66.62,
+    "e": 67.08
+   }
+  ]
+ },
+ {
+  "start": 67.64,
+  "end": 69.52,
+  "text": "Tekanan darah dapat tetap rendah saat berdiri.",
+  "words": [
+   {
+    "w": "Tekanan",
+    "s": 67.64,
+    "e": 68.0
+   },
+   {
+    "w": "darah",
+    "s": 68.0,
+    "e": 68.28
+   },
+   {
+    "w": "dapat",
+    "s": 68.28,
+    "e": 68.46
+   },
+   {
+    "w": "tetap",
+    "s": 68.46,
+    "e": 68.76
+   },
+   {
+    "w": "rendah",
+    "s": 68.76,
+    "e": 68.98
+   },
+   {
+    "w": "saat",
+    "s": 68.98,
+    "e": 69.14
+   },
+   {
+    "w": "berdiri.",
+    "s": 69.14,
+    "e": 69.52
+   }
+  ]
+ },
+ {
+  "start": 70.0,
+  "end": 73.54,
+  "text": "Ini disebut hipotensi orthostatic bila memenuhi kriteria pemeriksaan.",
+  "words": [
+   {
+    "w": "Ini",
+    "s": 70.0,
+    "e": 70.22
+   },
+   {
+    "w": "disebut",
+    "s": 70.22,
+    "e": 70.58
+   },
+   {
+    "w": "hipotensi",
+    "s": 70.58,
+    "e": 71.18
+   },
+   {
+    "w": "orthostatic",
+    "s": 71.18,
+    "e": 71.76
+   },
+   {
+    "w": "bila",
+    "s": 71.76,
+    "e": 72.14
+   },
+   {
+    "w": "memenuhi",
+    "s": 72.14,
+    "e": 72.52
+   },
+   {
+    "w": "kriteria",
+    "s": 72.52,
+    "e": 72.94
+   },
+   {
+    "w": "pemeriksaan.",
+    "s": 72.94,
+    "e": 73.54
+   }
+  ]
+ },
+ {
+  "start": 74.24,
+  "end": 77.98,
+  "text": "Jadi rasa berkunang-kunang bukan semata-mata karena darah turun kekaki.",
+  "words": [
+   {
+    "w": "Jadi",
+    "s": 74.24,
+    "e": 74.7
+   },
+   {
+    "w": "rasa",
+    "s": 74.7,
+    "e": 74.96
+   },
+   {
+    "w": "berkunang",
+    "s": 74.96,
+    "e": 75.34
+   },
+   {
+    "w": "-kunang",
+    "s": 75.34,
+    "e": 75.68
+   },
+   {
+    "w": "bukan",
+    "s": 75.68,
+    "e": 76.0
+   },
+   {
+    "w": "semata",
+    "s": 76.0,
+    "e": 76.36
+   },
+   {
+    "w": "-mata",
+    "s": 76.36,
+    "e": 76.58
+   },
+   {
+    "w": "karena",
+    "s": 76.58,
+    "e": 76.88
+   },
+   {
+    "w": "darah",
+    "s": 76.88,
+    "e": 77.32
+   },
+   {
+    "w": "turun",
+    "s": 77.32,
+    "e": 77.56
+   },
+   {
+    "w": "kekaki.",
+    "s": 77.56,
+    "e": 77.98
+   }
+  ]
+ },
+ {
+  "start": 77.98,
+  "end": 84.32,
+  "text": "Gejalan yang muncul ketika perpindahan darah terjadi lebih cepat daripada kemampuan sirkulasi menjaga aliran kotak.",
+  "words": [
+   {
+    "w": "Gejalan",
+    "s": 77.98,
+    "e": 78.9
+   },
+   {
+    "w": "yang",
+    "s": 78.9,
+    "e": 78.98
+   },
+   {
+    "w": "muncul",
+    "s": 78.98,
+    "e": 79.28
+   },
+   {
+    "w": "ketika",
+    "s": 79.28,
+    "e": 79.68
+   },
+   {
+    "w": "perpindahan",
+    "s": 79.68,
+    "e": 80.18
+   },
+   {
+    "w": "darah",
+    "s": 80.18,
+    "e": 80.62
+   },
+   {
+    "w": "terjadi",
+    "s": 80.62,
+    "e": 81.06
+   },
+   {
+    "w": "lebih",
+    "s": 81.06,
+    "e": 81.26
+   },
+   {
+    "w": "cepat",
+    "s": 81.26,
+    "e": 81.7
+   },
+   {
+    "w": "daripada",
+    "s": 81.7,
+    "e": 82.1
+   },
+   {
+    "w": "kemampuan",
+    "s": 82.1,
+    "e": 82.54
+   },
+   {
+    "w": "sirkulasi",
+    "s": 82.54,
+    "e": 83.14
+   },
+   {
+    "w": "menjaga",
+    "s": 83.14,
+    "e": 83.62
+   },
+   {
+    "w": "aliran",
+    "s": 83.62,
+    "e": 83.88
+   },
+   {
+    "w": "kotak.",
+    "s": 83.88,
+    "e": 84.32
+   }
+  ]
+ }
+]
