@@ -79,7 +79,8 @@ export default function ChapterPage() {
   const base = S.base;
   const refTo = refToIn(base);
   const { id } = useParams();
-  const { hash } = useLocation();
+  const { hash, state } = useLocation();
+  const back = state && typeof state.kembali === 'string' && state.kembali.startsWith('/catatan-pa/') ? state : null;
   const { data, error, loading, reload } = usePaChapter(id);
   const idx = usePaIndex().data;
   const prog = useProgress();
@@ -116,6 +117,7 @@ export default function ChapterPage() {
 
   return (
     <article className="pa-chapter">
+      {back && <div className="pa-return"><Link to={back.kembali} className="btn-primary"><ArrowLeft size={18} aria-hidden /> {back.label || 'Kembali ke soal'}</Link></div>}
       <header className="pa-chap-head">
         <Link to={base} className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua bab</Link>
         <p className="eyebrow mt-3">Bab {bab.no}</p>

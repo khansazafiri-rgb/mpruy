@@ -48,9 +48,9 @@ export default function Hub() {
       <header className="page-head">
         <p className="eyebrow mb-3"><Lock size={12} className="mr-1 inline" aria-hidden />Akses eksklusif FK Universitas Airlangga</p>
         <h1 className="page-title">Pilih mata kuliah</h1>
-        <p className="page-lead mt-3">Catatan, latihan soal, dan flashcard yang hanya bisa dibuka mahasiswa FK Universitas Airlangga.</p>
+        
       </header>
-      <MascotTip mascot="kori" mood="wave" size={80}>Halo! Pilih mata kuliah yang mau kamu pelajari. Kemajuanmu tersimpan di akunmu.</MascotTip>
+      <MascotTip mascot="kori" mood="wave" size={80}>Mau belajar apa hari ini?</MascotTip>
       <div className="subject-wall pa-hub-wall">
         {SUBJECT_LIST.map((s) => <Tile key={s.mk} s={s} />)}
       </div>

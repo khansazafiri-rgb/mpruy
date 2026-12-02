@@ -3,11 +3,11 @@
 import clsx from 'clsx';
 import { ArrowLeft, ArrowRight, CheckCircle2, ChevronLeft, ChevronRight, ClipboardList, ListChecks, RotateCcw, Shuffle, XCircle } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
 import RichContent from '@/components/RichContent';
 import { OptionList } from '@/components/QuestionView';
-import { EmptyState, ErrorState, PageLoader, ProgressBar, Segmented } from '@/components/ui';
+import { EmptyState, ErrorState, Modal, PageLoader, ProgressBar, Segmented } from '@/components/ui';
 import { Figure } from './Blocks';
 import { useProgress, usePaIndex, useSoal, useSubject } from './paApi';
 import { boardPageOf, boardPages, filterSoal, groupStats, hasOptions, keyBadge, MODES, parseLink, qcNote, statsOf, statusOf, toQuestion } from './paSoal';
@@ -38,6 +38,8 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
   const [shown, setShown] = useState(false); // soal tanpa opsi: jawaban dibuka tanpa dicatat sebagai benar/salah
   const qc = qcNote(raw);
   const link = refTo(raw.tautanBagian);
+  const loc = useLocation();
+  const kembali = (() => { const p = new URLSearchParams(loc.search); p.set('soal', raw.id); return `${loc.pathname}?${p.toString()}`; })();
   const extra = raw.pembahasanPengguna && raw.pembahasanPengguna.trim() !== (raw.pembahasan.benar || '').trim() ? raw.pembahasanPengguna : '';
   return (
     <article className="card question-card pa-soal" aria-labelledby={`soal-${raw.id}`}>
@@ -69,8 +71,8 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
               </section>
               {qc && <QcNote qc={qc} />}
               <div className="pa-soal-actions">
-                {link && <Link to={link} className="btn-secondary btn-sm">Lihat bagian terkait <ArrowRight size={15} aria-hidden /></Link>}
-                <button type="button" className="btn-ghost btn-sm" onClick={() => setShown(false)}><RotateCcw size={15} aria-hidden /> Sembunyikan</button>
+                {link && <Link to={link} state={{ kembali, label: `Kembali ke soal ${pos + 1}` }} className="btn-secondary">Lihat bagian terkait <ArrowRight size={16} aria-hidden /></Link>}
+                <button type="button" className="btn-secondary" onClick={() => setShown(false)}><RotateCcw size={16} aria-hidden /> Sembunyikan</button>
               </div>
             </>
           )}
@@ -106,8 +108,8 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
             <p>{raw.sumberKunci}</p>
           </details>
           <div className="pa-soal-actions">
-            {link && <Link to={link} className="btn-secondary btn-sm">Lihat bagian terkait <ArrowRight size={15} aria-hidden /></Link>}
-            <button type="button" className="btn-ghost btn-sm" onClick={() => { setPick(''); prog.resetAnswer(raw.id); }}><RotateCcw size={15} aria-hidden /> Coba lagi</button>
+            {link && <Link to={link} state={{ kembali, label: `Kembali ke soal ${pos + 1}` }} className="btn-secondary">Lihat bagian terkait <ArrowRight size={16} aria-hidden /></Link>}
+            <button type="button" className="btn-secondary" onClick={() => { setPick(''); prog.resetAnswer(raw.id); }}><RotateCcw size={16} aria-hidden /> Kerjakan ulang</button>
           </div>
         </>
       )}
@@ -115,36 +117,35 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
   );
 }
 
-// ---- Layar awal: tawaran mengerjakan (semua soal, lanjutkan, ulangi yang salah, atau pilih bab) ----
-function Mulai({ groups, prog, onStart }) {
+// ---- Layar awal: pilihan singkat (semua soal, lanjutkan, ulangi yang salah, ulangi dari awal, atau pilih bab) ----
+function Mulai({ groups, prog, onStart, onResetAll }) {
   const stats = useMemo(() => groups.map((g) => ({ g, ...groupStats(g.soalIds, prog.data) })), [groups, prog.data]);
   const total = stats.reduce((n, x) => n + x.total, 0);
   const done = stats.reduce((n, x) => n + x.done, 0);
   const wrong = stats.reduce((n, x) => n + x.wrong, 0);
   const pending = total - done;
   const starters = [
-    { key: 'semua', icon: ListChecks, title: 'Kerjakan semua soal', desc: `${total} soal dari semua bab, urut dari bab pertama.`, patch: { bab: 'semua' }, primary: true },
-    done > 0 && pending > 0 && { key: 'belum', icon: Shuffle, title: 'Lanjutkan yang belum', desc: `${pending} soal yang belum pernah kamu jawab.`, patch: { bab: 'semua', mode: 'belum' } },
-    wrong > 0 && { key: 'salah', icon: RotateCcw, title: 'Ulangi yang salah', desc: `${wrong} soal yang pernah kamu jawab salah.`, patch: { bab: 'semua', mode: 'salah' } },
+    { key: 'semua', icon: ListChecks, title: 'Semua soal', meta: `${total} soal`, patch: { bab: 'semua' }, primary: true },
+    done > 0 && pending > 0 && { key: 'belum', icon: Shuffle, title: 'Lanjutkan', meta: `${pending} belum`, patch: { bab: 'semua', mode: 'belum' } },
+    wrong > 0 && { key: 'salah', icon: XCircle, title: 'Yang salah', meta: `${wrong} soal`, patch: { bab: 'semua', mode: 'salah' } },
+    done > 0 && { key: 'ulang', icon: RotateCcw, title: 'Ulangi dari awal', meta: `hapus ${done} jawaban`, reset: true },
   ].filter(Boolean);
   return (
     <>
-      <MascotTip mascot="kila" mood="cheer" size={80}>Siap latihan? Kerjakan <b>semua soal</b> sekaligus, atau pilih <b>satu bab</b> yang sedang kamu pelajari.</MascotTip>
-      <section aria-label="Cara mengerjakan" className="pa-start-grid">
+      <MascotTip mascot="kila" mood="cheer" size={72}>Mau latihan apa hari ini?</MascotTip>
+      <section aria-label="Pilih cara latihan" className="pa-start-grid">
         {starters.map((o) => {
           const Icon = o.icon;
           return (
-            <button key={o.key} type="button" className={clsx('card-link pa-start', o.primary && 'is-primary')} onClick={() => onStart(o.patch)}>
-              <span className="pa-start-ic" aria-hidden><Icon size={22} /></span>
-              <span className="min-w-0"><b className="card-title block">{o.title}</b><span className="meta block">{o.desc}</span></span>
-              <ArrowRight size={18} aria-hidden className="pa-start-go" />
+            <button key={o.key} type="button" className={clsx('card-link pa-start', o.primary && 'is-primary', o.reset && 'is-reset')} onClick={() => (o.reset ? onResetAll() : onStart(o.patch))}>
+              <span className="pa-start-ic" aria-hidden><Icon size={24} /></span>
+              <span className="min-w-0"><b className="card-title block">{o.title}</b><span className="meta block">{o.meta}</span></span>
             </button>
           );
         })}
       </section>
-      {total > 0 && <div><ProgressBar value={done} max={total} label={`${done} dari ${total} soal dikerjakan`} /><p className="meta mt-1.5">Dikerjakan {done}/{total}{done ? ` · benar ${done - wrong} · salah ${wrong}` : ''}</p></div>}
       <section aria-labelledby="pa-pilih-bab">
-        <h2 id="pa-pilih-bab" className="section-title">Atau pilih bab</h2>
+        <h2 id="pa-pilih-bab" className="section-title">Pilih bab</h2>
         <ol className="pa-chap-grid mt-3">
           {stats.map(({ g, total: n, done: d }) => (
             <li key={g.id}>
@@ -152,7 +153,7 @@ function Mulai({ groups, prog, onStart }) {
                 <span className="pa-chap-no" aria-hidden>{g.id === 'farmakologi' ? 'Fk' : g.no}</span>
                 <span className="min-w-0 flex-1 text-left">
                   <b className="card-title block">{g.title}</b>
-                  <span className="pa-chap-stats meta">{n} soal · {d} dikerjakan</span>
+                  <span className="pa-chap-stats meta">{d}/{n} soal</span>
                   <ProgressBar value={d} max={n || 1} className="mt-2 !h-1.5" label={`Progres ${g.title}`} />
                 </span>
               </button>
@@ -218,12 +219,23 @@ export default function Soal() {
   // Antrean soal dibekukan saat filter berubah (bukan tiap jawaban), supaya mode "Belum"/"Salah" tidak melompat.
   const progRef = useRef(prog.data);
   progRef.current = prog.data;
-  const queue = useMemo(
-    () => filterSoal(all, { bagian: bab === 'semua' ? '' : bagian, mode }, progRef.current).map((q) => q.id),
+  const want = sp.get('soal') || ''; // kembali dari halaman bab: buka lagi soal yang sama
+  const queue = useMemo(() => {
+    const scoped = filterSoal(all, { bagian: bab === 'semua' ? '' : bagian }, progRef.current);
+    const shown = new Set(filterSoal(scoped, { mode }, progRef.current).map((q) => q.id));
+    if (want) shown.add(want); // soal yang baru dijawab tetap ada walau filter "Belum"
+    return scoped.filter((q) => shown.has(q.id)).map((q) => q.id);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [all, bagian, mode, bab, round],
-  );
+  }, [all, bagian, mode, bab, round]);
   useEffect(() => { setPos(0); setBoard(false); }, [bab, bagian, mode, round, started]);
+  useEffect(() => {
+    if (!want || !queue.length) return;
+    const i = queue.indexOf(want);
+    if (i >= 0) setPos(i);
+    const next = new URLSearchParams(sp); next.delete('soal'); setSp(next, { replace: true });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [queue]);
+  const [confirm, setConfirm] = useState(null); // null | 'scope' | 'all'
   const cur = byId[queue[Math.min(pos, queue.length - 1)]];
   const scope = useMemo(() => filterSoal(all, { bagian: bab === 'semua' ? '' : bagian }), [all, bab, bagian]);
   const scopeStats = statsOf(scope, prog.data);
@@ -245,6 +257,12 @@ export default function Soal() {
   };
   const back = () => setSp(new URLSearchParams());
   const go = (d) => setPos((p) => Math.max(0, Math.min(queue.length - 1, p + d)));
+  const doReset = () => {
+    const ids = confirm === 'all' ? groups.flatMap((g) => g.soalIds) : scope.map((q) => q.id);
+    prog.resetAnswers(ids);
+    setConfirm(null);
+    if (confirm === 'scope') { if (mode !== 'semua') set({ mode: 'semua' }); setRound((r) => r + 1); setPos(0); }
+  };
 
   useEffect(() => {
     if (!started) return undefined;
@@ -264,15 +282,24 @@ export default function Soal() {
   const scopeName = bab === 'semua' ? 'Semua bab' : groupTitle[bab] || bab;
   const posNow = Math.min(pos, queue.length - 1);
 
+  const nReset = confirm === 'all' ? groups.reduce((n, g) => n + groupStats(g.soalIds, prog.data).done, 0) : scopeStats.done;
+  const confirmModal = (
+    <Modal open={!!confirm} size="sm" onClose={() => setConfirm(null)} title="Ulangi dari awal?"
+      footer={<><button type="button" className="btn-secondary" onClick={() => setConfirm(null)}>Batal</button><button type="button" className="btn-primary" onClick={doReset}>Ya, ulangi</button></>}>
+      <p>{nReset} jawaban {confirm === 'all' ? 'di semua bab' : `di ${scopeName}`} akan dihapus, termasuk daftar soal yang salah. Setelah itu kamu bisa mengerjakannya lagi dari soal pertama.</p>
+    </Modal>
+  );
+
   if (!started) {
     return (
       <div className="pa-soal-page">
         <header className="page-head">
           <Link to={S.base} className="pa-back"><ArrowLeft size={16} aria-hidden /> {S.nama}</Link>
           <h1 className="page-title mt-2">Latihan soal</h1>
-          <p className="page-lead mt-2">{totalAll} soal dengan kunci dan pembahasan. Soal yang salah dicatat supaya mudah diulang.</p>
+          <p className="page-lead mt-2">{totalAll} soal</p>
         </header>
-        <Mulai groups={groups} prog={prog} onStart={start} />
+        <Mulai groups={groups} prog={prog} onStart={start} onResetAll={() => setConfirm('all')} />
+        {confirmModal}
       </div>
     );
   }
@@ -302,15 +329,18 @@ export default function Soal() {
         {!loading && scope.length > 0 && (
           <div>
             <ProgressBar value={scopeStats.done} max={scope.length} label={`${scopeStats.done} dari ${scope.length} soal dikerjakan`} />
-            <p className="meta mt-1.5">Dikerjakan {scopeStats.done}/{scope.length} · benar {scopeStats.right} · salah {scopeStats.wrong}</p>
+            <p className="meta mt-1.5">{scopeStats.done}/{scope.length} dikerjakan · benar {scopeStats.right} · salah {scopeStats.wrong}</p>
           </div>
+        )}
+        {!loading && scopeStats.done > 0 && (
+          <button type="button" className="btn-secondary pa-reset" onClick={() => setConfirm('scope')}><RotateCcw size={16} aria-hidden /> Ulangi dari awal</button>
         )}
       </section>
 
       {error && <ErrorState onRetry={() => setRound((r) => r + 1)}>{error.message}</ErrorState>}
       {loading && <PageLoader />}
       {!loading && !error && !queue.length && (
-        <EmptyState title={mode === 'salah' ? 'Tidak ada soal yang salah' : mode === 'belum' ? 'Semua soal di sini sudah kamu kerjakan' : 'Belum ada soal'} action={mode !== 'semua' ? <button type="button" className="btn-secondary" onClick={() => set({ mode: 'semua' })}>Lihat semua soal</button> : <button type="button" className="btn-secondary" onClick={back}>Pilih bab lain</button>}>
+        <EmptyState title={mode === 'salah' ? 'Tidak ada soal yang salah' : mode === 'belum' ? 'Semua soal di sini sudah kamu kerjakan' : 'Belum ada soal'} action={<div className="flex flex-wrap justify-center gap-2">{scopeStats.done > 0 && <button type="button" className="btn-primary" onClick={() => setConfirm('scope')}><RotateCcw size={16} aria-hidden /> Ulangi dari awal</button>}{mode !== 'semua' ? <button type="button" className="btn-secondary" onClick={() => set({ mode: 'semua' })}>Lihat semua soal</button> : <button type="button" className="btn-secondary" onClick={back}>Pilih bab lain</button>}</div>}>
           {mode === 'salah' ? 'Bagus. Soal yang kamu jawab salah akan muncul di sini untuk diulang.' : mode === 'belum' ? 'Coba ulang yang salah, atau pilih bab lain.' : 'Pilih bab atau bagian lain.'}
         </EmptyState>
       )}
@@ -331,6 +361,7 @@ export default function Soal() {
           </aside>
         </div>
       )}
+      {confirmModal}
     </div>
   );
 }
