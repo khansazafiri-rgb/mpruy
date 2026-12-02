@@ -1,0 +1,1136 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.14,
+  "text": "Saat statuskop ditempelkan kedada, kita mendengar lup-dup.",
+  "words": [
+   {
+    "w": "Saat",
+    "s": 0.0,
+    "e": 0.28
+   },
+   {
+    "w": "statuskop",
+    "s": 0.28,
+    "e": 0.78
+   },
+   {
+    "w": "ditempelkan",
+    "s": 0.78,
+    "e": 1.28
+   },
+   {
+    "w": "kedada,",
+    "s": 1.28,
+    "e": 1.8
+   },
+   {
+    "w": "kita",
+    "s": 2.3,
+    "e": 2.46
+   },
+   {
+    "w": "mendengar",
+    "s": 2.46,
+    "e": 2.96
+   },
+   {
+    "w": "lup",
+    "s": 2.96,
+    "e": 3.54
+   },
+   {
+    "w": "-dup.",
+    "s": 3.54,
+    "e": 4.14
+   }
+  ]
+ },
+ {
+  "start": 4.62,
+  "end": 7.32,
+  "text": "Apa yang terjadi di jantung pada masing-masing bunyi itu?",
+  "words": [
+   {
+    "w": "Apa",
+    "s": 4.62,
+    "e": 5.18
+   },
+   {
+    "w": "yang",
+    "s": 5.18,
+    "e": 5.3
+   },
+   {
+    "w": "terjadi",
+    "s": 5.3,
+    "e": 5.64
+   },
+   {
+    "w": "di",
+    "s": 5.64,
+    "e": 5.96
+   },
+   {
+    "w": "jantung",
+    "s": 5.96,
+    "e": 6.24
+   },
+   {
+    "w": "pada",
+    "s": 6.24,
+    "e": 6.42
+   },
+   {
+    "w": "masing",
+    "s": 6.42,
+    "e": 6.68
+   },
+   {
+    "w": "-masing",
+    "s": 6.68,
+    "e": 6.84
+   },
+   {
+    "w": "bunyi",
+    "s": 6.84,
+    "e": 7.08
+   },
+   {
+    "w": "itu?",
+    "s": 7.08,
+    "e": 7.32
+   }
+  ]
+ },
+ {
+  "start": 8.100000000000001,
+  "end": 13.48,
+  "text": "Dalam satu siklus jantung, darah mengalir dari serambi ke bilik saat bilik sedang terisi.",
+  "words": [
+   {
+    "w": "Dalam",
+    "s": 8.100000000000001,
+    "e": 8.82
+   },
+   {
+    "w": "satu",
+    "s": 8.82,
+    "e": 9.12
+   },
+   {
+    "w": "siklus",
+    "s": 9.12,
+    "e": 9.4
+   },
+   {
+    "w": "jantung,",
+    "s": 9.4,
+    "e": 9.98
+   },
+   {
+    "w": "darah",
+    "s": 10.34,
+    "e": 10.7
+   },
+   {
+    "w": "mengalir",
+    "s": 10.7,
+    "e": 11.14
+   },
+   {
+    "w": "dari",
+    "s": 11.14,
+    "e": 11.36
+   },
+   {
+    "w": "serambi",
+    "s": 11.36,
+    "e": 11.8
+   },
+   {
+    "w": "ke",
+    "s": 11.8,
+    "e": 11.94
+   },
+   {
+    "w": "bilik",
+    "s": 11.94,
+    "e": 12.26
+   },
+   {
+    "w": "saat",
+    "s": 12.26,
+    "e": 12.64
+   },
+   {
+    "w": "bilik",
+    "s": 12.64,
+    "e": 12.94
+   },
+   {
+    "w": "sedang",
+    "s": 12.94,
+    "e": 13.18
+   },
+   {
+    "w": "terisi.",
+    "s": 13.18,
+    "e": 13.48
+   }
+  ]
+ },
+ {
+  "start": 14.18,
+  "end": 17.64,
+  "text": "Katup mitral dan tricuspit terbuka untuk memungkinkan aliran itu.",
+  "words": [
+   {
+    "w": "Katup",
+    "s": 14.18,
+    "e": 14.44
+   },
+   {
+    "w": "mitral",
+    "s": 14.44,
+    "e": 14.82
+   },
+   {
+    "w": "dan",
+    "s": 14.82,
+    "e": 15.02
+   },
+   {
+    "w": "tricuspit",
+    "s": 15.02,
+    "e": 15.52
+   },
+   {
+    "w": "terbuka",
+    "s": 15.52,
+    "e": 15.9
+   },
+   {
+    "w": "untuk",
+    "s": 15.9,
+    "e": 16.28
+   },
+   {
+    "w": "memungkinkan",
+    "s": 16.28,
+    "e": 16.94
+   },
+   {
+    "w": "aliran",
+    "s": 16.94,
+    "e": 17.3
+   },
+   {
+    "w": "itu.",
+    "s": 17.3,
+    "e": 17.64
+   }
+  ]
+ },
+ {
+  "start": 18.38,
+  "end": 21.0,
+  "text": "Ketika bilik mulai berkontraksi, tekanannya naik.",
+  "words": [
+   {
+    "w": "Ketika",
+    "s": 18.38,
+    "e": 18.76
+   },
+   {
+    "w": "bilik",
+    "s": 18.76,
+    "e": 19.08
+   },
+   {
+    "w": "mulai",
+    "s": 19.08,
+    "e": 19.3
+   },
+   {
+    "w": "berkontraksi,",
+    "s": 19.3,
+    "e": 20.04
+   },
+   {
+    "w": "tekanannya",
+    "s": 20.4,
+    "e": 20.7
+   },
+   {
+    "w": "naik.",
+    "s": 20.7,
+    "e": 21.0
+   }
+  ]
+ },
+ {
+  "start": 21.5,
+  "end": 25.0,
+  "text": "Katup mitral dan tricuspit menutup agar darah tidak kembali ke serambi.",
+  "words": [
+   {
+    "w": "Katup",
+    "s": 21.5,
+    "e": 21.88
+   },
+   {
+    "w": "mitral",
+    "s": 21.88,
+    "e": 22.3
+   },
+   {
+    "w": "dan",
+    "s": 22.3,
+    "e": 22.48
+   },
+   {
+    "w": "tricuspit",
+    "s": 22.48,
+    "e": 22.94
+   },
+   {
+    "w": "menutup",
+    "s": 22.94,
+    "e": 23.4
+   },
+   {
+    "w": "agar",
+    "s": 23.4,
+    "e": 23.86
+   },
+   {
+    "w": "darah",
+    "s": 23.86,
+    "e": 24.1
+   },
+   {
+    "w": "tidak",
+    "s": 24.1,
+    "e": 24.22
+   },
+   {
+    "w": "kembali",
+    "s": 24.22,
+    "e": 24.52
+   },
+   {
+    "w": "ke",
+    "s": 24.52,
+    "e": 24.62
+   },
+   {
+    "w": "serambi.",
+    "s": 24.62,
+    "e": 25.0
+   }
+  ]
+ },
+ {
+  "start": 25.68,
+  "end": 28.84,
+  "text": "Penutupan dan getaran struktur jantung serta darah di sekitarnya",
+  "words": [
+   {
+    "w": "Penutupan",
+    "s": 25.68,
+    "e": 26.2
+   },
+   {
+    "w": "dan",
+    "s": 26.2,
+    "e": 26.36
+   },
+   {
+    "w": "getaran",
+    "s": 26.36,
+    "e": 26.66
+   },
+   {
+    "w": "struktur",
+    "s": 26.66,
+    "e": 26.94
+   },
+   {
+    "w": "jantung",
+    "s": 26.94,
+    "e": 27.58
+   },
+   {
+    "w": "serta",
+    "s": 27.58,
+    "e": 27.92
+   },
+   {
+    "w": "darah",
+    "s": 27.92,
+    "e": 28.24
+   },
+   {
+    "w": "di",
+    "s": 28.24,
+    "e": 28.34
+   },
+   {
+    "w": "sekitarnya",
+    "s": 28.34,
+    "e": 28.84
+   }
+  ]
+ },
+ {
+  "start": 28.84,
+  "end": 32.3,
+  "text": "menghasilkan bunyi pertama, S1 atau lup.",
+  "words": [
+   {
+    "w": "menghasilkan",
+    "s": 28.84,
+    "e": 29.64
+   },
+   {
+    "w": "bunyi",
+    "s": 29.64,
+    "e": 29.88
+   },
+   {
+    "w": "pertama,",
+    "s": 29.88,
+    "e": 30.18
+   },
+   {
+    "w": "S1",
+    "s": 30.62,
+    "e": 31.24
+   },
+   {
+    "w": "atau",
+    "s": 31.24,
+    "e": 31.76
+   },
+   {
+    "w": "lup.",
+    "s": 31.76,
+    "e": 32.3
+   }
+  ]
+ },
+ {
+  "start": 33.14,
+  "end": 37.08,
+  "text": "Tekanan bilis kemudian cukup tinggi untuk membuka kattop aorta dan pulmonal.",
+  "words": [
+   {
+    "w": "Tekanan",
+    "s": 33.14,
+    "e": 33.58
+   },
+   {
+    "w": "bilis",
+    "s": 33.58,
+    "e": 33.88
+   },
+   {
+    "w": "kemudian",
+    "s": 33.88,
+    "e": 34.24
+   },
+   {
+    "w": "cukup",
+    "s": 34.24,
+    "e": 34.52
+   },
+   {
+    "w": "tinggi",
+    "s": 34.52,
+    "e": 34.88
+   },
+   {
+    "w": "untuk",
+    "s": 34.88,
+    "e": 35.16
+   },
+   {
+    "w": "membuka",
+    "s": 35.16,
+    "e": 35.52
+   },
+   {
+    "w": "kattop",
+    "s": 35.52,
+    "e": 35.86
+   },
+   {
+    "w": "aorta",
+    "s": 35.86,
+    "e": 36.18
+   },
+   {
+    "w": "dan",
+    "s": 36.18,
+    "e": 36.48
+   },
+   {
+    "w": "pulmonal.",
+    "s": 36.48,
+    "e": 37.08
+   }
+  ]
+ },
+ {
+  "start": 37.7,
+  "end": 39.92,
+  "text": "Darah di pompa menuju tubuh dan paru-paru.",
+  "words": [
+   {
+    "w": "Darah",
+    "s": 37.7,
+    "e": 38.04
+   },
+   {
+    "w": "di",
+    "s": 38.04,
+    "e": 38.16
+   },
+   {
+    "w": "pompa",
+    "s": 38.16,
+    "e": 38.54
+   },
+   {
+    "w": "menuju",
+    "s": 38.54,
+    "e": 38.88
+   },
+   {
+    "w": "tubuh",
+    "s": 38.88,
+    "e": 39.26
+   },
+   {
+    "w": "dan",
+    "s": 39.26,
+    "e": 39.4
+   },
+   {
+    "w": "paru",
+    "s": 39.4,
+    "e": 39.6
+   },
+   {
+    "w": "-paru.",
+    "s": 39.6,
+    "e": 39.92
+   }
+  ]
+ },
+ {
+  "start": 40.82,
+  "end": 43.64,
+  "text": "Ketika bilik mulai relaksasi, tekanannya turun.",
+  "words": [
+   {
+    "w": "Ketika",
+    "s": 40.82,
+    "e": 41.28
+   },
+   {
+    "w": "bilik",
+    "s": 41.28,
+    "e": 41.58
+   },
+   {
+    "w": "mulai",
+    "s": 41.58,
+    "e": 41.88
+   },
+   {
+    "w": "relaksasi,",
+    "s": 41.88,
+    "e": 42.46
+   },
+   {
+    "w": "tekanannya",
+    "s": 42.92,
+    "e": 43.28
+   },
+   {
+    "w": "turun.",
+    "s": 43.28,
+    "e": 43.64
+   }
+  ]
+ },
+ {
+  "start": 44.28,
+  "end": 46.88,
+  "text": "Darah sempat cenderung bergerak kembali dari pembulu besar,",
+  "words": [
+   {
+    "w": "Darah",
+    "s": 44.28,
+    "e": 44.68
+   },
+   {
+    "w": "sempat",
+    "s": 44.68,
+    "e": 45.02
+   },
+   {
+    "w": "cenderung",
+    "s": 45.02,
+    "e": 45.4
+   },
+   {
+    "w": "bergerak",
+    "s": 45.4,
+    "e": 45.72
+   },
+   {
+    "w": "kembali",
+    "s": 45.72,
+    "e": 46.06
+   },
+   {
+    "w": "dari",
+    "s": 46.06,
+    "e": 46.26
+   },
+   {
+    "w": "pembulu",
+    "s": 46.26,
+    "e": 46.54
+   },
+   {
+    "w": "besar,",
+    "s": 46.54,
+    "e": 46.88
+   }
+  ]
+ },
+ {
+  "start": 47.2,
+  "end": 49.38,
+  "text": "sehingga kattop aorta dan pulmonal menutup.",
+  "words": [
+   {
+    "w": "sehingga",
+    "s": 47.2,
+    "e": 47.64
+   },
+   {
+    "w": "kattop",
+    "s": 47.64,
+    "e": 47.9
+   },
+   {
+    "w": "aorta",
+    "s": 47.9,
+    "e": 48.24
+   },
+   {
+    "w": "dan",
+    "s": 48.24,
+    "e": 48.56
+   },
+   {
+    "w": "pulmonal",
+    "s": 48.56,
+    "e": 48.96
+   },
+   {
+    "w": "menutup.",
+    "s": 48.96,
+    "e": 49.38
+   }
+  ]
+ },
+ {
+  "start": 49.94,
+  "end": 54.3,
+  "text": "Getaran pada peristiwa ini menghasilkan bunyi kedua, S2 atau dub.",
+  "words": [
+   {
+    "w": "Getaran",
+    "s": 49.94,
+    "e": 50.3
+   },
+   {
+    "w": "pada",
+    "s": 50.3,
+    "e": 50.52
+   },
+   {
+    "w": "peristiwa",
+    "s": 50.52,
+    "e": 50.92
+   },
+   {
+    "w": "ini",
+    "s": 50.92,
+    "e": 51.18
+   },
+   {
+    "w": "menghasilkan",
+    "s": 51.18,
+    "e": 51.7
+   },
+   {
+    "w": "bunyi",
+    "s": 51.7,
+    "e": 51.94
+   },
+   {
+    "w": "kedua,",
+    "s": 51.94,
+    "e": 52.26
+   },
+   {
+    "w": "S2",
+    "s": 52.78,
+    "e": 53.18
+   },
+   {
+    "w": "atau",
+    "s": 53.18,
+    "e": 53.8
+   },
+   {
+    "w": "dub.",
+    "s": 53.8,
+    "e": 54.3
+   }
+  ]
+ },
+ {
+  "start": 55.18,
+  "end": 58.84,
+  "text": "Urutannya penting, S1 menandai awal sistol bilik,",
+  "words": [
+   {
+    "w": "Urutannya",
+    "s": 55.18,
+    "e": 55.94
+   },
+   {
+    "w": "penting,",
+    "s": 55.94,
+    "e": 56.36
+   },
+   {
+    "w": "S1",
+    "s": 56.94,
+    "e": 57.34
+   },
+   {
+    "w": "menandai",
+    "s": 57.34,
+    "e": 57.8
+   },
+   {
+    "w": "awal",
+    "s": 57.8,
+    "e": 58.1
+   },
+   {
+    "w": "sistol",
+    "s": 58.1,
+    "e": 58.46
+   },
+   {
+    "w": "bilik,",
+    "s": 58.46,
+    "e": 58.84
+   }
+  ]
+ },
+ {
+  "start": 59.1,
+  "end": 62.32,
+  "text": "sedangkan S2 menandai akhir sistol dan awal diastol.",
+  "words": [
+   {
+    "w": "sedangkan",
+    "s": 59.1,
+    "e": 59.5
+   },
+   {
+    "w": "S2",
+    "s": 59.5,
+    "e": 59.86
+   },
+   {
+    "w": "menandai",
+    "s": 59.86,
+    "e": 60.48
+   },
+   {
+    "w": "akhir",
+    "s": 60.48,
+    "e": 60.74
+   },
+   {
+    "w": "sistol",
+    "s": 60.74,
+    "e": 61.22
+   },
+   {
+    "w": "dan",
+    "s": 61.22,
+    "e": 61.5
+   },
+   {
+    "w": "awal",
+    "s": 61.5,
+    "e": 61.8
+   },
+   {
+    "w": "diastol.",
+    "s": 61.8,
+    "e": 62.32
+   }
+  ]
+ },
+ {
+  "start": 62.7,
+  "end": 68.36,
+  "text": "Karena itu, kita dapat mendengar apakah bunyi tambahan terjadi di antara S1 dan S2 atau setelah S2.",
+  "words": [
+   {
+    "w": "Karena",
+    "s": 62.7,
+    "e": 63.02
+   },
+   {
+    "w": "itu,",
+    "s": 63.02,
+    "e": 63.36
+   },
+   {
+    "w": "kita",
+    "s": 63.66,
+    "e": 63.8
+   },
+   {
+    "w": "dapat",
+    "s": 63.8,
+    "e": 64.0
+   },
+   {
+    "w": "mendengar",
+    "s": 64.0,
+    "e": 64.58
+   },
+   {
+    "w": "apakah",
+    "s": 64.58,
+    "e": 64.96
+   },
+   {
+    "w": "bunyi",
+    "s": 64.96,
+    "e": 65.16
+   },
+   {
+    "w": "tambahan",
+    "s": 65.16,
+    "e": 65.48
+   },
+   {
+    "w": "terjadi",
+    "s": 65.48,
+    "e": 65.94
+   },
+   {
+    "w": "di",
+    "s": 65.94,
+    "e": 66.08
+   },
+   {
+    "w": "antara",
+    "s": 66.08,
+    "e": 66.34
+   },
+   {
+    "w": "S1",
+    "s": 66.34,
+    "e": 66.68
+   },
+   {
+    "w": "dan",
+    "s": 66.68,
+    "e": 66.82
+   },
+   {
+    "w": "S2",
+    "s": 66.82,
+    "e": 67.22
+   },
+   {
+    "w": "atau",
+    "s": 67.22,
+    "e": 67.7
+   },
+   {
+    "w": "setelah",
+    "s": 67.7,
+    "e": 68.08
+   },
+   {
+    "w": "S2.",
+    "s": 68.08,
+    "e": 68.36
+   }
+  ]
+ },
+ {
+  "start": 69.16,
+  "end": 72.8,
+  "text": "Secara patologis, katup yang menyempit dapat mengganggu aliran maju.",
+  "words": [
+   {
+    "w": "Secara",
+    "s": 69.16,
+    "e": 69.58
+   },
+   {
+    "w": "patologis,",
+    "s": 69.58,
+    "e": 70.32
+   },
+   {
+    "w": "katup",
+    "s": 70.7,
+    "e": 70.86
+   },
+   {
+    "w": "yang",
+    "s": 70.86,
+    "e": 71.0
+   },
+   {
+    "w": "menyempit",
+    "s": 71.0,
+    "e": 71.44
+   },
+   {
+    "w": "dapat",
+    "s": 71.44,
+    "e": 71.7
+   },
+   {
+    "w": "mengganggu",
+    "s": 71.7,
+    "e": 72.16
+   },
+   {
+    "w": "aliran",
+    "s": 72.16,
+    "e": 72.4
+   },
+   {
+    "w": "maju.",
+    "s": 72.4,
+    "e": 72.8
+   }
+  ]
+ },
+ {
+  "start": 73.32,
+  "end": 76.02,
+  "text": "Sedangkan, katup yang bocor memungkinkan aliran balik.",
+  "words": [
+   {
+    "w": "Sedangkan,",
+    "s": 73.32,
+    "e": 73.88
+   },
+   {
+    "w": "katup",
+    "s": 74.0,
+    "e": 74.2
+   },
+   {
+    "w": "yang",
+    "s": 74.2,
+    "e": 74.32
+   },
+   {
+    "w": "bocor",
+    "s": 74.32,
+    "e": 74.7
+   },
+   {
+    "w": "memungkinkan",
+    "s": 74.7,
+    "e": 75.38
+   },
+   {
+    "w": "aliran",
+    "s": 75.38,
+    "e": 75.64
+   },
+   {
+    "w": "balik.",
+    "s": 75.64,
+    "e": 76.02
+   }
+  ]
+ },
+ {
+  "start": 76.6,
+  "end": 79.9,
+  "text": "Aliran dan getaran yang berubah dapat menghasilkan bising jantung.",
+  "words": [
+   {
+    "w": "Aliran",
+    "s": 76.6,
+    "e": 77.22
+   },
+   {
+    "w": "dan",
+    "s": 77.22,
+    "e": 77.46
+   },
+   {
+    "w": "getaran",
+    "s": 77.46,
+    "e": 77.78
+   },
+   {
+    "w": "yang",
+    "s": 77.78,
+    "e": 77.96
+   },
+   {
+    "w": "berubah",
+    "s": 77.96,
+    "e": 78.42
+   },
+   {
+    "w": "dapat",
+    "s": 78.42,
+    "e": 78.76
+   },
+   {
+    "w": "menghasilkan",
+    "s": 78.76,
+    "e": 79.26
+   },
+   {
+    "w": "bising",
+    "s": 79.26,
+    "e": 79.52
+   },
+   {
+    "w": "jantung.",
+    "s": 79.52,
+    "e": 79.9
+   }
+  ]
+ },
+ {
+  "start": 79.9,
+  "end": 84.94,
+  "text": "Namun, satu punyitambahan saja belum cukup untuk menetapkan penyakit tertentu.",
+  "words": [
+   {
+    "w": "Namun,",
+    "s": 79.9,
+    "e": 81.08
+   },
+   {
+    "w": "satu",
+    "s": 81.3,
+    "e": 81.56
+   },
+   {
+    "w": "punyitambahan",
+    "s": 81.56,
+    "e": 82.14
+   },
+   {
+    "w": "saja",
+    "s": 82.14,
+    "e": 82.44
+   },
+   {
+    "w": "belum",
+    "s": 82.44,
+    "e": 82.82
+   },
+   {
+    "w": "cukup",
+    "s": 82.82,
+    "e": 83.32
+   },
+   {
+    "w": "untuk",
+    "s": 83.32,
+    "e": 83.56
+   },
+   {
+    "w": "menetapkan",
+    "s": 83.56,
+    "e": 84.1
+   },
+   {
+    "w": "penyakit",
+    "s": 84.1,
+    "e": 84.42
+   },
+   {
+    "w": "tertentu.",
+    "s": 84.42,
+    "e": 84.94
+   }
+  ]
+ },
+ {
+  "start": 85.36,
+  "end": 89.1,
+  "text": "Waktu, lokasi dan pemerisaan lain tetap diperlukan.",
+  "words": [
+   {
+    "w": "Waktu,",
+    "s": 85.36,
+    "e": 86.02
+   },
+   {
+    "w": "lokasi",
+    "s": 86.56,
+    "e": 87.12
+   },
+   {
+    "w": "dan",
+    "s": 87.12,
+    "e": 87.66
+   },
+   {
+    "w": "pemerisaan",
+    "s": 87.66,
+    "e": 88.24
+   },
+   {
+    "w": "lain",
+    "s": 88.24,
+    "e": 88.44
+   },
+   {
+    "w": "tetap",
+    "s": 88.44,
+    "e": 88.72
+   },
+   {
+    "w": "diperlukan.",
+    "s": 88.72,
+    "e": 89.1
+   }
+  ]
+ }
+]

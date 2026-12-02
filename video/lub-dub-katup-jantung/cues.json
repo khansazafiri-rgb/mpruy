@@ -1,0 +1,1160 @@
+{
+ "dur": 107.3,
+ "edu_dur": 91.1,
+ "outro_dur": 16.2,
+ "cut": 89.48,
+ "cyc": 0.8,
+ "ts2": 0.33,
+ "keys": [
+  [
+   0.0,
+   -0.2
+  ],
+  [
+   7.9,
+   7.7
+  ],
+  [
+   7.9,
+   8.43
+  ],
+  [
+   8.1,
+   8.43
+  ],
+  [
+   18.38,
+   8.76
+  ],
+  [
+   25.1,
+   8.8
+  ],
+  [
+   35.86,
+   8.89
+  ],
+  [
+   40.82,
+   9.04
+  ],
+  [
+   44.28,
+   9.1
+  ],
+  [
+   47.2,
+   9.115
+  ],
+  [
+   49.45,
+   9.13
+  ],
+  [
+   52.6,
+   9.23
+  ],
+  [
+   54.3,
+   9.5
+  ],
+  [
+   69.2,
+   24.4
+  ],
+  [
+   71.2,
+   24.8
+  ],
+  [
+   73.4,
+   25.6
+  ],
+  [
+   77.0,
+   26.4
+  ],
+  [
+   81.0,
+   27.2
+  ],
+  [
+   84.9,
+   27.98
+  ],
+  [
+   84.9,
+   27.93
+  ],
+  [
+   91.3,
+   34.33
+  ]
+ ],
+ "rsa": [
+  [
+   0.0,
+   7.9,
+   0.02,
+   3.3
+  ],
+  [
+   54.3,
+   69.2,
+   0.02,
+   3.7
+  ],
+  [
+   84.9,
+   91.3,
+   0.018,
+   3.1
+  ]
+ ],
+ "events": [
+  {
+   "kind": "S1",
+   "n": 0,
+   "t": 0.198,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 0,
+   "t": 0.522,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 1,
+   "t": 0.988,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 1,
+   "t": 1.322,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 2,
+   "t": 1.805,
+   "slow": false,
+   "level": 0.6,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 2,
+   "t": 2.144,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 3,
+   "t": 2.618,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 3,
+   "t": 2.942,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 4,
+   "t": 3.396,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 4,
+   "t": 3.716,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 5,
+   "t": 4.18,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 5,
+   "t": 4.515,
+   "slow": false,
+   "level": 0.6,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 6,
+   "t": 5.002,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 6,
+   "t": 5.343,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 7,
+   "t": 5.817,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 7,
+   "t": 6.142,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 8,
+   "t": 6.6,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 8,
+   "t": 6.923,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 9,
+   "t": 7.391,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 9,
+   "t": 7.726,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 11,
+   "t": 25.1,
+   "slow": true,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 11,
+   "t": 49.45,
+   "slow": true,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 12,
+   "t": 54.4,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 12,
+   "t": 54.726,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 13,
+   "t": 55.191,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 13,
+   "t": 55.521,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 14,
+   "t": 55.997,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 14,
+   "t": 56.334,
+   "slow": false,
+   "level": 0.6,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 15,
+   "t": 56.813,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 15,
+   "t": 57.145,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 16,
+   "t": 57.61,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 16,
+   "t": 57.932,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 17,
+   "t": 58.389,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 17,
+   "t": 58.713,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 18,
+   "t": 59.183,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 18,
+   "t": 59.52,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 19,
+   "t": 60.005,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 19,
+   "t": 60.345,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 20,
+   "t": 60.82,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 20,
+   "t": 61.146,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 21,
+   "t": 61.603,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 21,
+   "t": 61.923,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 22,
+   "t": 62.382,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 22,
+   "t": 62.71,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 23,
+   "t": 63.189,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 23,
+   "t": 63.529,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 24,
+   "t": 64.013,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 24,
+   "t": 64.348,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 25,
+   "t": 64.815,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 25,
+   "t": 65.137,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 26,
+   "t": 65.595,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 26,
+   "t": 65.918,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 27,
+   "t": 66.385,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 27,
+   "t": 66.719,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 28,
+   "t": 67.199,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 28,
+   "t": 67.535,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 29,
+   "t": 68.01,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 29,
+   "t": 68.338,
+   "slow": false,
+   "level": 0.6,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 30,
+   "t": 68.803,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 30,
+   "t": 69.13,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 31,
+   "t": 71.2,
+   "slow": true,
+   "level": 0.3,
+   "free": false,
+   "mute": true
+  },
+  {
+   "kind": "S2",
+   "n": 31,
+   "t": 72.108,
+   "slow": true,
+   "level": 0.3,
+   "free": false,
+   "mute": true
+  },
+  {
+   "kind": "S1",
+   "n": 32,
+   "t": 73.4,
+   "slow": true,
+   "level": 0.3,
+   "free": false,
+   "mute": true
+  },
+  {
+   "kind": "S2",
+   "n": 32,
+   "t": 74.885,
+   "slow": true,
+   "level": 0.3,
+   "free": false,
+   "mute": true
+  },
+  {
+   "kind": "S1",
+   "n": 33,
+   "t": 77.0,
+   "slow": true,
+   "level": 0.3,
+   "free": false,
+   "mute": true
+  },
+  {
+   "kind": "S2",
+   "n": 33,
+   "t": 78.65,
+   "slow": true,
+   "level": 0.3,
+   "free": false,
+   "mute": true
+  },
+  {
+   "kind": "S1",
+   "n": 34,
+   "t": 81.0,
+   "slow": true,
+   "level": 0.3,
+   "free": false,
+   "mute": true
+  },
+  {
+   "kind": "S2",
+   "n": 34,
+   "t": 82.65,
+   "slow": true,
+   "level": 0.3,
+   "free": false,
+   "mute": true
+  },
+  {
+   "kind": "S1",
+   "n": 35,
+   "t": 84.97,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 35,
+   "t": 85.294,
+   "slow": false,
+   "level": 0.6,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 36,
+   "t": 85.759,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 36,
+   "t": 86.091,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 37,
+   "t": 86.574,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 37,
+   "t": 86.913,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 38,
+   "t": 87.387,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 38,
+   "t": 87.71,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 39,
+   "t": 88.164,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 39,
+   "t": 88.485,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 40,
+   "t": 88.954,
+   "slow": false,
+   "level": 0.3,
+   "free": false,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 40,
+   "t": 89.292,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 41,
+   "t": 89.777,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 41,
+   "t": 90.112,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S1",
+   "n": 42,
+   "t": 90.579,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  },
+  {
+   "kind": "S2",
+   "n": 42,
+   "t": 90.903,
+   "slow": false,
+   "level": 1.0,
+   "free": true,
+   "mute": false
+  }
+ ],
+ "w": {
+  "saat": 0.0,
+  "lup": 2.96,
+  "apa": 4.62,
+  "dalam": 8.1,
+  "siklus": 9.12,
+  "darah": 10.34,
+  "serambi": 11.36,
+  "bilik": 11.94,
+  "terisi": 13.18,
+  "katup1": 14.18,
+  "mitral1": 14.44,
+  "tricuspid1": 15.02,
+  "terbuka": 15.52,
+  "ketika1": 18.38,
+  "bilik2": 18.76,
+  "berkontraksi": 19.3,
+  "tekanannya1": 20.4,
+  "naik": 20.7,
+  "katup2": 21.5,
+  "mitral2": 21.88,
+  "tricuspid2": 22.48,
+  "menutup1": 22.94,
+  "penutupan": 25.68,
+  "getaran": 26.36,
+  "s1a": 30.62,
+  "lup2": 31.76,
+  "tekanan": 33.14,
+  "membuka": 35.16,
+  "aorta1": 35.86,
+  "pulmonal1": 36.48,
+  "darah3": 37.7,
+  "dipompa": 38.16,
+  "tubuh": 38.88,
+  "ketika2": 40.82,
+  "relaksasi": 41.88,
+  "tekanannya2": 42.92,
+  "turun": 43.28,
+  "sempat": 44.68,
+  "kembali": 45.72,
+  "menutup2": 48.96,
+  "getaran2": 49.94,
+  "s2a": 52.78,
+  "dub": 53.8,
+  "urutannya": 55.18,
+  "s1b": 56.94,
+  "sistol": 58.1,
+  "s2b": 59.5,
+  "diastol": 61.8,
+  "karena": 62.7,
+  "antara": 66.08,
+  "setelah": 67.7,
+  "patologis": 69.58,
+  "menyempit": 71.0,
+  "maju": 72.4,
+  "bocor": 74.32,
+  "balik": 75.64,
+  "bising": 79.26,
+  "namun": 79.9,
+  "waktu": 85.36
+ },
+ "cap": [
+  [
+   0.0,
+   1.3,
+   "Saat stetoskop ditempelkan ke dada,"
+  ],
+  [
+   2.28,
+   4.16,
+   "kita mendengar \"lub-dub\"."
+  ],
+  [
+   4.6,
+   6.22,
+   "Apa yang terjadi di jantung"
+  ],
+  [
+   6.24,
+   7.34,
+   "pada masing-masing bunyi itu?"
+  ],
+  [
+   8.08,
+   10.3,
+   "Dalam satu siklus jantung,"
+  ],
+  [
+   10.32,
+   12.22,
+   "darah mengalir dari serambi ke bilik"
+  ],
+  [
+   12.24,
+   13.5,
+   "saat bilik sedang terisi."
+  ],
+  [
+   14.16,
+   15.88,
+   "Katup mitral dan trikuspid terbuka"
+  ],
+  [
+   15.9,
+   17.66,
+   "untuk memungkinkan aliran itu."
+  ],
+  [
+   18.36,
+   20.38,
+   "Ketika bilik mulai berkontraksi,"
+  ],
+  [
+   20.4,
+   21.02,
+   "tekanannya naik."
+  ],
+  [
+   21.48,
+   23.38,
+   "Katup mitral dan trikuspid menutup"
+  ],
+  [
+   23.4,
+   25.02,
+   "agar darah tidak kembali ke serambi."
+  ],
+  [
+   25.66,
+   27.56,
+   "Penutupan dan getaran struktur jantung"
+  ],
+  [
+   27.58,
+   28.86,
+   "serta darah di sekitarnya"
+  ],
+  [
+   28.84,
+   32.34,
+   "menghasilkan bunyi pertama, S1 atau \"lub\"."
+  ],
+  [
+   33.12,
+   34.86,
+   "Tekanan bilik kemudian cukup tinggi"
+  ],
+  [
+   34.88,
+   37.1,
+   "untuk membuka katup aorta dan pulmonal."
+  ],
+  [
+   37.68,
+   39.95,
+   "Darah dipompa menuju tubuh dan paru-paru."
+  ],
+  [
+   40.8,
+   42.9,
+   "Ketika bilik mulai relaksasi,"
+  ],
+  [
+   42.92,
+   43.66,
+   "tekanannya turun."
+  ],
+  [
+   44.26,
+   46.04,
+   "Darah sempat cenderung bergerak kembali"
+  ],
+  [
+   46.06,
+   46.9,
+   "dari pembuluh besar,"
+  ],
+  [
+   47.18,
+   49.4,
+   "sehingga katup aorta dan pulmonal menutup."
+  ],
+  [
+   49.92,
+   51.16,
+   "Getaran pada peristiwa ini"
+  ],
+  [
+   51.18,
+   54.32,
+   "menghasilkan bunyi kedua, S2 atau \"dub\"."
+  ],
+  [
+   55.16,
+   56.92,
+   "Urutannya penting:"
+  ],
+  [
+   56.94,
+   58.86,
+   "S1 menandai awal sistol bilik,"
+  ],
+  [
+   59.08,
+   60.46,
+   "sedangkan S2 menandai"
+  ],
+  [
+   60.48,
+   62.34,
+   "akhir sistol dan awal diastol."
+  ],
+  [
+   62.68,
+   64.56,
+   "Karena itu, kita dapat mendengar"
+  ],
+  [
+   64.58,
+   66.3,
+   "apakah bunyi tambahan terjadi"
+  ],
+  [
+   66.32,
+   68.38,
+   "di antara S1 dan S2, atau setelah S2."
+  ],
+  [
+   69.14,
+   70.68,
+   "Secara patologis,"
+  ],
+  [
+   70.7,
+   71.4,
+   "katup yang menyempit"
+  ],
+  [
+   71.42,
+   72.82,
+   "dapat mengganggu aliran maju,"
+  ],
+  [
+   73.3,
+   74.68,
+   "sedangkan katup yang bocor"
+  ],
+  [
+   74.7,
+   76.04,
+   "memungkinkan aliran balik."
+  ],
+  [
+   76.58,
+   78.4,
+   "Aliran dan getaran yang berubah"
+  ],
+  [
+   78.42,
+   79.92,
+   "dapat menghasilkan bising jantung."
+  ],
+  [
+   79.9,
+   82.12,
+   "Namun, satu bunyi tambahan saja"
+  ],
+  [
+   82.14,
+   83.54,
+   "belum cukup untuk"
+  ],
+  [
+   83.56,
+   84.96,
+   "menetapkan penyakit tertentu;"
+  ],
+  [
+   85.34,
+   87.1,
+   "waktu, lokasi,"
+  ],
+  [
+   87.12,
+   89.2,
+   "dan pemeriksaan lain tetap diperlukan."
+  ]
+ ]
+}
