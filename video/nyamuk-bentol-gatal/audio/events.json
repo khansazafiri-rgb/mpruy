@@ -1,0 +1,251 @@
+{
+ "durasi_edu": 78.0,
+ "potong_narasi": 77.53,
+ "skalar_normalisasi": 1.122,
+ "sfx": [
+  {
+   "t": 0.0,
+   "sfx": "dengung-nyamuk-awal"
+  },
+  {
+   "t": 5.3,
+   "sfx": "lensa-ke-penampang"
+  },
+  {
+   "t": 5.75,
+   "sfx": "lensa-denting"
+  },
+  {
+   "t": 6.85,
+   "sfx": "judul"
+  },
+  {
+   "t": 10.95,
+   "sfx": "putar-balik"
+  },
+  {
+   "t": 11.0,
+   "sfx": "dengung-mendarat-sangat-pelan"
+  },
+  {
+   "t": 11.6,
+   "sfx": "judul"
+  },
+  {
+   "t": 13.5,
+   "sfx": "judul"
+  },
+  {
+   "t": 15.05,
+   "sfx": "judul"
+  },
+  {
+   "t": 15.3,
+   "sfx": "saliva-masuk"
+  },
+  {
+   "t": 16.85,
+   "sfx": "judul"
+  },
+  {
+   "t": 19.8,
+   "sfx": "dengung-terbang-pergi-sangat-pelan"
+  },
+  {
+   "t": 20.2,
+   "sfx": "judul"
+  },
+  {
+   "t": 20.4,
+   "sfx": "zat-asing"
+  },
+  {
+   "t": 23.95,
+   "sfx": "judul"
+  },
+  {
+   "t": 25.9,
+   "sfx": "judul"
+  },
+  {
+   "t": 27.2,
+   "sfx": "lensa-sel-mast"
+  },
+  {
+   "t": 29.4,
+   "sfx": "judul"
+  },
+  {
+   "t": 32.8,
+   "sfx": "granula"
+  },
+  {
+   "t": 33.11,
+   "sfx": "granula"
+  },
+  {
+   "t": 33.42,
+   "sfx": "granula"
+  },
+  {
+   "t": 33.64,
+   "sfx": "granula"
+  },
+  {
+   "t": 33.95,
+   "sfx": "granula"
+  },
+  {
+   "t": 34.26,
+   "sfx": "granula"
+  },
+  {
+   "t": 34.48,
+   "sfx": "granula"
+  },
+  {
+   "t": 34.79,
+   "sfx": "granula"
+  },
+  {
+   "t": 35.1,
+   "sfx": "granula"
+  },
+  {
+   "t": 35.1,
+   "sfx": "lensa-keluar-sel"
+  },
+  {
+   "t": 36.3,
+   "sfx": "judul"
+  },
+  {
+   "t": 36.6,
+   "sfx": "pembuluh-melebar"
+  },
+  {
+   "t": 37.95,
+   "sfx": "judul"
+  },
+  {
+   "t": 38.4,
+   "sfx": "cairan-keluar"
+  },
+  {
+   "t": 40.0,
+   "sfx": "bentol-terbentuk"
+  },
+  {
+   "t": 40.5,
+   "sfx": "lensa-ke-lengan"
+  },
+  {
+   "t": 41.9,
+   "sfx": "lensa-kembali"
+  },
+  {
+   "t": 42.1,
+   "sfx": "judul"
+  },
+  {
+   "t": 44.55,
+   "sfx": "pulsa-saraf"
+  },
+  {
+   "t": 44.89,
+   "sfx": "pulsa-saraf"
+  },
+  {
+   "t": 45.23,
+   "sfx": "pulsa-saraf"
+  },
+  {
+   "t": 45.57,
+   "sfx": "pulsa-saraf"
+  },
+  {
+   "t": 45.91,
+   "sfx": "pulsa-saraf"
+  },
+  {
+   "t": 46.0,
+   "sfx": "judul"
+  },
+  {
+   "t": 46.1,
+   "sfx": "pulsa-sinyal-ke-otak"
+  },
+  {
+   "t": 46.25,
+   "sfx": "pulsa-saraf"
+  },
+  {
+   "t": 46.59,
+   "sfx": "pulsa-saraf"
+  },
+  {
+   "t": 46.6,
+   "sfx": "pulsa-sinyal-ke-otak"
+  },
+  {
+   "t": 47.1,
+   "sfx": "pulsa-sinyal-ke-otak"
+  },
+  {
+   "t": 47.6,
+   "sfx": "pulsa-sinyal-ke-otak"
+  },
+  {
+   "t": 48.1,
+   "sfx": "pulsa-sinyal-ke-otak"
+  },
+  {
+   "t": 48.3,
+   "sfx": "lensa-ke-raka"
+  },
+  {
+   "t": 51.2,
+   "sfx": "waktu-berlalu"
+  },
+  {
+   "t": 52.4,
+   "sfx": "judul"
+  },
+  {
+   "t": 62.5,
+   "sfx": "judul"
+  },
+  {
+   "t": 66.35,
+   "sfx": "judul"
+  },
+  {
+   "t": 66.4,
+   "sfx": "garukan"
+  },
+  {
+   "t": 70.3,
+   "sfx": "lensa-penutup"
+  },
+  {
+   "t": 73.1,
+   "sfx": "rangkaian"
+  },
+  {
+   "t": 74.2,
+   "sfx": "rangkaian"
+  },
+  {
+   "t": 75.4,
+   "sfx": "rangkaian"
+  },
+  {
+   "t": 76.55,
+   "sfx": "rangkaian"
+  },
+  {
+   "t": 76.9,
+   "sfx": "penutup-denting"
+  }
+ ]
+}

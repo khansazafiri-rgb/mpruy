@@ -1,0 +1,334 @@
+{
+ "dur": 94.2,
+ "edu_dur": 78.0,
+ "outro_dur": 16.2,
+ "cut": 77.53,
+ "w": {
+  "pergi": 0.6,
+  "gatal1": 2.34,
+  "membentol": 2.8,
+  "kenapa": 3.9,
+  "digigit": 5.56,
+  "normalnya": 6.74,
+  "penghalang": 8.26,
+  "luar": 9.42,
+  "jaringan": 9.92,
+  "saat": 11.46,
+  "betina": 11.96,
+  "mengambil": 12.32,
+  "darah1": 12.72,
+  "alat": 13.5,
+  "menembus": 14.12,
+  "memasukkan": 15.04,
+  "airliur1": 15.54,
+  "komponen1": 16.82,
+  "membantu": 18.04,
+  "memperoleh": 18.76,
+  "darah2": 19.1,
+  "tetapi": 19.9,
+  "tubuh": 20.56,
+  "dikenali": 22.06,
+  "asing": 22.94,
+  "dikulit": 23.94,
+  "pernah": 24.7,
+  "terpapar": 24.96,
+  "sebagian": 25.92,
+  "cepat": 26.88,
+  "protein": 27.26,
+  "airliur2": 28.44,
+  "memicu": 29.32,
+  "selmas1": 29.74,
+  "antaralain": 30.46,
+  "antibodi": 31.34,
+  "ige": 31.7,
+  "selmas2": 32.66,
+  "kemudian": 33.36,
+  "melepaskan": 33.7,
+  "histamin1": 34.14,
+  "mediator1": 34.66,
+  "pembuluh1": 35.92,
+  "melebar": 36.7,
+  "dindingnya": 37.74,
+  "mudah": 38.18,
+  "cairan": 38.8,
+  "terbentuklah": 39.88,
+  "kemerahan1": 40.42,
+  "bentol1": 41.1,
+  "histamin2": 42.02,
+  "merangsang": 43.72,
+  "ujung": 44.14,
+  "saraf1": 44.36,
+  "gatal2": 45.04,
+  "sinyalnya": 46.04,
+  "berjalan": 46.68,
+  "sistem": 47.48,
+  "pusat": 47.96,
+  "disitulah": 48.7,
+  "merasakan": 49.56,
+  "menggaruk1": 50.64,
+  "adapula": 51.64,
+  "lebihlambat": 52.98,
+  "selimun": 53.52,
+  "imun": 54.44,
+  "berkumpul": 54.7,
+  "gigitan": 55.52,
+  "benjolan": 56.64,
+  "gatal3": 57.12,
+  "bertahan": 57.9,
+  "pergi2": 58.9,
+  "besarnya": 59.86,
+  "berbeda": 60.66,
+  "setiaporang": 61.34,
+  "kalau": 62.5,
+  "berlebihan": 63.18,
+  "bengkak": 64.22,
+  "kemerahan2": 64.7,
+  "meluas": 65.3,
+  "menggaruk2": 66.34,
+  "lecet": 67.14,
+  "merusak": 67.72,
+  "penghalang2": 68.12,
+  "infeksi": 69.84,
+  "jadi": 70.86,
+  "bentolnya": 71.72,
+  "hasil": 72.38,
+  "airliur3": 73.16,
+  "respons": 74.26,
+  "imun2": 74.58,
+  "pembuluh2": 75.48,
+  "saraf2": 76.6,
+  "gatal4": 76.9
+ },
+ "cap": [
+  [
+   0.0,
+   1.32,
+   "Nyamuknya sudah pergi,"
+  ],
+  [
+   1.36,
+   2.72,
+   "tapi kulit baru terasa gatal"
+  ],
+  [
+   2.72,
+   3.6,
+   "dan membentol."
+  ],
+  [
+   3.88,
+   5.16,
+   "Kenapa reaksinya justru muncul"
+  ],
+  [
+   5.16,
+   6.15,
+   "setelah digigit?"
+  ],
+  [
+   6.72,
+   8.72,
+   "Normalnya, kulit menjadi penghalang"
+  ],
+  [
+   8.74,
+   9.72,
+   "antara lingkungan luar"
+  ],
+  [
+   9.72,
+   11.25,
+   "dan jaringan di bawahnya."
+  ],
+  [
+   11.44,
+   13.42,
+   "Saat nyamuk betina mengambil darah,"
+  ],
+  [
+   13.48,
+   14.98,
+   "alat mulutnya menembus kulit"
+  ],
+  [
+   14.98,
+   16.5,
+   "dan memasukkan air liur."
+  ],
+  [
+   16.8,
+   18.0,
+   "Komponen dalam air liur"
+  ],
+  [
+   18.0,
+   19.7,
+   "membantu nyamuk memperoleh darah."
+  ],
+  [
+   19.88,
+   21.2,
+   "Tetapi bagi tubuh,"
+  ],
+  [
+   21.2,
+   22.9,
+   "komponen itu dapat dikenali"
+  ],
+  [
+   22.9,
+   23.6,
+   "sebagai zat asing."
+  ],
+  [
+   23.92,
+   25.8,
+   "Di kulit yang sudah pernah terpapar,"
+  ],
+  [
+   25.8,
+   27.2,
+   "sebagian respons terjadi cepat."
+  ],
+  [
+   27.24,
+   29.2,
+   "Protein dari air liur"
+  ],
+  [
+   29.2,
+   30.42,
+   "dapat memicu sel mast,"
+  ],
+  [
+   30.44,
+   32.45,
+   "antara lain melalui antibodi IgE."
+  ],
+  [
+   32.64,
+   34.4,
+   "Sel mast kemudian melepaskan"
+  ],
+  [
+   34.4,
+   35.65,
+   "histamin dan mediator lain."
+  ],
+  [
+   35.9,
+   37.6,
+   "Pembuluh darah kecil melebar,"
+  ],
+  [
+   37.62,
+   39.6,
+   "dindingnya lebih mudah dilalui cairan"
+  ],
+  [
+   39.62,
+   41.75,
+   "dan terbentuklah kemerahan serta bentol."
+  ],
+  [
+   42.0,
+   43.7,
+   "Histamin dan mediator lain juga"
+  ],
+  [
+   43.7,
+   45.6,
+   "merangsang ujung saraf pendeteksi gatal."
+  ],
+  [
+   46.0,
+   48.5,
+   "Sinyalnya berjalan ke sistem saraf pusat;"
+  ],
+  [
+   48.66,
+   50.46,
+   "di situlah kita merasakan"
+  ],
+  [
+   50.46,
+   51.4,
+   "dorongan untuk menggaruk."
+  ],
+  [
+   51.6,
+   53.45,
+   "Ada pula respons yang muncul lebih lambat:"
+  ],
+  [
+   53.48,
+   55.95,
+   "sel-sel imun berkumpul di lokasi gigitan"
+  ],
+  [
+   55.98,
+   57.9,
+   "sehingga benjolan dan gatal dapat"
+  ],
+  [
+   57.92,
+   59.5,
+   "bertahan setelah nyamuk pergi."
+  ],
+  [
+   59.84,
+   61.16,
+   "Besarnya respons berbeda"
+  ],
+  [
+   61.16,
+   62.2,
+   "pada setiap orang."
+  ],
+  [
+   62.48,
+   64.2,
+   "Kalau reaksinya berlebihan,"
+  ],
+  [
+   64.2,
+   66.05,
+   "bengkak dan kemerahan dapat meluas."
+  ],
+  [
+   66.32,
+   67.7,
+   "Menggaruk sampai kulit lecet juga"
+  ],
+  [
+   67.7,
+   68.9,
+   "merusak penghalang kulit"
+  ],
+  [
+   68.9,
+   70.6,
+   "dan meningkatkan peluang infeksi."
+  ],
+  [
+   70.84,
+   72.7,
+   "Jadi, bentolnya adalah hasil"
+  ],
+  [
+   72.7,
+   74.22,
+   "interaksi air liur nyamuk,"
+  ],
+  [
+   74.24,
+   76.45,
+   "respons imun, pembuluh darah,"
+  ],
+  [
+   76.48,
+   77.6,
+   "dan saraf gatal."
+  ]
+ ]
+}
