@@ -1,0 +1,105 @@
+{
+ "id": "biomarker-kardiovaskular-adiposa",
+ "judul": "Biomarker risiko kardiovaskular (hs-CRP, Homosistein, Lp-PLA₂, PAPP-A, sCD40L) dan GLP-1",
+ "slides": [
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80
+ ],
+ "soal": [
+  191
+ ],
+ "pemicu": "Jika kadar kolesterol LDL pasien normal, biomarker apa saja yang tetap dapat mendeteksi risiko inflamasi vaskular, ruptur plak, dan sindrom koroner akut (ACS)?",
+ "dariNol": "Penilaian risiko kardiovaskular modern tidak hanya memakai profil lipid, melainkan menggabungkan **empat kelompok biomarker**: **marker terkait lipid** (LDL, Apo B, Lp(a), sd-LDL), **marker inflamasi** (hs-CRP, Lp-PLA₂, SAA), **marker stres oksidatif** (ox-LDL, MPO, F2-isoprostane), dan **marker fungsi vaskular / trombosis / ruptur plak** (homosistein, fibrinogen, D-dimer, vWF, PAI-1, PAPP-A, sCD40L — slide 63–76).",
+ "standar": "{{img:s67c}}\n{{tabel:0}}\n### Jaringan Adiposa dan Hormon Usus GLP-1 (Slide 77–80)\nSelera makan dan homeostasis energi diatur oleh interaksi neurohormonal dari jaringan adiposa dan sel enteroendokrin. **GLP-1 (*Glucagon-Like Peptide-1*)** dilepaskan sel L usus setelah rangsangan karbohidrat/lipid dengan 4 efek utama: (1) menekan nafsu makan, (2) meningkatkan *energy expenditure*, (3) menurunkan motilitas usus, dan (4) bekerja sebagai ***incretin*** yang memperkuat sekresi insulin postprandial.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Biomarker risiko kardiovaskular mencakup 4 kelompok: **terkait lipid, inflamasi, stres oksidatif, dan fungsi vaskular** (**semua benar**).",
+  "**hs-CRP**: <1 rendah, 1–3 sedang, >3 tinggi, **>10 mg/L = respons fase akut** (abaikan, ulang 3 minggu).",
+  "**Lp-PLA₂** = inflamasi **vaskular** (makrofag); **PAPP-A** = **ruptur plak** (deteksi ACS meski Troponin negatif); **Homosistein >10 µmol/L** = risiko aterosklerosis/trombosis."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #191**: *\"Biomarker yang digunakan untuk menilai risiko kardiovaskular\"* (marker stres oksidatif, inflamasi, terkait lipid, fungsi vaskular) → **Semua benar (E)**!"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Biomarker Kardiovaskular Modern dan Nilai Kritisnya (slide 67–76)",
+   "kolom": [
+    "Biomarker",
+    "Asal & Peran Patologis",
+    "Ambang Klinis & Makna"
+   ],
+   "baris": [
+    [
+     "**hs-CRP**",
+     "Dibuat **hati** (inflamasi **sistemik**); variabilitas biologis tinggi",
+     "**<1 mg/L** risiko rendah, **1–3 mg/L** sedang, **>3 mg/L** tinggi; **>10 mg/L** = respons fase akut (ulang 3 mgg); 10–50 infeksi virus, 50–200 bakteri, >200 berat/trauma"
+    ],
+    [
+     "**Homosistein**",
+     "Asam amino hasil metabolisme daging",
+     "**> 10 µmol/L** terkait aterosklerosis, serangan jantung, stroke, trombosis"
+    ],
+    [
+     "**Lp-PLA₂**",
+     "Dibuat **makrofag** (inflamasi **vaskular**), 80% di LDL & 20% di HDL; variabilitas minimal",
+     "Tinggi → risiko PJK **2×** (bila + CRP tinggi → **3×**, bahkan saat LDL-C normal!)"
+    ],
+    [
+     "**PAPP-A**",
+     "Metalloproteinase pada **plak yang koyak** (tidak pada plak stabil) → **penanda ruptur plak**",
+     "**> 2,9 mIU/L** risiko CVD 4,6×; *cut-off* ACS **10 mIU/L** (muncul 2–30 jam; deteksi ACS saat **Troponin masih negatif**)"
+    ],
+    [
+     "**sCD40 Ligand**",
+     "Dilepaskan trombosit teraktivasi (protrombotik)",
+     "Tinggi pada ACS → risiko kematian & infark berulang independen dari Troponin/CRP"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan utama antara CRP dan Lp-PLA₂ sebagai penanda inflamasi kardiovaskular?",
+   "jawab": "CRP dibuat di hati dan mencerminkan inflamasi sistemik (mudah naik pada infeksi apa pun), sedangkan Lp-PLA₂ dibuat makrofag di dinding plak sehingga lebih spesifik untuk inflamasi vaskular dengan variabilitas biologis minimal."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Stratifikasi risiko PJK berdasarkan hs-CRP (slide 67)",
+   "belakang": "<1 mg/L rendah; 1–3 mg/L sedang; >3 mg/L tinggi; >10 mg/L fase akut (ulang 3 minggu)"
+  },
+  {
+   "depan": "Penanda ruptur plak yang bisa mendeteksi ACS saat Troponin negatif",
+   "belakang": "PAPP-A (Pregnancy-Associated Plasma Protein A, cut-off ACS 10 mIU/L)"
+  }
+ ],
+ "istilah": [
+  "hs-crp",
+  "lp-pla2"
+ ],
+ "tautan": [
+  "diabetes-mellitus",
+  "enzim-hati-jantung-pankreas"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,60 @@
+{
+ "id": "algoritma-tradisional-reverse",
+ "judul": "Algoritma Tradisional vs Reverse Algorithm, 3 kasus klinis, dan catatan ISK",
+ "slides": [
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "soal": [
+  418
+ ],
+ "pemicu": "Bagaimana perbandingan Algoritma Tradisional dan Reverse Algorithm pada skrining sifilis, bagaimana menilai respons terapi RPR, dan bagaimana analisis soal lintas bab tentang ISK wanita?",
+ "dariNol": "### 1. Algoritma Tradisional vs *Reverse Algorithm* (Slide 21–25)",
+ "standar": "| Aspek | Algoritma Tradisional (CDC) | *Reverse Algorithm* |\n|---|---|---|\n| **Langkah 1 (Skrining)** | **Non-treponemal** (RPR/VDRL) | **Treponemal otomatis** (EIA / MFI) |\n| **Langkah 2 (Konfirmasi)** | **Treponemal** (FTA-ABS / TPHA) bila RPR reaktif | **Non-treponemal (RPR)** bila EIA reaktif |\n| **Langkah 3 (Diskordan)** | Tidak diperlukan | Jika EIA (+) tetapi RPR (−) → **Uji Treponemal ke-2 (TP-PA)** |\n| **Kelebihan / Batasan** | Cepat, murah, berkorelasi dengan aktivitas penyakit; cocok lab kecil | *Throughput* tinggi (>500 serum/shift), objektif, deteksi sifilis sangat dini lebih banyak; biaya lebih tinggi & ~56% EIA(+) berstatus RPR(−) |\n### 2. Interpretasi 3 Kasus Klinis *Reverse Algorithm* (Slide 26–31)\n- **Kasus #1 (Pria 37 th HIV, ruam telapak tangan/kaki; EIA +, RPR + 1:64)**: **Sifilis aktif belum/baru diobati** → evaluasi terapi langsung memakai RPR (**penurunan titer RPR 4× lipat**, misal **1:64 → 1:16**, menandakan respons terapi adekuat).\n- **Kasus #2 (Wanita hamil trimester 1; EIA +, RPR −, TP-PA −)**: **Kemungkinan besar positif palsu skrining (negatif sifilis)** — sering dijumpai pada kehamilan; IgM sifilis tidak direkomendasikan untuk skrining hamil rutin.\n- **Kasus #3 (Pria 50 th pra-transplantasi ginjal; EIA +, RPR −, TP-PA +)**: **Evaluasi riwayat & klinis wajib** → karena tak ada riwayat pengobatan sebelumnya, diterapi sebagai kemungkinan **sifilis laten**.\n### 3. Catatan Lintas Bab: ISK Wanita & Kultur Anaerob Sekret Vagina (#418)\nSecara anatomis, **wanita lebih mudah mengalami infeksi saluran kemih (ISK)** karena uretra lebih pendek dan dekat dengan anus. Sementara itu, **sekret vagina tidak dianjurkan untuk kultur anaerob rutin** karena vagina secara normal sudah kaya flora bakteri anaerob (dibahas pada bab Daerah Steril & Tidak Steril). Kedua pernyataan tersebut benar namun **tidak berhubungan sebab-akibat**.\n{{kotak:0}}\n{{viz:sifilis-algoritma}}\n",
+ "ringkas": [
+  "**Respons terapi sifilis adekuat** = **penurunan titer RPR ≥ 4× lipat** (misal 1:64 → 1:16); pada *Reverse Algorithm*, hasil diskordan **EIA(+) / RPR(−)** wajib diselesaikan dengan **uji treponemal ke-2 (TP-PA)**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #418 (sebab-akibat)**: *Wanita lebih mudah kena ISK* (**Benar**) SEBAB *Sekret vagina tidak dapat dikultur anaerob* (**Benar**, kaya flora anaerob normal, tetapi tidak menyebabkan ISK) → kunci **B (Benar–Benar–Tidak berhubungan)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana interpretasi hasil Reverse Algorithm bila EIA positif, RPR negatif, lalu uji konfirmasi TP-PA juga negatif pada ibu hamil trimester pertama?",
+   "jawab": "Kemungkinan besar positif palsu skrining (negatif sifilis), karena hasil positif palsu serologi tidak jarang terjadi pada kehamilan."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Kriteria respons terapi sifilis yang adekuat pada pemantauan RPR",
+   "belakang": "Penurunan titer RPR ≥ 4 kali lipat (misalnya dari 1:64 turun menjadi 1:16)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "daerah-steril-tidak-steril"
+ ],
+ "perluDicek": [
+  "⚠️ Soal #418 bersifat lintas bab (Daerah Steril & Tidak Steril, tidak ada di slide sifilis) dan berstatus QC *cek-slide* (bila alasan dinilai kurang tepat/salah secara teknis, kunci alternatifnya C)."
+ ],
+ "visual": [
+  {
+   "id": "sifilis-algoritma",
+   "tipe": "spec",
+   "file": "content/visual/sifilis-algoritma.json"
+  }
+ ]
+}

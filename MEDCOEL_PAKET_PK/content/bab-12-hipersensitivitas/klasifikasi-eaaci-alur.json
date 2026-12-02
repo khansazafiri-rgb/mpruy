@@ -1,0 +1,39 @@
+{
+ "id": "klasifikasi-eaaci-alur",
+ "judul": "Definisi kunci, evolusi klasifikasi EAACI 2023 (Tipe I–VII), dan alur diagnostik alergi",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "soal": [],
+ "pemicu": "Apa perbedaan sensitisasi vs alergi klinis, bagaimana perluasan klasifikasi Gell & Coombs menjadi 7 tipe menurut EAACI 2023, dan bagaimana tahapan alur diagnostik alergi?",
+ "dariNol": "**Hipersensitivitas** adalah respons yang tidak diinginkan/merusak akibat disfungsi sel jaringan atau reaksi berlebih sistem imun; **alergi** melibatkan reaksi abnormal terhadap stimulus eksogen; **anafilaksis** adalah reaksi alergi sistemik berat, cepat, dan berpotensi fatal (Jutel et al., EAACI 2023; slide 2). Prinsip penting: **sensitisasi ≠ alergi** — sensitisasi hanyalah pengenalan imunologis (IgE ada), sedangkan alergi menuntut gejala klinis yang relevan dan dapat direproduksi.",
+ "standar": "### Klasifikasi Hipersensitivitas EAACI 2023 (Slide 3–7)\nKlasifikasi klasik **Gell & Coombs (1963)** (Tipe I–IV) diperluas oleh **EAACI 2023** menjadi **7 tipe (9 subtipe)**:\n| Kelompok | Tipe | Mekanisme Utama | Contoh Klinis |\n|---|---|---|---|\n| **Antibodi** | **I** | Segera, diperantarai **IgE** | Rinitis alergi (AR), asma, dermatitis atopik (AD), urtikaria, alergi makanan/obat/bisa |\n| **Antibodi** | **II** | Sitotoksisitas **IgG / IgM** (komplemen, ADCC) | Sitopenia akibat obat, AIHA, ITP, HDFN, reaksi transfusi, Goodpasture |\n| **Antibodi** | **III** | **Kompleks imun** (Ag larut + IgG/IgM) | *Serum sickness*, Arthus, vaskulitis obat, SLE, GN pascastreptokokus |\n| **Seluler (Sel T)** | **IVa (T1)** | **Th1 / Tc1**, **IFN-γ**, makrofag M1 | **Dermatitis kontak alergi**, penyakit Celiac, HP kronis |\n| **Seluler (Sel T)** | **IVb (T2)** | **Th2 / ILC2**, IL-4/5/13, eosinofil | Asma T2, AD, CRSwNP, EoE |\n| **Seluler (Sel T)** | **IVc (T3)** | **Th17**, IL-17, neutrofil | Asma neutrofilik, AD, CRSwNP |\n| **Jaringan & Kimia** | **V – VII** | V: defek sawar epitel; VI: metabolik (obesitas); VII: kimia langsung (NSAID/MRGPRX2) | Asma terkait obesitas, hipersensitivitas NSAID (N-ERD/AERD) |\n- **Alur diagnostik alergi (Slide 8)**: riwayat klinis → *in vivo* (**Skin Prick Test**) → *in vitro* serologi (**IgE total & spesifik**) → molekuler/seluler (**CRD, BAT**) → uji provokasi (*Oral Food Challenge* / OFC sebagai standar rujukan).\n",
+ "ringkas": [
+  "**Sensitisasi ≠ alergi**; **EAACI 2023** memperluas Gell & Coombs menjadi **Tipe I–III (antibodi)**, **IVa–c (sel T: T1/T2/T3)**, dan **V–VII (sawar epitel, metabolik, kimia langsung)**."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa hasil pemeriksaan IgE spesifik yang positif tidak otomatis membuktikan bahwa pasien menderita alergi klinis?",
+   "jawab": "Karena hasil IgE positif hanya menunjukkan sensitisasi (pengenalan imunologis), sedangkan diagnosis alergi memerlukan korelasi dengan gejala klinis yang relevan dan dapat direproduksi saat paparan."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "3 program respons imun pada Hipersensitivitas Tipe IV menurut EAACI 2023",
+   "belakang": "IVa = T1 (Th1/IFN-γ); IVb = T2 (Th2/IL-4,5,13/eosinofil); IVc = T3 (Th17/IL-17/neutrofil)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

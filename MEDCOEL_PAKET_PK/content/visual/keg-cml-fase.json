@@ -1,0 +1,51 @@
+{
+ "id": "keg-cml-fase",
+ "jenis": "tahap",
+ "judul": "Perjalanan CML: dari fase kronik sampai krisis blast",
+ "caption": "Geser untuk melihat tiap fase. Kromosom Philadelphia (BCR-ABL) ada sejak awal; yang berubah adalah persentase blast.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Persentase blast per fase dari kriteria umum; periksa dengan slide dosen.",
+ "cek": [
+  "Philadelphia",
+  "BCR-ABL",
+  "krisis blast"
+ ],
+ "batas": {
+  "setelah": 1,
+  "teks": "Mulai tak terkendali"
+ },
+ "tahap": [
+  {
+   "label": "Kronik",
+   "judul": "Fase kronik",
+   "nada": "good",
+   "butir": [
+    "Leukositosis dengan semua tahap maturasi (mielosit, metamielosit, band).",
+    "Blast < 10% (umumnya sedikit).",
+    "Splenomegali; LAP score rendah."
+   ],
+   "catatan": "Responsif terhadap inhibitor tirosin kinase."
+  },
+  {
+   "label": "Akselerasi",
+   "judul": "Fase akselerasi",
+   "nada": "warn",
+   "butir": [
+    "Blast 10–19%, basofilia meningkat.",
+    "Trombositopenia/trombositosis tak terkontrol.",
+    "Sitogenetik tambahan."
+   ]
+  },
+  {
+   "label": "Krisis blast",
+   "judul": "Krisis blast",
+   "nada": "bad",
+   "butir": [
+    "Blast ≥ 20% (menyerupai leukemia akut, mieloid atau limfoid).",
+    "Prognosis buruk."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "agd-interpretasi",
+ "judul": "Pemeriksaan Analisis Gas Darah (AGD) dan langkah interpretasinya",
+ "slides": [
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22
+ ],
+ "soal": [
+  247,
+  248,
+  250,
+  252,
+  253,
+  255
+ ],
+ "pemicu": "Syarat spesimen apa yang wajib dipenuhi pada Analisis Gas Darah (AGD), berapa nilai normal darah arteri, dan bagaimana membedakan kelainan terkompensasi, tanpa kompensasi, dan gangguan campuran (mixed)?",
+ "dariNol": "**Analisis Gas Darah (AGD / *Blood Gas Analysis*)** adalah pemeriksaan laboratorium utama untuk menilai status asam-basa darah (slide 15–16).",
+ "standar": "- **Syarat spesimen AGD**: **darah arteri**, antikoagulan **heparin**, dan kondisi **anaerob** (bebas gelembung udara agar gas tidak berdifusi keluar/masuk).\n{{img:s17c}}\n### 5 Contoh Interpretasi AGD dari Slide Kuliah (Slide 18–22)\nLangkah cepat: (1) cek **pH** → asidosis (<7,35) atau alkalosis (>7,45); (2) cocokkan arah **pCO₂** dan **HCO₃⁻** terhadap pH untuk menentukan kelainan **primer**; (3) cek parameter satunya: masih normal = **tanpa kompensasi**, bergerak berlawanan arah pH = **dengan kompensasi**, bergerak searah pH (sama-sama bikin asidosis/alkalosis) = **gangguan campuran (*mixed*)**.\n| Slide | pH (7,35–7,45) | pCO₂ (35–45 mmHg) | HCO₃⁻ (22–26 mmol/L) | Interpretasi Status Asam-Basa |\n|---|---|---|---|---|\n| **18** | 7,22 (↓) | 15 (↓) | 6 (↓) | **Asidosis metabolik dengan kompensasi alkalosis respiratorik** |\n| **19** | 7,50 (↑) | 42 (N) | 33 (↑) | **Alkalosis metabolik tanpa kompensasi** |\n| **20** | 7,48 (↑) | 32 (↓) | 21 (↓) | **Alkalosis respiratorik dengan kompensasi asidosis metabolik** |\n| **21** | 7,49 (↑) | 32 (↓) | 24 (N) | **Alkalosis respiratorik tanpa kompensasi** |\n| **22** | 7,20 (↓) | 54 (↑) | 21 (↓) | **Asidosis respiratorik + asidosis metabolik (*mixed disorder*)** |\n{{kotak:0}}\n{{viz:asam-pohon}}\n",
+ "ringkas": [
+  "Syarat AGD: **darah arteri + heparin + anaerob**. Rujukan arteri: **pH 7,35–7,45**, **pCO₂ 35–45 mmHg**, **HCO₃⁻ 22–26 mEq/L**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Enam soal terfokus di sini: (1) **Pemeriksaan untuk menilai kelainan asam-basa darah** (#247, #252, #255) = **Analisis Gas Darah (AGD)**. (2) **Soal #248** (pH 7,50; pCO₂ 42; HCO₃⁻ 33 — identik slide 19): pH ↑ & HCO₃⁻ ↑, pCO₂ normal → **Alkalosis metabolik tanpa kompensasi (A)**. (3) **Soal #250 & #253** (pH 7,48; pCO₂ 32; HCO₃⁻ 21 — identik slide 20): pH ↑ & pCO₂ ↓ (primer alkalosis respiratorik), HCO₃⁻ ikut ↓ → **Alkalosis respiratorik dengan kompensasi asidosis metabolik**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Interpretasikan hasil AGD berikut: pH 7,20; pCO₂ 54 mmHg; HCO₃⁻ 21 mmol/L!",
+   "jawab": "Asidosis respiratorik + asidosis metabolik (gangguan campuran / mixed disorder), karena pCO₂ naik (asidosis respiratorik) sekaligus HCO₃⁻ turun (asidosis metabolik) tanpa ada mekanisme kompensasi."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Interpretasi AGD: pH 7,48 | pCO₂ 32 mmHg | HCO₃⁻ 21 mmol/L",
+   "belakang": "Alkalosis respiratorik dengan kompensasi asidosis metabolik"
+  }
+ ],
+ "istilah": [
+  "agd"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "asam-pohon",
+   "tipe": "spec",
+   "file": "content/visual/asam-pohon.json"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "asam-basa-elektrolit",
+ "no": 17,
+ "judul": "Gangguan Asam Basa / Elektrolit",
+ "judulId": "Regulasi pH (buffer, ginjal, paru), klasifikasi & kompensasi asam-basa, interpretasi Analisis Gas Darah (AGD), distribusi elektrolit intrasel vs ekstrasel, dan nilai kritis elektrolit",
+ "sumberPpt": "16. Gangguan asam basa_elektrolit.pdf",
+ "kolomSoal": "Gangguan Asam Basa / Elektrolit",
+ "pembuka": {
+  "pertanyaan": "Seorang pasien memiliki hasil Analisis Gas Darah: pH 7,48 (N 7,35–7,45), pCO₂ 32 mmHg (N 35–45), dan HCO₃⁻ 21 mmol/L (N 22–26). Kelainan primer apa yang sedang terjadi, dan mengapa kadar bikarbonatnya ikut turun?",
+  "jawabanDiBagian": "agd-interpretasi"
+ },
+ "urutan": [
+  "regulasi-asam-basa",
+  "agd-interpretasi",
+  "elektrolit-kompartemen",
+  "nilai-rujukan-kritis-kalsium",
+  "kasus-asam-basa-elektrolit"
+ ],
+ "slideTotal": 31,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "referensi",
+  "3": "daftar topik",
+  "4": "pembatas asam basa",
+  "23": "pembatas elektrolit",
+  "31": "penutup"
+ },
+ "peta": null,
+ "ppt": "16. Gangguan asam basa_elektrolit.pdf"
+}

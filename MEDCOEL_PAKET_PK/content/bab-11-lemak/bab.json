@@ -1,0 +1,29 @@
+{
+ "id": "lemak",
+ "no": 11,
+ "judul": "Pemeriksaan Lab. Gangguan Lemak",
+ "judulId": "Lipoprotein, aterosklerosis (sd-LDL, ox-LDL, HDL), dislipidemia & Friedewald, hiperkolesterolemia familial, sindroma metabolik, dan biomarker kardiovaskular",
+ "sumberPpt": "11. Pem. lab. gangguan lemak.pdf",
+ "kolomSoal": "Pem. lab. gangguan lemak",
+ "pembuka": {
+  "pertanyaan": "Seorang anak laki-laki berusia 4 tahun memiliki kadar kolesterol total 900 mg/dL, sementara kedua orang tuanya juga mengidap hiperkolesterolemia sejak kecil. Reseptor apa yang rusak di dalam hatinya, mengapa lipoprotein membutuhkan selubung apoprotein untuk beredar di darah, dan berapa peluang anaknya kelak mewarisi kondisi yang sama?",
+  "jawabanDiBagian": "hiperkolesterolemia-familial-terapi"
+ },
+ "urutan": [
+  "patokimia-lipoprotein-apoprotein",
+  "aterosklerosis-sdldl-oxldl-hdl",
+  "dislipidemia-friedewald-fredrickson",
+  "hiperkolesterolemia-familial-terapi",
+  "tg-sindroma-metabolik",
+  "biomarker-kardiovaskular-adiposa"
+ ],
+ "slideTotal": 81,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "tautan slideshare",
+  "4": "daftar topik",
+  "81": "penutup"
+ },
+ "peta": null,
+ "ppt": "11. Pem. lab. gangguan lemak.pdf"
+}

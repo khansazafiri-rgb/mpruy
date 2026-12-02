@@ -1,0 +1,44 @@
+{
+ "id": "tipe-4-hingga-7",
+ "judul": "Hipersensitivitas Tipe IV (sel T / Th1) dan mekanisme Tipe V–VII",
+ "slides": [
+  39,
+  40,
+  41
+ ],
+ "soal": [
+  196,
+  198,
+  200
+ ],
+ "pemicu": "Komponen sel imun apa yang dominan pada hipersensitivitas tipe IV (delayed-type), penyakit apa yang menjadi contoh klasiknya, dan apa inti mekanisme Tipe V, VI, serta VII menurut EAACI 2023?",
+ "dariNol": "### 1. Hipersensitivitas Tipe IV (*Delayed-Type Hypersensitivity*, Slide 39–40)",
+ "standar": "Reaksi imun **seluler (tanpa antibodi)** yang diperantarai secara dominan oleh **limfosit T tersensitisasi** (#198), muncul berjam-jam hingga berhari-hari pascapaparan, dan terbagi menjadi tiga subtipe EAACI 2023:\n- **Tipe IVa (T1 — paling klasik, #196, #200)**: didominasi **limfosit T helper 1 (Th1)** (serta Tc1, ILC1, makrofag M1) yang menyekresikan **IFN-γ dan TNF-α**. Contoh klinis: **dermatitis kontak alergi** (#200), **penyakit Celiac** (penanda serologi: **tTG-IgA, EMA-IgA, DGP-IgA/IgG**; ambang bebas gluten ≤20 ppm), pneumonitis hipersensitivitas kronis, dan reaksi obat lambat. Uji lab: *patch test*, *lymphocyte transformation test*, pelepasan IFN-γ.\n- **Tipe IVb (T2)**: **Th2 / ILC2 / eosinofil** (IL-4, IL-5, IL-13) → asma T2-tinggi, AD, CRSwNP, EoE (lab: eosinofil darah/jaringan, total IgE, FeNO, periostin).\n- **Tipe IVc (T3)**: **Th17 / Tc17 / neutrofil** (IL-17) → asma neutrofilik (lab: neutrofil sputum).\n### 2. Hipersensitivitas Tipe V, VI, dan VII (Slide 41)\n- **Tipe V (Defek sawar epitel)**: mutasi *filaggrin* / kebocoran sawar + disbiosis mikroba → aktivasi T1/T2/T17 & hilangnya Treg (lab: *fecal zonulin*, IgE anti-*S. aureus*).\n- **Tipe VI (Disregulasi metabolik)**: asma terkait obesitas, dimodulasi metabolit bakteri usus (SCFA, triptofan, histamin).\n- **Tipe VII (Respons langsung terhadap bahan kimia)**: hipersensitivitas NSAID (inhibisi COX-1; N-ERD/AERD) dan aktivasi sel mast via **MRGPRX2** (kuinolon, NMBA) — uji IgE *in vitro* negatif, standar rujukan = uji provokasi obat.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Hipersensitivitas Tipe IV (*delayed*)**: diperantarai **limfosit T** (dominan **Th1 / IFN-γ** pada IVa); contoh klasik = **dermatitis kontak alergi** & **penyakit Celiac** (tTG-IgA, EMA-IgA, DGP)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal terfokus pada Tipe IV: (1) **Komponen imun dominan hipersensitivitas tipe IV (DTH)** (#198) = **Limfosit T (D)**. (2) **Sel T yang dominan pada hipersensitivitas tipe IV** (#196) = **T helper 1 / Th1 (B)**. (3) **Penyakit manifestasi hipersensitivitas tipe IV** (#200) = **Dermatitis Kontak (C)** (SLE = tipe III, HDFN = tipe II, alergi makanan & anafilaksis = tipe I)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan tiga penanda serologi utama untuk penyakit Celiac (model Hipersensitivitas Tipe IVa) pada slide 40!",
+   "jawab": "Anti-tissue transglutaminase IgA (tTG-IgA), anti-endomysial IgA (EMA-IgA), dan anti-deamidated gliadin peptide (DGP-IgA/IgG)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Sel imun dominan & penyakit klasik Hipersensitivitas Tipe IV",
+   "belakang": "Limfosit T (dominan Th1 → IFN-γ); contoh klasik: Dermatitis Kontak Alergi"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

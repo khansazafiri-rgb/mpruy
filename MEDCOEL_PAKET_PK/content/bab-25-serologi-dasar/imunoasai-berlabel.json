@@ -1,0 +1,104 @@
+{
+ "id": "imunoasai-berlabel",
+ "judul": "Imunoasai berlabel: fluoresen, enzim (ELISA), imunokromatografi",
+ "slides": [
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "soal": [
+  351
+ ],
+ "pemicu": "Bagaimana lab mendeteksi hormon yang hanya ada sepersejuta gram per mililiter?",
+ "dariNol": "Pada **imunoasai berlabel**, salah satu pereaksi diberi **label** yang menghasilkan sinyal (cahaya, warna, radioaktivitas). Tujuannya **mengukur antigen atau antibodi pada kadar yang sangat kecil (ng atau pg)**. Penggolongannya menurut label: **radioimunoasai**, **imunoasai enzim**, **imunoasai fluoresen**, dan **imunoasai chemiluminescence**.",
+ "standar": "{{tabel:0}}\n{{img:s21c}}\n{{img:s23}}\n{{img:s24}}\n{{img:s25}}\nCara kerja **ELISA** singkatnya: enzim yang dipasang pada antibodi akan mengubah **substrat** tak berwarna menjadi **zat berwarna**. Makin banyak bahan yang dicari, makin banyak antibodi berenzim yang tertahan, makin pekat warnanya, makin tinggi absorban yang terbaca.\nPada **imunokromatografi**, garis **kontrol** menunjukkan strip bekerja (antibodi berlabel berlebih tertangkap di sana), sedangkan garis **uji** hanya muncul bila antigen target ada.\n{{kotak:0}}\n{{kotak:1}}\n",
+ "ringkas": [
+  "Imunoasai berlabel: untuk kadar **sangat kecil (ng/pg)**; label = radioaktif, enzim, fluoresen, chemiluminescence.",
+  "**ELISA**: enzim + substrat → warna → **absorban** (microplate reader); jenis: direct, indirect, sandwich, competitive.",
+  "**Imunokromatografi**: garis uji + garis kontrol; tanpa garis kontrol = invalid."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pertanyaan khas: ‘Untuk mendeteksi analit kadar kecil (pg/mL atau ng/mL) memakai metode…’ → **ELISA**. Presipitasi, aglutinasi, dan fiksasi komplemen bukan metode untuk kadar sangat kecil."
+  },
+  {
+   "jenis": "klinis",
+   "isi": "Tes cepat (imunokromatografi) di slide dicontohkan pada dengue; soal tabulasi #166 juga menyebut HBsAg dan HIV memakai metode imunokromatografi. Hasil selalu dibaca bersama garis kontrol."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Tiga imunoasai berlabel di slide dosen",
+   "kolom": [
+    "Metode",
+    "Label",
+    "Cara hasil dibaca",
+    "Contoh pemakaian di slide"
+   ],
+   "baris": [
+    [
+     "Imunofluoresen (IFA)",
+     "Zat warna fluoresen (fluorokrom) yang dikonjugasikan ke antibodi",
+     "Mikroskop fluoresen; direct atau indirect",
+     "Direct IF: virus rabies di apusan otak; indirect IF: tes **ANA**"
+    ],
+    [
+     "ELISA (enzyme-linked immunosorbent assay)",
+     "Enzim (*horseradish peroxidase*, *alkaline phosphatase*, G6PD, β-D-galaktosidase)",
+     "Enzim + substrat → **warna**; intensitas (absorban) sebanding kadar bahan, dibaca dengan **microplate reader**",
+     "Jenis: direct, indirect, sandwich, competitive"
+    ],
+    [
+     "Imunokromatografi",
+     "Antibodi berlabel zat warna pada strip nitroselulosa",
+     "Garis uji dan garis kontrol terbaca visual",
+     "Tes cepat (*rapid test*), contoh di slide: dengue rapid"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Metode apa yang dipakai untuk mendeteksi analit kadar pg/mL atau ng/mL?",
+   "jawab": "Imunoasai berlabel, contoh ELISA."
+  },
+  {
+   "tanya": "Apa fungsi garis kontrol pada imunokromatografi?",
+   "jawab": "Menunjukkan strip berfungsi: antibodi berlabel berlebih tertangkap di garis kontrol; tanpa garis kontrol, hasil invalid."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Contoh imunoasai berlabel",
+   "belakang": "Radioimunoasai, imunoasai enzim (ELISA), imunofluoresen, chemiluminescence"
+  },
+  {
+   "depan": "Direct vs indirect IF (contoh)",
+   "belakang": "Direct: virus rabies di apusan otak; indirect: tes ANA"
+  },
+  {
+   "depan": "Absorban ELISA berbanding dengan apa?",
+   "belakang": "Kadar bahan yang dilabel; dibaca dengan microplate reader"
+  }
+ ],
+ "istilah": [
+  "ifa",
+  "elisa",
+  "imunokromatografi",
+  "ana"
+ ],
+ "tautan": [
+  "otoimun",
+  "dengue-malaria"
+ ],
+ "perluDicek": [
+  "Dua gambar slide berformat WMF (slide 22 dan 25) tidak bisa dirender di PDF hasil konversi; isi tekstual slide tetap terbaca. Cek slide asli di PowerPoint bila perlu."
+ ],
+ "visual": []
+}

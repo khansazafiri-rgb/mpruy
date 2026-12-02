@@ -1,0 +1,42 @@
+{
+ "id": "nilai-rujukan-kritis-kalsium",
+ "judul": "Nilai rujukan, nilai kritis elektrolit, dan hipokalsemia pascastrumektomi",
+ "slides": [
+  28
+ ],
+ "soal": [
+  245
+ ],
+ "pemicu": "Berapa nilai rujukan serta batas nilai kritis tujuh parameter elektrolit utama, dan mengapa tindakan strumektomi dapat memicu tetani?",
+ "dariNol": "Slide 28 menyajikan batas rujukan dan **nilai kritis** (*critical value*, wajib lapor segera karena mengancam nyawa) untuk tujuh elektrolit:",
+ "standar": "| Elektrolit | Nilai Rujukan | Nilai Kritis |\n|---|---|---|\n| **Natrium (Na⁺)** | **135–147 mEq/L** | **< 120 atau > 160 mEq/L** |\n| **Kalium (K⁺)** | **3,5–5,0 mEq/L** | **< 2,8 atau > 6,7 mEq/L** |\n| **Klorida (Cl⁻)** | **95–105 mEq/L** | **< 75 atau > 125 mEq/L** |\n| **Kalsium Ion (Ca²⁺)** | **1,1–1,35 mmol/L** | **< 0,5 atau > 1,75 mmol/L** |\n| **Kalsium Total** | **8,8–10,3 mg/dL** | **< 6 atau > 13 mg/dL** |\n| **Magnesium (Mg²⁺)** | **1,8–3,0 mg/dL** | **< 1 mg/dL** |\n| **Fosfat** | **2,5–5,0 mg/dL** | **< 1,2 atau > 9 mg/dL** |\n### Catatan Klinis Kalsium: Tetani Pasca-Strumektomi (#245)\nTindakan **strumektomi (tiroidektomi)** berisiko mencederai atau ikut mengangkat kelenjar **paratiroid** yang melekat di posterior tiroid, sehingga menimbulkan hipoparatiroidisme dan **hipokalsemia**. Penurunan kadar kalsium ion ekstrasel meningkatkan eksitabilitas membran neuromuskuler dan memicu spasme otot involunter (**tetani**).\n{{kotak:0}}\n",
+ "ringkas": [
+  "Nilai kritis wajib hafal: **Na <120 / >160 mEq/L**, **K <2,8 / >6,7 mEq/L**, **Ca total <6 / >13 mg/dL**, **Ca²⁺ ion <0,5 / >1,75 mmol/L**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #245** (tipe sebab-akibat): *Pasca strumektomi dapat terjadi tetani* (**Benar**) SEBAB *Strumektomi sebabkan hipokalsemia* (**Benar**, akibat cedera/terangkatnya paratiroid) → keduanya **berhubungan sebab-akibat (A)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa hipokalsemia dapat terjadi pascastrumektomi dan menyebabkan gejala tetani?",
+   "jawab": "Karena kelenjar paratiroid yang terletak di belakang tiroid dapat tercederai atau terangkat saat strumektomi → hormon paratiroid turun → kadar kalsium darah turun (hipokalsemia) → eksitabilitas neuromuskuler meningkat sehingga timbul tetani."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Batas nilai kritis Natrium dan Kalium menurut slide",
+   "belakang": "Natrium: < 120 atau > 160 mEq/L; Kalium: < 2,8 atau > 6,7 mEq/L"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Mekanisme tetani akibat hipokalsemia pascastrumektomi (#245) merupakan catatan klinis dari soal/textbook di luar slide 16."
+ ],
+ "visual": []
+}

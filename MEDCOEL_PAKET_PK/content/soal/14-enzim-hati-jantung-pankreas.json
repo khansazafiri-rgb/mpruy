@@ -1,0 +1,394 @@
+{
+ "bab": "enzim-hati-jantung-pankreas",
+ "judul": "Pemeriksaan Enzim pada Faal Hati, Jantung & Pankreas",
+ "jumlah": 13,
+ "soal": [
+  {
+   "id": "enzim-hati-jantung-pankreas-219",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 219,
+   "tipe": "mcq",
+   "subtopik": "enzim-jantung",
+   "stem": "Pemeriksaan spesifik untuk kerusakan sel jantung:",
+   "opsi": {
+    "A": "CK total",
+    "B": "AST (hepar)",
+    "C": "ALT (hepar, spesifik)",
+    "D": "Troponin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Troponin jantung (cTnI atau cTnT) merupakan biomarker paling sensitif dan spesifik untuk mendeteksi nekrosis atau kerusakan sel otot jantung (miokardium).",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-jantung",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-220",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 220,
+   "tipe": "short",
+   "subtopik": "enzim-kolestasis-lainnya",
+   "stem": "Urin spt teh, ALT meningkat 4 kali, Sgot sgpt sedikit meningkat, kolesterol meningkat, bilirubin total 20, bilirubin terkonjugasi 16. Maka: (PILGAN nya lupa)",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Ikterus obstruktif (kolestasis ekstrahepatik/pascahepatik): ditandai urin seperti teh (bilirubinuria), dominasi bilirubin terkonjugasi (16 dari 20 mg/dL), peningkatan kolesterol, dan peningkatan enzim kolestasis (ALP/GGT) jauh lebih tinggi dibanding transaminase.",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-kolestasis-lainnya",
+   "catatanSoal": "Soal tanpa pilihan: pilihan aslinya tidak tercatat di tabulasi (tertulis 'PILGAN nya lupa'). Hanya jawaban dan pembahasan yang tersedia.",
+   "qc": {
+    "catatan": "soal tanpa pilihan (hanya jawaban)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-221",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 221,
+   "tipe": "mcq",
+   "subtopik": "enzim-pankreas",
+   "stem": "Marker untuk pankreatitis akut adalah:",
+   "opsi": {
+    "A": "CKMB",
+    "B": "Lipase",
+    "C": "Amilase",
+    "D": "Tripsin",
+    "E": "PCT"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Lipase serum merupakan penanda laboratorium yang lebih spesifik dan bertahan meningkat lebih lama dibanding amilase untuk menegakkan diagnosis pankreatitis akut.",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-pankreas",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Kunci lipase (lebih spesifik dan bertahan lebih lama). Amilase (opsi C) juga penanda pankreatitis akut, jadi soal kurang tegas.",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Kunci lipase (lebih spesifik dan bertahan lebih lama). Amilase (opsi C) juga penanda pankreatitis akut, jadi soal kurang tegas."
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-222",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 222,
+   "tipe": "mcq",
+   "subtopik": "enzim-jantung",
+   "stem": "Creatine kinase spesifik jantung:",
+   "opsi": {
+    "A": "CK total",
+    "B": "CK BB",
+    "C": "CK MB",
+    "D": "CK BM",
+    "E": "CK MM"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Isoenzim CK-MB (Creatine Kinase-MB) merupakan fraksi kreatin kinase yang paling spesifik terdapat pada jaringan otot jantung, sedangkan CK-MM di otot rangka dan CK-BB di otak.",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-jantung",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-223",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 223,
+   "tipe": "mcq",
+   "subtopik": "enzim-kolestasis-lainnya",
+   "stem": "Ny S, 42 th datang ke RS dengan keluhan utama nyeri pada perut kanan atas sejak 3 hari yang lalu makin memburuk dan disertai dengan kulit yang kekuningan. Ia juga mengeluh mengalami mual dan muntah. Rasa nyeri berkurang bila pasien membungkukkan badannya. Pemeriksaan klinis : Murphy’s sign positif. Hasil pemeriksaan lab : total bilirubin 10 mg/dl, conjugated bilirubin 8 mg/dl, Alkaline Phosphatase sangat meningkat, SGOT dan SGPT meningkat ringan, kadar albumin masih dalam batas normal. Pasien ini dicurigai menderita",
+   "opsi": {
+    "A": "Hepatoma",
+    "B": "Ikterus obstruktif yg disebabkan kolelitiasis",
+    "C": "Sirosis Hepatis",
+    "D": "Hepatitis Virus Kronis",
+    "E": "Hepatitis Virus Akut"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Nyeri perut kanan atas dengan Murphy's sign positif, ikterus dominan bilirubin terkonjugasi (8/10 mg/dL), dan lonjakan ALP jauh melampaui transaminase khas untuk ikterus obstruktif akibat kolelitiasis.",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-kolestasis-lainnya",
+   "qc": {
+    "catatan": "kunci jauh lebih panjang dari opsi lain (cueing)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-224",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 224,
+   "tipe": "mcq",
+   "subtopik": "enzim-jantung",
+   "stem": "Pemeriksaan laboratorium berikut paling spesifik menentukan kerusakan pada otot jantung terutama pada penyakit jantung koroner adalah",
+   "opsi": {
+    "A": "CK total",
+    "B": "SGOT atau AST",
+    "C": "Kreatinin",
+    "D": "LDH",
+    "E": "Troponin"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Troponin jantung (cTnI/cTnT) adalah baku emas biomarker paling spesifik untuk mendeteksi jejas miokard pada sindrom koroner akut / penyakit jantung koroner.",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-jantung",
+   "qc": {
+    "catatan": "soal mirip/duplikat #227"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-225",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 225,
+   "tipe": "mcq",
+   "subtopik": "enzim-jantung",
+   "stem": "Jenis enzim creatine kinase paling spesifik untuk jantung adalah",
+   "opsi": {
+    "A": "Kreatinin",
+    "B": "CK Total",
+    "C": "CK BB",
+    "D": "CK MM",
+    "E": "CK MB"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "CK-MB merupakan isoenzim kreatin kinase yang paling spesifik untuk miokardium jantung dibanding CK-MM (otot rangka) maupun CK-BB (otak).",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-jantung",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-226",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 226,
+   "tipe": "mcq",
+   "subtopik": "enzim-kolestasis-lainnya",
+   "stem": "Berikut pernyataan yang benar mengenai Kern Iterus:",
+   "opsi": {
+    "A": "Peningkatan bilirubin tidak terkonjugasi pada neonatus &g; 15 mg/dL",
+    "B": "Peningkatan bilirubin tidak terkonjugasi akan melalui sawar darah otak pada neonatus menyebabkan kerusakan pada basal ganglia otak",
+    "C": "Gejala yang terjadi dapat berupa kejang hingga kerusakan otak permanen",
+    "D": "Pernyataan A,B,C benar",
+    "E": "Semua pernyataan salah"
+   },
+   "kunci": "D",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "pembahasan": {
+    "benar": "Kern ikterus timbul akibat kadar bilirubin indirek tinggi pada neonatus yang menembus sawar darah otak, merusak ganglia basalis, dan menimbulkan kejang hingga kerusakan otak permanen (A, B, C benar).",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-kolestasis-lainnya",
+   "qcKunci": {
+    "hasil": "cek-slide",
+    "catatan": "Pernyataan A menyebut ambang >15 mg/dL (teks soal rusak: '&g;'). Ambang kern ikterus umumnya lebih tinggi dan bergantung usia/berat badan. Cek slide.",
+    "usulan": "D",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Pernyataan A menyebut ambang >15 mg/dL (teks soal rusak: '&g;'). Ambang kern ikterus umumnya lebih tinggi dan bergantung usia/berat badan. Cek slide. Usulan kunci: D."
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-227",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 227,
+   "tipe": "mcq",
+   "subtopik": "enzim-jantung",
+   "stem": "Pemeriksaan laboratorium berikut paling spesifik menentukan kerusakan pada otot jantung terutama pada penyakit jantung koroner adalah: Pilih salah satu:",
+   "opsi": {
+    "A": "LDH",
+    "B": "CK total",
+    "C": "SGOT atau AST",
+    "D": "Troponin",
+    "E": "Kreatinin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Troponin (cTnI dan cTnT) merupakan penanda biokimia paling spesifik untuk kerusakan kardiomiosit pada penyakit jantung koroner.",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-jantung",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-228",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 228,
+   "tipe": "mcq",
+   "subtopik": "enzim-pankreas",
+   "stem": "Pemeriksaan laboratorium paling spesifik untuk mendeteksi kerusakan pankreas terutama pada pankreatitis akut adalah:",
+   "opsi": {
+    "A": "SGOT atau AST",
+    "B": "SGPT atau ALT",
+    "C": "Alkali Fosfatase",
+    "D": "Gamma GT",
+    "E": "Lipase"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Lipase pankreas merupakan enzim paling spesifik untuk mendeteksi kerusakan jaringan pankreas pada pankreatitis akut dibanding amilase atau enzim hati lainnya.",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-pankreas",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-229",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 229,
+   "tipe": "mcq",
+   "subtopik": "enzim-hati-aminotransferase",
+   "stem": "Laki-laki 20 tahun datang ke instalasi gawat darurat dengan keluhan demam, nyeri perut, nafsu makan menurun, kadang-kadang mual dan muntah, serta badan terasa lemah. Pemeriksaan fisik didapatkan suhu 39,5°C, nadi 82x/menit, tensi 94/85 mmHg. Pemeriksaan fisik: pasien tampak sakit, kesadaran menurun, pemeriksaan regio abdomen didapatkan perut supel, pada perabaan hati dan limpa membesar, tak tampak jaundice. Didapatkan bercak merah (rose spot) di kulit. Bila hasil pemeriksaan laboratorium di atas ditemukan: Leukosit : 3700/μL Platelet : 7600/μL AST : 268 U/L ALT : 344 U/L Pemeriksaan laboratorium yang disarankan selanjutnya untuk menunjang penegakan diagnosis adalah:",
+   "opsi": {
+    "A": "Kultur tinja",
+    "B": "Kultur darah",
+    "C": "Kultur sputum",
+    "D": "Kultur cairan serebrospinalis",
+    "E": "Kultur urine"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kultur darah merupakan baku emas pemeriksaan mikrobiologi untuk menegakkan diagnosis demam tifoid (Salmonella typhi), terutama pada minggu pertama penyakit.",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-hati-aminotransferase",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-230",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 230,
+   "tipe": "mcq",
+   "subtopik": "enzim-jantung",
+   "stem": "Jenis enzim creatine kinase paling spesifik untuk jantung adalah:",
+   "opsi": {
+    "A": "CK MB",
+    "B": "CK total",
+    "C": "CK BB",
+    "D": "Kreatinin",
+    "E": "CK MM"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Isoenzim CK-MB merupakan jenis kreatin kinase yang paling spesifik mencerminkan kerusakan otot jantung.",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-jantung",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "enzim-hati-jantung-pankreas-231",
+   "bab": "enzim-hati-jantung-pankreas",
+   "nomorAsli": 231,
+   "tipe": "mcq",
+   "subtopik": "enzim-kolestasis-lainnya",
+   "stem": "Berikut pernyataan yang BENAR mengenai alkaline fosfatase:",
+   "opsi": {
+    "A": "Lokasi enzim ALP pada sitoplasma sel hepatosit",
+    "B": "Enzim ALP dapat meningkat pada keadaan penyakit neurologic",
+    "C": "Pada remaja dapat terjadi peningkatan fisiologis",
+    "D": "Diproduksi di liver saja",
+    "E": "Semua jawaban salah"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Alkaline phosphatase (ALP) selain di saluran empedu hati juga diproduksi oleh osteoblas tulang, sehingga meningkat secara fisiologis pada masa pertumbuhan tulang anak dan remaja.",
+    "opsi": {}
+   },
+   "tautanBagian": "enzim-hati-jantung-pankreas#enzim-kolestasis-lainnya",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 13,
+  "bertanda": 3,
+  "tanpaPilihan": 1
+ }
+}

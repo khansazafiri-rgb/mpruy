@@ -1,0 +1,47 @@
+{
+ "id": "dm-diagnosis",
+ "jenis": "tahap",
+ "judul": "Kapan gula darah dianggap diabetes?",
+ "caption": "Geser dari normal ke diabetes. Ambang diabetes: FPG ≥ 126, TTGO 2 jam ≥ 200, atau HbA1c ≥ 6,5%.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Rentang prediabetes (FPG 100–125, TTGO 140–199, HbA1c 5,7–6,4%) dari ADA; bab hanya memuat ambang diabetes.",
+ "cek": [
+  "HbA1c",
+  "TTGO"
+ ],
+ "tahap": [
+  {
+   "label": "Normal",
+   "judul": "Normoglikemia",
+   "nada": "good",
+   "butir": [
+    "FPG < 100 mg/dL",
+    "TTGO 2 jam < 140 mg/dL",
+    "HbA1c < 5,7%"
+   ]
+  },
+  {
+   "label": "Prediabetes",
+   "judul": "Prediabetes",
+   "nada": "warn",
+   "butir": [
+    "FPG 100–125 mg/dL",
+    "TTGO 2 jam 140–199 mg/dL",
+    "HbA1c 5,7–6,4%"
+   ]
+  },
+  {
+   "label": "Diabetes",
+   "judul": "Diabetes mellitus",
+   "nada": "bad",
+   "butir": [
+    "FPG ≥ 126 mg/dL (puasa ≥ 8 jam)",
+    "TTGO 2 jam ≥ 200 mg/dL (beban 75 g)",
+    "HbA1c ≥ 6,5%",
+    "Atau GDS ≥ 200 mg/dL dengan gejala klasik"
+   ]
+  }
+ ]
+}

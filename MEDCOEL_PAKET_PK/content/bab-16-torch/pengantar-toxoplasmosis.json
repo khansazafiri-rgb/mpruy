@@ -1,0 +1,58 @@
+{
+ "id": "pengantar-toxoplasmosis",
+ "judul": "Pengantar TORCH dan infeksi Toxoplasma gondii",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  26
+ ],
+ "soal": [
+  236,
+  237,
+  238,
+  241,
+  242
+ ],
+ "pemicu": "Apa kepanjangan lengkap TORCH, apa trias klasik toksoplasmosis kongenital, bagaimana interpretasi kombinasi IgG/IgM serta aviditas IgG, dan pemeriksaan apa yang dipakai pada bayi baru lahir?",
+ "dariNol": "**TORCH** adalah akronim kelompok infeksi kongenital utama selama kehamilan yang dapat menyebabkan kerusakan atau anomali janin (slide 2, 34): **T** = *Toxoplasmosis*, **O** = *Others* (Sifilis, Varicella-Zoster, Hepatitis B, Parvovirus B19, HIV), **R** = *Rubella*, **C** = *Cytomegalovirus (CMV)*, dan **H** = *Herpes Simplex Virus (HSV-1 & HSV-2)*. Penyakit cacing seperti ***Onchocerciasis* BUKAN** bagian dari TORCH (#242).",
+ "standar": "### *Toxoplasma gondii* (Slide 3–5)\n- **Etiologi & transmisi**: protozoa intraseluler obligat (antropozoonosis); menular lewat feses kucing, daging mentah, air/tanah terkontaminasi, susu kambing tidak dipasteurisasi, dan lintas plasenta. Strain tipe I & II pada manusia, tipe III pada hewan.\n- **Manifestasi kongenital**: sering tidak tampak saat lahir (terutama infeksi trimester 3), namun 70–90% dapat berkembang serius di masa dewasa. **Trias klasik (jarang, khas #241)**: **hidrosefalus, korioretinitis, dan kalsifikasi intrakranial** (CT kepala). Komplikasi berat (5%): trombositopenia, anemia, ikterus, hepatomegali, ruam makulopapular, dan sekuele SSP (CSS: protein ↑ dan pleositosis).\n- **Metode diagnostik**: **PCR amplifikasi gen B1 *T. gondii*** (presisi sejak usia kehamilan 18 minggu pada cairan amnion), isolasi dari plasenta/serum/CSS, ELISA IgM, ISAGA IgM, anti-P30 IgM, serta kenaikan IgG/IgM darah tali pusat/neonatus. IgM TORCH umumnya bertahan ~3 bulan (infeksi baru), sedangkan IgG bertahan seumur hidup (imunitas).\n- **Diagnosis pada bayi usia dini (#236, #237)**: karena IgG maternal dapat melintasi plasenta, deteksi infeksi kongenital pada bayi tidak boleh hanya mengandalkan IgG tunggal, melainkan memakai **PCR *Toxoplasma*** (deteksi DNA langsung pada bayi 1 bulan, #237) atau **IgM *Toxoplasma*** yang diproduksi sendiri oleh bayi (bayi 3 bulan, #236).\n### Interpretasi ELISA / CLIA Anti-Toxoplasma & Aviditas IgG (Slide 26)\n- **Rujukan umum**: IgG < 4,0 IU/mL (Neg), 4,0–<8,0 (Equivocal), **≥ 8,0 IU/mL (Pos)**; IgM < 0,55 Index (Neg), 0,55–<0,65 (Equivocal), **≥ 0,65 Index (Pos)**.\n| IgG | IgM | Interpretasi & Tindak Lanjut |\n|---|---|---|\n| (−) | (−) | Tidak ada infeksi & belum kebal (rentan) |\n| (+) | (−) | Infeksi lampau, imunitas jangka panjang (aman untuk kehamilan) |\n| (−) | (+) | Infeksi akut dini |\n| (+) | (+) | Kemungkinan infeksi baru/akut → **wajib uji Aviditas IgG** (**aviditas rendah** = infeksi baru < 4 bulan; **aviditas tinggi** = infeksi lampau) |\n{{kotak:0}}\n{{viz:torch-igg-igm}}\n",
+ "ringkas": [
+  "**Trias klasik Toksoplasmosis kongenital** = **hidrosefalus + korioretinitis + kalsifikasi intrakranial**; **IgG(+)/IgM(+)** wajib lanjut **uji Aviditas IgG** (rendah = infeksi baru <4 bulan)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Lima soal dari bagian ini: (1) **Trias klasik hidrosefalus, korioretinitis, dan kalsifikasi intrakranial** (#241) = **Toxoplasma (B)**. (2) **Tidak termasuk TORCH** (#242) = **Onchocerciasis (C)**. (3) **Pemeriksaan TORCH** (#238): kunci pengguna = **B** (*Toxoplasma, Rubella, CMV, HSV1/HSV2* — panel rutin lab), namun **catatan QC meragukan** karena slide hal. 2 & 34 memasukkan *Others* sehingga opsi **C** paling sesuai slide. (4) **Bayi 3 bulan** (#236) = **IgM tokso (A)**; **bayi 1 bulan** (#237) = **PCR toxoplasma (A)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana cara membedakan infeksi baru vs infeksi lampau bila hasil anti-Toxoplasma ibu hamil menunjukkan IgG (+) dan IgM (+)?",
+   "jawab": "Lakukan uji Aviditas IgG: aviditas rendah menunjukkan infeksi baru (<4 bulan), sedangkan aviditas tinggi menunjukkan infeksi lampau."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Trias klasik Toksoplasmosis kongenital",
+   "belakang": "Hidrosefalus, korioretinitis, dan kalsifikasi intrakranial"
+  }
+ ],
+ "istilah": [
+  "aviditas-igg"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Soal #238 berstatus QC *meragukan* (kunci B vs usulan C yang mencantumkan *others* sesuai slide 2 & 34). Soal #236 (IgM untuk bayi 3 bln) dan #237 (PCR untuk bayi 1 bln) berstatus QC *cek-slide* karena slide 5 & 34 tidak mencantumkan pembagian aturan usia 1 vs 3 bulan."
+ ],
+ "visual": [
+  {
+   "id": "torch-igg-igm",
+   "tipe": "spec",
+   "file": "content/visual/torch-igg-igm.json"
+  }
+ ]
+}

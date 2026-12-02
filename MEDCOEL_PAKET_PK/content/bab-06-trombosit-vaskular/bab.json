@@ -1,0 +1,29 @@
+{
+ "id": "trombosit-vaskular",
+ "no": 6,
+ "judul": "Pemeriksaan Lab. Gangguan Trombosit & Vaskular",
+ "judulId": "Kinetika dan aktivasi trombosit, trombositosis, trombositopenia (ITP, TTP, HIT), dan gangguan fungsi trombosit",
+ "sumberPpt": "5. Pemeriksaan lab. Gangguan trombosit & vaskular.pdf",
+ "kolomSoal": "Pemeriksaan lab. Gangguan trombosit & vaskular",
+ "pembuka": {
+  "pertanyaan": "Seorang pasien datang dengan gusi berdarah dan bintik-bintik merah di kulit (petekie). Anehnya, jumlah trombosit, PT, dan aPTT-nya semuanya normal — tetapi masa perdarahannya memanjang dan tes retraksi bekuannya negatif. Mengapa jumlah trombosit yang normal belum tentu menjamin perdarahan bisa berhenti?",
+  "jawabanDiBagian": "struktur-aktivasi-fungsi"
+ },
+ "urutan": [
+  "kinetika-megakariopoisis",
+  "struktur-aktivasi-fungsi",
+  "hemostasis-primer-klinis",
+  "trombositosis-primer-reaktif",
+  "trombositopenia-itp-ttp-dic",
+  "hit-antikoagulan-alternatif",
+  "gangguan-fungsi-herediter"
+ ],
+ "slideTotal": 61,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "tujuan belajar",
+  "6": "duplikat slide 4"
+ },
+ "peta": null,
+ "ppt": "5. Pemeriksaan lab. Gangguan trombosit & vaskular.pdf"
+}

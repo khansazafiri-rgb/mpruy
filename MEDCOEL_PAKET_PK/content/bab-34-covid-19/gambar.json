@@ -1,0 +1,50 @@
+{
+ "s7c": {
+  "slide": 7,
+  "clip": [
+   0.03,
+   0.02,
+   0.97,
+   0.98
+  ],
+  "alt": "Hubungan perjalanan viral load SARS-CoV-2 (kurva biru) dengan derajat keparahan klinis dan timbulnya respons antibodi (kurva oranye) sejak fase presimtomatik hingga hari ke-14 pasca-onset gejala",
+  "caption": "Hubungan perjalanan viral load SARS-CoV-2 (kurva biru) dengan derajat keparahan klinis dan timbulnya respons antibodi (kurva oranye) sejak fase presimtomatik hingga hari ke-14 pasca-onset gejala",
+  "lihat": "Deteksi RNA/antigen optimal di fase awal (viral load puncak), sedangkan antibodi meningkat pada fase lanjut."
+ },
+ "s15c": {
+  "slide": 15,
+  "clip": [
+   0.22,
+   0.15,
+   0.81,
+   0.93
+  ],
+  "alt": "Skema karakteristik laboratorium kunci sepanjang perjalanan infeksi SARS-CoV-2 (ringan–sedang → berat → kritis): penurunan limfosit dan albumin progresif disertai lonjakan WBC/PMN, LDH, CRP, ferritin, IL-6, hs-Troponin I, dan PCT (terutama saat superinfeksi bakteri)",
+  "caption": "Skema karakteristik laboratorium kunci sepanjang perjalanan infeksi SARS-CoV-2 (ringan–sedang → berat → kritis): penurunan limfosit dan albumin progresif disertai lonjakan WBC/PMN, LDH, CRP, ferritin, IL-6, hs-Troponin I, dan PCT (terutama saat superinfeksi bakteri)",
+  "lihat": "Pemantauan serial membedakan fase perbaikan dari perburukan kritis."
+ },
+ "s25c": {
+  "slide": 25,
+  "clip": [
+   0.02,
+   0.15,
+   0.82,
+   0.94
+  ],
+  "alt": "Struktur virion SARS-CoV-2 (protein Spike S, Envelope E, Membrane M, Nucleocapsid N + RNA ~29.800 bp) beserta peta target gen amplifikasi NAAT/PCR (ORF1a/1b, RdRp, Helicase, S, E, M, N)",
+  "caption": "Struktur virion SARS-CoV-2 (protein Spike S, Envelope E, Membrane M, Nucleocapsid N + RNA ~29.800 bp) beserta peta target gen amplifikasi NAAT/PCR (ORF1a/1b, RdRp, Helicase, S, E, M, N)",
+  "lihat": "Pemilihan target gen ganda meningkatkan akurasi deteksi meski terjadi mutasi varian."
+ },
+ "s65c": {
+  "slide": 65,
+  "clip": [
+   0.09,
+   0.07,
+   0.91,
+   0.88
+  ],
+  "alt": "Dinamika RNA virus serta antibodi IgM, IgA, dan IgG dari masa inkubasi hingga fase konvalesen dan imunitas jangka panjang",
+  "caption": "Dinamika RNA virus serta antibodi IgM, IgA, dan IgG dari masa inkubasi hingga fase konvalesen dan imunitas jangka panjang",
+  "lihat": "Menunjukkan mengapa tes antibodi tidak cocok untuk deteksi dini fase inkubasi, melainkan untuk fase lanjut atau surveilans."
+ }
+}

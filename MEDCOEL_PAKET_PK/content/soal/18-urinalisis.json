@@ -1,0 +1,945 @@
+{
+ "bab": "urinalisis",
+ "judul": "Urinalisis (Kimia + Fisik)",
+ "jumlah": 32,
+ "soal": [
+  {
+   "id": "urinalisis-256",
+   "bab": "urinalisis",
+   "nomorAsli": 256,
+   "tipe": "mcq",
+   "subtopik": "sedimen-torak-kristal",
+   "stem": "Kristal dlm urin, pada penyakit hati, KECUALI:",
+   "opsi": {
+    "A": "leucine",
+    "B": "cystine",
+    "C": "tyrosine",
+    "D": "bilirubin",
+    "E": "benar semua/salah semua (?)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kristal leusin, tirosin, dan bilirubin dapat ditemukan pada penyakit hati berat, sedangkan kristal sistin (cystine) khas pada kelainan metabolisme bawaan sistinuria, bukan penyakit hati.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#sedimen-torak-kristal",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-257",
+   "bab": "urinalisis",
+   "nomorAsli": 257,
+   "tipe": "1234",
+   "subtopik": "sedimen-torak-kristal",
+   "stem": "Kristal yang ada di urine alkalis\n1) Uric acid\n2) Amoniumbiurate\n3) Cystine\n4) Triple phosphate",
+   "opsi": {
+    "A": "1, 2, dan 3 benar",
+    "B": "1 dan 3 benar",
+    "C": "2 dan 4 benar",
+    "D": "Hanya 4 yang benar",
+    "E": "Semua benar (1, 2, 3, dan 4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kristal yang terbentuk pada urin alkalis antara lain amonium biurat (2) dan triple phosphate (4), sedangkan asam urat (1) dan sistin (3) terbentuk pada urin asam.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#sedimen-torak-kristal",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-258",
+   "bab": "urinalisis",
+   "nomorAsli": 258,
+   "tipe": "mcq",
+   "subtopik": "beta-hcg-narkoba",
+   "stem": "Pada ICT atau lateral flow test untuk memeriksa narkoba dari urine, metode yang dipakai:",
+   "opsi": {
+    "A": "sandwich",
+    "B": "antibody capture",
+    "C": "kompetitif",
+    "D": "Ketiga metode di atas benar",
+    "E": "Ketiga metode di atas salah"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Rapid test (ICT/lateral flow) narkoba urin mendeteksi molekul kecil (hapten) menggunakan prinsip imunokromatografi kompetitif, di mana hasil positif ditandai hilangnya garis uji (T).",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#beta-hcg-narkoba",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-259",
+   "bab": "urinalisis",
+   "nomorAsli": 259,
+   "tipe": "mcq",
+   "subtopik": "pra-analitik-fisik",
+   "stem": "Urin terbaik:",
+   "opsi": {
+    "A": "Urin segar",
+    "B": "Urin pagi hari",
+    "C": "Urin 24 jam"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Urin pertama pagi hari paling terkonsentrasi dan seragam sehingga merupakan sampel terbaik untuk pemeriksaan urinalisis rutin maupun sedimen urin.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#pra-analitik-fisik",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-260",
+   "bab": "urinalisis",
+   "nomorAsli": 260,
+   "tipe": "mcq",
+   "subtopik": "pra-analitik-fisik",
+   "stem": "Obat yg menyebabkan urine berwarna merah...",
+   "opsi": {
+    "A": "Vit. B12",
+    "B": "Metronidazole",
+    "C": "Nitrofurantoin",
+    "D": "Rifampicin",
+    "E": "Amitriptilin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Rifampisin (obat antituberkulosis) secara khas memberikan warna merah-oranye pada urin serta sekresi tubuh lainnya.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#pra-analitik-fisik",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-261",
+   "bab": "urinalisis",
+   "nomorAsli": 261,
+   "tipe": "mcq",
+   "subtopik": "leukosit-nitrit-isk",
+   "stem": "Penyebab positif palsu pada pemeriksaan leukocyte esterase urine",
+   "opsi": {
+    "A": "Urine isotonis",
+    "B": "Asam askorbat",
+    "C": "Cephalosporin",
+    "D": "Asam askorbat 1%",
+    "E": "Detergen"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kontaminasi oksidator kuat atau detergen pada wadah penampung dapat memberikan hasil positif palsu pada carik celup leukocyte esterase, sedangkan asam askorbat dan sefalosporin menyebabkan negatif palsu.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#leukosit-nitrit-isk",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-262",
+   "bab": "urinalisis",
+   "nomorAsli": 262,
+   "tipe": "mcq",
+   "subtopik": "sedimen-torak-kristal",
+   "stem": "Kristal yang ada dalam urine karena kelaian metabolism",
+   "opsi": {
+    "A": "Triple phosphate",
+    "B": "Ca phosphate",
+    "C": "Tirosin",
+    "D": "Asam urat",
+    "E": "Ca oxalat"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kristal tirosin (bersama leusin dan sistin) merupakan kristal abnormal dalam urin yang muncul akibat kelainan metabolisme asam amino atau gangguan hati berat.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#sedimen-torak-kristal",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-263",
+   "bab": "urinalisis",
+   "nomorAsli": 263,
+   "tipe": "mcq",
+   "subtopik": "pra-analitik-fisik",
+   "stem": "Bila urin dibiarkan lebih dari 2 jam pada suhu kamar setelah penampungan,dapat terjadi dibawah ini",
+   "opsi": {
+    "A": "Bakteri/kuman akan mati sehingga memberikan hal negatif",
+    "B": "Sel darah merah dan darah putih akan lebih mudah terdeteksi",
+    "C": "Kadar glukosa urine meningkat",
+    "D": "Ureum akan terurase hingga pH urine meningkat",
+    "E": "Berat jenis urin turun"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Penundaan pemeriksaan urin >2 jam pada suhu kamar menyebabkan bakteri penghasil urease memecah ureum menjadi amonia sehingga pH urin meningkat (basa), glukosa turun, dan sel/silinder lisis.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#pra-analitik-fisik",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-264",
+   "bab": "urinalisis",
+   "nomorAsli": 264,
+   "tipe": "mcq",
+   "subtopik": "sedimen-torak-kristal",
+   "stem": "Pernyataan yang harus diperhatikan saat persiapan pemeriksaan sedimen urin",
+   "opsi": {
+    "A": "Sampel urine diperiksa dalam waktu 4 jam",
+    "B": "Jika dibekukan terlebih dahulu, setelah cair sampel dapat langsung diperiksa",
+    "C": "Sampel sebaiknya diambil dari urine pagi",
+    "D": "Kecepatan dan lama pemusingan tidak mempengaruhi pemeriksaan",
+    "E": "Urine yang basa dapat merusak unsur organik dalam sedimen"
+   },
+   "kunci": "E",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Urin yang bersifat basa (alkali) menyebabkan lisis cepat unsur organik dalam sedimen (eritrosit, leukosit, dan silinder) sehingga harus diperiksa segera (<2 jam) dari urin segar.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#sedimen-torak-kristal",
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Kunci E (urin basa merusak unsur organik sedimen) benar, tetapi opsi C (sampel sebaiknya urin pagi) juga benar untuk persiapan sedimen.",
+    "usulan": "E atau C",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Kunci E (urin basa merusak unsur organik sedimen) benar, tetapi opsi C (sampel sebaiknya urin pagi) juga benar untuk persiapan sedimen. Usulan kunci: E atau C."
+  },
+  {
+   "id": "urinalisis-265",
+   "bab": "urinalisis",
+   "nomorAsli": 265,
+   "tipe": "mcq",
+   "subtopik": "leukosit-nitrit-isk",
+   "stem": "Kenapa ada nitrit dalam urin?",
+   "opsi": {
+    "A": "Reduksi nitrat menjadi nitrit",
+    "B": "Reduksi nitrit menjadi nitrat",
+    "C": "Volatilisasi oleh bakteri",
+    "D": "Penguraian oleh cahaya",
+    "E": "Glikosilasi oleh bakteri"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Nitrit dalam urin terbentuk akibat aktivitas enzim reduktase dari bakteri Gram negatif (seperti E. coli) yang mereduksi nitrat makanan dalam urin menjadi nitrit.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#leukosit-nitrit-isk",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-266",
+   "bab": "urinalisis",
+   "nomorAsli": 266,
+   "tipe": "mcq",
+   "subtopik": "pra-analitik-fisik",
+   "stem": "Penundaan pemeriksaan urin, pH nya jadi alkali disebabkan :",
+   "opsi": {
+    "A": "Aktivitas bakteri penghasil urease",
+    "B": "Terpapar sinar matahari",
+    "C": "Oksidasi menjadi bilirubin",
+    "D": "Oksidasi menjadi urobilin",
+    "E": "Penguapan"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Multiplikasi bakteri penghasil enzim urease selama penundaan sampel urin mengubah urea menjadi amonia sehingga pH urin bergeser menjadi alkali.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#pra-analitik-fisik",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-267",
+   "bab": "urinalisis",
+   "nomorAsli": 267,
+   "tipe": "mcq",
+   "subtopik": "pra-analitik-fisik",
+   "stem": "Urine terbaik untuk pemeriksaan urinalisis adalah",
+   "opsi": {
+    "A": "Urine sewaktu",
+    "B": "Urine 24 jam",
+    "C": "Urine porsi tengah",
+    "D": "Urine pertama pagi hari",
+    "E": "Urine pertama pagi hari dan porsi tengah"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Urin pertama pagi hari dengan teknik porsi tengah (midstream) merupakan sampel optimal karena lebih pekat/terkonsentrasi dan meminimalkan kontaminasi flora muara uretra.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#pra-analitik-fisik",
+   "qc": {
+    "catatan": "kunci jauh lebih panjang dari opsi lain (cueing)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-268",
+   "bab": "urinalisis",
+   "nomorAsli": 268,
+   "tipe": "mcq",
+   "subtopik": "leukosit-nitrit-isk",
+   "stem": "Seorang laki-laki didiagnosis menderita ISK. Hasil pemeriksaan menunjukkan hasil urine kimia menunjukkan Nitrit negatif. Hal ini dapat disebabkan oleh",
+   "opsi": {
+    "A": "Bukan bakteri pereduksi nitrat",
+    "B": "Intake sayuran adekuat",
+    "C": "pH meningkat",
+    "D": "pH menurun",
+    "E": "Urine lebih dari 4 jam di kandung kemih"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Hasil nitrit negatif pada pasien ISK dapat terjadi bila kuman penyebab bukan bakteri pereduksi nitrat (misalnya Enterococcus atau Staphylococcus saprophyticus) atau urin tertahan <4 jam di kandung kemih.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#leukosit-nitrit-isk",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-269",
+   "bab": "urinalisis",
+   "nomorAsli": 269,
+   "tipe": "mcq",
+   "subtopik": "sedimen-torak-kristal",
+   "stem": "Bahan anorganik pada sedimen urin",
+   "opsi": {
+    "A": "Kristal amorf",
+    "B": "Spermatozoa",
+    "C": "Hifa",
+    "D": "Epitel",
+    "E": "Leukosit"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Unsur sedimen urin dibagi menjadi unsur organik (sel epitel, leukosit, eritrosit, spermatozoa, hifa, silinder) dan unsur anorganik (kristal amorf dan berbagai kristal garam).",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#sedimen-torak-kristal",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-270",
+   "bab": "urinalisis",
+   "nomorAsli": 270,
+   "tipe": "mcq",
+   "subtopik": "protein-glukosa-keton",
+   "stem": "Pemeriksaan glukosa metode Fehling:",
+   "opsi": {
+    "A": "Fehling A 1 ml, Fehling B 1 ml, Urin 2 ml",
+    "B": "Fehling A 2 ml, Fehling B 2 ml, Urin 1 ml"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "pembahasan": {
+    "benar": "Pada uji reduksi glukosa metode Fehling, digunakan campuran volume sama Fehling A (1 mL) dan Fehling B (1 mL) ditambah sampel urin (2 mL) lalu dipanaskan.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#protein-glukosa-keton",
+   "qcKunci": {
+    "hasil": "cek-slide",
+    "catatan": "Volume reagen uji Fehling (A 1 ml, B 1 ml, urin 2 ml?) tidak bisa diverifikasi tanpa slide.",
+    "usulan": "A",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Volume reagen uji Fehling (A 1 ml, B 1 ml, urin 2 ml?) tidak bisa diverifikasi tanpa slide. Usulan kunci: A."
+  },
+  {
+   "id": "urinalisis-271",
+   "bab": "urinalisis",
+   "nomorAsli": 271,
+   "tipe": "mcq",
+   "subtopik": "protein-glukosa-keton",
+   "stem": "Pemeriksaan glukosa metode Benedict:",
+   "opsi": {
+    "A": "Urin 5 ml, Benedict 8 tetes",
+    "B": "Benedict 5 ml, Urin 5 tetes",
+    "C": "Benedict 8 ml, Urin 5 tetes"
+   },
+   "kunci": "B",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "pembahasan": {
+    "benar": "Pemeriksaan glukosa urin semikuantitatif metode Benedict menggunakan 5 mL reagen Benedict yang ditetesi sejumlah kecil urin (umumnya 5–8 tetes) lalu dipanaskan hingga mendidih.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#protein-glukosa-keton",
+   "qcKunci": {
+    "hasil": "cek-slide",
+    "catatan": "Uji Benedict baku: 5 ml reagen + 8 tetes urin. Kunci B menyebut 5 tetes; tidak ada opsi yang persis baku. Cek slide.",
+    "usulan": "B",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Uji Benedict baku: 5 ml reagen + 8 tetes urin. Kunci B menyebut 5 tetes; tidak ada opsi yang persis baku. Cek slide. Usulan kunci: B."
+  },
+  {
+   "id": "urinalisis-272",
+   "bab": "urinalisis",
+   "nomorAsli": 272,
+   "tipe": "mcq",
+   "subtopik": "protein-glukosa-keton",
+   "stem": "Mahasiswa FK saat praktikum PK, hasil protein rebus urinnya +1. Tes selanjutnya untuk diagnosis penyakit?",
+   "opsi": {
+    "A": "Esbach",
+    "B": "Diulang besok hari",
+    "C": "Biuret",
+    "D": "Elektroforesis protein",
+    "E": "Tes Protein Bence Jones"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pada dewasa muda sehat (mahasiswa) dengan proteinuria ringan (+1) insidental, perlu disingkirkan proteinuria fungsional/ortostatik dengan mengulang pemeriksaan menggunakan sampel urin pertama pagi keesokan harinya.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#protein-glukosa-keton",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-273",
+   "bab": "urinalisis",
+   "nomorAsli": 273,
+   "tipe": "mcq",
+   "subtopik": "sedimen-torak-kristal",
+   "stem": "Pernyataan yang benar tentang sedimen pemeriksaan urine",
+   "opsi": {
+    "A": "Jumlah torak (cast) ditentukan menggunakan pembesaran 400 kali",
+    "B": "Epitel bertatah dapat dihitung menggunakan pembesaran 400 kali",
+    "C": "Hasil protein,lekosit dan darah yang negatif pada pemeriksaan carik,celup,harus dilakukan pemeriksaan sedimen",
+    "D": "Jumlah eritrosit dan lekosit dapat dihitung dengan pembesaran 100 kali",
+    "E": "Sel epitel peralihan terdiri dari sel epitel berekor dan sel epitel bulat"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Sel epitel transisional/peralihan (dari pelvis ginjal hingga uretra proksimal) dapat berbentuk bulat, poligonal, maupun berekor (caudate); torak dihitung pada pembesaran 100x (LPK) dan eritrosit/leukosit pada 400x (LPB).",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#sedimen-torak-kristal",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-274",
+   "bab": "urinalisis",
+   "nomorAsli": 274,
+   "tipe": "mcq",
+   "subtopik": "carik-celup-bj-ph",
+   "stem": "Pada urine carik celup, parameter yang dapat membantu pihak kepolisian untuk mengetahui sampel yang diberikan benar urine adalah",
+   "opsi": {
+    "A": "Berat jenis",
+    "B": "Bilirubin",
+    "C": "pH",
+    "D": "Eritrosit",
+    "E": "pH dan Berat jenis"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pemeriksaan pH dan berat jenis (specific gravity) pada carik celup digunakan dalam uji validitas sampel (specimen validity testing) untuk memastikan sampel benar-benar urin dan tidak diencerkan/dipalsukan.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#carik-celup-bj-ph",
+   "qc": {
+    "catatan": "kunci jauh lebih panjang dari opsi lain (cueing)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-275",
+   "bab": "urinalisis",
+   "nomorAsli": 275,
+   "tipe": "mcq",
+   "subtopik": "protein-glukosa-keton",
+   "stem": "Yang bukan penyebab positif palsu pada pemeriksaan protein urine dengan metode carik celup adalah",
+   "opsi": {
+    "A": "Obat-obatan",
+    "B": "Berat Jenis < 1.010",
+    "C": "Chlorhexidine",
+    "D": "pH alkali",
+    "E": "Softener"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Berat jenis urin rendah (<1,010 / urin encer) justru menyebabkan hasil negatif palsu protein urin, sedangkan pH sangat alkali, detergen/softener, dan antiseptik klorheksidin menyebabkan positif palsu.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#protein-glukosa-keton",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-276",
+   "bab": "urinalisis",
+   "nomorAsli": 276,
+   "tipe": "mcq",
+   "subtopik": "bilirubin-urobilinogen-darah",
+   "stem": "Hasil carik celup darah positif 3, sedangkan di sedimen tidak dijumpai hasil pemeriksaan. Hal ini dapat disebabkan oleh",
+   "opsi": {
+    "A": "Lisis, pH alkali",
+    "B": "Lisis",
+    "C": "pH Alkali",
+    "D": "Lisis, pH alkali, berat jenis urine <1.010",
+    "E": "Berat jenis urine <1.010"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Carik celup darah positif kuat (+3) tanpa ditemukannya eritrosit utuh di sedimen disebabkan lisis eritrosit (hemoglobinuria/mioglobinuria), yang dipermudah oleh pH alkali dan berat jenis urin rendah (<1,010).",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#bilirubin-urobilinogen-darah",
+   "qc": {
+    "catatan": "kunci jauh lebih panjang dari opsi lain (cueing)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-277",
+   "bab": "urinalisis",
+   "nomorAsli": 277,
+   "tipe": "mcq",
+   "subtopik": "pra-analitik-fisik",
+   "stem": "Penundaan pemeriksaaan carik celup, maka harus dilakukan:",
+   "opsi": {
+    "A": "Tempatkan urin dalam suhu kamar",
+    "B": "Tempatkan urine dalm lemari es (sekitar 4’ c)",
+    "C": "Tempatkan urine dalam freezer",
+    "D": "Dalam inkubator",
+    "E": "Dalam waterbath"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jika pemeriksaan urinalisis harus ditunda lebih dari 2 jam, sampel urin harus disimpan dalam lemari es pada suhu 2–8 °C (sekitar 4 °C) untuk menghambat pertumbuhan bakteri dan lisis sel.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#pra-analitik-fisik",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-278",
+   "bab": "urinalisis",
+   "nomorAsli": 278,
+   "tipe": "mcq",
+   "subtopik": "protein-glukosa-keton",
+   "stem": "Pemeriksaan menggunakan Albuminometer Esbach:",
+   "opsi": {
+    "A": "Menggunakan sampel urine pagi hari",
+    "B": "Dilakukan pada semua urine dengan hasil protein rebus positif",
+    "C": "Untuk menghindari hasil negatif palsu, sampel urine harus disaring atau disentrifus terlebih dahulu",
+    "D": "Menggunakan perekasi asam pikrat sehingga pH 7",
+    "E": "Pada tabung Esbach, endapan yang terjadi menunjukkan jumlah protein dalam gram/liter"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Tabung albuminometer Esbach menggunakan reagen asam pikrat-asam sitrat pada urin 24 jam yang diasamkan (pH asam) dan tinggi endapan dibaca langsung dalam satuan gram protein per liter urin.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#protein-glukosa-keton",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-279",
+   "bab": "urinalisis",
+   "nomorAsli": 279,
+   "tipe": "mcq",
+   "subtopik": "sedimen-torak-kristal",
+   "stem": "Epitel dari muara uretra",
+   "opsi": {
+    "A": "Squamous/bertatah",
+    "B": "Berekor",
+    "C": "Bulat",
+    "D": "Epitel tubulus",
+    "E": "Peralihan"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Muara uretra distal (serta vagina/perineum) dilapisi oleh epitel gepeng berlapis (squamous/bertatah), sedangkan epitel peralihan melapisi kandung kemih dan ureter.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#sedimen-torak-kristal",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-280",
+   "bab": "urinalisis",
+   "nomorAsli": 280,
+   "tipe": "mcq",
+   "subtopik": "carik-celup-bj-ph",
+   "stem": "Yang TIDAK diperiksa pada carik celup:",
+   "opsi": {
+    "A": "Hb/blood",
+    "B": "Urobilinogen",
+    "C": "Nitrit",
+    "D": "Trigliserida",
+    "E": "Leukosit \""
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Parameter standar carik celup urin meliputi pH, berat jenis, protein, glukosa, keton, bilirubin, urobilinogen, darah/Hb, nitrit, dan leukosit esterase; trigliserida tidak diperiksa dengan carik celup.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#carik-celup-bj-ph",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-281",
+   "bab": "urinalisis",
+   "nomorAsli": 281,
+   "tipe": "mcq",
+   "subtopik": "pra-analitik-fisik",
+   "stem": "Pemeriksaan urine pertama pagi hari memiliki keunggulan",
+   "opsi": {
+    "A": "Bahan sedimen lebih mudah terlarut",
+    "B": "Lebih banyak mengandung solut",
+    "C": "Urine lebih terencerkan (dilusi)",
+    "D": "Volume dan kadar bervariasi",
+    "E": "pH bersifat alkali"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Urin pertama pagi hari telah tertahan semalaman di kandung kemih sehingga lebih pekat, lebih banyak mengandung solut serta unsur sedimen, dan pH cenderung asam.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#pra-analitik-fisik",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-282",
+   "bab": "urinalisis",
+   "nomorAsli": 282,
+   "tipe": "mcq",
+   "subtopik": "pra-analitik-fisik",
+   "stem": "Peningkatan nitrit pada penundaan pemeriksaan urine disebabkan hal sebagai berikut",
+   "opsi": {
+    "A": "Volatilisasi bakteri",
+    "B": "Glikolisis oleh bakteri",
+    "C": "Aktivitas bakteri penghasil urease",
+    "D": "Multiplikasi bakteri pereduksi nitrit",
+    "E": "Multiplikasi bakteri pereduksi nitrat"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Penundaan pemeriksaan urin memberi waktu bagi multiplikasi bakteri pereduksi nitrat (kontaminan) yang mengubah nitrat urin menjadi nitrit sehingga hasil nitrit meningkat palsu.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#pra-analitik-fisik",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-283",
+   "bab": "urinalisis",
+   "nomorAsli": 283,
+   "tipe": "mcq",
+   "subtopik": "protein-glukosa-keton",
+   "stem": "Penyebab negatif palsu pada pemeriksaan glukosa urine adalah",
+   "opsi": {
+    "A": "Urine isotonis",
+    "B": "Asam askorbat",
+    "C": "Detergen",
+    "D": "Obat chepalosporin",
+    "E": "Asam hidroklorit"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Asam askorbat (vitamin C) dosis tinggi bersifat reduktor kuat yang menghambat reaksi oksidasi kromogen pada carik celup glukosa sehingga menimbulkan hasil negatif palsu.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#protein-glukosa-keton",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-284",
+   "bab": "urinalisis",
+   "nomorAsli": 284,
+   "tipe": "mcq",
+   "subtopik": "leukosit-nitrit-isk",
+   "stem": "Apabila hasil dari pemeriksaan dipstick ditemukan leukosit esterase dan nitrit positif kemungkinan",
+   "opsi": {
+    "A": "ISK (UTI)",
+    "B": "Hepatitis",
+    "C": "Colitis",
+    "D": "Cystitis",
+    "E": "Anemia"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kombinasi hasil dipstick leukosit esterase positif (piuria) dan nitrit positif (bakteriuria pereduksi nitrat) memiliki spesifisitas sangat tinggi untuk Infeksi Saluran Kemih (ISK/UTI).",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#leukosit-nitrit-isk",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-285",
+   "bab": "urinalisis",
+   "nomorAsli": 285,
+   "tipe": "mcq",
+   "subtopik": "pra-analitik-fisik",
+   "stem": "Sampel urine yang terbaik untuk pemeriksaan urinalisis adalah sebagai berikut, kecuali….",
+   "opsi": {
+    "A": "Urine porsi tengah",
+    "B": "Urine tidak terkontaminasi",
+    "C": "Sampel pertama urine pagi",
+    "D": "Urine segar (segar)",
+    "E": "Sampel urine lebih dari 2 jam"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Sampel urin yang dibiarkan lebih dari 2 jam pada suhu ruang sudah mengalami degenerasi sel, perubahan pH, dan multiplikasi bakteri sehingga tidak layak untuk urinalisis optimal.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#pra-analitik-fisik",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-286",
+   "bab": "urinalisis",
+   "nomorAsli": 286,
+   "tipe": "mcq",
+   "subtopik": "bilirubin-urobilinogen-darah",
+   "stem": "Pemeriksaan kimia urine darah metode carik celup sering mengalami negatif palsu pada kondisi, kecuali… Pilih salah satu:",
+   "opsi": {
+    "A": "Menstruasi",
+    "B": "Formalin",
+    "C": "Berat jenis yang tinggi",
+    "D": "Captopril",
+    "E": "Asam askorbat"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kontaminasi darah menstruasi menyebabkan hasil positif palsu (bukan negatif palsu) pada carik celup darah, sedangkan asam askorbat, formalin, kaptopril, dan berat jenis tinggi menyebabkan negatif palsu.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#bilirubin-urobilinogen-darah",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "urinalisis-287",
+   "bab": "urinalisis",
+   "nomorAsli": 287,
+   "tipe": "mcq",
+   "subtopik": "pra-analitik-fisik",
+   "stem": "Urine pertama pagi hari memiliki kelebihan, kecuali… Pilih salah satu:",
+   "opsi": {
+    "A": "Volume seragam",
+    "B": "pH alkali",
+    "C": "Sedimen banyak",
+    "D": "Lebih terkonsentrasi",
+    "E": "Pertumbuhan bakteri terhambat"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Urin pertama pagi hari bersifat lebih asam (bukan alkali), terkonsentrasi, kaya sedimen, dan menghambat pertumbuhan bakteri.",
+    "opsi": {}
+   },
+   "tautanBagian": "urinalisis#pra-analitik-fisik",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 32,
+  "bertanda": 3,
+  "tanpaPilihan": 0
+ }
+}

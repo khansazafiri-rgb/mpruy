@@ -1,0 +1,69 @@
+{
+ "id": "diagnosis-bayi-vs-dewasa",
+ "judul": "Diagnosis HIV pada bayi (<18 bulan: DNA-PCR) vs anak >18 bulan & dewasa (Serologi)",
+ "slides": [
+  28,
+  47,
+  48,
+  49
+ ],
+ "soal": [
+  154,
+  160,
+  162,
+  163
+ ],
+ "pemicu": "Mengapa batas usia tepat 18 bulan memisahkan pemakaian DNA-PCR dari pemeriksaan serologi antibodi HIV?",
+ "dariNol": "Penentuan metode diagnosis HIV sangat bergantung pada **batas usia 18 bulan** (slide 28, 47–49):",
+ "standar": "{{rantai:0}}\n{{kotak:0}}\n- **Bayi usia 3 bulan (#163)** atau **12 bulan (#160)** (< 18 bulan) → **Pemeriksaan DNA-PCR**!\n- **Anak usia 22 bulan (#154)** atau **anak >18 bulan & dewasa (#162)** → **Pemeriksaan antibodi HIV (anti-HIV)**!\n",
+ "ringkas": [
+  "**Usia < 18 bulan** (bayi 3 bln, 12 bln, >6 mgg): wajib **HIV DNA-PCR** (*Early Infant Diagnosis*) karena antibodi IgG ibu masih ada hingga 18 bulan.",
+  "**Usia > 18 bulan** (anak 22 bln) & **dewasa**: pemeriksaan **serologi / antibodi HIV (anti-HIV)**."
+ ],
+ "rantai": [
+  {
+   "langkah": "Ibu HIV positif mentransfer **antibodi IgG anti-HIV maternal** secara pasif melewati plasenta ke janin",
+   "kenapa": "Antibodi ibu ini dapat bertahan di darah bayi hingga **usia 18 bulan**"
+  },
+  {
+   "langkah": "Hasil bisa reaktif palsu hanya karena antibodi ibu, bukan infeksi bayi",
+   "kenapa": "Tes antibodi TIDAK dapat menegakkan diagnosis pasti pada bayi <18 bulan!",
+   "tanya": "Apa akibatnya jika bayi usia **< 18 bulan** (mis. 3 bulan atau 12 bulan) diperiksa dengan tes antibodi?"
+  },
+  {
+   "langkah": "Solusi untuk **bayi & anak < 18 bulan**: gunakan **pemeriksaan virologi — HIV DNA-PCR kualitatif** (*Early Infant Diagnosis*)",
+   "kenapa": "Mendeteksi **DNA provirus HIV** yang terintegrasi di sel inang (lebih sensitif daripada PCR RNA kuantitatif)"
+  },
+  {
+   "langkah": "Pada **anak > 18 bulan** (mis. 22 bulan) dan **dewasa**: antibodi maternal sudah hilang",
+   "kenapa": "Diagnosis rutin ditegakkan dengan **pemeriksaan serologi / antibodi HIV (anti-HIV)**"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Empat soal tabulasi** (#154, #160, #162, #163) semuanya menguji satu aturan emas batas **18 bulan**!"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa bayi usia 12 bulan dari ibu HIV positif harus didiagnosis dengan HIV DNA-PCR, bukan rapid test antibodi?",
+   "jawab": "Karena antibodi IgG maternal masih dapat beredar di darah bayi hingga usia 18 bulan sehingga tes antibodi tidak bisa membedakan antibodi ibu dari infeksi aktif pada bayi."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Metode diagnosis HIV usia <18 bulan vs >18 bulan",
+   "belakang": "<18 bulan: HIV DNA-PCR (virologi); >18 bulan & dewasa: serologi antibodi HIV (anti-HIV)"
+  }
+ ],
+ "istilah": [
+  "eid-dna-pcr"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "Catatan QC: soal #162 bertanda QC heuristik otomatis, namun kunci A (*Pemeriksaan anti HIV*) sesuai persis dengan slide 28."
+ ],
+ "visual": []
+}

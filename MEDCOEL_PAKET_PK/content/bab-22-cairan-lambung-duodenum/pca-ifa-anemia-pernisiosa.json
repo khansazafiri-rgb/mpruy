@@ -1,0 +1,41 @@
+{
+ "id": "pca-ifa-anemia-pernisiosa",
+ "judul": "Parietal Cell Antibody (PCA), Intrinsic Factor Antibody (IFA), dan anemia pernisiosa",
+ "slides": [
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27
+ ],
+ "soal": [],
+ "pemicu": "Apa target molekuler PCA, apa perbedaan IFA tipe 1 vs tipe 2, bagaimana sensitivitas dan jebakan positif palsu keduanya, serta apa gambaran darah tepi khas anemia pernisiosa?",
+ "dariNol": "Dua autoantibodi utama pada *Autoimmune Atrophic Gastritis* (AAG) dan **Anemia Pernisiosa (PA)** adalah **PCA** dan **IFA** (slide 21–27):",
+ "standar": "### 1. *Parietal Cell Antibody* (PCA, Slide 21–23)\n- Ditemukan sebagai IgG, IgA, IgM di sirkulasi maupun cairan lambung; menargetkan pompa proton lambung **H⁺, K⁺-ATPase** (subunit α/ATP4A = katalitik dan **epitop utama**; subunit β/ATP4B = 35 kDa penjangkar membran).\n- Metode: ELISA, FEIA, Immunoblot (LIPS masih tahap penelitian).\n- **Makna klinis**: *hallmark* AAG, positif pada **80–90% pasien anemia pernisiosa**, namun PCA tunggal belum cukup untuk diagnosis (butuh bukti atrofi mukosa oksintik pada biopsi) karena dapat positif pada **2,5–9% orang sehat**, **20–30% tiroiditis autoimun**, serta DM tipe 1.\n### 2. *Intrinsic Factor Antibody* (IFA, Slide 24–26)\n- Terdapat sebagai IgA di cairan lambung dan IgG di serum, terbagi menjadi dua tipe:\n  - **Tipe 1-IFA (*blocking antibody*, tersering ~70%)**: menargetkan situs ikat vitamin B12 sehingga **memblokade pembentukan kompleks B12–IF**.\n  - **Tipe 2-IFA (*binding / precipitating antibody*, 30–40%)**: menargetkan situs interaksi IF dengan reseptor ileum.\n- **Performa & *pitfall***: ELISA memiliki sensitivitas 98–100% dan spesifisitas 99–100% (lebih unggul dari immunoblot & IIF). Positif pada **40–60% pasien PA** (hingga 60–80% pada penyakit lama). **Positif palsu** dapat terjadi bila kadar **kobalamin serum pasien tinggi** → dicegah dengan menambahkan antibodi tikus anti-vitamin B12.\n### 3. Manifestasi Hematologi Anemia Pernisiosa (Slide 27)\n- Merupakan bentuk **anemia megaloblastik** akibat defisiensi vitamin B12 (**kadar vitamin B12 < 233 pg/mL**), ditandai pada hapusan darah tepi oleh **makroovalosit**, anisositosis, **neutrofil hipersegmentasi**, dan pansitopenia.\n",
+ "ringkas": [
+  "**PCA** (target **H⁺,K⁺-ATPase**, positif 80–90% PA) kurang spesifik dibanding **IFA** (positif 40–60% PA; tipe 1 = *blocking*, tipe 2 = *binding*); **defisiensi B12 < 233 pg/mL** → makroovalosit + neutrofil hipersegmentasi."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan mekanisme kerja IFA Tipe 1 dan IFA Tipe 2 dalam mengganggu absorpsi vitamin B12?",
+   "jawab": "IFA Tipe 1 (blocking) menghalangi pengikatan vitamin B12 ke faktor intrinsik, sedangkan IFA Tipe 2 (binding/precipitating) menghalangi pengikatan kompleks IF-B12 ke reseptor di ileum."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Target molekuler Parietal Cell Antibody (PCA) dan ambang defisiensi vitamin B12 (slide 27)",
+   "belakang": "Target PCA: pompa proton H⁺,K⁺-ATPase (epitop utama subunit α); Defisiensi B12: < 233 pg/mL"
+  }
+ ],
+ "istilah": [
+  "ifa-tipe1"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

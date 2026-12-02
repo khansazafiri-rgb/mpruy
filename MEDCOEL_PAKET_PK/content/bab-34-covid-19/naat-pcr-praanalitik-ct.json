@@ -1,0 +1,62 @@
+{
+ "id": "naat-pcr-praanalitik-ct",
+ "judul": "NAAT / RT-PCR (gold standard), pra-analitik swab & VTM, dan interpretasi nilai Ct",
+ "slides": [
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40
+ ],
+ "soal": [
+  422,
+  423,
+  424,
+  425
+ ],
+ "pemicu": "Mengapa RT-PCR/NAAT menjadi gold standard COVID-19, bagaimana syarat pengambilan dan penyimpanan spesimen VTM yang benar, serta mengapa nilai Ct tidak boleh dibandingkan antar alat/lab?",
+ "dariNol": "**NAAT (*Nucleic Acid Amplification Test*) / Real-Time RT-PCR** adalah ***gold standard* (baku emas)** pemeriksaan laboratorium untuk konfirmasi diagnosis COVID-19 karena mendeteksi langsung RNA SARS-CoV-2 (slide 23–24, 79; #423). Enzim *reverse transcriptase* mengubah RNA virus menjadi cDNA yang kemudian diamplifikasi secara *real-time* (sensitivitas ~86%, spesifisitas ~96%; slide 30, 34).",
+ "standar": "{{img:s25c}}\n### Pra-Analitik Spesimen, *Timing* & Sistem PCR (Slide 26–34, #422, #424, #425)\n- **Spesimen utama (*tracing & testing*, #424)**: **swab nasofaring dan orofaring** (alternatif: swab nasal, sputum, saliva, feses).\n- **Peralatan habis pakai wajib (#425)**: ***flocked swab* berbahan dacron/nilon** (jangan kapas tangkai kayu karena menghambat PCR) dan tabung ***Viral Transport Medium* (VTM)**.\n- **Pengiriman & penyimpanan VTM (#422)**: jaga **rantai dingin** memakai *styrofoam* berisi ***ice gel* bersuhu ~4°C (2–8°C)**; bila penyimpanan jangka panjang (>72 jam), bekukan pada ***freezer* suhu −70°C** (TIDAK boleh suhu 30°C atau sekadar plastik klip tanpa rantai dingin).\n- ***Timing* optimal (slide 27)**: risiko negatif palsu tertinggi hari ke-1 (100%) dan hari ke-4 (67%), menurun drastis pada **hari ke-5–8 setelah onset gejala** (20% pada hari ke-8).\n- **Sistem pengerjaan (slide 28–33)**: ***Open system*** (ekstraksi manual/otomatis di **BSL-2 / BSC-2A**, 3–6 jam) vs ***Closed system*** (*cartridge* tertutup otomatis, ~45 menit).\n### Interpretasi Nilai *Cycle Threshold* (Ct Value, Slide 31, 35–40)\n- **Ct value** = jumlah siklus amplifikasi hingga sinyal fluoresens melewati ambang deteksi (makin rendah Ct ≈ makin tinggi materi genetik).\n- **Aturan PDS PatKLIn (slide 35–39)**: rRT-PCR masih bersifat **kualitatif**; **nilai Ct TIDAK dapat dibandingkan antar alat, reagen, atau lab berbeda** karena tiap alat punya batas *cut-off* berbeda (misal GeneXpert ≤45, Roche/Sansure ≤40, Biosensor ≤36, Abbott ≤31,5, Coyote ≤27). Hasil PCR intermiten dapat terjadi akibat faktor pra-analitik maupun analitik.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**RT-PCR / NAAT** = *gold standard*; spesimen = **swab nasofaring & orofaring** dengan ***flocked swab* dacron + VTM**; kirim pada **4°C** (*ice gel*), simpan jangka panjang **−70°C**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Empat soal terfokus di sini: (1) ***Gold standard* COVID-19** (#423) = **PCR (C)**. (2) **Spesimen utama PCR *tracing & testing*** (#424) = **Swab nasofaring dan orofaring (D)**. (3) **Peralatan habis pakai PCR** (#425) = ***Flocked swab* dari bahan dacron + media transport virus / VTM (E)**. (4) **Pengiriman & penyimpanan VTM** (#422) = **Rantai dingin *styrofoam* + *ice gel* 4°C DAN simpan *freezer* −70°C (D = B dan C benar)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa nilai Ct 28 pada alat GeneXpert tidak boleh disamakan atau dibandingkan langsung dengan nilai Ct 28 pada alat Abbott?",
+   "jawab": "Karena setiap platform/reagen memiliki target gen, efisiensi amplifikasi, dan cut-off Ct maksimum yang berbeda (misal GeneXpert ≤45 vs Abbott ≤31,5), sehingga Ct hanya berlaku pada alat, reagen, dan lab yang sama."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Suhu pengiriman dan penyimpanan jangka panjang spesimen VTM PCR SARS-CoV-2",
+   "belakang": "Pengiriman rantai dingin: ~4°C (2–8°C dengan ice gel); Penyimpanan jangka panjang: freezer −70°C"
+  }
+ ],
+ "istilah": [
+  "ct-value"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

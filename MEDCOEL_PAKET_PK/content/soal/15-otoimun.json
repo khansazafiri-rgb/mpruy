@@ -1,0 +1,131 @@
+{
+ "bab": "otoimun",
+ "judul": "Pemeriksaan Lab. Kelainan Otoimun",
+ "jumlah": 4,
+ "soal": [
+  {
+   "id": "otoimun-232",
+   "bab": "otoimun",
+   "nomorAsli": 232,
+   "tipe": "mcq",
+   "subtopik": "patogenesis-imunopatologi",
+   "stem": "Kelainan yang dipelajari dalam Imunopatologi, kecuali",
+   "opsi": {
+    "A": "Hipersesitivitas",
+    "B": "Autoimun",
+    "C": "Imun seluler",
+    "D": "Graft versus host",
+    "E": "Defisiensi imun"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Empat kelompok kelainan utama dalam imunopatologi adalah hipersensitivitas, penyakit autoimun, imunodefisiensi, dan reaksi penolakan cangkok (graft vs host); imun seluler adalah mekanisme fisiologis normal.",
+    "opsi": {}
+   },
+   "tautanBagian": "otoimun#patogenesis-imunopatologi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "otoimun-233",
+   "bab": "otoimun",
+   "nomorAsli": 233,
+   "tipe": "mcq",
+   "subtopik": "ana-testing-icap",
+   "stem": "Tes Anti Nuclear Antibody (ANA) dapat dlakukan dengan berbagai metode. Metode Imunofluoresens Indirek mempunyai kekurangan dibandingkan metode lain yaitu:",
+   "opsi": {
+    "A": "Dapat mendeteksi banyak antibodi",
+    "B": "Hasil semikuantitatif berupa titer",
+    "C": "Dapat memberikan hasil positif palsu",
+    "D": "Pola dikelompokkan: Nuclear, Cytoplasmic, dan Mitotic",
+    "E": "Dapat memberikan gambaran berupa pola yang dapat diinterpretasi kelompok penyakitnya"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Meskipun menjadi baku emas skrining ANA karena sensitivitas dan informasinya tentang pola fluoresensi, metode Imunofluoresens Indirek (IIF) memiliki kekurangan berupa risiko hasil positif palsu pada populasi sehat/lansia dan sifat pembacaan yang subjektif.",
+    "opsi": {}
+   },
+   "tautanBagian": "otoimun#ana-testing-icap",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "otoimun-234",
+   "bab": "otoimun",
+   "nomorAsli": 234,
+   "tipe": "mcq",
+   "subtopik": "antiphospholipid-syndrome",
+   "stem": "Pemeriksaan berikut dilakukan untuk mendiagnosis Anti Phospholipid Syndrome, KECUALI:",
+   "opsi": {
+    "A": "Anti Rhematoid Antibodi",
+    "B": "IgG dan IgM Anti Cardiolipin antibody",
+    "C": "IgG dan IgM Anti B glikoprotein I  antibody",
+    "D": "Lupus antikoagulan",
+    "E": "Antiphospatidilserin antibodi"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Diagnosis laboratorium Antiphospholipid Syndrome (APS) menggunakan Lupus Antikoagulan, anti-kardiolipin (IgG/IgM), dan anti-beta-2 glikoprotein I (serta anti-fosfatidilserin), bukan anti-rheumatoid antibodi.",
+    "opsi": {}
+   },
+   "tautanBagian": "otoimun#antiphospholipid-syndrome",
+   "qc": {
+    "catatan": "pembahasan lebih cocok ke opsi D (1.0) daripada kunci A (0.3)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "otoimun-235",
+   "bab": "otoimun",
+   "nomorAsli": 235,
+   "tipe": "mcq",
+   "subtopik": "sle-autoantibodi",
+   "stem": "Penyakit yang merupakan manifestasi reaksi hipersensitivitas tipe 3 dibawah ini adalah....",
+   "opsi": {
+    "A": "Dermatitis kontak",
+    "B": "Reaksi anafilaksis sistemik",
+    "C": "Sistemik Lupus Eritematosus (SLE)",
+    "D": "Alergi makanan",
+    "E": "Hemolytic disease of the fetus and newborn (HDFN)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Systemic Lupus Erythematosus (SLE) adalah prototipe penyakit autoimun yang manifestasi kerusakan jaringannya (seperti nefritis dan vaskulitis) diperantarai kompleks imun (hipersensitivitas tipe III).",
+    "opsi": {}
+   },
+   "tautanBagian": "otoimun#sle-autoantibodi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 4,
+  "bertanda": 1,
+  "tanpaPilihan": 0
+ }
+}

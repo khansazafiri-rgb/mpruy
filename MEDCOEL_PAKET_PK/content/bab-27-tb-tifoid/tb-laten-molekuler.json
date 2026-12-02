@@ -1,0 +1,37 @@
+{
+ "id": "tb-laten-molekuler",
+ "judul": "Deteksi TB laten (IGRA) dan diagnostik molekuler era post-genomik (Xpert MTB/RIF)",
+ "slides": [
+  50,
+  51,
+  54
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana prinsip pemeriksaan IGRA (QuantiFERON-TB & ELISPOT) untuk mendeteksi TB laten, dan apa peran uji molekuler Xpert MTB/RIF di era post-genomik?",
+ "dariNol": "**Deteksi Tuberkulosis Laten (Slide 50)**:",
+ "standar": "- Dikembangkan sebagai **pengganti uji tuberkulin (PPD)** untuk mendeteksi sensitisasi/serokonversi sel T.\n- **Prinsip**: mengukur pelepasan sitokin **IFN-γ** dari limfosit T setelah distimulasi dengan antigen **PPD / ESAT-6** (*M. tuberculosis* spesifik).\n- **Metode**: **ELISPOT** dan **QuantiFERON-TB** (**IGRA** = *Interferon-γ Release Assay*, diakui ISTC).\n- **Interpretasi**: hasil reaktif menandakan individu **pernah kontak/terinfeksi *M. tuberculosis***; pembedaan TB aktif vs laten ditentukan oleh nilai *cut-off* dan korelasi klinis.\n### Era Post-Genomik & Diagnostik Molekuler (Slide 51, 54)\n- Pemetaan lengkap genom *M. tuberculosis* H37Rv (4.411.529 bp) membuka era **post-genomik** untuk skrining proteom menyeluruh (*high-throughput whole-proteome screens*) guna menyusun profil antibodi komprehensif TB aktif.\n- **Xpert MTB/RIF**: merupakan **uji molekuler pertama untuk TB** (deteksi DNA *M. tuberculosis* sekaligus resistensi rifampisin) yang berpotensi digunakan langsung di titik layanan (*point-of-treatment*).\n",
+ "ringkas": [
+  "**IGRA (QuantiFERON-TB / ELISPOT)** mengukur **IFN-γ** pascastimulasi ESAT-6/PPD untuk deteksi **TB laten**; **Xpert MTB/RIF** adalah uji molekuler cepat *point-of-treatment*."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa sitokin yang diukur pada pemeriksaan IGRA (QuantiFERON-TB) dan antigen apa yang dipakai untuk menstimulasi limfosit T?",
+   "jawab": "Sitokin yang diukur adalah IFN-γ setelah limfosit T distimulasi oleh antigen spesifik M. tuberculosis (ESAT-6 / PPD)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Uji molekuler cepat TB pertama yang dapat dipakai di point-of-treatment",
+   "belakang": "Xpert MTB/RIF (mendeteksi M. tuberculosis sekaligus resistensi rifampisin)"
+  }
+ ],
+ "istilah": [
+  "igra"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

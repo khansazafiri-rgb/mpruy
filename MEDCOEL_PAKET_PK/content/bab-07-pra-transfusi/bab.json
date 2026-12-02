@@ -1,0 +1,24 @@
+{
+ "id": "pra-transfusi",
+ "no": 7,
+ "judul": "Pemeriksaan Lab. Pra Transfusi",
+ "judulId": "Komponen darah & derivat plasma, tujuan transfusi (replacement vs therapeutic), uji kompatibilitas pratransfusi resipien (ABO/Rh, diskrepansi, skrining antibodi, crossmatch), dan skrining IMLTD donor",
+ "sumberPpt": "pdf-per-bab/07-pra-transfusi.pdf",
+ "kolomSoal": "Pem. Lab. Pra Transfusi",
+ "pembuka": {
+  "pertanyaan": "Seorang mahasiswa mengira skrining HBsAg dan HIV termasuk dalam 5 elemen uji pratransfusi pada sampel darah resipien. Di tahap mana sebenarnya skrining IMLTD dilakukan, dan apa saja komponen wajib pada uji kompatibilitas resipien sebelum darah diberikan?",
+  "jawabanDiBagian": "uji-pratransfusi-imltd"
+ },
+ "urutan": [
+  "komponen-darah",
+  "tujuan-risiko-volume",
+  "uji-pratransfusi-imltd"
+ ],
+ "slideTotal": 7,
+ "slideDilewati": {
+  "1": "judul",
+  "7": "pertanyaan transisi"
+ },
+ "peta": null,
+ "ppt": "pdf-per-bab/07-pra-transfusi.pdf"
+}

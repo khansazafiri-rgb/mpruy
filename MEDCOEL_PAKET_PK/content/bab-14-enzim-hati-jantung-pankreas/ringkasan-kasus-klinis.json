@@ -1,0 +1,36 @@
+{
+ "id": "ringkasan-kasus-klinis",
+ "judul": "Ringkasan distribusi enzim diagnostik (Tabel 22-2) dan pembahasan kasus slide",
+ "slides": [
+  36,
+  38,
+  39,
+  40
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana pemetaan cepat seluruh enzim diagnostik terhadap organ utamanya, dan bagaimana menerapkan kinetika enzim pada tiga kasus klinis di akhir kuliah?",
+ "dariNol": "Slide 36 merangkum sembilan enzim diagnostik utama beserta sumber darah dan aplikasi klinisnya (Tabel 22-2):",
+ "standar": "| Enzim | Sumber Utama di Darah | Aplikasi Klinis Utama |\n|---|---|---|\n| **ALT** | Hati | Penyakit parenkim hati |\n| **ALP** | Hati, tulang, mukosa usus, plasenta | Penyakit hepatobilier, penyakit tulang |\n| **Amilase** | Kelenjar saliva, pankreas | Penyakit pankreas |\n| **AST** | Jantung, hati, otot rangka, eritrosit | Penyakit parenkim hati |\n| **Creatine kinase (CK)** | Otot rangka, jantung | Penyakit otot, infark miokard |\n| **GGT** | Hati, pankreas, ginjal | Penyakit hepatobilier |\n| **LDH** | Jantung, eritrosit, kelenjar limfe, otot rangka, hati | Anemia hemolitik/megaloblastik, leukemia/limfoma, onkologi |\n| **Lipase** | Pankreas | Penyakit pankreas |\n| **5'-Nukleotidase** | Hati | Penyakit hepatobilier |\n### Pembahasan 3 Kasus Klinis Slide (Slide 38–40)\n1. **Kasus 12-1 (Slide 39 — Pria 51 th, \"indigestion\" 5 hari)**: perubahan EKG (+), CK 129 U/L, CK-MB 4% (normal), **LDH 280 U/L dengan LDH-1 > LDH-2**, AST 35 U/L. *Kesimpulan*: **IMA belum dapat disingkirkan**—pada hari ke-5 CK-MB sudah turun ke normal, sedangkan LDH masih tinggi dengan *flipped ratio*. Periksa **Troponin jantung** dan rawat inap pasien.\n2. **Kasus 12-2 (Slide 40 — Wanita 71 th, sinkop & jatuh)**: CT kepala, EKG, serta seluruh lab awal (CBC, PT, aPTT, CK, LDH, AST, Troponin T & I) normal; diobservasi 24 jam. *Kesimpulan*: bila terjadi IMA, pemeriksaan serial akan naik mulai **6 jam** (CK-MB, Troponin), meningkat jelas pada **12 jam**, dan tetap tinggi pada **24 jam** (CK-MB, Troponin, LDH); isoenzim berguna = **CK-MB dan LDH-1/LDH-2**.\n3. **Kasus 12-3 (Slide 38 — Wanita 36 th, nyeri abdomen, lemas, anoreksia beberapa hari)**: dua diagnosis tersering adalah **hepatitis akut** dan **pankreatitis akut**; enzim kunci yang diperiksa = **AST/ALT, ALP/GGT, bilirubin** (hati) serta **lipase dan amilase** (pankreas).\n",
+ "ringkas": [
+  "Pada pasien IMA yang datang terlambat (hari ke-5), **CK-MB sudah normal**, tetapi **LDH (LDH-1 > LDH-2)** dan **Troponin** masih dapat terdeteksi meningkat."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Pada Kasus 12-1 (gejala mirip maag 5 hari, CK-MB 4%, LDH-1 > LDH-2), mengapa diagnosis IMA tidak boleh disingkirkan?",
+   "jawab": "Karena CK-MB sudah kembali normal setelah 48–72 jam, sedangkan *flipped ratio* LDH-1 > LDH-2 masih bertahan hingga 10 hari; perlu konfirmasi Troponin dan rawat inap."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Enzim yang tetap meningkat saat pasien IMA datang hari ke-5 (saat CK-MB sudah normal)",
+   "belakang": "LDH (dengan rasio LDH-1 > LDH-2, bertahan hingga 10 hari) dan Troponin jantung"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

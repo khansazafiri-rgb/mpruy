@@ -1,0 +1,95 @@
+{
+ "id": "aglutinasi",
+ "judul": "Aglutinasi: antigen berupa partikel",
+ "slides": [
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "soal": [
+  348
+ ],
+ "pemicu": "Mengapa penentuan golongan darah bisa dikerjakan di atas kaca objek dalam hitungan detik?",
+ "dariNol": "**Aglutinasi** terjadi bila antibodi bertemu **antigen yang menempel pada partikel** (tidak larut), misalnya bakteri, sel darah putih, **sel darah merah**, atau partikel lateks. Antibodi menjembatani antar partikel sehingga mereka **menggumpal** dan gumpalan itu terlihat mata (*clumping*). Uji aglutinasi **lebih sensitif** daripada presipitasi.",
+ "standar": "Antibodi yang **tidak lengkap atau monovalen** (hanya satu lengan yang mengikat) tidak mampu menjembatani partikel sehingga **tidak** menimbulkan aglutinasi. Itulah alasan adanya uji Coombs di bawah.\n{{img:s12}}\n{{tabel:0}}\n{{img:s16}}\n{{img:s17c}}\n{{img:s18}}\nUji **Coombs (antiglobulin)**:\n- **Direct Coombs test**: mendeteksi **antibodi yang sudah menempel pada eritrosit** pasien.\n- **Indirect Coombs test**: mendeteksi **antibodi anti-eritrosit di dalam serum** pasien.\n{{kotak:0}}\n{{kotak:1}}\n",
+ "ringkas": [
+  "Aglutinasi: antibodi + **partikel berantigen** → **gumpalan** terlihat; lebih sensitif dari presipitasi.",
+  "Jenis: slide, tabung (titer, Widal), pasif (lateks, artritis reumatoid), Coombs (antibodi tidak lengkap).",
+  "Direct Coombs: antibodi pada eritrosit; indirect Coombs: antibodi anti-eritrosit di serum."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Soal tabulasi tentang aglutinasi: jawaban benar = ‘**penggumpalan partikel yang memiliki antigen pada permukaannya**’. Pilihan yang menyebut ‘endapan partikel halus dari antigen terlarut’ adalah **presipitasi**, bukan aglutinasi."
+  },
+  {
+   "jenis": "klinis",
+   "isi": "Hubungan ke bab lain: Widal (aglutinasi tabung) untuk tifoid; lateks (aglutinasi pasif) untuk faktor reumatoid; Coombs untuk anemia hemolitik imun dan reaksi transfusi."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Empat jenis aglutinasi (slide 14-18)",
+   "kolom": [
+    "Jenis",
+    "Cara kerja",
+    "Kegunaan/contoh di slide"
+   ],
+   "baris": [
+    [
+     "Slide",
+     "Setetes antiserum + setetes suspensi antigen seragam → gumpalan terlihat mata",
+     "Golongan darah; serogrouping/serotyping bakteri, mis. *Vibrio cholerae*, *Salmonella*"
+    ],
+    [
+     "Tube (tabung)",
+     "Antibodi (serum) diencerkan berseri dalam tabung kecil dengan salin, lalu ditambah suspensi antigen tetap; tabung dengan aglutinasi tertinggi = **titer**",
+     "**Widal** untuk demam tifoid"
+    ],
+    [
+     "Pasif/tidak langsung",
+     "Antigen dilapiskan pada permukaan **partikel pembawa** (lateks, gelatin, dll.) sehingga reaksi presipitasi berubah menjadi aglutinasi yang lebih sensitif",
+     "Diagnosis **artritis reumatoid**"
+    ],
+    [
+     "Antiglobulin (Coombs)",
+     "Mendeteksi antibodi tidak lengkap/monovalen",
+     "Direct dan indirect Coombs"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa beda aglutinasi dan presipitasi?",
+   "jawab": "Aglutinasi: antigen berupa partikel (menempel pada permukaan) → gumpalan. Presipitasi: antigen terlarut + antibodi terlarut → endapan."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Titer pada aglutinasi tabung",
+   "belakang": "Pengenceran serum tertinggi yang masih menggumpal"
+  },
+  {
+   "depan": "Direct vs indirect Coombs",
+   "belakang": "Direct: antibodi menempel di eritrosit pasien; indirect: antibodi anti-eritrosit di serum"
+  }
+ ],
+ "istilah": [
+  "titer",
+  "coombs"
+ ],
+ "tautan": [
+  "tb-tifoid",
+  "ra-crp-rf-aso",
+  "golongan-darah",
+  "penyulit-transfusi"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

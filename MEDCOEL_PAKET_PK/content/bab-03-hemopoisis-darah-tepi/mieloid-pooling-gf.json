@@ -1,0 +1,109 @@
+{
+ "id": "mieloid-pooling-gf",
+ "judul": "Maturasi deret mieloid, pooling neutrofil, monosit-makrofag, dan growth factors",
+ "slides": [
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "soal": [
+  70
+ ],
+ "pemicu": "Mengapa seorang atlet yang baru selesai berlari kencang bisa memiliki hasil hitung leukosit tinggi padahal ia tidak sedang infeksi?",
+ "dariNol": "Di sumsum tulang, **deret mieloid** (granulosit) adalah yang paling dominan: jumlahnya paling banyak, perjalanan maturasinya paling lengkap, dan perubahan ciri morfologinya paling spesifik (slide 14). Kemampuan membelah (proliferasi/mitosis) hanya bertahan **sampai stadium mielosit**; setelah itu sel hanya mengalami pematangan hingga **stadium segmen** baru dilepaskan ke sirkulasi sistemik. Total lama tinggal sel mieloid di sumsum tulang adalah **6–10 hari**, sedangkan di darah tepi hanya **6–10 jam** (slide 15, 19).",
+ "standar": "{{img:s19c}}\n{{tabel:0}}\nPada kondisi tertentu seperti **olahraga berat (atlet)** atau **obat-obatan tertentu** (misalnya epinefrin/kortikosteroid), neutrofil berpindah dari **marginal pool → circulating pool**. Akibatnya hitung leukosit meningkat secara cepat (*pseudoleukositosis*/demarginasi) tanpa ada infeksi maupun produksi baru dari sumsum tulang (slide 17).\n### Perjalanan Granulosit vs Monosit–Makrofag\nDeret granulosit dan monosit berasal dari prekursor yang sama yaitu **sel mielomonoblas**, tetapi perjalanan akhir keduanya berbeda (slide 18, 20–21):\n- **Granulosit** matang menjadi **neutrofil segmen** di sirkulasi perifer (mieloblas → promielosit → mielosit → metamielosit → batang → segmen).\n- **Monosit** (mielomonoblas → promonosit → monosit di darah) bermigrasi ke jaringan dan menetap sebagai **makrofag jaringan** dengan nama khusus sesuai organ (slide 20, ⚠️ dibaca dari gambar): sel mesangial intraglomerular (ginjal), mikroglia (otak), makrofag serosa, makrofag alveolar (paru), **sel Kupffer** (hati), **sel Langerhans** (kulit), makrofag sinus limpa, makrofag sumsum tulang, serta makrofag sinus & sel dendritik kelenjar limfe.\n{{img:s21c}}\n{{img:s20c}}\n### Hemopoietic Growth Factors (Faktor Pertumbuhan)\n**Hemopoietic growth factors** adalah **hormon glikoprotein** yang mengatur proliferasi, diferensiasi sel progenitor hemopoietik, dan fungsi sel darah imatur. Mereka bekerja lokal di tempat produksi atau beredar di plasma lewat reseptor spesifik pada sel target (slide 22–23):\n- **Sumber utama**: **limfosit-T, monosit, endotel, dan fibroblas (sel stroma)** — **kecuali Eritropoietin (EPO)** yang **90% diproduksi di ginjal**.\n- Sebagian *growth factor* normal dijumpai di plasma, sebagian lain baru muncul saat keradangan atau rangsangan tertentu.\n- Contoh jaringan interaksi saat infeksi (slide 23–24): **Antigen & endotoksin** mengaktivasi **limfosit-T dan makrofag/monosit** → melepaskan **IL-1 dan TNF** → merangsang endotel & fibroblas memproduksi **GM-CSF, G-CSF, M-CSF, IL-6**, sementara limfosit-T juga melepas **IL-3 dan IL-5**.\n{{img:s24c}}\n### Sifat Sel Leukemia terhadap Hemopoisis Normal\nPada keganasan hematologi (leukemia), sel leukemia memiliki sifat: dapat **bersirkulasi (resirkulasi)**, **mobilitasnya menurun**, dapat **menginfiltrasi jaringan ekstramedular**, serta **menekan sel punca hematopoietik normal** di sumsum tulang. Namun, sel leukemia **TIDAK menghasilkan eritropoietin abnormal**.\n{{kotak:0}}\n{{viz:hemo-mieloid}}\n",
+ "ringkas": [
+  "Mitosis deret mieloid berhenti di **stadium mielosit**; dilepas ke darah pada **stadium segmen** (lama di sumsum 6–10 hari).",
+  "Hitung leukosit hanya menghitung **circulating pool**; olahraga/obat memindahkan **marginal → circulating pool** sehingga leukosit tampak naik.",
+  "Granulosit & monosit berasal dari **mielomonoblas**; monosit di jaringan menjadi makrofag (Kupffer, mikroglia, Langerhans, alveolar, dll.).",
+  "Sumber *growth factor*: limfosit-T, monosit, endotel, fibroblas — **kecuali eritropoietin (90% di ginjal)**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Soal #70 menanyakan *\"Yang BUKAN merupakan sifat sel leukemia\"*. Jawabannya: **Menghasilkan eritropoietin abnormal** (eritropoietin 90% diproduksi ginjal, bukan oleh sel leukemia). Ingat 4 sifat yang benar: resirkulasi, mobilitas menurun, infiltrasi ekstramedular, dan menekan hematopoiesis normal."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Pembagian kompartemen (pooling) sel mieloid (slide 15–17, 19)",
+   "kolom": [
+    "Lokasi",
+    "Nama Pool",
+    "Isi Sel / Definisi",
+    "Makna Klinis & Lab"
+   ],
+   "baris": [
+    [
+     "Sumsum tulang",
+     "**Mitotic pool**",
+     "Sel progenitor mieloid, **mieloblas, promielosit, mielosit**",
+     "Masih mampu membelah (mitosis)"
+    ],
+    [
+     "Sumsum tulang",
+     "**Postmitotic pool**",
+     "**Metamielosit, stab (batang), segmen neutrofil**",
+     "Tidak membelah lagi; cadangan matang siap dilepas ke darah (total di sumsum 6–10 hari)"
+    ],
+    [
+     "Sirkulasi perifer",
+     "**Circulating pool**",
+     "Neutrofil yang beredar bebas di aliran darah",
+     "**Inilah yang terhitung pada hitung leukosit** (waktu transit darah 6–10 jam)"
+    ],
+    [
+     "Sirkulasi perifer",
+     "**Marginal pool**",
+     "Neutrofil yang menempel di sepanjang dinding pembuluh darah",
+     "Tidak ikut terhitung saat pengambilan darah vena normal"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa atlet pasca-olahraga berat bisa mengalami peningkatan hitung leukosit tanpa infeksi?",
+   "jawab": "Karena neutrofil berpindah dari marginal pool (dinding pembuluh darah) ke circulating pool yang terhitung oleh pemeriksaan darah."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Batas mitotic pool vs postmitotic pool",
+   "belakang": "Mitotic: sampai mielosit. Postmitotic: mulai metamielosit, batang, segmen"
+  },
+  {
+   "depan": "Sumber utama eritropoietin vs growth factor lain",
+   "belakang": "Eritropoietin: 90% di ginjal. Lainnya: limfosit-T, monosit, endotel, fibroblas (sel stroma)"
+  }
+ ],
+ "istilah": [
+  "mitotic-pool",
+  "postmitotic-pool",
+  "marginal-pool",
+  "eritropoietin"
+ ],
+ "tautan": [
+  "keganasan-hematologi",
+  "ginjal"
+ ],
+ "perluDicek": [
+  "⚠️ Materi sifat sel leukemia pada soal #70 berasal dari soal tabulasi/textbook (bukan slide bab 3; terkait bab Keganasan Hematologi). Soal #70 juga bertanda QC otomatis karena heuristik pencocokan teks, tetapi kunci D (Menghasilkan eritropoietin abnormal) sudah sesuai secara medis."
+ ],
+ "visual": [
+  {
+   "id": "hemo-mieloid",
+   "tipe": "spec",
+   "file": "content/visual/hemo-mieloid.json"
+  }
+ ]
+}

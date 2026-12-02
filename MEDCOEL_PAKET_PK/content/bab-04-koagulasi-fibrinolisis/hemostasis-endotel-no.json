@@ -1,0 +1,90 @@
+{
+ "id": "hemostasis-endotel-no",
+ "judul": "Hemostasis, respons vaskular setelah luka, dan peran endotel (Prostasiklin & NO)",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  63,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151
+ ],
+ "soal": [
+  73,
+  82,
+  83,
+  85
+ ],
+ "pemicu": "Mengapa darah di dalam pembuluh darah yang sehat tidak pernah membeku, tetapi dalam hitungan detik langsung menggumpal begitu dinding pembuluh darah robek?",
+ "dariNol": "**Hemostasis** adalah mekanisme fisiologis tubuh untuk (1) **menghentikan perdarahan** (spontan maupun traumatis) dan (2) **mempertahankan fluiditas (kecairan) darah** di dalam pembuluh darah (slide 2). Keseimbangan ini dijaga oleh **Tritunggal Hemostasis**: pembuluh darah (vaskular), trombosit, dan sistem koagulasi–fibrinolisis (slide 3).",
+ "standar": "### Urutan Respons Setelah Pembuluh Darah Mengalami Luka (Slide 4–8, 63, 151)\n{{rantai:0}}\n{{img:s8c}}\n### Dua Wajah Endotel: Antitrombotik (Sehat) vs Prokoagulan (Cedera) (Slide 6–12, 142–150)\n- **Endotel sehat (antitrombotik — menjaga darah tetap cair)**: dilapisi glikokaliks bermuatan negatif, menghasilkan **Prostasiklin (PGI₂)** (menghambat agregasi trombosit & merangsang vasodilatasi — jadi pelepasan prostasiklin **BUKAN** bagian reaksi pembekuan saat perdarahan!), **Nitric Oxide (NO)** (dibentuk dari L-arginin oleh NO sintase; menghambat adhesi/agregasi trombosit, adhesi monosit, MCP-1, VCAM), **Heparan sulfat** (mempercepat kerja AT-III), **Trombomodulin** (mengaktifkan Protein C), dan **TFPI**.\n- **Endotel cedera (prokoagulan)**: memaparkan **kolagen subendotel** (**stimulus pemicu koagulasi lewat *contact activation*** jalur intrinsik & aktivasi trombosit), melepaskan **Tissue Factor (tromboplastin jaringan)** (memicu jalur ekstrinsik), vWF, dan PAI-1.\n- **Penyebab kerusakan / disfungsi endotel** (NO ↓, slide 12, 150): syok, anoksia, *heatstroke*, infeksi virus/bakteri (endotoksin), kompleks Ag-Ab, aneurisma/hemangioma.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Urutan setelah luka: **vasokonstriksi → sumbat trombosit → pembekuan darah (koagulasi) → fibrinolisis**.",
+  "Stimulus pemicu koagulasi saat perlukaan pembuluh darah = ***contact activation* dengan kolagen** (intrinsik) & **tissue factor** (ekstrinsik).",
+  "**Prostasiklin (PGI₂)** dan **NO** dilepaskan endotel sehat untuk mencegah agregasi trombosit (**bukan** bagian reaksi pembekuan saat perdarahan)."
+ ],
+ "rantai": [
+  {
+   "langkah": "**1. Reaksi pembuluh darah (vasokonstriksi)**",
+   "kenapa": "Otot polos tunika media berkontraksi (refleks lokal, TxA₂, serotonin) untuk memperkecil aliran darah"
+  },
+  {
+   "langkah": "**2. Pembentukan sumbat trombosit (*platelet plug* / hemostasis primer)**",
+   "kenapa": "Trombosit mengalami adhesi ke kolagen/vWF subendotel lalu agregasi akibat pelepasan ADP"
+  },
+  {
+   "langkah": "**3. Proses pembekuan darah (koagulasi / hemostasis sekunder)**",
+   "kenapa": "**Kolagen subendotel** memicu ***contact activation*** jalur intrinsik, dan **Tissue Factor** memicu jalur ekstrinsik → benang fibrin menstabilkan sumbat"
+  },
+  {
+   "langkah": "**4. Fibrinolisis & perbaikan pembuluh darah**",
+   "kenapa": "Endotel melepaskan t-PA → plasmin menghancurkan fibrin berlebih setelah luka menutup"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Empat soal langsung: (1) **Proses setelah pembuluh darah rusak** (#85) = **pembentukan sumbat platelet diikuti pembekuan darah serta fibrinolisis**. (2) **Stimulus pemicu proses koagulasi setelah perlukaan** (#82, #83) = ***Contact activation* dengan kolagen**. (3) **Yang TIDAK termasuk rangkaian reaksi pembekuan saat perdarahan** (#73) = **Pelepasan prostasiklin dari endotel** (prostasiklin justru antikoagulan/vasodilator!)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pelepasan prostasiklin dari endotel bukan termasuk reaksi pembekuan darah saat luka?",
+   "jawab": "Karena prostasiklin (PGI₂) berfungsi menghambat agregasi trombosit dan melebarkan pembuluh darah (antitrombotik), berlawanan dengan proses pembekuan."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Urutan 4 proses hemostasis setelah luka",
+   "belakang": "Vasokonstriksi → pembentukan sumbat platelet → pembekuan darah (koagulasi) → fibrinolisis"
+  },
+  {
+   "depan": "Stimulus pemicu koagulasi jalur intrinsik vs ekstrinsik",
+   "belakang": "Intrinsik: contact activation dengan kolagen; Ekstrinsik: tissue factor (tromboplastin jaringan)"
+  }
+ ],
+ "istilah": [
+  "prostasiklin",
+  "contact-activation"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,68 @@
+{
+ "istilah": [
+  {
+   "k": "clerical-error",
+   "t": "Clerical error",
+   "a": "Kesalahan administratif (salah label tabung/kantong atau salah pasien) yang menjadi penyebab tersering reaksi transfusi hemolitik akut fatal.",
+   "cari": [
+    "Clerical error"
+   ]
+  },
+  {
+   "k": "ahtr",
+   "t": "AHTR (Acute Hemolytic Transfusion Reaction)",
+   "a": "Reaksi hemolisis intravaskular akut (≤24 jam) akibat aktivasi komplemen oleh antibodi IgM (tersering inkompatibilitas ABO karena clerical error).",
+   "cari": [
+    "AHTR"
+   ]
+  },
+  {
+   "k": "fnhtr",
+   "t": "FNHTR (Febrile Non-Hemolytic Transfusion Reaction)",
+   "a": "Reaksi transfusi tersering berupa demam (>1 °C) akibat antibodi resipien terhadap HLA/HPA leukosit atau trombosit donor; dicegah dengan leukoreduction.",
+   "cari": [
+    "FNHTR"
+   ]
+  },
+  {
+   "k": "trali",
+   "t": "TRALI (Transfusion-Related Acute Lung Injury)",
+   "a": "Edema paru akut non-kardiogenik dalam ≤6 jam akibat aktivasi neutrofil dan kebocoran kapiler paru (reaksi imunologi akut).",
+   "cari": [
+    "TRALI"
+   ]
+  },
+  {
+   "k": "dhtr",
+   "t": "DHTR (Delayed Hemolytic Transfusion Reaction)",
+   "a": "Hemolisis ekstravaskular lambat (>24 jam) akibat respons anamnestik antibodi IgG (Rh, Kidd, Duffy, Kell).",
+   "cari": [
+    "DHTR"
+   ]
+  },
+  {
+   "k": "ta-gvhd",
+   "t": "TA-GVHD",
+   "a": "Reaksi imunologi lambat fatal (mortalitas 90%) akibat limfosit T donor menyerang resipien imunokompromais; dicegah dengan iradiasi komponen darah.",
+   "cari": [
+    "TA-GVHD"
+   ]
+  },
+  {
+   "k": "taco",
+   "t": "TACO (Transfusion-Associated Circulatory Overload)",
+   "a": "Reaksi transfusi non-imun akut berupa edema paru kardiogenik (gagal jantung akut) akibat kelebihan volume atau laju infus cepat; sangat responsif terhadap diuretik.",
+   "cari": [
+    "TACO"
+   ]
+  },
+  {
+   "k": "hemosiderosis",
+   "t": "Transfusion-Induced Hemosiderosis (Iron Overload)",
+   "a": "Komplikasi transfusi lambat non-imun akibat penumpukan besi (1 PRC = 250 mg Fe) di hati, jantung, dan endokrin; diterapi dengan *iron chelating agent*.",
+   "cari": [
+    "Transfusion-Induced Hemosiderosis"
+   ]
+  }
+ ]
+}

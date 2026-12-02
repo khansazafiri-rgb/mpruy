@@ -1,0 +1,28 @@
+{
+ "id": "sepsis",
+ "no": 32,
+ "judul": "Sepsis dan Bakteriemia",
+ "judulId": "Definisi Sepsis-3, kaskade sepsis & endotoksin, SIRS vs SOFA/qSOFA, 1-Hour Bundle, Prokalsitonin vs CRP, klasifikasi BSI/LCBI, dan pra-analitik kultur darah",
+ "sumberPpt": "30. Sepsis dan bakteriemia.pdf",
+ "kolomSoal": "Sepsis dan bakteriemia",
+ "pembuka": {
+  "pertanyaan": "Seorang perawat mengambil darah kultur dari jalur infus (IV line) yang sudah terpasang dan langsung menyimpannya di lemari es sebelum dikirim ke laboratorium mikrobiologi. Mengapa kedua tindakan tersebut keliru, dan bagaimana syarat antisepsis, volume, serta suhu pengiriman kultur darah yang benar?",
+  "jawabanDiBagian": "praanalitik-kultur-darah"
+ },
+ "urutan": [
+  "definisi-sirs-sofa-bundle",
+  "biomarker-sepsis-pct",
+  "bakteremia-bsi-lcbi",
+  "praanalitik-kultur-darah"
+ ],
+ "slideTotal": 43,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "pembatas sepsis",
+  "13": "pembatas biomarker",
+  "20": "pembatas bakteremia",
+  "43": "penutup"
+ },
+ "peta": null,
+ "ppt": "30. Sepsis dan bakteriemia.pdf"
+}

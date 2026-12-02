@@ -1,0 +1,151 @@
+{
+ "id": "cairan-tubuh-rivalta-praanalitik",
+ "judul": "Transudat vs Eksudat, Uji Rivalta, pra-analitik tabung, dan sitomorfologi",
+ "slides": [
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12,
+  48
+ ],
+ "soal": [
+  334,
+  335,
+  336,
+  337,
+  341,
+  342,
+  347
+ ],
+ "pemicu": "Mengapa cairan akibat sirosis hati tampak jernih dan miskin protein, sedangkan cairan akibat infeksi atau keganasan tampak keruh, kaya protein dan leukosit, serta rendah glukosa?",
+ "dariNol": "Cairan ekstravaskular yang dianalisis di laboratorium mencakup **cairan serosa** (pleura, peritoneum/asites, perikardium), **cairan serebrospinal (CSS)**, dan cairan sinovial (slide 4). Pertanyaan klinis utamanya berbeda tiap rongga: **asites** → hipertensi portal atau bukan (**SAAG**); **pleura** → **transudat atau eksudat** (**kriteria Light**); **CSS** → infeksi atau bukan serta jenis infeksinya.",
+ "standar": "### Transudat vs Eksudat dan Uji Rivalta (Slide 6, 12)\n- **Transudat** timbul akibat **faktor sistemik** (tekanan hidrostatik ↑ atau tekanan onkotik ↓ tanpa kerusakan dinding kapiler): contoh **sirosis hepatis, gagal jantung, sindrom nefrotik**. Makroskopis: **jernih, encer/tipis, kuning muda**.\n- **Eksudat** timbul akibat **faktor lokal** (permeabilitas kapiler ↑ karena inflamasi/infeksi atau obstruksi drainase limfatik): contoh **luka bakar, asites/efusi keganasan, pneumonia, tuberkulosis**.\n- **Uji Rivalta**: uji kualitatif sederhana (juga dipakai bila hasil protein rebus meragukan) menggunakan **100 mL akuades + 1 tetes asam asetat glasial**, lalu ditetesi 1 tetes sampel. Prinsipnya, **globulin (seromusin)** mengendap dalam asam asetat encer: terbentuk **kabut putih turun ke dasar = positif (eksudat)**; awan tipis menghilang = negatif (transudat).\n{{tabel:0}}\n### Pra-Analitik Tabung, Stabilitas Sampel, dan Sitomorfologi vs Sitologi (Slide 5, 7–10, 48)\n{{tabel:1}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Transudat**: jernih kuning muda, Rivalta (−), BJ <1,018, **protein <3 g/dL**, LDH <200, leukosit <1.000 (mis. **sirosis hepatis**, gagal jantung, nefrotik).",
+  "**Eksudat**: keruh, Rivalta (+), **protein ≥3 g/dL**, **leukosit tinggi**, **glukosa rendah (<60 mg/dL)** (mis. **luka bakar, keganasan**, infeksi, TB).",
+  "Pra-analitik kunci: EDTA untuk hitung sel, spuit heparin anaerob untuk pH pleura, NaF untuk glukosa, **serum pasangan ≤1 jam**, CSS diperiksa dalam **1–2 jam**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Tujuh soal tabulasi** (#334–#337, #341, #342, #347) keluar dari bagian ini! (1) **Ciri eksudat** (#334) = **Leukosit tinggi, protein tinggi (>3 g/dL), glukosa rendah**. (2) **Bukan ciri eksudat** (#336) = **Makroskopis jernih, tipis, kuning muda** (itu ciri transudat!). (3) **Penyebab transudat** (#341) = **Sirosis hepatis**; **sesuai eksudat** (#342, #347) = **Luka bakar; asites keganasan; protein >3 g/dL**. (4) **Tes Rivalta** (#335, #337) = dilakukan bila protein rebus meragukan / **Semua benar**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan parameter klasik Transudat vs Eksudat (slide 6, 12)",
+   "kolom": [
+    "Parameter",
+    "Transudat (Faktor Sistemik)",
+    "Eksudat (Faktor Lokal / Inflamasi)"
+   ],
+   "baris": [
+    [
+     "Makroskopis",
+     "**Jernih, tipis, kuning muda**",
+     "Keruh, berdarah, purulen, atau kental"
+    ],
+    [
+     "**Uji Rivalta**",
+     "**Negatif (−)**",
+     "**Positif (+)** (kabut putih turun ke dasar)"
+    ],
+    [
+     "Berat jenis",
+     "**< 1,018**",
+     "**≥ 1,018**"
+    ],
+    [
+     "**Protein total**",
+     "**< 3 g/dL**",
+     "**≥ 3 g/dL** (tinggi)"
+    ],
+    [
+     "Rasio Protein cairan/serum",
+     "**< 0,5**",
+     "**≥ 0,5**"
+    ],
+    [
+     "**LDH** & Rasio LDH cairan/serum",
+     "**< 200 U/L**; rasio **< 0,6**",
+     "**> 200 U/L**; rasio **> 0,6**"
+    ],
+    [
+     "**Leukosit**",
+     "**< 1.000 /µL**",
+     "**> 1.000 /µL** (tinggi)"
+    ],
+    [
+     "**Glukosa**",
+     "≈ kadar serum",
+     "**< 60 mg/dL** (rendah — dikonsumsi bakteri/sel!)"
+    ],
+    [
+     "Contoh penyebab",
+     "**Sirosis hepatis**, gagal jantung, sindrom nefrotik",
+     "**Luka bakar, asites keganasan**, pneumonia, TB"
+    ]
+   ]
+  },
+  {
+   "judul": "Pemilihan tabung pra-analitik dan stabilitas sampel cairan tubuh (slide 8–10)",
+   "kolom": [
+    "Pemeriksaan",
+    "Wadah / Tabung",
+    "Catatan Kritis"
+   ],
+   "baris": [
+    [
+     "Hitung sel & hitung jenis",
+     "**Tabung EDTA**",
+     "Mencegah bekuan; **jangan dibekukan**; CSS wajib diperiksa **≤1–2 jam** (neutrofil turun 32% dalam 1 jam, 50% dalam 2 jam)"
+    ],
+    [
+     "pH cairan pleura",
+     "**Spuit berheparin**",
+     "**Anaerob**, periksa segera"
+    ],
+    [
+     "Biokimia & Glukosa",
+     "Plain/SST/heparin (biokimia); **NaF** (glukosa)",
+     "Ambil **serum pasangan ≤1 jam**; NaF menghambat glikolisis"
+    ],
+    [
+     "Kultur & Sitologi",
+     "**Botol kultur darah** (≥10 mL di samping pasien); Pot steril (asites ±100 mL, pleura 25–50 mL)",
+     "**Sitomorfologi** (PK: Wright/Giemsa/MGG, hitung jenis & sel atipik) vs **Sitologi** (PA: Papanicolaou/H&E/cell block, tegakkan keganasan)"
+    ],
+    [
+     "CSS",
+     "**3–4 tabung steril tanpa antikoagulan** berurutan",
+     "Normal CSS: jernih, tekanan 100–180 mmH₂O, leukosit 0–5/µL, protein 15–45 mg/dL, glukosa 40–70 mg/dL (>60% darah), laktat <2,1 mmol/L"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa CSS untuk hitung sel harus diperiksa dalam 1–2 jam setelah pungsi lumbal?",
+   "jawab": "Karena sel leukosit cepat rusak (neutrofil turun 32% dalam 1 jam dan 50% dalam 2 jam), sehingga penundaan membuat hitung sel rendah palsu."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Perbedaan utama Transudat vs Eksudat (protein, LDH, Rivalta, leukosit)",
+   "belakang": "Transudat: protein <3 g/dL, LDH <200, Rivalta (−), leukosit <1.000. Eksudat: protein ≥3 g/dL, LDH >200, Rivalta (+), leukosit >1.000"
+  }
+ ],
+ "istilah": [
+  "uji-rivalta"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "Catatan QC: soal #334 dan #335 bertanda QC heuristik otomatis, namun kuncinya sesuai secara medis dan cocok dengan tabel slide 6."
+ ],
+ "visual": []
+}

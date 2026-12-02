@@ -1,0 +1,60 @@
+{
+ "id": "tcm-rapid-antigen",
+ "judul": "Tes Cepat Molekuler (TCM) dan Rapid Test Antigen (Ag-RDT)",
+ "slides": [
+  42,
+  43,
+  44,
+  45,
+  46,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57
+ ],
+ "soal": [
+  427
+ ],
+ "pemicu": "Apa saja yang termasuk dalam kelompok Tes Cepat (Rapid Test) COVID-19, bagaimana syarat performa Rapid Test Antigen menurut WHO/Kemenkes, dan kapan waktu paling optimal untuk melakukannya?",
+ "dariNol": "Istilah **Tes Cepat (*Rapid Test*) deteksi COVID-19** mencakup tiga modalitas spesifik: **(1) Tes Cepat Molekuler (TCM / PCR cepat & isotermal)**, **(2) Tes Cepat Antigen (Ag-RDT)**, dan **(3) Tes Cepat Antibodi** — **BUKAN \"tes cepat D-dimer\"** (D-dimer adalah parameter koagulasi, #427).",
+ "standar": "### 1. Tes Cepat Molekuler / TCM (Slide 42–46)\n- Uji molekuler otomatis (berbasis **TCM PCR** seperti GeneXpert ~45 menit atau **TCM Isothermal** seperti NEAR/LAMP 3–15 menit) yang cepat dan mudah untuk *setting* jumlah sampel kecil, dengan pertimbangan pemilihan meliputi jenis/jumlah spesimen, target gen, TAT, LOD/sensitivitas/spesifisitas, dan biaya.\n### 2. Rapid Test Antigen / Ag-RDT (Slide 48–57)\n- Mendeteksi protein SARS-CoV-2 dari virus yang aktif bereplikasi memakai **swab nasofaring atau swab nasal** (~30 menit, hasil Positif/Negatif).\n- **Syarat WHO & KMK 446/2021**: **sensitivitas ≥ 80% dan spesifisitas ≥ 97%** (tervalidasi WHO EUL/FDA EUA/NIE Kemenkes), digunakan bila NAAT tidak tersedia atau TAT NAAT lama.\n- **Waktu optimal**: **fase pra-gejala (1–3 hari sebelum gejala)** hingga **5–7 hari pertama onset gejala** saat *viral load* tinggi (**Ct ≤ 25** atau >10⁶ *copy*/mL). Setelah >5–7 hari risiko negatif palsu tinggi. **Tidak direkomendasikan** pada populasi prevalensi sangat rendah tanpa konfirmasi NAAT.\n{{kotak:0}}\n{{viz:covid-tes}}\n",
+ "ringkas": [
+  "**Tes cepat deteksi COVID-19** = **TCM (PCR/isotermal), Rapid Antigen, dan Rapid Antibodi** (bukan D-dimer). **Ag-RDT** wajib **sens ≥80% & spes ≥97%**, optimal hari **≤ 5–7** (Ct ≤25)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #427** (istilah Tes Cepat / *Rapid test* pada COVID-19 terdiri dari hal berikut, **KECUALI**): tes cepat antigen, TCM/PCR cepat, dan tes cepat antibodi semuanya benar → jawab **Tes cepat D-dimer (D)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Kapan waktu paling optimal melakukan Rapid Test Antigen SARS-CoV-2 dan berapa syarat minimal sensitivitas serta spesifisitasnya?",
+   "jawab": "Optimal pada fase pra-gejala (1–3 hari) hingga 5–7 hari pertama onset gejala saat viral load tinggi (Ct ≤25); syarat minimal WHO = sensitivitas ≥80% dan spesifisitas ≥97%."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Syarat minimal sensitivitas & spesifisitas Rapid Antigen SARS-CoV-2 (WHO)",
+   "belakang": "Sensitivitas ≥ 80% dan spesifisitas ≥ 97% (optimal hari 5–7 onset gejala)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "covid-tes",
+   "tipe": "spec",
+   "file": "content/visual/covid-tes.json"
+  }
+ ]
+}

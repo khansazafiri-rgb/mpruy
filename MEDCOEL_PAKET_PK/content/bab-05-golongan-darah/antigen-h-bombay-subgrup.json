@@ -1,0 +1,95 @@
+{
+ "id": "antigen-h-bombay-subgrup",
+ "judul": "Antigen H (Fenotipe Bombay / Oh) dan Subgrup A1 vs A2",
+ "slides": [
+  18,
+  19,
+  20,
+  21
+ ],
+ "soal": [
+  88,
+  94,
+  103
+ ],
+ "pemicu": "Mengapa individu dengan golongan darah Bombay (Oh) akan mengalami reaksi transfusi berat jika diberi darah golongan O biasa, dan bagaimana membedakan subgrup A1 dari A2?",
+ "dariNol": "Untuk membentuk antigen A atau antigen B di permukaan eritrosit, tubuh membutuhkan satu \"fondasi\" gula terlebih dahulu, yaitu **Antigen H** (slide 18).",
+ "standar": "### Antigen H dan Fenotipe Bombay (Oh) (Slide 18)\n- **Genotipe HH atau Hh** (99,99% populasi): mampu membentuk **antigen H**. Pada golongan O, antigen H tetap utuh tanpa diubah menjadi A atau B.\n- **Genotipe hh**: **tidak mampu membentuk antigen H** sama sekali → walaupun membawa gen A atau B, tidak ada fondasi yang bisa diubah → disebut **Fenotipe Bombay (Oh)**.\n- Karena tidak memiliki antigen H, A, maupun B, serum individu **Oh (Bombay)** secara alamiah mengandung **Anti-A, Anti-B, dan Anti-H** (anti-H sangat jarang, hanya ditemukan pada fenotipe Bombay). Akibatnya, darah golongan O biasa (yang kaya antigen H!) akan langsung diserang oleh anti-H milik pasien Oh.\n### Subgrup A (A1 vs A2) dan Anti-A1 Lectin (Slide 19–21)\nVarian golongan A meliputi A1, A2, A intermediate, A3, dan A0; **A1 adalah yang paling umum (80%) dan paling antigenik**. Terdapat dua jenis antibodi anti-A yaitu **Anti-A** dan **Anti-A1**.\n- Untuk membedakan **A1 dan A2**, digunakan reagen spesifik **anti-A1 lectin** yang diekstrak dari biji tanaman ***Dolichos biflorus***: bereaksi **positif (+) dengan A1**, tetapi **negatif (−) dengan A2**.\n- Sebanyak **1–8% individu A2** dan **25% individu A2B** memiliki antibodi **anti-A1** di dalam serumnya.\n{{tabel:0}}\n**Pentingnya subgolongan secara klinis** (slide 21):\n- Antigen subgrup yang sangat lemah bisa tidak terdeteksi dan **salah digolongkan sebagai golongan O**.\n- Resipien golongan A (atau AB) yang serumnya mengandung **anti-A1** harus menerima donor **golongan A2 (atau A2B)**.\n- Anti-A1 dapat ditemukan saat *reverse grouping* atau saat uji kompatibilitas (*crossmatch*) dengan donor A1 (A1B).\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Oh (Bombay, genotipe hh)**: **tidak memiliki antigen H**, memiliki **Anti-A, Anti-B, dan Anti-H** di serum.",
+  "**A1** (80%, paling antigenik) vs **A2** dibedakan dengan **anti-A1 lectin (*Dolichos biflorus*)**: A1 (+), A2 (−).",
+  "Sebanyak 1–8% A2 dan 25% A2B punya **anti-A1** → bila menjadi resipien, harus diberi donor **A2 / A2B**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "(1) **Soal #94**: Golongan darah yang **tidak memiliki antigen H** = **O Bombay (Oh)**. (2) **Soal #103**: Antibodi pada individu **Oh (Bombay)** = **Anti-A, Anti-B, dan Anti-H**. (3) **Soal #88**: Pada cell grouping, **A1** = Anti-A (+), Anti-B (−), **Anti-A1 (+)**; **A2** = Anti-A (+), Anti-B (−), **Anti-A1 (−)**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Penentuan subgrup A1 dan A2 pada Cell Grouping dan Serum Grouping (slide 20)",
+   "kolom": [
+    "Subgrup",
+    "Cell: Anti-A",
+    "Cell: Anti-B",
+    "Cell: Anti-AB",
+    "Cell: Anti-A1 (*Dolichos biflorus*)",
+    "Serum: Sel A1",
+    "Serum: Sel A2",
+    "Serum: Sel B",
+    "Serum: Sel O"
+   ],
+   "baris": [
+    [
+     "**A1**",
+     "**+**",
+     "**−**",
+     "**+**",
+     "**+**",
+     "**−**",
+     "**−**",
+     "**+**",
+     "**−**"
+    ],
+    [
+     "**A2**",
+     "**+**",
+     "**−**",
+     "**+**",
+     "**−**",
+     "**+ (1–8%)**",
+     "**−**",
+     "**+**",
+     "**−**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pasien golongan darah Oh (Bombay) tidak boleh ditransfusi darah golongan O biasa?",
+   "jawab": "Karena eritrosit golongan O biasa memiliki banyak antigen H di permukaannya, yang akan langsung diserang oleh antibodi Anti-H milik pasien Oh."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Antibodi dalam serum golongan darah Bombay (Oh)",
+   "belakang": "Anti-A, Anti-B, dan Anti-H"
+  },
+  {
+   "depan": "Reagen pembeda subgrup A1 dan A2",
+   "belakang": "Anti-A1 lectin dari biji Dolichos biflorus (A1 positif, A2 negatif)"
+  }
+ ],
+ "istilah": [
+  "bombay-oh",
+  "anti-a1-lectin"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "Catatan QC: soal #88 memiliki opsi kembar di tabulasi, tetapi pola cell grouping A1 vs A2 sesuai persis dengan tabel slide 20."
+ ],
+ "visual": []
+}

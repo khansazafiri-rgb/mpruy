@@ -1,0 +1,30 @@
+{
+ "id": "hipersensitivitas",
+ "no": 12,
+ "judul": "Pemeriksaan Lab. Kelainan Hipersensitivitas",
+ "judulId": "Klasifikasi Gell-Coombs & EAACI 2023 (Tipe I–VII), uji Tipe I (SPT, IgE, MAST, anti-CCD, CRD, BAT, triptase), Tipe II (IgG/IgM), Tipe III (kompleks imun/GN), dan Tipe IV (sel T/Th1/dermatitis kontak)",
+ "sumberPpt": "12. Pem.lab.kelainan hipersensitivitas.pdf",
+ "kolomSoal": "Pem.lab.kelainan hipersensitivitas",
+ "pembuka": {
+  "pertanyaan": "Seorang pasien mengalami glomerulonefritis akut pascainfeksi streptokokus dengan penurunan kadar komplemen C3 dan C4 serum. Tipe hipersensitivitas mana yang mendasari kelainan ini, dan bagaimana perbedaannya dengan mekanisme hipersensitivitas tipe II yang diperantarai IgG/IgM?",
+  "jawabanDiBagian": "tipe-2-tipe-3"
+ },
+ "urutan": [
+  "klasifikasi-eaaci-alur",
+  "tipe-1-spt-ige-ccd",
+  "crd-bat-anafilaksis",
+  "tipe-2-tipe-3",
+  "tipe-4-hingga-7"
+ ],
+ "slideTotal": 43,
+ "slideDilewati": {
+  "1": "judul",
+  "9": "pembatas tipe I",
+  "14": "pembatas IgE in vitro",
+  "36": "pembatas tipe II-VII",
+  "42": "daftar pustaka",
+  "43": "penutup"
+ },
+ "peta": null,
+ "ppt": "12. Pem.lab.kelainan hipersensitivitas.pdf"
+}

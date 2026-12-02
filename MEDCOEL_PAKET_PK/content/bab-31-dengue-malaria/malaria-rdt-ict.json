@@ -1,0 +1,58 @@
+{
+ "id": "malaria-rdt-ict",
+ "judul": "Rapid Diagnostic Test (RDT / ICT) Malaria: HRP-2, pLDH, dan aldolase",
+ "slides": [
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57
+ ],
+ "soal": [
+  404,
+  405,
+  407
+ ],
+ "pemicu": "Antigen target apa saja yang dideteksi oleh RDT/ICT Malaria, bagaimana prinsip kerjanya, serta apa keterbatasan sensitivitas dan persistensi HRP-2 pascaterapi?",
+ "dariNol": "**Tes Diagnostik Cepat (*Rapid Diagnostic Test* / ICT Malaria)** merupakan pemeriksaan **kualitatif** berbasis imunokromatografi dengan prinsip menyerupai **ELISA *double-antibody sandwich*** (slide 49–56).",
+ "standar": "### Target Antigen RDT / ICT Malaria (Slide 49)\n1. **HRP-2 (*Histidine-Rich Protein 2*)**: spesifik mendeteksi ***Plasmodium falciparum*** (diproduksi oleh trofozoit, skizon, dan gametosit muda *P. falciparum*).\n2. **pLDH (*Parasite Lactate Dehydrogenase*)** dan **Aldolase**: mendeteksi parasit aseksual maupun seksual ***P. falciparum*, *P. vivax*, dan *P. malariae*** (pan-malaria atau spesifik *P. vivax*).\n- **TIDAK ADA** target enzim *\"Plasmodium transaminase\"* untuk mendeteksi *P. ovale*!\n{{img:s54c}}\n### Performa & Keterbatasan RDT Malaria (Slide 50–56)\n- Belum ada RDT komersial yang dapat membedakan secara andal antara *P. vivax, P. ovale*, dan *P. malariae* satu sama lain.\n- **Sensitivitas > 90%** untuk *P. falciparum* bila kepadatan parasit **> 100 parasit/µL darah**; di bawah 100 parasit/µL sensitivitas turun drastis.\n- **Persistensi HRP-2**: uji berbasis HRP-2 dapat **tetap positif selama 7–14 hari pascakemoterapi** (sehingga tidak ideal untuk evaluasi cepat kegagalan terapi dini).\n{{kotak:0}}\n{{viz:rdt-malaria}}\n",
+ "ringkas": [
+  "**RDT / ICT Malaria** = **kualitatif**, prinsip **ELISA *double-antibody sandwich***, target **HRP-2 (*P. falciparum*)**, **pLDH**, dan **aldolase** (BUKAN *Plasmodium transaminase*)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal (#404, #405, #407) menanyakan pernyataan **KECUALI** mengenai RDT/ICT Malaria: jawab **Deteksi enzim/antigen *Plasmodium transaminase* untuk *P. ovale*** (salah). Semua opsi lain benar: **kualitatif**, prinsip menyerupai **ELISA *double-antibody sandwich***, **HRP-2** untuk *P. falciparum*, dan **pLDH** untuk *P. vivax*/pan."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa hasil RDT Malaria berbasis HRP-2 masih bisa tetap positif meski pasien sudah sembuh pascaterapi antimalaria?",
+   "jawab": "Karena antigen HRP-2 dapat bertahan beredar di sirkulasi selama 7–14 hari setelah kemoterapi selesai."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "3 target antigen RDT/ICT Malaria yang benar",
+   "belakang": "HRP-2 (khusus P. falciparum), pLDH (P. falciparum/P. vivax/pan), dan Aldolase (pan-malaria)"
+  }
+ ],
+ "istilah": [
+  "hrp2"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "rdt-malaria",
+   "tipe": "spec",
+   "file": "content/visual/rdt-malaria.json"
+  }
+ ]
+}

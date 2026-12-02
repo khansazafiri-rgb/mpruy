@@ -1,0 +1,54 @@
+{
+ "id": "biomarker-sepsis-pct",
+ "judul": "Biomarker sepsis: Prokalsitonin (PCT), rentang rujukan, jebakan, dan PCT vs CRP",
+ "slides": [
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "soal": [
+  414,
+  415
+ ],
+ "pemicu": "Bagaimana kinetika Prokalsitonin (PCT) dibanding CRP dan sitokin, berapa ambang PCT untuk sepsis hingga syok septik, serta kondisi non-bakteri apa yang dapat menaikkan PCT?",
+ "dariNol": "**Prokalsitonin (PCT)** — prohormon kalsitonin — merupakan **biomarker paling spesifik untuk membedakan sepsis/infeksi bakteri sistemik** dari inflamasi non-bakteri (#414). Pada infeksi virus kadarnya tetap normal atau naik ringan, sedangkan pada infeksi bakteri PCT meningkat cepat dalam **3–4 jam** karena diproduksi luas oleh **jaringan ekstratiroid** (bukan sel C tiroid saja; #415).",
+ "standar": "{{img:s14c}}\n### Rentang Rujukan Prokalsitonin pada Sepsis (Slide 16)\n| Kadar PCT (µg/L atau ng/mL) | Interpretasi Klinis |\n|---|---|\n| **< 0,5** | Infeksi sistemik tidak mungkin (*not likely*) |\n| **≥ 0,5 – < 2,0** | Respons inflamasi sistemik moderat bermakna; **sepsis mungkin terjadi** |\n| **≥ 2,0 – < 10,0** | **Sepsis berat** (*high risk* disfungsi organ) |\n| **≥ 10,0** | Hampir eksklusif disebabkan oleh **sepsis bakterial berat atau syok septik** |\n### Penyebab Positif Palsu & Negatif Palsu PCT (Slide 17–18)\n- **Naik tanpa infeksi bakteri**: neonatus usia **< 3 hari** (fisiologis), hari-hari awal pascatrauma berat/operasi besar/luka bakar berat/terapi OKT3, infeksi jamur invasif, malaria *P. falciparum* akut, syok kardiogenik berkepanjangan, SCLC, dan karsinoma meduler sel C tiroid.\n- **Rendah palsu meski ada infeksi bakteri**: fase terlalu dini infeksi, infeksi terlokalisir, dan endokarditis infektif subakut.\n### Perbandingan Validitas PCT vs CRP (Slide 19)\n{{img:s19c}}\n{{kotak:0}}\n{{viz:pct-ambang}}\n",
+ "ringkas": [
+  "**PCT** lebih spesifik untuk sepsis daripada CRP (**spesifisitas 72,2% vs 33,3%**); ambang **≥ 2 µg/L** = sepsis berat, **≥ 10 µg/L** = syok septik; waspadai kenaikan fisiologis pada **neonatus < 3 hari**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal dari bagian ini: (1) **Pemeriksaan pilihan pada kecurigaan penderita sepsis** (#414) = **Procalcitonin (D)**. (2) **Yang benar tentang prokalsitonin** (#415) = kunci **E (Infeksi virus PCT normal atau meningkat sedikit)**; catatan QC: opsi A (prohormon kalsitonin), B (naik pada infeksi bakteri), C (mulai naik 3–4 jam), dan E semuanya benar, hanya D (\"sel C tiroid saja saat infeksi bakteri\") yang salah."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan tiga kondisi non-bakteri yang dapat menyebabkan peningkatan palsu kadar Prokalsitonin (PCT)!",
+   "jawab": "Neonatus < 3 hari (fisiologis), trauma/operasi besar atau luka bakar berat, infeksi jamur invasif / malaria P. falciparum akut, syok kardiogenik berat, serta SCLC/karsinoma meduler tiroid."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Perbandingan spesifisitas PCT vs CRP dalam mendeteksi sepsis (slide 19)",
+   "belakang": "PCT spesifisitas 72,2% (PPV 89,36%) vs CRP spesifisitas 33,3% (PPV 79,66%)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Soal #415 berstatus QC *meragukan*: opsi A, B, C, dan E keempatnya merupakan pernyataan benar tentang prokalsitonin; hanya D yang salah."
+ ],
+ "visual": [
+  {
+   "id": "pct-ambang",
+   "tipe": "spec",
+   "file": "content/visual/pct-ambang.json"
+  }
+ ]
+}

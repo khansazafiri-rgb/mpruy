@@ -1,0 +1,48 @@
+{
+ "id": "keg-mm-crab",
+ "jenis": "zona",
+ "judul": "CRAB: empat tanda kerusakan organ pada mieloma multipel",
+ "caption": "Ketuk tiap huruf untuk melihat mekanismenya. M-spike pada elektroforesis protein adalah tanda proliferasi sel plasma monoklonal.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "",
+ "cek": [
+  "CRAB",
+  "M-spike"
+ ],
+ "zona": [
+  {
+   "t": "C — Calcium ↑",
+   "sub": "Hiperkalsemia",
+   "nada": "warn",
+   "butir": [
+    "Osteoklas diaktifkan sel mieloma, kalsium keluar dari tulang."
+   ]
+  },
+  {
+   "t": "R — Renal",
+   "sub": "Gagal ginjal",
+   "nada": "bad",
+   "butir": [
+    "Rantai ringan (Bence Jones) merusak tubulus; hiperkalsemia memperberat."
+   ]
+  },
+  {
+   "t": "A — Anemia",
+   "sub": "Normositik",
+   "nada": "info",
+   "butir": [
+    "Sumsum tulang tergantikan sel plasma, pembentukan eritrosit terganggu."
+   ]
+  },
+  {
+   "t": "B — Bone lesions",
+   "sub": "Lesi litik",
+   "nada": "bad",
+   "butir": [
+    "Lesi 'punched-out' di tulang; nyeri dan fraktur patologis."
+   ]
+  }
+ ]
+}

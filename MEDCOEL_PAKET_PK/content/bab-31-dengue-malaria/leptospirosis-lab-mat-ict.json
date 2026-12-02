@@ -1,0 +1,47 @@
+{
+ "id": "leptospirosis-lab-mat-ict",
+ "judul": "Diagnosis laboratorium Leptospirosis: mikroskop lapangan gelap, PCR, MAT, dan Rapid Test",
+ "slides": [
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80
+ ],
+ "soal": [],
+ "pemicu": "Apa perbedaan bukti langsung vs bukti tidak langsung pada diagnosis laboratorium leptospirosis, bagaimana kriteria diagnostik MAT sebagai gold standard, dan bagaimana interpretasi rapid test IgG/IgM?",
+ "dariNol": "Pemeriksaan penunjang awal non-spesifik meliputi darah lengkap/LED, bilirubin, SGOT/SGPT, ureum/kreatinin/elektrolit, foto toraks, dan EKG (slide 68). Spesimen spesifik yang dapat digunakan adalah **darah, serum, urin, dan cairan serebrospinal (CSS)** (slide 69–70).",
+ "standar": "### 1. Bukti Langsung (*Direct Evidence*, Slide 70–73)\n- **Mikroskopis langsung**: **mikroskop lapangan gelap (*dark-field microscopy*)** dan *phase-contrast microscopy* menampakkan spiroketa panjang, tipis, melingkar rapat (dari darah, urin, CSS, atau media kultur).\n- **PCR (amplifikasi DNA *Leptospira*)**: sangat berguna mendiagnosis leptospirosis terutama pada **fase awal penyakit** (dari darah, urin, atau CSS).\n- **Isolasi bakteri hidup / deteksi antigen**.\n### 2. Bukti Tidak Langsung (*Indirect Evidence* / Serologi, Slide 74–80)\n- **Microscopic Agglutination Test (MAT) — *\"Gold Standard\"*** (slide 75–76):\n  - **Prinsip**: antigen *Leptospira* + antibodi anti-*Leptospira* serum pasien → aglutinasi → dibaca dengan **mikroskop lapangan gelap**. Titik akhir = pengenceran tertinggi yang menunjukkan **50% aglutinasi**.\n  - **Kriteria diagnostik**: (a) pemeriksaan **2× berjarak 5–7 hari** dengan **kenaikan titer ≥ 4× lipat**, atau (b) spesimen tunggal positif bila titer **≥ 1:200 (daerah non-endemis)** atau **≥ 1:800 (daerah endemis)**.\n- **Uji serologi lain**: ELISA indirek (slide 77), MSAT, IFAT, IHA, CIEP, CFT, MCAT, Lepto-Dipstick.\n- **Rapid Test IgG/IgM *Leptospira* (SD BIOLINE — dipakai di RSUD Dr. Soetomo, slide 78–80)**: deteksi kualitatif antibodi IgG dan IgM terhadap *L. interrogans* pada serum manusia dengan 3 garis: **C** (kontrol), **M** (IgM), dan **G** (IgG).\n",
+ "ringkas": [
+  "**MAT** = *gold standard* serologi leptospirosis (naik ≥4× dalam 5–7 hari, atau tunggal ≥1:200 non-endemis / ≥1:800 endemis); **PCR** unggul pada fase awal; **mikroskop lapangan gelap** melihat spiroketa tipis melingkar."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Berapa ambang titer positif spesimen tunggal uji MAT pada daerah non-endemis dibandingkan daerah endemis?",
+   "jawab": "Daerah non-endemis ≥ 1:200; daerah endemis ≥ 1:800 (sedangkan serum berpasangan 5–7 hari membutuhkan kenaikan titer ≥ 4× lipat)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Gold standard serologi Leptospirosis dan titik akhir pembacaannya",
+   "belakang": "Microscopic Agglutination Test (MAT): pengenceran tertinggi dengan 50% aglutinasi pada mikroskop lapangan gelap"
+  }
+ ],
+ "istilah": [
+  "mat-leptospira"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

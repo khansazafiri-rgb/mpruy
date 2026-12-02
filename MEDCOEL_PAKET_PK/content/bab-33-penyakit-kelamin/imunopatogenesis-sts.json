@@ -1,0 +1,47 @@
+{
+ "id": "imunopatogenesis-sts",
+ "judul": "Imunopatogenesis sifilis, kurva antibodi, dan 5 STS di Indonesia",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "soal": [
+  419
+ ],
+ "pemicu": "Mengapa uji serologis (STS) menjadi tulang punggung diagnosis sifilis dibanding biakan darah, dua jenis antibodi apa yang terbentuk, dan lima uji STS apa yang dikerjakan di Indonesia?",
+ "dariNol": "**Uji Serologis untuk Sifilis (*Serological Tests for Syphilis* / STS)** memegang peranan utama dalam diagnosis laboratorium lues (sifilis) karena (slide 2):",
+ "standar": "1. Perjalanan penyakit lama (stadium I *ulcus durum*, stadium II *condylomata lata*, laten, hingga tersier; slide 7–8).\n2. ***Treponema pallidum* belum dapat dibiakkan pada media pembenihan kultur rutin** — sehingga **biakan darah TIDAK digunakan** untuk mendeteksi *T. pallidum* (#419).\n3. Pemeriksaan mikroskopis langsung sulit (bahan harus dari lesi manifes singkat, sering negatif semu).\n### Dua Jenis Antibodi pada Infeksi *T. pallidum* (Slide 3–6)\n1. **Antibodi Non-Treponemal (Reagin)**: baru terbentuk setelah kuman menyebar secara limfogen ke KGB regional dan menimbulkan **kerusakan jaringan**.\n2. **Antibodi Treponemal**: bereaksi terhadap *T. pallidum* (terbagi atas *Group Treponemal Ab* terhadap antigen somatik semua treponema dan *Specific Treponemal Ab* terhadap antigen spesifik *T. pallidum*).\n{{img:s5c}}\n### 5 Jenis STS yang Dikerjakan di Indonesia (Slide 9, #419)\n1. **Tes VDRL** (dan RPR — non-treponemal)\n2. **Tes TPI** (*Treponema pallidum Immobilization*)\n3. **Tes TPHA** (*Treponema pallidum Hemagglutination*)\n4. **Tes FTA-ABS** (*Fluorescence Treponemal Antibody Absorption*)\n5. **ELISA** (*Enzyme-Linked Immunosorbent Assay*)\n{{kotak:0}}\n",
+ "ringkas": [
+  "***T. pallidum*** tidak dapat dikultur di media rutin (**bukan biakan darah**); 5 STS di Indonesia: **VDRL, TPI, TPHA, FTA-ABS, dan ELISA**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #419** (metode untuk deteksi infeksi *Treponema pallidum*, **KECUALI**): TPI, FTA-ABS, ELISA, dan TPHA semuanya ada pada daftar STS slide 9 → jawab **Biakan darah (C)** (*T. pallidum* tidak dapat dibiakkan pada media kultur rutin, slide 2)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa IgG treponemal (seperti TPHA/IgG-FTA-ABS) tidak dapat digunakan untuk memantau keberhasilan pengobatan sifilis?",
+   "jawab": "Karena antibodi IgG treponemal tetap bertahan positif dalam jangka sangat panjang (sering seumur hidup) meskipun terapi antibiotik telah berhasil menyembuhkan infeksi."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Alasan biakan darah tidak dipakai untuk diagnosis Treponema pallidum",
+   "belakang": "T. pallidum tidak dapat dibiakkan pada media pembenihan kultur bakteri rutin"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

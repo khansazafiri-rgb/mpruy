@@ -1,0 +1,46 @@
+{
+ "id": "koag-jalur",
+ "jenis": "zona",
+ "judul": "Tiga jalur koagulasi dan tesnya",
+ "caption": "Ketuk jalur untuk melihat faktor dan tes yang menilainya. Jalur ekstrinsik dinilai PT, jalur intrinsik dinilai aPTT.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "",
+ "cek": [
+  "ekstrinsik",
+  "intrinsik"
+ ],
+ "zona": [
+  {
+   "t": "Ekstrinsik",
+   "sub": "Dinilai PT",
+   "nada": "info",
+   "bobot": 1,
+   "butir": [
+    "**Faktor VII** + faktor jaringan (TF).",
+    "PT memanjang pada defisiensi VII dan terapi warfarin."
+   ]
+  },
+  {
+   "t": "Intrinsik",
+   "sub": "Dinilai aPTT",
+   "nada": "warn",
+   "bobot": 2,
+   "butir": [
+    "**XII, XI, IX, VIII** (hemofilia A = VIII, B = IX).",
+    "aPTT memanjang pada hemofilia dan heparin."
+   ]
+  },
+  {
+   "t": "Bersama",
+   "sub": "PT dan aPTT",
+   "nada": "bad",
+   "bobot": 2,
+   "butir": [
+    "**X, V, II (protrombin), I (fibrinogen)**.",
+    "Kelainan di sini memanjangkan PT maupun aPTT."
+   ]
+  }
+ ]
+}

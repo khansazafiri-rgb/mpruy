@@ -1,0 +1,359 @@
+{
+ "bab": "penanda-tumor",
+ "judul": "Pemeriksaan Lab. Penanda Tumor",
+ "jumlah": 12,
+ "soal": [
+  {
+   "id": "penanda-tumor-288",
+   "bab": "penanda-tumor",
+   "nomorAsli": 288,
+   "tipe": "1234",
+   "subtopik": "kolorektal-pankreas-prostat",
+   "stem": "CEA meningkat, tumor marker untuk:\n1) Ca kolorektal\n2) Ca mamma\n3) Ca paru\n4) Ca ovarium (CA125, HE4)",
+   "opsi": {
+    "A": "1, 2, dan 3 benar",
+    "B": "1 dan 3 benar",
+    "C": "2 dan 4 benar",
+    "D": "Hanya 4 yang benar",
+    "E": "Semua benar (1, 2, 3, dan 4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "CEA (Carcinoembryonic Antigen) merupakan penanda tumor yang meningkat terutama pada karsinoma kolorektal (1), payudara/mammae (2), dan paru (3), sedangkan kanker ovarium menggunakan CA-125/HE4.",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#kolorektal-pankreas-prostat",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "penanda-tumor-289",
+   "bab": "penanda-tumor",
+   "nomorAsli": 289,
+   "tipe": "mcq",
+   "subtopik": "kolorektal-pankreas-prostat",
+   "stem": "Yang benar tentang CEA",
+   "opsi": {
+    "A": "Selalu meningkat pada Ca paru",
+    "B": "Meningkat sesuai stadium kanker",
+    "C": "Meningkat sesuai Ca kolorektal",
+    "D": "Meningkat pada Ca kolorektal",
+    "E": "Tidak meningkat pada Ca mammae"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "CEA (Carcinoembryonic Antigen) paling sering digunakan untuk pemantauan terapi dan kekambuhan pada karsinoma kolorektal, meski juga dapat meningkat pada Ca mammae, paru, dan perokok.",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#kolorektal-pankreas-prostat",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "penanda-tumor-290",
+   "bab": "penanda-tumor",
+   "nomorAsli": 290,
+   "tipe": "mcq",
+   "subtopik": "kolorektal-pankreas-prostat",
+   "stem": "Ca 19.9 naik pada carcinoma?",
+   "opsi": {
+    "A": "SCLC",
+    "B": "Chorio Carcinoma",
+    "C": "Carcinoma pancreas",
+    "D": "Carcinoma testis",
+    "E": "Carcinoma ovarium"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "CA 19-9 merupakan penanda tumor utama yang meningkat pada karsinoma pankreas serta keganasan saluran bilier.",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#kolorektal-pankreas-prostat",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "penanda-tumor-291",
+   "bab": "penanda-tumor",
+   "nomorAsli": 291,
+   "tipe": "mcq",
+   "subtopik": "paru-nasofaring-afp",
+   "stem": "Alfa Feto Protein lebih dari 400 ng/ml, untuk diagnosis:",
+   "opsi": {
+    "A": "Karsinoma pankreas",
+    "B": "Karsinoma ovarium",
+    "C": "Karsinoma hepatoseluler",
+    "D": "Karsinoma kolorektal",
+    "E": "Karsinoma mammae"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kadar Alpha-Fetoprotein (AFP) serum >400 ng/mL pada pasien dengan massa hati sangat mendukung diagnosis karsinoma hepatoseluler (HCC).",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#paru-nasofaring-afp",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "penanda-tumor-292",
+   "bab": "penanda-tumor",
+   "nomorAsli": 292,
+   "tipe": "mcq",
+   "subtopik": "ovarium-mammae-testis-hcg",
+   "stem": "Beta HCG tinggi pada wanita yang tidak hamil mencurigakan suatu",
+   "opsi": {
+    "A": "Karsinoma ovarium",
+    "B": "Karsinoma mamma",
+    "C": "Choriocarcinoma",
+    "D": "Karsinoma pankreas",
+    "E": "Karsinoma paru jenis Small Cell Lung Ca (SCLC)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Peningkatan kadar beta-hCG yang tinggi pada wanita yang tidak hamil sangat mencurigakan keganasan trofoblas gestasional seperti koriokarsinoma (choriocarcinoma).",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#ovarium-mammae-testis-hcg",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "penanda-tumor-293",
+   "bab": "penanda-tumor",
+   "nomorAsli": 293,
+   "tipe": "mcq",
+   "subtopik": "ovarium-mammae-testis-hcg",
+   "stem": "Setelah kuretase mola hidatiosa, hCG masih tinggi, kenapa?",
+   "opsi": {
+    "A": "Ca ovarium",
+    "B": "Ca kolon",
+    "C": "Ca pankreas",
+    "D": "Choriocarcinoma"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kadar beta-hCG yang tetap tinggi atau justru meningkat pascakuretase mola hidatidosa menandakan neoplasia trofoblas gestasional, terutama koriokarsinoma.",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#ovarium-mammae-testis-hcg",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "penanda-tumor-294",
+   "bab": "penanda-tumor",
+   "nomorAsli": 294,
+   "tipe": "mcq",
+   "subtopik": "ovarium-mammae-testis-hcg",
+   "stem": "Penanda tumor Ca 125 dan HE4 dipakai sebagai penanda tumor pada:",
+   "opsi": {
+    "A": "Karsinoma Hepatosellular",
+    "B": "Karsinoma ovarium",
+    "C": "Karsinoma Payudara ( Ca. Mammae)",
+    "D": "Karsinoma Kolorektal",
+    "E": "Karsinoma Pankreas"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kombinasi CA-125 dan HE4 (indeks ROMA) digunakan sebagai penanda tumor utama untuk mendeteksi dan memantau karsinoma ovarium epitelial.",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#ovarium-mammae-testis-hcg",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "penanda-tumor-295",
+   "bab": "penanda-tumor",
+   "nomorAsli": 295,
+   "tipe": "mcq",
+   "subtopik": "kolorektal-pankreas-prostat",
+   "stem": "Ca 19-9 sering meningkat pada karsinoma",
+   "opsi": {
+    "A": "Karsinoma paru jenis Non Small Cell Lung Ca (NSCLC)",
+    "B": "Karsinoma pankreas",
+    "C": "Karsinoma Hepatosellular",
+    "D": "Karsinoma mamma",
+    "E": "Karsinoma testis"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "CA 19-9 merupakan penanda tumor yang paling sering meningkat pada adenokarsinoma pankreas (sensitivitas 70–90%).",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#kolorektal-pankreas-prostat",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "penanda-tumor-296",
+   "bab": "penanda-tumor",
+   "nomorAsli": 296,
+   "tipe": "mcq",
+   "subtopik": "ovarium-mammae-testis-hcg",
+   "stem": "Beta HCG tinggi pada wanita yang tidak hamil mencurigakan suatu",
+   "opsi": {
+    "A": "Choriocarcinoma",
+    "B": "Karsinoma pankreas",
+    "C": "Karsinoma mamma",
+    "D": "Karsinoma ovarium",
+    "E": "Karsinoma paru jenis Small Cell Lung Ca (SCLC)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Beta-hCG diproduksi oleh sel sinsitiotrofoblas sehingga kadar tinggi pada wanita tidak hamil sangat mengarah pada koriokarsinoma.",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#ovarium-mammae-testis-hcg",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "penanda-tumor-297",
+   "bab": "penanda-tumor",
+   "nomorAsli": 297,
+   "tipe": "mcq",
+   "subtopik": "kolorektal-pankreas-prostat",
+   "stem": "CEA dapat meningkat pada beberapa keganasan, pernyataan berikut yang benar adalah:",
+   "opsi": {
+    "A": "CEA meningkat sesuai stadium kanker",
+    "B": "CEA dapat meningkat pada karsinoma kolorektal",
+    "C": "CEA tidak dapat meningkat pada karsinoma payudara (Ca. mammae)",
+    "D": "CEA meningkat sesuai jenis histopatologi sel pada kanker kolorektal",
+    "E": "Pada karsinoma paru dijumpai CEA yang selalu meningkat"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "CEA dapat meningkat pada karsinoma kolorektal (terutama untuk pemantauan kekambuhan pascaoperasi), juga dapat meningkat pada Ca mammae dan Ca paru namun tidak selalu meningkat pada semua kasus.",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#kolorektal-pankreas-prostat",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "penanda-tumor-298",
+   "bab": "penanda-tumor",
+   "nomorAsli": 298,
+   "tipe": "mcq",
+   "subtopik": "ovarium-mammae-testis-hcg",
+   "stem": "Beta HCG yang tetap tinggi pasca kuretase Mola Hidatidosa mencurigakan suatu:",
+   "opsi": {
+    "A": "Karsinoma pankreas",
+    "B": "Karsinoma paru jenis small cell lung Ca (SCLC)",
+    "C": "Chorio carcinoma",
+    "D": "Karsinoma mamma",
+    "E": "Karsinoma ovarium"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kegagalan penurunan beta-hCG pascakuretase mola hidatidosa mencurigakan transformasi ganas menjadi koriokarsinoma.",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#ovarium-mammae-testis-hcg",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "penanda-tumor-299",
+   "bab": "penanda-tumor",
+   "nomorAsli": 299,
+   "tipe": "mcq",
+   "subtopik": "ovarium-mammae-testis-hcg",
+   "stem": "Ca 125 Protein terutama dipakai sebagai tumor marker pada: Pilih salah satu:",
+   "opsi": {
+    "A": "Karsinoma Hepatosellular",
+    "B": "Karsinoma Pankreas",
+    "C": "Karsinoma ovarium",
+    "D": "Karsinoma Payudara ( Ca. Mammae)",
+    "E": "Karsinoma Kolorektal"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "CA-125 merupakan glikoprotein penanda tumor yang paling luas digunakan pada karsinoma ovarium epitelial.",
+    "opsi": {}
+   },
+   "tautanBagian": "penanda-tumor#ovarium-mammae-testis-hcg",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 12,
+  "bertanda": 0,
+  "tanpaPilihan": 0
+ }
+}

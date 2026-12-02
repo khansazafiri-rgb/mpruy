@@ -1,0 +1,49 @@
+{
+ "id": "elektrolit-kompartemen",
+ "judul": "Fungsi elektrolit, kompartemen cairan tubuh, dan distribusi ekstrasel vs intrasel",
+ "slides": [
+  24,
+  25,
+  26,
+  27
+ ],
+ "soal": [
+  246
+ ],
+ "pemicu": "Apa enam peran fisiologis elektrolit, bagaimana pembagian volume cairan tubuh (TBW), dan elektrolit mana saja yang jauh lebih banyak di ekstrasel dibandingkan intrasel?",
+ "dariNol": "Elektrolit berperan vital dalam berbagai proses tubuh (slide 24):",
+ "standar": "1. Mengatur volume cairan dan tekanan osmotik tubuh (**Na, K, Cl**).\n2. Mengatur kontraksi dan irama otot jantung (**K, Ca, Mg**).\n3. Kofaktor aktivitas enzim (**Mg, Ca, Zn**).\n4. Mengatur pompa ion ATP (**Mg**).\n5. Mengatur keseimbangan asam-basa (**K, Cl, HCO₃⁻**).\n6. Proses koagulasi darah (**Ca**).\n### Kompartemen Cairan Tubuh (Tabel 14-1, Slide 25)\nPada pria normal 73 kg dengan *total body water* (**TBW**) **40 L**:\n- **Cairan Intraseluler (ICF)**: **24 L (60%)**.\n- **Cairan Ekstraseluler (ECF)**: **16 L (40%)** → terdiri atas cairan **interstisial 11,2 L (28%)**, **plasma 3,2 L (8%)**, dan **transeluler 1,6 L (4%)**.\n### Distribusi Elektrolit Ekstrasel vs Intrasel (Tabel 14-2, Slide 26–27)\nPanel permintaan elektrolit lab rutin mencakup **K, Na, Cl, Kalsium, Fosfat, Kalsium Ion, dan Magnesium** (slide 27).\n{{img:s26c}}\n{{kotak:0}}\n{{viz:asam-kompartemen}}\n",
+ "ringkas": [
+  "**Dominan ekstrasel**: **Na⁺, Cl⁻, HCO₃⁻** (dan Ca²⁺). **Dominan intrasel**: **K⁺**, Mg²⁺, fosfat (HPO₄²⁻), dan protein."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #246** (tipe 1-2-3-4 — elektrolit yang jumlahnya lebih banyak di **ekstrasel** dibanding intrasel): **1) Natrium (140 vs 13), 2) Klorida (104 vs 3), 3) Bikarbonat (24 vs 10)** benar; sedangkan **4) Kalium** justru dominan di **intrasel** (140 vs 4,5 mmol/L) → jawab **A (1, 2, dan 3 benar)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Bandingkan komposisi proporsi cairan intraseluler dan ekstraseluler pada pria 73 kg dengan TBW 40 L!",
+   "jawab": "Intraseluler 60% (24 L) dan ekstraseluler 40% (16 L, terbagi menjadi interstisial 28% / 11,2 L, plasma 8% / 3,2 L, dan transeluler 4% / 1,6 L)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "3 elektrolit utama yang jauh lebih banyak di ekstrasel dibanding intrasel",
+   "belakang": "Natrium (Na⁺), Klorida (Cl⁻), dan Bikarbonat (HCO₃⁻) — sedangkan Kalium (K⁺) dominan di intrasel"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "asam-kompartemen",
+   "tipe": "spec",
+   "file": "content/visual/asam-kompartemen.json"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "fnhtr-alergi-anafilaksis-trali",
+ "judul": "Reaksi Imunologi Akut Non-Hemolitik: FNHTR, Alergi, Anafilaksis, dan TRALI",
+ "slides": [
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "soal": [
+  138,
+  142,
+  143
+ ],
+ "pemicu": "Mengapa demam pascatransfusi (FNHTR) bisa dicegah dengan memakai darah *leukoreduced*, dan mengapa donor dari wanita multipara meningkatkan risiko TRALI?",
+ "dariNol": "Selain hemolisis akut, ada **empat reaksi imunologi akut non-hemolitik** yang wajib dibedakan di klinik (slide 12–20):",
+ "standar": "{{img:s13c}}\n{{tabel:0}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "**FNHTR** (tersering): demam >1 °C karena **HLA/HPA donor vs antibodi resipien** → cegah dengan ***leukoreduction***, hindari aspirin.",
+  "**Anafilaksis**: terkait **IgA**, **TIDAK demam**, edema laring/hipotensi → **epinefrin**.",
+  "**TRALI**: **reaksi imunologi akut** (≤6 jam), aktivasi neutrofil → edema paru non-kardiogenik; cegah dengan menghindari **donor wanita multipara**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal langsung: (1) **Penyebab demam pascatransfusi (FNHTR)** (#143) = **HLA donor bereaksi dengan antibodi resipien**. (2) **Pencegahan FNHTR** (#138) = **komponen *leukoreduction***. (3) **Contoh reaksi transfusi akibat proses imunologi** (#142) = **TRALI (*Transfusion-Related Acute Lung Injury*)**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan 4 Reaksi Imunologi Akut Non-Hemolitik (slide 12–20)",
+   "kolom": [
+    "Reaksi",
+    "Mekanisme & Penyebab",
+    "Gejala Khas",
+    "Terapi & Pencegahan"
+   ],
+   "baris": [
+    [
+     "**FNHTR** (*Febrile Non-Hemolytic*, **paling sering**)",
+     "**HLA atau HPA** pada leukosit/trombosit donor bereaksi dengan antibodi resipien (atau sitokin) → pirogen",
+     "**Demam (kenaikan suhu > 1 °C)** tanpa hemolisis",
+     "Pencegahan: **komponen *leukoreduction* (miskin leukosit)**; terapi: antipiretik (**jangan pakai aspirin** karena mengganggu trombosit; hindari premedikasi rutin agar tidak menutupi AHTR)"
+    ],
+    [
+     "**Alergi Ringan**",
+     "Alergen protein plasma mengaktifkan sel mast/basofil (tersering pada **plasma & trombosit**)",
+     "Urtikaria, eritema, sesak ringan; tidak mengancam jiwa",
+     "**Antihistamin** sebelum atau selama transfusi"
+    ],
+    [
+     "**Anafilaksis (Berat)**",
+     "Antibodi terhadap **IgA** (pasien defisiensi IgA), haptoglobin, atau protein plasma lain",
+     "**TIDAK demam**, kulit memerah, mual/diare, **hipotensi, edema laring, aritmia/henti jantung**",
+     "**Epinefrin** (vasokonstriktor & bronkodilator)"
+    ],
+    [
+     "**TRALI** (*Transfusion-Related Acute Lung Injury*)",
+     "**Proses imunologi akut** (insidensi 1:5.000): antibodi anti-HLA/HNA → **aktivasi neutrofil → kebocoran kapiler paru**",
+     "Muncul **≤ 6 jam**: **distres napas berat, hipoksemia, edema paru non-kardiogenik** (foto toraks)",
+     "Suportif (oksigen/ventilasi; steroid IV kurang efektif); pencegahan: **hindari donor wanita multipara** & penerima transfusi berulang"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pemberian antipiretik rutin sebelum transfusi (premedikasi) sebaiknya dihindari?",
+   "jawab": "Karena antipiretik dapat menutupi gejala demam awal dari Reaksi Transfusi Hemolitik Akut (AHTR) yang jauh lebih berbahaya."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Pencegahan utama FNHTR",
+   "belakang": "Menggunakan komponen darah leukoreduction (miskin leukosit)"
+  },
+  {
+   "depan": "Mekanisme dan pencegahan TRALI",
+   "belakang": "Aktivasi neutrofil → kebocoran kapiler paru (≤6 jam); cegah dengan hindari donor wanita multipara"
+  }
+ ],
+ "istilah": [
+  "fnhtr",
+  "trali"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "hep-penularan",
+ "jenis": "banding",
+ "judul": "Hepatitis virus: jalur penularan dan kronisitas",
+ "caption": "Fekal-oral tidak menjadi kronik; parenteral bisa. Dua soal #175 dan #179 menguji pasangan ini.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "",
+ "cek": [
+  "fekal-oral",
+  "parenteral",
+  "kronik"
+ ],
+ "baris": [
+  "Virus",
+  "Penularan",
+  "Menjadi kronik?"
+ ],
+ "panel": [
+  {
+   "judul": "Hepatitis A dan E",
+   "nada": "good",
+   "nilai": [
+    "HAV, HEV",
+    "Fekal-oral",
+    "Tidak"
+   ]
+  },
+  {
+   "judul": "Hepatitis B dan C",
+   "nada": "bad",
+   "nilai": [
+    "HBV, HCV",
+    "Parenteral, seksual, vertikal",
+    "Ya (HCV sangat sering)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "penyulit-transfusi",
+ "no": 8,
+ "judul": "Pemeriksaan Lab. Penyulit (Reaksi) Transfusi",
+ "judulId": "Klasifikasi reaksi transfusi imun & non-imun (akut & lambat), TRALI vs TACO, dan investigasi laboratorium",
+ "sumberPpt": "pdf-per-bab/08-penyulit-transfusi.pdf",
+ "kolomSoal": "Pem.lab.penyulit transfusi",
+ "pembuka": {
+  "pertanyaan": "Seorang pria 61 tahun pasca-operasi penggantian sendi panggul menerima 4 unit PRC. Satu jam setelah kantong terakhir masuk, ia tiba-tiba sesak napas berat hingga harus diintubasi. Apa tindakan pertama yang wajib dilakukan, bagaimana membedakan TRALI dari TACO, dan tiga pemeriksaan laboratorium apa yang harus segera dikerjakan pada sampel pascareaksi?",
+  "jawabanDiBagian": "investigasi-lab-reaksi-transfusi"
+ },
+ "urutan": [
+  "definisi-klasifikasi-penyebab",
+  "ahtr-hemolitik-akut",
+  "fnhtr-alergi-anafilaksis-trali",
+  "imunologi-lambat-dhtr-ptp-gvhd",
+  "non-imun-taco-sepsis-hemosiderosis",
+  "investigasi-lab-reaksi-transfusi"
+ ],
+ "slideTotal": 44,
+ "slideDilewati": {
+  "10": "slide kosong",
+  "34": "pembatas topik",
+  "37": "pembatas topik",
+  "44": "penutup"
+ },
+ "peta": null,
+ "ppt": "pdf-per-bab/08-penyulit-transfusi.pdf"
+}

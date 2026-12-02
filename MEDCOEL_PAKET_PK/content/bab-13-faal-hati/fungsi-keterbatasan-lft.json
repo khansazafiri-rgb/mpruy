@@ -1,0 +1,86 @@
+{
+ "id": "fungsi-keterbatasan-lft",
+ "judul": "Fungsi hati, klasifikasi tes fungsi hati, dan keterbatasannya",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  12,
+  13,
+  14,
+  15
+ ],
+ "soal": [
+  210,
+  218
+ ],
+ "pemicu": "Mengapa seorang pasien sirosis hati stadium awal bisa memiliki hasil tes fungsi hati yang masih tampak normal, dan mengapa tidak ada satu pun tes tunggal yang cukup untuk menilai seluruh fungsi hati?",
+ "dariNol": "Hati (hepar) adalah \"pabrik kimia\" utama tubuh dengan tiga kelompok fungsi besar (slide 2–6):",
+ "standar": "1. **Fungsi ekskretori**: memetabolisme dan mengekskresikan zat endogen maupun eksogen, terutama **bilirubin**, **asam empedu**, dan zat uji seperti *bromsulphthalein* (BSP).\n2. **Fungsi sintetik**: menyintesis **albumin** (menjaga tekanan onkotik plasma & transport), α- dan β-globulin, protein transport, **faktor koagulasi**, **kolinesterase (ChE)**, trigliserida, kolesterol, lipoprotein, dan asam empedu primer. *(Catatan slide 4: hati tidak menyintesis imunoglobulin/γ-globulin.)*\n3. **Fungsi metabolik umum**: metabolisme karbohidrat (glikogenesis, glikogenolisis, glukoneogenesis), lipid (esterifikasi kolesterol, pembentukan asam empedu untuk absorpsi lemak), dan protein (deaminasi, transaminasi, detoksifikasi **amonia → urea** di siklus urea), ditambah hematopoiesis masa janin, katabolisme hormon steroid, serta cadangan besi, glikogen, dan vitamin.\n{{img:s6c}}\n### Indikasi, Keterbatasan, dan 4 Kelompok Tes Fungsi Hati (Slide 12–15)\n- **Indikasi LFT**: skrining penyakit hati, membedakan pola kelainan (hepatoseluler, kolestatik, atau infiltratif), menilai keparahan & prognosis, serta memantau perjalanan penyakit.\n- **Keterbatasan LFT**: (1) **kapasitas cadangan fungsi hati sangat besar** sehingga kurang sensitif (hasil bisa normal pada kerusakan ringan atau sirosis terkompensasi); (2) **kurang spesifik** karena dapat abnormal pada penyakit non-hati (mis. albumin rendah pada sindrom nefrotik/malnutrisi, ALP tinggi pada penyakit tulang/kehamilan, AST tinggi pada infark miokard/jejas otot — slide 13–14); (3) tidak ada satu tes tunggal yang mampu mendeteksi semua penyakit hati → perlu **battery test** (panel kombinasi).\n{{tabel:0}}\n{{kotak:0}}\n{{kotak:1}}\n",
+ "ringkas": [
+  "3 fungsi utama hati: **ekskretori** (bilirubin, empedu), **sintetik** (albumin, faktor koagulasi, ChE), dan **metabolik** (karbohidrat, lipid, siklus urea).",
+  "Keterbatasan LFT: **kapasitas cadangan hati besar** (kurang sensitif), kurang spesifik (bisa abnormal pada penyakit non-hati), sehingga butuh **battery test**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "klinis",
+   "isi": "Pada pasien dewasa muda yang datang ke IGD dengan demam, nyeri perut, anoreksia, mual-muntah, dan kecurigaan klinis infeksi akut seperti demam tifoid (soal #218), pemeriksaan laboratorium skrining awal yang paling tepat dikerjakan pertama kali adalah **Darah lengkap** sebelum melangkah ke pemeriksaan serologi atau kultur khusus."
+  },
+  {
+   "jenis": "ujian",
+   "isi": "(1) **Soal #210**: Keterbatasan utama tes fungsi hati = **Kapasitas cadangan fungsi hati besar** (sehingga kerusakan ringan sering belum mengubah nilai lab). (2) **Soal #218**: Kasus demam, nyeri perut, mual muntah (curiga tifoid) → pemeriksaan awal = **Darah lengkap**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Empat kelompok besar Tes Fungsi Hati (slide 15)",
+   "kolom": [
+    "Kelompok Tes",
+    "Parameter Laboratorium"
+   ],
+   "baris": [
+    [
+     "**1. Fungsi ekskretori**",
+     "Bilirubin serum & urin, urobilinogen urin & feses"
+    ],
+    [
+     "**2. Fungsi sintetik & metabolik**",
+     "Protein serum, **albumin**, rasio A/G, **prothrombin time (PT)**, **kolinesterase (ChE)**, **amonia darah**"
+    ],
+    [
+     "**3. Jejas hepatoseluler & kolestasis (enzim)**",
+     "Hepatoseluler: **ALT (SGPT)**, **AST (SGOT)**; Kolestasis: **ALP**, **GGT**, **5'-NT**"
+    ],
+    [
+     "**4. Klirens zat eksogen**",
+     "*Bromsulphthalein (BSP) excretion test*"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa penurunan albumin serum tidak otomatis berarti pasien menderita penyakit hati?",
+   "jawab": "Karena albumin juga menurun pada sindrom nefrotik (kehilangan lewat urin), malnutrisi, malabsorpsi, luka bakar berat, dan infeksi kronis (kurang spesifik)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Keterbatasan utama tes fungsi hati",
+   "belakang": "Kapasitas cadangan fungsi hati besar, kurang sensitif dan kurang spesifik → butuh battery test"
+  }
+ ],
+ "istilah": [
+  "battery-test"
+ ],
+ "tautan": [
+  "tb-tifoid"
+ ],
+ "perluDicek": [
+  "⚠️ Kasus klinis demam/mual muntah dengan pemeriksaan awal darah lengkap (#218) berasal dari soal tabulasi/textbook (lintas bab tropik-infeksi/tifoid, bukan dari slide bab 13)."
+ ],
+ "visual": []
+}

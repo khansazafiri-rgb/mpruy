@@ -1,0 +1,150 @@
+{
+ "id": "forward-cell-grouping",
+ "judul": "Forward Grouping (Cell Grouping / Cara Langsung) dan Skoring Aglutinasi",
+ "slides": [
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  22,
+  26,
+  27
+ ],
+ "soal": [
+  93,
+  104
+ ],
+ "pemicu": "Apa bahan pasien dan reagen laboratorium yang dipakai pada *forward grouping*, dan bagaimana membaca derajat kekuatan gumpalan dari 0 sampai ++++?",
+ "dariNol": "Penentuan golongan darah ABO dilakukan lewat **dua cara yang saling mengonfirmasi** (slide 7): **Forward grouping (cell grouping / cara langsung)** dan **Reverse grouping (serum grouping / cara tidak langsung)**.",
+ "standar": "- **Tujuan *forward grouping***: menentukan **antigen** pada permukaan eritrosit pasien.\n- **Bahan pasien**: **sel darah merah** (darah kapiler ujung jari atau darah vena suspensi SDM 40%, slide 8).\n- **Reagen**: **antisera** yang sudah diketahui, yaitu **Anti-A (biru)**, **Anti-B (kuning)**, dan **Anti-AB (bening)** — **BUKAN** memakai sel eritrosit yang telah diketahui!\n- **Prinsip reaksi (aglutinasi, slide 12)**: agregasi tampak akibat ikatan antara antigen tak larut (**aglutinogen**) dengan antibodi (**aglutinin**). Cara kerja slide (slide 9): 1 tetes antisera + 1 tetes sel darah di gelas objek → aduk → amati aglutinasi.\n{{img:s10c}}\n{{img:s11c}}\n{{img:s14c}}\n{{tabel:0}}\n{{tabel:1}}\nPada latihan visual slide 26–27 (⚠️ dibaca dari gambar): bila hanya tetesan Anti-B (kuning) dan Anti-AB yang menggumpal → **Golongan B**; bila hanya Anti-A (biru) dan Anti-AB yang menggumpal → **Golongan A**; bila ketiganya (Anti-A, Anti-B, Anti-AB) menggumpal → **Golongan AB**.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Forward grouping**: **eritrosit pasien + reagen antisera** (Anti-A, Anti-B, Anti-AB) → mendeteksi **antigen**.",
+  "Aglutinasi (+) di Anti-A, Anti-B, dan Anti-AB = golongan **AB**; negatif semua = **O** (atau **Oh**, perlu reverse grouping!).",
+  "Skoring hemaglutinasi: 0 (0), 3 ((+)), 5 (+), 8 (++), 10 (+++), 12 (++++)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "(1) **Format Sebab-Akibat (#93)**: *\"Pemeriksaan golongan darah secara forward menggunakan sel eritrosit yang telah diketahui golongan darahnya [SALAH — seharusnya reagen antisera Anti-A/Anti-B!] SEBAB Penentuan golongan cara ini untuk mendeteksi antigen yang menentukan golongan darah [BENAR]\"* → **Pernyataan salah, alasan benar (D)**. (2) **Soal #104**: Forward grouping positif dengan Anti-A, Anti-B, dan Anti-AB → golongan darah **AB**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Pola reaksi Forward Grouping (slide 13–14)",
+   "kolom": [
+    "Golongan Darah",
+    "Anti-A",
+    "Anti-B",
+    "Anti-AB"
+   ],
+   "baris": [
+    [
+     "**A**",
+     "**+**",
+     "**−**",
+     "**+**"
+    ],
+    [
+     "**B**",
+     "**−**",
+     "**+**",
+     "**+**"
+    ],
+    [
+     "**AB**",
+     "**+**",
+     "**+**",
+     "**+**"
+    ],
+    [
+     "**O**",
+     "**−**",
+     "**−**",
+     "**−**"
+    ],
+    [
+     "**Oh (Bombay)**",
+     "**−**",
+     "**−**",
+     "**−**"
+    ]
+   ]
+  },
+  {
+   "judul": "Skoring derajat hemaglutinasi (slide 22)",
+   "kolom": [
+    "Skor",
+    "Grade",
+    "Tampilan Makroskopis",
+    "Tampilan Mikroskopis"
+   ],
+   "baris": [
+    [
+     "**12**",
+     "**++++**",
+     "Aglutinasi sempurna, 1 gumpalan tunggal besar yang kuat",
+     "Tidak ada sel bebas"
+    ],
+    [
+     "**10**",
+     "**+++**",
+     "Reaksi kuat, 1 atau 2 gumpalan besar",
+     "Sedikit sel aglutinat yang terlepas"
+    ],
+    [
+     "**8**",
+     "**++**",
+     "Reaksi kuat, sejumlah gumpalan besar",
+     "Gumpalan besar, gumpalan kecil, dan sedikit sel bebas tersebar"
+    ],
+    [
+     "**5**",
+     "**+**",
+     "Banyak gumpalan kecil",
+     "Banyak gumpalan hingga ~20 sel di antara sel bebas"
+    ],
+    [
+     "**3**",
+     "**(+)**",
+     "Granularitas lemah dalam suspensi sel",
+     "Gumpalan kecil tersebar (6–8 sel), mayoritas sel bebas"
+    ],
+    [
+     "**0**",
+     "**0**",
+     "Suspensi sel merata (homogen)",
+     "Tidak tampak aglutinat"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pernyataan \"forward grouping memakai sel eritrosit yang sudah diketahui\" salah?",
+   "jawab": "Karena sel eritrosit yang sudah diketahui (sel A dan sel B) adalah reagen untuk *reverse (serum) grouping*, sedangkan *forward grouping* memakai reagen antisera (Anti-A, Anti-B, Anti-AB)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Bahan pasien & reagen pada Forward Grouping",
+   "belakang": "Bahan: sel darah merah pasien; Reagen: antisera Anti-A, Anti-B, Anti-AB (tujuan: deteksi antigen)"
+  },
+  {
+   "depan": "Skor hemaglutinasi untuk grade ++++ sampai 0",
+   "belakang": "++++ (12), +++ (10), ++ (8), + (5), (+) (3), 0 (0)"
+  }
+ ],
+ "istilah": [
+  "forward-grouping"
+ ],
+ "tautan": [
+  "serologi-dasar#aglutinasi"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

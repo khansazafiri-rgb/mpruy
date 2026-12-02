@@ -1,0 +1,38 @@
+{
+ "id": "lab-nonspesifik-hiperkoagulasi",
+ "judul": "Lab non-spesifik: hematologi (ALC, NLR), inflamasi (CRP, PCT, IL-6), dan D-dimer",
+ "slides": [
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana pola perubahan ALC, NLR, CRP, D-dimer, Prokalsitonin, dan IL-6 yang menandakan perburukan atau infeksi sekunder bakteri pada pasien COVID-19?",
+ "dariNol": "Pemeriksaan laboratorium **non-spesifik serial** sangat krusial untuk menilai derajat keparahan, memantau komplikasi trombosis/koinsiden bakteri, dan memprediksi mortalitas COVID-19 (slide 15–20):",
+ "standar": "{{img:s15c}}\n1. **Hematologi (Slide 16)**: khas **limfopenia** dengan penurunan **ALC (*Absolute Lymphocyte Count*, rujukan ≥ 1.500/µL)** dan peningkatan **NLR (*Neutrophil-to-Lymphocyte Ratio*, rujukan ≤ 3,13)**, dapat disertai trombositopenia.\n2. **CRP (Slide 17)**: rujukan **< 10 mg/L** (<1 mg/dL); berkorelasi erat dengan derajat keparahan dan badai sitokin.\n3. **D-Dimer (Slide 18)**: fragmen degradasi fibrin (t½ 4–6 jam; rujukan **< 500 ng/mL**); mencerminkan **keadaan hiperkoagulabel & fibrinolisis**, sensitivitas tinggi untuk memprediksi keparahan, mortalitas, dan kejadian **VTE (*venous thromboembolism*)**.\n4. **Prokalsitonin / PCT (Slide 19)**: rujukan **< 0,05 µg/L**; pada infeksi virus murni IFN-γ menghambat TNF-α sehingga PCT tetap rendah, namun bila terjadi **superinfeksi bakteri** PCT melonjak cepat (2–4 jam, t½ 20–24 jam) dan berhubungan dengan **risiko 5× lebih tinggi** mengalami gejala COVID-19 berat.\n5. **Interleukin-6 / IL-6 (Slide 20)**: lonjakan tajam IL-6 menjadi *warning index* perburukan kritis dan mortalitas.\n",
+ "ringkas": [
+  "Penanda perburukan COVID-19: **ALC ↓ (<1.500/µL)**, **NLR ↑ (>3,13)**, **CRP ↑**, **D-dimer ↑ (>500 ng/mL, risiko VTE)**, **IL-6 ↑**, dan **PCT ↑** (curiga superinfeksi bakteri, risiko berat 5×)."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa kadar Prokalsitonin (PCT) umumnya tetap rendah pada infeksi COVID-19 murni tanpa koinfeksi bakteri?",
+   "jawab": "Karena infeksi virus memicu produksi Interferon-gamma (IFN-γ) yang menghambat TNF-α, sehingga induksi ekspresi gen CALC-1 penghasil PCT ditekan kecuali bila terjadi superinfeksi bakteri."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Nilai rujukan ALC dan NLR pada evaluasi hematologi COVID-19 (slide 16)",
+   "belakang": "ALC ≥ 1.500/µL; NLR ≤ 3,13 (COVID-19 berat khas: ALC menurun, NLR meningkat)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

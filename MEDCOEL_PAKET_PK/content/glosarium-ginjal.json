@@ -1,0 +1,84 @@
+{
+ "istilah": [
+  {
+   "k": "nefron",
+   "t": "Nefron",
+   "a": "Unit fungsional ginjal (~1 juta per ginjal) terdiri atas glomerulus (filtrasi) dan tubulus (reabsorpsi & sekresi).",
+   "cari": [
+    "Nefron"
+   ]
+  },
+  {
+   "k": "intact-nephron",
+   "t": "Intact Nephron Hypothesis",
+   "a": "Konsep bahwa penurunan fungsi ginjal mencerminkan penurunan jumlah nefron yang masih utuh dan berfungsi.",
+   "cari": [
+    "Intact Nephron Hypothesis"
+   ]
+  },
+  {
+   "k": "bun",
+   "t": "BUN (Blood Urea Nitrogen)",
+   "a": "Kadar nitrogen yang berasal dari urea darah; hasil katabolisme protein di hati yang diekskresi ginjal (normal 8–18 mg/dL).",
+   "cari": [
+    "BUN"
+   ]
+  },
+  {
+   "k": "metode-jaffe",
+   "t": "Metode Jaffe",
+   "a": "Metode pengukuran kreatinin berbasis reaksi pikrat alkalis yang rentan terhadap interferensi *non-creatinine chromogen*.",
+   "cari": [
+    "Metode Jaffe"
+   ]
+  },
+  {
+   "k": "inulin",
+   "t": "Inulin",
+   "a": "Polisakarida eksogen baku emas pengukur GFR karena difiltrasi bebas tanpa direabsorpsi, disekresi, atau dimetabolisme ginjal.",
+   "cari": [
+    "Inulin"
+   ]
+  },
+  {
+   "k": "formula-schwartz",
+   "t": "Formula Schwartz",
+   "a": "Rumus estimasi GFR khusus untuk anak-anak menggunakan tinggi badan dan kreatinin serum.",
+   "cari": [
+    "Formula Schwartz"
+   ]
+  },
+  {
+   "k": "cockcroft-gault",
+   "t": "Formula Cockcroft-Gault",
+   "a": "Rumus estimasi klirens kreatinin dewasa: [(140 − umur) × BB] / (72 × Cr serum), dikali 0,85 untuk wanita.",
+   "cari": [
+    "Formula Cockcroft-Gault"
+   ]
+  },
+  {
+   "k": "cystatin-c",
+   "t": "Cystatin C",
+   "a": "Protein berberat molekul rendah yang diproduksi konstan oleh semua sel berinti, difiltrasi bebas di glomerulus, dan dikatabolisme di tubulus; penanda GFR yang tidak dipengaruhi massa otot, umur, dan ras.",
+   "cari": [
+    "Cystatin C"
+   ]
+  },
+  {
+   "k": "aki",
+   "t": "Acute Kidney Injury (AKI)",
+   "a": "Penurunan fungsi ginjal mendadak ditandai kenaikan kreatinin serum ≥0,3 mg/dL dalam 48 jam atau ≥50% (≥1,5× baseline).",
+   "cari": [
+    "Acute Kidney Injury"
+   ]
+  },
+  {
+   "k": "hiperurisemia",
+   "t": "Hiperurisemia",
+   "a": "Peningkatan kadar asam urat darah (>7 mg/dL menurut rujukan slide 19) akibat produksi purin berlebih atau ekskresi ginjal menurun.",
+   "cari": [
+    "Hiperurisemia"
+   ]
+  }
+ ]
+}

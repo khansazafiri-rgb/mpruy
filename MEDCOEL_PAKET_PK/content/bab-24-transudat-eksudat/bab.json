@@ -1,0 +1,33 @@
+{
+ "id": "transudat-eksudat",
+ "no": 24,
+ "judul": "Pemeriksaan Lab. Transudat dan Eksudat",
+ "judulId": "Analisis cairan tubuh (asites & SAAG, pleura & kriteria Light, cairan serebrospinal & meningitis)",
+ "sumberPpt": "22. Pem.lab.transudat dan eksudat.pdf",
+ "kolomSoal": "Pem.lab.transudat dan eksudat",
+ "pembuka": {
+  "pertanyaan": "Seorang pasien gagal jantung yang rutin minum diuretik menjalani pungsi pleura, dan rasio protein pleura/serumnya ternyata >0,5 sehingga terbaca seperti eksudat di kriteria Light. Bagaimana membedakan *pseudoeksudat* dari eksudat sejati, mengapa asites lebih akurat dinilai dengan SAAG daripada protein total, dan bagaimana membedakan meningitis bakterial, TB, serta virus dari cairan serebrospinal?",
+  "jawabanDiBagian": "analisis-pleura-light-ada"
+ },
+ "urutan": [
+  "cairan-tubuh-rivalta-praanalitik",
+  "analisis-asites-saag-pbs",
+  "analisis-pleura-light-ada",
+  "analisis-css-pungsi-sah",
+  "css-kimia-meningitis-noninfeksi"
+ ],
+ "slideTotal": 50,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "garis besar materi",
+  "3": "pembatas bagian 1",
+  "11": "pembatas bagian 2",
+  "17": "pembatas bagian 3",
+  "27": "pembatas bagian 4",
+  "37": "pembatas bagian 5",
+  "49": "daftar pustaka 1",
+  "50": "daftar pustaka 2"
+ },
+ "peta": null,
+ "ppt": "22. Pem.lab.transudat dan eksudat.pdf"
+}

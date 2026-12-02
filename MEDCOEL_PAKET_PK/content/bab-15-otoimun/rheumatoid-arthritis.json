@@ -1,0 +1,39 @@
+{
+ "id": "rheumatoid-arthritis",
+ "judul": "Rheumatoid Arthritis (RA): kriteria ACR-EULAR 2010, RF, dan ACPA",
+ "slides": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "soal": [],
+ "pemicu": "Mengapa diagnosis dini RA dalam 3–6 bulan pertama sangat krusial, dan apa keunggulan ACPA dibandingkan Faktor Reumatoid (RF)?",
+ "dariNol": "***Rheumatoid Arthritis* (RA)** adalah penyakit autoimun inflamasi sistemik kronis (~1% populasi dunia) yang terutama menyerang sendi sinovial (kaku pagi **> 30 menit**; kerusakan sendi permanen dapat terjadi dalam **2 tahun** sehingga terapi optimal wajib dimulai dalam **3–6 bulan pertama**; slide 8–10). Inflamasi dipicu sel Th1/Th17 autoreaktif dengan penebalan sinovium, aktivasi osteoklas, dan erosi tulang/kartilago.",
+ "standar": "- **Kriteria Klasifikasi ACR-EULAR 2010 (Slide 11)**: menilai jumlah & ukuran sendi, serologi (**RF & ACPA**), penanda inflamasi (**CRP & LED/ESR**), dan durasi gejala; RA ditegakkan bila **skor ≥ 6** (penyebab sinovitis lain disingkirkan).\n- **Rheumatoid Factor / RF (Slide 12)**: sensitivitas **60–90%**, spesifisitas **48–92%**. Titer RF tinggi berkaitan erat dengan prognosis buruk (erosi sendi agresif, remisi rendah, manifestasi ekstraartikular, mortalitas lebih tinggi).\n- **ACPA (*Anti-Citrullinated Protein Antibodies*, Slide 13–14)**: enzim **PAD (*peptidyl arginine deiminase*)** mengubah residu arginin menjadi **sitrulin** pada fibrinogen, α-enolase, filaggrin, vimentin, kolagen tipe II, dan fibronektin. ACPA positif pada **60–80% pasien RA** dengan **spesifisitas sangat tinggi (85–99%)**, dapat terdeteksi hingga **10 tahun sebelum gejala pertama** (*pre-RA*), dan positif ganda RF + ACPA memberi risiko 40% berkembang menjadi RA.\n",
+ "ringkas": [
+  "**RA (ACR-EULAR 2010 skor ≥ 6)**: **ACPA** jauh lebih spesifik (**85–99%**) dan terdeteksi hingga **10 tahun pragejala** dibanding **RF** (spesifisitas 48–92%); enzim **PAD** mengubah arginin → sitrulin."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Enzim apa yang memicu pembentukan epitop sitrulin pada Rheumatoid Arthritis, dan berapa spesifisitas ACPA?",
+   "jawab": "Enzim Peptidyl Arginine Deiminase (PAD) yang mengubah rantai samping arginin menjadi sitrulin; ACPA memiliki spesifisitas 85–99% untuk RA."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Kriteria skor ACR-EULAR 2010 untuk RA dan spesifisitas ACPA",
+   "belakang": "Skor ≥ 6 (sendi, RF/ACPA, CRP/ESR, durasi); spesifisitas ACPA = 85–99%"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

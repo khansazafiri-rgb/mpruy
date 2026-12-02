@@ -1,0 +1,56 @@
+{
+ "id": "ana-testing-icap",
+ "judul": "Pemeriksaan ANA (IIF vs ELISA/CLIA) dan klasifikasi pola ICAP",
+ "slides": [
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38
+ ],
+ "soal": [
+  233
+ ],
+ "pemicu": "Apa kelebihan dan kekurangan ANA metode Imunofluoresens Indirek (IIF) dibandingkan ELISA/CLIA, bagaimana prinsip pewarnaannya pada sel HEp-2, dan apa arti pola AC-1, AC-3, serta AC-4?",
+ "dariNol": "***Antinuclear Antibodies* (ANA)** adalah autoantibodi terhadap antigen inti sel (DNA, histon, RNP, nukleolus, sentromer; >100 autoantigen pada sel **HEp-2**) yang menjadi penanda paling relevan pada *Systemic Autoimmune Rheumatic Diseases* (SARDs; slide 24, 26–28).",
+ "standar": "### Perbandingan Metode ANA (Slide 24–25, 29, 36–38, #233)\n- **ANA IIF (*Indirect Immunofluorescence* pada sel HEp-2 / hati primata)**: antibodi sampel berikatan dengan antigen HEp-2 → dideteksi anti-human IgG berlabel fluoresen → **warna fluoresensi hijau apel (*green apple*)** di mikroskop fluoresens.\n  - **Kelebihan**: mendeteksi sangat banyak antibodi sekaligus (>100 antigen), menghasilkan **titer semikuantitatif** sekaligus **pola fluoresensi** (*Nuclear, Cytoplasmic, Mitotic*) yang mengarahkan kelompok penyakit.\n  - **Kekurangan (#233)**: membutuhkan pemeriksa terampil (pembacaan subjektif), waktu pengerjaan lebih lama, dan **dapat memberikan hasil positif palsu** (misal pada populasi sehat/lansia atau infeksi).\n- ***Solid-Phase Assays* (ELISA, CLIA / Maglumi 800, Line Blot / EUROLINE Profile 3)**: kuantitatif/panel spesifik, lebih cepat, dan mudah diinterpretasikan.\n### Klasifikasi Pola HEp-2 menurut ICAP (Slide 30–35)\n{{img:s31c}}\n| Kode ICAP & Pola | Target Antigen Utama | Penyakit Terkait Utama |\n|---|---|---|\n| **AC-1 Homogen** (*Homogeneous*) | dsDNA, ssDNA, nukleosom, histon | **SLE**, *drug-induced* SLE, JIA |\n| **AC-4 *Fine Speckled*** | SS-A/Ro, SS-B/La, Mi-2, TIF1γ/β, Ku | **Sindrom Sjögren**, **SLE**, dermatomiositis |\n| **AC-3 Sentromer** (*Centromere*) | CENP-A / B (46/92 granula di sel HEp-2) | ***Limited cutaneous* SSc**, *primary biliary cholangitis* (PBC) |\n{{kotak:0}}\n",
+ "ringkas": [
+  "**ANA IIF (HEp-2)** = fluoresensi hijau apel, memberi **pola ICAP & titer**, tetapi **butuh ahli, lama, dan dapat positif palsu**; **AC-1 Homogen** → SLE, **AC-3 Sentromer** → *limited* SSc/PBC, **AC-4 *Fine Speckled*** → Sjögren/SLE."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #233** (kekurangan metode **ANA Imunofluoresens Indirek** dibanding metode lain): opsi A, B, D, E semuanya merupakan *keunggulan* ANA IIF → jawab **Dapat memberikan hasil positif palsu (C)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa tiga kelompok pola positif utama dalam klasifikasi ICAP untuk ANA HEp-2 IIF, dan pola kode AC mana yang khas untuk anti-dsDNA pada SLE?",
+   "jawab": "Kelompok pola positif ICAP: Nuclear, Cytoplasmic, dan Mitotic; anti-dsDNA pada SLE khas menampilkan pola Nuclear Homogeneous (AC-1)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Kekurangan ANA Imunofluoresens Indirek (IIF) dibanding ELISA/CLIA",
+   "belakang": "Membutuhkan pemeriksa terampil (subjektif), waktu lebih lama, dan dapat memberikan hasil positif palsu"
+  }
+ ],
+ "istilah": [
+  "ana-iif"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

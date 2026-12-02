@@ -1,0 +1,84 @@
+{
+ "istilah": [
+  {
+   "k": "hiatus-leukemicus",
+   "t": "Hiatus leukemicus",
+   "a": "Adanya sel sangat muda (blast) dan sel matang di darah tepi tanpa disertai bentuk peralihan di antaranya; khas pada leukemia akut.",
+   "cari": [
+    "Hiatus leukemicus"
+   ]
+  },
+  {
+   "k": "auer-rod",
+   "t": "Auer rod (Faggot cell)",
+   "a": "Inklusi sitoplasma berbentuk batang merah-ungu khas pada myeloblast (AML); bila sangat banyak dalam satu promielosit (AML-M3) disebut *Faggot cell*.",
+   "cari": [
+    "Auer rod"
+   ]
+  },
+  {
+   "k": "mds",
+   "t": "Myelodysplastic Syndrome (MDS)",
+   "a": "Keganasan sel induk (\"pre-leukemia\") ditandai morfologi displastik dan hematopoiesis inefektif yang menimbulkan sitopenia.",
+   "cari": [
+    "Myelodysplastic Syndrome"
+   ]
+  },
+  {
+   "k": "kromosom-philadelphia",
+   "t": "Kromosom Philadelphia",
+   "a": "Kromosom 22 abnormal hasil translokasi t(9;22) yang membentuk gen fusi BCR-ABL; ditemukan pada 90% CML.",
+   "cari": [
+    "Kromosom Philadelphia"
+   ]
+  },
+  {
+   "k": "dry-tap",
+   "t": "Dry tap",
+   "a": "Kegagalan menyedot aspirat sumsum tulang akibat fibrosis padat (mis. pada Primary Myelofibrosis); harus dilanjutkan biopsi sumsum tulang.",
+   "cari": [
+    "Dry tap"
+   ]
+  },
+  {
+   "k": "smudge-cell",
+   "t": "Smudge cell (Basket cell)",
+   "a": "Sisa inti limfosit matur yang rapuh dan hancur saat pembuatan apusan darah tepi; temuan khas pada CLL.",
+   "cari": [
+    "Smudge cell"
+   ]
+  },
+  {
+   "k": "reed-sternberg",
+   "t": "Sel Reed-Sternberg",
+   "a": "Sel raksasa berinti dua dengan nukleolus prominen (*owl-eye*) yang menjadi penanda patognomonik Limfoma Hodgkin.",
+   "cari": [
+    "Sel Reed-Sternberg"
+   ]
+  },
+  {
+   "k": "m-spike",
+   "t": "Monoclonal spike (M-spike)",
+   "a": "Puncak sempit dan tinggi di fraksi gamma pada elektroforesis protein serum akibat produksi berlebih satu klon imunoglobulin.",
+   "cari": [
+    "Monoclonal spike"
+   ]
+  },
+  {
+   "k": "crab",
+   "t": "Kriteria CRAB",
+   "a": "Empat manifestasi klasik kerusakan organ pada Multiple Myeloma: Calcium (hiperkalsemia), Renal failure, Anemia, dan Bone lesions (osteolitik).",
+   "cari": [
+    "Kriteria CRAB"
+   ]
+  },
+  {
+   "k": "normoblast",
+   "t": "Normoblast (NRBC)",
+   "a": "Eritrosit imatur yang masih berinti; bila beredar di darah tepi (normoblastemia) menyebabkan hitung leukosit meningkat palsu sehingga harus dikoreksi.",
+   "cari": [
+    "Normoblast"
+   ]
+  }
+ ]
+}

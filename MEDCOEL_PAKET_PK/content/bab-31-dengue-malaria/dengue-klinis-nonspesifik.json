@@ -1,0 +1,57 @@
+{
+ "id": "dengue-klinis-nonspesifik",
+ "judul": "DD demam akut 3 hari, kriteria DBD, kebocoran plasma, dan lab non-spesifik",
+ "slides": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "soal": [
+  406,
+  410
+ ],
+ "pemicu": "Penyakit apa saja yang menjadi diagnosis banding demam 3 hari di daerah tropis, apa kriteria wajib DBD (terutama tanda kebocoran plasma), dan bagaimana interpretasi uji Rumpel Leede, hematokrit, serta trombosit?",
+ "dariNol": "Gambaran klinis infeksi virus dengue (IVD) pada hari-hari awal sering tidak khas sehingga **diagnosis banding demam akut 3 hari** mencakup **DBD / Demam Dengue, malaria, demam tifoid (*Salmonella typhi*), leptospirosis, chikungunya, demam Zika, ISPA/influenza**, hingga infeksi parasit tropis seperti **leishmaniasis** (slide 3–4, 8).",
+ "standar": "{{img:s5c}}\n### Kriteria Diagnosis DBD (WHO 1997, Slide 6)\n1. **Demam akut 2–7 hari** (pada DD sering bifasik / *saddle-back fever* 39–40°C, slide 7).\n2. **Trombositopenia (< 100.000/µL)** — umumnya muncul hari sakit ke-3 sampai ke-7, terjadi sebelum kenaikan hematokrit dan sebelum suhu turun; perlu dipantau serial tiap hari (slide 16).\n3. **Minimal 1 manifestasi perdarahan**: uji Rumpel Leede/tourniquet (+), petekie/ekimosis/purpura, perdarahan mukosa/saluran cerna, atau hematemesis/melena.\n4. **Minimal 1 tanda kebocoran plasma (*plasma leakage*)** akibat peningkatan permeabilitas kapiler:\n   - **Peningkatan hematokrit ≥ 20%** dibanding rata-rata populasi/baseline (bukan hanya 5–10%!), **atau** penurunan hematokrit ≥ 20% setelah terapi cairan (rujukan Hct RSUD Dr. Soetomo: ♀ 35–45%, ♂ 40–50%; slide 15).\n   - **Efusi pleura**, **asites**, **hipoproteinemia**, atau **hipoalbuminemia** (albumin < 3,5 g/dL atau turun ≥ 0,5 g/dL dari baseline).\n### Pemeriksaan Laboratorium Non-Spesifik Dengue (Slide 7, 9–14)\n- **Uji Rumpel Leede (Tes Tourniquet)**: manset di atas lipatan siku pada tekanan tengah antara sistole dan diastole (**maksimal 100 mmHg**) selama **5 menit**. Hitung petekie baru dalam lingkaran diameter **5 cm** (4 cm di bawah lipatan siku), observasi hingga 15 menit; **normal ≤ 5 petekie**, positif bila **> 5 petekie** (menandakan gangguan vaskuler/trombosit, tidak spesifik hanya untuk dengue).\n- **Darah lengkap & hapusan**: leukosit normal/leukopenia, hitung jenis bergeser dari neutrofilia ke **limfositosis relatif**, muncul **limfosit atipik (limfosit plasma biru / LPB)** pada hari ke-3 s/d ke-7.\n- **Enzim hati fase akut**: dapat meningkat dengan pola **SGOT (AST) > SGPT (ALT)**.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Syarat **kebocoran plasma DBD**: **Hct naik ≥ 20%** (bukan 5–10%), efusi pleura, asites, atau hipoalbuminemia; **trombosit < 100.000/µL**; **LPB** muncul hari ke-3–7; fase akut **SGOT > SGPT**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal dari bagian ini: (1) **Diagnosis banding demam 3 hari** (#406) = DBD, malaria, leishmaniasis, *Salmonella typhi* → **E (Semua benar)**. (2) **Tanda kebocoran plasma (*plasma leakage*) pada DBD, KECUALI** (#410) = **Peningkatan hematokrit 5–10% dari baseline (A)**, karena syarat hemokonsentrasi DBD adalah peningkatan hematokrit **≥ 20%** (sedangkan asites, efusi pleura, dan hipoalbuminemia <3,5 g/dL atau turun ≥0,5 g/dL semuanya benar)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana prosedur singkat dan batas normal uji Rumpel Leede menurut slide kuliah?",
+   "jawab": "Tahan tekanan manset di antara sistole–diastole (≤ 100 mmHg) selama 5 menit, lalu hitung petekie baru pada lingkaran diameter 5 cm (4 cm di bawah lipatan siku); normal ≤ 5 petekie, positif > 5 petekie."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Ambang kenaikan hematokrit sebagai tanda kebocoran plasma pada DBD",
+   "belakang": "≥ 20% dari baseline (atau turun ≥ 20% pascapemberian cairan)"
+  }
+ ],
+ "istilah": [
+  "plasma-leakage"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

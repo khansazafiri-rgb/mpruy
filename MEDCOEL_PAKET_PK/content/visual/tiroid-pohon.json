@@ -1,0 +1,68 @@
+{
+ "id": "tiroid-pohon",
+ "jenis": "pohon",
+ "judul": "Membaca TSH dan fT4: primer atau sentral?",
+ "caption": "Aturan pokok: kelainan primer = TSH dan fT4 berlawanan arah; kelainan sentral = searah.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Kategori subklinis dan resistensi hormon dari textbook.",
+ "cek": [
+  "TSH",
+  "hipotiroid",
+  "hipertiroid"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Pola TSH dan fT4?",
+   "opsi": [
+    {
+     "t": "TSH ↓, fT4 ↑",
+     "ke": "a"
+    },
+    {
+     "t": "TSH ↑, fT4 ↓",
+     "ke": "b"
+    },
+    {
+     "t": "TSH ↓/normal, fT4 ↓",
+     "ke": "c"
+    },
+    {
+     "t": "TSH ↑, fT4 normal",
+     "ke": "d"
+    },
+    {
+     "t": "TSH ↓, fT4 normal",
+     "ke": "e"
+    }
+   ]
+  },
+  "a": {
+   "hasil": "Hipertiroid primer (mis. Graves)",
+   "nada": "warn",
+   "alasan": "Hormon tinggi menekan TSH."
+  },
+  "b": {
+   "hasil": "Hipotiroid primer (mis. Hashimoto)",
+   "nada": "info",
+   "alasan": "Tiroid gagal; hipofisis menaikkan TSH."
+  },
+  "c": {
+   "hasil": "Hipotiroid sentral (hipofisis/hipotalamus)",
+   "nada": "bad",
+   "alasan": "TSH tidak dapat naik meski fT4 rendah."
+  },
+  "d": {
+   "hasil": "Hipotiroid subklinis",
+   "nada": "info",
+   "alasan": "Gangguan ringan; fT4 masih terkompensasi."
+  },
+  "e": {
+   "hasil": "Hipertiroid subklinis",
+   "nada": "warn",
+   "alasan": "TSH tertekan, fT4 masih normal."
+  }
+ }
+}

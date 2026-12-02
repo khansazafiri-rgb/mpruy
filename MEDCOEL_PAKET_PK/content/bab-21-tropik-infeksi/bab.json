@@ -1,0 +1,30 @@
+{
+ "id": "tropik-infeksi",
+ "no": 21,
+ "judul": "Pengantar Pemeriksaan Lab. Penyakit Tropik & Infeksi",
+ "judulId": "Prinsip & tahapan infeksi, 5 metode lab mikrobiologi/serologi/molekuler, demam tifoid (WHO 2003), filariasis limfatik (periodisitas nokturnal), dan morfologi 4 spesies malaria",
+ "sumberPpt": "19. Pengantar pem.lab.penyakit tropik & infeksi.pdf",
+ "kolomSoal": "Pengantar pem.lab.penyakit tropik & infeksi",
+ "pembuka": {
+  "pertanyaan": "Seorang pasien dengan pembengkakan tungkai kronis (elefantiasis) dicurigai mengidap filariasis limfatik, tetapi pemeriksaan apusan darah yang diambil pukul 10.00 pagi hasilnya negatif. Mengapa waktu pengambilan darah sangat menentukan deteksi mikrofilaria, dan pukul berapa pengambilan paling optimal dilakukan?",
+  "jawabanDiBagian": "filariasis-limfatik"
+ },
+ "urutan": [
+  "prinsip-penyakit-tropik-infeksi",
+  "metode-lab-infeksi",
+  "demam-tifoid-ringkasan",
+  "filariasis-limfatik",
+  "malaria-morfologi-diagnostik"
+ ],
+ "slideTotal": 58,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "pembatas definisi",
+  "8": "gambar transisi",
+  "9": "pembatas lab",
+  "36": "pembatas mikrofilaria",
+  "58": "penutup"
+ },
+ "peta": null,
+ "ppt": "19. Pengantar pem.lab.penyakit tropik & infeksi.pdf"
+}

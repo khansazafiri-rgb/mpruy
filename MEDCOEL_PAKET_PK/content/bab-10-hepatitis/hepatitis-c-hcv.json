@@ -1,0 +1,74 @@
+{
+ "id": "hepatitis-c-hcv",
+ "judul": "Hepatitis C (HCV): penularan parenteral, kronisitas tinggi, serologi, dan RT-PCR",
+ "slides": [
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91
+ ],
+ "soal": [
+  175,
+  179
+ ],
+ "pemicu": "Mengapa infeksi Hepatitis C jarang bergejala saat akut namun jauh lebih sering berkembang menjadi hepatitis kronis dibanding Hepatitis B pada orang dewasa?",
+ "dariNol": "**Virus Hepatitis C (HCV)** (dulu disebut Hepatitis Non-A Non-B) adalah virus **RNA rantai tunggal polaritas positif** (famili *Flaviviridae* / genus *Hepacivirus*, diameter 30–60 nm, panjang 10 kb, 3000 asam amino; ujung 5' menyandi protein struktural, ujung 3' non-struktural; memiliki **6 genotipe: 1A, 1B, 2A, 2B, 3, 4**, slide 33–35).",
+ "standar": "{{img:s35c}}\n### Penularan dan Perjalanan Alamiah HCV (Slide 36–37)\n- **Rantai penularan utama**: **parenteral** (darah, jarum suntik tidak steril, transfusi belum tersaring).\n- **Masa inkubasi**: rata-rata **7 minggu** (2–30 minggu); gejala klinis akut hanya muncul pada **~20% kasus** (mayoritas asimtomatik!).\n- **Kronisitas sangat tinggi**: **85% berkembang menjadi infeksi kronis** (ALT naik & anti-HCV + >6 bulan/1 tahun) → **20% di antaranya menjadi sirosis** → meningkatkan risiko **karsinoma hepatoseluler (HCC)**.\n{{img:s40c}}\n{{img:s42c}}\n### Pemeriksaan Laboratorium dan Algoritme HCV (Slide 38–45)\n{{img:s39c}}\n- **Evolusi Asai Serologi Anti-HCV** (slide 41): **Generasi I** (C100-3 / NS4) → **Generasi II** (+ C22-3 core & C33c NS3) → **Generasi III** (+ regio NS5 / RNA polimerase) → **Generasi IV** (core, NS3, NS4, NS5).\n- **Asai Molekuler RNA HCV** (slide 44–45):\n  - **Kualitatif (RT-PCR)**: konfirmasi pada Anti-HCV (+), mendeteksi RNA **2–3 minggu pascapaparan** (sensitivitas **≤50 IU/mL**).\n  - **Kuantitatif** (RT-PCR, *real-time PCR*, *branched DNA*): memantau **viral load** sebelum, selama, dan setelah terapi antivirus.\n  - ***Genotyping*** (analisis sekuens, *subtype-specific RT-PCR*, *line probe assay*): menentukan strategi terapi — **Genotipe 1 dan 4** memerlukan pengobatan **lebih agresif** dibandingkan **Genotipe 2 dan 3**.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**HCV** (*Flaviviridae*, ssRNA +): menular **parenteral**, hanya 20% bergejala akut, tetapi **85% menjadi kronis** → 20% sirosis → risiko HCC.",
+  "Skrining = **ELISA Anti-HCV** (Gen I–IV); konfirmasi infeksi aktif & deteksi dini (2–3 mgg) = **RT-PCR RNA HCV** (≤50 IU/mL).",
+  "**Genotipe HCV 1 dan 4** memerlukan terapi lebih agresif dibandingkan genotipe 2 dan 3."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Dua soal identik (#175, #179)**: *\"Pernyataan yang BENAR mengenai rantai penularan penyakit hepatitis virus...\"* → **Hepatitis virus C ditularkan melalui parenteral dan sebagian (besar) menjadi kronik**! (Ingat: HAV & HEV = fekal-oral, tidak menjadi kronik; HBV & HCV = parenteral, bisa menjadi kronik.) ⚠️ Catatan QC: pada #179 kunci tabulasi = HCV, tetapi opsi HDV (parenteral, sering kronik pada superinfeksi) juga bisa dibenarkan secara medis; kunci belum terverifikasi ke slide, jadi pegang jawaban HCV untuk ujian dan konfirmasi ke dosen bila ragu."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pasien dengan hasil Anti-HCV positif tetap harus menjalani pemeriksaan RNA HCV (RT-PCR)?",
+   "jawab": "Karena Anti-HCV hanya menunjukkan pernah terpapar (bisa infeksi aktif, infeksi lampau yang sudah sembuh, atau positif palsu), sedangkan RNA HCV memastikan apakah virus masih aktif bereplikasi di dalam darah."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Rantai penularan dan kronisitas HCV",
+   "belakang": "Penularan parenteral; ~85% menjadi infeksi kronis (20% sirosis → risiko HCC)"
+  },
+  {
+   "depan": "Genotipe HCV yang membutuhkan terapi lebih agresif",
+   "belakang": "Genotipe 1 dan 4 (dibandingkan genotipe 2 dan 3)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "faal-hati"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

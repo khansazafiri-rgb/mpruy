@@ -1,0 +1,63 @@
+{
+ "id": "cushing-hiperkortisolisme",
+ "judul": "Sindrom Cushing, Penyakit Cushing (hiperkortisol sekunder), dan uji diagnostiknya",
+ "slides": [
+  22,
+  23,
+  24,
+  25,
+  26,
+  49,
+  50,
+  51,
+  52
+ ],
+ "soal": [
+  395,
+  396,
+  397,
+  398,
+  399
+ ],
+ "pemicu": "Apa perbedaan Cushing syndrome vs Cushing disease, bagaimana profil lab hiperkortisolisme sekunder vs primer, dan pemeriksaan laboratorium apa saja untuk menegakkan diagnosis Cushing syndrome?",
+ "dariNol": "**Hiperkortisolisme kronis** menimbulkan ***Cushing's Syndrome*** (kumpulan gejala akibat kelebihan glukokortikoid dari penyebab apa pun, termasuk steroid eksogen) dan ***Cushing's Disease*** (bagian dari sindrom Cushing yang spesifik disebabkan oleh adenoma hipofisis penghasil ACTH; #397). Sebaliknya, ***Addison's disease*** adalah hipokortisolisme (insufisiensi adrenal).",
+ "standar": "### 3 Penyebab Endogen Tersering *Cushing's Syndrome* (Dibaca dari Gambar Hal. 49)\n1. **Adenoma hipofisis penghasil ACTH (*Cushing's disease* / hiperkortisolisme sekunder — 68%)**: **ACTH tinggi**, dapat disertai **pelebaran *sella tursica***, **hiperglikemia**, **eosinofil menurun (eosinopenia)**, dan neutrofilia (#395, #396).\n2. **Tumor adrenal otonom (hiperkortisolisme primer — 17%)**: produksi kortisol otonom menekan hipofisis → **ACTH tersupresi (rendah)**.\n3. **Produksi ACTH atau CRH ektopik (15%, biasanya keganasan/maligna)**: ACTH sangat tinggi.\n{{img:s50c}}\n### Pemeriksaan Laboratorium *Cushing's Syndrome* (Slide 26 & #398)\n- **Kortisol bebas urin 24 jam**: memiliki **nilai diagnostik paling tinggi** (slide 26), sedangkan **kortisol plasma sewaktu** (atau *\"kortisol darah 24 jam\"*) bernilai diagnostik rendah karena fluktuasi diurnal.\n- **Skrining lini pertama (#398)**: ***Late-night salivary cortisol* (kortisol saliva tengah malam)** (menilai hilangnya ritme diurnal) + ***Low-dose Dexamethasone Suppression Test*** (gagal menekan kortisol pagi) + **kortisol bebas urin 24 jam**.\n{{kotak:0}}\n{{viz:adr-cushing}}\n",
+ "ringkas": [
+  "**Hiperkortisolisme sekunder (*Cushing's disease*, 68%)** = **ACTH ↑, *sella tursica* melebar, hiperglikemia, eosinopenia**; **tumor adrenal (17%)** = **ACTH ↓**.",
+  "**Tes skrining *Cushing's syndrome*** = **kortisol urin 24 jam**, **kortisol saliva malam**, dan ***dexamethasone suppression test*** (bukan kortisol plasma sewaktu)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Lima soal terfokus di sini: (1) **Kelainan akibat hiperkortisolisme** (#397) = **Cushing syndrome dan Cushing disease (E)** (Addison = hipokortisol). (2) **Hiperkortisol sekunder** (#395, #396) = **ACTH tinggi, *sella tursica* melebar, hiperglikemia, eosinofil menurun** (tumor adrenal membuat ACTH rendah). (3) **Pemeriksaan menegakkan *Cushing syndrome*** (#398) = **Kortisol saliva + *Dexamethasone suppression test* (C)** (bukan \"kortisol darah 24 jam\"). (4) **Tanda hiperkortisolisme KECUALI** (#399) = kunci **Hipoglikemia (A)** (catatan QC: opsi E *hiperkalemia* juga bukan tanda karena hiperkortisolisme cenderung hipokalemia)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana cara membedakan hiperkortisolisme akibat adenoma hipofisis (Cushing's disease) dengan tumor adrenal secara laboratorium?",
+   "jawab": "Periksa kadar ACTH plasma: pada adenoma hipofisis (sekunder) kadar ACTH meningkat/tinggi (dapat disertai pelebaran sella tursika), sedangkan pada tumor adrenal (primer) kadar ACTH tersupresi/rendah."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "3 uji skrining lini pertama Cushing's syndrome",
+   "belakang": "Kortisol bebas urin 24 jam, kortisol saliva tengah malam, dan low-dose Dexamethasone Suppression Test"
+  }
+ ],
+ "istilah": [
+  "cushing-disease"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Soal #399 berstatus QC *meragukan*: kunci A (hipoglikemia) memang salah untuk hiperkortisolisme, tetapi opsi E (hiperkalemia) juga tidak tepat karena kelebihan kortisol cenderung menimbulkan hipokalemia."
+ ],
+ "visual": [
+  {
+   "id": "adr-cushing",
+   "tipe": "spec",
+   "file": "content/visual/adr-cushing.json"
+  }
+ ]
+}

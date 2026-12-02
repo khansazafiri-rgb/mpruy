@@ -1,0 +1,46 @@
+{
+ "id": "hemo-mieloid",
+ "jenis": "alur",
+ "judul": "Maturasi neutrofil: urutan sel di sumsum sampai darah",
+ "caption": "Makin ke kanan, inti makin padat dan sel makin sedikit membelah. Hanya band dan segmen yang normal di darah tepi.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "",
+ "cek": [
+  "mieloblas",
+  "metamielosit"
+ ],
+ "langkah": [
+  {
+   "t": "Mieloblas",
+   "d": "Sel paling muda, nukleolus jelas.",
+   "nada": "neutral"
+  },
+  {
+   "t": "Promielosit",
+   "d": "Granula primer (azurofilik) muncul.",
+   "nada": "neutral"
+  },
+  {
+   "t": "Mielosit",
+   "d": "Granula sekunder; sel terakhir yang masih membelah.",
+   "nada": "info"
+  },
+  {
+   "t": "Metamielosit",
+   "d": "Inti berlekuk, tidak membelah lagi.",
+   "nada": "info"
+  },
+  {
+   "t": "Neutrofil batang (band)",
+   "d": "Inti seperti huruf U/C.",
+   "nada": "good"
+  },
+  {
+   "t": "Neutrofil segmen",
+   "d": "Inti 3–5 segmen; sel matang di darah tepi.",
+   "nada": "good"
+  }
+ ]
+}

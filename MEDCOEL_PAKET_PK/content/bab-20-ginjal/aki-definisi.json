@@ -1,0 +1,70 @@
+{
+ "id": "aki-definisi",
+ "judul": "Definisi laboratorium Acute Kidney Injury (AKI)",
+ "slides": [],
+ "soal": [
+  303,
+  306,
+  311
+ ],
+ "pemicu": "Berapa kenaikan kreatinin serum minimal yang sudah cukup untuk menegakkan diagnosis Acute Kidney Injury (AKI), meskipun angkanya belum terlihat \"sangat tinggi\"?",
+ "dariNol": "**Acute Kidney Injury (AKI)** adalah penurunan fungsi ginjal secara mendadak (dalam hitungan jam hingga hari) yang menyebabkan penumpukan sisa metabolisme nitrogen dan gangguan keseimbangan cairan/elektrolit. Karena kenaikan kecil kreatinin saja sudah mencerminkan penurunan GFR yang bermakna, kriteria diagnosis laboratorium AKI (AKIN/KDIGO) menggunakan ambang yang sensitif:",
+ "standar": "{{tabel:0}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Definisi **AKI**: kenaikan kreatinin serum absolut **≥ 0,3 mg/dL** dalam 48 jam **ATAU** kenaikan relatif **≥ 50% (≥ 1,5× baseline)**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Tiga soal tabulasi** (#303, #306, #311) menanyakan definisi **AKI**: ingat dua angka keramat — kenaikan kreatinin serum absolut **≥ 0,3 mg/dL** dalam 48 jam (#303, #311) ATAU kenaikan relatif **≥ 50% (≥ 1,5× baseline)** (#306)!"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Kriteria diagnosis laboratorium Acute Kidney Injury (AKI) (dari soal tabulasi #303, #306, #311)",
+   "kolom": [
+    "Kriteria",
+    "Ambang Batas",
+    "Keterangan"
+   ],
+   "baris": [
+    [
+     "**Kenaikan absolut kreatinin serum**",
+     "**≥ 0,3 mg/dL** dalam waktu **48 jam**",
+     "Cukup untuk menegakkan AKI bahkan bila nilai awal normal"
+    ],
+    [
+     "**Kenaikan relatif kreatinin serum**",
+     "**≥ 50% (≥ 1,5× nilai *baseline*)**",
+     "Dalam 48 jam (AKIN) hingga 7 hari (KDIGO)"
+    ],
+    [
+     "**Penurunan produksi urin (*urine output*)**",
+     "**< 0,5 mL/kgBB/jam selama ≥ 6 jam**",
+     "Kriteria oliguria fungsional"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Pasien memiliki kreatinin awal 0,8 mg/dL, lalu 24 jam kemudian naik menjadi 1,2 mg/dL. Apakah sudah memenuhi kriteria AKI?",
+   "jawab": "Ya! Kenaikannya adalah +0,4 mg/dL (≥0,3 mg/dL) sekaligus +50% (1,5× baseline) dalam <48 jam."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Dua kriteria kreatinin serum untuk diagnosis AKI",
+   "belakang": "Kenaikan absolut ≥0,3 mg/dL (dalam 48 jam) ATAU kenaikan relatif ≥50% (≥1,5× baseline)"
+  }
+ ],
+ "istilah": [
+  "aki"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Materi definisi AKI (#303, #306, #311) berasal dari soal tabulasi/textbook, BUKAN dari slide 17.1. Catatan QC pada soal #303: teks opsi kunci A di tabulasi tertulis *\"0,3 gr/jam\"* (salah ketik satuan dari yang benar yaitu **≥ 0,3 mg/dL dalam 48 jam**, sebagaimana tertulis benar pada soal #311)."
+ ],
+ "visual": []
+}

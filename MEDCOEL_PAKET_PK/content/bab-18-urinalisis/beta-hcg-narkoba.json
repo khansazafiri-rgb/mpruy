@@ -1,0 +1,60 @@
+{
+ "id": "beta-hcg-narkoba",
+ "judul": "Tes kehamilan Beta-hCG dan uji cepat narkoba (ICT kompetitif)",
+ "slides": [
+  23,
+  24,
+  25,
+  26,
+  32,
+  33,
+  34,
+  35
+ ],
+ "soal": [
+  258
+ ],
+ "pemicu": "Mengapa tes kehamilan memilih mendeteksi subunit *beta* dari hormon hCG dan bukan subunit *alfa*, dan mengapa cara baca rapid test narkoba berbeda dengan rapid test kehamilan?",
+ "dariNol": "**Human Chorionic Gonadotropin (hCG)** adalah hormon yang diproduksi oleh **syncytiotrophoblast** plasenta segera setelah implantasi (slide 23–26):",
+ "standar": "- **Kadar normal** (tidak hamil): **< 5 IU/mL** (menurut slide; ⚠️ kemungkinan salah ketik, satuan yang lazim mIU/mL).\n- **Kinetika kadar**: mulai meningkat pada **hari ke-6–7 setelah fertilisasi**, mencapai **puncak pada minggu ke-10–12**, lalu turun mencapai kadar terendah (stabil rendah) pada **minggu ke-20**.\n- **Mengapa harus subunit beta?** Hormon hCG memiliki dua subunit: **subunit alfa** (tidak spesifik karena identik dengan **FSH, LH, dan TSH**) dan **subunit beta** (spesifik untuk hCG).\n- **Batas deteksi kehamilan**: terbaca **positif bila > 25 IU/mL menurut slide (⚠️ kemungkinan maksudnya 25 mIU/mL, sesuai tulisan 'hCG 25' pada kaset di gambar)** (bila kurang dari itu biasanya terbaca positif lemah). Dapat diperiksa dari **urin** (urin sewaktu boleh, tetapi **urin pagi hari lebih direkomendasikan** karena lebih pekat) maupun **serum darah**.\n- **Prinsip deteksi**: ikatan **antigen-antibodi** (imunokromatografi/ICT). Selalu baca instruksi kit terkait spesimen, jumlah tetes, waktu baca (misalnya 5 menit), dan cara interpretasi garis kontrol (C) vs garis uji (T).\n{{img:s33c}}\n{{img:s34c}}\n{{img:s35c}}\n### Prinsip ICT / Lateral Flow Test untuk Narkoba Urin\nBerbeda dari tes kehamilan hCG (yang memakai *sandwich assay* karena hCG adalah molekul protein besar dengan banyak epitop sehingga 2 garis = positif), **ICT (*immunochromatography test*) / *lateral flow test* untuk narkoba urin** mendeteksi **molekul kecil (*hapten*)** sehingga menggunakan **metode kompetitif**:\n- Narkoba bebas di urin pasien **berkompetisi** dengan konjugat narkoba pada garis uji (T) untuk mengikat antibodi berlabel dalam jumlah terbatas.\n- Bila narkoba **ada (positif)**, seluruh antibodi berlabel sudah terikat narkoba di urin → tidak ada yang menempel di garis T → **hanya 1 garis (C) yang muncul**. Bila **negatif**, muncul 2 garis (C dan T).\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Beta-hCG**: normal **<5**, positif kehamilan **>25** (satuan di slide IU/mL, kemungkinan maksudnya mIU/mL ⚠️); naik hari 6–7 pascafertilisasi; puncak minggu **10–12**; terendah minggu **20**.",
+  "Subunit **alfa** tidak spesifik (sama dengan **FSH, LH, TSH**); subunit **beta** spesifik hCG.",
+  "**ICT / lateral flow narkoba urin** menggunakan **metode kompetitif** (mendeteksi molekul kecil/hapten)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #258**: *\"Pada ICT atau lateral flow test untuk memeriksa narkoba dari urin, metode yang dipakai...\"* → **Kompetitif** (jangan tertukar dengan *sandwich* yang dipakai untuk molekul besar seperti hCG/HBsAg!)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa tes kehamilan tidak menggunakan subunit alfa hCG?",
+   "jawab": "Karena subunit alfa tidak spesifik — strukturnya sama dengan hormon FSH, LH, dan TSH sehingga akan terjadi reaksi silang."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Kinetika kadar beta-hCG kehamilan",
+   "belakang": "Normal <5; naik hari 6–7; puncak minggu 10–12; terendah minggu 20; positif >25 (satuan slide IU/mL, kemungkinan mIU/mL)"
+  },
+  {
+   "depan": "Metode ICT/lateral flow untuk narkoba urin",
+   "belakang": "Metode kompetitif"
+  }
+ ],
+ "istilah": [
+  "beta-hcg",
+  "ict-kompetitif"
+ ],
+ "tautan": [
+  "serologi-dasar#imunoasai-berlabel"
+ ],
+ "perluDicek": [
+  "⚠️ Satuan hCG di slide ditulis IU/mL (ambang >25), tetapi kaset pada gambar bertuliskan hCG 25 (mIU/mL); selisih 1000 kali, cek ke dosen. Prinsip metode kompetitif pada ICT/lateral flow narkoba urin (#258) berasal dari soal tabulasi/textbook (tidak ada di slide 17.2). Gambar kaset/strip beta-hCG (halaman 32–35) berasal dari lampiran gambar `.ppt` lama (⚠️ dibaca dari gambar)."
+ ],
+ "visual": []
+}

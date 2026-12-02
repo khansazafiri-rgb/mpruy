@@ -1,0 +1,110 @@
+{
+ "id": "struktur-aktivasi-fungsi",
+ "judul": "Struktur membran, reseptor glikoprotein (GP Ia, GP Ib, GP IIb-IIIa), aktivasi, dan fungsi trombosit",
+ "slides": [
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  59,
+  60,
+  61
+ ],
+ "soal": [
+  113,
+  114,
+  115,
+  118,
+  120,
+  123,
+  124
+ ],
+ "pemicu": "Saat dinding pembuluh darah robek, reseptor apa yang membuat trombosit menempel ke kolagen dan vWF, dan reseptor apa yang menyambungkan satu trombosit dengan trombosit lain lewat fibrinogen?",
+ "dariNol": "Membran trombosit kaya fosfolipid **asam arakidonat (*arachidonic acid*)** — bahan baku pembentukan **endoperoksida siklik (PGG₂, PGH₂)** dan **Tromboksan A₂ (TxA₂)** yang merupakan agonis kuat agregasi trombosit (jalur siklooksigenase ini dihambat oleh aspirin; sebaliknya endotel mengubah asam arakidonat menjadi prostasiklin/PGI₂ yang menghambat agregasi, slide 18–19). Di dalam trombosit terdapat granula dan ***dense bodies*** (berisi ADP, kalsium, serotonin) yang dilepaskan saat trombosit teraktivasi (slide 20).",
+ "standar": "{{img:s19c}}\n{{tabel:0}}\n{{rantai:0}}\n{{img:s23c}}\n{{img:s61c}}\n### Empat Fungsi Utama Trombosit (Slide 59–60, ⚠️ dibaca dari gambar)\n1. **Menghentikan perdarahan** → membentuk sumbat trombosit.\n2. **Stabilisasi sumbat trombosit** melalui peran ***platelet factor 3* (PF3)** dalam kaskade koagulasi → terbentuk fibrin.\n3. **Retraksi bekuan** → menghasilkan sumbat hemostatik yang kuat dan stabil.\n4. **Penyembuhan luka pembuluh darah** → merangsang migrasi dan proliferasi sel endotel & otot polos melalui pelepasan **PDGF (*platelet-derived growth factor*)**.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Aktivasi trombosit mencakup **adhesi**, **pelepasan ADP** (dan TxA₂) dari granula, lalu **agregasi**.",
+  "Pasangan reseptor wajib hafal: **GP Ia ↔ kolagen** (adhesi), **GP Ib ↔ vWF** (adhesi), **GP IIb–IIIa ↔ fibrinogen** (agregasi).",
+  "4 fungsi trombosit: sumbat trombosit, stabilisasi via **PF3** → fibrin, **retraksi bekuan**, penyembuhan luka via **PDGF**."
+ ],
+ "rantai": [
+  {
+   "langkah": "Pembuluh darah cedera → jaringan subendotel (kolagen) terekspos",
+   "kenapa": "Pemicu awal aktivasi trombosit"
+  },
+  {
+   "langkah": "**Adhesi trombosit**: **GP Ib–IX** berikatan dengan **vWF** dan **GP Ia** berikatan langsung dengan **kolagen**",
+   "kenapa": "Trombosit menempel erat pada lokasi luka"
+  },
+  {
+   "langkah": "Adhesi memicu pelepasan **asam arakidonat → endoperoksida siklik + TxA₂**",
+   "kenapa": "TxA₂ dan trombin merangsang **pelepasan ADP dari granula trombosit**"
+  },
+  {
+   "langkah": "**TxA₂, trombin, dan ADP** mengaktifkan reseptor **GP IIb–IIIa**",
+   "kenapa": "GP IIb–IIIa berubah menjadi reseptor aktif bagi **fibrinogen (F.I)**"
+  },
+  {
+   "langkah": "**Agregasi trombosit**: fibrinogen menempel pada GP IIb–IIIa antar trombosit berdekatan",
+   "kenapa": "Terbentuk **sumbat trombosit (*platelet plug*)**"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Tujuh soal tabulasi** (#113, #114, #115, #118, #120, #123, #124) menguji persis 3 kalimat kunci dari bagian ini! (1) **Proses aktivasi trombosit** akibat kerusakan pembuluh darah (#113, #118, #123) = **Adhesi, agregasi, dan pelepasan ADP dari granula trombosit**. (2) **Adhesi** trombosit ke subendotel (#114, #124) = **GP Ia – kolagen** (selain GP Ib – vWF). (3) **Reseptor glikoprotein membran** (#115, #120) = **GP IIb–IIIa = reseptor terhadap fibrinogen**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Reseptor glikoprotein utama membran trombosit dan pasangannya (slide 20–22, 61)",
+   "kolom": [
+    "Reseptor Membran Trombosit",
+    "Ligan / Protein Pasangan",
+    "Tahap Hemostasis Primer"
+   ],
+   "baris": [
+    [
+     "**GP Ia** (α2β1)",
+     "**Kolagen** subendotel",
+     "**Adhesi** (menempel langsung pada jaringan ikat subendotel)"
+    ],
+    [
+     "**GP Ib** (GP Ib–IX–V)",
+     "**vWF (faktor von Willebrand)**",
+     "**Adhesi** (menjembatani trombosit ke subendotel pada aliran darah cepat)"
+    ],
+    [
+     "**GP IIb–IIIa** (α2bβ3)",
+     "**Fibrinogen (Faktor I)**",
+     "**Agregasi** (mengikat fibrinogen untuk menyambungkan antar trombosit)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pelepasan ADP dan TxA₂ sangat penting setelah adhesi trombosit?",
+   "jawab": "Karena ADP, TxA₂, dan trombin mengaktifkan reseptor GP IIb–IIIa pada permukaan trombosit sehingga mampu mengikat fibrinogen dan memicu agregasi trombosit."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Pasangan reseptor GP Ia, GP Ib, dan GP IIb-IIIa",
+   "belakang": "GP Ia: kolagen (adhesi); GP Ib: vWF (adhesi); GP IIb-IIIa: fibrinogen (agregasi)"
+  },
+  {
+   "depan": "Tiga hal utama pada aktivasi trombosit",
+   "belakang": "Adhesi, agregasi, dan pelepasan ADP dari granula trombosit"
+  }
+ ],
+ "istilah": [
+  "gp-iib-iiia",
+  "gp-ib"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

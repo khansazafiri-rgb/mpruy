@@ -1,0 +1,71 @@
+{
+ "id": "crp-kinetika-klinis",
+ "judul": "C-Reactive Protein (CRP): sintesis, kinetika, keunggulan vs LED, hs-CRP, dan interpretasi",
+ "slides": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "soal": [
+  390
+ ],
+ "pemicu": "Bagaimana mekanisme sintesis dan aktivitas biologis CRP, mengapa CRP lebih unggul daripada LED (ESR), dan bagaimana menginterpretasikan rentang kadar CRP (<10 hingga >100 mg/L)?",
+ "dariNol": "Penanda diagnostik sepsis dan inflamasi meliputi mikrobiologi (kultur, PCR), hematologi (WBC, *I/T ratio*, *left shift*, granulasi toksik, LED/ESR), sitokin (IL-1, IL-6, IL-8, TNF-α), penanda permukaan sel (CD64, CD11b), dan **protein fase akut (APP)** yang diproduksi hati: α1-antitripsin, **CRP**, fibronektin, haptoglobin, laktoferin, dan **prokalsitonin (PCT)** (slide 3–5).",
+ "standar": "### Sintesis, Kinetika & Aktivitas Biologis CRP (Slide 6–12)\n- **Sintesis**: diproduksi terutama oleh **hepatosit di hati** atas induksi sitokin proinflamasi **IL-1, IL-6, dan TNF-α** sebagai respons terhadap infeksi maupun kerusakan/nekrosis jaringan non-infeksi (dapat naik hingga **1.000×**; slide 6–8).\n- **Aktivitas biologis (slide 8)**: (1) **mengikat LPS bakteri → presipitasi**, (2) meningkatkan aktivitas & motilitas fagosit (makrofag, neutrofil), (3) mengaktivasi komplemen jalur klasik & alternatif, (4) menghambat agregasi trombosit, dan (5) berikatan selektif dengan limfosit T.\n- **Kinetika**: mulai disintesis **6–8 jam**, waktu paruh **19 jam**, puncak **12–48 jam** (slide 15: 48–72 jam), dan turun tajam kembali normal **24–48 jam** setelah radang mereda. Pengukuran **serial 24–48 jam** meningkatkan sensitivitas (82–84%) dengan spesifisitas & PPV 93–100% (slide 9–10, 18–19).\n{{img:s11c}}\n### Keunggulan CRP vs LED (ESR), hs-CRP & Interpretasi Kadar (Slide 13–17, 20–24)\n- **CRP vs LED (ESR)**: CRP lebih cepat naik dan turun, memiliki sensitivitas/spesifisitas lebih tinggi, **tidak dipengaruhi** jenis kelamin, usia, anemia/hematokrit, maupun obat kortikosteroid/antiinflamasi lain (slide 14–16).\n{{img:s16c}}\n- **hs-CRP (*high-sensitivity CRP*)**: menilai **risiko relatif penyakit jantung koroner (PJK)**; harus diperiksa bersama profil lipid dan diulang **2× berjarak 2 minggu** (slide 13).\n- **Interpretasi kadar CRP (Slide 17)**: **< 10 mg/L** = normal; **10–25 mg/L** = naik ringan (target turun ke bawah batas ini selama terapi antibiotik; ulang beberapa jam kemudian); **25–50 mg/L** = proses bakteri atau virus; **50–100 mg/L** = umum pada infeksi bakteri (jarang pada virus); **> 100 mg/L** = sangat umum pada infeksi bakteri berat (misal pneumonia bakterial, pleuritis bakterial, pielonefritis akut; slide 20–24).\n{{img:s22c}}\n{{kotak:0}}\n{{viz:crp-kinetika}}\n",
+ "ringkas": [
+  "**CRP** diproduksi **hepatosit** (induksi **IL-1, IL-6, TNF-α**), mengikat **LPS bakteri**, naik 6–8 jam (t½ 19 jam), tidak dipengaruhi steroid/anemia; **hs-CRP** (2× jarak 2 minggu) menilai risiko PJK."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #390** (hal yang **tidak benar** tentang CRP): opsi A (diproduksi sel hepar), B (diinduksi IL-6 & TNF-α), C (naik pada infeksi bakteri, virus, dan keradangan), dan D (mengikat LPS bakteri → presipitasi) semuanya benar sesuai slide 6–8 → jawab **E (Dihambat produksinya oleh Interferon Gamma)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan tiga keunggulan utama CRP dibandingkan Laju Endap Darah (LED/ESR) dalam memantau proses radang akut!",
+   "jawab": "Naik dan turun lebih cepat sesuai aktivitas penyakit, tidak dipengaruhi faktor eritrosit (anemia/hematokrit) maupun usia/jenis kelamin, dan tidak dipengaruhi kortikosteroid/antiinflamasi."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Interpretasi kadar CRP > 50–100 mg/L vs < 10 mg/L",
+   "belakang": "< 10 mg/L = normal; 50–100 atau > 100 mg/L = sangat mengarah pada infeksi bakteri (jarang pada infeksi virus)"
+  }
+ ],
+ "istilah": [
+  "crp"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Catatan QC pada soal #390: kunci E ditetapkan berdasar eliminasi terhadap A–D yang persis sesuai slide 8 (peran IFN-γ tidak dibahas di slide; di literatur tertentu IFN-γ dilaporkan dapat menekan induksi CRP)."
+ ],
+ "visual": [
+  {
+   "id": "crp-kinetika",
+   "tipe": "spec",
+   "file": "content/visual/crp-kinetika.json"
+  }
+ ]
+}

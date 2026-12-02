@@ -1,0 +1,28 @@
+{
+ "id": "hepatitis",
+ "no": 10,
+ "judul": "Pemeriksaan Lab. Hepatitis",
+ "judulId": "Pemeriksaan serologi dan molekuler Hepatitis A, B (window period, kronik, occult, vaksinasi), dan C",
+ "sumberPpt": "pdf-per-bab/10-hepatitis.pdf",
+ "kolomSoal": "Pemeriksaan lab. Hepatitis",
+ "pembuka": {
+  "pertanyaan": "Tiga pasien membawa hasil serologi Hepatitis B yang berbeda: pasien pertama hanya Anti-HBs (+), pasien kedua HBsAg (−) tetapi IgM anti-HBc (+), dan pasien ketiga HBsAg (−) tetapi HBV-DNA (+). Manakah yang baru divaksin, manakah yang berada di *window period* infeksi akut, dan manakah yang mengidap *occult hepatitis B*?",
+  "jawabanDiBagian": "interpretasi-serologi-hbv"
+ },
+ "urutan": [
+  "pengantar-hepatitis-hav",
+  "hbv-struktur-marker",
+  "interpretasi-serologi-hbv",
+  "metode-lab-hbv-ict",
+  "hepatitis-c-hcv"
+ ],
+ "slideTotal": 92,
+ "slideDilewati": {
+  "1": "judul",
+  "46": "penutup",
+  "47": "judul dr.tea",
+  "92": "penutup dr.tea"
+ },
+ "peta": null,
+ "ppt": "pdf-per-bab/10-hepatitis.pdf"
+}

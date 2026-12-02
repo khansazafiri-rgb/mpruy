@@ -1,0 +1,633 @@
+{
+ "bab": "ginjal",
+ "judul": "Pemeriksaan Lab. Gangguan Ginjal",
+ "jumlah": 21,
+ "soal": [
+  {
+   "id": "ginjal-300",
+   "bab": "ginjal",
+   "nomorAsli": 300,
+   "tipe": "mcq",
+   "subtopik": "gfr-klirens-formula",
+   "stem": "Formula GFR, yg cocok utk mengukur GFR pada anak:",
+   "opsi": {
+    "A": "Formula MDRD",
+    "B": "Formula CKD EPI",
+    "C": "Formula Schwartz",
+    "D": "Formula Cockkroff - Gowtt",
+    "E": "Formula yang menggunakan urine tampung 24 jam"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Formula Schwartz (menggunakan tinggi badan dan kreatinin serum) adalah rumus estimasi GFR standar yang paling tepat untuk populasi anak-anak.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#gfr-klirens-formula",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-301",
+   "bab": "ginjal",
+   "nomorAsli": 301,
+   "tipe": "1234",
+   "subtopik": "gfr-klirens-formula",
+   "stem": "Uji klirens ginjal:\n1) Di filtrasi bebas di ginjal\n2) Di absorbsi di ginjal\n3) Tidak disekresi di tubulus\n4) Di metabolisme di ginjal",
+   "opsi": {
+    "A": "1, 2, dan 3 benar",
+    "B": "1 dan 3 benar",
+    "C": "2 dan 4 benar",
+    "D": "Hanya 4 yang benar",
+    "E": "Semua benar (1, 2, 3, dan 4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Zat ideal untuk uji klirens ginjal (GFR) harus difiltrasi bebas di glomerulus (1), tidak direabsorbsi, tidak disekresi di tubulus (3), dan tidak dimetabolisme di ginjal.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#gfr-klirens-formula",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-302",
+   "bab": "ginjal",
+   "nomorAsli": 302,
+   "tipe": "mcq",
+   "subtopik": "cystatin-c-pemeriksaan-lain",
+   "stem": "Cystacin C:",
+   "opsi": {
+    "A": "Diproduksi sel berinti di tubuh dan disekresi tubulus",
+    "B": "Diproduksi sel berinti dan difiltrasi glomerulusnefritis dan diekskresi urin",
+    "C": "Diproduksi sel ginjal dan diabsorbsi tubulus"
+   },
+   "kunci": "B",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Cystatin C diproduksi konstan oleh semua sel berinti di tubuh, difiltrasi bebas di glomerulus, lalu direabsorbsi dan dikatabolisme di sel tubulus proksimal (tidak disekresi tubulus).",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#cystatin-c-pemeriksaan-lain",
+   "qc": {
+    "catatan": "pembahasan lebih cocok ke opsi A (1.0) daripada kunci B (0.5)"
+   },
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Kunci B menyebut cystatin C 'diekskresi urin', padahal cystatin C difiltrasi lalu direabsorbsi dan dikatabolisme di tubulus (pembahasan dan soal #309 menyatakan demikian). Opsi A dan C juga salah; B hanya yang paling mendekati.",
+    "usulan": "B (paling mendekati)",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Kunci B menyebut cystatin C 'diekskresi urin', padahal cystatin C difiltrasi lalu direabsorbsi dan dikatabolisme di tubulus (pembahasan dan soal #309 menyatakan demikian). Opsi A dan C juga salah; B hanya yang paling mendekati. Usulan kunci: B (paling mendekati)."
+  },
+  {
+   "id": "ginjal-303",
+   "bab": "ginjal",
+   "nomorAsli": 303,
+   "tipe": "mcq",
+   "subtopik": "aki-definisi",
+   "stem": "Definisi acute kidney injury:",
+   "opsi": {
+    "A": "Peningkatan kreatinin serum 0,3 gr/jam",
+    "B": "Penurunan kualitas ginjal dalam 72 jam",
+    "C": "Penurunan kreatinin serum 50% atau 1,5 kali semula",
+    "D": "Peningkatan kreatinin serum ＞1 gr/jam",
+    "E": "Peningkatan produksi urin 0,5 ml/jam dalam 3 jam"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Menurut kriteria KDIGO, Acute Kidney Injury (AKI) didefinisikan sebagai peningkatan kreatinin serum ≥0,3 mg/dL dalam 48 jam, atau ≥1,5 kali baseline dalam 7 hari, atau produksi urin <0,5 mL/kg/jam selama ≥6 jam.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#aki-definisi",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Kunci A (kenaikan kreatinin 0,3). Satuan di soal salah ('gr/jam'); seharusnya mg/dL dalam 48 jam. Opsi C menyebut 'penurunan', jadi A tetap opsi terbaik.",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Kunci A (kenaikan kreatinin 0,3). Satuan di soal salah ('gr/jam'); seharusnya mg/dL dalam 48 jam. Opsi C menyebut 'penurunan', jadi A tetap opsi terbaik."
+  },
+  {
+   "id": "ginjal-304",
+   "bab": "ginjal",
+   "nomorAsli": 304,
+   "tipe": "mcq",
+   "subtopik": "anatomi-nefron-fungsi",
+   "stem": "Laki-laki 34 tahun datang ke poli umum RSU mengeluh kalau pinggang sering pegal, kadang kencing nyeri. Jenis pemeriksaan yang dikerjakan dahulu adalah",
+   "opsi": {
+    "A": "Urinalisis",
+    "B": "Darah lengkap",
+    "C": "Pemeriksaan fungsi hati",
+    "D": "Pemeriksaan fungsi ginjal",
+    "E": "Pemeriksaan tinja"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pada keluhan nyeri pinggang dan nyeri berkemih (disuria), pemeriksaan skrining awal yang paling cepat, mudah, dan informatif adalah urinalisis.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#anatomi-nefron-fungsi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-305",
+   "bab": "ginjal",
+   "nomorAsli": 305,
+   "tipe": "mcq",
+   "subtopik": "gfr-klirens-formula",
+   "stem": "Syarat bahan yang ideal untuk merefleksikan GFR adalah sebagai berikut",
+   "opsi": {
+    "A": "Difiltrasi bebas di glomerulus,tidak diabsorbsi di tubulus dan tidak dimetabolisir di tubulus",
+    "B": "Diabsorbsi total di tubulus, tidak dimetabolisir dan disekresi di tubulus",
+    "C": "Dimetabolisir di ginjal, difiltrasi sebagian di glomerulus, direabsorbsi di tubulus",
+    "D": "Tidak disekresi di tubulus, di metabolisir di tubulus dan tidak direabsorbsi di tubulus",
+    "E": "Difiltrasi bebas di glomerulus, direabsorbsi dan disekresi di tubulus"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Bahan pengukur GFR ideal harus difiltrasi bebas oleh glomerulus, tidak direabsorbsi, tidak disekresi, dan tidak dimetabolisme oleh sel tubulus ginjal.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#gfr-klirens-formula",
+   "qc": {
+    "catatan": "pembahasan lebih cocok ke opsi E (1.0) daripada kunci A (0.6)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-306",
+   "bab": "ginjal",
+   "nomorAsli": 306,
+   "tipe": "mcq",
+   "subtopik": "aki-definisi",
+   "stem": "Definisi acute kidney injury adalah",
+   "opsi": {
+    "A": "Peningkatan kreatinin serum ≥ 50% atau 1.5 x dari baseline dalam 48 jam",
+    "B": "Penurunan Kreatinin serum &gt; 1 mg/dL dalam 48 jam",
+    "C": "Penurunan mendadak fungsi ginjal dalam 72 jam",
+    "D": "Produksi urine &gt; 0.5 ml/jam dalam waktu minimal 3 jam",
+    "E": "Peningkatan kreatinin serum ≥ 1.3 mg / dL (absolut) dalam waktu 48 jam"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Definisi AKI mencakup peningkatan kreatinin serum ≥50% (≥1,5 kali nilai baseline) atau peningkatan absolut ≥0,3 mg/dL dalam 48 jam, atau oliguria <0,5 mL/kgBB/jam selama ≥6 jam.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#aki-definisi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-307",
+   "bab": "ginjal",
+   "nomorAsli": 307,
+   "tipe": "mcq",
+   "subtopik": "anatomi-nefron-fungsi",
+   "stem": "Piuria, bakteriuria, dan torak silindris leukosit",
+   "opsi": {
+    "A": "Polycystic kidney disease",
+    "B": "Cystitis",
+    "C": "Pyelonephritis",
+    "D": "Batu ginjal",
+    "E": "Infeksi virus"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kombinasi piuria, bakteriuria, dan torak (silinder) leukosit menunjukkan infeksi telah melibatkan parenkim/tubulus ginjal, khas untuk pielonefritis.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#anatomi-nefron-fungsi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-308",
+   "bab": "ginjal",
+   "nomorAsli": 308,
+   "tipe": "mcq",
+   "subtopik": "kreatinin-metode-jaffe",
+   "stem": "Keuntungan menggunakan klirens kreatinin sebagai pengukur GFR adalah semua dibawah ini, KECUALI",
+   "opsi": {
+    "A": "Kreatinin adalah bahan endogen",
+    "B": "Difiltrasi bebas di glomeruli",
+    "C": "Kadarnya relative konstan dalam darah",
+    "D": "Kreatinin tidak direabsorbsi di tubulus",
+    "E": "Disekresi dalam tubuli"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kelemahan kreatinin sebagai pengukur GFR adalah sebagian kecil kreatinin ikut disekresikan oleh tubulus proksimal sehingga cenderung melebih-lebihkan (overestimate) nilai GFR sejati.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#kreatinin-metode-jaffe",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-309",
+   "bab": "ginjal",
+   "nomorAsli": 309,
+   "tipe": "mcq",
+   "subtopik": "cystatin-c-pemeriksaan-lain",
+   "stem": "Pernyataan yang benar tentang Cystatin-C berikut ini adalah",
+   "opsi": {
+    "A": "Cystatin-C diproduksi oleh sel berinti dalam tubuh, difiltrasi di glomerulus dan tidak dikatabolisir pada sel tubulus ginjal",
+    "B": "Cystatin-C diproduksi oleh sel berinti dalam tubuh, difiltrasi di glomerulus dan dikatabolisir pada sel tubulus ginjal",
+    "C": "Kadar Cystatin -C lebih tinggi pada pasien yg tua",
+    "D": "Cystatin-C diproduksi oleh sel berinti dalam tubuh, difiltrasi di glomerulus dan diekskresi di urine",
+    "E": "Kadar Cystatin-C lebih tinggi pada wanita dibandingkan laki-laki"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Cystatin C diproduksi secara konstan oleh seluruh sel berinti tubuh, difiltrasi bebas di glomerulus, kemudian direabsorbsi dan dikatabolisme sempurna oleh sel tubulus proksimal ginjal.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#cystatin-c-pemeriksaan-lain",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Kunci B (dikatabolisme di tubulus). Opsi C (kadar lebih tinggi pada usia tua) juga cukup benar karena cystatin C sedikit dipengaruhi usia.",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Kunci B (dikatabolisme di tubulus). Opsi C (kadar lebih tinggi pada usia tua) juga cukup benar karena cystatin C sedikit dipengaruhi usia."
+  },
+  {
+   "id": "ginjal-310",
+   "bab": "ginjal",
+   "nomorAsli": 310,
+   "tipe": "mcq",
+   "subtopik": "gfr-klirens-formula",
+   "stem": "Formula e GFR yang digunakan untuk mengukur GFR pada anak adalah",
+   "opsi": {
+    "A": "Creatinine Clearance Test",
+    "B": "CKD EPI formula",
+    "C": "MDRD formula",
+    "D": "Cockkroft –Gault formula",
+    "E": "Schwartz formula"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Formula Schwartz adalah rumus estimasi laju filtrasi glomerulus (eGFR) yang dirancang khusus untuk anak-anak berdasarkan tinggi badan dan kadar kreatinin serum.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#gfr-klirens-formula",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-311",
+   "bab": "ginjal",
+   "nomorAsli": 311,
+   "tipe": "mcq",
+   "subtopik": "aki-definisi",
+   "stem": "Definisi acute kidney injury:",
+   "opsi": {
+    "A": "Penurunan kreatinin serum ≥ 50% atau 1.5 x awal",
+    "B": "Produksi urine > 0.5 ml/jam selama 3 jam",
+    "C": "Peningkatan kreatinin serum ≥ 0.3 mg/dl (absolut)",
+    "D": "Penurunan fungsi ginjal secara mendadak dalam 72 jam",
+    "E": "Peningkatan kreatinin serum > 1mg/dl"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Salah satu kriteria diagnosis AKI menurut AKIN/KDIGO adalah peningkatan kadar kreatinin serum absolut ≥0,3 mg/dL dalam waktu 48 jam.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#aki-definisi",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-312",
+   "bab": "ginjal",
+   "nomorAsli": 312,
+   "tipe": "mcq",
+   "subtopik": "gfr-klirens-formula",
+   "stem": "Saat ini bahan eksogenous yang dipakai sebagai untuk menggambarkan laju filtrasi glomerular yang ideal adalah...",
+   "opsi": {
+    "A": "Creatinin",
+    "B": "Urea",
+    "C": "Inulin",
+    "D": "Guanidin",
+    "E": "Cystacin C"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Inulin merupakan polisakarida eksogen baku emas (gold standard) untuk mengukur GFR karena difiltrasi bebas di glomerulus tanpa direabsorbsi, disekresi, maupun dimetabolisme di tubulus.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#gfr-klirens-formula",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-313",
+   "bab": "ginjal",
+   "nomorAsli": 313,
+   "tipe": "mcq",
+   "subtopik": "kreatinin-metode-jaffe",
+   "stem": "Kesalahan (error) pada pemeriksaan kreatinin dapat disebabkan oleh hal berikut ini:",
+   "opsi": {
+    "A": "Minum adekuat",
+    "B": "Produksi urine 5 ml/menit",
+    "C": "Pengumpulan urine 24 jam",
+    "D": "Produksi urine &lt; 2 ml/menit",
+    "E": "Tidak beraktivitas saat pemeriksaan"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pada uji klirens kreatinin, produksi urin yang terlalu sedikit (<2 mL/menit) akibat kurang minum menyebabkan kesalahan pengosongan kandung kemih dan hasil klirens tidak akurat.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#kreatinin-metode-jaffe",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-314",
+   "bab": "ginjal",
+   "nomorAsli": 314,
+   "tipe": "mcq",
+   "subtopik": "cystatin-c-pemeriksaan-lain",
+   "stem": "Kelebihan Cystatin C dibandingkan kreatinin dalam mengetahui fungsi ginjal adalah... Pilih salah satu:",
+   "opsi": {
+    "A": "Difiltrasi bebas di glomerulus",
+    "B": "Sekresi di darah secara konstan",
+    "C": "Tidak dipengaruhi oleh massa otot, umur, dan ras",
+    "D": "Tidak dikatabolisme di tubulus",
+    "E": "Sedikit pengaruh umur dan ras"
+   },
+   "kunci": "C",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Keunggulan utama Cystatin C dibanding kreatinin adalah kadarnya relatif tidak dipengaruhi oleh massa otot, diet daging, usia, jenis kelamin, maupun ras.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#cystatin-c-pemeriksaan-lain",
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Kunci C ('tidak dipengaruhi massa otot, umur, ras') terlalu mutlak; opsi E ('sedikit pengaruh umur dan ras') justru lebih akurat. Keunggulan utamanya memang bebas dari massa otot.",
+    "usulan": "C atau E",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Kunci C ('tidak dipengaruhi massa otot, umur, ras') terlalu mutlak; opsi E ('sedikit pengaruh umur dan ras') justru lebih akurat. Keunggulan utamanya memang bebas dari massa otot. Usulan kunci: C atau E."
+  },
+  {
+   "id": "ginjal-315",
+   "bab": "ginjal",
+   "nomorAsli": 315,
+   "tipe": "mcq",
+   "subtopik": "gfr-klirens-formula",
+   "stem": "Untuk mendapatkan nilai luas permukaan tubuh orang dewasa pada pemeriksaan klirens kreatinin digunakan…",
+   "opsi": {
+    "A": "Metode Jaffe",
+    "B": "Metode Kinetik",
+    "C": "Metode Jaffe Kinetik",
+    "D": "Normogram DuBois",
+    "E": "Normogram Sigard Andersen"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Nomogram DuBois (berdasarkan tinggi dan berat badan) digunakan untuk menghitung luas permukaan tubuh (BSA) guna menstandarkan nilai klirens kreatinin ke 1,73 m².",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#gfr-klirens-formula",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-316",
+   "bab": "ginjal",
+   "nomorAsli": 316,
+   "tipe": "mcq",
+   "subtopik": "kreatinin-metode-jaffe",
+   "stem": "Kelemahan kreatinin jika dipakai untuk menggambarkan laju filtrasi glomerular adalah..",
+   "opsi": {
+    "A": "Difiltrasi bebas",
+    "B": "Difiltrasi sebagian",
+    "C": "Tidak direabsorbsi",
+    "D": "Sekresi sedikit di tubulus",
+    "E": "Dimetabolisme sempurna"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kelemahan kreatinin sebagai penanda GFR adalah adanya sekresi aktif dalam jumlah kecil di tubulus ginjal yang makin bermakna saat fungsi ginjal menurun.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#kreatinin-metode-jaffe",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-317",
+   "bab": "ginjal",
+   "nomorAsli": 317,
+   "tipe": "mcq",
+   "subtopik": "gfr-klirens-formula",
+   "stem": "Formula yang benar menurut Cockroft-Gault untuk estimasi GFR adalah...",
+   "opsi": {
+    "A": "x 0.85 jika wanita (140 − 𝑢𝑚𝑢𝑟 𝑡𝑎ℎ𝑢𝑛) (𝑏𝑒𝑟𝑎𝑡 𝑏𝑎𝑑𝑎𝑛 𝑘𝑔) (𝑠𝑒𝑟𝑢𝑚 𝑘𝑟𝑒𝑎𝑡𝑖𝑛𝑖𝑛) 𝑥 72",
+    "B": "x 0.85 jika pria (140 − 𝑢𝑚𝑢𝑟 𝑡𝑎ℎ𝑢𝑛) (𝑏𝑒𝑟𝑎𝑡 𝑏𝑎𝑑𝑎𝑛 𝑘𝑔) (𝑠𝑒𝑟𝑢𝑚 𝑘𝑟𝑒𝑎𝑡𝑖𝑛𝑖𝑛) 𝑥 72",
+    "C": "x 0.85 jika wanita (140 − 𝑏𝑒𝑟𝑎𝑡 𝑏𝑎𝑑𝑎𝑛 𝑘𝑔) (𝑢𝑚𝑢𝑟 𝑡𝑎ℎ𝑢𝑛) (𝑠𝑒𝑟𝑢𝑚 𝑘𝑟𝑒𝑎𝑡𝑖𝑛𝑖𝑛) 𝑥 72",
+    "D": "x 0.85 jika pria (140 − 𝑏𝑒𝑟𝑎𝑡 𝑏𝑎𝑑𝑎𝑛 𝑘𝑔) (𝑢𝑚𝑢𝑟 𝑡𝑎ℎ𝑢𝑛) (𝑠𝑒𝑟𝑢𝑚 𝑘𝑟𝑒𝑎𝑡𝑖𝑛𝑖𝑛) 𝑥 7,2",
+    "E": "x 0.85 jika wanita SOALNYA INI ADA PECAHANNYA DALAM BENTUK FOTO kkk"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Rumus Cockcroft-Gault adalah [(140 − umur dalam tahun) × berat badan (kg)] / [72 × kreatinin serum (mg/dL)], dikalikan 0,85 apabila pasien perempuan.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#gfr-klirens-formula",
+   "qc": {
+    "catatan": "opsi kembar"
+   },
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Kunci A (rumus Cockcroft-Gault, x0,85 wanita, pembagi 72). Teks soal rusak karena pecahan aslinya berupa foto; rumus hanya bisa diverifikasi lewat pembahasan.",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   },
+   "catatan": "[QC kunci] Kunci A (rumus Cockcroft-Gault, x0,85 wanita, pembagi 72). Teks soal rusak karena pecahan aslinya berupa foto; rumus hanya bisa diverifikasi lewat pembahasan."
+  },
+  {
+   "id": "ginjal-318",
+   "bab": "ginjal",
+   "nomorAsli": 318,
+   "tipe": "mcq",
+   "subtopik": "gfr-klirens-formula",
+   "stem": "Bahan ideal yang menggambarkan klirens ginjal sebagai laju filtrasi glomerular harus mempunyai sifat sebagai berikut..",
+   "opsi": {
+    "A": "Difiltrasi bebas",
+    "B": "Reabsorbsi sebagian",
+    "C": "Reabsorbsi sempurna",
+    "D": "Disekresi sedikit di tubulus",
+    "E": "Dimetabolisme sebagian kecil"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Syarat utama bahan ideal untuk mengukur GFR adalah difiltrasi bebas di glomerulus tanpa mengalami reabsorbsi, sekresi, maupun metabolisme di tubulus ginjal.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#gfr-klirens-formula",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-319",
+   "bab": "ginjal",
+   "nomorAsli": 319,
+   "tipe": "mcq",
+   "subtopik": "kreatinin-metode-jaffe",
+   "stem": "Kelemahan penggunaan metode Jaffe pada pemeriksaan kreatinin adalah...",
+   "opsi": {
+    "A": "Dipengaruhi oleh faktor puasa",
+    "B": "Sulit mendapatkan hasil yang akurat",
+    "C": "Dipengaruhi oleh noncreatinin chromogen",
+    "D": "Rentang pemeriksaan sangat besar",
+    "E": "Hasill tidak valid"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Metode Jaffe (reaksi pikrat alkalis) rentan mengalami interferensi positif oleh kromogen non-kreatinin dalam serum seperti glukosa, keton, protein, dan sefalosporin.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#kreatinin-metode-jaffe",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "ginjal-320",
+   "bab": "ginjal",
+   "nomorAsli": 320,
+   "tipe": "mcq",
+   "subtopik": "kreatinin-metode-jaffe",
+   "stem": "Keunggulan kreatinin digunakan untuk menggambarkan laju filtrasi glomerular adalah..",
+   "opsi": {
+    "A": "Dimetabolisme sempurna",
+    "B": "Sekresi sedikit di tubulus",
+    "C": "Direabsorbsi sebagian",
+    "D": "Difitrasi sebagian",
+    "E": "Diproduksi konstan selama 24 jam"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Kreatinin merupakan zat endogen yang diproduksi secara relatif konstan sepanjang 24 jam dari metabolisme kreatin otot, difiltrasi bebas di glomerulus, dan tidak direabsorbsi.",
+    "opsi": {}
+   },
+   "tautanBagian": "ginjal#kreatinin-metode-jaffe",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 21,
+  "bertanda": 3,
+  "tanpaPilihan": 0
+ }
+}

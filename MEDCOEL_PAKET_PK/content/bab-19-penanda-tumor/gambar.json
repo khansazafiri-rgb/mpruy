@@ -1,0 +1,50 @@
+{
+ "s6c": {
+  "slide": 6,
+  "clip": [
+   0.16,
+   0.03,
+   0.66,
+   0.96
+  ],
+  "alt": "Ikhtisar biomarker tumor manusia berdasarkan organ dan jaringan untuk diagnosis, prognosis, dan terapi target (Zhou et al., 2024)",
+  "caption": "Ikhtisar biomarker tumor manusia berdasarkan organ dan jaringan untuk diagnosis, prognosis, dan terapi target (Zhou et al., 2024)",
+  "lihat": "Setiap organ memiliki kombinasi penanda serum dan penanda molekuler yang khas."
+ },
+ "s32c": {
+  "slide": 32,
+  "clip": [
+   0.14,
+   0.21,
+   0.86,
+   0.85
+  ],
+  "alt": "Matriks penyebab non-ganas peningkatan AFP, β-hCG, β2-M, CA 15-3, CA 19-9, CA 125, CA 72-4, CEA, dan CgA (Trapé et al., 2024, bagian 1/4)",
+  "caption": "Matriks penyebab non-ganas peningkatan AFP, β-hCG, β2-M, CA 15-3, CA 19-9, CA 125, CA 72-4, CEA, dan CgA (Trapé et al., 2024, bagian 1/4)",
+  "lihat": "Penyakit hati, gagal ginjal, efusi, defisiensi B12, endometriosis, dan kehamilan merupakan sumber positif palsu utama."
+ },
+ "s34c": {
+  "slide": 34,
+  "clip": [
+   0.19,
+   0.21,
+   0.81,
+   0.85
+  ],
+  "alt": "Matriks penyebab non-ganas peningkatan CYFRA 21-1, HE4, HER-2, NSE, PIVKA-II, Pro-GRP, PSA, S-100, SCC, dan Tg (Trapé et al., 2024, bagian 3/4)",
+  "caption": "Matriks penyebab non-ganas peningkatan CYFRA 21-1, HE4, HER-2, NSE, PIVKA-II, Pro-GRP, PSA, S-100, SCC, dan Tg (Trapé et al., 2024, bagian 3/4)",
+  "lihat": "Gagal ginjal menaikkan tajam CYFRA 21-1, HE4, Pro-GRP, dan SCC."
+ },
+ "s55c": {
+  "slide": 55,
+  "clip": [
+   0.46,
+   0.28,
+   0.96,
+   0.82
+  ],
+  "alt": "MRI Abdomen dan MRCP Ny. I (53 th) memperlihatkan massa padat-kistik pada caput pancreas/CBD distal yang menyebabkan obstruksi bilier intra- dan ekstrahepatik serta dilatasi duktus pankreatikus",
+  "caption": "MRI Abdomen dan MRCP Ny. I (53 th) memperlihatkan massa padat-kistik pada caput pancreas/CBD distal yang menyebabkan obstruksi bilier intra- dan ekstrahepatik serta dilatasi duktus pankreatikus",
+  "lihat": "Pencitraan mengonfirmasi sumber lonjakan CA 19-9 >700.000 U/mL dan ikterus obstruktif."
+ }
+}

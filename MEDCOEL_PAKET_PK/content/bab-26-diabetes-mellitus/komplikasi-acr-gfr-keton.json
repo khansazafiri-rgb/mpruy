@@ -1,0 +1,41 @@
+{
+ "id": "komplikasi-acr-gfr-keton",
+ "judul": "Pemantauan komplikasi DM: Nefropati (ACR, eGFR) dan Ketoasidosis Diabetik (Keton)",
+ "slides": [
+  66,
+  67,
+  68,
+  69,
+  70
+ ],
+ "soal": [],
+ "pemicu": "Mengapa pemeriksaan keton urin dengan carik celup (*dipstick*) bisa tampak negatif palsu atau terlalu rendah pada pasien Ketoasidosis Diabetik (KAD)?",
+ "dariNol": "Pemantauan komplikasi kronis dan akut DM bertumpu pada tiga pemeriksaan utama (slide 66–70):",
+ "standar": "1. **Albumin-Creatinine Ratio (ACR)** (slide 66): skrining dini nefropati diabetik (baku emas urin 24 jam tak praktis; nefropati diabetik = albuminuria persisten **>300 mg/24 jam** pada 2× tes dalam 3–6 bulan). Rekomendasi: **1×/tahun** pada DM tipe 1 (durasi >5 tahun) dan semua DM tipe 2; bila **ACR > 30 mg/gCr**, pantau **2×/tahun**.\n2. **eGFR (CKD-EPI)** (slide 67–68): diperiksa bersamaan dengan ACR; bila **GFR < 60 mL/mnt/1,73 m²**, pantau **2×/tahun**. Kombinasi kategori GFR (G1–G5) dan Albuminuria (A1–A3) menentukan risiko progresi CKD.\n{{img:s68c}}\n3. **Keton Darah vs Keton Urin pada KAD** (slide 69–70):\n   - Komposisi badan keton: **78% β-hidroksibutirat**, 20% asam asetoasetat, dan 2% aseton.\n   - Pada **Ketoasidosis Diabetik (KAD)**, kadar **β-hidroksibutirat melonjak jauh di atas asam asetoasetat (rasio 6–10 : 1)** dan keton darah **> 2 mmol/L** (normal puasa **< 0,5 mmol/L**).\n   - **Jebakan klinis**: **dipstick keton urin HANYA mendeteksi asam asetoasetat dan aseton — TIDAK mendeteksi β-hidroksibutirat!** Oleh karena itu, keton darah (β-hidroksibutirat) jauh lebih akurat untuk diagnosis dan pemantauan KAD.\n",
+ "ringkas": [
+  "Skrining nefropati DM: **ACR** (>30 mg/gCr → pantau 2×/th) + **eGFR CKD-EPI** (<60 → pantau 2×/th).",
+  "Pada **KAD**, **β-hidroksibutirat** (78% badan keton) melonjak 6–10× lipat terhadap asetoasetat (keton darah **>2 mmol/L**); **dipstick urin tidak mendeteksi β-hidroksibutirat**!"
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pengukuran keton darah lebih akurat daripada dipstick keton urin pada pasien KAD?",
+   "jawab": "Karena badan keton dominan pada KAD adalah β-hidroksibutirat (78%, rasio 6–10:1 terhadap asetoasetat), sedangkan dipstick urin hanya mendeteksi asam asetoasetat dan aseton."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Badan keton dominan pada KAD yang tidak terdeteksi dipstick urin",
+   "belakang": "Asam β-hidroksibutirat (78% badan keton; kadar keton darah KAD >2 mmol/L)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "ginjal",
+  "urinalisis#protein-glukosa-keton"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

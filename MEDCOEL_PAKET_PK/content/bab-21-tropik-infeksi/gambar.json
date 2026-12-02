@@ -1,0 +1,50 @@
+{
+ "s38c": {
+  "slide": 38,
+  "clip": [
+   0.12,
+   0.19,
+   0.77,
+   0.97
+  ],
+  "alt": "Tabel waktu pengambilan darah yang tepat untuk pemeriksaan filariasis berdasarkan spesies dan periodisitas (nokturnal pukul 22.00–04.00 puncak 24.00; subperiodik nokturnal 20.00–22.00; subperiodik diurnal 14.00–18.00)",
+  "caption": "Tabel waktu pengambilan darah yang tepat untuk pemeriksaan filariasis berdasarkan spesies dan periodisitas (nokturnal pukul 22.00–04.00 puncak 24.00; subperiodik nokturnal 20.00–22.00; subperiodik diurnal 14.00–18.00)",
+  "lihat": "Pengambilan darah di luar jendela periodisitas berisiko tinggi menghasilkan negatif palsu."
+ },
+ "s39c": {
+  "slide": 39,
+  "clip": [
+   0.22,
+   0.16,
+   0.78,
+   0.82
+  ],
+  "alt": "Perbandingan morfologi mikrofilaria W. bancrofti, B. malayi, dan B. timori (pewarnaan Giemsa 40× & 100×): ujung ekor W. bancrofti bebas inti, sedangkan B. malayi memiliki 2 inti terminal pada ujung ekornya",
+  "caption": "Perbandingan morfologi mikrofilaria W. bancrofti, B. malayi, dan B. timori (pewarnaan Giemsa 40× & 100×): ujung ekor W. bancrofti bebas inti, sedangkan B. malayi memiliki 2 inti terminal pada ujung ekornya",
+  "lihat": "Ciri ujung ekor menjadi pembeda mikroskopis utama antar spesies filaria."
+ },
+ "s43c": {
+  "slide": 43,
+  "clip": [
+   0.17,
+   0.03,
+   0.86,
+   0.97
+  ],
+  "alt": "Siklus hidup Plasmodium (CDC): fase hati ekso-eritrositik, fase eritrositik darah (stadium diagnostik pada hapusan darah tepi), dan siklus sporogonik di tubuh nyamuk Anopheles",
+  "caption": "Siklus hidup Plasmodium (CDC): fase hati ekso-eritrositik, fase eritrositik darah (stadium diagnostik pada hapusan darah tepi), dan siklus sporogonik di tubuh nyamuk Anopheles",
+  "lihat": "Memahami siklus hidup membantu identifikasi stadium parasit pada hapusan darah."
+ },
+ "s50c": {
+  "slide": 50,
+  "clip": [
+   0.15,
+   0.05,
+   0.86,
+   0.94
+  ],
+  "alt": "Enam langkah pembuatan sediaan darah tetes tebal (diameter ~1 cm) dan apusan darah tipis (sudut dorong 45°) pada satu kaca objek sebelum fiksasi dan pewarnaan Giemsa",
+  "caption": "Enam langkah pembuatan sediaan darah tetes tebal (diameter ~1 cm) dan apusan darah tipis (sudut dorong 45°) pada satu kaca objek sebelum fiksasi dan pewarnaan Giemsa",
+  "lihat": "Standar baku preparasi mikroskopis malaria."
+ }
+}

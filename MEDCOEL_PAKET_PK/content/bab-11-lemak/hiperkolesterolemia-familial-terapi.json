@@ -1,0 +1,59 @@
+{
+ "id": "hiperkolesterolemia-familial-terapi",
+ "judul": "Lipoprotein(a), Hiperkolesterolemia Familial, dan Terapi Dislipidemia (Fibrat vs Statin)",
+ "slides": [
+  50,
+  51,
+  52,
+  53,
+  54,
+  55
+ ],
+ "soal": [
+  184,
+  185,
+  186,
+  188
+ ],
+ "pemicu": "Mengapa mutasi reseptor LDL di hati bisa membuat kolesterol darah melonjak hingga 750–900 mg/dL disertai xantoma di tendon Achilles, dan obat apa yang menurunkan trigliserida tinggi tetapi berisiko memicu batu empedu?",
+ "dariNol": "### 1. Lipoprotein (a) — Lp(a) (Slide 50–54)",
+ "standar": "- Diwariskan **autosomal dominan**; kadar **> 30 mg/dL → risiko PJK 2× lipat** (faktor risiko independen).\n- Struktur mirip LDL, tetapi memiliki **\"ekor\" apo(a)** yang memiliki domain *serine protease* **mirip plasminogen**. Akibatnya, Lp(a) **berkompetisi dengan plasminogen** pada reseptornya → plasmin tidak terbentuk → **menghambat fibrinolisis** → efek **TROMBOGENIK**!\n{{img:s52c}}\n### 2. Hiperkolesterolemia Familial (FH)\n- **Mekanisme & pewarisan**: penyakit genetik **autosomal dominan** akibat defek/mutasi **reseptor LDL di hati**. Karena **reseptor LDL mutan kurang mendapat asupan (ambilan) kolesterol**, partikel LDL menumpuk ekstrem di plasma.\n- **Gambaran klinis**: riwayat keluarga hiperkolesterolemia dan serangan jantung (infark miokard) usia dini, **plak/xantoma di kulit dekat tendon Achilles**, kolesterol 300–400 mg/dL pada heterozigot (Aa) hingga **750–900 mg/dL pada homozigot (AA)**.\n- **Perhitungan probabilitas genetik (soal #185)**: anak usia 4 tahun dengan kolesterol 900 mg/dL dan kedua orang tua hiperkolesterolemia (Aa × Aa) adalah **homozigot (AA)**. Bila ia kelak menikah dengan pasangan normal (**aa**), seluruh keturunannya (100%) akan bergenotipe **Aa** (hiperkolesterolemia) → probabilitas **1 banding 1**!\n### 3. Penanggulangan Dislipidemia (Slide 55)\nDimulai dari gaya hidup (diet, penurunan BB, olahraga), lalu **4 golongan obat**:\n1. **Sekuestran asam empedu** (mengikat asam empedu di usus).\n2. **Asam nikotinat (niasin)**.\n3. **Golongan Fibrat (contoh: Gemfibrozil)**: obat utama penurun **trigliserida** (mis. TG 355 mg/dL); meningkatkan ekskresi kolesterol ke empedu sehingga memiliki efek samping meningkatkan risiko **batu empedu (kolelitiasis)**.\n4. **Golongan Statin**: inhibitor enzim ***HMG-CoA reductase*** (penurun kolesterol LDL utama).\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Lp(a) > 30 mg/dL** → risiko PJK **2×**; ekor **apo(a)** mirip plasminogen → **hambat fibrinolisis (trombogenik)**.",
+  "**Hiperkolesterolemia familial** (autosomal dominan): defek **reseptor LDL di hati**, xantoma tendon Achilles, PJK dini; homozigot (AA) × normal (aa) → **1 banding 1** anak sakit.",
+  "**Gemfibrozil (fibrat)** menurunkan trigliserida (risiko batu empedu); **Statin** menghambat *HMG-CoA reductase*."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Empat soal kasus klinis** (#184, #185, #186, #188) keluar dari sini! (1) **TG tinggi (355 mg/dL)** + obat penurun TG berisiko batu empedu (#184) = **Gemfibrozil**. (2) Anak 4 th kolesterol 900 mg/dL (homozigot AA) menikah dg normal (aa) → peluang anak hiperkolesterolemia (#185) = **1 banding 1**. (3) Xantoma tendon Achilles + kolesterol 750 mg/dL (#186) → organ & reseptor rusak = **Hati – reseptor LDL**. (4) Infark miokard usia 45 th + riwayat keluarga (#188) = **Reseptor LDL mutan kurang mendapat asupan kolesterol**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa kadar Lp(a) yang tinggi bersifat trombogenik?",
+   "jawab": "Karena ekor apo(a) pada Lp(a) berstruktur mirip plasminogen sehingga secara kompetitif menduduki reseptor plasminogen dan menghambat fibrinolisis."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Organ dan reseptor yang rusak pada Hiperkolesterolemia Familial",
+   "belakang": "Hati — reseptor LDL (autosomal dominan)"
+  },
+  {
+   "depan": "Obat penurun trigliserida yang berisiko memicu batu empedu",
+   "belakang": "Gemfibrozil (golongan fibrat)"
+  }
+ ],
+ "istilah": [
+  "lp-a",
+  "hiperkolesterolemia-familial"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Rincian kasus klinis Hiperkolesterolemia Familial (#185, #186, #188) dan efek samping batu empedu Gemfibrozil (#184) berasal dari soal tabulasi/textbook, melengkapi slide 55."
+ ],
+ "visual": []
+}

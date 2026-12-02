@@ -1,0 +1,83 @@
+{
+ "id": "kreatinin-metode-jaffe",
+ "judul": "Kreatinin: keunggulan, kelemahan sekresi tubulus, metode Jaffe, dan sumber kesalahan",
+ "slides": [
+  17,
+  18,
+  33
+ ],
+ "soal": [
+  308,
+  313,
+  316,
+  319,
+  320
+ ],
+ "pemicu": "Mengapa kreatinin lebih diandalkan daripada urea untuk menilai fungsi ginjal, namun tetap memiliki dua kelemahan besar — satu di dalam tubuh (tubulus) dan satu lagi di laboratorium (metode Jaffe)?",
+ "dariNol": "**Kreatinin** adalah produk pemecahan kreatin fosfat yang **diproduksi oleh sel otot secara konstan selama 24 jam**, sebanding dengan **massa otot**, dan **hanya diekskresikan melalui urin** (slide 17). Karena produksinya stabil dan tidak dipengaruhi diet protein sebanyak urea, kreatinin menjadi penanda endogen utama untuk menilai laju filtrasi glomerulus (GFR).",
+ "standar": "- **Nilai rujukan kreatinin serum** (slide 17): **Laki-laki: 0,62–1,1 mg/dL**; **Perempuan: 0,45–0,75 mg/dL** (lebih rendah pada perempuan karena massa otot rata-rata lebih kecil).\n{{img:s33c}}\n### Keunggulan, Kelemahan Fisiologis, dan Sumber Kesalahan Pemeriksaan Kreatinin\n{{tabel:0}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Nilai rujukan kreatinin (slide 17): **L: 0,62–1,1 mg/dL**, **P: 0,45–0,75 mg/dL**.",
+  "Keunggulan kreatinin: **diproduksi konstan selama 24 jam**; kelemahan: **disekresi sedikit di tubulus**.",
+  "Kelemahan **metode Jaffe**: dipengaruhi ***non-creatinine chromogen***.",
+  "Kesalahan uji klirens kreatinin terjadi bila **produksi urin < 2 mL/menit**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Lima soal keluar langsung dari tabel di atas! (1) **Keunggulan kreatinin** = **diproduksi konstan selama 24 jam** (#320). (2) **Kelemahan kreatinin** (#316) / **keuntungan klirens kreatinin KECUALI** (#308) = **disekresi sedikit di tubulus**. (3) **Kelemahan metode Jaffe** = **dipengaruhi *non-creatinine chromogen*** (#319). (4) **Error pemeriksaan klirens kreatinin** = **produksi urin < 2 mL/menit** (#313)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Ringkasan keunggulan, kelemahan, dan error pemeriksaan kreatinin (dari soal tabulasi #308, #313, #316, #319, #320)",
+   "kolom": [
+    "Aspek",
+    "Penjelasan & Dampak Klinis"
+   ],
+   "baris": [
+    [
+     "**Keunggulan sebagai penanda GFR**",
+     "**Diproduksi konstan selama 24 jam** oleh otot, difiltrasi bebas di glomerulus, tidak direabsorpsi di tubulus"
+    ],
+    [
+     "**Kelemahan fisiologis (tubulus)**",
+     "Sebagian kecil kreatinin **disekresikan secara aktif di tubulus proksimal** → klirens kreatinin sedikit melebihi (*overestimate*) GFR sejati, makin mencolok pada gagal ginjal lanjut"
+    ],
+    [
+     "**Kelemahan metode Jaffe** (reaksi pikrat alkalis)",
+     "**Dipengaruhi oleh *non-creatinine chromogen*** dalam serum (glukosa, keton, asam askorbat, protein, sefalosporin) sehingga hasil kreatinin tampak lebih tinggi palsu"
+    ],
+    [
+     "**Kesalahan (*error*) uji klirens kreatinin**",
+     "**Produksi urin < 2 mL/menit** (kurang hidrasi/penampungan urin 24 jam tidak lengkap) menyebabkan perhitungan klirens tidak akurat"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa metode Jaffe bisa memberikan hasil kreatinin lebih tinggi palsu pada pasien ketoasidosis diabetik?",
+   "jawab": "Karena keton dan glukosa bertindak sebagai *non-creatinine chromogen* yang ikut bereaksi dengan pikrat alkalis pada metode Jaffe."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Keunggulan vs kelemahan kreatinin sebagai penanda GFR",
+   "belakang": "Keunggulan: diproduksi konstan 24 jam; Kelemahan: sedikit disekresikan di tubulus"
+  },
+  {
+   "depan": "Kelemahan metode Jaffe",
+   "belakang": "Dipengaruhi oleh non-creatinine chromogen"
+  }
+ ],
+ "istilah": [
+  "metode-jaffe"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Rincian kelemahan sekresi tubulus (#308, #316), metode Jaffe (#319), error produksi urin <2 mL/menit (#313), dan keunggulan produksi konstan 24 jam (#320) berasal dari soal tabulasi/textbook, melengkapi slide 17. Gambar penyebab perubahan kreatinin (hal. 33) berasal dari lampiran `.ppt` lama (`⚠️ dibaca dari gambar`)."
+ ],
+ "visual": []
+}

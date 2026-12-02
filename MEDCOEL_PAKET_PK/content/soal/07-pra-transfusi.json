@@ -1,0 +1,279 @@
+{
+ "bab": "pra-transfusi",
+ "judul": "Pemeriksaan Lab. Pra Transfusi",
+ "jumlah": 9,
+ "soal": [
+  {
+   "id": "pra-transfusi-125",
+   "bab": "pra-transfusi",
+   "nomorAsli": 125,
+   "tipe": "mcq",
+   "subtopik": "uji-pratransfusi-imltd",
+   "stem": "Tidak diperlukan pada pratransfusi darah:",
+   "opsi": {
+    "A": "Review riwayat transfuse darah sebelumnya",
+    "B": "Identifikasi dan reidentifikasi pasien",
+    "C": "Uji crossmatch",
+    "D": "Screening unexpected antibody",
+    "E": "Jumlah darah yang pernah ditransfusikan (sudah ada standartnya)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pemeriksaan pratransfusi wajib meliputi identifikasi pasien, peninjauan riwayat transfusi/alergi sebelumnya, skrining antibodi tak terduga, dan uji crossmatch, bukan menghitung jumlah total darah yang pernah ditransfusikan.",
+    "opsi": {}
+   },
+   "tautanBagian": "pra-transfusi#uji-pratransfusi-imltd",
+   "qc": {
+    "catatan": "pembahasan lebih cocok ke opsi C (1.0) daripada kunci E (0.7)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "pra-transfusi-126",
+   "bab": "pra-transfusi",
+   "nomorAsli": 126,
+   "tipe": "mcq",
+   "subtopik": "uji-pratransfusi-imltd",
+   "stem": "Crossmatch mayor menggunakan",
+   "opsi": {
+    "A": "Serum resipien + eritrosit donor",
+    "B": "Serum resipien + serum donor",
+    "C": "Eritrosit resipien + eritrosit donor",
+    "D": "Serum donor + eritrosit resipien",
+    "E": "Serum donor + eritrosit donor"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Crossmatch mayor mencampurkan serum/plasma resipien dengan suspensi eritrosit donor untuk memastikan tidak ada antibodi resipien yang menghancurkan darah donor.",
+    "opsi": {}
+   },
+   "tautanBagian": "pra-transfusi#uji-pratransfusi-imltd",
+   "qc": {
+    "catatan": "pembahasan lebih cocok ke opsi C (1.0) daripada kunci A (0.8)"
+   },
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "pra-transfusi-127",
+   "bab": "pra-transfusi",
+   "nomorAsli": 127,
+   "tipe": "mcq",
+   "subtopik": "uji-pratransfusi-imltd",
+   "stem": "Screening antibodi digunakan untuk",
+   "opsi": {
+    "A": "Mendeteksi antibodi selain ABO",
+    "B": "Analisis rhesus",
+    "C": "Mengetahui reaksi antigen – antibodi",
+    "D": "Mengetahui golongan darah ABO",
+    "E": "Membedakan Rh+ dan Rh-"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Skrining antibodi (antibody screening) bertujuan mendeteksi keberadaan antibodi ireguler/tak terduga (unexpected antibodies) di luar sistem ABO pada serum resipien.",
+    "opsi": {}
+   },
+   "tautanBagian": "pra-transfusi#uji-pratransfusi-imltd",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "pra-transfusi-128",
+   "bab": "pra-transfusi",
+   "nomorAsli": 128,
+   "tipe": "mcq",
+   "subtopik": "uji-pratransfusi-imltd",
+   "stem": "Data resipien setidaknya ada?",
+   "opsi": {
+    "A": "Nama orangtua + no. Rekam medis",
+    "B": "Nama resipien + no. Rekam medis",
+    "C": "Nama phlebotomist + no. Rekam medis",
+    "D": "Nama donor + no. Rekam medis",
+    "E": "Nama donor + no. SID"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Identifikasi minimal wajib pada sampel dan formulir pratransfusi adalah dua identitas unik resipien, yaitu nama lengkap resipien dan nomor rekam medis.",
+    "opsi": {}
+   },
+   "tautanBagian": "pra-transfusi#uji-pratransfusi-imltd",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "pra-transfusi-129",
+   "bab": "pra-transfusi",
+   "nomorAsli": 129,
+   "tipe": "mcq",
+   "subtopik": "tujuan-risiko-volume",
+   "stem": "Jika seorang pasien mendapat transfusi dalam jumlah banyak dan volume besar, maka reaksi transfusi yang dapat terjadi adalah",
+   "opsi": {
+    "A": "Alergi",
+    "B": "Oversirkulasi",
+    "C": "Hemolysis",
+    "D": "Demam",
+    "E": "Sepsis"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Pemberian transfusi darah dalam volume besar dan cepat berisiko menyebabkan kelebihan beban cairan intravaskular atau oversirkulasi (TACO / Transfusion-Associated Circulatory Overload).",
+    "opsi": {}
+   },
+   "tautanBagian": "pra-transfusi#tujuan-risiko-volume",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "pra-transfusi-130",
+   "bab": "pra-transfusi",
+   "nomorAsli": 130,
+   "tipe": "1234",
+   "subtopik": "uji-pratransfusi-imltd",
+   "stem": "Penyakit ditularkan melalui transfusi darah:\n1) Virus Hepatitis B\n2) HIV\n3) Virus Hepatitis C\n4) Treponema pallidum",
+   "opsi": {
+    "A": "1, 2, dan 3 benar",
+    "B": "1 dan 3 benar",
+    "C": "2 dan 4 benar",
+    "D": "Hanya 4 yang benar",
+    "E": "Semua benar (1, 2, 3, dan 4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Empat infeksi menular lewat transfusi darah (IMLTD) yang wajib diskrining pada darah donor adalah Hepatitis B (1), HIV (2), Hepatitis C (3), dan sifilis/Treponema pallidum (4).",
+    "opsi": {}
+   },
+   "tautanBagian": "pra-transfusi#uji-pratransfusi-imltd",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "pra-transfusi-131",
+   "bab": "pra-transfusi",
+   "nomorAsli": 131,
+   "tipe": "mcq",
+   "subtopik": "uji-pratransfusi-imltd",
+   "stem": "Tujuan melakukan tes pratransfusi adalah",
+   "opsi": {
+    "A": "Melakukan cross match minor pada resipien",
+    "B": "Memenentukan golongan darah resipien",
+    "C": "Mendeteksi unexpected antibody pada donor",
+    "D": "Memilih komponen darah yang cocok",
+    "E": "Menjamin cross match positif pada donor"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Tujuan utama uji pratransfusi adalah memastikan pemilihan komponen darah donor yang kompatibel dan aman sehingga eritrosit donor dapat bertahan optimal pada resipien.",
+    "opsi": {}
+   },
+   "tautanBagian": "pra-transfusi#uji-pratransfusi-imltd",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "pra-transfusi-132",
+   "bab": "pra-transfusi",
+   "nomorAsli": 132,
+   "tipe": "mcq",
+   "subtopik": "uji-pratransfusi-imltd",
+   "stem": "Uji laboratorium pra-transfusi darah pada resipien terdiri dari 5 elemen. Elemen di bawah ini yang tidak termasuk dalam uji pra-transfusi adalah:",
+   "opsi": {
+    "A": "Skrining antibody",
+    "B": "Tes golongan darah Rhesus",
+    "C": "Skrinning HBsAg, HIV",
+    "D": "Tes golongan darah ABO",
+    "E": "Cross match"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Skrining infeksi menular (HBsAg, HIV, HCV, sifilis) dilakukan pada darah donor saat seleksi di UTD, bukan merupakan elemen uji kompatibilitas pratransfusi pada sampel resipien.",
+    "opsi": {}
+   },
+   "tautanBagian": "pra-transfusi#uji-pratransfusi-imltd",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  },
+  {
+   "id": "pra-transfusi-133",
+   "bab": "pra-transfusi",
+   "nomorAsli": 133,
+   "tipe": "mcq",
+   "subtopik": "uji-pratransfusi-imltd",
+   "stem": "Pada saat dilakukan pemeriksaan laboratorium pratransfusi, terdapat keterangan terdapat diskripansi pemeriksaan golongan darah A dari resipien. Yang dimaksud diskrepansi pada kasus ini adalah :",
+   "opsi": {
+    "A": "Resipien secara Reverse grouping gol A dan Donor secara Forward grouping gol A",
+    "B": "Resipien secara Forward grouping gol A dan Resipien secara Reverse grouping gol B",
+    "C": "Resipien secara Forward grouping gol A dan Resipien secara Reverse grouping gol A",
+    "D": "Resipien secara Forward grouping gol A dan Donor secara Forward grouping gol B",
+    "E": "Resipien secara Reverse grouping gol A dan Donor secara Reverse grouping gol B"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Diskrepansi golongan darah ABO terjadi bila hasil forward grouping (deteksi antigen) dan reverse grouping (deteksi antibodi) pada individu resipien yang sama tidak saling sesuai.",
+    "opsi": {}
+   },
+   "tautanBagian": "pra-transfusi#uji-pratransfusi-imltd",
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-01"
+   }
+  }
+ ],
+ "qcRingkas": {
+  "jumlah": 9,
+  "bertanda": 2,
+  "tanpaPilihan": 0
+ }
+}

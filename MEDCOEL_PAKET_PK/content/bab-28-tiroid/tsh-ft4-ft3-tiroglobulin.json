@@ -1,0 +1,51 @@
+{
+ "id": "tsh-ft4-ft3-tiroglobulin",
+ "judul": "TSH, fT4/fT3, dan Tiroglobulin sebagai penanda relaps kanker tiroid",
+ "slides": [
+  20,
+  21,
+  22,
+  23,
+  25,
+  26,
+  27,
+  28
+ ],
+ "soal": [
+  379,
+  381,
+  384
+ ],
+ "pemicu": "Mengapa TSH dan fT4 menjadi panel utama penentuan kelainan fungsi tiroid, mengapa fT4 lebih presisi dibanding fT3, dan apa peran Tiroglobulin pascatiroidektomi kanker tiroid?",
+ "dariNol": "### 1. Thyroid Stimulating Hormone / TSH (Slide 20–23, 25)",
+ "standar": "- Glikoprotein dimerik: rantai α (92 AA, sama dengan hCG, FSH, LH) + **rantai β unik (118 AA)**. Sekresi sirkadian: terendah sore hari, puncak tengah malam–04.00 pagi.\n- **Rujukan**: **0,35–5,0 mIU/L** (metode generasi ke-3/4 mendeteksi hingga < 0,01 mIU/L).\n- **Skrining lini pertama paling sensitif & spesifik**: TSH berubah lebih awal sebelum hormon tiroid bebas menyimpang. Untuk menentukan status & jenis kelainan fungsi tiroid, pemeriksaan baku dilakukan dengan kombinasi **TSH dan fT4** (#384).\n- **Catatan klinis**: respons TSH **tertinggal (*lag*)** saat awal terapi hipo/hipertiroid → pantau **fT4/fT3** untuk penyesuaian dosis awal. Hipertiroidisme nyata (*overt*) biasanya memiliki **TSH < 0,1 µIU/mL**; bila TSH rendah dengan fT4/fT3 normal, ulangi 4–6 minggu sebelum memastikan hipertiroidisme subklinis.\n### 2. Free T4 (fT4) & Free T3 (fT3) (Slide 26–27)\n- fT4 beredar 2–3× lebih tinggi dari fT3 dan **presisi *assay* fT4 lebih baik** daripada fT3. Pengukuran fT4/fT3 jauh lebih direkomendasikan daripada total T4/T3 karena tidak terpengaruh fluktuasi TBG.\n{{img:s27c}}\n### 3. Tiroglobulin / Tg (Slide 16, 28)\n- Glikoprotein homodimerik **660 kDa** yang **hanya diproduksi sel folikuler tiroid**.\n- Merupakan **penanda tumor kunci untuk mendeteksi relaps (kekambuhan) atau sisa jaringan *Differentiated Thyroid Cancer* (DTC)** setelah tiroidektomi total dan ablasi radioiodin (#379, #381).\n- **Peringatan wajib**: keberadaan **Tg-Ab tinggi menyebabkan kadar serum Tg rendah palsu** → serum **Tg selalu harus diukur bersamaan dengan Tg-Ab** saat pemantauan.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Panel utama fungsi tiroid = **TSH + fT4** (TSH rujukan 0,35–5,0 mIU/L); penanda **relaps kanker tiroid** = **Tiroglobulin** (wajib diukur bersama **Tg-Ab** agar tidak rendah palsu)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Tiga soal dari bagian ini: (1) **Pemeriksaan untuk menentukan kelainan fungsi tiroid** (#384) = **TSH dan fT4 (D)**. (2) **Kekambuhan / relaps kanker tiroid pascaterapi diketahui dengan pemeriksaan** (#379, #381) = **Tiroglobulin (D)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pemeriksaan Tiroglobulin pascatiroidektomi kanker tiroid selalu harus didampingi pemeriksaan Tg-Ab?",
+   "jawab": "Karena kadar Tg-Ab yang meningkat dapat menginterferensi assay sehingga menyebabkan hasil serum Tiroglobulin tampak rendah palsu dan menutupi adanya kekambuhan tumor."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Penanda laboratorium utama untuk deteksi kekambuhan (relaps) kanker tiroid",
+   "belakang": "Tiroglobulin (Tg), selalu diukur bersama anti-tiroglobulin (Tg-Ab)"
+  }
+ ],
+ "istilah": [
+  "tiroglobulin"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

@@ -1,0 +1,81 @@
+{
+ "id": "analisis-css-pungsi-sah",
+ "judul": "Analisis Cairan Serebrospinal (CSS): indikasi, pungsi lumbal, dan SAH vs pungsi traumatik",
+ "slides": [
+  15,
+  38,
+  39,
+  40
+ ],
+ "soal": [
+  339,
+  343,
+  345,
+  346
+ ],
+ "pemicu": "Pada celah vertebra mana pungsi lumbal dilakukan agar aman dari medula spinalis, dan bagaimana membedakan CSS berdarah akibat perdarahan subaraknoid dari pungsi traumatik?",
+ "dariNol": "**Cairan serebrospinal (CSS)** dibentuk oleh **pleksus koroideus** melalui ultrafiltrasi dan transpor aktif (slide 15).",
+ "standar": "- **Indikasi pemeriksaan CSS**: kecurigaan **meningitis / infeksi SSP**, **perdarahan subaraknoid (SAH) / CVA**, **infiltrasi SSP pada leukemia**, serta **tumor SSP**.\n- **Lokasi pungsi lumbal & pembagian tabung (slide 38)**: jarum dimasukkan pada sela vertebra lumbal **L3–L4 atau L4–L5** (di bawah ujung konus medularis — **BUKAN pada vertebra torakalis VT 1–2**!). Total 8–40 mL ditampung dalam **3–4 tabung steril tanpa antikoagulan secara berurutan**:\n  1. **Tabung 1**: Kimia dan serologi (supernatan setelah sentrifugasi).\n  2. **Tabung 2**: Mikrobiologi (pewarnaan Gram, kultur, BTA, tinta India).\n  3. **Tabung 3**: **Hitung sel** (paling sedikit kontaminasi darah!).\n  4. **Tabung 4**: Sitomorfologi (opsional sesuai indikasi).\n{{img:s40c}}\n{{tabel:0}}\n- **Koreksi pungsi traumatik** (slide 40): kurangi **1 leukosit per 500–1.000 eritrosit** dan kurangi **1 mg/dL protein per 1.000 eritrosit/µL**.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Indikasi CSS**: meningitis, SAH/CVA, infiltrasi leukemia SSP, tumor SSP (**semua benar**).",
+  "Pungsi lumbal dilakukan di **L3–L4 / L4–L5** (**BUKAN VT 1,2**), ditampung berurutan di **3–4 tabung** (Tabung 1 kimia, 2 mikrobiologi, 3 hitung sel, 4 sitomorfologi).",
+  "**SAH** = RBC konstan tabung 1→3, **xantokromia (+)**, tidak membeku; **Pungsi traumatik** = RBC turun >50%, xantokromia (−), dapat membeku."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Empat soal tabulasi** (#339, #343, #345, #346): (1) **Dua soal identik (#339, #345)**: *\"Hal berikut benar tentang analisis CSS, KECUALI...\"* → **Pengambilan sampel melalui VT 1,2** (seharusnya lumbal **L3–L4 atau L4–L5**!). (2) **Dua soal identik (#343, #346)**: *\"Pemeriksaan CSS dilakukan atas indikasi...\"* → **Semua benar** (meningitis, perdarahan/CVA, leukemia SSP, tumor SSP)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbedaan Perdarahan Subaraknoid (SAH) vs Pungsi Traumatik (slide 39–40)",
+   "kolom": [
+    "Parameter",
+    "Perdarahan Subaraknoid (SAH)",
+    "Pungsi Traumatik"
+   ],
+   "baris": [
+    [
+     "**Jumlah eritrosit tabung 1 → 3**",
+     "**Relatif konstan**",
+     "**Turun > 50%** (makin jernih)"
+    ],
+    [
+     "**Xantokromia** (supernatan kuning setelah sentrifugasi)",
+     "**Positif (+)** (produk degradasi eritrosit/bilirubin)",
+     "**Negatif (−)**"
+    ],
+    [
+     "Spektrofotometri",
+     "**Puncak bilirubin**",
+     "Oksihemoglobin saja"
+    ],
+    [
+     "**Bekuan darah**",
+     "**Tidak ada**",
+     "**Dapat membeku**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa hitung sel CSS dikerjakan pada Tabung 3, bukan Tabung 1?",
+   "jawab": "Karena Tabung 3 memiliki risiko kontaminasi darah akibat trauma jarum pungsi paling minimal sehingga hitung leukosit dan eritrositnya paling akurat."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Lokasi pungsi lumbal yang benar & urutan 3 tabung CSS",
+   "belakang": "Lokasi: L3–L4 / L4–L5 (BUKAN VT 1,2). Tabung 1 kimia, 2 mikrobiologi, 3 hitung sel"
+  }
+ ],
+ "istilah": [
+  "xantokromia"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

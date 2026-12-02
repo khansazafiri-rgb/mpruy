@@ -1,0 +1,59 @@
+{
+ "id": "others-sifilis-vzv-hbv-b19",
+ "judul": "Kelompok Others: Sifilis, Varicella-Zoster, Hepatitis B, HIV, dan Parvovirus B19",
+ "slides": [
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  27,
+  28,
+  30
+ ],
+ "soal": [
+  239,
+  243
+ ],
+ "pemicu": "Apa beda manifestasi dini vs lanjut sifilis kongenital, bahan apa yang dideteksi oleh RPR/VDRL, serta apa ciri utama infeksi kongenital VZV, HBV, HIV, dan Parvovirus B19?",
+ "dariNol": "Kategori ***Others*** pada TORCH mencakup infeksi menular seksual dan virus penting lain yang mengancam janin (slide 6–16, 27–28, 30):",
+ "standar": "### 1. Sifilis (*Treponema pallidum*, Slide 6–9, 27)\n- Spiroketa Gram negatif dengan potensi transmisi vertikal hingga 100% (terutama dari ibu stadium primer/sekunder). Sifilis kongenital terbagi menjadi:\n  - **Dini (< 2 tahun)**: sekret hidung berdarah (*sniffles*), hepatosplenomegali, ikterus, anemia hemolitik, trombositopenia, osteokondritis/periostitis, *Parrot's pseudoparalysis*, ruam mukokutan, sindrom nefrotik.\n  - **Lanjut (> 2 tahun)**: ***Hutchinson teeth*** (gigi seri bertakik sentral, #239), ***mulberry molars***, perforasi palatum durum, tuli saraf VIII, keratitis interstisial, dan ***saber shins***.\n- **Diagnosis**: mikroskop lapangan gelap / imunofluoresens langsung dari lesi/plasenta; **uji non-treponemal skrining (VDRL, RPR)** yang mendeteksi antibodi non-spesifik **reagin** (antikardiolipin akibat kerusakan jaringan, #243); serta **uji treponemal konfirmasi (FTA-ABS, MHA-TP, TPHA/TP-PA)**, EIA, dan PCR.\n### 2. Varicella-Zoster Virus / VZV (Slide 10–12)\n- Anggota famili *Herpesviridae*, inkubasi 14–16 hari, laten di ganglia sensorik torakal (reaktivasi = *shingles*). Infeksi pada 20 minggu pertama kehamilan menyebabkan embriopati VZV pada 2% janin (hipoplasia ekstremitas, parut kulit dermatomal, mikrosefali, **katarak**, korioretinitis). Diagnosis: **PCR DNA virus** & IgM/IgG VZV darah tali pusat; terapi: **asiklovir + VZIG 125 IU**.\n### 3. Hepatitis B (HBV) & HIV (Slide 13–14, 28, 30)\n- **HBV** (*hepadnavirus* DNA, non-sitopatik — kerusakan hepatosit oleh sel T sitotoksik): menular terutama saat persalinan; makin muda usia gestasi makin tinggi risiko kronis/sirosis/HCC. Skrining ibu = **HBsAg**; bila ibu HBsAg (+), **bayi wajib mendapat vaksin HB + HBIg dalam 12 jam pascalahir**.\n- **HIV**: skrining Rapid Test ICT atau **ELISA generasi ke-4 (combo Ag–Ab)**; bila reaktif → konfirmasi & terapi ARV segera guna menekan transmisi vertikal hingga **< 1%**.\n### 4. Parvovirus B19 (Slide 15–16)\n- Virus DNA untai tunggal penyebab *Erythema infectiosum* (*slapped cheek disease*). Pada janin, virus menghentikan produksi eritrosit → anemia berat → ***non-immune hydrops fetalis*** (edema masif, efusi pleura/perikard/peritoneum) hingga henti jantung. Diagnosis: ELISA/RIA (cairan amnion/darah janin) & USG; terapi suportif/IVIG.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Sifilis kongenital lanjut**: ***Hutchinson teeth***, *mulberry molars*, tuli saraf VIII, keratitis interstisial, *saber shins*; **RPR/VDRL** mendeteksi **reagin** (konfirmasi: TPHA/FTA-ABS).",
+  "**Parvovirus B19** → anemia janin & ***non-immune hydrops fetalis***; ibu **HBsAg (+)** → bayi wajib **vaksin HB + HBIg ≤ 12 jam**; **HIV** → ARV tekan transmisi <1%."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Dua soal dari bagian ini: (1) ***Hutchinson teeth*** merupakan gambaran klinis infeksi (#239) = **Syphilis (B)** (sifilis kongenital lanjut). (2) **Bahan yang dideteksi oleh RPR dan VDRL** (#243) = **Reagin (A)** (antibodi non-spesifik antikardiolipin)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa bayi yang lahir dari ibu dengan HBsAg positif harus segera diberi vaksin Hepatitis B sekaligus HBIg dalam 12 jam pertama?",
+   "jawab": "Untuk memberikan proteksi pasif segera (HBIg) sekaligus imunitas aktif (vaksin HB) guna mencegah infeksi perinatal yang berisiko sangat tinggi menjadi hepatitis B kronis."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Bahan yang dideteksi uji RPR & VDRL vs tanda gigi khas sifilis kongenital",
+   "belakang": "RPR/VDRL mendeteksi Reagin; tanda gigi khas = Hutchinson teeth (dan mulberry molars)"
+  }
+ ],
+ "istilah": [
+  "reagin"
+ ],
+ "tautan": [
+  "penyakit-kelamin"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

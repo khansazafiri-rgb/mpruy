@@ -1,0 +1,44 @@
+{
+ "id": "tujuan-risiko-volume",
+ "judul": "Tujuan pemberian transfusi (replacement vs therapeutic) dan risiko oversirkulasi",
+ "slides": [
+  5
+ ],
+ "soal": [
+  129
+ ],
+ "pemicu": "Apa perbedaan tujuan transfusi replacement dan therapeutic, komponen apa yang dipilih untuk masing-masing indikasi, serta reaksi apa yang mengancam bila transfusi diberikan dalam volume besar?",
+ "dariNol": "Pemberian transfusi darah memiliki dua kelompok tujuan utama (slide 5): **Replacement** (penggantian) dan **Therapeutic** (terapeutik):",
+ "standar": "1. **Mengembalikan volume intravaskular** → ***Whole Blood* atau Albumin**.\n2. **Memulihkan kapasitas angkut oksigen (*oxygen carrying capacity*)** → **PRC**.\n3. **Menggantikan faktor pembekuan darah** → FFP / kriopresipitat / konsentrat faktor koagulasi.\n### Risiko Transfusi Volume Besar: Oversirkulasi / TACO (#129)\nTransfusi tidak 100% bebas risiko. Bila pasien menerima transfusi darah dalam **jumlah banyak dan volume besar** (terutama terlalu cepat atau pada pasien usia lanjut/gagal jantung), cairan intravaskular dapat melebihi kapasitas sirkulasi dan menimbulkan **oversirkulasi** (*Transfusion-Associated Circulatory Overload* / **TACO**). Pembahasan lengkap reaksi transfusi lainnya terdapat pada bab Penyulit Transfusi.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Tujuan transfusi: pulihkan **volume intravaskular** (WB/albumin), **kapasitas O₂** (PRC), dan **faktor pembekuan**; volume besar berisiko **oversirkulasi (TACO)**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #129** (pasien mendapat transfusi dalam jumlah banyak dan volume besar → reaksi transfusi yang dapat terjadi): jawab **Oversirkulasi (B)** (TACO), bukan alergi, hemolisis, demam, atau sepsis."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Komponen darah apa yang dipilih bila tujuan transfusi hanya memulihkan kapasitas angkut oksigen tanpa menambah beban volume berlebih?",
+   "jawab": "Packed Red Blood Cell (PRC), karena sebagian besar plasmanya telah dibuang sehingga risiko oversirkulasi lebih rendah dibanding Whole Blood."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Reaksi transfusi akibat pemberian darah dalam jumlah banyak dan volume besar",
+   "belakang": "Oversirkulasi / TACO (Transfusion-Associated Circulatory Overload)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "penyulit-transfusi"
+ ],
+ "perluDicek": [
+  "⚠️ Detail komplikasi oversirkulasi/TACO akibat transfusi volume besar (#129) merupakan materi lintas bab (dibahas di bab Penyulit Transfusi), melengkapi slide 5 & 7."
+ ],
+ "visual": []
+}

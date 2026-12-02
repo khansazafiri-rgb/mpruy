@@ -1,0 +1,38 @@
+{
+ "s11c": {
+  "slide": 11,
+  "clip": [
+   0.06,
+   0.1,
+   0.81,
+   0.98
+  ],
+  "alt": "Mekanisme hipersensitivitas Tipe I: fase sensitisasi (alergen → DC/Th2 → produksi IgE menempel pada FcεRI sel mast/basofil) dan fase efektor (paparan ulang → degranulasi mediator & inflamasi fase lambat eosinofil)",
+  "caption": "Mekanisme hipersensitivitas Tipe I: fase sensitisasi (alergen → DC/Th2 → produksi IgE menempel pada FcεRI sel mast/basofil) dan fase efektor (paparan ulang → degranulasi mediator & inflamasi fase lambat eosinofil)",
+  "lihat": "Menjadi dasar uji in vivo (SPT) maupun in vitro (sIgE, BAT, triptase)."
+ },
+ "s24c": {
+  "slide": 24,
+  "clip": [
+   0.02,
+   0.18,
+   0.98,
+   0.92
+  ],
+  "alt": "Tiga pola hasil uji MAST/immunoblot dengan anti-CCD absorbent: (1) epitop peptida sejati (CCD −, alergi mungkin), (2) hanya anti-CCD (hilang setelah absorbent → alergi tidak mungkin), (3) keduanya (pita bertahan → alergi mungkin)",
+  "caption": "Tiga pola hasil uji MAST/immunoblot dengan anti-CCD absorbent: (1) epitop peptida sejati (CCD −, alergi mungkin), (2) hanya anti-CCD (hilang setelah absorbent → alergi tidak mungkin), (3) keduanya (pita bertahan → alergi mungkin)",
+  "lihat": "Mencegah pantang makanan/alergen yang tidak perlu pada pasien."
+ },
+ "s29c": {
+  "slide": 29,
+  "clip": [
+   0.4,
+   0.03,
+   0.97,
+   0.96
+  ],
+  "alt": "Algoritma diagnostik alergi berbasis molekuler (Huang et al., 2026): mengintegrasikan riwayat klinis, SPT/ekstrak, dan CRD singleplex/multiplex untuk membedakan mono-/oligosensitisasi (kandidat AIT) dari polisensitisasi",
+  "caption": "Algoritma diagnostik alergi berbasis molekuler (Huang et al., 2026): mengintegrasikan riwayat klinis, SPT/ekstrak, dan CRD singleplex/multiplex untuk membedakan mono-/oligosensitisasi (kandidat AIT) dari polisensitisasi",
+  "lihat": "Pemilihan AIT yang presisi menurunkan biaya pengobatan jangka panjang."
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "id": "analisis-asites-saag-pbs",
+ "judul": "Analisis cairan asites: SAAG, Peritonitis Bakterial Spontan (PBS), dan kriteria Runyon",
+ "slides": [
+  13,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26
+ ],
+ "soal": [],
+ "pemicu": "Mengapa SAAG jauh lebih akurat (97%) dibandingkan kadar protein total (55%) untuk menentukan penyebab asites, dan berapa ambang hitung PMN untuk mendiagnosis PBS?",
+ "dariNol": "Hingga **≤85%** kasus asites disebabkan oleh **sirosis**, ±10% oleh keganasan, dan 10–30% pasien sirosis rawat inap mengalami **Peritonitis Bakterial Spontan (PBS)** (slide 13). Parasentesis diindikasikan pada asites onset baru, rawat inap karena asites, perburukan klinis tanpa sebab jelas, dan sebelum tindakan terapeutik (slide 18).",
+ "standar": "{{img:s19c}}\n### SAAG (*Serum-Ascites Albumin Gradient*) (Slide 20–22)\n**SAAG = Albumin serum − Albumin asites** (diambil pada hari yang sama; mengidentifikasi mekanisme asites dengan benar pada **97%** kasus, jauh di atas protein total yang hanya 55%):\n{{tabel:0}}\n- **Keterbatasan SAAG** (slide 22): albumin serum <1,5 g/dL atau globulin serum >5 g/dL membuat SAAG rendah palsu; cairan lipemik/kilus membuat albumin BCG tinggi palsu; hindari sampel tidak bersamaan.\n### Peritonitis Bakterial Spontan (PBS) & Pemeriksaan Terarah Asites (Slide 23–26)\n- **Ambang diagnosis PBS**: **PMN ≥ 250 /µL** tanpa sumber infeksi intra-abdomen (bila RBC >10.000/µL, koreksi dengan **mengurangi 1 PMN per 250 eritrosit**; kultur negatif hingga 60% sehingga **terapi antibiotik tidak menunggu hasil kultur**; inokulasi ±10 mL ke botol kultur darah di samping pasien; strip leukosit esterase tidak dianjurkan).\n- **Kriteria Runyon — curiga Peritonitis Bakterial Sekunder** (polimikroba) bila memenuhi **≥ 2 dari 3**: (1) Protein total **> 1 g/dL**, (2) Glukosa **< 50 mg/dL**, (3) **LDH > batas atas normal serum**.\n- **Tes terarah asites** (slide 25–26): **ADA ≥ 40 U/L** (peritonitis TB, Se 100%, Sp 97%); **Amilase ≥ 2.000 U/L** atau >3× serum (asites pankreas/perforasi); **TG > 1,2 mmol/L** (kilus); **Kolesterol > 1,2 mmol/L** (asites ganas); **Kreatinin cairan:serum > 1** (ruptur buli); **Bilirubin cairan > serum** (kebocoran bilier); **Sitologi** baku emas keganasan (Sp 100%); kalprotektin POC ≥510 ng/mL & PCR TB.\n{{img:s26c}}\n{{viz:tex-saag}}\n",
+ "ringkas": [
+  "**SAAG = Albumin serum − Albumin asites**: **≥1,1 g/dL** = hipertensi portal (sirosis, jantung, Budd-Chiari); **<1,1 g/dL** = non-portal (TB, karsinomatosis, nefrotik, pankreas).",
+  "**PBS**: **PMN ≥ 250 /µL** (koreksi −1 PMN per 250 RBC bila RBC >10.000/µL; terapi tidak menunggu kultur).",
+  "**Kriteria Runyon** (curiga peritonitis sekunder, ≥2 dari 3): protein >1 g/dL, glukosa <50 mg/dL, LDH > BAN serum."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [
+  {
+   "judul": "Kombinasi SAAG dan Protein Total Asites (slide 20–21)",
+   "kolom": [
+    "SAAG",
+    "Protein Total Asites < 2,5 g/dL",
+    "Protein Total Asites ≥ 2,5 g/dL"
+   ],
+   "baris": [
+    [
+     "**SAAG ≥ 1,1 g/dL (Hipertensi Portal)**",
+     "**Sirosis (± PBS)**",
+     "**Asites jantung**, **Budd–Chiari**, HSOS, metastasis hati masif"
+    ],
+    [
+     "**SAAG < 1,1 g/dL (Tekanan Portal Normal)**",
+     "**Sindrom nefrotik**, hipoalbuminemia berat",
+     "**Karsinomatosis peritoneum**, **peritonitis TB**, asites pankreas/bilier"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana membedakan asites sirosis dari asites akibat gagal jantung jika keduanya sama-sama memiliki SAAG ≥ 1,1 g/dL?",
+   "jawab": "Lihat kadar protein total asites: sirosis memiliki protein <2,5 g/dL, sedangkan asites jantung (serta Budd-Chiari) memiliki protein ≥2,5 g/dL."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Ambang SAAG hipertensi portal dan ambang PMN untuk PBS",
+   "belakang": "SAAG ≥ 1,1 g/dL (hipertensi portal); PMN ≥ 250/µL (PBS)"
+  }
+ ],
+ "istilah": [
+  "saag"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "tex-saag",
+   "tipe": "spec",
+   "file": "content/visual/tex-saag.json"
+  }
+ ]
+}

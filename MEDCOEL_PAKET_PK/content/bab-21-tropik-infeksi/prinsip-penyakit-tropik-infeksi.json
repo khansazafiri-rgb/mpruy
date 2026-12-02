@@ -1,0 +1,54 @@
+{
+ "id": "prinsip-penyakit-tropik-infeksi",
+ "judul": "Definisi, 4 tahap penyakit infeksi, klasifikasi patogen, dan prion",
+ "slides": [
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "soal": [
+  323
+ ],
+ "pemicu": "Apa beda penyakit infeksi vs penyakit tropik, apa empat tahapan perjalanan infeksi, dan apa yang membedakan prion dari mikroorganisme patogen lainnya?",
+ "dariNol": "**Penyakit infeksi** disebabkan paparan mikroorganisme (sumber eksogen/endogen; transmisi kontak, droplet, *airborne*, atau vektor; slide 3). **Penyakit tropik** adalah penyakit menular yang berkembang di iklim panas dan lembab akibat tingginya keanekaragaman patogen, vektor (nyamuk, lalat), dan inang (slide 4–5).",
+ "standar": "### 4 Tahapan Penyakit Infeksi (Slide 6)\n1. **Inkubasi (*Incubation*)**: mulai terpapar hingga timbul gejala pertama.\n2. **Prodromal (*Prodrome*)**: rasa tidak nyaman, gejala awal belum spesifik.\n3. **Sakit (*Illness*)**: muncul tanda dan gejala klinis khas/spesifik.\n4. **Penyembuhan (*Convalescent*)**: tanda dan gejala berangsur berkurang.\n### Klasifikasi Agen Patogen (Slide 7 & #323)\n- **Bakteri**: Gram positif, Gram negatif, Gram variabel.\n- **Virus**: virus RNA dan virus DNA.\n- **Jamur**: kapang (*mould*) dan khamir (*yeast*).\n- **Parasit**: protozoa, cacing (*helminth*), dan artropoda.\n- **Prion (#323)**: partikel **protein infeksius tanpa membran dan tanpa asam nukleat (tidak ber-DNA/RNA)** yang menyebabkan ensefalopati spongiformis menular, seperti ***Creutzfeldt-Jakob Disease* (CJD)**.\n{{kotak:0}}\n{{viz:infeksi-tahap}}\n",
+ "ringkas": [
+  "**4 tahap infeksi**: Inkubasi → Prodromal → *Illness* → Konvalesen; **Prion** (protein tanpa DNA/RNA) → ***Creutzfeldt-Jakob Disease* (CJD)**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #323** (*Prion adalah protein infeksius tanpa membran dan tanpa DNA/asam nukleat, penyebab dari*): jawab ***Creutzfeldt-Jakob Disease* (E)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan 4 tahapan perjalanan penyakit infeksi secara berurutan beserta ciri utamanya!",
+   "jawab": "(1) Inkubasi (terpapar hingga gejala), (2) Prodromal (gejala tidak spesifik), (3) Illness (gejala spesifik), (4) Convalescent (penyembuhan)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Agen infeksius berupa protein tanpa asam nukleat (DNA/RNA) dan penyakitnya",
+   "belakang": "Prion → Creutzfeldt-Jakob Disease (CJD)"
+  }
+ ],
+ "istilah": [
+  "prion"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Materi Prion penyebab *Creutzfeldt-Jakob Disease* (#323) melengkapi klasifikasi agen patogen slide 7 (dari soal tabulasi/textbook)."
+ ],
+ "visual": [
+  {
+   "id": "infeksi-tahap",
+   "tipe": "spec",
+   "file": "content/visual/infeksi-tahap.json"
+  }
+ ]
+}

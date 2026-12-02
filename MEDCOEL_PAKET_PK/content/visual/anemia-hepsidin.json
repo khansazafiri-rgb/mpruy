@@ -1,0 +1,41 @@
+{
+ "id": "anemia-hepsidin",
+ "jenis": "alur",
+ "judul": "Kenapa besi 'terkunci' pada anemia penyakit kronis?",
+ "caption": "Inflamasi mengaktifkan hepsidin. Besi tetap ada di tubuh, tetapi tidak bisa dipakai sumsum tulang.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Rincian IL-6 → hepsidin dari textbook; slide memuat skema retensi besi di RES.",
+ "cek": [
+  "hepsidin",
+  "ferroportin"
+ ],
+ "langkah": [
+  {
+   "t": "Inflamasi kronis (infeksi, keganasan, autoimun)",
+   "d": "Sitokin, terutama IL-6, naik.",
+   "nada": "warn"
+  },
+  {
+   "t": "Hati membuat hepsidin berlebih",
+   "d": "Hepsidin = hormon pengatur besi.",
+   "nada": "warn"
+  },
+  {
+   "t": "Hepsidin mengikat ferroportin",
+   "d": "Ferroportin adalah 'pintu keluar' besi dari makrofag dan sel usus; pintu itu ditutup dan didegradasi.",
+   "nada": "bad"
+  },
+  {
+   "t": "Besi terperangkap di makrofag (RES), serapan usus turun",
+   "d": "Feritin normal/tinggi karena cadangan penuh.",
+   "nada": "info"
+  },
+  {
+   "t": "Besi serum turun, sumsum kekurangan besi",
+   "d": "Eritrosit mikrositik/normositik, TIBC rendah/normal.",
+   "nada": "bad"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "manual-ehdt",
+ "judul": "Hitung sel manual (Turk, Rees-Ecker, Hayem) dan Evaluasi Hapusan Darah Tepi (EHDT)",
+ "slides": [],
+ "soal": [
+  39,
+  43,
+  50,
+  52,
+  57,
+  60,
+  61,
+  62,
+  63
+ ],
+ "pemicu": "Bagaimana cara menghitung leukosit dan trombosit secara manual di kamar hitung tanpa mesin otomatis, dan apa saja yang dilaporkan (dan tidak dilaporkan) pada Evaluasi Hapusan Darah Tepi?",
+ "dariNol": "Sebelum mesin hematologi otomatis merajalela — dan sampai sekarang sebagai konfirmasi — laboratorium menggunakan **kamar hitung (bilik hitung Neubauer)** dengan **larutan pengencer spesifik** untuk tiap jenis sel, serta **Evaluasi Hapusan Darah Tepi (EHDT)** yang diwarnai Giemsa/Wright untuk melihat bentuk sel secara langsung di bawah mikroskop.",
+ "standar": "### Larutan Pengencer dan Pengenceran Hitung Sel Manual\nTiap larutan pengencer dirancang agar sel yang ingin dihitung terlihat jelas sementara sel pengganggu dilisiskan atau diwarnai berbeda:\n{{tabel:0}}\n### Evaluasi Hapusan Darah Tepi (EHDT) dan Eritrosit Dismorfik\nPada laporan **Evaluasi Hapusan Darah Tepi (EHDT)**, dokter Patologi Klinik melaporkan tiga komponen utama:\n1. **Eritrosit**: **morfologi** (ukuran/anisositosis, warna/kromasia, bentuk/poikilositosis, inklusi, polikromasia) — **TIDAK melaporkan kesan jumlah eritrosit**, karena jumlah eritrosit diukur secara kuantitatif (RBC, Hb, PCV).\n2. **Leukosit**: **kesan jumlah** (normal/meningkat/menurun), hitung jenis/dominasi, dan kelainan morfologi (granulasi toksik, sel blast, dll.).\n3. **Trombosit**: **kesan jumlah** (cukup/meningkat/menurun), distribusi/clumping, dan morfologi (*giant platelet*).\nBila membran eritrosit sudah tidak intak (misalnya akibat kerusakan mekanik saat melewati glomerulus pada hematuria glomerular atau gangguan integritas membran), eritrosit tampak **dismorfik** dengan tonjolan membran khas yang disebut **blebs** (atau akantosit/sel *Mickey Mouse*).\n### Catatan Soal Protein Serum (Albumin Turun, Globulin Meningkat)\nPada tabulasi bab ini terdapat satu soal (#39, format 1-2-3-4) mengenai **albumin turun dan globulin meningkat**, yang secara topik sebenarnya terkait faal hati/protein serum:\n- **Albumin turun** disebabkan oleh ekskresi lewat urin (proteinuria/sindrom nefrotik) dan/atau penurunan sintesis albumin oleh sel hepatosit (penyakit hati kronis).\n- **Globulin meningkat** disebabkan oleh peningkatan sintesis globulin di sistem retikuloendotelial (**RES**) pada peradangan kronis atau infeksi.\n{{kotak:0}}\n{{viz:hemo-hitung-manual}}\n",
+ "ringkas": [
+  "**Turk** → leukosit (pengenceran **10×** dari tanda 1→11); **Rees-Ecker** → trombosit; **Hayem** → eritrosit.",
+  "Laporan **EHDT** TIDAK mencantumkan **kesan jumlah eritrosit** (hanya morfologi eritrosit, kesan jumlah+morfologi leukosit & trombosit).",
+  "Eritrosit dismorfik akibat membran tidak intak dapat berupa **blebs**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Ringkasan hafalan super tinggi (9 soal!): (1) **Turk = Leukosit** (#57, #60), **Rees-Ecker = Trombosit** (#52, #61), **Hayem = Eritrosit**. (2) Pengenceran hitung leukosit manual (pipet Thoma tanda 1 → 11) = **10×** (#63). (3) Laporan **EHDT** mencakup semua KECUALI **kesan jumlah eritrosit** (#43, #50). (4) Eritrosit dismorfik karena membran tidak intak = **Blebs** (#62). (5) **Format 1-2-3-4** (#39): Albumin turun, globulin meningkat → kunci **E (semua benar)**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Larutan pengencer klasik untuk hitung sel darah manual",
+   "kolom": [
+    "Larutan",
+    "Sel Target",
+    "Komposisi & Cara Kerja",
+    "Pengenceran Pipet Thoma"
+   ],
+   "baris": [
+    [
+     "**Larutan Turk**",
+     "**Leukosit**",
+     "Asam asetat glasial **melisiskan eritrosit** + gentian violet mewarnai inti leukosit",
+     "Hisap darah sampai tanda **1**, encerkan sampai tanda **11** → **10×** (bila dari tanda 0,5 → **20×**)"
+    ],
+    [
+     "**Larutan Rees-Ecker**",
+     "**Trombosit**",
+     "Natrium sitrat (antikoagulan), formalin (pengawet), *brilliant cresyl blue* (mewarnai trombosit biru pucat)",
+     "Pipet eritrosit (biasanya 100× atau 200×)"
+    ],
+    [
+     "**Larutan Hayem**",
+     "**Eritrosit**",
+     "Larutan isotonik (Na₂SO₄, NaCl, HgCl₂) mempertahankan bentuk eritrosit",
+     "Pipet eritrosit (biasanya 200×)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa bedanya pelaporan eritrosit dengan leukosit/trombosit pada EHDT?",
+   "jawab": "Pada EHDT, eritrosit hanya dilaporkan morfologinya (bukan kesan jumlah), sedangkan leukosit dan trombosit dilaporkan kesan jumlah sekaligus morfologinya."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Fungsi larutan Turk, Rees-Ecker, dan Hayem",
+   "belakang": "Turk: leukosit; Rees-Ecker: trombosit; Hayem: eritrosit"
+  },
+  {
+   "depan": "Yang TIDAK dilaporkan pada EHDT",
+   "belakang": "Kesan jumlah eritrosit"
+  }
+ ],
+ "istilah": [
+  "larutan-turk",
+  "larutan-rees-ecker",
+  "ehdt"
+ ],
+ "tautan": [
+  "faal-hati",
+  "urinalisis"
+ ],
+ "perluDicek": [
+  "⚠️ Seluruh isi bagian ini (larutan Turk #57/#60, Rees-Ecker #52/#61, pengenceran leukosit 10× #63, EHDT #43/#50, blebs eritrosit dismorfik #62, serta albumin/globulin #39) berasal dari soal tabulasi/textbook, BUKAN dari slide bab 3. Catatan QC: soal #39 memiliki pernyataan nomor (2) yang kosong di tabulasi namun berkunci E (semua benar); soal #60 bertanda QC otomatis tetapi kunci D (Lekosit) sudah benar."
+ ],
+ "visual": [
+  {
+   "id": "hemo-hitung-manual",
+   "tipe": "spec",
+   "file": "content/visual/hemo-hitung-manual.json"
+  }
+ ]
+}

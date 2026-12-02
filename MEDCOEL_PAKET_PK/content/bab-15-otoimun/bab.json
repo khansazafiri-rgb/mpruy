@@ -1,0 +1,35 @@
+{
+ "id": "otoimun",
+ "no": 15,
+ "judul": "Pemeriksaan Lab. Kelainan Otoimun",
+ "judulId": "Patogenesis autoimunitas, Rheumatoid Arthritis (RF & ACPA), Antiphospholipid Syndrome (LAC, aCL, aβ2GPI), ANA testing & pola ICAP, SLE (anti-dsDNA, anti-Sm), Systemic Sclerosis, dan tiroid autoimun",
+ "sumberPpt": "14. Pem. lab.kelainan otoimun.pdf",
+ "kolomSoal": "Pem. lab.kelainan otoimun",
+ "pembuka": {
+  "pertanyaan": "Seorang dokter meminta pemeriksaan ANA metode Imunofluoresens Indirek (IIF) pada pasien suspek penyakit autoimun sistemik, dan hasilnya keluar dengan pola Homogen (AC-1). Apa kelebihan utama metode ANA IIF dibanding ELISA/CLIA, apa kelemahannya, dan pemeriksaan konfirmasi spesifik apa yang harus dilanjutkan bila ANA positif?",
+  "jawabanDiBagian": "ana-testing-icap"
+ },
+ "urutan": [
+  "patogenesis-imunopatologi",
+  "rheumatoid-arthritis",
+  "antiphospholipid-syndrome",
+  "ana-testing-icap",
+  "sle-autoantibodi",
+  "ssc-tiroid-ringkasan"
+ ],
+ "slideTotal": 58,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "outline",
+  "3": "pembatas patogenesis",
+  "7": "pembatas RA",
+  "15": "pembatas APS",
+  "23": "pembatas ANA",
+  "39": "pembatas SLE",
+  "47": "pembatas SSc",
+  "51": "pembatas tiroid",
+  "58": "penutup"
+ },
+ "peta": null,
+ "ppt": "14. Pem. lab.kelainan otoimun.pdf"
+}

@@ -1,0 +1,117 @@
+{
+ "id": "carik-celup-bj-ph",
+ "judul": "Carik celup (dipstick), Berat Jenis, dan pH Urin",
+ "slides": [
+  8,
+  9,
+  10,
+  11,
+  30,
+  31
+ ],
+ "soal": [
+  274,
+  280
+ ],
+ "pemicu": "Bagaimana polisi atau laboratorium forensik memastikan cairan kuning di dalam botol sampel benar-benar urin manusia dan bukan air teh atau cairan lain?",
+ "dariNol": "**Carik celup (*dipstick*)** adalah strip plastik berisi bantalan reagen kimia kering yang berubah warna saat dicelupkan ke urin. Dalam satu menit, satu strip dapat menyaring **10 parameter kimia urin** (slide 9): **Berat Jenis (BJ), pH, Leukosit, Nitrit, Protein, Glukosa, Badan Keton, Urobilinogen, Bilirubin, dan Darah** (sebagian strip juga mencantumkan **Vitamin C** untuk mendeteksi gangguan reduktor). Zat seperti **trigliserida** TIDAK diperiksa pada carik celup urin.",
+ "standar": "{{img:s30c}}\n{{img:s31c}}\n### Berat Jenis (BJ / *Specific Gravity*) Urin (Slide 10)\nBerat jenis menggambarkan kemampuan ginjal memekatkan atau mengencerkan urin. Tanpa adanya protein dan glukosa dalam urin, **nilai BJ sejajar dengan osmolaritas**.\n{{tabel:0}}\n{{kotak:0}}\n",
+ "ringkas": [
+  "Carik celup memeriksa **10 parameter**: BJ, pH, leukosit, nitrit, protein, glukosa, keton, urobilinogen, bilirubin, darah (**bukan trigliserida**).",
+  "**BJ normal**: 1,003–1,035 (asupan air normal 1,016–1,022); **isostenuria** = menetap **1,010**; **hipostenuria** = selalu **<1,008**.",
+  "**pH normal**: 4,6–8,0; RTA ≥6,5; pielonefritis ≥6,6; TBC ginjal <7,0.",
+  "Validitas sampel urin (kepolisian) dinilai dari **pH dan Berat Jenis**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "(1) **Uji validitas sampel (*specimen validity testing*)** untuk kepolisian guna memastikan sampel benar urin (#274) memakai **pH dan Berat Jenis** (air biasa memiliki BJ 1,000 dan pH netral berbeda dari rentang fisiologis urin). (2) **Yang TIDAK diperiksa pada carik celup** (#280) = **Trigliserida**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Nilai rujukan dan kelainan Berat Jenis (BJ) dan pH urin (slide 10–11)",
+   "kolom": [
+    "Parameter",
+    "Kondisi",
+    "Nilai / Interpretasi"
+   ],
+   "baris": [
+    [
+     "**Berat Jenis (BJ)**",
+     "Orang sehat (rentang umum)",
+     "**1,003–1,035** (38–1400 mOsm/L)"
+    ],
+    [
+     "Berat Jenis (BJ)",
+     "Asupan air normal",
+     "**1,016–1,022**"
+    ],
+    [
+     "**Isostenuria**",
+     "BJ urin **menetap pada 1,010** (300 mOsm/L)",
+     "Ginjal kehilangan kemampuan memekatkan maupun mengencerkan (sama dengan filtrat glomerulus)"
+    ],
+    [
+     "**Hipostenuria**",
+     "BJ urin **selalu < 1,008**",
+     "Kemampuan pemekatan urin terganggu (mis. diabetes insipidus)"
+    ],
+    [
+     "**pH Urin**",
+     "Orang sehat",
+     "**4,6–8,0**"
+    ],
+    [
+     "pH Urin",
+     "Asidosis / Alkalosis",
+     "Asidosis → urin **asam**; Alkalosis → urin **basa**"
+    ],
+    [
+     "pH Urin",
+     "**Renal tubular acidosis (RTA)**",
+     "**pH ≥ 6,5** (tubulus gagal mengasamkan urin)"
+    ],
+    [
+     "pH Urin",
+     "**Pielonefritis**",
+     "**pH ≥ 6,6**"
+    ],
+    [
+     "pH Urin",
+     "**TBC ginjal**",
+     "**pH < 7,0** (urin tetap asam pada piuria steril)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa arti isostenuria dan berapa angkanya?",
+   "jawab": "BJ urin menetap pada 1,010 (300 mOsm/L), menandakan ginjal kehilangan kemampuan memekatkan dan mengencerkan urin."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "10 parameter carik celup urin",
+   "belakang": "BJ, pH, Leukosit, Nitrit, Protein, Glukosa, Keton, Urobilinogen, Bilirubin, Darah"
+  },
+  {
+   "depan": "Nilai BJ isostenuria vs hipostenuria",
+   "belakang": "Isostenuria: menetap 1,010; Hipostenuria: selalu <1,008"
+  }
+ ],
+ "istilah": [
+  "isostenuria",
+  "hipostenuria"
+ ],
+ "tautan": [
+  "ginjal",
+  "asam-basa-elektrolit"
+ ],
+ "perluDicek": [
+  "⚠️ Pemakaian pH dan Berat Jenis untuk validitas sampel kepolisian (#274) serta pengecualian trigliserida (#280) berasal dari soal tabulasi. Gambar strip carik celup (halaman 30–31) berasal dari lampiran gambar `.ppt` lama (⚠️ dibaca dari gambar)."
+ ],
+ "visual": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": "vdrl-rpr-tpha-bfp",
+ "judul": "Uji VDRL/RPR (efek prozone), TPHA, BFP, interpretasi ulangan, dan neurosifilis",
+ "slides": [
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "soal": [
+  420
+ ],
+ "pemicu": "Bagaimana prinsip uji VDRL vs TPHA, apa penyebab efek prozone pada RPR, apa saja penyebab Biological False Positive (BFP), dan bagaimana peran VDRL/TPHA di Indonesia?",
+ "dariNol": "### 1. Uji Non-Treponemal: VDRL & RPR (Slide 10–13, 17–18, #420)",
+ "standar": "- **VDRL**: prinsip **uji presipitasi** dengan antigen lipoid (**Cardiolipin–Lecithin–Cholesterol**); serum diinaktivasi *waterbath* 56°C 30 menit (inaktivasi komplemen). Teknik: **slide** (baca mikroskop 100×: gumpalan besar/sedang = Positif, kecil = Positif lemah, tidak ada = Negatif) atau **tabung** (makroskopis). **VDRL Mikro** (5 tetes darah jari, kualitatif, survei lapangan) vs **VDRL Makro** (5 mL darah vena, **semikuantitatif/titer** — di Indonesia **titer ≥ 1:4 dianggap sifilis**).\n- **RPR (*Rapid Plasma Reagin*) & Efek Prozone (#420)**: bila titer RPR tampak **reaktif lemah (atau negatif) pada pengenceran rendah (misal 1:8)** tetapi justru menjadi **reaktif kuat setelah diencerkan lebih lanjut (1:16 s/d 1:64)**, hal itu disebabkan oleh **ekses antibodi (efek *prozone*)** yang menghambat pembentukan kisi aglutinasi/flokulasi di pengenceran rendah.\n- **Evaluasi VDRL Makro Kuantitatif ulangan (Slide 17–18)**: titer ↑ = infeksi aktif / re-infeksi / relaps pada *serofast*; **titer ↓ = terapi adekuat** pada lues dini; titer tetap = reagin masih bertahan (*serofast*).\n### 2. Uji Treponemal: TPHA, FTA-ABS & IgM-ELISA (Slide 14–15, 19–20)\n- **TPHA**: prinsip **hemaglutinasi pasif** memakai antigen ***T. pallidum* strain Nichol** pada *carrier* **sel darah merah kalkun**; sensitivitas baik kecuali stadium I, spesifisitas baik, **tidak dapat mengikuti hasil terapi** (positif = sedang sakit atau pernah sakit).\n{{img:s15c}}\n- **IgM-FTA-ABS & IgM-ELISA**: paling ideal untuk menilai perlunya terapi & diagnosis **lues kongenital** (meski negatif tidak menyingkirkan).\n- **Praktik baku di Indonesia (Slide 20)**: **TPHA** untuk **diagnosis**, **VDRL** untuk menilai **aktivitas & mengikuti hasil terapi**. Pada **neurosifilis**: VDRL cairan serebrospinal (CSS) untuk diagnosis, sedangkan **jumlah sel & protein total CSS** untuk memantau aktivitas/terapi.\n### 3. Positif Semu Biologik / BFP (Slide 16)\nHasil non-treponemal positif tanpa sifilis (titer umumnya rendah, kecuali mononukleosis infeksiosa):\n- **Akut**: infeksi akut / stres / imunisasi, mononukleosis infeksiosa, demam tifoid.\n- **Kronis**: frambusia, lepra, penyakit kolagen (SLE), malaria, kehamilan, dan narkotika.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**VDRL/RPR** (antigen kardiolipin–lesitin–kolesterol, titer ≥1:4) = pantau aktivitas & terapi (waspada **efek *prozone*** akibat **ekses antibodi**); **TPHA** (strain Nichol + SDM kalkun) = konfirmasi diagnosis, bukan pantau terapi."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #420** (Titer RPR reaktif lemah 1:8, lalu reaktif kuat 1:16 s/d 1:64): jawab **Ekses antibodi, efek prozone (A)** (bukan postzone/ekses antigen)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan peran VDRL dan TPHA dalam praktik diagnosis dan pemantauan sifilis di Indonesia menurut slide 20?",
+   "jawab": "TPHA dipakai untuk konfirmasi diagnosis (karena tetap positif seumur hidup), sedangkan VDRL kuantitatif dipakai untuk menilai aktivitas penyakit dan memantau keberhasilan terapi."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Interpretasi RPR reaktif lemah pada 1:8 namun reaktif kuat pada 1:16–1:64",
+   "belakang": "Ekses antibodi — efek prozone"
+  }
+ ],
+ "istilah": [
+  "prozone"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

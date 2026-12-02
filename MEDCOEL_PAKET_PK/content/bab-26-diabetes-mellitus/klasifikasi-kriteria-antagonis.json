@@ -1,0 +1,69 @@
+{
+ "id": "klasifikasi-kriteria-antagonis",
+ "judul": "Klasifikasi DM, kriteria diagnosis (ADA/PERKENI), dan hormon antagonis insulin",
+ "slides": [
+  3,
+  4,
+  5,
+  6,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "soal": [
+  353,
+  357,
+  362,
+  365
+ ],
+ "pemicu": "Apa empat kriteria baku untuk menegakkan diagnosis Diabetes Mellitus, dan hormon apa saja yang bertindak sebagai antagonis insulin untuk menaikkan gula darah?",
+ "dariNol": "**Diabetes Mellitus (DM)** adalah kelompok gangguan metabolik yang ditandai **hiperglikemia** karena pankreas tidak memproduksi cukup insulin atau sel tubuh tidak merespons insulin dengan baik (slide 12; kasus pembuka slide 3–11: Ny. N 45 th dengan ulkus kaki diabetik Wagner 3, sepsis, GDS 433 mg/dL, HbA1c 8,2%, anemia, hipoalbuminemia, ACR >300 mg/gCr).",
+ "standar": "### Klasifikasi DM (ADA 2025 & IDF April 2025, Slide 13)\n1. **DM Tipe 1**: destruksi autoimun sel β pankreas → defisiensi insulin absolut (termasuk LADA).\n2. **DM Tipe 2**: penurunan sekresi insulin sel β non-autoimun yang progresif pada latar belakang **resistensi insulin** dan sindroma metabolik.\n3. **DM Gestasional**: didiagnosis pada trimester ke-2 atau ke-3 kehamilan (bukan DM nyata sebelum hamil).\n4. **DM Tipe Spesifik Lain**: DM neonatal, fibrosis kistik, pankreatitis, diinduksi obat (glukokortikoid, terapi HIV/AIDS, pascatransplantasi).\n5. **DM Tipe 5 (IDF April 2025)**: *malnutrition-related diabetes* akibat malnutrisi kronis masa kanak/remaja (BMI <19 kg/m², **non-autoimun**, 20–25 juta kasus di Asia & Afrika).\n### Kriteria Diagnosis DM (ADA/PERKENI, Slide 16–17)\nGejala klasik: **poliuria, polidipsia, polifagia, dan penurunan berat badan** (ditambah lemas, kesemutan, pruritus, disfungsi ereksi). Diagnosis DM ditegakkan bila memenuhi salah satu dari empat kriteria:\n- **Glukosa darah puasa (FPG) ≥ 126 mg/dL** (7,0 mmol/L; puasa tanpa asupan kalori ≥8 jam).\n- **Glukosa 2 jam pasca-TTGO ≥ 200 mg/dL** (11,1 mmol/L; beban 75 g glukosa anhidrat).\n- **HbA1c ≥ 6,5%** (48 mmol/mol; metode tersertifikasi NGSP/DCCT).\n- Gejala klasik hiperglikemia/krisis hiperglikemia + **Glukosa darah sewaktu (GDS) ≥ 200 mg/dL** (11,1 mmol/L).\n{{img:s17c}}\n### Hormon Antagonis Insulin & Catatan Hipertiroid\n- **Hormon kontra-regulasi (antagonis / inhibitor insulin)** yang meningkatkan glukosa darah adalah **glukagon, epinefrin** (menghambat sekresi insulin & memacu glikogenolisis), **kortisol**, dan ***growth hormone***. Sebaliknya, **hormon paratiroid BUKAN antagonis insulin** (paratiroid mengatur kalsium & fosfat).\n- **Catatan klinis endokrin (hipertiroid, #362)**: peningkatan hormon tiroid mempercepat metabolisme basal dan sensitivitas simpatis → gejala khas **berat badan menurun, eksoftalmos, dan takikardia** (dibahas lengkap di bab Gangguan Tiroid).\n{{kotak:0}}\n{{viz:dm-diagnosis}}\n",
+ "ringkas": [
+  "Kriteria diagnosis DM (ADA/PERKENI): **FPG ≥126 mg/dL**, **2h-PG ≥200 mg/dL**, **HbA1c ≥6,5%**, atau gejala klasik + **GDS ≥200 mg/dL**.",
+  "Antagonis/inhibitor insulin: glukagon, **epinefrin**, kortisol, *growth hormone* (**KECUALI paratiroid**)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Empat soal dari bagian ini: (1) **Diagnosis DM ditegakkan apabila** (#365) = **HbA1c ≥ 6,5%**. (2) **Antagonis insulin KECUALI** (#353) = **Paratiroid**. (3) **Inhibitor insulin penyebab hiperglikemia/diabetes** (#357) = **Epinefrin**. (4) **Gejala hipertiroid** (#362) = **Berat badan menurun, eksoftalmos, takikardia**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan keempat kriteria laboratorium untuk menegakkan diagnosis Diabetes Mellitus!",
+   "jawab": "FPG ≥126 mg/dL, 2h-PG TTGO ≥200 mg/dL, HbA1c ≥6,5%, atau GDS ≥200 mg/dL disertai gejala klasik hiperglikemia."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "4 hormon antagonis insulin (kontra-regulasi)",
+   "belakang": "Glukagon, epinefrin, kortisol, dan growth hormone (BUKAN paratiroid)"
+  }
+ ],
+ "istilah": [
+  "antagonis-insulin"
+ ],
+ "tautan": [
+  "tiroid"
+ ],
+ "perluDicek": [
+  "⚠️ Materi hormon antagonis insulin (#353, #357) dan gejala hipertiroid (#362, lintas bab Tiroid) berasal dari soal tabulasi/textbook, bukan dari slide bab 24."
+ ],
+ "visual": [
+  {
+   "id": "dm-diagnosis",
+   "tipe": "spec",
+   "file": "content/visual/dm-diagnosis.json"
+  }
+ ]
+}

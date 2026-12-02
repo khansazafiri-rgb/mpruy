@@ -1,0 +1,122 @@
+{
+ "s8c": {
+  "slide": 8,
+  "clip": [
+   0.0,
+   0.02,
+   0.97,
+   0.97
+  ],
+  "alt": "Urutan lima tahap hemostasis normal mulai dari luka pembuluh darah, vasokonstriksi, adhesi-agregasi platelet, konsolidasi fibrin, hingga fibrinolisis (⚠️ dibaca dari gambar)",
+  "caption": "Urutan lima tahap hemostasis normal mulai dari luka pembuluh darah, vasokonstriksi, adhesi-agregasi platelet, konsolidasi fibrin, hingga fibrinolisis (⚠️ dibaca dari gambar)",
+  "lihat": "Ikuti tahapan dari atas ke bawah: hemostasis primer membentuk sumbat tak stabil, hemostasis sekunder menstabilkannya dengan fibrin."
+ },
+ "s156c": {
+  "slide": 156,
+  "clip": [
+   0.1,
+   0.03,
+   0.9,
+   0.64
+  ],
+  "alt": "Skema kaskade koagulasi: jalur intrinsik (XII, XI, IX, VIII), jalur ekstrinsik (TF, VII), dan jalur bersama (X, V, protrombin → trombin → fibrin stabil oleh XIIIa)",
+  "caption": "Skema kaskade koagulasi: jalur intrinsik (XII, XI, IX, VIII), jalur ekstrinsik (TF, VII), dan jalur bersama (X, V, protrombin → trombin → fibrin stabil oleh XIIIa)",
+  "lihat": "Perhatikan kotak faktor kontak (HMWK, prekalikrein, XII) di kiri atas dan peran sentral trombin yang memberi umpan balik positif ke faktor V, VIII, dan XI."
+ },
+ "s23c": {
+  "slide": 23,
+  "clip": [
+   0.1,
+   0.14,
+   0.9,
+   0.74
+  ],
+  "alt": "Tiga tahap pembentukan fibrin: (1) trombin memecah fibrinogen → fibrin monomer + fibrinopeptida A & B, (2) polimerisasi → fibrin polimer larut, (3) stabilisasi oleh Faktor XIIIa + Ca²⁺ → fibrin tak larut",
+  "caption": "Tiga tahap pembentukan fibrin: (1) trombin memecah fibrinogen → fibrin monomer + fibrinopeptida A & B, (2) polimerisasi → fibrin polimer larut, (3) stabilisasi oleh Faktor XIIIa + Ca²⁺ → fibrin tak larut",
+  "lihat": "Tanpa Faktor XIIIa, bekuan fibrin tetap rapuh dan mudah larut kembali."
+ },
+ "s157c": {
+  "slide": 157,
+  "clip": [
+   0.02,
+   0.02,
+   0.98,
+   0.98
+  ],
+  "alt": "Diagram keseimbangan inhibisi koagulasi (Heparin/AT-III, TFPI, Protein C/S) dan lisis fibrin (t-PA, Plasmin, α2-antiplasmin, PAI-1, hingga terbentuk D-Dimer) (⚠️ dibaca dari gambar)",
+  "caption": "Diagram keseimbangan inhibisi koagulasi (Heparin/AT-III, TFPI, Protein C/S) dan lisis fibrin (t-PA, Plasmin, α2-antiplasmin, PAI-1, hingga terbentuk D-Dimer) (⚠️ dibaca dari gambar)",
+  "lihat": "Bandingkan sisi kiri (mencegah pembekuan berlebih) dan sisi kanan (memecah fibrin cross-linked menjadi D-Dimer)."
+ },
+ "s67c": {
+  "slide": 67,
+  "clip": [
+   0.22,
+   0.0,
+   0.74,
+   1.0
+  ],
+  "alt": "Perbandingan visual bentuk kelainan perdarahan: Petekie, Purpura, Ekimosis (kelainan vaskular/trombosit) vs Hematoma dan Hemartrosis (kelainan koagulasi) (⚠️ dibaca dari gambar)",
+  "caption": "Perbandingan visual bentuk kelainan perdarahan: Petekie, Purpura, Ekimosis (kelainan vaskular/trombosit) vs Hematoma dan Hemartrosis (kelainan koagulasi) (⚠️ dibaca dari gambar)",
+  "lihat": "Bedakan ekstravasasi dangkal (kulit/mukosa) dengan infiltrasi jaringan dalam dan rongga sendi."
+ },
+ "s38c": {
+  "slide": 38,
+  "clip": [
+   0.0,
+   0.03,
+   1.0,
+   0.97
+  ],
+  "alt": "Peta parameter laboratorium hemostasis: pembuluh darah, trombosit (PFA-200/agregasi), koagulasi (PT, APTT, TT, fibrinogen, faktor), fibrinolisis (D-dimer, plasminogen, α2-antiplasmin, PAI), dan inhibitor (AT-III, Protein C, Protein S)",
+  "caption": "Peta parameter laboratorium hemostasis: pembuluh darah, trombosit (PFA-200/agregasi), koagulasi (PT, APTT, TT, fibrinogen, faktor), fibrinolisis (D-dimer, plasminogen, α2-antiplasmin, PAI), dan inhibitor (AT-III, Protein C, Protein S)",
+  "lihat": "Gunakan peta ini untuk memetakan tiap tes ke bagian hemostasis yang dinilai."
+ },
+ "s73c": {
+  "slide": 73,
+  "clip": [
+   0.0,
+   0.0,
+   1.0,
+   0.91
+  ],
+  "alt": "Prosedur pemeriksaan Masa Perdarahan cara Duke pada cuping telinga (nilai normal 1–3 menit) (⚠️ dibaca dari gambar)",
+  "caption": "Prosedur pemeriksaan Masa Perdarahan cara Duke pada cuping telinga (nilai normal 1–3 menit) (⚠️ dibaca dari gambar)",
+  "lihat": "Tetesan darah diisap dengan kertas saring tiap 0,5 menit tanpa menyentuh luka."
+ },
+ "s76c": {
+  "slide": 76,
+  "clip": [
+   0.0,
+   0.0,
+   1.0,
+   0.94
+  ],
+  "alt": "Prosedur Tes Rumpel-Leede / Tourniquet: pertahankan tekanan antara sistole dan diastole 5 menit, lepas, baca petekie di lengan bawah volar diameter 5 cm setelah 5–10 menit (positif bila ≥5 petekie) (⚠️ dibaca dari gambar)",
+  "caption": "Prosedur Tes Rumpel-Leede / Tourniquet: pertahankan tekanan antara sistole dan diastole 5 menit, lepas, baca petekie di lengan bawah volar diameter 5 cm setelah 5–10 menit (positif bila ≥5 petekie) (⚠️ dibaca dari gambar)",
+  "lihat": "Uji klasik untuk menilai kerapuhan dinding kapiler dan trombositopenia."
+ },
+ "s104c": {
+  "slide": 104,
+  "clip": [
+   0.0,
+   0.02,
+   0.97,
+   0.97
+  ],
+  "alt": "Perbandingan struktur kompleks Faktor VIII pada orang normal, Hemofilia A (VIII:C abnormal, fungsi trombosit normal), dan Penyakit von Willebrand (vWF/VIII:R.Ag hilang sehingga aktivitas VIII:C turun sekaligus fungsi trombosit terganggu) (⚠️ dibaca dari gambar)",
+  "caption": "Perbandingan struktur kompleks Faktor VIII pada orang normal, Hemofilia A (VIII:C abnormal, fungsi trombosit normal), dan Penyakit von Willebrand (vWF/VIII:R.Ag hilang sehingga aktivitas VIII:C turun sekaligus fungsi trombosit terganggu) (⚠️ dibaca dari gambar)",
+  "lihat": "Gambar ini langsung menjelaskan mengapa vWD menggabungkan gangguan hemostasis primer (BT ↑) dan sekunder (APTT ↑)."
+ },
+ "s122c": {
+  "slide": 122,
+  "clip": [
+   0.09,
+   0.03,
+   0.94,
+   0.95
+  ],
+  "alt": "Perbedaan Hemostatic Plug (ekstravaskular, fisiologis menutup luka) vs Thrombosis (intravaskular, patologis menyumbat lumen pembuluh darah) (⚠️ dibaca dari gambar)",
+  "caption": "Perbedaan Hemostatic Plug (ekstravaskular, fisiologis menutup luka) vs Thrombosis (intravaskular, patologis menyumbat lumen pembuluh darah) (⚠️ dibaca dari gambar)",
+  "lihat": "Trombus terdiri dari 3 jenis: platelet thrombi (arus cepat/arteri), coagulation thrombi (stasis total/vena), dan mixed thrombi (arus lambat)."
+ }
+}

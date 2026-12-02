@@ -1,0 +1,67 @@
+{
+ "id": "hemo-indeks",
+ "jenis": "pohon",
+ "judul": "Membaca indeks eritrosit: apa jenis anemianya?",
+ "caption": "MCV dan MCHC memberi dugaan morfologi; hasil pasti tetap perlu pemeriksaan penunjang.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Contoh penyebab dari textbook.",
+ "cek": [
+  "MCV",
+  "MCHC"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Nilai MCV?",
+   "opsi": [
+    {
+     "t": "< 80 fL",
+     "ke": "k"
+    },
+    {
+     "t": "80–100 fL",
+     "ke": "n"
+    },
+    {
+     "t": "> 100 fL",
+     "ke": "b"
+    }
+   ]
+  },
+  "k": {
+   "tanya": "MCHC?",
+   "opsi": [
+    {
+     "t": "Rendah (hipokrom)",
+     "ke": "kh"
+    },
+    {
+     "t": "Normal",
+     "ke": "kn"
+    }
+   ]
+  },
+  "kh": {
+   "hasil": "Mikrositik hipokrom",
+   "nada": "info",
+   "alasan": "Contoh: anemia defisiensi besi, talasemia, sideroblastik."
+  },
+  "kn": {
+   "hasil": "Mikrositik normokrom",
+   "nada": "info",
+   "alasan": "Contoh: anemia penyakit kronis."
+  },
+  "n": {
+   "hasil": "Normositik normokrom",
+   "nada": "good",
+   "alasan": "Contoh: perdarahan akut, anemia hemolitik, penyakit ginjal."
+  },
+  "b": {
+   "hasil": "Makrositik",
+   "nada": "warn",
+   "alasan": "Contoh: defisiensi B12/folat, penyakit hati, hipotiroid."
+  }
+ }
+}

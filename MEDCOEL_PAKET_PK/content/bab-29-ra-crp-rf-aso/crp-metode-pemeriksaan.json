@@ -1,0 +1,50 @@
+{
+ "id": "crp-metode-pemeriksaan",
+ "judul": "4 metode pemeriksaan CRP, kurva baku kuantitatif, dan nilai normal",
+ "slides": [
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35
+ ],
+ "soal": [
+  389
+ ],
+ "pemicu": "Apa empat metode pemeriksaan CRP, apa fungsi kurva baku (standard curve) pada immunoassay/RID, dan apa perbedaan SS-CRP imunoturbidimetri vs CRP imunokromatografi kuantitatif?",
+ "dariNol": "Empat metode utama pemeriksaan CRP (slide 25–34):",
+ "standar": "1. **Presipitasi Tabung Kapiler** (kualitatif): serum + antiserum anti-CRP diinkubasi 37°C 2 jam lalu semalam suhu ruang; ukur tinggi presipitat (1 mm = `+`, 2 mm = `++`).\n2. **Aglutinasi Lateks** (slide/lempeng, slide 26–27): 1 tetes serum + 1 tetes reagen lateks bersalut anti-CRP, goyang 3–5 menit → **positif (aglutinasi) = CRP > 5 mg/L** (0,5 mg/dL); bila negatif ulang pengenceran 1:10 untuk menyingkirkan *prozone*.\n{{img:s27c}}\n3. **Uji Imunodifusi Radial (RID)** (kuantitatif, slide 28): serum baku dan serum pasien dimasukkan ke sumur agar anti-CRP, inkubasi 48 jam, ukur diameter cincin presipitasi → buat **kurva baku (*standard curve*)** dari serum kontrol/baku untuk **menghitung hasil akhir konsentrasi CRP sampel secara kuantitatif** (#389).\n4. **Imunoasai Berlabel & Automated** (ELISA, RIA, NycoCard POCT, serta **SS-CRP imunoturbidimetri / Pureauto S CRP Latex**):\n   - **SS-CRP Imunoturbidimetri**: rentang ukur sangat lebar (**0,3–300 mg/L**, CV < 5%), harga ekonomis, sekaligus bisa untuk **hs-CRP** maupun CRP inflamasi kuantitatif (prinsip *cross-linking lattice* antibodi monoklonal–CRP homopentamer).\n   - **CRP Imunokromatografi Kuantitatif (POCT)**: praktis dibawa, tetapi rentang ukur lebih sempit (5–120 mg/L serum; 8–200 mg/L *whole blood*) dan biaya lebih mahal.\n- **Nilai normal CRP orang sehat (Slide 35)**: semua usia **< 6 mg/L** (rerata < 1 mg/L); perokok median 11,5 mg/L; kehamilan < 20 mg/L.\n{{kotak:0}}\n",
+ "ringkas": [
+  "Pembuatan **kurva baku** pada *immunoassay*/RID bertujuan **menghitung hasil akhir secara kuantitatif**; **SS-CRP imunoturbidimetri** (0,3–300 mg/L) lebih lebar dan ekonomis dibanding POCT imunokromatografi."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #389** (pada *immunoassay* serologi, pembuatan **kurva baku** menggunakan serum kontrol dimaksudkan untuk): jawab **Menghitung hasil akhir reaksi secara kuantitatif (D)** (mengonversi sinyal/diameter cincin menjadi nilai konsentrasi pasti, seperti pada slide 28)."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa hasil negatif pada uji aglutinasi lateks CRP kadang dianjurkan untuk diulang dengan pengenceran 1:10?",
+   "jawab": "Untuk menyingkirkan kemungkinan negatif palsu akibat fenomena prozone (kelebihan antigen CRP yang menghambat pembentukan kisi aglutinasi)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Fungsi pembuatan kurva baku (standard curve) pada immunoassay serologi",
+   "belakang": "Menghitung konsentrasi hasil akhir reaksi sampel secara kuantitatif"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

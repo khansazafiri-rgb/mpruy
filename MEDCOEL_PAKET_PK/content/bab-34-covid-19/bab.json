@@ -1,0 +1,33 @@
+{
+ "id": "covid-19",
+ "no": 34,
+ "judul": "Aspek Lab COVID-19: Serologi dan PCR",
+ "judulId": "Virolgi & patogenesis SARS-CoV-2, lab non-spesifik (ALC, NLR, CRP, D-dimer, PCT, IL-6), NAAT/RT-PCR gold standard & nilai Ct, TCM & Rapid Antigen, serta serologi antibodi & batasannya",
+ "sumberPpt": "32. Aspek Lab COVID-19.pdf",
+ "kolomSoal": "Aspek Lab COVID-19",
+ "pembuka": {
+  "pertanyaan": "Seorang pasien suspek COVID-19 menjalani pemeriksaan RT-PCR di dua laboratorium berbeda dengan alat yang berbeda dan memperoleh nilai Ct 24 di lab A serta Ct 31 di lab B. Mengapa nilai Ct tidak dapat dibandingkan langsung antar alat/laboratorium, dan bagaimana syarat pra-analitik swab, VTM, serta suhu penyimpanan spesimen yang benar?",
+  "jawabanDiBagian": "naat-pcr-praanalitik-ct"
+ },
+ "urutan": [
+  "patogenesis-klinis-modalitas",
+  "lab-nonspesifik-hiperkoagulasi",
+  "naat-pcr-praanalitik-ct",
+  "tcm-rapid-antigen",
+  "serologi-antibodi-vaksin"
+ ],
+ "slideTotal": 80,
+ "slideDilewati": {
+  "1": "judul",
+  "9": "pembatas modalitas",
+  "14": "pembatas non-spesifik",
+  "21": "pembatas spesifik",
+  "22": "pembatas NAAT",
+  "41": "pembatas TCM",
+  "47": "pembatas antigen",
+  "58": "pembatas antibodi",
+  "80": "penutup"
+ },
+ "peta": null,
+ "ppt": "32. Aspek Lab COVID-19.pdf"
+}

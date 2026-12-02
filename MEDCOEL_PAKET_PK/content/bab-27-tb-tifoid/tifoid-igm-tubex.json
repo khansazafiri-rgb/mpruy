@@ -1,0 +1,39 @@
+{
+ "id": "tifoid-igm-tubex",
+ "judul": "Uji IgM Salmonella (TUBEX TF / IMBI dan Dipstick)",
+ "slides": [
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "soal": [],
+ "pemicu": "Bagaimana prinsip Inhibition Magnetic Binding Immunoassay (IMBI) pada uji TUBEX TF, bagaimana interpretasi skor warnanya, dan bagaimana perbandingan respons primer vs sekunder?",
+ "dariNol": "**Uji IgM *Salmonella*** mendeteksi antibodi **IgM spesifik terhadap antigen O9** *S. typhi* sehingga **lebih spesifik dibanding Widal** dan bersifat semikuantitatif (slide 27). Dua metode utamanya:",
+ "standar": "1. ***Inhibition Magnetic Binding Immunoassay* (IMBI / TUBEX TF)**: antibodi IgM anti-O9 pasien **menghambat ikatan** antara partikel magnetik berlapis antigen O9 (*Brown Reagent*) dengan partikel indikator biru berlapis antibodi monoklonal anti-O9 (*Blue Reagent*).\n2. ***Dipstick assay* (imunokromatografi / carik celup)**: modifikasi ELISA indirek.\n{{img:s28c}}\n### Prosedur & Interpretasi Skor TUBEX TF (Slide 29–31)\n- **Prosedur singkat**: teteskan *Brown Reagent* (Ag magnetik) 45 µL ke sumur bentuk V → tambah spesimen/kontrol 45 µL → teteskan *Blue Reagent* (Ab monoklonal biru) 90 µL → inkubasi & homogenkan 2 menit suhu kamar → **pemisahan magnetik 5 menit** → baca skala warna (0–10).\n- **Interpretasi skor TUBEX TF**:\n  - **Skor 0–2**: **Negatif** (warna kemerahan/kecokelatan karena partikel biru bebas ikut tertarik magnet bersama partikel cokelat).\n  - **Skor 3–4**: ***Borderline*** (meragukan, perlu diulang).\n  - **Skor 5–10**: **Positif** (semakin biru supernatan = semakin banyak IgM pasien yang menghambat ikatan partikel biru ke magnet).\n{{img:s31c}}\n",
+ "ringkas": [
+  "**TUBEX TF** mendeteksi **IgM anti-O9** via prinsip **IMBI**: skor **0–2 negatif**, **3–4 borderline**, **5–10 positif**."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Jelaskan secara singkat mengapa sampel positif pada TUBEX TF menghasilkan warna supernatan biru setelah pemisahan magnetik!",
+   "jawab": "Karena antibodi IgM anti-O9 pasien berikatan dengan partikel magnetik O9 sehingga menghambat partikel indikator biru (anti-O9 mAb) ikut tertarik ke dasar magnet; akibatnya partikel biru tetap bebas di supernatan."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Interpretasi skor TUBEX TF (skala 0–10)",
+   "belakang": "0–2 = Negatif; 3–4 = Borderline; 5–10 = Positif"
+  }
+ ],
+ "istilah": [
+  "tubex-tf"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

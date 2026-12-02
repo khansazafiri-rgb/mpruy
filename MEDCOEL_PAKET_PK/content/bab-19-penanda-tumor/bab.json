@@ -1,0 +1,30 @@
+{
+ "id": "penanda-tumor",
+ "no": 19,
+ "judul": "Pemeriksaan Lab. Penanda Tumor",
+ "judulId": "Dasar penanda tumor, pemetaan marker per organ (CEA, CA 19-9, PSA, CA 125/HE4, βhCG, CYFRA 21-1/NSE, AFP), penyebab positif palsu, dan kasus massa caput pankreas",
+ "sumberPpt": "18. Pem.lab. penanda tumor.pdf",
+ "kolomSoal": "Pem.lab. penanda tumor",
+ "pembuka": {
+  "pertanyaan": "Seorang wanita yang baru menjalani kuretase mola hidatidosa masih menunjukkan kadar βhCG yang tinggi dan tidak kunjung turun. Kondisi keganasan apa yang harus dicurigai, dan mengapa pemeriksaan βhCG memiliki sensitivitas hingga 100% pada penyakit trofoblas?",
+  "jawabanDiBagian": "ovarium-mammae-testis-hcg"
+ },
+ "urutan": [
+  "dasar-penanda-tumor",
+  "kolorektal-pankreas-prostat",
+  "ovarium-mammae-testis-hcg",
+  "paru-nasofaring-afp",
+  "positif-palsu-rekomendasi",
+  "kasus-massa-caput-pankreas"
+ ],
+ "slideTotal": 58,
+ "slideDilewati": {
+  "1": "judul",
+  "2": "daftar isi",
+  "28": "pembatas faktor",
+  "41": "pembatas kasus",
+  "58": "penutup"
+ },
+ "peta": null,
+ "ppt": "18. Pem.lab. penanda tumor.pdf"
+}

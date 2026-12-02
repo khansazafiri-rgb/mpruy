@@ -1,0 +1,49 @@
+{
+ "id": "ginjal-gfr",
+ "jenis": "banding",
+ "judul": "Tiga cara menilai laju filtrasi glomerulus (GFR)",
+ "caption": "Tiap penanda punya kelebihan dan jebakan. Inulin paling akurat tetapi tidak praktis.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan textbook patologi klinik umum",
+ "luarBab": "Rincian kelebihan dan kelemahan dari textbook dan isi bab.",
+ "cek": [
+  "Inulin",
+  "Cystatin C",
+  "kreatinin"
+ ],
+ "baris": [
+  "Prinsip",
+  "Kelebihan",
+  "Kelemahan"
+ ],
+ "panel": [
+  {
+   "judul": "Inulin",
+   "nada": "good",
+   "nilai": [
+    "Difiltrasi bebas, tidak disekresi/direabsorpsi tubulus",
+    "Baku emas klirens",
+    "Perlu infus; tidak untuk rutin"
+   ]
+  },
+  {
+   "judul": "Kreatinin",
+   "nada": "warn",
+   "nilai": [
+    "Hasil otot, difiltrasi, sedikit disekresi tubulus",
+    "Murah, mudah, dipakai untuk rumus (Cockcroft-Gault)",
+    "Klirens kreatinin melebihi GFR sebenarnya; metode Jaffe punya interferensi"
+   ]
+  },
+  {
+   "judul": "Cystatin C",
+   "nada": "info",
+   "nilai": [
+    "Protein kecil dari semua sel berinti, difiltrasi bebas",
+    "Tidak dipengaruhi massa otot",
+    "Lebih mahal; dipengaruhi tiroid dan inflamasi"
+   ]
+  }
+ ]
+}

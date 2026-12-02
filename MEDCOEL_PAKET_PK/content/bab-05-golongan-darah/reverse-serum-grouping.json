@@ -1,0 +1,126 @@
+{
+ "id": "reverse-serum-grouping",
+ "judul": "Reverse Grouping (Serum Grouping / Cara Tidak Langsung)",
+ "slides": [
+  15,
+  16,
+  17
+ ],
+ "soal": [
+  87,
+  91,
+  97,
+  99
+ ],
+ "pemicu": "Mengapa *reverse grouping* wajib dikerjakan di bank darah padahal *forward grouping* sudah menunjukkan hasil golongan darah?",
+ "dariNol": "**Reverse grouping (serum grouping / *confirmation test* / cara tidak langsung)** bertujuan mendeteksi **antibodi** di dalam **plasma atau serum pasien** menggunakan reagen **suspensi sel A 5% dan suspensi sel B 5%** (ditambah **sel O** bila ingin membedakan golongan O biasa dari **Oh / Bombay**, slide 15–17).",
+ "standar": "### Prosedur Tabung Reverse Grouping (Slide 16)\n{{rantai:0}}\n{{tabel:0}}\n{{kotak:0}}\n{{viz:abo-forward-reverse}}\n",
+ "ringkas": [
+  "**Reverse grouping**: **2 vol serum pasien + 1 vol suspensi sel A/B 5%** → suhu kamar 5 menit → sentrifus 1000–1500 rpm 1–2 menit.",
+  "Reaksi positif dapat berupa **hemolisis (+)** maupun **aglutinasi (+)**.",
+  "**Gol. O**: Sel A (+), Sel B (+), **Sel O (−)**; **Gol. Oh (Bombay)**: Sel A (+), Sel B (+), **Sel O (+)**."
+ ],
+ "rantai": [
+  {
+   "langkah": "Siapkan tabung A dan tabung B, isi masing-masing **2 volume plasma/serum pasien**",
+   "kenapa": "Mencari antibodi di serum pasien"
+  },
+  {
+   "langkah": "Tambahkan **1 volume suspensi sel A 5%** (tabung A) dan **1 volume suspensi sel B 5%** (tabung B)",
+   "kenapa": "Campur lalu biarkan pada **suhu kamar 5 menit**"
+  },
+  {
+   "langkah": "Putar (sentrifus) kecepatan pelan **1000–1500 rpm selama 1–2 menit**",
+   "kenapa": "Mempercepat kontak antigen-antibodi"
+  },
+  {
+   "langkah": "Periksa **hemolisis (+) atau (−)** terlebih dahulu",
+   "kenapa": "Baik **hemolisis (+)** maupun **aglutinasi (+)** adalah bukti reaksi Ag-Ab spesifik!"
+  },
+  {
+   "langkah": "Bila hemolisis (−), kocok pelan dan baca **aglutinasi makroskopis & mikroskopis**",
+   "kenapa": "Cocokkan pola dengan tabel reverse grouping"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Empat soal tabulasi** (#87, #91, #97, #99) menguji pembacaan tabel reverse grouping ini! Cara menalar cepat: **Tabung yang positif (+) menunjukkan antibodi yang DIMILIKI pasien** (kebalikan dari antigennya!). (1) **Sel A (+), Sel B (+), Sel O (−)** → punya anti-A & anti-B tanpa anti-H → **Golongan O** (#87, #91, #97). (2) **Sel A (+), Sel B (+), Sel O (+)** → punya anti-A, anti-B, **dan anti-H** → **Golongan Oh (Bombay)** (#87, #99)."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Pola hasil Reverse Grouping (slide 17)",
+   "kolom": [
+    "Golongan Darah",
+    "Tabung Sel A",
+    "Tabung Sel B",
+    "Tabung Sel O",
+    "Antibodi di Serum Pasien"
+   ],
+   "baris": [
+    [
+     "**Gol. A**",
+     "**−**",
+     "**+**",
+     "**−**",
+     "Anti-B"
+    ],
+    [
+     "**Gol. B**",
+     "**+**",
+     "**−**",
+     "**−**",
+     "Anti-A"
+    ],
+    [
+     "**Gol. AB**",
+     "**−**",
+     "**−**",
+     "**−**",
+     "Tidak ada"
+    ],
+    [
+     "**Gol. O**",
+     "**+**",
+     "**+**",
+     "**−**",
+     "Anti-A dan Anti-B (tanpa Anti-H)"
+    ],
+    [
+     "**Gol. Oh (Bombay)**",
+     "**+**",
+     "**+**",
+     "**+**",
+     "**Anti-A, Anti-B, dan Anti-H**"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa hasil hemolisis pada tabung reverse grouping dianggap reaksi positif?",
+   "jawab": "Karena hemolisis menunjukkan kompleks antigen-antibodi spesifik (IgM anti-A/anti-B) telah mengaktifkan komplemen hingga melisiskan eritrosit reagen."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Perbedaan reverse grouping Golongan O vs Golongan Oh",
+   "belakang": "Gol. O: Sel A+, Sel B+, Sel O−. Gol. Oh (Bombay): Sel A+, Sel B+, Sel O+"
+  }
+ ],
+ "istilah": [
+  "reverse-grouping"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "Catatan QC: soal #87 dan #97 memiliki opsi kembar di tabulasi, tetapi pola jawabannya konsisten dengan tabel slide 17 (O = Sel A+ Sel B+ Sel O−; Oh = Sel A+ Sel B+ Sel O+)."
+ ],
+ "visual": [
+  {
+   "id": "abo-forward-reverse",
+   "tipe": "spec",
+   "file": "content/visual/abo-forward-reverse.json"
+  }
+ ]
+}

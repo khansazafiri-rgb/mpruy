@@ -1,0 +1,100 @@
+{
+ "istilah": [
+  {
+   "k": "tpo",
+   "t": "Trombopoietin (TPO)",
+   "a": "Hormon yang disintesis konstan oleh hati dan ginjal; hanya TPO bebas yang merangsang produksi trombosit di sumsum tulang.",
+   "cari": [
+    "Trombopoietin"
+   ]
+  },
+  {
+   "k": "p-lcr",
+   "t": "P-LCR (Platelet Large Cell Ratio)",
+   "a": "Persentase/proporsi trombosit berukuran besar (>12 fL) di darah; meningkat bila banyak *giant thrombocyte*.",
+   "cari": [
+    "P-LCR"
+   ]
+  },
+  {
+   "k": "gp-iib-iiia",
+   "t": "GP IIb–IIIa",
+   "a": "Kompleks glikoprotein membran trombosit yang berfungsi sebagai reseptor fibrinogen untuk agregasi trombosit.",
+   "cari": [
+    "GP IIb–IIIa"
+   ]
+  },
+  {
+   "k": "gp-ib",
+   "t": "GP Ib (GP Ib–IX–V)",
+   "a": "Reseptor membran trombosit terhadap faktor von Willebrand (vWF) yang memediasi adhesi trombosit.",
+   "cari": [
+    "GP Ib"
+   ]
+  },
+  {
+   "k": "hemostasis-primer",
+   "t": "Hemostasis primer",
+   "a": "Penghentian perdarahan tahap awal oleh vasokonstriksi pembuluh darah serta adhesi dan agregasi trombosit.",
+   "cari": [
+    "Hemostasis primer"
+   ]
+  },
+  {
+   "k": "hemartrosis",
+   "t": "Hemartrosis",
+   "a": "Perdarahan di dalam rongga sendi; ciri khas gangguan koagulasi (hemostasis sekunder) seperti hemofilia, bukan gangguan trombosit.",
+   "cari": [
+    "Hemartrosis"
+   ]
+  },
+  {
+   "k": "pseudohiperkalemia",
+   "t": "Pseudohiperkalemia",
+   "a": "Kenaikan semu kadar kalium serum akibat pelepasan kalium dari trombosit (pada trombositosis ekstrem) atau leukosit saat darah membeku di tabung sampel.",
+   "cari": [
+    "Pseudohiperkalemia"
+   ]
+  },
+  {
+   "k": "itp",
+   "t": "ITP (Immune Thrombocytopenic Purpura)",
+   "a": "Trombositopenia akibat destruksi trombosit oleh autoantibodi di limpa; sel darah lain normal dan tanpa organomegali.",
+   "cari": [
+    "ITP"
+   ]
+  },
+  {
+   "k": "adamts13",
+   "t": "ADAMTS13",
+   "a": "Enzim metalloprotease pemecah multimer vWF; defisiensi beratnya (tersering akibat autoantibodi) menyebabkan TTP.",
+   "cari": [
+    "ADAMTS13"
+   ]
+  },
+  {
+   "k": "hit",
+   "t": "Heparin-Induced Thrombocytopenia (HIT)",
+   "a": "Trombositopenia imun akibat antibodi terhadap kompleks heparin–PF4 (onset 5–14 hari) yang paradoksal memicu trombosis.",
+   "cari": [
+    "Heparin-Induced Thrombocytopenia"
+   ]
+  },
+  {
+   "k": "glanzmann",
+   "t": "Glanzmann Thrombasthenia",
+   "a": "Kelainan fungsi trombosit herediter akibat defek GP IIb–IIIa (reseptor fibrinogen) yang menyebabkan gangguan agregasi, masa perdarahan memanjang, dan retraksi bekuan negatif.",
+   "cari": [
+    "Glanzmann Thrombasthenia"
+   ]
+  },
+  {
+   "k": "bernard-soulier",
+   "t": "Bernard-Soulier Syndrome",
+   "a": "Kelainan herediter autosomal resesif akibat defisiensi GP Ib (gangguan adhesi) yang ditandai trombosit raksasa (*giant thrombocytes*).",
+   "cari": [
+    "Bernard-Soulier Syndrome"
+   ]
+  }
+ ]
+}

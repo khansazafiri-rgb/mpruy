@@ -1,0 +1,61 @@
+{
+ "id": "hemolitik-dasar-membran-g6pd",
+ "judul": "Anemia Hemolitik: konsep kompensasi, Sferositosis Herediter, dan Defisiensi G-6PD",
+ "slides": [
+  11,
+  12,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  118,
+  119,
+  120,
+  121,
+  122
+ ],
+ "soal": [],
+ "pemicu": "Seberapa kuat sumsum tulang mengompensasi pemendekan umur eritrosit, dan mengapa pasien defisiensi G-6PD bisa mengalami hemolisis mendadak setelah makan obat antimalaria atau kacang fava?",
+ "dariNol": "Umur normal eritrosit adalah **110–120 hari** (slide 83–85). Sumsum tulang mampu meningkatkan produksi hingga **maksimal 6–8× normal**; bila umur eritrosit memendek hingga hanya ~20 hari, kompensasi terlampaui dan muncul **anemia hemolitik**.",
+ "standar": "- **Tiga tanda proses hemolitik** (slide 87–88):\n  1. **Destruksi eritrosit ↑**: bilirubin indirek ↑ (ikterus), urobilinogenuria, splenomegali; khusus **hemolisis intravaskular**: **hemoglobinuria** dan **haptoglobin serum ↓↓/negatif**.\n  2. **Kerusakan eritrosit**: mikrosferosit, fragmentosit/skistosit (slide 11), **Osmotic Fragility Test (OFT) ↑**, autohemolisis (+).\n  3. **Kompensasi eritropoiesis ↑**: **retikulositosis**, normoblastosis, hiperplasia eritroid di sumsum tulang.\n### Kelainan Membran (Sferositosis Herediter) & Enzim (Defisiensi G-6PD)\n- **Sferositosis Herediter** (slide 97, 100): **autosomal dominan** akibat defek protein sitoskeleton membran (**spektrin ↓**) → rasio luas permukaan/volume mengecil → sel berbentuk bola (*spherocyte*) yang rapuh → **OFT ↑**, ikterus, splenomegali, batu empedu (bilirubin). *(Kelainan membran lain: Hereditary Ovalocytosis, slide 98.)*\n{{img:s97c}}\n- **Defisiensi G-6PD** (slide 118–122): **X-linked** (±300 varian: *GdA−, Gd-Mediterranean, Gd-Canton* di Asia; resisten terhadap *Plasmodium falciparum*). Tanpa G-6PD → NADPH & **glutation tereduksi (GSH)** berkurang → oksidan (H₂O₂) mengoksidasi Hb menjadi **Sulf-Hb** yang mengendap sebagai ***Heinz bodies*** → dihancurkan di limpa.\n  - **Pemicu hemolisis G-6PD** (slide 121): **antimalaria**, **sulfonamid**, Vit K/Vit C, infeksi paru, antipiretik, ***fava beans***, naftalen, uremia, antibiotik (penisilin, streptomisin).\n  - **Tes skrining G-6PD** (slide 122): `G-6P + NADP --(G-6PD)--> 6-PG + NADPH` (fluoresensi di bawah **sinar UV**). *Hati-hati*: aktivitas G-6PD tertinggi berada di **retikulosit** (sehingga pemeriksaan tepat saat krisis hemolitik akut bisa memberi hasil normal palsu!).\n{{img:s119c}}\n",
+ "ringkas": [
+  "Kapasitas kompensasi sumsum tulang maksimal **6–8× normal**; **hemolisis intravaskular** ditandai **hemoglobinuria** & **haptoglobin ↓↓**.",
+  "**Sferositosis herediter**: autosomal dominan, **spektrin ↓**, **OFT ↑**, batu empedu.",
+  "**Defisiensi G-6PD**: X-linked, **Heinz bodies**, dipicu antimalaria/sulfonamid/*fava beans*/infeksi; skrining fluoresensi NADPH di bawah UV (aktivitas tertinggi di retikulosit)."
+ ],
+ "rantai": [],
+ "kotak": [],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pemeriksaan G-6PD yang dilakukan tepat saat krisis hemolitik akut dapat memberikan hasil normal palsu?",
+   "jawab": "Karena eritrosit tua yang defisiensi G-6PD sudah hancur, sedangkan yang tersisa banyak berupa retikulosit muda yang memiliki aktivitas G-6PD paling tinggi."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Defek utama dan tes khas Sferositosis Herediter",
+   "belakang": "Defek protein membran (spektrin ↓); tes khas: Osmotic Fragility Test (OFT) meningkat"
+  }
+ ],
+ "istilah": [
+  "heinz-bodies"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}
