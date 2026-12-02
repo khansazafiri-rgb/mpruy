@@ -1,0 +1,200 @@
+1
+00:00:00,000 --> 00:00:01,250
+Jari tergores.
+
+2
+00:00:01,280 --> 00:00:03,250
+Darah keluar, lalu berhenti.
+
+3
+00:00:04,100 --> 00:00:05,520
+Apa yang mencegah tubuh
+
+4
+00:00:05,520 --> 00:00:06,700
+terus kehilangan darah?
+
+5
+00:00:07,720 --> 00:00:09,420
+Saat pembuluh masih utuh,
+
+6
+00:00:09,460 --> 00:00:10,900
+lapisan dalamnya membantu
+
+7
+00:00:10,920 --> 00:00:12,500
+menjaga darah tetap mengalir
+
+8
+00:00:12,500 --> 00:00:14,200
+tanpa membentuk bekuan sembarangan.
+
+9
+00:00:14,540 --> 00:00:16,260
+Ketika dinding pembuluh terluka,
+
+10
+00:00:16,280 --> 00:00:18,100
+jaringan di bawah lapisan itu terbuka.
+
+11
+00:00:18,440 --> 00:00:20,200
+Pembuluh segera menyempit
+
+12
+00:00:20,200 --> 00:00:21,850
+sehingga aliran yang keluar berkurang.
+
+13
+00:00:22,300 --> 00:00:24,300
+Tahap berikutnya adalah hemostasis primer.
+
+14
+00:00:24,720 --> 00:00:26,700
+Faktor von Willebrand membantu
+
+15
+00:00:26,700 --> 00:00:28,500
+trombosit menempel pada area pembuluh yang cedera.
+
+16
+00:00:28,520 --> 00:00:31,200
+Trombosit berubah bentuk, aktif,
+
+17
+00:00:31,220 --> 00:00:32,700
+dan merekrut trombosit lain.
+
+18
+00:00:33,000 --> 00:00:34,500
+Mereka saling berikatan
+
+19
+00:00:34,500 --> 00:00:35,500
+membentuk sumbatan awal.
+
+20
+00:00:35,780 --> 00:00:37,600
+Sumbatan ini cepat terbentuk,
+
+21
+00:00:37,600 --> 00:00:38,700
+tetapi belum cukup kuat.
+
+22
+00:00:38,960 --> 00:00:41,400
+Lalu hemostasis sekunder memperkuatnya.
+
+23
+00:00:41,720 --> 00:00:43,100
+Rangkaian faktor pembekuan
+
+24
+00:00:43,100 --> 00:00:44,150
+menghasilkan trombin.
+
+25
+00:00:44,300 --> 00:00:46,200
+Trombin mengubah fibrinogen
+
+26
+00:00:46,200 --> 00:00:47,200
+yang larut dalam darah
+
+27
+00:00:47,200 --> 00:00:48,400
+menjadi benang fibrin.
+
+28
+00:00:48,600 --> 00:00:50,000
+Fibrin membentuk jaring
+
+29
+00:00:50,000 --> 00:00:51,600
+yang menstabilkan sumbatan trombosit
+
+30
+00:00:51,640 --> 00:00:53,750
+dan menahan sel darah di lokasi luka.
+
+31
+00:00:54,500 --> 00:00:56,450
+Setelah pembuluh diperbaiki,
+
+32
+00:00:56,480 --> 00:00:59,100
+tubuh tidak membiarkan bekuan itu menetap selamanya.
+
+33
+00:00:59,400 --> 00:01:01,000
+Sistem fibrinolisis membantu
+
+34
+00:01:01,000 --> 00:01:03,100
+mengurai fibrin yang sudah tidak diperlukan.
+
+35
+00:01:03,940 --> 00:01:05,700
+Mekanisme ini juga menjelaskan
+
+36
+00:01:05,700 --> 00:01:07,100
+pola gangguan perdarahan.
+
+37
+00:01:07,400 --> 00:01:09,000
+Jika trombosit bermasalah,
+
+38
+00:01:09,000 --> 00:01:10,250
+sumbatan awal sulit terbentuk,
+
+39
+00:01:10,340 --> 00:01:12,000
+dan perdarahan dari kulit
+
+40
+00:01:12,000 --> 00:01:13,700
+atau selaput lendir lebih mudah terjadi.
+
+41
+00:01:14,100 --> 00:01:15,900
+Jika faktor pembekuan bermasalah,
+
+42
+00:01:15,900 --> 00:01:17,350
+penguatan fibrin terganggu,
+
+43
+00:01:17,440 --> 00:01:20,000
+sehingga perdarahan bisa berlangsung lebih lama
+
+44
+00:01:20,000 --> 00:01:21,600
+atau muncul di jaringan yang lebih dalam.
+
+45
+00:01:21,480 --> 00:01:24,200
+Sebaliknya, pembekuan yang terjadi
+
+46
+00:01:24,200 --> 00:01:26,000
+di dalam pembuluh tanpa cedera
+
+47
+00:01:26,000 --> 00:01:28,290
+yang semestinya dapat menjadi trombosis.
+
+48
+00:01:32,200 --> 00:01:36,100
+Di MEDCOEL, jelajahi Atlas 3D dan Live 4D Lab.
+
+49
+00:01:36,320 --> 00:01:40,120
+Lanjut belajar lewat materi, latihan soal, dan Simulasi Dokter.
+
+50
+00:01:40,420 --> 00:01:42,560
+Gratis di medcoel.com.
+
