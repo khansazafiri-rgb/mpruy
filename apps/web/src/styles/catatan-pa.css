@@ -414,3 +414,10 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pa-soal-nav .btn-secondary { white-space: nowrap; }
 @media (max-width: 420px) { .pa-soal-nav .btn-secondary { padding-inline: 8px; font-size: 14px; gap: 2px; } .pa-soal-count { padding-inline: 4px; } }
 @media (min-width: 1100px) { .pa-hub-wall { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.pa-scope { display: flex; flex-wrap: wrap; gap: 8px; }
+.pa-soal-open { margin-top: 14px; }
+.pa-qc { margin-top: 14px; padding: 12px 14px; border-radius: 12px; border: 1px solid rgb(var(--line)); background: rgb(var(--surface-quiet, var(--page))); font-size: 14px; line-height: 1.55; }
+.pa-qc-h { margin: 0 0 4px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: rgb(var(--ink-muted)); }
+.pa-qc p { margin: 0; }
+.pa-qc p + p { margin-top: 4px; }
+.pa-viz-note { margin: 8px 0 0; font-size: 13px; line-height: 1.5; }

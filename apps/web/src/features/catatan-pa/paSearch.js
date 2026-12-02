@@ -28,7 +28,7 @@ export function score(fields, toks) {
 const top = (rows, limit) => rows.filter((r) => r.score > 0).sort((a, b) => b.score - a.score || String(a.title).localeCompare(String(b.title), 'id')).slice(0, limit);
 
 /** index = { bab:[{id,no,judul,judulId,bagian:[{id,judul}]}], glosarium:[{b,k,t,a}], lesi:[{p,id,nama,organ,kelompok,ciri}] } */
-export function search(index, query, { limit = 8 } = {}) {
+export function search(index, query, { limit = 8, base = PA_BASE } = {}) {
   const toks = tokensOf(query);
   const empty = { bab: [], bagian: [], glosarium: [], lesi: [], total: 0 };
   if (!index || !toks.length || toks.join('').length < 2) return empty;
@@ -36,11 +36,11 @@ export function search(index, query, { limit = 8 } = {}) {
   const bab = [];
   const bagian = [];
   (index.bab || []).forEach((b) => {
-    bab.push({ score: score([{ text: b.judul, w: 3 }, { text: b.judulId, w: 2 }], toks), title: b.judul, sub: b.judulId, to: `${PA_BASE}/bab/${b.id}`, no: b.no });
-    (b.bagian || []).forEach((x) => bagian.push({ score: score([{ text: x.judul, w: 3 }], toks), title: x.judul, sub: `Bab ${b.no}: ${b.judul}`, to: `${PA_BASE}/bab/${b.id}#${x.id}` }));
+    bab.push({ score: score([{ text: b.judul, w: 3 }, { text: b.judulId, w: 2 }], toks), title: b.judul, sub: b.judulId, to: `${base}/bab/${b.id}`, no: b.no });
+    (b.bagian || []).forEach((x) => bagian.push({ score: score([{ text: x.judul, w: 3 }], toks), title: x.judul, sub: `Bab ${b.no}: ${b.judul}`, to: `${base}/bab/${b.id}#${x.id}` }));
   });
-  const glosarium = (index.glosarium || []).map((g) => ({ score: score([{ text: g.t, w: 3 }, { text: g.a, w: 1 }], toks), title: g.t, sub: g.a, bab: babTitle[g.b] || g.b, to: `${PA_BASE}/bab/${g.b}` }));
-  const lesi = (index.lesi || []).map((l) => ({ score: score([{ text: l.nama, w: 3 }, { text: l.organ, w: 2 }, { text: l.kelompok, w: 1 }, { text: l.ciri, w: 1 }], toks), title: l.nama, sub: [l.organ, l.kelompok].filter(Boolean).join(' · '), to: `${PA_BASE}/praktikum/${l.p}#lesi-${l.id}`, modul: l.p.toUpperCase() }));
+  const glosarium = (index.glosarium || []).map((g) => ({ score: score([{ text: g.t, w: 3 }, { text: g.a, w: 1 }], toks), title: g.t, sub: g.a, bab: babTitle[g.b] || g.b, to: `${base}/bab/${g.b}` }));
+  const lesi = (index.lesi || []).map((l) => ({ score: score([{ text: l.nama, w: 3 }, { text: l.organ, w: 2 }, { text: l.kelompok, w: 1 }, { text: l.ciri, w: 1 }], toks), title: l.nama, sub: [l.organ, l.kelompok].filter(Boolean).join(' · '), to: `${base}/praktikum/${l.p}#lesi-${l.id}`, modul: l.p.toUpperCase() }));
   const out = { bab: top(bab, limit), bagian: top(bagian, limit), glosarium: top(glosarium, limit), lesi: top(lesi, limit) };
   out.total = out.bab.length + out.bagian.length + out.glosarium.length + out.lesi.length;
   return out;

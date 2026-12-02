@@ -127,3 +127,101 @@ test('paket: praktikum P2-P6, foto ada, spot test lengkap', () => {
     assert.deepEqual(lost, [], n);
   }
 });
+
+// ---------------- Patologi Klinik (pk) dan pemisahan mata kuliah ----------------
+const PK = new URL('../content/catatan-pk/', import.meta.url).pathname;
+const JK = (p) => JSON.parse(readFileSync(PK + p, 'utf8'));
+const pkBab = readdirSync(PK + 'content').filter((n) => /^bab-\d{2}-/.test(n)).sort();
+
+test('mata kuliah: hanya pa dan pk dikenal; asing dan nama prototipe ditolak', () => {
+  assert.deepEqual(Object.keys(core.SUBJECTS), ['pa', 'pk']);
+  assert.equal(core.subjectOf('pk').folder, 'catatan-pk');
+  for (const bad of ['xx', 'constructor', '__proto__', 'toString', '', undefined]) assert.equal(core.subjectOf(bad) === null || bad === undefined, true, String(bad));
+});
+
+test('penekanan per mata kuliah: PA >=4/2-3, PK >=3/2', () => {
+  assert.deepEqual([0, 1, 2, 3, 4, 5].map((n) => core.emphasis(n, 'pa')), ['dasar', 'dasar', 'penting', 'penting', 'sering', 'sering']);
+  assert.deepEqual([0, 1, 2, 3, 4, 5].map((n) => core.emphasis(n, 'pk')), ['dasar', 'dasar', 'penting', 'sering', 'sering', 'sering']);
+  assert.equal(core.emphasis(3), 'penting'); // tanpa mata kuliah = PA, perilaku lama
+});
+
+test('path gambar: PK tanpa sub-folder praktikum; PA tetap boleh', () => {
+  assert.equal(core.safeAsset('anemia/s106c.webp', 'pk'), 'anemia/s106c.webp');
+  assert.equal(core.safeAsset('praktikum/p2/x.webp', 'pk'), null);
+  assert.equal(core.safeAsset('anemia/p2/x.webp', 'pk'), null);
+  assert.equal(core.safeAsset('praktikum/p2/x.webp', 'pa'), 'praktikum/p2/x.webp');
+  assert.equal(core.safeAsset('inflammation/s5.webp'), 'inflammation/s5.webp');
+  assert.equal(core.safeAsset('anemia/s1.webp', 'zz'), null);
+});
+
+test('progres: PA datar dan PK di kunci "pk" tidak saling menimpa', () => {
+  const a = core.mergeProgress({}, 'pa', { kedalaman: 'ringkas', jawab: { 'inflammation-1': 'A' } });
+  const b = core.mergeProgress(a, 'pk', { jawab: { 'anemia-1': 'C' }, paham: { 'anemia#x': 1 } });
+  assert.deepEqual(core.readProgress(b, 'pa').jawab, { 'inflammation-1': 'A' });
+  assert.deepEqual(core.readProgress(b, 'pk').jawab, { 'anemia-1': 'C' });
+  const c = core.mergeProgress(b, 'pa', { kedalaman: 'standar' }); // PA menulis ulang
+  assert.deepEqual(core.readProgress(c, 'pk').paham, { 'anemia#x': 1 });
+  assert.equal(core.readProgress(c, 'pa').pk, undefined);
+  assert.deepEqual(core.readProgress(undefined, 'pk'), core.cleanProgress({}));
+  const big = {}; for (let i = 0; i < 3000; i += 1) big[`bab-${i % 90}#bagian-${i}#${i % 900}`] = 1;
+  assert.throws(() => core.mergeProgress(core.mergeProgress({}, 'pa', { kartu: big }), 'pk', { kartu: big }), /terlalu besar/);
+});
+
+test('paket PK: 34 bab (nomor 1..34), 427 soal, 66 visual', () => {
+  assert.equal(pkBab.length, 34);
+  const ids = pkBab.map((d) => JK(`content/${d}/bab.json`));
+  assert.deepEqual(ids.map((b) => b.no), Array.from({ length: 34 }, (_, i) => i + 1));
+  assert.equal(new Set(ids.map((b) => b.id)).size, 34);
+  const soalFiles = readdirSync(PK + 'content/soal').filter((n) => /^\d\d-.*\.json$/.test(n));
+  assert.equal(soalFiles.length, 34);
+  assert.equal(soalFiles.reduce((n, f) => n + JK('content/soal/' + f).soal.length, 0), 427);
+  assert.equal(readdirSync(PK + 'content/visual').filter((n) => n.endsWith('.json') && n !== '_peta.json').length, 66);
+});
+
+test('paket PK: id bab/soal tidak bentrok dengan PA, id soal unik dan aman sebagai kunci progres', () => {
+  const paIds = new Set(readdirSync(BASE + 'content').filter((n) => /^bab-/.test(n)).map((d) => J(`content/${d}/bab.json`).id));
+  const pkIds = pkBab.map((d) => JK(`content/${d}/bab.json`).id);
+  for (const id of pkIds) { assert.ok(core.isId(id), id); assert.equal(paIds.has(id), false, 'bentrok dengan PA: ' + id); }
+  const paSoal = new Set(); readdirSync(BASE + 'content/soal').filter((n) => n.endsWith('.json')).forEach((f) => J('content/soal/' + f).soal.forEach((q) => paSoal.add(q.id)));
+  const seen = new Set();
+  readdirSync(PK + 'content/soal').filter((n) => n.endsWith('.json')).forEach((f) => JK('content/soal/' + f).soal.forEach((q) => {
+    assert.ok(/^[a-z0-9-]{1,64}$/.test(q.id), q.id); assert.equal(seen.has(q.id), false, 'ganda: ' + q.id); seen.add(q.id);
+    assert.equal(paSoal.has(q.id), false, 'bentrok dengan soal PA: ' + q.id);
+    assert.ok(['mcq', '1234', 'sebab_akibat', 'short'].includes(q.tipe), q.id + ' ' + q.tipe);
+    assert.ok(['dari-pengguna', 'terverifikasi-sumber', 'disimpulkan', 'meragukan'].includes(q.status_kunci), q.id);
+    if (q.opsi && Object.keys(q.opsi).length) assert.ok(q.opsi[q.kunci], 'kunci ada di opsi: ' + q.id);
+  }));
+  assert.equal(seen.size, 427);
+});
+
+test('paket PK: semua gambar yang dirujuk ada, lolos penjaga path, dan punya ukuran', () => {
+  let n = 0;
+  for (const d of pkBab) {
+    const b = JK(`content/${d}/bab.json`);
+    const gambar = JK(`content/${d}/gambar.json`);
+    const meta = JK(`assets/${b.id}/_meta.json`);
+    for (const k of Object.keys(gambar)) {
+      const rel = `${b.id}/${k}.webp`;
+      assert.equal(core.safeAsset(rel, 'pk'), rel, rel);
+      assert.ok(existsSync(PK + 'assets/' + rel), 'berkas ada: ' + rel);
+      assert.ok(meta[k] && meta[k].w > 0 && meta[k].h > 0, 'ukuran: ' + rel); n += 1;
+    }
+    for (const pid of b.urutan) {
+      const p = JK(`content/${d}/${pid}.json`);
+      for (const t of String(p.standar || '').match(/\{\{img:([^}]+)\}\}/g) || []) assert.ok(gambar[t.slice(6, -2)], `token gambar ${t} di ${b.id}/${pid}`);
+    }
+  }
+  assert.ok(n >= 150, 'jumlah gambar ' + n);
+});
+
+test('paket PK: tiap visual yang dirujuk bagian ada dan berjenis dikenal', () => {
+  const peta = JK('content/visual/_peta.json');
+  for (const d of pkBab) {
+    const b = JK(`content/${d}/bab.json`);
+    for (const pid of b.urutan) for (const v of JK(`content/${d}/${pid}.json`).visual || []) {
+      assert.ok(existsSync(PK + `content/visual/${v.id}.json`), 'visual ada: ' + v.id);
+      assert.ok(JENIS.includes(JK(`content/visual/${v.id}.json`).jenis), v.id);
+    }
+  }
+  assert.ok(Object.keys(peta).length > 10);
+});

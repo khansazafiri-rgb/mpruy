@@ -8,7 +8,7 @@ export function toQuestion(q) {
     id: q.id,
     qtype: 'A',
     stem: q.stem,
-    options: Object.keys(q.opsi).sort().map((label) => ({ label, text: q.opsi[label], explanation: exp[label] || '' })),
+    options: Object.keys(q.opsi || {}).sort().map((label) => ({ label, text: q.opsi[label], explanation: exp[label] || '' })),
     answer: q.kunci,
     explanation: (q.pembahasan && q.pembahasan.benar) || '',
   };
@@ -20,7 +20,24 @@ export const KEY_BADGE = {
   disimpulkan: { chip: 'chip-info', icon: 'ℹ️', label: 'Kunci disimpulkan', hint: 'Kunci disimpulkan dari materi, bukan dari kunci resmi.' },
   'terverifikasi-sumber': { chip: 'chip-brand', icon: '✓', label: 'Kunci cocok dengan sumber', hint: 'Kunci cocok dengan slide dosen dan file pengguna.' },
 };
-export const keyBadge = (q) => KEY_BADGE[q.status_kunci] || null;
+// Patologi Klinik: hanya "meragukan" dan "disimpulkan" yang diberi lencana (dua status lain = kunci biasa, tanpa lencana).
+const PK_BADGE = {
+  meragukan: { ...KEY_BADGE.meragukan, label: 'Kunci diragukan, cek dosen' },
+  disimpulkan: { ...KEY_BADGE.disimpulkan, label: 'Kunci disimpulkan' },
+};
+export const keyBadge = (q, mk) => (mk === 'pk' ? PK_BADGE : KEY_BADGE)[q.status_kunci] || null;
+
+/** Soal tanpa pilihan jawaban (mis. tipe "short"): ditampilkan dengan tombol "Tampilkan jawaban". */
+export const hasOptions = (q) => !!q.opsi && Object.keys(q.opsi).length > 0;
+
+/** "Catatan QC" kecil bila qcKunci punya catatan atau usulan; selain itu null. */
+export function qcNote(q) {
+  const c = q.qcKunci;
+  if (!c) return null;
+  const catatan = String(c.catatan || '').trim();
+  const usulan = String(c.usulan || '').trim();
+  return catatan || usulan ? { catatan, usulan } : null;
+}
 
 /** "bab#bagian" -> {bab, bagian}; bagian boleh kosong (soal Farmakologi tidak punya bagian). */
 export function parseLink(ref) {

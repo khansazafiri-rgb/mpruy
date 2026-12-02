@@ -1,5 +1,7 @@
 # Catatan Patologi Anatomi (akses eksklusif FK Universitas Airlangga)
 
+> Fitur ini kini mendukung dua mata kuliah (PA dan Patologi Klinik); lihat `CATATAN_PK.md`. Alamat API/halaman PA di bawah tetap berlaku (alias).
+
 Catatan interaktif 24 bab + latihan soal + praktikum P2–P6. **Hanya** akun yang terhubung ke record kampus resmi
 "FK Universitas Airlangga" (atau admin) yang bisa membuka; ini terpisah dari soal unggahan mahasiswa lain.
 

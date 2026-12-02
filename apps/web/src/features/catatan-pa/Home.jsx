@@ -1,4 +1,4 @@
-// Pintu masuk Catatan Patologi Anatomi: pilihan mode belajar + daftar 24 bab.
+// Pintu masuk satu mata kuliah (PA atau PK): pilihan mode belajar + daftar bab.
 import clsx from 'clsx';
 import { BookOpen, ClipboardList, FlaskConical, Layers, Lock } from 'lucide-react';
 import { Search } from 'lucide-react';
@@ -6,17 +6,18 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
 import { CardSkeleton, ErrorState, ProgressBar } from '@/components/ui';
-import { useProgress, usePaIndex } from './paApi';
-import { PA_BASE } from './paBase';
+import { useProgress, usePaIndex, useSubject } from './paApi';
 
-const MODES = [
+const modesOf = (S) => [
   { key: 'bab', label: 'Bab', desc: 'Catatan bergambar per bagian', icon: BookOpen, to: '#bab' },
-  { key: 'soal', label: 'Latihan soal', desc: 'Soal per bab, kunci dan pembahasan', icon: ClipboardList, to: `${PA_BASE}/soal`, route: true },
-  { key: 'kartu', label: 'Flashcard', desc: 'Hafalkan istilah dan konsep', icon: Layers, to: `${PA_BASE}/flashcard`, route: true },
-  { key: 'praktikum', label: 'Praktikum', desc: 'Lesi, foto, dan Spot Test', icon: FlaskConical, to: `${PA_BASE}/praktikum`, route: true },
+  { key: 'soal', label: 'Latihan soal', desc: 'Soal per bab, kunci dan pembahasan', icon: ClipboardList, to: `${S.base}/soal`, route: true },
+  { key: 'kartu', label: 'Flashcard', desc: 'Hafalkan istilah dan konsep', icon: Layers, to: `${S.base}/flashcard`, route: true },
+  ...(S.praktikum ? [{ key: 'praktikum', label: 'Praktikum', desc: 'Lesi, foto, dan Spot Test', icon: FlaskConical, to: `${S.base}/praktikum`, route: true }] : []),
 ];
 
 export default function Home() {
+  const S = useSubject();
+  const MODES = modesOf(S);
   const { data, error, loading, reload } = usePaIndex();
   const prog = useProgress();
   const nav = useNavigate();
@@ -27,18 +28,18 @@ export default function Home() {
     <div className="pa-home">
       <header className="page-head">
         <p className="eyebrow mb-3"><Lock size={12} className="mr-1 inline" aria-hidden />Akses eksklusif FK Universitas Airlangga</p>
-        <h1 className="page-title">Catatan Patologi Anatomi</h1>
+        <h1 className="page-title">Catatan {S.nama}</h1>
         <p className="page-lead mt-3">
-          {data ? `${bab.length} bab, ${totalSoal} soal latihan, dan praktikum P2–P6.` : 'Catatan interaktif per bab.'} Hanya untuk mahasiswa FK Universitas Airlangga, berbeda dari soal unggahan mahasiswa lain.
+          {data ? `${bab.length} bab, ${totalSoal} soal latihan${S.praktikum ? ', dan praktikum P2–P6' : ' dan flashcard'}.` : 'Catatan interaktif per bab.'} Hanya untuk mahasiswa FK Universitas Airlangga, berbeda dari soal unggahan mahasiswa lain.
         </p>
       </header>
 
-      <MascotTip mascot="kori" mood="wave" size={80}>Halo! Mulai dari <b>Bab</b> untuk membaca catatannya, lalu uji dirimu lewat <b>Latihan soal</b>, <b>Flashcard</b>, dan <b>Spot Test</b> di Praktikum.</MascotTip>
+      <MascotTip mascot="kori" mood="wave" size={80}>Halo! Mulai dari <b>Bab</b> untuk membaca catatannya, lalu uji dirimu lewat <b>Latihan soal</b>{S.praktikum ? <>, <b>Flashcard</b>, dan <b>Spot Test</b> di Praktikum</> : <> dan <b>Flashcard</b></>}.</MascotTip>
 
-      <form role="search" className="pa-searchbox" onSubmit={(e) => { e.preventDefault(); nav(`${PA_BASE}/cari${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`); }}>
-        <label htmlFor="pa-home-q" className="sr-only">Cari di Catatan Patologi Anatomi</label>
+      <form role="search" className="pa-searchbox" onSubmit={(e) => { e.preventDefault(); nav(`${S.base}/cari${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`); }}>
+        <label htmlFor="pa-home-q" className="sr-only">Cari di Catatan {S.nama}</label>
         <Search size={18} aria-hidden className="pa-searchbox-ic" />
-        <input id="pa-home-q" type="search" className="input" placeholder="Cari bab, istilah, atau lesi (mis. nekrosis)" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" enterKeyHint="search" />
+        <input id="pa-home-q" type="search" className="input" placeholder={S.praktikum ? 'Cari bab, istilah, atau lesi (mis. nekrosis)' : 'Cari bab atau istilah (mis. anemia)'} value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" enterKeyHint="search" />
       </form>
 
       <ul className="pa-modes" aria-label="Pilih cara belajar">
@@ -66,7 +67,7 @@ export default function Home() {
               const done = prog.countPaham(b.id);
               return (
                 <li key={b.id}>
-                  <Link to={`${PA_BASE}/bab/${b.id}`} className="card-link pa-chap-card">
+                  <Link to={`${S.base}/bab/${b.id}`} className="card-link pa-chap-card">
                     <span className="pa-chap-no" aria-hidden>{b.no}</span>
                     <span className="min-w-0 flex-1">
                       <b className="card-title block">{b.judul}</b>

@@ -12,7 +12,7 @@ export default function CatatanPaEntry() {
       <span className="min-w-0 flex-1">
         <span className="chip chip-brand">Akses eksklusif FK Universitas Airlangga</span>
         <b className="card-title mt-2 block">Catatan dan soal eksklusif</b>
-        <span className="meta block">Patologi Anatomi: 24 bab bergambar, latihan soal, flashcard, dan praktikum. Patologi Klinik segera hadir.</span>
+        <span className="meta block">Patologi Anatomi dan Patologi Klinik: bab bergambar, skema interaktif, latihan soal, dan flashcard.</span>
       </span>
       <ArrowUpRight size={18} aria-hidden />
     </Link>

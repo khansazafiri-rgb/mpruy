@@ -1,13 +1,20 @@
-// Catatan Patologi Anatomi: baca data dari content/catatan-pa dan jaga akses (hanya FK Universitas Airlangga).
+// Catatan eksklusif kampus (Patologi Anatomi "pa" dan Patologi Klinik "pk"): baca data dari content/catatan-<mk>
+// dan jaga akses (hanya FK Universitas Airlangga).
 // Data TIDAK ada di folder publik web; semua lewat endpoint yang memeriksa kampus akun di setiap permintaan.
 'use strict';
 const root = typeof __hooks !== 'undefined' ? __hooks : __dirname + '/..';
 const util = require(root + '/lib/util.js');
 const core = require(root + '/lib/catatanPaCore.js');
 
-const BASE = root + '/../content/catatan-pa';
 const COLL = 'catatan_pa_progress';
-const PRAKTIKUM = ['p2', 'p3', 'p4', 'p5', 'p6'];
+
+/** Mata kuliah dari alamat; selain pa/pk = 404 (tidak membocorkan apa pun). */
+function subj(mk) {
+  const s = core.subjectOf(mk || 'pa');
+  if (!s) throw new NotFoundError('Mata kuliah tidak ditemukan.');
+  return s;
+}
+const baseOf = (mk) => root + '/../content/' + subj(mk).folder;
 
 const readJson = (path) => JSON.parse(toString($os.readFile(path)));
 const tryJson = (path, fallback) => { try { return readJson(path); } catch (_) { return fallback; } };
@@ -24,7 +31,7 @@ function guard(e) {
     } catch (_) { campus = null; }
   }
   if (!core.canAccess(util.roleOf(user), campus, util.env('MEDCOEL_PA_CAMPUSES'))) {
-    throw new ForbiddenError('Catatan Patologi Anatomi eksklusif untuk mahasiswa FK Universitas Airlangga.');
+    throw new ForbiddenError('Catatan eksklusif ini hanya untuk mahasiswa FK Universitas Airlangga.');
   }
   return user;
 }
@@ -36,46 +43,48 @@ function noStore(e, maxAge) {
   h.set('X-Content-Type-Options', 'nosniff');
 }
 
-function babDirs() {
-  return $os.readDir(BASE + '/content')
+function babDirs(mk) {
+  return $os.readDir(baseOf(mk) + '/content')
     .map((x) => x.name())
     .filter((n) => /^bab-\d{2}-[a-z0-9-]+$/.test(n))
     .sort();
 }
-const dirOf = (id) => babDirs().find((d) => d.replace(/^bab-\d{2}-/, '') === id) || null;
+const dirOf = (mk, id) => babDirs(mk).find((d) => d.replace(/^bab-\d{2}-/, '') === id) || null;
 
 // Nomor berkas soal tidak selalu sama dengan nomor folder bab (mis. Neoplasia), jadi dicari menurut id.
-function soalFile(id) {
-  const hit = $os.readDir(BASE + '/content/soal').map((x) => x.name()).find((n) => n === n.slice(0, 2) + '-' + id + '.json' && /^\d\d-/.test(n));
-  return hit ? BASE + '/content/soal/' + hit : null;
+function soalFile(mk, id) {
+  const hit = $os.readDir(baseOf(mk) + '/content/soal').map((x) => x.name()).find((n) => n === n.slice(0, 2) + '-' + id + '.json' && /^\d\d-/.test(n));
+  return hit ? baseOf(mk) + '/content/soal/' + hit : null;
 }
 
 /** Daftar bab + kelompok soal (24 bab + Farmakologi) dan praktikum. Ringan, dipakai hub dan daftar bab. */
-function index() {
-  const bab = babDirs().map((d) => {
+function index(mk) {
+  const S = subj(mk); const BASE = baseOf(mk);
+  const bab = babDirs(mk).map((d) => {
     const b = readJson(BASE + '/content/' + d + '/bab.json');
-    const sf = soalFile(b.id);
+    const sf = soalFile(mk, b.id);
     const soal = sf ? tryJson(sf, null) : null;
     const jml = {};
     (soal ? soal.soal : []).forEach((q) => { jml[q.subtopik] = (jml[q.subtopik] || 0) + 1; });
     const bagian = (b.urutan || []).map((pid) => {
       const p = tryJson(BASE + '/content/' + d + '/' + pid + '.json', null);
-      return { id: pid, judul: p ? p.judul : pid, soal: p ? (p.soal || []).length : 0, kartu: p ? (p.flashcard || []).length : 0, penekanan: core.emphasis(p ? (p.soal || []).length : 0) };
+      return { id: pid, judul: p ? p.judul : pid, soal: p ? (p.soal || []).length : 0, kartu: p ? (p.flashcard || []).length : 0, penekanan: core.emphasis(p ? (p.soal || []).length : 0, mk) };
     });
     return { id: b.id, no: b.no, judul: b.judul, judulId: b.judulId || '', pembuka: b.pembuka || null, bagian: bagian, jumlahSoal: soal ? soal.jumlah : 0, soalIds: soal ? soal.soal.map((q) => q.id) : [], jumlahKartu: bagian.reduce((s, x) => s + x.kartu, 0) };
   });
   bab.sort((a, b) => a.no - b.no);
-  const far = tryJson(BASE + '/content/soal/25-farmakologi.json', null);
-  const prak = PRAKTIKUM.map((n) => {
+  const far = S.farmakologi ? tryJson(BASE + '/content/soal/25-farmakologi.json', null) : null;
+  const prak = S.praktikum.map((n) => {
     const p = tryJson(BASE + '/content/praktikum-' + n + '.json', null);
     return p ? { id: n, judul: p.judul, jumlahLesi: (p.lesi || []).length } : null;
   }).filter(Boolean);
-  return { bab: bab, farmakologi: far ? { id: 'farmakologi', judul: 'Farmakologi', jumlahSoal: far.jumlah, soalIds: far.soal.map((q) => q.id) } : null, praktikum: prak };
+  return { mk: S.id, nama: S.nama, bab: bab, farmakologi: far ? { id: 'farmakologi', judul: 'Farmakologi', jumlahSoal: far.jumlah, soalIds: far.soal.map((q) => q.id) } : null, praktikum: prak };
 }
 
 /** Satu bab utuh: metadata, semua bagian, gambar (+ukuran), glosarium, dan spesifikasi visual. Dimuat lazy per bab. */
-function chapter(id) {
-  const d = core.isId(id) ? dirOf(id) : null;
+function chapter(mk, id) {
+  const BASE = baseOf(mk);
+  const d = core.isId(id) ? dirOf(mk, id) : null;
   if (!d) throw new NotFoundError('Bab tidak ditemukan.');
   const dir = BASE + '/content/' + d;
   const meta = readJson(dir + '/bab.json');
@@ -102,18 +111,20 @@ function chapter(id) {
 }
 
 /** Indeks pencarian ringkas lintas bab, bagian, glosarium, dan lesi praktikum. Dibuat sekali lalu disimpan di memori server. */
-function searchIndex() {
-  const hit = $app.store().get('paSearchIndex');
+function searchIndex(mk) {
+  const S = subj(mk); const BASE = baseOf(mk);
+  const cache = 'paSearchIndex:' + S.id;
+  const hit = $app.store().get(cache);
   if (hit) return JSON.parse(hit);
   const cut = (t, n) => { const x = String(t || ''); return x.length > n ? x.slice(0, n - 1) + '…' : x; };
-  const idx = index();
+  const idx = index(mk);
   const glosarium = [];
   idx.bab.forEach((b) => {
     const g = tryJson(BASE + '/content/glosarium-' + b.id + '.json', { istilah: [] });
     (g.istilah || []).forEach((x) => glosarium.push({ b: b.id, k: x.k, t: x.t, a: cut(x.a, 180) }));
   });
   const lesi = [];
-  PRAKTIKUM.forEach((n) => {
+  S.praktikum.forEach((n) => {
     const p = tryJson(BASE + '/content/praktikum-' + n + '.json', null);
     if (p) (p.lesi || []).forEach((l) => lesi.push({ p: n, id: l.id, nama: l.nama, organ: l.organ || '', kelompok: l.kelompok || '', ciri: cut(l.ciriKunci, 140) }));
   });
@@ -122,27 +133,27 @@ function searchIndex() {
     glosarium: glosarium,
     lesi: lesi,
   };
-  $app.store().set('paSearchIndex', JSON.stringify(out));
+  $app.store().set(cache, JSON.stringify(out));
   return out;
 }
 
-function soal(id) {
-  const f = core.isId(id) ? soalFile(id) : null;
+function soal(mk, id) {
+  const f = core.isId(id) ? soalFile(mk, id) : null;
   const data = f ? tryJson(f, null) : null;
   if (!data) throw new NotFoundError('Soal tidak ditemukan.');
   return data;
 }
 
-function praktikum(n) {
-  if (PRAKTIKUM.indexOf(n) < 0) throw new NotFoundError('Praktikum tidak ditemukan.');
-  return readJson(BASE + '/content/praktikum-' + n + '.json');
+function praktikum(mk, n) {
+  if (subj(mk).praktikum.indexOf(n) < 0) throw new NotFoundError('Praktikum tidak ditemukan.');
+  return readJson(baseOf(mk) + '/content/praktikum-' + n + '.json');
 }
 
-function asset(e, path) {
-  const p = core.safeAsset(path);
+function asset(e, mk, path) {
+  const p = core.safeAsset(path, mk);
   if (!p) throw new NotFoundError('Gambar tidak ditemukan.');
   let bytes;
-  try { bytes = $os.readFile(BASE + '/assets/' + p); } catch (_) { throw new NotFoundError('Gambar tidak ditemukan.'); }
+  try { bytes = $os.readFile(baseOf(mk) + '/assets/' + p); } catch (_) { throw new NotFoundError('Gambar tidak ditemukan.'); }
   noStore(e, 86400);
   return e.blob(200, 'image/webp', bytes);
 }
@@ -150,20 +161,23 @@ function asset(e, path) {
 function progressRecord(app, userId) {
   try { return app.findFirstRecordByFilter(COLL, 'user = {:u}', { u: userId }); } catch (_) { return null; }
 }
-function getProgress(user, app) {
+function getProgress(user, app, mk) {
+  subj(mk);
   const r = progressRecord(app, user.id);
-  return core.cleanProgress(r ? util.recJson(r, 'data', {}) : {});
+  return core.readProgress(r ? util.recJson(r, 'data', {}) : {}, mk || 'pa');
 }
-function putProgress(user, app, body) {
-  let clean;
-  try { clean = core.cleanProgress(body); } catch (err) { throw new BadRequestError(String(err.message || err)); }
+function putProgress(user, app, body, mk) {
+  subj(mk);
+  const m = mk || 'pa';
+  let out;
   app.runInTransaction((tx) => {
     let r = progressRecord(tx, user.id);
     if (!r) { r = new Record(tx.findCollectionByNameOrId(COLL)); r.set('user', user.id); }
-    r.set('data', clean);
+    try { out = core.mergeProgress(util.recJson(r, 'data', {}), m, body); } catch (err) { throw new BadRequestError(String(err.message || err)); }
+    r.set('data', out);
     tx.save(r);
   });
-  return clean;
+  return core.readProgress(out, m);
 }
 
 /** Pembungkus handler: periksa akses, jalankan fn, kirim JSON (cache privat opsional). */

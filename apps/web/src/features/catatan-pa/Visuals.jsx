@@ -4,6 +4,7 @@ import clsx from 'clsx';
 import { AlertTriangle, ChevronRight, Play, RotateCcw, Undo2 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Rich } from './Blocks';
+import { useSubject } from './paApi';
 
 const NADA = { bad: 'bad', good: 'good', info: 'info', warn: 'warn' };
 const nada = (n) => `pa-n-${NADA[n] || 'neu'}`;
@@ -262,6 +263,7 @@ const KIND = { alur: Alur, banding: Banding, tahap: Tahap, kurva: Kurva, pohon: 
 
 /** Satu visual interaktif dengan lencana "Skema interaktif" dan ⚠️ untuk status perlu-dicek. */
 export default function Visual({ spec, glos }) {
+  const { praktikum } = useSubject();
   const Body = KIND[spec.jenis];
   if (!Body) return null;
   const check = spec.statusVisual === 'perlu-dicek';
@@ -269,11 +271,12 @@ export default function Visual({ spec, glos }) {
     <figure className="pa-viz">
       <header>
         <p className="pa-viz-t">{spec.judul}</p>
-        <span className="chip chip-info">Skema interaktif (bukan preparat sebenarnya)</span>
+        <span className="chip chip-info">{praktikum ? 'Skema interaktif (bukan preparat sebenarnya)' : 'Skema interaktif'}</span>
         {check && <span className="chip chip-warn" title={spec.sumberCek || ''}><AlertTriangle size={13} aria-hidden /> Perlu dicek</span>}
       </header>
       <Body spec={spec} glos={glos} />
       {spec.caption && <figcaption>{spec.caption}</figcaption>}
+      {spec.luarBab && <p className="pa-viz-note meta"><b>Catatan sumber:</b> {spec.luarBab}</p>}
       {check && spec.sumberCek && <p className="pa-viz-check"><AlertTriangle size={14} aria-hidden /> {spec.sumberCek}</p>}
     </figure>
   );
