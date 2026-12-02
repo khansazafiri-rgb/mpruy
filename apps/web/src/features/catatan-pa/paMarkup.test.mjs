@@ -44,5 +44,6 @@ test('sectionFlow: kedalaman baca dan elemen yang tidak dipanggil token', () => 
 });
 
 test('penekanan', () => {
-  assert.deepEqual([0, 1, 2, 3, 4, 7].map(emphasisOf), ['dasar', 'dasar', 'penting', 'penting', 'sering', 'sering']);
+  assert.deepEqual([0, 1, 2, 3, 4, 7].map((n) => emphasisOf(n)), ['dasar', 'dasar', 'penting', 'penting', 'sering', 'sering']);
+  assert.deepEqual([0, 1, 2, 3, 4, 7].map((n) => emphasisOf(n, [3, 2])), ['dasar', 'dasar', 'penting', 'sering', 'sering', 'sering']); // Patologi Klinik
 });

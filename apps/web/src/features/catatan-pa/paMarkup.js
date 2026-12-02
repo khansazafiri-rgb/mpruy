@@ -156,7 +156,8 @@ export const EMPHASIS = {
   penting: { emoji: '🟡', label: 'Penting', chip: 'chip-warn' },
   dasar: { emoji: '🟢', label: 'Dasar', chip: 'chip-brand' },
 };
-export const emphasisOf = (n) => (n >= 4 ? 'sering' : n >= 2 ? 'penting' : 'dasar');
+/** t = [ambang sering, ambang penting] mata kuliah; bawaan PA (≥4 / 2–3). */
+export const emphasisOf = (n, t = [4, 2]) => (n >= t[0] ? 'sering' : n >= t[1] ? 'penting' : 'dasar');
 
 export const KOTAK = {
   intuisi: { icon: '💡', label: 'Intuisi', tone: 'info' },

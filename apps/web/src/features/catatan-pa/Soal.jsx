@@ -9,20 +9,34 @@ import RichContent from '@/components/RichContent';
 import { OptionList } from '@/components/QuestionView';
 import { EmptyState, ErrorState, PageLoader, ProgressBar, Segmented } from '@/components/ui';
 import { Figure } from './Blocks';
-import { useProgress, usePaIndex, useSoal } from './paApi';
-import { PA_BASE } from './paBase';
-import { boardPageOf, boardPages, filterSoal, groupStats, keyBadge, MODES, parseLink, statsOf, statusOf, toQuestion } from './paSoal';
+import { useProgress, usePaIndex, useSoal, useSubject } from './paApi';
+import { boardPageOf, boardPages, filterSoal, groupStats, hasOptions, keyBadge, MODES, parseLink, qcNote, statsOf, statusOf, toQuestion } from './paSoal';
 
-const refTo = (ref) => { const l = parseLink(ref); return l ? `${PA_BASE}/bab/${l.bab}${l.bagian ? `#${l.bagian}` : ''}` : null; };
+const refToIn = (base) => (ref) => { const l = parseLink(ref); return l ? `${base}/bab/${l.bab}${l.bagian ? `#${l.bagian}` : ''}` : null; };
+
+function QcNote({ qc }) {
+  return (
+    <aside className="pa-qc" aria-label="Catatan QC">
+      <p className="pa-qc-h">Catatan QC</p>
+      {qc.catatan && <p>{qc.catatan}</p>}
+      {qc.usulan && <p><b>Usulan:</b> {qc.usulan}</p>}
+    </aside>
+  );
+}
 
 function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
+  const S = useSubject();
+  const refTo = refToIn(S.base);
   const q = useMemo(() => toQuestion(raw), [raw]);
   const saved = prog.data.jawab[raw.id] || '';
   const [pick, setPick] = useState('');
   const revealed = !!saved;
   const value = revealed ? saved : pick;
   const correct = revealed && saved === raw.kunci;
-  const badge = keyBadge(raw);
+  const badge = keyBadge(raw, S.mk);
+  const open = hasOptions(raw);
+  const [shown, setShown] = useState(false); // soal tanpa opsi: jawaban dibuka tanpa dicatat sebagai benar/salah
+  const qc = qcNote(raw);
   const link = refTo(raw.tautanBagian);
   const extra = raw.pembahasanPengguna && raw.pembahasanPengguna.trim() !== (raw.pembahasan.benar || '').trim() ? raw.pembahasanPengguna : '';
   return (
@@ -42,16 +56,35 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
       {raw.catatanGambar && <p className="pa-soal-note" role="note">ℹ️ {raw.catatanGambar} Soal ini dijelaskan lewat teksnya.</p>}
       {raw.catatan && <p className="pa-soal-note" role="note">{raw.catatan}</p>}
 
-      <div className="mt-4"><OptionList q={q} value={value} onChange={setPick} revealed={revealed} disabled={revealed} /></div>
+      {open && <div className="mt-4"><OptionList q={q} value={value} onChange={setPick} revealed={revealed} disabled={revealed} /></div>}
 
-      {!revealed && (
+      {!open && (
+        <div className="pa-soal-open">
+          <p className="meta">Soal ini tidak punya pilihan jawaban. Pikirkan jawabanmu dulu, lalu buka.</p>
+          {!shown ? <button type="button" className="btn-primary mt-3" onClick={() => setShown(true)}>Tampilkan jawaban</button> : (
+            <>
+              <section className="question-explanation">
+                <h3 className="mb-2 font-display text-base font-semibold">Jawaban dan pembahasan</h3>
+                <RichContent value={q.explanation} />
+              </section>
+              {qc && <QcNote qc={qc} />}
+              <div className="pa-soal-actions">
+                {link && <Link to={link} className="btn-secondary btn-sm">Lihat bagian terkait <ArrowRight size={15} aria-hidden /></Link>}
+                <button type="button" className="btn-ghost btn-sm" onClick={() => setShown(false)}><RotateCcw size={15} aria-hidden /> Sembunyikan</button>
+              </div>
+            </>
+          )}
+        </div>
+      )}
+
+      {open && !revealed && (
         <div className="pa-soal-actions">
           <button type="button" className="btn-primary" disabled={!pick} onClick={() => prog.answer(raw.id, pick, pick === raw.kunci)}>Periksa jawaban</button>
           {!pick && <span className="meta">Pilih satu jawaban dulu.</span>}
         </div>
       )}
 
-      {revealed && (
+      {open && revealed && (
         <>
           <p className={clsx('answer-status mt-5 flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold', correct ? 'bg-brand-soft text-brand-dark' : 'bg-coral-soft text-coral')} role="status">
             {correct ? <CheckCircle2 size={20} aria-hidden /> : <XCircle size={20} aria-hidden />}
@@ -67,6 +100,7 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
               {extra && <div className="pa-soal-extra"><p className="meta mb-1">Pembahasan dari file kuliah</p><RichContent value={extra} /></div>}
             </section>
           )}
+          {qc && <QcNote qc={qc} />}
           <details className="pa-soal-src">
             <summary>Sumber kunci</summary>
             <p>{raw.sumberKunci}</p>
@@ -161,6 +195,7 @@ function Papan({ list, pos, status, onPick }) {
 }
 
 export default function Soal() {
+  const S = useSubject();
   const [sp, setSp] = useSearchParams();
   const index = usePaIndex().data;
   const prog = useProgress();
@@ -233,7 +268,7 @@ export default function Soal() {
     return (
       <div className="pa-soal-page">
         <header className="page-head">
-          <Link to={PA_BASE} className="pa-back"><ArrowLeft size={16} aria-hidden /> Patologi Anatomi</Link>
+          <Link to={S.base} className="pa-back"><ArrowLeft size={16} aria-hidden /> {S.nama}</Link>
           <h1 className="page-title mt-2">Latihan soal</h1>
           <p className="page-lead mt-2">{totalAll} soal dengan kunci dan pembahasan. Soal yang salah dicatat supaya mudah diulang.</p>
         </header>

@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { filterSoal, idToGroup, keyBadge, parseLink, statsOf, statusOf, toQuestion } from './paSoal.js';
+import { filterSoal, hasOptions, idToGroup, keyBadge, parseLink, qcNote, statsOf, statusOf, toQuestion } from './paSoal.js';
 
 const SOAL = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../../pocketbase/content/catatan-pa/content/soal');
 const load = (f) => JSON.parse(fs.readFileSync(path.join(SOAL, f), 'utf8'));
@@ -79,4 +79,27 @@ test('papan nomor: ≤100 satu halaman, >100 per 50', () => {
 test('groupStats menghitung dikerjakan dan salah', () => {
   assert.deepEqual(groupStats(['a', 'b', 'c'], { jawab: { a: 'A', b: 'B' }, salah: { b: 1 } }), { total: 3, done: 2, wrong: 1 });
   assert.deepEqual(groupStats(undefined, undefined), { total: 0, done: 0, wrong: 0 });
+});
+
+test('PK: lencana hanya meragukan/disimpulkan, soal tanpa opsi, catatan QC', () => {
+  assert.equal(keyBadge({ status_kunci: 'terverifikasi-sumber' }, 'pk'), null);
+  assert.equal(keyBadge({ status_kunci: 'terverifikasi-sumber' }, 'pa').label, 'Kunci cocok dengan sumber');
+  assert.equal(keyBadge({ status_kunci: 'dari-pengguna' }, 'pk'), null);
+  assert.equal(keyBadge({ status_kunci: 'meragukan' }, 'pk').label, 'Kunci diragukan, cek dosen');
+  assert.equal(keyBadge({ status_kunci: 'disimpulkan' }, 'pk').label, 'Kunci disimpulkan');
+  assert.equal(hasOptions({ opsi: { A: 'x' } }), true); assert.equal(hasOptions({ opsi: {} }), false); assert.equal(hasOptions({}), false);
+  assert.deepEqual(toQuestion({ id: 's', stem: 'x', kunci: '', pembahasan: { benar: 'jawab' } }).options, []);
+  assert.equal(qcNote({}), null); assert.equal(qcNote({ qcKunci: { hasil: 'setuju', catatan: '', usulan: '' } }), null);
+  assert.deepEqual(qcNote({ qcKunci: { catatan: ' cek slide ', usulan: '' } }), { catatan: 'cek slide', usulan: '' });
+});
+test('paket PK: semua soal dapat dikonversi dan tipe 1234 / sebab_akibat tetap pilihan A-E', () => {
+  const PK = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../../pocketbase/content/catatan-pk/content/soal');
+  let n = 0; let tanpa = 0;
+  for (const f of fs.readdirSync(PK).filter((x) => x.endsWith('.json'))) for (const q of JSON.parse(fs.readFileSync(path.join(PK, f), 'utf8')).soal) {
+    const c = toQuestion(q); n += 1;
+    if (!hasOptions(q)) { tanpa += 1; assert.equal(c.options.length, 0); continue; }
+    assert.ok(c.options.length >= 2 && c.options.every((o) => /^[A-E]$/.test(o.label)), q.id);
+    assert.ok(c.options.some((o) => o.label === q.kunci), q.id);
+  }
+  assert.equal(n, 427); assert.equal(tanpa, 1);
 });

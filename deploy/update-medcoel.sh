@@ -374,6 +374,17 @@ verify_user() {
       [ "$(code_of "$a/catatan-pa/cari-indeks")" = 404 ] && echo "  info  versi ini belum punya pencarian (cari-indeks)" || chk "Catatan PA: indeks pencarian" 200 "$(acode "$a/catatan-pa/cari-indeks")"
     else for p in akses index soal/inflammation progres; do chk "Catatan PA ditolak untuk non-FK UNAIR: $p" 403 "$(acode "$a/catatan-pa/$p")"; done; fi
   fi
+  if [ "$(code_of "$a/catatan/pk/akses")" = 401 ]; then   # Patologi Klinik (ada sejak dua mata kuliah)
+    if [ "$fk" = yes ]; then
+      chk "Catatan PK: akses FK UNAIR" 200 "$(acode "$a/catatan/pk/akses")"
+      [ "$(acurl "$a/catatan/pk/index" | jget 'len(d["bab"])')" = 34 ] && chk "Catatan PK: 34 bab" 1 1 || chk "Catatan PK: 34 bab" 1 0
+      chk "Catatan PK: bab Anemia" 200 "$(acode "$a/catatan/pk/bab/anemia")"
+      chk "Catatan PK: gambar" 200 "$(acode "$a/catatan/pk/aset/anemia/s106c.webp")"
+      chk "Catatan PK: soal Anemia" 200 "$(acode "$a/catatan/pk/soal/anemia")"
+      chk "Catatan PK: progres" 200 "$(acode "$a/catatan/pk/progres")"
+      chk "Catatan PK: tidak ada praktikum" 404 "$(acode "$a/catatan/pk/praktikum/p2")"
+    else for p in akses index soal/anemia progres aset/anemia/s106c.webp; do chk "Catatan PK ditolak untuk non-FK UNAIR: $p" 403 "$(acode "$a/catatan/pk/$p")"; done; fi
+  fi
 }
 verify_admin() {
   local a="$PUBLIC_URL/api/medcoel"

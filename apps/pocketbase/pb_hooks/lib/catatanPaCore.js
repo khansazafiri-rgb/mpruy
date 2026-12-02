@@ -23,23 +23,40 @@ function canAccess(role, campus, allowedRaw) {
   return allowedCampuses(allowedRaw).indexOf(norm(campus.name)) >= 0;
 }
 
+// Mata kuliah di dalam akses eksklusif. Data tiap mata kuliah ada di content/<folder>; hak aksesnya sama.
+// emphasis = [ambang "sering", ambang "penting"] (jumlah soal per bagian). PK punya rata-rata soal per bab lebih sedikit.
+const SUBJECTS = {
+  pa: { id: 'pa', folder: 'catatan-pa', nama: 'Patologi Anatomi', emphasis: [4, 2], praktikum: ['p2', 'p3', 'p4', 'p5', 'p6'], farmakologi: true },
+  pk: { id: 'pk', folder: 'catatan-pk', nama: 'Patologi Klinik', emphasis: [3, 2], praktikum: [], farmakologi: false },
+};
+const subjectOf = (mk) => (Object.prototype.hasOwnProperty.call(SUBJECTS, mk) ? SUBJECTS[mk] : null);
+
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const isId = (s) => typeof s === 'string' && s.length <= 64 && ID.test(s);
 
 const ASSET = /^(?:[a-z0-9]+(?:-[a-z0-9]+)*\/(?:p[2-6]\/)?[A-Za-z0-9][A-Za-z0-9._-]{0,80}\.webp)$/;
-/** Jalur gambar yang boleh dilayani: <folder>/<berkas>.webp atau praktikum/pN/<berkas>.webp. Tanpa "..", tanpa titik di depan. */
-function safeAsset(path) {
+/**
+ * Jalur gambar yang boleh dilayani: <folder>/<berkas>.webp, dan untuk mata kuliah yang punya praktikum juga
+ * praktikum/pN/<berkas>.webp. Tanpa "..", tanpa titik di depan. Mata kuliah tanpa praktikum (PK) tidak boleh sub-folder.
+ */
+function safeAsset(path, mk) {
+  const s = subjectOf(mk || 'pa');
+  if (!s) return null;
   const p = String(path || '');
   if (p.length > 160 || p.indexOf('..') >= 0 || p.indexOf('//') >= 0 || p.charAt(0) === '/') return null;
   if (!ASSET.test(p)) return null;
-  if (/^[a-z0-9-]+\/p[2-6]\//.test(p) && p.split('/')[0] !== 'praktikum') return null;
+  const parts = p.split('/');
+  const sub = /^p[2-6]$/.test(parts[1] || '') && parts.length === 3;
+  if (sub && (!s.praktikum.length || parts[0] !== 'praktikum')) return null;
+  if (!sub && parts.length !== 2) return null;
   return p;
 }
 
-/** 🔴 sering / 🟡 penting / 🟢 dasar dari jumlah soal per bagian. */
-function emphasis(n) {
+/** 🔴 sering / 🟡 penting / 🟢 dasar dari jumlah soal per bagian; ambangnya per mata kuliah (PA ≥4/2–3, PK ≥3/2). */
+function emphasis(n, mk) {
   const k = Number(n) || 0;
-  return k >= 4 ? 'sering' : k >= 2 ? 'penting' : 'dasar';
+  const t = (subjectOf(mk || 'pa') || SUBJECTS.pa).emphasis;
+  return k >= t[0] ? 'sering' : k >= t[1] ? 'penting' : 'dasar';
 }
 
 const MAX_PROGRESS_BYTES = 120000;
@@ -70,4 +87,25 @@ function cleanProgress(raw) {
   return out;
 }
 
-module.exports = { DEFAULT_CAMPUSES, norm, allowedCampuses, canAccess, isId, safeAsset, emphasis, cleanProgress, MAX_PROGRESS_BYTES };
+const DB_PROGRESS_MAX = 145000; // batas kolom JSON di migrasi = 150000
+
+/**
+ * Progres satu akun disimpan dalam satu baris: bagian Patologi Anatomi tetap datar (seperti sebelum ada PK),
+ * bagian Patologi Klinik di kunci "pk". Membaca satu mata kuliah selalu lewat cleanProgress.
+ */
+function readProgress(stored, mk) {
+  const s = stored && typeof stored === 'object' ? stored : {};
+  return cleanProgress(mk === 'pk' ? s.pk : s);
+}
+
+/** Gabungkan progres baru satu mata kuliah ke data tersimpan tanpa menyentuh mata kuliah lain. */
+function mergeProgress(stored, mk, incoming) {
+  const s = stored && typeof stored === 'object' ? stored : {};
+  const clean = cleanProgress(incoming);
+  const other = mk === 'pk' ? cleanProgress(s) : (s.pk ? cleanProgress(s.pk) : null);
+  const out = mk === 'pk' ? Object.assign({}, other, { pk: clean }) : Object.assign({}, clean, other ? { pk: other } : {});
+  if (JSON.stringify(out).length > DB_PROGRESS_MAX) throw new Error('Progres terlalu besar.');
+  return out;
+}
+
+module.exports = { SUBJECTS, subjectOf, readProgress, mergeProgress, DEFAULT_CAMPUSES, norm, allowedCampuses, canAccess, isId, safeAsset, emphasis, cleanProgress, MAX_PROGRESS_BYTES };

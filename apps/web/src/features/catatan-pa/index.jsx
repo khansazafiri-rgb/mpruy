@@ -6,37 +6,40 @@ import { EmptyState, ErrorState, PageLoader } from '@/components/ui';
 import '@/styles/cards.css';
 import '@/styles/catatan-pa.css';
 import Hub from './Hub';
-import { HUB, PA_BASE } from './paBase';
+import { HUB, PA_BASE, SUBJECT_LIST } from './paBase';
 import ChapterPage from './ChapterPage';
 import Home from './Home';
 import Cari from './Cari';
 import { FlashcardBab, FlashcardList } from './Flashcard';
 import { PraktikumList, PraktikumModul } from './Praktikum';
 import Soal from './Soal';
-import { ProgressProvider, useAccess } from './paApi';
+import { ProgressProvider, SubjectProvider, useAccess } from './paApi';
 
-function PaShell() {
+// Satu mata kuliah: bilah lokasi, progres terpisah per mata kuliah, dan rute yang sama (praktikum hanya bila ada datanya).
+function SubjectShell({ subject }) {
   return (
-    <ProgressProvider>
-      <div className="pa-root">
-        <nav className="pa-bar" aria-label="Lokasi">
-          <Link to={HUB} className="pa-bar-l">Akses eksklusif</Link>
-          <ChevronRight size={14} aria-hidden className="pa-bar-sep" />
-          <Link to={PA_BASE} className="pa-bar-t">Patologi Anatomi</Link>
-        </nav>
-        <Routes>
-          <Route index element={<Home />} />
-          <Route path="bab/:id" element={<ChapterPage />} />
-          <Route path="soal" element={<Soal />} />
-          <Route path="flashcard" element={<FlashcardList />} />
-          <Route path="flashcard/:id" element={<FlashcardBab />} />
-          <Route path="praktikum" element={<PraktikumList />} />
-          <Route path="praktikum/:n" element={<PraktikumModul />} />
-          <Route path="cari" element={<Cari />} />
-          <Route path="*" element={<Navigate to={PA_BASE} replace />} />
-        </Routes>
-      </div>
-    </ProgressProvider>
+    <SubjectProvider subject={subject}>
+      <ProgressProvider key={subject.mk} subject={subject}>
+        <div className="pa-root">
+          <nav className="pa-bar" aria-label="Lokasi">
+            <Link to={HUB} className="pa-bar-l">Akses eksklusif</Link>
+            <ChevronRight size={14} aria-hidden className="pa-bar-sep" />
+            <Link to={subject.base} className="pa-bar-t">{subject.nama}</Link>
+          </nav>
+          <Routes>
+            <Route index element={<Home />} />
+            <Route path="bab/:id" element={<ChapterPage />} />
+            <Route path="soal" element={<Soal />} />
+            <Route path="flashcard" element={<FlashcardList />} />
+            <Route path="flashcard/:id" element={<FlashcardBab />} />
+            {subject.praktikum && <Route path="praktikum" element={<PraktikumList />} />}
+            {subject.praktikum && <Route path="praktikum/:n" element={<PraktikumModul />} />}
+            <Route path="cari" element={<Cari />} />
+            <Route path="*" element={<Navigate to={subject.base} replace />} />
+          </Routes>
+        </div>
+      </ProgressProvider>
+    </SubjectProvider>
   );
 }
 
@@ -49,8 +52,8 @@ function Legacy() {
 function Shell() {
   return (
     <Routes>
-      <Route index element={<ProgressProvider><div className="pa-root"><Hub /></div></ProgressProvider>} />
-      <Route path="patologi-anatomi/*" element={<PaShell />} />
+      <Route index element={<div className="pa-root"><Hub /></div>} />
+      {SUBJECT_LIST.map((x) => <Route key={x.mk} path={`${x.slug}/*`} element={<SubjectShell subject={x} />} />)}
       {['bab/*', 'soal', 'flashcard/*', 'praktikum/*', 'cari'].map((p) => <Route key={p} path={p} element={<Legacy />} />)}
       <Route path="*" element={<Navigate to={HUB} replace />} />
     </Routes>
@@ -63,7 +66,7 @@ export default function CatatanPa() {
   if (error?.status === 403) {
     return (
       <EmptyState icon={Lock} title="Khusus mahasiswa FK Universitas Airlangga" action={<Link to="/mata-kuliah" className="btn-primary">Kembali ke Mata kuliah</Link>}>
-        Catatan Patologi Anatomi ini akses eksklusif untuk mahasiswa FK Universitas Airlangga. Bila kamu mahasiswa FK Universitas Airlangga, pastikan prodi dan kampus di <Link to="/profil" className="font-semibold underline">Profil</Link> sudah benar.
+        Catatan Patologi Anatomi dan Patologi Klinik ini akses eksklusif untuk mahasiswa FK Universitas Airlangga. Bila kamu mahasiswa FK Universitas Airlangga, pastikan prodi dan kampus di <Link to="/profil" className="font-semibold underline">Profil</Link> sudah benar.
       </EmptyState>
     );
   }

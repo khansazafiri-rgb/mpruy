@@ -5,12 +5,12 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import FlashcardDeck from '@/components/FlashcardDeck';
 import MascotTip from '@/components/MascotTip';
 import { EmptyState, ErrorState, PageLoader } from '@/components/ui';
-import { usePaChapter, usePaIndex } from './paApi';
-import { PA_BASE } from './paBase';
+import { usePaChapter, usePaIndex, useSubject } from './paApi';
 
 const knownIn = (key) => { try { return Object.keys(JSON.parse(localStorage.getItem(`medcoel.kartu.hafal.${key}`) || '{}') || {}).length; } catch { return 0; } };
 
 export function FlashcardList() {
+  const S = useSubject();
   const { data, error, loading, reload } = usePaIndex();
   if (loading) return <PageLoader />;
   if (error) return <ErrorState onRetry={reload}>{error.message}</ErrorState>;
@@ -18,7 +18,7 @@ export function FlashcardList() {
   return (
     <div className="pa-home">
       <header className="page-head">
-        <Link to={PA_BASE} className="pa-back"><ArrowLeft size={16} aria-hidden /> Patologi Anatomi</Link>
+        <Link to={S.base} className="pa-back"><ArrowLeft size={16} aria-hidden /> {S.nama}</Link>
         <h1 className="page-title mt-2">Flashcard</h1>
         <p className="page-lead mt-2">{bab.reduce((n, b) => n + b.jumlahKartu, 0)} kartu dari {bab.length} bab. Balik kartu, tandai hafal, dan kartu yang belum hafal muncul lagi.</p>
       </header>
@@ -27,7 +27,7 @@ export function FlashcardList() {
           const known = knownIn(`pa.${b.id}`);
           return (
             <li key={b.id}>
-              <Link to={`${PA_BASE}/flashcard/${b.id}`} className="card-link pa-chap-card">
+              <Link to={`${S.base}/flashcard/${b.id}`} className="card-link pa-chap-card">
                 <span className="pa-chap-no" aria-hidden>{b.no}</span>
                 <span className="min-w-0 flex-1">
                   <b className="card-title block">{b.judul}</b>
@@ -43,6 +43,7 @@ export function FlashcardList() {
 }
 
 export function FlashcardBab() {
+  const S = useSubject();
   const { id } = useParams();
   const [sp, setSp] = useSearchParams();
   const bagian = sp.get('bagian') || '';
@@ -55,7 +56,7 @@ export function FlashcardBab() {
   return (
     <div className="pa-home">
       <header className="page-head">
-        <Link to={`${PA_BASE}/flashcard`} className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua flashcard</Link>
+        <Link to={`${S.base}/flashcard`} className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua flashcard</Link>
         <p className="eyebrow mt-3">Bab {data.bab.no}</p>
         <h1 className="page-title">{data.bab.judul}</h1>
         <label className="pa-field mt-4 max-w-md"><span className="label">Bagian</span>
