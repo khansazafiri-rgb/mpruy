@@ -11,8 +11,8 @@ export default function CatatanPaEntry() {
       <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-line bg-surface text-brand" aria-hidden><Lock size={18} /></span>
       <span className="min-w-0 flex-1">
         <span className="chip chip-brand">Akses eksklusif FK Universitas Airlangga</span>
-        <b className="card-title mt-2 block">Catatan Patologi Anatomi</b>
-        <span className="meta block">24 bab bergambar, latihan soal, flashcard, dan praktikum.</span>
+        <b className="card-title mt-2 block">Catatan dan soal eksklusif</b>
+        <span className="meta block">Patologi Anatomi: 24 bab bergambar, latihan soal, flashcard, dan praktikum. Patologi Klinik segera hadir.</span>
       </span>
       <ArrowUpRight size={18} aria-hidden />
     </Link>

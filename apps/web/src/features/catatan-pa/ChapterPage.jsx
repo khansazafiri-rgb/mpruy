@@ -7,10 +7,11 @@ import MascotTip from '@/components/MascotTip';
 import { ErrorState, Modal, PageLoader, ProgressBar, Segmented } from '@/components/ui';
 import { CekDiri, DataTable, Figure, Kotak, PartCards, Rantai, Rich } from './Blocks';
 import { useProgress, usePaChapter, usePaIndex } from './paApi';
+import { PA_BASE } from './paBase';
 import { EMPHASIS, emphasisOf, markGlossary, sectionFlow } from './paMarkup';
 import Visual from './Visuals';
 
-const refTo = (ref) => { const [b, p] = String(ref).split('#'); return `/catatan-pa/bab/${b}${p ? `#${p}` : ''}`; };
+const refTo = (ref) => { const [b, p] = String(ref).split('#'); return `${PA_BASE}/bab/${b}${p ? `#${p}` : ''}`; };
 
 const DEPTHS = [
   { value: 'dari-nol', label: 'Dari nol' },
@@ -114,7 +115,7 @@ export default function ChapterPage() {
   return (
     <article className="pa-chapter">
       <header className="pa-chap-head">
-        <Link to="/catatan-pa" className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua bab</Link>
+        <Link to={PA_BASE} className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua bab</Link>
         <p className="eyebrow mt-3">Bab {bab.no}</p>
         <h1 className="page-title">{bab.judul}</h1>
         {bab.judulId && <p className="page-lead mt-2">{bab.judulId}</p>}
@@ -160,7 +161,7 @@ export default function ChapterPage() {
                   </div>
                   <div className="pa-part-chips">
                     <span className={clsx('chip', em.chip)} title={`${n} soal latihan di bagian ini`}><span aria-hidden>{em.emoji}</span> {em.label}</span>
-                    {n > 0 ? <Link to={`/catatan-pa/soal?bab=${bab.id}&bagian=${p.id}`} className="pa-link pa-practice">Latihan {n} soal <ArrowRight size={14} aria-hidden /></Link> : <span className="meta">0 soal</span>}
+                    {n > 0 ? <Link to={`${PA_BASE}/soal?mulai=1&bab=${bab.id}&bagian=${p.id}`} className="pa-link pa-practice">Latihan {n} soal <ArrowRight size={14} aria-hidden /></Link> : <span className="meta">0 soal</span>}
                   </div>
                 </header>
                 {p.pemicu && depth !== 'ringkas' && <p className="pa-pemicu">{p.pemicu}</p>}
@@ -181,13 +182,13 @@ export default function ChapterPage() {
               ? <MascotTip mascot="nilo" mood="cheer" size={72}>Semua bagian bab ini sudah kamu pahami. Mantap! Kunci ingatanmu dengan latihan soal dan flashcard.</MascotTip>
               : <MascotTip mascot="kila" mood="happy" size={72}>Sudah selesai membaca? Uji pemahamanmu dengan latihan soal bab ini, pembahasannya muncul per soal.</MascotTip>}
             <div className="pa-soal-actions">
-              <Link to={`/catatan-pa/soal?bab=${bab.id}`} className="btn-primary">Latihan soal bab ini</Link>
-              {parts.some((p) => (p.flashcard || []).length) && <Link to={`/catatan-pa/flashcard/${bab.id}`} className="btn-secondary">Flashcard bab ini</Link>}
+              <Link to={`${PA_BASE}/soal?mulai=1&bab=${bab.id}`} className="btn-primary">Latihan soal bab ini</Link>
+              {parts.some((p) => (p.flashcard || []).length) && <Link to={`${PA_BASE}/flashcard/${bab.id}`} className="btn-secondary">Flashcard bab ini</Link>}
             </div>
           </section>
           <nav className="pa-pager" aria-label="Bab lain">
-            {prev ? <Link to={`/catatan-pa/bab/${prev.id}`} className="card-link"><span className="meta">Sebelumnya</span><b>{prev.judul}</b></Link> : <span />}
-            {next ? <Link to={`/catatan-pa/bab/${next.id}`} className="card-link is-next"><span className="meta">Berikutnya</span><b>{next.judul}</b></Link> : <span />}
+            {prev ? <Link to={`${PA_BASE}/bab/${prev.id}`} className="card-link"><span className="meta">Sebelumnya</span><b>{prev.judul}</b></Link> : <span />}
+            {next ? <Link to={`${PA_BASE}/bab/${next.id}`} className="card-link is-next"><span className="meta">Berikutnya</span><b>{next.judul}</b></Link> : <span />}
           </nav>
         </div>
       </div>

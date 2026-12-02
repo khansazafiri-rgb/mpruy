@@ -60,8 +60,21 @@ Admin > Ringkasan dan Pengaturan > Sistem.
 
 ## 7. Update
 
+**Cara yang dipakai sekarang: `deploy/update-medcoel.sh`.** Aman dan bisa dipakai berulang. Jalur dan nama layanan ditemukan dari systemd (tidak ditebak), tanpa `git pull` (server memakai detached HEAD), tidak menimpa Caddy, dan tidak menghapus backup.
+
 ```bash
-sudo bash /opt/medcoel/app/deploy/update.sh
+sudo bash /opt/medcoel/deploy/update-medcoel.sh --dry-run   # semua pemeriksaan + build + rehearsal; produksi TIDAK diubah
+sudo bash /opt/medcoel/deploy/update-medcoel.sh             # update ke ujung branch integrasi (ketik DEPLOY <sha> untuk konfirmasi)
+sudo bash /opt/medcoel/deploy/update-medcoel.sh <sha|branch>  # target tertentu
+sudo bash /opt/medcoel/deploy/update-medcoel.sh status|verify|rollback|clean
+```
+
+Urutannya: fetch, analisis perubahan dan migrasi, backup konsisten (`sqlite3 .backup`) beserta uji pulih di jaringan terisolasi, staging di folder terpisah (`npm ci`, lint, tes, build, audit), rehearsal migrasi pada salinan database, lalu cutover dengan rollback otomatis bila gagal. Rollback hanya mengembalikan kode dan web; database tidak dipulihkan. Lihat kepala berkas skrip untuk opsi (`BRANCH`, `REPO`, `STATE`, `ALLOW_AUDIT`, dst.).
+
+`deploy/update.sh` di bawah ini **usang** (memakai `git pull` dan `systemctl restart medcoel`, tidak cocok dengan server yang berjalan di detached HEAD dengan `pocketbase.service`). Dipertahankan hanya sebagai referensi untuk VPS baru hasil `setup-vps.sh`.
+
+```bash
+sudo bash /opt/medcoel/app/deploy/update.sh   # USANG
 ```
 
 Migrasi baru berjalan otomatis saat service restart. Untuk memeriksa apakah server sudah memuat pembaruan, jalankan `bash deploy/cek-server.sh` (hanya membaca): ia menampilkan proses/layanan PocketBase, migrasi terbaru di kode versus di database, dan jumlah kasus Simulasi. Admin juga melihat pita peringatan "Server belum memuat pembaruan terbaru" di web bila tertinggal. **Hook dan migrasi baru tidak

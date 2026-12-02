@@ -65,3 +65,18 @@ test('filter, statistik, status', () => {
   assert.deepEqual(list.map((q) => statusOf(q, prog)), ['benar', 'salah', 'benar', 'kosong']);
   assert.deepEqual(statsOf(list, {}), { total: 4, done: 0, wrong: 0, right: 0 });
 });
+
+import { boardPages, boardPageOf, groupStats } from './paSoal.js';
+test('papan nomor: ≤100 satu halaman, >100 per 50', () => {
+  assert.deepEqual(boardPages(24), { size: 24, pages: 1 });
+  assert.deepEqual(boardPages(100), { size: 100, pages: 1 });
+  assert.deepEqual(boardPages(101), { size: 50, pages: 3 });
+  assert.deepEqual(boardPages(460), { size: 50, pages: 10 });
+  assert.deepEqual(boardPages(0), { size: 1, pages: 1 });
+  assert.equal(boardPageOf(0, 460), 0); assert.equal(boardPageOf(49, 460), 0); assert.equal(boardPageOf(50, 460), 1); assert.equal(boardPageOf(459, 460), 9);
+  assert.equal(boardPageOf(30, 90), 0);
+});
+test('groupStats menghitung dikerjakan dan salah', () => {
+  assert.deepEqual(groupStats(['a', 'b', 'c'], { jawab: { a: 'A', b: 'B' }, salah: { b: 1 } }), { total: 3, done: 2, wrong: 1 });
+  assert.deepEqual(groupStats(undefined, undefined), { total: 0, done: 0, wrong: 0 });
+});

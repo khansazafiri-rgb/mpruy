@@ -1,5 +1,7 @@
 // Pencarian lintas bab, bagian, glosarium, dan lesi praktikum (indeks ringkas dari server). Murni, tanpa React.
 
+import { PA_BASE } from './paBase.js';
+
 /** Huruf kecil tanpa tanda aksen, supaya "Nekrosis", "nekrósis", dan "NEKROSIS" sama. */
 export const fold = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 export const tokensOf = (q) => fold(q).split(/[^a-z0-9]+/).filter(Boolean);
@@ -34,11 +36,11 @@ export function search(index, query, { limit = 8 } = {}) {
   const bab = [];
   const bagian = [];
   (index.bab || []).forEach((b) => {
-    bab.push({ score: score([{ text: b.judul, w: 3 }, { text: b.judulId, w: 2 }], toks), title: b.judul, sub: b.judulId, to: `/catatan-pa/bab/${b.id}`, no: b.no });
-    (b.bagian || []).forEach((x) => bagian.push({ score: score([{ text: x.judul, w: 3 }], toks), title: x.judul, sub: `Bab ${b.no}: ${b.judul}`, to: `/catatan-pa/bab/${b.id}#${x.id}` }));
+    bab.push({ score: score([{ text: b.judul, w: 3 }, { text: b.judulId, w: 2 }], toks), title: b.judul, sub: b.judulId, to: `${PA_BASE}/bab/${b.id}`, no: b.no });
+    (b.bagian || []).forEach((x) => bagian.push({ score: score([{ text: x.judul, w: 3 }], toks), title: x.judul, sub: `Bab ${b.no}: ${b.judul}`, to: `${PA_BASE}/bab/${b.id}#${x.id}` }));
   });
-  const glosarium = (index.glosarium || []).map((g) => ({ score: score([{ text: g.t, w: 3 }, { text: g.a, w: 1 }], toks), title: g.t, sub: g.a, bab: babTitle[g.b] || g.b, to: `/catatan-pa/bab/${g.b}` }));
-  const lesi = (index.lesi || []).map((l) => ({ score: score([{ text: l.nama, w: 3 }, { text: l.organ, w: 2 }, { text: l.kelompok, w: 1 }, { text: l.ciri, w: 1 }], toks), title: l.nama, sub: [l.organ, l.kelompok].filter(Boolean).join(' · '), to: `/catatan-pa/praktikum/${l.p}#lesi-${l.id}`, modul: l.p.toUpperCase() }));
+  const glosarium = (index.glosarium || []).map((g) => ({ score: score([{ text: g.t, w: 3 }, { text: g.a, w: 1 }], toks), title: g.t, sub: g.a, bab: babTitle[g.b] || g.b, to: `${PA_BASE}/bab/${g.b}` }));
+  const lesi = (index.lesi || []).map((l) => ({ score: score([{ text: l.nama, w: 3 }, { text: l.organ, w: 2 }, { text: l.kelompok, w: 1 }, { text: l.ciri, w: 1 }], toks), title: l.nama, sub: [l.organ, l.kelompok].filter(Boolean).join(' · '), to: `${PA_BASE}/praktikum/${l.p}#lesi-${l.id}`, modul: l.p.toUpperCase() }));
   const out = { bab: top(bab, limit), bagian: top(bagian, limit), glosarium: top(glosarium, limit), lesi: top(lesi, limit) };
   out.total = out.bab.length + out.bagian.length + out.glosarium.length + out.lesi.length;
   return out;

@@ -5,6 +5,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { EmptyState, ErrorState, PageLoader } from '@/components/ui';
 import { useApi } from '@/lib/useApi';
 import { search } from './paSearch';
+import { PA_BASE } from './paBase';
 
 const SECTIONS = [
   ['bab', 'Bab'],
@@ -28,7 +29,7 @@ export default function Cari() {
   return (
     <div className="pa-cari">
       <header className="page-head">
-        <Link to="/catatan-pa" className="pa-back"><ArrowLeft size={16} aria-hidden /> Catatan Patologi Anatomi</Link>
+        <Link to={PA_BASE} className="pa-back"><ArrowLeft size={16} aria-hidden /> Patologi Anatomi</Link>
         <h1 className="page-title mt-2">Cari</h1>
         <p className="page-lead mt-2">Cari bab, bagian, istilah, atau lesi praktikum.</p>
       </header>

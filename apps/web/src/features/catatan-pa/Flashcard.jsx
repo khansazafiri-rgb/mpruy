@@ -6,6 +6,7 @@ import FlashcardDeck from '@/components/FlashcardDeck';
 import MascotTip from '@/components/MascotTip';
 import { EmptyState, ErrorState, PageLoader } from '@/components/ui';
 import { usePaChapter, usePaIndex } from './paApi';
+import { PA_BASE } from './paBase';
 
 const knownIn = (key) => { try { return Object.keys(JSON.parse(localStorage.getItem(`medcoel.kartu.hafal.${key}`) || '{}') || {}).length; } catch { return 0; } };
 
@@ -17,7 +18,7 @@ export function FlashcardList() {
   return (
     <div className="pa-home">
       <header className="page-head">
-        <Link to="/catatan-pa" className="pa-back"><ArrowLeft size={16} aria-hidden /> Catatan Patologi Anatomi</Link>
+        <Link to={PA_BASE} className="pa-back"><ArrowLeft size={16} aria-hidden /> Patologi Anatomi</Link>
         <h1 className="page-title mt-2">Flashcard</h1>
         <p className="page-lead mt-2">{bab.reduce((n, b) => n + b.jumlahKartu, 0)} kartu dari {bab.length} bab. Balik kartu, tandai hafal, dan kartu yang belum hafal muncul lagi.</p>
       </header>
@@ -26,7 +27,7 @@ export function FlashcardList() {
           const known = knownIn(`pa.${b.id}`);
           return (
             <li key={b.id}>
-              <Link to={`/catatan-pa/flashcard/${b.id}`} className="card-link pa-chap-card">
+              <Link to={`${PA_BASE}/flashcard/${b.id}`} className="card-link pa-chap-card">
                 <span className="pa-chap-no" aria-hidden>{b.no}</span>
                 <span className="min-w-0 flex-1">
                   <b className="card-title block">{b.judul}</b>
@@ -54,7 +55,7 @@ export function FlashcardBab() {
   return (
     <div className="pa-home">
       <header className="page-head">
-        <Link to="/catatan-pa/flashcard" className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua flashcard</Link>
+        <Link to={`${PA_BASE}/flashcard`} className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua flashcard</Link>
         <p className="eyebrow mt-3">Bab {data.bab.no}</p>
         <h1 className="page-title">{data.bab.judul}</h1>
         <label className="pa-field mt-4 max-w-md"><span className="label">Bagian</span>

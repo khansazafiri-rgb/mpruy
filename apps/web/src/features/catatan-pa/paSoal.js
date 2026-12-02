@@ -69,3 +69,26 @@ export function statusOf(q, progress = {}) {
   if (!(progress.jawab || {})[q.id]) return 'kosong';
   return (progress.salah || {})[q.id] ? 'salah' : 'benar';
 }
+
+export const BOARD_PAGE = 50; // nomor per halaman papan bila soal banyak
+export const BOARD_THRESHOLD = 100; // sampai sejumlah ini papan ditampilkan sekaligus
+
+/** Ukuran halaman papan nomor: ≤100 soal satu halaman penuh; lebih dari itu 50 nomor per halaman. */
+export function boardPages(total) {
+  const n = Math.max(0, Number(total) || 0);
+  const size = n > BOARD_THRESHOLD ? BOARD_PAGE : Math.max(n, 1);
+  return { size, pages: Math.max(1, Math.ceil(n / size)) };
+}
+
+/** Halaman papan (mulai 0) yang memuat posisi soal `pos`. */
+export const boardPageOf = (pos, total) => Math.floor(Math.max(0, pos) / boardPages(total).size);
+
+/** Ringkasan per kelompok (bab/farmakologi) untuk layar pilih bab: jumlah, dikerjakan, salah. */
+export function groupStats(soalIds = [], progress = {}) {
+  const jawab = progress.jawab || {};
+  const salah = progress.salah || {};
+  let done = 0;
+  let wrong = 0;
+  soalIds.forEach((id) => { if (jawab[id]) { done += 1; if (salah[id]) wrong += 1; } });
+  return { total: soalIds.length, done, wrong };
+}

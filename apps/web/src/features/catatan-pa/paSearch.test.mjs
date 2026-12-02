@@ -24,13 +24,13 @@ test('score: semua kata harus ada; awal kata dan judul penuh lebih tinggi', () =
 
 test('search: lintas bab, bagian, glosarium, lesi dengan tautan benar', () => {
   const r = search(INDEX, 'nekrosis');
-  assert.equal(r.bagian[0].to, '/catatan-pa/bab/cell-injury#nekrosis');
-  assert.equal(r.glosarium[0].to, '/catatan-pa/bab/cell-injury');
+  assert.equal(r.bagian[0].to, '/catatan-pa/patologi-anatomi/bab/cell-injury#nekrosis');
+  assert.equal(r.glosarium[0].to, '/catatan-pa/patologi-anatomi/bab/cell-injury');
   assert.ok(r.glosarium.some((g) => g.title === 'Pus'), 'definisi yang memuat kata juga muncul, di peringkat bawah');
   assert.equal(r.glosarium[0].title, 'Nekrosis');
   const l = search(INDEX, 'hati lemak');
-  assert.equal(l.lesi[0].to, '/catatan-pa/praktikum/p2#lesi-fatty-change');
-  assert.equal(search(INDEX, 'radang').bab[0].to, '/catatan-pa/bab/inflammation');
+  assert.equal(l.lesi[0].to, '/catatan-pa/patologi-anatomi/praktikum/p2#lesi-fatty-change');
+  assert.equal(search(INDEX, 'radang').bab[0].to, '/catatan-pa/patologi-anatomi/bab/inflammation');
 });
 
 test('search: kueri pendek atau tanpa hasil', () => {

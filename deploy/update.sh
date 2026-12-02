@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# USANG: pakai deploy/update-medcoel.sh (aman, tanpa git pull, dengan backup, rehearsal migrasi, dan rollback; lihat docs/DEPLOY.md bagian 7).
+# Skrip ini hanya untuk VPS hasil setup-vps.sh (repo di /opt/medcoel/app, layanan 'medcoel').
 # Perbarui MEDCOEL ke kode terbaru:  sudo bash /opt/medcoel/app/deploy/update.sh
 set -euo pipefail
 cd /opt/medcoel/app
