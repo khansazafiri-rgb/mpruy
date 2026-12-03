@@ -1,0 +1,52 @@
+{
+ "id": "av-skabies",
+ "jenis": "banding",
+ "judul": "Obat topikal skabies dan pedikulosis",
+ "caption": "Perhatikan lindane: neurotoksik, kulit hangat/basah meningkatkan penyerapan.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Aturan pakai permetrin dari resep soal.",
+ "cek": [
+  "Permethrin",
+  "Lindane"
+ ],
+ "baris": [
+  "Cara pakai",
+  "Catatan"
+ ],
+ "panel": [
+  {
+   "judul": "Permetrin 5% krim",
+   "nada": "good",
+   "nilai": [
+    "Dioleskan ke seluruh tubuh, dibilas ≥ 8 jam kemudian",
+    "Pilihan utama; aman"
+   ]
+  },
+  {
+   "judul": "Lindane",
+   "nada": "bad",
+   "nilai": [
+    "Topikal singkat",
+    "Neurotoksik; hindari anak dan hamil"
+   ]
+  },
+  {
+   "judul": "Sulfur 2% / benzil benzoat",
+   "nada": "info",
+   "nilai": [
+    "Topikal berulang",
+    "Alternatif"
+   ]
+  },
+  {
+   "judul": "Ivermectin",
+   "nada": "warn",
+   "nilai": [
+    "Oral (atau topikal untuk kutu)",
+    "Albendazol bukan obat skabies"
+   ]
+  }
+ ]
+}

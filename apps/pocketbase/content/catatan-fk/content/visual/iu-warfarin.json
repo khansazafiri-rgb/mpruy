@@ -1,0 +1,36 @@
+{
+ "id": "iu-warfarin",
+ "jenis": "banding",
+ "judul": "Warfarin: siapa menaikkan, siapa menurunkan efeknya",
+ "caption": "Pembeda: penghambat CYP2C9/ikatan protein menaikkan efek (perdarahan); induser CYP dan penghambat absorpsi menurunkan efek (trombosis).",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "Warfarin",
+  "Phenobarbital"
+ ],
+ "baris": [
+  "Contoh",
+  "Akibat"
+ ],
+ "panel": [
+  {
+   "judul": "Efek warfarin ↑",
+   "nada": "bad",
+   "nilai": [
+    "Amiodaron, fenilbutazon, aspirin, eritromisin, simetidin",
+    "Perdarahan, hematuria"
+   ]
+  },
+  {
+   "judul": "Efek warfarin ↓",
+   "nada": "info",
+   "nilai": [
+    "Fenobarbital, rifampisin, karbamazepin (induser); kolestiramin (↓ absorpsi)",
+    "Antikoagulasi tidak adekuat"
+   ]
+  }
+ ]
+}

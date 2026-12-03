@@ -1,0 +1,44 @@
+{
+ "istilah": [
+  {
+   "k": "ppi",
+   "t": "PPI",
+   "a": "Penghambat pompa proton (omeprazol): penekan asam terkuat.",
+   "cari": [
+    "PPI"
+   ]
+  },
+  {
+   "k": "h2",
+   "t": "H2",
+   "a": "Reseptor histamin tipe 2 di sel parietal; diblok ranitidin dan simetidin.",
+   "cari": [
+    "H2"
+   ]
+  },
+  {
+   "k": "prokinetik",
+   "t": "prokinetik",
+   "a": "Obat yang mempercepat pengosongan lambung (metoklopramid, sisaprid).",
+   "cari": [
+    "prokinetik"
+   ]
+  },
+  {
+   "k": "antasida",
+   "t": "antasida",
+   "a": "Basa lemah yang menetralkan asam lambung.",
+   "cari": [
+    "antasida"
+   ]
+  },
+  {
+   "k": "laktulosa",
+   "t": "laktulosa",
+   "a": "Pencahar osmotik; menurunkan amonia pada ensefalopati hepatik.",
+   "cari": [
+    "laktulosa"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "id": "penisilin",
+ "judul": "Penisilin dan penghambat beta-laktamase",
+ "slides": [
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  40,
+  42
+ ],
+ "soal": [
+  4,
+  10,
+  14,
+  24,
+  26,
+  55,
+  59,
+  74
+ ],
+ "pemicu": "Jika bakteri *Staphylococcus* menghasilkan enzim penisilinase yang memecah cincin penisilin, bagaimana cara tetap mengatasinya?",
+ "dariNol": "Semua antibiotik **beta-laktam** (penisilin, sefalosporin, karbapenem, monobaktam, dan penghambat beta-laktamase) memiliki struktur inti berupa **cincin laktam beranggota empat** (slide 14). Dinding sel bakteri dibangun dari rantai peptidoglikan yang saling diikat silang (*transpeptidasi*) oleh enzim **PBP (penicillin-binding protein)**. Penisilin meniru substrat alami d-Ala-d-Ala sehingga mengunci enzim PBP.",
+ "standar": "\n{{rantai:0}}\n\n### Empat kelompok penisilin (slide 16, 19-21)\n{{tabel:0}}\n\n### Farmakokinetik, resistensi, dan efek samping (slide 17-18, 22-23)\n- **Absorpsi & distribusi**: penisilin oral (kecuali amoksisilin) diminum **1-2 jam sebelum atau sesudah makan** karena makanan menghambat absorpsi. Penetrasi ke mata, prostat, dan SSP rendah. Ekskresi cepat lewat ginjal (**90% sekresi tubulus**) → kurangi dosis pada gagal ginjal (kecuali nafcillin, oxacillin, cloxacillin, dicloxacillin).\n- **Empat mekanisme resistensi beta-laktam** (slide 17): (1) inaktivasi oleh beta-laktamase (termasuk **AmpC** oleh *P. aeruginosa*/*Enterobacter* dan **ESBL** yang memecah penisilin & sefalosporin), (2) modifikasi PBP target (mis. MRSA → DOC: vankomisin), (3) penurunan penetrasi ke PBP, (4) efluks antibiotik.\n- **Efek samping utama** (slide 23): **hipersensitivitas** (ruam kulit, demam, *serum sickness* 7-12 hari pascapajanan, hingga syok anafilaksis 0,05%); juga eosinofilia dan anemia hemolitik. Pasien dengan riwayat alergi berat perlu tes kulit penisilin atau ganti golongan lain.\n\n{{img:s22}}\n\n### Penghambat beta-laktamase (slide 40, 42)\n- Obat: **asam klavulanat (clavulanic acid)**, **sulbaktam**, dan **tazobaktam**.\n- Strukturnya mirip molekul beta-laktam dengan **aktivitas antibakteri sangat lemah**, tetapi mengikat dan menghambat enzim beta-laktamase secara kuat sehingga melindungi penisilin pasangannya (bersifat sinergis).\n- Hanya tersedia dalam kombinasi tetap (mis. amoksisilin-klavulanat, ampisilin-sulbaktam, piperasilin-tazobaktam). Spektrum kombinasi ditentukan oleh penisilin pasangannya, berguna untuk terapi empiris dan infeksi campuran aerob-anaerob.\n\n{{viz:ab2-penisilin}}\n\n{{kotak:0}}\n- **Soal #4, #59, #74** (bakteri penghasil penisilinase / *S. epidermidis* sensitif metisilin): cari golongan **penisilin tahan penisilinase** → **Dicloxacillin** (#4) dan **Oxacillin** (#59, #74). Pengecoh amoksisilin, ampisilin, karbenisilin, tikarsilin, piperasilin semuanya rusak oleh penisilinase; asam klavulanat bukan penisilin.\n- **Soal #10** (antibiotik untuk sifilis primer): kunci **(4) Penisilin G**. Benzathine penisilin G IM adalah obat pilihan utama sifilis (slide 19).\n- **Soal #14, #26, #55** (tipe 1234 tentang **asam klavulanat**): cek tiap pernyataan — (1) penghambat beta-laktamase (benar), (2) potensi antiinfeksi sangat kecil (benar), (3) mengikat enzim beta-laktamase (benar), (4) bisa dikombinasikan / sinergis dengan penisilin sensitif penisilinase seperti amoksisilin (benar di #14 & #26 → E), sedangkan di #55 pernyataan (4) \"termasuk makrolid\" salah → A.\n- **Soal #24** (tukak peptik *H. pylori*, urea breath test +): keempat antibiotik (1) amoksisilin, (2) metronidazol, (3) klaritromisin, (4) tinidazol semuanya dapat dipakai dalam regimen eradikasi *H. pylori* → **E (1,2,3,4)**.\n",
+ "ringkas": [
+  "Beta-laktam mengikat **PBP** → menghambat transpeptidasi dinding sel → **bakterisidal**.",
+  "Tahan penisilinase stafilokokus: **oxacillin, dicloxacillin, cloxacillin, nafcillin** (tidak perlu kurangi dosis di gagal ginjal).",
+  "**Penisilin G** (benzathine IM) = obat pilihan utama **sifilis**.",
+  "**Asam klavulanat, sulbaktam, tazobaktam**: potensi antibakteri sangat kecil, tetapi mengikat beta-laktamase secara sinergis bersama penisilin."
+ ],
+ "rantai": [
+  {
+   "langkah": "Beta-laktam (analog struktural d-Ala-d-Ala) berikatan kovalen pada sisi aktif PBP",
+   "kenapa": "slide 15"
+  },
+  {
+   "langkah": "sintesis peptidoglikan dinding sel terhenti",
+   "kenapa": "slide 15",
+   "tanya": "Reaksi transpeptidasi terhambat"
+  },
+  {
+   "langkah": "efek **bakterisidal**",
+   "kenapa": "slide 15",
+   "tanya": "Dinding sel rapuh dan lisis"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Cara menalar soal bagian ini:"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Pembagian golongan penisilin (slide 16, 19-21)",
+   "kolom": [
+    "Subgolongan",
+    "Contoh obat",
+    "Spektrum & ketahanan beta-laktamase",
+    "Indikasi klinis utama"
+   ],
+   "baris": [
+    [
+     "Penisilin alami",
+     "Penisilin G (IV, Benzathine IM, Procaine IM), Penisilin V (oral)",
+     "Spektrum sempit (Gram+, kokus Gram-, anaerob non-beta-laktamase); **rusak oleh beta-laktamase**",
+     "Penisilin G: streptokokus, meningokokus, **Treponema pallidum (sifilis)**, Clostridium, Actinomyces. Benzathine penisilin G IM: sifilis (kadar bertahan 10 hari). Penisilin V: infeksi ringan."
+    ],
+    [
+     "Penisilin tahan penisilinase (antistafilokokus)",
+     "Methicillin (tidak dipakai lagi karena nefrotoksik), Nafcillin, Oxacillin, Cloxacillin, Dicloxacillin",
+     "Spektrum sempit; **tahan beta-laktamase stafilokokus**; tidak aktif pada enterokokus, anaerob, Gram-",
+     "**Stafilokokus penghasil beta-laktamase** (MSSA, *S. epidermidis* sensitif metisilin). Cloxacillin/dicloxacillin oral (1 jam sebelum/sesudah makan) untuk infeksi stafilokokus lokal ringan-sedang."
+    ],
+    [
+     "Aminopenisilin (spektrum luas)",
+     "Ampicillin, Amoxicillin",
+     "Spektrum lebih luas (Gram+ & sebagian Gram-); **rusak oleh beta-laktamase** → sering digabung asam klavulanat/sulbaktam",
+     "Amoksisilin oral: ISK, sinusitis, otitis, ISPA/ISPB, eradikasi *H. pylori*. Ampisilin IV (4-12 g/hari): enterokokus, *L. monocytogenes*, *E. coli*, *Salmonella*, *H. influenzae* non-beta-laktamase."
+    ],
+    [
+     "Penisilin spektrum diperluas (antipseudomonas)",
+     "Piperacillin (ureidopenisilin), Ticarcillin, Carbenicillin (karboksipenisilin)",
+     "Aktivitas kuat pada Gram- negatif termasuk ***Pseudomonas* dan *Klebsiella***; rusak oleh beta-laktamase",
+     "Infeksi Gram-negatif berat (sering dikombinasi tazobaktam: piperacillin-tazobactam 3-4 g tiap 6 jam)."
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa amoksisilin sering dikombinasikan dengan asam klavulanat?",
+   "jawab": "Karena amoksisilin mudah dirusak oleh enzim beta-laktamase; asam klavulanat mengikat dan menonaktifkan enzim tersebut sehingga amoksisilin tetap bekerja."
+  },
+  {
+   "tanya": "Penisilin mana yang dipilih untuk infeksi *S. aureus* atau *S. epidermidis* penghasil penisilinase (MSSA)?",
+   "jawab": "Golongan penisilin tahan penisilinase: oxacillin, dicloxacillin, cloxacillin, atau nafcillin."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Target kerja penisilin",
+   "belakang": "Mengikat PBP → menghambat transpeptidasi peptidoglikan dinding sel (bakterisidal)"
+  },
+  {
+   "depan": "Contoh penisilin tahan penisilinase",
+   "belakang": "Oxacillin, dicloxacillin, cloxacillin, nafcillin (methicillin tidak dipakai lagi karena nefrotoksik)"
+  },
+  {
+   "depan": "Cara kerja asam klavulanat",
+   "belakang": "Mengikat dan menghambat enzim beta-laktamase (aktivitas antibakteri intrinsiknya sangat kecil)"
+  }
+ ],
+ "istilah": [
+  "pbp",
+  "beta-laktamase",
+  "penisilinase"
+ ],
+ "tautan": [
+  "antibiotik"
+ ],
+ "perluDicek": [
+  "⚠️ Pada soal #24 tentang eradikasi *Helicobacter pylori* (amoksisilin, metronidazol, klaritromisin, tinidazol), rincian regimen *H. pylori* berasal dari panduan klinis/textbook (slide 57 hanya menyebut tetrasiklin untuk *H. pylori*)."
+ ],
+ "visual": [
+  {
+   "id": "ab2-penisilin",
+   "tipe": "spec",
+   "file": "content/visual/ab2-penisilin.json"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "rute-oral-sublingual-dan-parenteral",
+ "judul": "Prinsip pemilihan rute, rute oral/sublingual (hindari first-pass), dan parenteral (IM anafilaksis)",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "soal": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  10
+ ],
+ "pemicu": "Mengapa nitrogliserin/ISDN pada serangan angina diberikan sublingual (bukan ditelan peroral), dan mengapa epinefrin pada syok anafilaksis diberikan intramuskular?",
+ "dariNol": "Pemilihan rute pemberian obat mempertimbangkan **3 faktor utama (slide 4–7)**: (1) **Pasien** (usia anak/dewasa/lansia, kesadaran, mual/muntah, sosial-ekonomi), (2) **Penyakit** (akut/kronik, target lokal vs sistemik), dan (3) **Sifat Obat** (fisikokimia, farmakokinetik/bioavailabilitas, farmakodinamik) guna memenuhi **5 Tepat** peresepan (slide 2–3).",
+ "standar": "\n### Rute Peroral & Sublingual / Bukal (slide 8–14)\n- **Peroral (ditelan):** Rute paling sering, nyaman, murah, dan aman; diserap terutama di usus halus (dipengaruhi pengosongan lambung & pH). Kelemahan: onset lebih lambat, tidak cocok untuk pasien tidak sadar/muntah, absorpsi tidak teratur, degradasi enzim GI, dan mengalami ***first-pass metabolism* di hati**.\n- **Sublingual & Bukal (slide 11):** Obat diletakkan di bawah lidah (kaya kapiler vena langsung menuju sirkulasi sistemik) → **menghindari *first-pass effect* di hati** dan **mempercepat mula kerja (onset) obat**!\n  - **Contoh klasik ujian (soal #1–4):** **Isosorbid dinitrat (ISDN)** dan **Nitrogliserin** pada serangan **angina pektoris** diberikan secara **sublingual**!\n\n### Rute Parenteral (slide 16–19)\n- **Prinsip:** Injeksi langsung menembus sawar kulit/mukosa → **onset sangat cepat, bioavailabilitas tinggi**, cocok untuk pasien tidak sadar atau muntah berat. Semua sediaan parenteral wajib **steril & bebas pirogen**; **suspensi TIDAK boleh diberikan IV** karena berisiko menyumbat kapiler (slide 19).\n- **Jenis rute & volume lazim (slide 18):**\n  - **Intravena (IV):** 0,5–50 mL (langsung ke vena, bioavailabilitas 100%).\n  - **Intramuskular (IM):** 0,5–5 mL (otot kaya vaskularisasi → absorpsi cepat dan aman untuk keadaan gawat darurat seperti **Epinefrin IM pada syok anafilaksis**, soal #10!).\n  - **Subkutan (SC):** 0,5–1,5 mL; **Intradermal (ID):** 0,01–0,1 mL; **Intraartikular:** 0,1–3 mL; **Intratekal / Intraspinal / Intrasisternal** (harus kemurnian tertinggi karena jaringan saraf sangat sensitif).\n\n{{kotak:0}}\n- **Soal #1, #2, #3, #4** (ISDN / Nitrogliserin pada angina untuk **menghindari *first-pass effect*** & mempercepat onset): **Sublingual**.\n- **Soal #10** (syok anafilaksis pasca-injeksi analgesik: mengi, kemerahan, TD 90 palpasi, akral dingin — rute obat pilihan epinefrin): **Intramuskular (IM)**.\n- **Soal #6** (*soal lintas bab respirasi/antihistamin* — lansia sulit berkemih, konstipasi, mengantuk pasca obat batuk): **Diphenhydramine** (lihat Bab 5 `respirasi`).\n{{kotak:1}}\n{{viz:rute-firstpass}}\n{{viz:rute-pohon}}\n{{viz:rute-kurva}}\n",
+ "ringkas": [
+  "**Sublingual** (ISDN, Nitrogliserin) = **menghindari *first-pass effect*** + **onset sangat cepat**.",
+  "**Intramuskular (IM)** = rute pilihan segera untuk **Epinefrin pada syok anafilaksis**; **suspensi dilarang IV**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal rute oral/sublingual & parenteral (6 soal):"
+  },
+  {
+   "jenis": "dicek",
+   "isi": "Soal #6 (efek samping antikolinergik & sedatif *Diphenhydramine*) merupakan soal identik dengan Bab 5 `respirasi` (#11) yang masuk di tabulasi kolom H; tetap dipetakan di sini agar cakupan soal 100%."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa sediaan suspensi tidak boleh disuntikkan secara intravena (IV)?",
+   "jawab": "Karena partikel padat tidak larut dalam suspensi dapat menyumbat pembuluh darah kapiler dan menyebabkan emboli (slide 19)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Rute pemberian ISDN/Nitrogliserin pada angina untuk menghindari first-pass effect",
+   "belakang": "Sublingual"
+  }
+ ],
+ "istilah": [
+  "sublingual",
+  "first-pass-effect"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": [
+  {
+   "id": "rute-firstpass",
+   "tipe": "spec",
+   "file": "content/visual/rute-firstpass.json"
+  },
+  {
+   "id": "rute-pohon",
+   "tipe": "spec",
+   "file": "content/visual/rute-pohon.json"
+  },
+  {
+   "id": "rute-kurva",
+   "tipe": "spec",
+   "file": "content/visual/rute-kurva.json"
+  }
+ ]
+}

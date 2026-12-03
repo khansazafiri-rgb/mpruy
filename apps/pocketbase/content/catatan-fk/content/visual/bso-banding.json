@@ -1,0 +1,58 @@
+{
+ "id": "bso-banding",
+ "jenis": "banding",
+ "judul": "Salep, krim, pasta, gel: empat BSO setengah padat",
+ "caption": "Pembeda: kandungan air dan lemak, serta stadium lesi yang cocok.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "salep",
+  "krim",
+  "pasta"
+ ],
+ "baris": [
+  "Basis",
+  "Cocok untuk",
+  "Catatan"
+ ],
+ "panel": [
+  {
+   "judul": "Salep (unguentum)",
+   "nada": "warn",
+   "nilai": [
+    "Lemak anhidrat (vaselin)",
+    "Kronik, kering",
+    "Berminyak, sulit dicuci; Boorzalf 10% (% b/b)"
+   ]
+  },
+  {
+   "judul": "Krim",
+   "nada": "info",
+   "nilai": [
+    "Emulsi minyak-air (O/W atau W/O)",
+    "Subakut",
+    "O/W mudah dicuci"
+   ]
+  },
+  {
+   "judul": "Pasta",
+   "nada": "good",
+   "nilai": [
+    "Salep + serbuk 40–60%",
+    "Eksudatif ringan",
+    "Sawar pelindung"
+   ]
+  },
+  {
+   "judul": "Gel / jelly",
+   "nada": "neutral",
+   "nilai": [
+    "Koloid air + polimer 3D",
+    "Topikal, mata, rektal, vagina",
+    "Transparan, tidak berminyak"
+   ]
+  }
+ ]
+}

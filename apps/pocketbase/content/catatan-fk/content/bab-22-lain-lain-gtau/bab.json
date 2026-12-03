@@ -1,0 +1,20 @@
+{
+ "id": "lain-lain-gtau",
+ "no": 22,
+ "judul": "Lain-lain (GTAU): Etanol, Vitamin D, Prostaglandin, Mineral, Toksikologi",
+ "judulId": "Prostaglandin (dinoproston), vitamin & mineral, terapi cairan, magnesium sulfat, toksikologi (benzena, CO, antidotum), dan uji klinis",
+ "sumberPpt": "pdf-per-bab/22-lain-lain-gtau.pdf",
+ "kolomSoal": "GTAU",
+ "pembuka": {
+  "pertanyaan": "Mengapa terjebak macet di jalan raya bisa membuat kepala berdenyut dan jantung berdebar, dan mengapa protamin serta dimerkaprol digolongkan sebagai *chemical antagonist*?",
+  "jawabanDiBagian": "toksikologi-alkohol-dan-uji-klinis"
+ },
+ "urutan": [
+  "prostaglandin-vitamin-mineral",
+  "toksikologi-alkohol-dan-uji-klinis"
+ ],
+ "slideTotal": 0,
+ "slideDilewati": {},
+ "peta": null,
+ "ppt": "pdf-per-bab/22-lain-lain-gtau.pdf"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "end-kontrasepsi",
+ "jenis": "pohon",
+ "judul": "Memilih kontrasepsi dari situasi pasien",
+ "caption": "Latihan penalaran: perhatikan interaksi dan kontraindikasi estrogen.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Pemilihan disederhanakan; lihat catatan QC soal bab antibiotik (#18).",
+ "cek": [
+  "Levonorgestrel",
+  "Rifampicin",
+  "migrain"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Situasi?",
+   "opsi": [
+    {
+     "t": "Hubungan tanpa pelindung < 72 jam lalu",
+     "ke": "a"
+    },
+    {
+     "t": "Migrain",
+     "ke": "b"
+    },
+    {
+     "t": "Sedang minum rifampisin atau antikonvulsan",
+     "ke": "c"
+    },
+    {
+     "t": "Sehat, ingin KB jangka panjang yang reversibel",
+     "ke": "d"
+    }
+   ]
+  },
+  "a": {
+   "hasil": "Levonorgestrel oral 0,75 mg",
+   "nada": "good",
+   "alasan": "Kontrasepsi darurat paskasanggama; efektif bila ≤ 72 jam."
+  },
+  "b": {
+   "hasil": "Hindari pil kombinasi (estrogen)",
+   "nada": "bad",
+   "alasan": "Estrogen dapat memicu migrain; pilih metode progestin saja."
+  },
+  "c": {
+   "hasil": "Pil kombinasi dapat gagal (induser enzim)",
+   "nada": "warn",
+   "alasan": "Rifampisin dan antikonvulsan menurunkan kadar hormon; pertimbangkan metode non-oral atau non-hormonal."
+  },
+  "d": {
+   "hasil": "Implan levonorgestrel (3 tahun) atau IUD hormonal (5 tahun)",
+   "nada": "info",
+   "alasan": "LARC; semua metode pada soal #14 dapat dipakai pada wanita sehat."
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "terapi-hormonal-dan-target-kanker",
+ "judul": "Terapi hormonal (tamoksifen) dan terapi target (trastuzumab) pada kanker payudara",
+ "slides": [
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "soal": [
+  4,
+  6
+ ],
+ "pemicu": "Bagaimana dokter menyerang sel kanker payudara secara lebih selektif berdasarkan status reseptor hormon (ER+) atau protein permukaan (HER2+)?",
+ "dariNol": "Tidak semua kanker payudara diterapi kemoterapi sitotoksik yang merusak semua sel membelah cepat. Bila sel tumor mengekspresikan **reseptor estrogen (ER+)** atau kelebihan reseptor faktor pertumbuhan **HER2/neu (HER2+)**, dokter menggunakan terapi terarah yang jauh lebih selektif (Katzung hal. 17-29):",
+ "standar": "\n\n- **Tamoksifen (*Tamoxifen*, SERM — soal #4)**: pada **kanker payudara ER+**, tamoksifen **memblokir secara selektif reseptor estrogen di jaringan payudara** (antagonis → menghentikan pertumbuhan tumor), sekaligus bertindak sebagai **agonis estrogen di tulang** sehingga **tidak menyebabkan osteoporosis maupun gejala menopause** seperti antagonis murni (*fulvestrant*) atau inhibitor aromatase (*anastrozole*). *(Bandingkan: Flutamide = antiandrogen kanker prostat).*\n- **Trastuzumab (*Herceptin* — soal #6)**: antibodi monoklonal rekombinan yang menarget domain ekstraseluler reseptor **HER2 (ErbB2)** pada kanker payudara HER2+ → menyebabkan ***down regulation* ekspresi reseptor HER2**, menghambat sinyal proliferasi tumor, dan memicu sitotoksisitas seluler bergantung antibodi (ADCC). *(ES penting di klinik: kardiotoksisitas, terutama bila digabung doksorubisin).*\n\n{{kotak:0}}\n- **Soal #4** (wanita 29 th kanker payudara **ER+**, memblok selektif reseptor estrogen di payudara **tanpa menyebabkan osteoporosis dan menopause**): **Tamoxifen** (SERM; fulvestrant adalah antagonis estrogen murni yang memicu osteoporosis/menopause).\n- **Soal #6** (kanker payudara diberi **Trastuzumab** IV, mekanisme kerja): **Down regulation ekspresi reseptor HER2**.\n",
+ "ringkas": [
+  "**Tamoksifen** (SERM, kanker payudara ER+) = antagonis estrogen di payudara, agonis di tulang (tidak picu osteoporosis).",
+  "**Trastuzumab** (antibodi monoklonal, kanker payudara HER2+) = ***down regulation* ekspresi reseptor HER2**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal terapi hormonal & target (2 soal):"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa tamoksifen lebih tidak menyebabkan osteoporosis dibandingkan fulvestrant pada wanita muda dengan kanker payudara ER+?",
+   "jawab": "Karena tamoksifen adalah SERM yang bertindak sebagai antagonis di payudara tetapi agonis estrogen di tulang (menjaga kepadatan tulang), sedangkan fulvestrant adalah antagonis estrogen murni."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Mekanisme kerja Trastuzumab pada kanker payudara",
+   "belakang": "Down regulation ekspresi reseptor HER2 (antibodi monoklonal anti-HER2)"
+  }
+ ],
+ "istilah": [
+  "serm-kanker"
+ ],
+ "tautan": [
+  "obat-endokrin#hormon-gonad-dan-antiandrogen"
+ ],
+ "perluDicek": [
+  "⚠️ **Tidak ada slide dosen**; materi bagian ini bersumber dari **buku Katzung 14e bab 54 (PDF hal. 17-29)** dan soal tabulasi."
+ ],
+ "visual": []
+}

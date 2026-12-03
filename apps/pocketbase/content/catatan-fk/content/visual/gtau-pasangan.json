@@ -1,0 +1,39 @@
+{
+ "id": "gtau-pasangan",
+ "jenis": "pasangan",
+ "judul": "Soal beragam GTAU: pasangan cepat",
+ "caption": "Mengulang jawaban soal yang beragam.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "Dinoproston"
+ ],
+ "pasangan": [
+  {
+   "a": "Terminasi kehamilan trimester 2 (rubella)",
+   "b": "Dinoproston (PGE2)"
+  },
+  {
+   "a": "Vitamin pembentuk kolagen",
+   "b": "Vitamin C"
+  },
+  {
+   "a": "Magnesium sulfat",
+   "b": "Pre-eklamsia; TIDAK efektif untuk absence seizure"
+  },
+  {
+   "a": "Benzena",
+   "b": "Menekan sumsum tulang; leukemogenik"
+  },
+  {
+   "a": "Karbon monoksida (macet)",
+   "b": "Sakit kepala berdenyut dan nadi naik"
+  },
+  {
+   "a": "Trace mineral",
+   "b": "Cu, Mn, Zn (fosfor BUKAN trace mineral)"
+  }
+ ]
+}

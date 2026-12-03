@@ -1,0 +1,34 @@
+{
+ "id": "cvs-statin",
+ "jenis": "tahap",
+ "judul": "Intensitas terapi statin: dari moderat ke tinggi",
+ "caption": "Geser untuk membandingkan. Pilihan intensitas bergantung pada risiko kardiovaskular pasien.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Persentase penurunan LDL-C mengikuti tabel di bab ini.",
+ "cek": [
+  "atorvastatin",
+  "intensitas"
+ ],
+ "tahap": [
+  {
+   "label": "Moderat",
+   "judul": "Moderate-intensity (LDL-C turun 30% sampai < 50%)",
+   "nada": "warn",
+   "butir": [
+    "Atorvastatin 10–20 mg, rosuvastatin 5–10 mg, simvastatin 20–40 mg.",
+    "Contoh soal: atorvastatin 20 mg pada pasien 76 tahun termasuk intensitas moderat."
+   ]
+  },
+  {
+   "label": "Tinggi",
+   "judul": "High-intensity (LDL-C turun ≥ 50%)",
+   "nada": "bad",
+   "butir": [
+    "Atorvastatin 40–80 mg, rosuvastatin 20–40 mg.",
+    "Contoh soal: stroke iskemik dengan atorvastatin 40 mg → high-intensity."
+   ]
+  }
+ ]
+}

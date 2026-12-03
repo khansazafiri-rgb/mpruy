@@ -1,0 +1,101 @@
+{
+ "id": "dos-sirup",
+ "jenis": "kalkulator",
+ "judul": "Menghitung sirup/suspensi: dari mg/kg sampai jumlah botol",
+ "caption": "Lima langkah berurutan. Ganti angka untuk berlatih berbagai latihan soal.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "mg/kg",
+  "cth"
+ ],
+ "input": [
+  {
+   "k": "d",
+   "l": "Dosis harian",
+   "v": 30,
+   "u": "mg/kg/hari"
+  },
+  {
+   "k": "bb",
+   "l": "Berat badan",
+   "v": 20,
+   "u": "kg"
+  },
+  {
+   "k": "k",
+   "l": "Konsentrasi sediaan",
+   "v": 200,
+   "u": "mg/5 mL"
+  },
+  {
+   "k": "f",
+   "l": "Sehari berapa kali",
+   "v": 3,
+   "u": "kali"
+  },
+  {
+   "k": "h",
+   "l": "Lama terapi",
+   "v": 7,
+   "u": "hari"
+  },
+  {
+   "k": "bot",
+   "l": "Isi 1 botol",
+   "v": 60,
+   "u": "mL"
+  }
+ ],
+ "langkah": [
+  {
+   "k": "dh",
+   "l": "Dosis harian",
+   "f": "d*bb",
+   "tampil": "dosis × BB",
+   "u": "mg/hari"
+  },
+  {
+   "k": "dk",
+   "l": "Dosis per kali",
+   "f": "dh/f",
+   "tampil": "dosis harian ÷ frekuensi",
+   "u": "mg"
+  },
+  {
+   "k": "vk",
+   "l": "Volume per kali",
+   "f": "dk/(k/5)",
+   "tampil": "dosis per kali ÷ (mg per mL)",
+   "u": "mL"
+  },
+  {
+   "k": "vt",
+   "l": "Volume total",
+   "f": "vk*f*h",
+   "tampil": "volume/kali × frekuensi × hari",
+   "u": "mL"
+  }
+ ],
+ "hasil": {
+  "l": "Jumlah botol (dibulatkan ke atas)",
+  "f": "Math.ceil(vt/bot)",
+  "u": "botol",
+  "catatan": "Contoh: eritromisin 200 mg/5 mL untuk anak 20 kg: 600 mg/hari = 3 sendok takar 5 mL × 7 hari = 105 mL → 2 botol."
+ },
+ "contoh": [
+  {
+   "nama": "Eritromisin 20 kg",
+   "nilai": {
+    "d": 30,
+    "bb": 20,
+    "k": 200,
+    "f": 3,
+    "h": 7,
+    "bot": 60
+   }
+  }
+ ]
+}

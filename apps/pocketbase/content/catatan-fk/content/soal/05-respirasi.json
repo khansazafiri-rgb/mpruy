@@ -1,0 +1,1522 @@
+{
+ "bab": "respirasi",
+ "ujian": "UTB",
+ "judul": "Farmakologi Sistem Respirasi (Bronkodilator, Asma, Batuk, Antihistamin)",
+ "jumlah": 46,
+ "soal": [
+  {
+   "id": "respirasi-001",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 1,
+   "kodeSkimming": "E1",
+   "tipe": "mcq",
+   "subtopik": "obat-batuk",
+   "stem": "Xeno (31 tahun) datang ke praktik dokter swasta dengan keluhan demam tinggi dan batuk berdahak selama hampir 2 minggu terakhir. Setelah melakukan pemeriksaan, dokter memberikan obat penurun panas Paracetamol dan mukolitik yang sekaligus juga merupakan antidotum bila terjadi intoksikasi Parasetamol. Obat tersebut adalah:",
+   "opsi": {
+    "A": "Noskapin",
+    "B": "Bromheksin",
+    "C": "Amonium klorida",
+    "D": "Ambroksol",
+    "E": "Asetilsistein"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Asetilsistein",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#obat-batuk",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-003",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 3,
+   "kodeSkimming": "E3",
+   "tipe": "mcq",
+   "subtopik": "obat-batuk",
+   "stem": "Obat batuk mukolitik yang dapat mendepolimerisasi mukus pada saluran napas sehingga menyebabkan bronkospasme:",
+   "opsi": {
+    "A": "Acetylcystein",
+    "B": "Bromhexine",
+    "C": "Ambroxol",
+    "D": "Guaifenesin",
+    "E": "Codein"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Acetylcystein",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#obat-batuk",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-005",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 5,
+   "kodeSkimming": "E5",
+   "tipe": "mcq",
+   "subtopik": "obat-batuk",
+   "stem": "Obat batuk yang menyebabkan konstipasi:",
+   "opsi": {
+    "A": "Kodein (golongan opioid menurunkan motil usus)",
+    "B": "Theophylline",
+    "C": "Fentanil",
+    "D": "Morfin",
+    "E": "Albuterol"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Kodein (golongan opioid menurunkan motil usus)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#obat-batuk",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-006",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 6,
+   "kodeSkimming": "E6",
+   "tipe": "mcq",
+   "subtopik": "obat-batuk",
+   "stem": "Xeno (34 tahun) menderita sakit tenggorokan, batuk kering, dan didiagnosis bronkitis akut. Diberi obat oleh dokternya dan batuknya sembuh. Tetapi dia mengeluh konstipasi. Obat di bawah ini yang menyebabkan konstipasi pada Xeno adalah:",
+   "opsi": {
+    "A": "Fentanyl",
+    "B": "Albuterol",
+    "C": "Codein",
+    "D": "Theophylline",
+    "E": "Morfin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Codein",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#obat-batuk",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-007",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 7,
+   "kodeSkimming": "E7",
+   "tipe": "mcq",
+   "subtopik": "obat-batuk",
+   "stem": "Nava (34 tahun) menderita sakit tenggorokan, batuk kering dan didiagnosis bronchitis akut. Ia diberi obat oleh dokternya dan batuknya sembuh. Tetapi ia mengeluh menderita konstipasi. Obat di bawah ini yang menyebabkan konstipasi pada Nava adalah:",
+   "opsi": {
+    "A": "Fentanyl",
+    "B": "Albuterol",
+    "C": "Codein",
+    "D": "Theophylline",
+    "E": "Morphine"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Codein",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#obat-batuk",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-008",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 8,
+   "kodeSkimming": "E8",
+   "tipe": "1234",
+   "subtopik": "obat-batuk",
+   "stem": "Obat yang dapat diberikan pada batuk berdahak adalah: (1) Dextromethorphan (2) Guaifenesin (3) Codein (4) Ambroxol",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#obat-batuk",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-009",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 9,
+   "kodeSkimming": "E9",
+   "tipe": "1234",
+   "subtopik": "obat-batuk",
+   "stem": "Obat yang TIDAK dapat diberikan pada batuk berdahak adalah: (1) Dextromethorphan (2) Guaifenesin (3) Codein (4) Ambroxol",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#obat-batuk",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-010",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 10,
+   "kodeSkimming": "E10",
+   "tipe": "mcq",
+   "subtopik": "obat-batuk",
+   "stem": "Kodein adalah antitussif yang:",
+   "opsi": {
+    "A": "Tidak menimbulkan efek samping bagi GIT",
+    "B": "Menekan pusat batuk pada medulla",
+    "C": "Lebih aman daripada dextromethorphan",
+    "D": "Disuntik secara IV pada batuk berat",
+    "E": "Tidak menimbulkan konstipasi"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Menekan pusat batuk pada medulla",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#obat-batuk",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-011",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 11,
+   "kodeSkimming": "E11",
+   "tipe": "mcq",
+   "subtopik": "obat-batuk",
+   "stem": "Xeno (65 tahun) mengeluh sulit berkemih, konstipasi, dan mengantuk setelah 2 hari meminum obat batuk yang diresepkan dokter. Manakah obat batuk yang memiliki efek samping yang cocok?",
+   "opsi": {
+    "A": "N-asetilsistein",
+    "B": "Diphenhydramine",
+    "C": "Bromhexil",
+    "D": "Ambroxol",
+    "E": "Glyceril guaiacolate"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Diphenhydramine",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#obat-batuk",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-012",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 12,
+   "kodeSkimming": "E12",
+   "tipe": "mcq",
+   "subtopik": "obat-batuk",
+   "stem": "Cara kerja dekstrometorfan HBr adalah:",
+   "opsi": {
+    "A": "Tidak berefek analgesik dan tidak bersifat adiktif",
+    "B": "Meningkatkan ambang rangsang refleks batuk, menekan refleks batuk di pusat batuk secara sentral dengan kekuatan sama dengan kodein",
+    "C": "Jarang menimbulkan kantuk dan gangguan saluran cerna",
+    "D": "Dosis besar dapat menimbulkan depresi napas",
+    "E": "Semua benar"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Semua benar",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#obat-batuk",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-013",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 13,
+   "kodeSkimming": "E13",
+   "tipe": "1234",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Obat di bawah ini yang digunakan sebagai bronkodilator adalah: (1) Dobutamin (2) Salbutamol (3) Timolol (4) Albuterol",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-014",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 14,
+   "kodeSkimming": "E14",
+   "tipe": "1234",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Obat-obatan berikut dapat digunakan sebagai bronkodilator: (1) Dobutamin (2) Salbutamol (3) Timolol (4) Albuterol",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-015",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 15,
+   "kodeSkimming": "E15",
+   "tipe": "short",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Obat asma yang menghambat enzim fosfolipase A2 adalah (seharusnya kortikosteroid):  [Pilihan di tabulasi: A. Aminofillin; B. Epinefrin; C. Ipratropium; D. Kromolin; E. Zafirlukast]",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Kortikosteroid (tidak ada di opsi; menghambat Fosfolipase A2)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Kortikosteroid (tidak ada di opsi; menghambat Fosfolipase A2)",
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Opsi tidak memuat kortikosteroid (kunci teks bebas); soal tidak dapat dinilai dari pilihan yang ada. Kortikosteroid memang menghambat fosfolipase A2 (melalui lipokortin).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Opsi tidak memuat kortikosteroid (kunci teks bebas); soal tidak dapat dinilai dari pilihan yang ada. Kortikosteroid memang menghambat fosfolipase A2 (melalui lipokortin)."
+  },
+  {
+   "id": "respirasi-016",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 16,
+   "kodeSkimming": "E16",
+   "tipe": "mcq",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Agonis beta-2 dalam pengelolaan asma:",
+   "opsi": {
+    "A": "Menghentikan produksi mukus di saluran napas",
+    "B": "Menghambat COX",
+    "C": "Meningkatkan cAMP untuk relaksasi pernapasan",
+    "D": "Degranulasi sel mast",
+    "E": "Menghambat fosfodiesterase"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Meningkatkan cAMP untuk relaksasi pernapasan",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-017",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 17,
+   "kodeSkimming": "E17",
+   "tipe": "mcq",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Zizi (10 tahun) menderita asma bronkial, diterapi agonis beta-2, efek samping yang mungkin:",
+   "opsi": {
+    "A": "Stimulasi rilis renin",
+    "B": "Hipoglikemi",
+    "C": "Peningkatan siklik GMP",
+    "D": "Tremor",
+    "E": "Vasodilatasi pembuluh darah kulit"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Tremor",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-019",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 19,
+   "kodeSkimming": "E19",
+   "tipe": "1234",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Nava (22 tahun) menderita asma bronkial eksaserbasi akut. Ia mengonsumsi Salbutamol 4 mg secara oral. Sesak napasnya dapat berkurang, namun ia mengeluh jantung berdebar (palpitasi dan takikardi). Efek samping ini disebabkan: (1) Stimulasi reseptor beta-1 di miokard (2) Stimulasi reseptor beta-2 di atrium (3) Kompensasi terhadap penurunan tahanan vascular perifer (4) Peningkatan rilis noradrenalin",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-020",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 20,
+   "kodeSkimming": "E20",
+   "tipe": "1234",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Nava (22 tahun) menderita asma bronkial eksaserbasi akut. Ia mengonsumsi Salbutamol 4 mg secara oral. Sesak napasnya dapat berkurang, namun ia mengeluh jantung berdebar. Efek samping ini disebabkan: (1) Stimulasi reseptor beta-1 di miokard (2) Stimulasi reseptor beta-2 di atrium (3) Kompensasi terhadap penurunan tahanan vascular perifer (4) Berkurangnya selektivitas terhadap reseptor",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-021",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 21,
+   "kodeSkimming": "E21",
+   "tipe": "mcq",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Efek samping penggunaan salbutamol oral untuk mengontrol asma jangka panjang:",
+   "opsi": {
+    "A": "Bronchospasm",
+    "B": "Glaukoma",
+    "C": "Depresi pernapasan",
+    "D": "Produksi lendir meningkatkan",
+    "E": "Tremor otot"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Tremor otot",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-022",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 22,
+   "kodeSkimming": "E22",
+   "tipe": "mcq",
+   "subtopik": "metilxantin-dan-antikolinergik",
+   "stem": "Bronkodilator di bawah ini yang menyebabkan efek samping insomnia dan aritmia:",
+   "opsi": {
+    "A": "Aminofillin",
+    "B": "Epinefrin",
+    "C": "Ipratropium",
+    "D": "Salmeterol",
+    "E": "Salbutamol"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Aminofillin",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#metilxantin-dan-antikolinergik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-024",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 24,
+   "kodeSkimming": "E24",
+   "tipe": "1234",
+   "subtopik": "metilxantin-dan-antikolinergik",
+   "stem": "Nava (25 tahun) penderita asma bronkial. Bila sesaknya kambuh ia terbiasa minum Aminophylline. Efek samping yang dapat terjadi adalah: (1) Takikardi (2) Nyeri lambung (3) Diuresis (4) Sulit tidur",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#metilxantin-dan-antikolinergik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-025",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 25,
+   "kodeSkimming": "E25",
+   "tipe": "mcq",
+   "subtopik": "metilxantin-dan-antikolinergik",
+   "stem": "Xeno (52 tahun) datang ke Instalasi rawat darurat rumah sakit dengan keluhan batuk, sesak dan nafas pendek. Dokter memberikan obat Theophylline pada pasien ini. Pernyataan di bawah ini yang benar untuk Theophylline adalah:",
+   "opsi": {
+    "A": "Tidak efektif digunakan untuk asma eksaserbasi akut",
+    "B": "Bekerja sebagai antagonis muskarinik",
+    "C": "Mengaktivasi isoenzim Phosphodiesterase",
+    "D": "Bekerja sebagai agonis reseptor adenosine",
+    "E": "Meningkatkan kadar cAMP dan/atau cGMP"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Meningkatkan kadar cAMP dan/atau cGMP",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#metilxantin-dan-antikolinergik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-027",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 27,
+   "kodeSkimming": "E27",
+   "tipe": "1234",
+   "subtopik": "metilxantin-dan-antikolinergik",
+   "stem": "Efek samping yang dapat ditimbulkan oleh bronkodilator Theophylline: (1) Peningkatan asam lambung (2) Palpitasi (3) Diuresis (4) Sedasi",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#metilxantin-dan-antikolinergik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-028",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 28,
+   "kodeSkimming": "E28",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Nava (16 tahun) datang diantar orang tuanya ke unit gawat darurat rumah sakit dengan keluhan sesak nafas berbunyi. Dokter segera memberikannya oksigen, dan pada pemeriksaan didapatkan wheezing, heart rate = 125×/menit dan respiratory rate = 34×/menit. Dokter memberikan terapi obat yang potensial untuk meredakan sesak nafas pada kasus status asthmaticus namun bukan merupakan bronkodilator efek langsung. Obat asma tersebut adalah:",
+   "opsi": {
+    "A": "Terbutaline",
+    "B": "Ipratropium",
+    "C": "Metilprednisolone",
+    "D": "Salbutamol",
+    "E": "Epinefrin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Metilprednisolone",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-029",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 29,
+   "kodeSkimming": "E29",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Xeno (20 tahun) dibawa ke IRD karena sesak dan batuk yang disebabkan asma bronkial eksaserbasi akut derajat sedang. Dokter memberikan obat bronkodilator dan antiinflamasi. Obat yang paling tepat adalah:",
+   "opsi": {
+    "A": "Salbutamol dan Dexamethasone",
+    "B": "Ipratropium dan Montelukast",
+    "C": "Terbutaline dan Diphenhydramine",
+    "D": "Teophylline dan Omalizumab",
+    "E": "Salmeterol dan Fluticasone"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Salbutamol dan Dexamethasone",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-030",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 30,
+   "kodeSkimming": "E30",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Xeno (53 tahun) datang ke poli rawat jalan rumah sakit dengan keluhan sesak napas berbunyi. Pasien saat ini sedang dalam pengobatan penyakit jantung dan salah satu obat yang dikonsumsinya selama 1 minggu terakhir ini adalah aspirin. Dokter memberikan pasien ini obat asma golongan lipoxygenase inhibitor untuk mengatasi kondisi aspirin-induced asthma yang dideritanya dan dikombinasi dengan kortikosteroid. Obat asma tersebut adalah:",
+   "opsi": {
+    "A": "Montelukast",
+    "B": "Nedocromil",
+    "C": "Formoterol",
+    "D": "Zileuton",
+    "E": "Omalizumab"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Zileuton",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-031",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 31,
+   "kodeSkimming": "E31",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Xeno (53 tahun) datang ke poli rawat jalan rumah sakit dengan keluhan sesak napas berbunyi (mengi). Pasien saat ini sedang dalam pengobatan penyakit jantung dan salah satu obat yang dikonsumsinya selama 1 minggu terakhir ini adalah Aspirin. Dokter memberikan pasien ini obat golongan lipoxygenase inhibitor untuk mengatasi kondisi Aspirin-induced asthma yang dideritanya dan dikombinasi dengan Kortikosteroid. Obat tersebut adalah:",
+   "opsi": {
+    "A": "Nedocromil",
+    "B": "Omalizumab",
+    "C": "Montelukast",
+    "D": "Zileuton",
+    "E": "Formoterol"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Zileuton",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-033",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 33,
+   "kodeSkimming": "E33",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Nava (35 tahun) diantar keluarganya datang ke Instalasi Rawat Darurat rumah sakit dengan sesak nafas berat karena penyakit asma yang dideritanya. Dokter memberikan injeksi obat yang efektif digunakan untuk life-saving pada kasus status asthmaticus yang bekerja menghambat enzim Phospholipase A2. Obat tersebut adalah:",
+   "opsi": {
+    "A": "Theophylline",
+    "B": "Salmeterol",
+    "C": "Albuterol",
+    "D": "Zileuton",
+    "E": "Prednisone"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Prednisone",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Prednison adalah obat oral (prodrug prednisolon); untuk injeksi life-saving biasanya metilprednisolon/hidrokortison. Prednison tetap satu-satunya kortikosteroid di opsi.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Prednison adalah obat oral (prodrug prednisolon); untuk injeksi life-saving biasanya metilprednisolon/hidrokortison. Prednison tetap satu-satunya kortikosteroid di opsi."
+  },
+  {
+   "id": "respirasi-034",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 34,
+   "kodeSkimming": "E34",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Nava (35 tahun) diantar keluarganya datang ke IRD rumah sakit dengan sesak nafas berat karena penyakit asma yang dideritanya. Dokter memberikan injeksi obat yang efektif digunakan untuk life-saving pada kasus status asthmaticus yang bekerja menghambat enzim Phospholipase A2. Obat tersebut adalah:",
+   "opsi": {
+    "A": "Prednison",
+    "B": "Salmeterol",
+    "C": "Zileuton",
+    "D": "Albuterol",
+    "E": "Theophylline"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Prednison",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Prednison bukan sediaan injeksi; lihat catatan soal #33.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Prednison bukan sediaan injeksi; lihat catatan soal #33."
+  },
+  {
+   "id": "respirasi-035",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 35,
+   "kodeSkimming": "E35",
+   "tipe": "mcq",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Nava (42 tahun) datang kontrol ke poli rawat jalan rumah sakit terkait penyakit asma kronik yang dideritanya. Pasien ini mendapat terapi obat asma golongan beta adrenoseptor agonis yang long acting dari dokter dan dikombinasi dengan Kortikosteroid. Obat asma tersebut adalah:",
+   "opsi": {
+    "A": "Theophylline",
+    "B": "Albuterol",
+    "C": "Terbutaline",
+    "D": "Metaproterenol",
+    "E": "Salmeterol"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Salmeterol",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-036",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 36,
+   "kodeSkimming": "E36",
+   "tipe": "mcq",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Xeno (42 tahun) datang ke poli rawat jalan terkait asma kronik yang dideritanya. Pasien mendapat terapi obat asma golongan adrenoceptor agonis yang long acting dan kombinasi kortikosteroid. Obat asma tersebut adalah:",
+   "opsi": {
+    "A": "Albuterol",
+    "B": "Salmeterol",
+    "C": "Theofillin",
+    "D": "Terbutalin",
+    "E": "Metaproterenol"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Salmeterol",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-037",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 37,
+   "kodeSkimming": "E37",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Nava (42 tahun) datang kontrol ke poli rawat jalan RS terkait penyakit asma kronik yang dideritanya. Salah satu obat yang diberikan dokter untuk mengatasi keluhan pasien adalah Cromolyn. Pernyataan di bawah ini yang tepat untuk cromolyn adalah:",
+   "opsi": {
+    "A": "Obat dengan durasi kerja panjang",
+    "B": "Merupakan agonis adrenergik alfa kerja singkat",
+    "C": "Salah satu obat bronkodilator kerja langsung",
+    "D": "Bekerja sebagai antagonis leukotrien",
+    "E": "Tidak efektif digunakan untuk asma eksaserbasi akut"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Tidak efektif digunakan untuk asma eksaserbasi akut",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-038",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 38,
+   "kodeSkimming": "E38",
+   "tipe": "mcq",
+   "subtopik": "metilxantin-dan-antikolinergik",
+   "stem": "Obat bronkodilator yang dianjurkan digunakan jika terjadi toleransi terhadap reseptor β2 adrenergik adalah:",
+   "opsi": {
+    "A": "Theophylline",
+    "B": "Aminophylline",
+    "C": "Formoterol",
+    "D": "Ipatropium bromide",
+    "E": "Zafirlukast"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ipatropium bromide",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#metilxantin-dan-antikolinergik",
+   "freq": 3,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-041",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 41,
+   "kodeSkimming": "E41",
+   "tipe": "mcq",
+   "subtopik": "metilxantin-dan-antikolinergik",
+   "stem": "Nava (20 tahun) sesak napas, sejak 1 jam yang lalu disertai mengi dan batuk berdahak. Tekanan darah 110/70 mmHg; RR 32×/menit; suhu 37°C, frekuensi nadi 130×/menit, ekspirasi memanjang; wheezing kedua paru, auskultasi jantung normal, pernapasan cuping hidung dan pasien gelisah, didiagnosis eksaserbasi akut asma bronkial derajat berat. Diberi bronkodilator antagonis reseptor muskarinik:",
+   "opsi": {
+    "A": "Teophylline",
+    "B": "Aminophylline",
+    "C": "Metaproterenol",
+    "D": "Terbutaline",
+    "E": "Ipratropium bromide"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ipratropium bromide",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#metilxantin-dan-antikolinergik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-042",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 42,
+   "kodeSkimming": "E42",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Nava (20 tahun) sesak napas. 1 jam yang lalu mengi dan batuk berdahak. Tekanan darah 110/70 mmHg; RR 32×/menit; suhu 37°C, frekuensi nadi 130×/menit. Ekspirasi memanjang; wheezing di kedua paru. Auskultasi jantung normal. Pernapasan cuping hidung dan pasien gelisah, didiagnosis eksaserbasi akut asma bronkial derajat berat. Obat antiinflamasi yang tepat bagi pasien ini adalah:",
+   "opsi": {
+    "A": "Zileuton",
+    "B": "Methyl prednisolone",
+    "C": "Cromolyn",
+    "D": "Diphenhydramine",
+    "E": "Nedocromil"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Methyl prednisolone",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-043",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 43,
+   "kodeSkimming": "E43",
+   "tipe": "1234",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Nava (20 tahun) sesak napas, disertai mengi dan batuk berdahak. TD 110/70 mmHg; RR 32×/menit; suhu 37°C, frekuensi nadi 130×/menit. Auskultasi paru: ekspirasi memanjang; wheezing pada kedua lapangan paru. Auskultasi jantung normal. Tampak pernapasan cuping hidung dan pasien gelisah, didiagnosis eksaserbasi akut asma bronkial derajat berat. Dokter memberi terapi bronkodilator agonis selektif reseptor-β2: (1) Salbutamol (2) Salmeterol (3) Albuterol (4) Formoterol",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Salmeterol dan formoterol (LABA) juga agonis selektif beta-2; kunci B hanya memilih yang kerja singkat untuk serangan akut, yang tidak tertulis di stem.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Salmeterol dan formoterol (LABA) juga agonis selektif beta-2; kunci B hanya memilih yang kerja singkat untuk serangan akut, yang tidak tertulis di stem."
+  },
+  {
+   "id": "respirasi-044",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 44,
+   "kodeSkimming": "E44",
+   "tipe": "mcq",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Zizi (2 tahun) dibawa ke IRD karena sesak, dokter mendiagnosis sebagai eksaserbasi akut asma bronkial derajat ringan. Obat bronkodilator yang tepat adalah:",
+   "opsi": {
+    "A": "Salbutamol dengan nebulizer",
+    "B": "Salbutamol dengan inhaler",
+    "C": "Salmeterol dengan nebulizer",
+    "D": "Salmeterol dengan inhaler",
+    "E": "Adrenalin dengan IM"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Salbutamol dengan nebulizer",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Pedoman asma anak umumnya menganjurkan SABA via pMDI + spacer sama efektif dengan nebulizer untuk serangan ringan; kunci memilih nebulizer.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Pedoman asma anak umumnya menganjurkan SABA via pMDI + spacer sama efektif dengan nebulizer untuk serangan ringan; kunci memilih nebulizer."
+  },
+  {
+   "id": "respirasi-045",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 45,
+   "kodeSkimming": "E45",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Zizi (8 tahun) eksaserbasi asma, tidak mempan menggunakan SABA inhaler, ada tanda memakai otot pernapasan bantuan, saturasi 88%. Berikan apa?",
+   "opsi": {
+    "A": "Prednisolon oral",
+    "B": "Fluticasone inhalasi",
+    "C": "Cromolyn",
+    "D": "Salbutamol nebulizer",
+    "E": "Formoterol inhalasi"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Prednisolon oral",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-046",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 46,
+   "kodeSkimming": "E46",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Nava (20 tahun) datang ke dokter dengan keluhan sesak napas yang semakin sering kambuh. Pasien menderita asma bronkial. Setiap terjadi serangan pasien mengatasinya dengan inhaler bronkodilator. Obat yang perlu diberikan kepada pasien untuk mengurangi frekuensi asthma attack adalah:",
+   "opsi": {
+    "A": "Fluticasone",
+    "B": "Roflumilast",
+    "C": "Methyl prednisolone",
+    "D": "Theophylline",
+    "E": "Tiotropium"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Fluticasone",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-047",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 47,
+   "kodeSkimming": "E47",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Nava (20 tahun) datang ke dokter dengan keluhan sesak napas yang semakin sering kambuh. Pasien menderita asma bronkial. Setiap terjadi serangan pasien mengatasinya dengan inhaler bronkodilator. Obat yang perlu diberikan kepada pasien untuk mengurangi frekuensi asthma attack adalah:",
+   "opsi": {
+    "A": "Montelukast oral",
+    "B": "Salmeterol inhaler",
+    "C": "Prednisone oral",
+    "D": "Budesonide inhaler",
+    "E": "Cetirizine oral"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Budesonide inhaler",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-048",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 48,
+   "kodeSkimming": "E48",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Pasien asma yang menggunakan inhalasi albuterol 3×/minggu, maka obat yang dapat diberikan selanjutnya adalah golongan:",
+   "opsi": {
+    "A": "ICS (Inhaled Corticosteroid)",
+    "B": "Methylxanthine",
+    "C": "SABA",
+    "D": "LABA",
+    "E": "LAMA"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: ICS (Inhaled Corticosteroid)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-049",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 49,
+   "kodeSkimming": "E49",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Pada pasien asthma yang menggunakan inhalasi albuterol 3×/minggu, maka obat yang dapat diberikan selanjutnya adalah golongan:",
+   "opsi": {
+    "A": "LABA",
+    "B": "SABA",
+    "C": "LAMA",
+    "D": "Methylxanthine",
+    "E": "ICS"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: ICS",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-050",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 50,
+   "kodeSkimming": "E50",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Obat untuk mengontrol munculnya serangan asma bronkial:",
+   "opsi": {
+    "A": "Fluticasone (profilaksis asma, kortikosteroid)",
+    "B": "N-acetylcysteine",
+    "C": "Loratadine",
+    "D": "Cetirizine",
+    "E": "Chlorpheniramine"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Fluticasone (profilaksis asma, kortikosteroid)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-051",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 51,
+   "kodeSkimming": "E51",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Buat asma kronik:",
+   "opsi": {
+    "A": "Salmeterol/Fluticasone"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Salmeterol/Fluticasone",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-052",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 52,
+   "kodeSkimming": "E52",
+   "tipe": "mcq",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Xeno (25 tahun) (BB 55 kg) dibawa ke klinik karena sesak napas. Sesak sejak 2 jam yang lalu disertai mengi dan batuk berdahak. Riwayat penyakit dahulu: gastritis, asma bronkial. Pada pemeriksaan fisik TD 110/70 mmHg; RR 28×/menit; suhu 37°C, frekuensi nadi 100×/menit. Auskultasi paru: ekspirasi memanjang; wheezing pada kedua lapangan paru. Auskultasi jantung dalam batas normal. Saturasi O2 92%. Selain bronkodilator, dokter juga memberikan obat antiinflamasi secara oral, yaitu:",
+   "opsi": {
+    "A": "Cromolyn",
+    "B": "Cetirizine",
+    "C": "Zileuton",
+    "D": "Methyl prednisolone",
+    "E": "Montelukast"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Methyl prednisolone",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-053",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 53,
+   "kodeSkimming": "E53",
+   "tipe": "mcq",
+   "subtopik": "bronkodilator-beta2-agonis",
+   "stem": "Xeno (25 tahun) (BB 55 kg) dibawa ke klinik karena sesak napas. Sesak sejak 2 jam yang lalu disertai mengi dan batuk berdahak. Riwayat penyakit dahulu: gastritis, asma bronkial. TD 110/70 mmHg; RR 28×/menit; suhu 37°C, frekuensi nadi 100×/menit. Auskultasi paru: ekspirasi memanjang; wheezing pada kedua lapangan paru. Saturasi O2 92%. Bronkodilator yang paling tepat adalah:",
+   "opsi": {
+    "A": "Albuterol",
+    "B": "Epinephrine",
+    "C": "Formoterol",
+    "D": "Ephedrine",
+    "E": "Theophylline"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Albuterol",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#bronkodilator-beta2-agonis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "respirasi-054",
+   "bab": "respirasi",
+   "ujian": "UTB",
+   "nomorAsli": 54,
+   "kodeSkimming": "E54",
+   "tipe": "1234",
+   "subtopik": "antiinflamasi-asma-dan-gina",
+   "stem": "Nava (45 tahun) datang ke UGD dengan keluhan sesak nafas berat. Pasien sudah lama asma dan mendapat terapi glukokortikoid per oral. Oleh dokter UGD, pasien diberi adrenalin sub cutan dan diberi resep glukokortikoid inhalasi. Obat yang ditulis dokter pada resep adalah: (1) Betamethasone (2) Triamcinolone (3) Dexamethasone (4) Budesonide",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  }
+ ]
+}

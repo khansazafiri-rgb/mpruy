@@ -85,6 +85,8 @@ test('PK: lencana hanya meragukan/disimpulkan, soal tanpa opsi, catatan QC', () 
   assert.equal(keyBadge({ status_kunci: 'terverifikasi-sumber' }, 'pk'), null);
   assert.equal(keyBadge({ status_kunci: 'terverifikasi-sumber' }, 'pa').label, 'Kunci cocok dengan sumber');
   assert.equal(keyBadge({ status_kunci: 'dari-pengguna' }, 'pk'), null);
+  assert.equal(keyBadge({ status_kunci: 'terverifikasi-sumber' }, 'fk'), null); // Farmakologi mengikuti aturan PK
+  assert.equal(keyBadge({ status_kunci: 'meragukan' }, 'fk').label, 'Kunci diragukan, cek dosen');
   assert.equal(keyBadge({ status_kunci: 'meragukan' }, 'pk').label, 'Kunci diragukan, cek dosen');
   assert.equal(keyBadge({ status_kunci: 'disimpulkan' }, 'pk').label, 'Kunci disimpulkan');
   assert.equal(hasOptions({ opsi: { A: 'x' } }), true); assert.equal(hasOptions({ opsi: {} }), false); assert.equal(hasOptions({}), false);

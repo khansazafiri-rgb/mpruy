@@ -1,0 +1,98 @@
+{
+ "id": "antiplatelet-dan-hemostatik",
+ "judul": "Antiplatelet dan obat hemostatik (antifibrinolitik & antidot)",
+ "slides": [
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210,
+  211,
+  212,
+  213,
+  214,
+  215
+ ],
+ "soal": [
+  19,
+  20,
+  21,
+  22,
+  23,
+  43,
+  60,
+  61,
+  62,
+  63
+ ],
+ "pemicu": "Mengapa dosis aspirin sebagai antiplatelet lebih rendah daripada dosis antiinflamasinya, dan bagaimana asam traneksamat menghentikan perdarahan menstruasi berat?",
+ "dariNol": "**Antiplatelet** mencegah pembentukan trombus arteri (sumbat trombosit), sedangkan **obat hemostatik** (seperti **asam traneksamat**, vitamin K, dan fraksi plasma) menghentikan perdarahan aktif atau membalikkan efek antikoagulan/trombolitik (slide 202–215).",
+ "standar": "\n### Agen Antiplatelet (slide 202–205)\n{{img:s203}}\n\n- **Aspirin (Asam Asetilsalisilat):**\n  - *Mekanisme:* **Asetilasi ireversibel enzim siklooksigenase (COX-1)** → **menghambat sintesis Tromboksan A₂ (TXA₂)** di trombosit (soal #20, #21, #22, #23). Karena platelet tidak punya inti sel untuk membuat COX baru, efek bertahan sepanjang umur platelet (7–10 hari).\n  - *Dosis:* Dosis antiplatelet (75–100 mg/hari rumatan; **loading 300 mg** pada **Sindrom Koroner Akut / SKA**, soal #19) lebih rendah daripada dosis antiinflamasi (soal #22).\n- **Inhibitor Reseptor ADP (P2Y12):** *Clopidogrel, Ticlopidine, Prasugrel* (blokade ireversibel), serta *Ticagrelor, Cangrelor*.\n- **Blocker Reseptor Glikoprotein IIb/IIIa:** *Abciximab, Eptifibatide, Tirofiban*.\n- **Dipyridamole:** Vasodilator dan antiplatelet yang bekerja dengan **menghambat ambilan (uptake) adenosin** (soal #43) dan menghambat **cGMP fosfodiesterase (PDE)**; digunakan bersama aspirin atau warfarin.\n- **Cilostazol:** Inhibitor fosfodiesterase (PDE3) yang memicu vasodilatasi dan inhibisi agregasi platelet.\n- **Indikasi klinis antiplatelet:** IMA akut, stroke iskemik akut, pencegahan sekunder PJK/stroke/PAD, intervensi koroner pada SKA.\n\n### Obat Hemostatik & Antidot Perdarahan (slide 206–215)\n{{img:s206}}\n\n- **Antiplasmin / Antifibrinolitik (slide 212):** **Asam traneksamat (Tranexamic acid)** dan **Asam aminokaproat (EACA)**.\n  - *Mekanisme:* Golongan **antiplasmin** aktif oral/IV yang **menghambat fibrinolisis** dengan menghambat aktivasi plasminogen menjadi plasmin — secara molekuler **berikatan pada *lysine-binding site*** plasminogen/plasmin sehingga mencegah pengikatan ke fibrin (soal #60–63).\n  - *Indikasi klinis:* **Menorrhagia (*heavy menstrual bleeding*)** (soal #60), trauma berat & cedera kepala mayor, mengurangi perdarahan intraoperatif, aplikasi topikal perdarahan dental & epistaksis, serta **antidot obat trombolitik**.\n  - *Efek samping:* Trombosis, hipotensi, miopati, diare.\n- **Vitamin K (slide 210):** **K₁ (Phytonadione)** & **K₂ (Menaquinone)** larut lemak; K₃ (Menadione) larut air, tidak dipakai klinis. Diperlukan untuk sintesis faktor **II, VII, IX, X**; indikasi defisiensi vit K dan **antidot intoksikasi warfarin**.\n- **Fraksi Plasma & Faktor Pembekuan (slide 211):** Konsentrat faktor VIII (hemofilia A), faktor IX (hemofilia B), vWF rekombinan, rFVIIa, kriopresipitat, transfusi darah segar, serta **Desmopressin asetat** (agonis reseptor vasopresin V2 → ↑ vWF & faktor VIII).\n- **Adrenalin/Epinefrin topikal (slide 214):** Vasokonstriksi lokal (atau kombinasi anestesi lokal 1:80.000–1:200.000); hati-hati efek sistemik bila diaplikasikan luas/tidak diencerkan.\n- **Oprelvekin (slide 215):** Bentuk rekombinan IL-11 (*megakaryocyte growth factor*) untuk trombositopenia.\n\n{{tabel:0}}\n\n{{kotak:0}}\n- **Soal #19** (tatalaksana awal SKA): **Aspirin 300 mg**.\n- **Soal #20, #21, #23** (mekanisme antiplatelet **Aspirin**): **Menghambat sintesis Tromboksan A₂ (TXA₂) di platelet**.\n- **Soal #22** (pernyataan benar tentang Aspirin, tipe 1234): **(1) menghambat COX secara ireversibel** & **(3) dosis antiplatelet lebih rendah daripada dosis antiinflamasi** → kunci **B (1, 3)**.\n- **Soal #43** (antiplatelet yang bekerja **menghambat ambilan adenosin**): **Dipyridamole**.\n- **Soal #60, #61, #62, #63** (perdarahan menstruasi berat / *heavy menstrual bleeding*): pilihan **Asam traneksamat** (#60), golongan **antiplasmin** yang **berikatan dengan *lysine-binding site*** plasminogen (#61, #63), dan pernyataan 1234 semuanya benar (#62 → **E**).\n{{kotak:1}}\n",
+ "ringkas": [
+  "**Aspirin** = asetilasi ireversibel COX-1 → **hambat TXA₂** platelet (loading SKA **300 mg**; dosis antiplatelet < antiinflamasi).",
+  "**Dipyridamole** = **hambat ambilan adenosin** & cGMP PDE; **Clopidogrel** = blokade ireversibel reseptor **ADP (P2Y12)**.",
+  "**Asam traneksamat** = **antiplasmin / antifibrinolitik** (ikat *lysine-binding site* plasminogen) → pilihan untuk **menorrhagia** & antidot trombolitik."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal antiplatelet & hemostatik (10 soal):"
+  },
+  {
+   "jenis": "dicek",
+   "isi": "⚠️ sebagian slide diagram berupa gambar (hal 203, 206, 208). Catatan di luar teks slide: (1) Dosis loading **Aspirin 300 mg** pada SKA (soal #19) dan perbandingan dosis antiplatelet < antiinflamasi (soal #22) merupakan standar klinis/buku teks; (2) Mekanisme rinci **asam traneksamat** mengikat *lysine-binding site* pada plasminogen (soal #61–63) melengkapi penjelasan \"inhibiting plasminogen activation\" di slide hal 212."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Ringkasan antidot perdarahan akibat obat antitrombotik (slide 213)",
+   "kolom": [
+    "Penyebab Perdarahan",
+    "Antidot Spesifik"
+   ],
+   "baris": [
+    [
+     "**Trombolitik** (*streptokinase, alteplase*)",
+     "**Asam traneksamat** & **Asam aminokaproat (EACA)**"
+    ],
+    [
+     "**Heparin (UFH)**",
+     "**Protamine sulfate**"
+    ],
+    [
+     "**Warfarin (antagonis vit K)**",
+     "**Vitamin K₁ (phytonadione)**"
+    ],
+    [
+     "**NOAC / DOAC**",
+     "**Idarucizumab** (dabigatran), **Andexanet alfa** (inhibitor faktor Xa), *Ciraparantag*"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa aspirin cukup diberikan sekali sehari dengan dosis rendah (75–100 mg) untuk efek antiplatelet?",
+   "jawab": "Karena aspirin mengasetilasi COX-1 secara ireversibel pada trombosit yang tidak memiliki inti sel (tidak dapat mensintesis COX baru), sehingga agregasi platelet terhambat selama 7–10 hari sampai platelet baru dibentuk."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Antiplatelet yang bekerja menghambat ambilan (uptake) adenosin",
+   "belakang": "Dipyridamole"
+  },
+  {
+   "depan": "Mekanisme dan indikasi ginekologis utama Asam Traneksamat",
+   "belakang": "Antiplasmin / antifibrinolitik (mengikat lysine-binding site plasminogen); indikasi utama menorrhagia (heavy menstrual bleeding)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

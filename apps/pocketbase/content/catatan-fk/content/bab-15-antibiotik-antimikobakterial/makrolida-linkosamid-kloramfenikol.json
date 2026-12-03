@@ -1,0 +1,173 @@
+{
+ "id": "makrolida-linkosamid-kloramfenikol",
+ "judul": "Makrolida, klindamisin, streptogramin, kloramfenikol, dan oksazolidinon (50S)",
+ "slides": [
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72
+ ],
+ "soal": [
+  6,
+  7,
+  19,
+  23,
+  27,
+  31,
+  41,
+  51,
+  53,
+  61,
+  65,
+  71
+ ],
+ "pemicu": "Pasien pneumonia alergi amoksisilin, anak 6 tahun demam tifoid, dan bayi yang menjadi pucat kebiruan setelah diberi antibiotik—apa benang merah obat-obat ini?",
+ "dariNol": "Semua golongan di bagian ini bekerja dengan cara **mengikat subunit ribosom 50S bakteri** untuk menghentikan sintesis protein (umumnya **bakteriostatik**). Karena targetnya berbeda dari dinding sel beta-laktam, golongan ini—khususnya **makrolida**—sering menjadi pilihan utama ketika pasien **alergi penisilin**.",
+ "standar": "\n### 1. Makrolida & Ketolida (slide 59-64)\nMakrolida memiliki cincin lakton makrosiklik: **eritromisin**, **klaritromisin**, dan **azitromisin**.\n- **Mekanisme**: mengikat rRNA subunit **50S** → bakteriostatik.\n- **Resistensi eritromisin** (slide 61): (1) penurunan permeabilitas/efluks aktif, (2) enzim esterase (oleh *Enterobacteriaceae*), (3) modifikasi situs ikat ribosom oleh metilase (proteksi ribosom; menyebabkan resistensi silang antar-makrolida dan klindamisin).\n\n{{tabel:0}}\n\n### 2. Klindamisin, Streptogramin, Kloramfenikol, dan Linezolid (slide 65-72)\n{{tabel:1}}\n\n{{rantai:0}}\n\n\n{{kotak:0}}\n- **Soal #6, #41, #61, #71** (Pak Gendut 67 th, batuk berdahak kuning, demam 39 °C, konsolidasi lobus kanan tengah = CAP, **alergi amoksisilin**): hindari penisilin & sefalosporin; pilihan empiris CAP terbaik adalah **Azithromycin** (#6, #61, #71) / **Macrolides** (#41).\n- **Soal #7 & #51** (An. Siska 6 th demam tinggi 5 hari, Widal O/H 360 atau IgM *Salmonella* + = demam tifoid): pilihan empirisnya **Thiamphenicol** (tetrasiklin KI anak < 8 th).\n- **Soal #23** (anak 11 th demam tifoid, tipe 1234): (1) Kotrimoksazol, (2) Kloramfenikol, (3) Tiamfenikol boleh dipakai; (4) **Ciprofloxacin dikontraindikasikan pada anak < 18 tahun** (merusak kartilago) → kunci **A (1), (2), (3)**.\n- **Soal #19** (anak 7 th tonsilofaringitis akut, alergi amoksisilin, tipe 1234): (2) **Makrolid** dan (4) **Kotrimoksazol** aman; (1) sefalosporin risiko alergi silang, (3) tetrasiklin KI anak < 8 th → kunci **C (2), (4)**.\n- **Soal #27** (uretritis gonore, diberi makrolida): **Azithromycin** (spiramisin bukan pilihan gonore; spektinomisin aminosiklitol; kanamisin & tobramisin aminoglikosida).\n- **Soal #31** (anak 7 th tifoid diberi kloramfenikol, tipe 1234): efek samping kloramfenikol adalah **(4) Anemia aplastik** → kunci **D (4) saja**. (Ruptur tendon = fluorokuinolon; pewarnaan gigi = tetrasiklin; defisiensi folat = kotrimoksazol).\n- **Soal #53** (infeksi klamidia + minum karbamazepin, obat mana yang mengobati klamidia SEKALIGUS memengaruhi metabolisme karbamazepin): **Eritromisin** (inhibitor CYP; azitromisin & doksisiklin tidak menghambat CYP seperti eritromisin).\n- **Soal #65** (syok, pucat, sianosis pada bayi = *Grey baby syndrome*): **Chloramphenicol**.\n",
+ "ringkas": [
+  "**Makrolida** (eritromisin, klaritromisin, azitromisin) ikat **50S** → pilihan utama CAP bila **alergi penisilin**.",
+  "**Eritromisin** menghambat CYP (interaksi karbamazepin); **azitromisin** t½ 68 jam (1×/hari), interaksi minimal.",
+  "**Kloramfenikol** (50S) menembus CSF; ES khas: **anemia aplastik** dan **Grey baby syndrome** (neonatus).",
+  "**Klindamisin** → anaerob (*Bacteroides*), risiko kolitis *C. difficile*; **linezolid** → MRSA/VRE, risiko trombositopenia & sindrom serotonin."
+ ],
+ "rantai": [
+  {
+   "langkah": "Neonatus / bayi prematur diberi kloramfenikol dosis penuh",
+   "kenapa": "slide 71"
+  },
+  {
+   "langkah": "kloramfenikol gagal dikonjugasi dan menumpuk",
+   "kenapa": "slide 71",
+   "tanya": "Enzim glukuronil transferase hati belum matang"
+  },
+  {
+   "langkah": "syok, pucat, sianosis (**Grey baby syndrome**)",
+   "kenapa": "soal #65, slide 71",
+   "tanya": "Toksisitas mitokondria sistemik"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian ini memiliki 12 soal — paling banyak di antara antibiotik bakteri!"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan makrolida dan ketolida (slide 59-64)",
+   "kolom": [
+    "Obat",
+    "Dosis & waktu paruh",
+    "Spektrum & indikasi khas",
+    "Catatan & efek samping"
+   ],
+   "baris": [
+    [
+     "**Eritromisin**",
+     "Oral/IV 500 mg tiap 6 jam (t½ 1,5 jam); bersihan hepatik; tidak tembus CSF",
+     "Gram+ (pneumokokus, streptokokus, stafilokokus, korinebakteria), CAP, *Chlamydia*, *Neisseria*, *B. pertussis*, karier difteri, jerawat",
+     "**Gangguan GI paling berat**, hepatotoksik, pemanjangan QT, alergi; **inhibitor CYP** (naikkan kadar karbamazepin, teofilin, warfarin — dari soal #53/textbook)."
+    ],
+    [
+     "**Klaritromisin**",
+     "Oral 250-500 mg 2×/hari atau ER 1000 mg 1×/hari (t½ 6 jam)",
+     "Mirip eritromisin, tetapi **lebih kuat pada MAC, *M. leprae*, *T. gondii*, *H. influenzae*** (juga *H. pylori*)",
+     "Lebih stabil asam & gangguan GI lebih ringan dari eritromisin; resistensi silang dengan eritromisin."
+    ],
+    [
+     "**Azitromisin**",
+     "Oral/IV **1×/hari** (t½ **68 jam**, pelepasan lambat); CAP: 5 hari; kadar jaringan/fagosit 10-100× serum (tidak tembus CSF)",
+     "**Sangat aktif pada *Chlamydia***, juga CAP (terapi empiris alergi penisilin), uretritis gonore (kombinasi), MAC, *T. gondii*; sedikit lebih lemah pada stafilokokus/streptokokus",
+     "Toleransi GI baik; interaksi CYP minimal dibanding eritromisin."
+    ],
+    [
+     "**Telitromisin** (ketolida)",
+     "Oral 800 mg 1×/hari",
+     "Aktif pada banyak strain resisten makrolida; indikasi **hanya CAP**",
+     "Hepatotoksik, gangguan penglihatan."
+    ]
+   ]
+  },
+  {
+   "judul": "Penghambat ribosom 50S non-makrolida (slide 65-72)",
+   "kolom": [
+    "Obat",
+    "Mekanisme & sifat",
+    "Indikasi & farmakokinetik",
+    "Efek samping khas"
+   ],
+   "baris": [
+    [
+     "**Klindamisin** (linkosamid)",
+     "Situs ikat 50S identik eritromisin (resistensi silang); bakteriostatik",
+     "Infeksi kulit/jaringan lunak (streptokokus, stafilokokus) & **infeksi anaerob (*Bacteroides*)**; metabolisme hati, tidak tembus CSF. Oral 0,15-0,3 g q6-8h; IV 600 mg q8h",
+     "Gangguan GI, ruam, **kolitis & diare akibat *C. difficile***. Enterokokus & Gram- aerob resisten intrinsik."
+    ],
+    [
+     "**Quinupristin-dalfopristin** (streptogramin 30:70)",
+     "Ikat subunit 50S; **bakterisidal cepat** (lambat pada *E. faecium*)",
+     "VRE (*E. faecium*), MRSA, *S. pneumoniae* resisten penisilin; IV 7,5 mg/kg q8-12h; bersihan hati",
+     "**Inhibitor kuat CYP3A4** (warfarin, diazepam, siklosporin, NNRTI); mialgia & artralgia terkait infus."
+    ],
+    [
+     "**Kloramfenikol** (dan analognya tiamfenikol)",
+     "Ikat reversibel **50S**; spektrum luas, bakteriostatik (bakterisidal untuk *H. influenzae*, *N. meningitidis*, *Bacteroides*)",
+     "Oral/IV 50-100 mg/kg/hari (4 dosis, t½ 2,5 jam); **menembus CSF & mata dengan sangat baik**; konjugasi asam glukuronat di **hati** (kurangi dosis pada gagal hati & neonatus <1 minggu jadi 25 mg/kg/hari). Tifoid anak (tiamfenikol/kloramfenikol)",
+     "**Anemia aplastik** (supresi sumsum tulang), **Grey baby syndrome** pada neonatus/prematur (glukuronidasi hati belum matang → obat menumpuk → syok, pucat, sianosis)."
+    ],
+    [
+     "**Linezolid** (oksazolidinon)",
+     "Ikat **23S rRNA subunit 50S** (tidak ada resistensi silang); bakteriostatik",
+     "**MRSA**, **VRE**, *Nocardia*, *Listeria*, TB MDR; oral/IV 600 mg 2×/hari (t½ 6 jam)",
+     "Supresi sumsum tulang tergantung durasi (trombositopenia, anemia, neutropenia), neuropati, neuritis optik, **sindrom serotonin** (bila digabung obat serotonergik)."
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa eritromisin dipilih sebagai jawaban (bukan azitromisin) pada pasien infeksi klamidia yang memakai karbamazepin dan ditanya obat yang memengaruhi metabolisme karbamazepin?",
+   "jawab": "Karena eritromisin merupakan inhibitor enzim sitokrom P450 (CYP3A4) yang menghambat metabolisme karbamazepin, sedangkan azitromisin tidak menghambat CYP secara bermakna."
+  },
+  {
+   "tanya": "Sebutkan dua efek samping khas kloramfenikol!",
+   "jawab": "Anemia aplastik (supresi sumsum tulang) dan Grey baby syndrome pada bayi baru lahir/prematur."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Terapi empiris CAP pada pasien alergi amoksisilin",
+   "belakang": "Makrolida (azitromisin)"
+  },
+  {
+   "depan": "Penyebab Grey baby syndrome & mekanismenya",
+   "belakang": "Kloramfenikol — imaturitas glukuronidasi hati neonatus sehingga obat menumpuk"
+  },
+  {
+   "depan": "Efek samping khas linezolid",
+   "belakang": "Supresi sumsum tulang (trombositopenia), neuropati/neuritis optik, sindrom serotonin"
+  }
+ ],
+ "istilah": [
+  "grey-baby-syndrome",
+  "grey-baby"
+ ],
+ "tautan": [
+  "antibiotik"
+ ],
+ "perluDicek": [
+  "⚠️ Beberapa detail pada soal tidak tertulis eksplisit di slide bab ini: (1) **Tiamfenikol** (analog kloramfenikol dengan risiko anemia aplastik jauh lebih rendah) dipakai untuk demam tifoid anak pada soal #7, #23, #51; (2) **Eritromisin** menghambat CYP sehingga meningkatkan kadar karbamazepin pada soal #53 (sedangkan azitromisin tidak); (3) **Azitromisin** sebagai makrolida pilihan untuk uretritis gonore/koinfeksi klamidia pada soal #27. Semua sesuai farmakologi baku/Katzung.",
+  "⚠️ QC kunci soal #19 (status meragukan): Pada tonsilofaringitis (GAS) kotrimoksazol bukan pilihan rasional; kunci C (makrolid + kotrimoksazol) patut dipertanyakan. Alergi amoksisilin biasanya membuat makrolid pilihan, sefalosporin generasi 1 kadang dapat."
+ ],
+ "visual": []
+}

@@ -1,0 +1,86 @@
+{
+ "s6c": {
+  "slide": 6,
+  "clip": [
+   0.06,
+   0.14,
+   0.94,
+   0.94
+  ],
+  "alt": "Obat-obat yang meniru (agonis) atau memblokir (antagonis) hormon hipotalamus dan hipofisis (slide 6)",
+  "caption": "Obat-obat yang meniru (agonis) atau memblokir (antagonis) hormon hipotalamus dan hipofisis (slide 6)",
+  "lihat": "Amati baris Growth Hormone (octreotide, pegvisomant), Prolactin (bromocriptine), dan Posterior Pituitary (oxytocin vs atosiban)."
+ },
+ "s13c": {
+  "slide": 13,
+  "clip": [
+   0.05,
+   0.03,
+   0.95,
+   0.95
+  ],
+  "alt": "Sumbu HPA, mekanisme reseptor kortikosteroid, efek metabolik/antiinflamasi, dan spektrum efek sampingnya (slide 13)",
+  "caption": "Sumbu HPA, mekanisme reseptor kortikosteroid, efek metabolik/antiinflamasi, dan spektrum efek sampingnya (slide 13)",
+  "lihat": "Perhatikan daftar efek samping di kanan: supresi adrenal, infeksi, diabetes, osteoporosis, ulkus peptikum, dan hipertensi."
+ },
+ "s17c": {
+  "slide": 17,
+  "clip": [
+   0.18,
+   0.18,
+   0.82,
+   0.96
+  ],
+  "alt": "Mekanisme kerja glukokortikoid pada tingkat inti sel: kompleks steroid-reseptor mengikat GRE dan mengatur transkripsi gen (slide 17)",
+  "caption": "Mekanisme kerja glukokortikoid pada tingkat inti sel: kompleks steroid-reseptor mengikat GRE dan mengatur transkripsi gen (slide 17)",
+  "lihat": "Amati bagaimana glukokortikoid bekerja di dalam inti sel (genomik), bukan pada reseptor membran."
+ },
+ "s36c": {
+  "slide": 36,
+  "clip": [
+   0.03,
+   0.05,
+   0.97,
+   0.85
+  ],
+  "alt": "Kurva lama kerja empat jenis sediaan insulin: rapid-acting, short-acting, intermediate-acting, dan long-acting (slide 36)",
+  "caption": "Kurva lama kerja empat jenis sediaan insulin: rapid-acting, short-acting, intermediate-acting, dan long-acting (slide 36)",
+  "lihat": "Perhatikan puncak cepat insulin lispro/aspart/glulisine, peran regular insulin pada kegawatan, dan kurva datar tanpa puncak (basal > 20 jam) pada detemir dan glargine."
+ },
+ "s44c": {
+  "slide": 44,
+  "clip": [
+   0.15,
+   0.16,
+   0.92,
+   0.89
+  ],
+  "alt": "Mekanisme kerja sulfonilurea dan sekretagog insulin pada sel beta pankreas: blokade kanal K⁺-ATP → depolarisasi → masuknya Ca²⁺ → pelepasan insulin (slide 44)",
+  "caption": "Mekanisme kerja sulfonilurea dan sekretagog insulin pada sel beta pankreas: blokade kanal K⁺-ATP → depolarisasi → masuknya Ca²⁺ → pelepasan insulin (slide 44)",
+  "lihat": "Amati urutan penutupan kanal K⁺ → pembukaan kanal Ca²⁺ → eksositosis insulin."
+ },
+ "s49c": {
+  "slide": 49,
+  "clip": [
+   0.12,
+   0.18,
+   0.92,
+   0.89
+  ],
+  "alt": "Peta lokasi kerja utama berbagai golongan obat antidiabetik oral pada usus, hati, pankreas, lemak, otot, dan ginjal (slide 49)",
+  "caption": "Peta lokasi kerja utama berbagai golongan obat antidiabetik oral pada usus, hati, pankreas, lemak, otot, dan ginjal (slide 49)",
+  "lihat": "Perhatikan perbedaan target: metformin di hati, TZD di otot/lemak, sekretagog di pankreas, inhibitor α-glukosidase di usus, dan SGLT-2 di ginjal."
+ },
+ "s55c": {
+  "slide": 55,
+  "clip": [
+   0.14,
+   0.12,
+   0.86,
+   0.92
+  ],
+  "alt": "Titik kerja obat antitiroid pada sintesis, pelepasan, dan konversi perifer hormon tiroid (slide 55)",
+  "caption": "Titik kerja obat antitiroid pada sintesis, pelepasan, dan konversi perifer hormon tiroid (slide 55)",
+  "lihat": "Perhatikan empat titik blokade: ambilan iodida (SCN⁻/ClO₄⁻), peroksidase/iodinasi (tioamida & iodida), proteolisis/pelepasan (iodida), serta konversi T4 → T3 perifer (media radiokontras, β-bloker, kortikosteroid, amiodaron)."
+ }
+}

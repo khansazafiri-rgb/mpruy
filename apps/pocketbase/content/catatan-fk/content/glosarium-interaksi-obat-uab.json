@@ -1,0 +1,28 @@
+{
+ "istilah": [
+  {
+   "k": "teofilin",
+   "t": "teofilin",
+   "a": "Bronkodilator indeks terapi sempit; kadarnya naik oleh eritromisin/siprofloksasin.",
+   "cari": [
+    "teofilin"
+   ]
+  },
+  {
+   "k": "digoksin",
+   "t": "digoksin",
+   "a": "Glikosida jantung indeks terapi sempit.",
+   "cari": [
+    "digoksin"
+   ]
+  },
+  {
+   "k": "meso",
+   "t": "MESO (Monitoring Efek Samping Obat)",
+   "a": "Sistem pemantauan keamanan obat pascapemasaran (farmakovigilans) untuk mendeteksi, menilai, dan mencegah ESO sedini mungkin.",
+   "cari": [
+    "MESO"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "istilah": [
+  {
+   "k": "posologi",
+   "t": "posologi",
+   "a": "Ilmu tentang takaran dan aturan pemberian obat.",
+   "cari": [
+    "posologi"
+   ]
+  },
+  {
+   "k": "dosis-lazim",
+   "t": "dosis",
+   "a": "Takaran obat yang diberikan sekali pemberian (mg, mL).",
+   "cari": [
+    "dosis"
+   ]
+  }
+ ]
+}

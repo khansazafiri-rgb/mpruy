@@ -1,0 +1,37 @@
+{
+ "id": "obat-cns",
+ "no": 14,
+ "judul": "Obat Sistem Saraf Pusat (CNS)",
+ "judulId": "Sedatif-hipnotik, antikejang, relaksan otot, antidepresan, antiparkinson, antipsikotik, opioid, dan toksikologi SSP",
+ "sumberPpt": "pdf-per-bab/14-obat-cns.pdf",
+ "kolomSoal": "Obat CNS (UAB)",
+ "pembuka": {
+  "pertanyaan": "Tn. Akil (36 tahun) penderita skizofrenia tiba-tiba mengalami demam 40 °C, otot kaku seluruh tubuh, penurunan kesadaran, dan mioglobinuria setelah mendapat risperidon. Mengapa obat penenang jiwa bisa memicu kedaruratan yang mengancam nyawa seperti ini?",
+  "jawabanDiBagian": "antipsikotik"
+ },
+ "urutan": [
+  "pengantar-cns-dan-sedatif-hipnotik",
+  "antikejang-antiepilepsi",
+  "relaksan-otot-spasmolitik",
+  "antidepresan",
+  "antiparkinson",
+  "antipsikotik",
+  "analgesik-opioid",
+  "anestetik-umum-dan-lokal",
+  "toksikologi-napza-dan-alkohol",
+  "migrain-vertigo-antiemetik"
+ ],
+ "slideTotal": 134,
+ "slideDilewati": {
+  "1": "judul",
+  "38": "kosong",
+  "55": "penutup",
+  "73": "penutup",
+  "96": "penutup",
+  "109": "penutup",
+  "128": "kosong",
+  "134": "penutup"
+ },
+ "peta": null,
+ "ppt": "pdf-per-bab/14-obat-cns.pdf"
+}

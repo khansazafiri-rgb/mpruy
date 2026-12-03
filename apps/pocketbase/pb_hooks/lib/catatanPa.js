@@ -66,11 +66,18 @@ function index(mk) {
     const soal = sf ? tryJson(sf, null) : null;
     const jml = {};
     (soal ? soal.soal : []).forEach((q) => { jml[q.subtopik] = (jml[q.subtopik] || 0) + 1; });
-    const bagian = (b.urutan || []).map((pid) => {
+    // Mata kuliah dengan penekanan relatif (FK): frekuensi = jumlah kemunculan soal (field freq) per bagian, dibanding rata-rata bab.
+    const rel = S.emphasis === 'relatif';
+    const frek = {};
+    (soal ? soal.soal : []).forEach((q) => { frek[q.subtopik] = (frek[q.subtopik] || 0) + (Number(q.freq) > 0 ? Number(q.freq) : 1); });
+    const urut = b.urutan || [];
+    const avg = rel ? (urut.reduce((t, pid) => t + (frek[pid] || 0), 0) / Math.max(urut.length, 1)) || 1 : 0;
+    const bagian = urut.map((pid) => {
       const p = tryJson(BASE + '/content/' + d + '/' + pid + '.json', null);
-      return { id: pid, judul: p ? p.judul : pid, soal: p ? (p.soal || []).length : 0, kartu: p ? (p.flashcard || []).length : 0, penekanan: core.emphasis(p ? (p.soal || []).length : 0, mk) };
+      const n = p ? (p.soal || []).length : 0;
+      return { id: pid, judul: p ? p.judul : pid, soal: n, kartu: p ? (p.flashcard || []).length : 0, frekuensi: frek[pid] || 0, penekanan: rel ? core.emphasis(frek[pid] || 0, mk, avg) : core.emphasis(n, mk) };
     });
-    return { id: b.id, no: b.no, judul: b.judul, judulId: b.judulId || '', pembuka: b.pembuka || null, bagian: bagian, jumlahSoal: soal ? soal.jumlah : 0, soalIds: soal ? soal.soal.map((q) => q.id) : [], jumlahKartu: bagian.reduce((s, x) => s + x.kartu, 0) };
+    return { ujian: soal && soal.ujian ? soal.ujian : null, id: b.id, no: b.no, judul: b.judul, judulId: b.judulId || '', pembuka: b.pembuka || null, bagian: bagian, jumlahSoal: soal ? soal.jumlah : 0, soalIds: soal ? soal.soal.map((q) => q.id) : [], jumlahKartu: bagian.reduce((s, x) => s + x.kartu, 0) };
   });
   bab.sort((a, b) => a.no - b.no);
   const far = S.farmakologi ? tryJson(BASE + '/content/soal/25-farmakologi.json', null) : null;
@@ -155,7 +162,7 @@ function asset(e, mk, path) {
   let bytes;
   try { bytes = $os.readFile(baseOf(mk) + '/assets/' + p); } catch (_) { throw new NotFoundError('Gambar tidak ditemukan.'); }
   noStore(e, 86400);
-  return e.blob(200, 'image/webp', bytes);
+  return e.blob(200, /\.png$/.test(p) ? 'image/png' : 'image/webp', bytes);
 }
 
 function progressRecord(app, userId) {

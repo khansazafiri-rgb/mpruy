@@ -1,0 +1,44 @@
+{
+ "id": "git-antiemetik",
+ "jenis": "pasangan",
+ "judul": "Antiemetik ↔ target reseptornya",
+ "caption": "Mual-muntah melibatkan beberapa reseptor; tiap obat memblok satu atau lebih.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "metoclopramide",
+  "ondansetron"
+ ],
+ "pasangan": [
+  {
+   "a": "**Metoklopramid**",
+   "b": "Antagonis D2 sentral + agonis 5-HT4 (prokinetik); dapat menimbulkan sindrom ekstrapiramidal"
+  },
+  {
+   "a": "**Domperidon**",
+   "b": "Antagonis D2 perifer (tidak menembus otak)"
+  },
+  {
+   "a": "**Ondansetron**",
+   "b": "Antagonis 5-HT3 (mual kemoterapi)"
+  },
+  {
+   "a": "**Aprepitant**",
+   "b": "Antagonis reseptor NK1"
+  },
+  {
+   "a": "**Skopolamin**",
+   "b": "Antagonis muskarinik (mabuk perjalanan)"
+  },
+  {
+   "a": "**Dimenhidrinat**",
+   "b": "Antihistamin H1; antiemetik bebas"
+  },
+  {
+   "a": "**Sisaprid**",
+   "b": "Agonis 5-HT4 (GERD)"
+  }
+ ]
+}

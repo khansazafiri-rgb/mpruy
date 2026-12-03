@@ -1,0 +1,141 @@
+{
+ "id": "interaksi-metabolisme-cyp450",
+ "judul": "Interaksi metabolisme (CYP450, xantin oksidase, ALDH) & imunosupresan",
+ "slides": [
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  28,
+  29,
+  30,
+  31
+ ],
+ "soal": [
+  7,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  26,
+  27
+ ],
+ "pemicu": "Mengapa kombinasi ketokonazol + aminofilin memicu takiaritmia hebat, allopurinol meningkatkan toksisitas azatioprin, dan metronidazol + alkohol menyebabkan mual-muntah berat?",
+ "dariNol": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap **metabolisme** — terutama melalui inhibisi atau induksi **sitokrom P450 (CYP)**, enzim **xantin oksidase**, dan **aldehid dehidrogenase (ALDH)** (slide 15–24, 28–31).",
+ "standar": "\n{{viz:io-cyp}}\n{{viz:io-ketokonazol}}\n{{viz:io-pasangan}}\n\n{{tabel:0}}\n\n{{kotak:0}}\n- **Soal #7** (meningkatkan metabolit aktif & toksisitas **Azathioprine**): **Allopurinol**.\n- **Soal #9** (imunosupresan yang berinteraksi dengan **Phenytoin** → neurotoksisitas & kejang): **Tacrolimus**.\n- **Soal #10, #11, #12** (pasien minum **Ketoconazole** lalu disuntik **Aminophylline IV** → takiaritmia hebat): **Ketoconazole menghambat metabolisme Aminophylline di hepar**.\n- **Soal #13** (antijamur pemicu **kardiotoksisitas** bersama **astemizole/terfenadine**): **Ketoconazole**.\n- **Soal #14** (**Inhibitor CYP450**): **Erythromycin** (fenobarbital, fenitoin, rifampin, karbamazepin semuanya *induser*!).\n- **Soal #15** (obat yang **tidak menginduksi** sitokrom): **Amiodarone** (inhibitor CYP).\n- **Soal #16** (*status meragukan* — obat yang tidak boleh diberikan bersama warfarin): **Amiodarone** (lihat `@dicek`).\n- **Soal #17** (*status meragukan/short* — kombinasi aman bersama warfarin karena tidak hambat/induksi CYP): **Procainamide**.\n- **Soal #18** (menurunkan efikasi **Warfarin**, tipe 1234): **(2) Fenobarbital & (4) Cholestyramine** → kunci **C (2, 4)**.\n- **Soal #26** (**Metronidazole** + zat lain → mual, muntah, kram perut, nyeri kepala): **Alkohol** (*disulfiram-like reaction*).\n- **Soal #27** (pernyataan benar intoksikasi akut **Theophylline**): **Dapat terjadi akibat interaksi Theophylline dengan Erythromycin**.\n{{kotak:1}}\n",
+ "ringkas": [
+  "**Inhibitor CYP450:** *Ketoconazole, Erythromycin, Amiodarone* → memicu toksisitas **Aminofilin/Teofilin**, **Warfarin**, dan **Astemizole/Terfenadine**.",
+  "**Allopurinol + Azathioprine** → toksisitas meningkat (hambat xantin oksidase); **Metronidazole + Alkohol** → reaksi *disulfiram-like*.",
+  "**Menurunkan efikasi Warfarin** = **Fenobarbital** (induser CYP) & **Cholestyramine** (hambat absorpsi)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal interaksi metabolisme (13 soal):"
+  },
+  {
+   "jenis": "dicek",
+   "isi": "⚠️ **Soal #16 & #17 berstatus meragukan**: pada **soal #16**, kalimat stem sedikit kontradiktif (\"memperhatikan sifat obat yang tidak menghambat CYP450 ... yang tidak boleh diberikan\"), namun secara farmakologis **Amiodarone** memang inhibitor CYP2C9 kuat yang meningkatkan risiko perdarahan warfarin. Pada **soal #17 (`short`)**, tidak ada pilihan ganda di tabulasi, dan jawaban **Procainamide** sesuai karena tidak menghambat maupun menginduksi CYP450. Detail pasangan spesifik (*Astemizole/Terfenadine + Ketoconazole*, *Tacrolimus + Phenytoin*, *Metronidazole + Alkohol*) melengkapi tabel CYP slide hal 15–24 dari buku teks farmakologi."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Pasangan interaksi metabolisme kunci pada soal UTB",
+   "kolom": [
+    "Pasangan Obat",
+    "Mekanisme Interaksi",
+    "Dampak Klinis & Soal Ujian"
+   ],
+   "baris": [
+    [
+     "**Ketoconazole + Aminophylline**",
+     "**Ketoconazole menghambat metabolisme Aminophylline di hepar** (inhibitor CYP)",
+     "Kadar aminofilin/teofilin melonjak → **takiaritmia hebat** (soal #10, #11, #12)"
+    ],
+    [
+     "**Erythromycin + Theophylline**",
+     "**Erythromycin** adalah **inhibitor CYP450** (soal #14)",
+     "Memicu **intoksikasi akut Theophylline** (soal #27)"
+    ],
+    [
+     "**Ketoconazole + Astemizole / Terfenadine**",
+     "Ketoconazole menghambat metabolisme antihistamin non-sedatif (CYP3A4)",
+     "**Kardiotoksisitas / aritmia fatal** (pemanjangan QT / Torsades de pointes, soal #13)"
+    ],
+    [
+     "**Amiodarone / Procainamide / Fenobarbital + Warfarin**",
+     "**Amiodarone** = **inhibitor CYP** (bukan induser, soal #15) → ↑ perdarahan (jangan dikombinasi warfarin, #16); **Procainamide** tidak hambat/induksi CYP (#17); **Fenobarbital** = induser CYP & **Cholestyramine** = hambat absorpsi",
+     "**Fenobarbital & Cholestyramine menurunkan efikasi Warfarin** (soal #18); Amiodaron & Fenilbutazon justru meningkatkan efek/perdarahan warfarin"
+    ],
+    [
+     "**Allopurinol + Azathioprine**",
+     "Allopurinol menghambat **xantin oksidase** (enzim pemecah 6-merkaptopurin)",
+     "**Meningkatkan metabolit aktif & toksisitas (mielosupresi) Azathioprine** (soal #7, #8)"
+    ],
+    [
+     "**Metronidazole + Alkohol**",
+     "Metronidazole menghambat enzim **aldehid dehidrogenase (ALDH)**",
+     "**Reaksi mirip disulfiram (*disulfiram-like reaction*)**: mual, muntah, kram perut, nyeri kepala (soal #26)"
+    ],
+    [
+     "**Tacrolimus + Phenytoin**",
+     "Interaksi farmakokinetik/metabolisme (CYP3A4) & toksisitas SSP",
+     "Meningkatkan risiko **neurotoksisitas dan kejang (*seizure*)** (soal #9)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pasien yang sedang terapi metronidazol dilarang keras mengonsumsi minuman beralkohol?",
+   "jawab": "Karena metronidazol menghambat enzim aldehid dehidrogenase (ALDH) sehingga asetaldehida menumpuk dan menimbulkan reaksi mirip disulfiram (mual, muntah hebat, kram perut, sakit kepala, flushing)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Antijamur yang memicu kardiotoksisitas bila dikombinasikan dengan terfenadine atau astemizole",
+   "belakang": "Ketoconazole (inhibitor kuat CYP3A4)"
+  }
+ ],
+ "istilah": [
+  "inhibitor-cyp",
+  "induser"
+ ],
+ "tautan": [
+  "interaksi-obat-uab#interaksi-metabolisme-cyp-dan-teofilin"
+ ],
+ "perluDicek": [
+  "⚠️ QC kunci soal #16 (status meragukan): Kalimat stem kontradiktif (\"tidak menghambat sitokrom P450 ... yang tidak boleh diberikan\"). Amiodaron memang menghambat CYP2C9 dan menaikkan efek warfarin sehingga kunci A masuk akal untuk pertanyaan \"tidak boleh diberikan\".",
+  "⚠️ QC kunci soal #17 (status meragukan): Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Procainamide (tidak menghambat/menginduksi CYP450)"
+ ],
+ "visual": [
+  {
+   "id": "io-cyp",
+   "tipe": "spec",
+   "file": "content/visual/io-cyp.json"
+  },
+  {
+   "id": "io-ketokonazol",
+   "tipe": "spec",
+   "file": "content/visual/io-ketokonazol.json"
+  },
+  {
+   "id": "io-pasangan",
+   "tipe": "spec",
+   "file": "content/visual/io-pasangan.json"
+  }
+ ]
+}

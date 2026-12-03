@@ -1,0 +1,87 @@
+{
+ "id": "fu-klirens",
+ "jenis": "kalkulator",
+ "judul": "Klirens, persen eliminasi hepar, dan waktu mencapai steady state",
+ "caption": "Dua jenis soal klirens: (1) persen oleh hepar = Cl hepar ÷ Cl total; (2) waktu infus mencapai 93,75% Css = 4 × t½ dengan t½ = 0,693 × Vd ÷ Cl.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "klirens",
+  "t½"
+ ],
+ "input": [
+  {
+   "k": "ch",
+   "l": "Klirens hepar",
+   "v": 4.86,
+   "u": "L/jam"
+  },
+  {
+   "k": "cr",
+   "l": "Klirens ginjal",
+   "v": 0.54,
+   "u": "L/jam"
+  },
+  {
+   "k": "vd",
+   "l": "Vd",
+   "v": 35,
+   "u": "L"
+  },
+  {
+   "k": "cs",
+   "l": "Klirens sistemik (soal infus)",
+   "v": 2.88,
+   "u": "L/jam"
+  }
+ ],
+ "langkah": [
+  {
+   "k": "ct",
+   "l": "Klirens total = hepar + ginjal",
+   "f": "ch+cr",
+   "tampil": "Cl hepar + Cl ginjal",
+   "u": "L/jam"
+  },
+  {
+   "k": "e",
+   "l": "Persen eliminasi oleh hepar",
+   "f": "ch/ct*100",
+   "tampil": "Cl hepar ÷ Cl total × 100%",
+   "u": "%"
+  },
+  {
+   "k": "th",
+   "l": "Waktu paruh t½ = 0,693 × Vd ÷ Cl",
+   "f": "0.693*vd/cs",
+   "tampil": "0,693 × Vd ÷ Cl",
+   "u": "jam"
+  },
+  {
+   "k": "ss",
+   "l": "Waktu mencapai 93,75% Css = 4 × t½",
+   "f": "4*th",
+   "tampil": "4 × t½",
+   "u": "jam"
+  }
+ ],
+ "hasil": {
+  "l": "Eliminasi oleh hepar",
+  "f": "e",
+  "u": "%",
+  "catatan": "Contoh soal: metronidazol (hepar 4,86; ginjal 0,54 L/jam) → 90%; teofilin (Vd 35 L, Cl 48 mL/menit = 2,88 L/jam) → ±32 jam."
+ },
+ "contoh": [
+  {
+   "nama": "Metronidazol",
+   "nilai": {
+    "ch": 4.86,
+    "cr": 0.54,
+    "vd": 35,
+    "cs": 2.88
+   }
+  }
+ ]
+}

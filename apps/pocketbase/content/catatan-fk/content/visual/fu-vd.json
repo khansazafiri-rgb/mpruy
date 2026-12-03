@@ -1,0 +1,66 @@
+{
+ "id": "fu-vd",
+ "jenis": "kalkulator",
+ "judul": "Hitung volume distribusi (Vd) langkah demi langkah",
+ "caption": "Vd = dosis IV ÷ kadar plasma sesaat sesudah pemberian (sebelum ada eliminasi). Pilih contoh soal atau isi sendiri.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "volume distribusi",
+  "Vd"
+ ],
+ "input": [
+  {
+   "k": "D",
+   "l": "Dosis IV",
+   "v": 150,
+   "u": "mg"
+  },
+  {
+   "k": "C",
+   "l": "Kadar plasma",
+   "v": 3,
+   "u": "mg/L"
+  }
+ ],
+ "langkah": [
+  {
+   "k": "vd",
+   "l": "Vd = dosis ÷ kadar",
+   "f": "D/C",
+   "tampil": "D ÷ C",
+   "u": "L"
+  },
+  {
+   "k": "bb",
+   "l": "Bandingkan dengan tubuh 70 kg (±42 L air tubuh)",
+   "f": "vd/70*100",
+   "tampil": "Vd ÷ 70 kg × 100%",
+   "u": "% berat badan"
+  }
+ ],
+ "hasil": {
+  "l": "Volume distribusi",
+  "f": "vd",
+  "u": "L",
+  "catatan": "Satuan Vd adalah LITER (bukan L/menit; itu satuan klirens). Vd besar → obat menyebar luas ke jaringan; Vd kecil (±3–8 L) → obat bertahan di plasma/terikat albumin."
+ },
+ "contoh": [
+  {
+   "nama": "Tobramisin 150 mg, 3 mg/L",
+   "nilai": {
+    "D": 150,
+    "C": 3
+   }
+  },
+  {
+   "nama": "Obat terikat albumin (Vd 8 L)",
+   "nilai": {
+    "D": 80,
+    "C": 10
+   }
+  }
+ ]
+}

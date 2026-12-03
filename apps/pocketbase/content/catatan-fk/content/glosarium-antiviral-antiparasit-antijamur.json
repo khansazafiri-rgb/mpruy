@@ -1,0 +1,36 @@
+{
+ "istilah": [
+  {
+   "k": "neuraminidase",
+   "t": "Neuraminidase",
+   "a": "Enzim permukaan virus influenza A & B yang memotong asam sialat agar virion baru bisa keluar dari sel inang; dihambat oleh oseltamivir, zanamivir, dan peramivir.",
+   "cari": [
+    "Neuraminidase"
+   ]
+  },
+  {
+   "k": "act",
+   "t": "ACT",
+   "a": "Artemisinin combination therapy: terapi lini pertama malaria falsiparum.",
+   "cari": [
+    "ACT"
+   ]
+  },
+  {
+   "k": "ergosterol",
+   "t": "ergosterol",
+   "a": "Sterol membran jamur; sasaran amfoterisin B dan azol.",
+   "cari": [
+    "ergosterol"
+   ]
+  },
+  {
+   "k": "hipnozoit",
+   "t": "Hipnozoit",
+   "a": "Stadium dorman (tidur) parasit P. vivax dan P. ovale di dalam sel hati yang dapat menyebabkan kekambuhan (relaps) malaria; hanya dibasmi oleh primakuin.",
+   "cari": [
+    "Hipnozoit"
+   ]
+  }
+ ]
+}

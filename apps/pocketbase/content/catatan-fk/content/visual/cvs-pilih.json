@@ -1,0 +1,58 @@
+{
+ "id": "cvs-pilih",
+ "jenis": "pohon",
+ "judul": "Memilih antihipertensi: komorbid menentukan pilihan",
+ "caption": "Latihan penalaran klinis: dari penyakit penyerta ke obat yang paling menguntungkan (atau yang harus dihindari).",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Pilihan berdasarkan komorbid dari farmakologi klinik baku (bukan pedoman terbaru lengkap).",
+ "cek": [
+  "losartan",
+  "antihipertensi"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Penyakit penyerta pasien hipertensi?",
+   "opsi": [
+    {
+     "t": "Hiperurisemia / gout",
+     "ke": "u"
+    },
+    {
+     "t": "Pembesaran prostat (BPH)",
+     "ke": "b"
+    },
+    {
+     "t": "Asma",
+     "ke": "a"
+    },
+    {
+     "t": "Gagal jantung / edema",
+     "ke": "h"
+    }
+   ]
+  },
+  "u": {
+   "hasil": "Losartan (ARB) — hindari tiazid",
+   "nada": "good",
+   "alasan": "Losartan bersifat urikosurik (meningkatkan ekskresi asam urat); tiazid menaikkan asam urat."
+  },
+  "b": {
+   "hasil": "Alfa-blocker (doksazosin, prazosin)",
+   "nada": "good",
+   "alasan": "Menurunkan tonus otot polos prostat dan pembuluh darah sekaligus; waspadai hipotensi postural (dosis pertama malam hari)."
+  },
+  "a": {
+   "hasil": "Hindari beta-blocker non-selektif",
+   "nada": "bad",
+   "alasan": "Blokade β2 memicu bronkokonstriksi; gunakan ACEi/ARB/CCB."
+  },
+  "h": {
+   "hasil": "Diuretik loop + antagonis aldosteron + ACEi/ARB",
+   "nada": "info",
+   "alasan": "Mengurangi preload/afterload dan retensi cairan; pantau kalium."
+  }
+ }
+}

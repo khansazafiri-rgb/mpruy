@@ -1,0 +1,88 @@
+{
+ "id": "bso-injeksi",
+ "jenis": "kalkulator",
+ "judul": "Volume injeksi per kali: dari mg/kg/hari ke mL",
+ "caption": "Empat langkah: dosis harian → dosis per kali → volume. Cocok untuk soal obat suntik anak dan gentamisin.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "Gentamisin",
+  "mg/kg"
+ ],
+ "input": [
+  {
+   "k": "d",
+   "l": "Dosis",
+   "v": 3.6,
+   "u": "mg/kg/hari"
+  },
+  {
+   "k": "bb",
+   "l": "Berat badan",
+   "v": 50,
+   "u": "kg"
+  },
+  {
+   "k": "f",
+   "l": "Dibagi berapa kali",
+   "v": 3,
+   "u": "kali"
+  },
+  {
+   "k": "c",
+   "l": "Konsentrasi sediaan",
+   "v": 40,
+   "u": "mg/mL"
+  }
+ ],
+ "langkah": [
+  {
+   "k": "dh",
+   "l": "Dosis harian",
+   "f": "d*bb",
+   "tampil": "dosis × BB",
+   "u": "mg/hari"
+  },
+  {
+   "k": "dk",
+   "l": "Dosis per kali",
+   "f": "dh/f",
+   "tampil": "dosis harian ÷ frekuensi",
+   "u": "mg"
+  },
+  {
+   "k": "vk",
+   "l": "Volume per kali",
+   "f": "dk/c",
+   "tampil": "dosis per kali ÷ konsentrasi",
+   "u": "mL"
+  }
+ ],
+ "hasil": {
+  "l": "Volume disuntikkan per kali",
+  "f": "vk",
+  "u": "mL"
+ },
+ "contoh": [
+  {
+   "nama": "Gentamisin 3,6 mg/kg, 50 kg",
+   "nilai": {
+    "d": 3.6,
+    "bb": 50,
+    "f": 3,
+    "c": 40
+   }
+  },
+  {
+   "nama": "Obat A 5 mg/kg, 4,5 kg, 75 mg/mL",
+   "nilai": {
+    "d": 5,
+    "bb": 4.5,
+    "f": 3,
+    "c": 75
+   }
+  }
+ ]
+}

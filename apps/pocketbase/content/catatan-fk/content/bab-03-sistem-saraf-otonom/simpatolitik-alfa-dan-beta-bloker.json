@@ -1,0 +1,99 @@
+{
+ "id": "simpatolitik-alfa-dan-beta-bloker",
+ "judul": "Simpatolitik: alfa-bloker (prazosin, fenoksibenzamin) dan beta-bloker (propranolol, timolol)",
+ "slides": [
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  59,
+  60
+ ],
+ "soal": [
+  1,
+  20,
+  47,
+  99
+ ],
+ "pemicu": "Mengapa prazosin sangat cocok bagi pria hipertensi yang juga menderita pembesaran prostat (BPH), dan mengapa beta-bloker bisa memicu gagal jantung akut serta menyamarkan gejala hipoglikemia?",
+ "dariNol": "**Simpatolitik (penghambat reseptor adrenergik)** memblokir reseptor α atau β secara kompetitif (slide 48-56, 59-60):",
+ "standar": "\n{{tabel:0}}\n\n{{kotak:0}}\n- **Soal #1 & #20** (**Prazosin**): obat tepat untuk **hipertensi + BPH** (#20); indikasi Prazosin **KECUALI** adalah **Gagal ginjal akut** (#1 — hipertensi, Raynaud, gagal jantung, dan BPH bisa diterapi prazosin).\n- **Soal #47** (glaukoma diterapi **Timolol**): pernyataan yang tepat adalah **Menurunkan sekresi *aqueous humor* dari epitel siliaris**. (Timolol diberikan *topikal* tetes mata, non-selektif β1/β2, tidak menyebabkan midriasis).\n- **Soal #99** (efek samping adrenoceptor blocker): **Gagal jantung akut akibat beta blocker** (slide 55 & 60).\n",
+ "ringkas": [
+  "**Prazosin** (α1-bloker) = **hipertensi + BPH**, Raynaud, gagal jantung (ES: *first-dose* hipotensi ortostatik).",
+  "**Timolol** (tetes mata β-bloker non-selektif) = glaukoma (**menurunkan sekresi *aqueous humor* epitel siliaris**).",
+  "**Beta-bloker**: ES khas **gagal jantung akut**, blok AV, serangan asma (non-selektif), dan menyamarkan gejala hipoglikemia."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal simpatolitik (4 soal):"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan alfa-bloker dan beta-bloker (slide 49-56, 59-60)",
+   "kolom": [
+    "Golongan",
+    "Contoh obat",
+    "Indikasi utama",
+    "Efek samping & peringatan khas"
+   ],
+   "baris": [
+    [
+     "**α-bloker non-selektif (α1 + α2)**",
+     "**Fenoksibenzamin** (ireversibel ~24 jam), **Fentolamin** (reversibel ~4 jam)",
+     "Persiapan operasi **feokromositoma**, krisis hipertensi amfetamin/kokain/*rebound* klonidin, fenomena Raynaud",
+     "**Hipotensi ortostatik** dan **refleks takikardia** kuat (karena blokade α2 presinaps juga menambah rilis NE!)."
+    ],
+    [
+     "**α1-bloker selektif**",
+     "**Prazosin**, doksazosin, terazosin (hipertensi + BPH); **tamsulosin**, silodosin (selektif prostat α1A)",
+     "**Hipertensi + BPH** (#20), penyakit Raynaud, gagal jantung (bukan gagal ginjal akut! #1)",
+     "***First-dose* hipotensi ortostatik** (dosis pertama kecil diminum sebelum tidur!), pusing; refleks takikardia jauh lebih ringan dari non-selektif."
+    ],
+    [
+     "**β-bloker Gen 1 (non-selektif β1+β2)**",
+     "**Propranolol**, **Timolol**, pindolol (ISA), sotalol",
+     "Hipertensi, angina, aritmia, profilaksis migrain, **glaukoma (Timolol tetes mata → menurunkan sekresi *aqueous humor* dari epitel siliaris**, #47)",
+     "**Gagal jantung akut** (#99), bradikardia, blok AV, **serangan asma berat** (KI asma/PPOK!), **menyamarkan gejala hipoglikemia** (takikardia/tremor) pada pasien DM, sedasi/depresi."
+    ],
+    [
+     "**β-bloker Gen 2 (kardioselektif β1)**",
+     "**Atenolol, bisoprolol, metoprolol, esmolol**",
+     "Hipertensi, PJK, gagal jantung stabil",
+     "Lebih aman (tetap hati-hati) pada COPD; atenolol kurang larut lemak → efek SSP minimal."
+    ],
+    [
+     "**β-bloker Gen 3 (vasodilator + antioksidan)**",
+     "**Carvedilol** (β + α1), **Labetalol** (β + α1), **Nebivolol** (β1 + lepas NO)",
+     "Hipertensi, **gagal jantung** (carvedilol & nebivolol punya efek antioksidan)",
+     "Hipotensi ortostatik, bradikardia."
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Bagaimana mekanisme timolol menurunkan tekanan intraokular pada glaukoma?",
+   "jawab": "Timolol (tetes mata beta-bloker non-selektif) menurunkan produksi/sekresi *aqueous humor* oleh epitel badan siliaris."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Obat pilihan pada pasien hipertensi disertai BPH",
+   "belakang": "Prazosin / doksazosin / terazosin (α1-bloker selektif)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "kardiovaskular"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

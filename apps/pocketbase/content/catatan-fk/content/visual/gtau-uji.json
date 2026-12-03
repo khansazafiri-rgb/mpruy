@@ -1,0 +1,47 @@
+{
+ "id": "gtau-uji",
+ "jenis": "tahap",
+ "judul": "Empat fase uji klinis",
+ "caption": "Fase 2 = pertama kali obat diberikan kepada PASIEN (bukan sukarelawan sehat).",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Urutan fase uji klinis baku.",
+ "cek": [
+  "fase 2"
+ ],
+ "tahap": [
+  {
+   "label": "Fase 1",
+   "judul": "Fase 1: sukarelawan sehat",
+   "nada": "info",
+   "butir": [
+    "Pertama kali obat diberikan kepada manusia; keamanan dan farmakokinetik."
+   ]
+  },
+  {
+   "label": "Fase 2",
+   "judul": "Fase 2: pasien",
+   "nada": "good",
+   "butir": [
+    "Pertama kali diberikan kepada pasien; efektivitas awal dan dosis."
+   ]
+  },
+  {
+   "label": "Fase 3",
+   "judul": "Fase 3: uji besar",
+   "nada": "warn",
+   "butir": [
+    "Uji acak terkontrol pada banyak pasien; dibandingkan dengan terapi standar."
+   ]
+  },
+  {
+   "label": "Fase 4",
+   "judul": "Fase 4: pascapemasaran",
+   "nada": "bad",
+   "butir": [
+    "Surveilans: efek samping jarang terdeteksi."
+   ]
+  }
+ ]
+}

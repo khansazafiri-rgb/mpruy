@@ -1,0 +1,24 @@
+{
+ "id": "obat-git",
+ "no": 13,
+ "judul": "Obat Saluran Cerna (GIT)",
+ "judulId": "Obat penyakit asam lambung, prokinetik, spasmolitik, pencahar, antidiare, dan antiemetik",
+ "sumberPpt": "pdf-per-bab/13-obat-git.pdf",
+ "kolomSoal": "Obat GIT (UAB)",
+ "pembuka": {
+  "pertanyaan": "Seorang pasien GERD diberi omeprazol jangka panjang lalu tiba-tiba mengalami kekambuhan nyeri ulu hati yang lebih parah saat obat dihentikan, sementara pasien lain yang minum simetidin justru mengalami pembesaran payudara (ginekomastia). Mengapa kedua obat penurun asam lambung ini punya efek samping yang sama sekali berbeda?",
+  "jawabanDiBagian": "obat-asam-lambung-dan-tukak-peptik"
+ },
+ "urutan": [
+  "obat-asam-lambung-dan-tukak-peptik",
+  "prokinetik-dan-spasmolitik",
+  "laksatif-pencahar",
+  "antidiare-dan-adsorben",
+  "antiemetik",
+  "soal-lintas-bab-13"
+ ],
+ "slideTotal": 0,
+ "slideDilewati": {},
+ "peta": null,
+ "ppt": "pdf-per-bab/13-obat-git.pdf"
+}

@@ -154,7 +154,7 @@ export default function ChapterPage() {
         <div className="pa-parts">
           {parts.map((p, i) => {
             const n = stats[p.id]?.soal ?? (p.soal || []).length;
-            const em = EMPHASIS[emphasisOf(n, S.emphasis)];
+            const em = EMPHASIS[stats[p.id]?.penekanan || emphasisOf(n, Array.isArray(S.emphasis) ? S.emphasis : undefined)];
             const paham = prog.isPaham(bab.id, p.id);
             return (
               <section key={p.id} id={p.id} className="pa-part" aria-labelledby={`h-${p.id}`}>

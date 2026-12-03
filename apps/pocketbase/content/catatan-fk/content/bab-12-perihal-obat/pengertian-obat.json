@@ -1,0 +1,46 @@
+{
+ "id": "pengertian-obat",
+ "judul": "Apa itu obat: definisi dan istilah",
+ "slides": [
+  2,
+  3,
+  4
+ ],
+ "soal": [],
+ "pemicu": "Kata ‘obat’ terdengar sederhana. Tetapi apa yang membuat sebuah zat resmi disebut obat, bukan makanan atau jamu biasa?",
+ "dariNol": "**Obat** adalah zat kimia yang dipakai untuk **mengobati, menyembuhkan, mencegah, atau mendiagnosis penyakit**, atau untuk meningkatkan kesehatan fisik dan mental. Intinya: sebuah zat disebut obat karena **tujuan pemakaiannya** (mempengaruhi struktur atau fungsi tubuh), bukan karena asalnya. **Makanan** tidak termasuk obat, kecuali bila dipakai untuk memengaruhi fungsi tubuh.",
+ "standar": "Slide dosen mengumpulkan beberapa definisi: zat yang diakui dalam **farmakope** atau **formularium** resmi negara; zat untuk diagnosis, penyembuhan, peringanan, pengobatan, atau pencegahan penyakit pada manusia atau hewan; dan zat yang dipakai sebagai **komponen** obat (bukan alat atau bagian alat).\nMenurut **Perka BPOM 2011** (slide 4):\n- **Obat** = obat jadi termasuk produk biologi, bahan atau paduan bahan yang dipakai untuk mempengaruhi atau menyelidiki sistem fisiologi atau keadaan patologi, untuk **diagnosis, pencegahan, penyembuhan, pemulihan, peningkatan kesehatan, dan kontrasepsi**.\n- **Obat baru** = obat dengan **zat aktif baru, zat tambahan baru, bentuk sediaan baru, rute pemberian baru, kekuatan baru, atau kombinasi baru** yang belum pernah disetujui di Indonesia.\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Obat** = zat untuk diagnosis, terapi, pencegahan, pemulihan, peningkatan kesehatan, kontrasepsi.",
+  "**Obat baru** = ada unsur baru: zat aktif, zat tambahan, bentuk sediaan, rute, kekuatan, atau kombinasi."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "intuisi",
+   "isi": "Kunci definisinya satu kalimat: **obat = zat yang dimaksudkan untuk memengaruhi tubuh demi diagnosis, terapi, atau pencegahan**. Kalau ada kata ‘baru’, ingat lima hal yang bisa baru: zat aktif, zat tambahan, bentuk sediaan, rute, kekuatan/kombinasi."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Sebutkan unsur yang membuat sebuah obat disebut ‘obat baru’ menurut Perka BPOM 2011.",
+   "jawab": "Zat aktif baru, zat tambahan baru, bentuk sediaan baru, rute pemberian baru, kekuatan baru, atau kombinasi baru yang belum pernah disetujui di Indonesia."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Definisi obat (inti)",
+   "belakang": "Zat untuk mempengaruhi tubuh demi diagnosis, penyembuhan, pencegahan, atau peningkatan kesehatan"
+  }
+ ],
+ "istilah": [
+  "obat",
+  "farmakope"
+ ],
+ "tautan": [
+  "penulisan-resep"
+ ],
+ "perluDicek": [],
+ "visual": []
+}

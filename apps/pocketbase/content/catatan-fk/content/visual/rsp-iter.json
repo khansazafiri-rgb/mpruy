@@ -1,0 +1,66 @@
+{
+ "id": "rsp-iter",
+ "jenis": "kalkulator",
+ "judul": "Berapa kali iter agar obat cukup untuk 3 bulan?",
+ "caption": "Iter n kali = resep dapat diambil (n + 1) kali. Isi jumlah obat per resep dan lama terapi.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "iter",
+  "glibenklamid"
+ ],
+ "input": [
+  {
+   "k": "no",
+   "l": "Jumlah tablet pada resep (No.)",
+   "v": 30,
+   "u": "tablet"
+  },
+  {
+   "k": "pd",
+   "l": "Dipakai per hari",
+   "v": 1,
+   "u": "tablet/hari"
+  },
+  {
+   "k": "tot",
+   "l": "Lama terapi yang dikehendaki",
+   "v": 90,
+   "u": "hari"
+  }
+ ],
+ "langkah": [
+  {
+   "k": "hp",
+   "l": "Obat cukup untuk berapa hari per pengambilan",
+   "f": "no/pd",
+   "tampil": "No. ÷ tablet per hari",
+   "u": "hari"
+  },
+  {
+   "k": "kali",
+   "l": "Berapa kali pengambilan dibutuhkan",
+   "f": "Math.ceil(tot/hp)",
+   "tampil": "lama terapi ÷ hari per pengambilan (dibulatkan ke atas)",
+   "u": "kali"
+  }
+ ],
+ "hasil": {
+  "l": "Iter yang ditulis",
+  "f": "kali-1",
+  "u": "kali",
+  "catatan": "Contoh soal: glibenklamid 30 tablet untuk 1 bulan, kontrol 3 bulan lagi → iter 2×. Obat sekali ambil → N.I."
+ },
+ "contoh": [
+  {
+   "nama": "Glibenklamid 1 bulan → 3 bulan",
+   "nilai": {
+    "no": 30,
+    "pd": 1,
+    "tot": 90
+   }
+  }
+ ]
+}

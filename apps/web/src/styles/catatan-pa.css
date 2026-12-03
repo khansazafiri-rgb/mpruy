@@ -443,3 +443,70 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 /* Kembali ke soal (dari halaman bab) */
 .pa-return { position: sticky; top: calc(var(--pa-sticky) + 8px); z-index: 30; display: flex; justify-content: flex-start; margin: 0 0 14px; pointer-events: none; }
 .pa-return .btn-primary { pointer-events: auto; min-height: 48px; padding-inline: 18px; font-weight: 800; box-shadow: 0 8px 22px -8px rgb(var(--brand-dark) / .55); }
+
+/* ===== Farmakologi: kelompok ujian, pasangan, kalkulator, skema, simulasi ===== */
+.pa-ujian { display: grid; gap: 8px; margin-top: 8px; }
+.pa-ujian-h { margin: 8px 0 0; font-size: 16px; font-weight: 800; color: rgb(var(--brand-dark)); }
+/* pasangan */
+.pa-pair { display: grid; gap: 12px; }
+.pa-pair-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.pa-pair-col { display: grid; gap: 8px; align-content: start; }
+.pa-pair-b { min-height: 52px; padding: 10px 12px; border-radius: 12px; border: 1.5px solid rgb(var(--line)); background: rgb(var(--surface)); color: rgb(var(--ink)); font-size: 15px; line-height: 1.4; text-align: left; box-shadow: 0 2px 0 rgb(var(--line)); cursor: pointer; transition: border-color 120ms, background-color 120ms; overflow-wrap: anywhere; }
+.pa-pair-b:hover:not(:disabled) { border-color: rgb(var(--brand)); background: rgb(var(--brand-soft) / .5); }
+.pa-pair-b.is-sel { border-color: rgb(var(--brand)); background: rgb(var(--brand-soft)); outline: 2px solid rgb(var(--brand) / .35); }
+.pa-pair-b.is-ok { border-color: rgb(var(--ok)); background: rgb(var(--ok-soft)); color: rgb(var(--brand-dark)); box-shadow: none; cursor: default; }
+.pa-pair-b.is-no { border-color: rgb(var(--coral)); background: rgb(var(--coral-soft)); }
+.pa-pair-msg { font-size: 14px; font-variant-numeric: tabular-nums; }
+@media (max-width: 420px) { .pa-pair-grid { gap: 6px; } .pa-pair-b { font-size: 14px; padding: 8px; } }
+/* kalkulator */
+.pa-calc { display: grid; gap: 12px; }
+.pa-calc-in { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.pa-calc-f { display: grid; gap: 4px; font-size: 14px; font-weight: 600; }
+.pa-calc-iw { display: flex; align-items: center; gap: 8px; }
+.pa-calc-iw .input { min-height: 44px; width: 100%; min-width: 0; }
+.pa-calc-iw em { font-style: normal; font-size: 13px; color: rgb(var(--ink-muted)); white-space: nowrap; }
+.pa-calc-steps { list-style: decimal inside; display: grid; gap: 8px; padding: 0; margin: 0; }
+.pa-calc-steps li { display: grid; gap: 2px; padding: 10px 12px; border-radius: 12px; background: rgb(var(--page)); border: 1px solid rgb(var(--line)); }
+.pa-calc-sl { font-weight: 700; }
+.pa-calc-steps code { font-size: 13px; color: rgb(var(--ink-muted)); }
+.pa-calc-steps b { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.pa-calc-res { padding: 12px 14px; border-radius: 14px; background: rgb(var(--brand-soft)); border: 1.5px solid rgb(var(--brand) / .4); display: grid; gap: 4px; }
+.pa-calc-r { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline; }
+.pa-calc-r b { font-size: 20px; color: rgb(var(--brand-dark)); font-variant-numeric: tabular-nums; }
+/* skema (SVG penulis paket memakai var(--surface), --line, --green, ... : dipetakan ke token MEDCOEL di dalam panggung saja) */
+.pa-skema { display: grid; gap: 10px; min-width: 0; }
+.pa-skema-stage { border: 1px solid rgb(var(--line)); border-radius: 14px; overflow: hidden; background: rgb(var(--page)); }
+.pa-skema-stage svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.pa-skema-stage .pa-hot { cursor: pointer; stroke-dasharray: 5 4; }
+.pa-skema-stage .pa-hot:focus-visible { outline: 3px solid rgb(var(--brand)); outline-offset: 2px; }
+.pa-skema-stage .pa-sel { stroke-width: 5; stroke-dasharray: none; filter: drop-shadow(0 0 3px rgb(var(--brand) / .6)); }
+.pa-skema-tip { margin: 0; padding: 10px 12px; border-radius: 12px; background: rgb(var(--gold-soft) / .7); font-size: 15px; line-height: 1.5; min-height: 44px; }
+.pa-skema-card { padding: 12px 14px; border-radius: 14px; border: 1.5px solid rgb(var(--n, var(--line))); background: rgb(var(--ns, var(--surface))); }
+.pa-skema-card ul { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 4px; }
+.pa-skema-t { margin: 0; }
+/* simulasi */
+.pa-sim { display: grid; gap: 12px; min-width: 0; }
+.pa-plot { width: 100%; height: auto; max-width: 100%; border: 1px solid rgb(var(--line)); border-radius: 14px; background: rgb(var(--surface)); }
+.pa-plot-grid { stroke: rgb(var(--line)); stroke-width: 1; }
+.pa-plot-ax { stroke: rgb(var(--ink-muted)); stroke-width: 1.5; }
+.pa-plot-tk { fill: rgb(var(--ink-muted)); font-size: 13px; }
+.pa-plot-al { fill: rgb(var(--ink)); font-size: 13px; font-weight: 600; }
+.pa-plot-line { fill: none; stroke: rgb(var(--n, var(--academic))); stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round; }
+.pa-plot-line.is-dash { stroke-dasharray: 7 6; }
+.pa-plot-hl { stroke: rgb(var(--n, var(--academic))); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.pa-plot-hlt { fill: rgb(var(--n, var(--academic))); font-size: 12px; font-weight: 700; }
+.pa-plot-dot { fill: rgb(var(--n, var(--ok))); stroke: rgb(var(--surface)); stroke-width: 2; }
+.pa-sim-ctrl { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.pa-sim-c { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: baseline; }
+.pa-sim-c input[type='range'] { grid-column: 1 / -1; width: 100%; min-height: 44px; }
+.pa-sim-l { font-size: 14px; font-weight: 600; }
+.pa-sim-val { font-variant-numeric: tabular-nums; color: rgb(var(--brand-dark)); }
+.pa-sim-out { display: grid; gap: 6px; }
+.pa-sim-row { display: grid; gap: 2px; padding: 8px 12px; border-radius: 12px; background: rgb(var(--page)); border: 1px solid rgb(var(--line)); font-size: 14px; }
+.pa-sim-row span { color: rgb(var(--ink-muted)); }
+@media (min-width: 640px) { .pa-sim-row { grid-template-columns: minmax(150px, 220px) 1fr; align-items: baseline; gap: 12px; } }
+.pa-skema-hots { display: flex; flex-wrap: wrap; gap: 6px; }
+.pa-skema-hot { min-height: 40px; padding-inline: 12px; cursor: pointer; border: 1.5px solid rgb(var(--line)); background: rgb(var(--surface)); font-weight: 600; text-align: left; }
+.pa-skema-hot:hover, .pa-skema-hot.is-on { border-color: rgb(var(--brand)); background: rgb(var(--brand-soft)); }
+@media (max-width: 520px) { .pa-plot-tk, .pa-plot-al { font-size: 21px; } .pa-plot-hlt { font-size: 19px; } .pa-plot-line { stroke-width: 5; } }
+=======

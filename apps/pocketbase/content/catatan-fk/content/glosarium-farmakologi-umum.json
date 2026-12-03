@@ -1,0 +1,108 @@
+{
+ "istilah": [
+  {
+   "k": "ion-trapping",
+   "t": "ion trapping",
+   "a": "Obat asam/basa lemah terkumpul di kompartemen yang pH-nya membuatnya terion (tidak bisa menembus membran lagi).",
+   "cari": [
+    "ion trapping"
+   ]
+  },
+  {
+   "k": "pka",
+   "t": "pKa",
+   "a": "pH saat 50% obat terion dan 50% tak terion.",
+   "cari": [
+    "pKa"
+   ]
+  },
+  {
+   "k": "first-pass",
+   "t": "first-pass",
+   "a": "Metabolisme obat oral di dinding usus dan hati sebelum mencapai sirkulasi sistemik, sehingga bioavailabilitas turun.",
+   "cari": [
+    "first-pass"
+   ]
+  },
+  {
+   "k": "bioavailabilitas",
+   "t": "bioavailabilitas",
+   "a": "Fraksi dosis yang mencapai sirkulasi sistemik dalam bentuk aktif.",
+   "cari": [
+    "bioavailabilitas"
+   ]
+  },
+  {
+   "k": "volume-distribusi",
+   "t": "volume distribusi",
+   "a": "Volume 'semu' yang menghubungkan jumlah obat di tubuh dengan kadar plasma: Vd = dosis ÷ kadar.",
+   "cari": [
+    "volume distribusi"
+   ]
+  },
+  {
+   "k": "klirens",
+   "t": "klirens",
+   "a": "Volume plasma yang dibersihkan dari obat per satuan waktu (L/jam).",
+   "cari": [
+    "klirens"
+   ]
+  },
+  {
+   "k": "waktu-paruh",
+   "t": "waktu paruh",
+   "a": "Waktu yang dibutuhkan kadar obat turun separuh.",
+   "cari": [
+    "waktu paruh"
+   ]
+  },
+  {
+   "k": "steady-state",
+   "t": "steady state",
+   "a": "Keadaan kecepatan masuk obat sama dengan kecepatan eliminasi; tercapai ±4–5 × t½.",
+   "cari": [
+    "steady state"
+   ]
+  },
+  {
+   "k": "potensi",
+   "t": "potensi",
+   "a": "Dosis yang dibutuhkan untuk menghasilkan efek tertentu (EC50); makin kecil makin poten.",
+   "cari": [
+    "potensi"
+   ]
+  },
+  {
+   "k": "efikasi",
+   "t": "efikasi",
+   "a": "Efek maksimal yang dapat dicapai obat (Emax).",
+   "cari": [
+    "efikasi"
+   ]
+  },
+  {
+   "k": "indeks-terapi",
+   "t": "indeks terapi",
+   "a": "Rasio dosis toksik terhadap dosis efektif (TD50 ÷ ED50); makin kecil makin berbahaya.",
+   "cari": [
+    "indeks terapi"
+   ]
+  },
+  {
+   "k": "agonis-parsial",
+   "t": "agonis parsial",
+   "a": "Agonis yang efek maksimalnya lebih rendah daripada agonis penuh.",
+   "cari": [
+    "agonis parsial"
+   ]
+  },
+  {
+   "k": "up-regulation",
+   "t": "up-regulation",
+   "a": "Bertambahnya jumlah reseptor akibat blokade jangka panjang.",
+   "cari": [
+    "up-regulation"
+   ]
+  }
+ ]
+}
