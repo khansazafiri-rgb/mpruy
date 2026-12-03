@@ -509,4 +509,3 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pa-skema-hot { min-height: 40px; padding-inline: 12px; cursor: pointer; border: 1.5px solid rgb(var(--line)); background: rgb(var(--surface)); font-weight: 600; text-align: left; }
 .pa-skema-hot:hover, .pa-skema-hot.is-on { border-color: rgb(var(--brand)); background: rgb(var(--brand-soft)); }
 @media (max-width: 520px) { .pa-plot-tk, .pa-plot-al { font-size: 21px; } .pa-plot-hlt { font-size: 19px; } .pa-plot-line { stroke-width: 5; } }
-=======
