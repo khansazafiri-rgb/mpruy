@@ -8,33 +8,32 @@ import MascotTip from '@/components/MascotTip';
 import { CardSkeleton, ErrorState, ProgressBar } from '@/components/ui';
 import { useProgress, usePaIndex, useSubject } from './paApi';
 
-const modesOf = (S) => [
-  { key: 'bab', label: 'Bab', desc: 'Catatan bergambar per bagian', icon: BookOpen, to: '#bab' },
-  { key: 'soal', label: 'Latihan soal', desc: 'Soal per bab, kunci dan pembahasan', icon: ClipboardList, to: `${S.base}/soal`, route: true },
-  { key: 'kartu', label: 'Flashcard', desc: 'Hafalkan istilah dan konsep', icon: Layers, to: `${S.base}/flashcard`, route: true },
-  ...(S.praktikum ? [{ key: 'praktikum', label: 'Praktikum', desc: 'Lesi, foto, dan Spot Test', icon: FlaskConical, to: `${S.base}/praktikum`, route: true }] : []),
+// Ubin pilihan belajar: ikon besar + nama + hitungan singkat (tanpa kalimat penjelasan).
+const modesOf = (S, n) => [
+  { key: 'bab', label: 'Bab', n: n.bab ? `${n.bab} bab` : '', icon: BookOpen, to: '#bab' },
+  { key: 'soal', label: 'Latihan soal', n: n.soal ? `${n.soal} soal` : '', icon: ClipboardList, to: `${S.base}/soal`, route: true },
+  { key: 'kartu', label: 'Flashcard', n: n.kartu ? `${n.kartu} kartu` : '', icon: Layers, to: `${S.base}/flashcard`, route: true },
+  ...(S.praktikum ? [{ key: 'praktikum', label: 'Praktikum', n: n.prak ? `${n.prak} modul` : '', icon: FlaskConical, to: `${S.base}/praktikum`, route: true }] : []),
 ];
 
 export default function Home() {
   const S = useSubject();
-  const MODES = modesOf(S);
   const { data, error, loading, reload } = usePaIndex();
   const prog = useProgress();
   const nav = useNavigate();
   const [q, setQ] = useState('');
   const bab = data?.bab || [];
   const totalSoal = bab.reduce((s, b) => s + b.jumlahSoal, 0) + (data?.farmakologi?.jumlahSoal || 0);
+  const MODES = modesOf(S, { bab: bab.length, soal: totalSoal, kartu: bab.reduce((s, b) => s + (b.jumlahKartu || 0), 0), prak: (data?.praktikum || []).length });
   return (
     <div className="pa-home">
       <header className="page-head">
         <p className="eyebrow mb-3"><Lock size={12} className="mr-1 inline" aria-hidden />Akses eksklusif FK Universitas Airlangga</p>
         <h1 className="page-title">Catatan {S.nama}</h1>
-        <p className="page-lead mt-3">
-          {data ? `${bab.length} bab, ${totalSoal} soal latihan${S.praktikum ? ', dan praktikum P2–P6' : ' dan flashcard'}.` : 'Catatan interaktif per bab.'} Hanya untuk mahasiswa FK Universitas Airlangga, berbeda dari soal unggahan mahasiswa lain.
-        </p>
+        <p className="page-lead mt-3">{data ? `${bab.length} bab · ${totalSoal} soal` : 'Memuat…'}</p>
       </header>
 
-      <MascotTip mascot="kori" mood="wave" size={80}>Halo! Mulai dari <b>Bab</b> untuk membaca catatannya, lalu uji dirimu lewat <b>Latihan soal</b>{S.praktikum ? <>, <b>Flashcard</b>, dan <b>Spot Test</b> di Praktikum</> : <> dan <b>Flashcard</b></>}.</MascotTip>
+      <MascotTip mascot="kori" mood="wave" size={72}>Mau belajar apa hari ini?</MascotTip>
 
       <form role="search" className="pa-searchbox" onSubmit={(e) => { e.preventDefault(); nav(`${S.base}/cari${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`); }}>
         <label htmlFor="pa-home-q" className="sr-only">Cari di Catatan {S.nama}</label>
@@ -42,10 +41,10 @@ export default function Home() {
         <input id="pa-home-q" type="search" className="input" placeholder={S.praktikum ? 'Cari bab, istilah, atau lesi (mis. nekrosis)' : 'Cari bab atau istilah (mis. anemia)'} value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" enterKeyHint="search" />
       </form>
 
-      <ul className="pa-modes" aria-label="Pilih cara belajar">
+      <ul className="pa-modes is-tiles" aria-label="Pilih cara belajar">
         {MODES.map((m) => {
           const Icon = m.icon;
-          const body = (<><span className="pa-mode-ic" aria-hidden><Icon size={20} /></span><span className="min-w-0"><b>{m.label}</b><small>{m.desc}</small></span></>);
+          const body = (<><span className="pa-mode-ic" aria-hidden><Icon size={26} /></span><b>{m.label}</b>{m.n && <small>{m.n}</small>}</>);
           return (
             <li key={m.key}>
               {m.route ? <Link to={m.to} className="card-link pa-mode">{body}</Link>
