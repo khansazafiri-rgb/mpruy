@@ -1,0 +1,134 @@
+{
+ "id": "antihelmintik",
+ "judul": "Obat antihelmintik (cacing kremi, gelang, pita, skistosoma, filaria — Katzung bab 53)",
+ "slides": [
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "soal": [
+  11,
+  15,
+  18,
+  31,
+  32,
+  42,
+  43,
+  45,
+  46,
+  57
+ ],
+ "pemicu": "Mengapa obat cacing berbeda-beda antara cacing kremi, cacing pita, skistosoma, dan filaria, serta mengapa DEC justru terlarang pada *onchocerciasis*?",
+ "dariNol": "Cacing parasit (*helminthes*) terbagi menjadi tiga kelompok besar dengan target obat berbeda: **nematoda** (cacing gilig: *Enterobius* / kremi, *Ascaris*, cacing tambang, filaria), **cestoda** (cacing pita: *Taenia*), dan **trematoda** (cacing isap: *Schistosoma*).",
+ "standar": "\n{{viz:av-cacing}}\n\n{{tabel:0}}\n\n\n{{kotak:0}}\n- **Soal #18, #31, #43, #46** (**Enterobiasis / cacing kremi** — gatal anus malam hari): pilihan obatnya **Albendazole & Mebendazole** (#31 → B, status meragukan tapi sesuai Katzung), **Pyrantel Pamoate** (#46; efek sampingnya **rasa tidak enak di abdomen**, #18), atau **Piperazine** (#43, saat pirantel/benzimidazol tidak ada di pilihan).\n- **Soal #11** (**Taeniasis / cacing pita**, tipe 1234): **(1) Niclosamide** dan **(3) Praziquantel** → kunci **B (1), (3)**.\n- **Soal #15 & #32** (**Skistosomiasis** — diare berdarah, telur *Schistosoma*): #15 → **(4) Praziquantel** (D); #32 → **(2) Oxamniquine, (4) Praziquantel** (C).\n- **Soal #42** (**Onchocerciasis**, obat yang **TIDAK BOLEH** diberikan, tipe 1234): hanya **(4) DEC** → kunci **D (4) saja** (DOC-nya adalah Ivermectin!).\n- **Soal #45** (benar tentang **Albendazole**, tipe 1234): **(1) absorpsi meningkat dengan makanan berlemak** dan **(3) spektrum luas** benar; (2) tidak diserap lewat kulit, (4) bukan obat pilihan pertama tunggal filariasis → kunci **B (1), (3)**.\n- **Soal #57** (**POMP Filariasis** massal): kunci **Diethylcarbamazine + Albendazole**.\n",
+ "ringkas": [
+  "**Cacing kremi (*Enterobius*)**: albendazol, mebendazol, **pyrantel pamoate** (ES: tidak enak perut), piperazin.",
+  "**Taeniasis**: **praziquantel** & **niclosamide**; **Skistosomiasis**: **praziquantel** & **oxamniquine**.",
+  "**POMP Filariasis** = **DEC + Albendazole**; pada ***Onchocerciasis***, **DEC DILARANG** (pilih **ivermectin**).",
+  "**Albendazole**: spektrum luas, absorpsi meningkat dengan **makanan berlemak**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian antihelmintik mencakup 10 soal!"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Ringkasan obat antihelmintik (Katzung 14e bab 53, hal. 47-56)",
+   "kolom": [
+    "Obat",
+    "Mekanisme kerja",
+    "Indikasi utama",
+    "Farmakokinetik & efek samping khas"
+   ],
+   "baris": [
+    [
+     "**Albendazole & Mebendazole** (benzimidazol)",
+     "Menghambat polimerisasi **mikrotubulus** cacing → menghabiskan glikogen cacing",
+     "**Spektrum luas** nematoda usus: **cacing kremi (*Enterobius*)**, askariasis, cacing tambang, trikuriasis; albendazol + DEC untuk **POMP filariasis**",
+     "**Absorpsi albendazol meningkat bersama makanan berlemak** (tidak diserap lewat kulit!). Aman/ringan; hindari pada hamil."
+    ],
+    [
+     "**Pyrantel Pamoate**",
+     "Agen pemblokir neuromuskular depolarisasi → paralisis spastik cacing",
+     "**Cacing kremi (*Enterobius vermicularis*)**, askariasis, cacing tambang",
+     "Absorpsi usus buruk; ES ringan: **rasa tidak enak di abdomen**, mual, muntah, diare (soal #18)."
+    ],
+    [
+     "**Piperazine**",
+     "Agonis GABA di otot cacing → paralisis flaksid",
+     "Alternatif **cacing kremi (*Enterobius*)** & askariasis (soal #43)",
+     "ES: gangguan GI, jarang neurotoksik."
+    ],
+    [
+     "**Praziquantel**",
+     "Meningkatkan permeabilitas membran cacing terhadap **Ca²⁺** → kontraksi & paralisis spastik",
+     "**Pilihan utama semua spesies *Schistosoma*** (skistosomiasis) dan **cacing pita (*Taenia* / taeniasis)**",
+     "Oral baik; ES: sakit kepala, pusing, nyeri perut."
+    ],
+    [
+     "**Oxamniquine**",
+     "Mengalkilasi DNA cacing",
+     "Alternatif **skistosomiasis** (*S. mansoni*, soal #32)",
+     "ES: pusing, mengantuk, urin merah-oranye."
+    ],
+    [
+     "**Niclosamide**",
+     "Memutus fosforilasi oksidatif cacing pita",
+     "Alternatif **taeniasis** (cacing pita, soal #11)",
+     "Tidak diserap di usus (hanya cacing dewasa di lumen)."
+    ],
+    [
+     "**Diethylcarbamazine (DEC)**",
+     "Memobilisasi mikrofilaria agar mudah difagositosis",
+     "**Pilihan utama filariasis limfatik** (*W. bancrofti*, *B. malayi*); **POMP Filariasis = DEC + Albendazole** (soal #57)",
+     "**TIDAK BOLEH diberikan pada *Onchocerciasis*** karena memicu reaksi alergi berat (**reaksi Mazzotti**) & kerusakan mata/kebutaan (soal #42)!"
+    ],
+    [
+     "**Ivermectin**",
+     "Membuka kanal Cl⁻ bergerbang glutamat → paralisis cacing",
+     "**Pilihan utama *Onchocerciasis*** (river blindness), strongiloidiasis, dan skabies oral",
+     "ES: reaksi mirip Mazzotti ringan (lebih aman dari DEC)."
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa diethylcarbamazine (DEC) tidak boleh diberikan pada pasien onchocerciasis?",
+   "jawab": "Karena DEC memicu penghancuran mikrofilaria secara mendadak dan reaksi inflamasi berat (reaksi Mazzotti) yang dapat merusak mata hingga menyebabkan kebutaan; pilihan utamanya adalah ivermectin."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Regimen POMP (Pemberian Obat Pencegahan Massal) Filariasis",
+   "belakang": "Diethylcarbamazine (DEC) + Albendazole"
+  },
+  {
+   "depan": "Obat yang DILARANG pada Onchocerciasis vs pilihan utamanya",
+   "belakang": "Dilarang: DEC (Diethylcarbamazine) · Pilihan utama: Ivermectin"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ **Tidak ada slide dosen untuk antihelmintik**; seluruh materi bagian ini bersumber dari **buku Katzung 14e bab 53 (PDF hal. 47-56)** dan pedoman program POMP Filariasis Kemenkes RI.",
+  "⚠️ **Soal #31 berstatus `meragukan`** (anak 5 tahun gatal anus malam hari + cacing kecil di dubur = enterobiasis, tipe 1234): kunci **B (1) Albendazole, (3) Mebendazole** — sepenuhnya sesuai dengan Katzung bab 53 (kedua benzimidazol adalah lini pertama enterobiasis; oxantel pamoate khusus *Trichuris*, bukan *Enterobius*)."
+ ],
+ "visual": [
+  {
+   "id": "av-cacing",
+   "tipe": "spec",
+   "file": "content/visual/av-cacing.json"
+  }
+ ]
+}

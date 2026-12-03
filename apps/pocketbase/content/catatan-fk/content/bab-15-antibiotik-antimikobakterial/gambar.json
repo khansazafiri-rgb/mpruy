@@ -1,0 +1,35 @@
+{
+ "s6c": {
+  "slide": 6,
+  "clip": [
+   0.0,
+   0.04,
+   1.0,
+   0.99
+  ],
+  "alt": "Peta mekanisme kerja antibiotik pada sel bakteri dan perbedaan dinding sel Gram-positif vs Gram-negatif (slide 6)",
+  "caption": "Peta mekanisme kerja antibiotik pada sel bakteri dan perbedaan dinding sel Gram-positif vs Gram-negatif (slide 6)",
+  "lihat": "Amati lima target utama: dinding sel, membran sel, ribosom 30S/50S, sintesis asam folat, serta DNA girase dan RNA polimerase."
+ },
+ "s22": {
+  "slide": 22,
+  "clip": null,
+  "alt": "Pedoman dosis penisilin dan penyesuaiannya pada gangguan fungsi ginjal (slide 22)",
+  "caption": "Pedoman dosis penisilin dan penyesuaiannya pada gangguan fungsi ginjal (slide 22)",
+  "lihat": "Perhatikan baris antistafilokokus (cloxacillin, dicloxacillin, nafcillin, oxacillin) tetap 100% dosisnya pada gagal ginjal."
+ },
+ "s25": {
+  "slide": 25,
+  "clip": null,
+  "alt": "Pedoman dosis sefalosporin dan penghambat dinding sel lain pada gangguan ginjal (slide 25)",
+  "caption": "Pedoman dosis sefalosporin dan penghambat dinding sel lain pada gangguan ginjal (slide 25)",
+  "lihat": "Perhatikan ceftriaxone tidak memerlukan penyesuaian dosis pada gagal ginjal (None/None)."
+ },
+ "s35": {
+  "slide": 35,
+  "clip": null,
+  "alt": "Rincian dosis sefalosporin generasi 3 dan 4 beserta penyesuaian klirens kreatinin (slide 35)",
+  "caption": "Rincian dosis sefalosporin generasi 3 dan 4 beserta penyesuaian klirens kreatinin (slide 35)",
+  "lihat": "Bandingkan cefotaxime, ceftazidime, dan cefepime (perlu kurangi dosis di gagal ginjal) dengan ceftriaxone (ekskresi hepatobilier)."
+ }
+}

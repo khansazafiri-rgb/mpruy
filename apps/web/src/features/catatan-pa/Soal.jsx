@@ -10,6 +10,7 @@ import { OptionList } from '@/components/QuestionView';
 import { EmptyState, ErrorState, Modal, PageLoader, ProgressBar, Segmented } from '@/components/ui';
 import { Figure } from './Blocks';
 import { useProgress, usePaIndex, useSoal, useSubject } from './paApi';
+import { UJIAN } from './paBase';
 import { boardPageOf, boardPages, filterSoal, groupStats, hasOptions, keyBadge, MODES, parseLink, qcNote, statsOf, statusOf, toQuestion } from './paSoal';
 
 const refToIn = (base) => (ref) => { const l = parseLink(ref); return l ? `${base}/bab/${l.bab}${l.bagian ? `#${l.bagian}` : ''}` : null; };
@@ -47,6 +48,8 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
         <div className="question-number" id={`soal-${raw.id}`}><span>{String(pos + 1).padStart(2, '0')}</span><span className="text-sm font-semibold">Soal {pos + 1}<span className="font-normal text-ink-muted"> dari {total}</span></span></div>
         {groupTitle && <span className="chip">{groupTitle}</span>}
         {partTitle && <span className="chip">{partTitle}</span>}
+        {S.ujian && raw.ujian && <span className="chip chip-info" title={raw.ujian === 'UAB' ? 'Soal ujian berikutnya' : 'Soal ujian yang sudah dilaksanakan'}>{raw.ujian}</span>}
+        {raw.freq > 1 && <span className="chip" title="Berapa kali soal ini muncul di tabulasi">Muncul {raw.freq}×</span>}
         {badge && <span className={clsx('chip', badge.chip)} title={badge.hint}><span aria-hidden>{badge.icon}</span> {badge.label}</span>}
       </div>
 
@@ -119,6 +122,7 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
 
 // ---- Layar awal: pilihan singkat (semua soal, lanjutkan, ulangi yang salah, ulangi dari awal, atau pilih bab) ----
 function Mulai({ groups, prog, onStart, onResetAll }) {
+  const S = useSubject();
   const stats = useMemo(() => groups.map((g) => ({ g, ...groupStats(g.soalIds, prog.data) })), [groups, prog.data]);
   const total = stats.reduce((n, x) => n + x.total, 0);
   const done = stats.reduce((n, x) => n + x.done, 0);
@@ -126,6 +130,10 @@ function Mulai({ groups, prog, onStart, onResetAll }) {
   const pending = total - done;
   const starters = [
     { key: 'semua', icon: ListChecks, title: 'Semua soal', meta: `${total} soal`, patch: { bab: 'semua' }, primary: true },
+    ...(S.ujian ? UJIAN.map((u) => {
+      const gs = stats.filter((x) => x.g.ujian === u.id);
+      return gs.length && { key: u.id, icon: ListChecks, title: `Soal ${u.id}`, meta: `${gs.reduce((n, x) => n + x.total, 0)} soal`, patch: { bab: 'semua', ujian: u.id } };
+    }).filter(Boolean) : []),
     done > 0 && pending > 0 && { key: 'belum', icon: Shuffle, title: 'Lanjutkan', meta: `${pending} belum`, patch: { bab: 'semua', mode: 'belum' } },
     wrong > 0 && { key: 'salah', icon: XCircle, title: 'Yang salah', meta: `${wrong} soal`, patch: { bab: 'semua', mode: 'salah' } },
     done > 0 && { key: 'ulang', icon: RotateCcw, title: 'Ulangi dari awal', meta: `hapus ${done} jawaban`, reset: true },
@@ -146,8 +154,11 @@ function Mulai({ groups, prog, onStart, onResetAll }) {
       </section>
       <section aria-labelledby="pa-pilih-bab">
         <h2 id="pa-pilih-bab" className="section-title">Pilih bab</h2>
+        {(S.ujian ? UJIAN.map((u) => ({ ...u, rows: stats.filter((x) => x.g.ujian === u.id) })).filter((x) => x.rows.length) : [{ id: '', judul: '', rows: stats }]).map((grp) => (
+        <div key={grp.id || 'semua'} className="pa-ujian">
+        {grp.judul && <h3 className="pa-ujian-h">{grp.judul}</h3>}
         <ol className="pa-chap-grid mt-3">
-          {stats.map(({ g, total: n, done: d }) => (
+          {grp.rows.map(({ g, total: n, done: d }) => (
             <li key={g.id}>
               <button type="button" disabled={!n} className="card-link pa-chap-card pa-pick" onClick={() => onStart({ bab: g.id })}>
                 <span className="pa-chap-no" aria-hidden>{g.id === 'farmakologi' ? 'Fk' : g.no}</span>
@@ -160,6 +171,8 @@ function Mulai({ groups, prog, onStart, onResetAll }) {
             </li>
           ))}
         </ol>
+        </div>
+        ))}
       </section>
     </>
   );
@@ -203,13 +216,14 @@ export default function Soal() {
   const started = sp.get('mulai') === '1';
   const bab = sp.get('bab') || 'semua';
   const bagian = sp.get('bagian') || '';
+  const ujian = S.ujian && ['UAB', 'UTB'].includes(sp.get('ujian')) ? sp.get('ujian') : '';
   const mode = MODES.some((m) => m.value === sp.get('mode')) ? sp.get('mode') : 'semua';
   const [pos, setPos] = useState(0);
   const [board, setBoard] = useState(false);
   const [round, setRound] = useState(0);
 
-  const groups = useMemo(() => (index ? [...index.bab.map((b) => ({ id: b.id, title: b.judul, no: b.no, bagian: b.bagian, soalIds: b.soalIds || [] })), ...(index.farmakologi ? [{ id: 'farmakologi', title: 'Farmakologi', no: 25, bagian: [], soalIds: index.farmakologi.soalIds || [] }] : [])] : []), [index]);
-  const ids = useMemo(() => (bab === 'semua' ? groups.map((g) => g.id) : [bab]), [bab, groups]);
+  const groups = useMemo(() => (index ? [...index.bab.map((b) => ({ id: b.id, title: b.judul, no: b.no, ujian: b.ujian, bagian: b.bagian, soalIds: b.soalIds || [] })), ...(index.farmakologi ? [{ id: 'farmakologi', title: 'Farmakologi', no: 25, bagian: [], soalIds: index.farmakologi.soalIds || [] }] : [])] : []), [index]);
+  const ids = useMemo(() => (bab === 'semua' ? groups.filter((g) => !ujian || g.ujian === ujian).map((g) => g.id) : [bab]), [bab, groups, ujian]);
   const { loading, error, data } = useSoal(index && started ? ids : []);
   const all = useMemo(() => data.flatMap((d) => d.soal), [data]);
   const groupTitle = useMemo(() => Object.fromEntries(groups.map((g) => [g.id, g.title])), [groups]);
@@ -279,7 +293,7 @@ export default function Soal() {
   const parts = bab === 'semua' ? [] : (groups.find((g) => g.id === bab)?.bagian || []);
   const modes = MODES.map((m) => ({ ...m, label: m.value === 'belum' ? `Belum (${pendingCount})` : m.value === 'salah' ? `Salah (${wrongCount})` : `Semua (${scope.length})` }));
   const totalAll = index.bab.reduce((n, b) => n + b.jumlahSoal, 0) + (index.farmakologi?.jumlahSoal || 0);
-  const scopeName = bab === 'semua' ? 'Semua bab' : groupTitle[bab] || bab;
+  const scopeName = bab === 'semua' ? (ujian ? `Soal ${ujian}` : 'Semua bab') : groupTitle[bab] || bab;
   const posNow = Math.min(pos, queue.length - 1);
 
   const nReset = confirm === 'all' ? groups.reduce((n, g) => n + groupStats(g.soalIds, prog.data).done, 0) : scopeStats.done;

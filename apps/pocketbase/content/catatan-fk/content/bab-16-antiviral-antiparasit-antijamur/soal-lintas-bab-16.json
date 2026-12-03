@@ -1,0 +1,48 @@
+{
+ "id": "soal-lintas-bab-16",
+ "judul": "Soal lintas bab: disentri basiler (ciprofloxacin) dan antidepresan SSRI",
+ "slides": [
+  26
+ ],
+ "soal": [
+  22,
+  52,
+  55
+ ],
+ "pemicu": "Mengapa soal tentang disentri basiler dan antidepresan SSRI ikut muncul dalam tabulasi bab ini?",
+ "dariNol": "Tiga soal di tabulasi bab ini merupakan materi lintas bab yang sudah dibahas tuntas di bab lain:",
+ "standar": "- **Disentri basiler** (*Shigella* — diare cair bercampur darah dan lendir disertai nyeri perut, tenesmus, demam): obat pilihannya adalah antibiotik **Ciprofloxacin** (soal #52), yang termasuk golongan **fluoroquinolone** (soal #55). Berbeda dengan disentri amuba (*Entamoeba histolytica*) yang diterapi metronidazol/tinidazol!\n- **Antidepresan golongan SSRI** (soal #22): contohnya **Sertraline** dan **Fluoxetine** (pengecoh: klorfeniramin = antihistamin, imipramin = TCA).\n\n\n{{kotak:0}}\n- **Soal #52 & #55** (wanita 27 th disentri basiler: diare darah + lendir + tenesmus + demam 38 °C): terapi pilihannya **Ciprofloxacin** (#52), yang merupakan **antibiotik golongan fluoroquinolone** (#55). (Catatan di #55: ciprofloxacin diekskresi ginjal, bioavailabilitas oral tinggi, dan opsi D \"tidak boleh diberikan pada anak\" sebenarnya benar secara umum, tetapi kunci resmi memilih B karena paling langsung mendefinisikan golongan obatnya).\n- **Soal #22** (termasuk golongan SSRI, tipe 1234): **(2) Sertraline** dan **(4) Fluoxetine** → kunci **C (2), (4)**.\n",
+ "ringkas": [
+  "**Disentri basiler** (*Shigella*) = **Ciprofloxacin** (**fluoroquinolone**); disentri amuba = metronidazol.",
+  "**SSRI** = **Sertraline** dan **Fluoxetine**."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Cara cepat menjawab 3 soal lintas bab ini:"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan pilihan terapi antara disentri basiler dan disentri amuba?",
+   "jawab": "Disentri basiler (bakteri Shigella) diterapi dengan ciprofloxacin (fluoroquinolone), sedangkan disentri amuba (protozoa Entamoeba) diterapi dengan metronidazol atau tinidazol."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Obat pilihan utama disentri basiler & golongannya",
+   "belakang": "Ciprofloxacin — antibiotik golongan fluoroquinolone"
+  }
+ ],
+ "istilah": [],
+ "tautan": [
+  "antibiotik-antimikobakterial#fluorokuinolon",
+  "obat-cns#antidepresan"
+ ],
+ "perluDicek": [
+  "⚠️ Soal #22, #52, dan #55 merupakan soal lintas bab (bukan materi slide antivirus/antijamur maupun Katzung bab 52-53); silakan pelajari detail lengkapnya pada bab Antibiotik dan Obat CNS lewat tautan di bawah."
+ ],
+ "visual": []
+}

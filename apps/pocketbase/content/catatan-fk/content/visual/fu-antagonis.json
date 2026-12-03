@@ -1,0 +1,58 @@
+{
+ "id": "fu-antagonis",
+ "jenis": "banding",
+ "judul": "Jenis-jenis antagonisme dan contohnya",
+ "caption": "Pembeda: antagonis bekerja di reseptor yang sama, reseptor lain, atau langsung pada obat.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Contoh dari farmakologi baku; soal: protamin-heparin, dimerkaprol-arsen, histamin-epinefrin.",
+ "cek": [
+  "antagonis kompetitif",
+  "antagonis fisiologis",
+  "antagonis kimia"
+ ],
+ "baris": [
+  "Tempat kerja",
+  "Efek pada kurva agonis",
+  "Contoh"
+ ],
+ "panel": [
+  {
+   "judul": "Kompetitif",
+   "nada": "info",
+   "nilai": [
+    "Reseptor yang sama (reversibel)",
+    "Bergeser ke kanan, Emax tetap",
+    "Naloxone–morfin; flumazenil–diazepam"
+   ]
+  },
+  {
+   "judul": "Non-kompetitif",
+   "nada": "warn",
+   "nilai": [
+    "Reseptor sama/pascareseptor (ireversibel)",
+    "Emax turun",
+    "Fenoksibenzamin"
+   ]
+  },
+  {
+   "judul": "Fisiologis",
+   "nada": "good",
+   "nilai": [
+    "Reseptor BERBEDA, efek berlawanan",
+    "Efek diredam tanpa menghalangi reseptor",
+    "Epinefrin vs histamin pada anafilaksis"
+   ]
+  },
+  {
+   "judul": "Kimia",
+   "nada": "bad",
+   "nilai": [
+    "Berikatan LANGSUNG dengan obat/racun",
+    "Obat tak lagi aktif",
+    "Protamin–heparin; dimerkaprol–arsen"
+   ]
+  }
+ ]
+}

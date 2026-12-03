@@ -1,0 +1,88 @@
+{
+ "id": "jenis-obat",
+ "judul": "Jenis obat: bahan baku, obat jadi, obat paten, herbal",
+ "slides": [
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "soal": [],
+ "pemicu": "Tablet di apotek, boraks di laboratorium, jamu di warung: semuanya ‘obat’, tetapi apakah sama jenisnya?",
+ "dariNol": "Obat bisa dibedakan menurut **bentuk dan status pembuatannya**. Bayangkan dapur: **bahan baku** = tepung dan gula mentah; **obat jadi** = kue yang sudah dipanggang; **obat paten** = kue bermerek dagang yang dijual di kemasan pabriknya.",
+ "standar": "{{tabel:0}}\nDua istilah terakhir berhubungan dengan **traditional medicine**: jumlah total pengetahuan, keterampilan, dan praktik berdasarkan teori, kepercayaan, dan pengalaman budaya setempat, untuk menjaga kesehatan serta mencegah, mendiagnosis, memperbaiki, atau mengobati penyakit fisik maupun mental. Istilah *complementary / alternative / non-conventional medicine* di beberapa negara dipakai bergantian dengan traditional medicine (slide 11).\n{{kotak:0}}\n",
+ "ringkas": [
+  "**Bahan baku** → bahan mentah standar farmakope; **obat jadi** → sudah bentuk sediaan; **obat paten** → nama dagang terdaftar.",
+  "**Herbal tradisional** = pemakaian lama, mapan, diakui aman dan efektif."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Soal tabulasi tidak menanyakan bagian ini secara langsung. Pegang pembedanya: **bahan baku → memenuhi farmakope**, **obat jadi → sudah berbentuk sediaan**, **obat paten → nama dagang terdaftar**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Jenis obat menurut slide",
+   "kolom": [
+    "Jenis",
+    "Arti",
+    "Contoh di slide"
+   ],
+   "baris": [
+    [
+     "Bahan baku (medicinal material / standard medicine)",
+     "Zat yang memenuhi syarat Farmakope Indonesia atau buku resmi pemerintah",
+     "Acid boric, acid salicylic"
+    ],
+    [
+     "Obat jadi",
+     "Obat tunggal/campuran dalam bentuk sediaan tertentu dengan nama teknis sesuai Farmakope. Bila komposisinya baku disebut ‘sediaan standar’ (standard preparation)",
+     "Obat batuk hitam, unguentum 2-4"
+    ],
+    [
+     "Obat paten",
+     "Obat dengan nama dagang terdaftar atas nama pabrik, dijual dalam kemasan asli pabrik",
+     "Amoksan, Actifed"
+    ],
+    [
+     "Herbal medicine",
+     "Herbal, bahan herbal, sediaan herbal, dan produk herbal jadi yang bahan aktifnya bagian tumbuhan atau bahan tumbuhan lain",
+     "(tidak ada contoh di slide)"
+    ],
+    [
+     "Traditional herbal medicine",
+     "Obat herbal dengan penggunaan tradisional yang lama, mapan, diakui aman dan efektif, dan dapat diterima otoritas nasional",
+     "(tidak ada contoh di slide)"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa perbedaan obat jadi dan obat paten?",
+   "jawab": "Obat jadi adalah obat dalam bentuk sediaan tertentu bernama teknis sesuai farmakope; obat paten adalah obat dengan nama dagang terdaftar atas nama pabrik, dijual dalam kemasan asli pabrik."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Contoh obat paten (slide)",
+   "belakang": "Amoksan, Actifed"
+  },
+  {
+   "depan": "Contoh obat jadi baku (slide)",
+   "belakang": "Obat batuk hitam, unguentum 2-4"
+  }
+ ],
+ "istilah": [
+  "obat-paten",
+  "bahan-baku"
+ ],
+ "tautan": [],
+ "perluDicek": [],
+ "visual": []
+}

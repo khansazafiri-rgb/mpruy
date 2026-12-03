@@ -1,0 +1,59 @@
+{
+ "id": "rute-pohon",
+ "jenis": "pohon",
+ "judul": "Memilih rute pemberian dari kasus",
+ "caption": "Latihan: kasus klinis → rute paling tepat.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "sublingual",
+  "intramuskular",
+  "rektal"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Situasi pasien?",
+   "opsi": [
+    {
+     "t": "Nyeri dada angina saat naik tangga",
+     "ke": "a"
+    },
+    {
+     "t": "Syok anafilaktik setelah suntikan",
+     "ke": "b"
+    },
+    {
+     "t": "Anak kejang demam di rumah",
+     "ke": "c"
+    },
+    {
+     "t": "Anak 2 tahun asma akut",
+     "ke": "d"
+    }
+   ]
+  },
+  "a": {
+   "hasil": "Sublingual (nitrogliserin / ISDN)",
+   "nada": "good",
+   "alasan": "Menghindari first-pass dan mempercepat mula kerja."
+  },
+  "b": {
+   "hasil": "Intramuskular (epinefrin)",
+   "nada": "bad",
+   "alasan": "Penyerapan cepat dan andal pada syok."
+  },
+  "c": {
+   "hasil": "Rektal (diazepam)",
+   "nada": "info",
+   "alasan": "Ibu dapat memberikan saat kejang; tidak perlu akses vena."
+  },
+  "d": {
+   "hasil": "Inhalasi (nebulizer salbutamol)",
+   "nada": "good",
+   "alasan": "Langsung ke saluran napas; dosis kecil, efek sistemik minimal."
+  }
+ }
+}

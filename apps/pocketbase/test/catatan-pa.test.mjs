@@ -133,8 +133,8 @@ const PK = new URL('../content/catatan-pk/', import.meta.url).pathname;
 const JK = (p) => JSON.parse(readFileSync(PK + p, 'utf8'));
 const pkBab = readdirSync(PK + 'content').filter((n) => /^bab-\d{2}-/.test(n)).sort();
 
-test('mata kuliah: hanya pa dan pk dikenal; asing dan nama prototipe ditolak', () => {
-  assert.deepEqual(Object.keys(core.SUBJECTS), ['pa', 'pk']);
+test('mata kuliah: hanya pa, pk, dan fk dikenal; asing dan nama prototipe ditolak', () => {
+  assert.deepEqual(Object.keys(core.SUBJECTS), ['pa', 'pk', 'fk']);
   assert.equal(core.subjectOf('pk').folder, 'catatan-pk');
   for (const bad of ['xx', 'constructor', '__proto__', 'toString', '', undefined]) assert.equal(core.subjectOf(bad) === null || bad === undefined, true, String(bad));
 });
@@ -163,8 +163,8 @@ test('progres: PA datar dan PK di kunci "pk" tidak saling menimpa', () => {
   assert.deepEqual(core.readProgress(c, 'pk').paham, { 'anemia#x': 1 });
   assert.equal(core.readProgress(c, 'pa').pk, undefined);
   assert.deepEqual(core.readProgress(undefined, 'pk'), core.cleanProgress({}));
-  const big = {}; for (let i = 0; i < 3000; i += 1) big[`bab-${i % 90}#bagian-${i}#${i % 900}`] = 1;
-  assert.throws(() => core.mergeProgress(core.mergeProgress({}, 'pa', { kartu: big }), 'pk', { kartu: big }), /terlalu besar/);
+  const big = {}; for (let i = 0; i < 3000; i += 1) big[`${'a'.repeat(50)}${i % 90}#${'b'.repeat(50)}${i}#${i % 900}`] = 1;
+  assert.throws(() => core.mergeProgress({}, 'pk', { kartu: big }), /terlalu besar/); // satu mata kuliah dibatasi 120 KB
 });
 
 test('paket PK: 34 bab (nomor 1..34), 427 soal, 66 visual', () => {
@@ -224,4 +224,84 @@ test('paket PK: tiap visual yang dirujuk bagian ada dan berjenis dikenal', () =>
     }
   }
   assert.ok(Object.keys(peta).length > 10);
+});
+
+// ---------------- Farmakologi (fk) ----------------
+const FK = new URL('../content/catatan-fk/', import.meta.url).pathname;
+const JF = (p) => JSON.parse(readFileSync(FK + p, 'utf8'));
+const fkBab = readdirSync(FK + 'content').filter((n) => /^bab-\d{2}-/.test(n)).sort();
+const VIZ_FK = [...JENIS, 'pasangan', 'skema', 'kalkulator', 'simulasi'];
+
+test('penekanan relatif (FK): bab banyak soal dan bab sedikit soal sama-sama punya 🔴🟡🟢', () => {
+  assert.deepEqual([1, 2, 3, 4, 6, 9].map((n) => core.emphasis(n, 'fk', 3)), ['dasar', 'dasar', 'penting', 'penting', 'sering', 'sering']);
+  assert.equal(core.emphasis(3, 'fk', 20), 'dasar'); assert.equal(core.emphasis(30, 'fk', 20), 'sering'); assert.equal(core.emphasis(15, 'fk', 20), 'penting');
+  assert.equal(core.emphasis(2, 'fk', 0), 'penting'); // rata-rata 0 dianggap 1
+  assert.equal(core.emphasis(3, 'pk', 99), 'sering'); // PA/PK tidak terpengaruh avg
+});
+
+test('path gambar: PNG hanya untuk soal/ dan hanya FK', () => {
+  assert.equal(core.safeAsset('soal/farmakologi-umum-011.png', 'fk'), 'soal/farmakologi-umum-011.png');
+  for (const [p, mk] of [['soal/x.png', 'pa'], ['soal/x.png', 'pk'], ['obat-cns/s3.png', 'fk'], ['soal/a/b.png', 'fk'], ['soal/../x.png', 'fk'], ['x.png', 'fk']]) assert.equal(core.safeAsset(p, mk), null, `${mk} ${p}`);
+  assert.equal(core.safeAsset('obat-cns/s3.webp', 'fk'), 'obat-cns/s3.webp');
+});
+
+test('progres tiga mata kuliah: PA datar, pk dan fk di kunci sendiri, tidak saling menimpa', () => {
+  let s = core.mergeProgress({}, 'pa', { jawab: { 'inflammation-1': 'A' } });
+  s = core.mergeProgress(s, 'pk', { jawab: { 'anemia-1': 'B' } });
+  s = core.mergeProgress(s, 'fk', { jawab: { 'dosis-1': 'C' }, salah: { 'dosis-1': 1 } });
+  assert.deepEqual([core.readProgress(s, 'pa').jawab, core.readProgress(s, 'pk').jawab, core.readProgress(s, 'fk').jawab], [{ 'inflammation-1': 'A' }, { 'anemia-1': 'B' }, { 'dosis-1': 'C' }]);
+  s = core.mergeProgress(s, 'pa', {}); s = core.mergeProgress(s, 'pk', {});
+  assert.deepEqual(core.readProgress(s, 'fk').jawab, { 'dosis-1': 'C' }); assert.equal(core.readProgress(s, 'pa').fk, undefined);
+});
+
+test('paket FK: 22 bab (UTB 1-12, UAB 13-22), 850 soal, 119 visual', () => {
+  assert.equal(fkBab.length, 22);
+  const babs = fkBab.map((d) => JF(`content/${d}/bab.json`));
+  assert.deepEqual(babs.map((b) => b.no), Array.from({ length: 22 }, (_, i) => i + 1));
+  assert.equal(new Set(babs.map((b) => b.id)).size, 22);
+  const files = readdirSync(FK + 'content/soal').filter((n) => /^\d\d-.*\.json$/.test(n));
+  assert.equal(files.length, 22);
+  let n = 0; for (const f of files) { const d = JF('content/soal/' + f); n += d.soal.length; assert.ok(['UTB', 'UAB'].includes(d.ujian), f); }
+  assert.equal(n, 850);
+  assert.equal(readdirSync(FK + 'content/visual').filter((x) => x.endsWith('.json') && x !== '_peta.json').length, 119);
+});
+
+test('paket FK: id tidak bentrok dengan PA/PK; soal aman sebagai kunci progres; tipe dan status dikenal', () => {
+  const paIds = new Set(readdirSync(BASE + 'content').filter((x) => /^bab-/.test(x)).map((d) => J(`content/${d}/bab.json`).id));
+  const pkIds = new Set(readdirSync(PK + 'content').filter((x) => /^bab-/.test(x)).map((d) => JK(`content/${d}/bab.json`).id));
+  const soalOther = new Set();
+  readdirSync(BASE + 'content/soal').filter((x) => x.endsWith('.json')).forEach((f) => J('content/soal/' + f).soal.forEach((q) => soalOther.add(q.id)));
+  readdirSync(PK + 'content/soal').filter((x) => x.endsWith('.json')).forEach((f) => JK('content/soal/' + f).soal.forEach((q) => soalOther.add(q.id)));
+  for (const d of fkBab) { const id = JF(`content/${d}/bab.json`).id; assert.ok(core.isId(id), id); assert.equal(paIds.has(id) || pkIds.has(id), false, 'bentrok bab ' + id); }
+  const seen = new Set();
+  for (const f of readdirSync(FK + 'content/soal').filter((x) => x.endsWith('.json'))) for (const q of JF('content/soal/' + f).soal) {
+    assert.ok(/^[a-z0-9-]{1,64}$/.test(q.id), q.id); assert.equal(seen.has(q.id), false, 'ganda ' + q.id); seen.add(q.id); assert.equal(soalOther.has(q.id), false, 'bentrok soal ' + q.id);
+    assert.ok(['mcq', '1234', 'short'].includes(q.tipe), q.id); assert.ok(['dari-pengguna', 'terverifikasi-sumber', 'disimpulkan', 'meragukan'].includes(q.status_kunci), q.id);
+    if (q.opsi && Object.keys(q.opsi).length) assert.ok(q.opsi[q.kunci], 'kunci ada di opsi: ' + q.id); else assert.equal(q.tipe, 'short', q.id);
+  }
+  assert.equal(seen.size, 850);
+});
+
+test('paket FK: gambar bab ada + berukuran + lolos penjaga path; gambar soal PNG ada', () => {
+  let n = 0;
+  for (const d of fkBab) {
+    const b = JF(`content/${d}/bab.json`); const gambar = JF(`content/${d}/gambar.json`); const metaFile = FK + `assets/${b.id}/_meta.json`;
+    const meta = existsSync(metaFile) ? JSON.parse(readFileSync(metaFile, 'utf8')) : {};
+    for (const k of Object.keys(gambar)) { const rel = `${b.id}/${k}.webp`; assert.equal(core.safeAsset(rel, 'fk'), rel); assert.ok(existsSync(FK + 'assets/' + rel), rel); assert.ok(meta[k] && meta[k].w > 0 && meta[k].h > 0, 'ukuran ' + rel); n += 1; }
+  }
+  assert.equal(n, 62); // 63 berkas WebP; satu tidak dirujuk gambar.json
+  for (const f of readdirSync(FK + 'content/soal').filter((x) => x.endsWith('.json'))) for (const q of JF('content/soal/' + f).soal) if (q.gambar) {
+    const rel = q.gambar.replace(/^assets\//, ''); assert.equal(core.safeAsset(rel, 'fk'), rel); assert.ok(existsSync(FK + 'assets/' + rel), rel);
+  }
+});
+
+test('paket FK: visual dikenal; skema aman (tanpa script/handler/tautan luar); kalkulator memakai ekspresi sederhana', () => {
+  const kinds = {};
+  for (const f of readdirSync(FK + 'content/visual').filter((x) => x.endsWith('.json') && x !== '_peta.json')) {
+    const v = JF('content/visual/' + f); kinds[v.jenis] = (kinds[v.jenis] || 0) + 1; assert.ok(VIZ_FK.includes(v.jenis), f);
+    if (v.jenis === 'skema') for (const p of v.panel) { assert.ok(/^<svg[\s>]/.test(p.svg), f); assert.ok(!/<script|on[a-z]+\s*=|javascript:|<foreignObject|<iframe|<style|href\s*=|<image/i.test(p.svg), 'svg tidak aman: ' + f); }
+    if (v.jenis === 'kalkulator') for (const s of [...v.langkah, v.hasil]) assert.ok(/^[A-Za-z0-9_+\-*/().,?:<>=!' %]*$/.test(s.f.replace(/Math\.(ceil|pow|floor|round)/g, 'M')), 'ekspresi: ' + s.f);
+    if (v.jenis === 'simulasi') assert.ok(['infus', 'peluruhan', 'multidosis', 'ionisasi', 'ordenol', 'dosisrespons', 'indeksterapi'].includes(v.model), f);
+  }
+  assert.deepEqual(kinds, { banding: 21, alur: 19, pasangan: 18, pohon: 13, skema: 12, kalkulator: 11, simulasi: 7, tahap: 6, zona: 6, kurva: 3, hierarki: 3 });
 });

@@ -1,0 +1,19 @@
+{
+ "id": "farmakoimunologi",
+ "no": 21,
+ "judul": "Farmakoimunologi (Imunosupresan, IVIG)",
+ "judulId": "Inhibitor kalsineurin (takrolimus & siklosporin), imunosupresan lain, dan imunoglobulin intravena (IVIG)",
+ "sumberPpt": "pdf-per-bab/21-farmakoimunologi.pdf",
+ "kolomSoal": "Farmakoimunologi",
+ "pembuka": {
+  "pertanyaan": "Bagaimana salep takrolimus bisa meredakan peradangan kulit berat pada dermatitis atopik tanpa steroid, dan mengapa imunoglobulin intravena (IVIG) dipakai untuk menolong pasien *Stevens-Johnson Syndrome*?",
+  "jawabanDiBagian": "imunosupresan-dan-ivig"
+ },
+ "urutan": [
+  "imunosupresan-dan-ivig"
+ ],
+ "slideTotal": 0,
+ "slideDilewati": {},
+ "peta": null,
+ "ppt": "pdf-per-bab/21-farmakoimunologi.pdf"
+}

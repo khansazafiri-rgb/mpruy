@@ -1,0 +1,148 @@
+{
+ "id": "antidepresan",
+ "judul": "Obat antidepresan",
+ "slides": [
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72
+ ],
+ "soal": [
+  4,
+  5,
+  12,
+  22,
+  24,
+  25,
+  36,
+  40,
+  46,
+  60,
+  67,
+  73,
+  80
+ ],
+ "pemicu": "Mengapa pasien depresi yang minum antidepresan belum langsung merasa membaik dalam 3 hari pertama, dan mengapa keju tua bisa memicu krisis hipertensi pada golongan MAOI?",
+ "dariNol": "Depresi melibatkan gejala afektif (sedih, hilang minat), kognitif (sulit konsentrasi, rasa bersalah, pikiran bunuh diri), dan fisik (insomnia, nafsu makan/BB turun, lelah) selama minimal **2 minggu** (slide 57). Hipotesis monoamina menyatakan bahwa obat antidepresan meningkatkan ketersediaan **serotonin (5-HT)**, **norepinefrin (NE)**, dan/atau **dopamin (DA)** di celah sinaps—melalui penghambatan *reuptake* (SERT/NET) atau penghambatan pemecahan (MAO). Namun perbaikan klinis bermakna baru muncul setelah **2-4 minggu atau lebih** karena butuh adaptasi reseptor dan neuroplastisitas (BDNF), sementara efek samping muncul lebih dulu (slide 58-60, 67).",
+ "standar": "\n### Klasifikasi dan profil 6 golongan antidepresan (slide 60-66)\n{{tabel:0}}\n\n### Keamanan, sindrom serotonin, dan indikasi lain (slide 66-72)\n- **Indikasi non-depresi** (slide 62, 66 & soal #12): gangguan **kecemasan** (SSRI/SNRI), **nyeri neuropati/kronis** (duloxetine, amitriptyline), **PMDD** (*Premenstrual Dysphoric Disorder* — SSRI), dan **berhenti merokok** (bupropion).\n- **Sindrom serotonin** (slide 69): terjadi bila dua obat serotonergik digabung (mis. SSRI/SNRI + MAOI, tramadol, atau linezolid). Trias: **neuromuskular** (klonus, hiperrefleksia, tremor), **otonom** (hipertermia, keringat, takikardi, diare), dan **status mental** (agitasi, delirium).\n- **Skrining wajib** (slide 68, 71): skrining **gangguan bipolar** (monoterapi antidepresan dapat memicu *manic switch*) dan **risiko bunuh diri**. Jangan menghentikan antidepresan mendadak (lakukan *tapering* agar tidak terjadi gejala putus obat seperti pusing, gejala mirip flu, sensasi tersengat listrik, slide 70).\n\n{{viz:cns-antidepresan}}\n\n{{kotak:0}}\n- **Soal #4** (Ny. Dorby diberi imipramin, mana efek samping yang TIDAK disebabkan imipramin): kunci **Miosis**! Imipramin (TCA) memblok reseptor muskarinik (antikolinergik) sehingga menyebabkan **midriasis**, obstipasi, serangan glaukoma, penglihatan kabur, dan retensi urin.\n- **Soal #5** (menghambat uptake serotonin dan norepinefrin = SNRI): kunci **Venlafaksin**. (Fluoksetin, paroksetin, sertralin = SSRI; trazodon = SARI).\n- **Soal #24 & #60** (golongan SSRI): #24 → **(2) Sertraline, (4) Fluoxetine** (C; clomipramine & imipramine adalah TCA); #60 → **Fluoxetine**.\n- **Soal #22, #67, #73** (krisis hipertensi bersama makanan kaya tiramin): kunci **Phenelzine** (MAOI).\n- **Soal #25** (manifestasi overdosis TCA, tipe 1234): (1) Koma, (2) Konvulsi, (3) Depresi napas benar; (4) **Bradikardi SALAH** (TCA menyebabkan **takikardi** dan aritmia ventrikel) → kunci **A (1), (2), (3)**.\n- **Soal #36, #46, #80** (pria 35 th depresi, tipe 1234): pilih obat antidepresan yaitu **Fluoxetine** dan **Imipramine** (karbamazepin, fenitoin, gabapentin adalah antikejang).\n- **Soal #12** (kegunaan lain antidepresan, tipe 1234): (1) kecemasan, (2) nyeri neuropati, (3) PMDD, (4) berhenti merokok → **semuanya benar, E (1), (2), (3), (4)**.\n- **Soal #40** (*short*, meragukan): gambar skema tidak terlampir.\n",
+ "ringkas": [
+  "**SSRI** (fluoxetine, sertraline) = lini pertama, hambat SERT; **SNRI** (venlafaxine, duloxetine) = hambat SERT + NET.",
+  "**TCA** (amitriptyline, imipramine) = blok M (antikolinergik: **midriasis**, bukan miosis!), H1, α1; overdosis → **koma, konvulsi, depresi napas, takikardi/aritmia**.",
+  "**MAOI** (phenelzine) + **tiramin** → **krisis hipertensi**; kombinasi serotonergik → **sindrom serotonin**.",
+  "**Bupropion** (NDRI) → berhenti merokok, rendah disfungsi seksual, risiko kejang; **mirtazapine** → sedasi & naik BB."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal antidepresan (13 soal!):"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Perbandingan golongan obat antidepresan (slide 61-65)",
+   "kolom": [
+    "Golongan",
+    "Contoh obat",
+    "Mekanisme kerja",
+    "Efek samping & bahaya utama"
+   ],
+   "baris": [
+    [
+     "**SSRI** (lini pertama)",
+     "**Fluoxetine**, **sertraline**, escitalopram, citalopram, paroxetine, fluvoxamine",
+     "Menghambat transporter **SERT** secara selektif (naikkan 5-HT)",
+     "Mual, diare, gangguan tidur, **disfungsi seksual**, sindrom serotonin, hiponatremia (lansia), risiko perdarahan (+ NSAID/antikoagulan). Fluoxetine t½ sangat panjang → gejala putus obat paling ringan."
+    ],
+    [
+     "**SNRI**",
+     "**Venlafaxine**, desvenlafaxine, **duloxetine**",
+     "Menghambat **SERT + NET** (naikkan 5-HT dan NE)",
+     "Mirip SSRI + berkeringat, **peningkatan tekanan darah (terutama venlafaxine)**, gejala putus obat. Duloxetine cocok untuk depresi + **nyeri kronis/neuropati**."
+    ],
+    [
+     "**TCA (Trisiklik)**",
+     "**Amitriptyline**, **imipramine**, nortriptyline, clomipramine, doxepin",
+     "Menghambat reuptake 5-HT/NE + memblok reseptor **muskarinik (M)**, **histamin H1**, dan **α1-adrenergik**",
+     "**Efek antikolinergik** (mulut kering, **midriasis**/penglihatan kabur, **serangan glaukoma**, **obstipasi/konstipasi**, **retensi urin** — BUKAN miosis!), sedasi (H1), hipotensi ortostatik (α1). **Overdosis sangat fatal**: **koma, konvulsi (kejang), depresi napas, dan takikardi/aritmia konduksi jantung** (bukan bradikardi!)."
+    ],
+    [
+     "**MAOI**",
+     "**Phenelzine**, tranylcypromine (ireversibel); moclobemide (reversibel MAO-A)",
+     "Menghambat enzim **monoamine oxidase (MAO)** → mencegah pemecahan monoamina",
+     "Hipotensi ortostatik, **krisis hipertensi bila makan makanan kaya tiramin** (keju tua, wine merah — *\"cheese effect\"*), sindrom serotonin (butuh periode *washout* saat ganti obat)."
+    ],
+    [
+     "**NaSSA**",
+     "**Mirtazapine**",
+     "Antagonis **α2** presinaps + blok 5-HT2/5-HT3",
+     "**Sedasi** dan **peningkatan nafsu makan/berat badan** (cocok untuk depresi + insomnia + BB turun)."
+    ],
+    [
+     "**NDRI**",
+     "**Bupropion**",
+     "Menghambat reuptake **NE + DA**",
+     "Disfungsi seksual rendah; membantu **penghentian merokok**; **risiko kejang** tergantung dosis (hindari pada epilepsi/gangguan makan)."
+    ],
+    [
+     "**Multimodal**",
+     "Trazodone (SARI), vilazodone (SPARI)",
+     "Modulasi reseptor/transporter 5-HT",
+     "Sedasi (trazodone sering dipakai untuk insomnia)."
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa imipramin dapat memicu serangan glaukoma sudut tertutup dan penglihatan kabur, bukan miosis?",
+   "jawab": "Karena imipramin (TCA) memblok reseptor muskarinik (efek antikolinergik) yang melebarkan pupil (midriasis) dan melumpuhkan akomodasi."
+  },
+  {
+   "tanya": "Apa trias gejala sindrom serotonin?",
+   "jawab": "Neuromuskular (klonus, hiperrefleksia, tremor), otonom (hipertermia, keringat, takikardi), dan perubahan status mental (agitasi, delirium)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Antidepresan penyebab krisis hipertensi + makanan bertiramin",
+   "belakang": "MAOI (phenelzine, tranylcypromine)"
+  },
+  {
+   "depan": "Manifestasi overdosis TCA (3 C + depresi napas)",
+   "belakang": "Koma (Coma), Konvulsi (Convulsion), Kardiotoksisitas/takikardi (Cardiotoxicity), dan depresi napas"
+  },
+  {
+   "depan": "Contoh SSRI vs SNRI",
+   "belakang": "SSRI: fluoxetine, sertraline, paroxetine, citalopram · SNRI: venlafaxine, duloxetine"
+  }
+ ],
+ "istilah": [
+  "cheese-effect"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ **Soal #40 bertipe `short` (`status_kunci: meragukan`)**: soal mengacu pada nomor-nomor pada gambar skema sinaps antidepresan yang **tidak terlampir di tabulasi asli**. Sebagai pegangan belajar: **Bupropion** menghambat NET/DAT (NDRI), **Phenelzine** menghambat MAO di intrasel presinaps, **Amitriptyline** menghambat SERT/NET (+ blok M/H1/α1), dan **Fluoxetine** menghambat SERT secara selektif.",
+  "⚠️ Detail efek samping overdosis TCA (koma, konvulsi, depresi napas, takikardi pada soal #25) dan indikasi PMDD/berhenti merokok (soal #12) melengkapi slide 62-65 dari buku teks/Katzung."
+ ],
+ "visual": [
+  {
+   "id": "cns-antidepresan",
+   "tipe": "spec",
+   "file": "content/visual/cns-antidepresan.json"
+  }
+ ]
+}

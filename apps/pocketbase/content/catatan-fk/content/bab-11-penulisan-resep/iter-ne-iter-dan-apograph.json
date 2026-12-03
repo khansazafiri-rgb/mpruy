@@ -1,0 +1,66 @@
+{
+ "id": "iter-ne-iter-dan-apograph",
+ "judul": "Pengulangan resep (ITER, N.I.), Apograph (salinan resep), dan Etiket",
+ "slides": [
+  29,
+  30,
+  31,
+  54,
+  55
+ ],
+ "soal": [
+  21,
+  26,
+  27,
+  28,
+  30,
+  39
+ ],
+ "pemicu": "Berapa kali ITER yang ditulis agar resep 1 bulan cukup untuk 3 bulan, bagaimana membatasi satu R/ agar tidak ikut diulang, dan mengapa resep fenobarbital tidak boleh diulang dengan apograph?",
+ "dariNol": "Pengaturan pengulangan resep (`ITER` / `N.I.`), pembuatan salinan resep (`apograph`), dan warna etiket memastikan kesinambungan terapi penyakit kronik sekaligus mencegah penyalahgunaan obat (slide 29–31, 54–55).",
+ "standar": "\n- **Aturan `ITER` (*Iteretur* = harap diulang, slide 54):**\n  - Pengambilan total = **1 (resep asli) + jumlah ITER**.\n  - `ITER 1x` = total **2× pengambilan** (2 bulan bila tiap R/ berisi No. XXX untuk 1 bulan).\n  - **`ITER 2x`** = total **3× pengambilan** (1 awal + 2 ulang = **3 bulan** — persis kebutuhan pasien DM/hiperkolesterolemia yang kontrol 3 bulan lagi, soal #26, #27!).\n- **Aturan `N.I.` (*Ne Iteretur* = jangan diulang, slide 54):** Bila di bagian atas resep tertulis `ITER 2x` (untuk obat kronik seperti glibenklamid & simvastatin), tetapi ada satu `R/` obat akut (mis. Na-diklofenak 10 hari) yang hanya boleh ditebus **1 kali saja**, tuliskan **`N.I.`** di samping/bawah `R/` tersebut (soal #28)!\n- **Apograph (Salinan / Copy Resep, slide 29–30):** Salinan resep yang dibuat apoteker apabila: (1) diminta pasien, (2) resep bertanda `ITER`, atau (3) obat belum diambil seluruhnya (ditandai `det.` = sudah diserahkan, `nedet.` = belum diserahkan), disahkan dengan tanda **`PCC`** (*pro copie conform*).\n  - **Larangan pengulangan dengan apograph (soal #30, #39):** Resep yang mengandung **Narkotika** atau **Psikotropika** (contoh: **Phenobarbital**) **TIDAK boleh diulang** memakai salinan resep/apograph!\n- **Etiket / Label Signatura (slide 31):** Etiket **putih** untuk obat dalam (`u.i.`), etiket **biru** untuk obat luar (`u.e.`).\n- **Pengambilan sebagian / ganda (slide 55):** `d.i.d.` (*da in dimidio* = berikan setengahnya); `da in 2plo` (*da in duplo* = berikan dua kali lipat).\n\n{{kotak:0}}\n- **Soal #26 & #27** (obat No. XXX untuk 1 bulan, kontrol **3 bulan lagi** → tulis berapa kali ITER?): **`Iter 2x`** (1 awal + 2 ulang = 3 bulan).\n- **Soal #28** (membatasi R/ kedua Na-diklofenak agar hanya diambil **1 kali saja** pada resep ber-ITER): **`NI`** (*Ne Iteretur*).\n- **Soal #30 & #39** (resep racikan mengandung **Phenobarbital 15 mg**, mengapa apograph tidak bisa dipakai mengambil ulang?): karena mengandung bahan daftar **Psikotropika**.\n- **Soal #21** (gambar resep: Spironolactone, Simvastatin, Lisinopril No. XXX, `S. 1 d.d. tabl. I`, `Iter 2x` — *status meragukan*): kunci tabulasi **B (1, 3)** (lihat catatan QC pada `@dicek` di bawah).\n{{kotak:1}}\n{{viz:rsp-iter}}\n",
+ "ringkas": [
+  "**Total pengambilan = 1 + angka ITER** → untuk **3 bulan** (dari No. XXX) tulis **`Iter 2x`**; untuk obat yang hanya diambil sekali di dalam resep ber-ITER tulis **`N.I.`**.",
+  "Resep mengandung **Narkotika** atau **Psikotropika (Phenobarbital)** tidak dapat diulang dengan apograph.",
+  "**Etiket putih** = obat dalam (`u.i.`); **Etiket biru** = obat luar (`u.e.`)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal ITER, N.I., & Apograph (6 soal):"
+  },
+  {
+   "jenis": "dicek",
+   "isi": "⚠️ **Soal #21 berstatus meragukan** (gambar [penulisan-resep-021.png](file:///Users/kons/Desktop/Farmakologi/catatan-interaktif/assets/soal/penulisan-resep-021.png) sudah diperiksa): resep tertulis No. XXX (1 bulan) + **`Iter 2x`**, sehingga secara hitungan baku obat dapat diambil selama **3 bulan** (1 awal + 2 ulang), bukan 2 bulan seperti pada pernyataan (1)! Pernyataan (3) benar (hipertensi & hiperkolesterolemia), pernyataan (2) salah (simvastatin malam, spironolactone pagi), dan pernyataan (4) salah (Lisinopril + Spironolactone memicu **hiperkalemia**, bukan hipokalemia). Karena tidak ada opsi \"(3) saja\", kunci tabulasi tercatat **B (1, 3)**."
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pada resep pasien diabetes yang diberi glibenklamid 3 bulan (Iter 2x) dan natrium diklofenak 10 hari, kita wajib menulis \"N.I.\" pada R/ natrium diklofenak?",
+   "jawab": "Karena tanda Iter 2x di bagian atas berlaku untuk seluruh R/ di bawahnya kecuali yang diberi tanda N.I. (Ne Iteretur); tanpa N.I., pasien bisa menebus NSAID berulang selama 3 bulan dan berisiko tukak lambung/nefrotoksisitas."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Berapa kali ITER yang ditulis pada resep obat No. XXX (1 bulan) agar cukup untuk 3 bulan?",
+   "belakang": "Iter 2x (1 pengambilan awal + 2 kali pengulangan = 3 bulan)"
+  }
+ ],
+ "istilah": [
+  "iter",
+  "apograph"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ QC kunci soal #21 (status meragukan): Gambar soal: Spironolactone, Simvastatin, Lisinopril masing-masing No. XXX, S 1 d.d. tabl. I, Iter 2x. Dengan iter 2x total pengambilan 3 kali (3 bulan, sesuai logika soal #26-#27), jadi pernyataan (1) \"2 bulan\" salah; kunci B (1),(3) bermasalah. Pernyataan (4) memang salah (ACE inhibitor + spironolakton menyebabkan hiperkalemia, bukan hipokalemia)."
+ ],
+ "visual": [
+  {
+   "id": "rsp-iter",
+   "tipe": "spec",
+   "file": "content/visual/rsp-iter.json"
+  }
+ ]
+}

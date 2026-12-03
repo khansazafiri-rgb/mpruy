@@ -385,6 +385,16 @@ verify_user() {
       chk "Catatan PK: tidak ada praktikum" 404 "$(acode "$a/catatan/pk/praktikum/p2")"
     else for p in akses index soal/anemia progres aset/anemia/s106c.webp; do chk "Catatan PK ditolak untuk non-FK UNAIR: $p" 403 "$(acode "$a/catatan/pk/$p")"; done; fi
   fi
+  if [ "$(code_of "$a/catatan/fk/akses")" = 401 ]; then   # Farmakologi
+    if [ "$fk" = yes ]; then
+      chk "Catatan FK: akses FK UNAIR" 200 "$(acode "$a/catatan/fk/akses")"
+      [ "$(acurl "$a/catatan/fk/index" | jget 'len(d["bab"])')" = 22 ] && chk "Catatan FK: 22 bab" 1 1 || chk "Catatan FK: 22 bab" 1 0
+      chk "Catatan FK: bab Dosis" 200 "$(acode "$a/catatan/fk/bab/dosis")"
+      chk "Catatan FK: soal Dosis" 200 "$(acode "$a/catatan/fk/soal/dosis")"
+      chk "Catatan FK: gambar soal PNG" 200 "$(acode "$a/catatan/fk/aset/soal/farmakologi-umum-011.png")"
+      chk "Catatan FK: progres" 200 "$(acode "$a/catatan/fk/progres")"
+    else for p in akses index soal/dosis progres aset/soal/farmakologi-umum-011.png; do chk "Catatan FK ditolak untuk non-FK UNAIR: $p" 403 "$(acode "$a/catatan/fk/$p")"; done; fi
+  fi
 }
 verify_admin() {
   local a="$PUBLIC_URL/api/medcoel"

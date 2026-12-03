@@ -1,0 +1,92 @@
+{
+ "istilah": [
+  {
+   "k": "obat",
+   "t": "Obat",
+   "a": "Zat atau paduan zat untuk mengobati, mencegah, mendiagnosis penyakit, atau memengaruhi fungsi tubuh.",
+   "cari": [
+    "Obat"
+   ]
+  },
+  {
+   "k": "farmakope",
+   "t": "Farmakope",
+   "a": "Buku resmi negara yang memuat standar mutu bahan obat.",
+   "cari": [
+    "Farmakope"
+   ]
+  },
+  {
+   "k": "obat-paten",
+   "t": "Obat paten",
+   "a": "Obat bernama dagang terdaftar atas nama pabrik dan dijual dalam kemasan asli pabrik.",
+   "cari": [
+    "Obat paten"
+   ]
+  },
+  {
+   "k": "bahan-baku",
+   "t": "Bahan baku obat",
+   "a": "Bahan yang memenuhi persyaratan Farmakope Indonesia atau buku resmi lain.",
+   "cari": [
+    "Bahan baku obat"
+   ]
+  },
+  {
+   "k": "otc",
+   "t": "OTC (Over The Counter)",
+   "a": "Obat yang dapat dibeli langsung tanpa resep dokter.",
+   "cari": [
+    "OTC"
+   ]
+  },
+  {
+   "k": "obat-keras",
+   "t": "Obat keras (daftar G)",
+   "a": "Obat yang hanya boleh diserahkan dengan resep dokter; bertanda lingkaran merah bergaris tepi hitam dengan huruf K.",
+   "cari": [
+    "Obat keras"
+   ]
+  },
+  {
+   "k": "owa",
+   "t": "Obat wajib apotek (OWA)",
+   "a": "Obat keras yang boleh diserahkan apoteker tanpa resep dokter dengan ketentuan tertentu.",
+   "cari": [
+    "Obat wajib apotek"
+   ]
+  },
+  {
+   "k": "psikotropika",
+   "t": "Psikotropika",
+   "a": "Zat atau obat alamiah/sintetis bukan narkotika yang bekerja selektif pada SSP dan mengubah mental serta perilaku.",
+   "cari": [
+    "Psikotropika"
+   ]
+  },
+  {
+   "k": "narkotika",
+   "t": "Narkotika (obat daftar O)",
+   "a": "Obat bius; beredar resmi hanya untuk pengobatan dan ilmu pengetahuan; resep tidak boleh diulang.",
+   "cari": [
+    "Narkotika"
+   ]
+  },
+  {
+   "k": "kedaluwarsa",
+   "t": "Tanggal kedaluwarsa",
+   "a": "Batas waktu setelah itu keamanan pemakaian obat tidak dapat dipertanggungjawabkan lagi.",
+   "cari": [
+    "Tanggal kedaluwarsa"
+   ]
+  },
+  {
+   "k": "shelf-half-life",
+   "t": "Waktu paruh simpan (shelf half-life)",
+   "a": "Waktu ketika daya kerja obat tinggal separuhnya.",
+   "cari": [
+    "Waktu paruh simpan"
+   ]
+  }
+ ]
+}

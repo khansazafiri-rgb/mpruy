@@ -1,0 +1,20 @@
+{
+ "istilah": [
+  {
+   "k": "p-drug",
+   "t": "P-drug",
+   "a": "Obat pilihan pribadi dokter untuk penyakit tertentu, dipilih berdasarkan efikasi, keamanan, kecocokan, dan biaya.",
+   "cari": [
+    "P-drug"
+   ]
+  },
+  {
+   "k": "suitability",
+   "t": "suitability",
+   "a": "Kecocokan obat untuk pasien: kontraindikasi, interaksi, dan obat penyerta.",
+   "cari": [
+    "suitability"
+   ]
+  }
+ ]
+}

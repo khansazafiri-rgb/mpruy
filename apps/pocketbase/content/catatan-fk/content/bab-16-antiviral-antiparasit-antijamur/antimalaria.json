@@ -1,0 +1,123 @@
+{
+ "id": "antimalaria",
+ "judul": "Obat antimalaria (terapi dan kemoprofilaksis — Katzung bab 52)",
+ "slides": [
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "soal": [
+  10,
+  12,
+  13,
+  14,
+  16,
+  21,
+  29,
+  37,
+  47,
+  51,
+  54
+ ],
+ "pemicu": "Mengapa malaria *P. vivax* bisa kambuh berbulan-bulan setelah sembuh bila tidak diberi primakuin, dan mengapa doksisiklin tidak boleh dipakai ibu hamil untuk pencegahan malaria?",
+ "dariNol": "Malaria disebabkan oleh protozoa *Plasmodium* (*P. falciparum* paling mematikan dan banyak resisten klorokuin; *P. vivax* & *P. ovale* punya fase tidur di hati yang disebut **hipnozoit** penyebab relaps; *P. malariae*; *P. knowlesi*). Hanya fase **eritrositik (darah)** yang menimbulkan gejala demam menggigil, sehingga semua obat terapi serangan akut harus berupa **skizontisida darah** (Katzung hal. 26-27).",
+ "standar": "\n{{viz:av-malaria}}\n\n{{img:s27c}}\n\n### Klasifikasi & Pilihan Terapi Malaria (Katzung hal. 26-46)\n{{tabel:0}}\n\n\n{{kotak:0}}\n- **Soal #47** (obat antimalaria yang dapat membunuh **hipnozoit**): **Primaquine**.\n- **Soal #14, #12, #51, #54** (*P. falciparum* resisten klorokuin): **ACT** (#14); **Artesunat + Lefu + Primaquin** (#12); **Dihydroartemisinin-piperaquine dan Primaquine** (#51, #54).\n- **Soal #13** (penanganan *P. vivax*): **Chloroquin + Primaquin**.\n- **Soal #10 & #37** (kemoprofilaksis ke Flores / regimen **dosis per hari**): **Doxycycline, 2 hari sebelum dan 4 minggu sesudah** (#10; atovaquone/proguanil tunggal tidak lengkap, klorokuin resisten) dan **Doxycycline dengan regimen dosis per hari** (#37; mefloquine & klorokuin itu *mingguan*, artemisinin tidak untuk profilaksis!).\n- **Soal #29** (kemoprofilaksis ke Flores, tipe 1234): (1) Atovaquone-proguanil 1 hr sblm & 1 mgg ssdh (benar), (2) Mefloquine 1 mgg sblm & 4 mgg ssdh (benar), (3) Primaquine 1 hr sblm & 1 mgg ssdh (benar), (4) Doxycycline 1 hr sblm & **1 minggu** ssdh (**SALAH**, harusnya **4 minggu** sesudah!) → kunci **A (1), (2), (3)**.\n- **Soal #16 & #21** (ibu hamil): kemoprofilaksis (#16, *short*) = Klorokuin/Meflokuin; terapi *P. falciparum* hamil (#21, `meragukan`, menurut kunci soal) = **Quinine + Clindamycin** (hindari doksisiklin!).\n",
+ "ringkas": [
+  "**Primaquine** = satu-satunya pembasmi **hipnozoit** (*P. vivax/ovale*); KI pada hamil & defisiensi G6PD.",
+  "***P. falciparum* resisten klorokuin** = **ACT** (**DHP + Primakuin**); pada **ibu hamil** = **Quinine + Clindamycin** (hindari doksisiklin).",
+  "**Kemoprofilaksis resisten klorokuin**: **Doxycycline** (harian, 2 hari sblm – **4 minggu** ssdh), **Mefloquine** (mingguan, 1 mgg sblm – 4 mgg ssdh), **Atovaquone-Proguanil** (harian, 1 hr sblm – 1 mgg ssdh)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Bagian antimalaria mencakup 11 soal!"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Terapi dan kemoprofilaksis malaria (Katzung bab 52 & panduan klinis)",
+   "kolom": [
+    "Situasi Klinis",
+    "Regimen Pilihan",
+    "Penjelasan & Catatan Penting"
+   ],
+   "baris": [
+    [
+     "**Malaria *P. falciparum* (resisten klorokuin)**",
+     "**ACT (*Artemisinin-based Combination Therapy*)**: **Dihydroartemisinin-piperaquine (DHP) + Primaquine** (standar Indonesia, soal #51, #54) atau **Artesunat + Amodiakuin/Lumefantrin + Primaquine** (#12)",
+     "Artemisinin membunuh skizon darah sangat cepat; obat pasangan mencegah resistensi; **primakuin** (dosis tunggal) sebagai gametosida memutus penularan."
+    ],
+    [
+     "**Malaria *P. vivax* (dan *P. ovale*)**",
+     "**Chloroquine + Primaquine** (atau ACT + Primaquine di daerah resisten klorokuin)",
+     "Klorokuin membunuh fase darah; **Primaquine (14 hari)** wajib untuk membunuh **hipnozoit di hati** agar tidak relaps! **KI primakuin**: kehamilan dan defisiensi G6PD (hemolisis berat)."
+    ],
+    [
+     "**Malaria *P. falciparum* pada IBU HAMIL**",
+     "**Quinine + Clindamycin** (terutama trimester 1; soal #21)",
+     "**Hindari doksisiklin** (merusak gigi/tulang janin) dan **primakuin** (risiko hemolisis janin G6PD)."
+    ],
+    [
+     "**Kemoprofilaksis daerah resisten klorokuin (mis. Flores)**",
+     "**Doxycycline** (dosis **harian**: 1-2 hari sebelum s.d. **4 minggu sesudah**), **Atovaquone-Proguanil** (harian: 1 hari sebelum s.d. **1 minggu sesudah**), **Mefloquine** (mingguan: **1 minggu sebelum s.d. 4 minggu sesudah**), atau **Primaquine** (harian: 1 hari sebelum s.d. 1 minggu sesudah)",
+     "**Chloroquine** hanya untuk daerah sensitif klorokuin. Perhatikan lama minum sesudah pulang: **Doxycycline & Mefloquine = 4 minggu**; **Atovaquone-Proguanil & Primaquine = 1 minggu**!"
+    ],
+    [
+     "**Kemoprofilaksis malaria IBU HAMIL**",
+     "**Klorokuin** (daerah sensitif) atau **Meflokuin** (daerah resisten)",
+     "**Hindari Doksisiklin dan Primakuin** pada kehamilan!"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pernyataan \"Doxycycline 1 hari sebelum dan 1 minggu setelah dari daerah endemis\" salah pada soal #29?",
+   "jawab": "Karena doxycycline adalah skizontisida darah yang harus dilanjutkan sampai **4 minggu** setelah meninggalkan daerah endemis (bukan 1 minggu)."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Obat pembasmi hipnozoit P. vivax & P. ovale",
+   "belakang": "Primaquine (KI kehamilan & defisiensi G6PD)"
+  },
+  {
+   "depan": "Kemoprofilaksis malaria dosis harian untuk daerah resisten klorokuin",
+   "belakang": "Doxycycline (2 hari sebelum sampai 4 minggu sesudah) atau Atovaquone-Proguanil (1 hari sebelum sampai 1 minggu sesudah)"
+  }
+ ],
+ "istilah": [
+  "hipnozoit"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ **Tidak ada slide dosen untuk antimalaria**; seluruh materi bagian ini bersumber dari **buku Katzung 14e bab 52 (PDF hal. 26-46)** serta pedoman malaria Kemenkes RI (untuk regimen DHP + primakuin).",
+  "⚠️ **Soal #21 berstatus `meragukan`** (ibu hamil 24 minggu *P. falciparum* dari Maluku → kunci **Quinine + Clindamycin**; menurut pedoman WHO/Katzung, Quinine + Clindamycin adalah pilihan utama trimester 1 dan alternatif aman trimester 2-3, sementara ACT juga mulai dipakai pada trimester 2-3). **Soal #16 bertipe `short`** (kemoprofilaksis ibu hamil → Klorokuin/Meflokuin)."
+ ],
+ "visual": [
+  {
+   "id": "av-malaria",
+   "tipe": "spec",
+   "file": "content/visual/av-malaria.json"
+  }
+ ]
+}

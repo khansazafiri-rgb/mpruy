@@ -17,16 +17,17 @@ const SECTIONS = [
 
 export default function Cari() {
   const S = useSubject();
-  const other = SUBJECT_LIST.find((x) => x.mk !== S.mk);
   const [sp, setSp] = useSearchParams();
   const urlQ = sp.get('q') || '';
   const semua = sp.get('lingkup') === 'semua';
   const [q, setQ] = useState(urlQ);
-  const mine = useApi(`catatan/${S.mk}/cari-indeks`);
-  const theirs = useApi(semua ? `catatan/${other.mk}/cari-indeks` : null);
-  const loading = mine.loading || (semua && theirs.loading);
-  const error = mine.error || (semua ? theirs.error : null);
-  const reload = () => { mine.reload(); if (semua) theirs.reload(); };
+  // satu pemanggilan per mata kuliah (jumlah tetap); yang tidak diperlukan diberi path null supaya tidak diambil
+  const want = (mk) => (semua || S.mk === mk ? `catatan/${mk}/cari-indeks` : null);
+  const idx = { pa: useApi(want('pa')), pk: useApi(want('pk')), fk: useApi(want('fk')) };
+  const active = SUBJECT_LIST.filter((x) => semua || x.mk === S.mk);
+  const loading = active.some((x) => idx[x.mk].loading);
+  const error = active.map((x) => idx[x.mk].error).find(Boolean) || null;
+  const reload = () => active.forEach((x) => idx[x.mk].reload());
   const setParams = (next) => setSp(next, { replace: true });
   const params = (extra = {}) => ({ ...(q ? { q } : {}), ...(semua ? { lingkup: 'semua' } : {}), ...extra });
   useEffect(() => { setQ(urlQ); }, [urlQ]);
@@ -35,16 +36,17 @@ export default function Cari() {
     return () => clearTimeout(t);
   }, [q, urlQ, semua, setSp]);
   const res = useMemo(() => {
-    const own = search(mine.data, q, { limit: 8, base: S.base });
+    const own = search(idx[S.mk].data, q, { limit: 8, base: S.base });
     if (!semua) return own;
-    const oth = search(theirs.data, q, { limit: 8, base: other.base });
     const out = { total: 0 };
     SECTIONS.forEach(([k]) => {
-      out[k] = [...own[k].map((r) => ({ ...r, mk: S })), ...oth[k].map((r) => ({ ...r, mk: other }))].sort((x, y) => y.score - x.score).slice(0, 12);
+      out[k] = SUBJECT_LIST.flatMap((x) => (x.mk === S.mk ? own : search(idx[x.mk].data, q, { limit: 8, base: x.base }))[k].map((r) => ({ ...r, mk: x })))
+        .sort((p, r) => r.score - p.score).slice(0, 12);
       out.total += out[k].length;
     });
     return out;
-  }, [mine.data, theirs.data, q, semua, S, other]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [idx.pa.data, idx.pk.data, idx.fk.data, q, semua, S]);
   const searching = q.trim().length > 0;
   return (
     <div className="pa-cari">

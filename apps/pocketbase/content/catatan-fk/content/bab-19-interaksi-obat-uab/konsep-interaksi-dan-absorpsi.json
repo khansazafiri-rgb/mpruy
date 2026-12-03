@@ -1,0 +1,67 @@
+{
+ "id": "konsep-interaksi-dan-absorpsi",
+ "judul": "Konsep interaksi obat, interaksi farmasetikal, dan interaksi absorpsi (kelasi & motilitas)",
+ "slides": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  56,
+  59,
+  60
+ ],
+ "soal": [
+  10,
+  15,
+  18
+ ],
+ "pemicu": "Apa bedanya interaksi obat dengan efek samping obat, dan mengapa segelas susu atau suplemen kalsium bisa menggagalkan pengobatan infeksi saluran kemih?",
+ "dariNol": "**Interaksi obat** terjadi ketika efek, paparan, atau respons suatu obat diubah oleh obat lain, makanan/minuman, herbal (mis. *St. John's wort*), alkohol, kondisi penyakit, atau hasil laboratorium (slide 3-4). Interaksi bisa menguntungkan maupun merugikan—berbeda dengan **ESO/ADR**, yaitu respons merugikan yang tak diinginkan pada dosis normal (interaksi dapat *memicu* ESO, tetapi keduanya bukan istilah yang sama).",
+ "standar": "\n### Tiga kelompok mekanisme interaksi (slide 5-7, 56, Katzung hal. 59)\n1. **Interaksi Farmasetikal** (*in vitro* / di luar tubuh): inkompatibilitas fisik atau kimia saat dua obat atau obat + pelarut dicampur dalam spuit/kantong infus (mis. pengendapan atau perubahan warna; soal #18).\n2. **Interaksi Farmakokinetik (PK — ADME)**: satu zat mengubah kadar obat lain (AUC, Cmax, Tmax) melalui:\n   - **Absorpsi (A)**: kelasi, adsorpsi, perubahan pH lambung, motilitas/pengosongan lambung, transporter P-gp.\n   - **Distribusi (D)**: pergeseran ikatan protein plasma (efeknya umumnya sementara).\n   - **Metabolisme (M)**: **inhibisi enzim CYP450** (kadar naik → toksisitas) atau **induksi CYP450** (kadar turun → gagal terapi).\n   - **Ekskresi (E)**: perubahan sekresi tubulus atau pH urin.\n3. **Interaksi Farmakodinamik (PD)**: mengubah efek di target/organ tanpa harus mengubah kadar darah → **aditif** (1+1=2), **sinergis** (1+1>2, mis. sedatif + alkohol), atau **antagonis** (berlawanan, mis. nalokson + opioid).\n\n### Interaksi Absorpsi: Kelasi Kation Divalen & Motilitas Lambung (slide 8-14, Katzung hal. 60)\n- **Kelasi (Tetrasiklin & Fluorokuinolon + Kalsium/Antasida/Susu)**: ion logam divalen/multivalen (**Ca²⁺, Mg²⁺, Al³⁺, Fe²⁺**) dari susu, yogurt, antasida, atau **suplemen kalsium** membentuk kompleks kelat tak larut bersama **tetrasiklin** (kadar turun ~50%, doksisiklin ~20%) maupun **fluorokuinolon (ciprofloxacin, levofloxacin, ofloxacin — AUC turun 30-36%)** sehingga absorpsi antibiotik anjlok dan infeksi gagal sembuh (slide 8-13). **Solusi**: beri jeda **1-3 jam** antara antibiotik dengan susu/antasida/suplemen mineral.\n- **Pengosongan lambung (Metoklopramid + Aspirin, soal #10)**: **metoklopramid** mempercepat pengosongan lambung menuju usus halus sehingga **mempercepat onset (kecepatan) absorpsi aspirin** (Tmax lebih cepat), tetapi **tidak** menaikkan bioavailabilitas total aspirin!\n\n{{viz:iu-pasangan}}\n\n{{kotak:0}}\n- **Soal #15** (wanita menopause rutin minum **suplemen kalsium**, lalu diberi **Levofloxacin** oral & parasetamol untuk pielonefritis): interaksi yang terjadi adalah **Kalsium mengganggu absorpsi Levofloxacin** (kelasi Ca²⁺ dengan fluorokuinolon; parasetamol tidak berinteraksi dengan kalsium/levofloxacin).\n- **Soal #10** (pasien menerima Metoclopramide, Tetrasiklin, Antasid, dan Aspirin, tipe 1234): **(1) Antasid menghambat absorpsi Tetrasiklin** (benar — kelasi), **(2) Metoclopramide mempercepat onset absorpsi aspirin** (benar — mempercepat pengosongan lambung), **(3) Aspirin dapat merusak mukosa gaster** (benar); (4) menaikkan bioavailabilitas aspirin salah → kunci **A (1), (2), (3)**.\n- **Soal #18** (contoh interaksi **farmasetikal**): kunci **Phenytoin dan NaCl 0,9%**.\n",
+ "ringkas": [
+  "**Interaksi PK (ADME)** mengubah kadar obat; **interaksi PD** mengubah efek (aditif, sinergis, antagonis); **farmasetikal** terjadi di luar tubuh.",
+  "**Kalsium/susu/antasida** mengkelasi **tetrasiklin & fluorokuinolon (ciprofloxacin, levofloxacin)** → absorpsi turun → pisahkan 1-3 jam.",
+  "**Metoklopramid** mempercepat pengosongan lambung → mempercepat **onset absorpsi aspirin** (bukan menaikkan bioavailabilitas total)."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal bagian ini:"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa pasien pielonefritis yang rutin minum suplemen kalsium harus memisahkan jadwal minum levofloxacinnya?",
+   "jawab": "Karena ion kalsium (Ca²⁺) mengkelasi levofloxacin di saluran cerna membentuk kompleks tak larut sehingga absorpsi levofloxacin menurun dan terapi berisiko gagal."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Interaksi suplemen kalsium + Levofloxacin",
+   "belakang": "Kalsium mengganggu absorpsi Levofloxacin (kelasi kation divalen — beri jeda 1-3 jam)"
+  }
+ ],
+ "istilah": [],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ Pada **soal #18** (contoh interaksi farmasetikal → kunci **Phenytoin dan NaCl 0,9%**), perlu dicatat bahwa secara praktik farmasi klinis fenitoin IV justru *harus* diencerkan dengan NaCl 0,9% (karena mengendap cepat di D5W/dekstrosa, walau tetap rawan mengendap bila konsentrasi terlalu tinggi atau disimpan lama). Kunci memilih A karena merupakan satu-satunya pasangan obat + cairan infus (interaksi *in vitro*), sedangkan opsi B-E semuanya interaksi *in vivo* (PK/PD)."
+ ],
+ "visual": [
+  {
+   "id": "iu-pasangan",
+   "tipe": "spec",
+   "file": "content/visual/iu-pasangan.json"
+  }
+ ]
+}

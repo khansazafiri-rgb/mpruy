@@ -12,9 +12,18 @@ export const SUBJECTS = {
     blurb: 'Bab bergambar, skema interaktif, latihan soal, dan flashcard.', storeKey: 'medcoel.pk.progres',
   },
 };
+SUBJECTS.fk = {
+  mk: 'fk', slug: 'farmakologi', nama: 'Farmakologi', art: 'farmakologi', emphasis: 'relatif', praktikum: false, ujian: true,
+  blurb: 'Bab bergambar, skema interaktif, kalkulator dosis, dan latihan soal UAB dan UTB.', storeKey: 'medcoel.fk.progres',
+};
+/** Urutan dan judul kelompok ujian (Farmakologi): UAB = ujian berikutnya, UTB = sudah diujikan. */
+export const UJIAN = [
+  { id: 'UAB', judul: 'UAB · ujian berikutnya' },
+  { id: 'UTB', judul: 'UTB · sudah diujikan' },
+];
 for (const s of Object.values(SUBJECTS)) s.base = `${HUB}/${s.slug}`;
 
-export const SUBJECT_LIST = [SUBJECTS.pa, SUBJECTS.pk];
+export const SUBJECT_LIST = [SUBJECTS.pa, SUBJECTS.pk, SUBJECTS.fk];
 export const subjectBySlug = (slug) => SUBJECT_LIST.find((s) => s.slug === slug) || null;
 
 /** Alamat lama (sebelum ada dua mata kuliah) = Patologi Anatomi. */

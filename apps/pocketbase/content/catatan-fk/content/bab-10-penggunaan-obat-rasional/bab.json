@@ -1,0 +1,23 @@
+{
+ "id": "penggunaan-obat-rasional",
+ "no": 10,
+ "judul": "Penggunaan Obat Rasional (POR)",
+ "judulId": "Konsep P-drug & P-treatment, 6 langkah peresepan rasional WHO, skoring ESCS, lima kriteria POR, dan analisis ketidaktepatan pengobatan",
+ "sumberPpt": "pdf-per-bab/10-penggunaan-obat-rasional.pdf",
+ "kolomSoal": "J. PENGGUNAAN OBAT RASIONAL",
+ "pembuka": {
+  "pertanyaan": "Seorang wanita dengan kandidiasis vulvovaginalis diresepkan tablet ketokonazol 200 mg 2× sehari selama 14 hari. Kriteria Penggunaan Obat Rasional (POR) mana yang dilanggar pada peresepan tersebut?",
+  "jawabanDiBagian": "kriteria-penggunaan-obat-rasional"
+ },
+ "urutan": [
+  "konsep-pdrug-dan-6-langkah-who",
+  "kriteria-penggunaan-obat-rasional"
+ ],
+ "slideTotal": 25,
+ "slideDilewati": {
+  "1": "judul",
+  "25": "penutup"
+ },
+ "peta": null,
+ "ppt": "pdf-per-bab/10-penggunaan-obat-rasional.pdf"
+}

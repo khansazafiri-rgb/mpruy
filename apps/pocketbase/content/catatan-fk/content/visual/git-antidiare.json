@@ -1,0 +1,48 @@
+{
+ "id": "git-antidiare",
+ "jenis": "banding",
+ "judul": "Antidiare: menyerap racun atau menekan motilitas?",
+ "caption": "Pilih menurut situasi: keracunan → arang aktif; diare umum → adsorben; loperamid = opioid yang tidak tembus otak.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "kaolin",
+  "loperamid"
+ ],
+ "baris": [
+  "Cara kerja",
+  "Contoh",
+  "Catatan"
+ ],
+ "panel": [
+  {
+   "judul": "Adsorben",
+   "nada": "good",
+   "nilai": [
+    "Menyerap toksin, bakteri, gas",
+    "Kaolin-pektin, atapulgit, bismut subsalisilat",
+    "Aluminium hidroksida = antasida (konstipasi), bukan adsorben"
+   ]
+  },
+  {
+   "judul": "Arang aktif (norit)",
+   "nada": "warn",
+   "nilai": [
+    "Mengikat racun/obat",
+    "Activated charcoal",
+    "Pilihan gawat pada keracunan obat"
+   ]
+  },
+  {
+   "judul": "Antimotilitas",
+   "nada": "info",
+   "nilai": [
+    "Agonis opioid di usus",
+    "Loperamid, difenoksilat",
+    "Loperamid: ileus paralitik, tidak tembus sawar darah otak"
+   ]
+  }
+ ]
+}

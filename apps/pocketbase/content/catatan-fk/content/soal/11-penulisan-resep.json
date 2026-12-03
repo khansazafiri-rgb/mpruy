@@ -1,0 +1,1435 @@
+{
+ "bab": "penulisan-resep",
+ "ujian": "UTB",
+ "judul": "Penulisan Resep",
+ "jumlah": 43,
+ "soal": [
+  {
+   "id": "penulisan-resep-001",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 1,
+   "kodeSkimming": "K1",
+   "tipe": "mcq",
+   "subtopik": "struktur-resep-dan-pedoman",
+   "stem": "Tanggal kadaluarsa obat merupakan waktu yang menunjukkan bahwa pada saat itu:",
+   "opsi": {
+    "A": "Kadar obat tinggal 90%",
+    "B": "Daya kerja obat tinggal 50%",
+    "C": "Efek obat sudah tidak dapat dipertanggungjawabkan",
+    "D": "Merupakan waktu paruh obat diperdagangkan",
+    "E": "Obat sudah rusak sama sekali"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): perlu dicek ke slide",
+   "pembahasan": {
+    "benar": "Jawaban: Kadar obat tinggal 90%",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#struktur-resep-dan-pedoman",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "cek-slide",
+    "catatan": "Soal kembar dari bab Perihal Obat (#3): slide Perihal Obat hal 39 hanya menyebut keamanan pemakaian tidak dapat dipertanggungjawabkan; angka 90% tidak ada di slide.",
+    "usulan": "Perlu dicek ke dosen",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Soal kembar dari bab Perihal Obat (#3): slide Perihal Obat hal 39 hanya menyebut keamanan pemakaian tidak dapat dipertanggungjawabkan; angka 90% tidak ada di slide. Usulan kunci: Perlu dicek ke dosen."
+  },
+  {
+   "id": "penulisan-resep-002",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 2,
+   "kodeSkimming": "K2",
+   "tipe": "mcq",
+   "subtopik": "struktur-resep-dan-pedoman",
+   "stem": "Pedoman penulisan resep memenuhi kriteria di bawah ini, KECUALI:",
+   "opsi": {
+    "A": "Nama obat dimulai dengan huruf besar",
+    "B": "Tanda tangan harus dibubuhkan untuk obat suntik",
+    "C": "Nama obat tidak boleh menggunakan simbol kimia",
+    "D": "Di antara 2 R/ harus ada tanda pemisah",
+    "E": "Tulisan harus menggunakan tinta"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Tanda tangan harus dibubuhkan untuk obat suntik",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#struktur-resep-dan-pedoman",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Slide hal 17 dan 46 memperlihatkan resep obat suntik narkotika (morfin) memakai tanda tangan dokter, sedangkan obat lain cukup paraf; pernyataan \"tanda tangan untuk obat suntik\" benar hanya untuk narkotika, sehingga kunci B menjadikannya pengecualian secara longgar.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Slide hal 17 dan 46 memperlihatkan resep obat suntik narkotika (morfin) memakai tanda tangan dokter, sedangkan obat lain cukup paraf; pernyataan \"tanda tangan untuk obat suntik\" benar hanya untuk narkotika, sehingga kunci B menjadikannya pengecualian secara longgar."
+  },
+  {
+   "id": "penulisan-resep-003",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 3,
+   "kodeSkimming": "K3",
+   "tipe": "mcq",
+   "subtopik": "struktur-resep-dan-pedoman",
+   "stem": "Pedoman penulisan resep memenuhi kriteria ini, KECUALI:",
+   "opsi": {
+    "A": "Tulisan harus menggunakan tinta",
+    "B": "Nama obat dimulai dengan huruf besar",
+    "C": "Nama obat tidak boleh menggunakan rumus kimia",
+    "D": "Tanda tangan harus dibubuhkan untuk obat suntik",
+    "E": "Di antara 2 R/ harus ada tanda pemisah"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Tanda tangan harus dibubuhkan untuk obat suntik",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#struktur-resep-dan-pedoman",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Sama dengan #2: tanda tangan (bukan paraf) hanya untuk resep narkotika suntik pada slide.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Sama dengan #2: tanda tangan (bukan paraf) hanya untuk resep narkotika suntik pada slide."
+  },
+  {
+   "id": "penulisan-resep-004",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 4,
+   "kodeSkimming": "K4",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Nava (20 tahun) datang ke dokter dengan keluhan gatal disertai kulit kemerahan di lengan atas kanan yang muncul berulang. Setelah dilakukan pemeriksaan didiagnosis Dermatitis alergika. Dokter memberikan terapi obat Kortikosteroid dengan pengaturan dosis secara tapering off. Bagaimanakah singkatan latin yang dituliskan pada signa dalam resep tersebut?",
+   "opsi": {
+    "A": "u.v.",
+    "B": "u.i.",
+    "C": "u.e.",
+    "D": "u.p.",
+    "E": "u.c."
+   },
+   "kunci": "E",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan slide penulisan-resep hal 37 (u.c. = usus cognitus) dan hal 27 (u.c., u.n. untuk instruksi kompleks)",
+   "pembahasan": {
+    "benar": "Jawaban: u.c.",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-005",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 5,
+   "kodeSkimming": "K5",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Nava (20 tahun) datang ke dokter dengan keluhan sulit tidur sejak 2 minggu yang lalu. Setelah dilakukan pemeriksaan dokter mendiagnosis insomnia dan memberikan resep terapi diazepam 2 mg 1 kali sehari kalau perlu. Bagaimanakah singkatan latin yang tertulis pada signa dalam resep?",
+   "opsi": {
+    "A": "p.r.n. tabl.1 a.c.",
+    "B": "s.n.s. tabl.1 a.c.",
+    "C": "s.o.s. tabl.1 a.c.",
+    "D": "p.r.n. tabl.1 a.n.",
+    "E": "s.n.s. tabl.1 p.c."
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: p.r.n. tabl.1 a.n.",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-006",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 6,
+   "kodeSkimming": "K6",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Diazepam 2 mg sehari kalau perlu untuk obat insomnia:",
+   "opsi": {
+    "A": "p.r.n. tabl. I a.n.",
+    "B": "s.n.s. tabl. I a.c.",
+    "C": "s.n.s. tabl. I p.c.",
+    "D": "s.o.s. tabl. I a.c.",
+    "E": "p.r.n. tabl. I a.c."
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: p.r.n. tabl. I a.n.",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-007",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 7,
+   "kodeSkimming": "K7",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Nava (20 tahun) datang ke dokter dengan keluhan sulit tidur sejak 2 minggu yang lalu. Setelah dilakukan pemeriksaan dokter mendiagnosis insomnia dan memberikan terapi Diazepam 2 mg 1 kali sehari kalau perlu. Bagaimanakah singkatan latin yang tertulis pada signa dalam resep?",
+   "opsi": {
+    "A": "p.r.n. tabl.1 a.n.",
+    "B": "s.n.s. tabl.1 a.c.",
+    "C": "p.r.n. tabl.1 a.c.",
+    "D": "s.n.s. tabl.1 p.c.",
+    "E": "s.o.s. tabl.1 a.c."
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: p.r.n. tabl.1 a.n.",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-008",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 8,
+   "kodeSkimming": "K8",
+   "tipe": "1234",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Singkatan latin yang mempunyai arti secukupnya: (1) ad lib. (2) div.in p.eq (3) q.s. (4) rec.par.",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-009",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 9,
+   "kodeSkimming": "K9",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Singkatan latin pada signatura dapat diganti dengan:",
+   "opsi": {
+    "A": "u.i",
+    "B": "o.n",
+    "C": "u.c",
+    "D": "m.n",
+    "E": "a.n"
+   },
+   "kunci": "C",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan slide penulisan-resep hal 37 (u.c. = usus cognitus) dan hal 27 (u.c., u.n. untuk instruksi kompleks)",
+   "pembahasan": {
+    "benar": "Jawaban: u.c",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-010",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 10,
+   "kodeSkimming": "K10",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Singkatan latin pada signature dapat diganti dengan:",
+   "opsi": {
+    "A": "a.n",
+    "B": "o.n",
+    "C": "m.n",
+    "D": "u.c",
+    "E": "u.i"
+   },
+   "kunci": "D",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan slide penulisan-resep hal 37 (u.c. = usus cognitus) dan hal 27 (u.c., u.n. untuk instruksi kompleks)",
+   "pembahasan": {
+    "benar": "Jawaban: u.c",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-011",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 11,
+   "kodeSkimming": "K11",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Latin abbreviation on signatura can be replaced with:",
+   "opsi": {
+    "A": "a.u.i",
+    "B": "o.n",
+    "C": "m.n",
+    "D": "a.n",
+    "E": "u.c"
+   },
+   "kunci": "E",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan slide penulisan-resep hal 37 (u.c. = usus cognitus) dan hal 27 (u.c., u.n. untuk instruksi kompleks)",
+   "pembahasan": {
+    "benar": "Jawaban: u.c",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-012",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 12,
+   "kodeSkimming": "K12",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Singkatan latin yang menunjukkan bentuk sediaan:",
+   "opsi": {
+    "A": "empl.",
+    "B": "a.u.e",
+    "C": "vesp",
+    "D": "Fol",
+    "E": "f.l.a"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: empl.",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-013",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 13,
+   "kodeSkimming": "K13",
+   "tipe": "mcq",
+   "subtopik": "struktur-resep-dan-pedoman",
+   "stem": "Pada resep, paraf dokter ditulis pada bagian resep yang disebut:",
+   "opsi": {
+    "A": "Signatura",
+    "B": "Recipe",
+    "C": "Prescriptio",
+    "D": "Subscriptio",
+    "E": "Inscriptio"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Subscriptio",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#struktur-resep-dan-pedoman",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-014",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 14,
+   "kodeSkimming": "K14",
+   "tipe": "mcq",
+   "subtopik": "struktur-resep-dan-pedoman",
+   "stem": "Pada resep tersebut, cara dan waktu pemberian obat ditulis pada bagian resep yang disebut:",
+   "opsi": {
+    "A": "Inscriptio",
+    "B": "Prescriptio",
+    "C": "Recipe",
+    "D": "Subscriptio",
+    "E": "Signatura"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Signatura",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#struktur-resep-dan-pedoman",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-015",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 15,
+   "kodeSkimming": "K15",
+   "tipe": "mcq",
+   "subtopik": "struktur-resep-dan-pedoman",
+   "stem": "Perhatikan resep! Pada resep tersebut, cara dan waktu pemberian obat ditulis pada bagian resep yang disebut:",
+   "opsi": {
+    "A": "Inscriptio",
+    "B": "Prescriptio",
+    "C": "Recipe",
+    "D": "Signatura",
+    "E": "Subscriptio"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Signatura",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#struktur-resep-dan-pedoman",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-016",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 16,
+   "kodeSkimming": "K16",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Seorang dokter akan menuliskan resep untuk kepentingan pribadi, apakah singkatan latin yang sesuai dituliskan pada Pro dalam resep tersebut?",
+   "opsi": {
+    "A": "D.c.t",
+    "B": "P.r.n.",
+    "C": "S.n.s.",
+    "D": "S.o.s.",
+    "E": "a.u.p."
+   },
+   "kunci": "E",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan slide penulisan-resep hal 34 (a.u.p. = ad usum proprium)",
+   "pembahasan": {
+    "benar": "Jawaban: a.u.p.",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-017",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 17,
+   "kodeSkimming": "K17",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Dokter akan menuliskan resep obat untuk keperluan di kliniknya sebagai berikut. Apakah singkatan latin yang sesuai dituliskan pada Pro dalam resep di atas?",
+   "opsi": {
+    "A": "p.r.n",
+    "B": "s.o.s",
+    "C": "s.n.s",
+    "D": "a.u.p",
+    "E": "d.c.form"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: a.u.p",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 3,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Slide hal 34 mendefinisikan a.u.p. = ad usum proprium (untuk dipakai sendiri oleh dokter); resep untuk keperluan klinik tidak dijelaskan, tetapi kunci tetap a.u.p. (konsisten dengan #16, #33, #37).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Slide hal 34 mendefinisikan a.u.p. = ad usum proprium (untuk dipakai sendiri oleh dokter); resep untuk keperluan klinik tidak dijelaskan, tetapi kunci tetap a.u.p. (konsisten dengan #16, #33, #37)."
+  },
+  {
+   "id": "penulisan-resep-018",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 18,
+   "kodeSkimming": "K18",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Dokter akan menuliskan resep obat untuk keperluan di Kliniknya sebagai berikut: Apakah singkatan latin yang sesuai dituliskan pada Signa dalam resep di atas?",
+   "opsi": {
+    "A": "a.u.p.",
+    "B": "d.c.form",
+    "C": "s.n.s.",
+    "D": "a.u.i.",
+    "E": "a.u.e."
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: a.u.p.",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 3,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Lihat #17 (a.u.p. = ad usum proprium).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Lihat #17 (a.u.p. = ad usum proprium)."
+  },
+  {
+   "id": "penulisan-resep-020",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 20,
+   "kodeSkimming": "K20",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Singkatan latin pada signa dapat diganti dengan:",
+   "opsi": {
+    "A": "u.i",
+    "B": "o.n",
+    "C": "u.c",
+    "D": "m.n",
+    "E": "a.n"
+   },
+   "kunci": "C",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan slide penulisan-resep hal 37 (u.c. = usus cognitus) dan hal 27 (u.c., u.n. untuk instruksi kompleks)",
+   "pembahasan": {
+    "benar": "Jawaban: u.c",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-021",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 21,
+   "kodeSkimming": "K21",
+   "tipe": "1234",
+   "subtopik": "iter-ne-iter-dan-apograph",
+   "stem": "Pasien menerima resep sebagai berikut: [GAMBAR: Resep] Pernyataan yang benar adalah: (1) Dapat digunakan untuk mengambil obat selama 2 bulan (2) Spironolactone dan Simvastatin diminum bersamaan (3) Indikasinya hipertensi dan hiperkolesterolemia (4) Lisinopril dan Spironolactone tidak boleh diberikan bersamaan karena dapat menginduksi hipokalemia",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#iter-ne-iter-dan-apograph",
+   "freq": 1,
+   "idDuplikat": [],
+   "gambar": "assets/soal/penulisan-resep-021.png",
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Gambar soal: Spironolactone, Simvastatin, Lisinopril masing-masing No. XXX, S 1 d.d. tabl. I, Iter 2x. Dengan iter 2x total pengambilan 3 kali (3 bulan, sesuai logika soal #26-#27), jadi pernyataan (1) \"2 bulan\" salah; kunci B (1),(3) bermasalah. Pernyataan (4) memang salah (ACE inhibitor + spironolakton menyebabkan hiperkalemia, bukan hipokalemia).",
+    "usulan": "(3) saja / Perlu dicek ke dosen",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Gambar soal: Spironolactone, Simvastatin, Lisinopril masing-masing No. XXX, S 1 d.d. tabl. I, Iter 2x. Dengan iter 2x total pengambilan 3 kali (3 bulan, sesuai logika soal #26-#27), jadi pernyataan (1) \"2 bulan\" salah; kunci B (1),(3) bermasalah. Pernyataan (4) memang salah (ACE inhibitor + spironolakton menyebabkan hiperkalemia, bukan hipokalemia). Usulan kunci: (3) saja / Perlu dicek ke dosen."
+  },
+  {
+   "id": "penulisan-resep-022",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 22,
+   "kodeSkimming": "K22",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Nava (50 tahun) datang ke puskesmas untuk kontrol rutin, pasien terdiagnosis kencing manis, hiperkolesterol dan saat ini sedang mengalami artritis. Pasien rutin mendapatkan glibenklamide, simvastatine untuk pemakaian 1 bulan, dan saat ini akan diterapi natrium diklofenak untuk pemakaian 10 hari. Pasien diminta untuk kontrol ulang 3 bulan lagi. Bagaimanakah penulisan aturan pemakaian Simvastatin yang tepat pada signa dalam resep?",
+   "opsi": {
+    "A": "1 d.d. tabl. I h.s.",
+    "B": "1 d.d. Tabl. I a.c.",
+    "C": "1 d.d. Tabl. I h.s.",
+    "D": "1 d.d. Tabl. I d.c.",
+    "E": "1 d.d. tabl. I d.c."
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: 1 d.d. tabl. I h.s.",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-023",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 23,
+   "kodeSkimming": "K23",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Simvastatin 10 mg 1× sehari:",
+   "opsi": {
+    "A": "S 1.d.d. tabl.I d.c.",
+    "B": "S 1.d.d. tabl.I a.c.",
+    "C": "S 1.d.d. tabl.I p.c.",
+    "D": "S 1.d.d. tabl.I mane",
+    "E": "S 1.d.d. tabl.I a.n."
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: S 1.d.d. tabl.I a.n.",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-024",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 24,
+   "kodeSkimming": "K24",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Nava (40 tahun) kontrol rutin DM, hiperkolesterol, sedang batuk dan mengganggu tidurnya, diberi metformin 1000 mg diminum malam hari, sediaan metformin 500 mg, dan simvastatin untuk 1 bulan, juga diterapi tabl. codein 10 mg untuk pemakaian 5 hari, kontrol ulang 3 bulan lagi. Penulisan resep Metformin?",
+   "opsi": {
+    "A": "1 d.d. tabl. II a.n. p.c.",
+    "B": "1 d.d. tabl. I mane p.c.",
+    "C": "1 d.d. tabl. I a.c.",
+    "D": "1 d.d. tabl. I p.c.",
+    "E": "1 d.d. tabl. I d.c."
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: 1 d.d. tabl. II a.n. p.c.",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-025",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 25,
+   "kodeSkimming": "K25",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "Nava (50 tahun) datang ke puskesmas untuk kontrol rutin diabetes melitus. Dokter memberikan resep glibenklamide untuk pemakaian 1 bulan. Pasien diminta untuk kontrol ulang 3 bulan lagi. Resep yang ditulis dokter sebagai berikut: ITER ---- R/ Glibenklamide tabl. 5 mg No. XXX S. 1 d.d. tabl. I ......... Bagaimanakah singkatan latin yang sesuai untuk aturan minum glibenklamide pada signa dalam resep?",
+   "opsi": {
+    "A": "a.c",
+    "B": "d.c",
+    "C": "p.c",
+    "D": "mane a.c",
+    "E": "vespere a.c"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: mane a.c",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-026",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 26,
+   "kodeSkimming": "K26",
+   "tipe": "mcq",
+   "subtopik": "iter-ne-iter-dan-apograph",
+   "stem": "Nava (50 tahun) datang ke puskesmas untuk kontrol rutin kencing manis. Dokter memberikan resep glibenklamid untuk pemakaian 1 bulan. Pasien diminta untuk kontrol ulang 3 bulan lagi. Resep yang ditulis dokter sebagai berikut ITER ---- R/ Glibenklamide tabl. 5 mg No. XXX S. 1 d.d. tabl.I ______________paraf Berapakah kali iter yang harus ditulis dokter agar pasien tetap dapat minum obatnya untuk 3 bulan?",
+   "opsi": {
+    "A": "2 kali",
+    "B": "1 kali",
+    "C": "3 kali",
+    "D": "4 kali",
+    "E": "5 kali"
+   },
+   "kunci": "A",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan slide penulisan-resep hal 36 (iter, 1x iteretur): 1 bulan × 3 bulan = original + iter 2x",
+   "pembahasan": {
+    "benar": "Jawaban: 2 kali",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#iter-ne-iter-dan-apograph",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-027",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 27,
+   "kodeSkimming": "K27",
+   "tipe": "mcq",
+   "subtopik": "iter-ne-iter-dan-apograph",
+   "stem": "Nava (50 tahun) datang ke puskesmas untuk kontrol rutin, pasien terdiagnosis kencing manis, hiperkolesterol dan saat ini sedang mengalami artritis. Pasien rutin mendapatkan glibenklamide, simvastatine untuk pemakaian 1 bulan, dan saat ini akan diterapi natrium diklofenak untuk pemakaian 10 hari. Pasien diminta untuk kontrol ulang 3 bulan lagi. Manakah singkatan latin yang tepat dituliskan dalam resep agar pasien tetap dapat meminum glibenklamid dan simvastatin untuk 3 bulan?",
+   "opsi": {
+    "A": "Iter 2x",
+    "B": "Ne iter",
+    "C": "Iter 1x",
+    "D": "NI",
+    "E": "Iter 3x"
+   },
+   "kunci": "A",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan slide penulisan-resep hal 36 (iter 2x)",
+   "pembahasan": {
+    "benar": "Jawaban: Iter 2x",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#iter-ne-iter-dan-apograph",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-028",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 28,
+   "kodeSkimming": "K28",
+   "tipe": "mcq",
+   "subtopik": "iter-ne-iter-dan-apograph",
+   "stem": "Nava (50 tahun) datang ke puskesmas untuk kontrol rutin diabetes melitus. Pasien juga mengeluh nyeri di lutut kirinya, dan didiagnosis artritis. Dokter memberikan resep glibenklamide untuk pemakaian 1 bulan dan natrium diklofenak untuk pemakaian 10 hari. Pasien diminta untuk kontrol ulang 3 bulan lagi. Resep yang ditulis dokter sebagai berikut: ITER -------- R/ Glibenklamide tabl. 5 mg No. XXX S. 1 d.d. tabl. I ......... ________,,________ R/ Natr. Diclofenac tabl. 25 mg No. XX .........S. 2 d.d. Tabl. I ________,,________ Bagaimanakah singkatan latin yang sesuai dituliskan pada R/ ke 2 agar obat hanya diperoleh 1 kali saja?",
+   "opsi": {
+    "A": "m.i",
+    "B": "NI",
+    "C": "u.c.",
+    "D": "u.p.",
+    "E": "u.n."
+   },
+   "kunci": "B",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan slide penulisan-resep hal 34-36 (N.I. = ne iteretur)",
+   "pembahasan": {
+    "benar": "Jawaban: NI",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#iter-ne-iter-dan-apograph",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-030",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 30,
+   "kodeSkimming": "K30",
+   "tipe": "mcq",
+   "subtopik": "iter-ne-iter-dan-apograph",
+   "stem": "[Soal Resep #52] R/ Bismuth subnitrate, Magn. oxyd. aa 5, Phenobarbital 15 mg, Equal qs, m.f. pulv. No. XX, S. t.d.d. pulv. I. Permintaan pasien untuk pembuatan apograph pada resep di atas tidak bisa digunakan untuk mengambil ulang resep, karena mengandung bahan obat dalam daftar:",
+   "opsi": {
+    "A": "G",
+    "B": "Narkotika",
+    "C": "W",
+    "D": "Obat bebas terbatas",
+    "E": "Psikotropika (phenobarbital termasuk psikotropika)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Psikotropika (phenobarbital termasuk psikotropika)",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#iter-ne-iter-dan-apograph",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-031",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 31,
+   "kodeSkimming": "K31",
+   "tipe": "mcq",
+   "subtopik": "hitung-resep-dan-bso",
+   "stem": "[Soal Resep #45] R/ Eritromisin ..., CMC Na 1%, Saccharose 30%, Ol.Citri gtt. I, Aqua ad 140 mL, m.f.susp., S. 4 d.d. cth. I, pc (da in duplo). Pro: An Rani (20 kg). Apabila dosis eritromisin adalah 30 mg/kgBB/hari, maka jumlah eritromisin yang tertulis di dalam resep tersebut sebanyak:",
+   "opsi": {
+    "A": "300 mg",
+    "B": "4200 mg",
+    "C": "2400 mg",
+    "D": "1200 mg",
+    "E": "600 mg"
+   },
+   "kunci": "B",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan perhitungan: 30 mg × 20 kg = 600 mg/hari; 140 mL ÷ 20 mL/hari = 7 hari → 4200 mg",
+   "pembahasan": {
+    "benar": "Jawaban: 4200 mg",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#hitung-resep-dan-bso",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-032",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 32,
+   "kodeSkimming": "K32",
+   "tipe": "mcq",
+   "subtopik": "hitung-resep-dan-bso",
+   "stem": "[Soal Resep #44] R/ Ergometrin 6 mg, Kafein 600 mg, Glukosa qs, m.f.pulv No VI, S s.o.s.o.b.h pulv I max 6 pulv id. Pro: Ny Andani. Ny Andani akan minum obat tersebut dengan aturan pakai sebagai berikut:",
+   "opsi": {
+    "A": "Setiap pagi dan sore sebanyak 1 mg",
+    "B": "Setiap 2 jam sebanyak 1 mg",
+    "C": "Setiap 6 jam sebanyak 6 mg",
+    "D": "Setiap 6 jam sebanyak 1 mg",
+    "E": "Setiap 2 jam sebanyak 6 mg"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Setiap 2 jam sebanyak 1 mg",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#hitung-resep-dan-bso",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-033",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 33,
+   "kodeSkimming": "K33",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "[Soal Resep #43] R/ Tabl. Paracetamol 500 mg No. L; R/ Inj. Morphine HCl 1% No. II; Pro: ... Seorang dokter akan menuliskan resep untuk kepentingan pribadi, apakah singkatan latin yang sesuai dituliskan pada Pro dalam resep tersebut?",
+   "opsi": {
+    "A": "D.c.t",
+    "B": "P.r.n.",
+    "C": "S.n.s.",
+    "D": "S.o.s.",
+    "E": "a.u.p."
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: a.u.p.",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-034",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 34,
+   "kodeSkimming": "K34",
+   "tipe": "mcq",
+   "subtopik": "hitung-resep-dan-bso",
+   "stem": "[Soal Resep #38] R/ Eritromisin ..., Aqua ad 140 mL, m.f.susp., S. 4 d.d. cth. I, pc (da in duplo). Pro: An Rani (20 kg). Berapa hari obat tersebut akan habis diminum oleh An Rani?",
+   "opsi": {
+    "A": "Tujuh hari",
+    "B": "Tiga hari",
+    "C": "Lima hari",
+    "D": "Delapan hari",
+    "E": "Enam hari"
+   },
+   "kunci": "A",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan perhitungan: 140 mL ÷ (4 × 5 mL) = 7 hari",
+   "pembahasan": {
+    "benar": "Jawaban: Tujuh hari",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#hitung-resep-dan-bso",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-035",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 35,
+   "kodeSkimming": "K35",
+   "tipe": "mcq",
+   "subtopik": "hitung-resep-dan-bso",
+   "stem": "[Soal Resep #3] R/ Eritromisin ..., Aqua ad 140 mL, m.f.susp., S. 4 d.d. cth. I, pc (da in duplo). Pro: An Rani (20 kg). An Rani akan minum obat tersebut dengan aturan pakai sebagai berikut:",
+   "opsi": {
+    "A": "Setiap 6 jam sebanyak 5 mL, sesudah makan",
+    "B": "Setiap pagi dan sore sebanyak 5 mL, sebelum makan",
+    "C": "Setiap pagi dan sore sebanyak 10 mL, sesudah makan",
+    "D": "Setiap 6 jam sebanyak 5 mL, sebelum makan",
+    "E": "Setiap pagi dan sore sebanyak 5 mL, sesudah makan"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Setiap 6 jam sebanyak 5 mL, sesudah makan",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#hitung-resep-dan-bso",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-036",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 36,
+   "kodeSkimming": "K36",
+   "tipe": "mcq",
+   "subtopik": "hitung-resep-dan-bso",
+   "stem": "[Soal Resep #81] R/ Calamin 5%, Camphorae 4%, Glycerin 1%, Aqua rosae ad 100 mL, mfla..., S ue, did. Bentuk sediaan obat pada resep di atas adalah:",
+   "opsi": {
+    "A": "Mikstura agitanda",
+    "B": "Solutio",
+    "C": "Saturatio",
+    "D": "Suspensio",
+    "E": "Emulsi"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Mikstura agitanda",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#hitung-resep-dan-bso",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-037",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 37,
+   "kodeSkimming": "K37",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "[Soal Resep #79] R/ Tabl. Paracetamol 500 mg No. L; R/ Inj. Morphine HCl 1% No. II; Pro: ... Dokter akan menuliskan resep obat untuk keperluan di kliniknya sebagai berikut. Apakah singkatan latin yang sesuai dituliskan pada Pro dalam resep di atas?",
+   "opsi": {
+    "A": "p.r.n",
+    "B": "s.o.s",
+    "C": "s.n.s",
+    "D": "a.u.p",
+    "E": "d.c.form"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: a.u.p",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Lihat #17 (a.u.p. = ad usum proprium).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Lihat #17 (a.u.p. = ad usum proprium)."
+  },
+  {
+   "id": "penulisan-resep-038",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 38,
+   "kodeSkimming": "K38",
+   "tipe": "mcq",
+   "subtopik": "hitung-resep-dan-bso",
+   "stem": "[Soal Resep Asam Salisilat] R/ Calamine 5 g, Talcum 5 g, Acid Salicylic 0,5 g, Zinci Oxide 5 g, Alkohol 70% ad 50 mL. Obat tersebut di atas mengandung Asam Salisilat sebanyak berapa persen?",
+   "opsi": {
+    "A": "15 %",
+    "B": "5 %",
+    "C": "1 %",
+    "D": "10 %",
+    "E": "50 %"
+   },
+   "kunci": "C",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan perhitungan: 0,5 g ÷ 50 mL = 1%",
+   "pembahasan": {
+    "benar": "Jawaban: 1 %",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#hitung-resep-dan-bso",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-039",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 39,
+   "kodeSkimming": "K39",
+   "tipe": "mcq",
+   "subtopik": "iter-ne-iter-dan-apograph",
+   "stem": "[Soal Resep #76] R/ Bismuth subnitrate, Magn. oxyd. aa 5, Phenobarbital 15 mg, Equal qs, m.f. pulv. No. XX, S. t.d.d. pulv. I. Permintaan pasien untuk pembuatan apograph pada resep di atas tidak bisa digunakan untuk mengambil ulang resep karena mengandung bahan obat dalam daftar:",
+   "opsi": {
+    "A": "Psikotropika",
+    "B": "Narkotika",
+    "C": "W",
+    "D": "G",
+    "E": "Obat bebas terbatas"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Psikotropika",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#iter-ne-iter-dan-apograph",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-040",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 40,
+   "kodeSkimming": "K40",
+   "tipe": "mcq",
+   "subtopik": "hitung-resep-dan-bso",
+   "stem": "[Soal Resep #73] R/ Sefadroksil ..., CMC Na 1%, Saccharose 30%, Ol.Citri gtt. I, Aqua ad 60 mL, m.f.susp., S. 2 d.d. cth. I, pc (da in duplo). Pro: An Rani (20 kg). Apabila dosis sefadroksil adalah 30 mg/kgBB/hari, maka jumlah sefadroksil yang tertulis di dalam resep tersebut sebanyak:",
+   "opsi": {
+    "A": "1200 mg",
+    "B": "3600 mg",
+    "C": "7200 mg",
+    "D": "600 mg",
+    "E": "300 mg"
+   },
+   "kunci": "B",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan perhitungan: 600 mg/hari × (60 mL ÷ 10 mL/hari = 6 hari) = 3600 mg",
+   "pembahasan": {
+    "benar": "Jawaban: 3600 mg",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#hitung-resep-dan-bso",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-041",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 41,
+   "kodeSkimming": "K41",
+   "tipe": "mcq",
+   "subtopik": "hitung-resep-dan-bso",
+   "stem": "[Soal Resep #70] R/ Aminofilin ..., Vehikulum ad 3 g, m.f. supp. No. X, S. b.i.d supp I. Vehikulum yang sesuai untuk resep di atas adalah:",
+   "opsi": {
+    "A": "Oleum lavandulae",
+    "B": "Oleum cocos",
+    "C": "Oleum cacao",
+    "D": "Oleum ricini",
+    "E": "Oleum sesami"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Oleum cacao",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#hitung-resep-dan-bso",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-042",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 42,
+   "kodeSkimming": "K42",
+   "tipe": "mcq",
+   "subtopik": "hitung-resep-dan-bso",
+   "stem": "[Soal Resep #64] R/ Paracetamol 200 mg, Dextromethorphan 10 mg, Diphenhydramine 10 mg, Sach.natrii qs, Mfla pulv dtd No.XV, S 3 dd prn. Pernyataan yang benar untuk resep di atas adalah?",
+   "opsi": {
+    "A": "Jumlah Dextromethorphan untuk resep di atas setiap puyernya mengandung 150 mg",
+    "B": "Dalam satu kali minum pasien mendapatkan 600 mg Paracetamol",
+    "C": "Jumlah Paracetamol untuk membuat resep di atas adalah 3 gram",
+    "D": "Dalam sehari pasien mendapatkan 10 mg Diphenhydramine",
+    "E": "Sach natrii berfungsi untuk vehikulum"
+   },
+   "kunci": "C",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan perhitungan: 200 mg × 15 = 3 g paracetamol",
+   "pembahasan": {
+    "benar": "Jawaban: Jumlah Paracetamol untuk membuat resep di atas adalah 3 gram",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#hitung-resep-dan-bso",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-043",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 43,
+   "kodeSkimming": "K43",
+   "tipe": "mcq",
+   "subtopik": "struktur-resep-dan-pedoman",
+   "stem": "[Soal Resep #62] R/ Ergometrin 6 mg, Kafein 600 mg, Glukosa qs, m.f.pulv No VI, S s.o.s.o.b.h pulv I max 6 pulv id. Pada resep tersebut, cara dan waktu pemberian obat ditulis pada bagian resep yang disebut:",
+   "opsi": {
+    "A": "Inscriptio",
+    "B": "Prescriptio",
+    "C": "Recipe",
+    "D": "Signatura",
+    "E": "Subscriptio"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Signatura",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#struktur-resep-dan-pedoman",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-044",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 44,
+   "kodeSkimming": "K44",
+   "tipe": "mcq",
+   "subtopik": "hitung-resep-dan-bso",
+   "stem": "[Soal Resep #61] R/ Sefadroksil ..., Aqua ad 60 mL, m.f.susp., S. 2 d.d. cth. I, pc (da in duplo). Pro: An Rani (20 kg). An. Rani akan minum obat tersebut dengan aturan pakai sebagai berikut:",
+   "opsi": {
+    "A": "Setiap pagi dan sore sebanyak 5 mL, sesudah makan",
+    "B": "Setiap pagi dan sore sebanyak 5 mL, sebelum makan",
+    "C": "Setiap 12 jam sebanyak 5 mL, sesudah makan",
+    "D": "Setiap pagi dan sore sebanyak 10 mL, sesudah makan",
+    "E": "Setiap 12 jam sebanyak 5 mL, sebelum makan"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Setiap 12 jam sebanyak 5 mL, sesudah makan",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#hitung-resep-dan-bso",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "penulisan-resep-045",
+   "bab": "penulisan-resep",
+   "ujian": "UTB",
+   "nomorAsli": 45,
+   "kodeSkimming": "K45",
+   "tipe": "mcq",
+   "subtopik": "singkatan-latin-utama",
+   "stem": "[Soal Resep #54] R/ Tab Deksametason 0,5 mg No. XX, S. u.n. Singkatan latin pada signature dapat diganti dengan:",
+   "opsi": {
+    "A": "a.n",
+    "B": "o.n",
+    "C": "m.n",
+    "D": "u.c",
+    "E": "u.i"
+   },
+   "kunci": "D",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan slide penulisan-resep hal 37 (u.c. = usus cognitus) dan hal 27 (u.c., u.n. untuk instruksi kompleks)",
+   "pembahasan": {
+    "benar": "Jawaban: u.c",
+    "opsi": {}
+   },
+   "tautanBagian": "penulisan-resep#singkatan-latin-utama",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  }
+ ]
+}

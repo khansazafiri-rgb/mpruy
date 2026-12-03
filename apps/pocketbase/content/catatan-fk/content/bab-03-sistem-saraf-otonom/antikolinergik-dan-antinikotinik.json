@@ -1,0 +1,66 @@
+{
+ "id": "antikolinergik-dan-antinikotinik",
+ "judul": "Antikolinergik (atropin, skopolamin, hyoscine, trihexyphenidyl) & antinikotinik",
+ "slides": [
+  19,
+  20,
+  21,
+  22,
+  24
+ ],
+ "soal": [
+  2,
+  3,
+  4,
+  5,
+  22,
+  23,
+  26,
+  27,
+  67,
+  101,
+  102,
+  107,
+  138,
+  147,
+  148
+ ],
+ "pemicu": "Mengapa atropin terlarang pada pasien pembesaran prostat (BPH) dan glaukoma, dan efek samping apa yang paling berbahaya bila anak-anak keracunan alkaloid belladona?",
+ "dariNol": "**Antikolinergik (antimuskarinik)** memblokir reseptor muskarinik secara kompetitif sehingga mematikan rem parasimpatis (slide 19-21). **Atropin** bersifat **non-selektif** terhadap semua subtipe reseptor muskarinik di berbagai organ (soal #148), dengan blokade muskarinik jauh lebih besar daripada nikotinik (slide 19).",
+ "standar": "\n### Profil Obat Antikolinergik & Efek Samping (slide 19-24)\n- **Efek organ & indikasi** (slide 20-22):\n  - **Mata**: **midriasis** dan **sikloplegia** (lumpuh akomodasi → **penglihatan jarak dekat kabur**, BUKAN makin jelas — soal #5 untuk **homatropin**!). Dipakai pada pemeriksaan retina (tropicamide, homatropin).\n  - **Saluran cerna & kemih**: menurunkan motilitas usus (antispasmodik: **scopolamine** [#147] dan **hyoscine butylbromide** [#26, #27 — antagonis M3, tidak tembus BBB]) → ES: **konstipasi** (BUKAN diare!) dan **retensi urin** (sehingga **KI mutlak pada BPH** — soal #22, #23!).\n  - **Kelenjar & suhu tubuh**: mengeringkan saliva/bronkus (premedikasi operasi; ipratropium/tiotropium untuk asma/PPOK) dan **menghambat keringat** → pada **anak-anak**, efek paling berbahaya keracunan alkaloid belladona/atropin adalah **HIPERTERMIA (*\"hot as a hare\"*, soal #67)**!\n  - **Jantung & SSP**: dosis terapi/tinggi → **takikardia** (blokade vagal); **skopolamin** menembus BBB untuk mabuk perjalanan (efek SSP: sedasi/kantuk, euforia, gelisah, halusinasi, amnesia — **bukan insomnia**, soal #4); **trihexyphenidyl** untuk Parkinson/EPS (keracunannya diatasi **fisostigmin**, soal #107).\n- **Antinikotinik** (slide 22-23): penghambat ganglion Nn (heksametonium, trimetafan → hipotensi ortostatik berat) dan relaksan otot NMJ Nm (non-depolarisasi: tubokurarin, atrakurium; depolarisasi: suksinilkolin). *(Relaksan otot lintas bab CNS: **dantrolen** hambat rilis Ca²⁺ retikulum sarkoplasma [#101]; **toksin botulinum** hambat rilis ACh [#102]).*\n\n\n{{kotak:0}}\n- **Atropin**: bersifat **Non Selektif** (#148); benar tentang atropin = **(1) midriasis, (3) keracunan organofosfat** (#138 → B); bukan efek keracunan = **Diare** (#2, `meragukan`); sindrom toksik = **(1) Hipertermi, (3) Takikardi** (#3, `meragukan`); paling bahaya pada anak = **Hipertermia** (#67); KI pada BPH karena **menyebabkan retensi urin** (#22, #23).\n- **Homatropin & Skopolamin**: bukan efek homatropin = **Penglihatan jarak dekat semakin jelas** (#5); bukan efek skopolamin = **Insomnia** (#4); antispasmodik untuk diare/hipermotilitas = **Scopolamine** (#147).\n- **Hyoscine**: spasmolitik (#26), benar = **(1) Spasmolitik, (2) Antagonis M3, (3) Turunkan tonus usus** (#27 → A).\n- **Trihexyphenidyl** overdosis (#107) → **Fisostigmin**; **Dantrolene** (#101) & **Botulinum toxin** (#102) → lihat Bab 14.\n",
+ "ringkas": [
+  "**Atropin** = antimuskarinik **non-selektif**; toksisitas: **hipertermia** (paling bahaya pada anak!), **takikardia**, midriasis, konstipasi (bukan diare), **retensi urin** (KI BPH & glaukoma).",
+  "**Homatropin** bikin kabur jarak dekat (sikloplegia); **Skopolamin** menyebabkan sedasi (bukan insomnia) & antispasmodik."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal antikolinergik (15 soal):"
+  }
+ ],
+ "tabel": [],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa atropin dikontraindikasikan pada pasien BPH (hiperplasia prostat jinak)?",
+   "jawab": "Karena atropin merelaksasi otot detrusor dan mengencangkan sfingter kandung kemih sehingga memperparah retensi urin."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Efek samping paling berbahaya keracunan alkaloid belladona (atropin) pada anak",
+   "belakang": "Hipertermia (karena hambatan sekresi kelenjar keringat)"
+  }
+ ],
+ "istilah": [
+  "sikloplegia"
+ ],
+ "tautan": [
+  "obat-cns#relaksan-otot-spasmolitik",
+  "obat-git#prokinetik-dan-spasmolitik"
+ ],
+ "perluDicek": [
+  "⚠️ **Soal #2 dan #3 berstatus `meragukan`**: (1) pada **soal #2** (bukan efek keracunan atropin → kunci **Diare**, karena atropin justru menyebabkan konstipasi; catatan: opsi B Anemia juga bukan efek atropin, tetapi Diare adalah lawan langsung kerja antikolinergik); (2) pada **soal #3** (intoksikasi akut Atropin, tipe 1234 → kunci **B (1) Hipertermi, (3) Takikardi**; catatan: pernyataan (4) penurunan bising usus sebenarnya juga benar secara klinis, namun format 1234 tidak menyediakan opsi `(1),(3),(4)` karena (2) Miosis salah)."
+ ],
+ "visual": []
+}

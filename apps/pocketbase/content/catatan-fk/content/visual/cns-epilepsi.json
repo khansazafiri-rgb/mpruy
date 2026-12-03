@@ -1,0 +1,67 @@
+{
+ "id": "cns-epilepsi",
+ "jenis": "pohon",
+ "judul": "Memilih antikejang dari jenis bangkitan",
+ "caption": "Kesalahan klasik: karbamazepin dan fenitoin memperburuk absence.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "Ethosuximide",
+  "Valproic"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Jenis kejang?",
+   "opsi": [
+    {
+     "t": "Absence (anak menatap kosong 30 detik)",
+     "ke": "a"
+    },
+    {
+     "t": "Epilepsi campuran (grand mal + psikomotor + absence)",
+     "ke": "c"
+    },
+    {
+     "t": "Status epileptikus",
+     "ke": "s"
+    },
+    {
+     "t": "Kejang demam sederhana pada anak",
+     "ke": "d"
+    },
+    {
+     "t": "Tonik-klonik / fokal",
+     "ke": "t"
+    }
+   ]
+  },
+  "a": {
+   "hasil": "Etosuksimid (DOC) atau valproat",
+   "nada": "good",
+   "alasan": "Karbamazepin dan fenitoin memperburuk absence (kontraindikasi)."
+  },
+  "c": {
+   "hasil": "Asam valproat",
+   "nada": "good",
+   "alasan": "Spektrum terluas: tonik-klonik, fokal, absence, mioklonik."
+  },
+  "s": {
+   "hasil": "Diazepam IV",
+   "nada": "bad",
+   "alasan": "Lini pertama; lorazepam IV juga dipakai."
+  },
+  "d": {
+   "hasil": "Diazepam rektal (di rumah); pencegahan: diazepam intermiten / fenobarbital",
+   "nada": "info",
+   "alasan": "Rute rektal bisa diberikan ibu saat kejang."
+  },
+  "t": {
+   "hasil": "Fenitoin atau karbamazepin",
+   "nada": "info",
+   "alasan": "Blok kanal Na⁺. Semua OAE bersifat teratogenik pada kehamilan."
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "cvs-lipid",
+ "jenis": "pasangan",
+ "judul": "Obat hipolipidemik ↔ mekanisme",
+ "caption": "Ketuk obat di kiri lalu mekanismenya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "ezetimibe",
+  "fenofibrate",
+  "evolocumab"
+ ],
+ "pasangan": [
+  {
+   "a": "**Simvastatin / atorvastatin**",
+   "b": "Menghambat HMG-CoA reduktase → LDL-C turun"
+  },
+  {
+   "a": "**Ezetimibe**",
+   "b": "Menghambat protein NPC1L1 di enterosit"
+  },
+  {
+   "a": "**Fenofibrat / gemfibrozil**",
+   "b": "Mengaktifkan PPAR-α → trigliserida turun paling besar"
+  },
+  {
+   "a": "**Kolestiramin / kolesevelam**",
+   "b": "Mengikat asam empedu di usus (juga menghambat absorpsi warfarin & furosemid)"
+  },
+  {
+   "a": "**Evolocumab**",
+   "b": "Menghambat PCSK9 → reseptor LDL bertahan lebih banyak"
+  },
+  {
+   "a": "**Niasin**",
+   "b": "Menurunkan sintesis VLDL, menaikkan HDL"
+  }
+ ]
+}

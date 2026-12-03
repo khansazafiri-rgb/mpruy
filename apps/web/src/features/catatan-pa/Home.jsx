@@ -7,6 +7,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
 import { CardSkeleton, ErrorState, ProgressBar } from '@/components/ui';
 import { useProgress, usePaIndex, useSubject } from './paApi';
+import { UJIAN } from './paBase';
 
 // Ubin pilihan belajar: ikon besar + nama + hitungan singkat (tanpa kalimat penjelasan).
 const modesOf = (S, n) => [
@@ -61,25 +62,32 @@ export default function Home() {
         {error && <ErrorState onRetry={reload}>{error.message}</ErrorState>}
         {loading && <div className="grid gap-3 sm:grid-cols-2"><CardSkeleton /><CardSkeleton /><CardSkeleton /><CardSkeleton /></div>}
         {!loading && !error && (
-          <ol className="pa-chap-grid">
-            {bab.map((b) => {
-              const done = prog.countPaham(b.id);
-              return (
-                <li key={b.id}>
-                  <Link to={`${S.base}/bab/${b.id}`} className="card-link pa-chap-card">
-                    <span className="pa-chap-no" aria-hidden>{b.no}</span>
-                    <span className="min-w-0 flex-1">
-                      <b className="card-title block">{b.judul}</b>
-                      {b.judulId && <span className="meta block">{b.judulId}</span>}
-                      <span className="pa-chap-stats meta">{b.bagian.length} bagian · {b.jumlahSoal} soal</span>
-                      <ProgressBar value={done} max={b.bagian.length} label={`Bab ${b.no}: ${done} dari ${b.bagian.length} bagian dipahami`} className={clsx('mt-2', 'pa-chap-bar')} />
-                      <span className="meta">{done} dari {b.bagian.length} bagian paham</span>
-                    </span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ol>
+          <>
+            {(S.ujian ? UJIAN.map((u) => ({ ...u, list: bab.filter((b) => b.ujian === u.id) })).filter((g) => g.list.length) : [{ id: '', judul: '', list: bab }]).map((g) => (
+              <div key={g.id || 'semua'} className="pa-ujian">
+                {g.judul && <h3 className="pa-ujian-h">{g.judul} <span className="meta">({g.list.length} bab)</span></h3>}
+                <ol className="pa-chap-grid">
+                  {g.list.map((b) => {
+                    const done = prog.countPaham(b.id);
+                      return (
+                        <li key={b.id}>
+                          <Link to={`${S.base}/bab/${b.id}`} className="card-link pa-chap-card">
+                            <span className="pa-chap-no" aria-hidden>{b.no}</span>
+                            <span className="min-w-0 flex-1">
+                              <b className="card-title block">{b.judul}</b>
+                              {b.judulId && <span className="meta block">{b.judulId}</span>}
+                              <span className="pa-chap-stats meta">{b.bagian.length} bagian · {b.jumlahSoal} soal</span>
+                              <ProgressBar value={done} max={b.bagian.length} label={`Bab ${b.no}: ${done} dari ${b.bagian.length} bagian dipahami`} className={clsx('mt-2', 'pa-chap-bar')} />
+                              <span className="meta">{done} dari {b.bagian.length} bagian paham</span>
+                            </span>
+                          </Link>
+                        </li>
+                    );
+                  })}
+                </ol>
+              </div>
+            ))}
+          </>
         )}
       </section>
     </div>

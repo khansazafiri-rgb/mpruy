@@ -1,0 +1,118 @@
+{
+ "id": "tiroid-dan-antitiroid",
+ "judul": "Hormon tiroid dan obat antitiroid",
+ "slides": [
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60
+ ],
+ "soal": [
+  17,
+  21,
+  28,
+  30,
+  33,
+  39,
+  45,
+  59
+ ],
+ "pemicu": "Mengapa dokter memberi larutan Lugol sebelum operasi kelenjar tiroid, dan obat antitiroid mana yang lebih aman untuk ibu hamil?",
+ "dariNol": "Kelenjar tiroid memproduksi **T4 (tiroksin)** dan **T3 (triiodotironin)** dari iodium dan residu tirosin tiroglobulin dengan bantuan enzim **peroksidase tiroid**. Di jaringan perifer (hati dan ginjal), T4 diubah melalui **deiodinasi** menjadi **T3** yang jauh lebih aktif (slide 56 menyebut T3 10× lebih poten dari T4; beberapa buku teks/soal #30 menyebut ~4×). Dalam darah, T3 dan T4 terikat **reversibel** pada protein pembawa (*thyroxine-binding globulin* / TBG). Untuk **hipotiroidisme**, pilihan utamanya adalah **levotiroksin (T4 sintetik)** oral (diserap baik di usus, waktu paruh panjang); **liotironin (T3)** lebih cepat tetapi t½ pendek dan lebih mahal (slide 56).",
+ "standar": "\n{{img:s55c}}\n\n### Empat golongan obat antitiroid (slide 55, 57-60)\n{{tabel:0}}\n\n{{viz:end-tiroid}}\n{{viz:end-antitiroid}}\n\n{{kotak:0}}\n- **Soal #28, #39, #45, #59** (mekanisme kerja **Methimazole** [#28, #59] dan **Propylthiouracil / PTU** [#39, #45]): kunci **Mencegah iodinasi / penambahan iodium ke residu tirosin pada tiroglobulin** (persis slide 57!). (Pengecoh: menghambat proteolisis = iodida; menghambat serapan iodida = SCN⁻/ClO₄⁻).\n- **Soal #33** (wanita 42 th hipertiroid, obat yang tepat **sebelum dokter melakukan reseksi bedah tiroid hiperaktif**): kunci **Lugol's solution** (slide 58 — cepat menurunkan pelepasan hormon & mengurangi vaskularisasi agar tidak perdarahan saat operasi).\n- **Soal #17** (wanita 27 th hipertiroid, mana yang **TIDAK** termasuk pilihan terapi): kunci **Levothyroxine** (hormon T4 untuk hipotiroid!). Diatrizoate (media radiokontras penghambat T4→T3, slide 55), Methimazole, PTU, dan Lugol semuanya dipakai pada hipertiroid.\n- **Soal #21** (obat antitiroid untuk ibu hamil, tipe 1234): (1) Levotiroksin untuk hipotiroid, (2) Metimazol tembus plasenta/teratogenik, (3) ¹³¹I KI mutlak hamil, **(4) PTU (tertulis Phenylthiouracil)** → kunci **D (4) saja**.\n- **Soal #30** (farmakokinetik hormon tiroid, tipe 1234): (1) ikatan TBG ireversibel (salah — reversibel), **(2) T3 potensi biologis 4× T4 (benar)**, (3) tiroksin tak diserap usus (salah — levotiroksin diminum oral!), **(4) metabolisme tiroksin melalui deiodinasi (benar)** → kunci **C (2), (4)**.\n",
+ "ringkas": [
+  "**Methimazole & PTU**: hambat peroksidase → **cegah iodinasi residu tirosin pada tiroglobulin** (onset 3-4 minggu).",
+  "**PTU** lebih dipilih pada **ibu hamil**; **¹³¹I** **KI mutlak** pada kehamilan/menyusui.",
+  "**Larutan Lugol**: hambat pelepasan hormon (onset 2-7 hari) → **persiapan bedah tiroid** & badai tiroid.",
+  "**Propranolol** & **diatrizoate**: hambat konversi perifer **T4 → T3**; **levotiroksin** = terapi hipotiroidisme."
+ ],
+ "rantai": [],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola soal tiroid (8 soal):"
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Obat untuk hipertiroidisme / tirotoksikosis (slide 55, 57-60)",
+   "kolom": [
+    "Golongan & Obat",
+    "Mekanisme kerja",
+    "Onset & indikasi klinis",
+    "Efek samping & kontraindikasi"
+   ],
+   "baris": [
+    [
+     "**Tioamida**: **Methimazole** & **Propylthiouracil (PTU)**",
+     "Menghambat enzim **peroksidase tiroid** → **mencegah iodinasi residu tirosin pada tiroglobulin** dan kopling MIT/DIT (PTU juga menghambat konversi T4 → T3 perifer)",
+     "Onset lambat (**3-4 minggu** karena cadangan hormon belum habis). **PTU dipilih pada kehamilan** (terutama trimester 1) karena lebih sedikit menembus plasenta dan ASI dibanding metimazol",
+     "Ruam, agranulositosis (jarang namun serius), hepatotoksisitas (PTU)."
+    ],
+    [
+     "**Garam Iodida**: **Larutan Lugol** (iodin + KI) & SSKI",
+     "Menghambat iodinasi tirosin dan **menghambat pelepasan/proteolisis hormon tiroid** (efek Wolff-Chaikoff); mengecilkan vaskularisasi kelenjar",
+     "Onset cepat (**2-7 hari**). Dipakai pada **badai tiroid (*thyroid storm*)** dan **persiapan sebelum reseksi bedah tiroid hiperaktif**",
+     "Ruam, demam obat, rasa logam di mulut, gangguan perdarahan, jarang anafilaksis."
+    ],
+    [
+     "**Iodium Radioaktif (¹³¹I)**",
+     "Radiasi beta merusak jaringan folikel tiroid secara permanen",
+     "**Menyembuhkan tirotoksikosis secara permanen tanpa operasi**",
+     "**KONTRAINDIKASI mutlak pada ibu hamil & menyusui** (merusak tiroid janin)."
+    ],
+    [
+     "**Beta-bloker** (**Propranolol**) & **Media Radiokontras** (**Diatrizoate**)",
+     "Mengendalikan takikardia/tremor tirotoksikosis; **propranolol** dan **diatrizoate** juga **menghambat konversi perifer T4 → T3** (slide 55, 60)",
+     "Terapi tambahan tirotoksikosis berat / badai tiroid",
+     "Sesuai efek samping beta-bloker (hindari pada asma)."
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa larutan Lugol diberikan sebelum operasi tiroidektomi pada pasien hipertiroid?",
+   "jawab": "Karena iodida bekerja cepat (2-7 hari) menghambat pelepasan hormon tiroid dan mengurangi ukuran/vaskularisasi kelenjar sehingga menekan risiko perdarahan dan badai tiroid saat operasi."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Mekanisme kerja Methimazole dan PTU",
+   "belakang": "Menghambat enzim peroksidase tiroid → mencegah iodinasi residu tirosin pada tiroglobulin"
+  },
+  {
+   "depan": "Obat persiapan sebelum reseksi bedah tiroid hiperaktif",
+   "belakang": "Larutan Lugol (iodida)"
+  },
+  {
+   "depan": "Obat antitiroid pilihan pada ibu hamil",
+   "belakang": "Propylthiouracil (PTU) — lebih sedikit menembus plasenta dibanding metimazol"
+  }
+ ],
+ "istilah": [
+  "lugol",
+  "ptu"
+ ],
+ "tautan": [],
+ "perluDicek": [
+  "⚠️ **Perbedaan angka potensi T3 vs T4**: slide 56 menulis \"T3 = 10 times more potent than T4\", sedangkan pernyataan (2) pada **soal #30** menulis \"T3 memiliki potensi biologis 4× T4\" dan dianggap benar (kunci C: (2), (4)). Keduanya benar dalam konteks inti bahwa T3 jauh lebih poten daripada T4 (Katzung menyebut T3 sekitar 3-4× hingga 10× lebih poten tergantung afinitas reseptor).",
+  "⚠️ Pada **soal #21** pernyataan (4) tertulis \"Phenylthiouracil\" — ini kemungkinan besar salah ketik di tabulasi untuk **Propylthiouracil (PTU)**, karena penjelasan di opsi itu sendiri menyebut \"lebih dipilih pada ibu hamil daripada metimazole\" (persis slide 57)."
+ ],
+ "visual": [
+  {
+   "id": "end-tiroid",
+   "tipe": "spec",
+   "file": "content/visual/end-tiroid.json"
+  },
+  {
+   "id": "end-antitiroid",
+   "tipe": "spec",
+   "file": "content/visual/end-antitiroid.json"
+  }
+ ]
+}

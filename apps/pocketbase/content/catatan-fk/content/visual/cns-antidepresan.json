@@ -1,0 +1,66 @@
+{
+ "id": "cns-antidepresan",
+ "jenis": "banding",
+ "judul": "Lima kelompok antidepresan dan bahaya khasnya",
+ "caption": "Pegang satu 'ciri khas' per golongan: SSRI → serotonin; SNRI → TD naik; TCA → antikolinergik & overdosis; MAOI → tiramin; NaSSA → sedasi.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "SSRI",
+  "tiramin"
+ ],
+ "baris": [
+  "Contoh",
+  "Sasaran",
+  "Bahaya/ciri khas"
+ ],
+ "panel": [
+  {
+   "judul": "SSRI",
+   "nada": "good",
+   "nilai": [
+    "Fluoksetin, sertralin",
+    "SERT",
+    "Sindrom serotonin; disfungsi seksual; lini pertama"
+   ]
+  },
+  {
+   "judul": "SNRI",
+   "nada": "info",
+   "nilai": [
+    "Venlafaksin, duloksetin",
+    "SERT + NET",
+    "Tekanan darah naik"
+   ]
+  },
+  {
+   "judul": "TCA",
+   "nada": "bad",
+   "nilai": [
+    "Amitriptilin, imipramin",
+    "SERT/NET + M, H1, α1",
+    "Antikolinergik (midriasis, retensi urin), overdosis: koma, kejang, aritmia (bukan bradikardia)"
+   ]
+  },
+  {
+   "judul": "MAOI",
+   "nada": "warn",
+   "nilai": [
+    "Fenelzin, tranilsipromin",
+    "MAO",
+    "Krisis hipertensi dengan tiramin"
+   ]
+  },
+  {
+   "judul": "NaSSA / NDRI",
+   "nada": "neutral",
+   "nilai": [
+    "Mirtazapin; bupropion",
+    "α2 / NET+DAT",
+    "Sedasi, nafsu makan ↑; bupropion: membantu berhenti merokok, risiko kejang"
+   ]
+  }
+ ]
+}

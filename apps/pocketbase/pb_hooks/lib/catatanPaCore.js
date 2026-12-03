@@ -28,6 +28,9 @@ function canAccess(role, campus, allowedRaw) {
 const SUBJECTS = {
   pa: { id: 'pa', folder: 'catatan-pa', nama: 'Patologi Anatomi', emphasis: [4, 2], praktikum: ['p2', 'p3', 'p4', 'p5', 'p6'], farmakologi: true },
   pk: { id: 'pk', folder: 'catatan-pk', nama: 'Patologi Klinik', emphasis: [3, 2], praktikum: [], farmakologi: false },
+  // Farmakologi: penekanan RELATIF terhadap rata-rata frekuensi soal per bagian dalam bab itu (bab 144 soal dan bab 3 soal sama-sama punya 🔴🟡🟢);
+  // soal bergambar berformat PNG (assets/soal), bab dibedakan ujian UTB/UAB.
+  fk: { id: 'fk', folder: 'catatan-fk', nama: 'Farmakologi', emphasis: 'relatif', praktikum: [], farmakologi: false, png: true },
 };
 const subjectOf = (mk) => (Object.prototype.hasOwnProperty.call(SUBJECTS, mk) ? SUBJECTS[mk] : null);
 
@@ -35,6 +38,7 @@ const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const isId = (s) => typeof s === 'string' && s.length <= 64 && ID.test(s);
 
 const ASSET = /^(?:[a-z0-9]+(?:-[a-z0-9]+)*\/(?:p[2-6]\/)?[A-Za-z0-9][A-Za-z0-9._-]{0,80}\.webp)$/;
+const ASSET_PNG = /^soal\/[A-Za-z0-9][A-Za-z0-9._-]{0,80}\.png$/; // hanya gambar soal, hanya untuk mata kuliah yang membolehkan (fk)
 /**
  * Jalur gambar yang boleh dilayani: <folder>/<berkas>.webp, dan untuk mata kuliah yang punya praktikum juga
  * praktikum/pN/<berkas>.webp. Tanpa "..", tanpa titik di depan. Mata kuliah tanpa praktikum (PK) tidak boleh sub-folder.
@@ -44,6 +48,7 @@ function safeAsset(path, mk) {
   if (!s) return null;
   const p = String(path || '');
   if (p.length > 160 || p.indexOf('..') >= 0 || p.indexOf('//') >= 0 || p.charAt(0) === '/') return null;
+  if (s.png && ASSET_PNG.test(p)) return p;
   if (!ASSET.test(p)) return null;
   const parts = p.split('/');
   const sub = /^p[2-6]$/.test(parts[1] || '') && parts.length === 3;
@@ -52,10 +57,11 @@ function safeAsset(path, mk) {
   return p;
 }
 
-/** 🔴 sering / 🟡 penting / 🟢 dasar dari jumlah soal per bagian; ambangnya per mata kuliah (PA ≥4/2–3, PK ≥3/2). */
-function emphasis(n, mk) {
+/** 🔴 sering / 🟡 penting / 🟢 dasar dari jumlah soal per bagian; ambangnya per mata kuliah (PA ≥4/2–3, PK ≥3/2, FK relatif ke rata-rata bab: argumen avg). */
+function emphasis(n, mk, avg) {
   const k = Number(n) || 0;
   const t = (subjectOf(mk || 'pa') || SUBJECTS.pa).emphasis;
+  if (t === 'relatif') { const a = Number(avg) > 0 ? Number(avg) : 1; return k >= 3 && k >= 1.5 * a ? 'sering' : k >= 2 && k >= 0.75 * a ? 'penting' : 'dasar'; }
   return k >= t[0] ? 'sering' : k >= t[1] ? 'penting' : 'dasar';
 }
 
@@ -87,7 +93,7 @@ function cleanProgress(raw) {
   return out;
 }
 
-const DB_PROGRESS_MAX = 145000; // batas kolom JSON di migrasi = 150000
+const DB_PROGRESS_MAX = 480000; // batas kolom JSON di migrasi 1800003500 = 500000
 
 /**
  * Progres satu akun disimpan dalam satu baris: bagian Patologi Anatomi tetap datar (seperti sebelum ada PK),
@@ -95,15 +101,17 @@ const DB_PROGRESS_MAX = 145000; // batas kolom JSON di migrasi = 150000
  */
 function readProgress(stored, mk) {
   const s = stored && typeof stored === 'object' ? stored : {};
-  return cleanProgress(mk === 'pk' ? s.pk : s);
+  return cleanProgress(mk && mk !== 'pa' ? s[mk] : s);
 }
 
-/** Gabungkan progres baru satu mata kuliah ke data tersimpan tanpa menyentuh mata kuliah lain. */
+/** Gabungkan progres baru satu mata kuliah ke data tersimpan tanpa menyentuh mata kuliah lain (PA datar; lainnya di kunci mk). */
 function mergeProgress(stored, mk, incoming) {
   const s = stored && typeof stored === 'object' ? stored : {};
   const clean = cleanProgress(incoming);
-  const other = mk === 'pk' ? cleanProgress(s) : (s.pk ? cleanProgress(s.pk) : null);
-  const out = mk === 'pk' ? Object.assign({}, other, { pk: clean }) : Object.assign({}, clean, other ? { pk: other } : {});
+  const keep = (k) => (s[k] ? cleanProgress(s[k]) : null);
+  const others = Object.keys(SUBJECTS).filter((k) => k !== 'pa' && k !== mk);
+  const out = mk === 'pa' ? clean : Object.assign({}, cleanProgress(s), { [mk]: clean });
+  others.forEach((k) => { const v = keep(k); if (v) out[k] = v; });
   if (JSON.stringify(out).length > DB_PROGRESS_MAX) throw new Error('Progres terlalu besar.');
   return out;
 }

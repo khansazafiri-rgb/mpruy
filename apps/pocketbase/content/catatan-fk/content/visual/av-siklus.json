@@ -1,0 +1,46 @@
+{
+ "id": "av-siklus",
+ "jenis": "alur",
+ "judul": "Siklus replikasi virus: setiap obat memotong satu tahap",
+ "caption": "Hafalkan urutan dan satu obat per tahap. HIV menambah dua tahap khas: reverse transcriptase dan integrase.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "Peta tahap replikasi dari farmakologi baku.",
+ "cek": [
+  "asiklovir",
+  "oseltamivir"
+ ],
+ "langkah": [
+  {
+   "t": "Masuk ke sel",
+   "d": "Enfuvirtid, maraviroc (HIV).",
+   "nada": "info"
+  },
+  {
+   "t": "Pelepasan selubung (uncoating)",
+   "d": "Amantadin (influenza A, protein M2).",
+   "nada": "info"
+  },
+  {
+   "t": "Replikasi materi genetik",
+   "d": "Asiklovir (DNA polimerase herpes); zidovudin (reverse transcriptase HIV); efavirenz (NNRTI).",
+   "nada": "warn"
+  },
+  {
+   "t": "Integrasi (HIV)",
+   "d": "Penghambat integrase.",
+   "nada": "info"
+  },
+  {
+   "t": "Perakitan/pematangan",
+   "d": "Ritonavir: penghambat protease HIV.",
+   "nada": "warn"
+  },
+  {
+   "t": "Pelepasan virus baru",
+   "d": "Oseltamivir, zanamivir: penghambat neuraminidase (influenza A dan B).",
+   "nada": "bad"
+  }
+ ]
+}

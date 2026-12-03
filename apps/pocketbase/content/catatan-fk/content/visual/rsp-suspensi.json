@@ -1,0 +1,97 @@
+{
+ "id": "rsp-suspensi",
+ "jenis": "kalkulator",
+ "judul": "Membaca resep suspensi: berapa mg total dan berapa hari habis?",
+ "caption": "Dua pertanyaan yang sering ditanyakan dari resep eritromisin/sefadroksil An. Rani.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "suspensi",
+  "cth"
+ ],
+ "input": [
+  {
+   "k": "d",
+   "l": "Dosis",
+   "v": 30,
+   "u": "mg/kg/hari"
+  },
+  {
+   "k": "bb",
+   "l": "Berat badan",
+   "v": 20,
+   "u": "kg"
+  },
+  {
+   "k": "tv",
+   "l": "Volume total sediaan (aqua ad)",
+   "v": 140,
+   "u": "mL"
+  },
+  {
+   "k": "ck",
+   "l": "Sendok takar per kali",
+   "v": 5,
+   "u": "mL"
+  },
+  {
+   "k": "f",
+   "l": "Berapa kali sehari (d.d.)",
+   "v": 4,
+   "u": "kali"
+  }
+ ],
+ "langkah": [
+  {
+   "k": "vh",
+   "l": "Volume per hari",
+   "f": "ck*f",
+   "tampil": "mL per kali × d.d.",
+   "u": "mL/hari"
+  },
+  {
+   "k": "hari",
+   "l": "Habis dalam",
+   "f": "tv/vh",
+   "tampil": "volume total ÷ volume per hari",
+   "u": "hari"
+  },
+  {
+   "k": "mgh",
+   "l": "Dosis harian",
+   "f": "d*bb",
+   "tampil": "mg/kg × BB",
+   "u": "mg/hari"
+  }
+ ],
+ "hasil": {
+  "l": "Jumlah zat aktif yang ditulis di resep",
+  "f": "mgh*hari",
+  "u": "mg",
+  "catatan": "Eritromisin 140 mL → 7 hari → 4200 mg; sefadroksil 60 mL, 2 d.d. → 6 hari → 3600 mg."
+ },
+ "contoh": [
+  {
+   "nama": "Eritromisin 140 mL, 4 d.d.",
+   "nilai": {
+    "d": 30,
+    "bb": 20,
+    "tv": 140,
+    "ck": 5,
+    "f": 4
+   }
+  },
+  {
+   "nama": "Sefadroksil 60 mL, 2 d.d.",
+   "nilai": {
+    "d": 30,
+    "bb": 20,
+    "tv": 60,
+    "ck": 5,
+    "f": 2
+   }
+  }
+ ]
+}

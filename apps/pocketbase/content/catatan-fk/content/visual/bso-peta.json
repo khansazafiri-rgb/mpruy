@@ -1,0 +1,93 @@
+{
+ "id": "bso-peta",
+ "jenis": "hierarki",
+ "judul": "Peta bentuk sediaan obat (BSO)",
+ "caption": "Tiga kelompok besar menurut wujud. Ketuk untuk membuka contoh.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (slide dosen + soal) dan farmakologi baku (Katzung 14e)",
+ "luarBab": "",
+ "cek": [
+  "pulveres",
+  "unguentum",
+  "mikstura"
+ ],
+ "akar": {
+  "t": "BSO",
+  "d": "Bentuk sediaan obat",
+  "nada": "info",
+  "anak": [
+   {
+    "t": "Padat",
+    "d": "",
+    "nada": "good",
+    "anak": [
+     {
+      "t": "Pulvis / pulveres",
+      "d": "Serbuk tak terbagi / terbagi (puyer)",
+      "nada": "info"
+     },
+     {
+      "t": "Tablet & kapsul",
+      "d": "Salut enterik jangan digerus",
+      "nada": "info"
+     },
+     {
+      "t": "Supositoria",
+      "d": "Basis oleum cacao",
+      "nada": "info"
+     }
+    ]
+   },
+   {
+    "t": "Setengah padat",
+    "d": "",
+    "nada": "warn",
+    "anak": [
+     {
+      "t": "Unguentum (salep)",
+      "d": "Dermatosis kronik",
+      "nada": "info"
+     },
+     {
+      "t": "Krim",
+      "d": "Subakut",
+      "nada": "info"
+     },
+     {
+      "t": "Pasta",
+      "d": "Eksudatif ringan",
+      "nada": "info"
+     },
+     {
+      "t": "Gel",
+      "d": "Bebas lemak",
+      "nada": "info"
+     }
+    ]
+   },
+   {
+    "t": "Cair",
+    "d": "",
+    "nada": "bad",
+    "anak": [
+     {
+      "t": "Solutio, suspensi, emulsi",
+      "d": "",
+      "nada": "info"
+     },
+     {
+      "t": "Mikstura agitanda",
+      "d": "Kocok dahulu",
+      "nada": "info"
+     },
+     {
+      "t": "Guttae, injeksi",
+      "d": "",
+      "nada": "info"
+     }
+    ]
+   }
+  ]
+ }
+}

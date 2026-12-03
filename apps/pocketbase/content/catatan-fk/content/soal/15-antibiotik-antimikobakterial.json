@@ -1,0 +1,2911 @@
+{
+ "bab": "antibiotik-antimikobakterial",
+ "ujian": "UAB",
+ "judul": "Antibiotik & Antimikobakterial (UAB)",
+ "jumlah": 88,
+ "soal": [
+  {
+   "id": "antibiotik-antimikobakterial-001",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 1,
+   "kodeSkimming": "O1",
+   "tipe": "mcq",
+   "subtopik": "sulfonamid-kotrimoksazol",
+   "stem": "Laki-laki 32th datang dengan demam. Pemeriksaan lab didapatkan leukositosis urin banyak dan pemeriksaan darah ada leukositosis. Kemudian diterapi suatu antimikroba. Setelah beberapa jam pemberian antimikroba tersebut terjadi Steven Johnson Syndrom. Hal ini kemungkinan besar efek samping karena pemberian:",
+   "opsi": {
+    "A": "Carbanecilin",
+    "B": "Ciprofloxacin",
+    "C": "Doxyciclin",
+    "D": "Cotrimoxazole",
+    "E": "Garamycin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cotrimoxazole",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sulfonamid-kotrimoksazol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-002",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 2,
+   "kodeSkimming": "O2",
+   "tipe": "1234",
+   "subtopik": "sefalosporin",
+   "stem": "Antibiotik yang dapat diberikan pada pasien gagal liver adalah (1) Cefotaxime (2) Cefoperazone (3) Cefixim (4) Ceftriaxone",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sefalosporin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-003",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 3,
+   "kodeSkimming": "O3",
+   "tipe": "1234",
+   "subtopik": "karbapenem-monobaktam-glikopeptida",
+   "stem": "Yang benar tentang vancomycin (1) Nephrotoksik (2) Termasuk glycopeptide (3) Ototoksik (4) Menghambat sintesis protein",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#karbapenem-monobaktam-glikopeptida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-004",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 4,
+   "kodeSkimming": "O4",
+   "tipe": "mcq",
+   "subtopik": "penisilin",
+   "stem": "Seorang laki-laki berusia 50 tahun datang ke tempat praktik dokter karena demam. Padanpemeriksaan darah didapatkan leukositosis. Kemudian diterapi dengan suat antibiotic setelah beberapa jam pemberian antibiotik tersebut, terjadi gejala mual dan muntah. Bila kasus ini disebabkan oleh bakteri penghasil penisilinase, maka golongan penicillin yang dapat dipilih adalah:",
+   "opsi": {
+    "A": "Dicloxacillin",
+    "B": "Amoxicillin",
+    "C": "Ampicillin",
+    "D": "Carbenicillin",
+    "E": "Ticarcillin"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Dicloxacillin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#penisilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-005",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 5,
+   "kodeSkimming": "O5",
+   "tipe": "mcq",
+   "subtopik": "sefalosporin",
+   "stem": "Laki-laki 21 tahun datang ke klinik dengan keluhan nyeri saat kencing dan keluar nanah dari lubang penis. Pada pemeriksaan fisik didapatkan pada penis sebuah ulkus dengan dasar jernih dan tidak nyeri serta tidak ada pembesaran keras KGB regional. Pewarnaan gram terhadap uretral eksudat menunjukkan diplococcigram negatif di antara sel PMN. Pasien menyatakan kepada perawat klinik bahwa dia sudah tidak makan selama 2 hari. Pengobatan yang paling sesuai untuk gonorrhea pada pasien ini adalah",
+   "opsi": {
+    "A": "Amoxicillin oral selama 7 hari",
+    "B": "Ceftriaxone secara IM single dose",
+    "C": "Procaine penilcillin G secara IM single dose + 1 g probenecid",
+    "D": "Tetracycline oral selama 7 hari",
+    "E": "Vancomycin secara IM single dose"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ceftriaxone secara IM single dose",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sefalosporin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-006",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 6,
+   "kodeSkimming": "O6",
+   "tipe": "mcq",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "Pak X 67 tahun, datang ke dokter dengan keluhan batuk berdahak. Sputum kental berwarna kuning. Pak gendut juga mengeluh badannya panas, menggigil dan lemah. Sebelumnya pernah alergi amoxicillin. Tekanan darah 150/90, RR 36/minute dan suhu 39 o C. Pada jari-jari terdapat clubbing. Hasil foto rontgen terdapat konsolidasi pada lobus kanan tengah. Pewarnaan gram menunjukkan basil gram positif. Regimen antibiotik yang dipilih untuk terapi empiris kasus di atas adalah",
+   "opsi": {
+    "A": "Penicillin",
+    "B": "Cephalosporin",
+    "C": "Azithromycin",
+    "D": "Chloramphenicol",
+    "E": "Clindamycin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Azithromycin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-007",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 7,
+   "kodeSkimming": "O7",
+   "tipe": "mcq",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "An. Siska 6 th datang bersama ibunya dengan keluhan panas tinggi sudah 5 hari. Disertai pusing, nyeri perut. Pada pemeriksaan didapat suhu 39 o C, lab darah Hb 10, Widal O: 360 H: 360 Regimen antibiotic yang dipilih untuk terapi empiris kasus di atas adalahâ€¦",
+   "opsi": {
+    "A": "Penicillin",
+    "B": "Cephalosporin",
+    "C": "Makrolide",
+    "D": "Tetracyclin",
+    "E": "Thiamphenicol"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Thiamphenicol",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Stem mengandung karakter rusak; tiamfenikol lazim untuk tifoid anak di Indonesia.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Stem mengandung karakter rusak; tiamfenikol lazim untuk tifoid anak di Indonesia."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-008",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 8,
+   "kodeSkimming": "O8",
+   "tipe": "mcq",
+   "subtopik": "prinsip-dasar-antibiotik",
+   "stem": "Nn. Bunga 28 tahun mendapat terapi antibiotic parenteral karena post operasi appendicitis perforasi dengan peritonitis. Setelah 10 hari mendapat terapi antibiotik tersebut, Nn. Bunga mengalami diare cair sering dengan pus dan mukos. Hal ini diduga kuat karena efek samping penggunaan antibiotic yang diberikan kepadanya. 8. Pasien di atas mengalami keadaan karena efek samping obat antibiotic yang disebut",
+   "opsi": {
+    "A": "Kolera",
+    "B": "Disentri basiler",
+    "C": "Disentri amuba",
+    "D": "Pseudomembran colitis",
+    "E": "Gastroenteritis akut"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Pseudomembran colitis",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#prinsip-dasar-antibiotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-009",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 9,
+   "kodeSkimming": "O9",
+   "tipe": "mcq",
+   "subtopik": "prinsip-dasar-antibiotik",
+   "stem": "Efek samping karena penggunaan antibiotic tersebut terjadi karena",
+   "opsi": {
+    "A": "Hipersensitifitas",
+    "B": "Toksisitas",
+    "C": "Superinfeksi",
+    "D": "Resistensi",
+    "E": "Adiksi"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Superinfeksi",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#prinsip-dasar-antibiotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-010",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 10,
+   "kodeSkimming": "O10",
+   "tipe": "1234",
+   "subtopik": "penisilin",
+   "stem": "D. Carbenicillin12. Antiobiotik utk primary sifilis (1) Vancomycin ... mg (2) (3) (4) Penisilin G ... mg",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (4) saja",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#penisilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Stem rusak/terpotong (sebagian pilihan hilang); penisilin G memang terapi sifilis primer.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Stem rusak/terpotong (sebagian pilihan hilang); penisilin G memang terapi sifilis primer."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-011",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 11,
+   "kodeSkimming": "O11",
+   "tipe": "mcq",
+   "subtopik": "sefalosporin",
+   "stem": "Hamil, tapi butuh single dose (hafalkan antibiotik yang bersifat teratogenik, misalnya tetrasiklin, chloramphenicol, cotrimoxazole)",
+   "opsi": {
+    "A": "Ada Cephalosporin",
+    "B": "Ada Aminoglycoside"
+   },
+   "kunci": "A",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Ada Cephalosporin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sefalosporin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Stem dan pilihan hanya berisi catatan penulis (\"Ada Cephalosporin / Ada Aminoglycoside\"); tidak dapat dinilai.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Stem dan pilihan hanya berisi catatan penulis (\"Ada Cephalosporin / Ada Aminoglycoside\"); tidak dapat dinilai."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-012",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 12,
+   "kodeSkimming": "O12",
+   "tipe": "1234",
+   "subtopik": "aminoglikosida",
+   "stem": "Yang Benar tentang Gentamycin (1) Nephrotoksi (2) (3) Ototoksik (4) Termasuk macrolide (yang benar : termasuk golongan aminoglikosida)",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#aminoglikosida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-013",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 13,
+   "kodeSkimming": "O13",
+   "tipe": "mcq",
+   "subtopik": "fluorokuinolon",
+   "stem": "Demam sering di malam hari dibanding pagi dan siang (Suspect Typhoid Fever), Antibiotik yang dipilih?",
+   "opsi": {
+    "A": "Ciprofoxacin"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Ciprofoxacin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#fluorokuinolon",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Hanya satu pilihan tercatat (ciprofloxacin); pada tifoid pilihan lazim adalah kloramfenikol/tiamfenikol, kotrimoksazol, fluorokuinolon, sefalosporin generasi 3.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Hanya satu pilihan tercatat (ciprofloxacin); pada tifoid pilihan lazim adalah kloramfenikol/tiamfenikol, kotrimoksazol, fluorokuinolon, sefalosporin generasi 3."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-014",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 14,
+   "kodeSkimming": "O14",
+   "tipe": "1234",
+   "subtopik": "penisilin",
+   "stem": "Yang benar tentang clavulanic acid adalah (1) Beta laktamase inhibitor (2) Potensi sbg anti infeksi sangat kecil (3) Kerjanya mengikat beta lactamase (4) Bisa dikombinasikan dengan antibiotik yang bersifat sensitif penisilinase",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#penisilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-015",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 15,
+   "kodeSkimming": "O15",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Kasus TBC pada anak. Dikasih isoniazid sama rifampin. Pernyataan di bawah ini yang benar adalah..",
+   "opsi": {
+    "A": "Ethambutol tidak dikasih karena",
+    "B": "Streptomycin tidak dikasih karena",
+    "C": "Rifampin diberikan ke anak krn minimum efek samping",
+    "D": "Pyrazinamid .....",
+    "E": "Isoniazid diberikan karena profilaksis meningitis"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Ethambutol tidak dikasih karena",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Pilihan terpotong (opsi A dan D tidak lengkap); alasan tidak diberi etambutol pada anak kecil = sulit menilai neuritis optik.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Pilihan terpotong (opsi A dan D tidak lengkap); alasan tidak diberi etambutol pada anak kecil = sulit menilai neuritis optik."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-016",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 16,
+   "kodeSkimming": "O16",
+   "tipe": "short",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Kasus TBC. Ada riwayat BUN naik. Terapinya apa?",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: RHZ aman (ekskresi hepatik); hindari Streptomycin & sesuaikan dosis Ethambutol",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): RHZ aman (ekskresi hepatik); hindari Streptomycin & sesuaikan dosis Ethambutol",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Soal tanpa pilihan; kunci teks bebas RHZ aman pada gangguan ginjal, hindari streptomisin.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Soal tanpa pilihan; kunci teks bebas RHZ aman pada gangguan ginjal, hindari streptomisin."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-017",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 17,
+   "kodeSkimming": "O17",
+   "tipe": "short",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Kasus TBC. Ada riwayat gangguan hepar. Terapinya apa?",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Hindari Pirazinamid (paling hepatotoksik); pilih regimen ramah hepar (mis. Streptomycin + Ethambutol + Levofloxacin / 9RE)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Hindari Pirazinamid (paling hepatotoksik); pilih regimen ramah hepar (mis. Streptomycin + Ethambutol + Levofloxacin / 9RE)",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Soal tanpa pilihan; kunci teks bebas menghindari pirazinamid (paling hepatotoksik).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Soal tanpa pilihan; kunci teks bebas menghindari pirazinamid (paling hepatotoksik)."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-018",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 18,
+   "kodeSkimming": "O18",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Ibu 25 tahun punya 2 anak. Yang terkecil usia 1 tahun 2 bulan. Ia datang ke praktek dokter untuk minta suntik KB selama 3 bulan. Ia sedang menjalani terapi TB kategori 1 selama 5 bulan teratur. Tanda vital dalam batas normal. Yang benar adalah (pil oral KB memiliki interaksi obat dengan Rifampin yang tergolong drug inducer → pil oral KB cepat dimetabolisme → pil oral KB tidak menimbulkan efek terapeutik → ganti pil oral KB dengan model KB yg lain misalnya suntik, susuk, implan JANGAN ganti Rifampin nya krn masalah penyakit TB nya lebih berat daripada KB nya)",
+   "opsi": {
+    "A": "Dokter menyarankan terapi non hormonal",
+    "B": "Dokter menyarankan terapi non injeksi",
+    "C": "Boleh injeksi KB karena terapi TB udah hampir seleaai",
+    "D": "Boleh injeksi KB karena tidak ada hubungannya dengan terapi TB",
+    "E": "Dokter menyarankan untuk menuntaskan terapi TB baru bisa KB"
+   },
+   "kunci": "A",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Dokter menyarankan terapi non hormonal",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Catatan di dalam stem menyatakan pil KB diganti suntik/susuk/implan, sedangkan kunci A \"terapi non-hormonal\" bertentangan dengan catatan itu. Rifampisin menurunkan efektivitas pil kombinasi, DMPA paling sedikit terpengaruh.",
+    "usulan": "Perlu dicek ke dosen",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Catatan di dalam stem menyatakan pil KB diganti suntik/susuk/implan, sedangkan kunci A \"terapi non-hormonal\" bertentangan dengan catatan itu. Rifampisin menurunkan efektivitas pil kombinasi, DMPA paling sedikit terpengaruh. Usulan kunci: Perlu dicek ke dosen."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-019",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 19,
+   "kodeSkimming": "O19",
+   "tipe": "1234",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "anak 7 tahun, panas 3 hari dan nyeri telan, susah makan, kadang batuk, BB 25 kg, suhu 38,7C, RR 18, faring hiperemi, tonsil hiperemi dan membengkak T2/T2, serta trdpt detritus, riwayat alergi Amoxicillin, didiagnosis: tonsilofaringitis akut. Antibiotik yg rasional: (1) Sefalosporin (2) Makrolid (3) Tetrasiklin (4) Kotrimoksazol",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Pada tonsilofaringitis (GAS) kotrimoksazol bukan pilihan rasional; kunci C (makrolid + kotrimoksazol) patut dipertanyakan. Alergi amoksisilin biasanya membuat makrolid pilihan, sefalosporin generasi 1 kadang dapat.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Pada tonsilofaringitis (GAS) kotrimoksazol bukan pilihan rasional; kunci C (makrolid + kotrimoksazol) patut dipertanyakan. Alergi amoksisilin biasanya membuat makrolid pilihan, sefalosporin generasi 1 kadang dapat."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-020",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 20,
+   "kodeSkimming": "O20",
+   "tipe": "mcq",
+   "subtopik": "aminoglikosida",
+   "stem": "Perhitungan dosis obat Kanamycin utk orang gemuk (obesitas) adlh dgn:",
+   "opsi": {
+    "A": "Luas permukaan tubuh",
+    "B": "Perbandingan berat badan dengan orang normal",
+    "C": "Berat badan Ideal",
+    "D": "Berat badan Tanpa lemak",
+    "E": "Berat badan nyata"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Berat badan Ideal",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#aminoglikosida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-021",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 21,
+   "kodeSkimming": "O21",
+   "tipe": "mcq",
+   "subtopik": "aminoglikosida",
+   "stem": "BENAR ttg GENTAMISIN",
+   "opsi": {
+    "A": "pada infeksi sistemik tidak efektif diberikan per oral",
+    "B": "tidak ada efek samping nefrotoksik",
+    "C": "cara kerjanya menghambat sintesis dinding sel",
+    "D": "tidak ada efek samping ototoksik",
+    "E": "termasuk kelompok makrolid"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: pada infeksi sistemik tidak efektif diberikan per oral",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#aminoglikosida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-022",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 22,
+   "kodeSkimming": "O22",
+   "tipe": "mcq",
+   "subtopik": "fluorokuinolon",
+   "stem": "Ny. Ana, 30 th, nyeri saat buang air kecil. Hasil pmx sedimen urin jumlah eritrosit dan leukosit meningkat, riwayat gastritis, pernah urtikaria, hipotensi, dan sesak nafas stlh diberi Penisilin V peroral 3 bulan yang lalu. Antibiotik yang tepat diberikan:",
+   "opsi": {
+    "A": "Cefotaxim",
+    "B": "Penicillin G",
+    "C": "Cotrimoksazole",
+    "D": "Erythromycin",
+    "E": "Ciprofloxacin"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ciprofloxacin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#fluorokuinolon",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-023",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 23,
+   "kodeSkimming": "O23",
+   "tipe": "1234",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "Anak perempuan 11 tahun, keluhan panas tinggi, sdh 5 hari, pusing, nyeri perut dan susah BAB. suhu aksila= 39º C, Hb: 10, Leukosit: 17.000, Widal O: 360 H: 360. Pasien didiagnosis demam tifoid. Pilihan antibiotik nya: (1) Kotrimoksazol (2) Kloramphenicol (3) Thiamphenicol (4) Ciprofloksazin",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-024",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 24,
+   "kodeSkimming": "O24",
+   "tipe": "1234",
+   "subtopik": "penisilin",
+   "stem": "Laki-laki 33 tahun datang, panas badan dan nyeri perut atas dan panas seperti terbakar dua hari yang lalu, berkurang sesudah makan, tapi ada mual dan perut seperti penuh, suhu = 38,2 °C, vital sign normal. Nyeri tekan epigastrium (+) dan bising usus meningkat. tes nafas urea positif, didiagnosis sebagai tukak peptik krn Helicobacter pylori. Antibiotik yang dapat diberikan: (1) Amoxicillin (2) Metronidazole (3) Clarithromycin (4) Tinidazole",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#penisilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-025",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 25,
+   "kodeSkimming": "O25",
+   "tipe": "mcq",
+   "subtopik": "prinsip-dasar-antibiotik",
+   "stem": "Perhitungan dosis menurut berat badan nyata untuk obat",
+   "opsi": {
+    "A": "Kanamycin",
+    "B": "Gentamycin",
+    "C": "Digoxin",
+    "D": "Streptomycin",
+    "E": "Diazepam"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Diazepam",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#prinsip-dasar-antibiotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-026",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 26,
+   "kodeSkimming": "O26",
+   "tipe": "1234",
+   "subtopik": "penisilin",
+   "stem": "Clavulanic acid bekerja dengan cara (1) Menghambat enzim beta lactamase (2) Potensi kecil sebagai anti infeksi (3) Berikatan dengan enzim beta lactamase (4) Bersifat sinergis dengan amoxicillin",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#penisilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-027",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 27,
+   "kodeSkimming": "O27",
+   "tipe": "mcq",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "Dokter mendiagnosis uretitis gonore dan memberi macrolide, yaitu...",
+   "opsi": {
+    "A": "Spiramycin",
+    "B": "Spectinomycin",
+    "C": "Azithromycin",
+    "D": "Kanamycin",
+    "E": "Tobramycin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Azithromycin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-028",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 28,
+   "kodeSkimming": "O28",
+   "tipe": "mcq",
+   "subtopik": "sefalosporin",
+   "stem": "Dokter mendiagnosis uretitis gonore dan memberi terapi ceftriaxone. Bagaimana mekanisme kerjanya...",
+   "opsi": {
+    "A": "Menghambat sintesis DNA",
+    "B": "Menghambat sintesis protein",
+    "C": "Menghambat sintesis dinding sel bakteri",
+    "D": "Menghambat sintesis asam folat",
+    "E": "Menghambat sintesis asam mikolat"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Menghambat sintesis dinding sel bakteri",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sefalosporin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-029",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 29,
+   "kodeSkimming": "O29",
+   "tipe": "mcq",
+   "subtopik": "aminoglikosida",
+   "stem": "R/ Neomicin 1% Lidocain 2% Gliserin 4 ml Aqua ad 10 m.f.gtt.auric. S. 2.d.d. gtt.II auric. Sin. Kontraindikasi pada :",
+   "opsi": {
+    "A": "Perforasi membrana timpani tetes telinga, kalau perforasi nanti tembus kemana mana obatnya",
+    "B": "Penyakit GI tract",
+    "C": "Post tonsilectomy",
+    "D": "Hearing loss",
+    "E": "Rhinopharyngitis"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Perforasi membrana timpani tetes telinga, kalau perforasi nanti tembus kemana mana obatnya",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#aminoglikosida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-030",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 30,
+   "kodeSkimming": "O30",
+   "tipe": "mcq",
+   "subtopik": "prinsip-dasar-antibiotik",
+   "stem": "Manakah dari antibiotik berikut yang memiliki aktivitas bakterisid concentration-dependent killing",
+   "opsi": {
+    "A": "Tetrasiklin",
+    "B": "Ciprofloxacin",
+    "C": "Nafcillin",
+    "D": "Vankomisin",
+    "E": "Amoksisilin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ciprofloxacin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#prinsip-dasar-antibiotik",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-031",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 31,
+   "kodeSkimming": "O31",
+   "tipe": "1234",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "Seorang anak berusia 7 tahun (25 kg), dibawa ke dokter dengan keluhan panas tinggi sudah 5 hari, disertai nyeri kepala, nyeri perut dan susah buang air besar. Pasien memiliki kebiasaan jajan sembarangan. Pada pemeriksaan fisik didapatkan suhu aksila= 39º C. Pemeriksaan laboratorium darah Hb: 10, Leukosit: 10.000, IgM anti Salmonella +. Pasien diresepkan antibiotic Cloramphenicol. Efek samping dari antibiotic tersebut adalah (1) Ruptur tendon (2) Pewarnaan pada gigi (3) Defisiensi asam folat (4) Anemia aplastic",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (4) saja",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-032",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 32,
+   "kodeSkimming": "O32",
+   "tipe": "1234",
+   "subtopik": "sulfonamid-kotrimoksazol",
+   "stem": "Seorang bayi, 10 bulan (8 kg), dibawa ke Puskesmas dengan keluhan panas sejak 2 hari yang lalu, disertai penurunan nafsu makan dan rewel. Anak tampak mengedan dan menjerit saat berkemih. Pada pemeriksaan fisik suhu 37,8°C, nadi 100 x/menit, RR 28x/menit, terdapat fimosis. Pada urinalisis terdapat leukosituri. Diagnosis infeksi saluran kemih. Pilihan antibiotik yang dapat diberikan adalah: (1) Cotrimoxazole (2) Ciprofloxacin (3) Amoxicillin Clavulanic acid (4) Cloramphenicol",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sulfonamid-kotrimoksazol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-033",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 33,
+   "kodeSkimming": "O33",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Pernyataan di bawah ini benar tentang efek samping obat antimycobacterium dan obat yang kemungkinan dapat menyebabkan: Pilih salah satu:",
+   "opsi": {
+    "A": "Streptomycin dapat menyebabkan hepatotoksik",
+    "B": "Pyrazinamid dapat menyebabkan gangguan keseimbangan",
+    "C": "Ethambutol dapat menyebabkan gangguan penglihatan",
+    "D": "Isoniazid dapat menyebabkan nephrotoksik",
+    "E": "Rifampin dapat menyebabkan gangguan pendengaran"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ethambutol dapat menyebabkan gangguan penglihatan",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-034",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 34,
+   "kodeSkimming": "O34",
+   "tipe": "mcq",
+   "subtopik": "sefalosporin",
+   "stem": "Seorang pria 43 tahun mengalami perbaikan klinis dari pneumonia. Ia akan mendapat switch antibiotic treatment dari intravena ke oral. Manakah dari sefalosporin berikut yang memiliki sediaan oral",
+   "opsi": {
+    "A": "Ceftriaxone",
+    "B": "Cefuroxime",
+    "C": "Ceftazidime",
+    "D": "Cefepime",
+    "E": "Cefazolin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cefuroxime",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sefalosporin",
+   "freq": 4,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-035",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 35,
+   "kodeSkimming": "O35",
+   "tipe": "mcq",
+   "subtopik": "aminoglikosida",
+   "stem": "Seorang perempuan berusia 63 tahun sedang dirawat di rumah sakit dengan diagnosis Pneumonia dan mendapat terapi injeksi antibiotika Tobramycin 150 mg intravena. Setelah 20 menit kemudian, dokter melakukan pengukuran konsentrasi plasma obat tersebut dan ditemukan sebesar = 3 mg/L. Dengan asumsi bahwa tidak ada obat yang dieliminasi selama 20 menit tersebut, berapakah volume distribusi Tobramycin pada pasien tersebut?",
+   "opsi": {
+    "A": "50 L/menit",
+    "B": "50 L",
+    "C": "3 L/menit",
+    "D": "2,5 L/menit",
+    "E": "3 L"
+   },
+   "kunci": "B",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan perhitungan: Vd = 150 ÷ 3 = 50 L",
+   "pembahasan": {
+    "benar": "Jawaban: 50 L",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#aminoglikosida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-036",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 36,
+   "kodeSkimming": "O36",
+   "tipe": "mcq",
+   "subtopik": "tetrasiklin",
+   "stem": "A physician wants to give his patient tetracycline to treat diarrhea caused by Vibrio cholera. Which statement about tetracycline is NOT accurate",
+   "opsi": {
+    "A": "Broad spectrum of action",
+    "B": "Reversible inhibition of 50S ribosomes",
+    "C": "Chelation with multivalent metals",
+    "D": "May cause tooth discoloration",
+    "E": "Bacteriostatic action"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Reversible inhibition of 50S ribosomes",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#tetrasiklin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-037",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 37,
+   "kodeSkimming": "O37",
+   "tipe": "mcq",
+   "subtopik": "tetrasiklin",
+   "stem": "Wanita 24th menderita primary syphilis, terdapat riwayat alergi Penicillin sehingga Tetracycline akan digunakan untuk terapi infeksi tersebut. Pernyataan dibawah ini yang TIDAK BENAR tentang penggunaan Tetracycline pada kasus adalah:",
+   "opsi": {
+    "A": "Diminum selama 15 hari",
+    "B": "Tidak diminum bersama antasid",
+    "C": "Dapat menyebabkan iritasi saluran cerna",
+    "D": "Diminum bersama susu yoghurt untuk mencegah vaginal candidiasis",
+    "E": "Dapat menyebabkan Fanconi Syndrome bila out of date"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Diminum bersama susu yoghurt untuk mencegah vaginal candidiasis",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#tetrasiklin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-038",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 38,
+   "kodeSkimming": "O38",
+   "tipe": "mcq",
+   "subtopik": "sefalosporin",
+   "stem": "Wanita hamil, 23 th menderita Gonorrhoe. Riwayat alergi Amoxicillin. Khawatir akan ketidak patuhan pasien dalam meminum obat secara teratur, anda mengobati pasien dengan single dose. Obat berikut yang anda pilih adalah:",
+   "opsi": {
+    "A": "Cefixime",
+    "B": "Ceftriaxone",
+    "C": "Doxycycline",
+    "D": "Cotrimoxazole",
+    "E": "Garamycin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Ceftriaxone",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sefalosporin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Lihat soal kembar #47 (kunci berbeda karena opsi spectinomycin tersedia).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Lihat soal kembar #47 (kunci berbeda karena opsi spectinomycin tersedia)."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-039",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 39,
+   "kodeSkimming": "O39",
+   "tipe": "mcq",
+   "subtopik": "sulfonamid-kotrimoksazol",
+   "stem": "Laki laki 32th datang dengan demam. Pada pemeriksaan lab didapatkan leukosit urine banyak dan pada pemeriksaan darah ada leukositosis. Kemudian diterapi dengan suatu antimikroba. Setelah beberapa jam pemberian anti mikroba, terjadi Steven Johnson Syndrome. Hal ini merupakan Adverse Effect karena pemberian:",
+   "opsi": {
+    "A": "Carbenicillin",
+    "B": "Ciprofloxacin",
+    "C": "Doxycyline",
+    "D": "Cotrimoxazole",
+    "E": "Garamycin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cotrimoxazole",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sulfonamid-kotrimoksazol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-040",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 40,
+   "kodeSkimming": "O40",
+   "tipe": "mcq",
+   "subtopik": "sefalosporin",
+   "stem": "Pria 21th datang dengan keluhan nyeri saat kencing dan keluar nanah dari lubang penis. Pemeriksaan fisik penis terdapat ulkus dengan dasar jernih dan tidak nyeri. Tidak ada pembesaran pada KGB regional. Pewarnaan gram terhadap urehtral exudate menunjukan Diplococci gram negatif diantara sel PMN. Pasien menyatakan pada perawat klinik nahwa dia sudah tidak makan selama 2 hari. Pengobatan yang paling sesuai untuk gonorrhoe pada pasien tersebut adalah:",
+   "opsi": {
+    "A": "Amoxicillin oral 7 hari",
+    "B": "Ceftriaxone secara IM single dose",
+    "C": "Procaine penicillin G secara IM single dose + 1g Probenecid",
+    "D": "Tetractycline oral selama 7 hari",
+    "E": "Vancomycin IM single dose"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ceftriaxone secara IM single dose",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sefalosporin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-041",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 41,
+   "kodeSkimming": "O41",
+   "tipe": "mcq",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "Pria 67th, datang dengan keluhan batuk berdahak. Sputum kental berwarna kuning. Ia juga mengeluh badanya panas, menggigil, dan lemah. Sebelumnya oernah alergi Amoxicillin. Tekanan darah 150/90. RR 36x/menit. Suhu 39°C. Pada jari jari terdapat clubbing. Hasil foto rontgen terdapat konsolidasi pada lobus kanan tengah. Pewarnaan gram menunjukan hasil gram positif. Regimen antibiotik yang dipilih untuk empiris kasus diatas:",
+   "opsi": {
+    "A": "Penicillin",
+    "B": "Cephalosporin",
+    "C": "Macrolides",
+    "D": "Chloramphenicol",
+    "E": "Clindamycin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Macrolides",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-042",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 42,
+   "kodeSkimming": "O42",
+   "tipe": "mcq",
+   "subtopik": "aminoglikosida",
+   "stem": "Antibiotik berikut yang dapat menyebabkan efek samping ototoksik adalah:",
+   "opsi": {
+    "A": "Teteracycline",
+    "B": "Aminoglikosid",
+    "C": "Macrolide",
+    "D": "Cephalosporin",
+    "E": "Quinolone"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Aminoglikosid",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#aminoglikosida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-043",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 43,
+   "kodeSkimming": "O43",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Wanita 20th datang untuk terapi TB berikutnya. Pasien telah selesai terapi TB kategori II selama 3 bulan dengan regimen terapi Isoniazid, Rifampin, Ethambutol, Pyrazinamide, Streptomycin, dan Pyridoxine selama 2 bulan dilanjutkan Isoniazid, Rifampin, Ethambutol, Pyridoxine. Pernyatan yang benar mengenai regimen terapi TB tersebut adalah:",
+   "opsi": {
+    "A": "Isoniazid dan Rifampin diberikan pada fase intensif dan lanjutan karena merupakan obat antiTB dengan efek samping minimal",
+    "B": "Ethambutol dan Pyrazinamide merupakan obat anti TB yang tidak dapat menembus awar darah otak",
+    "C": "Pyrazinamide efektif pada pengobatan fase intensif, selama 3 bulan sehingga Pyrazinamide dapat memperpendek durasi terapi",
+    "D": "Ethambutol diberikan pada fase intensif dan lanjutan karena merupakan obat yang aktif untuk TB",
+    "E": "Karena Isoniazid dapat menyebabkan hepatotoksisitas, maka Pyridoxine diberikan pada regimen TB dengan Isoniazid"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Pyrazinamide efektif pada pengobatan fase intensif, selama 3 bulan sehingga Pyrazinamide dapat memperpendek durasi terapi",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Opsi C menyebut pirazinamid \"selama 3 bulan\" padahal regimen di stem fase intensif 2 bulan; pilihan lain lebih salah (PZA menembus sawar darah otak; piridoksin mencegah neuropati INH).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Opsi C menyebut pirazinamid \"selama 3 bulan\" padahal regimen di stem fase intensif 2 bulan; pilihan lain lebih salah (PZA menembus sawar darah otak; piridoksin mencegah neuropati INH)."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-044",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 44,
+   "kodeSkimming": "O44",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Wanita 35th datang dengan keluhan kulit terdapat bercak kemerahan (bercak ini bukan karena Clofazimine, tapi merupakan Erythema nodosum), disertai nyeri pada sendi. Pasien merupakan pasien lepra multibasiler dan sedang mengonsumsi obat antilepra sejak 3 bulan yang lalu secara teratur. Pada pemeriksaan fisik didapatkan tensi 130/100 mmHg, Suhu aksila 38°C, pada pemeriksaan kulit didapatkan eritrema nodosum pada kedua kaki dan tangan. Apakah obat antilepra yang paling mungkin menyebabkan keluhan tersebut?",
+   "opsi": {
+    "A": "Clofazimine",
+    "B": "Dapsone",
+    "C": "Ethionamide",
+    "D": "Rifampin",
+    "E": "Thalidomide"
+   },
+   "kunci": "B",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Dapsone",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Eritema nodosum leprosum (reaksi lepra tipe 2) bukan efek samping dapson; dapson menyebabkan hemolisis/methemoglobinemia/hipersensitivitas. Thalidomid justru terapi ENL. Kunci patut dipertanyakan.",
+    "usulan": "Perlu dicek ke dosen",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Eritema nodosum leprosum (reaksi lepra tipe 2) bukan efek samping dapson; dapson menyebabkan hemolisis/methemoglobinemia/hipersensitivitas. Thalidomid justru terapi ENL. Kunci patut dipertanyakan. Usulan kunci: Perlu dicek ke dosen."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-045",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 45,
+   "kodeSkimming": "O45",
+   "tipe": "mcq",
+   "subtopik": "prinsip-dasar-antibiotik",
+   "stem": "Manakah diantara obat berikut yang berasal dari mikroorganisme?",
+   "opsi": {
+    "A": "Streptomycin",
+    "B": "Cinnamon Oil",
+    "C": "Morphin",
+    "D": "Lanolin",
+    "E": "Sulfa"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Streptomycin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#prinsip-dasar-antibiotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-046",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 46,
+   "kodeSkimming": "O46",
+   "tipe": "1234",
+   "subtopik": "karbapenem-monobaktam-glikopeptida",
+   "stem": "Seorang pasien menderita infeksi kulit yang disebabkan S. aureus. Setelah dilakukan uji kepekaan antibiotic didapatkan S. aureus resisten Methicillin sensitive Vancomycin. Hal tersebut di bawah ini yang TIDAK BENAR untuk Vancomycin adalah (1) Termasuk glycopeptide (2) Kerjanya menghambat sintesis protein (3) Dapat menyebabkan otonefrotoksik (4) Pemberiannya secara oral",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#karbapenem-monobaktam-glikopeptida",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-047",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 47,
+   "kodeSkimming": "O47",
+   "tipe": "mcq",
+   "subtopik": "aminoglikosida",
+   "stem": "Wanita hamil, 23 tahun, menderita gonorrhea. Riwayat alergi amoxicillin. Khawatir akan ketidakpatuhan pasien dalam meminum obat secara teratur, anda mengobati pasien dengan single dose. Obat berikut yang akan anda pilih untuk kasus ini adalah",
+   "opsi": {
+    "A": "Tetracycline",
+    "B": "Cefixime",
+    "C": "Ceftriaxone",
+    "D": "Spectinomycin",
+    "E": "Ciprofloxacin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Spectinomycin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#aminoglikosida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Kunci spectinomycin padahal ceftriaxone ada di opsi; pada soal kembar #38 (tanpa spectinomycin) kuncinya ceftriaxone. Konsisten hanya bila alergi amoksisilin dianggap membatasi beta-laktam.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Kunci spectinomycin padahal ceftriaxone ada di opsi; pada soal kembar #38 (tanpa spectinomycin) kuncinya ceftriaxone. Konsisten hanya bila alergi amoksisilin dianggap membatasi beta-laktam."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-048",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 48,
+   "kodeSkimming": "O48",
+   "tipe": "mcq",
+   "subtopik": "antijamur-metronidazol-lintas-bab",
+   "stem": "Pernyataan di bawah ini yang BUKAN indikasi penggunaan Metronidazole adalah",
+   "opsi": {
+    "A": "Giardiasis",
+    "B": "Amoebiasis",
+    "C": "H. Pylori",
+    "D": "Trichomoniasis",
+    "E": "Leptospirosis"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Leptospirosis",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antijamur-metronidazol-lintas-bab",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-049",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 49,
+   "kodeSkimming": "O49",
+   "tipe": "mcq",
+   "subtopik": "tetrasiklin",
+   "stem": "Seorang dokter memberikan tetrasiklin kepada pasiennya untuk mengobati diare yang disebabkan oleh Vibrio cholera. Pernyataan di bawah ini tentang tetrasiklin yang TIDAK BENAR adalah",
+   "opsi": {
+    "A": "Broad spectrum",
+    "B": "Kelasi dengan logam multivalen",
+    "C": "Menyebabkan perubahan warna gigi",
+    "D": "Penghambatan reversibel ribosom 50S",
+    "E": "Bakteriostatik"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Penghambatan reversibel ribosom 50S",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#tetrasiklin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-050",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 50,
+   "kodeSkimming": "O50",
+   "tipe": "1234",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Seorang pasien didiagnosis TB Paru. Obat aktif yang harus ada dalam setiap regimen adalah (1) Isoniazid (2) Pyrazinamide (3) Rifampicin (4) Ethambuto",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-051",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 51,
+   "kodeSkimming": "O51",
+   "tipe": "mcq",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "An. Siska, 6 th, datang bersama ibunya dengan keluhan panas tinggi sudah 5 hari, disertai pusing, nyeri perut. Pada pemeriksaan didapat t= 39º C, Pemeriksaan lab IgM anti Salmonella positif. Regimen antibiotik yang dipilih untuk terapi empiris kasus di atas adalah",
+   "opsi": {
+    "A": "Tetracyclin",
+    "B": "Penicillin",
+    "C": "Cephalosporin",
+    "D": "Thiamphenicol",
+    "E": "Makrolide"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Thiamphenicol",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-052",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 52,
+   "kodeSkimming": "O52",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Seorang pasien TB Paru datang dengan keluhan kesemutan. Obat yang mungkin menyebabkan efek samping tersebut adalah",
+   "opsi": {
+    "A": "Streptomycin",
+    "B": "Rifampicin",
+    "C": "Isoniazid",
+    "D": "Pyrazinamide",
+    "E": "Ethambutol"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Isoniazid",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-053",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 53,
+   "kodeSkimming": "O53",
+   "tipe": "mcq",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "Ny. J, 29 tahun, menderita infeksi klamidia. Dia menggunakan karbamazepin untuk mengendalikan kejangnya. Obat berikut yang digunakan untuk mengobati infeksi dan mempengaruhi metabolisme karbamazepin adalah",
+   "opsi": {
+    "A": "Tetrasiklin",
+    "B": "Doksisiklin",
+    "C": "Eritromisin",
+    "D": "Ampisilin",
+    "E": "Azitromisin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Eritromisin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-054",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 54,
+   "kodeSkimming": "O54",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Laki-laki usia 50 tahun didiagnosis oleh dokter dengan tuberculosis kasus baru. Regimen obat yang diberikan untuk 2 bulan pertama, dengan sediaan kombipak (kombinasi paket) adalah",
+   "opsi": {
+    "A": "Isoniazid, Rifampin, Pyrazinamide, Pyridoxine",
+    "B": "Isoniazid, Ethambutol, Streptomycin, Pyridoxine",
+    "C": "Isoniazid, Rifampin, Rifabutin, Pyridoxine",
+    "D": "Streptomycin, Pyrazinamide, Ethambutol, Pyridoxine",
+    "E": "Isoniazid, Rifabutin, Streptomycin, Pyridoxine"
+   },
+   "kunci": "A",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Isoniazid, Rifampin, Pyrazinamide, Pyridoxine",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Regimen fase intensif TB kasus baru di Indonesia (kombipak/KDT) adalah RHZE (2 bulan); kunci A (INH, rifampin, pirazinamid, piridoksin) tidak memuat etambutol, dan tidak ada opsi dengan RHZE.",
+    "usulan": "Perlu dicek ke dosen",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Regimen fase intensif TB kasus baru di Indonesia (kombipak/KDT) adalah RHZE (2 bulan); kunci A (INH, rifampin, pirazinamid, piridoksin) tidak memuat etambutol, dan tidak ada opsi dengan RHZE. Usulan kunci: Perlu dicek ke dosen."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-055",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 55,
+   "kodeSkimming": "O55",
+   "tipe": "1234",
+   "subtopik": "penisilin",
+   "stem": "Hal tersebut di bawah ini yang benar untuk Clavulanic acid adalah (1) Suatu betalaktamase inhibitor (2) Potensi sebagai anti infeksi sangat kecil (3) Kerjanya mengikat betalaktamase (4) Termasuk golongan makrolid",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#penisilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-056",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 56,
+   "kodeSkimming": "O56",
+   "tipe": "mcq",
+   "subtopik": "aminoglikosida",
+   "stem": "Hal tersebut di bawah ini BENAR untuk Gentamisin adalah",
+   "opsi": {
+    "A": "Tidak ada efek samping ototoksik",
+    "B": "Cara kerjanya menghambat sintesis dinding sel",
+    "C": "Tidak ada efek samping nefrotoksik",
+    "D": "Pada infeksi sistemik tidak efektif diberikan per oral",
+    "E": "Termasuk kelompok makrolid"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Pada infeksi sistemik tidak efektif diberikan per oral",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#aminoglikosida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-057",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 57,
+   "kodeSkimming": "O57",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Pernyataan di bawah ini benar tentang efek samping obat antimycobacterium dan obat yang kemungkinan dapat menyebabkan adalah",
+   "opsi": {
+    "A": "Pyrazinamid dapat menyebabkan gangguan keseimbangan",
+    "B": "Ethambutol dapat menyebabkan gangguan penglihatan",
+    "C": "Streptomycin dapat menyebabkan hepatotoksik",
+    "D": "Isoniazid dapat menyebabkan nephrotoksik",
+    "E": "Rifampin dapat menyebabkan gangguan pengdengaran"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ethambutol dapat menyebabkan gangguan penglihatan",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-058",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 58,
+   "kodeSkimming": "O58",
+   "tipe": "mcq",
+   "subtopik": "prinsip-dasar-antibiotik",
+   "stem": "Nn. Bunga, 28 tahun, mendapat terapi antibiotik parenteral karena post operasi appendisitis perforasi dengan peritonitis. Setelah 14 hari terapi antibiotik tersebut, Nn. Bunga mengalami diare cair sering dengan pus dan mukos. Hal ini diduga kuat karena efek samping penggunaan antibiotik yang diberikan kepadanya. Pasien di atas mengalami keadaan karena efek samping obat antibiotik yang disebut",
+   "opsi": {
+    "A": "Disentri amoeba",
+    "B": "Kolera",
+    "C": "Pseudomembran colitis",
+    "D": "Gastroenteritis akut",
+    "E": "Disentri basiler"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Pseudomembran colitis",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#prinsip-dasar-antibiotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-059",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 59,
+   "kodeSkimming": "O59",
+   "tipe": "mcq",
+   "subtopik": "penisilin",
+   "stem": "Seorang wanita 68 tahun terjangkit S. epidermidis yang sensitif terhadap metisilin. Seorang konsultan penyakit menular merekomendasikan penggunaan penisilin yang tahan terhadap penisilinase. Manakah dari obat berikut yang resisten terhadap penisilinase?",
+   "opsi": {
+    "A": "Piperacillin",
+    "B": "Oxacillin",
+    "C": "Ampicillin",
+    "D": "Asam kalvulanat",
+    "E": "Amoxicillin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Oxacillin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#penisilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-061",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 61,
+   "kodeSkimming": "O61",
+   "tipe": "mcq",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "Pak Gendut 67 tahun datang ke dokter dengan keluhan batuk berdahak. Sputum kental berwarna kuning. Pak Gendut juga mengeluh badannya panas, menggigil, dan lemah. Sebelumnya pernah alergi Amoxicillin. Tekanan darah 150/90 mmHg, RR 35x/menit, dan suhu 39 C. Pada jari-jari terdapat clubbing. Hasil foto rontgen terdapat konsolidasi pada lobus kanan tengah. Pewarnaan Gram menunjukkan hasil gramp positif. Regimen antibiotik yang dipilih untuk terapi empiris kasus di atas adalah",
+   "opsi": {
+    "A": "Clindamycin",
+    "B": "Azithromycin",
+    "C": "Penicillin",
+    "D": "Cephalosporin",
+    "E": "Chlorampenicol"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Azithromycin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-062",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 62,
+   "kodeSkimming": "O62",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Terapi antilepra untuk multibasiler yang dibawa pulang untuk diminum selama 1 bulan adalah",
+   "opsi": {
+    "A": "Clofazimine 100 mg dan Dapsone 50 mg",
+    "B": "Clofazimine 200 mg dan Dapsone 50 mg",
+    "C": "Clofazimine 50 mg dan Dapsone 100 mg",
+    "D": "Clofazimine 100 mg dan Dapsone 200 mg",
+    "E": "Clofazimine 300 mg dan Dapsone 200 mg"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Clofazimine 50 mg dan Dapsone 100 mg",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-063",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 63,
+   "kodeSkimming": "O63",
+   "tipe": "mcq",
+   "subtopik": "karbapenem-monobaktam-glikopeptida",
+   "stem": "Seorang wanita 37 tahun dirawat dengan obat kombinase: imipenem dan cilastatin. Pernyataan berikut ini alasan pengguanaan adalah",
+   "opsi": {
+    "A": "Menghambat kerusakan imipenem oleh dipeptidase tubulus ginjal",
+    "B": "Meningkatkan penyerapan imipenem secara oral",
+    "C": "Menurunkan kejadian mual dan muntah akibat imipenem",
+    "D": "Menghambat beta-laktamase",
+    "E": "Menghambat kemungkinan reaksi alergi pada pasien yang mengalami reaksi alergi terhadap antibiotik beta-laktam lainnya"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Menghambat kerusakan imipenem oleh dipeptidase tubulus ginjal",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#karbapenem-monobaktam-glikopeptida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-064",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 64,
+   "kodeSkimming": "O64",
+   "tipe": "mcq",
+   "subtopik": "sefalosporin",
+   "stem": "Seorang pria 43 tahun mengalami perbaikan klinis dari pneumonia. Ia akan mendapat switch antibiotic treatment dari IV ke orat. Manakah dari cephalosporin berikut yang memiliki sediaan oral",
+   "opsi": {
+    "A": "Cefuroxime",
+    "B": "Cefazolin",
+    "C": "Cefritiaxone",
+    "D": "Cefepime",
+    "E": "Ceftazidime"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cefuroxime",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sefalosporin",
+   "freq": 4,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-065",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 65,
+   "kodeSkimming": "O65",
+   "tipe": "mcq",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "Grey baby syndrorne adalah sindrom klinis syok, pucat, dan sianosis yang terjadi pada bayi. Obat yang terkait dengan munculnya Grey baby syndrome adalah",
+   "opsi": {
+    "A": "Chloramphenicol",
+    "B": "Tetracycline",
+    "C": "Isoniazid",
+    "D": "Diuretics",
+    "E": "Oral contraceptives"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Chloramphenicol",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-066",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 66,
+   "kodeSkimming": "O66",
+   "tipe": "1234",
+   "subtopik": "karbapenem-monobaktam-glikopeptida",
+   "stem": "Seorang pasien menderita infeksi kulit yang disebabkan S. aureus. Setelah dilakukan uji kepekaan antibiotik didapatkan S. aureus resisten Methicillin sensitif Vancomycin. Hal tersebut di bawah ini yang TIDAK BENAR untuk Vancomycin adalah: (1) termasuk glycopeptide (2) kerjanya menghambat sintesis protein (3) dapat menyebabkan otonefrotoksik (4) pemberiannya secara oral",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#karbapenem-monobaktam-glikopeptida",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-067",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 67,
+   "kodeSkimming": "O67",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Wanita, 20 tahun, datang ke dokter dengan keluhan terdapat beberapa bercak pada punggungnya, dan disertai dengan adanya mati rasa. Setelah dilakukan pemeriksaan, oleh dokter yang merawat didiagnosis dengan lepra pausi basiler. Obat antilepra di bawah ini tepat diberikan untuk pasien tersebut, adalah...",
+   "opsi": {
+    "A": "Rifampin 300 mg + 150 mg dan Dapsone 50 mg",
+    "B": "Rifampin 2 x 300 mg dan Dapsone 100 mg",
+    "C": "Rifampin 300 mg + 100 mg dan Dapsone 100 mg",
+    "D": "Rifampin 2 x 100 mg dan Dapsone 200 mg",
+    "E": "Rifampin 2 x 150 mg dan Dapsone 150 mg"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Rifampin 2 x 300 mg dan Dapsone 100 mg",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-068",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 68,
+   "kodeSkimming": "O68",
+   "tipe": "mcq",
+   "subtopik": "sefalosporin",
+   "stem": "Laki-laki 21 tahun datang ke klinik dengan keluhan nyeri saat kencing dan keluar nanah dari lubang penis. Pewarnaan gram terhadap uretral eksudat menunjukkan diplococci gram negatif diantara sel PMN. Pasien menyatakan kepada perawat klinik bahwa dia sudah tidak makan selama 2 hari. Pengobatan yang paling sesuai untuk gonorrhea pada pasien ini adalah:",
+   "opsi": {
+    "A": "Vancomycin secara IM single dose",
+    "B": "Amoxicillin oral selama 7 hari",
+    "C": "Ceftriaxone secara IM single dose",
+    "D": "Tetracycline oral selama 7 hari",
+    "E": "Procaine penicillin G secara IM single dose + 1 g probenecid"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ceftriaxone secara IM single dose",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sefalosporin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-069",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 69,
+   "kodeSkimming": "O69",
+   "tipe": "mcq",
+   "subtopik": "sulfonamid-kotrimoksazol",
+   "stem": "Seorang penderita laki-laki (32 tahun) datang dengan demam. Pada pemeriksaan laboratorium didapatkan leukosit urin banyak dan pada pemeriksaan darah ada leukositosis. Kemudian diterapi dengan suatu antimikroba. Setelah beberapa jam pemberian antimikroba tersebut, terjadi Steven Johnson Syndrom, yang paling mungkin merupakan adverse reaction akibat:",
+   "opsi": {
+    "A": "Ciprofloxacin",
+    "B": "Garamycin",
+    "C": "Doxycyclin",
+    "D": "Cotrimoxazole",
+    "E": "Carbenicillin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Cotrimoxazole",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sulfonamid-kotrimoksazol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-070",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 70,
+   "kodeSkimming": "O70",
+   "tipe": "mcq",
+   "subtopik": "aminoglikosida",
+   "stem": "Wanita hamil, 23 tahun, menderita gonorrhoe. Riwayat alergi amoxicilin. Khawatir akan ketidakpatuhan pasien dalam meminum obat secara teratur, anda mengobati pasien dengan single dose. Obat berikut yang akan anda pilih untuk kasus ini adalah:",
+   "opsi": {
+    "A": "Tetracycline",
+    "B": "Cefixime",
+    "C": "Ceftriaxone",
+    "D": "Ciprofloxacin",
+    "E": "Spectinomycin"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Spectinomycin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#aminoglikosida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Lihat soal kembar #38 dan #47 pada bab ini (kunci spectinomycin hanya bila ceftriaxone dianggap berisiko pada alergi amoksisilin).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Lihat soal kembar #38 dan #47 pada bab ini (kunci spectinomycin hanya bila ceftriaxone dianggap berisiko pada alergi amoksisilin)."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-071",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 71,
+   "kodeSkimming": "O71",
+   "tipe": "mcq",
+   "subtopik": "makrolida-linkosamid-kloramfenikol",
+   "stem": "Pak Gendut, 67 tahun, datang ke dokter dengan keluhan batuk berdahak. Sputum kental berwarna kuning. Pak Gendut juga mengeluh badannya panas, menggigil, dan lemah. Sebelumnya pernah alergi Amoxicillin. Tekanan darah 150/90 RR 36x/minute dan suhu 390C. Pada jari-jari terdapat clubbing. Hasil foto rontgen terdapat konsolidasi pada lobus kanan tengah. Pewarnaan Gram menunjukkan basil gram positif. Regimen antibiotik yang dipilih untuk terapi empiris kasus di atas adalah:",
+   "opsi": {
+    "A": "Chloramphenicol",
+    "B": "Azithromycin",
+    "C": "Clindamycin",
+    "D": "Penicillin",
+    "E": "Cephalosporin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Azithromycin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-072",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 72,
+   "kodeSkimming": "O72",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Wanita 25 tahun, datang ke dokter dengan keluhan sesak dan batuk berdarah. Setelah dilakukan pemeriksaan, oleh dokter yang merawat didiagnosis dengan tuberkulosis. Setelah terapi first line drug selama 1 bulan, pasien tersebut mengalami hepatotoksisitas, dan setelah dilakukan pemeriksaan, pasien tersebut harus menghentikan pengobatan pyrazinamide. Pernyataan di bawah ini tentang akibat penghentian pyrazinamide, adalah..",
+   "opsi": {
+    "A": "Lama pengobatan pasien tersebut menjadi memanjang",
+    "B": "Pengobatan pasien tersebut harus diulang dari awal",
+    "C": "Pasien tersebut harus mendapat ethambutol untuk mencegah resistensi",
+    "D": "Perjalanan pengobatan pasien tersebut tidak berdampak apa-apa",
+    "E": "Pasien tersebut dikategorikan sebagai pasien dengan multidrug resisten (MDR)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Lama pengobatan pasien tersebut menjadi memanjang",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-073",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 73,
+   "kodeSkimming": "O73",
+   "tipe": "mcq",
+   "subtopik": "tetrasiklin",
+   "stem": "Wanita 24 tahun menderita primary syphilis, terdapat riwayat alergi penicillin, sehingga tetracycline akan digunakan untuk terapi infeksi tersebut. Pernyataan di bawah ini yang TIDAK BENAR tentang penggunaan obat tetracycline pada kasus ini adalah:",
+   "opsi": {
+    "A": "Tidak diminum bersama antasid",
+    "B": "Diminum selama 15 hari",
+    "C": "Dapat menyebabkan iritasi saluran cema",
+    "D": "Dapat menyebabkan fanconi sindrom bila out of date",
+    "E": "Diminum bersama susu yogurt untuk mencegah vaginal candidiasis"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Diminum bersama susu yogurt untuk mencegah vaginal candidiasis",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#tetrasiklin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-074",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 74,
+   "kodeSkimming": "O74",
+   "tipe": "mcq",
+   "subtopik": "penisilin",
+   "stem": "Seorang wanita 68 tahun terjangkit infeksi S. epidermidis. Seorang konsultan penyakit menular merekomendasikan penggunaan penisilin yang tahan terhadap penisilinase. Manakah dari obat benkut yang resisten terhadap penisilinase:",
+   "opsi": {
+    "A": "Ampicillin",
+    "B": "Clavulanic acid",
+    "C": "Piperacillin",
+    "D": "Amoxicillin",
+    "E": "Oxacillin"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Oxacillin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#penisilin",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-075",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 75,
+   "kodeSkimming": "O75",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Wanita 25 tahun, dilakukan pemeriksaan BTA oleh dokter karena secara intensif dan cukup lama telah merawat anaknya yang terdiagnosis tuberkulosis. Pada hasil pemeriksaan didapatkan hasil BTA positif, walaupun pasien tersebut tidak menunjukkan gejala dan tanda tuberkulosis. Setelah dilakukan pemeriksaan, oleh dokter yang merawat didiagnosis dengan infeksi laten tuberkulosis (LTBI). Obat antituberkulosis di bawah ini tepat diberikan untuk pasien tersebut, adalah..",
+   "opsi": {
+    "A": "Rifabutin, pemberian sehari sekali, selama 6 bulan",
+    "B": "Isoniazid dan Rifabutin, pemberian seminggu sekali, selama 3 bulan",
+    "C": "Isoniazid dan Rifampin, pemberian sehari sekali, selama 3 bulan",
+    "D": "Isoniazid, pemberian seminggu sekali, selama 6 bulan",
+    "E": "Rifampin, pemberian sehari sekali, selama 6 bulan"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Isoniazid dan Rifampin, pemberian sehari sekali, selama 3 bulan",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-076",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 76,
+   "kodeSkimming": "O76",
+   "tipe": "mcq",
+   "subtopik": "sulfonamid-kotrimoksazol",
+   "stem": "Pernyataan berikut mengenai kombinasi Trimethoprim dan sulfamethoxazole adalah benar, KECUALI:",
+   "opsi": {
+    "A": "Memiliki target yang sama dalam penghambatan sintesis asam folat",
+    "B": "Sifat bakterisidal",
+    "C": "Dapat diberikan secara oral",
+    "D": "Kombinasi sinergis",
+    "E": "Kombinasi rasionya adalah 1:5"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Memiliki target yang sama dalam penghambatan sintesis asam folat",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sulfonamid-kotrimoksazol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-077",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 77,
+   "kodeSkimming": "O77",
+   "tipe": "mcq",
+   "subtopik": "fluorokuinolon",
+   "stem": "Seorang laki-laki 34 tahun didiagnosis tendonitis pada tendon Achilles-nya. Manakah dari antibiotik berikut yang dapat dicurigai sebagai penyebab tendonitis:",
+   "opsi": {
+    "A": "Tetracycline",
+    "B": "Ciprofloxacin",
+    "C": "Amoxicillin",
+    "D": "Chioramphenicol",
+    "E": "Cotrimoxazole"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ciprofloxacin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#fluorokuinolon",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-079",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 79,
+   "kodeSkimming": "O79",
+   "tipe": "1234",
+   "subtopik": "fluorokuinolon",
+   "stem": "Wanita, 26 tahun, datang dengan keluhan nyeri panas terbakar saat kencing. Disertai demam ringan sehari sebelumnya dan nyeri pinggang belakang. Pada pemeriksaan didapatkan suhu meningkat, tekanan darah dan nadi normal. Didapatkan nyeri ketuk pinggang belakang kanan. Laboratorium menunjukkan leukositosis, leukosit meningkat pada urin, dan batang gram negatif. Darah dikirim laboratorium mikrobiologi untuk kultur. Diagnosis awal adalah pyelonephritis yang disebabkan E. Coli atau batang gram negatif lainnya. Jika gejalanya tidak berat dan pasien dapat minum obat peroral maka pasien dapat menjalani rawat jalan, maka antibiotik apa yang paling sesuai untuk pasien ini: (1) Ciprofloxacin (2) Ceftriaxone (3) Cotrimoxazole (4) Clindamycin",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#fluorokuinolon",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Stem meminta obat peroral; ceftriaxone bersifat parenteral sehingga (2) tidak sesuai, kunci B (siprofloksasin, kotrimoksazol) sejalan.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Stem meminta obat peroral; ceftriaxone bersifat parenteral sehingga (2) tidak sesuai, kunci B (siprofloksasin, kotrimoksazol) sejalan."
+  },
+  {
+   "id": "antibiotik-antimikobakterial-080",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 80,
+   "kodeSkimming": "O80",
+   "tipe": "1234",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Prinsip pemberian obat TB fase intensif (IP) dan fase lanjutan (CP) adalah: (1) Obat pada IP diberikan selama 2 bulan dan CP diberikan 4 bulan (2) Obat pada IP dan CP diberikan setiap hari (3) Obat pada IP adalah RHZE, CP adalah RH (4) Jika sputum negative, maka CP diberikan setiap 2 hari sekali",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-081",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 81,
+   "kodeSkimming": "O81",
+   "tipe": "mcq",
+   "subtopik": "antijamur-metronidazol-lintas-bab",
+   "stem": "Seorang pasien dirawat dengan komplikasi infeksi jamur Candida albicans. Oleh dokter diberikan obat antifungal intra vena yang memiliki cara kerja berikatan dengan ergosterol dan membuat Iubang pada sel membrane, menyebabkan keluarnya komponen intraselular. Obat yang bekerja sinergis dengan obat tersebut adalah:",
+   "opsi": {
+    "A": "Amphotericin B",
+    "B": "Terbinafine",
+    "C": "Flucytosine",
+    "D": "Ketoconazole",
+    "E": "Griseofulvin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Flucytosine",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antijamur-metronidazol-lintas-bab",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-082",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 82,
+   "kodeSkimming": "O82",
+   "tipe": "mcq",
+   "subtopik": "sulfonamid-kotrimoksazol",
+   "stem": "Seorang bayi, 10 bulan (8 kg), dibawa ke Puskesmas dengan keluhan panas sejak 2 hari yang lalu, disertai penurunan nafsu makan dan rewel. Anak tampak mengedan dan menjerit saat berkemih. Pada pemeriksaan fisik suhu 37,8 ̊C, nadi 100 x/menit, RR 28x/menit, terdapat fimosis. Pada urinalisis terdapat leukosituri. Diagnosis infeksi saluran kemih. Dokter meresepkan antibiotik oral kombinasi Trimethoprim dan antibiotik golongan Sulfa, yakni",
+   "opsi": {
+    "A": "Sulfamethoxazole",
+    "B": "Sulfasalazine",
+    "C": "Sulfacetamide",
+    "D": "Sulfadiazine",
+    "E": "Sulfadoxine"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Sulfamethoxazole",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sulfonamid-kotrimoksazol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-083",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 83,
+   "kodeSkimming": "O83",
+   "tipe": "mcq",
+   "subtopik": "prinsip-dasar-antibiotik",
+   "stem": "Manakah obat berikut ini yang perhitungan dosisnya berdasar berat badan nyata?",
+   "opsi": {
+    "A": "Digiroxin",
+    "B": "Streptomycin",
+    "C": "Kanamycin",
+    "D": "Gentamycin",
+    "E": "Benzodiazepin"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Benzodiazepin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#prinsip-dasar-antibiotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-084",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 84,
+   "kodeSkimming": "O84",
+   "tipe": "mcq",
+   "subtopik": "prinsip-dasar-antibiotik",
+   "stem": "Pemberian antibiotika untuk otitis media purulenta pada anak adalah melalui:",
+   "opsi": {
+    "A": "Subkutan",
+    "B": "Peroral",
+    "C": "Intramuskular",
+    "D": "Topikal",
+    "E": "Per-otic"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Peroral",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#prinsip-dasar-antibiotik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-085",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 85,
+   "kodeSkimming": "O85",
+   "tipe": "mcq",
+   "subtopik": "aminoglikosida",
+   "stem": "Ny Mimi (25 th) setelah diperiksa dan didiagnosis oleh dokternya, maka diperlukan injeksi Gentamicin untuk penyakitnya. Bila sediaan injeksi Gentamycin yang ada 40 mg/ml dalam 1 ampul =2 ml , dosis Gentamisin yang diberikan 3.6mg/KgBB/hari , berat badan pasien 50 Kg. Berapakah yang disuntikkan tiap 8 jam ?",
+   "opsi": {
+    "A": "0.20 ml",
+    "B": "0.25 ml",
+    "C": "0.50 ml",
+    "D": "0, 33 ml",
+    "E": "1,50 ml"
+   },
+   "kunci": "E",
+   "status_kunci": "terverifikasi-sumber",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): cocok dengan perhitungan: 3,6 × 50 = 180 mg/hari ÷ 3 = 60 mg ÷ 40 mg/mL = 1,5 mL",
+   "pembahasan": {
+    "benar": "Jawaban: 1,50 ml",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#aminoglikosida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-086",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 86,
+   "kodeSkimming": "O86",
+   "tipe": "mcq",
+   "subtopik": "fluorokuinolon",
+   "stem": "Seorang wanita, 55 tahun, datang ke praktik anda dengan nyeri perut sejak 2 hari yang lalu. Nyeri dimulai dari perut kemudian menjalar ke pinggang. Pasien juga mengeluhkan demam sejak 2 hari yang lalu. Keluhan mual juga dialami oleh pasien sejak 2 hari yang lalu, yang menyebabkan natsu makan pasien menurun. Pasien mengeluhkan sering BAK, dan nyeri saat berkemih. Pasien memiliki kebiasaan sering menahan kencing dan sedikit minum air putih. Pasien secara rutin mengkonsumsi suplemen kalsium km memasuki masa menopause. Pada pemeriksaan fisik tekanan darah 120/80, nadi 90 x/menit, RR 20 x/menit, suhu 38,2°C. didapatkan nyeri CVA (costo vertebral angle). Pada pemeriksaan urin lengkap didapatkan leukosituri dan bakteriuni. Diagnosis pielonefritis akut. Dokter meresepkan antibiotik fluoroquinolone oral yang diberikan 1 kali sehari selama 1 minggu, yakni:",
+   "opsi": {
+    "A": "Nalidixic acid",
+    "B": "Levofloxacin",
+    "C": "Moxifloxacin",
+    "D": "Ciprofloxacin",
+    "E": "Norfloxacin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Levofloxacin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#fluorokuinolon",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-087",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 87,
+   "kodeSkimming": "O87",
+   "tipe": "mcq",
+   "subtopik": "antimikobakterial-tb-kusta",
+   "stem": "Wanita 25 tahun, datang ke dokter dengan keluhan sesak dan batuk berdarah. Setelah dilakukan pemeriksaan, oleh dokter yang merawat didiagnosis dengan tuberkulosis pasien baru. Pernyataan di bawah ini TIDAK benar tentang edukasi yang harus Anda sampaikan sebagai dokter yang merawat, tentang pengobatan tuberkulosis, adalah...",
+   "opsi": {
+    "A": "Pasien minum obat sebelum tidur malam, untuk menghindari rasa mual tidak enak di perut,",
+    "B": "Urine pasien akan bersama kemerahan hasil metabolisme salah satu obat tuberkulosis",
+    "C": "Perlu menjaga makanan yang bergizi, karena termasuk faktor penting kesembuhan",
+    "D": "Pada pasien ibu hamil tidak ada pengurangan obat maupun dosis pada regimen tuberkulosis",
+    "E": "Pasien diharapkan kontrol yang pertama 2 bulan lagi, setelah fase intensif selesai"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Pasien diharapkan kontrol yang pertama 2 bulan lagi, setelah fase intensif selesai",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-088",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 88,
+   "kodeSkimming": "O88",
+   "tipe": "mcq",
+   "subtopik": "antijamur-metronidazol-lintas-bab",
+   "stem": "Wanita 25 tahun, mendapat terapi amphotericin B secara infus karena didiagnosis dengan aspergilosis invasif. Efek samping yang dapat terjadi setelah beberapa hari pemberian, adalah..",
+   "opsi": {
+    "A": "Hipotensi",
+    "B": "Mual dan muntah",
+    "C": "Hipomagnesia dan hipokalemia",
+    "D": "Demam dan menggigil",
+    "E": "Spasme otot"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Hipomagnesia dan hipokalemia",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#antijamur-metronidazol-lintas-bab",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-090",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 90,
+   "kodeSkimming": "O90",
+   "tipe": "1234",
+   "subtopik": "sulfonamid-kotrimoksazol",
+   "stem": "Pernyataan berikut yang benar mengenai kombinasi Trimethoprim dan sulfamethoxazole adalah : (1) Kombinasi sinergis (2) Kombinasi rasio Trimethoprim: Sulfamethoxazole adalah 1:5 (3) Sifat bakterisidal (4) Dapat diberikan secara oral",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#sulfonamid-kotrimoksazol",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antibiotik-antimikobakterial-091",
+   "bab": "antibiotik-antimikobakterial",
+   "ujian": "UAB",
+   "nomorAsli": 91,
+   "kodeSkimming": "O91",
+   "tipe": "mcq",
+   "subtopik": "karbapenem-monobaktam-glikopeptida",
+   "stem": "Obat ini dapat digunakan untuk infeksi methicillin-resistant Staphylococcus aureus:",
+   "opsi": {
+    "A": "Vancomycin",
+    "B": "Piperacillin + Tazobactam",
+    "C": "Aztreonam",
+    "D": "Oxacillin",
+    "E": "Clavulanic acid"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Vancomycin",
+    "opsi": {}
+   },
+   "tautanBagian": "antibiotik-antimikobakterial#karbapenem-monobaktam-glikopeptida",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  }
+ ]
+}

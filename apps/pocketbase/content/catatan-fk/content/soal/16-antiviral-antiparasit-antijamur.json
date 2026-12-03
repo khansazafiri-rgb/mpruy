@@ -1,0 +1,1833 @@
+{
+ "bab": "antiviral-antiparasit-antijamur",
+ "ujian": "UAB",
+ "judul": "Antiviral, Antiparasit (Protozoa/Malaria), Antihelmintik & Antijamur",
+ "jumlah": 56,
+ "soal": [
+  {
+   "id": "antiviral-antiparasit-antijamur-001",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 1,
+   "kodeSkimming": "P1",
+   "tipe": "short",
+   "subtopik": "antijamur",
+   "stem": "Perbandingan ketoconazole dan intraconazole  [Pilihan di tabulasi: A. Bioavailability Itraconaozle lebih baik]",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Itraconazole tidak menembus sawar darah otak & tidak menyebabkan gangguan hormonal (opsi pada sheet asli tidak lengkap)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Itraconazole tidak menembus sawar darah otak & tidak menyebabkan gangguan hormonal (opsi pada sheet asli tidak lengkap)",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Soal tanpa pilihan lengkap (hanya opsi A tercatat); kunci teks bebas.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Soal tanpa pilihan lengkap (hanya opsi A tercatat); kunci teks bebas."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-002",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 2,
+   "kodeSkimming": "P2",
+   "tipe": "short",
+   "subtopik": "antijamur",
+   "stem": "Pasien aspergillosis diterapi dengan... (pilihan terapi aspergillosis : Vori, Itra, Posi)  [Pilihan di tabulasi: A. Ketoconazole; B. Fluconazole]",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Voriconazole (atau Itraconazole / Posaconazole; bukan Ketoconazole/Fluconazole)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Voriconazole (atau Itraconazole / Posaconazole; bukan Ketoconazole/Fluconazole)",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Soal tanpa pilihan lengkap; voriconazole adalah pilihan utama aspergilosis invasif.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Soal tanpa pilihan lengkap; voriconazole adalah pilihan utama aspergilosis invasif."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-003",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 3,
+   "kodeSkimming": "P3",
+   "tipe": "short",
+   "subtopik": "antijamur",
+   "stem": "Gray Patch di rambut pakai?  [Pilihan di tabulasi: A. Ketoconazole per oral; B. Terbinafin per oral]",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Griseofulvin per oral (opsi c tidak tercantum di sheet asli)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Griseofulvin per oral (opsi c tidak tercantum di sheet asli)",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Soal tanpa pilihan lengkap (opsi C tidak tercatat); griseofulvin per oral lazim untuk tinea capitis.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Soal tanpa pilihan lengkap (opsi C tidak tercatat); griseofulvin per oral lazim untuk tinea capitis."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-004",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 4,
+   "kodeSkimming": "P4",
+   "tipe": "1234",
+   "subtopik": "antivirus-hepatitis-dan-hiv",
+   "stem": "Efek samping zidovudine: (1) Anemia (2) Trombositopenia (3) Neutropenia (4) Insomnia",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-hepatitis-dan-hiv",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-005",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 5,
+   "kodeSkimming": "P5",
+   "tipe": "1234",
+   "subtopik": "antivirus-hepatitis-dan-hiv",
+   "stem": "26. Seorang wanita 45 th ke rumah sakit swasta dengan keluhan mual, muntah, nyeri perut dan keadaan umum lemah. Dokter mendiagnosa wanita tersebut menderita hepatitis C dan merencanakan pemberian interferon. Interferon sebagai antivirus hepatitis bekerja dengan cara (1) Menghambat transkripsi (2) Menghambat translasi (3) Menghambat sintesis protein (4) Menghambat pematangan virus baru",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-hepatitis-dan-hiv",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-006",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 6,
+   "kodeSkimming": "P6",
+   "tipe": "mcq",
+   "subtopik": "antivirus-herpes-influenza-covid",
+   "stem": "Seorang laki-laki berusia 65 tahun, perokok dengan PPOK, mendapat vaksin influenza dari dokter. Selang beberapa hari ia demam, nyeri sendi dan otot. Tidak didapatkan sesak maupun tanda pneumonia. Oleh dokter didiagnosis influenza dan diberikan zanamivir. Antivirus zanamivir diberikan secara:",
+   "opsi": {
+    "A": "Oral",
+    "B": "IV",
+    "C": "IM",
+    "D": "SC",
+    "E": "Inhalasi"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Inhalasi",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-herpes-influenza-covid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-007",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 7,
+   "kodeSkimming": "P7",
+   "tipe": "mcq",
+   "subtopik": "antivirus-hepatitis-dan-hiv",
+   "stem": "MOA Zidovudine:",
+   "opsi": {
+    "A": "Menghambat DNA Polymerase"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Menghambat DNA Polymerase",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-hepatitis-dan-hiv",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-008",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 8,
+   "kodeSkimming": "P8",
+   "tipe": "mcq",
+   "subtopik": "antivirus-hepatitis-dan-hiv",
+   "stem": "Ny Wangi, 30 th, hamil 7 bln, positif mengidap HIV. Hasil pemeriksaan CD4 (410), profilaksis agr bayi tdk tertular virus HIV diberi antiHIV golongan NRTI yaitu:",
+   "opsi": {
+    "A": "Zidovudine",
+    "B": "Efavirenz",
+    "C": "Indinavir",
+    "D": "Delvirdine",
+    "E": "Nevirapine"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Zidovudine",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-hepatitis-dan-hiv",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-009",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 9,
+   "kodeSkimming": "P9",
+   "tipe": "mcq",
+   "subtopik": "antivirus-herpes-influenza-covid",
+   "stem": "A patient was diagnosed with CMV infection and given an antiviral drug. The drug has the following properties: it is a prodrug, requires viral enzymes in its metabolism, poor absorption in GIT, and causes neutropenia. The drug is",
+   "opsi": {
+    "A": "Cidofovir",
+    "B": "Ganciclovir",
+    "C": "Famciclovir",
+    "D": "Valacyclovir",
+    "E": "Acyclovir"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ganciclovir",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-herpes-influenza-covid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-010",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 10,
+   "kodeSkimming": "P10",
+   "tipe": "mcq",
+   "subtopik": "antimalaria",
+   "stem": "Laki-laki 33 tahun datang ke dokter praktek swasta, karena 2 minggu lagi ia akan bepergian ke Flores, daerah endemis chloroquin-resisten P. falciparum. Kemoprofilaxis yang tepat pada kondisi di atas adalah..",
+   "opsi": {
+    "A": "Atovaquone, 1 minggu sebelum dan 4 minggu sesudah dari daerah endemis",
+    "B": "Clindamycin, 2 hari sebelum dan 4 minggu sesudah dari daerah endemis",
+    "C": "Chloroquin, 1 minggu sebelum dan 4 minggu sesudah dari daerah endemis",
+    "D": "Proguanin, 1 minggu sebelum dan 4 minggu sesudah dari daerah endemis",
+    "E": "Doxycycline, 2 hari sebelum dan 4 minggu sesudah dari daerah endemis"
+   },
+   "kunci": "E",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Doxycycline, 2 hari sebelum dan 4 minggu sesudah dari daerah endemis",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-011",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 11,
+   "kodeSkimming": "P11",
+   "tipe": "1234",
+   "subtopik": "antihelmintik",
+   "stem": "Obat taeniasis (1) Niclosamide (2) Albendazole (3) Praziquantel (4) Mebendazole",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antihelmintik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Albendazole juga aktif terhadap Taenia (terutama neurosistiserkosis), tetapi niclosamide dan praziquantel adalah pilihan taeniasis usus.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Albendazole juga aktif terhadap Taenia (terutama neurosistiserkosis), tetapi niclosamide dan praziquantel adalah pilihan taeniasis usus."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-012",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 12,
+   "kodeSkimming": "P12",
+   "tipe": "mcq",
+   "subtopik": "antimalaria",
+   "stem": "Wanita, 20 tahun kena malaria p. Falciparum",
+   "opsi": {
+    "A": "Quinin + Doxycyclin + Primaquin",
+    "B": "Artesunat + Lefu + Primaquin",
+    "C": "Chloroquin + Primaquin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Artesunat + Lefu + Primaquin",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-013",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 13,
+   "kodeSkimming": "P13",
+   "tipe": "mcq",
+   "subtopik": "antimalaria",
+   "stem": "Wanita p. Vivax penanganan",
+   "opsi": {
+    "A": "Quinin + Doxycycline + Primaquin",
+    "B": "Artesunat + lefu + Primaquin",
+    "C": "Chloroquin + Primaquin"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Chloroquin + Primaquin",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-014",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 14,
+   "kodeSkimming": "P14",
+   "tipe": "mcq",
+   "subtopik": "antimalaria",
+   "stem": "Utk mengobati Plasmodium Falciparum resisten Chloroquine:",
+   "opsi": {
+    "A": "ACT"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: ACT",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-015",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 15,
+   "kodeSkimming": "P15",
+   "tipe": "1234",
+   "subtopik": "antihelmintik",
+   "stem": "Seorang wanita 20 tahun mengeluh diare berdarah 3 (hari/minggu). Dari feses ditemukan telur Schistosoma. Terapinya: (1) Piperazine (2) Albendazole (3) (4) Praziquantel",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (4) saja",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antihelmintik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-016",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 16,
+   "kodeSkimming": "P16",
+   "tipe": "short",
+   "subtopik": "antimalaria",
+   "stem": "Obat chemoprophylaxis ibu hamil? (MALARIA?)",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Klorokuin (daerah sensitif) atau Meflokuin (daerah resisten); hindari Doksisiklin & Primakuin",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
+   "freq": 1,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Klorokuin (daerah sensitif) atau Meflokuin (daerah resisten); hindari Doksisiklin & Primakuin",
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Soal tanpa pilihan; kunci teks bebas (klorokuin/meflokuin; hindari doksisiklin dan primakuin pada hamil) sesuai prinsip.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Soal tanpa pilihan; kunci teks bebas (klorokuin/meflokuin; hindari doksisiklin dan primakuin pada hamil) sesuai prinsip."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-017",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 17,
+   "kodeSkimming": "P17",
+   "tipe": "mcq",
+   "subtopik": "antijamur",
+   "stem": "Wanita 20 thn, keputihan, sejak 2 minggu yang lalu. Cairan putih susu bentuk bulir nasi dan sangat gatal, hamil 24 mgg, pmx vulvovagina eritema dgn bercak putih pd dinding vagina, swab vagina: candida (+). Terapi yang tepat:",
+   "opsi": {
+    "A": "Terbenafine",
+    "B": "Nystatin",
+    "C": "Flukonazole",
+    "D": "Itraconazole",
+    "E": "Caspofungin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Nystatin",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-018",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 18,
+   "kodeSkimming": "P18",
+   "tipe": "mcq",
+   "subtopik": "antihelmintik",
+   "stem": "Anak perempuan, usia 5 tahun dibawa ibunya, keluhan gatal di sekitar anus terutama pd malam hari, pasien diterapi dgn Pyrantel Pamoate. Efek samping?",
+   "opsi": {
+    "A": "Gangguan penglihatan",
+    "B": "Peningkatan serum transaminase",
+    "C": "Rasa tidak enak di abdomen",
+    "D": "Peningkatan serum keratinase",
+    "E": "Gangguan pendengaran"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Rasa tidak enak di abdomen",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antihelmintik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-019",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 19,
+   "kodeSkimming": "P19",
+   "tipe": "1234",
+   "subtopik": "antivirus-herpes-influenza-covid",
+   "stem": "R/ Acyclovir 200 mg Gluc ad m.f pulv. No. XX S. 4.d.d.pulv.I Pernyataan yang benar adalah (1) Habis dalam 5 hari (2) 10 mg sekali minum (tiap minum tetap 200 mg karena resep racikan ) (3) Untuk mengobati varicella (4) Remedium cardinale merupakan antivirus golongan NRTI",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-herpes-influenza-covid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-020",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 20,
+   "kodeSkimming": "P20",
+   "tipe": "1234",
+   "subtopik": "ektoparasit-skabies-pedikulosis",
+   "stem": "Wanita, 20 tahun, keluhan rasa gatal di daerah kemaluan, sampai ke perut, dirasakan sejak 10 hari yg lalu, semakin hari semakin gatal, rasa gatal terutama dirasa saat malam hari, di daerah rambut kemaluan terdapat bintik-bintik hitam..... black dot dan eritema di daerah folikel rambut dan ekskoriasi. penatalaksanaan yang tepat dengan pemberian secara topikal: (1) Lindane (2) Ivermectin (3) Permethrin (4) Chloroquine",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#ektoparasit-skabies-pedikulosis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-021",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 21,
+   "kodeSkimming": "P21",
+   "tipe": "mcq",
+   "subtopik": "antimalaria",
+   "stem": "Wanita usia 20 thn panas tinggi dan menggigil sejak 5 hari yang lalu. Pasien dari Maluku 1 minggu yang lalu, hamil 24 minggu, tensi 120/80 mmHg, frekuensi napas 18 x/menit, temperatur suhu aksila 40,5°C, hapusan darah didapatkan Plasmodium Falciparum. Terapi yg tepat:",
+   "opsi": {
+    "A": "Quinine + Clindamycin",
+    "B": "Chloroquine + Dihydroartemisinin",
+    "C": "Artesunate + Lumefantrine",
+    "D": "Quinine + Doxycycline",
+    "E": "Artesunate + Sulfadoxine-Pyrimethamine"
+   },
+   "kunci": "A",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Quinine + Clindamycin",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Usia kehamilan 24 minggu = trimester 2: pedoman malaria (WHO dan Kemenkes) menganjurkan ACT pada trimester 2-3; kina + klindamisin dipakai pada trimester 1. Kunci A patut dipertanyakan.",
+    "usulan": "Perlu dicek ke dosen",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Usia kehamilan 24 minggu = trimester 2: pedoman malaria (WHO dan Kemenkes) menganjurkan ACT pada trimester 2-3; kina + klindamisin dipakai pada trimester 1. Kunci A patut dipertanyakan. Usulan kunci: Perlu dicek ke dosen."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-022",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 22,
+   "kodeSkimming": "P22",
+   "tipe": "1234",
+   "subtopik": "soal-lintas-bab-16",
+   "stem": "Dibawah ini termasuk obat golongan SSRI (1) Clorpheniramine (2) Sertraline (3) Imipramine TCA (4) Fluoxetine",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#soal-lintas-bab-16",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Soal tampak salah bab (SSRI, bukan antiinfeksi); kunci sesuai (sertraline, fluoxetine).",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Soal tampak salah bab (SSRI, bukan antiinfeksi); kunci sesuai (sertraline, fluoxetine)."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-023",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 23,
+   "kodeSkimming": "P23",
+   "tipe": "1234",
+   "subtopik": "ektoparasit-skabies-pedikulosis",
+   "stem": "Obat topikal scabies (1) Lindane (2) Ivermectin (3) Permethrin (4) Hydrocortisone",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#ektoparasit-skabies-pedikulosis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-024",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 24,
+   "kodeSkimming": "P24",
+   "tipe": "mcq",
+   "subtopik": "ektoparasit-skabies-pedikulosis",
+   "stem": "Obat berikut ini dapat diberikan pada pasien dengan infeksi scabies kecuali",
+   "opsi": {
+    "A": "Sulfur 2%",
+    "B": "Albendazole",
+    "C": "Ivermectin",
+    "D": "Benzil Benzoate",
+    "E": "Permetrin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Albendazole",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#ektoparasit-skabies-pedikulosis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-025",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 25,
+   "kodeSkimming": "P25",
+   "tipe": "mcq",
+   "subtopik": "antijamur",
+   "stem": "Seorang pasien dirawat dengan komplikasi infeksi jamur Candida albicans. Oleh dokter diberikan obat antifungal intra vena yang memiliki cara kerja berikatan dengan ergosterol dan membuat lubang pada membrane sel, menyebabkan keluarnya komponen intraselular. Obat apakah yang diberikan untuk pasien ini",
+   "opsi": {
+    "A": "Terbinafine",
+    "B": "Griseofulvin",
+    "C": "Amphotericin B",
+    "D": "Nystatin",
+    "E": "Clotrimazole"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Amphotericin B",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-026",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 26,
+   "kodeSkimming": "P26",
+   "tipe": "1234",
+   "subtopik": "ektoparasit-skabies-pedikulosis",
+   "stem": "R/ Cream Permethrin 5% 10 g tube No. I S ue uc Aturan pakai untuk resep di atas antara lain (1) Dioleskan tipis pada lesi kulit (2) Dioleskan ke seluruh tubuh (3) Dioleskan tiap malam selama 1 minggu (4) Dioleskan sekali, dibilas minimal setelah 8 jam",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#ektoparasit-skabies-pedikulosis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-027",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 27,
+   "kodeSkimming": "P27",
+   "tipe": "short",
+   "subtopik": "antijamur",
+   "stem": "The indication for using above medicine is  [Pilihan di tabulasi: A. Tinea capitis; B. Intestinal candidiasis; C. Oral candidiasis; D. Onychomycosis; E. Deep mycosis]",
+   "opsi": {},
+   "kunci": "",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: Gambar obat tidak terlampir pada sheet asli",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Gambar obat tidak terlampir pada sheet asli",
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Gambar obat tidak terlampir; pilihan tidak dapat dinilai.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Gambar obat tidak terlampir; pilihan tidak dapat dinilai."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-028",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 28,
+   "kodeSkimming": "P28",
+   "tipe": "mcq",
+   "subtopik": "antivirus-herpes-influenza-covid",
+   "stem": "Wanita 28th datang ke poliklinik dengan keluhan nyeri di kemaluan. Pada pemeriksaan di daoatkan vesikel bergerombol pada vulva vaginalis. Diagnosis penyakit tersebut adalah Herpes simplex. Obat yang digunakan:",
+   "opsi": {
+    "A": "Amantadine: Mencegah uncoating dari virus influenza",
+    "B": "Ribavirin: Analog Guanosine, menghambat sintesis mRNA virus(anti Influenza)",
+    "C": "Acyclovir: Menghambat DNApolimerase, sintesis DNA virus terhambat",
+    "D": "Zidovudine: Obat retrovirus NRTI",
+    "E": "Indinavir:"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Acyclovir: Menghambat DNApolimerase, sintesis DNA virus terhambat",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-herpes-influenza-covid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-029",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 29,
+   "kodeSkimming": "P29",
+   "tipe": "1234",
+   "subtopik": "antimalaria",
+   "stem": "Wanita usia 35 tahun datang ke puskesmas ingin konsultasi karena 2 minggu lagi dia akan ke flores, yang merupakan daerah endemis chloroquine-resistant P. Falciparum. Apakah kemoprofilaksis yang dapat diberikan untuk pasien tersebut? (1) Atovaquone dan Proguanil 1 hari sebelum dan 1 minggu setelah dari daerah endemis (2) Mefloquine 1 minggu sebelum dan 4 minggu setelah dari daerah endemis (3) Primaquine 1 hari sebelum dan 1 minggu setelah dari daerah endemis (4) Doxycycline 1 hari sebelum dan 1 minggu setelah dari daerah endemis",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-030",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 30,
+   "kodeSkimming": "P30",
+   "tipe": "1234",
+   "subtopik": "ektoparasit-skabies-pedikulosis",
+   "stem": "Wanita, 35 tahun, datang ke puskesmas dengan keluhan rasa gatal di daerah kemaluan, sampai ke perut. Keluhan dirasakan sejak 10 hari yang lalu, yang semakin hari rasa gatal semakin bertambah. Rasa gatal yang sangat terutama dirasa saat malam hari. Pasien juga mengeluh di daerah rambut kemaluan terdapat bintik-bintik hitam, dan terdapat juga di celana dalam. Pada pemeriksaan fisik didapatkan vital sign dalam batas normal. Terdapat black dot dan eritema di daerah folikel rambut dan ekskoriasi. Apakah penatalaksanaan yang tepat dengan pemberian secara topical? (1) Lindane (2) Sulfur (3) Permethrin (4) Ivermectin",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#ektoparasit-skabies-pedikulosis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-031",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 31,
+   "kodeSkimming": "P31",
+   "tipe": "1234",
+   "subtopik": "antihelmintik",
+   "stem": "Anak perempuan, usia 5 tahun dibawa ibunya ke puskesmas dengan keluhan gatal di sekitar anus terutama malam hari. Keluhan dirasa sekitar 2 minggu yang lalu. Selain itu pasien juga mengeluh tidak enak pada perutnya, tidak mau makan dan kadang mau mutah. Pasien tersebut mempunyai kebiasaan sering bermain di luar rumah dengan tidak memakai alas kaki. Sewaktu bermain di tanah anak tersebut sering memasukkan tangannya di dalam mulut. Dua hari yang lalu ibunya menemukan cacing kecil-kecil di duburnya. Apakah penatalaksanaan yang tepat untuk pasien tersebut? (1) Albendazole (2) Piperazine (3) Mebendazole (4) Oxantel pamoate",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "meragukan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antihelmintik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "meragukan",
+    "catatan": "Piperazin juga efektif untuk enterobiasis (lihat #43 yang menjadikannya kunci), tetapi kunci B (1),(3) mengeluarkannya. Inkonsisten dengan #43/#46.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Piperazin juga efektif untuk enterobiasis (lihat #43 yang menjadikannya kunci), tetapi kunci B (1),(3) mengeluarkannya. Inkonsisten dengan #43/#46."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-032",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 32,
+   "kodeSkimming": "P32",
+   "tipe": "1234",
+   "subtopik": "antihelmintik",
+   "stem": "Wanita, usia 35 tahun, datang ke puskesmas dengan keluhan diare berdarah sejak 3 hari yang lalu. Pasien juga mengeluhkan demam, nyeri kepala, mual, dan rasa tidak nyaman di perut, sejak 2 hari yang lalu. Pasien juga mengaku gatal-gatal di seluruh tubuh sejak 1 minggu yang lalu. Pada pemeriksaan fisik didapatkan vital sign dalam batas normal. Terdapat pembesaran hepar 2 cm di bawah costa. Pada pemeriksaan feces didapatkan telur Schistosoma. Apakah penatalaksanaan yang tepat untuk pasien tersebut? (1) Bithionol (2) Oxamniquine (3) Nitazoxanide (4) Praziquantel",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antihelmintik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-033",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 33,
+   "kodeSkimming": "P33",
+   "tipe": "1234",
+   "subtopik": "antijamur",
+   "stem": "Wanita, usia 35 tahun, datang ke puskesmas dengan keluhan keputihan sejak 2 minggu yang lalu. Oleh dokter pasien tersebut didiagnosis candidiasis, dan diterapi dengan Itraconazole. Dibandingkan dengan Ketoconazole, maka Itraconazole : (1) Dapat menembus sawar darah otak (2) Memiliki waktu paruh lebih panjang (3) Absorbsi obat tidak dipengaruhi oleh pH lambung (4) Penggunaan lama tidak menyebabkan gangguan hormonal",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-034",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 34,
+   "kodeSkimming": "P34",
+   "tipe": "1234",
+   "subtopik": "antivirus-hepatitis-dan-hiv",
+   "stem": "Efek samping yang dapat ditimbulkan obat antiretrovirus Zidovudine antara lain : (1) Anemia (2) Trombositopenia (3) Neutropenia (4) Insomnia",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (2), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-hepatitis-dan-hiv",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-035",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 35,
+   "kodeSkimming": "P35",
+   "tipe": "mcq",
+   "subtopik": "antijamur",
+   "stem": "Obat antifungal yang dapat digunakan sebagai terapi esophageal candidiasis, dengan pemberian minum per oral adalah",
+   "opsi": {
+    "A": "Caspofungin",
+    "B": "Itraconazole",
+    "C": "Nystatin",
+    "D": "Butenafine",
+    "E": "Griseofulvin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Itraconazole",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-036",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 36,
+   "kodeSkimming": "P36",
+   "tipe": "mcq",
+   "subtopik": "antijamur",
+   "stem": "The appropriate drug for treatment of dermatophyte onychomycosis is",
+   "opsi": {
+    "A": "Amphotericin B",
+    "B": "Ketoconazole",
+    "C": "Nystatin",
+    "D": "Terbinafine",
+    "E": "Caspofungin"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Terbinafine",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-037",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 37,
+   "kodeSkimming": "P37",
+   "tipe": "mcq",
+   "subtopik": "antimalaria",
+   "stem": "Obat antimalaria yang dapat digunakan sebagai kemoprofilaksis adalah",
+   "opsi": {
+    "A": "Artemisinin dengan regimen dosis per hari",
+    "B": "Mefloquine dengan regimen dosis per hari",
+    "C": "Doxycycline dengan regimen dosis per hari",
+    "D": "Atovaquone dengan regimen dosis per hari",
+    "E": "Chloroquine dengan regimen dosis per hari"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Doxycycline dengan regimen dosis per hari",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Yang dipakai harian adalah atovaquone-proguanil (bukan atovaquone tunggal); doksisiklin harian adalah kunci yang jelas.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Yang dipakai harian adalah atovaquone-proguanil (bukan atovaquone tunggal); doksisiklin harian adalah kunci yang jelas."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-038",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 38,
+   "kodeSkimming": "P38",
+   "tipe": "mcq",
+   "subtopik": "antivirus-hepatitis-dan-hiv",
+   "stem": "Bpk. AD, pasien laki-laki 35 tahun dengan HIV-positif dan bergejala, memiliki jumlah CD4 300 / mcL, dan viral RNA load 5000 kopi / mL. Perawatannya melibatkan tiga rejimen antivirus yang terdiri dari zidovudine, didanosine, dan ritonavir. Mekanisme ritonavir adalah",
+   "opsi": {
+    "A": "Menghambat fusi virus dan membran sel",
+    "B": "Mencegah integrasi gen proviral ke dalam DNA manusia",
+    "C": "Menghambat protease HIV untuk mengurangi produksi partikel infeksi HIV",
+    "D": "Menghambat DNA polimerase yang diarahkan oleh RNA virus (reverse transcriptase)",
+    "E": "Langsung memblokir DNA polimerase yang bergantung pada RNA dan DNA"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Menghambat protease HIV untuk mengurangi produksi partikel infeksi HIV",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-hepatitis-dan-hiv",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-039",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 39,
+   "kodeSkimming": "P39",
+   "tipe": "1234",
+   "subtopik": "antivirus-herpes-influenza-covid",
+   "stem": "Berikut adalah BENAR mengenai oseltamivir: (1) Bekerja dengan menghambat neuramidase (2) Bekerja dengan menghambat protease (3) Efektif untuk mengatasi influenza (4) Efektif untuk mengatasi SARS-CoV-2",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-herpes-influenza-covid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-040",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 40,
+   "kodeSkimming": "P40",
+   "tipe": "mcq",
+   "subtopik": "ektoparasit-skabies-pedikulosis",
+   "stem": "Kulit dalam keadaan hangat atau basah dapat meningkatkan absorbsi obat antiscabies topical di bawah ini, sehingga memudahkan timbulnya efek samping obat tersebut yaitu neurotoksik. Obat antiscabies tersebut adalah",
+   "opsi": {
+    "A": "Permetrine",
+    "B": "Ivermectin",
+    "C": "Lindane",
+    "D": "Sulfur",
+    "E": "Crotamiton"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Lindane",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#ektoparasit-skabies-pedikulosis",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-041",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 41,
+   "kodeSkimming": "P41",
+   "tipe": "mcq",
+   "subtopik": "antivirus-herpes-influenza-covid",
+   "stem": "Seorang wanita berusia 76 tahun yang sehat mengalami ruam di sisi dan punggungnya 5 hari yang lalu. Dia sekarang menggambarkan rasa sakit yang cukup di daerah tersebut. Dokter mencurigai infeksi virus Herpes zoster. Antivirus yang paling tepat adalah",
+   "opsi": {
+    "A": "Ritonavir",
+    "B": "Asiklovir",
+    "C": "Entecavir",
+    "D": "Oseltamivir",
+    "E": "Indinavir"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Asiklovir",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-herpes-influenza-covid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-042",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 42,
+   "kodeSkimming": "P42",
+   "tipe": "1234",
+   "subtopik": "antihelmintik",
+   "stem": "Seorang pasien didiagnosis onchocerciasis. Obat yang TIDAK BOLEH diberikan pada pasien ini adalah: (1) Albendazole (2) Ivermectine (3) Tiabendazole (4) DEC",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "D",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (4) saja",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antihelmintik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-043",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 43,
+   "kodeSkimming": "P43",
+   "tipe": "mcq",
+   "subtopik": "antihelmintik",
+   "stem": "Anak usia 4 tahun didiagnosis dokter dengan enterobius vermicularis (cacing kremi). Obat anthelmintic untuk indikasi terapi tersebut adalah",
+   "opsi": {
+    "A": "Piperazine",
+    "B": "Ivermectin",
+    "C": "Praziquantel",
+    "D": "Niclosamide",
+    "E": "Diethyl carbamazine"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Piperazine",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antihelmintik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-044",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 44,
+   "kodeSkimming": "P44",
+   "tipe": "mcq",
+   "subtopik": "antijamur",
+   "stem": "Pernyataan yang benar tentang fluconazole adalah",
+   "opsi": {
+    "A": "Memiliki waktu paruh yang lama",
+    "B": "Tidak dapat menembus blood brain barrier",
+    "C": "Bersifat larut lemak",
+    "D": "Broad spectrum",
+    "E": "Eliminasinya melalui hepar"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Memiliki waktu paruh yang lama",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-045",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 45,
+   "kodeSkimming": "P45",
+   "tipe": "1234",
+   "subtopik": "antihelmintik",
+   "stem": "Pernyataan berikut adalah BENAR tentang Albendazole (1) Absorpsi meningkat dengan makanan berlemak (2) Dapat diabsorbsi melalui kulit (3) Spektrum luas (4) Obat pilihan pertama untuk filariasis",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antihelmintik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-046",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 46,
+   "kodeSkimming": "P46",
+   "tipe": "mcq",
+   "subtopik": "antihelmintik",
+   "stem": "An. laki-laki 6 tahun diantar ibunya ke dokter, dengan keluhan gatal di daerah dubur. Setelah dilakukan pemeriksaan, oleh dokter yang merawat didiagnosis dengan enterobiasis. Obat antihelmintic di bawah ini yang tepat dapat diberikan oleh pasien tersebut, adalah:",
+   "opsi": {
+    "A": "Ivermectin",
+    "B": "Moxidectin",
+    "C": "Pyrantel Pamoate",
+    "D": "Piperazine",
+    "E": "Thiabendazole"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Pyrantel Pamoate",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antihelmintik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Piperazin (opsi D) juga efektif untuk enterobiasis; kunci pirantel pamoat adalah pilihan yang lebih lazim.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Piperazin (opsi D) juga efektif untuk enterobiasis; kunci pirantel pamoat adalah pilihan yang lebih lazim."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-047",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 47,
+   "kodeSkimming": "P47",
+   "tipe": "mcq",
+   "subtopik": "antimalaria",
+   "stem": "Obat anti-malaria yang dapat membunuh hypnozoite adalah:",
+   "opsi": {
+    "A": "Primaquine",
+    "B": "Quinine",
+    "C": "Artemisinin",
+    "D": "Doxycycline",
+    "E": "Chloroquine"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Primaquine",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-048",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 48,
+   "kodeSkimming": "P48",
+   "tipe": "mcq",
+   "subtopik": "antivirus-hepatitis-dan-hiv",
+   "stem": "Obat NNRTI yang diberikan pada pasien koinfeksi dengan TB adalah:",
+   "opsi": {
+    "A": "Efavirenz",
+    "B": "Stavudine",
+    "C": "Lamivudine",
+    "D": "Nevirapine",
+    "E": "Zidovudine"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Efavirenz",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-hepatitis-dan-hiv",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-049",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 49,
+   "kodeSkimming": "P49",
+   "tipe": "mcq",
+   "subtopik": "antijamur",
+   "stem": "Wanita 25 tahun, datang ke dokter dengan keluhan sesak, batuk darah dan demam. Setelah dilakukan pemeriksaan, oleh dokter yang merawat didiagnosis dengan aspergilosis bronkopulmonal. Obat antijamur di bawah ini yang tepat diberikan oleh pasien tersebut, adalah:",
+   "opsi": {
+    "A": "Fluconazole",
+    "B": "Micafungin",
+    "C": "Griseofulvin",
+    "D": "Butenafine",
+    "E": "Nystatin"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Micafungin",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Aspergilosis invasif biasanya voriconazole; dari opsi yang ada hanya mikafungin (ekinokandin) yang aktif terhadap Aspergillus.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Aspergilosis invasif biasanya voriconazole; dari opsi yang ada hanya mikafungin (ekinokandin) yang aktif terhadap Aspergillus."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-050",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 50,
+   "kodeSkimming": "P50",
+   "tipe": "mcq",
+   "subtopik": "antijamur",
+   "stem": "Wanita 25 tahun, datang ke dokter karena keluhan pada kuku kakinya berubah warna dan mudah patah. Setelah dilakukan pemeriksaan, oleh dokter yang merawat didiagnosis dengan tinea unguium. Obat antijamur di bawah ini yang tepat diberikan oleh pasien tersebut, dengan pemberian per oral, adalah:",
+   "opsi": {
+    "A": "Terbinafine",
+    "B": "Tolnaftate",
+    "C": "Miconazole",
+    "D": "Flucytosine",
+    "E": "Nystatin"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Terbinafine",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-051",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 51,
+   "kodeSkimming": "P51",
+   "tipe": "mcq",
+   "subtopik": "antimalaria",
+   "stem": "Wanita 30 tahun, datang ke IGD rumah sakit dengan keluhan panas tinggi dan menggigil. Pasien mengaku setelah berpergian dari daerah endemis malaria. Setelah dilakukan pemeriksaan, oleh dokter yang merawat pasien tersebut didiagnosis dengan malaria faciparum. Obat malaria di bawah ini yang tepat diberikan oleh pasien tersebut adalah..",
+   "opsi": {
+    "A": "Artesunate-sulfadoxine-pyrimethamine dan Clindamycin",
+    "B": "Dihydroartemisinin-piperaquine dan Primaquine",
+    "C": "Quinine dan doxycycline",
+    "D": "Artemether-lumefantrine",
+    "E": "Artemisinin dan Quinine-doxicycline"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Dihydroartemisinin-piperaquine dan Primaquine",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Artemeter-lumefantrine (opsi D) juga ACT lini pertama; kunci DHP + primakuin sesuai program Indonesia. Soal kembar #54.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Artemeter-lumefantrine (opsi D) juga ACT lini pertama; kunci DHP + primakuin sesuai program Indonesia. Soal kembar #54."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-052",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 52,
+   "kodeSkimming": "P52",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-16",
+   "stem": "Seorang perempuan, 27 tahun, datang ke puskesmas dengan keluhan diare sejak 2 hari yang lalu, 4-5 x/ hari. Diare cair bercampur darah dan lendir. Pasien juga mengeluhkan nyeri perut, tenesmus dan rasa panas di area anus TD = 110/70 mmHg, nadi= 80 x/min, RR = 20 ximin dan suhu= 38*C. Tidak ada tanda dehidrasi. Diagnosis disentri basiler. Obat yang tepat adalah:",
+   "opsi": {
+    "A": "Probiotic",
+    "B": "Ciprofloxacin",
+    "C": "Chloramphenicol",
+    "D": "Metronidazole",
+    "E": "Tinidazole"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Ciprofloxacin",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#soal-lintas-bab-16",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-054",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 54,
+   "kodeSkimming": "P54",
+   "tipe": "mcq",
+   "subtopik": "antimalaria",
+   "stem": "Wanita 30 tahun, datang ke IGD rumah sakit dengan keluhan panas tinggi dan menggigil. Pasien mengaku setelah bepergian dari daerah endemis malaria. Setelah dilakukan pemeriksaan, oleh dokter yang merawat pasien tersebut didiagnosis dengan malaria falciparum. Obat malaria di bawah ini yang tepat diberikan oleh pasien tersebut adalah..",
+   "opsi": {
+    "A": "Dihydroartemisinin-piperaquine dan Primaquine",
+    "B": "Quinine dan doxycycline",
+    "C": "Artemisinin dan Quinine-doxicycline",
+    "D": "Artesunate-sulfadoxine-pyrimethamine dan Clindamycin",
+    "E": "Artemether-lumefantrine"
+   },
+   "kunci": "A",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "pembahasan": {
+    "benar": "Jawaban: Dihydroartemisinin-piperaquine dan Primaquine",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
+   "freq": 2,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju-catatan",
+    "catatan": "Artemeter-lumefantrine (opsi E) juga ACT lini pertama; kunci DHP + primakuin sesuai program Indonesia.",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   },
+   "catatan": "[QC kunci] Artemeter-lumefantrine (opsi E) juga ACT lini pertama; kunci DHP + primakuin sesuai program Indonesia."
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-055",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 55,
+   "kodeSkimming": "P55",
+   "tipe": "mcq",
+   "subtopik": "soal-lintas-bab-16",
+   "stem": "Seorang perempuan, 27 tahun, datang ke puskemas dengan keluhan diare sejak 2 hari yang lalu, 4-5 x/ hari. Diare cair bercampur darah dan lendir. Pasien juga mengeluhkan nyeri perut, tenesmus dan rasa panas di area anus. TD = 110/70 mmHg, nadi= 80 x/min, RR = 20 x/min dan suhu= 38°C. Tidak ada tanda dehidrasi. Diagnosis disentri basiler. Dokter memberi terapi Ciprofloxacine. Pernyataan yang benar mengenai obat tersebut adalah:",
+   "opsi": {
+    "A": "Tidak diekskresi melalui ginjal",
+    "B": "Termasuk antibiotik golongan fluoroquinolone",
+    "C": "Tidak efektif untuk kuman Gram positif",
+    "D": "Tidak boleh diberikan pada anak",
+    "E": "Bioavailabilitas oral rendah"
+   },
+   "kunci": "B",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: Termasuk antibiotik golongan fluoroquinolone",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#soal-lintas-bab-16",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-056",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 56,
+   "kodeSkimming": "P56",
+   "tipe": "1234",
+   "subtopik": "antivirus-herpes-influenza-covid",
+   "stem": "Berikut adalah BENAR mengenai amantadine: (1) Bekerja dengan menghambat neuraminidase (2) Bekerja dengan menghambat protein M2 (3) Efektif untuk mengatasi influenza B (4) Efektif untuk mengatasi influenza A",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4)",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antivirus-herpes-influenza-covid",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  },
+  {
+   "id": "antiviral-antiparasit-antijamur-057",
+   "bab": "antiviral-antiparasit-antijamur",
+   "ujian": "UAB",
+   "nomorAsli": 57,
+   "kodeSkimming": "P57",
+   "tipe": "mcq",
+   "subtopik": "antihelmintik",
+   "stem": "Di suatu daerah sedang dilakukan pemberian obat pencegahan massal (POMP) Filariasis. Obat yang diberikan untuk program POMP Filariasis tersebut, adalah...",
+   "opsi": {
+    "A": "Diethylcarbamazine",
+    "B": "Ivermectine",
+    "C": "DiethyIcarbamazine + Albendazole",
+    "D": "Ivermectine + Albendazole",
+    "E": "Diethylcarbamazine + Ivermectine"
+   },
+   "kunci": "C",
+   "status_kunci": "dari-pengguna",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "pembahasan": {
+    "benar": "Jawaban: DiethyIcarbamazine + Albendazole",
+    "opsi": {}
+   },
+   "tautanBagian": "antiviral-antiparasit-antijamur#antihelmintik",
+   "freq": 1,
+   "idDuplikat": [],
+   "qcKunci": {
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-02"
+   }
+  }
+ ]
+}
