@@ -123,7 +123,6 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
 // ---- Layar awal: pilihan singkat (semua soal, lanjutkan, ulangi yang salah, ulangi dari awal, atau pilih bab) ----
 function Mulai({ groups, prog, onStart, onResetAll }) {
   const S = useSubject();
-=======
   const stats = useMemo(() => groups.map((g) => ({ g, ...groupStats(g.soalIds, prog.data) })), [groups, prog.data]);
   const total = stats.reduce((n, x) => n + x.total, 0);
   const done = stats.reduce((n, x) => n + x.done, 0);
@@ -135,7 +134,6 @@ function Mulai({ groups, prog, onStart, onResetAll }) {
       const gs = stats.filter((x) => x.g.ujian === u.id);
       return gs.length && { key: u.id, icon: ListChecks, title: `Soal ${u.id}`, meta: `${gs.reduce((n, x) => n + x.total, 0)} soal`, patch: { bab: 'semua', ujian: u.id } };
     }).filter(Boolean) : []),
-=======
     done > 0 && pending > 0 && { key: 'belum', icon: Shuffle, title: 'Lanjutkan', meta: `${pending} belum`, patch: { bab: 'semua', mode: 'belum' } },
     wrong > 0 && { key: 'salah', icon: XCircle, title: 'Yang salah', meta: `${wrong} soal`, patch: { bab: 'semua', mode: 'salah' } },
     done > 0 && { key: 'ulang', icon: RotateCcw, title: 'Ulangi dari awal', meta: `hapus ${done} jawaban`, reset: true },
@@ -159,7 +157,6 @@ function Mulai({ groups, prog, onStart, onResetAll }) {
         {(S.ujian ? UJIAN.map((u) => ({ ...u, rows: stats.filter((x) => x.g.ujian === u.id) })).filter((x) => x.rows.length) : [{ id: '', judul: '', rows: stats }]).map((grp) => (
         <div key={grp.id || 'semua'} className="pa-ujian">
         {grp.judul && <h3 className="pa-ujian-h">{grp.judul}</h3>}
-=======
         <ol className="pa-chap-grid mt-3">
           {grp.rows.map(({ g, total: n, done: d }) => (
             <li key={g.id}>
