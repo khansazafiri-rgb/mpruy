@@ -370,6 +370,7 @@ verify_user() {
       chk "Catatan PA: gambar" 200 "$(acode "$a/catatan-pa/aset/inflammation/s5.webp")"
       chk "Catatan PA: soal Inflammation" 200 "$(acode "$a/catatan-pa/soal/inflammation")"
       chk "Catatan PA: praktikum P2" 200 "$(acode "$a/catatan-pa/praktikum/p2")"
+      [ "$(code_of "$a/catatan/pa/aset/laporan-praktikum/atrophy-tuba-makro-1.webp")" = 404 ] && echo "  info  versi ini belum punya foto laporan praktikum" || chk "Catatan PA: foto laporan praktikum" 200 "$(acode "$a/catatan/pa/aset/laporan-praktikum/atrophy-tuba-makro-1.webp")"
       chk "Catatan PA: progres" 200 "$(acode "$a/catatan-pa/progres")"
       [ "$(code_of "$a/catatan-pa/cari-indeks")" = 404 ] && echo "  info  versi ini belum punya pencarian (cari-indeks)" || chk "Catatan PA: indeks pencarian" 200 "$(acode "$a/catatan-pa/cari-indeks")"
     else for p in akses index soal/inflammation progres; do chk "Catatan PA ditolak untuk non-FK UNAIR: $p" 403 "$(acode "$a/catatan-pa/$p")"; done; fi

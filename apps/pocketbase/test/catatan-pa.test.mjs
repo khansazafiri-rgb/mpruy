@@ -305,3 +305,33 @@ test('paket FK: visual dikenal; skema aman (tanpa script/handler/tautan luar); k
   }
   assert.deepEqual(kinds, { banding: 21, alur: 19, pasangan: 18, pohon: 13, skema: 12, kalkulator: 11, simulasi: 7, tahap: 6, zona: 6, kurva: 3, hierarki: 3 });
 });
+
+// ---------------- Laporan praktikum PA (foto dan penjelasan tambahan per lesi) ----------------
+const LAP = new URL('../content/catatan-pa-laporan/', import.meta.url).pathname;
+const LJ = () => JSON.parse(readFileSync(LAP + 'laporan.json', 'utf8'));
+
+test('laporan praktikum: tiap lesi merujuk lesi PA yang ada; 32 lesi', () => {
+  const lap = LJ();
+  const ids = new Set(); for (const n of ['p2', 'p3', 'p4', 'p5', 'p6']) J(`content/praktikum-${n}.json`).lesi.forEach((l) => ids.add(l.id));
+  const keys = Object.keys(lap.lesi);
+  assert.equal(keys.length, 32); for (const k of keys) assert.ok(ids.has(k), 'lesi tidak dikenal: ' + k);
+  for (const id of ids) assert.ok(lap.lesi[id], 'lesi PA tanpa laporan: ' + id); // 32 lesi PA, semuanya terisi
+  assert.equal(lap.p1, undefined);
+  for (const k of keys) { const l = lap.lesi[k]; for (const f of ['klinis', 'makro', 'mikro']) assert.ok(l[f] && l[f].length > 30, `${k}.${f}`); assert.ok(l.kunci.length >= 2 && l.gambar.length >= 1, k); }
+});
+
+test('laporan praktikum: foto ada, lolos penjaga path, punya ukuran, tanpa EXIF, tanpa nama/NIM', () => {
+  const lap = LJ(); const meta = JSON.parse(readFileSync(LAP + 'assets/_meta.json', 'utf8'));
+  const fotos = Object.values(lap.lesi).flatMap((l) => l.gambar);
+  assert.equal(fotos.length, 96); assert.equal(new Set(fotos.map((g) => g.file)).size, 96);
+  for (const g of fotos) {
+    assert.equal(core.safeAsset(g.file, 'pa'), g.file, g.file); assert.equal(core.safeAsset(g.file, 'pk'), g.file); // aturan path sama; endpoint hanya melayani dari folder laporan untuk PA
+    const name = g.file.replace(/^laporan-praktikum\//, '').replace(/\.webp$/, '');
+    assert.ok(existsSync(LAP + 'assets/' + name + '.webp'), g.file); assert.ok(meta[name] && meta[name].w === g.w && meta[name].h === g.h, 'ukuran ' + g.file);
+    assert.ok(g.caption && g.caption.length > 10, g.file);
+    const buf = readFileSync(LAP + 'assets/' + name + '.webp'); assert.equal(buf.slice(0, 4).toString(), 'RIFF'); const chunks = []; for (let o = 12; o + 8 <= buf.length;) { chunks.push(buf.slice(o, o + 4).toString()); o += 8 + buf.readUInt32LE(o + 4) + (buf.readUInt32LE(o + 4) % 2); }
+    assert.ok(!chunks.includes('EXIF') && !chunks.includes('XMP '), 'metadata ' + g.file);
+  }
+  const txt = readFileSync(LAP + 'laporan.json', 'utf8');
+  assert.equal(/1112410\d\d/.test(txt), false, 'NIM'); for (const n of ['NADHIFA', 'NABILAH', 'MULKI', 'ANNISA', 'KEISHA', 'CHAMELIA', 'ADEL DEMISA', 'AULIA PUTRI', 'MIKEL', 'MARSHA', 'KHALILA', 'ATHALLAH', 'NINIES']) assert.equal(txt.toUpperCase().includes(n), false, n);
+});

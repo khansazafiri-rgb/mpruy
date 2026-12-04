@@ -58,6 +58,13 @@ function soalFile(mk, id) {
 }
 
 /** Daftar bab + kelompok soal (24 bab + Farmakologi) dan praktikum. Ringan, dipakai hub dan daftar bab. */
+// Laporan praktikum (tambahan, mis. untuk PA). Ringan di memori: dibaca per permintaan.
+const laporanPath = (mk) => (subj(mk).laporan ? root + '/../content/' + subj(mk).laporan : null);
+function laporan(mk) {
+  const d = laporanPath(mk);
+  return d ? tryJson(d + '/laporan.json', null) : null;
+}
+
 function index(mk) {
   const S = subj(mk); const BASE = baseOf(mk);
   const bab = babDirs(mk).map((d) => {
@@ -153,14 +160,23 @@ function soal(mk, id) {
 
 function praktikum(mk, n) {
   if (subj(mk).praktikum.indexOf(n) < 0) throw new NotFoundError('Praktikum tidak ditemukan.');
-  return readJson(baseOf(mk) + '/content/praktikum-' + n + '.json');
+  const mod = readJson(baseOf(mk) + '/content/praktikum-' + n + '.json');
+  const lap = laporan(mk);
+  if (lap && lap.lesi) {
+    // tiap lesi mendapat blok "laporan" (penjelasan + foto dari laporan praktikum) bila ada
+    (mod.lesi || []).forEach((l) => { if (lap.lesi[l.id]) l.laporan = lap.lesi[l.id]; });
+    mod.laporanSumber = lap.sumber; mod.laporanCatatan = lap.catatan;
+  }
+  return mod;
 }
 
 function asset(e, mk, path) {
   const p = core.safeAsset(path, mk);
   if (!p) throw new NotFoundError('Gambar tidak ditemukan.');
   let bytes;
-  try { bytes = $os.readFile(baseOf(mk) + '/assets/' + p); } catch (_) { throw new NotFoundError('Gambar tidak ditemukan.'); }
+  const lp = laporanPath(mk);
+  const dir = lp && /^laporan-praktikum\//.test(p) ? lp + '/assets/' + p.slice('laporan-praktikum/'.length) : baseOf(mk) + '/assets/' + p;
+  try { bytes = $os.readFile(dir); } catch (_) { throw new NotFoundError('Gambar tidak ditemukan.'); }
   noStore(e, 86400);
   return e.blob(200, /\.png$/.test(p) ? 'image/png' : 'image/webp', bytes);
 }

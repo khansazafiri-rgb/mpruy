@@ -47,3 +47,13 @@ npm run dev --prefix apps/web   # http://127.0.0.1:3000, lalu masuk dengan akun 
 - **Lihat bagian terkait** membuka bab dengan tombol **Kembali ke soal N** (mengambang di atas halaman bab); soal yang sama dibuka lagi lewat `?soal=<id>`, walau filter Belum/Salah aktif.
 - Progres: salinan lokal hanya dipakai bila ada perubahan yang belum terkirim (penanda `.dirty`); selain itu server yang benar. Dengan begitu hasil reset tidak hidup lagi dari salinan lama, dan perubahan tidak hilang bila halaman ditutup sebelum 0,9 dtk.
 - Screenshot: `docs/catatan-latsol/`.
+
+## Laporan praktikum di Praktikum P2–P6
+- Sumber: laporan praktikum Blok Patologi Anatomi mahasiswa FK UNAIR (kelompok A1–5, 2025). Isi dan foto **ditambahkan** ke tiap lesi (32 lesi), tidak menggantikan materi paket.
+- Data: `apps/pocketbase/content/catatan-pa-laporan/` (`laporan.json` + `assets/*.webp` 96 foto, ±7 MB; `_meta.json` ukuran). Paket PA asli **tidak diubah**.
+- Penyusunan: teks laporan disusun ulang menjadi poin singkat (Klinis, Makroskopis, Mikroskopis) dengan istilah kunci ditebalkan dan **kata kunci** per lesi; makna tidak diubah. Keterangan foto dan "Yang perlu kamu lihat" mengikuti tulisan tangan pada foto. Hal yang tampak janggal diberi kotak **Perlu dicek** (mis. nama spesies amuba, ukuran papiloma, istilah sel datia Langhans).
+- Tampilan: di tab Klinis, Makroskopis, dan Mikroskopis tiap lesi ada blok **"Dari laporan praktikum"** (di bawah materi paket) berisi poin dan foto yang bisa diperbesar; jumlah foto pada tab ikut bertambah.
+- Server: endpoint `praktikum/{n}` menggabungkan `laporan` ke tiap lesi; foto dilayani lewat `aset/laporan-praktikum/<berkas>.webp` (hanya PA; pemeriksaan akses sama).
+- Privasi: nama dan NIM anggota kelompok **tidak** dimuat; foto yang memperlihatkan orang (wajah, tubuh, tangan tanpa sarung tangan) dibuang; foto diekspor ulang ke WebP tanpa EXIF/GPS (dites).
+- Tidak dimuat: bab "Kunjungan Rumah Sakit" (permintaan pemilik) dan foto ruang rumah sakit. Sebagian lesi (15) tidak punya foto makroskopis di laporan.
+- Screenshot: `docs/praktikum-laporan/`.

@@ -1,6 +1,6 @@
 // Praktikum P2-P6: kartu lesi (5 tab, foto + zoom, slider normal vs patologis) dan Spot Test (foto tanpa nama + 3 petunjuk bertahap).
 import clsx from 'clsx';
-import { ArrowLeft, ArrowRight, CheckCircle2, Eye, FileText, Lightbulb, Microscope, MousePointerClick, RotateCcw, Scale, Stethoscope, XCircle } from 'lucide-react';
+import { ArrowLeft, ArrowRight, CheckCircle2, Eye, FileText, Lightbulb, Microscope, MousePointerClick, NotebookPen, RotateCcw, Scale, Stethoscope, XCircle } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
@@ -68,11 +68,28 @@ function Pembanding({ p }) {
 }
 
 // ---- Satu lesi: langsung terbuka (tanpa dropdown); tab berupa tombol yang jelas bisa diketuk ----
+// Penjelasan dan foto dari laporan praktikum mahasiswa (tambahan di bawah materi paket), ditandai jelas supaya tidak tertukar.
+const LAP_TAB = { klinis: 'klinis', makro: 'makro', mikro: 'mikro' };
+function LaporanBlok({ lap, tab }) {
+  const text = lap[LAP_TAB[tab]];
+  const fotos = (lap.gambar || []).filter((g) => g.jenis === PHOTO_TAB[tab]);
+  if (!text && !fotos.length) return null;
+  return (
+    <section className="pa-lap" aria-label="Dari laporan praktikum">
+      <p className="pa-lap-h"><span className="chip chip-brand"><NotebookPen size={13} aria-hidden /> Dari laporan praktikum</span></p>
+      {text && <Rich text={text} />}
+      {fotos.map((g) => <Figure key={g.file} src={rel(g.file)} size={{ w: g.w, h: g.h }} meta={{ alt: g.caption, caption: g.caption, lihat: g.lihat }} />)}
+    </section>
+  );
+}
+
 function Lesi({ lesi }) {
   const [tab, setTab] = useState('deskripsi');
   const jenis = PHOTO_TAB[tab];
+  const lap = lesi.laporan || null;
   const fotos = (lesi.gambar || []).filter((g) => g.jenis === jenis);
-  const count = (k) => (lesi.gambar || []).filter((g) => g.jenis === PHOTO_TAB[k]).length + (k === 'normal' && lesi.pembanding ? 1 : 0);
+  const lapFotos = lap ? (lap.gambar || []).filter((g) => g.jenis === jenis) : [];
+  const count = (k) => (lesi.gambar || []).filter((g) => g.jenis === PHOTO_TAB[k]).length + (lap ? (lap.gambar || []).filter((g) => g.jenis === PHOTO_TAB[k]).length : 0) + (k === 'normal' && lesi.pembanding ? 1 : 0);
   const onKey = (e) => {
     const i = TABS.findIndex((t) => t.value === tab);
     const n = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : null;
@@ -91,6 +108,9 @@ function Lesi({ lesi }) {
       </header>
       <div className="pa-lesi-body">
         {lesi.ciriKunci && <p className="pa-ciri"><b>Ciri kunci:</b> <Rich inlineOnly text={lesi.ciriKunci} /></p>}
+        {lap?.kunci?.length > 0 && (
+          <div className="pa-kunci"><b><NotebookPen size={14} aria-hidden /> Kata kunci dari laporan</b><ul>{lap.kunci.map((k) => <li key={k}>{k}</li>)}</ul></div>
+        )}
         <div>
           <p className="pa-tabs-hint"><MousePointerClick size={14} aria-hidden /> Ketuk tab untuk melihat foto dan penjelasannya</p>
           <div role="tablist" aria-label={`Bagian catatan ${lesi.nama}`} className="pa-tabs" onKeyDown={onKey}>
@@ -108,10 +128,12 @@ function Lesi({ lesi }) {
           <Rich text={lesi.tab?.[tab] || ''} />
           {fotos.map((g, i) => <Figure key={`${g.file}-${i}`} src={rel(g.file)} meta={{ alt: g.caption, caption: g.caption, lihat: g.lihat }} />)}
           {tab === 'normal' && lesi.pembanding && <Pembanding p={lesi.pembanding} />}
-          {tab !== 'deskripsi' && tab !== 'klinis' && !fotos.length && !(tab === 'normal' && lesi.pembanding) && <p className="meta">Belum ada foto untuk tab ini.</p>}
+          {tab !== 'deskripsi' && tab !== 'klinis' && !fotos.length && !lapFotos.length && !(tab === 'normal' && lesi.pembanding) && <p className="meta">Belum ada foto untuk tab ini.</p>}
+          {lap && LAP_TAB[tab] && <LaporanBlok lap={lap} tab={tab} />}
         </div>
         {lesi.pembeda && <aside className="pa-box pa-box-progress" aria-label="Pembeda"><p className="pa-box-h"><span aria-hidden>↔️</span> Pembeda</p><Rich text={lesi.pembeda} /></aside>}
         {(lesi.perluDicek || []).map((t, i) => <Kotak key={i} k={{ jenis: 'cek', isi: t }} />)}
+        {(lap?.perluDicek || []).map((t, i) => <Kotak key={`lap-${i}`} k={{ jenis: 'cek', isi: t }} />)}
       </div>
     </article>
   );
@@ -227,7 +249,7 @@ export function PraktikumModul() {
             {data.lesi.map((l) => <Lesi key={l.id} lesi={l} />)}
           </section>
           {tables.length > 0 && <section className="pa-parts" aria-label="Tabel pembeda">{tables.map((t, i) => <div key={i} className="card p-4"><DataTable t={t} /></div>)}</section>}
-          {data.sumber && <details className="card-source"><summary className="cursor-pointer font-semibold">Sumber materi</summary><p className="mt-2"><Rich inlineOnly text={data.sumber} /></p></details>}
+          {data.sumber && <details className="card-source"><summary className="cursor-pointer font-semibold">Sumber materi</summary><p className="mt-2"><Rich inlineOnly text={data.sumber} /></p>{data.laporanSumber && <p className="mt-2">Bagian bertanda "Dari laporan praktikum": {data.laporanSumber}. {data.laporanCatatan}</p>}</details>}
         </>
       ) : <SpotTest modul={data} onOpenLesi={(id) => { setMode('belajar'); openLesi(id); }} />}
     </div>
