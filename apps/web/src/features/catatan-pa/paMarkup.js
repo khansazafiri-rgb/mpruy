@@ -104,6 +104,36 @@ export function splitStandar(standar) {
   return out;
 }
 
+/**
+ * Penjelasan singkat untuk mode Ringkas: paragraf pembuka `standar` (dipotong di akhir kalimat bila panjang),
+ * atau tiga butir pertama bila bagian itu dibuka dengan daftar. Isi tidak diubah, hanya dipilih. '' bila tidak ada.
+ */
+export function ringkasIntro(standar, max = 380) {
+  for (const item of splitStandar(standar)) {
+    if (item.kind !== 'md') continue;
+    // buang judul (###) di awal, lalu ambil blok pertama yang berisi teks
+    const lines = item.text.split('\n');
+    while (lines.length && (/^#{1,6}\s/.test(lines[0].trim()) || !lines[0].trim())) lines.shift();
+    if (!lines.length) continue;
+    const text = lines.join('\n');
+    const b = text.split(/\n\s*\n/)[0].trim();
+    if (!b) continue;
+    if (/^([-*]|\d+\.)\s/.test(b)) {
+      // daftar: tiga butir teratas (beserta butir bersarangnya), paling banyak 8 baris
+      const out = []; let top = 0;
+      for (const l of b.split('\n')) {
+        if (/^([-*]|\d+\.)\s/.test(l)) { top += 1; if (top > 3) break; }
+        if (out.length < 8) out.push(l);
+      }
+      return out.join('\n');
+    }
+    if (b.length <= max) return b;
+    const cut = b.slice(0, max); const i = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
+    return i > 60 ? cut.slice(0, i + 1) : b;
+  }
+  return '';
+}
+
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /**
