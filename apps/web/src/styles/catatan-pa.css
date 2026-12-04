@@ -519,3 +519,19 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pa-kunci ul { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
 .pa-kunci li { padding: 4px 10px; border-radius: 999px; background: rgb(var(--surface)); border: 1px solid rgb(var(--line)); font-size: 14px; line-height: 1.4; }
 @media (min-width: 640px) { .pa-lap { padding: 18px; } }
+
+/* Mode Ringkas: penjelasan singkat + istilah kunci di bawah butir ringkas */
+.pa-intro, .pa-terms { padding: 12px 14px; border-radius: 14px; border: 1px solid rgb(var(--line)); background: rgb(var(--page)); min-width: 0; }
+.pa-intro-h { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: rgb(var(--brand-dark)); }
+.pa-terms dl { display: grid; gap: 8px; margin: 0; }
+.pa-terms dt { font-weight: 700; }
+.pa-terms dd { margin: 2px 0 0; font-size: 15px; line-height: 1.55; color: rgb(var(--ink-muted)); }
+.pa-ring-tabel { border: 1.5px solid rgb(var(--line)); border-radius: 14px; background: rgb(var(--surface)); min-width: 0; overflow: hidden; }
+.pa-ring-tabel > summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; min-height: 48px; padding: 10px 14px; cursor: pointer; font-weight: 700; list-style: none; }
+.pa-ring-tabel > summary::-webkit-details-marker { display: none; }
+.pa-ring-tabel > summary::before { content: '▸'; margin-right: 8px; color: rgb(var(--brand)); transition: transform 120ms; }
+.pa-ring-tabel[open] > summary::before { transform: rotate(90deg); display: inline-block; }
+.pa-ring-tabel > summary:hover { background: rgb(var(--brand-soft) / .4); }
+.pa-ring-tabel-t { flex: 1 1 60%; min-width: 0; }
+.pa-ring-tabel > :not(summary) { padding: 0 10px 10px; }
+@media (prefers-reduced-motion: reduce) { .pa-ring-tabel > summary::before { transition: none; } }

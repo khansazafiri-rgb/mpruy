@@ -57,3 +57,6 @@ npm run dev --prefix apps/web   # http://127.0.0.1:3000, lalu masuk dengan akun 
 - Privasi: nama dan NIM anggota kelompok **tidak** dimuat; foto yang memperlihatkan orang (wajah, tubuh, tangan tanpa sarung tangan) dibuang; foto diekspor ulang ke WebP tanpa EXIF/GPS (dites).
 - Tidak dimuat: bab "Kunjungan Rumah Sakit" (permintaan pemilik) dan foto ruang rumah sakit. Sebagian lesi (15) tidak punya foto makroskopis di laporan.
 - Screenshot: `docs/praktikum-laporan/`.
+
+## Mode baca "Ringkas" (berlaku untuk PA, PK, dan Farmakologi)
+Ringkas tidak lagi hanya butir ringkas. Tiap bagian menampilkan: **butir ringkas**, **Penjelasan singkat** (paragraf pembuka atau tiga butir pertama isi Standar; fungsi `ringkasIntro` di `paMarkup.js`, isi tidak diubah), **tabel analisis** (dilipat dengan judul dan jumlah baris; terbuka bila ≤5 baris), kotak **Poin ujian / Klinis / Perlu dicek**, dan **Istilah kunci** (glosarium bagian itu). Gambar, visual interaktif, dan rantai tetap hanya di Standar dan Dari nol.

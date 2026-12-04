@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { blocks, emphasisOf, inline, markGlossary, sectionFlow, splitStandar } from './paMarkup.js';
+import { blocks, emphasisOf, inline, markGlossary, ringkasIntro, sectionFlow, splitStandar } from './paMarkup.js';
 
 test('inline: tebal, miring, catatan editor, istilah', () => {
   assert.deepEqual(inline('a **b** *c* d'), [{ t: 'text', v: 'a ' }, { t: 'b', kids: [{ t: 'text', v: 'b' }] }, { t: 'text', v: ' ' }, { t: 'i', kids: [{ t: 'text', v: 'c' }] }, { t: 'text', v: ' d' }]);
@@ -46,4 +46,16 @@ test('sectionFlow: kedalaman baca dan elemen yang tidak dipanggil token', () => 
 test('penekanan', () => {
   assert.deepEqual([0, 1, 2, 3, 4, 7].map((n) => emphasisOf(n)), ['dasar', 'dasar', 'penting', 'penting', 'sering', 'sering']);
   assert.deepEqual([0, 1, 2, 3, 4, 7].map((n) => emphasisOf(n, [3, 2])), ['dasar', 'dasar', 'penting', 'sering', 'sering', 'sering']); // Patologi Klinik
+});
+
+test('ringkasIntro: paragraf pembuka, dipotong di akhir kalimat, atau tiga butir pertama', () => {
+  assert.equal(ringkasIntro('**Apa itu?** Penumpukan lemak.\n\nParagraf kedua.'), '**Apa itu?** Penumpukan lemak.');
+  assert.equal(ringkasIntro('- a\n- b\n- c\n- d\n\nteks'), '- a\n- b\n- c');
+  assert.equal(ringkasIntro('{{img:s1}}\n### Judul\n\nPembuka singkat.'), 'Pembuka singkat.');
+  const panjang = 'Kalimat satu cukup panjang untuk uji. '.repeat(30);
+  const r = ringkasIntro(panjang, 200); assert.ok(r.length <= 200 && r.endsWith('.'), r.length);
+  assert.equal(ringkasIntro('### Judul\n- a\n- b\n{{tabel:0}}'), '- a\n- b'); // judul langsung diikuti daftar
+  assert.equal(ringkasIntro('{{rantai:0}}\n### Judul\n{{tabel:0}}\n\n### Lain\nTeks pembuka.'), 'Teks pembuka.'); // judul tanpa isi dilewati
+  assert.equal(ringkasIntro('1. **A**: x\n   - sub\n2. **B**: y\n3. **C**: z\n4. **D**: w'), '1. **A**: x\n   - sub\n2. **B**: y\n3. **C**: z');
+  assert.equal(ringkasIntro(''), ''); assert.equal(ringkasIntro('{{tabel:0}}'), '');
 });

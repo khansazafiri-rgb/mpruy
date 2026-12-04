@@ -7,7 +7,7 @@ import MascotTip from '@/components/MascotTip';
 import { ErrorState, Modal, PageLoader, ProgressBar, Segmented } from '@/components/ui';
 import { CekDiri, DataTable, Figure, Kotak, PartCards, Rantai, Rich } from './Blocks';
 import { useProgress, usePaChapter, usePaIndex, useSubject } from './paApi';
-import { EMPHASIS, emphasisOf, markGlossary, sectionFlow } from './paMarkup';
+import { EMPHASIS, emphasisOf, markGlossary, ringkasIntro, sectionFlow } from './paMarkup';
 import Visual from './Visuals';
 
 const refToIn = (base) => (ref) => { const [b, p] = String(ref).split('#'); return `${base}/bab/${b}${p ? `#${p}` : ''}`; };
@@ -38,10 +38,29 @@ function useFlow(part, depth, glosList, visual, peta) {
 function PartBody({ bab, part, depth, data, glos, glosList }) {
   const flow = useFlow(part, depth, glosList, data.visual, data.petaVisual);
   const lis = flow.filter((x) => x.kind === 'li');
+  // Mode Ringkas tetap memberi pegangan belajar: penjelasan pembuka, tabel analisis, kotak poin ujian/klinis, dan istilah kunci.
+  const intro = depth === 'ringkas' ? ringkasIntro(part.standar) : '';
+  const terms = depth === 'ringkas' ? (part.istilah || []).map((k) => glosList.find((g) => g.k === k)).filter((g) => g && g.a) : [];
   return (
     <div className="pa-part-body">
       {depth === 'ringkas' && (
-        <ul className="pa-sum">{lis.map((x, i) => <li key={i}><Rich inlineOnly text={x.text} glos={glos} /></li>)}</ul>
+        <>
+          <ul className="pa-sum">{lis.map((x, i) => <li key={i}><Rich inlineOnly text={x.text} glos={glos} /></li>)}</ul>
+          {intro && <div className="pa-intro"><p className="pa-intro-h">Penjelasan singkat</p><Rich text={intro} glos={glos} /></div>}
+          {(part.tabel || []).map((t, i) => (
+            <details key={`rt${i}`} className="pa-ring-tabel" open={(t.baris || []).length <= 5}>
+              <summary><span className="pa-ring-tabel-t">Tabel: {t.judul || `analisis ${i + 1}`}</span><span className="meta">{(t.baris || []).length} baris</span></summary>
+              <DataTable t={t} glos={glos} />
+            </details>
+          ))}
+          {(part.kotak || []).filter((k) => ['ujian', 'klinis', 'cek'].includes(k.jenis)).map((k, i) => <Kotak key={`rk${i}`} k={k} glos={glos} />)}
+          {terms.length > 0 && (
+            <div className="pa-terms">
+              <p className="pa-intro-h">Istilah kunci</p>
+              <dl>{terms.map((g) => <div key={g.k}><dt>{g.t}</dt><dd><Rich inlineOnly text={g.a} /></dd></div>)}</dl>
+            </div>
+          )}
+        </>
       )}
       {depth !== 'ringkas' && flow.map((x, i) => {
         if (x.kind === 'md') return <Rich key={i} text={x.text} glos={glos} className={x.dasar ? 'pa-basic' : ''} />;
