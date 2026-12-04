@@ -83,6 +83,9 @@ await step('soal dan praktikum', async () => {
   assert.equal((await call('GET', api('soal/farmakologi'), undefined, U.token)).jumlah, 24);
   assert.ok((await call('GET', api('praktikum/p2'), undefined, U.token)).lesi.length > 3);
   await call('GET', api('praktikum/p9'), undefined, U.token, 404);
+  const lap = await call('GET', api('praktikum/p4'), undefined, U.token);
+  assert.ok(lap.laporanSumber && lap.lesi.every((l) => l.laporan && l.laporan.klinis && l.laporan.gambar.length >= 1), 'tiap lesi P4 punya blok laporan');
+  await call('GET', api('praktikum/p1'), undefined, U.token, 404); // tidak ada modul kunjungan RS
 });
 await step('gambar praktikum dan soal dilayani untuk akun berhak', async () => {
   const p = await call('GET', api('praktikum/p2'), undefined, U.token);
@@ -90,6 +93,15 @@ await step('gambar praktikum dan soal dilayani untuk akun berhak', async () => {
   const r = await raw('GET', api('aset/' + foto), undefined, U.token); assert.equal(r.status, 200); assert.equal(r.headers.get('content-type'), 'image/webp'); checks++;
   const r2 = await raw('GET', api('aset/soal/q015.webp'), undefined, U.token); assert.equal(r2.status, 200); checks++;
   await call('GET', api('aset/' + foto), undefined, O.token, 403);
+});
+await step('foto laporan praktikum: hanya akun berhak, jalur dibatasi', async () => {
+  const lap = await call('GET', api('praktikum/p2'), undefined, U.token);
+  const foto = lap.lesi[0].laporan.gambar[0].file;
+  const r = await raw('GET', api('aset/' + foto), undefined, U.token); assert.equal(r.status, 200); assert.equal(r.headers.get('content-type'), 'image/webp'); assert.ok((await r.arrayBuffer()).byteLength > 1000); checks += 2;
+  await call('GET', api('aset/' + foto), undefined, undefined, 401); await call('GET', api('aset/' + foto), undefined, O.token, 403);
+  for (const bad of ['laporan-praktikum/_meta.json', 'laporan-praktikum/tidak-ada.webp', 'laporan-praktikum/..%2Flaporan.json', 'laporan-praktikum/x/y.webp', 'laporan-praktikum/atrophy-tuba-makro-1.png'])
+    await call('GET', api('aset/' + bad), undefined, U.token, 404);
+  await call('GET', '/api/medcoel/catatan/pk/aset/' + foto, undefined, U.token, 404); // hanya PA
 });
 await step('gambar dilayani hanya dengan login berhak, path dibatasi', async () => {
   const r = await raw('GET', api(`aset/inflammation/${img}.webp`), undefined, U.token);

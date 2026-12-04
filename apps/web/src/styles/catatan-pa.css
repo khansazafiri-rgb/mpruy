@@ -509,3 +509,13 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pa-skema-hot { min-height: 40px; padding-inline: 12px; cursor: pointer; border: 1.5px solid rgb(var(--line)); background: rgb(var(--surface)); font-weight: 600; text-align: left; }
 .pa-skema-hot:hover, .pa-skema-hot.is-on { border-color: rgb(var(--brand)); background: rgb(var(--brand-soft)); }
 @media (max-width: 520px) { .pa-plot-tk, .pa-plot-al { font-size: 21px; } .pa-plot-hlt { font-size: 19px; } .pa-plot-line { stroke-width: 5; } }
+
+/* Praktikum PA: laporan praktikum mahasiswa (blok tambahan di tab) */
+.pa-lap { display: grid; gap: 12px; padding: 14px; border-radius: 16px; border: 1.5px solid rgb(var(--brand) / .35); background: rgb(var(--brand-soft) / .35); min-width: 0; }
+.pa-lap-h { margin: 0; }
+.pa-lap .pa-fig { margin: 0; }
+.pa-kunci { display: grid; gap: 6px; padding: 10px 12px; border-radius: 12px; background: rgb(var(--gold-soft) / .6); border: 1px solid rgb(var(--gold) / .5); font-size: 15px; }
+.pa-kunci b { display: inline-flex; align-items: center; gap: 6px; }
+.pa-kunci ul { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
+.pa-kunci li { padding: 4px 10px; border-radius: 999px; background: rgb(var(--surface)); border: 1px solid rgb(var(--line)); font-size: 14px; line-height: 1.4; }
+@media (min-width: 640px) { .pa-lap { padding: 18px; } }

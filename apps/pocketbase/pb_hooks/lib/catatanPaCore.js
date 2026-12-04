@@ -23,10 +23,12 @@ function canAccess(role, campus, allowedRaw) {
   return allowedCampuses(allowedRaw).indexOf(norm(campus.name)) >= 0;
 }
 
+// `laporan` = folder tambahan (laporan praktikum mahasiswa: foto dan penjelasan per lesi); fotonya dilayani
+// lewat jalur aset  laporan-praktikum/<berkas>.webp  dengan pemeriksaan akses yang sama.
 // Mata kuliah di dalam akses eksklusif. Data tiap mata kuliah ada di content/<folder>; hak aksesnya sama.
 // emphasis = [ambang "sering", ambang "penting"] (jumlah soal per bagian). PK punya rata-rata soal per bab lebih sedikit.
 const SUBJECTS = {
-  pa: { id: 'pa', folder: 'catatan-pa', nama: 'Patologi Anatomi', emphasis: [4, 2], praktikum: ['p2', 'p3', 'p4', 'p5', 'p6'], farmakologi: true },
+  pa: { id: 'pa', folder: 'catatan-pa', nama: 'Patologi Anatomi', emphasis: [4, 2], praktikum: ['p2', 'p3', 'p4', 'p5', 'p6'], farmakologi: true, laporan: 'catatan-pa-laporan' },
   pk: { id: 'pk', folder: 'catatan-pk', nama: 'Patologi Klinik', emphasis: [3, 2], praktikum: [], farmakologi: false },
   // Farmakologi: penekanan RELATIF terhadap rata-rata frekuensi soal per bagian dalam bab itu (bab 144 soal dan bab 3 soal sama-sama punya 🔴🟡🟢);
   // soal bergambar berformat PNG (assets/soal), bab dibedakan ujian UTB/UAB.
