@@ -28,3 +28,20 @@ apps/web/dist-anatomy-preview/
 # Licensing quarantine: originals kept only in non-public local development storage
 local-data/
 apps/pocketbase/pb_data_*/
+
+# Berkas besar tidak ikut git (membuat server kehabisan disk saat update): video/audio hasil render dan bahan kuliah mentah.
+# Simpan di Drive/penyimpanan sendiri. Daftar yang dikeluarkan: docs/BERKAS_BESAR_DILUAR_GIT.md
+video/**/*.mp4
+video/**/*.mov
+video/**/*.wav
+video/**/*.mp3
+video/**/*.m4a
+video/**/*.webm
+brand/video/**/*.mp4
+brand/video/**/*.mov
+brand/video/**/*.wav
+brand/video/**/*.mp3
+brand/video/**/*.m4a
+brand/video/**/*.webm
+/Farmakologi/*
+!/Farmakologi/catatan-interaktif/
