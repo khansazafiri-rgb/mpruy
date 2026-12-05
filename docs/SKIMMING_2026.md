@@ -1,15 +1,16 @@
 # Skimming dan latihan satu halaman
 
-Entry: `/catatan-pa/skimming`, inside the existing authenticated FK UNAIR access gate.
+Skimming ada di dalam masing-masing mata kuliah (ubin **Skimming** di halaman mata kuliah), di balik gerbang akses FK UNAIR yang sama.
 
-The first screen offers PA, PK, and Farmakologi. Farmakologi has a second picker for UTB and UAB. There is no combined pharmacology question list.
-
-| Packet | Route suffix | Questions |
+| Mata kuliah | Rute | Soal |
 | --- | --- | ---: |
-| Patologi Anatomi | `/pa` | 460 |
-| Patologi Klinik | `/pk` | 852 |
-| Farmakologi UTB | `/fk-utb` | 591 |
-| Farmakologi UAB | `/fk-uab` | 409 |
+| Patologi Anatomi | `/catatan-pa/patologi-anatomi/skimming` | 460 |
+| Patologi Klinik | `/catatan-pa/patologi-klinik/skimming` | 852 |
+| Farmakologi (pilih ujian) | `/catatan-pa/farmakologi/skimming` | - |
+| Farmakologi UTB | `/catatan-pa/farmakologi/skimming/utb` | 591 |
+| Farmakologi UAB | `/catatan-pa/farmakologi/skimming/uab` | 409 |
+
+PA dan PK langsung membuka paketnya. Farmakologi punya satu layar pilihan UTB/UAB; tidak ada daftar gabungan. Alamat sementara `/catatan-pa/skimming/...` (PR #350) dialihkan ke rute di atas. Data per paket (`/api/medcoel/catatan/{mk}/skimming/{paket}`): `pa`/`pk` memakai `semua`; `fk` memakai `utb` atau `uab`.
 
 Each packet renders all matching questions in one document. Practice mode reveals feedback and explanation immediately on selection. Skimming mode reveals all keys, with optional explanations and compact display. Search, topic/source/status filters, bookmarks, and per-question retries are available. Reset requires an inline confirmation and affects only the current packet.
 
@@ -31,14 +32,15 @@ Question snapshots stay under private PocketBase content directories, not `apps/
 
 Deploy both the web build and the updated PocketBase hooks/content. No database migration is required. A GitHub push alone does not update the running website.
 
-## Validation
+## Paket UNER (pemberitahuan akses eksklusif)
 
-Run:
+Untuk akun mahasiswa FK Universitas Airlangga **semester 3**, setelah tutorial dilewati atau selesai muncul kartu "Kamu dapat akses eksklusif!" (Paket UNER), lalu dua langkah: apa isinya dan cara membukanya (Kampusmu → Akses eksklusif kampusmu → mata kuliah → Skimming). Tombol "Buka sekarang" membawa ke Kampusmu. Hanya tampil sekali per akun (`localStorage` `medcoel.uner.v1.<id>`). Syarat: peran pengguna, `semester = 3`, dan `catatan-pa/akses` OK (server yang memutuskan kampus/prodi); bukan di halaman tutorial/ujian. Kode: `features/onboarding/UnerNotice.jsx`, dipasang di `TutorialGate.jsx`. Untuk membatasi hanya ke semester lain, ubah `UNER_SEMESTER`.
+
+## Validation
 
 ```sh
 node --test apps/web/src/features/catatan-pa/skimmingCore.test.mjs apps/pocketbase/test/skimming.test.mjs
+npm run test:skimming --prefix apps/pocketbase   # tes HTTP: 401/403/404, allowlist, jumlah soal
 ```
 
-Seven tests cover completeness and PDF provenance, valid answer options and paragraph content, UTB/UAB ownership, grading exclusions, filters without pagination, account/packet storage isolation, unauthorized access before file reads, private response headers, and rejected packet paths. The PocketBase handler tests execute the real module with stubbed runtime services; they are not an HTTP integration test against a running server.
-
-JSX syntax and an isolated React bundle were checked. A full repository build and visual browser run remain to be performed: this execution environment denied the local listener and Chromium's macOS bootstrap registration.
+Uji browser (Chromium, 390 px dan 1280 px): jumlah soal tiap paket, UTB dan UAB terpisah, Coba jawab (kunci + alasan, tersimpan setelah muat ulang), filter/cari/tandai/Ulangi paket, mode Skimming (kunci dan alasan semua, tampilan ringkas), gambar PA, tanpa scroll horizontal dan tanpa galat konsol; pemberitahuan UNER muncul hanya untuk FK UNAIR semester 3 (tidak untuk semester lain atau kampus lain).

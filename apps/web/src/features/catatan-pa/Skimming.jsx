@@ -5,12 +5,11 @@ import RichContent from '@/components/RichContent';
 import { ErrorState, PageLoader } from '@/components/ui';
 import pb from '@/lib/pb';
 import { useApi } from '@/lib/useApi';
-import { HUB, SUBJECTS } from './paBase';
-import { PaImage, SubjectProvider } from './paApi';
-import { PACKETS, canGrade, cleanSaved, filterQuestions, packetById, packetStats, storageKey } from './skimmingCore.js';
+import { SUBJECTS } from './paBase';
+import { PaImage, useSubject } from './paApi';
+import { PACKETS, canGrade, cleanSaved, filterQuestions, packetStats, storageKey } from './skimmingCore.js';
 import '@/styles/skimming.css';
 
-const ROOT = `${HUB}/skimming`;
 const EMPTY = { answers: {}, marked: {} };
 
 function Choice({ to, eyebrow, name, description, tone }) {
@@ -20,21 +19,19 @@ function Choice({ to, eyebrow, name, description, tone }) {
   </Link>;
 }
 
-function Picker({ exam = false }) {
+// Hanya Farmakologi yang punya dua paket (UTB dan UAB, terpisah); PA dan PK langsung membuka paketnya.
+function ExamPicker({ subject }) {
+  const root = `${subject.base}/skimming`;
   return <div className="skim-root">
-    <Link className="skim-back" to={exam ? ROOT : HUB}><ArrowLeft size={16} aria-hidden="true" /> {exam ? 'Semua mata kuliah' : 'Akses eksklusif'}</Link>
-    <header className="skim-intro"><span className="skim-kicker">BELAJAR CEPAT · 2026</span>
-      <h1>{exam ? 'Farmakologi' : 'Mulai dari soalnya.'}</h1>
-      <p>{exam ? 'Pilih ujian yang ingin kamu pelajari. UTB dan UAB memiliki daftar soal dan progres masing-masing.' : 'Pilih PA, PK, atau Farmakologi. Jawab sambil belajar, atau buka semua jawaban untuk skimming dalam satu halaman.'}</p>
+    <Link className="skim-back" to={subject.base}><ArrowLeft size={16} aria-hidden="true" /> {subject.nama}</Link>
+    <header className="skim-intro"><span className="skim-kicker">SKIMMING · {subject.nama.toUpperCase()}</span>
+      <h1>Pilih ujiannya</h1>
+      <p>UTB dan UAB memiliki daftar soal dan progres masing-masing. Coba jawab sambil belajar, atau buka semua kunci dan alasannya untuk skimming dari awal sampai akhir.</p>
     </header>
     <div className="skim-choices">
-      {exam ? PACKETS.filter((p) => p.mk === 'fk').map((p) => <Choice key={p.id} to={`${ROOT}/${p.id}`} eyebrow={p.short} name={p.name} description={p.description} tone={p.tone} />)
-        : <>
-          {PACKETS.filter((p) => p.mk !== 'fk').map((p) => <Choice key={p.id} to={`${ROOT}/${p.id}`} eyebrow={p.short} name={p.name} description={p.description} tone={p.tone} />)}
-          <Choice to={`${ROOT}/farmakologi`} eyebrow="FARMAKO" name="Farmakologi" description="Dua paket terpisah: UTB dan UAB. Mekanisme, indikasi, dan efek obat." tone="mint" />
-        </>}
+      {PACKETS.filter((p) => p.mk === subject.mk).map((p) => <Choice key={p.id} to={`${root}/${p.slug}`} eyebrow={p.short} name={p.name} description={p.description} tone={p.tone} />)}
     </div>
-    <p className="skim-footnote">Mode latihan memberi umpan balik langsung di nomor yang kamu jawab. Mode skimming membuka kunci dan pembahasan sekaligus.</p>
+    <p className="skim-footnote">Mode Coba jawab memberi umpan balik langsung di nomor yang kamu jawab. Mode Skimming membuka kunci dan alasannya sekaligus.</p>
   </div>;
 }
 
@@ -87,14 +84,15 @@ const Question = memo(function Question({ q, pick, marked, mode, showExplanation
   </article>;
 });
 
-function Package({ packet }) {
+function Package({ packet, subject }) {
   const { data, error, loading, reload } = useApi(`catatan/${packet.mk}/skimming/${packet.slug}`);
   if (loading) return <PageLoader />;
   if (error || !data?.questions) return <ErrorState onRetry={reload}>{error?.message || 'Paket belum bisa dimuat.'}</ErrorState>;
-  return <LoadedPackage key={packet.id} packet={packet} data={data} />;
+  return <LoadedPackage key={packet.id} packet={packet} data={data} subject={subject} />;
 }
 
-function LoadedPackage({ packet, data }) {
+function LoadedPackage({ packet, data, subject }) {
+  const back = packet.mk === 'fk' ? `${subject.base}/skimming` : subject.base;
   const [params, setParams] = useSearchParams();
   const [mode, setMode] = useState(params.get('mode') === 'skimming' ? 'skimming' : 'practice');
   const [search, setSearch] = useState('');
@@ -118,10 +116,10 @@ function LoadedPackage({ packet, data }) {
   const switchMode = (next) => { setMode(next); setParams((p) => { const n = new URLSearchParams(p); n.set('mode', next); return n; }, { replace: true }); };
   const clearFilters = () => { setSearch(''); setTopic(''); setFilter('semua'); setSource(''); };
   return <div className={`skim-root skim-${packet.tone}`}>
-    <Link className="skim-back" to={packet.mk === 'fk' ? `${ROOT}/farmakologi` : ROOT}><ArrowLeft size={16} aria-hidden="true" /> {packet.mk === 'fk' ? 'Pilih UTB / UAB' : 'Ganti mata kuliah'}</Link>
+    <Link className="skim-back" to={back}><ArrowLeft size={16} aria-hidden="true" /> {packet.mk === 'fk' ? 'Pilih UTB / UAB' : subject.nama}</Link>
     <header className="skim-package-head"><div><span className="skim-kicker">SATU HALAMAN · {packet.short}</span><h1>{packet.name}</h1>
-      <p>{stats.total.toLocaleString('id-ID')} soal · pilih jawaban untuk langsung melihat alasannya.</p></div>
-      <div className="skim-mode" role="group" aria-label="Mode belajar"><button type="button" aria-pressed={mode === 'practice'} onClick={() => switchMode('practice')}>Latihan</button><button type="button" aria-pressed={mode === 'skimming'} onClick={() => switchMode('skimming')}>Skimming</button></div>
+      <p>{stats.total.toLocaleString('id-ID')} soal · coba jawab untuk langsung melihat kunci dan alasannya, atau skimming dari awal sampai akhir.</p></div>
+      <div className="skim-mode" role="group" aria-label="Mode belajar"><button type="button" aria-pressed={mode === 'practice'} onClick={() => switchMode('practice')}>Coba jawab</button><button type="button" aria-pressed={mode === 'skimming'} onClick={() => switchMode('skimming')}>Skimming</button></div>
     </header>
     <div className="skim-summary"><div><b>{stats.answered}</b><span>Dijawab</span></div><div><b>{stats.right}</b><span>Benar</span></div><div><b>{stats.wrong}</b><span>Perlu diulang</span></div><div><b>{stats.ungraded}</b><span>Kunci perlu ditinjau</span></div></div>
     <div className="skim-progress" role="progressbar" aria-label="Progres menjawab" aria-valuenow={stats.answered} aria-valuemin={0} aria-valuemax={stats.total}><span style={{ width: `${100 * stats.answered / Math.max(1, stats.total)}%` }} /></div>
@@ -136,16 +134,22 @@ function LoadedPackage({ packet, data }) {
     {resetting && <div className="skim-reset" role="alert"><p>Hapus semua jawaban dan penanda pada paket {packet.name}?</p><button type="button" onClick={() => { setSaved(EMPTY); setResetting(false); }}>Ya, ulangi paket ini</button><button type="button" onClick={() => setResetting(false)}>Batal</button></div>}
     {!shown.length && <div className="skim-empty"><h2>Tidak ada soal yang cocok.</h2><p>Coba kata lain atau hapus filter untuk melihat seluruh paket.</p><button type="button" onClick={clearFilters}>Hapus filter</button></div>}
     <div className="skim-list">{shown.map((q) => <Question key={q.id} q={q} pick={saved.answers[q.id] || ''} marked={!!saved.marked[q.id]} mode={mode} showExplanation={showExplanation} compact={compact} onAnswer={answer} onMark={mark} onClear={clear} />)}</div>
-    <footer className="skim-footer"><p>{data.note}</p><Link to={ROOT}>Pilih paket lain</Link></footer>
+    <footer className="skim-footer"><p>{data.note}</p><Link to={back}>{packet.mk === 'fk' ? 'Pilih paket lain' : `Kembali ke ${subject.nama}`}</Link></footer>
     <button type="button" className="skim-top" aria-label="Kembali ke atas" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}><ArrowUp size={19} aria-hidden="true" /></button>
   </div>;
 }
 
+// Dipasang di dalam rute tiap mata kuliah: /<mata-kuliah>/skimming (Farmakologi: /skimming/utb atau /skimming/uab).
 export default function Skimming() {
-  const { packetId } = useParams();
-  if (!packetId) return <Picker />;
-  if (packetId === 'farmakologi') return <Picker exam />;
-  const packet = packetById(packetId);
-  if (!packet) return <Navigate to={ROOT} replace />;
-  return <SubjectProvider subject={SUBJECTS[packet.mk]}><Package key={packet.id} packet={packet} /></SubjectProvider>;
+  const subject = useSubject();
+  const { ujian } = useParams();
+  const packets = PACKETS.filter((p) => p.mk === subject.mk);
+  if (subject.mk === 'fk') {
+    if (!ujian) return <ExamPicker subject={subject} />;
+    const packet = packets.find((p) => p.slug === ujian);
+    if (!packet) return <Navigate to={`${subject.base}/skimming`} replace />;
+    return <Package key={packet.id} packet={packet} subject={subject} />;
+  }
+  if (ujian || !packets[0]) return <Navigate to={`${subject.base}/skimming`} replace />;
+  return <Package key={packets[0].id} packet={packets[0]} subject={subject} />;
 }

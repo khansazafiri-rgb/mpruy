@@ -1,6 +1,6 @@
 // Pintu masuk satu mata kuliah (PA atau PK): pilihan mode belajar + daftar bab.
 import clsx from 'clsx';
-import { BookOpen, ClipboardList, FlaskConical, Layers, Lock } from 'lucide-react';
+import { BookOpen, ClipboardList, FlaskConical, Layers, ListChecks, Lock } from 'lucide-react';
 import { Search } from 'lucide-react';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
@@ -14,6 +14,7 @@ const modesOf = (S, n) => [
   { key: 'bab', label: 'Bab', n: n.bab ? `${n.bab} bab` : '', icon: BookOpen, to: '#bab' },
   { key: 'soal', label: 'Latihan soal', n: n.soal ? `${n.soal} soal` : '', icon: ClipboardList, to: `${S.base}/soal`, route: true },
   { key: 'kartu', label: 'Flashcard', n: n.kartu ? `${n.kartu} kartu` : '', icon: Layers, to: `${S.base}/flashcard`, route: true },
+  { key: 'skim', label: 'Skimming', n: S.mk === 'fk' ? 'UTB · UAB' : 'Satu halaman', icon: ListChecks, to: `${S.base}/skimming`, route: true },
   ...(S.praktikum ? [{ key: 'praktikum', label: 'Praktikum', n: n.prak ? `${n.prak} modul` : '', icon: FlaskConical, to: `${S.base}/praktikum`, route: true }] : []),
 ];
 
