@@ -16,30 +16,7 @@ function subj(mk) {
 }
 const baseOf = (mk) => root + '/../content/' + subj(mk).folder;
 
-// Bahasa isi (?lang=en). Berkas sumber berbahasa Indonesia; terjemahan Inggris ada di berkas "overlay" X.en.json di sampingnya
-// ({"v":1,"s":{"/jalur/ke/string": "teks Inggris"}}). Hanya string yang sudah ada di sumber yang ditimpa; string tanpa terjemahan
-// tetap Indonesia. Handler berjalan serentak-sinkron per runtime, jadi variabel modul ini aman dipakai per permintaan.
-let LANG = 'id';
-function setLang(l) { LANG = l === 'en' ? 'en' : 'id'; return LANG; }
-function applyOverlay(data, ov) {
-  const map = ov && ov.s;
-  if (!map || typeof map !== 'object') return data;
-  Object.keys(map).forEach((ptr) => {
-    const parts = ptr.split('/').slice(1);
-    let cur = data;
-    for (let i = 0; i < parts.length - 1 && cur != null; i++) cur = typeof cur === 'object' ? cur[parts[i]] : undefined;
-    const last = parts[parts.length - 1];
-    if (cur != null && typeof cur === 'object' && typeof cur[last] === 'string' && typeof map[ptr] === 'string') cur[last] = map[ptr];
-  });
-  return data;
-}
-function readJson(path) {
-  const data = JSON.parse(toString($os.readFile(path)));
-  if (LANG !== 'en') return data;
-  let ov = null;
-  try { ov = JSON.parse(toString($os.readFile(path.replace(/\.json$/, '.en.json')))); } catch (_) { return data; }
-  return applyOverlay(data, ov);
-}
+const readJson = (path) => JSON.parse(toString($os.readFile(path)));
 const tryJson = (path, fallback) => { try { return readJson(path); } catch (_) { return fallback; } };
 
 /** Pengguna yang berhak, atau 401/403. */
@@ -150,7 +127,7 @@ function chapter(mk, id) {
 /** Indeks pencarian ringkas lintas bab, bagian, glosarium, dan lesi praktikum. Dibuat sekali lalu disimpan di memori server. */
 function searchIndex(mk) {
   const S = subj(mk); const BASE = baseOf(mk);
-  const cache = 'paSearchIndex:' + S.id + ':' + LANG;
+  const cache = 'paSearchIndex:' + S.id;
   const hit = $app.store().get(cache);
   if (hit) return JSON.parse(hit);
   const cut = (t, n) => { const x = String(t || ''); return x.length > n ? x.slice(0, n - 1) + '…' : x; };
@@ -240,12 +217,10 @@ function putProgress(user, app, body, mk) {
 /** Pembungkus handler: periksa akses, jalankan fn, kirim JSON (cache privat opsional). */
 function handle(e, fn, maxAge) {
   const user = guard(e);
-  const lang = setLang(util.query(e, 'lang'));
   const out = fn(user);
   noStore(e, maxAge || 0);
-  if (lang === 'en') e.response.header().set('Content-Language', 'en');
   return e.json(200, out);
 }
 
-module.exports = { applyOverlay, handle, guard, noStore, index, chapter, searchIndex, soal, skimming, praktikum, asset, getProgress, putProgress };
+module.exports = { handle, guard, noStore, index, chapter, searchIndex, soal, skimming, praktikum, asset, getProgress, putProgress };
 

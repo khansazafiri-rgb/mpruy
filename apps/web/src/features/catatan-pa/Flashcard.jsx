@@ -6,7 +6,6 @@ import FlashcardDeck from '@/components/FlashcardDeck';
 import MascotTip from '@/components/MascotTip';
 import { EmptyState, ErrorState, PageLoader } from '@/components/ui';
 import { usePaChapter, usePaIndex, useSubject } from './paApi';
-import { tt } from './paText';
 
 const knownIn = (key) => { try { return Object.keys(JSON.parse(localStorage.getItem(`medcoel.kartu.hafal.${key}`) || '{}') || {}).length; } catch { return 0; } };
 
@@ -19,7 +18,7 @@ export function FlashcardList() {
   return (
     <div className="pa-home">
       <header className="page-head">
-        <Link to={S.base} className="pa-back"><ArrowLeft size={16} aria-hidden /> {tt(S.nama)}</Link>
+        <Link to={S.base} className="pa-back"><ArrowLeft size={16} aria-hidden /> {S.nama}</Link>
         <h1 className="page-title mt-2">Flashcard</h1>
         <p className="page-lead mt-2">{bab.reduce((n, b) => n + b.jumlahKartu, 0)} kartu dari {bab.length} bab.</p>
       </header>
@@ -53,14 +52,14 @@ export function FlashcardBab() {
   const cards = useMemo(() => parts.filter((p) => !bagian || p.id === bagian)
     .flatMap((p) => p.flashcard.map((c, i) => ({ id: `${id}#${p.id}#${i}`, front: c.depan, back: c.belakang, ctx: p.judul }))), [parts, bagian, id]);
   if (loading) return <PageLoader />;
-  if (error || !data) return <ErrorState onRetry={reload}>{error?.message || tt('Bab belum bisa dimuat.')}</ErrorState>;
+  if (error || !data) return <ErrorState onRetry={reload}>{error?.message || 'Bab belum bisa dimuat.'}</ErrorState>;
   return (
     <div className="pa-home">
       <header className="page-head">
-        <Link to={`${S.base}/flashcard`} className="pa-back"><ArrowLeft size={16} aria-hidden /> {tt('Semua flashcard')}</Link>
+        <Link to={`${S.base}/flashcard`} className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua flashcard</Link>
         <p className="eyebrow mt-3">Bab {data.bab.no}</p>
         <h1 className="page-title">{data.bab.judul}</h1>
-        <label className="pa-field mt-4 max-w-md"><span className="label">{tt('Bagian')}</span>
+        <label className="pa-field mt-4 max-w-md"><span className="label">Bagian</span>
           <select className="input" value={bagian} onChange={(e) => { const n = new URLSearchParams(sp); if (e.target.value) n.set('bagian', e.target.value); else n.delete('bagian'); setSp(n, { replace: true }); }}>
             <option value="">Semua bagian ({parts.reduce((n, p) => n + p.flashcard.length, 0)} kartu)</option>
             {parts.map((p) => <option key={p.id} value={p.id}>{p.judul} ({p.flashcard.length})</option>)}
@@ -68,13 +67,13 @@ export function FlashcardBab() {
         </label>
       </header>
       {cards.length === 0 ? (
-        <EmptyState title={tt('Belum ada flashcard')}>{tt('Bab ini belum punya flashcard. Baca catatannya dulu, atau coba latihan soal.')}</EmptyState>
+        <EmptyState title="Belum ada flashcard">Bab ini belum punya flashcard. Baca catatannya dulu, atau coba latihan soal.</EmptyState>
       ) : (
         <FlashcardDeck key={`${id}|${bagian}`} cards={cards} chapterKey={bagian ? `pa.${id}.${bagian}` : `pa.${id}`}
           finish={({ restart, total }) => (
             <div className="card-quiet p-4 text-center">
               <MascotTip mascot="kila" mood="cheer" size={72} layout="stack">Semua {total} kartu sudah hafal. Hebat!</MascotTip>
-              <button type="button" className="btn-secondary btn-sm mt-3" onClick={restart}><RotateCcw size={15} aria-hidden /> {tt('Ulangi dari awal')}</button>
+              <button type="button" className="btn-secondary btn-sm mt-3" onClick={restart}><RotateCcw size={15} aria-hidden /> Ulangi dari awal</button>
             </div>
           )} />
       )}

@@ -5,8 +5,6 @@ import { api } from '@/lib/api';
 import pb from '@/lib/pb';
 import { useApi } from '@/lib/useApi';
 import { SUBJECTS } from './paBase';
-import { useContentLang, withLang } from './paLang';
-import { tt } from './paText';
 
 export const paUrl = (path) => pb.buildURL(`/api/medcoel/catatan-pa/${path}`);
 export const mkUrl = (mk, path) => pb.buildURL(`/api/medcoel/catatan/${mk}/${path}`);
@@ -18,9 +16,9 @@ export const useSubject = () => useContext(SubjectCtx);
 
 // Akses diperiksa satu kali untuk seluruh fitur (aturan sama untuk semua mata kuliah).
 export const useAccess = () => useApi('catatan-pa/akses');
-export const useCatatanIndex = (mk) => { const [lang] = useContentLang(); return useApi(withLang(`catatan/${mk}/index`, lang)); };
+export const useCatatanIndex = (mk) => useApi(`catatan/${mk}/index`);
 export const usePaIndex = () => useCatatanIndex(useSubject().mk);
-export const usePaChapter = (id) => { const { mk } = useSubject(); const [lang] = useContentLang(); return useApi(id ? withLang(`catatan/${mk}/bab/${id}`, lang) : null); };
+export const usePaChapter = (id) => { const { mk } = useSubject(); return useApi(id ? `catatan/${mk}/bab/${id}` : null); };
 
 // ---------------------------------------------------------------------------
 // Gambar: endpoint menuntut login, jadi diambil dengan header Authorization lalu dipasang sebagai blob.
@@ -62,7 +60,7 @@ export function PaImage({ path, alt, w, h, className = '', imgClass = '', eager 
   const ratio = fixed ? undefined : { aspectRatio: `${w} / ${h}` };
   return (
     <span ref={box} className={`pa-img ${src ? 'is-ready' : ''} ${fixed ? 'is-fixed' : ''} ${className}`} style={src ? undefined : ratio}>
-      {failed ? <span className="pa-img-fail"><ImageOff size={20} aria-hidden /> {tt('Gambar belum bisa dimuat.')}</span>
+      {failed ? <span className="pa-img-fail"><ImageOff size={20} aria-hidden /> Gambar belum bisa dimuat.</span>
         : src && <img src={src} alt={alt || ''} width={w || undefined} height={h || undefined} loading="lazy" decoding="async" className={imgClass} onClick={onClick} draggable={false} />}
     </span>
   );
@@ -161,21 +159,20 @@ export const useProgress = () => useContext(ProgressCtx);
 // Soal: dimuat per kelompok (bab atau farmakologi), disimpan di memori selama sesi
 // ---------------------------------------------------------------------------
 const soalCache = new Map();
-export function loadSoal(mk, id, lang = 'id') {
-  const key = `${mk}/${id}/${lang}`;
-  if (!soalCache.has(key)) soalCache.set(key, api(withLang(`catatan/${mk}/soal/${id}`, lang)).catch((e) => { soalCache.delete(key); throw e; }));
+export function loadSoal(mk, id) {
+  const key = `${mk}/${id}`;
+  if (!soalCache.has(key)) soalCache.set(key, api(`catatan/${mk}/soal/${id}`).catch((e) => { soalCache.delete(key); throw e; }));
   return soalCache.get(key);
 }
 export function useSoal(ids) {
   const { mk } = useSubject();
-  const [lang] = useContentLang();
-  const key = `${mk}:${lang}:${ids.join(',')}`;
+  const key = `${mk}:${ids.join(',')}`;
   const [state, setState] = useState({ loading: true, error: null, data: [] });
   useEffect(() => {
     if (!ids.length) { setState({ loading: false, error: null, data: [] }); return undefined; }
     let live = true;
     setState((s) => ({ ...s, loading: true, error: null }));
-    Promise.all(ids.map((id) => loadSoal(mk, id, lang))).then((data) => { if (live) setState({ loading: false, error: null, data }); })
+    Promise.all(ids.map((id) => loadSoal(mk, id))).then((data) => { if (live) setState({ loading: false, error: null, data }); })
       .catch((error) => { if (live) setState({ loading: false, error, data: [] }); });
     return () => { live = false; };
   // eslint-disable-next-line react-hooks/exhaustive-deps

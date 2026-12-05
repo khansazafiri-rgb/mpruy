@@ -7,17 +7,15 @@ import pb from '@/lib/pb';
 import { useApi } from '@/lib/useApi';
 import { SUBJECTS } from './paBase';
 import { PaImage, useSubject } from './paApi';
-import { getContentLang, useContentLang, withLang } from './paLang';
 import { PACKETS, canGrade, cleanSaved, filterQuestions, packetStats, storageKey } from './skimmingCore.js';
 import '@/styles/skimming.css';
-import { tt } from './paText';
 
 const EMPTY = { answers: {}, marked: {} };
 
 function Choice({ to, eyebrow, name, description, tone }) {
   return <Link className={`skim-choice skim-${tone}`} to={to}>
     <span className="skim-choice-kicker">{eyebrow}</span><h2>{name}</h2><p>{description}</p>
-    <span className="skim-choice-action">{tt('Buka paket')} <ChevronRight size={17} aria-hidden="true" /></span>
+    <span className="skim-choice-action">Buka paket <ChevronRight size={17} aria-hidden="true" /></span>
   </Link>;
 }
 
@@ -25,15 +23,15 @@ function Choice({ to, eyebrow, name, description, tone }) {
 function ExamPicker({ subject }) {
   const root = `${subject.base}/skimming`;
   return <div className="skim-root">
-    <Link className="skim-back" to={subject.base}><ArrowLeft size={16} aria-hidden="true" /> {tt(subject.nama)}</Link>
-    <header className="skim-intro"><span className="skim-kicker">SKIMMING · {tt(subject.nama).toUpperCase()}</span>
-      <h1>{tt('Pilih ujiannya')}</h1>
-      <p>{tt('UTB dan UAB memiliki daftar soal dan progres masing-masing. Coba jawab sambil belajar, atau buka semua kunci dan alasannya untuk skimming dari awal sampai akhir.')}</p>
+    <Link className="skim-back" to={subject.base}><ArrowLeft size={16} aria-hidden="true" /> {subject.nama}</Link>
+    <header className="skim-intro"><span className="skim-kicker">SKIMMING · {subject.nama.toUpperCase()}</span>
+      <h1>Pilih ujiannya</h1>
+      <p>UTB dan UAB memiliki daftar soal dan progres masing-masing. Coba jawab sambil belajar, atau buka semua kunci dan alasannya untuk skimming dari awal sampai akhir.</p>
     </header>
     <div className="skim-choices">
-      {PACKETS.filter((p) => p.mk === subject.mk).map((p) => <Choice key={p.id} to={`${root}/${p.slug}`} eyebrow={p.short} name={tt(p.name)} description={tt(p.description)} tone={p.tone} />)}
+      {PACKETS.filter((p) => p.mk === subject.mk).map((p) => <Choice key={p.id} to={`${root}/${p.slug}`} eyebrow={p.short} name={p.name} description={p.description} tone={p.tone} />)}
     </div>
-    <p className="skim-footnote">{tt('Mode Coba jawab memberi umpan balik langsung di nomor yang kamu jawab. Mode Skimming membuka kunci dan alasannya sekaligus.')}</p>
+    <p className="skim-footnote">Mode Coba jawab memberi umpan balik langsung di nomor yang kamu jawab. Mode Skimming membuka kunci dan alasannya sekaligus.</p>
   </div>;
 }
 
@@ -46,15 +44,15 @@ const Question = memo(function Question({ q, pick, marked, mode, showExplanation
   const heading = `skim-question-${q.id}`;
   return <article className={`skim-question ${compact ? 'skim-compact' : ''}`} id={`q-${q.id}`} aria-labelledby={heading}>
     <div className="skim-q-meta"><span className="skim-number">{q.code || String(q.number).padStart(3, '0')}</span><span>{q.topic}</span>
-      <button className={`skim-mark ${marked ? 'is-marked' : ''}`} type="button" aria-label={`${marked ? tt('Hapus penanda') : tt('Tandai')} ${tt('soal {0}', q.code || q.number)}`} aria-pressed={marked} onClick={() => onMark(q.id)}><Bookmark size={17} aria-hidden="true" /></button>
+      <button className={`skim-mark ${marked ? 'is-marked' : ''}`} type="button" aria-label={`${marked ? 'Hapus penanda' : 'Tandai'} soal ${q.code || q.number}`} aria-pressed={marked} onClick={() => onMark(q.id)}><Bookmark size={17} aria-hidden="true" /></button>
     </div>
     <h2 id={heading} className="skim-stem"><RichContent value={q.stem} /></h2>
     {q.image && (q.image.startsWith('data:image/')
-      ? <div className="skim-figure">{imageFailed ? <p>{tt('Gambar belum bisa ditampilkan.')}</p> : <img src={q.image} alt={tt('Gambar pendamping soal {0}', q.number)} loading="lazy" onError={() => setImageFailed(true)} />}</div>
-      : <PaImage key={q.image} path={q.image.replace(/^assets\//, '')} alt={tt('Gambar pendamping soal {0}', q.number)} />)}
+      ? <div className="skim-figure">{imageFailed ? <p>Gambar belum bisa ditampilkan.</p> : <img src={q.image} alt={`Gambar pendamping soal ${q.number}`} loading="lazy" onError={() => setImageFailed(true)} />}</div>
+      : <PaImage key={q.image} path={q.image.replace(/^assets\//, '')} alt={`Gambar pendamping soal ${q.number}`} />)}
     {q.imageNote && <p className="skim-note">{q.imageNote}</p>}
-    {!graded && <p className="skim-warning">{tt('Perlu ditinjau')} · {q.note || tt('Kunci belum dapat dipastikan; soal ini tidak dihitung sebagai benar atau salah.')}</p>}
-    {!(compact && mode === 'skimming') && <fieldset className="skim-options"><legend className="sr-only">{tt('Pilihan jawaban soal {0}', q.code || q.number)}</legend>
+    {!graded && <p className="skim-warning">Perlu ditinjau · {q.note || 'Kunci belum dapat dipastikan; soal ini tidak dihitung sebagai benar atau salah.'}</p>}
+    {!(compact && mode === 'skimming') && <fieldset className="skim-options"><legend className="sr-only">Pilihan jawaban soal {q.code || q.number}</legend>
       {q.options.map((o) => {
         const isKey = visible && graded && o.label === q.answer;
         const isWrong = !!pick && graded && pick === o.label && !isKey;
@@ -62,35 +60,34 @@ const Question = memo(function Question({ q, pick, marked, mode, showExplanation
         return <button type="button" key={o.label} className={`skim-option ${isKey ? 'is-key' : ''} ${isWrong ? 'is-wrong' : ''} ${isSelected ? 'is-selected' : ''}`}
           aria-pressed={isSelected} disabled={mode === 'skimming'} onClick={() => onAnswer(q.id, o.label)}>
           <span className="skim-letter">{o.label}</span><RichContent value={o.text} />
-          {isKey && <span className="skim-option-state"><Check size={16} aria-hidden="true" /> {tt('Kunci')}</span>}
-          {isWrong && <span className="skim-option-state"><X size={16} aria-hidden="true" /> {tt('Pilihanmu')}</span>}
-          {isSelected && !graded && <span className="skim-option-state">{tt('Pilihanmu')}</span>}
+          {isKey && <span className="skim-option-state"><Check size={16} aria-hidden="true" /> Kunci</span>}
+          {isWrong && <span className="skim-option-state"><X size={16} aria-hidden="true" /> Pilihanmu</span>}
+          {isSelected && !graded && <span className="skim-option-state">Pilihanmu</span>}
         </button>;
       })}
     </fieldset>}
     <div aria-live="polite" aria-atomic="true" className="skim-result">
-      {visible && (graded ? <p className={pick ? (correct ? 'skim-right' : 'skim-wrong') : 'skim-key'}><b>{pick ? (correct ? tt('Benar.') : tt('Belum tepat.')) : tt('Jawaban:')}</b> {q.answer}. {q.options.find((o) => o.label === q.answer)?.text}</p>
-        : <p className="skim-key"><b>{tt('Kunci belum pasti.')}</b> {tt('Pelajari konteks dan catatan soal di bawah.')}</p>)}
+      {visible && (graded ? <p className={pick ? (correct ? 'skim-right' : 'skim-wrong') : 'skim-key'}><b>{pick ? (correct ? 'Benar.' : 'Belum tepat.') : 'Jawaban:'}</b> {q.answer}. {q.options.find((o) => o.label === q.answer)?.text}</p>
+        : <p className="skim-key"><b>Kunci belum pasti.</b> Pelajari konteks dan catatan soal di bawah.</p>)}
     </div>
-    {visible && (mode === 'practice' || showExplanation || opened) && <div className="skim-explanation"><span className="skim-kicker">{tt('PAHAMI KONTEKSNYA')}</span><div><RichContent value={q.explanation} /></div>
+    {visible && (mode === 'practice' || showExplanation || opened) && <div className="skim-explanation"><span className="skim-kicker">PAHAMI KONTEKSNYA</span><div><RichContent value={q.explanation} /></div>
       {q.note && graded && <p className="skim-note">{q.note}</p>}
-      <div className="skim-q-links">{q.material && <Link to={`${SUBJECTS[q.mk].base}/bab/${q.material.replace('#', '#')}`}>{tt('Baca materi terkait')} <ChevronRight size={13} aria-hidden="true" /></Link>}
+      <div className="skim-q-links">{q.material && <Link to={`${SUBJECTS[q.mk].base}/bab/${q.material.replace('#', '#')}`}>Baca materi terkait <ChevronRight size={13} aria-hidden="true" /></Link>}
         {q.references?.map((r) => <a key={r.url} href={r.url} target="_blank" rel="noreferrer">{r.label}</a>)}
       </div>
-      <details className="skim-source"><summary>{tt('Asal soal dan kunci')}</summary><p>{q.keySource || tt('Kunci dari bahan pengguna; bukan kunci resmi baru.')}</p><ul>{q.sources.map((s, i) => <li key={i}>{s.label}</li>)}</ul></details>
+      <details className="skim-source"><summary>Asal soal dan kunci</summary><p>{q.keySource || 'Kunci dari bahan pengguna; bukan kunci resmi baru.'}</p><ul>{q.sources.map((s, i) => <li key={i}>{s.label}</li>)}</ul></details>
     </div>}
-    <div className="skim-q-actions">{!visible && <button type="button" onClick={() => setOpened(true)}><Eye size={15} aria-hidden="true" /> {tt('Lihat pembahasan')}</button>}
-      {visible && mode === 'skimming' && !showExplanation && <button type="button" onClick={() => setOpened(!opened)}>{opened ? tt('Tutup pembahasan') : tt('Buka pembahasan')}</button>}
-      {pick && <button type="button" onClick={() => onClear(q.id)}><RotateCcw size={14} aria-hidden="true" /> {tt('Ulangi nomor ini')}</button>}
+    <div className="skim-q-actions">{!visible && <button type="button" onClick={() => setOpened(true)}><Eye size={15} aria-hidden="true" /> Lihat pembahasan</button>}
+      {visible && mode === 'skimming' && !showExplanation && <button type="button" onClick={() => setOpened(!opened)}>{opened ? 'Tutup pembahasan' : 'Buka pembahasan'}</button>}
+      {pick && <button type="button" onClick={() => onClear(q.id)}><RotateCcw size={14} aria-hidden="true" /> Ulangi nomor ini</button>}
     </div>
   </article>;
 });
 
 function Package({ packet, subject }) {
-  const [lang] = useContentLang();
-  const { data, error, loading, reload } = useApi(withLang(`catatan/${packet.mk}/skimming/${packet.slug}`, lang));
+  const { data, error, loading, reload } = useApi(`catatan/${packet.mk}/skimming/${packet.slug}`);
   if (loading) return <PageLoader />;
-  if (error || !data?.questions) return <ErrorState onRetry={reload}>{error?.message || tt('Paket belum bisa dimuat.')}</ErrorState>;
+  if (error || !data?.questions) return <ErrorState onRetry={reload}>{error?.message || 'Paket belum bisa dimuat.'}</ErrorState>;
   return <LoadedPackage key={packet.id} packet={packet} data={data} subject={subject} />;
 }
 
@@ -119,26 +116,26 @@ function LoadedPackage({ packet, data, subject }) {
   const switchMode = (next) => { setMode(next); setParams((p) => { const n = new URLSearchParams(p); n.set('mode', next); return n; }, { replace: true }); };
   const clearFilters = () => { setSearch(''); setTopic(''); setFilter('semua'); setSource(''); };
   return <div className={`skim-root skim-${packet.tone}`}>
-    <Link className="skim-back" to={back}><ArrowLeft size={16} aria-hidden="true" /> {packet.mk === 'fk' ? tt('Pilih UTB / UAB') : subject.nama}</Link>
-    <header className="skim-package-head"><div><span className="skim-kicker">{tt('SATU HALAMAN')} · {packet.short}</span><h1>{tt(packet.name)}</h1>
-      <p>{tt('{0} soal · coba jawab untuk langsung melihat kunci dan alasannya, atau skimming dari awal sampai akhir.', stats.total.toLocaleString(getContentLang() === 'en' ? 'en-US' : 'id-ID'))}</p></div>
-      <div className="skim-mode" role="group" aria-label={tt('Mode belajar')}><button type="button" aria-pressed={mode === 'practice'} onClick={() => switchMode('practice')}>{tt('Coba jawab')}</button><button type="button" aria-pressed={mode === 'skimming'} onClick={() => switchMode('skimming')}>Skimming</button></div>
+    <Link className="skim-back" to={back}><ArrowLeft size={16} aria-hidden="true" /> {packet.mk === 'fk' ? 'Pilih UTB / UAB' : subject.nama}</Link>
+    <header className="skim-package-head"><div><span className="skim-kicker">SATU HALAMAN · {packet.short}</span><h1>{packet.name}</h1>
+      <p>{stats.total.toLocaleString('id-ID')} soal · coba jawab untuk langsung melihat kunci dan alasannya, atau skimming dari awal sampai akhir.</p></div>
+      <div className="skim-mode" role="group" aria-label="Mode belajar"><button type="button" aria-pressed={mode === 'practice'} onClick={() => switchMode('practice')}>Coba jawab</button><button type="button" aria-pressed={mode === 'skimming'} onClick={() => switchMode('skimming')}>Skimming</button></div>
     </header>
-    <div className="skim-summary"><div><b>{stats.answered}</b><span>{tt('Dijawab')}</span></div><div><b>{stats.right}</b><span>{tt('Benar')}</span></div><div><b>{stats.wrong}</b><span>{tt('Perlu diulang')}</span></div><div><b>{stats.ungraded}</b><span>{tt('Kunci perlu ditinjau')}</span></div></div>
-    <div className="skim-progress" role="progressbar" aria-label={tt('Progres menjawab')} aria-valuenow={stats.answered} aria-valuemin={0} aria-valuemax={stats.total}><span style={{ width: `${100 * stats.answered / Math.max(1, stats.total)}%` }} /></div>
-    <p className="skim-persistence" role="status">{storageFailed ? tt('Penyimpanan perangkat tidak tersedia. Jawaban tetap tersimpan selama halaman ini terbuka.') : tt('Jawaban tersimpan di perangkat ini, terpisah untuk setiap paket dan akun.')}</p>
-    <div className="skim-toolbar"><div className="skim-search"><Search size={17} aria-hidden="true" /><label className="sr-only" htmlFor="skim-search">{tt('Cari soal')}</label><input id="skim-search" type="search" placeholder={tt('Cari kata, obat, kasus, atau nomor…')} value={search} onChange={(e) => setSearch(e.target.value)} /></div>
-      <label className="skim-select"><span>{tt('Bab')}</span><select value={topic} onChange={(e) => setTopic(e.target.value)}><option value="">{tt('Semua bab')}</option>{topics.map((t) => <option key={t} value={t}>{t}</option>)}</select></label>
-      {packet.mk === 'pk' && <label className="skim-select"><span>{tt('Sumber')}</span><select value={source} onChange={(e) => setSource(e.target.value)}><option value="">{tt('Semua sumber')}</option><option value="html">{tt('HTML awal')}</option><option value="pdf">{tt('Tabulasi PDF')}</option></select></label>}
-      <label className="skim-select"><span>{tt('Tampilkan')}</span><select value={filter} onChange={(e) => setFilter(e.target.value)}><option value="semua">{tt('Semua soal')}</option><option value="belum">{tt('Belum dijawab')}</option><option value="salah">{tt('Jawaban salah')}</option><option value="tandai">{tt('Ditandai')}</option><option value="tinjau">{tt('Kunci perlu ditinjau')}</option></select></label>
-      {mode === 'skimming' && <div className="skim-toggles"><label><input type="checkbox" checked={showExplanation} onChange={(e) => setShowExplanation(e.target.checked)} /> {tt('Semua pembahasan')}</label><label><input type="checkbox" checked={compact} onChange={(e) => setCompact(e.target.checked)} /> {tt('Tampilan ringkas')}</label></div>}
+    <div className="skim-summary"><div><b>{stats.answered}</b><span>Dijawab</span></div><div><b>{stats.right}</b><span>Benar</span></div><div><b>{stats.wrong}</b><span>Perlu diulang</span></div><div><b>{stats.ungraded}</b><span>Kunci perlu ditinjau</span></div></div>
+    <div className="skim-progress" role="progressbar" aria-label="Progres menjawab" aria-valuenow={stats.answered} aria-valuemin={0} aria-valuemax={stats.total}><span style={{ width: `${100 * stats.answered / Math.max(1, stats.total)}%` }} /></div>
+    <p className="skim-persistence" role="status">{storageFailed ? 'Penyimpanan perangkat tidak tersedia. Jawaban tetap tersimpan selama halaman ini terbuka.' : 'Jawaban tersimpan di perangkat ini, terpisah untuk setiap paket dan akun.'}</p>
+    <div className="skim-toolbar"><div className="skim-search"><Search size={17} aria-hidden="true" /><label className="sr-only" htmlFor="skim-search">Cari soal</label><input id="skim-search" type="search" placeholder="Cari kata, obat, kasus, atau nomor…" value={search} onChange={(e) => setSearch(e.target.value)} /></div>
+      <label className="skim-select"><span>Bab</span><select value={topic} onChange={(e) => setTopic(e.target.value)}><option value="">Semua bab</option>{topics.map((t) => <option key={t} value={t}>{t}</option>)}</select></label>
+      {packet.mk === 'pk' && <label className="skim-select"><span>Sumber</span><select value={source} onChange={(e) => setSource(e.target.value)}><option value="">Semua sumber</option><option value="html">HTML awal</option><option value="pdf">Tabulasi PDF</option></select></label>}
+      <label className="skim-select"><span>Tampilkan</span><select value={filter} onChange={(e) => setFilter(e.target.value)}><option value="semua">Semua soal</option><option value="belum">Belum dijawab</option><option value="salah">Jawaban salah</option><option value="tandai">Ditandai</option><option value="tinjau">Kunci perlu ditinjau</option></select></label>
+      {mode === 'skimming' && <div className="skim-toggles"><label><input type="checkbox" checked={showExplanation} onChange={(e) => setShowExplanation(e.target.checked)} /> Semua pembahasan</label><label><input type="checkbox" checked={compact} onChange={(e) => setCompact(e.target.checked)} /> Tampilan ringkas</label></div>}
     </div>
-    <div className="skim-list-meta"><p aria-live="polite">{tt('Menampilkan {0} dari {1} soal · seluruh hasil ada di halaman ini.', shown.length, questions.length)}</p><button type="button" onClick={() => setResetting(true)}>{tt('Ulangi paket')}</button></div>
-    {resetting && <div className="skim-reset" role="alert"><p>{tt('Hapus semua jawaban dan penanda pada paket {0}?', tt(packet.name))}</p><button type="button" onClick={() => { setSaved(EMPTY); setResetting(false); }}>{tt('Ya, ulangi paket ini')}</button><button type="button" onClick={() => setResetting(false)}>{tt('Batal')}</button></div>}
-    {!shown.length && <div className="skim-empty"><h2>{tt('Tidak ada soal yang cocok.')}</h2><p>{tt('Coba kata lain atau hapus filter untuk melihat seluruh paket.')}</p><button type="button" onClick={clearFilters}>{tt('Hapus filter')}</button></div>}
+    <div className="skim-list-meta"><p aria-live="polite">Menampilkan <b>{shown.length}</b> dari {questions.length} soal · seluruh hasil ada di halaman ini.</p><button type="button" onClick={() => setResetting(true)}>Ulangi paket</button></div>
+    {resetting && <div className="skim-reset" role="alert"><p>Hapus semua jawaban dan penanda pada paket {packet.name}?</p><button type="button" onClick={() => { setSaved(EMPTY); setResetting(false); }}>Ya, ulangi paket ini</button><button type="button" onClick={() => setResetting(false)}>Batal</button></div>}
+    {!shown.length && <div className="skim-empty"><h2>Tidak ada soal yang cocok.</h2><p>Coba kata lain atau hapus filter untuk melihat seluruh paket.</p><button type="button" onClick={clearFilters}>Hapus filter</button></div>}
     <div className="skim-list">{shown.map((q) => <Question key={q.id} q={q} pick={saved.answers[q.id] || ''} marked={!!saved.marked[q.id]} mode={mode} showExplanation={showExplanation} compact={compact} onAnswer={answer} onMark={mark} onClear={clear} />)}</div>
-    <footer className="skim-footer"><p>{data.note}</p><Link to={back}>{packet.mk === 'fk' ? tt('Pilih paket lain') : tt('Kembali ke {0}', tt(subject.nama))}</Link></footer>
-    <button type="button" className="skim-top" aria-label={tt('Kembali ke atas')} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}><ArrowUp size={19} aria-hidden="true" /></button>
+    <footer className="skim-footer"><p>{data.note}</p><Link to={back}>{packet.mk === 'fk' ? 'Pilih paket lain' : `Kembali ke ${subject.nama}`}</Link></footer>
+    <button type="button" className="skim-top" aria-label="Kembali ke atas" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}><ArrowUp size={19} aria-hidden="true" /></button>
   </div>;
 }
 

@@ -15,9 +15,6 @@ import { PraktikumList, PraktikumModul } from './Praktikum';
 import Soal from './Soal';
 import Skimming from './Skimming';
 import { ProgressProvider, SubjectProvider, useAccess } from './paApi';
-import LangSwitch, { LangNote } from './LangSwitch';
-import { useContentLang } from './paLang';
-import { tt } from './paText';
 
 // Satu mata kuliah: bilah lokasi, progres terpisah per mata kuliah, dan rute yang sama (praktikum hanya bila ada datanya).
 function SubjectShell({ subject }) {
@@ -25,13 +22,11 @@ function SubjectShell({ subject }) {
     <SubjectProvider subject={subject}>
       <ProgressProvider key={subject.mk} subject={subject}>
         <div className="pa-root">
-          <nav className="pa-bar" aria-label={tt('Lokasi')}>
-            <Link to={HUB} className="pa-bar-l">{tt('Akses eksklusif')}</Link>
+          <nav className="pa-bar" aria-label="Lokasi">
+            <Link to={HUB} className="pa-bar-l">Akses eksklusif</Link>
             <ChevronRight size={14} aria-hidden className="pa-bar-sep" />
-            <Link to={subject.base} className="pa-bar-t">{tt(subject.nama)}</Link>
-            <LangSwitch />
+            <Link to={subject.base} className="pa-bar-t">{subject.nama}</Link>
           </nav>
-          <LangNote />
           <Routes>
             <Route index element={<Home />} />
             <Route path="bab/:id" element={<ChapterPage />} />
@@ -70,9 +65,8 @@ function LegacySkimming() {
 }
 
 function Shell() {
-  const [lang] = useContentLang(); // ganti bahasa = seluruh halaman dibangun ulang dan isinya dimuat ulang
   return (
-    <Routes key={lang}>
+    <Routes>
       <Route index element={<div className="pa-root"><Hub /></div>} />
       <Route path="skimming/*" element={<LegacySkimming />} />
       {SUBJECT_LIST.map((x) => <Route key={x.mk} path={`${x.slug}/*`} element={<SubjectShell subject={x} />} />)}
@@ -87,12 +81,12 @@ export default function CatatanPa() {
   if (loading) return <PageLoader />;
   if (error?.status === 403) {
     return (
-      <EmptyState icon={Lock} title={tt('Khusus mahasiswa FK Universitas Airlangga')} action={<Link to="/mata-kuliah" className="btn-primary">{tt('Kembali ke Mata kuliah')}</Link>}>
+      <EmptyState icon={Lock} title="Khusus mahasiswa FK Universitas Airlangga" action={<Link to="/mata-kuliah" className="btn-primary">Kembali ke Mata kuliah</Link>}>
         Catatan Patologi Anatomi dan Patologi Klinik ini akses eksklusif untuk mahasiswa FK Universitas Airlangga. Bila kamu mahasiswa FK Universitas Airlangga, pastikan prodi dan kampus di <Link to="/profil" className="font-semibold underline">Profil</Link> sudah benar.
       </EmptyState>
     );
   }
-  if (error || !data?.ok) return <ErrorState onRetry={reload}>{error?.message || tt('Belum bisa memeriksa akses.')}</ErrorState>;
+  if (error || !data?.ok) return <ErrorState onRetry={reload}>{error?.message || 'Belum bisa memeriksa akses.'}</ErrorState>;
   return <Shell />;
 }
 
