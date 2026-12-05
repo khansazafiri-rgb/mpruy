@@ -6,7 +6,7 @@ import { EmptyState, ErrorState, PageLoader } from '@/components/ui';
 import '@/styles/cards.css';
 import '@/styles/catatan-pa.css';
 import Hub from './Hub';
-import { HUB, PA_BASE, SUBJECT_LIST } from './paBase';
+import { HUB, PA_BASE, SUBJECTS, SUBJECT_LIST } from './paBase';
 import ChapterPage from './ChapterPage';
 import Home from './Home';
 import Cari from './Cari';
@@ -35,6 +35,8 @@ function SubjectShell({ subject }) {
             <Route path="flashcard/:id" element={<FlashcardBab />} />
             {subject.praktikum && <Route path="praktikum" element={<PraktikumList />} />}
             {subject.praktikum && <Route path="praktikum/:n" element={<PraktikumModul />} />}
+            <Route path="skimming" element={<Skimming />} />
+            <Route path="skimming/:ujian" element={<Skimming />} />
             <Route path="cari" element={<Cari />} />
             <Route path="*" element={<Navigate to={subject.base} replace />} />
           </Routes>
@@ -50,12 +52,23 @@ function Legacy() {
   return <Navigate to={`${PA_BASE}${pathname.slice(HUB.length)}${search}${hash}`} replace />;
 }
 
+// Rute skimming sementara (PR #350) kini ada di dalam tiap mata kuliah.
+function LegacySkimming() {
+  const { pathname } = useLocation();
+  const id = pathname.split('/').filter(Boolean)[2] || '';
+  const to = id === 'pk' ? `${SUBJECTS.pk.base}/skimming`
+    : id === 'pa' ? `${SUBJECTS.pa.base}/skimming`
+    : id === 'fk-utb' ? `${SUBJECTS.fk.base}/skimming/utb`
+    : id === 'fk-uab' ? `${SUBJECTS.fk.base}/skimming/uab`
+    : id === 'farmakologi' ? `${SUBJECTS.fk.base}/skimming` : HUB;
+  return <Navigate to={to} replace />;
+}
+
 function Shell() {
   return (
     <Routes>
       <Route index element={<div className="pa-root"><Hub /></div>} />
-      <Route path="skimming" element={<Skimming />} />
-      <Route path="skimming/:packetId" element={<Skimming />} />
+      <Route path="skimming/*" element={<LegacySkimming />} />
       {SUBJECT_LIST.map((x) => <Route key={x.mk} path={`${x.slug}/*`} element={<SubjectShell subject={x} />} />)}
       {['bab/*', 'soal', 'flashcard/*', 'praktikum/*', 'cari'].map((p) => <Route key={p} path={p} element={<Legacy />} />)}
       <Route path="*" element={<Navigate to={HUB} replace />} />

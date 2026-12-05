@@ -10,9 +10,9 @@ export default function CatatanPaEntry() {
     <Link to="/catatan-pa" className="card-link flex min-h-[76px] items-center gap-3.5 border-brand/40 bg-brand-soft/50 px-4 py-4">
       <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-line bg-surface text-brand" aria-hidden><Lock size={18} /></span>
       <span className="min-w-0 flex-1">
-        <span className="chip chip-brand">Akses eksklusif FK Universitas Airlangga</span>
+        <span className="chip chip-brand">Paket UNER · FK Universitas Airlangga</span>
         <b className="card-title mt-2 block">Catatan dan soal eksklusif</b>
-        <span className="meta block">Patologi Anatomi, Patologi Klinik, dan Farmakologi: bab bergambar, skema interaktif, latihan soal, dan flashcard.</span>
+        <span className="meta block">Patologi Anatomi, Patologi Klinik, dan Farmakologi: bab bergambar, skema interaktif, latihan soal, flashcard, dan Skimming satu halaman.</span>
       </span>
       <ArrowUpRight size={18} aria-hidden />
     </Link>

@@ -9,7 +9,6 @@ import { toneClass } from '@/lib/tone';
 import { useApi } from '@/lib/useApi';
 import { SUBJECT_LIST } from './paBase';
 import { useCatatanIndex } from './paApi';
-import '@/styles/skimming.css';
 
 function Tile({ s }) {
   const { data, error } = useCatatanIndex(s.mk);
@@ -51,7 +50,6 @@ export default function Hub() {
         <h1 className="page-title">Pilih mata kuliah</h1>
         
       </header>
-      <div className="skim-hub-banner"><div><strong>Skimming & latihan satu halaman</strong><span>PA, PK dengan tabulasi PDF, serta Farmakologi UTB dan UAB.</span></div><Link to="/catatan-pa/skimming">Pilih paket →</Link></div>
       <MascotTip mascot="kori" mood="wave" size={80}>Mau belajar apa hari ini?</MascotTip>
       <div className="subject-wall pa-hub-wall">
         {SUBJECT_LIST.map((s) => <Tile key={s.mk} s={s} />)}
