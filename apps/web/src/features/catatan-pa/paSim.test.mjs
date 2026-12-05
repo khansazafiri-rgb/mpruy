@@ -43,7 +43,7 @@ test('semua model simulasi punya nilai awal dalam rentang dan menghasilkan grafi
 
 test('semua spesifikasi simulasi dan kalkulator paket Farmakologi dapat dihitung', () => {
   let sim = 0; let kal = 0;
-  for (const f of fs.readdirSync(VIS).filter((x) => x.endsWith('.json') && x !== '_peta.json')) {
+  for (const f of fs.readdirSync(VIS).filter((x) => x.endsWith('.json') && !x.endsWith('.en.json') && x !== '_peta.json')) {
     const s = JSON.parse(fs.readFileSync(path.join(VIS, f), 'utf8'));
     if (s.jenis === 'simulasi') { assert.ok(MODELS[s.model], f); sim += 1; }
     if (s.jenis === 'kalkulator') {

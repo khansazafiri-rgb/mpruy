@@ -4,6 +4,17 @@
 import { getContentLang } from './paLang';
 
 const EN = {
+  // pelengkap
+  'Sering keluar': 'Frequently tested',
+  'Penting': 'Important',
+  'Dasar': 'Basics',
+  '{0} soal latihan di bagian ini': '{0} practice questions in this section',
+  'Latihan {0} soal': 'Practice {0} questions',
+  '0 soal': '0 questions',
+  '{0} bagian · {1} soal': '{0} sections · {1} questions',
+  '{0}/{1} soal': '{0}/{1} questions',
+  'UAB · ujian berikutnya': 'UAB · upcoming exam',
+  'UTB · sudah diujikan': 'UTB · already examined',
   // umum
   'Akses eksklusif': 'Exclusive access',
   'Akses eksklusif FK Universitas Airlangga': 'Exclusive access · FK Universitas Airlangga',

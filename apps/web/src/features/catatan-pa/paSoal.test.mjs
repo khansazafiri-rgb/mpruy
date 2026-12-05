@@ -23,7 +23,7 @@ test('toQuestion: format MEDCOEL, kunci dan penjelasan per opsi dipertahankan', 
 
 test('toQuestion: tidak mengubah teks soal pada seluruh 460 soal', () => {
   let n = 0;
-  for (const f of fs.readdirSync(SOAL).filter((x) => /^\d\d-.*\.json$/.test(x))) {
+  for (const f of fs.readdirSync(SOAL).filter((x) => /^\d\d-.*(?<!\.en)\.json$/.test(x))) {
     for (const raw of load(f).soal) {
       const q = toQuestion(raw); n += 1;
       assert.equal(q.stem, raw.stem);
@@ -37,7 +37,7 @@ test('toQuestion: tidak mengubah teks soal pada seluruh 460 soal', () => {
 
 test('lencana kunci: #118 dan #308 tampil peringatan', () => {
   const warn = [];
-  for (const f of fs.readdirSync(SOAL).filter((x) => /^\d\d-.*\.json$/.test(x))) {
+  for (const f of fs.readdirSync(SOAL).filter((x) => /^\d\d-.*(?<!\.en)\.json$/.test(x))) {
     for (const q of load(f).soal) if (keyBadge(q)?.chip === 'chip-warn') warn.push(q.id);
   }
   assert.deepEqual(warn.sort(), ['genetic-pediatric-118', 'liver-308']);
@@ -97,7 +97,7 @@ test('PK: lencana hanya meragukan/disimpulkan, soal tanpa opsi, catatan QC', () 
 test('paket PK: semua soal dapat dikonversi dan tipe 1234 / sebab_akibat tetap pilihan A-E', () => {
   const PK = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../../pocketbase/content/catatan-pk/content/soal');
   let n = 0; let tanpa = 0;
-  for (const f of fs.readdirSync(PK).filter((x) => x.endsWith('.json'))) for (const q of JSON.parse(fs.readFileSync(path.join(PK, f), 'utf8')).soal) {
+  for (const f of fs.readdirSync(PK).filter((x) => x.endsWith('.json') && !x.endsWith('.en.json'))) for (const q of JSON.parse(fs.readFileSync(path.join(PK, f), 'utf8')).soal) {
     const c = toQuestion(q); n += 1;
     if (!hasOptions(q)) { tanpa += 1; assert.equal(c.options.length, 0); continue; }
     assert.ok(c.options.length >= 2 && c.options.every((o) => /^[A-E]$/.test(o.label)), q.id);

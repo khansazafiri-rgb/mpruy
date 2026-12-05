@@ -184,8 +184,8 @@ export default function ChapterPage() {
                     <h2 id={`h-${p.id}`} className="section-title">{p.judul}</h2>
                   </div>
                   <div className="pa-part-chips">
-                    <span className={clsx('chip', em.chip)} title={`${n} soal latihan di bagian ini`}><span aria-hidden>{em.emoji}</span> {em.label}</span>
-                    {n > 0 ? <Link to={`${base}/soal?mulai=1&bab=${bab.id}&bagian=${p.id}`} className="pa-link pa-practice">Latihan {n} soal <ArrowRight size={14} aria-hidden /></Link> : <span className="meta">0 soal</span>}
+                    <span className={clsx('chip', em.chip)} title={tt('{0} soal latihan di bagian ini', n)}><span aria-hidden>{em.emoji}</span> {tt(em.label)}</span>
+                    {n > 0 ? <Link to={`${base}/soal?mulai=1&bab=${bab.id}&bagian=${p.id}`} className="pa-link pa-practice">{tt('Latihan {0} soal', n)} <ArrowRight size={14} aria-hidden /></Link> : <span className="meta">{tt('0 soal')}</span>}
                   </div>
                 </header>
                 {p.pemicu && depth !== 'ringkas' && <p className="pa-pemicu">{p.pemicu}</p>}

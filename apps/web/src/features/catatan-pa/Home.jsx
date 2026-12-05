@@ -39,7 +39,7 @@ export default function Home() {
       <MascotTip mascot="kori" mood="wave" size={72}>{tt('Mau belajar apa hari ini?')}</MascotTip>
 
       <form role="search" className="pa-searchbox" onSubmit={(e) => { e.preventDefault(); nav(`${S.base}/cari${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`); }}>
-        <label htmlFor="pa-home-q" className="sr-only">Cari di Catatan {tt(S.nama)}</label>
+        <label htmlFor="pa-home-q" className="sr-only">{tt('Cari di Catatan {0}', tt(S.nama))}</label>
         <Search size={18} aria-hidden className="pa-searchbox-ic" />
         <input id="pa-home-q" type="search" className="input" placeholder={S.praktikum ? tt('Cari bab, istilah, atau lesi (mis. nekrosis)') : tt('Cari bab atau istilah (mis. anemia)')} value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" enterKeyHint="search" />
       </form>
@@ -67,7 +67,7 @@ export default function Home() {
           <>
             {(S.ujian ? UJIAN.map((u) => ({ ...u, list: bab.filter((b) => b.ujian === u.id) })).filter((g) => g.list.length) : [{ id: '', judul: '', list: bab }]).map((g) => (
               <div key={g.id || 'semua'} className="pa-ujian">
-                {g.judul && <h3 className="pa-ujian-h">{g.judul} <span className="meta">({g.list.length} bab)</span></h3>}
+                {g.judul && <h3 className="pa-ujian-h">{tt(g.judul)} <span className="meta">({tt('{0} bab', g.list.length)})</span></h3>}
                 <ol className="pa-chap-grid">
                   {g.list.map((b) => {
                     const done = prog.countPaham(b.id);
@@ -78,7 +78,7 @@ export default function Home() {
                             <span className="min-w-0 flex-1">
                               <b className="card-title block">{b.judul}</b>
                               {b.judulId && <span className="meta block">{b.judulId}</span>}
-                              <span className="pa-chap-stats meta">{b.bagian.length} bagian · {b.jumlahSoal} soal</span>
+                              <span className="pa-chap-stats meta">{tt('{0} bagian · {1} soal', b.bagian.length, b.jumlahSoal)}</span>
                               <ProgressBar value={done} max={b.bagian.length} label={`Bab ${b.no}: ${done} dari ${b.bagian.length} bagian dipahami`} className={clsx('mt-2', 'pa-chap-bar')} />
                               <span className="meta">{done} dari {b.bagian.length} bagian paham</span>
                             </span>

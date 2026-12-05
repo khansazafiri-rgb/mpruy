@@ -157,7 +157,7 @@ function Mulai({ groups, prog, onStart, onResetAll }) {
         <h2 id="pa-pilih-bab" className="section-title">{tt('Pilih bab')}</h2>
         {(S.ujian ? UJIAN.map((u) => ({ ...u, rows: stats.filter((x) => x.g.ujian === u.id) })).filter((x) => x.rows.length) : [{ id: '', judul: '', rows: stats }]).map((grp) => (
         <div key={grp.id || 'semua'} className="pa-ujian">
-        {grp.judul && <h3 className="pa-ujian-h">{grp.judul}</h3>}
+        {grp.judul && <h3 className="pa-ujian-h">{tt(grp.judul)}</h3>}
         <ol className="pa-chap-grid mt-3">
           {grp.rows.map(({ g, total: n, done: d }) => (
             <li key={g.id}>
@@ -165,7 +165,7 @@ function Mulai({ groups, prog, onStart, onResetAll }) {
                 <span className="pa-chap-no" aria-hidden>{g.id === 'farmakologi' ? 'Fk' : g.no}</span>
                 <span className="min-w-0 flex-1 text-left">
                   <b className="card-title block">{g.title}</b>
-                  <span className="pa-chap-stats meta">{d}/{n} soal</span>
+                  <span className="pa-chap-stats meta">{tt('{0}/{1} soal', d, n)}</span>
                   <ProgressBar value={d} max={n || 1} className="mt-2 !h-1.5" label={`Progres ${g.title}`} />
                 </span>
               </button>
@@ -311,7 +311,7 @@ export default function Soal() {
         <header className="page-head">
           <Link to={S.base} className="pa-back"><ArrowLeft size={16} aria-hidden /> {tt(S.nama)}</Link>
           <h1 className="page-title mt-2">{tt('Latihan soal')}</h1>
-          <p className="page-lead mt-2">{totalAll} soal</p>
+          <p className="page-lead mt-2">{tt('{0} soal', totalAll)}</p>
         </header>
         <Mulai groups={groups} prog={prog} onStart={start} onResetAll={() => setConfirm('all')} />
         {confirmModal}
@@ -324,7 +324,7 @@ export default function Soal() {
       <header className="page-head">
         <button type="button" className="pa-back" onClick={back}><ArrowLeft size={16} aria-hidden /> {tt('Ganti pilihan soal')}</button>
         <h1 className="page-title mt-2">{tt('Latihan soal')}</h1>
-        <p className="page-lead mt-2"><b>{scopeName}</b> · {scope.length} soal</p>
+        <p className="page-lead mt-2"><b>{scopeName}</b> · {tt('{0} soal', scope.length)}</p>
       </header>
 
       <section className="card pa-filter" aria-label={tt('Pilih soal')}>
@@ -332,7 +332,7 @@ export default function Soal() {
           <label className="pa-field"><span className="label">{tt('Bagian')}</span>
             <select className="input" value={bagian} onChange={(e) => set({ bagian: e.target.value })}>
               <option value="">{tt('Semua bagian')}</option>
-              {parts.map((b) => <option key={b.id} value={b.id}>{b.judul} ({b.soal} soal)</option>)}
+              {parts.map((b) => <option key={b.id} value={b.id}>{b.judul} ({tt('{0} soal', b.soal)})</option>)}
             </select>
           </label>
         )}
