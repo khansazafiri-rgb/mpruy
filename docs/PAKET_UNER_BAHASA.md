@@ -1,6 +1,8 @@
 # Paket UNER: bahasa Indonesia / English
 
-Seluruh paket eksklusif FK UNAIR (bab per materi, latihan soal, flashcard, praktikum PA, Skimming/tabulasi) bisa dibaca dalam bahasa Indonesia atau English. Tombol **ID | EN** ada di bilah lokasi tiap mata kuliah dan di layar "Pilih mata kuliah". Pilihan tersimpan per perangkat (`localStorage` `medcoel.catatan.lang.v1`); bawaannya mengikuti bahasa situs. Bahasa hanya berlaku untuk paket eksklusif ini.
+Pilihan bahasa **ID | EN** hanya ada di dua tempat: **Skimming (tabulasi) semua mata kuliah** (PA, PK, Farmakologi UTB/UAB) dan **seluruh Farmakologi** (beranda, bab, latihan soal, flashcard, pencarian). Bab, soal, dan flashcard Patologi Anatomi/Klinik tetap Indonesia dan tombolnya tidak tampil di sana. Pilihan tersimpan per perangkat (`localStorage` `medcoel.catatan.lang.v1`); bawaannya Indonesia. Batas halaman ada di `paLang.js` (`langAvailable`).
+
+Cakupan terjemahan saat ini (sisanya tetap Indonesia karena gagal validasi): skimming FK UTB/UAB ±5400 string, skimming PK ±6000, skimming PA ±3300, isi bab Farmakologi ±8000.
 
 ## Cara kerja
 

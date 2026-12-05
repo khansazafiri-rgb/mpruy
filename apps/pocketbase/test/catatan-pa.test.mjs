@@ -96,7 +96,7 @@ for (const d of dirs) {
 
 test('paket: id soal unik dan aman dipakai sebagai kunci progres', () => {
   const seen = new Set(); const bad = [];
-  for (const f of readdirSync(BASE + 'content/soal').filter((x) => /^\d\d-.*\.json$/.test(x))) for (const q of J(`content/soal/${f}`).soal) {
+  for (const f of readdirSync(BASE + 'content/soal').filter((x) => /^\d\d-.*(?<!\.en)\.json$/.test(x))) for (const q of J(`content/soal/${f}`).soal) {
     if (seen.has(q.id)) bad.push(`dobel ${q.id}`); seen.add(q.id);
     if (!/^[a-z0-9-]{1,64}$/.test(q.id)) bad.push(`id tidak valid ${q.id}`);
     if (Object.keys(q.opsi).join('') !== 'ABCDE') bad.push(`opsi ${q.id}`);
@@ -112,7 +112,7 @@ test('paket: semua jalur gambar praktikum dan soal lolos penjaga path server', (
     if (l.pembanding) { chk(l.pembanding.normal, `${n}/${l.id}/normal`); chk(l.pembanding.patologis, `${n}/${l.id}/patologis`); }
     if (l.spot) chk(l.spot.gambar, `${n}/${l.id}/spot`);
   }
-  for (const f of readdirSync(BASE + 'content/soal').filter((x) => /^\d\d-.*\.json$/.test(x))) for (const q of J(`content/soal/${f}`).soal) if (q.gambar) chk(q.gambar, q.id);
+  for (const f of readdirSync(BASE + 'content/soal').filter((x) => /^\d\d-.*(?<!\.en)\.json$/.test(x))) for (const q of J(`content/soal/${f}`).soal) if (q.gambar) chk(q.gambar, q.id);
   assert.deepEqual(bad, []);
 });
 
@@ -172,19 +172,19 @@ test('paket PK: 34 bab (nomor 1..34), 427 soal, 66 visual', () => {
   const ids = pkBab.map((d) => JK(`content/${d}/bab.json`));
   assert.deepEqual(ids.map((b) => b.no), Array.from({ length: 34 }, (_, i) => i + 1));
   assert.equal(new Set(ids.map((b) => b.id)).size, 34);
-  const soalFiles = readdirSync(PK + 'content/soal').filter((n) => /^\d\d-.*\.json$/.test(n));
+  const soalFiles = readdirSync(PK + 'content/soal').filter((n) => /^\d\d-.*(?<!\.en)\.json$/.test(n));
   assert.equal(soalFiles.length, 34);
   assert.equal(soalFiles.reduce((n, f) => n + JK('content/soal/' + f).soal.length, 0), 427);
-  assert.equal(readdirSync(PK + 'content/visual').filter((n) => n.endsWith('.json') && n !== '_peta.json').length, 66);
+  assert.equal(readdirSync(PK + 'content/visual').filter((n) => n.endsWith('.json') && !n.endsWith('.en.json') && n !== '_peta.json').length, 66);
 });
 
 test('paket PK: id bab/soal tidak bentrok dengan PA, id soal unik dan aman sebagai kunci progres', () => {
   const paIds = new Set(readdirSync(BASE + 'content').filter((n) => /^bab-/.test(n)).map((d) => J(`content/${d}/bab.json`).id));
   const pkIds = pkBab.map((d) => JK(`content/${d}/bab.json`).id);
   for (const id of pkIds) { assert.ok(core.isId(id), id); assert.equal(paIds.has(id), false, 'bentrok dengan PA: ' + id); }
-  const paSoal = new Set(); readdirSync(BASE + 'content/soal').filter((n) => n.endsWith('.json')).forEach((f) => J('content/soal/' + f).soal.forEach((q) => paSoal.add(q.id)));
+  const paSoal = new Set(); readdirSync(BASE + 'content/soal').filter((n) => n.endsWith('.json') && !n.endsWith('.en.json')).forEach((f) => J('content/soal/' + f).soal.forEach((q) => paSoal.add(q.id)));
   const seen = new Set();
-  readdirSync(PK + 'content/soal').filter((n) => n.endsWith('.json')).forEach((f) => JK('content/soal/' + f).soal.forEach((q) => {
+  readdirSync(PK + 'content/soal').filter((n) => n.endsWith('.json') && !n.endsWith('.en.json')).forEach((f) => JK('content/soal/' + f).soal.forEach((q) => {
     assert.ok(/^[a-z0-9-]{1,64}$/.test(q.id), q.id); assert.equal(seen.has(q.id), false, 'ganda: ' + q.id); seen.add(q.id);
     assert.equal(paSoal.has(q.id), false, 'bentrok dengan soal PA: ' + q.id);
     assert.ok(['mcq', '1234', 'sebab_akibat', 'short'].includes(q.tipe), q.id + ' ' + q.tipe);
@@ -259,22 +259,22 @@ test('paket FK: 22 bab (UTB 1-12, UAB 13-22), 850 soal, 119 visual', () => {
   const babs = fkBab.map((d) => JF(`content/${d}/bab.json`));
   assert.deepEqual(babs.map((b) => b.no), Array.from({ length: 22 }, (_, i) => i + 1));
   assert.equal(new Set(babs.map((b) => b.id)).size, 22);
-  const files = readdirSync(FK + 'content/soal').filter((n) => /^\d\d-.*\.json$/.test(n));
+  const files = readdirSync(FK + 'content/soal').filter((n) => /^\d\d-.*(?<!\.en)\.json$/.test(n));
   assert.equal(files.length, 22);
   let n = 0; for (const f of files) { const d = JF('content/soal/' + f); n += d.soal.length; assert.ok(['UTB', 'UAB'].includes(d.ujian), f); }
   assert.equal(n, 850);
-  assert.equal(readdirSync(FK + 'content/visual').filter((x) => x.endsWith('.json') && x !== '_peta.json').length, 119);
+  assert.equal(readdirSync(FK + 'content/visual').filter((x) => x.endsWith('.json') && !x.endsWith('.en.json') && x !== '_peta.json').length, 119);
 });
 
 test('paket FK: id tidak bentrok dengan PA/PK; soal aman sebagai kunci progres; tipe dan status dikenal', () => {
   const paIds = new Set(readdirSync(BASE + 'content').filter((x) => /^bab-/.test(x)).map((d) => J(`content/${d}/bab.json`).id));
   const pkIds = new Set(readdirSync(PK + 'content').filter((x) => /^bab-/.test(x)).map((d) => JK(`content/${d}/bab.json`).id));
   const soalOther = new Set();
-  readdirSync(BASE + 'content/soal').filter((x) => x.endsWith('.json')).forEach((f) => J('content/soal/' + f).soal.forEach((q) => soalOther.add(q.id)));
-  readdirSync(PK + 'content/soal').filter((x) => x.endsWith('.json')).forEach((f) => JK('content/soal/' + f).soal.forEach((q) => soalOther.add(q.id)));
+  readdirSync(BASE + 'content/soal').filter((x) => x.endsWith('.json') && !x.endsWith('.en.json')).forEach((f) => J('content/soal/' + f).soal.forEach((q) => soalOther.add(q.id)));
+  readdirSync(PK + 'content/soal').filter((x) => x.endsWith('.json') && !x.endsWith('.en.json')).forEach((f) => JK('content/soal/' + f).soal.forEach((q) => soalOther.add(q.id)));
   for (const d of fkBab) { const id = JF(`content/${d}/bab.json`).id; assert.ok(core.isId(id), id); assert.equal(paIds.has(id) || pkIds.has(id), false, 'bentrok bab ' + id); }
   const seen = new Set();
-  for (const f of readdirSync(FK + 'content/soal').filter((x) => x.endsWith('.json'))) for (const q of JF('content/soal/' + f).soal) {
+  for (const f of readdirSync(FK + 'content/soal').filter((x) => x.endsWith('.json') && !x.endsWith('.en.json'))) for (const q of JF('content/soal/' + f).soal) {
     assert.ok(/^[a-z0-9-]{1,64}$/.test(q.id), q.id); assert.equal(seen.has(q.id), false, 'ganda ' + q.id); seen.add(q.id); assert.equal(soalOther.has(q.id), false, 'bentrok soal ' + q.id);
     assert.ok(['mcq', '1234', 'short'].includes(q.tipe), q.id); assert.ok(['dari-pengguna', 'terverifikasi-sumber', 'disimpulkan', 'meragukan'].includes(q.status_kunci), q.id);
     if (q.opsi && Object.keys(q.opsi).length) assert.ok(q.opsi[q.kunci], 'kunci ada di opsi: ' + q.id); else assert.equal(q.tipe, 'short', q.id);
@@ -290,14 +290,14 @@ test('paket FK: gambar bab ada + berukuran + lolos penjaga path; gambar soal PNG
     for (const k of Object.keys(gambar)) { const rel = `${b.id}/${k}.webp`; assert.equal(core.safeAsset(rel, 'fk'), rel); assert.ok(existsSync(FK + 'assets/' + rel), rel); assert.ok(meta[k] && meta[k].w > 0 && meta[k].h > 0, 'ukuran ' + rel); n += 1; }
   }
   assert.equal(n, 62); // 63 berkas WebP; satu tidak dirujuk gambar.json
-  for (const f of readdirSync(FK + 'content/soal').filter((x) => x.endsWith('.json'))) for (const q of JF('content/soal/' + f).soal) if (q.gambar) {
+  for (const f of readdirSync(FK + 'content/soal').filter((x) => x.endsWith('.json') && !x.endsWith('.en.json'))) for (const q of JF('content/soal/' + f).soal) if (q.gambar) {
     const rel = q.gambar.replace(/^assets\//, ''); assert.equal(core.safeAsset(rel, 'fk'), rel); assert.ok(existsSync(FK + 'assets/' + rel), rel);
   }
 });
 
 test('paket FK: visual dikenal; skema aman (tanpa script/handler/tautan luar); kalkulator memakai ekspresi sederhana', () => {
   const kinds = {};
-  for (const f of readdirSync(FK + 'content/visual').filter((x) => x.endsWith('.json') && x !== '_peta.json')) {
+  for (const f of readdirSync(FK + 'content/visual').filter((x) => x.endsWith('.json') && !x.endsWith('.en.json') && x !== '_peta.json')) {
     const v = JF('content/visual/' + f); kinds[v.jenis] = (kinds[v.jenis] || 0) + 1; assert.ok(VIZ_FK.includes(v.jenis), f);
     if (v.jenis === 'skema') for (const p of v.panel) { assert.ok(/^<svg[\s>]/.test(p.svg), f); assert.ok(!/<script|on[a-z]+\s*=|javascript:|<foreignObject|<iframe|<style|href\s*=|<image/i.test(p.svg), 'svg tidak aman: ' + f); }
     if (v.jenis === 'kalkulator') for (const s of [...v.langkah, v.hasil]) assert.ok(/^[A-Za-z0-9_+\-*/().,?:<>=!' %]*$/.test(s.f.replace(/Math\.(ceil|pow|floor|round)/g, 'M')), 'ekspresi: ' + s.f);
