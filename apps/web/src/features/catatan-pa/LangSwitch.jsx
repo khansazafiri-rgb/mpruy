@@ -1,10 +1,11 @@
-// Pemilih bahasa isi paket eksklusif (Indonesia / English). Berlaku untuk bab, soal, flashcard, dan skimming.
+// Pemilih bahasa (Indonesia / English). Hanya tampil di Skimming dan Farmakologi.
 import { Languages } from 'lucide-react';
-import { useContentLang } from './paLang';
+import { useContentLang, useLangAvailable } from './paLang';
 import { tt } from './paText';
 
 export default function LangSwitch({ className = '' }) {
   const [lang, setLang] = useContentLang();
+  if (!useLangAvailable()) return null;
   return (
     <div className={`pa-lang ${className}`} role="group" aria-label={tt('Bahasa isi')}>
       <Languages size={15} aria-hidden className="pa-lang-ic" />
