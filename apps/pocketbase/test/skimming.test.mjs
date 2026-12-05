@@ -36,23 +36,23 @@ test('all supplied HTML questions and all 883 PDF entries are accounted for', ()
 
 class NotFoundError extends Error { status = 404; }
 class ForbiddenError extends Error { status = 403; }
-function runtime() {
+function runtime(overlays = {}) {
   const reads = [];
   const context = {
     __hooks: path.join(pb, 'pb_hooks'), module: { exports: {} }, NotFoundError, ForbiddenError,
     toString: (b) => b.toString('utf8'),
-    $os: { readFile: (p) => { reads.push(p); return fs.readFileSync(p); } },
+    $os: { readFile: (p) => { reads.push(p); const k = Object.keys(overlays).find((x) => p.endsWith(x)); if (k) return Buffer.from(JSON.stringify(overlays[k])); if (/\.en\.json$/.test(p)) throw new Error('no overlay'); return fs.readFileSync(p); } },
     require: (p) => p.endsWith('catatanPaCore.js') ? core : {
       requireUser: (e) => { if (!e.auth) { const err = new Error('Login required');err.status = 401;throw err; } return e.auth; },
-      roleOf: (u) => u.role || 'user', env: () => '',
+      roleOf: (u) => u.role || 'user', env: () => '', query: (e, n) => (e.query && e.query[n]) || '',
     },
   };
   vm.runInNewContext(fs.readFileSync(path.join(pb, 'pb_hooks/lib/catatanPa.js'), 'utf8'), context);
   return { pa: context.module.exports, reads };
 }
-function event({ role = 'user', campus = 'unair', loggedIn = true } = {}) {
+function event({ role = 'user', campus = 'unair', loggedIn = true, query = {} } = {}) {
   const headers = new Map();
-  return { auth: loggedIn ? { role, getString: () => campus } : null,
+  return { query, auth: loggedIn ? { role, getString: () => campus } : null,
     app: { findRecordById: () => ({ getString: () => campus === 'unair' ? 'FK Universitas Airlangga' : 'Other campus', getBool: () => false }) },
     response: { header: () => ({ set: (k, v) => headers.set(k, v) }) },
     json: (status, body) => ({ status, body, headers }),
@@ -69,4 +69,51 @@ test('packet allowlist rejects traversal and cross-subject packet names before f
   const { pa, reads } = runtime();
   for (const [mk, p] of [['pa', 'uab'], ['pk', '../semua'], ['fk', 'semua'], ['constructor', 'utb'], ['pa', '__proto__']]) assert.throws(() => pa.skimming(mk, p), (e) => e.status === 404);
   assert.equal(reads.length, 0);
+});
+
+test('English overlay (?lang=en) replaces only existing strings and falls back to Indonesian', () => {
+  const src = read('fk', 'utb');
+  const q0 = src.questions[0];
+  const ov = { 'utb.en.json': { v: 1, s: {
+    '/questions/0/stem': 'ENGLISH STEM',
+    '/questions/0/options/0/text': 'ENGLISH OPTION',
+    '/questions/0/answer': 'Z-should-still-apply-because-it-is-a-string',
+    '/questions/0/nonexistent': 'must not be created',
+    '/questions/99999/stem': 'out of range',
+    '/questions/0/options/0': 'object target must be ignored',
+    '/note': 'ENGLISH NOTE',
+  } } };
+  const rt = runtime(ov);
+  const res = rt.pa.handle(event({ query: { lang: 'en' } }), () => rt.pa.skimming('fk', 'utb'), 300);
+  const out = res.body;
+  assert.equal(res.headers.get('Content-Language'), 'en');
+  assert.equal(out.questions[0].stem, 'ENGLISH STEM');
+  assert.equal(out.questions[0].options[0].text, 'ENGLISH OPTION');
+  assert.equal(out.questions[0].nonexistent, undefined);
+  assert.equal(typeof out.questions[0].options[0], 'object');
+  assert.equal(out.note, 'ENGLISH NOTE');
+  assert.equal(out.questions[1].stem, src.questions[1].stem, 'strings without a translation stay Indonesian');
+  assert.equal(out.questions.length, src.questions.length);
+  assert.ok(q0.stem !== 'ENGLISH STEM');
+});
+test('Indonesian requests never read overlays, and language does not leak between requests', () => {
+  const ov = { 'utb.en.json': { v: 1, s: { '/questions/0/stem': 'ENGLISH STEM' } } };
+  const rt = runtime(ov);
+  const en = rt.pa.handle(event({ query: { lang: 'en' } }), () => rt.pa.skimming('fk', 'utb'), 300).body;
+  assert.equal(en.questions[0].stem, 'ENGLISH STEM');
+  rt.reads.length = 0;
+  const id = rt.pa.handle(event(), () => rt.pa.skimming('fk', 'utb'), 300);
+  assert.notEqual(id.body.questions[0].stem, 'ENGLISH STEM');
+  assert.equal(id.headers.get('Content-Language'), undefined);
+  assert.ok(!rt.reads.some((p) => /\.en\.json$/.test(p)));
+  const junk = rt.pa.handle(event({ query: { lang: 'fr' } }), () => rt.pa.skimming('fk', 'utb'), 300);
+  assert.notEqual(junk.body.questions[0].stem, 'ENGLISH STEM');
+});
+test('applyOverlay ignores malformed overlays', () => {
+  const { pa } = runtime();
+  const d = { a: { b: ['x', 'y'] }, c: 'z' };
+  for (const bad of [null, {}, { s: null }, { s: 'x' }, { s: { '/a/b/5': 'q', '/nope/deep': 'q', '': 'q', '/c/d': 'q' } }]) pa.applyOverlay(d, bad);
+  assert.deepEqual(d, { a: { b: ['x', 'y'] }, c: 'z' });
+  pa.applyOverlay(d, { s: { '/a/b/1': 'Y', '/c': 'Z' } });
+  assert.deepEqual(d, { a: { b: ['x', 'Y'] }, c: 'Z' });
 });

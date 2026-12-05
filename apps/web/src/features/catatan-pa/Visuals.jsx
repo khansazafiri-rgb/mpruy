@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Rich } from './Blocks';
 import { useSubject } from './paApi';
 import { Kalkulator, Pasangan, Simulasi, Skema } from './VisualsFk';
+import { tt } from './paText';
 
 const NADA = { bad: 'bad', good: 'good', info: 'info', warn: 'warn' };
 const nada = (n) => `pa-n-${NADA[n] || 'neu'}`;
@@ -45,9 +46,9 @@ function Alur({ spec, glos }) {
         ))}
       </ol>
       <Tools>
-        <button type="button" className="btn-secondary btn-sm" onClick={play}><Play size={15} aria-hidden /> Putar urutan</button>
-        {shown < groups.length && <button type="button" className="btn-ghost btn-sm" onClick={() => { clearInterval(timer.current); setShown(groups.length); }}>Tampilkan semua</button>}
-        <span className="meta">Ketuk kartu untuk rincian</span>
+        <button type="button" className="btn-secondary btn-sm" onClick={play}><Play size={15} aria-hidden /> {tt('Putar urutan')}</button>
+        {shown < groups.length && <button type="button" className="btn-ghost btn-sm" onClick={() => { clearInterval(timer.current); setShown(groups.length); }}>{tt('Tampilkan semua')}</button>}
+        <span className="meta">{tt('Ketuk kartu untuk rincian')}</span>
       </Tools>
     </div>
   );
@@ -81,7 +82,7 @@ function Tahap({ spec, glos }) {
   const t = spec.tahap[i];
   return (
     <div className="pa-tahap">
-      <div className="pa-tahap-bar" role="group" aria-label="Tahap">
+      <div className="pa-tahap-bar" role="group" aria-label={tt('Tahap')}>
         {spec.tahap.map((x, j) => (
           <span key={j} className="pa-tahap-seg-wrap">
             <button type="button" className={clsx('pa-tahap-seg', nada(x.nada), j === i && 'is-on', j < i && 'is-past')} aria-pressed={j === i} onClick={() => setI(j)}>{x.label}</button>
@@ -89,7 +90,7 @@ function Tahap({ spec, glos }) {
           </span>
         ))}
       </div>
-      <input type="range" min={0} max={spec.tahap.length - 1} value={i} onChange={(e) => setI(+e.target.value)} aria-label="Geser untuk melihat tahap berikutnya" aria-valuetext={`${t.label}: ${t.judul}`} />
+      <input type="range" min={0} max={spec.tahap.length - 1} value={i} onChange={(e) => setI(+e.target.value)} aria-label={tt('Geser untuk melihat tahap berikutnya')} aria-valuetext={`${t.label}: ${t.judul}`} />
       <div className={clsx('pa-panel', nada(t.nada))} aria-live="polite">
         <p className="pa-panel-t"><b>{t.judul}</b><span>{t.label}</span></p>
         {t.butir?.length > 0 && <ul>{t.butir.map((b, k) => <li key={k}><Rich inlineOnly text={b} glos={glos} /></li>)}</ul>}
@@ -171,7 +172,7 @@ function Kurva({ spec }) {
           );
         })}
       </div>
-      {spec.kualitatif && <p className="meta">Skema kualitatif: bentuk kurva menggambarkan tren, bukan angka hasil pengukuran.</p>}
+      {spec.kualitatif && <p className="meta">{tt('Skema kualitatif: bentuk kurva menggambarkan tren, bukan angka hasil pengukuran.')}</p>}
     </div>
   );
 }
@@ -188,7 +189,7 @@ function Pohon({ spec, glos }) {
       )}
       {n.hasil ? (
         <div className={clsx('pa-panel', nada(n.nada || 'good'))} aria-live="polite">
-          <p className="pa-panel-k">Kemungkinan terbesar</p>
+          <p className="pa-panel-k">{tt('Kemungkinan terbesar')}</p>
           <p className="pa-panel-t"><b>{n.hasil}</b></p>
           {n.alasan && <p><Rich inlineOnly text={n.alasan} glos={glos} /></p>}
         </div>
@@ -201,8 +202,8 @@ function Pohon({ spec, glos }) {
         </div>
       )}
       <Tools>
-        {path.length > 0 && <button type="button" className="btn-ghost btn-sm" onClick={() => setPath(path.slice(0, -1))}><Undo2 size={15} aria-hidden /> Kembali</button>}
-        {path.length > 0 && <button type="button" className="btn-ghost btn-sm" onClick={() => setPath([])}><RotateCcw size={15} aria-hidden /> Mulai ulang</button>}
+        {path.length > 0 && <button type="button" className="btn-ghost btn-sm" onClick={() => setPath(path.slice(0, -1))}><Undo2 size={15} aria-hidden /> {tt('Kembali')}</button>}
+        {path.length > 0 && <button type="button" className="btn-ghost btn-sm" onClick={() => setPath([])}><RotateCcw size={15} aria-hidden /> {tt('Mulai ulang')}</button>}
       </Tools>
     </div>
   );
@@ -232,8 +233,8 @@ function Hierarki({ spec, glos }) {
     <div className="pa-hier">
       <ul className="pa-hroot"><HNode nd={spec.akar} level={0} openAll={openAll} glos={glos} /></ul>
       <Tools>
-        <button type="button" className="btn-secondary btn-sm" onClick={() => setOpenAll(true)}>Buka semua</button>
-        <button type="button" className="btn-ghost btn-sm" onClick={() => setOpenAll(false)}>Tutup semua</button>
+        <button type="button" className="btn-secondary btn-sm" onClick={() => setOpenAll(true)}>{tt('Buka semua')}</button>
+        <button type="button" className="btn-ghost btn-sm" onClick={() => setOpenAll(false)}>{tt('Tutup semua')}</button>
       </Tools>
     </div>
   );
@@ -245,7 +246,7 @@ function Zona({ spec, glos }) {
   const z = spec.zona[i];
   return (
     <div className={clsx('pa-zona', spec.tegak && 'is-tegak')}>
-      <div className="pa-zona-band" role="group" aria-label="Bagian">
+      <div className="pa-zona-band" role="group" aria-label={tt('Bagian')}>
         {spec.zona.map((x, j) => (
           <button key={j} type="button" className={clsx('pa-zona-seg', nada(x.nada), j === i && 'is-on')} style={{ flex: x.bobot || 1 }} aria-pressed={j === i} onClick={() => setI(j)}>
             <span>{x.t}</span>
@@ -262,7 +263,7 @@ function Zona({ spec, glos }) {
 
 const KIND = { pasangan: Pasangan, skema: Skema, kalkulator: Kalkulator, simulasi: Simulasi, alur: Alur, banding: Banding, tahap: Tahap, kurva: Kurva, pohon: Pohon, hierarki: Hierarki, zona: Zona };
 
-/** Satu visual interaktif dengan lencana "Skema interaktif" dan ⚠️ untuk status perlu-dicek. */
+/** Satu visual interaktif dengan lencana tt('Skema interaktif') dan ⚠️ untuk status perlu-dicek. */
 export default function Visual({ spec, glos }) {
   const { praktikum } = useSubject();
   const Body = KIND[spec.jenis];
@@ -272,12 +273,12 @@ export default function Visual({ spec, glos }) {
     <figure className="pa-viz">
       <header>
         <p className="pa-viz-t">{spec.judul}</p>
-        <span className="chip chip-info">{praktikum ? 'Skema interaktif (bukan preparat sebenarnya)' : 'Skema interaktif'}</span>
-        {check && <span className="chip chip-warn" title={spec.sumberCek || ''}><AlertTriangle size={13} aria-hidden /> Perlu dicek</span>}
+        <span className="chip chip-info">{praktikum ? tt('Skema interaktif (bukan preparat sebenarnya)') : tt('Skema interaktif')}</span>
+        {check && <span className="chip chip-warn" title={spec.sumberCek || ''}><AlertTriangle size={13} aria-hidden /> {tt('Perlu dicek')}</span>}
       </header>
       <Body spec={spec} glos={glos} />
       {spec.caption && <figcaption>{spec.caption}</figcaption>}
-      {spec.luarBab && <p className="pa-viz-note meta"><b>Catatan sumber:</b> {spec.luarBab}</p>}
+      {spec.luarBab && <p className="pa-viz-note meta"><b>{tt('Catatan sumber:')}</b> {spec.luarBab}</p>}
       {check && spec.sumberCek && <p className="pa-viz-check"><AlertTriangle size={14} aria-hidden /> {spec.sumberCek}</p>}
     </figure>
   );
