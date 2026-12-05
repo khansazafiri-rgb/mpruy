@@ -105,7 +105,7 @@ discover() {
   [ "$(realpath "$PB_MIGR")" = "$(realpath "$REPO/apps/pocketbase/pb_migrations")" ] || die "migrationsDir ($PB_MIGR) BUKAN dari repo; hentikan dan periksa unit."
   printf '  %-12s %s\n' REPO "$REPO" OWNER "$OWNER" PocketBase "$PB_BIN" pb_data "$PB_DIR" HTTP "$PB_HTTP" env "${PB_ENVFILE:-(tidak ada)}"
   PREV_SHA=$(git -C "$REPO" rev-parse HEAD)
-  [ -z "$(git -C "$REPO" status --porcelain --untracked-files=no)" ] && ok "tidak ada perubahan tracked lokal (HEAD ${PREV_SHA:0:8})" || { git -C "$REPO" status --short | head; die "ada perubahan tracked lokal di $REPO; jangan ditimpa. Selesaikan dulu."; }
+  [ -z "$(git -C "$REPO" status --porcelain --untracked-files=no)" ] && ok "tidak ada perubahan tracked lokal (HEAD ${PREV_SHA:0:8})" || { git -C "$REPO" status --short | sed -n 1,10p; die "ada perubahan tracked lokal di $REPO; jangan ditimpa. Selesaikan dulu."; }
   [ "$($SYSTEMCTL is-active "$PB_UNIT" || true)" = active ] && ok "$PB_UNIT active" || die "$PB_UNIT tidak active"
   [ "$($SYSTEMCTL is-active "$CADDY_UNIT" || true)" = active ] && ok "$CADDY_UNIT active" || die "$CADDY_UNIT tidak active"
   [ "$(code_of "http://127.0.0.1:$PB_PORT/api/health")" = 200 ] && ok "PocketBase health 200" || die "PocketBase health tidak 200"
@@ -133,7 +133,7 @@ chk_restore() { local c; c=$(code_of "http://127.0.0.1:$2/api/medcoel/me"); [ "$
 chk_migrated() {
   local dir="$1" port="$2" c rc=0
   c=$(code_of "http://127.0.0.1:$port/api/medcoel/me"); [ "$c" = 401 ] && ok "hook kode baru termuat (/api/medcoel/me -> 401)" || { bad "/api/medcoel/me -> $c (harusnya 401)"; rc=1; }
-  if grep -i -E 'panic|fatal|hook.*(error|fail)|ReferenceError|TypeError' "$dir.pb.log" >/dev/null 2>&1; then bad "log PocketBase memuat galat hook:"; grep -i -E 'panic|fatal|hook.*(error|fail)|ReferenceError|TypeError' "$dir.pb.log" | head -5; rc=1; else ok "log PocketBase tanpa galat hook"; fi
+  if grep -i -E 'panic|fatal|hook.*(error|fail)|ReferenceError|TypeError' "$dir.pb.log" >/dev/null 2>&1; then bad "log PocketBase memuat galat hook:"; grep -i -E 'panic|fatal|hook.*(error|fail)|ReferenceError|TypeError' "$dir.pb.log" | sed -n 1,5p; rc=1; else ok "log PocketBase tanpa galat hook"; fi
   return "$rc"
 }
 
@@ -160,7 +160,7 @@ analyze() {
   local gone mig_del mod_mig changed
   gone=$(git -C "$REPO" diff --diff-filter=D --name-only "$PREV_SHA" "$TARGET_SHA" | wc -l)
   mig_del=$(git -C "$REPO" diff --diff-filter=D --name-only "$PREV_SHA" "$TARGET_SHA" -- apps/pocketbase/pb_migrations | wc -l)
-  [ "$gone" -eq 0 ] && ok "tidak ada berkas yang dihapus" || { warn "$gone berkas dihapus; contoh:"; git -C "$REPO" diff --diff-filter=D --name-only "$PREV_SHA" "$TARGET_SHA" | head -8 | sed 's/^/      /'; }
+  [ "$gone" -eq 0 ] && ok "tidak ada berkas yang dihapus" || { warn "$gone berkas dihapus; contoh:"; git -C "$REPO" diff --diff-filter=D --name-only "$PREV_SHA" "$TARGET_SHA" | sed -n 1,8p | sed 's/^/      /'; }
   [ "$mig_del" -eq 0 ] || { [ "${ALLOW_MIG_DELETE:-0}" = 1 ] || die "$mig_del berkas MIGRASI dihapus di target. Migrasi yang sudah terterap tidak boleh dihapus; hentikan dan tinjau (ALLOW_MIG_DELETE=1 untuk memaksa)."; }
   mod_mig=$(git -C "$REPO" diff --diff-filter=M --name-only "$PREV_SHA" "$TARGET_SHA" -- apps/pocketbase/pb_migrations | wc -l)
   [ "$mod_mig" -eq 0 ] || { warn "$mod_mig migrasi LAMA diubah isinya (tidak akan dijalankan ulang di database yang sudah menerapkannya):"; git -C "$REPO" diff --diff-filter=M --name-only "$PREV_SHA" "$TARGET_SHA" -- apps/pocketbase/pb_migrations | sed 's/^/      /'; }
