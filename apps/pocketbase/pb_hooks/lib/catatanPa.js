@@ -158,6 +158,17 @@ function soal(mk, id) {
   return data;
 }
 
+// Private source snapshots: never put question banks in the web public directory.
+function skimming(mk, paket) {
+  subj(mk);
+  if (!((mk === 'pa' || mk === 'pk') && paket === 'semua') && !(mk === 'fk' && (paket === 'utb' || paket === 'uab'))) {
+    throw new NotFoundError('Paket skimming tidak ditemukan.');
+  }
+  const data = tryJson(baseOf(mk) + '/skimming/' + paket + '.json', null);
+  if (!data || !Array.isArray(data.questions)) throw new NotFoundError('Paket skimming belum tersedia.');
+  return data;
+}
+
 function praktikum(mk, n) {
   if (subj(mk).praktikum.indexOf(n) < 0) throw new NotFoundError('Praktikum tidak ditemukan.');
   const mod = readJson(baseOf(mk) + '/content/praktikum-' + n + '.json');
@@ -211,4 +222,5 @@ function handle(e, fn, maxAge) {
   return e.json(200, out);
 }
 
-module.exports = { handle, guard, noStore, index, chapter, searchIndex, soal, praktikum, asset, getProgress, putProgress };
+module.exports = { handle, guard, noStore, index, chapter, searchIndex, soal, skimming, praktikum, asset, getProgress, putProgress };
+

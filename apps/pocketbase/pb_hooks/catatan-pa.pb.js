@@ -8,6 +8,7 @@
 // Handler PocketBase terisolasi: tiap handler memuat modulnya sendiri.
 
 // ---- alamat baru, per mata kuliah ----
+routerAdd("GET", "/api/medcoel/catatan/{mk}/skimming/{paket}", (e) => { const pa = require(`${__hooks}/lib/catatanPa.js`); return pa.handle(e, () => pa.skimming(e.request.pathValue("mk"), e.request.pathValue("paket")), 300); });
 routerAdd("GET", "/api/medcoel/catatan/{mk}/akses", (e) => { const pa = require(`${__hooks}/lib/catatanPa.js`); const mk = e.request.pathValue("mk"); return pa.handle(e, () => { pa.index(mk); return { ok: true, mk: mk }; }); });
 routerAdd("GET", "/api/medcoel/catatan/{mk}/index", (e) => { const pa = require(`${__hooks}/lib/catatanPa.js`); const mk = e.request.pathValue("mk"); return pa.handle(e, () => pa.index(mk), 300); });
 routerAdd("GET", "/api/medcoel/catatan/{mk}/cari-indeks", (e) => { const pa = require(`${__hooks}/lib/catatanPa.js`); const mk = e.request.pathValue("mk"); return pa.handle(e, () => pa.searchIndex(mk), 300); });
@@ -45,3 +46,4 @@ routerAdd("GET", "/api/medcoel/catatan-pa/aset/{path...}", (e) => {
   pa.guard(e);
   return pa.asset(e, 'pa', e.request.pathValue("path"));
 });
+

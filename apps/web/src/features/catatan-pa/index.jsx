@@ -13,6 +13,7 @@ import Cari from './Cari';
 import { FlashcardBab, FlashcardList } from './Flashcard';
 import { PraktikumList, PraktikumModul } from './Praktikum';
 import Soal from './Soal';
+import Skimming from './Skimming';
 import { ProgressProvider, SubjectProvider, useAccess } from './paApi';
 
 // Satu mata kuliah: bilah lokasi, progres terpisah per mata kuliah, dan rute yang sama (praktikum hanya bila ada datanya).
@@ -53,6 +54,8 @@ function Shell() {
   return (
     <Routes>
       <Route index element={<div className="pa-root"><Hub /></div>} />
+      <Route path="skimming" element={<Skimming />} />
+      <Route path="skimming/:packetId" element={<Skimming />} />
       {SUBJECT_LIST.map((x) => <Route key={x.mk} path={`${x.slug}/*`} element={<SubjectShell subject={x} />} />)}
       {['bab/*', 'soal', 'flashcard/*', 'praktikum/*', 'cari'].map((p) => <Route key={p} path={p} element={<Legacy />} />)}
       <Route path="*" element={<Navigate to={HUB} replace />} />
@@ -73,3 +76,4 @@ export default function CatatanPa() {
   if (error || !data?.ok) return <ErrorState onRetry={reload}>{error?.message || 'Belum bisa memeriksa akses.'}</ErrorState>;
   return <Shell />;
 }
+
