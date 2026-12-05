@@ -196,6 +196,20 @@ def numbers_kept(src, dst):
     return all(norm(t) in have for t in re.findall(r'\d+(?:[.,]\d+)?', ascii_safe(src)))
 
 
+def clean(src, dst):
+    """Rapikan keluaran mesin yang menambah kalimat karangan: bila sumber satu kalimat, buang kalimat tambahan; satu kata tidak diberi 'The'."""
+    if not re.search(r'[.!?]\s+\S', src.strip()):
+        m = re.match(r'(.+?[a-z0-9)\]][.!?])\s+[A-Z]', dst.strip(), re.S)
+        if m and not re.search(r'\b(?:e\.g|i\.e|vs|Dr|approx)\.$', m.group(1)):
+            dst = m.group(1)
+            if not re.search(r'[.!?]$', src.strip()):
+                dst = dst.rstrip('.')
+    if len(src.split()) == 1 and dst.startswith('The ') and not src.startswith('The'):
+        dst = dst[4:]
+        dst = dst[:1].upper() + dst[1:]
+    return dst
+
+
 def valid(src, dst):
     """Tolak hasil yang kemungkinan rusak: kalimat hilang/ditambah, angka berubah, sisa kata Indonesia, karakter tak dikenal."""
     if not dst.strip() or '\u2047' in dst:
@@ -260,6 +274,7 @@ def main():
     for i in range(0, len(pending), CH):
         batch = pending[i:i + CH]
         for s, d in zip(batch, eng.run(batch)):
+            d = clean(s, d)
             cache[s] = d if valid(s, d) and s.count('**') == d.count('**') and s.count('*') == d.count('*') else ('RETRY' if valid(s, d) else None)
         retry = [s for s in batch if cache[s] == 'RETRY']
         if retry:  # penanda tebal/miring rusak: terjemahkan tanpa penanda (isi tetap benar, hanya tanpa cetak tebal)
@@ -280,7 +295,8 @@ def main():
                     rebuilt.append(seg)
                 else:
                     d = cache.get(seg)
-                    if d is None:
+                    d = clean(seg, d) if isinstance(d, str) else d
+                    if d is None or d == 'RETRY' or not valid(seg, d):
                         ok = False; break
                     rebuilt.append(d)
             if ok:
