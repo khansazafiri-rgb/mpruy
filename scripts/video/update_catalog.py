@@ -84,6 +84,9 @@ def render():
     )
 
 def main():
+    if not projects():
+        print("Tidak ada MP4 di folder ini: MP4 tidak lagi disimpan di git (lihat docs/BERKAS_BESAR_DILUAR_GIT.md). Katalog tidak diubah.")
+        return 0
     expected = render()
     if "--check" in sys.argv:
         if not OUTPUT.exists() or OUTPUT.read_text(encoding="utf-8") != expected:
