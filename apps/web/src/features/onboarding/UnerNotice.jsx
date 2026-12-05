@@ -15,7 +15,7 @@ const STEPS = [
   { icon: School, title: 'Buka menu Kampusmu', text: 'Ketuk ikon menu ☰ di pojok layar (di laptop: bilah menu atas).' },
   { icon: Sparkles, title: 'Cari “Akses eksklusif kampusmu”', text: 'Kartu hijau paling atas: Catatan dan soal eksklusif.' },
   { icon: MousePointerClick, title: 'Pilih mata kuliah', text: 'Patologi Anatomi, Patologi Klinik, atau Farmakologi (UTB dan UAB).' },
-  { icon: ListChecks, title: 'Mulai dari Skimming', text: 'Satu halaman penuh soal: coba jawab atau baca semua kunci dan alasannya. Ganti bahasa lewat tombol ID/EN.' },
+  { icon: ListChecks, title: 'Mulai dari Skimming', text: 'Satu halaman penuh soal: coba jawab atau baca semua kunci dan alasannya. Bisa dibaca dalam English lewat tombol ID/EN.' },
 ];
 
 /** Dirender hanya untuk akun semester 3; ketentuan lain (FK UNAIR, tutorial selesai/dilewati) diputuskan di sini dan di TutorialGate. */
@@ -71,7 +71,7 @@ export default function UnerNotice({ me, onVisible }) {
               <li><BookOpenCheck size={17} aria-hidden /> Catatan bab bergambar: Patologi Anatomi, Patologi Klinik, Farmakologi</li>
               <li><ListChecks size={17} aria-hidden /> Skimming satu halaman, lengkap dengan kunci dan alasan jawaban</li>
               <li><Sparkles size={17} aria-hidden /> Latihan soal, flashcard, dan praktikum PA</li>
-              <li><Languages size={17} aria-hidden /> Bisa dibaca dalam bahasa Indonesia atau English (tombol ID/EN)</li>
+              <li><Languages size={17} aria-hidden /> Skimming dan Farmakologi bisa dibaca dalam English (tombol ID/EN)</li>
             </ul>
           </>
         ) : (

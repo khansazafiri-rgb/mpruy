@@ -9,7 +9,6 @@ import { toneClass } from '@/lib/tone';
 import { useApi } from '@/lib/useApi';
 import { SUBJECT_LIST } from './paBase';
 import { useCatatanIndex } from './paApi';
-import LangSwitch, { LangNote } from './LangSwitch';
 import { tt } from './paText';
 
 function Tile({ s }) {
@@ -52,8 +51,6 @@ export default function Hub() {
         <h1 className="page-title">{tt('Pilih mata kuliah')}</h1>
         
       </header>
-      <div className="pa-hub-lang"><LangSwitch /></div>
-      <LangNote />
       <MascotTip mascot="kori" mood="wave" size={80}>{tt('Mau belajar apa hari ini?')}</MascotTip>
       <div className="subject-wall pa-hub-wall">
         {SUBJECT_LIST.map((s) => <Tile key={s.mk} s={s} />)}
