@@ -535,3 +535,13 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pa-ring-tabel-t { flex: 1 1 60%; min-width: 0; }
 .pa-ring-tabel > :not(summary) { padding: 0 10px 10px; }
 @media (prefers-reduced-motion: reduce) { .pa-ring-tabel > summary::before { transition: none; } }
+
+/* ---------- Pemilih bahasa isi (ID / EN) ---------- */
+.pa-bar .pa-lang { margin-left: auto; }
+.pa-lang { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border-radius: 12px; background: #fffdf7; border: 1.5px solid rgb(var(--line)); }
+.pa-lang-ic { margin: 0 4px 0 6px; color: rgb(var(--ink-muted)); }
+.pa-lang button { min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 9px; font-size: 13px; font-weight: 800; letter-spacing: .04em; color: rgb(var(--ink-muted)); }
+.pa-lang button[aria-pressed='true'] { background: rgb(var(--brand)); color: #fff; }
+.pa-lang button:focus-visible { outline: 3px solid rgb(var(--gold)); outline-offset: 2px; }
+.pa-lang-note { margin: -8px 0 16px; padding: 8px 12px; border-radius: 12px; font-size: 13px; line-height: 1.5; color: #6b4f00; background: rgb(var(--gold-soft)); }
+.pa-hub-lang { display: flex; justify-content: flex-end; margin-bottom: 12px; }

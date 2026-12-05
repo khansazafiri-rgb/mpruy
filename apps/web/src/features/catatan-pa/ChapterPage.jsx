@@ -9,13 +9,14 @@ import { CekDiri, DataTable, Figure, Kotak, PartCards, Rantai, Rich } from './Bl
 import { useProgress, usePaChapter, usePaIndex, useSubject } from './paApi';
 import { EMPHASIS, emphasisOf, markGlossary, ringkasIntro, sectionFlow } from './paMarkup';
 import Visual from './Visuals';
+import { tt } from './paText';
 
 const refToIn = (base) => (ref) => { const [b, p] = String(ref).split('#'); return `${base}/bab/${b}${p ? `#${p}` : ''}`; };
 
-const DEPTHS = [
-  { value: 'dari-nol', label: 'Dari nol' },
-  { value: 'standar', label: 'Standar' },
-  { value: 'ringkas', label: 'Ringkas' },
+const depths = () => [
+  { value: 'dari-nol', label: tt('Dari nol') },
+  { value: 'standar', label: tt('Standar') },
+  { value: 'ringkas', label: tt('Ringkas') },
 ];
 
 // Bagian -> daftar potongan siap tampil, dengan istilah glosarium pertama sudah ditandai.
@@ -46,7 +47,7 @@ function PartBody({ bab, part, depth, data, glos, glosList }) {
       {depth === 'ringkas' && (
         <>
           <ul className="pa-sum">{lis.map((x, i) => <li key={i}><Rich inlineOnly text={x.text} glos={glos} /></li>)}</ul>
-          {intro && <div className="pa-intro"><p className="pa-intro-h">Penjelasan singkat</p><Rich text={intro} glos={glos} /></div>}
+          {intro && <div className="pa-intro"><p className="pa-intro-h">{tt('Penjelasan singkat')}</p><Rich text={intro} glos={glos} /></div>}
           {(part.tabel || []).map((t, i) => (
             <details key={`rt${i}`} className="pa-ring-tabel" open={(t.baris || []).length <= 5}>
               <summary><span className="pa-ring-tabel-t">Tabel: {t.judul || `analisis ${i + 1}`}</span><span className="meta">{(t.baris || []).length} baris</span></summary>
@@ -56,7 +57,7 @@ function PartBody({ bab, part, depth, data, glos, glosList }) {
           {(part.kotak || []).filter((k) => ['ujian', 'klinis', 'cek'].includes(k.jenis)).map((k, i) => <Kotak key={`rk${i}`} k={k} glos={glos} />)}
           {terms.length > 0 && (
             <div className="pa-terms">
-              <p className="pa-intro-h">Istilah kunci</p>
+              <p className="pa-intro-h">{tt('Istilah kunci')}</p>
               <dl>{terms.map((g) => <div key={g.k}><dt>{g.t}</dt><dd><Rich inlineOnly text={g.a} /></dd></div>)}</dl>
             </div>
           )}
@@ -84,7 +85,7 @@ function Toc({ parts, active, onPick, prog, bab }) {
       {parts.map((p, i) => (
         <li key={p.id}>
           <a href={`#${p.id}`} className={clsx(active === p.id && 'is-on')} aria-current={active === p.id ? 'location' : undefined} onClick={() => onPick?.(p.id)}>
-            <span className="pa-toc-n">{prog.isPaham(bab, p.id) ? <Check size={14} aria-label="sudah paham" /> : i + 1}</span>
+            <span className="pa-toc-n">{prog.isPaham(bab, p.id) ? <Check size={14} aria-label={tt('sudah paham')} /> : i + 1}</span>
             <span>{p.judul}</span>
           </a>
         </li>
@@ -123,7 +124,7 @@ export default function ChapterPage() {
   }, [parts, hash]);
 
   if (loading) return <PageLoader />;
-  if (error || !data) return <ErrorState onRetry={reload}>{error?.message || 'Bab belum bisa dimuat.'}</ErrorState>;
+  if (error || !data) return <ErrorState onRetry={reload}>{error?.message || tt('Bab belum bisa dimuat.')}</ErrorState>;
 
   const bab = data.bab;
   const babs = idx?.bab || [];
@@ -136,9 +137,9 @@ export default function ChapterPage() {
 
   return (
     <article className="pa-chapter">
-      {back && <div className="pa-return"><Link to={back.kembali} className="btn-primary"><ArrowLeft size={18} aria-hidden /> {back.label || 'Kembali ke soal'}</Link></div>}
+      {back && <div className="pa-return"><Link to={back.kembali} className="btn-primary"><ArrowLeft size={18} aria-hidden /> {back.label || tt('Kembali ke soal')}</Link></div>}
       <header className="pa-chap-head">
-        <Link to={base} className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua bab</Link>
+        <Link to={base} className="pa-back"><ArrowLeft size={16} aria-hidden /> {tt('Semua bab')}</Link>
         <p className="eyebrow mt-3">Bab {bab.no}</p>
         <h1 className="page-title">{bab.judul}</h1>
         {bab.judulId && <p className="page-lead mt-2">{bab.judulId}</p>}
@@ -147,27 +148,27 @@ export default function ChapterPage() {
           <span className="meta">{done} dari {parts.length} bagian paham</span>
         </div>
         <div className="pa-depth">
-          <p className="meta" id="pa-depth-l">Kedalaman baca</p>
-          <Segmented items={DEPTHS} value={depth} onChange={prog.setDepth} label="Kedalaman baca" />
+          <p className="meta" id="pa-depth-l">{tt('Kedalaman baca')}</p>
+          <Segmented items={depths()} value={depth} onChange={prog.setDepth} label={tt('Kedalaman baca')} />
         </div>
         {bab.pembuka?.pertanyaan && (
           <aside className="card-callout pa-open">
-            <p className="font-semibold">Pertanyaan pembuka</p>
+            <p className="font-semibold">{tt('Pertanyaan pembuka')}</p>
             <p>{bab.pembuka.pertanyaan}</p>
-            {bab.pembuka.jawabanDiBagian && <a href={`#${bab.pembuka.jawabanDiBagian}`} className="pa-link">Jawabannya ada di bagian ini <ArrowRight size={14} aria-hidden /></a>}
+            {bab.pembuka.jawabanDiBagian && <a href={`#${bab.pembuka.jawabanDiBagian}`} className="pa-link">{tt('Jawabannya ada di bagian ini')} <ArrowRight size={14} aria-hidden /></a>}
           </aside>
         )}
       </header>
 
       <div className="pa-mtoc">
-        <button type="button" className="btn-secondary btn-sm" onClick={() => setTocOpen(true)}><ListTree size={16} aria-hidden /> Daftar isi</button>
+        <button type="button" className="btn-secondary btn-sm" onClick={() => setTocOpen(true)}><ListTree size={16} aria-hidden /> {tt('Daftar isi')}</button>
         <span className="meta pa-mtoc-now">{parts.find((p) => p.id === active)?.judul || parts[0].judul}</span>
       </div>
-      {tocOpen && <Modal open size="md" title="Daftar isi" onClose={() => setTocOpen(false)}><Toc parts={parts} active={active} onPick={() => setTocOpen(false)} prog={prog} bab={bab.id} /></Modal>}
+      {tocOpen && <Modal open size="md" title={tt('Daftar isi')} onClose={() => setTocOpen(false)}><Toc parts={parts} active={active} onPick={() => setTocOpen(false)} prog={prog} bab={bab.id} /></Modal>}
 
       <div className="pa-layout">
-        <nav className="pa-toc" aria-label="Daftar isi bab">
-          <p className="pa-toc-h">Daftar isi</p>
+        <nav className="pa-toc" aria-label={tt('Daftar isi bab')}>
+          <p className="pa-toc-h">{tt('Daftar isi')}</p>
           <Toc parts={parts} active={active} prog={prog} bab={bab.id} />
         </nav>
         <div className="pa-parts">
@@ -194,24 +195,24 @@ export default function ChapterPage() {
                 )}
                 <footer className="pa-part-foot">
                   <button type="button" className={clsx('btn-sm', paham ? 'btn-primary' : 'btn-secondary')} aria-pressed={paham} onClick={() => prog.togglePaham(bab.id, p.id)}>
-                    <Check size={16} aria-hidden /> {paham ? 'Sudah paham' : 'Tandai sudah paham'}
+                    <Check size={16} aria-hidden /> {paham ? tt('Sudah paham') : tt('Tandai sudah paham')}
                   </button>
                 </footer>
               </section>
             );
           })}
-          <section className="pa-end" aria-label="Langkah berikutnya">
+          <section className="pa-end" aria-label={tt('Langkah berikutnya')}>
             {done === parts.length
-              ? <MascotTip mascot="nilo" mood="cheer" size={72}>Semua bagian bab ini sudah kamu pahami. Mantap! Kunci ingatanmu dengan latihan soal dan flashcard.</MascotTip>
-              : <MascotTip mascot="kila" mood="happy" size={72}>Sudah selesai membaca? Uji pemahamanmu dengan latihan soal bab ini, pembahasannya muncul per soal.</MascotTip>}
+              ? <MascotTip mascot="nilo" mood="cheer" size={72}>{tt('Semua bagian bab ini sudah kamu pahami. Mantap! Kunci ingatanmu dengan latihan soal dan flashcard.')}</MascotTip>
+              : <MascotTip mascot="kila" mood="happy" size={72}>{tt('Sudah selesai membaca? Uji pemahamanmu dengan latihan soal bab ini, pembahasannya muncul per soal.')}</MascotTip>}
             <div className="pa-soal-actions">
-              <Link to={`${base}/soal?mulai=1&bab=${bab.id}`} className="btn-primary">Latihan soal bab ini</Link>
-              {parts.some((p) => (p.flashcard || []).length) && <Link to={`${base}/flashcard/${bab.id}`} className="btn-secondary">Flashcard bab ini</Link>}
+              <Link to={`${base}/soal?mulai=1&bab=${bab.id}`} className="btn-primary">{tt('Latihan soal bab ini')}</Link>
+              {parts.some((p) => (p.flashcard || []).length) && <Link to={`${base}/flashcard/${bab.id}`} className="btn-secondary">{tt('Flashcard bab ini')}</Link>}
             </div>
           </section>
-          <nav className="pa-pager" aria-label="Bab lain">
-            {prev ? <Link to={`${base}/bab/${prev.id}`} className="card-link"><span className="meta">Sebelumnya</span><b>{prev.judul}</b></Link> : <span />}
-            {next ? <Link to={`${base}/bab/${next.id}`} className="card-link is-next"><span className="meta">Berikutnya</span><b>{next.judul}</b></Link> : <span />}
+          <nav className="pa-pager" aria-label={tt('Bab lain')}>
+            {prev ? <Link to={`${base}/bab/${prev.id}`} className="card-link"><span className="meta">{tt('Sebelumnya')}</span><b>{prev.judul}</b></Link> : <span />}
+            {next ? <Link to={`${base}/bab/${next.id}`} className="card-link is-next"><span className="meta">{tt('Berikutnya')}</span><b>{next.judul}</b></Link> : <span />}
           </nav>
         </div>
       </div>

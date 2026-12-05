@@ -5,6 +5,7 @@ import { RotateCcw } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Rich } from './Blocks';
 import { evalExpr, fmt, MODELS } from './paSim';
+import { tt } from './paText';
 
 const NADA = { bad: 'bad', good: 'good', info: 'info', warn: 'warn' };
 const nada = (n) => `pa-n-${NADA[n] || 'neu'}`;
@@ -36,7 +37,7 @@ export function Pasangan({ spec }) {
   const reset = () => { setDone({}); setBad(0); setSel(null); setFlash(null); };
   return (
     <div className="pa-pair">
-      <p className="meta">{spec.petunjuk || 'Ketuk satu kotak di kiri, lalu pasangannya di kanan.'}</p>
+      <p className="meta">{spec.petunjuk || tt('Ketuk satu kotak di kiri, lalu pasangannya di kanan.')}</p>
       <div className="pa-pair-grid">
         <div className="pa-pair-col">
           {list.map((p, i) => (
@@ -51,7 +52,7 @@ export function Pasangan({ spec }) {
       </div>
       <div className="pa-tools">
         <b className="pa-pair-msg" role="status" aria-live="polite">Benar {ok}/{n} · salah {bad}{ok === n ? ' · 🎉 Semua cocok!' : ''}</b>
-        <button type="button" className="btn-secondary btn-sm" onClick={reset}><RotateCcw size={15} aria-hidden /> Ulangi</button>
+        <button type="button" className="btn-secondary btn-sm" onClick={reset}><RotateCcw size={15} aria-hidden /> {tt('Ulangi')}</button>
       </div>
     </div>
   );
@@ -85,7 +86,7 @@ export function Kalkulator({ spec }) {
         ))}
       </div>
       {(spec.contoh || []).length > 0 && (
-        <div className="pa-tools"><span className="meta">Contoh soal:</span>
+        <div className="pa-tools"><span className="meta">{tt('Contoh soal:')}</span>
           {spec.contoh.map((c) => <button key={c.nama} type="button" className="btn-secondary btn-sm" onClick={() => setText((t) => ({ ...t, ...Object.fromEntries(Object.entries(c.nilai).map(([k, v]) => [k, String(v)])) }))}>{c.nama}</button>)}
         </div>
       )}
@@ -142,7 +143,7 @@ export function Skema({ spec }) {
   const p = panels[cur] || panels[0];
   const html = useMemo(() => cleanSvg(p.svg), [p]);
   useEffect(() => {
-    setTip(p.tip || 'Ketuk bagian gambar yang bergaris putus-putus untuk membaca keterangannya.');
+    setTip(p.tip || tt('Ketuk bagian gambar yang bergaris putus-putus untuk membaca keterangannya.'));
     const root = stage.current; if (!root) return undefined;
     const hot = [...root.querySelectorAll('[data-tip]')];
     setHots(hot.map((el) => el.getAttribute('data-tip')));
@@ -158,13 +159,13 @@ export function Skema({ spec }) {
   return (
     <div className="pa-skema">
       {panels.length > 1 && (
-        <div role="tablist" aria-label="Keadaan" className="pa-tabs">
+        <div role="tablist" aria-label={tt('Keadaan')} className="pa-tabs">
           {panels.map((x, i) => <button key={i} type="button" role="tab" aria-selected={cur === i} className={clsx('pa-tab', cur === i && 'is-on')} onClick={() => setCur(i)}>{x.tab || x.judul}</button>)}
         </div>
       )}
       <div ref={stage} className="pa-skema-stage" role="img" aria-label={p.judul} dangerouslySetInnerHTML={{ __html: html }} />
       {hots.length > 0 && (
-        <div className="pa-skema-hots" role="group" aria-label="Bagian gambar">
+        <div className="pa-skema-hots" role="group" aria-label={tt('Bagian gambar')}>
           {hots.map((t, i) => <button key={i} type="button" className={clsx('chip pa-skema-hot', tip === t && 'is-on')} onClick={() => { stage.current?.querySelectorAll('[data-tip]')[i]?.dispatchEvent(new MouseEvent('click', { bubbles: true })); }}>{t.length > 38 ? `${t.slice(0, 36)}…` : t}</button>)}
         </div>
       )}
@@ -175,8 +176,8 @@ export function Skema({ spec }) {
       </div>
       {panels.length > 1 && (
         <div className="pa-tools">
-          <button type="button" className="btn-secondary btn-sm" onClick={() => setCur((cur + panels.length - 1) % panels.length)}>← Sebelumnya</button>
-          <button type="button" className="btn-primary btn-sm" onClick={() => setCur((cur + 1) % panels.length)}>Berikutnya →</button>
+          <button type="button" className="btn-secondary btn-sm" onClick={() => setCur((cur + panels.length - 1) % panels.length)}>{tt('← Sebelumnya')}</button>
+          <button type="button" className="btn-primary btn-sm" onClick={() => setCur((cur + 1) % panels.length)}>{tt('Berikutnya →')}</button>
         </div>
       )}
     </div>
@@ -234,7 +235,7 @@ export function Simulasi({ spec }) {
         ))}
       </div>
       <div className="pa-sim-out" role="status" aria-live="polite">{r.out.map((x, i) => <div key={i} className="pa-sim-row"><span>{x[0]}</span><b>{x[1]}</b></div>)}</div>
-      <div className="pa-tools"><button type="button" className="btn-secondary btn-sm" onClick={() => setVals(init)}><RotateCcw size={15} aria-hidden /> Kembalikan nilai awal</button><span className="meta">Geser penggeser untuk melihat apa yang berubah.</span></div>
+      <div className="pa-tools"><button type="button" className="btn-secondary btn-sm" onClick={() => setVals(init)}><RotateCcw size={15} aria-hidden /> {tt('Kembalikan nilai awal')}</button><span className="meta">{tt('Geser penggeser untuk melihat apa yang berubah.')}</span></div>
     </div>
   );
 }

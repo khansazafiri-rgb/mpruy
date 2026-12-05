@@ -36,6 +36,10 @@ Deploy both the web build and the updated PocketBase hooks/content. No database 
 
 Untuk akun mahasiswa FK Universitas Airlangga **semester 3**, setelah tutorial dilewati atau selesai muncul kartu "Kamu dapat akses eksklusif!" (Paket UNER), lalu dua langkah: apa isinya dan cara membukanya (Kampusmu → Akses eksklusif kampusmu → mata kuliah → Skimming). Tombol "Buka sekarang" membawa ke Kampusmu. Hanya tampil sekali per akun (`localStorage` `medcoel.uner.v1.<id>`). Syarat: peran pengguna, `semester = 3`, dan `catatan-pa/akses` OK (server yang memutuskan kampus/prodi); bukan di halaman tutorial/ujian. Kode: `features/onboarding/UnerNotice.jsx`, dipasang di `TutorialGate.jsx`. Untuk membatasi hanya ke semester lain, ubah `UNER_SEMESTER`.
 
+## Bahasa Indonesia / English
+
+Skimming (soal, opsi, kunci, pembahasan) dan seluruh paket eksklusif bisa diganti ke English lewat tombol **ID | EN**. Terjemahan berupa berkas `*.en.json` di samping sumber; `?lang=en` pada endpoint memuatnya. Rincian, cara membuat ulang terjemahan, dan batasannya: [PAKET_UNER_BAHASA.md](PAKET_UNER_BAHASA.md).
+
 ## Validation
 
 ```sh
