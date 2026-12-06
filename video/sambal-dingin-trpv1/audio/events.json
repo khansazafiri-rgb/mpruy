@@ -1,0 +1,184 @@
+{
+ "durasi_edu": 46.0,
+ "potong_narasi": 42.96,
+ "skalar_normalisasi": 1.3725,
+ "catatan": "Ambience, efek ion, musik: sintesis dari kode, CC0. Narasi asli utuh.",
+ "peristiwa": [
+  {
+   "t": 0.0,
+   "sfx": "ambience warung tipis (0 - 4,8 dan 39 - 43,4 dtk)"
+  },
+  {
+   "t": 0.35,
+   "sfx": "denting-sendok"
+  },
+  {
+   "t": 4.45,
+   "sfx": "peralihan"
+  },
+  {
+   "t": 6.05,
+   "sfx": "peralihan"
+  },
+  {
+   "t": 9.4,
+   "sfx": "peralihan"
+  },
+  {
+   "t": 11.9,
+   "sfx": "peralihan"
+  },
+  {
+   "t": 14.3,
+   "sfx": "peralihan"
+  },
+  {
+   "t": 19.45,
+   "sfx": "kanal-membuka"
+  },
+  {
+   "t": 21.6,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 22.15,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 22.7,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 23.25,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 23.8,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 24.35,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 24.9,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 25.45,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 25.95,
+   "sfx": "sinyal-mulai"
+  },
+  {
+   "t": 26.0,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 26.3,
+   "sfx": "peralihan"
+  },
+  {
+   "t": 26.55,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 27.1,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 27.65,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 28.2,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 28.75,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 30.9,
+   "sfx": "peralihan"
+  },
+  {
+   "t": 33.8,
+   "sfx": "peralihan"
+  },
+  {
+   "t": 36.45,
+   "sfx": "kanal-membuka"
+  },
+  {
+   "t": 36.65,
+   "sfx": "kanal-membuka"
+  },
+  {
+   "t": 38.6,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 38.8,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 39.1,
+   "sfx": "peralihan"
+  },
+  {
+   "t": 39.15,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 39.35,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 39.7,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 39.9,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 40.25,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 40.45,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 40.8,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 40.9,
+   "sfx": "denting-sendok"
+  },
+  {
+   "t": 41.0,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 41.35,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 41.55,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 41.9,
+   "sfx": "ion-masuk"
+  },
+  {
+   "t": 42.1,
+   "sfx": "ion-masuk"
+  }
+ ]
+}
