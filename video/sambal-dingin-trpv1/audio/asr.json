@@ -1,0 +1,572 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.42,
+  "text": "Sambalnya sudah dihingin, tapi baru satu suap, mulut murasanya kayak kebakar.",
+  "words": [
+   {
+    "w": "Sambalnya",
+    "s": 0.0,
+    "e": 0.42
+   },
+   {
+    "w": "sudah",
+    "s": 0.42,
+    "e": 0.58
+   },
+   {
+    "w": "dihingin,",
+    "s": 0.58,
+    "e": 1.12
+   },
+   {
+    "w": "tapi",
+    "s": 1.36,
+    "e": 1.78
+   },
+   {
+    "w": "baru",
+    "s": 1.78,
+    "e": 2.0
+   },
+   {
+    "w": "satu",
+    "s": 2.0,
+    "e": 2.2
+   },
+   {
+    "w": "suap,",
+    "s": 2.2,
+    "e": 2.58
+   },
+   {
+    "w": "mulut",
+    "s": 2.96,
+    "e": 3.28
+   },
+   {
+    "w": "murasanya",
+    "s": 3.28,
+    "e": 3.7
+   },
+   {
+    "w": "kayak",
+    "s": 3.7,
+    "e": 3.82
+   },
+   {
+    "w": "kebakar.",
+    "s": 3.82,
+    "e": 4.42
+   }
+  ]
+ },
+ {
+  "start": 4.8,
+  "end": 5.3,
+  "text": "Kok bisa?",
+  "words": [
+   {
+    "w": "Kok",
+    "s": 4.8,
+    "e": 4.94
+   },
+   {
+    "w": "bisa?",
+    "s": 4.94,
+    "e": 5.3
+   }
+  ]
+ },
+ {
+  "start": 6.2,
+  "end": 8.94,
+  "text": "Di cabai ada zat bernama Kapsaisin.",
+  "words": [
+   {
+    "w": "Di",
+    "s": 6.2,
+    "e": 6.8
+   },
+   {
+    "w": "cabai",
+    "s": 6.8,
+    "e": 7.24
+   },
+   {
+    "w": "ada",
+    "s": 7.24,
+    "e": 7.72
+   },
+   {
+    "w": "zat",
+    "s": 7.72,
+    "e": 7.94
+   },
+   {
+    "w": "bernama",
+    "s": 7.94,
+    "e": 8.32
+   },
+   {
+    "w": "Kapsaisin.",
+    "s": 8.32,
+    "e": 8.94
+   }
+  ]
+ },
+ {
+  "start": 9.52,
+  "end": 15.64,
+  "text": "Saat menyuntuh bagian dalam mulut, Kapsaisin bisa mengaktifkan kanal bernama TRPV1 di ujung sarif sensorik.",
+  "words": [
+   {
+    "w": "Saat",
+    "s": 9.52,
+    "e": 9.84
+   },
+   {
+    "w": "menyuntuh",
+    "s": 9.84,
+    "e": 10.12
+   },
+   {
+    "w": "bagian",
+    "s": 10.12,
+    "e": 10.36
+   },
+   {
+    "w": "dalam",
+    "s": 10.36,
+    "e": 10.54
+   },
+   {
+    "w": "mulut,",
+    "s": 10.54,
+    "e": 10.96
+   },
+   {
+    "w": "Kapsaisin",
+    "s": 11.28,
+    "e": 11.78
+   },
+   {
+    "w": "bisa",
+    "s": 11.78,
+    "e": 12.0
+   },
+   {
+    "w": "mengaktifkan",
+    "s": 12.0,
+    "e": 12.48
+   },
+   {
+    "w": "kanal",
+    "s": 12.48,
+    "e": 12.98
+   },
+   {
+    "w": "bernama",
+    "s": 12.98,
+    "e": 13.4
+   },
+   {
+    "w": "TRPV1",
+    "s": 13.4,
+    "e": 14.4
+   },
+   {
+    "w": "di",
+    "s": 14.4,
+    "e": 14.64
+   },
+   {
+    "w": "ujung",
+    "s": 14.64,
+    "e": 14.88
+   },
+   {
+    "w": "sarif",
+    "s": 14.88,
+    "e": 15.12
+   },
+   {
+    "w": "sensorik.",
+    "s": 15.12,
+    "e": 15.64
+   }
+  ]
+ },
+ {
+  "start": 15.98,
+  "end": 18.56,
+  "text": "Kanal ini juga bisa aktif saat terkenapan sencukup tinggi.",
+  "words": [
+   {
+    "w": "Kanal",
+    "s": 15.98,
+    "e": 16.38
+   },
+   {
+    "w": "ini",
+    "s": 16.38,
+    "e": 16.5
+   },
+   {
+    "w": "juga",
+    "s": 16.5,
+    "e": 16.66
+   },
+   {
+    "w": "bisa",
+    "s": 16.66,
+    "e": 16.84
+   },
+   {
+    "w": "aktif",
+    "s": 16.84,
+    "e": 17.24
+   },
+   {
+    "w": "saat",
+    "s": 17.24,
+    "e": 17.44
+   },
+   {
+    "w": "terkenapan",
+    "s": 17.44,
+    "e": 17.78
+   },
+   {
+    "w": "sencukup",
+    "s": 17.78,
+    "e": 18.24
+   },
+   {
+    "w": "tinggi.",
+    "s": 18.24,
+    "e": 18.56
+   }
+  ]
+ },
+ {
+  "start": 19.34,
+  "end": 24.22,
+  "text": "Begitu kanal yang terbuka, Ion bermuatan positif masuk ke ujung sarif, muatannya berubah.",
+  "words": [
+   {
+    "w": "Begitu",
+    "s": 19.34,
+    "e": 19.68
+   },
+   {
+    "w": "kanal",
+    "s": 19.68,
+    "e": 19.9
+   },
+   {
+    "w": "yang",
+    "s": 19.9,
+    "e": 19.96
+   },
+   {
+    "w": "terbuka,",
+    "s": 19.96,
+    "e": 20.4
+   },
+   {
+    "w": "Ion",
+    "s": 20.88,
+    "e": 21.08
+   },
+   {
+    "w": "bermuatan",
+    "s": 21.08,
+    "e": 21.44
+   },
+   {
+    "w": "positif",
+    "s": 21.44,
+    "e": 21.98
+   },
+   {
+    "w": "masuk",
+    "s": 21.98,
+    "e": 22.34
+   },
+   {
+    "w": "ke",
+    "s": 22.34,
+    "e": 22.56
+   },
+   {
+    "w": "ujung",
+    "s": 22.56,
+    "e": 22.74
+   },
+   {
+    "w": "sarif,",
+    "s": 22.74,
+    "e": 23.24
+   },
+   {
+    "w": "muatannya",
+    "s": 23.48,
+    "e": 23.82
+   },
+   {
+    "w": "berubah.",
+    "s": 23.82,
+    "e": 24.22
+   }
+  ]
+ },
+ {
+  "start": 24.22,
+  "end": 30.54,
+  "text": "Kalau perubahannya cukup besar, Saref mengirim sinyal menuju otak, dan kamu merasakan sensasi terbakar.",
+  "words": [
+   {
+    "w": "Kalau",
+    "s": 24.22,
+    "e": 25.1
+   },
+   {
+    "w": "perubahannya",
+    "s": 25.1,
+    "e": 25.56
+   },
+   {
+    "w": "cukup",
+    "s": 25.56,
+    "e": 25.76
+   },
+   {
+    "w": "besar,",
+    "s": 25.76,
+    "e": 26.06
+   },
+   {
+    "w": "Saref",
+    "s": 26.46,
+    "e": 26.74
+   },
+   {
+    "w": "mengirim",
+    "s": 26.74,
+    "e": 27.02
+   },
+   {
+    "w": "sinyal",
+    "s": 27.02,
+    "e": 27.42
+   },
+   {
+    "w": "menuju",
+    "s": 27.42,
+    "e": 27.68
+   },
+   {
+    "w": "otak,",
+    "s": 27.68,
+    "e": 28.02
+   },
+   {
+    "w": "dan",
+    "s": 28.48,
+    "e": 28.58
+   },
+   {
+    "w": "kamu",
+    "s": 28.58,
+    "e": 28.96
+   },
+   {
+    "w": "merasakan",
+    "s": 28.96,
+    "e": 29.46
+   },
+   {
+    "w": "sensasi",
+    "s": 29.46,
+    "e": 30.0
+   },
+   {
+    "w": "terbakar.",
+    "s": 30.0,
+    "e": 30.54
+   }
+  ]
+ },
+ {
+  "start": 31.06,
+  "end": 33.32,
+  "text": "Jadi, yang panas belum tentu sambalnya.",
+  "words": [
+   {
+    "w": "Jadi,",
+    "s": 31.06,
+    "e": 31.6
+   },
+   {
+    "w": "yang",
+    "s": 31.92,
+    "e": 32.14
+   },
+   {
+    "w": "panas",
+    "s": 32.14,
+    "e": 32.54
+   },
+   {
+    "w": "belum",
+    "s": 32.54,
+    "e": 32.68
+   },
+   {
+    "w": "tentu",
+    "s": 32.68,
+    "e": 32.92
+   },
+   {
+    "w": "sambalnya.",
+    "s": 32.92,
+    "e": 33.32
+   }
+  ]
+ },
+ {
+  "start": 33.9,
+  "end": 38.78,
+  "text": "Makaran bersuhu tinggi dan kapsahisin adalah dua pemicu berbeda yang bisa mengaktifkan kanal yang sama.",
+  "words": [
+   {
+    "w": "Makaran",
+    "s": 33.9,
+    "e": 34.28
+   },
+   {
+    "w": "bersuhu",
+    "s": 34.28,
+    "e": 34.72
+   },
+   {
+    "w": "tinggi",
+    "s": 34.72,
+    "e": 35.0
+   },
+   {
+    "w": "dan",
+    "s": 35.0,
+    "e": 35.1
+   },
+   {
+    "w": "kapsahisin",
+    "s": 35.1,
+    "e": 35.64
+   },
+   {
+    "w": "adalah",
+    "s": 35.64,
+    "e": 35.9
+   },
+   {
+    "w": "dua",
+    "s": 35.9,
+    "e": 36.26
+   },
+   {
+    "w": "pemicu",
+    "s": 36.26,
+    "e": 36.66
+   },
+   {
+    "w": "berbeda",
+    "s": 36.66,
+    "e": 37.08
+   },
+   {
+    "w": "yang",
+    "s": 37.08,
+    "e": 37.22
+   },
+   {
+    "w": "bisa",
+    "s": 37.22,
+    "e": 37.54
+   },
+   {
+    "w": "mengaktifkan",
+    "s": 37.54,
+    "e": 38.14
+   },
+   {
+    "w": "kanal",
+    "s": 38.14,
+    "e": 38.46
+   },
+   {
+    "w": "yang",
+    "s": 38.46,
+    "e": 38.54
+   },
+   {
+    "w": "sama.",
+    "s": 38.54,
+    "e": 38.78
+   }
+  ]
+ },
+ {
+  "start": 39.28,
+  "end": 42.56,
+  "text": "Itu sebabnya, sambal dingin pun bisa terasa seperti menyengat.",
+  "words": [
+   {
+    "w": "Itu",
+    "s": 39.28,
+    "e": 39.46
+   },
+   {
+    "w": "sebabnya,",
+    "s": 39.46,
+    "e": 39.9
+   },
+   {
+    "w": "sambal",
+    "s": 40.22,
+    "e": 40.52
+   },
+   {
+    "w": "dingin",
+    "s": 40.52,
+    "e": 40.88
+   },
+   {
+    "w": "pun",
+    "s": 40.88,
+    "e": 41.02
+   },
+   {
+    "w": "bisa",
+    "s": 41.02,
+    "e": 41.54
+   },
+   {
+    "w": "terasa",
+    "s": 41.54,
+    "e": 41.92
+   },
+   {
+    "w": "seperti",
+    "s": 41.92,
+    "e": 42.1
+   },
+   {
+    "w": "menyengat.",
+    "s": 42.1,
+    "e": 42.56
+   }
+  ]
+ }
+]
