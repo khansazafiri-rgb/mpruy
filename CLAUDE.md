@@ -7,3 +7,4 @@
 - Local staging preview of `/anatomy/live` + `/anatomy/4d-lab/` + `/anatomy/viewer/` (production URL layout, read-only, no backend): `npm run preview:4d-lab` → http://127.0.0.1:4173/anatomy/live. Release gates: `apps/4d-lab/RELEASE_READINESS.md`.
 - Tests: `npm test` (web + pocketbase format), `npm run test:anatomy-integration`, `npm run test:4d-lab`. UI language is Indonesian.
 - Never commit secrets, restricted medical datasets (e.g. CTACardio), licence keys or model weights.
+- Video hasil render (MP4): jangan hanya kirim tautan PR atau file lampiran. Pengguna tidak bisa mengunduh dari chat, jadi publikasikan setiap MP4 final sebagai halaman pemutar pribadi dengan alat Artifact (halaman HTML berisi `<video controls>` dan MP4 sebagai berkas pendamping lewat `files`, judul pendek seperti "Sambal Dingin TRPV1"), lalu beri tautannya di pesan yang sama dengan laporan. MP4 tetap tidak di-commit ke git. Kirim file MP4 lewat chat hanya jika pengguna memintanya.
