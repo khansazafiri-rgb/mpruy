@@ -26932,7 +26932,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pemilihan rute pemberian obat mempertimbangkan 3 faktor utama: (1) Pasien (usia anak/dewasa/lansia, kesadaran, mual/muntah, sosial-ekonomi), (2) Penyakit (akut/kronik, target lokal vs sistemik), dan (3) Sifat Obat (fisikokimia, farmakokinetik/bioavailabilitas, farmakodinamik) guna memenuhi 5 Tepat peresepan. Sublingual & Bukal: Obat diletakkan di bawah lidah (kaya kapiler vena langsung menuju sirkulasi sistemik) → menghindari first-pass effect di hati dan mempercepat mula kerja (onset) obat!",
+   "explanation": "**Kenapa benar:** Nitrogliserin hampir seluruhnya dimetabolisme hati pada lintasan pertama bila ditelan. Sublingual langsung diserap ke vena kava lewat mukosa mulut sehingga menghindari hati dan mula kerjanya dalam hitungan menit.\n**Opsi lain:** Waktu minum (sebelum makan atau sebelum tidur) tidak mengubah fakta bahwa obat harus melewati hati. Inhibitor CYP450 hanya memperlambat metabolisme dan tidak menghindari lintasan pertama. Penghambat P-gp mengubah transpor usus, bukan metabolisme hati.",
    "sources": [
     {
      "kind": "html",
@@ -26983,7 +26983,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pemilihan rute pemberian obat mempertimbangkan 3 faktor utama: (1) Pasien (usia anak/dewasa/lansia, kesadaran, mual/muntah, sosial-ekonomi), (2) Penyakit (akut/kronik, target lokal vs sistemik), dan (3) Sifat Obat (fisikokimia, farmakokinetik/bioavailabilitas, farmakodinamik) guna memenuhi 5 Tepat peresepan. Sublingual & Bukal: Obat diletakkan di bawah lidah (kaya kapiler vena langsung menuju sirkulasi sistemik) → menghindari first-pass effect di hati dan mempercepat mula kerja (onset) obat!",
+   "explanation": "**Kenapa benar:** Nitrogliserin hampir seluruhnya dimetabolisme hati pada lintasan pertama bila ditelan. Sublingual langsung diserap ke vena kava lewat mukosa mulut sehingga menghindari hati dan mula kerjanya dalam hitungan menit.\n**Opsi lain:** Waktu minum (sebelum makan atau sebelum tidur) tidak mengubah fakta bahwa obat harus melewati hati. Inhibitor CYP450 hanya memperlambat metabolisme dan tidak menghindari lintasan pertama. Penghambat P-gp mengubah transpor usus, bukan metabolisme hati.",
    "sources": [
     {
      "kind": "html",
@@ -27034,7 +27034,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pemberian obat melalui kulit, telinga, maupun mata memungkinkan penghantaran lokal berkonsentrasi tinggi atau penghantaran sistemik terkendali. Keuntungan utama ISDN transdermal: Menghindari first-pass metabolism, pelepasan obat lambat-stabil tanpa lonjakan kadar puncak (Cmax) mendadak → efek samping sistemik minimal (dan durasi kerja panjang, meningkatkan kepatuhan).",
+   "explanation": "**Kenapa benar:** Isosorbid dinitrat transdermal dilepas bertahap lewat kulit sehingga kadar plasma stabil tanpa puncak tinggi dan tidak melewati hati, jadi efek samping yang bergantung puncak kadar (sakit kepala, hipotensi) lebih ringan.\n**Opsi lain:** Bioavailabilitas tidak 100 persen karena sebagian obat tertahan di kulit. Mula kerjanya lambat, bukan cepat. Eliminasi tidak dipercepat. Dosis lebih kecil juga sering disebut sebagai keuntungan karena tanpa first pass, tetapi kunci memilih efek samping.\n**Catatan:** Pernyataan 'dosis lebih kecil' juga secara farmakokinetik masuk akal; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -27136,7 +27136,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Rute transmukosa (inhalasi, intranasal, rektal, pervaginam) tidak memiliki sawar stratum korneum dan kaya vaskularisasi sehingga absorpsinya efisien dan sebagian/seluruhnya menghindari metabolisme lintas pertama di hati. Inhalasi = rute pilihan utama bronkodilator pada eksaserbasi asma akut; untuk anak usia 2 tahun gunakan nebulizer.",
+   "explanation": "**Kenapa benar:** Pada anak 2 tahun dalam serangan asma akut, nebulizer memberikan bronkodilator hanya dengan napas tenang tanpa perlu koordinasi atau inspirasi kuat, sehingga dosis tetap sampai ke saluran napas.\n**Opsi lain:** DPI butuh inspirasi cepat dan kuat yang belum dimiliki balita. MDI sulit karena butuh koordinasi tekan dan hirup, kecuali dengan spacer dan masker. Oral lambat dan efek tidak langsung. Intranasal tidak mencapai bronkus.",
    "sources": [
     {
      "kind": "html",
@@ -27238,7 +27238,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Inhalasi: Luas permukaan paru sangat besar, efek langsung lokal di bronkus, onset sangat cepat, dosis kecil, dan efek samping sistemik minimal → rute pilihan utama bronkodilator pada eksaserbasi asma akut berat!",
+   "explanation": "**Kenapa benar:** Pada asma akut berat, inhalasi mengantar bronkodilator langsung ke bronkus dengan luas permukaan paru yang besar, onset dalam menit, dosis kecil, dan efek sistemik minimal.\n**Opsi lain:** Sublingual dan oral lambat atau tidak diserap cukup untuk obat bronkodilator. Rektal tidak lazim dan lambat. Transdermal terlalu lambat untuk serangan akut.",
    "sources": [
     {
      "kind": "html",
@@ -27289,7 +27289,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemilihan rute pemberian obat mempertimbangkan 3 faktor utama: (1) Pasien (usia anak/dewasa/lansia, kesadaran, mual/muntah, sosial-ekonomi), (2) Penyakit (akut/kronik, target lokal vs sistemik), dan (3) Sifat Obat (fisikokimia, farmakokinetik/bioavailabilitas, farmakodinamik) guna memenuhi 5 Tepat peresepan. Intramuskular (IM) = rute pilihan segera untuk Epinefrin pada syok anafilaksis; suspensi dilarang IV.",
+   "explanation": "**Kenapa benar:** Gambaran anafilaksis (syok, mengi, kemerahan setelah suntikan) membutuhkan epinefrin segera. Rute intramuskular di paha anterolateral cepat diserap, aman, dan dapat diulang, sehingga menjadi standar pertama.\n**Opsi lain:** Oral, sublingual, dan rektal terlalu lambat dan tidak andal pada syok dengan perfusi buruk. Intravena hanya untuk syok refrakter dengan pemantauan karena risiko aritmia bila epinefrin diberikan keliru.",
    "sources": [
     {
      "kind": "html",
@@ -27391,7 +27391,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dosis adalah jumlah obat yang diberikan pada satu kali pemakaian (mg, µg/mcg, unit, atau mL pada konsentrasi tertentu), sedangkan posologi adalah ilmu penentuan dosis obat agar tercapai efek terapeutik yang aman dan efektif. Dosis sedang (2–10 µg/kg/menit, pilihan klasik: 5 µg/kg/menit IV): Dominan reseptor β1 jantung → inotropik positif (meningkatkan kontraktilitas & curah jantung) untuk gagal jantung dekompensasi dengan hipotensi!",
+   "explanation": "**Kenapa benar:** Dopamin dosis rendah sampai sedang (sekitar 2 sampai 10 µg/kg/menit) bekerja pada reseptor beta-1 sehingga menaikkan kontraktilitas dan curah jantung, cocok untuk hipotensi pada gagal jantung dekompensasi. Dosis 5 µg/kg/menit masuk rentang inotropik.\n**Opsi lain:** Dosis 15 dan 25 µg/kg/menit mengaktifkan reseptor alfa-1 sehingga vasokonstriksi dan afterload meningkat serta risiko aritmia. Dosis 1 µg/kg/menit hanya reseptor dopaminergik ginjal dan tidak menaikkan tekanan darah.\n**Catatan:** Dosis 10 µg/kg/menit juga masih di batas rentang inotropik; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -27442,7 +27442,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dosis adalah jumlah obat yang diberikan pada satu kali pemakaian (mg, µg/mcg, unit, atau mL pada konsentrasi tertentu), sedangkan posologi adalah ilmu penentuan dosis obat agar tercapai efek terapeutik yang aman dan efektif. Dosis sedang (2–10 µg/kg/menit, pilihan klasik: 5 µg/kg/menit IV): Dominan reseptor β1 jantung → inotropik positif (meningkatkan kontraktilitas & curah jantung) untuk gagal jantung dekompensasi dengan hipotensi!",
+   "explanation": "**Kenapa benar:** Dopamin dosis rendah sampai sedang (sekitar 2 sampai 10 µg/kg/menit) bekerja pada reseptor beta-1 sehingga menaikkan kontraktilitas dan curah jantung, cocok untuk hipotensi pada gagal jantung dekompensasi. Dosis 5 µg/kg/menit masuk rentang inotropik.\n**Opsi lain:** Dosis 15 dan 25 µg/kg/menit mengaktifkan reseptor alfa-1 sehingga vasokonstriksi dan afterload meningkat serta risiko aritmia. Dosis 1 µg/kg/menit hanya reseptor dopaminergik ginjal dan tidak menaikkan tekanan darah.\n**Catatan:** Dosis 10 µg/kg/menit juga masih di batas rentang inotropik; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -27493,7 +27493,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Tepat Dosis (kekuatan, rute, waktu, interval, & lama terapi) — Regimen dosis, rute, saat minum, interval, dan durasi pengobatan tepat — Simvastatin diminum pagi (seharusnya malam); Ketokonazol diminum a.c. (seharusnya p.c. agar dibantu asam lambung); Captopril diminum p.c. atau 1×/hari (seharusnya a.c., 2–3×/hari); Deksametason 1× a.n. (seharusnya pagi agar tidak insomnia/supresi HPA); Kandidiasis vulvovaginalis diberi ketokonazol 200 mg 2×/hari selama 14 hari → TIDAK TEPAT LAMA PENGOBATAN (standar hanya 5 hari,!).",
+   "explanation": "**Kenapa benar:** Kandidiasis vulvovaginal tanpa komplikasi cukup diterapi singkat (misal flukonazol dosis tunggal atau azol selama beberapa hari), sehingga 14 hari ketokonazol 400 mg per hari berlebihan dan menambah risiko hepatotoksik.\n**Opsi lain:** Kekuatan 200 mg dua kali sehari bukan kesalahan kekuatan dasar tabletnya. Interval dua kali sehari sesuai. Indikasi tepat karena ketokonazol memang antijamur. Waktu administrasi tidak dipersoalkan.",
    "sources": [
     {
      "kind": "html",
@@ -27544,7 +27544,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Tanggal kedaluwarsa menunjukkan batas waktu produsen menjamin obat memenuhi spesifikasi mutu pada kondisi penyimpanan yang ditetapkan. Kandungan zat aktif merupakan salah satu parameter, tetapi batas tepatnya mengikuti spesifikasi produk dan tidak selalu dapat disederhanakan menjadi satu angka untuk semua obat. Karena itu angka 90 persen dalam opsi perlu dibaca menurut konteks farmakope atau kuliah.",
+   "explanation": "**Kenapa benar:** Tanggal kedaluwarsa adalah batas jaminan produsen bahwa kadar zat aktif masih dalam spesifikasi, yaitu sekitar 90 persen dari kadar yang tertera. Setelah itu mutu tidak lagi terjamin.\n**Opsi lain:** Tinggal 50 persen terlalu rendah dan bukan batas stabilitas. Efek tidak dapat dipertanggungjawabkan adalah akibatnya, bukan definisinya. Tanggal itu bukan waktu paruh dagang. Obat tidak selalu rusak total pada tanggal tersebut.",
    "sources": [
     {
      "kind": "html",
@@ -27595,7 +27595,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Pedoman penulisan baku: Ditulis jelas memakai tinta, nama obat dimulai dengan huruf besar, tidak boleh menggunakan simbol/rumus kimia (tulis lengkap, bukan HCl/NaCl sebagai nama obat tunggal), ada garis pemisah di antara dua R/, dan dibubuhi paraf di akhir tiap R/. Pengecualian ujian: tanda tangan penuh TIDAK wajib untuk semua obat suntik — tanda tangan penuh hanya diwajibkan khusus untuk narkotika!",
+   "explanation": "**Kenapa benar:** Tanda tangan atau paraf dokter diperlukan pada setiap resep (bagian subscriptio), tidak khusus pada obat suntik, sehingga pernyataan itulah yang keliru.\n**Opsi lain:** Pernyataan lain adalah pedoman baku: ditulis jelas dengan tinta, nama obat diawali huruf besar, nama obat tidak memakai simbol atau rumus kimia, dan di antara dua R/ diberi tanda pemisah agar tidak tertukar.",
    "sources": [
     {
      "kind": "html",
@@ -27646,7 +27646,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Pedoman penulisan baku: Ditulis jelas memakai tinta, nama obat dimulai dengan huruf besar, tidak boleh menggunakan simbol/rumus kimia (tulis lengkap, bukan HCl/NaCl sebagai nama obat tunggal), ada garis pemisah di antara dua R/, dan dibubuhi paraf di akhir tiap R/. Pengecualian ujian: tanda tangan penuh TIDAK wajib untuk semua obat suntik — tanda tangan penuh hanya diwajibkan khusus untuk narkotika!",
+   "explanation": "**Kenapa benar:** Tanda tangan atau paraf dokter diperlukan pada setiap resep (bagian subscriptio), tidak khusus pada obat suntik, sehingga pernyataan itulah yang keliru.\n**Opsi lain:** Pernyataan lain adalah pedoman baku: ditulis jelas dengan tinta, nama obat diawali huruf besar, nama obat tidak memakai simbol atau rumus kimia, dan di antara dua R/ diberi tanda pemisah agar tidak tertukar.",
    "sources": [
     {
      "kind": "html",
@@ -27697,7 +27697,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Aturan Pakai Diketahui — u.c. / u.n. — usus cognitus / usus notus — Aturan pakai telah diketahui pasien (digunakan untuk aturan kompleks seperti kortikosteroid tapering off,; u.n. pada signa dapat diganti dengan u.c.).",
+   "explanation": "**Kenapa benar:** U.c. (usus cognitus) berarti aturan pakai sudah diketahui pasien, dipakai untuk aturan kompleks seperti kortikosteroid dengan tapering off dan dapat menggantikan u.n. (usus notus) pada signa.\n**Opsi lain:** U.i. adalah obat dalam. U.e. adalah obat luar. U.p. adalah untuk dipakai sendiri. U.v. untuk hewan. A.n. adalah sebelum tidur, o.n. tiap malam, dan m.n. pagi dan malam, ketiganya waktu minum, bukan penanda aturan sudah diketahui.",
    "sources": [
     {
      "kind": "html",
@@ -27748,7 +27748,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Waktu Tidur / Malam — a.n. / h.s. / o.n. — ante noctem / hora somni / omni nocte — Malam sebelum tidur. Diazepam insomnia = p.r.n. tabl. I a.n.; Simvastatin = 1 d.d. tabl. I h.s. atau a.n.; Metformin 1000 mg malam (tab 500 mg) = 1 d.d. tabl. II a.n. p.c.",
+   "explanation": "**Kenapa benar:** Insomnia butuh obat bila perlu (p.r.n., pro re nata) pada malam sebelum tidur (a.n., ante noctem), sehingga tulisannya p.r.n. tabl. 1 a.n.\n**Opsi lain:** S.n.s. dan s.o.s. juga bermakna 'bila perlu', tetapi pilihan itu dipasangkan dengan a.c. atau p.c. yang berarti sebelum atau sesudah makan, yang tidak relevan untuk obat tidur. Opsi p.r.n. dengan a.c. juga salah karena waktu pemberian bukan sebelum makan.",
    "sources": [
     {
      "kind": "html",
@@ -27799,7 +27799,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Waktu Tidur / Malam — a.n. / h.s. / o.n. — ante noctem / hora somni / omni nocte — Malam sebelum tidur. Diazepam insomnia = p.r.n. tabl. I a.n.; Simvastatin = 1 d.d. tabl. I h.s. atau a.n.; Metformin 1000 mg malam (tab 500 mg) = 1 d.d. tabl. II a.n. p.c.",
+   "explanation": "**Kenapa benar:** Insomnia butuh obat bila perlu (p.r.n., pro re nata) pada malam sebelum tidur (a.n., ante noctem), sehingga tulisannya p.r.n. tabl. 1 a.n.\n**Opsi lain:** S.n.s. dan s.o.s. juga bermakna 'bila perlu', tetapi pilihan itu dipasangkan dengan a.c. atau p.c. yang berarti sebelum atau sesudah makan, yang tidak relevan untuk obat tidur. Opsi p.r.n. dengan a.c. juga salah karena waktu pemberian bukan sebelum makan.",
    "sources": [
     {
      "kind": "html",
@@ -27850,7 +27850,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Waktu Tidur / Malam — a.n. / h.s. / o.n. — ante noctem / hora somni / omni nocte — Malam sebelum tidur. Diazepam insomnia = p.r.n. tabl. I a.n.; Simvastatin = 1 d.d. tabl. I h.s. atau a.n.; Metformin 1000 mg malam (tab 500 mg) = 1 d.d. tabl. II a.n. p.c.",
+   "explanation": "**Kenapa benar:** Insomnia butuh obat bila perlu (p.r.n., pro re nata) pada malam sebelum tidur (a.n., ante noctem), sehingga tulisannya p.r.n. tabl. 1 a.n.\n**Opsi lain:** S.n.s. dan s.o.s. juga bermakna 'bila perlu', tetapi pilihan itu dipasangkan dengan a.c. atau p.c. yang berarti sebelum atau sesudah makan, yang tidak relevan untuk obat tidur. Opsi p.r.n. dengan a.c. juga salah karena waktu pemberian bukan sebelum makan.",
    "sources": [
     {
      "kind": "html",
@@ -27901,7 +27901,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Singkatan berbahaya yang harus dihindari: U (terbaca 0/4 → tulis unit), IU (terbaca IV/10 → tulis international unit), Q.D./Q.O.D. (saling tertukar → tulis daily/every other day), MS/MSO4/MgSO4 (tertukar antara morfin sulfat & magnesium sulfat → tulis lengkap!).",
+   "explanation": "**Kenapa benar:** Ad lib. (ad libitum) berarti secukupnya atau sesuka, dan q.s. (quantum satis) berarti secukupnya, jadi keduanya menjawab soal.\n**Opsi lain:** Div. in p.eq. (divide in partes aequales) berarti bagi menjadi bagian yang sama. Rec. par. (recens paratus) berarti dibuat baru, jadi bukan arti secukupnya.",
    "sources": [
     {
      "kind": "html",
@@ -27952,7 +27952,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Singkatan berbahaya yang harus dihindari: U (terbaca 0/4 → tulis unit), IU (terbaca IV/10 → tulis international unit), Q.D./Q.O.D. (saling tertukar → tulis daily/every other day), MS/MSO4/MgSO4 (tertukar antara morfin sulfat & magnesium sulfat → tulis lengkap!).",
+   "explanation": "**Kenapa benar:** U.c. (usus cognitus) berarti aturan pakai sudah diketahui pasien, dipakai untuk aturan kompleks seperti kortikosteroid dengan tapering off dan dapat menggantikan u.n. (usus notus) pada signa.\n**Opsi lain:** U.i. adalah obat dalam. U.e. adalah obat luar. U.p. adalah untuk dipakai sendiri. U.v. untuk hewan. A.n. adalah sebelum tidur, o.n. tiap malam, dan m.n. pagi dan malam, ketiganya waktu minum, bukan penanda aturan sudah diketahui.",
    "sources": [
     {
      "kind": "html",
@@ -28003,7 +28003,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Singkatan berbahaya yang harus dihindari: U (terbaca 0/4 → tulis unit), IU (terbaca IV/10 → tulis international unit), Q.D./Q.O.D. (saling tertukar → tulis daily/every other day), MS/MSO4/MgSO4 (tertukar antara morfin sulfat & magnesium sulfat → tulis lengkap!).",
+   "explanation": "**Kenapa benar:** U.c. (usus cognitus) berarti aturan pakai sudah diketahui pasien, dipakai untuk aturan kompleks seperti kortikosteroid dengan tapering off dan dapat menggantikan u.n. (usus notus) pada signa.\n**Opsi lain:** U.i. adalah obat dalam. U.e. adalah obat luar. U.p. adalah untuk dipakai sendiri. U.v. untuk hewan. A.n. adalah sebelum tidur, o.n. tiap malam, dan m.n. pagi dan malam, ketiganya waktu minum, bukan penanda aturan sudah diketahui.",
    "sources": [
     {
      "kind": "html",
@@ -28054,7 +28054,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Bahasa Latin dipakai dalam resep karena bersifat universal, tidak lagi berkembang (dead language), mencegah ambiguitas nama zat, dan menjaga faktor psikologis pasien. Dalam soal ini, pilihan yang sesuai adalah u.c.",
+   "explanation": "**Kenapa benar:** U.c. (usus cognitus) berarti aturan pakai sudah diketahui pasien, dipakai untuk aturan kompleks seperti kortikosteroid dengan tapering off dan dapat menggantikan u.n. (usus notus) pada signa.\n**Opsi lain:** U.i. adalah obat dalam. U.e. adalah obat luar. U.p. adalah untuk dipakai sendiri. U.v. untuk hewan. A.n. adalah sebelum tidur, o.n. tiap malam, dan m.n. pagi dan malam, ketiganya waktu minum, bukan penanda aturan sudah diketahui.",
    "sources": [
     {
      "kind": "html",
@@ -28105,7 +28105,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Bentuk Sediaan — empl., pulv., caps., supp., ung., garg. — emplastrum, pulvis/pulveres, capsula, suppositoria, unguentum, gargarisma — empl. = plester (menunjukkan bentuk sediaan,!); a.u.e. = obat luar, vesp. = sore, f.l.a. = buat menurut seni.",
+   "explanation": "**Kenapa benar:** Empl. (emplastrum) adalah plester, yaitu bentuk sediaan, bersama pulv., caps., supp., ung., dan garg.\n**Opsi lain:** A.u.e. (ad usum externum) adalah obat luar. Vesp. (vespere) adalah sore. Fol. (folium) adalah daun, bahan simplisia. F.l.a. (fac lege artis) berarti buat sesuai aturan seni.",
    "sources": [
     {
      "kind": "html",
@@ -28156,7 +28156,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Resep (prescription) adalah perintah tertulis dari dokter, dokter gigi, atau dokter hewan yang berizin (memiliki SIP) kepada apoteker untuk meracik dan menyerahkan obat dalam bentuk sediaan tertentu bagi pasien. Subscriptio: Paraf dokter untuk obat biasa, atau tanda tangan penuh khusus untuk resep narkotika (mis. injeksi Morfin HCl, slide 17, 46).",
+   "explanation": "**Kenapa benar:** Subscriptio adalah bagian bawah resep berisi tanda tangan atau paraf dokter yang mengesahkan resep dan menjamin keabsahannya.\n**Opsi lain:** Inscriptio berisi nama, alamat, dan izin dokter beserta tanggal. Invocatio adalah tanda R/ (recipe). Prescriptio berisi nama obat dan jumlahnya. Signatura berisi aturan pakai. Recipe sendiri hanya tanda 'ambilah'.",
    "sources": [
     {
      "kind": "html",
@@ -28207,7 +28207,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Resep (prescription) adalah perintah tertulis dari dokter, dokter gigi, atau dokter hewan yang berizin (memiliki SIP) kepada apoteker untuk meracik dan menyerahkan obat dalam bentuk sediaan tertentu bagi pasien. Signatura (S.): Cara dan waktu pemberian obat (petunjuk pemakaian untuk pasien, dari Latin signa = tulislah/tandailah) beserta identitas pasien di belakang Pro: (nama, umur, alamat).",
+   "explanation": "**Kenapa benar:** Signatura (S.) berisi cara dan waktu pemberian obat serta dosisnya, ditulis setelah nama obat sebagai instruksi untuk pasien.\n**Opsi lain:** Inscriptio adalah identitas dokter dan tanggal. Prescriptio adalah daftar obat dan jumlahnya. Recipe adalah tanda R/ sebagai pembuka. Subscriptio adalah paraf dokter.",
    "sources": [
     {
      "kind": "html",
@@ -28258,7 +28258,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Resep (prescription) adalah perintah tertulis dari dokter, dokter gigi, atau dokter hewan yang berizin (memiliki SIP) kepada apoteker untuk meracik dan menyerahkan obat dalam bentuk sediaan tertentu bagi pasien. Signatura (S.): Cara dan waktu pemberian obat (petunjuk pemakaian untuk pasien, dari Latin signa = tulislah/tandailah) beserta identitas pasien di belakang Pro: (nama, umur, alamat).",
+   "explanation": "**Kenapa benar:** Signatura (S.) berisi cara dan waktu pemberian obat serta dosisnya, ditulis setelah nama obat sebagai instruksi untuk pasien.\n**Opsi lain:** Inscriptio adalah identitas dokter dan tanggal. Prescriptio adalah daftar obat dan jumlahnya. Recipe adalah tanda R/ sebagai pembuka. Subscriptio adalah paraf dokter.",
    "sources": [
     {
      "kind": "html",
@@ -28309,7 +28309,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Kepentingan Pribadi / Klinik — a.u.p. / u.p. / m.i. — ad usum proprium / mihi ipsi — Untuk dipakai sendiri / keperluan klinik dokter (ditulis pada Pro: / Signa).",
+   "explanation": "**Kenapa benar:** A.u.p. (ad usum proprium) berarti untuk dipakai sendiri atau keperluan dokter dan kliniknya, sehingga dituliskan pada resep untuk kepentingan pribadi.\n**Opsi lain:** P.r.n., s.n.s., dan s.o.s. berarti bila perlu. D.c.t. dan d.c.form menyangkut cara penyajian atau rumus. A.u.i. adalah obat dalam dan a.u.e. adalah obat luar, keduanya tidak menunjukkan pemakaian sendiri.",
    "sources": [
     {
      "kind": "html",
@@ -28360,7 +28360,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kepentingan Pribadi / Klinik — a.u.p. / u.p. / m.i. — ad usum proprium / mihi ipsi — Untuk dipakai sendiri / keperluan klinik dokter (ditulis pada Pro: / Signa).",
+   "explanation": "**Kenapa benar:** A.u.p. (ad usum proprium) berarti untuk dipakai sendiri atau keperluan dokter dan kliniknya, sehingga dituliskan pada resep untuk kepentingan pribadi.\n**Opsi lain:** P.r.n., s.n.s., dan s.o.s. berarti bila perlu. D.c.t. dan d.c.form menyangkut cara penyajian atau rumus. A.u.i. adalah obat dalam dan a.u.e. adalah obat luar, keduanya tidak menunjukkan pemakaian sendiri.",
    "sources": [
     {
      "kind": "html",
@@ -28411,7 +28411,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kepentingan Pribadi / Klinik — a.u.p. / u.p. / m.i. — ad usum proprium / mihi ipsi — Untuk dipakai sendiri / keperluan klinik dokter (ditulis pada Pro: / Signa).",
+   "explanation": "**Kenapa benar:** A.u.p. (ad usum proprium) berarti untuk dipakai sendiri atau keperluan dokter dan kliniknya, sehingga dituliskan pada resep untuk kepentingan pribadi.\n**Opsi lain:** P.r.n., s.n.s., dan s.o.s. berarti bila perlu. D.c.t. dan d.c.form menyangkut cara penyajian atau rumus. A.u.i. adalah obat dalam dan a.u.e. adalah obat luar, keduanya tidak menunjukkan pemakaian sendiri.",
    "sources": [
     {
      "kind": "html",
@@ -28462,7 +28462,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kepentingan Pribadi / Klinik — a.u.p. / u.p. / m.i. — ad usum proprium / mihi ipsi — Untuk dipakai sendiri / keperluan klinik dokter (ditulis pada Pro: / Signa).",
+   "explanation": "**Kenapa benar:** A.u.p. (ad usum proprium) berarti untuk dipakai sendiri atau keperluan dokter dan kliniknya, sehingga dituliskan pada resep untuk kepentingan pribadi.\n**Opsi lain:** P.r.n., s.n.s., dan s.o.s. berarti bila perlu. D.c.t. dan d.c.form menyangkut cara penyajian atau rumus. A.u.i. adalah obat dalam dan a.u.e. adalah obat luar, keduanya tidak menunjukkan pemakaian sendiri.",
    "sources": [
     {
      "kind": "html",
@@ -28513,7 +28513,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Aturan Pakai Diketahui — u.c. / u.n. — usus cognitus / usus notus — Aturan pakai telah diketahui pasien (digunakan untuk aturan kompleks seperti kortikosteroid tapering off,; u.n. pada signa dapat diganti dengan u.c.).",
+   "explanation": "**Kenapa benar:** U.c. (usus cognitus) berarti aturan pakai sudah diketahui pasien, dipakai untuk aturan kompleks seperti kortikosteroid dengan tapering off dan dapat menggantikan u.n. (usus notus) pada signa.\n**Opsi lain:** U.i. adalah obat dalam. U.e. adalah obat luar. U.p. adalah untuk dipakai sendiri. U.v. untuk hewan. A.n. adalah sebelum tidur, o.n. tiap malam, dan m.n. pagi dan malam, ketiganya waktu minum, bukan penanda aturan sudah diketahui.",
    "sources": [
     {
      "kind": "html",
@@ -28564,7 +28564,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Aturan N.I. (Ne Iteretur = jangan diulang, slide 54): Bila di bagian atas resep tertulis ITER 2x (untuk obat kronik seperti glibenklamid & simvastatin), tetapi ada satu R/ obat akut (mis. Na-diklofenak 10 hari) yang hanya boleh ditebus 1 kali saja, tuliskan N.I. di samping/bawah R/ tersebut!",
+   "explanation": "**Kenapa benar:** Pernyataan (3) benar karena lisinopril dan spironolakton menurunkan tekanan darah dan simvastatin menurunkan kolesterol. Pernyataan (4) salah karena ACE inhibitor + spironolakton menimbulkan hiperkalemia, bukan hipokalemia. Pernyataan (2) tidak tepat karena simvastatin diminum malam dan spironolakton pagi.\n**Opsi lain:** Iter 2x berarti resep dapat diulang dua kali sehingga total tiga kali pengambilan, bukan dua bulan.\n**Catatan:** Kunci (1),(3) bermasalah: tiga pengambilan sekitar tiga bulan, jadi pernyataan (1) tampak tidak benar.",
    "sources": [
     {
      "kind": "html",
@@ -28616,7 +28616,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Waktu Tidur / Malam — a.n. / h.s. / o.n. — ante noctem / hora somni / omni nocte — Malam sebelum tidur. Diazepam insomnia = p.r.n. tabl. I a.n.; Simvastatin = 1 d.d. tabl. I h.s. atau a.n.; Metformin 1000 mg malam (tab 500 mg) = 1 d.d. tabl. II a.n. p.c.",
+   "explanation": "**Kenapa benar:** Simvastatin diminum malam sebelum tidur (h.s., hora somni) karena sintesis kolesterol di hati paling aktif pada malam hari, dan dosisnya sekali sehari (1 d.d. tabl. I).\n**Opsi lain:** A.c. berarti sebelum makan dan d.c. berarti selama makan, yang tidak sesuai dengan waktu optimal simvastatin.\n**Catatan:** Dua opsi memakai h.s. dan berbeda hanya huruf kapital 'Tabl.'; kunci memilih penulisan 'tabl.'.",
    "sources": [
     {
      "kind": "html",
@@ -29126,7 +29126,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Tanggal kedaluwarsa (expiration date) tercantum pada wadah obat. Setelah tanggal itu, keamanan pemakaian tidak dapat dipertanggungjawabkan lagi dan obat tidak memenuhi syarat untuk dipakai. Suhu penyimpanan sangat berpengaruh: obat bisa rusak jauh sebelum tanggal yang tertera bila disimpan buruk. Slide 40 menghubungkannya dengan shelf half-life, yaitu waktu ketika daya kerja obat tinggal separuhnya. Setiap kenaikan suhu penyimpanan 10 °C mengurangi waktu paruh obat menjadi separuhnya.",
+   "explanation": "**Kenapa benar:** Tanggal kedaluwarsa adalah batas jaminan produsen bahwa kadar zat aktif masih dalam spesifikasi, yaitu sekitar 90 persen dari kadar yang tertera. Setelah itu mutu tidak lagi terjamin.\n**Opsi lain:** Tinggal 50 persen terlalu rendah dan bukan batas stabilitas. Efek tidak dapat dipertanggungjawabkan adalah akibatnya, bukan definisinya. Tanggal itu bukan waktu paruh dagang. Obat tidak selalu rusak total pada tanggal tersebut.",
    "sources": [
     {
      "kind": "html",
