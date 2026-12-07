@@ -44,7 +44,7 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",
@@ -503,7 +503,7 @@
    "subtopik": "sedimen-torak-kristal",
    "stem": "Pernyataan yang benar tentang sedimen pemeriksaan urine",
    "opsi": {
-    "A": "Jumlah torak (cast) ditentukan menggunakan pembesaran 400 kali",
+    "A": "Jumlah torak ditentukan menggunakan pembesaran 400 kali",
     "B": "Epitel bertatah dapat dihitung menggunakan pembesaran 400 kali",
     "C": "Hasil protein,lekosit dan darah yang negatif pada pemeriksaan carik,celup,harus dilakukan pemeriksaan sedimen",
     "D": "Jumlah eritrosit dan lekosit dapat dihitung dengan pembesaran 100 kali",
@@ -626,7 +626,7 @@
    "stem": "Penundaan pemeriksaaan carik celup, maka harus dilakukan:",
    "opsi": {
     "A": "Tempatkan urin dalam suhu kamar",
-    "B": "Tempatkan urine dalm lemari es (sekitar 4’ c)",
+    "B": "Tempatkan urine dalm lemari es",
     "C": "Tempatkan urine dalam freezer",
     "D": "Dalam inkubator",
     "E": "Dalam waterbath"
@@ -635,7 +635,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
    "pembahasan": {
-    "benar": "Jika pemeriksaan urinalisis harus ditunda lebih dari 2 jam, sampel urin harus disimpan dalam lemari es pada suhu 2–8 °C (sekitar 4 °C) untuk menghambat pertumbuhan bakteri dan lisis sel.",
+    "benar": "Jawaban lengkap: Tempatkan urine dalm lemari es (sekitar 4’ c). Jika pemeriksaan urinalisis harus ditunda lebih dari 2 jam, sampel urin harus disimpan dalam lemari es pada suhu 2–8 °C (sekitar 4 °C) untuk menghambat pertumbuhan bakteri dan lisis sel.",
     "opsi": {}
    },
    "tautanBagian": "urinalisis#pra-analitik-fisik",
@@ -743,7 +743,7 @@
    "opsi": {
     "A": "Bahan sedimen lebih mudah terlarut",
     "B": "Lebih banyak mengandung solut",
-    "C": "Urine lebih terencerkan (dilusi)",
+    "C": "Urine lebih terencerkan",
     "D": "Volume dan kadar bervariasi",
     "E": "pH bersifat alkali"
    },
@@ -828,7 +828,7 @@
    "subtopik": "leukosit-nitrit-isk",
    "stem": "Apabila hasil dari pemeriksaan dipstick ditemukan leukosit esterase dan nitrit positif kemungkinan",
    "opsi": {
-    "A": "ISK (UTI)",
+    "A": "ISK",
     "B": "Hepatitis",
     "C": "Colitis",
     "D": "Cystitis",
@@ -860,7 +860,7 @@
     "A": "Urine porsi tengah",
     "B": "Urine tidak terkontaminasi",
     "C": "Sampel pertama urine pagi",
-    "D": "Urine segar (segar)",
+    "D": "Urine segar",
     "E": "Sampel urine lebih dari 2 jam"
    },
    "kunci": "E",

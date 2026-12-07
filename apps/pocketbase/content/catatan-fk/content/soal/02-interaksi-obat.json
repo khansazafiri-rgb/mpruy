@@ -281,8 +281,8 @@
    "opsi": {
     "A": "Basiliximab",
     "B": "Mycophenolate mofetil",
-    "C": "Sirolimus (myelosuppressant)",
-    "D": "Tacrolimus (efek neurotoxic)",
+    "C": "Sirolimus",
+    "D": "Tacrolimus",
     "E": "Azathioprine"
    },
    "kunci": "D",
@@ -350,7 +350,7 @@
     "B": "Pergeseran ikatan antara Aminophylline dengan albumin oleh Ketoconazole",
     "C": "Ketoconazole menghambat sekresi tubulus dari Aminophylline",
     "D": "Ketoconazole menghambat metabolisme Aminophylline di hepar",
-    "E": "Ketoconazole merupakan inhibitor Phosphodiesterase (PDE)"
+    "E": "Ketoconazole merupakan inhibitor Phosphodiesterase"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
@@ -807,7 +807,7 @@
    "stem": "Berikut ini pernyataan yang BENAR terkait intoksikasi akut Theophylline adalah:",
    "opsi": {
     "A": "Intoksikasi terjadi akibat metabolit toksik dari Theophylline",
-    "B": "Menimbulkan hipertensi dan bradikardi (hipotensi, takikardi)",
+    "B": "Menimbulkan hipertensi dan bradikardi",
     "C": "Tidak dapat dilakukan hemodialisis karena volume distribusi yang besar",
     "D": "Dapat terjadi akibat interaksi Theophylline dengan Erythromycin",
     "E": "Tidak dapat diatasi dengan pemberian multiple-dose activated charcoal"

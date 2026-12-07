@@ -13,7 +13,7 @@
    "opsi": {
     "A": "ELISA IgG Dengue",
     "B": "ELISA IgM Dengue",
-    "C": "Hemagglutination Inhibition (HI)",
+    "C": "Hemagglutination Inhibition",
     "D": "Antigen HS1 Dengue",
     "E": "CRP Dengue"
    },
@@ -71,7 +71,7 @@
    "nomorAsli": 402,
    "tipe": "sebab_akibat",
    "subtopik": "malaria-patofisiologi-mikroskopis",
-   "stem": "Pemeriksaan utk deteksi malaria idealnya jg dilakukan dalam uji saring infeksi menular lewat transfusi darah\nSEBAB\n(A) Berbagai plasmodium penyebab malaria (P. falciparum, P. vivax, P. ovale, P. malariae) jg dpt menular lewat transfusi darah",
+   "stem": "Pemeriksaan utk deteksi malaria idealnya jg dilakukan dalam uji saring infeksi menular lewat transfusi darah\nSEBAB\nBerbagai plasmodium penyebab malaria (P. falciparum, P. vivax, P. ovale, P. malariae) jg dpt menular lewat transfusi darah",
    "opsi": {
     "A": "Pernyataan benar, alasan benar, berhubungan sebab-akibat",
     "B": "Pernyataan benar, alasan benar, tidak berhubungan sebab-akibat",
@@ -104,7 +104,7 @@
    "opsi": {
     "A": "ELISA IgG Dengue",
     "B": "ELISA IgM Dengue",
-    "C": "Hemagglutination Inhibition (HI)",
+    "C": "Hemagglutination Inhibition",
     "D": "Antigen HS1 Dengue",
     "E": "CRP Dengue"
    },
@@ -251,7 +251,7 @@
     "A": "ELISA IgM anti dengue",
     "B": "CRP dengue",
     "C": "Antigen NS1 dengue",
-    "D": "Heemagglutination Inhibition (HI)",
+    "D": "Heemagglutination Inhibition",
     "E": "ELISA IgG antidengue"
    },
    "kunci": "B",

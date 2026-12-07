@@ -2326,7 +2326,7 @@
     "B": "Pengobatan pasien tersebut harus diulang dari awal",
     "C": "Pasien tersebut harus mendapat ethambutol untuk mencegah resistensi",
     "D": "Perjalanan pengobatan pasien tersebut tidak berdampak apa-apa",
-    "E": "Pasien tersebut dikategorikan sebagai pasien dengan multidrug resisten (MDR)"
+    "E": "Pasien tersebut dikategorikan sebagai pasien dengan multidrug resisten"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",

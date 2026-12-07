@@ -12,8 +12,8 @@
    "stem": "Pemeriksaan spesifik untuk kerusakan sel jantung:",
    "opsi": {
     "A": "CK total",
-    "B": "AST (hepar)",
-    "C": "ALT (hepar, spesifik)",
+    "B": "AST",
+    "C": "ALT",
     "D": "Troponin"
    },
    "kunci": "D",

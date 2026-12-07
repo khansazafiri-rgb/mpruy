@@ -117,3 +117,24 @@ test('applyOverlay ignores malformed overlays', () => {
   pa.applyOverlay(d, { s: { '/a/b/1': 'Y', '/c': 'Z' } });
   assert.deepEqual(d, { a: { b: ['x', 'Y'] }, c: 'Z' });
 });
+
+test('tidak ada pola "jawaban benar satu-satunya opsi berketerangan kurung" di skimming dan latihan per bab', () => {
+  const ket = (s) => [...String(s || '').matchAll(/\(([^()]*)\)/g)].some((m) => (m[1].match(/\p{L}/gu) || []).length >= 2);
+  const files = ['catatan-pa', 'catatan-pk', 'catatan-fk'].flatMap((mk) => ['skimming', 'content/soal'].flatMap((d) => {
+    const dir = path.join(pb, 'content', mk, d);
+    return fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.json') && !f.endsWith('.en.json')).map((f) => path.join(dir, f)) : [];
+  }));
+  assert.ok(files.length > 50);
+  const bocor = [];
+  for (const f of files) {
+    const data = JSON.parse(fs.readFileSync(f, 'utf8'));
+    for (const q of data.questions || data.soal) {
+      const opsi = q.options ? q.options.map((o) => [o.label, o.text]) : Object.entries(q.opsi || {});
+      const kunci = q.answer ?? q.kunci;
+      const punya = opsi.filter(([, t]) => ket(t));
+      if (punya.length === 1 && punya[0][0] === kunci && opsi.length > 2) bocor.push(`${path.basename(f)} ${q.id}`);
+      if (/\nSEBAB\n\([A-E]\)/.test(q.stem)) bocor.push(`${path.basename(f)} ${q.id} (kunci di pertanyaan)`);
+    }
+  }
+  assert.deepEqual(bocor, []);
+});

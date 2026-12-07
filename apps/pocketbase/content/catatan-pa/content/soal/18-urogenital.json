@@ -76,7 +76,7 @@
    "subtopik": "skrotum-testis-non-neoplasma",
    "stem": "Kriptorkidisme (testis tidak turun ke skrotum) yang menetap dapat menyebabkan atrofi tubulus seminiferus dan peningkatan risiko keganasan. Gangguan penurunan testis pada fase transabdominal maupun inguinoskrotal tersebut terutama berkaitan dengan...",
    "opsi": {
-    "A": "Gangguan faktor hormonal (MIS/androgen) atau anomali mekanis jalur kanalis inguinalis",
+    "A": "Gangguan faktor hormonal atau anomali mekanis jalur kanalis inguinalis",
     "B": "Infeksi virus Epstein-Barr pada masa neonatal",
     "C": "Defisiensi vitamin D kronis pada ibu hamil",
     "D": "Obstruksi duktus ejakulatorius prostat",
@@ -86,7 +86,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Penurunan testis terjadi dalam fase transabdominal (dipengaruhi MIS/INSL3) dan inguinoskrotal (dipengaruhi androgen), sehingga kriptorkidisme berkaitan dengan gangguan hormonal tersebut atau anomali mekanis kanalis inguinalis.",
+    "benar": "Jawaban lengkap: Gangguan faktor hormonal (MIS/androgen) atau anomali mekanis jalur kanalis inguinalis. Penurunan testis terjadi dalam fase transabdominal (dipengaruhi MIS/INSL3) dan inguinoskrotal (dipengaruhi androgen), sehingga kriptorkidisme berkaitan dengan gangguan hormonal tersebut atau anomali mekanis kanalis inguinalis.",
     "opsi": {}
    },
    "tautanBagian": "urogenital#skrotum-testis-non-neoplasma",
@@ -104,14 +104,14 @@
     "A": "Kista dermoid",
     "B": "Seminoma testis",
     "C": "Hematokel",
-    "D": "Hidrokel (hydrocele)",
+    "D": "Hidrokel",
     "E": "Kilokel"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Hidrokel adalah akumulasi cairan serosa jernih di dalam rongga tunika vaginalis yang merupakan penyebab non-neoplastik tersering pembesaran skrotum.",
+    "benar": "Jawaban lengkap: Hidrokel (hydrocele). Hidrokel adalah akumulasi cairan serosa jernih di dalam rongga tunika vaginalis yang merupakan penyebab non-neoplastik tersering pembesaran skrotum.",
     "opsi": {}
    },
    "tautanBagian": "urogenital#skrotum-testis-non-neoplasma"
@@ -127,7 +127,7 @@
     "B": "HPV tipe 16 dan 18",
     "C": "HPV tipe 6 dan 11",
     "D": "Cacing filaria",
-    "E": "Jamur dermatofita (Tinea kruris)"
+    "E": "Jamur dermatofita"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
@@ -145,7 +145,7 @@
    "subtopik": "skrotum-testis-non-neoplasma",
    "stem": "Xeno (38 tahun) datang ke poli Bedah Urologi mengeluh nyeri dan bengkak pada area genital dan didiagnosis mengalami epididimo-orkitis. Mikroorganisme penyebab yang sering ditemukan (terutama terkait infeksi menular seksual maupun saluran kemih) adalah...",
    "opsi": {
-    "A": "Chlamydia trachomatis (atau Escherichia coli pada usia lebih tua)",
+    "A": "Chlamydia trachomatis",
     "B": "Mycobacterium leprae",
     "C": "Clostridium tetani",
     "D": "Helicobacter pylori",
@@ -155,7 +155,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Epididimo-orkitis pada pria dewasa muda/aktif seksual paling sering disebabkan IMS seperti Chlamydia trachomatis dan Neisseria gonorrhoeae, sedangkan pada usia lebih tua oleh patogen ISK seperti E. coli.",
+    "benar": "Jawaban lengkap: Chlamydia trachomatis (atau Escherichia coli pada usia lebih tua). Epididimo-orkitis pada pria dewasa muda/aktif seksual paling sering disebabkan IMS seperti Chlamydia trachomatis dan Neisseria gonorrhoeae, sedangkan pada usia lebih tua oleh patogen ISK seperti E. coli.",
     "opsi": {}
    },
    "tautanBagian": "urogenital#skrotum-testis-non-neoplasma",
@@ -170,8 +170,8 @@
    "subtopik": "penis",
    "stem": "Xeno mengeluhkan bercak kemerahan menetap pada glans/penis distal. Pewarnaan Gram negatif dan hanya ditemukan flora normal, namun biopsi menunjukkan displasia berat seluruh ketebalan epitel tanpa invasi stroma. Diagnosis yang paling tepat adalah...",
    "opsi": {
-    "A": "Bowen disease (atau eritroplasia Queyrat)",
-    "B": "Ulkus mole (soft chancre)",
+    "A": "Bowen disease",
+    "B": "Ulkus mole",
     "C": "Sifilis primer",
     "D": "Balanitis bakterial akut",
     "E": "Kondiloma akuminata"
@@ -217,7 +217,7 @@
    "subtopik": "prostat",
    "stem": "Penyakit non-neoplastik pada kelenjar prostat yang sangat sering mengganggu urodinamik dan menyebabkan keluhan sulit buang air kecil pada pria usia lanjut (Xeno) adalah...",
    "opsi": {
-    "A": "Nodular hyperplasia prostat (BPH)",
+    "A": "Nodular hyperplasia prostat",
     "B": "Seminoma prostat",
     "C": "Karsinoma sel skuamosa prostat",
     "D": "Adenokarsinoma zona perifer dini",
@@ -240,7 +240,7 @@
    "stem": "Kelainan hiperplasia prostat jinak (BPH) yang paling sering menimbulkan keluhan klinis terhambatnya aliran urin terjadi terutama pada regio anatomis prostat...",
    "opsi": {
     "A": "Zona perifer",
-    "B": "Zona transisional (dan periuretral)",
+    "B": "Zona transisional",
     "C": "Zona sentral",
     "D": "Zona fibromuskular anterior",
     "E": "Kapsul fibrosa posterior"

@@ -9,7 +9,7 @@
    "mk": "pk",
    "number": 1,
    "topic": "Anemia",
-   "stem": "Anemia megaloblastik terjadi achlorhydria (anemia Pernisiosa)\nSEBAB\n(B) Anemia megaloblastik akibat defisiensi vit b12",
+   "stem": "Anemia megaloblastik terjadi achlorhydria (anemia Pernisiosa)\nSEBAB\nAnemia megaloblastik akibat defisiensi vit b12",
    "options": [
     {
      "label": "A",
@@ -121,7 +121,7 @@
     },
     {
      "label": "E",
-     "text": "Dapat dibedakan dengan anemia penyakit kronik berdasarkan TIBC nya (Total Iron Bindig Capacity saat defisiensi besi)"
+     "text": "Dapat dibedakan dengan anemia penyakit kronik berdasarkan TIBC nya"
     }
    ],
    "answer": "C",
@@ -171,7 +171,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "E",
@@ -885,19 +885,19 @@
    "options": [
     {
      "label": "A",
-     "text": "Leukemia Monoblastik Akut (AML-M5) (Leukemia Akut)"
+     "text": "Leukemia Monoblastik Akut"
     },
     {
      "label": "B",
-     "text": "Leukemia Promielositik AKut (AMLM3) (Leukemia Akut)"
+     "text": "Leukemia Promielositik AKut"
     },
     {
      "label": "C",
-     "text": "Hairy Cell Leukemia (Limfoproliferatif)"
+     "text": "Hairy Cell Leukemia"
     },
     {
      "label": "D",
-     "text": "Multiple Mieloma (Diskrasia Sel Plasma)"
+     "text": "Multiple Mieloma"
     },
     {
      "label": "E",
@@ -1281,7 +1281,7 @@
     },
     {
      "label": "C",
-     "text": "Dapat ditemukan HbH inclusion dengan pengecatan Brilliant Cresyl Blue (BCB) or New-Methylene Blue (NMB)"
+     "text": "Dapat ditemukan HbH inclusion dengan pengecatan Brilliant Cresyl Blue or New-Methylene Blue"
     },
     {
      "label": "D",
@@ -1339,7 +1339,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "B",
@@ -1619,7 +1619,7 @@
     },
     {
      "label": "E",
-     "text": "Dapat ditemukan badan inklusi HbH dengan pengecatan Brilliant Cresyl Blue (BCB) atau New Methylene Blue (NMB)"
+     "text": "Dapat ditemukan badan inklusi HbH dengan pengecatan Brilliant Cresyl Blue atau New Methylene Blue"
     }
    ],
    "answer": "B",
@@ -1807,7 +1807,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "B",
@@ -1853,11 +1853,11 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "E",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Penurunan albumin dapat disebabkan ekskresi lewat urin (1) dan penurunan sintesis hepatosit (3), sedangkan peningkatan globulin terjadi akibat peningkatan sintesis di RES (4).",
+   "explanation": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Penurunan albumin dapat disebabkan ekskresi lewat urin (1) dan penurunan sintesis hepatosit (3), sedangkan peningkatan globulin terjadi akibat peningkatan sintesis di RES (4).",
    "sources": [
     {
      "kind": "html",
@@ -1899,7 +1899,7 @@
     },
     {
      "label": "E",
-     "text": "Limfosit (lymphoid progenitor)"
+     "text": "Limfosit"
     }
    ],
    "answer": "E",
@@ -1941,7 +1941,7 @@
     },
     {
      "label": "D",
-     "text": "Mean Cell Hemoglobin/MCH (yg lain contohnya MCV dan MCHC)"
+     "text": "Mean Cell Hemoglobin/MCH"
     },
     {
      "label": "E",
@@ -1949,7 +1949,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Indeks eritrosit terdiri atas MCV (Mean Cell Volume), MCH (Mean Cell Hemoglobin), dan MCHC (Mean Cell Hemoglobin Concentration).",
+   "explanation": "Jawaban lengkap: Mean Cell Hemoglobin/MCH (yg lain contohnya MCV dan MCHC). Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Indeks eritrosit terdiri atas MCV (Mean Cell Volume), MCH (Mean Cell Hemoglobin), dan MCHC (Mean Cell Hemoglobin Concentration).",
    "sources": [
     {
      "kind": "html",
@@ -2179,7 +2179,7 @@
    "options": [
     {
      "label": "A",
-     "text": "MCV (makro/mikrositik)"
+     "text": "MCV"
     },
     {
      "label": "B",
@@ -2475,11 +2475,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Eritrosit (Hayem)"
+     "text": "Eritrosit"
     },
     {
      "label": "B",
-     "text": "Leukosit (Turk)"
+     "text": "Leukosit"
     },
     {
      "label": "C",
@@ -2487,11 +2487,11 @@
     },
     {
      "label": "D",
-     "text": "Leukosit abnormal (EHDT - Giemsa/Wright)"
+     "text": "Leukosit abnormal"
     },
     {
      "label": "E",
-     "text": "Kesan jumlah trombosit (EHDT - Giemsa/Wright)"
+     "text": "Kesan jumlah trombosit"
     }
    ],
    "answer": "C",
@@ -2667,7 +2667,7 @@
     },
     {
      "label": "B",
-     "text": "Membiarkan larutan hematin asam terlalu lama (> 15 menit)"
+     "text": "Membiarkan larutan hematin asam terlalu lama"
     },
     {
      "label": "C",
@@ -2683,7 +2683,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Kesalahan klasik metode Sahli mencakup volume pipet tidak tepat, perubahan warna standar pembanding, kadar HCl 0,1 N tidak sesuai, dan pencahayaan ruangan (pembacaan terlalu cepat juga mengganggu pembentukan hematin asam).",
+   "explanation": "Jawaban lengkap: Membiarkan larutan hematin asam terlalu lama (> 15 menit). Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Kesalahan klasik metode Sahli mencakup volume pipet tidak tepat, perubahan warna standar pembanding, kadar HCl 0,1 N tidak sesuai, dan pencahayaan ruangan (pembacaan terlalu cepat juga mengganggu pembentukan hematin asam).",
    "sources": [
     {
      "kind": "html",
@@ -3039,7 +3039,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Laju Endap Darah (LED)"
+     "text": "Laju Endap Darah"
     },
     {
      "label": "B",
@@ -3147,7 +3147,7 @@
     },
     {
      "label": "C",
-     "text": "Laju Endap Darah (LED)"
+     "text": "Laju Endap Darah"
     },
     {
      "label": "D",
@@ -3389,7 +3389,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "A",
@@ -3435,7 +3435,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "C",
@@ -3581,11 +3581,11 @@
     },
     {
      "label": "E",
-     "text": "Sintesis TxA2 (PGG2)"
+     "text": "Sintesis TxA2"
     }
    ],
    "answer": "E",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Asam asetilsalisilat (aspirin) mengasetilasi enzim siklooksigenase-1 (COX-1) trombosit secara ireversibel sehingga menghambat sintesis tromboksan A2 (TxA2).",
+   "explanation": "Jawaban lengkap: Sintesis TxA2 (PGG2). Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Asam asetilsalisilat (aspirin) mengasetilasi enzim siklooksigenase-1 (COX-1) trombosit secara ireversibel sehingga menghambat sintesis tromboksan A2 (TxA2).",
    "sources": [
     {
      "kind": "html",
@@ -3765,7 +3765,7 @@
     },
     {
      "label": "B",
-     "text": "Tabung tidak diletakkan secara vertikal (miring)"
+     "text": "Tabung tidak diletakkan secara vertikal"
     },
     {
      "label": "C",
@@ -4357,7 +4357,7 @@
     },
     {
      "label": "D",
-     "text": "O (punya anti-A, anti-B, tidak ada anti-H)"
+     "text": "O"
     },
     {
      "label": "E",
@@ -4365,7 +4365,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Aglutinasi positif dengan sel A dan sel B menunjukkan adanya anti-A dan anti-B dalam serum, sedangkan negatif dengan sel O menandakan tidak ada anti-H, khas golongan darah O.",
+   "explanation": "Jawaban lengkap: O (punya anti-A, anti-B, tidak ada anti-H). Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Aglutinasi positif dengan sel A dan sel B menunjukkan adanya anti-A dan anti-B dalam serum, sedangkan negatif dengan sel O menandakan tidak ada anti-H, khas golongan darah O.",
    "sources": [
     {
      "kind": "html",
@@ -4407,11 +4407,11 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "E",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Sistem golongan darah berperan penting pada transfusi darah (1), transplantasi organ (2), hemolytic disease of the newborn (3), dan autoimmune hemolytic anemia (4).",
+   "explanation": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Sistem golongan darah berperan penting pada transfusi darah (1), transplantasi organ (2), hemolytic disease of the newborn (3), dan autoimmune hemolytic anemia (4).",
    "sources": [
     {
      "kind": "html",
@@ -5199,11 +5199,11 @@
     },
     {
      "label": "B",
-     "text": "Glanzman (GP IIbIIIa)"
+     "text": "Glanzman"
     },
     {
      "label": "C",
-     "text": "Bernard Soulier (GP Ib)"
+     "text": "Bernard Soulier"
     },
     {
      "label": "D",
@@ -5215,7 +5215,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Trombastenia Glanzmann disebabkan defisiensi kompleks glikoprotein GP IIb/IIIa sehingga terjadi gangguan agregasi trombosit, sedangkan Bernard-Soulier adalah gangguan adhesi (GP Ib).",
+   "explanation": "Jawaban lengkap: Glanzman (GP IIbIIIa). Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Trombastenia Glanzmann disebabkan defisiensi kompleks glikoprotein GP IIb/IIIa sehingga terjadi gangguan agregasi trombosit, sedangkan Bernard-Soulier adalah gangguan adhesi (GP Ib).",
    "sources": [
     {
      "kind": "html",
@@ -5781,11 +5781,11 @@
     },
     {
      "label": "E",
-     "text": "Tes retraksi bekuan (clot retraction) negatif dengan kelainan agregasi trombosit"
+     "text": "Tes retraksi bekuan negatif dengan kelainan agregasi trombosit"
     }
    ],
    "answer": "E",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Pada Glanzmann thrombasthenia (defek GP IIb/IIIa), jumlah trombosit, PT, dan APTT normal, tetapi terdapat gangguan agregasi trombosit, masa perdarahan memanjang, dan tes retraksi bekuan negatif/terganggu.",
+   "explanation": "Jawaban lengkap: Tes retraksi bekuan (clot retraction) negatif dengan kelainan agregasi trombosit. Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Pada Glanzmann thrombasthenia (defek GP IIb/IIIa), jumlah trombosit, PT, dan APTT normal, tetapi terdapat gangguan agregasi trombosit, masa perdarahan memanjang, dan tes retraksi bekuan negatif/terganggu.",
    "sources": [
     {
      "kind": "html",
@@ -5907,7 +5907,7 @@
     },
     {
      "label": "B",
-     "text": "Tes retraksi (clot retraction) positif"
+     "text": "Tes retraksi positif"
     },
     {
      "label": "C",
@@ -6057,11 +6057,11 @@
     },
     {
      "label": "E",
-     "text": "Jumlah darah yang pernah ditransfusikan (sudah ada standartnya)"
+     "text": "Jumlah darah yang pernah ditransfusikan"
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Pemeriksaan pratransfusi wajib meliputi identifikasi pasien, peninjauan riwayat transfusi/alergi sebelumnya, skrining antibodi tak terduga, dan uji crossmatch, bukan menghitung jumlah total darah yang pernah ditransfusikan.",
+   "explanation": "Jawaban lengkap: Jumlah darah yang pernah ditransfusikan (sudah ada standartnya). Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Pemeriksaan pratransfusi wajib meliputi identifikasi pasien, peninjauan riwayat transfusi/alergi sebelumnya, skrining antibodi tak terduga, dan uji crossmatch, bukan menghitung jumlah total darah yang pernah ditransfusikan.",
    "sources": [
     {
      "kind": "html",
@@ -6303,11 +6303,11 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Empat infeksi menular lewat transfusi darah (IMLTD) yang wajib diskrining pada darah donor adalah Hepatitis B (1), HIV (2), Hepatitis C (3), dan sifilis/Treponema pallidum (4).",
+   "explanation": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Empat infeksi menular lewat transfusi darah (IMLTD) yang wajib diskrining pada darah donor adalah Hepatitis B (1), HIV (2), Hepatitis C (3), dan sifilis/Treponema pallidum (4).",
    "sources": [
     {
      "kind": "html",
@@ -6887,7 +6887,7 @@
     },
     {
      "label": "B",
-     "text": "Transfusion related acute lung injury (TRALI)"
+     "text": "Transfusion related acute lung injury"
     },
     {
      "label": "C",
@@ -6937,7 +6937,7 @@
     },
     {
      "label": "B",
-     "text": "HLA (human leukocyte antigen) donor bereaksi dengan antibodi resipien"
+     "text": "HLA donor bereaksi dengan antibodi resipien"
     },
     {
      "label": "C",
@@ -6945,15 +6945,15 @@
     },
     {
      "label": "D",
-     "text": "Antibodi terhadap imunoglobulin (Ig) A"
+     "text": "Antibodi terhadap imunoglobulin A"
     },
     {
      "label": "E",
-     "text": "HPA (human platelet antigen)donor bereaksi dengan antibodi resipien"
+     "text": "HPAdonor bereaksi dengan antibodi resipien"
     }
    ],
    "answer": "B",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Demam pascatransfusi (FNHTR) terutama timbul akibat reaksi antara antibodi resipien melawan antigen leukosit (HLA) donor serta pelepasan sitokin pirogenik.",
+   "explanation": "Jawaban lengkap: HLA (human leukocyte antigen) donor bereaksi dengan antibodi resipien. Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Demam pascatransfusi (FNHTR) terutama timbul akibat reaksi antara antibodi resipien melawan antigen leukosit (HLA) donor serta pelepasan sitokin pirogenik.",
    "sources": [
     {
      "kind": "html",
@@ -7483,7 +7483,7 @@
    "options": [
     {
      "label": "A",
-     "text": "PCR (DNA PCR untuk HIV)"
+     "text": "PCR"
     },
     {
      "label": "B",
@@ -8153,7 +8153,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "A",
@@ -8299,7 +8299,7 @@
     },
     {
      "label": "E",
-     "text": "Non Alcoholic Fatty Liver Disease (NAFLD)"
+     "text": "Non Alcoholic Fatty Liver Disease"
     }
    ],
    "answer": "B",
@@ -8649,7 +8649,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Soluble liver atau liver-pancreas antigens (SLA/LP) antibody"
+     "text": "Soluble liver atau liver-pancreas antigens antibody"
     },
     {
      "label": "B",
@@ -8657,15 +8657,15 @@
     },
     {
      "label": "C",
-     "text": "Anti smooth muscle antibody (SMA)"
+     "text": "Anti smooth muscle antibody"
     },
     {
      "label": "D",
-     "text": "Anti liver kidney microsomal antibodies (LKM)"
+     "text": "Anti liver kidney microsomal antibodies"
     },
     {
      "label": "E",
-     "text": "Anti nuclear antibodies ( ANA)"
+     "text": "Anti nuclear antibodies"
     }
    ],
    "answer": "B",
@@ -8815,7 +8815,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "B",
@@ -8861,7 +8861,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "C",
@@ -9767,11 +9767,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Sistemik Lupus Eritematosus (SLE)"
+     "text": "Sistemik Lupus Eritematosus"
     },
     {
      "label": "B",
-     "text": "Hemolytic disease of the fetus s and newborn (HDFN)"
+     "text": "Hemolytic disease of the fetus s and newborn"
     },
     {
      "label": "C",
@@ -9955,7 +9955,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "B",
@@ -10081,7 +10081,7 @@
    "options": [
     {
      "label": "A",
-     "text": "ALP (Alkali Phosphatase)"
+     "text": "ALP"
     },
     {
      "label": "B",
@@ -10097,7 +10097,7 @@
     },
     {
      "label": "E",
-     "text": "PPT (Plasma Prothrombin Time)"
+     "text": "PPT"
     }
    ],
    "answer": "C",
@@ -10135,7 +10135,7 @@
     },
     {
      "label": "B",
-     "text": "PPT (plasma prothrombin time)"
+     "text": "PPT"
     },
     {
      "label": "C",
@@ -10193,7 +10193,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "D",
@@ -10677,11 +10677,11 @@
     },
     {
      "label": "B",
-     "text": "AST (hepar)"
+     "text": "AST"
     },
     {
      "label": "C",
-     "text": "ALT (hepar, spesifik)"
+     "text": "ALT"
     },
     {
      "label": "D",
@@ -11432,7 +11432,7 @@
     },
     {
      "label": "C",
-     "text": "Sistemik Lupus Eritematosus (SLE)"
+     "text": "Sistemik Lupus Eritematosus"
     },
     {
      "label": "D",
@@ -11440,7 +11440,7 @@
     },
     {
      "label": "E",
-     "text": "Hemolytic disease of the fetus and newborn (HDFN)"
+     "text": "Hemolytic disease of the fetus and newborn"
     }
    ],
    "answer": "C",
@@ -11998,7 +11998,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "A",
@@ -12536,7 +12536,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "C",
@@ -13268,7 +13268,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Jumlah torak (cast) ditentukan menggunakan pembesaran 400 kali"
+     "text": "Jumlah torak ditentukan menggunakan pembesaran 400 kali"
     },
     {
      "label": "B",
@@ -13460,7 +13460,7 @@
     },
     {
      "label": "B",
-     "text": "Tempatkan urine dalm lemari es (sekitar 4’ c)"
+     "text": "Tempatkan urine dalm lemari es"
     },
     {
      "label": "C",
@@ -13476,7 +13476,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Jika pemeriksaan urinalisis harus ditunda lebih dari 2 jam, sampel urin harus disimpan dalam lemari es pada suhu 2–8 °C (sekitar 4 °C) untuk menghambat pertumbuhan bakteri dan lisis sel.",
+   "explanation": "Jawaban lengkap: Tempatkan urine dalm lemari es (sekitar 4’ c). Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Jika pemeriksaan urinalisis harus ditunda lebih dari 2 jam, sampel urin harus disimpan dalam lemari es pada suhu 2–8 °C (sekitar 4 °C) untuk menghambat pertumbuhan bakteri dan lisis sel.",
    "sources": [
     {
      "kind": "html",
@@ -13648,7 +13648,7 @@
     },
     {
      "label": "C",
-     "text": "Urine lebih terencerkan (dilusi)"
+     "text": "Urine lebih terencerkan"
     },
     {
      "label": "D",
@@ -13782,7 +13782,7 @@
    "options": [
     {
      "label": "A",
-     "text": "ISK (UTI)"
+     "text": "ISK"
     },
     {
      "label": "B",
@@ -13840,7 +13840,7 @@
     },
     {
      "label": "D",
-     "text": "Urine segar (segar)"
+     "text": "Urine segar"
     },
     {
      "label": "E",
@@ -13986,7 +13986,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "A",
@@ -14182,7 +14182,7 @@
     },
     {
      "label": "E",
-     "text": "Karsinoma paru jenis Small Cell Lung Ca (SCLC)"
+     "text": "Karsinoma paru jenis Small Cell Lung Ca"
     }
    ],
    "answer": "C",
@@ -14266,7 +14266,7 @@
     },
     {
      "label": "C",
-     "text": "Karsinoma Payudara ( Ca. Mammae)"
+     "text": "Karsinoma Payudara"
     },
     {
      "label": "D",
@@ -14312,7 +14312,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Karsinoma paru jenis Non Small Cell Lung Ca (NSCLC)"
+     "text": "Karsinoma paru jenis Non Small Cell Lung Ca"
     },
     {
      "label": "B",
@@ -14382,7 +14382,7 @@
     },
     {
      "label": "E",
-     "text": "Karsinoma paru jenis Small Cell Lung Ca (SCLC)"
+     "text": "Karsinoma paru jenis Small Cell Lung Ca"
     }
    ],
    "answer": "A",
@@ -14420,7 +14420,7 @@
     },
     {
      "label": "C",
-     "text": "CEA tidak dapat meningkat pada karsinoma payudara (Ca. mammae)"
+     "text": "CEA tidak dapat meningkat pada karsinoma payudara"
     },
     {
      "label": "D",
@@ -14470,7 +14470,7 @@
     },
     {
      "label": "B",
-     "text": "Karsinoma paru jenis small cell lung Ca (SCLC)"
+     "text": "Karsinoma paru jenis small cell lung Ca"
     },
     {
      "label": "C",
@@ -14528,7 +14528,7 @@
     },
     {
      "label": "D",
-     "text": "Karsinoma Payudara ( Ca. Mammae)"
+     "text": "Karsinoma Payudara"
     },
     {
      "label": "E",
@@ -14628,7 +14628,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "B",
@@ -14863,7 +14863,7 @@
     },
     {
      "label": "E",
-     "text": "Peningkatan kreatinin serum ≥ 1.3 mg / dL (absolut) dalam waktu 48 jam"
+     "text": "Peningkatan kreatinin serum ≥ 1.3 mg / dL dalam waktu 48 jam"
     }
    ],
    "answer": "A",
@@ -15115,7 +15115,7 @@
     },
     {
      "label": "C",
-     "text": "Peningkatan kreatinin serum ≥ 0.3 mg/dl (absolut)"
+     "text": "Peningkatan kreatinin serum ≥ 0.3 mg/dl"
     },
     {
      "label": "D",
@@ -15127,7 +15127,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "AKI adalah gangguan ginjal akut. Kriteria fungsional yang lazim mencakup kreatinin naik sedikitnya 0,3 mg/dL dalam 48 jam, atau sedikitnya 1,5 kali nilai dasar dalam tujuh hari, atau diuresis di bawah 0,5 mL/kg/jam selama sedikitnya enam jam. Kriteria tersebut menggabungkan besar perubahan dan batas waktu; keduanya perlu dibaca bersama.",
+   "explanation": "Jawaban lengkap: Peningkatan kreatinin serum ≥ 0.3 mg/dl (absolut). AKI adalah gangguan ginjal akut. Kriteria fungsional yang lazim mencakup kreatinin naik sedikitnya 0,3 mg/dL dalam 48 jam, atau sedikitnya 1,5 kali nilai dasar dalam tujuh hari, atau diuresis di bawah 0,5 mL/kg/jam selama sedikitnya enam jam. Kriteria tersebut menggabungkan besar perubahan dan batas waktu; keduanya perlu dibaca bersama.",
    "sources": [
     {
      "kind": "html",
@@ -15661,7 +15661,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "A",
@@ -16227,11 +16227,11 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "E",
-   "explanation": "Tahap pengambilan spesimen harus membedakan flora normal dari patogen agar hasil pemeriksaan mewakili tempat penyakit. Pengambilan spesimen radang saluran napas atas dilakukan dengan menentukan lokasi peradangan secara tepat, menggunakan spatula/penekan lidah untuk visualisasi, dan melakukan usap (swab) steril.",
+   "explanation": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Tahap pengambilan spesimen harus membedakan flora normal dari patogen agar hasil pemeriksaan mewakili tempat penyakit. Pengambilan spesimen radang saluran napas atas dilakukan dengan menentukan lokasi peradangan secara tepat, menggunakan spatula/penekan lidah untuk visualisasi, dan melakukan usap (swab) steril.",
    "sources": [
     {
      "kind": "html",
@@ -16565,7 +16565,7 @@
     },
     {
      "label": "E",
-     "text": "Terdiri dari pemeriksaan fisik, kimia, kultur (bila curiga infeksi), hematolog"
+     "text": "Terdiri dari pemeriksaan fisik, kimia, kultur, hematolog"
     }
    ],
    "answer": "C",
@@ -16765,7 +16765,7 @@
     },
     {
      "label": "D",
-     "text": "CerebroVascular Accident (CVA)"
+     "text": "CerebroVascular Accident"
     },
     {
      "label": "E",
@@ -16819,7 +16819,7 @@
     },
     {
      "label": "E",
-     "text": "Dilakukan pemeriksaan ADA (Adenosine Deaminase)"
+     "text": "Dilakukan pemeriksaan ADA"
     }
    ],
    "answer": "E",
@@ -16849,7 +16849,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Terdiri dari pemeriksaan fisik, kimia, kultur (bila curiga infeksi), hematologi"
+     "text": "Terdiri dari pemeriksaan fisik, kimia, kultur, hematologi"
     },
     {
      "label": "B",
@@ -16907,7 +16907,7 @@
     },
     {
      "label": "D",
-     "text": "CerebroVascular Accident (CVA)"
+     "text": "CerebroVascular Accident"
     },
     {
      "label": "E",
@@ -17125,7 +17125,7 @@
     },
     {
      "label": "B",
-     "text": "Uji fiksasi komplemen (complement fixation test)"
+     "text": "Uji fiksasi komplemen"
     },
     {
      "label": "C",
@@ -17175,15 +17175,15 @@
     },
     {
      "label": "B",
-     "text": "Serum pasien + komplemen + indikator (hemolisin) → tidak terjadi lisis, berarti hasil uji antibodi positif"
+     "text": "Serum pasien + komplemen + indikator → tidak terjadi lisis, berarti hasil uji antibodi positif"
     },
     {
      "label": "C",
-     "text": "Serum pasien + indikator (hemolisin) → terjadi lisis, berarti hasil uji antibodi positif"
+     "text": "Serum pasien + indikator → terjadi lisis, berarti hasil uji antibodi positif"
     },
     {
      "label": "D",
-     "text": "Serum pasien + komplemen + indikator (hemolisin) → terjadi lisis, berarti hasil uji antibodi positif"
+     "text": "Serum pasien + komplemen + indikator → terjadi lisis, berarti hasil uji antibodi positif"
     },
     {
      "label": "E",
@@ -17947,11 +17947,11 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "E",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Diagnosis demam tifoid ditegakkan melalui kenaikan titer Widal ≥4 kali lipat pada serum berpasangan (1), biakan darah/urin/feses positif Salmonella typhi (2, 3), atau uji serologi IgM anti-Salmonella positif (4).",
+   "explanation": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Diagnosis demam tifoid ditegakkan melalui kenaikan titer Widal ≥4 kali lipat pada serum berpasangan (1), biakan darah/urin/feses positif Salmonella typhi (2, 3), atau uji serologi IgM anti-Salmonella positif (4).",
    "sources": [
     {
      "kind": "html",
@@ -19118,7 +19118,7 @@
     },
     {
      "label": "D",
-     "text": "Fungsinya adalah mengikat lipopolisakarida (LPS) bakteri sehingga terjadi presipitasi"
+     "text": "Fungsinya adalah mengikat lipopolisakarida bakteri sehingga terjadi presipitasi"
     },
     {
      "label": "E",
@@ -19334,7 +19334,7 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "A",
@@ -19650,7 +19650,7 @@
     },
     {
      "label": "C",
-     "text": "Hemagglutination Inhibition (HI)"
+     "text": "Hemagglutination Inhibition"
     },
     {
      "label": "D",
@@ -19738,7 +19738,7 @@
    "mk": "pk",
    "number": 402,
    "topic": "Pem.serologi Dengue, Malaria, biomolekuler",
-   "stem": "Pemeriksaan utk deteksi malaria idealnya jg dilakukan dalam uji saring infeksi menular lewat transfusi darah\nSEBAB\n(A) Berbagai plasmodium penyebab malaria (P. falciparum, P. vivax, P. ovale, P. malariae) jg dpt menular lewat transfusi darah",
+   "stem": "Pemeriksaan utk deteksi malaria idealnya jg dilakukan dalam uji saring infeksi menular lewat transfusi darah\nSEBAB\nBerbagai plasmodium penyebab malaria (P. falciparum, P. vivax, P. ovale, P. malariae) jg dpt menular lewat transfusi darah",
    "options": [
     {
      "label": "A",
@@ -19796,7 +19796,7 @@
     },
     {
      "label": "C",
-     "text": "Hemagglutination Inhibition (HI)"
+     "text": "Hemagglutination Inhibition"
     },
     {
      "label": "D",
@@ -20066,7 +20066,7 @@
     },
     {
      "label": "D",
-     "text": "Heemagglutination Inhibition (HI)"
+     "text": "Heemagglutination Inhibition"
     },
     {
      "label": "E",
@@ -20616,11 +20616,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Tes Treponema pallidum Immobilization ( TPI )"
+     "text": "Tes Treponema pallidum Immobilization"
     },
     {
      "label": "B",
-     "text": "Tes Fluorescence Treponemal Antibody Absorption ( FTA-ABS )"
+     "text": "Tes Fluorescence Treponemal Antibody Absorption"
     },
     {
      "label": "C",
@@ -20628,11 +20628,11 @@
     },
     {
      "label": "D",
-     "text": "Enzyme – linked Immunosorbant Assay ( ELISA )"
+     "text": "Enzyme – linked Immunosorbant Assay"
     },
     {
      "label": "E",
-     "text": "Tes Treponema pallidum Hemagglutination ( TPHA )"
+     "text": "Tes Treponema pallidum Hemagglutination"
     }
    ],
    "answer": "C",
@@ -20740,11 +20740,11 @@
     },
     {
      "label": "E",
-     "text": "Semua benar (1, 2, 3, dan 4)"
+     "text": "Semua benar"
     }
    ],
    "answer": "E",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Keempat pernyataan tentang COVID-19 benar: dapat memicu keadaan hiperkoagulabel (1), SARS-CoV-2 adalah virus +ssRNA (2) golongan betacoronavirus ordo Nidovirales (3), dan antibodi rapid test dapat bereaksi silang dengan SARS-CoV (4).",
+   "explanation": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Keempat pernyataan tentang COVID-19 benar: dapat memicu keadaan hiperkoagulabel (1), SARS-CoV-2 adalah virus +ssRNA (2) golongan betacoronavirus ordo Nidovirales (3), dan antibodi rapid test dapat bereaksi silang dengan SARS-CoV (4).",
    "sources": [
     {
      "kind": "html",
@@ -20770,7 +20770,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Media transport virut (VTM) boleh disuhu 30’C"
+     "text": "Media transport virut boleh disuhu 30’C"
     },
     {
      "label": "B",
@@ -20778,7 +20778,7 @@
     },
     {
      "label": "C",
-     "text": "Media transport virus (VTM) yang berisi swab nasofaring pasien disimpan di freezer suhu -70’C"
+     "text": "Media transport virus yang berisi swab nasofaring pasien disimpan di freezer suhu -70’C"
     },
     {
      "label": "D",
@@ -20786,7 +20786,7 @@
     },
     {
      "label": "E",
-     "text": "Media transport virus (VTM) dapat dimasukkan dalam plastik klip saja"
+     "text": "Media transport virus dapat dimasukkan dalam plastik klip saja"
     }
    ],
    "answer": "D",
@@ -20928,7 +20928,7 @@
     },
     {
      "label": "B",
-     "text": "Media transport virus (VTM)"
+     "text": "Media transport virus"
     },
     {
      "label": "C",
@@ -20940,7 +20940,7 @@
     },
     {
      "label": "E",
-     "text": "Flocked swab dari bahan dacron, dan media transport virus (VTM)"
+     "text": "Flocked swab dari bahan dacron, dan media transport virus"
     }
    ],
    "answer": "E",
@@ -21438,7 +21438,7 @@
     },
     {
      "label": "C",
-     "text": "Pada mikroskop tampak sel schistocyte (fragmentosit)"
+     "text": "Pada mikroskop tampak sel schistocyte"
     },
     {
      "label": "D",
@@ -21450,7 +21450,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Hemolisis adalah penghancuran eritrosit sebelum umur normalnya. LDH dan bilirubin indirek biasanya meningkat, sedangkan haptoglobin dapat menurun terutama pada hemolisis intravaskular. Sferosit dapat muncul pada hemolisis tertentu dan skistosit menunjukkan fragmentasi mekanis; morfologi bergantung penyebab, sehingga tidak semua temuan selalu ada bersamaan.",
+   "explanation": "Jawaban lengkap: Pada mikroskop tampak sel schistocyte (fragmentosit). Hemolisis adalah penghancuran eritrosit sebelum umur normalnya. LDH dan bilirubin indirek biasanya meningkat, sedangkan haptoglobin dapat menurun terutama pada hemolisis intravaskular. Sferosit dapat muncul pada hemolisis tertentu dan skistosit menunjukkan fragmentasi mekanis; morfologi bergantung penyebab, sehingga tidak semua temuan selalu ada bersamaan.",
    "sources": [
     {
      "kind": "pdf",
@@ -22576,7 +22576,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Penurunan eGFR (gangguan fungsi ginjal)"
+     "text": "Penurunan eGFR"
     },
     {
      "label": "B",
@@ -23168,11 +23168,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Volume pipet tidak tepat 20 cm (20 cmm)"
+     "text": "Volume pipet tidak tepat 20 cm"
     },
     {
      "label": "B",
-     "text": "Membiarkan larutan hematin asam terlalu lama (> 15 menit)"
+     "text": "Membiarkan larutan hematin asam terlalu lama"
     },
     {
      "label": "C",
@@ -24248,7 +24248,7 @@
     },
     {
      "label": "D",
-     "text": "Mengambil spesimen darah yang berasal dari tusuk kulit (darah kapiler)"
+     "text": "Mengambil spesimen darah yang berasal dari tusuk kulit"
     },
     {
      "label": "E",
@@ -24462,7 +24462,7 @@
     },
     {
      "label": "D",
-     "text": "merupakan proses duplikasi materi kromosom (dna) dan peristiwa mitosis tanpa pembelahan membran sitoplasma, lanjut menjadi sel anak yang identik"
+     "text": "merupakan proses duplikasi materi kromosom dan peristiwa mitosis tanpa pembelahan membran sitoplasma, lanjut menjadi sel anak yang identik"
     },
     {
      "label": "E",
@@ -24702,7 +24702,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Anemia dan posisi tabung tidak vertikal (miring)"
+     "text": "Anemia dan posisi tabung tidak vertikal"
     },
     {
      "label": "B",
@@ -24916,7 +24916,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Menggunakan spektrofotometri (sianmethemoglobin/SLS-Hb)"
+     "text": "Menggunakan spektrofotometri"
     },
     {
      "label": "B",
@@ -24936,7 +24936,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hematology analyzer mengukur hemoglobin secara fotometrik setelah eritrosit dilisiskan dan hemoglobin diubah menjadi bentuk yang stabil, misalnya SLS-Hb. Prinsip ini berbeda dari impedansi untuk penghitungan atau ukuran sel. Karena itu pengukuran hemoglobin bukan sekadar menghitung eritrosit yang masih utuh.",
+   "explanation": "Jawaban lengkap: Menggunakan spektrofotometri (sianmethemoglobin/SLS-Hb). Hematology analyzer mengukur hemoglobin secara fotometrik setelah eritrosit dilisiskan dan hemoglobin diubah menjadi bentuk yang stabil, misalnya SLS-Hb. Prinsip ini berbeda dari impedansi untuk penghitungan atau ukuran sel. Karena itu pengukuran hemoglobin bukan sekadar menghitung eritrosit yang masih utuh.",
    "sources": [
     {
      "kind": "pdf",
@@ -25000,7 +25000,7 @@
    "options": [
     {
      "label": "A",
-     "text": "P-LCR (Platelet Large Cell Ratio)"
+     "text": "P-LCR"
     },
     {
      "label": "B",
@@ -25008,7 +25008,7 @@
     },
     {
      "label": "C",
-     "text": "MCV (Mean Cell Volume)"
+     "text": "MCV"
     },
     {
      "label": "D",
@@ -25020,7 +25020,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "MCV atau mean corpuscular volume menunjukkan ukuran rata-rata eritrosit dalam femtoliter. Nilainya membantu membedakan anemia mikrositik, normositik, dan makrositik. RDW menunjukkan variasi ukuran antareritrosit, sedangkan MCH dan MCHC berkaitan dengan hemoglobin; ketiganya tidak dapat dipertukarkan dengan ukuran rata-rata sel.",
+   "explanation": "Jawaban lengkap: MCV (Mean Cell Volume). MCV atau mean corpuscular volume menunjukkan ukuran rata-rata eritrosit dalam femtoliter. Nilainya membantu membedakan anemia mikrositik, normositik, dan makrositik. RDW menunjukkan variasi ukuran antareritrosit, sedangkan MCH dan MCHC berkaitan dengan hemoglobin; ketiganya tidak dapat dipertukarkan dengan ukuran rata-rata sel.",
    "sources": [
     {
      "kind": "pdf",
@@ -25532,7 +25532,7 @@
     },
     {
      "label": "E",
-     "text": "Tes retraksi bekuan (clot retraction) negatif dengan kelainan agregasi trombosit"
+     "text": "Tes retraksi bekuan negatif dengan kelainan agregasi trombosit"
     }
    ],
    "answer": null,
@@ -25562,7 +25562,7 @@
     },
     {
      "label": "B",
-     "text": "Tes retraksi (clot retraction) positif"
+     "text": "Tes retraksi positif"
     },
     {
      "label": "C",
@@ -25956,7 +25956,7 @@
     },
     {
      "label": "B",
-     "text": "GPIbα — Von Willebrand Factor (VWF)"
+     "text": "GPIbα — Von Willebrand Factor"
     },
     {
      "label": "C",
@@ -25972,7 +25972,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pada aliran darah dengan shear tinggi, ikatan faktor von Willebrand dengan reseptor GPIb alfa dalam kompleks GPIb-IX-V membantu menangkap trombosit ke lokasi cedera. Agregasi berikutnya melibatkan integrin alfa-IIb-beta-3 dan fibrinogen. Jadi adhesi awal dan agregasi merupakan tahap yang berbeda.",
+   "explanation": "Jawaban lengkap: GPIbα — Von Willebrand Factor (VWF). Pada aliran darah dengan shear tinggi, ikatan faktor von Willebrand dengan reseptor GPIb alfa dalam kompleks GPIb-IX-V membantu menangkap trombosit ke lokasi cedera. Agregasi berikutnya melibatkan integrin alfa-IIb-beta-3 dan fibrinogen. Jadi adhesi awal dan agregasi merupakan tahap yang berbeda.",
    "sources": [
     {
      "kind": "pdf",
@@ -26644,7 +26644,7 @@
     },
     {
      "label": "E",
-     "text": "Membedakan golongan darah O dengan Oh (Bombay)"
+     "text": "Membedakan golongan darah O dengan Oh"
     }
    ],
    "answer": "A",
@@ -26682,7 +26682,7 @@
     },
     {
      "label": "D",
-     "text": "Eritrosit donor golongan darah Oh (Bombay)"
+     "text": "Eritrosit donor golongan darah Oh"
     },
     {
      "label": "E",
@@ -26964,7 +26964,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Transfusion-Related Acute Lung Injury (TRALI)"
+     "text": "Transfusion-Related Acute Lung Injury"
     },
     {
      "label": "B",
@@ -26972,7 +26972,7 @@
     },
     {
      "label": "C",
-     "text": "Post-transfusion purpura (PTP)"
+     "text": "Post-transfusion purpura"
     },
     {
      "label": "D",
@@ -26980,7 +26980,7 @@
     },
     {
      "label": "E",
-     "text": "Transfusion-associated Graft-versus-Host Disease (TA-GvHD)"
+     "text": "Transfusion-associated Graft-versus-Host Disease"
     }
    ],
    "answer": "A",
@@ -27090,11 +27090,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Indirect Antiglobulin Test (IAT) / skrining antibodi"
+     "text": "Indirect Antiglobulin Test / skrining antibodi"
     },
     {
      "label": "B",
-     "text": "Direct Antiglobulin Test (DAT)"
+     "text": "Direct Antiglobulin Test"
     },
     {
      "label": "C",
@@ -27636,7 +27636,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Pemeriksaan serologi (Anti HIV)"
+     "text": "Pemeriksaan serologi"
     },
     {
      "label": "B",
@@ -27682,7 +27682,7 @@
     },
     {
      "label": "B",
-     "text": "Pemeriksaan serologi (Anti-HIV)"
+     "text": "Pemeriksaan serologi"
     },
     {
      "label": "C",
@@ -27854,7 +27854,7 @@
     },
     {
      "label": "C",
-     "text": "Gangguan produksi antibodi (hipogamaglobulinemia)"
+     "text": "Gangguan produksi antibodi"
     },
     {
      "label": "D",
@@ -28152,7 +28152,7 @@
     },
     {
      "label": "D",
-     "text": "Merupakan virus RNA defektif (tidak lengkap)"
+     "text": "Merupakan virus RNA defektif"
     },
     {
      "label": "E",
@@ -28198,7 +28198,7 @@
     },
     {
      "label": "E",
-     "text": "Alpha-fetoprotein (AFP)"
+     "text": "Alpha-fetoprotein"
     }
    ],
    "answer": "A",
@@ -28518,7 +28518,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Ikterus obstruktif (kolestasis)"
+     "text": "Ikterus obstruktif"
     },
     {
      "label": "B",
@@ -28648,7 +28648,7 @@
     },
     {
      "label": "B",
-     "text": "PPT (plasma prothrombin time)"
+     "text": "PPT"
     },
     {
      "label": "C",
@@ -29332,7 +29332,7 @@
     },
     {
      "label": "B",
-     "text": "Asam nikotinat (Niasin)"
+     "text": "Asam nikotinat"
     },
     {
      "label": "C",
@@ -29752,11 +29752,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Sistemik Lupus Eritematosus (SLE)"
+     "text": "Sistemik Lupus Eritematosus"
     },
     {
      "label": "B",
-     "text": "Hemolytic disease of the fetus and newborn (HDFN)"
+     "text": "Hemolytic disease of the fetus and newborn"
     },
     {
      "label": "C",
@@ -29836,7 +29836,7 @@
    "options": [
     {
      "label": "A",
-     "text": "HDFN (hemolytic disease fetus and newborn)"
+     "text": "HDFN"
     },
     {
      "label": "B",
@@ -29856,7 +29856,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hipersensitivitas tipe II terjadi ketika antibodi mengenali antigen pada permukaan sel atau jaringan dan memicu kerusakan atau perubahan fungsi. Penyakit hemolitik janin dan bayi baru lahir merupakan contoh, ketika antibodi ibu menyerang eritrosit janin. Ini berbeda dari kompleks imun sirkulasi pada tipe III.",
+   "explanation": "Jawaban lengkap: HDFN (hemolytic disease fetus and newborn). Hipersensitivitas tipe II terjadi ketika antibodi mengenali antigen pada permukaan sel atau jaringan dan memicu kerusakan atau perubahan fungsi. Penyakit hemolitik janin dan bayi baru lahir merupakan contoh, ketika antibodi ibu menyerang eritrosit janin. Ini berbeda dari kompleks imun sirkulasi pada tipe III.",
    "sources": [
     {
      "kind": "pdf",
@@ -30104,11 +30104,11 @@
     },
     {
      "label": "E",
-     "text": "Defisiensi imun (bukan reaksi hipersensitivitas)"
+     "text": "Defisiensi imun"
     }
    ],
    "answer": "E",
-   "explanation": "Infeksi HIV terutama menyebabkan gangguan sistem imun melalui penurunan atau disfungsi limfosit T CD4. Dalam klasifikasi dasar, hal ini termasuk imunodefisiensi didapat, bukan satu jenis reaksi hipersensitivitas Gell-Coombs. Komplikasi imun tertentu dapat menyertai, tetapi tidak mengubah kategori utama penyakit tersebut.",
+   "explanation": "Jawaban lengkap: Defisiensi imun (bukan reaksi hipersensitivitas). Infeksi HIV terutama menyebabkan gangguan sistem imun melalui penurunan atau disfungsi limfosit T CD4. Dalam klasifikasi dasar, hal ini termasuk imunodefisiensi didapat, bukan satu jenis reaksi hipersensitivitas Gell-Coombs. Komplikasi imun tertentu dapat menyertai, tetapi tidak mengubah kategori utama penyakit tersebut.",
    "sources": [
     {
      "kind": "pdf",
@@ -30188,7 +30188,7 @@
     },
     {
      "label": "E",
-     "text": "Alkaline phosphatase (ALP)"
+     "text": "Alkaline phosphatase"
     }
    ],
    "answer": "D",
@@ -30570,7 +30570,7 @@
     },
     {
      "label": "C",
-     "text": "Alpha-fetoprotein (AFP)"
+     "text": "Alpha-fetoprotein"
     },
     {
      "label": "D",
@@ -32928,7 +32928,7 @@
     },
     {
      "label": "C",
-     "text": "Peningkatan kreatinin serum ≥ 0.3 mg/dl (absolut)"
+     "text": "Peningkatan kreatinin serum ≥ 0.3 mg/dl"
     },
     {
      "label": "D",
@@ -32940,7 +32940,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "AKI adalah gangguan ginjal akut. Kriteria fungsional yang lazim mencakup kreatinin naik sedikitnya 0,3 mg/dL dalam 48 jam, atau sedikitnya 1,5 kali nilai dasar dalam tujuh hari, atau diuresis di bawah 0,5 mL/kg/jam selama sedikitnya enam jam. Kriteria tersebut menggabungkan besar perubahan dan batas waktu; keduanya perlu dibaca bersama.",
+   "explanation": "Jawaban lengkap: Peningkatan kreatinin serum ≥ 0.3 mg/dl (absolut). AKI adalah gangguan ginjal akut. Kriteria fungsional yang lazim mencakup kreatinin naik sedikitnya 0,3 mg/dL dalam 48 jam, atau sedikitnya 1,5 kali nilai dasar dalam tujuh hari, atau diuresis di bawah 0,5 mL/kg/jam selama sedikitnya enam jam. Kriteria tersebut menggabungkan besar perubahan dan batas waktu; keduanya perlu dibaca bersama.",
    "sources": [
     {
      "kind": "pdf",
@@ -33155,7 +33155,7 @@
     },
     {
      "label": "D",
-     "text": "Peningkatan kreatinin serum >3 mg/dl (absolut)"
+     "text": "Peningkatan kreatinin serum >3 mg/dl"
     },
     {
      "label": "E",
@@ -34331,7 +34331,7 @@
     },
     {
      "label": "D",
-     "text": "Darah (hematuria) saja"
+     "text": "Darah saja"
     },
     {
      "label": "E",
@@ -34403,7 +34403,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Lebih terkonsentrasi (pekat)"
+     "text": "Lebih terkonsentrasi"
     },
     {
      "label": "B",
@@ -34415,7 +34415,7 @@
     },
     {
      "label": "D",
-     "text": "Memiliki pH alkali (basa)"
+     "text": "Memiliki pH alkali"
     },
     {
      "label": "E",
@@ -34423,7 +34423,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Urin pertama pagi hari biasanya lebih pekat setelah periode tanpa minum dan berguna untuk pemeriksaan sedimen atau protein tertentu. Sampel tetap harus dikumpulkan bersih dan diperiksa segera. pH alkali bukan keunggulan khas urin pagi; penyimpanan terlalu lama dapat mengubah pH dan merusak unsur sedimen.",
+   "explanation": "Jawaban lengkap: Memiliki pH alkali (basa). Urin pertama pagi hari biasanya lebih pekat setelah periode tanpa minum dan berguna untuk pemeriksaan sedimen atau protein tertentu. Sampel tetap harus dikumpulkan bersih dan diperiksa segera. pH alkali bukan keunggulan khas urin pagi; penyimpanan terlalu lama dapat mengubah pH dan merusak unsur sedimen.",
    "sources": [
     {
      "kind": "pdf",
@@ -34663,11 +34663,11 @@
     },
     {
      "label": "C",
-     "text": "Sel darah merah (RBC)"
+     "text": "Sel darah merah"
     },
     {
      "label": "D",
-     "text": "Torak (cast)"
+     "text": "Torak"
     },
     {
      "label": "E",
@@ -34877,7 +34877,7 @@
     },
     {
      "label": "D",
-     "text": "Karsinoma Payudara (Ca. Mammae)"
+     "text": "Karsinoma Payudara"
     },
     {
      "label": "E",
@@ -34927,7 +34927,7 @@
     },
     {
      "label": "E",
-     "text": "Karsinoma paru jenis Small Cell Lung Ca (SCLC)"
+     "text": "Karsinoma paru jenis Small Cell Lung Ca"
     }
    ],
    "answer": "A",
@@ -35049,7 +35049,7 @@
     },
     {
      "label": "D",
-     "text": "Total PSA dengan hasil 4-10 ng/ml ditemui pada pasien dengan benign prostate hypertrophy (BPH)"
+     "text": "Total PSA dengan hasil 4-10 ng/ml ditemui pada pasien dengan benign prostate hypertrophy"
     },
     {
      "label": "E",
@@ -35057,7 +35057,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "PSA dapat meningkat pada kanker prostat maupun kondisi jinak seperti pembesaran prostat. Kadar empat sampai sepuluh ng/mL merupakan rentang yang tumpang tindih, sehingga tidak memastikan keganasan. PSA density membandingkan PSA dengan volume prostat; rasio free PSA dan perubahan serial merupakan informasi tambahan, bukan penentu stadium tunggal.",
+   "explanation": "Jawaban lengkap: Total PSA dengan hasil 4-10 ng/ml ditemui pada pasien dengan benign prostate hypertrophy (BPH). PSA dapat meningkat pada kanker prostat maupun kondisi jinak seperti pembesaran prostat. Kadar empat sampai sepuluh ng/mL merupakan rentang yang tumpang tindih, sehingga tidak memastikan keganasan. PSA density membandingkan PSA dengan volume prostat; rasio free PSA dan perubahan serial merupakan informasi tambahan, bukan penentu stadium tunggal.",
    "sources": [
     {
      "kind": "pdf",
@@ -35095,7 +35095,7 @@
     },
     {
      "label": "E",
-     "text": "Karsinoma paru jenis Small Cell Lung Carcinoma (SCLC)"
+     "text": "Karsinoma paru jenis Small Cell Lung Carcinoma"
     }
    ],
    "answer": "C",
@@ -35129,7 +35129,7 @@
     },
     {
      "label": "C",
-     "text": "CEA tidak dapat meningkat pada karsinoma payudara (Ca. mammae)"
+     "text": "CEA tidak dapat meningkat pada karsinoma payudara"
     },
     {
      "label": "D",
@@ -35167,11 +35167,11 @@
     },
     {
      "label": "B",
-     "text": "Alkaline phosphatase (ALP)"
+     "text": "Alkaline phosphatase"
     },
     {
      "label": "C",
-     "text": "Alpha-fetoprotein (AFP)"
+     "text": "Alpha-fetoprotein"
     },
     {
      "label": "D",
@@ -35221,7 +35221,7 @@
     },
     {
      "label": "E",
-     "text": "Karsinoma paru jenis Small Cell Lung Ca (SCLC)"
+     "text": "Karsinoma paru jenis Small Cell Lung Ca"
     }
    ],
    "answer": "A",
@@ -35247,7 +35247,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Pada kadar 4–10 ng/mL (mikrogram/L) dapat ditemukan pada keadaan Benign Prostatic Hyperplasia (BPH)"
+     "text": "Pada kadar 4–10 ng/mL dapat ditemukan pada keadaan Benign Prostatic Hyperplasia"
     },
     {
      "label": "B",
@@ -35263,11 +35263,11 @@
     },
     {
      "label": "E",
-     "text": "Sebagian besar PSA di sirkulasi berada dalam bentuk bebas (free PSA)"
+     "text": "Sebagian besar PSA di sirkulasi berada dalam bentuk bebas"
     }
    ],
    "answer": "A",
-   "explanation": "PSA dapat meningkat pada kanker prostat maupun kondisi jinak seperti pembesaran prostat. Kadar empat sampai sepuluh ng/mL merupakan rentang yang tumpang tindih, sehingga tidak memastikan keganasan. PSA density membandingkan PSA dengan volume prostat; rasio free PSA dan perubahan serial merupakan informasi tambahan, bukan penentu stadium tunggal.",
+   "explanation": "Jawaban lengkap: Pada kadar 4–10 ng/mL (mikrogram/L) dapat ditemukan pada keadaan Benign Prostatic Hyperplasia (BPH). PSA dapat meningkat pada kanker prostat maupun kondisi jinak seperti pembesaran prostat. Kadar empat sampai sepuluh ng/mL merupakan rentang yang tumpang tindih, sehingga tidak memastikan keganasan. PSA density membandingkan PSA dengan volume prostat; rasio free PSA dan perubahan serial merupakan informasi tambahan, bukan penentu stadium tunggal.",
    "sources": [
     {
      "kind": "pdf",
@@ -35385,7 +35385,7 @@
     },
     {
      "label": "D",
-     "text": "Karsinoma Payudara (Ca. Mammae)"
+     "text": "Karsinoma Payudara"
     },
     {
      "label": "E",
@@ -35473,7 +35473,7 @@
     },
     {
      "label": "E",
-     "text": "Karsinoma paru jenis Small Cell Lung Carcinoma (SCLC)"
+     "text": "Karsinoma paru jenis Small Cell Lung Carcinoma"
     }
    ],
    "answer": "A",
@@ -35595,7 +35595,7 @@
     },
     {
      "label": "D",
-     "text": "Anti-tissue transglutaminase (tTG) IgA"
+     "text": "Anti-tissue transglutaminase IgA"
     },
     {
      "label": "E",
@@ -35603,7 +35603,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penyakit celiac merupakan respons imun terhadap gluten pada individu rentan yang dapat merusak mukosa usus halus. Anti-tissue transglutaminase IgA membantu pemeriksaan serologi, dengan mempertimbangkan kadar IgA total dan konsumsi gluten. Fecal elastase lebih berkaitan dengan fungsi pankreas, sedangkan urea breath test menilai infeksi H. pylori.",
+   "explanation": "Jawaban lengkap: Anti-tissue transglutaminase (tTG) IgA. Penyakit celiac merupakan respons imun terhadap gluten pada individu rentan yang dapat merusak mukosa usus halus. Anti-tissue transglutaminase IgA membantu pemeriksaan serologi, dengan mempertimbangkan kadar IgA total dan konsumsi gluten. Fecal elastase lebih berkaitan dengan fungsi pankreas, sedangkan urea breath test menilai infeksi H. pylori.",
    "sources": [
     {
      "kind": "pdf",
@@ -35713,7 +35713,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Terdiri dari pemeriksaan fisik, kimia, kultur (bila curiga infeksi), hematologi"
+     "text": "Terdiri dari pemeriksaan fisik, kimia, kultur, hematologi"
     },
     {
      "label": "B",
@@ -35755,7 +35755,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Digunakan untuk mendeteksi peningkatan protein (globulin/albumin) dalam CSS"
+     "text": "Digunakan untuk mendeteksi peningkatan protein dalam CSS"
     },
     {
      "label": "B",
@@ -35897,7 +35897,7 @@
     },
     {
      "label": "E",
-     "text": "Dilakukan pemeriksaan ADA (Adenosine Deaminase)"
+     "text": "Dilakukan pemeriksaan ADA"
     }
    ],
    "answer": "E",
@@ -36355,7 +36355,7 @@
     },
     {
      "label": "C",
-     "text": "Terjadi akibat kelebihan antibodi (antibody excess)"
+     "text": "Terjadi akibat kelebihan antibodi"
     },
     {
      "label": "D",
@@ -36363,7 +36363,7 @@
     },
     {
      "label": "E",
-     "text": "Sering dijumpai pada pemeriksaan serologi sifilis sekunder (RPR/VDRL)"
+     "text": "Sering dijumpai pada pemeriksaan serologi sifilis sekunder"
     }
    ],
    "answer": "A",
@@ -37914,7 +37914,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Penjamah makanan (food handler) atau tenaga kesehatan tertentu"
+     "text": "Penjamah makanan atau tenaga kesehatan tertentu"
     },
     {
      "label": "B",
@@ -37934,7 +37934,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penjamah makanan dapat menjadi sasaran evaluasi karier Salmonella dalam program kesehatan masyarakat yang sesuai. Pemilihan spesimen dan kewajiban skrining mengikuti kebijakan setempat; kultur feses serial dapat digunakan. Penyebutan kelompok sasaran tidak berarti semua tenaga kesehatan atau semua calon pengantin memerlukan swab dubur rutin.",
+   "explanation": "Jawaban lengkap: Penjamah makanan (food handler) atau tenaga kesehatan tertentu. Penjamah makanan dapat menjadi sasaran evaluasi karier Salmonella dalam program kesehatan masyarakat yang sesuai. Pemilihan spesimen dan kewajiban skrining mengikuti kebijakan setempat; kultur feses serial dapat digunakan. Penyebutan kelompok sasaran tidak berarti semua tenaga kesehatan atau semua calon pengantin memerlukan swab dubur rutin.",
    "sources": [
     {
      "kind": "pdf",
@@ -38270,11 +38270,11 @@
     },
     {
      "label": "B",
-     "text": "CCP (cyclic Citrulinated Protein)"
+     "text": "CCP"
     },
     {
      "label": "C",
-     "text": "MCV (Mutated Citrulinated Vimentin)"
+     "text": "MCV"
     },
     {
      "label": "D",
@@ -38718,7 +38718,7 @@
     },
     {
      "label": "B",
-     "text": "Mikroskop lapang gelap (darkfield microscopy)"
+     "text": "Mikroskop lapang gelap"
     },
     {
      "label": "C",
@@ -38726,7 +38726,7 @@
     },
     {
      "label": "D",
-     "text": "Mikroskop terbalik (inverted microscope)"
+     "text": "Mikroskop terbalik"
     },
     {
      "label": "E",
@@ -38734,7 +38734,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Treponema pallidum yang tipis sulit terlihat pada mikroskop cahaya rutin. Mikroskop lapang gelap dapat memperlihatkan spiroketa dari lesi yang sesuai sebagai pemeriksaan langsung. Ini berbeda dari RPR atau tes treponemal yang mendeteksi respons antibodi, dan hasilnya dipengaruhi mutu spesimen serta pengalaman pemeriksa.",
+   "explanation": "Jawaban lengkap: Mikroskop lapang gelap (darkfield microscopy). Treponema pallidum yang tipis sulit terlihat pada mikroskop cahaya rutin. Mikroskop lapang gelap dapat memperlihatkan spiroketa dari lesi yang sesuai sebagai pemeriksaan langsung. Ini berbeda dari RPR atau tes treponemal yang mendeteksi respons antibodi, dan hasilnya dipengaruhi mutu spesimen serta pengalaman pemeriksa.",
    "sources": [
     {
      "kind": "pdf",
@@ -38807,7 +38807,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Rapid Plasma Reagin (RPR)"
+     "text": "Rapid Plasma Reagin"
     },
     {
      "label": "B",
@@ -38988,7 +38988,7 @@
     },
     {
      "label": "B",
-     "text": "Mikroskop lapang gelap (darkfield microscopy)"
+     "text": "Mikroskop lapang gelap"
     },
     {
      "label": "C",
@@ -38996,7 +38996,7 @@
     },
     {
      "label": "D",
-     "text": "Mikroskop terbalik (inverted microscope)"
+     "text": "Mikroskop terbalik"
     },
     {
      "label": "E",
@@ -39004,7 +39004,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Treponema pallidum yang tipis sulit terlihat pada mikroskop cahaya rutin. Mikroskop lapang gelap dapat memperlihatkan spiroketa dari lesi yang sesuai sebagai pemeriksaan langsung. Ini berbeda dari RPR atau tes treponemal yang mendeteksi respons antibodi, dan hasilnya dipengaruhi mutu spesimen serta pengalaman pemeriksa.",
+   "explanation": "Jawaban lengkap: Mikroskop lapang gelap (darkfield microscopy). Treponema pallidum yang tipis sulit terlihat pada mikroskop cahaya rutin. Mikroskop lapang gelap dapat memperlihatkan spiroketa dari lesi yang sesuai sebagai pemeriksaan langsung. Ini berbeda dari RPR atau tes treponemal yang mendeteksi respons antibodi, dan hasilnya dipengaruhi mutu spesimen serta pengalaman pemeriksa.",
    "sources": [
     {
      "kind": "pdf",
@@ -39030,7 +39030,7 @@
     },
     {
      "label": "B",
-     "text": "Reagin (antibodi non-treponemal terhadap kardiolipin)"
+     "text": "Reagin"
     },
     {
      "label": "C",
@@ -39046,7 +39046,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Algoritme reverse sifilis diawali tes treponemal otomatis seperti EIA atau CIA, kemudian dilanjutkan tes nontreponemal kuantitatif dan pemeriksaan tambahan bila tidak sesuai. RPR atau VDRL mengukur antibodi reagin terhadap antigen lipid, membantu pemantauan terapi, dan bukan deteksi langsung antibodi spesifik terhadap kuman.",
+   "explanation": "Jawaban lengkap: Reagin (antibodi non-treponemal terhadap kardiolipin). Algoritme reverse sifilis diawali tes treponemal otomatis seperti EIA atau CIA, kemudian dilanjutkan tes nontreponemal kuantitatif dan pemeriksaan tambahan bila tidak sesuai. RPR atau VDRL mengukur antibodi reagin terhadap antigen lipid, membantu pemantauan terapi, dan bukan deteksi langsung antibodi spesifik terhadap kuman.",
    "sources": [
     {
      "kind": "pdf",
@@ -39198,7 +39198,7 @@
     },
     {
      "label": "B",
-     "text": "Media transport virus (VTM)"
+     "text": "Media transport virus"
     },
     {
      "label": "C",
@@ -39210,7 +39210,7 @@
     },
     {
      "label": "E",
-     "text": "Flocked swab dari bahan dacron, dan media transport virus (VTM)"
+     "text": "Flocked swab dari bahan dacron, dan media transport virus"
     }
    ],
    "answer": "E",

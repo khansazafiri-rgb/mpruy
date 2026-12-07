@@ -41,11 +41,11 @@
    "subtopik": "imunopatogenesis-sts",
    "stem": "Untuk deteksi infeksi Treponema pallidum, dapat dipakai metode berikut, kecuali",
    "opsi": {
-    "A": "Tes Treponema pallidum Immobilization ( TPI )",
-    "B": "Tes Fluorescence Treponemal Antibody Absorption ( FTA-ABS )",
+    "A": "Tes Treponema pallidum Immobilization",
+    "B": "Tes Fluorescence Treponemal Antibody Absorption",
     "C": "Biakan darah",
-    "D": "Enzyme – linked Immunosorbant Assay ( ELISA )",
-    "E": "Tes Treponema pallidum Hemagglutination ( TPHA )"
+    "D": "Enzyme – linked Immunosorbant Assay",
+    "E": "Tes Treponema pallidum Hemagglutination"
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",

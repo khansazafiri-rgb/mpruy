@@ -15,13 +15,13 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
    "pembahasan": {
-    "benar": "Diagnosis demam tifoid ditegakkan melalui kenaikan titer Widal ≥4 kali lipat pada serum berpasangan (1), biakan darah/urin/feses positif Salmonella typhi (2, 3), atau uji serologi IgM anti-Salmonella positif (4).",
+    "benar": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Diagnosis demam tifoid ditegakkan melalui kenaikan titer Widal ≥4 kali lipat pada serum berpasangan (1), biakan darah/urin/feses positif Salmonella typhi (2, 3), atau uji serologi IgM anti-Salmonella positif (4).",
     "opsi": {}
    },
    "tautanBagian": "tb-tifoid#tifoid-widal",

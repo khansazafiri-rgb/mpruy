@@ -15,7 +15,7 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
@@ -44,7 +44,7 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",
@@ -134,13 +134,13 @@
     "B": "Reseptor FvWB",
     "C": "Reseptor Thrombin",
     "D": "Reseptor fibrinogen",
-    "E": "Sintesis TxA2 (PGG2)"
+    "E": "Sintesis TxA2"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
    "pembahasan": {
-    "benar": "Asam asetilsalisilat (aspirin) mengasetilasi enzim siklooksigenase-1 (COX-1) trombosit secara ireversibel sehingga menghambat sintesis tromboksan A2 (TxA2).",
+    "benar": "Jawaban lengkap: Sintesis TxA2 (PGG2). Asam asetilsalisilat (aspirin) mengasetilasi enzim siklooksigenase-1 (COX-1) trombosit secara ireversibel sehingga menghambat sintesis tromboksan A2 (TxA2).",
     "opsi": {}
    },
    "tautanBagian": "koagulasi-fibrinolisis#trombosis-dvt-antikoagulan-inr",
@@ -250,7 +250,7 @@
    "stem": "Yang membuat kadar LED tinggi palsu?",
    "opsi": {
     "A": "Pasang tourniquet terlalu lama",
-    "B": "Tabung tidak diletakkan secara vertikal (miring)",
+    "B": "Tabung tidak diletakkan secara vertikal",
     "C": "Antikoagulan berlebih",
     "D": "Penyimpanan darah terlalu lama",
     "E": "Semua benar"

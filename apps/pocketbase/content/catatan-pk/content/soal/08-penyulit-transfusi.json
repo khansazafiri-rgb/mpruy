@@ -249,7 +249,7 @@
    "stem": "Di bawah ini yang termasuk reaksi transfusi karena prosesi imunologi",
    "opsi": {
     "A": "Circulatory overload",
-    "B": "Transfusion related acute lung injury (TRALI)",
+    "B": "Transfusion related acute lung injury",
     "C": "Hemosiderosis",
     "D": "Sepsis",
     "E": "Physical/chemical hemolysis"
@@ -281,16 +281,16 @@
    "stem": "Terjadinya febris setelah transfusi, disebabkan karena",
    "opsi": {
     "A": "Antibodi resipien bereaksi dengan protein plasma donor",
-    "B": "HLA (human leukocyte antigen) donor bereaksi dengan antibodi resipien",
+    "B": "HLA donor bereaksi dengan antibodi resipien",
     "C": "Antibodi donor bereaksi dengan granulosit resipien",
-    "D": "Antibodi terhadap imunoglobulin (Ig) A",
-    "E": "HPA (human platelet antigen)donor bereaksi dengan antibodi resipien"
+    "D": "Antibodi terhadap imunoglobulin A",
+    "E": "HPAdonor bereaksi dengan antibodi resipien"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
    "pembahasan": {
-    "benar": "Demam pascatransfusi (FNHTR) terutama timbul akibat reaksi antara antibodi resipien melawan antigen leukosit (HLA) donor serta pelepasan sitokin pirogenik.",
+    "benar": "Jawaban lengkap: HLA (human leukocyte antigen) donor bereaksi dengan antibodi resipien. Demam pascatransfusi (FNHTR) terutama timbul akibat reaksi antara antibodi resipien melawan antigen leukosit (HLA) donor serta pelepasan sitokin pirogenik.",
     "opsi": {}
    },
    "tautanBagian": "penyulit-transfusi#fnhtr-alergi-anafilaksis-trali",

@@ -76,7 +76,7 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
@@ -166,7 +166,7 @@
     "B": "Hepatitis B",
     "C": "Hepatitis D",
     "D": "Sirosis Hati",
-    "E": "Non Alcoholic Fatty Liver Disease (NAFLD)"
+    "E": "Non Alcoholic Fatty Liver Disease"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",
@@ -372,11 +372,11 @@
    "subtopik": "pengantar-hepatitis-hav",
    "stem": "Pemeriksaan antibodi untuk mendiagnosis autoimmun hepatitis berikut di bawah ini, KECUALI:",
    "opsi": {
-    "A": "Soluble liver atau liver-pancreas antigens (SLA/LP) antibody",
+    "A": "Soluble liver atau liver-pancreas antigens antibody",
     "B": "Anti dsDNA",
-    "C": "Anti smooth muscle antibody (SMA)",
-    "D": "Anti liver kidney microsomal antibodies (LKM)",
-    "E": "Anti nuclear antibodies ( ANA)"
+    "C": "Anti smooth muscle antibody",
+    "D": "Anti liver kidney microsomal antibodies",
+    "E": "Anti nuclear antibodies"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",

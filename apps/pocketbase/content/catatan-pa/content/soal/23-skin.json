@@ -55,7 +55,7 @@
    "stem": "Gambaran lepuh di dalam lapisan epidermis (intraepidermal blister/spongiotik) secara histopatologi dapat dijumpai pada penyakit...",
    "opsi": {
     "A": "Psoriasis vulgaris",
-    "B": "Dermatitis ekzematosa akut (acute eczematous dermatitis)",
+    "B": "Dermatitis ekzematosa akut",
     "C": "Eritema multiforme subepidermal",
     "D": "Sindrom Sezary",
     "E": "Pemfigoid bulosa"
@@ -64,7 +64,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Dermatitis ekzematosa akut ditandai edema interseluler epidermis (spongiosis) berat yang memisahkan keratinosit hingga membentuk vesikel atau lepuh intraepidermal.",
+    "benar": "Jawaban lengkap: Dermatitis ekzematosa akut (acute eczematous dermatitis). Dermatitis ekzematosa akut ditandai edema interseluler epidermis (spongiosis) berat yang memisahkan keratinosit hingga membentuk vesikel atau lepuh intraepidermal.",
     "opsi": {}
    },
    "tautanBagian": "skin#dermatosis-radang",
@@ -82,14 +82,14 @@
     "A": "Neutrofil pada ujung rete ridge dalam",
     "B": "Neutrofil difus pada seluruh epidermis",
     "C": "Neutrofil di dalam stratum korneum saja",
-    "D": "Neutrofil pada puncak papila dermis (dermal papillae)",
+    "D": "Neutrofil pada puncak papila dermis",
     "E": "Limfosit dan sel plasma di subkutis"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Dermatitis herpetiformis yang terkait penyakit celiac khas menunjukkan akumulasi neutrofil membentuk mikroabses pada puncak papila dermis disertai deposisi IgA granular.",
+    "benar": "Jawaban lengkap: Neutrofil pada puncak papila dermis (dermal papillae). Dermatitis herpetiformis yang terkait penyakit celiac khas menunjukkan akumulasi neutrofil membentuk mikroabses pada puncak papila dermis disertai deposisi IgA granular.",
     "opsi": {}
    },
    "tautanBagian": "skin#lepuh-imun-genodermatosis"
@@ -102,9 +102,9 @@
    "stem": "Pada lesi kulit urtikaria (biduran), perubahan histopatologi utama yang didapatkan adalah...",
    "opsi": {
     "A": "Edema intra- dan inter-epidermal disertai akantolisis berat",
-    "B": "Edema pada lapisan dermis (edema interstisial dermis)",
+    "B": "Edema pada lapisan dermis",
     "C": "Edema intra-epidermal murni",
-    "D": "Edema inter-epidermal (spongiosis berat)",
+    "D": "Edema inter-epidermal",
     "E": "Nekrosis seluruh ketebalan epidermis"
    },
    "kunci": "B",
@@ -147,7 +147,7 @@
    "opsi": {
     "A": "Kelenjar sebasea saja",
     "B": "Folikel rambut saja",
-    "C": "Kelenjar sebasea dan folikel rambut (unit pilosebasea)",
+    "C": "Kelenjar sebasea dan folikel rambut",
     "D": "Kelenjar keringat ekrin",
     "E": "Kelenjar sebasea, kelenjar ekrin, dan folikel rambut"
    },
@@ -168,7 +168,7 @@
    "stem": "Gambaran klinis eritroderma (kemerahan dan skuama kulit menyeluruh >90% luas permukaan tubuh) dapat merupakan manifestasi ekspresi klinis dari keganasan kulit berupa...",
    "opsi": {
     "A": "Melanoma maligna kulit",
-    "B": "Limfoma maligna kulit (CTCL / sindrom Sezary)",
+    "B": "Limfoma maligna kulit",
     "C": "Mastositoma maligna kulit",
     "D": "Dermatofibrosarkoma protuberans",
     "E": "Karsinoma sel basal kulit"
@@ -177,7 +177,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Eritroderma (eritema dan skuama >90% luas tubuh) merupakan manifestasi klinis klasik dari limfoma sel T kulit (CTCL) khususnya sindrom Sezary.",
+    "benar": "Jawaban lengkap: Limfoma maligna kulit (CTCL / sindrom Sezary). Eritroderma (eritema dan skuama >90% luas tubuh) merupakan manifestasi klinis klasik dari limfoma sel T kulit (CTCL) khususnya sindrom Sezary.",
     "opsi": {}
    },
    "tautanBagian": "skin#tumor-epidermis-dermis"
@@ -234,16 +234,16 @@
    "stem": "Jenis nevus melanositik yang dikenal sebagai lesi premaligna atau lesi predisposisi terjadinya melanoma maligna adalah...",
    "opsi": {
     "A": "Nevus Spitz",
-    "B": "Nevus Clark (dysplastic nevus)",
+    "B": "Nevus Clark",
     "C": "Nevus Breslow",
-    "D": "Nevus biru (blue nevus)",
+    "D": "Nevus biru",
     "E": "Semua jawaban salah"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Nevus displastik (Nevus Clark) merupakan lesi melanositik prekursor sekaligus penanda risiko tinggi berkembangnya melanoma maligna.",
+    "benar": "Jawaban lengkap: Nevus Clark (dysplastic nevus). Nevus displastik (Nevus Clark) merupakan lesi melanositik prekursor sekaligus penanda risiko tinggi berkembangnya melanoma maligna.",
     "opsi": {}
    },
    "tautanBagian": "skin#lesi-pigmen-melanoma"
@@ -257,7 +257,7 @@
    "opsi": {
     "A": "Junctional nevus tipikal",
     "B": "Compound nevus jinak",
-    "C": "Dysplastic nevus (Nevus Clark)",
+    "C": "Dysplastic nevus",
     "D": "Intradermal nevus matur",
     "E": "Lentigo simpleks"
    },
@@ -278,7 +278,7 @@
    "stem": "Tipe melanoma maligna yang memiliki fase pertumbuhan horizontal (radial growth phase) yang menonjol sebelum menginvasi vertikal adalah...",
    "opsi": {
     "A": "Nodular melanoma murni",
-    "B": "Lentigo maligna (serta superficial spreading & acral lentiginous melanoma)",
+    "B": "Lentigo maligna",
     "C": "Melanoma amelanotik nodular",
     "D": "Karsinoma sel basal berpigmen",
     "E": "Dermatofibroma seluler"
@@ -287,7 +287,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Lentigo maligna, superficial spreading, dan acral lentiginous melanoma memiliki fase pertumbuhan radial (horizontal) yang jelas di epidermis sebelum menginvasi dermis secara vertikal.",
+    "benar": "Jawaban lengkap: Lentigo maligna (serta superficial spreading & acral lentiginous melanoma). Lentigo maligna, superficial spreading, dan acral lentiginous melanoma memiliki fase pertumbuhan radial (horizontal) yang jelas di epidermis sebelum menginvasi dermis secara vertikal.",
     "opsi": {}
    },
    "tautanBagian": "skin#lesi-pigmen-melanoma",
@@ -302,8 +302,8 @@
    "subtopik": "lesi-pigmen-melanoma",
    "stem": "Pernyataan yang tepat mengenai pola pertumbuhan horizontal dan vertikal pada berbagai tipe melanoma maligna kulit adalah...",
    "opsi": {
-    "A": "Hanya melanoma datar (flat melanoma) yang dapat tumbuh vertikal",
-    "B": "Semua tipe melanoma (kecuali nodular melanoma yang langsung vertikal) melewati fase pertumbuhan horizontal lalu vertikal",
+    "A": "Hanya melanoma datar yang dapat tumbuh vertikal",
+    "B": "Semua tipe melanoma melewati fase pertumbuhan horizontal lalu vertikal",
     "C": "Melanoma akral tidak pernah mengalami fase pertumbuhan vertikal",
     "D": "Melanoma amelanotik hanya tumbuh secara horizontal seumur hidup",
     "E": "Nodular melanoma hanya tumbuh secara horizontal tanpa invasi dermis"
@@ -312,7 +312,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Sebagian besar tipe melanoma tumbuh melalui fase radial (horizontal) lalu fase vertikal, kecuali nodular melanoma yang langsung mengalami fase pertumbuhan vertikal.",
+    "benar": "Jawaban lengkap: Semua tipe melanoma (kecuali nodular melanoma yang langsung vertikal) melewati fase pertumbuhan horizontal lalu vertikal. Sebagian besar tipe melanoma tumbuh melalui fase radial (horizontal) lalu fase vertikal, kecuali nodular melanoma yang langsung mengalami fase pertumbuhan vertikal.",
     "opsi": {}
    },
    "tautanBagian": "skin#lesi-pigmen-melanoma",
@@ -352,7 +352,7 @@
     "A": "Adanya pigmen melanin",
     "B": "Proliferasi sel keratinosit basaloid",
     "C": "Hiperkeratosis permukaan",
-    "D": "Adanya horn cyst / pseudo-horn cyst (kista keratin)",
+    "D": "Adanya horn cyst / pseudo-horn cyst",
     "E": "Semua benar"
    },
    "kunci": "E",
@@ -372,7 +372,7 @@
    "stem": "Gambaran mikroskopis khas berupa mutiara keratin (keratin pearl) konsentris dapat dijumpai pada keganasan kulit...",
    "opsi": {
     "A": "Dermatitis seboroik",
-    "B": "Karsinoma sel skuamosa (Squamous cell carcinoma)",
+    "B": "Karsinoma sel skuamosa",
     "C": "Keratosis seboroik saja",
     "D": "Karsinoma sel basal nodular",
     "E": "Melanoma maligna"
@@ -381,7 +381,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Mutiara keratin (keratin pearl) konsentris dan jembatan interseluler merupakan gambaran khas karsinoma sel skuamosa yang berdiferensiasi baik.",
+    "benar": "Jawaban lengkap: Karsinoma sel skuamosa (Squamous cell carcinoma). Mutiara keratin (keratin pearl) konsentris dan jembatan interseluler merupakan gambaran khas karsinoma sel skuamosa yang berdiferensiasi baik.",
     "opsi": {}
    },
    "tautanBagian": "skin#tumor-epidermis-dermis",

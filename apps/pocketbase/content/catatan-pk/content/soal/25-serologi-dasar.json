@@ -99,7 +99,7 @@
    "stem": "Untuk mendeteksi analit level kecil (pg/ml atau ng/ml), menggunakan uji serologi metode",
    "opsi": {
     "A": "Presipitasi",
-    "B": "Uji fiksasi komplemen (complement fixation test)",
+    "B": "Uji fiksasi komplemen",
     "C": "Inmunoelectroforesis",
     "D": "ELISA",
     "E": "Aglutinasi"
@@ -128,9 +128,9 @@
    "stem": "Pada uji serologi menggunakan komplemen (Complement Fixation Test)",
    "opsi": {
     "A": "Serum pasien + komplemen → terjadi lisis, berarti hasil uji antibodi positif",
-    "B": "Serum pasien + komplemen + indikator (hemolisin) → tidak terjadi lisis, berarti hasil uji antibodi positif",
-    "C": "Serum pasien + indikator (hemolisin) → terjadi lisis, berarti hasil uji antibodi positif",
-    "D": "Serum pasien + komplemen + indikator (hemolisin) → terjadi lisis, berarti hasil uji antibodi positif",
+    "B": "Serum pasien + komplemen + indikator → tidak terjadi lisis, berarti hasil uji antibodi positif",
+    "C": "Serum pasien + indikator → terjadi lisis, berarti hasil uji antibodi positif",
+    "D": "Serum pasien + komplemen + indikator → terjadi lisis, berarti hasil uji antibodi positif",
     "E": "Serum pasien + komplemen → tidak terjadi lisis, berarti hasil uji antibodi positif"
    },
    "kunci": "B",

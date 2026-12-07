@@ -11,7 +11,7 @@
    "stem": "Xeno menjalani bronkoskopi dan ditemukan massa endobronkial, lalu dilakukan tindakan penyikatan (brushing) pada permukaan massa untuk pemeriksaan mikroskopis sel. Metode pemeriksaan tersebut tergolong dalam...",
    "opsi": {
     "A": "Sitologi efusi",
-    "B": "Sitologi eksfoliatif (abrasif)",
+    "B": "Sitologi eksfoliatif",
     "C": "Sitologi intraoperatif",
     "D": "Biopsi aspirasi jarum halus",
     "E": "Histopatologi potong beku"
@@ -56,7 +56,7 @@
    "opsi": {
     "A": "Dinding vagina sepertiga atas",
     "B": "Ektoserviks bagian luar saja",
-    "C": "Area peralihan ektoserviks dan endoserviks (zona transformasi/squamocolumnar junction)",
+    "C": "Area peralihan ektoserviks dan endoserviks",
     "D": "Kanalis endoserviks proksimal saja",
     "E": "Forniks posterior vagina"
    },
@@ -64,7 +64,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Sampel Pap smear harus mencakup zona transformasi atau squamocolumnar junction (peralihan ektoserviks dan endoserviks) agar sensitivitas deteksi lesi prakanker optimal.",
+    "benar": "Jawaban lengkap: Area peralihan ektoserviks dan endoserviks (zona transformasi/squamocolumnar junction). Sampel Pap smear harus mencakup zona transformasi atau squamocolumnar junction (peralihan ektoserviks dan endoserviks) agar sensitivitas deteksi lesi prakanker optimal.",
     "opsi": {}
    },
    "tautanBagian": "exfoliative-cytology#pap-smear",
@@ -146,7 +146,7 @@
    "stem": "Indikasi dan tujuan utama pemeriksaan Fine Needle Aspiration Biopsy (FNAB / BAJH) dalam praktik klinis adalah...",
    "opsi": {
     "A": "Menggantikan sepenuhnya pemeriksaan histopatologi bedah konvensional",
-    "B": "Standar emas (gold standard) untuk diagnosis penyakit degeneratif",
+    "B": "Standar emas untuk diagnosis penyakit degeneratif",
     "C": "Hanya dikerjakan pada lesi mikroskopis yang tidak teraba tanpa panduan",
     "D": "Sebagai diagnosis awal preoperatif untuk membedakan lesi jinak atau ganas",
     "E": "Menentukan batas sayatan bebas tumor secara definitif pascaoperasi"
@@ -168,8 +168,8 @@
    "stem": "Xeno dicurigai terinfeksi Mycobacterium tuberculosis dan mengalami pembesaran kelenjar getah bening leher. Metode diagnostik patologi yang paling cepat, efektif, dan minimal invasif (less invasive) untuk menilai benjolan KGB tersebut adalah...",
    "opsi": {
     "A": "Kultur bakteri standar",
-    "B": "Potong beku (frozen section)",
-    "C": "Biopsi aspirasi jarum halus (FNAB)",
+    "B": "Potong beku",
+    "C": "Biopsi aspirasi jarum halus",
     "D": "Pemeriksaan mikroskop elektron",
     "E": "Eksisi biopsi terbuka"
    },
@@ -190,7 +190,7 @@
    "stem": "Indikasi klinis utama dilakukannya pemeriksaan sitologi urin (exfoliative urine cytology) adalah...",
    "opsi": {
     "A": "Infeksi saluran kemih bawah akut tanpa komplikasi",
-    "B": "Deteksi dan pemantauan karsinoma kandung kemih (urotelial)",
+    "B": "Deteksi dan pemantauan karsinoma kandung kemih",
     "C": "Evaluasi rutin piuria ringan pada pielonefritis akut",
     "D": "Pemantauan kadar elektrolit urin",
     "E": "Skrining batu ginjal kalsium oksalat"

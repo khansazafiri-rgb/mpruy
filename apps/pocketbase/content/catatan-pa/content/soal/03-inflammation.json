@@ -55,7 +55,7 @@
    "stem": "Xeno (35 tahun) mengalami sesak napas yang sudah berlangsung selama 1 bulan. Karakteristik yang paling sesuai dengan proses peradangan kronik adalah...",
    "opsi": {
     "A": "Onset radang berlangsung sangat cepat dalam hitungan menit",
-    "B": "Akumulasi dominan leukosit polimorfonuklear (PMN)",
+    "B": "Akumulasi dominan leukosit polimorfonuklear",
     "C": "Manifestasi lokal dan sistemik selalu sangat menonjol",
     "D": "Dominasi infiltrat sel makrofag, limfosit, dan sel plasma",
     "E": "Ditandai eksklusif oleh ekstravasasi cairan transudat"
@@ -210,7 +210,7 @@
    "opsi": {
     "A": "Leukotrien",
     "B": "Selectin",
-    "C": "CD31 (PECAM-1)",
+    "C": "CD31",
     "D": "Lipopolisakarida",
     "E": "Peptidoglikan"
    },
@@ -252,7 +252,7 @@
    "subtopik": "leukosit",
    "stem": "Proses migrasi leukosit menembus dinding pembuluh darah melalui celah di antara sel-sel endotel disebut...",
    "opsi": {
-    "A": "Diapedesis (transmigrasi)",
+    "A": "Diapedesis",
     "B": "Emigrasi",
     "C": "Marginasi",
     "D": "Kemotaksis",
@@ -279,7 +279,7 @@
    "opsi": {
     "A": "Netralisasi asam lambung",
     "B": "Normalisasi tonus vaskular",
-    "C": "Menghasilkan reactive oxygen species (ROS)",
+    "C": "Menghasilkan reactive oxygen species",
     "D": "Menghentikan migrasi makrofag",
     "E": "Menghambat pelepasan enzim lisosom"
    },
@@ -301,7 +301,7 @@
    "opsi": {
     "A": "Protein plasma",
     "B": "Sel hepatosit hati",
-    "C": "Granula sel mast (mast cell granule)",
+    "C": "Granula sel mast",
     "D": "Protein kaskade koagulasi",
     "E": "Sistem kinin"
    },
@@ -309,7 +309,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Histamin merupakan amina vasoaktif yang disimpan dalam bentuk siap pakai di dalam granula sel mast (serta basofil dan trombosit) dan segera dilepaskan saat degranulasi pada radang akut.",
+    "benar": "Jawaban lengkap: Granula sel mast (mast cell granule). Histamin merupakan amina vasoaktif yang disimpan dalam bentuk siap pakai di dalam granula sel mast (serta basofil dan trombosit) dan segera dilepaskan saat degranulasi pada radang akut.",
     "opsi": {}
    },
    "tautanBagian": "inflammation#mediator"
@@ -322,9 +322,9 @@
    "stem": "Zizi disengat lebah sehingga kulitnya membengkak, kemerahan, dan terasa gatal. Sel mast merupakan sel kunci yang mengalami degranulasi dan melepaskan mediator utama berupa...",
    "opsi": {
     "A": "Histamin",
-    "B": "Platelet-activating factor (PAF)",
-    "C": "Prostasiklin (PGI2)",
-    "D": "Leukotrien B4 (LTB4)",
+    "B": "Platelet-activating factor",
+    "C": "Prostasiklin",
+    "D": "Leukotrien B4",
     "E": "Interferon gamma"
    },
    "kunci": "A",
@@ -344,7 +344,7 @@
    "stem": "Zizi (9 tahun) diantar orang tuanya ke rumah sakit karena demam dan nyeri telan sejak semalam. Demam yang terjadi pada Zizi secara langsung dipicu oleh peningkatan produksi mediator di hipotalamus berupa...",
    "opsi": {
     "A": "Serotonin",
-    "B": "Prostaglandin (PGE2)",
+    "B": "Prostaglandin",
     "C": "Fibrinogen",
     "D": "Histamin",
     "E": "L-selectin"
@@ -390,7 +390,7 @@
    "subtopik": "pola-morfologi",
    "stem": "Pola morfologi radang akut yang ditandai oleh eksudat kental berupa nanah dan debris nekrotik yang kaya neutrofil disebut...",
    "opsi": {
-    "A": "Inflamasi purulenta (supuratif)",
+    "A": "Inflamasi purulenta",
     "B": "Inflamasi fibrinosa",
     "C": "Inflamasi serosa",
     "D": "Inflamasi granulomatosa",
@@ -479,7 +479,7 @@
    "stem": "Protein fase akut yang mampu berikatan langsung dengan dinding sel mikroba dan berperan sebagai opsonin adalah...",
    "opsi": {
     "A": "Hepcidin",
-    "B": "C-reactive protein (CRP)",
+    "B": "C-reactive protein",
     "C": "Pirogen eksogen",
     "D": "Kolagen",
     "E": "Fibrinogen"
@@ -743,7 +743,7 @@
    "stem": "Nava pascaoperasi menemukan benjolan kecil berbatas tegas tepat di sisi bekas jahitan operasinya. Pembentukan granuloma pada kondisi tersebut paling sering disebabkan oleh...",
    "opsi": {
     "A": "Infeksi bakteri piogenik akut",
-    "B": "Reaksi terhadap benda asing (benang jahit)",
+    "B": "Reaksi terhadap benda asing",
     "C": "Infeksi virus laten",
     "D": "Proses metaplasia skuamosa",
     "E": "Transformasi keganasan dini"

@@ -98,11 +98,11 @@
    "subtopik": "karsinogenesis-eksperimental",
    "stem": "Pembuatan model hewan coba kanker kulit pada tikus secara eksperimental dapat diinduksi menggunakan bahan karsinogen...",
    "opsi": {
-    "A": "Dimethyl-benzanthracene (DMBA) dan metallothionein",
+    "A": "Dimethyl-benzanthracene dan metallothionein",
     "B": "Metallothionein tunggal",
-    "C": "Methyl-nitroso-urea (MNU) dan metallothionein",
-    "D": "Dimethyl-benzanthracene (DMBA)",
-    "E": "Methyl-nitroso-urea (MNU) tunggal"
+    "C": "Methyl-nitroso-urea dan metallothionein",
+    "D": "Dimethyl-benzanthracene",
+    "E": "Methyl-nitroso-urea tunggal"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
@@ -122,7 +122,7 @@
    "opsi": {
     "A": "Reseptor growth factor permukaan",
     "B": "Gen supresor tumor APC",
-    "C": "Onkogen (proto-onkogen RAS)",
+    "C": "Onkogen",
     "D": "Gen perbaikan DNA MMR",
     "E": "Gen pengkode metallothionein"
    },
@@ -164,9 +164,9 @@
    "subtopik": "karsinogenesis-eksperimental",
    "stem": "Model hewan coba kanker payudara pada tikus yang bersifat hormonal-dependent dapat dibuat menggunakan bahan karsinogen...",
    "opsi": {
-    "A": "Dimethyl-benzanthracene (DMBA) saja",
-    "B": "Methyl-nitroso-urea (MNU) atau dimethyl-benzanthracene (DMBA)",
-    "C": "TPA (tetradecanoyl-phorbol-acetate) tunggal",
+    "A": "Dimethyl-benzanthracene saja",
+    "B": "Methyl-nitroso-urea atau dimethyl-benzanthracene",
+    "C": "TPA tunggal",
     "D": "DMBA dan TPA secara bersamaan",
     "E": "Metallothionein oral"
    },
@@ -189,7 +189,7 @@
     "A": "Menyuntikkan Benzo(a)pyrene secara intramuskular",
     "B": "Mengoleskan croton oil pada kulit punggung",
     "C": "Menyuntikkan Chlorambucil secara intravena",
-    "D": "Memberikan 7,12-Dimethylbenz(a)anthracene (DMBA) pada hewan coba",
+    "D": "Memberikan 7,12-Dimethylbenz(a)anthracene pada hewan coba",
     "E": "Menyuntikkan metallothionein ke jaringan mammae"
    },
    "kunci": "D",
@@ -208,17 +208,17 @@
    "subtopik": "karsinogenesis-eksperimental",
    "stem": "Pembuatan model hewan coba kanker kolon pada tikus yang disertai mutasi gen APC secara eksperimental dapat diinduksi dengan bahan karsinogen...",
    "opsi": {
-    "A": "Methyl-Nitroso-Urea (MNU)",
-    "B": "Methyl-Nitro-Nitrosoguanidine (MNNG)",
-    "C": "Dimethyl-Benzanthracene (DMBA)",
-    "D": "PhIP (2-amino-1-methyl-6-phenylimidazo[4,5-b]pyridine)",
+    "A": "Methyl-Nitroso-Urea",
+    "B": "Methyl-Nitro-Nitrosoguanidine",
+    "C": "Dimethyl-Benzanthracene",
+    "D": "PhIP",
     "E": "Semua salah"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "PhIP adalah senyawa amina heterosiklik dari daging matang yang secara eksperimental dapat menginduksi karsinoma kolon disertai mutasi gen supresor tumor APC pada tikus.",
+    "benar": "Jawaban lengkap: PhIP (2-amino-1-methyl-6-phenylimidazo[4,5-b]pyridine). PhIP adalah senyawa amina heterosiklik dari daging matang yang secara eksperimental dapat menginduksi karsinoma kolon disertai mutasi gen supresor tumor APC pada tikus.",
     "opsi": {}
    },
    "tautanBagian": "experimental-pathology#karsinogenesis-eksperimental",

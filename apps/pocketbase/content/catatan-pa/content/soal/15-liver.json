@@ -32,7 +32,7 @@
    "subtopik": "steatosis",
    "stem": "Xeno (40 tahun), seorang Anak Buah Kapal, ditemukan meninggal di atas kapal pesiar dengan banyak botol minuman keras di sekitarnya. Heteroanamnesis mengungkap riwayat hipertensi serta alkoholisme kronik. Kelainan mikroskopis hepar yang paling khas dijumpai pada otopsi Xeno adalah...",
    "opsi": {
-    "A": "Degenerasi lemak hepar (steatosis hepatis)",
+    "A": "Degenerasi lemak hepar",
     "B": "Edema paru akut masif",
     "C": "Karsinoma sel skuamosa laring",
     "D": "Adenokarsinoma kolon",
@@ -54,7 +54,7 @@
    "subtopik": "steatosis",
    "stem": "[Soal Gambar] Nava (60 tahun) memiliki riwayat penyakit hati kronis. Pada sediaan biopsi hepar tampak banyak hepatosit yang sitoplasmanya terisi vakuola lemak jernih besar mendesak inti ke tepi menyerupai sel adiposit. Diagnosis gambaran tersebut adalah...",
    "opsi": {
-    "A": "Steatosis hepar (fatty liver)",
+    "A": "Steatosis hepar",
     "B": "Hemokromatosis primer",
     "C": "Penyakit Wilson",
     "D": "Kolangiokarsinoma intrahepatik",
@@ -64,7 +64,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Vakuola lemak intraseluler jernih berukuran besar yang mendesak inti hepatosit ke tepi menyerupai sel adiposit merupakan gambaran klasik steatosis makrovesikular hepar.",
+    "benar": "Jawaban lengkap: Steatosis hepar (fatty liver). Vakuola lemak intraseluler jernih berukuran besar yang mendesak inti hepatosit ke tepi menyerupai sel adiposit merupakan gambaran klasik steatosis makrovesikular hepar.",
     "opsi": {}
    },
    "tautanBagian": "liver#steatosis",
@@ -79,7 +79,7 @@
    "subtopik": "steatosis",
    "stem": "Xeno (47 tahun) mengeluh mata kuning, lemas, dan nyeri perut kanan atas dengan kadar SGOT/SGPT 300 U/L. Biopsi hepar menunjukkan infiltrasi sel radang neutrofil pada parenkim, adanya eosinophilic Mallory bodies dalam hepatosit, serta fibrosis perivenular dan perisinusoidal. Etiologi yang paling mungkin adalah...",
    "opsi": {
-    "A": "Penyalahgunaan alkohol (alcoholic hepatitis)",
+    "A": "Penyalahgunaan alkohol",
     "B": "Infeksi virus Hepatitis B akut",
     "C": "Infeksi virus Hepatitis C kronis",
     "D": "Intoksikasi akut asetaminofen",
@@ -89,7 +89,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Trias histopatologi berupa infiltrasi neutrofil, badan Mallory-Denk eosinofilik (filamen keratin), dan fibrosis perivenular/perisinusoidal (chicken-wire fibrosis) sangat khas untuk hepatitis alkoholik.",
+    "benar": "Jawaban lengkap: Penyalahgunaan alkohol (alcoholic hepatitis). Trias histopatologi berupa infiltrasi neutrofil, badan Mallory-Denk eosinofilik (filamen keratin), dan fibrosis perivenular/perisinusoidal (chicken-wire fibrosis) sangat khas untuk hepatitis alkoholik.",
     "opsi": {}
    },
    "tautanBagian": "liver#steatosis"
@@ -103,7 +103,7 @@
    "opsi": {
     "A": "Transplasental pada trimester I",
     "B": "Transplasental pada trimester III",
-    "C": "Pemberian air susu ibu (ASI)",
+    "C": "Pemberian air susu ibu",
     "D": "Paparan darah/cairan selama proses persalinan melalui jalan lahir ibu",
     "E": "Deskuamasi kulit janin intrauterin"
    },
@@ -126,7 +126,7 @@
    "subtopik": "sirosis-hipertensi-portal",
    "stem": "Nava (52 tahun) penderita Hepatitis C kronis datang dengan asites, spider angioma, dan splenomegali. Biopsi hati menunjukkan jaringan fibrosa membentuk jembatan portal-portal dan portal-sentral disertai nodul regeneratif. Mekanisme utama terjadinya fibrosis hati tersebut adalah...",
    "opsi": {
-    "A": "Transformasi sel stelata (sel Ito) menjadi miofibroblas",
+    "A": "Transformasi sel stelata menjadi miofibroblas",
     "B": "Inaktivasi sel Kupffer di dalam sinusoid",
     "C": "Aktivasi langsung sel limfosit T sitotoksik",
     "D": "Infiltrasi masif sel neutrofil pada ruang Disse",
@@ -193,7 +193,7 @@
    "stem": "Nava penderita Hepatitis B kronis dengan riwayat perdarahan saluran cerna atas, hipoalbuminemia, dan gangguan koagulasi datang untuk kontrol rutin. Tanda fisik kulit akibat hiperestrogenisme pada sirosis hati yang paling mungkin ditemukan pada Nava adalah...",
    "opsi": {
     "A": "Hipertensi maligna",
-    "B": "Eritema palmaris (dan spider angioma)",
+    "B": "Eritema palmaris",
     "C": "Papiledema",
     "D": "Ruam malar berbentuk kupu-kupu",
     "E": "Bercak cafe au lait"
@@ -214,10 +214,10 @@
    "subtopik": "gagal-hati",
    "stem": "[Soal Gambar] Xeno (60 tahun) dengan kebiasaan minum alkohol ditemukan disorientasi hingga koma. Pemeriksaan fisik tampak kurus, perut membesar, ikterus, asites, serta pembesaran ringan hati dan limpa; biopsi hepar menunjukkan sirosis. Pemeriksaan laboratorium darah yang paling tepat untuk mengonfirmasi diagnosis koma hepatikum (ensefalopati hepatik) adalah...",
    "opsi": {
-    "A": "Blood urea nitrogen (BUN)",
-    "B": "Alkaline phosphatase (ALP)",
+    "A": "Blood urea nitrogen",
+    "B": "Alkaline phosphatase",
     "C": "Bilirubin total",
-    "D": "Alanine aminotransferase (ALT)",
+    "D": "Alanine aminotransferase",
     "E": "Amonia serum"
    },
    "kunci": "E",
@@ -237,7 +237,7 @@
    "subtopik": "sirosis-hipertensi-portal",
    "stem": "Xeno (61 tahun) mengalami asites sejak setahun lalu dengan hasil parasentesis cairan serosa sedikit keruh. Pemeriksaan fisik teraba nodul padat di hepar, lab menunjukkan HBsAg positif dan peningkatan tajam serum alpha-fetoprotein (AFP). Kelainan hepar yang dialami Xeno adalah...",
    "opsi": {
-    "A": "Hepatocellular carcinoma (HCC)",
+    "A": "Hepatocellular carcinoma",
     "B": "Nekrosis hepatosit iskemik",
     "C": "Steatosis hepar berat",
     "D": "Hepatitis autoimun",
@@ -260,7 +260,7 @@
    "stem": "[Soal Gambar] Xeno didiagnosis menderita kanker hati primer (hepatocellular carcinoma) stadium lanjut. Penyebab kematian utama yang paling sering terjadi pada pasien kanker hati lanjut antara lain...",
    "opsi": {
     "A": "Gagal jantung kongestif primer",
-    "B": "Metastasis jauh (ke paru dan otak), gagal hati, atau perdarahan varises",
+    "B": "Metastasis jauh, gagal hati, atau perdarahan varises",
     "C": "Obstruksi usus mekanis total",
     "D": "Gagal ginjal pascarenal akut",
     "E": "Ruptur aneurisma aorta abdominalis"
@@ -288,14 +288,14 @@
     "A": "Karsinoma kaput pankreas",
     "B": "Kolangitis supuratif akut",
     "C": "Hemoroid interna",
-    "D": "Dubin-Johnson syndrome (kelainan genetik metabolisme bilirubin)",
+    "D": "Dubin-Johnson syndrome",
     "E": "Batu saluran empedu obstruktif"
    },
    "kunci": "D",
    "status_kunci": "meragukan",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Ikterus tanpa tanda obstruksi bilier (ALP normal) maupun infeksi hepatitis virus yang berkaitan dengan gangguan ekskresi bilirubin herediter sesuai dengan sindrom Dubin-Johnson (defek transporter MRP2).",
+    "benar": "Jawaban lengkap: Dubin-Johnson syndrome (kelainan genetik metabolisme bilirubin). Ikterus tanpa tanda obstruksi bilier (ALP normal) maupun infeksi hepatitis virus yang berkaitan dengan gangguan ekskresi bilirubin herediter sesuai dengan sindrom Dubin-Johnson (defek transporter MRP2).",
     "opsi": {}
    },
    "tautanBagian": "liver#ikterus-kolestasis",
@@ -333,7 +333,7 @@
    "subtopik": "ikterus-kolestasis",
    "stem": "Nava datang dengan keluhan kulit kuning, pemeriksaan darah menunjukkan hematokrit dan MCV normal, peningkatan bilirubin total dan bilirubin direk (kolestasis intrahepatik), serta serologi hepatitis virus negatif. Riwayat faktor pemicu yang paling mungkin pada Nava adalah...",
    "opsi": {
-    "A": "Penggunaan kontrasepsi oral (estrogen)",
+    "A": "Penggunaan kontrasepsi oral",
     "B": "Infeksi virus Hepatitis A",
     "C": "Defisiensi enzim G6PD",
     "D": "Sferositosis herediter",
@@ -355,7 +355,7 @@
    "subtopik": "kolelitiasis",
    "stem": "Nava (47 tahun) mengeluh kulit dan sklera kuning disertai nyeri perut kanan atas sejak 2 minggu lalu. Laboratorium menunjukkan peningkatan bilirubin terkonjugasi, peningkatan ALP, sedikit peningkatan AST/ALT, hiperkolesterolemia, hipertrigliseridemia, dan serologi hepatitis virus negatif. Etiologi kolestasis ekstrahepatik yang paling mungkin adalah...",
    "opsi": {
-    "A": "Batu empedu (kolelitiasis/koledokolitiasis)",
+    "A": "Batu empedu",
     "B": "Apendisitis akut",
     "C": "Talasemia mayor",
     "D": "Sindrom Gilbert",
@@ -365,7 +365,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Ikterus dengan dominasi bilirubin terkonjugasi, peningkatan ALP, hiperkolesterolemia, dan nyeri kuadran kanan atas merupakan gambaran kolestasis ekstrahepatik yang paling sering disebabkan batu saluran empedu.",
+    "benar": "Jawaban lengkap: Batu empedu (kolelitiasis/koledokolitiasis). Ikterus dengan dominasi bilirubin terkonjugasi, peningkatan ALP, hiperkolesterolemia, dan nyeri kuadran kanan atas merupakan gambaran kolestasis ekstrahepatik yang paling sering disebabkan batu saluran empedu.",
     "opsi": {}
    },
    "tautanBagian": "liver#kolelitiasis",
@@ -424,11 +424,11 @@
    "subtopik": "pankreatitis-akut",
    "stem": "Nava (38 tahun) dengan riwayat batu empedu datang dengan nyeri abdomen atas hebat. CT-scan menunjukkan edema dan koleksi cairan di sekitar pankreas tanpa udara bebas; keluhan membaik dengan cairan intravena dan dekompresi. Pemeriksaan laboratorium enzim yang paling spesifik membantu menegakkan diagnosis pankreatitis akut pada Nava adalah...",
    "opsi": {
-    "A": "Alanine aminotransferase (ALT)",
+    "A": "Alanine aminotransferase",
     "B": "Bilirubin direk",
     "C": "Amonia darah",
-    "D": "Amilase (dan lipase) serum",
-    "E": "Creatine kinase (CK-MB)"
+    "D": "Amilase serum",
+    "E": "Creatine kinase"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",

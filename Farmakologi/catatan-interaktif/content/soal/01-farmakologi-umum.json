@@ -47,7 +47,7 @@
    "subtopik": "pengantar-permeasi-dan-absorpsi",
    "stem": "Nava (51 tahun) menderita hipertiroidisme dan diberikan larutan oral radioaktif iodine untuk merusak kelenjar tiroidnya. Transfer iodine melewati membran sel tiroid terjadi secara:",
    "opsi": {
-    "A": "Active transport (protein membran basal/simpor Na/I symporter)",
+    "A": "Active transport",
     "B": "Lipid diffusion",
     "C": "Facilitated diffusion",
     "D": "Endocytosis",
@@ -180,7 +180,7 @@
    "stem": "Pada suatu studi farmakokinetik, obat A disuntikkan pada sukarelawan. Sesaat kemudian dilakukan pengukuran Vd dan menunjukkan Vd = 8 L. Hal ini berarti?",
    "opsi": {
     "A": "Obat A mempunyai ikatan kuat dengan albumin",
-    "B": "Obat A mengalami sekuestrasi (penimbunan) dalam jaringan",
+    "B": "Obat A mengalami sekuestrasi dalam jaringan",
     "C": "Obat A mengalami eliminasi secara reaksi tingkat nol",
     "D": "Obat A mengalami eliminasi utama melalui ginjal",
     "E": "Penderita mempunyai gangguan fungsi ginjal"
@@ -483,7 +483,7 @@
     "B": "40%",
     "C": "90%",
     "D": "60%",
-    "E": "50% (catatan: 4,86/5,4 × 100% = 90%)"
+    "E": "50%"
    },
    "kunci": "C",
    "status_kunci": "terverifikasi-sumber",
@@ -647,8 +647,8 @@
     "A": "Kadar obat di dalam darah setelah setengah jam pemberian",
     "B": "Waktu yang dibutuhkan untuk obat mencapai kadar maksimum dalam darah",
     "C": "Waktu yang dibutuhkan untuk obat mencapai kadar yang menurun setengah dari kadar maksimalnya dalam darah",
-    "D": "Satuan yang digunakan yaitu menit (minute)",
-    "E": "Satuan yang digunakan yaitu hari (day)"
+    "D": "Satuan yang digunakan yaitu menit",
+    "E": "Satuan yang digunakan yaitu hari"
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",
@@ -745,8 +745,8 @@
    "opsi": {
     "A": "Takifilaksis",
     "B": "Toleran",
-    "C": "Menurunnya jumlah reseptor (down regulation)",
-    "D": "Meningkatnya jumlah reseptor (up regulation)",
+    "C": "Menurunnya jumlah reseptor",
+    "D": "Meningkatnya jumlah reseptor",
     "E": "Induksi metabolisme"
    },
    "kunci": "D",

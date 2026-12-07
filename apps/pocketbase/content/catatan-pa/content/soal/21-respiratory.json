@@ -11,7 +11,7 @@
    "stem": "Xeno (58 tahun) dirawat di ICU dengan bantuan ventilator. Dua hari kemudian ia mengalami sesak napas berat, hipoksemia refrakter, dan infiltrat difus bilateral pada foto toraks. Biopsi paru menunjukkan membran hialin eosinofilik melapisi dinding alveoli. Diagnosis yang paling tepat adalah...",
    "opsi": {
     "A": "Edema paru kardiogenik",
-    "B": "Acute Respiratory Distress Syndrome (ARDS)",
+    "B": "Acute Respiratory Distress Syndrome",
     "C": "Pneumonia lobaris bakterial",
     "D": "Emfisema lobularis",
     "E": "Tuberkulosis milier"
@@ -166,7 +166,7 @@
    "opsi": {
     "A": "Atelektasis adhesif",
     "B": "Atelektasis kompresif",
-    "C": "Atelektasis resorptif (obstruktif)",
+    "C": "Atelektasis resorptif",
     "D": "Atelektasis kontraksi",
     "E": "Atelektasis neonatal"
    },
@@ -236,7 +236,7 @@
    "subtopik": "infeksi-paru",
    "stem": "Xeno (65 tahun) mengeluh batuk selama 3 bulan disertai sesak napas sejak sebulan terakhir. CT-scan toraks menunjukkan adanya fistula bronkopleura akibat abses/infeksi paru kronik berat sehingga dilakukan pembedahan. Gambaran histopatologi yang paling mungkin ditemukan pada jaringan paru Xeno adalah...",
    "opsi": {
-    "A": "Perubahan jaringan paru menjadi jaringan ikat fibrosa (atau rongga abses penuh neutrofil dan fibrosis dinding)",
+    "A": "Perubahan jaringan paru menjadi jaringan ikat fibrosa",
     "B": "Seluruh alveoli berisi cairan transudat jernih tanpa sel radang",
     "C": "Gambaran kristal Charcot-Leyden dan spiral Curschmann",
     "D": "Membran hialin eosinofilik tanpa infiltrat leukosit",
@@ -246,7 +246,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Infeksi paru kronik berat seperti abses paru dengan fistula bronkopleura menimbulkan rongga nekrotik penuh neutrofil yang dikelilingi fibrosis jaringan ikat dindingnya.",
+    "benar": "Jawaban lengkap: Perubahan jaringan paru menjadi jaringan ikat fibrosa (atau rongga abses penuh neutrofil dan fibrosis dinding). Infeksi paru kronik berat seperti abses paru dengan fistula bronkopleura menimbulkan rongga nekrotik penuh neutrofil yang dikelilingi fibrosis jaringan ikat dindingnya.",
     "opsi": {}
    },
    "tautanBagian": "respiratory#infeksi-paru",
@@ -261,7 +261,7 @@
    "subtopik": "tumor-saluran-napas",
    "stem": "[Soal Gambar] Xeno (17 tahun) mengeluh suara serak/parau. Pada laringoskopi ditemukan nodul eksofitik pada pita suara, dan pemeriksaan mikroskopis menunjukkan proyeksi papilar bertangkai dengan inti fibrovaskular berlapis epitel skuamosa. Diagnosis yang paling tepat pada Xeno adalah...",
    "opsi": {
-    "A": "Singer's nodule (nodul reaktif pita suara)",
+    "A": "Singer's nodule",
     "B": "Choristoma laring",
     "C": "Papiloma skuamosa laring",
     "D": "Hamartoma kartilago",

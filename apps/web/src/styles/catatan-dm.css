@@ -454,3 +454,8 @@ kbd { font-family: ui-monospace, monospace; font-size: 11px; padding: 1px 6px; m
 .dm-quiz-skor { font-size: 15px; color: rgb(var(--ink-muted)); }
 .dm-quiz-skor b { font-size: 32px; color: rgb(var(--ink)); font-family: var(--font-display, inherit); }
 @media (prefers-reduced-motion: reduce) { .dm-pair-btn.is-no { animation: none; } .dm-quiz-bar span { transition: none; } }
+
+/* Paragraf rata kiri-kanan (justify) dengan pemenggalan kata bahasa Indonesia, supaya tepi kanan tidak bergerigi. */
+/* Di layar sempit (HP) justify membuat celah antarkata terlalu lebar, jadi hanya mulai tablet/desktop. */
+@media (min-width: 640px) { .dm-rata p, .dm-rata li, .dm-rata.dm-p, dd.dm-rata p { text-align: justify; text-justify: inter-word; -webkit-hyphens: auto; hyphens: auto; } }
+.dm-rata strong { color: rgb(var(--ink)); font-weight: 700; }

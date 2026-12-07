@@ -280,11 +280,11 @@
    "subtopik": "simpatomimetik-tidak-langsung",
    "stem": "Mekanisme kerja kokain adalah dengan menghambat:",
    "opsi": {
-    "A": "Tyrosine Hydroxylase (TH)",
-    "B": "Norepinephrine Transporter (NET)",
+    "A": "Tyrosine Hydroxylase",
+    "B": "Norepinephrine Transporter",
     "C": "Plasma Esterase",
-    "D": "Catechol-O-methyltransferase (COMT)",
-    "E": "Monamine Oxidase (MAO)"
+    "D": "Catechol-O-methyltransferase",
+    "E": "Monamine Oxidase"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",
@@ -912,7 +912,7 @@
    "stem": "Nava (66 tahun) mendapat terapi obat cholinomimetic setelah mengalami pembedahan usus. Physostigmine dan betanechol pada dosis kecil mempunyai perbedaan efek farmakologi, yaitu pada:",
    "opsi": {
     "A": "Sekresi lambung",
-    "B": "Neuromuscular end plate (peristaltik usus ↑)",
+    "B": "Neuromuscular end plate",
     "C": "Kelenjar saliva",
     "D": "Kelenjar keringat",
     "E": "Tonus ureteral"
@@ -1344,7 +1344,7 @@
     "B": "Atropin",
     "C": "Phenylpropanolamine",
     "D": "Phenylephrine",
-    "E": "Hyoscine (scopolamine)"
+    "E": "Hyoscine"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
@@ -2266,7 +2266,7 @@
    "stem": "Nava (66 tahun) mendapat terapi obat cholinomimetik setelah mengalami pembedahan usus. Physostigmine dan betanechol pada dosis kecil mempunyai perbedaan efek farmakologi, yaitu pada:",
    "opsi": {
     "A": "Sekresi lambung",
-    "B": "Neuromuscular end plate (peristaltik usus ↑)",
+    "B": "Neuromuscular end plate",
     "C": "Kelenjar saliva",
     "D": "Kelenjar keringat",
     "E": "Tonus ureteral"
@@ -2463,7 +2463,7 @@
     "B": "Atropin",
     "C": "Phenylpropanolamine",
     "D": "Phenylephrine",
-    "E": "Hyoscine (scopolamine)"
+    "E": "Hyoscine"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",

@@ -15,13 +15,13 @@
     "B": "Identifikasi dan reidentifikasi pasien",
     "C": "Uji crossmatch",
     "D": "Screening unexpected antibody",
-    "E": "Jumlah darah yang pernah ditransfusikan (sudah ada standartnya)"
+    "E": "Jumlah darah yang pernah ditransfusikan"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
    "pembahasan": {
-    "benar": "Pemeriksaan pratransfusi wajib meliputi identifikasi pasien, peninjauan riwayat transfusi/alergi sebelumnya, skrining antibodi tak terduga, dan uji crossmatch, bukan menghitung jumlah total darah yang pernah ditransfusikan.",
+    "benar": "Jawaban lengkap: Jumlah darah yang pernah ditransfusikan (sudah ada standartnya). Pemeriksaan pratransfusi wajib meliputi identifikasi pasien, peninjauan riwayat transfusi/alergi sebelumnya, skrining antibodi tak terduga, dan uji crossmatch, bukan menghitung jumlah total darah yang pernah ditransfusikan.",
     "opsi": {}
    },
    "tautanBagian": "pra-transfusi#uji-pratransfusi-imltd",
@@ -166,13 +166,13 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
    "pembahasan": {
-    "benar": "Empat infeksi menular lewat transfusi darah (IMLTD) yang wajib diskrining pada darah donor adalah Hepatitis B (1), HIV (2), Hepatitis C (3), dan sifilis/Treponema pallidum (4).",
+    "benar": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Empat infeksi menular lewat transfusi darah (IMLTD) yang wajib diskrining pada darah donor adalah Hepatitis B (1), HIV (2), Hepatitis C (3), dan sifilis/Treponema pallidum (4).",
     "opsi": {}
    },
    "tautanBagian": "pra-transfusi#uji-pratransfusi-imltd",

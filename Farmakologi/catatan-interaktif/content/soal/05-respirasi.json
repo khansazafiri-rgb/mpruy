@@ -80,7 +80,7 @@
    "subtopik": "obat-batuk",
    "stem": "Obat batuk yang menyebabkan konstipasi:",
    "opsi": {
-    "A": "Kodein (golongan opioid menurunkan motil usus)",
+    "A": "Kodein",
     "B": "Theophylline",
     "C": "Fentanil",
     "D": "Morfin",
@@ -1301,7 +1301,7 @@
    "subtopik": "antiinflamasi-asma-dan-gina",
    "stem": "Pasien asma yang menggunakan inhalasi albuterol 3×/minggu, maka obat yang dapat diberikan selanjutnya adalah golongan:",
    "opsi": {
-    "A": "ICS (Inhaled Corticosteroid)",
+    "A": "ICS",
     "B": "Methylxanthine",
     "C": "SABA",
     "D": "LABA",
@@ -1367,7 +1367,7 @@
    "subtopik": "antiinflamasi-asma-dan-gina",
    "stem": "Obat untuk mengontrol munculnya serangan asma bronkial:",
    "opsi": {
-    "A": "Fluticasone (profilaksis asma, kortikosteroid)",
+    "A": "Fluticasone",
     "B": "N-acetylcysteine",
     "C": "Loratadine",
     "D": "Cetirizine",

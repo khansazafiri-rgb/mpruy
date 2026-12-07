@@ -59,7 +59,7 @@
    "opsi": {
     "A": "Arsen",
     "B": "Merkuri",
-    "C": "Timbal (Plumbum)",
+    "C": "Timbal",
     "D": "Kadmium",
     "E": "Ozon"
    },
@@ -83,10 +83,10 @@
    "stem": "Temuan hematologis berupa anemia mikrositik hipokromik disertai gambaran basophilic stippling (bintik-bintik biru pada eritrosit) secara khas dijumpai pada keracunan...",
    "opsi": {
     "A": "Kadmium",
-    "B": "Merkuri (air raksa)",
+    "B": "Merkuri",
     "C": "Arsen",
     "D": "Karbon monoksida",
-    "E": "Plumbum (Timbal)"
+    "E": "Plumbum"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
@@ -109,7 +109,7 @@
    "opsi": {
     "A": "Kadmium",
     "B": "Karbon monoksida",
-    "C": "Timbal (Timah hitam)",
+    "C": "Timbal",
     "D": "Merkuri",
     "E": "Arsen"
    },
@@ -129,11 +129,11 @@
    "subtopik": "pengantar-polusi",
    "stem": "Nava (28 tahun) tinggal di kawasan perkotaan padat lalu lintas dan mengeluh batuk kronis, mengi (wheezing), serta sesak napas saat beraktivitas akibat peradangan saluran napas kecil dan eksaserbasi asma. Polutan udara utama yang paling memperburuk kondisi Nava adalah...",
    "opsi": {
-    "A": "Nitrogen oksida (NOx)",
+    "A": "Nitrogen oksida",
     "B": "Ozon (O3)",
-    "C": "Karbon monoksida (CO)",
-    "D": "Partikulat halus (PM2.5)",
-    "E": "Sulfur trioksida (SO3)"
+    "C": "Karbon monoksida",
+    "D": "Partikulat halus",
+    "E": "Sulfur trioksida"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
@@ -173,7 +173,7 @@
    "subtopik": "rokok-alkohol-obat",
    "stem": "Xeno (42 tahun), seorang pekerja industri kimia, mengalami paparan benzena kronis. Hasil pemeriksaan darah lengkap menunjukkan pansitopenia berat. Kelainan patologis yang dialami Xeno adalah...",
    "opsi": {
-    "A": "Depresi sumsum tulang (anemia aplastik)",
+    "A": "Depresi sumsum tulang",
     "B": "Polisitemia vera",
     "C": "Trombositosis esensial",
     "D": "Hemolisis intravaskular akut",
@@ -245,7 +245,7 @@
    "subtopik": "rokok-alkohol-obat",
    "stem": "Bahan kimia karsinogenik (pemicu kanker) yang terdapat pada asap rokok adalah berikut ini, KECUALI...",
    "opsi": {
-    "A": "Polycyclic aromatic hydrocarbon (PAH)",
+    "A": "Polycyclic aromatic hydrocarbon",
     "B": "Nitrosamin",
     "C": "Benzopyrene",
     "D": "Tar",
@@ -315,8 +315,8 @@
    "stem": "Paparan debu mineral kerja yang secara khas menyebabkan efusi pleura, adhesi pleura, serta plak fibrokalsifikasi pada pleura adalah...",
    "opsi": {
     "A": "Asbestosis",
-    "B": "Besi (siderosis)",
-    "C": "Karbon (antrakosis)",
+    "B": "Besi",
+    "C": "Karbon",
     "D": "Silika",
     "E": "Kadmium"
    },
@@ -405,7 +405,7 @@
     "A": "Heroin",
     "B": "Kokain",
     "C": "Metamfetamin",
-    "D": "Ganja (kanabinoid)",
+    "D": "Ganja",
     "E": "Barbiturat"
    },
    "kunci": "D",
@@ -426,7 +426,7 @@
    "opsi": {
     "A": "Atrofi otot rangka bergaris",
     "B": "Nekrosis hepatoseluler akut masif",
-    "C": "Jerawat (akne) berat",
+    "C": "Jerawat berat",
     "D": "Hipertrofi testis bilateral",
     "E": "Galaktorea pada pria"
    },

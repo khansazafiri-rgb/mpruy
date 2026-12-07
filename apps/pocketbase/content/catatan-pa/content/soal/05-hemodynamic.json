@@ -78,7 +78,7 @@
    "opsi": {
     "A": "Inflamasi akut",
     "B": "Inflamasi kronik",
-    "C": "Setelah operasi pengangkatan payudara (mastektomi)",
+    "C": "Setelah operasi pengangkatan payudara",
     "D": "Pascaradiasi lokal",
     "E": "Malnutrisi berat"
    },
@@ -98,7 +98,7 @@
    "subtopik": "edema",
    "stem": "Penurunan tekanan osmotik koloid plasma (hipoproteinemia) dapat dijumpai pada keadaan berikut, KECUALI...",
    "opsi": {
-    "A": "Glomerulopati dengan kehilangan protein (sindrom nefrotik)",
+    "A": "Glomerulopati dengan kehilangan protein",
     "B": "Sirosis hati",
     "C": "Hipoperfusi renal",
     "D": "Malnutrisi protein berat",
@@ -410,7 +410,7 @@
    "stem": "Nava (55 tahun) pascaoperasi perut besar mengeluh nyeri tekan dan bengkak pada tungkai kirinya selama seminggu terakhir sehingga sulit digerakkan. Pemeriksaan menunjukkan deep vein thrombosis (DVT) tungkai kiri. Faktor utama yang paling berkontribusi pada kondisi Nava adalah...",
    "opsi": {
     "A": "Konsumsi atropin",
-    "B": "Pelepasan oksida nitrat (NO)",
+    "B": "Pelepasan oksida nitrat",
     "C": "Imobilisasi berkepanjangan",
     "D": "Turbulensi aliran arteri koroner",
     "E": "Hiperkalsemia"
@@ -543,7 +543,7 @@
    "stem": "Kondisi berikut berkaitan dengan terjadinya syok hipovolemik, KECUALI...",
    "opsi": {
     "A": "Muntah hebat berkepanjangan",
-    "B": "Perdarahan masif (hemoragi)",
+    "B": "Perdarahan masif",
     "C": "Amoebiasis ringan tanpa diare profus",
     "D": "Diare cair profus",
     "E": "Luka bakar luas"

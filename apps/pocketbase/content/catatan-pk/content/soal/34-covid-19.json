@@ -15,13 +15,13 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
    "pembahasan": {
-    "benar": "Keempat pernyataan tentang COVID-19 benar: dapat memicu keadaan hiperkoagulabel (1), SARS-CoV-2 adalah virus +ssRNA (2) golongan betacoronavirus ordo Nidovirales (3), dan antibodi rapid test dapat bereaksi silang dengan SARS-CoV (4).",
+    "benar": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Keempat pernyataan tentang COVID-19 benar: dapat memicu keadaan hiperkoagulabel (1), SARS-CoV-2 adalah virus +ssRNA (2) golongan betacoronavirus ordo Nidovirales (3), dan antibodi rapid test dapat bereaksi silang dengan SARS-CoV (4).",
     "opsi": {}
    },
    "tautanBagian": "covid-19#patogenesis-klinis-modalitas",
@@ -43,11 +43,11 @@
    "subtopik": "naat-pcr-praanalitik-ct",
    "stem": "Aspek yang perlu diperhatikan saat pengiriman dan penyimpanan bahan spesimen untuk pemeriksaan virus COVID 19 ke laboratorium molekuler adalah sebagai berikut.",
    "opsi": {
-    "A": "Media transport virut (VTM) boleh disuhu 30’C",
+    "A": "Media transport virut boleh disuhu 30’C",
     "B": "Menjaga rantai dingin dengan styroform yang berisi ice gel agar mencapai suhu 4’C",
-    "C": "Media transport virus (VTM) yang berisi swab nasofaring pasien disimpan di freezer suhu -70’C",
+    "C": "Media transport virus yang berisi swab nasofaring pasien disimpan di freezer suhu -70’C",
     "D": "B dan C benar",
-    "E": "Media transport virus (VTM) dapat dimasukkan dalam plastik klip saja"
+    "E": "Media transport virus dapat dimasukkan dalam plastik klip saja"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
@@ -134,10 +134,10 @@
    "stem": "Jika terdapat suatu lokasi yang diduga terjangkit infeksi virus Corona (COVID-19), maka perlu dilakukan pemeriksaan (tracing dan testing) terhadap penduduk di lokasi tersebut. Peralatan habis pakai untuk menunjang pengambilan spesimen yang diperlukan untuk pemeriksaan PCR SARS-CoV-2 tersebut, yaitu : Pilih salah satu:",
    "opsi": {
     "A": "Media Carry-Blair",
-    "B": "Media transport virus (VTM)",
+    "B": "Media transport virus",
     "C": "Swab dacron saja",
     "D": "Sarung tangan medis",
-    "E": "Flocked swab dari bahan dacron, dan media transport virus (VTM)"
+    "E": "Flocked swab dari bahan dacron, dan media transport virus"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",

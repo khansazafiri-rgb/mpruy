@@ -64,7 +64,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Active transport (protein membran basal/simpor Na/I symporter)"
+     "text": "Active transport"
     },
     {
      "label": "B",
@@ -84,7 +84,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sel folikel tiroid mengambil iodida dari darah melalui sodium-iodide symporter yang memanfaatkan gradien natrium. Gradien tersebut dipertahankan oleh Na⁺/K⁺-ATPase sehingga prosesnya termasuk transpor aktif sekunder, bukan difusi pasif lipid. Mekanisme yang sama memungkinkan iodium radioaktif terkonsentrasi di jaringan tiroid.",
+   "explanation": "Jawaban lengkap: Active transport (protein membran basal/simpor Na/I symporter). Sel folikel tiroid mengambil iodida dari darah melalui sodium-iodide symporter yang memanfaatkan gradien natrium. Gradien tersebut dipertahankan oleh Na⁺/K⁺-ATPase sehingga prosesnya termasuk transpor aktif sekunder, bukan difusi pasif lipid. Mekanisme yang sama memungkinkan iodium radioaktif terkonsentrasi di jaringan tiroid.",
    "sources": [
     {
      "kind": "html",
@@ -272,7 +272,7 @@
     },
     {
      "label": "B",
-     "text": "Obat A mengalami sekuestrasi (penimbunan) dalam jaringan"
+     "text": "Obat A mengalami sekuestrasi dalam jaringan"
     },
     {
      "label": "C",
@@ -745,7 +745,7 @@
     },
     {
      "label": "E",
-     "text": "50% (catatan: 4,86/5,4 × 100% = 90%)"
+     "text": "50%"
     }
    ],
    "answer": "C",
@@ -996,11 +996,11 @@
     },
     {
      "label": "D",
-     "text": "Satuan yang digunakan yaitu menit (minute)"
+     "text": "Satuan yang digunakan yaitu menit"
     },
     {
      "label": "E",
-     "text": "Satuan yang digunakan yaitu hari (day)"
+     "text": "Satuan yang digunakan yaitu hari"
     }
    ],
    "answer": "C",
@@ -1145,11 +1145,11 @@
     },
     {
      "label": "C",
-     "text": "Menurunnya jumlah reseptor (down regulation)"
+     "text": "Menurunnya jumlah reseptor"
     },
     {
      "label": "D",
-     "text": "Meningkatnya jumlah reseptor (up regulation)"
+     "text": "Meningkatnya jumlah reseptor"
     },
     {
      "label": "E",
@@ -1157,7 +1157,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Up-regulation (peningkatan jumlah/densitas reseptor): Terjadi akibat paparan antagonis reseptor jangka panjang. Contoh klasik: pemakaian β-blocker (atenolol) jangka panjang meningkatkan jumlah reseptor β1 jantung; jika dihentikan mendadak, katekolamin endogen membanjiri reseptor yang berlebih → takiaritmia rebound hebat! (Catatan: pada terdapat kalimat pembuka \"penggunaan agonis... menyebabkan up-regulation\", namun kunci yang benar dan sesuai fisiologi adalah takiaritmia akibat penghentian mendadak β-blocker).",
+   "explanation": "Jawaban lengkap: Meningkatnya jumlah reseptor (up regulation). Up-regulation (peningkatan jumlah/densitas reseptor): Terjadi akibat paparan antagonis reseptor jangka panjang. Contoh klasik: pemakaian β-blocker (atenolol) jangka panjang meningkatkan jumlah reseptor β1 jantung; jika dihentikan mendadak, katekolamin endogen membanjiri reseptor yang berlebih → takiaritmia rebound hebat! (Catatan: pada terdapat kalimat pembuka \"penggunaan agonis... menyebabkan up-regulation\", namun kunci yang benar dan sesuai fisiologi adalah takiaritmia akibat penghentian mendadak β-blocker).",
    "sources": [
     {
      "kind": "html",
@@ -2930,11 +2930,11 @@
     },
     {
      "label": "C",
-     "text": "Sirolimus (myelosuppressant)"
+     "text": "Sirolimus"
     },
     {
      "label": "D",
-     "text": "Tacrolimus (efek neurotoxic)"
+     "text": "Tacrolimus"
     },
     {
      "label": "E",
@@ -2942,7 +2942,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Tacrolimus + Phenytoin — Interaksi farmakokinetik/metabolisme (CYP3A4) & toksisitas SSP — Meningkatkan risiko neurotoksisitas dan kejang (seizure).",
+   "explanation": "Jawaban lengkap: Tacrolimus (efek neurotoxic). Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Tacrolimus + Phenytoin — Interaksi farmakokinetik/metabolisme (CYP3A4) & toksisitas SSP — Meningkatkan risiko neurotoksisitas dan kejang (seizure).",
    "sources": [
     {
      "kind": "html",
@@ -3040,7 +3040,7 @@
     },
     {
      "label": "E",
-     "text": "Ketoconazole merupakan inhibitor Phosphodiesterase (PDE)"
+     "text": "Ketoconazole merupakan inhibitor Phosphodiesterase"
     }
    ],
    "answer": "D",
@@ -3823,7 +3823,7 @@
     },
     {
      "label": "B",
-     "text": "Menimbulkan hipertensi dan bradikardi (hipotensi, takikardi)"
+     "text": "Menimbulkan hipertensi dan bradikardi"
     },
     {
      "label": "C",
@@ -4584,11 +4584,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Tyrosine Hydroxylase (TH)"
+     "text": "Tyrosine Hydroxylase"
     },
     {
      "label": "B",
-     "text": "Norepinephrine Transporter (NET)"
+     "text": "Norepinephrine Transporter"
     },
     {
      "label": "C",
@@ -4596,11 +4596,11 @@
     },
     {
      "label": "D",
-     "text": "Catechol-O-methyltransferase (COMT)"
+     "text": "Catechol-O-methyltransferase"
     },
     {
      "label": "E",
-     "text": "Monamine Oxidase (MAO)"
+     "text": "Monamine Oxidase"
     }
    ],
    "answer": "B",
@@ -5659,7 +5659,7 @@
     },
     {
      "label": "B",
-     "text": "Neuromuscular end plate (peristaltik usus ↑)"
+     "text": "Neuromuscular end plate"
     },
     {
      "label": "C",
@@ -5675,7 +5675,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
+   "explanation": "Jawaban lengkap: Neuromuscular end plate (peristaltik usus ↑). Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
    "sources": [
     {
      "kind": "html",
@@ -6334,7 +6334,7 @@
     },
     {
      "label": "E",
-     "text": "Hyoscine (scopolamine)"
+     "text": "Hyoscine"
     }
    ],
    "answer": "A",
@@ -7864,7 +7864,7 @@
     },
     {
      "label": "E",
-     "text": "Hyoscine (scopolamine)"
+     "text": "Hyoscine"
     }
    ],
    "answer": "A",
@@ -9484,7 +9484,7 @@
     },
     {
      "label": "B",
-     "text": "Neuromuscular end plate (peristaltik usus ↑)"
+     "text": "Neuromuscular end plate"
     },
     {
      "label": "C",
@@ -9500,7 +9500,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
+   "explanation": "Jawaban lengkap: Neuromuscular end plate (peristaltik usus ↑). Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
    "sources": [
     {
      "kind": "html",
@@ -10245,7 +10245,7 @@
     },
     {
      "label": "E",
-     "text": "Hyoscine (scopolamine)"
+     "text": "Hyoscine"
     }
    ],
    "answer": "A",
@@ -11861,11 +11861,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Aktivasi peroxisome proliferator-activated receptors (PPARs)"
+     "text": "Aktivasi peroxisome proliferator-activated receptors"
     },
     {
      "label": "B",
-     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit"
+     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit"
     },
     {
      "label": "C",
@@ -11873,11 +11873,11 @@
     },
     {
      "label": "D",
-     "text": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)"
+     "text": "Inhibisi enzim diacylglycerol acyltransferase-2"
     },
     {
      "label": "E",
-     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9"
     }
    ],
    "answer": "B",
@@ -11912,7 +11912,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)"
+     "text": "Inhibisi enzim diacylglycerol acyltransferase-2"
     },
     {
      "label": "B",
@@ -11920,15 +11920,15 @@
     },
     {
      "label": "C",
-     "text": "Aktivasi peroxisome proliferator-activated receptors (PPARs)"
+     "text": "Aktivasi peroxisome proliferator-activated receptors"
     },
     {
      "label": "D",
-     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9"
     },
     {
      "label": "E",
-     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit"
+     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit"
     }
    ],
    "answer": "D",
@@ -12234,7 +12234,7 @@
     },
     {
      "label": "E",
-     "text": "Stimulasi proliferators-activated receptor (PPAR alfa)"
+     "text": "Stimulasi proliferators-activated receptor"
     }
    ],
    "answer": "C",
@@ -14293,11 +14293,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Aktivasi peroxisome proliferator-activated receptors (PPARs)"
+     "text": "Aktivasi peroxisome proliferator-activated receptors"
     },
     {
      "label": "B",
-     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit"
+     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit"
     },
     {
      "label": "C",
@@ -14305,11 +14305,11 @@
     },
     {
      "label": "D",
-     "text": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)"
+     "text": "Inhibisi enzim diacylglycerol acyltransferase-2"
     },
     {
      "label": "E",
-     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9"
     }
    ],
    "answer": "B",
@@ -14344,7 +14344,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)"
+     "text": "Inhibisi enzim diacylglycerol acyltransferase-2"
     },
     {
      "label": "B",
@@ -14352,15 +14352,15 @@
     },
     {
      "label": "C",
-     "text": "Aktivasi peroxisome proliferator-activated receptors (PPARs)"
+     "text": "Aktivasi peroxisome proliferator-activated receptors"
     },
     {
      "label": "D",
-     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9"
     },
     {
      "label": "E",
-     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit"
+     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit"
     }
    ],
    "answer": "D",
@@ -14889,11 +14889,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Aktivasi peroxisome proliferator-activated receptors (PPARs)"
+     "text": "Aktivasi peroxisome proliferator-activated receptors"
     },
     {
      "label": "B",
-     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit"
+     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit"
     },
     {
      "label": "C",
@@ -14901,11 +14901,11 @@
     },
     {
      "label": "D",
-     "text": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)"
+     "text": "Inhibisi enzim diacylglycerol acyltransferase-2"
     },
     {
      "label": "E",
-     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9"
     }
    ],
    "answer": "B",
@@ -15297,11 +15297,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Aktivasi peroxisome proliferator-activated receptors (PPARs)"
+     "text": "Aktivasi peroxisome proliferator-activated receptors"
     },
     {
      "label": "B",
-     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit"
+     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit"
     },
     {
      "label": "C",
@@ -15309,11 +15309,11 @@
     },
     {
      "label": "D",
-     "text": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)"
+     "text": "Inhibisi enzim diacylglycerol acyltransferase-2"
     },
     {
      "label": "E",
-     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9"
     }
    ],
    "answer": "B",
@@ -15348,7 +15348,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)"
+     "text": "Inhibisi enzim diacylglycerol acyltransferase-2"
     },
     {
      "label": "B",
@@ -15356,15 +15356,15 @@
     },
     {
      "label": "C",
-     "text": "Aktivasi peroxisome proliferator-activated receptors (PPARs)"
+     "text": "Aktivasi peroxisome proliferator-activated receptors"
     },
     {
      "label": "D",
-     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9"
     },
     {
      "label": "E",
-     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit"
+     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit"
     }
    ],
    "answer": "D",
@@ -15893,11 +15893,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Aktivasi peroxisome proliferator-activated receptors (PPARs)"
+     "text": "Aktivasi peroxisome proliferator-activated receptors"
     },
     {
      "label": "B",
-     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit"
+     "text": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit"
     },
     {
      "label": "C",
@@ -15905,11 +15905,11 @@
     },
     {
      "label": "D",
-     "text": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)"
+     "text": "Inhibisi enzim diacylglycerol acyltransferase-2"
     },
     {
      "label": "E",
-     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+     "text": "Inhibisi proprotein convertase subtilisin/kexin type 9"
     }
    ],
    "answer": "B",
@@ -16250,7 +16250,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Kodein (golongan opioid menurunkan motil usus)"
+     "text": "Kodein"
     },
     {
      "label": "B",
@@ -16270,7 +16270,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antitusif Opioid (Sentral) — Kodein, Etilmorfin — Menekan pusat batuk di medula (SSP) — HANYA untuk batuk kering (JANGAN untuk batuk berdahak,!). Efek samping khas opioid: konstipasi (menurunkan motilitas usus), sedasi, potensi adiksi/depresi napas.",
+   "explanation": "Jawaban lengkap: Kodein (golongan opioid menurunkan motil usus). Antitusif Opioid (Sentral) — Kodein, Etilmorfin — Menekan pusat batuk di medula (SSP) — HANYA untuk batuk kering (JANGAN untuk batuk berdahak,!). Efek samping khas opioid: konstipasi (menurunkan motilitas usus), sedasi, potensi adiksi/depresi napas.",
    "sources": [
     {
      "kind": "html",
@@ -18443,7 +18443,7 @@
    "options": [
     {
      "label": "A",
-     "text": "ICS (Inhaled Corticosteroid)"
+     "text": "ICS"
     },
     {
      "label": "B",
@@ -18545,7 +18545,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Fluticasone (profilaksis asma, kortikosteroid)"
+     "text": "Fluticasone"
     },
     {
      "label": "B",
@@ -18565,7 +18565,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Fluticasone (sering kombinasi Salmeterol/Fluticasone untuk asma kronik), Budesonide (inhaler/kombinasi Budesonide/Formoterol), Triamcinolone (inhalasi/semprot hidung), Beclomethasone, Ciclesonide. (Catatan: Betamethasone & Dexamethasone adalah glukokortikoid sistemik, bukan sediaan ICS rutin!).",
+   "explanation": "Jawaban lengkap: Fluticasone (profilaksis asma, kortikosteroid). Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Fluticasone (sering kombinasi Salmeterol/Fluticasone untuk asma kronik), Budesonide (inhaler/kombinasi Budesonide/Formoterol), Triamcinolone (inhalasi/semprot hidung), Beclomethasone, Ciclesonide. (Catatan: Betamethasone & Dexamethasone adalah glukokortikoid sistemik, bukan sediaan ICS rutin!).",
    "sources": [
     {
      "kind": "html",
@@ -20161,7 +20161,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Cisplatin (bersifat nefrotoksik sehingga pemberiannya secara agresif intravena, sekarang digantikan carboplatin)"
+     "text": "Cisplatin"
     },
     {
      "label": "B",
@@ -20181,7 +20181,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antikanker (Bab 18): nefrotoksik Ca testis = Cisplatin; fibrosis paru pada regimen ABVD = Bleomycin; Vincristine = hambat polimerisasi tubulin & specific cell cycle; vinca alkaloid = (1) Vincristine, (2) Vinorelbine, (3) Vinblastine; Methotrexate = hambat DHFR untuk koriokarsinoma/RA/psoriasis; Trastuzumab = down regulation HER2.",
+   "explanation": "Jawaban lengkap: Cisplatin (bersifat nefrotoksik sehingga pemberiannya secara agresif intravena, sekarang digantikan carboplatin). Antikanker (Bab 18): nefrotoksik Ca testis = Cisplatin; fibrosis paru pada regimen ABVD = Bleomycin; Vincristine = hambat polimerisasi tubulin & specific cell cycle; vinca alkaloid = (1) Vincristine, (2) Vinorelbine, (3) Vinblastine; Methotrexate = hambat DHFR untuk koriokarsinoma/RA/psoriasis; Trastuzumab = down regulation HER2.",
    "sources": [
     {
      "kind": "html",
@@ -20271,7 +20271,7 @@
     },
     {
      "label": "C",
-     "text": "Bleomycin (efek samping berupa fibrosis paru)"
+     "text": "Bleomycin"
     },
     {
      "label": "D",
@@ -20283,7 +20283,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Bleomycin (regimen ABVD) → efek samping khas fibrosis paru; Cisplatin → nefrotoksik; Vincristine → hambat tubulin; Methotrexate → hambat DHFR; Trastuzumab → down regulation HER2.",
+   "explanation": "Jawaban lengkap: Bleomycin (efek samping berupa fibrosis paru). Bleomycin (regimen ABVD) → efek samping khas fibrosis paru; Cisplatin → nefrotoksik; Vincristine → hambat tubulin; Methotrexate → hambat DHFR; Trastuzumab → down regulation HER2.",
    "sources": [
     {
      "kind": "html",
@@ -20738,7 +20738,7 @@
     },
     {
      "label": "E",
-     "text": "Pasien tersebut dikategorikan sebagai pasien dengan multidrug resisten (MDR)"
+     "text": "Pasien tersebut dikategorikan sebagai pasien dengan multidrug resisten"
     }
    ],
    "answer": "A",
@@ -21232,7 +21232,7 @@
     },
     {
      "label": "D",
-     "text": "Menghambat DNA polimerase yang diarahkan oleh RNA virus (reverse transcriptase)"
+     "text": "Menghambat DNA polimerase yang diarahkan oleh RNA virus"
     },
     {
      "label": "E",
@@ -21616,7 +21616,7 @@
     },
     {
      "label": "B",
-     "text": "Ribavirin: Analog Guanosine, menghambat sintesis mRNA virus (anti Influenza)"
+     "text": "Ribavirin: Analog Guanosine, menghambat sintesis mRNA virus"
     },
     {
      "label": "C",
@@ -23637,11 +23637,11 @@
     },
     {
      "label": "E",
-     "text": "Immunoglobulin Intravena (di Katzung efeknya imunosupresif, bisa untuk penyakit yang berhubungan dengan imun tinggi)"
+     "text": "Immunoglobulin Intravena"
     }
    ],
    "answer": "E",
-   "explanation": "Garam Iodida: Larutan Lugol (iodin + KI) & SSKI — Menghambat iodinasi tirosin dan menghambat pelepasan/proteolisis hormon tiroid (efek Wolff-Chaikoff); mengecilkan vaskularisasi kelenjar — Onset cepat (2-7 hari). Dipakai pada badai tiroid (thyroid storm) dan persiapan sebelum reseksi bedah tiroid hiperaktif — Ruam, demam obat, rasa logam di mulut, gangguan perdarahan, jarang anafilaksis.",
+   "explanation": "Jawaban lengkap: Immunoglobulin Intravena (di Katzung efeknya imunosupresif, bisa untuk penyakit yang berhubungan dengan imun tinggi). Garam Iodida: Larutan Lugol (iodin + KI) & SSKI — Menghambat iodinasi tirosin dan menghambat pelepasan/proteolisis hormon tiroid (efek Wolff-Chaikoff); mengecilkan vaskularisasi kelenjar — Onset cepat (2-7 hari). Dipakai pada badai tiroid (thyroid storm) dan persiapan sebelum reseksi bedah tiroid hiperaktif — Ruam, demam obat, rasa logam di mulut, gangguan perdarahan, jarang anafilaksis.",
    "sources": [
     {
      "kind": "html",
@@ -24973,7 +24973,7 @@
     },
     {
      "label": "B",
-     "text": "Cephalosporin (jangan memilih golongan cephalosporin karena pasien punya riwayat alergi amoxicillin)"
+     "text": "Cephalosporin"
     },
     {
      "label": "C",
@@ -26300,7 +26300,7 @@
    "options": [
     {
      "label": "A",
-     "text": "ACT (Artemisinin Combination Therapy)"
+     "text": "ACT"
     },
     {
      "label": "B",
@@ -26320,7 +26320,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Malaria P. falciparum (resisten klorokuin) — ACT (Artemisinin-based Combination Therapy): Dihydroartemisinin-piperaquine (DHP) + Primaquine (standar Indonesia) atau Artesunat + Amodiakuin/Lumefantrin + Primaquine — Artemisinin membunuh skizon darah sangat cepat; obat pasangan mencegah resistensi; primakuin (dosis tunggal) sebagai gametosida memutus penularan.",
+   "explanation": "Jawaban lengkap: ACT (Artemisinin Combination Therapy). Malaria P. falciparum (resisten klorokuin) — ACT (Artemisinin-based Combination Therapy): Dihydroartemisinin-piperaquine (DHP) + Primaquine (standar Indonesia) atau Artesunat + Amodiakuin/Lumefantrin + Primaquine — Artemisinin membunuh skizon darah sangat cepat; obat pasangan mencegah resistensi; primakuin (dosis tunggal) sebagai gametosida memutus penularan.",
    "sources": [
     {
      "kind": "html",
@@ -26924,7 +26924,7 @@
     },
     {
      "label": "D",
-     "text": "Minum obat dengan kombinasi penghambat p-glikoprotein (P-gp)"
+     "text": "Minum obat dengan kombinasi penghambat p-glikoprotein"
     },
     {
      "label": "E",
@@ -29173,11 +29173,11 @@
     },
     {
      "label": "E",
-     "text": "Psikotropika (phenobarbital termasuk psikotropika)"
+     "text": "Psikotropika"
     }
    ],
    "answer": "E",
-   "explanation": "Pengaturan pengulangan resep (ITER / N.I.), pembuatan salinan resep (apograph), dan warna etiket memastikan kesinambungan terapi penyakit kronik sekaligus mencegah penyalahgunaan obat. Larangan pengulangan dengan apograph: Resep yang mengandung Narkotika atau Psikotropika (contoh: Phenobarbital) TIDAK boleh diulang memakai salinan resep/apograph!",
+   "explanation": "Jawaban lengkap: Psikotropika (phenobarbital termasuk psikotropika). Pengaturan pengulangan resep (ITER / N.I.), pembuatan salinan resep (apograph), dan warna etiket memastikan kesinambungan terapi penyakit kronik sekaligus mencegah penyalahgunaan obat. Larangan pengulangan dengan apograph: Resep yang mengandung Narkotika atau Psikotropika (contoh: Phenobarbital) TIDAK boleh diulang memakai salinan resep/apograph!",
    "sources": [
     {
      "kind": "html",

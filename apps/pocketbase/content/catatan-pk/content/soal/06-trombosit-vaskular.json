@@ -73,8 +73,8 @@
    "stem": "Penurunan fungsi agregasi trombosit terjadi pada:",
    "opsi": {
     "A": "Von Willebrand",
-    "B": "Glanzman (GP IIbIIIa)",
-    "C": "Bernard Soulier (GP Ib)",
+    "B": "Glanzman",
+    "C": "Bernard Soulier",
     "D": "Wiskott Aldrich",
     "E": "Hermansky Pudlak"
    },
@@ -82,7 +82,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
    "pembahasan": {
-    "benar": "Trombastenia Glanzmann disebabkan defisiensi kompleks glikoprotein GP IIb/IIIa sehingga terjadi gangguan agregasi trombosit, sedangkan Bernard-Soulier adalah gangguan adhesi (GP Ib).",
+    "benar": "Jawaban lengkap: Glanzman (GP IIbIIIa). Trombastenia Glanzmann disebabkan defisiensi kompleks glikoprotein GP IIb/IIIa sehingga terjadi gangguan agregasi trombosit, sedangkan Bernard-Soulier adalah gangguan adhesi (GP Ib).",
     "opsi": {}
    },
    "tautanBagian": "trombosit-vaskular#gangguan-fungsi-herediter",
@@ -409,13 +409,13 @@
     "B": "Trombositopenia",
     "C": "PPT memanjang",
     "D": "Masa perdarahan memanjang akibat kelainan agregasi trombosit",
-    "E": "Tes retraksi bekuan (clot retraction) negatif dengan kelainan agregasi trombosit"
+    "E": "Tes retraksi bekuan negatif dengan kelainan agregasi trombosit"
    },
    "kunci": "E",
    "status_kunci": "meragukan",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
    "pembahasan": {
-    "benar": "Pada Glanzmann thrombasthenia (defek GP IIb/IIIa), jumlah trombosit, PT, dan APTT normal, tetapi terdapat gangguan agregasi trombosit, masa perdarahan memanjang, dan tes retraksi bekuan negatif/terganggu.",
+    "benar": "Jawaban lengkap: Tes retraksi bekuan (clot retraction) negatif dengan kelainan agregasi trombosit. Pada Glanzmann thrombasthenia (defek GP IIb/IIIa), jumlah trombosit, PT, dan APTT normal, tetapi terdapat gangguan agregasi trombosit, masa perdarahan memanjang, dan tes retraksi bekuan negatif/terganggu.",
     "opsi": {}
    },
    "tautanBagian": "trombosit-vaskular#gangguan-fungsi-herediter",
@@ -500,7 +500,7 @@
    "stem": "Pada penyakit Glanzmann, dapat dijumpai hasil pemeriksaan sebagai berikut:",
    "opsi": {
     "A": "Masa perdarahan memanjang akibar kelainan agregasi trombosit",
-    "B": "Tes retraksi (clot retraction) positif",
+    "B": "Tes retraksi positif",
     "C": "Trombositopenia",
     "D": "PPT memanjang",
     "E": "APTT memanjang"

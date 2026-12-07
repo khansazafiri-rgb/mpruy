@@ -34,7 +34,7 @@
    "opsi": {
     "A": "Jantung",
     "B": "Ginjal",
-    "C": "Hati (hepar)",
+    "C": "Hati",
     "D": "Paru-paru",
     "E": "Lambung"
    },
@@ -261,7 +261,7 @@
     "A": "Reaksi hipersensitivitas tipe I",
     "B": "Reaksi hipersensitivitas tipe II",
     "C": "Reaksi hipersensitivitas tipe III",
-    "D": "Reaksi hipersensitivitas tipe IV (DTH)",
+    "D": "Reaksi hipersensitivitas tipe IV",
     "E": "Imunodefisiensi primer"
    },
    "kunci": "B",
@@ -283,7 +283,7 @@
     "A": "Sel NK",
     "B": "Makrofag limpa",
     "C": "IgE",
-    "D": "Komplemen (MAC)",
+    "D": "Komplemen",
     "E": "Sel mast"
    },
    "kunci": "D",
@@ -346,7 +346,7 @@
    "subtopik": "imunitas-dasar",
    "stem": "Molekul Human Leukocyte Antigen (HLA) yang berfungsi mempresentasikan peptida antigen endogen (intraseluler) kepada limfosit T sitotoksik CD8+ adalah...",
    "opsi": {
-    "A": "HLA kelas I (HLA-A, HLA-B, HLA-C)",
+    "A": "HLA kelas I",
     "B": "HLA-DQ",
     "C": "HLA-DP",
     "D": "HLA-DR",
@@ -371,11 +371,11 @@
    "subtopik": "autoimun-transplantasi",
    "stem": "Kondisi imunodefisiensi sekunder atau disregulasi imun yang berkaitan erat dengan penyakit autoimun sistemik dijumpai pada penderita...",
    "opsi": {
-    "A": "Delayed-type hypersensitivity (DTH) fisiologis",
+    "A": "Delayed-type hypersensitivity fisiologis",
     "B": "Infeksi virus influenza ringan",
     "C": "Stres psikologis ringan",
     "D": "Alergi rinitis musiman",
-    "E": "Systemic Lupus Erythematosus (SLE)"
+    "E": "Systemic Lupus Erythematosus"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
@@ -393,8 +393,8 @@
    "subtopik": "autoimun-transplantasi",
    "stem": "Pernyataan berikut ini yang benar mengenai mekanisme patogenesis terjadinya penyakit autoimun adalah...",
    "opsi": {
-    "A": "Adanya gangguan pada sistem barier anatomis (sequestrated antigen)",
-    "B": "Adanya kesamaan epitop antara antigen mikroba dengan sel tubuh (molecular mimicry)",
+    "A": "Adanya gangguan pada sistem barier anatomis",
+    "B": "Adanya kesamaan epitop antara antigen mikroba dengan sel tubuh",
     "C": "Dapat dipicu oleh infeksi kronis tertentu seperti Mycobacterium pada individu rentan",
     "D": "Antigen tubuh yang pada masa embrional tersembunyi dan tidak dikenalkan kepada sistem imun",
     "E": "Semua jawaban benar"
@@ -438,7 +438,7 @@
    "stem": "Selain reseptor utama CD4 pada permukaan sel limfosit T, masuknya virus HIV ke dalam sel inang juga memerlukan koreseptor kemokin spesifik berupa...",
    "opsi": {
     "A": "CD8 dan CD28",
-    "B": "CD95 (Fas)",
+    "B": "CD95",
     "C": "CCR5 atau CXCR4",
     "D": "CD19 dan CD20",
     "E": "MHC kelas II"

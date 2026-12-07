@@ -877,7 +877,7 @@
    "stem": "Wanita 28th datang ke poliklinik dengan keluhan nyeri di kemaluan. Pada pemeriksaan di daoatkan vesikel bergerombol pada vulva vaginalis. Diagnosis penyakit tersebut adalah Herpes simplex. Obat yang digunakan:",
    "opsi": {
     "A": "Amantadine: Mencegah uncoating dari virus influenza",
-    "B": "Ribavirin: Analog Guanosine, menghambat sintesis mRNA virus(anti Influenza)",
+    "B": "Ribavirin: Analog Guanosine, menghambat sintesis mRNA virus",
     "C": "Acyclovir: Menghambat DNApolimerase, sintesis DNA virus terhambat",
     "D": "Zidovudine: Obat retrovirus NRTI",
     "E": "Indinavir:"
@@ -1211,7 +1211,7 @@
     "A": "Menghambat fusi virus dan membran sel",
     "B": "Mencegah integrasi gen proviral ke dalam DNA manusia",
     "C": "Menghambat protease HIV untuk mengurangi produksi partikel infeksi HIV",
-    "D": "Menghambat DNA polimerase yang diarahkan oleh RNA virus (reverse transcriptase)",
+    "D": "Menghambat DNA polimerase yang diarahkan oleh RNA virus",
     "E": "Langsung memblokir DNA polimerase yang bergantung pada RNA dan DNA"
    },
    "kunci": "C",

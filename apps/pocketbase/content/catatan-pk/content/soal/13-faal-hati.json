@@ -103,7 +103,7 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",
@@ -187,11 +187,11 @@
    "subtopik": "enzim-hepatoseluler-kolestasis",
    "stem": "Pemeriksaan Tes Fungsi Hati yang dapat digunakan untuk menilai integritas seluler sel hati adalah",
    "opsi": {
-    "A": "ALP (Alkali Phosphatase)",
+    "A": "ALP",
     "B": "Albumin",
     "C": "SGOT, SGPT",
     "D": "Bilirubin",
-    "E": "PPT (Plasma Prothrombin Time)"
+    "E": "PPT"
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",
@@ -217,7 +217,7 @@
    "stem": "Pemeriksaan Tes Fungsi hati yang dapat digunakan untuk menilai fungsi sintesis liver adalah",
    "opsi": {
     "A": "SGPT",
-    "B": "PPT (plasma prothrombin time)",
+    "B": "PPT",
     "C": "GGT",
     "D": "SGOT",
     "E": "Cholinesterase"
@@ -253,7 +253,7 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "D",
    "status_kunci": "meragukan",

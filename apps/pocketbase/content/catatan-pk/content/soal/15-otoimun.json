@@ -103,9 +103,9 @@
    "opsi": {
     "A": "Dermatitis kontak",
     "B": "Reaksi anafilaksis sistemik",
-    "C": "Sistemik Lupus Eritematosus (SLE)",
+    "C": "Sistemik Lupus Eritematosus",
     "D": "Alergi makanan",
-    "E": "Hemolytic disease of the fetus and newborn (HDFN)"
+    "E": "Hemolytic disease of the fetus and newborn"
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",
