@@ -32650,7 +32650,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Uji Benedict menggunakan reduksi ion tembaga untuk mendeteksi gula pereduksi setelah pemanasan. Protokol praktikum yang umum memakai sekitar lima mililiter reagen dengan lima sampai delapan tetes urin. Hasil bukan pemeriksaan glukosa yang sepenuhnya spesifik, karena zat pereduksi lain juga dapat bereaksi.",
+   "explanation": "**Kenapa benar:** Uji Benedict memakai reagen berlebih (sekitar lima mL) dengan urin hanya lima sampai delapan tetes, karena glukosa dalam jumlah kecil harus mereduksi ion kupri saat dipanaskan sehingga warna berubah dari biru ke hijau, kuning, hingga merah bata.\n**Opsi lain:** urin dalam volume besar dengan reagen sedikit, atau perbandingan satu banding satu, membuat reagen tidak cukup mendeteksi reduksi dan hasilnya tidak terstandar.",
    "sources": [
     {
      "kind": "pdf",
@@ -32692,7 +32692,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Cystatin C berasal dari sel berinti, difiltrasi oleh glomerulus, lalu direabsorpsi dan dikatabolisme di tubulus proksimal. Kadarnya relatif kurang dipengaruhi massa otot dibanding kreatinin, tetapi tetap dapat dipengaruhi faktor non-GFR seperti steroid, gangguan tiroid, dan inflamasi. Karena itu klaim bahwa penanda ini tidak memiliki faktor perancu perlu dihindari.",
+   "explanation": "**Kenapa benar:** Cystatin C dibuat semua sel berinti dengan laju konstan, berukuran kecil sehingga bebas difiltrasi di glomerulus, lalu diserap dan dikatabolisme seluruhnya di tubulus proksimal, sehingga tidak kembali ke darah dan kadar serumnya mencerminkan GFR.\n**Opsi lain:** sekresi aktif oleh tubulus atau reabsorbsi utuh akan mengacaukan hubungan dengan GFR; produksi khusus sel ginjal salah; massa otot dan asupan protein ciri kreatinin, bukan cystatin C.",
    "sources": [
     {
      "kind": "pdf",
@@ -32739,7 +32739,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Cystatin C berasal dari sel berinti, difiltrasi oleh glomerulus, lalu direabsorpsi dan dikatabolisme di tubulus proksimal. Kadarnya relatif kurang dipengaruhi massa otot dibanding kreatinin, tetapi tetap dapat dipengaruhi faktor non-GFR seperti steroid, gangguan tiroid, dan inflamasi. Karena itu klaim bahwa penanda ini tidak memiliki faktor perancu perlu dihindari.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Secara konsep, cystatin C dibuat semua sel berinti dengan laju konstan sehingga kurang dipengaruhi massa otot, umur, dan ras dibanding kreatinin; pernyataan sedikit terpengaruh umur dan ras paling mendekati sifat tersebut.\n**Opsi lain:** difiltrasi bebas memang benar tetapi bukan kelebihan dibanding kreatinin yang juga difiltrasi; sekresi serum konstan keliru; klaim tidak terpengaruh sama sekali terlalu mutlak; tidak dikatabolisme di tubulus keliru karena justru dikatabolisme di sana.\n**Catatan:** kunci kosong dan opsi bertumpang tindih; kemungkinan kunci sumber adalah opsi yang mengatakan sedikit dipengaruhi umur dan ras.",
    "sources": [
     {
      "kind": "pdf",
@@ -32798,7 +32798,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Zat ideal untuk uji klirens ginjal (GFR) harus difiltrasi bebas di glomerulus (1), tidak direabsorbsi, tidak disekresi di tubulus (3), dan tidak dimetabolisme di ginjal.",
+   "explanation": "**Kenapa benar:** Zat penanda klirens GFR yang ideal harus difiltrasi bebas di glomerulus, tidak direabsorbsi, tidak disekresi, dan tidak dimetabolisme di ginjal, sehingga seluruh yang masuk ke urin berasal dari filtrasi dan laju pembersihannya sama dengan GFR.\n**Opsi lain:** reabsorbsi akan menurunkan jumlah di urin dan metabolisme di ginjal menghilangkan zat, sehingga keduanya membuat klirens tidak lagi mewakili GFR; karena itu hanya pernyataan filtrasi bebas dan tidak disekresi yang benar.",
    "sources": [
     {
      "kind": "pdf",
@@ -32840,7 +32840,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Klirens kreatinin dihitung dari kadar kreatinin urin, laju aliran urin, dan kreatinin plasma. Pengumpulan yang tidak lengkap atau pengosongan kandung kemih yang tidak memadai dapat menyebabkan hasil keliru. Volume urin kecil bukan otomatis bukti salah pemeriksaan, sehingga ambang dua mililiter per menit dalam pilihan perlu dikaitkan dengan protokol uji yang dimaksud.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Klirens kreatinin bergantung pada kelengkapan pengumpulan urin; produksi urin di bawah dua mL per menit menandakan aliran rendah atau pengumpulan tidak adekuat sehingga hasil mudah keliru.\n**Opsi lain:** minum cukup, aktivitas terkendali, dan pengumpulan 24 jam justru prosedur yang benar; produksi urin lima mL per menit adalah volume wajar yang tidak menimbulkan kesalahan.\n**Catatan:** kunci kosong; opsi volume urin kecil dipilih sebagai jawaban paling masuk akal dan perlu diverifikasi dengan sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -32898,7 +32898,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Rumus Cockcroft–Gault memperkirakan klirens kreatinin sebagai (140 dikurangi umur) dikali berat badan, dibagi 72 dikali kreatinin serum dalam mg/dL, lalu dikalikan 0,85 untuk perempuan. Hasilnya adalah perkiraan klirens kreatinin, bukan persamaan eGFR terindeks luas permukaan tubuh yang sama dengan CKD-EPI.",
+   "explanation": "**Kenapa benar:** Rumus Cockcroft-Gault menghitung klirens kreatinin sebagai (140 dikurangi umur) dikali berat badan dibagi 72 dikali kreatinin serum, lalu dikali 0,85 untuk perempuan karena massa ototnya lebih kecil sehingga kreatininnya lebih rendah.\n**Opsi lain:** faktor 0,85 untuk pria salah; menukar umur dan berat badan salah karena umur justru mengurangi nilai; konstanta 7,2 dan tinggi badan sebagai pengganti berat badan bukan bagian rumus ini.",
    "sources": [
     {
      "kind": "pdf",
@@ -32991,7 +32991,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Pada dewasa muda sehat (mahasiswa) dengan proteinuria ringan (+1) insidental, perlu disingkirkan proteinuria fungsional/ortostatik dengan mengulang pemeriksaan menggunakan sampel urin pertama pagi keesokan harinya.",
+   "explanation": "**Kenapa benar:** Pada mahasiswa sehat dengan proteinuria rebus positif satu, kemungkinan terbesar proteinuria fungsional atau ortostatik yang sementara, sehingga langkah pertama adalah mengulang pemeriksaan pada sampel hari lain sebelum pemeriksaan lanjutan.\n**Opsi lain:** Esbach untuk kuantifikasi protein dan elektroforesis untuk menentukan jenis protein, sedangkan Biuret dan Bence Jones untuk dugaan mieloma, semuanya terlalu dini bila proteinuria ringan belum terbukti menetap.",
    "sources": [
     {
      "kind": "pdf",
@@ -33033,7 +33033,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Pada keluhan nyeri pinggang dan nyeri berkemih (disuria), pemeriksaan skrining awal yang paling cepat, mudah, dan informatif adalah urinalisis.",
+   "explanation": "**Kenapa benar:** Keluhan pegal pinggang dan nyeri berkemih mengarah ke penyakit saluran kemih, dan urinalisis adalah pemeriksaan awal yang paling cepat, murah, dan informatif untuk menilai leukosit, nitrit, darah, protein, serta sedimen.\n**Opsi lain:** darah lengkap, fungsi hati, dan pemeriksaan tinja tidak menjawab keluhan saluran kemih; fungsi ginjal dilakukan setelah urinalisis bila ada indikasi gangguan fungsi.",
    "sources": [
     {
      "kind": "pdf",
@@ -33075,7 +33075,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Urin pertama pagi hari biasanya lebih pekat setelah periode tanpa minum dan berguna untuk pemeriksaan sedimen atau protein tertentu. Sampel tetap harus dikumpulkan bersih dan diperiksa segera. pH alkali bukan keunggulan khas urin pagi; penyimpanan terlalu lama dapat mengubah pH dan merusak unsur sedimen.",
+   "explanation": "**Kenapa benar:** Urin pagi pertama bersifat pekat dan asam, sehingga pertumbuhan bakteri terhambat, sedimennya banyak, dan volumenya seragam. Karena asam, pH alkali bukan keunggulannya sehingga menjadi pengecualian.\n**Opsi lain:** pertumbuhan bakteri terhambat, sedimen banyak, volume seragam, dan lebih pekat semuanya keunggulan nyata urin pagi.",
    "sources": [
     {
      "kind": "pdf",
@@ -33117,7 +33117,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Urin kemerahan dapat berasal dari eritrosit, hemoglobin, mioglobin, makanan, atau obat tertentu seperti rifampisin. Metronidazol lebih dikenal dapat menyebabkan urin gelap kecokelatan. Nama obat “Recormisol” dalam sumber tidak jelas, sehingga soal pengecualian ini perlu verifikasi nama obat sebelum menetapkan satu kunci.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Mioglobin, hemoglobin, dan rifampisin menyebabkan urin merah atau oranye kemerahan, sedangkan metronidazol lebih dikenal membuat urin gelap kecokelatan, jadi metronidazol yang paling mungkin menjadi pengecualian.\n**Opsi lain:** mioglobin dan hemoglobin memberi warna merah lewat heme, rifampisin mewarnai urin merah-oranye; nama obat Recormisol tidak dikenal.\n**Catatan:** kunci kosong dan nama obat tidak jelas; kunci yang mungkin adalah metronidazol, perlu diverifikasi dengan sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -33163,7 +33163,7 @@
     }
    ],
    "answer": null,
-   "explanation": "AKI adalah gangguan ginjal akut. Kriteria fungsional yang lazim mencakup kreatinin naik sedikitnya 0,3 mg/dL dalam 48 jam, atau sedikitnya 1,5 kali nilai dasar dalam tujuh hari, atau diuresis di bawah 0,5 mL/kg/jam selama sedikitnya enam jam. Kriteria tersebut menggabungkan besar perubahan dan batas waktu; keduanya perlu dibaca bersama.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Acute kidney injury didefinisikan oleh kenaikan kreatinin serum sedikitnya 0,3 mg/dL dalam 48 jam, atau 1,5 kali nilai dasar, atau diuresis di bawah 0,5 mL/kgBB/jam; opsi dengan kenaikan 1,5 kali nilai awal paling dekat.\n**Opsi lain:** 72 jam bukan kerangka waktu kriteria; peningkatan produksi urin berlawanan dengan oliguria; ambang mutlak kreatinin 1 atau 3 mg/dL tidak dipakai karena nilai dasar tiap pasien berbeda.\n**Catatan:** kunci kosong dan redaksi opsi menyebut penurunan kreatinin; kunci yang mungkin opsi 1,5 kali awal, verifikasi dengan sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -33218,7 +33218,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan sedimen urin diawali pada pembesaran rendah, sekitar seratus kali total, untuk mencari torak atau cast dan struktur besar. Pembesaran tinggi, sekitar empat ratus kali total, digunakan untuk menilai sel dan rincian morfologi. Pembesaran harus dinyatakan sebagai total atau objektif agar tidak tertukar.",
+   "explanation": "**Kenapa benar:** Torak (cast) dicari dengan pembesaran lemah seratus kali karena bentuknya silindris dan cenderung berkumpul di tepi preparat, sehingga seluruh lapang pandang dapat disapu cepat, lalu dikonfirmasi dengan pembesaran kuat.\n**Opsi lain:** empat ratus kali dipakai untuk menghitung sel darah dan mengidentifikasi morfologi; 200, 500, dan seribu kali bukan pembesaran baku sedimen urin.",
    "sources": [
     {
      "kind": "pdf",
@@ -33264,7 +33264,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Nitrit urin dapat terbentuk ketika bakteri mereduksi nitrat. Kontaminasi dan penyimpanan sampel terlalu lama dapat menimbulkan hasil positif palsu; strip yang terpapar udara juga dapat terganggu. Hasil nitrit perlu dibaca bersama leukosit esterase, gejala, dan bila diperlukan kultur, bukan dianggap diagnosis tunggal.",
+   "explanation": "**Kenapa benar:** Nitrit positif palsu terjadi ketika bakteri tumbuh di luar tubuh, yaitu pada sampel terkontaminasi atau tidak segar, dan ketika strip terpapar udara sehingga reagen bereaksi dengan nitrit atmosfer; ketiga faktor itu berperan bersama.\n**Opsi lain:** jawaban yang hanya menyebut satu atau dua faktor tidak lengkap karena tidak memuat semua penyebab yang diakui.",
    "sources": [
     {
      "kind": "pdf",
@@ -33314,7 +33314,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Cystatin C berasal dari sel berinti, difiltrasi oleh glomerulus, lalu direabsorpsi dan dikatabolisme di tubulus proksimal. Kadarnya relatif kurang dipengaruhi massa otot dibanding kreatinin, tetapi tetap dapat dipengaruhi faktor non-GFR seperti steroid, gangguan tiroid, dan inflamasi. Karena itu klaim bahwa penanda ini tidak memiliki faktor perancu perlu dihindari.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Secara konsep, cystatin C kurang dipengaruhi massa otot, umur, dan ras dibanding kreatinin, sehingga pernyataan sedikit terpengaruh umur dan ras paling sesuai.\n**Opsi lain:** filtrasi bebas dan produksi konstan bukan pembeda utama; tidak dipengaruhi sama sekali terlalu mutlak; tidak disekresi di tubulus juga berlaku untuk kreatinin yang disekresi sedikit, bukan keunggulan khas.\n**Catatan:** kunci kosong dan beberapa opsi bertumpang tindih; kunci yang mungkin opsi sedikit dipengaruhi umur dan ras.",
    "sources": [
     {
      "kind": "pdf",
@@ -33365,7 +33365,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Nomogram DuBois (berdasarkan tinggi dan berat badan) digunakan untuk menghitung luas permukaan tubuh (BSA) guna menstandarkan nilai klirens kreatinin ke 1,73 m².",
+   "explanation": "**Kenapa benar:** Luas permukaan tubuh dewasa dihitung dari tinggi dan berat badan dengan nomogram DuBois, lalu dipakai untuk menstandarkan klirens kreatinin ke 1,73 meter persegi.\n**Opsi lain:** Jaffe dan Jaffe kinetik adalah metode kimia untuk mengukur kreatinin dalam sampel, bukan menghitung luas tubuh; Siggaard-Andersen adalah nomogram status asam basa darah.",
    "sources": [
     {
      "kind": "pdf",
@@ -33411,7 +33411,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Kontaminasi darah menstruasi menyebabkan hasil positif palsu (bukan negatif palsu) pada carik celup darah, sedangkan asam askorbat, formalin, kaptopril, dan berat jenis tinggi menyebabkan negatif palsu.",
+   "explanation": "**Kenapa benar:** Darah menstruasi mencemari sampel dan memberi hasil positif palsu pada carik celup darah, bukan negatif palsu, sehingga ia pengecualian.\n**Opsi lain:** asam askorbat bersifat reduktor yang menghambat reaksi peroksidase, formalin dan kaptopril mengganggu reaksi, dan berat jenis tinggi menghambat lisis eritrosit, sehingga semuanya dapat memberi negatif palsu.",
    "sources": [
     {
      "kind": "pdf",
@@ -33461,7 +33461,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Urin pertama pagi hari bersifat lebih asam (bukan alkali), terkonsentrasi, kaya sedimen, dan menghambat pertumbuhan bakteri.",
+   "explanation": "**Kenapa benar:** Urin pagi pertama dihasilkan setelah berjam-jam tanpa minum sehingga pekat, asam, dan sedimennya banyak. Asamnya menghambat bakteri, jadi pH alkali bukan keunggulannya.\n**Opsi lain:** volume dan komposisi seragam, sedimen banyak, pekat, dan bakteri terhambat semuanya keunggulan nyata urin pagi.",
    "sources": [
     {
      "kind": "pdf",
@@ -33503,7 +33503,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Cystatin C berasal dari sel berinti, difiltrasi oleh glomerulus, lalu direabsorpsi dan dikatabolisme di tubulus proksimal. Kadarnya relatif kurang dipengaruhi massa otot dibanding kreatinin, tetapi tetap dapat dipengaruhi faktor non-GFR seperti steroid, gangguan tiroid, dan inflamasi. Karena itu klaim bahwa penanda ini tidak memiliki faktor perancu perlu dihindari.",
+   "explanation": "**Kenapa benar:** Cystatin C dibuat semua sel berinti dengan laju konstan, bebas difiltrasi di glomerulus, lalu dikatabolisme di tubulus proksimal sehingga tidak kembali ke darah dan kadarnya mencerminkan GFR.\n**Opsi lain:** disekresi aktif atau diserap utuh akan merusak hubungan dengan GFR; bergantung pada massa otot adalah sifat kreatinin; ekskresi utuh dalam jumlah besar ke urin salah karena protein ini dikatabolisme.",
    "sources": [
     {
      "kind": "pdf",
@@ -33550,7 +33550,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Rumus Cockcroft–Gault memperkirakan klirens kreatinin sebagai (140 dikurangi umur) dikali berat badan, dibagi 72 dikali kreatinin serum dalam mg/dL, lalu dikalikan 0,85 untuk perempuan. Hasilnya adalah perkiraan klirens kreatinin, bukan persamaan eGFR terindeks luas permukaan tubuh yang sama dengan CKD-EPI.",
+   "explanation": "**Kenapa benar:** Cockcroft-Gault: (140 dikurangi umur) dikali berat badan dibagi 72 dikali kreatinin serum, dikali 0,85 pada perempuan karena massa ototnya lebih kecil.\n**Opsi lain:** faktor 0,85 untuk pria salah, menukar umur dan berat badan mengubah makna rumus, dan konstanta 7,2 bukan angka yang dipakai.",
    "sources": [
     {
      "kind": "pdf",
@@ -33604,7 +33604,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pemeriksaan sedimen urin diawali pada pembesaran rendah, sekitar seratus kali total, untuk mencari torak atau cast dan struktur besar. Pembesaran tinggi, sekitar empat ratus kali total, digunakan untuk menilai sel dan rincian morfologi. Pembesaran harus dinyatakan sebagai total atau objektif agar tidak tertukar.",
+   "explanation": "**Kenapa benar:** Sel darah putih dihitung pada pembesaran kuat empat ratus kali (lapang pandang besar) karena inti dan granula perlu terlihat untuk membedakannya dari eritrosit dan sel lain, lalu dirata-ratakan per lapang pandang.\n**Opsi lain:** seratus dan dua ratus kali terlalu lemah untuk menilai morfologi sel; tiga ratus bukan pembesaran baku; seribu kali memakai minyak imersi dan lapang pandang terlalu sempit untuk menghitung.",
    "sources": [
     {
      "kind": "pdf",
@@ -33654,7 +33654,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Proteinuria atau albuminuria dapat menjadi tanda kerusakan ginjal, khususnya peningkatan permeabilitas glomerulus, tetapi temuan sementara juga dapat terjadi. Karena itu protein dalam urin perlu dikonfirmasi dan dinilai secara kuantitatif sesuai konteks. Hematuria, leukosit esterase, dan nitrit menjawab aspek yang berbeda.",
+   "explanation": "**Kenapa benar:** Proteinuria menunjukkan kerusakan filter glomerulus atau fungsi tubulus yang terganggu dan bila menetap menandai perjalanan kerusakan ginjal, sehingga ia dipakai sebagai penanda utama progresi.\n**Opsi lain:** darah, leukosit esterase, dan nitrit lebih menunjuk ke perdarahan atau infeksi saluran kemih, sedangkan berat jenis hanya menggambarkan kemampuan pemekatan urin.",
    "sources": [
     {
      "kind": "pdf",
@@ -33696,7 +33696,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Leukosit esterase mencerminkan adanya leukosit, sedangkan nitrit mendukung keberadaan bakteri pereduksi nitrat dalam urin. Keduanya membantu skrining infeksi saluran kemih bersama gejala disuria atau anyang-anyangan. Nitrit negatif tidak menyingkirkan infeksi; istilah “nitrat” pada beberapa salinan soal perlu dibedakan dari nitrit yang diukur strip.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Skrining ISK dengan carik celup memakai pasangan nitrit (bakteri pereduksi nitrat) dan leukosit esterase (pyuria), yang bersama-sama lebih meyakinkan daripada satu parameter.\n**Opsi lain:** nitrit saja kurang sensitif karena tidak semua bakteri mereduksi nitrat; darah bukan penanda khas infeksi; menambahkan darah tidak diperlukan untuk skrining.\n**Catatan:** kunci kosong dan dua opsi bertuliskan identik (nitrat dan leukosit); kunci yang mungkin pasangan nitrit dan leukosit.",
    "sources": [
     {
      "kind": "pdf",
@@ -33738,7 +33738,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Pemeriksaan sedimen urin diawali pada pembesaran rendah, sekitar seratus kali total, untuk mencari torak atau cast dan struktur besar. Pembesaran tinggi, sekitar empat ratus kali total, digunakan untuk menilai sel dan rincian morfologi. Pembesaran harus dinyatakan sebagai total atau objektif agar tidak tertukar.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Sedimen urin diperiksa dengan sapuan pembesaran rendah seratus kali lalu pembesaran tinggi empat ratus kali untuk menilai sel dan torak secara rinci, sehingga empat ratus kali yang paling lazim.\n**Opsi lain:** 200 dan 300 kali bukan pembesaran baku, dan sepuluh ribu kali mustahil untuk mikroskop cahaya; 100 kali hanya untuk pemindaian awal.\n**Catatan:** kunci kosong; kunci yang mungkin 400 kali.",
    "sources": [
     {
      "kind": "pdf",
@@ -33780,7 +33780,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Leukosit esterase adalah enzim dari leukosit yang dapat dideteksi pada carik celup urin. Vitamin C, glukosuria berat, dan proteinuria berat pada beberapa metode dapat mengganggu sensitivitas pemeriksaan, bukan menjadi penyebab biologis pembentukan enzim. Redaksi soal yang hanya menanyakan “timbul disebabkan” atau “indikasi” tidak sesuai dengan pilihan interferensi tersebut.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Reaksi leukosit esterase pada carik celup dapat menjadi negatif palsu bila ada vitamin C, glukosuria berat di atas tiga gram per dL, atau proteinuria masif, sehingga ketiganya adalah faktor pengganggu.\n**Opsi lain:** jawaban yang hanya memuat satu atau dua faktor tidak lengkap karena ketiganya sama-sama diakui mengganggu.\n**Catatan:** kunci kosong dan redaksi soal ambigu; kunci yang mungkin gabungan tiga faktor, verifikasi dengan sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -33822,7 +33822,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Nitrit urin dapat terbentuk ketika bakteri mereduksi nitrat. Kontaminasi dan penyimpanan sampel terlalu lama dapat menimbulkan hasil positif palsu; strip yang terpapar udara juga dapat terganggu. Hasil nitrit perlu dibaca bersama leukosit esterase, gejala, dan bila diperlukan kultur, bukan dianggap diagnosis tunggal.",
+   "explanation": "**Kenapa benar:** Nitrit positif palsu muncul bila bakteri tumbuh di luar tubuh (sampel terkontaminasi atau tidak segar) atau strip terpapar udara, sehingga ketiga faktor bersama menjadi jawaban lengkap.\n**Opsi lain:** jawaban yang menyebut hanya satu faktor atau dua faktor tidak lengkap karena tidak memuat semua penyebab.",
    "sources": [
     {
      "kind": "pdf",
@@ -33864,7 +33864,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Leukosit esterase mencerminkan adanya leukosit, sedangkan nitrit mendukung keberadaan bakteri pereduksi nitrat dalam urin. Keduanya membantu skrining infeksi saluran kemih bersama gejala disuria atau anyang-anyangan. Nitrit negatif tidak menyingkirkan infeksi; istilah “nitrat” pada beberapa salinan soal perlu dibedakan dari nitrit yang diukur strip.",
+   "explanation": "**Kenapa benar:** ISK memberi temuan leukosit (pyuria) karena respons radang dan nitrit karena bakteri gram negatif mengubah nitrat urin menjadi nitrit, sehingga kombinasi keduanya paling khas.\n**Opsi lain:** eritrosit tidak selalu ada pada ISK; glukosa menunjuk diabetes atau tubulopati, bukan infeksi; eritrosit dengan leukosit tanpa nitrit atau nitrit saja kurang lengkap.",
    "sources": [
     {
      "kind": "pdf",
@@ -33906,7 +33906,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Leukosit esterase adalah enzim dari leukosit yang dapat dideteksi pada carik celup urin. Vitamin C, glukosuria berat, dan proteinuria berat pada beberapa metode dapat mengganggu sensitivitas pemeriksaan, bukan menjadi penyebab biologis pembentukan enzim. Redaksi soal yang hanya menanyakan “timbul disebabkan” atau “indikasi” tidak sesuai dengan pilihan interferensi tersebut.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Leukosit esterase pada carik celup dapat menjadi negatif palsu bila ada vitamin C, glukosa tinggi, atau proteinuria masif, sehingga kombinasi ketiga faktor itu merupakan yang paling lengkap.\n**Opsi lain:** jawaban yang hanya menyebut sebagian faktor tidak lengkap karena ketiganya sama-sama mengganggu reaksi.\n**Catatan:** kunci kosong dan redaksi soal tidak jelas; kunci yang mungkin gabungan tiga faktor.",
    "sources": [
     {
      "kind": "pdf",
@@ -33948,7 +33948,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Urin pertama pagi hari biasanya lebih pekat setelah periode tanpa minum dan berguna untuk pemeriksaan sedimen atau protein tertentu. Sampel tetap harus dikumpulkan bersih dan diperiksa segera. pH alkali bukan keunggulan khas urin pagi; penyimpanan terlalu lama dapat mengubah pH dan merusak unsur sedimen.",
+   "explanation": "**Kenapa benar:** Urin pagi pertama paling pekat dan asam, sehingga sel, torak, dan protein lebih terdeteksi dan bakteri tidak berkembang, menjadikannya sampel terbaik untuk urinalisis rutin.\n**Opsi lain:** urin acak lebih encer, urin dua jam setelah makan dipakai untuk glukosa, urin 24 jam dipakai untuk kuantifikasi, dan urin segar bukan nama jenis sampel.",
    "sources": [
     {
      "kind": "pdf",
@@ -33990,7 +33990,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Soal ini merujuk pada gambar yang tidak tersedia dalam PDF atau HTML sumber. Identifikasi sel, torak, maupun kesan jumlah pada sedimen atau hapusan memerlukan tampilan morfologi aslinya. Pilihan jawaban tetap dipertahankan untuk kelengkapan sumber, tetapi jawaban tidak dinilai karena objek yang harus diamati tidak dapat diperiksa.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber, dan soal ini bergantung pada gambar mikroskopik yang tidak tersedia di naskah, sehingga unsur yang dimaksud tidak dapat ditentukan hanya dari teks.\n**Opsi lain:** torak, eritrosit, ragi, sel skuamosa, dan leukosit dibedakan dari bentuk, ukuran, dan granulanya; tanpa gambar tidak ada opsi yang dapat diunggulkan.\n**Catatan:** kunci kosong dan gambar tidak ada; jangan dijadikan acuan sebelum diverifikasi.",
    "sources": [
     {
      "kind": "pdf",
@@ -34033,7 +34033,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Urin yang dibiarkan terlalu lama pada suhu ruang mengalami perubahan kimia dan kerusakan unsur sedimen. Sel serta torak dapat melisis, glukosa dapat berkurang, dan pH sering meningkat akibat aktivitas bakteri. Karena itu pH menjadi pengecualian ketika pertanyaan menanyakan parameter yang menurun, dan sampel segar lebih dianjurkan.",
+   "explanation": "**Kenapa benar:** Sampel urin harus segar dan diperiksa dalam dua jam, karena setelah itu sel dan torak melisis, glukosa dikonsumsi bakteri, dan pH meningkat; sampel yang lebih dari dua jam itu yang tidak ideal.\n**Opsi lain:** urin porsi tengah, segar, tidak terkontaminasi, dan pagi pertama semuanya kriteria sampel yang baik.",
    "sources": [
     {
      "kind": "pdf",
@@ -34079,7 +34079,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Inulin merupakan penanda eksogen klasik untuk mengukur filtrasi glomerulus karena difiltrasi bebas tanpa sekresi atau reabsorpsi tubulus yang bermakna. Kreatinin lebih praktis tetapi sedikit disekresi tubulus, sehingga klirensnya dapat melebihkan GFR. Cystatin C merupakan penanda endogen dan bukan bahan eksogen.",
+   "explanation": "**Kenapa benar:** Inulin adalah polisakarida eksogen yang difiltrasi bebas, tidak direabsorbsi, tidak disekresi, dan tidak dimetabolisme, sehingga klirensnya sama dengan GFR dan menjadi baku emas.\n**Opsi lain:** kreatinin sedikit disekresi tubulus sehingga melebihkan GFR dan ia endogen; cystatin C juga endogen; ureum direabsorbsi sebagian; guanidin bukan penanda GFR.",
    "sources": [
     {
      "kind": "pdf",
@@ -34121,7 +34121,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Leukosit esterase adalah enzim dari leukosit yang dapat dideteksi pada carik celup urin. Vitamin C, glukosuria berat, dan proteinuria berat pada beberapa metode dapat mengganggu sensitivitas pemeriksaan, bukan menjadi penyebab biologis pembentukan enzim. Redaksi soal yang hanya menanyakan “timbul disebabkan” atau “indikasi” tidak sesuai dengan pilihan interferensi tersebut.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Reaksi leukosit esterase dapat terganggu bila ada vitamin C, glukosa di atas tiga gram per dL, atau proteinuria masif, sehingga kombinasi ketiganya yang paling lengkap.\n**Opsi lain:** jawaban yang hanya memuat satu atau dua faktor tidak lengkap karena ketiganya sama-sama mengganggu.\n**Catatan:** kunci kosong dan redaksi soal ambigu; kunci yang mungkin gabungan tiga faktor.",
    "sources": [
     {
      "kind": "pdf",
@@ -34167,7 +34167,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Leukosit esterase mencerminkan adanya leukosit, sedangkan nitrit mendukung keberadaan bakteri pereduksi nitrat dalam urin. Keduanya membantu skrining infeksi saluran kemih bersama gejala disuria atau anyang-anyangan. Nitrit negatif tidak menyingkirkan infeksi; istilah “nitrat” pada beberapa salinan soal perlu dibedakan dari nitrit yang diukur strip.",
+   "explanation": "**Kenapa benar:** Perempuan muda dengan anyang-anyangan dan nyeri berkemih tanpa demam mengarah ke sistitis, sehingga urinalisis lengkap untuk mencari leukosit, nitrit, dan bakteri adalah pemeriksaan yang tepat.\n**Opsi lain:** darah lengkap, tinja, bilirubin, dan faal hati menilai sistem lain dan tidak menjawab keluhan saluran kemih.",
    "sources": [
     {
      "kind": "pdf",
@@ -34209,7 +34209,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Pemeriksaan sedimen urin diawali pada pembesaran rendah, sekitar seratus kali total, untuk mencari torak atau cast dan struktur besar. Pembesaran tinggi, sekitar empat ratus kali total, digunakan untuk menilai sel dan rincian morfologi. Pembesaran harus dinyatakan sebagai total atau objektif agar tidak tertukar.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Sedimen urin dinilai dengan pembesaran kuat empat ratus kali setelah pemindaian awal seratus kali, karena sel dan torak perlu diidentifikasi morfologinya.\n**Opsi lain:** 200 dan 300 kali bukan pembesaran baku, 100 kali hanya untuk pemindaian, dan seribu kali adalah minyak imersi untuk bakteri atau hapusan.\n**Catatan:** kunci kosong; kunci yang mungkin 400 kali.",
    "sources": [
     {
      "kind": "pdf",
@@ -34251,7 +34251,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Urin yang dibiarkan terlalu lama pada suhu ruang mengalami perubahan kimia dan kerusakan unsur sedimen. Sel serta torak dapat melisis, glukosa dapat berkurang, dan pH sering meningkat akibat aktivitas bakteri. Karena itu pH menjadi pengecualian ketika pertanyaan menanyakan parameter yang menurun, dan sampel segar lebih dianjurkan.",
+   "explanation": "**Kenapa benar:** Bila urin dibiarkan lebih dari dua jam, eritrosit dan leukosit melisis, torak larut, dan glukosa dimakan bakteri sehingga turun, sedangkan bakteri menguraikan urea menjadi amonia sehingga pH naik, bukan turun.\n**Opsi lain:** RBC, torak, glukosa, dan leukosit semuanya menurun pada sampel yang disimpan terlalu lama.",
    "sources": [
     {
      "kind": "pdf",
@@ -34297,7 +34297,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Nomogram DuBois (berdasarkan tinggi dan berat badan) digunakan untuk menghitung luas permukaan tubuh (BSA) guna menstandarkan nilai klirens kreatinin ke 1,73 m².",
+   "explanation": "**Kenapa benar:** Luas permukaan tubuh dewasa dihitung dari tinggi dan berat badan memakai nomogram DuBois untuk menstandarkan klirens kreatinin ke 1,73 meter persegi.\n**Opsi lain:** Jaffe dan Jaffe kinetik adalah metode kimia pengukuran kreatinin, bukan penghitung luas tubuh; Siggaard-Andersen adalah nomogram asam basa darah.",
    "sources": [
     {
      "kind": "pdf",
@@ -34339,7 +34339,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Leukosit esterase mencerminkan adanya leukosit, sedangkan nitrit mendukung keberadaan bakteri pereduksi nitrat dalam urin. Keduanya membantu skrining infeksi saluran kemih bersama gejala disuria atau anyang-anyangan. Nitrit negatif tidak menyingkirkan infeksi; istilah “nitrat” pada beberapa salinan soal perlu dibedakan dari nitrit yang diukur strip.",
+   "explanation": "**Kenapa benar:** Skrining ISK pada carik celup memakai nitrit (bakteri mereduksi nitrat) dan leukosit esterase (pyuria), dan gabungan keduanya lebih spesifik daripada tunggal.\n**Opsi lain:** leukosit esterase atau nitrit saja kurang sensitif, darah bukan penanda khas infeksi, dan penambahan darah tidak perlu untuk skrining.",
    "sources": [
     {
      "kind": "pdf",
@@ -34381,7 +34381,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Albuminometer Esbach memperkirakan protein melalui pembentukan endapan dan pembacaan setelah waktu tertentu. Metode ini tidak cukup sensitif untuk mendeteksi albuminuria tingkat rendah yang dahulu disebut mikroalbuminuria. Pemeriksaan tersebut memerlukan metode kuantitatif yang lebih sensitif, misalnya rasio albumin terhadap kreatinin urin.",
+   "explanation": "**Kenapa benar:** Esbach adalah uji kuantitatif protein total memakai pereaksi asam pikrat dan asam sitrat pada urin tampung 24 jam, endapan dibaca setelah 18 sampai 24 jam, dan tidak cukup peka untuk albumin kadar rendah sehingga bukan uji mikroalbuminuria.\n**Opsi lain:** urin 24 jam, endapan dalam gram per liter, pendiaman 18 sampai 24 jam, dan asam pikrat pH 5 sampai 6 semuanya sesuai prosedur.",
    "sources": [
     {
      "kind": "pdf",
@@ -34423,7 +34423,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jawaban lengkap: Memiliki pH alkali (basa). Urin pertama pagi hari biasanya lebih pekat setelah periode tanpa minum dan berguna untuk pemeriksaan sedimen atau protein tertentu. Sampel tetap harus dikumpulkan bersih dan diperiksa segera. pH alkali bukan keunggulan khas urin pagi; penyimpanan terlalu lama dapat mengubah pH dan merusak unsur sedimen.",
+   "explanation": "**Kenapa benar:** Urin pagi pertama pekat dan asam sehingga bakteri terhambat, sedimennya banyak, dan volumenya seragam, jadi pH alkali bukan keunggulannya.\n**Opsi lain:** pekat, sedimen banyak, bakteri terhambat karena asam, dan komposisi seragam semuanya keunggulan nyata.",
    "sources": [
     {
      "kind": "pdf",
@@ -34465,7 +34465,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pemeriksaan sedimen urin diawali pada pembesaran rendah, sekitar seratus kali total, untuk mencari torak atau cast dan struktur besar. Pembesaran tinggi, sekitar empat ratus kali total, digunakan untuk menilai sel dan rincian morfologi. Pembesaran harus dinyatakan sebagai total atau objektif agar tidak tertukar.",
+   "explanation": "**Kenapa benar:** Leukosit dihitung dengan pembesaran kuat empat ratus kali karena morfologi sel perlu terlihat untuk membedakannya dari eritrosit dan sel epitel.\n**Opsi lain:** seratus dan dua ratus kali terlalu lemah untuk morfologi sel, lima ratus bukan pembesaran baku, dan seribu kali memakai minyak imersi.",
    "sources": [
     {
      "kind": "pdf",
@@ -34507,7 +34507,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Urin kemerahan dapat berasal dari eritrosit, hemoglobin, mioglobin, makanan, atau obat tertentu seperti rifampisin. Metronidazol lebih dikenal dapat menyebabkan urin gelap kecokelatan. Nama obat “Recormisol” dalam sumber tidak jelas, sehingga soal pengecualian ini perlu verifikasi nama obat sebelum menetapkan satu kunci.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Mioglobin dan hemoglobin (heme) serta rifampisin dapat membuat urin merah atau oranye kemerahan, jadi lebih dari satu opsi memenuhi.\n**Opsi lain:** metronidazol lebih dikenal membuat urin gelap kecokelatan; nama Recormisol tidak dikenal.\n**Catatan:** kunci kosong dan nama obat tidak jelas; soal memerlukan verifikasi sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -34549,7 +34549,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Proteinuria atau albuminuria dapat menjadi tanda kerusakan ginjal, khususnya peningkatan permeabilitas glomerulus, tetapi temuan sementara juga dapat terjadi. Karena itu protein dalam urin perlu dikonfirmasi dan dinilai secara kuantitatif sesuai konteks. Hematuria, leukosit esterase, dan nitrit menjawab aspek yang berbeda.",
+   "explanation": "**Kenapa benar:** Proteinuria menetap menandakan kerusakan glomerulus atau tubulus dan menjadi penanda utama perjalanan penyakit ginjal.\n**Opsi lain:** darah, leukosit esterase, dan nitrit lebih menunjuk ke perdarahan atau infeksi, dan berat jenis hanya menilai pemekatan urin.",
    "sources": [
     {
      "kind": "pdf",
@@ -34591,7 +34591,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Pemeriksaan sedimen urin diawali pada pembesaran rendah, sekitar seratus kali total, untuk mencari torak atau cast dan struktur besar. Pembesaran tinggi, sekitar empat ratus kali total, digunakan untuk menilai sel dan rincian morfologi. Pembesaran harus dinyatakan sebagai total atau objektif agar tidak tertukar.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Torak dicari dengan pembesaran lemah seratus kali karena bentuknya silindris dan cenderung berkumpul di tepi preparat, lalu dikonfirmasi pada pembesaran kuat.\n**Opsi lain:** seribu kali dengan minyak imersi tidak dipakai untuk sedimen, dan 200 serta 300 kali bukan pembesaran baku; 400 kali dipakai untuk rincian sel.\n**Catatan:** kunci kosong dan konflik dengan soal lain yang memakai 400 kali; kunci yang mungkin 100 kali.",
    "sources": [
     {
      "kind": "pdf",
@@ -34633,7 +34633,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Albuminometer Esbach memperkirakan protein melalui pembentukan endapan dan pembacaan setelah waktu tertentu. Metode ini tidak cukup sensitif untuk mendeteksi albuminuria tingkat rendah yang dahulu disebut mikroalbuminuria. Pemeriksaan tersebut memerlukan metode kuantitatif yang lebih sensitif, misalnya rasio albumin terhadap kreatinin urin.",
+   "explanation": "**Kenapa benar:** Esbach adalah uji kuantitatif protein total memakai asam pikrat pada urin tampung 24 jam, dibaca setelah 18 sampai 24 jam, dan tidak cukup peka untuk albumin kadar rendah sehingga bukan uji mikroalbuminuria.\n**Opsi lain:** urin 24 jam, endapan dalam gram per liter, pendiaman 18 sampai 24 jam, dan asam pikrat pH 5 sampai 6 semuanya sesuai prosedur.",
    "sources": [
     {
      "kind": "pdf",
@@ -34675,7 +34675,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Urin yang dibiarkan terlalu lama pada suhu ruang mengalami perubahan kimia dan kerusakan unsur sedimen. Sel serta torak dapat melisis, glukosa dapat berkurang, dan pH sering meningkat akibat aktivitas bakteri. Karena itu pH menjadi pengecualian ketika pertanyaan menanyakan parameter yang menurun, dan sampel segar lebih dianjurkan.",
+   "explanation": "**Kenapa benar:** Pada urin yang dibiarkan lebih dari dua jam, sel darah merah melisis, torak larut, glukosa dikonsumsi bakteri, dan bilirubin teroksidasi cahaya sehingga turun, sedangkan pH naik karena urea diubah menjadi amonia.\n**Opsi lain:** bilirubin, eritrosit, torak, dan glukosa semuanya menurun sehingga bukan pengecualian.",
    "sources": [
     {
      "kind": "pdf",
@@ -34717,7 +34717,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Leukosit esterase mencerminkan adanya leukosit, sedangkan nitrit mendukung keberadaan bakteri pereduksi nitrat dalam urin. Keduanya membantu skrining infeksi saluran kemih bersama gejala disuria atau anyang-anyangan. Nitrit negatif tidak menyingkirkan infeksi; istilah “nitrat” pada beberapa salinan soal perlu dibedakan dari nitrit yang diukur strip.",
+   "explanation": "**Kenapa benar:** Infeksi saluran kemih paling sesuai ditandai leukosit (pyuria) dan nitrit (bakteri), gabungan yang lebih spesifik daripada tunggal.\n**Opsi lain:** leukosit esterase saja atau darah saja kurang spesifik, dan menambahkan darah tidak diperlukan untuk menandai infeksi.",
    "sources": [
     {
      "kind": "pdf",
@@ -34759,7 +34759,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inulin merupakan penanda eksogen klasik untuk mengukur filtrasi glomerulus karena difiltrasi bebas tanpa sekresi atau reabsorpsi tubulus yang bermakna. Kreatinin lebih praktis tetapi sedikit disekresi tubulus, sehingga klirensnya dapat melebihkan GFR. Cystatin C merupakan penanda endogen dan bukan bahan eksogen.",
+   "explanation": "**Kenapa benar:** Inulin adalah zat eksogen yang difiltrasi bebas, tidak direabsorbsi, disekresi, atau dimetabolisme sehingga klirensnya sama dengan GFR dan menjadi baku emas.\n**Opsi lain:** kreatinin sedikit disekresi tubulus dan bersifat endogen; cystatin C dan ureum endogen, dan ureum sebagian direabsorbsi; asam urat direabsorbsi dan disekresi.",
    "sources": [
     {
      "kind": "pdf",
@@ -34801,7 +34801,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Leukosit esterase mencerminkan adanya leukosit, sedangkan nitrit mendukung keberadaan bakteri pereduksi nitrat dalam urin. Keduanya membantu skrining infeksi saluran kemih bersama gejala disuria atau anyang-anyangan. Nitrit negatif tidak menyingkirkan infeksi; istilah “nitrat” pada beberapa salinan soal perlu dibedakan dari nitrit yang diukur strip.",
+   "explanation": "**Kenapa benar:** Skrining ISK dengan carik celup memakai nitrit dan leukosit esterase, karena nitrit menunjukkan bakteri pereduksi nitrat dan leukosit esterase menunjukkan pyuria; gabungan keduanya yang paling bermakna.\n**Opsi lain:** nitrit saja atau darah saja kurang sensitif, dan darah bukan penanda khas infeksi.",
    "sources": [
     {
      "kind": "pdf",
@@ -34843,7 +34843,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penanda tumor membantu evaluasi tertentu dan pemantauan, tetapi banyak yang tidak cukup spesifik untuk memastikan kanker sendirian. CEA (Carcinoembryonic Antigen) merupakan penanda tumor yang meningkat terutama pada karsinoma kolorektal (1), payudara/mammae (2), dan paru (3), sedangkan kanker ovarium menggunakan CA-125/HE4.",
+   "explanation": "**Kenapa benar:** CEA adalah antigen onkofetal yang meningkat pada karsinoma kolorektal, payudara, dan paru. Kanker ovarium dipantau dengan CA-125 dan HE4, sehingga pernyataan kanker ovarium salah.\n**Opsi lain:** yang menyertakan ovarium salah karena ovarium bukan penanda CEA; menggunakan hanya satu atau dua organ tidak lengkap.",
    "sources": [
     {
      "kind": "pdf",
@@ -34885,7 +34885,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Penanda tumor membantu evaluasi tertentu dan pemantauan, tetapi banyak yang tidak cukup spesifik untuk memastikan kanker sendirian. CA-125 merupakan glikoprotein penanda tumor yang paling luas digunakan pada karsinoma ovarium epitelial.",
+   "explanation": "**Kenapa benar:** CA-125 adalah glikoprotein yang dibuat sel epitel selom dan paling luas dipakai sebagai penanda karsinoma ovarium epitelial, terutama untuk memantau respons terapi dan kekambuhan.\n**Opsi lain:** karsinoma hepatoselular ditandai AFP, pankreas CA 19-9, payudara CA 15-3, dan kolorektal CEA.",
    "sources": [
     {
      "kind": "pdf",
