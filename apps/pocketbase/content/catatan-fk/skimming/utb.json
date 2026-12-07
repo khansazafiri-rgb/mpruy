@@ -84,7 +84,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jawaban lengkap: Active transport (protein membran basal/simpor Na/I symporter). Sel folikel tiroid mengambil iodida dari darah melalui sodium-iodide symporter yang memanfaatkan gradien natrium. Gradien tersebut dipertahankan oleh Na⁺/K⁺-ATPase sehingga prosesnya termasuk transpor aktif sekunder, bukan difusi pasif lipid. Mekanisme yang sama memungkinkan iodium radioaktif terkonsentrasi di jaringan tiroid.",
+   "explanation": "**Kenapa benar:** Iodium masuk ke sel folikel tiroid melawan gradien konsentrasi lewat symporter Na+/I- (NIS) yang memakai energi gradien natrium, yaitu transpor aktif; inilah yang membuat tiroid menyerap radioiodine selektif sehingga merusak kelenjar.\n**Opsi lain:** difusi lipid dan difusi akuaus mengikuti gradien tanpa pembawa, difusi terfasilitasi memakai pembawa tetapi searah gradien, dan endositosis untuk molekul besar, bukan ion kecil.",
    "sources": [
     {
      "kind": "html",
@@ -237,7 +237,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "NAT2 mengode enzim N-acetyltransferase yang berperan dalam metabolisme isoniazid. Variasi genetik, termasuk single nucleotide polymorphism, dapat menurunkan aktivitas enzim dan menghasilkan fenotipe slow acetylator. Kecepatan metabolisme serta pajanan obat berubah, sehingga perbedaan genetik antarorang membantu menjelaskan variasi risiko efek samping; “slow” bukan berarti prosesnya terjadi karena obat diminum lebih lambat.",
+   "explanation": "**Kenapa benar:** Kecepatan asetilasi isoniazid ditentukan oleh gen NAT2; variasi satu basa (single nucleotide polymorphism) menghasilkan enzim berkurang aktivitasnya sehingga isoniazid menumpuk dan hepatotoksik.\n**Opsi lain:** gangguan fungsi hati, DM, resistensi kuman, dan hipertiroid bukan penyebab primer slow acetylation, yang bawaan genetik.",
    "sources": [
     {
      "kind": "html",
@@ -339,7 +339,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Reseptor Intraseluler / Nukleus: Untuk ligan larut lemak seperti kortikosteroid / glukokortikoid dan hormon tiroid → mengatur transkripsi DNA dan sintesis protein baru → onset kerja lambat: beberapa jam hingga beberapa hari!",
+   "explanation": "**Kenapa benar:** Steroid bekerja lewat reseptor intrasel yang mengubah transkripsi gen dan sintesis protein, sehingga efeknya baru tampak setelah beberapa jam sampai beberapa hari.\n**Opsi lain:** milidetik sampai detik khas kanal ion, dan menit sampai dua jam khas reseptor berpasangan protein G atau jalur kinase, yang tidak melibatkan sintesis protein baru.",
    "sources": [
     {
      "kind": "html",
@@ -390,7 +390,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Partial Agonist (Agonis Parsial): Mengaktivasi reseptor hanya sebagian (Emax < full agonist). Ciri khas ujian: Saat istirahat (katekolamin endogen rendah), agonis parsial β menaikkan HR (70 → 85×/mnt); tetapi saat olahraga (katekolamin endogen tinggi), ia bersaing dengan agonis penuh endogen sehingga menurunkan HR puncak (150 → 100×/mnt)!",
+   "explanation": "**Kenapa benar:** Dibanding salin, obat menaikkan denyut jantung istirahat (85 dari 70) tetapi membatasi denyut saat olahraga (100 dari 150): ia mengaktifkan reseptor sebagian sehingga ada efek dasar, namun menghalangi katekolamin mencapai efek maksimal, ciri agonis parsial.\n**Opsi lain:** antagonis murni menurunkan efek tanpa menaikkan basal, agonis penuh menaikkan efek hingga maksimum, dan agonis fisiologis bekerja lewat reseptor lain.",
    "sources": [
     {
      "kind": "html",
@@ -441,7 +441,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Up-regulation (peningkatan jumlah/densitas reseptor): Terjadi akibat paparan antagonis reseptor jangka panjang. Contoh klasik: pemakaian β-blocker (atenolol) jangka panjang meningkatkan jumlah reseptor β1 jantung; jika dihentikan mendadak, katekolamin endogen membanjiri reseptor yang berlebih → takiaritmia rebound hebat! (Catatan: pada terdapat kalimat pembuka \"penggunaan agonis... menyebabkan up-regulation\", namun kunci yang benar dan sesuai fisiologi adalah takiaritmia akibat penghentian mendadak β-blocker).",
+   "explanation": "**Kenapa benar:** Penggunaan beta-blocker kronis meningkatkan jumlah reseptor beta (up-regulation); bila obat dihentikan mendadak, katekolamin mengaktifkan reseptor yang berlebih sehingga muncul takiaritmia rebound.\n**Opsi lain:** takifilaksis efedrin akibat deplesi katekolamin dan penurunan efek agonis beta-2 jangka panjang adalah down-regulation atau desensitisasi; penghentian metildopa memicu rebound simpatis, dan penghentian kortikosteroid menekan aksis HPA, bukan up-regulation reseptor.",
    "sources": [
     {
      "kind": "html",
@@ -492,7 +492,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Reseptor menerjemahkan ikatan obat menjadi respons seluler dengan kecepatan berbeda-beda, dan paparan obat kronik dapat mengubah jumlah atau sensitivitas reseptor tersebut. Morfin jangka panjang pada nyeri kanker → toleransi akibat penurunan densitas reseptor morfin.",
+   "explanation": "**Kenapa benar:** Toleransi morfin timbul karena paparan agonis berulang menurunkan responsivitas reseptor opioid (desensitisasi dan down-regulation), sehingga dosis awal tidak lagi memberi efek yang sama.\n**Opsi lain:** peningkatan metabolisme atau penurunan konsentrasi di otak adalah toleransi farmakokinetik, bukan penyebab utama pada morfin; peningkatan afinitas justru menambah efek; ikatan protein tidak berubah oleh pemakaian berulang.",
    "sources": [
     {
      "kind": "html",
@@ -543,7 +543,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Cara baca gambar (kurva inotropik Obat A, B, C): Urutan posisi kurva dari kiri ke kanan adalah A, B, C → potensi A > B > C; urutan tinggi puncak adalah B = C > A → efikasi B = C > A. Maka Obat B lebih poten dari C dan lebih efektif dari A!",
+   "explanation": "**Kenapa benar:** Urutan kurva kiri ke kanan adalah A, B, C sehingga potensi A lebih besar daripada B dan C; puncak B dan C setara dan lebih tinggi daripada A sehingga B dan C lebih efektif. Maka B lebih poten daripada C dan lebih efektif daripada A.\n**Opsi lain:** A bukan yang paling efektif karena puncaknya paling rendah; B tidak kurang poten dibanding C; C bukan yang paling poten; A lebih poten daripada B tetapi kurang efektif.",
    "sources": [
     {
      "kind": "html",
@@ -595,7 +595,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "TI lebar = margin keamanan tinggi. Langkah hitung gambar (MTC ÷ MEC): Obat P = 20 ÷ 5 = 4; Obat Q = 10 ÷ 1 = 10 (terlebar!); Obat R = 60 ÷ 30 = 2; Obat S = 3 ÷ 0,6 = 5; Obat T = 80 ÷ 20 = 4.",
+   "explanation": "**Kenapa benar:** Indeks terapi lebar berarti batas toksik jauh di atas batas efektif, dihitung konsentrasi toksik minimum dibagi konsentrasi efektif minimum. Obat Q memberi 10 kali, paling besar.\n**Opsi lain:** obat P dan T sekitar 4, obat S sekitar 5, dan obat R hanya sekitar 2, sehingga margin keamanannya lebih sempit.",
    "sources": [
     {
      "kind": "html",
@@ -647,7 +647,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Persentase ikatan protein plasma konstan pada dosis terapeutik: Selama situs ikatan protein plasma belum jenuh (yang merupakan kondisi hampir semua obat pada dosis klinis), persentase obat yang terikat protein tetap sama walaupun dosis diubah — misalnya atenolol terikat 5% pada dosis 100 mg/hari, maka pada dosis 50 mg/hari persentase ikatannya tetap 5%!",
+   "explanation": "**Kenapa benar:** Pada dosis terapi, tempat ikatan protein plasma belum jenuh sehingga persentase obat yang terikat protein konstan walau dosis diubah; atenolol tetap terikat sekitar 5 persen.\n**Opsi lain:** nilai 2,5, 1,25, dan 2 persen menganggap ikatan turun sebanding dosis, dan 10 persen menganggap naik; keduanya salah selama ikatan belum jenuh.",
    "sources": [
     {
      "kind": "html",
@@ -698,7 +698,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Persentase ikatan protein plasma konstan pada dosis terapeutik: Selama situs ikatan protein plasma belum jenuh (yang merupakan kondisi hampir semua obat pada dosis klinis), persentase obat yang terikat protein tetap sama walaupun dosis diubah — misalnya atenolol terikat 5% pada dosis 100 mg/hari, maka pada dosis 50 mg/hari persentase ikatannya tetap 5%!",
+   "explanation": "**Kenapa benar:** Pada dosis terapi, tempat ikatan protein plasma belum jenuh sehingga persentase obat yang terikat protein konstan walau dosis diubah; atenolol tetap terikat sekitar 5 persen.\n**Opsi lain:** nilai 2,5, 1,25, dan 2 persen menganggap ikatan turun sebanding dosis, dan 10 persen menganggap naik; keduanya salah selama ikatan belum jenuh.",
    "sources": [
     {
      "kind": "html",
@@ -749,7 +749,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Eliminasi obat terjadi melalui ekskresi ginjal (filtrasi glomerulus, sekresi tubulus aktif di PCT, dan reabsorpsi pasif di tubulus distal), ekskresi bilier/feses (termasuk sirkulasi enterohepatik), serta paru (anestetik inhalasi). Klirens Total (Cl_total = Cl_hepar + Cl_ginjal + Cl_lain, slide 109–110): Volume plasma yang dibersihkan dari obat per satuan waktu (Cl = Laju eliminasi ÷ Cp).",
+   "explanation": "**Kenapa benar:** Klirens total adalah jumlah klirens organ: 4,86 ditambah 0,54 sama dengan 5,40 L/jam. Bagian oleh hati adalah 4,86 dibagi 5,40, yaitu 90 persen.\n**Opsi lain:** 20, 40, 50, dan 60 persen tidak sesuai perbandingan klirens hepar terhadap total.",
    "sources": [
     {
      "kind": "html",
@@ -800,7 +800,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Faktor yang memengaruhi biotransport / absorpsi obat: Kelarutan dalam cairan & lemak, ukuran/bentuk molekul, derajat ionisasi (pH vs pKa), kecepatan pelepasan obat dari sediaan, konsentrasi, aliran darah, luas permukaan, dan waktu kontak. Bentuk sediaan generik (nama/status generik itu sendiri) BUKAN faktor yang memengaruhi biotransport.",
+   "explanation": "**Kenapa benar:** Untuk asam lemah, perbandingan bentuk terionisasi terhadap tak terionisasi sama dengan 10 pangkat (pH dikurangi pKa) = 10 pangkat 2 = 100:1; bentuk larut lemak (tak terionisasi) hanya 1 dari 101, sekitar 1 persen.\n**Opsi lain:** 99 persen adalah bagian terionisasi, 50 persen terjadi bila pH sama dengan pKa, dan 76 serta 24 persen tidak sesuai perhitungan.",
    "sources": [
     {
      "kind": "html",
@@ -851,7 +851,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Di lumen lambung yang sangat asam (pH ~1–2 < pKa 4,8), ibuprofen (asam lemah) dominan dalam bentuk HA (netral, larut lemak) sehingga mudah berdifusi masuk ke dalam sel epitel gaster. Begitu masuk ke sitoplasma sel gaster yang netral (pH ~7,0 > pKa 4,8), ibuprofen berubah menjadi bentuk A⁻ (terionisasi) dan terjebak (ion trapping) di dalam sel gaster (inilah dasar iritasi mukosa lambung oleh NSAID!).",
+   "explanation": "**Kenapa benar:** Untuk asam lemah pKa 5 pada pH 7, rasio terionisasi:tak terionisasi adalah 100:1, sehingga bagian larut lemak yang tersisa di lumen sekitar 1 persen.\n**Opsi lain:** 99 persen adalah bagian terionisasi, 50 persen berlaku bila pH sama dengan pKa, dan 10 serta 0,1 persen tidak sesuai perhitungan.",
    "sources": [
     {
      "kind": "html",
@@ -902,7 +902,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Di lumen lambung yang sangat asam (pH ~1–2 < pKa 4,8), ibuprofen (asam lemah) dominan dalam bentuk HA (netral, larut lemak) sehingga mudah berdifusi masuk ke dalam sel epitel gaster. Begitu masuk ke sitoplasma sel gaster yang netral (pH ~7,0 > pKa 4,8), ibuprofen berubah menjadi bentuk A⁻ (terionisasi) dan terjebak (ion trapping) di dalam sel gaster (inilah dasar iritasi mukosa lambung oleh NSAID!).",
+   "explanation": "**Kenapa benar:** Ibuprofen adalah asam lemah (pKa 4,8): di lambung pH sangat rendah ia tak terionisasi sehingga mudah masuk sel lambung, lalu di sitoplasma yang lebih basa ia terionisasi dan terperangkap (ion trapping).\n**Opsi lain:** sertralin, teofilin, dan amiodaron adalah basa lemah yang terionisasi di lambung sehingga sulit menembus membran; diazepam pKa 3 sebagian besar terionisasi pada pH asam lambung dan sulit memasuki sel.",
    "sources": [
     {
      "kind": "html",
@@ -953,7 +953,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Di lumen lambung yang sangat asam (pH ~1–2 < pKa 4,8), ibuprofen (asam lemah) dominan dalam bentuk HA (netral, larut lemak) sehingga mudah berdifusi masuk ke dalam sel epitel gaster. Begitu masuk ke sitoplasma sel gaster yang netral (pH ~7,0 > pKa 4,8), ibuprofen berubah menjadi bentuk A⁻ (terionisasi) dan terjebak (ion trapping) di dalam sel gaster (inilah dasar iritasi mukosa lambung oleh NSAID!).",
+   "explanation": "**Kenapa benar:** Ibuprofen adalah asam lemah (pKa 4,8): di lambung pH sangat rendah ia tak terionisasi sehingga mudah masuk sel lambung, lalu di sitoplasma yang lebih basa ia terionisasi dan terperangkap (ion trapping).\n**Opsi lain:** sertralin, teofilin, dan amiodaron adalah basa lemah yang terionisasi di lambung sehingga sulit menembus membran; diazepam pKa 3 sebagian besar terionisasi pada pH asam lambung.",
    "sources": [
     {
      "kind": "html",
@@ -1004,7 +1004,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Eliminasi obat terjadi melalui ekskresi ginjal (filtrasi glomerulus, sekresi tubulus aktif di PCT, dan reabsorpsi pasif di tubulus distal), ekskresi bilier/feses (termasuk sirkulasi enterohepatik), serta paru (anestetik inhalasi). Waktu paruh eliminasi (t½, slide 113): Waktu yang dibutuhkan agar kadar obat dalam plasma turun menjadi setengahnya (50%). Rumus: t½ = (0,693 × Vd) ÷ Cl.",
+   "explanation": "**Kenapa benar:** Waktu paruh adalah waktu yang dibutuhkan konsentrasi plasma obat turun menjadi separuh, ditentukan oleh volume distribusi dan klirens, dan menjadi dasar menentukan interval dosis.\n**Opsi lain:** kadar setelah setengah jam dan waktu mencapai kadar puncak adalah hal lain (konsentrasi dan Tmax); satuannya mengikuti obat (menit, jam, hari) sehingga satuan tertentu bukan definisi.",
    "sources": [
     {
      "kind": "html",
@@ -1055,7 +1055,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Eliminasi obat terjadi melalui ekskresi ginjal (filtrasi glomerulus, sekresi tubulus aktif di PCT, dan reabsorpsi pasif di tubulus distal), ekskresi bilier/feses (termasuk sirkulasi enterohepatik), serta paru (anestetik inhalasi). Steady State (Css, slide 41, 115): Keadaan seimbang di mana kecepatan eliminasi obat sama dengan kecepatan pemasukan obat ke dalam tubuh.",
+   "explanation": "**Kenapa benar:** Steady state tercapai ketika laju obat yang masuk sama dengan laju yang dieliminasi sehingga jumlah obat di tubuh stabil pada kadar rata-rata konstan, biasanya setelah sekitar empat sampai lima waktu paruh.\n**Opsi lain:** eliminasi lebih cepat atau lebih lambat dari pemasukan berarti kadar masih turun atau naik; tercapai dalam satu sampai dua dosis tidak benar; jumlah obat berubah tiap dosis berlawanan dengan sifat stabil.",
    "sources": [
     {
      "kind": "html",
@@ -1106,7 +1106,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Contoh obat — Sebagian besar obat klinis (termasuk aspirin dosis rendah t½ 3–5 jam) — Tiga obat klasik wajib hafal: Etanol, Phenytoin (dosis terapeutik/tinggi), Aspirin dosis tinggi (t½ ≥ 15 jam).",
+   "explanation": "**Kenapa benar:** Waktu paruh = 0,693 dikali Vd dibagi klirens = 0,693 x 35.000 mL / 48 mL per menit sekitar 505 menit (8,4 jam). Kadar 93,75 persen steady state tercapai setelah empat waktu paruh, sehingga sekitar 4 x 8 jam, yaitu 32 jam.\n**Opsi lain:** 5,8, 6, dan 8 jam hanya kurang dari satu waktu paruh, dan 48 menit lebih pendek dari satu waktu paruh, sehingga kadar baru sekitar separuh steady state.",
    "sources": [
     {
      "kind": "html",
@@ -1157,7 +1157,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jawaban lengkap: Meningkatnya jumlah reseptor (up regulation). Up-regulation (peningkatan jumlah/densitas reseptor): Terjadi akibat paparan antagonis reseptor jangka panjang. Contoh klasik: pemakaian β-blocker (atenolol) jangka panjang meningkatkan jumlah reseptor β1 jantung; jika dihentikan mendadak, katekolamin endogen membanjiri reseptor yang berlebih → takiaritmia rebound hebat! (Catatan: pada terdapat kalimat pembuka \"penggunaan agonis... menyebabkan up-regulation\", namun kunci yang benar dan sesuai fisiologi adalah takiaritmia akibat penghentian mendadak β-blocker).",
+   "explanation": "**Kenapa benar:** Pemakaian beta-blocker jangka panjang menaikkan jumlah reseptor beta (up-regulation); saat obat dihentikan mendadak, katekolamin mengaktifkan reseptor berlebih sehingga muncul takiaritmia rebound.\n**Opsi lain:** takifilaksis dan toleransi serta penurunan reseptor menurunkan respons, bukan menaikkannya; induksi metabolisme menurunkan kadar obat dan tidak menjelaskan rebound.",
    "sources": [
     {
      "kind": "html",
@@ -1208,7 +1208,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Potensi (Potency / EC50 atau ED50): Jumlah/dosis obat yang diperlukan untuk menghasilkan efek tertentu — biasanya 50% efek maksimal (EC50/ED50). Makin kecil dosisnya (kurva makin ke kiri pada sumbu X), makin poten obat tersebut! Potensi ditentukan oleh afinitas obat-reseptor dan jumlah reseptor tersedia; ED50, TD50, dan LD50 semuanya variabel potensi.",
+   "explanation": "**Kenapa benar:** Potensi adalah jumlah obat untuk menimbulkan efek tertentu, biasanya diukur dari dosis untuk 50 persen efek maksimal (ED50), ditentukan oleh afinitas reseptor dan jumlah reseptor, dan ED50, TD50, serta LD50 sama-sama ukuran potensi dalam konteksnya masing-masing.\n**Opsi lain:** jawaban yang tidak memuat keempat pernyataan melewatkan salah satu yang benar.",
    "sources": [
     {
      "kind": "html",
@@ -1259,7 +1259,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Farmakologi mempelajari interaksi zat kimia dengan sistem biologis, yang terbagi menjadi Farmakokinetik (apa yang dilakukan tubuh terhadap obat: LADME — liberation, absorption, distribution, metabolism, excretion) dan Farmakodinamik (apa yang dilakukan obat terhadap tubuh: reseptor, dosis-respons, mekanisme kerja). Bioavailabilitas (F): Fraksi/jumlah obat utuh yang mencapai sirkulasi sistemik setelah pemberian melalui rute tertentu dibandingkan dengan pemberian intravena (IV) (F = AUC_oral / AUC_IV).",
+   "explanation": "**Kenapa benar:** Bioavailabilitas adalah fraksi dosis yang mencapai sirkulasi sistemik dalam bentuk utuh, dibandingkan dengan pemberian IV yang 100 persen, sehingga pernyataan sirkulasi sistemik dan perbandingan dengan IV benar.\n**Opsi lain:** mencapai tempat kerja itu efek, bukan bioavailabilitas; kecepatan menembus dinding sel adalah laju absorpsi, bukan fraksi.",
    "sources": [
     {
      "kind": "html",
@@ -1310,7 +1310,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Eliminasi obat terjadi melalui ekskresi ginjal (filtrasi glomerulus, sekresi tubulus aktif di PCT, dan reabsorpsi pasif di tubulus distal), ekskresi bilier/feses (termasuk sirkulasi enterohepatik), serta paru (anestetik inhalasi). Zero-order (PEA): Phenytoin, Etanol, Aspirin dosis tinggi → laju eliminasi konstan, t½ tidak konstan.",
+   "explanation": "**Kenapa benar:** Pada etanol, fenitoin dosis tinggi, dan aspirin dosis tinggi, enzim penghilangnya jenuh sehingga laju eliminasi tetap (kinetika orde nol), tidak berubah dengan kadar, sedangkan obat lain dieliminasi proporsional terhadap kadar (orde satu).\n**Opsi lain:** volume distribusi, efek lintas pertama, dan ekskresi adalah parameter umum; orde satu adalah sifat sebagian besar obat.",
    "sources": [
     {
      "kind": "html",
@@ -1361,7 +1361,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Contoh obat — Sebagian besar obat klinis (termasuk aspirin dosis rendah t½ 3–5 jam) — Tiga obat klasik wajib hafal: Etanol, Phenytoin (dosis terapeutik/tinggi), Aspirin dosis tinggi (t½ ≥ 15 jam).",
+   "explanation": "**Kenapa benar:** Fenitoin dimetabolisme enzim yang mudah jenuh bahkan pada dosis terapi sehingga mengikuti kinetika orde nol; kenaikan dosis kecil dapat melonjakkan kadar dan menimbulkan toksisitas.\n**Opsi lain:** meropenem, asetaminofen (dosis terapi), penisilin, dan asam mefenamat mengikuti orde satu karena eliminasinya tidak jenuh pada dosis biasa.",
    "sources": [
     {
      "kind": "html",
@@ -1412,7 +1412,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Eliminasi obat terjadi melalui ekskresi ginjal (filtrasi glomerulus, sekresi tubulus aktif di PCT, dan reabsorpsi pasif di tubulus distal), ekskresi bilier/feses (termasuk sirkulasi enterohepatik), serta paru (anestetik inhalasi). Zero-order (PEA): Phenytoin, Etanol, Aspirin dosis tinggi → laju eliminasi konstan, t½ tidak konstan.",
+   "explanation": "**Kenapa benar:** Pada kinetika orde satu, laju metabolisme dan ekskresi sebanding dengan konsentrasi obat, sehingga persentase konstan yang dieliminasi per satuan waktu; ini berlaku untuk sebagian besar obat.\n**Opsi lain:** orde nol (kinetika saturasi) memiliki laju tetap tanpa memandang kadar; waktu paruh panjang dan rasio ekstraksi tinggi bukan penjelasan hubungan laju terhadap kadar.",
    "sources": [
     {
      "kind": "html",
@@ -1463,7 +1463,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Faktor yang memengaruhi biotransport / absorpsi obat: Kelarutan dalam cairan & lemak, ukuran/bentuk molekul, derajat ionisasi (pH vs pKa), kecepatan pelepasan obat dari sediaan, konsentrasi, aliran darah, luas permukaan, dan waktu kontak. Bentuk sediaan generik (nama/status generik itu sendiri) BUKAN faktor yang memengaruhi biotransport.",
+   "explanation": "**Kenapa benar:** Farmakokinetik kuantitatif memakai parameter angka: volume distribusi, bioavailabilitas, klirens, dan waktu paruh. Absorpsi adalah proses, bukan parameter kuantitatif.\n**Opsi lain:** volume distribusi, bioavailabilitas, klirens, dan waktu paruh semuanya parameter yang dihitung.",
    "sources": [
     {
      "kind": "html",
@@ -1514,7 +1514,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Faktor yang memengaruhi biotransport / absorpsi obat: Kelarutan dalam cairan & lemak, ukuran/bentuk molekul, derajat ionisasi (pH vs pKa), kecepatan pelepasan obat dari sediaan, konsentrasi, aliran darah, luas permukaan, dan waktu kontak. Bentuk sediaan generik (nama/status generik itu sendiri) BUKAN faktor yang memengaruhi biotransport.",
+   "explanation": "**Kenapa benar:** Perpindahan obat melewati sawar biologis dipengaruhi sifat fisikokimia obat dan kecepatan pelepasan dari sediaan, yaitu ukuran dan bentuk molekul, kelarutan lemak, dan ionisasi; status generik atau bermerek tidak menentukan, selama kandungan setara.\n**Opsi lain:** kecepatan pelepasan, kelarutan lemak, ukuran dan bentuk molekul, dan ionisasi semuanya menentukan penembusan membran.",
    "sources": [
     {
      "kind": "html",
@@ -1565,7 +1565,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Persentase ikatan protein plasma konstan pada dosis terapeutik: Selama situs ikatan protein plasma belum jenuh (yang merupakan kondisi hampir semua obat pada dosis klinis), persentase obat yang terikat protein tetap sama walaupun dosis diubah — misalnya atenolol terikat 5% pada dosis 100 mg/hari, maka pada dosis 50 mg/hari persentase ikatannya tetap 5%!",
+   "explanation": "**Kenapa benar:** Karena tidak ada eliminasi selama 20 menit, volume distribusi = dosis dibagi konsentrasi plasma = 150 mg dibagi 3 mg/L = 50 L.\n**Opsi lain:** satuan L per menit adalah laju (klirens), bukan volume, dan 3 serta 2,5 L tidak sesuai pembagian dosis dengan konsentrasi.",
    "sources": [
     {
      "kind": "html",
@@ -1616,7 +1616,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Persentase ikatan protein plasma konstan pada dosis terapeutik: Selama situs ikatan protein plasma belum jenuh (yang merupakan kondisi hampir semua obat pada dosis klinis), persentase obat yang terikat protein tetap sama walaupun dosis diubah — misalnya atenolol terikat 5% pada dosis 100 mg/hari, maka pada dosis 50 mg/hari persentase ikatannya tetap 5%!",
+   "explanation": "**Kenapa benar:** Karena tidak ada eliminasi selama 20 menit, volume distribusi = dosis dibagi konsentrasi plasma = 150 mg dibagi 3 mg/L = 50 L.\n**Opsi lain:** satuan L per menit adalah laju (klirens), bukan volume, dan 3 serta 2,5 L tidak sesuai pembagian dosis dengan konsentrasi.",
    "sources": [
     {
      "kind": "html",
@@ -1667,7 +1667,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antagonis Kimiawi (Chemical Antagonist): Obat bereaksi langsung secara kimiawi menetralkan racun/obat lain tanpa melibatkan reseptor — contoh: Protamin (basa kuat) menetralkan Heparin (asam kuat), dan Dimercaprol (BAL) mengkelat logam berat Arsen. (Bandingkan: Naloxone + Heroin adalah antagonis kompetitif reseptor; N-Asetilsistein mengisi ulang glutation).",
+   "explanation": "**Kenapa benar:** Antagonis kimia menetralkan obat atau racun dengan berikatan langsung: protamin (bermuatan positif) mengikat heparin (negatif), dan dimerkaprol mengkelasi arsen.\n**Opsi lain:** N-asetilsistein mengisi kembali glutation sehingga menetralkan metabolit toksik asetaminofen, bukan mengikat langsung; nalokson bersaing di reseptor opioid sehingga antagonis farmakologis.",
    "sources": [
     {
      "kind": "html",
@@ -1718,7 +1718,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antagonis Fisiologis (Physiological Antagonist): Dua obat bekerja pada reseptor berbeda namun menghasilkan efek fisiologis berlawanan — contoh klasik: Histamin (vasodilatasi/bronkokonstriksi via H1) dilawan oleh Epinefrin / Norepinefrin (vasokonstriksi/bronkodilatasi via α1/β2 pada syok anafilaksis)!",
+   "explanation": "**Kenapa benar:** Antagonisme fisiologis berarti dua zat bekerja lewat reseptor atau jalur berbeda dengan efek berlawanan: histamin menyebabkan vasodilatasi dan bronkospasme, epinefrin sebaliknya.\n**Opsi lain:** atropin–organofosfat adalah antagonisme farmakologis terhadap asetilkolin berlebih, vitamin K dan warfarin adalah antagonis pada jalur sintesis faktor pembekuan, serta nalokson–morfin dan flumazenil–diazepam adalah antagonis kompetitif pada reseptor yang sama.",
    "sources": [
     {
      "kind": "html",
