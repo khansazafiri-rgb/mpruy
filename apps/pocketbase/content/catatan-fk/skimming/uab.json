@@ -18750,7 +18750,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Terapi komplementer berarti suatu pendekatan digunakan bersama pengobatan medis konvensional. Istilah ini berbeda dari terapi alternatif yang menggantikan pengobatan konvensional. Penyebutan “komplementer” menjelaskan cara pemakaiannya, bukan bukti bahwa setiap kombinasi obat tradisional dan modern pasti efektif atau bebas interaksi.",
+   "explanation": "**Kenapa benar:** Terapi komplementer adalah pemakaian terapi tradisional bersamaan dengan obat modern, melengkapi bukan menggantikan.\n**Opsi lain:** Terapi suportif menjaga kondisi pasien. Terapi kardinal adalah terapi utama penyakit. Terapi aditif dan adjuvan menambah efek obat utama dalam konteks tertentu, bukan istilah untuk kombinasi tradisional dan modern.",
    "sources": [
     {
      "kind": "html",
@@ -18785,7 +18785,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dalam klasifikasi yang dipakai bahan kuliah, fitofarmaka adalah obat bahan alam dengan standardisasi dan dukungan uji klinis pada manusia. Ini membedakannya dari jamu yang terutama didasarkan pada penggunaan empiris dan obat herbal terstandar dengan bukti praklinis. Nama kategorinya menggambarkan tingkat pembuktian, bukan jaminan cocok untuk semua pasien.",
+   "explanation": "**Kenapa benar:** Fitofarmaka adalah sediaan obat tradisional yang khasiat dan keamanannya sudah dibuktikan lewat uji praklinik dan uji klinik serta bahan bakunya terstandar.\n**Opsi lain:** Soal hanya mencatat satu pilihan, yang sesuai dengan definisi tersebut.",
    "sources": [
     {
      "kind": "html",
@@ -18887,7 +18887,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Bell's palsy: kelumpuhan mendadak otot wajah unilateral (distorsi senyum, nyeri telinga, kesemutan mulut, TD normal) → kombinasi terapi inisialnya adalah Prednisone dan Acyclovir (dibahas rinci di bab Obat Endokrin slide 20-21).",
+   "explanation": "**Kenapa benar:** Paralisis otot wajah mendadak satu sisi dengan nyeri telinga adalah Bell's palsy yang dikaitkan dengan reaktivasi virus herpes. Prednison mengurangi edema saraf fasialis dan asiklovir menekan virus.\n**Opsi lain:** Deksametason dengan antihistamin (setirizin atau difenhidramin) tidak mengobati penyebab virus. Interferon gamma dan aldesleukin adalah imunostimulan yang tidak dipakai pada Bell's palsy.",
    "sources": [
     {
      "kind": "html",
@@ -18938,7 +18938,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Warfarin + Aspirin / Antiplatelet / OAINS / SSRI: meningkatkan risiko perdarahan secara aditif/sinergis (warfarin turunkan faktor koagulasi + aspirin/OAINS/SSRI hambat agregasi trombosit + OAINS merusak mukosa lambung) — bahkan tanpa kenaikan INR! Meta-analisis Wang et al. (2021) pada slide 27 menunjukkan peningkatan risiko perdarahan dengan antiplatelet (OR 1,74), OAINS (OR 1,83), SSRI (OR 1,62), antimikroba (OR 1,63), dan diuretik loop (OR 1,92), sedangkan PPI justru menurunkan risiko perdarahan GI atas (OR 0,69).",
+   "explanation": "**Kenapa benar:** NSAID seperti aspirin mengurangi efek antihipertensi penyekat beta dan tiazid (menahan natrium dan air lewat penghambatan prostaglandin), dan bersama kortikosteroid menaikkan risiko perdarahan lambung.\n**Opsi lain:** Aspirin dan warfarin justru menambah efek antikoagulan dan risiko perdarahan, bukan mengurangi, sehingga pernyataan (4) salah.",
    "sources": [
     {
      "kind": "html",
@@ -18989,7 +18989,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inhibitor P-glikoprotein (P-gp): Quinidine, Itraconazole, Atorvastatin, verapamil, amiodaron, dan eritromisin menghambat pompa efluks P-gp di usus dan ginjal → meningkatkan kadar digoksin (risiko aritmia/toksisitas). Sebaliknya, Rifampin adalah induser P-gp sehingga menurunkan kadar digoksin.",
+   "explanation": "**Kenapa benar:** Kuinidin dan itrakonazol menghambat P-gp dan eliminasi digoksin, sehingga kadarnya naik. Atorvastatin juga sedikit menaikkan kadar digoksin.\n**Opsi lain:** Rifampisin adalah penginduksi kuat P-gp sehingga menurunkan kadar digoksin, jadi tidak masuk dalam pernyataan yang meningkatkan kadar.",
    "sources": [
     {
      "kind": "html",
@@ -19040,7 +19040,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Bell's palsy: kelumpuhan mendadak otot wajah unilateral (distorsi senyum, nyeri telinga, kesemutan mulut, TD normal) → kombinasi terapi inisialnya adalah Prednisone dan Acyclovir (dibahas rinci di bab Obat Endokrin slide 20-21).",
+   "explanation": "**Kenapa benar:** Paralisis otot wajah mendadak satu sisi dengan nyeri telinga adalah Bell's palsy yang dikaitkan dengan reaktivasi virus herpes. Prednison mengurangi edema saraf fasialis dan asiklovir menekan virus.\n**Opsi lain:** Deksametason dengan antihistamin (setirizin atau difenhidramin) tidak mengobati penyebab virus. Interferon gamma dan aldesleukin adalah imunostimulan yang tidak dipakai pada Bell's palsy.",
    "sources": [
     {
      "kind": "html",
@@ -19091,7 +19091,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Interaksi obat terjadi ketika efek, paparan, atau respons suatu obat diubah oleh obat lain, makanan/minuman, herbal (mis. St. John's wort), alkohol, kondisi penyakit, atau hasil laboratorium. Pengosongan lambung (Metoklopramid + Aspirin): metoklopramid mempercepat pengosongan lambung menuju usus halus sehingga mempercepat onset (kecepatan) absorpsi aspirin (Tmax lebih cepat), tetapi tidak menaikkan bioavailabilitas total aspirin!",
+   "explanation": "**Kenapa benar:** Antasida mengkelat tetrasiklin sehingga absorpsinya turun. Metoklopramid mempercepat pengosongan lambung sehingga onset absorpsi aspirin lebih cepat. Aspirin merusak mukosa lambung dengan menghambat prostaglandin.\n**Opsi lain:** Metoklopramid terutama mempercepat absorpsi (onset), bukan menaikkan bioavailabilitas total.\n**Catatan:** Pernyataan (4) lemah karena yang berubah adalah kecepatan, bukan total jumlah yang diserap.",
    "sources": [
     {
      "kind": "html",
@@ -19142,7 +19142,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Insufisiensi adrenal primer dapat mengurangi produksi glukokortikoid dan mineralokortikoid. Kortisol atau hidrokortison mengganti fungsi glukokortikoid, sedangkan fludrokortison memberikan efek mineralokortikoid untuk membantu keseimbangan natrium dan tekanan darah. Pada krisis adrenal, penanganan akut juga memerlukan koreksi cairan dan keadaan sirkulasi; kedua obat pada soal menjelaskan penggantian kelas hormon yang hilang.",
+   "explanation": "**Kenapa benar:** Insufisiensi adrenal akut membutuhkan glukokortikoid (kortisol atau hidrokortison) dan mineralokortikoid (fludrokortison) untuk mengganti kedua hormon yang hilang.\n**Opsi lain:** Metirapon menghambat sintesis kortisol, sehingga justru memperburuk. Triamsinolon dan deksametason tidak memiliki efek mineralokortikoid. Aldosteron dan fludrokortison tidak memberi glukokortikoid.",
    "sources": [
     {
      "kind": "html",
@@ -19193,7 +19193,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Banyak obat (termasuk warfarin, teofilin/aminofilin, pil KB, dan statin) dimetabolisme oleh enzim sitokrom P450 (CYP) di hati. Dua arah interaksi paling berbahaya. Menghambat VKORC1 (daur ulang vitamin K → faktor II, VII, IX, X & protein C, S turun).",
+   "explanation": "**Kenapa benar:** Ketokonazol menghambat enzim CYP hati sehingga metabolisme aminofilin (teofilin) turun, kadarnya naik dan menimbulkan takiaritmia.\n**Opsi lain:** Pergeseran ikatan albumin bukan mekanisme utama. Ketokonazol tidak menghambat sekresi tubulus dan bukan penghambat fosfodiesterase. Hipersensitivitas otot jantung bukan mekanisme.",
    "sources": [
     {
      "kind": "html",
@@ -19244,7 +19244,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Siklosporin (Cyclosporine) adalah imunosupresan inhibitor kalsineurin yang bersifat sangat nefrotoksik (vasokonstriksi arteriol aferen ginjal). Kombinasi dengan obat nefrotoksik lain seperti aminoglikosida dan amfoterisin B memicu gagal ginjal akut sehingga tidak boleh dikonsumsi bersamaan.",
+   "explanation": "**Kenapa benar:** Siklosporin nefrotoksik sehingga bila bersama aminoglikosida atau amfoterisin B (juga nefrotoksik) risiko gagal ginjal bertambah.\n**Opsi lain:** Azatioprin dan mikofenolat menekan sumsum tulang, bukan nefrotoksik khas. Rapamisin kurang nefrotoksik sendiri.\n**Catatan:** Takrolimus juga nefrotoksik dan perlu dihindari dengan obat nefrotoksik; kunci memilih siklosporin sebagai contoh klasik.",
    "sources": [
     {
      "kind": "html",
@@ -19295,7 +19295,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Banyak obat (termasuk warfarin, teofilin/aminofilin, pil KB, dan statin) dimetabolisme oleh enzim sitokrom P450 (CYP) di hati. Dua arah interaksi paling berbahaya. Menghambat VKORC1 (daur ulang vitamin K → faktor II, VII, IX, X & protein C, S turun).",
+   "explanation": "**Kenapa benar:** Ketokonazol menghambat enzim CYP hati sehingga metabolisme aminofilin (teofilin) turun, kadarnya naik dan menimbulkan takiaritmia.\n**Opsi lain:** Pergeseran ikatan albumin bukan mekanisme utama. Ketokonazol tidak menghambat sekresi tubulus dan bukan penghambat fosfodiesterase. Hipersensitivitas otot jantung bukan mekanisme.",
    "sources": [
     {
      "kind": "html",
@@ -19346,7 +19346,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kelasi (Tetrasiklin & Fluorokuinolon + Kalsium/Antasida/Susu): ion logam divalen/multivalen (Ca²⁺, Mg²⁺, Al³⁺, Fe²⁺) dari susu, yogurt, antasida, atau suplemen kalsium membentuk kompleks kelat tak larut bersama tetrasiklin (kadar turun ~50%, doksisiklin ~20%) maupun fluorokuinolon (ciprofloxacin, levofloxacin, ofloxacin — AUC turun 30-36%) sehingga absorpsi antibiotik anjlok dan infeksi gagal sembuh. Solusi: beri jeda 1-3 jam antara antibiotik dengan susu/antasida/suplemen mineral.",
+   "explanation": "**Kenapa benar:** Kalsium mengkelat fluorokuinolon di saluran cerna sehingga absorpsi levofloksasin turun dan kadarnya tidak mencukupi untuk infeksi.\n**Opsi lain:** Levofloksasin tidak mengganggu absorpsi kalsium. Parasetamol tidak berinteraksi absorpsi dengan keduanya.",
    "sources": [
     {
      "kind": "html",
@@ -19397,7 +19397,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antidotum intoksikasi akut: Fomepizole untuk intoksikasi Methanol (menghambat alkohol dehidrogenase, bab Obat CNS). Perhatikan mengapa empat pengecoh lain salah: keracunan sianida diterapi hidroksokobalamin (bukan sianokobalamin!), nalmefene itu sendiri antagonis opioid (bukan toksikan untuk nalokson), keracunan skopolamin diterapi fisostigmin (pralidoksim untuk organofosfat), dan tiopental adalah barbiturat (flumazenil hanya untuk benzodiazepin!).",
+   "explanation": "**Kenapa benar:** Fomepizol menghambat alkohol dehidrogenase sehingga metanol tidak diubah menjadi metabolit toksik (format).\n**Opsi lain:** Antidot sianida adalah hidroksokobalamin atau natrium nitrit dan tiosulfat, bukan sianokobalamin. Nalokson untuk opioid, sedangkan nalmefen sendiri antagonis opioid. Pralidoksim untuk organofosfat, bukan skopolamin. Flumazenil untuk benzodiazepin, bukan tiopental (barbiturat).",
    "sources": [
     {
      "kind": "html",
@@ -19448,7 +19448,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Antibiotik oral (mis. Eritromisin, Tetrasiklin) + Digoksin: pada sekitar 10% pasien, bakteri usus normal (Eubacterium lentum) menginaktivasi sebagian digoksin sebelum diserap. Pemberian antibiotik oral membunuh bakteri usus tersebut → inaktivasi turun → absorpsi digoksin melonjak → toksisitas digoksin meningkat!",
+   "explanation": "**Kenapa benar:** Antibiotik oral membunuh bakteri usus (Eubacterium lentum) yang menginaktivasi digoksin, sehingga lebih banyak digoksin diserap dan kadarnya naik, meningkatkan toksisitas.\n**Opsi lain:** Efektivitas digoksin tidak turun, justru kadarnya naik. Tidak benar bahwa mikrobiota mengaktivasi digoksin. Ada interaksi bermakna.",
    "sources": [
     {
      "kind": "html",
@@ -19499,7 +19499,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Interaksi obat terjadi ketika efek, paparan, atau respons suatu obat diubah oleh obat lain, makanan/minuman, herbal (mis. St. John's wort), alkohol, kondisi penyakit, atau hasil laboratorium. Interaksi Farmasetikal (in vitro / di luar tubuh): inkompatibilitas fisik atau kimia saat dua obat atau obat + pelarut dicampur dalam spuit/kantong infus (mis. pengendapan atau perubahan warna; ).",
+   "explanation": "**Kenapa benar:** Interaksi farmasetik terjadi di luar tubuh saat obat dicampur, misalnya presipitasi atau inkompatibilitas fisik dan kimia di larutan infus.\n**Opsi lain:** Diazepam dengan fenobarbital atau propofol dan fenitoin dengan asam valproat adalah interaksi farmakodinamik atau farmakokinetik di dalam tubuh. Itrakonazol dengan antasida adalah interaksi absorpsi.\n**Catatan:** Fenitoin lebih dikenal inkompatibel dengan dekstrosa, sedangkan NaCl 0,9 persen adalah pelarut yang biasa dipakai; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -19550,7 +19550,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Banyak obat (termasuk warfarin, teofilin/aminofilin, pil KB, dan statin) dimetabolisme oleh enzim sitokrom P450 (CYP) di hati. Dua arah interaksi paling berbahaya. Dalam soal ini, pilihan yang sesuai adalah Dapat terjadi akibat interaksi Theophylline dengan Erythromycin.",
+   "explanation": "**Kenapa benar:** Teofilin dimetabolisme CYP1A2 dan CYP3A4, sehingga eritromisin yang menghambat enzim itu menaikkan kadar teofilin dan menimbulkan toksisitas (kejang, takiaritmia).\n**Opsi lain:** Toksisitas bukan dari metabolit toksik. Teofilin menimbulkan takikardia, bukan bradikardia, dan hipotensi. Hemodialisis dapat dilakukan karena obat dapat dikeluarkan. Karbon aktif dosis ganda efektif.",
    "sources": [
     {
      "kind": "html",
@@ -19601,7 +19601,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Banyak obat (termasuk warfarin, teofilin/aminofilin, pil KB, dan statin) dimetabolisme oleh enzim sitokrom P450 (CYP) di hati. Dua arah interaksi paling berbahaya. Allopurinol + Azatioprin → mielotoksik; Gemfibrozil + Simvastatin → rabdomiolisis.",
+   "explanation": "**Kenapa benar:** Azatioprin + alopurinol: alopurinol menghambat xanthine oxidase sehingga kadar azatioprin naik dan menekan sumsum tulang. Digoksin + eritromisin menaikkan kadar digoksin. Simvastatin + gemfibrozil menaikkan risiko miopati dan rabdomiolisis.\n**Opsi lain:** Antasida menaikkan absorpsi sulfonilurea dan dapat menambah efek hipoglikemia, tetapi kunci tidak memasukkannya.\n**Catatan:** Pernyataan (4) juga dapat dianggap benar; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -19652,7 +19652,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Banyak obat (termasuk warfarin, teofilin/aminofilin, pil KB, dan statin) dimetabolisme oleh enzim sitokrom P450 (CYP) di hati. Dua arah interaksi paling berbahaya. Dalam soal ini, pilihan yang sesuai adalah Rifampicin.",
+   "explanation": "**Kenapa benar:** Rifampisin menginduksi enzim CYP hati sehingga estrogen dan progestin pil KB cepat dimetabolisme dan efektivitasnya turun.\n**Opsi lain:** Etambutol dan streptomisin tidak menginduksi enzim. Simetidin dan eritromisin adalah penghambat enzim yang justru menaikkan kadar hormon.",
    "sources": [
     {
      "kind": "html",
@@ -19703,7 +19703,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Karena ICER C (11.000 / QALY) jauh lebih tinggi daripada ICER D (1.850 / QALY terhadap C atau 2.682 / QALY terhadap B), maka opsi C (78.000 – 42) mengalami extended dominance dan disingkirkan!",
+   "explanation": "**Kenapa benar:** Dominasi diperluas terjadi bila ICER suatu pilihan lebih tinggi daripada pilihan berikutnya. Pilihan 78.000 untuk 42 QALY memiliki ICER 11.000 per QALY dari pilihan sebelumnya, padahal kombinasi 56.000 dan 115.000 hanya sekitar 2.700 per QALY, sehingga ia terdominasi.\n**Opsi lain:** Pilihan lainnya membentuk garis efisien dengan ICER meningkat bertahap (sekitar 1.700, 1.900, dan 2.900 per QALY), sehingga tidak terdominasi.",
    "sources": [
     {
      "kind": "html",
@@ -19754,7 +19754,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Farmakoekonomik adalah cabang ilmu yang membandingkan biaya (cost) dan luaran klinis/ekonomi (outcome) dari dua atau lebih intervensi obat agar sumber daya kesehatan terbatas dipakai seefisien mungkin. CUA (Cost-Utility Analysis) menggunakan satuan luaran QALY dan DALY.",
+   "explanation": "**Kenapa benar:** Analisis utilitas biaya (cost utility analysis) mengukur hasil dalam QALY atau DALY yang mempertimbangkan kualitas dan lama hidup.\n**Opsi lain:** Cost identification hanya menghitung biaya. Cost benefit menilai hasil dalam rupiah. Cost minimization membandingkan biaya dengan hasil setara. Cost effectiveness menilai hasil dalam satuan alami seperti nyawa terselamatkan.",
    "sources": [
     {
      "kind": "html",
@@ -19801,7 +19801,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "IVIG adalah imunoglobulin intravena yang dapat memodulasi respons imun dan pernah digunakan sebagai terapi tambahan pada SJS atau TEN. Namun manfaatnya tidak seragam dalam penelitian dan bukan pengganti penghentian obat penyebab serta perawatan suportif yang tepat. Dalam pilihan imunomodulator pada soal, IVIG merupakan opsi yang dimaksud bahan sumber.",
+   "explanation": "**Kenapa benar:** IVIG (imunoglobulin intravena) dipakai sebagai terapi tambahan SJS/TEN karena mengandung antibodi anti-Fas yang dapat menghambat apoptosis keratinosit yang diinduksi Fas ligand, sehingga nekrolisis epidermis terbatas.\n**Opsi lain:** IFN-gamma, IL-2, dan BCG adalah imunostimulan yang justru dapat memperkuat respons imun dan tidak menolong reaksi hipersensitif yang sudah berlebihan. Lactobacillus (probiotik) tidak punya efek pada nekrolisis kulit.\n**Catatan:** Bukti manfaat IVIG tidak seragam. Terapi utama tetap menghentikan obat pemicu (di sini sulfa) dan perawatan suportif.",
    "sources": [
     {
      "kind": "html",
@@ -19852,7 +19852,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Efek samping & interaksi obat: nefrotoksisitas dan neurotoksisitas (tremor, sakit kepala, hingga kejang / seizure). Dimetabolisme oleh CYP3A4 → berinteraksi dengan fenitoin (dan obat SSP/CYP lain) dengan risiko neurotoksisitas dan kejang.",
+   "explanation": "**Kenapa benar:** Takrolimus bersifat neurotoksik (tremor, kejang), dan kadarnya dipengaruhi obat yang berinteraksi lewat CYP3A4 seperti antiepilepsi.\n**Opsi lain:** Basiliksimab adalah antibodi anti IL-2R. Mikofenolat dan azatioprin menekan sumsum tulang. Sirolimus menimbulkan mielosupresi dan hiperlipidemia.\n**Catatan:** Fenitoin sebenarnya menginduksi CYP3A4 dan menurunkan kadar takrolimus; kunci menekankan sifat neurotoksik takrolimus.",
    "sources": [
     {
      "kind": "html",
@@ -19903,7 +19903,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sistem imun adaptif bergantung pada aktivasi sel limfosit T oleh sel penyaji antigen (APC). Ketika reseptor sel T terangsang, kadar Ca²⁺ intrasel naik dan mengaktifkan enzim kalsineurin yang memicu transkripsi gen interleukin-2 (IL-2)—bahan bakar utama proliferasi sel T. Takrolimus mengikat FKBP-12 → hambat kalsineurin → menginhibisi transkripsi gen & produksi sitokin IL-2 (dipakai topikal untuk dermatitis atopik).",
+   "explanation": "**Kenapa benar:** Takrolimus berikatan dengan FKBP12 dan menghambat kalsineurin sehingga NFAT tidak bergerak ke inti dan transkripsi IL-2 serta sitokin lain terhambat.\n**Opsi lain:** Obat ini tidak mengkatabolisme IgG, tidak menstimulasi respons imun, tidak mengganggu pengenalan antigen secara langsung, dan tidak mengaktifkan sel NK.",
    "sources": [
     {
      "kind": "html",
@@ -19950,7 +19950,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dinoproston merupakan analog prostaglandin E2 yang dapat mematangkan serviks dan merangsang kontraksi uterus pada indikasi obstetri tertentu. Mekanisme itu menjelaskan pilihan dalam soal. Namun infeksi rubella pada kehamilan tidak sendirian menentukan keputusan terminasi atau satu obat tertentu; usia gestasi dan evaluasi infeksi serta janin diperlukan untuk menilai konteks klinisnya.",
+   "explanation": "**Kenapa benar:** Dinoproston (PGE2) menimbulkan kontraksi uterus dan pelunakan serviks sehingga dipakai untuk terminasi kehamilan trimester kedua.\n**Opsi lain:** Ergonovin dan ergotamin dipakai pascapersalinan atau migren. Oksitosin juga dapat dipakai dosis tinggi tetapi kurang efektif pada rahim yang belum peka.\n**Catatan:** Oksitosin dosis tinggi juga dipakai untuk terminasi; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -20001,7 +20001,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pro-Vitamin D (7-Dehydrocholesterol) — Prekursor vitamin D di kulit yang diubah sinar UVB menjadi kolekalsiferol (vitamin D3) → dihidroksilasi hati & ginjal menjadi kalsitriol aktif — Nama lain pro-vitamin D3 hewan/manusia = 7-Dehydrocholesterol.",
+   "explanation": "**Kenapa benar:** Provitamin D pada manusia adalah 7-dehidrokolesterol di kulit yang oleh sinar UV-B diubah menjadi kolekalsiferol (D3).\n**Opsi lain:** Ergosterol adalah provitamin D2 pada tumbuhan atau jamur. Kalsiferol adalah vitamin D itu sendiri. Kolekalsiferol adalah vitamin D3 dan ergokalsiferol adalah vitamin D2, bukan provitamin.\n**Catatan:** Ergosterol juga provitamin (D2); kunci memilih provitamin D3 untuk manusia.",
    "sources": [
     {
      "kind": "html",
@@ -20048,7 +20048,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Trace Mineral (Mikromineral) — Mineral yang dibutuhkan tubuh dalam jumlah sangat kecil: Cu (tembaga), Mn (mangan), Zn (seng), Fe, I, Se — P (Fosfor) adalah makromineral (dibutuhkan dalam jumlah besar untuk tulang & ATP), bukan trace mineral!",
+   "explanation": "**Kenapa benar:** Fosfor (P) adalah makromineral yang dibutuhkan dalam jumlah besar (lebih dari 100 mg per hari).\n**Opsi lain:** Tembaga, mangan, dan seng adalah mineral jejak yang dibutuhkan dalam jumlah sangat kecil.",
    "sources": [
     {
      "kind": "html",
@@ -20087,7 +20087,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Vitamin C (Asam askorbat) — Kofaktor esensial enzim prolil & lisil hidroksilase untuk pembentukan kolagen — Pemakaian dosis tinggi jangka panjang dimetabolisme menjadi oksalat → meningkatkan risiko batu ginjal / gangguan ginjal.",
+   "explanation": "**Kenapa benar:** Vitamin C dosis besar diubah menjadi oksalat sehingga pada gangguan ginjal dapat menimbulkan batu oksalat dan memperburuk fungsi ginjal.\n**Opsi lain:** Vitamin B larut air dan relatif aman bila ginjal sehat tetapi tidak menjadi masalah khas pada gangguan ginjal.\n**Catatan:** Kunci belum ditetapkan di sumber. Stem tidak terbaca dan hanya dua opsi; soal tidak dapat dinilai.",
    "sources": [
     {
      "kind": "html",
@@ -20122,7 +20122,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Vitamin C membantu kerja enzim hidroksilase yang diperlukan untuk pematangan kolagen, termasuk hidroksilasi prolin dan lisin. Kekurangannya dapat menyebabkan jaringan ikat rapuh, gangguan penyembuhan luka, dan perdarahan pada skorbut. Karena itu vitamin C merupakan jawaban ketika pertanyaan menyoroti pembentukan kolagen.",
+   "explanation": "**Kenapa benar:** Vitamin C adalah kofaktor prolil dan lisil hidroksilase yang menghidroksilasi prolin dan lisin sehingga rantai kolagen dapat membentuk triple helix stabil.\n**Opsi lain:** Soal hanya mencatat satu pilihan, yang sesuai dengan peran vitamin C.",
    "sources": [
     {
      "kind": "html",
@@ -20161,7 +20161,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Toksikologi lingkungan dan klinis mempelajari bagaimana racun merusak organ target serta cara menetralkannya dengan antidotum. Salah satu jenis antidotum adalah antagonis kimia (chemical antagonist), yaitu zat yang berikatan langsung secara kimiawi/ionik dengan racun tanpa melibatkan reseptor, sehingga racun menjadi tidak aktif. Intoksikasi metanol: asidosis metabolik + gangguan penglihatan (asam format) → terapi fomepizole atau etanol (penghambat alkohol dehidrogenase) + hemodialisis.",
+   "explanation": "**Kenapa benar:** Etanol dimetabolisme oleh alkohol dehidrogenase, dan dalam konteks keracunan alkohol toksik penghambatan enzim tersebut dipakai sebagai strategi.\n**Opsi lain:** Kompetisi dengan aldehida dehidrogenase tidak dipakai.\n**Catatan:** Mengatasi intoksikasi etanol dengan kompetisi pada alkohol dehidrogenase tidak lazim (itu terapi metanol atau etilen glikol); kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -20212,7 +20212,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "NaCl 0,9% (Normal Saline) — Cairan kristaloid isotonik mengandung 154 mEq/L Na⁺ dan 154 mEq/L Cl⁻ — Pilihan utama terapi cairan pada pasien muntah profus dengan hipokloremia untuk mengganti volume intravaskular sekaligus ion klorida yang hilang lewat muntahan HCl lambung.",
+   "explanation": "**Kenapa benar:** Muntah profus menyebabkan hipokloremia dan alkalosis metabolik, sehingga cairan yang memberi klorida seperti NaCl 0,9 persen paling tepat.\n**Opsi lain:** Ringer laktat kadar kloridanya lebih rendah dan laktat menjadi bikarbonat sehingga memperburuk alkalosis. Dekstrosa 5 persen tidak memberi klorida. Gelatin dan albumin adalah koloid untuk ekspansi volume.",
    "sources": [
     {
      "kind": "html",
@@ -20263,7 +20263,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Toksikologi lingkungan dan klinis mempelajari bagaimana racun merusak organ target serta cara menetralkannya dengan antidotum. Salah satu jenis antidotum adalah antagonis kimia (chemical antagonist), yaitu zat yang berikatan langsung secara kimiawi/ionik dengan racun tanpa melibatkan reseptor, sehingga racun menjadi tidak aktif. Benzena (Benzene): pelarut aromatik industri yang sangat toksik terhadap sumsum tulang (anemia aplastik/pansitopenia) dan bersifat leukemogenik (memicu leukemia mieloid akut / AML).",
+   "explanation": "**Kenapa benar:** Benzena toksik terhadap sumsum tulang dan bersifat leukemogenik (menimbulkan leukemia, anemia aplastik).\n**Opsi lain:** DDT dan glifosat adalah pestisida dengan toksisitas lain. Karbon monoksida mengikat hemoglobin. Piretrum adalah insektisida alami yang bersifat neurotoksik ringan.",
    "sources": [
     {
      "kind": "html",
@@ -20314,7 +20314,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Magnesium Sulfat (MgSO₄) — Menekan pelepasan ACh neuromuskular & depresan SSP; mensupresi otot jantung, rangka, dan polos — Dipakai untuk prevensi dan terapi preeklampsia/eklampsia; menurunkan refleks tendon dalam; overdosis menyebabkan depresi napas. TIDAK efektif untuk absence seizure!",
+   "explanation": "**Kenapa benar:** Magnesium sulfat tidak efektif untuk kejang absans. Ia dipakai untuk kejang pada preeklamsia dan eklamsia.\n**Opsi lain:** Ia dapat menyebabkan depresi napas, menekan SSP dan otot jantung, rangka, dan polos, menurunkan refleks tendon, dan dipakai untuk pencegahan dan terapi preeklamsia.",
    "sources": [
     {
      "kind": "html",
@@ -20365,7 +20365,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Karbon Monoksida (CO): gas tak berwarna/berbau dari knalpot kendaraan saat macet. Mengikat hemoglobin dengan afinitas >200× lebih kuat dari oksigen (membentuk karboksihemoglobin) → hipoksia jaringan → nyeri kepala berdenyut, pusing, dan peningkatan denyut jantung (HR naik).",
+   "explanation": "**Kenapa benar:** Karbon monoksida dari knalpot kendaraan mengikat hemoglobin menjadi karboksihemoglobin, sehingga jaringan kekurangan oksigen dan timbul sakit kepala berdenyut dan takikardia.\n**Opsi lain:** Nikotin, ozon, SO2, dan NO2 lebih khas mengiritasi saluran napas, bukan menimbulkan hipoksia jaringan lewat karboksihemoglobin.",
    "sources": [
     {
      "kind": "html",
@@ -20416,7 +20416,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Toksikologi lingkungan dan klinis mempelajari bagaimana racun merusak organ target serta cara menetralkannya dengan antidotum. Salah satu jenis antidotum adalah antagonis kimia (chemical antagonist), yaitu zat yang berikatan langsung secara kimiawi/ionik dengan racun tanpa melibatkan reseptor, sehingga racun menjadi tidak aktif. Uji klinis Fase 2 = pertama kali obat diberikan kepada pasien (Fase 1 = manusia sehat; Fase 4 = post-marketing).",
+   "explanation": "**Kenapa benar:** Uji klinik fase 2 adalah pertama kali obat diberikan kepada pasien untuk menilai efikasi awal dan dosis.\n**Opsi lain:** Pertama kali pada manusia dan profil farmakokinetik adalah fase 1 (sukarelawan sehat). Efek merugikan yang jarang terdeteksi pada fase 3 dan 4. Surveilans pascapemasaran adalah fase 4.",
    "sources": [
     {
      "kind": "html",
@@ -20467,7 +20467,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Toksikologi lingkungan dan klinis mempelajari bagaimana racun merusak organ target serta cara menetralkannya dengan antidotum. Salah satu jenis antidotum adalah antagonis kimia (chemical antagonist), yaitu zat yang berikatan langsung secara kimiawi/ionik dengan racun tanpa melibatkan reseptor, sehingga racun menjadi tidak aktif. Chemical antagonist: Protamin (heparin) dan Dimercaprol (arsen).",
+   "explanation": "**Kenapa benar:** Antagonis kimia mengikat toksikan sehingga tidak aktif: protamin mengikat heparin dan dimerkaprol mengkelat arsen.\n**Opsi lain:** N-asetilsistein mengisi kembali glutation sehingga disebut antagonis fungsional atau penetralisir metabolit. Nalokson adalah antagonis reseptor opioid.",
    "sources": [
     {
      "kind": "html",
