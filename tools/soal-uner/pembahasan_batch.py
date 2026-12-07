@@ -5,6 +5,8 @@
   python3 -I pembahasan_batch.py dump  <paket> --ids id1,id2,...
   python3 -I pembahasan_batch.py apply <paket> berkas1.json [berkas2.json ...]   # {"<id soal>": "pembahasan baru"}
   python3 -I pembahasan_batch.py status <paket>                   # berapa soal yang sudah memakai format baru
+  python3 -I pembahasan_batch.py uniq  <paket> <mulai> <jumlah>   # seperti dump, tapi hanya satu soal per kelompok kembar yang belum selesai
+  python3 -I pembahasan_batch.py dupes <paket>                    # salin pembahasan baru ke soal kembar (stem + opsi + kunci sama)
 
 paket: pa | pk | utb | uab
 
@@ -17,7 +19,7 @@ bab/materi. Penanda format baru: teks diawali "**Kenapa benar:**".
 `apply` juga mencabut terjemahan Inggris (X.en.json) untuk pembahasan yang diganti, karena sumbernya berubah
 (string tanpa terjemahan tampil dalam bahasa Indonesia sampai diterjemahkan ulang dengan translate.py).
 """
-import hashlib, json, os, sys
+import hashlib, json, os, re, sys
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
 C = os.path.join(ROOT, 'apps', 'pocketbase', 'content')
@@ -112,9 +114,74 @@ def status(p):
     print(f'{p}: {n}/{len(d["questions"])} sudah format baru')
 
 
+def kunci_kembar(q):
+    norm = lambda t: re.sub(r'\s+', ' ', t.strip().lower())
+    opsi = {o['label']: norm(o['text']) for o in q['options']}
+    return (norm(q['stem']), tuple(sorted(opsi.values())), opsi.get(q['answer']))
+
+
+RUJUK_HURUF = re.compile(r'\bopsi [A-E]\b|\b[A-E] (?:salah|benar)\b|\([A-E]\)|\bpilihan [A-E]\b')
+
+
+def kelompok(d):
+    g = {}
+    for i, q in enumerate(d['questions']):
+        g.setdefault(kunci_kembar(q), []).append(i)
+    return g
+
+
+def uniq(p, args):
+    _, _, d = muat(p)
+    a, n = int(args[0]), int(args[1])
+    qs = d['questions']
+    perwakilan = []
+    for k, idx in kelompok(d).items():
+        if any(qs[i]['explanation'].strip().startswith(BARU) for i in idx):
+            continue
+        perwakilan.append((idx[0], len(idx)))
+    perwakilan.sort()
+    print(f'# {len(perwakilan)} kelompok unik belum selesai', file=sys.stderr)
+    ids = [qs[i]['id'] for i, _ in perwakilan[a:a + n]]
+    dump(p, ['--ids', ','.join(ids)])
+
+
+def dupes(p):
+    path, raw, d = muat(p)
+    kw, akhir = gaya(raw)
+    qs = d['questions']
+    salin = lewat = 0
+    hapus = []
+    for k, idx in kelompok(d).items():
+        sumber = [i for i in idx if qs[i]['explanation'].strip().startswith(BARU)]
+        if not sumber or len(sumber) == len(idx):
+            continue
+        teks = qs[sumber[0]]['explanation']
+        if RUJUK_HURUF.search(teks):
+            lewat += len(idx) - len(sumber)
+            continue
+        for i in idx:
+            if i not in sumber:
+                qs[i]['explanation'] = teks
+                hapus.append(i)
+                salin += 1
+    open(path, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, **kw) + akhir)
+    en = path[:-5] + '.en.json'
+    if os.path.exists(en):
+        er = open(en, encoding='utf-8').read()
+        ekw, eakhir = gaya(er)
+        ov = json.loads(er)
+        for i in hapus:
+            for bag in ('s', 'h'):
+                ov.get(bag, {}).pop(f'/questions/{i}/explanation', None)
+        open(en, 'w', encoding='utf-8').write(json.dumps(ov, ensure_ascii=False, **ekw) + eakhir)
+    print(f'{p}: {salin} pembahasan disalin ke soal kembar, {lewat} dilewati (merujuk huruf opsi)')
+
+
 if __name__ == '__main__':
     cmd, p = sys.argv[1], sys.argv[2]
     if cmd == 'dump': dump(p, sys.argv[3:])
     elif cmd == 'apply': apply(p, sys.argv[3:])
     elif cmd == 'status': status(p)
+    elif cmd == 'uniq': uniq(p, sys.argv[3:])
+    elif cmd == 'dupes': dupes(p)
     else: raise SystemExit(__doc__)

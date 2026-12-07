@@ -79,7 +79,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Anemia megaloblastik disebabkan gangguan sintesis DNA akibat defisiensi vitamin B12 atau asam folat, sedangkan ADB karena gangguan sintesis hemoglobin.",
+   "explanation": "**Kenapa benar:** Anemia megaloblastik disebabkan defisiensi B12 atau folat yang dibutuhkan untuk sintesis DNA. Replikasi inti terhambat sementara sitoplasma terus matang, sehingga sel besar (makrositik) dan eritropoiesis tidak efektif.\n**Opsi lain:** anemia defisiensi besi mengganggu sintesis hemoglobin (mikrositik hipokrom); anemia penyakit kronik disebabkan hepsidin dan sitokin; penyakit ginjal karena EPO turun; anemia aplastik karena sel punca sumsum gagal berproliferasi.",
    "sources": [
     {
      "kind": "html",
@@ -221,7 +221,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Anemia defisiensi besi (hipokromik mikrositik) disebabkan asupan besi kurang, perdarahan kronik, atau peningkatan kebutuhan; cadangan besi (feritin) turun lebih dulu sebelum besi plasma.",
+   "explanation": "**Kenapa benar:** Anemia defisiensi besi muncul bila asupan besi kurang, ada kehilangan darah (mis. menstruasi, cacing tambang), atau kebutuhan naik (hamil, tumbuh kembang), sehingga cadangan besi terkuras.\n**Opsi lain:** cadangan (feritin) turun lebih dulu, baru besi serum; retikulosit tidak naik karena bahan baku kurang; morfologinya mikrositik hipokrom, bukan makrositik; pembeda dari anemia penyakit kronik adalah TIBC dan feritin (serum iron sama-sama rendah).",
    "sources": [
     {
      "kind": "html",
@@ -271,7 +271,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Gangguan sintesis DNA akibat defisiensi vitamin B12 atau asam folat merupakan mekanisme patofisiologi utama anemia megaloblastik.",
+   "explanation": "**Kenapa benar:** Gangguan sintesis DNA khas anemia megaloblastik akibat defisiensi vitamin B12 atau asam folat: pembelahan inti terlambat, sel membesar, dan eritropoiesis tidak efektif.\n**Opsi lain:** anemia defisiensi besi gangguan sintesis hemoglobin; penyakit kronik oleh hepsidin yang menahan besi; penyakit ginjal oleh defisiensi EPO; aplastik oleh kegagalan sel punca.",
    "sources": [
     {
      "kind": "html",
@@ -367,7 +367,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Anemia megaloblastik timbul akibat terganggunya sintesis DNA inti sel prekursor eritroid karena kekurangan vitamin B12 atau asam folat.",
+   "explanation": "**Kenapa benar:** Sintesis DNA prekursor eritroid membutuhkan B12 dan folat; bila kurang, inti tidak dapat membelah tepat waktu (megaloblas), sehingga terjadi anemia megaloblastik.\n**Opsi lain:** anemia penyakit kronik, defisiensi besi, aplastik, dan penyakit ginjal mekanismenya adalah gangguan besi atau hepsidin, sintesis hemoglobin, kegagalan sumsum, dan kurangnya EPO.",
    "sources": [
     {
      "kind": "html",
@@ -417,7 +417,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Anemia defisiensi besi dipicu oleh berkurangnya intake besi, kehilangan darah kronis, atau meningkatnya kebutuhan besi, serta bersifat hipokromik mikrositik dengan TIBC meningkat.",
+   "explanation": "**Kenapa benar:** Anemia defisiensi besi disebabkan asupan besi kurang, perdarahan, atau kebutuhan meningkat; ini tiga kelompok penyebab utamanya.\n**Opsi lain:** serum iron rendah pada kedua jenis anemia sehingga tidak membedakan (TIBC tinggi pada defisiensi besi, rendah pada penyakit kronik); morfologi mikrositik hipokrom; feritin (cadangan) turun lebih dulu; retikulosit tidak meningkat karena bahan baku kurang.",
    "sources": [
     {
      "kind": "html",
@@ -463,7 +463,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Neutrofil hipersegmentasi (>5 lobus) bersama makroovalosit merupakan gambaran morfologi khas apusan darah tepi pada anemia megaloblastik.",
+   "explanation": "**Kenapa benar:** Gangguan sintesis DNA membuat inti neutrofil lambat matang; lobus bertambah menjadi hipersegmentasi (>5 lobus), disertai makroovalosit.\n**Opsi lain:** hipokromik mikrositik dan gangguan penyatuan besi dengan protoporfirin adalah ciri anemia defisiensi besi dan sideroblastik; mikrosferosit dan antibodi terhadap eritrosit adalah anemia hemolitik autoimun.",
    "sources": [
     {
      "kind": "html",
@@ -513,7 +513,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Anemia megaloblastik merupakan anemia makrositik yang disebabkan oleh gangguan sintesis DNA akibat defisiensi vitamin B12 atau asam folat.",
+   "explanation": "**Kenapa benar:** Anemia megaloblastik disebabkan defisiensi B12 atau folat yang diperlukan untuk sintesis DNA; sel menjadi besar dengan sitoplasma lebih matang dibanding inti.\n**Opsi lain:** penyakit kronik, penyakit ginjal, defisiensi besi, dan aplastik tidak berhubungan dengan sintesis DNA melainkan besi, EPO, hemoglobin, dan sel punca.",
    "sources": [
     {
      "kind": "html",
@@ -563,7 +563,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Anemia defisiensi besi disebabkan oleh kurangnya asupan besi, kehilangan darah, atau peningkatan kebutuhan; dibedakan dari anemia penyakit kronik terutama melalui TIBC dan feritin.",
+   "explanation": "**Kenapa benar:** Anemia defisiensi besi terjadi bila intake besi menurun, ada kehilangan darah, atau kebutuhan meningkat, dan dibedakan dari anemia penyakit kronik dengan TIBC dan feritin.\n**Opsi lain:** anemia ini mikrositik hipokrom, bukan makrositik; cadangan besi turun lebih dulu dari besi plasma; serum iron kurang berguna sebagai pembeda; retikulosit rendah atau normal.",
    "sources": [
     {
      "kind": "html",
@@ -613,7 +613,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Hepsidin yang disintesis hepar saat inflamasi menghambat kanal ferroportin pada makrofag dan enterosit sehingga besi terperangkap dan tidak dapat dilepas ke sirkulasi.",
+   "explanation": "**Kenapa benar:** Pada inflamasi, IL-6 merangsang hati memproduksi hepsidin; hepsidin menghambat ferroportin sehingga besi terperangkap di makrofag dan enterosit, tidak sampai ke sumsum tulang.\n**Opsi lain:** pernyataan bahwa hepar penghasil hepsidin dan IL-6 meningkat benar tetapi bukan jawaban paling tepat soal mekanisme hambatan besi; transferin tetap dapat membawa besi (kadarnya rendah); makrofag melepas besi dengan sulit karena ferroportin terhambat, bukan karena afinitas tinggi.",
    "sources": [
     {
      "kind": "html",
@@ -659,7 +659,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Hipersegmentasi neutrofil merupakan ciri klasik anemia megaloblastik akibat pematangan inti yang terhambat oleh gangguan sintesis DNA.",
+   "explanation": "**Kenapa benar:** Gangguan sintesis DNA pada B12 atau folat membuat inti neutrofil terus bersegmen, sehingga tampak hipersegmentasi (lebih dari lima lobus).\n**Opsi lain:** antibodi terhadap eritrosit dan mikrosferosit adalah hemolitik imun; hipokromik mikrositik adalah anemia defisiensi besi; gagal inkorporasi besi ke protoporfirin adalah sideroblastik atau timbal.",
    "sources": [
     {
      "kind": "html",
@@ -709,7 +709,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Disseminated Intravascular Coagulation (DIC) paling sering menyertai leukemia mieloid akut (AML), khususnya subtipe leukemia promielositik akut (AML-M3).",
+   "explanation": "**Kenapa benar:** AML, terutama subtipe promielositik akut (M3), melepas granula prokoagulan (faktor jaringan) sehingga DIC sering terjadi.\n**Opsi lain:** CML, ALL, CLL, dan multipel mieloma jarang memicu DIC; koagulopati pada leukemia kronik dan limfoid umumnya tidak sedramatis ini.",
    "sources": [
     {
      "kind": "html",
@@ -759,7 +759,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Silinder (toraks) leukosit pada sedimen urin menunjukkan inflamasi parenkim ginjal, paling khas ditemukan pada pielonefritis akut.",
+   "explanation": "**Kenapa benar:** Silinder leukosit terbentuk di tubulus ginjal dari leukosit yang berada dalam matriks protein Tamm-Horsfall, sehingga menandakan radang pada parenkim ginjal: pielonefritis.\n**Opsi lain:** glomerulonefritis khas silinder eritrosit; infeksi virus tidak menimbulkan silinder leukosit; sistitis hanya radang kandung kemih tanpa silinder (silinder terbentuk di tubulus).",
    "sources": [
     {
      "kind": "html",
@@ -809,7 +809,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Normoblast (eritrosit berinti) ikut terhitung sebagai leukosit oleh alat hematology analyzer maupun bilik hitung manual sehingga jumlah leukosit wajib dikoreksi.",
+   "explanation": "**Kenapa benar:** Analyzer dan bilik hitung menghitung normoblast (eritrosit berinti) sebagai leukosit, sehingga jumlah leukosit tampak palsu tinggi dan harus dikoreksi dengan normoblast per 100 leukosit.\n**Opsi lain:** leukositosis, anemia, retikulositosis, dan polisitemia tidak menambah leukosit palsu sehingga tidak memerlukan koreksi.",
    "sources": [
     {
      "kind": "html",
@@ -859,7 +859,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Leukemia promielositik akut (AML-M3) mengandung granula prokoagulan (faktor jaringan) yang mudah dilepaskan dan sangat sering memicu DIC berat.",
+   "explanation": "**Kenapa benar:** Leukemia promielositik akut (AML-M3, t(15;17)) memiliki granula prokoagulan yang pecah dan memicu DIC berat.\n**Opsi lain:** leukemia monositik, mieloblastik, limfoblastik, dan mielomonositik juga dapat menyebabkan koagulopati tetapi jauh lebih jarang daripada M3.",
    "sources": [
     {
      "kind": "html",
@@ -905,7 +905,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Polisitemia vera termasuk neoplasma mieloproliferatif (MPN), sedangkan AML termasuk leukemia akut, hairy cell leukemia limfoproliferatif, dan mieloma multipel diskrasia sel plasma.",
+   "explanation": "**Kenapa benar:** Polisitemia vera adalah neoplasma mieloproliferatif (mutasi JAK2) dengan peningkatan sel mieloid, terutama eritrosit.\n**Opsi lain:** leukemia monoblastik dan promielositik akut adalah leukemia akut; hairy cell leukemia adalah limfoproliferatif sel B; multipel mieloma adalah diskrasia sel plasma.",
    "sources": [
     {
      "kind": "html",
@@ -955,7 +955,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Sel leukemia mampu menekan hematopoiesis normal, menginfiltrasi ekstramedular, bersirkulasi, dan memiliki mobilitas menurun, tetapi tidak memproduksi eritropoietin abnormal.",
+   "explanation": "**Kenapa benar:** Sel leukemia tidak menghasilkan eritropoietin abnormal. Sifat leukemia adalah menekan sel punca normal, infiltrasi ekstramedular, resirkulasi, dan mobilitas menurun.\n**Opsi lain:** penekanan hematopoiesis normal, infiltrasi ekstramedular, resirkulasi, dan penurunan mobilitas adalah sifat sel leukemia yang benar.",
    "sources": [
     {
      "kind": "html",
@@ -1009,7 +1009,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Primary myelofibrosis termasuk golongan neoplasma mieloproliferatif (MPN), bukan sindroma mielodisplasia (MDS).",
+   "explanation": "**Kenapa benar:** Primary myelofibrosis adalah neoplasma mieloproliferatif (MPN) yang ditandai fibrosis sumsum dan leukoeritroblastik, bukan sindrom mielodisplasia.\n**Opsi lain:** CMML, refractory anemia, RAEB, dan RARS adalah bagian klasifikasi mielodisplasia (MDS) dengan hematopoiesis tidak efektif dan displasia.",
    "sources": [
     {
      "kind": "html",
@@ -1059,7 +1059,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Keberadaan normoblast dalam darah tepi (normoblastemia) menyebabkan hitung leukosit meningkat palsu sehingga harus dikoreksi terhadap jumlah normoblast per 100 leukosit.",
+   "explanation": "**Kenapa benar:** Normoblastemia: eritroblast di darah tepi dihitung sebagai leukosit oleh analyzer maupun manual, sehingga leukosit harus dikoreksi.\n**Opsi lain:** leukositosis, anemia, retikulositosis, dan polisitemia tidak menambah sel berinti palsu.",
    "sources": [
     {
      "kind": "html",
@@ -1105,7 +1105,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Primary myelofibrosis diklasifikasikan sebagai gangguan mieloproliferatif (MPN), bukan bagian dari klasifikasi sindroma mielodisplasia (FAB/WHO).",
+   "explanation": "**Kenapa benar:** Primary myelofibrosis termasuk neoplasma mieloproliferatif, bukan MDS.\n**Opsi lain:** refractory anemia, RAEB, RARS, dan CMML adalah subtipe MDS (displasia dan hematopoiesis tidak efektif).",
    "sources": [
     {
      "kind": "html",
@@ -1151,7 +1151,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Penderita Leukemia Mieloid Akut (terutama AML-M3) rentan mengalami DIC, sedangkan sel plasma >55% dan lesi osteolitik khas mieloma multipel.",
+   "explanation": "**Kenapa benar:** AML, terutama M3, dapat mengalami DIC karena pelepasan faktor jaringan dari granula blas.\n**Opsi lain:** sel plasma >55% dan lesi osteolitik khas mieloma; limfadenopati khas limfoma atau ALL; trombosit 850.000 menunjukkan trombositosis (MPN), bukan AML yang biasanya trombositopenia.",
    "sources": [
     {
      "kind": "html",
@@ -1197,7 +1197,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Multiple myeloma merupakan keganasan diskrasia sel plasma (limfoid B), bukan gangguan mieloproliferatif.",
+   "explanation": "**Kenapa benar:** Mieloma multipel adalah keganasan sel plasma (limfoid B), bukan neoplasma mieloproliferatif.\n**Opsi lain:** trombositosis esensial, CML juvenil, polisitemia vera, dan mielofibrosis adalah neoplasma mieloproliferatif (garis mieloid).",
    "sources": [
     {
      "kind": "html",
@@ -1247,7 +1247,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Mieloma multipel berasal dari klon sel plasma (garis limfoid), sedangkan polisitemia vera, trombositosis esensial, dan mielofibrosis primer adalah gangguan mieloproliferatif.",
+   "explanation": "**Kenapa benar:** Mieloma multipel berasal dari klon sel plasma (limfoid B) sehingga bukan gangguan mieloproliferatif.\n**Opsi lain:** mielofibrosis primer, CML juvenil, trombositosis esensial, dan polisitemia vera berasal dari sel punca mieloid.",
    "sources": [
     {
      "kind": "html",
@@ -1293,7 +1293,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Pada talasemia beta (defek kuantitatif sintesis rantai beta globin, hipokromik mikrositik), kadar HbA2 dan HbF meningkat sebagai kompensasi.",
+   "explanation": "**Kenapa benar:** Talasemia beta disebabkan defek kuantitatif rantai beta globin; rantai delta dan gamma meningkat sebagai kompensasi, sehingga HbA2 dan HbF naik pada elektroforesis.\n**Opsi lain:** defek kualitatif adalah hemoglobinopati; talasemia beta mikrositik hipokrom; badan inklusi HbH dan Hb Barts hidrops fetalis ada pada talasemia alfa.",
    "sources": [
     {
      "kind": "html",
@@ -1343,7 +1343,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Kadar Hb rendah (anemia) dijumpai pada talasemia (1) dan leukemia (3), sedangkan polisitemia vera (2) dan dehidrasi (4) menyebabkan kadar Hb meningkat.",
+   "explanation": "**Kenapa benar:** Hb rendah (anemia) terjadi pada talasemia (sintesis globin berkurang) dan leukemia (sumsum terdesak sel ganas, eritropoiesis tertekan).\n**Opsi lain:** polisitemia vera meningkatkan massa eritrosit; dehidrasi menyebabkan hemokonsentrasi sehingga Hb naik relatif.",
    "sources": [
     {
      "kind": "html",
@@ -1389,7 +1389,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Sel leukemia tidak menghasilkan eritropoietin abnormal; sifat khasnya adalah infiltrasi ekstramedular, resirkulasi, mobilitas menurun, dan supresi sel punca normal.",
+   "explanation": "**Kenapa benar:** Sel leukemia tidak menghasilkan eritropoietin abnormal; kelainan eritropoietin tidak termasuk sifat biologisnya.\n**Opsi lain:** infiltrasi ekstramedular (hati, limpa, meninges), mobilitas menurun, resirkulasi, dan penekanan sel punca hematopoietik normal adalah sifat sel leukemia yang benar.",
    "sources": [
     {
      "kind": "html",
@@ -1435,7 +1435,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Diskrasia sel plasma (mieloma multipel) khas menimbulkan kriteria CRAB: hiperkalsemia (Calcium), gangguan ginjal (Renal), anemia, dan lesi tulang osteolitik (Bone).",
+   "explanation": "**Kenapa benar:** Mieloma multipel menyebabkan hiperkalsemia karena sel plasma mengaktifkan osteoklas (lesi litik), bagian dari kriteria CRAB (Calcium, Renal, Anemia, Bone).\n**Opsi lain:** limfadenopati dan hepatosplenomegali jarang; Hb 20 g/dL menunjukkan polisitemia, bukan anemia mieloma; gangguan fungsi hati bukan temuan khas.",
    "sources": [
     {
      "kind": "html",
@@ -1485,7 +1485,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Mieloma multipel adalah neoplasma sel plasma (garis limfoid), bukan termasuk kelompok gangguan mieloproliferatif.",
+   "explanation": "**Kenapa benar:** Mieloma multipel adalah neoplasma sel plasma (limfoid), bukan gangguan mieloproliferatif.\n**Opsi lain:** CML juvenil, trombositosis esensial, polisitemia vera, dan mielofibrosis primer adalah neoplasma mieloproliferatif.",
    "sources": [
     {
      "kind": "html",
@@ -1531,7 +1531,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Primary myelofibrosis termasuk kelompok neoplasma mieloproliferatif, bukan sindroma mielodisplasia.",
+   "explanation": "**Kenapa benar:** Primary myelofibrosis adalah neoplasma mieloproliferatif, bukan sindrom mielodisplasia.\n**Opsi lain:** RARS, RAEB, refractory anemia, dan CMML adalah subtipe MDS dengan displasia dan sitopenia.",
    "sources": [
     {
      "kind": "html",
@@ -1577,7 +1577,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Hiperkalsemia akibat resorpsi tulang osteolitik merupakan manifestasi klasik keganasan diskrasia sel plasma (multiple myeloma).",
+   "explanation": "**Kenapa benar:** Sel plasma ganas mengaktifkan osteoklas sehingga tulang diresorpsi (osteolitik) dan kalsium naik: hiperkalsemia adalah temuan khas.\n**Opsi lain:** hepatosplenomegali, limfadenopati, dan gangguan fungsi hati tidak khas; Hb 20 g/dL tidak sesuai karena mieloma menyebabkan anemia.",
    "sources": [
     {
      "kind": "html",
@@ -1623,7 +1623,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Talasemia beta disebabkan penurunan kuantitatif rantai beta globin sehingga elektroforesis Hb menunjukkan peningkatan HbA2 dan HbF.",
+   "explanation": "**Kenapa benar:** Talasemia beta adalah defek kuantitatif sintesis rantai beta; rantai delta dan gamma meningkat sebagai kompensasi sehingga HbA2 dan HbF naik.\n**Opsi lain:** anemia makrositik tidak sesuai (mikrositik hipokrom); defek kualitatif adalah hemoglobinopati; Hb Barts dan badan inklusi HbH adalah ciri talasemia alfa.",
    "sources": [
     {
      "kind": "html",
@@ -1669,7 +1669,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Penderita Leukemia Mieloid Akut (khususnya subtipe promielositik/M3) sering mengalami komplikasi koagulopati berupa DIC.",
+   "explanation": "**Kenapa benar:** AML dapat disertai DIC, terutama subtipe promielositik (M3) karena granula prokoagulan.\n**Opsi lain:** lesi osteolitik dan sel plasma 55% khas mieloma; limfadenopati khas limfoma atau ALL; trombosit 850.000 adalah trombositosis.",
    "sources": [
     {
      "kind": "html",
@@ -1715,7 +1715,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Hematology analyzer otomatis standar 5-diff membedakan limfosit, monosit, eosinofil, basofil, dan neutrofil total, tetapi tidak memisahkan neutrofil batang dari segmen secara akurat.",
+   "explanation": "**Kenapa benar:** Analyzer 5-diff menghitung limfosit, monosit, eosinofil, basofil, dan neutrofil total, tetapi tidak dapat memisahkan neutrofil batang dan segmen secara akurat; pemisahan itu membutuhkan hitung jenis manual.\n**Opsi lain:** limfosit, monosit, eosinofil, dan basofil dapat dibedakan analyzer dari ukuran, granula, dan sifat optik.",
    "sources": [
     {
      "kind": "html",
@@ -1765,7 +1765,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Pada hitung jenis leukosit manual rutin (6 jenis: basofil, eosinofil, batang, segmen, limfosit, monosit) darah normal, promielosit tidak ditemukan kecuali pada kondisi patologis/leukemia.",
+   "explanation": "**Kenapa benar:** Dalam hitung jenis rutin di darah normal tidak ditemukan promielosit (hanya batang, segmen, eosinofil, basofil, limfosit, monosit); promielosit muncul pada keadaan patologis seperti leukemia. Kunci mengikuti sumber.\n**Opsi lain:** eosinofil, basofil, monosit, dan neutrofil adalah jenis sel normal yang dihitung. Catatan: soal berstatus meragukan karena pada cara manual promielosit tetap dapat dikenali bila ada.",
    "sources": [
     {
      "kind": "html",
@@ -1811,7 +1811,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Kadar Hb rendah terjadi pada talasemia (1) dan leukemia (3), sedangkan polisitemia vera (2) dan dehidrasi/hemokonsentrasi (4) justru meningkatkan kadar Hb.",
+   "explanation": "**Kenapa benar:** Hb rendah pada talasemia (sintesis globin kurang) dan leukemia (sumsum terdesak sel ganas).\n**Opsi lain:** polisitemia vera meningkatkan eritrosit; dehidrasi menyebabkan hemokonsentrasi sehingga Hb naik relatif.",
    "sources": [
     {
      "kind": "html",
@@ -1857,7 +1857,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Penurunan albumin dapat disebabkan ekskresi lewat urin (1) dan penurunan sintesis hepatosit (3), sedangkan peningkatan globulin terjadi akibat peningkatan sintesis di RES (4).",
+   "explanation": "**Kenapa benar:** Albumin turun dapat karena hilang lewat urin (sindrom nefrotik) dan sintesis hepatosit menurun (sirosis); globulin naik karena produksi di sistem retikuloendotel meningkat (inflamasi, mieloma). Sesuai kunci semua pernyataan benar.\n**Opsi lain:** pilihan yang hanya memuat sebagian pernyataan tidak lengkap. Catatan: soal berstatus meragukan karena pernyataan nomor 2 kosong di sumber.",
    "sources": [
     {
      "kind": "html",
@@ -1903,7 +1903,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Limfosit berasal dari sel progenitor limfoid (common lymphoid progenitor), sedangkan eritrosit, granulosit, monosit, dan megakariosit berasal dari progenitor mieloid.",
+   "explanation": "**Kenapa benar:** Sel punca mieloid menghasilkan eritrosit, granulosit (neutrofil, eosinofil, basofil), monosit, dan megakariosit. Limfosit berasal dari progenitor limfoid.\n**Opsi lain:** eritrosit, eosinofil, neutrofil, dan megakariosit semuanya turunan mieloid.",
    "sources": [
     {
      "kind": "html",
@@ -1949,7 +1949,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jawaban lengkap: Mean Cell Hemoglobin/MCH (yg lain contohnya MCV dan MCHC). Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Indeks eritrosit terdiri atas MCV (Mean Cell Volume), MCH (Mean Cell Hemoglobin), dan MCHC (Mean Cell Hemoglobin Concentration).",
+   "explanation": "**Kenapa benar:** Indeks eritrosit terdiri atas MCV (volume), MCH (hemoglobin per sel), dan MCHC (konsentrasi hemoglobin), dihitung dari Hb, Ht, dan jumlah eritrosit.\n**Opsi lain:** Hb dan hematokrit adalah parameter dasar; LED menilai kecepatan endap; leukosit bukan parameter eritrosit.",
    "sources": [
     {
      "kind": "html",
@@ -1995,7 +1995,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Pada metode Sahli, pembacaan terlalu cepat (<3–5 menit) sebelum hematin asam terbentuk sempurna, volume pipet tidak 20 cmm, warna standar pudar, kadar HCl berubah, dan pencahayaan ruang merupakan sumber kesalahan utama.",
+   "explanation": "**Kenapa benar:** Pada metode Sahli, hematin asam stabil setelah terbentuk dan dibaca dalam waktu terbatas; kesalahan besar berasal dari pipet tidak tepat, standar pudar, HCl berubah, dan pencahayaan. Kunci mengikuti sumber (membiarkan terlalu lama).\n**Opsi lain:** volume pipet, warna standar, kadar HCl, dan pencahayaan sama-sama menimbulkan kesalahan. Catatan: soal berstatus meragukan karena yang biasanya salah adalah pembacaan terlalu cepat atau lama, perlu dikonfirmasi ke sumber.",
    "sources": [
     {
      "kind": "html",
@@ -2041,7 +2041,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Pada evaluasi hapusan darah tepi (EHDT), eritrosit dilaporkan morfologinya (ukuran, warna, bentuk, inklusi), sedangkan kesan jumlah dilaporkan untuk leukosit dan trombosit.",
+   "explanation": "**Kenapa benar:** Pada evaluasi hapusan darah tepi, eritrosit dilaporkan menurut morfologinya (ukuran, warna, bentuk, inklusi), bukan kesan jumlah (jumlah eritrosit dinilai dengan hematologi).\n**Opsi lain:** leukosit dan trombosit dilaporkan dengan kesan jumlah, dan leukosit abnormal ikut dilaporkan.",
    "sources": [
     {
      "kind": "html",
@@ -2095,7 +2095,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Persentase retikulosit harus dikoreksi terhadap hematokrit/PCV pada keadaan anemia (Corrected Reticulocyte Count) agar tidak tampak meningkat semu akibat penurunan jumlah eritrosit.",
+   "explanation": "**Kenapa benar:** Pada anemia, jumlah eritrosit sedikit sehingga persentase retikulosit tampak tinggi secara semu; hitung dikoreksi terhadap hematokrit (corrected reticulocyte count) agar menggambarkan produksi sumsum yang sebenarnya.\n**Opsi lain:** leukositosis, trombositosis, polisitemia, dan normoblastemia tidak mengubah penyebut hitung retikulosit secara bermakna.",
    "sources": [
     {
      "kind": "html",
@@ -2149,7 +2149,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Red Cell Distribution Width (RDW-CV) mengukur derajat variasi ukuran eritrosit (anisositosis) secara kuantitatif.",
+   "explanation": "**Kenapa benar:** RDW-CV mengukur variasi ukuran eritrosit (anisositosis) sebagai koefisien variasi volume eritrosit.\n**Opsi lain:** MCV adalah volume rata-rata, MCH hemoglobin rata-rata, MCHC konsentrasi hemoglobin; P-LCR adalah rasio trombosit besar.",
    "sources": [
     {
      "kind": "html",
@@ -2199,7 +2199,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. MCHC (Mean Corpuscular Hemoglobin Concentration) menunjukkan konsentrasi hemoglobin rata-rata per volume eritrosit sehingga paling tepat menilai status hipokromik atau normokromik.",
+   "explanation": "**Kenapa benar:** MCHC (konsentrasi hemoglobin rata-rata per volume eritrosit) turun pada sel hipokromik, karena hemoglobin per volume sel berkurang; indeks ini paling langsung menunjukkan status kromik.\n**Opsi lain:** MCV menilai ukuran sel (mikro atau makrositik); MCH menilai massa hemoglobin per sel tanpa memperhitungkan ukuran; RDW-CV dan RDW-SD menilai variasi ukuran (anisositosis).",
    "sources": [
     {
      "kind": "html",
@@ -2253,7 +2253,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Pemeriksaan kadar hemoglobin justru memerlukan proses lisis eritrosit untuk melepaskan seluruh hemoglobin, sedangkan hematokrit, LED, hitung eritrosit, dan hapusan darah tidak boleh lisis.",
+   "explanation": "**Kenapa benar:** Pemeriksaan kadar Hb memerlukan eritrosit yang dilisiskan agar semua hemoglobin larut dan terukur, jadi lisis di sini bukan masalah.\n**Opsi lain:** hematokrit, hitung eritrosit, LED, dan hapusan darah menilai eritrosit yang utuh, sehingga lisis merusak hasilnya.",
    "sources": [
     {
      "kind": "html",
@@ -2303,7 +2303,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. MCHC dihitung dengan rumus (Hb / PCV) × 100 = (10 / 25) × 100 = 40 g/dL.",
+   "explanation": "**Kenapa benar:** MCHC = Hb/PCV × 100 = 10/25 × 100 = 40 g/dL. Ini konsentrasi hemoglobin per 100 mL eritrosit.\n**Opsi lain:** MCV memerlukan jumlah eritrosit; MCH = Hb/jumlah eritrosit juga memerlukan jumlah eritrosit; RDW-CV mengukur variasi ukuran dan tidak bisa dihitung dari Hb dan PCV; karena MCHC benar, semua salah bukan jawabannya.",
    "sources": [
     {
      "kind": "html",
@@ -2353,7 +2353,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. MCV dihitung dengan rumus (PCV × 10) / jumlah eritrosit (juta) = (45 × 10) / 3 = 150 fL (>100 fL), sehingga morfologi eritrosit adalah makrositik.",
+   "explanation": "**Kenapa benar:** MCV = PCV × 10 / jumlah eritrosit (juta) = 45 × 10 / 3 = 150 fL. Nilai >100 fL berarti sel makrositik (nilai normal 80-100 fL).\n**Opsi lain:** mikrositik bila MCV <80 fL, normositik bila 80-100 fL; karena MCV jelas >100 fL, hipokromik mikrositik, normokromik mikrositik, dan normokromik normositik salah.",
    "sources": [
     {
      "kind": "html",
@@ -2403,7 +2403,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Laporan evaluasi hapusan darah tepi mencakup morfologi eritrosit, kesan jumlah serta kelainan leukosit, dan kesan jumlah/morfologi trombosit, bukan kesan jumlah eritrosit.",
+   "explanation": "**Kenapa benar:** Pada evaluasi hapusan darah tepi, eritrosit dinilai morfologinya (ukuran, warna, bentuk, inklusi); kesan jumlah eritrosit tidak dilaporkan karena jumlah diukur lewat hitung.\n**Opsi lain:** kesan jumlah leukosit dan trombosit, serta leukosit abnormal, dilaporkan pada evaluasi hapusan.",
    "sources": [
     {
      "kind": "html",
@@ -2449,7 +2449,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Sel plasma merupakan diferensiasi akhir limfosit B yang berasal dari progenitor limfoid, bukan progenitor mieloid.",
+   "explanation": "**Kenapa benar:** Sel plasma adalah turunan limfosit B dari progenitor limfoid, bukan dari progenitor mieloid.\n**Opsi lain:** eritrosit, eosinofil, neutrofil, dan megakariosit adalah turunan progenitor mieloid.",
    "sources": [
     {
      "kind": "html",
@@ -2495,7 +2495,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Larutan Rees-Ecker (mengandung natrium sitrat, formalin, dan brilliant cresyl blue) digunakan untuk hitung jumlah trombosit manual, sedangkan Hayem untuk eritrosit dan Turk untuk leukosit.",
+   "explanation": "**Kenapa benar:** Larutan Rees-Ecker (natrium sitrat, formalin, brilliant cresyl blue) mengencerkan dan mewarnai trombosit sehingga dapat dihitung manual di bilik hitung.\n**Opsi lain:** eritrosit dihitung dengan larutan Hayem; leukosit dengan larutan Turk (asam asetat melisiskan eritrosit); kesan jumlah trombosit bukan pelarut hitung.",
    "sources": [
     {
      "kind": "html",
@@ -2545,7 +2545,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Nilai MCHC yang rendah (<32 g/dL) secara langsung mencerminkan penurunan konsentrasi Hb dalam eritrosit (hipokromik).",
+   "explanation": "**Kenapa benar:** MCHC (konsentrasi hemoglobin rata-rata per volume eritrosit) turun pada sel hipokromik, karena hemoglobin per volume sel berkurang; indeks ini paling langsung menunjukkan status kromik.\n**Opsi lain:** MCV menilai ukuran sel (mikro atau makrositik); MCH menilai massa hemoglobin per sel tanpa memperhitungkan ukuran; RDW-CV dan RDW-SD menilai variasi ukuran (anisositosis).",
    "sources": [
     {
      "kind": "html",
@@ -2591,7 +2591,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Jumlah retikulosit (%) wajib dikoreksi pada pasien anemia karena penurunan jumlah eritrosit total membuat proporsi retikulosit tampak lebih tinggi secara semu.",
+   "explanation": "**Kenapa benar:** Pada anemia, jumlah eritrosit sedikit sehingga persentase retikulosit tampak tinggi secara semu; hitung dikoreksi terhadap hematokrit (corrected reticulocyte count) agar menggambarkan produksi sumsum yang sebenarnya.\n**Opsi lain:** leukositosis, trombositosis, polisitemia, dan normoblastemia tidak mengubah penyebut hitung retikulosit secara bermakna.",
    "sources": [
     {
      "kind": "html",
@@ -2637,7 +2637,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Mean Cell Hemoglobin (MCH) bersama MCV dan MCHC merupakan tiga parameter utama indeks eritrosit.",
+   "explanation": "**Kenapa benar:** Indeks eritrosit terdiri atas MCV, MCH (mean cell hemoglobin), dan MCHC, yang diturunkan dari Hb, hematokrit, dan jumlah eritrosit.\n**Opsi lain:** Hb dan hematokrit adalah pengukuran dasar; LED menilai kecepatan endap; jumlah leukosit tidak termasuk indeks eritrosit.",
    "sources": [
     {
      "kind": "html",
@@ -2683,7 +2683,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jawaban lengkap: Membiarkan larutan hematin asam terlalu lama (> 15 menit). Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Kesalahan klasik metode Sahli mencakup volume pipet tidak tepat, perubahan warna standar pembanding, kadar HCl 0,1 N tidak sesuai, dan pencahayaan ruangan (pembacaan terlalu cepat juga mengganggu pembentukan hematin asam).",
+   "explanation": "**Kenapa benar:** Sesuai kunci sumber, membiarkan hematin asam terlalu lama dianggap bukan sumber kesalahan yang dimaksud, sedangkan volume pipet tidak tepat, standar pudar, HCl berubah, dan pencahayaan jelas menyebabkan kesalahan.\n**Opsi lain:** pipet tidak tepat, warna standar berubah, kadar HCl berubah, dan pencahayaan ruangan semuanya menimbulkan bias. Catatan: soal berstatus meragukan karena pembacaan yang terlalu cepat atau terlalu lama juga bisa menyimpang.",
    "sources": [
     {
      "kind": "html",
@@ -2729,7 +2729,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Larutan Turk mengandung asam asetat glasial untuk melisiskan eritrosit dan gentian violet untuk mewarnai inti leukosit sehingga digunakan dalam hitung leukosit manual.",
+   "explanation": "**Kenapa benar:** Larutan Turk berisi asam asetat glasial (melisiskan eritrosit) dan gentian violet (mewarnai inti leukosit), sehingga digunakan untuk hitung leukosit manual.\n**Opsi lain:** eritrosit memakai larutan Hayem; trombosit memakai Rees-Ecker; retikulosit dan normoblas memerlukan pewarnaan supravital atau koreksi, bukan larutan Turk.",
    "sources": [
     {
      "kind": "html",
@@ -2783,7 +2783,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Hemopoiesis sumsum tulang pada anak berlangsung di seluruh tulang (panjang maupun pipih), kemudian saat dewasa tulang panjang digantikan lemak sehingga tersisa di tulang pipih/aksial.",
+   "explanation": "**Kenapa benar:** Hemopoiesis pada anak berlangsung di seluruh rongga sumsum, baik tulang panjang maupun pipih; setelah dewasa tulang panjang diisi lemak dan hemopoiesis tersisa di tulang pipih. Jadi pernyataan hemopoiesis dimulai di tulang panjang lalu pindah ke tulang pipih salah.\n**Opsi lain:** pernyataan lain benar: sumsum tulang panjang diganti lemak pada dewasa, anak menggunakan seluruh volume sumsum, anak dapat mengalami hemopoiesis ekstramedular, dan dewasa dapat mengaktifkan kembali pusat lama.",
    "sources": [
     {
      "kind": "html",
@@ -2829,7 +2829,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Ontogeni pusat hemopoiesis manusia berlangsung berurutan dari yolk sac (fase mesoblastik), hepar dan lien (fase hepatik), lalu sumsum tulang (fase mieloid), tidak melibatkan kelenjar limfe.",
+   "explanation": "**Kenapa benar:** Ontogeni pusat hemopoiesis berurutan: yolk sac, hepar dan lien, lalu sumsum tulang. Kelenjar limfe adalah organ limfoid, bukan pusat hemopoiesis ontogeni.\n**Opsi lain:** yolk sac, hepar, lien, dan sumsum tulang termasuk pusat hemopoiesis janin dan dewasa.",
    "sources": [
     {
      "kind": "html",
@@ -2875,7 +2875,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Larutan Turk dipakai untuk melisiskan eritrosit dan mewarnai inti sel guna penghitungan jumlah leukosit secara manual di bilik hitung.",
+   "explanation": "**Kenapa benar:** Larutan Turk melisiskan eritrosit dan mewarnai inti leukosit sehingga leukosit dapat dihitung di bilik hitung.\n**Opsi lain:** retikulosit dan normoblas tidak dihitung dengan Turk; trombosit memakai Rees-Ecker; eritrosit memakai Hayem.",
    "sources": [
     {
      "kind": "html",
@@ -2921,7 +2921,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Larutan Rees-Ecker digunakan khusus sebagai reagen pengencer untuk menghitung jumlah trombosit secara manual.",
+   "explanation": "**Kenapa benar:** Larutan Rees-Ecker adalah pengencer khusus yang mempertahankan dan mewarnai trombosit untuk hitung manual.\n**Opsi lain:** retikulosit dan normoblas dihitung pada sediaan khusus; leukosit memakai Turk; eritrosit memakai Hayem.",
    "sources": [
     {
      "kind": "html",
@@ -2967,7 +2967,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Eritrosit dismorfik akibat kerusakan membran (misalnya saat melewati glomerulus atau gangguan integritas membran) khas menampakkan tonjolan membran berupa blebs (akantosit/G1 cell).",
+   "explanation": "**Kenapa benar:** Kerusakan membran eritrosit menimbulkan tonjolan membran (blebs) pada eritrosit dismorfik, mis. dalam urin akibat perlintasan glomerulus. Kunci mengikuti sumber.\n**Opsi lain:** donat, sferosit, makrosit, dan mikrositik adalah morfologi lain yang tidak menunjukkan tonjolan membran. Catatan: soal berstatus meragukan, kunci perlu dikonfirmasi ke sumber.",
    "sources": [
     {
      "kind": "html",
@@ -3013,7 +3013,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Pada pipet Thoma leukosit manual, penghisapan darah hingga tanda 1 dan pengenceran hingga tanda 11 menghasilkan pengenceran 10x (sedangkan dari tanda 0,5 menghasilkan 20x).",
+   "explanation": "**Kenapa benar:** Pada pipet Thoma leukosit manual, menghisap darah sampai tanda 1 lalu pengencer sampai tanda 11 menghasilkan pengenceran 10 kali. Kunci mengikuti sumber.\n**Opsi lain:** pengenceran 20 kali dipakai bila darah dihisap hanya sampai tanda 0,5; pengenceran 100 atau 200 kali untuk eritrosit. Catatan: soal berstatus meragukan karena di banyak buku pengenceran leukosit manual adalah 20 kali.",
    "sources": [
     {
      "kind": "html",
@@ -3059,7 +3059,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Osmotic Fragility Test merupakan pemeriksaan hematologi khusus untuk mendeteksi sferositosis herediter, bukan bagian dari pemeriksaan Darah Lengkap rutin.",
+   "explanation": "**Kenapa benar:** Darah lengkap rutin mencakup Hb, hematokrit, hitung eritrosit, leukosit, trombosit, hitung jenis, dan LED. Tes fragilitas osmotik adalah pemeriksaan khusus untuk sferositosis herediter.\n**Opsi lain:** LED, hitung jenis leukosit, hitung leukosit, dan kadar Hb adalah bagian pemeriksaan darah lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -3105,7 +3105,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Sel plasma berasal dari sel progenitor limfoid (limfosit B), sedangkan eritrosit, trombosit, monosit, dan eosinofil berasal dari progenitor mieloid.",
+   "explanation": "**Kenapa benar:** Sel plasma berasal dari limfosit B yang berdiferensiasi, yaitu garis keturunan limfoid, bukan progenitor mieloid.\n**Opsi lain:** trombosit (dari megakariosit), eritrosit, monosit, dan eosinofil berasal dari progenitor mieloid di sumsum tulang.",
    "sources": [
     {
      "kind": "html",
@@ -3159,7 +3159,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Pemeriksaan Darah Lengkap rutin mencakup Hb, hitung leukosit, hitung jenis leukosit, dan LED, tidak mencakup Osmotic Fragility Test.",
+   "explanation": "**Kenapa benar:** Tes fragilitas osmotik adalah pemeriksaan khusus untuk membran eritrosit (sferositosis herediter), tidak termasuk pemeriksaan darah lengkap rutin.\n**Opsi lain:** hitung leukosit, hitung jenis, LED, dan kadar Hb adalah bagian darah lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -3205,7 +3205,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Pusat hemopoiesis selama ontogeni adalah yolk sac, hepar, lien, dan sumsum tulang; kelenjar limfe bukan bagian dari ontogeni hemopoiesis primer.",
+   "explanation": "**Kenapa benar:** Pusat hemopoiesis ontogeni adalah yolk sac, hepar, lien, dan sumsum tulang; kelenjar limfe adalah organ limfoid sekunder yang tidak termasuk.\n**Opsi lain:** sumsum tulang, lien, hepar, dan yolk sac memang menjadi pusat hemopoiesis pada tahap tertentu.",
    "sources": [
     {
      "kind": "html",
@@ -3251,7 +3251,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Hemopoiesis pada anak aktif di seluruh sumsum tulang (pipih dan panjang), bukan dimulai dari tulang panjang saja lalu berpindah ke tulang pipih saat dewasa.",
+   "explanation": "**Kenapa benar:** Hemopoiesis pada anak aktif di seluruh sumsum, termasuk tulang panjang dan pipih; pada dewasa tulang panjang digantikan lemak. Pernyataan bahwa hemopoiesis dimulai di tulang panjang lalu berpindah ke tulang pipih salah.\n**Opsi lain:** seluruh volume sumsum aktif pada anak, hemopoiesis ekstramedular dapat terjadi saat kebutuhan meningkat, pusat lama dapat diaktifkan kembali pada dewasa, dan tulang panjang dewasa berisi lemak.",
    "sources": [
     {
      "kind": "html",
@@ -3297,7 +3297,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Sel plasma merupakan turunan limfosit B dari garis keturunan limfoid, bukan dihasilkan dari progenitor mieloid.",
+   "explanation": "**Kenapa benar:** Sel plasma adalah turunan limfosit B dari garis keturunan limfoid, bukan produk progenitor mieloid di sumsum tulang.\n**Opsi lain:** eritrosit, trombosit (dari megakariosit), eosinofil, dan monosit adalah turunan progenitor mieloid.",
    "sources": [
     {
      "kind": "html",
@@ -3347,7 +3347,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Sel leukemia menekan hematopoiesis normal, bersirkulasi, mobilitasnya menurun, dan menginfiltrasi ekstramedular, namun tidak menghasilkan eritropoietin abnormal.",
+   "explanation": "**Kenapa benar:** Sel leukemia tidak menghasilkan eritropoietin abnormal.\n**Opsi lain:** resirkulasi, mobilitas menurun, infiltrasi ekstramedular, dan penekanan sel punca hematopoietik normal adalah sifat sel leukemia yang benar.",
    "sources": [
     {
      "kind": "html",
@@ -3393,7 +3393,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Komponen sistem fibrinolitik terdiri atas aktivator plasminogen (1), plasmin (2), dan inhibitor plasmin seperti alfa-2 antiplasmin (3); prostasiklin (4) adalah inhibitor agregasi trombosit.",
+   "explanation": "**Kenapa benar:** Sistem fibrinolisis terdiri atas aktivator plasminogen (tPA, urokinase), plasmin (yang memecah fibrin), dan inhibitor plasmin (alfa-2 antiplasmin). Ketiganya komponen sistem ini.\n**Opsi lain:** prostasiklin (PGI2) adalah mediator endotel yang menghambat agregasi trombosit dan memicu vasodilatasi, bukan komponen fibrinolisis, sehingga pilihan yang memuatnya salah.",
    "sources": [
     {
      "kind": "html",
@@ -3439,7 +3439,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Peningkatan aktivitas plasmin/fibrinolisis terdeteksi melalui pemendekan Euglobulin Lysis Time (2) dan peningkatan produk degradasi fibrin spesifik yaitu D-dimer (4).",
+   "explanation": "**Kenapa benar:** Peningkatan aktivitas plasmin tampak pada euglobulin lysis time yang memendek (bekuan lisis lebih cepat) dan peningkatan D-dimer (produk degradasi fibrin yang telah berikatan silang).\n**Opsi lain:** titer fibrinogen menurun akibat konsumsi tetapi tidak spesifik untuk plasmin; parakoagulasi (tes etanol atau protamin) mendeteksi monomer fibrin, bukan aktivitas plasmin.",
    "sources": [
     {
      "kind": "html",
@@ -3485,7 +3485,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Prostasiklin (PGI2) dilepaskan endotel sehat untuk mencegah agregasi trombosit dan menyebabkan vasodilatasi, bukan bagian dari rangkaian reaksi pembekuan darah saat luka.",
+   "explanation": "**Kenapa benar:** Prostasiklin dilepas endotel sehat untuk menghambat agregasi trombosit dan memicu vasodilatasi; ia bukan bagian reaksi pembekuan setelah luka.\n**Opsi lain:** vasokonstriksi, aktivasi dan agregasi trombosit, serta pembentukan fibrin adalah tahap hemostasis setelah luka.",
    "sources": [
     {
      "kind": "html",
@@ -3535,7 +3535,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Pemeriksaan Hb Sahli hanya membutuhkan 20 µL darah sehingga dapat memakai darah kapiler (tusuk kulit), sedangkan LED, hematokrit Wintrobe, dan clotting time memerlukan darah vena.",
+   "explanation": "**Kenapa benar:** Hb Sahli hanya memerlukan 20 µL darah sehingga cukup darah kapiler (tusuk kulit).\n**Opsi lain:** LED (Wintrobe dan Westergren), hematokrit Wintrobe, dan clotting time memerlukan volume darah lebih besar atau darah vena.",
    "sources": [
     {
      "kind": "html",
@@ -3585,7 +3585,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Sintesis TxA2 (PGG2). Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Asam asetilsalisilat (aspirin) mengasetilasi enzim siklooksigenase-1 (COX-1) trombosit secara ireversibel sehingga menghambat sintesis tromboksan A2 (TxA2).",
+   "explanation": "**Kenapa benar:** Asetilsalisilat (aspirin) mengasetilasi COX-1 trombosit secara ireversibel, sehingga sintesis tromboksan A2 (TxA2) turun dan agregasi trombosit berkurang.\n**Opsi lain:** reseptor ADP dihambat klopidogrel; reseptor fibrinogen (GP IIb/IIIa) dihambat abciximab; reseptor trombin dihambat vorapaksar; faktor von Willebrand bukan target aspirin.",
    "sources": [
     {
      "kind": "html",
@@ -3631,7 +3631,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Pasien kidal bukan kontraindikasi pengambilan darah vena di tangan kiri, sedangkan hemiplegi, pascamastektomi radikal, flebitis, dan lokasi infus harus dihindari.",
+   "explanation": "**Kenapa benar:** Pasien kidal tidak masalah untuk pengambilan darah di lengan kiri.\n**Opsi lain:** hemiplegia, mastektomi radikal (limfedema), flebitis, dan lokasi infus harus dihindari karena aliran darah terganggu, risiko limfedema atau kontaminasi dan cairan infus mengencerkan sampel.",
    "sources": [
     {
      "kind": "html",
@@ -3681,7 +3681,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. ITP merupakan gangguan jumlah trombosit (hemostasis primer) sehingga APTT tetap normal, berbeda dengan Hemofilia A/B, vWD, dan DIC yang memanjangkan APTT.",
+   "explanation": "**Kenapa benar:** ITP adalah gangguan jumlah trombosit (hemostasis primer), sedangkan faktor koagulasi normal sehingga APTT tidak memanjang; yang tidak normal adalah masa perdarahan.\n**Opsi lain:** hemofilia A dan B (Christmas disease), penyakit von Willebrand, dan DIC mengganggu jalur intrinsik sehingga APTT memanjang.",
    "sources": [
     {
      "kind": "html",
@@ -3735,7 +3735,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Asetilsalisilat menghambat COX-1 pada trombosit sehingga menekan pembentukan tromboksan A2 (TxA2) dan menghambat agregasi trombosit.",
+   "explanation": "**Kenapa benar:** Asetilsalisilat (aspirin) mengasetilasi COX-1 trombosit secara ireversibel, sehingga sintesis tromboksan A2 (TxA2) turun dan agregasi trombosit berkurang.\n**Opsi lain:** reseptor ADP dihambat klopidogrel; reseptor fibrinogen (GP IIb/IIIa) dihambat abciximab; reseptor trombin dihambat vorapaksar; faktor von Willebrand bukan target aspirin.",
    "sources": [
     {
      "kind": "html",
@@ -3781,7 +3781,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Tabung LED yang diletakkan miring mempercepat pengendapan eritrosit sehingga menghasilkan nilai LED tinggi palsu, sedangkan antikoagulan berlebih atau penyimpanan lama menurunkan LED.",
+   "explanation": "**Kenapa benar:** Tabung LED yang miring mempercepat pengendapan eritrosit sehingga nilai LED tinggi palsu; tabung harus tegak lurus.\n**Opsi lain:** antikoagulan berlebih dan penyimpanan lama menurunkan LED; tourniquet terlalu lama tidak menyebabkan LED tinggi palsu; karena hanya satu yang benar, semua benar salah.",
    "sources": [
     {
      "kind": "html",
@@ -3831,7 +3831,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Tahap pertama LED adalah pembentukan rouleaux yang sangat dipengaruhi kadar makromolekul plasma bermuatan positif seperti fibrinogen dan globulin yang menurunkan gaya tolak eritrosit.",
+   "explanation": "**Kenapa benar:** Tahap pertama LED adalah pembentukan rouleaux; fibrinogen dan globulin (protein bermuatan positif) mengurangi gaya tolak antar-eritrosit sehingga rouleaux mudah terbentuk.\n**Opsi lain:** albumin memperkuat gaya tolak sehingga menghambat rouleaux; jumlah eritrosit dan volume sampel memengaruhi tahap lain; semua benar tidak sesuai.",
    "sources": [
     {
      "kind": "html",
@@ -3881,7 +3881,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Asetilsalisilat bekerja menghambat sintesis tromboksan A2 (TxA2) melalui inhibisi ireversibel enzim siklooksigenase trombosit.",
+   "explanation": "**Kenapa benar:** Asetilsalisilat menghambat siklooksigenase trombosit secara ireversibel sehingga TxA2 tidak terbentuk dan agregasi menurun.\n**Opsi lain:** reseptor ADP, fibrinogen, dan trombin masing-masing dihambat obat antitrombosit lain (klopidogrel, antagonis GP IIb/IIIa, vorapaksar); reseptor FvWB bukan target aspirin.",
    "sources": [
     {
      "kind": "html",
@@ -3927,7 +3927,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Paparan kolagen subendotel saat perlukaan pembuluh darah memicu contact activation (jalur intrinsik/Faktor XII) sekaligus aktivasi trombosit dan pelepasan faktor jaringan.",
+   "explanation": "**Kenapa benar:** Perlukaan memaparkan kolagen subendotel; kolagen mengaktifkan faktor XII (contact activation) dan trombosit sehingga kaskade koagulasi dimulai.\n**Opsi lain:** vasokonstriksi dan serotonin adalah respons vaskular yang mengurangi aliran; vasodilatasi dan stenosis bukan pemicu pembekuan.",
    "sources": [
     {
      "kind": "html",
@@ -3981,7 +3981,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Kerusakan endotel memaparkan kolagen subendotel yang memicu contact activation sebagai salah satu stimulus pemicu kaskade koagulasi darah.",
+   "explanation": "**Kenapa benar:** Kerusakan endotel memaparkan kolagen subendotel yang mengaktifkan faktor XII (contact activation) dan trombosit, sebagai awal pembekuan.\n**Opsi lain:** stenosis, vasodilatasi, vasokonstriksi, dan pelepasan serotonin adalah respons vaskular dan trombosit, bukan pemicu utama kaskade koagulasi.",
    "sources": [
     {
      "kind": "html",
@@ -4027,7 +4027,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Pada Immune Thrombocytopenic Purpura (ITP), faktor koagulasi plasma normal sehingga nilai APTT tidak memanjang (yang memanjang adalah masa perdarahan).",
+   "explanation": "**Kenapa benar:** Pada ITP, jumlah trombosit rendah tetapi faktor koagulasi plasma normal, sehingga APTT tidak memanjang; yang abnormal adalah masa perdarahan.\n**Opsi lain:** DIC, hemofilia A, Christmas disease, dan penyakit von Willebrand mengganggu jalur intrinsik (faktor VIII, IX) sehingga APTT memanjang.",
    "sources": [
     {
      "kind": "html",
@@ -4073,7 +4073,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Respons hemostasis setelah kerusakan vaskular berlangsung berurutan: vasokonstriksi, pembentukan sumbat trombosit (hemostasis primer), pembekuan fibrin (sekunder), dan diakhiri fibrinolisis.",
+   "explanation": "**Kenapa benar:** Urutan hemostasis setelah kerusakan pembuluh: vasokonstriksi, sumbat trombosit (hemostasis primer), pembekuan fibrin (sekunder), lalu fibrinolisis untuk melarutkan bekuan.\n**Opsi lain:** fibrinolisis tidak mendahului sumbat trombosit; bukan hanya vasokonstriksi atau pembekuan saja; vasodilatasi tidak terjadi sebagai respons hemostasis.",
    "sources": [
     {
      "kind": "html",
@@ -4123,7 +4123,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Hiperhomosisteinemia merusak endotel pembuluh darah dan menginduksi keadaan protrombotik sehingga menjadi faktor risiko trombosis vena maupun arteri.",
+   "explanation": "**Kenapa benar:** Hiperhomosisteinemia merusak endotel dan membuat keadaan protrombotik, sehingga meningkatkan risiko trombosis vena dan arteri.\n**Opsi lain:** trombositopenia, perdarahan, dan tromboastenia (Glanzmann) adalah penurunan atau gangguan fungsi trombosit, bukan akibat homosistein.",
    "sources": [
     {
      "kind": "html",
@@ -4173,7 +4173,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Pada reverse grouping, golongan darah O memiliki anti-A dan anti-B tanpa anti-H sehingga memberi hasil Sel A (+), Sel B (+), Sel O (-); sedangkan Oh (Bombay) memberi hasil A (+), B (+), O (+) [opsi A].",
+   "explanation": "**Kenapa benar:** Pada reverse grouping, golongan O (serum memiliki anti-A dan anti-B) menggumpalkan sel A dan sel B, sedangkan sel O tidak digumpalkan: sel A positif, sel B positif, sel O negatif.\n**Opsi lain:** golongan Bombay (Oh) tidak punya antigen H dan serumnya juga memiliki anti-H sehingga ketiga sel (A, B, O) menggumpal; hasil negatif pada sel A dan B bukan golongan O.",
    "sources": [
     {
      "kind": "html",
@@ -4219,7 +4219,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Pada cell grouping, golongan darah A1 bereaksi Anti-A (+), Anti-B (-), dan Anti-A1 (+) [opsi A], sedangkan golongan darah A2 bereaksi Anti-A (+), Anti-B (-), dan Anti-A1 (-) [opsi B].",
+   "explanation": "**Kenapa benar:** Golongan A1 mengandung banyak antigen A1 sehingga bereaksi positif dengan anti-A dan anti-A1 (anti-B negatif). Golongan A2 positif dengan anti-A tetapi negatif dengan anti-A1.\n**Opsi lain:** reaksi positif dengan anti-B menunjukkan golongan B atau AB; reaksi negatif dengan semuanya menunjukkan golongan O.",
    "sources": [
     {
      "kind": "html",
@@ -4265,7 +4265,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Pernyataan salah karena anti-D bukan antibodi alamiah sehingga tidak selalu ada pada individu Rh negatif tanpa paparan/sensitisasi sebelumnya; alasan benar karena anti-D adalah antibodi imun (IgG).",
+   "explanation": "**Kenapa benar:** Pernyataan salah: anti-D bukan antibodi alamiah, sehingga tidak selalu ada pada orang Rh negatif; ia baru terbentuk setelah paparan sel D positif (transfusi atau kehamilan). Alasan benar: anti-D adalah antibodi imun (IgG).\n**Opsi lain:** pilihan yang menyatakan pernyataan benar keliru, karena Rh negatif tanpa sensitisasi tidak memiliki anti-D; alasan tidak salah karena anti-D memang antibodi imun.",
    "sources": [
     {
      "kind": "html",
@@ -4311,7 +4311,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Berbeda dengan antigen ABO yang juga ditemukan di jaringan dan cairan sekresi (pada sekretor), antigen golongan darah di luar ABO (seperti Rh) hanya terdapat pada permukaan eritrosit.",
+   "explanation": "**Kenapa benar:** Antigen golongan darah di luar ABO (mis. Rh, Kell, Duffy) hanya ada di permukaan eritrosit, sedangkan antigen ABO juga ada di jaringan dan sekret (pada sekretor).\n**Opsi lain:** sel jaringan, ASI, saliva, dan cairan amnion mengandung antigen ABO yang larut pada sekretor, tetapi tidak mengandung antigen Rh dan sejenisnya.",
    "sources": [
     {
      "kind": "html",
@@ -4365,7 +4365,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jawaban lengkap: O (punya anti-A, anti-B, tidak ada anti-H). Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Aglutinasi positif dengan sel A dan sel B menunjukkan adanya anti-A dan anti-B dalam serum, sedangkan negatif dengan sel O menandakan tidak ada anti-H, khas golongan darah O.",
+   "explanation": "**Kenapa benar:** Serum golongan O punya anti-A dan anti-B sehingga menggumpalkan sel A dan sel B, tetapi sel O tidak menggumpal karena serum tidak memiliki anti-H pada golongan O biasa.\n**Opsi lain:** golongan A hanya punya anti-B, B hanya anti-A, AB tidak punya keduanya; golongan Oh (Bombay) punya anti-H sehingga sel O juga menggumpal.",
    "sources": [
     {
      "kind": "html",
@@ -4411,7 +4411,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Sistem golongan darah berperan penting pada transfusi darah (1), transplantasi organ (2), hemolytic disease of the newborn (3), dan autoimmune hemolytic anemia (4).",
+   "explanation": "**Kenapa benar:** Golongan darah penting pada transfusi (kecocokan), transplantasi organ (antigen ABO), hemolytic disease of the newborn (ketidakcocokan ibu-bayi), dan AIHA (antibodi IgG/IgM terhadap antigen eritrosit). Keempatnya benar.\n**Opsi lain:** pilihan yang hanya memuat sebagian pernyataan tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -4457,7 +4457,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Pernyataan salah karena forward grouping menggunakan reagen antisera (anti-A/anti-B), bukan sel eritrosit yang telah diketahui; alasan benar karena tujuannya mendeteksi antigen pada eritrosit pasien.",
+   "explanation": "**Kenapa benar:** Pernyataan salah: forward grouping memakai antisera (anti-A, anti-B) yang sudah dikenal untuk menguji eritrosit pasien, bukan sel yang sudah diketahui golongannya (itu reverse grouping). Alasan benar: tujuannya mendeteksi antigen pada eritrosit.\n**Opsi lain:** pilihan yang menganggap pernyataan benar keliru karena yang memakai sel golongan dikenal adalah reverse grouping, yang mendeteksi antibodi.",
    "sources": [
     {
      "kind": "html",
@@ -4503,7 +4503,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Golongan darah O Bombay (Oh, genotipe hh) tidak mampu membentuk antigen H sebagai prekursor antigen A dan B, sehingga serumnya mengandung anti-A, anti-B, dan anti-H.",
+   "explanation": "**Kenapa benar:** Golongan O Bombay (Oh, genotipe hh) tidak membentuk antigen H sehingga tidak ada prekursor antigen A dan B; serumnya mengandung anti-A, anti-B, dan anti-H.\n**Opsi lain:** golongan A, B, AB, dan O biasa semuanya memiliki antigen H (pada O paling banyak) sebagai dasar antigen A dan B.",
    "sources": [
     {
      "kind": "html",
@@ -4553,7 +4553,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Sistem golongan darah ABO pertama kali ditemukan oleh Karl Landsteiner pada tahun 1900.",
+   "explanation": "**Kenapa benar:** Karl Landsteiner menemukan sistem golongan darah ABO pada tahun 1900 setelah memperhatikan aglutinasi sel darah merah dengan serum orang lain. Penemuannya meraih Nobel.\n**Opsi lain:** Karl Marx adalah filsuf; Karl Heinz, Karl Frankenstein, dan Karl von Houten bukan penemu sistem golongan darah.",
    "sources": [
     {
      "kind": "html",
@@ -4603,7 +4603,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Antigen golongan darah non-ABO hanya diekspresikan pada permukaan sel darah merah (eritrosit), tidak disekresikan ke dalam saliva, ASI, atau cairan amnion.",
+   "explanation": "**Kenapa benar:** Antigen golongan darah di luar ABO (mis. Rh, Kell, Duffy) hanya ada di permukaan eritrosit, sedangkan antigen ABO juga ada di jaringan dan sekret (pada sekretor).\n**Opsi lain:** sel jaringan, ASI, saliva, dan cairan amnion mengandung antigen ABO yang larut pada sekretor, tetapi tidak mengandung antigen Rh dan sejenisnya.",
    "sources": [
     {
      "kind": "html",
@@ -4649,7 +4649,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Pada reverse grouping, aglutinasi positif pada sel A dan sel B menunjukkan adanya anti-A dan anti-B pada golongan darah O (catatan: sel A (-) dan sel B (-) juga sesuai untuk golongan AB).",
+   "explanation": "**Kenapa benar:** Pada reverse grouping, aglutinasi sel A dan sel B oleh serum berarti serum mengandung anti-A dan anti-B, yaitu golongan O.\n**Opsi lain:** sel A negatif dengan sel B positif berarti serum hanya punya anti-B (golongan A, bukan B); sel A dan B negatif berarti tidak punya antibodi (AB); sel A positif dengan sel B negatif berarti golongan B, bukan AB.",
    "sources": [
     {
      "kind": "html",
@@ -4699,7 +4699,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Di antara sistem golongan darah yang memicu aloimunisasi antibodi imun, antigen D pada sistem Rhesus merupakan antigen yang paling imunogenik.",
+   "explanation": "**Kenapa benar:** Antigen Rhesus (terutama D) paling imunogenik setelah ABO: sekali terpapar, orang D negatif sangat mudah membentuk anti-D.\n**Opsi lain:** ABO punya antibodi alamiah tetapi bukan antigen paling imunogenik pada aloimunisasi; Kell dan Duffy kurang imunogenik; karena Rhesus benar, semua salah bukan jawabannya.",
    "sources": [
     {
      "kind": "html",
@@ -4749,7 +4749,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Aglutinasi positif terhadap sel A, sel B, sekaligus sel O menandakan keberadaan anti-A, anti-B, dan anti-H dalam serum, yang khas untuk golongan darah Bombay (Oh).",
+   "explanation": "**Kenapa benar:** Aglutinasi sel A, sel B, dan sel O oleh serum berarti serum mengandung anti-A, anti-B, dan anti-H; ini khas golongan Bombay (Oh) yang tidak memiliki antigen H.\n**Opsi lain:** golongan O biasa punya antigen H sehingga sel O tidak menggumpal; golongan A, B, dan AB tidak punya anti-H dan tidak menggumpalkan sel O.",
    "sources": [
     {
      "kind": "html",
@@ -4799,7 +4799,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Antibodi alamiah (naturally occurring antibodies, umumnya IgM) ditemukan secara konsisten pada sistem ABO dan juga dapat ditemukan pada sistem Lewis, bukan pada sistem Rhesus.",
+   "explanation": "**Kenapa benar:** Antibodi alamiah (tanpa paparan sebelumnya, umumnya IgM) konsisten ada pada sistem ABO dan dapat ditemukan pada sistem Lewis.\n**Opsi lain:** sistem Rhesus berantibodi imun (anti-D baru terbentuk setelah sensitisasi), sehingga pilihan yang memuatnya salah; pilihan ABO saja atau ABO dan Rhesus tidak lengkap atau keliru.",
    "sources": [
     {
      "kind": "html",
@@ -4849,7 +4849,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Pada sistem penggolongan darah, antigen golongan darah berada di permukaan membran eritrosit (2), sedangkan antibodi (aglutinin) terdapat di dalam plasma atau serum (4).",
+   "explanation": "**Kenapa benar:** Antigen golongan darah berada di permukaan eritrosit, sedangkan antibodi (aglutinin) berada di plasma atau serum.\n**Opsi lain:** antigen tidak ditemukan di plasma pada sistem ini (kecuali substansi larut pada sekretor), dan antibodi tidak berada di permukaan eritrosit (kecuali pada kasus AIHA); karena itu pernyataan 1 dan 3 salah.",
    "sources": [
     {
      "kind": "html",
@@ -4895,7 +4895,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Individu golongan darah O tidak memiliki antigen A maupun B di permukaan eritrosit melainkan hanya antigen H (2), serta memiliki antibodi anti-A dan anti-B di dalam serum/plasma (4).",
+   "explanation": "**Kenapa benar:** Golongan O tidak memiliki antigen A dan B tetapi memiliki antigen H di permukaan eritrosit, dan serumnya mengandung anti-A dan anti-B.\n**Opsi lain:** antigen A dan B tidak ada pada golongan O; sedangkan tidak ditemukan anti-A atau anti-B adalah ciri golongan AB, sehingga pernyataan 1 dan 3 salah.",
    "sources": [
     {
      "kind": "html",
@@ -4941,7 +4941,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Karena tidak memiliki antigen H, A, maupun B, individu dengan fenotipe Bombay (Oh) secara alamiah memiliki anti-A, anti-B, dan anti-H dalam serumnya.",
+   "explanation": "**Kenapa benar:** Golongan Bombay (Oh) tidak memiliki antigen H, A, maupun B, sehingga tubuh membentuk anti-A, anti-B, dan anti-H secara alamiah.\n**Opsi lain:** pilihan anti-A saja, anti-B saja, anti-H saja, atau anti-A dan anti-B tidak lengkap, karena anti-H juga ada pada Bombay.",
    "sources": [
     {
      "kind": "html",
@@ -4991,7 +4991,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Aglutinasi positif dengan anti-A, anti-B, dan anti-AB pada forward grouping menunjukkan eritrosit memiliki antigen A dan antigen B sekaligus, yaitu golongan darah AB.",
+   "explanation": "**Kenapa benar:** Aglutinasi eritrosit dengan anti-A, anti-B, dan anti-AB menunjukkan eritrosit membawa antigen A dan B sekaligus: golongan AB.\n**Opsi lain:** golongan A hanya bereaksi dengan anti-A dan anti-AB; B hanya anti-B dan anti-AB; O dan Oh tidak bereaksi dengan ketiganya.",
    "sources": [
     {
      "kind": "html",
@@ -5057,7 +5057,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem ABO ditentukan oleh antigen pada eritrosit dan antibodi dalam plasma yang berpengaruh terhadap kompatibilitas transfusi. Crossmatch mayor menguji kecocokan eritrosit (RBC) donor terhadap serum resipien; RBC donor golongan A yang bertemu anti-A pada serum resipien golongan B akan menghasilkan aglutinasi positif.",
+   "explanation": "**Kenapa benar:** Crossmatch mayor mempertemukan eritrosit donor dengan serum resipien. Eritrosit donor A bertemu serum resipien B yang mengandung anti-A, sehingga menggumpal (positif).\n**Opsi lain:** kombinasi serum donor dengan serum resipien, atau eritrosit dengan eritrosit, tidak mungkin menimbulkan reaksi antigen-antibodi; serum donor dengan eritrosit resipien adalah crossmatch minor.",
    "sources": [
     {
      "kind": "html",
@@ -5111,7 +5111,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Pernyataan salah karena hemofilia B menyebabkan perdarahan dalam (hemartrosis/hematoma), bukan epistaksis/petekie khas kelainan trombosit; alasan benar karena hemofilia B adalah gangguan koagulasi (Faktor IX).",
+   "explanation": "**Kenapa benar:** Pernyataan salah: hemofilia B (defisiensi faktor IX) menyebabkan perdarahan dalam (hemartrosis, hematoma), bukan epistaksis dan petekie yang khas gangguan trombosit atau vaskular. Alasan benar: hemofilia B adalah gangguan koagulasi.\n**Opsi lain:** pilihan yang menyatakan pernyataan benar keliru, karena petekie dan epistaksis adalah perdarahan mukokutan akibat kelainan trombosit.",
    "sources": [
     {
      "kind": "html",
@@ -5161,7 +5161,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Platelet Large Cell Ratio (P-LCR) menunjukkan persentase/proporsi trombosit berukuran besar (>12 fL) di dalam darah.",
+   "explanation": "**Kenapa benar:** P-LCR (platelet large cell ratio) adalah persentase trombosit besar (>12 fL) dari seluruh trombosit.\n**Opsi lain:** MCV adalah volume rata-rata eritrosit; MPV adalah volume rata-rata trombosit (bukan proporsi); PDW (disebut PDV) adalah lebar distribusi ukuran trombosit; RDW untuk eritrosit.",
    "sources": [
     {
      "kind": "html",
@@ -5215,7 +5215,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jawaban lengkap: Glanzman (GP IIbIIIa). Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Trombastenia Glanzmann disebabkan defisiensi kompleks glikoprotein GP IIb/IIIa sehingga terjadi gangguan agregasi trombosit, sedangkan Bernard-Soulier adalah gangguan adhesi (GP Ib).",
+   "explanation": "**Kenapa benar:** Trombastenia Glanzmann adalah defisiensi kompleks GP IIb/IIIa, reseptor fibrinogen, sehingga agregasi trombosit gagal meski adhesi normal.\n**Opsi lain:** von Willebrand dan Bernard-Soulier mengganggu adhesi (GP Ib dan vWF); Wiskott-Aldrich ditandai trombosit kecil dan trombositopenia; Hermansky-Pudlak adalah defek granula padat.",
    "sources": [
     {
      "kind": "html",
@@ -5261,7 +5261,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. K-EDTA (terutama K2-EDTA atau K3-EDTA) merupakan antikoagulan standar terbaik untuk hematology analyzer karena menjaga morfologi sel darah dan mencegah agregasi trombosit.",
+   "explanation": "**Kenapa benar:** K-EDTA (K2 atau K3) larut baik dan mengikat kalsium sehingga mencegah pembekuan, sambil menjaga morfologi sel dan menghindari agregasi trombosit; merupakan antikoagulan pilihan analyzer hematologi (rekomendasi ICSH).\n**Opsi lain:** Na-EDTA kurang larut; Na-sitrat dipakai untuk uji koagulasi; NaF untuk glukosa; heparin dapat menimbulkan gumpalan trombosit dan latar belakang pada pewarnaan.",
    "sources": [
     {
      "kind": "html",
@@ -5311,7 +5311,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Penyakit Glanzmann thrombasthenia ditandai kegagalan agregasi trombosit akibat defek reseptor fibrinogen GP IIb/IIIa pada membran trombosit.",
+   "explanation": "**Kenapa benar:** Glanzmann thrombasthenia disebabkan defek GP IIb/IIIa (reseptor fibrinogen) sehingga trombosit tidak dapat saling mengikat, jadi agregasi gagal.\n**Opsi lain:** von Willebrand dan Bernard-Soulier mengganggu adhesi, Wiskott-Aldrich mengurangi jumlah dan ukuran trombosit, Hermansky-Pudlak mengganggu pelepasan granula.",
    "sources": [
     {
      "kind": "html",
@@ -5361,7 +5361,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. K-EDTA lebih mudah larut daripada Na-EDTA dan direkomendasikan oleh ICSH sebagai antikoagulan pilihan utama untuk pemeriksaan darah lengkap dengan hematology analyzer.",
+   "explanation": "**Kenapa benar:** K-EDTA lebih mudah larut daripada Na-EDTA dan dianjurkan ICSH sebagai antikoagulan untuk darah lengkap pada analyzer hematologi; ia menjaga morfologi sel.\n**Opsi lain:** Na-sitrat untuk uji koagulasi; NaF untuk glukosa; heparin mengganggu pewarnaan dan menyebabkan gumpalan; Na-EDTA kurang larut.",
    "sources": [
     {
      "kind": "html",
@@ -5411,7 +5411,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. P-LCR (Platelet Large Cell Ratio) mengukur proporsi trombosit besar terhadap jumlah trombosit total, sedangkan MPV mengukur volume rata-ratanya.",
+   "explanation": "**Kenapa benar:** P-LCR menghitung persentase trombosit berukuran besar terhadap total trombosit, sedangkan MPV hanya volume rata-rata.\n**Opsi lain:** MCV adalah volume eritrosit; PDW menunjukkan lebar distribusi ukuran trombosit; MPV tidak menggambarkan proporsi trombosit besar.",
    "sources": [
     {
      "kind": "html",
@@ -5457,7 +5457,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Aktivasi trombosit akibat jejas vaskular melibatkan rangkaian adhesi ke subendotel, perubahan bentuk, pelepasan granula (ADP, TxA2), dan agregasi membentuk sumbat trombosit.",
+   "explanation": "**Kenapa benar:** Setelah jejas vaskular, trombosit menempel (adhesi), berubah bentuk, melepas isi granula (ADP, TxA2), lalu saling menempel (agregasi) membentuk sumbat. Rangkaian adhesi, agregasi, dan pelepasan ADP adalah yang paling lengkap.\n**Opsi lain:** pelepasan fragmen megakariosit terjadi ke sirkulasi dan bukan hanya ke sumsum; jumlah megakariosit dan trombosit tidak otomatis berubah saat aktivasi; perubahan bentuk hanya satu bagian dari aktivasi.",
    "sources": [
     {
      "kind": "html",
@@ -5519,7 +5519,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Pada proses adhesi trombosit ke subendotel, GP Ia/IIa berikatan langsung dengan kolagen, sedangkan GP Ib berikatan dengan faktor von Willebrand (vWF).",
+   "explanation": "**Kenapa benar:** Pada adhesi, GP Ia/IIa berikatan langsung dengan kolagen subendotel, sedangkan GP Ib berikatan dengan faktor von Willebrand.\n**Opsi lain:** granula alfa dan padat menyimpan zat yang dilepas saat aktivasi; ion kalsium adalah kofaktor; GP Ia dengan vWF salah karena yang berikatan dengan vWF adalah GP Ib.",
    "sources": [
     {
      "kind": "html",
@@ -5573,7 +5573,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Kompleks glikoprotein GP IIb-IIIa pada membran trombosit merupakan reseptor utama bagi fibrinogen yang menjembatani proses agregasi antar-trombosit.",
+   "explanation": "**Kenapa benar:** GP IIb-IIIa adalah reseptor fibrinogen yang menjembatani agregasi antartrombosit.\n**Opsi lain:** GP Ib adalah reseptor faktor von Willebrand, bukan faktor X atau kolagen; GP Ia adalah reseptor kolagen; trombin dan ADP bekerja melalui reseptor lain (PAR dan P2Y), bukan GP IIb-IIIa.",
    "sources": [
     {
      "kind": "html",
@@ -5631,7 +5631,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Immune Thrombocytopenic Purpura (ITP) menyebabkan destruksi trombosit oleh autoantibodi sehingga menimbulkan trombositopenia, sedangkan Glanzmann memiliki jumlah trombosit normal.",
+   "explanation": "**Kenapa benar:** ITP menghancurkan trombosit oleh autoantibodi (antibodi terhadap GP IIb/IIIa dan Ib), sehingga jumlah trombosit turun.\n**Opsi lain:** polisitemia vera dan CML cenderung trombositosis; kanker paru dapat disertai trombositosis reaktif; Glanzmann memiliki jumlah trombosit normal dengan agregasi terganggu.",
    "sources": [
     {
      "kind": "html",
@@ -5689,7 +5689,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Nilai P-LCR (Platelet Large Cell Ratio) terutama ditentukan dan meningkat oleh keberadaan trombosit berukuran besar (giant thrombocyte / trombosit muda).",
+   "explanation": "**Kenapa benar:** P-LCR meningkat bila banyak trombosit berukuran besar (giant thrombocyte atau trombosit muda), karena P-LCR adalah proporsi trombosit besar.\n**Opsi lain:** eritrosit mikrositik, fragmentosit, dan agregasi trombosit dapat mengganggu hitung trombosit tetapi bukan penentu P-LCR; karena hanya satu yang benar, benar semua salah.",
    "sources": [
     {
      "kind": "html",
@@ -5739,7 +5739,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Saat pembuluh darah rusak, aktivasi trombosit mencakup proses adhesi ke matriks subendotel, sekresi/pelepasan ADP dari granula padat, dan agregasi trombosit.",
+   "explanation": "**Kenapa benar:** Setelah jejas vaskular, trombosit menempel (adhesi), berubah bentuk, melepas isi granula (ADP, TxA2), lalu saling menempel (agregasi) membentuk sumbat. Rangkaian adhesi, agregasi, dan pelepasan ADP adalah yang paling lengkap.\n**Opsi lain:** pelepasan fragmen megakariosit terjadi ke sirkulasi dan bukan hanya ke sumsum; jumlah megakariosit dan trombosit tidak otomatis berubah saat aktivasi; perubahan bentuk hanya satu bagian dari aktivasi.",
    "sources": [
     {
      "kind": "html",
@@ -5785,7 +5785,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Tes retraksi bekuan (clot retraction) negatif dengan kelainan agregasi trombosit. Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Pada Glanzmann thrombasthenia (defek GP IIb/IIIa), jumlah trombosit, PT, dan APTT normal, tetapi terdapat gangguan agregasi trombosit, masa perdarahan memanjang, dan tes retraksi bekuan negatif/terganggu.",
+   "explanation": "**Kenapa benar:** Pada Glanzmann (defek GP IIb/IIIa), jumlah trombosit, PT, dan APTT normal, tetapi agregasi gagal sehingga retraksi bekuan terganggu (negatif) dan masa perdarahan memanjang. Kunci mengikuti sumber (retraksi bekuan negatif).\n**Opsi lain:** APTT dan PT normal; trombositopenia tidak ada. Catatan: soal berstatus meragukan karena masa perdarahan memanjang juga benar, sehingga dua pilihan sama-sama sesuai.",
    "sources": [
     {
      "kind": "html",
@@ -5831,7 +5831,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. GP IIb-IIIa berfungsi sebagai reseptor fibrinogen untuk agregasi trombosit, sedangkan GP Ib adalah reseptor vWF dan GP Ia adalah reseptor kolagen.",
+   "explanation": "**Kenapa benar:** GP IIb-IIIa adalah reseptor fibrinogen untuk agregasi trombosit.\n**Opsi lain:** GP Ib adalah reseptor faktor von Willebrand, bukan faktor X atau kolagen; GP Ia adalah reseptor kolagen; trombin dan ADP memakai reseptor lain, bukan GP IIb-IIIa.",
    "sources": [
     {
      "kind": "html",
@@ -5877,7 +5877,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. ITP ditandai penurunan jumlah trombosit (trombositopenia) akibat penghancuran trombosit yang diperantarai sistem imun, berbeda dari polisitemia vera dan CML yang cenderung trombositosis.",
+   "explanation": "**Kenapa benar:** ITP adalah destruksi trombosit yang diperantarai autoantibodi, sehingga terjadi trombositopenia.\n**Opsi lain:** polisitemia vera dan CML cenderung trombositosis; Glanzmann tidak menurunkan jumlah trombosit tetapi fungsinya; kanker paru dapat disertai trombositosis reaktif.",
    "sources": [
     {
      "kind": "html",
@@ -5923,7 +5923,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Glanzmann thrombasthenia menimbulkan perpanjangan masa perdarahan (bleeding time) akibat kegagalan agregasi trombosit, dengan jumlah trombosit, PPT, dan APTT normal.",
+   "explanation": "**Kenapa benar:** Glanzmann gagal agregasi sehingga masa perdarahan memanjang, sementara jumlah trombosit, PPT, dan APTT normal.\n**Opsi lain:** retraksi bekuan bukan positif, melainkan negatif karena trombosit tidak dapat berikatan dengan fibrin; trombositopenia, PPT, dan APTT memanjang bukan temuan Glanzmann.",
    "sources": [
     {
      "kind": "html",
@@ -5969,7 +5969,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Kerusakan pembuluh darah memicu aktivasi trombosit yang ditandai oleh adhesi, agregasi, dan pelepasan mediator seperti ADP dari granula padat trombosit.",
+   "explanation": "**Kenapa benar:** Pada jejas pembuluh, trombosit menempel (adhesi), melepas isi granula termasuk ADP, lalu berkumpul (agregasi) menjadi sumbat; rangkaian ini paling lengkap menggambarkan aktivasi.\n**Opsi lain:** jumlah trombosit dan megakariosit tidak otomatis berubah; fragmen megakariosit dilepas ke sirkulasi, bukan hanya sumsum; perubahan bentuk hanya salah satu bagian aktivasi.",
    "sources": [
     {
      "kind": "html",
@@ -6015,7 +6015,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Reseptor GP Ia/IIa pada permukaan trombosit berikatan dengan kolagen subendotel untuk membantu proses adhesi trombosit.",
+   "explanation": "**Kenapa benar:** GP Ia/IIa pada trombosit mengikat kolagen subendotel sehingga trombosit menempel pada luka.\n**Opsi lain:** GP Ib yang mengikat vWF, bukan GP Ia; granula padat dan alfa berfungsi saat pelepasan; ion kalsium adalah kofaktor pembekuan, bukan reseptor adhesi.",
    "sources": [
     {
      "kind": "html",
@@ -6061,7 +6061,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Jumlah darah yang pernah ditransfusikan (sudah ada standartnya). Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Pemeriksaan pratransfusi wajib meliputi identifikasi pasien, peninjauan riwayat transfusi/alergi sebelumnya, skrining antibodi tak terduga, dan uji crossmatch, bukan menghitung jumlah total darah yang pernah ditransfusikan.",
+   "explanation": "**Kenapa benar:** Jumlah darah yang pernah ditransfusikan tidak diperlukan; yang diperlukan adalah identifikasi pasien, riwayat transfusi (ada atau tidaknya reaksi), skrining antibodi tak terduga, dan crossmatch.\n**Opsi lain:** review riwayat transfusi, identifikasi dan reidentifikasi pasien, uji crossmatch, serta skrining antibodi tak terduga mencegah reaksi imun dan salah pasien.",
    "sources": [
     {
      "kind": "html",
@@ -6107,7 +6107,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Crossmatch mayor mencampurkan serum/plasma resipien dengan suspensi eritrosit donor untuk memastikan tidak ada antibodi resipien yang menghancurkan darah donor.",
+   "explanation": "**Kenapa benar:** Crossmatch mayor mencampur serum resipien dengan eritrosit donor untuk memastikan resipien tidak memiliki antibodi terhadap darah donor.\n**Opsi lain:** serum donor dengan eritrosit resipien adalah crossmatch minor; kombinasi serum-serum, eritrosit-eritrosit, atau serum dan eritrosit donor tidak menguji kecocokan resipien-donor.",
    "sources": [
     {
      "kind": "html",
@@ -6157,7 +6157,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Skrining antibodi (antibody screening) bertujuan mendeteksi keberadaan antibodi ireguler/tak terduga (unexpected antibodies) di luar sistem ABO pada serum resipien.",
+   "explanation": "**Kenapa benar:** Skrining antibodi mendeteksi antibodi ireguler atau tak terduga di luar ABO pada serum resipien, yang dapat menyebabkan reaksi hemolitik.\n**Opsi lain:** analisis Rhesus dan golongan ABO adalah penentuan golongan; membedakan Rh positif dan negatif memakai anti-D; reaksi antigen-antibodi adalah prinsip umum, bukan tujuan khusus skrining.",
    "sources": [
     {
      "kind": "html",
@@ -6207,7 +6207,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Identifikasi minimal wajib pada sampel dan formulir pratransfusi adalah dua identitas unik resipien, yaitu nama lengkap resipien dan nomor rekam medis.",
+   "explanation": "**Kenapa benar:** Identitas minimal resipien pada sampel dan formulir permintaan adalah nama resipien dan nomor rekam medis, untuk mencegah kekeliruan pasien yang fatal.\n**Opsi lain:** nama orang tua, flebotomis, atau donor tidak mengidentifikasi resipien; nomor SID donor tidak berkaitan dengan resipien.",
    "sources": [
     {
      "kind": "html",
@@ -6257,7 +6257,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Pemberian transfusi darah dalam volume besar dan cepat berisiko menyebabkan kelebihan beban cairan intravaskular atau oversirkulasi (TACO / Transfusion-Associated Circulatory Overload).",
+   "explanation": "**Kenapa benar:** Transfusi volume besar dan cepat dapat melebihi kapasitas jantung dan sirkulasi sehingga terjadi kelebihan beban sirkulasi (TACO) dengan sesak dan edema paru.\n**Opsi lain:** alergi, hemolisis, demam, dan sepsis tidak berkaitan dengan volume transfusi melainkan dengan reaksi imun, ketidakcocokan, atau kontaminasi.",
    "sources": [
     {
      "kind": "html",
@@ -6307,7 +6307,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Empat infeksi menular lewat transfusi darah (IMLTD) yang wajib diskrining pada darah donor adalah Hepatitis B (1), HIV (2), Hepatitis C (3), dan sifilis/Treponema pallidum (4).",
+   "explanation": "**Kenapa benar:** Hepatitis B, HIV, hepatitis C, dan sifilis (Treponema pallidum) ditularkan lewat transfusi darah terkontaminasi; keempatnya wajib diskrining pada donor.\n**Opsi lain:** pilihan yang hanya memuat sebagian tidak lengkap karena keempat infeksi dapat menular melalui darah yang diberikan.",
    "sources": [
     {
      "kind": "html",
@@ -6353,7 +6353,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Tujuan utama uji pratransfusi adalah memastikan pemilihan komponen darah donor yang kompatibel dan aman sehingga eritrosit donor dapat bertahan optimal pada resipien.",
+   "explanation": "**Kenapa benar:** Tujuan uji pratransfusi adalah memilih komponen darah yang cocok dengan resipien agar eritrosit donor bertahan dan reaksi transfusi dihindari.\n**Opsi lain:** crossmatch minor bukan tujuan utama; menentukan golongan darah hanya salah satu langkah; antibodi tak terduga diperiksa pada resipien, bukan donor; hasil crossmatch positif berarti tidak cocok.",
    "sources": [
     {
      "kind": "html",
@@ -6403,7 +6403,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Skrining infeksi menular (HBsAg, HIV, HCV, sifilis) dilakukan pada darah donor saat seleksi di UTD, bukan merupakan elemen uji kompatibilitas pratransfusi pada sampel resipien.",
+   "explanation": "**Kenapa benar:** Skrining HBsAg, HIV, dan infeksi lain dilakukan pada darah donor saat seleksi, bukan elemen uji kompatibilitas pratransfusi pada sampel resipien.\n**Opsi lain:** elemen uji pratransfusi resipien: golongan ABO, golongan Rh, skrining antibodi, crossmatch, dan identifikasi atau riwayat.",
    "sources": [
     {
      "kind": "html",
@@ -6457,7 +6457,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Diskrepansi golongan darah ABO terjadi bila hasil forward grouping (deteksi antigen) dan reverse grouping (deteksi antibodi) pada individu resipien yang sama tidak saling sesuai.",
+   "explanation": "**Kenapa benar:** Diskrepansi ABO adalah hasil forward grouping (antigen) dan reverse grouping (antibodi) pada resipien yang sama tidak sesuai; misalnya forward A tetapi reverse menunjukkan B.\n**Opsi lain:** membandingkan hasil resipien dengan donor bukan diskrepansi; forward dan reverse yang sama-sama A justru sesuai.",
    "sources": [
     {
      "kind": "html",
@@ -6507,7 +6507,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Iron overload (hemosiderosis) merupakan komplikasi transfusi lambat (delayed non-immunologic) akibat transfusi berulang jangka panjang, bukan reaksi transfusi segera.",
+   "explanation": "**Kenapa benar:** Iron overload (hemosiderosis) adalah komplikasi lambat akibat transfusi berulang jangka panjang, bukan reaksi transfusi segera.\n**Opsi lain:** reaksi demam non-hemolitik, edema paru nonkardiogenik (TRALI), dan reaksi alergi terjadi segera, dalam beberapa jam setelah transfusi.",
    "sources": [
     {
      "kind": "html",
@@ -6557,7 +6557,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Penumpukan besi (iron overload) pada pasien talasemia yang menerima transfusi berulang adalah contoh reaksi transfusi non-imun, sedangkan reaksi Ag-Ab, sitokin, dan komplemen bersifat imun.",
+   "explanation": "**Kenapa benar:** Penumpukan besi (iron overload) pada talasemia yang mendapat transfusi berulang bukan reaksi imun, melainkan akibat beban besi dari eritrosit transfusi yang tidak dapat diekskresi.\n**Opsi lain:** reaksi antigen-antibodi dan aktivasi komplemen adalah mekanisme imun; demam akibat sitokin dan peningkatan bilirubin oleh hemolisis juga reaksi akibat respons imun atau hemolisis.",
    "sources": [
     {
      "kind": "html",
@@ -22428,7 +22428,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Primary myelofibrosis termasuk kelompok neoplasma mieloproliferatif, bukan sindroma mielodisplasia.",
+   "explanation": "**Kenapa benar:** Primary myelofibrosis termasuk neoplasma mieloproliferatif, bukan MDS.\n**Opsi lain:** refractory anemia, RAEB, RARS, dan CMML adalah subtipe MDS (displasia dan hematopoiesis tidak efektif).",
    "sources": [
     {
      "kind": "pdf",
@@ -22512,7 +22512,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Penderita Leukemia Mieloid Akut (khususnya subtipe promielositik/M3) sering mengalami komplikasi koagulopati berupa DIC.",
+   "explanation": "**Kenapa benar:** AML dapat disertai DIC, terutama subtipe promielositik (M3) karena granula prokoagulan.\n**Opsi lain:** lesi osteolitik dan sel plasma 55% khas mieloma; limfadenopati khas limfoma atau ALL; trombosit 850.000 adalah trombositosis.",
    "sources": [
     {
      "kind": "pdf",
@@ -22936,7 +22936,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Progenitor mieloid menghasilkan eritrosit, megakariosit, monosit, dan granulosit seperti neutrofil serta eosinofil. Limfosit berasal dari progenitor limfoid, sehingga menjadi pengecualian dalam pilihan ini. Penjelasan sel plasma dari salinan lain merupakan contoh turunan limfosit B, bukan nama sel yang dicantumkan pada opsi PDF ini.",
+   "explanation": "**Kenapa benar:** Sel punca mieloid menghasilkan eritrosit, granulosit (neutrofil, eosinofil, basofil), monosit, dan megakariosit. Limfosit berasal dari progenitor limfoid.\n**Opsi lain:** eritrosit, eosinofil, neutrofil, dan megakariosit semuanya turunan mieloid.",
    "sources": [
     {
      "kind": "pdf",
@@ -22978,7 +22978,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Sel plasma merupakan diferensiasi akhir limfosit B yang berasal dari progenitor limfoid, bukan progenitor mieloid.",
+   "explanation": "**Kenapa benar:** Sel plasma adalah turunan limfosit B dari progenitor limfoid, bukan dari progenitor mieloid.\n**Opsi lain:** eritrosit, eosinofil, neutrofil, dan megakariosit adalah turunan progenitor mieloid.",
    "sources": [
     {
      "kind": "pdf",
@@ -23062,7 +23062,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Keberadaan normoblast dalam darah tepi (normoblastemia) menyebabkan hitung leukosit meningkat palsu sehingga harus dikoreksi terhadap jumlah normoblast per 100 leukosit.",
+   "explanation": "**Kenapa benar:** Normoblastemia: eritroblast di darah tepi dihitung sebagai leukosit oleh analyzer maupun manual, sehingga leukosit harus dikoreksi.\n**Opsi lain:** leukositosis, anemia, retikulositosis, dan polisitemia tidak menambah sel berinti palsu.",
    "sources": [
     {
      "kind": "pdf",
@@ -23104,7 +23104,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Mean Cell Hemoglobin (MCH) bersama MCV dan MCHC merupakan tiga parameter utama indeks eritrosit.",
+   "explanation": "**Kenapa benar:** Indeks eritrosit terdiri atas MCV (volume), MCH (hemoglobin per sel), dan MCHC (konsentrasi hemoglobin), dihitung dari Hb, Ht, dan jumlah eritrosit.\n**Opsi lain:** Hb dan hematokrit adalah parameter dasar; LED menilai kecepatan endap; leukosit bukan parameter eritrosit.",
    "sources": [
     {
      "kind": "pdf",
@@ -23146,7 +23146,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Mean Cell Hemoglobin (MCH) bersama MCV dan MCHC merupakan tiga parameter utama indeks eritrosit.",
+   "explanation": "**Kenapa benar:** Indeks eritrosit terdiri atas MCV, MCH (mean cell hemoglobin), dan MCHC, yang diturunkan dari Hb, hematokrit, dan jumlah eritrosit.\n**Opsi lain:** Hb dan hematokrit adalah pengukuran dasar; LED menilai kecepatan endap; jumlah leukosit tidak termasuk indeks eritrosit.",
    "sources": [
     {
      "kind": "pdf",
@@ -25234,7 +25234,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Pada Immune Thrombocytopenic Purpura (ITP), faktor koagulasi plasma normal sehingga nilai APTT tidak memanjang (yang memanjang adalah masa perdarahan).",
+   "explanation": "**Kenapa benar:** Pada ITP, jumlah trombosit rendah tetapi faktor koagulasi plasma normal, sehingga APTT tidak memanjang; yang abnormal adalah masa perdarahan.\n**Opsi lain:** DIC, hemofilia A, Christmas disease, dan penyakit von Willebrand mengganggu jalur intrinsik (faktor VIII, IX) sehingga APTT memanjang.",
    "sources": [
     {
      "kind": "pdf",
@@ -25276,7 +25276,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hemostasis menggabungkan fungsi pembuluh, trombosit, faktor pembekuan, dan fibrinolisis untuk membatasi perdarahan secara terkontrol. Kerusakan endotel memaparkan kolagen subendotel yang memicu contact activation sebagai salah satu stimulus pemicu kaskade koagulasi darah.",
+   "explanation": "**Kenapa benar:** Kerusakan endotel memaparkan kolagen subendotel yang mengaktifkan faktor XII (contact activation) dan trombosit, sebagai awal pembekuan.\n**Opsi lain:** stenosis, vasodilatasi, vasokonstriksi, dan pelepasan serotonin adalah respons vaskular dan trombosit, bukan pemicu utama kaskade koagulasi.",
    "sources": [
     {
      "kind": "pdf",
@@ -25620,7 +25620,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Penyakit Glanzmann thrombasthenia ditandai kegagalan agregasi trombosit akibat defek reseptor fibrinogen GP IIb/IIIa pada membran trombosit.",
+   "explanation": "**Kenapa benar:** Trombastenia Glanzmann adalah defisiensi kompleks GP IIb/IIIa, reseptor fibrinogen, sehingga agregasi trombosit gagal meski adhesi normal.\n**Opsi lain:** von Willebrand dan Bernard-Soulier mengganggu adhesi (GP Ib dan vWF); Wiskott-Aldrich ditandai trombosit kecil dan trombositopenia; Hermansky-Pudlak adalah defek granula padat.",
    "sources": [
     {
      "kind": "pdf",
@@ -25662,7 +25662,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. Asetilsalisilat bekerja menghambat sintesis tromboksan A2 (TxA2) melalui inhibisi ireversibel enzim siklooksigenase trombosit.",
+   "explanation": "**Kenapa benar:** Asetilsalisilat (aspirin) mengasetilasi COX-1 trombosit secara ireversibel, sehingga sintesis tromboksan A2 (TxA2) turun dan agregasi trombosit berkurang.\n**Opsi lain:** reseptor ADP dihambat klopidogrel; reseptor fibrinogen (GP IIb/IIIa) dihambat abciximab; reseptor trombin dihambat vorapaksar; faktor von Willebrand bukan target aspirin.",
    "sources": [
     {
      "kind": "pdf",
@@ -25754,7 +25754,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Trombosit membentuk sumbat hemostasis primer melalui adhesi, aktivasi, dan agregasi pada tempat pembuluh cedera. GP IIb-IIIa berfungsi sebagai reseptor fibrinogen untuk agregasi trombosit, sedangkan GP Ib adalah reseptor vWF dan GP Ia adalah reseptor kolagen.",
+   "explanation": "**Kenapa benar:** GP IIb-IIIa adalah reseptor fibrinogen untuk agregasi trombosit.\n**Opsi lain:** GP Ib adalah reseptor faktor von Willebrand, bukan faktor X atau kolagen; GP Ia adalah reseptor kolagen; trombin dan ADP memakai reseptor lain, bukan GP IIb-IIIa.",
    "sources": [
     {
      "kind": "pdf",
@@ -26816,7 +26816,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Pemeriksaan pratransfusi wajib meliputi identifikasi pasien, peninjauan riwayat transfusi/alergi sebelumnya, skrining antibodi tak terduga, dan uji crossmatch, bukan menghitung jumlah total darah yang pernah ditransfusikan.",
+   "explanation": "**Kenapa benar:** Jumlah darah yang pernah ditransfusikan tidak diperlukan; yang diperlukan adalah identifikasi pasien, riwayat transfusi (ada atau tidaknya reaksi), skrining antibodi tak terduga, dan crossmatch.\n**Opsi lain:** review riwayat transfusi, identifikasi dan reidentifikasi pasien, uji crossmatch, serta skrining antibodi tak terduga mencegah reaksi imun dan salah pasien.",
    "sources": [
     {
      "kind": "pdf",
