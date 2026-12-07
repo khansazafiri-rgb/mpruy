@@ -44,3 +44,13 @@ test('status kompetensi dan butir SKDI unik lintas stase', () => {
   assert.equal(artOf('IPD'), 'ilmu-penyakit-dalam');
   assert.equal(artOf('ZZZ'), 'umum');
 });
+
+test('tebalkan poin baru: istilah, langkah, tanpa menebalkan kata umum', async () => {
+  const { tebalkanPoin, tebalkanButir } = await import('./teks.js');
+  assert.equal(tebalkanPoin('Anafilaksis adalah reaksi hipersensitivitas sistemik.'), '**Anafilaksis** adalah reaksi hipersensitivitas sistemik.');
+  assert.equal(tebalkanPoin('Siapkan alat, lalu cuci tangan.'), '**Siapkan alat**, lalu cuci tangan.');
+  assert.equal(tebalkanPoin('Gambar 1, memperlihatkan lesi.'), 'Gambar 1, memperlihatkan lesi.');
+  assert.equal(tebalkanPoin('Reaksi ini disebut syok anafilaktik, dan berbahaya.'), 'Reaksi ini disebut **syok anafilaktik**, dan berbahaya.');
+  assert.equal(tebalkanPoin('Sudah **tebal** di sini.'), 'Sudah **tebal** di sini.');
+  assert.equal(tebalkanButir('Kulit: gatal dan urtika.'), '**Kulit**: gatal dan urtika.');
+});

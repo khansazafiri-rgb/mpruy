@@ -4,6 +4,7 @@ import { AlertTriangle, ArrowLeft, ArrowRight, Check, CheckCircle2, Eye, EyeOff,
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { DmImage, dmAct, useChecklist, useProgres } from './dmApi';
 import { Linkify, Teks, pecahLabel, polos } from './Markup';
+import { tebalkanButir, tebalkanPoin } from './teks';
 
 /** Sel/area yang disamarkan sampai diketuk (mode hafalan dan uji-diri). */
 export function Tutup({ tutup, children, className = '' }) {
@@ -111,13 +112,13 @@ export function bagiKalimat(text, maks = 380) {
 
 export function Paragraf({ text }) {
   const pc = useMemo(() => pecahLabel(text), [text]);
-  if (!pc || (pc.rows.length < 2 && pc.lead)) return <div className="pa-rich">{bagiKalimat(text).map((t, i) => <p key={i}><Teks text={t} /></p>)}</div>;
+  if (!pc || (pc.rows.length < 2 && pc.lead)) return <div className="pa-rich dm-rata">{bagiKalimat(text).map((t, i) => <p key={i}><Teks text={tebalkanPoin(t)} /></p>)}</div>;
   return (
     <div className="dm-labeled">
-      {pc.lead && <p className="dm-p"><Teks text={pc.lead} /></p>}
+      {pc.lead && <p className="dm-p dm-rata"><Teks text={tebalkanPoin(pc.lead)} /></p>}
       <dl>
         {pc.rows.map((r, i) => (
-          <div key={i} className="dm-labeled-row"><dt>{r.label}</dt><dd>{bagiKalimat(r.isi, 460).map((t, j) => <p key={j}><Teks text={t} /></p>)}</dd></div>
+          <div key={i} className="dm-labeled-row"><dt>{r.label}</dt><dd className="dm-rata">{bagiKalimat(r.isi, 460).map((t, j) => <p key={j}><Teks text={tebalkanPoin(t, { pembukaan: false })} /></p>)}</dd></div>
         ))}
       </dl>
     </div>
@@ -161,8 +162,8 @@ export function Alur({ text }) {
 
 export function Blok({ b, hafalan, jenis }) {
   if (b.t === 'p') return jenis === 'alur' ? <Alur text={b.x} /> : <Paragraf text={b.x} />;
-  if (b.t === 'ul') return <div className="pa-rich"><ul>{b.items.map((x, i) => <li key={i}><Teks text={x} /></li>)}</ul></div>;
-  if (b.t === 'ol') return <div className="pa-rich"><ol>{b.items.map((x, i) => <li key={i}><Teks text={x} /></li>)}</ol></div>;
+  if (b.t === 'ul') return <div className="pa-rich dm-rata"><ul>{b.items.map((x, i) => <li key={i}><Teks text={tebalkanButir(x)} /></li>)}</ul></div>;
+  if (b.t === 'ol') return <div className="pa-rich dm-rata"><ol>{b.items.map((x, i) => <li key={i}><Teks text={tebalkanButir(x)} /></li>)}</ol></div>;
   if (b.t === 'table') return <Tabel t={b} hafalan={hafalan} />;
   if (b.t === 'img') return <Figure b={b} />;
   if (b.t === 'h3') return <h3 className="pa-sub dm-h4">{b.x}</h3>;
@@ -184,7 +185,7 @@ export function Ringkasan({ items, hafalan }) {
             <button type="button" className="dm-ring-no" aria-pressed={!!ingat[i]} aria-label={`Tandai poin ${i + 1} sudah diingat`} onClick={() => setIngat({ ...ingat, [i]: !ingat[i] })}>
               {ingat[i] ? <Check size={16} aria-hidden /> : i + 1}
             </button>
-            <Tutup tutup={hafalan}><Teks text={x} /></Tutup>
+            <Tutup tutup={hafalan}><Teks text={tebalkanButir(x)} /></Tutup>
           </li>
         ))}
       </ol>
@@ -406,7 +407,7 @@ export function Jebakan({ items }) {
     <aside className="pa-box pa-box-warn dm-jebakan-box" aria-label="Jebakan">
       <p className="pa-box-h"><span aria-hidden>⚠️</span> Jangan sampai tertukar</p>
       <ul className="dm-jebakan">
-        {items.map((x, i) => <li key={i}><AlertTriangle size={18} aria-hidden /><span><Teks text={x} /></span></li>)}
+        {items.map((x, i) => <li key={i}><AlertTriangle size={18} aria-hidden /><span><Teks text={tebalkanPoin(x)} /></span></li>)}
       </ul>
     </aside>
   );

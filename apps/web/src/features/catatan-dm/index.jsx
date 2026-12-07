@@ -10,7 +10,7 @@ import { DM } from './dmApi';
 
 export default function CatatanDm() {
   return (
-    <div className="dm-root pa-root">
+    <div className="dm-root pa-root" lang="id">
       <Routes>
         <Route index element={<Hub />} />
         <Route path="stase" element={<StaseList />} />
