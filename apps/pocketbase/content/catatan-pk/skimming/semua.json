@@ -28664,7 +28664,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. PPT (Plasma Prothrombin Time) menilai sintesis faktor koagulasi di hati (catatan: Cholinesterase/opsi E juga merupakan penanda fungsi sintesis hati selain albumin dan PPT).",
+   "explanation": "**Kenapa benar:** PPT mencerminkan sintesis faktor koagulasi oleh hati, dan umur faktor yang pendek membuatnya cepat memanjang bila hati gagal.\n**Opsi lain:** SGPT dan SGOT menilai integritas sel, GGT menilai kolestasis.\nCatatan: kolinesterase juga penanda sintesis hati, sehingga soal ini meragukan dan kunci belum ditetapkan.",
    "sources": [
     {
      "kind": "pdf",
@@ -28706,7 +28706,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Fungsi sintesis hepatosit dinilai melalui kadar albumin, enzim kolinesterase/ChE (1), dan waktu protrombin/PPT (3), sedangkan SGOT menilai integritas sel dan gamma globulin diproduksi di RES.",
+   "explanation": "**Kenapa benar:** Fungsi sintesis hati dinilai dari protein yang dibuat hepatosit: kolinesterase (ChE) dan faktor koagulasi yang tercermin pada PPT.\n**Opsi lain:** SGOT menilai integritas sel, bukan sintesis; gamma globulin dibuat sel plasma, bukan hepatosit.",
    "sources": [
     {
      "kind": "pdf",
@@ -28748,7 +28748,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Bilirubin terkonjugasi (direk) bersifat larut air dan meningkat pada kolestasis, sindrom Rotor, dan sindrom Dubin-Johnson, sedangkan anemia hemolitik dan Crigler-Najjar meningkatkan bilirubin indirek.",
+   "explanation": "**Kenapa benar:** Bilirubin terkonjugasi larut air sehingga naik bila ekskresinya ke empedu terhambat: kolestasis, sindrom Rotor, dan Dubin-Johnson.\n**Opsi lain:** Crigler-Najjar dan hemolisis menaikkan bilirubin tidak terkonjugasi; pernyataan tidak larut air dan tidak disekresi ginjal milik bilirubin indirek.",
    "sources": [
     {
      "kind": "pdf",
@@ -28790,7 +28790,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. HDL mentransfer apoprotein Apo C-II (kofaktor lipoprotein lipase) dan Apo E (ligan reseptor hati) ke kilomikron nascent agar dapat dimetabolisme (1 dan 3 benar).",
+   "explanation": "**Kenapa benar:** Kilomikron baru (nascent) hanya membawa Apo B-48, lalu menerima Apo C-II dan Apo E dari HDL: Apo C-II mengaktifkan lipoprotein lipase, Apo E menjadi ligan reseptor hati untuk remnant.\n**Opsi lain:** Apo C-I bukan yang pokok diberikan di sini; Apo B adalah protein bawaan kilomikron sendiri, bukan pemberian HDL, jadi pernyataan tentang Apo B salah.",
    "sources": [
     {
      "kind": "pdf",
@@ -28832,7 +28832,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Apo B terdapat pada kilomikron (Apo B-48), VLDL, IDL, dan LDL (Apo B-100), tidak terdapat pada HDL (opsi paling tepat dari pilihan baku: 2 dan 4 benar untuk Apo B-100).",
+   "explanation": "**Kenapa benar:** Apo B-100 dibentuk di hati dan menjadi protein struktural VLDL, IDL, dan LDL, lalu menjadi ligan reseptor LDL. HDL memakai Apo A-I, bukan Apo B.\n**Opsi lain:** HDL salah karena tidak memiliki Apo B; kilomikron memiliki Apo B-48, sehingga pernyataan pertama secara teknis juga benar.\nCatatan: kunci memakai Apo B-100 saja, sehingga soal ini ambigu.",
    "sources": [
     {
      "kind": "pdf",
@@ -28874,7 +28874,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Gemfibrozil (golongan fibrat) adalah obat penurun trigliserida yang meningkatkan ekskresi kolesterol ke empedu sehingga memiliki efek samping khas berupa batu empedu (kolelitiasis/kolesistitis).",
+   "explanation": "**Kenapa benar:** Fibrat seperti gemfibrozil menurunkan trigliserida tetapi meningkatkan saturasi kolesterol dalam empedu, sehingga memicu batu empedu dan kolesistitis, sesuai nyeri perut kanan atas dengan mual dan muntah sebulan setelah terapi.\n**Opsi lain:** statin menimbulkan miopati dan peningkatan enzim hati; resin pengikat asam empedu (colestipol, cholestyramine) menimbulkan konstipasi dan menaikkan trigliserida; niacin menimbulkan flushing dan gangguan toleransi glukosa.",
    "sources": [
     {
      "kind": "pdf",
@@ -28916,7 +28916,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Bagian inti lipoprotein paling hidrofobik berisi trigliserida dan kolesterol ester, sedangkan lapisan luar yang semakin hidrofilik tersusun atas kolesterol bebas, fosfolipid, dan apoprotein.",
+   "explanation": "**Kenapa benar:** Urutan dari yang paling hidrofobik adalah trigliserida (inti), kolesterol, kolesterol ester, lalu fosfolipid (amfipatik) dan apoprotein di permukaan yang paling hidrofilik.\n**Opsi lain:** pilihan lain meletakkan fosfolipid atau apoprotein terlalu awal, atau memulai dari komponen hidrofilik; urutan itu terbalik terhadap struktur partikel.\nCatatan: kolesterol ester sebenarnya lebih hidrofobik daripada kolesterol bebas; soal ini meragukan.",
    "sources": [
     {
      "kind": "pdf",
@@ -28958,7 +28958,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Modifikasi oksidatif LDL (LDL-teroksidasi) dan interaksi reseptor LDL/scavenger makrofag membentuk sel busa merupakan salah satu teori sentral patogenesis aterosklerosis.",
+   "explanation": "**Kenapa benar:** Menurut teori ini, LDL dioksidasi di dinding arteri lalu diambil makrofag lewat scavenger receptor hingga menjadi sel busa dan plak. Reseptor LDL yang rusak menaikkan LDL plasma dan memperbesar bahan oksidasi.\n**Opsi lain:** degenerasi apoptotik, diferensiasi sel punca, kelarutan lemak, dan keseimbangan energi bukan teori aterosklerosis yang dikenal.",
    "sources": [
     {
      "kind": "pdf",
@@ -29000,7 +29000,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Hiperkolesterolemia familial (xantoma tendon Achilles dan kolesterol sangat tinggi) disebabkan oleh defek atau berkurangnya jumlah reseptor LDL fungsional di hati.",
+   "explanation": "**Kenapa benar:** Xantoma tendon Achilles dan kolesterol sangat tinggi pada usia muda dengan riwayat keluarga adalah ciri hiperkolesterolemia familial: reseptor LDL di hati rusak atau berkurang sehingga LDL tidak diambil dan menumpuk.\n**Opsi lain:** reseptor LDL teroksidasi di jaringan perifer, reseptor sd-LDL di jaringan adiposa, dan scavenger receptor makrofag bukan lokasi defek primernya; tipe II adalah nama penyakit, bukan yang rusak.",
    "sources": [
     {
      "kind": "pdf",
@@ -29046,7 +29046,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Mutasi reseptor LDL menurunkan ambilan kolesterol LDL oleh sel hati sehingga kadar LDL plasma meningkat tajam dan memicu aterosklerosis serta infark miokard dini.",
+   "explanation": "**Kenapa benar:** Riwayat serangan jantung dini pada keluarga dengan LDL tinggi mengarah pada hiperkolesterolemia familial: reseptor LDL mutan gagal mengambil LDL, sehingga LDL menumpuk di plasma dan mempercepat aterosklerosis.\n**Opsi lain:** yang bermutasi adalah reseptor LDL, bukan HDL, caveolin, atau partikel LDL itu sendiri; kolesterol intrasel yang meningkat justru menurunkan jumlah reseptor lewat umpan balik.",
    "sources": [
     {
      "kind": "pdf",
@@ -29092,7 +29092,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Kolesterol 900 mg/dL pada anak usia 4 tahun menandakan hiperkolesterolemia familial homozigot (autosomal dominan, AA); bila menikah dengan individu normal (aa), 100% (1 banding 1) anaknya akan mewarisi alel mutan (Aa).",
+   "explanation": "**Kenapa benar:** Kolesterol 900 mg/dL di usia 4 tahun menandakan hiperkolesterolemia familial homozigot, yang menurun autosomal dominan. Anak homozigot yang menikah dengan orang normal menurunkan satu alel mutan ke semua anaknya, sehingga semuanya heterozigot dan hiperkolesterolemia.\n**Opsi lain:** rasio 1:2, 1:4, dan 1:5 mengandaikan orang tua heterozigot atau pewarisan resesif; probabilitasnya dapat ditentukan dari pola pewarisan.",
    "sources": [
     {
      "kind": "pdf",
@@ -29134,7 +29134,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Hipertrigliseridemia berkaitan dengan partikel kaya trigliserida dan remnant yang dapat membawa kolesterol ke dinding arteri, serta sering disertai HDL rendah. Namun klaim bahwa semua mekanisme dalam pilihan pasti benar terlalu luas. Di antara opsi yang tersedia, hubungan dengan penurunan HDL paling sesuai dengan pola dislipidemia yang dimaksud.",
+   "explanation": "**Kenapa benar:** Hipertrigliseridemia sering disertai HDL rendah dan partikel LDL kecil padat, sehingga transpor kolesterol balik berkurang dan aterosklerosis dipercepat.\n**Opsi lain:** gangguan transfer oksigen, agregasi trombosit, dan mikrotrombus bukan mekanisme utama yang dimaksud; menyatakan semua benar terlalu luas.",
    "sources": [
     {
      "kind": "pdf",
@@ -29176,7 +29176,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Mutasi reseptor LDL menurunkan ambilan kolesterol LDL oleh sel hati sehingga kadar LDL plasma meningkat tajam dan memicu aterosklerosis serta infark miokard dini.",
+   "explanation": "**Kenapa benar:** Riwayat serangan jantung dini pada keluarga dengan LDL tinggi mengarah pada hiperkolesterolemia familial: reseptor LDL mutan gagal mengambil LDL, sehingga LDL menumpuk di plasma dan mempercepat aterosklerosis.\n**Opsi lain:** yang bermutasi adalah reseptor LDL, bukan HDL, caveolin, atau partikel LDL itu sendiri; kolesterol intrasel yang meningkat justru menurunkan jumlah reseptor lewat umpan balik.",
    "sources": [
     {
      "kind": "pdf",
@@ -29218,7 +29218,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Gemfibrozil (golongan fibrat) adalah obat penurun trigliserida yang meningkatkan ekskresi kolesterol ke empedu sehingga memiliki efek samping khas berupa batu empedu (kolelitiasis/kolesistitis).",
+   "explanation": "**Kenapa benar:** Fibrat seperti gemfibrozil menurunkan trigliserida tetapi meningkatkan saturasi kolesterol dalam empedu, sehingga memicu batu empedu dan kolesistitis, sesuai nyeri perut kanan atas dengan mual dan muntah sebulan setelah terapi.\n**Opsi lain:** statin menimbulkan miopati dan peningkatan enzim hati; resin pengikat asam empedu (colestipol, cholestyramine) menimbulkan konstipasi dan menaikkan trigliserida; niacin menimbulkan flushing dan gangguan toleransi glukosa.",
    "sources": [
     {
      "kind": "pdf",
@@ -29260,7 +29260,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Bagian inti lipoprotein paling hidrofobik berisi trigliserida dan kolesterol ester, sedangkan lapisan luar yang semakin hidrofilik tersusun atas kolesterol bebas, fosfolipid, dan apoprotein.",
+   "explanation": "**Kenapa benar:** Dari yang paling hidrofilik, urutan yang logis adalah apoprotein, fosfolipid, kolesterol bebas, kolesterol ester, lalu trigliserida yang paling hidrofobik di inti partikel.\nCatatan: pilihan tidak menyajikan urutan ini secara konsisten dan kunci belum ditetapkan.\n**Opsi lain:** pilihan lain meletakkan trigliserida atau asam lemak di depan, yaitu urutan dari hidrofobik ke hidrofilik.",
    "sources": [
     {
      "kind": "pdf",
@@ -29306,7 +29306,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Plak aterosklerosis mengandung lipid, sel radang, dan jaringan fibrosa. Kolesterol yang terkumpul dapat membentuk kristal atau meninggalkan celah kristal pada sediaan histologi. Temuan ini berkaitan dengan akumulasi lipid di dinding arteri dan berbeda dari pigmen hemosiderin atau kristal asam urat.",
+   "explanation": "**Kenapa benar:** Kolesterol yang menumpuk di plak aterosklerosis membentuk kristal kolesterol (celah kristal pada sediaan histologi).\n**Opsi lain:** hemosiderin, lipofuscin, asam urat, dan kalsium oksalat atau fosfat bukan kristal khas plak.",
    "sources": [
     {
      "kind": "pdf",
@@ -29348,7 +29348,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "PCSK9 mendorong degradasi reseptor LDL di hepatosit. Penghambatan PCSK9 mempertahankan lebih banyak reseptor untuk didaur ulang ke permukaan sel, sehingga pembersihan LDL dari darah meningkat. Mekanisme ini berbeda dari ezetimibe yang mengurangi absorpsi kolesterol usus atau fibrat yang terutama memengaruhi metabolisme trigliserida.",
+   "explanation": "**Kenapa benar:** PCSK9 menandai reseptor LDL untuk degradasi di hepatosit. Inhibitor PCSK9 mempertahankan reseptor sehingga LDL lebih banyak diambil dari darah.\n**Opsi lain:** niasin mengurangi sekresi VLDL; gemfibrozil mengaktifkan PPAR-alfa; kolestiramin mengikat asam empedu; ezetimibe menghambat penyerapan kolesterol di usus.",
    "sources": [
     {
      "kind": "pdf",
@@ -29390,7 +29390,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lipoprotein lipase memecah trigliserida pada kilomikron dan VLDL agar asam lemak dapat digunakan jaringan. Kekurangannya dapat menyebabkan hipertrigliseridemia berat, kilomikronemia, xantoma eruptif, dan pankreatitis berulang. Pola ini berbeda dari gangguan reseptor LDL yang terutama menimbulkan hiperkolesterolemia.",
+   "explanation": "**Kenapa benar:** Lipoprotein lipase memecah trigliserida kilomikron dan VLDL di kapiler. Bila defisien, kilomikron menumpuk sehingga trigliserida sangat tinggi, xantoma eruptif, dan pankreatitis berulang.\n**Opsi lain:** defek reseptor LDL meninggikan kolesterol, bukan trigliserida kilomikron; defek reseptor apoB-100 serupa; apoB-48 diperlukan membentuk kilomikron; HMG-CoA reduktase adalah enzim sintesis kolesterol.",
    "sources": [
     {
      "kind": "pdf",
@@ -29432,7 +29432,7 @@
     }
    ],
    "answer": null,
-   "explanation": "ApoB merupakan protein struktural partikel lipoprotein tertentu: apoB-48 pada kilomikron dan apoB-100 pada VLDL, IDL, serta LDL. HDL terutama mengandung apoA. Karena beberapa opsi memuat partikel ber-apoB sekaligus, soal yang menuntut satu jawaban tanpa kombinasi yang sesuai tidak mempunyai kunci unik.",
+   "explanation": "**Kenapa benar:** Apo B ada pada kilomikron (B-48), VLDL, IDL, dan LDL (B-100), tetapi tidak pada HDL yang memakai Apo A.\nCatatan: pilihan menggabungkan partikel yang memiliki Apo B dengan HDL, sehingga jawaban tunggal tidak tersedia dan kunci belum ditetapkan.\n**Opsi lain:** HDL tidak memiliki Apo B; VLDL, kilomikron, dan IDL memilikinya.",
    "sources": [
     {
      "kind": "pdf",
@@ -29474,7 +29474,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Vitamin E adalah antioksidan larut lemak yang dapat membatasi oksidasi lipid secara biokimia. Dalam konteks soal, sifat ini membedakannya dari vitamin larut air atau vitamin dengan fungsi utama lain. Hubungan mekanistik tersebut tidak boleh langsung diartikan bahwa suplementasi vitamin E terbukti mencegah kejadian kardiovaskular.",
+   "explanation": "**Kenapa benar:** Vitamin E (tokoferol) larut lemak dan terselip dalam partikel LDL, sehingga menangkap radikal bebas dan menghambat oksidasi LDL di ruang subendotel.\n**Opsi lain:** vitamin B12 dan B6 larut air dan tidak berfungsi sebagai antioksidan lemak; vitamin D mengatur kalsium; vitamin K berperan pada pembekuan.",
    "sources": [
     {
      "kind": "pdf",
@@ -29516,7 +29516,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Gemfibrozil (golongan fibrat) adalah obat penurun trigliserida yang meningkatkan ekskresi kolesterol ke empedu sehingga memiliki efek samping khas berupa batu empedu (kolelitiasis/kolesistitis).",
+   "explanation": "**Kenapa benar:** Fibrat seperti gemfibrozil menurunkan trigliserida tetapi meningkatkan saturasi kolesterol dalam empedu, sehingga memicu batu empedu dan kolesistitis, sesuai nyeri perut kanan atas dengan mual dan muntah sebulan setelah terapi.\n**Opsi lain:** statin menimbulkan miopati dan peningkatan enzim hati; resin pengikat asam empedu (colestipol, cholestyramine) menimbulkan konstipasi dan menaikkan trigliserida; niacin menimbulkan flushing dan gangguan toleransi glukosa.",
    "sources": [
     {
      "kind": "pdf",
@@ -29558,7 +29558,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Hipertrigliseridemia berkaitan dengan partikel kaya trigliserida dan remnant yang dapat membawa kolesterol ke dinding arteri, serta sering disertai HDL rendah. Namun klaim bahwa semua mekanisme dalam pilihan pasti benar terlalu luas. Di antara opsi yang tersedia, hubungan dengan penurunan HDL paling sesuai dengan pola dislipidemia yang dimaksud.",
+   "explanation": "**Kenapa benar:** Hipertrigliseridemia sering disertai HDL rendah dan partikel LDL kecil padat, sehingga transpor kolesterol balik berkurang dan aterosklerosis dipercepat.\n**Opsi lain:** gangguan transfer oksigen, agregasi trombosit, dan mikrotrombus bukan mekanisme utama yang dimaksud; menyatakan semua benar terlalu luas.",
    "sources": [
     {
      "kind": "pdf",
@@ -29600,7 +29600,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hiperlipidemia familial akibat gangguan reseptor LDL mengurangi pengambilan LDL oleh hepatosit. LDL darah meningkat dan risiko aterosklerosis prematur menjadi lebih besar, sehingga riwayat infark dini dalam keluarga merupakan petunjuk. Kelainan yang menentukan adalah pembersihan partikel LDL, bukan ketidakmampuan HDL merespons kolesterol.",
+   "explanation": "**Kenapa benar:** Riwayat serangan jantung dini pada keluarga dengan LDL tinggi mengarah pada hiperkolesterolemia familial: reseptor LDL mutan gagal mengambil LDL, sehingga LDL menumpuk di plasma dan mempercepat aterosklerosis.\n**Opsi lain:** yang bermutasi adalah reseptor LDL, bukan HDL, caveolin, atau partikel LDL itu sendiri; kolesterol intrasel yang meningkat justru menurunkan jumlah reseptor lewat umpan balik.",
    "sources": [
     {
      "kind": "pdf",
@@ -29642,7 +29642,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Lipoprotein memiliki permukaan yang berinteraksi dengan air, terutama apoprotein, fosfolipid, dan kolesterol bebas, serta inti yang hidrofobik berisi trigliserida dan ester kolesterol. Opsi urutan dalam soal tidak menyajikan susunan tersebut secara konsisten. Pemahaman susunan permukaan dan inti lebih dapat dipegang daripada memaksakan urutan yang keliru.",
+   "explanation": "**Kenapa benar:** Dari yang paling hidrofilik, urutan yang logis adalah apoprotein, fosfolipid, kolesterol bebas, kolesterol ester, lalu trigliserida yang paling hidrofobik di inti.\nCatatan: pilihan tidak menyajikan urutan ini secara konsisten dan kunci belum ditetapkan.\n**Opsi lain:** pilihan lain meletakkan trigliserida di depan atau menaruh asam lemak dan gliserol sebagai komponen lipoprotein, yang bukan struktur partikel.",
    "sources": [
     {
      "kind": "pdf",
@@ -29684,7 +29684,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "PCSK9 mendorong degradasi reseptor LDL di hepatosit. Penghambatan PCSK9 mempertahankan lebih banyak reseptor untuk didaur ulang ke permukaan sel, sehingga pembersihan LDL dari darah meningkat. Mekanisme ini berbeda dari ezetimibe yang mengurangi absorpsi kolesterol usus atau fibrat yang terutama memengaruhi metabolisme trigliserida.",
+   "explanation": "**Kenapa benar:** PCSK9 menandai reseptor LDL untuk degradasi di hepatosit. Inhibitor PCSK9 mempertahankan reseptor sehingga LDL lebih banyak diambil dari darah.\n**Opsi lain:** niasin mengurangi sekresi VLDL; gemfibrozil mengaktifkan PPAR-alfa; kolestiramin mengikat asam empedu; ezetimibe menghambat penyerapan kolesterol di usus.",
    "sources": [
     {
      "kind": "pdf",
@@ -29730,7 +29730,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Plak aterosklerosis mengandung lipid, sel radang, dan jaringan fibrosa. Kolesterol yang terkumpul dapat membentuk kristal atau meninggalkan celah kristal pada sediaan histologi. Temuan ini berkaitan dengan akumulasi lipid di dinding arteri dan berbeda dari pigmen hemosiderin atau kristal asam urat.",
+   "explanation": "**Kenapa benar:** Kolesterol yang menumpuk di plak aterosklerosis membentuk kristal kolesterol (celah kristal pada sediaan histologi).\n**Opsi lain:** hemosiderin, lipofuscin, asam urat, dan kalsium oksalat atau fosfat bukan kristal khas plak.",
    "sources": [
     {
      "kind": "pdf",
@@ -29772,7 +29772,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hipersensitivitas adalah respons imun yang menimbulkan kerusakan jaringan; mekanismenya menentukan jenis reaksi dan pemeriksaan yang sesuai. Systemic Lupus Erythematosus (SLE) adalah prototipe penyakit autoimun yang manifestasi kerusakan jaringannya (seperti nefritis dan vaskulitis) diperantarai kompleks imun (hipersensitivitas tipe III).",
+   "explanation": "**Kenapa benar:** Tidak ada kunci yang cocok: dermatitis kontak adalah contoh klasik hipersensitivitas tipe IV (sel T tersensitisasi).\nCatatan: kunci pada soal menyebut SLE, yang sebenarnya tipe III (kompleks imun); periksa kembali sumber soal.\n**Opsi lain:** SLE tipe III; penyakit hemolitik janin dan bayi baru lahir tipe II; alergi makanan dan anafilaksis tipe I (IgE).",
    "sources": [
     {
      "kind": "pdf",
@@ -29814,7 +29814,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hipersensitivitas tipe IV diperantarai sel T dan biasanya timbul lebih lambat dibanding reaksi IgE. Contohnya dermatitis kontak dan respons tuberkulin. Patch test menilai alergi kontak, sedangkan prick test terutama menilai reaksi segera tipe I; nama tes harus disesuaikan dengan mekanisme dan antigen yang diuji.",
+   "explanation": "**Kenapa benar:** Hipersensitivitas tipe IV (lambat, diperantarai sel T) diuji dengan patch test (alergi kontak) atau tes tuberkulin.\n**Opsi lain:** prick test dan intradermal menilai reaksi segera tipe I (IgE); total IgE dan IgA menilai kadar imunoglobulin, bukan reaksi sel T.",
    "sources": [
     {
      "kind": "pdf",
@@ -29856,7 +29856,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jawaban lengkap: HDFN (hemolytic disease fetus and newborn). Hipersensitivitas tipe II terjadi ketika antibodi mengenali antigen pada permukaan sel atau jaringan dan memicu kerusakan atau perubahan fungsi. Penyakit hemolitik janin dan bayi baru lahir merupakan contoh, ketika antibodi ibu menyerang eritrosit janin. Ini berbeda dari kompleks imun sirkulasi pada tipe III.",
+   "explanation": "**Kenapa benar:** Hipersensitivitas tipe II terjadi saat antibodi IgG atau IgM mengenali antigen di permukaan sel, sehingga sel dihancurkan; pada penyakit hemolitik janin dan bayi baru lahir, antibodi ibu merusak eritrosit bayi.\n**Opsi lain:** SLE adalah tipe III (kompleks imun); anafilaksis dan alergi adalah tipe I (IgE); dermatitis kontak adalah tipe IV (sel T).",
    "sources": [
     {
      "kind": "pdf",
@@ -29898,7 +29898,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Hipersensitivitas tipe IV diperantarai sel T dan biasanya timbul lebih lambat dibanding reaksi IgE. Contohnya dermatitis kontak dan respons tuberkulin. Patch test menilai alergi kontak, sedangkan prick test terutama menilai reaksi segera tipe I; nama tes harus disesuaikan dengan mekanisme dan antigen yang diuji.",
+   "explanation": "**Kenapa benar:** Reaksi tipe lambat (delayed-type) diperantarai sel T dan makrofag yang muncul 24 sampai 72 jam setelah paparan, yaitu hipersensitivitas tipe IV.\n**Opsi lain:** tipe I segera dan diperantarai IgE; tipe II dan III diperantarai antibodi; defisiensi imun bukan hipersensitivitas.",
    "sources": [
     {
      "kind": "pdf",
@@ -29940,7 +29940,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Hipersensitivitas tipe IV diperantarai sel T dan biasanya timbul lebih lambat dibanding reaksi IgE. Contohnya dermatitis kontak dan respons tuberkulin. Patch test menilai alergi kontak, sedangkan prick test terutama menilai reaksi segera tipe I; nama tes harus disesuaikan dengan mekanisme dan antigen yang diuji.",
+   "explanation": "**Kenapa benar:** Tes tuberkulin memicu reaksi tertunda oleh sel T memori terhadap antigen mikobakteri, ciri tipe IV.\n**Opsi lain:** tipe I, II, dan III melibatkan IgE atau antibodi dan muncul dalam menit sampai jam.",
    "sources": [
     {
      "kind": "pdf",
@@ -29982,7 +29982,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hipersensitivitas tipe IV diperantarai sel T dan biasanya timbul lebih lambat dibanding reaksi IgE. Contohnya dermatitis kontak dan respons tuberkulin. Patch test menilai alergi kontak, sedangkan prick test terutama menilai reaksi segera tipe I; nama tes harus disesuaikan dengan mekanisme dan antigen yang diuji.",
+   "explanation": "**Kenapa benar:** Dermatitis kontak adalah reaksi tipe IV: sel T tersensitisasi oleh hapten dan memicu radang kulit tertunda tanpa antibodi.\n**Opsi lain:** alergi, anafilaksis, rinitis alergi, dan asma adalah tipe I (IgE) yang timbul segera.",
    "sources": [
     {
      "kind": "pdf",
@@ -30024,7 +30024,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hipersensitivitas tipe III melibatkan pembentukan dan deposisi kompleks antigen-antibodi yang mengaktifkan komplemen serta inflamasi. Lupus eritematosus sistemik merupakan contoh penting. Reaksi IgE segera seperti anafilaksis termasuk tipe I, sedangkan dermatitis kontak terutama melibatkan sel T dan termasuk tipe IV.",
+   "explanation": "**Kenapa benar:** SLE melibatkan kompleks antigen-antibodi (anti-dsDNA) yang mengendap di jaringan dan mengaktifkan komplemen, ciri tipe III.\n**Opsi lain:** alergi dan asma adalah tipe I; dermatitis kontak adalah tipe IV; sindrom Sjogren adalah autoimun yang terutama melibatkan sel T dan antibodi terhadap kelenjar.",
    "sources": [
     {
      "kind": "pdf",
@@ -30066,7 +30066,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Hipersensitivitas tipe IV diperantarai sel T dan biasanya timbul lebih lambat dibanding reaksi IgE. Contohnya dermatitis kontak dan respons tuberkulin. Patch test menilai alergi kontak, sedangkan prick test terutama menilai reaksi segera tipe I; nama tes harus disesuaikan dengan mekanisme dan antigen yang diuji.",
+   "explanation": "**Kenapa benar:** Tuberkulin memicu reaksi tertunda oleh sel T, ciri hipersensitivitas tipe IV.\n**Opsi lain:** tipe I, II, dan III melibatkan IgE atau antibodi dan muncul dalam menit sampai jam.",
    "sources": [
     {
      "kind": "pdf",
@@ -30108,7 +30108,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Defisiensi imun (bukan reaksi hipersensitivitas). Infeksi HIV terutama menyebabkan gangguan sistem imun melalui penurunan atau disfungsi limfosit T CD4. Dalam klasifikasi dasar, hal ini termasuk imunodefisiensi didapat, bukan satu jenis reaksi hipersensitivitas Gell-Coombs. Komplikasi imun tertentu dapat menyertai, tetapi tidak mengubah kategori utama penyakit tersebut.",
+   "explanation": "**Kenapa benar:** HIV merusak sel T CD4 sehingga imunitas menurun, yaitu imunodefisiensi didapat, bukan reaksi hipersensitivitas berlebih.\n**Opsi lain:** tipe I sampai IV adalah respons imun berlebih atau salah arah terhadap antigen.",
    "sources": [
     {
      "kind": "pdf",
@@ -30150,7 +30150,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Kadar enzim cholinesterase (pseudokolinesterase) menurun pada penyakit hati kronis/sirosis, malnutrisi berat, serta keracunan insektisida organofosfat/karbamat (a, b, dan c benar).",
+   "explanation": "**Kenapa benar:** Kolinesterase dibuat hati, sehingga kadarnya turun pada penyakit hati kronis (sirosis), malnutrisi (bahan sintesis kurang), dan keracunan insektisida organofosfat atau karbamat yang menghambat enzim.\n**Opsi lain:** setiap penyebab yang disebut benar; menyatakan semua salah menyalahi fakta, dan pilihan yang hanya memuat satu penyebab tidak lengkap.",
    "sources": [
     {
      "kind": "pdf",
@@ -30192,7 +30192,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Troponin jantung merupakan penanda yang relatif spesifik untuk cedera miokard dan lebih berguna daripada AST atau CK total untuk konteks tersebut. Kenaikan troponin menunjukkan cedera, tetapi infark miokard memerlukan hubungan dengan pola perubahan dan bukti iskemia. Jadi hasil laboratorium tidak boleh ditafsirkan terpisah dari keadaan klinis.",
+   "explanation": "**Kenapa benar:** Troponin jantung (cTnI dan cTnT) hanya ada di kardiomiosit dan masuk ke darah saat sel nekrosis, sehingga paling spesifik untuk jejas miokard.\n**Opsi lain:** CK total, AST, LDH, dan ALT juga berasal dari otot rangka, hati, atau sel lain; kreatinin menilai fungsi ginjal; ALP menilai kolestasis.",
    "sources": [
     {
      "kind": "pdf",
@@ -30234,7 +30234,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Troponin jantung (cTnI/cTnT) adalah baku emas biomarker paling spesifik untuk mendeteksi jejas miokard pada sindrom koroner akut / penyakit jantung koroner.",
+   "explanation": "**Kenapa benar:** Troponin jantung (cTnI dan cTnT) hanya ada di kardiomiosit dan masuk ke darah saat sel nekrosis, sehingga paling spesifik untuk jejas miokard.\n**Opsi lain:** CK total, AST, LDH, dan ALT juga berasal dari otot rangka, hati, atau sel lain; kreatinin menilai fungsi ginjal; ALP menilai kolestasis.",
    "sources": [
     {
      "kind": "pdf",
@@ -30322,7 +30322,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Troponin jantung merupakan penanda yang relatif spesifik untuk cedera miokard dan lebih berguna daripada AST atau CK total untuk konteks tersebut. Kenaikan troponin menunjukkan cedera, tetapi infark miokard memerlukan hubungan dengan pola perubahan dan bukti iskemia. Jadi hasil laboratorium tidak boleh ditafsirkan terpisah dari keadaan klinis.",
+   "explanation": "**Kenapa benar:** Troponin jantung naik tinggi dan cepat saat sel miokard nekrosis, sehingga paling sensitif sekaligus spesifik untuk jejas jantung.\n**Opsi lain:** LDH, AST, dan CK total juga berasal dari organ lain dan kurang sensitif atau spesifik; kreatinin menilai fungsi ginjal.",
    "sources": [
     {
      "kind": "pdf",
@@ -30368,7 +30368,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Troponin jantung (cTnI/cTnT) adalah baku emas biomarker paling spesifik untuk mendeteksi jejas miokard pada sindrom koroner akut / penyakit jantung koroner.",
+   "explanation": "**Kenapa benar:** Troponin jantung (cTnI dan cTnT) hanya ada di kardiomiosit dan masuk ke darah saat sel nekrosis, sehingga paling spesifik untuk jejas miokard.\n**Opsi lain:** CK total, AST, LDH, dan ALT juga berasal dari otot rangka, hati, atau sel lain; kreatinin menilai fungsi ginjal; ALP menilai kolestasis.",
    "sources": [
     {
      "kind": "pdf",
@@ -30410,7 +30410,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Lipase pankreas merupakan enzim paling spesifik untuk mendeteksi kerusakan jaringan pankreas pada pankreatitis akut dibanding amilase atau enzim hati lainnya.",
+   "explanation": "**Kenapa benar:** Lipase dilepas sel asinar pankreas yang rusak, bertahan tinggi lebih lama, dan hampir hanya berasal dari pankreas, sehingga paling spesifik untuk pankreatitis akut.\n**Opsi lain:** amilase juga berasal dari kelenjar liur sehingga kurang spesifik; CKMB penanda jantung; tripsin bukan uji rutin; PCT penanda infeksi bakteri.",
    "sources": [
     {
      "kind": "pdf",
@@ -30452,7 +30452,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "ALT dan AST merupakan aminotransferase yang dapat meningkat saat hepatosit mengalami cedera dan melepaskan enzim ke sirkulasi. Keduanya lebih tepat disebut penanda cedera daripada ukuran langsung seluruh fungsi hati. Fungsi sintesis dinilai dengan parameter lain seperti albumin dan waktu protrombin sesuai konteks.",
+   "explanation": "**Kenapa benar:** ALT dan AST berada di dalam hepatosit dan keluar ke darah saat membran sel rusak, sehingga menjadi penanda kerusakan sel hati yang sensitif.\n**Opsi lain:** ALP dan GGT menandai kolestasis; lipase dan amilase menandai pankreas; kreatinin, ureum, dan troponin menandai ginjal atau jantung.",
    "sources": [
     {
      "kind": "pdf",
@@ -30494,7 +30494,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "ALP dan GGT membantu mengenali pola kolestatik atau gangguan hepatobilier. ALP juga berasal dari tulang dan dapat meningkat fisiologis saat pertumbuhan, sehingga tidak spesifik untuk hati. GGT dapat membantu menilai asal hepatobilier peningkatan ALP, sementara AST dan ALT lebih mencerminkan cedera hepatosit.",
+   "explanation": "**Kenapa benar:** ALP dan GGT berada di membran kanalikuli empedu dan naik bila aliran empedu tersumbat, sehingga menjadi penanda dini obstruksi hepatobilier.\n**Opsi lain:** SGOT dan SGPT menandai kerusakan sel hati; BUN dan kreatinin menilai ginjal; kolesterol dan trigliserida menilai lipid; lipase dan amilase menilai pankreas.",
    "sources": [
     {
      "kind": "pdf",
@@ -30540,7 +30540,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "ALT dan AST merupakan aminotransferase yang dapat meningkat saat hepatosit mengalami cedera dan melepaskan enzim ke sirkulasi. Keduanya lebih tepat disebut penanda cedera daripada ukuran langsung seluruh fungsi hati. Fungsi sintesis dinilai dengan parameter lain seperti albumin dan waktu protrombin sesuai konteks.",
+   "explanation": "**Kenapa benar:** ALT dan AST berada di dalam hepatosit dan keluar ke darah saat membran sel rusak, sehingga menjadi penanda kerusakan sel hati yang sensitif.\n**Opsi lain:** ALP dan GGT menandai kolestasis; lipase dan amilase menandai pankreas; kreatinin, ureum, dan troponin menandai ginjal atau jantung.",
    "sources": [
     {
      "kind": "pdf",
@@ -30582,7 +30582,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "ALP dan GGT membantu mengenali pola kolestatik atau gangguan hepatobilier. ALP juga berasal dari tulang dan dapat meningkat fisiologis saat pertumbuhan, sehingga tidak spesifik untuk hati. GGT dapat membantu menilai asal hepatobilier peningkatan ALP, sementara AST dan ALT lebih mencerminkan cedera hepatosit.",
+   "explanation": "**Kenapa benar:** ALP dan GGT berada di membran kanalikuli empedu dan naik bila aliran empedu tersumbat, sehingga menjadi penanda dini obstruksi hepatobilier.\n**Opsi lain:** SGOT dan SGPT menandai kerusakan sel hati; BUN dan kreatinin menilai ginjal; kolesterol dan trigliserida menilai lipid; lipase dan amilase menilai pankreas.",
    "sources": [
     {
      "kind": "pdf",
