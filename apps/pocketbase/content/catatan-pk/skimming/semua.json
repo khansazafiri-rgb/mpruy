@@ -6607,7 +6607,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Hemolisis eritrosit memicu kompensasi hiperplasia eritroid di sumsum tulang sehingga terjadi retikulositosis, disertai penurunan haptoglobin serta peningkatan LDH dan bilirubin indirek.",
+   "explanation": "**Kenapa benar:** Eritrosit yang pecah memicu sumsum tulang berkompensasi (hiperplasia eritroid) sehingga retikulosit yang dilepas ke darah meningkat, yaitu retikulositosis.\n**Opsi lain:** hipoplasia sumsum adalah kebalikan dari kompensasi; haptoglobin habis terpakai mengikat Hb bebas sehingga turun; LDH keluar dari sel yang lisis sehingga naik; bilirubin indirek naik karena heme dipecah, bukan turun.",
    "sources": [
     {
      "kind": "html",
@@ -6657,7 +6657,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Reaksi transfusi hemolitik intravaskuler akut terutama disebabkan antibodi IgM sistem ABO (anti-A dan anti-B) yang mengaktivasi komplemen hingga lisis intravaskuler, sedangkan anti-D (IgG) ekstravaskuler.",
+   "explanation": "**Kenapa benar:** Antibodi ABO berkelas IgM sangat efisien mengaktifkan komplemen jalur klasik hingga terbentuk kompleks serang membran, sehingga eritrosit lisis di dalam pembuluh darah. Anti-A dan anti-B sama-sama berperan.\n**Opsi lain:** anti-D berkelas IgG hanya melapisi sel lalu dibuang makrofag limpa (ekstravaskuler); satu antibodi saja tidak lengkap; menambahkan anti-D ke dalam kelompok intravaskuler salah.",
    "sources": [
     {
      "kind": "html",
@@ -6707,7 +6707,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Febrile Non-Hemolytic Transfusion Reaction (FNHTR) disebabkan antibodi terhadap leukosit donor atau sitokin leukosit sehingga dicegah efektif dengan produk darah leukoreduction.",
+   "explanation": "**Kenapa benar:** FNHTR timbul dari sitokin yang dilepas leukosit donor selama penyimpanan dan dari antibodi resipien terhadap HLA donor, sehingga membuang leukosit lewat leukoreduction mencegahnya.\n**Opsi lain:** riwayat pasien dan menghentikan transfusi saat gejala adalah tindakan umum, bukan pencegahan spesifik FNHTR; uji silang serasi mencegah reaksi hemolitik; HLA typing tidak rutin dan dipakai untuk kasus refrakter trombosit.",
    "sources": [
     {
      "kind": "html",
@@ -6757,7 +6757,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Anti-A (IgM ABO) memicu reaksi hemolitik intravaskuler akut/segera, sedangkan anti-Jka, anti-D, anti-Fya, dan anti-Kell (IgG) merupakan penyebab klasik reaksi hemolitik lambat (ekstravaskuler).",
+   "explanation": "**Kenapa benar:** Menurut kunci buku, anti-A dipilih sebagai pengecualian. Secara mekanisme, anti-A (IgM ABO) justru penyebab klasik reaksi hemolitik segera lewat aktivasi komplemen, sedangkan anti-Jka, anti-D, anti-Fya, dan anti-Kell (IgG) khas reaksi lambat ekstravaskuler.\n**Opsi lain:** keempat antibodi IgG itu yang secara teori bukan penyebab reaksi segera.\nCatatan: kunci tampak terbalik terhadap kata KECUALI; konfirmasikan dengan sumber.",
    "sources": [
     {
      "kind": "html",
@@ -6803,7 +6803,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Antibodi anti-A dan anti-B (kelas IgM) mengikat komplemen secara efisien hingga membentuk Membrane Attack Complex yang menyebabkan hemolisis intravaskuler.",
+   "explanation": "**Kenapa benar:** Anti-A dan anti-B kelas IgM mengikat C1q dan mengaktifkan seluruh kaskade komplemen sampai membentuk Membrane Attack Complex, sehingga eritrosit lisis di dalam pembuluh darah (intravaskuler).\n**Opsi lain:** salah satu antibodi saja tidak lengkap karena keduanya bekerja dengan cara sama; anti-D berkelas IgG dan menyebabkan hemolisis ekstravaskuler oleh makrofag, jadi tidak boleh dimasukkan.",
    "sources": [
     {
      "kind": "html",
@@ -6853,7 +6853,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Delayed Hemolytic Transfusion Reaction (hemolisis lambat akibat respons anamnestik IgG) termasuk reaksi imunologi lambat, sedangkan IMLTD dan hemosiderosis bersifat non-imunologi lambat.",
+   "explanation": "**Kenapa benar:** Reaksi hemolitik lambat terjadi 3 sampai 14 hari setelah transfusi karena respons anamnestik IgG terhadap antigen minor sel donor, sehingga digolongkan reaksi imunologis lambat.\n**Opsi lain:** infeksi menular transfusi dan hemosiderosis tergolong non-imun lambat; febris adalah reaksi akut; pansitopenia dalam klasifikasi buku bukan hemolisis, meski TA-GVHD sebenarnya juga imun lambat sehingga opsi ini dapat dipersoalkan.",
    "sources": [
     {
      "kind": "html",
@@ -6903,7 +6903,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Transfusion-Related Acute Lung Injury (TRALI) adalah reaksi transfusi imunologi akut akibat antibodi anti-HLA/anti-HNA donor yang mengaktifkan neutrofil di kapiler paru resipien.",
+   "explanation": "**Kenapa benar:** TRALI disebabkan antibodi anti-HLA atau anti-neutrofil donor yang mengaktifkan neutrofil di kapiler paru resipien sehingga timbul edema paru non-kardiogenik, jadi merupakan reaksi imunologis.\n**Opsi lain:** kelebihan sirkulasi adalah reaksi volume (non-imun); hemosiderosis adalah kelebihan besi (non-imun); sepsis akibat kontaminasi bakteri; hemolisis fisik atau kimia terjadi akibat penyimpanan atau pemanasan yang salah.",
    "sources": [
     {
      "kind": "html",
@@ -6953,7 +6953,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jawaban lengkap: HLA (human leukocyte antigen) donor bereaksi dengan antibodi resipien. Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Demam pascatransfusi (FNHTR) terutama timbul akibat reaksi antara antibodi resipien melawan antigen leukosit (HLA) donor serta pelepasan sitokin pirogenik.",
+   "explanation": "**Kenapa benar:** Demam pascatransfusi (FNHTR) terjadi saat antibodi resipien bereaksi dengan antigen HLA pada leukosit donor, lalu monosit melepas pirogen endogen seperti IL-1, IL-6, dan TNF.\n**Opsi lain:** antibodi terhadap protein plasma menimbulkan urtikaria atau alergi; antibodi donor terhadap granulosit resipien menimbulkan TRALI; antibodi anti-IgA menimbulkan anafilaksis; HPA donor melawan antibodi resipien menyebabkan purpura pascatransfusi.",
    "sources": [
     {
      "kind": "html",
@@ -7007,7 +7007,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Reaksi transfusi hemolitik akut tersering akibat inkompatibilitas ABO diperantarai oleh aktivasi antibodi IgM dan sistem komplemen, bukan semata-mata aktivasi IgG.",
+   "explanation": "**Kenapa benar:** Reaksi hemolitik akut tersering akibat inkompatibilitas ABO diperantarai IgM yang mengaktifkan komplemen, bukan aktivasi IgG, sehingga pernyataan itu yang keliru.\n**Opsi lain:** ikterik muncul karena bilirubin dari hemolisis; hemoglobinuria muncul karena Hb bebas disaring ginjal; kesalahan identifikasi ABO memang penyebab terbanyak; Hb menurun karena eritrosit lisis. Keempatnya benar.",
    "sources": [
     {
      "kind": "html",
@@ -7057,7 +7057,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Anti-A (IgM ABO) menyebabkan reaksi transfusi hemolitik intravaskuler akut/segera, sedangkan Anti-D, Anti-Fya, Anti-Jka, dan Anti-Kell (IgG) umumnya memicu reaksi hemolitik lambat (ekstravaskuler).",
+   "explanation": "**Kenapa benar:** Menurut kunci buku, anti-A dipilih sebagai pengecualian. Secara mekanisme, anti-A (IgM ABO) menimbulkan reaksi hemolitik segera, sedangkan anti-D, anti-Fya, anti-Jka, dan anti-Kell (IgG) lazimnya menimbulkan reaksi lambat ekstravaskuler.\n**Opsi lain:** keempat antibodi IgG itu yang secara teori bukan penyebab reaksi segera.\nCatatan: kunci tampak terbalik terhadap kata kecuali; konfirmasikan dengan sumber.",
    "sources": [
     {
      "kind": "html",
@@ -7103,7 +7103,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Reaksi transfusi non-imun (seperti kontaminasi bakteri/sepsis atau hemolisis fisik-kimia) dicegah dengan kendali mutu ketat komponen darah, sedangkan radiasi gamma, leukoreduction, dan skrining antibodi mencegah reaksi imun.",
+   "explanation": "**Kenapa benar:** Reaksi non-imun (kontaminasi bakteri, hemolisis fisik atau kimia, kelebihan volume) bersumber dari mutu dan penanganan komponen, sehingga dicegah dengan kendali mutu pengolahan, penyimpanan, dan distribusi.\n**Opsi lain:** radiasi gamma mencegah TA-GVHD; skrining dan identifikasi antibodi mencegah reaksi hemolitik imun; leukoreduction mencegah FNHTR dan alloimunisasi HLA; pelatihan tenaga adalah pendukung umum, bukan pencegahan non-imun yang spesifik.",
    "sources": [
     {
      "kind": "html",
@@ -7153,7 +7153,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Hemolisis eritrosit ditandai oleh retikulositosis (kompensasi sumsum tulang), peningkatan LDH dan bilirubin indirek, serta penurunan haptoglobin serum.",
+   "explanation": "**Kenapa benar:** Saat eritrosit dihancurkan, sumsum tulang berkompensasi sehingga retikulosit meningkat, dan produk pecahan sel muncul: LDH serta bilirubin indirek naik, haptoglobin turun.\n**Opsi lain:** LDH tidak turun karena enzim keluar dari sel lisis; bilirubin indirek tidak turun karena heme dipecah; haptoglobin tidak naik karena terpakai mengikat Hb bebas; hipoplasia sumsum adalah ciri anemia aplastik, bukan hemolisis.",
    "sources": [
     {
      "kind": "html",
@@ -7199,7 +7199,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Oversirkulasi (TACO) adalah reaksi transfusi non-imun akibat kelebihan volume cairan, sedangkan demam sitokin (FNHTR), aktivasi komplemen, dan TRALI merupakan reaksi imunologi.",
+   "explanation": "**Kenapa benar:** Oversirkulasi (TACO) terjadi karena volume atau kecepatan transfusi melebihi kapasitas sirkulasi, bukan akibat reaksi antigen-antibodi, sehingga tergolong non-imun.\n**Opsi lain:** demam akibat sitokin (FNHTR), aktivasi komplemen oleh antibodi, dan TRALI semuanya melibatkan antibodi atau leukosit sehingga imunologis; peningkatan bilirubin akibat hemolisis juga merupakan akibat reaksi hemolitik imun.",
    "sources": [
     {
      "kind": "html",
@@ -7249,7 +7249,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Iron chelating agent (seperti deferoksamin atau deferasiroks) diberikan untuk mengikat dan mengekskresikan kelebihan besi guna mencegah akumulasi Fe (hemosiderosis) akibat transfusi berulang.",
+   "explanation": "**Kenapa benar:** Transfusi berulang menumpuk besi karena tubuh tidak punya jalur ekskresi besi aktif. Chelating agent seperti deferoksamin atau deferasiroks mengikat besi bebas lalu dikeluarkan lewat urin atau feses sehingga hemosiderosis dicegah.\n**Opsi lain:** sepsis dicegah dengan sterilitas dan antibiotik; hipokalsemia dengan pemberian kalsium; kelebihan sirkulasi dengan mengatur kecepatan dan diuretik; hiperkalemia dengan memilih darah segar; chelator tidak berperan pada semuanya.",
    "sources": [
     {
      "kind": "html",
@@ -7299,7 +7299,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Reaksi transfusi dapat bersifat imun atau nonimun serta timbul segera atau tertunda, sehingga mekanisme dan waktunya perlu dibedakan. Pemberian chelating agent bertujuan mencegah komplikasi transfusi lambat berupa akumulasi Fe (iron overload) pada pasien transfusi kronis seperti talasemia.",
+   "explanation": "**Kenapa benar:** Chelating agent mengikat besi berlebih pada pasien transfusi kronis seperti talasemia, sehingga mencegah penumpukan besi (hemosiderosis) yang merusak jantung, hati, dan endokrin.\n**Opsi lain:** hipokalsemia akibat sitrat diatasi dengan kalsium; hiperkalemia dicegah dengan darah segar atau dicuci; alergi dicegah dengan antihistamin atau pencucian; sepsis dicegah dengan sterilitas, bukan dengan pengikat logam.",
    "sources": [
     {
      "kind": "html",
@@ -7345,7 +7345,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Disfungsi sel B mengganggu produksi antibodi sehingga menyebabkan hasil anti-HIV negatif palsu, sedangkan serum lipemik, hiperbilirubinemia, autoantibodi, dan reaksi silang viral lysate menyebabkan positif palsu.",
+   "explanation": "**Kenapa benar:** Positif palsu terjadi bila sampel memberi sinyal tanpa antibodi HIV sejati, yaitu akibat serum lipemik, hiperbilirubinemia, autoantibodi, atau reaksi silang dengan antigen viral lysate. Disfungsi sel B tidak memberi sinyal, melainkan gagal membentuk antibodi.\n**Opsi lain:** gangguan sel B menimbulkan hasil negatif palsu, yaitu kebalikannya, sehingga ia pengecualiannya.",
    "sources": [
     {
      "kind": "html",
@@ -7407,7 +7407,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Keduanya benar namun tidak berhubungan sebab-akibat: HIV-RNA (viral load) digunakan untuk memantau respons terapi ARV, sedangkan HIV-DNA PCR digunakan untuk diagnosis HIV pada bayi usia <18 bulan (mulai usia 6 minggu).",
+   "explanation": "**Kenapa benar:** Pernyataan pertama benar: HIV-RNA (viral load) dipakai memantau respons terapi ARV. Alasan kedua juga benar: HIV-DNA PCR dipakai mendiagnosis bayi mulai usia 6 minggu.\n**Opsi lain:** keduanya tidak berhubungan sebab-akibat karena satu membahas pemantauan terapi dan yang lain diagnosis dini pada bayi; satu bukan alasan bagi yang lain. Tidak ada pernyataan yang salah.",
    "sources": [
     {
      "kind": "html",
@@ -7453,7 +7453,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Pada rapid test anti-HIV untuk mendeteksi antibodi pasien, garis uji T1 dilapisi antigen rekombinan virus HIV-1 agar dapat menangkap antibodi anti-HIV-1 dari sampel.",
+   "explanation": "**Kenapa benar:** Rapid test pendeteksi antibodi memakai antigen rekombinan HIV-1 yang dilekatkan pada garis uji T1 untuk menangkap antibodi anti-HIV-1 dari sampel, lalu terdeteksi oleh konjugat berlabel koloidal gold.\n**Opsi lain:** antigen HIV-2 dilekatkan di garis uji lain; yang dilekatkan di garis uji adalah antigen penangkap, bukan antibodi; konjugat berlabel emas koloidal berfungsi sebagai pendeteksi, bukan penangkap di garis uji.",
    "sources": [
     {
      "kind": "html",
@@ -7503,7 +7503,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Pada anak usia >18 bulan (termasuk 22 bulan), antibodi maternal sudah hilang sehingga diagnosis infeksi HIV dilakukan dengan pemeriksaan serologi antibodi anti-HIV (strategi 3 reagen).",
+   "explanation": "**Kenapa benar:** Pada anak di atas 18 bulan, IgG ibu sudah hilang sehingga antibodi anti-HIV yang terdeteksi adalah buatan anak sendiri dan sah sebagai penanda infeksi, seperti pada dewasa.\n**Opsi lain:** PCR dipakai pada bayi di bawah 18 bulan; hitung CD4 dan limfosit total menilai status imun, bukan mendiagnosis; IgG HIV tidak dapat dibedakan dari IgG ibu pada bayi dan bukan nama pemeriksaan standar.",
    "sources": [
     {
      "kind": "html",
@@ -7553,7 +7553,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Garis kontrol (C) wajib muncul sebagai bukti validitas aliran cairan dan reagen; jika garis kontrol tidak muncul, hasil pemeriksaan dinyatakan invalid dan harus diulang.",
+   "explanation": "**Kenapa benar:** Garis kontrol membuktikan aliran sampel dan reagen berfungsi. Bila garis kontrol tidak muncul, hasil apa pun pada garis uji tidak dapat dipercaya, sehingga tes dinyatakan invalid dan diulang dengan kaset baru.\n**Opsi lain:** menyebut reaktif atau non-reaktif tidak dibenarkan tanpa garis kontrol; garis T1 saja pun tidak otomatis berarti HIV-1 reaktif karena validitas tes tidak terjamin.",
    "sources": [
     {
      "kind": "html",
@@ -7603,7 +7603,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Sesuai standar WHO dan Kemenkes RI, reagen pertama (A1) untuk skrining anti-HIV wajib memiliki sensitivitas minimal ≥99% untuk meminimalkan hasil negatif palsu.",
+   "explanation": "**Kenapa benar:** Reagen pertama untuk skrining harus sangat sensitif agar tidak melewatkan orang terinfeksi (menekan negatif palsu). Pedoman WHO dan Kemenkes menetapkan sensitivitas minimal 99 persen untuk reagen pertama.\n**Opsi lain:** angka 95 sampai 98 persen tidak memenuhi ambang minimal reagen skrining, sehingga risiko negatif palsunya terlalu besar.",
    "sources": [
     {
      "kind": "html",
@@ -7653,7 +7653,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Disfungsi sel B (hipogamaglobulinemia) menyebabkan kegagalan pembentukan antibodi sehingga memicu hasil negatif palsu, bukan positif palsu.",
+   "explanation": "**Kenapa benar:** Positif palsu berasal dari faktor yang membuat uji bereaksi tanpa antibodi HIV sejati: serum lipemik, hiperbilirubinemia, autoantibodi, dan reaksi silang dengan viral lysate. Disfungsi sel B menghambat pembentukan antibodi sehingga justru menimbulkan negatif palsu.\n**Opsi lain:** keempat faktor lainnya adalah penyebab klasik positif palsu sehingga bukan pengecualian.",
    "sources": [
     {
      "kind": "html",
@@ -7699,7 +7699,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Uji cepat (rapid test) HBsAg strip dan anti-HIV menggunakan prinsip imunokromatografi aliran lateral (lateral flow immunochromatography).",
+   "explanation": "**Kenapa benar:** HBsAg strip dan HIV rapid test bekerja dengan prinsip imunokromatografi aliran lateral: sampel bergerak di membran, ditangkap pada garis uji lalu divisualisasi oleh konjugat berlabel.\n**Opsi lain:** presipitasi, aglutinasi, turbidimetri, dan nefelometri adalah metode berbasis pembentukan kompleks atau kekeruhan, tidak memakai strip atau membran bergerak.",
    "sources": [
     {
      "kind": "html",
@@ -7749,7 +7749,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Hitung limfosit T CD4+ merupakan parameter utama untuk memantau status imunologis dan progresivitas imunodefisiensi pada pasien infeksi HIV.",
+   "explanation": "**Kenapa benar:** Limfosit T CD4 adalah sel sasaran HIV, sehingga jumlahnya mencerminkan derajat kerusakan imun dan menjadi dasar menentukan stadium dan kapan memulai profilaksis.\n**Opsi lain:** PCR-HIV (viral load) menilai replikasi virus, bukan status imun; rapid test dan western blot adalah uji diagnostik antibodi; PCR-DNA dipakai mendiagnosis bayi.",
    "sources": [
     {
      "kind": "html",
@@ -7799,7 +7799,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Pada bayi usia <18 bulan (seperti 12 bulan), antibodi IgG ibu masih dapat beredar di darah bayi sehingga diagnosis definitif HIV memerlukan pemeriksaan virologis DNA-PCR.",
+   "explanation": "**Kenapa benar:** Pada bayi di bawah 18 bulan, antibodi anti-HIV yang terdeteksi bisa berasal dari ibu lewat plasenta sehingga tidak membuktikan infeksi bayi. Diagnosis harus memakai pemeriksaan virologis, yaitu DNA-PCR.\n**Opsi lain:** antibodi HIV tidak dapat membedakan IgG ibu dari buatan bayi; antigen p120 dan p140 adalah komponen uji antibodi; pemeriksaan IgA bukan uji diagnostik HIV rutin.",
    "sources": [
     {
      "kind": "html",
@@ -7849,7 +7849,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Reaksi silang terhadap antigen dari viral lysate (serta autoantibodi, serum lipemik, atau hiperbilirubinemia) merupakan penyebab klasik hasil positif palsu uji anti-HIV.",
+   "explanation": "**Kenapa benar:** Reaksi silang dengan antigen viral lysate membuat uji mengikat komponen non-HIV seperti protein sel inang, sehingga memberi sinyal positif tanpa infeksi sejati.\n**Opsi lain:** disfungsi sel B menurunkan produksi antibodi dan menyebabkan negatif palsu; serum lipemik, hiperbilirubinemia, dan otoreaktif antibodi juga dapat memberi positif palsu pada beberapa uji, namun pada soal ini reaksi silang viral lysate yang dituju kunci.",
    "sources": [
     {
      "kind": "html",
@@ -7899,7 +7899,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Diagnosis rutin infeksi HIV pada anak usia >18 bulan dan orang dewasa ditegakkan menggunakan pemeriksaan serologi antibodi anti-HIV (strategi serial 3 tes).",
+   "explanation": "**Kenapa benar:** Pada anak di atas 18 bulan dan dewasa, antibodi ibu sudah bersih sehingga deteksi antibodi anti-HIV adalah dasar diagnosis, dilakukan dengan strategi serial tiga tes.\n**Opsi lain:** CD4 menilai status imun, bukan diagnosis; PCR-HIV dan PCR-DNA dipakai untuk bayi atau situasi khusus; western blot bukan pemeriksaan rutin lagi dan tidak dipakai sebagai uji pertama.",
    "sources": [
     {
      "kind": "html",
@@ -7949,7 +7949,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Pada bayi usia 3 bulan (<18 bulan), pemeriksaan antibodi tidak dapat membedakan infeksi aktif dari transfer IgG maternal sehingga digunakan pemeriksaan virologis DNA-PCR.",
+   "explanation": "**Kenapa benar:** Pada bayi 3 bulan, IgG ibu masih beredar sehingga uji antibodi tidak dapat membedakan infeksi bayi dari antibodi pinjaman. Karena itu dipakai DNA-PCR untuk mendeteksi virus langsung.\n**Opsi lain:** uji antibodi akan positif pada bayi yang tidak terinfeksi; antigen p120 dan p140 merupakan komponen uji antibodi; pemeriksaan IgA bukan uji standar diagnosis HIV bayi.",
    "sources": [
     {
      "kind": "html",
@@ -7999,7 +7999,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Pemeriksaan hitung jumlah sel T CD4+ digunakan untuk menilai derajat kerusakan sistem imun dan memantau status imunologis pasien HIV.",
+   "explanation": "**Kenapa benar:** HIV menyerang sel T CD4, sehingga hitung CD4 menggambarkan derajat imunosupresi dan dipakai untuk memantau status imun serta menentukan profilaksis infeksi oportunistik.\n**Opsi lain:** PCR-DNA dipakai mendiagnosis bayi; PCR-HIV RNA (viral load) menilai respons terapi; rapid test dan western blot adalah uji diagnostik antibodi, bukan pemantau status imun.",
    "sources": [
     {
      "kind": "html",
@@ -8053,7 +8053,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Pada window period Hepatitis B, HBsAg sudah menghilang namun anti-HBs belum terbentuk, sehingga satu-satunya penanda serologis yang positif adalah IgM anti-HBc.",
+   "explanation": "**Kenapa benar:** Pada window period hepatitis B, HBsAg sudah hilang tetapi anti-HBs belum muncul, sehingga satu-satunya penanda yang masih positif adalah IgM anti-HBc.\n**Opsi lain:** HBsAg sudah negatif; anti-HBs belum terbentuk; HBeAg dan anti-HBe tidak dapat diandalkan sebagai penanda diagnosis pada fase tersebut.",
    "sources": [
     {
      "kind": "html",
@@ -8103,7 +8103,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Rapid test strip untuk HBsAg dan anti-HIV bekerja dengan metode imunokromatografi (lateral flow assay).",
+   "explanation": "**Kenapa benar:** Uji cepat HBsAg dan HIV memakai imunokromatografi: sampel mengalir pada membran, ditangkap oleh antibodi atau antigen di garis uji, lalu terlihat oleh konjugat berwarna.\n**Opsi lain:** presipitasi dan aglutinasi memakai pembentukan gumpalan; turbidimetri dan nefelometri mengukur kekeruhan atau hamburan cahaya pada kompleks imun, dan tidak memakai strip.",
    "sources": [
     {
      "kind": "html",
@@ -8157,7 +8157,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Hepatitis B kronik dengan replikasi aktif ditandai oleh HBsAg (+) >6 bulan (1), anti-HBc total/IgG (+) (2), dan HBeAg (+) (3), sedangkan anti-HBs masih negatif.",
+   "explanation": "**Kenapa benar:** Hepatitis B kronik dengan replikasi aktif ditandai HBsAg positif lebih dari 6 bulan dan anti-HBc positif, serta HBeAg positif sebagai penanda replikasi dan infektivitas tinggi.\n**Opsi lain:** pernyataan keempat salah: anti-HBs biasanya negatif pada kronik aktif karena virus mempertahankan HBsAg; anti-HBs baru positif bila sembuh atau setelah vaksin.",
    "sources": [
     {
      "kind": "html",
@@ -8203,7 +8203,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Hepatitis (peradangan hati) umumnya disebabkan oleh infeksi virus, bakteri, alkohol, dan obat-obatan/toksin, bukan penyakit yang diturunkan secara langsung (meski ada penyakit metabolik hati herediter).",
+   "explanation": "**Kenapa benar:** Hepatitis adalah peradangan hati yang timbul dari paparan infeksi (virus, bakteri), zat toksik (alkohol), atau obat. Penyakit yang diturunkan bukan kategori penyebab hepatitis.\n**Opsi lain:** virus dan bakteri menyebabkan hepatitis infeksius; obat-obatan menyebabkan hepatitis imbas obat; alkohol menyebabkan hepatitis alkoholik, jadi semuanya merupakan penyebab yang lazim.\nCatatan: penyakit metabolik herediter (Wilson, hemokromatosis) bisa merusak hati, tetapi bukan 'hepatitis' dalam kategori buku.",
    "sources": [
     {
      "kind": "html",
@@ -8253,7 +8253,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Apabila garis kontrol (C) tidak tampak pada strip imunokromatografi, pengujian dinyatakan invalid dan harus diulang dengan kaset baru.",
+   "explanation": "**Kenapa benar:** Garis kontrol yang tidak muncul pada strip imunokromatografi menandakan tes tidak berjalan baik, sehingga hasil dinyatakan invalid dan diulang, walaupun garis uji tampak.\n**Opsi lain:** menyebut reaktif atau non-reaktif tidak dibenarkan tanpa kontrol yang valid.\nCatatan: pilihan jawaban menyebut HIV padahal soal tentang HBsAg; prinsip invalid-nya sama.",
    "sources": [
     {
      "kind": "html",
@@ -8303,7 +8303,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. HBsAg (Hepatitis B surface antigen) adalah penanda serologis utama yang menandakan adanya infeksi aktif virus Hepatitis B (akut maupun kronik).",
+   "explanation": "**Kenapa benar:** HBsAg adalah antigen permukaan virus hepatitis B yang hanya muncul saat virus ada di darah, sehingga positif berarti infeksi hepatitis B (akut atau kronik).\n**Opsi lain:** hepatitis A dan D punya penanda berbeda (anti-HAV IgM dan anti-HDV); sirosis dan NAFLD adalah diagnosis kerusakan hati yang tidak ditegakkan dengan HBsAg.",
    "sources": [
     {
      "kind": "html",
@@ -8357,7 +8357,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Penyebab utama hepatitis meliputi infeksi (virus/bakteri), alkohol, dan obat/jamu hepatotoksik; hepatitis bukanlah penyakit keturunan.",
+   "explanation": "**Kenapa benar:** Penyebab hepatitis meliputi virus dan bakteri (infeksi), alkohol, serta obat atau jamu hepatotoksik. Keturunan bukan penyebab hepatitis.\n**Opsi lain:** virus dan bakteri menimbulkan peradangan langsung; alkohol menimbulkan hepatitis alkoholik; obat dan jamu menimbulkan drug-induced liver injury.\nCatatan: penyakit herediter seperti Wilson atau hemokromatosis dapat merusak hati, tetapi bukan penyebab hepatitis dalam materi ini.",
    "sources": [
     {
      "kind": "html",
@@ -8407,7 +8407,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Hasil anti-HBs (+) tunggal dengan HBsAg (-), HBeAg (-), dan anti-HBc (-) menunjukkan kekebalan yang diperoleh pascavaksinasi Hepatitis B.",
+   "explanation": "**Kenapa benar:** Anti-HBs positif sendirian dengan HBsAg, HBeAg, dan anti-HBc semuanya negatif berarti kekebalan tanpa pernah terinfeksi alami, yaitu hasil vaksinasi, karena vaksin hanya mengandung HBsAg.\n**Opsi lain:** infeksi akut dan kronik memiliki HBsAg positif; hepatitis D tidak dinilai dengan pola ini; penyembuhan alami meninggalkan anti-HBc positif bersama anti-HBs.",
    "sources": [
     {
      "kind": "html",
@@ -8457,7 +8457,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. IgM anti-HBc merupakan satu-satunya penanda diagnostik yang terdeteksi positif selama fase window period infeksi Hepatitis B akut.",
+   "explanation": "**Kenapa benar:** Di fase window period, HBsAg sudah menghilang namun anti-HBs belum terbentuk, sehingga IgM anti-HBc adalah satu-satunya penanda yang mengonfirmasi infeksi akut.\n**Opsi lain:** HBsAg sudah negatif; anti-HBs belum muncul; HBeAg dan anti-HBe tidak menjadi penanda diagnostik pada fase ini.",
    "sources": [
     {
      "kind": "html",
@@ -8507,7 +8507,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Occult Hepatitis B Infection (OBI) didefinisikan sebagai terdeteksinya HBV-DNA di darah atau jaringan hati meskipun hasil pemeriksaan HBsAg negatif.",
+   "explanation": "**Kenapa benar:** Infeksi hepatitis B tersembunyi (occult) didefinisikan sebagai DNA virus terdeteksi di darah atau hati padahal HBsAg negatif, misalnya karena mutasi atau kadar sangat rendah.\n**Opsi lain:** infeksi akut dan kronik memiliki HBsAg positif; virus hepatitis A adalah agen lain; kata tidak terinfeksi bertentangan dengan terdeteksinya HBV.",
    "sources": [
     {
      "kind": "html",
@@ -8565,7 +8565,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Virus Hepatitis C ditularkan terutama melalui jalur parenteral (darah/jarum suntik) dan sebagian besar (sekitar 70–85%) berkembang menjadi infeksi kronik.",
+   "explanation": "**Kenapa benar:** Hepatitis C menular lewat darah (parenteral) dan sekitar 70 sampai 85 persen berlanjut menjadi infeksi kronik karena virus lolos dari respons imun.\n**Opsi lain:** hepatitis A dan E menular fekal-oral dan umumnya sembuh sempurna; hepatitis B tidak menular fekal-oral; hepatitis D memang parenteral tetapi pernyataan 'tidak sembuh sempurna' pada pilihan itu tidak setepat kunci.",
    "sources": [
     {
      "kind": "html",
@@ -8615,7 +8615,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Hepatitis B kronik secara definitif ditandai oleh menetapnya HBsAg positif dalam serum selama lebih dari 6 bulan (disertai anti-HBs negatif dan IgG anti-HBc positif).",
+   "explanation": "**Kenapa benar:** Hepatitis B kronik didefinisikan sebagai HBsAg yang menetap lebih dari 6 bulan, karena virus gagal dibersihkan oleh imun.\n**Opsi lain:** HBV tetap terdeteksi (DNA positif), sehingga tidak terdeteksi salah; IgM anti-HBc khas fase akut; IgG anti-HBc positif pada kronik, bukan negatif.\nCatatan: anti-HBs negatif juga benar pada kronik, jadi soal punya dua pernyataan benar; kunci memilih definisi utamanya.",
    "sources": [
     {
      "kind": "html",
@@ -8669,7 +8669,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Diagnosis hepatitis autoimun menggunakan ANA, ASMA (SMA), anti-LKM1, dan anti-SLA/LP; sedangkan anti-dsDNA adalah autoantibodi spesifik untuk SLE.",
+   "explanation": "**Kenapa benar:** Hepatitis autoimun dikenali lewat autoantibodi ANA, anti-otot polos (SMA), anti-LKM1, dan anti-SLA/LP yang menyerang antigen hepatosit atau otot polos.\n**Opsi lain:** anti-dsDNA adalah autoantibodi spesifik untuk lupus (SLE), bukan penanda hepatitis autoimun, sehingga pengecualiannya.",
    "sources": [
     {
      "kind": "html",
@@ -8723,7 +8723,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Titer antibodi Anti-HBs (≥10 mIU/mL) merupakan parameter serologis untuk menilai terbentuknya kekebalan protektif setelah vaksinasi Hepatitis B.",
+   "explanation": "**Kenapa benar:** Setelah vaksin hepatitis B, tubuh membentuk antibodi pelindung terhadap HBsAg, sehingga titer anti-HBs (10 mIU/mL atau lebih) menunjukkan kekebalan.\n**Opsi lain:** IgM anti-HBc menandai infeksi akut; HBsAg dan HBeAg menandai infeksi aktif; total anti-HBc menandai paparan alami dan tidak muncul akibat vaksin.",
    "sources": [
     {
      "kind": "html",
@@ -8773,7 +8773,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Hepatitis C menular secara parenteral dan berisiko tinggi menjadi kronik, sedangkan Hepatitis A dan E menular fekal-oral dan umumnya sembuh sempurna tanpa menjadi kronik.",
+   "explanation": "**Kenapa benar:** Hepatitis C ditularkan lewat darah dan sebagian besar menjadi kronik; ini merupakan pernyataan yang paling jelas benar menurut kunci.\n**Opsi lain:** hepatitis A dan E fekal-oral dan sembuh sempurna; hepatitis B tidak ditularkan fekal-oral.\nCatatan: pilihan tentang hepatitis D (parenteral, sebagian kronik) secara klinis juga benar, jadi soal ini meragukan.",
    "sources": [
     {
      "kind": "html",
@@ -8819,7 +8819,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. HDL mentransfer apoprotein Apo C-II (kofaktor lipoprotein lipase) dan Apo E (ligan reseptor hati) ke kilomikron nascent agar dapat dimetabolisme (1 dan 3 benar).",
+   "explanation": "**Kenapa benar:** Kilomikron baru (nascent) hanya membawa Apo B-48, lalu menerima Apo C-II dan Apo E dari HDL: Apo C-II mengaktifkan lipoprotein lipase, Apo E menjadi ligan reseptor hati untuk remnant.\n**Opsi lain:** Apo C-I bukan yang pokok diberikan di sini; Apo B adalah protein bawaan kilomikron sendiri, bukan pemberian HDL, jadi pernyataan tentang Apo B salah.",
    "sources": [
     {
      "kind": "html",
@@ -8865,7 +8865,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Apo B terdapat pada kilomikron (Apo B-48), VLDL, IDL, dan LDL (Apo B-100), tidak terdapat pada HDL (opsi paling tepat dari pilihan baku: 2 dan 4 benar untuk Apo B-100).",
+   "explanation": "**Kenapa benar:** Apo B-100 dibentuk di hati dan menjadi protein struktural VLDL, IDL, dan LDL, lalu menjadi ligan reseptor LDL. HDL memakai Apo A-I sebagai protein utama, bukan Apo B.\n**Opsi lain:** HDL salah karena tidak memiliki Apo B; kilomikron memiliki Apo B-48, sehingga pernyataan pertama secara teknis juga benar.\nCatatan: kunci memakai Apo B-100 saja, sehingga soal ini ambigu.",
    "sources": [
     {
      "kind": "html",
@@ -8911,7 +8911,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Oval fat bodies (sel epitel tubulus ginjal yang terisi tetesan lemak) merupakan temuan sedimen urin khas pada lipiduria akibat sindroma nefrotik.",
+   "explanation": "**Kenapa benar:** Pada sindrom nefrotik, proteinuria berat dan hiperlipidemia membuat sel epitel tubulus menyerap lipid dari filtrat sehingga terisi tetesan lemak, lalu terkelupas ke urin sebagai oval fat bodies.\n**Opsi lain:** diabetes melitus dan cedera berat tidak memiliki lipiduria khas ini; karena hanya satu penyebab yang benar, pilihan 'benar semua' dan 'bukan salah satu di atas' juga salah.",
    "sources": [
     {
      "kind": "html",
@@ -8961,7 +8961,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Sindroma nefrotik secara klasik terutama menimbulkan hiperkolesterolemia berat (peningkatan LDL), sedangkan DM, obesitas, alkoholisme, dan GGK merupakan penyebab utama hipertrigliseridemia sekunder.",
+   "explanation": "**Kenapa benar:** Menurut kunci buku, sindrom nefrotik dikaitkan terutama dengan hiperkolesterolemia (peningkatan LDL), sementara diabetes, obesitas, alkoholisme, dan gagal ginjal kronik meningkatkan trigliserida lewat resistensi insulin atau gangguan bersihan lipoprotein.\n**Opsi lain:** diabetes, obesitas, alkohol, dan gagal ginjal kronik adalah penyebab sekunder hipertrigliseridemia yang lazim.\nCatatan: pada sindrom nefrotik berat, trigliserida sebenarnya juga bisa naik; kunci mengikuti penekanan buku.",
    "sources": [
     {
      "kind": "html",
@@ -9011,7 +9011,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Gemfibrozil (golongan fibrat) adalah obat penurun trigliserida yang meningkatkan ekskresi kolesterol ke empedu sehingga memiliki efek samping khas berupa batu empedu (kolelitiasis/kolesistitis).",
+   "explanation": "**Kenapa benar:** Fibrat seperti gemfibrozil menurunkan trigliserida tetapi meningkatkan saturasi kolesterol dalam empedu, sehingga memicu batu empedu dan kolesistitis, sesuai nyeri perut kanan atas, mual, dan muntah sebulan setelah terapi.\n**Opsi lain:** statin menimbulkan miopati dan peningkatan enzim hati; resin pengikat asam empedu (colestipol, cholestyramine) menimbulkan konstipasi dan malah menaikkan trigliserida; niacin menimbulkan flushing dan gangguan toleransi glukosa.",
    "sources": [
     {
      "kind": "html",
@@ -9057,7 +9057,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Kolesterol 900 mg/dL pada anak usia 4 tahun menandakan hiperkolesterolemia familial homozigot (autosomal dominan, AA); bila menikah dengan individu normal (aa), 100% (1 banding 1) anaknya akan mewarisi alel mutan (Aa).",
+   "explanation": "**Kenapa benar:** Kolesterol 900 mg/dL di usia 4 tahun menandakan hiperkolesterolemia familial homozigot, yang menurun autosomal dominan. Anak homozigot yang menikah dengan orang normal menurunkan satu alel mutan ke semua anaknya, sehingga semua anak heterozigot dan hiperkolesterolemia.\n**Opsi lain:** rasio 1:2, 1:4, dan 1:5 mengandaikan orang tua heterozigot atau pewarisan resesif; probabilitasnya dapat ditentukan dari pola pewarisan.",
    "sources": [
     {
      "kind": "html",
@@ -9103,7 +9103,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Hiperkolesterolemia familial (xantoma tendon Achilles dan kolesterol sangat tinggi) disebabkan oleh defek atau berkurangnya jumlah reseptor LDL fungsional di hati.",
+   "explanation": "**Kenapa benar:** Xantoma tendon Achilles dan kolesterol sangat tinggi pada usia muda dengan riwayat keluarga adalah ciri hiperkolesterolemia familial: reseptor LDL di hati rusak atau berkurang sehingga LDL tidak diambil dan menumpuk di plasma.\n**Opsi lain:** reseptor LDL teroksidasi di jaringan perifer, reseptor sd-LDL di jaringan adiposa, dan scavenger receptor makrofag bukan lokasi defek primernya; tipe II adalah nama penyakit, bukan yang rusak.",
    "sources": [
     {
      "kind": "html",
@@ -9149,7 +9149,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Sesuai kriteria NCEP ATP III / PERKENI, kadar kolesterol LDL >130 mg/dL termasuk kategori dislipidemia (di atas batas optimal/mendekati tinggi), sedangkan HDL >45 mg/dL dan TG >100 mg/dL masih normal.",
+   "explanation": "**Kenapa benar:** Dislipidemia berarti kadar lipid darah di luar batas aman. LDL di atas 130 mg/dL melewati batas optimal menurut kriteria NCEP ATP III dan PERKENI, sehingga termasuk kategori tidak normal.\n**Opsi lain:** kolesterol total di bawah 250 mg/dL, HDL di atas 45 mg/dL, dan trigliserida di atas 100 mg/dL masih dapat diterima atau bahkan baik; total lipid bukan parameter dislipidemia baku.",
    "sources": [
     {
      "kind": "html",
@@ -9199,7 +9199,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Mutasi reseptor LDL menurunkan ambilan kolesterol LDL oleh sel hati sehingga kadar LDL plasma meningkat tajam dan memicu aterosklerosis serta infark miokard dini.",
+   "explanation": "**Kenapa benar:** Riwayat serangan jantung dini pada keluarga dengan LDL tinggi mengarah pada hiperkolesterolemia familial: reseptor LDL mutan gagal mengambil LDL, sehingga LDL menumpuk di plasma dan mempercepat aterosklerosis.\n**Opsi lain:** yang bermutasi adalah reseptor LDL, bukan HDL, protein lain, atau partikel LDL itu sendiri; kolesterol intrasel yang meningkat justru menurunkan jumlah reseptor LDL lewat umpan balik, bukan meningkatkannya.",
    "sources": [
     {
      "kind": "html",
@@ -9245,7 +9245,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Aterosklerosis dipahami sebagai proses respons terhadap jejas endotel dan teori radang kronis (chronic inflammation) pada dinding tunika intima arteri.",
+   "explanation": "**Kenapa benar:** Aterosklerosis dipahami sebagai respons radang kronis terhadap jejas endotel: LDL teroksidasi menarik monosit yang berubah menjadi sel busa dan memicu plak.\n**Opsi lain:** degenerasi, kelarutan lemak, keseimbangan energi, dan diferensiasi sel punca alamiah bukan teori patogenesis aterosklerosis yang dikenal.",
    "sources": [
     {
      "kind": "html",
@@ -9295,7 +9295,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. HDL melindungi pembuluh darah dari aterosklerosis melalui transpor kolesterol balik serta efek antioksidan, antiinflamasi, antitrombotik, dan provazodilatasi (semua benar).",
+   "explanation": "**Kenapa benar:** HDL melindungi lewat transpor kolesterol balik dan efek pelindung endotel: antioksidan (menghambat oksidasi LDL), antiinflamasi, antitrombotik, dan provasodilatasi (menaikkan nitric oxide).\n**Opsi lain:** setiap mekanisme yang disebut pada pilihan lain memang benar, sehingga tidak ada yang dapat berdiri sendiri; jawaban yang tepat menyatukan semuanya.",
    "sources": [
     {
      "kind": "html",
@@ -9345,7 +9345,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Penilaian risiko kardiovaskuler komprehensif mencakup biomarker terkait lipid (LDL/ApoB), inflamasi (hs-CRP), stres oksidatif, dan fungsi vaskuler (semua benar).",
+   "explanation": "**Kenapa benar:** Risiko kardiovaskuler dinilai dari beberapa jalur patogenesis sekaligus: lipid (LDL, Apo B), inflamasi (hs-CRP), stres oksidatif (LDL teroksidasi), dan fungsi vaskuler (disfungsi endotel).\n**Opsi lain:** setiap jenis marker yang disebut benar sebagai biomarker risiko, jadi tidak ada satu pun yang menjadi satu-satunya jawaban.",
    "sources": [
     {
      "kind": "html",
@@ -9395,7 +9395,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Modifikasi oksidatif LDL (LDL-teroksidasi) dan interaksi reseptor LDL/scavenger makrofag membentuk sel busa merupakan salah satu teori sentral patogenesis aterosklerosis.",
+   "explanation": "**Kenapa benar:** Menurut teori ini, LDL dioksidasi di dinding arteri lalu diambil makrofag lewat scavenger receptor hingga menjadi sel busa dan plak. Reseptor LDL yang rusak menaikkan LDL plasma dan memperbesar bahan oksidasi.\n**Opsi lain:** degenerasi apoptotik, diferensiasi sel punca, kelarutan lemak, dan keseimbangan energi bukan teori aterosklerosis yang dikenal.",
    "sources": [
     {
      "kind": "html",
@@ -9441,7 +9441,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. Bagian inti lipoprotein paling hidrofobik berisi trigliserida dan kolesterol ester, sedangkan lapisan luar yang semakin hidrofilik tersusun atas kolesterol bebas, fosfolipid, dan apoprotein.",
+   "explanation": "**Kenapa benar:** Urutan dari yang paling hidrofobik adalah trigliserida (inti), kolesterol, kolesterol ester, lalu fosfolipid (amfipatik) dan apoprotein di permukaan yang paling hidrofilik.\n**Opsi lain:** pilihan lain meletakkan fosfolipid atau apoprotein terlalu awal, atau memulai dari komponen hidrofilik; urutan itu terbalik terhadap struktur partikel.\nCatatan: kolesterol ester sebenarnya lebih hidrofobik daripada kolesterol bebas; soal ini meragukan.",
    "sources": [
     {
      "kind": "html",
@@ -9487,7 +9487,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lipoprotein membawa lipid dalam darah menggunakan partikel dengan komposisi serta apoprotein yang berbeda. VLDL (Very Low-Density Lipoprotein) disintesis di hati untuk mengangkut trigliserida endogen ke jaringan perifer, sedangkan kilomikron mengangkut trigliserida eksogen dari makanan.",
+   "explanation": "**Kenapa benar:** VLDL dibentuk di hati dari trigliserida yang disintesis dari karbohidrat dan asam lemak, lalu mengantarnya ke jaringan perifer sebagai trigliserida endogen.\n**Opsi lain:** kilomikron membawa trigliserida asal makanan (eksogen) dari usus; LDL membawa terutama kolesterol; IDL adalah sisa VLDL; HDL membawa kolesterol balik ke hati.",
    "sources": [
     {
      "kind": "html",
@@ -9537,7 +9537,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Hipersensitivitas adalah respons imun yang menimbulkan kerusakan jaringan; mekanismenya menentukan jenis reaksi dan pemeriksaan yang sesuai. Glomerulonefritis akut (seperti pascastreptokokus atau nefritis lupus) umumnya disebabkan deposisi kompleks imun antigen-antibodi di glomerulus yang merupakan hipersensitivitas tipe III.",
+   "explanation": "**Kenapa benar:** Glomerulonefritis imun terjadi saat kompleks antigen-antibodi terperangkap di glomerulus, mengaktifkan komplemen dan menarik neutrofil sehingga merusak membran, yaitu hipersensitivitas tipe III.\n**Opsi lain:** tipe I diperantarai IgE (alergi); tipe II diperantarai antibodi yang menyerang sel atau jaringan secara langsung; penolakan cangkok dan defisiensi imun adalah mekanisme berbeda.",
    "sources": [
     {
      "kind": "html",
@@ -9587,7 +9587,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hipersensitivitas adalah respons imun yang menimbulkan kerusakan jaringan; mekanismenya menentukan jenis reaksi dan pemeriksaan yang sesuai. Pada hipersensitivitas tipe lambat (tipe IV), limfosit T helper 1 (Th1) berperan dominan mensekresikan IFN-gamma untuk mengaktifkan makrofag di lokasi radang.",
+   "explanation": "**Kenapa benar:** Pada hipersensitivitas tipe IV, Th1 yang tersensitisasi melepas IFN-gamma sehingga mengaktifkan makrofag dan menimbulkan radang tertunda 24 sampai 72 jam.\n**Opsi lain:** Th2 mendukung respons IgE dan alergi (tipe I); sel T supresor tidak berperan dominan; T sitotoksik berperan pada sebagian reaksi tipe IV, tetapi yang dominan menurut buku adalah Th1.",
    "sources": [
     {
      "kind": "html",
@@ -9637,7 +9637,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Hipersensitivitas adalah respons imun yang menimbulkan kerusakan jaringan; mekanismenya menentukan jenis reaksi dan pemeriksaan yang sesuai. Hipersensitivitas tipe II (sitotoksik yang diperantarai antibodi) didominasi oleh antibodi IgG dan IgM yang berikatan dengan antigen permukaan sel atau matriks ekstraseluler.",
+   "explanation": "**Kenapa benar:** Hipersensitivitas tipe II terjadi saat antibodi IgG dan IgM berikatan dengan antigen pada permukaan sel atau matriks, lalu mengaktifkan komplemen atau opsonisasi sehingga sel target lisis.\n**Opsi lain:** IgE berperan pada tipe I; IgA bekerja di mukosa; IgD bukan efektor hipersensitivitas; Interleukin-2 adalah sitokin sel T, bukan molekul dominan tipe II.",
    "sources": [
     {
      "kind": "html",
@@ -9687,7 +9687,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Hipersensitivitas adalah respons imun yang menimbulkan kerusakan jaringan; mekanismenya menentukan jenis reaksi dan pemeriksaan yang sesuai. Reaksi hipersensitivitas tipe IV (delayed-type hypersensitivity) merupakan reaksi imun seluler yang diperantarai terutama oleh limfosit T tersensitisasi (tanpa antibodi).",
+   "explanation": "**Kenapa benar:** Hipersensitivitas tipe IV adalah reaksi imun seluler tertunda yang diperantarai limfosit T tersensitisasi (tanpa antibodi), sehingga limfosit T berperan dominan.\n**Opsi lain:** limfosit B menghasilkan antibodi sehingga relevan pada tipe I sampai III; basofil dan mastosit pada tipe I; neutrofil pada tipe III; makrofag hanya efektor yang diaktifkan oleh sel T.",
    "sources": [
     {
      "kind": "html",
@@ -9737,7 +9737,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hipersensitivitas adalah respons imun yang menimbulkan kerusakan jaringan; mekanismenya menentukan jenis reaksi dan pemeriksaan yang sesuai. Ikatan antibodi IgG atau IgM langsung terhadap antigen di permukaan sel atau matriks ekstraseluler merupakan mekanisme khas hipersensitivitas tipe II.",
+   "explanation": "**Kenapa benar:** Mekanisme ini khas hipersensitivitas tipe II: antibodi IgG atau IgM menempel pada antigen di permukaan sel atau matriks ekstraseluler, lalu mengaktifkan komplemen atau fagositosis.\n**Opsi lain:** tipe I memakai IgE dan sel mast; tipe III memakai kompleks imun terlarut, bukan antigen yang terikat sel; tipe IV diperantarai sel T tanpa antibodi.",
    "sources": [
     {
      "kind": "html",
@@ -9787,7 +9787,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Hipersensitivitas adalah respons imun yang menimbulkan kerusakan jaringan; mekanismenya menentukan jenis reaksi dan pemeriksaan yang sesuai. Dermatitis kontak alergi merupakan contoh klasik hipersensitivitas tipe IV (diperantarai sel T), sedangkan SLE tipe III, HDFN tipe II, dan anafilaksis/alergi makanan tipe I.",
+   "explanation": "**Kenapa benar:** Dermatitis kontak adalah reaksi tipe IV: sel T tersensitisasi oleh hapten pada kulit dan memicu radang tertunda tanpa antibodi.\n**Opsi lain:** lupus (SLE) adalah tipe III karena kompleks imun; penyakit hemolitik janin dan bayi baru lahir adalah tipe II (antibodi anti-eritrosit); alergi makanan dan anafilaksis adalah tipe I (IgE).",
    "sources": [
     {
      "kind": "html",
@@ -9833,7 +9833,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Bilirubin terkonjugasi (direk) bersifat larut air dan meningkat pada kolestasis, sindrom Rotor, dan sindrom Dubin-Johnson, sedangkan anemia hemolitik dan Crigler-Najjar meningkatkan bilirubin indirek.",
+   "explanation": "**Kenapa benar:** Bilirubin terkonjugasi (direk) larut dalam air, sehingga meningkat bila eksresinya ke empedu terhambat: pada kolestasis, sindrom Rotor, dan sindrom Dubin-Johnson.\n**Opsi lain:** Crigler-Najjar dan Gilbert menaikkan bilirubin tidak terkonjugasi; hemolisis dan ikterus bayi menaikkan indirek; pernyataan tidak larut dalam air dan tidak disekresi ginjal justru sifat bilirubin indirek.",
    "sources": [
     {
      "kind": "html",
@@ -9871,7 +9871,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Anti-HBs (+) dengan penanda infeksi aktif negatif menandakan kekebalan (pascavaksinasi atau masa penyembuhan/sembuh dari infeksi Hepatitis B sebelumnya).",
+   "explanation": "**Kenapa benar:** Anti-HBs positif dengan semua penanda infeksi lain negatif berarti tubuh sudah membentuk antibodi pelindung: karena anti-HBc tidak disebut positif, kemungkinan terpapar sembuh atau divaksin, yaitu masa penyembuhan.\n**Opsi lain:** pada hepatitis kronik, HBsAg tetap positif; pascaterapi tidak memiliki pola serologis khas yang berdiri sendiri.",
    "sources": [
     {
      "kind": "html",
@@ -9913,7 +9913,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Keluhan kronis 3 bulan dengan rasio AST > ALT, bilirubin direk dominan, serta albumin turun dan globulin naik (rasio A/G terbalik) khas menunjukkan penyakit hati kronis seperti sirosis hati dengan malignansi.",
+   "explanation": "**Kenapa benar:** Keluhan 3 bulan, AST lebih tinggi daripada ALT, bilirubin direk dominan, dan albumin turun dengan globulin naik menunjukkan penyakit hati kronis dengan penurunan fungsi sintesis, yaitu sirosis, dengan kecurigaan malignansi.\n**Opsi lain:** hepatitis akut tidak berlangsung 3 bulan dan ALT cenderung lebih tinggi; pankreatitis dan batu ginjal tidak mengubah albumin dan globulin serta tidak menaikkan bilirubin direk.",
    "sources": [
     {
      "kind": "html",
@@ -9959,7 +9959,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Fungsi sintesis hepatosit dinilai melalui kadar albumin, enzim kolinesterase/ChE (1), dan waktu protrombin/PPT (3), sedangkan SGOT menilai integritas sel dan gamma globulin diproduksi di RES.",
+   "explanation": "**Kenapa benar:** Fungsi sintesis hepatosit dinilai dari protein yang dibuat hati: kolinesterase (ChE) dan faktor koagulasi yang tercermin pada PPT.\n**Opsi lain:** SGOT mencerminkan integritas sel, bukan sintesis; gamma globulin dibuat oleh sel plasma di sistem retikuloendotelial dan naik pada kerusakan kronis, serta bukan penanda kolestasis.",
    "sources": [
     {
      "kind": "html",
@@ -10005,7 +10005,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Sindrom Rotor (serta Dubin-Johnson) merupakan gangguan ekskresi bilirubin herediter yang menyebabkan peningkatan bilirubin terkonjugasi (direk).",
+   "explanation": "**Kenapa benar:** Sindrom Rotor mengganggu ekskresi bilirubin terkonjugasi dari hepatosit ke empedu, sehingga bilirubin direk menumpuk di darah.\n**Opsi lain:** anemia hemolitik, sindrom Gilbert, Crigler-Najjar, dan defisiensi glukuronil transferase menyebabkan peningkatan bilirubin tidak terkonjugasi karena masalahnya di produksi atau konjugasi.",
    "sources": [
     {
      "kind": "html",
@@ -10055,7 +10055,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Ikterus pada bayi cukup bulan sehat yang mendapat ASI cukup dan masih menetap pada hari ke-10 mengarah pada breast milk jaundice (berbeda dari breastfeeding jaundice yang akibat kurangnya asupan ASI).",
+   "explanation": "**Kenapa benar:** Bayi cukup bulan yang minum ASI cukup, tampak kuning sejak hari ke-2, dan masih kuning pada hari ke-10 menunjukkan breast milk jaundice: komponen ASI menghambat konjugasi bilirubin.\n**Opsi lain:** breastfeeding jaundice terjadi pada minggu pertama akibat asupan ASI kurang; Gilbert dan Dubin-Johnson jarang tampak sebagai ikterus neonatus persisten; kolestasis bayi menaikkan bilirubin direk.",
    "sources": [
     {
      "kind": "html",
@@ -10101,7 +10101,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Enzim transaminase SGOT (AST) dan SGPT (ALT) dilepaskan saat membran hepatosit rusak sehingga digunakan untuk menilai integritas seluler hati.",
+   "explanation": "**Kenapa benar:** SGOT (AST) dan SGPT (ALT) berada di dalam sel hati dan keluar ke darah bila membran hepatosit rusak, sehingga kadarnya menggambarkan integritas seluler.\n**Opsi lain:** ALP menilai kolestasis; albumin dan PPT menilai fungsi sintesis; bilirubin menilai ambilan, konjugasi, dan ekskresi.",
    "sources": [
     {
      "kind": "html",
@@ -10151,7 +10151,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. PPT (Plasma Prothrombin Time) menilai sintesis faktor koagulasi di hati (catatan: Cholinesterase/opsi E juga merupakan penanda fungsi sintesis hati selain albumin dan PPT).",
+   "explanation": "**Kenapa benar:** PPT mencerminkan sintesis faktor koagulasi oleh hati, dan umur faktor yang pendek membuatnya cepat memanjang bila hati gagal.\n**Opsi lain:** SGPT dan SGOT menilai integritas sel, GGT menilai kolestasis.\nCatatan: kolinesterase juga merupakan penanda sintesis hati, sehingga soal ini meragukan.",
    "sources": [
     {
      "kind": "html",
@@ -10197,7 +10197,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Sindroma Crigler-Najjar (4) dan Sindroma Gilbert (1) menyebabkan peningkatan bilirubin unconjugated (indirek), sedangkan sindroma Rotor (2) dan Dubin-Johnson (3) meningkatkan bilirubin conjugated.",
+   "explanation": "**Kenapa benar:** Crigler-Najjar adalah kelainan kongenital enzim glukuronil transferase yang menaikkan bilirubin tidak terkonjugasi. Sindrom Gilbert juga menaikkan indirek.\nCatatan: Gilbert adalah kelainan herediter yang sama sifatnya sehingga pernyataan pertama juga benar; kunci mengira hanya Crigler-Najjar.\n**Opsi lain:** Rotor dan Dubin-Johnson menaikkan bilirubin terkonjugasi (gangguan ekskresi).",
    "sources": [
     {
      "kind": "html",
@@ -10243,7 +10243,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Keterbatasan utama tes fungsi hati adalah kapasitas cadangan fungsional hati yang sangat besar sehingga kerusakan ringan-sedang sering belum mengubah hasil tes, dan sensitivitas tiap parameter tidak sama.",
+   "explanation": "**Kenapa benar:** Hati memiliki cadangan fungsional sangat besar, sehingga kerusakan ringan sampai sedang sering belum mengubah hasil tes dan hasil normal tidak menyingkirkan penyakit hati.\n**Opsi lain:** hubungan dengan derajat kerusakan tidak linier; fungsi metabolik hati beragam; tidak ada satu tes yang dapat mendeteksi semua penyakit hati; sensitivitas tiap tes tidak sama (pernyataan terakhir ini benar sebagai fakta, tetapi bukan keterbatasan utama yang dimaksud).",
    "sources": [
     {
      "kind": "html",
@@ -10293,7 +10293,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Bilirubin terkonjugasi bersifat hidrofilik (larut air, dapat diekskresi ginjal) dan meningkat pada kolestasis, sindroma Dubin-Johnson, serta sindroma Rotor.",
+   "explanation": "**Kenapa benar:** Bilirubin terkonjugasi larut air sehingga naik bila alirannya ke empedu terhambat atau ekskresinya terganggu: kolestasis, sindrom Dubin-Johnson, dan sindrom Rotor.\n**Opsi lain:** ASI, Gilbert, hemolisis, dan Crigler-Najjar menaikkan bilirubin tidak terkonjugasi; sifat hidrofobik dan tidak dapat diekskresi lewat ginjal milik bilirubin indirek.",
    "sources": [
     {
      "kind": "html",
@@ -10343,7 +10343,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Pada sirosis hepatis, penurunan fungsi hepatosit menurunkan sintesis albumin sementara stimulasi antigenik kronis meningkatkan sintesis gamma globulin di sistem retikuloendotelial (RES).",
+   "explanation": "**Kenapa benar:** Pada sirosis, sel hati yang rusak menurunkan sintesis albumin, sementara stimulasi antigen kronis dari usus (akibat shunt portal) meningkatkan sintesis gamma globulin oleh sel plasma di sistem retikuloendotelial.\n**Opsi lain:** albumin tidak mungkin naik pada sirosis; gamma globulin dibuat di RES, bukan hepatosit; alfa dan beta globulin dibuat hepatosit dan menurun.",
    "sources": [
     {
      "kind": "html",
@@ -10393,7 +10393,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Tiga pemeriksaan laboratorium utama yang mencerminkan kapasitas sintesis hepatosit adalah albumin serum, enzim cholinesterase (ChE), dan Plasma Prothrombin Time (PPT).",
+   "explanation": "**Kenapa benar:** Fungsi sintesis hepatosit dinilai dari protein yang dibuat hati: albumin, kolinesterase, dan faktor koagulasi yang tercermin pada PPT.\n**Opsi lain:** transaminase menilai integritas sel, bukan sintesis; gamma globulin dibuat sel plasma di RES, bukan hepatosit; ALP menilai kolestasis.",
    "sources": [
     {
      "kind": "html",
@@ -10443,7 +10443,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Perdarahan saluran cerna (misalnya pecahnya varises esofagus) meningkatkan beban protein darah di usus yang diuraikan bakteri menjadi amonia sehingga memicu hiperamonemia dan ensefalopati hepatik.",
+   "explanation": "**Kenapa benar:** Perdarahan varises esofagus mengirim banyak darah (protein) ke usus. Bakteri menguraikannya menjadi amonia, dan hati sirosis tidak mampu mengubahnya menjadi urea, sehingga amonia darah naik dan memicu ensefalopati hepatik.\n**Opsi lain:** infeksi saluran kemih dan diare berat tidak menambah protein di usus; kelaparan mengurangi bahan amonia; penyakit ginjal kronis menaikkan ureum, bukan amonia secara khas.",
    "sources": [
     {
      "kind": "html",
@@ -10493,7 +10493,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Pernyataan tersebut salah karena bilirubin tidak terkonjugasi (indirek) bersifat larut dalam lemak (lipofilik/hidrofobik) dan tidak larut dalam air sehingga tidak dapat diekskresikan langsung lewat urin.",
+   "explanation": "**Kenapa benar:** Pernyataan ini salah karena bilirubin tidak terkonjugasi bersifat lipofilik: larut dalam lemak dan tidak larut dalam air, sehingga harus dikonjugasi dulu agar dapat diekskresi.\n**Opsi lain:** semua pernyataan lain benar: bilirubin berasal dari heme, mencerminkan ambilan, konjugasi, dan ekskresi; dikonjugasi oleh UDP-glukuronil transferase; diubah menjadi urobilinogen dan sterkobilinogen di usus.",
    "sources": [
     {
      "kind": "html",
@@ -10547,7 +10547,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Kadar enzim cholinesterase (pseudokolinesterase) menurun pada penyakit hati kronis/sirosis, malnutrisi berat, serta keracunan insektisida organofosfat/karbamat (a, b, dan c benar).",
+   "explanation": "**Kenapa benar:** Kolinesterase dibuat hati, sehingga kadarnya turun pada penyakit hati kronis (sirosis), malnutrisi (bahan sintesis kurang), dan keracunan insektisida organofosfat atau karbamat yang menghambat enzim.\n**Opsi lain:** setiap penyebab yang disebut benar; menyebut semua salah menyalahi fakta, dan pilihan yang hanya memuat satu penyebab tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -10593,7 +10593,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Pada kerusakan hepatosit ringan (permeabilitas membran meningkat), terutama ALT/SGPT sitoplasma yang meningkat lebih dominan dibanding AST, sedangkan AST mitokondria meningkat pada kerusakan berat.",
+   "explanation": "**Kenapa benar:** Pernyataan ini salah: pada kerusakan ringan, ALT yang berada di sitoplasma bocor lebih dulu dan lebih dominan, sedangkan AST mitokondria baru meningkat bermakna pada kerusakan berat.\n**Opsi lain:** pernyataan lain benar: AST di sitoplasma dan mitokondria, ALT hanya sitoplasma, kadar AST sekitar dua kali ALT dalam hepatosit, dan keduanya mencerminkan integritas sel.",
    "sources": [
     {
      "kind": "html",
@@ -10647,7 +10647,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Pada pasien curiga demam tifoid (demam tinggi, bradikardia relatif, hepatosplenomegali, rose spot), pemeriksaan laboratorium skrining pertama yang paling disarankan di IGD adalah Darah Lengkap.",
+   "explanation": "**Kenapa benar:** Demam tinggi dengan nadi relatif lambat, hepatosplenomegali, dan rose spot mengarah ke demam tifoid. Darah lengkap adalah pemeriksaan awal untuk melihat leukopenia, anemia, dan trombositopenia.\n**Opsi lain:** urin dan tinja lengkap kurang bernilai di fase awal; hematokrit hanya satu komponen darah lengkap; dahak untuk infeksi paru.\nCatatan: kultur darah atau Widal tidak ditawarkan pada soal ini.",
    "sources": [
     {
      "kind": "html",
@@ -10689,7 +10689,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Troponin jantung (cTnI atau cTnT) merupakan biomarker paling sensitif dan spesifik untuk mendeteksi nekrosis atau kerusakan sel otot jantung (miokardium).",
+   "explanation": "**Kenapa benar:** Troponin jantung (cTnI atau cTnT) adalah protein regulator kontraksi yang hanya ada di miokardium, sehingga naik tinggi dan spesifik saat sel otot jantung nekrosis.\n**Opsi lain:** CK total terdapat juga di otot rangka; AST dan ALT terutama berasal dari hati dan kurang spesifik untuk jantung.",
    "sources": [
     {
      "kind": "html",
@@ -10714,7 +10714,7 @@
    "stem": "Urin spt teh, ALT meningkat 4 kali, Sgot sgpt sedikit meningkat, kolesterol meningkat, bilirubin total 20, bilirubin terkonjugasi 16. Maka: (PILGAN nya lupa)",
    "options": [],
    "answer": null,
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Ikterus obstruktif (kolestasis ekstrahepatik/pascahepatik): ditandai urin seperti teh (bilirubinuria), dominasi bilirubin terkonjugasi (16 dari 20 mg/dL), peningkatan kolesterol, dan peningkatan enzim kolestasis (ALP/GGT) jauh lebih tinggi dibanding transaminase.",
+   "explanation": "**Kenapa benar:** Urin berwarna teh karena bilirubin direk larut dalam air dan masuk urin. Bilirubin direk dominan (16 dari 20), kolesterol naik, dan enzim kolestasis (ALP, GGT) lebih tinggi daripada transaminase: ikterus obstruktif (kolestasis).\n**Opsi lain:** hemolisis menaikkan bilirubin indirek tanpa bilirubinuria; hepatitis akut menaikkan transaminase sangat tinggi.\nCatatan: pilihan jawaban tidak tercantum pada soal ini.",
    "sources": [
     {
      "kind": "html",
@@ -10760,7 +10760,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Lipase serum merupakan penanda laboratorium yang lebih spesifik dan bertahan meningkat lebih lama dibanding amilase untuk menegakkan diagnosis pankreatitis akut.",
+   "explanation": "**Kenapa benar:** Lipase bertahan tinggi lebih lama dan lebih spesifik untuk pankreas karena dilepas langsung oleh sel asinar yang rusak.\n**Opsi lain:** amilase bisa naik dari kelenjar liur dan usus sehingga kurang spesifik dan cepat turun; CKMB adalah penanda jantung; tripsin bukan uji rutin; PCT menandai infeksi bakteri.",
    "sources": [
     {
      "kind": "html",
@@ -10810,7 +10810,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Isoenzim CK-MB (Creatine Kinase-MB) merupakan fraksi kreatin kinase yang paling spesifik terdapat pada jaringan otot jantung, sedangkan CK-MM di otot rangka dan CK-BB di otak.",
+   "explanation": "**Kenapa benar:** CK-MB adalah isoenzim CK yang banyak terdapat di otot jantung, sehingga kenaikannya mencerminkan jejas miokard.\n**Opsi lain:** CK-MM dominan di otot rangka; CK-BB di otak; CK total tidak membedakan sumber; CK BM bukan isoenzim yang dikenal.",
    "sources": [
     {
      "kind": "html",
@@ -10868,7 +10868,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Nyeri perut kanan atas dengan Murphy's sign positif, ikterus dominan bilirubin terkonjugasi (8/10 mg/dL), dan lonjakan ALP jauh melampaui transaminase khas untuk ikterus obstruktif akibat kolelitiasis.",
+   "explanation": "**Kenapa benar:** Nyeri perut kanan atas dengan Murphy positif menunjukkan masalah kantung empedu. Ikterus dengan bilirubin direk dominan, ALP melonjak jauh melebihi transaminase, dan albumin normal menandakan hambatan aliran empedu (batu saluran empedu).\n**Opsi lain:** hepatitis akut menaikkan transaminase sangat tinggi; hepatitis kronis dan sirosis disertai albumin turun dan gejala kronis; hepatoma tidak khas dengan Murphy positif dan nyeri akut.",
    "sources": [
     {
      "kind": "html",
@@ -10914,7 +10914,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Troponin jantung (cTnI/cTnT) adalah baku emas biomarker paling spesifik untuk mendeteksi jejas miokard pada sindrom koroner akut / penyakit jantung koroner.",
+   "explanation": "**Kenapa benar:** Troponin hanya ada di sel otot jantung dan masuk ke darah saat miokard nekrosis, sehingga paling sensitif dan spesifik untuk mendeteksi infark pada penyakit jantung koroner.\n**Opsi lain:** CK total, SGOT, dan LDH juga ada di otot rangka, hati, atau sel darah; kreatinin menilai fungsi ginjal, bukan otot jantung.",
    "sources": [
     {
      "kind": "html",
@@ -10964,7 +10964,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. CK-MB merupakan isoenzim kreatin kinase yang paling spesifik untuk miokardium jantung dibanding CK-MM (otot rangka) maupun CK-BB (otak).",
+   "explanation": "**Kenapa benar:** CK-MB terutama berada di miokardium, sehingga peningkatannya mencerminkan jejas otot jantung.\n**Opsi lain:** CK-MM dominan di otot rangka; CK-BB di otak; CK total tidak membedakan sumbernya; kreatinin bukan enzim CK, melainkan hasil metabolisme otot untuk menilai fungsi ginjal.",
    "sources": [
     {
      "kind": "html",
@@ -21324,7 +21324,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Hemolisis eritrosit ditandai oleh retikulositosis (kompensasi sumsum tulang), peningkatan LDH dan bilirubin indirek, serta penurunan haptoglobin serum.",
+   "explanation": "**Kenapa benar:** Saat eritrosit dihancurkan, sumsum tulang berkompensasi sehingga retikulosit meningkat, dan produk pecahan sel muncul: LDH serta bilirubin indirek naik, haptoglobin turun.\n**Opsi lain:** LDH tidak turun karena enzim keluar dari sel lisis; bilirubin indirek tidak turun karena heme dipecah; haptoglobin tidak naik karena terpakai mengikat Hb bebas; hipoplasia sumsum adalah ciri anemia aplastik, bukan hemolisis.",
    "sources": [
     {
      "kind": "pdf",
@@ -26942,7 +26942,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Pemberian chelating agent bertujuan mencegah komplikasi transfusi lambat berupa akumulasi Fe (iron overload) pada pasien transfusi kronis seperti talasemia.",
+   "explanation": "**Kenapa benar:** Chelating agent mengikat besi berlebih pada pasien transfusi kronis seperti talasemia, sehingga mencegah penumpukan besi (hemosiderosis) yang merusak jantung, hati, dan endokrin.\n**Opsi lain:** hipokalsemia akibat sitrat diatasi dengan kalsium; hiperkalemia dicegah dengan darah segar atau dicuci; alergi dicegah dengan antihistamin atau pencucian; sepsis dicegah dengan sterilitas, bukan dengan pengikat logam.",
    "sources": [
     {
      "kind": "pdf",
