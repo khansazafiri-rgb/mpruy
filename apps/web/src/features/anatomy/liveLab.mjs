@@ -1,4 +1,6 @@
 // Host-side helpers for the Anatomy Live 4D Lab (static app mounted at /anatomy/4d-lab/).
+/** Disembunyikan dari menu/tautan (kode dan rute tetap ada). Ubah ke false untuk menampilkan lagi. */
+export const LIVE_LAB_HIDDEN = true;
 export const LIVE_LAB_PATH = '/anatomy/4d-lab/';
 export const LIVE_LAB_MANIFEST = LIVE_LAB_PATH + 'data/phantom/anatomy.json';
 export const LIVE_LAB_ATLAS_MANIFEST = LIVE_LAB_PATH + 'data/atlas/anatomy.json';
@@ -72,6 +74,7 @@ export async function checkLiveLab(fetcher = globalThis.fetch, signal) {
  */
 let availability = null;
 export function liveLabAvailability(fetcher = globalThis.fetch, { fresh = false } = {}) {
+  if (LIVE_LAB_HIDDEN && fetcher === globalThis.fetch) return Promise.resolve('missing');
   if (!availability || fresh) availability = checkLiveLab(fetcher).then(() => 'ready', () => 'missing');
   return availability;
 }
