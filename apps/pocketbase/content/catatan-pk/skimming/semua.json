@@ -20190,7 +20190,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Tanda kebocoran plasma pada DBD meliputi kenaikan hematokrit ≥20% dari baseline (bukan hanya 5–10%), efusi pleura, asites, serta hipoalbuminemia (<3,5 g/dL atau turun ≥0,5 g/dL).",
+   "explanation": "**Kenapa benar:** Kebocoran plasma pada DBD ditandai hemokonsentrasi: hematokrit naik 20 persen atau lebih dari nilai dasar. Kenaikan hanya 5 sampai 10 persen belum memenuhi batas.\n**Opsi lain:** asites, efusi pleura, hipoalbuminemia (kurang dari 3,5 g/dL), dan penurunan albumin 0,5 g/dL atau lebih dari nilai dasar adalah tanda kebocoran plasma.",
    "sources": [
     {
      "kind": "html",
@@ -20240,7 +20240,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sepsis berkaitan dengan disfungsi organ akibat respons terhadap infeksi; kultur dan biomarker menjawab aspek yang berbeda. Penundaan pemeriksaan urin >2 jam pada suhu ruang menyebabkan bakteri berkembang biak (meningkat), sedangkan eritrosit (RBC) dan torak/silinder mengalami lisis atau rusak (menurun).",
+   "explanation": "**Kenapa benar:** Pada urin yang didiamkan lebih dari 2 jam, bakteri berkembang biak (jumlah naik), sedangkan eritrosit dan silinder (torak) lisis atau rusak (jumlah turun).\n**Opsi lain:** bakteri tidak menurun; sel tidak bertambah banyak; leukosit tidak naik secara khas karena sel ikut rusak.",
    "sources": [
     {
      "kind": "html",
@@ -20298,7 +20298,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sepsis berkaitan dengan disfungsi organ akibat respons terhadap infeksi; kultur dan biomarker menjawab aspek yang berbeda. Kultur darah merupakan baku emas sepsis karena memiliki spesifisitas sangat tinggi untuk mengidentifikasi patogen penyebab dan uji kepekaan antibiotik, meski hasilnya lambat dan sensitivitasnya terbatas.",
+   "explanation": "**Kenapa benar:** Kultur darah adalah baku emas diagnosis bakteremia dan sepsis karena sangat spesifik: kuman yang tumbuh dapat diidentifikasi dan diuji kepekaan antibiotiknya.\n**Opsi lain:** hasilnya lambat (bukan cepat), sensitivitasnya tidak setinggi spesifisitasnya, dan mudah terkontaminasi flora kulit, sehingga tiga pilihan lain salah.",
    "sources": [
     {
      "kind": "html",
@@ -20348,7 +20348,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sepsis berkaitan dengan disfungsi organ akibat respons terhadap infeksi; kultur dan biomarker menjawab aspek yang berbeda. Lipopolisakarida (LPS) atau endotoksin pada membran luar bakteri batang Gram negatif memicu badai sitokin (TNF-alfa, IL-1, IL-6) yang mendasari patogenesis sepsis dan syok septik.",
+   "explanation": "**Kenapa benar:** Bakteri batang Gram negatif memiliki lipopolisakarida (endotoksin) pada membran luar yang memicu pelepasan sitokin (TNF-alfa, IL-1, IL-6) dan menimbulkan sepsis serta syok septik.\n**Opsi lain:** peptidoglikan adalah komponen bakteri Gram positif; eksotoksin adalah toksin yang disekresi; imunitas turun dan lesi kulit adalah faktor pejamu, bukan bagian bakteri.",
    "sources": [
     {
      "kind": "html",
@@ -20398,7 +20398,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sepsis berkaitan dengan disfungsi organ akibat respons terhadap infeksi; kultur dan biomarker menjawab aspek yang berbeda. Prokalsitonin (PCT) merupakan biomarker paling spesifik untuk membedakan infeksi bakteri sistemik/sepsis dari inflamasi non-bakteri serta memantau respons terapi antibiotik.",
+   "explanation": "**Kenapa benar:** Prokalsitonin naik cepat pada infeksi bakteri sistemik dan lebih spesifik membedakan sepsis dari radang non-bakteri, serta berguna memantau respons antibiotik.\n**Opsi lain:** CRP dan LED naik pada semua radang sehingga kurang spesifik; hitung jenis leukosit tidak spesifik; kultur urin hanya menilai satu fokus infeksi.",
    "sources": [
     {
      "kind": "html",
@@ -20448,7 +20448,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sepsis berkaitan dengan disfungsi organ akibat respons terhadap infeksi; kultur dan biomarker menjawab aspek yang berbeda. Pada infeksi virus kadar prokalsitonin tetap normal atau hanya meningkat ringan (opsi A, B, C, E semuanya benar tentang prokalsitonin, sedangkan D salah karena saat infeksi bakteri prokalsitonin juga diproduksi jaringan ekstratiroid).",
+   "explanation": "**Kenapa benar:** Pada infeksi virus, prokalsitonin normal atau hanya sedikit naik, sehingga membantu membedakan virus dari bakteri.\n**Opsi lain:** prohormon kalsitonin, naik pada infeksi bakteri, dan mulai naik dalam 3 sampai 4 jam adalah fakta benar; yang salah adalah menyebut sel C tiroid saja sebagai sumbernya.\nCatatan: beberapa pernyataan lain juga benar, sehingga soal ini meragukan.",
    "sources": [
     {
      "kind": "html",
@@ -20494,7 +20494,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sepsis berkaitan dengan disfungsi organ akibat respons terhadap infeksi; kultur dan biomarker menjawab aspek yang berbeda. Bakteremia dapat disebabkan oleh berbagai bakteri Gram positif maupun Gram negatif, termasuk Staphylococcus, Streptococcus, dan Escherichia coli (semua benar).",
+   "explanation": "**Kenapa benar:** Bakteremia (bakteri dalam darah) dapat disebabkan Gram positif seperti Staphylococcus dan Streptococcus maupun Gram negatif seperti E. coli.\n**Opsi lain:** setiap pilihan hanya menyebut sebagian penyebab; menyatakan semua salah menyalahi fakta.",
    "sources": [
     {
      "kind": "html",
@@ -20544,7 +20544,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sepsis berkaitan dengan disfungsi organ akibat respons terhadap infeksi; kultur dan biomarker menjawab aspek yang berbeda. Kriteria klinis SIRS meliputi suhu >38 °C atau <36 °C, nadi >90x/menit, laju napas >20x/menit (atau PaCO2 <32 mmHg), dan leukosit >12.000/mm³ atau <4.000/mm³ (atau batang >10%).",
+   "explanation": "**Kenapa benar:** Kriteria SIRS mencakup suhu di atas 38 atau di bawah 36 derajat Celsius dan leukosit di atas 12.000 atau di bawah 4.000 per mm kubik (serta nadi dan napas yang meningkat).\n**Opsi lain:** hemoglobin rendah tidak termasuk kriteria; nadi dan napas saja tidak menyebut ambang baku (lebih dari 90 kali per menit dan lebih dari 20 kali per menit).\nCatatan: pilihan yang menyebut nadi dan napas juga merupakan bagian kriteria SIRS; soal meragukan.",
    "sources": [
     {
      "kind": "html",
@@ -20590,7 +20590,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Wanita lebih mudah mengalami ISK karena uretra lebih pendek dan dekat anus, sedangkan sekret vagina tidak cocok untuk kultur anaerob karena kaya flora anaerob normal; keduanya benar namun tidak berhubungan sebab-akibat.",
+   "explanation": "**Kenapa benar:** Pernyataan benar: uretra wanita lebih pendek dan dekat anus sehingga bakteri lebih mudah naik. Alasan benar: sekret vagina kaya flora anaerob sehingga tidak dikultur anaerob. Keduanya tidak saling menjelaskan.\n**Opsi lain:** alasan tidak menjelaskan mengapa ISK lebih sering pada wanita, sehingga tidak ada hubungan sebab-akibat.\nCatatan: soal meragukan.",
    "sources": [
     {
      "kind": "html",
@@ -20636,7 +20636,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Treponema pallidum tidak dapat dibiakkan pada media kultur bakteri rutin (biakan darah tidak dilakukan); diagnosisnya menggunakan uji treponemal seperti TPHA, FTA-ABS, ELISA, atau TPI.",
+   "explanation": "**Kenapa benar:** T. pallidum tidak dapat dibiakkan pada media rutin, sehingga biakan darah bukan cara mendeteksinya. Dipakai uji treponemal (TPHA, FTA-Abs, TPI, ELISA).\n**Opsi lain:** TPI, FTA-Abs, ELISA, dan TPHA adalah uji serologi treponemal yang dipakai untuk sifilis.",
    "sources": [
     {
      "kind": "html",
@@ -20690,7 +20690,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Reaksi lemah/negatif pada pengenceran rendah (1:8) yang justru menjadi reaktif kuat setelah diencerkan lebih lanjut (1:16–1:64) merupakan ciri khas efek prozone akibat kelebihan (ekses) antibodi.",
+   "explanation": "**Kenapa benar:** Reaksi lemah pada pengenceran rendah tetapi kuat pada pengenceran lebih tinggi adalah efek prozone: antibodi berlebih menghambat terbentuknya ikatan silang, dan setelah diencerkan ekses antibodi menghilang.\n**Opsi lain:** postzone adalah kelebihan antigen; zona ekuivalen memberi reaksi paling kuat di satu titik, bukan pola ini; pengaruh antigen dan antibodi ada.",
    "sources": [
     {
      "kind": "html",
@@ -20744,7 +20744,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Keempat pernyataan tentang COVID-19 benar: dapat memicu keadaan hiperkoagulabel (1), SARS-CoV-2 adalah virus +ssRNA (2) golongan betacoronavirus ordo Nidovirales (3), dan antibodi rapid test dapat bereaksi silang dengan SARS-CoV (4).",
+   "explanation": "**Kenapa benar:** Keempat pernyataan benar: COVID-19 menimbulkan keadaan hiperkoagulasi, SARS-CoV-2 adalah virus RNA untai tunggal sense positif, betacoronavirus (famili Coronaviridae, ordo Nidovirales), dan uji antibodi dapat bereaksi silang dengan SARS-CoV.\n**Opsi lain:** memilih sebagian pernyataan saja tidak lengkap karena setiap pernyataan benar.",
    "sources": [
     {
      "kind": "html",
@@ -20790,7 +20790,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Spesimen VTM swab nasofaring dikirim dengan rantai dingin 2–8 °C (ice gel sekitar 4 °C) dan bila disimpan jangka panjang (>72 jam) dibekukan pada suhu −70 °C (B dan C benar).",
+   "explanation": "**Kenapa benar:** Rantai dingin dengan ice gel (sekitar 4 derajat Celsius) menjaga RNA virus stabil, dan penyimpanan jangka panjang media transport berisi swab nasofaring dilakukan di freezer minus 70 derajat Celsius.\n**Opsi lain:** suhu 30 derajat Celsius merusak RNA virus; hanya memakai plastik klip tidak menjaga suhu atau mencegah kebocoran.",
    "sources": [
     {
      "kind": "html",
@@ -20840,7 +20840,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Real-Time Reverse Transcription Polymerase Chain Reaction (RT-PCR) merupakan pemeriksaan baku emas (gold standard) untuk mendeteksi RNA virus SARS-CoV-2 secara langsung.",
+   "explanation": "**Kenapa benar:** RT-PCR mendeteksi RNA SARS-CoV-2 secara langsung dan paling spesifik, sehingga menjadi baku emas diagnosis.\n**Opsi lain:** ELISA dan ICT mendeteksi antibodi atau antigen dengan sensitivitas lebih rendah; NLR dan ALC adalah parameter darah untuk prognosis, bukan diagnosis.",
    "sources": [
     {
      "kind": "html",
@@ -20898,7 +20898,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Spesimen saluran napas atas pilihan utama untuk pemeriksaan RT-PCR SARS-CoV-2 pada tracing dan testing adalah usap (swab) nasofaring dan orofaring.",
+   "explanation": "**Kenapa benar:** Virus bereplikasi di saluran napas atas, sehingga usap nasofaring dan orofaring paling banyak mengandung virus untuk RT-PCR.\n**Opsi lain:** saliva, dahak, dan sekret hidung dipakai dalam kondisi tertentu tetapi bukan pilihan utama; swab telinga tidak relevan.",
    "sources": [
     {
      "kind": "html",
@@ -20944,7 +20944,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Pengambilan spesimen PCR SARS-CoV-2 memerlukan flocked swab berbahan dakron/nilon (bukan kapas kayu yang menghambat PCR) dan tabung berisi Viral Transport Medium (VTM).",
+   "explanation": "**Kenapa benar:** Pengambilan spesimen PCR memerlukan flocked swab dari dakron atau nilon (kapas atau kayu menghambat PCR) dan media transport virus untuk menjaga RNA.\n**Opsi lain:** Carry-Blair adalah media transport bakteri; swab saja atau media saja tidak lengkap; sarung tangan hanya alat pelindung.",
    "sources": [
     {
      "kind": "html",
@@ -20990,7 +20990,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Pemeriksaan serologi antibodi COVID-19 digunakan untuk surveilans epidemiologi, evaluasi donor plasma konvalesen, atau penunjang diagnosis bila NAAT negatif berulang pada suspek lanjut; bukan syarat/indikasi untuk vaksinasi.",
+   "explanation": "**Kenapa benar:** Antibodi dipakai untuk surveilans, skrining, diagnosis bila NAAT dua kali negatif pada suspek, dan evaluasi donor plasma konvalesen. Vaksinasi bukan tujuan pemeriksaan antibodi.\n**Opsi lain:** surveilans, skrining, penunjang diagnosis, dan seleksi plasma konvalesen adalah penggunaan pemeriksaan antibodi.",
    "sources": [
     {
      "kind": "html",
@@ -21052,7 +21052,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Tes cepat (rapid test) deteksi COVID-19 mencakup tes cepat antigen, tes cepat antibodi, dan Tes Cepat Molekuler (TCM/PCR cepat), sedangkan D-dimer adalah parameter koagulasi/fibrinolisis.",
+   "explanation": "**Kenapa benar:** Tes cepat COVID-19 mencakup tes antigen, antibodi, dan molekuler cepat (TCM atau PCR cepat). D-dimer adalah penanda koagulasi, bukan tes cepat deteksi COVID-19.\n**Opsi lain:** tes cepat antigen, antibodi, dan molekuler (PCR atau TCM) termasuk kategori rapid test COVID.",
    "sources": [
     {
      "kind": "html",
@@ -21110,7 +21110,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Anemia pernisiosa terjadi akibat gangguan autoimun pada sel parietal atau faktor intrinsik lambung. Kerusakan tersebut dapat menyebabkan aklorhidria sekaligus menghambat penyerapan vitamin B12, yang kemudian mengganggu sintesis DNA dan menimbulkan anemia megaloblastik. Kedua pernyataan pada soal benar dalam konteks pernisiosa, tetapi defisiensi B12 bukan penyebab langsung aklorhidria.",
+   "explanation": "**Kenapa benar:** Pernyataan benar: pada anemia pernisiosa, atrofi sel parietal menyebabkan aklorhidria. Alasan benar: kekurangan B12 menyebabkan anemia megaloblastik. Namun defisiensi B12 bukan penyebab aklorhidria.\n**Opsi lain:** aklorhidria bukan akibat dari defisiensi B12, jadi alasan tidak menjelaskan pernyataan sehingga keduanya tidak berhubungan sebab-akibat.",
    "sources": [
     {
      "kind": "pdf",
@@ -21152,7 +21152,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Gangguan sintesis DNA akibat defisiensi vitamin B12 atau asam folat merupakan mekanisme patofisiologi utama anemia megaloblastik.",
+   "explanation": "**Kenapa benar:** Kekurangan vitamin B12 atau folat mengganggu sintesis DNA sehingga sel tumbuh besar dengan inti belum matang, yaitu anemia megaloblastik.\n**Opsi lain:** anemia defisiensi besi mengganggu sintesis heme; penyakit kronik dan penyakit ginjal bersifat inflamasi atau kekurangan eritropoietin; aplastik adalah kegagalan sumsum.",
    "sources": [
     {
      "kind": "pdf",
@@ -21194,7 +21194,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Anemia megaloblastik akibat defisiensi vitamin B12/asam folat khas menunjukkan makroovalosit, neutrofil hipersegmentasi, dan eritropoiesis inefektif di sumsum tulang (1, 2, 3, dan 4 benar).",
+   "explanation": "**Kenapa benar:** Anemia megaloblastik akibat kekurangan B12 atau folat menimbulkan makroovalosit, neutrofil hipersegmentasi, dan eritropoiesis inefektif di sumsum karena DNA terganggu.\n**Opsi lain:** setiap pernyataan benar, sehingga memilih sebagian pernyataan saja tidak lengkap.",
    "sources": [
     {
      "kind": "pdf",
@@ -21236,7 +21236,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Pada anemia penyakit kronik, IL-6 merangsang hepar memproduksi hepsidin yang menghambat ferroportin sehingga pelepasan besi dari makrofag ke sirkulasi terhambat.",
+   "explanation": "**Kenapa benar:** Pada anemia penyakit kronik, hepsidin dari hati menghambat ferroportin sehingga besi tertahan di makrofag dan tidak dapat dilepas ke transferin.\n**Opsi lain:** IL-6 memang merangsang hati, tetapi pernyataan lain menjelaskan hambatan besinya; transferin masih dapat membawa besi; makrofag justru menahan besi.\nCatatan: beberapa pernyataan lain juga benar sebagian; kunci memilih mekanisme utama.",
    "sources": [
     {
      "kind": "pdf",
@@ -21282,7 +21282,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Anemia defisiensi besi dipicu oleh berkurangnya intake besi, kehilangan darah kronis, atau meningkatnya kebutuhan besi, serta bersifat hipokromik mikrositik dengan TIBC meningkat.",
+   "explanation": "**Kenapa benar:** Anemia defisiensi besi terjadi karena asupan besi kurang, kehilangan darah kronis, atau kebutuhan meningkat, dan bersifat mikrositik hipokromik.\n**Opsi lain:** serum iron rendah juga pada penyakit kronik sehingga tidak membedakan keduanya; makrositik salah; cadangan besi (feritin) menurun lebih dulu dari besi plasma; retikulosit rendah atau tidak adekuat.",
    "sources": [
     {
      "kind": "pdf",
@@ -21366,7 +21366,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Anemia dapat dikelompokkan menurut ukuran eritrosit dan kandungan hemoglobinnya. MCV menggambarkan volume rata-rata sel, sedangkan MCH menggambarkan massa hemoglobin per sel. Anisositosis berarti variasi ukuran eritrosit; variasi kepucatan sentral berkaitan dengan kromia, sehingga kedua istilah itu perlu dibedakan.",
+   "explanation": "**Kenapa benar:** Anemia dikelompokkan menurut ukuran dan kandungan Hb: hipokromik mikrositik (MCV dan MCH turun), normokromik normositik (normal), dan makrositik (MCV naik).\n**Opsi lain:** anisositosis berarti variasi ukuran eritrosit, bukan variasi central pallor (yang disebut anisokromia), sehingga pernyataan keempat keliru.",
    "sources": [
     {
      "kind": "pdf",
@@ -21408,7 +21408,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Retikulosit adalah eritrosit muda yang baru dilepas sumsum tulang. Peningkatan produksinya menunjukkan respons sumsum terhadap anemia, misalnya setelah perdarahan atau hemolisis. Pada pasien anemia, jumlah retikulosit perlu diinterpretasikan bersama hematokrit atau indeks produksi retikulosit agar respons kompensasi tidak tampak berlebihan.",
+   "explanation": "**Kenapa benar:** Retikulosit adalah eritrosit muda yang dilepas sumsum, sehingga jumlahnya menunjukkan apakah sumsum merespons anemia secara memadai.\n**Opsi lain:** biopsi dan aspirasi menilai selularitas dan morfologi sumsum langsung; hapusan darah menilai morfologi; feritin menilai cadangan besi.",
    "sources": [
     {
      "kind": "pdf",
@@ -21450,7 +21450,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Jawaban lengkap: Pada mikroskop tampak sel schistocyte (fragmentosit). Hemolisis adalah penghancuran eritrosit sebelum umur normalnya. LDH dan bilirubin indirek biasanya meningkat, sedangkan haptoglobin dapat menurun terutama pada hemolisis intravaskular. Sferosit dapat muncul pada hemolisis tertentu dan skistosit menunjukkan fragmentasi mekanis; morfologi bergantung penyebab, sehingga tidak semua temuan selalu ada bersamaan.",
+   "explanation": "**Kenapa benar:** Fragmentasi mekanis eritrosit pada hemolisis menghasilkan skistosit (sel pecah) yang tampak di hapusan darah.\n**Opsi lain:** LDH dan bilirubin indirek meningkat pada hemolisis; haptoglobin menurun; MCV dan RDW dapat berubah akibat retikulositosis dan variasi ukuran.",
    "sources": [
     {
      "kind": "pdf",
@@ -21496,7 +21496,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Besi diperlukan untuk sintesis hemoglobin. Kekurangan besi menurunkan cadangan feritin dan serum iron, sedangkan transferrin serta TIBC biasanya meningkat untuk menangkap besi yang tersedia. Eritrosit kemudian cenderung mikrositik hipokromik. Pola ini berbeda dari anemia inflamasi, yang dapat menunjukkan besi serum rendah dengan feritin normal atau tinggi.",
+   "explanation": "**Kenapa benar:** Pada defisiensi besi, serum iron dan feritin menurun karena cadangan habis, sementara TIBC dan reseptor transferin larut (sTfR) naik karena tubuh berusaha menangkap besi.\n**Opsi lain:** TIBC menurun terjadi pada penyakit kronik; sTfR menurun terjadi pada penyakit kronik atau hipoproliferatif; keduanya bukan pada defisiensi besi.",
    "sources": [
     {
      "kind": "pdf",
@@ -21538,7 +21538,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Retikulosit adalah eritrosit muda yang baru dilepas sumsum tulang. Peningkatan produksinya menunjukkan respons sumsum terhadap anemia, misalnya setelah perdarahan atau hemolisis. Pada pasien anemia, jumlah retikulosit perlu diinterpretasikan bersama hematokrit atau indeks produksi retikulosit agar respons kompensasi tidak tampak berlebihan.",
+   "explanation": "**Kenapa benar:** Retikulosit adalah sel muda yang dilepas sumsum, sehingga peningkatannya menunjukkan kompensasi sumsum terhadap anemia.\n**Opsi lain:** aspirasi, biopsi, dan evaluasi sumsum menilai struktur sumsum; hitung darah lengkap tidak menilai respons sumsum secara langsung.",
    "sources": [
     {
      "kind": "pdf",
@@ -21580,7 +21580,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Pada inflamasi kronis, peningkatan hepsidin menghambat ferroportin sehingga besi tertahan dalam makrofag dan absorpsi usus berkurang. Serum iron dan TIBC biasanya menurun, tetapi feritin normal atau meningkat. Karena itu kombinasi pernyataan 1, 2, dan 4 lebih sesuai daripada penurunan feritin; kombinasi tersebut tidak tersedia dalam pilihan soal ini.",
+   "explanation": "**Kenapa benar:** Pada anemia penyakit kronik, hepsidin menghambat ferroportin sehingga serum iron turun, TIBC turun, feritin normal atau naik, dan reseptor transferin normal atau turun.\nCatatan: kombinasi yang benar (pernyataan 1, 2, dan 4) tidak tersedia dalam pilihan dan kunci belum ditetapkan.\n**Opsi lain:** pernyataan feritin turun salah karena feritin normal atau naik sebagai protein fase akut.",
    "sources": [
     {
      "kind": "pdf",
@@ -21622,7 +21622,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Anemia dapat dikelompokkan menurut ukuran eritrosit dan kandungan hemoglobinnya. MCV menggambarkan volume rata-rata sel, sedangkan MCH menggambarkan massa hemoglobin per sel. Anisositosis berarti variasi ukuran eritrosit; variasi kepucatan sentral berkaitan dengan kromia, sehingga kedua istilah itu perlu dibedakan.",
+   "explanation": "**Kenapa benar:** Anemia dikelompokkan menurut ukuran dan kandungan Hb: hipokromik mikrositik (MCV dan MCH turun), normokromik normositik (normal), dan makrositik (MCV naik).\n**Opsi lain:** anisositosis berarti variasi ukuran eritrosit, bukan variasi central pallor, sehingga pernyataan keempat keliru.",
    "sources": [
     {
      "kind": "pdf",
@@ -21664,7 +21664,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Anemia megaloblastik terjadi ketika sintesis DNA terganggu, terutama akibat kekurangan vitamin B12 atau folat. Anemia pernisiosa merupakan salah satu penyebab defisiensi B12 melalui gangguan faktor intrinsik, bukan penyebab semua anemia megaloblastik. Soal yang menyamakan kedua kelompok tersebut atau memakai deskripsi morfologi tidak jelas memerlukan klarifikasi.",
+   "explanation": "**Kenapa benar:** Anemia megaloblastik berasal dari defisiensi B12 atau folat yang mengganggu sintesis DNA. Antibodi terhadap sel parietal atau faktor intrinsik hanya terjadi pada anemia pernisiosa, dan uji Schilling menilai absorpsi B12.\nCatatan: kunci belum ditetapkan karena pernyataan pertama tidak berlaku untuk semua anemia megaloblastik dan pernyataan keempat kurang jelas.\n**Opsi lain:** tidak semua pernyataan berlaku untuk semua kasus.",
    "sources": [
     {
      "kind": "pdf",
@@ -21706,7 +21706,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Hemolisis adalah penghancuran eritrosit sebelum umur normalnya. LDH dan bilirubin indirek biasanya meningkat, sedangkan haptoglobin dapat menurun terutama pada hemolisis intravaskular. Sferosit dapat muncul pada hemolisis tertentu dan skistosit menunjukkan fragmentasi mekanis; morfologi bergantung penyebab, sehingga tidak semua temuan selalu ada bersamaan.",
+   "explanation": "**Kenapa benar:** Hemolisis menimbulkan sferosit (sel kehilangan bentuk bikonkaf), fragmentosit (pecahan eritrosit) pada hemolisis mekanis, dan LDH naik.\nCatatan: pernyataan LDH menurun salah, MCV dan RDW tidak harus normal; kunci belum ditetapkan.\n**Opsi lain:** LDH menurun salah karena hemolisis meningkatkan LDH; MCV dan RDW dapat berubah akibat retikulositosis.",
    "sources": [
     {
      "kind": "pdf",
@@ -21748,7 +21748,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penyakit Alzheimer menyebabkan kehilangan neuron dan penyusutan jaringan otak, sehingga sulkus melebar dan volume korteks menurun. Ventrikel dapat membesar secara kompensatorik karena ruang yang ditinggalkan jaringan; keadaan ini disebut hidrosefalus ex vacuo. Pembesaran tersebut berbeda mekanismenya dari gangguan aliran cairan serebrospinal.",
+   "explanation": "**Kenapa benar:** Pada penyakit Alzheimer terjadi atrofi korteks serebri, dan ventrikel membesar mengisi ruang yang ditinggalkan jaringan otak yang menyusut (hidrosefalus ex vacuo).\n**Opsi lain:** atrofi atau ex vacuo saja tidak lengkap; hidrosefalus komunikans disebabkan gangguan aliran atau penyerapan cairan serebrospinal, bukan hilangnya jaringan.",
    "sources": [
     {
      "kind": "pdf",
@@ -21790,7 +21790,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Ruptur limpa dapat menyebabkan perdarahan ke rongga perut. Kehilangan volume sirkulasi menurunkan aliran balik vena, curah jantung, dan perfusi organ, sehingga menimbulkan syok hipovolemik hemoragik. Ini menjelaskan hubungan cedera limpa dengan syok, berbeda dari kegagalan pompa jantung atau vasodilatasi pada sepsis.",
+   "explanation": "**Kenapa benar:** Ruptur limpa menimbulkan perdarahan masif sehingga volume sirkulasi turun, aliran balik vena dan curah jantung menurun, dan perfusi organ terganggu: syok hipovolemik hemoragik.\n**Opsi lain:** kardiogenik karena gagal pompa; septik karena infeksi; anafilaktik karena reaksi alergi; neurogenik karena cedera saraf, bukan perdarahan.",
    "sources": [
     {
      "kind": "pdf",
@@ -21832,7 +21832,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Anemia hemolitik intrakorpuskular berasal dari kelainan di dalam eritrosit, misalnya kelainan globin pada talasemia atau defisiensi enzim G6PD. Sebaliknya, racun atau faktor lingkungan merupakan penyebab ekstrakorpuskular meskipun kerusakannya terjadi pada eritrosit. Pembedaan ini didasarkan pada asal kelainan, bukan lokasi akhir penghancuran sel.",
+   "explanation": "**Kenapa benar:** Anemia intrakorpuskular berasal dari kelainan di dalam eritrosit: talasemia (globin) dan defisiensi G6PD (enzim).\n**Opsi lain:** intoksikasi timbal dan alkohol adalah faktor luar (ekstrakorpuskular) meski merusak eritrosit.",
    "sources": [
     {
      "kind": "pdf",
@@ -21874,7 +21874,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Besi diperlukan untuk sintesis hemoglobin. Kekurangan besi menurunkan cadangan feritin dan serum iron, sedangkan transferrin serta TIBC biasanya meningkat untuk menangkap besi yang tersedia. Eritrosit kemudian cenderung mikrositik hipokromik. Pola ini berbeda dari anemia inflamasi, yang dapat menunjukkan besi serum rendah dengan feritin normal atau tinggi.",
+   "explanation": "**Kenapa benar:** Pada defisiensi besi, serum iron dan feritin turun karena cadangan habis, sedangkan TIBC naik karena transferin meningkat untuk menangkap besi yang tersisa.\n**Opsi lain:** TIBC rendah dan feritin tinggi menggambarkan penyakit kronik; serum iron tinggi tidak sesuai defisiensi.",
    "sources": [
     {
      "kind": "pdf",
@@ -21916,7 +21916,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Kadar Hb rendah terjadi pada talasemia (1) dan leukemia (3), sedangkan polisitemia vera (2) dan dehidrasi/hemokonsentrasi (4) justru meningkatkan kadar Hb.",
+   "explanation": "**Kenapa benar:** Hb rendah (anemia) terjadi pada talasemia karena sintesis globin terganggu, dan pada leukemia karena sumsum tersingkir oleh sel ganas.\n**Opsi lain:** polisitemia vera meningkatkan massa eritrosit dan dehidrasi memekatkan darah, sehingga Hb tinggi.",
    "sources": [
     {
      "kind": "pdf",
@@ -21958,7 +21958,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Kadar Hb rendah (anemia) dijumpai pada talasemia (1) dan leukemia (3), sedangkan polisitemia vera (2) dan dehidrasi (4) menyebabkan kadar Hb meningkat.",
+   "explanation": "**Kenapa benar:** Talasemia menurunkan Hb karena gangguan sintesis globin, dan leukemia menurunkan Hb karena infiltrasi sumsum oleh sel ganas.\n**Opsi lain:** polisitemia vera dan dehidrasi menaikkan Hb karena massa eritrosit meningkat atau plasma berkurang.",
    "sources": [
     {
      "kind": "pdf",
@@ -22004,7 +22004,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Leukemia promielositik akut (AML-M3) mengandung granula prokoagulan (faktor jaringan) yang mudah dilepaskan dan sangat sering memicu DIC berat.",
+   "explanation": "**Kenapa benar:** Leukemia promielositik akut (AML-M3) memiliki granula yang mengandung zat prokoagulan sehingga sering memicu koagulasi intravaskular diseminata (DIC) berat.\n**Opsi lain:** leukemia monositik, mieloblastik, mielomonositik, dan limfoblastik juga bisa DIC tetapi jauh lebih jarang.",
    "sources": [
     {
      "kind": "pdf",
@@ -22046,7 +22046,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Primary myelofibrosis termasuk kelompok neoplasma mieloproliferatif, bukan sindroma mielodisplasia.",
+   "explanation": "**Kenapa benar:** Mielofibrosis primer termasuk neoplasma mieloproliferatif, bukan sindrom mielodisplasia.\n**Opsi lain:** anemia refrakter, dengan sideroblas cincin, dengan blast berlebih, dan CMML adalah subtipe MDS atau MDS/MPN.",
    "sources": [
     {
      "kind": "pdf",
@@ -22092,7 +22092,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Mieloma multipel berasal dari klon sel plasma (garis limfoid), sedangkan polisitemia vera, trombositosis esensial, dan mielofibrosis primer adalah gangguan mieloproliferatif.",
+   "explanation": "**Kenapa benar:** Mieloma multipel berasal dari klon sel plasma (garis limfoid), bukan dari garis mieloid.\n**Opsi lain:** mielofibrosis primer, CML juvenil, trombositosis esensial, dan polisitemia vera adalah neoplasma mieloproliferatif.",
    "sources": [
     {
      "kind": "pdf",
@@ -22134,7 +22134,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Mieloma multipel adalah neoplasma sel plasma (garis limfoid), bukan termasuk kelompok gangguan mieloproliferatif.",
+   "explanation": "**Kenapa benar:** Mieloma multipel adalah neoplasma sel plasma (limfoid), bukan gangguan mieloproliferatif.\n**Opsi lain:** CML juvenil, trombositosis esensial, polisitemia vera, dan mielofibrosis primer adalah gangguan mieloproliferatif.",
    "sources": [
     {
      "kind": "pdf",
@@ -22176,7 +22176,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Penderita Leukemia Mieloid Akut (terutama AML-M3) rentan mengalami DIC, sedangkan sel plasma >55% dan lesi osteolitik khas mieloma multipel.",
+   "explanation": "**Kenapa benar:** AML, terutama tipe M3, rentan DIC karena granula blas melepas faktor jaringan prokoagulan.\n**Opsi lain:** sel plasma 55 persen dan lesi osteolitik khas mieloma; limfadenopati lebih khas leukemia limfoid; trombosit 850.000 menunjukkan trombositosis, bukan AML yang biasanya trombositopenia.",
    "sources": [
     {
      "kind": "pdf",
@@ -22218,7 +22218,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Hiperkalsemia akibat resorpsi tulang osteolitik merupakan manifestasi klasik keganasan diskrasia sel plasma (multiple myeloma).",
+   "explanation": "**Kenapa benar:** Sel plasma ganas mengaktifkan osteoklas sehingga tulang diresorpsi dan kalsium dilepas, menimbulkan hiperkalsemia.\n**Opsi lain:** limfadenopati dan hepatosplenomegali tidak khas mieloma; Hb tinggi menandakan polisitemia, bukan mieloma (yang anemia); gangguan hati bukan gejala khas.",
    "sources": [
     {
      "kind": "pdf",
@@ -22260,7 +22260,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Sel leukemia mampu menekan hematopoiesis normal, menginfiltrasi ekstramedular, bersirkulasi, dan memiliki mobilitas menurun, tetapi tidak memproduksi eritropoietin abnormal.",
+   "explanation": "**Kenapa benar:** Sel leukemia tidak membuat eritropoietin abnormal. Mereka menekan hematopoiesis normal, menginfiltrasi ekstramedular, bersirkulasi, dan mobilitasnya turun.\n**Opsi lain:** menekan sel punca normal, infiltrasi ekstramedular, resirkulasi, dan mobilitas menurun adalah sifat sel leukemia.",
    "sources": [
     {
      "kind": "pdf",
