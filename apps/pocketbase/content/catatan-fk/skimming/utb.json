@@ -1769,7 +1769,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antagonis Fisiologis (Physiological Antagonist): Dua obat bekerja pada reseptor berbeda namun menghasilkan efek fisiologis berlawanan — contoh klasik: Histamin (vasodilatasi/bronkokonstriksi via H1) dilawan oleh Epinefrin / Norepinefrin (vasokonstriksi/bronkodilatasi via α1/β2 pada syok anafilaksis)!",
+   "explanation": "**Kenapa benar:** Antagonisme fisiologis adalah dua zat yang bekerja lewat reseptor berbeda dengan efek fisiologis berlawanan: histamin memicu vasodilatasi dan bronkokonstriksi lewat H1, sedangkan katekolamin (epinefrin atau norepinefrin) memicu vasokonstriksi dan bronkodilatasi lewat reseptor alfa dan beta.\n**Opsi lain:** atropin–organofosfat, nalokson–morfin, dan flumazenil–diazepam bekerja pada reseptor yang sama atau menetralkan lewat jalur terkait, sedangkan vitamin K–warfarin berlawanan pada sintesis faktor pembekuan, bukan pasangan fisiologis klasik.",
    "sources": [
     {
      "kind": "html",
@@ -1820,7 +1820,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Antagonis Fisiologis (Physiological Antagonist): Dua obat bekerja pada reseptor berbeda namun menghasilkan efek fisiologis berlawanan — contoh klasik: Histamin (vasodilatasi/bronkokonstriksi via H1) dilawan oleh Epinefrin / Norepinefrin (vasokonstriksi/bronkodilatasi via α1/β2 pada syok anafilaksis)!",
+   "explanation": "**Kenapa benar:** Pada syok anafilaksis histamin menyebabkan vasodilatasi dan bronkospasme lewat H1, sedangkan epinefrin menimbulkan vasokonstriksi dan bronkodilatasi lewat reseptor alfa-1 dan beta-2; efeknya berlawanan melalui reseptor berbeda, yaitu antagonisme fisiologis.\n**Opsi lain:** antagonis kompetitif, nonkompetitif, inverse, dan parsial bekerja pada reseptor yang sama dengan agonis, sedangkan epinefrin tidak berikatan dengan reseptor histamin.",
    "sources": [
     {
      "kind": "html",
@@ -1871,7 +1871,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Farmakodinamik mempelajari kerja obat pada reseptor, hubungan dosis-respons, serta mekanisme efek terapeutik dan toksik. Efikasi (Efficacy / Emax): Respons maksimal yang dapat dihasilkan suatu obat (mencerminkan signaling maksimum yang dimediasi obat). Pada kurva dosis-respons, efikasi dilihat dari tinggi puncak kurva (sumbu Y).",
+   "explanation": "**Kenapa benar:** Efikasi adalah respons maksimal (Emax) yang dapat dihasilkan obat, yang mencerminkan signaling maksimum yang dimediasi obat dan terlihat pada tinggi puncak kurva dosis-respons.\n**Opsi lain:** konstanta disosiasi dan konsentrasi efek menggambarkan afinitas atau potensi, bukan efikasi; antagonis kompetitif menggeser kurva tanpa menurunkan Emax; efikasi tinggi tidak berarti ED50 tinggi dan LD50 rendah.",
    "sources": [
     {
      "kind": "html",
@@ -1922,7 +1922,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Partial Agonist (Agonis Parsial): Mengaktivasi reseptor hanya sebagian (Emax < full agonist). Ciri khas ujian: Saat istirahat (katekolamin endogen rendah), agonis parsial β menaikkan HR (70 → 85×/mnt); tetapi saat olahraga (katekolamin endogen tinggi), ia bersaing dengan agonis penuh endogen sehingga menurunkan HR puncak (150 → 100×/mnt)!",
+   "explanation": "**Kenapa benar:** Agonis penuh berikatan dan mengaktifkan reseptor sepenuhnya sehingga menimbulkan respons maksimum jaringan.\n**Opsi lain:** mengurangi atau menonaktifkan reseptor adalah efek antagonis atau inverse agonis, dan mengaktifkan sebagian adalah ciri agonis parsial.",
    "sources": [
     {
      "kind": "html",
@@ -1973,7 +1973,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Farmakodinamik mempelajari kerja obat pada reseptor, hubungan dosis-respons, serta mekanisme efek terapeutik dan toksik. TI sempit / rendah = berbahaya karena obat tidak memiliki efek terapeutik sampai dosisnya mendekati dosis toksik sehingga butuh pemantauan ketat.",
+   "explanation": "**Kenapa benar:** Indeks terapi rendah berarti rentang antara dosis efektif dan dosis toksik sempit; efek terapi baru tercapai pada dosis yang mendekati toksik sehingga perlu pemantauan ketat.\n**Opsi lain:** efek permanen bukan konsekuensi langsung; toksisitas pada ED50 tinggi dan ikatan protein mudah bergeser bukan definisi indeks terapi; indeks rendah berarti keamanan lebih rendah, bukan lebih tinggi.",
    "sources": [
     {
      "kind": "html",
@@ -2024,7 +2024,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Contoh: Thiazide B 5 mg menghasilkan penurunan TD sistolik 20 mmHg, sama dengan Thiazide A 500 mg → efikasi sama, tetapi Thiazide B 100× lebih poten daripada Thiazide A (500 ÷ 5 = 100).",
+   "explanation": "**Kenapa benar:** Kedua obat memberi efek sama (turun 20 mmHg), sehingga efikasi sama. Dosis B 5 mg jauh lebih kecil daripada A 500 mg untuk efek yang sama, maka B 100 kali lebih poten.\n**Opsi lain:** efikasi sama sehingga B tidak lebih baik; indeks terapi, waktu paruh, dan toksisitas tidak dapat disimpulkan dari data dosis dan efek.",
    "sources": [
     {
      "kind": "html",
@@ -2075,7 +2075,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Reseptor menerjemahkan ikatan obat menjadi respons seluler dengan kecepatan berbeda-beda, dan paparan obat kronik dapat mengubah jumlah atau sensitivitas reseptor tersebut. Nitrogliserin transdermal berhari-hari/berminggu-minggu → penurunan respons bertahap yang disebut Tolerance.",
+   "explanation": "**Kenapa benar:** Nitrogliserin transdermal berhari-hari melemahkan respons secara bertahap sehingga dosis harus dinaikkan, yaitu toleransi; mekanismenya antara lain berkurangnya sumber nitrat oksida dan deplesi gugus sulfhidril sehingga efek vasodilatasi menurun.\n**Opsi lain:** takifilaksis adalah penurunan respons cepat dalam hitungan menit atau jam, refrakter dan potensiasi adalah hal lain, dan supersensitivitas adalah kebalikan.",
    "sources": [
     {
      "kind": "html",
@@ -2126,7 +2126,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Biotransformasi (metabolisme) berlangsung terutama di hati untuk mengubah obat lipofilik menjadi metabolit lebih polar agar mudah diekskresi (atau mengaktifkan prodrug). G6PD (Glucose-6-Phosphate Dehydrogenase) — Defisiensi enzim G6PD (polimorfisme genetik) — Klorokuin, Primakuin, Sulfonamid — Anemia hemolitik akut (sklera/kulit kuning, lemah, fatigue).",
+   "explanation": "**Kenapa benar:** Kasus mengarah ke anemia hemolitik setelah klorokuin pada defisiensi G6PD: eritrosit yang kekurangan G6PD tidak dapat menahan stres oksidatif dari obat sehingga hemoglobin mengendap dan sel lisis.\n**Opsi lain:** glukuronosiltransferase terkait ikterus pada bayi, NADH-methemoglobin reduktase terkait methemoglobinemia, pseudokolinesterase terkait apnea pada suksinilkolin, dan N-asetiltransferase terkait asetilasi isoniazid.",
    "sources": [
     {
      "kind": "html",
@@ -2177,7 +2177,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Efek samping akibat interaksi obat-reseptor (drug-receptor interaction): Contoh klasik adalah rasa mengantuk (blokade reseptor H1 di SSP) dan mulut kering (blokade reseptor muskarinik) setelah meminum diphenhydramine sebagai obat motion sickness.",
+   "explanation": "**Kenapa benar:** Mengantuk dan mulut kering dari difenhidramin adalah efek farmakologis di reseptor: blokade H1 di susunan saraf pusat dan blokade reseptor muskarinik, yaitu interaksi obat–reseptor.\n**Opsi lain:** predisposisi genetik, sitotoksisitas nonspesifik, toksisitas imunologis, dan penyakit penyerta tidak menjelaskan efek samping yang dapat diramalkan dari target obat.",
    "sources": [
     {
      "kind": "html",
@@ -2228,7 +2228,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Efek samping akibat interaksi obat-reseptor (drug-receptor interaction): Contoh klasik adalah rasa mengantuk (blokade reseptor H1 di SSP) dan mulut kering (blokade reseptor muskarinik) setelah meminum diphenhydramine sebagai obat motion sickness.",
+   "explanation": "**Kenapa benar:** Mengantuk dan mulut kering dari difenhidramin adalah efek farmakologis di reseptor: blokade H1 di susunan saraf pusat dan blokade reseptor muskarinik, yaitu interaksi obat–reseptor.\n**Opsi lain:** predisposisi genetik, sitotoksisitas nonspesifik, toksisitas imunologis, dan penyakit penyerta tidak menjelaskan efek samping yang dapat diramalkan dari target obat.",
    "sources": [
     {
      "kind": "html",
@@ -2279,7 +2279,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Biotransformasi (metabolisme) berlangsung terutama di hati untuk mengubah obat lipofilik menjadi metabolit lebih polar agar mudah diekskresi (atau mengaktifkan prodrug). CYP2C9 — Polimorfisme genetik CYP2C9 (poor metabolizer) — Warfarin (dosis standar) — Kadar warfarin meningkat → perdarahan / hematuria (urin berwarna merah).",
+   "explanation": "**Kenapa benar:** Dosis standar warfarin menimbulkan perdarahan (hematuria) karena polimorfisme CYP2C9 menghasilkan enzim berkurang aktivitasnya sehingga metabolisme warfarin lambat dan kadarnya menumpuk.\n**Opsi lain:** menurunnya metabolisme adalah akibatnya, sedangkan penyebab dasarnya variasi genetik; peningkatan ikatan protein dan sintesis CYP2C9 justru menurunkan efek; penurunan ekskresi ginjal bukan jalur utama warfarin.",
    "sources": [
     {
      "kind": "html",
@@ -2330,7 +2330,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Biotransformasi (metabolisme) berlangsung terutama di hati untuk mengubah obat lipofilik menjadi metabolit lebih polar agar mudah diekskresi (atau mengaktifkan prodrug). CYP2C9 — Polimorfisme genetik CYP2C9 (poor metabolizer) — Warfarin (dosis standar) — Kadar warfarin meningkat → perdarahan / hematuria (urin berwarna merah).",
+   "explanation": "**Kenapa benar:** Dosis standar warfarin menimbulkan perdarahan (hematuria) karena polimorfisme CYP2C9 menghasilkan enzim berkurang aktivitasnya sehingga metabolisme warfarin lambat dan kadarnya menumpuk.\n**Opsi lain:** menurunnya metabolisme adalah akibatnya, sedangkan penyebab dasarnya variasi genetik; peningkatan ikatan protein dan sintesis CYP2C9 justru menurunkan efek; penurunan ekskresi ginjal bukan jalur utama warfarin.",
    "sources": [
     {
      "kind": "html",
@@ -2381,7 +2381,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Contoh obat — Sebagian besar obat klinis (termasuk aspirin dosis rendah t½ 3–5 jam) — Tiga obat klasik wajib hafal: Etanol, Phenytoin (dosis terapeutik/tinggi), Aspirin dosis tinggi (t½ ≥ 15 jam).",
+   "explanation": "**Kenapa benar:** Waktu paruh teofilin = 0,693 x 35.000 mL / 48 mL per menit sekitar 505 menit (8,4 jam). Kadar 93,75 persen steady state tercapai setelah empat waktu paruh, sehingga sekitar 32 jam.\n**Opsi lain:** 5,8, 6, dan 8 jam hanya sekitar satu waktu paruh, dan 48 menit jauh lebih singkat, sehingga kadar masih jauh dari steady state.",
    "sources": [
     {
      "kind": "html",
@@ -2432,7 +2432,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Persentase ikatan protein plasma konstan pada dosis terapeutik: Selama situs ikatan protein plasma belum jenuh (yang merupakan kondisi hampir semua obat pada dosis klinis), persentase obat yang terikat protein tetap sama walaupun dosis diubah — misalnya atenolol terikat 5% pada dosis 100 mg/hari, maka pada dosis 50 mg/hari persentase ikatannya tetap 5%!",
+   "explanation": "**Kenapa benar:** Karena tidak ada eliminasi selama 20 menit, volume distribusi = dosis dibagi konsentrasi plasma = 150 mg dibagi 3 mg/L = 50 L.\n**Opsi lain:** L per menit adalah satuan laju, bukan volume, dan 3 serta 2,5 L tidak sesuai pembagian dosis dengan konsentrasi.",
    "sources": [
     {
      "kind": "html",
@@ -2483,7 +2483,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Persentase ikatan protein plasma konstan pada dosis terapeutik: Selama situs ikatan protein plasma belum jenuh (yang merupakan kondisi hampir semua obat pada dosis klinis), persentase obat yang terikat protein tetap sama walaupun dosis diubah — misalnya atenolol terikat 5% pada dosis 100 mg/hari, maka pada dosis 50 mg/hari persentase ikatannya tetap 5%!",
+   "explanation": "**Kenapa benar:** Karena tidak ada eliminasi selama 20 menit, volume distribusi = dosis dibagi konsentrasi plasma = 150 mg dibagi 3 mg/L = 50 L.\n**Opsi lain:** L per menit adalah satuan laju, bukan volume, dan 3 serta 2,5 L tidak sesuai pembagian dosis dengan konsentrasi.",
    "sources": [
     {
      "kind": "html",
@@ -2534,7 +2534,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Aspek pertimbangan klinis: Dalam pemilihan obat rasional (P-drug: Efficacy, Safety, Suitability, Cost), interaksi obat (bersama kontraindikasi & kondisi khusus pasien) termasuk dalam aspek Suitability (kesesuaian dengan pasien)!",
+   "explanation": "**Kenapa benar:** Dalam pemilihan obat rasional (efficacy, safety, suitability, cost), interaksi obat bersama kontraindikasi dan kondisi khusus pasien dinilai pada aspek suitability, yaitu kecocokan obat dengan pasien.\n**Opsi lain:** efficacy menilai kemampuan obat menimbulkan efek, safety menilai efek samping, potency adalah ukuran dosis, dan cost menilai biaya.",
    "sources": [
     {
      "kind": "html",
@@ -2585,7 +2585,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Interaksi farmakodinamik terjadi ketika dua obat (atau obat dan makanan) bekerja pada reseptor atau jalur fisiologis yang sama/berlawanan tanpa mengubah kadar darah satu sama lain. Aspirin mengurangi efek antihipertensi propranolol & tiazid, meningkatkan perdarahan gaster (+ steroid) & perdarahan (+ warfarin).",
+   "explanation": "**Kenapa benar:** Aspirin (penghambat prostaglandin) mengurangi efek antihipertensi propranolol dan tiazid, serta menambah risiko perdarahan lambung bersama kortikosteroid. Pernyataan aspirin–warfarin salah karena aspirin menambah risiko perdarahan, bukan mengurangi efek antikoagulan.\n**Opsi lain:** jawaban yang memasukkan pernyataan warfarin salah, dan jawaban yang melewatkan salah satu pernyataan benar tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -2636,7 +2636,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pengikatan oleh resin asam empedu: Cholestyramine mengikat obat bermuatan negatif di usus sehingga mengganggu absorpsi Furosemide dan Warfarin — pisahkan pemberian 1 jam sebelum atau 3–4 jam sesudah resin.",
+   "explanation": "**Kenapa benar:** Kolestiramin adalah resin pengikat asam empedu yang bermuatan positif sehingga mengikat obat bermuatan negatif di usus (furosemid, warfarin) dan menghambat absorpsinya; beri jarak 1 jam sebelum atau 3 sampai 4 jam sesudah resin.\n**Opsi lain:** niasin, ezetimib, simvastatin, dan gemfibrozil tidak mengikat obat di lumen usus.",
    "sources": [
     {
      "kind": "html",
@@ -2687,7 +2687,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pengikatan oleh resin asam empedu: Cholestyramine mengikat obat bermuatan negatif di usus sehingga mengganggu absorpsi Furosemide dan Warfarin — pisahkan pemberian 1 jam sebelum atau 3–4 jam sesudah resin.",
+   "explanation": "**Kenapa benar:** Kolestiramin adalah resin pengikat asam empedu yang bermuatan positif sehingga mengikat obat bermuatan negatif di usus (warfarin, furosemid) dan menghambat absorpsinya; beri jarak 1 jam sebelum atau 3 sampai 4 jam sesudah resin.\n**Opsi lain:** simvastatin, niasin, ezetimib, dan gemfibrozil tidak mengikat obat di lumen usus.",
    "sources": [
     {
      "kind": "html",
@@ -2738,7 +2738,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kalsium dapat berikatan dengan levofloksasin atau tetrasiklin di saluran cerna dan membentuk kompleks yang sulit diserap. Akibatnya, jumlah antibiotik yang mencapai sirkulasi berkurang meskipun dosis yang diminum tetap. Interaksi ini merupakan interaksi farmakokinetik pada tahap absorpsi, berbeda dari interaksi yang langsung mengubah kerja reseptor.",
+   "explanation": "**Kenapa benar:** Kalsium divalen membentuk kompleks kelat dengan levofloksasin di saluran cerna sehingga antibiotik sulit diserap dan kadar sistemiknya turun; ini interaksi farmakokinetik pada tahap absorpsi, dengan antibiotik sebagai obat yang terganggu.\n**Opsi lain:** arahnya terbalik pada opsi bahwa levofloksasin mengganggu kalsium; parasetamol tidak berikatan dengan kalsium maupun levofloksasin.",
    "sources": [
     {
      "kind": "html",
@@ -2789,7 +2789,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Siklosporin (Cyclosporine) adalah imunosupresan inhibitor kalsineurin yang bersifat sangat nefrotoksik (vasokonstriksi arteriol aferen ginjal). Kombinasi dengan obat nefrotoksik lain seperti aminoglikosida dan amfoterisin B memicu gagal ginjal akut sehingga tidak boleh dikonsumsi bersamaan.",
+   "explanation": "**Kenapa benar:** Siklosporin menghambat kalsineurin dan menyebabkan vasokonstriksi arteriol aferen ginjal sehingga nefrotoksik; bila dikombinasikan dengan aminoglikosida atau amfoterisin B yang juga nefrotoksik, risiko gagal ginjal akut meningkat.\n**Opsi lain:** azatioprin dan mikofenolat terutama menekan sumsum tulang dan saluran cerna, serta sirolimus tidak memiliki nefrotoksisitas sekuat siklosporin; takrolimus juga nefrotoksik tetapi yang disebut klasik dalam interaksi ini adalah siklosporin.",
    "sources": [
     {
      "kind": "html",
@@ -2840,7 +2840,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Allopurinol + Azathioprine — Allopurinol menghambat xantin oksidase (enzim pemecah 6-merkaptopurin) — Meningkatkan metabolit aktif & toksisitas (mielosupresi) Azathioprine.",
+   "explanation": "**Kenapa benar:** Allopurinol menghambat xantin oksidase, enzim yang memecah 6-merkaptopurin (metabolit aktif azatioprin), sehingga kadar metabolit aktif naik dan risiko mielosupresi meningkat.\n**Opsi lain:** prednison, sirolimus, klorokuin, dan metotreksat tidak menghambat xantin oksidase sehingga tidak menaikkan metabolit aktif azatioprin.",
    "sources": [
     {
      "kind": "html",
@@ -2891,7 +2891,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kombinasi peningkatan efek samping: (1) Azathioprine + Allopurinol (mielosupresi), (2) Digoxin + Erythromycin (toksisitas digoksin via P-gp & flora usus E. lentum), (3) Simvastatin + Gemfibrozil (miopati/rabdomiolisis). (Antasida + sulfonilurea tidak meningkatkan efek samping toksik).",
+   "explanation": "**Kenapa benar:** Azatioprin dengan allopurinol menaikkan toksisitas (mielosupresi) lewat penghambatan xantin oksidase, digoksin dengan eritromisin menaikkan kadar digoksin lewat gangguan flora usus dan P-gp, dan simvastatin dengan gemfibrozil menaikkan risiko miopati dan rabdomiolisis.\n**Opsi lain:** antasida dan sulfonilurea tidak dianggap interaksi yang meningkatkan efek samping dalam kunci, sehingga jawaban yang memasukkannya salah.",
    "sources": [
     {
      "kind": "html",
@@ -2942,7 +2942,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jawaban lengkap: Tacrolimus (efek neurotoxic). Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Tacrolimus + Phenytoin — Interaksi farmakokinetik/metabolisme (CYP3A4) & toksisitas SSP — Meningkatkan risiko neurotoksisitas dan kejang (seizure).",
+   "explanation": "**Kenapa benar:** Takrolimus bersifat neurotoksik (tremor, kejang), sehingga kombinasi dengan fenitoin sebagai antiepilepsi dikaitkan dengan neurotoksisitas dan kejang.\n**Opsi lain:** basiliksimab, mikofenolat, sirolimus, dan azatioprin tidak memiliki profil neurotoksik khas dalam interaksi ini.\n**Catatan:** mekanisme interaksi pastinya tidak sepenuhnya jelas karena fenitoin menginduksi CYP3A4 yang menurunkan kadar takrolimus; kunci mengacu pada neurotoksisitas khas takrolimus.",
    "sources": [
     {
      "kind": "html",
@@ -2993,7 +2993,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Ketoconazole + Aminophylline — Ketoconazole menghambat metabolisme Aminophylline di hepar (inhibitor CYP) — Kadar aminofilin/teofilin melonjak → takiaritmia hebat.",
+   "explanation": "**Kenapa benar:** Ketokonazol menghambat enzim CYP hati yang memetabolisme aminofilin atau teofilin, sehingga kadarnya melonjak dan memicu takiaritmia.\n**Opsi lain:** hipersensitivitas jantung, pergeseran ikatan albumin, dan hambatan sekresi tubulus tidak menjelaskan lonjakan kadar teofilin; aminofilin memang menghambat fosfodiesterase, tetapi itu efeknya sendiri, bukan efek ketokonazol.",
    "sources": [
     {
      "kind": "html",
@@ -3044,7 +3044,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Ketoconazole + Aminophylline — Ketoconazole menghambat metabolisme Aminophylline di hepar (inhibitor CYP) — Kadar aminofilin/teofilin melonjak → takiaritmia hebat.",
+   "explanation": "**Kenapa benar:** Ketokonazol menghambat enzim CYP hati yang memetabolisme aminofilin atau teofilin, sehingga kadarnya melonjak dan memicu takiaritmia.\n**Opsi lain:** hipersensitivitas jantung, pergeseran ikatan albumin, dan hambatan sekresi tubulus tidak menjelaskan lonjakan kadar teofilin; penghambatan fosfodiesterase adalah kerja aminofilin sendiri, bukan ketokonazol.",
    "sources": [
     {
      "kind": "html",
@@ -3095,7 +3095,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Ketoconazole + Aminophylline — Ketoconazole menghambat metabolisme Aminophylline di hepar (inhibitor CYP) — Kadar aminofilin/teofilin melonjak → takiaritmia hebat.",
+   "explanation": "**Kenapa benar:** Ketokonazol menghambat enzim CYP hati yang memetabolisme aminofilin atau teofilin, sehingga kadarnya melonjak dan memicu takiaritmia.\n**Opsi lain:** hipersensitivitas jantung, pergeseran ikatan albumin, dan hambatan sekresi tubulus tidak menjelaskan lonjakan kadar teofilin; penghambatan fosfodiesterase adalah kerja aminofilin sendiri, bukan ketokonazol.",
    "sources": [
     {
      "kind": "html",
@@ -3146,7 +3146,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Ketoconazole + Astemizole / Terfenadine — Ketoconazole menghambat metabolisme antihistamin non-sedatif (CYP3A4) — Kardiotoksisitas / aritmia fatal (pemanjangan QT / Torsades de pointes).",
+   "explanation": "**Kenapa benar:** Astemizol dan terfenadin dimetabolisme CYP3A4; ketokonazol menghambat enzim itu sehingga kadar antihistamin naik dan memanjangkan interval QT, menimbulkan aritmia fatal.\n**Opsi lain:** mikafungin, terbinafin, nistatin, dan griseofulvin tidak menghambat CYP3A4 sekuat azol sehingga tidak memicu kardiotoksisitas ini.",
    "sources": [
     {
      "kind": "html",
@@ -3197,7 +3197,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Erythromycin + Theophylline — Erythromycin adalah inhibitor CYP450 — Memicu intoksikasi akut Theophylline.",
+   "explanation": "**Kenapa benar:** Eritromisin menghambat CYP3A4 sehingga menaikkan kadar obat yang dimetabolismenya (misalnya teofilin) dan memicu toksisitas.\n**Opsi lain:** fenobarbital, fenitoin, rifampisin, dan karbamazepin adalah penginduksi CYP yang mempercepat metabolisme obat lain.",
    "sources": [
     {
      "kind": "html",
@@ -3248,7 +3248,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Amiodarone / Procainamide / Fenobarbital + Warfarin — Amiodarone = inhibitor CYP (bukan induser) → ↑ perdarahan (jangan dikombinasi warfarin); Procainamide tidak hambat/induksi CYP; Fenobarbital = induser CYP & Cholestyramine = hambat absorpsi — Fenobarbital & Cholestyramine menurunkan efikasi Warfarin; Amiodaron & Fenilbutazon justru meningkatkan efek/perdarahan warfarin.",
+   "explanation": "**Kenapa benar:** Amiodaron adalah penghambat enzim CYP (bukan penginduksi) sehingga menaikkan kadar warfarin dan risiko perdarahan.\n**Opsi lain:** fenobarbital, fenitoin, dan karbamazepin adalah penginduksi klasik CYP; prokainamid tidak memengaruhi CYP.\n**Catatan:** prokainamid juga tidak menginduksi CYP; kunci memilih amiodaron karena ia penghambat, bukan penginduksi.",
    "sources": [
     {
      "kind": "html",
@@ -3299,7 +3299,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Amiodarone / Procainamide / Fenobarbital + Warfarin — Amiodarone = inhibitor CYP (bukan induser) → ↑ perdarahan (jangan dikombinasi warfarin); Procainamide tidak hambat/induksi CYP; Fenobarbital = induser CYP & Cholestyramine = hambat absorpsi — Fenobarbital & Cholestyramine menurunkan efikasi Warfarin; Amiodaron & Fenilbutazon justru meningkatkan efek/perdarahan warfarin.",
+   "explanation": "**Kenapa benar:** Amiodaron menghambat CYP yang memetabolisme warfarin (CYP2C9) sehingga kadar warfarin naik dan risiko perdarahan meningkat, jadi tidak boleh dikombinasi.\n**Opsi lain:** fenitoin, karbamazepin, dan fenobarbital menginduksi CYP sehingga menurunkan efek warfarin, dan prokainamid tidak memengaruhi CYP.",
    "sources": [
     {
      "kind": "html",
@@ -3329,7 +3329,7 @@
    "stem": "Xeno (50 tahun) dengan warfarin. Obat yang tidak menghambat CYP, buat dikasi kombinasi warfarin?",
    "options": [],
    "answer": null,
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Karena ketokonazol menghambat enzim CYP450 hati yang memetabolisme aminofilin/teofilin, sehingga kadar aminofilin melonjak tajam mencapai ambang kardiotoksik.",
+   "explanation": "**Kenapa benar:** Soal ini tidak memiliki pilihan jawaban di sumber. Secara konsep, pada pasien warfarin, obat yang aman dikombinasikan adalah yang tidak menghambat CYP2C9 atau CYP3A4, misalnya prokainamid, sedangkan amiodaron, azol, eritromisin, dan metronidazol menghambat CYP dan menaikkan risiko perdarahan.\n**Opsi lain:** penginduksi CYP seperti fenobarbital dan rifampisin menurunkan efek warfarin sehingga dosis perlu disesuaikan.\n**Catatan:** kunci kosong dan pilihan tidak tersedia; penjelasan lama membahas ketokonazol dan aminofilin dan tidak sesuai soal ini.",
    "sources": [
     {
      "kind": "html",
@@ -3380,7 +3380,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Amiodarone / Procainamide / Fenobarbital + Warfarin — Amiodarone = inhibitor CYP (bukan induser) → ↑ perdarahan (jangan dikombinasi warfarin); Procainamide tidak hambat/induksi CYP; Fenobarbital = induser CYP & Cholestyramine = hambat absorpsi — Fenobarbital & Cholestyramine menurunkan efikasi Warfarin; Amiodaron & Fenilbutazon justru meningkatkan efek/perdarahan warfarin.",
+   "explanation": "**Kenapa benar:** Fenobarbital menginduksi CYP sehingga mempercepat metabolisme warfarin, dan kolestiramin mengikat warfarin di usus sehingga absorpsi turun; keduanya menurunkan efikasi.\n**Opsi lain:** fenilbutazon (menggeser ikatan protein dan menghambat metabolisme) dan amiodaron (menghambat CYP) justru menaikkan efek dan risiko perdarahan.",
    "sources": [
     {
      "kind": "html",
@@ -3431,7 +3431,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Calcium polycarbophil + Tetracycline: Pada pasien yang sedang minum tetrasiklin lalu konstipasi, hindari pencahar Calcium polycarbophil karena ion Ca²⁺ mengkelat dan menurunkan absorpsi tetrasiklin (pilih laktulosa/sorbitol/senna).",
+   "explanation": "**Kenapa benar:** Kalsium polikarbofil melepas ion kalsium yang mengkelat tetrasiklin di usus sehingga absorpsinya turun; pada pasien yang meminum tetrasiklin, pencahar ini sebaiknya dihindari.\n**Opsi lain:** laktulosa, sorbitol (osmotik), dan senna (stimulan) tidak mengandung kation yang mengkelat; kalsium dokusat hampir tidak diserap tetapi kunci memilih polikarbofil sebagai yang kalsiumnya paling mengganggu.",
    "sources": [
     {
      "kind": "html",
@@ -3482,7 +3482,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Calcium polycarbophil + Tetracycline: Pada pasien yang sedang minum tetrasiklin lalu konstipasi, hindari pencahar Calcium polycarbophil karena ion Ca²⁺ mengkelat dan menurunkan absorpsi tetrasiklin (pilih laktulosa/sorbitol/senna).",
+   "explanation": "**Kenapa benar:** Kalsium polikarbofil melepas ion kalsium yang mengkelat tetrasiklin di usus sehingga absorpsinya turun; pada pasien yang meminum tetrasiklin, pencahar ini sebaiknya dihindari.\n**Opsi lain:** laktulosa, sorbitol (osmotik), dan senna (stimulan) tidak mengandung kation yang mengkelat; kalsium dokusat hampir tidak diserap tetapi kunci memilih polikarbofil sebagai yang kalsiumnya paling mengganggu.",
    "sources": [
     {
      "kind": "html",
@@ -3533,7 +3533,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Bila pasien mengonsumsi makanan/minuman kaya tiramin (mis. anggur merah / red wine, keju fermentasi tua), tiramin gagal dipecah di usus → masuk sirkulasi → memicu pelepasan masif norepinefrin → krisis hipertensi berat (TD 190/135 mmHg, sakit kepala parah, nyeri dada)! (SSRI seperti fluoxetine/sertraline dan TCA seperti amitriptyline/doxepin TIDAK menyebabkan reaksi tiramin).",
+   "explanation": "**Kenapa benar:** Penghambat MAO seperti tranilsipromin mencegah pemecahan tiramin di usus dan hati; tiramin dari makanan fermentasi seperti anggur merah dan keju tua melepaskan norepinefrin masif sehingga terjadi krisis hipertensi.\n**Opsi lain:** roti gandum, salad, salmon panggang, dan kue cokelat tidak kaya tiramin sehingga tidak memicu krisis.",
    "sources": [
     {
      "kind": "html",
@@ -3584,7 +3584,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Bila pasien mengonsumsi makanan/minuman kaya tiramin (mis. anggur merah / red wine, keju fermentasi tua), tiramin gagal dipecah di usus → masuk sirkulasi → memicu pelepasan masif norepinefrin → krisis hipertensi berat (TD 190/135 mmHg, sakit kepala parah, nyeri dada)! (SSRI seperti fluoxetine/sertraline dan TCA seperti amitriptyline/doxepin TIDAK menyebabkan reaksi tiramin).",
+   "explanation": "**Kenapa benar:** Penghambat MAO seperti tranilsipromin mencegah pemecahan tiramin di usus dan hati; tiramin dari makanan fermentasi seperti anggur merah dan keju tua melepaskan norepinefrin masif sehingga terjadi krisis hipertensi.\n**Opsi lain:** roti gandum, salad, salmon panggang, dan kue cokelat tidak kaya tiramin sehingga tidak memicu krisis.",
    "sources": [
     {
      "kind": "html",
@@ -19569,7 +19569,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Malaria P. vivax (dan P. ovale) — Chloroquine + Primaquine (atau ACT + Primaquine di daerah resisten klorokuin) — Klorokuin membunuh fase darah; Primaquine (14 hari) wajib untuk membunuh hipnozoit di hati agar tidak relaps! KI primakuin: kehamilan dan defisiensi G6PD (hemolisis berat).",
+   "explanation": "**Kenapa benar:** Kasus mengarah ke anemia hemolitik setelah klorokuin pada defisiensi G6PD: eritrosit yang kekurangan G6PD tidak dapat menahan stres oksidatif dari obat sehingga hemoglobin mengendap dan sel lisis.\n**Opsi lain:** glukuronosiltransferase terkait ikterus pada bayi, NADH-methemoglobin reduktase terkait methemoglobinemia, pseudokolinesterase terkait apnea pada suksinilkolin, dan N-asetiltransferase terkait asetilasi isoniazid.",
    "sources": [
     {
      "kind": "html",
