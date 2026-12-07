@@ -12046,7 +12046,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fase intensif (2 bulan / min. 8 minggu): RHZE (Rifampin + Isoniazid + Pyrazinamide + Ethambutol) setiap hari. Penambahan Pyrazinamide (PZA / Z) yang mensterilkan kuman intraseluler di lisosom asam memungkinkan durasi total dipersingkat dari 9 bulan menjadi 6 bulan! Jika PZA dihentikan karena hepatotoksisitas, lama pengobatan memanjang.",
+   "explanation": "**Kenapa benar:** Infeksi TB laten pada kontak dewasa diterapi pencegahan dengan isoniazid + rifampisin harian selama 3 bulan, yang mengurangi risiko menjadi TB aktif.\n**Opsi lain:** Isoniazid mingguan tidak baku dan isoniazid sendiri butuh 6 sampai 9 bulan. Isoniazid dengan rifabutin mingguan bukan regimen standar. Rifampisin tunggal dipakai 4 bulan, bukan 6. Rifabutin tunggal tidak lazim.",
    "sources": [
     {
      "kind": "html",
@@ -12081,7 +12081,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Triazol: Itraconazole — Hambat CYP51 — Lipofilik, ikatan protein 99,8%, kapsul butuh makanan & asam lambung, penetrasi CSF sangat rendah, t½ lebih panjang (34-42 jam), eliminasi hati; tidak menyebabkan gangguan hormonal seperti ketokonazol — Kandidiasis esofagus oral, sporotrikosis, histoplasmosis, aspergilosis kronis. ES: hepatotoksik, inotropik negatif (hati-hati gagal jantung), inhibitor kuat CYP3A4.",
+   "explanation": "**Kenapa benar:** Itrakonazol memiliki bioavailabilitas yang lebih baik dan lebih dapat diandalkan dibanding ketokonazol, juga lebih selektif pada sitokrom jamur sehingga tidak menekan steroid manusia, dan waktu paruhnya lebih panjang.\n**Opsi lain:** Soal hanya mencatat satu pilihan.\n**Catatan:** Kunci belum ditetapkan di sumber. Soal tanpa pilihan lengkap; kunci teks bebas.",
    "sources": [
     {
      "kind": "html",
@@ -12120,7 +12120,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Sel jamur adalah eukariot (lebih mirip sel manusia daripada bakteri), tetapi punya dua pembeda besar: membran sel jamur memakai ergosterol (manusia memakai kolesterol) dan dinding sel jamur tersusun dari kitin & β-(1,3)-D-glukan (manusia tidak punya dinding sel, slide 18). Triazol: Voriconazole & Posaconazole — Hambat CYP51 — Voriconazole: penetrasi CSF baik, PK nonlinier; Posaconazole: profilaksis/mukormikosis — Voriconazole = pilihan utama aspergilosis invasif (ES khas: gangguan penglihatan, fotosensitivitas, QT).",
+   "explanation": "**Kenapa benar:** Aspergilosis invasif diobati azol generasi baru dengan aktivitas anti-Aspergillus: vorikonazol sebagai pilihan utama, atau itrakonazol dan posakonazol.\n**Opsi lain:** Ketokonazol dan flukonazol tidak cukup aktif terhadap Aspergillus.\n**Catatan:** Kunci belum ditetapkan di sumber. Soal tanpa pilihan lengkap; vorikonazol adalah pilihan utama.",
    "sources": [
     {
      "kind": "html",
@@ -12159,7 +12159,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Sel jamur adalah eukariot (lebih mirip sel manusia daripada bakteri), tetapi punya dua pembeda besar: membran sel jamur memakai ergosterol (manusia memakai kolesterol) dan dinding sel jamur tersusun dari kitin & β-(1,3)-D-glukan (manusia tidak punya dinding sel, slide 18). Aspergillosis = voriconazole / micafungin; Onikomikosis (tinea unguium) = terbinafine oral; Tinea kapitis (gray patch) = griseofulvin oral.",
+   "explanation": "**Kenapa benar:** Gray patch (tinea capitis) memerlukan antijamur sistemik yang masuk ke folikel rambut: griseofulvin oral adalah pilihan lazim, dengan terbinafin sebagai alternatif.\n**Opsi lain:** Ketokonazol oral kurang efektif dan hepatotoksik sehingga tidak dipakai rutin.\n**Catatan:** Kunci belum ditetapkan di sumber. Soal tanpa pilihan lengkap (opsi C tidak tercatat); griseofulvin lazim untuk tinea kapitis.",
    "sources": [
     {
      "kind": "html",
@@ -12210,7 +12210,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "NRTI (Nucleoside/Nucleotide RT Inhibitor) — Tenofovir (TDF/TAF), Lamivudine (3TC), Emtricitabine, Zidovudine (AZT), Stavudine, Didanosine — Menghambat reverse transcriptase (DNA polimerase bergantung RNA) dengan chain termination — TDF: pantau ginjal & tulang. Zidovudine (AZT): dipakai pada profilaksis penularan ibu hamil ke bayi dan backbone alternatif; ES khas = supresi sumsum tulang (anemia, trombositopenia, neutropenia).",
+   "explanation": "**Kenapa benar:** Zidovudin menekan sumsum tulang (toksisitas hematologi yang bergantung dosis dan lama terapi) sehingga menimbulkan anemia, neutropenia, dan trombositopenia, sehingga hitung darah perlu dipantau.\n**Opsi lain:** Insomnia bukan efek yang khas untuk zidovudin; efek SSP yang lebih sering adalah sakit kepala, sedangkan miopati dan asidosis laktat terjadi pada pemakaian lama.",
    "sources": [
     {
      "kind": "html",
@@ -12261,7 +12261,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "PEG-Interferon alfa-2a (SC 1×/minggu, 48 minggu): merangsang respons imun antivirus inang (menghambat transkripsi, translasi, sintesis protein, dan pematangan virus baru — ). ES: gejala mirip flu, sitopenia, gangguan mood/tiroid; hindari pada sirosis dekompensata.",
+   "explanation": "**Kenapa benar:** Interferon mengikat reseptornya dan memicu protein antivirus yang menurunkan transkripsi dan translasi RNA virus, menghambat sintesis protein, dan mengganggu pematangan partikel virus baru.\n**Opsi lain:** Tidak ada pernyataan yang salah: seluruh mekanisme tersebut dikaitkan dengan interferon.",
    "sources": [
     {
      "kind": "html",
@@ -12312,7 +12312,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Virus adalah parasit intraseluler obligat (DNA atau RNA) tanpa dinding sel dan tanpa ribosom sendiri—itulah mengapa antibiotik tidak mempan terhadap virus. Zanamivir — Menghambat neuraminidase influenza A & B — Inhalasi — Influenza; ES: bronkospasme (hindari pada asma/PPOK, slide 6).",
+   "explanation": "**Kenapa benar:** Zanamivir bioavailabilitas oralnya sangat buruk sehingga diberikan secara inhalasi untuk mencapai saluran napas tempat virus influenza bereplikasi.\n**Opsi lain:** Rute oral, IV, IM, dan SC tidak dipakai untuk zanamivir.",
    "sources": [
     {
      "kind": "html",
@@ -12347,7 +12347,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "NRTI (Nucleoside/Nucleotide RT Inhibitor) — Tenofovir (TDF/TAF), Lamivudine (3TC), Emtricitabine, Zidovudine (AZT), Stavudine, Didanosine — Menghambat reverse transcriptase (DNA polimerase bergantung RNA) dengan chain termination — TDF: pantau ginjal & tulang. Zidovudine (AZT): dipakai pada profilaksis penularan ibu hamil ke bayi dan backbone alternatif; ES khas = supresi sumsum tulang (anemia, trombositopenia, neutropenia).",
+   "explanation": "**Kenapa benar:** Zidovudin adalah analog nukleosida (NRTI) yang setelah difosforilasi dipakai oleh enzim reverse transcriptase HIV, yaitu DNA polimerase yang bergantung RNA, lalu menghentikan pemanjangan rantai DNA.\n**Opsi lain:** Soal hanya mencatat satu pilihan.\n**Catatan:** Istilah yang lebih tepat adalah reverse transcriptase (DNA polimerase tergantung RNA).",
    "sources": [
     {
      "kind": "html",
@@ -12398,7 +12398,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "NRTI (Nucleoside/Nucleotide RT Inhibitor) — Tenofovir (TDF/TAF), Lamivudine (3TC), Emtricitabine, Zidovudine (AZT), Stavudine, Didanosine — Menghambat reverse transcriptase (DNA polimerase bergantung RNA) dengan chain termination — TDF: pantau ginjal & tulang. Zidovudine (AZT): dipakai pada profilaksis penularan ibu hamil ke bayi dan backbone alternatif; ES khas = supresi sumsum tulang (anemia, trombositopenia, neutropenia).",
+   "explanation": "**Kenapa benar:** Zidovudin adalah NRTI yang dipakai pada ibu hamil HIV untuk mencegah penularan ke bayi.\n**Opsi lain:** Efavirenz, nevirapin, dan delavirdin adalah NNRTI. Indinavir adalah penghambat protease.",
    "sources": [
     {
      "kind": "html",
@@ -12449,7 +12449,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Virus adalah parasit intraseluler obligat (DNA atau RNA) tanpa dinding sel dan tanpa ribosom sendiri—itulah mengapa antibiotik tidak mempan terhadap virus. Dalam soal ini, pilihan yang sesuai adalah Ganciclovir.",
+   "explanation": "**Kenapa benar:** Gansiklovir difosforilasi oleh kinase virus CMV (UL97), diserap buruk dari saluran cerna, dan menekan sumsum tulang sehingga menimbulkan neutropenia.\n**Opsi lain:** Sidofovir tidak butuh enzim virus dan nefrotoksik. Famsiklovir dan valasiklovir adalah prodrug untuk HSV dan VZV dengan absorpsi oral baik. Asiklovir tidak aktif terhadap CMV karena butuh kinase timidin yang tidak dimiliki CMV.",
    "sources": [
     {
      "kind": "html",
@@ -12500,7 +12500,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Kemoprofilaksis daerah resisten klorokuin (mis. Flores) — Doxycycline (dosis harian: 1-2 hari sebelum s.d. 4 minggu sesudah), Atovaquone-Proguanil (harian: 1 hari sebelum s.d. 1 minggu sesudah), Mefloquine (mingguan: 1 minggu sebelum s.d. 4 minggu sesudah), atau Primaquine (harian: 1 hari sebelum s.d. 1 minggu sesudah) — Chloroquine hanya untuk daerah sensitif klorokuin. Perhatikan lama minum sesudah pulang: Doxycycline & Mefloquine = 4 minggu; Atovaquone-Proguanil & Primaquine = 1 minggu!",
+   "explanation": "**Kenapa benar:** Untuk daerah resisten klorokuin, doksisiklin harian dimulai 1 sampai 2 hari sebelum dan dilanjutkan 4 minggu setelah meninggalkan daerah endemis, karena stadium hati masih perlu ditutup.\n**Opsi lain:** Atovakuon tunggal tidak cukup dan jadwal 1 minggu sebelum salah. Klindamisin tidak dipakai untuk profilaksis. Klorokuin gagal di daerah resisten. Proguanil tunggal kurang efektif dan tidak dipakai.",
    "sources": [
     {
      "kind": "html",
@@ -12551,7 +12551,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Cacing parasit (helminthes) terbagi menjadi tiga kelompok besar dengan target obat berbeda: nematoda (cacing gilig: Enterobius / kremi, Ascaris, cacing tambang, filaria), cestoda (cacing pita: Taenia), dan trematoda (cacing isap: Schistosoma). Taeniasis: praziquantel & niclosamide; Skistosomiasis: praziquantel & oxamniquine.",
+   "explanation": "**Kenapa benar:** Niklosamid dan prazikuantel adalah obat utama untuk taeniasis usus karena membunuh cacing pita dewasa.\n**Opsi lain:** Albendazol juga aktif terhadap Taenia (terutama neurosistiserkosis) tetapi bukan pilihan utama taeniasis usus. Mebendazol tidak dipilih.\n**Catatan:** Albendazol juga aktif terhadap Taenia; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -12594,7 +12594,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Malaria P. falciparum (resisten klorokuin) — ACT (Artemisinin-based Combination Therapy): Dihydroartemisinin-piperaquine (DHP) + Primaquine (standar Indonesia) atau Artesunat + Amodiakuin/Lumefantrin + Primaquine — Artemisinin membunuh skizon darah sangat cepat; obat pasangan mencegah resistensi; primakuin (dosis tunggal) sebagai gametosida memutus penularan.",
+   "explanation": "**Kenapa benar:** Malaria falciparum tanpa komplikasi diterapi kombinasi berbasis artemisinin (ACT) agar parasit cepat bersih dan resistensi tertunda. Primakuin ditambahkan untuk membunuh gametosit.\n**Opsi lain:** Kuinin + doksisiklin + primakuin adalah alternatif bila ACT tidak tersedia. Klorokuin + primakuin gagal karena P. falciparum umumnya resisten. Artemisinin tunggal dengan kuinin-doksisiklin bukan pasangan baku.\n**Catatan:** Pasangan baku adalah artemeter-lumefantrin, sedangkan sumber menulis artesunat-lumefantrin. Opsi dengan istilah 'Lefu' juga tidak jelas.",
    "sources": [
     {
      "kind": "html",
@@ -12637,7 +12637,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Malaria P. vivax (dan P. ovale) — Chloroquine + Primaquine (atau ACT + Primaquine di daerah resisten klorokuin) — Klorokuin membunuh fase darah; Primaquine (14 hari) wajib untuk membunuh hipnozoit di hati agar tidak relaps! KI primakuin: kehamilan dan defisiensi G6PD (hemolisis berat).",
+   "explanation": "**Kenapa benar:** Plasmodium vivax masih peka klorokuin yang membunuh skizon darah, ditambah primakuin untuk membunuh hipnozoit hati sehingga mencegah relaps.\n**Opsi lain:** Kuinin + doksisiklin dan artesunat + 'lefu' adalah regimen falciparum atau alternatif. Artemeter-lumefantrin dan artesunat + SP juga regimen falciparum tanpa komponen hipnozoit pada pilihan ini.",
    "sources": [
     {
      "kind": "html",
@@ -12672,7 +12672,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Malaria P. falciparum (resisten klorokuin) — ACT (Artemisinin-based Combination Therapy): Dihydroartemisinin-piperaquine (DHP) + Primaquine (standar Indonesia) atau Artesunat + Amodiakuin/Lumefantrin + Primaquine — Artemisinin membunuh skizon darah sangat cepat; obat pasangan mencegah resistensi; primakuin (dosis tunggal) sebagai gametosida memutus penularan.",
+   "explanation": "**Kenapa benar:** Resistensi klorokuin membuat klorokuin gagal, sehingga terapi baku adalah ACT yaitu artemisinin kerja cepat bersama obat mitra kerja panjang untuk membersihkan parasit dan menunda resistensi.\n**Opsi lain:** Kuinin tunggal butuh 7 hari dan sering tidak patuh. Klorokuin dosis tinggi tetap gagal pada strain resisten. Primakuin tunggal hanya menjangkau gametosit dan hipnozoit, bukan skizon darah. Doksisiklin tunggal bekerja terlalu lambat.",
    "sources": [
     {
      "kind": "html",
@@ -12723,7 +12723,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Praziquantel — Meningkatkan permeabilitas membran cacing terhadap Ca²⁺ → kontraksi & paralisis spastik — Pilihan utama semua spesies Schistosoma (skistosomiasis) dan cacing pita (Taenia / taeniasis) — Oral baik; ES: sakit kepala, pusing, nyeri perut.",
+   "explanation": "**Kenapa benar:** Telur Schistosoma di feses dengan diare berdarah berarti skistosomiasis intestinal. Prazikuantel adalah obat pilihan karena membuat cacing paralisis dan kerusakan tegumen.\n**Opsi lain:** Piperazin dan albendazol adalah obat nematoda usus, bukan trematoda darah.\n**Catatan:** Opsi (3) kosong pada soal.",
    "sources": [
     {
      "kind": "html",
@@ -12753,7 +12753,7 @@
    "stem": "Obat chemoprophylaxis ibu hamil? (MALARIA?)",
    "options": [],
    "answer": null,
-   "explanation": "Malaria disebabkan oleh protozoa Plasmodium (P. falciparum paling mematikan dan banyak resisten klorokuin; P. vivax & P. ovale punya fase tidur di hati yang disebut hipnozoit penyebab relaps; P. malariae; P. knowlesi). Kemoprofilaksis malaria IBU HAMIL — Klorokuin (daerah sensitif) atau Meflokuin (daerah resisten) — Hindari Doksisiklin dan Primakuin pada kehamilan!",
+   "explanation": "**Kenapa benar:** Kemoprofilaksis malaria pada kehamilan memakai obat yang aman janin: klorokuin pada daerah sensitif, atau meflokuin pada daerah resisten bila perlu. Doksisiklin dan primakuin dihindari.\n**Opsi lain:** Soal tanpa pilihan.\n**Catatan:** Kunci belum ditetapkan di sumber. Soal tanpa pilihan; kunci teks bebas.",
    "sources": [
     {
      "kind": "html",
@@ -12804,7 +12804,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sel jamur adalah eukariot (lebih mirip sel manusia daripada bakteri), tetapi punya dua pembeda besar: membran sel jamur memakai ergosterol (manusia memakai kolesterol) dan dinding sel jamur tersusun dari kitin & β-(1,3)-D-glukan (manusia tidak punya dinding sel, slide 18). Nystatin (poliena topikal/lokal): efektif untuk Candida saja (TIDAK untuk dermatofit). Tersedia krim, suspensi oral, dan sediaan vagina → pilihan aman kandidiasis vulvovaginal pada ibu hamil karena tidak diserap sistemik!",
+   "explanation": "**Kenapa benar:** Kandidiasis vulvovaginal pada kehamilan diterapi topikal (nistatin) karena azol oral sistemik berpotensi teratogenik.\n**Opsi lain:** Terbinafin tidak aktif untuk Candida. Flukonazol dan itrakonazol oral dihindari pada hamil. Kaspofungin IV untuk kandidiasis invasif.",
    "sources": [
     {
      "kind": "html",
@@ -12855,7 +12855,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pyrantel Pamoate — Agen pemblokir neuromuskular depolarisasi → paralisis spastik cacing — Cacing kremi (Enterobius vermicularis), askariasis, cacing tambang — Absorpsi usus buruk; ES ringan: rasa tidak enak di abdomen, mual, muntah, diare.",
+   "explanation": "**Kenapa benar:** Pirantel pamoat sangat sedikit diserap dari saluran cerna sehingga efek sampingnya terutama ringan: mual, nyeri atau tidak nyaman di perut, dan diare.\n**Opsi lain:** Gangguan penglihatan, pendengaran, atau peningkatan transaminase dan keratinase tidak khas untuk pirantel pamoat.",
    "sources": [
     {
      "kind": "html",
@@ -12906,7 +12906,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Virus adalah parasit intraseluler obligat (DNA atau RNA) tanpa dinding sel dan tanpa ribosom sendiri—itulah mengapa antibiotik tidak mempan terhadap virus. Dalam soal ini, pilihan yang sesuai adalah (1), (3).",
+   "explanation": "**Kenapa benar:** Resep 20 puyer dengan 4 puyer per hari habis dalam 5 hari. Asiklovir dipakai untuk varisela (VZV) dan herpes.\n**Opsi lain:** Setiap puyer tetap 200 mg, bukan 10 mg. Asiklovir adalah analog guanosin penghambat DNA polimerase virus herpes dan bukan NRTI (NRTI untuk HIV).",
    "sources": [
     {
      "kind": "html",
@@ -12957,7 +12957,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Permethrin krim 5% (pilihan utama topikal untuk skabies & pedikulosis): melumpuhkan saraf parasit lewat kanal Na⁺. Aturan pakai skabies: dioleskan ke seluruh tubuh (dari leher ke bawah, bukan hanya pada lesi!) sekali saja, lalu dibilas minimal setelah 8-14 jam (dapat diulang 1 minggu kemudian bila perlu).",
+   "explanation": "**Kenapa benar:** Lindan dan permetrin dipakai topikal untuk skabies dan pedikulosis pubis (kutu kemaluan).\n**Opsi lain:** Ivermektin diminum, bukan dioleskan, untuk skabies. Kortikosteroid hanya mengurangi gatal. Sulfur, klorokuin, dan hidrokortison bukan terapi topikal pedikulosis yang tepat.",
    "sources": [
     {
      "kind": "html",
@@ -13008,7 +13008,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Malaria disebabkan oleh protozoa Plasmodium (P. falciparum paling mematikan dan banyak resisten klorokuin; P. vivax & P. ovale punya fase tidur di hati yang disebut hipnozoit penyebab relaps; P. malariae; P. knowlesi). Malaria P. falciparum pada IBU HAMIL — Quinine + Clindamycin (terutama trimester 1; ) — Hindari doksisiklin (merusak gigi/tulang janin) dan primakuin (risiko hemolisis janin G6PD).",
+   "explanation": "**Kenapa benar:** Pada hamil 24 minggu (trimester kedua) dengan malaria falciparum, kuinin + klindamisin adalah regimen yang menghindari doksisiklin (merusak tulang dan gigi janin) dan primakuin (hemolisis janin G6PD).\n**Opsi lain:** Klorokuin + dihidroartemisinin dan artesunat + SP bukan kombinasi baku. Kuinin + doksisiklin ditolak karena doksisiklin dikontraindikasikan pada hamil. Artesunat + lumefantrin adalah ACT yang juga sah pada trimester kedua dan ketiga.\n**Catatan:** Pedoman terbaru menganjurkan ACT pada trimester 2 sampai 3 dan kuinin + klindamisin pada trimester 1; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -13059,7 +13059,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "SSRI (lini pertama) — Fluoxetine, sertraline, escitalopram, citalopram, paroxetine, fluvoxamine — Menghambat transporter SERT secara selektif (naikkan 5-HT) — Mual, diare, gangguan tidur, disfungsi seksual, sindrom serotonin, hiponatremia (lansia), risiko perdarahan (+ NSAID/antikoagulan). Fluoxetine t½ sangat panjang → gejala putus obat paling ringan.",
+   "explanation": "**Kenapa benar:** Sertralin dan fluoksetin menghambat ambilan serotonin secara selektif sehingga termasuk SSRI.\n**Opsi lain:** Klorfeniramin adalah antihistamin H1. Imipramin adalah antidepresan trisiklik.\n**Catatan:** Soal tampak salah bab (SSRI, bukan antiinfeksi); kunci sesuai.",
    "sources": [
     {
      "kind": "html",
@@ -13110,7 +13110,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Infeksi ektoparasit kulit yang sering keluar di ujian ada dua: skabies (tungau Sarcoptes scabiei) dan pedikulosis pubis (kutu rambut kemaluan Pthirus pubis, ditandai gatal hebat malam hari dan bintik hitam/black dot pada rambut pubis serta celana dalam). Albendazole BUKAN obat skabies; obat skabies meliputi permetrin, lindane, sulfur, benzil benzoat, dan ivermectin oral.",
+   "explanation": "**Kenapa benar:** Lindan dan permetrin dipakai topikal untuk skabies dan pedikulosis pubis (kutu kemaluan).\n**Opsi lain:** Ivermektin diminum, bukan dioleskan, untuk skabies. Kortikosteroid hanya mengurangi gatal. Sulfur, klorokuin, dan hidrokortison bukan terapi topikal pedikulosis yang tepat.",
    "sources": [
     {
      "kind": "html",
@@ -13161,7 +13161,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Infeksi ektoparasit kulit yang sering keluar di ujian ada dua: skabies (tungau Sarcoptes scabiei) dan pedikulosis pubis (kutu rambut kemaluan Pthirus pubis, ditandai gatal hebat malam hari dan bintik hitam/black dot pada rambut pubis serta celana dalam). Obat skabies lain: Sulfur 2-10% (aman untuk bayi & ibu hamil), Benzil benzoat, Crotamiton, dan Ivermectin oral (untuk skabies berat/berkrusta). Albendazole adalah obat cacing, bukan obat skabies!",
+   "explanation": "**Kenapa benar:** Albendazol adalah antihelmintik dan tidak dipakai untuk skabies yang disebabkan tungau Sarcoptes scabiei.\n**Opsi lain:** Sulfur 2 persen, ivermektin, benzil benzoat, dan permetrin semuanya skabisid.",
    "sources": [
     {
      "kind": "html",
@@ -13212,7 +13212,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sel jamur adalah eukariot (lebih mirip sel manusia daripada bakteri), tetapi punya dua pembeda besar: membran sel jamur memakai ergosterol (manusia memakai kolesterol) dan dinding sel jamur tersusun dari kitin & β-(1,3)-D-glukan (manusia tidak punya dinding sel, slide 18).",
+   "explanation": "**Kenapa benar:** Amfoterisin B mengikat ergosterol membran jamur dan membentuk pori sehingga komponen intrasel bocor, dan tersedia IV untuk infeksi jamur sistemik.\n**Opsi lain:** Terbinafin menghambat skualen epoksidase. Griseofulvin mengganggu mikrotubulus. Nistatin dan klotrimazol tidak dipakai IV.",
    "sources": [
     {
      "kind": "html",
@@ -13263,7 +13263,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Permethrin krim 5% (pilihan utama topikal untuk skabies & pedikulosis): melumpuhkan saraf parasit lewat kanal Na⁺. Aturan pakai skabies: dioleskan ke seluruh tubuh (dari leher ke bawah, bukan hanya pada lesi!) sekali saja, lalu dibilas minimal setelah 8-14 jam (dapat diulang 1 minggu kemudian bila perlu).",
+   "explanation": "**Kenapa benar:** Permetrin krim 5 persen untuk skabies dioleskan sekali ke seluruh tubuh (leher ke bawah), dibiarkan semalaman, dan dibilas minimal setelah 8 jam.\n**Opsi lain:** Mengoleskan hanya pada lesi tidak mengenai tungau di kulit sehat. Mengoleskan tiap malam selama seminggu bukan aturan standar.",
    "sources": [
     {
      "kind": "html",
@@ -13314,7 +13314,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Sel jamur adalah eukariot (lebih mirip sel manusia daripada bakteri), tetapi punya dua pembeda besar: membran sel jamur memakai ergosterol (manusia memakai kolesterol) dan dinding sel jamur tersusun dari kitin & β-(1,3)-D-glukan (manusia tidak punya dinding sel, slide 18).",
+   "explanation": "**Kenapa benar:** Soal bergantung pada gambar obat yang tidak terlampir. Secara konsep, indikasi tergantung obat yang tampak (nistatin untuk kandidiasis mulut dan usus, griseofulvin untuk tinea kapitis, terbinafin untuk onikomikosis, amfoterisin untuk mikosis dalam).\n**Opsi lain:** Tanpa gambar, pilihan tidak dapat dibandingkan.\n**Catatan:** Kunci belum ditetapkan di sumber. Gambar obat tidak terlampir sehingga soal tidak dapat dinilai.",
    "sources": [
     {
      "kind": "html",
@@ -13365,7 +13365,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Asiklovir (Acyclovir) — Menghambat DNA polimerase virus; butuh aktivasi timidin kinase HSV/VZV — Oral, IV, topikal; eliminasi ginjal — HSV (herpes oral/genital), VZV (cacar air/varisela & herpes zoster). ES: mual, kristaluria/cedera ginjal (terutama IV). Tidak bekerja untuk HIV (HIV tidak punya timidin kinase).",
+   "explanation": "**Kenapa benar:** Vesikel bergerombol pada vulva menandakan herpes simpleks genital. Asiklovir difosforilasi oleh kinase timidin virus lalu menghambat DNA polimerase virus sehingga sintesis DNA virus terhenti.\n**Opsi lain:** Amantadin mencegah uncoating virus influenza A. Ribavirin adalah analog guanosin untuk RSV dan hepatitis C. Zidovudin adalah NRTI untuk HIV. Indinavir adalah penghambat protease HIV.",
    "sources": [
     {
      "kind": "html",
@@ -13416,7 +13416,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kemoprofilaksis daerah resisten klorokuin (mis. Flores) — Doxycycline (dosis harian: 1-2 hari sebelum s.d. 4 minggu sesudah), Atovaquone-Proguanil (harian: 1 hari sebelum s.d. 1 minggu sesudah), Mefloquine (mingguan: 1 minggu sebelum s.d. 4 minggu sesudah), atau Primaquine (harian: 1 hari sebelum s.d. 1 minggu sesudah) — Chloroquine hanya untuk daerah sensitif klorokuin. Perhatikan lama minum sesudah pulang: Doxycycline & Mefloquine = 4 minggu; Atovaquone-Proguanil & Primaquine = 1 minggu!",
+   "explanation": "**Kenapa benar:** Kemoprofilaksis di daerah resisten klorokuin yang benar: atovakuon-proguanil (mulai 1 hari sebelum sampai 1 minggu setelah), meflokuin mingguan (1 minggu sebelum sampai 4 minggu setelah), dan primakuin (1 sampai 2 hari sebelum sampai 1 minggu setelah).\n**Opsi lain:** Doksisiklin juga profilaksis sah, tetapi harus diteruskan 4 minggu setelah pulang, bukan hanya 1 minggu seperti tertulis pada pernyataan (4), sehingga jadwalnya salah.",
    "sources": [
     {
      "kind": "html",
@@ -13467,7 +13467,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Infeksi ektoparasit kulit yang sering keluar di ujian ada dua: skabies (tungau Sarcoptes scabiei) dan pedikulosis pubis (kutu rambut kemaluan Pthirus pubis, ditandai gatal hebat malam hari dan bintik hitam/black dot pada rambut pubis serta celana dalam).",
+   "explanation": "**Kenapa benar:** Lindan dan permetrin dipakai topikal untuk skabies dan pedikulosis pubis (kutu kemaluan).\n**Opsi lain:** Ivermektin diminum, bukan dioleskan, untuk skabies. Kortikosteroid hanya mengurangi gatal. Sulfur, klorokuin, dan hidrokortison bukan terapi topikal pedikulosis yang tepat.",
    "sources": [
     {
      "kind": "html",
@@ -13518,7 +13518,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Cacing parasit (helminthes) terbagi menjadi tiga kelompok besar dengan target obat berbeda: nematoda (cacing gilig: Enterobius / kremi, Ascaris, cacing tambang, filaria), cestoda (cacing pita: Taenia), dan trematoda (cacing isap: Schistosoma).",
+   "explanation": "**Kenapa benar:** Enterobiasis (cacing kremi) diobati dengan albendazol atau mebendazol dosis tunggal yang melumpuhkan cacing dengan menghambat polimerisasi tubulin.\n**Opsi lain:** Oksantel pamoat lebih untuk cacing cambuk. Piperazin juga aktif terhadap kremi tetapi kunci tidak memasukkannya.\n**Catatan:** Piperazin juga efektif; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -13569,7 +13569,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Praziquantel — Meningkatkan permeabilitas membran cacing terhadap Ca²⁺ → kontraksi & paralisis spastik — Pilihan utama semua spesies Schistosoma (skistosomiasis) dan cacing pita (Taenia / taeniasis) — Oral baik; ES: sakit kepala, pusing, nyeri perut.",
+   "explanation": "**Kenapa benar:** Skistosomiasis ditangani dengan prazikuantel (pilihan utama) dan oksamnikuin (khusus S. mansoni).\n**Opsi lain:** Bition dipakai untuk fasciola. Nitazoksanid dipakai untuk protozoa usus, bukan trematoda darah.",
    "sources": [
     {
      "kind": "html",
@@ -13620,7 +13620,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Triazol: Itraconazole — Hambat CYP51 — Lipofilik, ikatan protein 99,8%, kapsul butuh makanan & asam lambung, penetrasi CSF sangat rendah, t½ lebih panjang (34-42 jam), eliminasi hati; tidak menyebabkan gangguan hormonal seperti ketokonazol — Kandidiasis esofagus oral, sporotrikosis, histoplasmosis, aspergilosis kronis. ES: hepatotoksik, inotropik negatif (hati-hati gagal jantung), inhibitor kuat CYP3A4.",
+   "explanation": "**Kenapa benar:** Itrakonazol berbeda dari ketokonazol dalam dua hal. Waktu paruhnya lebih panjang. Selektivitasnya terhadap sitokrom P450 jamur lebih tinggi sehingga tidak menekan sintesis steroid manusia, sedangkan ketokonazol bisa menekan testosteron dan kortisol (ginekomastia, gangguan hormonal).\n**Opsi lain:** Pernyataan penetrasi sawar darah otak salah karena kedua azol ini buruk menembus SSP. Absorpsi kapsul keduanya butuh asam lambung, jadi pernyataan tidak dipengaruhi pH lambung salah.",
    "sources": [
     {
      "kind": "html",
@@ -13671,7 +13671,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "NRTI (Nucleoside/Nucleotide RT Inhibitor) — Tenofovir (TDF/TAF), Lamivudine (3TC), Emtricitabine, Zidovudine (AZT), Stavudine, Didanosine — Menghambat reverse transcriptase (DNA polimerase bergantung RNA) dengan chain termination — TDF: pantau ginjal & tulang. Zidovudine (AZT): dipakai pada profilaksis penularan ibu hamil ke bayi dan backbone alternatif; ES khas = supresi sumsum tulang (anemia, trombositopenia, neutropenia).",
+   "explanation": "**Kenapa benar:** Zidovudin menekan sumsum tulang (toksisitas hematologi yang bergantung dosis dan lama terapi) sehingga menimbulkan anemia, neutropenia, dan trombositopenia, sehingga hitung darah perlu dipantau.\n**Opsi lain:** Insomnia bukan efek yang khas untuk zidovudin; efek SSP yang lebih sering adalah sakit kepala, sedangkan miopati dan asidosis laktat terjadi pada pemakaian lama.",
    "sources": [
     {
      "kind": "html",
@@ -13722,7 +13722,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Triazol: Itraconazole — Hambat CYP51 — Lipofilik, ikatan protein 99,8%, kapsul butuh makanan & asam lambung, penetrasi CSF sangat rendah, t½ lebih panjang (34-42 jam), eliminasi hati; tidak menyebabkan gangguan hormonal seperti ketokonazol — Kandidiasis esofagus oral, sporotrikosis, histoplasmosis, aspergilosis kronis. ES: hepatotoksik, inotropik negatif (hati-hati gagal jantung), inhibitor kuat CYP3A4.",
+   "explanation": "**Kenapa benar:** Kandidiasis esofagus butuh antijamur sistemik yang diserap oral: itrakonazol (atau flukonazol) mencapai jaringan esofagus.\n**Opsi lain:** Kaspofungin hanya IV. Nistatin tidak diserap dan hanya efektif lokal di rongga mulut. Butenafin adalah antijamur topikal. Griseofulvin untuk dermatofit.",
    "sources": [
     {
      "kind": "html",
@@ -13773,7 +13773,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Terbinafine (alilamin): menghambat skualen epoksidase (ergosterol turun + penumpukan skualen toksik). Sangat lipofilik, menumpuk di kulit, rambut, dan kuku → pilihan utama onikomikosis dermatofit (tinea unguium) per oral dan tinea kapitis Trichophyton. ES: GI, gangguan pengecapan, hepatotoksik, inhibitor CYP2D6.",
+   "explanation": "**Kenapa benar:** Terbinafin adalah penghambat skualen epoksidase yang bersifat fungisidal dan terkumpul di kuku dan kulit, sehingga menjadi obat pilihan untuk onikomikosis dermatofit.\n**Opsi lain:** Amfoterisin B dan kaspofungin untuk infeksi jamur sistemik. Ketokonazol hepatotoksik sehingga tidak dipakai. Nistatin tidak diserap.",
    "sources": [
     {
      "kind": "html",
@@ -13824,7 +13824,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Kemoprofilaksis daerah resisten klorokuin (mis. Flores) — Doxycycline (dosis harian: 1-2 hari sebelum s.d. 4 minggu sesudah), Atovaquone-Proguanil (harian: 1 hari sebelum s.d. 1 minggu sesudah), Mefloquine (mingguan: 1 minggu sebelum s.d. 4 minggu sesudah), atau Primaquine (harian: 1 hari sebelum s.d. 1 minggu sesudah) — Chloroquine hanya untuk daerah sensitif klorokuin. Perhatikan lama minum sesudah pulang: Doxycycline & Mefloquine = 4 minggu; Atovaquone-Proguanil & Primaquine = 1 minggu!",
+   "explanation": "**Kenapa benar:** Doksisiklin harian dipakai untuk kemoprofilaksis di daerah resisten klorokuin karena menekan stadium hati dan darah, mulai 1 sampai 2 hari sebelum sampai 4 minggu setelah perjalanan.\n**Opsi lain:** Artemisinin berwaktu paruh sangat pendek. Meflokuin diberikan mingguan. Klorokuin tidak dipakai di daerah resisten. Atovakuon hanya efektif sebagai kombinasi dengan proguanil, bukan tunggal.\n**Catatan:** Atovakuon-proguanil harian juga profilaksis sah; kunci memilih doksisiklin.",
    "sources": [
     {
      "kind": "html",
@@ -13875,7 +13875,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "PI (Protease Inhibitor) — Darunavir (DRV/r) (pilihan WHO 2026), Lopinavir/ritonavir, Ritonavir, Indinavir — Menghambat protease HIV → mencegah pematangan partikel virus infeksius — Biasanya di-boost dengan ritonavir (inhibitor kuat CYP3A4); ES: gangguan GI, banyak interaksi obat.",
+   "explanation": "**Kenapa benar:** Ritonavir adalah penghambat protease HIV yang mencegah pemotongan poliprotein virus sehingga partikel virus yang dihasilkan tidak infeksius.\n**Opsi lain:** Penghambatan fusi adalah enfuvirtid. Penghambatan integrasi adalah penghambat integrase. Penghambatan polimerase yang bergantung RNA adalah penghambat reverse transcriptase (zidovudin).",
    "sources": [
     {
      "kind": "html",
@@ -13926,7 +13926,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Oseltamivir — Menghambat neuraminidase influenza A & B → mencegah pelepasan virion baru — Oral (prodrug → oseltamivir karboksilat); ekskresi ginjal — Influenza A & B (paling efektif bila diberikan dini); TIDAK untuk SARS-CoV-2 (tidak punya neuraminidase). ES: mual, muntah.",
+   "explanation": "**Kenapa benar:** Oseltamivir menghambat neuraminidase sehingga pelepasan virus influenza dari sel terhambat, dan efektif untuk influenza A dan B.\n**Opsi lain:** Oseltamivir bukan penghambat protease dan tidak efektif untuk SARS-CoV-2.",
    "sources": [
     {
      "kind": "html",
@@ -13977,7 +13977,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lindane 1% (topikal skabies & pedikulosis): efektif tetapi memiliki risiko neurotoksisitas (kejang, toksisitas SSP). Kulit yang hangat atau basah (mis. habis mandi air hangat) meningkatkan absorpsi sistemik lindane sehingga memudahkan timbulnya efek samping neurotoksik! Hindari pada bayi, anak kecil, ibu hamil, dan kulit lecet.",
+   "explanation": "**Kenapa benar:** Lindan adalah organoklorin yang diserap melalui kulit, terutama pada kulit hangat atau basah, dan toksisitasnya adalah neurotoksik (kejang).\n**Opsi lain:** Permetrin, sulfur, dan krotamiton lebih aman dan jarang diserap sistemik. Ivermektin diminum.",
    "sources": [
     {
      "kind": "html",
@@ -14028,7 +14028,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Asiklovir (Acyclovir) — Menghambat DNA polimerase virus; butuh aktivasi timidin kinase HSV/VZV — Oral, IV, topikal; eliminasi ginjal — HSV (herpes oral/genital), VZV (cacar air/varisela & herpes zoster). ES: mual, kristaluria/cedera ginjal (terutama IV). Tidak bekerja untuk HIV (HIV tidak punya timidin kinase).",
+   "explanation": "**Kenapa benar:** Herpes zoster disebabkan VZV yang sensitif terhadap asiklovir, yang dimulai dalam 72 jam sejak ruam muncul.\n**Opsi lain:** Ritonavir dan indinavir adalah penghambat protease HIV. Entekavir untuk hepatitis B. Oseltamivir untuk influenza.",
    "sources": [
     {
      "kind": "html",
@@ -14079,7 +14079,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diethylcarbamazine (DEC) — Memobilisasi mikrofilaria agar mudah difagositosis — Pilihan utama filariasis limfatik (W. bancrofti, B. malayi); POMP Filariasis = DEC + Albendazole — TIDAK BOLEH diberikan pada Onchocerciasis karena memicu reaksi alergi berat (reaksi Mazzotti) & kerusakan mata/kebutaan!",
+   "explanation": "**Kenapa benar:** Pada onkoserkiasis, DEC dikontraindikasikan karena mikrofilaria yang mati serentak menimbulkan reaksi Mazzotti berat, termasuk kerusakan mata.\n**Opsi lain:** Ivermektin adalah obat pilihan. Albendazol dan tiabendazol dapat dipakai tanpa reaksi serupa.",
    "sources": [
     {
      "kind": "html",
@@ -14130,7 +14130,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Cacing parasit (helminthes) terbagi menjadi tiga kelompok besar dengan target obat berbeda: nematoda (cacing gilig: Enterobius / kremi, Ascaris, cacing tambang, filaria), cestoda (cacing pita: Taenia), dan trematoda (cacing isap: Schistosoma). Piperazine — Agonis GABA di otot cacing → paralisis flaksid — Alternatif cacing kremi (Enterobius) & askariasis — ES: gangguan GI, jarang neurotoksik.",
+   "explanation": "**Kenapa benar:** Enterobiasis diobati dengan pirantel, mebendazol, albendazol, atau piperazin yang membuat cacing lumpuh.\n**Opsi lain:** Ivermektin untuk strongiloidiasis dan skabies. Prazikuantel dan niklosamid untuk cacing pita atau trematoda. DEC untuk filariasis.",
    "sources": [
     {
      "kind": "html",
