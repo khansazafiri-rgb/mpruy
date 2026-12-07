@@ -1,6 +1,6 @@
 import clsx from 'clsx';
 import { translate, useLanguage } from '@/i18n';
-import { ArrowUpRight, BookMarked, BookOpen, Search, Star } from 'lucide-react';
+import { ArrowUpRight, BookOpen, Search, Star } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Illustration from '@/components/Illustration';
@@ -36,15 +36,6 @@ export default function Subjects() {
         </label>
       </header>
       <Alert>{error?.message}</Alert>
-      <Link to="/catatan-dm" className="card-link flex min-h-[76px] items-center gap-3.5 border-brand/40 bg-brand-soft/50 px-4 py-4">
-        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-line bg-surface text-brand" aria-hidden><BookMarked size={18} /></span>
-        <span className="min-w-0 flex-1">
-          <span className="chip chip-brand">Baru · Dokter Muda</span>
-          <b className="card-title mt-2 block">Catatan Dokter Muda</b>
-          <span className="meta block">Penyakit dan keterampilan SKDI per stase, bergambar, dengan uji-diri, kartu ulang, dan peta cakupan.</span>
-        </span>
-        <ArrowUpRight size={18} aria-hidden />
-      </Link>
       <CampusMaterials />
       {loading ? <PageLoader /> : <>
         <div className="flex flex-wrap items-center justify-between gap-3">
