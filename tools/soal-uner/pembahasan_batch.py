@@ -65,7 +65,9 @@ def dump(p, args):
         if lama.startswith(BARU):
             print('  [SUDAH FORMAT BARU]')
         else:
-            print('  LAMA:', lama[:420].replace('\n', ' '))
+            if p in ('pa', 'pk') and '. ' in lama:  # kalimat pertama = pembuka umum template, tidak informatif
+                lama = lama.split('. ', 1)[1]
+            print('  LAMA:', lama[:360].replace('\n', ' '))
         print()
 
 

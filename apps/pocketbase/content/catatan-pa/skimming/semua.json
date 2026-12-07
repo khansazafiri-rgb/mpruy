@@ -217,7 +217,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Patologi anatomi menilai perubahan jaringan dan sel; pewarnaan atau teknik tambahan dipilih menurut struktur yang ingin dibuktikan. Pewarnaan Periodic Acid-Schiff (PAS) mengoksidasi gugus glikol karbohidrat sehingga efektif mendeteksi glikogen intraseluler serta polisakarida pada dinding sel jamur dengan warna magenta.",
+   "explanation": "**Kenapa benar:** Pada PAS, asam periodat mengoksidasi gugus glikol (1,2-diol) pada karbohidrat menjadi aldehid, lalu reagen Schiff mewarnainya magenta. Dinding sel jamur kaya polisakarida dan sel menyimpan glikogen, sehingga keduanya terwarnai.\n**Opsi lain:** Gram untuk bakteri; acid fast untuk mikobakteri; HE adalah pewarnaan rutin yang tidak menonjolkan jamur; Oil Red O untuk lemak (pada sediaan beku).",
    "sources": [
     {
      "kind": "html",
@@ -309,7 +309,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Nekrosis menyebabkan lisis membran plasma dan pelepasan isi sel yang memicu inflamasi jaringan sekitar, sedangkan apoptosis mempertahankan keutuhan membran tanpa menimbulkan reaksi radang. Terbalik. Nekrosis SELALU patologis, apoptosis fisiologis maupun patologis. Terbalik. Pada apoptosis DNA dipotong teratur oleh endonuklease; pada nekrosis terdegradasi acak.",
+   "explanation": "**Kenapa benar:** Nekrosis adalah kematian sel akibat jejas berat: membran rusak, isi sel bocor, dan itu memicu radang. Apoptosis adalah kematian terprogram dengan membran tetap utuh, sehingga sel difagosit tanpa radang.\n**Opsi lain (semuanya terbalik):** A, apoptosis bisa fisiologis maupun patologis, sedangkan nekrosis selalu patologis; B, membran lisis pada nekrosis, utuh pada apoptosis; D, nekrosis ditandai sel membengkak, apoptosis sel mengerut; E, DNA terpotong teratur (DNA ladder) pada apoptosis, acak (smear) pada nekrosis.",
    "sources": [
     {
      "kind": "html",
@@ -355,7 +355,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Pada nekrosis, kerusakan membran melepaskan enzim hidrolitik dari lisosom ke sitoplasma yang menyebabkan digesti enzimatik (autolisis) komponen struktural sel. Mitokondria membuat ATP (dan melepas sitokrom c pada apoptosis), bukan pencernaan enzimatik.",
+   "explanation": "**Kenapa benar:** Lisosom berisi enzim hidrolitik (protease, lipase, nuklease). Pada nekrosis membran rusak, enzim bocor ke sitoplasma dan mencerna komponen sel sendiri (autolisis), ditambah enzim dari leukosit yang datang.\n**Opsi lain:** mitokondria membuat ATP (dan pada apoptosis melepas sitokrom c); Golgi memodifikasi dan mengemas protein; retikulum endoplasma dan ribosom berperan dalam sintesis protein, bukan pencernaan.",
    "sources": [
     {
      "kind": "html",
@@ -401,7 +401,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jejas hipoksia menurunkan produksi ATP sehingga pompa Na+/K+-ATPase gagal, menyebabkan akumulasi natrium intraseluler yang diikuti masuknya air (influx air) dan pembengkakan sel. Akumulasi lemak = fatty change, bukan cellular swelling. Glikogen menumpuk pada gangguan metabolisme glukosa; pada hipoksia glikogen malah habis.",
+   "explanation": "**Kenapa benar:** Hipoksia → ATP turun → pompa Na⁺/K⁺-ATPase gagal → Na⁺ dan air masuk ke sel (influx air) sehingga sel dan organel bengkak. Ini cellular swelling, perubahan reversibel paling awal.\n**Opsi lain:** akumulasi lemak adalah fatty change (mis. di hati), bukan pembengkakan; lipofuscin adalah pigmen aus pada usia lanjut; akumulasi protein terlihat misalnya pada tubulus ginjal yang kebanjiran protein; glikogen justru habis pada hipoksia karena dipakai glikolisis anaerob.",
    "sources": [
     {
      "kind": "html",
@@ -447,7 +447,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Pada fase awal hipoksia, deplesi ATP segera melumpuhkan pompa Na+/K+-ATPase sehingga terjadi influx ion natrium dan efluks ion kalium, disertai peningkatan glikolisis anaerob yang menurunkan pH. pH justru MENURUN (asam laktat dari glikolisis anaerob).",
+   "explanation": "**Kenapa benar:** ATP turun karena fosforilasi oksidatif terhenti → pompa Na⁺/K⁺-ATPase lumpuh → natrium (dan air) masuk ke sel, kalium keluar.\n**Opsi lain:** produksi ATP menurun, bukan meningkat; pH intrasel menurun karena glikolisis anaerob menumpuk asam laktat; glikolisis anaerob justru meningkat (kompensasi, menghabiskan glikogen); kalium keluar dari sel, bukan masuk.",
    "sources": [
     {
      "kind": "html",
@@ -493,7 +493,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Jejas sel reversibel ditandai oleh deplesi ATP dan kegagalan pompa Na+/K+-ATPase yang menimbulkan pembengkakan sel, sedangkan ruptur lisosom, kerusakan mitokondria berat, dan aktivasi kaspase bersifat ireversibel.",
+   "explanation": "**Kenapa benar:** Jejas reversibel ditandai deplesi ATP dan gagalnya pompa Na⁺/K⁺ yang menyebabkan sel bengkak, glikolisis anaerob, dan perubahan ringan organel. Bila penyebab hilang, sel pulih.\n**Opsi lain:** sintesis ATP justru berkurang; ruptur lisosom yang masif, kerusakan mitokondria yang ireversibel, dan aktivasi kaspase yang memecah inti adalah tanda sudah melewati titik tanpa kembali (point of no return).",
    "sources": [
     {
      "kind": "html",
@@ -539,7 +539,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Peningkatan kalsium sitosol pada jejas sel mengaktifkan enzim fosfolipase yang secara langsung mendegradasi fosfolipid membran plasma dan organel, menyebabkan hilangnya integritas membran.",
+   "explanation": "**Kenapa benar:** Pada jejas, kalsium sitosol meningkat (masuk dari luar sel dan bocor dari mitokondria/RE). Kalsium mengaktifkan fosfolipase yang menghidrolisis fosfolipid membran plasma dan organel, sehingga integritas membran hilang.\n**Opsi lain:** ATPase yang teraktivasi justru menghabiskan ATP; kalsium sitosol meningkat, bukan menurun; sintesis protein membran menurun, bukan naik; endonuklease memotong DNA, bukan membran.",
    "sources": [
     {
      "kind": "html",
@@ -585,7 +585,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Apoptosis jalur intrinsik (mitokondria) dipicu oleh peningkatan permeabilitas membran luar mitokondria yang melepaskan cytochrome C ke sitoplasma untuk mengaktifkan apoptosom dan kaskade kaspase. Katalase = enzim penetral H₂O₂, bukan sinyal apoptosis. Fosfolipase merusak membran pada jejas, bukan pelepasan apoptosis.",
+   "explanation": "**Kenapa benar:** Kemoterapi merusak DNA → p53 → BAX/BAK aktif → membran luar mitokondria bocor → sitokrom c keluar ke sitoplasma → membentuk apoptosome dengan Apaf-1 → kaspase-9 → kaspase-3 yang mengeksekusi apoptosis (jalur intrinsik).\n**Opsi lain:** BCL-2 adalah protein antiapoptosis yang menahan sitokrom c, bukan dilepaskan; katalase menetralkan H₂O₂ di peroksisom; lipofuscin adalah pigmen aus; fosfolipase merusak membran pada jejas sel, bukan sinyal apoptosis.",
    "sources": [
     {
      "kind": "html",
@@ -631,7 +631,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Infark iskemik pada sistem saraf pusat khas mengalami nekrosis liquefaktif akibat digesti enzimatik jaringan otak yang kaya lipid, akhirnya meninggalkan rongga kistik berisi cairan.",
+   "explanation": "**Kenapa benar:** Otak kaya lemak dan hampir tanpa stroma kolagen. Pada infark otak, enzim hidrolitik sel dan leukosit mencairkan jaringan (nekrosis liquefaktif), yang akhirnya meninggalkan rongga kistik berisi cairan, sesuai CT-scan 2 bulan kemudian.\n**Opsi lain:** nekrosis lemak terjadi di pankreas/payudara; gangrenosa adalah nekrosis koagulatif ekstremitas dengan superinfeksi; koagulatif khas infark organ padat lain (ginjal, jantung); kaseosa khas tuberkulosis.",
    "sources": [
     {
      "kind": "html",
@@ -677,7 +677,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Nekrosis koagulatif merupakan pola khas infark iskemik organ padat (kecuali otak), ditandai arsitektur jaringan yang tetap terjaga sementara sebagai bayangan sel eosinofilik tanpa inti akibat denaturasi protein.",
+   "explanation": "**Kenapa benar:** Pada infark iskemik organ padat (kecuali otak), denaturasi protein menghambat enzim lisosom sehingga arsitektur jaringan bertahan beberapa hari sebagai \"bayangan\" sel eosinofilik tanpa inti: nekrosis koagulatif.\n**Opsi lain:** liquefaktif membuat jaringan mencair (otak, abses); kaseosa tampak amorf seperti keju dengan arsitektur hilang; lemak enzimatik di jaringan lemak sekitar pankreas; fibrinoid di dinding pembuluh darah pada reaksi imun/hipertensi maligna.",
    "sources": [
     {
      "kind": "html",
@@ -724,7 +724,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Pada pankreatitis akut, aktivasi dini enzim lipase pankreas mencerna sel lemak peripankreas dan melepaskan asam lemak bebas yang berikatan dengan kalsium (saponifikasi), membentuk nekrosis enzimatik lemak.",
+   "explanation": "**Kenapa benar:** Pada pankreatitis akut, enzim terlalu dini aktif dan keluar dari duktus. Lipase menghidrolisis trigliserida jaringan lemak sekitarnya menjadi asam lemak bebas yang berikatan dengan kalsium (saponifikasi), tampak sebagai bercak putih seperti kapur: nekrosis lemak enzimatik.\n**Opsi lain:** koagulatif khas infark; liquefaktif pada abses dan infark otak; kaseosa pada tuberkulosis; fibrinoid pada pembuluh darah dalam reaksi imun.",
    "sources": [
     {
      "kind": "html",
@@ -770,7 +770,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Nekrosis kaseosa khas ditemukan pada infeksi tuberkulosis, berupa area nekrosis amorf eosinofilik menyerupai keju di bagian tengah granuloma yang dikelilingi sel radang kronik.",
+   "explanation": "**Kenapa benar:** Nekrosis kaseosa (\"seperti keju\") khas tuberkulosis: area amorf eosinofilik tanpa arsitektur di pusat granuloma, dikelilingi sel epiteloid, sel datia, dan limfosit. Dinding lipid mikobakteri memicu respons imun seluler yang menghasilkan nekrosis ini.\n**Opsi lain:** koagulatif masih mempertahankan kerangka sel; liquefaktif mencair; fibrosis adalah pembentukan jaringan parut, bukan nekrosis; nekrosis lemak berada di jaringan adiposa (mis. pankreatitis).",
    "sources": [
     {
      "kind": "html",
@@ -817,7 +817,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Peluruhan endometrium saat menstruasi merupakan contoh klasik apoptosis fisiologis yang dipicu oleh penurunan mendadak sinyal kelangsungan hidup dari hormon estrogen dan progesteron.",
+   "explanation": "**Kenapa benar:** Estrogen dan progesteron berfungsi sebagai sinyal bertahan hidup bagi endometrium. Saat kadarnya turun mendadak, sinyal hilang dan sel endometrium mati terprogram (apoptosis fisiologis), meluruh sebagai menstruasi.\n**Opsi lain:** nekrosis liquefaktif dan kaseosa adalah kematian akibat jejas/infeksi; atrofi patologis adalah pengecilan sel, bukan peluruhan; hemofagositosis adalah fagositosis sel darah oleh makrofag.",
    "sources": [
     {
      "kind": "html",
@@ -863,7 +863,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Atrofi adalah penyusutan ukuran organ atau jaringan yang terjadi akibat berkurangnya ukuran sel (melalui penurunan sintesis dan peningkatan degradasi protein) serta berkurangnya jumlah sel.",
+   "explanation": "**Kenapa benar:** Atrofi adalah pengecilan organ akibat sel mengecil (sintesis protein turun, degradasi naik) dan jumlah sel berkurang (apoptosis).\n**Opsi lain:** neoplasia adalah pertumbuhan baru yang tidak terkendali; metaplasia adalah pergantian satu jenis sel dewasa dengan jenis lain; hipertrofi adalah pembesaran ukuran sel; displasia adalah pertumbuhan sel yang tidak teratur dan merupakan lesi pra-ganas.",
    "sources": [
     {
      "kind": "html",
@@ -909,7 +909,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Atrofi otot rangka akibat tirah baring lama merupakan contoh atrofi patologis tipe disuse atrophy, sedangkan penyusutan payudara pascamenyusui, uterus pascapartus, dan struktur embrional bersifat fisiologis. Hilangnya notokord dan duktus tiroglosus adalah proses perkembangan normal (fisiologis).",
+   "explanation": "**Kenapa benar:** Atrofi otot rangka akibat tirah baring lama adalah atrofi disuse: otot yang tidak dipakai kehilangan rangsang kerja, sehingga sel mengecil. Ini terjadi karena penyakit/kondisi, jadi patologis.\n**Opsi lain (atrofi fisiologis):** payudara pascamenyusui dan uterus pascapartus mengecil kembali setelah rangsang hormon hilang; hilangnya notokord, duktus tiroglosus, dan struktur embrional adalah bagian normal perkembangan janin.",
    "sources": [
     {
      "kind": "html",
@@ -955,7 +955,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Mekanisme utama degradasi protein kontraktil pada atrofi otot adalah aktivasi jalur ubiquitin-proteasome yang menandai protein seluler dengan ubiquitin untuk dihancurkan oleh proteasom.",
+   "explanation": "**Kenapa benar:** Pada atrofi otot (usia lanjut, kaheksia), protein kontraktil ditandai ubiquitin lalu dihancurkan di proteasom (jalur ubiquitin-proteasome), selain autofagi. Degradasi ini melampaui sintesis, sehingga filamen dan serat otot mengecil.\n**Opsi lain:** hiperplasia adalah penambahan jumlah sel; peningkatan sintesis protein justru mengarah ke hipertrofi; pompa Na⁺/K⁺-ATPase dan akumulasi trigliserida tidak menjelaskan hilangnya protein kontraktil.",
    "sources": [
     {
      "kind": "html",
@@ -1001,7 +1001,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hiperplasia fisiologis hormonal terjadi pada jaringan yang mampu berproliferasi seperti otot polos uterus saat hamil, sedangkan sel otot jantung, otot lurik, dan saraf merupakan sel permanen. Sel saraf tidak membelah; lumpuh layu menyebabkan atrofi otot, bukan hiperplasia.",
+   "explanation": "**Kenapa benar:** Pada kehamilan, estrogen merangsang otot polos uterus bertambah jumlah (hiperplasia) sekaligus membesar (hipertrofi). Rangsangan fisiologis oleh hormon.\n**Opsi lain:** hipertensi kronis dan kelainan katup membebani jantung sehingga terjadi hipertrofi patologis (kardiomiosit tidak membelah); binaragawan mengalami hipertrofi otot rangka fisiologis; sel saraf tidak membelah, dan lumpuh layu menyebabkan atrofi otot akibat denervasi.",
    "sources": [
     {
      "kind": "html",
@@ -1047,7 +1047,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Proliferasi epitel kelenjar mammae selama kehamilan dan laktasi adalah contoh klasik hiperplasia fisiologis hormonal, sedangkan hiperplasia endometrium eksogen dan BPH termasuk hiperplasia patologis.",
+   "explanation": "**Kenapa benar:** Estrogen, progesteron, dan prolaktin merangsang proliferasi epitel kelenjar mammae saat laktasi: hiperplasia fisiologis yang dipicu hormon dan reversibel setelah menyapih.\n**Opsi lain:** otot rangka binaragawan dan otot jantung pada hipertensi mengalami hipertrofi (sel tidak membelah); hiperplasia endometrium akibat estrogen eksogen dan hiperplasia prostat jinak (BPH) adalah hiperplasia patologis.",
    "sources": [
     {
      "kind": "html",
@@ -1093,7 +1093,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Stimulasi hormon prolaktin dan estrogen selama kehamilan dan menyusui memicu hiperplasia fisiologis epitel kelenjar asinar mammae sehingga ukuran payudara membesar untuk produksi ASI.",
+   "explanation": "**Kenapa benar:** Prolaktin dan estrogen merangsang epitel kelenjar mammae membelah dan membentuk asinus penghasil ASI (hiperplasia fisiologis). Penambahan sel inilah yang membesarkan payudara.\n**Opsi lain:** metaplasia skuamosa adalah pergantian tipe epitel akibat iritasi kronik; edema interstisial dan proliferasi jaringan ikat fibrosa tidak menjelaskan pembesaran fungsional; displasia adalah perubahan pra-ganas, bukan fisiologis.",
    "sources": [
     {
      "kind": "html",
@@ -1139,7 +1139,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Pada wanita hamil, rangsangan hormon estrogen dan progesteron memicu hiperplasia dan hipertrofi secara bersamaan pada sel epitel kelenjar payudara maupun sel otot polos uterus.",
+   "explanation": "**Kenapa benar:** Epitel kelenjar payudara pada kehamilan dirangsang estrogen dan progesteron untuk bertambah jumlahnya (hiperplasia) dan membesar (hipertrofi) bersamaan, karena sel epitel masih mampu membelah dan juga sedang meningkatkan sintesis.\n**Opsi lain:** sel otot jantung dan otot bergaris adalah sel permanen/stabil yang tidak membelah sehingga hanya bisa hipertrofi; hepatosit dan epitel tubulus ginjal bukan target hormon utama pada kehamilan.",
    "sources": [
     {
      "kind": "html",
@@ -1185,7 +1185,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Pembesaran masif uterus selama kehamilan terutama disebabkan oleh hipertrofi fisiologis sel otot polos miometrium akibat rangsangan estrogen, yang juga disertai proses hiperplasia. Pembuluh darah bukan penyebab utama pembesaran ukuran uterus.",
+   "explanation": "**Kenapa benar:** Estrogen merangsang sel otot polos miometrium untuk mensintesis lebih banyak protein kontraktil sehingga sel membesar (hipertrofi), dibantu hiperplasia. Pertambahan ukuran sel inilah yang membuat uterus membesar berkali lipat.\n**Opsi lain:** pembuluh darah dan sel endotel memang bertambah tetapi bukan penyebab utama ukuran uterus; metaplasia stroma endometrium tidak terjadi; atrofi justru pengecilan.",
    "sources": [
     {
      "kind": "html",
@@ -1231,7 +1231,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Hipertrofi adalah adaptasi sel berupa pembesaran ukuran sel (tanpa penambahan jumlah sel) akibat peningkatan sintesis komponen struktural sel sebagai respons terhadap beban kerja atau rangsangan hormon.",
+   "explanation": "**Kenapa benar:** Hipertrofi adalah pembesaran ukuran sel tanpa pertambahan jumlah, akibat sintesis protein struktural meningkat sebagai respons terhadap beban kerja atau hormon.\n**Opsi lain:** neoplasia adalah pertumbuhan baru yang otonom; metaplasia adalah pergantian tipe sel; displasia adalah pertumbuhan tidak teratur; atrofi justru pengecilan sel.",
    "sources": [
     {
      "kind": "html",
@@ -1277,7 +1277,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Kardiomiosit merupakan sel permanen yang tidak dapat membelah sehingga peningkatan beban tekanan kronis pada hipertensi diadaptasi melalui hipertrofi miokardium yang menyebabkan kardiomegali.",
+   "explanation": "**Kenapa benar:** Kardiomiosit adalah sel permanen yang tidak membelah. Pada hipertensi kronik, peningkatan beban tekanan (afterload) ditanggapi dengan pembesaran ukuran sel (hipertrofi konsentrik), sehingga dinding ventrikel menebal dan jantung membesar.\n**Opsi lain:** hiperplasia memerlukan pembelahan sel, yang tidak bisa dilakukan kardiomiosit; atrofi adalah pengecilan; metaplasia adalah pergantian tipe sel; displasia adalah perubahan pra-ganas.",
    "sources": [
     {
      "kind": "html",
@@ -1324,7 +1324,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Metaplasia adalah penggantian reversibel satu jenis sel matur dengan sel matur lain akibat iritasi kronik, sangat berbeda dari anaplasia yang merupakan hilangnya diferensiasi ciri keganasan.",
+   "explanation": "**Kenapa benar:** Yang tidak sesuai adalah menyamakan metaplasia dengan anaplasia. Metaplasia adalah penggantian satu jenis sel dewasa dengan jenis dewasa lain yang lebih tahan terhadap iritasi dan masih reversibel, sedangkan anaplasia adalah hilangnya diferensiasi sel (ciri keganasan) dan tidak reversibel.\n**Opsi lain (semuanya benar tentang metaplasia):** bentuk adaptasi sel, reversibel bila rangsang hilang, dipicu iritasi/jejas kronik, dan berupa penggantian sel dewasa dengan sel dewasa lain.",
    "sources": [
     {
      "kind": "html",
@@ -1370,7 +1370,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Barrett esophagus adalah contoh klasik metaplasia epitelial akibat refluks asam kronis (GERD), di mana epitel skuamosa esofagus distal berubah menjadi epitel kolumnar tipe intestinal dengan sel goblet.",
+   "explanation": "**Kenapa benar:** Refluks asam kronik pada GERD merusak epitel skuamosa esofagus distal. Sel punca menanggapinya dengan diferensiasi menjadi epitel kolumnar intestinal bersel goblet yang lebih tahan asam (Barrett esophagus). Ini metaplasia, yaitu adaptasi yang berisiko berkembang menjadi adenokarsinoma.\n**Opsi lain:** hiperplasia dan hipertrofi tidak mengubah jenis epitel; atrofi adalah pengecilan; karsinoma belum terbukti pada deskripsi, hanya perubahan jenis epitel.",
    "sources": [
     {
      "kind": "html",
@@ -1416,7 +1416,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Pada diabetes mellitus kronis dengan hiperglikemia berat, reabsorpsi glukosa berlebihan menyebabkan akumulasi glikogen intraseluler di sel epitel tubulus proksimal ginjal.",
+   "explanation": "**Kenapa benar:** Pada diabetes dengan hiperglikemia kronik, glukosa yang berlebihan difiltrasi dan masuk ke epitel tubulus proksimal, lalu disimpan sebagai glikogen (tampak sebagai vakuola jernih). Ini contoh akumulasi intraseluler akibat gangguan metabolisme glukosa.\n**Opsi lain:** trigliserida dan kolesterol menumpuk pada steatosis hati atau aterosklerosis/xantoma, bukan khas tubulus ginjal diabetik; protein menumpuk (tetes hialin) bila ada proteinuria berat; lipofuscin adalah pigmen aus pada usia lanjut.",
    "sources": [
     {
      "kind": "html",
@@ -1462,7 +1462,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Steatosis hepatis (fatty change) terjadi akibat akumulasi abnormal trigliserida di dalam sitoplasma hepatosit, tampak sebagai vakuola jernih pada sediaan histopatologi rutin.",
+   "explanation": "**Kenapa benar:** Steatosis (fatty change) adalah penumpukan trigliserida dalam hepatosit, akibat masuknya asam lemak berlebih, oksidasi menurun, atau ekspor lipoprotein (VLDL) terganggu (alkohol, obesitas, diabetes, toksin). Pada sediaan HE lemak larut saat pemrosesan sehingga tampak sebagai vakuola jernih.\n**Opsi lain:** amilase tidak berperan; glikogen juga membuat vakuola jernih tetapi positif PAS; adiposit tidak berada di sinusoid; degenerasi hidropik adalah pembengkakan sel akibat air, bukan penumpukan lemak.",
    "sources": [
     {
      "kind": "html",
@@ -1509,7 +1509,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Menurut Robbins, penyebab utama jejas sel meliputi hipoksia/iskemia, agen fisik (trauma), agen kimia, agen infeksius, reaksi imunologis, defek genetik, serta ketidakseimbangan nutrisi (malnutrisi).",
+   "explanation": "**Kenapa benar:** Semua pernyataan adalah penyebab jejas sel: iskemia/hipoksia (paling sering), trauma fisik (mekanik, suhu, radiasi, listrik), malnutrisi (kekurangan atau kelebihan nutrien), dan defek genetik (mis. enzim atau struktur sel yang abnormal). Penyebab lain: agen kimia, infeksi, dan reaksi imun.\n**Opsi lain:** semua pilihan lain mengabaikan satu atau lebih penyebab yang benar.",
    "sources": [
     {
      "kind": "html",
@@ -1555,7 +1555,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Kebocoran vaskular tertunda yang muncul 2–12 jam setelah paparan dan menetap berhari-hari (delayed prolonged leakage) secara klasik disebabkan oleh jejas termal atau radiasi ringan hingga sedang. Derajat berat akan menimbulkan kerusakan langsung berat, bukan tertunda.",
+   "explanation": "**Kenapa benar:** Radiasi mengionisasi air dalam sel sehingga membentuk radikal bebas yang merusak DNA. Kerusakan baru tampak setelah sel mencoba membelah, jadi efeknya tertunda (jam-hari) berupa eritema lalu luka, dan pada dosis terapi derajatnya ringan sampai sedang.\n**Opsi lain:** jejas termal derajat berat menimbulkan kerusakan langsung dan berat, bukan tertunda; jejas kimiawi, toksin eksogen, dan reaksi imun tidak sesuai karena pajanannya radioterapi, bukan zat atau reaksi imun.",
    "sources": [
     {
      "kind": "html",
@@ -1601,7 +1601,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Delayed prolonged leakage akibat jejas langsung endotel oleh radiasi atau panas ringan-sedang terutama terjadi pada venula dan kapiler.",
+   "explanation": "**Kenapa benar:** Radiasi dan panas ringan-sedang merusak endotel secara langsung. Kebocoran muncul tertunda (beberapa jam) dan bertahan lama (jam sampai hari) karena sel endotel yang rusak baru mati dan terlepas kemudian. Kebocoran ini terjadi di venula dan kapiler, yang dindingnya tipis dan mudah bocor.\n**Opsi lain:** arteri dan vena besar berdinding tebal (otot polos dan adventisia) sehingga tidak menjadi tempat kebocoran; arteriol berperan mengatur tonus dan aliran, bukan tempat kebocoran radang.",
    "sources": [
     {
      "kind": "html",
@@ -1647,7 +1647,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jejas sel dapat mengganggu fungsi dan struktur sel; sifat kerusakan menentukan apakah perubahan masih dapat pulih atau berlanjut menjadi kematian sel. Trauma mekanik pada jaringan mencakup berbagai pola cedera tumpul maupun tajam, termasuk abrasi (lecet), kontusio (memar/lebam), dan laserasi (robekan jaringan).",
+   "explanation": "**Kenapa benar:** Trauma mekanik adalah cedera akibat gaya fisik. Abrasi adalah lecet (lapisan epitel terkelupas oleh gesekan), kontusio adalah memar (pembuluh darah di bawah kulit pecah tanpa robekan kulit), dan laserasi adalah robekan jaringan oleh gaya tumpul. \"Lebam\" adalah istilah awam untuk memar. Karena semuanya termasuk, pilihan \"semua benar\" tepat.\n**Opsi lain:** pilihan tunggal tidak lengkap karena masing-masing hanya sebagian dari jenis trauma mekanik.",
    "sources": [
     {
      "kind": "html",
@@ -1693,7 +1693,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Radang akut memiliki onset cepat (menit hingga jam), gejala lokal dan sistemik mencolok, serta didominasi infiltrat sel leukosit polimorfonuklear (neutrofil).",
+   "explanation": "**Kenapa benar:** Radang akut muncul cepat (menit-jam), berlangsung hari, dengan eksudasi cairan plasma dan sel radang yang didominasi neutrofil (PMN).\n**Opsi lain:** gejala lokal (tanda kardinal) dan sistemik (demam, leukositosis) justru mencolok pada radang akut; jejas tidak selalu progresif dan berat; fibrosis luas dan perkembangan lambat selama minggu adalah ciri radang kronik.",
    "sources": [
     {
      "kind": "html",
@@ -1739,7 +1739,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Neutrofil merupakan leukosit pertama dan paling dominan bermigrasi ke lokasi radang akut pada 6–24 jam pertama karena jumlahnya melimpah di darah dan respons cepat terhadap kemokin.",
+   "explanation": "**Kenapa benar:** Neutrofil dominan pada 6-24 jam pertama karena jumlahnya banyak di darah, cepat teraktivasi oleh kemokin dan molekul adhesi, dan mati dalam 1-2 hari. Setelah itu (24-48 jam) monosit/makrofag mengambil alih.\n**Opsi lain:** makrofag dominan setelah neutrofil, limfosit T dan B serta sel NK menjadi ciri radang kronik atau infeksi virus.",
    "sources": [
     {
      "kind": "html",
@@ -1785,7 +1785,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Peradangan kronik berlangsung lama (minggu hingga bulan) dan secara histopatologi ditandai dominasi infiltrat sel mononuklear berupa makrofag, limfosit, dan sel plasma disertai kerusakan serta perbaikan jaringan.",
+   "explanation": "**Kenapa benar:** Radang kronik berlangsung minggu-bulan. Selnya mononuklear: makrofag, limfosit, dan sel plasma, disertai kerusakan jaringan yang bersamaan dengan perbaikan (angiogenesis dan fibrosis).\n**Opsi lain:** onset menit, dominasi PMN, dan manifestasi sistemik yang selalu menonjol adalah ciri radang akut; ekstravasasi cairan transudat bukan ciri radang (radang menghasilkan eksudat kaya protein).",
    "sources": [
     {
      "kind": "html",
@@ -1831,7 +1831,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Tanda kardinal rubor (kemerahan) pada radang akut timbul akibat vasodilatasi arteriol yang meningkatkan aliran darah lokal diikuti stasis aliran darah di mikrovaskular.",
+   "explanation": "**Kenapa benar:** Rubor terjadi karena vasodilatasi arteriol meningkatkan aliran darah ke area jejas (hiperemia). Dilatasi lalu memperlambat aliran di mikrosirkulasi (stasis), sehingga jaringan penuh darah dan tampak merah.\n**Opsi lain:** vasokonstriksi hanya sesaat di awal dan membuat kulit pucat; ikatan sel radang dengan endotel mengurus adhesi leukosit; pelebaran pembuluh limfe tidak menyebabkan kemerahan; deposisi cairan plasma di interstisium menyebabkan bengkak (tumor), bukan merah.",
    "sources": [
     {
      "kind": "html",
@@ -1877,7 +1877,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Kemerahan (rubor) pada tonsil dan faring yang meradang akut disebabkan oleh vasodilatasi pembuluh darah lokal yang meningkatkan volume darah di jaringan tersebut.",
+   "explanation": "**Kenapa benar:** Tonsil yang meradang memerah karena histamin dan mediator lain melebarkan pembuluh darah lokal, sehingga lebih banyak darah mengalir dan tinggal di jaringan.\n**Opsi lain:** perpindahan leukosit keluar pembuluh dan akumulasi PMN tidak membuat warna merah; eksudat purulen tampak sebagai nanah putih-kuning; proliferasi fibroblas adalah fase perbaikan dan radang kronik.",
    "sources": [
     {
      "kind": "html",
@@ -1923,7 +1923,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Paparan panas memicu pelepasan mediator inflamasi seperti histamin yang menyebabkan vasodilatasi pembuluh darah lokal, menimbulkan warna kemerahan (eritema/rubor) pada kulit.",
+   "explanation": "**Kenapa benar:** Panas melepaskan mediator seperti histamin yang melebarkan pembuluh darah (vasodilatasi), sehingga kulit merah. Lepuh berisi cairan jernih adalah inflamasi serosa.\n**Opsi lain:** peningkatan permeabilitas menimbulkan lepuh atau bengkak, bukan merah, dan kata \"semata\" menghilangkan peran vasodilatasi; vasokonstriksi justru membuat pucat; inflamasi serosa menjelaskan lepuhnya, bukan merahnya; inflamasi fibrinosa memiliki eksudat berfibrin, tidak jernih.",
    "sources": [
     {
      "kind": "html",
@@ -1969,7 +1969,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Pada fase awal radang akut pascatrauma, pelepasan histamin dari sel mast menginduksi vasodilatasi arteriol lokal sehingga meningkatkan aliran darah dan menyebabkan kulit tampak kemerahan.",
+   "explanation": "**Kenapa benar:** Setelah trauma, sel mast melepaskan histamin yang melebarkan arteriol sehingga aliran darah meningkat dan kulit tampak merah.\n**Opsi lain:** eritrosit di luar pembuluh menyebabkan memar (ekimosis); ekstravasasi cairan plasma dan protein menyebabkan bengkak; kebocoran karena nekrosis endotel adalah mekanisme jejas langsung, bukan penyebab merah; E-selectin berperan dalam adhesi leukosit.",
    "sources": [
     {
      "kind": "html",
@@ -2015,7 +2015,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Pembengkakan (tumor) pada radang akut terjadi akibat peningkatan permeabilitas vaskular yang menyebabkan ekstravasasi dan penumpukan cairan plasma kaya protein (eksudat) di ruang interstisial.",
+   "explanation": "**Kenapa benar:** Histamin dan mediator lain meningkatkan permeabilitas vaskular, sehingga cairan plasma kaya protein (eksudat) keluar dan menumpuk di interstisium, menyebabkan bengkak (tumor).\n**Opsi lain:** sel lemak tidak bertambah; transudat adalah cairan miskin protein akibat tekanan hidrostatik/onkotik, bukan eksudat radang; vasokonstriksi tidak menyebabkan bengkak; tekanan onkotik intravaskular justru turun (protein bocor keluar), bukan naik.",
    "sources": [
     {
      "kind": "html",
@@ -2061,7 +2061,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Retraksi sel endotel venula akibat mediator seperti histamin dan bradikinin merupakan mekanisme paling cepat (immediate transient response) yang memperlebar celah antar-endotel dan meningkatkan permeabilitas vaskular.",
+   "explanation": "**Kenapa benar:** Histamin, bradikinin, dan leukotrien (C4, D4, E4) membuat sel endotel venula mengerut (retraksi) dan membuka celah antar-sel. Respons ini muncul dalam menit dan singkat (15-30 menit), sehingga paling cepat.\n**Opsi lain:** vasokonstriksi tidak meningkatkan permeabilitas; transitosis justru meningkat (bukan hilang); peningkatan tekanan hidrostatik terjadi lokal karena vasodilatasi, bukan sistemik; proliferasi endotel (angiogenesis) lambat dan bagian dari perbaikan.",
    "sources": [
     {
      "kind": "html",
@@ -2107,7 +2107,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Selectin (E-selectin, P-selectin, dan L-selectin) memerantarai ikatan lemah dan sementara antara leukosit dan endotel sehingga memicu proses rolling leukosit sepanjang dinding pembuluh darah.",
+   "explanation": "**Kenapa benar:** Selectin (P-selectin, E-selectin pada endotel; L-selectin pada leukosit) mengikat gugus gula leukosit dengan afinitas rendah dan sementara. Ikatan lemah inilah yang membuat leukosit \"menggelinding\" (rolling) di permukaan endotel.\n**Opsi lain:** leukotrien adalah mediator kemotaksis; CD31 (PECAM-1) berperan pada diapedesis; lipopolisakarida dan peptidoglikan adalah komponen mikroba yang memicu respons, bukan molekul adhesi.",
    "sources": [
     {
      "kind": "html",
@@ -2153,7 +2153,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Integrin pada permukaan leukosit yang diaktivasi kemokin berikatan erat dengan ligan endotel (ICAM-1 dan VCAM-1) untuk menghasilkan firm adhesion sebelum leukosit bermigrasi.",
+   "explanation": "**Kenapa benar:** Kemokin mengaktifkan integrin leukosit (LFA-1, Mac-1, VLA-4) sehingga berikatan kuat dengan ICAM-1 dan VCAM-1 di endotel (adhesi kuat), yang menghentikan rolling sebelum leukosit bermigrasi.\n**Opsi lain:** E-selectin menangani rolling (ikatan lemah); LTB4 adalah kemoatraktan; histamin dan bradikinin adalah mediator vasoaktif yang meningkatkan permeabilitas.",
    "sources": [
     {
      "kind": "html",
@@ -2199,7 +2199,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Diapedesis (transmigrasi) adalah proses migrasi aktif leukosit menembus dinding pembuluh darah melalui celah antar-sel endotel dengan bantuan molekul adhesi seperti PECAM-1 (CD31).",
+   "explanation": "**Kenapa benar:** Diapedesis (transmigrasi) adalah leukosit menembus dinding pembuluh lewat celah antar-sel endotel, dibantu PECAM-1 (CD31), lalu menembus membran basal.\n**Opsi lain:** emigrasi adalah istilah umum untuk keluarnya leukosit dari pembuluh darah (keseluruhan proses); marginasi adalah leukosit bergeser ke tepi aliran akibat stasis; kemotaksis adalah gerakan terarah menuju kemoatraktan di jaringan; engulfment adalah penelanan partikel oleh fagosit.",
    "sources": [
     {
      "kind": "html",
@@ -2245,7 +2245,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Aktivasi leukosit di lokasi infeksi memicu respiratory burst melalui enzim NADPH oksidase yang menghasilkan reactive oxygen species (ROS) untuk membunuh mikroba yang difagositosis.",
+   "explanation": "**Kenapa benar:** Leukosit teraktivasi mengalami respiratory burst: NADPH oksidase mengubah O₂ menjadi superoksida, kemudian H₂O₂ dan (dengan mieloperoksidase) hipoklorit, yang membunuh mikroba di fagolisosom (reactive oxygen species).\n**Opsi lain:** menetralkan asam lambung dan menormalkan tonus vaskular tidak berhubungan dengan pembunuhan mikroba; aktivasi tidak menghentikan migrasi makrofag, justru merekrut; aktivasi juga melepaskan enzim lisosom, bukan menghambatnya.",
    "sources": [
     {
      "kind": "html",
@@ -2291,7 +2291,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Jawaban lengkap: Granula sel mast (mast cell granule). Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Histamin merupakan amina vasoaktif yang disimpan dalam bentuk siap pakai di dalam granula sel mast (serta basofil dan trombosit) dan segera dilepaskan saat degranulasi pada radang akut.",
+   "explanation": "**Kenapa benar:** Histamin sudah tersimpan siap pakai dalam granula sel mast (juga basofil dan trombosit), sehingga dilepaskan dalam hitungan detik-menit saat degranulasi. Itu sebabnya ia mediator utama fase awal radang akut.\n**Opsi lain:** protein plasma dan kaskade koagulasi/kinin menghasilkan mediator lain (komplemen, bradikinin, trombin) yang perlu diaktifkan lebih dulu; hepatosit membuat protein fase akut seperti CRP, bukan histamin.",
    "sources": [
     {
      "kind": "html",
@@ -2337,7 +2337,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Sengatan lebah memicu degranulasi sel mast yang melepaskan histamin sebagai mediator utama penyebab vasodilatasi (kemerahan), peningkatan permeabilitas (bengkak), dan stimulasi ujung saraf (gatal).",
+   "explanation": "**Kenapa benar:** Venom dan reaksi alergi memicu degranulasi sel mast yang segera melepas histamin: vasodilatasi (merah), peningkatan permeabilitas (bengkak), dan perangsangan ujung saraf (gatal).\n**Opsi lain:** PAF dan LTB4 dihasilkan lebih lambat (sintesis baru); prostasiklin dihasilkan endotel; interferon gamma dihasilkan limfosit T dan sel NK dan terlibat dalam imunitas seluler.",
    "sources": [
     {
      "kind": "html",
@@ -2383,7 +2383,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Sitokin pirogenik (IL-1, TNF) merangsang sintesis prostaglandin E2 (PGE2) di endotel vaskular hipotalamus yang menaikkan titik patokan suhu tubuh sehingga timbul demam.",
+   "explanation": "**Kenapa benar:** Sitokin pirogenik (IL-1, IL-6, TNF) dari makrofag mengaktifkan COX-2 pada endotel hipotalamus sehingga membentuk prostaglandin E2 (PGE2), yang menaikkan titik patokan suhu (set point) hipotalamus dan menimbulkan demam. Itu sebabnya antipiretik (NSAID, parasetamol) menghambat sintesis prostaglandin.\n**Opsi lain:** serotonin, histamin, dan fibrinogen tidak menaikkan set point suhu; L-selectin adalah molekul adhesi leukosit.",
    "sources": [
     {
      "kind": "html",
@@ -2429,7 +2429,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Leukotrien B4 (LTB4) adalah metabolit asam arakidonat jalur lipoksigenase yang berperan sebagai agen kemotaktik dan aktivator sangat poten bagi neutrofil.",
+   "explanation": "**Kenapa benar:** LTB4 dibentuk lewat jalur lipoksigenase dari asam arakidonat dan merupakan kemoatraktan serta aktivator neutrofil yang sangat kuat, sehingga neutrofil menumpuk di lokasi radang dan membentuk pus.\n**Opsi lain:** IL-10 dan TGF-β adalah sitokin antiradang/fibrosis, histamin menyebabkan vasodilatasi dan permeabilitas, prostasiklin adalah vasodilator dan penghambat agregasi trombosit.",
    "sources": [
     {
      "kind": "html",
@@ -2475,7 +2475,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Inflamasi purulenta (supuratif) ditandai produksi eksudat kental berupa pus (nanah) yang tersusun atas neutrofil dalam jumlah besar, sel nekrotik yang mencair, dan cairan edema.",
+   "explanation": "**Kenapa benar:** Inflamasi purulenta (supuratif) menghasilkan pus: neutrofil dalam jumlah besar, jaringan nekrotik yang mencair, dan cairan edema, biasanya akibat bakteri piogenik.\n**Opsi lain:** fibrinosa memiliki eksudat kaya fibrin (permukaan serosa), serosa berupa cairan encer miskin protein (lepuh), granulomatosa adalah pola kronik berisi makrofag epiteloid, sedangkan ulseratif adalah defek permukaan akibat luruhnya jaringan yang nekrotik, bukan jenis eksudat.",
    "sources": [
     {
      "kind": "html",
@@ -2521,7 +2521,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Abses adalah kumpulan pus terlokalisasi berbatas tegas di dalam jaringan akibat infeksi bakteri piogenik yang memicu nekrosis liquefaktif dan akumulasi neutrofil masif.",
+   "explanation": "**Kenapa benar:** Bakteri piogenik memicu penumpukan neutrofil dan nekrosis liquefaktif sehingga terbentuk kumpulan pus berbatas tegas yang dikelilingi jaringan granulasi atau kapsul: abses.\n**Opsi lain:** resolusi sempurna terjadi pada jejas ringan tanpa nekrosis; inflamasi fibrinosa dan efusi serosa adalah pola eksudat yang tidak membentuk kumpulan pus; granuloma kaseosa khas tuberkulosis.",
    "sources": [
     {
      "kind": "html",
@@ -2567,7 +2567,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Pembentukan abses paling sering disebabkan oleh infeksi bakteri piogenik (seperti Staphylococcus aureus) yang secara kuat menarik neutrofil dan memicu supurasi lokal.",
+   "explanation": "**Kenapa benar:** Bakteri piogenik (mis. Staphylococcus aureus) menghasilkan faktor yang kuat menarik neutrofil dan merusak jaringan, sehingga terbentuk nanah dan abses.\n**Opsi lain:** Mycobacterium memicu radang granulomatosa kaseosa; virus umumnya memicu infiltrat limfosit; jamur dan parasit lebih sering memicu radang granulomatosa atau eosinofilik.",
    "sources": [
     {
      "kind": "html",
@@ -2613,7 +2613,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Perikarditis fibrinosa dengan gambaran 'bread and butter' terjadi akibat peningkatan permeabilitas vaskular hebat yang meloloskan fibrinogen plasma sehingga terdeposisi sebagai eksudat fibrin di permukaan epikardium.",
+   "explanation": "**Kenapa benar:** Bila permeabilitas vaskular sangat meningkat, fibrinogen yang besar ikut bocor dan terpolimerisasi menjadi fibrin di permukaan perikardium. Fibrin ini membentuk lapisan kasar; saat dua permukaan perikardium bergesekan dan terpisah, tampak seperti mentega di antara dua potong roti (bread and butter).\n**Opsi lain:** eosinofil khas alergi/parasit; proliferasi fibroblas adalah perbaikan; transudat miskin protein tidak membentuk fibrin; nekrosis kaseosa khas tuberkulosis.",
    "sources": [
     {
      "kind": "html",
@@ -2659,7 +2659,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. C-reactive protein (CRP) adalah protein fase akut produksi hati yang berikatan langsung dengan komponen dinding sel mikroba dan bekerja sebagai opsonin untuk mempermudah fagositosis.",
+   "explanation": "**Kenapa benar:** CRP adalah protein fase akut buatan hepatosit yang berikatan dengan fosfokolin pada dinding mikroba dan sel nekrotik, lalu mengaktifkan komplemen dan bekerja sebagai opsonin untuk mempermudah fagositosis.\n**Opsi lain:** hepsidin mengatur besi; pirogen eksogen (mis. LPS) memicu demam, bukan opsonin; kolagen adalah protein struktural; fibrinogen berperan pada pembekuan dan menaikkan laju endap darah.",
    "sources": [
     {
      "kind": "html",
@@ -2705,7 +2705,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. CRP diproduksi hepatosit atas induksi IL-6 dan TNF-alfa, berfungsi sebagai opsonin, serta meningkat pada infeksi/radang; sintesisnya tidak dihambat oleh interferon gamma.",
+   "explanation": "**Kenapa benar:** Pernyataan yang tidak benar adalah bahwa sintesis CRP tidak dihambat interferon gamma. Yang menginduksi CRP adalah IL-6 dan sitokin proinflamasi lain.\n**Opsi lain (semuanya benar):** CRP dibuat hepatosit, diinduksi IL-6 dan TNF-α, mengikat dinding mikroba sebagai opsonin, dan meningkat pada infeksi bakteri, virus, maupun radang non-infeksi.",
    "sources": [
     {
      "kind": "html",
@@ -2751,7 +2751,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. C-reactive protein (CRP) adalah protein fase akut yang disintesis oleh sel hepatosit di hati sebagai respons terhadap sitokin inflamasi (terutama IL-6), bukan penyebab rouleaux seperti fibrinogen.",
+   "explanation": "**Kenapa benar:** CRP adalah protein fase akut yang dibuat hepatosit, terutama diinduksi IL-6 dari makrofag, dan meningkat cepat pada radang akut seperti infeksi S. aureus.\n**Opsi lain:** rouleaux terjadi akibat fibrinogen dan imunoglobulin, bukan CRP; eritrosit tidak merangsang CRP; CRP naik pada radang akut (bukan hanya kronik); pirogen eksogen utama adalah komponen mikroba seperti LPS.",
    "sources": [
     {
      "kind": "html",
@@ -2797,7 +2797,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Inflamasi akut pada hakikatnya merupakan respons protektif tubuh yang bertujuan mengerahkan leukosit dan protein plasma ke lokasi jejas untuk mengeliminasi penyebab cedera dan memulai perbaikan.",
+   "explanation": "**Kenapa benar:** Radang akut adalah respons protektif: tubuh mengerahkan leukosit dan protein plasma ke tempat jejas untuk menyingkirkan penyebab dan sel rusak, lalu memulai perbaikan.\n**Opsi lain:** masuknya mikroorganisme adalah infeksi (penyebab), bukan hakikat radang; parut dan jaringan granulasi adalah hasil perbaikan; akumulasi cairan rendah protein adalah transudat, bukan eksudat radang.",
    "sources": [
     {
      "kind": "html",
@@ -2843,7 +2843,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Neutrofil adalah jenis sel leukosit yang paling dominan berperan pada tahap awal proses peradangan akut saluran pernapasan atas.",
+   "explanation": "**Kenapa benar:** Pada radang akut infeksi, neutrofil adalah sel pertama dan terbanyak yang direkrut dari darah dalam jam-jam awal untuk memfagosit dan membunuh mikroba.\n**Opsi lain:** makrofag/monosit mengambil alih setelah 24-48 jam; trombosit berperan dalam hemostasis; eritrosit bukan sel radang.",
    "sources": [
     {
      "kind": "html",
@@ -2889,7 +2889,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Gambaran histopatologi khas radang akut adalah ekstravasasi cairan eksudat kaya protein plasma disertai dominasi infiltrat sel radang neutrofil (PMN).",
+   "explanation": "**Kenapa benar:** Histopatologi radang akut: eksudat kaya protein plasma (edema) dengan dominasi neutrofil (PMN).\n**Opsi lain:** limfosit dan makrofag adalah ciri radang kronik atau infeksi virus; makrofag menyerupai sel epitel (epiteloid) khas radang granulomatosa; fibrosis luas dan angiogenesis (pembuluh baru) adalah ciri radang kronik dan perbaikan.",
    "sources": [
     {
      "kind": "html",
@@ -2935,7 +2935,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Radang granulomatik adalah bentuk khusus radang kronik yang ditandai agregasi makrofag teraktivasi yang berubah bentuk menyerupai sel epitel (sel epiteloid), sering disertai sel datia berinti banyak.",
+   "explanation": "**Kenapa benar:** Radang granulomatosa adalah pola radang kronik: makrofag teraktivasi (epiteloid), sering bergabung menjadi sel datia berinti banyak, dikelilingi limfosit, khas pada TB, kusta, dan sarkoidosis.\n**Opsi lain:** jaringan granulasi adalah jaringan perbaikan (kapiler dan fibroblas), bukan jenis radang; gangren adalah nekrosis jaringan yang disertai pembusukan bakteri; radang kronik nonspesifik berisi limfosit, sel plasma, dan makrofag tanpa membentuk granuloma; \"pseudo-inflamasi\" bukan istilah baku.",
    "sources": [
     {
      "kind": "html",
@@ -2981,7 +2981,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Komponen seluler utama pembentuk granuloma pada tuberkulosis adalah makrofag teraktivasi yang berdiferensiasi menjadi sel epiteloid serta dapat berfusi membentuk sel datia Langhans.",
+   "explanation": "**Kenapa benar:** Granuloma TB disusun makrofag teraktivasi yang berubah menyerupai sel epitel (epiteloid), sebagian bergabung menjadi sel datia Langhans, dikelilingi limfosit, dengan nekrosis kaseosa di pusat.\n**Opsi lain:** sel mast dan eosinofil berperan pada alergi/parasit; sel NK bukan sel penyusun utama; neutrofil dan sel plasma lebih khas radang akut/humoral; fibrin dan trombosit adalah komponen hemostasis.",
    "sources": [
     {
      "kind": "html",
@@ -3027,7 +3027,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Infeksi Mycobacterium tuberculosis memicu reaksi hipersensitivitas tipe lambat yang dimediasi sel T (Th1) sehingga menghasilkan pola radang kronik granulomatik.",
+   "explanation": "**Kenapa benar:** M. tuberculosis hidup di dalam makrofag. Imunitas yang efektif adalah hipersensitivitas tipe lambat (tipe IV) yang digerakkan limfosit T Th1, menghasilkan radang granulomatosa kronik. Itu menjelaskan infiltrat paru, kaseosa, dan pembesaran KGB.\n**Opsi lain:** sel B dan sel plasma menghasilkan antibodi yang kurang efektif untuk kuman intraseluler; radang supuratif khas bakteri piogenik (neutrofil dan pus), bukan TB.",
    "sources": [
     {
      "kind": "html",
@@ -3073,7 +3073,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Pada limfadenitis tuberkulosa, limfosit T helper (CD4+ Th1) teraktivasi melepaskan sitokin seperti IFN-gamma yang mengaktifkan makrofag membentuk sel epiteloid dan granuloma.",
+   "explanation": "**Kenapa benar:** Antigen mikobakteri disajikan makrofag ke sel T CD4⁺ (Th1). Th1 melepas IFN-γ yang mengaktifkan makrofag sehingga menjadi epiteloid dan membentuk granuloma.\n**Opsi lain:** neutrofil masif adalah radang akut piogenik; sel B dan IgE terkait alergi tipe I dan tidak membentuk sel epiteloid; degranulasi sel mast juga alergi tipe I, bukan mekanisme granuloma.",
    "sources": [
     {
      "kind": "html",
@@ -3119,7 +3119,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Fragmen komplemen C5a merupakan kemoatraktan poten (macrophage dan neutrophil chemotactic factor) yang merekrut monosit/makrofag ke lokasi radang dan pembentukan granuloma.",
+   "explanation": "**Kenapa benar:** C5a adalah fragmen komplemen yang paling poten sebagai kemotaktik monosit/makrofag dan neutrofil serta sebagai anafilatoksin, sehingga merekrut makrofag ke lokasi pembentukan granuloma.\n**Opsi lain:** IL-6 adalah sitokin yang memicu protein fase akut dan demam; IL-4 berasal dari Th2 (alergi); C2a meningkatkan permeabilitas vaskular (aktivitas seperti kinin); C4a hanya anafilatoksin lemah.",
    "sources": [
     {
      "kind": "html",
@@ -3165,7 +3165,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Makrofag yang tiba di lokasi luka pada 24–48 jam berperan utama memfagositosis debris seluler, jaringan nekrotik, dan mikroba, serta menyekresikan faktor pertumbuhan untuk perbaikan jaringan.",
+   "explanation": "**Kenapa benar:** Makrofag datang 24-48 jam setelah luka, menggantikan neutrofil. Tugas utamanya membersihkan: memfagositosis debris jaringan dan mikroba, lalu mengeluarkan growth factor dan sitokin yang memulai perbaikan (fibroblas, angiogenesis).\n**Opsi lain:** antibodi IgM dibuat sel plasma (limfosit B), bukan makrofag; histamin dari sel mast menyebabkan vasodilatasi, bukan vasokonstriksi; ikatan silang kolagen dikerjakan fibroblas (enzim lisil oksidase); kaskade koagulasi intrinsik diaktifkan faktor XII pada permukaan bermuatan negatif, bukan oleh makrofag.",
    "sources": [
     {
      "kind": "html",
@@ -3211,7 +3211,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Benjolan kecil berbatas tegas tepat di bekas jahitan pascaoperasi umumnya merupakan granuloma benda asing (foreign body granuloma) akibat reaksi makrofag terhadap material benang jahit.",
+   "explanation": "**Kenapa benar:** Benang jahit adalah benda asing yang tidak dapat difagositosis tuntas. Makrofag mengelilinginya, bergabung menjadi sel datia, dan membentuk granuloma benda asing sebagai upaya mengisolasi bahan tersebut.\n**Opsi lain:** infeksi piogenik akut menghasilkan abses penuh neutrofil, bukan granuloma; virus laten tidak membentuk benjolan khas di sisi jahitan; metaplasia skuamosa adalah perubahan adaptif epitel; transformasi keganasan dini tidak menimbulkan benjolan kecil berbatas tegas pada bekas jahitan.",
    "sources": [
     {
      "kind": "html",
@@ -3257,7 +3257,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Pada ulkus kronis (seperti ulkus diabetikum), permukaan luka mengalami inflamasi akut dengan infiltrat neutrofil dan debris nekrotik, sedangkan dasar luka didominasi limfosit, makrofag, dan fibrosis.",
+   "explanation": "**Kenapa benar:** Ulkus kronik adalah defek permukaan yang radang akut dan kronik berlangsung bersamaan: permukaan dasar luka berisi eksudat dan neutrofil, di bawahnya jaringan granulasi dengan limfosit dan makrofag serta fibrosis.\n**Opsi lain:** basofil/sel mast mendominasi pada alergi; ulkus berarti epitel hilang, bukan lapisan epitel utuh; hepatosit dan sel Kupffer ada di hati; agregat trombosit tanpa leukosit adalah trombus awal, bukan dasar ulkus kronik.",
    "sources": [
     {
      "kind": "html",
@@ -3304,7 +3304,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Hepatosit merupakan jaringan stabil dengan kapasitas proliferatif tinggi sehingga setelah reseksi parsial, hati mampu memulihkan massanya melalui regenerasi sel hati (hiperplasia kompensatorik).",
+   "explanation": "**Kenapa benar:** Hepatosit adalah sel stabil yang jarang membelah, tetapi masuk kembali ke siklus sel setelah reseksi (dengan rangsangan HGF, IL-6, TNF). Massa hati pulih dengan struktur normal tanpa banyak jaringan parut: regenerasi.\n**Opsi lain:** penyembuhan sekunder memerlukan jaringan granulasi dan menghasilkan parut; granuloma bukan penyembuhan; transdiferensiasi sel Ito (stellata) menjadi miofibroblas menyebabkan fibrosis hati; metaplasia epitel bilier bukan mekanisme pemulihan volume.",
    "sources": [
     {
      "kind": "html",
@@ -3350,7 +3350,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Lecet superfisial yang hanya merusak lapisan epidermis dengan membran basalis tetap utuh akan sembuh sempurna melalui regenerasi sel epitel tanpa membentuk jaringan parut.",
+   "explanation": "**Kenapa benar:** Lecet superfisial hanya menghilangkan epidermis; membran basal dan sel punca di lapisan basal masih ada, sehingga epitel tumbuh kembali menjadi jaringan yang sama (regenerasi) tanpa parut.\n**Opsi lain:** jaringan granulasi, fibrosis, dan penyembuhan sekunder terjadi bila kerusakan sampai dermis atau defek luas; penyembuhan primer adalah penyembuhan luka bersih yang tepinya dirapatkan (jahitan).",
    "sources": [
     {
      "kind": "html",
@@ -3396,7 +3396,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Luka terbuka lebar yang dibiarkan tanpa penjahitan sembuh melalui penyembuhan luka sekunder (secondary intention), melibatkan jaringan granulasi luas, kontraksi luka oleh miofibroblas, dan parut lebih lebar.",
+   "explanation": "**Kenapa benar:** Luka terbuka lebar yang dibiarkan tidak dijahit sembuh per sekundam: celah besar diisi jaringan granulasi yang banyak, miofibroblas mengkerutkan luka (kontraksi), dan hasilnya parut lebar.\n**Opsi lain:** regenerasi, resolusi sempurna, dan epitelisasi tanpa parut hanya terjadi pada kerusakan superfisial; penyembuhan primer terjadi bila tepi luka dirapatkan dengan jahitan.",
    "sources": [
     {
      "kind": "html",
@@ -3442,7 +3442,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Pada hari ke-3 hingga ke-5 pascapenjahitan luka primer, area celah luka diisi oleh jaringan granulasi yang kaya kapiler baru (neovaskularisasi) dan proliferasi fibroblas.",
+   "explanation": "**Kenapa benar:** Pada luka bersih yang dijahit (penyembuhan primer), jaringan granulasi (kapiler baru, fibroblas, sel radang) mengisi celah sekitar hari ke-3 sampai ke-5. Kolagen kemudian menumpuk sehingga menjadi parut.\n**Opsi lain:** keloid dan parut matur baru terbentuk setelah berminggu-bulan; granuloma adalah pola radang kronik; kontraksi luka masif terjadi pada penyembuhan sekunder.",
    "sources": [
     {
      "kind": "html",
@@ -3488,7 +3488,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Keloid adalah penumpukan kolagen berlebihan pascaluka yang menonjol, mengkilat, dan tumbuh melampaui batas luka asli, berbeda dengan hypertrophic scar yang tetap berada dalam batas luka.",
+   "explanation": "**Kenapa benar:** Keloid adalah penumpukan kolagen berlebihan yang tumbuh melampaui batas luka asal, menonjol, dan tidak regresi spontan. Hypertrophic scar juga menonjol tetapi tetap di dalam batas luka dan dapat mengecil sendiri.\n**Opsi lain:** granuloma benda asing adalah reaksi makrofag terhadap material; kontraktur adalah pengerutan yang membatasi gerak; ulkus kronis adalah defek yang tidak menutup.",
    "sources": [
     {
      "kind": "html",
@@ -3534,7 +3534,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Benjolan pascatindik di cuping telinga merupakan lokasi klasik keloid yang patogenesisnya berupa deposisi dan akumulasi kolagen berlebihan secara progresif melampaui batas luka awal.",
+   "explanation": "**Kenapa benar:** Keloid pascatindik di cuping telinga adalah lokasi klasik. Penyebabnya penumpukan kolagen yang berlebihan karena sintesis meningkat (TGF-β) sementara degradasi turun, sehingga melampaui batas luka.\n**Opsi lain:** ekspansi sel otot polos adalah leiomioma; apoptosis fibroblas justru menurun pada keloid; peningkatan degradasi MMP bertentangan dengan penumpukan matriks; kalsifikasi distrofik terjadi pada jaringan nekrotik.",
    "sources": [
     {
      "kind": "html",
@@ -3581,7 +3581,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Luka bakar derajat tiga yang luas pada ekstremitas berisiko tinggi menimbulkan kontraktur akibat kontraksi luka berlebihan saat penyembuhan yang dapat membatasi gerak sendi.",
+   "explanation": "**Kenapa benar:** Luka bakar derajat tiga yang luas pada lengan dan tangan menimbulkan kontraksi luka berlebihan oleh miofibroblas sehingga kulit mengerut dan membatasi gerak sendi (kontraktur).\n**Opsi lain:** keloid bergantung kecenderungan individu dan lokasi tertentu; fibromatosis adalah proliferasi fibroblas tertentu (mis. Dupuytren); hernia insisional dan dehisensi luka terjadi pada luka operasi.",
    "sources": [
     {
      "kind": "html",
@@ -3627,7 +3627,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Prognosis dan dampak klinis luka bakar terutama ditentukan oleh persentase luas permukaan tubuh yang terkena (TBSA), kedalaman luka bakar, serta adanya cedera inhalasi.",
+   "explanation": "**Kenapa benar:** Dampak dan prognosis luka bakar terutama ditentukan luas permukaan tubuh yang terbakar (TBSA), karena kehilangan cairan, syok, dan infeksi meningkat seiring luasnya. Kedalaman dan cedera inhalasi juga menentukan.\n**Opsi lain:** jenis kelamin, kelembaban kulit awal, berat badan, dan pigmentasi kulit bukan penentu utama prognosis luka bakar.",
    "sources": [
     {
      "kind": "html",
@@ -3673,7 +3673,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Diabetes mellitus yang tidak terkontrol merupakan faktor sistemik berupa gangguan status metabolik (hiperglikemia dan mikroangiopati) yang secara signifikan menghambat penyembuhan ulkus kaki.",
+   "explanation": "**Kenapa benar:** Diabetes dan hipertensi tak terkontrol adalah gangguan status metabolik/sistemik. Hiperglikemia menurunkan fungsi leukosit dan fibroblas, mikroangiopati mengurangi perfusi (iskemia), dan neuropati membuat luka di telapak kaki sering terabaikan.\n**Opsi lain:** jenis kelamin dan usia 44 tahun bukan penyebab utama; benda asing tidak disebut; lokasi anatomis \"semata\" tidak menjelaskan gangguan sistemik pasien.",
    "sources": [
     {
      "kind": "html",
@@ -3719,7 +3719,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jawaban lengkap: Faktor mekanik (tekanan intraabdomen akibat batuk). Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Batuk berulang pascaoperasi seksio sesarea menimbulkan faktor mekanik berupa peningkatan tekanan intraabdomen yang meregangkan tepi jahitan sehingga mengganggu penyembuhan dan berisiko dehisensi luka.",
+   "explanation": "**Kenapa benar:** Batuk pascaoperasi menaikkan tekanan intraabdomen sehingga menegangkan jahitan di dinding perut (faktor mekanik), yang bisa mengganggu penyembuhan hingga luka terbuka kembali (dehisensi).\n**Opsi lain:** status nutrisi, pengaruh hormon kehamilan, dan gangguan sirkulasi lokal tidak disebut dalam kasus; infeksi bakteri sistemik tidak mungkin karena tidak ada demam; alergi ikan dan bakat keloid tidak mengganggu penyembuhan luka.",
    "sources": [
     {
      "kind": "html",
@@ -3765,7 +3765,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Karena kardiomiosit merupakan sel permanen yang tidak dapat beregenerasi, area infark miokard dalam waktu 4 minggu akan digantikan sepenuhnya oleh jaringan parut kolagen padat (fibrosis).",
+   "explanation": "**Kenapa benar:** Kardiomiosit adalah sel permanen yang tidak beregenerasi, sehingga infark diperbaiki dengan jaringan ikat. Urutan: nekrosis koagulatif (0-24 jam), neutrofil (1-3 hari), makrofag (3-7 hari), jaringan granulasi (1-2 minggu), lalu parut kolagen (sejak ±4-6 minggu).\n**Opsi lain:** kongesti dan edema, neutrofil masif, dan jaringan granulasi dini adalah tahap-tahap awal; granuloma bukan temuan infark.",
    "sources": [
     {
      "kind": "html",
@@ -3811,7 +3811,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Dehidrasi adalah kondisi gangguan keseimbangan cairan tubuh di mana kehilangan cairan (output) melebihi asupan (intake) sehingga volume cairan tubuh berkurang.",
+   "explanation": "**Kenapa benar:** Dehidrasi adalah berkurangnya cairan tubuh karena pengeluaran melebihi asupan.\n**Opsi lain:** syok adalah hipoperfusi jaringan; edema adalah kelebihan cairan di interstisium; hemoragi adalah perdarahan; kongesti adalah darah yang terbendung di jaringan.",
    "sources": [
     {
      "kind": "html",
@@ -3857,7 +3857,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Anasarka adalah istilah medis untuk edema generalisata yang berat dan menyeluruh, ditandai penumpukan cairan pada jaringan subkutan seluruh tubuh serta rongga-rongga serosa.",
+   "explanation": "**Kenapa benar:** Anasarka adalah edema generalisata berat: cairan menumpuk di jaringan subkutan seluruh tubuh dan rongga serosa.\n**Opsi lain:** asites, efusi pleura, hidrotoraks, dan hidroperikardium hanya penumpukan cairan di satu rongga tertentu (peritoneum, pleura, perikardium).",
    "sources": [
     {
      "kind": "html",
@@ -3903,7 +3903,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Gagal jantung kongestif merupakan salah satu penyebab tersering edema generalisata (anasarka) akibat peningkatan tekanan hidrostatik vena sistemik dan aktivasi retensi natrium-air ginjal.",
+   "explanation": "**Kenapa benar:** Gagal jantung kongestif menaikkan tekanan hidrostatik vena sistemik dan menurunkan perfusi ginjal sehingga RAAS aktif dan ginjal menahan natrium dan air. Kombinasi ini menghasilkan edema seluruh tubuh.\n**Opsi lain:** radang akut lokal, obstruksi vena ekstremitas, dan gangguan limfe pascaoperasi menyebabkan edema lokal; defisiensi B12 menyebabkan anemia megaloblastik, bukan edema generalisata.",
    "sources": [
     {
      "kind": "html",
@@ -3949,7 +3949,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Malnutrisi protein berat menurunkan sintesis albumin hati sehingga menurunkan tekanan onkotik plasma dan menyebabkan edema generalisata, bukan edema lokal seperti inflamasi, mastektomi, atau radiasi.",
+   "explanation": "**Kenapa benar:** Pengecualian: Malnutrisi protein berat menurunkan sintesis albumin sehingga tekanan onkotik plasma turun dan terjadi edema generalisata, bukan lokal.\n**Opsi lain (edema lokal):** inflamasi akut dan kronik meningkatkan permeabilitas vaskular setempat; pengangkatan payudara dengan diseksi KGB menyumbat aliran limfe lengan; radiasi lokal merusak endotel dan limfe di area yang disinari.",
    "sources": [
     {
      "kind": "html",
@@ -3995,7 +3995,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Hipoproteinemia (penurunan tekanan onkotik plasma) terjadi pada sindrom nefrotik, sirosis hati, malnutrisi berat, dan gastroenteropati kehilangan protein; hipoperfusi renal menyebabkan retensi natrium melalui RAAS.",
+   "explanation": "**Kenapa benar:** Pengecualian: Hipoperfusi renal mengaktifkan RAAS sehingga ginjal menahan natrium dan air (volume bertambah). Kadar protein plasma tidak otomatis turun.\n**Opsi lain (semuanya menurunkan tekanan onkotik):** glomerulopati (sindrom nefrotik) membuang albumin lewat urin; sirosis menurunkan sintesis albumin; malnutrisi protein mengurangi bahan baku; gastroenteropati kehilangan protein membuang protein lewat saluran cerna.",
    "sources": [
     {
      "kind": "html",
@@ -4041,7 +4041,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Retensi natrium dan air ginjal dipicu oleh asupan garam berlebih pada insufisiensi ginjal, hipoperfusi renal, peningkatan reabsorpsi tubulus, serta aktivasi RAAS, bukan oleh proses angiogenesis.",
+   "explanation": "**Kenapa benar:** Pengecualian: Angiogenesis adalah pembentukan pembuluh darah baru pada perbaikan dan tumor, tidak menyebabkan retensi natrium dan air.\n**Opsi lain (semuanya menyebabkan retensi):** asupan garam berlebih pada insufisiensi ginjal, peningkatan reabsorpsi natrium tubulus, hipoperfusi ginjal, dan aktivasi RAAS (angiotensin II dan aldosteron menaikkan reabsorpsi Na⁺).",
    "sources": [
     {
      "kind": "html",
@@ -4087,7 +4087,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Asites, torsio, hemoragi, dan nutmeg liver (kongesti pasif kronik hepar) merupakan kelainan gangguan hemodinamik dan keseimbangan cairan, sedangkan nekrosis adalah bentuk kematian sel.",
+   "explanation": "**Kenapa benar:** Pengecualian: Nekrosis adalah kematian sel akibat jejas, bukan gangguan aliran darah atau keseimbangan cairan.\n**Opsi lain (semuanya gangguan hemodinamik):** asites adalah penimbunan cairan di rongga peritoneum; torsio adalah puntiran yang menutup aliran darah organ; hemoragi adalah perdarahan; nutmeg liver adalah kongesti pasif kronik hati (mis. gagal jantung kanan).",
    "sources": [
     {
      "kind": "html",
@@ -4133,7 +4133,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Pada gagal jantung kiri, bendungan darah pada sirkulasi paru meningkatkan tekanan hidrostatik kapiler paru sehingga cairan transudat terdorong masuk ke ruang alveoli (edema paru).",
+   "explanation": "**Kenapa benar:** Pada gagal jantung kiri, ventrikel kiri tidak mampu memompa sehingga darah menumpuk di vena dan kapiler paru. Tekanan hidrostatik kapiler paru naik dan cairan transudat terdorong ke alveoli.\n**Opsi lain:** tekanan onkotik tidak meningkat (peningkatan akan menahan cairan di pembuluh), penurunan onkotik \"semata\" tidak menjelaskan gagal jantung; permeabilitas tidak menurun; vasokonstriksi arteriol prekapiler justru mengurangi tekanan kapiler.",
    "sources": [
     {
      "kind": "html",
@@ -4180,7 +4180,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Edema pada gagal jantung kongestif terutama disebabkan oleh peningkatan tekanan hidrostatik intravaskular akibat gangguan aliran balik vena, yang diperberat retensi natrium dan air oleh ginjal.",
+   "explanation": "**Kenapa benar:** Pada gagal jantung kongestif, aliran balik vena terhambat sehingga tekanan hidrostatik intravaskular naik dan cairan keluar ke interstisium (pitting edema, ronki basah, efusi pleura). Penurunan curah jantung kemudian mengaktifkan RAAS dan memperberat edema.\n**Opsi lain:** retensi natrium di sini sekunder, bukan primer ginjal; albumin tidak turun primer; permeabilitas sistemik normal; limfe tidak tersumbat.",
    "sources": [
     {
      "kind": "html",
@@ -4226,7 +4226,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Albumin merupakan penentu utama tekanan osmotik koloid plasma; kadar albumin yang sangat rendah menurunkan tekanan onkotik plasma sehingga cairan berpindah ke interstisium dan rongga peritoneum.",
+   "explanation": "**Kenapa benar:** Albumin menyumbang sebagian besar tekanan onkotik plasma, yaitu daya tarik air ke dalam pembuluh. Bila albumin sangat rendah, air keluar ke interstisium (pitting edema) dan ke rongga peritoneum (asites).\n**Opsi lain:** tekanan hidrostatik vena (gagal jantung, obstruksi), obstruksi limfe (limfedema), permeabilitas endotel (radang akut), dan vasodilatasi arteriol bukan mekanisme utama saat albumin sangat rendah.",
    "sources": [
     {
      "kind": "html",
@@ -4272,7 +4272,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Diseksi KGB aksila menghambat drainase limfatik lengan sehingga memicu limfedema akibat obstruksi limfe yang khas bersifat kronis dan non-pitting.",
+   "explanation": "**Kenapa benar:** Diseksi KGB aksila memutus drainase limfe lengan. Cairan kaya protein menumpuk dan memicu fibrosis sehingga edema bersifat non-pitting (tidak meninggalkan cekungan saat ditekan).\n**Opsi lain:** edema radang akut disertai tanda radang; penurunan onkotik dan gagal jantung kanan menyebabkan edema pitting dan biasanya bilateral; hipertensi vena porta menyebabkan asites.",
    "sources": [
     {
      "kind": "html",
@@ -4318,7 +4318,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Limfedema adalah akumulasi cairan limfe pada jaringan interstisial akibat gangguan atau obstruksi saluran limfatik pascadiseksi KGB aksila.",
+   "explanation": "**Kenapa benar:** Limfedema adalah akumulasi cairan limfe di jaringan akibat obstruksi atau kerusakan saluran limfe, di sini pascadiseksi KGB aksila.\n**Opsi lain:** kilotoraks adalah limfe di rongga pleura; hidrotoraks adalah cairan serosa di rongga pleura; eksudat purulen dan fibrinosa adalah pola eksudat radang, bukan penumpukan cairan limfe di lengan.",
    "sources": [
     {
      "kind": "html",
@@ -4364,7 +4364,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Asites merupakan penimbunan cairan transudat serosa jernih di rongga peritoneum yang sering disebabkan oleh hipertensi porta pada sirosis hati alkoholik.",
+   "explanation": "**Kenapa benar:** Pada sirosis alkoholik, hipertensi portal dan hipoalbuminemia membuat transudat serosa jernih menumpuk di rongga peritoneum, yaitu asites. Hipertensi portal yang sama juga memicu varises esofagus.\n**Opsi lain:** hemoperitoneum adalah darah di peritoneum; limfedema adalah edema akibat obstruksi limfe; eksudat purulen adalah nanah; hidrotoraks adalah cairan di rongga pleura.",
    "sources": [
     {
      "kind": "html",
@@ -4410,7 +4410,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Petekie, purpura, dan ekimosis merupakan bentuk perdarahan subkutan atau mukosa berdasarkan ukurannya, sedangkan hemoptisis adalah batuk darah dari saluran napas.",
+   "explanation": "**Kenapa benar:** Perdarahan di kulit dan mukosa dibedakan menurut ukuran: petekie (titik <2 mm), purpura (3-10 mm), dan ekimosis (>1 cm, memar). Hemoptisis adalah batuk darah dari saluran napas, jadi bukan perdarahan subkutan atau mukosa.\n**Opsi lain:** pilihan lain menghilangkan salah satu dari ketiganya atau memasukkan hemoptisis.",
    "sources": [
     {
      "kind": "html",
@@ -4456,7 +4456,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Hematoma adalah akumulasi darah yang terlokalisasi di dalam jaringan parenkim atau organ, seperti perdarahan intraserebral di parenkim otak.",
+   "explanation": "**Kenapa benar:** Hematoma adalah penumpukan darah terlokalisasi di dalam jaringan atau organ (mis. perdarahan intraserebral di parenkim otak) yang membentuk massa.\n**Opsi lain:** kongesti adalah darah yang terbendung di pembuluh (pasif), hiperemia adalah pelebaran pembuluh dengan aliran bertambah (aktif); petekie dan ekimosis adalah perdarahan kecil dan memar di kulit atau mukosa, bukan massa darah di dalam organ.",
    "sources": [
     {
      "kind": "html",
@@ -4502,7 +4502,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Trias Virchow yang mendasari trombosis terdiri atas jejas endotel, gangguan aliran darah (stasis atau turbulensi), serta hiperkoagulabilitas darah.",
+   "explanation": "**Kenapa benar:** Trias Virchow: (1) kerusakan endotel, (2) gangguan aliran darah (stasis atau turbulensi), dan (3) hiperkoagulabilitas. Ketiganya mendorong pembentukan trombus.\n**Opsi lain:** perubahan epitel kulit tidak berhubungan dengan trombosis (yang berperan adalah endotel pembuluh); pilihan lain membuang salah satu dari tiga komponen yang benar atau memasukkan pernyataan epitel kulit.",
    "sources": [
     {
      "kind": "html",
@@ -4548,7 +4548,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Aterosklerosis menyebabkan kerusakan endotel dan turbulensi aliran, sedangkan polisitemia meningkatkan viskositas darah sehingga keduanya memicu trombosis.",
+   "explanation": "**Kenapa benar:** Aterosklerosis merusak endotel dan menimbulkan turbulensi aliran, sedangkan polisitemia meningkatkan viskositas sehingga aliran melambat (stasis). Keduanya memenuhi komponen trias Virchow.\n**Opsi lain:** pilihan yang hanya memuat salah satunya tidak lengkap; anemia tidak meningkatkan risiko trombosis (viskositas dan stasis justru tidak bertambah), sehingga pilihan yang memuat anemia salah.",
    "sources": [
     {
      "kind": "html",
@@ -4594,7 +4594,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Sumbatan trombus pada arteri menyebabkan iskemia, nekrosis iskemik, dan infark jaringan, sedangkan bendungan pasif (kongesti) terjadi akibat obstruksi aliran vena.",
+   "explanation": "**Kenapa benar:** Trombus yang menyumbat arteri menghentikan suplai darah: iskemia (kekurangan oksigen), lalu nekrosis iskemik, dan area jaringan yang mati itu disebut infark.\n**Opsi lain:** bendungan pasif (kongesti) terjadi bila aliran vena terhambat, bukan arteri, sehingga pilihan yang memuat pernyataan itu salah.",
    "sources": [
     {
      "kind": "html",
@@ -4640,7 +4640,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Imobilisasi berkepanjangan pascaoperasi menimbulkan stasis aliran darah vena tungkai yang merupakan faktor risiko utama pembentukan deep vein thrombosis (DVT).",
+   "explanation": "**Kenapa benar:** Imobilisasi lama pascaoperasi memperlambat aliran darah di vena tungkai (stasis), salah satu unsur trias Virchow, ditambah keadaan hiperkoagulasi pascabedah. Inilah faktor risiko utama DVT.\n**Opsi lain:** atropin adalah antikolinergik dan tidak memicu trombosis; oksida nitrat justru vasodilator dan antitrombotik; turbulensi di arteri koroner terkait trombosis arteri, bukan vena tungkai; hiperkalsemia bukan faktor risiko DVT.",
    "sources": [
     {
      "kind": "html",
@@ -4686,7 +4686,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Sebagian besar tromboemboli paru berasal dari trombus vena profunda tungkai (DVT) yang terlepas dan terbawa aliran darah menyumbat arteri pulmonalis.",
+   "explanation": "**Kenapa benar:** Sebagian besar emboli paru berasal dari trombus vena profunda tungkai yang terlepas. Massa memanjang, merah, dan padat yang menyumbat arteri pulmonalis adalah tromboemboli, dengan bentuk memanjang mengikuti lumen vena asalnya.\n**Opsi lain:** plak ateroma berada di dinding arteri; gelembung nitrogen terjadi pada dekompresi; emboli lemak berasal dari fraktur tulang panjang dan tidak berbentuk massa padat; emboli tumor berasal dari metastasis, tidak dari DVT.",
    "sources": [
     {
      "kind": "html",
@@ -4732,7 +4732,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Fraktur tulang panjang seperti femur melepaskan globul lemak sumsum tulang ke sirkulasi, memicu trias emboli lemak: sesak napas, gangguan neurologis, dan petekie.",
+   "explanation": "**Kenapa benar:** Fraktur tulang panjang seperti femur melepaskan globul lemak sumsum tulang ke vena. Sindrom emboli lemak muncul 1-3 hari setelahnya dengan trias gangguan napas, gangguan neurologis (penurunan kesadaran), dan petekie di dada.\n**Opsi lain:** emboli udara terjadi pada bedah/trauma vena besar atau menyelam; emboli cairan amnion pada persalinan; emboli septik pada endokarditis atau infeksi; emboli tumor pada metastasis.",
    "sources": [
     {
      "kind": "html",
@@ -4778,7 +4778,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Kenaikan cepat dari penyelaman dalam menurunkan tekanan mendadak sehingga gas nitrogen terlarut membentuk gelembung emboli udara (decompression sickness).",
+   "explanation": "**Kenapa benar:** Di kedalaman, tekanan tinggi melarutkan nitrogen dalam darah dan jaringan. Naik terlalu cepat membuat tekanan turun mendadak, nitrogen keluar dari larutan membentuk gelembung gas dalam sirkulasi (penyakit dekompresi): sesak dan nyeri dada (chokes), nyeri sendi (bends), serta sakit kepala.\n**Opsi lain:** trombus vena dalam, emboli lemak, dan ruptur plak koroner tidak terkait dengan penyelaman dan perubahan tekanan; emboli cairan serosa paru bukan entitas klinis seperti ini.",
    "sources": [
     {
      "kind": "html",
@@ -4824,7 +4824,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Paru memiliki suplai darah ganda sehingga oklusi vaskular menghasilkan infark hemoragik berwarna merah gelap berbentuk baji dengan basis menghadap pleura.",
+   "explanation": "**Kenapa benar:** Paru memiliki suplai darah ganda (arteri pulmonalis dan bronkialis), sehingga sumbatan hanya menyebabkan infark hemoragik (darah masuk dari pembuluh lain) berwarna merah gelap, berbentuk baji dengan dasar di pleura.\n**Opsi lain:** nekrosis kaseosa khas tuberkulosis dan bukan baji merah; emfisema sentrilobular adalah pelebaran ruang udara pada perokok; bronkiektasis sakular adalah pelebaran bronkus; abses paru berisi nanah.",
    "sources": [
     {
      "kind": "html",
@@ -4871,7 +4871,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Angina pektoris stabil hanya menimbulkan iskemia miokard transien tanpa kegagalan pompa jantung, berbeda dengan infark luas, ruptur ventrikel, tamponade, atau emboli paru masif.",
+   "explanation": "**Kenapa benar:** Angina pektoris stabil hanya menimbulkan iskemia miokard sementara, tanpa gagal pompa, sehingga tidak menyebabkan syok kardiogenik.\n**Opsi lain:** ruptur ventrikel dan infark miokardium luas membuat pompa gagal; tamponade jantung dan emboli paru masif menghambat pengisian atau aliran darah dari jantung sehingga curah jantung jatuh (syok kardiogenik atau obstruktif).",
    "sources": [
     {
      "kind": "html",
@@ -4917,7 +4917,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Syok hipovolemik dipicu kehilangan volume darah atau cairan masif seperti perdarahan, luka bakar luas, muntah hebat, atau diare profus, bukan amoebiasis ringan.",
+   "explanation": "**Kenapa benar:** Amoebiasis ringan tanpa diare profus tidak menyebabkan kehilangan cairan yang cukup untuk menurunkan volume sirkulasi.\n**Opsi lain:** syok hipovolemik disebabkan kehilangan volume masif: muntah hebat berkepanjangan, perdarahan masif, diare cair profus, atau luka bakar luas (plasma keluar dari pembuluh).",
    "sources": [
     {
      "kind": "html",
@@ -4963,7 +4963,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Syok hipovolemik ditandai takipnea, kolaps vena perifer, oliguria/anuria, dan penurunan kesadaran dengan kulit dingin, sedangkan demam tinggi khas pada syok septik.",
+   "explanation": "**Kenapa benar:** Demam tinggi adalah ciri syok septik (pirogen dan endotoksin), bukan syok hipovolemik. Pada hipovolemik tubuh kehilangan volume sehingga kulit dingin dan pucat.\n**Opsi lain (gejala hipovolemik):** napas cepat dan dangkal (kompensasi asidosis dan hipoksia), vena perifer kolaps karena isi vena menurun, oliguria atau anuria akibat perfusi ginjal turun, dan lemas hingga penurunan kesadaran karena perfusi otak berkurang.",
    "sources": [
     {
      "kind": "html",
@@ -5009,7 +5009,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Ruptur limpa akibat trauma menimbulkan perdarahan intraabdomen masif yang menurunkan volume intravaskular secara drastis sehingga terjadi syok hipovolemik.",
+   "explanation": "**Kenapa benar:** Ruptur limpa karena trauma menyebabkan perdarahan masif ke rongga perut, sehingga volume intravaskular turun drastis dan tekanan darah jatuh: syok hipovolemik (hemoragik).\n**Opsi lain:** syok septik disebabkan infeksi; anafilaktik oleh reaksi alergi; kardiogenik oleh kegagalan pompa jantung; pankreatitis akut bukan jenis syok.",
    "sources": [
     {
      "kind": "html",
@@ -5055,7 +5055,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Luka bakar luas dan syok hipovolemik menyebabkan hipoperfusi splanknik dan iskemia mukosa lambung yang memicu ulkus stres akut (Curling ulcer).",
+   "explanation": "**Kenapa benar:** Luka bakar luas dan hipovolemia menurunkan perfusi organ perut (splanknik). Mukosa lambung iskemik, barrier asamnya rusak, lalu terbentuk ulkus stres akut (ulkus Curling) yang menyebabkan hematemesis dan melena.\n**Opsi lain:** infeksi CMV, iritasi mekanis makanan, reaksi autoimun terhadap sel parietal, dan obstruksi duktus pankreatikus tidak menjelaskan ulserasi akut setelah luka bakar dan syok.",
    "sources": [
     {
      "kind": "html",
@@ -5101,7 +5101,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Demam, leukositosis neutrofilik, infeksi bakteri gram negatif (endotoksin), dan hipotensi berat merupakan gambaran klasik syok septik.",
+   "explanation": "**Kenapa benar:** Demam, leukositosis dengan neutrofil dominan, bakteri gram negatif di urin, dan hipotensi berat adalah syok septik. Endotoksin (LPS) memicu pelepasan sitokin (TNF, IL-1) yang menyebabkan vasodilatasi luas, kebocoran kapiler, dan hipotensi.\n**Opsi lain:** anafilaktik diawali paparan alergen; hipovolemik oleh kehilangan volume; kardiogenik oleh gagal pompa; neurogenik oleh cedera saraf (hipotensi dengan kulit hangat tanpa infeksi).",
    "sources": [
     {
      "kind": "html",
@@ -5147,7 +5147,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Gangguan hemodinamik mencakup perubahan aliran darah dan distribusi cairan yang dapat menurunkan perfusi serta menyebabkan kerusakan organ. Pada pasien hipertensi dan diabetes tidak terkontrol, aterosklerosis serebral berat paling sering memicu trombosis pembuluh darah otak yang berujung infark serebri.",
+   "explanation": "**Kenapa benar:** Hipertensi dan diabetes tak terkontrol mempercepat aterosklerosis pembuluh otak. Plak merusak endotel dan memicu trombosis yang menyumbat arteri sehingga terjadi infark serebri.\n**Opsi lain:** radang parenkim otak akut dan peningkatan TIK idiopatik bukan penyebab infark; edema sitotoksik adalah akibat iskemia, bukan penyebab; emboli lemak jarang dan terkait fraktur.",
    "sources": [
     {
      "kind": "html",
@@ -5193,7 +5193,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Ayah karier (normal transmitting male) selalu mewariskan satu-satunya kromosom X bermutasi FMR1 kepada seluruh anak perempuannya sehingga semua anak perempuan menjadi karier.",
+   "explanation": "**Kenapa benar:** Ayah karier (normal transmitting male) membawa premutasi FMR1 di kromosom X-nya. Semua anak perempuan menerima X itu (karier), sedangkan anak laki-laki menerima Y sehingga normal. Premutasi pada laki-laki tidak berekspansi menjadi mutasi penuh.\n**Opsi lain:** anak perempuan tidak normal secara genetik karena semuanya menerima X ayah; kemungkinan 50% terjadi pada ibu karier; lingkungan tidak menentukan status karier; pedigree-nya justru dapat diprediksi.",
    "sources": [
     {
      "kind": "html",
@@ -5239,7 +5239,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Teratogen cyclopamine menghambat protein Smoothened sehingga mengganggu jalur sinyal Sonic Hedgehog secara somatis pada embrio tanpa menimbulkan mutasi germline.",
+   "explanation": "**Kenapa benar:** Cyclopamine menghambat protein Smoothened sehingga jalur sinyal Hedgehog terganggu pada sel embrio yang terpapar. Efeknya timbul dari gangguan jalur (somatik), bukan perubahan DNA yang diturunkan, dan menyebabkan cacat seperti holoprosensefali.\n**Opsi lain:** pilihan yang menyebut tidak berpengaruh pada jalur Hedgehog bertentangan dengan mekanismenya; mutasi germline tidak terjadi karena teratogen tidak mengubah gen pada sel kelamin.",
    "sources": [
     {
      "kind": "html",
@@ -5285,7 +5285,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Gen IGF-2 diatur oleh mekanisme genomic imprinting, di mana secara normal hanya alel paternal yang diekspresikan sedangkan alel maternal mengalami inaktivasi.",
+   "explanation": "**Kenapa benar:** IGF-2 adalah gen yang mengalami genomic imprinting: hanya alel dari ayah yang diekspresikan, alel dari ibu dibungkam (metilasi). Hilangnya imprinting menyebabkan sindrom seperti Beckwith-Wiedemann.\n**Opsi lain:** pewarisan autosomal dominan, resesif, atau X-linked mengikuti hukum Mendel dan tidak bergantung pada asal alel; aberasi sitogenetik adalah perubahan struktur atau jumlah kromosom.",
    "sources": [
     {
      "kind": "html",
@@ -5331,7 +5331,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Variasi kadar IGF-1 dan tinggi badan manusia ditentukan oleh interaksi banyak gen (poligenik) bersama faktor lingkungan sehingga termasuk pewarisan multifaktorial.",
+   "explanation": "**Kenapa benar:** Kadar IGF-1 dan tinggi badan ditentukan banyak gen (poligenik) dan lingkungan (nutrisi, hormon): pewarisan multifaktorial.\n**Opsi lain:** pewarisan Mendel tunggal, mutasi mitokondria maternal, X-linked, dan aberasi kromosom seks tidak menjelaskan variasi kontinu tinggi badan pada populasi normal.",
    "sources": [
     {
      "kind": "html",
@@ -5377,7 +5377,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Salah semua (pewarisan multifaktorial). Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Diabetes mellitus tipe 2 tidak mengikuti pola Mendelian tunggal, melainkan diturunkan secara multifaktorial akibat kombinasi predisposisi poligenik dan gaya hidup.",
+   "explanation": "**Kenapa benar:** DM tipe 2 bersifat multifaktorial (banyak gen predisposisi ditambah obesitas, gaya hidup), sehingga tidak mengikuti pola Mendel mana pun.\n**Opsi lain:** autosomal dominan, autosomal resesif, dan X-linked resesif adalah pola Mendel tunggal yang tidak berlaku; \"non-classic inheritance tunggal\" juga tidak tepat karena pewarisannya poligenik dan melibatkan lingkungan. Karena itu \"salah semua\" adalah jawabannya.",
    "sources": [
     {
      "kind": "html",
@@ -5423,7 +5423,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Meskipun diwariskan autosomal dominan, keparahan klinis hiperkolesterolemia familial dipengaruhi faktor genetik (dosis gen/mutasi LDLR) serta interaksi gaya hidup dan pola makan.",
+   "explanation": "**Kenapa benar:** Hiperkolesterolemia familial diwariskan autosomal dominan (mutasi gen reseptor LDL), tetapi keparahan klinisnya dipengaruhi jenis dan dosis mutasi, serta gaya hidup (diet, merokok, aktivitas) dan faktor lain. Karena itu keparahan bukan ditentukan satu faktor saja.\n**Opsi lain:** usia, gaya hidup, pola nutrisi, atau jenis kelamin saja tidak cukup menjelaskan perbedaan keparahan. Catatan: soal ini berstatus meragukan di sumber karena kunci dan redaksinya perlu ditinjau lagi (keparahan terutama ditentukan dosis mutasi LDLR).",
    "sources": [
     {
      "kind": "html",
@@ -5469,7 +5469,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Selain nondisjunction meiotik trisomi 21, sekitar 4% kasus Sindrom Down disebabkan oleh translokasi Robertsonian yang melibatkan lengan panjang kromosom 21.",
+   "explanation": "**Kenapa benar:** Sindrom Down terutama akibat nondisjunction (trisomi 21, ±95%). Sekitar 4% disebabkan translokasi Robertsonian, di mana lengan panjang kromosom 21 menempel ke kromosom lain (mis. 14;21), dan sisanya mosaik.\n**Opsi lain:** mutasi titik, mutasi gen supresor tumor, dan overekspresi onkogen adalah mekanisme kanker, bukan perubahan sitogenetik pada Down; variasi genomic typing bukan mekanisme penyakit.",
    "sources": [
     {
      "kind": "html",
@@ -5515,7 +5515,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Single Nucleotide Polymorphism (SNP) dimanfaatkan sebagai penanda genetik (linkage marker) untuk melacak pewarisan lokus penyakit secara tidak langsung dalam keluarga.",
+   "explanation": "**Kenapa benar:** SNP adalah variasi satu basa di genom yang tersebar luas. Karena SNP dekat dengan gen penyakit dan diturunkan bersamanya (linkage), SNP dipakai sebagai penanda untuk melacak gen secara tidak langsung, bukan mendeteksi mutasi penyebabnya.\n**Opsi lain:** deteksi langsung mengharuskan mengenali mutasi itu sendiri; SNP tidak khusus untuk satu jenis mutasi (titik, frameshift, ekspansi trinukleotida).",
    "sources": [
     {
      "kind": "html",
@@ -5561,7 +5561,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Secara klasik, identifikasi pembawa mutasi Polycystic Kidney Disease (PKD) dalam keluarga berisiko dilakukan melalui linkage analysis menggunakan penanda polimorfik di sekitar gen PKD.",
+   "explanation": "**Kenapa benar:** Polycystic kidney disease klasik dilacak dengan linkage analysis: penanda polimorfik di sekitar gen PKD1/PKD2 dilihat apakah diturunkan bersama penyakit pada anggota keluarga. Sequencing langsung sulit karena gen PKD1 besar dan punya pseudogen.\n**Opsi lain:** FISH dan karyotyping hanya melihat kelainan kromosom yang besar, tidak mutasi kecil; secara molekuler mutasi tetap dapat diidentifikasi.",
    "sources": [
     {
      "kind": "html",
@@ -5607,7 +5607,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Fluorescent In Situ Hybridization (FISH) menggunakan probe fluoresens langsung pada sediaan sel atau kromosom sehingga dapat mengidentifikasi kelainan DNA beserta sel spesifiknya.",
+   "explanation": "**Kenapa benar:** FISH menempelkan probe berlabel fluoresens langsung pada sediaan sel atau kromosom, sehingga bisa menunjukkan delesi, translokasi, atau amplifikasi pada sel dan lokasi kromosom yang spesifik.\n**Opsi lain:** sequencing, PCR, dan Southern blotting memakai DNA hasil ekstraksi sehingga informasi asal sel atau lokasi dalam sel hilang; pilihan \"semua benar\" salah karena itu.",
    "sources": [
     {
      "kind": "html",
@@ -5653,7 +5653,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Xeroderma pigmentosum disebabkan oleh defek gen nucleotide excision repair (NER), sehingga kerusakan DNA akibat sinar UV gagal diperbaiki dan memicu kanker kulit dini.",
+   "explanation": "**Kenapa benar:** Xeroderma pigmentosum adalah kelainan perbaikan DNA (nucleotide excision repair). Sinar UV membentuk dimer pirimidin yang tidak dapat diperbaiki, sehingga mutasi menumpuk dan karsinoma sel skuamosa serta basal timbul sejak anak-anak.\n**Opsi lain:** mutasi RAS atau p53 dan amplifikasi HER2 adalah peristiwa lanjut pada karsinogenesis, bukan defek dasar XP; virus onkogenik (mis. HPV) tidak mendasari penyakit ini.",
    "sources": [
     {
      "kind": "html",
@@ -5699,7 +5699,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Bercak cafe au lait dan glioma nervus optikus merupakan ciri khas Neurofibromatosis tipe 1 (NF1) yang sangat sering disertai pertumbuhan neurofibroma multipel.",
+   "explanation": "**Kenapa benar:** Bercak cafe au lait dan glioma nervus optikus adalah ciri neurofibromatosis tipe 1 (mutasi NF1). Pasien NF1 sangat sering memiliki neurofibroma multipel, selain nodul Lisch di iris.\n**Opsi lain:** schwannoma vestibular bilateral adalah ciri NF2; meningioma juga lebih terkait NF2; neuroblastoma dan glioblastoma bukan ciri khas NF1.",
    "sources": [
     {
      "kind": "html",
@@ -5745,7 +5745,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Kombinasi nodul subkutan multipel (neurofibroma) dan bercak hiperpigmentasi cafe au lait pada anak merupakan manifestasi klinis khas Neurofibromatosis tipe 1 (NF1).",
+   "explanation": "**Kenapa benar:** Nodul kecil di lengan (neurofibroma), benjolan di leher, dan bintik cafe au lait pada anak adalah NF1.\n**Opsi lain:** NF2 ditandai schwannoma vestibular bilateral dengan sedikit atau tanpa cafe au lait; schwannomatosis memiliki banyak schwannoma tanpa gambaran tersebut; Li-Fraumeni (TP53) meningkatkan risiko sarkoma dan kanker lain; fibromatosis juvenil adalah proliferasi fibroblas, bukan sindrom ini.",
    "sources": [
     {
      "kind": "html",
@@ -5791,7 +5791,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jawaban lengkap: Resesif (memerlukan inaktivasi kedua alel). Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Sesuai hipotesis two-hit Knudson, gen supresor tumor bersifat resesif pada tingkat seluler karena kedua alel harus mengalami inaktivasi agar tumor terbentuk.",
+   "explanation": "**Kenapa benar:** Menurut hipotesis two-hit Knudson, kedua alel gen supresor tumor harus tidak berfungsi agar tumor muncul. Satu alel normal masih cukup menjaga fungsi, sehingga pada tingkat sel sifatnya resesif.\n**Opsi lain:** sifat dominan ditunjukkan onkogen (satu alel teraktivasi sudah cukup); kodominan, heterozigot sempurna, dan epistatik tidak menggambarkan mekanisme ini.",
    "sources": [
     {
      "kind": "html",
@@ -5837,7 +5837,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Mutasi fibrilin-1 pada sindrom Marfan melemahkan tunika media aorta, secara histologis tampak sebagai cystic medial degeneration disertai fragmentasi serabut elastin.",
+   "explanation": "**Kenapa benar:** Sindrom Marfan disebabkan mutasi fibrilin-1 sehingga tunika media aorta lemah. Histologinya: cystic medial degeneration (ruang berisi mukoid) dengan serabut elastin yang terfragmentasi, sehingga aorta asendens melebar.\n**Opsi lain:** vaskulitis nekrotikans akut dan tromboangiitis obliterans adalah penyakit radang pembuluh; deposisi amiloid di adventisia dan hiperplasia tunika intima tidak menjelaskan kelemahan media.",
    "sources": [
     {
      "kind": "html",
@@ -5883,7 +5883,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Kelemahan dinding aorta akibat degenerasi media kistik pada sindrom Marfan sering berujung pada komplikasi kardiovaskular paling fatal yaitu diseksi atau ruptur aorta.",
+   "explanation": "**Kenapa benar:** Kelemahan media aorta pada Marfan memudahkan robekan intima, darah masuk ke dinding (diseksi), atau pecah (ruptur), yang menyebabkan tamponade, perdarahan masif, dan kematian mendadak.\n**Opsi lain:** stenosis aorta kalsifik terkait usia tua atau katup bikuspid; emboli paru masif terkait trombosis vena; aneurisma ventrikel terkait infark lama; kardiomiopati hipertrofik obstruktif adalah penyakit sarkomer.",
    "sources": [
     {
      "kind": "html",
@@ -5929,7 +5929,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Gen RB mengalami Loss of Heterozygosity (LOH) pada kedua alel. Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Retinoblastoma berkembang bila kedua alel gen supresor tumor RB1 pada kromosom 13q14 kehilangan fungsi (Loss of Heterozygosity / inaktivasi bialelik).",
+   "explanation": "**Kenapa benar:** RB1 adalah gen supresor tumor di 13q14. Retinoblastoma muncul bila kedua alelnya hilang fungsi (loss of heterozygosity atau inaktivasi bialelik), sesuai two-hit Knudson.\n**Opsi lain:** gen RB normal tidak menyebabkan tumor; kehilangan seluruh kromosom 13 tidak diperlukan; satu salinan fungsional masih melindungi sel; mutasi pada satu alel saja belum cukup.",
    "sources": [
     {
      "kind": "html",
@@ -5975,7 +5975,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Retinoblastoma dapat bersifat herediter (pola predisposisi autosomal dominan/Mendelian sekitar 40%) maupun sporadik akibat dua mutasi somatik yang tidak diturunkan (60%).",
+   "explanation": "**Kenapa benar:** Sekitar 40% retinoblastoma herediter (mutasi germline RB1, pola autosomal dominan/Mendel, penderita sudah membawa satu hit sejak lahir). Sekitar 60% sporadik: kedua hit terjadi pada sel retina secara somatik dan tidak diturunkan.\n**Opsi lain:** tidak multifaktorial murni, tidak Mendel pada seluruh kasus (kasus sporadik), dan jelas penyakit genetik karena disebabkan mutasi gen.",
    "sources": [
     {
      "kind": "html",
@@ -6021,7 +6021,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Leukokoria (refleks pupil putih kekuningan seperti mata kucing) pada balita dengan riwayat keluarga kanker mata merupakan gambaran klinis klasik retinoblastoma.",
+   "explanation": "**Kenapa benar:** Leukokoria (pupil tampak putih kekuningan seperti mata kucing) pada balita dengan riwayat keluarga kanker mata adalah gambaran klasik retinoblastoma.\n**Opsi lain:** katarak kongenital juga memberi pupil putih tetapi tanpa riwayat tumor keluarga; ablasio retina, limfoma intraokular, dan karsinoma sel skuamosa konjungtiva jarang pada balita dan tidak menimbulkan leukokoria khas ini.",
    "sources": [
     {
      "kind": "html",
@@ -6068,7 +6068,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Sindrom WAGR disebabkan oleh delesi germline kromosom 11p13 yang mencakup gen WT1 (memicu Wilms tumor dan anomali genitourinaria) serta gen PAX6 (memicu aniridia).",
+   "explanation": "**Kenapa benar:** WAGR disebabkan delesi germline pada kromosom 11p13 yang mencakup gen WT1 (Wilms tumor dan kelainan genitourinari) dan PAX6 (aniridia), dengan gen tetangga yang menimbulkan retardasi mental.\n**Opsi lain:** WT1 saja atau PAX6 saja tidak menjelaskan seluruh sindrom; mutasi somatik tidak diturunkan dan tidak menimbulkan sindrom sejak lahir; RB1 di 13q14 terkait retinoblastoma.",
    "sources": [
     {
      "kind": "html",
@@ -6114,7 +6114,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Faktor prognosis histopatologi terpenting pada Wilms tumor adalah tidak adanya anaplasia; anaplasia difus berkaitan erat dengan mutasi TP53 dan prognosis buruk.",
+   "explanation": "**Kenapa benar:** Penentu histopatologi terpenting pada Wilms tumor adalah anaplasia. Tumor tanpa anaplasia (histologi favorable) prognosisnya baik; anaplasia difus berkaitan dengan mutasi TP53 dan kemoresistensi.\n**Opsi lain:** status WT1 tidak menentukan prognosis; metastasis paru memperburuk prognosis; kadar katekolamin urin berhubungan dengan neuroblastoma, bukan Wilms tumor.",
    "sources": [
     {
      "kind": "html",
@@ -6160,7 +6160,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Stadium klinis dan keberadaan metastasis jauh merupakan parameter utama penentu prognosis Wilms tumor selain status anaplasia histopatologis.",
+   "explanation": "**Kenapa benar:** Stadium klinis (luas tumor, kelenjar, batas bedah) dan adanya metastasis jauh adalah penentu prognosis Wilms tumor, di samping histologi anaplasia.\n**Opsi lain:** c-myc, DNA ploidy, dan amplifikasi N-myc adalah penanda prognosis neuroblastoma; status delesi WT1 tidak menentukan prognosis; pilihan \"semua benar\" salah karena sebagian pilihan tidak relevan.",
    "sources": [
     {
      "kind": "html",
@@ -6206,7 +6206,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Wilms tumor (nefroblastoma) adalah tumor ganas primer ginjal tersering pada anak-anak dengan gambaran histologi trifasik (blastema, epitel, dan stroma).",
+   "explanation": "**Kenapa benar:** Wilms tumor (nefroblastoma) adalah tumor ganas ginjal tersering pada anak (umumnya 2-5 tahun) dengan massa abdomen dan hematuria. Histologinya trifasik: blastema, epitel, dan stroma.\n**Opsi lain:** tumor ginjal dominan pada lansia adalah karsinoma sel ginjal; Wilms tumor ganas dan bukan jinak; asap rokok adalah faktor risiko karsinoma ginjal dewasa; Wilms tumor sering terkait sindrom genetik (WAGR, Denys-Drash, Beckwith-Wiedemann).",
    "sources": [
     {
      "kind": "html",
@@ -6253,7 +6253,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Neuroblastoma stadium 4S pada bayi memiliki prognosis sangat baik meskipun terdapat metastasis terbatas pada kulit, hati, atau sumsum tulang dan dapat mengalami regresi spontan.",
+   "explanation": "**Kenapa benar:** Neuroblastoma stadium 4S pada bayi (<1 tahun) dengan metastasis terbatas ke kulit, hati, atau sumsum tulang berprognosis sangat baik dan bisa regresi spontan atau berdiferensiasi.\n**Opsi lain:** usia di atas 5 tahun dan amplifikasi N-MYC adalah faktor prognosis buruk; kadar katekolamin tidak menentukan prognosis (kebanyakan neuroblastoma memang menghasilkan katekolamin); karena ada pilihan benar, \"semua salah\" tidak tepat.",
    "sources": [
     {
      "kind": "html",
@@ -6299,7 +6299,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Usia kurang dari 1 tahun, stadium 4S, diferensiasi gangliositik yang baik, dan tidak adanya amplifikasi N-MYC merupakan indikator prognosis baik pada neuroblastoma.",
+   "explanation": "**Kenapa benar:** Neuroblastoma berprognosis baik bila histologi favorable: diferensiasi gangliositik baik, tanpa amplifikasi N-MYC, usia <1 tahun, dan stadium 4S (metastasis terbatas ke kulit, hati, sumsum tulang) yang dapat regresi spontan.\n**Opsi lain:** histologi unfavorable dengan amplifikasi N-MYC, usia >5 tahun saat ditemukan, metastasis luas ke tulang dan otak, serta indeks mitosis-karioreksis tinggi semuanya penanda prognosis buruk.",
    "sources": [
     {
      "kind": "html",
@@ -6345,7 +6345,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Gagal jantung janin (dekompensasi kordis), baik akibat kelainan struktural maupun anemia berat, merupakan mekanisme sentral timbulnya edema generalisata pada hidrops fetalis.",
+   "explanation": "**Kenapa benar:** Pada hidrops fetalis, gagal jantung janin (akibat anemia berat atau kelainan struktural) menaikkan tekanan vena dan hidrostatik sehingga cairan keluar ke jaringan: edema generalisata dan efusi rongga tubuh.\n**Opsi lain:** reaksi autoantibodi kulit lokal tidak menyebabkan edema menyeluruh; hiperalbuminemia justru menahan cairan (yang menimbulkan edema adalah hipoalbuminemia); arteri umbilikalis tunggal adalah anomali plasenta; barier epitel kulit tidak berperan dalam hidrops.",
    "sources": [
     {
      "kind": "html",
@@ -6391,7 +6391,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Hidrops fetalis non-imun paling sering bermanifestasi sebagai anemia janin berat (misalnya alfa-talasemia atau infeksi parvovirus B19) dan gagal jantung janin.",
+   "explanation": "**Kenapa benar:** Hidrops fetalis non-imun terjadi saat anemia janin berat (mis. alfa-talasemia, parvovirus B19) membuat jantung bekerja berlebihan hingga gagal. Anemia dan gagal jantung hadir bersamaan dan saling memperburuk.\n**Opsi lain:** gagal jantung saja tidak menjelaskan penyebab dasar; ikterus obstruktif bukan manifestasi hidrops; hiperglikemia dan polisitemia tidak khas; anemia tanpa gangguan sirkulasi tidak menimbulkan hidrops, karena edema muncul akibat gagal jantung.",
    "sources": [
     {
      "kind": "html",
@@ -6437,7 +6437,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Hemolisis eritrosit masif meningkatkan bilirubin tak terkonjugasi yang mampu menembus sawar darah otak imatur dan merusak ganglia basalis (kern ikterus).",
+   "explanation": "**Kenapa benar:** Hemolisis masif meningkatkan bilirubin tak terkonjugasi yang larut lemak. Pada neonatus sawar darah otak belum matang, sehingga bilirubin masuk ke ganglia basalis dan mewarnai serta merusaknya (kern ikterus).\n**Opsi lain:** hidrops non-imun tanpa hemolisis tidak menaikkan bilirubin; oligohidramnion berkaitan dengan hipoplasia paru; rubella kongenital menyebabkan kelainan jantung, mata, dan tuli; sindrom alkohol janin menimbulkan dismorfik wajah dan retardasi mental.",
    "sources": [
     {
      "kind": "html",
@@ -6483,7 +6483,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Pada hidrops fetalis imun (eritroblastosis fetalis), antibodi IgG maternal menembus plasenta dan melisiskan eritrosit janin sehingga timbul hiperbilirubinemia dan ikterus.",
+   "explanation": "**Kenapa benar:** Pada inkompatibilitas Rh atau ABO, IgG ibu melewati plasenta dan melapisi eritrosit janin sehingga dihancurkan (hemolisis). Hasil pemecahan heme menjadi bilirubin, sehingga bayi ikterus sejak awal.\n**Opsi lain:** sintesis albumin yang meningkat justru mengikat bilirubin; barier plasenta tidak rusak primer; atresia bilier menyebabkan ikterus obstruktif dengan bilirubin terkonjugasi, bukan imun; produksi hemoglobin yang turun tidak menaikkan bilirubin.",
    "sources": [
     {
      "kind": "html",
@@ -6529,7 +6529,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Cystic hygroma (limfangioma kavernosa) adalah massa kistik kongenital berisi cairan limfe jernih di leher atau aksila yang memberikan uji transluminasi positif.",
+   "explanation": "**Kenapa benar:** Massa kistik unilokular berisi cairan jernih di aksila atau leher bayi dengan transluminasi positif adalah cystic hygroma (limfangioma kistik), malformasi pembuluh limfe yang berisi cairan limfe.\n**Opsi lain:** lipoma padat dan tidak tembus cahaya; teratoma matur mengandung berbagai jaringan sehingga tidak tembus cahaya; kista dermoid berisi keratin dan lemak; hemangioma kavernosa berisi darah dan tidak jernih.",
    "sources": [
     {
      "kind": "html",
@@ -6575,7 +6575,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Higroma kistik merupakan neoplasma atau malformasi vaskular limfatik jinak kongenital yang juga sering muncul sebagai bagian dari hidrops fetalis (misalnya sindrom Turner).",
+   "explanation": "**Kenapa benar:** Higroma kistik dapat berdiri sendiri sebagai malformasi kongenital, muncul sebagai bagian hidrops fetalis (mis. sindrom Turner, trisomi), atau dikategorikan sebagai neoplasma jinak limfatik. Ketiganya benar.\n**Opsi lain:** pilihan yang hanya memuat satu atau dua kemungkinan tidak lengkap, karena higroma kistik dapat terjadi dalam ketiga konteks sekaligus.",
    "sources": [
     {
      "kind": "html",
@@ -6621,7 +6621,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Encephalocele adalah defek penutupan tuba neuralis berupa herniasi jaringan otak dan meninges melalui celah tulang tengkorak, tersering di regio oksipital.",
+   "explanation": "**Kenapa benar:** Encephalocele terjadi akibat penutupan tuba neuralis yang tidak sempurna sehingga otak dan meninges menonjol lewat defek tulang kepala, paling sering di oksipital, tampak sebagai benjolan di belakang kepala bayi.\n**Opsi lain:** meningioma dan osteoma adalah tumor yang jarang pada bayi dan tidak berisi jaringan otak yang herniasi; lipoma dan kista dermoid adalah massa subkutan tanpa defek tulang dan tanpa hubungan dengan otak.",
    "sources": [
     {
      "kind": "html",
@@ -6668,7 +6668,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Imaturitas pneumosit tipe II pada bayi prematur menyebabkan defisiensi surfaktan paru sehingga tegangan permukaan alveolus meningkat dan memicu atelektasis luas.",
+   "explanation": "**Kenapa benar:** Pneumosit tipe II prematur belum cukup menghasilkan surfaktan, sehingga tegangan permukaan alveolus tinggi dan alveolus kolaps (atelektasis). Akibatnya bayi sesak dengan membran hialin pada alveolus.\n**Opsi lain:** akumulasi CO2 adalah akibat gagal napas, bukan penyebab; sumbatan lendir trakea tidak khas; kelebihan oksigen alveolar tidak menyebabkan kolaps; infeksi streptokokus kongenital dapat menimbulkan pneumonia, bukan mekanisme RDS.",
    "sources": [
     {
      "kind": "html",
@@ -6714,7 +6714,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Hirschsprung disease (megakolon aganglionik kongenital) ditandai obstruksi usus neonatal dengan penyempitan segmen distal kolon akibat tidak adanya sel ganglion pleksus Meissner dan Auerbach.",
+   "explanation": "**Kenapa benar:** Neonatus cukup bulan dengan muntah, perut kembung, penyempitan segmen sigmoid distal, dan tidak ada sel ganglion pada biopsi adalah Hirschsprung. Segmen aganglionik tidak berperistaltik sehingga kolon proksimal melebar.\n**Opsi lain:** atelektasis kongenital adalah kelainan paru; apendisitis neonatal sangat jarang dan tidak menimbulkan aganglionosis; intususepsi memberi nyeri kolik dan tinja berlendir darah pada bayi lebih tua; stenosis pilorus memberi muntah proyektil tanpa kolon menyempit.",
    "sources": [
     {
      "kind": "html",
@@ -6760,7 +6760,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Neoplasma tumbuh secara abnormal, otonom, tidak terkendali, dan bersifat parasitik terhadap inang, sehingga tidak mudah diatasi atau dikendalikan oleh mekanisme regulasi tubuh.",
+   "explanation": "**Kenapa benar:** Sifat neoplasma adalah tumbuh otonom, tidak terkendali, dan parasit terhadap inang (mengambil nutrisi). Karena otonom, neoplasma tidak mudah diatasi oleh regulasi tubuh.\n**Opsi lain:** pilihan lain adalah ciri neoplasma yang benar: dapat berbentuk kanker, tumbuh abnormal dan otonom, parasitik, serta proliferasi yang tidak terkendali.",
    "sources": [
     {
      "kind": "html",
@@ -6806,7 +6806,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Tumor jinak umumnya berdiferensiasi baik, berkapsul tegas, dan jarang bermitosis, sedangkan invasi pembuluh darah merupakan karakteristik tumor ganas.",
+   "explanation": "**Kenapa benar:** Invasi pembuluh darah adalah ciri tumor ganas karena sel menembus dinding dan menyebar secara hematogen. Tumor jinak tetap terlokalisasi tanpa menginvasi.\n**Opsi lain:** ciri tumor jinak yang benar: berkapsul fibrosa tegas, mitosis jarang, berdiferensiasi baik, dan sel matur menyerupai jaringan asal.",
    "sources": [
     {
      "kind": "html",
@@ -6852,7 +6852,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Metastasis (anak sebar) ke organ jauh adalah tanda paling definitif dan mutlak untuk memastikan suatu neoplasma bersifat ganas.",
+   "explanation": "**Kenapa benar:** Metastasis, yaitu tumor tumbuh di organ jauh yang tidak berhubungan langsung, hanya terjadi pada keganasan. Itu kriteria paling pasti untuk membedakan ganas dari jinak.\n**Opsi lain:** mitosis juga ada pada jaringan normal yang aktif dan tumor jinak; infiltrat limfoid adalah respons imun, bukan ukuran keganasan; batas kurang tegas mendukung keganasan tetapi bisa tidak ada; pertumbuhan mendesak khas tumor jinak.",
    "sources": [
     {
      "kind": "html",
@@ -6898,7 +6898,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Anaplasia adalah hilangnya diferensiasi seluler dan struktural yang ditandai pleomorfisme, hiperkromasia inti, dan mitosis atipik sebagai hallmark keganasan.",
+   "explanation": "**Kenapa benar:** Anaplasia adalah hilangnya diferensiasi sel (pleomorfisme, hiperkromasia, mitosis atipik, rasio inti-sitoplasma tinggi) dan merupakan ciri khas keganasan.\n**Opsi lain:** displasia adalah pertumbuhan tidak teratur yang masih prakanker; aplasia adalah kegagalan organ berkembang; metaplasia adalah perubahan sel dewasa menjadi tipe lain secara adaptif; adaptasi seluler mencakup atrofi dan hipertrofi.",
    "sources": [
     {
      "kind": "html",
@@ -6944,7 +6944,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Mola hidatidosa adalah proliferasi jinak epitel trofoblas plasenta, sedangkan basalioma, hepatoma, dan melanoma bersifat ganas serta fibroma berasal dari jaringan mesenkimal.",
+   "explanation": "**Kenapa benar:** Mola hidatidosa adalah proliferasi jinak epitel trofoblas plasenta yang membentuk vili berbentuk gelembung.\n**Opsi lain:** basalioma adalah karsinoma sel basal (ganas, epitel); hepatoma adalah karsinoma hepatoseluler (ganas); melanoma adalah keganasan melanosit (neuroektoderm); fibroma adalah tumor jinak jaringan mesenkim, bukan epitel.",
    "sources": [
     {
      "kind": "html",
@@ -6990,7 +6990,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Angiosarkoma adalah neoplasma mesenkimal ganas yang berasal dari sel endotel pembuluh darah, sedangkan fibroma dan lipoma bersifat jinak.",
+   "explanation": "**Kenapa benar:** Angiosarkoma adalah neoplasma ganas sel endotel pembuluh darah, yaitu jaringan mesenkim, sehingga termasuk sarkoma.\n**Opsi lain:** fibroma dan lipoma adalah tumor mesenkim jinak; seminoma adalah tumor ganas sel germinal testis; hepatoma adalah karsinoma hati (epitel).",
    "sources": [
     {
      "kind": "html",
@@ -7036,7 +7036,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Fibroadenoma termasuk tumor campuran (mixed tumor) karena tersusun atas dua komponen parenkim, yaitu proliferasi epitel kelenjar dan stroma jaringan ikat fibrosa.",
+   "explanation": "**Kenapa benar:** Fibroadenoma mammae terdiri dari dua komponen, epitel kelenjar dan stroma fibrosa, sehingga termasuk tumor campuran (bukan neoplasma sederhana).\n**Opsi lain:** fibroma, fibrosarkoma, adenokarsinoma, dan karsinoma sel skuamosa masing-masing tersusun dari satu jenis sel parenkim sehingga termasuk neoplasma sederhana.",
    "sources": [
     {
      "kind": "html",
@@ -7082,7 +7082,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Tumor Wilms merupakan neoplasma ganas campuran (trifasik: blastema, epitel, dan stroma), sedangkan pilihan lainnya merupakan tumor jinak.",
+   "explanation": "**Kenapa benar:** Tumor Wilms (nefroblastoma) ganas dan campuran: tersusun dari blastema, epitel, dan stroma yang berasal dari ginjal embrionik.\n**Opsi lain:** kista dermoid, fibroadenoma, neurofibroma, dan mixed tumor parotis adalah tumor jinak, meskipun beberapa di antaranya campuran.",
    "sources": [
     {
      "kind": "html",
@@ -7128,7 +7128,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Sarkoma berasal dari jaringan mesenkimal (bukan epitel pelapis), berkonsistensi lunak seperti daging, pleomorfik, dan khas menyebar secara hematogen terutama ke paru.",
+   "explanation": "**Kenapa benar:** Sarkoma berasal dari jaringan mesenkim (otot, lemak, tulang, pembuluh darah), bukan dari epitel pelapis; tumor epitel disebut karsinoma.\n**Opsi lain:** sarkoma memang berkonsistensi lunak seperti daging ikan, selnya pleomorfik, menyebar terutama lewat darah (hematogen), dan cenderung bermetastasis ke paru.",
    "sources": [
     {
      "kind": "html",
@@ -7174,7 +7174,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Renal cell carcinoma memiliki kecenderungan khas menginvasi vena renalis hingga vena kava inferior sehingga mudah menyebar secara hematogen.",
+   "explanation": "**Kenapa benar:** Karsinoma sel ginjal tumbuh menginvasi vena renalis, lalu vena kava inferior, sehingga mudah menyebar hematogen ke paru dan tulang.\n**Opsi lain:** karsinoma sel skuamosa kulit dan karsinoma sel basal wajah umumnya menyebar lokal (basal hampir tidak bermetastasis); adenokarsinoma kolon stadium awal terbatas pada dinding; DCIS tidak invasif.",
    "sources": [
     {
      "kind": "html",
@@ -7220,7 +7220,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Sistem stadium (staging) TNM menentukan perluasan klinis-anatomis kanker berdasarkan ukuran/invasi tumor primer (T), keterlibatan KGB regional (N), dan metastasis jauh (M).",
+   "explanation": "**Kenapa benar:** Staging TNM menilai penyebaran anatomis: T (ukuran dan invasi tumor primer), N (kelenjar getah bening regional), M (metastasis jauh). Staging menentukan prognosis dan terapi.\n**Opsi lain:** jenis histopatologi dan infiltrat limfosit tidak masuk komponen TNM; usia dan jenis kelamin adalah karakteristik pasien, bukan luas penyebaran tumor.",
    "sources": [
     {
      "kind": "html",
@@ -7266,7 +7266,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Derajat keganasan (grading) histopatologi ditentukan dari tingkat diferensiasi sel tumor dibandingkan jaringan normal asalnya serta jumlah aktivitas mitosis abnormal.",
+   "explanation": "**Kenapa benar:** Grading menilai seberapa mirip sel tumor dengan jaringan asalnya (diferensiasi) dan aktivitas mitosis, terutama mitosis atipik; makin anaplastik, makin tinggi derajatnya.\n**Opsi lain:** ukuran tumor, metastasis, dan penyebaran ke KGB adalah komponen staging; usia dan status performa menilai kondisi pasien.",
    "sources": [
     {
      "kind": "html",
@@ -7312,7 +7312,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Adanya metastasis ke KGB regional dan organ jauh (hepar/M1) langsung menentukan stadium lanjut dan prognosis paling menentukan dibandingkan kedalaman invasi lokal.",
+   "explanation": "**Kenapa benar:** Stadium ditentukan oleh penyebaran: metastasis ke kelenjar regional dan organ jauh (hepar, M1) menempatkan kasus pada stadium lanjut, jauh lebih berpengaruh daripada kedalaman invasi lokal yang masih dangkal.\n**Opsi lain:** jarak invasi lokal hanya komponen T dan kalah penting dibanding M; mitosis normal, ukuran mukosa yang erosi, dan warna tumor tidak menentukan stadium.",
    "sources": [
     {
      "kind": "html",
@@ -7358,7 +7358,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Massa subkutan berbatas tegas, berkapsul, mudah digerakkan, dan tidak melekat ke jaringan sekitar merupakan karakteristik klasik tumor jinak jaringan lemak (lipoma).",
+   "explanation": "**Kenapa benar:** Benjolan subkutan berbatas tegas, berkapsul, mudah digerakkan adalah ciri tumor jinak jaringan lemak, yaitu lipoma.\n**Opsi lain:** liposarkoma, rabdomiosarkoma, dan fibrosarkoma adalah sarkoma, infiltratif dan melekat ke jaringan sekitar; adenokarsinoma berasal dari epitel kelenjar dan bukan khas subkutan berkapsul.",
    "sources": [
     {
      "kind": "html",
@@ -7404,7 +7404,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Pertumbuhan massa tumor berukuran besar yang menekan organ atau struktur anatomis di sekitarnya menimbulkan manifestasi klinis berupa efek kompresi lokal.",
+   "explanation": "**Kenapa benar:** Efek kompresi lokal terjadi karena massa yang membesar menekan struktur sekitarnya (mis. saluran empedu, saraf, vena), sehingga menimbulkan gejala tanpa penyebaran.\n**Opsi lain:** autoimun sistemik dan sindrom paraneoplastik adalah efek jauh akibat zat yang dilepas tumor; metastasis hematogen adalah penyebaran ke organ lain; kakeksia adalah penurunan massa tubuh karena sitokin.",
    "sources": [
     {
      "kind": "html",
@@ -7450,7 +7450,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Choristoma adalah pertumbuhan jaringan normal secara mikroskopis yang berada di lokasi anatomis ektopik, seperti jaringan pankreas normal di dinding lambung.",
+   "explanation": "**Kenapa benar:** Choristoma adalah jaringan normal yang berada di lokasi ektopik (heterotopia), seperti jaringan pankreas di dinding lambung.\n**Opsi lain:** hamartoma terdiri dari jaringan asal organ yang bercampur tak teratur; teratoma matur berisi jaringan dari tiga lapis germinal; displasia dan metaplasia adalah perubahan sel pada lokasi yang sama.",
    "sources": [
     {
      "kind": "html",
@@ -7496,7 +7496,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Hamartoma adalah massa jinak berupa susunan jaringan matur yang tidak teratur namun normalnya memang berasal dari organ tersebut, seperti tulang rawan dan bronkus di paru.",
+   "explanation": "**Kenapa benar:** Hamartoma paru adalah massa jinak berisi komponen normal organ tersebut yang tersusun tidak teratur, yaitu tulang rawan matang, bronkus, dan jaringan ikat.\n**Opsi lain:** sarkoma dan karsinoma bronkogenik adalah ganas dengan atipia; teratoma mengandung jaringan dari ketiga lapis germinal, tidak hanya komponen paru; choristoma adalah jaringan normal yang berada di lokasi asing.",
    "sources": [
     {
      "kind": "html",
@@ -7542,7 +7542,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Lesi tumor multipel pada parenkim otak pasien dengan riwayat karsinoma payudara paling khas merupakan hasil metastasis hematogen dari kanker payudara.",
+   "explanation": "**Kenapa benar:** Massa multipel di otak pada pasien dengan riwayat karsinoma payudara paling mungkin metastasis hematogen. Tumor otak metastatik lebih sering multipel dan berbatas tegas pada perbatasan substansia alba-grisea.\n**Opsi lain:** meningioma multipel dan hamartoma vaskular tidak berhubungan dengan riwayat kanker; infark lakunar adalah lesi kecil iskemik; abses otak berhubungan dengan infeksi dan demam.",
    "sources": [
     {
      "kind": "html",
@@ -7588,7 +7588,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Nodul multipel berbatas tegas yang tersebar di kedua paru (cannonball lesions) merupakan gambaran makroskopis khas metastasis tumor ganas dari organ lain.",
+   "explanation": "**Kenapa benar:** Nodul tumor multipel berbatas tegas di kedua paru (cannonball) menunjukkan metastasis hematogen, karena paru menerima seluruh aliran darah dari vena sistemik.\n**Opsi lain:** TB primer biasanya lesi soliter (kompleks Ghon); bronkopneumonia berupa konsolidasi tidak berbatas tegas; emfisema adalah pelebaran ruang udara; infark paru hemoragik berbentuk baji dan tunggal.",
    "sources": [
     {
      "kind": "html",
@@ -7635,7 +7635,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Hiperkalsemia paraneoplastik pada kanker paru (terutama karsinoma sel skuamosa) paling sering disebabkan oleh sekresi ektopik parathyroid hormone-related protein (PTHrP).",
+   "explanation": "**Kenapa benar:** Karsinoma sel skuamosa paru sering menghasilkan PTHrP yang bekerja seperti PTH pada reseptor PTH: menarik kalsium dari tulang dan menahan di ginjal, sehingga hiperkalsemia.\n**Opsi lain:** ADH ektopik (SIADH) menyebabkan hiponatremia pada kanker paru sel kecil; ACTH ektopik menimbulkan Cushing; defisiensi vitamin D tidak menyebabkan hiperkalsemia; hiperparatiroidisme primer bukan sindrom paraneoplastik.",
    "sources": [
     {
      "kind": "html",
@@ -7681,7 +7681,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Infiltrasi limfosit T di sekitar tumor mencerminkan mekanisme imunosurveilans seluler yang berperan mengenali, menghambat pertumbuhan, dan mengeliminasi sel tumor.",
+   "explanation": "**Kenapa benar:** Infiltrasi limfosit T di sekitar tumor mencerminkan imunosurveilans: sel T mengenali antigen tumor dan menghambat pertumbuhannya serta mengeliminasi sel tumor.\n**Opsi lain:** respons imun tidak mengubah tumor ganas menjadi jinak, tidak mempercepat metastasis, dan tidak membuat lesi praganas; angiogenesis tumor didorong VEGF dan faktor lain dari tumor.",
    "sources": [
     {
      "kind": "html",
@@ -7727,7 +7727,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Limfosit T sitotoksik (CTL) mengekspresikan petanda permukaan CD8 yang mengenali antigen tumor melalui molekul MHC kelas I untuk melisiskan sel target.",
+   "explanation": "**Kenapa benar:** Limfosit T sitotoksik mengekspresikan CD8, yang mengikat MHC kelas I pada sel target (antigen tumor atau virus), lalu melisiskannya dengan perforin dan granzim.\n**Opsi lain:** CD4 adalah penanda sel T helper (MHC kelas II); CD29, CD58, dan CD36 adalah molekul adhesi atau reseptor lain yang bukan penanda khas CTL.",
    "sources": [
     {
      "kind": "html",
@@ -7773,7 +7773,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Pemendekan telomer progresif pada setiap pembelahan sel somatik normal memicu penghentian siklus sel permanen yang disebut penuaan replikatif (senescence).",
+   "explanation": "**Kenapa benar:** Sel somatik normal memendek telomernya tiap pembelahan. Setelah batas Hayflick tercapai, sel berhenti membelah secara permanen: senescence replikatif.\n**Opsi lain:** transformasi neoplastik dan imortalisasi (mis. aktivasi telomerase) membuat sel membelah tanpa batas; krisis kromosomal terjadi bila senescence dilewati; apoptosis ekstrinsik dipicu ligan reseptor kematian, bukan telomer.",
    "sources": [
     {
      "kind": "html",
@@ -7819,7 +7819,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Karsinogen langsung (direct-acting carcinogen) seperti agen alkilator siklofosfamid dapat berinteraksi langsung merusak DNA tanpa memerlukan aktivasi metabolik awal.",
+   "explanation": "**Kenapa benar:** Siklofosfamid adalah agen alkilator yang langsung mengalkilasi DNA tanpa perlu diaktifkan hati, sehingga menjadi karsinogen langsung.\n**Opsi lain:** karsinogen tidak langsung (prokarsinogen) perlu aktivasi metabolik oleh sitokrom P450; promotor tumor hanya memicu proliferasi sel yang sudah terinisiasi; onkogen virus dan hormonal adalah golongan lain.",
    "sources": [
     {
      "kind": "html",
@@ -7865,7 +7865,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Nitrosourea adalah agen alkilator yang bekerja sebagai karsinogen langsung, sedangkan DMBA, benzo[a]pyrene, dan aflatoksin B1 merupakan prokarsinogen yang memerlukan aktivasi enzimatik.",
+   "explanation": "**Kenapa benar:** Nitrosourea adalah agen alkilator yang langsung bereaksi dengan DNA tanpa aktivasi metabolik.\n**Opsi lain:** DMBA, benzo[a]pyrene, dan aflatoksin B1 adalah prokarsinogen yang diaktifkan sitokrom P450 menjadi epoksida reaktif; metallothionein adalah protein pengikat logam, bukan karsinogen.",
    "sources": [
     {
      "kind": "html",
@@ -7911,7 +7911,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Pada jalur adenoma-carcinoma sequence karsinoma kolon, mutasi inaktivasi gen supresor tumor APC merupakan kejadian inisiasi paling awal sebelum mutasi KRAS dan TP53.",
+   "explanation": "**Kenapa benar:** Pada karsinoma kolon jalur adenoma-karsinoma, mutasi (hilangnya) gen supresor APC terjadi paling awal dan membentuk adenoma; kemudian KRAS aktif, lalu hilangnya TP53 pada tahap karsinoma.\n**Opsi lain:** TP53 terjadi belakangan; BRCA1 terkait kanker payudara-ovarium; RB1 terkait retinoblastoma; NF1 terkait neurofibromatosis.",
    "sources": [
     {
      "kind": "html",
@@ -7958,7 +7958,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Burkitt lymphoma ditandai oleh translokasi t(8;14) yang memindahkan protoonkogen c-MYC di kromosom 8 ke dekat lokus enhancer rantai berat imunoglobulin di kromosom 14.",
+   "explanation": "**Kenapa benar:** Pada Burkitt lymphoma, translokasi t(8;14) memindahkan c-MYC (kromosom 8) ke dekat promotor-enhancer gen rantai berat imunoglobulin (kromosom 14), sehingga MYC diekspresikan berlebihan dan sel berproliferasi.\n**Opsi lain:** mutasi RAS terjadi pada banyak kanker lain; delesi 1p19q pada oligodendroglioma; amplifikasi EGFR pada glioblastoma dan kanker paru; delesi 13q14 mengenai RB1.",
    "sources": [
     {
      "kind": "html",
@@ -8004,7 +8004,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Pembesaran KGB leher pasca-ISPA dengan folikel limfoid beragam ukuran serta makrofag tingible body (gambaran starry sky) di pusat germinal khas untuk hiperplasia folikular reaktif.",
+   "explanation": "**Kenapa benar:** Hiperplasia folikular reaktif pada anak setelah infeksi ditandai folikel limfoid bervariasi ukuran dan germinal center dengan makrofag tingible body: gambaran starry sky yang reaktif dan jinak.\n**Opsi lain:** Burkitt lymphoma juga starry sky tetapi berupa sel monoton tanpa folikel dan berkembang cepat; limfoma folikular punya folikel monoton tanpa makrofag; TB menimbulkan granuloma kaseosa; metastasis karsinoma nasofaring menunjukkan sel epitel ganas.",
    "sources": [
     {
      "kind": "html",
@@ -8050,7 +8050,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Kaposi sarcoma pada penderita HIV-AIDS berkaitan erat dengan infeksi onkovirus Human Herpesvirus 8 (HHV-8 / Kaposi sarcoma-associated herpesvirus).",
+   "explanation": "**Kenapa benar:** Sarkoma Kaposi disebabkan HHV-8 (KSHV), yang menyerang sel endotel dan banyak muncul pada pasien AIDS karena imunitas turun.\n**Opsi lain:** HPV terkait kanker serviks dan kulit anogenital; EBV terkait limfoma Burkitt dan karsinoma nasofaring; HTLV-1 terkait leukemia sel T dewasa; HBV terkait karsinoma hepatoseluler.",
    "sources": [
     {
      "kind": "html",
@@ -8096,7 +8096,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Epstein-Barr virus (EBV) merupakan virus onkogenik utama yang berhubungan erat dengan patogenesis karsinoma nasofaring selain Burkitt lymphoma.",
+   "explanation": "**Kenapa benar:** Karsinoma nasofaring sangat berkaitan dengan infeksi EBV, yang menginfeksi sel epitel nasofaring dan mengekspresikan protein transformasi (LMP-1).\n**Opsi lain:** H. pylori terkait adenokarsinoma lambung dan limfoma MALT; HPV terkait serviks; HBV terkait hepatoma; HTLV-1 terkait leukemia sel T dewasa.",
    "sources": [
     {
      "kind": "html",
