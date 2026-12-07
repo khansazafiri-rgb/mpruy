@@ -233,6 +233,7 @@ def main():
     ap.add_argument('--stats', action='store_true')
     ap.add_argument('--retry-failed', action='store_true', help='coba lagi kalimat yang sebelumnya gagal validasi')
     ap.add_argument('--beam', type=int, default=3)
+    ap.add_argument('--missing', action='store_true', help='hanya string yang belum punya terjemahan (atau sumbernya berubah); overlay lama dipertahankan dan digabung')
     a = ap.parse_args()
 
     files = []
@@ -255,6 +256,11 @@ def main():
             continue
         found = []
         walk(data, [], found)
+        if a.missing:  # lewati string yang sudah diterjemahkan dan sumbernya belum berubah
+            en = f[:-5] + '.en.json'
+            old = json.load(open(en)) if os.path.exists(en) else {}
+            hs0 = old.get('h', {})
+            found = [(p, s) for p, s in found if hs0.get(p) != hashlib.sha1(s.encode()).hexdigest()[:8] and not (p in old.get('s', {}) and p not in hs0)]
         if found:
             plan[f] = found
             for _, s in found:
@@ -288,6 +294,10 @@ def main():
     kept = dropped = 0
     for f, found in plan.items():
         ov = {}; hs = {}
+        if a.missing:
+            en = f[:-5] + '.en.json'
+            old = json.load(open(en)) if os.path.exists(en) else {}
+            ov = dict(old.get('s', {})); hs = dict(old.get('h', {}))
         for path, s in found:
             parts = segments(s); rebuilt = []; ok = True
             for kind, seg in parts:
