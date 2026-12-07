@@ -8,6 +8,7 @@ Pemakaian:
 Keluaran (folder --out):
   index.json          daftar stase -> bab -> butir (ringan)
   cari.json           korpus pencarian (judul, ringkasan, tanya-jawab)
+  glosarium.json      istilah yang bisa diketuk (judul butir + singkatan; lihat glosarium.py)
   cakupan.json        seluruh butir SKDI (penyakit + keterampilan) dan butir catatan yang menutupinya
   bab/<id>.json       satu bab utuh (semua butir, bagian bertipe, gambar)
   aset/<id>/<n>.webp  gambar (maks 1600 px, webp)
@@ -562,6 +563,10 @@ def finalize(a, kat, stase_by, index_stase, cari, covered, pen, pro, files):
     tot = len(rows)
     cov = sum(1 for r in rows if r['c'])
     print(f'cakupan: {cov}/{tot} butir SKDI punya catatan', file=sys.stderr)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import glosarium
+    g = glosarium.bangun(a.out)
+    print(f'glosarium: {len(g)} entri', file=sys.stderr)
 
 
 if __name__ == '__main__':

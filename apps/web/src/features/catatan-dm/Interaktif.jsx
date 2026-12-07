@@ -33,12 +33,12 @@ export function Figure({ b }) {
     return () => { document.removeEventListener('keydown', f); document.body.style.overflow = prev; };
   }, [open]);
   return (
-    <figure className="dm-fig">
-      <button type="button" className="dm-fig-btn" onClick={() => { setZoom(false); setOpen(true); }} aria-label={`Perbesar gambar ${b.no || ''}`}>
+    <figure className="pa-fig dm-fig">
+      <button type="button" className="pa-fig-btn dm-fig-btn" onClick={() => { setZoom(false); setOpen(true); }} aria-label={`Perbesar gambar ${b.no || ''}`}>
         <DmImage src={b.src} alt={polos(b.cap) || 'Gambar'} w={b.w} h={b.h} />
-        <span className="dm-fig-zoom" aria-hidden><Maximize2 size={14} /> Perbesar</span>
+        <span className="pa-fig-zoom" aria-hidden><Maximize2 size={14} /> Perbesar</span>
       </button>
-      {b.cap && <figcaption><b>Gambar {b.no}.</b> <Teks text={b.cap} /></figcaption>}
+      {b.cap && <figcaption><span className="pa-fig-cap"><b>Gambar {b.no}.</b> <Teks text={b.cap} /></span></figcaption>}
       {open && (
         <div className="dm-lightbox" role="dialog" aria-modal="true" aria-label="Gambar diperbesar" onClick={() => setOpen(false)}>
           <div className="dm-lb-bar" onClick={(e) => e.stopPropagation()}>
@@ -63,16 +63,16 @@ export function Tabel({ t, hafalan, uji = true }) {
   useEffect(() => setTutup(hafalan), [hafalan]);
   const cols = t.head.length;
   return (
-    <div className="dm-tabel">
+    <div className="pa-tbl dm-tabel">
       {uji && cols > 1 && t.rows.length > 1 && (
         <div className="dm-tabel-bar">
           <button type="button" className="btn-secondary btn-sm" aria-pressed={tutup} onClick={() => setTutup(!tutup)}>
-            {tutup ? <><Eye size={16} aria-hidden /> Buka semua kolom</> : <><EyeOff size={16} aria-hidden /> Uji dirimu (tutup kolom)</>}
+            {tutup ? <><Eye size={16} aria-hidden /> Tampilkan semua</> : <><EyeOff size={16} aria-hidden /> Uji dirimu: tutup isi lalu tebak</>}
           </button>
           <span className="meta">{t.rows.length} baris{tutup ? ' · ketuk sel untuk membuka' : ''}</span>
         </div>
       )}
-      <div className="dm-tabel-wrap" tabIndex={0} role="region" aria-label="Tabel, geser untuk melihat kolom lain">
+      <div className="pa-tbl-scroll dm-tabel-wrap" tabIndex={0} role="region" aria-label="Tabel, geser untuk melihat kolom lain">
         <table>
           <thead><tr>{t.head.map((h, i) => <th key={i} scope="col">{h}</th>)}</tr></thead>
           <tbody>
@@ -111,7 +111,7 @@ export function bagiKalimat(text, maks = 380) {
 
 export function Paragraf({ text }) {
   const pc = useMemo(() => pecahLabel(text), [text]);
-  if (!pc || (pc.rows.length < 2 && pc.lead)) return <>{bagiKalimat(text).map((t, i) => <p key={i} className="dm-p"><Teks text={t} /></p>)}</>;
+  if (!pc || (pc.rows.length < 2 && pc.lead)) return <div className="pa-rich">{bagiKalimat(text).map((t, i) => <p key={i}><Teks text={t} /></p>)}</div>;
   return (
     <div className="dm-labeled">
       {pc.lead && <p className="dm-p"><Teks text={pc.lead} /></p>}
@@ -124,32 +124,48 @@ export function Paragraf({ text }) {
   );
 }
 
-/** Alur berpikir klinis: "Temuan: ... Langkah 1: ..." -> rantai langkah. */
+/** Alur berpikir klinis: "Temuan: ... Langkah 1: ..." -> rantai langkah yang dibuka satu per satu (pikirkan dulu, lalu buka). */
 export function Alur({ text }) {
   const pc = useMemo(() => pecahLabel(text), [text]);
-  if (!pc || pc.rows.length < 2) return <p className="dm-p"><Teks text={text} /></p>;
+  const total = pc?.rows.length || 0;
+  const [n, setN] = useState(1);
+  if (!pc || total < 2) return <div className="pa-rich"><p><Teks text={text} /></p></div>;
   return (
-    <div className="dm-alur">
-      {pc.lead && <p className="dm-p"><Teks text={pc.lead} /></p>}
+    <section className="pa-chain dm-alur" aria-label="Alur berpikir klinis">
+      <p className="pa-chain-h"><span>Pikirkan dulu langkah berikutnya, lalu buka</span></p>
+      {pc.lead && <div className="pa-rich"><p><Teks text={pc.lead} /></p></div>}
       <ol>
-        {pc.rows.map((r, i) => (
-          <li key={i} className={clsx(i === 0 && 'is-start', i === pc.rows.length - 1 && 'is-end')}>
-            <span className="dm-alur-dot" aria-hidden>{i === 0 ? '●' : i}</span>
-            <div><b>{r.label}</b><p><Teks text={r.isi} /></p></div>
+        {pc.rows.slice(0, n).map((r, i) => (
+          <li key={i}>
+            <span className="pa-chain-n" aria-hidden>{i === 0 ? '●' : i}</span>
+            <div><p className="font-semibold">{r.label}</p><p><Teks text={r.isi} /></p></div>
           </li>
         ))}
+        {n < total && (
+          <li className="pa-chain-guess">
+            <span className="pa-chain-n" aria-hidden>?</span>
+            <div>
+              <p>{n === 1 ? 'Dengan temuan ini, apa yang kamu lakukan pertama kali?' : 'Lalu apa langkah berikutnya?'}</p>
+              <button type="button" className="btn-primary btn-sm" onClick={() => setN(n + 1)}>Tampilkan {pc.rows[n].label.toLowerCase()}</button>
+            </div>
+          </li>
+        )}
       </ol>
-    </div>
+      <div className="pa-tools">
+        {n < total ? <button type="button" className="btn-ghost btn-sm" onClick={() => setN(total)}>Buka semua langkah</button>
+          : <button type="button" className="btn-ghost btn-sm" onClick={() => setN(1)}><RotateCcw size={15} aria-hidden /> Ulangi dari awal</button>}
+      </div>
+    </section>
   );
 }
 
 export function Blok({ b, hafalan, jenis }) {
   if (b.t === 'p') return jenis === 'alur' ? <Alur text={b.x} /> : <Paragraf text={b.x} />;
-  if (b.t === 'ul') return <ul className="dm-ul">{b.items.map((x, i) => <li key={i}><Teks text={x} /></li>)}</ul>;
-  if (b.t === 'ol') return <ol className="dm-ol">{b.items.map((x, i) => <li key={i}><Teks text={x} /></li>)}</ol>;
+  if (b.t === 'ul') return <div className="pa-rich"><ul>{b.items.map((x, i) => <li key={i}><Teks text={x} /></li>)}</ul></div>;
+  if (b.t === 'ol') return <div className="pa-rich"><ol>{b.items.map((x, i) => <li key={i}><Teks text={x} /></li>)}</ol></div>;
   if (b.t === 'table') return <Tabel t={b} hafalan={hafalan} />;
   if (b.t === 'img') return <Figure b={b} />;
-  if (b.t === 'h3') return <h4 className="dm-h4">{b.x}</h4>;
+  if (b.t === 'h3') return <h3 className="pa-sub dm-h4">{b.x}</h3>;
   return null;
 }
 
@@ -160,7 +176,8 @@ export function Ringkasan({ items, hafalan }) {
   const [ingat, setIngat] = useState({});
   const n = Object.values(ingat).filter(Boolean).length;
   return (
-    <div>
+    <div className="pa-box pa-box-gold dm-ringbox">
+      <p className="pa-box-h"><span aria-hidden>⭐</span> Kalau hanya sempat baca satu bagian, baca ini</p>
       <ol className="dm-ring">
         {items.map((x, i) => (
           <li key={i} className={clsx(ingat[i] && 'is-ingat')}>
@@ -171,7 +188,7 @@ export function Ringkasan({ items, hafalan }) {
           </li>
         ))}
       </ol>
-      <p className="meta">{n}/{items.length} poin sudah kamu ingat. Ketuk nomor untuk menandai.</p>
+      <p className="meta dm-ring-n">{n}/{items.length} poin sudah kamu ingat · ketuk nomornya untuk menandai</p>
     </div>
   );
 }
@@ -386,17 +403,23 @@ export function Skenario({ sec, k }) {
 
 export function Jebakan({ items }) {
   return (
-    <ul className="dm-jebakan">
-      {items.map((x, i) => <li key={i}><AlertTriangle size={18} aria-hidden /><span><Teks text={x} /></span></li>)}
-    </ul>
+    <aside className="pa-box pa-box-warn dm-jebakan-box" aria-label="Jebakan">
+      <p className="pa-box-h"><span aria-hidden>⚠️</span> Jangan sampai tertukar</p>
+      <ul className="dm-jebakan">
+        {items.map((x, i) => <li key={i}><AlertTriangle size={18} aria-hidden /><span><Teks text={x} /></span></li>)}
+      </ul>
+    </aside>
   );
 }
 
 export function Sumber({ items }) {
   return (
-    <ol className="dm-sumber">
-      {items.map((s) => <li key={s.n} value={s.n}><Linkify text={s.x} /></li>)}
-    </ol>
+    <details className="dm-sumber-box">
+      <summary>Lihat {items.length} sumber rujukan</summary>
+      <ol className="dm-sumber">
+        {items.map((s) => <li key={s.n} value={s.n}><Linkify text={s.x} /></li>)}
+      </ol>
+    </details>
   );
 }
 

@@ -8,6 +8,7 @@ export const DM = '/catatan-dm';
 export const useDmIndex = () => useApi('catatan-dm/index');
 export const useDmCari = () => useApi('catatan-dm/cari');
 export const useDmCakupan = () => useApi('catatan-dm/cakupan');
+export const useDmGlosarium = () => useApi('catatan-dm/glosarium');
 export const useDmBab = (id) => useApi(id ? `catatan-dm/bab/${id}` : null);
 
 // Gambar: endpoint menuntut login, jadi diambil dengan header Authorization lalu dipasang sebagai blob.
@@ -56,10 +57,11 @@ export function DmImage({ src, alt, w, h, onClick, className = '' }) {
 //   kartu:  { "bab/butir#kunci": {k, t} }   kotak Leitner 0..4 + waktu ulang berikutnya
 //   tilik:  { "bab/butir": [indeks...] }    langkah daftar tilik OSCE yang sudah dicentang
 //   langkah:{ "bab/butir": [indeks...] }    langkah prosedur yang sudah dicentang
+//   kompetensi: { "bab/butir": [indeks...] } target kompetensi SKDI yang sudah dicentang sendiri
 //   terakhir: "bab/butir"
 // ---------------------------------------------------------------------------
 const KEY = 'medcoel.dm.progres';
-const EMPTY = { paham: {}, kartu: {}, tilik: {}, langkah: {}, terakhir: '', mode: 'lengkap' };
+const EMPTY = { paham: {}, kartu: {}, tilik: {}, langkah: {}, kompetensi: {}, terakhir: '', mode: 'lengkap', jalur: '' };
 let state = EMPTY;
 const subs = new Set();
 function read() {
@@ -86,8 +88,9 @@ export const dmAct = {
   },
   terakhir(key) { if (state.terakhir !== key) set({ ...state, terakhir: key }); },
   mode(mode) { set({ ...state, mode }); },
+  jalur(jalur) { if (state.jalur !== jalur) set({ ...state, jalur }); },
   list(kind, key, idx, on) {
-    const cur = new Set(state[kind][key] || []);
+    const cur = new Set(state[kind]?.[key] || []);
     if (on) cur.add(idx); else cur.delete(idx);
     set({ ...state, [kind]: { ...state[kind], [key]: [...cur].sort((a, b) => a - b) } });
   },
@@ -107,8 +110,8 @@ export const dmAct = {
 /** Satu daftar centang (OSCE / langkah) milik satu butir. */
 export function useChecklist(kind, key) {
   const p = useProgres();
-  const set_ = new Set(p[kind][key] || []);
-  const toggle = useCallback((i) => dmAct.list(kind, key, i, !new Set(getProgres()[kind][key] || []).has(i)), [kind, key]);
+  const set_ = new Set(p[kind]?.[key] || []);
+  const toggle = useCallback((i) => dmAct.list(kind, key, i, !new Set(getProgres()[kind]?.[key] || []).has(i)), [kind, key]);
   const reset = useCallback(() => dmAct.resetList(kind, key), [kind, key]);
   return { done: set_, toggle, reset };
 }

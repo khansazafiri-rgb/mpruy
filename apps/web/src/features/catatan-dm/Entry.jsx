@@ -1,12 +1,17 @@
-// Halaman satu butir (penyakit atau keterampilan): bagian bertipe, daftar isi lengket, tiga cara baca, tanda paham.
+// Halaman satu butir (penyakit atau keterampilan), bergaya catatan eksklusif PA/PK:
+// tiap bagian dalam kartunya sendiri, daftar isi bernomor, target kompetensi SKDI, maskot, dan uji-diri.
 import clsx from 'clsx';
-import { AlertTriangle, ArrowLeft, ArrowRight, Check, ChevronRight, ListTree, Siren } from 'lucide-react';
+import { AlertTriangle, ArrowLeft, Check, ChevronRight, Layers, ListTree, Siren } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
-import { ErrorState, PageLoader, Segmented } from '@/components/ui';
-import { DM, butirKey, dmAct, useDmBab, useProgres } from './dmApi';
+import { Link, useParams } from 'react-router-dom';
+import MascotTip from '@/components/MascotTip';
+import { ErrorState, Modal, PageLoader, Segmented } from '@/components/ui';
+import { DM, butirKey, dmAct, useDmBab, useDmGlosarium, useDmIndex, useProgres } from './dmApi';
 import { Alur, Blok, Faq, Jebakan, Langkah, Ringkasan, Skenario, Sumber, Tilik, Vinyet } from './Interaktif';
-import { SumberProvider, Teks } from './Markup';
+import Kompetensi from './Kompetensi';
+import { AlatBagian, LatihanSingkat } from './Latihan';
+import { GlosProvider, SumberProvider, Teks, useGlosarium } from './Markup';
+import { tingkatBaku } from './skdi';
 import { TingkatChip, tingkatInfo } from './Tingkat';
 
 export const MODE = [
@@ -16,39 +21,72 @@ export const MODE = [
 ];
 const CEPAT = new Set(['ringkasan', 'banding', 'tatalaksana', 'langkah', 'tilik', 'jebakan', 'faq', 'alur', 'skenario']);
 const NAMA = {
-  ringkasan: 'Ringkasan', stase: 'Di stase', vinyet: 'Kasus', faq: 'Tanya jawab', jebakan: 'Jebakan', tilik: 'Tilik OSCE',
-  skenario: 'Skenario OSCE', sumber: 'Sumber', terkait: 'Terkait', langkah: 'Langkah',
+  ringkasan: 'Inti dalam 5 poin', stase: 'Yang akan kamu temui di stase', vinyet: 'Latihan kasus', faq: 'Tanya jawab', jebakan: 'Jebakan dan high-yield',
+  latihan: 'Latihan singkat', tilik: 'Daftar tilik OSCE', skenario: 'Simulasi stasiun OSCE', sumber: 'Sumber', terkait: 'Terkait di stase lain',
 };
+// Penanda bagian (chip di kepala kartu): membantu memilih mana yang dibaca dulu.
+const TANDA = {
+  ringkasan: { e: '⭐', l: 'Baca dulu', c: 'chip-warn' },
+  banding: { e: '🧩', l: 'Bisa ditebak', c: 'chip-info' },
+  alur: { e: '🧭', l: 'Interaktif', c: 'chip-info' },
+  tatalaksana: { e: '💊', l: 'Sering ditanya', c: 'chip-brand' },
+  latihan: { e: '🎯', l: 'Soal ringan, bukan ujian', c: 'chip-warn' },
+  vinyet: { e: '🧠', l: 'Uji diri', c: 'chip-brand' },
+  faq: { e: '🧠', l: 'Uji diri', c: 'chip-brand' },
+  jebakan: { e: '⚠️', l: 'Sering menjebak', c: 'chip-danger' },
+  langkah: { e: '✋', l: 'Latih langkahnya', c: 'chip-info' },
+  tilik: { e: '🩺', l: 'OSCE', c: 'chip-brand' },
+  skenario: { e: '🩺', l: 'OSCE', c: 'chip-brand' },
+};
+const judulOf = (s) => (['umum', 'banding', 'klinis', 'alur', 'tatalaksana', 'langkah', 'gambar'].includes(s.key) ? s.judul : NAMA[s.key] || s.judul);
 
-function Bagian({ sec, idx, e, k, mode }) {
+function Isi({ sec, k, mode, e, tingkat }) {
   const hafalan = mode === 'hafalan';
-  const id = `s-${idx}`;
-  let isi = null;
   switch (sec.key) {
-    case 'ringkasan': isi = <Ringkasan items={sec.items} hafalan={hafalan} />; break;
-    case 'stase': case 'terkait': isi = sec.teks.split('\n\n').map((p, i) => <p key={i} className="dm-p"><Teks text={p} /></p>); break;
-    case 'faq': isi = <Faq items={sec.items} k={k} hafalan={hafalan} />; break;
-    case 'jebakan': isi = <Jebakan items={sec.items} />; break;
-    case 'vinyet': isi = <Vinyet sec={sec} k={k} hafalan={hafalan} />; break;
-    case 'skenario': isi = <Skenario sec={sec} k={k} />; break;
-    case 'tilik': isi = <Tilik sec={sec} k={k} />; break;
-    case 'sumber': isi = <Sumber items={sec.items} />; break;
+    case 'latihan': return <LatihanSingkat e={e} tingkat={tingkat} />;
+    case 'ringkasan': return <Ringkasan items={sec.items} hafalan={hafalan} />;
+    case 'stase': case 'terkait':
+      return <div className="pa-box pa-box-info"><div className="pa-rich">{sec.teks.split('\n\n').map((p, i) => <p key={i}><Teks text={p} /></p>)}</div></div>;
+    case 'faq': return <Faq items={sec.items} k={k} hafalan={hafalan} />;
+    case 'jebakan': return <Jebakan items={sec.items} />;
+    case 'vinyet': return <Vinyet sec={sec} k={k} hafalan={hafalan} />;
+    case 'skenario': return <Skenario sec={sec} k={k} />;
+    case 'tilik': return <Tilik sec={sec} k={k} />;
+    case 'sumber': return <Sumber items={sec.items} />;
     case 'langkah':
-      isi = (
+      return (
         <>
           {sec.langkah?.length > 0 && <Langkah items={sec.langkah} k={k} />}
           {(sec.blok || []).map((b, i) => <Blok key={i} b={b} hafalan={hafalan} />)}
         </>
       );
-      break;
-    default: isi = (sec.blok || []).map((b, i) => <Blok key={i} b={b} hafalan={hafalan} jenis={sec.key} />);
+    default: return (sec.blok || []).map((b, i) => <Blok key={i} b={b} hafalan={hafalan} jenis={sec.key} />);
   }
-  void e;
+}
+
+// Maskot menemani bagian tertentu (sekali per butir), supaya cara belajarnya jelas. Selalu dirender sebagai komponen
+// (bukan dipanggil sebagai fungsi): plugin dwibahasa menyisipkan hook ke komponen yang berisi teks.
+function Pemandu({ sk, mode }) {
+  if (sk === 'vinyet') return <MascotTip mascot="kila" mood="think" size={60}>Baca kasusnya, tulis tebakanmu dulu, baru buka jawabannya. Menebak lalu salah justru bikin lebih ingat.</MascotTip>;
+  if (sk === 'banding' && mode !== 'hafalan') return <MascotTip mascot="nilo" mood="talk" size={60}>Tabel ini bisa jadi kuis: tekan <b>Uji dirimu</b>, lalu tebak isi tiap sel sebelum membukanya.</MascotTip>;
+  if (sk === 'latihan') return <MascotTip mascot="kori" mood="happy" size={60}>Pemanasan dulu yuk! Soal-soal ringan ini dibuat dari isi catatan di atas. Salah tidak apa-apa, pembahasannya langsung muncul.</MascotTip>;
+  if (sk === 'tilik') return <MascotTip mascot="kori" mood="happy" size={60}>Latih bareng teman: satu jadi penguji, nyalakan pencatat waktu, centang yang dikerjakan dengan benar.</MascotTip>;
+  return null;
+}
+
+function Toc({ secs, aktif, onPick }) {
   return (
-    <section id={id} className={clsx('dm-sec', `dm-sec-${sec.key}`)} aria-labelledby={`${id}-h`}>
-      <h2 id={`${id}-h`}>{sec.judul}</h2>
-      {isi}
-    </section>
+    <ol className="pa-toc-list">
+      {secs.map(({ s, i }, n) => (
+        <li key={i}>
+          <a href={`#s-${i}`} className={clsx(aktif === `s-${i}` && 'is-on')} aria-current={aktif === `s-${i}` ? 'location' : undefined}
+            onClick={(ev) => { ev.preventDefault(); onPick?.(); document.getElementById(`s-${i}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>
+            <span className="pa-toc-n">{n + 1}</span>
+            <span>{judulOf(s)}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
   );
 }
 
@@ -59,7 +97,7 @@ function useScrollSpy(ids) {
     const hitung = () => {
       raf = 0;
       let cur = ids[0] || '';
-      ids.forEach((id) => { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top <= 150) cur = id; });
+      ids.forEach((id) => { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top <= 170) cur = id; });
       setAktif(cur);
     };
     const onScroll = () => { if (!raf) raf = requestAnimationFrame(hitung); };
@@ -73,10 +111,11 @@ function useScrollSpy(ids) {
 
 export default function Entry() {
   const { bab, butir } = useParams();
-  const nav = useNavigate();
   const { data, error, loading, reload } = useDmBab(bab);
+  const idx = useDmIndex().data;
   const p = useProgres();
   const mode = p.mode || 'lengkap';
+  const [tocOpen, setTocOpen] = useState(false);
   const e = useMemo(() => data?.butir.find((x) => x.id === butir), [data, butir]);
   const idxE = data ? data.butir.findIndex((x) => x.id === butir) : -1;
   const k = butirKey(bab, butir);
@@ -85,83 +124,130 @@ export default function Entry() {
 
   const secs = useMemo(() => {
     if (!e) return [];
-    return e.bagian.map((s, i) => ({ s, i })).filter(({ s }) => {
+    const list = e.bagian.map((s, i) => ({ s, i })).filter(({ s }) => {
       if (s.key === 'gambar') return (s.blok || []).some((b) => b.t === 'img');
       if (mode === 'cepat') return CEPAT.has(s.key);
       return true;
     });
+    // Latihan singkat (dibangun dari isi catatan) disisipkan sebelum kasus/tanya jawab/sumber.
+    const at = ['vinyet', 'skenario', 'faq', 'jebakan', 'sumber'].map((key) => list.findIndex(({ s }) => s.key === key)).find((x) => x >= 0);
+    list.splice(at ?? list.length, 0, { s: { key: 'latihan', judul: 'Latihan singkat' }, i: 'latihan' });
+    return list;
   }, [e, mode]);
   const ids = useMemo(() => secs.map(({ i }) => `s-${i}`), [secs]);
   const aktif = useScrollSpy(ids);
+  const glosData = useDmGlosarium().data;
+  const glos = useGlosarium(glosData, k);
 
   if (loading) return <PageLoader />;
   if (error) return <ErrorState onRetry={reload}>{error.message}</ErrorState>;
   if (!e) return <ErrorState>Butir catatan tidak ditemukan.</ErrorState>;
+
+  const stase = idx?.stase.find((s) => s.bab.some((b) => b.id === bab));
+  const babIdx = stase?.bab.find((b) => b.id === bab);
+  const xIdx = babIdx?.butir.find((x) => x.id === butir);
+  const tingkat = tingkatBaku({ ...(xIdx || {}), tingkat: e.meta.tingkat || e.meta.skdi2012 || xIdx?.tingkat, gawat: e.gawat }, e.jenis);
   const sumber = e.bagian.find((s) => s.key === 'sumber')?.items || [];
   const sebelum = idxE > 0 ? data.butir[idxE - 1] : null;
   const sesudah = idxE < data.butir.length - 1 ? data.butir[idxE + 1] : null;
   const paham = !!p.paham[k];
   const info = tingkatInfo(e.meta.tingkat || e.meta.skdi2012, e.jenis);
+  const tampil = new Set(secs.map(({ i }) => i));
+  const pemandu = new Set();
 
   return (
     <SumberProvider value={sumber}>
-      <article className="dm-entry">
-        <nav className="dm-crumb" aria-label="Lokasi">
-          <Link to={DM}>Catatan DM</Link><ChevronRight size={14} aria-hidden />
-          <Link to={`${DM}/${bab}`}>{bab.toUpperCase()}</Link><ChevronRight size={14} aria-hidden />
-          <span aria-current="page">{e.judul}</span>
+      <GlosProvider value={glos}>
+      <article className="pa-chapter dm-entry">
+        <nav className="pa-bar" aria-label="Lokasi">
+          <Link to={DM} className="pa-bar-l">Catatan DM</Link>
+          {stase && <><ChevronRight size={14} aria-hidden className="pa-bar-sep" /><Link to={`${DM}/stase/${stase.kode.toLowerCase()}`} className="pa-bar-l">{stase.singkatan}</Link></>}
+          <ChevronRight size={14} aria-hidden className="pa-bar-sep" />
+          <Link to={`${DM}/${bab}`} className="pa-bar-t">{babIdx?.judul || bab.toUpperCase()}</Link>
         </nav>
 
-        <header className="dm-entry-head card">
+        <header className="pa-chap-head">
+          <Link to={`${DM}/${bab}`} className="pa-back"><ArrowLeft size={16} aria-hidden /> Semua butir bab ini</Link>
+          <p className="eyebrow mt-3">{e.jenis === 'keterampilan' ? 'Keterampilan klinis' : 'Penyakit'}{stase ? ` · ${stase.nama}` : ''}</p>
+          <h1 className="page-title">{e.judul}</h1>
           <div className="dm-entry-chips">
-            <span className="chip chip-brand">{e.jenis === 'keterampilan' ? 'Keterampilan' : 'Penyakit'}</span>
-            <TingkatChip tingkat={e.meta.tingkat || e.meta.skdi2012} jenis={e.jenis} />
-            {e.meta.skdi2026 && <span className="chip" title="Kategori SKDI 2026">SKDI 2026: {e.meta.skdi2026}</span>}
+            <TingkatChip tingkat={e.meta.tingkat || e.meta.skdi2012 || tingkat} jenis={e.jenis} />
             {e.gawat && <span className="chip chip-danger"><Siren size={12} aria-hidden /> Gawat darurat</span>}
-            {e.sistem && <span className="chip">{e.sistem}</span>}
+            {e.meta.skdi2026 && <span className="chip" title="Kategori SKDI 2026">SKDI 2026: {e.meta.skdi2026}</span>}
+            {e.sistem && !e.sistem.startsWith('(') && <span className="chip">{e.sistem}</span>}
             {e.meta.id && <span className="chip dm-id">{e.meta.id}</span>}
           </div>
-          <h1 className="page-title">{e.judul}</h1>
-          {info && <p className="meta">{info}</p>}
-          {e.catatan?.length > 0 && <div className="dm-catatan">{e.catatan.map((c, i) => <p key={i}><Teks text={c} /></p>)}</div>}
-          <div className="dm-entry-tools">
-            <Segmented label="Cara membaca" items={MODE} value={mode} onChange={dmAct.mode} className="dm-mode" />
-            <button type="button" className={clsx('btn-sm', paham ? 'btn-primary' : 'btn-secondary')} aria-pressed={paham} onClick={() => dmAct.paham(k, !paham)}>
-              <Check size={16} aria-hidden /> {paham ? 'Sudah paham' : 'Tandai paham'}
-            </button>
-          </div>
-          <p className="meta dm-mode-note">
-            {mode === 'lengkap' && 'Semua bagian ditampilkan. Pakai Hafalan untuk menguji diri.'}
-            {mode === 'cepat' && 'Hanya inti: ringkasan, banding, tatalaksana, jebakan, dan tanya jawab. Cocok untuk mengulang sebelum jaga atau ujian.'}
-            {mode === 'hafalan' && 'Jawaban, kolom tabel, dan ringkasan disamarkan. Ketuk bagian yang tertutup untuk membukanya setelah kamu mencoba mengingat.'}
-          </p>
+          {info && <p className="page-lead dm-info">{info}</p>}
         </header>
 
-        <div className="dm-entry-grid">
-          <aside className="dm-toc" aria-label="Daftar isi butir">
-            <p className="dm-toc-t"><ListTree size={14} aria-hidden /> Isi</p>
-            <ul>
-              {secs.map(({ s, i }) => (
-                <li key={i}><a href={`#s-${i}`} className={clsx(aktif === `s-${i}` && 'is-aktif')} onClick={(ev) => { ev.preventDefault(); document.getElementById(`s-${i}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>{NAMA[s.key] && s.key !== 'umum' && s.key !== 'banding' && s.key !== 'klinis' && s.key !== 'alur' && s.key !== 'tatalaksana' ? NAMA[s.key] : s.judul}</a></li>
-              ))}
-            </ul>
-          </aside>
-          <div className="dm-entry-body">
+        <Kompetensi e={e} k={k} tingkat={tingkat} ke={(i) => tampil.has(i)} />
+
+        {e.catatan?.length > 0 && <aside className="pa-box pa-box-gold"><p className="pa-box-h"><span aria-hidden>📌</span> Catatan penyusun</p><div className="pa-rich">{e.catatan.map((c, i) => <p key={i}><Teks text={c} /></p>)}</div></aside>}
+
+        <div className="pa-depth">
+          <p className="meta">Cara membaca</p>
+          <Segmented label="Cara membaca" items={MODE} value={mode} onChange={dmAct.mode} />
+          <p className="meta dm-mode-note">
+            {mode === 'lengkap' && 'Semua bagian. Cocok untuk belajar pertama kali.'}
+            {mode === 'cepat' && 'Hanya inti: ringkasan, banding, tatalaksana, jebakan, dan tanya jawab. Cocok sebelum jaga atau ujian.'}
+            {mode === 'hafalan' && 'Jawaban dan isi tabel ditutup. Coba ingat dulu, lalu ketuk untuk membuka.'}
+          </p>
+        </div>
+
+        <div className="pa-mtoc">
+          <button type="button" className="btn-secondary btn-sm" onClick={() => setTocOpen(true)}><ListTree size={16} aria-hidden /> Daftar isi</button>
+          <span className="meta pa-mtoc-now">{judulOf(secs.find(({ i }) => `s-${i}` === aktif)?.s || secs[0]?.s || { judul: '' })}</span>
+        </div>
+        {tocOpen && <Modal open size="md" title="Daftar isi" onClose={() => setTocOpen(false)}><Toc secs={secs} aktif={aktif} onPick={() => setTocOpen(false)} /></Modal>}
+
+        <div className="pa-layout">
+          <nav className="pa-toc" aria-label="Daftar isi butir">
+            <p className="pa-toc-h">Daftar isi</p>
+            <Toc secs={secs} aktif={aktif} />
+          </nav>
+          <div className="pa-parts">
             {secs.length === 0 && <p className="meta">Bagian ini belum memiliki isi pada mode ini.</p>}
-            {secs.map(({ s, i }) => <Bagian key={i} sec={s} idx={i} e={e} k={k} mode={mode} />)}
+            {secs.map(({ s, i }, n) => {
+              const tanda = TANDA[s.key];
+              const pandu = !pemandu.has(s.key) && ['vinyet', 'banding', 'tilik', 'latihan'].includes(s.key);
+              if (pandu) pemandu.add(s.key);
+              return (
+                <section key={i} id={`s-${i}`} className={clsx('pa-part dm-part', `dm-sec-${s.key}`)} aria-labelledby={`s-${i}-h`}>
+                  <header className="pa-part-head">
+                    <div className="pa-part-title">
+                      <span className="pa-part-n" aria-hidden>{n + 1}</span>
+                      <h2 id={`s-${i}-h`} className="section-title">{judulOf(s)}</h2>
+                    </div>
+                    {tanda && <div className="pa-part-chips"><span className={clsx('chip', tanda.c)}><span aria-hidden>{tanda.e}</span> {tanda.l}</span></div>}
+                  </header>
+                  <div className="pa-part-body">
+                    {pandu && <Pemandu sk={s.key} mode={mode} />}
+                    <Isi sec={s} k={k} mode={mode} e={e} tingkat={tingkat} />
+                    {s.key !== 'latihan' && <AlatBagian sec={s} judulButir={e.judul} k={k} />}
+                  </div>
+                </section>
+              );
+            })}
             {e.bagian.length === 0 && !e.catatan?.length && <p className="meta"><AlertTriangle size={14} aria-hidden /> Butir ini belum punya isi.</p>}
 
-            <footer className="dm-entry-foot card">
-              <button type="button" className={clsx(paham ? 'btn-primary' : 'btn-secondary')} aria-pressed={paham} onClick={() => dmAct.paham(k, !paham)}><Check size={16} aria-hidden /> {paham ? 'Sudah paham' : 'Tandai sudah paham'}</button>
-              <div className="dm-entry-nav">
-                {sebelum ? <Link to={`${DM}/${bab}/${sebelum.id}`} className="btn-secondary"><ArrowLeft size={16} aria-hidden /> {sebelum.judul}</Link> : <span />}
-                {sesudah ? <Link to={`${DM}/${bab}/${sesudah.id}`} className="btn-primary">{sesudah.judul} <ArrowRight size={16} aria-hidden /></Link>
-                  : <button type="button" className="btn-primary" onClick={() => nav(`${DM}/${bab}`)}>Kembali ke bab</button>}
+            <section className="pa-end" aria-label="Langkah berikutnya">
+              {paham
+                ? <MascotTip mascot="nilo" mood="cheer" size={72}>Butir ini sudah kamu pahami. Kunci ingatanmu dengan kartu ulang, lalu lanjut ke butir berikutnya.</MascotTip>
+                : <MascotTip mascot="kila" mood="happy" size={72}>Sudah selesai membaca? Tandai paham, lalu centang target kompetensi di bawah ini yang sudah benar-benar kamu kuasai.</MascotTip>}
+              <Kompetensi e={e} k={k} tingkat={tingkat} ke={(i) => tampil.has(i)} terbuka />
+              <div className="pa-soal-actions">
+                <button type="button" className={clsx(paham ? 'btn-primary' : 'btn-secondary')} aria-pressed={paham} onClick={() => dmAct.paham(k, !paham)}><Check size={16} aria-hidden /> {paham ? 'Sudah paham' : 'Tandai sudah paham'}</button>
+                <Link to={`${DM}/kartu/${bab}/${butir}`} className="btn-secondary"><Layers size={16} aria-hidden /> Kartu ulang butir ini</Link>
               </div>
-            </footer>
+            </section>
+            <nav className="pa-pager" aria-label="Butir lain">
+              {sebelum ? <Link to={`${DM}/${bab}/${sebelum.id}`} className="card-link"><span className="meta">Sebelumnya</span><b>{sebelum.judul}</b></Link> : <span />}
+              {sesudah ? <Link to={`${DM}/${bab}/${sesudah.id}`} className="card-link is-next"><span className="meta">Berikutnya</span><b>{sesudah.judul}</b></Link> : <Link to={`${DM}/${bab}`} className="card-link is-next"><span className="meta">Selesai</span><b>Kembali ke bab</b></Link>}
+            </nav>
           </div>
         </div>
       </article>
+      </GlosProvider>
     </SumberProvider>
   );
 }

@@ -44,4 +44,10 @@ test('paket data utuh: tiap bab ada, gambar ada, id unik, tiap butir punya bagia
   const cak = J('cakupan.json');
   assert.ok(cak.baris.length > 1500);
   for (const r of cak.baris) if (r.c) assert.ok(seen.has(r.c), `cakupan ${r.c}`);
+  const glos = J('glosarium.json');
+  assert.ok(glos.length > 500);
+  for (const g of glos) {
+    assert.ok(g.t && g.d, `glosarium ${g.t}`);
+    if (g.b) assert.ok(seen.has(`${g.b}/${g.e}`), `glosarium ${g.t} -> ${g.b}/${g.e}`);
+  }
 });

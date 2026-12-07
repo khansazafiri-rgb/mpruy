@@ -23,6 +23,7 @@ function file(name) {
 const index = () => file('index.json');
 const cari = () => file('cari.json');
 const cakupan = () => file('cakupan.json');
+const glosarium = () => file('glosarium.json');
 function bab(id) {
   if (!core.isBab(id)) throw new NotFoundError('Bab tidak ditemukan.');
   return file('bab/' + id + '.json');
@@ -45,4 +46,4 @@ function handle(e, fn, maxAge) {
   return e.json(200, out);
 }
 
-module.exports = { handle, index, cari, cakupan, bab, asset, noStore };
+module.exports = { handle, index, cari, cakupan, glosarium, bab, asset, noStore };
