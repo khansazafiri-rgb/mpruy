@@ -1,113 +1,18 @@
-// Halaman daftar Catatan DM: beranda, bab, pencarian, peta cakupan SKDI, dan kartu ulang.
+// Halaman daftar Catatan DM: bab, pencarian, peta cakupan SKDI, dan kartu ulang.
 import clsx from 'clsx';
-import { ArrowLeft, ArrowRight, BookOpenText, Check, ChevronRight, ClipboardCheck, Layers, Map as MapIcon, Search, Siren, Sparkles, Stethoscope } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpenText, Check, ChevronRight, ClipboardCheck, Layers, Search, Siren } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { EmptyState, ErrorState, PageLoader, ProgressBar, Segmented } from '@/components/ui';
-import { toneClass } from '@/lib/tone';
 import { DM, butirKey, dmAct, useDmBab, useDmCakupan, useDmCari, useDmIndex, useProgres } from './dmApi';
 import { polos, Teks } from './Markup';
 import { TingkatChip } from './Tingkat';
 
 const jml = (a, f) => a.reduce((n, x) => n + f(x), 0);
-const semuaButir = (idx) => idx.stase.flatMap((s) => s.bab.flatMap((b) => b.butir.map((x) => ({ ...x, bab: b.id, stase: s.kode }))));
 
 // ---------------------------------------------------------------------------
 // Beranda
 // ---------------------------------------------------------------------------
-function CaraPakai() {
-  return (
-    <details className="dm-cara card">
-      <summary><Sparkles size={16} aria-hidden /> Cara belajar yang disarankan</summary>
-      <ol>
-        <li><b>Baca Ringkasan 5 poin</b> dulu untuk peta besarnya, lalu lanjut ke teori hanya bila perlu.</li>
-        <li><b>Latih kasus</b> di bagian Kasus: tulis tebakanmu sebelum membuka jawaban.</li>
-        <li><b>Uji diri</b> dengan mode <i>Hafalan</i>: jawaban dan kolom tabel tertutup sampai kamu mengetuknya.</li>
-        <li><b>Ulang tanya jawab</b> lewat Kartu ulang. Yang kamu lupa muncul lagi besok, yang kamu ingat muncul makin jarang.</li>
-        <li><b>Keterampilan</b>: latih langkah satu per satu (mode fokus), lalu simulasikan stasiun OSCE dengan daftar tilik dan pencatat waktu.</li>
-      </ol>
-    </details>
-  );
-}
-
-function BabChip({ b, p }) {
-  const paham = b.butir.filter((x) => p.paham[butirKey(b.id, x.id)]).length;
-  return (
-    <Link to={`${DM}/${b.id}`} className="dm-babchip">
-      <span className="dm-babno">{String(b.no).padStart(2, '0')}</span>
-      <span className="dm-babtxt"><b>{b.judul}</b><small>{b.butir.length} {b.jenis === 'keterampilan' ? 'keterampilan' : 'penyakit'} · {paham} paham</small></span>
-      <ProgressBar value={paham} max={b.butir.length || 1} className="dm-babbar !h-1.5" label={`Progres ${b.judul}`} />
-    </Link>
-  );
-}
-
-export function Hub() {
-  const { data, error, loading, reload } = useDmIndex();
-  const p = useProgres();
-  const nav = useNavigate();
-  const [q, setQ] = useState('');
-  const all = useMemo(() => (data ? semuaButir(data) : []), [data]);
-  if (loading) return <PageLoader />;
-  if (error) return <ErrorState onRetry={reload}>{error.message}</ErrorState>;
-  const pahamN = all.filter((x) => p.paham[butirKey(x.bab, x.id)]).length;
-  const dikuasai = Object.values(p.kartu).filter((v) => v.k >= 3).length;
-  const [tb, tbut] = (p.terakhir || '').split('/');
-  const last = all.find((x) => x.bab === tb && x.id === tbut);
-  return (
-    <div className="dm-hub">
-      <header className="page-head">
-        <p className="eyebrow mb-3"><Stethoscope size={12} className="mr-1 inline" aria-hidden />Dokter muda · SKDI 2026</p>
-        <h1 className="page-title">Catatan Dokter Muda</h1>
-        <p className="page-sub">Catatan per stase yang disusun dari daftar penyakit dan keterampilan SKDI: ringkasan, bagan, kasus, tanya jawab, dan daftar tilik OSCE, semuanya bisa kamu uji sendiri.</p>
-      </header>
-
-      <form className="dm-cari-form" role="search" onSubmit={(ev) => { ev.preventDefault(); nav(`${DM}/cari?q=${encodeURIComponent(q.trim())}`); }}>
-        <Search size={18} aria-hidden />
-        <input className="input" type="search" value={q} onChange={(ev) => setQ(ev.target.value)} placeholder="Cari penyakit, keterampilan, atau tanya jawab…" aria-label="Cari catatan" />
-        <button type="submit" className="btn-primary">Cari</button>
-      </form>
-
-      <div className="dm-stats">
-        <div><b>{all.length}</b><span>butir catatan</span></div>
-        <div><b>{pahamN}</b><span>sudah paham</span></div>
-        <div><b>{dikuasai}</b><span>kartu dikuasai</span></div>
-      </div>
-
-      {last && (
-        <Link to={`${DM}/${tb}/${tbut}`} className="card-resume dm-resume">
-          <span><small>Lanjutkan membaca</small><b>{last.judul}</b></span><ArrowRight size={18} aria-hidden />
-        </Link>
-      )}
-
-      <ul className="dm-tools">
-        <li><Link to={`${DM}/kartu`} className="card-link dm-tool"><span className="dm-tool-ic"><Layers size={20} aria-hidden /></span><span><b>Kartu ulang</b><small>Tanya jawab dengan jadwal ulang otomatis</small></span></Link></li>
-        <li><Link to={`${DM}/cakupan`} className="card-link dm-tool"><span className="dm-tool-ic"><MapIcon size={20} aria-hidden /></span><span><b>Peta SKDI</b><small>Butir mana yang sudah punya catatan</small></span></Link></li>
-        <li><Link to={`${DM}/cari`} className="card-link dm-tool"><span className="dm-tool-ic"><Search size={20} aria-hidden /></span><span><b>Cari</b><small>Lintas semua stase</small></span></Link></li>
-      </ul>
-
-      <CaraPakai />
-
-      {data.stase.map((s) => {
-        const butirs = jml(s.bab, (b) => b.butir.length);
-        const paham = jml(s.bab, (b) => b.butir.filter((x) => p.paham[butirKey(b.id, x.id)]).length);
-        return (
-          <section key={s.kode} className={clsx('dm-stase card', toneClass(s.kode))} aria-labelledby={`st-${s.kode}`}>
-            <div className="dm-stase-head">
-              <span className="dm-stase-kode">{s.kode}</span>
-              <div>
-                <h2 id={`st-${s.kode}`}>{s.nama}</h2>
-                <p className="meta">{s.bab.length} bab · {butirs} butir · {paham} paham</p>
-              </div>
-            </div>
-            <ProgressBar value={paham} max={butirs || 1} className="tone-track !h-2" color="tone-fill" label={`Progres ${s.nama}`} />
-            <div className="dm-babgrid">{s.bab.map((b) => <BabChip key={b.id} b={b} p={p} />)}</div>
-          </section>
-        );
-      })}
-    </div>
-  );
-}
-
 // ---------------------------------------------------------------------------
 // Satu bab: daftar butir
 // ---------------------------------------------------------------------------
@@ -132,7 +37,7 @@ export function BabPage() {
   const pertama = b.butir.find((x) => !p.paham[butirKey(b.id, x.id)]) || b.butir[0];
   return (
     <div className="dm-babpage">
-      <nav className="dm-crumb" aria-label="Lokasi"><Link to={DM}>Catatan DM</Link><ChevronRight size={14} aria-hidden /><span>{s.nama}</span></nav>
+      <nav className="dm-crumb" aria-label="Lokasi"><Link to={DM}>Catatan DM</Link><ChevronRight size={14} aria-hidden /><Link to={`${DM}/stase/${s.kode.toLowerCase()}`}>{s.nama}</Link></nav>
       <header className="page-head">
         <p className="eyebrow mb-2">{s.singkatan} · bab {b.no}</p>
         <h1 className="page-title">{b.judul}</h1>

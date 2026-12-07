@@ -1,15 +1,21 @@
 // Titik masuk Catatan Dokter Muda (DM): rute dalam. Wajib login (dijaga di App.jsx).
 import { Navigate, Route, Routes } from 'react-router-dom';
+import '@/styles/cards.css';
+import '@/styles/catatan-pa.css';
 import '@/styles/catatan-dm.css';
 import Entry from './Entry';
-import { BabPage, Cakupan, Cari, Hub, KartuDek, KartuIndex } from './Pages';
+import { BabPage, Cakupan, Cari, KartuDek, KartuIndex } from './Pages';
+import { Hub, SkdiPage, StaseList, StasePage } from './Beranda';
 import { DM } from './dmApi';
 
 export default function CatatanDm() {
   return (
-    <div className="dm-root">
+    <div className="dm-root pa-root">
       <Routes>
         <Route index element={<Hub />} />
+        <Route path="stase" element={<StaseList />} />
+        <Route path="stase/:kode" element={<StasePage />} />
+        <Route path="skdi" element={<SkdiPage />} />
         <Route path="cari" element={<Cari />} />
         <Route path="cakupan" element={<Cakupan />} />
         <Route path="kartu" element={<KartuIndex />} />
