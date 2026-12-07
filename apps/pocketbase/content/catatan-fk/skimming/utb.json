@@ -18702,7 +18702,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Salmeterol: Sangat lipofilik, selektivitas β2 50× albuterol, onset lambat → BUKAN untuk serangan akut, dipakai untuk asma kronik / asma nokturnal dan HARUS selalu dikombinasikan dengan ICS (mis. Salmeterol + Fluticasone).",
+   "explanation": "**Kenapa benar:** Serangan asma akut membutuhkan bronkodilator beta-2 kerja singkat yang cepat dan selektif, yaitu albuterol (salbutamol) inhalasi.\n**Opsi lain:** epinefrin dan efedrin kurang selektif dan lebih banyak efek jantung, formoterol kerja panjang dengan onset tidak diutamakan untuk serangan tanpa kortikosteroid inhalasi, dan teofilin kurang efektif dan indeks terapinya sempit.",
    "sources": [
     {
      "kind": "html",
@@ -18753,7 +18753,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Fluticasone (sering kombinasi Salmeterol/Fluticasone untuk asma kronik), Budesonide (inhaler/kombinasi Budesonide/Formoterol), Triamcinolone (inhalasi/semprot hidung), Beclomethasone, Ciclesonide. (Catatan: Betamethasone & Dexamethasone adalah glukokortikoid sistemik, bukan sediaan ICS rutin!).",
+   "explanation": "**Kenapa benar:** Kortikosteroid inhalasi yang dipakai sebagai kontroler adalah triamsinolon dan budesonid yang aktif lokal di saluran napas dengan efek sistemik kecil.\n**Opsi lain:** betametason dan deksametason adalah kortikosteroid sistemik yang tidak lazim diberikan inhalasi dan dipakai oral atau suntik.",
    "sources": [
     {
      "kind": "html",
@@ -18804,7 +18804,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Fluticasone (sering kombinasi Salmeterol/Fluticasone untuk asma kronik), Budesonide (inhaler/kombinasi Budesonide/Formoterol), Triamcinolone (inhalasi/semprot hidung), Beclomethasone, Ciclesonide. (Catatan: Betamethasone & Dexamethasone adalah glukokortikoid sistemik, bukan sediaan ICS rutin!).",
+   "explanation": "**Kenapa benar:** Kortikosteroid inhalasi yang dipakai sebagai kontroler adalah triamsinolon dan budesonid yang aktif lokal di saluran napas dengan efek sistemik kecil.\n**Opsi lain:** betametason dan deksametason adalah kortikosteroid sistemik yang tidak lazim diberikan inhalasi dan dipakai oral atau suntik.",
    "sources": [
     {
      "kind": "html",
@@ -18855,7 +18855,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Larutan Lugol mengandung iodium dalam jumlah tinggi yang dalam penggunaan jangka pendek dapat menekan pelepasan hormon tiroid dan mengurangi vaskularitas kelenjar. Efek ini dimanfaatkan dalam persiapan operasi tiroid tertentu. Penggunaannya berbeda dari radioiodin, yang merusak jaringan tiroid melalui radiasi dan tidak ditujukan sebagai persiapan segera sebelum operasi.",
+   "explanation": "**Kenapa benar:** Larutan Lugol mengandung iodium dosis tinggi yang menekan pelepasan hormon tiroid (efek Wolff-Chaikoff) dan mengurangi vaskularisasi kelenjar, sehingga disiapkan sebelum reseksi tiroid.\n**Opsi lain:** iodium radioaktif dan tioamida (propiltiourasil, metimazol) dipakai sebagai terapi definitif atau jangka panjang, dan metamizol adalah analgesik.",
    "sources": [
     {
      "kind": "html",
@@ -18906,7 +18906,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pielonefritis: oral 1×/hari = Levofloxacin; oral rawat jalan = (1) Ciprofloxacin, (3) Cotrimoxazole; IV berat = (1) Fluoroquinolon IV, (2) Sefalosporin gen III IV, (3) Ampicillin + Gentamicin IV.",
+   "explanation": "**Kenapa benar:** Pielonefritis akut dengan antibiotik fluorokuinolon oral sekali sehari adalah levofloksasin, karena waktu paruhnya panjang dan penetrasi ke ginjal baik.\n**Opsi lain:** asam nalidiksat dan norfloksasin hanya untuk infeksi saluran kemih bawah; siprofloksasin biasanya diberikan dua kali sehari dan moksifloksasin tidak mencapai kadar urin yang cukup.",
    "sources": [
     {
      "kind": "html",
@@ -18957,7 +18957,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pielonefritis: oral 1×/hari = Levofloxacin; oral rawat jalan = (1) Ciprofloxacin, (3) Cotrimoxazole; IV berat = (1) Fluoroquinolon IV, (2) Sefalosporin gen III IV, (3) Ampicillin + Gentamicin IV.",
+   "explanation": "**Kenapa benar:** Pielonefritis tanpa gejala berat yang dapat minum obat dirawat jalan dengan antibiotik oral aktif terhadap E. coli: siprofloksasin dan kotrimoksazol.\n**Opsi lain:** seftriakson hanya suntik, dan klindamisin tidak aktif terhadap batang gram negatif.",
    "sources": [
     {
      "kind": "html",
@@ -19008,7 +19008,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sakit parah / tidak bisa oral (rawat inap IV): (1) Fluoroquinolon IV, (2) Sefalosporin gen III IV, atau (3) Ampicillin + Gentamicin IV (Penisilin G IV tidak aktif pada E. coli.",
+   "explanation": "**Kenapa benar:** Pada pielonefritis berat yang tidak bisa minum obat diberikan antibiotik intravena aktif terhadap E. coli: fluorokuinolon, sefalosporin generasi ketiga, atau ampisilin dengan gentamisin.\n**Opsi lain:** penisilin G tidak aktif terhadap batang gram negatif seperti E. coli, sehingga jawaban yang memasukkannya salah.",
    "sources": [
     {
      "kind": "html",
@@ -19059,7 +19059,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pemilihan antibiotik pada kehamilan mempertimbangkan efektivitas terhadap kuman dan risiko pada janin. Fluorokuinolon umumnya dihindari bila alternatif yang sesuai tersedia, sedangkan aminoglikosida memerlukan pertimbangan risiko ototoksisitas atau nefrotoksisitas. Beta-laktam seperti penisilin dan sefalosporin sering menjadi pilihan, tetapi resistensi kuman serta jenis infeksi tetap menentukan kecocokannya.",
+   "explanation": "**Kenapa benar:** Fluorokuinolon merusak tulang rawan janin dan gentamisin (aminoglikosida) bersifat ototoksik pada janin, sehingga keduanya dihindari pada kehamilan.\n**Opsi lain:** ampisilin dan sefalosporin aman pada kehamilan sehingga bukan yang dihindari.",
    "sources": [
     {
      "kind": "html",
@@ -19110,7 +19110,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pemilihan antibiotik pada kehamilan mempertimbangkan efektivitas terhadap kuman dan risiko pada janin. Fluorokuinolon umumnya dihindari bila alternatif yang sesuai tersedia, sedangkan aminoglikosida memerlukan pertimbangan risiko ototoksisitas atau nefrotoksisitas. Beta-laktam seperti penisilin dan sefalosporin sering menjadi pilihan, tetapi resistensi kuman serta jenis infeksi tetap menentukan kecocokannya.",
+   "explanation": "**Kenapa benar:** Fluorokuinolon merusak tulang rawan janin dan gentamisin (aminoglikosida) bersifat ototoksik pada janin, sehingga keduanya dihindari pada kehamilan.\n**Opsi lain:** ampisilin dan sefalosporin aman pada kehamilan sehingga bukan yang dihindari.",
    "sources": [
     {
      "kind": "html",
@@ -19161,7 +19161,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Aminoglikosida (30S ireversibel) & Spektinomisin: efek samping ototoksik & nefrotoksik → terapi gentamisin IV berkepanjangan (>3-5 hari) wajib pantau fungsi ginjal (renal function). Spektinomisin = dosis tunggal gonore ibu hamil alergi amoksisilin.",
+   "explanation": "**Kenapa benar:** Aminoglikosida berikatan ireversibel dengan ribosom 30S dan merusak sel rambut koklea dan vestibular sehingga ototoksik, juga nefrotoksik.\n**Opsi lain:** tetrasiklin, makrolid, sefalosporin, dan kuinolon tidak ototoksik sebagai efek khas (makrolid dosis tinggi hanya ototoksik ringan).",
    "sources": [
     {
      "kind": "html",
@@ -19212,7 +19212,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Efek samping kelas: nefrotoksik (reversibel, terutama > 3-5 hari; diperparah bila digabung diuretik loop atau obat nefrotoksik lain), ototoksik (ireversibel, terutama > 5 hari: vestibular/vertigo dan koklea/tuli), dan blokade neuromuskular (risiko henti napas).",
+   "explanation": "**Kenapa benar:** Aminoglikosida berikatan ireversibel dengan ribosom 30S dan merusak sel rambut koklea dan vestibular sehingga ototoksik, juga nefrotoksik.\n**Opsi lain:** tetrasiklin, makrolid, sefalosporin, dan kuinolon tidak ototoksik sebagai efek khas (makrolid dosis tinggi hanya ototoksik ringan).",
    "sources": [
     {
      "kind": "html",
@@ -19263,7 +19263,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Fluorokuinolon seperti siprofloksasin menghambat DNA gyrase atau topoisomerase IV bakteri sehingga replikasi DNA terganggu. Efek bakterisidalnya berkaitan dengan pajanan dan konsentrasi obat. Golongan ini memiliki risiko tendinitis atau ruptur tendon, termasuk tendon Achilles, sehingga keluhan nyeri tendon merupakan petunjuk efek samping khas dalam soal.",
+   "explanation": "**Kenapa benar:** Siprofloksasin dan fluorokuinolon lain dapat merusak kolagen tendon sehingga menyebabkan tendinitis dan ruptur, terutama tendon Achilles pada usia lanjut atau dengan steroid.\n**Opsi lain:** tetrasiklin, amoksisilin, kloramfenikol, dan kotrimoksazol tidak memiliki efek khas pada tendon.",
    "sources": [
     {
      "kind": "html",
@@ -19314,7 +19314,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fluorokuinolon seperti siprofloksasin menghambat DNA gyrase atau topoisomerase IV bakteri sehingga replikasi DNA terganggu. Efek bakterisidalnya berkaitan dengan pajanan dan konsentrasi obat. Golongan ini memiliki risiko tendinitis atau ruptur tendon, termasuk tendon Achilles, sehingga keluhan nyeri tendon merupakan petunjuk efek samping khas dalam soal.",
+   "explanation": "**Kenapa benar:** Siprofloksasin dan fluorokuinolon lain dapat merusak kolagen tendon sehingga menyebabkan tendinitis dan ruptur, terutama tendon Achilles pada usia lanjut atau dengan steroid.\n**Opsi lain:** tetrasiklin, amoksisilin, kloramfenikol, dan kotrimoksazol tidak memiliki efek khas pada tendon.",
    "sources": [
     {
      "kind": "html",
@@ -19365,7 +19365,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Fluorokuinolon seperti siprofloksasin menghambat DNA gyrase atau topoisomerase IV bakteri sehingga replikasi DNA terganggu. Efek bakterisidalnya berkaitan dengan pajanan dan konsentrasi obat. Golongan ini memiliki risiko tendinitis atau ruptur tendon, termasuk tendon Achilles, sehingga keluhan nyeri tendon merupakan petunjuk efek samping khas dalam soal.",
+   "explanation": "**Kenapa benar:** Kuinolon (siprofloksasin) membunuh bakteri lebih cepat bila konsentrasi puncak lebih tinggi (concentration-dependent), sehingga dosis besar sekali sehari efektif.\n**Opsi lain:** tetrasiklin bakteriostatik, sedangkan nafsilin, vankomisin, dan amoksisilin adalah time-dependent, yang efeknya bergantung lamanya kadar di atas MIC.",
    "sources": [
     {
      "kind": "html",
@@ -19416,7 +19416,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Antimikroba adalah obat untuk memberantas infeksi mikroba (bakteri, virus, jamur, parasit). Antibiotik secara khusus adalah zat kimia yang dihasilkan oleh bakteri atau jamur (mikroorganisme) yang pada dosis tertentu membunuh (bakterisidal) atau menghambat pertumbuhan (bakteriostatik) kuman tanpa toksisitas berbahaya bagi manusia. Antibiotik dikelompokkan berdasarkan mekanisme kerja, struktur kimia, spektrum aktivitas, dan sifat bakterisidal/bakteriostatik.",
+   "explanation": "**Kenapa benar:** Kuinolon (siprofloksasin) membunuh bakteri lebih cepat bila konsentrasi puncak lebih tinggi (concentration-dependent), sehingga dosis besar sekali sehari efektif.\n**Opsi lain:** tetrasiklin bakteriostatik, sedangkan nafsilin, vankomisin, dan amoksisilin adalah time-dependent, yang efeknya bergantung lamanya kadar di atas MIC.",
    "sources": [
     {
      "kind": "html",
@@ -19467,7 +19467,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Azol: Fluconazole = waktu paruh lama; Itraconazole vs Ketoconazole = tidak tembus BBB, t½ lebih panjang & tidak ganggu hormonal, terapi esophageal candidiasis oral; ketokonazol 14 hari untuk VVC = Tidak tepat lama pengobatan.",
+   "explanation": "**Kenapa benar:** Flukonazol memiliki waktu paruh yang panjang (sekitar 30 jam) sehingga cukup sekali sehari, dan penetrasinya baik.\n**Opsi lain:** flukonazol menembus sawar darah otak, larut air (bukan lemak), spektrumnya sempit, dan dieliminasi lewat ginjal, bukan hati.",
    "sources": [
     {
      "kind": "html",
@@ -19518,7 +19518,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Larutan Lugol mengandung iodium dalam jumlah tinggi yang dalam penggunaan jangka pendek dapat menekan pelepasan hormon tiroid dan mengurangi vaskularitas kelenjar. Efek ini dimanfaatkan dalam persiapan operasi tiroid tertentu. Penggunaannya berbeda dari radioiodin, yang merusak jaringan tiroid melalui radiasi dan tidak ditujukan sebagai persiapan segera sebelum operasi.",
+   "explanation": "**Kenapa benar:** Larutan Lugol mengandung iodium dosis tinggi yang menekan pelepasan hormon tiroid (efek Wolff-Chaikoff) dan mengurangi vaskularisasi kelenjar, sehingga disiapkan sebelum reseksi tiroid.\n**Opsi lain:** iodium radioaktif dan tioamida (propiltiourasil, metimazol) dipakai sebagai terapi definitif atau jangka panjang, dan metamizol adalah analgesik.",
    "sources": [
     {
      "kind": "html",
@@ -19620,7 +19620,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pielonefritis: oral 1×/hari = Levofloxacin; oral rawat jalan = (1) Ciprofloxacin, (3) Cotrimoxazole; IV berat = (1) Fluoroquinolon IV, (2) Sefalosporin gen III IV, (3) Ampicillin + Gentamicin IV.",
+   "explanation": "**Kenapa benar:** Pielonefritis akut dengan antibiotik fluorokuinolon oral sekali sehari adalah levofloksasin, karena waktu paruhnya panjang dan penetrasi ke ginjal baik.\n**Opsi lain:** asam nalidiksat dan norfloksasin hanya untuk infeksi saluran kemih bawah; siprofloksasin biasanya diberikan dua kali sehari dan moksifloksasin tidak mencapai kadar urin yang cukup.",
    "sources": [
     {
      "kind": "html",
@@ -19671,7 +19671,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Fluorokuinolon seperti siprofloksasin menghambat DNA gyrase atau topoisomerase IV bakteri sehingga replikasi DNA terganggu. Efek bakterisidalnya berkaitan dengan pajanan dan konsentrasi obat. Golongan ini memiliki risiko tendinitis atau ruptur tendon, termasuk tendon Achilles, sehingga keluhan nyeri tendon merupakan petunjuk efek samping khas dalam soal.",
+   "explanation": "**Kenapa benar:** Siprofloksasin dan fluorokuinolon lain dapat merusak kolagen tendon sehingga menyebabkan tendinitis dan ruptur, terutama tendon Achilles pada usia lanjut atau dengan steroid.\n**Opsi lain:** tetrasiklin, amoksisilin, kloramfenikol, dan kotrimoksazol tidak memiliki efek khas pada tendon.",
    "sources": [
     {
      "kind": "html",
@@ -19722,7 +19722,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Antikanker (Bab 18): nefrotoksik Ca testis = Cisplatin; fibrosis paru pada regimen ABVD = Bleomycin; Vincristine = hambat polimerisasi tubulin & specific cell cycle; vinca alkaloid = (1) Vincristine, (2) Vinorelbine, (3) Vinblastine; Methotrexate = hambat DHFR untuk koriokarsinoma/RA/psoriasis; Trastuzumab = down regulation HER2.",
+   "explanation": "**Kenapa benar:** Trastuzumab adalah antibodi monoklonal terhadap reseptor HER2 sehingga ekspresi dan sinyal HER2 turun pada kanker payudara HER2 positif.\n**Opsi lain:** penghambat DHFR adalah metotreksat, topoisomerase II adalah etoposid dan doksorubisin, timidilat sintase adalah fluorourasil, dan down regulation reseptor estrogen adalah fulvestran.",
    "sources": [
     {
      "kind": "html",
@@ -19773,7 +19773,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Antikanker (Bab 18): nefrotoksik Ca testis = Cisplatin; fibrosis paru pada regimen ABVD = Bleomycin; Vincristine = hambat polimerisasi tubulin & specific cell cycle; vinca alkaloid = (1) Vincristine, (2) Vinorelbine, (3) Vinblastine; Methotrexate = hambat DHFR untuk koriokarsinoma/RA/psoriasis; Trastuzumab = down regulation HER2.",
+   "explanation": "**Kenapa benar:** Trastuzumab adalah antibodi monoklonal terhadap reseptor HER2 sehingga ekspresi dan sinyal HER2 turun pada kanker payudara HER2 positif.\n**Opsi lain:** penghambat DHFR adalah metotreksat, topoisomerase II adalah etoposid dan doksorubisin, timidilat sintase adalah fluorourasil, dan down regulation reseptor estrogen adalah fulvestran.",
    "sources": [
     {
      "kind": "html",
@@ -19824,7 +19824,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Bleomycin (regimen ABVD) → efek samping khas fibrosis paru; Cisplatin → nefrotoksik; Vincristine → hambat tubulin; Methotrexate → hambat DHFR; Trastuzumab → down regulation HER2.",
+   "explanation": "**Kenapa benar:** Metotreksat adalah antimetabolit yang efektif pada koriokarsinoma, menimbulkan depresi sumsum tulang dan mukositis, dan dosis rendah dipakai pada artritis reumatoid dan psoriasis.\n**Opsi lain:** sisplatin nefrotoksik, tamoksifen antiestrogen, vinkristin neurotoksik, dan bleomisin menimbulkan fibrosis paru.",
    "sources": [
     {
      "kind": "html",
@@ -19875,7 +19875,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Tioamida: Methimazole & Propylthiouracil (PTU) — Menghambat enzim peroksidase tiroid → mencegah iodinasi residu tirosin pada tiroglobulin dan kopling MIT/DIT (PTU juga menghambat konversi T4 → T3 perifer) — Onset lambat (3-4 minggu karena cadangan hormon belum habis). PTU dipilih pada kehamilan (terutama trimester 1) karena lebih sedikit menembus plasenta dan ASI dibanding metimazol — Ruam, agranulositosis (jarang namun serius), hepatotoksisitas (PTU).",
+   "explanation": "**Kenapa benar:** Metotreksat menghambat enzim dihidrofolat reduktase sehingga tetrahidrofolat tidak terbentuk, sintesis timidilat dan purin terhenti, dan DNA tidak dapat direplikasi.\n**Opsi lain:** timidin monofosfat dan uridin monofosfat adalah produk atau substrat, bukan enzim target; timidilat sintase dihambat fluorourasil; tetrahidrofolatase bukan enzim yang dikenal.",
    "sources": [
     {
      "kind": "html",
@@ -19926,7 +19926,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antikanker (Bab 18): nefrotoksik Ca testis = Cisplatin; fibrosis paru pada regimen ABVD = Bleomycin; Vincristine = hambat polimerisasi tubulin & specific cell cycle; vinca alkaloid = (1) Vincristine, (2) Vinorelbine, (3) Vinblastine; Methotrexate = hambat DHFR untuk koriokarsinoma/RA/psoriasis; Trastuzumab = down regulation HER2.",
+   "explanation": "**Kenapa benar:** Metotreksat menghambat enzim dihidrofolat reduktase sehingga tetrahidrofolat tidak terbentuk, sintesis timidilat dan purin terhenti, dan DNA tidak dapat direplikasi.\n**Opsi lain:** timidin monofosfat dan uridin monofosfat adalah produk atau substrat, bukan enzim target; timidilat sintase dihambat fluorourasil; tetrahidrofolatase bukan enzim yang dikenal.",
    "sources": [
     {
      "kind": "html",
@@ -19977,7 +19977,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Antimetabolit (Antifolat): Metotreksat (Methotrexate) — CCS (fase S) — Menghambat enzim dihidrofolat reduktase (DHFR) → mencegah pembentukan tetrahidrofolat → sintesis purin, timidilat, & DNA terhenti — Koriokarsinoma (choriocarcinoma), ALL, osteosarkoma; dosis rendah untuk rheumatoid arthritis (RA) dan psoriasis. ES: depresi sumsum tulang (mielosupresi) dan mukositis (selamatkan sel sehat dengan leukovorin / asam folinat).",
+   "explanation": "**Kenapa benar:** Metotreksat menghambat enzim dihidrofolat reduktase sehingga tetrahidrofolat tidak terbentuk, sintesis timidilat dan purin terhenti, dan DNA tidak dapat direplikasi.\n**Opsi lain:** timidin monofosfat dan uridin monofosfat adalah produk atau substrat, bukan enzim target; timidilat sintase dihambat fluorourasil; tetrahidrofolatase bukan enzim yang dikenal.",
    "sources": [
     {
      "kind": "html",
@@ -20028,7 +20028,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Antikanker (Bab 18): nefrotoksik Ca testis = Cisplatin; fibrosis paru pada regimen ABVD = Bleomycin; Vincristine = hambat polimerisasi tubulin & specific cell cycle; vinca alkaloid = (1) Vincristine, (2) Vinorelbine, (3) Vinblastine; Methotrexate = hambat DHFR untuk koriokarsinoma/RA/psoriasis; Trastuzumab = down regulation HER2.",
+   "explanation": "**Kenapa benar:** Vinkristin berikatan dengan tubulin dan menghambat polimerisasinya sehingga mikrotubulus gelendong mitosis tidak terbentuk dan sel mati di fase M.\n**Opsi lain:** pengikatan DNA, hambatan topoisomerase II, alkilasi DNA, dan hambatan DHFR adalah mekanisme obat lain (misal doksorubisin, etoposid, siklofosfamid, metotreksat).",
    "sources": [
     {
      "kind": "html",
@@ -20079,7 +20079,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antikanker (Bab 18): nefrotoksik Ca testis = Cisplatin; fibrosis paru pada regimen ABVD = Bleomycin; Vincristine = hambat polimerisasi tubulin & specific cell cycle; vinca alkaloid = (1) Vincristine, (2) Vinorelbine, (3) Vinblastine; Methotrexate = hambat DHFR untuk koriokarsinoma/RA/psoriasis; Trastuzumab = down regulation HER2.",
+   "explanation": "**Kenapa benar:** Alkaloid vinka dari tanaman Catharanthus meliputi vinkristin, vinorelbin, dan vinblastin yang menghambat polimerisasi tubulin.\n**Opsi lain:** siklofosfamid adalah agen alkilasi, bukan alkaloid vinka.",
    "sources": [
     {
      "kind": "html",
@@ -20130,7 +20130,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antikanker (Bab 18): nefrotoksik Ca testis = Cisplatin; fibrosis paru pada regimen ABVD = Bleomycin; Vincristine = hambat polimerisasi tubulin & specific cell cycle; vinca alkaloid = (1) Vincristine, (2) Vinorelbine, (3) Vinblastine; Methotrexate = hambat DHFR untuk koriokarsinoma/RA/psoriasis; Trastuzumab = down regulation HER2.",
+   "explanation": "**Kenapa benar:** Vinkristin bekerja khusus pada fase M (spesifik siklus sel) karena mengganggu mikrotubulus gelendong mitosis.\n**Opsi lain:** siklofosfamid dan doksorubisin bekerja pada semua fase, dan prednison tidak spesifik fase.\n**Catatan:** merkaptopurin (fase S) juga spesifik siklus sel, tetapi kunci memilih vinkristin sebagai contoh klasik.",
    "sources": [
     {
      "kind": "html",
@@ -20181,7 +20181,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jawaban lengkap: Cisplatin (bersifat nefrotoksik sehingga pemberiannya secara agresif intravena, sekarang digantikan carboplatin). Antikanker (Bab 18): nefrotoksik Ca testis = Cisplatin; fibrosis paru pada regimen ABVD = Bleomycin; Vincristine = hambat polimerisasi tubulin & specific cell cycle; vinca alkaloid = (1) Vincristine, (2) Vinorelbine, (3) Vinblastine; Methotrexate = hambat DHFR untuk koriokarsinoma/RA/psoriasis; Trastuzumab = down regulation HER2.",
+   "explanation": "**Kenapa benar:** Sisplatin membentuk ikatan silang DNA dan menumpuk di tubulus ginjal sehingga nefrotoksik, efek samping khas yang dicegah dengan hidrasi agresif.\n**Opsi lain:** bleomisin menyebabkan fibrosis paru, vinblastin dan etoposid menekan sumsum tulang, leuprolid adalah analog GnRH, dan sitarabin menekan sumsum tulang.",
    "sources": [
     {
      "kind": "html",
@@ -20232,7 +20232,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Antikanker (Bab 18): nefrotoksik Ca testis = Cisplatin; fibrosis paru pada regimen ABVD = Bleomycin; Vincristine = hambat polimerisasi tubulin & specific cell cycle; vinca alkaloid = (1) Vincristine, (2) Vinorelbine, (3) Vinblastine; Methotrexate = hambat DHFR untuk koriokarsinoma/RA/psoriasis; Trastuzumab = down regulation HER2.",
+   "explanation": "**Kenapa benar:** Sisplatin membentuk ikatan silang DNA dan menumpuk di tubulus ginjal sehingga nefrotoksik, efek samping khas yang dicegah dengan hidrasi agresif.\n**Opsi lain:** bleomisin menyebabkan fibrosis paru, vinblastin dan etoposid menekan sumsum tulang, leuprolid adalah analog GnRH, dan sitarabin menekan sumsum tulang.",
    "sources": [
     {
      "kind": "html",
@@ -20283,7 +20283,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Jawaban lengkap: Bleomycin (efek samping berupa fibrosis paru). Bleomycin (regimen ABVD) → efek samping khas fibrosis paru; Cisplatin → nefrotoksik; Vincristine → hambat tubulin; Methotrexate → hambat DHFR; Trastuzumab → down regulation HER2.",
+   "explanation": "**Kenapa benar:** Bleomisin dalam regimen ABVD menyebabkan pneumonitis dan fibrosis paru dengan batuk kering, sesak, demam, dan infiltrat paru.\n**Opsi lain:** doksorubisin menyebabkan kardiotoksisitas, vinblastin menyebabkan supresi sumsum tulang, dan dakarbazin menyebabkan mual dan supresi sumsum tulang.",
    "sources": [
     {
      "kind": "html",
@@ -20334,7 +20334,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kusta: ENL (bercak merah + nyeri sendi) = Dapsone; MB harian 1 bln = Clofazimine 50 mg + Dapsone 100 mg; PB = Rifampin 2 × 300 mg + Dapsone 100 mg.",
+   "explanation": "**Kenapa benar:** Kunci memilih dapsone sebagai obat yang paling mungkin menimbulkan keluhan eritema nodosum dengan demam dan nyeri sendi pada pasien lepra yang minum obat teratur.\n**Opsi lain:** klofazimin menimbulkan pigmentasi kulit (bukan eritema nodosum, seperti dinyatakan soal), etionamid dan rifampisin tidak khas, dan talidomid adalah obat untuk eritema nodosum leprosum.\n**Catatan:** eritema nodosum leprosum sebenarnya reaksi lepra tipe 2 yang diobati dengan talidomid atau steroid; kunci dapsone dipertahankan dari sumber, perlu diverifikasi.",
    "sources": [
     {
      "kind": "html",
@@ -20385,7 +20385,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Kusta: ENL (bercak merah + nyeri sendi) = Dapsone; MB harian 1 bln = Clofazimine 50 mg + Dapsone 100 mg; PB = Rifampin 2 × 300 mg + Dapsone 100 mg.",
+   "explanation": "**Kenapa benar:** Pada lepra multibasiler, blister bulanan dibawa pulang berisi klofazimin 50 mg dan dapsone 100 mg setiap hari selama sebulan.\n**Opsi lain:** dosis klofazimin 100 sampai 300 mg dan dapsone 50 atau 200 mg tidak sesuai dengan dosis harian standar.",
    "sources": [
     {
      "kind": "html",
@@ -20436,7 +20436,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kusta: ENL (bercak merah + nyeri sendi) = Dapsone; MB harian 1 bln = Clofazimine 50 mg + Dapsone 100 mg; PB = Rifampin 2 × 300 mg + Dapsone 100 mg.",
+   "explanation": "**Kenapa benar:** Pada lepra pausibasiler diberikan rifampisin 600 mg (2 x 300 mg) sekali sebulan di bawah pengawasan dan dapsone 100 mg setiap hari.\n**Opsi lain:** dosis rifampisin 450 mg, 400 mg, 200 mg atau 300 mg dan dapsone 50, 150, atau 200 mg tidak sesuai standar.",
    "sources": [
     {
      "kind": "html",
@@ -20487,7 +20487,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Obat inti (paling aktif): Isoniazid (INH / H) dan Rifampin (RIF / R) — harus selalu ada di setiap regimen TB sensitif. Kombinasi INH + RIF saja butuh 9 bulan.",
+   "explanation": "**Kenapa benar:** Isoniazid dan rifampisin adalah obat inti paling aktif dan bakterisid, harus ada di setiap regimen TB sensitif.\n**Opsi lain:** pirazinamid dan etambutol adalah obat pendamping yang memperpendek terapi atau mencegah resistensi, tetapi bukan syarat mutlak seperti isoniazid dan rifampisin.",
    "sources": [
     {
      "kind": "html",
@@ -20538,7 +20538,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "TB: obat inti wajib = (1) Isoniazid, (3) Rifampicin; IP 2 bln RHZE & CP 4 bln RH harian; kombipak 2 bln pertama = INH, RIF, PZA, Pyridoxine; PZA memperpendek durasi → stop PZA = lama pengobatan memanjang; LTBI = INH + RIF harian 3 bln; edukasi TIDAK benar = kontrol pertama 2 bln lagi; kesemutan = Isoniazid; gangguan penglihatan = Ethambutol; BUN naik = RHZ aman, hindari streptomisin & sesuaikan ethambutol; gangguan hepar = hindari pirazinamid.",
+   "explanation": "**Kenapa benar:** Isoniazid menyebabkan neuropati perifer (kesemutan) karena mengganggu metabolisme piridoksin, sehingga diberi piridoksin bersama.\n**Opsi lain:** streptomisin ototoksik dan nefrotoksik, rifampisin hepatotoksik dan mewarnai cairan tubuh, pirazinamid menyebabkan hiperurisemia, dan etambutol menyebabkan neuritis optik.",
    "sources": [
     {
      "kind": "html",
@@ -20589,7 +20589,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "TB: obat inti wajib = (1) Isoniazid, (3) Rifampicin; IP 2 bln RHZE & CP 4 bln RH harian; kombipak 2 bln pertama = INH, RIF, PZA, Pyridoxine; PZA memperpendek durasi → stop PZA = lama pengobatan memanjang; LTBI = INH + RIF harian 3 bln; edukasi TIDAK benar = kontrol pertama 2 bln lagi; kesemutan = Isoniazid; gangguan penglihatan = Ethambutol; BUN naik = RHZ aman, hindari streptomisin & sesuaikan ethambutol; gangguan hepar = hindari pirazinamid.",
+   "explanation": "**Kenapa benar:** Etambutol dapat menyebabkan neuritis optik sehingga gangguan penglihatan dan buta warna, sehingga perlu pemantauan.\n**Opsi lain:** pirazinamid menyebabkan hepatotoksik dan hiperurisemia, bukan gangguan keseimbangan; streptomisin menyebabkan ototoksik, bukan hepatotoksik; isoniazid menyebabkan neuropati, bukan nefrotoksik; rifampisin menyebabkan hepatotoksik, bukan gangguan pendengaran.",
    "sources": [
     {
      "kind": "html",
@@ -20640,7 +20640,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "TB: obat inti wajib = (1) Isoniazid, (3) Rifampicin; IP 2 bln RHZE & CP 4 bln RH harian; kombipak 2 bln pertama = INH, RIF, PZA, Pyridoxine; PZA memperpendek durasi → stop PZA = lama pengobatan memanjang; LTBI = INH + RIF harian 3 bln; edukasi TIDAK benar = kontrol pertama 2 bln lagi; kesemutan = Isoniazid; gangguan penglihatan = Ethambutol; BUN naik = RHZ aman, hindari streptomisin & sesuaikan ethambutol; gangguan hepar = hindari pirazinamid.",
+   "explanation": "**Kenapa benar:** Etambutol dapat menyebabkan neuritis optik sehingga gangguan penglihatan dan buta warna, sehingga perlu pemantauan.\n**Opsi lain:** pirazinamid menyebabkan hepatotoksik dan hiperurisemia, bukan gangguan keseimbangan; streptomisin menyebabkan ototoksik, bukan hepatotoksik; isoniazid menyebabkan neuropati, bukan nefrotoksik; rifampisin menyebabkan hepatotoksik, bukan gangguan pendengaran.",
    "sources": [
     {
      "kind": "html",
@@ -20691,7 +20691,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. TB pada kehamilan: regimen lini pertama (RHZE) tetap diberikan penuh tanpa pengurangan dosis (kecuali hindari streptomisin). Kontrol pasien TB harus dilakukan berkala sejak 2 minggu pertama (untuk pantau efek samping dan kepatuhan), bukan baru kontrol 2 bulan lagi!",
+   "explanation": "**Kenapa benar:** Kontrol pertama tidak boleh menunggu dua bulan karena pemantauan efek samping dan kepatuhan perlu dilakukan lebih awal (sekitar dua minggu) pada fase intensif.\n**Opsi lain:** minum obat sebelum tidur untuk menghindari mual, urin kemerahan akibat rifampisin, makanan bergizi, dan dosis penuh pada ibu hamil semuanya edukasi yang benar.",
    "sources": [
     {
      "kind": "html",
@@ -20742,7 +20742,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fase intensif (2 bulan / min. 8 minggu): RHZE (Rifampin + Isoniazid + Pyrazinamide + Ethambutol) setiap hari. Penambahan Pyrazinamide (PZA / Z) yang mensterilkan kuman intraseluler di lisosom asam memungkinkan durasi total dipersingkat dari 9 bulan menjadi 6 bulan! Jika PZA dihentikan karena hepatotoksisitas, lama pengobatan memanjang.",
+   "explanation": "**Kenapa benar:** Pirazinamid membunuh kuman intraseluler dalam lisosom asam dan memungkinkan terapi diperpendek menjadi enam bulan; bila dihentikan, kuman dorman tidak terbunuh sehingga lama pengobatan memanjang.\n**Opsi lain:** pengobatan tidak perlu diulang dari awal, tidak otomatis memerlukan etambutol tambahan, tentu berdampak, dan penghentian satu obat karena toksisitas bukan multidrug resisten.",
    "sources": [
     {
      "kind": "html",
@@ -20793,7 +20793,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Fase intensif (2 bulan / min. 8 minggu): RHZE (Rifampin + Isoniazid + Pyrazinamide + Ethambutol) setiap hari. Penambahan Pyrazinamide (PZA / Z) yang mensterilkan kuman intraseluler di lisosom asam memungkinkan durasi total dipersingkat dari 9 bulan menjadi 6 bulan! Jika PZA dihentikan karena hepatotoksisitas, lama pengobatan memanjang.",
+   "explanation": "**Kenapa benar:** Infeksi laten tuberkulosis dicegah dengan isoniazid dan rifampisin harian selama tiga bulan, yaitu regimen pendek yang efektif.\n**Opsi lain:** rifabutin sendiri atau isoniazid sendiri enam bulan adalah regimen alternatif yang lebih lama, dan rifampisin atau isoniazid tunggal tidak yang paling efektif pada soal ini.",
    "sources": [
     {
      "kind": "html",
@@ -20844,7 +20844,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fase intensif (2 bulan / min. 8 minggu): RHZE (Rifampin + Isoniazid + Pyrazinamide + Ethambutol) setiap hari. Penambahan Pyrazinamide (PZA / Z) yang mensterilkan kuman intraseluler di lisosom asam memungkinkan durasi total dipersingkat dari 9 bulan menjadi 6 bulan! Jika PZA dihentikan karena hepatotoksisitas, lama pengobatan memanjang.",
+   "explanation": "**Kenapa benar:** Infeksi laten tuberkulosis dicegah dengan isoniazid dan rifampisin harian selama tiga bulan, yaitu regimen pendek yang efektif.\n**Opsi lain:** rifabutin sendiri atau isoniazid sendiri enam bulan adalah regimen alternatif yang lebih lama, dan rifampisin atau isoniazid tunggal tidak yang paling efektif pada soal ini.",
    "sources": [
     {
      "kind": "html",
@@ -20895,7 +20895,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Fase intensif (2 bulan / min. 8 minggu): RHZE (Rifampin + Isoniazid + Pyrazinamide + Ethambutol) setiap hari. Penambahan Pyrazinamide (PZA / Z) yang mensterilkan kuman intraseluler di lisosom asam memungkinkan durasi total dipersingkat dari 9 bulan menjadi 6 bulan! Jika PZA dihentikan karena hepatotoksisitas, lama pengobatan memanjang.",
+   "explanation": "**Kenapa benar:** Pirazinamid bekerja pada kuman dorman dalam lisosom asam selama fase intensif sehingga memperpendek durasi total terapi.\n**Opsi lain:** isoniazid dan rifampisin memiliki efek samping hepatotoksik, bukan minimal; pirazinamid justru menembus sawar darah otak dengan baik; etambutol tidak diperlukan sepanjang terapi; piridoksin mencegah neuropati isoniazid, bukan hepatotoksisitas.\n**Catatan:** redaksi kunci menyebut tiga bulan padahal fase intensif standar dua bulan; kunci tetap tentang peran pirazinamid.",
    "sources": [
     {
      "kind": "html",
