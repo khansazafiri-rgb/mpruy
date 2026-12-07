@@ -20946,7 +20946,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fase intensif (2 bulan / min. 8 minggu): RHZE (Rifampin + Isoniazid + Pyrazinamide + Ethambutol) setiap hari. Penambahan Pyrazinamide (PZA / Z) yang mensterilkan kuman intraseluler di lisosom asam memungkinkan durasi total dipersingkat dari 9 bulan menjadi 6 bulan! Jika PZA dihentikan karena hepatotoksisitas, lama pengobatan memanjang.",
+   "explanation": "**Kenapa benar:** Kombipak fase intensif untuk TB kasus baru berisi isoniazid, rifampisin, pirazinamid, dan piridoksin (untuk mencegah neuropati isoniazid), yaitu obat inti ditambah penunjang.\n**Opsi lain:** streptomisin dan rifabutin bukan bagian paket standar kasus baru, dan etambutol pada soal ini tidak dimasukkan dalam kombipak.",
    "sources": [
     {
      "kind": "html",
@@ -20997,7 +20997,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fase intensif (2 bulan / min. 8 minggu): RHZE (Rifampin + Isoniazid + Pyrazinamide + Ethambutol) setiap hari. Penambahan Pyrazinamide (PZA / Z) yang mensterilkan kuman intraseluler di lisosom asam memungkinkan durasi total dipersingkat dari 9 bulan menjadi 6 bulan! Jika PZA dihentikan karena hepatotoksisitas, lama pengobatan memanjang.",
+   "explanation": "**Kenapa benar:** Fase intensif TB berlangsung dua bulan dengan RHZE dan fase lanjutan empat bulan dengan RH, keduanya diberikan setiap hari.\n**Opsi lain:** pernyataan bahwa fase lanjutan diberikan dua hari sekali saat sputum negatif salah karena pemberian harian tetap dipertahankan.",
    "sources": [
     {
      "kind": "html",
@@ -21048,7 +21048,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fase intensif (2 bulan / min. 8 minggu): RHZE (Rifampin + Isoniazid + Pyrazinamide + Ethambutol) setiap hari. Penambahan Pyrazinamide (PZA / Z) yang mensterilkan kuman intraseluler di lisosom asam memungkinkan durasi total dipersingkat dari 9 bulan menjadi 6 bulan! Jika PZA dihentikan karena hepatotoksisitas, lama pengobatan memanjang.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Pada anak kecil etambutol tidak diberikan karena sulit memantau neuritis optik (gangguan penglihatan sulit dinilai), sehingga regimen anak memakai isoniazid, rifampisin, dan pirazinamid.\n**Opsi lain:** streptomisin dihindari karena ototoksik dan suntikan nyeri, dan rifampisin tidak bebas efek samping (hepatotoksik); isoniazid bukan sekadar profilaksis meningitis.\n**Catatan:** pilihan terpotong (titik-titik); kunci yang mungkin pernyataan etambutol tidak diberikan pada anak.",
    "sources": [
     {
      "kind": "html",
@@ -21078,7 +21078,7 @@
    "stem": "Kasus TBC. Ada riwayat BUN naik. Terapinya apa?",
    "options": [],
    "answer": null,
-   "explanation": "Pada gangguan ginjal, sejumlah obat antituberkulosis atau metabolitnya dapat terakumulasi sehingga pemilihan obat dan interval pemberian perlu disesuaikan. Streptomisin mempunyai risiko nefrotoksisitas, sedangkan etambutol dan pirazinamid juga memerlukan perhatian pada penurunan fungsi ginjal yang berat. Pilihan regimen tidak cukup ditentukan oleh BUN yang meningkat tanpa penilaian fungsi ginjal lebih lengkap.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Pada TB dengan gangguan ginjal (BUN naik) dihindari obat nefrotoksik seperti streptomisin dan etambutol dosis penuh; regimen isoniazid, rifampisin, dan pirazinamid relatif aman karena dieliminasi terutama di hati.\n**Opsi lain:** tidak ada pilihan karena soal tidak memiliki opsi.\n**Catatan:** soal tanpa pilihan; jawaban yang mungkin RHZ tanpa streptomisin, perlu diverifikasi dengan sumber.",
    "sources": [
     {
      "kind": "html",
@@ -21108,7 +21108,7 @@
    "stem": "Kasus TBC. Ada riwayat gangguan hepar. Terapinya apa?",
    "options": [],
    "answer": null,
-   "explanation": "Obat antituberkulosis berbeda dalam risiko hepatotoksisitas; pirazinamid, isoniazid, dan rifampisin perlu diperhatikan pada gangguan hati. Regimen pengganti tidak dapat dipilih hanya dari kata “gangguan hepar” karena derajat kerusakan, sensitivitas kuman, dan obat yang masih dapat ditoleransi harus diketahui. Contoh regimen dalam catatan sumber bukan pilihan otomatis untuk semua pasien.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Pada TB dengan gangguan hati dihindari obat paling hepatotoksik, terutama pirazinamid; regimen disesuaikan dengan memakai obat yang kurang hepatotoksik (misalnya etambutol, fluorokuinolon, dan streptomisin) dan memantau enzim hati.\n**Opsi lain:** tidak ada pilihan karena soal tidak memiliki opsi.\n**Catatan:** soal tanpa pilihan; jawaban yang mungkin hindari pirazinamid, perlu diverifikasi dengan sumber.",
    "sources": [
     {
      "kind": "html",
@@ -21138,7 +21138,7 @@
    "stem": "Obat chemoprophylaxis ibu hamil?",
    "options": [],
    "answer": null,
-   "explanation": "Profilaksis malaria berbeda dari pengobatan infeksi aktif dan dipilih berdasarkan daerah perjalanan serta sensitivitas parasit. Pada kehamilan, klorokuin dapat digunakan di daerah sensitif dan meflokuin dapat menjadi pilihan pada daerah tertentu yang resisten klorokuin. Doksisiklin dan primakuin tidak menjadi pilihan profilaksis rutin pada ibu hamil.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Kemoprofilaksis malaria pada ibu hamil memakai klorokuin di daerah sensitif atau meflokuin di daerah resisten karena aman, sedangkan doksisiklin dan primakuin dihindari pada kehamilan.\n**Opsi lain:** tidak ada pilihan karena soal tidak memiliki opsi.\n**Catatan:** soal tanpa pilihan; jawaban yang mungkin klorokuin atau meflokuin, perlu diverifikasi dengan sumber.",
    "sources": [
     {
      "kind": "html",
@@ -21189,7 +21189,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "NRTI (Nucleoside/Nucleotide RT Inhibitor) — Tenofovir (TDF/TAF), Lamivudine (3TC), Emtricitabine, Zidovudine (AZT), Stavudine, Didanosine — Menghambat reverse transcriptase (DNA polimerase bergantung RNA) dengan chain termination — TDF: pantau ginjal & tulang. Zidovudine (AZT): dipakai pada profilaksis penularan ibu hamil ke bayi dan backbone alternatif; ES khas = supresi sumsum tulang (anemia, trombositopenia, neutropenia).",
+   "explanation": "**Kenapa benar:** Zidovudin adalah NRTI yang menembus plasenta dan menurunkan penularan HIV dari ibu ke bayi, sehingga dipakai sebagai profilaksis bayi.\n**Opsi lain:** efavirenz dan nevirapin adalah NNRTI, indinavir adalah penghambat protease, dan delavirdin adalah NNRTI, bukan golongan NRTI seperti yang ditanyakan.",
    "sources": [
     {
      "kind": "html",
@@ -21240,7 +21240,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "PI (Protease Inhibitor) — Darunavir (DRV/r) (pilihan WHO 2026), Lopinavir/ritonavir, Ritonavir, Indinavir — Menghambat protease HIV → mencegah pematangan partikel virus infeksius — Biasanya di-boost dengan ritonavir (inhibitor kuat CYP3A4); ES: gangguan GI, banyak interaksi obat.",
+   "explanation": "**Kenapa benar:** Ritonavir adalah penghambat protease HIV yang mencegah pemotongan poliprotein virus sehingga partikel virus yang dilepaskan tidak infeksius.\n**Opsi lain:** penghambatan fusi adalah enfuvirtid, integrasi adalah raltegravir, dan penghambatan polimerase RNA-dependen adalah kerja NRTI dan NNRTI seperti zidovudin dan didanosin.",
    "sources": [
     {
      "kind": "html",
@@ -21291,7 +21291,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "NNRTI (Non-Nucleoside RT Inhibitor) — Efavirenz (EFV), Nevirapine, Delavirdine — Menghambat reverse transcriptase secara non-kompetitif — Efavirenz: pilihan NNRTI pada pasien HIV koinfeksi TB (lebih aman dengan rifampisin dibanding nevirapin/PI). ES: gangguan tidur/neuropsikiatri.",
+   "explanation": "**Kenapa benar:** Efavirenz adalah NNRTI pilihan pada koinfeksi HIV dan TB karena kadarnya relatif tidak dipengaruhi rifampisin, berbeda dengan nevirapin.\n**Opsi lain:** stavudin, lamivudin, dan zidovudin adalah NRTI, dan nevirapin kadarnya turun oleh rifampisin serta lebih hepatotoksik.",
    "sources": [
     {
      "kind": "html",
@@ -21342,7 +21342,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "NNRTI (Non-Nucleoside RT Inhibitor) — Efavirenz (EFV), Nevirapine, Delavirdine — Menghambat reverse transcriptase secara non-kompetitif — Efavirenz: pilihan NNRTI pada pasien HIV koinfeksi TB (lebih aman dengan rifampisin dibanding nevirapin/PI). ES: gangguan tidur/neuropsikiatri.",
+   "explanation": "**Kenapa benar:** Efavirenz adalah NNRTI pilihan pada koinfeksi HIV dan TB karena kadarnya relatif tidak dipengaruhi rifampisin, berbeda dengan nevirapin.\n**Opsi lain:** stavudin, lamivudin, dan zidovudin adalah NRTI, dan nevirapin kadarnya turun oleh rifampisin serta lebih hepatotoksik.",
    "sources": [
     {
      "kind": "html",
@@ -21393,7 +21393,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "NRTI (Nucleoside/Nucleotide RT Inhibitor) — Tenofovir (TDF/TAF), Lamivudine (3TC), Emtricitabine, Zidovudine (AZT), Stavudine, Didanosine — Menghambat reverse transcriptase (DNA polimerase bergantung RNA) dengan chain termination — TDF: pantau ginjal & tulang. Zidovudine (AZT): dipakai pada profilaksis penularan ibu hamil ke bayi dan backbone alternatif; ES khas = supresi sumsum tulang (anemia, trombositopenia, neutropenia).",
+   "explanation": "**Kenapa benar:** Zidovudin menekan sumsum tulang sehingga menimbulkan anemia, trombositopenia, dan neutropenia.\n**Opsi lain:** insomnia bukan efek samping khas zidovudin, sehingga jawaban yang memasukkannya salah.",
    "sources": [
     {
      "kind": "html",
@@ -21444,7 +21444,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "NRTI (Nucleoside/Nucleotide RT Inhibitor) — Tenofovir (TDF/TAF), Lamivudine (3TC), Emtricitabine, Zidovudine (AZT), Stavudine, Didanosine — Menghambat reverse transcriptase (DNA polimerase bergantung RNA) dengan chain termination — TDF: pantau ginjal & tulang. Zidovudine (AZT): dipakai pada profilaksis penularan ibu hamil ke bayi dan backbone alternatif; ES khas = supresi sumsum tulang (anemia, trombositopenia, neutropenia).",
+   "explanation": "**Kenapa benar:** Zidovudin menekan sumsum tulang sehingga menimbulkan anemia, trombositopenia, dan neutropenia.\n**Opsi lain:** insomnia bukan efek samping khas zidovudin, sehingga jawaban yang memasukkannya salah.",
    "sources": [
     {
      "kind": "html",
@@ -21479,7 +21479,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "NRTI (Nucleoside/Nucleotide RT Inhibitor) — Tenofovir (TDF/TAF), Lamivudine (3TC), Emtricitabine, Zidovudine (AZT), Stavudine, Didanosine — Menghambat reverse transcriptase (DNA polimerase bergantung RNA) dengan chain termination — TDF: pantau ginjal & tulang. Zidovudine (AZT): dipakai pada profilaksis penularan ibu hamil ke bayi dan backbone alternatif; ES khas = supresi sumsum tulang (anemia, trombositopenia, neutropenia).",
+   "explanation": "**Kenapa benar:** Zidovudin diubah menjadi bentuk trifosfat yang menghambat DNA polimerase (reverse transkriptase) virus sehingga rantai DNA berhenti memanjang.\n**Opsi lain:** tidak ada pilihan lain pada soal ini.",
    "sources": [
     {
      "kind": "html",
@@ -21530,7 +21530,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Gansiklovir merupakan analog nukleosida yang setelah aktivasi menghambat DNA polymerase virus dan digunakan untuk infeksi CMV pada indikasi tertentu. Fosforilasi awalnya pada CMV melibatkan protein kinase virus UL97. Supresi sumsum tulang, terutama neutropenia, merupakan efek samping penting yang membedakannya dari beberapa antivirus lain dalam soal.",
+   "explanation": "**Kenapa benar:** Gansiklovir adalah prodrug nukleosida yang difosforilasi pertama kali oleh protein kinase virus (UL97), diserap buruk dari usus sehingga diberikan intravena, dan menyebabkan neutropenia.\n**Opsi lain:** sidofovir tidak memerlukan kinase virus, famsiklovir dan valasiklovir adalah prodrug dengan penyerapan baik untuk herpes simpleks dan zoster, dan asiklovir tidak aktif terhadap CMV.",
    "sources": [
     {
      "kind": "html",
@@ -21581,7 +21581,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Asiklovir (Acyclovir) — Menghambat DNA polimerase virus; butuh aktivasi timidin kinase HSV/VZV — Oral, IV, topikal; eliminasi ginjal — HSV (herpes oral/genital), VZV (cacar air/varisela & herpes zoster). ES: mual, kristaluria/cedera ginjal (terutama IV). Tidak bekerja untuk HIV (HIV tidak punya timidin kinase).",
+   "explanation": "**Kenapa benar:** Asiklovir diaktifkan oleh timidin kinase virus varisela-zoster lalu menghambat DNA polimerase virus, sehingga efektif untuk herpes zoster.\n**Opsi lain:** ritonavir dan indinavir adalah obat HIV, entekavir adalah obat hepatitis B, dan oseltamivir adalah obat influenza.",
    "sources": [
     {
      "kind": "html",
@@ -21632,7 +21632,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Asiklovir (Acyclovir) — Menghambat DNA polimerase virus; butuh aktivasi timidin kinase HSV/VZV — Oral, IV, topikal; eliminasi ginjal — HSV (herpes oral/genital), VZV (cacar air/varisela & herpes zoster). ES: mual, kristaluria/cedera ginjal (terutama IV). Tidak bekerja untuk HIV (HIV tidak punya timidin kinase).",
+   "explanation": "**Kenapa benar:** Asiklovir menghambat DNA polimerase virus herpes simpleks setelah diaktifkan timidin kinase virus sehingga sintesis DNA virus berhenti.\n**Opsi lain:** amantadin bekerja pada influenza A (M2), ribavirin menghambat sintesis mRNA virus RNA, zidovudin adalah obat HIV, dan indinavir adalah penghambat protease HIV.",
    "sources": [
     {
      "kind": "html",
@@ -21683,7 +21683,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "HSV resisten asiklovir: karena mutasi timidin kinase virus membuat asiklovir (dan valasiklovir/gansiklovir) gagal diaktifkan, pilih obat yang tidak membutuhkan aktivasi timidin kinase virus, yaitu Cidofovir dan Foscarnet!",
+   "explanation": "**Kenapa benar:** Resistensi asiklovir terjadi karena mutasi timidin kinase virus, sehingga dipilih obat yang tidak memerlukan aktivasi oleh enzim itu: sidofovir dan foskarnet.\n**Opsi lain:** valasiklovir dan gansiklovir bergantung pada kinase virus sehingga ikut gagal pada virus resisten.",
    "sources": [
     {
      "kind": "html",
@@ -21734,7 +21734,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Zanamivir menghambat neuraminidase sehingga pelepasan virus influenza dari sel terinfeksi berkurang. Sediaan yang dimaksud soal diberikan melalui inhalasi. Namun obat inhalasi ini dapat menimbulkan bronkospasme, sehingga adanya PPOK atau asma dalam cerita pasien merupakan konteks penting dan dapat membuat pemilihan obat tersebut kurang sesuai secara klinis.",
+   "explanation": "**Kenapa benar:** Zanamivir diberikan secara inhalasi karena bioavailabilitas oralnya rendah dan obat bekerja langsung di saluran napas; pada pasien PPOK perlu waspada bronkospasme.\n**Opsi lain:** rute oral, intravena, intramuskular, dan subkutan tidak sesuai dengan sediaan zanamivir yang dimaksud.",
    "sources": [
     {
      "kind": "html",
@@ -21785,7 +21785,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Oseltamivir — Menghambat neuraminidase influenza A & B → mencegah pelepasan virion baru — Oral (prodrug → oseltamivir karboksilat); ekskresi ginjal — Influenza A & B (paling efektif bila diberikan dini); TIDAK untuk SARS-CoV-2 (tidak punya neuraminidase). ES: mual, muntah.",
+   "explanation": "**Kenapa benar:** Oseltamivir menghambat neuraminidase sehingga virus influenza A dan B tidak dapat dilepas dari sel dan efektif untuk influenza.\n**Opsi lain:** ia tidak menghambat protease, dan tidak efektif terhadap SARS-CoV-2.",
    "sources": [
     {
      "kind": "html",
@@ -21836,7 +21836,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Oseltamivir — Menghambat neuraminidase influenza A & B → mencegah pelepasan virion baru — Oral (prodrug → oseltamivir karboksilat); ekskresi ginjal — Influenza A & B (paling efektif bila diberikan dini); TIDAK untuk SARS-CoV-2 (tidak punya neuraminidase). ES: mual, muntah.",
+   "explanation": "**Kenapa benar:** Amantadin menghambat protein M2 sehingga virus influenza A tidak melepas selubung (uncoating), dan efektif hanya untuk influenza A.\n**Opsi lain:** penghambatan neuraminidase adalah oseltamivir dan zanamivir, dan amantadin tidak aktif pada influenza B.",
    "sources": [
     {
      "kind": "html",
@@ -21887,7 +21887,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "PEG-Interferon alfa-2a (SC 1×/minggu, 48 minggu): merangsang respons imun antivirus inang (menghambat transkripsi, translasi, sintesis protein, dan pematangan virus baru — ). ES: gejala mirip flu, sitopenia, gangguan mood/tiroid; hindari pada sirosis dekompensata.",
+   "explanation": "**Kenapa benar:** Interferon menimbulkan keadaan antivirus di sel inang: transkripsi, translasi, sintesis protein, dan pematangan virus baru semuanya terhambat.\n**Opsi lain:** jawaban yang melewatkan salah satu proses tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -21938,7 +21938,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Prinsip interferon untuk hepatitis: Pegylated interferon-α diberikan 1×/minggu (6-12 bulan) dan ditunda bila pasien sedang menyusui (pernyataan 1 & 3 terbalik: ribavirin untuk HCV bukan HBV; lamivudine untuk HBV bukan HCV).",
+   "explanation": "**Kenapa benar:** Interferon pegilasi diberikan sekali seminggu selama waktu terapi, dan pemberian ditunda bila pasien sedang menyusui.\n**Opsi lain:** ribavirin dipasangkan dengan interferon untuk hepatitis C, bukan B, dan lamivudin adalah obat hepatitis B dan HIV, bukan pendamping interferon pada hepatitis C.",
    "sources": [
     {
      "kind": "html",
@@ -21989,7 +21989,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Azol: Fluconazole = waktu paruh lama; Itraconazole vs Ketoconazole = tidak tembus BBB, t½ lebih panjang & tidak ganggu hormonal, terapi esophageal candidiasis oral; ketokonazol 14 hari untuk VVC = Tidak tepat lama pengobatan.",
+   "explanation": "**Kenapa benar:** Itrakonazol adalah azol oral yang efektif untuk kandidiasis esofagus karena diserap baik dan mencapai mukosa.\n**Opsi lain:** kaspofungin hanya intravena, nistatin tidak diserap untuk infeksi dalam, butenafin adalah antijamur topikal, dan griseofulvin untuk dermatofit.",
    "sources": [
     {
      "kind": "html",
@@ -22040,7 +22040,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Terbinafine (alilamin): menghambat skualen epoksidase (ergosterol turun + penumpukan skualen toksik). Sangat lipofilik, menumpuk di kulit, rambut, dan kuku → pilihan utama onikomikosis dermatofit (tinea unguium) per oral dan tinea kapitis Trichophyton. ES: GI, gangguan pengecapan, hepatotoksik, inhibitor CYP2D6.",
+   "explanation": "**Kenapa benar:** Terbinafin adalah alilamin lipofilik yang menghambat skualen epoksidase dan menumpuk di kuku, kulit, dan rambut, sehingga pilihan utama onikomikosis dermatofit.\n**Opsi lain:** tolnaftat, mikonazol, dan nistatin topikal tidak menembus kuku; flusitosin, amfoterisin B, dan kaspofungin untuk jamur sistemik; ketokonazol terlalu hepatotoksik untuk kuku.",
    "sources": [
     {
      "kind": "html",
@@ -22091,7 +22091,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Terbinafine (alilamin): menghambat skualen epoksidase (ergosterol turun + penumpukan skualen toksik). Sangat lipofilik, menumpuk di kulit, rambut, dan kuku → pilihan utama onikomikosis dermatofit (tinea unguium) per oral dan tinea kapitis Trichophyton. ES: GI, gangguan pengecapan, hepatotoksik, inhibitor CYP2D6.",
+   "explanation": "**Kenapa benar:** Terbinafin adalah alilamin lipofilik yang menghambat skualen epoksidase dan menumpuk di kuku, kulit, dan rambut, sehingga pilihan utama onikomikosis dermatofit.\n**Opsi lain:** tolnaftat, mikonazol, dan nistatin topikal tidak menembus kuku; flusitosin, amfoterisin B, dan kaspofungin untuk jamur sistemik; ketokonazol terlalu hepatotoksik untuk kuku.",
    "sources": [
     {
      "kind": "html",
@@ -22142,7 +22142,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Gray patch pada rambut mengarah pada tinea kapitis, yaitu infeksi dermatofita pada batang rambut dan kulit kepala. Infeksi yang melibatkan rambut memerlukan obat sistemik karena terapi topikal saja tidak mencapai lokasi secara memadai. Griseofulvin oral merupakan salah satu obat yang dapat digunakan, dengan pilihan akhir dipengaruhi spesies serta keadaan pasien.",
+   "explanation": "**Kenapa benar:** Gray patch adalah tinea kapitis (dermatofit pada batang rambut) yang memerlukan antijamur oral karena obat topikal tidak mencapai folikel, dan griseofulvin adalah pilihan klasiknya.\n**Opsi lain:** ketokonazol oral lebih hepatotoksik, terbinafin oral alternatif tetapi kurang untuk Microsporum, dan selenium sulfida serta ketokonazol topikal hanya mengurangi sebaran spora.",
    "sources": [
     {
      "kind": "html",
@@ -22193,7 +22193,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Nystatin (poliena topikal/lokal): efektif untuk Candida saja (TIDAK untuk dermatofit). Tersedia krim, suspensi oral, dan sediaan vagina → pilihan aman kandidiasis vulvovaginal pada ibu hamil karena tidak diserap sistemik!",
+   "explanation": "**Kenapa benar:** Nistatin adalah poliena topikal yang tidak diserap sistemik sehingga aman untuk kandidiasis vulvovaginal pada ibu hamil.\n**Opsi lain:** flukonazol dan itrakonazol sistemik dihindari pada kehamilan, terbinafin untuk dermatofit, dan kaspofungin untuk kandidiasis invasif.",
    "sources": [
     {
      "kind": "html",
@@ -22244,7 +22244,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Poliena: Amfoterisin B — Mengikat ergosterol → membentuk pori membran & kebocoran K⁺ (fungisidal spektrum luas) — Tidak diserap oral → IV; penetrasi CSF rendah; t½ ~15 hari. Sediaan liposomal (AmBisome) menurunkan nefrotoksisitas & reaksi infus — Mikosis invasif berat (Candida, Cryptococcus + flusitosin, Aspergillus). ES: demam/menggigil saat infus, nefrotoksisitas, hipokalemia, hipomagnesemia, anemia.",
+   "explanation": "**Kenapa benar:** Amfoterisin B berikatan dengan ergosterol membran jamur sehingga membentuk pori dan komponen intrasel bocor, bersifat fungisidal dan diberikan intravena untuk kandidiasis sistemik.\n**Opsi lain:** terbinafin dan griseofulvin untuk dermatofit, nistatin dan klotrimazol topikal atau tidak diserap, sehingga tidak memenuhi deskripsi intravena.",
    "sources": [
     {
      "kind": "html",
@@ -22295,7 +22295,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Amfoterisin B mengikat ergosterol dan meningkatkan permeabilitas membran jamur. Flusitosin masuk ke sel jamur lalu diubah menjadi metabolit yang mengganggu sintesis asam nukleat; gangguan membran dapat membantu efek kombinasi pada indikasi tertentu. Karena itu mekanisme keduanya saling melengkapi, sementara penggunaan kombinasi tetap ditentukan oleh jenis infeksi.",
+   "explanation": "**Kenapa benar:** Flusitosin bekerja sinergis dengan amfoterisin B karena pori yang dibuat amfoterisin memudahkan masuknya flusitosin, yang kemudian mengganggu sintesis asam nukleat.\n**Opsi lain:** terbinafin, ketokonazol, dan griseofulvin tidak sinergis dengan amfoterisin B, dan amfoterisin B sendiri adalah obat yang diberikan.",
    "sources": [
     {
      "kind": "html",
@@ -22346,7 +22346,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Amfoterisin B dapat merusak fungsi ginjal dan meningkatkan kehilangan kalium serta magnesium melalui tubulus. Setelah beberapa hari terapi, hipokalemia dan hipomagnesemia merupakan efek yang perlu dikenali. Mekanisme ini berbeda dari reaksi demam atau menggigil saat infus, yang dapat muncul lebih segera setelah pemberian.",
+   "explanation": "**Kenapa benar:** Amfoterisin B merusak tubulus ginjal sehingga kalium dan magnesium banyak hilang lewat urin, menimbulkan hipokalemia dan hipomagnesemia setelah beberapa hari.\n**Opsi lain:** demam, menggigil, hipotensi, dan mual adalah reaksi infus yang terjadi pada awal pemberian, bukan setelah beberapa hari.",
    "sources": [
     {
      "kind": "html",
@@ -22397,7 +22397,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Ekinokandin: Caspofungin, Micafungin, Anidulafungin, Rezafungin — Hambat β-(1,3)-D-glukan sintase → rusak dinding sel jamur — IV saja, penetrasi CSF buruk — Kandidemia/kandidiasis invasif, aspergilosis bronkopulmonal/salvage (micafungin). ES: reaksi infus, naik enzim hati.",
+   "explanation": "**Kenapa benar:** Mikafungin adalah ekinokandin yang menghambat beta-glukan sintase dinding sel jamur sehingga aktif terhadap Aspergillus.\n**Opsi lain:** flukonazol tidak aktif terhadap Aspergillus, griseofulvin dan butenafin untuk dermatofit, dan nistatin tidak diserap untuk infeksi paru.",
    "sources": [
     {
      "kind": "html",
@@ -22448,7 +22448,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Triazol: Voriconazole & Posaconazole — Hambat CYP51 — Voriconazole: penetrasi CSF baik, PK nonlinier; Posaconazole: profilaksis/mukormikosis — Voriconazole = pilihan utama aspergilosis invasif (ES khas: gangguan penglihatan, fotosensitivitas, QT).",
+   "explanation": "**Kenapa benar:** Vorikonazol adalah triazol yang menjadi pilihan utama aspergilosis invasif karena aktif terhadap Aspergillus dan penetrasi baik.\n**Opsi lain:** ketokonazol dan flukonazol tidak aktif terhadap Aspergillus; itrakonazol dan posakonazol aktif tetapi bukan pilihan utama dalam kunci.",
    "sources": [
     {
      "kind": "html",
@@ -22499,7 +22499,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Azol: Fluconazole = waktu paruh lama; Itraconazole vs Ketoconazole = tidak tembus BBB, t½ lebih panjang & tidak ganggu hormonal, terapi esophageal candidiasis oral; ketokonazol 14 hari untuk VVC = Tidak tepat lama pengobatan.",
+   "explanation": "**Kenapa benar:** Itrakonazol tidak menembus sawar darah otak dengan baik, sedangkan ketokonazol juga kurang; pernyataan ini yang disebut benar dalam kunci.\n**Opsi lain:** bioavailabilitas itrakonazol bergantung asam lambung sehingga tidak lebih baik, ketokonazol lebih hepatotoksik, itrakonazol lebih efektif untuk aspergilosis, dan waktu paruh itrakonazol lebih panjang.",
    "sources": [
     {
      "kind": "html",
@@ -22550,7 +22550,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Azol: Fluconazole = waktu paruh lama; Itraconazole vs Ketoconazole = tidak tembus BBB, t½ lebih panjang & tidak ganggu hormonal, terapi esophageal candidiasis oral; ketokonazol 14 hari untuk VVC = Tidak tepat lama pengobatan.",
+   "explanation": "**Kenapa benar:** Itrakonazol memiliki waktu paruh lebih panjang dan tidak menghambat sintesis steroid sehingga tidak mengganggu hormon pada pemakaian lama, tidak seperti ketokonazol.\n**Opsi lain:** itrakonazol tidak menembus sawar darah otak dan absorpsinya bergantung asam lambung, sehingga pernyataan 1 dan 3 salah.",
    "sources": [
     {
      "kind": "html",
@@ -22601,7 +22601,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Azol: Fluconazole = waktu paruh lama; Itraconazole vs Ketoconazole = tidak tembus BBB, t½ lebih panjang & tidak ganggu hormonal, terapi esophageal candidiasis oral; ketokonazol 14 hari untuk VVC = Tidak tepat lama pengobatan.",
+   "explanation": "**Kenapa benar:** Kandidiasis vulvovaginal diobati singkat (dosis tunggal flukonazol atau topikal beberapa hari), sehingga ketokonazol 14 hari terlalu lama dan hepatotoksik.\n**Opsi lain:** kekuatan 200 mg dua kali sehari, interval, indikasi, dan waktu pemberian tidak menjadi masalah utama dibanding lamanya pengobatan.",
    "sources": [
     {
      "kind": "html",
@@ -22652,7 +22652,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "GERD (rasa panas terbakar di ulu hati menjalar ke dada/leher, mulut asam, mual/muntah, batuk kronis karena refluks asam): terapi meliputi PPI (paling efektif), Antasida, serta Prokinetik / Antiemetik bila ada mual-muntah. Batuk pada GERD disebabkan refluks asam sehingga bukan diterapi ekspektoran atau antitusif!",
+   "explanation": "**Kenapa benar:** Omeprazol adalah penghambat pompa proton yang menghambat H+/K+-ATPase sel parietal sehingga sekresi asam turun, efektif untuk nyeri ulu hati.\n**Opsi lain:** simetikon adalah antiflatulen, ranitidin dan simetidin menghambat reseptor H2, dan pirenzepin adalah antimuskarinik M1.",
    "sources": [
     {
      "kind": "html",
@@ -22703,7 +22703,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Omeprazol termasuk proton pump inhibitor yang menghambat pompa H⁺/K⁺-ATPase pada sel parietal lambung setelah diaktifkan dalam lingkungan asam. Karena pompa ini merupakan tahap akhir sekresi asam, penghambatannya menurunkan produksi asam secara kuat. Mekanisme tersebut berbeda dari antasida yang menetralkan asam yang sudah berada di lumen.",
+   "explanation": "**Kenapa benar:** Omeprazol adalah penghambat pompa proton yang menghambat H+/K+-ATPase sel parietal sehingga sekresi asam turun, efektif untuk nyeri ulu hati.\n**Opsi lain:** simetikon adalah antiflatulen, ranitidin dan simetidin menghambat reseptor H2, dan pirenzepin adalah antimuskarinik M1.",
    "sources": [
     {
      "kind": "html",
