@@ -3635,7 +3635,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Interaksi farmakodinamik terjadi ketika dua obat (atau obat dan makanan) bekerja pada reseptor atau jalur fisiologis yang sama/berlawanan tanpa mengubah kadar darah satu sama lain. MAOI (Phenelzine, Tranylcypromine) + Tiramin (anggur merah, keju tua) → krisis hipertensi (cheese reaction).",
+   "explanation": "**Kenapa benar:** Fenelzin adalah penghambat MAO yang mencegah pemecahan tiramin di usus dan hati; tiramin dari makanan fermentasi menembus ke sirkulasi dan melepaskan norepinefrin secara masif sehingga terjadi krisis hipertensi (cheese reaction).\n**Opsi lain:** sertralin dan fluoksetin (SSRI) serta doksepin dan amitriptilin (trisiklik) tidak menghambat MAO sehingga tidak menimbulkan reaksi tiramin.",
    "sources": [
     {
      "kind": "html",
@@ -3686,7 +3686,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Interaksi farmakodinamik terjadi ketika dua obat (atau obat dan makanan) bekerja pada reseptor atau jalur fisiologis yang sama/berlawanan tanpa mengubah kadar darah satu sama lain. MAOI (Phenelzine, Tranylcypromine) + Tiramin (anggur merah, keju tua) → krisis hipertensi (cheese reaction).",
+   "explanation": "**Kenapa benar:** Fenelzin adalah penghambat MAO yang mencegah pemecahan tiramin di usus dan hati; tiramin dari makanan fermentasi menembus ke sirkulasi dan melepaskan norepinefrin secara masif sehingga terjadi krisis hipertensi (cheese reaction).\n**Opsi lain:** sertralin dan fluoksetin (SSRI) serta doksepin dan amitriptilin (trisiklik) tidak menghambat MAO sehingga tidak menimbulkan reaksi tiramin.",
    "sources": [
     {
      "kind": "html",
@@ -3737,7 +3737,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Interaksi farmakodinamik terjadi ketika dua obat (atau obat dan makanan) bekerja pada reseptor atau jalur fisiologis yang sama/berlawanan tanpa mengubah kadar darah satu sama lain. Karena phenelzine menghambat MAO-A yang seharusnya memecah tiramin dari anggur merah di saluran cerna, sehingga tiramin masuk ke sirkulasi sistemik dan melepaskan norepinefrin secara masif dari ujung saraf simpatis.",
+   "explanation": "**Kenapa benar:** Fenelzin adalah penghambat MAO yang mencegah pemecahan tiramin di usus dan hati; tiramin dari makanan fermentasi menembus ke sirkulasi dan melepaskan norepinefrin secara masif sehingga terjadi krisis hipertensi (cheese reaction).\n**Opsi lain:** sertralin dan fluoksetin (SSRI) serta doksepin dan amitriptilin (trisiklik) tidak menghambat MAO sehingga tidak menimbulkan reaksi tiramin.",
    "sources": [
     {
      "kind": "html",
@@ -3788,7 +3788,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Metronidazole + Alkohol — Metronidazole menghambat enzim aldehid dehidrogenase (ALDH) — Reaksi mirip disulfiram (disulfiram-like reaction): mual, muntah, kram perut, nyeri kepala.",
+   "explanation": "**Kenapa benar:** Metronidazol menghambat aldehida dehidrogenase sehingga asetaldehida dari alkohol menumpuk dan menimbulkan reaksi mirip disulfiram: mual, muntah, kram perut, dan nyeri kepala.\n**Opsi lain:** eritromisin, warfarin, simetidin, dan rifampisin berinteraksi lewat CYP atau ikatan protein dan tidak menimbulkan kumpulan gejala ini.",
    "sources": [
     {
      "kind": "html",
@@ -3839,7 +3839,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Erythromycin + Theophylline — Erythromycin adalah inhibitor CYP450 — Memicu intoksikasi akut Theophylline.",
+   "explanation": "**Kenapa benar:** Eritromisin menghambat CYP yang memetabolisme teofilin sehingga kadarnya naik dan terjadi intoksikasi akut.\n**Opsi lain:** toksisitas disebabkan obat induknya, bukan metabolit; teofilin menimbulkan takikardia dan hipotensi, bukan hipertensi dengan bradikardia; hemodialisis atau hemoperfusi dapat dilakukan; dan arang aktif dosis berulang membantu eliminasi.",
    "sources": [
     {
      "kind": "html",
@@ -3890,7 +3890,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Ergotamin memiliki absorpsi oral yang terbatas. Dalam kombinasi yang dibahas soal, kafein dapat meningkatkan absorpsi ergotamin sehingga jumlah obat yang tersedia untuk bekerja bertambah. Ini merupakan contoh interaksi pada tahap farmakokinetik; efek tersebut perlu dibedakan dari perubahan metabolisme atau penghambatan reseptor secara langsung.",
+   "explanation": "**Kenapa benar:** Ergotamin diserap buruk dari saluran cerna; kafein menaikkan absorpsinya sehingga efek antimigrennya lebih cepat dan kuat, sehingga kombinasi ini lazim dipakai.\n**Opsi lain:** kafein tidak mempercepat eliminasi, tidak menambah kerja ergotamin lewat reseptor, tidak mengatasi muntah, dan tidak mencegah serangan berikutnya.",
    "sources": [
     {
      "kind": "html",
@@ -3941,7 +3941,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Metronidazole + Alkohol — Metronidazole menghambat enzim aldehid dehidrogenase (ALDH) — Reaksi mirip disulfiram (disulfiram-like reaction): mual, muntah, kram perut, nyeri kepala.",
+   "explanation": "**Kenapa benar:** Metronidazol menghambat aldehida dehidrogenase sehingga asetaldehida dari alkohol menumpuk dan menimbulkan reaksi mirip disulfiram: mual, muntah, kram perut, dan nyeri kepala.\n**Opsi lain:** eritromisin, warfarin, simetidin, dan rifampisin berinteraksi lewat CYP atau ikatan protein dan tidak menimbulkan kumpulan gejala ini.",
    "sources": [
     {
      "kind": "html",
@@ -3992,7 +3992,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kalsium dapat berikatan dengan levofloksasin atau tetrasiklin di saluran cerna dan membentuk kompleks yang sulit diserap. Akibatnya, jumlah antibiotik yang mencapai sirkulasi berkurang meskipun dosis yang diminum tetap. Interaksi ini merupakan interaksi farmakokinetik pada tahap absorpsi, berbeda dari interaksi yang langsung mengubah kerja reseptor.",
+   "explanation": "**Kenapa benar:** Kalsium membentuk kompleks kelat dengan levofloksasin di saluran cerna sehingga antibiotik sulit diserap; ini interaksi farmakokinetik pada tahap absorpsi dengan levofloksasin sebagai obat yang terganggu.\n**Opsi lain:** arah sebaliknya pada opsi levofloksasin mengganggu kalsium; parasetamol tidak berikatan dengan kalsium atau levofloksasin.",
    "sources": [
     {
      "kind": "html",
@@ -4043,7 +4043,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Ergotamin memiliki absorpsi oral yang terbatas. Dalam kombinasi yang dibahas soal, kafein dapat meningkatkan absorpsi ergotamin sehingga jumlah obat yang tersedia untuk bekerja bertambah. Ini merupakan contoh interaksi pada tahap farmakokinetik; efek tersebut perlu dibedakan dari perubahan metabolisme atau penghambatan reseptor secara langsung.",
+   "explanation": "**Kenapa benar:** Ergotamin diserap buruk dari saluran cerna; kafein menaikkan absorpsinya sehingga efek antimigrennya lebih cepat dan kuat, sehingga kombinasi ini lazim dipakai.\n**Opsi lain:** kafein tidak mempercepat eliminasi, tidak menambah kerja ergotamin lewat reseptor, tidak mengatasi muntah, dan tidak mencegah serangan berikutnya.",
    "sources": [
     {
      "kind": "html",
@@ -4094,7 +4094,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sebagian besar interaksi obat berbahaya secara klinis terjadi pada tahap metabolisme — terutama melalui inhibisi atau induksi sitokrom P450 (CYP), enzim xantin oksidase, dan aldehid dehidrogenase (ALDH). Metronidazole + Alkohol — Metronidazole menghambat enzim aldehid dehidrogenase (ALDH) — Reaksi mirip disulfiram (disulfiram-like reaction): mual, muntah, kram perut, nyeri kepala.",
+   "explanation": "**Kenapa benar:** Metronidazol menghambat aldehida dehidrogenase sehingga asetaldehida dari alkohol menumpuk dan menimbulkan reaksi mirip disulfiram: mual, muntah, kram perut, dan nyeri kepala.\n**Opsi lain:** eritromisin, warfarin, simetidin, dan rifampisin berinteraksi lewat CYP atau ikatan protein dan tidak menimbulkan kumpulan gejala ini.",
    "sources": [
     {
      "kind": "html",
@@ -4145,7 +4145,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kalsium dapat berikatan dengan levofloksasin atau tetrasiklin di saluran cerna dan membentuk kompleks yang sulit diserap. Akibatnya, jumlah antibiotik yang mencapai sirkulasi berkurang meskipun dosis yang diminum tetap. Interaksi ini merupakan interaksi farmakokinetik pada tahap absorpsi, berbeda dari interaksi yang langsung mengubah kerja reseptor.",
+   "explanation": "**Kenapa benar:** Kalsium membentuk kompleks kelat dengan levofloksasin di saluran cerna sehingga antibiotik sulit diserap; ini interaksi farmakokinetik pada tahap absorpsi dengan levofloksasin sebagai obat yang terganggu.\n**Opsi lain:** arah sebaliknya pada opsi levofloksasin mengganggu kalsium; parasetamol tidak berikatan dengan kalsium atau levofloksasin.",
    "sources": [
     {
      "kind": "html",
@@ -4196,7 +4196,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Prazosin memblok reseptor alfa-1 sehingga otot polos pembuluh dan bagian tertentu saluran kemih lebih relaks. Mekanisme ini menjelaskan penggunaannya pada hipertensi atau gejala BPH dan kaitannya dengan hipotensi ortostatik. Gagal ginjal akut bukan indikasi yang diperoleh dari mekanisme tersebut, sehingga menjadi pengecualian yang dimaksud soal.",
+   "explanation": "**Kenapa benar:** Prazosin memblok reseptor alfa-1 sehingga otot polos pembuluh darah dan leher kandung kemih relaks, bermanfaat pada hipertensi, penyakit Raynaud, gagal jantung, dan BPH; gagal ginjal akut bukan indikasi karena tidak diperbaiki oleh mekanisme itu.\n**Opsi lain:** hipertensi, Raynaud, gagal jantung, dan BPH semuanya indikasi prazosin sehingga bukan pengecualian.",
    "sources": [
     {
      "kind": "html",
@@ -4247,7 +4247,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Atropin: bersifat Non Selektif; benar tentang atropin = (1) midriasis, (3) keracunan organofosfat; bukan efek keracunan = Diare; sindrom toksik = (1) Hipertermi, (3) Takikardi; paling bahaya pada anak = Hipertermia; KI pada BPH karena menyebabkan retensi urin.",
+   "explanation": "**Kenapa benar:** Atropin memblok reseptor muskarinik sehingga motilitas usus turun dan timbul konstipasi, bukan diare; diare justru efek kolinergik berlebih.\n**Opsi lain:** insomnia, halusinasi, dan takikardia adalah gejala toksisitas antimuskarinik pada susunan saraf pusat dan jantung.\n**Catatan:** anemia juga bukan efek atropin; kunci memilih diare karena lebih jelas kebalikan dari efek antimuskarinik.",
    "sources": [
     {
      "kind": "html",
@@ -4298,7 +4298,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Atropin: bersifat Non Selektif; benar tentang atropin = (1) midriasis, (3) keracunan organofosfat; bukan efek keracunan = Diare; sindrom toksik = (1) Hipertermi, (3) Takikardi; paling bahaya pada anak = Hipertermia; KI pada BPH karena menyebabkan retensi urin.",
+   "explanation": "**Kenapa benar:** Sindrom toksik atropin ditandai hipertermia (keringat berkurang) dan takikardia karena blokade vagal; pupil melebar, bukan menyempit.\n**Opsi lain:** miosis salah karena atropin menyebabkan midriasis, dan penurunan bising usus memang terjadi pada antikolinergik tetapi tidak dimasukkan dalam kunci.\n**Catatan:** pernyataan penurunan bising usus secara klinis juga benar pada intoksikasi antikolinergik; kunci tetap hanya hipertermi dan takikardi.",
    "sources": [
     {
      "kind": "html",
@@ -4349,7 +4349,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Antikolinergik (antimuskarinik) memblokir reseptor muskarinik secara kompetitif sehingga mematikan rem parasimpatis. Atropin bersifat non-selektif terhadap semua subtipe reseptor muskarinik di berbagai organ, dengan blokade muskarinik jauh lebih besar daripada nikotinik. Homatropin & Skopolamin: bukan efek homatropin = Penglihatan jarak dekat semakin jelas; bukan efek skopolamin = Insomnia; antispasmodik untuk diare/hipermotilitas = Scopolamine.",
+   "explanation": "**Kenapa benar:** Skopolamin mudah menembus otak dan menimbulkan sedasi, amnesia, euforia, kegelisahan, dan halusinasi pada dosis tinggi; yang khas adalah mengantuk, bukan insomnia.\n**Opsi lain:** euforia, kegelisahan, halusinasi, dan amnesia adalah efek susunan saraf pusat skopolamin.",
    "sources": [
     {
      "kind": "html",
@@ -4400,7 +4400,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Antikolinergik (antimuskarinik) memblokir reseptor muskarinik secara kompetitif sehingga mematikan rem parasimpatis. Atropin bersifat non-selektif terhadap semua subtipe reseptor muskarinik di berbagai organ, dengan blokade muskarinik jauh lebih besar daripada nikotinik. Homatropin & Skopolamin: bukan efek homatropin = Penglihatan jarak dekat semakin jelas; bukan efek skopolamin = Insomnia; antispasmodik untuk diare/hipermotilitas = Scopolamine.",
+   "explanation": "**Kenapa benar:** Homatropin memblok reseptor muskarinik di mata sehingga pupil melebar (midriasis) dan otot siliaris lumpuh (sikloplegia), sehingga penglihatan dekat menjadi kabur, bukan semakin jelas.\n**Opsi lain:** midriasis, konstipasi, takikardia, dan mulut kering adalah efek antimuskarinik yang sah.",
    "sources": [
     {
      "kind": "html",
@@ -4451,7 +4451,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Postganglion simpatis melepaskan norepinefrin (NE) pada reseptor α/β — dengan tiga pengecualian: (1) kelenjar keringat regulasi suhu melepaskan ACh, (2) pembuluh darah ginjal memakai dopamin, dan (3) medula adrenal disarafi langsung neuron preganglion (ACh → reseptor nikotinik → melepas epinefrin ke darah).",
+   "explanation": "**Kenapa benar:** Sistem simpatis memiliki reseptor alfa dan beta, dan asetilkolin adalah neurotransmiter serabut praganglion simpatis dan parasimpatis.\n**Opsi lain:** neurotransmiter utama sistem simpatis pascaganglion memang norepinefrin tetapi asetilkolin juga dipakai di praganglion sehingga pernyataan neurotransmiter utama kurang tepat; reseptor muskarinik adalah reseptor kolinergik, bukan adrenergik.",
    "sources": [
     {
      "kind": "html",
@@ -4502,7 +4502,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem Saraf Otonom (SSO) mengatur kerja otomatis organ dalam (jantung, pembuluh darah, bronkus, saluran cerna, mata, kandung kemih) melalui dua cabang yang umumnya berlawanan. Parasimpatis (\"Rest and digest\"): berasal dari kraniosakral, serabut preganglion panjang, berkaitan dengan proses pencernaan, memperlambat jantung, mengecilkan pupil (miosis), dan merangsang sekresi kelenjar.",
+   "explanation": "**Kenapa benar:** Parasimpatis adalah sistem istirahat dan pencernaan ('rest and digest') yang meningkatkan sekresi dan motilitas saluran cerna.\n**Opsi lain:** inervasi medula adrenal, respons stres, dan asal torakolumbal adalah ciri simpatis; serabut praganglion parasimpatis panjang, bukan pendek.",
    "sources": [
     {
      "kind": "html",
@@ -4553,7 +4553,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pelepas (Releaser) — Amfetamin: masuk ujung saraf lalu memicu pelepasan norepinefrin (dan dopamin) dari neuron adrenergik sentral. Efeknya: kewaspadaan tinggi, euforia, menekan rasa lelah & lapar (sering disalahgunakan untuk tetap terjaga/kerja lama,; indikasi medis: ADHD & narkolepsi). Dosis tinggi → agitasi, psikosis, aritmia, kejang.",
+   "explanation": "**Kenapa benar:** Amfetamin masuk ke ujung saraf dan melepaskan norepinefrin dan dopamin dari neuron adrenergik di otak, menimbulkan kewaspadaan dan euforia.\n**Opsi lain:** pelepasan epinefrin adrenal, stimulasi beta korteks frontal, pelepasan histamin sel mast, dan penghambatan MAO bukan mekanisme utama amfetamin.",
    "sources": [
     {
      "kind": "html",
@@ -4604,7 +4604,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Simpatomimetik kerja tidak langsung tidak langsung mengikat reseptor α/β, melainkan memperbanyak norepinefrin (dan dopamin) di celah sinaps melalui dua cara berbeda. Penghambat Ambilan Kembali (Reuptake Inhibitor) — Kokain: menghambat Norepinephrine Transporter (NET) (dan DAT/SERT) sehingga NE menumpuk di celah sinaps. Kokain juga bersifat anestetik lokal dan memicu vasospasme/aritmia jantung.",
+   "explanation": "**Kenapa benar:** Kokain menghambat norepinephrine transporter (NET) sehingga reuptake norepinefrin ke ujung saraf berhenti dan norepinefrin menumpuk di celah sinaps.\n**Opsi lain:** tirosin hidroksilase adalah target metirosin, plasma esterase memetabolisme kokain, COMT dan MAO memetabolisme katekolamin dan bukan target kokain.",
    "sources": [
     {
      "kind": "html",
@@ -4655,7 +4655,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Parathion dan organofosfat menghambat asetilkolinesterase; pralidoksim meregenerasi enzim sebelum ikatan menua sehingga efek toksik awal dapat berkurang.\n**Opsi lain:** parathion diaktifkan menjadi paraoxon, bukan diinaktivasi; ia lebih toksik daripada malation; kurang persisten dibanding DDT; dan diserap baik lewat kulit dan paru.",
    "sources": [
     {
      "kind": "html",
@@ -4706,7 +4706,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Parathion dan organofosfat menghambat asetilkolinesterase; pralidoksim meregenerasi enzim sebelum ikatan menua sehingga efek toksik awal dapat berkurang.\n**Opsi lain:** parathion diaktifkan menjadi paraoxon, bukan diinaktivasi; ia lebih toksik daripada malation; kurang persisten dibanding DDT; dan diserap baik lewat kulit dan paru.",
    "sources": [
     {
      "kind": "html",
@@ -4757,7 +4757,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Fisostigmin (Physostigmine) — Tidak langsung reversibel (amina tersier, tembus BBB) — Antidotum keracunan antikolinergik sentral (atropin, trihexyphenidyl); bekerja juga di neuromuscular end plate (pembeda dengan betanekol) — Tembus otak; hati-hati kejang.",
+   "explanation": "**Kenapa benar:** Pralidoksim mengaktifkan kembali asetilkolinesterase yang terfosforilasi oleh organofosfat, sehingga ia bertindak sebagai regenerator enzim.\n**Opsi lain:** atropin memblok reseptor muskarinik tanpa memperbaiki enzim; epinefrin dan fisostigmin tidak mengaktifkan enzim; N-asetilsistein adalah antidotum parasetamol.",
    "sources": [
     {
      "kind": "html",
@@ -4808,7 +4808,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Insektisida organofosfat menghambat asetilkolinesterase sehingga asetilkolin menumpuk di sinaps dan memicu hipersalivasi dan sesak napas lewat reseptor muskarinik dan nikotinik.\n**Opsi lain:** adrenalin, dopamin, dan norepinefrin adalah mediator simpatis, sedangkan atropin adalah antidotum yang justru memblok asetilkolin.",
    "sources": [
     {
      "kind": "html",
@@ -4859,7 +4859,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Organofosfat menumpukkan asetilkolin di taut neuromuskular sehingga reseptor nikotinik terstimulasi berlebihan, menimbulkan fasikulasi lalu paralisis otot, termasuk otot napas.\n**Opsi lain:** diare, muntah, lakrimasi, dan spasme usus adalah efek muskarinik, bukan nikotinik.",
    "sources": [
     {
      "kind": "html",
@@ -4910,7 +4910,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Gejala bradikardia, lakrimasi, dan sekresi menunjukkan hiperaktivasi muskarinik akibat organofosfat; atropin memblok reseptor muskarinik dan pralidoksim meregenerasi asetilkolinesterase.\n**Opsi lain:** norepinefrin, fentolamin, propranolol, dan epinefrin tidak menetralkan asetilkolin berlebih atau memperbaiki enzim.",
    "sources": [
     {
      "kind": "html",
@@ -4961,7 +4961,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Gejala bradikardia, lakrimasi, dan sekresi menunjukkan hiperaktivasi muskarinik akibat organofosfat; atropin memblok reseptor muskarinik dan pralidoksim meregenerasi asetilkolinesterase.\n**Opsi lain:** skopolamin dan diazepam hanya menangani sebagian gejala; kombinasi tanpa pralidoksim tidak memulihkan enzim.",
    "sources": [
     {
      "kind": "html",
@@ -5012,7 +5012,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Karbamat menghambat asetilkolinesterase secara reversibel dan sendirinya terlepas, sehingga cukup atropin untuk memblok efek muskarinik; pralidoksim tidak diperlukan.\n**Opsi lain:** pralidoksim bermanfaat pada organofosfat yang mengikat permanen, skopolamin dan diazepam bukan antidotum utama, dan karbon aktif hanya untuk dekontaminasi lambung.",
    "sources": [
     {
      "kind": "html",
@@ -5063,7 +5063,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Kesulitan bernapas pada keracunan organofosfat berasal dari bronkokonstriksi dan sekresi bronkus berlebih (efek muskarinik) serta kelumpuhan otot pernapasan (efek nikotinik).\n**Opsi lain:** depresi pusat napas bukan mekanisme utama dan asidosis metabolik adalah akibat, bukan penyebab, sehingga jawaban yang memasukkannya salah.",
    "sources": [
     {
      "kind": "html",
@@ -5114,7 +5114,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Keracunan parathion diobati dengan atropin untuk memblok efek muskarinik dan pralidoksim untuk meregenerasi asetilkolinesterase sebelum ikatan menua.\n**Opsi lain:** pencegahan edema paru, oksigen hiperbarik, antikejang, dan hemodialisis bersifat penunjang atau tidak efektif sebagai terapi spesifik.",
    "sources": [
     {
      "kind": "html",
@@ -5165,7 +5165,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "α1-bloker selektif — Prazosin, doksazosin, terazosin (hipertensi + BPH); tamsulosin, silodosin (selektif prostat α1A) — Hipertensi + BPH, penyakit Raynaud, gagal jantung (bukan gagal ginjal akut!) — First-dose hipotensi ortostatik (dosis pertama kecil diminum sebelum tidur!), pusing; refleks takikardia jauh lebih ringan dari non-selektif.",
+   "explanation": "**Kenapa benar:** Prazosin memblok reseptor alfa-1 sehingga menurunkan tekanan darah dan melemaskan otot polos prostat dan leher kandung kemih, cocok untuk hipertensi dengan BPH.\n**Opsi lain:** albuterol adalah agonis beta-2 untuk asma, sedangkan atenolol, metoprolol, dan timolol adalah beta-blocker yang tidak melemaskan otot polos prostat.",
    "sources": [
     {
      "kind": "html",
@@ -5216,7 +5216,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "α1-bloker selektif — Prazosin, doksazosin, terazosin (hipertensi + BPH); tamsulosin, silodosin (selektif prostat α1A) — Hipertensi + BPH, penyakit Raynaud, gagal jantung (bukan gagal ginjal akut!) — First-dose hipotensi ortostatik (dosis pertama kecil diminum sebelum tidur!), pusing; refleks takikardia jauh lebih ringan dari non-selektif.",
+   "explanation": "**Kenapa benar:** Prazosin memblok reseptor alfa-1 sehingga menurunkan tekanan darah dan melemaskan otot polos prostat dan leher kandung kemih, cocok untuk hipertensi dengan BPH.\n**Opsi lain:** albuterol adalah agonis beta-2 untuk asma, sedangkan atenolol, metoprolol, dan timolol adalah beta-blocker yang tidak melemaskan otot polos prostat.",
    "sources": [
     {
      "kind": "html",
@@ -5267,7 +5267,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Atropin: bersifat Non Selektif; benar tentang atropin = (1) midriasis, (3) keracunan organofosfat; bukan efek keracunan = Diare; sindrom toksik = (1) Hipertermi, (3) Takikardi; paling bahaya pada anak = Hipertermia; KI pada BPH karena menyebabkan retensi urin.",
+   "explanation": "**Kenapa benar:** Atropin memblok reseptor muskarinik di kandung kemih sehingga detrusor lemah dan sfingter tetap tertutup, sehingga memicu retensi urin yang memperburuk BPH.\n**Opsi lain:** atropin tidak menyebabkan hiperplasia, midriasis dan mulut kering memang efeknya tetapi bukan alasan utama menghindarinya pada BPH, dan ia menurunkan, bukan menaikkan, sekresi asam lambung.",
    "sources": [
     {
      "kind": "html",
@@ -5318,7 +5318,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Atropin: bersifat Non Selektif; benar tentang atropin = (1) midriasis, (3) keracunan organofosfat; bukan efek keracunan = Diare; sindrom toksik = (1) Hipertermi, (3) Takikardi; paling bahaya pada anak = Hipertermia; KI pada BPH karena menyebabkan retensi urin.",
+   "explanation": "**Kenapa benar:** Atropin memblok reseptor muskarinik di kandung kemih sehingga detrusor lemah dan sfingter tetap tertutup, sehingga memicu retensi urin yang memperburuk BPH.\n**Opsi lain:** atropin tidak menyebabkan hiperplasia, midriasis dan mulut kering memang efeknya tetapi bukan alasan utama menghindarinya pada BPH, dan ia menurunkan, bukan menaikkan, sekresi asam lambung.",
    "sources": [
     {
      "kind": "html",
@@ -5369,7 +5369,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Parasimpatomimetik (kolinomimetik) meniru kerja asetilkolin lewat dua jalan: (1) kerja langsung (mengikat langsung reseptor muskarinik/nikotinik: betanekol, karbakol, metakolin, pilokarpin) dan (2) kerja tidak langsung (menghambat enzim asetilkolinesterase / AChE agar ACh menumpuk: reversibel = edrofonium, neostigmin/prostigmin, fisostigmin, rivastigmin; ireversibel = organofosfat seperti paration & malation). Retensi urin pascaoperasi: Bethanechol & Carbachol; ES bethanechol = Miosis, diare, bradikardia; kontraindikasi parasimpatomimetik KECUALI = Retensi urin.",
+   "explanation": "**Kenapa benar:** Parasimpatomimetik dikontraindikasikan pada asma, ulkus peptikum, hipertiroid, obstruksi mekanik, dan penyakit kardiovaskular; retensi urin non-obstruktif atau atoni kandung kemih justru indikasinya, sehingga bukan kontraindikasi.\n**Opsi lain:** ulkus peptikus adalah kontraindikasi nyata, sedangkan midriasis, mulut kering, dan premedikasi adalah efek atau penggunaan antimuskarinik, bukan kontraindikasi.\n**Catatan:** redaksi opsi kurang tegas karena beberapa opsi lain bukan kontraindikasi; kunci memilih retensi urin sebagai indikasi.",
    "sources": [
     {
      "kind": "html",
@@ -5420,7 +5420,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Parasimpatomimetik (kolinomimetik) meniru kerja asetilkolin lewat dua jalan: (1) kerja langsung (mengikat langsung reseptor muskarinik/nikotinik: betanekol, karbakol, metakolin, pilokarpin) dan (2) kerja tidak langsung (menghambat enzim asetilkolinesterase / AChE agar ACh menumpuk: reversibel = edrofonium, neostigmin/prostigmin, fisostigmin, rivastigmin; ireversibel = organofosfat seperti paration & malation). Retensi urin pascaoperasi: Bethanechol & Carbachol; ES bethanechol = Miosis, diare, bradikardia; kontraindikasi parasimpatomimetik KECUALI = Retensi urin.",
+   "explanation": "**Kenapa benar:** Parasimpatomimetik dikontraindikasikan pada asma, ulkus peptikum, hipertiroid, obstruksi mekanik, dan penyakit kardiovaskular; retensi urin non-obstruktif atau atoni kandung kemih justru indikasinya, sehingga bukan kontraindikasi.\n**Opsi lain:** ulkus peptikus adalah kontraindikasi nyata, sedangkan midriasis, mulut kering, dan premedikasi adalah efek atau penggunaan antimuskarinik, bukan kontraindikasi.\n**Catatan:** redaksi opsi kurang tegas karena beberapa opsi lain bukan kontraindikasi; kunci memilih retensi urin sebagai indikasi.",
    "sources": [
     {
      "kind": "html",
@@ -5471,7 +5471,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hyoscine (Hyoscine-N-butylbromide / butilskopolamin): spasmolitik yang merupakan antagonis reseptor kolinergik M3 di saluran cerna → menurunkan tonus otot polos dinding usus dan meredakan nyeri kolik perut. Karena berbentuk amina kuartener (butilskopolamin), tidak menembus sawar darah otak (BBB) sehingga efek samping SSP minimal!",
+   "explanation": "**Kenapa benar:** Hioscin (butilskopolamin) memblok reseptor muskarinik M3 di saluran cerna sehingga menurunkan tonus otot polos usus dan meredakan kolik.\n**Opsi lain:** karbakol, pilokarpin, dan metakolin adalah agonis muskarinik yang justru meningkatkan tonus; pirenzepin menghambat sekresi asam lambung, bukan spasmolitik.",
    "sources": [
     {
      "kind": "html",
@@ -5522,7 +5522,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hyoscine (Hyoscine-N-butylbromide / butilskopolamin): spasmolitik yang merupakan antagonis reseptor kolinergik M3 di saluran cerna → menurunkan tonus otot polos dinding usus dan meredakan nyeri kolik perut. Karena berbentuk amina kuartener (butilskopolamin), tidak menembus sawar darah otak (BBB) sehingga efek samping SSP minimal!",
+   "explanation": "**Kenapa benar:** Hioscin butilbromida adalah spasmolitik antagonis M3 yang menurunkan tonus otot polos usus. Sebagai amina kuartener ia tidak menembus sawar darah otak, sehingga pernyataan menembus BBB salah.\n**Opsi lain:** jawaban yang memasukkan menembus BBB salah, dan yang tidak memuat ketiga pernyataan benar tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -5573,7 +5573,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
+   "explanation": "**Kenapa benar:** Betanekol adalah agonis muskarinik langsung sehingga menimbulkan efek parasimpatis berlebih: miosis, diare, dan bradikardia, ditambah salivasi dan berkeringat.\n**Opsi lain:** mulut kering, takikardia, midriasis, dan sembelit adalah efek antimuskarinik, bukan efek betanekol; fasikulasi adalah efek nikotinik yang tidak ditimbulkan betanekol.",
    "sources": [
     {
      "kind": "html",
@@ -5624,7 +5624,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
+   "explanation": "**Kenapa benar:** Betanekol adalah agonis muskarinik langsung sehingga menimbulkan efek parasimpatis berlebih: miosis, diare, dan bradikardia, ditambah salivasi dan berkeringat.\n**Opsi lain:** mulut kering, takikardia, midriasis, dan sembelit adalah efek antimuskarinik, bukan efek betanekol; fasikulasi adalah efek nikotinik yang tidak ditimbulkan betanekol.",
    "sources": [
     {
      "kind": "html",
@@ -5675,7 +5675,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jawaban lengkap: Neuromuscular end plate (peristaltik usus ↑). Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
+   "explanation": "**Kenapa benar:** Fisostigmin menghambat asetilkolinesterase sehingga asetilkolin menumpuk di taut neuromuskular dan juga di tempat lain, sedangkan betanekol adalah agonis muskarinik selektif yang hampir tidak memengaruhi reseptor nikotinik, sehingga perbedaannya di neuromuscular end plate.\n**Opsi lain:** sekresi lambung, saliva, keringat, dan tonus ureter dipengaruhi kedua obat lewat reseptor muskarinik sehingga tidak membedakan.",
    "sources": [
     {
      "kind": "html",
@@ -5726,7 +5726,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
+   "explanation": "**Kenapa benar:** Fisostigmin menghambat asetilkolinesterase sehingga asetilkolin menumpuk di taut neuromuskular dan juga di tempat lain, sedangkan betanekol adalah agonis muskarinik selektif yang hampir tidak memengaruhi reseptor nikotinik, sehingga perbedaannya di neuromuscular end plate.\n**Opsi lain:** sekresi lambung, saliva, keringat, dan tonus ureter dipengaruhi kedua obat lewat reseptor muskarinik sehingga tidak membedakan.",
    "sources": [
     {
      "kind": "html",
@@ -5777,7 +5777,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kontraindikasi parasimpatomimetik: asma bronkial (bronkokonstriksi), ulkus peptikum (asam lambung naik), hipertiroid, obstruksi mekanik GI/saluran kemih, dan penyakit kardiovaskular. (Ingat: retensi urin non-obstruktif / atoni kandung kemih adalah INDIKASI, bukan kontraindikasi —!).",
+   "explanation": "**Kenapa benar:** Retensi urin pascaoperasi diatasi dengan kolinomimetik yang menaikkan tonus detrusor, yaitu karbakol dan betanekol.\n**Opsi lain:** heksametonium dan trimetafan adalah penghambat ganglion yang melemaskan kandung kemih dan justru memperburuk retensi.",
    "sources": [
     {
      "kind": "html",
@@ -5828,7 +5828,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kontraindikasi parasimpatomimetik: asma bronkial (bronkokonstriksi), ulkus peptikum (asam lambung naik), hipertiroid, obstruksi mekanik GI/saluran kemih, dan penyakit kardiovaskular. (Ingat: retensi urin non-obstruktif / atoni kandung kemih adalah INDIKASI, bukan kontraindikasi —!).",
+   "explanation": "**Kenapa benar:** Betanekol adalah agonis muskarinik yang resisten terhadap kolinesterase dan menaikkan tonus kandung kemih sehingga dipakai untuk atoni atau retensi urin pascaoperasi.\n**Opsi lain:** asetilkolin cepat dipecah sehingga tidak dipakai klinis, histamin tidak merangsang detrusor, suksinilkolin adalah pelumpuh otot, dan atropin memperburuk retensi.",
    "sources": [
     {
      "kind": "html",
@@ -5879,7 +5879,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
+   "explanation": "**Kenapa benar:** Betanekol adalah agonis muskarinik yang menaikkan tonus detrusor dan melonggarkan sfingter sehingga memperbaiki retensi urin pascaoperasi.\n**Opsi lain:** adrenalin, homatropin, dan atropin melemahkan detrusor; fisostigmin bekerja luas dan menimbulkan efek nikotinik sehingga tidak dipilih.",
    "sources": [
     {
      "kind": "html",
@@ -5930,7 +5930,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
+   "explanation": "**Kenapa benar:** Betanekol adalah agonis muskarinik yang menaikkan tonus detrusor dan melonggarkan sfingter sehingga memperbaiki retensi urin setelah anestesi umum.\n**Opsi lain:** adrenalin, homatropin, dan atropin melemahkan detrusor; fisostigmin bekerja luas dan menimbulkan efek nikotinik sehingga tidak dipilih.",
    "sources": [
     {
      "kind": "html",
@@ -7409,7 +7409,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hyoscine (Hyoscine-N-butylbromide / butilskopolamin): spasmolitik yang merupakan antagonis reseptor kolinergik M3 di saluran cerna → menurunkan tonus otot polos dinding usus dan meredakan nyeri kolik perut. Karena berbentuk amina kuartener (butilskopolamin), tidak menembus sawar darah otak (BBB) sehingga efek samping SSP minimal!",
+   "explanation": "**Kenapa benar:** Hioscin butilbromida adalah spasmolitik antagonis M3 yang menurunkan tonus otot polos usus. Sebagai amina kuartener ia tidak menembus sawar darah otak, sehingga pernyataan menembus BBB salah.\n**Opsi lain:** jawaban yang memasukkan menembus BBB salah, dan yang tidak memuat ketiga pernyataan benar tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -10300,7 +10300,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
+   "explanation": "**Kenapa benar:** Fisostigmin menghambat asetilkolinesterase sehingga asetilkolin menumpuk di taut neuromuskular dan juga di tempat lain, sedangkan betanekol adalah agonis muskarinik selektif yang hampir tidak memengaruhi reseptor nikotinik, sehingga perbedaannya di neuromuscular end plate.\n**Opsi lain:** sekresi lambung, saliva, keringat, dan tonus ureter dipengaruhi kedua obat lewat reseptor muskarinik sehingga tidak membedakan.",
    "sources": [
     {
      "kind": "html",
@@ -11014,7 +11014,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Gejala bradikardia, lakrimasi, dan sekresi menunjukkan hiperaktivasi muskarinik akibat organofosfat; atropin memblok reseptor muskarinik dan pralidoksim meregenerasi asetilkolinesterase.\n**Opsi lain:** skopolamin dan diazepam hanya menangani sebagian gejala; kombinasi tanpa pralidoksim tidak memulihkan enzim.",
    "sources": [
     {
      "kind": "html",
@@ -11218,7 +11218,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Gejala bradikardia, lakrimasi, dan sekresi menunjukkan hiperaktivasi muskarinik akibat organofosfat; atropin memblok reseptor muskarinik dan pralidoksim meregenerasi asetilkolinesterase.\n**Opsi lain:** norepinefrin, fentolamin, propranolol, dan epinefrin tidak menetralkan asetilkolin berlebih atau memperbaiki enzim.",
    "sources": [
     {
      "kind": "html",
@@ -11524,7 +11524,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem Saraf Otonom (SSO) mengatur kerja otomatis organ dalam (jantung, pembuluh darah, bronkus, saluran cerna, mata, kandung kemih) melalui dua cabang yang umumnya berlawanan. Parasimpatis (\"Rest and digest\"): berasal dari kraniosakral, serabut preganglion panjang, berkaitan dengan proses pencernaan, memperlambat jantung, mengecilkan pupil (miosis), dan merangsang sekresi kelenjar.",
+   "explanation": "**Kenapa benar:** Parasimpatis adalah sistem istirahat dan pencernaan ('rest and digest') yang meningkatkan sekresi dan motilitas saluran cerna.\n**Opsi lain:** inervasi medula adrenal, respons stres, dan asal torakolumbal adalah ciri simpatis; serabut praganglion parasimpatis panjang, bukan pendek.",
    "sources": [
     {
      "kind": "html",
