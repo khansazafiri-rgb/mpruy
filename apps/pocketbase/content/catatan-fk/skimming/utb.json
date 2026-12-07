@@ -5981,7 +5981,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neostigmin (Prostigmin) — Tidak langsung reversibel (amina kuartener, tidak tembus BBB) — Terapi Myasthenia gravis (meningkatkan kontraksi otot di NMJ lewat hambatan AChE) — Efek mirip ACh di M & N.",
+   "explanation": "**Kenapa benar:** Neostigmin menghambat asetilkolinesterase di taut neuromuskular sehingga asetilkolin bertahan lebih lama dan mengaktifkan reseptor nikotinik otot rangka, menaikkan kekuatan kontraksi pada miastenia gravis.\n**Opsi lain:** ipratropium, teofilin, dan aminofilin adalah bronkodilator, dan propranolol adalah beta-blocker; tidak ada yang menguatkan transmisi neuromuskular.",
    "sources": [
     {
      "kind": "html",
@@ -6032,7 +6032,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neostigmin (Prostigmin) — Tidak langsung reversibel (amina kuartener, tidak tembus BBB) — Terapi Myasthenia gravis (meningkatkan kontraksi otot di NMJ lewat hambatan AChE) — Efek mirip ACh di M & N.",
+   "explanation": "**Kenapa benar:** Neostigmin adalah penghambat asetilkolinesterase reversibel sehingga asetilkolin menumpuk di taut neuromuskular dan menguatkan kontraksi pada miastenia gravis.\n**Opsi lain:** MAO dan COMT menguraikan katekolamin, kolin asetiltransferase mensintesis asetilkolin, dan dopa dekarboksilase mensintesis dopamin, sehingga bukan target neostigmin.",
    "sources": [
     {
      "kind": "html",
@@ -6083,7 +6083,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Parasimpatomimetik (kolinomimetik) meniru kerja asetilkolin lewat dua jalan: (1) kerja langsung (mengikat langsung reseptor muskarinik/nikotinik: betanekol, karbakol, metakolin, pilokarpin) dan (2) kerja tidak langsung (menghambat enzim asetilkolinesterase / AChE agar ACh menumpuk: reversibel = edrofonium, neostigmin/prostigmin, fisostigmin, rivastigmin; ireversibel = organofosfat seperti paration & malation). Glaukoma sudut tertutup / TIO tinggi: Pilokarpin; xerostomia pascaradiasi = Pilocarpin.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik langsung yang merangsang kelenjar eksokrin, sehingga meningkatkan produksi saliva dan memperbaiki mulut kering pascaradiasi.\n**Opsi lain:** vareniklin dan suksinilkolin bekerja di reseptor nikotinik, tubokurarin adalah pelumpuh otot, metakolin dipakai untuk uji hiperreaktivitas bronkus, dan atropin justru mengeringkan mulut.",
    "sources": [
     {
      "kind": "html",
@@ -6134,7 +6134,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Parasimpatomimetik (kolinomimetik) meniru kerja asetilkolin lewat dua jalan: (1) kerja langsung (mengikat langsung reseptor muskarinik/nikotinik: betanekol, karbakol, metakolin, pilokarpin) dan (2) kerja tidak langsung (menghambat enzim asetilkolinesterase / AChE agar ACh menumpuk: reversibel = edrofonium, neostigmin/prostigmin, fisostigmin, rivastigmin; ireversibel = organofosfat seperti paration & malation). Glaukoma sudut tertutup / TIO tinggi: Pilokarpin; xerostomia pascaradiasi = Pilocarpin.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik langsung yang merangsang kelenjar eksokrin, sehingga meningkatkan produksi saliva dan memperbaiki mulut kering pascaradiasi.\n**Opsi lain:** vareniklin dan suksinilkolin bekerja di reseptor nikotinik, tubokurarin adalah pelumpuh otot, metakolin dipakai untuk uji hiperreaktivitas bronkus, dan atropin justru mengeringkan mulut.",
    "sources": [
     {
      "kind": "html",
@@ -6185,7 +6185,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -6236,7 +6236,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -6287,7 +6287,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Parasimpatomimetik (kolinomimetik) meniru kerja asetilkolin lewat dua jalan: (1) kerja langsung (mengikat langsung reseptor muskarinik/nikotinik: betanekol, karbakol, metakolin, pilokarpin) dan (2) kerja tidak langsung (menghambat enzim asetilkolinesterase / AChE agar ACh menumpuk: reversibel = edrofonium, neostigmin/prostigmin, fisostigmin, rivastigmin; ireversibel = organofosfat seperti paration & malation). Glaukoma sudut tertutup / TIO tinggi: Pilokarpin; xerostomia pascaradiasi = Pilocarpin.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -6338,7 +6338,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Parasimpatomimetik (kolinomimetik) meniru kerja asetilkolin lewat dua jalan: (1) kerja langsung (mengikat langsung reseptor muskarinik/nikotinik: betanekol, karbakol, metakolin, pilokarpin) dan (2) kerja tidak langsung (menghambat enzim asetilkolinesterase / AChE agar ACh menumpuk: reversibel = edrofonium, neostigmin/prostigmin, fisostigmin, rivastigmin; ireversibel = organofosfat seperti paration & malation). Glaukoma sudut tertutup / TIO tinggi: Pilokarpin; xerostomia pascaradiasi = Pilocarpin.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -6389,7 +6389,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -6440,7 +6440,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menurunkan tekanan intraokular pada glaukoma, mampu menembus kornea dan konjungtiva sehingga efektif dalam bentuk tetes mata.\n**Opsi lain:** jawaban yang tidak memuat keempat pernyataan melewatkan satu pernyataan yang benar.",
    "sources": [
     {
      "kind": "html",
@@ -6491,7 +6491,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menurunkan tekanan intraokular pada glaukoma, mampu menembus kornea dan konjungtiva sehingga efektif dalam bentuk tetes mata.\n**Opsi lain:** jawaban yang tidak memuat keempat pernyataan melewatkan satu pernyataan yang benar.",
    "sources": [
     {
      "kind": "html",
@@ -6542,7 +6542,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "β-bloker Gen 1 (non-selektif β1+β2) — Propranolol, Timolol, pindolol (ISA), sotalol — Hipertensi, angina, aritmia, profilaksis migrain, glaukoma (Timolol tetes mata → menurunkan sekresi aqueous humor dari epitel siliaris) — Gagal jantung akut, bradikardia, blok AV, serangan asma berat (KI asma/PPOK!), menyamarkan gejala hipoglikemia (takikardia/tremor) pada pasien DM, sedasi/depresi.",
+   "explanation": "**Kenapa benar:** Timolol adalah beta-blocker nonselektif yang menurunkan produksi cairan akuos oleh epitel siliaris, sehingga tekanan intraokular turun; ia dipakai sebagai tetes mata.\n**Opsi lain:** timolol bukan sediaan oral untuk glaukoma, tidak menyebabkan midriasis, dan tidak selektif beta-1 maupun beta-2.",
    "sources": [
     {
      "kind": "html",
@@ -6593,7 +6593,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Fenilefrin (Phenylephrine) — Selektif α1 (TIDAK menstimulasi β1!) — ↑IP3 dan DAG → vasokonstriksi (TD naik → refleks bradikardi; pada pasien transplantasi jantung yang ter-denervasi, hampir tidak mengubah HR []!); stimulasi α1 otot radialis pupil → midriasis — Vasopresor hipotensi anestesi, dekongestan hidung (rebound congestion bila >3 hari/minggu), tetes mata midriatik.",
+   "explanation": "**Kenapa benar:** Fenilefrin adalah agonis alfa-1 selektif; rangsang reseptor alfa-1 pada otot radialis pupil menyebabkan otot tersebut berkontraksi sehingga pupil melebar (midriasis).\n**Opsi lain:** otot sfingter pupil dipersarafi parasimpatis (muskarinik) dan menyempitkan pupil, otot siliaris mengatur akomodasi, dan otot sirkular adalah nama lain sfingter; fenilefrin mengurangi mata merah lewat vasokonstriksi, bukan lewat otot siliaris.",
    "sources": [
     {
      "kind": "html",
@@ -6644,7 +6644,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Stimulasi reseptor alfa-1 pada otot radialis pupil menimbulkan midriasis (dilatasi pupil), yang merupakan tanda khas aktivasi alfa.\n**Opsi lain:** bronkodilatasi dan vasodilatasi kulit adalah efek beta-2, takikardia dan sekresi renin adalah efek beta-1, dan diare bukan efek alfa; alfa justru menaikkan tahanan vaskuler.",
    "sources": [
     {
      "kind": "html",
@@ -6695,7 +6695,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Stimulasi reseptor alfa-1 pada otot radialis pupil menimbulkan midriasis (dilatasi pupil), yang merupakan tanda khas aktivasi alfa.\n**Opsi lain:** bronkodilatasi dan vasodilatasi kulit adalah efek beta-2, takikardia dan sekresi renin adalah efek beta-1, dan diare bukan efek alfa; alfa justru menaikkan tahanan vaskuler.",
    "sources": [
     {
      "kind": "html",
@@ -6746,7 +6746,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Fenilefrin (Phenylephrine) — Selektif α1 (TIDAK menstimulasi β1!) — ↑IP3 dan DAG → vasokonstriksi (TD naik → refleks bradikardi; pada pasien transplantasi jantung yang ter-denervasi, hampir tidak mengubah HR []!); stimulasi α1 otot radialis pupil → midriasis — Vasopresor hipotensi anestesi, dekongestan hidung (rebound congestion bila >3 hari/minggu), tetes mata midriatik.",
+   "explanation": "**Kenapa benar:** Stimulasi reseptor alfa-1 pada otot radialis pupil menimbulkan midriasis (dilatasi pupil), yang merupakan tanda khas aktivasi alfa.\n**Opsi lain:** bronkodilatasi dan vasodilatasi kulit adalah efek beta-2, takikardia dan sekresi renin adalah efek beta-1, dan diare bukan efek alfa; alfa justru menaikkan tahanan vaskuler.",
    "sources": [
     {
      "kind": "html",
@@ -6797,7 +6797,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Reseptor alfa-1 berpasangan dengan protein Gq yang mengaktifkan fosfolipase C sehingga IP3 dan DAG meningkat, kalsium intrasel naik, dan otot polos berkontraksi.\n**Opsi lain:** penurunan IP3, penurunan kalsium, dan pengurangan retikulum sarkoplasma berlawanan arah; cAMP rendah adalah jalur alfa-2 (Gi), bukan alfa-1.",
    "sources": [
     {
      "kind": "html",
@@ -6848,7 +6848,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Reseptor alfa-1 berpasangan dengan protein Gq yang mengaktifkan fosfolipase C sehingga IP3 dan DAG meningkat, kalsium intrasel naik, dan otot polos berkontraksi.\n**Opsi lain:** penurunan IP3, penurunan kalsium, dan pengurangan retikulum sarkoplasma berlawanan arah; cAMP rendah adalah jalur alfa-2 (Gi), bukan alfa-1.",
    "sources": [
     {
      "kind": "html",
@@ -6899,7 +6899,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Epinefrin (Adrenalin) — α1 = α2, β1 = β2 — Vasokonstriksi (α1), kardiostimulan (β1), bronkodilatasi (β2), glikogenolisis via ↑cAMP. Bekerja sebagai antagonis fisiologis terhadap histamin! — Lini pertama (DOC) SYOK ANAFILAKTIK (IM 0,3-0,5 mg 1:1000), henti jantung, perpanjang anestetik lokal.",
+   "explanation": "**Kenapa benar:** Epinefrin menimbulkan vasokonstriksi dan bronkodilatasi lewat reseptor alfa dan beta yang berlawanan dengan efek histamin (vasodilatasi dan bronkospasme) di reseptor lain, yaitu antagonisme fisiologis.\n**Opsi lain:** curah jantung naik lewat beta-1, bukan alfa-1; bronkodilatasi lewat beta-2, bukan beta-1; alfa-2 presinaps menurunkan pelepasan norepinefrin; dan denyut naik karena stimulasi beta-1, bukan karena kompensasi kapasitas vena.",
    "sources": [
     {
      "kind": "html",
@@ -6950,7 +6950,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36). Syok anafilaktik: obat pilihan pertama = Epinefrin / Adrenaline, mekanisme = Antagonis fisiologis terhadap histamin, afinitas reseptor = α1 = α2, β1 = β2.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -7001,7 +7001,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36). Syok anafilaktik: obat pilihan pertama = Epinefrin / Adrenaline, mekanisme = Antagonis fisiologis terhadap histamin, afinitas reseptor = α1 = α2, β1 = β2.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -7052,7 +7052,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Epinefrin (Adrenalin) — α1 = α2, β1 = β2 — Vasokonstriksi (α1), kardiostimulan (β1), bronkodilatasi (β2), glikogenolisis via ↑cAMP. Bekerja sebagai antagonis fisiologis terhadap histamin! — Lini pertama (DOC) SYOK ANAFILAKTIK (IM 0,3-0,5 mg 1:1000), henti jantung, perpanjang anestetik lokal.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -7103,7 +7103,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Epinefrin (Adrenalin) — α1 = α2, β1 = β2 — Vasokonstriksi (α1), kardiostimulan (β1), bronkodilatasi (β2), glikogenolisis via ↑cAMP. Bekerja sebagai antagonis fisiologis terhadap histamin! — Lini pertama (DOC) SYOK ANAFILAKTIK (IM 0,3-0,5 mg 1:1000), henti jantung, perpanjang anestetik lokal.",
+   "explanation": "**Kenapa benar:** Epinefrin berlawanan dengan efek histamin pada reseptor yang berbeda: ia menyempitkan pembuluh dan melebarkan bronkus, sedangkan histamin melebarkan pembuluh dan menyempitkan bronkus, yaitu antagonisme fisiologis.\n**Opsi lain:** antagonis kompetitif, nonkompetitif, dan ireversibel bekerja di reseptor yang sama dengan agonis, dan antagonis kimia menetralkan langsung, tidak sesuai epinefrin dan histamin.",
    "sources": [
     {
      "kind": "html",
@@ -7154,7 +7154,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36).",
+   "explanation": "**Kenapa benar:** Epinefrin bekerja pada reseptor alfa-1, alfa-2, beta-1, dan beta-2 dengan afinitas yang hampir sama, sehingga efeknya luas mencakup vasokonstriksi, stimulasi jantung, dan bronkodilatasi.\n**Opsi lain:** alfa-1 sama dengan alfa-2 dengan beta-1 jauh lebih besar dari beta-2 adalah ciri dobutamin; beta saja ciri isoproterenol; alfa-1 dominan ciri fenilefrin; alfa-2 dominan ciri klonidin.",
    "sources": [
     {
      "kind": "html",
@@ -7205,7 +7205,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36).",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -7256,7 +7256,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36). Syok anafilaktik: obat pilihan pertama = Epinefrin / Adrenaline, mekanisme = Antagonis fisiologis terhadap histamin, afinitas reseptor = α1 = α2, β1 = β2.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -7307,7 +7307,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dopamin, Isoproterenol, Efedrin, Glikogenolisis: dopamin dosis tinggi vasokonstriksi lewat α1; vasopresor tanpa stimulasi α = Isoproterenol; kerja langsung + rilis NE = Efedrin; benar tentang efedrin = (1) naikkan TD, (2) takikardi, (3) mudah takifilaksis; glikogenolisis oleh epinefrin = Meningkatkan cAMP.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -7358,7 +7358,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dopamin, Isoproterenol, Efedrin, Glikogenolisis: dopamin dosis tinggi vasokonstriksi lewat α1; vasopresor tanpa stimulasi α = Isoproterenol; kerja langsung + rilis NE = Efedrin; benar tentang efedrin = (1) naikkan TD, (2) takikardi, (3) mudah takifilaksis; glikogenolisis oleh epinefrin = Meningkatkan cAMP.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -7460,7 +7460,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Simpatis (\"Fight or flight\"): berasal dari torakolumbal, serabut preganglion pendek, memacu respons saat stres/olahraga (takikardi, bronkodilatasi, midriasis, penurunan motilitas usus, vasokonstriksi pembuluh darah ginjal/kulit → aliran darah ke ginjal turun!), memakai reseptor α1, α2, β1, β2, β3 (reseptor β3 di sel lemak berperan dalam lipolisis dan di kandung kemih).",
+   "explanation": "**Kenapa benar:** Simpatis menyempitkan pembuluh ginjal dan kulit lewat alfa-1 sehingga aliran darah ke ginjal turun saat lari, dan darah dialihkan ke otot rangka.\n**Opsi lain:** penurunan motilitas usus halus, takikardia, midriasis, dan bronkodilatasi adalah respons simpatis normal.",
    "sources": [
     {
      "kind": "html",
@@ -7511,7 +7511,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Simpatis (\"Fight or flight\"): berasal dari torakolumbal, serabut preganglion pendek, memacu respons saat stres/olahraga (takikardi, bronkodilatasi, midriasis, penurunan motilitas usus, vasokonstriksi pembuluh darah ginjal/kulit → aliran darah ke ginjal turun!), memakai reseptor α1, α2, β1, β2, β3 (reseptor β3 di sel lemak berperan dalam lipolisis dan di kandung kemih).",
+   "explanation": "**Kenapa benar:** Aktivasi simpatis maksimal saat lari menimbulkan bronkodilatasi (beta-2), penurunan motilitas usus (alfa dan beta), midriasis (alfa-1), dan takikardia (beta-1), sehingga keempatnya benar.\n**Opsi lain:** jawaban yang melewatkan salah satu efek tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -7562,7 +7562,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kelenjar & suhu tubuh: mengeringkan saliva/bronkus (premedikasi operasi; ipratropium/tiotropium untuk asma/PPOK) dan menghambat keringat → pada anak-anak, efek paling berbahaya keracunan alkaloid belladona/atropin adalah HIPERTERMIA (\"hot as a hare\")!",
+   "explanation": "**Kenapa benar:** Atropin dan alkaloid belladona menekan keringat sehingga anak tidak dapat membuang panas dan mengalami hipertermia, yang paling berbahaya ('panas seperti kelinci').\n**Opsi lain:** dehidrasi tidak menjadi gejala utama, halusinasi tidak mengancam nyawa secepat hipertermia, dan hipertensi serta gangguan interventrikuler bukan efek utama.",
    "sources": [
     {
      "kind": "html",
@@ -7613,7 +7613,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Parasimpatomimetik (kolinomimetik) meniru kerja asetilkolin lewat dua jalan: (1) kerja langsung (mengikat langsung reseptor muskarinik/nikotinik: betanekol, karbakol, metakolin, pilokarpin) dan (2) kerja tidak langsung (menghambat enzim asetilkolinesterase / AChE agar ACh menumpuk: reversibel = edrofonium, neostigmin/prostigmin, fisostigmin, rivastigmin; ireversibel = organofosfat seperti paration & malation). Glaukoma sudut tertutup / TIO tinggi: Pilokarpin; xerostomia pascaradiasi = Pilocarpin.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik langsung yang merangsang kelenjar eksokrin, sehingga meningkatkan produksi saliva dan memperbaiki mulut kering pascaradiasi.\n**Opsi lain:** vareniklin dan suksinilkolin bekerja di reseptor nikotinik, tubokurarin adalah pelumpuh otot, metakolin dipakai untuk uji hiperreaktivitas bronkus, dan atropin justru mengeringkan mulut.",
    "sources": [
     {
      "kind": "html",
@@ -7664,7 +7664,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Parasimpatomimetik (kolinomimetik) meniru kerja asetilkolin lewat dua jalan: (1) kerja langsung (mengikat langsung reseptor muskarinik/nikotinik: betanekol, karbakol, metakolin, pilokarpin) dan (2) kerja tidak langsung (menghambat enzim asetilkolinesterase / AChE agar ACh menumpuk: reversibel = edrofonium, neostigmin/prostigmin, fisostigmin, rivastigmin; ireversibel = organofosfat seperti paration & malation). Glaukoma sudut tertutup / TIO tinggi: Pilokarpin; xerostomia pascaradiasi = Pilocarpin.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik langsung yang merangsang kelenjar eksokrin, sehingga meningkatkan produksi saliva dan memperbaiki mulut kering pascaradiasi.\n**Opsi lain:** vareniklin dan suksinilkolin bekerja di reseptor nikotinik, tubokurarin adalah pelumpuh otot, metakolin dipakai untuk uji hiperreaktivitas bronkus, dan atropin justru mengeringkan mulut.",
    "sources": [
     {
      "kind": "html",
@@ -7715,7 +7715,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -7766,7 +7766,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -7817,7 +7817,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Parasimpatomimetik (kolinomimetik) meniru kerja asetilkolin lewat dua jalan: (1) kerja langsung (mengikat langsung reseptor muskarinik/nikotinik: betanekol, karbakol, metakolin, pilokarpin) dan (2) kerja tidak langsung (menghambat enzim asetilkolinesterase / AChE agar ACh menumpuk: reversibel = edrofonium, neostigmin/prostigmin, fisostigmin, rivastigmin; ireversibel = organofosfat seperti paration & malation). Glaukoma sudut tertutup / TIO tinggi: Pilokarpin; xerostomia pascaradiasi = Pilocarpin.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -7868,7 +7868,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Parasimpatomimetik (kolinomimetik) meniru kerja asetilkolin lewat dua jalan: (1) kerja langsung (mengikat langsung reseptor muskarinik/nikotinik: betanekol, karbakol, metakolin, pilokarpin) dan (2) kerja tidak langsung (menghambat enzim asetilkolinesterase / AChE agar ACh menumpuk: reversibel = edrofonium, neostigmin/prostigmin, fisostigmin, rivastigmin; ireversibel = organofosfat seperti paration & malation). Glaukoma sudut tertutup / TIO tinggi: Pilokarpin; xerostomia pascaradiasi = Pilocarpin.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -7919,7 +7919,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -7970,7 +7970,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menurunkan tekanan intraokular pada glaukoma, mampu menembus kornea dan konjungtiva sehingga efektif dalam bentuk tetes mata.\n**Opsi lain:** jawaban yang tidak memuat keempat pernyataan melewatkan satu pernyataan yang benar.",
    "sources": [
     {
      "kind": "html",
@@ -8021,7 +8021,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menurunkan tekanan intraokular pada glaukoma, mampu menembus kornea dan konjungtiva sehingga efektif dalam bentuk tetes mata.\n**Opsi lain:** jawaban yang tidak memuat keempat pernyataan melewatkan satu pernyataan yang benar.",
    "sources": [
     {
      "kind": "html",
@@ -8072,7 +8072,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "β-bloker Gen 1 (non-selektif β1+β2) — Propranolol, Timolol, pindolol (ISA), sotalol — Hipertensi, angina, aritmia, profilaksis migrain, glaukoma (Timolol tetes mata → menurunkan sekresi aqueous humor dari epitel siliaris) — Gagal jantung akut, bradikardia, blok AV, serangan asma berat (KI asma/PPOK!), menyamarkan gejala hipoglikemia (takikardia/tremor) pada pasien DM, sedasi/depresi.",
+   "explanation": "**Kenapa benar:** Timolol adalah beta-blocker nonselektif yang menurunkan produksi cairan akuos oleh epitel siliaris, sehingga tekanan intraokular turun; ia dipakai sebagai tetes mata.\n**Opsi lain:** timolol bukan sediaan oral untuk glaukoma, tidak menyebabkan midriasis, dan tidak selektif beta-1 maupun beta-2.",
    "sources": [
     {
      "kind": "html",
@@ -8123,7 +8123,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Fenilefrin (Phenylephrine) — Selektif α1 (TIDAK menstimulasi β1!) — ↑IP3 dan DAG → vasokonstriksi (TD naik → refleks bradikardi; pada pasien transplantasi jantung yang ter-denervasi, hampir tidak mengubah HR []!); stimulasi α1 otot radialis pupil → midriasis — Vasopresor hipotensi anestesi, dekongestan hidung (rebound congestion bila >3 hari/minggu), tetes mata midriatik.",
+   "explanation": "**Kenapa benar:** Fenilefrin adalah agonis alfa-1 selektif; rangsang reseptor alfa-1 pada otot radialis pupil menyebabkan otot tersebut berkontraksi sehingga pupil melebar (midriasis).\n**Opsi lain:** otot sfingter pupil dipersarafi parasimpatis (muskarinik) dan menyempitkan pupil, otot siliaris mengatur akomodasi, dan otot sirkular adalah nama lain sfingter; fenilefrin mengurangi mata merah lewat vasokonstriksi, bukan lewat otot siliaris.",
    "sources": [
     {
      "kind": "html",
@@ -8174,7 +8174,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Stimulasi reseptor alfa-1 pada otot radialis pupil menimbulkan midriasis (dilatasi pupil), yang merupakan tanda khas aktivasi alfa.\n**Opsi lain:** bronkodilatasi dan vasodilatasi kulit adalah efek beta-2, takikardia dan sekresi renin adalah efek beta-1, dan diare bukan efek alfa; alfa justru menaikkan tahanan vaskuler.",
    "sources": [
     {
      "kind": "html",
@@ -8225,7 +8225,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Stimulasi reseptor alfa-1 pada otot radialis pupil menimbulkan midriasis (dilatasi pupil), yang merupakan tanda khas aktivasi alfa.\n**Opsi lain:** bronkodilatasi dan vasodilatasi kulit adalah efek beta-2, takikardia dan sekresi renin adalah efek beta-1, dan diare bukan efek alfa; alfa justru menaikkan tahanan vaskuler.",
    "sources": [
     {
      "kind": "html",
@@ -8276,7 +8276,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Fenilefrin (Phenylephrine) — Selektif α1 (TIDAK menstimulasi β1!) — ↑IP3 dan DAG → vasokonstriksi (TD naik → refleks bradikardi; pada pasien transplantasi jantung yang ter-denervasi, hampir tidak mengubah HR []!); stimulasi α1 otot radialis pupil → midriasis — Vasopresor hipotensi anestesi, dekongestan hidung (rebound congestion bila >3 hari/minggu), tetes mata midriatik.",
+   "explanation": "**Kenapa benar:** Stimulasi reseptor alfa-1 pada otot radialis pupil menimbulkan midriasis (dilatasi pupil), yang merupakan tanda khas aktivasi alfa.\n**Opsi lain:** bronkodilatasi dan vasodilatasi kulit adalah efek beta-2, takikardia dan sekresi renin adalah efek beta-1, dan diare bukan efek alfa; alfa justru menaikkan tahanan vaskuler.",
    "sources": [
     {
      "kind": "html",
@@ -8327,7 +8327,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Reseptor alfa-1 berpasangan dengan protein Gq yang mengaktifkan fosfolipase C sehingga IP3 dan DAG meningkat, kalsium intrasel naik, dan otot polos berkontraksi.\n**Opsi lain:** penurunan IP3, penurunan kalsium, dan pengurangan retikulum sarkoplasma berlawanan arah; cAMP rendah adalah jalur alfa-2 (Gi), bukan alfa-1.",
    "sources": [
     {
      "kind": "html",
@@ -8378,7 +8378,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Reseptor alfa-1 berpasangan dengan protein Gq yang mengaktifkan fosfolipase C sehingga IP3 dan DAG meningkat, kalsium intrasel naik, dan otot polos berkontraksi.\n**Opsi lain:** penurunan IP3, penurunan kalsium, dan pengurangan retikulum sarkoplasma berlawanan arah; cAMP rendah adalah jalur alfa-2 (Gi), bukan alfa-1.",
    "sources": [
     {
      "kind": "html",
@@ -8429,7 +8429,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Epinefrin (Adrenalin) — α1 = α2, β1 = β2 — Vasokonstriksi (α1), kardiostimulan (β1), bronkodilatasi (β2), glikogenolisis via ↑cAMP. Bekerja sebagai antagonis fisiologis terhadap histamin! — Lini pertama (DOC) SYOK ANAFILAKTIK (IM 0,3-0,5 mg 1:1000), henti jantung, perpanjang anestetik lokal.",
+   "explanation": "**Kenapa benar:** Epinefrin menimbulkan vasokonstriksi dan bronkodilatasi lewat reseptor alfa dan beta yang berlawanan dengan efek histamin (vasodilatasi dan bronkospasme) di reseptor lain, yaitu antagonisme fisiologis.\n**Opsi lain:** curah jantung naik lewat beta-1, bukan alfa-1; bronkodilatasi lewat beta-2, bukan beta-1; alfa-2 presinaps menurunkan pelepasan norepinefrin; dan denyut naik karena stimulasi beta-1, bukan karena kompensasi kapasitas vena.",
    "sources": [
     {
      "kind": "html",
@@ -8480,7 +8480,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36). Syok anafilaktik: obat pilihan pertama = Epinefrin / Adrenaline, mekanisme = Antagonis fisiologis terhadap histamin, afinitas reseptor = α1 = α2, β1 = β2.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -8531,7 +8531,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36). Syok anafilaktik: obat pilihan pertama = Epinefrin / Adrenaline, mekanisme = Antagonis fisiologis terhadap histamin, afinitas reseptor = α1 = α2, β1 = β2.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -8582,7 +8582,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Epinefrin (Adrenalin) — α1 = α2, β1 = β2 — Vasokonstriksi (α1), kardiostimulan (β1), bronkodilatasi (β2), glikogenolisis via ↑cAMP. Bekerja sebagai antagonis fisiologis terhadap histamin! — Lini pertama (DOC) SYOK ANAFILAKTIK (IM 0,3-0,5 mg 1:1000), henti jantung, perpanjang anestetik lokal.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -8633,7 +8633,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Epinefrin (Adrenalin) — α1 = α2, β1 = β2 — Vasokonstriksi (α1), kardiostimulan (β1), bronkodilatasi (β2), glikogenolisis via ↑cAMP. Bekerja sebagai antagonis fisiologis terhadap histamin! — Lini pertama (DOC) SYOK ANAFILAKTIK (IM 0,3-0,5 mg 1:1000), henti jantung, perpanjang anestetik lokal.",
+   "explanation": "**Kenapa benar:** Epinefrin berlawanan dengan efek histamin pada reseptor yang berbeda: ia menyempitkan pembuluh dan melebarkan bronkus, sedangkan histamin melebarkan pembuluh dan menyempitkan bronkus, yaitu antagonisme fisiologis.\n**Opsi lain:** antagonis kompetitif, nonkompetitif, dan ireversibel bekerja di reseptor yang sama dengan agonis, dan antagonis kimia menetralkan langsung, tidak sesuai epinefrin dan histamin.",
    "sources": [
     {
      "kind": "html",
@@ -8684,7 +8684,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36).",
+   "explanation": "**Kenapa benar:** Epinefrin bekerja pada reseptor alfa-1, alfa-2, beta-1, dan beta-2 dengan afinitas yang hampir sama, sehingga efeknya luas mencakup vasokonstriksi, stimulasi jantung, dan bronkodilatasi.\n**Opsi lain:** alfa-1 sama dengan alfa-2 dengan beta-1 jauh lebih besar dari beta-2 adalah ciri dobutamin; beta saja ciri isoproterenol; alfa-1 dominan ciri fenilefrin; alfa-2 dominan ciri klonidin.",
    "sources": [
     {
      "kind": "html",
@@ -8735,7 +8735,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36).",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -8786,7 +8786,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36). Syok anafilaktik: obat pilihan pertama = Epinefrin / Adrenaline, mekanisme = Antagonis fisiologis terhadap histamin, afinitas reseptor = α1 = α2, β1 = β2.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -8837,7 +8837,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dopamin, Isoproterenol, Efedrin, Glikogenolisis: dopamin dosis tinggi vasokonstriksi lewat α1; vasopresor tanpa stimulasi α = Isoproterenol; kerja langsung + rilis NE = Efedrin; benar tentang efedrin = (1) naikkan TD, (2) takikardi, (3) mudah takifilaksis; glikogenolisis oleh epinefrin = Meningkatkan cAMP.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -8888,7 +8888,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dopamin, Isoproterenol, Efedrin, Glikogenolisis: dopamin dosis tinggi vasokonstriksi lewat α1; vasopresor tanpa stimulasi α = Isoproterenol; kerja langsung + rilis NE = Efedrin; benar tentang efedrin = (1) naikkan TD, (2) takikardi, (3) mudah takifilaksis; glikogenolisis oleh epinefrin = Meningkatkan cAMP.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -8939,7 +8939,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Stimulasi reseptor alfa-1 pada otot radialis pupil menimbulkan midriasis (dilatasi pupil), yang merupakan tanda khas aktivasi alfa.\n**Opsi lain:** bronkodilatasi dan vasodilatasi kulit adalah efek beta-2, takikardia dan sekresi renin adalah efek beta-1, dan diare bukan efek alfa; alfa justru menaikkan tahanan vaskuler.",
    "sources": [
     {
      "kind": "html",
@@ -8990,7 +8990,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -9041,7 +9041,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Parathion dan organofosfat menghambat asetilkolinesterase; pralidoksim meregenerasi enzim sebelum ikatan menua sehingga efek toksik awal dapat berkurang.\n**Opsi lain:** parathion diaktifkan menjadi paraoxon, bukan diinaktivasi; ia lebih toksik daripada malation; kurang persisten dibanding DDT; dan diserap baik lewat kulit dan paru.",
    "sources": [
     {
      "kind": "html",
@@ -9092,7 +9092,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Simpatis (\"Fight or flight\"): berasal dari torakolumbal, serabut preganglion pendek, memacu respons saat stres/olahraga (takikardi, bronkodilatasi, midriasis, penurunan motilitas usus, vasokonstriksi pembuluh darah ginjal/kulit → aliran darah ke ginjal turun!), memakai reseptor α1, α2, β1, β2, β3 (reseptor β3 di sel lemak berperan dalam lipolisis dan di kandung kemih).",
+   "explanation": "**Kenapa benar:** Reseptor beta-3 terutama berada di jaringan lemak dan menaikkan lipolisis lewat peningkatan cAMP.\n**Opsi lain:** alfa-1 mengatur kontraksi otot polos, alfa-2 menghambat pelepasan norepinefrin, beta-1 mengatur jantung dan renin, dan beta-2 mengatur bronkodilatasi dan relaksasi otot polos.",
    "sources": [
     {
      "kind": "html",
@@ -9143,7 +9143,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Simpatomimetik kerja tidak langsung tidak langsung mengikat reseptor α/β, melainkan memperbanyak norepinefrin (dan dopamin) di celah sinaps melalui dua cara berbeda. Amfetamin = simpatomimetik indirek (releaser) → melepas NE dari neuron adrenergik sentral.",
+   "explanation": "**Kenapa benar:** Amfetamin melepaskan norepinefrin dari ujung saraf sehingga bekerja tidak langsung, bukan dengan berikatan langsung ke reseptor.\n**Opsi lain:** albuterol, epinefrin, norepinefrin, dan isoproterenol adalah agonis langsung yang berikatan dengan reseptor adrenergik.",
    "sources": [
     {
      "kind": "html",
@@ -9194,7 +9194,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Simpatolitik (penghambat reseptor adrenergik) memblokir reseptor α atau β secara kompetitif. Beta-bloker: ES khas gagal jantung akut, blok AV, serangan asma (non-selektif), dan menyamarkan gejala hipoglikemia. Dalam soal ini, pilihan yang sesuai adalah Gagal jantung akut akibat beta blocker.",
+   "explanation": "**Kenapa benar:** Beta-blocker menekan kontraktilitas dan konduksi jantung sehingga dapat memicu gagal jantung akut, terutama pada pasien dengan fungsi jantung terbatas.\n**Opsi lain:** bronkokonstriksi adalah efek beta-blocker (beta-2), bukan alfa-blocker; peningkatan gula darah dan gangguan tidur khas beta-blocker, bukan alfa-blocker; beta-blocker menurunkan, bukan menaikkan, tekanan intraokular.",
    "sources": [
     {
      "kind": "html",
@@ -9245,7 +9245,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dopamin, Isoproterenol, Efedrin, Glikogenolisis: dopamin dosis tinggi vasokonstriksi lewat α1; vasopresor tanpa stimulasi α = Isoproterenol; kerja langsung + rilis NE = Efedrin; benar tentang efedrin = (1) naikkan TD, (2) takikardi, (3) mudah takifilaksis; glikogenolisis oleh epinefrin = Meningkatkan cAMP.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -9296,7 +9296,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Dantrolen (Dantrolene) — Menghambat pelepasan Ca²⁺ dari retikulum sarkoplasma (reseptor rianodin) → melemahkan kontraksi otot rangka secara langsung — Spastisitas berat (dan hipertermia maligna / NMS) — Metabolisme hati (t½ 8-9 jam). ES: lelah, diare, kantuk, hepatotoksisitas (lebih sering pada wanita pengguna estrogen oral).",
+   "explanation": "**Kenapa benar:** Dantrolen menghambat pelepasan kalsium dari retikulum sarkoplasma lewat reseptor rianodin sehingga mengurangi kontraksi otot rangka, dan dipakai pada spastisitas berat dan hipertermia maligna.\n**Opsi lain:** baklofen adalah agonis GABA-B, tizanidin agonis alfa-2, diazepam memperkuat GABA-A, dan klorzoksazon bekerja sentral; tidak ada yang menghambat pelepasan kalsium dari retikulum.",
    "sources": [
     {
      "kind": "html",
@@ -9347,7 +9347,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Antikolinergik (antimuskarinik) memblokir reseptor muskarinik secara kompetitif sehingga mematikan rem parasimpatis. Atropin bersifat non-selektif terhadap semua subtipe reseptor muskarinik di berbagai organ, dengan blokade muskarinik jauh lebih besar daripada nikotinik. Trihexyphenidyl overdosis → Fisostigmin; Dantrolene & Botulinum toxin → lihat Bab 14.",
+   "explanation": "**Kenapa benar:** Toksin botulinum mencegah pelepasan asetilkolin dari ujung saraf motorik sehingga otot lumpuh sementara.\n**Opsi lain:** dantrolen bekerja di retikulum sarkoplasma, siklobenzaprin sentral, suksinilkolin depolarisasi reseptor, dan baklofen pada GABA-B.",
    "sources": [
     {
      "kind": "html",
@@ -9398,7 +9398,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Simpatis (\"Fight or flight\"): berasal dari torakolumbal, serabut preganglion pendek, memacu respons saat stres/olahraga (takikardi, bronkodilatasi, midriasis, penurunan motilitas usus, vasokonstriksi pembuluh darah ginjal/kulit → aliran darah ke ginjal turun!), memakai reseptor α1, α2, β1, β2, β3 (reseptor β3 di sel lemak berperan dalam lipolisis dan di kandung kemih).",
+   "explanation": "**Kenapa benar:** Aktivasi simpatis maksimal saat lari menimbulkan bronkodilatasi (beta-2), penurunan motilitas usus (alfa dan beta), midriasis (alfa-1), dan takikardia (beta-1), sehingga keempatnya benar.\n**Opsi lain:** jawaban yang melewatkan salah satu efek tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -9449,7 +9449,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Betanekol adalah agonis muskarinik selektif sehingga pada infus lambat hanya meningkatkan tonus kandung kemih, tanpa depolarisasi ganglion atau taut neuromuskular dan tanpa efek berarti pada denyut jantung.\n**Opsi lain:** depolarisasi ganglion dan neuromuscular junction adalah efek nikotinik, dan denyut jantung tidak bertambah pada dosis kecil karena betanekol lemah pada jantung.",
    "sources": [
     {
      "kind": "html",
@@ -9500,7 +9500,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jawaban lengkap: Neuromuscular end plate (peristaltik usus ↑). Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
+   "explanation": "**Kenapa benar:** Fisostigmin menghambat asetilkolinesterase sehingga asetilkolin menumpuk di taut neuromuskular dan tempat lain, sedangkan betanekol adalah agonis muskarinik selektif yang hampir tidak memengaruhi reseptor nikotinik, sehingga perbedaannya di neuromuscular end plate.\n**Opsi lain:** sekresi lambung, saliva, keringat, dan tonus ureter dipengaruhi kedua obat lewat reseptor muskarinik sehingga tidak membedakan.",
    "sources": [
     {
      "kind": "html",
@@ -9551,7 +9551,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Stimulasi reseptor alfa-1 pada otot radialis pupil menimbulkan midriasis (dilatasi pupil), yang merupakan tanda khas aktivasi alfa.\n**Opsi lain:** bronkodilatasi dan vasodilatasi kulit adalah efek beta-2, takikardia dan sekresi renin adalah efek beta-1, dan diare bukan efek alfa; alfa justru menaikkan tahanan vaskuler.",
    "sources": [
     {
      "kind": "html",
@@ -9602,7 +9602,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jantung & SSP: dosis terapi/tinggi → takikardia (blokade vagal); skopolamin menembus BBB untuk mabuk perjalanan (efek SSP: sedasi/kantuk, euforia, gelisah, halusinasi, amnesia — bukan insomnia); trihexyphenidyl untuk Parkinson/EPS (keracunannya diatasi fisostigmin).",
+   "explanation": "**Kenapa benar:** Trihexyphenidil adalah antimuskarinik sentral; keracunannya dengan depresi, kebingungan, dan takikardia diatasi fisostigmin yang menghambat asetilkolinesterase sehingga asetilkolin berlebih menggeser blokade; fisostigmin menembus otak sehingga efektif untuk gejala sentral.\n**Opsi lain:** atropin dan hiosiamin memperburuk blokade muskarinik, betanekol dan karbamilkolin tidak menembus otak dengan baik dan tidak menggeser blokade secara tepat.",
    "sources": [
     {
      "kind": "html",
@@ -9653,7 +9653,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Parathion dan organofosfat menghambat asetilkolinesterase; pralidoksim meregenerasi enzim sebelum ikatan menua sehingga efek toksik awal dapat berkurang.\n**Opsi lain:** parathion diaktifkan menjadi paraoxon, bukan diinaktivasi; ia lebih toksik daripada malation; kurang persisten dibanding DDT; dan diserap baik lewat kulit dan paru.",
    "sources": [
     {
      "kind": "html",
@@ -9704,7 +9704,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Simpatolitik (penghambat reseptor adrenergik) memblokir reseptor α atau β secara kompetitif. Beta-bloker: ES khas gagal jantung akut, blok AV, serangan asma (non-selektif), dan menyamarkan gejala hipoglikemia. Dalam soal ini, pilihan yang sesuai adalah Gagal jantung akut akibat beta blocker.",
+   "explanation": "**Kenapa benar:** Beta-blocker menekan kontraktilitas dan konduksi jantung sehingga dapat memicu gagal jantung akut, terutama pada pasien dengan fungsi jantung terbatas.\n**Opsi lain:** bronkokonstriksi adalah efek beta-blocker (beta-2), bukan alfa-blocker; peningkatan gula darah dan gangguan tidur khas beta-blocker, bukan alfa-blocker; beta-blocker menurunkan, bukan menaikkan, tekanan intraokular.",
    "sources": [
     {
      "kind": "html",
@@ -9755,7 +9755,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Dantrolen (Dantrolene) — Menghambat pelepasan Ca²⁺ dari retikulum sarkoplasma (reseptor rianodin) → melemahkan kontraksi otot rangka secara langsung — Spastisitas berat (dan hipertermia maligna / NMS) — Metabolisme hati (t½ 8-9 jam). ES: lelah, diare, kantuk, hepatotoksisitas (lebih sering pada wanita pengguna estrogen oral).",
+   "explanation": "**Kenapa benar:** Dantrolen menghambat pelepasan kalsium dari retikulum sarkoplasma lewat reseptor rianodin sehingga mengurangi kontraksi otot rangka, dan dipakai pada spastisitas berat dan hipertermia maligna.\n**Opsi lain:** baklofen adalah agonis GABA-B, tizanidin agonis alfa-2, diazepam memperkuat GABA-A, dan klorzoksazon bekerja sentral; tidak ada yang menghambat pelepasan kalsium dari retikulum.",
    "sources": [
     {
      "kind": "html",
@@ -9806,7 +9806,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Antikolinergik (antimuskarinik) memblokir reseptor muskarinik secara kompetitif sehingga mematikan rem parasimpatis. Atropin bersifat non-selektif terhadap semua subtipe reseptor muskarinik di berbagai organ, dengan blokade muskarinik jauh lebih besar daripada nikotinik. Trihexyphenidyl overdosis → Fisostigmin; Dantrolene & Botulinum toxin → lihat Bab 14.",
+   "explanation": "**Kenapa benar:** Toksin botulinum mencegah pelepasan asetilkolin dari ujung saraf motorik sehingga otot lumpuh sementara.\n**Opsi lain:** dantrolen bekerja di retikulum sarkoplasma, siklobenzaprin sentral, suksinilkolin depolarisasi reseptor, dan baklofen pada GABA-B.",
    "sources": [
     {
      "kind": "html",
@@ -9857,7 +9857,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Betanekol adalah agonis muskarinik selektif sehingga pada infus lambat hanya meningkatkan tonus kandung kemih, tanpa depolarisasi ganglion atau taut neuromuskular dan tanpa efek berarti pada denyut jantung.\n**Opsi lain:** depolarisasi ganglion dan neuromuscular junction adalah efek nikotinik, dan denyut jantung tidak bertambah pada dosis kecil karena betanekol lemah pada jantung.",
    "sources": [
     {
      "kind": "html",
@@ -9892,7 +9892,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pelepas (Releaser) — Amfetamin: masuk ujung saraf lalu memicu pelepasan norepinefrin (dan dopamin) dari neuron adrenergik sentral. Efeknya: kewaspadaan tinggi, euforia, menekan rasa lelah & lapar (sering disalahgunakan untuk tetap terjaga/kerja lama,; indikasi medis: ADHD & narkolepsi). Dosis tinggi → agitasi, psikosis, aritmia, kejang.",
+   "explanation": "**Kenapa benar:** Amfetamin melepaskan norepinefrin dan dopamin dari neuron sentral sehingga meningkatkan kewaspadaan dan menunda kelelahan, sehingga pilihan ini sesuai dengan soal.\n**Opsi lain:** tidak ada pilihan lain pada soal ini.\n**Catatan:** hanya satu pilihan yang tersedia di sumber; secara klinis amfetamin tidak dianjurkan tanpa indikasi medis karena adiktif dan berisiko aritmia.",
    "sources": [
     {
      "kind": "html",
@@ -9943,7 +9943,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Pralidoksim meregenerasi asetilkolinesterase yang terfosforilasi oleh organofosfat sehingga memulihkan fungsi enzim dan dipakai pada keracunan organofosfat.\n**Opsi lain:** ia bukan pelumpuh otot nondepolarisasi, bukan agonis nikotinik, bukan terapi miastenia (itu neostigmin), dan tidak menghambat asetilkolinesterase.",
    "sources": [
     {
      "kind": "html",
@@ -9994,7 +9994,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Fenilefrin (Phenylephrine) — Selektif α1 (TIDAK menstimulasi β1!) — ↑IP3 dan DAG → vasokonstriksi (TD naik → refleks bradikardi; pada pasien transplantasi jantung yang ter-denervasi, hampir tidak mengubah HR []!); stimulasi α1 otot radialis pupil → midriasis — Vasopresor hipotensi anestesi, dekongestan hidung (rebound congestion bila >3 hari/minggu), tetes mata midriatik.",
+   "explanation": "**Kenapa benar:** Stimulasi reseptor alfa-1 pada otot radialis pupil menimbulkan midriasis (dilatasi pupil), yang merupakan tanda khas aktivasi alfa.\n**Opsi lain:** bronkodilatasi dan vasodilatasi kulit adalah efek beta-2, takikardia dan sekresi renin adalah efek beta-1, dan diare bukan efek alfa; alfa justru menaikkan tahanan vaskuler.",
    "sources": [
     {
      "kind": "html",
@@ -10045,7 +10045,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Jantung transplantasi tidak memiliki persarafan sehingga refleks baroreseptor hilang; fenilefrin tidak merangsang beta-1 langsung, hanya menaikkan tekanan lewat alfa-1, sehingga denyut hampir tidak berubah.\n**Opsi lain:** epinefrin, isoproterenol, albuterol, dan norepinefrin merangsang reseptor beta-1 di jantung sehingga menaikkan denyut.",
    "sources": [
     {
      "kind": "html",
@@ -10096,7 +10096,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menurunkan tekanan intraokular pada glaukoma, mampu menembus kornea dan konjungtiva sehingga efektif dalam bentuk tetes mata.\n**Opsi lain:** jawaban yang tidak memuat keempat pernyataan melewatkan satu pernyataan yang benar.",
    "sources": [
     {
      "kind": "html",
@@ -10147,7 +10147,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Simpatis (\"Fight or flight\"): berasal dari torakolumbal, serabut preganglion pendek, memacu respons saat stres/olahraga (takikardi, bronkodilatasi, midriasis, penurunan motilitas usus, vasokonstriksi pembuluh darah ginjal/kulit → aliran darah ke ginjal turun!), memakai reseptor α1, α2, β1, β2, β3 (reseptor β3 di sel lemak berperan dalam lipolisis dan di kandung kemih).",
+   "explanation": "**Kenapa benar:** Simpatis menyempitkan pembuluh ginjal dan kulit lewat alfa-1 sehingga aliran darah ke ginjal turun saat lari, dan darah dialihkan ke otot rangka.\n**Opsi lain:** penurunan motilitas usus halus, takikardia, midriasis, dan bronkodilatasi adalah respons simpatis normal.",
    "sources": [
     {
      "kind": "html",
@@ -10198,7 +10198,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Efedrin (Ephedrine) — Mixed-acting (langsung α/β + tidak langsung rilis NE) — Efektif oral, tembus BBB (stimulasi SSP — bukan depresi!), naikkan TD & takikardi, mudah menimbulkan takifilaksis pada pemberian berulang — Hipotensi anestesi spinal, dekongestan (pseudoefedrin).",
+   "explanation": "**Kenapa benar:** Efedrin melepaskan norepinefrin dan juga merangsang reseptor langsung, sehingga menaikkan tekanan darah dan denyut serta mudah menimbulkan takifilaksis pada pemberian berulang.\n**Opsi lain:** efedrin menembus otak dan menstimulasi susunan saraf pusat, bukan menekannya, sehingga pernyataan depresi SSP salah.",
    "sources": [
     {
      "kind": "html",
@@ -10249,7 +10249,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Parasimpatomimetik (kolinomimetik) meniru kerja asetilkolin lewat dua jalan: (1) kerja langsung (mengikat langsung reseptor muskarinik/nikotinik: betanekol, karbakol, metakolin, pilokarpin) dan (2) kerja tidak langsung (menghambat enzim asetilkolinesterase / AChE agar ACh menumpuk: reversibel = edrofonium, neostigmin/prostigmin, fisostigmin, rivastigmin; ireversibel = organofosfat seperti paration & malation). Glaukoma sudut tertutup / TIO tinggi: Pilokarpin; xerostomia pascaradiasi = Pilocarpin.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga iris menjauh dari sudut bilik mata dan cairan akuos mengalir keluar lewat jaringan trabekular, menurunkan tekanan intraokular pada glaukoma sudut tertutup.\n**Opsi lain:** atropin, hiosiamin, hioscin, homatropin, dan skopolamin melebarkan pupil dan dapat mencetuskan serangan sudut tertutup; fenilefrin dan fenilpropanolamin juga midriatik; betanekol, karbakol, heksametonium, edrofonium, dan metakolin tidak dipakai sebagai tetes mata glaukoma.",
    "sources": [
     {
      "kind": "html",
@@ -10351,7 +10351,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Parathion dan organofosfat menghambat asetilkolinesterase; pralidoksim meregenerasi enzim sebelum ikatan menua sehingga efek toksik awal dapat berkurang.\n**Opsi lain:** parathion diaktifkan menjadi paraoxon, bukan diinaktivasi; ia lebih toksik daripada malation; kurang persisten dibanding DDT; dan diserap baik lewat kulit dan paru.",
    "sources": [
     {
      "kind": "html",
@@ -10402,7 +10402,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Epinefrin (Adrenalin) — α1 = α2, β1 = β2 — Vasokonstriksi (α1), kardiostimulan (β1), bronkodilatasi (β2), glikogenolisis via ↑cAMP. Bekerja sebagai antagonis fisiologis terhadap histamin! — Lini pertama (DOC) SYOK ANAFILAKTIK (IM 0,3-0,5 mg 1:1000), henti jantung, perpanjang anestetik lokal.",
+   "explanation": "**Kenapa benar:** Epinefrin menimbulkan vasokonstriksi dan bronkodilatasi lewat reseptor alfa dan beta yang berlawanan dengan efek histamin (vasodilatasi dan bronkospasme) di reseptor lain, yaitu antagonisme fisiologis.\n**Opsi lain:** curah jantung naik lewat beta-1, bukan alfa-1; bronkodilatasi lewat beta-2, bukan beta-1; alfa-2 presinaps menurunkan pelepasan norepinefrin; dan denyut naik karena stimulasi beta-1, bukan karena kompensasi kapasitas vena.",
    "sources": [
     {
      "kind": "html",
@@ -10453,7 +10453,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neostigmin (Prostigmin) — Tidak langsung reversibel (amina kuartener, tidak tembus BBB) — Terapi Myasthenia gravis (meningkatkan kontraksi otot di NMJ lewat hambatan AChE) — Efek mirip ACh di M & N.",
+   "explanation": "**Kenapa benar:** Neostigmin adalah penghambat asetilkolinesterase reversibel sehingga asetilkolin menumpuk di taut neuromuskular dan menguatkan kontraksi pada miastenia gravis.\n**Opsi lain:** MAO dan COMT menguraikan katekolamin, kolin asetiltransferase mensintesis asetilkolin, dan dopa dekarboksilase mensintesis dopamin, sehingga bukan target neostigmin.",
    "sources": [
     {
      "kind": "html",
@@ -10504,7 +10504,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "β-bloker Gen 1 (non-selektif β1+β2) — Propranolol, Timolol, pindolol (ISA), sotalol — Hipertensi, angina, aritmia, profilaksis migrain, glaukoma (Timolol tetes mata → menurunkan sekresi aqueous humor dari epitel siliaris) — Gagal jantung akut, bradikardia, blok AV, serangan asma berat (KI asma/PPOK!), menyamarkan gejala hipoglikemia (takikardia/tremor) pada pasien DM, sedasi/depresi.",
+   "explanation": "**Kenapa benar:** Timolol adalah beta-blocker nonselektif yang menurunkan produksi cairan akuos oleh epitel siliaris, sehingga tekanan intraokular turun; ia dipakai sebagai tetes mata.\n**Opsi lain:** timolol bukan sediaan oral untuk glaukoma, tidak menyebabkan midriasis, dan tidak selektif beta-1 maupun beta-2.",
    "sources": [
     {
      "kind": "html",
@@ -10606,7 +10606,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Fenilefrin (Phenylephrine) — Selektif α1 (TIDAK menstimulasi β1!) — ↑IP3 dan DAG → vasokonstriksi (TD naik → refleks bradikardi; pada pasien transplantasi jantung yang ter-denervasi, hampir tidak mengubah HR []!); stimulasi α1 otot radialis pupil → midriasis — Vasopresor hipotensi anestesi, dekongestan hidung (rebound congestion bila >3 hari/minggu), tetes mata midriatik.",
+   "explanation": "**Kenapa benar:** Fenilefrin adalah agonis alfa-1 selektif; rangsang reseptor alfa-1 pada otot radialis pupil menyebabkan otot tersebut berkontraksi sehingga pupil melebar (midriasis).\n**Opsi lain:** otot sfingter pupil dipersarafi parasimpatis (muskarinik) dan menyempitkan pupil, otot siliaris mengatur akomodasi, dan otot sirkular adalah nama lain sfingter; fenilefrin mengurangi mata merah lewat vasokonstriksi, bukan lewat otot siliaris.",
    "sources": [
     {
      "kind": "html",
@@ -10657,7 +10657,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Reseptor alfa-1 berpasangan dengan protein Gq yang mengaktifkan fosfolipase C sehingga IP3 dan DAG meningkat, kalsium intrasel naik, dan otot polos berkontraksi.\n**Opsi lain:** penurunan IP3, penurunan kalsium, dan pengurangan retikulum sarkoplasma berlawanan arah; cAMP rendah adalah jalur alfa-2 (Gi), bukan alfa-1.",
    "sources": [
     {
      "kind": "html",
@@ -11371,7 +11371,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36). Syok anafilaktik: obat pilihan pertama = Epinefrin / Adrenaline, mekanisme = Antagonis fisiologis terhadap histamin, afinitas reseptor = α1 = α2, β1 = β2.",
+   "explanation": "**Kenapa benar:** Epinefrin adalah lini pertama syok anafilaksis: vasokonstriksi alfa-1 menaikkan tekanan darah, stimulasi beta-1 menguatkan jantung, dan bronkodilatasi beta-2 meredakan mengi, sehingga ketiga masalah syok teratasi serentak.\n**Opsi lain:** antihistamin dan glukokortikoid bekerja lambat dan hanya pendukung; fenilefrin, norepinefrin, dan efedrin hanya vasopresor tanpa bronkodilatasi cukup; isoproterenol memperberat hipotensi karena vasodilatasi; histamin memperburuk.",
    "sources": [
     {
      "kind": "html",
@@ -11473,7 +11473,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Agonis α1 & Fenilefrin: transduksi sinyal α1 = Meningkatkan IP3 dan DAG; midriasis lewat α1 otot radialis pupil; vasopresor tanpa stimulasi β1 = Phenylephrine; efek terkecil pada HR pasien transplantasi jantung = Phenylephrine.",
+   "explanation": "**Kenapa benar:** Reseptor alfa-1 berpasangan dengan protein Gq yang mengaktifkan fosfolipase C sehingga IP3 dan DAG meningkat, kalsium intrasel naik, dan otot polos berkontraksi.\n**Opsi lain:** penurunan IP3, penurunan kalsium, dan pengurangan retikulum sarkoplasma berlawanan arah; cAMP rendah adalah jalur alfa-2 (Gi), bukan alfa-1.",
    "sources": [
     {
      "kind": "html",
