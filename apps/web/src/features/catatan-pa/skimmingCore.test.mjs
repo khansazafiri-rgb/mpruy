@@ -35,3 +35,19 @@ test('saved answers are checked against actual options; each account and exam ha
   assert.equal(packetById('fk-uab').slug, 'uab');
   assert.equal(packetById('constructor'), null);
 });
+test('shuffle keeps every question/option, is deterministic, and spares letter-referencing options', async () => {
+  const { shuffleQuestions, displayOptions, canShuffleOptions } = await import('./skimmingCore.js');
+  const many = Array.from({ length: 30 }, (_, i) => ({ ...questions[0], id: `q${i}` }));
+  assert.equal(shuffleQuestions(many, 0), many);
+  const a = shuffleQuestions(many, 7); const b = shuffleQuestions(many, 7);
+  assert.deepEqual(a.map((q) => q.id), b.map((q) => q.id));
+  assert.deepEqual([...a.map((q) => q.id)].sort(), many.map((q) => q.id).sort());
+  const q = { id: 'x', answer: 'C', options: ['A', 'B', 'C', 'D', 'E'].map((l) => ({ label: l, text: `teks ${l}` })) };
+  const d = displayOptions(q, 12345);
+  assert.deepEqual(d.map((o) => o.shown), ['A', 'B', 'C', 'D', 'E']);
+  assert.deepEqual(d.map((o) => o.label).sort(), ['A', 'B', 'C', 'D', 'E']);
+  assert.equal(d.find((o) => o.label === 'C').text, 'teks C');
+  assert.deepEqual(displayOptions(q, 0).map((o) => o.label), ['A', 'B', 'C', 'D', 'E']);
+  assert.equal(canShuffleOptions({ options: [{ label: 'A', text: 'x' }, { label: 'B', text: 'A dan B benar' }] }), false);
+  assert.equal(canShuffleOptions({ options: [{ label: 'A', text: 'x' }, { label: 'B', text: 'Semua jawaban benar' }] }), false);
+});

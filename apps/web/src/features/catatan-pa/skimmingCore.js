@@ -44,3 +44,26 @@ export function packetStats(questions, saved = {}) {
   return { total: questions.length, answered, right, wrong, ungraded };
 }
 export const storageKey = (userId, packetId) => `medcoel.skimming.v1.${encodeURIComponent(userId || 'anon')}.${packetId}`;
+
+// Acak deterministik (seed 0 = tidak diacak). Dipakai untuk urutan soal dan urutan opsi.
+function rng(seed) {
+  let a = (seed >>> 0) || 1;
+  return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+const hashStr = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i += 1) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
+function shuffled(list, seed) {
+  const out = [...list]; const r = rng(seed);
+  for (let i = out.length - 1; i > 0; i -= 1) { const j = Math.floor(r() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; }
+  return out;
+}
+export const shuffleQuestions = (questions, seed) => (seed ? shuffled(questions, seed) : questions);
+// Opsi yang merujuk opsi lain ("A dan B benar", "semua benar", "semua di atas") tidak boleh dipindah.
+const REFERS = /\b[A-E]\b\s*(?:,|dan|&|\/|atau)\s*\b[A-E]\b|\b(?:semua|seluruh)\b[^.]{0,30}\b(?:benar|salah|di atas|diatas)\b|\btidak ada\b[^.]{0,20}\b(?:di atas|diatas|benar)\b|\b(?:all|none) of the above\b|\bsemua (?:jawaban|pilihan|opsi)\b/i;
+export function canShuffleOptions(q) {
+  return (q.options?.length || 0) > 1 && !q.options.some((o) => REFERS.test(String(o.text || '')));
+}
+// Kembalikan opsi dalam urutan tampil; setiap opsi membawa `shown` (huruf yang tampil) dan `label` asli (untuk kunci).
+export function displayOptions(q, seed) {
+  const list = seed && canShuffleOptions(q) ? shuffled(q.options, seed ^ hashStr(q.id)) : q.options;
+  return list.map((o, i) => ({ ...o, shown: seed && canShuffleOptions(q) ? String.fromCharCode(65 + i) : o.label }));
+}
