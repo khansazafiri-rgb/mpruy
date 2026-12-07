@@ -4113,7 +4113,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Epilepsi (menyerang ~1% populasi dunia) terjadi akibat letupan listrik berlebihan dan sinkron dari neuron otak. Obat antikejang (OAE) menenangkan otak melalui tiga strategi besar: (1) meningkatkan inhibisi GABAergik, (2) menurunkan eksitasi glutamatergik, atau (3) memodifikasi kanal ion (terutama blokade kanal Na⁺ cepat atau kanal Ca²⁺ tipe-T di talamus). Vigabatrin — Menghambat enzim GABA-transaminase secara ireversibel → meningkatkan neurotransmisi inhibitorik GABA — Spasme infantil, kejang fokal refrakter — Slide 8 & Katzung — Defek lapang pandang permanen.",
+   "explanation": "**Kenapa benar:** Vigabatrin menghambat GABA transaminase secara ireversibel sehingga GABA di otak naik dan neurotransmisi inhibitorik bertambah.\n**Opsi lain:** Fenitoin menghambat kanal natrium. Levetirasetam berikatan dengan SV2A. Felbamat memblok NMDA dan memodulasi GABA tetapi tidak dipilih sebagai peningkat inhibisi utama. Perampanel memblok reseptor AMPA (eksitatorik).",
    "sources": [
     {
      "kind": "html",
@@ -4164,7 +4164,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diazepam & Fenobarbital — Potensiasi reseptor GABA-A — Diazepam IV = lini pertama status epileptikus; Diazepam rektal = kejang demam akut di rumah; Diazepam / Fenobarbital = cegah kambuh kejang demam — Diazepam sangat lipofilik, cepat masuk otak; Primidon dimetabolisme menjadi fenobarbital (metabolit aktif dengan aktivitas sama!) — Sedasi, depresi napas; teratogenik bila dipakai hamil.",
+   "explanation": "**Kenapa benar:** Kejang demam sederhana yang sedang berlangsung ditangani dengan benzodiazepin rektal. Diazepam rektal diserap cepat lewat mukosa rektum dan dapat diberikan ibu di rumah.\n**Opsi lain:** Karbamazepin, valproat, fenitoin, dan fenobarbital tidak tersedia sebagai sediaan rektal untuk kejang akut, atau mula kerjanya terlalu lambat. Obat jangka panjang tidak dipakai untuk kejang demam sederhana.",
    "sources": [
     {
      "kind": "html",
@@ -4215,7 +4215,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Toksin Botulinum (Botox) — Memotong protein SNAP-25 → menghambat pelepasan vesikel asetilkolin (ACh) di ujung saraf (juga hambat glutamat, CGRP, substansi P) — Spastisitas fokal, distonia, nyeri kronis/migrain — Disuntik lokal; tidak mencapai sirkulasi perifer pada dosis anjuran.",
+   "explanation": "**Kenapa benar:** Hanya diazepam yang bersifat anti-cemas dan juga melemaskan otot lewat GABA-A, sehingga pernyataan (4) saja yang benar.\n**Opsi lain:** Dantrolen bekerja langsung pada otot dengan menghambat pelepasan kalsium dari retikulum sarkoplasma. Botox memblok pelepasan asetilkolin di taut saraf-otot. Baklofen adalah agonis GABA-B untuk spastisitas. Ketiganya tidak berefek ansiolitik.",
    "sources": [
     {
      "kind": "html",
@@ -4266,7 +4266,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Metadon: campuran rasemik, agonis penuh reseptor µ sintetik (bukan fenantren), t½ panjang → toleransi muncul lebih lambat, insidensi adiksi lebih rendah, dan gejala putus obat (withdrawal syndrome) lebih ringan dibanding morfin/heroin → dipakai untuk terapi substitusi adiksi morfin/heroin.",
+   "explanation": "**Kenapa benar:** Metadon adalah agonis penuh reseptor mu dengan waktu paruh panjang, bioavailabilitas oral baik, sehingga dipakai untuk substitusi dan detoksifikasi adiksi morfin atau heroin.\n**Opsi lain:** Metadon sintetik, bukan semisintetik dan bukan fenantren. Ia tetap menimbulkan konstipasi. Ia agonis penuh, bukan parsial (buprenorfin yang agonis parsial).",
    "sources": [
     {
      "kind": "html",
@@ -4317,7 +4317,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Depresi melibatkan gejala afektif (sedih, hilang minat), kognitif (sulit konsentrasi, rasa bersalah, pikiran bunuh diri), dan fisik (insomnia, nafsu makan/BB turun, lelah) selama minimal 2 minggu. NaSSA — Mirtazapine — Antagonis α2 presinaps + blok 5-HT2/5-HT3 — Sedasi dan peningkatan nafsu makan/berat badan (cocok untuk depresi + insomnia + BB turun).",
+   "explanation": "**Kenapa benar:** Fluoksetin (SSRI) dan imipramin (trisiklik) adalah antidepresan. Keduanya meningkatkan kadar serotonin atau norepinefrin di sinaps.\n**Opsi lain:** Karbamazepin, fenitoin, dan gabapentin adalah antiepilepsi dan bukan terapi depresi (karbamazepin hanya dipakai sebagai penstabil mood pada bipolar).",
    "sources": [
     {
      "kind": "html",
@@ -4368,7 +4368,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sistem saraf pusat (SSP/CNS) bekerja melalui keseimbangan dua jenis sinyal antarneuron: eksitatorik (terutama glutamat yang memasukkan Na⁺) dan inhibitorik (terutama GABA yang memasukkan Cl⁻ dan glisin di medula spinalis). Diazepam: metabolit aktif panjang, tembus plasenta & ASI, turunkan dosis pada lansia (2 mg 1×/hari).",
+   "explanation": "**Kenapa benar:** Diazepam bersifat lipofilik dan metabolit aktifnya diekskresi ke ASI, sehingga bayi dapat sedasi.\n**Opsi lain:** Diazepam tidak aman pada kehamilan karena risiko malformasi dan sindrom putus obat neonatus. Ia tidak menurunkan ambang nyeri. Ia justru melemaskan otot. Ia termasuk benzodiazepin, bukan barbiturat.",
    "sources": [
     {
      "kind": "html",
@@ -4419,7 +4419,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Asam Valproat (Valproic acid) — Mekanisme multipel: blok kanal Na⁺, blok NMDA, fasilitasi GABA (glutamat dekarboksilase), blok Ca²⁺ tipe-T — Spektrum terluas (mixed epilepsy): tonik-klonik, fokal, absence, mioklonik; juga bipolar disorder, profilaksis migrain, status epileptikus (bukan EPS!) — Absorpsi oral baik (melambat dengan makanan), puncak 2 jam, ikatan protein 90% — Hepatotoksik, peningkatan berat badan, alopesia, teratogenik berat (spina bifida/defek tuba neuralis).",
+   "explanation": "**Kenapa benar:** Absans diobati dengan etosuksimid (blok kanal kalsium tipe T di talamus) atau asam valproat yang berspektrum luas.\n**Opsi lain:** Karbamazepin dan gabapentin dapat memperburuk absans atau tidak efektif, sehingga (1) dan (3) tidak dipilih.",
    "sources": [
     {
      "kind": "html",
@@ -4470,7 +4470,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Diazepam & Fenobarbital — Potensiasi reseptor GABA-A — Diazepam IV = lini pertama status epileptikus; Diazepam rektal = kejang demam akut di rumah; Diazepam / Fenobarbital = cegah kambuh kejang demam — Diazepam sangat lipofilik, cepat masuk otak; Primidon dimetabolisme menjadi fenobarbital (metabolit aktif dengan aktivitas sama!) — Sedasi, depresi napas; teratogenik bila dipakai hamil.",
+   "explanation": "**Kenapa benar:** Primidon dimetabolisme menjadi fenobarbital dan feniletilmalonamid yang sama-sama antikonvulsan aktif, sehingga aktivitas metabolit setara obat induk.\n**Opsi lain:** Kortisol adalah hormon aktif tanpa metabolit setara. Fenasetin menjadi parasetamol yang berbeda profilnya dengan obat induk. Efedrin diekskresi sebagian besar utuh.\n**Catatan:** Prednison adalah prodrug yang menjadi prednisolon aktif, sehingga bisa ambigu; kunci memilih primidon.",
    "sources": [
     {
      "kind": "html",
@@ -4521,7 +4521,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Skrining wajib: skrining gangguan bipolar (monoterapi antidepresan dapat memicu manic switch) dan risiko bunuh diri. Jangan menghentikan antidepresan mendadak (lakukan tapering agar tidak terjadi gejala putus obat seperti pusing, gejala mirip flu, sensasi tersengat listrik, slide 70).",
+   "explanation": "**Kenapa benar:** Soal bergantung pada gambar skema yang tidak terlampir. Secara konsep: bupropion menghambat ambilan dopamin dan norepinefrin, fenelzin menghambat MAO, amitriptilin menghambat ambilan serotonin dan norepinefrin, dan fluoksetin menghambat ambilan serotonin; levodopa diubah menjadi dopamin, selegilin memblok MAO-B, tolkapon memblok COMT, dan pramipeksol serta ropinirol adalah agonis D2.\n**Opsi lain:** Tanpa gambar, nomor yang menunjuk tiap lokasi mekanisme tidak dapat diverifikasi.\n**Catatan:** Kunci belum ditetapkan di sumber. Gambar skema tidak terlampir sehingga soal tidak dapat dinilai.",
    "sources": [
     {
      "kind": "html",
@@ -4572,7 +4572,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Inhibitor COMT — Entacapone, opicapone, tolcapone (sentral + perifer) — Memperpanjang kerja levodopa (tidak efektif sebagai monoterapi); atasi wearing-off — Meningkatkan diskinesia; entacapone → diare & urin oranye-cokelat; tolcapone → hepatotoksisitas berat (pantau fungsi hati).",
+   "explanation": "**Kenapa benar:** Soal bergantung pada gambar skema yang tidak terlampir. Secara konsep: bupropion menghambat ambilan dopamin dan norepinefrin, fenelzin menghambat MAO, amitriptilin menghambat ambilan serotonin dan norepinefrin, dan fluoksetin menghambat ambilan serotonin; levodopa diubah menjadi dopamin, selegilin memblok MAO-B, tolkapon memblok COMT, dan pramipeksol serta ropinirol adalah agonis D2.\n**Opsi lain:** Tanpa gambar, nomor yang menunjuk tiap lokasi mekanisme tidak dapat diverifikasi.\n**Catatan:** Kunci belum ditetapkan di sumber. Gambar skema tidak terlampir sehingga soal tidak dapat dinilai.",
    "sources": [
     {
      "kind": "html",
@@ -4623,7 +4623,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Anestetik lokal memblokir hantaran impuls saraf secara reversibel di daerah sekitar suntikan (tanpa menghilangkan kesadaran), sedangkan anestetik inhalasi dihirup lewat paru lalu masuk darah menuju otak untuk menghasilkan anestesi umum. Mekanisme kerja utama: memblokir voltage-gated sodium (Na⁺) channel dari sisi intrasel membran akson → mencegah depolarisasi dan perambatan potensial aksi saraf nyeri.",
+   "explanation": "**Kenapa benar:** Anestetik lokal memblok kanal natrium berpintu voltase dari dalam sel sehingga potensial aksi saraf sensorik tidak terbentuk dan nyeri tidak dihantarkan.\n**Opsi lain:** Kanal kalsium dan kalium berpintu voltase bukan target utamanya. Kanal natrium berpintu ligan adalah reseptor nikotinik. Kanal klorida GABA-A adalah target benzodiazepin dan barbiturat.",
    "sources": [
     {
      "kind": "html",
@@ -4674,7 +4674,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sistem saraf pusat (SSP/CNS) bekerja melalui keseimbangan dua jenis sinyal antarneuron: eksitatorik (terutama glutamat yang memasukkan Na⁺) dan inhibitorik (terutama GABA yang memasukkan Cl⁻ dan glisin di medula spinalis). Tiopental (barbiturat sangat lipofilik, Katzung hal. 142): cepat masuk otak lalu cepat terdistribusi ulang → dipakai sebagai anestetik umum intravena.",
+   "explanation": "**Kenapa benar:** Tiopental adalah barbiturat kerja sangat singkat yang diberikan IV untuk induksi anestesi umum.\n**Opsi lain:** Bipolar diterapi litium atau valproat. ADHD diterapi metilfenidat. Antidepresan bukan indikasi tiopental. Kejang demam kompleks dirawat dengan antikonvulsan lain, bukan tiopental.",
    "sources": [
     {
      "kind": "html",
@@ -4725,7 +4725,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem saraf pusat (SSP/CNS) bekerja melalui keseimbangan dua jenis sinyal antarneuron: eksitatorik (terutama glutamat yang memasukkan Na⁺) dan inhibitorik (terutama GABA yang memasukkan Cl⁻ dan glisin di medula spinalis). Rute intranasal: obat sedatif/narkotik lewat mukosa nasal bekerja lebih cepat daripada oral karena distribusi langsung ke sistem saraf pusat (menghindari first-pass metabolism).",
+   "explanation": "**Kenapa benar:** Melalui mukosa hidung, obat lipofilik masuk ke jalur saraf olfaktorius dan trigeminal sehingga langsung menuju SSP tanpa melewati hati dan sebagian melewati sawar darah otak, jadi mula kerjanya lebih cepat daripada oral.\n**Opsi lain:** Absorpsi transneural justru dapat terjadi. Absorpsi lewat saluran cerna adalah rute oral, bukan nasal.\n**Catatan:** Vaskularisasi nasal yang kaya juga mempercepat absorpsi; kunci memilih distribusi langsung ke SSP.",
    "sources": [
     {
      "kind": "html",
@@ -4776,7 +4776,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Metadon: campuran rasemik, agonis penuh reseptor µ sintetik (bukan fenantren), t½ panjang → toleransi muncul lebih lambat, insidensi adiksi lebih rendah, dan gejala putus obat (withdrawal syndrome) lebih ringan dibanding morfin/heroin → dipakai untuk terapi substitusi adiksi morfin/heroin.",
+   "explanation": "**Kenapa benar:** Metadon adalah agonis penuh mu dengan waktu paruh panjang dan kerja oral, sehingga memberi efek stabil yang meredam gejala putus obat heroin dengan lebih ringan dan dapat diturunkan bertahap.\n**Opsi lain:** Campuran agonis-antagonis dan agonis parsial adalah sifat pentazosin dan buprenorfin, bukan metadon. Depresi napas tetap ada. Strukturnya berbeda dari heroin.",
    "sources": [
     {
      "kind": "html",
@@ -4827,7 +4827,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "SSRI (lini pertama) — Fluoxetine, sertraline, escitalopram, citalopram, paroxetine, fluvoxamine — Menghambat transporter SERT secara selektif (naikkan 5-HT) — Mual, diare, gangguan tidur, disfungsi seksual, sindrom serotonin, hiponatremia (lansia), risiko perdarahan (+ NSAID/antikoagulan). Fluoxetine t½ sangat panjang → gejala putus obat paling ringan.",
+   "explanation": "**Kenapa benar:** Fluoksetin (SSRI) dan imipramin (trisiklik) adalah antidepresan. Keduanya meningkatkan kadar serotonin atau norepinefrin di sinaps.\n**Opsi lain:** Karbamazepin, fenitoin, dan gabapentin adalah antiepilepsi dan bukan terapi depresi (karbamazepin hanya dipakai sebagai penstabil mood pada bipolar).",
    "sources": [
     {
      "kind": "html",
@@ -4878,7 +4878,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Psikosis (seperti skizofrenia) ditandai waham, halusinasi, dan pikiran kacau akibat hiperaktivitas dopamin di jalur mesolimbik (reseptor D2), stimulasi serotonin 5-HT2A, dan hipofungsi reseptor glutamat NMDA. Obat antipsikotik meredakan gejala psikotik, memperbaiki mood, menurunkan kecemasan, dan memperbaiki gangguan tidur. Indikasi non-psikiatri: antiemetik, pruritus (fenotiazin), neuroleptanestesi. Tipikal: blok D2 kuat → tinggi EPS, efektif gejala positif.",
+   "explanation": "**Kenapa benar:** Haloperidol adalah antipsikotik tipikal (butirofenon) yang kuat memblok D2.\n**Opsi lain:** Karena D2 kuat, efek ekstrapiramidalnya sering. Blokade serotonin lebih kecil daripada dopamin (kebalikan atipikal). Ia antagonis D2, bukan agonis parsial. Bioavailabilitas oralnya cukup baik, sehingga injeksi bukan keharusan.",
    "sources": [
     {
      "kind": "html",
@@ -4929,7 +4929,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Penyakit Parkinson terjadi akibat degenerasi neuron dopaminergik di substansia nigra pars kompakta yang menuju striatum (jalur nigrostriatal). Levodopa + carbidopa: carbidopa menghambat dopa dekarboksilase di perifer agar lebih banyak levodopa masuk otak dan mengurangi mual/hipotensi.",
+   "explanation": "**Kenapa benar:** Karbidopa menghambat dopa dekarboksilase di perifer tanpa menembus otak, sehingga lebih banyak levodopa sampai ke otak dan efek samping perifer (mual, hipotensi) berkurang.\n**Opsi lain:** Karbidopa tidak menaikkan absorpsi levodopa. Ia tidak menghambat enzim di otak karena tidak menembus sawar darah otak. Ia tidak menghambat ekskresi levodopa. COMT dihambat entakapon dan tolkapon, bukan karbidopa.",
    "sources": [
     {
      "kind": "html",
@@ -4980,7 +4980,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Terapi abortif (menghentikan serangan akut): Triptan (sumatriptan — agonis selektif 5-HT1B/1D yang menyebabkan vasokonstriksi pembuluh darah serebral), ergotamin (alkaloid ergot), dan OAINS (ibuprofen, naproksen) untuk serangan ringan-sedang yang tak mempan parasetamol.",
+   "explanation": "**Kenapa benar:** Migrain sedang yang tidak membaik dengan parasetamol dapat diatasi dengan NSAID seperti ibuprofen sebagai terapi abortif.\n**Opsi lain:** Amitriptilin, propranolol, dan asam valproat adalah obat profilaksis, bukan untuk serangan akut. Kodein (opioid) tidak dianjurkan untuk migrain. Selain itu valproat dan estrogen kontrasepsi menambah pertimbangan keamanan.",
    "sources": [
     {
      "kind": "html",
@@ -5031,7 +5031,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diazepam (Valium): absorpsi oral > 90% (puncak 1-1,5 jam), ikatan protein 98%, dimetabolisme CYP3A4 & 2C19 menjadi metabolit aktif berumur panjang (N-desmetildiazepam, t½ > 40 jam → temazepam → oxazepam). Jangan diberikan pada bayi < 6 bulan. Pada geriatri/lansia, klirens hati menurun sehingga dosis harus diturunkan menjadi 2-2,5 mg 1×/hari atau 2×/hari (untuk hipnotik cukup 2 mg 1×/hari sebelum tidur).",
+   "explanation": "**Kenapa benar:** Pada usia lanjut klirens obat dan metabolisme hati menurun serta SSP lebih sensitif, sehingga dosis diazepam harus diturunkan untuk menghindari sedasi berlebihan, jatuh, dan kebingungan.\n**Opsi lain:** Menaikkan dosis memperburuk risiko. Waktu minum terhadap makan tidak menentukan keamanan. Tidak perlu menambah antidepresan, yang menambah depresi SSP.",
    "sources": [
     {
      "kind": "html",
@@ -5082,7 +5082,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Psikosis (seperti skizofrenia) ditandai waham, halusinasi, dan pikiran kacau akibat hiperaktivitas dopamin di jalur mesolimbik (reseptor D2), stimulasi serotonin 5-HT2A, dan hipofungsi reseptor glutamat NMDA. Obat antipsikotik meredakan gejala psikotik, memperbaiki mood, menurunkan kecemasan, dan memperbaiki gangguan tidur. Indikasi non-psikiatri: antiemetik, pruritus (fenotiazin), neuroleptanestesi.",
+   "explanation": "**Kenapa benar:** Efek utama antipsikotik adalah menurunkan gejala psikotik. Blokade H1 dan alfa-1 memberi efek sedatif sehingga tidur membaik, rasa cemas menurun, dan mood lebih stabil pada beberapa pasien.\n**Opsi lain:** Efek terhadap cemas, mood, dan tidur bersifat tambahan, bukan indikasi utama.\n**Catatan:** Efek tambahan tersebut tidak spesifik; kunci semua benar mengandalkan efek sedatif dan stabilisasi mood.",
    "sources": [
     {
      "kind": "html",
@@ -5133,7 +5133,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Asam Valproat (Valproic acid) — Mekanisme multipel: blok kanal Na⁺, blok NMDA, fasilitasi GABA (glutamat dekarboksilase), blok Ca²⁺ tipe-T — Spektrum terluas (mixed epilepsy): tonik-klonik, fokal, absence, mioklonik; juga bipolar disorder, profilaksis migrain, status epileptikus (bukan EPS!) — Absorpsi oral baik (melambat dengan makanan), puncak 2 jam, ikatan protein 90% — Hepatotoksik, peningkatan berat badan, alopesia, teratogenik berat (spina bifida/defek tuba neuralis).",
+   "explanation": "**Kenapa benar:** Asam valproat dipakai untuk bipolar, profilaksis migrain, status epileptikus, dan absans. Sindrom ekstrapiramidal adalah efek samping antipsikotik, bukan indikasi valproat.\n**Opsi lain:** Empat pilihan lain adalah indikasi valproat yang diakui.",
    "sources": [
     {
      "kind": "html",
@@ -5184,7 +5184,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sistem saraf pusat (SSP/CNS) bekerja melalui keseimbangan dua jenis sinyal antarneuron: eksitatorik (terutama glutamat yang memasukkan Na⁺) dan inhibitorik (terutama GABA yang memasukkan Cl⁻ dan glisin di medula spinalis). Rute intranasal: obat sedatif/narkotik lewat mukosa nasal bekerja lebih cepat daripada oral karena distribusi langsung ke sistem saraf pusat (menghindari first-pass metabolism).",
+   "explanation": "**Kenapa benar:** Melalui mukosa hidung, obat lipofilik masuk ke jalur saraf olfaktorius dan trigeminal sehingga langsung menuju SSP tanpa melewati hati dan sebagian melewati sawar darah otak, jadi mula kerjanya lebih cepat daripada oral.\n**Opsi lain:** Absorpsi transneural justru dapat terjadi. Absorpsi lewat saluran cerna adalah rute oral, bukan nasal.\n**Catatan:** Vaskularisasi nasal yang kaya juga mempercepat absorpsi; kunci memilih distribusi langsung ke SSP.",
    "sources": [
     {
      "kind": "html",
@@ -5235,7 +5235,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sistem saraf pusat (SSP/CNS) bekerja melalui keseimbangan dua jenis sinyal antarneuron: eksitatorik (terutama glutamat yang memasukkan Na⁺) dan inhibitorik (terutama GABA yang memasukkan Cl⁻ dan glisin di medula spinalis). Lima kegunaan klinis utama benzodiazepin: sedasi/ansiolitik, hipnosis (insomnia), anestesia, antikonvulsan (termasuk status epileptikus), dan relaksan otot rangka (muscle relaxant).",
+   "explanation": "**Kenapa benar:** Benzodiazepin bekerja memperkuat GABA-A sehingga bersifat antikonvulsan dan menurunkan tonus otot (pelemas otot).\n**Opsi lain:** Benzodiazepin tidak berefek antidepresan karena tidak menghambat ambilan monoamin. Tidak berefek antipsikotik karena tidak memblok D2.",
    "sources": [
     {
      "kind": "html",
@@ -5286,7 +5286,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Contoh & dosis — Fenotiazin (chlorpromazine 300-1000 mg/hari, perfenazin, trifluoperazin, fluphenazine, thioridazine), Tioksanten, Butirofenon — Risperidone (2-8 mg), olanzapine (10-30 mg), clozapine (150-600 mg), quetiapine (300-800 mg), aripiprazole (10-30 mg), paliperidone, ziprasidone, zotepin.",
+   "explanation": "**Kenapa benar:** Risperidon dan haloperidol memiliki afinitas D2 tinggi sehingga blokade nigrostriatal menimbulkan efek ekstrapiramidal.\n**Opsi lain:** Olanzapin dan klozapin adalah atipikal dengan afinitas D2 yang lemah dan blokade 5-HT2A kuat, sehingga efek ekstrapiramidalnya jarang.",
    "sources": [
     {
      "kind": "html",
@@ -5337,7 +5337,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Opioid berasal dari getah Papaver somniferum (opium) dan mencakup agonis penuh, agonis parsial, serta antagonis. Metadon = substitusi adiksi morfin/heroin (withdrawal lebih ringan); nalokson (IV, 1-2 jam) = antidotum overdosis opioid; loperamid = opioid perifer (tidak tembus BBB, risiko ileus paralitik).",
+   "explanation": "**Kenapa benar:** Nalokson adalah antagonis kompetitif reseptor opioid yang membalikkan depresi napas akibat overdosis morfin.\n**Opsi lain:** Fentanil, kodein, dan metadon adalah agonis opioid yang menambah toksisitas. Papaverin adalah spasmolitik otot polos, bukan antidot.",
    "sources": [
     {
      "kind": "html",
@@ -5388,7 +5388,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Agonis dopamin — Non-ergot: pramipexole, ropinirole, rotigotine (patch), apomorphine (rescue OFF). Ergot: bromocriptine — Stimulasi langsung reseptor D2/D3 tanpa perlu konversi; risiko diskinesia awal lebih rendah dari levodopa — Kantuk siang hari (sleep attacks), edema, halusinasi, gangguan kontrol impuls (judi/belanja kompulsif). Ergot (bromokriptin): fibrosis paru/katup.",
+   "explanation": "**Kenapa benar:** Bromokriptin adalah turunan ergot yang mengaktifkan reseptor dopamin D2 sehingga dapat menggantikan levodopa pada Parkinson.\n**Opsi lain:** Ergonovin adalah uterotonika. Dihidroergotamin dipakai untuk migrain. Metisergid adalah antagonis serotonin. LSD adalah halusinogen.",
    "sources": [
     {
      "kind": "html",
@@ -5439,7 +5439,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gabapentin & Pregabalin — Analog asam amino GABA; menurunkan influks Ca²⁺ presinaps — Kejang parsial/fokal, nyeri neuropati — Tidak dimetabolisme, tidak terikat protein, tidak menginduksi enzim hati → risiko interaksi obat sangat rendah — Mengantuk, pusing, edema perifer.",
+   "explanation": "**Kenapa benar:** Asam valproat, karbamazepin, dan fenitoin berikatan kuat dengan protein plasma (sekitar 70 sampai 95 persen), sehingga rawan interaksi pergeseran ikatan.\n**Opsi lain:** Pregabalin tidak berikatan dengan protein plasma dan diekskresi utuh lewat ginjal.",
    "sources": [
     {
      "kind": "html",
@@ -5490,7 +5490,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sistem saraf pusat (SSP/CNS) bekerja melalui keseimbangan dua jenis sinyal antarneuron: eksitatorik (terutama glutamat yang memasukkan Na⁺) dan inhibitorik (terutama GABA yang memasukkan Cl⁻ dan glisin di medula spinalis). Lima kegunaan klinis utama benzodiazepin: sedasi/ansiolitik, hipnosis (insomnia), anestesia, antikonvulsan (termasuk status epileptikus), dan relaksan otot rangka (muscle relaxant).",
+   "explanation": "**Kenapa benar:** Benzodiazepin dipakai sebagai hipnotik pada insomnia, antikonvulsan untuk status epileptikus, ansiolitik, dan pelemas otot lewat penguatan GABA-A.\n**Opsi lain:** Tidak ada pernyataan yang salah. Keempat adalah kegunaan klinis benzodiazepin.",
    "sources": [
     {
      "kind": "html",
@@ -5541,7 +5541,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "SSRI (lini pertama) — Fluoxetine, sertraline, escitalopram, citalopram, paroxetine, fluvoxamine — Menghambat transporter SERT secara selektif (naikkan 5-HT) — Mual, diare, gangguan tidur, disfungsi seksual, sindrom serotonin, hiponatremia (lansia), risiko perdarahan (+ NSAID/antikoagulan). Fluoxetine t½ sangat panjang → gejala putus obat paling ringan.",
+   "explanation": "**Kenapa benar:** Fluoksetin menghambat ambilan serotonin secara selektif sehingga termasuk SSRI.\n**Opsi lain:** Duloksetin adalah SNRI. Fenelzin adalah penghambat MAO. Bupropion adalah penghambat ambilan dopamin dan norepinefrin. Amitriptilin adalah trisiklik.",
    "sources": [
     {
      "kind": "html",
@@ -5588,7 +5588,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Efek samping khas lain — Sedasi & hipotensi ortostatik kuat pada potensi rendah (chlorpromazine); hiperprolaktinemia — Clozapine → agranulositosis (hingga 2%, reaksi alergi tipe II) & penurunan ambang kejang; olanzapine/clozapine → kenaikan berat badan/metabolik; ziprasidone → pemanjangan QT.",
+   "explanation": "**Kenapa benar:** Pasien psikosis yang mendapat antipsikotik lalu mengalami kenaikan tekanan darah dan demam tinggi tanpa riwayat alergi mengarah ke sindrom neuroleptik maligna, yaitu efek samping obat antipsikotik akibat blokade D2 berlebih.\n**Opsi lain:** Alergi tidak lazim menimbulkan demam disertai gejala ini tanpa ruam atau sesak. Kompensasi hipertensi tidak menjelaskan suhu tinggi.\n**Catatan:** Stem berisi catatan penulis soal; jawaban mengikuti catatan tersebut.",
    "sources": [
     {
      "kind": "html",
@@ -5639,7 +5639,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Gejala khas (sindrom simpatomimetik): agitasi, bicara melantur, kejang tonik-klonik, hipertensi (mis. 185/105 mmHg), takikardi (152×/mnt), hipertermia (38 °C), berkeringat, dan pupil midriasis. (Bandingkan dengan barbiturat/benzodiazepin yang justru antikejang dan sedatif!).",
+   "explanation": "**Kenapa benar:** Amfetamin dan MDMA adalah stimulan simpatomimetik yang menaikkan denyut jantung, napas, tekanan darah, dan suhu, memicu midriasis, dan pada dosis toksik menimbulkan kejang.\n**Opsi lain:** Fenobarbital dan nitrazepam adalah depresan SSP yang justru menurunkan tanda vital dan menekan kejang (kejang hanya muncul saat putus obat).",
    "sources": [
     {
      "kind": "html",
@@ -5690,7 +5690,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Etosuksimid (Ethosuximide) — Menurunkan arus Ca²⁺ ambang rendah (tipe-T) di talamus — Obat pilihan utama (DOC) absence seizure (bangkitan lena) — Absorpsi oral lengkap (puncak 3-7 jam); TIDAK terikat protein plasma — Gangguan GI, mengantuk, sakit kepala.",
+   "explanation": "**Kenapa benar:** Absans diterapi etosuksimid yang memblok kanal kalsium tipe T di talamus.\n**Opsi lain:** Fenitoin tidak efektif dan dapat memperburuk absans. Alprazolam, midazolam, dan diazepam adalah benzodiazepin untuk kejang akut atau ansietas, bukan terapi rumatan absans.",
    "sources": [
     {
      "kind": "html",
@@ -5741,7 +5741,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Flumazenil: antagonis kompetitif reseptor benzodiazepin (situs BZ) untuk mengatasi overdosis benzodiazepin (termasuk flunitrazepam/\"Roofies\") dan Z-drugs (zolpidem/zaleplon/eszopiclone), tetapi tidak membalikkan overdosis barbiturat atau etanol. Waktu paruh pendek (0,7-1,3 jam) sehingga sedasi bisa kambuh.",
+   "explanation": "**Kenapa benar:** Flumazenil adalah antagonis kompetitif reseptor benzodiazepin yang membalikkan efek flunitrazepam.\n**Opsi lain:** Triazolam dan diazepam adalah benzodiazepin yang memperkuat sedasi. Naltrekson adalah antagonis opioid. Ketamin adalah anestesi disosiatif yang tidak menjadi antidot.",
    "sources": [
     {
      "kind": "html",
@@ -5792,7 +5792,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Triazolam: benzodiazepin kerja sangat singkat (t½ 2-3 jam, onset sangat cepat). Ideal untuk pasien yang sukar jatuh tidur tetapi tetap lelap bila sudah tidur, tanpa efek residu (hangover) keesokan harinya — namun justru paling rawan menimbulkan rebound insomnia dan kecemasan siang hari bila dihentikan mendadak!",
+   "explanation": "**Kenapa benar:** Triazolam mula kerjanya cepat dan waktu paruhnya pendek, cocok untuk sulit memulai tidur tetapi tidur lelap setelah itu.\n**Opsi lain:** Lorazepam, oksazepam, dan temazepam bermula kerja lebih lambat atau menengah. Klordiazepoksid berkerja panjang dan dipakai sebagai ansiolitik atau pada putus alkohol.",
    "sources": [
     {
      "kind": "html",
@@ -5843,7 +5843,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Vertigo Vestibular: diterapi dengan antihistamin H1 generasi 1 yang menembus BBB dan memiliki efek antikolinergik sentral untuk menekan aparatus vestibular, yaitu difenhidramin (diphenhydramine) atau dimenhidrinat. Antihistamin generasi 2 (seperti desloratadin) tidak menembus BBB sehingga tidak efektif untuk vertigo!",
+   "explanation": "**Kenapa benar:** Vertigo vestibular ditekan oleh antihistamin H1 generasi pertama seperti difenhidramin, yang menembus SSP dan menekan nukleus vestibular serta bersifat antiemetik.\n**Opsi lain:** Aspirin, ibuprofen, dan parasetamol adalah analgesik tanpa efek vestibular. Desloratadin generasi kedua kurang menembus SSP sehingga efek vestibularnya lemah.",
    "sources": [
     {
      "kind": "html",
@@ -5894,7 +5894,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "MAOI — Phenelzine, tranylcypromine (ireversibel); moclobemide (reversibel MAO-A) — Menghambat enzim monoamine oxidase (MAO) → mencegah pemecahan monoamina — Hipotensi ortostatik, krisis hipertensi bila makan makanan kaya tiramin (keju tua, wine merah — \"cheese effect\"), sindrom serotonin (butuh periode washout saat ganti obat).",
+   "explanation": "**Kenapa benar:** Fenelzin adalah penghambat MAO yang menghambat pemecahan tiramin sehingga makanan kaya tiramin memicu krisis hipertensi.\n**Opsi lain:** Fluoksetin dan sertralin adalah SSRI. Doksepin dan amitriptilin adalah trisiklik. Keempatnya tidak menghambat MAO.",
    "sources": [
     {
      "kind": "html",
@@ -6812,7 +6812,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Obat antiparkinson bekerja pada tahap yang berbeda: levodopa menjadi prekursor dopamin, pramipeksol dan ropinirol merangsang reseptor dopamin, selegilin menghambat MAO-B, dan tolkapon menghambat COMT. Namun nomor tempat kerja pada skema tidak dapat ditentukan karena gambar sumber tidak tersedia. Karena itu tidak ada opsi bernomor yang dapat dinilai secara pasti.",
+   "explanation": "**Kenapa benar:** Soal bergantung pada gambar skema yang tidak terlampir. Secara konsep: bupropion menghambat ambilan dopamin dan norepinefrin, fenelzin menghambat MAO, amitriptilin menghambat ambilan serotonin dan norepinefrin, dan fluoksetin menghambat ambilan serotonin; levodopa diubah menjadi dopamin, selegilin memblok MAO-B, tolkapon memblok COMT, dan pramipeksol serta ropinirol adalah agonis D2.\n**Opsi lain:** Tanpa gambar, nomor yang menunjuk tiap lokasi mekanisme tidak dapat diverifikasi.\n**Catatan:** Kunci belum ditetapkan di sumber. Gambar skema tidak terlampir sehingga soal tidak dapat dinilai.",
    "sources": [
     {
      "kind": "html",
@@ -6863,7 +6863,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Anestetik lokal memblokir hantaran impuls saraf secara reversibel di daerah sekitar suntikan (tanpa menghilangkan kesadaran), sedangkan anestetik inhalasi dihirup lewat paru lalu masuk darah menuju otak untuk menghasilkan anestesi umum. Mekanisme kerja utama: memblokir voltage-gated sodium (Na⁺) channel dari sisi intrasel membran akson → mencegah depolarisasi dan perambatan potensial aksi saraf nyeri.",
+   "explanation": "**Kenapa benar:** Anestetik lokal memblok kanal natrium berpintu voltase dari dalam sel sehingga potensial aksi saraf sensorik tidak terbentuk dan nyeri tidak dihantarkan.\n**Opsi lain:** Kanal kalsium dan kalium berpintu voltase bukan target utamanya. Kanal natrium berpintu ligan adalah reseptor nikotinik. Kanal klorida GABA-A adalah target benzodiazepin dan barbiturat.",
    "sources": [
     {
      "kind": "html",
