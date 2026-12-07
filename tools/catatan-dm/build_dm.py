@@ -35,9 +35,12 @@ SECTION_KEYS = {
 }
 
 
+EXTRA = {'FAR': 'Farmakologi dan Terapi'}
+
+
 def slug(s):
     s = re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
-    return s[:60]
+    return s[:60].strip('-')
 
 
 def runs_text(p):
@@ -284,7 +287,7 @@ def parse_doc(path, chid, media_out, convert):
                 mode = 'materi'
                 cur = None
                 continue
-            if t1 in ('Pertanyaan untuk dokter', 'Singkatan sumber'):
+            if t1 in ('Pertanyaan untuk dokter', 'Singkatan sumber') or re.match(r'^(Daftar\s+(\d+\s+)?keterampilan|Daftar\s+\d+|Peta tautan)', t1, re.I):
                 mode = 'lewati'
                 cur = None
                 continue
@@ -535,9 +538,10 @@ def finalize(a, kat, stase_by, index_stase, cari, covered, pen, pro, files):
                                 b['w'], b['h'] = im.size
         json.dump(bab, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     stase_list = []
-    for kode in [s['kode'] for s in kat['stase']]:
+    urut = [s['kode'] for s in kat['stase']] + [k for k in index_stase if k not in stase_by]
+    for kode in urut:
         if kode in index_stase:
-            s = stase_by[kode]
+            s = stase_by.get(kode) or {'nama': EXTRA.get(kode, kode), 'singkatan': kode, 'jenis': 'lainnya'}
             stase_list.append({'kode': kode, 'nama': s['nama'], 'singkatan': s['singkatan'], 'jenis': s['jenis'], 'bab': index_stase[kode]})
     index = {'v': 1, 'dibuat': '2026-12-07', 'stase': stase_list}
     json.dump(index, open(os.path.join(a.out, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

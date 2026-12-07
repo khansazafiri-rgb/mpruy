@@ -151,7 +151,7 @@
 .dm-qa-list { display: grid; gap: 8px; }
 .dm-qa { border: 1px solid rgb(var(--line)); border-radius: 14px; background: rgb(var(--surface)); overflow: hidden; }
 .dm-qa.is-open { border-color: rgb(var(--brand) / .5); }
-.dm-qa-q { display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left; padding: 12px 14px; font-weight: 700; font-size: 15.5px; line-height: 1.5; min-height: 48px; cursor: pointer; }
+.dm-qa-q { cursor: pointer; display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left; padding: 12px 14px; font-weight: 700; font-size: 15.5px; line-height: 1.5; min-height: 48px; cursor: pointer; }
 .dm-qa-q > span:nth-child(2), .dm-qa-q > span:first-child:not(.dm-qa-no) { flex: 1; }
 .dm-qa-no { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; background: rgb(var(--academic-soft)); color: rgb(var(--academic)); font-size: 13px; flex-shrink: 0; }
 .dm-qa-a { padding: 0 14px 12px; font-size: 15.5px; line-height: 1.65; }

@@ -193,11 +193,12 @@ export function Tanya({ q, a, kkey, buka, tebak = false, no }) {
   useEffect(() => setOpen(!!buka), [buka]);
   return (
     <div className={clsx('dm-qa', open && 'is-open')}>
-      <button type="button" className="dm-qa-q" aria-expanded={open} onClick={() => setOpen(!open)}>
+      <div className="dm-qa-q" role="button" tabIndex={0} aria-expanded={open} onClick={() => setOpen(!open)}
+        onKeyDown={(e) => { if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); setOpen(!open); } }}>
         {no != null && <span className="dm-qa-no">{no}</span>}
         <span><Teks text={q} /></span>
         {kkey && <Kotak k={kkey} />}
-      </button>
+      </div>
       {tebak && !open && (
         <textarea className="input dm-tebak" rows={2} placeholder="Tulis tebakanmu dulu (opsional), lalu buka jawabannya" value={jawab} onChange={(e) => setJawab(e.target.value)} aria-label="Tebakanmu" />
       )}

@@ -13,7 +13,7 @@ function Ref({ nums }) {
   const list = nums.map((n) => sumber.find((s) => s.n === n)).filter(Boolean);
   return (
     <span className="dm-ref">
-      <button type="button" className="dm-ref-btn" aria-expanded={open} aria-label={`Sumber ${nums.join(', ')}`} onClick={() => setOpen(!open)}>
+      <button type="button" className="dm-ref-btn" aria-expanded={open} aria-label={`Sumber ${nums.join(', ')}`} onClick={(e) => { e.stopPropagation(); setOpen(!open); }}>
         {nums.join(',')}
       </button>
       {open && (
