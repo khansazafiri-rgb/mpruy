@@ -16831,7 +16831,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Mekanisme utama: Mengaktifkan reseptor β2 → protein Gs → adenilil siklase → meningkatkan cAMP intrasel → aktivasi PKA → menurunkan Ca²⁺ intrasel, menghambat MLCK, mengaktifkan MLCP, dan membuka kanal KCa → relaksasi otot polos bronkus (serta mencegah pelepasan mediator sel mast).",
+   "explanation": "**Kenapa benar:** Agonis beta-2 mengaktifkan protein Gs sehingga adenilil siklase menaikkan cAMP, protein kinase A aktif, dan kalsium intrasel turun sehingga otot polos bronkus relaks.\n**Opsi lain:** mereka tidak menghentikan mukus, tidak menghambat COX, tidak menyebabkan degranulasi sel mast (justru menstabilkan), dan penghambatan fosfodiesterase adalah kerja teofilin.",
    "sources": [
     {
      "kind": "html",
@@ -16882,7 +16882,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Bronkodilator merelaksasi otot polos saluran napas yang mengalami konstriksi dan segera membalikkan obstruksi jalan napas pada asma. Tiga golongan utamanya adalah simpatomimetik (agonis β2), metilxantin (teofilin/aminofilin), dan antikolinergik (antagonis muskarinik). Efek samping tersering β2-agonis = tremor otot; palpitasi/takikardia akibat stimulasi β1 miokard + β2 atrium + kompensasi vasodilatasi perifer + hilangnya selektivitas.",
+   "explanation": "**Kenapa benar:** Agonis beta-2 merangsang reseptor beta-2 di otot rangka sehingga menimbulkan tremor halus, efek samping tersering.\n**Opsi lain:** mereka tidak merangsang pelepasan renin lewat beta-1 sebagai efek khas, menyebabkan hiperglikemia (bukan hipoglikemia), menaikkan cAMP bukan cGMP, dan vasodilatasi kulit bukan efek yang dicari.",
    "sources": [
     {
      "kind": "html",
@@ -16933,7 +16933,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Bronkodilator merelaksasi otot polos saluran napas yang mengalami konstriksi dan segera membalikkan obstruksi jalan napas pada asma. Tiga golongan utamanya adalah simpatomimetik (agonis β2), metilxantin (teofilin/aminofilin), dan antikolinergik (antagonis muskarinik). Efek samping tersering β2-agonis = tremor otot; palpitasi/takikardia akibat stimulasi β1 miokard + β2 atrium + kompensasi vasodilatasi perifer + hilangnya selektivitas.",
+   "explanation": "**Kenapa benar:** Agonis beta-2 merangsang reseptor beta-2 di otot rangka sehingga menimbulkan tremor halus, efek samping tersering.\n**Opsi lain:** mereka tidak merangsang pelepasan renin lewat beta-1 sebagai efek khas, menyebabkan hiperglikemia (bukan hipoglikemia), menaikkan cAMP bukan cGMP, dan vasodilatasi kulit bukan efek yang dicari.",
    "sources": [
     {
      "kind": "html",
@@ -16984,7 +16984,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Palpitasi & takikardia: Disebabkan oleh gabungan (1) stimulasi reseptor β1 miokard (karena selektivitas β2 bersifat relatif dan hilang pada dosis tinggi / oral), (2) stimulasi langsung reseptor β2 di atrium, dan (3) refleks kompensasi simpatis akibat vasodilatasi perifer (↓ tahanan vaskular perifer)!",
+   "explanation": "**Kenapa benar:** Salbutamol oral dosis tinggi kehilangan selektivitas beta-2 sehingga merangsang beta-1 miokard, merangsang beta-2 atrium, dan penurunan tahanan perifer memicu refleks takikardia, sehingga palpitasi timbul.\n**Opsi lain:** peningkatan rilis noradrenalin bukan mekanisme salbutamol, sehingga jawaban yang memasukkannya salah.",
    "sources": [
     {
      "kind": "html",
@@ -17035,7 +17035,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Palpitasi & takikardia: Disebabkan oleh gabungan (1) stimulasi reseptor β1 miokard (karena selektivitas β2 bersifat relatif dan hilang pada dosis tinggi / oral), (2) stimulasi langsung reseptor β2 di atrium, dan (3) refleks kompensasi simpatis akibat vasodilatasi perifer (↓ tahanan vaskular perifer)!",
+   "explanation": "**Kenapa benar:** Salbutamol oral dosis tinggi kehilangan selektivitas beta-2 sehingga merangsang beta-1 miokard, merangsang beta-2 atrium, dan penurunan tahanan perifer memicu refleks takikardia, sehingga keempat penyebab berperan.\n**Opsi lain:** jawaban yang melewatkan salah satu penyebab tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -17086,7 +17086,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Bronkodilator merelaksasi otot polos saluran napas yang mengalami konstriksi dan segera membalikkan obstruksi jalan napas pada asma. Tiga golongan utamanya adalah simpatomimetik (agonis β2), metilxantin (teofilin/aminofilin), dan antikolinergik (antagonis muskarinik). Tremor otot rangka (efek samping paling sering): Akibat stimulasi reseptor β2 pada otot rangka, terutama pada sediaan oral jangka panjang.",
+   "explanation": "**Kenapa benar:** Salbutamol merangsang reseptor beta-2 di otot rangka sehingga menimbulkan tremor otot, efek samping tersering pada pemakaian oral.\n**Opsi lain:** bronkospasme paradoksal sangat jarang, glaukoma dan depresi pernapasan bukan efeknya, dan produksi lendir tidak naik.",
    "sources": [
     {
      "kind": "html",
@@ -17137,7 +17137,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Bila bronkodilator β2-agonis belum cukup atau terjadi toleransi reseptor β2, dua golongan bronkodilator lain yang berperan penting adalah metilxantin dan antagonis muskarinik (antikolinergik). Catatan klinis: Pada asma akut, aminofilin IV kurang efektif dan lebih banyak efek samping dibanding nebulisasi β2-agonis.",
+   "explanation": "**Kenapa benar:** Aminofilin adalah metilsantin yang merangsang susunan saraf pusat dan jantung sehingga menyebabkan insomnia dan aritmia, serta indeks terapinya sempit.\n**Opsi lain:** epinefrin, salbutamol, dan salmeterol menimbulkan tremor dan takikardia tetapi insomnia bukan ciri khasnya, dan ipratropium tidak menyebabkan insomnia atau aritmia bermakna.",
    "sources": [
     {
      "kind": "html",
@@ -17188,7 +17188,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Bila bronkodilator β2-agonis belum cukup atau terjadi toleransi reseptor β2, dua golongan bronkodilator lain yang berperan penting adalah metilxantin dan antagonis muskarinik (antikolinergik). Catatan klinis: Pada asma akut, aminofilin IV kurang efektif dan lebih banyak efek samping dibanding nebulisasi β2-agonis.",
+   "explanation": "**Kenapa benar:** Aminofilin adalah metilsantin yang merangsang susunan saraf pusat dan jantung sehingga menyebabkan insomnia dan aritmia, serta indeks terapinya sempit.\n**Opsi lain:** epinefrin, salbutamol, dan salmeterol menimbulkan tremor dan takikardia tetapi insomnia bukan ciri khasnya, dan ipratropium tidak menyebabkan insomnia atau aritmia bermakna.",
    "sources": [
     {
      "kind": "html",
@@ -17239,7 +17239,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Ipratropium bromide (SAMA — Short-Acting Muscarinic Antagonist, durasi 6–8 jam): Tersedia MDI & nebulizer (sering dikombinasi dengan salbutamol). Pilihan penting sebagai tambahan pada eksaserbasi asma akut berat dan dianjurkan bila terjadi toleransi terhadap reseptor β2-adrenergik!",
+   "explanation": "**Kenapa benar:** Teofilin dan aminofilin merangsang jantung (takikardia, palpitasi), meningkatkan sekresi asam lambung, menimbulkan diuresis ringan, dan merangsang susunan saraf pusat sehingga sulit tidur.\n**Opsi lain:** sedasi bukan efeknya karena justru terjadi stimulasi; jawaban yang melewatkan salah satu efek tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -17290,7 +17290,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Bila bronkodilator β2-agonis belum cukup atau terjadi toleransi reseptor β2, dua golongan bronkodilator lain yang berperan penting adalah metilxantin dan antagonis muskarinik (antikolinergik). Inhibisi enzim fosfodiesterase (PDE3/PDE4) → mencegah pemecahan cAMP & cGMP → meningkatkan kadar cAMP dan/atau cGMP → bronkodilatasi & antiinflamasi.",
+   "explanation": "**Kenapa benar:** Teofilin menghambat fosfodiesterase sehingga cAMP dan cGMP meningkat dan otot bronkus relaks.\n**Opsi lain:** ia efektif pada eksaserbasi akut (sebagai tambahan), bukan antagonis muskarinik, menghambat (bukan mengaktifkan) fosfodiesterase, dan memblok (bukan memicu) reseptor adenosin.",
    "sources": [
     {
      "kind": "html",
@@ -17341,7 +17341,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Bila bronkodilator β2-agonis belum cukup atau terjadi toleransi reseptor β2, dua golongan bronkodilator lain yang berperan penting adalah metilxantin dan antagonis muskarinik (antikolinergik). Inhibisi enzim fosfodiesterase (PDE3/PDE4) → mencegah pemecahan cAMP & cGMP → meningkatkan kadar cAMP dan/atau cGMP → bronkodilatasi & antiinflamasi.",
+   "explanation": "**Kenapa benar:** Teofilin menghambat fosfodiesterase sehingga cAMP dan cGMP meningkat dan otot bronkus relaks.\n**Opsi lain:** ia efektif pada eksaserbasi akut (sebagai tambahan), bukan antagonis muskarinik, menghambat (bukan mengaktifkan) fosfodiesterase, dan memblok (bukan memicu) reseptor adenosin.",
    "sources": [
     {
      "kind": "html",
@@ -17392,7 +17392,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Bila bronkodilator β2-agonis belum cukup atau terjadi toleransi reseptor β2, dua golongan bronkodilator lain yang berperan penting adalah metilxantin dan antagonis muskarinik (antikolinergik). Teofilin/Aminofilin = inhibisi PDE (↑ cAMP/cGMP) + antagonis adenosin A1; dimetabolisme CYP1A2; ES: takikardi/aritmia, ↑ asam lambung, diuresis, insomnia (BUKAN sedasi!).",
+   "explanation": "**Kenapa benar:** Teofilin dan aminofilin merangsang jantung (takikardia, palpitasi), meningkatkan sekresi asam lambung, menimbulkan diuresis ringan, dan merangsang susunan saraf pusat sehingga sulit tidur.\n**Opsi lain:** sedasi bukan efeknya karena justru terjadi stimulasi; jawaban yang melewatkan salah satu efek tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -17443,7 +17443,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Mekanisme kerja: Berikatan dengan reseptor glukokortikoid intraseluler → menginduksi sintesis lipocortin/annexin-1 yang menghambat enzim Fosfolipase A2 (PLA2) → memblokade pembentukan asam arakidonat, prostaglandin, dan leukotrien; menekan sitokin proinflamasi, mengurangi edema mukosa, dan meningkatkan sensitivitas reseptor β2. Bukan bronkodilator efek langsung.",
+   "explanation": "**Kenapa benar:** Metilprednisolon adalah kortikosteroid yang menekan inflamasi saluran napas dan mengembalikan respons terhadap beta-2 agonis, sehingga berperan pada status asmatikus walau bukan bronkodilator langsung.\n**Opsi lain:** terbutalin, salbutamol, dan epinefrin adalah bronkodilator langsung lewat beta, dan ipratropium adalah bronkodilator antimuskarinik.",
    "sources": [
     {
      "kind": "html",
@@ -17494,7 +17494,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Metilprednisolon (oral 4/8/16 mg atau IV 125 mg), Prednison / Prednisolon (oral/IV life-saving pada status asmatikus dan anak yang gagal SABA dengan SpO₂ 88%), Deksametason (oral/IV bersama salbutamol pada eksaserbasi akut sedang).",
+   "explanation": "**Kenapa benar:** Eksaserbasi akut sedang memerlukan bronkodilator kerja cepat (salbutamol) bersama kortikosteroid sistemik (deksametason) untuk menekan inflamasi.\n**Opsi lain:** ipratropium, terbutalin, teofilin, dan salmeterol bukan kombinasi yang tepat dengan antiinflamasi yang dipakai; montelukast, difenhidramin, omalizumab, dan flutikason tidak sesuai untuk fase akut sedang.",
    "sources": [
     {
      "kind": "html",
@@ -17545,7 +17545,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. 5-Lipoxygenase (5-LOX) Inhibitor — Zileuton — Menghambat enzim 5-lipoksigenase → mencegah sintesis semua leukotrien — Aspirin-induced asthma & kontrol asma (oral). Jarang dipakai karena hepatotoksik & menghambat CYP1A2.",
+   "explanation": "**Kenapa benar:** Zileuton menghambat 5-lipoksigenase sehingga sintesis leukotrien turun, bermanfaat pada asma yang dicetuskan aspirin karena jalur lipoksigenase meningkat bila COX dihambat.\n**Opsi lain:** montelukast adalah antagonis reseptor leukotrien, nedokromil menstabilkan sel mast, omalizumab adalah antibodi anti-IgE, dan formoterol adalah agonis beta-2 kerja panjang.",
    "sources": [
     {
      "kind": "html",
@@ -17596,7 +17596,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. 5-Lipoxygenase (5-LOX) Inhibitor — Zileuton — Menghambat enzim 5-lipoksigenase → mencegah sintesis semua leukotrien — Aspirin-induced asthma & kontrol asma (oral). Jarang dipakai karena hepatotoksik & menghambat CYP1A2.",
+   "explanation": "**Kenapa benar:** Zileuton menghambat 5-lipoksigenase sehingga sintesis leukotrien turun, bermanfaat pada asma yang dicetuskan aspirin karena jalur lipoksigenase meningkat bila COX dihambat.\n**Opsi lain:** montelukast adalah antagonis reseptor leukotrien, nedokromil menstabilkan sel mast, omalizumab adalah antibodi anti-IgE, dan formoterol adalah agonis beta-2 kerja panjang.",
    "sources": [
     {
      "kind": "html",
@@ -17647,7 +17647,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. 5-Lipoxygenase (5-LOX) Inhibitor — Zileuton — Menghambat enzim 5-lipoksigenase → mencegah sintesis semua leukotrien — Aspirin-induced asthma & kontrol asma (oral). Jarang dipakai karena hepatotoksik & menghambat CYP1A2.",
+   "explanation": "**Kenapa benar:** Zileuton menghambat 5-lipoksigenase sehingga sintesis leukotrien turun, bermanfaat pada asma yang dicetuskan aspirin karena jalur lipoksigenase meningkat bila COX dihambat.\n**Opsi lain:** montelukast adalah antagonis reseptor leukotrien, nedokromil menstabilkan sel mast, omalizumab adalah antibodi anti-IgE, dan formoterol adalah agonis beta-2 kerja panjang.",
    "sources": [
     {
      "kind": "html",
@@ -17698,7 +17698,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Metilprednisolon (oral 4/8/16 mg atau IV 125 mg), Prednison / Prednisolon (oral/IV life-saving pada status asmatikus dan anak yang gagal SABA dengan SpO₂ 88%), Deksametason (oral/IV bersama salbutamol pada eksaserbasi akut sedang).",
+   "explanation": "**Kenapa benar:** Kortikosteroid (prednison atau prednisolon) menginduksi lipokortin yang menghambat fosfolipase A2 sehingga prostaglandin dan leukotrien turun, menyelamatkan nyawa pada status asmatikus.\n**Opsi lain:** teofilin, salmeterol, albuterol, dan zileuton bekerja lewat mekanisme lain dan tidak menghambat fosfolipase A2.",
    "sources": [
     {
      "kind": "html",
@@ -17749,7 +17749,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Metilprednisolon (oral 4/8/16 mg atau IV 125 mg), Prednison / Prednisolon (oral/IV life-saving pada status asmatikus dan anak yang gagal SABA dengan SpO₂ 88%), Deksametason (oral/IV bersama salbutamol pada eksaserbasi akut sedang).",
+   "explanation": "**Kenapa benar:** Kortikosteroid (prednison atau prednisolon) menginduksi lipokortin yang menghambat fosfolipase A2 sehingga prostaglandin dan leukotrien turun, menyelamatkan nyawa pada status asmatikus.\n**Opsi lain:** teofilin, salmeterol, albuterol, dan zileuton bekerja lewat mekanisme lain dan tidak menghambat fosfolipase A2.",
    "sources": [
     {
      "kind": "html",
@@ -17800,7 +17800,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Salmeterol: Sangat lipofilik, selektivitas β2 50× albuterol, onset lambat → BUKAN untuk serangan akut, dipakai untuk asma kronik / asma nokturnal dan HARUS selalu dikombinasikan dengan ICS (mis. Salmeterol + Fluticasone).",
+   "explanation": "**Kenapa benar:** Salmeterol adalah agonis beta-2 kerja panjang dengan onset lambat untuk kontrol jangka panjang dan harus dikombinasikan dengan kortikosteroid inhalasi.\n**Opsi lain:** albuterol, terbutalin, dan metaproterenol adalah agonis beta-2 kerja singkat untuk serangan, dan teofilin bukan agonis beta.",
    "sources": [
     {
      "kind": "html",
@@ -17851,7 +17851,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Salmeterol: Sangat lipofilik, selektivitas β2 50× albuterol, onset lambat → BUKAN untuk serangan akut, dipakai untuk asma kronik / asma nokturnal dan HARUS selalu dikombinasikan dengan ICS (mis. Salmeterol + Fluticasone).",
+   "explanation": "**Kenapa benar:** Salmeterol adalah agonis beta-2 kerja panjang dengan onset lambat untuk kontrol jangka panjang dan harus dikombinasikan dengan kortikosteroid inhalasi.\n**Opsi lain:** albuterol, terbutalin, dan metaproterenol adalah agonis beta-2 kerja singkat untuk serangan, dan teofilin bukan agonis beta.",
    "sources": [
     {
      "kind": "html",
@@ -17902,7 +17902,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Stabilisator Sel Mast — Cromolyn, Nedocromil — Menghambat degranulasi sel mast (profilaksis jangka panjang) — Kontrol asma ringan & rinokonjungtivitis alergi. TIDAK efektif untuk asma eksaserbasi akut (bukan bronkodilator! ).",
+   "explanation": "**Kenapa benar:** Kromolin menstabilkan sel mast untuk profilaksis tetapi bukan bronkodilator sehingga tidak efektif untuk serangan akut.\n**Opsi lain:** durasi kerjanya pendek, ia bukan agonis alfa, bukan bronkodilator langsung, dan bukan antagonis leukotrien.",
    "sources": [
     {
      "kind": "html",
@@ -17953,7 +17953,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Ipratropium bromide (SAMA — Short-Acting Muscarinic Antagonist, durasi 6–8 jam): Tersedia MDI & nebulizer (sering dikombinasi dengan salbutamol). Pilihan penting sebagai tambahan pada eksaserbasi asma akut berat dan dianjurkan bila terjadi toleransi terhadap reseptor β2-adrenergik!",
+   "explanation": "**Kenapa benar:** Ipratropium adalah antagonis muskarinik yang melebarkan bronkus lewat jalur kolinergik, sehingga tetap efektif ketika reseptor beta-2 mengalami toleransi.\n**Opsi lain:** teofilin dan aminofilin bekerja lewat fosfodiesterase dan bukan pilihan pertama, formoterol adalah agonis beta-2 sehingga ikut toleran, dan zafirlukas adalah antagonis leukotrien, bukan bronkodilator langsung.",
    "sources": [
     {
      "kind": "html",
@@ -18004,7 +18004,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Ipratropium bromide (SAMA — Short-Acting Muscarinic Antagonist, durasi 6–8 jam): Tersedia MDI & nebulizer (sering dikombinasi dengan salbutamol). Pilihan penting sebagai tambahan pada eksaserbasi asma akut berat dan dianjurkan bila terjadi toleransi terhadap reseptor β2-adrenergik!",
+   "explanation": "**Kenapa benar:** Ipratropium adalah antagonis muskarinik yang melebarkan bronkus lewat jalur kolinergik, sehingga tetap efektif ketika reseptor beta-2 mengalami toleransi.\n**Opsi lain:** teofilin dan aminofilin bekerja lewat fosfodiesterase dan bukan pilihan pertama, formoterol adalah agonis beta-2 sehingga ikut toleran, dan zafirlukas adalah antagonis leukotrien, bukan bronkodilator langsung.",
    "sources": [
     {
      "kind": "html",
@@ -18055,7 +18055,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Ipratropium bromide (SAMA — Short-Acting Muscarinic Antagonist, durasi 6–8 jam): Tersedia MDI & nebulizer (sering dikombinasi dengan salbutamol). Pilihan penting sebagai tambahan pada eksaserbasi asma akut berat dan dianjurkan bila terjadi toleransi terhadap reseptor β2-adrenergik!",
+   "explanation": "**Kenapa benar:** Ipratropium adalah antagonis muskarinik yang melebarkan bronkus lewat jalur kolinergik, sehingga tetap efektif ketika reseptor beta-2 mengalami toleransi.\n**Opsi lain:** teofilin dan aminofilin bekerja lewat fosfodiesterase dan bukan pilihan pertama, formoterol adalah agonis beta-2 sehingga ikut toleran, dan zafirlukas adalah antagonis leukotrien, bukan bronkodilator langsung.",
    "sources": [
     {
      "kind": "html",
@@ -18106,7 +18106,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Bila bronkodilator β2-agonis belum cukup atau terjadi toleransi reseptor β2, dua golongan bronkodilator lain yang berperan penting adalah metilxantin dan antagonis muskarinik (antikolinergik). Ipratropium bromide = antagonis muskarinik M3 → dipakai pada eksaserbasi asma akut berat & saat terjadi toleransi reseptor β2; Tiotropium = LAMA pilihan utama PPOK.",
+   "explanation": "**Kenapa benar:** Ipratropium adalah antagonis muskarinik M3 yang menambah bronkodilatasi pada eksaserbasi akut asma berat bersama agonis beta-2.\n**Opsi lain:** teofilin dan aminofilin adalah penghambat fosfodiesterase, sedangkan metaproterenol dan terbutalin adalah agonis beta-2, bukan antagonis muskarinik.",
    "sources": [
     {
      "kind": "html",
@@ -18157,7 +18157,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Dalam soal ini, pilihan yang sesuai adalah Methyl prednisolone.",
+   "explanation": "**Kenapa benar:** Eksaserbasi berat asma memerlukan antiinflamasi kuat sistemik: metilprednisolon menghambat inflamasi saluran napas dan mempercepat pemulihan.\n**Opsi lain:** zileuton, kromolin, dan nedokromil adalah kontroler untuk profilaksis, dan difenhidramin serta setirizin tidak berperan pada asma akut.",
    "sources": [
     {
      "kind": "html",
@@ -18208,7 +18208,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Salmeterol: Sangat lipofilik, selektivitas β2 50× albuterol, onset lambat → BUKAN untuk serangan akut, dipakai untuk asma kronik / asma nokturnal dan HARUS selalu dikombinasikan dengan ICS (mis. Salmeterol + Fluticasone).",
+   "explanation": "**Kenapa benar:** Salbutamol dan albuterol adalah agonis beta-2 selektif kerja singkat yang dipakai pada serangan akut.\n**Opsi lain:** salmeterol dan formoterol juga selektif beta-2 tetapi kerja panjang dengan onset lambat sehingga bukan untuk serangan, jadi pernyataan yang memasukkannya tidak sesuai.",
    "sources": [
     {
      "kind": "html",
@@ -18259,7 +18259,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Bronkodilator merelaksasi otot polos saluran napas yang mengalami konstriksi dan segera membalikkan obstruksi jalan napas pada asma. Tiga golongan utamanya adalah simpatomimetik (agonis β2), metilxantin (teofilin/aminofilin), dan antikolinergik (antagonis muskarinik). Salbutamol (= Albuterol): oral, MDI, DPI, nebulizer (pilihan tepat untuk anak kecil usia 2 tahun pada eksaserbasi akut ringan,!), dan parenteral.",
+   "explanation": "**Kenapa benar:** Anak 2 tahun belum dapat memakai inhaler dengan benar sehingga nebulizer adalah cara pemberian yang tepat; salbutamol adalah beta-2 kerja singkat untuk eksaserbasi ringan.\n**Opsi lain:** salmeterol kerja panjang tidak untuk serangan akut, dan adrenalin IM disimpan untuk anafilaksis atau kasus berat, bukan eksaserbasi ringan.",
    "sources": [
     {
      "kind": "html",
@@ -18310,7 +18310,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Metilprednisolon (oral 4/8/16 mg atau IV 125 mg), Prednison / Prednisolon (oral/IV life-saving pada status asmatikus dan anak yang gagal SABA dengan SpO₂ 88%), Deksametason (oral/IV bersama salbutamol pada eksaserbasi akut sedang).",
+   "explanation": "**Kenapa benar:** Eksaserbasi dengan penggunaan otot bantu napas, saturasi 88 persen, dan tidak mempan SABA memerlukan kortikosteroid sistemik oral (prednisolon) untuk menekan inflamasi.\n**Opsi lain:** flutikason inhalasi dan formoterol kurang cepat, kromolin tidak efektif akut, dan salbutamol nebulizer sudah gagal.",
    "sources": [
     {
      "kind": "html",
@@ -18361,7 +18361,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Fluticasone (sering kombinasi Salmeterol/Fluticasone untuk asma kronik), Budesonide (inhaler/kombinasi Budesonide/Formoterol), Triamcinolone (inhalasi/semprot hidung), Beclomethasone, Ciclesonide. (Catatan: Betamethasone & Dexamethasone adalah glukokortikoid sistemik, bukan sediaan ICS rutin!).",
+   "explanation": "**Kenapa benar:** Serangan yang sering menandakan inflamasi kronik yang belum terkontrol, sehingga diperlukan kortikosteroid inhalasi (flutikason, budesonid) sebagai kontroler untuk menekan inflamasi dan mengurangi frekuensi serangan.\n**Opsi lain:** SABA dan LABA hanya bronkodilator tanpa menekan inflamasi, teofilin dan tiotropium obat tambahan, kortikosteroid oral dipakai jangka pendek, dan antihistamin serta NAC tidak mengontrol asma.",
    "sources": [
     {
      "kind": "html",
@@ -18412,7 +18412,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Fluticasone (sering kombinasi Salmeterol/Fluticasone untuk asma kronik), Budesonide (inhaler/kombinasi Budesonide/Formoterol), Triamcinolone (inhalasi/semprot hidung), Beclomethasone, Ciclesonide. (Catatan: Betamethasone & Dexamethasone adalah glukokortikoid sistemik, bukan sediaan ICS rutin!).",
+   "explanation": "**Kenapa benar:** Serangan yang sering menandakan inflamasi kronik yang belum terkontrol, sehingga diperlukan kortikosteroid inhalasi (flutikason, budesonid) sebagai kontroler untuk menekan inflamasi dan mengurangi frekuensi serangan.\n**Opsi lain:** SABA dan LABA hanya bronkodilator tanpa menekan inflamasi, teofilin dan tiotropium obat tambahan, kortikosteroid oral dipakai jangka pendek, dan antihistamin serta NAC tidak mengontrol asma.",
    "sources": [
     {
      "kind": "html",
@@ -18463,7 +18463,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Inhaled Corticosteroid (ICS) — Kontroler / Profilaksis Utama Asma Kronik.",
+   "explanation": "**Kenapa benar:** Serangan yang sering menandakan inflamasi kronik yang belum terkontrol, sehingga diperlukan kortikosteroid inhalasi (flutikason, budesonid) sebagai kontroler untuk menekan inflamasi dan mengurangi frekuensi serangan.\n**Opsi lain:** SABA dan LABA hanya bronkodilator tanpa menekan inflamasi, teofilin dan tiotropium obat tambahan, kortikosteroid oral dipakai jangka pendek, dan antihistamin serta NAC tidak mengontrol asma.",
    "sources": [
     {
      "kind": "html",
@@ -18514,7 +18514,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Kapan mulai ICS? Bila pasien asma membutuhkan inhalasi SABA (albuterol) ≥ 2–3×/minggu atau serangan makin sering kambuh → tambahkan ICS untuk mengurangi frekuensi serangan!",
+   "explanation": "**Kenapa benar:** Serangan yang sering menandakan inflamasi kronik yang belum terkontrol, sehingga diperlukan kortikosteroid inhalasi (flutikason, budesonid) sebagai kontroler untuk menekan inflamasi dan mengurangi frekuensi serangan.\n**Opsi lain:** SABA dan LABA hanya bronkodilator tanpa menekan inflamasi, teofilin dan tiotropium obat tambahan, kortikosteroid oral dipakai jangka pendek, dan antihistamin serta NAC tidak mengontrol asma.",
    "sources": [
     {
      "kind": "html",
@@ -18565,7 +18565,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jawaban lengkap: Fluticasone (profilaksis asma, kortikosteroid). Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Fluticasone (sering kombinasi Salmeterol/Fluticasone untuk asma kronik), Budesonide (inhaler/kombinasi Budesonide/Formoterol), Triamcinolone (inhalasi/semprot hidung), Beclomethasone, Ciclesonide. (Catatan: Betamethasone & Dexamethasone adalah glukokortikoid sistemik, bukan sediaan ICS rutin!).",
+   "explanation": "**Kenapa benar:** Serangan yang sering menandakan inflamasi kronik yang belum terkontrol, sehingga diperlukan kortikosteroid inhalasi (flutikason, budesonid) sebagai kontroler untuk menekan inflamasi dan mengurangi frekuensi serangan.\n**Opsi lain:** SABA dan LABA hanya bronkodilator tanpa menekan inflamasi, teofilin dan tiotropium obat tambahan, kortikosteroid oral dipakai jangka pendek, dan antihistamin serta NAC tidak mengontrol asma.",
    "sources": [
     {
      "kind": "html",
@@ -18600,7 +18600,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Fluticasone (sering kombinasi Salmeterol/Fluticasone untuk asma kronik), Budesonide (inhaler/kombinasi Budesonide/Formoterol), Triamcinolone (inhalasi/semprot hidung), Beclomethasone, Ciclesonide. (Catatan: Betamethasone & Dexamethasone adalah glukokortikoid sistemik, bukan sediaan ICS rutin!).",
+   "explanation": "**Kenapa benar:** Asma kronik memerlukan kontrol inflamasi dengan kortikosteroid inhalasi (flutikason) ditambah beta-2 kerja panjang (salmeterol), sehingga kombinasi ini dipakai sebagai pemeliharaan.\n**Opsi lain:** tidak ada pilihan lain pada soal ini.",
    "sources": [
     {
      "kind": "html",
@@ -18651,7 +18651,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Karena dasar patogenesis asma adalah inflamasi kronik saluran napas dan hiperresponsivitas bronkus, terapi antiinflamasi (kontroler) merupakan tulang punggung pencegahan kekambuhan, sedangkan kortikosteroid sistemik bersifat life-saving pada serangan berat. Dalam soal ini, pilihan yang sesuai adalah Methyl prednisolone.",
+   "explanation": "**Kenapa benar:** Eksaserbasi berat asma memerlukan antiinflamasi kuat sistemik: metilprednisolon menghambat inflamasi saluran napas dan mempercepat pemulihan.\n**Opsi lain:** zileuton, kromolin, dan nedokromil adalah kontroler untuk profilaksis, dan difenhidramin serta setirizin tidak berperan pada asma akut.",
    "sources": [
     {
      "kind": "html",
@@ -27187,7 +27187,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Alat inhalasi: Metered-Dose Inhaler (MDI), Dry Powder Inhaler (DPI — unit dose / multi dose), dan Nebulizer (ideal untuk bayi/anak kecil usia 2 tahun yang belum bisa mengoordinasikan MDI/DPI → Salbutamol dengan nebulizer,!).",
+   "explanation": "**Kenapa benar:** Anak 2 tahun belum dapat memakai inhaler dengan benar sehingga nebulizer adalah cara pemberian yang tepat; salbutamol adalah beta-2 kerja singkat untuk eksaserbasi ringan.\n**Opsi lain:** salmeterol kerja panjang tidak untuk serangan akut, dan adrenalin IM disimpan untuk anafilaksis atau kasus berat, bukan eksaserbasi ringan.",
    "sources": [
     {
      "kind": "html",
