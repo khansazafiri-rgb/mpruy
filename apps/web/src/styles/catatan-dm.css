@@ -403,3 +403,54 @@ kbd { font-family: ui-monospace, monospace; font-size: 11px; padding: 1px 6px; m
 /* gambar dalam kartu */
 .dm-fig.pa-fig { max-width: 52rem; }
 .dm-fig .dm-img { border-radius: 12px; }
+
+/* ---- glosarium ---- */
+.dm-term-pop { display: grid; gap: 4px; }
+.dm-term-go { margin-top: 4px; font-weight: 700; color: rgb(var(--brand)); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---- alat per bagian ---- */
+.dm-alat { display: grid; gap: 12px; margin-top: 4px; padding-top: 14px; border-top: 1px dashed rgb(var(--line)); }
+.dm-alat-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+.dm-alat-bar .btn-sm { min-height: 40px; }
+
+/* ---- permainan: pasangkan, urutkan ---- */
+.dm-game { display: grid; gap: 12px; padding: 14px; border-radius: 16px; border: 1px solid rgb(var(--academic) / .3); background: rgb(var(--academic-soft) / .45); }
+.dm-game > .btn-ghost { justify-self: start; }
+.dm-game-h { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; color: rgb(var(--academic)); }
+.dm-pair { display: grid; gap: 10px; grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr); align-items: start; }
+@media (max-width: 560px) { .dm-pair { grid-template-columns: 1fr; } }
+.dm-pair ul, .dm-urut-pool { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.dm-pair-btn { width: 100%; min-height: 44px; padding: 10px 12px; text-align: left; border-radius: 12px; border: 1.5px solid rgb(var(--line)); background: rgb(var(--surface)); font-weight: 700; font-size: 15px; line-height: 1.45; transition: border-color 120ms, background 120ms, transform 120ms; }
+.dm-pair-btn.is-isi { font-weight: 500; font-size: 14.5px; }
+.dm-pair-btn:hover:not(:disabled) { border-color: rgb(var(--brand) / .6); }
+.dm-pair-btn.is-on { border-color: rgb(var(--brand)); background: rgb(var(--brand-soft)); box-shadow: 0 0 0 3px rgb(var(--brand) / .15); }
+.dm-pair-btn.is-ok { border-color: rgb(var(--ok) / .5); background: rgb(var(--ok-soft)); color: rgb(var(--ink)); cursor: default; }
+.dm-pair-btn.is-no { border-color: rgb(var(--coral)); background: rgb(var(--coral-soft)); animation: dm-geleng 300ms; }
+.dm-pair-tag { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: rgb(var(--ok)); margin-bottom: 2px; }
+@keyframes dm-geleng { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+.dm-urut-ok { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.dm-urut-ok li { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: 12px; background: rgb(var(--surface)); border: 1px solid rgb(var(--ok) / .35); font-size: 15px; line-height: 1.5; }
+
+/* ---- latihan singkat ---- */
+.dm-quiz { display: grid; gap: 12px; padding: 16px; border-radius: 16px; border: 1px solid rgb(var(--gold) / .55); background: rgb(var(--gold-soft) / .35); }
+.dm-quiz-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.dm-quiz-bar { height: 6px; border-radius: 99px; background: rgb(var(--line)); overflow: hidden; }
+.dm-quiz-bar span { display: block; height: 100%; background: rgb(var(--gold)); transition: width 200ms; }
+.dm-quiz-q { font-size: 17px; font-weight: 700; line-height: 1.55; }
+.dm-quiz-opsi { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.dm-opsi { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 10px 12px; text-align: left; border-radius: 12px; border: 1.5px solid rgb(var(--line)); background: rgb(var(--surface)); font-size: 15.5px; font-weight: 600; line-height: 1.4; }
+.dm-opsi:hover:not(:disabled) { border-color: rgb(var(--brand)); background: rgb(var(--brand-soft) / .5); }
+.dm-opsi-k { display: grid; place-items: center; width: 28px; height: 28px; flex-shrink: 0; border-radius: 8px; background: rgb(var(--page)); border: 1px solid rgb(var(--line)); font-size: 13px; font-weight: 800; }
+.dm-opsi.is-benar { border-color: rgb(var(--ok)); background: rgb(var(--ok-soft)); }
+.dm-opsi.is-benar .dm-opsi-k { background: rgb(var(--ok)); color: #fff; border-color: transparent; }
+.dm-opsi.is-salah { border-color: rgb(var(--coral)); background: rgb(var(--coral-soft)); }
+.dm-opsi.is-salah .dm-opsi-k { background: rgb(var(--coral)); color: #fff; border-color: transparent; }
+.dm-opsi.is-redup { opacity: .6; }
+.dm-quiz-fb { display: grid; gap: 8px; padding: 12px 14px; border-radius: 12px; font-size: 15px; line-height: 1.6; }
+.dm-quiz-fb.is-benar { background: rgb(var(--ok-soft)); border: 1px solid rgb(var(--ok) / .35); }
+.dm-quiz-fb.is-salah { background: rgb(var(--coral-soft) / .7); border: 1px solid rgb(var(--coral) / .35); }
+.dm-quiz-fb .btn-sm { justify-self: start; min-height: 40px; }
+.dm-quiz-end { justify-items: start; }
+.dm-quiz-skor { font-size: 15px; color: rgb(var(--ink-muted)); }
+.dm-quiz-skor b { font-size: 32px; color: rgb(var(--ink)); font-family: var(--font-display, inherit); }
+@media (prefers-reduced-motion: reduce) { .dm-pair-btn.is-no { animation: none; } .dm-quiz-bar span { transition: none; } }

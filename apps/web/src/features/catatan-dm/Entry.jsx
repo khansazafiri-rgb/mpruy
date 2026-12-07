@@ -6,10 +6,11 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
 import { ErrorState, Modal, PageLoader, Segmented } from '@/components/ui';
-import { DM, butirKey, dmAct, useDmBab, useDmIndex, useProgres } from './dmApi';
+import { DM, butirKey, dmAct, useDmBab, useDmGlosarium, useDmIndex, useProgres } from './dmApi';
 import { Alur, Blok, Faq, Jebakan, Langkah, Ringkasan, Skenario, Sumber, Tilik, Vinyet } from './Interaktif';
 import Kompetensi from './Kompetensi';
-import { SumberProvider, Teks } from './Markup';
+import { AlatBagian, LatihanSingkat } from './Latihan';
+import { GlosProvider, SumberProvider, Teks, useGlosarium } from './Markup';
 import { tingkatBaku } from './skdi';
 import { TingkatChip, tingkatInfo } from './Tingkat';
 
@@ -21,7 +22,7 @@ export const MODE = [
 const CEPAT = new Set(['ringkasan', 'banding', 'tatalaksana', 'langkah', 'tilik', 'jebakan', 'faq', 'alur', 'skenario']);
 const NAMA = {
   ringkasan: 'Inti dalam 5 poin', stase: 'Yang akan kamu temui di stase', vinyet: 'Latihan kasus', faq: 'Tanya jawab', jebakan: 'Jebakan dan high-yield',
-  tilik: 'Daftar tilik OSCE', skenario: 'Simulasi stasiun OSCE', sumber: 'Sumber', terkait: 'Terkait di stase lain',
+  latihan: 'Latihan singkat', tilik: 'Daftar tilik OSCE', skenario: 'Simulasi stasiun OSCE', sumber: 'Sumber', terkait: 'Terkait di stase lain',
 };
 // Penanda bagian (chip di kepala kartu): membantu memilih mana yang dibaca dulu.
 const TANDA = {
@@ -29,6 +30,7 @@ const TANDA = {
   banding: { e: '🧩', l: 'Bisa ditebak', c: 'chip-info' },
   alur: { e: '🧭', l: 'Interaktif', c: 'chip-info' },
   tatalaksana: { e: '💊', l: 'Sering ditanya', c: 'chip-brand' },
+  latihan: { e: '🎯', l: 'Soal ringan, bukan ujian', c: 'chip-warn' },
   vinyet: { e: '🧠', l: 'Uji diri', c: 'chip-brand' },
   faq: { e: '🧠', l: 'Uji diri', c: 'chip-brand' },
   jebakan: { e: '⚠️', l: 'Sering menjebak', c: 'chip-danger' },
@@ -38,9 +40,10 @@ const TANDA = {
 };
 const judulOf = (s) => (['umum', 'banding', 'klinis', 'alur', 'tatalaksana', 'langkah', 'gambar'].includes(s.key) ? s.judul : NAMA[s.key] || s.judul);
 
-function Isi({ sec, k, mode }) {
+function Isi({ sec, k, mode, e, tingkat }) {
   const hafalan = mode === 'hafalan';
   switch (sec.key) {
+    case 'latihan': return <LatihanSingkat e={e} tingkat={tingkat} />;
     case 'ringkasan': return <Ringkasan items={sec.items} hafalan={hafalan} />;
     case 'stase': case 'terkait':
       return <div className="pa-box pa-box-info"><div className="pa-rich">{sec.teks.split('\n\n').map((p, i) => <p key={i}><Teks text={p} /></p>)}</div></div>;
@@ -66,6 +69,7 @@ function Isi({ sec, k, mode }) {
 function Pemandu({ sk, mode }) {
   if (sk === 'vinyet') return <MascotTip mascot="kila" mood="think" size={60}>Baca kasusnya, tulis tebakanmu dulu, baru buka jawabannya. Menebak lalu salah justru bikin lebih ingat.</MascotTip>;
   if (sk === 'banding' && mode !== 'hafalan') return <MascotTip mascot="nilo" mood="talk" size={60}>Tabel ini bisa jadi kuis: tekan <b>Uji dirimu</b>, lalu tebak isi tiap sel sebelum membukanya.</MascotTip>;
+  if (sk === 'latihan') return <MascotTip mascot="kori" mood="happy" size={60}>Pemanasan dulu yuk! Soal-soal ringan ini dibuat dari isi catatan di atas. Salah tidak apa-apa, pembahasannya langsung muncul.</MascotTip>;
   if (sk === 'tilik') return <MascotTip mascot="kori" mood="happy" size={60}>Latih bareng teman: satu jadi penguji, nyalakan pencatat waktu, centang yang dikerjakan dengan benar.</MascotTip>;
   return null;
 }
@@ -120,14 +124,20 @@ export default function Entry() {
 
   const secs = useMemo(() => {
     if (!e) return [];
-    return e.bagian.map((s, i) => ({ s, i })).filter(({ s }) => {
+    const list = e.bagian.map((s, i) => ({ s, i })).filter(({ s }) => {
       if (s.key === 'gambar') return (s.blok || []).some((b) => b.t === 'img');
       if (mode === 'cepat') return CEPAT.has(s.key);
       return true;
     });
+    // Latihan singkat (dibangun dari isi catatan) disisipkan sebelum kasus/tanya jawab/sumber.
+    const at = ['vinyet', 'skenario', 'faq', 'jebakan', 'sumber'].map((key) => list.findIndex(({ s }) => s.key === key)).find((x) => x >= 0);
+    list.splice(at ?? list.length, 0, { s: { key: 'latihan', judul: 'Latihan singkat' }, i: 'latihan' });
+    return list;
   }, [e, mode]);
   const ids = useMemo(() => secs.map(({ i }) => `s-${i}`), [secs]);
   const aktif = useScrollSpy(ids);
+  const glosData = useDmGlosarium().data;
+  const glos = useGlosarium(glosData, k);
 
   if (loading) return <PageLoader />;
   if (error) return <ErrorState onRetry={reload}>{error.message}</ErrorState>;
@@ -147,6 +157,7 @@ export default function Entry() {
 
   return (
     <SumberProvider value={sumber}>
+      <GlosProvider value={glos}>
       <article className="pa-chapter dm-entry">
         <nav className="pa-bar" aria-label="Lokasi">
           <Link to={DM} className="pa-bar-l">Catatan DM</Link>
@@ -198,7 +209,7 @@ export default function Entry() {
             {secs.length === 0 && <p className="meta">Bagian ini belum memiliki isi pada mode ini.</p>}
             {secs.map(({ s, i }, n) => {
               const tanda = TANDA[s.key];
-              const pandu = !pemandu.has(s.key) && ['vinyet', 'banding', 'tilik'].includes(s.key);
+              const pandu = !pemandu.has(s.key) && ['vinyet', 'banding', 'tilik', 'latihan'].includes(s.key);
               if (pandu) pemandu.add(s.key);
               return (
                 <section key={i} id={`s-${i}`} className={clsx('pa-part dm-part', `dm-sec-${s.key}`)} aria-labelledby={`s-${i}-h`}>
@@ -211,7 +222,8 @@ export default function Entry() {
                   </header>
                   <div className="pa-part-body">
                     {pandu && <Pemandu sk={s.key} mode={mode} />}
-                    <Isi sec={s} k={k} mode={mode} />
+                    <Isi sec={s} k={k} mode={mode} e={e} tingkat={tingkat} />
+                    {s.key !== 'latihan' && <AlatBagian sec={s} judulButir={e.judul} k={k} />}
                   </div>
                 </section>
               );
@@ -235,6 +247,7 @@ export default function Entry() {
           </div>
         </div>
       </article>
+      </GlosProvider>
     </SumberProvider>
   );
 }

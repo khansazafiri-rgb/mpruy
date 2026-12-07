@@ -8,6 +8,7 @@ export const DM = '/catatan-dm';
 export const useDmIndex = () => useApi('catatan-dm/index');
 export const useDmCari = () => useApi('catatan-dm/cari');
 export const useDmCakupan = () => useApi('catatan-dm/cakupan');
+export const useDmGlosarium = () => useApi('catatan-dm/glosarium');
 export const useDmBab = (id) => useApi(id ? `catatan-dm/bab/${id}` : null);
 
 // Gambar: endpoint menuntut login, jadi diambil dengan header Authorization lalu dipasang sebagai blob.

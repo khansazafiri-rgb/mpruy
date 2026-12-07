@@ -1,5 +1,8 @@
-// Teks inline catatan DM: **tebal**, __miring__, rujukan [1,2] (klik = lihat sumber), dan label [SUMBER BERBEDA].
-import { createContext, useContext, useState } from 'react';
+// Teks inline catatan DM: **tebal**, __miring__, rujukan [1,2] (klik = lihat sumber), label [SUMBER BERBEDA],
+// dan istilah glosarium (judul catatan lain dan singkatan) yang bisa diketuk untuk melihat artinya.
+import { createContext, useContext, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { DM } from './dmApi';
 
 const SumberCtx = createContext([]);
 export const SumberProvider = SumberCtx.Provider;
@@ -36,33 +39,103 @@ function parseRef(tok) {
   return inner.split(/\s*,\s*/).map(Number);
 }
 
+// ---------------------------------------------------------------------------
+// Glosarium
+// ---------------------------------------------------------------------------
+const GlosCtx = createContext(null);
+const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/** Siapkan pencari istilah dari glosarium.json; `kecuali` = "bab/butir" yang sedang dibaca (judulnya tidak ditandai). */
+export function useGlosarium(list, kecuali) {
+  return useMemo(() => {
+    if (!list?.length) return null;
+    const judul = list.filter((g) => !g.s && `${g.b}/${g.e}` !== kecuali).sort((a, b) => b.t.length - a.t.length);
+    const singkat = list.filter((g) => g.s).sort((a, b) => b.t.length - a.t.length);
+    const map = new Map();
+    judul.forEach((g) => map.set(g.t.toLowerCase(), g));
+    singkat.forEach((g) => map.set(g.t, g));
+    const batas = (alt) => `(?<![\\p{L}\\p{N}])(${alt})(?![\\p{L}\\p{N}])`;
+    return {
+      reJ: judul.length ? new RegExp(batas(judul.map((g) => esc(g.t)).join('|')), 'giu') : null,
+      reS: singkat.length ? new RegExp(batas(singkat.map((g) => esc(g.t)).join('|')), 'gu') : null,
+      map,
+    };
+  }, [list, kecuali]);
+}
+export const GlosProvider = GlosCtx.Provider;
+
+function Istilah({ g, children }) {
+  const [open, setOpen] = useState(false);
+  const btn = useRef(null);
+  const pop = useRef(null);
+  const id = useId();
+  useLayoutEffect(() => {
+    if (!open || !btn.current || !pop.current) return;
+    const r = btn.current.getBoundingClientRect();
+    const w = pop.current.offsetWidth;
+    pop.current.style.left = `${Math.max(8, Math.min(window.innerWidth - w - 8, r.left + r.width / 2 - w / 2)) - r.left}px`;
+    const below = r.bottom + pop.current.offsetHeight + 12 < window.innerHeight;
+    pop.current.style.top = below ? '100%' : 'auto';
+    pop.current.style.bottom = below ? 'auto' : '100%';
+  }, [open]);
+  useEffect(() => {
+    if (!open) return undefined;
+    const away = (e) => { if (!btn.current?.parentNode.contains(e.target)) setOpen(false); };
+    const esc_ = (e) => { if (e.key === 'Escape') setOpen(false); };
+    document.addEventListener('pointerdown', away);
+    document.addEventListener('keydown', esc_);
+    return () => { document.removeEventListener('pointerdown', away); document.removeEventListener('keydown', esc_); };
+  }, [open]);
+  return (
+    <span className="pa-term-wrap">
+      <button ref={btn} type="button" className="pa-term" aria-expanded={open} aria-describedby={open ? id : undefined} onClick={(e) => { e.stopPropagation(); setOpen((o) => !o); }}>{children}</button>
+      {open && (
+        <span ref={pop} id={id} role="tooltip" className="pa-term-pop dm-term-pop">
+          <b>{g.t}</b>{g.s ? `Singkatan dari: ${g.d}` : g.d}
+          {g.b && <Link to={`${DM}/${g.b}/${g.e}`} className="dm-term-go" onClick={() => setOpen(false)}>Buka catatannya →</Link>}
+        </span>
+      )}
+    </span>
+  );
+}
+
+/** Tandai istilah glosarium pada potongan teks polos; tiap istilah hanya sekali per paragraf. */
+function tandai(text, glos, seen, key) {
+  if (!glos) return text;
+  const pecah = (str, re, ci, k0) => {
+    if (!re) return [str];
+    const out = [];
+    let last = 0;
+    re.lastIndex = 0;
+    for (let m = re.exec(str); m; m = re.exec(str)) {
+      const k = ci ? m[1].toLowerCase() : m[1];
+      const g = glos.map.get(k);
+      if (!g || seen.has(g.t)) continue;
+      seen.add(g.t);
+      if (m.index > last) out.push(str.slice(last, m.index));
+      out.push(<Istilah key={`${k0}-${m.index}`} g={g}>{m[1]}</Istilah>);
+      last = m.index + m[1].length;
+    }
+    if (last < str.length) out.push(str.slice(last));
+    return out;
+  };
+  return pecah(text, glos.reJ, true, `${key}j`).flatMap((x, n) => (typeof x === 'string' ? pecah(x, glos.reS, false, `${key}s${n}`) : [x]));
+}
+
 /** Teks bertanda -> simpul React. Aman: tidak ada HTML mentah. */
-export function Teks({ text }) {
+export function Teks({ text, seen }) {
+  const glos = useContext(GlosCtx);
   const s = String(text ?? '');
   const parts = s.split(TOKEN);
+  const lihat = seen || new Set();
   return parts.map((p, i) => {
     if (!p) return null;
-    if (i % 2 === 0) return p;
+    if (i % 2 === 0) return tandai(p, glos, lihat, i);
     if (p === '[SUMBER BERBEDA]') return <span key={i} className="dm-flag" title="Sumber-sumber berbeda pendapat; catatan ini memilih salah satu">Sumber berbeda</span>;
-    if (p.startsWith('**')) return <strong key={i}><Teks text={p.slice(2, -2)} /></strong>;
-    if (p.startsWith('__')) return <em key={i}><Teks text={p.slice(2, -2)} /></em>;
+    if (p.startsWith('**')) return <strong key={i}><Teks text={p.slice(2, -2)} seen={lihat} /></strong>;
+    if (p.startsWith('__')) return <em key={i}><Teks text={p.slice(2, -2)} seen={lihat} /></em>;
     return <Ref key={i} nums={parseRef(p)} />;
   });
 }
 
-/** Teks polos tanpa penanda (untuk pencarian/ringkasan). */
-export const polos = (s) => String(s || '').replace(/\*\*|__/g, '').replace(/\[\d+(?:\s*[,–-]\s*\d+)*\]/g, '').replace(/\s+/g, ' ').trim();
-
-/** Pecah paragraf berlabel: "**Label:** isi **Label2.** isi" -> [{label, isi}]. null bila tidak berlabel. */
-export function pecahLabel(text) {
-  const s = String(text || '');
-  const re = /\*\*([^*]{1,70}?[:.])\*\*\s*/g;
-  const marks = [];
-  let m;
-  while ((m = re.exec(s))) marks.push({ at: m.index, end: re.lastIndex, label: m[1].replace(/[:.]\s*$/, '') });
-  if (!marks.length) return null;
-  const rows = [];
-  const lead = s.slice(0, marks[0].at).trim();
-  marks.forEach((mk, i) => rows.push({ label: mk.label, isi: s.slice(mk.end, i + 1 < marks.length ? marks[i + 1].at : s.length).trim() }));
-  return { lead, rows };
-}
+export { pecahLabel, polos } from './teks';

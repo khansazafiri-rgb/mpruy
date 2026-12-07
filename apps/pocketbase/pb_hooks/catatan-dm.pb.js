@@ -5,6 +5,7 @@
 // Handler PocketBase terisolasi: tiap handler memuat modulnya sendiri.
 routerAdd("GET", "/api/medcoel/catatan-dm/index", (e) => { const m = require(`${__hooks}/lib/catatanDm.js`); return m.handle(e, () => m.index(), 300); });
 routerAdd("GET", "/api/medcoel/catatan-dm/cari", (e) => { const m = require(`${__hooks}/lib/catatanDm.js`); return m.handle(e, () => m.cari(), 300); });
+routerAdd("GET", "/api/medcoel/catatan-dm/glosarium", (e) => { const m = require(`${__hooks}/lib/catatanDm.js`); return m.handle(e, () => m.glosarium(), 300); });
 routerAdd("GET", "/api/medcoel/catatan-dm/cakupan", (e) => { const m = require(`${__hooks}/lib/catatanDm.js`); return m.handle(e, () => m.cakupan(), 300); });
 routerAdd("GET", "/api/medcoel/catatan-dm/bab/{id}", (e) => { const m = require(`${__hooks}/lib/catatanDm.js`); return m.handle(e, () => m.bab(e.request.pathValue("id")), 300); });
 routerAdd("GET", "/api/medcoel/catatan-dm/aset/{path...}", (e) => {
