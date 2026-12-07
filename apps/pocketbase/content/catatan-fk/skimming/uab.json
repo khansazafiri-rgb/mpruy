@@ -7628,7 +7628,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "**Kenapa benar:** Diplokokus gram negatif intraseluler dengan uretritis purulen berarti gonore. Seftriakson IM dosis tunggal adalah pilihan utama karena menghambat dinding sel gonokokus, aktif terhadap strain penghasil penisilinase, dan menjamin kepatuhan.\n**Opsi lain:** Amoksisilin oral 7 hari dan tetrasiklin oral 7 hari tidak dosis tunggal dan sering resisten. Penisilin prokain + probenesid adalah regimen lama yang kalah oleh resistensi. Vankomisin hanya aktif pada gram positif.",
+   "explanation": "**Kenapa benar:** Diplokokus gram negatif intrasel dengan uretritis purulen berarti gonore. Seftriakson IM dosis tunggal adalah pilihan utama karena beta-laktam ini menghambat dinding sel gonokokus, aktif terhadap strain penghasil penisilinase, dan satu suntikan menjamin kepatuhan.\n**Opsi lain:** Amoksisilin dan tetrasiklin oral 7 hari tidak dosis tunggal dan sering resisten. Penisilin prokain + probenesid adalah regimen lama yang kalah oleh resistensi. Vankomisin hanya aktif pada gram positif.",
    "sources": [
     {
      "kind": "html",
@@ -7973,7 +7973,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Gentamisin — IV 1,3-1,7 mg/kg q8h (puncak 5-8 mcg/mL) atau 5-7 mg/kg 1×/hari; topikal/mata 0,1-0,3%; intratekal 1-10 mg/hari — Pilihan utama aminoglikosida (pengalaman klinis panjang); Gram-negatif (P. aeruginosa, Serratia, Klebsiella, Proteus), kombinasi sepsis/endokarditis — Lebih aktif dari tobramisin pada Serratia marcescens. Nefrotoksik, ototoksik, blokade neuromuskular.",
+   "explanation": "**Kenapa benar:** Gentamisin adalah aminoglikosida yang menumpuk di tubulus ginjal dan koklea, sehingga nefrotoksik dan ototoksik.\n**Opsi lain:** Gentamisin bukan makrolida: makrolida mengikat ribosom 50S, sedangkan aminoglikosida mengikat 30S. Jadi pernyataan (4) salah.",
    "sources": [
     {
      "kind": "html",
@@ -8008,7 +8008,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fluorokuinolon adalah turunan terfluorinasi sintetik dari asam nalidiksat. Obat ini bekerja langsung di inti genetik bakteri dengan memblokir enzim yang melonggarkan dan memisahkan lilitan DNA saat replikasi, sehingga bersifat bakterisidal (concentration-dependent killing).",
+   "explanation": "**Kenapa benar:** Demam tifoid yang khas demam sore atau malam dapat diobati fluorokuinolon seperti siprofloksasin, yang menembus jaringan dan makrofag tempat Salmonella typhi bersembunyi.\n**Opsi lain:** Pilihan lain tidak tercatat pada soal.\n**Catatan:** Hanya satu pilihan tercatat; pada tifoid pilihan lazim juga kloramfenikol atau tiamfenikol, kotrimoksazol, dan sefalosporin generasi ketiga.",
    "sources": [
     {
      "kind": "html",
@@ -8059,7 +8059,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Penisilin tahan penisilinase (antistafilokokus) — Methicillin (tidak dipakai lagi karena nefrotoksik), Nafcillin, Oxacillin, Cloxacillin, Dicloxacillin — Spektrum sempit; tahan beta-laktamase stafilokokus; tidak aktif pada enterokokus, anaerob, Gram- — Stafilokokus penghasil beta-laktamase (MSSA, S. epidermidis sensitif metisilin). Cloxacillin/dicloxacillin oral (1 jam sebelum/sesudah makan) untuk infeksi stafilokokus lokal ringan-sedang.",
+   "explanation": "**Kenapa benar:** Asam klavulanat adalah penghambat beta-laktamase yang mengikat enzim secara ireversibel. Aktivitas antibakterinya sendiri kecil. Kombinasi dengan penisilin yang dirusak beta-laktamase (misal amoksisilin) memberi sinergi.\n**Opsi lain:** Tidak ada pernyataan yang salah; keempatnya benar sehingga seluruh kombinasi dipilih.",
    "sources": [
     {
      "kind": "html",
@@ -8110,7 +8110,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fase intensif (2 bulan / min. 8 minggu): RHZE (Rifampin + Isoniazid + Pyrazinamide + Ethambutol) setiap hari. Penambahan Pyrazinamide (PZA / Z) yang mensterilkan kuman intraseluler di lisosom asam memungkinkan durasi total dipersingkat dari 9 bulan menjadi 6 bulan! Jika PZA dihentikan karena hepatotoksisitas, lama pengobatan memanjang.",
+   "explanation": "**Kenapa benar:** Etambutol tidak diberikan pada anak kecil karena toksisitas utamanya neuritis optik, yang sulit dinilai pada anak yang belum bisa menyebutkan gangguan penglihatan atau diperiksa lapang pandang.\n**Opsi lain:** Rifampisin dan isoniazid memang inti terapi. Pirazinamid dipakai pada anak. Streptomisin dihindari karena suntikan nyeri dan ototoksik.\n**Catatan:** Pilihan terpotong (opsi A dan D tidak lengkap) sehingga sebagian alasan tidak dapat diverifikasi.",
    "sources": [
     {
      "kind": "html",
@@ -8140,7 +8140,7 @@
    "stem": "Kasus TBC. Ada riwayat BUN naik. Terapinya apa?",
    "options": [],
    "answer": null,
-   "explanation": "Mycobacterium tuberculosis berbeda dari bakteri biasa: tumbuhnya sangat lambat, bisa \"tidur\" (dorman) di dalam makrofag, dan dinding selnya berlapis lipid tebal (asam mikolat) yang sulit ditembus antibiotik biasa. TB dengan gangguan ginjal (BUN naik): RHZ aman (ekskresi hepatik); hindari streptomisin (nefrotoksik/akumulasi) dan sesuaikan dosis ethambutol (serta PZA bila CrCl < 30 mL/min).",
+   "explanation": "**Kenapa benar:** Pada TB dengan gangguan ginjal, isoniazid, rifampisin, dan pirazinamid relatif aman karena dimetabolisme hati. Streptomisin dan etambutol diekskresi ginjal sehingga dihindari atau dosisnya dikurangi.\n**Opsi lain:** Soal tanpa pilihan jawaban.\n**Catatan:** Kunci belum ditetapkan di sumber. Soal tanpa pilihan; kunci teks bebas menyebut RHZ aman dan streptomisin dihindari.",
    "sources": [
     {
      "kind": "html",
@@ -8170,7 +8170,7 @@
    "stem": "Kasus TBC. Ada riwayat gangguan hepar. Terapinya apa?",
    "options": [],
    "answer": null,
-   "explanation": "Mycobacterium tuberculosis berbeda dari bakteri biasa: tumbuhnya sangat lambat, bisa \"tidur\" (dorman) di dalam makrofag, dan dinding selnya berlapis lipid tebal (asam mikolat) yang sulit ditembus antibiotik biasa. TB dengan gangguan hati: hindari pirazinamid (paling hepatotoksik); pilih regimen ramah hepar (mis. streptomisin + ethambutol + levofloksasin, atau 9RE).",
+   "explanation": "**Kenapa benar:** Pada TB dengan gangguan hati, pirazinamid dihindari karena paling hepatotoksik, begitu pula rifampisin dan isoniazid dipakai hati-hati dengan pemantauan fungsi hati.\n**Opsi lain:** Soal tanpa pilihan jawaban.\n**Catatan:** Kunci belum ditetapkan di sumber. Soal tanpa pilihan; kunci teks bebas menyebut pirazinamid dihindari.",
    "sources": [
     {
      "kind": "html",
@@ -8221,7 +8221,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Mycobacterium tuberculosis berbeda dari bakteri biasa: tumbuhnya sangat lambat, bisa \"tidur\" (dorman) di dalam makrofag, dan dinding selnya berlapis lipid tebal (asam mikolat) yang sulit ditembus antibiotik biasa. Rifampin (hambat RNA polimerase) → inducer kuat CYP450 (gagal KB hormonal → ganti non-hormonal) & urin oranye.",
+   "explanation": "**Kenapa benar:** Rifampisin menginduksi enzim CYP hati sehingga estrogen dan progestin kontrasepsi hormonal cepat dimetabolisme dan efektivitasnya turun. Karena itu dianjurkan metode non-hormonal sampai terapi TB selesai.\n**Opsi lain:** Menunda KB sampai TB tuntas tidak perlu. Tidak ada hubungan dengan terapi TB itu salah karena ada interaksi. Alasan hampir selesai tidak menghilangkan induksi enzim.\n**Catatan:** Catatan di dalam stem menyebut pil diganti suntik atau implan, bertentangan dengan kunci non-hormonal; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -8272,7 +8272,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Jika tonsilofaringitis disebabkan streptokokus grup A, pilihan antibiotik pada alergi penisilin bergantung jenis reaksinya dan sensitivitas setempat. Makrolida dapat menjadi alternatif tertentu, sedangkan kotrimoksazol bukan pilihan yang dapat diandalkan untuk eradikasi streptokokus faring. Kombinasi jawaban lama yang memasukkan kotrimoksazol karenanya perlu ditinjau dan tidak dinilai sebagai kunci pasti.",
+   "explanation": "**Kenapa benar:** Tonsilofaringitis akut pada anak dengan alergi amoksisilin membutuhkan alternatif. Makrolid aktif terhadap Streptococcus pyogenes dan tidak bereaksi silang dengan penisilin.\n**Opsi lain:** Sefalosporin berisiko reaksi silang pada alergi penisilin. Tetrasiklin dihindari pada anak karena mengikat kalsium tulang dan gigi.\n**Catatan:** Kotrimoksazol tidak dapat diandalkan untuk faringitis streptokokus karena resistensi; kunci lama patut ditinjau.",
    "sources": [
     {
      "kind": "html",
@@ -8323,7 +8323,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Aminoglikosida (streptomisin, neomisin, kanamisin, amikasin, gentamisin, tobramisin, sisomisin, netilmisin) adalah antibiotik gula-amino yang sangat polar/larut air. Sifat polar ini menjelaskan dua hal sekaligus: (1) sangat buruk diserap lewat usus sehingga tidak efektif oral untuk infeksi sistemik, dan (2) tidak menembus SSP dan mata (untuk meningitis Gram-negatif harus intratekal). Karena bersifat hidrofilik (tidak masuk ke jaringan lemak), dosis aminoglikosida pada pasien obesitas dihitung memakai Berat Badan Ideal (IBW), bukan berat badan aktual.",
+   "explanation": "**Kenapa benar:** Aminoglikosida bersifat hidrofilik sehingga tidak masuk ke jaringan lemak. Dosis pada obesitas dihitung dari berat badan ideal agar tidak berlebihan.\n**Opsi lain:** Luas permukaan tubuh dan berat badan tanpa lemak bukan acuan baku untuk aminoglikosida. Berat badan nyata menyebabkan dosis terlalu besar dan toksik.",
    "sources": [
     {
      "kind": "html",
@@ -8374,7 +8374,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Aminoglikosida (streptomisin, neomisin, kanamisin, amikasin, gentamisin, tobramisin, sisomisin, netilmisin) adalah antibiotik gula-amino yang sangat polar/larut air. Sifat polar ini menjelaskan dua hal sekaligus: (1) sangat buruk diserap lewat usus sehingga tidak efektif oral untuk infeksi sistemik, dan (2) tidak menembus SSP dan mata (untuk meningitis Gram-negatif harus intratekal). Sangat buruk diserap oral → tidak untuk infeksi sistemik per oral (neomisin oral hanya untuk sterilisasi usus).",
+   "explanation": "**Kenapa benar:** Gentamisin adalah aminoglikosida polar yang hampir tidak diserap dari saluran cerna, sehingga untuk infeksi sistemik harus parenteral.\n**Opsi lain:** Gentamisin bersifat nefrotoksik dan ototoksik. Mekanismenya menghambat sintesis protein pada ribosom 30S, bukan dinding sel. Ia bukan makrolida.",
    "sources": [
     {
      "kind": "html",
@@ -8425,7 +8425,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Fluorokuinolon adalah turunan terfluorinasi sintetik dari asam nalidiksat. Obat ini bekerja langsung di inti genetik bakteri dengan memblokir enzim yang melonggarkan dan memisahkan lilitan DNA saat replikasi, sehingga bersifat bakterisidal (concentration-dependent killing). Ciprofloxacin: oral 2×/hari; juga DOC profilaksis dan terapi antraks serta terapi demam tifoid dewasa.",
+   "explanation": "**Kenapa benar:** Riwayat urtikaria, hipotensi, dan sesak setelah penisilin V adalah alergi tipe cepat (anafilaksis), sehingga beta-laktam seperti penisilin G dan sefotaksim dihindari. Siprofloksasin tidak bereaksi silang dan efektif untuk infeksi saluran kemih.\n**Opsi lain:** Eritromisin dihindari karena riwayat gastritis. Kotrimoksazol sering resisten dan bukan pilihan terbaik di antara pilihan yang tersedia.",
    "sources": [
     {
      "kind": "html",
@@ -8476,7 +8476,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kloramfenikol (dan analognya tiamfenikol) — Ikat reversibel 50S; spektrum luas, bakteriostatik (bakterisidal untuk H. influenzae, N. meningitidis, Bacteroides) — Oral/IV 50-100 mg/kg/hari (4 dosis, t½ 2,5 jam); menembus CSF & mata dengan sangat baik; konjugasi asam glukuronat di hati (kurangi dosis pada gagal hati & neonatus <1 minggu jadi 25 mg/kg/hari). Tifoid anak (tiamfenikol/kloramfenikol) — Anemia aplastik (supresi sumsum tulang), Grey baby syndrome pada neonatus/prematur (glukuronidasi hati belum matang → obat menumpuk → syok, pucat, sianosis).",
+   "explanation": "**Kenapa benar:** Kotrimoksazol, kloramfenikol, dan tiamfenikol adalah lini pertama klasik demam tifoid dan aktif terhadap Salmonella typhi.\n**Opsi lain:** Siprofloksasin aktif tetapi dihindari pada anak karena risiko artropati, sehingga (4) tidak dipilih.",
    "sources": [
     {
      "kind": "html",
@@ -8527,7 +8527,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Semua antibiotik beta-laktam (penisilin, sefalosporin, karbapenem, monobaktam, dan penghambat beta-laktamase) memiliki struktur inti berupa cincin laktam beranggota empat. Dinding sel bakteri dibangun dari rantai peptidoglikan yang saling diikat silang (transpeptidasi) oleh enzim PBP (penicillin-binding protein). Penisilin meniru substrat alami d-Ala-d-Ala sehingga mengunci enzim PBP.",
+   "explanation": "**Kenapa benar:** Eradikasi H. pylori memakai kombinasi PPI dengan dua antibiotik. Amoksisilin, klaritromisin, metronidazol, dan tinidazol semuanya dipakai dalam regimen eradikasi.\n**Opsi lain:** Tidak ada yang salah: keempatnya dipakai dalam regimen eradikasi, dan pilihan kombinasi menyesuaikan riwayat alergi dan resistensi lokal.",
    "sources": [
     {
      "kind": "html",
@@ -8578,7 +8578,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Antimikroba adalah obat untuk memberantas infeksi mikroba (bakteri, virus, jamur, parasit). Antibiotik secara khusus adalah zat kimia yang dihasilkan oleh bakteri atau jamur (mikroorganisme) yang pada dosis tertentu membunuh (bakterisidal) atau menghambat pertumbuhan (bakteriostatik) kuman tanpa toksisitas berbahaya bagi manusia. Obat lipofilik (diazepam/benzodiazepin) dihitung dengan berat badan nyata; aminoglikosida dengan berat badan ideal.",
+   "explanation": "**Kenapa benar:** Diazepam bersifat lipofilik dan terdistribusi ke jaringan lemak, sehingga dosis dihitung dari berat badan nyata.\n**Opsi lain:** Kanamisin, gentamisin, dan streptomisin adalah aminoglikosida hidrofilik, dan digoksin juga terdistribusi terutama ke jaringan tanpa lemak sehingga dosisnya dihitung dari berat badan ideal.",
    "sources": [
     {
      "kind": "html",
@@ -8629,7 +8629,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Semua antibiotik beta-laktam (penisilin, sefalosporin, karbapenem, monobaktam, dan penghambat beta-laktamase) memiliki struktur inti berupa cincin laktam beranggota empat. Dinding sel bakteri dibangun dari rantai peptidoglikan yang saling diikat silang (transpeptidasi) oleh enzim PBP (penicillin-binding protein). Penisilin meniru substrat alami d-Ala-d-Ala sehingga mengunci enzim PBP. Strukturnya mirip molekul beta-laktam dengan aktivitas antibakteri sangat lemah, tetapi mengikat dan menghambat enzim beta-laktamase secara kuat sehingga melindungi penisilin pasangannya (bersifat sinergis).",
+   "explanation": "**Kenapa benar:** Asam klavulanat adalah penghambat beta-laktamase yang mengikat enzim secara ireversibel. Aktivitas antibakterinya sendiri kecil. Kombinasi dengan penisilin yang dirusak beta-laktamase (misal amoksisilin) memberi sinergi.\n**Opsi lain:** Tidak ada pernyataan yang salah; keempatnya benar sehingga seluruh kombinasi dipilih.",
    "sources": [
     {
      "kind": "html",
@@ -8680,7 +8680,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Azitromisin — Oral/IV 1×/hari (t½ 68 jam, pelepasan lambat); CAP: 5 hari; kadar jaringan/fagosit 10-100× serum (tidak tembus CSF) — Sangat aktif pada Chlamydia, juga CAP (terapi empiris alergi penisilin), uretritis gonore (kombinasi), MAC, T. gondii; sedikit lebih lemah pada stafilokokus/streptokokus — Toleransi GI baik; interaksi CYP minimal dibanding eritromisin.",
+   "explanation": "**Kenapa benar:** Azitromisin adalah makrolida yang mengikat ribosom 50S dan menghambat sintesis protein.\n**Opsi lain:** Spektinomisin adalah aminosiklitol. Kanamisin dan tobramisin adalah aminoglikosida. Spiramisin juga makrolida tetapi lebih khas untuk toksoplasmosis pada kehamilan.\n**Catatan:** Spiramisin secara struktur juga makrolida; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -8731,7 +8731,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Gen 3 — Cefixime, cefpodoxime proxetil, cefdinir, cefditoren pivoxil, ceftibuten — Ceftriaxone, cefotaxime, ceftazidime, cefoperazone, moxalactam — Cakupan Gram-negatif luas; sebagian menembus BBB (ceftriaxone, cefotaxime); hanya ceftazidime & cefoperazone yang aktif melawan P. aeruginosa; tidak untuk ESBL atau Enterobacter — Ceftriaxone & cefotaxime: meningitis bakterial (bukan Listeria). Ceftriaxone IM dosis tunggal: DOC gonore. Cefixime oral 200 mg 2×/hari atau 400 mg 1×/hari.",
+   "explanation": "**Kenapa benar:** Seftriakson adalah beta-laktam yang mengikat PBP dan menghambat transpeptidasi sehingga dinding sel gagal terbentuk.\n**Opsi lain:** Sintesis DNA dihambat fluorokuinolon. Sintesis protein dihambat makrolida, tetrasiklin, dan aminoglikosida. Sintesis asam folat dihambat sulfonamid dan trimetoprim. Sintesis asam mikolat dihambat isoniazid.",
    "sources": [
     {
      "kind": "html",
@@ -8782,7 +8782,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neomisin & Kanamisin — Hanya topikal & oral (neomisin oral 1 g q6-8h selama 1-2 hari; topikal 1-5 mg/mL) — Persiapan operasi usus (menekan flora normal usus), sediaan topikal/tetes telinga — Terlalu toksik secara sistemik (nefrotoksik, ototoksik, blokade neuromuskular, henti napas). Tetes telinga neomisin KI pada perforasi membran timpani (risiko ototoksik telinga dalam).",
+   "explanation": "**Kenapa benar:** Tetes telinga neomisin dikontraindikasikan pada perforasi membran timpani karena obat dapat masuk telinga tengah dan koklea sehingga merusak pendengaran (ototoksik).\n**Opsi lain:** Penyakit saluran cerna, pasca tonsilektomi, dan rinofaringitis tidak berhubungan dengan pemakaian tetes telinga. Gangguan pendengaran sudah ada tidak menjadi kontraindikasi mutlak tetes telinga.",
    "sources": [
     {
      "kind": "html",
@@ -8833,7 +8833,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Antimikroba adalah obat untuk memberantas infeksi mikroba (bakteri, virus, jamur, parasit). Antibiotik secara khusus adalah zat kimia yang dihasilkan oleh bakteri atau jamur (mikroorganisme) yang pada dosis tertentu membunuh (bakterisidal) atau menghambat pertumbuhan (bakteriostatik) kuman tanpa toksisitas berbahaya bagi manusia. Antibiotik dikelompokkan berdasarkan mekanisme kerja, struktur kimia, spektrum aktivitas, dan sifat bakterisidal/bakteriostatik.",
+   "explanation": "**Kenapa benar:** Siprofloksasin (fluorokuinolon) membunuh tergantung konsentrasi puncak: makin tinggi kadar terhadap MIC, makin cepat dan banyak bakteri terbunuh.\n**Opsi lain:** Tetrasiklin, nafsilin, vankomisin, dan amoksisilin membunuh bergantung lamanya kadar di atas MIC (time-dependent), sehingga dosis sering lebih bermakna daripada puncak.",
    "sources": [
     {
      "kind": "html",
@@ -8884,7 +8884,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kloramfenikol (dan analognya tiamfenikol) — Ikat reversibel 50S; spektrum luas, bakteriostatik (bakterisidal untuk H. influenzae, N. meningitidis, Bacteroides) — Oral/IV 50-100 mg/kg/hari (4 dosis, t½ 2,5 jam); menembus CSF & mata dengan sangat baik; konjugasi asam glukuronat di hati (kurangi dosis pada gagal hati & neonatus <1 minggu jadi 25 mg/kg/hari). Tifoid anak (tiamfenikol/kloramfenikol) — Anemia aplastik (supresi sumsum tulang), Grey baby syndrome pada neonatus/prematur (glukuronidasi hati belum matang → obat menumpuk → syok, pucat, sianosis).",
+   "explanation": "**Kenapa benar:** Kloramfenikol menimbulkan anemia aplastik, reaksi idiosinkratik yang tidak bergantung dosis dan bisa ireversibel, selain supresi sumsum tulang dan gray baby syndrome pada neonatus.\n**Opsi lain:** Ruptur tendon khas fluorokuinolon. Pewarnaan gigi khas tetrasiklin. Defisiensi asam folat khas trimetoprim dan sulfonamid.",
    "sources": [
     {
      "kind": "html",
@@ -8935,7 +8935,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Manusia mendapatkan asam folat dari makanan, sedangkan bakteri harus membuat asam folatnya sendiri dari PABA (asam para-aminobenzoat) untuk membentuk purin dan DNA. Sulfonamid dan trimetoprim memblokir jalur produksi folat ini pada dua enzim yang berbeda dan berurutan (sequential blockade), sehingga efeknya sinergis dan sering berubah menjadi bakterisidal.",
+   "explanation": "**Kenapa benar:** Pada ISK bayi, kotrimoksazol dan amoksisilin-klavulanat adalah pilihan oral yang sesuai.\n**Opsi lain:** Siprofloksasin bukan pilihan rutin pada anak karena risiko kerusakan tulang rawan sendi. Kloramfenikol tidak dipakai untuk ISK dan berisiko supresi sumsum tulang serta gray baby syndrome pada bayi.",
    "sources": [
     {
      "kind": "html",
@@ -8986,7 +8986,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Mycobacterium tuberculosis berbeda dari bakteri biasa: tumbuhnya sangat lambat, bisa \"tidur\" (dorman) di dalam makrofag, dan dinding selnya berlapis lipid tebal (asam mikolat) yang sulit ditembus antibiotik biasa. TB dengan gangguan ginjal (BUN naik): RHZ aman (ekskresi hepatik); hindari streptomisin (nefrotoksik/akumulasi) dan sesuaikan dosis ethambutol (serta PZA bila CrCl < 30 mL/min).",
+   "explanation": "**Kenapa benar:** Etambutol menimbulkan neuritis optik, yaitu gangguan penglihatan dan buta warna merah-hijau, yang dapat dipantau.\n**Opsi lain:** Streptomisin merusak vestibular dan pendengaran, bukan hati. Pirazinamid menyebabkan hepatotoksik dan hiperurisemia. Isoniazid menyebabkan neuropati perifer dan hepatotoksik, bukan nefrotoksik. Rifampisin menyebabkan warna oranye urine dan hepatitis.",
    "sources": [
     {
      "kind": "html",
@@ -9037,7 +9037,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Gen 2 — Cefuroxime axetil, cefaclor, cefprozil, loracarbef — Cefuroxime, cefamandole, cefonicid, ceforanide; sefamisin (cefoxitin, cefotetan, cefmetazole) — Perluasan ke Gram-negatif (H. influenzae, M. catarrhalis, Klebsiella); sefamisin aktif pada anaerob (B. fragilis); tidak aktif pada enterokokus/P. aeruginosa — Oral: sinusitis, otitis, ISPB. Cefuroxime: CAP (tidak menembus BBB). Sefamisin: infeksi campuran anaerob (peritonitis, PID, divertikulitis).",
+   "explanation": "**Kenapa benar:** Sefuroksim (sebagai sefuroksim aksetil) memiliki sediaan oral sehingga cocok untuk step-down dari IV ke oral pada pneumonia yang membaik.\n**Opsi lain:** Seftriakson, seftazidim, sefepim, dan sefazolin hanya tersedia parenteral.",
    "sources": [
     {
      "kind": "html",
@@ -9088,7 +9088,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Aminoglikosida (streptomisin, neomisin, kanamisin, amikasin, gentamisin, tobramisin, sisomisin, netilmisin) adalah antibiotik gula-amino yang sangat polar/larut air. Sifat polar ini menjelaskan dua hal sekaligus: (1) sangat buruk diserap lewat usus sehingga tidak efektif oral untuk infeksi sistemik, dan (2) tidak menembus SSP dan mata (untuk meningitis Gram-negatif harus intratekal).",
+   "explanation": "**Kenapa benar:** Volume distribusi = dosis / konsentrasi plasma awal = 150 mg / 3 mg/L = 50 L.\n**Opsi lain:** Satuan L/menit adalah satuan klirens, bukan volume. Angka 3 L hanya menyalin konsentrasi tanpa membagi dosis.",
    "sources": [
     {
      "kind": "html",
@@ -9139,7 +9139,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Bakteri membuat protein di ribosom (gabungan subunit 30S dan 50S). Tetrasiklin adalah antibiotik spektrum luas dan bakteriostatik yang menyusup ke dalam sel bakteri lalu menempel secara reversibel pada subunit 30S sehingga memblokir situs akseptor mRNA-ribosom dan menghentikan penambahan asam amino. Tetrasiklin = spektrum luas, bakteriostatik, ikat reversibel ribosom 30S (bukan 50S).",
+   "explanation": "**Kenapa benar:** Tetrasiklin menghambat sintesis protein secara reversibel pada subunit 30S ribosom, bukan 50S, sehingga pernyataan tentang 50S yang tidak benar.\n**Opsi lain:** Tetrasiklin berspektrum luas, membentuk kelat dengan logam multivalen, mewarnai gigi anak, dan bersifat bakteriostatik, sehingga seluruh pernyataan lain benar.",
    "sources": [
     {
      "kind": "html",
@@ -9190,7 +9190,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Bakteri membuat protein di ribosom (gabungan subunit 30S dan 50S). Tetrasiklin adalah antibiotik spektrum luas dan bakteriostatik yang menyusup ke dalam sel bakteri lalu menempel secara reversibel pada subunit 30S sehingga memblokir situs akseptor mRNA-ribosom dan menghentikan penambahan asam amino. Kelasi ion Ca²⁺, Mg²⁺, Al³⁺, Fe²⁺ → jangan diminum bersama susu, yogurt, antasida, atau tablet besi.",
+   "explanation": "**Kenapa benar:** Tetrasiklin membentuk kelat dengan kalsium, magnesium, aluminium, dan besi sehingga absorpsinya turun. Susu atau yoghurt justru mengurangi kadar obat, dan yoghurt tidak terbukti mencegah kandidiasis vagina.\n**Opsi lain:** Antasida mengkelat obat. Sifilis primer diterapi sekitar 15 hari. Iritasi saluran cerna adalah efek samping umum. Tetrasiklin kedaluwarsa menjadi senyawa nefrotoksik yang menimbulkan sindrom Fanconi.",
    "sources": [
     {
      "kind": "html",
@@ -9241,7 +9241,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Ekskresi: sebagian besar sefalosporin (termasuk cefotaxime dan cefixime) dibersihkan lewat ginjal → kurangi dosis pada gagal ginjal, tetapi lebih aman pada gagal hati. Sebaliknya, ceftriaxone dan cefoperazone memiliki ekskresi empedu/hepatik yang besar (sehingga tidak perlu koreksi dosis di gagal ginjal, tetapi perlu dihindari/diwaspadai pada gagal hati berat).",
+   "explanation": "**Kenapa benar:** Seftriakson IM dosis tunggal adalah pilihan gonore: menghambat dinding sel gonokokus, aman pada kehamilan, dan satu suntikan menjawab kekhawatiran ketidakpatuhan. Reaksi silang dengan alergi amoksisilin rendah.\n**Opsi lain:** Sefiksim oral kurang efektif dan resistensi meningkat. Doksisiklin kontraindikasi pada hamil. Kotrimoksazol bukan terapi gonore. Gentamisin (Garamycin) berisiko ototoksik janin.\n**Catatan:** Pada soal kembar yang memuat spektinomisin kuncinya spektinomisin.",
    "sources": [
     {
      "kind": "html",
@@ -9292,7 +9292,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Manusia mendapatkan asam folat dari makanan, sedangkan bakteri harus membuat asam folatnya sendiri dari PABA (asam para-aminobenzoat) untuk membentuk purin dan DNA. Sulfonamid dan trimetoprim memblokir jalur produksi folat ini pada dua enzim yang berbeda dan berurutan (sequential blockade), sehingga efeknya sinergis dan sering berubah menjadi bakterisidal.",
+   "explanation": "**Kenapa benar:** Kotrimoksazol (sulfonamid) adalah penyebab klasik sindrom Stevens-Johnson lewat reaksi hipersensitivitas tipe lambat terhadap metabolit reaktif.\n**Opsi lain:** Karbenisilin bisa memicu alergi tetapi SJS jarang. Siprofloksasin dan doksisiklin lebih khas fotosensitivitas dan efek gastrointestinal. Gentamisin khas nefro dan ototoksik.",
    "sources": [
     {
      "kind": "html",
@@ -9343,7 +9343,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Gen 3 — Cefixime, cefpodoxime proxetil, cefdinir, cefditoren pivoxil, ceftibuten — Ceftriaxone, cefotaxime, ceftazidime, cefoperazone, moxalactam — Cakupan Gram-negatif luas; sebagian menembus BBB (ceftriaxone, cefotaxime); hanya ceftazidime & cefoperazone yang aktif melawan P. aeruginosa; tidak untuk ESBL atau Enterobacter — Ceftriaxone & cefotaxime: meningitis bakterial (bukan Listeria). Ceftriaxone IM dosis tunggal: DOC gonore. Cefixime oral 200 mg 2×/hari atau 400 mg 1×/hari.",
+   "explanation": "**Kenapa benar:** Diplokokus gram negatif intrasel dengan uretritis purulen berarti gonore. Seftriakson IM dosis tunggal adalah pilihan utama karena beta-laktam ini menghambat dinding sel gonokokus, aktif terhadap strain penghasil penisilinase, dan satu suntikan menjamin kepatuhan.\n**Opsi lain:** Amoksisilin dan tetrasiklin oral 7 hari tidak dosis tunggal dan sering resisten. Penisilin prokain + probenesid adalah regimen lama yang kalah oleh resistensi. Vankomisin hanya aktif pada gram positif.",
    "sources": [
     {
      "kind": "html",
@@ -9394,7 +9394,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Azitromisin — Oral/IV 1×/hari (t½ 68 jam, pelepasan lambat); CAP: 5 hari; kadar jaringan/fagosit 10-100× serum (tidak tembus CSF) — Sangat aktif pada Chlamydia, juga CAP (terapi empiris alergi penisilin), uretritis gonore (kombinasi), MAC, T. gondii; sedikit lebih lemah pada stafilokokus/streptokokus — Toleransi GI baik; interaksi CYP minimal dibanding eritromisin.",
+   "explanation": "**Kenapa benar:** Pneumonia lobaris dengan alergi amoksisilin membutuhkan non-beta-laktam. Makrolida mengikat ribosom 50S dan aktif terhadap pneumokokus serta patogen atipik tanpa reaksi silang penisilin.\n**Opsi lain:** Penisilin adalah penyebab alerginya. Sefalosporin berisiko reaksi silang. Kloramfenikol toksik terhadap sumsum tulang. Klindamisin tidak mencakup patogen atipik.",
    "sources": [
     {
      "kind": "html",
@@ -9445,7 +9445,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Efek samping kelas: nefrotoksik (reversibel, terutama > 3-5 hari; diperparah bila digabung diuretik loop atau obat nefrotoksik lain), ototoksik (ireversibel, terutama > 5 hari: vestibular/vertigo dan koklea/tuli), dan blokade neuromuskular (risiko henti napas).",
+   "explanation": "**Kenapa benar:** Aminoglikosida menumpuk di perilimfe telinga dalam dan merusak sel rambut koklea dan vestibular secara ireversibel, sehingga ototoksik.\n**Opsi lain:** Tetrasiklin, makrolida, sefalosporin, dan kuinolon jarang ototoksik (eritromisin dosis tinggi dapat sementara).",
    "sources": [
     {
      "kind": "html",
@@ -9496,7 +9496,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Fase intensif (2 bulan / min. 8 minggu): RHZE (Rifampin + Isoniazid + Pyrazinamide + Ethambutol) setiap hari. Penambahan Pyrazinamide (PZA / Z) yang mensterilkan kuman intraseluler di lisosom asam memungkinkan durasi total dipersingkat dari 9 bulan menjadi 6 bulan! Jika PZA dihentikan karena hepatotoksisitas, lama pengobatan memanjang.",
+   "explanation": "**Kenapa benar:** Pirazinamid bekerja pada kuman dorman di lingkungan asam dalam makrofag, sehingga hanya dipakai pada fase intensif dan memperpendek durasi terapi dari sembilan menjadi enam bulan.\n**Opsi lain:** Isoniazid dan rifampisin dipakai kedua fase karena bakterisidal, tetapi alasan efek samping minimal salah karena keduanya hepatotoksik. Etambutol dan pirazinamid menembus sawar darah otak. Piridoksin mencegah neuropati isoniazid, bukan hepatotoksik.\n**Catatan:** Opsi kunci menyebut tiga bulan padahal fase intensif dua bulan; pilihan lain lebih salah.",
    "sources": [
     {
      "kind": "html",
@@ -9547,7 +9547,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Mycobacterium tuberculosis berbeda dari bakteri biasa: tumbuhnya sangat lambat, bisa \"tidur\" (dorman) di dalam makrofag, dan dinding selnya berlapis lipid tebal (asam mikolat) yang sulit ditembus antibiotik biasa. Dapson (100 mg/hari): sulfon, menghambat sintesis asam folat. ES: hemolisis (terutama defisiensi G6PD), methemoglobinemia, dan memicu reaksi eritema nodosum leprosum (ENL) pada lepra lepromatosa/multibasiler (ditekan dengan talidomid).",
+   "explanation": "**Kenapa benar:** Eritema nodosum leprosum adalah reaksi lepra tipe 2 (kompleks imun) yang muncul setelah kematian basil akibat terapi multidrug, dengan demam, nyeri sendi, dan nodul kulit.\n**Opsi lain:** Klofazimin menimbulkan hiperpigmentasi kulit. Rifampisin menimbulkan warna oranye urine dan hepatitis. Etionamid menimbulkan gangguan lambung dan hepatotoksik. Talidomid justru terapi ENL.\n**Catatan:** ENL bukan efek samping dapson (yang menimbulkan hemolisis dan methemoglobinemia); kunci patut ditinjau.",
    "sources": [
     {
      "kind": "html",
@@ -9598,7 +9598,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Slide 2 menyoroti beban resistensi global (WHO): sekitar 240.000 orang meninggal tiap tahun karena TB resisten obat, infeksi bakteri resisten menyebabkan kematian dua kali lebih banyak dibanding bakteri sensitif, dan tidak ada kelas antibiotik mayor baru dalam 35 tahun terakhir.",
+   "explanation": "**Kenapa benar:** Streptomisin diisolasi dari Streptomyces griseus, yaitu bakteri tanah (mikroorganisme).\n**Opsi lain:** Minyak kayu manis berasal dari tumbuhan. Morfin adalah alkaloid dari tanaman. Lanolin berasal dari hewan (lemak bulu domba). Sulfa adalah senyawa sintetik.",
    "sources": [
     {
      "kind": "html",
@@ -9649,7 +9649,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Fosfomisin — Menghambat tahap sangat awal sintesis dinding sel (masuk lewat transpor gliserofosfat/G6P) — ISK bawah tanpa komplikasi pada wanita: dosis tunggal oral 3 g; aman pada kehamilan — Ekskresi ginjal dalam bentuk aktif (kadar tinggi di urin).",
+   "explanation": "**Kenapa benar:** Dua pernyataan yang salah: vankomisin tidak menghambat sintesis protein tetapi dinding sel (D-Ala-D-Ala), dan tidak diberikan oral karena tidak diserap dari saluran cerna (oral hanya untuk kolitis C. difficile).\n**Opsi lain:** Termasuk glikopeptida dan oto- serta nefrotoksik adalah benar.",
    "sources": [
     {
      "kind": "html",
@@ -9700,7 +9700,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Aminoglikosida (streptomisin, neomisin, kanamisin, amikasin, gentamisin, tobramisin, sisomisin, netilmisin) adalah antibiotik gula-amino yang sangat polar/larut air. Sifat polar ini menjelaskan dua hal sekaligus: (1) sangat buruk diserap lewat usus sehingga tidak efektif oral untuk infeksi sistemik, dan (2) tidak menembus SSP dan mata (untuk meningitis Gram-negatif harus intratekal).",
+   "explanation": "**Kenapa benar:** Pada hamil dengan alergi amoksisilin, obat harus aman untuk janin, dosis tunggal, dan tidak bereaksi silang dengan penisilin. Spektinomisin (aminosiklitol) IM memenuhi ketiganya.\n**Opsi lain:** Tetrasiklin dikontraindikasikan pada hamil. Sefiksim dan seftriakson dihindari oleh kunci ini karena potensi reaksi silang. Siprofloksasin dihindari pada hamil karena risiko tulang rawan janin.\n**Catatan:** Pada soal kembar tanpa spektinomisin kuncinya seftriakson; pedoman terkini menempatkan seftriakson sebagai pilihan utama.",
    "sources": [
     {
      "kind": "html",
@@ -9751,7 +9751,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Metronidazol mengalami aktivasi reduktif pada organisme yang rentan dan menghasilkan metabolit yang merusak DNA. Obat ini aktif terhadap sejumlah bakteri anaerob dan protozoa, misalnya penyebab trikomoniasis, giardiasis, atau amebiasis. Keaktifan terhadap anaerob tidak berarti obat ini merupakan terapi untuk semua infeksi atau pilihan utama pada setiap indikasi historis.",
+   "explanation": "**Kenapa benar:** Metronidazol dipakai untuk protozoa dan bakteri anaerob (giardiasis, amebiasis, trikomoniasis) dan sebagai bagian regimen eradikasi H. pylori. Leptospirosis diobati penisilin atau doksisiklin, bukan metronidazol.\n**Opsi lain:** Giardiasis, amebiasis, H. pylori, dan trikomoniasis adalah indikasi metronidazol.",
    "sources": [
     {
      "kind": "html",
@@ -9802,7 +9802,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Bakteri membuat protein di ribosom (gabungan subunit 30S dan 50S). Tetrasiklin adalah antibiotik spektrum luas dan bakteriostatik yang menyusup ke dalam sel bakteri lalu menempel secara reversibel pada subunit 30S sehingga memblokir situs akseptor mRNA-ribosom dan menghentikan penambahan asam amino. Tetrasiklin = spektrum luas, bakteriostatik, ikat reversibel ribosom 30S (bukan 50S).",
+   "explanation": "**Kenapa benar:** Tetrasiklin menghambat sintesis protein secara reversibel pada subunit 30S ribosom, bukan 50S, sehingga pernyataan tentang 50S yang tidak benar.\n**Opsi lain:** Tetrasiklin berspektrum luas, membentuk kelat dengan logam multivalen, mewarnai gigi anak, dan bersifat bakteriostatik, sehingga seluruh pernyataan lain benar.",
    "sources": [
     {
      "kind": "html",
@@ -9853,7 +9853,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Obat inti (paling aktif): Isoniazid (INH / H) dan Rifampin (RIF / R) — harus selalu ada di setiap regimen TB sensitif. Kombinasi INH + RIF saja butuh 9 bulan.",
+   "explanation": "**Kenapa benar:** Isoniazid dan rifampisin adalah obat bakterisidal inti yang harus ada di setiap regimen TB aktif.\n**Opsi lain:** Pirazinamid dan etambutol ditambahkan pada fase intensif dan dapat diganti atau dihapus pada kondisi tertentu (misal gangguan hati), jadi bukan wajib di setiap regimen.",
    "sources": [
     {
      "kind": "html",
@@ -9904,7 +9904,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Azitromisin — Oral/IV 1×/hari (t½ 68 jam, pelepasan lambat); CAP: 5 hari; kadar jaringan/fagosit 10-100× serum (tidak tembus CSF) — Sangat aktif pada Chlamydia, juga CAP (terapi empiris alergi penisilin), uretritis gonore (kombinasi), MAC, T. gondii; sedikit lebih lemah pada stafilokokus/streptokokus — Toleransi GI baik; interaksi CYP minimal dibanding eritromisin.",
+   "explanation": "**Kenapa benar:** Demam lima hari dengan nyeri perut dan IgM anti Salmonella positif adalah tifoid. Tiamfenikol (analog kloramfenikol) lazim dipakai pada anak karena aktif terhadap Salmonella typhi dan murah.\n**Opsi lain:** Penisilin tidak efektif. Sefalosporin dipakai pada kasus berat atau resisten. Makrolida bukan pilihan lazim. Tetrasiklin dikontraindikasikan pada anak.\n**Catatan:** Kunci mengikuti bahan lama; pedoman terkini mempertimbangkan resistensi.",
    "sources": [
     {
      "kind": "html",
@@ -11281,7 +11281,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Gen 2 — Cefuroxime axetil, cefaclor, cefprozil, loracarbef — Cefuroxime, cefamandole, cefonicid, ceforanide; sefamisin (cefoxitin, cefotetan, cefmetazole) — Perluasan ke Gram-negatif (H. influenzae, M. catarrhalis, Klebsiella); sefamisin aktif pada anaerob (B. fragilis); tidak aktif pada enterokokus/P. aeruginosa — Oral: sinusitis, otitis, ISPB. Cefuroxime: CAP (tidak menembus BBB). Sefamisin: infeksi campuran anaerob (peritonitis, PID, divertikulitis).",
+   "explanation": "**Kenapa benar:** Sefuroksim (sebagai sefuroksim aksetil) memiliki sediaan oral sehingga cocok untuk step-down dari IV ke oral pada pneumonia yang membaik.\n**Opsi lain:** Seftriakson, seftazidim, sefepim, dan sefazolin hanya tersedia parenteral.",
    "sources": [
     {
      "kind": "html",
