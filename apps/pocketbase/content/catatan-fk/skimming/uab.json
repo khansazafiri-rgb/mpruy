@@ -2073,7 +2073,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penghambatan asam oleh omeprazol dapat menaikkan gastrin melalui hilangnya umpan balik asam dan dapat diikuti rebound sekresi asam setelah penghentian. Istilah “tumor gaster” pada bahan lama mencampur temuan praklinis atau asosiasi observasional dengan efek klinis yang sudah pasti. Klaim bahwa PPI langsung menyebabkan tumor pada setiap pengguna tidak dapat disimpulkan dari soal ini.",
+   "explanation": "**Kenapa benar:** Penekanan asam yang kuat oleh omeprazol menaikkan gastrin (hipergastrinemia), menimbulkan rebound hipersekresi asam saat obat dihentikan mendadak, dan pada studi hewan memicu tumor lambung (karsinoid sel ECL).\n**Opsi lain:** Perdarahan lambung bukan efek samping omeprazol; yang berisiko menimbulkannya adalah NSAID. Omeprazol justru menyembuhkan tukak.",
    "sources": [
     {
      "kind": "html",
@@ -2124,7 +2124,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Obat antidiare dibagi menjadi dua kelompok besar. Golongan adsorben: atapulgit, bismut subsalisilat, kaolin-pektin (bukan aluminium hidroksida). Dalam soal ini, pilihan yang sesuai adalah (1), (2), (3).",
+   "explanation": "**Kenapa benar:** Atapulgit, bismut subsalisilat, dan kaolin-pektin bekerja di lumen usus sebagai adsorben yang mengikat toksin, bakteri, dan cairan.\n**Opsi lain:** Aluminium hidroksida adalah antasida penetral asam, bukan adsorben antidiare, jadi pernyataan (4) tidak termasuk.",
    "sources": [
     {
      "kind": "html",
@@ -2175,7 +2175,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Antasida (basa lemah) — Magnesium hidroksida (diare), Aluminium hidroksida (konstipasi), Kalsium karbonat, Natrium bikarbonat — Menetralkan asam HCl di lumen lambung secara kimiawi (basa + asam → garam + air) — Cepat meredakan nyeri ulu hati. Sering dikombinasi Alginat untuk membentuk lapisan busa pelindung guna meningkatkan pertahanan mukosa.",
+   "explanation": "**Kenapa benar:** Obat berefek basa untuk nyeri epigastrium adalah antasida, dan magnesium hidroksida menetralkan HCl lambung.\n**Opsi lain:** Natrium fosfat adalah pencahar osmotik. Kalium nitrat, natrium klorida, dan kalium karbonat tidak dipakai sebagai antasida.",
    "sources": [
     {
      "kind": "html",
@@ -2226,7 +2226,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kalsium polikarbofil (calcium polycarbophil) melepaskan ion Ca²⁺ di saluran cerna. Bila diminum bersamaan dengan tetrasiklin, ion Ca²⁺ akan mengkelasi tetrasiklin dan menggagalkan penyerapannya (sehingga tidak boleh diberikan bersama!).",
+   "explanation": "**Kenapa benar:** Polikarbofil kalsium melepaskan ion Ca2+ yang mengkelat tetrasiklin dan menggagalkan absorpsinya, sehingga tidak boleh diberikan bersama.\n**Opsi lain:** Sena adalah stimulan, laktulosa dan sorbitol adalah osmotik, tanpa kation pengkelat.\n**Catatan:** Kalsium dokusat juga mengandung kalsium sehingga ikut ambigu; kunci memilih polikarbofil kalsium.",
    "sources": [
     {
      "kind": "html",
@@ -2277,7 +2277,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Antihistamin H1 (gen 1) — Dimenhidrinat (Antimo), Difenhidramin, Prometazin — Reseptor H1 (& muskarinik) di sistem vestibular — Mabuk perjalanan & vertigo. Dimenhidrinat = antiemetik bebas terbatas (OTC) yang dapat dibeli tanpa resep di apotek!",
+   "explanation": "**Kenapa benar:** Dimenhidrinat (antihistamin H1) menekan sistem vestibular dan termasuk obat bebas terbatas yang dapat dibeli tanpa resep untuk mual atau mabuk perjalanan.\n**Opsi lain:** Domperidon, prometazin, skopolamin, dan flufenazin lazimnya perlu resep atau peredarannya lebih terbatas.",
    "sources": [
     {
      "kind": "html",
@@ -2328,7 +2328,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Antagonis Reseptor H2 (H2RA) — Ranitidin, Simetidin, Famotidin, Nizatidin — Memblok kompetitif reseptor H2 sel parietal → menurunkan sekresi asam lambung (terutama asam nokturnal/basal) — Simetidin: inhibitor kuat CYP450 dan bersifat antiandrogen → ginekomastia, galaktorea, impotensi. Ranitidin & famotidin jarang menimbulkan efek hormonal.",
+   "explanation": "**Kenapa benar:** Simetidin dan ranitidin memblok H2, lansoprazol dan omeprazol memblok pompa proton, jadi keempatnya menekan sekresi asam lambung.\n**Opsi lain:** Tidak ada yang salah. Seluruhnya bekerja pada sel parietal dengan mekanisme berbeda.",
    "sources": [
     {
      "kind": "html",
@@ -2379,7 +2379,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Proton Pump Inhibitor (PPI) — Omeprazol, Lansoprazol, Esomeprazol, Pantoprazol, Rabeprazol — Prodrug (diminum sebelum makan) yang diaktifkan di lingkungan asam kanalikuli lalu menghambat enzim H⁺/K⁺-ATPase secara IREVERSIBEL → penekanan asam terkuat (>90%) — ES: hipergastrinemia kompensatorik, rebound hipersekresi HCl bila dihentikan mendadak, karsinoma/tumor gaster pada studi preklinis hewan jangka panjang, diare (risiko C. difficile), penurunan absorpsi vitamin B12 (dan Ca/Mg/Fe). Omeprazol menghambat CYP2C19 → menurunkan efektivitas Clopidogrel! Tidak menyebabkan perdarahan gaster maupun galaktorea.",
+   "explanation": "**Kenapa benar:** Omeprazol adalah prodrug yang diaktifkan di suasana asam kanalikuli, menghambat H+/K+-ATPase secara ireversibel, dan menghambat CYP2C19 sehingga mengurangi aktivasi klopidogrel.\n**Opsi lain:** Omeprazol tidak meningkatkan sekresi mukus; peningkatan mukus dikaitkan dengan prostaglandin dan sukralfat, jadi pernyataan (4) tidak benar.",
    "sources": [
     {
      "kind": "html",
@@ -2430,7 +2430,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antagonis Serotonin (5-HT3) — Ondansetron, Granisetron, Palonosetron — Reseptor 5-HT3 di aferen vagal usus & CTZ — Pilihan utama mual-muntah akibat kemoterapi (CINV) dan pascaoperasi. Tidak efektif untuk mabuk perjalanan!",
+   "explanation": "**Kenapa benar:** Kemoterapi memicu pelepasan serotonin dari sel enterokromafin yang mengaktifkan reseptor 5-HT3 di aferen vagal dan CTZ. Ondansetron memblok 5-HT3 sehingga menjadi antiemetik pilihan.\n**Opsi lain:** Difenhidramin adalah antihistamin H1. Ranitidin memblok H2. Tegaserod adalah agonis 5-HT4. Bromokriptin adalah agonis dopamin yang justru dapat memicu mual.",
    "sources": [
     {
      "kind": "html",
@@ -2481,7 +2481,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antagonis Dopamin (D2) — Metoklopramid, Domperidon, Proklorperazin — Reseptor D2 di CTZ & saluran cerna — Mual muntah umum & GERD. Metoklopramid menembus BBB (risiko EPS); Domperidon hampir tidak menembus BBB (EPS sangat jarang).",
+   "explanation": "**Kenapa benar:** Metoklopramid adalah antagonis dopamin D2 di CTZ dan saluran cerna.\n**Opsi lain:** Skopolamin adalah antikolinergik muskarinik. Deksametason adalah kortikosteroid antiemetik. Ondansetron memblok 5-HT3. Aprepitant memblok reseptor neurokinin-1.",
    "sources": [
     {
      "kind": "html",
@@ -2532,7 +2532,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Efek samping khas lain — Sedasi & hipotensi ortostatik kuat pada potensi rendah (chlorpromazine); hiperprolaktinemia — Clozapine → agranulositosis (hingga 2%, reaksi alergi tipe II) & penurunan ambang kejang; olanzapine/clozapine → kenaikan berat badan/metabolik; ziprasidone → pemanjangan QT.",
+   "explanation": "**Kenapa benar:** Demam sangat tinggi, rigiditas otot, perubahan kesadaran, dan mioglobinuria atau kenaikan CK setelah antipsikotik adalah sindrom neuroleptik maligna akibat blokade D2 berlebih. Bromokriptin (agonis dopamin) dan dantrolen dipakai sebagai terapi.\n**Opsi lain:** Diskinesia tardif adalah gerakan abnormal yang muncul lambat. Distonia akut adalah spasme otot dalam jam sampai hari. Sindrom ekstrapiramidal umumnya tanpa demam dan mioglobinuria. Akatisia adalah gelisah tak bisa diam. Alergi, putus obat, dan parkinsonisme tidak menimbulkan demam disertai kenaikan CK seperti ini.",
    "sources": [
     {
      "kind": "html",
@@ -2583,7 +2583,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Psikosis (seperti skizofrenia) ditandai waham, halusinasi, dan pikiran kacau akibat hiperaktivitas dopamin di jalur mesolimbik (reseptor D2), stimulasi serotonin 5-HT2A, dan hipofungsi reseptor glutamat NMDA. Obat antipsikotik meredakan gejala psikotik, memperbaiki mood, menurunkan kecemasan, dan memperbaiki gangguan tidur. Indikasi non-psikiatri: antiemetik, pruritus (fenotiazin), neuroleptanestesi. Target utama — Blokade kuat reseptor D2 — Blokade 5-HT2A lebih kuat dibanding D2 (aripiprazole: agonis parsial D2).",
+   "explanation": "**Kenapa benar:** Haloperidol adalah antipsikotik tipikal (butirofenon) dengan afinitas kuat terhadap reseptor D2, sehingga efektif untuk halusinasi.\n**Opsi lain:** Haloperidol bukan atipikal. Karena D2 kuat, efek ekstrapiramidalnya tinggi. Sedasi dan hipotensi ortostatiknya lebih lemah daripada klorpromazin yang juga memblok H1 dan alfa-1.",
    "sources": [
     {
      "kind": "html",
@@ -2634,7 +2634,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Efek samping khas lain — Sedasi & hipotensi ortostatik kuat pada potensi rendah (chlorpromazine); hiperprolaktinemia — Clozapine → agranulositosis (hingga 2%, reaksi alergi tipe II) & penurunan ambang kejang; olanzapine/clozapine → kenaikan berat badan/metabolik; ziprasidone → pemanjangan QT.",
+   "explanation": "**Kenapa benar:** Klozapin menimbulkan agranulositosis (neutropenia berat) sehingga harus dipantau dengan hitung leukosit berkala, walau ia jarang menimbulkan sindrom ekstrapiramidal.\n**Opsi lain:** Pemanjangan QT dan tromboemboli dilaporkan tetapi bukan efek yang paling khas. Gangguan ginjal bukan efek khas. Hiperkoagulopati bukan efek samping yang dikenal.",
    "sources": [
     {
      "kind": "html",
@@ -2685,7 +2685,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "TCA (Trisiklik) — Amitriptyline, imipramine, nortriptyline, clomipramine, doxepin — Menghambat reuptake 5-HT/NE + memblok reseptor muskarinik (M), histamin H1, dan α1-adrenergik — Efek antikolinergik (mulut kering, midriasis/penglihatan kabur, serangan glaukoma, obstipasi/konstipasi, retensi urin — BUKAN miosis!), sedasi (H1), hipotensi ortostatik (α1). Overdosis sangat fatal: koma, konvulsi (kejang), depresi napas, dan takikardi/aritmia konduksi jantung (bukan bradikardi!).",
+   "explanation": "**Kenapa benar:** Imipramin adalah antidepresan trisiklik dengan efek antikolinergik, sehingga pupil melebar (midriasis), bukan miosis.\n**Opsi lain:** Obstipasi, penglihatan kabur, retensi urin, dan serangan glaukoma sudut sempit semuanya efek antikolinergik imipramin, sehingga bukan pengecualian.",
    "sources": [
     {
      "kind": "html",
@@ -2736,7 +2736,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "SSRI (lini pertama) — Fluoxetine, sertraline, escitalopram, citalopram, paroxetine, fluvoxamine — Menghambat transporter SERT secara selektif (naikkan 5-HT) — Mual, diare, gangguan tidur, disfungsi seksual, sindrom serotonin, hiponatremia (lansia), risiko perdarahan (+ NSAID/antikoagulan). Fluoxetine t½ sangat panjang → gejala putus obat paling ringan.",
+   "explanation": "**Kenapa benar:** Venlafaksin adalah SNRI yang menghambat ambilan serotonin dan norepinefrin, sehingga kadar kedua amina di celah sinaps meningkat.\n**Opsi lain:** Fluoksetin, paroksetin, dan sertralin adalah SSRI yang selektif pada serotonin. Trazodon bekerja terutama sebagai antagonis 5-HT2 dan penghambat ambilan serotonin lemah.",
    "sources": [
     {
      "kind": "html",
@@ -2787,7 +2787,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Triazolam: benzodiazepin kerja sangat singkat (t½ 2-3 jam, onset sangat cepat). Ideal untuk pasien yang sukar jatuh tidur tetapi tetap lelap bila sudah tidur, tanpa efek residu (hangover) keesokan harinya — namun justru paling rawan menimbulkan rebound insomnia dan kecemasan siang hari bila dihentikan mendadak!",
+   "explanation": "**Kenapa benar:** Triazolam berwaktu paruh sangat pendek sehingga kadarnya turun cepat dan setelah dihentikan muncul rebound insomnia dan ansietas.\n**Opsi lain:** Flurazepam dan kuazepam berwaktu paruh panjang. Diazepam berwaktu paruh panjang. Estazolam waktu paruhnya menengah. Ketiganya turun perlahan sehingga rebound jarang.",
    "sources": [
     {
      "kind": "html",
@@ -2838,7 +2838,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Triazolam: benzodiazepin kerja sangat singkat (t½ 2-3 jam, onset sangat cepat). Ideal untuk pasien yang sukar jatuh tidur tetapi tetap lelap bila sudah tidur, tanpa efek residu (hangover) keesokan harinya — namun justru paling rawan menimbulkan rebound insomnia dan kecemasan siang hari bila dihentikan mendadak!",
+   "explanation": "**Kenapa benar:** Triazolam mula kerjanya cepat dan efek residunya sedikit karena waktu paruhnya pendek, sehingga paling mendekati kriteria hipnotik ideal pada soal.\n**Opsi lain:** Diazepam, flurazepam, dan kuazepam bertahan lama sehingga menimbulkan kantuk esok hari. Alprazolam adalah ansiolitik dengan kegunaan hipnotik terbatas.\n**Catatan:** Waktu paruh pendek membuat triazolam kurang mempertahankan tidur sepanjang malam, dan benzodiazepin umumnya dihindari pada usia lanjut.",
    "sources": [
     {
      "kind": "html",
@@ -2889,7 +2889,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diazepam (Valium): absorpsi oral > 90% (puncak 1-1,5 jam), ikatan protein 98%, dimetabolisme CYP3A4 & 2C19 menjadi metabolit aktif berumur panjang (N-desmetildiazepam, t½ > 40 jam → temazepam → oxazepam). Jangan diberikan pada bayi < 6 bulan. Pada geriatri/lansia, klirens hati menurun sehingga dosis harus diturunkan menjadi 2-2,5 mg 1×/hari atau 2×/hari (untuk hipnotik cukup 2 mg 1×/hari sebelum tidur).",
+   "explanation": "**Kenapa benar:** Sebagai hipnotik pakai dosis kecil sekali sebelum tidur, yaitu diazepam 2 mg 1x/hari. Pemberian yang lebih sering adalah dosis ansiolitik dan menumpuk.\n**Opsi lain:** Diazepam bersama fenotiazin atau antidepresan trisiklik menambah depresi SSP dan hipotensi. Dosis 2 sampai 2,5 mg tiga kali sehari menumpuk dan menimbulkan sedasi siang hari.",
    "sources": [
     {
      "kind": "html",
@@ -2940,7 +2940,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Asam Valproat (Valproic acid) — Mekanisme multipel: blok kanal Na⁺, blok NMDA, fasilitasi GABA (glutamat dekarboksilase), blok Ca²⁺ tipe-T — Spektrum terluas (mixed epilepsy): tonik-klonik, fokal, absence, mioklonik; juga bipolar disorder, profilaksis migrain, status epileptikus (bukan EPS!) — Absorpsi oral baik (melambat dengan makanan), puncak 2 jam, ikatan protein 90% — Hepatotoksik, peningkatan berat badan, alopesia, teratogenik berat (spina bifida/defek tuba neuralis).",
+   "explanation": "**Kenapa benar:** Epilepsi campuran dengan kejang umum, psikomotor (fokal), dan absans membutuhkan obat berspektrum luas. Asam valproat efektif untuk ketiganya.\n**Opsi lain:** Karbamazepin memperburuk absans. Fenobarbital tidak efektif pada absans. Klonazepam dan diazepam bukan obat utama untuk epilepsi campuran jangka panjang.",
    "sources": [
     {
      "kind": "html",
@@ -2991,7 +2991,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Asam Valproat (Valproic acid) — Mekanisme multipel: blok kanal Na⁺, blok NMDA, fasilitasi GABA (glutamat dekarboksilase), blok Ca²⁺ tipe-T — Spektrum terluas (mixed epilepsy): tonik-klonik, fokal, absence, mioklonik; juga bipolar disorder, profilaksis migrain, status epileptikus (bukan EPS!) — Absorpsi oral baik (melambat dengan makanan), puncak 2 jam, ikatan protein 90% — Hepatotoksik, peningkatan berat badan, alopesia, teratogenik berat (spina bifida/defek tuba neuralis).",
+   "explanation": "**Kenapa benar:** Fenitoin, diazepam, karbamazepin, dan asam valproat semuanya dilaporkan menimbulkan malformasi janin saat organogenesis (sindrom hidantoin fetal, cacat tabung saraf, dan lainnya).\n**Opsi lain:** Tidak ada obat yang aman sepenuhnya. Risiko terbesar pada asam valproat, sehingga pilihan harus dibandingkan terhadap risiko kejang.",
    "sources": [
     {
      "kind": "html",
@@ -3042,7 +3042,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Terapi abortif (menghentikan serangan akut): Triptan (sumatriptan — agonis selektif 5-HT1B/1D yang menyebabkan vasokonstriksi pembuluh darah serebral), ergotamin (alkaloid ergot), dan OAINS (ibuprofen, naproksen) untuk serangan ringan-sedang yang tak mempan parasetamol.",
+   "explanation": "**Kenapa benar:** Terapi abortif migrain menghentikan serangan yang sudah mulai: ergotamin (agonis 5-HT1/vasokonstriktor) dan sumatriptan (agonis 5-HT1B/1D).\n**Opsi lain:** Metoklopramid hanya mengobati mual dan memperbaiki absorpsi, bukan menghentikan migrain. Aspirin dapat dipakai pada nyeri ringan tetapi bukan terapi abortif spesifik.\n**Catatan:** Aspirin dosis penuh juga dipakai untuk migrain ringan sampai sedang; kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -3093,7 +3093,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Depresi melibatkan gejala afektif (sedih, hilang minat), kognitif (sulit konsentrasi, rasa bersalah, pikiran bunuh diri), dan fisik (insomnia, nafsu makan/BB turun, lelah) selama minimal 2 minggu. Indikasi non-depresi: gangguan kecemasan (SSRI/SNRI), nyeri neuropati/kronis (duloxetine, amitriptyline), PMDD (Premenstrual Dysphoric Disorder — SSRI), dan berhenti merokok (bupropion).",
+   "explanation": "**Kenapa benar:** Antidepresan mempunyai indikasi lain: ansietas (SSRI), nyeri neuropati (trisiklik dan duloksetin), gangguan disforik pramenstruasi (SSRI), dan berhenti merokok (bupropion).\n**Opsi lain:** Tidak ada pernyataan yang salah. Keempat indikasi tersebut diakui untuk berbagai antidepresan.",
    "sources": [
     {
      "kind": "html",
@@ -3144,7 +3144,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Efek samping khas lain — Sedasi & hipotensi ortostatik kuat pada potensi rendah (chlorpromazine); hiperprolaktinemia — Clozapine → agranulositosis (hingga 2%, reaksi alergi tipe II) & penurunan ambang kejang; olanzapine/clozapine → kenaikan berat badan/metabolik; ziprasidone → pemanjangan QT.",
+   "explanation": "**Kenapa benar:** Demam sangat tinggi, rigiditas otot, perubahan kesadaran, dan mioglobinuria atau kenaikan CK setelah antipsikotik adalah sindrom neuroleptik maligna akibat blokade D2 berlebih. Bromokriptin (agonis dopamin) dan dantrolen dipakai sebagai terapi.\n**Opsi lain:** Diskinesia tardif adalah gerakan abnormal yang muncul lambat. Distonia akut adalah spasme otot dalam jam sampai hari. Sindrom ekstrapiramidal umumnya tanpa demam dan mioglobinuria. Akatisia adalah gelisah tak bisa diam. Alergi, putus obat, dan parkinsonisme tidak menimbulkan demam disertai kenaikan CK seperti ini.",
    "sources": [
     {
      "kind": "html",
@@ -3195,7 +3195,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Efek samping khas lain — Sedasi & hipotensi ortostatik kuat pada potensi rendah (chlorpromazine); hiperprolaktinemia — Clozapine → agranulositosis (hingga 2%, reaksi alergi tipe II) & penurunan ambang kejang; olanzapine/clozapine → kenaikan berat badan/metabolik; ziprasidone → pemanjangan QT.",
+   "explanation": "**Kenapa benar:** Klozapin menimbulkan agranulositosis (neutropenia berat) sehingga harus dipantau dengan hitung leukosit berkala, walau ia jarang menimbulkan sindrom ekstrapiramidal.\n**Opsi lain:** Pemanjangan QT dan tromboemboli dilaporkan tetapi bukan efek yang paling khas. Gangguan ginjal bukan efek khas. Hiperkoagulopati bukan efek samping yang dikenal.",
    "sources": [
     {
      "kind": "html",
@@ -3246,7 +3246,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "TCA (Trisiklik) — Amitriptyline, imipramine, nortriptyline, clomipramine, doxepin — Menghambat reuptake 5-HT/NE + memblok reseptor muskarinik (M), histamin H1, dan α1-adrenergik — Efek antikolinergik (mulut kering, midriasis/penglihatan kabur, serangan glaukoma, obstipasi/konstipasi, retensi urin — BUKAN miosis!), sedasi (H1), hipotensi ortostatik (α1). Overdosis sangat fatal: koma, konvulsi (kejang), depresi napas, dan takikardi/aritmia konduksi jantung (bukan bradikardi!).",
+   "explanation": "**Kenapa benar:** Imipramin adalah antidepresan trisiklik dengan efek antikolinergik, sehingga pupil melebar (midriasis), bukan miosis.\n**Opsi lain:** Obstipasi, penglihatan kabur, retensi urin, dan serangan glaukoma sudut sempit semuanya efek antikolinergik imipramin, sehingga bukan pengecualian.",
    "sources": [
     {
      "kind": "html",
@@ -3297,7 +3297,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Triazolam: benzodiazepin kerja sangat singkat (t½ 2-3 jam, onset sangat cepat). Ideal untuk pasien yang sukar jatuh tidur tetapi tetap lelap bila sudah tidur, tanpa efek residu (hangover) keesokan harinya — namun justru paling rawan menimbulkan rebound insomnia dan kecemasan siang hari bila dihentikan mendadak!",
+   "explanation": "**Kenapa benar:** Triazolam berwaktu paruh sangat pendek sehingga kadarnya turun cepat dan setelah dihentikan muncul rebound insomnia dan ansietas.\n**Opsi lain:** Flurazepam dan kuazepam berwaktu paruh panjang. Diazepam berwaktu paruh panjang. Estazolam waktu paruhnya menengah. Ketiganya turun perlahan sehingga rebound jarang.",
    "sources": [
     {
      "kind": "html",
@@ -3348,7 +3348,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Triazolam: benzodiazepin kerja sangat singkat (t½ 2-3 jam, onset sangat cepat). Ideal untuk pasien yang sukar jatuh tidur tetapi tetap lelap bila sudah tidur, tanpa efek residu (hangover) keesokan harinya — namun justru paling rawan menimbulkan rebound insomnia dan kecemasan siang hari bila dihentikan mendadak!",
+   "explanation": "**Kenapa benar:** Triazolam mula kerjanya cepat dan efek residunya sedikit karena waktu paruhnya pendek, sehingga paling mendekati kriteria hipnotik ideal pada soal.\n**Opsi lain:** Diazepam, flurazepam, dan kuazepam bertahan lama sehingga menimbulkan kantuk esok hari. Alprazolam adalah ansiolitik dengan kegunaan hipnotik terbatas.\n**Catatan:** Waktu paruh pendek membuat triazolam kurang mempertahankan tidur sepanjang malam, dan benzodiazepin umumnya dihindari pada usia lanjut.",
    "sources": [
     {
      "kind": "html",
@@ -3399,7 +3399,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diazepam (Valium): absorpsi oral > 90% (puncak 1-1,5 jam), ikatan protein 98%, dimetabolisme CYP3A4 & 2C19 menjadi metabolit aktif berumur panjang (N-desmetildiazepam, t½ > 40 jam → temazepam → oxazepam). Jangan diberikan pada bayi < 6 bulan. Pada geriatri/lansia, klirens hati menurun sehingga dosis harus diturunkan menjadi 2-2,5 mg 1×/hari atau 2×/hari (untuk hipnotik cukup 2 mg 1×/hari sebelum tidur).",
+   "explanation": "**Kenapa benar:** Sebagai hipnotik pakai dosis kecil sekali sebelum tidur, yaitu diazepam 2 mg 1x/hari. Pemberian yang lebih sering adalah dosis ansiolitik dan menumpuk.\n**Opsi lain:** Diazepam bersama fenotiazin atau antidepresan trisiklik menambah depresi SSP dan hipotensi. Dosis 2 sampai 2,5 mg tiga kali sehari menumpuk dan menimbulkan sedasi siang hari.",
    "sources": [
     {
      "kind": "html",
@@ -3450,7 +3450,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Depresi melibatkan gejala afektif (sedih, hilang minat), kognitif (sulit konsentrasi, rasa bersalah, pikiran bunuh diri), dan fisik (insomnia, nafsu makan/BB turun, lelah) selama minimal 2 minggu. Indikasi non-depresi: gangguan kecemasan (SSRI/SNRI), nyeri neuropati/kronis (duloxetine, amitriptyline), PMDD (Premenstrual Dysphoric Disorder — SSRI), dan berhenti merokok (bupropion).",
+   "explanation": "**Kenapa benar:** Antidepresan mempunyai indikasi lain: ansietas (SSRI), nyeri neuropati (trisiklik dan duloksetin), gangguan disforik pramenstruasi (SSRI), dan berhenti merokok (bupropion).\n**Opsi lain:** Tidak ada pernyataan yang salah. Keempat indikasi tersebut diakui untuk berbagai antidepresan.",
    "sources": [
     {
      "kind": "html",
@@ -3501,7 +3501,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Antiemetik penyebab Sindrom Ekstrapiramidal (EPS): Metoklopramid (dan proklorperazin) adalah antagonis reseptor dopamin D2 yang menembus SSP → dapat memicu EPS (distonia akut, akatisia, parkinsonisme, slide 93). Sebaliknya, ondansetron (antagonis 5-HT3), difenhidramin, dan dimenhidrinat (antihistamin H1) tidak menyebabkan EPS.",
+   "explanation": "**Kenapa benar:** Metoklopramid memblok reseptor D2 di striatum sehingga dapat menimbulkan sindrom ekstrapiramidal.\n**Opsi lain:** Difenhidramin dan dimenhidrinat adalah antagonis H1 (efek sedatif dan antikolinergik). Ondansetron memblok 5-HT3 dan tidak mengenai jalur dopamin.",
    "sources": [
     {
      "kind": "html",
@@ -3552,7 +3552,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Farmakokinetik: sangat lipofilik, ikatan protein 92-99%, Vd besar; first-pass metabolism besar (chlorpromazine, thioridazine); injeksi kerja panjang memblok D2 3-6 bulan; rata-rata relaps 6 bulan bila obat dihentikan (kecuali clozapine lebih cepat).",
+   "explanation": "**Kenapa benar:** Klorpromazin adalah antipsikotik tipikal yang kerjanya terutama memblok D2 secara kuat, sehingga efektif untuk gejala positif tetapi menimbulkan efek ekstrapiramidal.\n**Opsi lain:** Kuetiapin, risperidon, klozapin, dan olanzapin adalah atipikal dengan blokade 5-HT2A yang kuat dibanding D2.",
    "sources": [
     {
      "kind": "html",
@@ -3603,7 +3603,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "MAOI — Phenelzine, tranylcypromine (ireversibel); moclobemide (reversibel MAO-A) — Menghambat enzim monoamine oxidase (MAO) → mencegah pemecahan monoamina — Hipotensi ortostatik, krisis hipertensi bila makan makanan kaya tiramin (keju tua, wine merah — \"cheese effect\"), sindrom serotonin (butuh periode washout saat ganti obat).",
+   "explanation": "**Kenapa benar:** Fenelzin adalah penghambat MAO yang menghambat pemecahan tiramin di usus dan hati, sehingga tiramin dari makanan (keju, daging fermentasi) memicu lepasnya norepinefrin dan krisis hipertensi.\n**Opsi lain:** Sertralin dan fluoksetin adalah SSRI. Doksepin dan amitriptilin adalah trisiklik. Keduanya tidak menghambat MAO sehingga tidak menimbulkan krisis tiramin.",
    "sources": [
     {
      "kind": "html",
@@ -3654,7 +3654,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diazepam & Fenobarbital — Potensiasi reseptor GABA-A — Diazepam IV = lini pertama status epileptikus; Diazepam rektal = kejang demam akut di rumah; Diazepam / Fenobarbital = cegah kambuh kejang demam — Diazepam sangat lipofilik, cepat masuk otak; Primidon dimetabolisme menjadi fenobarbital (metabolit aktif dengan aktivitas sama!) — Sedasi, depresi napas; teratogenik bila dipakai hamil.",
+   "explanation": "**Kenapa benar:** Pada status epileptikus dibutuhkan obat yang bekerja cepat dan dapat diberikan IV: diazepam (atau lorazepam) meningkatkan inhibisi GABA-A dalam hitungan menit.\n**Opsi lain:** Karbamazepin, tiagabin, dan etosuksimid hanya tersedia oral dan bukan untuk kejang akut. Asam valproat dipakai sebagai lanjutan, bukan lini pertama.",
    "sources": [
     {
      "kind": "html",
@@ -3705,7 +3705,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "SSRI (lini pertama) — Fluoxetine, sertraline, escitalopram, citalopram, paroxetine, fluvoxamine — Menghambat transporter SERT secara selektif (naikkan 5-HT) — Mual, diare, gangguan tidur, disfungsi seksual, sindrom serotonin, hiponatremia (lansia), risiko perdarahan (+ NSAID/antikoagulan). Fluoxetine t½ sangat panjang → gejala putus obat paling ringan.",
+   "explanation": "**Kenapa benar:** Sertralin dan fluoksetin adalah penghambat ambilan serotonin selektif (SSRI).\n**Opsi lain:** Klomipramin dan imipramin adalah antidepresan trisiklik yang menghambat ambilan serotonin dan norepinefrin dengan efek antikolinergik.",
    "sources": [
     {
      "kind": "html",
@@ -3756,7 +3756,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "TCA (Trisiklik) — Amitriptyline, imipramine, nortriptyline, clomipramine, doxepin — Menghambat reuptake 5-HT/NE + memblok reseptor muskarinik (M), histamin H1, dan α1-adrenergik — Efek antikolinergik (mulut kering, midriasis/penglihatan kabur, serangan glaukoma, obstipasi/konstipasi, retensi urin — BUKAN miosis!), sedasi (H1), hipotensi ortostatik (α1). Overdosis sangat fatal: koma, konvulsi (kejang), depresi napas, dan takikardi/aritmia konduksi jantung (bukan bradikardi!).",
+   "explanation": "**Kenapa benar:** Overdosis trisiklik menimbulkan koma, kejang, dan depresi napas akibat efek SSP, ditambah aritmia kardiotoksik.\n**Opsi lain:** Bradikardia bukan manifestasi khas; efek antikolinergik justru menimbulkan takikardia sinus.",
    "sources": [
     {
      "kind": "html",
@@ -3807,7 +3807,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Fenitoin (Phenytoin) — Blok kanal Na⁺ bergantung-tegangan (perpanjang inaktivasi) — DOC tonik-klonik umum & kejang parsial/fokal (bukan absence) — Absorpsi duodenum; ikatan protein sangat tinggi (~90%); eliminasi bergantung dosis (orde nol/jenuh) — Hiperplasia gingiva, osteomalasia & defisiensi vitamin D (induksi enzim CYP), hirsutisme, ataksia, teratogenik (fetal hydantoin syndrome).",
+   "explanation": "**Kenapa benar:** Fenitoin menginduksi enzim hati yang mempercepat metabolisme vitamin D sehingga terjadi defisiensi vitamin D dan osteomalasia. Fenitoin juga menyebabkan hiperplasia gingiva dan teratogenesis (sindrom hidantoin fetal).\n**Opsi lain:** Tidak ada pernyataan yang salah: keempatnya adalah efek samping yang dikenal.",
    "sources": [
     {
      "kind": "html",
@@ -3858,7 +3858,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "NMS disertai demam tinggi (hingga 40 °C), perubahan kesadaran, instabilitas otonom, dan kerusakan otot (CK meningkat/mioglobinuria) yang mengancam nyawa, sedangkan EPS biasa hanya berupa gangguan gerak (parkinsonisme, distonia, akatisia) tanpa demam tinggi/rabdomiolisis.",
+   "explanation": "**Kenapa benar:** Demam sangat tinggi, rigiditas otot, perubahan kesadaran, dan mioglobinuria atau kenaikan CK setelah antipsikotik adalah sindrom neuroleptik maligna akibat blokade D2 berlebih. Bromokriptin (agonis dopamin) dan dantrolen dipakai sebagai terapi.\n**Opsi lain:** Diskinesia tardif adalah gerakan abnormal yang muncul lambat. Distonia akut adalah spasme otot dalam jam sampai hari. Sindrom ekstrapiramidal umumnya tanpa demam dan mioglobinuria. Akatisia adalah gelisah tak bisa diam. Alergi, putus obat, dan parkinsonisme tidak menimbulkan demam disertai kenaikan CK seperti ini.",
    "sources": [
     {
      "kind": "html",
@@ -3909,7 +3909,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Contoh & dosis — Fenotiazin (chlorpromazine 300-1000 mg/hari, perfenazin, trifluoperazin, fluphenazine, thioridazine), Tioksanten, Butirofenon — Risperidone (2-8 mg), olanzapine (10-30 mg), clozapine (150-600 mg), quetiapine (300-800 mg), aripiprazole (10-30 mg), paliperidone, ziprasidone, zotepin.",
+   "explanation": "**Kenapa benar:** Risperidon adalah antipsikotik atipikal yang memblok D2 dan 5-HT2A, sehingga efektif untuk gejala positif (halusinasi) dan negatif (menarik diri).\n**Opsi lain:** Haloperidol, klorpromazin, tioridazin, dan flufenazin adalah tipikal yang terutama menurunkan gejala positif dan dapat memperburuk gejala negatif.",
    "sources": [
     {
      "kind": "html",
@@ -3960,7 +3960,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Etosuksimid (Ethosuximide) — Menurunkan arus Ca²⁺ ambang rendah (tipe-T) di talamus — Obat pilihan utama (DOC) absence seizure (bangkitan lena) — Absorpsi oral lengkap (puncak 3-7 jam); TIDAK terikat protein plasma — Gangguan GI, mengantuk, sakit kepala.",
+   "explanation": "**Kenapa benar:** Fenitoin berkinetika nonlinear (jenuh) sehingga dosisnya sulit diprediksi, dan obat pengganti yang lebih baik secara farmakokinetik adalah yang kadarnya proporsional dosis, mula kerja cepat, dan interaksi sedikit.\n**Opsi lain:** Karena tabel perbandingan Obat A sampai E tidak tersedia, tidak ada alasan yang dapat dipakai untuk membandingkan masing-masing pilihan.\n**Catatan:** Kunci belum ditetapkan di sumber dan tabel opsi tidak terlampir, sehingga soal tidak dapat dinilai.",
    "sources": [
     {
      "kind": "html",
@@ -4011,7 +4011,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Opioid berasal dari getah Papaver somniferum (opium) dan mencakup agonis penuh, agonis parsial, serta antagonis. Mekanisme opioid: tutup Ca²⁺ presinaps (kurangi glutamat) + buka K⁺ postsinaps (hiperpolarisasi) + aktifkan jalur inhibisi desenden PAG.",
+   "explanation": "**Kenapa benar:** Opsioid bekerja pada reseptor mu: menghambat pelepasan neurotransmiter nyeri (glutamat, substansi P) di presinaps, membuka kanal K+ sehingga hiperpolarisasi postsinaps, dan mengaktifkan jalur inhibisi serotonergik turun lewat periaquaductal grey.\n**Opsi lain:** Opioid menurunkan influks kalsium presinaps, bukan menaikkannya, sehingga pernyataan (4) salah.",
    "sources": [
     {
      "kind": "html",
@@ -4062,7 +4062,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Farmakokinetik: sangat lipofilik, ikatan protein 92-99%, Vd besar; first-pass metabolism besar (chlorpromazine, thioridazine); injeksi kerja panjang memblok D2 3-6 bulan; rata-rata relaps 6 bulan bila obat dihentikan (kecuali clozapine lebih cepat).",
+   "explanation": "**Kenapa benar:** Haloperidol adalah antipsikotik tipikal dengan afinitas D2 yang sangat besar, lebih besar daripada risperidon, sehingga sering menimbulkan sindrom ekstrapiramidal.\n**Opsi lain:** Ia bukan atipikal. Ia memblok D2 di semua jalur dopamin (mesolimbik, nigrostriatal, tuberoinfundibular), tidak hanya di mesokorteks.",
    "sources": [
     {
      "kind": "html",
