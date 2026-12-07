@@ -5945,7 +5945,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Diazepam & Fenobarbital — Potensiasi reseptor GABA-A — Diazepam IV = lini pertama status epileptikus; Diazepam rektal = kejang demam akut di rumah; Diazepam / Fenobarbital = cegah kambuh kejang demam — Diazepam sangat lipofilik, cepat masuk otak; Primidon dimetabolisme menjadi fenobarbital (metabolit aktif dengan aktivitas sama!) — Sedasi, depresi napas; teratogenik bila dipakai hamil.",
+   "explanation": "**Kenapa benar:** Kejang demam sederhana yang sedang berlangsung dihentikan dengan benzodiazepin. Diazepam rektal diserap cepat lewat mukosa rektum, sehingga bisa diberikan orang tua di rumah.\n**Opsi lain:** Fentanil adalah opioid. Magnesium sulfat dipakai pada eklampsia. Amitriptilin dan klorpromazin menurunkan ambang kejang sehingga tidak dipakai. Rute subkutan, oral, sublingual, dan transdermal terlalu lambat atau tidak andal untuk kejang aktif.",
    "sources": [
     {
      "kind": "html",
@@ -5996,7 +5996,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Gejala khas (sindrom simpatomimetik): agitasi, bicara melantur, kejang tonik-klonik, hipertensi (mis. 185/105 mmHg), takikardi (152×/mnt), hipertermia (38 °C), berkeringat, dan pupil midriasis. (Bandingkan dengan barbiturat/benzodiazepin yang justru antikejang dan sedatif!).",
+   "explanation": "**Kenapa benar:** Takikardia, hipertensi berat, midriasis, berkeringat, demam, agitasi, dan kejang setelah menghirup serbuk adalah toksidrom simpatomimetik, khas metamfetamin.\n**Opsi lain:** Diazepam, alprazolam, morfin, dan heroin adalah depresan SSP yang memberi hipotensi, bradikardia, miosis, dan napas lambat, bukan sebaliknya.",
    "sources": [
     {
      "kind": "html",
@@ -6047,7 +6047,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Diazepam (Valium): absorpsi oral > 90% (puncak 1-1,5 jam), ikatan protein 98%, dimetabolisme CYP3A4 & 2C19 menjadi metabolit aktif berumur panjang (N-desmetildiazepam, t½ > 40 jam → temazepam → oxazepam). Jangan diberikan pada bayi < 6 bulan. Pada geriatri/lansia, klirens hati menurun sehingga dosis harus diturunkan menjadi 2-2,5 mg 1×/hari atau 2×/hari (untuk hipnotik cukup 2 mg 1×/hari sebelum tidur).",
+   "explanation": "**Kenapa benar:** Obat tidur yang bila perlu ditulis p.r.n. (pro re nata) dan diminum sebelum tidur a.n. (ante noctem): p.r.n. tabl. I a.n.\n**Opsi lain:** S.n.s. dan s.o.s. juga bermakna bila perlu tetapi dipasangkan dengan a.c. atau p.c. (sebelum atau sesudah makan), yang tidak sesuai dengan waktu tidur.",
    "sources": [
     {
      "kind": "html",
@@ -6098,7 +6098,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diazepam & Fenobarbital — Potensiasi reseptor GABA-A — Diazepam IV = lini pertama status epileptikus; Diazepam rektal = kejang demam akut di rumah; Diazepam / Fenobarbital = cegah kambuh kejang demam — Diazepam sangat lipofilik, cepat masuk otak; Primidon dimetabolisme menjadi fenobarbital (metabolit aktif dengan aktivitas sama!) — Sedasi, depresi napas; teratogenik bila dipakai hamil.",
+   "explanation": "**Kenapa benar:** Pada status epileptikus dibutuhkan obat IV yang bekerja dalam menit, dan diazepam (benzodiazepin) menguatkan GABA-A dengan cepat.\n**Opsi lain:** Karbamazepin, tiagabin, dan etosuksimid hanya oral dan lambat. Asam valproat dipakai sebagai lanjutan setelah benzodiazepin, bukan lini pertama.",
    "sources": [
     {
      "kind": "html",
@@ -6149,7 +6149,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Efek samping khas lain — Sedasi & hipotensi ortostatik kuat pada potensi rendah (chlorpromazine); hiperprolaktinemia — Clozapine → agranulositosis (hingga 2%, reaksi alergi tipe II) & penurunan ambang kejang; olanzapine/clozapine → kenaikan berat badan/metabolik; ziprasidone → pemanjangan QT.",
+   "explanation": "**Kenapa benar:** Agranulositosis akibat obat adalah reaksi hipersensitivitas tipe II: antibodi terhadap kompleks obat-sel menghancurkan neutrofil (sitotoksik).\n**Opsi lain:** Reaksi tipe I (segera) adalah anafilaksis. Reaksi tipe III adalah kompleks imun. Reaksi tipe IV adalah hipersensitivitas lambat melalui sel T dan mencakup sindrom Stevens-Johnson, sehingga bukan jawabannya.",
    "sources": [
     {
      "kind": "html",
@@ -6200,7 +6200,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "MAOI — Phenelzine, tranylcypromine (ireversibel); moclobemide (reversibel MAO-A) — Menghambat enzim monoamine oxidase (MAO) → mencegah pemecahan monoamina — Hipotensi ortostatik, krisis hipertensi bila makan makanan kaya tiramin (keju tua, wine merah — \"cheese effect\"), sindrom serotonin (butuh periode washout saat ganti obat).",
+   "explanation": "**Kenapa benar:** Fenelzin adalah penghambat MAO yang menghambat pemecahan tiramin sehingga makanan tinggi tiramin memicu pelepasan norepinefrin masif dan krisis hipertensi.\n**Opsi lain:** Amitriptilin dan doksepin (trisiklik) serta fluoksetin dan sertralin (SSRI) tidak menghambat MAO.",
    "sources": [
     {
      "kind": "html",
@@ -6251,7 +6251,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Antikolinergik — Trihexyphenidyl, benztropine — Menekan aktivitas kolinergik berlebih di striatum; membantu tremor pada pasien muda & drug-induced parkinsonism — Mulut kering, pandangan kabur, konstipasi, retensi urin, kebingungan, takikardi (hindari pada lansia, glaukoma, BPH). Overdosis/keracunan antikolinergik sentral diterapi dengan fisostigmin (inhibitor AChE yang menembus BBB).",
+   "explanation": "**Kenapa benar:** Triheksifenidil adalah antikolinergik sehingga toksisitasnya menimbulkan sindrom antikolinergik (kebingungan, takikardia). Fisostigmin menghambat kolinesterase dan menembus sawar darah otak sehingga menaikkan asetilkolin dan membalikkan gejala SSP maupun perifer.\n**Opsi lain:** Atropin dan hiosiamin adalah antikolinergik yang memperburuk. Betanekol dan karbakol adalah agonis kolinergik langsung yang tidak menembus sawar darah otak dan bukan antidot gejala SSP.",
    "sources": [
     {
      "kind": "html",
@@ -6302,7 +6302,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Diazepam & Fenobarbital — Potensiasi reseptor GABA-A — Diazepam IV = lini pertama status epileptikus; Diazepam rektal = kejang demam akut di rumah; Diazepam / Fenobarbital = cegah kambuh kejang demam — Diazepam sangat lipofilik, cepat masuk otak; Primidon dimetabolisme menjadi fenobarbital (metabolit aktif dengan aktivitas sama!) — Sedasi, depresi napas; teratogenik bila dipakai hamil.",
+   "explanation": "**Kenapa benar:** Pencegahan kejang demam berulang memakai diazepam intermiten saat demam atau fenobarbital rumatan, keduanya meningkatkan inhibisi GABA.\n**Opsi lain:** Midazolam dipakai untuk menghentikan kejang aktif. Magnesium sulfat dipakai pada eklampsia. Keduanya bukan profilaksis rumatan.\n**Catatan:** Stem menyebut 'bayi 6 tahun' (salah ketik).",
    "sources": [
     {
      "kind": "html",
@@ -6353,7 +6353,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Efek samping & overdosis: toleransi & ketergantungan (kecuali miosis dan konstipasi jarang mengalami toleransi), konstipasi, mulut kering, hipotensi ortostatik, mual/muntah, euforia, dan trias overdosis opioid (heroin/morfin): koma (penurunan kesadaran), depresi napas (RR ≤ 12×/menit), dan pupil miosis (pinpoint).",
+   "explanation": "**Kenapa benar:** Morfin pada dosis standar mengurangi sekresi sehingga mulut kering, selain miosis, konstipasi, hipotensi, dan depresi napas.\n**Opsi lain:** Diare salah karena morfin menimbulkan konstipasi. Gangguan melihat jauh bukan efek khas. Hipertensi salah karena terjadi hipotensi. Disforia lebih terkait agonis kappa, sedangkan morfin umumnya menimbulkan euforia.",
    "sources": [
     {
      "kind": "html",
@@ -6404,7 +6404,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Contoh & dosis — Fenotiazin (chlorpromazine 300-1000 mg/hari, perfenazin, trifluoperazin, fluphenazine, thioridazine), Tioksanten, Butirofenon — Risperidone (2-8 mg), olanzapine (10-30 mg), clozapine (150-600 mg), quetiapine (300-800 mg), aripiprazole (10-30 mg), paliperidone, ziprasidone, zotepin.",
+   "explanation": "**Kenapa benar:** Risperidon adalah antipsikotik atipikal (blokade D2 dan 5-HT2A) yang memperbaiki gejala positif dan negatif skizofrenia.\n**Opsi lain:** Haloperidol, tioridazin, klorpromazin, dan flufenazin adalah tipikal yang terutama menurunkan gejala positif dan lebih sering menimbulkan efek ekstrapiramidal.",
    "sources": [
     {
      "kind": "html",
@@ -6455,7 +6455,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penghambat neuromuskular (NMB) bekerja langsung di taut saraf-otot (neuromuscular junction) untuk melumpuhkan otot sementara saat pembedahan, intubasi endotrakeal (ETT), dan kontrol ventilasi. NMB = untuk pembedahan, intubasi ETT, kontrol ventilasi (bukan antikejang).",
+   "explanation": "**Kenapa benar:** Penghambat neuromuskular menimbulkan paralisis otot rangka sehingga dipakai untuk relaksasi saat pembedahan, memudahkan intubasi endotrakea, dan mengontrol ventilasi.\n**Opsi lain:** Obat ini tidak memiliki efek antikejang; paralisisnya hanya menyembunyikan gerakan kejang tanpa menghentikan aktivitas listrik otak.",
    "sources": [
     {
      "kind": "html",
@@ -6506,7 +6506,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Farmakokinetik: sangat lipofilik, ikatan protein 92-99%, Vd besar; first-pass metabolism besar (chlorpromazine, thioridazine); injeksi kerja panjang memblok D2 3-6 bulan; rata-rata relaps 6 bulan bila obat dihentikan (kecuali clozapine lebih cepat).",
+   "explanation": "**Kenapa benar:** Jalur nigrostriatal mengatur gerak. Blokade D2 di sini menimbulkan parkinsonisme (tremor, rigiditas, bradikinesia).\n**Opsi lain:** Hiperprolaktinemia berasal dari blokade jalur tuberoinfundibular. Antiemesis dari blokade D2 di CTZ. Sedasi dari blokade H1. Mental dan perilaku berkaitan dengan jalur mesolimbik dan mesokortikal.",
    "sources": [
     {
      "kind": "html",
@@ -6557,7 +6557,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Depresi melibatkan gejala afektif (sedih, hilang minat), kognitif (sulit konsentrasi, rasa bersalah, pikiran bunuh diri), dan fisik (insomnia, nafsu makan/BB turun, lelah) selama minimal 2 minggu. NaSSA — Mirtazapine — Antagonis α2 presinaps + blok 5-HT2/5-HT3 — Sedasi dan peningkatan nafsu makan/berat badan (cocok untuk depresi + insomnia + BB turun).",
+   "explanation": "**Kenapa benar:** Gejala depresi berat selama 3 bulan diobati dengan antidepresan: fluoksetin (SSRI) dan imipramin (trisiklik).\n**Opsi lain:** Karbamazepin dan fenitoin adalah antiepilepsi dan bukan terapi depresi.",
    "sources": [
     {
      "kind": "html",
@@ -6608,7 +6608,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Triazolam: benzodiazepin kerja sangat singkat (t½ 2-3 jam, onset sangat cepat). Ideal untuk pasien yang sukar jatuh tidur tetapi tetap lelap bila sudah tidur, tanpa efek residu (hangover) keesokan harinya — namun justru paling rawan menimbulkan rebound insomnia dan kecemasan siang hari bila dihentikan mendadak!",
+   "explanation": "**Kenapa benar:** Triazolam bermula kerja cepat dan waktu paruhnya pendek, cocok untuk sulit mulai tidur tetapi tidur lelap setelah itu.\n**Opsi lain:** Lorazepam, oksazepam, dan temazepam bermula kerja lebih lambat atau berdurasi menengah. Klordiazepoksid berkerja panjang.",
    "sources": [
     {
      "kind": "html",
@@ -6659,7 +6659,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lorazepam merupakan benzodiazepin yang meningkatkan efek inhibisi GABA pada reseptor GABA-A. Pada keracunan stimulan dengan agitasi atau kejang, efek ini melawan manifestasi rangsangan saraf berlebihan tanpa menghambat reseptor toksikan secara langsung. Dalam istilah farmakodinamik, hubungan tersebut dapat disebut antagonisme fisiologis.",
+   "explanation": "**Kenapa benar:** Metamfetamin merangsang SSP dengan membebaskan katekolamin, sedangkan lorazepam menguatkan GABA-A. Kerja berlawanan lewat reseptor berbeda disebut antagonisme fisiologis (fungsional).\n**Opsi lain:** Modulator alosterik pada reseptor yang sama atau antagonis kompetitif berarti satu reseptor, padahal toksikan bekerja lewat monoamin. Lorazepam tidak menghambat atau menginduksi metabolisme toksikan.",
    "sources": [
     {
      "kind": "html",
@@ -6710,7 +6710,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Opioid berasal dari getah Papaver somniferum (opium) dan mencakup agonis penuh, agonis parsial, serta antagonis. Reseptor µ = analgesia, depresi napas, miosis, konstipasi; reseptor κ (kappa) = psikotomimetik. Dalam soal ini, pilihan yang sesuai adalah Reseptor κ (kappa).",
+   "explanation": "**Kenapa benar:** Reseptor kappa memediasi disforia, halusinasi, dan efek psikotomimetik opioid.\n**Opsi lain:** Reseptor mu memediasi analgesia, euforia, dan depresi napas. Reseptor delta berperan pada analgesia perifer. Gamma dan alfa bukan reseptor opioid.",
    "sources": [
     {
      "kind": "html",
@@ -6761,7 +6761,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Diazepam & Fenobarbital — Potensiasi reseptor GABA-A — Diazepam IV = lini pertama status epileptikus; Diazepam rektal = kejang demam akut di rumah; Diazepam / Fenobarbital = cegah kambuh kejang demam — Diazepam sangat lipofilik, cepat masuk otak; Primidon dimetabolisme menjadi fenobarbital (metabolit aktif dengan aktivitas sama!) — Sedasi, depresi napas; teratogenik bila dipakai hamil.",
+   "explanation": "**Kenapa benar:** Kejang demam sederhana yang sedang berlangsung dihentikan dengan benzodiazepin. Diazepam rektal diserap cepat lewat mukosa rektum, sehingga bisa diberikan orang tua di rumah.\n**Opsi lain:** Fentanil adalah opioid. Magnesium sulfat dipakai pada eklampsia. Amitriptilin dan klorpromazin menurunkan ambang kejang sehingga tidak dipakai. Rute subkutan, oral, sublingual, dan transdermal terlalu lambat atau tidak andal untuk kejang aktif.",
    "sources": [
     {
      "kind": "html",
@@ -6914,7 +6914,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Efek samping & overdosis: toleransi & ketergantungan (kecuali miosis dan konstipasi jarang mengalami toleransi), konstipasi, mulut kering, hipotensi ortostatik, mual/muntah, euforia, dan trias overdosis opioid (heroin/morfin): koma (penurunan kesadaran), depresi napas (RR ≤ 12×/menit), dan pupil miosis (pinpoint).",
+   "explanation": "**Kenapa benar:** Penurunan kesadaran dengan napas lambat dan hipotensi pada pecandu adalah toksidrom opioid: overdosis heroin menekan pusat napas dan tonus vaskular.\n**Opsi lain:** Metamfetamin dan kokain adalah stimulan yang menaikkan napas, tekanan darah, dan denyut jantung. Sindrom putus morfin menimbulkan agitasi dan hiperaktivitas otonom, bukan koma.",
    "sources": [
     {
      "kind": "html",
@@ -6965,7 +6965,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Metanol diubah oleh alcohol dehydrogenase menjadi metabolit yang akhirnya menghasilkan asam format, penyebab asidosis dan toksisitas saraf optik. Fomepizol atau etanol menghambat jalur pembentukan metabolit tersebut, sedangkan hemodialisis dapat mengeluarkan zat toksik dan mengoreksi gangguan berat. Lorazepam dapat mengatasi kejang bila ada, tetapi bukan antidotum utama metanol.",
+   "explanation": "**Kenapa benar:** Asidosis metabolik dengan keracunan alkohol toksik (metanol atau etilen glikol) ditangani dengan penghambat alkohol dehidrogenase seperti fomepizol atau etanol, yang mencegah pembentukan metabolit toksik.\n**Opsi lain:** Penghambatan atau induksi asetaminofen dehidrogenase tidak relevan. Induksi alkohol dehidrogenase justru mempercepat pembentukan metabolit toksik.\n**Catatan:** Stem tidak lengkap dan opsi E berisi catatan penulis; kunci hanya cocok untuk intoksikasi alkohol toksik.",
    "sources": [
     {
      "kind": "html",
@@ -7016,7 +7016,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Anestetik lokal memblokir hantaran impuls saraf secara reversibel di daerah sekitar suntikan (tanpa menghilangkan kesadaran), sedangkan anestetik inhalasi dihirup lewat paru lalu masuk darah menuju otak untuk menghasilkan anestesi umum. Mekanisme kerja utama: memblokir voltage-gated sodium (Na⁺) channel dari sisi intrasel membran akson → mencegah depolarisasi dan perambatan potensial aksi saraf nyeri.",
+   "explanation": "**Kenapa benar:** Anestetik lokal memblok kanal natrium berpintu voltase dari sisi dalam sel sehingga potensial aksi tidak terbentuk dan impuls nyeri terhenti.\n**Opsi lain:** Kanal kalium dan kalsium bukan target utamanya. Penghambatan pelepasan atau influks kalsium bukan mekanisme anestesi lokal.",
    "sources": [
     {
      "kind": "html",
@@ -7067,7 +7067,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Bupivakain (Bupivacaine): anestetik lokal golongan amida dengan masa kerja panjang, tetapi memiliki risiko kardiotoksisitas tertinggi (aritmia ventrikel/henti jantung bila tak sengaja masuk pembuluh darah). Metabolit penyebab methemoglobinemia bukan ciri bupivakain, melainkan ciri prilokain (dan benzokain).",
+   "explanation": "**Kenapa benar:** Bupivakain adalah anestetik lokal golongan amida dengan masa kerja panjang, dan toksisitas sistemiknya mencakup kardiotoksisitas (aritmia, henti jantung).\n**Opsi lain:** Methemoglobinemia adalah efek metabolit anestetik lokal tertentu seperti prilokain atau benzokain, bukan bupivakain.",
    "sources": [
     {
      "kind": "html",
@@ -7118,7 +7118,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Loperamid: derivat fenilpiperidin agonis reseptor µ perifer di usus; tidak menembus BBB → potensi adiksi sangat rendah, dijual bebas tanpa resep untuk diare; namun dosis berlebih/penggunaan tak tepat dapat menyebabkan ileus paralitik.",
+   "explanation": "**Kenapa benar:** Loperamid adalah agonis opioid mu di usus yang menurunkan motilitas, dan pada dosis berlebih atau infeksi invasif dapat menimbulkan ileus paralitik atau megakolon toksik.\n**Opsi lain:** Loperamid dijual bebas pada dosis rendah. Ia derivat opioid. Ia dipompa keluar sawar darah otak oleh P-gp sehingga tidak menimbulkan efek SSP atau adiksi.",
    "sources": [
     {
      "kind": "html",
@@ -7169,7 +7169,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Distribusi & metabolisme: reservoar utama adalah otot rangka; kadar tertinggi di otak, paru, ginjal, limpa. Morfin dikonjugasi menjadi M3G dan M6G (aktif) lalu diekskresi lewat filtrasi glomerulus (90% di hari pertama). Fentanil dimetabolisme CYP3A4 (tersedia juga sebagai patch transdermal). Kodein didemetilasi oleh CYP2D6 menjadi morfin (polimorfisme genetik memengaruhi efektivitasnya).",
+   "explanation": "**Kenapa benar:** Amfetamin lazimnya diberikan oral, bukan patch transdermal.\n**Opsi lain:** Klonidin, estradiol, fentanil, dan skopolamin adalah obat poten dosis rendah yang lazim dalam bentuk plester transdermal.",
    "sources": [
     {
      "kind": "html",
@@ -7220,7 +7220,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Anestetik lokal memblokir hantaran impuls saraf secara reversibel di daerah sekitar suntikan (tanpa menghilangkan kesadaran), sedangkan anestetik inhalasi dihirup lewat paru lalu masuk darah menuju otak untuk menghasilkan anestesi umum. Kecepatan induksi anestetik inhalasi ditentukan oleh Fa:Fi, kelarutan darah, cardiac output, dan gradien tekanan parsial alveolar-vena.",
+   "explanation": "**Kenapa benar:** Kecepatan induksi anestetik inhalasi ditentukan oleh rasio konsentrasi alveolar terhadap inspirasi (Fa/Fi), kelarutan dalam darah (rendah berarti cepat), curah jantung, dan gradien tekanan parsial alveolar-vena.\n**Opsi lain:** Tidak ada pernyataan yang salah; seluruhnya menentukan seberapa cepat tekanan parsial otak mencapai alveolar.",
    "sources": [
     {
      "kind": "html",
@@ -7271,7 +7271,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Tizanidin (Tizanidine) — Agonis reseptor α2-adrenergik di medula spinalis — Nyeri leher/punggung bawah, nyeri miofasial, profilaksis migrain, neuralgia trigeminal, peningkatan tonus otot akut — Bioavailabilitas 40%, metabolisme hati, t½ 2-2,5 jam. Interaksi: pil KB oral menurunkan klirens tizanidin ~50%; alkohol menambah sedasi; memperlambat efek parasetamol.",
+   "explanation": "**Kenapa benar:** Tizanidin adalah agonis alfa-2 di medula spinalis yang mengurangi pelepasan neurotransmiter eksitatorik sehingga mengurangi spastisitas.\n**Opsi lain:** Suksinilkolin adalah agonis depolarisasi pada reseptor nikotinik, bukan antagonis. Toksin botulinum menghambat eksositosis asetilkolin. Baklofen adalah agonis GABA-B. Diazepam meningkatkan pembukaan kanal klorida, bukan menutupnya.",
    "sources": [
     {
      "kind": "html",
@@ -7322,7 +7322,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Amfetamin merupakan basa lemah, sehingga pengasaman urin dapat meningkatkan ionisasi dan mengurangi reabsorpsinya secara teori. Namun pengasaman urin bukan tata laksana rutin keracunan amfetamin karena dapat memperburuk gangguan asam-basa. Soal ini perlu membedakan konsep ion trapping dalam farmakokinetik dari tindakan terapi yang direkomendasikan untuk pasien.",
+   "explanation": "**Kenapa benar:** Amonium klorida mengasamkan urine sehingga amfetamin (basa lemah) terionisasi dan lebih banyak diekskresi. Ini disebut antagonis dispositional.\n**Opsi lain:** Natrium bikarbonat justru membasakan urine dan menurunkan ekskresi amfetamin. Fentolamin memblok alfa, bukan takikardi. Suksimer mengikat logam, bukan amfetamin.\n**Catatan:** Lorazepam sebagai antagonis fungsional untuk kejang juga masuk akal; pengasaman urine tidak lagi dianjurkan. Kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -7373,7 +7373,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Metanol diubah oleh alcohol dehydrogenase menjadi metabolit yang akhirnya menghasilkan asam format, penyebab asidosis dan toksisitas saraf optik. Fomepizol atau etanol menghambat jalur pembentukan metabolit tersebut, sedangkan hemodialisis dapat mengeluarkan zat toksik dan mengoreksi gangguan berat. Lorazepam dapat mengatasi kejang bila ada, tetapi bukan antidotum utama metanol.",
+   "explanation": "**Kenapa benar:** Metanol dimetabolisme alkohol dehidrogenase menjadi formaldehid dan format yang menimbulkan asidosis dan kerusakan optik. Fomepizol dan etanol menghambat enzim itu, dan hemodialisis membuang metanol serta metabolitnya.\n**Opsi lain:** Lorazepam hanya untuk kejang dan tidak mengatasi keracunan.",
    "sources": [
     {
      "kind": "html",
@@ -7424,7 +7424,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Manusia mendapatkan asam folat dari makanan, sedangkan bakteri harus membuat asam folatnya sendiri dari PABA (asam para-aminobenzoat) untuk membentuk purin dan DNA. Sulfonamid dan trimetoprim memblokir jalur produksi folat ini pada dua enzim yang berbeda dan berurutan (sequential blockade), sehingga efeknya sinergis dan sering berubah menjadi bakterisidal.",
+   "explanation": "**Kenapa benar:** Kotrimoksazol (sulfonamid) adalah penyebab klasik sindrom Stevens-Johnson lewat reaksi hipersensitivitas tipe lambat terhadap metabolit reaktif.\n**Opsi lain:** Karbenisilin bisa menimbulkan alergi tetapi SJS jarang. Siprofloksasin dan doksisiklin lebih khas fotosensitivitas dan efek gastrointestinal. Gentamisin khas nefro dan ototoksik.",
    "sources": [
     {
      "kind": "html",
@@ -7475,7 +7475,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Ekskresi: sebagian besar sefalosporin (termasuk cefotaxime dan cefixime) dibersihkan lewat ginjal → kurangi dosis pada gagal ginjal, tetapi lebih aman pada gagal hati. Sebaliknya, ceftriaxone dan cefoperazone memiliki ekskresi empedu/hepatik yang besar (sehingga tidak perlu koreksi dosis di gagal ginjal, tetapi perlu dihindari/diwaspadai pada gagal hati berat).",
+   "explanation": "**Kenapa benar:** Antibiotik yang dieliminasi lewat ginjal lebih aman pada gagal hati. Sefiksim dan sefotaksim terutama diekskresi ginjal, jadi tidak menumpuk.\n**Opsi lain:** Sefoperazon dan seftriakson sebagian besar dieliminasi lewat empedu atau hati sehingga dosisnya harus dikurangi atau dihindari pada gagal hati.",
    "sources": [
     {
      "kind": "html",
@@ -7526,7 +7526,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fosfomisin — Menghambat tahap sangat awal sintesis dinding sel (masuk lewat transpor gliserofosfat/G6P) — ISK bawah tanpa komplikasi pada wanita: dosis tunggal oral 3 g; aman pada kehamilan — Ekskresi ginjal dalam bentuk aktif (kadar tinggi di urin).",
+   "explanation": "**Kenapa benar:** Vankomisin adalah glikopeptida yang menghambat sintesis dinding sel dan bersifat nefrotoksik serta ototoksik.\n**Opsi lain:** Penghambatan sintesis protein salah karena vankomisin bekerja di dinding sel, jadi pernyataan (4) tidak termasuk.",
    "sources": [
     {
      "kind": "html",
@@ -7577,7 +7577,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penisilin tahan penisilinase (antistafilokokus) — Methicillin (tidak dipakai lagi karena nefrotoksik), Nafcillin, Oxacillin, Cloxacillin, Dicloxacillin — Spektrum sempit; tahan beta-laktamase stafilokokus; tidak aktif pada enterokokus, anaerob, Gram- — Stafilokokus penghasil beta-laktamase (MSSA, S. epidermidis sensitif metisilin). Cloxacillin/dicloxacillin oral (1 jam sebelum/sesudah makan) untuk infeksi stafilokokus lokal ringan-sedang.",
+   "explanation": "**Kenapa benar:** Bakteri penghasil penisilinase merusak penisilin biasa. Dikloksasilin tahan penisilinase karena rantai samping besar, dan tersedia oral.\n**Opsi lain:** Amoksisilin dan ampisilin dirusak penisilinase. Karbenisilin dan tikarsilin adalah penisilin antipseudomonas yang juga dirusak penisilinase stafilokokus.",
    "sources": [
     {
      "kind": "html",
@@ -7628,7 +7628,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Gen 3 — Cefixime, cefpodoxime proxetil, cefdinir, cefditoren pivoxil, ceftibuten — Ceftriaxone, cefotaxime, ceftazidime, cefoperazone, moxalactam — Cakupan Gram-negatif luas; sebagian menembus BBB (ceftriaxone, cefotaxime); hanya ceftazidime & cefoperazone yang aktif melawan P. aeruginosa; tidak untuk ESBL atau Enterobacter — Ceftriaxone & cefotaxime: meningitis bakterial (bukan Listeria). Ceftriaxone IM dosis tunggal: DOC gonore. Cefixime oral 200 mg 2×/hari atau 400 mg 1×/hari.",
+   "explanation": "**Kenapa benar:** Diplokokus gram negatif intraseluler dengan uretritis purulen berarti gonore. Seftriakson IM dosis tunggal adalah pilihan utama karena menghambat dinding sel gonokokus, aktif terhadap strain penghasil penisilinase, dan menjamin kepatuhan.\n**Opsi lain:** Amoksisilin oral 7 hari dan tetrasiklin oral 7 hari tidak dosis tunggal dan sering resisten. Penisilin prokain + probenesid adalah regimen lama yang kalah oleh resistensi. Vankomisin hanya aktif pada gram positif.",
    "sources": [
     {
      "kind": "html",
@@ -7679,7 +7679,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Azitromisin — Oral/IV 1×/hari (t½ 68 jam, pelepasan lambat); CAP: 5 hari; kadar jaringan/fagosit 10-100× serum (tidak tembus CSF) — Sangat aktif pada Chlamydia, juga CAP (terapi empiris alergi penisilin), uretritis gonore (kombinasi), MAC, T. gondii; sedikit lebih lemah pada stafilokokus/streptokokus — Toleransi GI baik; interaksi CYP minimal dibanding eritromisin.",
+   "explanation": "**Kenapa benar:** Pneumonia lobaris dengan riwayat alergi amoksisilin membutuhkan non-beta-laktam. Azitromisin (makrolida) aktif terhadap pneumokokus dan patogen atipik dan tidak bereaksi silang dengan penisilin.\n**Opsi lain:** Penisilin adalah penyebab alerginya. Sefalosporin berisiko reaksi silang. Kloramfenikol toksik terhadap sumsum tulang. Klindamisin tidak mencakup patogen atipik.",
    "sources": [
     {
      "kind": "html",
@@ -7730,7 +7730,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Azitromisin — Oral/IV 1×/hari (t½ 68 jam, pelepasan lambat); CAP: 5 hari; kadar jaringan/fagosit 10-100× serum (tidak tembus CSF) — Sangat aktif pada Chlamydia, juga CAP (terapi empiris alergi penisilin), uretritis gonore (kombinasi), MAC, T. gondii; sedikit lebih lemah pada stafilokokus/streptokokus — Toleransi GI baik; interaksi CYP minimal dibanding eritromisin.",
+   "explanation": "**Kenapa benar:** Demam lima hari dengan nyeri perut dan Widal tinggi adalah demam tifoid. Tiamfenikol (analog kloramfenikol) lazim dipakai pada anak karena aktif terhadap Salmonella typhi dan murah.\n**Opsi lain:** Penisilin tidak efektif. Sefalosporin dipakai pada kasus berat atau resisten. Makrolida bukan pilihan lazim. Tetrasiklin dikontraindikasikan pada anak karena mengikat kalsium tulang dan gigi.\n**Catatan:** Kunci mengikuti bahan lama; pedoman terkini mempertimbangkan resistensi, dan stem mengandung karakter rusak.",
    "sources": [
     {
      "kind": "html",
@@ -7781,7 +7781,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Antimikroba adalah obat untuk memberantas infeksi mikroba (bakteri, virus, jamur, parasit). Antibiotik secara khusus adalah zat kimia yang dihasilkan oleh bakteri atau jamur (mikroorganisme) yang pada dosis tertentu membunuh (bakterisidal) atau menghambat pertumbuhan (bakteriostatik) kuman tanpa toksisitas berbahaya bagi manusia. Superinfeksi akibat antibiotik spektrum luas → kolitis pseudomembran (diare cair berlendir/pus).",
+   "explanation": "**Kenapa benar:** Diare cair dengan pus dan lendir setelah 10 hari antibiotik parenteral menunjukkan overgrowth Clostridioides difficile akibat flora usus tertekan, yaitu kolitis pseudomembran.\n**Opsi lain:** Kolera menimbulkan diare air tanpa pus. Disentri basiler dan amuba berasal dari infeksi tertular yang tidak terkait lama terapi antibiotik. Gastroenteritis akut biasanya singkat.",
    "sources": [
     {
      "kind": "html",
@@ -7832,7 +7832,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antibiotik tunggal lebih dianjurkan untuk kuman spesifik, menekan risiko superinfeksi, resistensi, dan toksisitas. Kombinasi dipakai pada: infeksi berat darurat yang belum jelas etiologinya (meningitis, sepsis), infeksi campuran (bakteri + jamur), menunda resistensi (TB, kusta, amoksisilin + asam klavulanat), mencari efek sinergis (beta-laktam + aminoglikosida; kotrimoksazol), atau menekan toksisitas (trisulfa + sitostatika). Kerugian kombinasi: antagonisme bila bakteriostatik digabung bakterisidal yang bekerja pada fase pertumbuhan.",
+   "explanation": "**Kenapa benar:** Antibiotik spektrum luas membunuh flora normal sehingga mikroorganisme lain seperti C. difficile atau jamur tumbuh berlebihan. Itulah superinfeksi.\n**Opsi lain:** Hipersensitivitas berupa ruam atau anafilaksis, bukan diare pus. Toksisitas adalah kerusakan organ bergantung dosis. Resistensi adalah kegagalan terapi. Adiksi tidak terjadi pada antibiotik.",
    "sources": [
     {
      "kind": "html",
@@ -7883,7 +7883,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Penisilin alami — Penisilin G (IV, Benzathine IM, Procaine IM), Penisilin V (oral) — Spektrum sempit (Gram+, kokus Gram-, anaerob non-beta-laktamase); rusak oleh beta-laktamase — Penisilin G: streptokokus, meningokokus, Treponema pallidum (sifilis), Clostridium, Actinomyces. Benzathine penisilin G IM: sifilis (kadar bertahan 10 hari). Penisilin V: infeksi ringan.",
+   "explanation": "**Kenapa benar:** Penisilin G (benzatin IM) adalah obat pilihan sifilis primer karena Treponema pallidum sangat peka dan belum pernah resisten terhadap penisilin.\n**Opsi lain:** Vankomisin hanya aktif pada kokus gram positif dan tidak dipakai untuk sifilis.\n**Catatan:** Stem rusak dan terpotong sehingga sebagian pilihan hilang; kunci (4) menyangkut penisilin G.",
    "sources": [
     {
      "kind": "html",
@@ -7922,7 +7922,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Gen 4 — (tidak ada) — Cefepime, cefpirome — Lebih tahan beta-laktamase kromosomal (AmpC Enterobacter), tetapi tetap dirusak ESBL; aktif melawan P. aeruginosa, Enterobacteriaceae, S. aureus, S. pneumoniae; menembus CSF — Infeksi nosokomial berat, meningitis, infeksi P. aeruginosa / Enterobacter.",
+   "explanation": "**Kenapa benar:** Pada kehamilan yang membutuhkan dosis tunggal, sefalosporin (misal seftriakson) aman dan efektif, sedangkan tetrasiklin, kloramfenikol, dan kotrimoksazol dihindari karena efek pada janin dan aminoglikosida dapat merusak pendengaran janin.\n**Opsi lain:** Pilihan yang memuat aminoglikosida tidak dipilih karena risiko ototoksik janin.\n**Catatan:** Kunci belum ditetapkan di sumber. Stem dan pilihan hanya berisi catatan penulis, sehingga soal tidak dapat dinilai.",
    "sources": [
     {
      "kind": "html",
