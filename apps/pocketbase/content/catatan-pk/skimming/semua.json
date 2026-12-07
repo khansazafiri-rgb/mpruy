@@ -37158,7 +37158,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Antigen Vi merupakan antigen kapsular yang dimiliki kebanyakan strain S. Typhi dan menjadi sasaran vaksin tifoid berbasis Vi. Antigen H terletak di flagel, sedangkan antigen O merupakan bagian antigen somatik lipopolisakarida. Jenis vaksin perlu diketahui karena tidak semua vaksin tifoid memiliki komposisi yang sama.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Vaksin tifoid konjugat atau polisakarida memakai antigen Vi (kapsul S. Typhi), sehingga antibodi yang muncul setelah vaksinasi diarahkan ke Vi.\n**Opsi lain:** antigen O (lipopolisakarida) dan H (flagel) tidak ada dalam vaksin Vi; lipoarabinomanan milik Mycobacterium tuberculosis, bukan Salmonella.\n**Catatan:** kunci kosong; kunci yang mungkin antigen Vi.",
    "sources": [
     {
      "kind": "pdf",
@@ -37200,7 +37200,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Salmonella memiliki antigen O yang berkaitan dengan lipopolisakarida, antigen H pada flagel, dan pada S. Typhi antigen Vi pada kapsul. Tes serologi yang menyebut H menargetkan respons terhadap flagel, sedangkan O9 berhubungan dengan kelompok antigen somatik tertentu. Penanda serologi tidak menggantikan isolasi kuman untuk membuktikan infeksi aktif.",
+   "explanation": "**Kenapa benar:** Antigen O9 adalah faktor lipopolisakarida yang khas Salmonella grup D, tempat S. Typhi berada, sehingga hanya pernyataan O9 yang benar.\n**Opsi lain:** O2 milik grup A (Paratyphi A), O4 milik grup B, dan O7 milik grup C, sehingga ketiganya bukan antigen spesifik S. Typhi.",
    "sources": [
     {
      "kind": "pdf",
@@ -37242,7 +37242,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Salmonella memiliki antigen O yang berkaitan dengan lipopolisakarida, antigen H pada flagel, dan pada S. Typhi antigen Vi pada kapsul. Tes serologi yang menyebut H menargetkan respons terhadap flagel, sedangkan O9 berhubungan dengan kelompok antigen somatik tertentu. Penanda serologi tidak menggantikan isolasi kuman untuk membuktikan infeksi aktif.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Antigen H (flagel) berbeda antarserotipe: S. Typhi H:d, Paratyphi A H:a, dan Paratyphi B H:b, sehingga antibodi H membedakan keduanya.\n**Opsi lain:** antigen O dan LPS sebagian bersama antar-Salmonella; antigen Vi hanya pada S. Typhi sehingga dapat membedakan tetapi tidak mengidentifikasi Paratyphi; spasmolitik bukan antigen.\n**Catatan:** kunci kosong; kunci yang mungkin antigen H atau Vi, verifikasi dengan sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -37284,7 +37284,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Serologi antibodi komersial untuk diagnosis TB aktif memiliki akurasi yang tidak memadai dan tidak dianjurkan sebagai pemeriksaan diagnostik rutin. IGRA mengukur respons seluler dan bukan serologi antibodi untuk membuktikan TB aktif. Karena itu pilihan berdasarkan lokasi TB atau jawaban “semua benar” tidak memperbaiki masalah premis soal.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Serologi TB dipertimbangkan bila bahan mikrobiologi sulit didapat atau basil sedikit, yaitu TB ekstrapulmoner, TB anak, TB tulang, dan TB paucibacillary atau BTA negatif.\n**Opsi lain:** menyebut satu bentuk saja tidak lengkap karena semua keadaan itu memiliki basil sedikit.\n**Catatan:** kunci kosong; kunci yang mungkin semua benar. Secara umum WHO tidak merekomendasikan serologi untuk diagnosis TB aktif.",
    "sources": [
     {
      "kind": "pdf",
@@ -37331,7 +37331,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kultur darah merupakan pemeriksaan utama untuk membuktikan infeksi tifoid, terutama saat bakteremia; hasil dipengaruhi waktu pengambilan dan antibiotik sebelumnya. Tes serologi seperti Widal memiliki keterbatasan spesifisitas dan tidak boleh dianggap konfirmasi tunggal. Klaim bahwa satu tes selalu “paling sensitif” memerlukan informasi metode dan fase penyakit.",
+   "explanation": "**Kenapa benar:** Kasus anak dengan diare dan dicurigai demam tifoid memerlukan konfirmasi mikrobiologis; kultur darah adalah baku emas diagnosis tifoid.\n**Opsi lain:** kultur feses kurang sensitif pada minggu awal, IgM bersifat serologis dan dapat bereaksi silang, dan urinalisis saja tidak menjawab infeksi Salmonella.",
    "sources": [
     {
      "kind": "pdf",
@@ -37373,7 +37373,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antigen Vi merupakan antigen kapsular yang dimiliki kebanyakan strain S. Typhi dan menjadi sasaran vaksin tifoid berbasis Vi. Antigen H terletak di flagel, sedangkan antigen O merupakan bagian antigen somatik lipopolisakarida. Jenis vaksin perlu diketahui karena tidak semua vaksin tifoid memiliki komposisi yang sama.",
+   "explanation": "**Kenapa benar:** Antigen Vi adalah polisakarida kapsul yang khas S. Typhi dan umumnya tidak ada pada Paratyphi A atau B, sehingga menjadi pembeda.\n**Opsi lain:** antigen H, O, LPS, dan fimbriae dimiliki hampir semua Salmonella meskipun serotipenya berbeda.",
    "sources": [
     {
      "kind": "pdf",
@@ -37415,7 +37415,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Serologi antibodi komersial untuk diagnosis TB aktif memiliki akurasi yang tidak memadai dan tidak dianjurkan sebagai pemeriksaan diagnostik rutin. IGRA mengukur respons seluler dan bukan serologi antibodi untuk membuktikan TB aktif. Karena itu pilihan berdasarkan lokasi TB atau jawaban “semua benar” tidak memperbaiki masalah premis soal.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Serologi TB dipertimbangkan bila basil sedikit atau sulit diambil, yaitu TB ekstrapulmoner, TB anak, TB tulang, dan TB paucibacillary.\n**Opsi lain:** menyebut satu bentuk saja tidak lengkap karena semuanya memiliki jumlah basil rendah.\n**Catatan:** kunci kosong; kunci yang mungkin semua benar. Serologi TB umumnya tidak direkomendasikan untuk diagnosis TB aktif.",
    "sources": [
     {
      "kind": "pdf",
@@ -37462,7 +37462,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Salmonella memiliki antigen O yang berkaitan dengan lipopolisakarida, antigen H pada flagel, dan pada S. Typhi antigen Vi pada kapsul. Tes serologi yang menyebut H menargetkan respons terhadap flagel, sedangkan O9 berhubungan dengan kelompok antigen somatik tertentu. Penanda serologi tidak menggantikan isolasi kuman untuk membuktikan infeksi aktif.",
+   "explanation": "**Kenapa benar:** Antigen H adalah antigen flagel, sehingga serologi H pada Paratyphi menargetkan flagel.\n**Opsi lain:** antigen somatik dan dinding LPS adalah antigen O, kapsul memuat Vi, dan sitogenik bukan istilah baku.",
    "sources": [
     {
      "kind": "pdf",
@@ -37504,7 +37504,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "IMBI mendeteksi hambatan ikatan imunomagnetik dan dapat memberi pembacaan semikuantitatif pada uji tertentu untuk tifoid. Sifat ini berbeda dari hasil kualitatif banyak tes imunokromatografi. Namun sensitivitas dan spesifisitas tidak boleh disimpulkan dari nama metode saja, serta hasil tetap harus dinilai sesuai konteks klinis.",
+   "explanation": "**Kenapa benar:** Tubex (IMBI, inhibition magnetic binding immunoassay) mendeteksi IgM terhadap O9 secara kompetitif dan hasilnya dibaca pada skala warna 0 sampai 10, sehingga bersifat semikuantitatif, berbeda dari imunokromatografi yang kualitatif.\n**Opsi lain:** kemudahan, harga, spesifisitas lebih tinggi, dan tidak terpengaruh aktivasi bukan keunggulan khas yang dibuktikan.",
    "sources": [
     {
      "kind": "pdf",
@@ -37546,7 +37546,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Salmonella memiliki antigen O yang berkaitan dengan lipopolisakarida, antigen H pada flagel, dan pada S. Typhi antigen Vi pada kapsul. Tes serologi yang menyebut H menargetkan respons terhadap flagel, sedangkan O9 berhubungan dengan kelompok antigen somatik tertentu. Penanda serologi tidak menggantikan isolasi kuman untuk membuktikan infeksi aktif.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Baik S. Typhi maupun Paratyphi memiliki lipopolisakarida dinding sel, yang membawa antigen O dan menjadi dasar uji serologi.\n**Opsi lain:** antigen H dan O dimiliki dengan varian berbeda; antigen Vi hanya pada Typhi; antigen PA bukan antigen Salmonella.\n**Catatan:** kunci kosong dan beberapa opsi bertumpang tindih; kunci yang mungkin lipopolisakarida atau antigen O.",
    "sources": [
     {
      "kind": "pdf",
@@ -37588,7 +37588,7 @@
     }
    ],
    "answer": null,
-   "explanation": "IgM sering muncul pada fase awal respons terhadap infeksi, sedangkan IgG dapat menetap setelah pajanan sebelumnya. Di daerah endemis, hal ini memengaruhi interpretasi serologi tifoid. Kedua alasan dapat mendukung pemilihan tes IgM, tetapi hasil positif tetap dapat bereaksi silang dan tidak menggantikan kultur sebagai pembuktian mikrobiologis.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. IgM muncul lebih dini pada infeksi akut dan IgG dapat tetap positif karena paparan lampau di daerah endemis, sehingga IgM lebih bermakna untuk tifoid akut.\n**Opsi lain:** ukuran molekul bukan alasan; IgM dapat bereaksi silang dengan bakteri gram negatif lain; IgM tidak menggantikan kultur darah yang tetap baku emas.\n**Catatan:** kunci kosong; dua alasan sama-sama benar, kunci yang mungkin salah satunya.",
    "sources": [
     {
      "kind": "pdf",
@@ -37630,7 +37630,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Setelah menembus mukosa usus, S. Typhi dapat menyebar dan berkembang dalam sistem retikuloendotelial. Bakteremia sekunder kemudian berkaitan dengan gejala sistemik demam enterik. Proses ini berbeda dari perforasi usus, yang merupakan komplikasi lebih lanjut, atau kolonisasi kandung empedu yang dapat berhubungan dengan karier.",
+   "explanation": "**Kenapa benar:** Setelah menembus sel M, S. Typhi berkembang di sistem retikuloendotelial lalu masuk ke darah lagi (bakteremia kedua) membawa endotoksin, dan inilah yang memicu demam enterik.\n**Opsi lain:** penyebaran ke organ adalah tahap sebelumnya, kolonisasi empedu berhubungan dengan karier, perforasi usus adalah komplikasi, dan penetrasi sel M adalah invasi awal.",
    "sources": [
     {
      "kind": "pdf",
@@ -37672,7 +37672,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Kultur darah merupakan pemeriksaan utama untuk membuktikan infeksi tifoid, terutama saat bakteremia; hasil dipengaruhi waktu pengambilan dan antibiotik sebelumnya. Tes serologi seperti Widal memiliki keterbatasan spesifisitas dan tidak boleh dianggap konfirmasi tunggal. Klaim bahwa satu tes selalu “paling sensitif” memerlukan informasi metode dan fase penyakit.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Biakan darah adalah baku emas diagnosis tifoid karena membuktikan bakteri langsung; sensitivitas terbaik pada minggu pertama.\n**Opsi lain:** kultur tinja kurang sensitif awal, Widal dan O9 bersifat serologi yang dapat bereaksi silang, dan PCR dapat lebih sensitif di penelitian tetapi tidak tersedia luas.\n**Catatan:** kunci kosong; kunci yang mungkin kultur darah.",
    "sources": [
     {
      "kind": "pdf",
@@ -37719,7 +37719,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Kultur darah merupakan pemeriksaan utama untuk membuktikan infeksi tifoid, terutama saat bakteremia; hasil dipengaruhi waktu pengambilan dan antibiotik sebelumnya. Tes serologi seperti Widal memiliki keterbatasan spesifisitas dan tidak boleh dianggap konfirmasi tunggal. Klaim bahwa satu tes selalu “paling sensitif” memerlukan informasi metode dan fase penyakit.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Biakan darah adalah baku emas tifoid karena membuktikan bakteri langsung.\n**Opsi lain:** kultur tinja kurang sensitif awal, Widal dan antibodi O9 serologis dengan reaksi silang, dan PCR belum tersedia luas.\n**Catatan:** kunci kosong; kunci yang mungkin biakan darah.",
    "sources": [
     {
      "kind": "pdf",
@@ -37766,7 +37766,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antigen Vi merupakan antigen kapsular yang dimiliki kebanyakan strain S. Typhi dan menjadi sasaran vaksin tifoid berbasis Vi. Antigen H terletak di flagel, sedangkan antigen O merupakan bagian antigen somatik lipopolisakarida. Jenis vaksin perlu diketahui karena tidak semua vaksin tifoid memiliki komposisi yang sama.",
+   "explanation": "**Kenapa benar:** Antigen Vi (virulensi) adalah polisakarida di kapsul S. Typhi yang melindungi dari fagositosis dan menjadi sasaran vaksin.\n**Opsi lain:** flagel membawa antigen H, dinding LPS atau antigen somatik adalah antigen O, dan sitoplasma bukan lokasi Vi.",
    "sources": [
     {
      "kind": "pdf",
@@ -37808,7 +37808,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Kultur darah merupakan pemeriksaan utama untuk membuktikan infeksi tifoid, terutama saat bakteremia; hasil dipengaruhi waktu pengambilan dan antibiotik sebelumnya. Tes serologi seperti Widal memiliki keterbatasan spesifisitas dan tidak boleh dianggap konfirmasi tunggal. Klaim bahwa satu tes selalu “paling sensitif” memerlukan informasi metode dan fase penyakit.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Biakan darah adalah baku emas diagnosis tifoid karena membuktikan bakteri langsung, bahkan di daerah endemis.\n**Opsi lain:** Widal dan Tubex serologi dengan reaksi silang, ICT Salmonella kurang akurat, dan PCR belum tersedia luas.\n**Catatan:** kunci kosong; kunci yang mungkin biakan darah.",
    "sources": [
     {
      "kind": "pdf",
@@ -37850,7 +37850,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lipoarabinomannan atau LAM merupakan komponen dinding sel mikobakteri yang dapat dideteksi sebagai antigen dalam urin pada indikasi tertentu. Pemeriksaannya berbeda dari deteksi antibodi atau amplifikasi DNA. Kegunaan klinis bergantung populasi dan keadaan imun pasien, sehingga tidak semua pasien TB dapat dinilai dengan akurasi yang sama.",
+   "explanation": "**Kenapa benar:** Lipoarabinomanan (LAM) adalah glikolipid dinding sel M. tuberculosis yang dilepas ke aliran darah dan dikeluarkan lewat urin, sehingga uji ini mendeteksi antigen bakteri, terutama berguna pada pasien dengan imun rendah.\n**Opsi lain:** bukan deteksi antibodi, bukan metabolit sekunder, bukan penanda inflamasi, dan tidak mengamplifikasi DNA seperti PCR.",
    "sources": [
     {
      "kind": "pdf",
@@ -37892,7 +37892,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "TST dan IGRA menilai respons imun terhadap antigen tuberkulosis dan dapat membantu evaluasi infeksi TB, termasuk yang laten. QuantiFERON dan T-SPOT merupakan bentuk IGRA. Hasil positif tidak dengan sendirinya membedakan infeksi laten dari penyakit aktif, sehingga gejala dan pemeriksaan lain tetap perlu dievaluasi.",
+   "explanation": "**Kenapa benar:** IGRA mengukur interferon gamma yang dilepas sel T sensitisasi saat dirangsang antigen M. tuberculosis, sehingga mencerminkan infeksi laten.\n**Opsi lain:** IGRA tidak mendeteksi resistensi obat, tidak menilai kronisitas, tidak mendiagnosis TB ekstrapulmoner, dan tidak menggantikan BTA dahak.",
    "sources": [
     {
      "kind": "pdf",
@@ -37934,7 +37934,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jawaban lengkap: Penjamah makanan (food handler) atau tenaga kesehatan tertentu. Penjamah makanan dapat menjadi sasaran evaluasi karier Salmonella dalam program kesehatan masyarakat yang sesuai. Pemilihan spesimen dan kewajiban skrining mengikuti kebijakan setempat; kultur feses serial dapat digunakan. Penyebutan kelompok sasaran tidak berarti semua tenaga kesehatan atau semua calon pengantin memerlukan swab dubur rutin.",
+   "explanation": "**Kenapa benar:** Karier Salmonella typhi menyimpan basil di kandung empedu dan mengeluarkannya lewat feses, sehingga penjamah makanan dan tenaga kesehatan tertentu perlu diskrining dengan swab dubur atau kultur feses.\n**Opsi lain:** calon pengantin, bayi baru lahir, dan pasien ISPA tidak memiliki indikasi; kultur darah tetap baku emas pada hari pertama.",
    "sources": [
     {
      "kind": "pdf",
@@ -37976,7 +37976,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Operasi tiroid dapat mencederai atau mengganggu suplai darah kelenjar paratiroid yang letaknya berdekatan. Penurunan hormon paratiroid kemudian menimbulkan hipokalsemia dan dapat memicu tetani. Karena itu hubungan antara hipokalsemia setelah strumektomi dan gejala tetani merupakan hubungan sebab-akibat, meskipun komplikasi ini tidak terjadi pada semua pasien.",
+   "explanation": "**Kenapa benar:** Pada strumektomi kelenjar paratiroid dapat terangkat atau rusak, hormon paratiroid turun, kalsium darah turun (hipokalsemia), dan kalsium rendah meningkatkan eksitabilitas saraf sehingga timbul tetani; keduanya sebab-akibat.\n**Opsi lain:** pilihan yang menyebut hubungan tidak kausal, atau salah satu pernyataan keliru, tidak sesuai karena kedua pernyataan benar dan berurutan.",
    "sources": [
     {
      "kind": "pdf",
@@ -38022,7 +38022,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "TSH merupakan pemeriksaan awal yang sensitif untuk banyak gangguan tiroid primer karena perubahan hormon tiroid memicu respons umpan balik hipofisis. Pada hipertiroidisme sentral, hormon tiroid meningkat tetapi TSH tidak tersupresi dan dapat meningkat. Interpretasi memerlukan FT4 atau FT3 serta perhatian terhadap interferensi pemeriksaan.",
+   "explanation": "**Kenapa benar:** TSH paling sensitif karena umpan balik negatif log-linear: perubahan kecil hormon tiroid bebas menimbulkan perubahan besar TSH, sehingga kelainan tiroid terdeteksi lebih dini.\n**Opsi lain:** T3, T4, fT3, dan fT4 baru berubah jelas pada gangguan lebih lanjut.",
    "sources": [
     {
      "kind": "pdf",
@@ -38068,7 +38068,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "TSH merupakan pemeriksaan awal yang sensitif untuk banyak gangguan tiroid primer karena perubahan hormon tiroid memicu respons umpan balik hipofisis. Pada hipertiroidisme sentral, hormon tiroid meningkat tetapi TSH tidak tersupresi dan dapat meningkat. Interpretasi memerlukan FT4 atau FT3 serta perhatian terhadap interferensi pemeriksaan.",
+   "explanation": "**Kenapa benar:** Pada hipertiroidisme sekunder (sentral) sumbernya hipofisis yang memproduksi TSH berlebih, sehingga TSH tinggi disertai fT3 dan fT4 tinggi.\n**Opsi lain:** TSH rendah dengan hormon tinggi adalah hipertiroid primer, TSH tinggi dengan hormon normal tidak menunjukkan hipertiroid, dan kombinasi fT3 turun dengan fT4 naik tidak khas.",
    "sources": [
     {
      "kind": "pdf",
@@ -38110,7 +38110,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Hormon tiroid dikendalikan oleh sumbu hipofisis-tiroid; pola TSH dan hormon bebas membantu menentukan lokasi gangguan. Kombinasi pemeriksaan TSH (paling sensitif) dan fT4 merupakan panel skrining standar untuk menentukan status dan jenis kelainan fungsi tiroid (primer maupun sekunder).",
+   "explanation": "**Kenapa benar:** TSH paling sensitif menunjukkan adanya gangguan, dan fT4 menilai hormon bebas aktual, sehingga keduanya bersama menentukan ada tidaknya kelainan dan jenis primer atau sekunder.\n**Opsi lain:** fT4 atau TSH sendiri tidak membedakan primer dan sekunder, TRAb untuk penyakit Graves, dan tiroglobulin untuk memantau kanker tiroid.",
    "sources": [
     {
      "kind": "pdf",
@@ -38156,7 +38156,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "TSH merupakan pemeriksaan awal yang sensitif untuk banyak gangguan tiroid primer karena perubahan hormon tiroid memicu respons umpan balik hipofisis. Pada hipertiroidisme sentral, hormon tiroid meningkat tetapi TSH tidak tersupresi dan dapat meningkat. Interpretasi memerlukan FT4 atau FT3 serta perhatian terhadap interferensi pemeriksaan.",
+   "explanation": "**Kenapa benar:** Hipertiroid sekunder berasal dari hipofisis yang memproduksi TSH berlebih, sehingga TSH tinggi disertai fT4 dan fT3 tinggi.\n**Opsi lain:** TSH rendah dengan hormon tinggi adalah hipertiroid primer, dan kombinasi normal tidak menunjukkan hipertiroid.",
    "sources": [
     {
      "kind": "pdf",
@@ -38198,7 +38198,7 @@
     }
    ],
    "answer": null,
-   "explanation": "TSH merupakan pemeriksaan awal yang sensitif untuk banyak gangguan tiroid primer karena perubahan hormon tiroid memicu respons umpan balik hipofisis. Pada hipertiroidisme sentral, hormon tiroid meningkat tetapi TSH tidak tersupresi dan dapat meningkat. Interpretasi memerlukan FT4 atau FT3 serta perhatian terhadap interferensi pemeriksaan.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Hipertiroidisme sekunder berasal dari hipofisis yang memproduksi TSH berlebih, sehingga TSH tinggi disertai fT4 dan fT3 tinggi.\n**Opsi lain:** TSH rendah dengan hormon tinggi adalah hipertiroid primer, sedangkan fT3 normal atau turun dengan fT4 naik tidak mencerminkan sekunder.\n**Catatan:** kunci kosong; kunci yang mungkin TSH, fT4, fT3 semuanya meningkat.",
    "sources": [
     {
      "kind": "pdf",
@@ -38240,7 +38240,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Pernyataan benar (titer ASO membantu diagnosis demam rematik dan GN pascastreptokokus), tetapi alasan salah karena streptolisin O dihasilkan oleh Streptococcus pyogenes (Grup A), bukan Staphylococcus.",
+   "explanation": "**Kenapa benar:** ASO memang membantu diagnosis demam rematik dan glomerulonefritis pascastreptokokus karena menandai infeksi streptokokus grup A sebelumnya, tetapi alasannya salah karena streptolisin O dihasilkan Streptococcus pyogenes, bukan Staphylococcus.\n**Opsi lain:** kedua pernyataan tidak benar sekaligus, karena alasan mengganti penghasil toksin dengan bakteri yang salah.",
    "sources": [
     {
      "kind": "pdf",
@@ -38286,7 +38286,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Anti-CCP dan antibodi terhadap protein tersitrulinasi termasuk ACPA membantu penilaian artritis reumatoid; rheumatoid factor juga dapat mendukung tetapi kurang spesifik. Anti-mutated citrullinated vimentin merupakan contoh lain kelompok terkait sitrulinasi. ANA bukan penanda utama untuk diagnosis artritis reumatoid, meskipun dapat ditemukan pada sebagian pasien.",
+   "explanation": "**Kenapa benar:** ANA adalah penanda autoimun lupus dan penyakit jaringan ikat, bukan uji diagnosis utama artritis reumatoid.\n**Opsi lain:** faktor reumatoid, anti-CCP, ACPA, dan anti-MCV mendukung diagnosis artritis reumatoid karena autoantibodi terhadap protein tersitrulinasi.",
    "sources": [
     {
      "kind": "pdf",
@@ -38340,7 +38340,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Korteks adrenal menghasilkan hormon yang mengatur metabolisme, tekanan darah, serta keseimbangan elektrolit. Kortisol merangsang glukoneogenesis (1), bersifat imunosupresif (2), dan bekerja antagonis terhadap vitamin D sehingga memicu osteoporosis (3), tetapi menurunkan jumlah eosinofil (eosinopenia), bukan meningkatkannya.",
+   "explanation": "**Kenapa benar:** Kortisol meningkatkan glukoneogenesis, menekan imunitas, dan bekerja antagonis vitamin D sehingga menurunkan penyerapan kalsium; pernyataan eosinofil keliru karena kortisol menurunkan eosinofil (eosinopenia).\n**Opsi lain:** jawaban yang memasukkan eosinofil meningkat salah; jawaban yang hanya menyebut sebagian pernyataan tidak lengkap.",
    "sources": [
     {
      "kind": "pdf",
@@ -38386,7 +38386,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Korteks adrenal menghasilkan hormon yang mengatur metabolisme, tekanan darah, serta keseimbangan elektrolit. Hiperkortisolisme memicu glukoneogenesis sehingga menyebabkan hiperglikemia (bukan hipoglikemia), gangguan sintesis kolagen, osteoporosis, dan obesitas sentral (catatan: kadar kalium juga cenderung hipokalemia, bukan hiperkalemia).",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Hiperkortisolisme memicu glukoneogenesis dan resistensi insulin sehingga terjadi hiperglikemia, bukan hipoglikemia, sehingga hipoglikemia bukan tanda.\n**Opsi lain:** gangguan kolagen, osteoporosis, dan obesitas sentral adalah ciri sindrom Cushing; hiperkalemia juga bukan ciri karena efek mineralokortikoid cenderung hipokalemia.\n**Catatan:** kunci kosong dan dua opsi sama-sama bukan ciri; kunci yang mungkin hipoglikemia, verifikasi dengan sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -38440,7 +38440,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Korteks adrenal menghasilkan hormon yang mengatur metabolisme, tekanan darah, serta keseimbangan elektrolit. Tes skrining lini pertama untuk menegakkan Cushing syndrome meliputi tes supresi deksametason dosis rendah, kortisol saliva tengah malam (late-night salivary cortisol), dan kortisol bebas urin 24 jam (bukan kortisol darah 24 jam).",
+   "explanation": "**Kenapa benar:** Diagnosis Cushing ditegakkan dengan uji skrining: kortisol saliva tengah malam (kehilangan ritme sirkadian) dan uji supresi deksametason (kortisol tidak tertekan).\n**Opsi lain:** kortisol darah 24 jam tidak berguna karena sampel darah tunggal tidak menggambarkan ritme; satu uji saja kurang meyakinkan.",
    "sources": [
     {
      "kind": "pdf",
@@ -38482,7 +38482,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Korteks adrenal menghasilkan hormon yang mengatur metabolisme, tekanan darah, serta keseimbangan elektrolit. Tes skrining lini pertama untuk menegakkan Cushing syndrome meliputi tes supresi deksametason dosis rendah, kortisol saliva tengah malam (late-night salivary cortisol), dan kortisol bebas urin 24 jam (bukan kortisol darah 24 jam).",
+   "explanation": "**Kenapa benar:** Diagnosis Cushing ditegakkan dengan kortisol saliva tengah malam (hilangnya ritme sirkadian) dan uji supresi deksametason (kortisol tidak tertekan).\n**Opsi lain:** satu uji saja kurang meyakinkan, dan kortisol darah 24 jam tidak ada sebagai uji baku.",
    "sources": [
     {
      "kind": "pdf",
@@ -38524,7 +38524,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Uji hemagglutination inhibition membandingkan serum fase akut dan konvalesen untuk melihat perubahan titer antibodi. Pada fase akut dengue, pemilihan antigen NS1, PCR, atau antibodi bergantung hari penyakit. Kebutuhan serum berpasangan pada uji HI bukan disebabkan semata oleh tersedianya pemeriksaan NS1, IgM, dan IgG.",
+   "explanation": "**Kenapa benar:** Uji hemagglutination inhibition (HI) memerlukan serum akut dan konvalesen untuk melihat kenaikan titer empat kali, sehingga pernyataan benar. Alasan juga benar karena serum akut dipakai untuk NS1, IgM, dan IgG, tetapi alasan itu bukan penyebab kebutuhan serum berpasangan.\n**Opsi lain:** pilihan hubungan sebab-akibat salah karena kebutuhan serum berpasangan berasal dari prinsip serokonversi, bukan ketersediaan NS1 atau IgM.",
    "sources": [
     {
      "kind": "pdf",
@@ -38566,7 +38566,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Parasit malaria dapat ikut dalam komponen eritrosit donor dan menular melalui transfusi. Karena itu penilaian risiko malaria dan pemeriksaan donor relevan pada daerah atau keadaan tertentu. Hubungan biologis penularan ini mendukung pertimbangan skrining, tetapi kebijakan skrining rutin bergantung epidemiologi serta ketentuan layanan darah setempat.",
+   "explanation": "**Kenapa benar:** Semua spesies Plasmodium dapat menular lewat transfusi karena parasit berada di eritrosit donor, sehingga skrining malaria pada donor dianjurkan; alasan itu menjelaskan pernyataan.\n**Opsi lain:** pilihan yang menyebut alasan salah atau tidak sebab-akibat tidak sesuai.",
    "sources": [
     {
      "kind": "pdf",
@@ -38608,7 +38608,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Rapid diagnostic test malaria lazimnya memakai imunokromatografi untuk mendeteksi antigen seperti HRP2 atau pLDH. HRP2 berkaitan dengan P. falciparum, sedangkan sasaran pLDH bergantung reagen yang digunakan. Redaksi yang mencampur metode ELISA dengan RDT serta tidak menjelaskan pLDH spesifik atau pan-Plasmodium membuat opsi perlu diperjelas.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. RDT malaria berprinsip imunokromatografi kualitatif (HRP-2 untuk P. falciparum, pLDH untuk spesies lain), sedangkan ELISA double sandwich adalah teknik laboratorium berbeda sehingga pernyataan itu keliru.\n**Opsi lain:** HRP-2 untuk falciparum, pLDH untuk spesies lain, dan sifat kualitatif adalah pernyataan yang benar.\n**Catatan:** kunci kosong dan redaksi beberapa opsi kacau; kunci yang mungkin pernyataan ELISA.",
    "sources": [
     {
      "kind": "pdf",
@@ -38650,7 +38650,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Sepsis berkaitan dengan disfungsi organ akibat respons terhadap infeksi; kultur dan biomarker menjawab aspek yang berbeda. Kriteria klinis SIRS meliputi suhu >38 °C atau <36 °C, nadi >90x/menit, laju napas >20x/menit (atau PaCO2 <32 mmHg), dan leukosit >12.000/mm³ atau <4.000/mm³ (atau batang >10%).",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Kriteria SIRS meliputi suhu di atas 38 atau di bawah 36 derajat, nadi di atas 90, laju napas di atas 20, dan leukosit di atas 12.000 atau di bawah 4.000; opsi suhu dan leukosit paling sesuai.\n**Opsi lain:** hemoglobin rendah bukan kriteria; nadi di atas 100 dan napas di atas 24 melebihi ambang; jawaban semua benar atau semua salah tidak sesuai.\n**Catatan:** kunci kosong; kunci yang mungkin opsi suhu dan leukosit.",
    "sources": [
     {
      "kind": "pdf",
@@ -38692,7 +38692,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Sepsis berkaitan dengan disfungsi organ akibat respons terhadap infeksi; kultur dan biomarker menjawab aspek yang berbeda. Pada infeksi virus kadar prokalsitonin tetap normal atau hanya meningkat ringan (opsi A, B, C, E semuanya benar tentang prokalsitonin, sedangkan D salah karena saat infeksi bakteri prokalsitonin juga diproduksi jaringan ekstratiroid).",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Prokalsitonin adalah prohormon kalsitonin yang naik pada infeksi bakteri sejak beberapa jam pertama dan tetap rendah pada infeksi virus, sehingga membantu membedakan penyebabnya.\n**Opsi lain:** pernyataan sel C tiroid saja salah karena pada infeksi bakteri jaringan ekstratiroid juga memproduksinya.\n**Catatan:** kunci kosong dan beberapa opsi benar; opsi sel C tiroid saja adalah yang keliru.",
    "sources": [
     {
      "kind": "pdf",
@@ -38734,7 +38734,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jawaban lengkap: Mikroskop lapang gelap (darkfield microscopy). Treponema pallidum yang tipis sulit terlihat pada mikroskop cahaya rutin. Mikroskop lapang gelap dapat memperlihatkan spiroketa dari lesi yang sesuai sebagai pemeriksaan langsung. Ini berbeda dari RPR atau tes treponemal yang mendeteksi respons antibodi, dan hasilnya dipengaruhi mutu spesimen serta pengalaman pemeriksa.",
+   "explanation": "**Kenapa benar:** Treponema pallidum sangat tipis sehingga tidak terlihat dengan mikroskop cahaya biasa; mikroskop lapang gelap memperlihatkan spiroketa bergerak dari lesi primer secara langsung.\n**Opsi lain:** mikroskop cahaya biasa tidak cukup resolusi, fluoresens memerlukan pewarnaan antibodi, mikroskop terbalik untuk kultur sel, dan elektron tidak untuk diagnosis rutin.",
    "sources": [
     {
      "kind": "pdf",
@@ -38776,7 +38776,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Algoritme reverse sifilis diawali tes treponemal otomatis seperti EIA atau CIA, kemudian dilanjutkan tes nontreponemal kuantitatif dan pemeriksaan tambahan bila tidak sesuai. RPR atau VDRL mengukur antibodi reagin terhadap antigen lipid, membantu pemantauan terapi, dan bukan deteksi langsung antibodi spesifik terhadap kuman.",
+   "explanation": "**Kenapa benar:** Algoritme sifilis reverse dimulai dengan tes treponemal otomatis seperti EIA atau CIA yang sensitif, lalu dilanjutkan tes nontreponemal kuantitatif untuk menilai aktivitas penyakit.\n**Opsi lain:** RPR dan VDRL adalah tes nontreponemal yang dipakai pada algoritme tradisional atau sebagai lanjutan; TPPA dan TPHA manual dipakai sebagai konfirmasi, bukan langkah pertama.",
    "sources": [
     {
      "kind": "pdf",
@@ -38827,7 +38827,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Algoritme reverse sifilis diawali tes treponemal otomatis seperti EIA atau CIA, kemudian dilanjutkan tes nontreponemal kuantitatif dan pemeriksaan tambahan bila tidak sesuai. RPR atau VDRL mengukur antibodi reagin terhadap antigen lipid, membantu pemantauan terapi, dan bukan deteksi langsung antibodi spesifik terhadap kuman.",
+   "explanation": "**Kenapa benar:** RPR mendeteksi reagin, yaitu antibodi terhadap lipid yang dilepas sel rusak, sehingga titernya naik pada infeksi aktif dan turun setelah terapi; ini menjadikannya uji skrining dan pemantauan.\n**Opsi lain:** anti-dsDNA untuk lupus, anti-CCP untuk artritis reumatoid, Widal untuk tifoid, dan urea breath test untuk H. pylori.",
    "sources": [
     {
      "kind": "pdf",
@@ -38869,7 +38869,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Algoritme reverse sifilis diawali tes treponemal otomatis seperti EIA atau CIA, kemudian dilanjutkan tes nontreponemal kuantitatif dan pemeriksaan tambahan bila tidak sesuai. RPR atau VDRL mengukur antibodi reagin terhadap antigen lipid, membantu pemantauan terapi, dan bukan deteksi langsung antibodi spesifik terhadap kuman.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Algoritme reverse memakai tes treponemal otomatis (EIA atau CIA) lebih dulu karena otomatisasi memungkinkan skrining massal seperti donor darah dan sensitif untuk deteksi dini, lalu dikonfirmasi tes kedua dari metode berbeda.\n**Opsi lain:** pernyataan otomatisasi dan dua metode paling kuat; deteksi dini dan donor darah bergantung konteks.\n**Catatan:** kunci kosong; kunci yang mungkin keempat pernyataan atau subsetnya, verifikasi dengan sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -38916,7 +38916,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Algoritme reverse sifilis diawali tes treponemal otomatis seperti EIA atau CIA, kemudian dilanjutkan tes nontreponemal kuantitatif dan pemeriksaan tambahan bila tidak sesuai. RPR atau VDRL mengukur antibodi reagin terhadap antigen lipid, membantu pemantauan terapi, dan bukan deteksi langsung antibodi spesifik terhadap kuman.",
+   "explanation": "**Kenapa benar:** Antigen RPR dan VDRL adalah kardiolipin yang dilarutkan dengan lesitin dan kolesterol, sehingga bereaksi dengan reagin pada serum pasien.\n**Opsi lain:** antibodi spesifik dan Treponema pallidum bukan antigen reagen; reagin adalah antibodi pasien yang dideteksi; lesitin dan kolesterol tanpa kardiolipin tidak memiliki antigen utama.",
    "sources": [
     {
      "kind": "pdf",
@@ -38958,7 +38958,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Algoritme reverse sifilis diawali tes treponemal otomatis seperti EIA atau CIA, kemudian dilanjutkan tes nontreponemal kuantitatif dan pemeriksaan tambahan bila tidak sesuai. RPR atau VDRL mengukur antibodi reagin terhadap antigen lipid, membantu pemantauan terapi, dan bukan deteksi langsung antibodi spesifik terhadap kuman.",
+   "explanation": "**Kenapa benar:** RPR adalah uji nontreponemal yang mendeteksi reagin untuk sifilis.\n**Opsi lain:** herpes simplex, toksoplasma, rubella, dan sitomegalovirus (TORCH) didiagnosis dengan serologi atau PCR khas masing-masing.",
    "sources": [
     {
      "kind": "pdf",
@@ -39004,7 +39004,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jawaban lengkap: Mikroskop lapang gelap (darkfield microscopy). Treponema pallidum yang tipis sulit terlihat pada mikroskop cahaya rutin. Mikroskop lapang gelap dapat memperlihatkan spiroketa dari lesi yang sesuai sebagai pemeriksaan langsung. Ini berbeda dari RPR atau tes treponemal yang mendeteksi respons antibodi, dan hasilnya dipengaruhi mutu spesimen serta pengalaman pemeriksa.",
+   "explanation": "**Kenapa benar:** Treponema pallidum sangat tipis sehingga tidak terlihat dengan mikroskop cahaya biasa; mikroskop lapang gelap memperlihatkan spiroketa bergerak langsung dari lesi.\n**Opsi lain:** cahaya biasa tidak cukup resolusi, fluoresens memerlukan pewarnaan antibodi, terbalik untuk kultur sel, dan elektron tidak untuk diagnosis rutin.",
    "sources": [
     {
      "kind": "pdf",
@@ -39046,7 +39046,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jawaban lengkap: Reagin (antibodi non-treponemal terhadap kardiolipin). Algoritme reverse sifilis diawali tes treponemal otomatis seperti EIA atau CIA, kemudian dilanjutkan tes nontreponemal kuantitatif dan pemeriksaan tambahan bila tidak sesuai. RPR atau VDRL mengukur antibodi reagin terhadap antigen lipid, membantu pemantauan terapi, dan bukan deteksi langsung antibodi spesifik terhadap kuman.",
+   "explanation": "**Kenapa benar:** RPR dan VDRL mendeteksi reagin, yaitu antibodi terhadap kompleks lipid kardiolipin yang timbul saat jaringan rusak oleh infeksi sifilis.\n**Opsi lain:** antibodi spesifik dan antigen permukaan dideteksi tes treponemal, DNA oleh PCR, dan kompleks imun komplemen bukan target.",
    "sources": [
     {
      "kind": "pdf",
@@ -39088,7 +39088,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Tes treponemal mendeteksi antibodi yang lebih spesifik terhadap Treponema pallidum. Antibodi dapat menetap lama setelah terapi sehingga tes ini kurang sesuai untuk memantau respons pengobatan. Tes nontreponemal seperti RPR dengan titer serial lebih berguna untuk tujuan pemantauan tersebut.",
+   "explanation": "**Kenapa benar:** Tes treponemal mendeteksi antibodi spesifik terhadap Treponema pallidum, yang menetap seumur hidup sehingga dipakai untuk konfirmasi, bukan menilai respons terapi.\n**Opsi lain:** hasil cepat dan skrining bukan alasan utama, menilai terapi adalah fungsi RPR dengan titer serial, dan resistensi antibiotik tidak diuji dengan serologi.",
    "sources": [
     {
      "kind": "pdf",
@@ -39130,7 +39130,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Keempat pernyataan tentang COVID-19 benar: dapat memicu keadaan hiperkoagulabel (1), SARS-CoV-2 adalah virus +ssRNA (2) golongan betacoronavirus ordo Nidovirales (3), dan antibodi rapid test dapat bereaksi silang dengan SARS-CoV (4).",
+   "explanation": "**Kenapa benar:** Keempat pernyataan benar: COVID-19 menimbulkan keadaan hiperkoagulabel, SARS-CoV-2 adalah virus RNA untai tunggal positif, termasuk betacoronavirus famili Coronaviridae ordo Nidovirales, dan antibodi rapid test dapat bereaksi silang dengan SARS-CoV.\n**Opsi lain:** jawaban yang tidak memuat keempatnya melewatkan satu pernyataan yang benar.",
    "sources": [
     {
      "kind": "pdf",
@@ -39172,7 +39172,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Spesimen saluran napas atas pilihan utama untuk pemeriksaan RT-PCR SARS-CoV-2 pada tracing dan testing adalah usap (swab) nasofaring dan orofaring.",
+   "explanation": "**Kenapa benar:** RT-PCR SARS-CoV-2 membutuhkan sampel yang kaya virus; swab nasofaring dan orofaring adalah standar karena replikasi virus berpusat di saluran napas atas.\n**Opsi lain:** saliva dan dahak kurang baku, sekret hidung kurang representatif, dan swab telinga tidak relevan.",
    "sources": [
     {
      "kind": "pdf",
@@ -39214,7 +39214,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Pengambilan spesimen PCR SARS-CoV-2 memerlukan flocked swab berbahan dakron/nilon (bukan kapas kayu yang menghambat PCR) dan tabung berisi Viral Transport Medium (VTM).",
+   "explanation": "**Kenapa benar:** Pengambilan spesimen PCR SARS-CoV-2 memerlukan flocked swab dari dacron atau nilon (bukan kapas kayu yang menghambat PCR) dan media transport virus agar RNA tetap stabil.\n**Opsi lain:** media Cary-Blair untuk bakteri enterik, swab tanpa media tidak menjaga virus, dan sarung tangan saja tidak cukup untuk mengambil spesimen.",
    "sources": [
     {
      "kind": "pdf",
@@ -39256,7 +39256,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pemeriksaan amplifikasi asam nukleat seperti RT-PCR mendeteksi materi genetik SARS-CoV-2 dan merupakan pemeriksaan rujukan utama dalam konteks diagnosis laboratorium pada materi ini. Tes antigen dapat berguna dengan indikasi tertentu, sedangkan antibodi terutama menunjukkan respons imun. Waktu pengambilan dan mutu spesimen memengaruhi hasil.",
+   "explanation": "**Kenapa benar:** RT-PCR mendeteksi RNA virus secara langsung dengan sensitivitas dan spesifisitas tinggi, sehingga menjadi baku emas diagnosis COVID-19.\n**Opsi lain:** ICT dan antigen cepat kurang sensitif, ELISA mengukur antibodi (respons imun), dan ALC (hitung limfosit) hanya penanda tidak spesifik.",
    "sources": [
     {
      "kind": "pdf",
@@ -39298,7 +39298,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Spesimen saluran napas atas pilihan utama untuk pemeriksaan RT-PCR SARS-CoV-2 pada tracing dan testing adalah usap (swab) nasofaring dan orofaring.",
+   "explanation": "**Kenapa benar:** RT-PCR SARS-CoV-2 membutuhkan sampel yang kaya virus; swab nasofaring dan orofaring adalah standar karena replikasi virus berpusat di saluran napas atas.\n**Opsi lain:** saliva dan dahak kurang baku, sekret hidung kurang representatif, dan swab telinga tidak relevan.",
    "sources": [
     {
      "kind": "pdf",
@@ -39340,7 +39340,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Tes cepat (rapid test) deteksi COVID-19 mencakup tes cepat antigen, tes cepat antibodi, dan Tes Cepat Molekuler (TCM/PCR cepat), sedangkan D-dimer adalah parameter koagulasi/fibrinolisis.",
+   "explanation": "**Kenapa benar:** Tes cepat COVID-19 meliputi antigen, antibodi, dan molekuler (TCM atau PCR cepat); D-dimer adalah penanda koagulasi dan fibrinolisis, bukan uji deteksi virus.\n**Opsi lain:** antigen, antibodi, dan molekuler PCR atau TCM semuanya tes cepat pendeteksi infeksi.",
    "sources": [
     {
      "kind": "pdf",
