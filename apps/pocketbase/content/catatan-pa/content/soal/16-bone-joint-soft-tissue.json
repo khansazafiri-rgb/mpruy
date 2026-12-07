@@ -56,7 +56,7 @@
    "opsi": {
     "A": "Hiperhidrosis primer",
     "B": "Hipertensi esensial ringan",
-    "C": "Diabetes mellitus (serta gangguan endokrin/malnutrisi)",
+    "C": "Diabetes mellitus",
     "D": "Rinitis alergika kronis",
     "E": "Asma bronkial intermiten"
    },
@@ -64,7 +64,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Osteoporosis sekunder dapat dipicu oleh berbagai penyakit sistemik seperti gangguan endokrin (termasuk diabetes mellitus dan hiperkortisolisme), malnutrisi, keganasan, atau penggunaan kortikosteroid jangka panjang.",
+    "benar": "Jawaban lengkap: Diabetes mellitus (serta gangguan endokrin/malnutrisi). Osteoporosis sekunder dapat dipicu oleh berbagai penyakit sistemik seperti gangguan endokrin (termasuk diabetes mellitus dan hiperkortisolisme), malnutrisi, keganasan, atau penggunaan kortikosteroid jangka panjang.",
     "opsi": {}
    },
    "tautanBagian": "bone-joint-soft-tissue#biologi-metabolik",
@@ -105,7 +105,7 @@
     "B": "Schwannoma spinalis",
     "C": "Kondrosarkoma vertebra",
     "D": "Metaplasia adenosarkoma",
-    "E": "Spondilitis tuberkulosa (Pott disease)"
+    "E": "Spondilitis tuberkulosa"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
@@ -195,7 +195,7 @@
    "subtopik": "tumor-tulang-jinak",
    "stem": "Xeno mengeluh nyeri tungkai yang memburuk pada malam hari dan pada pemeriksaan radiologi ditemukan gambaran nidus di korteks tulang (osteoid osteoma). Sifat patologis dan terapi pereda nyeri yang paling khas untuk kelainan tersebut adalah...",
    "opsi": {
-    "A": "Neoplasma jinak dan nyeri khas mereda dengan NSAID (aspirin)",
+    "A": "Neoplasma jinak dan nyeri khas mereda dengan NSAID",
     "B": "Neoplasma ganas dan nyeri hanya mereda dengan kemoterapi",
     "C": "Efek trauma fraktur dan nyeri hanya mereda dengan pelemas otot",
     "D": "Inflamasi infeksius dan nyeri mereda dengan antibiotik",

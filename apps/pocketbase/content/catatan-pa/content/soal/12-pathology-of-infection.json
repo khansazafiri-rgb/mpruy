@@ -57,14 +57,14 @@
     "A": "Radang supuratif",
     "B": "Radang granulomatosa",
     "C": "Pembentukan jaringan parut primer",
-    "D": "Reaksi sitopatik (cytopathic-cytoproliferative)",
+    "D": "Reaksi sitopatik",
     "E": "Radang kronik non-spesifik"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Infeksi virus seperti Varicella-Zoster secara khas menimbulkan pola reaksi sitopatik-sitoproliferatif, berupa kerusakan langsung sel epitel yang membentuk lepuh/vesikel dan badan inklusi.",
+    "benar": "Jawaban lengkap: Reaksi sitopatik (cytopathic-cytoproliferative). Infeksi virus seperti Varicella-Zoster secara khas menimbulkan pola reaksi sitopatik-sitoproliferatif, berupa kerusakan langsung sel epitel yang membentuk lepuh/vesikel dan badan inklusi.",
     "opsi": {}
    },
    "tautanBagian": "pathology-of-infection#tb"
@@ -77,7 +77,7 @@
    "stem": "Kemampuan penempelan dan kekhususan suatu virus untuk hanya menginfeksi jenis sel atau jaringan inang tertentu ditentukan oleh...",
    "opsi": {
     "A": "Protein F bakteri",
-    "B": "Tropisme virus (virus tropism)",
+    "B": "Tropisme virus",
     "C": "Protein M streptokokus",
     "D": "Enzim hialuronidase",
     "E": "Toll-like receptor makrofag"
@@ -99,7 +99,7 @@
    "stem": "Zizi mengalami demam disertai munculnya bintik-bintik/vesikel putih kecil di mukosa mulut (Koplik spots) yang kemudian diikuti ruam makulopapular kemerahan di seluruh tubuhnya. Virus penyebab kondisi Zizi adalah...",
    "opsi": {
     "A": "Varicella-zoster virus",
-    "B": "Measles virus (virus campak)",
+    "B": "Measles virus",
     "C": "Cytomegalovirus",
     "D": "Human papillomavirus",
     "E": "Herpes simplex virus"
@@ -122,7 +122,7 @@
    "opsi": {
     "A": "Hipoplasia",
     "B": "Metaplasia",
-    "C": "Koilositosis (koilosit)",
+    "C": "Koilositosis",
     "D": "Ground-glass giant cell",
     "E": "Hiperkeratosis ortokeratotik"
    },
@@ -167,7 +167,7 @@
     "A": "Memiliki lapisan peptidoglikan yang sangat tebal",
     "B": "Memiliki dinding sel kaku yang mengandung kitin",
     "C": "Memiliki kemampuan dimorfisme termal",
-    "D": "Memiliki lapisan peptidoglikan tipis yang diliputi membran luar (outer membrane)",
+    "D": "Memiliki lapisan peptidoglikan tipis yang diliputi membran luar",
     "E": "Memiliki filamen helikal panjang tanpa dinding sel"
    },
    "kunci": "D",
@@ -188,7 +188,7 @@
    "opsi": {
     "A": "Endotoksin yang tersimpan di sitoplasma bakteri",
     "B": "Endotoksin pada membran bakteri Gram positif",
-    "C": "Endotoksin pada membran luar (outer membrane) bakteri Gram negatif",
+    "C": "Endotoksin pada membran luar bakteri Gram negatif",
     "D": "Eksotoksin protein yang disekresikan aktif oleh bakteri",
     "E": "Enzim protease perusak kolagen ekstraseluler"
    },
@@ -208,7 +208,7 @@
    "subtopik": "mekanisme-jejas",
    "stem": "Zizi (bayi, 6 bulan) mengalami kulit kemerahan dan bernanah akibat infeksi Staphylococcus aureus disertai peningkatan CRP. Mekanisme virulensi utama kuman tersebut dalam merusak jaringan dan memasuki sel inang adalah...",
    "opsi": {
-    "A": "Menghasilkan enzim litik dan toksin eksfoliatif (A-B)",
+    "A": "Menghasilkan enzim litik dan toksin eksfoliatif",
     "B": "Menghasilkan neurotoksin pemblokir asetilkolin",
     "C": "Menghasilkan endotoksin lipopolisakarida Gram negatif",
     "D": "Menggunakan flagela untuk penetrasi aktif epidermis",
@@ -218,7 +218,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Staphylococcus aureus merusak jaringan kulit melalui berbagai enzim litik dan toksin seperti toksin eksfoliatif yang membelah desmoglein-1 pada epidermis serta menimbulkan lesi purulen.",
+    "benar": "Jawaban lengkap: Menghasilkan enzim litik dan toksin eksfoliatif (A-B). Staphylococcus aureus merusak jaringan kulit melalui berbagai enzim litik dan toksin seperti toksin eksfoliatif yang membelah desmoglein-1 pada epidermis serta menimbulkan lesi purulen.",
     "opsi": {}
    },
    "tautanBagian": "pathology-of-infection#mekanisme-jejas"
@@ -230,7 +230,7 @@
    "subtopik": "mekanisme-jejas",
    "stem": "Nava datang ke rumah sakit dengan infeksi saluran napas berat dan pada pewarnaan dahak ditemukan bakteri diplokokus Gram positif (Streptococcus pneumoniae). Mekanisme utama virulensi dan kerusakan jaringan bakteri tersebut antara lain...",
    "opsi": {
-    "A": "Menghasilkan enzim litik (seperti pneumolisin) dan kapsul antifagositik",
+    "A": "Menghasilkan enzim litik dan kapsul antifagositik",
     "B": "Menghasilkan toksin A-B pemicu diare sekretorik masif",
     "C": "Menghasilkan neurotoksin penghambat pelepasan GABA",
     "D": "Memiliki membran luar LPS yang melepaskan endotoksin",
@@ -297,7 +297,7 @@
    "stem": "Agen infeksius golongan jamur (fungi) memiliki karakteristik struktural sebagai berikut...",
    "opsi": {
     "A": "Selalu merupakan organisme multiseluler murni",
-    "B": "Tidak memiliki membran inti sel (prokariot)",
+    "B": "Tidak memiliki membran inti sel",
     "C": "Memiliki dinding sel tebal yang mengandung kitin dan ergosterol pada membran sel",
     "D": "Selalu tumbuh hanya dalam bentuk spora pada suhu tubuh",
     "E": "Hanya terdiri atas untai asam nukleat tanpa organel"
@@ -410,7 +410,7 @@
     "B": "Diet tinggi serat nabati",
     "C": "Sekresi enzim litik pankreas dan asam lambung yang normal",
     "D": "Sekresi peptida antimikroba defensin oleh sel Paneth",
-    "E": "Disbiosis (gangguan keseimbangan flora normal usus)"
+    "E": "Disbiosis"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
@@ -432,13 +432,13 @@
     "B": "Trichomonas vaginalis",
     "C": "Gardnerella vaginalis",
     "D": "Staphylococcus epidermidis",
-    "E": "Neisseria gonorrhoeae (Gonorrhea)"
+    "E": "Neisseria gonorrhoeae"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Neisseria gonorrhoeae (bersama Chlamydia trachomatis) merupakan penyebab utama infeksi menular seksual yang sering naik ke traktus genital atas memicu penyakit radang panggul (PID) dan infertilitas.",
+    "benar": "Jawaban lengkap: Neisseria gonorrhoeae (Gonorrhea). Neisseria gonorrhoeae (bersama Chlamydia trachomatis) merupakan penyebab utama infeksi menular seksual yang sering naik ke traktus genital atas memicu penyakit radang panggul (PID) dan infertilitas.",
     "opsi": {}
    },
    "tautanBagian": "pathology-of-infection#mikrobioma-barier"
@@ -450,11 +450,11 @@
    "subtopik": "diagnosis-emerging",
    "stem": "Emerging infectious diseases erat kaitannya dengan pemanasan global dan perubahan sosial ekonomi masyarakat. Kondisi berikut termasuk dalam emerging infectious diseases, KECUALI...",
    "opsi": {
-    "A": "Peningkatan insiden penyakit serebrovaskular (stroke)",
-    "B": "Human Immunodeficiency Virus (HIV)",
-    "C": "Severe Acute Respiratory Syndrome (SARS)",
+    "A": "Peningkatan insiden penyakit serebrovaskular",
+    "B": "Human Immunodeficiency Virus",
+    "C": "Severe Acute Respiratory Syndrome",
     "D": "Peningkatan insiden penyakit Dengue Fever",
-    "E": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+    "E": "Methicillin-resistant Staphylococcus aureus"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
@@ -494,7 +494,7 @@
    "subtopik": "diagnosis-emerging",
    "stem": "Infeksi virus SARS-CoV-2 penyebab pandemi COVID-19 yang berasal dari penularan zoonosis dikelompokkan sebagai emerging infectious disease dalam golongan...",
    "opsi": {
-    "A": "Patogen yang endemik pada spesies lain (zoonosis lintas spesies)",
+    "A": "Patogen yang endemik pada spesies lain",
     "B": "Patogen lama yang hanya meningkat insidennya di daerah tropis",
     "C": "Bakteri komensal usus yang bermutasi",
     "D": "Patogen yang terbatas pada populasi unggas domestik saja",

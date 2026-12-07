@@ -139,14 +139,14 @@
     "A": "A",
     "B": "B",
     "C": "AB",
-    "D": "O (punya anti-A, anti-B, tidak ada anti-H)",
+    "D": "O",
     "E": "Oh"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
    "pembahasan": {
-    "benar": "Aglutinasi positif dengan sel A dan sel B menunjukkan adanya anti-A dan anti-B dalam serum, sedangkan negatif dengan sel O menandakan tidak ada anti-H, khas golongan darah O.",
+    "benar": "Jawaban lengkap: O (punya anti-A, anti-B, tidak ada anti-H). Aglutinasi positif dengan sel A dan sel B menunjukkan adanya anti-A dan anti-B dalam serum, sedangkan negatif dengan sel O menandakan tidak ada anti-H, khas golongan darah O.",
     "opsi": {}
    },
    "tautanBagian": "golongan-darah#reverse-serum-grouping",
@@ -172,13 +172,13 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
    "pembahasan": {
-    "benar": "Sistem golongan darah berperan penting pada transfusi darah (1), transplantasi organ (2), hemolytic disease of the newborn (3), dan autoimmune hemolytic anemia (4).",
+    "benar": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Sistem golongan darah berperan penting pada transfusi darah (1), transplantasi organ (2), hemolytic disease of the newborn (3), dan autoimmune hemolytic anemia (4).",
     "opsi": {}
    },
    "tautanBagian": "golongan-darah#prinsip-sistem-abo",

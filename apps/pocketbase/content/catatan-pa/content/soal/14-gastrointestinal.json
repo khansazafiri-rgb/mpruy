@@ -12,7 +12,7 @@
    "opsi": {
     "A": "Warna abu-abu, difus, batas jelas, dengan metaplasia skuamosa",
     "B": "Warna putih, batas tidak jelas, disertai hiperkeratosis",
-    "C": "Warna putih, batas jelas, berbentuk plak (plaque), disertai hiperkeratosis",
+    "C": "Warna putih, batas jelas, berbentuk plak, disertai hiperkeratosis",
     "D": "Warna putih, batas jelas, berbentuk plak, dengan metaplasia kolumnar",
     "E": "Warna abu-abu, batas tidak jelas, disertai ulserasi dalam"
    },
@@ -20,7 +20,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Leukoplakia rongga mulut secara klinis berupa plak berwarna putih berbatas jelas yang tidak dapat dikerok, dengan gambaran histopatologi bervariasi dari hiperkeratosis hingga displasia epitel skuamosa.",
+    "benar": "Jawaban lengkap: Warna putih, batas jelas, berbentuk plak (plaque), disertai hiperkeratosis. Leukoplakia rongga mulut secara klinis berupa plak berwarna putih berbatas jelas yang tidak dapat dikerok, dengan gambaran histopatologi bervariasi dari hiperkeratosis hingga displasia epitel skuamosa.",
     "opsi": {}
    },
    "tautanBagian": "gastrointestinal#rongga-mulut"
@@ -34,7 +34,7 @@
    "opsi": {
     "A": "Malignant mixed tumor",
     "B": "Acinic cell carcinoma",
-    "C": "Adenocarcinoma (NOS)",
+    "C": "Adenocarcinoma",
     "D": "Adenoid cystic carcinoma",
     "E": "Mucoepidermoid carcinoma"
    },
@@ -120,7 +120,7 @@
    "subtopik": "rongga-mulut",
    "stem": "Pasangan kelainan praganas (premaligna) yang klasik pada traktus gastrointestinal adalah...",
    "opsi": {
-    "A": "Leukoplakia rongga mulut dan canker sores (stomatitis aftosa)",
+    "A": "Leukoplakia rongga mulut dan canker sores",
     "B": "Leukoplakia rongga mulut dan linitis plastica gaster",
     "C": "Canker sores dan Barrett esophagus",
     "D": "Canker sores dan linitis plastica gaster",
@@ -142,7 +142,7 @@
    "subtopik": "esofagus",
    "stem": "Xeno (45 tahun) dengan riwayat alkoholisme kronis dan hipertensi portal datang dengan keluhan muntah darah merah segar dan hipotensi tanpa didahului mual atau muntah makanan sebelumnya, lalu meninggal dunia. Temuan histopatologis yang paling mungkin dijumpai pada biopsi esofagus distal Xeno adalah...",
    "opsi": {
-    "A": "Pelebaran vena submukosa yang berkelok-kelok (varises esofagus) dengan ruptur dinding",
+    "A": "Pelebaran vena submukosa yang berkelok-kelok dengan ruptur dinding",
     "B": "Infiltrasi ringan sel neutrofil intraepitelial saja",
     "C": "Proliferasi polip mukosa hiperplastik multipel",
     "D": "Metaplasia epitel kolumnar dengan sel goblet difus",
@@ -298,7 +298,7 @@
    "opsi": {
     "A": "Herniasi segmen usus di daerah umbilikus atau inguinal",
     "B": "Volvulus usus",
-    "C": "Adhesi (perlengketan) pascaoperasi",
+    "C": "Adhesi pascaoperasi",
     "D": "Sumbatan oleh batu empedu, fekalit, atau benda asing",
     "E": "Intususepsi usus"
    },
@@ -365,7 +365,7 @@
     "A": "Crohn disease",
     "B": "Kolitis ulseratif",
     "C": "Kolitis iskemik akut",
-    "D": "Sindrom iritasi usus (IBS)",
+    "D": "Sindrom iritasi usus",
     "E": "Divertikulosis kolon"
    },
    "kunci": "A",
@@ -385,7 +385,7 @@
    "stem": "Nava (35 tahun) mengalami diare berdarah kronik. Pemeriksaan kolonoskopi menunjukkan inflamasi mukosa yang difus dan kontinu mulai dari rektum meluas ke kolon distal tanpa adanya 'skip lesions'. Diagnosis yang paling tepat adalah...",
    "opsi": {
     "A": "Crohn disease",
-    "B": "Irritable bowel syndrome (IBS)",
+    "B": "Irritable bowel syndrome",
     "C": "Kolitis ulseratif",
     "D": "Penyakit celiac",
     "E": "Poliposis adenomatosa familial"
@@ -453,8 +453,8 @@
    "subtopik": "apendiks",
    "stem": "Nava (20 tahun) mengalami mual dan nyeri perut kanan bawah sejak 24 jam terakhir yang makin memburuk dengan nyeri tekan lokal. Pemeriksaan darah samar feses negatif dan tes kehamilan serum negatif. Temuan pemeriksaan laboratorium yang paling membantu menegakkan diagnosis Nava adalah...",
    "opsi": {
-    "A": "Peningkatan Carcinoembryonic Antigen (CEA)",
-    "B": "Peningkatan Alkaline Phosphatase (ALP)",
+    "A": "Peningkatan Carcinoembryonic Antigen",
+    "B": "Peningkatan Alkaline Phosphatase",
     "C": "Leukositosis dengan neutrophil left shift",
     "D": "Ditemukan kista Entamoeba histolytica pada feses",
     "E": "Peningkatan kadar bilirubin indirek serum"
@@ -521,7 +521,7 @@
    "opsi": {
     "A": "Hemoroid eksterna",
     "B": "Kanker kulit perianal",
-    "C": "Kanker rektum (rectal cancer)",
+    "C": "Kanker rektum",
     "D": "Fisura ani akut",
     "E": "Fistula perianal"
    },
@@ -529,7 +529,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Perdarahan rektal darah segar pada usia 50 tahun disertai terabanya massa keras pada dinding rektum saat colok dubur paling mengarah pada kanker rektum.",
+    "benar": "Jawaban lengkap: Kanker rektum (rectal cancer). Perdarahan rektal darah segar pada usia 50 tahun disertai terabanya massa keras pada dinding rektum saat colok dubur paling mengarah pada kanker rektum.",
     "opsi": {}
    },
    "tautanBagian": "gastrointestinal#tumor-kolorektal"

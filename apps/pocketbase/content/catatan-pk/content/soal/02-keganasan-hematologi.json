@@ -132,10 +132,10 @@
    "subtopik": "mpn-cml-pv-pmf-et",
    "stem": "Keganasan hematologi, gangguan mieloproliferatif:",
    "opsi": {
-    "A": "Leukemia Monoblastik Akut (AML-M5) (Leukemia Akut)",
-    "B": "Leukemia Promielositik AKut (AMLM3) (Leukemia Akut)",
-    "C": "Hairy Cell Leukemia (Limfoproliferatif)",
-    "D": "Multiple Mieloma (Diskrasia Sel Plasma)",
+    "A": "Leukemia Monoblastik Akut",
+    "B": "Leukemia Promielositik AKut",
+    "C": "Hairy Cell Leukemia",
+    "D": "Multiple Mieloma",
     "E": "Polisitemia Vera"
    },
    "kunci": "E",
@@ -366,7 +366,7 @@
    "opsi": {
     "A": "Disebabkan defek kualitatif rantai beta globin",
     "B": "Termasuk dalam anemia makrositik",
-    "C": "Dapat ditemukan HbH inclusion dengan pengecatan Brilliant Cresyl Blue (BCB) or New-Methylene Blue (NMB)",
+    "C": "Dapat ditemukan HbH inclusion dengan pengecatan Brilliant Cresyl Blue or New-Methylene Blue",
     "D": "Terdapat peningkatan HbA2 dan HbF",
     "E": "Sering meninggal dalam kandungan karena terbentuk Hb Barts hydrops fetalis"
    },
@@ -400,7 +400,7 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",
@@ -580,7 +580,7 @@
     "B": "Terdapat peningkatan HbA2 dan HbF",
     "C": "Disebabkan defek kualitatif rantai beta globin",
     "D": "Sering meninggal dalam kandungan karena terbentuk Hb Barts hydrops fetalis",
-    "E": "Dapat ditemukan badan inklusi HbH dengan pengecatan Brilliant Cresyl Blue (BCB) atau New Methylene Blue (NMB)"
+    "E": "Dapat ditemukan badan inklusi HbH dengan pengecatan Brilliant Cresyl Blue atau New Methylene Blue"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",

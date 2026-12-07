@@ -77,7 +77,7 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",
@@ -106,13 +106,13 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "E",
    "status_kunci": "meragukan",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
    "pembahasan": {
-    "benar": "Penurunan albumin dapat disebabkan ekskresi lewat urin (1) dan penurunan sintesis hepatosit (3), sedangkan peningkatan globulin terjadi akibat peningkatan sintesis di RES (4).",
+    "benar": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Penurunan albumin dapat disebabkan ekskresi lewat urin (1) dan penurunan sintesis hepatosit (3), sedangkan peningkatan globulin terjadi akibat peningkatan sintesis di RES (4).",
     "opsi": {}
    },
    "tautanBagian": "hemopoisis-darah-tepi#manual-ehdt",
@@ -136,7 +136,7 @@
     "B": "Eosinofil",
     "C": "Netrofil",
     "D": "Megakaryosit",
-    "E": "Limfosit (lymphoid progenitor)"
+    "E": "Limfosit"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
@@ -167,14 +167,14 @@
     "A": "Kadar Hb",
     "B": "Hematokrit",
     "C": "Laju Endap Darah",
-    "D": "Mean Cell Hemoglobin/MCH (yg lain contohnya MCV dan MCHC)",
+    "D": "Mean Cell Hemoglobin/MCH",
     "E": "Jumlah Leukosit"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
    "pembahasan": {
-    "benar": "Indeks eritrosit terdiri atas MCV (Mean Cell Volume), MCH (Mean Cell Hemoglobin), dan MCHC (Mean Cell Hemoglobin Concentration).",
+    "benar": "Jawaban lengkap: Mean Cell Hemoglobin/MCH (yg lain contohnya MCV dan MCHC). Indeks eritrosit terdiri atas MCV (Mean Cell Volume), MCH (Mean Cell Hemoglobin), dan MCHC (Mean Cell Hemoglobin Concentration).",
     "opsi": {}
    },
    "tautanBagian": "hemopoisis-darah-tepi#darah-lengkap-indeks",
@@ -319,7 +319,7 @@
    "subtopik": "darah-lengkap-indeks",
    "stem": "Parameter berikut dpt diketahui eritrosit hipokromik:",
    "opsi": {
-    "A": "MCV (makro/mikrositik)",
+    "A": "MCV",
     "B": "MCH",
     "C": "MCHC",
     "D": "RDW-CV",
@@ -497,11 +497,11 @@
    "subtopik": "manual-ehdt",
    "stem": "Larutan Rees Ecker dipakai utk penghitungan jumlah",
    "opsi": {
-    "A": "Eritrosit (Hayem)",
-    "B": "Leukosit (Turk)",
+    "A": "Eritrosit",
+    "B": "Leukosit",
     "C": "Trombosit",
-    "D": "Leukosit abnormal (EHDT - Giemsa/Wright)",
-    "E": "Kesan jumlah trombosit (EHDT - Giemsa/Wright)"
+    "D": "Leukosit abnormal",
+    "E": "Kesan jumlah trombosit"
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",
@@ -615,7 +615,7 @@
    "stem": "Faktor-faktor kesalahan pemeriksaan kadar Hb metode Sahli, KECUALI:",
    "opsi": {
     "A": "Volume pipet tidak tepat 20 cm",
-    "B": "Membiarkan larutan hematin asam terlalu lama (> 15 menit)",
+    "B": "Membiarkan larutan hematin asam terlalu lama",
     "C": "Warna standar sudah berubah",
     "D": "Kadar larutan HCl berubah",
     "E": "Bias karena intensitas pencahayaan ruangan"
@@ -624,7 +624,7 @@
    "status_kunci": "disimpulkan",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
    "pembahasan": {
-    "benar": "Kesalahan klasik metode Sahli mencakup volume pipet tidak tepat, perubahan warna standar pembanding, kadar HCl 0,1 N tidak sesuai, dan pencahayaan ruangan (pembacaan terlalu cepat juga mengganggu pembentukan hematin asam).",
+    "benar": "Jawaban lengkap: Membiarkan larutan hematin asam terlalu lama (> 15 menit). Kesalahan klasik metode Sahli mencakup volume pipet tidak tepat, perubahan warna standar pembanding, kadar HCl 0,1 N tidak sesuai, dan pencahayaan ruangan (pembacaan terlalu cepat juga mengganggu pembentukan hematin asam).",
     "opsi": {}
    },
    "tautanBagian": "hemopoisis-darah-tepi#hemoglobin-sls-sahli",
@@ -858,7 +858,7 @@
    "subtopik": "darah-lengkap-indeks",
    "stem": "Yang tidak termasuk pemeriksaan Darah Lengkap",
    "opsi": {
-    "A": "Laju Endap Darah (LED)",
+    "A": "Laju Endap Darah",
     "B": "Osmotic Fragility test",
     "C": "Hitung jenis leukosi",
     "D": "Hitung leukosit",
@@ -921,7 +921,7 @@
    "opsi": {
     "A": "Hitung leukosit",
     "B": "Hitung jenis leukosit",
-    "C": "Laju Endap Darah (LED)",
+    "C": "Laju Endap Darah",
     "D": "Kadar Hb",
     "E": "Osmotic Fragility test"
    },

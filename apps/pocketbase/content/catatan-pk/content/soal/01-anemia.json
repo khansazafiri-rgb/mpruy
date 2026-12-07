@@ -9,7 +9,7 @@
    "nomorAsli": 1,
    "tipe": "sebab_akibat",
    "subtopik": "anemia-megaloblastik",
-   "stem": "Anemia megaloblastik terjadi achlorhydria (anemia Pernisiosa)\nSEBAB\n(B) Anemia megaloblastik akibat defisiensi vit b12",
+   "stem": "Anemia megaloblastik terjadi achlorhydria (anemia Pernisiosa)\nSEBAB\nAnemia megaloblastik akibat defisiensi vit b12",
    "opsi": {
     "A": "Pernyataan benar, alasan benar, berhubungan sebab-akibat",
     "B": "Pernyataan benar, alasan benar, tidak berhubungan sebab-akibat",
@@ -73,7 +73,7 @@
     "B": "Cadangan besi turun terlebih dahulu sebelum besi di plasma turun",
     "C": "Kadar retikulosit akan meningkat sebagai mekanisme kompensasi",
     "D": "Termasuk dalam anemia hipokromik mikrositik",
-    "E": "Dapat dibedakan dengan anemia penyakit kronik berdasarkan TIBC nya (Total Iron Bindig Capacity saat defisiensi besi)"
+    "E": "Dapat dibedakan dengan anemia penyakit kronik berdasarkan TIBC nya"
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",
@@ -102,7 +102,7 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",

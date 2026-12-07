@@ -59,7 +59,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Frozen section (potong beku)"
+     "text": "Frozen section"
     },
     {
      "label": "B",
@@ -109,7 +109,7 @@
     },
     {
      "label": "B",
-     "text": "Pewarnaan Acid Fast (Ziehl-Neelsen)"
+     "text": "Pewarnaan Acid Fast"
     },
     {
      "label": "C",
@@ -117,7 +117,7 @@
     },
     {
      "label": "D",
-     "text": "Pewarnaan Periodic Acid-Schiff (PAS)"
+     "text": "Pewarnaan Periodic Acid-Schiff"
     },
     {
      "label": "E",
@@ -163,7 +163,7 @@
     },
     {
      "label": "D",
-     "text": "Periodic Acid-Schiff (PAS)"
+     "text": "Periodic Acid-Schiff"
     },
     {
      "label": "E",
@@ -209,7 +209,7 @@
     },
     {
      "label": "D",
-     "text": "Periodic Acid-Schiff (PAS)"
+     "text": "Periodic Acid-Schiff"
     },
     {
      "label": "E",
@@ -1639,7 +1639,7 @@
     },
     {
      "label": "D",
-     "text": "Lebam (memar)"
+     "text": "Lebam"
     },
     {
      "label": "E",
@@ -1769,7 +1769,7 @@
     },
     {
      "label": "B",
-     "text": "Akumulasi dominan leukosit polimorfonuklear (PMN)"
+     "text": "Akumulasi dominan leukosit polimorfonuklear"
     },
     {
      "label": "C",
@@ -2095,7 +2095,7 @@
     },
     {
      "label": "C",
-     "text": "CD31 (PECAM-1)"
+     "text": "CD31"
     },
     {
      "label": "D",
@@ -2179,7 +2179,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Diapedesis (transmigrasi)"
+     "text": "Diapedesis"
     },
     {
      "label": "B",
@@ -2233,7 +2233,7 @@
     },
     {
      "label": "C",
-     "text": "Menghasilkan reactive oxygen species (ROS)"
+     "text": "Menghasilkan reactive oxygen species"
     },
     {
      "label": "D",
@@ -2279,7 +2279,7 @@
     },
     {
      "label": "C",
-     "text": "Granula sel mast (mast cell granule)"
+     "text": "Granula sel mast"
     },
     {
      "label": "D",
@@ -2291,7 +2291,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Histamin merupakan amina vasoaktif yang disimpan dalam bentuk siap pakai di dalam granula sel mast (serta basofil dan trombosit) dan segera dilepaskan saat degranulasi pada radang akut.",
+   "explanation": "Jawaban lengkap: Granula sel mast (mast cell granule). Inflamasi merekrut sel dan mediator pertahanan ke jaringan yang cedera, tetapi respons yang berlebihan juga dapat merusak jaringan normal. Histamin merupakan amina vasoaktif yang disimpan dalam bentuk siap pakai di dalam granula sel mast (serta basofil dan trombosit) dan segera dilepaskan saat degranulasi pada radang akut.",
    "sources": [
     {
      "kind": "html",
@@ -2321,15 +2321,15 @@
     },
     {
      "label": "B",
-     "text": "Platelet-activating factor (PAF)"
+     "text": "Platelet-activating factor"
     },
     {
      "label": "C",
-     "text": "Prostasiklin (PGI2)"
+     "text": "Prostasiklin"
     },
     {
      "label": "D",
-     "text": "Leukotrien B4 (LTB4)"
+     "text": "Leukotrien B4"
     },
     {
      "label": "E",
@@ -2367,7 +2367,7 @@
     },
     {
      "label": "B",
-     "text": "Prostaglandin (PGE2)"
+     "text": "Prostaglandin"
     },
     {
      "label": "C",
@@ -2455,7 +2455,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Inflamasi purulenta (supuratif)"
+     "text": "Inflamasi purulenta"
     },
     {
      "label": "B",
@@ -2643,7 +2643,7 @@
     },
     {
      "label": "B",
-     "text": "C-reactive protein (CRP)"
+     "text": "C-reactive protein"
     },
     {
      "label": "C",
@@ -3195,7 +3195,7 @@
     },
     {
      "label": "B",
-     "text": "Reaksi terhadap benda asing (benang jahit)"
+     "text": "Reaksi terhadap benda asing"
     },
     {
      "label": "C",
@@ -3380,11 +3380,11 @@
     },
     {
      "label": "B",
-     "text": "Penyembuhan luka sekunder (secondary intention)"
+     "text": "Penyembuhan luka sekunder"
     },
     {
      "label": "C",
-     "text": "Penyembuhan luka primer (primary intention)"
+     "text": "Penyembuhan luka primer"
     },
     {
      "label": "D",
@@ -3711,7 +3711,7 @@
     },
     {
      "label": "D",
-     "text": "Faktor mekanik (tekanan intraabdomen akibat batuk)"
+     "text": "Faktor mekanik"
     },
     {
      "label": "E",
@@ -3719,7 +3719,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Batuk berulang pascaoperasi seksio sesarea menimbulkan faktor mekanik berupa peningkatan tekanan intraabdomen yang meregangkan tepi jahitan sehingga mengganggu penyembuhan dan berisiko dehisensi luka.",
+   "explanation": "Jawaban lengkap: Faktor mekanik (tekanan intraabdomen akibat batuk). Perbaikan jaringan memadukan regenerasi sel dan pembentukan jaringan ikat; hasilnya bergantung jenis sel, luas cedera, dan lingkungan penyembuhan. Batuk berulang pascaoperasi seksio sesarea menimbulkan faktor mekanik berupa peningkatan tekanan intraabdomen yang meregangkan tepi jahitan sehingga mengganggu penyembuhan dan berisiko dehisensi luka.",
    "sources": [
     {
      "kind": "html",
@@ -3761,7 +3761,7 @@
     },
     {
      "label": "E",
-     "text": "Jaringan parut (fibrosis)"
+     "text": "Jaringan parut"
     }
    ],
    "answer": "E",
@@ -3937,7 +3937,7 @@
     },
     {
      "label": "C",
-     "text": "Setelah operasi pengangkatan payudara (mastektomi)"
+     "text": "Setelah operasi pengangkatan payudara"
     },
     {
      "label": "D",
@@ -3975,7 +3975,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Glomerulopati dengan kehilangan protein (sindrom nefrotik)"
+     "text": "Glomerulopati dengan kehilangan protein"
     },
     {
      "label": "B",
@@ -4624,7 +4624,7 @@
     },
     {
      "label": "B",
-     "text": "Pelepasan oksida nitrat (NO)"
+     "text": "Pelepasan oksida nitrat"
     },
     {
      "label": "C",
@@ -4901,7 +4901,7 @@
     },
     {
      "label": "B",
-     "text": "Perdarahan masif (hemoragi)"
+     "text": "Perdarahan masif"
     },
     {
      "label": "C",
@@ -5373,11 +5373,11 @@
     },
     {
      "label": "E",
-     "text": "Salah semua (pewarisan multifaktorial)"
+     "text": "Salah semua"
     }
    ],
    "answer": "E",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Diabetes mellitus tipe 2 tidak mengikuti pola Mendelian tunggal, melainkan diturunkan secara multifaktorial akibat kombinasi predisposisi poligenik dan gaya hidup.",
+   "explanation": "Jawaban lengkap: Salah semua (pewarisan multifaktorial). Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Diabetes mellitus tipe 2 tidak mengikuti pola Mendelian tunggal, melainkan diturunkan secara multifaktorial akibat kombinasi predisposisi poligenik dan gaya hidup.",
    "sources": [
     {
      "kind": "html",
@@ -5449,7 +5449,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Translokasi kromosom (Robertsonian)"
+     "text": "Translokasi kromosom"
     },
     {
      "label": "B",
@@ -5499,7 +5499,7 @@
     },
     {
      "label": "B",
-     "text": "Deteksi gen secara tidak langsung (linkage marker)"
+     "text": "Deteksi gen secara tidak langsung"
     },
     {
      "label": "C",
@@ -5545,7 +5545,7 @@
     },
     {
      "label": "B",
-     "text": "Fluorescent In Situ Hybridization (FISH)"
+     "text": "Fluorescent In Situ Hybridization"
     },
     {
      "label": "C",
@@ -5591,7 +5591,7 @@
     },
     {
      "label": "B",
-     "text": "Polymerase Chain Reaction (PCR)"
+     "text": "Polymerase Chain Reaction"
     },
     {
      "label": "C",
@@ -5599,7 +5599,7 @@
     },
     {
      "label": "D",
-     "text": "Fluorescent In Situ Hybridization (FISH)"
+     "text": "Fluorescent In Situ Hybridization"
     },
     {
      "label": "E",
@@ -5641,7 +5641,7 @@
     },
     {
      "label": "C",
-     "text": "Defek pada DNA repair gene (nucleotide excision repair)"
+     "text": "Defek pada DNA repair gene"
     },
     {
      "label": "D",
@@ -5725,11 +5725,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Neurofibromatosis tipe 1 (NF1)"
+     "text": "Neurofibromatosis tipe 1"
     },
     {
      "label": "B",
-     "text": "Neurofibromatosis tipe 2 (NF2)"
+     "text": "Neurofibromatosis tipe 2"
     },
     {
      "label": "C",
@@ -5775,7 +5775,7 @@
     },
     {
      "label": "B",
-     "text": "Resesif (memerlukan inaktivasi kedua alel)"
+     "text": "Resesif"
     },
     {
      "label": "C",
@@ -5791,7 +5791,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Sesuai hipotesis two-hit Knudson, gen supresor tumor bersifat resesif pada tingkat seluler karena kedua alel harus mengalami inaktivasi agar tumor terbentuk.",
+   "explanation": "Jawaban lengkap: Resesif (memerlukan inaktivasi kedua alel). Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Sesuai hipotesis two-hit Knudson, gen supresor tumor bersifat resesif pada tingkat seluler karena kedua alel harus mengalami inaktivasi agar tumor terbentuk.",
    "sources": [
     {
      "kind": "html",
@@ -5925,11 +5925,11 @@
     },
     {
      "label": "E",
-     "text": "Gen RB mengalami Loss of Heterozygosity (LOH) pada kedua alel"
+     "text": "Gen RB mengalami Loss of Heterozygosity pada kedua alel"
     }
    ],
    "answer": "E",
-   "explanation": "Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Retinoblastoma berkembang bila kedua alel gen supresor tumor RB1 pada kromosom 13q14 kehilangan fungsi (Loss of Heterozygosity / inaktivasi bialelik).",
+   "explanation": "Jawaban lengkap: Gen RB mengalami Loss of Heterozygosity (LOH) pada kedua alel. Kelainan genetik mengubah fungsi gen atau kromosom; akibat klinisnya dipengaruhi cara pewarisan dan peran protein yang terganggu. Retinoblastoma berkembang bila kedua alel gen supresor tumor RB1 pada kromosom 13q14 kehilangan fungsi (Loss of Heterozygosity / inaktivasi bialelik).",
    "sources": [
     {
      "kind": "html",
@@ -5959,7 +5959,7 @@
     },
     {
      "label": "B",
-     "text": "Bisa Mendelian (herediter) atau bukan penyakit genetik yang diturunkan (sporadik)"
+     "text": "Bisa Mendelian atau bukan penyakit genetik yang diturunkan"
     },
     {
      "label": "C",
@@ -6048,7 +6048,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Delesi atau mutasi germline pada gen WT1 dan PAX6 (kromosom 11p13)"
+     "text": "Delesi atau mutasi germline pada gen WT1 dan PAX6"
     },
     {
      "label": "B",
@@ -6245,7 +6245,7 @@
     },
     {
      "label": "D",
-     "text": "Metastasis terbatas pada kulit, hati, atau sumsum tulang pada bayi (stadium 4S)"
+     "text": "Metastasis terbatas pada kulit, hati, atau sumsum tulang pada bayi"
     },
     {
      "label": "E",
@@ -6283,7 +6283,7 @@
     },
     {
      "label": "B",
-     "text": "Diferensiasi baik (diferensiasi gangliositik) serta stadium 4S pada bayi < 1 tahun"
+     "text": "Diferensiasi baik serta stadium 4S pada bayi < 1 tahun"
     },
     {
      "label": "C",
@@ -6329,7 +6329,7 @@
     },
     {
      "label": "B",
-     "text": "Dekompensasi jantung janin (gagal jantung)"
+     "text": "Dekompensasi jantung janin"
     },
     {
      "label": "C",
@@ -6525,7 +6525,7 @@
     },
     {
      "label": "E",
-     "text": "Cystic hygroma (limfangioma)"
+     "text": "Cystic hygroma"
     }
    ],
    "answer": "E",
@@ -6744,7 +6744,7 @@
     },
     {
      "label": "B",
-     "text": "Dapat berbentuk kanker (ganas)"
+     "text": "Dapat berbentuk kanker"
     },
     {
      "label": "C",
@@ -6836,7 +6836,7 @@
     },
     {
      "label": "B",
-     "text": "Adanya anak sebar (metastasis)"
+     "text": "Adanya anak sebar"
     },
     {
      "label": "C",
@@ -7078,7 +7078,7 @@
     },
     {
      "label": "E",
-     "text": "Mixed tumor kelenjar parotis (adenoma pleomorfik)"
+     "text": "Mixed tumor kelenjar parotis"
     }
    ],
    "answer": "A",
@@ -7615,11 +7615,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Sekresi PTHrP (parathyroid hormone-related protein)"
+     "text": "Sekresi PTHrP"
     },
     {
      "label": "B",
-     "text": "Sekresi ADH ektopik (SIADH)"
+     "text": "Sekresi ADH ektopik"
     },
     {
      "label": "C",
@@ -7765,7 +7765,7 @@
     },
     {
      "label": "D",
-     "text": "Senescence (penuaan replikatif)"
+     "text": "Senescence"
     },
     {
      "label": "E",
@@ -7807,11 +7807,11 @@
     },
     {
      "label": "C",
-     "text": "Karsinogen langsung (direct-acting carcinogen)"
+     "text": "Karsinogen langsung"
     },
     {
      "label": "D",
-     "text": "Karsinogen tidak langsung (procarcinogen)"
+     "text": "Karsinogen tidak langsung"
     },
     {
      "label": "E",
@@ -7845,7 +7845,7 @@
    "options": [
     {
      "label": "A",
-     "text": "DMBA (7,12-dimethylbenz[a]anthracene)"
+     "text": "DMBA"
     },
     {
      "label": "B",
@@ -8076,7 +8076,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Epstein-Barr virus (EBV)"
+     "text": "Epstein-Barr virus"
     },
     {
      "label": "B",
@@ -8084,15 +8084,15 @@
     },
     {
      "label": "C",
-     "text": "Human Papillomavirus (HPV)"
+     "text": "Human Papillomavirus"
     },
     {
      "label": "D",
-     "text": "Hepatitis B virus (HBV)"
+     "text": "Hepatitis B virus"
     },
     {
      "label": "E",
-     "text": "Human T-cell leukemia virus (HTLV-1)"
+     "text": "Human T-cell leukemia virus"
     }
    ],
    "answer": "A",
@@ -8126,19 +8126,19 @@
     },
     {
      "label": "B",
-     "text": "Human Papillomavirus (HPV)"
+     "text": "Human Papillomavirus"
     },
     {
      "label": "C",
-     "text": "Human T-cell leukemia virus (HTLV-1)"
+     "text": "Human T-cell leukemia virus"
     },
     {
      "label": "D",
-     "text": "Hepatitis B virus (HBV)"
+     "text": "Hepatitis B virus"
     },
     {
      "label": "E",
-     "text": "Epstein-Barr virus (EBV)"
+     "text": "Epstein-Barr virus"
     }
    ],
    "answer": "A",
@@ -8361,7 +8361,7 @@
     },
     {
      "label": "C",
-     "text": "Timbal (Plumbum)"
+     "text": "Timbal"
     },
     {
      "label": "D",
@@ -8403,7 +8403,7 @@
     },
     {
      "label": "B",
-     "text": "Merkuri (air raksa)"
+     "text": "Merkuri"
     },
     {
      "label": "C",
@@ -8415,7 +8415,7 @@
     },
     {
      "label": "E",
-     "text": "Plumbum (Timbal)"
+     "text": "Plumbum"
     }
    ],
    "answer": "E",
@@ -8453,7 +8453,7 @@
     },
     {
      "label": "C",
-     "text": "Timbal (Timah hitam)"
+     "text": "Timbal"
     },
     {
      "label": "D",
@@ -8491,7 +8491,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Nitrogen oksida (NOx)"
+     "text": "Nitrogen oksida"
     },
     {
      "label": "B",
@@ -8499,15 +8499,15 @@
     },
     {
      "label": "C",
-     "text": "Karbon monoksida (CO)"
+     "text": "Karbon monoksida"
     },
     {
      "label": "D",
-     "text": "Partikulat halus (PM2.5)"
+     "text": "Partikulat halus"
     },
     {
      "label": "E",
-     "text": "Sulfur trioksida (SO3)"
+     "text": "Sulfur trioksida"
     }
    ],
    "answer": "D",
@@ -8583,7 +8583,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Depresi sumsum tulang (anemia aplastik)"
+     "text": "Depresi sumsum tulang"
     },
     {
      "label": "B",
@@ -8721,7 +8721,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Polycyclic aromatic hydrocarbon (PAH)"
+     "text": "Polycyclic aromatic hydrocarbon"
     },
     {
      "label": "B",
@@ -8863,11 +8863,11 @@
     },
     {
      "label": "B",
-     "text": "Besi (siderosis)"
+     "text": "Besi"
     },
     {
      "label": "C",
-     "text": "Karbon (antrakosis)"
+     "text": "Karbon"
     },
     {
      "label": "D",
@@ -9055,7 +9055,7 @@
     },
     {
      "label": "D",
-     "text": "Ganja (kanabinoid)"
+     "text": "Ganja"
     },
     {
      "label": "E",
@@ -9097,7 +9097,7 @@
     },
     {
      "label": "C",
-     "text": "Jerawat (akne) berat"
+     "text": "Jerawat berat"
     },
     {
      "label": "D",
@@ -9319,7 +9319,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Dimethyl-benzanthracene (DMBA) dan metallothionein"
+     "text": "Dimethyl-benzanthracene dan metallothionein"
     },
     {
      "label": "B",
@@ -9327,15 +9327,15 @@
     },
     {
      "label": "C",
-     "text": "Methyl-nitroso-urea (MNU) dan metallothionein"
+     "text": "Methyl-nitroso-urea dan metallothionein"
     },
     {
      "label": "D",
-     "text": "Dimethyl-benzanthracene (DMBA)"
+     "text": "Dimethyl-benzanthracene"
     },
     {
      "label": "E",
-     "text": "Methyl-nitroso-urea (MNU) tunggal"
+     "text": "Methyl-nitroso-urea tunggal"
     }
    ],
    "answer": "D",
@@ -9373,7 +9373,7 @@
     },
     {
      "label": "C",
-     "text": "Onkogen (proto-onkogen RAS)"
+     "text": "Onkogen"
     },
     {
      "label": "D",
@@ -9457,15 +9457,15 @@
    "options": [
     {
      "label": "A",
-     "text": "Dimethyl-benzanthracene (DMBA) saja"
+     "text": "Dimethyl-benzanthracene saja"
     },
     {
      "label": "B",
-     "text": "Methyl-nitroso-urea (MNU) atau dimethyl-benzanthracene (DMBA)"
+     "text": "Methyl-nitroso-urea atau dimethyl-benzanthracene"
     },
     {
      "label": "C",
-     "text": "TPA (tetradecanoyl-phorbol-acetate) tunggal"
+     "text": "TPA tunggal"
     },
     {
      "label": "D",
@@ -9515,7 +9515,7 @@
     },
     {
      "label": "D",
-     "text": "Memberikan 7,12-Dimethylbenz(a)anthracene (DMBA) pada hewan coba"
+     "text": "Memberikan 7,12-Dimethylbenz(a)anthracene pada hewan coba"
     },
     {
      "label": "E",
@@ -9549,19 +9549,19 @@
    "options": [
     {
      "label": "A",
-     "text": "Methyl-Nitroso-Urea (MNU)"
+     "text": "Methyl-Nitroso-Urea"
     },
     {
      "label": "B",
-     "text": "Methyl-Nitro-Nitrosoguanidine (MNNG)"
+     "text": "Methyl-Nitro-Nitrosoguanidine"
     },
     {
      "label": "C",
-     "text": "Dimethyl-Benzanthracene (DMBA)"
+     "text": "Dimethyl-Benzanthracene"
     },
     {
      "label": "D",
-     "text": "PhIP (2-amino-1-methyl-6-phenylimidazo[4,5-b]pyridine)"
+     "text": "PhIP"
     },
     {
      "label": "E",
@@ -9569,7 +9569,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. PhIP adalah senyawa amina heterosiklik dari daging matang yang secara eksperimental dapat menginduksi karsinoma kolon disertai mutasi gen supresor tumor APC pada tikus.",
+   "explanation": "Jawaban lengkap: PhIP (2-amino-1-methyl-6-phenylimidazo[4,5-b]pyridine). Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. PhIP adalah senyawa amina heterosiklik dari daging matang yang secara eksperimental dapat menginduksi karsinoma kolon disertai mutasi gen supresor tumor APC pada tikus.",
    "sources": [
     {
      "kind": "html",
@@ -9599,7 +9599,7 @@
     },
     {
      "label": "B",
-     "text": "Sitologi eksfoliatif (abrasif)"
+     "text": "Sitologi eksfoliatif"
     },
     {
      "label": "C",
@@ -9695,7 +9695,7 @@
     },
     {
      "label": "C",
-     "text": "Area peralihan ektoserviks dan endoserviks (zona transformasi/squamocolumnar junction)"
+     "text": "Area peralihan ektoserviks dan endoserviks"
     },
     {
      "label": "D",
@@ -9707,7 +9707,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. Sampel Pap smear harus mencakup zona transformasi atau squamocolumnar junction (peralihan ektoserviks dan endoserviks) agar sensitivitas deteksi lesi prakanker optimal.",
+   "explanation": "Jawaban lengkap: Area peralihan ektoserviks dan endoserviks (zona transformasi/squamocolumnar junction). Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. Sampel Pap smear harus mencakup zona transformasi atau squamocolumnar junction (peralihan ektoserviks dan endoserviks) agar sensitivitas deteksi lesi prakanker optimal.",
    "sources": [
     {
      "kind": "html",
@@ -9875,7 +9875,7 @@
     },
     {
      "label": "B",
-     "text": "Standar emas (gold standard) untuk diagnosis penyakit degeneratif"
+     "text": "Standar emas untuk diagnosis penyakit degeneratif"
     },
     {
      "label": "C",
@@ -9921,11 +9921,11 @@
     },
     {
      "label": "B",
-     "text": "Potong beku (frozen section)"
+     "text": "Potong beku"
     },
     {
      "label": "C",
-     "text": "Biopsi aspirasi jarum halus (FNAB)"
+     "text": "Biopsi aspirasi jarum halus"
     },
     {
      "label": "D",
@@ -9967,7 +9967,7 @@
     },
     {
      "label": "B",
-     "text": "Deteksi dan pemantauan karsinoma kandung kemih (urotelial)"
+     "text": "Deteksi dan pemantauan karsinoma kandung kemih"
     },
     {
      "label": "C",
@@ -10109,7 +10109,7 @@
     },
     {
      "label": "C",
-     "text": "Hati (hepar)"
+     "text": "Hati"
     },
     {
      "label": "D",
@@ -10573,7 +10573,7 @@
     },
     {
      "label": "D",
-     "text": "Reaksi hipersensitivitas tipe IV (DTH)"
+     "text": "Reaksi hipersensitivitas tipe IV"
     },
     {
      "label": "E",
@@ -10619,7 +10619,7 @@
     },
     {
      "label": "D",
-     "text": "Komplemen (MAC)"
+     "text": "Komplemen"
     },
     {
      "label": "E",
@@ -10745,7 +10745,7 @@
    "options": [
     {
      "label": "A",
-     "text": "HLA kelas I (HLA-A, HLA-B, HLA-C)"
+     "text": "HLA kelas I"
     },
     {
      "label": "B",
@@ -10791,7 +10791,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Delayed-type hypersensitivity (DTH) fisiologis"
+     "text": "Delayed-type hypersensitivity fisiologis"
     },
     {
      "label": "B",
@@ -10807,7 +10807,7 @@
     },
     {
      "label": "E",
-     "text": "Systemic Lupus Erythematosus (SLE)"
+     "text": "Systemic Lupus Erythematosus"
     }
    ],
    "answer": "E",
@@ -10837,11 +10837,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Adanya gangguan pada sistem barier anatomis (sequestrated antigen)"
+     "text": "Adanya gangguan pada sistem barier anatomis"
     },
     {
      "label": "B",
-     "text": "Adanya kesamaan epitop antara antigen mikroba dengan sel tubuh (molecular mimicry)"
+     "text": "Adanya kesamaan epitop antara antigen mikroba dengan sel tubuh"
     },
     {
      "label": "C",
@@ -10933,7 +10933,7 @@
     },
     {
      "label": "B",
-     "text": "CD95 (Fas)"
+     "text": "CD95"
     },
     {
      "label": "C",
@@ -11079,7 +11079,7 @@
     },
     {
      "label": "D",
-     "text": "Reaksi sitopatik (cytopathic-cytoproliferative)"
+     "text": "Reaksi sitopatik"
     },
     {
      "label": "E",
@@ -11087,7 +11087,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Infeksi virus seperti Varicella-Zoster secara khas menimbulkan pola reaksi sitopatik-sitoproliferatif, berupa kerusakan langsung sel epitel yang membentuk lepuh/vesikel dan badan inklusi.",
+   "explanation": "Jawaban lengkap: Reaksi sitopatik (cytopathic-cytoproliferative). Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Infeksi virus seperti Varicella-Zoster secara khas menimbulkan pola reaksi sitopatik-sitoproliferatif, berupa kerusakan langsung sel epitel yang membentuk lepuh/vesikel dan badan inklusi.",
    "sources": [
     {
      "kind": "html",
@@ -11117,7 +11117,7 @@
     },
     {
      "label": "B",
-     "text": "Tropisme virus (virus tropism)"
+     "text": "Tropisme virus"
     },
     {
      "label": "C",
@@ -11163,7 +11163,7 @@
     },
     {
      "label": "B",
-     "text": "Measles virus (virus campak)"
+     "text": "Measles virus"
     },
     {
      "label": "C",
@@ -11213,7 +11213,7 @@
     },
     {
      "label": "C",
-     "text": "Koilositosis (koilosit)"
+     "text": "Koilositosis"
     },
     {
      "label": "D",
@@ -11309,7 +11309,7 @@
     },
     {
      "label": "D",
-     "text": "Memiliki lapisan peptidoglikan tipis yang diliputi membran luar (outer membrane)"
+     "text": "Memiliki lapisan peptidoglikan tipis yang diliputi membran luar"
     },
     {
      "label": "E",
@@ -11351,7 +11351,7 @@
     },
     {
      "label": "C",
-     "text": "Endotoksin pada membran luar (outer membrane) bakteri Gram negatif"
+     "text": "Endotoksin pada membran luar bakteri Gram negatif"
     },
     {
      "label": "D",
@@ -11389,7 +11389,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Menghasilkan enzim litik dan toksin eksfoliatif (A-B)"
+     "text": "Menghasilkan enzim litik dan toksin eksfoliatif"
     },
     {
      "label": "B",
@@ -11409,7 +11409,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Staphylococcus aureus merusak jaringan kulit melalui berbagai enzim litik dan toksin seperti toksin eksfoliatif yang membelah desmoglein-1 pada epidermis serta menimbulkan lesi purulen.",
+   "explanation": "Jawaban lengkap: Menghasilkan enzim litik dan toksin eksfoliatif (A-B). Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Staphylococcus aureus merusak jaringan kulit melalui berbagai enzim litik dan toksin seperti toksin eksfoliatif yang membelah desmoglein-1 pada epidermis serta menimbulkan lesi purulen.",
    "sources": [
     {
      "kind": "html",
@@ -11435,7 +11435,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Menghasilkan enzim litik (seperti pneumolisin) dan kapsul antifagositik"
+     "text": "Menghasilkan enzim litik dan kapsul antifagositik"
     },
     {
      "label": "B",
@@ -11577,7 +11577,7 @@
     },
     {
      "label": "B",
-     "text": "Tidak memiliki membran inti sel (prokariot)"
+     "text": "Tidak memiliki membran inti sel"
     },
     {
      "label": "C",
@@ -11819,7 +11819,7 @@
     },
     {
      "label": "E",
-     "text": "Disbiosis (gangguan keseimbangan flora normal usus)"
+     "text": "Disbiosis"
     }
    ],
    "answer": "E",
@@ -11865,11 +11865,11 @@
     },
     {
      "label": "E",
-     "text": "Neisseria gonorrhoeae (Gonorrhea)"
+     "text": "Neisseria gonorrhoeae"
     }
    ],
    "answer": "E",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Neisseria gonorrhoeae (bersama Chlamydia trachomatis) merupakan penyebab utama infeksi menular seksual yang sering naik ke traktus genital atas memicu penyakit radang panggul (PID) dan infertilitas.",
+   "explanation": "Jawaban lengkap: Neisseria gonorrhoeae (Gonorrhea). Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Neisseria gonorrhoeae (bersama Chlamydia trachomatis) merupakan penyebab utama infeksi menular seksual yang sering naik ke traktus genital atas memicu penyakit radang panggul (PID) dan infertilitas.",
    "sources": [
     {
      "kind": "html",
@@ -11895,15 +11895,15 @@
    "options": [
     {
      "label": "A",
-     "text": "Peningkatan insiden penyakit serebrovaskular (stroke)"
+     "text": "Peningkatan insiden penyakit serebrovaskular"
     },
     {
      "label": "B",
-     "text": "Human Immunodeficiency Virus (HIV)"
+     "text": "Human Immunodeficiency Virus"
     },
     {
      "label": "C",
-     "text": "Severe Acute Respiratory Syndrome (SARS)"
+     "text": "Severe Acute Respiratory Syndrome"
     },
     {
      "label": "D",
@@ -11911,7 +11911,7 @@
     },
     {
      "label": "E",
-     "text": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+     "text": "Methicillin-resistant Staphylococcus aureus"
     }
    ],
    "answer": "A",
@@ -11987,7 +11987,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Patogen yang endemik pada spesies lain (zoonosis lintas spesies)"
+     "text": "Patogen yang endemik pada spesies lain"
     },
     {
      "label": "B",
@@ -12125,7 +12125,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Simple cyst (kista sederhana)"
+     "text": "Simple cyst"
     },
     {
      "label": "B",
@@ -12321,7 +12321,7 @@
     },
     {
      "label": "D",
-     "text": "Pembedahan (eksisi tumor)"
+     "text": "Pembedahan"
     },
     {
      "label": "E",
@@ -12355,7 +12355,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Tidak memiliki riwayat menyusui (atau nulipara)"
+     "text": "Tidak memiliki riwayat menyusui"
     },
     {
      "label": "B",
@@ -12375,7 +12375,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Nulipara dan tidak menyusui meningkatkan paparan estrogen endogen kumulatif sehingga menjadi faktor risiko epidemiologis penting karsinoma payudara, sedangkan menarke lambat dan menopause dini bersifat protektif.",
+   "explanation": "Jawaban lengkap: Tidak memiliki riwayat menyusui (atau nulipara). Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Nulipara dan tidak menyusui meningkatkan paparan estrogen endogen kumulatif sehingga menjadi faktor risiko epidemiologis penting karsinoma payudara, sedangkan menarke lambat dan menopause dini bersifat protektif.",
    "sources": [
     {
      "kind": "html",
@@ -12502,7 +12502,7 @@
     },
     {
      "label": "C",
-     "text": "Warna putih, batas jelas, berbentuk plak (plaque), disertai hiperkeratosis"
+     "text": "Warna putih, batas jelas, berbentuk plak, disertai hiperkeratosis"
     },
     {
      "label": "D",
@@ -12514,7 +12514,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Leukoplakia rongga mulut secara klinis berupa plak berwarna putih berbatas jelas yang tidak dapat dikerok, dengan gambaran histopatologi bervariasi dari hiperkeratosis hingga displasia epitel skuamosa.",
+   "explanation": "Jawaban lengkap: Warna putih, batas jelas, berbentuk plak (plaque), disertai hiperkeratosis. Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Leukoplakia rongga mulut secara klinis berupa plak berwarna putih berbatas jelas yang tidak dapat dikerok, dengan gambaran histopatologi bervariasi dari hiperkeratosis hingga displasia epitel skuamosa.",
    "sources": [
     {
      "kind": "html",
@@ -12548,7 +12548,7 @@
     },
     {
      "label": "C",
-     "text": "Adenocarcinoma (NOS)"
+     "text": "Adenocarcinoma"
     },
     {
      "label": "D",
@@ -12724,7 +12724,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Leukoplakia rongga mulut dan canker sores (stomatitis aftosa)"
+     "text": "Leukoplakia rongga mulut dan canker sores"
     },
     {
      "label": "B",
@@ -12770,7 +12770,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Pelebaran vena submukosa yang berkelok-kelok (varises esofagus) dengan ruptur dinding"
+     "text": "Pelebaran vena submukosa yang berkelok-kelok dengan ruptur dinding"
     },
     {
      "label": "B",
@@ -13100,7 +13100,7 @@
     },
     {
      "label": "C",
-     "text": "Adhesi (perlengketan) pascaoperasi"
+     "text": "Adhesi pascaoperasi"
     },
     {
      "label": "D",
@@ -13242,7 +13242,7 @@
     },
     {
      "label": "D",
-     "text": "Sindrom iritasi usus (IBS)"
+     "text": "Sindrom iritasi usus"
     },
     {
      "label": "E",
@@ -13280,7 +13280,7 @@
     },
     {
      "label": "B",
-     "text": "Irritable bowel syndrome (IBS)"
+     "text": "Irritable bowel syndrome"
     },
     {
      "label": "C",
@@ -13415,11 +13415,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Peningkatan Carcinoembryonic Antigen (CEA)"
+     "text": "Peningkatan Carcinoembryonic Antigen"
     },
     {
      "label": "B",
-     "text": "Peningkatan Alkaline Phosphatase (ALP)"
+     "text": "Peningkatan Alkaline Phosphatase"
     },
     {
      "label": "C",
@@ -13561,7 +13561,7 @@
     },
     {
      "label": "C",
-     "text": "Kanker rektum (rectal cancer)"
+     "text": "Kanker rektum"
     },
     {
      "label": "D",
@@ -13573,7 +13573,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Perdarahan rektal darah segar pada usia 50 tahun disertai terabanya massa keras pada dinding rektum saat colok dubur paling mengarah pada kanker rektum.",
+   "explanation": "Jawaban lengkap: Kanker rektum (rectal cancer). Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Perdarahan rektal darah segar pada usia 50 tahun disertai terabanya massa keras pada dinding rektum saat colok dubur paling mengarah pada kanker rektum.",
    "sources": [
     {
      "kind": "html",
@@ -13645,7 +13645,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Degenerasi lemak hepar (steatosis hepatis)"
+     "text": "Degenerasi lemak hepar"
     },
     {
      "label": "B",
@@ -13691,7 +13691,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Steatosis hepar (fatty liver)"
+     "text": "Steatosis hepar"
     },
     {
      "label": "B",
@@ -13711,7 +13711,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hati berperan dalam metabolisme, pembentukan empedu, dan sintesis protein; kerusakan pada komponen berbeda menimbulkan pola penyakit yang berbeda pula. Vakuola lemak intraseluler jernih berukuran besar yang mendesak inti hepatosit ke tepi menyerupai sel adiposit merupakan gambaran klasik steatosis makrovesikular hepar.",
+   "explanation": "Jawaban lengkap: Steatosis hepar (fatty liver). Hati berperan dalam metabolisme, pembentukan empedu, dan sintesis protein; kerusakan pada komponen berbeda menimbulkan pola penyakit yang berbeda pula. Vakuola lemak intraseluler jernih berukuran besar yang mendesak inti hepatosit ke tepi menyerupai sel adiposit merupakan gambaran klasik steatosis makrovesikular hepar.",
    "sources": [
     {
      "kind": "html",
@@ -13738,7 +13738,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Penyalahgunaan alkohol (alcoholic hepatitis)"
+     "text": "Penyalahgunaan alkohol"
     },
     {
      "label": "B",
@@ -13758,7 +13758,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hati berperan dalam metabolisme, pembentukan empedu, dan sintesis protein; kerusakan pada komponen berbeda menimbulkan pola penyakit yang berbeda pula. Trias histopatologi berupa infiltrasi neutrofil, badan Mallory-Denk eosinofilik (filamen keratin), dan fibrosis perivenular/perisinusoidal (chicken-wire fibrosis) sangat khas untuk hepatitis alkoholik.",
+   "explanation": "Jawaban lengkap: Penyalahgunaan alkohol (alcoholic hepatitis). Hati berperan dalam metabolisme, pembentukan empedu, dan sintesis protein; kerusakan pada komponen berbeda menimbulkan pola penyakit yang berbeda pula. Trias histopatologi berupa infiltrasi neutrofil, badan Mallory-Denk eosinofilik (filamen keratin), dan fibrosis perivenular/perisinusoidal (chicken-wire fibrosis) sangat khas untuk hepatitis alkoholik.",
    "sources": [
     {
      "kind": "html",
@@ -13792,7 +13792,7 @@
     },
     {
      "label": "C",
-     "text": "Pemberian air susu ibu (ASI)"
+     "text": "Pemberian air susu ibu"
     },
     {
      "label": "D",
@@ -13830,7 +13830,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Transformasi sel stelata (sel Ito) menjadi miofibroblas"
+     "text": "Transformasi sel stelata menjadi miofibroblas"
     },
     {
      "label": "B",
@@ -13972,7 +13972,7 @@
     },
     {
      "label": "B",
-     "text": "Eritema palmaris (dan spider angioma)"
+     "text": "Eritema palmaris"
     },
     {
      "label": "C",
@@ -14014,11 +14014,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Blood urea nitrogen (BUN)"
+     "text": "Blood urea nitrogen"
     },
     {
      "label": "B",
-     "text": "Alkaline phosphatase (ALP)"
+     "text": "Alkaline phosphatase"
     },
     {
      "label": "C",
@@ -14026,7 +14026,7 @@
     },
     {
      "label": "D",
-     "text": "Alanine aminotransferase (ALT)"
+     "text": "Alanine aminotransferase"
     },
     {
      "label": "E",
@@ -14061,7 +14061,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Hepatocellular carcinoma (HCC)"
+     "text": "Hepatocellular carcinoma"
     },
     {
      "label": "B",
@@ -14111,7 +14111,7 @@
     },
     {
      "label": "B",
-     "text": "Metastasis jauh (ke paru dan otak), gagal hati, atau perdarahan varises"
+     "text": "Metastasis jauh, gagal hati, atau perdarahan varises"
     },
     {
      "label": "C",
@@ -14166,7 +14166,7 @@
     },
     {
      "label": "D",
-     "text": "Dubin-Johnson syndrome (kelainan genetik metabolisme bilirubin)"
+     "text": "Dubin-Johnson syndrome"
     },
     {
      "label": "E",
@@ -14174,7 +14174,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Hati berperan dalam metabolisme, pembentukan empedu, dan sintesis protein; kerusakan pada komponen berbeda menimbulkan pola penyakit yang berbeda pula. Ikterus tanpa tanda obstruksi bilier (ALP normal) maupun infeksi hepatitis virus yang berkaitan dengan gangguan ekskresi bilirubin herediter sesuai dengan sindrom Dubin-Johnson (defek transporter MRP2).",
+   "explanation": "Jawaban lengkap: Dubin-Johnson syndrome (kelainan genetik metabolisme bilirubin). Hati berperan dalam metabolisme, pembentukan empedu, dan sintesis protein; kerusakan pada komponen berbeda menimbulkan pola penyakit yang berbeda pula. Ikterus tanpa tanda obstruksi bilier (ALP normal) maupun infeksi hepatitis virus yang berkaitan dengan gangguan ekskresi bilirubin herediter sesuai dengan sindrom Dubin-Johnson (defek transporter MRP2).",
    "sources": [
     {
      "kind": "html",
@@ -14246,7 +14246,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Penggunaan kontrasepsi oral (estrogen)"
+     "text": "Penggunaan kontrasepsi oral"
     },
     {
      "label": "B",
@@ -14292,7 +14292,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Batu empedu (kolelitiasis/koledokolitiasis)"
+     "text": "Batu empedu"
     },
     {
      "label": "B",
@@ -14312,7 +14312,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hati berperan dalam metabolisme, pembentukan empedu, dan sintesis protein; kerusakan pada komponen berbeda menimbulkan pola penyakit yang berbeda pula. Ikterus dengan dominasi bilirubin terkonjugasi, peningkatan ALP, hiperkolesterolemia, dan nyeri kuadran kanan atas merupakan gambaran kolestasis ekstrahepatik yang paling sering disebabkan batu saluran empedu.",
+   "explanation": "Jawaban lengkap: Batu empedu (kolelitiasis/koledokolitiasis). Hati berperan dalam metabolisme, pembentukan empedu, dan sintesis protein; kerusakan pada komponen berbeda menimbulkan pola penyakit yang berbeda pula. Ikterus dengan dominasi bilirubin terkonjugasi, peningkatan ALP, hiperkolesterolemia, dan nyeri kuadran kanan atas merupakan gambaran kolestasis ekstrahepatik yang paling sering disebabkan batu saluran empedu.",
    "sources": [
     {
      "kind": "html",
@@ -14430,7 +14430,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Alanine aminotransferase (ALT)"
+     "text": "Alanine aminotransferase"
     },
     {
      "label": "B",
@@ -14442,11 +14442,11 @@
     },
     {
      "label": "D",
-     "text": "Amilase (dan lipase) serum"
+     "text": "Amilase serum"
     },
     {
      "label": "E",
-     "text": "Creatine kinase (CK-MB)"
+     "text": "Creatine kinase"
     }
    ],
    "answer": "D",
@@ -14622,7 +14622,7 @@
     },
     {
      "label": "C",
-     "text": "Diabetes mellitus (serta gangguan endokrin/malnutrisi)"
+     "text": "Diabetes mellitus"
     },
     {
      "label": "D",
@@ -14634,7 +14634,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Penyakit tulang dan jaringan lunak perlu dibedakan berdasarkan jenis matriks, sel asal, serta pola pertumbuhan atau kerusakannya. Osteoporosis sekunder dapat dipicu oleh berbagai penyakit sistemik seperti gangguan endokrin (termasuk diabetes mellitus dan hiperkortisolisme), malnutrisi, keganasan, atau penggunaan kortikosteroid jangka panjang.",
+   "explanation": "Jawaban lengkap: Diabetes mellitus (serta gangguan endokrin/malnutrisi). Penyakit tulang dan jaringan lunak perlu dibedakan berdasarkan jenis matriks, sel asal, serta pola pertumbuhan atau kerusakannya. Osteoporosis sekunder dapat dipicu oleh berbagai penyakit sistemik seperti gangguan endokrin (termasuk diabetes mellitus dan hiperkortisolisme), malnutrisi, keganasan, atau penggunaan kortikosteroid jangka panjang.",
    "sources": [
     {
      "kind": "html",
@@ -14722,7 +14722,7 @@
     },
     {
      "label": "E",
-     "text": "Spondilitis tuberkulosa (Pott disease)"
+     "text": "Spondilitis tuberkulosa"
     }
    ],
    "answer": "E",
@@ -14890,7 +14890,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Neoplasma jinak dan nyeri khas mereda dengan NSAID (aspirin)"
+     "text": "Neoplasma jinak dan nyeri khas mereda dengan NSAID"
     },
     {
      "label": "B",
@@ -15124,7 +15124,7 @@
     },
     {
      "label": "B",
-     "text": "Bakteri Gram negatif yang berasal dari traktus gastrointestinal (seperti E. coli)"
+     "text": "Bakteri Gram negatif yang berasal dari traktus gastrointestinal"
     },
     {
      "label": "C",
@@ -15140,7 +15140,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Ginjal menggabungkan fungsi filtrasi glomerulus dan pengolahan zat oleh tubulus; lokasi cedera membantu menjelaskan perubahan darah maupun urin. Lebih dari 85% kasus pielonefritis disebabkan oleh infeksi asendens bakteri batang Gram negatif penghuni flora normal saluran cerna, terutama Escherichia coli.",
+   "explanation": "Jawaban lengkap: Bakteri Gram negatif yang berasal dari traktus gastrointestinal (seperti E. coli). Ginjal menggabungkan fungsi filtrasi glomerulus dan pengolahan zat oleh tubulus; lokasi cedera membantu menjelaskan perubahan darah maupun urin. Lebih dari 85% kasus pielonefritis disebabkan oleh infeksi asendens bakteri batang Gram negatif penghuni flora normal saluran cerna, terutama Escherichia coli.",
    "sources": [
     {
      "kind": "html",
@@ -15166,7 +15166,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Ginjal (kaliks dan pelvis renalis)"
+     "text": "Ginjal"
     },
     {
      "label": "B",
@@ -15186,7 +15186,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Ginjal menggabungkan fungsi filtrasi glomerulus dan pengolahan zat oleh tubulus; lokasi cedera membantu menjelaskan perubahan darah maupun urin. Sebagian besar batu saluran kemih (urolitiasis) pertama kali terbentuk dan mengendap di kaliks serta pelvis renalis sebelum bermigrasi ke ureter atau kandung kemih.",
+   "explanation": "Jawaban lengkap: Ginjal (kaliks dan pelvis renalis). Ginjal menggabungkan fungsi filtrasi glomerulus dan pengolahan zat oleh tubulus; lokasi cedera membantu menjelaskan perubahan darah maupun urin. Sebagian besar batu saluran kemih (urolitiasis) pertama kali terbentuk dan mengendap di kaliks serta pelvis renalis sebelum bermigrasi ke ureter atau kandung kemih.",
    "sources": [
     {
      "kind": "html",
@@ -15308,7 +15308,7 @@
     },
     {
      "label": "B",
-     "text": "Podosit (sel epitel viseral glomerulus)"
+     "text": "Podosit"
     },
     {
      "label": "C",
@@ -15354,7 +15354,7 @@
     },
     {
      "label": "B",
-     "text": "Lipiduria (dan hiperlipidemia)"
+     "text": "Lipiduria"
     },
     {
      "label": "C",
@@ -15370,7 +15370,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Ginjal menggabungkan fungsi filtrasi glomerulus dan pengolahan zat oleh tubulus; lokasi cedera membantu menjelaskan perubahan darah maupun urin. Kompensasi hati atas hipoalbuminemia meningkatkan sintesis lipoprotein menyebabkan hiperlipidemia, dan kebocoran lipid ke urin membentuk lipiduria (oval fat bodies) yang khas pada sindrom nefrotik.",
+   "explanation": "Jawaban lengkap: Lipiduria (dan hiperlipidemia). Ginjal menggabungkan fungsi filtrasi glomerulus dan pengolahan zat oleh tubulus; lokasi cedera membantu menjelaskan perubahan darah maupun urin. Kompensasi hati atas hipoalbuminemia meningkatkan sintesis lipoprotein menyebabkan hiperlipidemia, dan kebocoran lipid ke urin membentuk lipiduria (oval fat bodies) yang khas pada sindrom nefrotik.",
    "sources": [
     {
      "kind": "html",
@@ -15408,7 +15408,7 @@
     },
     {
      "label": "D",
-     "text": "Proteinuria masif (> 3,5 g/hari)"
+     "text": "Proteinuria masif"
     },
     {
      "label": "E",
@@ -15488,7 +15488,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Nefritis herediter (sindrom Alport)"
+     "text": "Nefritis herediter"
     },
     {
      "label": "B",
@@ -15496,7 +15496,7 @@
     },
     {
      "label": "C",
-     "text": "Penyakit Berger (IgA nefropati)"
+     "text": "Penyakit Berger"
     },
     {
      "label": "D",
@@ -15504,7 +15504,7 @@
     },
     {
      "label": "E",
-     "text": "Penyakit perubahan minimal (minimal change disease)"
+     "text": "Penyakit perubahan minimal"
     }
    ],
    "answer": "C",
@@ -15593,7 +15593,7 @@
     },
     {
      "label": "D",
-     "text": "Konsumsi tembakau (merokok)"
+     "text": "Konsumsi tembakau"
     },
     {
      "label": "E",
@@ -15765,7 +15765,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Gangguan faktor hormonal (MIS/androgen) atau anomali mekanis jalur kanalis inguinalis"
+     "text": "Gangguan faktor hormonal atau anomali mekanis jalur kanalis inguinalis"
     },
     {
      "label": "B",
@@ -15785,7 +15785,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kelainan urogenital dinilai dengan menghubungkan organ asal, morfologi jaringan, dan dampaknya terhadap fungsi saluran kemih atau reproduksi. Penurunan testis terjadi dalam fase transabdominal (dipengaruhi MIS/INSL3) dan inguinoskrotal (dipengaruhi androgen), sehingga kriptorkidisme berkaitan dengan gangguan hormonal tersebut atau anomali mekanis kanalis inguinalis.",
+   "explanation": "Jawaban lengkap: Gangguan faktor hormonal (MIS/androgen) atau anomali mekanis jalur kanalis inguinalis. Kelainan urogenital dinilai dengan menghubungkan organ asal, morfologi jaringan, dan dampaknya terhadap fungsi saluran kemih atau reproduksi. Penurunan testis terjadi dalam fase transabdominal (dipengaruhi MIS/INSL3) dan inguinoskrotal (dipengaruhi androgen), sehingga kriptorkidisme berkaitan dengan gangguan hormonal tersebut atau anomali mekanis kanalis inguinalis.",
    "sources": [
     {
      "kind": "html",
@@ -15823,7 +15823,7 @@
     },
     {
      "label": "D",
-     "text": "Hidrokel (hydrocele)"
+     "text": "Hidrokel"
     },
     {
      "label": "E",
@@ -15831,7 +15831,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kelainan urogenital dinilai dengan menghubungkan organ asal, morfologi jaringan, dan dampaknya terhadap fungsi saluran kemih atau reproduksi. Hidrokel adalah akumulasi cairan serosa jernih di dalam rongga tunika vaginalis yang merupakan penyebab non-neoplastik tersering pembesaran skrotum.",
+   "explanation": "Jawaban lengkap: Hidrokel (hydrocele). Kelainan urogenital dinilai dengan menghubungkan organ asal, morfologi jaringan, dan dampaknya terhadap fungsi saluran kemih atau reproduksi. Hidrokel adalah akumulasi cairan serosa jernih di dalam rongga tunika vaginalis yang merupakan penyebab non-neoplastik tersering pembesaran skrotum.",
    "sources": [
     {
      "kind": "html",
@@ -15873,7 +15873,7 @@
     },
     {
      "label": "E",
-     "text": "Jamur dermatofita (Tinea kruris)"
+     "text": "Jamur dermatofita"
     }
    ],
    "answer": "E",
@@ -15903,7 +15903,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Chlamydia trachomatis (atau Escherichia coli pada usia lebih tua)"
+     "text": "Chlamydia trachomatis"
     },
     {
      "label": "B",
@@ -15923,7 +15923,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kelainan urogenital dinilai dengan menghubungkan organ asal, morfologi jaringan, dan dampaknya terhadap fungsi saluran kemih atau reproduksi. Epididimo-orkitis pada pria dewasa muda/aktif seksual paling sering disebabkan IMS seperti Chlamydia trachomatis dan Neisseria gonorrhoeae, sedangkan pada usia lebih tua oleh patogen ISK seperti E. coli.",
+   "explanation": "Jawaban lengkap: Chlamydia trachomatis (atau Escherichia coli pada usia lebih tua). Kelainan urogenital dinilai dengan menghubungkan organ asal, morfologi jaringan, dan dampaknya terhadap fungsi saluran kemih atau reproduksi. Epididimo-orkitis pada pria dewasa muda/aktif seksual paling sering disebabkan IMS seperti Chlamydia trachomatis dan Neisseria gonorrhoeae, sedangkan pada usia lebih tua oleh patogen ISK seperti E. coli.",
    "sources": [
     {
      "kind": "html",
@@ -15949,11 +15949,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Bowen disease (atau eritroplasia Queyrat)"
+     "text": "Bowen disease"
     },
     {
      "label": "B",
-     "text": "Ulkus mole (soft chancre)"
+     "text": "Ulkus mole"
     },
     {
      "label": "C",
@@ -16041,7 +16041,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Nodular hyperplasia prostat (BPH)"
+     "text": "Nodular hyperplasia prostat"
     },
     {
      "label": "B",
@@ -16091,7 +16091,7 @@
     },
     {
      "label": "B",
-     "text": "Zona transisional (dan periuretral)"
+     "text": "Zona transisional"
     },
     {
      "label": "C",
@@ -16229,7 +16229,7 @@
     },
     {
      "label": "B",
-     "text": "Koilosit (disertai papilomatosis dan akantosis)"
+     "text": "Koilosit"
     },
     {
      "label": "C",
@@ -16245,7 +16245,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Gambaran histopatologi khas infeksi HPV pada kondiloma akuminata adalah koilosit (vakuolisasi perinuklear dengan inti hiperkromatik keriput) disertai papilomatosis, akantosis, dan hiperkeratosis.",
+   "explanation": "Jawaban lengkap: Koilosit (disertai papilomatosis dan akantosis). Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Gambaran histopatologi khas infeksi HPV pada kondiloma akuminata adalah koilosit (vakuolisasi perinuklear dengan inti hiperkromatik keriput) disertai papilomatosis, akantosis, dan hiperkeratosis.",
    "sources": [
     {
      "kind": "html",
@@ -16409,11 +16409,11 @@
    "options": [
     {
      "label": "A",
-     "text": "LSIL (CIN I)"
+     "text": "LSIL"
     },
     {
      "label": "B",
-     "text": "HSIL / Carcinoma in situ (CIN III)"
+     "text": "HSIL / Carcinoma in situ"
     },
     {
      "label": "C",
@@ -16455,7 +16455,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Karsinoma serviks (Squamous cell carcinoma)"
+     "text": "Karsinoma serviks"
     },
     {
      "label": "B",
@@ -16475,7 +16475,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Massa eksofitik kemerahan, rapuh, mudah berdarah, dan berulserasi di sekitar ostium ektoserviks merupakan gambaran makroskopis klasik karsinoma sel skuamosa serviks invasif.",
+   "explanation": "Jawaban lengkap: Karsinoma serviks (Squamous cell carcinoma). Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Massa eksofitik kemerahan, rapuh, mudah berdarah, dan berulserasi di sekitar ostium ektoserviks merupakan gambaran makroskopis klasik karsinoma sel skuamosa serviks invasif.",
    "sources": [
     {
      "kind": "html",
@@ -16640,7 +16640,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Obesitas merupakan salah satu faktor risiko utama (karena kelebihan estrogen)"
+     "text": "Obesitas merupakan salah satu faktor risiko utama"
     },
     {
      "label": "B",
@@ -16660,7 +16660,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Hiperplasia endometrium dipicu oleh stimulasi estrogen berkepanjangan tanpa imbangan progesteron (unopposed estrogen), dan obesitas merupakan faktor risiko utama akibat aromatisasi androgen di jaringan adiposa.",
+   "explanation": "Jawaban lengkap: Obesitas merupakan salah satu faktor risiko utama (karena kelebihan estrogen). Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Hiperplasia endometrium dipicu oleh stimulasi estrogen berkepanjangan tanpa imbangan progesteron (unopposed estrogen), dan obesitas merupakan faktor risiko utama akibat aromatisasi androgen di jaringan adiposa.",
    "sources": [
     {
      "kind": "html",
@@ -16779,7 +16779,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Selalu muncul sebagai nodul tunggal (soliter)"
+     "text": "Selalu muncul sebagai nodul tunggal"
     },
     {
      "label": "B",
@@ -16829,7 +16829,7 @@
     },
     {
      "label": "B",
-     "text": "Ruptur kehamilan ektopik tuba (kehamilan ektopik terganggu)"
+     "text": "Ruptur kehamilan ektopik tuba"
     },
     {
      "label": "C",
@@ -16845,7 +16845,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Nyeri perut kanan bawah mendadak disertai syok hipovolemik (hipotensi, takikardia, pingsan) dan perdarahan pervaginam pada wanita usia subur sangat khas untuk ruptur kehamilan ektopik tuba.",
+   "explanation": "Jawaban lengkap: Ruptur kehamilan ektopik tuba (kehamilan ektopik terganggu). Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Nyeri perut kanan bawah mendadak disertai syok hipovolemik (hipotensi, takikardia, pingsan) dan perdarahan pervaginam pada wanita usia subur sangat khas untuk ruptur kehamilan ektopik tuba.",
    "sources": [
     {
      "kind": "html",
@@ -16871,7 +16871,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Riwayat penyakit radang panggul (salpingitis/PID) dan perlengketan tuba"
+     "text": "Riwayat penyakit radang panggul dan perlengketan tuba"
     },
     {
      "label": "B",
@@ -16963,7 +16963,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Beta-hCG (human chorionic gonadotropin)"
+     "text": "Beta-hCG"
     },
     {
      "label": "B",
@@ -16975,15 +16975,15 @@
     },
     {
      "label": "D",
-     "text": "Follicle-stimulating hormone (FSH)"
+     "text": "Follicle-stimulating hormone"
     },
     {
      "label": "E",
-     "text": "Hormon paratiroid (PTH)"
+     "text": "Hormon paratiroid"
     }
    ],
    "answer": "A",
-   "explanation": "Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Mola hidatidosa ditandai proliferasi trofoblas berlebihan sehingga menghasilkan kadar beta-hCG serum yang sangat tinggi jauh melampaui kehamilan normal.",
+   "explanation": "Jawaban lengkap: Beta-hCG (human chorionic gonadotropin). Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Mola hidatidosa ditandai proliferasi trofoblas berlebihan sehingga menghasilkan kadar beta-hCG serum yang sangat tinggi jauh melampaui kehamilan normal.",
    "sources": [
     {
      "kind": "html",
@@ -17059,7 +17059,7 @@
     },
     {
      "label": "B",
-     "text": "Kista teratoma matur (kista dermoid)"
+     "text": "Kista teratoma matur"
     },
     {
      "label": "C",
@@ -17105,7 +17105,7 @@
     },
     {
      "label": "B",
-     "text": "Teratoma matur kistik (kista dermoid)"
+     "text": "Teratoma matur kistik"
     },
     {
      "label": "C",
@@ -17147,7 +17147,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Papillary cystadenoma ovarii (atau papillary cystadenocarcinoma bila ganas/invasif)"
+     "text": "Papillary cystadenoma ovarii"
     },
     {
      "label": "B",
@@ -17167,7 +17167,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Massa kistik ovarium dengan banyak proyeksi papilar ke lumen mencirikan papillary cystadenoma ovarii, atau papillary cystadenocarcinoma apabila ditemukan invasi stroma.",
+   "explanation": "Jawaban lengkap: Papillary cystadenoma ovarii (atau papillary cystadenocarcinoma bila ganas/invasif). Jaringan reproduksi perempuan dipengaruhi siklus hormon; perubahan fisiologis perlu dibedakan dari peradangan, kelainan kehamilan, atau neoplasia. Massa kistik ovarium dengan banyak proyeksi papilar ke lumen mencirikan papillary cystadenoma ovarii, atau papillary cystadenocarcinoma apabila ditemukan invasi stroma.",
    "sources": [
     {
      "kind": "html",
@@ -17206,7 +17206,7 @@
     },
     {
      "label": "D",
-     "text": "Jaringan fibrosis (parut kolagen)"
+     "text": "Jaringan fibrosis"
     },
     {
      "label": "E",
@@ -17240,7 +17240,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Jejas endotel kronis (chronic endothelial injury)"
+     "text": "Jejas endotel kronis"
     },
     {
      "label": "B",
@@ -17260,7 +17260,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penyakit jantung dapat mengganggu aliran koroner, katup, maupun fungsi otot; lokasi kerusakan menentukan mekanisme gangguan pompa atau perfusi. Menurut hipotesis response-to-injury, aterogenesis diawali oleh jejas dan disfungsi endotel kronis akibat hiperlipidemia, hipertensi, rokok, atau aliran turbulen.",
+   "explanation": "Jawaban lengkap: Jejas endotel kronis (chronic endothelial injury). Penyakit jantung dapat mengganggu aliran koroner, katup, maupun fungsi otot; lokasi kerusakan menentukan mekanisme gangguan pompa atau perfusi. Menurut hipotesis response-to-injury, aterogenesis diawali oleh jejas dan disfungsi endotel kronis akibat hiperlipidemia, hipertensi, rokok, atau aliran turbulen.",
    "sources": [
     {
      "kind": "html",
@@ -17532,11 +17532,11 @@
     },
     {
      "label": "E",
-     "text": "Fenomena Raynaud (Raynaud phenomenon)"
+     "text": "Fenomena Raynaud"
     }
    ],
    "answer": "E",
-   "explanation": "Penyakit jantung dapat mengganggu aliran koroner, katup, maupun fungsi otot; lokasi kerusakan menentukan mekanisme gangguan pompa atau perfusi. Fenomena Raynaud ditandai vasospasme paroksismal arteri kecil ekstremitas akibat paparan dingin, menyebabkan perubahan warna jari pucat, sianosis, lalu normal kembali saat hangat.",
+   "explanation": "Jawaban lengkap: Fenomena Raynaud (Raynaud phenomenon). Penyakit jantung dapat mengganggu aliran koroner, katup, maupun fungsi otot; lokasi kerusakan menentukan mekanisme gangguan pompa atau perfusi. Fenomena Raynaud ditandai vasospasme paroksismal arteri kecil ekstremitas akibat paparan dingin, menyebabkan perubahan warna jari pucat, sianosis, lalu normal kembali saat hangat.",
    "sources": [
     {
      "kind": "html",
@@ -17624,11 +17624,11 @@
     },
     {
      "label": "E",
-     "text": "Gagal jantung kiri (left heart failure)"
+     "text": "Gagal jantung kiri"
     }
    ],
    "answer": "E",
-   "explanation": "Penyakit jantung dapat mengganggu aliran koroner, katup, maupun fungsi otot; lokasi kerusakan menentukan mekanisme gangguan pompa atau perfusi. Ortopnea, paroxysmal nocturnal dyspnea, hemoptisis, dan ronki basah paru mencerminkan kongesti serta edema paru akibat kegagalan pompa ventrikel kiri.",
+   "explanation": "Jawaban lengkap: Gagal jantung kiri (left heart failure). Penyakit jantung dapat mengganggu aliran koroner, katup, maupun fungsi otot; lokasi kerusakan menentukan mekanisme gangguan pompa atau perfusi. Ortopnea, paroxysmal nocturnal dyspnea, hemoptisis, dan ronki basah paru mencerminkan kongesti serta edema paru akibat kegagalan pompa ventrikel kiri.",
    "sources": [
     {
      "kind": "html",
@@ -17704,7 +17704,7 @@
     },
     {
      "label": "B",
-     "text": "Acute Respiratory Distress Syndrome (ARDS)"
+     "text": "Acute Respiratory Distress Syndrome"
     },
     {
      "label": "C",
@@ -18030,7 +18030,7 @@
     },
     {
      "label": "C",
-     "text": "Atelektasis resorptif (obstruktif)"
+     "text": "Atelektasis resorptif"
     },
     {
      "label": "D",
@@ -18161,7 +18161,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Perubahan jaringan paru menjadi jaringan ikat fibrosa (atau rongga abses penuh neutrofil dan fibrosis dinding)"
+     "text": "Perubahan jaringan paru menjadi jaringan ikat fibrosa"
     },
     {
      "label": "B",
@@ -18181,7 +18181,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penyakit respirasi dapat mengenai saluran napas atau parenkim paru; pola cedera membantu menjelaskan gangguan ventilasi dan pertukaran gas. Infeksi paru kronik berat seperti abses paru dengan fistula bronkopleura menimbulkan rongga nekrotik penuh neutrofil yang dikelilingi fibrosis jaringan ikat dindingnya.",
+   "explanation": "Jawaban lengkap: Perubahan jaringan paru menjadi jaringan ikat fibrosa (atau rongga abses penuh neutrofil dan fibrosis dinding). Penyakit respirasi dapat mengenai saluran napas atau parenkim paru; pola cedera membantu menjelaskan gangguan ventilasi dan pertukaran gas. Infeksi paru kronik berat seperti abses paru dengan fistula bronkopleura menimbulkan rongga nekrotik penuh neutrofil yang dikelilingi fibrosis jaringan ikat dindingnya.",
    "sources": [
     {
      "kind": "html",
@@ -18207,7 +18207,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Singer's nodule (nodul reaktif pita suara)"
+     "text": "Singer's nodule"
     },
     {
      "label": "B",
@@ -18258,7 +18258,7 @@
     },
     {
      "label": "B",
-     "text": "Robekan pada vena jembatan (bridging veins)"
+     "text": "Robekan pada vena jembatan"
     },
     {
      "label": "C",
@@ -18316,11 +18316,11 @@
     },
     {
      "label": "E",
-     "text": "Ruang subaraknoid (subarachnoid space)"
+     "text": "Ruang subaraknoid"
     }
    ],
    "answer": "E",
-   "explanation": "Ruptur aneurisma sakular (berry aneurysm) di sirkulus Willisi merupakan penyebab tersering perdarahan subaraknoid spontan non-traumatik. Perdarahan ini berada di ruang antara araknoid dan pia mater, sehingga darah dapat bercampur dengan cairan serebrospinal dan menimbulkan nyeri kepala mendadak yang sangat berat.",
+   "explanation": "Jawaban lengkap: Ruang subaraknoid (subarachnoid space). Ruptur aneurisma sakular (berry aneurysm) di sirkulus Willisi merupakan penyebab tersering perdarahan subaraknoid spontan non-traumatik. Perdarahan ini berada di ruang antara araknoid dan pia mater, sehingga darah dapat bercampur dengan cairan serebrospinal dan menimbulkan nyeri kepala mendadak yang sangat berat.",
    "sources": [
     {
      "kind": "html",
@@ -18362,11 +18362,11 @@
     },
     {
      "label": "E",
-     "text": "Ruptur pembuluh darah kecil akibat hipertensi (hypertensive small vessel rupture)"
+     "text": "Ruptur pembuluh darah kecil akibat hipertensi"
     }
    ],
    "answer": "E",
-   "explanation": "Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Hipertensi kronis merusak arteriol kecil (arteriolosklerosis/mikroaneurisma Charcot-Bouchard) yang mudah ruptur dan menyebabkan perdarahan intraserebral di ganglia basalis.",
+   "explanation": "Jawaban lengkap: Ruptur pembuluh darah kecil akibat hipertensi (hypertensive small vessel rupture). Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Hipertensi kronis merusak arteriol kecil (arteriolosklerosis/mikroaneurisma Charcot-Bouchard) yang mudah ruptur dan menyebabkan perdarahan intraserebral di ganglia basalis.",
    "sources": [
     {
      "kind": "html",
@@ -18408,11 +18408,11 @@
     },
     {
      "label": "E",
-     "text": "Malformasi arteriovenosa (arteriovenous malformation)"
+     "text": "Malformasi arteriovenosa"
     }
    ],
    "answer": "E",
-   "explanation": "Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Malformasi arteriovenosa (AVM) adalah kelainan vaskular berupa jalinan kusut arteri dan vena abnormal tanpa kapiler perantara yang sering memicu kejang atau perdarahan.",
+   "explanation": "Jawaban lengkap: Malformasi arteriovenosa (arteriovenous malformation). Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Malformasi arteriovenosa (AVM) adalah kelainan vaskular berupa jalinan kusut arteri dan vena abnormal tanpa kapiler perantara yang sering memicu kejang atau perdarahan.",
    "sources": [
     {
      "kind": "html",
@@ -18446,7 +18446,7 @@
     },
     {
      "label": "C",
-     "text": "Hidrosefalus non-komunikans (obstruktif)"
+     "text": "Hidrosefalus non-komunikans"
     },
     {
      "label": "D",
@@ -18530,7 +18530,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Granuloma dengan sel epiteloid dan sel datia Langhans (serta eksudat fibrinosa basal)"
+     "text": "Granuloma dengan sel epiteloid dan sel datia Langhans"
     },
     {
      "label": "B",
@@ -18550,7 +18550,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Meningitis tuberkulosa secara histopatologis khas menunjukkan eksudat fibrinosa di basis otak dengan radang granulomatosa berisi sel epiteloid dan sel datia Langhans.",
+   "explanation": "Jawaban lengkap: Granuloma dengan sel epiteloid dan sel datia Langhans (serta eksudat fibrinosa basal). Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Meningitis tuberkulosa secara histopatologis khas menunjukkan eksudat fibrinosa di basis otak dengan radang granulomatosa berisi sel epiteloid dan sel datia Langhans.",
    "sources": [
     {
      "kind": "html",
@@ -18720,7 +18720,7 @@
     },
     {
      "label": "B",
-     "text": "Glioblastoma (glioblastoma multiforme)"
+     "text": "Glioblastoma"
     },
     {
      "label": "C",
@@ -18736,7 +18736,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Glioblastoma (WHO grade 4) khas menunjukkan lesi ring-enhancing pada CT serta sel pleomorfik dengan pseudopalisading necrosis dan proliferasi mikrovaskular.",
+   "explanation": "Jawaban lengkap: Glioblastoma (glioblastoma multiforme). Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Glioblastoma (WHO grade 4) khas menunjukkan lesi ring-enhancing pada CT serta sel pleomorfik dengan pseudopalisading necrosis dan proliferasi mikrovaskular.",
    "sources": [
     {
      "kind": "html",
@@ -18825,11 +18825,11 @@
     },
     {
      "label": "E",
-     "text": "Melanoma koroid (uveal melanoma)"
+     "text": "Melanoma koroid"
     }
    ],
    "answer": "E",
-   "explanation": "Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Melanoma uvea/koroid merupakan tumor ganas intraokular primer tersering pada orang dewasa yang tampak sebagai massa berpigmen di lapisan koroid.",
+   "explanation": "Jawaban lengkap: Melanoma koroid (uveal melanoma). Hubungan antara perubahan struktur dan fungsi membantu menjelaskan mengapa temuan jaringan tertentu mengarah pada diagnosis yang ditanyakan. Melanoma uvea/koroid merupakan tumor ganas intraokular primer tersering pada orang dewasa yang tampak sebagai massa berpigmen di lapisan koroid.",
    "sources": [
     {
      "kind": "html",
@@ -18951,7 +18951,7 @@
     },
     {
      "label": "B",
-     "text": "Dermatitis ekzematosa akut (acute eczematous dermatitis)"
+     "text": "Dermatitis ekzematosa akut"
     },
     {
      "label": "C",
@@ -18967,7 +18967,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Dermatitis ekzematosa akut ditandai edema interseluler epidermis (spongiosis) berat yang memisahkan keratinosit hingga membentuk vesikel atau lepuh intraepidermal.",
+   "explanation": "Jawaban lengkap: Dermatitis ekzematosa akut (acute eczematous dermatitis). Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Dermatitis ekzematosa akut ditandai edema interseluler epidermis (spongiosis) berat yang memisahkan keratinosit hingga membentuk vesikel atau lepuh intraepidermal.",
    "sources": [
     {
      "kind": "html",
@@ -19005,7 +19005,7 @@
     },
     {
      "label": "D",
-     "text": "Neutrofil pada puncak papila dermis (dermal papillae)"
+     "text": "Neutrofil pada puncak papila dermis"
     },
     {
      "label": "E",
@@ -19013,7 +19013,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Dermatitis herpetiformis yang terkait penyakit celiac khas menunjukkan akumulasi neutrofil membentuk mikroabses pada puncak papila dermis disertai deposisi IgA granular.",
+   "explanation": "Jawaban lengkap: Neutrofil pada puncak papila dermis (dermal papillae). Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Dermatitis herpetiformis yang terkait penyakit celiac khas menunjukkan akumulasi neutrofil membentuk mikroabses pada puncak papila dermis disertai deposisi IgA granular.",
    "sources": [
     {
      "kind": "html",
@@ -19043,7 +19043,7 @@
     },
     {
      "label": "B",
-     "text": "Edema pada lapisan dermis (edema interstisial dermis)"
+     "text": "Edema pada lapisan dermis"
     },
     {
      "label": "C",
@@ -19051,7 +19051,7 @@
     },
     {
      "label": "D",
-     "text": "Edema inter-epidermal (spongiosis berat)"
+     "text": "Edema inter-epidermal"
     },
     {
      "label": "E",
@@ -19139,7 +19139,7 @@
     },
     {
      "label": "C",
-     "text": "Kelenjar sebasea dan folikel rambut (unit pilosebasea)"
+     "text": "Kelenjar sebasea dan folikel rambut"
     },
     {
      "label": "D",
@@ -19181,7 +19181,7 @@
     },
     {
      "label": "B",
-     "text": "Limfoma maligna kulit (CTCL / sindrom Sezary)"
+     "text": "Limfoma maligna kulit"
     },
     {
      "label": "C",
@@ -19197,7 +19197,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Eritroderma (eritema dan skuama >90% luas tubuh) merupakan manifestasi klinis klasik dari limfoma sel T kulit (CTCL) khususnya sindrom Sezary.",
+   "explanation": "Jawaban lengkap: Limfoma maligna kulit (CTCL / sindrom Sezary). Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Eritroderma (eritema dan skuama >90% luas tubuh) merupakan manifestasi klinis klasik dari limfoma sel T kulit (CTCL) khususnya sindrom Sezary.",
    "sources": [
     {
      "kind": "html",
@@ -19319,7 +19319,7 @@
     },
     {
      "label": "B",
-     "text": "Nevus Clark (dysplastic nevus)"
+     "text": "Nevus Clark"
     },
     {
      "label": "C",
@@ -19327,7 +19327,7 @@
     },
     {
      "label": "D",
-     "text": "Nevus biru (blue nevus)"
+     "text": "Nevus biru"
     },
     {
      "label": "E",
@@ -19335,7 +19335,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Nevus displastik (Nevus Clark) merupakan lesi melanositik prekursor sekaligus penanda risiko tinggi berkembangnya melanoma maligna. Namun sebagian besar melanoma tidak harus didahului nevus displastik; penilaian lesi memperhatikan perubahan ukuran, bentuk, warna, serta temuan histologi.",
+   "explanation": "Jawaban lengkap: Nevus Clark (dysplastic nevus). Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Nevus displastik (Nevus Clark) merupakan lesi melanositik prekursor sekaligus penanda risiko tinggi berkembangnya melanoma maligna. Namun sebagian besar melanoma tidak harus didahului nevus displastik; penilaian lesi memperhatikan perubahan ukuran, bentuk, warna, serta temuan histologi.",
    "sources": [
     {
      "kind": "html",
@@ -19369,7 +19369,7 @@
     },
     {
      "label": "C",
-     "text": "Dysplastic nevus (Nevus Clark)"
+     "text": "Dysplastic nevus"
     },
     {
      "label": "D",
@@ -19411,7 +19411,7 @@
     },
     {
      "label": "B",
-     "text": "Lentigo maligna (serta superficial spreading & acral lentiginous melanoma)"
+     "text": "Lentigo maligna"
     },
     {
      "label": "C",
@@ -19427,7 +19427,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Lentigo maligna, superficial spreading, dan acral lentiginous melanoma memiliki fase pertumbuhan radial (horizontal) yang jelas di epidermis sebelum menginvasi dermis secara vertikal.",
+   "explanation": "Jawaban lengkap: Lentigo maligna (serta superficial spreading & acral lentiginous melanoma). Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Lentigo maligna, superficial spreading, dan acral lentiginous melanoma memiliki fase pertumbuhan radial (horizontal) yang jelas di epidermis sebelum menginvasi dermis secara vertikal.",
    "sources": [
     {
      "kind": "html",
@@ -19453,11 +19453,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Hanya melanoma datar (flat melanoma) yang dapat tumbuh vertikal"
+     "text": "Hanya melanoma datar yang dapat tumbuh vertikal"
     },
     {
      "label": "B",
-     "text": "Semua tipe melanoma (kecuali nodular melanoma yang langsung vertikal) melewati fase pertumbuhan horizontal lalu vertikal"
+     "text": "Semua tipe melanoma melewati fase pertumbuhan horizontal lalu vertikal"
     },
     {
      "label": "C",
@@ -19473,7 +19473,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Sebagian besar tipe melanoma tumbuh melalui fase radial (horizontal) lalu fase vertikal, kecuali nodular melanoma yang langsung mengalami fase pertumbuhan vertikal.",
+   "explanation": "Jawaban lengkap: Semua tipe melanoma (kecuali nodular melanoma yang langsung vertikal) melewati fase pertumbuhan horizontal lalu vertikal. Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Sebagian besar tipe melanoma tumbuh melalui fase radial (horizontal) lalu fase vertikal, kecuali nodular melanoma yang langsung mengalami fase pertumbuhan vertikal.",
    "sources": [
     {
      "kind": "html",
@@ -19557,7 +19557,7 @@
     },
     {
      "label": "D",
-     "text": "Adanya horn cyst / pseudo-horn cyst (kista keratin)"
+     "text": "Adanya horn cyst / pseudo-horn cyst"
     },
     {
      "label": "E",
@@ -19595,7 +19595,7 @@
     },
     {
      "label": "B",
-     "text": "Karsinoma sel skuamosa (Squamous cell carcinoma)"
+     "text": "Karsinoma sel skuamosa"
     },
     {
      "label": "C",
@@ -19611,7 +19611,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Mutiara keratin (keratin pearl) konsentris dan jembatan interseluler merupakan gambaran khas karsinoma sel skuamosa yang berdiferensiasi baik.",
+   "explanation": "Jawaban lengkap: Karsinoma sel skuamosa (Squamous cell carcinoma). Lesi kulit dibedakan menurut lapisan dan jenis sel yang terlibat, serta pola inflamasi atau pertumbuhannya pada pemeriksaan jaringan. Mutiara keratin (keratin pearl) konsentris dan jembatan interseluler merupakan gambaran khas karsinoma sel skuamosa yang berdiferensiasi baik.",
    "sources": [
     {
      "kind": "html",
@@ -19683,7 +19683,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Toxic multinodular goiter (sindrom Plummer)"
+     "text": "Toxic multinodular goiter"
     },
     {
      "label": "B",
@@ -19695,7 +19695,7 @@
     },
     {
      "label": "D",
-     "text": "Tiroiditis granulomatosa (De Quervain)"
+     "text": "Tiroiditis granulomatosa"
     },
     {
      "label": "E",
@@ -19733,7 +19733,7 @@
     },
     {
      "label": "B",
-     "text": "Tiroiditis granulomatosa (De Quervain)"
+     "text": "Tiroiditis granulomatosa"
     },
     {
      "label": "C",
@@ -19783,7 +19783,7 @@
     },
     {
      "label": "C",
-     "text": "Mudah lelah, intoleransi dingin, dan berat badan naik (gemuk/miksedema)"
+     "text": "Mudah lelah, intoleransi dingin, dan berat badan naik"
     },
     {
      "label": "D",
@@ -19795,7 +19795,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Kelainan endokrin dapat mengubah produksi hormon atau menimbulkan efek massa; hubungan hormon dengan organ sasaran membantu menjelaskan gejala. Kelainan endokrin dapat mengubah produksi hormon atau menimbulkan efek massa; hubungan hormon dengan organ sasaran membantu menjelaskan gejala. Hipotiroidisme menurunkan laju metabolisme basal sehingga menimbulkan kelelahan, intoleransi dingin, bradikardia, penambahan berat badan, dan miksedema.",
+   "explanation": "Jawaban lengkap: Mudah lelah, intoleransi dingin, dan berat badan naik (gemuk/miksedema). Kelainan endokrin dapat mengubah produksi hormon atau menimbulkan efek massa; hubungan hormon dengan organ sasaran membantu menjelaskan gejala. Kelainan endokrin dapat mengubah produksi hormon atau menimbulkan efek massa; hubungan hormon dengan organ sasaran membantu menjelaskan gejala. Hipotiroidisme menurunkan laju metabolisme basal sehingga menimbulkan kelelahan, intoleransi dingin, bradikardia, penambahan berat badan, dan miksedema.",
    "sources": [
     {
      "kind": "html",
@@ -19821,7 +19821,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Hormon tiroid (T4 / tiroksin)"
+     "text": "Hormon tiroid"
     },
     {
      "label": "B",
@@ -19841,7 +19841,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kelainan endokrin dapat mengubah produksi hormon atau menimbulkan efek massa; hubungan hormon dengan organ sasaran membantu menjelaskan gejala. Kretinisme adalah gangguan perkembangan sistem saraf dan rangka berat (perawakan pendek dan disabilitas intelektual) akibat defisiensi hormon tiroid sejak masa janin atau bayi.",
+   "explanation": "Jawaban lengkap: Hormon tiroid (T4 / tiroksin). Kelainan endokrin dapat mengubah produksi hormon atau menimbulkan efek massa; hubungan hormon dengan organ sasaran membantu menjelaskan gejala. Kretinisme adalah gangguan perkembangan sistem saraf dan rangka berat (perawakan pendek dan disabilitas intelektual) akibat defisiensi hormon tiroid sejak masa janin atau bayi.",
    "sources": [
     {
      "kind": "html",
@@ -19875,7 +19875,7 @@
     },
     {
      "label": "C",
-     "text": "Kubis, kalsium berlebih, dan singkong (cassava)"
+     "text": "Kubis, kalsium berlebih, dan singkong"
     },
     {
      "label": "D",
@@ -19887,7 +19887,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Kelainan endokrin dapat mengubah produksi hormon atau menimbulkan efek massa; hubungan hormon dengan organ sasaran membantu menjelaskan gejala. Kubis (famili Brassicaceae), singkong (mengandung tiosianat), dan kalsium berlebih bersifat goitrogenik karena menghambat ambilan yodium atau sintesis hormon tiroid.",
+   "explanation": "Jawaban lengkap: Kubis, kalsium berlebih, dan singkong (cassava). Kelainan endokrin dapat mengubah produksi hormon atau menimbulkan efek massa; hubungan hormon dengan organ sasaran membantu menjelaskan gejala. Kubis (famili Brassicaceae), singkong (mengandung tiosianat), dan kalsium berlebih bersifat goitrogenik karena menghambat ambilan yodium atau sintesis hormon tiroid.",
    "sources": [
     {
      "kind": "html",
@@ -20017,7 +20017,7 @@
     },
     {
      "label": "D",
-     "text": "Pertumbuhan tinggi badan sangat cepat (gigantisme)"
+     "text": "Pertumbuhan tinggi badan sangat cepat"
     },
     {
      "label": "E",
@@ -20055,7 +20055,7 @@
     },
     {
      "label": "B",
-     "text": "Antidiuretic hormone (ADH / vasopresin)"
+     "text": "Antidiuretic hormone"
     },
     {
      "label": "C",
@@ -20063,7 +20063,7 @@
     },
     {
      "label": "D",
-     "text": "Hormon pertumbuhan (GH)"
+     "text": "Hormon pertumbuhan"
     },
     {
      "label": "E",
@@ -20071,7 +20071,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kelainan endokrin dapat mengubah produksi hormon atau menimbulkan efek massa; hubungan hormon dengan organ sasaran membantu menjelaskan gejala. Diabetes insipidus sentral disebabkan defisiensi ADH (vasopresin) dari neurohipofisis sehingga ginjal gagal memekatkan urin, memicu poliuria, polidipsia, dan hipernatremia.",
+   "explanation": "Jawaban lengkap: Antidiuretic hormone (ADH / vasopresin). Kelainan endokrin dapat mengubah produksi hormon atau menimbulkan efek massa; hubungan hormon dengan organ sasaran membantu menjelaskan gejala. Diabetes insipidus sentral disebabkan defisiensi ADH (vasopresin) dari neurohipofisis sehingga ginjal gagal memekatkan urin, memicu poliuria, polidipsia, dan hipernatremia.",
    "sources": [
     {
      "kind": "html",
@@ -20101,7 +20101,7 @@
     },
     {
      "label": "B",
-     "text": "Hambatan kerja enzim siklooksigenase (COX)"
+     "text": "Hambatan kerja enzim siklooksigenase"
     },
     {
      "label": "C",
@@ -20248,11 +20248,11 @@
     },
     {
      "label": "E",
-     "text": "Berbahaya karena menghambat prostaglandin sehingga dapat memperpanjang persalinan (prolong labor) dan menutup duktus arteriosus prematur"
+     "text": "Berbahaya karena menghambat prostaglandin sehingga dapat memperpanjang persalinan dan menutup duktus arteriosus prematur"
     }
    ],
    "answer": "E",
-   "explanation": "Mekanisme farmakologi menghubungkan target kerja obat dengan perubahan fungsi sel, sehingga manfaat dan efek sampingnya dapat dijelaskan secara logis. NSAID seperti asam mefenamat pada trimester ketiga menghambat prostaglandin sehingga berisiko menutup duktus arteriosus janin prematur dan memperpanjang proses persalinan.",
+   "explanation": "Jawaban lengkap: Berbahaya karena menghambat prostaglandin sehingga dapat memperpanjang persalinan (prolong labor) dan menutup duktus arteriosus prematur. Mekanisme farmakologi menghubungkan target kerja obat dengan perubahan fungsi sel, sehingga manfaat dan efek sampingnya dapat dijelaskan secara logis. NSAID seperti asam mefenamat pada trimester ketiga menghambat prostaglandin sehingga berisiko menutup duktus arteriosus janin prematur dan memperpanjang proses persalinan.",
    "sources": [
     {
      "kind": "html",
@@ -20559,7 +20559,7 @@
     },
     {
      "label": "D",
-     "text": "Gangguan saluran pencernaan (gastrointestinal disturbances)"
+     "text": "Gangguan saluran pencernaan"
     },
     {
      "label": "E",
@@ -20567,7 +20567,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Mekanisme farmakologi menghubungkan target kerja obat dengan perubahan fungsi sel, sehingga manfaat dan efek sampingnya dapat dijelaskan secara logis. Efek samping paling sering dari metformin (biguanida) adalah gangguan saluran cerna seperti mual, diare, dan rasa tidak nyaman di perut; asidosis laktat jarang terjadi.",
+   "explanation": "Jawaban lengkap: Gangguan saluran pencernaan (gastrointestinal disturbances). Mekanisme farmakologi menghubungkan target kerja obat dengan perubahan fungsi sel, sehingga manfaat dan efek sampingnya dapat dijelaskan secara logis. Efek samping paling sering dari metformin (biguanida) adalah gangguan saluran cerna seperti mual, diare, dan rasa tidak nyaman di perut; asidosis laktat jarang terjadi.",
    "sources": [
     {
      "kind": "html",
@@ -20592,7 +20592,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Merupakan analog amilin (hormon 37 asam amino) pengontrol gula darah"
+     "text": "Merupakan analog amilin pengontrol gula darah"
     },
     {
      "label": "B",
@@ -20604,7 +20604,7 @@
     },
     {
      "label": "D",
-     "text": "Menghambat enzim dipeptidyl peptidase-4 (DPP-4) yang mendegradasi GLP-1"
+     "text": "Menghambat enzim dipeptidyl peptidase-4 yang mendegradasi GLP-1"
     },
     {
      "label": "E",
@@ -20641,7 +20641,7 @@
     },
     {
      "label": "B",
-     "text": "Hepatotoksisitas dan miopati (rabdomiolisis)"
+     "text": "Hepatotoksisitas dan miopati"
     },
     {
      "label": "C",
@@ -20727,7 +20727,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Dietilstilbestrol (DES)"
+     "text": "Dietilstilbestrol"
     },
     {
      "label": "B",
@@ -20907,7 +20907,7 @@
    "options": [
     {
      "label": "A",
-     "text": "Memiliki ikatan protein plasma yang tinggi (highly protein binding)"
+     "text": "Memiliki ikatan protein plasma yang tinggi"
     },
     {
      "label": "B",
@@ -20915,7 +20915,7 @@
     },
     {
      "label": "C",
-     "text": "Efek toksisitas utama yang membatasi dosis adalah hepatotoksisitas murni (bukan nefrotoksisitas)"
+     "text": "Efek toksisitas utama yang membatasi dosis adalah hepatotoksisitas murni"
     },
     {
      "label": "D",
@@ -20927,7 +20927,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Mekanisme farmakologi menghubungkan target kerja obat dengan perubahan fungsi sel, sehingga manfaat dan efek sampingnya dapat dijelaskan secara logis. Pernyataan tersebut tidak benar karena toksisitas utama pembatas dosis Amphotericin B adalah nefrotoksisitas (kerusakan tubulus dan vasokonstriksi ginjal), bukan hepatotoksisitas murni.",
+   "explanation": "Jawaban lengkap: Efek toksisitas utama yang membatasi dosis adalah hepatotoksisitas murni (bukan nefrotoksisitas). Mekanisme farmakologi menghubungkan target kerja obat dengan perubahan fungsi sel, sehingga manfaat dan efek sampingnya dapat dijelaskan secara logis. Pernyataan tersebut tidak benar karena toksisitas utama pembatas dosis Amphotericin B adalah nefrotoksisitas (kerusakan tubulus dan vasokonstriksi ginjal), bukan hepatotoksisitas murni.",
    "sources": [
     {
      "kind": "html",
@@ -20956,7 +20956,7 @@
     },
     {
      "label": "B",
-     "text": "Rifampisin 2 x 300 mg (600 mg/bulan) dan Dapson 100 mg/hari"
+     "text": "Rifampisin 2 x 300 mg dan Dapson 100 mg/hari"
     },
     {
      "label": "C",
@@ -20972,7 +20972,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Mekanisme farmakologi menghubungkan target kerja obat dengan perubahan fungsi sel, sehingga manfaat dan efek sampingnya dapat dijelaskan secara logis. Regimen standar WHO (MDT-PB) untuk kusta pausibasiler dewasa adalah Rifampisin 600 mg (2 x 300 mg) sekali sebulan diawasi dan Dapson 100 mg setiap hari selama 6 bulan.",
+   "explanation": "Jawaban lengkap: Rifampisin 2 x 300 mg (600 mg/bulan) dan Dapson 100 mg/hari. Mekanisme farmakologi menghubungkan target kerja obat dengan perubahan fungsi sel, sehingga manfaat dan efek sampingnya dapat dijelaskan secara logis. Regimen standar WHO (MDT-PB) untuk kusta pausibasiler dewasa adalah Rifampisin 600 mg (2 x 300 mg) sekali sebulan diawasi dan Dapson 100 mg setiap hari selama 6 bulan.",
    "sources": [
     {
      "kind": "html",
@@ -21099,7 +21099,7 @@
     },
     {
      "label": "D",
-     "text": "Trikuriasis (Trichuris trichiura)"
+     "text": "Trikuriasis"
     },
     {
      "label": "E",
@@ -21132,11 +21132,11 @@
    "options": [
     {
      "label": "A",
-     "text": "Metabolisme (biotransformasi)"
+     "text": "Metabolisme"
     },
     {
      "label": "B",
-     "text": "Eliminasi (ekskresi)"
+     "text": "Eliminasi"
     },
     {
      "label": "C",

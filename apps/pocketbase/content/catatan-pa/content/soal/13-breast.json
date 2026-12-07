@@ -54,7 +54,7 @@
    "subtopik": "epitel-jinak",
    "stem": "Di antara lesi payudara jinak di bawah ini, kelainan non-proliferatif yang memiliki risiko minimal (tidak meningkatkan risiko) terjadinya karsinoma mammae adalah...",
    "opsi": {
-    "A": "Simple cyst (kista sederhana)",
+    "A": "Simple cyst",
     "B": "Sclerosing adenosis",
     "C": "Hiperplasia epitelial atipik",
     "D": "Hiperplasia duktal florid",
@@ -145,7 +145,7 @@
     "A": "Imunoterapi target",
     "B": "Kemoterapi sistemik",
     "C": "Terapi anti-hormonal jangka panjang",
-    "D": "Pembedahan (eksisi tumor)",
+    "D": "Pembedahan",
     "E": "Radioterapi lokal"
    },
    "kunci": "D",
@@ -164,7 +164,7 @@
    "subtopik": "epidemiologi-risiko",
    "stem": "[Soal Gambar] Pada sediaan histopatologi karsinoma payudara (breast carcinoma), keganasan ini secara epidemiologis paling berkaitan dengan faktor risiko riwayat...",
    "opsi": {
-    "A": "Tidak memiliki riwayat menyusui (atau nulipara)",
+    "A": "Tidak memiliki riwayat menyusui",
     "B": "Riwayat fibroadenoma sederhana sebelumnya",
     "C": "Usia menarke yang sangat terlambat",
     "D": "Usia menopause yang sangat dini",
@@ -174,7 +174,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Nulipara dan tidak menyusui meningkatkan paparan estrogen endogen kumulatif sehingga menjadi faktor risiko epidemiologis penting karsinoma payudara, sedangkan menarke lambat dan menopause dini bersifat protektif.",
+    "benar": "Jawaban lengkap: Tidak memiliki riwayat menyusui (atau nulipara). Nulipara dan tidak menyusui meningkatkan paparan estrogen endogen kumulatif sehingga menjadi faktor risiko epidemiologis penting karsinoma payudara, sedangkan menarke lambat dan menopause dini bersifat protektif.",
     "opsi": {}
    },
    "tautanBagian": "breast#epidemiologi-risiko",

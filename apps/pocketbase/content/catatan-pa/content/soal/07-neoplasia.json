@@ -11,7 +11,7 @@
    "stem": "Neoplasma memiliki sifat-sifat biologis berikut ini, KECUALI...",
    "opsi": {
     "A": "Bersifat parasitik terhadap inang",
-    "B": "Dapat berbentuk kanker (ganas)",
+    "B": "Dapat berbentuk kanker",
     "C": "Tumbuh secara abnormal dan otonom",
     "D": "Mudah diatasi dan dikendalikan oleh tubuh",
     "E": "Ditandai oleh proliferasi sel yang tidak terkendali"
@@ -55,7 +55,7 @@
    "stem": "Tanda pasti yang paling khas untuk membedakan tumor ganas dari tumor jinak secara definitif adalah...",
    "opsi": {
     "A": "Ditemukan aktivitas mitosis",
-    "B": "Adanya anak sebar (metastasis)",
+    "B": "Adanya anak sebar",
     "C": "Banyaknya infiltrat sel limfoid",
     "D": "Batas tepi yang kurang tegas",
     "E": "Sifat pertumbuhan yang mendesak jaringan sekitar"
@@ -171,7 +171,7 @@
     "B": "Kista dermoid",
     "C": "Fibroadenoma mammae",
     "D": "Neurofibroma",
-    "E": "Mixed tumor kelenjar parotis (adenoma pleomorfik)"
+    "E": "Mixed tumor kelenjar parotis"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
@@ -435,8 +435,8 @@
    "subtopik": "dampak-klinis",
    "stem": "Nava (60 tahun) dengan riwayat merokok lama mengalami hiperkalsemia berat. CT-scan menunjukkan adanya massa kanker paru. Penyebab tersering hiperkalsemia paraneoplastik pada kanker paru adalah...",
    "opsi": {
-    "A": "Sekresi PTHrP (parathyroid hormone-related protein)",
-    "B": "Sekresi ADH ektopik (SIADH)",
+    "A": "Sekresi PTHrP",
+    "B": "Sekresi ADH ektopik",
     "C": "Produksi berlebihan hormon ACTH",
     "D": "Defisiensi vitamin D berat",
     "E": "Hiperparatiroidisme primer independen"
@@ -504,7 +504,7 @@
     "A": "Transformasi neoplastik",
     "B": "Krisis kromosomal",
     "C": "Apoptosis ekstrinsik",
-    "D": "Senescence (penuaan replikatif)",
+    "D": "Senescence",
     "E": "Imortalisasi seluler"
    },
    "kunci": "D",
@@ -525,8 +525,8 @@
    "opsi": {
     "A": "Promotor tumor",
     "B": "Onkogen virus",
-    "C": "Karsinogen langsung (direct-acting carcinogen)",
-    "D": "Karsinogen tidak langsung (procarcinogen)",
+    "C": "Karsinogen langsung",
+    "D": "Karsinogen tidak langsung",
     "E": "Karsinogen hormonal"
    },
    "kunci": "C",
@@ -545,7 +545,7 @@
    "subtopik": "karsinogen",
    "stem": "Di antara senyawa kimia berikut, yang tergolong sebagai karsinogen langsung (direct-acting carcinogen) adalah...",
    "opsi": {
-    "A": "DMBA (7,12-dimethylbenz[a]anthracene)",
+    "A": "DMBA",
     "B": "Nitrosourea",
     "C": "Metallothionein",
     "D": "Benzo[a]pyrene",
@@ -658,11 +658,11 @@
    "subtopik": "karsinogen",
    "stem": "Xeno (50 tahun) didiagnosis menderita karsinoma nasofaring. Mikroorganisme onkogenik yang paling erat kaitannya dengan keganasan tersebut adalah...",
    "opsi": {
-    "A": "Epstein-Barr virus (EBV)",
+    "A": "Epstein-Barr virus",
     "B": "Helicobacter pylori",
-    "C": "Human Papillomavirus (HPV)",
-    "D": "Hepatitis B virus (HBV)",
-    "E": "Human T-cell leukemia virus (HTLV-1)"
+    "C": "Human Papillomavirus",
+    "D": "Hepatitis B virus",
+    "E": "Human T-cell leukemia virus"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
@@ -681,10 +681,10 @@
    "stem": "Xeno (63 tahun) didiagnosis menderita limfoma sel B (MALT lymphoma) pada gaster. Mikroorganisme yang sangat mungkin berkaitan dengan tumor ganas pada gaster Xeno adalah...",
    "opsi": {
     "A": "Helicobacter pylori",
-    "B": "Human Papillomavirus (HPV)",
-    "C": "Human T-cell leukemia virus (HTLV-1)",
-    "D": "Hepatitis B virus (HBV)",
-    "E": "Epstein-Barr virus (EBV)"
+    "B": "Human Papillomavirus",
+    "C": "Human T-cell leukemia virus",
+    "D": "Hepatitis B virus",
+    "E": "Epstein-Barr virus"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",

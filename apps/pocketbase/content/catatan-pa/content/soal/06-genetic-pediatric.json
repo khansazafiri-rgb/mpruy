@@ -102,13 +102,13 @@
     "B": "Autosomal resesif",
     "C": "Non-classic inheritance tunggal",
     "D": "X-linked resesif",
-    "E": "Salah semua (pewarisan multifaktorial)"
+    "E": "Salah semua"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Diabetes mellitus tipe 2 tidak mengikuti pola Mendelian tunggal, melainkan diturunkan secara multifaktorial akibat kombinasi predisposisi poligenik dan gaya hidup.",
+    "benar": "Jawaban lengkap: Salah semua (pewarisan multifaktorial). Diabetes mellitus tipe 2 tidak mengikuti pola Mendelian tunggal, melainkan diturunkan secara multifaktorial akibat kombinasi predisposisi poligenik dan gaya hidup.",
     "opsi": {}
    },
    "tautanBagian": "genetic-pediatric#multifaktorial"
@@ -146,7 +146,7 @@
    "subtopik": "sitogenetik",
    "stem": "Perubahan sitogenetik yang dapat menjadi penyebab terjadinya Sindrom Down (selain nondisjunction trisomi 21) adalah...",
    "opsi": {
-    "A": "Translokasi kromosom (Robertsonian)",
+    "A": "Translokasi kromosom",
     "B": "Mutasi titik DNA tunggal",
     "C": "Mutasi gen supresor tumor",
     "D": "Overekspresi gen onkogenik",
@@ -169,7 +169,7 @@
    "stem": "Dalam bidang genetika klinik, keberadaan Polimorfisme Nukleotida Tunggal (Single Nucleotide Polymorphism / SNP) bermanfaat untuk...",
    "opsi": {
     "A": "Deteksi gen secara langsung",
-    "B": "Deteksi gen secara tidak langsung (linkage marker)",
+    "B": "Deteksi gen secara tidak langsung",
     "C": "Deteksi gen khusus point mutation saja",
     "D": "Deteksi gen khusus frameshift mutation saja",
     "E": "Deteksi gen khusus trinucleotide repeat mutation saja"
@@ -191,7 +191,7 @@
    "stem": "Keberadaan mutasi gen penyebab Polycystic Kidney Disease (PKD) pada keluarga berisiko secara klasik dapat diidentifikasi melalui...",
    "opsi": {
     "A": "DNA sequencing rutin saja",
-    "B": "Fluorescent In Situ Hybridization (FISH)",
+    "B": "Fluorescent In Situ Hybridization",
     "C": "Linkage analysis",
     "D": "Karyotyping konvensional",
     "E": "Tidak dapat diidentifikasi secara molekuler"
@@ -213,9 +213,9 @@
    "stem": "Pemeriksaan genetik yang mampu mendeteksi kelainan DNA sekaligus mengetahui secara spesifik sel mana yang mengalami mutasi atau delesi kromosom adalah...",
    "opsi": {
     "A": "DNA sequencing",
-    "B": "Polymerase Chain Reaction (PCR)",
+    "B": "Polymerase Chain Reaction",
     "C": "Southern blotting",
-    "D": "Fluorescent In Situ Hybridization (FISH)",
+    "D": "Fluorescent In Situ Hybridization",
     "E": "Semua benar"
    },
    "kunci": "D",
@@ -236,7 +236,7 @@
    "opsi": {
     "A": "Mutasi titik pada protoonkogen RAS",
     "B": "Mutasi tunggal pada tumor suppressor gene p53",
-    "C": "Defek pada DNA repair gene (nucleotide excision repair)",
+    "C": "Defek pada DNA repair gene",
     "D": "Amplifikasi onkogen HER2",
     "E": "Infeksi oleh virus onkogenik"
    },
@@ -278,8 +278,8 @@
    "subtopik": "mendelian",
    "stem": "Zizi (14 tahun) datang dengan keluhan benjolan pada leher, nodul-nodul kecil di lengan, serta bintik-bintik coklat (cafe au lait spots) di punggungnya. Kondisi genetik yang dialami Zizi adalah...",
    "opsi": {
-    "A": "Neurofibromatosis tipe 1 (NF1)",
-    "B": "Neurofibromatosis tipe 2 (NF2)",
+    "A": "Neurofibromatosis tipe 1",
+    "B": "Neurofibromatosis tipe 2",
     "C": "Schwannomatosis sporadik",
     "D": "Sindrom Li-Fraumeni",
     "E": "Fibromatosis juvenil"
@@ -301,7 +301,7 @@
    "stem": "Pada tingkat seluler, pola aksi dari Tumor Suppressor Gene (seperti gen NF1) dalam memicu pertumbuhan tumor menyerupai sifat genetik...",
    "opsi": {
     "A": "Kodominan",
-    "B": "Resesif (memerlukan inaktivasi kedua alel)",
+    "B": "Resesif",
     "C": "Dominan mutlak pada tingkat sel",
     "D": "Heterozigot sempurna",
     "E": "Epistatik"
@@ -310,7 +310,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Sesuai hipotesis two-hit Knudson, gen supresor tumor bersifat resesif pada tingkat seluler karena kedua alel harus mengalami inaktivasi agar tumor terbentuk.",
+    "benar": "Jawaban lengkap: Resesif (memerlukan inaktivasi kedua alel). Sesuai hipotesis two-hit Knudson, gen supresor tumor bersifat resesif pada tingkat seluler karena kedua alel harus mengalami inaktivasi agar tumor terbentuk.",
     "opsi": {}
    },
    "tautanBagian": "genetic-pediatric#mendelian"
@@ -370,13 +370,13 @@
     "B": "Tidak memiliki kromosom 13 sama sekali",
     "C": "Memiliki satu kopi gen RB yang berfungsi normal",
     "D": "Terjadi mutasi hanya pada salah satu alel gen RB",
-    "E": "Gen RB mengalami Loss of Heterozygosity (LOH) pada kedua alel"
+    "E": "Gen RB mengalami Loss of Heterozygosity pada kedua alel"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Retinoblastoma berkembang bila kedua alel gen supresor tumor RB1 pada kromosom 13q14 kehilangan fungsi (Loss of Heterozygosity / inaktivasi bialelik).",
+    "benar": "Jawaban lengkap: Gen RB mengalami Loss of Heterozygosity (LOH) pada kedua alel. Retinoblastoma berkembang bila kedua alel gen supresor tumor RB1 pada kromosom 13q14 kehilangan fungsi (Loss of Heterozygosity / inaktivasi bialelik).",
     "opsi": {}
    },
    "tautanBagian": "genetic-pediatric#retinoblastoma"
@@ -389,7 +389,7 @@
    "stem": "Penyakit retinoblastoma akibat mutasi gen RB secara genetik tergolong penyakit...",
    "opsi": {
     "A": "Bisa Mendelian atau multifaktorial",
-    "B": "Bisa Mendelian (herediter) atau bukan penyakit genetik yang diturunkan (sporadik)",
+    "B": "Bisa Mendelian atau bukan penyakit genetik yang diturunkan",
     "C": "Multifaktorial murni",
     "D": "Mendelian murni pada 100% kasus",
     "E": "Bukan penyakit genetik sama sekali"
@@ -438,7 +438,7 @@
    "subtopik": "wilms",
    "stem": "Sindrom WAGR (Wilms tumor, Aniridia, Genitourinary malformations, dan Retardasi mental) secara genetik ditandai oleh...",
    "opsi": {
-    "A": "Delesi atau mutasi germline pada gen WT1 dan PAX6 (kromosom 11p13)",
+    "A": "Delesi atau mutasi germline pada gen WT1 dan PAX6",
     "B": "Mutasi germline gen WT1 saja",
     "C": "Mutasi somatik gen PAX6 saja",
     "D": "Mutasi somatik pada gen WT1 dan PAX6",
@@ -535,7 +535,7 @@
     "A": "Tumor primer berasal dari kelenjar adrenal pada usia > 5 tahun",
     "B": "Tidak didapatkan peningkatan katekolamin serum",
     "C": "Terdapat amplifikasi gen N-MYC yang masif",
-    "D": "Metastasis terbatas pada kulit, hati, atau sumsum tulang pada bayi (stadium 4S)",
+    "D": "Metastasis terbatas pada kulit, hati, atau sumsum tulang pada bayi",
     "E": "Semua salah"
    },
    "kunci": "D",
@@ -555,7 +555,7 @@
    "stem": "Karakteristik histopatologi dan klinis tumor neuroblastoma yang dikaitkan dengan prognosis baik meliputi...",
    "opsi": {
     "A": "Gambaran histologi unfavorable dan amplifikasi N-MYC",
-    "B": "Diferensiasi baik (diferensiasi gangliositik) serta stadium 4S pada bayi < 1 tahun",
+    "B": "Diferensiasi baik serta stadium 4S pada bayi < 1 tahun",
     "C": "Ditemukan pertama kali pada usia di atas 5 tahun",
     "D": "Metastasis luas ke tulang kortikal dan otak",
     "E": "Indeks mitosis-karioreksis sangat tinggi"
@@ -577,7 +577,7 @@
    "stem": "Pembengkakan cairan menyeluruh (edema) pada kondisi hydrops fetalis terutama disebabkan oleh...",
    "opsi": {
     "A": "Reaksi autoantibodi lokal kulit",
-    "B": "Dekompensasi jantung janin (gagal jantung)",
+    "B": "Dekompensasi jantung janin",
     "C": "Hiperalbuminemia janin",
     "D": "Obstruksi arteri umbilikalis tunggal",
     "E": "Kerusakan barier epitel kulit janin"
@@ -668,7 +668,7 @@
     "B": "Teratoma matur",
     "C": "Kista dermoid",
     "D": "Hemangioma kavernosa",
-    "E": "Cystic hygroma (limfangioma)"
+    "E": "Cystic hygroma"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",

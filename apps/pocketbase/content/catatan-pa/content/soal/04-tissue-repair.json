@@ -55,8 +55,8 @@
    "stem": "Zizi (7 tahun) terjatuh dan mengalami luka terbuka yang dibiarkan tanpa dijahit sehingga akhirnya sembuh dengan menyisakan jaringan parut yang cukup lebar. Pola penyembuhan luka tersebut disebut...",
    "opsi": {
     "A": "Regenerasi alami",
-    "B": "Penyembuhan luka sekunder (secondary intention)",
-    "C": "Penyembuhan luka primer (primary intention)",
+    "B": "Penyembuhan luka sekunder",
+    "C": "Penyembuhan luka primer",
     "D": "Resolusi sempurna",
     "E": "Epitelisasi spontan tanpa parut"
    },
@@ -217,14 +217,14 @@
     "A": "Status nutrisi",
     "B": "Pengaruh hormon kehamilan",
     "C": "Gangguan sirkulasi lokal",
-    "D": "Faktor mekanik (tekanan intraabdomen akibat batuk)",
+    "D": "Faktor mekanik",
     "E": "Infeksi bakteri sistemik"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Batuk berulang pascaoperasi seksio sesarea menimbulkan faktor mekanik berupa peningkatan tekanan intraabdomen yang meregangkan tepi jahitan sehingga mengganggu penyembuhan dan berisiko dehisensi luka.",
+    "benar": "Jawaban lengkap: Faktor mekanik (tekanan intraabdomen akibat batuk). Batuk berulang pascaoperasi seksio sesarea menimbulkan faktor mekanik berupa peningkatan tekanan intraabdomen yang meregangkan tepi jahitan sehingga mengganggu penyembuhan dan berisiko dehisensi luka.",
     "opsi": {}
    },
    "tautanBagian": "tissue-repair#gangguan",
@@ -243,7 +243,7 @@
     "B": "Infiltrasi masif neutrofil dan debris nekrotik",
     "C": "Radang granulomatosa",
     "D": "Jaringan granulasi dini",
-    "E": "Jaringan parut (fibrosis)"
+    "E": "Jaringan parut"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",

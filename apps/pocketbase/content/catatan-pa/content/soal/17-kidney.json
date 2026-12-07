@@ -11,7 +11,7 @@
    "stem": "Penyakit pielonefritis (infeksi parenkim dan pelvis ginjal) secara tersering terjadi akibat jalur infeksi asendens dari...",
    "opsi": {
     "A": "Mutasi genetik saluran kemih",
-    "B": "Bakteri Gram negatif yang berasal dari traktus gastrointestinal (seperti E. coli)",
+    "B": "Bakteri Gram negatif yang berasal dari traktus gastrointestinal",
     "C": "Kelainan kongenital glomerulus murni",
     "D": "Penyakit autoimun herediter",
     "E": "Infeksi virus desendens dari paru"
@@ -20,7 +20,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Lebih dari 85% kasus pielonefritis disebabkan oleh infeksi asendens bakteri batang Gram negatif penghuni flora normal saluran cerna, terutama Escherichia coli.",
+    "benar": "Jawaban lengkap: Bakteri Gram negatif yang berasal dari traktus gastrointestinal (seperti E. coli). Lebih dari 85% kasus pielonefritis disebabkan oleh infeksi asendens bakteri batang Gram negatif penghuni flora normal saluran cerna, terutama Escherichia coli.",
     "opsi": {}
    },
    "tautanBagian": "kidney#tubulointerstisial",
@@ -35,7 +35,7 @@
    "subtopik": "vaskular-urolitiasis",
    "stem": "Urolitiasis adalah proses pembentukan batu kalsifikasi pada saluran kemih. Lokasi anatomis tempat proses pembentukan batu tersebut paling sering bermula adalah...",
    "opsi": {
-    "A": "Ginjal (kaliks dan pelvis renalis)",
+    "A": "Ginjal",
     "B": "Ureter distal",
     "C": "Vesika urinaria",
     "D": "Uretra pars prostatika",
@@ -45,7 +45,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Sebagian besar batu saluran kemih (urolitiasis) pertama kali terbentuk dan mengendap di kaliks serta pelvis renalis sebelum bermigrasi ke ureter atau kandung kemih.",
+    "benar": "Jawaban lengkap: Ginjal (kaliks dan pelvis renalis). Sebagian besar batu saluran kemih (urolitiasis) pertama kali terbentuk dan mengendap di kaliks serta pelvis renalis sebelum bermigrasi ke ureter atau kandung kemih.",
     "opsi": {}
    },
    "tautanBagian": "kidney#vaskular-urolitiasis"
@@ -102,7 +102,7 @@
    "stem": "Xeno menjalani pemeriksaan urin dan didapatkan proteinuria masif lebih dari 3,5 gram/24 jam tanpa ditemukannya eritrosit dalam sedimen urin. Disfungsi sel glomerulus yang secara langsung mendasari kebocoran protein tersebut adalah...",
    "opsi": {
     "A": "Sel endotel kapiler peritubular",
-    "B": "Podosit (sel epitel viseral glomerulus)",
+    "B": "Podosit",
     "C": "Sel mesangial intraglomerular",
     "D": "Sel epitel parietal kapsula Bowman",
     "E": "Sel makula densa"
@@ -124,7 +124,7 @@
    "stem": "Di antara manifestasi laboratorium di bawah ini, temuan yang merupakan bagian khas dari sindrom nefrotik adalah...",
    "opsi": {
     "A": "Anemia megaloblastik",
-    "B": "Lipiduria (dan hiperlipidemia)",
+    "B": "Lipiduria",
     "C": "Hiperbilirubinemia direk",
     "D": "Hipoglikemia berat",
     "E": "Hiperalbuminemia"
@@ -133,7 +133,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Kompensasi hati atas hipoalbuminemia meningkatkan sintesis lipoprotein menyebabkan hiperlipidemia, dan kebocoran lipid ke urin membentuk lipiduria (oval fat bodies) yang khas pada sindrom nefrotik.",
+    "benar": "Jawaban lengkap: Lipiduria (dan hiperlipidemia). Kompensasi hati atas hipoalbuminemia meningkatkan sintesis lipoprotein menyebabkan hiperlipidemia, dan kebocoran lipid ke urin membentuk lipiduria (oval fat bodies) yang khas pada sindrom nefrotik.",
     "opsi": {}
    },
    "tautanBagian": "kidney#glomerulopati"
@@ -148,7 +148,7 @@
     "A": "Hipoalbuminemia",
     "B": "Hiperlipidemia",
     "C": "Tidak terjadi lipiduria",
-    "D": "Proteinuria masif (> 3,5 g/hari)",
+    "D": "Proteinuria masif",
     "E": "Edema generalisata"
    },
    "kunci": "C",
@@ -189,11 +189,11 @@
    "subtopik": "glomerulopati",
    "stem": "Xeno (32 tahun) mengeluh hematuria berulang yang selalu muncul 1-2 hari setelah mengalami infeksi saluran pernapasan atas (ISPA). Tanda vital, BUN, dan kreatinin normal, sedangkan urinalisis menunjukkan proteinuria ringan, hematuria, dan silinder eritrosit. Diagnosis kelainan glomerulus yang paling mungkin adalah...",
    "opsi": {
-    "A": "Nefritis herediter (sindrom Alport)",
+    "A": "Nefritis herediter",
     "B": "Glomerulonefritis membranosa",
-    "C": "Penyakit Berger (IgA nefropati)",
+    "C": "Penyakit Berger",
     "D": "Granulomatosis Wegener",
-    "E": "Penyakit perubahan minimal (minimal change disease)"
+    "E": "Penyakit perubahan minimal"
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",
@@ -240,7 +240,7 @@
     "A": "Konsumsi alkohol ringan",
     "B": "Konsumsi diet tinggi lemak saja",
     "C": "Penyalahgunaan narkotika inhalasi",
-    "D": "Konsumsi tembakau (merokok)",
+    "D": "Konsumsi tembakau",
     "E": "Konsumsi garam dapur berlebihan"
    },
    "kunci": "D",

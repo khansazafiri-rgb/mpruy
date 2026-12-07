@@ -44,7 +44,7 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",
@@ -195,7 +195,7 @@
     "B": "Penurunan Kreatinin serum &gt; 1 mg/dL dalam 48 jam",
     "C": "Penurunan mendadak fungsi ginjal dalam 72 jam",
     "D": "Produksi urine &gt; 0.5 ml/jam dalam waktu minimal 3 jam",
-    "E": "Peningkatan kreatinin serum ≥ 1.3 mg / dL (absolut) dalam waktu 48 jam"
+    "E": "Peningkatan kreatinin serum ≥ 1.3 mg / dL dalam waktu 48 jam"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
@@ -339,7 +339,7 @@
    "opsi": {
     "A": "Penurunan kreatinin serum ≥ 50% atau 1.5 x awal",
     "B": "Produksi urine > 0.5 ml/jam selama 3 jam",
-    "C": "Peningkatan kreatinin serum ≥ 0.3 mg/dl (absolut)",
+    "C": "Peningkatan kreatinin serum ≥ 0.3 mg/dl",
     "D": "Penurunan fungsi ginjal secara mendadak dalam 72 jam",
     "E": "Peningkatan kreatinin serum > 1mg/dl"
    },

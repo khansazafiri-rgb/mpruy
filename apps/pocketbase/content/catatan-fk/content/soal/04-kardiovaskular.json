@@ -113,11 +113,11 @@
    "subtopik": "hipolipidemik",
    "stem": "Xeno (60 tahun) menderita DM dan hiperkolesterolemia. Ia sudah mendapatkan obat statin, namun penurunan kadar LDL-C belum optimal. Dokter menambahkan Ezetimibe. Mekanisme kerja obat tersebut adalah:",
    "opsi": {
-    "A": "Aktivasi peroxisome proliferator-activated receptors (PPARs)",
-    "B": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit",
+    "A": "Aktivasi peroxisome proliferator-activated receptors",
+    "B": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit",
     "C": "Inhibisi enzim HMG CoA reductase",
-    "D": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)",
-    "E": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+    "D": "Inhibisi enzim diacylglycerol acyltransferase-2",
+    "E": "Inhibisi proprotein convertase subtilisin/kexin type 9"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",
@@ -146,11 +146,11 @@
    "subtopik": "hipolipidemik",
    "stem": "Xeno (60 tahun) dengan riwayat infark miokard akut. Ia sudah mendapatkan obat statin dan Ezetimibe, namun penurunan kadar LDL-C belum optimal. Dokter menambahkan Evolocumab. Mekanisme kerja obat tersebut adalah:",
    "opsi": {
-    "A": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)",
+    "A": "Inhibisi enzim diacylglycerol acyltransferase-2",
     "B": "Inhibisi enzim HMG CoA reductase",
-    "C": "Aktivasi peroxisome proliferator-activated receptors (PPARs)",
-    "D": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)",
-    "E": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit"
+    "C": "Aktivasi peroxisome proliferator-activated receptors",
+    "D": "Inhibisi proprotein convertase subtilisin/kexin type 9",
+    "E": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
@@ -348,7 +348,7 @@
     "B": "Stimulasi lipoprotein lipase",
     "C": "Menghambat HMG-CoA",
     "D": "Menghambat CYP P450",
-    "E": "Stimulasi proliferators-activated receptor (PPAR alfa)"
+    "E": "Stimulasi proliferators-activated receptor"
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",
@@ -1531,11 +1531,11 @@
    "subtopik": "hipolipidemik",
    "stem": "Xeno (60 tahun) menderita DM dan hiperkolesterolemia. Ia sudah mendapatkan obat statin, namun penurunan kadar LDL-C belum optimal. Dokter menambahkan Ezetimibe. Mekanisme kerja dari obat tersebut adalah:",
    "opsi": {
-    "A": "Aktivasi peroxisome proliferator-activated receptors (PPARs)",
-    "B": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit",
+    "A": "Aktivasi peroxisome proliferator-activated receptors",
+    "B": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit",
     "C": "Inhibisi enzim HMG CoA reductase",
-    "D": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)",
-    "E": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+    "D": "Inhibisi enzim diacylglycerol acyltransferase-2",
+    "E": "Inhibisi proprotein convertase subtilisin/kexin type 9"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",
@@ -1564,11 +1564,11 @@
    "subtopik": "hipolipidemik",
    "stem": "Xeno (60 tahun) dengan riwayat infark miokard akut. Ia sudah mendapatkan obat statin dan Ezetimibe, namun penurunan kadar LDL-C belum optimal. Dokter menambahkan Evolocumab. Mekanisme kerja dari obat tersebut adalah:",
    "opsi": {
-    "A": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)",
+    "A": "Inhibisi enzim diacylglycerol acyltransferase-2",
     "B": "Inhibisi enzim HMG CoA reductase",
-    "C": "Aktivasi peroxisome proliferator-activated receptors (PPARs)",
-    "D": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)",
-    "E": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit"
+    "C": "Aktivasi peroxisome proliferator-activated receptors",
+    "D": "Inhibisi proprotein convertase subtilisin/kexin type 9",
+    "E": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit"
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
@@ -1758,11 +1758,11 @@
    "subtopik": "hipolipidemik",
    "stem": "Xeno (55 tahun) menderita DM tipe 2 dan hiperkolesterolemia. Ia sudah mendapatkan obat statin, namun penurunan kadar LDL-C belum optimal. Dokter menambahkan Ezetimibe. Mekanisme kerja dari obat tersebut adalah:",
    "opsi": {
-    "A": "Aktivasi peroxisome proliferator-activated receptors (PPARs)",
-    "B": "Inhibisi transport protein Niemann-Pick C1-Like 1 (NPC1L1) di enterosit",
+    "A": "Aktivasi peroxisome proliferator-activated receptors",
+    "B": "Inhibisi transport protein Niemann-Pick C1-Like 1 di enterosit",
     "C": "Inhibisi enzim HMG CoA reductase",
-    "D": "Inhibisi enzim diacylglycerol acyltransferase-2 (DGAT-2)",
-    "E": "Inhibisi proprotein convertase subtilisin/kexin type 9 (PCSK9)"
+    "D": "Inhibisi enzim diacylglycerol acyltransferase-2",
+    "E": "Inhibisi proprotein convertase subtilisin/kexin type 9"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",

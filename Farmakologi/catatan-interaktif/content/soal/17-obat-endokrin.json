@@ -518,7 +518,7 @@
     "A": "Diatrizoate",
     "B": "Methymazol",
     "C": "Levothyroxine",
-    "D": "Propilthiouracil (PTU)",
+    "D": "Propilthiouracil",
     "E": "Lugol solution"
    },
    "kunci": "C",
@@ -1081,7 +1081,7 @@
    "opsi": {
     "A": "Suatu analog amylin yaitu 37-hormon asam amino untuk mengontrol kadar gula darah",
     "B": "Merangsang aktivitas tirosin kinase yang memfosforilasi reseptor insulin",
-    "C": "Menghambat dipeptidyl peptidase-4 (DPP-4), suatu enzim yang mendegradasi GLP-1",
+    "C": "Menghambat dipeptidyl peptidase-4, suatu enzim yang mendegradasi GLP-1",
     "D": "Menghambat SGLT2 yang menyebabkan glikosuria dan menurunkan kadar glukosa",
     "E": "Mengaktifkan reseptor PPAR-? yang mengatur transkripsi gen untuk pemanfaatan glukosa"
    },
@@ -1211,7 +1211,7 @@
    "subtopik": "obat-hipoglikemik-oral",
    "stem": "Penggunaan obat anti diabetik golongan Biguanide (Metformin) dapat menimbulkan efek yang TIDAK DIINGINKAN (adverse effect) yaitu",
    "opsi": {
-    "A": "Dapat terjadi peningkatan kolesterol darah (LDL & TG)",
+    "A": "Dapat terjadi peningkatan kolesterol darah",
     "B": "Dapat terjadi alkalosis bila diberikan pada pasien DM dengan gagal jantung",
     "C": "Dapat terjadi peningkatan berat badan",
     "D": "Dapat terjadi efek hipoglikemia",
@@ -1411,7 +1411,7 @@
    "opsi": {
     "A": "Dapat terjadi efek hipoglikemia",
     "B": "Dapat terjadi peningkatan berat badan",
-    "C": "Dapat terjadi pentngkatan kolesterol darah (LDL &amp: TG)",
+    "C": "Dapat terjadi pentngkatan kolesterol darah",
     "D": "Dapat terjadi alkalosis bila diberikan pada pasien DM dengan gagal jantung",
     "E": "Dapat menyebabkan gangguan gastrointestinal."
    },

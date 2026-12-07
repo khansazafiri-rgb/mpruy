@@ -32,7 +32,7 @@
    "subtopik": "ruang-lingkup-teknik",
    "stem": "Nava memiliki benjolan pada payudara. Pada pemeriksaan palpasi klinis dan radiologi terkesan jinak, namun hasil FNAB menunjukkan keganasan. Pemeriksaan patologi yang paling tepat dilakukan saat operasi adalah...",
    "opsi": {
-    "A": "Frozen section (potong beku)",
+    "A": "Frozen section",
     "B": "Imunohistokimia",
     "C": "Fine needle aspiration biopsy ulang",
     "D": "Sitologi cairan efusi",
@@ -55,9 +55,9 @@
    "stem": "Teknik pewarnaan khusus pada preparat histologi untuk mengidentifikasi Mycobacterium tuberculosis adalah...",
    "opsi": {
     "A": "Pewarnaan Giemsa",
-    "B": "Pewarnaan Acid Fast (Ziehl-Neelsen)",
+    "B": "Pewarnaan Acid Fast",
     "C": "Pewarnaan Gram",
-    "D": "Pewarnaan Periodic Acid-Schiff (PAS)",
+    "D": "Pewarnaan Periodic Acid-Schiff",
     "E": "Pewarnaan Silver"
    },
    "kunci": "B",
@@ -79,7 +79,7 @@
     "A": "Acid fast stain",
     "B": "Pewarnaan Gram",
     "C": "Pewarnaan Giemsa",
-    "D": "Periodic Acid-Schiff (PAS)",
+    "D": "Periodic Acid-Schiff",
     "E": "Pewarnaan Silver"
    },
    "kunci": "A",
@@ -101,7 +101,7 @@
     "A": "Pewarnaan Gram",
     "B": "Acid fast stain",
     "C": "Pewarnaan Hematoxylin-Eosin",
-    "D": "Periodic Acid-Schiff (PAS)",
+    "D": "Periodic Acid-Schiff",
     "E": "Pewarnaan Oil Red O"
    },
    "kunci": "D",

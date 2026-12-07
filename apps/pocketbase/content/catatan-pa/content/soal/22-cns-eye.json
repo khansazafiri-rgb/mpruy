@@ -11,7 +11,7 @@
    "stem": "Xeno (17 tahun) mengalami benturan pada sisi temporal kepala saat bermain baseball (atau kecelakaan motor). Awalnya ia tidak kehilangan kesadaran (lucid interval), namun beberapa jam kemudian mengeluh pusing hebat dan muntah akibat perdarahan epidural. Kondisi yang paling mungkin ditemukan saat operasi adalah...",
    "opsi": {
     "A": "Robekan pada cabang arteri meningea media",
-    "B": "Robekan pada vena jembatan (bridging veins)",
+    "B": "Robekan pada vena jembatan",
     "C": "Ruptur aneurisma berry sirkulus Willisi",
     "D": "Ruptur malformasi arteriovenosa kortikal",
     "E": "Perdarahan kontusio pada korteks serebri langsung"
@@ -36,13 +36,13 @@
     "B": "Parenkim serebelum",
     "C": "Ruang subdural",
     "D": "Nukleus talamus",
-    "E": "Ruang subaraknoid (subarachnoid space)"
+    "E": "Ruang subaraknoid"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Ruptur aneurisma sakular (berry aneurysm) di sirkulus Willisi merupakan penyebab tersering perdarahan subaraknoid spontan non-traumatik.",
+    "benar": "Jawaban lengkap: Ruang subaraknoid (subarachnoid space). Ruptur aneurisma sakular (berry aneurysm) di sirkulus Willisi merupakan penyebab tersering perdarahan subaraknoid spontan non-traumatik.",
     "opsi": {}
    },
    "tautanBagian": "cns-eye#serebrovaskular",
@@ -61,13 +61,13 @@
     "B": "Trauma kepala tumpul ringan",
     "C": "Ruptur aneurisma sakular arteri serebri anterior",
     "D": "Angioma kavernosa kongenital",
-    "E": "Ruptur pembuluh darah kecil akibat hipertensi (hypertensive small vessel rupture)"
+    "E": "Ruptur pembuluh darah kecil akibat hipertensi"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Hipertensi kronis merusak arteriol kecil (arteriolosklerosis/mikroaneurisma Charcot-Bouchard) yang mudah ruptur dan menyebabkan perdarahan intraserebral di ganglia basalis.",
+    "benar": "Jawaban lengkap: Ruptur pembuluh darah kecil akibat hipertensi (hypertensive small vessel rupture). Hipertensi kronis merusak arteriol kecil (arteriolosklerosis/mikroaneurisma Charcot-Bouchard) yang mudah ruptur dan menyebabkan perdarahan intraserebral di ganglia basalis.",
     "opsi": {}
    },
    "tautanBagian": "cns-eye#serebrovaskular",
@@ -86,13 +86,13 @@
     "B": "Hemangioma kavernosa",
     "C": "Varises vena kortikal",
     "D": "Angioma vena sederhana",
-    "E": "Malformasi arteriovenosa (arteriovenous malformation)"
+    "E": "Malformasi arteriovenosa"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Malformasi arteriovenosa (AVM) adalah kelainan vaskular berupa jalinan kusut arteri dan vena abnormal tanpa kapiler perantara yang sering memicu kejang atau perdarahan.",
+    "benar": "Jawaban lengkap: Malformasi arteriovenosa (arteriovenous malformation). Malformasi arteriovenosa (AVM) adalah kelainan vaskular berupa jalinan kusut arteri dan vena abnormal tanpa kapiler perantara yang sering memicu kejang atau perdarahan.",
     "opsi": {}
    },
    "tautanBagian": "cns-eye#serebrovaskular",
@@ -109,7 +109,7 @@
    "opsi": {
     "A": "Hidrosefalus idiopatik tekanan normal",
     "B": "Hidrosefalus komunikans",
-    "C": "Hidrosefalus non-komunikans (obstruktif)",
+    "C": "Hidrosefalus non-komunikans",
     "D": "Hidrosefalus ex vacuo",
     "E": "Hidrosefalus kompensatorik"
    },
@@ -151,7 +151,7 @@
    "subtopik": "kongenital-infeksi",
    "stem": "Gambaran histopatologi khas pada selaput meningen yang menandai diagnosis meningitis tuberkulosa adalah...",
    "opsi": {
-    "A": "Granuloma dengan sel epiteloid dan sel datia Langhans (serta eksudat fibrinosa basal)",
+    "A": "Granuloma dengan sel epiteloid dan sel datia Langhans",
     "B": "Infiltrat purulen eksklusif sel neutrofil saja",
     "C": "Proliferasi sel histiosit busa tanpa nekrosis",
     "D": "Infiltrat limfosit murni tanpa makrofag epiteloid",
@@ -161,7 +161,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Meningitis tuberkulosa secara histopatologis khas menunjukkan eksudat fibrinosa di basis otak dengan radang granulomatosa berisi sel epiteloid dan sel datia Langhans.",
+    "benar": "Jawaban lengkap: Granuloma dengan sel epiteloid dan sel datia Langhans (serta eksudat fibrinosa basal). Meningitis tuberkulosa secara histopatologis khas menunjukkan eksudat fibrinosa di basis otak dengan radang granulomatosa berisi sel epiteloid dan sel datia Langhans.",
     "opsi": {}
    },
    "tautanBagian": "cns-eye#kongenital-infeksi",
@@ -245,7 +245,7 @@
    "stem": "[Soal Gambar] Xeno (50 tahun) memiliki tumor otak dengan gambaran CT-scan lesi penyangatan cincin (ring-enhancing lesion) disertai nekrosis sentral luas dan histopatologi sel pleomorfik dengan pseudopalisading necrosis serta proliferasi mikrovaskular. Diagnosis yang paling tepat adalah...",
    "opsi": {
     "A": "Oligodendroglioma anaplastik",
-    "B": "Glioblastoma (glioblastoma multiforme)",
+    "B": "Glioblastoma",
     "C": "Meningioma anaplastik",
     "D": "Ependymoma anaplastik",
     "E": "Limfoma serebri primer"
@@ -254,7 +254,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Glioblastoma (WHO grade 4) khas menunjukkan lesi ring-enhancing pada CT serta sel pleomorfik dengan pseudopalisading necrosis dan proliferasi mikrovaskular.",
+    "benar": "Jawaban lengkap: Glioblastoma (glioblastoma multiforme). Glioblastoma (WHO grade 4) khas menunjukkan lesi ring-enhancing pada CT serta sel pleomorfik dengan pseudopalisading necrosis dan proliferasi mikrovaskular.",
     "opsi": {}
    },
    "tautanBagian": "cns-eye#glioma",
@@ -293,13 +293,13 @@
     "B": "Nevus koroid jinak",
     "C": "Metastasis tumor payudara",
     "D": "Retinoblastoma",
-    "E": "Melanoma koroid (uveal melanoma)"
+    "E": "Melanoma koroid"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Melanoma uvea/koroid merupakan tumor ganas intraokular primer tersering pada orang dewasa yang tampak sebagai massa berpigmen di lapisan koroid.",
+    "benar": "Jawaban lengkap: Melanoma koroid (uveal melanoma). Melanoma uvea/koroid merupakan tumor ganas intraokular primer tersering pada orang dewasa yang tampak sebagai massa berpigmen di lapisan koroid.",
     "opsi": {}
    },
    "tautanBagian": "cns-eye#tumor-ssp-lain"

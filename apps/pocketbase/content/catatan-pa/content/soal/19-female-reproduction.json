@@ -55,7 +55,7 @@
    "stem": "Nava (19 tahun) datang dengan benjolan eksofitik berukuran 3x2x2 cm pada vulva dan vagina yang didiagnosis sebagai kondiloma akuminata. Gambaran mikroskopis khas yang dijumpai pada lesi tersebut adalah...",
    "opsi": {
     "A": "Sel Paget",
-    "B": "Koilosit (disertai papilomatosis dan akantosis)",
+    "B": "Koilosit",
     "C": "Sel Reed-Sternberg",
     "D": "Psammoma bodies",
     "E": "Badan Mallory"
@@ -64,7 +64,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Gambaran histopatologi khas infeksi HPV pada kondiloma akuminata adalah koilosit (vakuolisasi perinuklear dengan inti hiperkromatik keriput) disertai papilomatosis, akantosis, dan hiperkeratosis.",
+    "benar": "Jawaban lengkap: Koilosit (disertai papilomatosis dan akantosis). Gambaran histopatologi khas infeksi HPV pada kondiloma akuminata adalah koilosit (vakuolisasi perinuklear dengan inti hiperkromatik keriput) disertai papilomatosis, akantosis, dan hiperkeratosis.",
     "opsi": {}
    },
    "tautanBagian": "female-reproduction#vulva-vagina",
@@ -145,8 +145,8 @@
    "subtopik": "serviks",
    "stem": "Nava (34 tahun) menjalani biopsi serviks dan didapatkan displasia berat melibatkan seluruh ketebalan epitel skuamosa tanpa invasi ke stroma. Diagnosis yang paling tepat adalah...",
    "opsi": {
-    "A": "LSIL (CIN I)",
-    "B": "HSIL / Carcinoma in situ (CIN III)",
+    "A": "LSIL",
+    "B": "HSIL / Carcinoma in situ",
     "C": "Reactive atypia",
     "D": "Microinvasive carcinoma",
     "E": "Metaplasia skuamosa matur"
@@ -167,7 +167,7 @@
    "subtopik": "serviks",
    "stem": "[Soal Gambar] Pada sediaan makroskopis biopsi/reseksi ektoserviks tampak massa eksofitik kemerahan, rapuh, dan berulserasi mengelilingi ostium serviks. Diagnosis yang paling sesuai adalah...",
    "opsi": {
-    "A": "Karsinoma serviks (Squamous cell carcinoma)",
+    "A": "Karsinoma serviks",
     "B": "Hemoragi fisiologis menstruasi",
     "C": "Servisitis kronis ringan",
     "D": "Kista Nabothi",
@@ -177,7 +177,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Massa eksofitik kemerahan, rapuh, mudah berdarah, dan berulserasi di sekitar ostium ektoserviks merupakan gambaran makroskopis klasik karsinoma sel skuamosa serviks invasif.",
+    "benar": "Jawaban lengkap: Karsinoma serviks (Squamous cell carcinoma). Massa eksofitik kemerahan, rapuh, mudah berdarah, dan berulserasi di sekitar ostium ektoserviks merupakan gambaran makroskopis klasik karsinoma sel skuamosa serviks invasif.",
     "opsi": {}
    },
    "tautanBagian": "female-reproduction#serviks",
@@ -258,7 +258,7 @@
    "subtopik": "endometrium",
    "stem": "[Soal Gambar] Pada sediaan histopatologi kuretase Nava ditemukan gambaran hiperplasia endometrium (proliferasi kelenjar berlebih dibandingkan stroma). Pernyataan yang tepat mengenai kelainan ini adalah...",
    "opsi": {
-    "A": "Obesitas merupakan salah satu faktor risiko utama (karena kelebihan estrogen)",
+    "A": "Obesitas merupakan salah satu faktor risiko utama",
     "B": "Kemoterapi dan radiasi selalu menjadi terapi lini pertama",
     "C": "Sering bermetastasis dini ke kelenjar getah bening paraaorta",
     "D": "Infeksi HPV merupakan faktor penyebab utamanya",
@@ -268,7 +268,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Hiperplasia endometrium dipicu oleh stimulasi estrogen berkepanjangan tanpa imbangan progesteron (unopposed estrogen), dan obesitas merupakan faktor risiko utama akibat aromatisasi androgen di jaringan adiposa.",
+    "benar": "Jawaban lengkap: Obesitas merupakan salah satu faktor risiko utama (karena kelebihan estrogen). Hiperplasia endometrium dipicu oleh stimulasi estrogen berkepanjangan tanpa imbangan progesteron (unopposed estrogen), dan obesitas merupakan faktor risiko utama akibat aromatisasi androgen di jaringan adiposa.",
     "opsi": {}
    },
    "tautanBagian": "female-reproduction#endometrium",
@@ -327,7 +327,7 @@
    "subtopik": "endometrium",
    "stem": "Pernyataan berikut yang paling tepat mengenai perilaku biologis tumor jinak leiomioma uteri adalah...",
    "opsi": {
-    "A": "Selalu muncul sebagai nodul tunggal (soliter)",
+    "A": "Selalu muncul sebagai nodul tunggal",
     "B": "Memiliki kapsul sejati yang sangat tebal",
     "C": "Tidak dipengaruhi oleh kadar hormon steroid ovarium",
     "D": "Biasanya tumbuh lebih cepat selama masa kehamilan",
@@ -350,7 +350,7 @@
    "stem": "Nava (30 tahun) datang ke UGD mendadak pingsan dengan takikardia, tekanan darah 90/50 mmHg, nyeri kram hebat di perut kanan bawah, dan bercak perdarahan vagina intermiten. Diagnosis gawat darurat obstetri yang paling mungkin adalah...",
    "opsi": {
     "A": "Abortus spontan inkomplit tanpa perdarahan",
-    "B": "Ruptur kehamilan ektopik tuba (kehamilan ektopik terganggu)",
+    "B": "Ruptur kehamilan ektopik tuba",
     "C": "Leiomioma subserosa stabil",
     "D": "Endometritis kronis ringan",
     "E": "Polip endoserviks"
@@ -359,7 +359,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Nyeri perut kanan bawah mendadak disertai syok hipovolemik (hipotensi, takikardia, pingsan) dan perdarahan pervaginam pada wanita usia subur sangat khas untuk ruptur kehamilan ektopik tuba.",
+    "benar": "Jawaban lengkap: Ruptur kehamilan ektopik tuba (kehamilan ektopik terganggu). Nyeri perut kanan bawah mendadak disertai syok hipovolemik (hipotensi, takikardia, pingsan) dan perdarahan pervaginam pada wanita usia subur sangat khas untuk ruptur kehamilan ektopik tuba.",
     "opsi": {}
    },
    "tautanBagian": "female-reproduction#tuba-falopi"
@@ -371,7 +371,7 @@
    "subtopik": "tuba-falopi",
    "stem": "Faktor risiko yang paling erat kaitannya dengan terjadinya kehamilan ektopik tuba adalah...",
    "opsi": {
-    "A": "Riwayat penyakit radang panggul (salpingitis/PID) dan perlengketan tuba",
+    "A": "Riwayat penyakit radang panggul dan perlengketan tuba",
     "B": "Konsumsi kontrasepsi oral kombinasi teratur sebelumnya",
     "C": "Ketidakseimbangan kadar hormon tiroid ringan",
     "D": "Mutasi genetik tunggal pada sel sperma",
@@ -415,17 +415,17 @@
    "subtopik": "kehamilan-gtd",
    "stem": "Nava datang dengan perdarahan pervaginam pada awal kehamilan, tidak ditemukan janin pada USG, melainkan gambaran jaringan menyerupai gelembung anggur (mola hidatidosa). Hormon yang kadarnya meningkat sangat tinggi jauh melebihi kehamilan normal pada kondisi ini adalah...",
    "opsi": {
-    "A": "Beta-hCG (human chorionic gonadotropin)",
+    "A": "Beta-hCG",
     "B": "Prolaktin",
     "C": "Oksitosin",
-    "D": "Follicle-stimulating hormone (FSH)",
-    "E": "Hormon paratiroid (PTH)"
+    "D": "Follicle-stimulating hormone",
+    "E": "Hormon paratiroid"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Mola hidatidosa ditandai proliferasi trofoblas berlebihan sehingga menghasilkan kadar beta-hCG serum yang sangat tinggi jauh melampaui kehamilan normal.",
+    "benar": "Jawaban lengkap: Beta-hCG (human chorionic gonadotropin). Mola hidatidosa ditandai proliferasi trofoblas berlebihan sehingga menghasilkan kadar beta-hCG serum yang sangat tinggi jauh melampaui kehamilan normal.",
     "opsi": {}
    },
    "tautanBagian": "female-reproduction#kehamilan-gtd"
@@ -460,7 +460,7 @@
    "stem": "Di antara tumor ovarium berikut ini, yang termasuk dalam kategori tumor ganas (maligna) ovarium adalah...",
    "opsi": {
     "A": "Dysgerminoma",
-    "B": "Kista teratoma matur (kista dermoid)",
+    "B": "Kista teratoma matur",
     "C": "Thecoma ovarii",
     "D": "Endometrioma ovarii",
     "E": "Fibroma ovarii"
@@ -482,7 +482,7 @@
    "stem": "Nava (20 tahun) memiliki tumor ovarium kanan berukuran 10 cm yang bersifat kistik. Pada pembelahan makroskopis ditemukan isi berupa sebum, rambut, dan gigi. Diagnosis yang paling tepat adalah...",
    "opsi": {
     "A": "Choristoma",
-    "B": "Teratoma matur kistik (kista dermoid)",
+    "B": "Teratoma matur kistik",
     "C": "Fibroadenoma",
     "D": "Hamartoma",
     "E": "Adenokarsinoma serosa"
@@ -506,7 +506,7 @@
    "subtopik": "ovarium",
    "stem": "[Soal Gambar] Nava (42 tahun) menjalani operasi pengangkatan kista ovarium kiri. Pemeriksaan makroskopis menunjukkan massa kistik dengan banyak proyeksi papilar yang menonjol ke dalam lumen (dan sebagian padat/multilokular). Terminologi yang paling tepat untuk mendeskripsikan tumor pada foto tersebut adalah...",
    "opsi": {
-    "A": "Papillary cystadenoma ovarii (atau papillary cystadenocarcinoma bila ganas/invasif)",
+    "A": "Papillary cystadenoma ovarii",
     "B": "Cystadenoma ovarii uniloculare sederhana",
     "C": "Teratoma ovarii matur",
     "D": "Fibroma ovarii solid",
@@ -516,7 +516,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Massa kistik ovarium dengan banyak proyeksi papilar ke lumen mencirikan papillary cystadenoma ovarii, atau papillary cystadenocarcinoma apabila ditemukan invasi stroma.",
+    "benar": "Jawaban lengkap: Papillary cystadenoma ovarii (atau papillary cystadenocarcinoma bila ganas/invasif). Massa kistik ovarium dengan banyak proyeksi papilar ke lumen mencirikan papillary cystadenoma ovarii, atau papillary cystadenocarcinoma apabila ditemukan invasi stroma.",
     "opsi": {}
    },
    "tautanBagian": "female-reproduction#ovarium",

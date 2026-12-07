@@ -13,7 +13,7 @@
     "A": "Jaringan otot polos",
     "B": "Jaringan nekrosis koagulatif akut",
     "C": "Jaringan otot jantung baru hasil regenerasi",
-    "D": "Jaringan fibrosis (parut kolagen)",
+    "D": "Jaringan fibrosis",
     "E": "Jaringan lemak matur"
    },
    "kunci": "D",
@@ -32,7 +32,7 @@
    "subtopik": "aterosklerosis",
    "stem": "Faktor patogenetik di bawah ini yang berperan paling penting sebagai pemicu awal dalam proses aterogenesis (pembentukan aterosklerosis) adalah...",
    "opsi": {
-    "A": "Jejas endotel kronis (chronic endothelial injury)",
+    "A": "Jejas endotel kronis",
     "B": "Hipokolesterolemia berat",
     "C": "Infeksi virus herpes simpleks akut",
     "D": "Peningkatan kadar kolesterol HDL",
@@ -42,7 +42,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Menurut hipotesis response-to-injury, aterogenesis diawali oleh jejas dan disfungsi endotel kronis akibat hiperlipidemia, hipertensi, rokok, atau aliran turbulen.",
+    "benar": "Jawaban lengkap: Jejas endotel kronis (chronic endothelial injury). Menurut hipotesis response-to-injury, aterogenesis diawali oleh jejas dan disfungsi endotel kronis akibat hiperlipidemia, hipertensi, rokok, atau aliran turbulen.",
     "opsi": {}
    },
    "tautanBagian": "heart-pathology#aterosklerosis"
@@ -168,13 +168,13 @@
     "B": "Varises vena perifer",
     "C": "Gagal jantung kiri",
     "D": "Angina pektoris stabil",
-    "E": "Fenomena Raynaud (Raynaud phenomenon)"
+    "E": "Fenomena Raynaud"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Fenomena Raynaud ditandai vasospasme paroksismal arteri kecil ekstremitas akibat paparan dingin, menyebabkan perubahan warna jari pucat, sianosis, lalu normal kembali saat hangat.",
+    "benar": "Jawaban lengkap: Fenomena Raynaud (Raynaud phenomenon). Fenomena Raynaud ditandai vasospasme paroksismal arteri kecil ekstremitas akibat paparan dingin, menyebabkan perubahan warna jari pucat, sianosis, lalu normal kembali saat hangat.",
     "opsi": {}
    },
    "tautanBagian": "heart-pathology#aneurisma-raynaud",
@@ -215,13 +215,13 @@
     "B": "Emfisema paru",
     "C": "Bronkitis kronis murni",
     "D": "Bronkopneumonia bakterial",
-    "E": "Gagal jantung kiri (left heart failure)"
+    "E": "Gagal jantung kiri"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Ortopnea, paroxysmal nocturnal dyspnea, hemoptisis, dan ronki basah paru mencerminkan kongesti serta edema paru akibat kegagalan pompa ventrikel kiri.",
+    "benar": "Jawaban lengkap: Gagal jantung kiri (left heart failure). Ortopnea, paroxysmal nocturnal dyspnea, hemoptisis, dan ronki basah paru mencerminkan kongesti serta edema paru akibat kegagalan pompa ventrikel kiri.",
     "opsi": {}
    },
    "tautanBagian": "heart-pathology#gagal-jantung"

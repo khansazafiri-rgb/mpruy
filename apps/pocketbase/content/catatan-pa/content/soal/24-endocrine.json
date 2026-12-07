@@ -10,10 +10,10 @@
    "subtopik": "tiroid",
    "stem": "Nava (30 tahun) mengeluh leher semakin membesar, sering gemetar, dan jantung berdebar-debar sejak 3 tahun terakhir. Pemeriksaan fisik menunjukkan pembesaran kelenjar tiroid difus disertai oftalmopati (pada kasus klasik), dan laboratorium menunjukkan TSH menurun serta free T4 meningkat. Diagnosis yang paling tepat adalah...",
    "opsi": {
-    "A": "Toxic multinodular goiter (sindrom Plummer)",
+    "A": "Toxic multinodular goiter",
     "B": "Grave's disease",
     "C": "Diffuse non-toxic goiter",
-    "D": "Tiroiditis granulomatosa (De Quervain)",
+    "D": "Tiroiditis granulomatosa",
     "E": "Tiroiditis Hashimoto"
    },
    "kunci": "B",
@@ -33,7 +33,7 @@
    "stem": "Nava (50 tahun) mengeluh leher terasa penuh sejak 5 bulan terakhir dengan pembesaran tiroid difus. Laboratorium menunjukkan peningkatan TSH dan penurunan T3 serta T4. Pemeriksaan histopatologi pascaoperasi memperlihatkan atrofi folikel, metaplasia sel Hurthle (onkositik), dan infiltrasi limfosit membentuk germinal center. Diagnosis yang tepat adalah...",
    "opsi": {
     "A": "Tiroiditis Hashimoto",
-    "B": "Tiroiditis granulomatosa (De Quervain)",
+    "B": "Tiroiditis granulomatosa",
     "C": "Tiroiditis limfositik subakut",
     "D": "Diffuse non-toxic goiter",
     "E": "Grave's disease"
@@ -56,7 +56,7 @@
    "opsi": {
     "A": "Berat badan turun drastis meski nafsu makan meningkat",
     "B": "Banyak berkeringat dan tidak tahan panas",
-    "C": "Mudah lelah, intoleransi dingin, dan berat badan naik (gemuk/miksedema)",
+    "C": "Mudah lelah, intoleransi dingin, dan berat badan naik",
     "D": "Eksoftalmos bilateral dan tremor halus",
     "E": "Takikardia persisten dan diare kronis"
    },
@@ -64,7 +64,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Hipotiroidisme menurunkan laju metabolisme basal sehingga menimbulkan kelelahan, intoleransi dingin, bradikardia, penambahan berat badan, dan miksedema.",
+    "benar": "Jawaban lengkap: Mudah lelah, intoleransi dingin, dan berat badan naik (gemuk/miksedema). Hipotiroidisme menurunkan laju metabolisme basal sehingga menimbulkan kelelahan, intoleransi dingin, bradikardia, penambahan berat badan, dan miksedema.",
     "opsi": {}
    },
    "tautanBagian": "endocrine#tiroid"
@@ -76,7 +76,7 @@
    "subtopik": "tiroid",
    "stem": "Zizi mengalami hambatan pertumbuhan fisik (bertubuh pendek) dan saat beranjak dewasa tampak mengalami keterbelakangan inteligensi (kretinisme). Kelainan ini disebabkan oleh defisiensi hormon...",
    "opsi": {
-    "A": "Hormon tiroid (T4 / tiroksin)",
+    "A": "Hormon tiroid",
     "B": "Somatostatin",
     "C": "Kortisol adrenal",
     "D": "Aldosteron",
@@ -86,7 +86,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Kretinisme adalah gangguan perkembangan sistem saraf dan rangka berat (perawakan pendek dan disabilitas intelektual) akibat defisiensi hormon tiroid sejak masa janin atau bayi.",
+    "benar": "Jawaban lengkap: Hormon tiroid (T4 / tiroksin). Kretinisme adalah gangguan perkembangan sistem saraf dan rangka berat (perawakan pendek dan disabilitas intelektual) akibat defisiensi hormon tiroid sejak masa janin atau bayi.",
     "opsi": {}
    },
    "tautanBagian": "endocrine#tiroid",
@@ -103,7 +103,7 @@
    "opsi": {
     "A": "Garam beryodium",
     "B": "Bayam merah",
-    "C": "Kubis, kalsium berlebih, dan singkong (cassava)",
+    "C": "Kubis, kalsium berlebih, dan singkong",
     "D": "Wortel segar",
     "E": "Natrium klorida"
    },
@@ -111,7 +111,7 @@
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Kubis (famili Brassicaceae), singkong (mengandung tiosianat), dan kalsium berlebih bersifat goitrogenik karena menghambat ambilan yodium atau sintesis hormon tiroid.",
+    "benar": "Jawaban lengkap: Kubis, kalsium berlebih, dan singkong (cassava). Kubis (famili Brassicaceae), singkong (mengandung tiosianat), dan kalsium berlebih bersifat goitrogenik karena menghambat ambilan yodium atau sintesis hormon tiroid.",
     "opsi": {}
    },
    "tautanBagian": "endocrine#tiroid",
@@ -173,7 +173,7 @@
     "A": "Tidak berpengaruh sama sekali terhadap siklus menstruasi",
     "B": "Peningkatan libido secara berlebihan",
     "C": "Kesuburan meningkat pesat",
-    "D": "Pertumbuhan tinggi badan sangat cepat (gigantisme)",
+    "D": "Pertumbuhan tinggi badan sangat cepat",
     "E": "Galaktorea disertai amenore dan infertilitas"
    },
    "kunci": "E",
@@ -193,16 +193,16 @@
    "stem": "Nava (50 tahun) mengeluh sangat sering haus (polidipsia) dan sering buang air kecil dalam jumlah banyak (poliuria) sejak 3 bulan lalu. Pemeriksaan lab menunjukkan Na 155 mEq/L, K 3,9 mEq/L, glukosa darah 84 mg/dL, kreatinin 1 mg/dL, dan osmolalitas serum 350 mOsm/kg. Kondisi diabetes insipidus sentral tersebut disebabkan oleh defisiensi hormon...",
    "opsi": {
     "A": "Insulin",
-    "B": "Antidiuretic hormone (ADH / vasopresin)",
+    "B": "Antidiuretic hormone",
     "C": "Aldosteron",
-    "D": "Hormon pertumbuhan (GH)",
+    "D": "Hormon pertumbuhan",
     "E": "Kortisol"
    },
    "kunci": "B",
    "status_kunci": "dari-pengguna",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
-    "benar": "Diabetes insipidus sentral disebabkan defisiensi ADH (vasopresin) dari neurohipofisis sehingga ginjal gagal memekatkan urin, memicu poliuria, polidipsia, dan hipernatremia.",
+    "benar": "Jawaban lengkap: Antidiuretic hormone (ADH / vasopresin). Diabetes insipidus sentral disebabkan defisiensi ADH (vasopresin) dari neurohipofisis sehingga ginjal gagal memekatkan urin, memicu poliuria, polidipsia, dan hipernatremia.",
     "opsi": {}
    },
    "tautanBagian": "endocrine#hipofisis",

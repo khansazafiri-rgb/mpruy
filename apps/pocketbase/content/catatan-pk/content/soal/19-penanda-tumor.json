@@ -15,7 +15,7 @@
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
     "D": "Hanya 4 yang benar",
-    "E": "Semua benar (1, 2, 3, dan 4)"
+    "E": "Semua benar"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
@@ -131,7 +131,7 @@
     "B": "Karsinoma mamma",
     "C": "Choriocarcinoma",
     "D": "Karsinoma pankreas",
-    "E": "Karsinoma paru jenis Small Cell Lung Ca (SCLC)"
+    "E": "Karsinoma paru jenis Small Cell Lung Ca"
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",
@@ -186,7 +186,7 @@
    "opsi": {
     "A": "Karsinoma Hepatosellular",
     "B": "Karsinoma ovarium",
-    "C": "Karsinoma Payudara ( Ca. Mammae)",
+    "C": "Karsinoma Payudara",
     "D": "Karsinoma Kolorektal",
     "E": "Karsinoma Pankreas"
    },
@@ -213,7 +213,7 @@
    "subtopik": "kolorektal-pankreas-prostat",
    "stem": "Ca 19-9 sering meningkat pada karsinoma",
    "opsi": {
-    "A": "Karsinoma paru jenis Non Small Cell Lung Ca (NSCLC)",
+    "A": "Karsinoma paru jenis Non Small Cell Lung Ca",
     "B": "Karsinoma pankreas",
     "C": "Karsinoma Hepatosellular",
     "D": "Karsinoma mamma",
@@ -246,7 +246,7 @@
     "B": "Karsinoma pankreas",
     "C": "Karsinoma mamma",
     "D": "Karsinoma ovarium",
-    "E": "Karsinoma paru jenis Small Cell Lung Ca (SCLC)"
+    "E": "Karsinoma paru jenis Small Cell Lung Ca"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
@@ -273,7 +273,7 @@
    "opsi": {
     "A": "CEA meningkat sesuai stadium kanker",
     "B": "CEA dapat meningkat pada karsinoma kolorektal",
-    "C": "CEA tidak dapat meningkat pada karsinoma payudara (Ca. mammae)",
+    "C": "CEA tidak dapat meningkat pada karsinoma payudara",
     "D": "CEA meningkat sesuai jenis histopatologi sel pada kanker kolorektal",
     "E": "Pada karsinoma paru dijumpai CEA yang selalu meningkat"
    },
@@ -301,7 +301,7 @@
    "stem": "Beta HCG yang tetap tinggi pasca kuretase Mola Hidatidosa mencurigakan suatu:",
    "opsi": {
     "A": "Karsinoma pankreas",
-    "B": "Karsinoma paru jenis small cell lung Ca (SCLC)",
+    "B": "Karsinoma paru jenis small cell lung Ca",
     "C": "Chorio carcinoma",
     "D": "Karsinoma mamma",
     "E": "Karsinoma ovarium"
@@ -332,7 +332,7 @@
     "A": "Karsinoma Hepatosellular",
     "B": "Karsinoma Pankreas",
     "C": "Karsinoma ovarium",
-    "D": "Karsinoma Payudara ( Ca. Mammae)",
+    "D": "Karsinoma Payudara",
     "E": "Karsinoma Kolorektal"
    },
    "kunci": "C",

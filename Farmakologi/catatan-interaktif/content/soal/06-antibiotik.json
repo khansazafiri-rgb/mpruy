@@ -642,7 +642,7 @@
    "subtopik": "tautan-antikanker-dan-lintas-bab",
    "stem": "Xeno (penderita kanker testis) menerima obat antikanker yang nefrotoksik, yaitu:",
    "opsi": {
-    "A": "Cisplatin (bersifat nefrotoksik sehingga pemberiannya secara agresif intravena, sekarang digantikan carboplatin)",
+    "A": "Cisplatin",
     "B": "Leuprolide",
     "C": "Vinblastine",
     "D": "Etoposide",
@@ -710,7 +710,7 @@
    "opsi": {
     "A": "Doxorubicin",
     "B": "Vinblastine",
-    "C": "Bleomycin (efek samping berupa fibrosis paru)",
+    "C": "Bleomycin",
     "D": "Dacarbazine",
     "E": "Vinblastine"
    },
@@ -978,7 +978,7 @@
     "B": "Pengobatan pasien tersebut harus diulang dari awal",
     "C": "Pasien tersebut harus mendapat ethambutol untuk mencegah resistensi",
     "D": "Perjalanan pengobatan pasien tersebut tidak berdampak apa-apa",
-    "E": "Pasien tersebut dikategorikan sebagai pasien dengan multidrug resisten (MDR)"
+    "E": "Pasien tersebut dikategorikan sebagai pasien dengan multidrug resisten"
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
@@ -1298,7 +1298,7 @@
     "A": "Menghambat fusi virus dan membran sel",
     "B": "Mencegah integrasi gen proviral ke dalam DNA manusia",
     "C": "Menghambat protease HIV untuk mengurangi produksi partikel infeksi HIV",
-    "D": "Menghambat DNA polimerase yang diarahkan oleh RNA virus (reverse transcriptase)",
+    "D": "Menghambat DNA polimerase yang diarahkan oleh RNA virus",
     "E": "Langsung memblokir DNA polimerase yang bergantung pada RNA dan DNA"
    },
    "kunci": "C",
@@ -1523,7 +1523,7 @@
    "stem": "Nava (28 tahun) datang ke poliklinik dengan keluhan nyeri di kemaluan. Pada pemeriksaan didapatkan vesikel bergerombol pada vulva vaginalis. Diagnosis penyakit tersebut adalah Herpes simplex. Obat yang digunakan:",
    "opsi": {
     "A": "Amantadine: Mencegah uncoating dari virus influenza",
-    "B": "Ribavirin: Analog Guanosine, menghambat sintesis mRNA virus (anti Influenza)",
+    "B": "Ribavirin: Analog Guanosine, menghambat sintesis mRNA virus",
     "C": "Acyclovir: Menghambat DNA polimerase, sintesis DNA virus terhambat",
     "D": "Zidovudine: Obat retrovirus NRTI",
     "E": "Indinavir: Menghambat protease HIV"
@@ -2751,7 +2751,7 @@
     "B": "Bacillus Calmette Guerin",
     "C": "IL-2",
     "D": "Interferon gamma",
-    "E": "Immunoglobulin Intravena (di Katzung efeknya imunosupresif, bisa untuk penyakit yang berhubungan dengan imun tinggi)"
+    "E": "Immunoglobulin Intravena"
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
@@ -3568,7 +3568,7 @@
    "stem": "Xeno (67 tahun) datang ke dokter dengan keluhan batuk berdahak. Sputum kental berwarna kuning. Pak juga mengeluh badannya panas, menggigil dan lemah. Sebelumnya pernah alergi amoxicillin. Tekanan darah 150/90, RR 36×/menit dan suhu 39°C. Pada jari-jari terdapat clubbing. Hasil foto rontgen terdapat konsolidasi pada lobus kanan tengah. Pewarnaan gram menunjukkan basil gram positif. Regimen antibiotik yang dipilih untuk terapi empiris kasus di atas adalah:",
    "opsi": {
     "A": "Penicillin",
-    "B": "Cephalosporin (jangan memilih golongan cephalosporin karena pasien punya riwayat alergi amoxicillin)",
+    "B": "Cephalosporin",
     "C": "Azithromycin",
     "D": "Chloramphenicol",
     "E": "Clindamycin"
@@ -4330,7 +4330,7 @@
    "subtopik": "tautan-antimalaria",
    "stem": "Untuk mengobati Plasmodium falciparum resisten chloroquine:",
    "opsi": {
-    "A": "ACT (Artemisinin Combination Therapy)",
+    "A": "ACT",
     "B": "Quinine monoterapi",
     "C": "Chloroquine dosis tinggi",
     "D": "Primaquine monoterapi",
