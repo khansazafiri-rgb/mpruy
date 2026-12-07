@@ -16353,7 +16353,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Mekanisme: insulin berikatan pada reseptor tirosin kinase transmembran → meningkatkan transpor/ambilan (uptake) glukosa ke dalam sel otot, hati, dan jaringan adiposa. Catatan penting: sistem saraf pusat (otak) tidak memerlukan insulin untuk ambilan glukosa. Kekurangan insulin memicu lipolisis dan proteolisis otot sehingga pasien kurus dan lemas.",
+   "explanation": "**Kenapa benar:** Insulin tidak melewati plasenta sehingga aman untuk janin dan memberi kontrol glukosa yang bisa dititrasi pada diabetes gestasional.\n**Opsi lain:** Glimepirid dan glibenklamid menembus plasenta dan dapat menimbulkan hipoglikemia neonatus. Metformin menembus plasenta dan datanya terbatas. Akarbosa kurang efektif dan datanya sedikit.",
    "sources": [
     {
      "kind": "html",
@@ -16404,7 +16404,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Garam Iodida: Larutan Lugol (iodin + KI) & SSKI — Menghambat iodinasi tirosin dan menghambat pelepasan/proteolisis hormon tiroid (efek Wolff-Chaikoff); mengecilkan vaskularisasi kelenjar — Onset cepat (2-7 hari). Dipakai pada badai tiroid (thyroid storm) dan persiapan sebelum reseksi bedah tiroid hiperaktif — Ruam, demam obat, rasa logam di mulut, gangguan perdarahan, jarang anafilaksis.",
+   "explanation": "**Kenapa benar:** Larutan Lugol (iodida dosis tinggi) diberikan sebelum tiroidektomi karena menghambat pelepasan hormon dan mengurangi vaskularisasi kelenjar (efek Wolff-Chaikoff), sehingga operasi lebih aman.\n**Opsi lain:** Iodium radioaktif adalah terapi definitif nonbedah. PTU dan metimazol menurunkan sintesis hormon sebelumnya untuk mencapai eutiroid. Metamizol adalah analgesik, bukan obat tiroid.",
    "sources": [
     {
      "kind": "html",
@@ -16455,7 +16455,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Tiazolidindion (TZD) — Pioglitazone, rosiglitazone — Mengaktifkan reseptor inti PPAR-γ → mengatur transkripsi gen metabolisme karbohidrat & lipid → meningkatkan sensitivitas insulin di otot & jaringan lemak — TIDAK — Retensi cairan/edema, kenaikan berat badan (hindari pada gagal jantung).",
+   "explanation": "**Kenapa benar:** Tiazolidindion (pioglitazon, rosiglitazon) mengaktifkan reseptor PPAR-gamma yang mengatur transkripsi gen untuk pemanfaatan glukosa dan metabolisme lemak, sehingga menaikkan sensitivitas insulin.\n**Opsi lain:** Analog amilin adalah pramlintid. Perangsangan tirosin kinase reseptor insulin adalah kerja insulin sendiri. Penghambatan DPP-4 adalah gliptin. Penghambatan SGLT2 adalah gliflozin.",
    "sources": [
     {
      "kind": "html",
@@ -16506,7 +16506,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Karena metformin (menurunkan produksi glukosa hati & resistensi) dan glibenklamid (meningkatkan sekresi insulin) bekerja lewat mekanisme berbeda yang saling melengkapi, sedangkan glibenklamid dan gliklazid sama-sama golongan sulfonilurea sehingga hanya menambah risiko hipoglikemia.",
+   "explanation": "**Kenapa benar:** Pasien dislipidemia dan obesitas dengan HbA1c 8 persen paling tepat diberi metformin yang menurunkan produksi glukosa hati, tidak menaikkan berat badan, dan tidak menimbulkan hipoglikemia.\n**Opsi lain:** Glimepirid, glibenklamid, dan repaglinid merangsang rilis insulin sehingga berisiko hipoglikemia dan menaikkan berat badan. Insulin juga berisiko hipoglikemia dan tidak perlu sebagai pilihan pertama.",
    "sources": [
     {
      "kind": "html",
@@ -16557,7 +16557,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Pulau Langerhans pankreas terdiri dari sel alfa (20%) penghasil glukagon (memecah glikogen menjadi glukosa di hati) dan sel beta (75%) penghasil insulin. Diabetes Melitus (DM) ditandai hiperglikemia kronis dengan gejala klasik 3P (poliuria, polidipsia, polifagia). Tipe 1: autoimun, ketosis umum, insulin wajib. Tipe 2: resistensi insulin, sering obesitas, insulin hanya bila gagal terapi lain.",
+   "explanation": "**Kenapa benar:** Insulin tidak hanya untuk DM tipe 1. Insulin juga diperlukan pada DM tipe 2 yang gagal OAD, ketoasidosis, diabetes gestasional, dan stres berat.\n**Opsi lain:** Insulin ultra-short dipakai pada keadaan darurat. Kombinasi short dan intermediate atau long-acting dipakai untuk kontrol basal dan prandial. Ambilan glukosa di SSP tidak bergantung insulin. Insulin mencegah ketoasidosis.",
    "sources": [
     {
      "kind": "html",
@@ -16608,7 +16608,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "SERM (Selective Estrogen Receptor Modulator) — Tamoxifen, raloxifene, clomiphene — Sifat unik: bertindak sebagai agonis estrogen di jaringan tertentu dan antagonis di jaringan lain (mis. tamoksifen antagonis di payudara untuk kanker payudara, tetapi agonis di tulang & endometrium; raloksifen agonis tulang & antagonis payudara/endometrium; klomifen induksi ovulasi).",
+   "explanation": "**Kenapa benar:** SERM bersifat selektif jaringan: agonis estrogen di beberapa jaringan (misal tulang) dan antagonis di jaringan lain (misal payudara), sehingga dipakai pada kanker payudara dan osteoporosis.\n**Opsi lain:** SERM memang mengikat reseptor estrogen dan tidak menghambat aromatase (itu inhibitor aromatase). SERM bukan agonis progestasional dan bukan reseptor membran.",
    "sources": [
     {
      "kind": "html",
@@ -16659,7 +16659,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Biguanid — Metformin — TIDAK menstimulasi sekresi insulin! Menghambat glukoneogenesis hati & ginjal, meningkatkan ambilan/glikolisis glukosa perifer, memperlambat absorpsi glukosa usus, menurunkan glukagon — TIDAK — Lini pertama DM tipe 2 (terutama gemuk/obesitas); tidak menaikkan BB. ES tersering: gangguan gastrointestinal (mual, diare); risiko asidosis laktat (bukan alkalosis!) pada gagal ginjal/gagal jantung berat.",
+   "explanation": "**Kenapa benar:** Efek tidak diinginkan metformin yang paling sering adalah gangguan gastrointestinal (mual, diare, rasa logam).\n**Opsi lain:** Metformin tidak menimbulkan hipoglikemia, tidak menaikkan berat badan, dan tidak menaikkan kolesterol (justru dapat menurunkan). Efek serius yang perlu diwaspadai adalah asidosis laktat, bukan alkalosis.",
    "sources": [
     {
      "kind": "html",
@@ -16710,7 +16710,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Tioamida: Methimazole & Propylthiouracil (PTU) — Menghambat enzim peroksidase tiroid → mencegah iodinasi residu tirosin pada tiroglobulin dan kopling MIT/DIT (PTU juga menghambat konversi T4 → T3 perifer) — Onset lambat (3-4 minggu karena cadangan hormon belum habis). PTU dipilih pada kehamilan (terutama trimester 1) karena lebih sedikit menembus plasenta dan ASI dibanding metimazol — Ruam, agranulositosis (jarang namun serius), hepatotoksisitas (PTU).",
+   "explanation": "**Kenapa benar:** PTU dan metimazol menghambat peroksidase tiroid sehingga iodium tidak dapat ditambahkan ke residu tirosin pada tiroglobulin dan sintesis T3 dan T4 menurun.\n**Opsi lain:** Pelepasan hormon dihambat iodida. Penyerapan iodida oleh tiroid dihambat tiosianat dan perklorat. TSH tidak dihambat langsung. Metabolisme T3 perifer justru dihambat (bukan dipercepat) oleh PTU dan propranolol.",
    "sources": [
     {
      "kind": "html",
@@ -16761,7 +16761,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kontrasepsi Parenteral (Suntik) — DMPA (depot medroxyprogesterone acetate) IM/SC tiap 3 bulan (atau kombinasi tiap 1 bulan) — Menekan ovulasi & mengentalkan mukus serviks — Spotting/perdarahan tahun pertama lalu amenore, hiperpigmentasi, naik TD, migrain (tidak meningkatkan libido — ).",
+   "explanation": "**Kenapa benar:** Suntik tiga bulan (DMPA) menekan estrogen sehingga libido biasanya menurun, bukan meningkat.\n**Opsi lain:** Hiperpigmentasi (melasma), amenore, kenaikan tekanan darah, dan migren termasuk efek samping yang dikenal.",
    "sources": [
     {
      "kind": "html",
@@ -16812,7 +16812,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Memilih kortikosteroid berarti menimbang tiga hal: potensi antiinflamasi, aktivitas mineralokortikoid (retensi garam dan air), dan rute atau sasaran (sistemik, inhalasi, topikal). Hidrokortison memiliki keduanya; betametason dan deksametason sangat poten tanpa retensi garam; fludrokortison hampir murni mineralokortikoid. Antagonis dan penghambat sintesis dipakai bila kortikosteroid berlebih (sindrom Cushing). Fludrocortisone — Mineralokortikoid poten — Dikombinasi bersama kortisol pada insufisiensi adrenal (Addison / pascaadrenalektomi) karena kortisol saja tidak cukup menahan garam.",
+   "explanation": "**Kenapa benar:** Insufisiensi adrenal akut membutuhkan glukokortikoid (kortisol atau hidrokortison) dan mineralokortikoid (fludrokortison) untuk mengganti kedua hormon yang hilang.\n**Opsi lain:** Metirapon menghambat sintesis kortisol, sehingga justru memperburuk. Triamsinolon dan deksametason tidak memiliki efek mineralokortikoid. Aldosteron dan fludrokortison tidak memberi glukokortikoid.",
    "sources": [
     {
      "kind": "html",
@@ -16863,7 +16863,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sulfonilurea (insulin secretagogue) — Gen 1: tolbutamide, chlorpropamide, tolazamide. Gen 2: glyburide (glibenclamide), glipizide, glimepiride, gliclazide — Menutup kanal K⁺-ATP sel beta pankreas → depolarisasi → influks Ca²⁺ → meningkatkan rilis insulin endogen (butuh sel beta fungsional) — YA (tinggi!) — Menambah berat badan; glipizide & gliclazide t½ lebih pendek (sering dicoba dulu, slide 48).",
+   "explanation": "**Kenapa benar:** Glipizid adalah sulfonilurea yang merangsang rilis insulin sehingga berisiko hipoglikemia.\n**Opsi lain:** Miglitol (penghambat alfa-glukosidase), sitagliptin (DPP-4), pioglitazon (sensitizer insulin), dan kanagliflozin (SGLT2) tidak merangsang rilis insulin sehingga jarang menimbulkan hipoglikemia.\n**Catatan:** Stem ambigu karena meminta obat yang berisiko hipoglikemia untuk dihindari; kunci memilih obat berisiko tersebut.",
    "sources": [
     {
      "kind": "html",
@@ -16914,7 +16914,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penghambat α-glukosidase — Acarbose, miglitol — Analog karbohidrat yang menghambat enzim α-glukosidase di usus → memperlambat pemecahan & absorpsi karbohidrat → menurunkan hiperglikemia postprandial; diminum sesaat sebelum makan — TIDAK — Kembung, flatulensi, diare; berguna mencegah DM tipe 2 pada prediabetes.",
+   "explanation": "**Kenapa benar:** Miglitol adalah penghambat alfa-glukosidase yang diminum sesaat sebelum makan agar pemecahan karbohidrat melambat, tanpa menaikkan berat badan.\n**Opsi lain:** Glipizid dan pioglitazon menaikkan berat badan. Eksenatid adalah suntikan agonis GLP-1. Sitagliptin adalah penghambat DPP-4 yang tidak bekerja pada penyerapan karbohidrat.",
    "sources": [
     {
      "kind": "html",
@@ -16965,7 +16965,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Biguanid — Metformin — TIDAK menstimulasi sekresi insulin! Menghambat glukoneogenesis hati & ginjal, meningkatkan ambilan/glikolisis glukosa perifer, memperlambat absorpsi glukosa usus, menurunkan glukagon — TIDAK — Lini pertama DM tipe 2 (terutama gemuk/obesitas); tidak menaikkan BB. ES tersering: gangguan gastrointestinal (mual, diare); risiko asidosis laktat (bukan alkalosis!) pada gagal ginjal/gagal jantung berat.",
+   "explanation": "**Kenapa benar:** Efek tidak diinginkan metformin yang paling sering adalah gangguan gastrointestinal (mual, diare, rasa logam).\n**Opsi lain:** Metformin tidak menimbulkan hipoglikemia, tidak menaikkan berat badan, dan tidak menaikkan kolesterol (justru dapat menurunkan). Efek serius yang perlu diwaspadai adalah asidosis laktat, bukan alkalosis.",
    "sources": [
     {
      "kind": "html",
@@ -17016,7 +17016,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Tioamida: Methimazole & Propylthiouracil (PTU) — Menghambat enzim peroksidase tiroid → mencegah iodinasi residu tirosin pada tiroglobulin dan kopling MIT/DIT (PTU juga menghambat konversi T4 → T3 perifer) — Onset lambat (3-4 minggu karena cadangan hormon belum habis). PTU dipilih pada kehamilan (terutama trimester 1) karena lebih sedikit menembus plasenta dan ASI dibanding metimazol — Ruam, agranulositosis (jarang namun serius), hepatotoksisitas (PTU).",
+   "explanation": "**Kenapa benar:** PTU dan metimazol menghambat peroksidase tiroid sehingga iodium tidak dapat ditambahkan ke residu tirosin pada tiroglobulin dan sintesis T3 dan T4 menurun.\n**Opsi lain:** Pelepasan hormon dihambat iodida. Penyerapan iodida oleh tiroid dihambat tiosianat dan perklorat. TSH tidak dihambat langsung. Metabolisme T3 perifer justru dihambat (bukan dipercepat) oleh PTU dan propranolol.",
    "sources": [
     {
      "kind": "html",
@@ -17067,7 +17067,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Kelenjar korteks adrenal (dirangsang ACTH hipofisis) menghasilkan dua keluarga hormon kortikosteroid: glukokortikoid (kortisol) untuk metabolisme karbohidrat-protein-lemak, antiinflamasi, antialergi, dan respons stres, serta mineralokortikoid (aldosteron) untuk mempertahankan keseimbangan cairan lewat reabsorpsi natrium di tubulus ginjal. Kekurangan hormon adrenal disebut Penyakit Addison, sedangkan kelebihannya disebut Sindroma Cushing. Maturasi paru janin: glukokortikoid (seperti betametason/deksametason) mempercepat (bukan menghambat!) pematangan/maturasi paru janin dengan merangsang produksi surfaktan.",
+   "explanation": "**Kenapa benar:** Kortikosteroid justru mempercepat maturasi paru janin (betametason antenatal untuk bayi prematur), sehingga pernyataan bahwa ia menghambatnya salah.\n**Opsi lain:** Penggunaan pada anak menekan pertumbuhan, dapat menimbulkan katarak, osteoporosis lewat gangguan metabolisme kalsium, dan glukokortikoid juga punya efek mineralokortikoid.",
    "sources": [
     {
      "kind": "html",
@@ -17118,7 +17118,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Insulin adalah hormon peptida yang diberikan suntik; ia berikatan dengan reseptor tirosin kinase transmembran sehingga transpor glukosa ke dalam sel meningkat. Sediaan insulin dibedakan menurut onset dan lama kerja, dan pilihannya bergantung pada situasi: kegawatan (ketoasidosis) memerlukan insulin kerja cepat, sedangkan kebutuhan basal memakai insulin kerja panjang. Long-acting (basal) — Insulin detemir, insulin glargine — Kadar basal datar tanpa puncak (peakless) > 20 jam — Insulin basal sekali/dua kali sehari.",
+   "explanation": "**Kenapa benar:** Insulin detemir adalah insulin analog kerja panjang yang dipakai sebagai basal untuk menekan produksi glukosa hati sepanjang hari.\n**Opsi lain:** Insulin reguler, glulisin, lispro, dan aspart adalah kerja pendek atau cepat untuk kontrol prandial, bukan basal.",
    "sources": [
     {
      "kind": "html",
@@ -17169,7 +17169,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Insulin adalah hormon peptida yang diberikan suntik; ia berikatan dengan reseptor tirosin kinase transmembran sehingga transpor glukosa ke dalam sel meningkat. Sediaan insulin dibedakan menurut onset dan lama kerja, dan pilihannya bergantung pada situasi: kegawatan (ketoasidosis) memerlukan insulin kerja cepat, sedangkan kebutuhan basal memakai insulin kerja panjang. Rapid-acting (ultra-short) — Insulin lispro, insulin aspart, insulin glulisine — Onset sangat cepat, puncak awal — Kontrol gula setelah makan; dapat dipakai cepat pada kegawatan hiperglikemia/KAD.",
+   "explanation": "**Kenapa benar:** Ketoasidosis diabetik membutuhkan insulin kerja cepat. Insulin aspart (analog rapid-acting) bekerja dalam belasan menit sehingga cepat menurunkan glukosa dan menghentikan ketogenesis.\n**Opsi lain:** Tolbutamid dan gliburid adalah sulfonilurea yang tidak dipakai pada ketoasidosis. NPH dan detemir bekerja lambat atau panjang.",
    "sources": [
     {
      "kind": "html",
@@ -17220,7 +17220,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Tiazolidindion (TZD) — Pioglitazone, rosiglitazone — Mengaktifkan reseptor inti PPAR-γ → mengatur transkripsi gen metabolisme karbohidrat & lipid → meningkatkan sensitivitas insulin di otot & jaringan lemak — TIDAK — Retensi cairan/edema, kenaikan berat badan (hindari pada gagal jantung).",
+   "explanation": "**Kenapa benar:** Tiazolidindion (pioglitazon, rosiglitazon) mengaktifkan reseptor PPAR-gamma yang mengatur transkripsi gen untuk pemanfaatan glukosa dan metabolisme lemak, sehingga menaikkan sensitivitas insulin.\n**Opsi lain:** Analog amilin adalah pramlintid. Perangsangan tirosin kinase reseptor insulin adalah kerja insulin sendiri. Penghambatan DPP-4 adalah gliptin. Penghambatan SGLT2 adalah gliflozin.",
    "sources": [
     {
      "kind": "html",
@@ -17271,7 +17271,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hormon adalah zat aktif yang dihasilkan kelenjar endokrin dan masuk ke peredaran darah untuk memengaruhi jaringan target secara spesifik. Kelenjar endokrin meliputi hipotalamus, pituitari (hipofisis), tiroid, paratiroid, adrenal, pankreas, plasenta, ovarium, dan testis. Oksitosin (pituitari posterior) — Oxytocin — Atosiban (tokolitik) — Oxytocin: induksi persalinan & menghentikan perdarahan pascapersalinan akibat atonia uteri (kontraksi rahim tidak adekuat).",
+   "explanation": "**Kenapa benar:** Atonia uteri pascapersalinan ditangani oksitosin yang merangsang kontraksi miometrium sehingga menghentikan perdarahan.\n**Opsi lain:** Medroksiprogesteron dan etinilestradiol adalah hormon kontrasepsi. Desmopresin adalah analog ADH. Atosiban adalah antagonis oksitosin yang malah menghambat kontraksi.",
    "sources": [
     {
      "kind": "html",
@@ -17322,7 +17322,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Kontrasepsi Parenteral (Suntik) — DMPA (depot medroxyprogesterone acetate) IM/SC tiap 3 bulan (atau kombinasi tiap 1 bulan) — Menekan ovulasi & mengentalkan mukus serviks — Spotting/perdarahan tahun pertama lalu amenore, hiperpigmentasi, naik TD, migrain (tidak meningkatkan libido — ).",
+   "explanation": "**Kenapa benar:** Suntik tiga bulan (DMPA) menekan estrogen sehingga libido biasanya menurun, bukan meningkat.\n**Opsi lain:** Hiperpigmentasi (melasma), amenore, kenaikan tekanan darah, dan migren termasuk efek samping yang dikenal.",
    "sources": [
     {
      "kind": "html",
@@ -17373,7 +17373,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Kontrasepsi mencegah kehamilan melalui pendekatan hormonal (oral, parenteral/suntik, implan/susuk, transdermal patch, IUD hormonal) atau non-hormonal (Copper-T IUD 10 tahun, kondom, diafragma, sterilisasi vasektomi/tubektomi, slide 79, 95-97). Kontrasepsi Darurat Pascasanggama (post-coital) — Levonorgestrel oral 0,75 mg diminum dalam 72 jam pascahubungan tanpa pelindung — Menunda/menghambat ovulasi & implantasi — Lebih efektif dibanding regimen kombinasi etinilestradiol/levonorgestrel.",
+   "explanation": "**Kenapa benar:** Levonorgestrel dosis tinggi adalah kontrasepsi darurat yang menunda ovulasi bila diminum sesegera mungkin dalam 72 jam setelah hubungan.\n**Opsi lain:** Dietilstilbestrol dan etinilestradiol adalah estrogen yang kurang aman dan efektif. Klomifen adalah penginduksi ovulasi. Leuprolid adalah analog GnRH.",
    "sources": [
     {
      "kind": "html",
@@ -17424,7 +17424,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Soal ini meminta pengecualian atau pernyataan yang tidak tepat; opsi kunci harus dibaca dalam konteks itu. Pulau Langerhans pankreas terdiri dari sel alfa (20%) penghasil glukagon (memecah glikogen menjadi glukosa di hati) dan sel beta (75%) penghasil insulin. Diabetes Melitus (DM) ditandai hiperglikemia kronis dengan gejala klasik 3P (poliuria, polidipsia, polifagia). Tipe 1: autoimun, ketosis umum, insulin wajib. Tipe 2: resistensi insulin, sering obesitas, insulin hanya bila gagal terapi lain.",
+   "explanation": "**Kenapa benar:** Insulin tidak hanya untuk DM tipe 1. Insulin juga diperlukan pada DM tipe 2 yang gagal OAD, ketoasidosis, diabetes gestasional, dan stres berat.\n**Opsi lain:** Insulin ultra-short dipakai pada keadaan darurat. Kombinasi short dan intermediate atau long-acting dipakai untuk kontrol basal dan prandial. Ambilan glukosa di SSP tidak bergantung insulin. Insulin mencegah ketoasidosis.",
    "sources": [
     {
      "kind": "html",
@@ -17475,7 +17475,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Estrogen dan progestin di pil KB diuraikan oleh enzim CYP450 hati. Obat yang menginduksi enzim itu (mis. rifampisin, fenitoin, karbamazepin, fenobarbital) mempercepat penguraiannya sehingga kadar hormon turun di bawah ambang penekan ovulasi. Metode non-hormonal tidak bergantung pada kadar hormon sehingga tidak terpengaruh interaksi ini.",
+   "explanation": "**Kenapa benar:** Antikonvulsan yang menginduksi enzim hati (karbamazepin, fenitoin) dan beberapa antibiotik (rifampisin) mempercepat metabolisme estrogen dan progestin sehingga pil KB gagal.\n**Opsi lain:** Analgesik umum dan antihipertensi tidak menginduksi enzim hati secara bermakna.",
    "sources": [
     {
      "kind": "html",
@@ -17526,7 +17526,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sulfonilurea (insulin secretagogue) — Gen 1: tolbutamide, chlorpropamide, tolazamide. Gen 2: glyburide (glibenclamide), glipizide, glimepiride, gliclazide — Menutup kanal K⁺-ATP sel beta pankreas → depolarisasi → influks Ca²⁺ → meningkatkan rilis insulin endogen (butuh sel beta fungsional) — YA (tinggi!) — Menambah berat badan; glipizide & gliclazide t½ lebih pendek (sering dicoba dulu, slide 48).",
+   "explanation": "**Kenapa benar:** Metformin (menurunkan produksi glukosa hati dan menaikkan sensitivitas insulin) dikombinasi dengan glibenklamid (sulfonilurea yang merangsang insulin) menghasilkan kerja yang saling melengkapi.\n**Opsi lain:** Dua sulfonilurea atau sulfonilurea + glinid adalah dua obat dengan mekanisme sama. Kombinasi dengan liraglutid adalah injeksi, bukan oral.",
    "sources": [
     {
      "kind": "html",
@@ -17577,7 +17577,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pil Oral Kombinasi (POK): Efek paling banyak dikeluhkan = gejala mirip hamil (gejala gravid): mual, muntah, nyeri tekan payudara, flek wajah, retensi air, naik BB. Estrogen dapat memicu/memperburuk MIGRAIN → hindari POK pada pasien migrain!",
+   "explanation": "**Kenapa benar:** Migren (terutama dengan aura) menaikkan risiko stroke dan estrogen dalam pil kombinasi menambah risiko tersebut, sehingga pil kombinasi dihindari.\n**Opsi lain:** Hirsutisme bahkan menjadi indikasi pil kombinasi tertentu. Penyakit radang panggul, gastritis, dan pernah memakai IUD bukan kontraindikasi.",
    "sources": [
     {
      "kind": "html",
@@ -17628,7 +17628,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Memilih kortikosteroid berarti menimbang tiga hal: potensi antiinflamasi, aktivitas mineralokortikoid (retensi garam dan air), dan rute atau sasaran (sistemik, inhalasi, topikal). Hidrokortison memiliki keduanya; betametason dan deksametason sangat poten tanpa retensi garam; fludrokortison hampir murni mineralokortikoid. Antagonis dan penghambat sintesis dipakai bila kortikosteroid berlebih (sindrom Cushing). Fludrocortisone — Mineralokortikoid poten — Dikombinasi bersama kortisol pada insufisiensi adrenal (Addison / pascaadrenalektomi) karena kortisol saja tidak cukup menahan garam.",
+   "explanation": "**Kenapa benar:** Insufisiensi adrenal akut membutuhkan glukokortikoid (kortisol atau hidrokortison) dan mineralokortikoid (fludrokortison) untuk mengganti kedua hormon yang hilang.\n**Opsi lain:** Metirapon menghambat sintesis kortisol, sehingga justru memperburuk. Triamsinolon dan deksametason tidak memiliki efek mineralokortikoid. Aldosteron dan fludrokortison tidak memberi glukokortikoid.",
    "sources": [
     {
      "kind": "html",
@@ -17679,7 +17679,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Insulin adalah hormon peptida yang diberikan suntik; ia berikatan dengan reseptor tirosin kinase transmembran sehingga transpor glukosa ke dalam sel meningkat. Sediaan insulin dibedakan menurut onset dan lama kerja, dan pilihannya bergantung pada situasi: kegawatan (ketoasidosis) memerlukan insulin kerja cepat, sedangkan kebutuhan basal memakai insulin kerja panjang. Karena insulin berupa protein besar yang tidak menembus sawar plasenta sehingga paling aman bagi janin.",
+   "explanation": "**Kenapa benar:** Insulin tidak melewati plasenta sehingga aman untuk janin dan memberi kontrol glukosa yang bisa dititrasi pada diabetes gestasional.\n**Opsi lain:** Glimepirid dan glibenklamid menembus plasenta dan dapat menimbulkan hipoglikemia neonatus. Metformin menembus plasenta dan datanya terbatas. Akarbosa kurang efektif dan datanya sedikit.",
    "sources": [
     {
      "kind": "html",
@@ -17730,7 +17730,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Tioamida: Methimazole & Propylthiouracil (PTU) — Menghambat enzim peroksidase tiroid → mencegah iodinasi residu tirosin pada tiroglobulin dan kopling MIT/DIT (PTU juga menghambat konversi T4 → T3 perifer) — Onset lambat (3-4 minggu karena cadangan hormon belum habis). PTU dipilih pada kehamilan (terutama trimester 1) karena lebih sedikit menembus plasenta dan ASI dibanding metimazol — Ruam, agranulositosis (jarang namun serius), hepatotoksisitas (PTU).",
+   "explanation": "**Kenapa benar:** PTU dan metimazol menghambat peroksidase tiroid sehingga iodium tidak dapat ditambahkan ke residu tirosin pada tiroglobulin dan sintesis T3 dan T4 menurun.\n**Opsi lain:** Pelepasan hormon dihambat iodida. Penyerapan iodida oleh tiroid dihambat tiosianat dan perklorat. TSH tidak dihambat langsung. Metabolisme T3 perifer justru dihambat (bukan dipercepat) oleh PTU dan propranolol.",
    "sources": [
     {
      "kind": "html",
@@ -17781,7 +17781,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pil Oral Kombinasi (POK): Efek paling banyak dikeluhkan = gejala mirip hamil (gejala gravid): mual, muntah, nyeri tekan payudara, flek wajah, retensi air, naik BB. Estrogen dapat memicu/memperburuk MIGRAIN → hindari POK pada pasien migrain!",
+   "explanation": "**Kenapa benar:** Perubahan atau lonjakan estrogen dalam kontrasepsi oral dapat memicu atau memperburuk migren.\n**Opsi lain:** Sumatriptan tidak menginduksi metabolisme estrogen. Estrogen tidak mengurangi efektivitas parasetamol. Progestin tidak diketahui memicu migren, dan ada keterkaitan antara kontrasepsi oral dan migren.",
    "sources": [
     {
      "kind": "html",
@@ -17832,7 +17832,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Meglitinid / Glinid (insulin secretagogue) — Repaglinide, nateglinide — Menutup kanal K⁺-ATP (sama seperti sulfonilurea), onset cepat & durasi singkat → diminum tepat sebelum makan untuk gula postprandial — Ya (lebih ringan dari sulfonilurea) — Repaglinide diekskresi dominan lewat empedu/hati (ekskresi ginjal minimal) → paling aman pada gangguan fungsi ginjal.",
+   "explanation": "**Kenapa benar:** Repaglinid dimetabolisme di hati dan hampir tidak diekskresi ginjal, sehingga aman pada gangguan fungsi ginjal.\n**Opsi lain:** Metformin dikontraindikasikan pada gagal ginjal karena risiko asidosis laktat. Glibenklamid dan glimepirid memiliki metabolit aktif yang diekskresi ginjal sehingga hipoglikemia memanjang. Glipizid relatif lebih aman tetapi tidak sebaik repaglinid.",
    "sources": [
     {
      "kind": "html",
@@ -17883,7 +17883,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Estrogen dan progestin di pil KB diuraikan oleh enzim CYP450 hati. Obat yang menginduksi enzim itu (mis. rifampisin, fenitoin, karbamazepin, fenobarbital) mempercepat penguraiannya sehingga kadar hormon turun di bawah ambang penekan ovulasi. Metode non-hormonal tidak bergantung pada kadar hormon sehingga tidak terpengaruh interaksi ini.",
+   "explanation": "**Kenapa benar:** Rifampisin menginduksi enzim CYP hati sehingga estrogen dan progestin pil KB cepat dimetabolisme dan efektivitasnya turun.\n**Opsi lain:** Etambutol dan streptomisin tidak menginduksi enzim. Simetidin dan eritromisin adalah penghambat enzim yang justru menaikkan kadar hormon.",
    "sources": [
     {
      "kind": "html",
@@ -17934,7 +17934,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Hiperglikemia pagi hari setelah insulin basal malam: pada dini hari terjadi lonjakan fisiologis hormon kontra-regulasi, terutama peningkatan growth hormone (GH) (dan kortisol), yang meningkatkan produksi glukosa hati sehingga gula darah pagi hari tinggi.",
+   "explanation": "**Kenapa benar:** Peningkatan hormon pertumbuhan menjelang pagi (fenomena dawn) menaikkan resistensi insulin dan produksi glukosa hati sehingga glukosa naik di pagi hari walau diberi insulin basal malam.\n**Opsi lain:** Insulin basal kerja panjang bukan penyebab hiperglikemia. Hiperkalemia tidak terkait. Siklus sirkadian insulin bukan mekanisme yang dikenal. Resistensi insulin menetap bukan penjelasan khas fenomena pagi hari.",
    "sources": [
     {
      "kind": "html",
@@ -17985,7 +17985,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Memilih kortikosteroid berarti menimbang tiga hal: potensi antiinflamasi, aktivitas mineralokortikoid (retensi garam dan air), dan rute atau sasaran (sistemik, inhalasi, topikal). Hidrokortison memiliki keduanya; betametason dan deksametason sangat poten tanpa retensi garam; fludrokortison hampir murni mineralokortikoid. Antagonis dan penghambat sintesis dipakai bila kortikosteroid berlebih (sindrom Cushing). Ketoconazole, Aminoglutethimide, Metyrapone — Penghambat sintesis steroid (ketokonazol menghambat enzim CYP450 adrenal) — Sindrom Cushing akibat tumor adrenal (menekan produksi berlebih kortikosteroid).",
+   "explanation": "**Kenapa benar:** Ketokonazol menghambat enzim steroidogenesis adrenal sehingga menurunkan sintesis kortisol pada tumor adrenal.\n**Opsi lain:** Kortisol, fluprednisolon, betametason, dan triamsinolon adalah kortikosteroid yang justru menambah gejala Cushing.",
    "sources": [
     {
      "kind": "html",
@@ -18036,7 +18036,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sulfonilurea (insulin secretagogue) — Gen 1: tolbutamide, chlorpropamide, tolazamide. Gen 2: glyburide (glibenclamide), glipizide, glimepiride, gliclazide — Menutup kanal K⁺-ATP sel beta pankreas → depolarisasi → influks Ca²⁺ → meningkatkan rilis insulin endogen (butuh sel beta fungsional) — YA (tinggi!) — Menambah berat badan; glipizide & gliclazide t½ lebih pendek (sering dicoba dulu, slide 48).",
+   "explanation": "**Kenapa benar:** Glipizid adalah sulfonilurea yang merangsang rilis insulin sehingga berisiko hipoglikemia.\n**Opsi lain:** Miglitol (penghambat alfa-glukosidase), sitagliptin (DPP-4), pioglitazon (sensitizer insulin), dan kanagliflozin (SGLT2) tidak merangsang rilis insulin sehingga jarang menimbulkan hipoglikemia.\n**Catatan:** Stem ambigu karena meminta obat yang berisiko hipoglikemia untuk dihindari; kunci memilih obat berisiko tersebut.",
    "sources": [
     {
      "kind": "html",
@@ -18087,7 +18087,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Analog Platinum: Sisplatin (Cisplatin), Karboplatin, Oksaliplatin — CCNS — Membentuk ikatan silang (cross-link) antaruntai DNA → apoptosis — Kanker testis (testicular cancer), ovarium, paru. ES spesifik: NEFROTOKSISITAS berat (butuh hidrasi IV agresif; karboplatin jauh lebih tidak nefrotoksik), ototoksisitas, mual-muntah berat.",
+   "explanation": "**Kenapa benar:** Sisplatin (analog platinum) menimbulkan nefrotoksisitas, sehingga diberikan dengan hidrasi intravena agresif dan manitol agar tubulus ginjal terlindungi.\n**Opsi lain:** Bleomisin menimbulkan fibrosis paru. Etoposid terutama menekan sumsum tulang. Vinblastin menimbulkan neurotoksik dan mielosupresi. Sitarabin menimbulkan toksisitas serebelum. Leuprolid adalah analog GnRH.",
    "sources": [
     {
      "kind": "html",
@@ -18138,7 +18138,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Alkaloid Vinka: Vinkristin (Vincristine), Vinblastin, Vinorelbin — CCS (fase M / mitosis) — Berikatan dengan tubulin → menghambat polimerisasi tubulin → gagal membentuk gelendong mitosis → kematian sel — ALL (acute lymphoblastic leukemia), limfoma. ES khas: vinkristin → neuropati perifer (minim supresi sumsum tulang); vinblastin → supresi sumsum tulang.",
+   "explanation": "**Kenapa benar:** Vinkristin berikatan dengan tubulin dan menghambat polimerisasi mikrotubulus sehingga spindel mitosis tidak terbentuk dan sel mati di fase M.\n**Opsi lain:** Pengikatan DNA adalah kerja interkalator. Penghambatan topoisomerase II adalah kerja etoposid dan antrasiklin. Transfer gugus alkil ke DNA adalah kerja alkilator. Penghambatan dihidrofolat reduktase adalah kerja metotreksat.",
    "sources": [
     {
      "kind": "html",
@@ -18189,7 +18189,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sel kanker membelah tak terkendali melewati siklus sel (G1 → S [sintesis DNA] → G2 → M [mitosis]). Obat kemoterapi dibagi menjadi dua kelompok besar. Metotreksat menghambat enzim dihidrofolat reduktase (DHFR) sehingga menghambat sintesis DNA; toksisitasnya pada sel normal dapat dicegah/diselamatkan dengan pemberian asam folinat (leukovorin).",
+   "explanation": "**Kenapa benar:** Sisplatin (analog platinum) menimbulkan nefrotoksisitas, sehingga diberikan dengan hidrasi intravena agresif dan manitol agar tubulus ginjal terlindungi.\n**Opsi lain:** Bleomisin menimbulkan fibrosis paru. Etoposid terutama menekan sumsum tulang. Vinblastin menimbulkan neurotoksik dan mielosupresi. Sitarabin menimbulkan toksisitas serebelum. Leuprolid adalah analog GnRH.",
    "sources": [
     {
      "kind": "html",
@@ -18240,7 +18240,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Tamoksifen (Tamoxifen, SERM — ): pada kanker payudara ER+, tamoksifen memblokir secara selektif reseptor estrogen di jaringan payudara (antagonis → menghentikan pertumbuhan tumor), sekaligus bertindak sebagai agonis estrogen di tulang sehingga tidak menyebabkan osteoporosis maupun gejala menopause seperti antagonis murni (fulvestrant) atau inhibitor aromatase (anastrozole). (Bandingkan: Flutamide = antiandrogen kanker prostat).",
+   "explanation": "**Kenapa benar:** Tamoksifen adalah SERM yang berefek antagonis estrogen di payudara tetapi agonis di tulang sehingga tidak menimbulkan osteoporosis.\n**Opsi lain:** Fulvestran adalah antagonis murni reseptor estrogen. Rituksimab dan trastuzumab adalah antibodi monoklonal. Flutamid adalah antiandrogen.",
    "sources": [
     {
      "kind": "html",
@@ -18291,7 +18291,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Antimetabolit (Antifolat): Metotreksat (Methotrexate) — CCS (fase S) — Menghambat enzim dihidrofolat reduktase (DHFR) → mencegah pembentukan tetrahidrofolat → sintesis purin, timidilat, & DNA terhenti — Koriokarsinoma (choriocarcinoma), ALL, osteosarkoma; dosis rendah untuk rheumatoid arthritis (RA) dan psoriasis. ES: depresi sumsum tulang (mielosupresi) dan mukositis (selamatkan sel sehat dengan leukovorin / asam folinat).",
+   "explanation": "**Kenapa benar:** Metotreksat adalah analog asam folat yang menghambat dihidrofolat reduktase sehingga pembentukan tetrahidrofolat terhenti dan sintesis purin dan timidilat menurun.\n**Opsi lain:** Penghambatan timidilat sintase adalah kerja 5-fluorourasil. Timidin monofosfat dan uridin monofosfat adalah produk, bukan enzim.",
    "sources": [
     {
      "kind": "html",
@@ -18342,7 +18342,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Trastuzumab (Herceptin — ): antibodi monoklonal rekombinan yang menarget domain ekstraseluler reseptor HER2 (ErbB2) pada kanker payudara HER2+ → menyebabkan down regulation ekspresi reseptor HER2, menghambat sinyal proliferasi tumor, dan memicu sitotoksisitas seluler bergantung antibodi (ADCC). (ES penting di klinik: kardiotoksisitas, terutama bila digabung doksorubisin).",
+   "explanation": "**Kenapa benar:** Trastuzumab adalah antibodi monoklonal terhadap reseptor HER2 yang menurunkan ekspresi dan sinyal HER2 pada kanker payudara HER2 positif.\n**Opsi lain:** Penghambatan dihidrofolat reduktase adalah metotreksat. Penghambatan topoisomerase II adalah etoposid dan antrasiklin. Penghambatan timidilat sintase adalah 5-fluorourasil. Penurunan reseptor estrogen adalah kerja fulvestran.",
    "sources": [
     {
      "kind": "html",
@@ -18393,7 +18393,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Alkaloid Vinka: Vinkristin (Vincristine), Vinblastin, Vinorelbin — CCS (fase M / mitosis) — Berikatan dengan tubulin → menghambat polimerisasi tubulin → gagal membentuk gelendong mitosis → kematian sel — ALL (acute lymphoblastic leukemia), limfoma. ES khas: vinkristin → neuropati perifer (minim supresi sumsum tulang); vinblastin → supresi sumsum tulang.",
+   "explanation": "**Kenapa benar:** Vinkristin bekerja khusus pada fase M (mitosis) dengan menghambat polimerisasi tubulin.\n**Opsi lain:** Siklofosfamid dan doksorubisin adalah obat nonspesifik siklus. Prednison adalah kortikosteroid.\n**Catatan:** Merkaptopurin juga spesifik fase S sehingga ikut benar; vinkristin adalah contoh klasik.",
    "sources": [
     {
      "kind": "html",
@@ -18444,7 +18444,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antimetabolit (Antifolat): Metotreksat (Methotrexate) — CCS (fase S) — Menghambat enzim dihidrofolat reduktase (DHFR) → mencegah pembentukan tetrahidrofolat → sintesis purin, timidilat, & DNA terhenti — Koriokarsinoma (choriocarcinoma), ALL, osteosarkoma; dosis rendah untuk rheumatoid arthritis (RA) dan psoriasis. ES: depresi sumsum tulang (mielosupresi) dan mukositis (selamatkan sel sehat dengan leukovorin / asam folinat).",
+   "explanation": "**Kenapa benar:** Metotreksat adalah analog asam folat yang menghambat dihidrofolat reduktase sehingga pembentukan tetrahidrofolat terhenti dan sintesis purin dan timidilat menurun.\n**Opsi lain:** Penghambatan timidilat sintase adalah kerja 5-fluorourasil. Timidin monofosfat dan uridin monofosfat adalah produk, bukan enzim.",
    "sources": [
     {
      "kind": "html",
@@ -18495,7 +18495,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antimetabolit (Antifolat): Metotreksat (Methotrexate) — CCS (fase S) — Menghambat enzim dihidrofolat reduktase (DHFR) → mencegah pembentukan tetrahidrofolat → sintesis purin, timidilat, & DNA terhenti — Koriokarsinoma (choriocarcinoma), ALL, osteosarkoma; dosis rendah untuk rheumatoid arthritis (RA) dan psoriasis. ES: depresi sumsum tulang (mielosupresi) dan mukositis (selamatkan sel sehat dengan leukovorin / asam folinat).",
+   "explanation": "**Kenapa benar:** Metotreksat dipakai untuk koriokarsinoma dan pada dosis rendah untuk artritis reumatoid dan psoriasis, dengan efek samping depresi sumsum tulang dan mukositis.\n**Opsi lain:** Sisplatin, tamoksifen, vinkristin, dan bleomisin bukan obat untuk artritis reumatoid atau psoriasis.",
    "sources": [
     {
      "kind": "html",
@@ -18546,7 +18546,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Alkaloid Vinka: Vinkristin (Vincristine), Vinblastin, Vinorelbin — CCS (fase M / mitosis) — Berikatan dengan tubulin → menghambat polimerisasi tubulin → gagal membentuk gelendong mitosis → kematian sel — ALL (acute lymphoblastic leukemia), limfoma. ES khas: vinkristin → neuropati perifer (minim supresi sumsum tulang); vinblastin → supresi sumsum tulang.",
+   "explanation": "**Kenapa benar:** Vinkristin, vinblastin, dan vinorelbin adalah alkaloid vinka dari tanaman Catharanthus roseus yang mengikat tubulin dan menghambat polimerisasi mikrotubulus, sehingga sel berhenti di mitosis.\n**Opsi lain:** Siklofosfamid adalah alkilator yang membentuk ikatan silang DNA, jadi bukan alkaloid vinka dan tidak bekerja pada tubulin.",
    "sources": [
     {
      "kind": "html",
@@ -18597,7 +18597,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Trastuzumab (Herceptin — ): antibodi monoklonal rekombinan yang menarget domain ekstraseluler reseptor HER2 (ErbB2) pada kanker payudara HER2+ → menyebabkan down regulation ekspresi reseptor HER2, menghambat sinyal proliferasi tumor, dan memicu sitotoksisitas seluler bergantung antibodi (ADCC). (ES penting di klinik: kardiotoksisitas, terutama bila digabung doksorubisin).",
+   "explanation": "**Kenapa benar:** Trastuzumab adalah antibodi monoklonal terhadap reseptor HER2 yang menurunkan ekspresi dan sinyal HER2 pada kanker payudara HER2 positif.\n**Opsi lain:** Penghambatan dihidrofolat reduktase adalah metotreksat. Penghambatan topoisomerase II adalah etoposid dan antrasiklin. Penghambatan timidilat sintase adalah 5-fluorourasil. Penurunan reseptor estrogen adalah kerja fulvestran.",
    "sources": [
     {
      "kind": "html",
@@ -18648,7 +18648,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Banyak obat (termasuk warfarin, teofilin/aminofilin, pil KB, dan statin) dimetabolisme oleh enzim sitokrom P450 (CYP) di hati. Dua arah interaksi paling berbahaya. Menghambat VKORC1 (daur ulang vitamin K → faktor II, VII, IX, X & protein C, S turun).",
+   "explanation": "**Kenapa benar:** Ketokonazol menghambat enzim CYP hati sehingga metabolisme aminofilin (teofilin) turun, kadarnya meningkat dan menimbulkan takiaritmia.\n**Opsi lain:** Pergeseran ikatan albumin bukan mekanisme utama. Ketokonazol tidak menghambat sekresi tubulus. Ketokonazol bukan penghambat fosfodiesterase. Hipersensitivitas otot jantung bukan mekanisme.",
    "sources": [
     {
      "kind": "html",
@@ -18699,7 +18699,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Banyak obat (termasuk warfarin, teofilin/aminofilin, pil KB, dan statin) dimetabolisme oleh enzim sitokrom P450 (CYP) di hati. Dua arah interaksi paling berbahaya. Dalam soal ini, pilihan yang sesuai adalah (1), (2), (3), (4).",
+   "explanation": "**Kenapa benar:** Toksisitas teofilin (kejang, hipotensi, sinus takikardia) dipicu siprofloksasin yang menghambat metabolisme teofilin. Penanganan: propranolol untuk takiaritmia (dengan hati-hati pada asma), karbon aktif untuk mencegah absorpsi lebih lanjut, fenobarbital untuk kejang, dan hemodialisis pada toksisitas berat.\n**Opsi lain:** Tidak ada penanganan yang salah; keempatnya dipakai pada keracunan teofilin.",
    "sources": [
     {
      "kind": "html",
@@ -18836,7 +18836,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Banyak obat (termasuk warfarin, teofilin/aminofilin, pil KB, dan statin) dimetabolisme oleh enzim sitokrom P450 (CYP) di hati. Dua arah interaksi paling berbahaya. Menghambat VKORC1 (daur ulang vitamin K → faktor II, VII, IX, X & protein C, S turun).",
+   "explanation": "**Kenapa benar:** Ketokonazol menghambat enzim CYP hati sehingga metabolisme aminofilin (teofilin) turun, kadarnya meningkat dan menimbulkan takiaritmia.\n**Opsi lain:** Pergeseran ikatan albumin bukan mekanisme utama. Ketokonazol tidak menghambat sekresi tubulus. Ketokonazol bukan penghambat fosfodiesterase. Hipersensitivitas otot jantung bukan mekanisme.",
    "sources": [
     {
      "kind": "html",
