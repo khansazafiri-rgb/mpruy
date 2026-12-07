@@ -10555,7 +10555,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Fisostigmin (Physostigmine) — Tidak langsung reversibel (amina tersier, tembus BBB) — Antidotum keracunan antikolinergik sentral (atropin, trihexyphenidyl); bekerja juga di neuromuscular end plate (pembeda dengan betanekol) — Tembus otak; hati-hati kejang.",
+   "explanation": "**Kenapa benar:** Pralidoksim meregenerasi asetilkolinesterase yang terfosforilasi oleh organofosfat seperti malation sehingga enzim kembali berfungsi.\n**Opsi lain:** atropin memblok reseptor muskarinik tanpa memperbaiki enzim, epinefrin tidak memengaruhi enzim, fisostigmin justru menghambat asetilkolinesterase, dan N-asetilsistein adalah antidotum parasetamol.",
    "sources": [
     {
      "kind": "html",
@@ -10708,7 +10708,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Organofosfat & Karbamat: penyebab gejala = Acetylcholin; hiperaktivasi nikotinik = Paralisis; penyebab sesak napas = (2) Bronkokonstriksi & (4) Kelumpuhan otot pernapasan; sifat Paration = efek toksik awal dikurangi Pralidoxime; regenerator AChE = Pralidoxime; terapi organofosfat = Pralidoxime + Atropine; terapi karbamat = Atropin saja.",
+   "explanation": "**Kenapa benar:** Neostigmin (prostigmin) dan edrofonium menghambat asetilkolinesterase sehingga asetilkolin menumpuk, dan karbakol adalah agonis kolinergik langsung, sehingga ketiganya menimbulkan efek menyerupai asetilkolin.\n**Opsi lain:** atropin adalah antimuskarinik yang menghambat efek asetilkolin, sehingga jawaban yang memasukkannya salah.",
    "sources": [
     {
      "kind": "html",
@@ -10759,7 +10759,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Fenilefrin (Phenylephrine) — Selektif α1 (TIDAK menstimulasi β1!) — ↑IP3 dan DAG → vasokonstriksi (TD naik → refleks bradikardi; pada pasien transplantasi jantung yang ter-denervasi, hampir tidak mengubah HR []!); stimulasi α1 otot radialis pupil → midriasis — Vasopresor hipotensi anestesi, dekongestan hidung (rebound congestion bila >3 hari/minggu), tetes mata midriatik.",
+   "explanation": "**Kenapa benar:** Fenilefrin adalah agonis alfa-1 selektif yang menaikkan tekanan darah lewat vasokonstriksi tanpa merangsang reseptor beta-1 di jantung, cocok untuk hipotensi anestesi.\n**Opsi lain:** fenelzin adalah penghambat MAO, doksazosin dan fentolamin adalah alfa-blocker yang menurunkan tekanan darah, dan isoproterenol adalah agonis beta yang melebarkan pembuluh dan merangsang beta-1.",
    "sources": [
     {
      "kind": "html",
@@ -10810,7 +10810,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Kontraindikasi parasimpatomimetik: asma bronkial (bronkokonstriksi), ulkus peptikum (asam lambung naik), hipertiroid, obstruksi mekanik GI/saluran kemih, dan penyakit kardiovaskular. (Ingat: retensi urin non-obstruktif / atoni kandung kemih adalah INDIKASI, bukan kontraindikasi —!).",
+   "explanation": "**Kenapa benar:** Retensi urin pascaoperasi diatasi dengan kolinomimetik yang menaikkan tonus detrusor, yaitu karbakol dan betanekol.\n**Opsi lain:** heksametonium dan trimetafan adalah penghambat ganglion yang melemaskan kandung kemih dan justru memperburuk retensi.",
    "sources": [
     {
      "kind": "html",
@@ -10861,7 +10861,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dopamin, Isoproterenol, Efedrin, Glikogenolisis: dopamin dosis tinggi vasokonstriksi lewat α1; vasopresor tanpa stimulasi α = Isoproterenol; kerja langsung + rilis NE = Efedrin; benar tentang efedrin = (1) naikkan TD, (2) takikardi, (3) mudah takifilaksis; glikogenolisis oleh epinefrin = Meningkatkan cAMP.",
+   "explanation": "**Kenapa benar:** Efedrin bekerja campuran: ia merangsang reseptor adrenergik secara langsung dan juga melepaskan norepinefrin dari ujung saraf.\n**Opsi lain:** fenilefrin dan adrenalin murni langsung, sedangkan amfetamin dan kokain murni tidak langsung (pelepas atau penghambat reuptake).",
    "sources": [
     {
      "kind": "html",
@@ -10912,7 +10912,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Dopamin, Isoproterenol, Efedrin, Glikogenolisis: dopamin dosis tinggi vasokonstriksi lewat α1; vasopresor tanpa stimulasi α = Isoproterenol; kerja langsung + rilis NE = Efedrin; benar tentang efedrin = (1) naikkan TD, (2) takikardi, (3) mudah takifilaksis; glikogenolisis oleh epinefrin = Meningkatkan cAMP.",
+   "explanation": "**Kenapa benar:** Dopamin dosis rendah melebarkan pembuluh ginjal lewat reseptor dopamin, dosis sedang merangsang beta-1 jantung, dan dosis tinggi merangsang reseptor alfa-1 sehingga terjadi vasokonstriksi.\n**Opsi lain:** reseptor dopamin dan beta-2 menyebabkan vasodilatasi, beta-1 menaikkan kontraktilitas jantung, dan alfa-2 menurunkan pelepasan norepinefrin sehingga bukan penyebab vasokonstriksi dosis tinggi.",
    "sources": [
     {
      "kind": "html",
@@ -10963,7 +10963,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Mata: stimulasi M3 (parasimpatis) menyebabkan kontraksi otot sfingter pupil (miosis) dan kontraksi muskulus siliaris (akomodasi melihat dekat & melancarkan aliran keluar aqueous humor → TIO turun). Sebaliknya, stimulasi α1 menyebabkan kontraksi otot radialis pupil (midriasis) tanpa memengaruhi akomodasi.",
+   "explanation": "**Kenapa benar:** Stimulasi reseptor muskarinik M3 menyebabkan otot siliaris berkontraksi sehingga lensa menebal untuk melihat dekat (akomodasi) dan aliran akuos meningkat.\n**Opsi lain:** reseptor beta di epitel siliaris menaikkan produksi akuos; alfa-1 menimbulkan midriasis lewat kontraksi otot radialis; relaksasi radialis tidak terjadi; dan siklopegia adalah efek blokade M3, bukan stimulasi.",
    "sources": [
     {
      "kind": "html",
@@ -11065,7 +11065,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Betanekol (Bethanechol) — Langsung, selektif muskarinik (hampir nol efek nikotinik/NMJ) — Atoni kandung kemih / retensi urin pascaoperasi (meningkatkan tonus bladder) — Miosis, diare, bradikardia, salivasi, keringat, bronkokonstriksi. Tidak bekerja di neuromuscular end plate (beda dengan fisostigmin!).",
+   "explanation": "**Kenapa benar:** Betanekol adalah agonis muskarinik langsung sehingga menimbulkan efek parasimpatis berlebih: miosis, diare, dan bradikardia, ditambah salivasi dan berkeringat.\n**Opsi lain:** mulut kering, takikardia, midriasis, dan sembelit adalah efek antimuskarinik, bukan efek betanekol; fasikulasi adalah efek nikotinik yang tidak ditimbulkan betanekol.",
    "sources": [
     {
      "kind": "html",
@@ -11116,7 +11116,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dopamin, Isoproterenol, Efedrin, Glikogenolisis: dopamin dosis tinggi vasokonstriksi lewat α1; vasopresor tanpa stimulasi α = Isoproterenol; kerja langsung + rilis NE = Efedrin; benar tentang efedrin = (1) naikkan TD, (2) takikardi, (3) mudah takifilaksis; glikogenolisis oleh epinefrin = Meningkatkan cAMP.",
+   "explanation": "**Kenapa benar:** Epinefrin merangsang reseptor beta yang menaikkan cAMP, mengaktifkan protein kinase A dan fosforilase kinase sehingga glikogen dipecah menjadi glukosa di hati dan otot.\n**Opsi lain:** penurunan DAG, peningkatan IP3 dan stimulasi alfa-1 adalah jalur Gq untuk kontraksi otot polos, dan penghambatan kompleks kalsium-kalmodulin pada miosin bukan jalur glikogenolisis.",
    "sources": [
     {
      "kind": "html",
@@ -11167,7 +11167,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Atropin: bersifat Non Selektif; benar tentang atropin = (1) midriasis, (3) keracunan organofosfat; bukan efek keracunan = Diare; sindrom toksik = (1) Hipertermi, (3) Takikardi; paling bahaya pada anak = Hipertermia; KI pada BPH karena menyebabkan retensi urin.",
+   "explanation": "**Kenapa benar:** Atropin memblok reseptor muskarinik sehingga melebarkan pupil dan dapat dipakai pada keracunan organofosfat untuk memblok asetilkolin berlebih.\n**Opsi lain:** atropin jauh lebih kuat memblok muskarinik daripada nikotinik, dan ia antikolinergik, bukan kolinomimetik, sehingga pernyataan itu salah.",
    "sources": [
     {
      "kind": "html",
@@ -11269,7 +11269,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pilokarpin (Pilocarpine) — Langsung (agonis muskarinik, menembus kornea/konjungtiva) — Glaukoma sudut tertutup akut (tetes mata → miosis & buka aliran aqueous humor → TIO turun) dan mulut kering (xerostomia) pascaradiasi — Keringat, salivasi, miosis.",
+   "explanation": "**Kenapa benar:** Pilokarpin adalah agonis muskarinik yang menyebabkan miosis sehingga sudut bilik mata terbuka dan akuos mengalir keluar, menurunkan tekanan intraokular pada glaukoma sudut tertutup sebelum operasi.\n**Opsi lain:** betanekol dan karbakol tidak dipakai sebagai tetes mata, heksametonium adalah penghambat ganglion, dan edrofonium adalah penghambat asetilkolinesterase kerja singkat untuk diagnosis miastenia.",
    "sources": [
     {
      "kind": "html",
@@ -11320,7 +11320,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dopamin, Isoproterenol, Efedrin, Glikogenolisis: dopamin dosis tinggi vasokonstriksi lewat α1; vasopresor tanpa stimulasi α = Isoproterenol; kerja langsung + rilis NE = Efedrin; benar tentang efedrin = (1) naikkan TD, (2) takikardi, (3) mudah takifilaksis; glikogenolisis oleh epinefrin = Meningkatkan cAMP.",
+   "explanation": "**Kenapa benar:** Dopamin dosis rendah melebarkan pembuluh ginjal lewat reseptor dopamin, dosis sedang merangsang beta-1 jantung, dan dosis tinggi merangsang reseptor alfa-1 sehingga terjadi vasokonstriksi.\n**Opsi lain:** reseptor dopamin dan beta-2 menyebabkan vasodilatasi, beta-1 menaikkan kontraktilitas jantung, dan alfa-2 menurunkan pelepasan norepinefrin sehingga bukan penyebab vasokonstriksi dosis tinggi.",
    "sources": [
     {
      "kind": "html",
@@ -11422,7 +11422,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neostigmin (Prostigmin) — Tidak langsung reversibel (amina kuartener, tidak tembus BBB) — Terapi Myasthenia gravis (meningkatkan kontraksi otot di NMJ lewat hambatan AChE) — Efek mirip ACh di M & N.",
+   "explanation": "**Kenapa benar:** Neostigmin (prostigmin) dan edrofonium menghambat asetilkolinesterase sehingga asetilkolin menumpuk, dan karbakol adalah agonis kolinergik langsung, sehingga ketiganya menimbulkan efek menyerupai asetilkolin.\n**Opsi lain:** atropin adalah antimuskarinik yang menghambat efek asetilkolin, sehingga jawaban yang memasukkannya salah.",
    "sources": [
     {
      "kind": "html",
@@ -11575,7 +11575,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Simpatomimetik meniru norepinefrin/epinefrin. Secara kimia dibagi menjadi katekolamin (adrenalin, noradrenalin, dopamin, isoprenalin, dobutamin — tidak efektif oral karena dirusak MAO/COMT di usus/hati, kerja singkat) dan non-katekolamin (efedrin, fenilefrin, klonidin, amfetamin — bisa oral, kerja lebih lama, slide 26-27, 36). Isoproterenol (Isoprenaline) — β1, β2 (TIDAK menstimulasi reseptor α!) — Kardiostimulan kuat + vasodilatasi (TD diastolik turun) — Blok jantung / bradikardia berat.",
+   "explanation": "**Kenapa benar:** Isoproterenol adalah agonis beta murni sehingga tidak menstimulasi reseptor alfa dan menurunkan tahanan perifer.\n**Opsi lain:** adrenalin, dopamin dosis tinggi, fenilefrin, dan noradrenalin merangsang reseptor alfa-1 sehingga menimbulkan vasokonstriksi.",
    "sources": [
     {
      "kind": "html",
@@ -11626,7 +11626,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Saluran cerna & kemih: menurunkan motilitas usus (antispasmodik: scopolamine [] dan hyoscine butylbromide [ — antagonis M3, tidak tembus BBB]) → ES: konstipasi (BUKAN diare!) dan retensi urin (sehingga KI mutlak pada BPH —!).",
+   "explanation": "**Kenapa benar:** Skopolamin adalah antagonis muskarinik yang menurunkan motilitas dan spasme usus sehingga dipakai sebagai antispasmodik.\n**Opsi lain:** ipratropium dipakai untuk bronkus, neostigmin dan fisostigmin adalah penghambat asetilkolinesterase yang meningkatkan motilitas usus, dan donepezil dipakai untuk demensia.",
    "sources": [
     {
      "kind": "html",
@@ -11677,7 +11677,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Atropin: bersifat Non Selektif; benar tentang atropin = (1) midriasis, (3) keracunan organofosfat; bukan efek keracunan = Diare; sindrom toksik = (1) Hipertermi, (3) Takikardi; paling bahaya pada anak = Hipertermia; KI pada BPH karena menyebabkan retensi urin.",
+   "explanation": "**Kenapa benar:** Atropin menghambat semua subtipe reseptor muskarinik di berbagai organ, jadi ia nonselektif.\n**Opsi lain:** nonkompetitif salah karena atropin antagonis kompetitif; spesifik dan selektif berarti hanya satu subtipe; nonspesifik bukan istilah yang tepat untuk afinitas reseptor.",
    "sources": [
     {
      "kind": "html",
@@ -11728,7 +11728,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Fenofibrat termasuk fibrat yang mengaktifkan PPAR-alfa dan meningkatkan pemrosesan partikel kaya trigliserida, antara lain melalui lipoprotein lipase. Efek utamanya adalah menurunkan trigliserida, sedangkan statin terutama menurunkan LDL. Perbedaan sasaran lipid ini menjelaskan mengapa fenofibrat paling sesuai di antara pilihan pada soal.",
+   "explanation": "**Kenapa benar:** Fenofibrat adalah fibrat yang mengaktifkan PPAR-alfa dan menaikkan lipoprotein lipase sehingga bersihan partikel kaya trigliserida (VLDL dan kilomikron) naik, dan paling efektif menurunkan trigliserida.\n**Opsi lain:** ezetimib mengurangi absorpsi kolesterol, kolesevelam dan kolestiramin mengikat asam empedu, dan simvastatin terutama menurunkan LDL; ketiganya tidak sekuat fibrat untuk trigliserida.",
    "sources": [
     {
      "kind": "html",
@@ -11779,7 +11779,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Derivat Asam Fibrat — Fenofibrate, Gemfibrozil, Bezafibrate — Aktivator reseptor PPAR (PPARα) → ↑ oksidasi asam lemak, ↑ sintesis LPL, ↓ ekspresi apoC-III → ↑ bersihan VLDL & kilomikron; ↑ apoA-I/A-II — Paling efektif menurunkan Trigliserida (hingga 50%); ↑ HDL ~15%. Pilihan utama hipertrigliseridemia berat (> 1000 mg/dL, cegah pankreatitis) & dislipoproteinemia tipe III — Gangguan GI, batu empedu, miopati. Gemfibrozil hambat OATP1B1 → risiko miopati tinggi bersama statin (fenofibrate lebih aman).",
+   "explanation": "**Kenapa benar:** Gemfibrozil adalah turunan asam fibrat yang mengaktifkan PPAR-alfa sehingga menaikkan oksidasi asam lemak dan lipoprotein lipase, menurunkan trigliserida.\n**Opsi lain:** niasin dan asam nikotinat bekerja menekan lipolisis jaringan lemak, ezetimib menghambat NPC1L1, dan kolestiramin mengikat asam empedu; tidak ada yang mengaktifkan PPAR.",
    "sources": [
     {
      "kind": "html",
@@ -11830,7 +11830,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Derivat Asam Fibrat — Fenofibrate, Gemfibrozil, Bezafibrate — Aktivator reseptor PPAR (PPARα) → ↑ oksidasi asam lemak, ↑ sintesis LPL, ↓ ekspresi apoC-III → ↑ bersihan VLDL & kilomikron; ↑ apoA-I/A-II — Paling efektif menurunkan Trigliserida (hingga 50%); ↑ HDL ~15%. Pilihan utama hipertrigliseridemia berat (> 1000 mg/dL, cegah pankreatitis) & dislipoproteinemia tipe III — Gangguan GI, batu empedu, miopati. Gemfibrozil hambat OATP1B1 → risiko miopati tinggi bersama statin (fenofibrate lebih aman).",
+   "explanation": "**Kenapa benar:** Fenofibrat adalah turunan asam fibrat yang mengaktifkan PPAR-alfa sehingga menaikkan oksidasi asam lemak dan lipoprotein lipase, menurunkan trigliserida.\n**Opsi lain:** niasin dan asam nikotinat bekerja menekan lipolisis jaringan lemak, ezetimib menghambat NPC1L1, dan kolestiramin mengikat asam empedu; tidak ada yang mengaktifkan PPAR.",
    "sources": [
     {
      "kind": "html",
@@ -11881,7 +11881,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Inhibitor Absorpsi Kolesterol — Ezetimibe — Menghambat protein transpor NPC1L1 di enterosit jejunum → ↓ absorpsi kolesterol ~54% (tidak ubah absorpsi TG) — ↓ LDL-C 15–20% (monoterapi); sinergis dengan statin (↓ LDL-C hingga 60%) karena cegah kompensasi sintesis kolesterol — Sangat jarang (reaksi alergi); jangan diminum bersamaan dengan resin asam empedu.",
+   "explanation": "**Kenapa benar:** Ezetimib menghambat protein transpor Niemann-Pick C1-Like 1 di enterosit sehingga absorpsi kolesterol usus turun dan LDL turun lagi bila ditambahkan ke statin.\n**Opsi lain:** aktivasi PPAR adalah fibrat, inhibisi HMG-CoA reduktase adalah statin, inhibisi DGAT2 adalah target pengobatan trigliserida, dan inhibisi PCSK9 adalah evolokumab.",
    "sources": [
     {
      "kind": "html",
@@ -11932,7 +11932,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dislipidemia (LDL tinggi, HDL rendah, hipertrigliseridemia) merupakan penyebab utama aterosklerosis → PJK, stroke, dan penyakit arteri perifer. Menurut ATP III, LDL optimal < 100 mg/dL (sangat tinggi ≥ 190), kolesterol total normal < 200 mg/dL, dan HDL rendah < 40 mg/dL (protektif ≥ 60). Ezetimibe = inhibisi NPC1L1; Evolocumab/Alirocumab = inhibisi PCSK9; Niacin = terbaik menaikkan HDL.",
+   "explanation": "**Kenapa benar:** Evolokumab adalah antibodi monoklonal yang menghambat PCSK9 sehingga reseptor LDL tidak didegradasi dan banyak LDL dibersihkan dari darah.\n**Opsi lain:** DGAT2, HMG-CoA reduktase (statin), PPAR (fibrat), dan NPC1L1 (ezetimib) adalah target obat lain.",
    "sources": [
     {
      "kind": "html",
@@ -11983,7 +11983,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Dislipidemia (LDL tinggi, HDL rendah, hipertrigliseridemia) merupakan penyebab utama aterosklerosis → PJK, stroke, dan penyakit arteri perifer. Menurut ATP III, LDL optimal < 100 mg/dL (sangat tinggi ≥ 190), kolesterol total normal < 200 mg/dL, dan HDL rendah < 40 mg/dL (protektif ≥ 60). Efek pleiotropik & lipid lain: Menurunkan VLDL/IDL & trigliserida, meningkatkan HDL-C, memperbaiki fungsi endotel, menstabilkan plak aterosklerosis, efek antiinflamasi, mengurangi oksidasi lipoprotein, dan mengurangi agregasi platelet.",
+   "explanation": "**Kenapa benar:** Atorvastatin menurunkan LDL-C dan memiliki efek pleiotropik: menstabilkan plak ateroma, mengurangi kerentanan LDL terhadap oksidasi, dan meredakan inflamasi vaskuler, sehingga keempat pernyataan benar.\n**Opsi lain:** jawaban yang melewatkan salah satu efek tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -12034,7 +12034,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "High-Intensity — ≥ 50% — Atorvastatin 40–80 mg, Rosuvastatin 20–40 mg — Clinical ASCVD (termasuk unstable angina, riwayat IMA/stroke) usia ≤ 75 th; LDL ≥ 190 mg/dL; DM usia 40–75 th dengan risiko ASCVD 10-th ≥ 7,5%.",
+   "explanation": "**Kenapa benar:** Atorvastatin menghambat HMG-CoA reduktase sehingga sintesis asam mevalonat turun, ekspresi reseptor LDL naik, plak menjadi stabil, dan dosis 40 sampai 80 mg termasuk terapi statin intensitas tinggi.\n**Opsi lain:** jawaban yang melewatkan salah satu pernyataan tidak lengkap karena keempatnya benar.",
    "sources": [
     {
      "kind": "html",
@@ -12085,7 +12085,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dislipidemia (LDL tinggi, HDL rendah, hipertrigliseridemia) merupakan penyebab utama aterosklerosis → PJK, stroke, dan penyakit arteri perifer. Menurut ATP III, LDL optimal < 100 mg/dL (sangat tinggi ≥ 190), kolesterol total normal < 200 mg/dL, dan HDL rendah < 40 mg/dL (protektif ≥ 60). Efek pleiotropik & lipid lain: Menurunkan VLDL/IDL & trigliserida, meningkatkan HDL-C, memperbaiki fungsi endotel, menstabilkan plak aterosklerosis, efek antiinflamasi, mengurangi oksidasi lipoprotein, dan mengurangi agregasi platelet.",
+   "explanation": "**Kenapa benar:** Atorvastatin menurunkan LDL-C, menaikkan HDL-C, dan menurunkan trigliserida. Dosis 20 mg termasuk intensitas sedang, bukan tinggi (yang 40 sampai 80 mg), sehingga pernyataan itu salah.\n**Opsi lain:** jawaban yang memasukkan pernyataan intensitas tinggi salah, dan yang melewatkan salah satu efek lipid tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -12136,7 +12136,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Dislipidemia (LDL tinggi, HDL rendah, hipertrigliseridemia) merupakan penyebab utama aterosklerosis → PJK, stroke, dan penyakit arteri perifer. Menurut ATP III, LDL optimal < 100 mg/dL (sangat tinggi ≥ 190), kolesterol total normal < 200 mg/dL, dan HDL rendah < 40 mg/dL (protektif ≥ 60). Efek pleiotropik & lipid lain: Menurunkan VLDL/IDL & trigliserida, meningkatkan HDL-C, memperbaiki fungsi endotel, menstabilkan plak aterosklerosis, efek antiinflamasi, mengurangi oksidasi lipoprotein, dan mengurangi agregasi platelet.",
+   "explanation": "**Kenapa benar:** Statin menurunkan LDL dan VLDL, menurunkan trigliserida, dan menaikkan HDL, sehingga keempat pernyataan benar.\n**Opsi lain:** jawaban yang melewatkan salah satu efek tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -12187,7 +12187,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Miopati hingga rabdomiolisis — dasar mekanismenya terkait penghambatan HMG-CoA reduktase / jalur mevalonat di sel otot. Risiko melonjak bila dikombinasi dengan gemfibrozil (hambat transpor hepatik OATP1B1 & glukuronidasi), siklosporin, makrolid, azol, amiodaron, HIV protease inhibitor.",
+   "explanation": "**Kenapa benar:** Statin menghambat HMG-CoA reduktase sehingga jalur mevalonat di sel otot ikut terganggu, dan efek samping khasnya adalah miopati hingga rabdomiolisis, dengan risiko naik bila dikombinasi gemfibrozil atau penghambat CYP3A4.\n**Opsi lain:** sedasi, edema, dan palpitasi bukan efek samping khas statin, dan nyeri lambung hanya keluhan ringan yang tidak menjadi ciri.",
    "sources": [
     {
      "kind": "html",
@@ -12238,7 +12238,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Mekanisme utama: Inhibitor kompetitif reversibel HMG-CoA reduktase (enzim rate-limiting biosintesis kolesterol hepatik, HMG-CoA → mevalonat) → ↓ kolesterol intrasel hati → upregulasi reseptor LDL → ↑ bersihan LDL darah → ↓ LDL-C (paling efektif & ditoleransi).",
+   "explanation": "**Kenapa benar:** Simvastatin menghambat HMG-CoA reduktase sehingga mevalonat dan produk turunannya (misalnya koenzim Q10 dan isoprenoid) berkurang di sel otot, yang mendasari terjadinya miopati.\n**Opsi lain:** induksi creatine kinase adalah akibat kerusakan otot, bukan mekanisme; stimulasi lipoprotein lipase dan PPAR adalah kerja fibrat; hambatan CYP P450 hanya memengaruhi kadar statin.",
    "sources": [
     {
      "kind": "html",
@@ -12289,7 +12289,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Moderate-Intensity — 30% sampai < 50% — Atorvastatin 10–20 mg, Rosuvastatin 5–10 mg, Simvastatin 20–40 mg, Pravastatin 40–80 mg, Lovastatin 40 mg, Fluvastatin XL 80 mg, Pitavastatin 2–4 mg — Clinical ASCVD usia > 75 th; DM usia 40–75 th dengan LDL 70–189 mg/dL (risiko < 7,5%); non-DM risiko ≥ 7,5%.",
+   "explanation": "**Kenapa benar:** Pasien diabetes usia 40 sampai 75 tahun dengan LDL-C tinggi (165 mg/dL) dan trigliserida normal memerlukan statin sebagai lini pertama; simvastatin menurunkan LDL-C paling efektif dan menurunkan risiko kardiovaskular.\n**Opsi lain:** niasin dapat memperburuk glukosa, kolesevelam dan ezetimib kurang kuat menurunkan LDL-C, dan gemfibrozil terutama menurunkan trigliserida yang pada pasien ini normal.",
    "sources": [
     {
      "kind": "html",
@@ -12340,7 +12340,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Terapi antiangina bertujuan mengembalikan keseimbangan antara suplai oksigen koroner dan kebutuhan oksigen miokard (oxygen demand: denyut jantung, kontraktilitas, serta tegangan dinding ventrikel / preload-afterload). Nitrogliserin tunggal menurunkan kebutuhan O₂ total, tetapi secara refleks meningkatkan cardiac force & HR → kombinasi ideal dengan β-blocker.",
+   "explanation": "**Kenapa benar:** Nitrogliserin melebarkan vena sehingga preload turun; penurunan tekanan memicu refleks simpatis yang menaikkan denyut dan kekuatan kontraksi jantung, sehingga ia dapat meningkatkan cardiac force; efek utamanya tetap menurunkan kebutuhan oksigen lewat penurunan preload.\n**Opsi lain:** nitrogliserin tidak menurunkan denyut jantung (justru menaikkan secara refleks), tidak menaikkan afterload (menurunkan), tidak menaikkan tekanan diastolik, dan menaikkan, bukan menurunkan, kapasitas vena.",
    "sources": [
     {
      "kind": "html",
@@ -12391,7 +12391,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Terapi antiangina bertujuan mengembalikan keseimbangan antara suplai oksigen koroner dan kebutuhan oksigen miokard (oxygen demand: denyut jantung, kontraktilitas, serta tegangan dinding ventrikel / preload-afterload). Nitrogliserin tunggal menurunkan kebutuhan O₂ total, tetapi secara refleks meningkatkan cardiac force & HR → kombinasi ideal dengan β-blocker.",
+   "explanation": "**Kenapa benar:** Nitrogliserin melebarkan vena sehingga preload turun; penurunan tekanan memicu refleks simpatis yang menaikkan denyut dan kekuatan kontraksi jantung, sehingga ia dapat meningkatkan cardiac force; efek utamanya tetap menurunkan kebutuhan oksigen lewat penurunan preload.\n**Opsi lain:** nitrogliserin tidak menurunkan denyut jantung (justru menaikkan secara refleks), tidak menaikkan afterload (menurunkan), tidak menaikkan tekanan diastolik, dan menaikkan, bukan menurunkan, kapasitas vena.",
    "sources": [
     {
      "kind": "html",
@@ -12442,7 +12442,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Terapi antiangina bertujuan mengembalikan keseimbangan antara suplai oksigen koroner dan kebutuhan oksigen miokard (oxygen demand: denyut jantung, kontraktilitas, serta tegangan dinding ventrikel / preload-afterload). Nitrogliserin tunggal menurunkan kebutuhan O₂ total, tetapi secara refleks meningkatkan cardiac force & HR → kombinasi ideal dengan β-blocker.",
+   "explanation": "**Kenapa benar:** Nitrogliserin melebarkan vena sehingga preload turun; penurunan tekanan memicu refleks simpatis yang menaikkan denyut dan kekuatan kontraksi jantung, sehingga ia dapat meningkatkan cardiac force; efek utamanya tetap menurunkan kebutuhan oksigen lewat penurunan preload.\n**Opsi lain:** nitrogliserin tidak menurunkan denyut jantung (justru menaikkan secara refleks), tidak menaikkan afterload (menurunkan), tidak menaikkan tekanan diastolik, dan menaikkan, bukan menurunkan, kapasitas vena.",
    "sources": [
     {
      "kind": "html",
@@ -12493,7 +12493,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Terapi antiangina bertujuan mengembalikan keseimbangan antara suplai oksigen koroner dan kebutuhan oksigen miokard (oxygen demand: denyut jantung, kontraktilitas, serta tegangan dinding ventrikel / preload-afterload). Kerja cepat (serangan akut): Nitrogliserin sublingual/IV (10–30 mnt), Isosorbid dinitrat (ISDN) sublingual (onset tercepat vasodilatasi koroner pada serangan akut, durasi 10–60 mnt), amil nitrit inhalasi.",
+   "explanation": "**Kenapa benar:** Isosorbid dinitrat melepaskan nitrat oksida yang melebarkan pembuluh darah koroner dan vena, serta onsetnya cepat saat sublingual, sehingga dipakai untuk serangan akut.\n**Opsi lain:** diltiazem, amlodipin, dan bisoprolol bekerja lebih lambat dan dipakai untuk profilaksis, dan aspirin adalah antiplatelet tanpa efek vasodilator cepat.",
    "sources": [
     {
      "kind": "html",
@@ -12544,7 +12544,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Terapi antiangina bertujuan mengembalikan keseimbangan antara suplai oksigen koroner dan kebutuhan oksigen miokard (oxygen demand: denyut jantung, kontraktilitas, serta tegangan dinding ventrikel / preload-afterload). Angina + bradikardia → pilih Amlodipine (bukan β-blocker atau diltiazem/verapamil).",
+   "explanation": "**Kenapa benar:** Pada angina dengan bradikardia dihindari obat yang menurunkan denyut atau menekan nodus; amlodipin adalah dihidropiridin yang melebarkan arteri tanpa menekan jantung sehingga aman.\n**Opsi lain:** bisoprolol dan diltiazem menurunkan denyut serta konduksi AV sehingga memperburuk bradikardia; gliseril trinitrat dan isosorbid dinitrat lebih untuk serangan atau profilaksis dengan efek refleks takikardia, bukan pilihan jangka panjang pada kasus ini.",
    "sources": [
     {
      "kind": "html",
@@ -12595,7 +12595,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Terapi antiangina bertujuan mengembalikan keseimbangan antara suplai oksigen koroner dan kebutuhan oksigen miokard (oxygen demand: denyut jantung, kontraktilitas, serta tegangan dinding ventrikel / preload-afterload). Dalam soal ini, pilihan yang sesuai adalah Amlodipin.",
+   "explanation": "**Kenapa benar:** Pada angina dengan bradikardia dihindari obat yang menurunkan denyut atau menekan nodus; amlodipin adalah dihidropiridin yang melebarkan arteri tanpa menekan jantung sehingga aman.\n**Opsi lain:** bisoprolol dan diltiazem menurunkan denyut serta konduksi AV sehingga memperburuk bradikardia; gliseril trinitrat dan isosorbid dinitrat lebih untuk serangan atau profilaksis dengan efek refleks takikardia, bukan pilihan jangka panjang pada kasus ini.",
    "sources": [
     {
      "kind": "html",
@@ -12646,7 +12646,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antiplatelet mencegah pembentukan trombus arteri (sumbat trombosit), sedangkan obat hemostatik (seperti asam traneksamat, vitamin K, dan fraksi plasma) menghentikan perdarahan aktif atau membalikkan efek antikoagulan/trombolitik. Aspirin = asetilasi ireversibel COX-1 → hambat TXA₂ platelet (loading SKA 300 mg; dosis antiplatelet < antiinflamasi).",
+   "explanation": "**Kenapa benar:** Pasien dengan sindrom koroner akut mendapat aspirin dosis muat 150 sampai 300 mg segera karena menghambat tromboksan A2 dan mencegah agregasi trombosit; ini langkah pertama sebelum antiplatelet lain.\n**Opsi lain:** klopidogrel, prasugrel, dan tikagrelor ditambahkan sebagai terapi ganda sesudahnya, dan dipiridamol tidak punya peran pada sindrom koroner akut.",
    "sources": [
     {
      "kind": "html",
@@ -12697,7 +12697,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Mekanisme: Asetilasi ireversibel enzim siklooksigenase (COX-1) → menghambat sintesis Tromboksan A₂ (TXA₂) di trombosit. Karena platelet tidak punya inti sel untuk membuat COX baru, efek bertahan sepanjang umur platelet (7–10 hari).",
+   "explanation": "**Kenapa benar:** Aspirin mengasetilasi COX-1 trombosit secara ireversibel sehingga sintesis tromboksan A2 terhenti selama masa hidup trombosit (7 sampai 10 hari), sehingga agregasi berkurang.\n**Opsi lain:** aspirin tidak memblok reseptor tromboksan; menghambat prostasiklin di endotel adalah efek samping yang sebagian terhindar pada dosis rendah; COX-1 diinhibisi aktivitasnya, bukan disintesis ulang; endotel dapat membuat COX baru.",
    "sources": [
     {
      "kind": "html",
@@ -12748,7 +12748,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Mekanisme: Asetilasi ireversibel enzim siklooksigenase (COX-1) → menghambat sintesis Tromboksan A₂ (TXA₂) di trombosit. Karena platelet tidak punya inti sel untuk membuat COX baru, efek bertahan sepanjang umur platelet (7–10 hari).",
+   "explanation": "**Kenapa benar:** Aspirin menghambat COX-1 trombosit sehingga sintesis tromboksan A2 turun dan agregasi trombosit berkurang.\n**Opsi lain:** aspirin bukan antikoagulan oral, bukan penghambat selektif COX-2, tidak dipakai sebagai analgesik untuk nyeri dada, dan pada dosis rendah tidak banyak menghambat prostasiklin endotel.",
    "sources": [
     {
      "kind": "html",
@@ -12799,7 +12799,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Antiplatelet mencegah pembentukan trombus arteri (sumbat trombosit), sedangkan obat hemostatik (seperti asam traneksamat, vitamin K, dan fraksi plasma) menghentikan perdarahan aktif atau membalikkan efek antikoagulan/trombolitik. Dosis: Dosis antiplatelet (75–100 mg/hari rumatan; loading 300 mg pada Sindrom Koroner Akut / SKA) lebih rendah daripada dosis antiinflamasi.",
+   "explanation": "**Kenapa benar:** Aspirin menghambat COX secara ireversibel lewat asetilasi, dan dosis antiplatelet (75 sampai 325 mg) lebih rendah daripada dosis antiinflamasi.\n**Opsi lain:** aspirin lebih selektif terhadap COX-1, bukan COX-2, dan aspirin mengalami hidrolisis presistemik di dinding usus dan hati sehingga ada first pass elimination.",
    "sources": [
     {
      "kind": "html",
@@ -12850,7 +12850,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Mekanisme: Asetilasi ireversibel enzim siklooksigenase (COX-1) → menghambat sintesis Tromboksan A₂ (TXA₂) di trombosit. Karena platelet tidak punya inti sel untuk membuat COX baru, efek bertahan sepanjang umur platelet (7–10 hari).",
+   "explanation": "**Kenapa benar:** Aspirin menghambat COX-1 trombosit sehingga sintesis tromboksan A2 turun dan agregasi trombosit berkurang.\n**Opsi lain:** aspirin bukan antikoagulan oral, bukan penghambat selektif COX-2, tidak dipakai sebagai analgesik untuk nyeri dada, dan pada dosis rendah tidak banyak menghambat prostasiklin endotel.",
    "sources": [
     {
      "kind": "html",
@@ -12901,7 +12901,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antagonis Vitamin K — Warfarin, Dicumarol, Acenocoumarol — Antagonis Vitamin K / menghambat vitamin K epoxide reductase (VKOR) → blokade γ-karboksilasi faktor II, VII, IX, X serta Protein C & S — Oral (bioavailabilitas ~100%), 99% terikat albumin. Menembus plasenta (teratogenik!), tidak masuk ASI aktif. S-warfarin 3–5× lebih poten & dimetabolisme CYP2C9. Indikasi: katup jantung mekanik, AF, VTE — Perdarahan (mis. hematuria/urin merah), teratogenik, nekrosis kulit, purple toe syndrome. Banyak interaksi inhibitor CYP2C9 (amiodaron, azol, kotrimoksazol, metronidazol, dll.). Antidot: Vitamin K₁.",
+   "explanation": "**Kenapa benar:** Warfarin adalah antagonis vitamin K yang menghambat vitamin K epoksida reduktase sehingga faktor II, VII, IX, dan X tidak teraktivasi.\n**Opsi lain:** penghambat trombin langsung adalah dabigatran, ikatan dengan antitrombin adalah heparin, warfarin dimetabolisme di hati lewat CYP2C9, dan ia teratogenik sehingga tidak aman pada kehamilan karena menembus plasenta.",
    "sources": [
     {
      "kind": "html",
@@ -12952,7 +12952,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antagonis Vitamin K — Warfarin, Dicumarol, Acenocoumarol — Antagonis Vitamin K / menghambat vitamin K epoxide reductase (VKOR) → blokade γ-karboksilasi faktor II, VII, IX, X serta Protein C & S — Oral (bioavailabilitas ~100%), 99% terikat albumin. Menembus plasenta (teratogenik!), tidak masuk ASI aktif. S-warfarin 3–5× lebih poten & dimetabolisme CYP2C9. Indikasi: katup jantung mekanik, AF, VTE — Perdarahan (mis. hematuria/urin merah), teratogenik, nekrosis kulit, purple toe syndrome. Banyak interaksi inhibitor CYP2C9 (amiodaron, azol, kotrimoksazol, metronidazol, dll.). Antidot: Vitamin K₁.",
+   "explanation": "**Kenapa benar:** Warfarin adalah antagonis vitamin K yang menghambat vitamin K epoksida reduktase sehingga faktor II, VII, IX, dan X tidak teraktivasi.\n**Opsi lain:** penghambat trombin langsung adalah dabigatran, ikatan dengan antitrombin adalah heparin, warfarin dimetabolisme di hati lewat CYP2C9, dan ia teratogenik sehingga tidak aman pada kehamilan karena menembus plasenta.",
    "sources": [
     {
      "kind": "html",
@@ -13003,7 +13003,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antagonis Vitamin K — Warfarin, Dicumarol, Acenocoumarol — Antagonis Vitamin K / menghambat vitamin K epoxide reductase (VKOR) → blokade γ-karboksilasi faktor II, VII, IX, X serta Protein C & S — Oral (bioavailabilitas ~100%), 99% terikat albumin. Menembus plasenta (teratogenik!), tidak masuk ASI aktif. S-warfarin 3–5× lebih poten & dimetabolisme CYP2C9. Indikasi: katup jantung mekanik, AF, VTE — Perdarahan (mis. hematuria/urin merah), teratogenik, nekrosis kulit, purple toe syndrome. Banyak interaksi inhibitor CYP2C9 (amiodaron, azol, kotrimoksazol, metronidazol, dll.). Antidot: Vitamin K₁.",
+   "explanation": "**Kenapa benar:** Warfarin menghambat vitamin K epoksida reduktase sehingga faktor pembekuan bergantung vitamin K tidak mengalami gamma-karboksilasi dan tidak aktif.\n**Opsi lain:** pengikatan antitrombin-III adalah heparin, antagonis reseptor ADP adalah klopidogrel, antagonis GP IIb/IIIa adalah absiksimab, dan aktivasi plasminogen adalah trombolitik.",
    "sources": [
     {
      "kind": "html",
@@ -13054,7 +13054,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Direct Thrombin Inhibitors (DTI) — Hirudin, Bivalirudin, Argatroban (parenteral); Dabigatran etexilate (oral) — Menghambat situs aktif trombin (faktor IIa) secara langsung (tanpa antitrombin) — Dabigatran (DOAC oral, bioavailabilitas ~6%): pencegahan stroke pada fibrilasi atrium (AF), terapi/profilaksis VTE — Perdarahan. Antidot dabigatran: Idarucizumab.",
+   "explanation": "**Kenapa benar:** Dabigatran adalah antikoagulan oral yang menghambat trombin (faktor IIa) langsung pada situs aktifnya tanpa membutuhkan antitrombin.\n**Opsi lain:** penghambatan faktor Xa tidak langsung dan mengikat antitrombin adalah ciri heparin atau fondaparinuks, stimulasi VKOR bertentangan dengan warfarin, dan penghambatan faktor IIa tidak langsung adalah heparin.",
    "sources": [
     {
      "kind": "html",
@@ -13105,7 +13105,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hemostasis menjaga keseimbangan antara perbaikan cedera pembuluh darah (hemostasis primer oleh sumbat platelet & hemostasis sekunder oleh jaring fibrin) dan fibrinolisis oleh plasmin. Dabigatran = direct thrombin (IIa) inhibitor (antidot idarucizumab); Rivaroxaban = direct factor Xa inhibitor (antidot andexanet alfa).",
+   "explanation": "**Kenapa benar:** Rivaroksaban menghambat faktor Xa langsung sehingga konversi protrombin menjadi trombin turun, tanpa membutuhkan antitrombin.\n**Opsi lain:** mengikat antitrombin adalah heparin, penghambat trombin langsung adalah dabigatran, penghambat VKOR adalah warfarin, dan aktivasi plasminogen adalah trombolitik.",
    "sources": [
     {
      "kind": "html",
@@ -13156,7 +13156,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Selain diuretik, antihipertensi menurunkan tekanan darah melalui empat jalur utama: simpatolitik (β-blocker, α2-agonis sentral, α1-blocker), vasodilator langsung, Calcium Channel Blocker (CCB), dan penghambat sistem Renin-Angiotensin (RAS). ARB: Losartan, Valsartan, Candesartan, Irbesartan. Blokade reseptor AT1 selektif → tidak menyebabkan batuk kering; tetap KI pada kehamilan. Losartan memiliki efek urikosurik khas (meningkatkan ekskresi asam urat).",
+   "explanation": "**Kenapa benar:** Pada hipertensi dengan hiperurisemia, losartan memiliki efek urikosurik karena memblok transporter URAT1 sehingga menurunkan asam urat, cocok sebagai antihipertensi.\n**Opsi lain:** hidroklorotiazid justru menaikkan asam urat; bisoprolol tidak menaikkan asam urat bermakna; kaptopril tidak meredakan nyeri sendi; amlodipin tidak berinteraksi bermakna dengan deksametason.",
    "sources": [
     {
      "kind": "html",
@@ -13191,7 +13191,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antagonis Vitamin K — Warfarin, Dicumarol, Acenocoumarol — Antagonis Vitamin K / menghambat vitamin K epoxide reductase (VKOR) → blokade γ-karboksilasi faktor II, VII, IX, X serta Protein C & S — Oral (bioavailabilitas ~100%), 99% terikat albumin. Menembus plasenta (teratogenik!), tidak masuk ASI aktif. S-warfarin 3–5× lebih poten & dimetabolisme CYP2C9. Indikasi: katup jantung mekanik, AF, VTE — Perdarahan (mis. hematuria/urin merah), teratogenik, nekrosis kulit, purple toe syndrome. Banyak interaksi inhibitor CYP2C9 (amiodaron, azol, kotrimoksazol, metronidazol, dll.). Antidot: Vitamin K₁.",
+   "explanation": "**Kenapa benar:** Warfarin dimetabolisme CYP2C9 dan pada kelebihan dosis atau polimorfisme enzim menyebabkan perdarahan, termasuk hematuria yang membuat urin tampak merah.\n**Opsi lain:** tidak ada pilihan lain pada soal ini.\n**Catatan:** hanya satu pilihan yang tersedia di sumber; stem asli tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -13242,7 +13242,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Carbonic Anhydrase Inhibitor (CAI) — Acetazolamide — Tubulus proksimal (PCT): hambat anhidrase karbonat → ↓ reabsorpsi NaHCO₃ — Glaukoma, mountain sickness, epilepsi absans, alkalinisasi urin — Asidosis metabolik, hipokalemia, batu ginjal. KI: sirosis hepatis (↓ ekskresi amonia → koma hepatikum / ensefalopati hepatik).",
+   "explanation": "**Kenapa benar:** Asetazolamid menghambat anhidrase karbonat sehingga urin menjadi basa; pada sirosis hal ini mengurangi pengeluaran amonium dan menaikkan amonia darah, sehingga dapat mencetuskan ensefalopati hepatik hingga koma.\n**Opsi lain:** furosemid dan hidroklorotiazid menyebabkan hipokalemia yang juga dapat memicu ensefalopati, tetapi kunci memilih asetazolamid; spironolakton dan amilorid bersifat hemat kalium sehingga relatif aman.",
    "sources": [
     {
      "kind": "html",
@@ -13293,7 +13293,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Diuretik Osmotik — Mannitol — PCT & ansa Henle desendens: tarik air secara osmotik — Edema serebri / ↑ tekanan intrakranial (TIK), ↑ TIO, gagal ginjal akut fase oliguria — Ekspansi cairan ekstrasel → KI: gagal jantung (CHF), edema paru, perdarahan intrakranial aktif.",
+   "explanation": "**Kenapa benar:** Manitol adalah diuretik osmotik yang menarik air dari jaringan otak ke plasma sehingga menurunkan tekanan intrakranial pada edema serebri.\n**Opsi lain:** asetazolamid, furosemid, asam etakrinat, dan amilorid bekerja di tubulus dan tidak menarik air dari otak secara osmotik.",
    "sources": [
     {
      "kind": "html",
@@ -13344,7 +13344,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Diuretik Osmotik — Mannitol — PCT & ansa Henle desendens: tarik air secara osmotik — Edema serebri / ↑ tekanan intrakranial (TIK), ↑ TIO, gagal ginjal akut fase oliguria — Ekspansi cairan ekstrasel → KI: gagal jantung (CHF), edema paru, perdarahan intrakranial aktif.",
+   "explanation": "**Kenapa benar:** Manitol adalah diuretik osmotik yang menarik air dari jaringan otak ke plasma sehingga menurunkan tekanan intrakranial pada edema serebri.\n**Opsi lain:** asetazolamid, furosemid, asam etakrinat, dan amilorid bekerja di tubulus dan tidak menarik air dari otak secara osmotik.",
    "sources": [
     {
      "kind": "html",
@@ -13395,7 +13395,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Selain diuretik, antihipertensi menurunkan tekanan darah melalui empat jalur utama: simpatolitik (β-blocker, α2-agonis sentral, α1-blocker), vasodilator langsung, Calcium Channel Blocker (CCB), dan penghambat sistem Renin-Angiotensin (RAS). Non-dihidropiridin: Verapamil (efek kardiak paling kuat: ↓ HR, ↓ konduksi AV, ↑ kadar digoksin; efek samping paling sering: konstipasi), Diltiazem (efek vaskular & kardiak seimbang).",
+   "explanation": "**Kenapa benar:** Verapamil menghambat kanal kalsium otot polos usus sehingga motilitas usus turun dan konstipasi menjadi efek sampingnya yang sering.\n**Opsi lain:** PR interval memanjang, bukan memendek, karena nodus AV diperlambat; verapamil tidak menyebabkan hipoglikemia, takikardia, atau tirotoksikosis.",
    "sources": [
     {
      "kind": "html",
@@ -13446,7 +13446,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Selain diuretik, antihipertensi menurunkan tekanan darah melalui empat jalur utama: simpatolitik (β-blocker, α2-agonis sentral, α1-blocker), vasodilator langsung, Calcium Channel Blocker (CCB), dan penghambat sistem Renin-Angiotensin (RAS). Non-dihidropiridin: Verapamil (efek kardiak paling kuat: ↓ HR, ↓ konduksi AV, ↑ kadar digoksin; efek samping paling sering: konstipasi), Diltiazem (efek vaskular & kardiak seimbang).",
+   "explanation": "**Kenapa benar:** Nifedipin menghambat kanal kalsium otot polos sehingga motilitas usus turun dan konstipasi dapat terjadi.\n**Opsi lain:** nifedipin tidak menyebabkan hipoglikemia, bradikardia (justru takikardia refleks), tirotoksikosis, atau ruptur uteri.",
    "sources": [
     {
      "kind": "html",
@@ -13497,7 +13497,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dihidropiridin: Nifedipine, Amlodipine (t½ panjang), felodipine, nicardipine. Dominan vasodilatasi perifer → edema perifer, flushing, hiperplasia gingiva, konstipasi, serta takikardia refleks (terutama nifedipine kerja cepat). Peringatan Nifedipine: menyebabkan penurunan tekanan darah yang besar dan mendadak, sehingga harus hati-hati pada hipertensi ringan.",
+   "explanation": "**Kenapa benar:** Nifedipin kerja cepat dapat menurunkan tekanan darah secara mendadak dan besar dengan takikardia refleks, sehingga hati-hati pada hipertensi ringan.\n**Opsi lain:** efek samping utamanya konstipasi, bukan diare; ia tidak untuk takiaritmia; tidak menyebabkan bronkokonstriksi; dan tidak aman pada gagal jantung akut karena menekan kontraktilitas dan memicu refleks simpatis.",
    "sources": [
     {
      "kind": "html",
@@ -13548,7 +13548,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dihidropiridin: Nifedipine, Amlodipine (t½ panjang), felodipine, nicardipine. Dominan vasodilatasi perifer → edema perifer, flushing, hiperplasia gingiva, konstipasi, serta takikardia refleks (terutama nifedipine kerja cepat). Peringatan Nifedipine: menyebabkan penurunan tekanan darah yang besar dan mendadak, sehingga harus hati-hati pada hipertensi ringan.",
+   "explanation": "**Kenapa benar:** Nifedipin kerja cepat dapat menurunkan tekanan darah secara mendadak dan besar dengan takikardia refleks, sehingga hati-hati pada hipertensi ringan.\n**Opsi lain:** efek samping utamanya konstipasi, bukan diare; ia tidak untuk takiaritmia; tidak menyebabkan bronkokonstriksi; dan tidak aman pada gagal jantung akut karena menekan kontraktilitas dan memicu refleks simpatis.",
    "sources": [
     {
      "kind": "html",
@@ -13599,7 +13599,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "α1-Blocker: Prazosin, Doxazosin, Terazosin. Vasodilatasi arteri + vena serta relaksasi otot polos prostat (bermanfaat untuk hipertensi + BPH). Efek samping khas: hipotensi postural/ortostatik (first-dose syncope) dan sakit kepala — mulai dosis awal pada malam hari sebelum tidur.",
+   "explanation": "**Kenapa benar:** Alfa-1 blocker (doksazosin, prazosin) melebarkan arteri dan vena sehingga venous return turun saat berdiri dan terjadi hipotensi postural dengan nyeri kepala, terutama pada dosis pertama.\n**Opsi lain:** ACE inhibitor, ARB, tiazid, dan beta-blocker tidak menimbulkan hipotensi ortostatik sekuat alfa-blocker, dan vasodilator arteriol tidak menurunkan venous return.",
    "sources": [
     {
      "kind": "html",
@@ -13650,7 +13650,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "α1-Blocker: Prazosin, Doxazosin, Terazosin. Vasodilatasi arteri + vena serta relaksasi otot polos prostat (bermanfaat untuk hipertensi + BPH). Efek samping khas: hipotensi postural/ortostatik (first-dose syncope) dan sakit kepala — mulai dosis awal pada malam hari sebelum tidur.",
+   "explanation": "**Kenapa benar:** Alfa-1 blocker (doksazosin, prazosin) melebarkan arteri dan vena sehingga venous return turun saat berdiri dan terjadi hipotensi postural dengan nyeri kepala, terutama pada dosis pertama.\n**Opsi lain:** ACE inhibitor, ARB, tiazid, dan beta-blocker tidak menimbulkan hipotensi ortostatik sekuat alfa-blocker, dan vasodilator arteriol tidak menurunkan venous return.",
    "sources": [
     {
      "kind": "html",
@@ -13701,7 +13701,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "α1-Blocker: Prazosin, Doxazosin, Terazosin. Vasodilatasi arteri + vena serta relaksasi otot polos prostat (bermanfaat untuk hipertensi + BPH). Efek samping khas: hipotensi postural/ortostatik (first-dose syncope) dan sakit kepala — mulai dosis awal pada malam hari sebelum tidur.",
+   "explanation": "**Kenapa benar:** Alfa-1 blocker (doksazosin, prazosin) melebarkan arteri dan vena sehingga venous return turun saat berdiri dan terjadi hipotensi postural dengan nyeri kepala, terutama pada dosis pertama.\n**Opsi lain:** ACE inhibitor, ARB, tiazid, dan beta-blocker tidak menimbulkan hipotensi ortostatik sekuat alfa-blocker, dan vasodilator arteriol tidak menurunkan venous return.",
    "sources": [
     {
      "kind": "html",
@@ -13752,7 +13752,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Minoxidil: Pembuka kanal K⁺ (K⁺ channel opener) → hiperpolarisasi otot polos vaskular (lebih poten daripada hydralazine). Efek samping utama: takikardia refleks, retensi garam & air berat, serta hipertrikosis (dipakai topikal untuk alopesia).",
+   "explanation": "**Kenapa benar:** Minoksidil membuka kanal kalium otot polos sehingga arteriol melebar dan tekanan turun, tetapi penurunan tekanan memicu refleks simpatis (takikardia) dan ginjal menahan garam dan air.\n**Opsi lain:** curah jantung tidak turun karena refleks, kontraktilitas tidak menurun, dan tekanan darah tidak tetap.",
    "sources": [
     {
      "kind": "html",
@@ -13803,7 +13803,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Minoxidil: Pembuka kanal K⁺ (K⁺ channel opener) → hiperpolarisasi otot polos vaskular (lebih poten daripada hydralazine). Efek samping utama: takikardia refleks, retensi garam & air berat, serta hipertrikosis (dipakai topikal untuk alopesia).",
+   "explanation": "**Kenapa benar:** Minoksidil membuka kanal kalium otot polos sehingga arteriol melebar dan tekanan turun, tetapi penurunan tekanan memicu refleks simpatis (takikardia) dan ginjal menahan garam dan air.\n**Opsi lain:** curah jantung tidak turun karena refleks, kontraktilitas tidak menurun, dan tekanan darah tidak tetap.",
    "sources": [
     {
      "kind": "html",
@@ -13854,7 +13854,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Mekanisme: Asetilasi ireversibel enzim siklooksigenase (COX-1) → menghambat sintesis Tromboksan A₂ (TXA₂) di trombosit. Karena platelet tidak punya inti sel untuk membuat COX baru, efek bertahan sepanjang umur platelet (7–10 hari).",
+   "explanation": "**Kenapa benar:** Dipiridamol menghambat ambilan adenosin oleh trombosit dan penghambatan fosfodiesterase sehingga cAMP naik dan agregasi trombosit menurun, dipakai bersama aspirin untuk pencegahan TIA.\n**Opsi lain:** kangrelor dan prasugrel adalah penghambat reseptor ADP P2Y12, eptifibatid adalah penghambat GP IIb/IIIa, dan epoprostenol adalah analog prostasiklin.",
    "sources": [
     {
      "kind": "html",
@@ -13905,7 +13905,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Mekanisme: Asetilasi ireversibel enzim siklooksigenase (COX-1) → menghambat sintesis Tromboksan A₂ (TXA₂) di trombosit. Karena platelet tidak punya inti sel untuk membuat COX baru, efek bertahan sepanjang umur platelet (7–10 hari).",
+   "explanation": "**Kenapa benar:** Dipiridamol menghambat ambilan adenosin oleh trombosit dan penghambatan fosfodiesterase sehingga cAMP naik dan agregasi trombosit menurun, dipakai bersama aspirin untuk pencegahan TIA.\n**Opsi lain:** kangrelor dan prasugrel adalah penghambat reseptor ADP P2Y12, eptifibatid adalah penghambat GP IIb/IIIa, dan epoprostenol adalah analog prostasiklin.",
    "sources": [
     {
      "kind": "html",
@@ -14415,7 +14415,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Derivat Asam Fibrat — Fenofibrate, Gemfibrozil, Bezafibrate — Aktivator reseptor PPAR (PPARα) → ↑ oksidasi asam lemak, ↑ sintesis LPL, ↓ ekspresi apoC-III → ↑ bersihan VLDL & kilomikron; ↑ apoA-I/A-II — Paling efektif menurunkan Trigliserida (hingga 50%); ↑ HDL ~15%. Pilihan utama hipertrigliseridemia berat (> 1000 mg/dL, cegah pankreatitis) & dislipoproteinemia tipe III — Gangguan GI, batu empedu, miopati. Gemfibrozil hambat OATP1B1 → risiko miopati tinggi bersama statin (fenofibrate lebih aman).",
+   "explanation": "**Kenapa benar:** Gemfibrozil adalah turunan asam fibrat yang mengaktifkan PPAR-alfa sehingga menaikkan oksidasi asam lemak dan lipoprotein lipase, menurunkan trigliserida.\n**Opsi lain:** niasin dan asam nikotinat bekerja menekan lipolisis jaringan lemak, ezetimib menghambat NPC1L1, dan kolestiramin mengikat asam empedu; tidak ada yang mengaktifkan PPAR.",
    "sources": [
     {
      "kind": "html",
@@ -14466,7 +14466,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Derivat Asam Fibrat — Fenofibrate, Gemfibrozil, Bezafibrate — Aktivator reseptor PPAR (PPARα) → ↑ oksidasi asam lemak, ↑ sintesis LPL, ↓ ekspresi apoC-III → ↑ bersihan VLDL & kilomikron; ↑ apoA-I/A-II — Paling efektif menurunkan Trigliserida (hingga 50%); ↑ HDL ~15%. Pilihan utama hipertrigliseridemia berat (> 1000 mg/dL, cegah pankreatitis) & dislipoproteinemia tipe III — Gangguan GI, batu empedu, miopati. Gemfibrozil hambat OATP1B1 → risiko miopati tinggi bersama statin (fenofibrate lebih aman).",
+   "explanation": "**Kenapa benar:** Fenofibrat adalah turunan asam fibrat yang mengaktifkan PPAR-alfa sehingga menaikkan oksidasi asam lemak dan lipoprotein lipase, menurunkan trigliserida.\n**Opsi lain:** niasin dan asam nikotinat bekerja menekan lipolisis jaringan lemak, ezetimib menghambat NPC1L1, dan kolestiramin mengikat asam empedu; tidak ada yang mengaktifkan PPAR.",
    "sources": [
     {
      "kind": "html",
@@ -14568,7 +14568,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "High-Intensity — ≥ 50% — Atorvastatin 40–80 mg, Rosuvastatin 20–40 mg — Clinical ASCVD (termasuk unstable angina, riwayat IMA/stroke) usia ≤ 75 th; LDL ≥ 190 mg/dL; DM usia 40–75 th dengan risiko ASCVD 10-th ≥ 7,5%.",
+   "explanation": "**Kenapa benar:** Atorvastatin menghambat HMG-CoA reduktase sehingga sintesis asam mevalonat turun, ekspresi reseptor LDL naik, plak menjadi stabil, dan dosis 40 sampai 80 mg termasuk terapi statin intensitas tinggi.\n**Opsi lain:** jawaban yang melewatkan salah satu pernyataan tidak lengkap karena keempatnya benar.",
    "sources": [
     {
      "kind": "html",
@@ -14619,7 +14619,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dislipidemia (LDL tinggi, HDL rendah, hipertrigliseridemia) merupakan penyebab utama aterosklerosis → PJK, stroke, dan penyakit arteri perifer. Menurut ATP III, LDL optimal < 100 mg/dL (sangat tinggi ≥ 190), kolesterol total normal < 200 mg/dL, dan HDL rendah < 40 mg/dL (protektif ≥ 60). Efek pleiotropik & lipid lain: Menurunkan VLDL/IDL & trigliserida, meningkatkan HDL-C, memperbaiki fungsi endotel, menstabilkan plak aterosklerosis, efek antiinflamasi, mengurangi oksidasi lipoprotein, dan mengurangi agregasi platelet.",
+   "explanation": "**Kenapa benar:** Atorvastatin menurunkan LDL-C, menaikkan HDL-C, dan menurunkan trigliserida. Dosis 20 mg termasuk intensitas sedang, bukan tinggi (yang 40 sampai 80 mg), sehingga pernyataan itu salah.\n**Opsi lain:** jawaban yang memasukkan pernyataan intensitas tinggi salah, dan yang melewatkan salah satu efek lipid tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -14670,7 +14670,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Dislipidemia (LDL tinggi, HDL rendah, hipertrigliseridemia) merupakan penyebab utama aterosklerosis → PJK, stroke, dan penyakit arteri perifer. Menurut ATP III, LDL optimal < 100 mg/dL (sangat tinggi ≥ 190), kolesterol total normal < 200 mg/dL, dan HDL rendah < 40 mg/dL (protektif ≥ 60). Efek pleiotropik & lipid lain: Menurunkan VLDL/IDL & trigliserida, meningkatkan HDL-C, memperbaiki fungsi endotel, menstabilkan plak aterosklerosis, efek antiinflamasi, mengurangi oksidasi lipoprotein, dan mengurangi agregasi platelet.",
+   "explanation": "**Kenapa benar:** Statin menurunkan LDL dan VLDL, menurunkan trigliserida, dan menaikkan HDL, sehingga keempat pernyataan benar.\n**Opsi lain:** jawaban yang melewatkan salah satu efek tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -15419,7 +15419,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Derivat Asam Fibrat — Fenofibrate, Gemfibrozil, Bezafibrate — Aktivator reseptor PPAR (PPARα) → ↑ oksidasi asam lemak, ↑ sintesis LPL, ↓ ekspresi apoC-III → ↑ bersihan VLDL & kilomikron; ↑ apoA-I/A-II — Paling efektif menurunkan Trigliserida (hingga 50%); ↑ HDL ~15%. Pilihan utama hipertrigliseridemia berat (> 1000 mg/dL, cegah pankreatitis) & dislipoproteinemia tipe III — Gangguan GI, batu empedu, miopati. Gemfibrozil hambat OATP1B1 → risiko miopati tinggi bersama statin (fenofibrate lebih aman).",
+   "explanation": "**Kenapa benar:** Gemfibrozil adalah turunan asam fibrat yang mengaktifkan PPAR-alfa sehingga menaikkan oksidasi asam lemak dan lipoprotein lipase, menurunkan trigliserida.\n**Opsi lain:** niasin dan asam nikotinat bekerja menekan lipolisis jaringan lemak, ezetimib menghambat NPC1L1, dan kolestiramin mengikat asam empedu; tidak ada yang mengaktifkan PPAR.",
    "sources": [
     {
      "kind": "html",
@@ -15470,7 +15470,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Derivat Asam Fibrat — Fenofibrate, Gemfibrozil, Bezafibrate — Aktivator reseptor PPAR (PPARα) → ↑ oksidasi asam lemak, ↑ sintesis LPL, ↓ ekspresi apoC-III → ↑ bersihan VLDL & kilomikron; ↑ apoA-I/A-II — Paling efektif menurunkan Trigliserida (hingga 50%); ↑ HDL ~15%. Pilihan utama hipertrigliseridemia berat (> 1000 mg/dL, cegah pankreatitis) & dislipoproteinemia tipe III — Gangguan GI, batu empedu, miopati. Gemfibrozil hambat OATP1B1 → risiko miopati tinggi bersama statin (fenofibrate lebih aman).",
+   "explanation": "**Kenapa benar:** Fenofibrat adalah turunan asam fibrat yang mengaktifkan PPAR-alfa sehingga menaikkan oksidasi asam lemak dan lipoprotein lipase, menurunkan trigliserida.\n**Opsi lain:** niasin dan asam nikotinat bekerja menekan lipolisis jaringan lemak, ezetimib menghambat NPC1L1, dan kolestiramin mengikat asam empedu; tidak ada yang mengaktifkan PPAR.",
    "sources": [
     {
      "kind": "html",
@@ -15572,7 +15572,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "High-Intensity — ≥ 50% — Atorvastatin 40–80 mg, Rosuvastatin 20–40 mg — Clinical ASCVD (termasuk unstable angina, riwayat IMA/stroke) usia ≤ 75 th; LDL ≥ 190 mg/dL; DM usia 40–75 th dengan risiko ASCVD 10-th ≥ 7,5%.",
+   "explanation": "**Kenapa benar:** Atorvastatin menghambat HMG-CoA reduktase sehingga sintesis asam mevalonat turun, ekspresi reseptor LDL naik, plak menjadi stabil, dan dosis 40 sampai 80 mg termasuk terapi statin intensitas tinggi.\n**Opsi lain:** jawaban yang melewatkan salah satu pernyataan tidak lengkap karena keempatnya benar.",
    "sources": [
     {
      "kind": "html",
@@ -15623,7 +15623,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dislipidemia (LDL tinggi, HDL rendah, hipertrigliseridemia) merupakan penyebab utama aterosklerosis → PJK, stroke, dan penyakit arteri perifer. Menurut ATP III, LDL optimal < 100 mg/dL (sangat tinggi ≥ 190), kolesterol total normal < 200 mg/dL, dan HDL rendah < 40 mg/dL (protektif ≥ 60). Efek pleiotropik & lipid lain: Menurunkan VLDL/IDL & trigliserida, meningkatkan HDL-C, memperbaiki fungsi endotel, menstabilkan plak aterosklerosis, efek antiinflamasi, mengurangi oksidasi lipoprotein, dan mengurangi agregasi platelet.",
+   "explanation": "**Kenapa benar:** Atorvastatin menurunkan LDL-C, menaikkan HDL-C, dan menurunkan trigliserida. Dosis 20 mg termasuk intensitas sedang, bukan tinggi (yang 40 sampai 80 mg), sehingga pernyataan itu salah.\n**Opsi lain:** jawaban yang memasukkan pernyataan intensitas tinggi salah, dan yang melewatkan salah satu efek lipid tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -15674,7 +15674,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Dislipidemia (LDL tinggi, HDL rendah, hipertrigliseridemia) merupakan penyebab utama aterosklerosis → PJK, stroke, dan penyakit arteri perifer. Menurut ATP III, LDL optimal < 100 mg/dL (sangat tinggi ≥ 190), kolesterol total normal < 200 mg/dL, dan HDL rendah < 40 mg/dL (protektif ≥ 60). Efek pleiotropik & lipid lain: Menurunkan VLDL/IDL & trigliserida, meningkatkan HDL-C, memperbaiki fungsi endotel, menstabilkan plak aterosklerosis, efek antiinflamasi, mengurangi oksidasi lipoprotein, dan mengurangi agregasi platelet.",
+   "explanation": "**Kenapa benar:** Statin menurunkan LDL dan VLDL, menurunkan trigliserida, dan menaikkan HDL, sehingga keempat pernyataan benar.\n**Opsi lain:** jawaban yang melewatkan salah satu efek tidak lengkap.",
    "sources": [
     {
      "kind": "html",
