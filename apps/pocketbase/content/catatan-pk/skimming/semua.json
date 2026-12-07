@@ -30624,7 +30624,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "ALP dan GGT membantu mengenali pola kolestatik atau gangguan hepatobilier. ALP juga berasal dari tulang dan dapat meningkat fisiologis saat pertumbuhan, sehingga tidak spesifik untuk hati. GGT dapat membantu menilai asal hepatobilier peningkatan ALP, sementara AST dan ALT lebih mencerminkan cedera hepatosit.",
+   "explanation": "**Kenapa benar:** ALP juga dibuat osteoblas tulang, sehingga pada remaja yang tulangnya tumbuh cepat kadarnya naik secara fisiologis tanpa penyakit.\n**Opsi lain:** ALP berasal dari hati, tulang, usus, dan plasenta, bukan hanya hati; ALP terikat pada membran kanalikuli empedu, bukan sitoplasma hepatosit; penyakit neurologis tidak menaikkannya secara khas.",
    "sources": [
     {
      "kind": "pdf",
@@ -30666,7 +30666,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Troponin jantung merupakan penanda yang relatif spesifik untuk cedera miokard dan lebih berguna daripada AST atau CK total untuk konteks tersebut. Kenaikan troponin menunjukkan cedera, tetapi infark miokard memerlukan hubungan dengan pola perubahan dan bukti iskemia. Jadi hasil laboratorium tidak boleh ditafsirkan terpisah dari keadaan klinis.",
+   "explanation": "**Kenapa benar:** Troponin jantung hanya ada di kardiomiosit dan masuk ke darah saat sel nekrosis, sehingga paling spesifik untuk jejas miokard.\n**Opsi lain:** CK total, AST, dan ALT juga berasal dari otot rangka atau hati; ALP menilai kolestasis dan tulang.",
    "sources": [
     {
      "kind": "pdf",
@@ -30708,7 +30708,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lipase dilepas ketika pankreas mengalami cedera dan lazim digunakan sebagai penanda biokimia pankreatitis akut. Dibanding amilase, lipase umumnya lebih spesifik dan bertahan meningkat lebih lama. Diagnosis tetap memerlukan gabungan gejala, kenaikan enzim yang bermakna, dan bila perlu pencitraan, bukan satu nilai tanpa konteks.",
+   "explanation": "**Kenapa benar:** Lipase dilepas sel asinar pankreas yang rusak, bertahan tinggi lebih lama, dan lebih spesifik dibanding amilase untuk pankreatitis akut.\n**Opsi lain:** amilase juga berasal dari kelenjar liur sehingga kurang spesifik; CKMB penanda jantung; tripsin bukan uji rutin; PCT penanda infeksi bakteri.",
    "sources": [
     {
      "kind": "pdf",
@@ -30754,7 +30754,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "ALT dan AST merupakan aminotransferase yang dapat meningkat saat hepatosit mengalami cedera dan melepaskan enzim ke sirkulasi. Keduanya lebih tepat disebut penanda cedera daripada ukuran langsung seluruh fungsi hati. Fungsi sintesis dinilai dengan parameter lain seperti albumin dan waktu protrombin sesuai konteks.",
+   "explanation": "**Kenapa benar:** ALT dan AST (transaminase) berada di dalam hepatosit dan keluar ke darah saat membran sel rusak, sehingga menjadi penanda kerusakan sel hati.\n**Opsi lain:** ALP dan GGT menandai kolestasis; lipase dan amilase menandai pankreas; BUN, kreatinin, kolesterol, dan trigliserida tidak spesifik untuk sel hati.\nCatatan: soal ini menanyakan kerusakan sel, sehingga enzim yang tepat adalah transaminase.",
    "sources": [
     {
      "kind": "pdf",
@@ -30796,7 +30796,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "ALT dan AST merupakan aminotransferase yang dapat meningkat saat hepatosit mengalami cedera dan melepaskan enzim ke sirkulasi. Keduanya lebih tepat disebut penanda cedera daripada ukuran langsung seluruh fungsi hati. Fungsi sintesis dinilai dengan parameter lain seperti albumin dan waktu protrombin sesuai konteks.",
+   "explanation": "**Kenapa benar:** ALT dan AST (transaminase) berada di dalam hepatosit dan keluar ke darah saat membran sel rusak, sehingga menjadi penanda kerusakan sel hati.\n**Opsi lain:** ALP dan GGT menandai kolestasis; lipase dan amilase menandai pankreas; BUN, kreatinin, kolesterol, dan trigliserida tidak spesifik untuk sel hati.",
    "sources": [
     {
      "kind": "pdf",
@@ -30838,7 +30838,7 @@
     }
    ],
    "answer": null,
-   "explanation": "ALT dan AST merupakan aminotransferase yang dapat meningkat saat hepatosit mengalami cedera dan melepaskan enzim ke sirkulasi. Keduanya lebih tepat disebut penanda cedera daripada ukuran langsung seluruh fungsi hati. Fungsi sintesis dinilai dengan parameter lain seperti albumin dan waktu protrombin sesuai konteks.",
+   "explanation": "**Kenapa benar:** Transaminase (AST dan ALT) naik saat sel hati rusak karena enzim keluar dari sitoplasma hepatosit, sehingga menandai kerusakan sel.\n**Opsi lain:** ALP dan GGT menandai kolestasis; kolinesterase menandai fungsi sintesis; CK berasal dari otot.\nCatatan: kata 'dihitung dengan melihat kerja liver' ambigu dan kunci belum ditetapkan.",
    "sources": [
     {
      "kind": "pdf",
@@ -30880,7 +30880,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pemeriksaan autoantibodi mencari respons imun terhadap komponen tubuh sendiri dan perlu dihubungkan dengan gejala serta pola penyakit. Meskipun menjadi baku emas skrining ANA karena sensitivitas dan informasinya tentang pola fluoresensi, metode Imunofluoresens Indirek (IIF) memiliki kekurangan berupa risiko hasil positif palsu pada populasi sehat/lansia dan sifat pembacaan yang subjektif.",
+   "explanation": "**Kenapa benar:** IFA memakai sel HEp-2 dan dibaca visual oleh pemeriksa, sehingga ia subjektif dan dapat memberi positif palsu (ANA titer rendah pada orang sehat atau lansia).\n**Opsi lain:** kemampuan mendeteksi banyak antibodi, hasil semikuantitatif berupa titer, pengelompokan pola, dan pola yang mengarahkan penyakit adalah kelebihan metode ini.",
    "sources": [
     {
      "kind": "pdf",
@@ -30926,7 +30926,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Antibodi yang digunakan dalam evaluasi sindrom antifosfolipid meliputi lupus anticoagulant, antikardiolipin IgG atau IgM, dan anti-beta-2-glycoprotein I IgG atau IgM. Antibodi tersebut perlu dihubungkan dengan kriteria klinis serta persistensi hasil. Jika soal menanyakan satu pemeriksaan tetapi mencantumkan ketiganya, jawabannya tidak unik.",
+   "explanation": "**Kenapa benar:** Sindrom antifosfolipid dikenali lewat lupus antikoagulan, antikardiolipin IgG atau IgM, dan anti-beta-2 glikoprotein I yang persisten.\nCatatan: tiga pilihan sama-sama merupakan uji APS dan kunci belum ditetapkan.\n**Opsi lain:** faktor reumatoid dan ANA tidak termasuk kriteria laboratorium APS.",
    "sources": [
     {
      "kind": "pdf",
@@ -30968,7 +30968,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "ANA dengan imunofluoresensi indirek memberikan pola fluoresensi dan titer yang membantu penilaian penyakit autoimun. Hasil dapat positif pada kondisi selain penyakit target, bahkan pada sebagian orang sehat. Karena itu klaim bahwa hasil positif palsu tidak mungkin terjadi adalah salah; pola dan titer harus ditafsirkan bersama gejala.",
+   "explanation": "**Kenapa benar:** Pernyataan ini bukan keunggulan: ANA IFA dapat memberi positif palsu karena positif titer rendah pada orang sehat atau pada penyakit lain.\n**Opsi lain:** hasil semikuantitatif berupa titer, pola fluoresens (nuklear, sitoplasmik, mitotik), kemampuan mendeteksi banyak autoantibodi, dan pola yang mengarahkan penyakit adalah keunggulan metode ini.",
    "sources": [
     {
      "kind": "pdf",
@@ -31010,7 +31010,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antibodi yang digunakan dalam evaluasi sindrom antifosfolipid meliputi lupus anticoagulant, antikardiolipin IgG atau IgM, dan anti-beta-2-glycoprotein I IgG atau IgM. Antibodi tersebut perlu dihubungkan dengan kriteria klinis serta persistensi hasil. Jika soal menanyakan satu pemeriksaan tetapi mencantumkan ketiganya, jawabannya tidak unik.",
+   "explanation": "**Kenapa benar:** Diagnosis laboratorium sindrom antifosfolipid memakai lupus antikoagulan, antikardiolipin IgG atau IgM, anti-beta-2 glikoprotein I, dan antifosfatidilserin. Faktor reumatoid adalah penanda artritis reumatoid.\n**Opsi lain:** keempat pemeriksaan lainnya adalah kriteria laboratorium sindrom antifosfolipid.",
    "sources": [
     {
      "kind": "pdf",
@@ -31052,7 +31052,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sindrom Sjögren berhubungan dengan autoantibodi anti-Ro atau SSA dan anti-La atau SSB; ANA dan rheumatoid factor juga dapat positif. Anti-Scl-70 lebih berkaitan dengan sklerosis sistemik. Pemeriksaan antibodi mengarahkan kemungkinan penyakit, tetapi diagnosis memerlukan kesesuaian gejala serta penilaian organ yang terkait.",
+   "explanation": "**Kenapa benar:** Sindrom Sjogren ditandai ANA, faktor reumatoid, anti-Ro (SSA), dan anti-La (SSB). Anti-Scl-70 adalah penanda sklerosis sistemik.\n**Opsi lain:** ANA, faktor reumatoid, anti-Ro, dan anti-La adalah penanda Sjogren.",
    "sources": [
     {
      "kind": "pdf",
@@ -31102,7 +31102,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antibodi yang digunakan dalam evaluasi sindrom antifosfolipid meliputi lupus anticoagulant, antikardiolipin IgG atau IgM, dan anti-beta-2-glycoprotein I IgG atau IgM. Antibodi tersebut perlu dihubungkan dengan kriteria klinis serta persistensi hasil. Jika soal menanyakan satu pemeriksaan tetapi mencantumkan ketiganya, jawabannya tidak unik.",
+   "explanation": "**Kenapa benar:** Diagnosis laboratorium sindrom antifosfolipid memakai lupus antikoagulan, antikardiolipin IgG atau IgM, anti-beta-2 glikoprotein I, dan antifosfatidilserin. Faktor reumatoid adalah penanda artritis reumatoid.\n**Opsi lain:** keempat pemeriksaan lainnya adalah kriteria laboratorium sindrom antifosfolipid.",
    "sources": [
     {
      "kind": "pdf",
@@ -31144,7 +31144,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sindrom Sjögren berhubungan dengan autoantibodi anti-Ro atau SSA dan anti-La atau SSB; ANA dan rheumatoid factor juga dapat positif. Anti-Scl-70 lebih berkaitan dengan sklerosis sistemik. Pemeriksaan antibodi mengarahkan kemungkinan penyakit, tetapi diagnosis memerlukan kesesuaian gejala serta penilaian organ yang terkait.",
+   "explanation": "**Kenapa benar:** Sindrom Sjogren ditandai ANA, faktor reumatoid, anti-Ro (SSA), dan anti-La (SSB). Anti-Scl-70 adalah penanda sklerosis sistemik.\n**Opsi lain:** ANA, faktor reumatoid, anti-Ro, dan anti-La adalah penanda Sjogren.",
    "sources": [
     {
      "kind": "pdf",
@@ -31186,7 +31186,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "ANA dengan imunofluoresensi indirek memberikan pola fluoresensi dan titer yang membantu penilaian penyakit autoimun. Hasil dapat positif pada kondisi selain penyakit target, bahkan pada sebagian orang sehat. Karena itu klaim bahwa hasil positif palsu tidak mungkin terjadi adalah salah; pola dan titer harus ditafsirkan bersama gejala.",
+   "explanation": "**Kenapa benar:** Pernyataan ini salah: ANA IFA dapat positif palsu karena sebagian orang sehat dan penyakit lain (infeksi, keganasan, obat) memberi ANA positif titer rendah.\n**Opsi lain:** hasil semikuantitatif berupa titer, pola fluoresens (nuklear, sitoplasmik, mitotik; homogen, speckled, sentromer), dan kemampuan mendeteksi banyak autoantibodi adalah ciri benar metode ini.",
    "sources": [
     {
      "kind": "pdf",
@@ -31228,7 +31228,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan autoantibodi mencari respons imun terhadap komponen tubuh sendiri dan perlu dihubungkan dengan gejala serta pola penyakit. Diagnosis laboratorium Antiphospholipid Syndrome (APS) menggunakan Lupus Antikoagulan, anti-kardiolipin (IgG/IgM), dan anti-beta-2 glikoprotein I (serta anti-fosfatidilserin), bukan anti-rheumatoid antibodi.",
+   "explanation": "**Kenapa benar:** Diagnosis laboratorium sindrom antifosfolipid memakai lupus antikoagulan, antikardiolipin IgG atau IgM, anti-beta-2 glikoprotein I, dan antifosfatidilserin. Faktor reumatoid adalah penanda artritis reumatoid.\n**Opsi lain:** keempat pemeriksaan lainnya adalah kriteria laboratorium sindrom antifosfolipid.",
    "sources": [
     {
      "kind": "pdf",
@@ -31270,7 +31270,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "ANA dengan imunofluoresensi indirek memberikan pola fluoresensi dan titer yang membantu penilaian penyakit autoimun. Hasil dapat positif pada kondisi selain penyakit target, bahkan pada sebagian orang sehat. Karena itu klaim bahwa hasil positif palsu tidak mungkin terjadi adalah salah; pola dan titer harus ditafsirkan bersama gejala.",
+   "explanation": "**Kenapa benar:** Pernyataan ini salah: ANA IFA dapat positif palsu karena sebagian orang sehat dan penyakit lain (infeksi, keganasan, obat) memberi ANA positif titer rendah.\n**Opsi lain:** hasil semikuantitatif berupa titer, pola fluoresens (nuklear, sitoplasmik, mitotik; homogen, speckled, sentromer), dan kemampuan mendeteksi banyak autoantibodi adalah ciri benar metode ini.",
    "sources": [
     {
      "kind": "pdf",
@@ -31312,7 +31312,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Evaluasi hepatitis autoimun dapat mencakup ANA, smooth muscle antibody, anti-LKM, dan anti-SLA/LP sesuai konteks. Anti-dsDNA terutama berkaitan dengan lupus dan bukan penanda utama yang dimaksud dalam panel ini. Hasil antibodi perlu dihubungkan dengan aminotransferase, imunoglobulin, histologi, serta penyebab penyakit hati lainnya.",
+   "explanation": "**Kenapa benar:** Hepatitis autoimun dikenali lewat ANA, anti-otot polos (SMA), anti-LKM1, dan anti-SLA/LP. Anti-dsDNA adalah autoantibodi spesifik lupus.\n**Opsi lain:** ANA, SMA, LKM, dan SLA/LP adalah penanda hepatitis autoimun.",
    "sources": [
     {
      "kind": "pdf",
@@ -31354,7 +31354,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antibodi yang digunakan dalam evaluasi sindrom antifosfolipid meliputi lupus anticoagulant, antikardiolipin IgG atau IgM, dan anti-beta-2-glycoprotein I IgG atau IgM. Antibodi tersebut perlu dihubungkan dengan kriteria klinis serta persistensi hasil. Jika soal menanyakan satu pemeriksaan tetapi mencantumkan ketiganya, jawabannya tidak unik.",
+   "explanation": "**Kenapa benar:** Autoantibodi pada sindrom antifosfolipid adalah antikardiolipin, anti-beta-2 glikoprotein I (IgG dan IgM), dan lupus antikoagulan. Antibodi anti protein sitrulinasi (anti-CCP) adalah penanda artritis reumatoid.\n**Opsi lain:** anti-beta-2 glikoprotein I IgG dan IgM, antikardiolipin, dan lupus antikoagulan adalah autoantibodi APS.",
    "sources": [
     {
      "kind": "pdf",
@@ -31396,7 +31396,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sklerosis sistemik dapat berkaitan dengan ANA, anti-topoisomerase I yang juga disebut anti-Scl-70, dan anti-centromere. Rheumatoid factor lebih dikenal pada artritis reumatoid serta dapat muncul pada berbagai kondisi lain. Tidak satu antibodi pun berdiri sendiri sebagai pengganti penilaian klinis penyakit jaringan ikat.",
+   "explanation": "**Kenapa benar:** Sklerosis sistemik dikenali lewat ANA, anti-Scl-70 (antitopoisomerase-1), dan antisentromer. Faktor reumatoid adalah penanda artritis reumatoid dan bukan penanda sklerosis sistemik.\n**Opsi lain:** ANA, anti-Scl-70, anti-topoisomerase-1, dan antisentromer adalah autoantibodi sklerosis sistemik.",
    "sources": [
     {
      "kind": "pdf",
@@ -31438,7 +31438,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Infeksi kongenital dapat ditularkan selama kehamilan; interpretasi antibodi bayi harus mempertimbangkan antibodi ibu dan waktu infeksi. Pada bayi usia 3 bulan, IgG masih bisa berasal dari transfer transplasental ibu, sehingga deteksi antibodi yang diproduksi sendiri oleh bayi menggunakan IgM toksoplasma (atau IgA/PCR).",
+   "explanation": "**Kenapa benar:** Pada bayi 3 bulan, IgG yang terdeteksi bisa berasal dari ibu lewat plasenta, sedangkan IgM tidak melewati plasenta, sehingga IgM yang positif berarti dibuat bayi sendiri.\nCatatan: IgA dan PCR juga dipakai, sehingga kunci belum ditetapkan.\n**Opsi lain:** IgG tidak membedakan antibodi ibu dan bayi; avidity dipakai untuk menentukan usia infeksi pada ibu hamil.",
    "sources": [
     {
      "kind": "pdf",
@@ -31480,7 +31480,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Infeksi kongenital dapat ditularkan selama kehamilan; interpretasi antibodi bayi harus mempertimbangkan antibodi ibu dan waktu infeksi. Panel rutin TORCH di laboratorium klinik umumnya mencakup pemeriksaan serologi terhadap Toxoplasma, Rubella, Cytomegalovirus (CMV), dan Herpes Simplex Virus tipe 1 & 2 (HSV1/HSV2).",
+   "explanation": "**Kenapa benar:** Singkatan TORCH merujuk pada Toxoplasma, Rubella, Cytomegalovirus, dan Herpes simplex (HSV 1 dan 2) pada panel rutin; huruf O berarti other (sifilis dan lainnya), bukan satu uji.\nCatatan: pembagian panel berbeda antar laboratorium dan kunci belum ditetapkan.\n**Opsi lain:** listeriosis dan VZV tidak termasuk panel rutin; pilihan tanpa HSV 1 dan 2 tidak lengkap.",
    "sources": [
     {
      "kind": "pdf",
@@ -31522,7 +31522,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Infeksi kongenital dapat ditularkan selama kehamilan; interpretasi antibodi bayi harus mempertimbangkan antibodi ibu dan waktu infeksi. Onchocerciasis (infeksi cacing Onchocerca volvulus) tidak termasuk dalam kelompok patogen kongenital TORCH (Toxoplasma, Others/Syphilis, Rubella, CMV, HSV).",
+   "explanation": "**Kenapa benar:** TORCH terdiri dari Toxoplasma, Others (misalnya sifilis), Rubella, Cytomegalovirus, dan Herpes simplex yang melewati plasenta. Onchocerciasis adalah infeksi cacing filaria yang tidak menular transplasental.\n**Opsi lain:** rubella, toksoplasmosis, herpes simplex, dan CMV adalah komponen inti TORCH.",
    "sources": [
     {
      "kind": "pdf",
@@ -31564,7 +31564,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Infeksi kongenital dapat ditularkan selama kehamilan; interpretasi antibodi bayi harus mempertimbangkan antibodi ibu dan waktu infeksi. PCR Toxoplasma (atau IgM/IgA spesifik) dapat mendeteksi langsung DNA parasit pada bayi usia 1 bulan tanpa terganggu antibodi IgG maternal transplasental.",
+   "explanation": "**Kenapa benar:** Pada bayi sangat muda, antibodi maternal membuat uji IgG tidak informatif, dan IgM bisa negatif. PCR mendeteksi DNA parasit langsung dan tidak terganggu antibodi ibu.\nCatatan: IgM dan IgA juga lazim dipakai, sehingga kunci belum ditetapkan.\n**Opsi lain:** IgG dan avidity IgG tidak membedakan antibodi ibu dan bayi.",
    "sources": [
     {
      "kind": "pdf",
@@ -31606,7 +31606,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Rubella kongenital dikenal dapat menyebabkan katarak. Infeksi kongenital lain, termasuk varisela dan pada konteks tertentu herpes, juga dapat menimbulkan kelainan mata. Karena dua opsi mencantumkan rubella dengan pasangan infeksi yang dapat berkaitan dengan kelainan mata, soal tanpa rincian temuan atau sumber acuan tidak cukup membedakan satu pasangan secara pasti.",
+   "explanation": "**Kenapa benar:** Katarak kongenital adalah manifestasi klasik rubella kongenital dan juga dapat terjadi pada infeksi HSV kongenital.\nCatatan: varisela kongenital juga dapat menyebabkan katarak, sehingga kunci belum ditetapkan.\n**Opsi lain:** sifilis menimbulkan keratitis interstisial; hepatitis B tidak berkaitan dengan katarak; parvovirus B19 menyebabkan hidrops fetalis.",
    "sources": [
     {
      "kind": "pdf",
@@ -31656,7 +31656,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Infeksi kongenital dapat menyebabkan kalsifikasi intrakranial. Toksoplasmosis klasik berkaitan dengan kalsifikasi yang lebih menyebar, sedangkan CMV sering menimbulkan kalsifikasi periventrikular. Karena keduanya terdapat dalam opsi, pertanyaan yang hanya menyebut kalsifikasi tanpa pola atau temuan penyerta tidak memiliki satu diagnosis yang pasti.",
+   "explanation": "**Kenapa benar:** Kalsifikasi intrakranial diffuse khas toksoplasmosis, sedangkan CMV menimbulkan kalsifikasi periventrikular.\nCatatan: toksoplasmosis dan CMV sama-sama sesuai, dan kunci belum ditetapkan.\n**Opsi lain:** rubella, sifilis, dan HSV tidak khas menyebabkan kalsifikasi.",
    "sources": [
     {
      "kind": "pdf",
@@ -31702,7 +31702,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Infeksi kongenital dapat ditularkan selama kehamilan; interpretasi antibodi bayi harus mempertimbangkan antibodi ibu dan waktu infeksi. Trias klasik Sabin berupa hidrosefalus, korioretinitis, dan kalsifikasi intrakranial difus merupakan ciri khas toksoplasmosis kongenital.",
+   "explanation": "**Kenapa benar:** Hidrosefalus, korioretinitis, dan kalsifikasi intrakranial adalah trias Sabin toksoplasmosis kongenital akibat Toxoplasma gondii yang menginfeksi otak dan retina janin.\n**Opsi lain:** rubella khas katarak, tuli, dan penyakit jantung; CMV menimbulkan kalsifikasi periventrikular; herpes simplex menimbulkan ensefalitis dan lesi kulit; sifilis menimbulkan gigi Hutchinson dan hidung pelana.",
    "sources": [
     {
      "kind": "pdf",
@@ -31744,7 +31744,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Infeksi kongenital dapat ditularkan selama kehamilan; interpretasi antibodi bayi harus mempertimbangkan antibodi ibu dan waktu infeksi. Onchocerciasis (infeksi cacing Onchocerca volvulus) tidak termasuk dalam kelompok patogen kongenital TORCH (Toxoplasma, Others/Syphilis, Rubella, CMV, HSV).",
+   "explanation": "**Kenapa benar:** TORCH terdiri dari Toxoplasma, Others (misalnya sifilis), Rubella, Cytomegalovirus, dan Herpes simplex yang melewati plasenta. Onchocerciasis adalah infeksi cacing filaria yang tidak menular transplasental.\n**Opsi lain:** rubella, toksoplasmosis, herpes simplex, dan CMV adalah komponen inti TORCH.",
    "sources": [
     {
      "kind": "pdf",
@@ -31786,7 +31786,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "pH, karbon dioksida, dan bikarbonat merupakan komponen utama untuk mengenali serta menggolongkan gangguan asam-basa. Elektrolit utama yang konsentrasinya jauh lebih tinggi di ruang ekstrasel dibanding intrasel adalah natrium (1), klorida (2), dan bikarbonat (3), sedangkan kalium (4) dominan di intrasel.",
+   "explanation": "**Kenapa benar:** Natrium, klorida, dan bikarbonat adalah ion utama cairan ekstrasel, dipertahankan oleh pompa Na-K-ATPase yang membuang natrium keluar sel.\n**Opsi lain:** kalium adalah kation utama intrasel (sekitar 150 mmol/L di dalam sel, 4 mmol/L di luar), sehingga pernyataan ini salah.",
    "sources": [
     {
      "kind": "pdf",
@@ -31828,7 +31828,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "pH, karbon dioksida, dan bikarbonat merupakan komponen utama untuk mengenali serta menggolongkan gangguan asam-basa. pH naik (7,48 = alkalosis), pCO2 turun (32 = respiratorik primer), dan HCO3- ikut turun (21 = kompensasi metabolik/asidosis metabolik parsial), sehingga hasilnya alkalosis respiratorik dengan kompensasi asidosis metabolik.",
+   "explanation": "**Kenapa benar:** pH 7,48 berarti alkalosis, pCO2 32 yang turun menunjukkan sebabnya respiratorik (hiperventilasi), dan HCO3 yang ikut turun adalah kompensasi ginjal terhadap alkalosis.\n**Opsi lain:** asidosis metabolik primer akan disertai pH turun; alkalosis respiratorik tanpa kompensasi akan memiliki HCO3 normal; hasil ini jelas menyimpang dari normal.",
    "sources": [
     {
      "kind": "pdf",
@@ -31970,7 +31970,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Keseimbangan asam-basa terutama dinilai dari pH, pCO2, dan bikarbonat. Paru mengatur pembuangan karbon dioksida, sedangkan ginjal mengatur ekskresi asam dan pemeliharaan bikarbonat. pO2 dan saturasi oksigen penting untuk oksigenasi, tetapi tidak menggantikan tiga komponen utama interpretasi gangguan asam-basa.",
+   "explanation": "**Kenapa benar:** Keseimbangan asam basa dinilai dari pH, pCO2 (komponen respiratorik), dan HCO3 (komponen metabolik).\n**Opsi lain:** pO2 dan saturasi oksigen menilai oksigenasi, bukan asam basa; TCO2 hanya perkiraan bikarbonat.",
    "sources": [
     {
      "kind": "pdf",
@@ -32012,7 +32012,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keseimbangan asam-basa terutama dinilai dari pH, pCO2, dan bikarbonat. Paru mengatur pembuangan karbon dioksida, sedangkan ginjal mengatur ekskresi asam dan pemeliharaan bikarbonat. pO2 dan saturasi oksigen penting untuk oksigenasi, tetapi tidak menggantikan tiga komponen utama interpretasi gangguan asam-basa.",
+   "explanation": "**Kenapa benar:** Ginjal mengatur bikarbonat (menyerap kembali dan menghasilkan HCO3 baru) serta mengekskresikan asam (H+ dan amonium), sehingga ginjal mengendalikan komponen metabolik asam basa.\n**Opsi lain:** paru mengatur CO2 (komponen respiratorik); hati, pankreas, tiroid, dan kulit tidak mengatur HCO3 secara bermakna.",
    "sources": [
     {
      "kind": "pdf",
@@ -32054,7 +32054,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Matriks subendotel mencakup kolagen, fibronectin, elastin, dan protein terkait adhesi seperti vWF; trombospondin juga dapat ditemukan dalam lingkungan matriks dan trombosit. Karena komponen-komponen yang ditawarkan bukan pemisah yang tegas antara matriks dan nonmatriks, pilihan “bukan” perlu diklarifikasi dengan konteks sumber.",
+   "explanation": "**Kenapa benar:** Matriks subendotel mengandung kolagen, elastin, fibronektin, faktor von Willebrand, dan trombospondin yang menjadi tempat trombosit melekat.\nCatatan: semua pilihan merupakan komponen yang dijumpai di subendotel atau berkaitan dengannya, sehingga kunci belum ditetapkan.\n**Opsi lain:** kolagen dan elastin adalah protein struktural matriks; fibronektin dan vWF adalah glikoprotein adhesif.",
    "sources": [
     {
      "kind": "pdf",
@@ -32096,7 +32096,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keseimbangan asam-basa terutama dinilai dari pH, pCO2, dan bikarbonat. Paru mengatur pembuangan karbon dioksida, sedangkan ginjal mengatur ekskresi asam dan pemeliharaan bikarbonat. pO2 dan saturasi oksigen penting untuk oksigenasi, tetapi tidak menggantikan tiga komponen utama interpretasi gangguan asam-basa.",
+   "explanation": "**Kenapa benar:** Ginjal mengatur bikarbonat (menyerap kembali dan menghasilkan HCO3 baru) serta mengekskresikan asam (H+ dan amonium), sehingga ginjal mengendalikan komponen metabolik asam basa.\n**Opsi lain:** paru mengatur CO2 (komponen respiratorik); hati, pankreas, tiroid, dan kulit tidak mengatur HCO3 secara bermakna.",
    "sources": [
     {
      "kind": "pdf",
@@ -32138,7 +32138,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Keseimbangan asam-basa terutama dinilai dari pH, pCO2, dan bikarbonat. Paru mengatur pembuangan karbon dioksida, sedangkan ginjal mengatur ekskresi asam dan pemeliharaan bikarbonat. pO2 dan saturasi oksigen penting untuk oksigenasi, tetapi tidak menggantikan tiga komponen utama interpretasi gangguan asam-basa.",
+   "explanation": "**Kenapa benar:** Paru mengatur asam basa dengan menyesuaikan ventilasi untuk membuang atau menahan CO2, komponen asam dari sistem bikarbonat.\n**Opsi lain:** kulit, hati, jantung, dan pankreas tidak mengatur pH darah secara bermakna.",
    "sources": [
     {
      "kind": "pdf",
@@ -32180,7 +32180,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Keseimbangan asam-basa terutama dinilai dari pH, pCO2, dan bikarbonat. Paru mengatur pembuangan karbon dioksida, sedangkan ginjal mengatur ekskresi asam dan pemeliharaan bikarbonat. pO2 dan saturasi oksigen penting untuk oksigenasi, tetapi tidak menggantikan tiga komponen utama interpretasi gangguan asam-basa.",
+   "explanation": "**Kenapa benar:** Keseimbangan asam basa dinilai dari pH, pCO2 (komponen respiratorik), dan HCO3 (komponen metabolik).\n**Opsi lain:** pO2 dan saturasi oksigen menilai oksigenasi, bukan asam basa; TCO2 hanya perkiraan bikarbonat.",
    "sources": [
     {
      "kind": "pdf",
@@ -32226,7 +32226,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Keseimbangan asam-basa terutama dinilai dari pH, pCO2, dan bikarbonat. Paru mengatur pembuangan karbon dioksida, sedangkan ginjal mengatur ekskresi asam dan pemeliharaan bikarbonat. pO2 dan saturasi oksigen penting untuk oksigenasi, tetapi tidak menggantikan tiga komponen utama interpretasi gangguan asam-basa.",
+   "explanation": "**Kenapa benar:** Ginjal mengatur bikarbonat (menyerap kembali dan menghasilkan HCO3 baru) serta mengekskresikan asam (H+ dan amonium), sehingga ginjal mengendalikan komponen metabolik asam basa.\n**Opsi lain:** paru mengatur CO2 (komponen respiratorik); hati, pankreas, tiroid, dan kulit tidak mengatur HCO3 secara bermakna.",
    "sources": [
     {
      "kind": "pdf",
@@ -32268,7 +32268,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "pH, karbon dioksida, dan bikarbonat merupakan komponen utama untuk mengenali serta menggolongkan gangguan asam-basa. Pemeriksaan Analisis Gas Darah (AGD) arteri digunakan untuk mendiagnosis jenis dan derajat kompensasi kelainan asam basa darah.",
+   "explanation": "**Kenapa benar:** Analisis gas darah mengukur pH, pCO2, pO2, dan bikarbonat, sehingga menunjukkan jenis dan derajat gangguan asam basa.\n**Opsi lain:** osmolalitas dan osmolaritas menilai konsentrasi zat terlarut; darah lengkap menghitung sel; urin lengkap menilai ginjal.",
    "sources": [
     {
      "kind": "pdf",
@@ -32310,7 +32310,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Albumin dapat menurun karena kehilangan lewat ginjal atau berkurangnya sintesis hati, sedangkan globulin dapat meningkat pada aktivasi imun kronis. Kedua perubahan dapat menurunkan rasio albumin terhadap globulin. Pernyataan 1, 3, dan 4 sesuai sebagai mekanisme yang mungkin, tetapi kombinasi tersebut tidak tersedia dalam pilihan soal.",
+   "explanation": "**Kenapa benar:** Albumin turun pada sindrom nefrotik (hilang lewat urin), penurunan sintesis di hepatosit, atau kerusakan hati; globulin naik karena stimulasi antigen kronis yang meningkatkan sintesis gamma globulin di sistem retikuloendotelial.\nCatatan: kombinasi yang benar tidak tersedia pada pilihan dan kunci belum ditetapkan.\n**Opsi lain:** peningkatan sintesis albumin di hepatosit tidak menurunkan albumin.",
    "sources": [
     {
      "kind": "pdf",
@@ -32352,7 +32352,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Kristal yang terbentuk pada urin alkalis antara lain amonium biurat (2) dan triple phosphate (4), sedangkan asam urat (1) dan sistin (3) terbentuk pada urin asam.",
+   "explanation": "**Kenapa benar:** Urin basa membentuk kristal fosfat dan biurat: amonium biurat dan triple phosphate. Asam urat dan sistin mengkristal pada urin asam.\n**Opsi lain:** pernyataan pertama dan ketiga salah karena memasukkan kristal urin asam.",
    "sources": [
     {
      "kind": "pdf",
@@ -32394,7 +32394,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Kristal tirosin (bersama leusin dan sistin) merupakan kristal abnormal dalam urin yang muncul akibat kelainan metabolisme asam amino atau gangguan hati berat.",
+   "explanation": "**Kenapa benar:** Kristal tirosin, leusin, dan sistin merupakan kristal abnormal akibat kelainan metabolisme asam amino atau penyakit hati berat.\n**Opsi lain:** triple phosphate, kalsium fosfat, asam urat, dan kalsium oksalat dapat muncul pada urin normal sesuai pH dan makanan.",
    "sources": [
     {
      "kind": "pdf",
@@ -32436,7 +32436,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Urin pertama pagi hari biasanya lebih pekat setelah periode tanpa minum dan berguna untuk pemeriksaan sedimen atau protein tertentu. Sampel tetap harus dikumpulkan bersih dan diperiksa segera. pH alkali bukan keunggulan khas urin pagi; penyimpanan terlalu lama dapat mengubah pH dan merusak unsur sedimen.",
+   "explanation": "**Kenapa benar:** Urin pertama pagi paling pekat sehingga protein, sel, dan silinder lebih mudah terdeteksi, dan unsur sedimen lebih stabil.\n**Opsi lain:** urin sewaktu lebih encer; urin 24 jam untuk kuantifikasi; urin postprandial dan malam tidak memiliki keunggulan khusus.",
    "sources": [
     {
      "kind": "pdf",
@@ -32478,7 +32478,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Urin yang bersifat basa (alkali) menyebabkan lisis cepat unsur organik dalam sedimen (eritrosit, leukosit, dan silinder) sehingga harus diperiksa segera (<2 jam) dari urin segar.",
+   "explanation": "**Kenapa benar:** Urin basa melisiskan eritrosit, leukosit, dan silinder sehingga unsur organik sedimen rusak.\nCatatan: beberapa pilihan lain juga masuk akal (urin pagi, pemeriksaan segera), sehingga soal ini meragukan dan kunci belum ditetapkan.\n**Opsi lain:** urin sebaiknya diperiksa kurang dari 2 jam, bukan 4 jam; sampel beku tidak dapat langsung dipakai karena sel rusak; kecepatan dan lama pemusingan memengaruhi hasil.",
    "sources": [
     {
      "kind": "pdf",
@@ -32524,7 +32524,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Urinalisis menggabungkan pemeriksaan fisik, kimia, dan sedimen; mutu sampel sangat menentukan ketepatan hasilnya. Hasil nitrit negatif pada pasien ISK dapat terjadi bila kuman penyebab bukan bakteri pereduksi nitrat (misalnya Enterococcus atau Staphylococcus saprophyticus) atau urin tertahan <4 jam di kandung kemih.",
+   "explanation": "**Kenapa benar:** Nitrit terbentuk hanya bila bakteri pereduksi nitrat (misalnya E. coli) bekerja, sehingga ISK oleh bakteri non-pereduksi seperti Enterococcus atau Staphylococcus saprophyticus memberi nitrit negatif.\n**Opsi lain:** asupan sayuran adekuat menyediakan nitrat; perubahan pH tidak menghilangkan nitrit; urin yang tertahan lebih dari 4 jam di kandung kemih menaikkan peluang nitrit positif.",
    "sources": [
     {
      "kind": "pdf",
@@ -32566,7 +32566,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Uretra perempuan yang lebih pendek dan kedekatannya dengan daerah perianal meningkatkan kerentanan terhadap infeksi saluran kemih. Hal ini tidak disebabkan oleh ketidakmampuan melakukan kultur anaerob pada sekret vagina. Pernyataan tentang kultur harus dibedakan antara kemungkinan teknis kultur dan kesesuaian spesimen untuk tujuan diagnostik tertentu.",
+   "explanation": "**Kenapa benar:** Pernyataan benar: uretra wanita lebih pendek dan dekat anus sehingga bakteri lebih mudah naik. Alasan benar: sekret vagina kaya flora anaerob sehingga tidak dikultur anaerob. Keduanya tidak saling menjelaskan.\nCatatan: soal meragukan dan kunci belum ditetapkan.\n**Opsi lain:** alasan tidak menjelaskan mengapa ISK lebih sering pada wanita, sehingga tidak ada hubungan sebab-akibat.",
    "sources": [
     {
      "kind": "pdf",
@@ -32608,7 +32608,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Uji Fehling mendeteksi zat pereduksi melalui reduksi ion tembaga setelah pemanasan dalam kondisi basa. Fehling A menyediakan tembaga, sedangkan Fehling B menyediakan lingkungan alkalis dan kompleks pembentuk reagen. Volume tepat pada pilihan sumber berbeda dari beberapa protokol praktikum, sehingga formula harus dicocokkan dengan modul setempat sebelum menetapkan satu kunci.",
+   "explanation": "**Kenapa benar:** Uji Fehling memakai larutan A (tembaga sulfat) dan B (basa dan Rochelle) yang dicampur, lalu urin ditambahkan dan dipanaskan. Gula pereduksi mereduksi Cu2+ menjadi endapan merah bata.\nCatatan: volume yang benar tergantung protokol sumber (soal serupa pada bank lain memakai 1 mL, 1 mL, dan 2 mL urin); cocokkan dengan modul setempat, kunci belum dipastikan.\n**Opsi lain:** perbandingan volume berbeda antar modul praktikum.",
    "sources": [
     {
      "kind": "pdf",
