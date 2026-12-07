@@ -26690,7 +26690,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Subgrup A1 dan A2 berbeda dalam ekspresi antigen A. Sebagian individu A2 dapat membentuk anti-A1 yang bereaksi dengan eritrosit A1 dan menyebabkan diskrepansi atau masalah kompatibilitas tertentu. Pemeriksaan subgrup membantu menjelaskan ketidaksesuaian tersebut; kepentingan klinis antibodinya bergantung sifat dan suhu reaksi.",
+   "explanation": "**Kenapa benar:** Individu A2 dapat memiliki anti-A1 di serum, yang bereaksi dengan eritrosit A1 sehingga terlihat pada reverse grouping atau uji kompatibilitas dengan eritrosit donor A1.\n**Opsi lain:** eritrosit O dan Oh tidak membawa antigen A1; eritrosit A2 tidak membawa A1 sehingga tidak bereaksi; antisera anti-B tidak berkaitan.",
    "sources": [
     {
      "kind": "pdf",
@@ -26732,7 +26732,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Subgrup A1 dan A2 berbeda dalam ekspresi antigen A. Sebagian individu A2 dapat membentuk anti-A1 yang bereaksi dengan eritrosit A1 dan menyebabkan diskrepansi atau masalah kompatibilitas tertentu. Pemeriksaan subgrup membantu menjelaskan ketidaksesuaian tersebut; kepentingan klinis antibodinya bergantung sifat dan suhu reaksi.",
+   "explanation": "**Kenapa benar:** Pemeriksaan subgrup A1 dan A2 mencegah diskrepansi penentuan ABO dan mencegah reaksi transfusi akibat anti-A1 pada resipien A2.\n**Opsi lain:** subgrup tidak berhubungan dengan sensitivitas Rhesus atau deteksi antigen D; sehingga yang benar adalah gabungan tujuan pertama dan ketiga.",
    "sources": [
     {
      "kind": "pdf",
@@ -26774,7 +26774,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Sistem golongan darah berperan penting pada transfusi darah (1), transplantasi organ (2), hemolytic disease of the newborn (3), dan autoimmune hemolytic anemia (4).",
+   "explanation": "**Kenapa benar:** Golongan darah berperan pada transfusi, transplantasi organ (kompatibilitas ABO), penyakit hemolitik janin dan bayi baru lahir, serta anemia hemolitik autoimun.\n**Opsi lain:** setiap pernyataan benar, sehingga memilih sebagian pernyataan saja tidak lengkap.",
    "sources": [
     {
      "kind": "pdf",
@@ -26858,7 +26858,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Anti-A (IgM ABO) memicu reaksi hemolitik intravaskuler akut/segera, sedangkan anti-Jka, anti-D, anti-Fya, dan anti-Kell (IgG) merupakan penyebab klasik reaksi hemolitik lambat (ekstravaskuler).",
+   "explanation": "**Kenapa benar:** Menurut kunci buku, anti-A dipilih sebagai pengecualian. Secara mekanisme, anti-A (IgM ABO) justru menimbulkan reaksi hemolitik segera lewat aktivasi komplemen, sedangkan anti-D, anti-Fya, anti-Jka, dan anti-Kell (IgG) lazimnya menimbulkan reaksi lambat ekstravaskuler.\n**Opsi lain:** keempat antibodi IgG itu yang secara teori bukan penyebab reaksi segera.\nCatatan: kunci belum ditetapkan dan tampak terbalik terhadap kata KECUALI; konfirmasikan dengan sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -26900,7 +26900,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Pemeriksaan pratransfusi bertujuan mencocokkan darah donor dan penerima serta mengurangi risiko reaksi imun atau penularan infeksi. Anti-A (IgM ABO) menyebabkan reaksi transfusi hemolitik intravaskuler akut/segera, sedangkan Anti-D, Anti-Fya, Anti-Jka, dan Anti-Kell (IgG) umumnya memicu reaksi hemolitik lambat (ekstravaskuler).",
+   "explanation": "**Kenapa benar:** Menurut kunci buku, anti-A dipilih sebagai pengecualian. Secara mekanisme, anti-A (IgM ABO) justru menimbulkan reaksi hemolitik segera lewat aktivasi komplemen, sedangkan anti-D, anti-Fya, anti-Jka, dan anti-Kell (IgG) lazimnya menimbulkan reaksi lambat ekstravaskuler.\n**Opsi lain:** keempat antibodi IgG itu yang secara teori bukan penyebab reaksi segera.\nCatatan: kunci belum ditetapkan dan tampak terbalik terhadap kata KECUALI; konfirmasikan dengan sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -26984,7 +26984,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "TRALI merupakan cedera paru akut terkait transfusi yang dapat melibatkan antibodi terhadap antigen leukosit dan aktivasi neutrofil. Ini termasuk komplikasi akut, berbeda dari penumpukan besi atau reaksi hemolitik lambat. Pembedaan juga perlu dilakukan dari TACO yang berkaitan dengan kelebihan volume sirkulasi.",
+   "explanation": "**Kenapa benar:** TRALI adalah reaksi imunologis akut: antibodi anti-HLA atau anti-neutrofil donor mengaktifkan neutrofil di paru dalam beberapa jam setelah transfusi.\n**Opsi lain:** hemosiderosis adalah kelebihan besi (lambat, non-imun); purpura pascatransfusi dan reaksi hemolitik lambat terjadi beberapa hari kemudian; TA-GVHD terjadi beberapa hari hingga minggu.",
    "sources": [
     {
      "kind": "pdf",
@@ -27026,7 +27026,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pada sebagian penerima dengan defisiensi IgA dan antibodi anti-IgA, pajanan plasma donor dapat menimbulkan reaksi anafilaksis. Ini berbeda dari reaksi demam nonhemolitik, hemolisis ABO, atau kelebihan cairan. Hubungan IgA bukan berarti semua anafilaksis transfusi disebabkan oleh mekanisme yang sama.",
+   "explanation": "**Kenapa benar:** Pasien defisiensi IgA yang membentuk anti-IgA akan bereaksi dengan IgA dalam plasma donor, sehingga timbul anafilaksis berat.\n**Opsi lain:** TACO akibat kelebihan volume; TRALI akibat anti-HLA atau anti-neutrofil; alergi (urtikaria) akibat protein plasma; febris akibat sitokin atau anti-HLA.",
    "sources": [
     {
      "kind": "pdf",
@@ -27068,7 +27068,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Leukoreduksi menurunkan jumlah leukosit dalam komponen darah dan dapat mengurangi beberapa komplikasi, misalnya reaksi demam nonhemolitik dan alloimunisasi HLA. Namun leukoreduksi tidak menggantikan iradiasi untuk pencegahan TA-GVHD, tidak mencegah semua TRALI, dan tidak mengatasi inkompatibilitas eritrosit; beberapa opsi pengecualian karenanya sama-sama mungkin.",
+   "explanation": "**Kenapa benar:** Leukoreduksi menurunkan risiko demam (FNHTR), transmisi virus intraleukosit seperti CMV, dan alloimunisasi HLA.\nCatatan: leukoreduksi tidak mencegah TA-GVHD (perlu iradiasi) dan tidak mencegah hemolisis akibat inkompatibilitas eritrosit, sehingga dua pilihan sama-sama pengecualian; kunci belum ditetapkan.\n**Opsi lain:** TRALI sebagian dapat dikurangi tetapi tidak sepenuhnya.",
    "sources": [
     {
      "kind": "pdf",
@@ -27110,7 +27110,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Evaluasi reaksi transfusi hemolitik menilai kerusakan eritrosit dan kemungkinan penyebab imun, misalnya DAT, pemeriksaan antibodi, hemoglobin, haptoglobin, serta fungsi ginjal. Pemeriksaan feritin serial lebih relevan untuk akumulasi besi pada transfusi berulang. Skrining antibodi menggunakan serum atau plasma pasien dan sel reagen dengan antigen yang diketahui.",
+   "explanation": "**Kenapa benar:** Setelah dicurigai reaksi hemolitik, dikerjakan DAT, skrining antibodi, haptoglobin, dan fungsi ginjal (BUN dan kreatinin) untuk menilai hemolisis dan kerusakan ginjal. Feritin serial menilai kelebihan besi pada transfusi berulang.\n**Opsi lain:** skrining antibodi, DAT, haptoglobin, dan BUN serta kreatinin adalah pemeriksaan standar pascareaksi hemolitik.",
    "sources": [
     {
      "kind": "pdf",
@@ -27152,7 +27152,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Paparan antigen leukosit donor dapat membentuk alloantibodi terhadap HLA. Pada transfusi trombosit, antibodi tersebut dapat mempercepat pembersihan trombosit donor sehingga kenaikan jumlah trombosit tidak memadai, disebut refrakter trombosit. Penyebab nonimun seperti demam, sepsis, dan konsumsi juga perlu dibedakan.",
+   "explanation": "**Kenapa benar:** Antibodi anti-HLA resipien mempercepat pembersihan trombosit donor yang membawa HLA kelas I, sehingga kenaikan trombosit setelah transfusi tidak memadai (platelet refractoriness).\n**Opsi lain:** alergi dan anafilaksis berkaitan dengan protein plasma atau IgA; penularan penyakit berkaitan dengan agen infeksi; hemolisis berkaitan dengan antigen eritrosit.",
    "sources": [
     {
      "kind": "pdf",
@@ -27194,7 +27194,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Crossmatch mayor mereaksikan plasma penerima dengan eritrosit donor untuk mendeteksi antibodi yang dapat merusak sel donor. Serum golongan A mengandung anti-B dan serum golongan B mengandung anti-A, sehingga keduanya dapat bereaksi dengan eritrosit yang tidak sesuai. Bila dua kombinasi tersebut sama-sama dicantumkan, jawabannya tidak tunggal.",
+   "explanation": "**Kenapa benar:** Uji silang positif terjadi bila serum resipien mengandung antibodi terhadap antigen eritrosit donor, misalnya serum golongan A (anti-B) dengan eritrosit B, atau serum B (anti-A) dengan eritrosit A.\nCatatan: dua pilihan sama-sama menimbulkan reaksi, dan kunci belum ditetapkan.\n**Opsi lain:** serum A dengan eritrosit A dan serum B dengan eritrosit B tidak berreaksi; serum dengan serum bukan uji silang.",
    "sources": [
     {
      "kind": "pdf",
@@ -27236,7 +27236,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Hemolisis imun pascatransfusi diawali pengikatan antibodi pada antigen eritrosit donor. Pada inkompatibilitas ABO, aktivasi komplemen dapat menyebabkan hemolisis intravaskular; pada reaksi lain, pembersihan ekstravaskular lebih menonjol. Opsi “antibodi” dan “komplemen” menggambarkan tahap berbeda, sehingga pertanyaan tanpa rincian mekanisme dapat ambigu.",
+   "explanation": "**Kenapa benar:** Antibodi mengikat antigen eritrosit dan mengaktifkan komplemen, sehingga eritrosit lisis di dalam pembuluh darah atau difagositosis; keduanya berurutan.\nCatatan: antibodi dan komplemen sama-sama berperan, sehingga kunci belum ditetapkan.\n**Opsi lain:** sel NK, sel mast, dan sel T bukan efektor utama hemolisis akibat transfusi.",
    "sources": [
     {
      "kind": "pdf",
@@ -27278,7 +27278,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Skrining antibodi eritrosit dilakukan dengan mereaksikan serum atau plasma penerima terhadap sel skrining reagen yang memiliki profil antigen tertentu. Tujuannya mendeteksi antibodi non-ABO yang bermakna untuk pemilihan darah donor. Ini berbeda dari reverse grouping yang memakai sel A dan B untuk pemeriksaan sistem ABO.",
+   "explanation": "**Kenapa benar:** Skrining antibodi mereaksikan serum atau plasma pasien dengan sel skrining (screen cells) yang antigennya diketahui, untuk mendeteksi antibodi non-ABO yang bermakna.\n**Opsi lain:** sel A dan B untuk reverse grouping; serum donor dengan sel pasien atau darah donor bukan skrining antibodi resipien.",
    "sources": [
     {
      "kind": "pdf",
@@ -27320,7 +27320,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Alloantibodi penerima dapat terbentuk setelah transfusi atau kehamilan dan bereaksi dengan antigen eritrosit donor. Antibodi ini dapat membuat skrining antibodi dan crossmatch positif. Hasil tersebut perlu diikuti identifikasi antibodi dan pemilihan unit yang kompatibel; positif saja tidak membuktikan satu jenis antibodi tertentu.",
+   "explanation": "**Kenapa benar:** Uji silang tidak cocok disertai skrining antibodi positif menunjukkan resipien memiliki alloantibodi (misalnya karena transfusi atau kehamilan) yang bereaksi dengan antigen eritrosit donor.\n**Opsi lain:** autoantibodi donor tidak relevan; kesalahan teknis, EDTA berlebih, atau spesimen lisis tidak menjelaskan skrining positif yang konsisten.",
    "sources": [
     {
      "kind": "pdf",
@@ -27362,7 +27362,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Skrining infeksi pada donor bertujuan mengurangi penularan melalui transfusi, termasuk hepatitis B, hepatitis C, HIV, dan sifilis sesuai ketentuan setempat. IgM anti-HAV bukan bagian rutin panel inti yang dimaksud soal. Pada penerima, pemeriksaan utama pratransfusi berfokus pada ABO, Rh, skrining antibodi, dan kompatibilitas.",
+   "explanation": "**Kenapa benar:** Donor diskrining penyakit menular lewat transfusi: HBsAg, anti-HIV, anti-HCV, dan sifilis (VDRL atau TPHA). IgM anti-HAV tidak termasuk panel rutin.\n**Opsi lain:** HBsAg, anti-HIV, anti-HCV, dan VDRL atau TPHA adalah uji saring wajib pada donor.",
    "sources": [
     {
      "kind": "pdf",
@@ -27404,7 +27404,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Skrining infeksi pada donor bertujuan mengurangi penularan melalui transfusi, termasuk hepatitis B, hepatitis C, HIV, dan sifilis sesuai ketentuan setempat. IgM anti-HAV bukan bagian rutin panel inti yang dimaksud soal. Pada penerima, pemeriksaan utama pratransfusi berfokus pada ABO, Rh, skrining antibodi, dan kompatibilitas.",
+   "explanation": "**Kenapa benar:** Pada resipien, uji pratransfusi meliputi ABO forward dan reverse, Rhesus, skrining antibodi, dan uji silang. Pemeriksaan HIV dilakukan pada donor untuk mencegah penularan, bukan pada resipien sebagai syarat transfusi.\n**Opsi lain:** skrining antibodi, Rhesus, forward, dan reverse adalah uji pratransfusi pada resipien.",
    "sources": [
     {
      "kind": "pdf",
@@ -27446,7 +27446,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Skrining antibodi eritrosit dilakukan dengan mereaksikan serum atau plasma penerima terhadap sel skrining reagen yang memiliki profil antigen tertentu. Tujuannya mendeteksi antibodi non-ABO yang bermakna untuk pemilihan darah donor. Ini berbeda dari reverse grouping yang memakai sel A dan B untuk pemeriksaan sistem ABO.",
+   "explanation": "**Kenapa benar:** Skrining antibodi memakai serum atau plasma resipien dan sel skrining yang antigennya diketahui, untuk mendeteksi antibodi non-ABO.\n**Opsi lain:** sel A dan B dipakai untuk reverse grouping ABO; serum donor atau sel donor bukan bahan skrining resipien.",
    "sources": [
     {
      "kind": "pdf",
@@ -27488,7 +27488,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Alloantibodi penerima dapat terbentuk setelah transfusi atau kehamilan dan bereaksi dengan antigen eritrosit donor. Antibodi ini dapat membuat skrining antibodi dan crossmatch positif. Hasil tersebut perlu diikuti identifikasi antibodi dan pemilihan unit yang kompatibel; positif saja tidak membuktikan satu jenis antibodi tertentu.",
+   "explanation": "**Kenapa benar:** Skrining antibodi positif dan uji silang tidak cocok menunjukkan resipien memiliki alloantibodi (karena transfusi sebelumnya) terhadap antigen eritrosit donor.\n**Opsi lain:** autoantibodi bereaksi dengan sel sendiri; antibodi donor tidak relevan karena plasma donor sedikit; kesalahan ABO tidak menjelaskan skrining positif.",
    "sources": [
     {
      "kind": "pdf",
@@ -27530,7 +27530,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Skrining infeksi pada donor bertujuan mengurangi penularan melalui transfusi, termasuk hepatitis B, hepatitis C, HIV, dan sifilis sesuai ketentuan setempat. IgM anti-HAV bukan bagian rutin panel inti yang dimaksud soal. Pada penerima, pemeriksaan utama pratransfusi berfokus pada ABO, Rh, skrining antibodi, dan kompatibilitas.",
+   "explanation": "**Kenapa benar:** Donor diskrining penyakit menular lewat transfusi: HBsAg, anti-HIV, anti-HCV, dan sifilis (VDRL atau TPHA). IgM anti-HAV tidak termasuk panel rutin.\n**Opsi lain:** HBsAg, anti-HIV, anti-HCV, dan VDRL atau TPHA adalah uji saring wajib pada donor.",
    "sources": [
     {
      "kind": "pdf",
@@ -27572,7 +27572,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "HIV-RNA atau viral load dipakai untuk menilai jumlah virus dan memantau respons pengobatan. Pemeriksaan DNA virus dapat membantu diagnosis virologis bayi karena antibodi ibu mengganggu interpretasi serologi. Kedua kegunaan ini benar, tetapi merupakan dua tujuan pemeriksaan yang berbeda dan tidak mempunyai hubungan sebab-akibat langsung.",
+   "explanation": "**Kenapa benar:** Pernyataan benar: HIV-RNA (viral load) memantau pasien yang menjalani terapi. Alasan benar: HIV-DNA PCR mendiagnosis bayi mulai usia 6 minggu. Keduanya benar tetapi mengandung dua tujuan berbeda.\n**Opsi lain:** alasan tidak menjelaskan pernyataan, sehingga tidak ada hubungan sebab-akibat.",
    "sources": [
     {
      "kind": "pdf",
@@ -27614,7 +27614,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Dalam kerangka strategi serologi III yang digunakan dalam materi ini, diagnosis HIV dewasa memerlukan tiga pemeriksaan serial yang memenuhi kriteria algoritme. Setelah satu hasil reaktif masih diperlukan dua tahap berikutnya. Hasil skrining tunggal tidak langsung dianggap diagnosis; usia, kemungkinan infeksi dini, dan algoritme yang berlaku tetap perlu diperhatikan.",
+   "explanation": "**Kenapa benar:** Algoritme diagnosis HIV memakai 3 tes serial; setelah tes pertama reaktif, dilakukan dua tes lanjutan dengan metode atau reagen berbeda.\n**Opsi lain:** satu tes tidak cukup untuk diagnosis; tiga atau lebih lanjutan melebihi kebutuhan algoritme.",
    "sources": [
     {
      "kind": "pdf",
@@ -27656,7 +27656,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pemeriksaan HIV dibedakan menurut sasaran deteksi, yaitu antibodi, antigen virus, atau materi genetik, dengan masa deteksi yang berbeda. Diagnosis rutin infeksi HIV pada anak usia >18 bulan dan orang dewasa ditegakkan menggunakan pemeriksaan serologi antibodi anti-HIV (strategi serial 3 tes).",
+   "explanation": "**Kenapa benar:** Secara baku, diagnosis HIV pada anak di atas 18 bulan dan dewasa memakai serologi antibodi anti-HIV (strategi 3 tes serial), karena antibodi ibu sudah hilang.\nCatatan: kunci pada soal menyebut PCR-HIV, yang tidak sesuai dengan strategi baku; periksa kembali sumber soal.\n**Opsi lain:** CD4 menilai status imun; PCR-DNA dan PCR-RNA dipakai pada bayi; western blot bukan pemeriksaan rutin.",
    "sources": [
     {
      "kind": "pdf",
@@ -27698,7 +27698,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Antibodi HIV dari ibu dapat melewati plasenta dan bertahan pada bayi, sehingga serologi saja tidak cukup untuk diagnosis dini. Pemeriksaan virologis digunakan sesuai algoritme. Bila pertanyaan secara khusus menyebut provirus yang terintegrasi dalam DNA sel, DNA-PCR merupakan metode yang paling sesuai di antara opsi yang tersedia.",
+   "explanation": "**Kenapa benar:** DNA-PCR HIV mendeteksi provirus yang terintegrasi dalam sel dan tidak terpengaruh antibodi ibu, sehingga dipakai pada bayi di bawah 18 bulan.\n**Opsi lain:** serologi dan IgA terpengaruh antibodi ibu; antigen p140 adalah penanda uji antibodi; PCR-RNA mendeteksi virus bebas (viral load).",
    "sources": [
     {
      "kind": "pdf",
@@ -27740,7 +27740,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Periode eclipse adalah fase sangat dini setelah infeksi HIV saat infeksi belum terdeteksi oleh pemeriksaan yang tersedia. RNA virus umumnya dapat mulai terdeteksi sekitar hari kesepuluh, tetapi waktunya bervariasi. Angka ini berbeda dari window period tes antibodi, yang biasanya lebih panjang dan bergantung jenis tes.",
+   "explanation": "**Kenapa benar:** Periode eklips adalah masa dari infeksi hingga RNA virus terdeteksi, sekitar 10 hari.\n**Opsi lain:** angka 14, 21, 28, dan 35 hari mendekati masa jendela antigen atau antibodi, bukan masa eklips.",
    "sources": [
     {
      "kind": "pdf",
@@ -27782,7 +27782,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dalam kerangka strategi serologi III yang digunakan dalam materi ini, diagnosis HIV dewasa memerlukan tiga pemeriksaan serial yang memenuhi kriteria algoritme. Setelah satu hasil reaktif masih diperlukan dua tahap berikutnya. Hasil skrining tunggal tidak langsung dianggap diagnosis; usia, kemungkinan infeksi dini, dan algoritme yang berlaku tetap perlu diperhatikan.",
+   "explanation": "**Kenapa benar:** Di Indonesia, diagnosis HIV pada dewasa memakai strategi III: tiga tes serial dengan reagen berbeda, sehingga kepastian diagnosis tinggi.\n**Opsi lain:** strategi I dengan satu tes atau dua tes tidak cukup spesifik; tes paralel bukan bagian algoritme.",
    "sources": [
     {
      "kind": "pdf",
@@ -27824,7 +27824,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Tes imunokromatografi merupakan pemeriksaan cepat yang dapat mendeteksi antibodi atau antigen tertentu dengan alat sederhana. Pada HIV, hasilnya digunakan sebagai bagian algoritme diagnostik yang sesuai, bukan berdiri sendiri. PCR mendeteksi materi genetik, sedangkan ELISA dan chemiluminescence umumnya menggunakan platform laboratorium yang berbeda.",
+   "explanation": "**Kenapa benar:** Imunokromatografi (rapid test) cepat, mudah, tanpa alat canggih, sehingga cocok untuk pemeriksaan anti-HIV di lapangan.\n**Opsi lain:** PCR mendeteksi asam nukleat dan memerlukan alat; ELISA, ECLIA, dan chemiluminescence memerlukan instrumen dan waktu lebih lama.",
    "sources": [
     {
      "kind": "pdf",
@@ -27866,7 +27866,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Tes serologi dapat bereaksi silang dengan antibodi lain, misalnya pada kondisi autoimun atau keganasan, sehingga hasil reaktif belum tentu merupakan infeksi HIV. Sebaliknya, masa jendela atau gangguan pembentukan antibodi lebih berkaitan dengan hasil negatif palsu. Itulah sebabnya hasil skrining ditindaklanjuti dengan algoritme konfirmasi.",
+   "explanation": "**Kenapa benar:** Penyakit autoimun dan keganasan dapat menghasilkan antibodi yang bereaksi silang dengan antigen reagen sehingga positif palsu.\n**Opsi lain:** disfungsi sel B, gangguan produksi antibodi, masa jendela, dan HIV stadium akhir menurunkan antibodi sehingga negatif palsu.",
    "sources": [
     {
      "kind": "pdf",
@@ -27908,7 +27908,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dalam kerangka strategi serologi III yang digunakan dalam materi ini, diagnosis HIV dewasa memerlukan tiga pemeriksaan serial yang memenuhi kriteria algoritme. Setelah satu hasil reaktif masih diperlukan dua tahap berikutnya. Hasil skrining tunggal tidak langsung dianggap diagnosis; usia, kemungkinan infeksi dini, dan algoritme yang berlaku tetap perlu diperhatikan.",
+   "explanation": "**Kenapa benar:** Strategi III memakai 3 tes serial dengan metode atau reagen berbeda sebelum diagnosis HIV ditegakkan.\n**Opsi lain:** satu atau dua tes tidak cukup memastikan diagnosis; empat atau lima tes melebihi algoritme.",
    "sources": [
     {
      "kind": "pdf",
@@ -27950,7 +27950,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Tes serologi dapat bereaksi silang dengan antibodi lain, misalnya pada kondisi autoimun atau keganasan, sehingga hasil reaktif belum tentu merupakan infeksi HIV. Sebaliknya, masa jendela atau gangguan pembentukan antibodi lebih berkaitan dengan hasil negatif palsu. Itulah sebabnya hasil skrining ditindaklanjuti dengan algoritme konfirmasi.",
+   "explanation": "**Kenapa benar:** Penyakit autoimun dan keganasan dapat menghasilkan antibodi yang bereaksi silang dengan antigen reagen sehingga positif palsu.\n**Opsi lain:** disfungsi sel B, gangguan produksi antibodi, masa jendela, dan HIV stadium lanjut menurunkan antibodi sehingga negatif palsu.",
    "sources": [
     {
      "kind": "pdf",
@@ -27992,7 +27992,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "HBsAg menunjukkan infeksi hepatitis B yang sedang berlangsung, IgM anti-HBc mendukung infeksi akut, dan HBV-DNA menilai keberadaan atau replikasi virus. Anti-HBs tanpa anti-HBc paling sesuai dengan imunitas pascavaksinasi. Masing-masing penanda menjawab pertanyaan berbeda, sehingga tidak semuanya sendirian dapat membuktikan infeksi aktif.",
+   "explanation": "**Kenapa benar:** Anti-HBs tunggal dengan HBsAg, HBeAg, dan anti-HBc semua negatif menunjukkan kekebalan tanpa infeksi alami, yaitu hasil vaksinasi (vaksin hanya mengandung HBsAg).\n**Opsi lain:** penyembuhan infeksi alami meninggalkan anti-HBc positif; kronik aktif memiliki HBsAg positif; window period memiliki IgM anti-HBc positif; pascaterapi antivirus tidak menghasilkan pola ini.",
    "sources": [
     {
      "kind": "pdf",
@@ -28034,7 +28034,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Hepatitis B kronik dengan replikasi aktif ditandai oleh HBsAg (+) >6 bulan (1), anti-HBc total/IgG (+) (2), dan HBeAg (+) (3), sedangkan anti-HBs masih negatif.",
+   "explanation": "**Kenapa benar:** Hepatitis B kronik aktif ditandai HBsAg positif lebih dari 6 bulan, anti-HBc positif, dan HBeAg positif sebagai tanda replikasi.\n**Opsi lain:** anti-HBs biasanya negatif pada kronik aktif karena virus mempertahankan HBsAg, sehingga pernyataan keempat salah.",
    "sources": [
     {
      "kind": "pdf",
@@ -28076,7 +28076,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Hepatitis C menular secara parenteral dan berisiko tinggi menjadi kronik, sedangkan Hepatitis A dan E menular fekal-oral dan umumnya sembuh sempurna tanpa menjadi kronik.",
+   "explanation": "**Kenapa benar:** Hepatitis C ditularkan lewat darah dan sebagian besar menjadi kronik, sehingga menjadi pernyataan paling jelas benar.\nCatatan: hepatitis D juga ditularkan parenteral dan dapat menjadi kronik, jadi pilihan lain turut benar; kunci belum ditetapkan.\n**Opsi lain:** hepatitis A dan E menular fekal-oral dan umumnya sembuh sempurna; hepatitis B tidak ditularkan fekal-oral.",
    "sources": [
     {
      "kind": "pdf",
@@ -28118,7 +28118,7 @@
     }
    ],
    "answer": null,
-   "explanation": "HBsAg menunjukkan infeksi hepatitis B yang sedang berlangsung, IgM anti-HBc mendukung infeksi akut, dan HBV-DNA menilai keberadaan atau replikasi virus. Anti-HBs tanpa anti-HBc paling sesuai dengan imunitas pascavaksinasi. Masing-masing penanda menjawab pertanyaan berbeda, sehingga tidak semuanya sendirian dapat membuktikan infeksi aktif.",
+   "explanation": "**Kenapa benar:** Hepatitis B didiagnosis dengan HBsAg, anti-HBc (IgM atau total), HBeAg, dan HBV-DNA, karena masing-masing menandai infeksi atau replikasi virus.\nCatatan: soal tidak menyebut parameter yang bukan penanda diagnosis (anti-HBs menandai kekebalan), dan kunci belum ditetapkan.\n**Opsi lain:** setiap parameter yang disebut dipakai untuk diagnosis hepatitis B.",
    "sources": [
     {
      "kind": "pdf",
@@ -28160,7 +28160,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Virus hepatitis D merupakan virus RNA defektif yang bergantung pada HBsAg untuk membentuk selubung virus. Infeksi dapat terjadi bersama HBV sebagai koinfeksi atau menumpang pada infeksi HBV yang sudah ada sebagai superinfeksi. Penyakitnya dapat berat, sehingga anggapan bahwa HDV selalu sangat ringan tidak sesuai.",
+   "explanation": "**Kenapa benar:** HDV adalah virus RNA defektif (satelit) yang memerlukan selubung HBsAg dari HBV; superinfeksi atau koinfeksi justru memperberat penyakit, sehingga tidak ringan.\n**Opsi lain:** koinfeksi atau superinfeksi dengan HBV, ketergantungan pada HBsAg, sifat RNA defektif, dan sifat satelit mirip viroid adalah pernyataan benar.",
    "sources": [
     {
      "kind": "pdf",
@@ -28202,7 +28202,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "HBsAg menunjukkan infeksi hepatitis B yang sedang berlangsung, IgM anti-HBc mendukung infeksi akut, dan HBV-DNA menilai keberadaan atau replikasi virus. Anti-HBs tanpa anti-HBc paling sesuai dengan imunitas pascavaksinasi. Masing-masing penanda menjawab pertanyaan berbeda, sehingga tidak semuanya sendirian dapat membuktikan infeksi aktif.",
+   "explanation": "**Kenapa benar:** Hepatitis B akut ditandai HBsAg positif dan IgM anti-HBc positif, yang menunjukkan infeksi baru.\n**Opsi lain:** anti-HBs menandai kekebalan atau pemulihan; IgG anti-HBc menandai paparan lampau; anti-HBe menandai fase penurunan replikasi; AFP adalah penanda kanker hati.",
    "sources": [
     {
      "kind": "pdf",
@@ -28244,7 +28244,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Penanda hepatitis membantu membedakan infeksi aktif, fase penyakit, serta imunitas setelah infeksi atau vaksinasi. Hepatitis C menular secara parenteral dan berisiko tinggi menjadi kronik, sedangkan Hepatitis A dan E menular fekal-oral dan umumnya sembuh sempurna tanpa menjadi kronik.",
+   "explanation": "**Kenapa benar:** Hepatitis C ditularkan lewat darah dan sebagian besar menjadi kronik, sehingga menjadi pernyataan paling jelas benar.\nCatatan: hepatitis D juga ditularkan parenteral dan dapat menjadi kronik, jadi pilihan lain turut benar; kunci belum ditetapkan.\n**Opsi lain:** hepatitis A dan E menular fekal-oral dan umumnya sembuh sempurna; hepatitis B tidak ditularkan fekal-oral.",
    "sources": [
     {
      "kind": "pdf",
@@ -28286,7 +28286,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "HBsAg menunjukkan infeksi hepatitis B yang sedang berlangsung, IgM anti-HBc mendukung infeksi akut, dan HBV-DNA menilai keberadaan atau replikasi virus. Anti-HBs tanpa anti-HBc paling sesuai dengan imunitas pascavaksinasi. Masing-masing penanda menjawab pertanyaan berbeda, sehingga tidak semuanya sendirian dapat membuktikan infeksi aktif.",
+   "explanation": "**Kenapa benar:** HBsAg, HBeAg, HBV-DNA, dan anti-HBs semuanya dipakai pada pemeriksaan hepatitis B: infeksi, replikasi, beban virus, dan kekebalan.\n**Opsi lain:** setiap parameter hanya sebagian gambaran, sehingga yang mencakup semuanya lebih tepat.",
    "sources": [
     {
      "kind": "pdf",
@@ -28328,7 +28328,7 @@
     }
    ],
    "answer": null,
-   "explanation": "HBsAg menunjukkan infeksi hepatitis B yang sedang berlangsung, IgM anti-HBc mendukung infeksi akut, dan HBV-DNA menilai keberadaan atau replikasi virus. Anti-HBs tanpa anti-HBc paling sesuai dengan imunitas pascavaksinasi. Masing-masing penanda menjawab pertanyaan berbeda, sehingga tidak semuanya sendirian dapat membuktikan infeksi aktif.",
+   "explanation": "**Kenapa benar:** Hepatitis B didiagnosis dengan HBsAg, anti-HBc (IgM atau total), HBeAg, dan HBV-DNA, karena masing-masing menandai infeksi atau replikasi virus.\nCatatan: soal tidak menyebut parameter yang bukan penanda diagnosis (anti-HBs menandai kekebalan), dan kunci belum ditetapkan.\n**Opsi lain:** setiap parameter yang disebut dipakai untuk diagnosis hepatitis B.",
    "sources": [
     {
      "kind": "pdf",
@@ -28370,7 +28370,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Bilirubin terkonjugasi (direk) bersifat larut air dan meningkat pada kolestasis, sindrom Rotor, dan sindrom Dubin-Johnson, sedangkan anemia hemolitik dan Crigler-Najjar meningkatkan bilirubin indirek.",
+   "explanation": "**Kenapa benar:** Bilirubin terkonjugasi larut air sehingga naik bila ekskresinya terganggu: kolestasis, sindrom Rotor, dan Dubin-Johnson.\n**Opsi lain:** Crigler-Najjar, hemolisis, dan ikterus bayi menaikkan bilirubin tidak terkonjugasi; pernyataan tidak larut air dan tidak disekresi ginjal merupakan sifat bilirubin indirek.",
    "sources": [
     {
      "kind": "pdf",
@@ -28412,7 +28412,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Sindroma Crigler-Najjar (4) dan Sindroma Gilbert (1) menyebabkan peningkatan bilirubin unconjugated (indirek), sedangkan sindroma Rotor (2) dan Dubin-Johnson (3) meningkatkan bilirubin conjugated.",
+   "explanation": "**Kenapa benar:** Gilbert dan Crigler-Najjar adalah kelainan kongenital konjugasi yang menaikkan bilirubin tidak terkonjugasi; Rotor dan Dubin-Johnson menaikkan bilirubin terkonjugasi.\nCatatan: kombinasi yang benar (1 dan 4) tidak tersedia dan kunci belum ditetapkan.\n**Opsi lain:** Rotor dan Dubin-Johnson adalah gangguan ekskresi bilirubin terkonjugasi.",
    "sources": [
     {
      "kind": "pdf",
@@ -28454,7 +28454,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Kern ikterus timbul akibat kadar bilirubin indirek tinggi pada neonatus yang menembus sawar darah otak, merusak ganglia basalis, dan menimbulkan kejang hingga kerusakan otak permanen (A, B, C benar).",
+   "explanation": "**Kenapa benar:** Kern ikterus terjadi saat bilirubin tidak terkonjugasi yang lipofilik menembus sawar darah otak neonatus, mengendap di ganglia basalis, dan menimbulkan kejang sampai kerusakan permanen.\nCatatan: ambang kadar bergantung usia dan berat lahir, dan kunci belum ditetapkan.\n**Opsi lain:** menyatakan semua salah menyalahi patofisiologi.",
    "sources": [
     {
      "kind": "pdf",
@@ -28496,7 +28496,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Ikterus pada bayi cukup bulan sehat yang mendapat ASI cukup dan masih menetap pada hari ke-10 mengarah pada breast milk jaundice (berbeda dari breastfeeding jaundice yang akibat kurangnya asupan ASI).",
+   "explanation": "**Kenapa benar:** Bayi cukup bulan yang minum ASI cukup, tampak kuning sejak hari ke-2, dan masih kuning pada hari ke-10 menunjukkan breast milk jaundice: komponen ASI menghambat konjugasi bilirubin.\n**Opsi lain:** breastfeeding jaundice terjadi pada minggu pertama karena asupan kurang; Gilbert dan Dubin-Johnson jarang tampak sebagai ikterus neonatus persisten; kolestasis menaikkan bilirubin direk.",
    "sources": [
     {
      "kind": "pdf",
@@ -28538,7 +28538,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kolestasis adalah gangguan pembentukan atau aliran empedu yang dapat meningkatkan bilirubin terkonjugasi, ALP, dan GGT. Bilirubin terkonjugasi larut air sehingga dapat membuat urin gelap. Pola laboratorium membantu mengarahkan mekanisme ikterus, tetapi penyebab sumbatan atau penyakit hepatobilier tetap perlu ditentukan dengan penilaian klinis dan pencitraan.",
+   "explanation": "**Kenapa benar:** Urin teh karena bilirubin terkonjugasi larut air masuk urin. Bilirubin direk dominan, kolesterol naik, dan enzim kolestasis menonjol: ikterus obstruktif.\n**Opsi lain:** hemolisis menaikkan bilirubin indirek tanpa bilirubinuria; Gilbert dan Crigler-Najjar menaikkan indirek; hepatitis akut tanpa kolestasis tidak menaikkan kolesterol dan enzim kolestasis.",
    "sources": [
     {
      "kind": "pdf",
@@ -28580,7 +28580,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Albumin rendah dan globulin meningkat dapat mencerminkan gangguan fungsi sintesis pada penyakit hati kronis, termasuk sirosis. AST lebih tinggi dari ALT dan hiperbilirubinemia dapat menyertai, tetapi tidak spesifik untuk keganasan. Pilihan yang menambahkan malignansi tidak dapat dipastikan hanya dari pola laboratorium dan keluhan yang diberikan.",
+   "explanation": "**Kenapa benar:** Keluhan kronis 3 bulan, AST lebih tinggi daripada ALT, bilirubin direk dominan, serta albumin turun dengan globulin naik menunjukkan penyakit hati kronis seperti sirosis.\nCatatan: pola laboratorium ini tidak spesifik untuk malignansi dan kunci belum ditetapkan.\n**Opsi lain:** hepatitis akut tidak berlangsung 3 bulan; pankreatitis, batu ginjal, dan Gilbert tidak menyebabkan pola ini.",
    "sources": [
     {
      "kind": "pdf",
@@ -28622,7 +28622,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penilaian hati perlu membedakan cedera hepatosit, gangguan aliran empedu, dan penurunan fungsi sintesis. Nyeri perut kanan atas dengan Murphy's sign positif, ikterus dominan bilirubin terkonjugasi (8/10 mg/dL), dan lonjakan ALP jauh melampaui transaminase khas untuk ikterus obstruktif akibat kolelitiasis.",
+   "explanation": "**Kenapa benar:** Nyeri perut kanan atas dengan Murphy positif, ikterus dengan bilirubin direk dominan, dan ALP sangat meningkat dengan transaminase meningkat ringan menunjukkan sumbatan saluran empedu oleh batu.\n**Opsi lain:** hepatitis akut menaikkan transaminase sangat tinggi; hepatitis kronis dan sirosis disertai albumin turun dan gejala kronis; hepatoma tidak khas dengan Murphy positif dan nyeri akut.",
    "sources": [
     {
      "kind": "pdf",
