@@ -22302,7 +22302,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Sel leukemia tidak menghasilkan eritropoietin abnormal; sifat khasnya adalah infiltrasi ekstramedular, resirkulasi, mobilitas menurun, dan supresi sel punca normal.",
+   "explanation": "**Kenapa benar:** Sel leukemia menekan hematopoiesis normal dan menginfiltrasi organ di luar sumsum, tetapi tidak menghasilkan eritropoietin abnormal.\n**Opsi lain:** infiltrasi ekstramedular, mobilitas menurun, resirkulasi, dan penekanan sel punca normal adalah sifat sel leukemia.",
    "sources": [
     {
      "kind": "pdf",
@@ -22344,7 +22344,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Polisitemia vera merupakan neoplasma mieloproliferatif yang biasanya berkaitan dengan aktivasi JAK2 dan produksi eritrosit yang relatif otonom. Massa eritrosit meningkat sementara eritropoietin serum cenderung rendah. Limfositosis juga bukan temuan khasnya, sehingga pilihan tentang peningkatan eritropoietin dan limfositosis membuat soal pengecualian ini memiliki lebih dari satu kandidat.",
+   "explanation": "**Kenapa benar:** Polisitemia vera ditandai massa eritrosit meningkat dan mutasi JAK2 positif, dengan eritropoietin serum rendah karena sumsum bekerja otonom.\n**Opsi lain:** eritropoietin tinggi dan limfositosis bukan temuan polisitemia vera.\nCatatan: dua pilihan sama-sama bukan temuan PV dan kunci belum ditetapkan.",
    "sources": [
     {
      "kind": "pdf",
@@ -22386,7 +22386,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Leukemia promielositik akut berkaitan dengan promielosit abnormal yang dapat mengaktifkan koagulasi dan fibrinolisis secara berlebihan. Penyulit awal yang mengancam nyawa adalah koagulasi intravaskular diseminata atau DIC, dengan perdarahan berat dan konsumsi faktor koagulasi. Karena itu kecurigaan penyakit ini memerlukan penanganan segera.",
+   "explanation": "**Kenapa benar:** Sel promielosit M3 mengandung granula dengan faktor jaringan dan zat prokoagulan, sehingga saat sel lisis memicu koagulasi intravaskular diseminata (DIC) yang fatal.\n**Opsi lain:** sindrom vena kava superior, meningeal, hiperviskositas, dan gagal ginjal kronik bukan komplikasi khas APL yang mengancam nyawa.",
    "sources": [
     {
      "kind": "pdf",
@@ -22470,7 +22470,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Keganasan hematologi berasal dari proliferasi klonal sel pembentuk darah dan dinilai melalui gambaran darah, sumsum, serta pemeriksaan penunjang. Multiple myeloma merupakan keganasan diskrasia sel plasma (limfoid B), bukan gangguan mieloproliferatif.",
+   "explanation": "**Kenapa benar:** Mieloma multipel adalah neoplasma sel plasma (limfoid B), bukan garis mieloid.\n**Opsi lain:** trombositosis esensial, CML juvenil, polisitemia vera, dan mielofibrosis adalah gangguan mieloproliferatif.",
    "sources": [
     {
      "kind": "pdf",
@@ -22554,7 +22554,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Leukemia promielositik akut berkaitan dengan promielosit abnormal yang dapat mengaktifkan koagulasi dan fibrinolisis secara berlebihan. Penyulit awal yang mengancam nyawa adalah koagulasi intravaskular diseminata atau DIC, dengan perdarahan berat dan konsumsi faktor koagulasi. Karena itu kecurigaan penyakit ini memerlukan penanganan segera.",
+   "explanation": "**Kenapa benar:** Granula promielosit M3 mengandung faktor jaringan yang memicu aktivasi koagulasi luas (DIC), sehingga perdarahan hebat menjadi komplikasi fatal awal.\n**Opsi lain:** sindrom vena kava superior, meningeal, hiperviskositas, dan gagal ginjal kronik bukan komplikasi khas APL.",
    "sources": [
     {
      "kind": "pdf",
@@ -22596,7 +22596,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Multiple myeloma adalah proliferasi klonal sel plasma yang menghasilkan imunoglobulin monoklonal. Temuan penting meliputi anemia, lesi osteolitik, hiperkalsemia, dan gangguan ginjal. Pada elektroforesis protein, puncak monoklonal biasanya berada di daerah gamma atau kadang beta, sehingga puncak alfa-2 bukan pola khas yang dimaksud.",
+   "explanation": "**Kenapa benar:** Pada mieloma multipel, elektroforesis protein menunjukkan puncak monoklonal di daerah gamma (kadang beta), bukan alfa-2.\n**Opsi lain:** penurunan eGFR, anemia normokromik normositik, hiperkalsemia, dan lesi osteolitik adalah temuan khas mieloma.",
    "sources": [
     {
      "kind": "pdf",
@@ -22638,7 +22638,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Polisitemia vera merupakan neoplasma mieloproliferatif yang biasanya berkaitan dengan aktivasi JAK2 dan produksi eritrosit yang relatif otonom. Massa eritrosit meningkat sementara eritropoietin serum cenderung rendah. Limfositosis juga bukan temuan khasnya, sehingga pilihan tentang peningkatan eritropoietin dan limfositosis membuat soal pengecualian ini memiliki lebih dari satu kandidat.",
+   "explanation": "**Kenapa benar:** Polisitemia vera ditandai massa eritrosit meningkat dan mutasi JAK2 positif, dengan eritropoietin serum rendah karena sumsum bekerja otonom.\n**Opsi lain:** eritropoietin tinggi dan limfositosis bukan temuan polisitemia vera.\nCatatan: dua pilihan sama-sama bukan temuan PV dan kunci belum ditetapkan.",
    "sources": [
     {
      "kind": "pdf",
@@ -22680,7 +22680,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Translokasi t(9;22) membentuk kromosom Philadelphia dan gen fusi BCR::ABL1, yang mengode tirosin kinase aktif. Kelainan ini paling khas untuk leukemia mieloid kronik atau CML, tetapi juga dapat ditemukan pada sebagian ALL. Karena itu frasa “dapat ditemukan” tanpa menyebut “paling khas” dapat membuat pilihan CML dan ALL sama-sama mungkin.",
+   "explanation": "**Kenapa benar:** Translokasi t(9;22) membentuk kromosom Philadelphia dengan gen BCR-ABL, yang paling khas untuk leukemia mieloid kronik.\n**Opsi lain:** AML dan sel plasma tidak memiliki kelainan ini; kelainan ini hanya sebagian kecil pada ALL, bukan ciri khas.",
    "sources": [
     {
      "kind": "pdf",
@@ -22722,7 +22722,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sindrom mielodisplasia menyebabkan pembentukan sel darah yang tidak efektif disertai displasia morfologi. Neutrofil hiposegmentasi dengan bentuk pseudo-Pelger-Huët merupakan petunjuk yang khas. Temuan ini berbeda dari neutrofil hipersegmentasi yang lebih dikenal pada gangguan sintesis DNA akibat defisiensi vitamin B12 atau folat.",
+   "explanation": "**Kenapa benar:** MDS menimbulkan disfungsi diferensiasi sehingga neutrofil hiposegmentasi (pseudo-Pelger-Huet).\n**Opsi lain:** anemia megaloblastik murni dan hipersegmentasi khas defisiensi B12 atau folat; trombositosis masif dan splenomegali masif lebih mengarah ke neoplasma mieloproliferatif.",
    "sources": [
     {
      "kind": "pdf",
@@ -22768,7 +22768,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Translokasi t(9;22) membentuk kromosom Philadelphia dan gen fusi BCR::ABL1, yang mengode tirosin kinase aktif. Kelainan ini paling khas untuk leukemia mieloid kronik atau CML, tetapi juga dapat ditemukan pada sebagian ALL. Karena itu frasa “dapat ditemukan” tanpa menyebut “paling khas” dapat membuat pilihan CML dan ALL sama-sama mungkin.",
+   "explanation": "**Kenapa benar:** t(9;22) membentuk BCR-ABL dan paling khas untuk CML.\nCatatan: kelainan ini juga ditemukan pada sebagian ALL; soal belum memiliki kunci.\n**Opsi lain:** trombositemia esensial dan leukemia neutrofilik kronik tidak khas; leukemia megakarioblastik akut tidak membawa kelainan ini.",
    "sources": [
     {
      "kind": "pdf",
@@ -22810,7 +22810,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Translokasi t(9;22) membentuk kromosom Philadelphia dan gen fusi BCR::ABL1, yang mengode tirosin kinase aktif. Kelainan ini paling khas untuk leukemia mieloid kronik atau CML, tetapi juga dapat ditemukan pada sebagian ALL. Karena itu frasa “dapat ditemukan” tanpa menyebut “paling khas” dapat membuat pilihan CML dan ALL sama-sama mungkin.",
+   "explanation": "**Kenapa benar:** Translokasi t(9;22) menghasilkan BCR-ABL, ciri khas leukemia mieloid kronik.\n**Opsi lain:** trombositemia esensial, polisitemia vera, dan mielofibrosis primer berkaitan dengan JAK2 atau CALR; leukemia neutrofilik kronik berkaitan dengan CSF3R.",
    "sources": [
     {
      "kind": "pdf",
@@ -22852,7 +22852,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Polisitemia vera merupakan neoplasma mieloproliferatif yang biasanya berkaitan dengan aktivasi JAK2 dan produksi eritrosit yang relatif otonom. Massa eritrosit meningkat sementara eritropoietin serum cenderung rendah. Limfositosis juga bukan temuan khasnya, sehingga pilihan tentang peningkatan eritropoietin dan limfositosis membuat soal pengecualian ini memiliki lebih dari satu kandidat.",
+   "explanation": "**Kenapa benar:** Polisitemia vera ditandai massa eritrosit meningkat dan mutasi JAK2 positif, dengan eritropoietin serum rendah.\n**Opsi lain:** eritropoietin tinggi dan limfositosis bukan temuan polisitemia vera.\nCatatan: dua pilihan sama-sama bukan temuan PV dan kunci belum ditetapkan.",
    "sources": [
     {
      "kind": "pdf",
@@ -22894,7 +22894,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Multiple myeloma adalah proliferasi klonal sel plasma yang menghasilkan imunoglobulin monoklonal. Temuan penting meliputi anemia, lesi osteolitik, hiperkalsemia, dan gangguan ginjal. Pada elektroforesis protein, puncak monoklonal biasanya berada di daerah gamma atau kadang beta, sehingga puncak alfa-2 bukan pola khas yang dimaksud.",
+   "explanation": "**Kenapa benar:** Puncak monoklonal pada mieloma tampak di daerah gamma (kadang beta), bukan alfa-2.\n**Opsi lain:** anemia normokromik normositik, eGFR turun, hiperkalsemia, dan sel plasma sumsum lebih dari 10 persen adalah temuan mieloma.",
    "sources": [
     {
      "kind": "pdf",
@@ -23020,7 +23020,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Pada hitung jenis leukosit manual rutin (6 jenis: basofil, eosinofil, batang, segmen, limfosit, monosit) darah normal, promielosit tidak ditemukan kecuali pada kondisi patologis/leukemia.",
+   "explanation": "**Kenapa benar:** Pada hitung jenis rutin darah normal hanya terlihat batang, segmen, eosinofil, basofil, limfosit, dan monosit. Promielosit adalah sel muda yang berada di sumsum dan hanya muncul di darah tepi pada kondisi patologis.\nCatatan: kunci belum ditetapkan.\n**Opsi lain:** eosinofil, basofil, monosit, dan neutrofil adalah sel yang lazim ditemukan.",
    "sources": [
     {
      "kind": "pdf",
@@ -23188,7 +23188,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Kesalahan klasik metode Sahli mencakup volume pipet tidak tepat, perubahan warna standar pembanding, kadar HCl 0,1 N tidak sesuai, dan pencahayaan ruangan (pembacaan terlalu cepat juga mengganggu pembentukan hematin asam).",
+   "explanation": "**Kenapa benar:** Kesalahan Sahli bersumber dari volume pipet tidak tepat, warna standar berubah, larutan HCl tidak sesuai, pencahayaan, dan waktu pembentukan hematin asam.\n**Opsi lain:** semua pilihan merupakan sumber kesalahan sehingga tidak ada pengecualian yang jelas.\nCatatan: kunci belum ditetapkan.",
    "sources": [
     {
      "kind": "pdf",
@@ -23230,7 +23230,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Leukosit mononuklear meliputi limfosit dan monosit, dengan inti yang tidak bersegmen menjadi banyak lobus. Neutrofil, eosinofil, dan basofil dikelompokkan sebagai granulosit. Istilah “morfonuklear” pada beberapa salinan kemungkinan merupakan salah ketik; di antara opsi yang tersedia, limfosit merupakan sel mononuklear.",
+   "explanation": "**Kenapa benar:** Limfosit adalah sel mononuklear (inti bulat tunggal) pada hitung jenis.\n**Opsi lain:** eosinofil, neutrofil batang dan segmen, serta basofil adalah granulosit dengan inti bersegmen.",
    "sources": [
     {
      "kind": "pdf",
@@ -23272,7 +23272,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hematopoiesis normal orang dewasa terutama berlangsung di sumsum tulang. Bila produksi di luar sumsum diaktifkan kembali, terutama di hati dan limpa, prosesnya disebut hematopoiesis ekstramedular. Ini dapat terjadi ketika kebutuhan produksi meningkat atau lingkungan sumsum tidak mendukung, dan dapat disertai pembesaran organ tersebut.",
+   "explanation": "**Kenapa benar:** Bila sumsum tidak mampu menghasilkan sel darah, hati dan limpa mengambil alih hematopoiesis, disebut hematopoiesis ekstramedular.\n**Opsi lain:** organomegali adalah pembesaran organ; intramedular terjadi di dalam sumsum; self-renewal adalah sifat sel punca; displasia mielopoiesis adalah diferensiasi abnormal.",
    "sources": [
     {
      "kind": "pdf",
@@ -23314,7 +23314,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "MCV atau mean corpuscular volume menunjukkan ukuran rata-rata eritrosit dalam femtoliter. Nilainya membantu membedakan anemia mikrositik, normositik, dan makrositik. RDW menunjukkan variasi ukuran antareritrosit, sedangkan MCH dan MCHC berkaitan dengan hemoglobin; ketiganya tidak dapat dipertukarkan dengan ukuran rata-rata sel.",
+   "explanation": "**Kenapa benar:** MCV adalah volume rata-rata eritrosit, sehingga menggambarkan ukuran sel.\n**Opsi lain:** RDW-CV menunjukkan variasi ukuran; MCH dan MCHC menunjukkan hemoglobin; P-LCR menunjukkan trombosit besar.",
    "sources": [
     {
      "kind": "pdf",
@@ -23356,7 +23356,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pada pemeriksaan LED, hasil dipengaruhi kondisi eritrosit, protein plasma, dan teknik pemeriksaan. Tabung yang miring dapat mempercepat pengendapan dan menghasilkan nilai tinggi palsu. Pada metode Westergren klasik, darah dan pengencer atau antikoagulan digunakan sesuai protokol, umumnya dengan perbandingan empat bagian darah terhadap satu bagian larutan.",
+   "explanation": "**Kenapa benar:** LED metode Westergren memakai natrium sitrat dengan perbandingan 1 bagian antikoagulan terhadap 4 bagian darah.\n**Opsi lain:** perbandingan 1:1, 1:2, 1:9, atau 1:20 mengencerkan darah terlalu banyak atau terlalu sedikit sehingga laju pengendapan keliru.",
    "sources": [
     {
      "kind": "pdf",
@@ -23406,7 +23406,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Hitung jenis leukosit perlu dibaca menggunakan urutan parameter dan persentase yang jelas. Pergeseran ke kiri berarti peningkatan neutrofil imatur, terutama bentuk batang. Data pada soal ini tidak konsisten karena jumlah persentasenya melebihi 100 persen; hasil tersebut perlu dikoreksi sebelum menetapkan interpretasi tunggal.",
+   "explanation": "**Kenapa benar:** Pergeseran ke kiri berarti bertambahnya neutrofil batang dan bentuk muda.\nCatatan: persentase hitung jenis pada soal berjumlah lebih dari 100 persen sehingga datanya tidak valid dan kunci belum ditetapkan.\n**Opsi lain:** shift to the right adalah neutrofil hipersegmentasi; limfositosis dan neutrofilia tidak dapat dinilai pada data yang tidak konsisten.",
    "sources": [
     {
      "kind": "pdf",
@@ -23448,7 +23448,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sebagian leukosit berada di tepi dinding pembuluh sebagai marginating pool. Epinefrin dapat memindahkan sel-sel tersebut ke circulating pool melalui demarginasi, sehingga hitung leukosit meningkat sementara tanpa harus meningkatkan produksi sumsum. Istilah “marginasi” dalam opsi soal ini seharusnya dibaca sebagai perpindahan keluar dari pool marginal.",
+   "explanation": "**Kenapa benar:** Epinefrin memindahkan leukosit dari marginating pool (menempel di dinding pembuluh) ke circulating pool, sehingga hitung leukosit naik sementara tanpa peningkatan produksi.\n**Opsi lain:** epinefrin tidak menginduksi hemopoietin, tidak memperpanjang umur leukosit, dan sumber sel adalah marginating pool, bukan sumsum.",
    "sources": [
     {
      "kind": "pdf",
@@ -23494,7 +23494,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pergeseran leukosit ke kiri berarti bertambahnya bentuk neutrofil yang lebih muda, terutama neutrofil batang atau stab. Hal ini dapat terjadi saat respons sumsum terhadap infeksi atau inflamasi meningkat. Istilah tersebut menggambarkan kematangan sel, sedangkan neutrofilia menggambarkan peningkatan jumlah neutrofil.",
+   "explanation": "**Kenapa benar:** Banyak neutrofil batang (stab) di darah tepi berarti sumsum melepas bentuk muda saat kebutuhan meningkat, disebut shift to the left.\n**Opsi lain:** shift to the right berarti neutrofil hipersegmentasi; neutrofilia adalah jumlah, bukan kematangan; infeksi bakteri adalah penyebab, bukan istilah.",
    "sources": [
     {
      "kind": "pdf",
@@ -23540,7 +23540,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neutrofilia berarti jumlah absolut neutrofil meningkat. Pada leukosit 13.000 per mikroliter dengan neutrofil segmen sekitar 80 persen, jumlah absolut neutrofil menjadi tinggi; pola ini dapat ditemukan pada infeksi bakteri tetapi tidak spesifik. Leukositosis menamai peningkatan total leukosit, sehingga konteks pertanyaan menentukan istilah yang paling tepat.",
+   "explanation": "**Kenapa benar:** Leukosit 13.000 dengan neutrofil segmen 80 persen berarti neutrofil absolut sekitar 10.400 per mikroliter, yaitu neutrofilia.\n**Opsi lain:** monosit, eosinofil, dan basofil tidak meningkat; leukositosis benar tetapi kurang spesifik karena sel yang meningkat adalah neutrofil.",
    "sources": [
     {
      "kind": "pdf",
@@ -23582,7 +23582,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Hapusan darah yang baik memiliki bagian kepala, daerah baca monolayer, dan ekor yang rapi. Kebersihan kaca, besar tetesan, sudut, serta kecepatan penggesekan semuanya memengaruhi bentuknya. Deskripsi hapusan yang tidak lengkap tanpa gambar atau rincian pola kerusakan tidak cukup untuk memilih satu kesalahan teknik secara pasti.",
+   "explanation": "**Kenapa benar:** Bentuk hapusan yang baik (kepala, badan, ekor, dan area hitung) bergantung pada kaca bersih, besar tetes, sudut penggesek sekitar 30 sampai 45 derajat, dan kecepatan penggesekan yang mantap.\nCatatan: gambaran kegagalan pada soal tidak lengkap dan kunci belum ditetapkan.\n**Opsi lain:** gesekan terlalu cepat, sudut tidak tepat, kaca berlemak, dan keraguan saat menggesek semuanya dapat merusak hapusan.",
    "sources": [
     {
      "kind": "pdf",
@@ -23624,7 +23624,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neutrofilia berarti jumlah absolut neutrofil meningkat. Pada leukosit 13.000 per mikroliter dengan neutrofil segmen sekitar 80 persen, jumlah absolut neutrofil menjadi tinggi; pola ini dapat ditemukan pada infeksi bakteri tetapi tidak spesifik. Leukositosis menamai peningkatan total leukosit, sehingga konteks pertanyaan menentukan istilah yang paling tepat.",
+   "explanation": "**Kenapa benar:** Leukosit 13.000 dengan neutrofil segmen 80 persen menunjukkan neutrofilia, pola khas infeksi bakteri.\n**Opsi lain:** infeksi virus biasanya limfositosis atau leukopenia; HIV cenderung leukopenia; 13.000 melebihi normal; menyatakan semua benar salah.",
    "sources": [
     {
      "kind": "pdf",
@@ -23666,7 +23666,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Hitung leukosit manual menggunakan pengencer seperti larutan Türk untuk melisiskan eritrosit dan memperjelas inti leukosit. Pengenceran lazimnya 1 banding 20, kemudian sel dihitung pada kamar hitung. Faktor pengenceran harus dibedakan dari luas kotak dan volume kamar yang digunakan dalam perhitungan akhir.",
+   "explanation": "**Kenapa benar:** Hitung leukosit manual memakai pengenceran 1 banding 20 dengan larutan Turk agar eritrosit lisis dan leukosit terhitung di kamar hitung.\n**Opsi lain:** pengenceran 1:100 atau 1:200 dipakai untuk eritrosit; 1:10 dan 1:1000 bukan faktor baku.",
    "sources": [
     {
      "kind": "pdf",
@@ -23708,7 +23708,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap untuk hematology analyzer umumnya dikumpulkan dengan antikoagulan EDTA, terutama K2-EDTA atau K3-EDTA sesuai sistem laboratorium. EDTA mengikat kalsium sehingga koagulasi terhambat. Proporsi darah dan antikoagulan tetap penting karena kelebihan antikoagulan dapat mengubah morfologi dan beberapa parameter hasil pemeriksaan.",
+   "explanation": "**Kenapa benar:** K2 atau K3-EDTA mengikat kalsium sehingga darah tidak membeku dan morfologi sel terjaga, cocok untuk analyzer hematologi.\n**Opsi lain:** Na-EDTA kurang larut; heparin mengubah morfologi leukosit; NaF untuk glukosa; Na-sitrat untuk koagulasi dan LED.",
    "sources": [
     {
      "kind": "pdf",
@@ -23750,7 +23750,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "MCHC dihitung dari hemoglobin dibagi hematokrit, kemudian dikalikan seratus. Hb 8 g/dL dan hematokrit 25 persen memberi MCHC 32 g/dL, sesuai normokromia; ukuran sel tidak dapat ditentukan tanpa MCV atau jumlah eritrosit. Hb 10 dan hematokrit 25 memberi MCHC 40, nilai tinggi yang perlu evaluasi kemungkinan interferensi.",
+   "explanation": "**Kenapa benar:** MCHC = Hb dibagi hematokrit dikali 100 = 8 dibagi 25 = 32 g/dL, yaitu normokromik. Ukuran sel tidak dapat ditentukan tanpa MCV.\n**Opsi lain:** mikrositik atau normositik memerlukan MCV; hipokromik memerlukan MCHC di bawah 32.",
    "sources": [
     {
      "kind": "pdf",
@@ -23792,7 +23792,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pengukuran hemoglobin memerlukan pelepasan hemoglobin dari eritrosit, misalnya dengan pembentukan hematin asam pada metode Sahli. Sebaliknya hematokrit, LED, hitung eritrosit, dan hapusan memerlukan sel yang masih utuh. Hemolisis sebelum pemeriksaan tetap perlu dihindari dan dibedakan dari lisis terkontrol sebagai tahap analitik pengukuran hemoglobin.",
+   "explanation": "**Kenapa benar:** Pada metode Sahli, eritrosit sengaja dilisiskan dengan HCl agar hemoglobin diubah menjadi hematin asam, sehingga lisis tidak masalah.\n**Opsi lain:** hematokrit, LED, hitung eritrosit, dan hapusan memerlukan eritrosit utuh.",
    "sources": [
     {
      "kind": "pdf",
@@ -23834,7 +23834,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Laporan hapusan darah tepi menilai morfologi eritrosit, kelainan leukosit, serta kesan jumlah leukosit dan trombosit. Kesan jumlah eritrosit secara visual bukan pengganti hitung eritrosit kuantitatif. Interpretasi morfologi perlu dihubungkan dengan hasil darah lengkap agar perubahan ukuran, kromia, dan bentuk sel dapat dijelaskan.",
+   "explanation": "**Kenapa benar:** Pelaporan hapusan darah tepi mencakup morfologi eritrosit, kesan jumlah leukosit dan trombosit, serta leukosit abnormal. Jumlah eritrosit dihitung kuantitatif lewat hematologi analyzer, bukan kesan visual.\n**Opsi lain:** leukosit abnormal, morfologi eritrosit, serta kesan leukosit dan trombosit adalah bagian laporan hapusan.",
    "sources": [
     {
      "kind": "pdf",
@@ -23876,7 +23876,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Larutan Rees-Ecker dapat digunakan untuk penghitungan trombosit manual. Trombosit adalah fragmen sitoplasma megakariosit yang berperan dalam hemostasis primer. Penilaian jumlah pada hapusan memerlukan gambar dan daerah baca yang sesuai; tanpa gambar, soal tentang kesan trombosit tidak dapat dijawab hanya dari pilihan jawabannya.",
+   "explanation": "**Kenapa benar:** Larutan Rees-Ecker mengandung brilliant cresyl blue dan natrium sitrat untuk mewarnai dan mencegah gumpalan trombosit, sehingga dipakai menghitung trombosit.\n**Opsi lain:** leukosit dihitung dengan larutan Turk; retikulosit dengan pewarnaan supravital; Hb Sahli dengan HCl.",
    "sources": [
     {
      "kind": "pdf",
@@ -23918,7 +23918,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Soal ini merujuk pada gambar yang tidak tersedia dalam PDF atau HTML sumber. Identifikasi sel, torak, maupun kesan jumlah pada sedimen atau hapusan memerlukan tampilan morfologi aslinya. Pilihan jawaban tetap dipertahankan untuk kelengkapan sumber, tetapi jawaban tidak dinilai karena objek yang harus diamati tidak dapat diperiksa.",
+   "explanation": "**Kenapa benar:** Kesan jumlah trombosit dibaca pada hapusan dengan melihat jumlah trombosit per lapang pandang.\nCatatan: soal bergantung pada gambar (FN 18) yang tidak tersedia, sehingga kunci belum ditetapkan.\n**Opsi lain:** leukopenia dan anemia bukan kesan trombosit.",
    "sources": [
     {
      "kind": "pdf",
@@ -23961,7 +23961,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pada pemeriksaan LED, hasil dipengaruhi kondisi eritrosit, protein plasma, dan teknik pemeriksaan. Tabung yang miring dapat mempercepat pengendapan dan menghasilkan nilai tinggi palsu. Pada metode Westergren klasik, darah dan pengencer atau antikoagulan digunakan sesuai protokol, umumnya dengan perbandingan empat bagian darah terhadap satu bagian larutan.",
+   "explanation": "**Kenapa benar:** Tabung LED yang miring memperpendek jalur sedimentasi sehingga eritrosit mengendap lebih cepat dan LED tinggi palsu.\n**Opsi lain:** sampel lama, bekuan, tourniquet lama, dan antikoagulan berlebih juga mengganggu, tetapi pertanyaan menyebut faktor teknik pada posisi tabung.",
    "sources": [
     {
      "kind": "pdf",
@@ -24003,7 +24003,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Soal ini merujuk pada gambar yang tidak tersedia dalam PDF atau HTML sumber. Identifikasi sel, torak, maupun kesan jumlah pada sedimen atau hapusan memerlukan tampilan morfologi aslinya. Pilihan jawaban tetap dipertahankan untuk kelengkapan sumber, tetapi jawaban tidak dinilai karena objek yang harus diamati tidak dapat diperiksa.",
+   "explanation": "**Kenapa benar:** Morfologi ditentukan dari ukuran sel (MCV) dan warna sentral (MCHC).\nCatatan: soal bergantung pada gambar hapusan yang tidak tersedia, sehingga kunci belum ditetapkan.\n**Opsi lain:** pilihan menyebut mikrositik, makrositik, hipokromik, atau normokromik tanpa gambar tidak dapat dipastikan.",
    "sources": [
     {
      "kind": "pdf",
@@ -24046,7 +24046,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Pasien kidal bukan kontraindikasi pengambilan darah vena di tangan kiri, sedangkan hemiplegi, pascamastektomi radikal, flebitis, dan lokasi infus harus dihindari.",
+   "explanation": "**Kenapa benar:** Penggunaan tangan dominan tidak memengaruhi aliran vena, sehingga pasien kidal tidak menghalangi pengambilan darah di lengan kiri.\n**Opsi lain:** hemiplegi, flebitis, infus terpasang, dan pascamastektomi radikal menyebabkan gangguan aliran atau risiko komplikasi sehingga harus dihindari.",
    "sources": [
     {
      "kind": "pdf",
@@ -24088,7 +24088,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Jumlah retikulosit (%) wajib dikoreksi pada pasien anemia karena penurunan jumlah eritrosit total membuat proporsi retikulosit tampak lebih tinggi secara semu.",
+   "explanation": "**Kenapa benar:** Pada anemia jumlah eritrosit total turun, sehingga persentase retikulosit tampak lebih tinggi secara semu, dan perlu dikoreksi dengan hematokrit.\n**Opsi lain:** polisitemia, trombositosis, leukositosis, dan normoblastemia tidak mengubah penilaian persentase retikulosit.",
    "sources": [
     {
      "kind": "pdf",
@@ -24130,7 +24130,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "P-LCR atau platelet large cell ratio menggambarkan proporsi trombosit berukuran besar pada analyzer. Nilai tinggi dapat berkaitan dengan trombosit muda atau trombosit raksasa. Interpretasinya harus memperhatikan metode alat dan kemungkinan gangguan klasifikasi partikel, sehingga tidak semua fragmen atau agregat dapat langsung dianggap penyebab yang setara.",
+   "explanation": "**Kenapa benar:** P-LCR (platelet larger cell ratio) tinggi berarti banyak trombosit besar, termasuk trombosit raksasa.\n**Opsi lain:** agregat trombosit, eritrosit mikrositik, dan fragmentosit dapat mengganggu penghitungan tetapi bukan penyebab utama; tidak semua benar.",
    "sources": [
     {
      "kind": "pdf",
@@ -24172,7 +24172,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "MCHC dihitung dari hemoglobin dibagi hematokrit, kemudian dikalikan seratus. Hb 8 g/dL dan hematokrit 25 persen memberi MCHC 32 g/dL, sesuai normokromia; ukuran sel tidak dapat ditentukan tanpa MCV atau jumlah eritrosit. Hb 10 dan hematokrit 25 memberi MCHC 40, nilai tinggi yang perlu evaluasi kemungkinan interferensi.",
+   "explanation": "**Kenapa benar:** MCHC = Hb dibagi hematokrit dikali 100 = 10 dibagi 25 dikali 100 = 40 g/dL.\n**Opsi lain:** RDW, MCV, dan MCH tidak dapat dihitung dari Hb dan hematokrit saja.",
    "sources": [
     {
      "kind": "pdf",
@@ -24214,7 +24214,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "MCV dapat dihitung sebagai hematokrit dikalikan sepuluh lalu dibagi jumlah eritrosit dalam juta per mikroliter. Hematokrit 45 persen dan eritrosit 3 juta per mikroliter menghasilkan MCV 150 fL, sehingga sel tergolong makrositik. Informasi tersebut menentukan ukuran sel, tetapi tidak sendirian menetapkan penyebab anemia.",
+   "explanation": "**Kenapa benar:** MCV = hematokrit dikali 10 dibagi jumlah eritrosit (juta) = 450 dibagi 3 = 150 fL, jauh di atas normal sehingga makrositik.\n**Opsi lain:** mikrositik dan normokromik normositik memerlukan MCV rendah atau normal (80 sampai 100).",
    "sources": [
     {
      "kind": "pdf",
@@ -24256,7 +24256,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Retikulosit adalah eritrosit muda yang baru dilepas sumsum tulang. Peningkatan produksinya menunjukkan respons sumsum terhadap anemia, misalnya setelah perdarahan atau hemolisis. Pada pasien anemia, jumlah retikulosit perlu diinterpretasikan bersama hematokrit atau indeks produksi retikulosit agar respons kompensasi tidak tampak berlebihan.",
+   "explanation": "**Kenapa benar:** Pada anemia, persentase retikulosit tampak lebih tinggi daripada produksi sebenarnya, sehingga perlu dikoreksi dengan hematokrit pasien.\n**Opsi lain:** retikulosit dihitung pada hapusan dengan pewarnaan supravital, bukan Romanowsky dan bukan kamar hitung; koreksi leukosit tidak diperlukan; darah dari tusuk kulit tidak wajib.",
    "sources": [
     {
      "kind": "pdf",
@@ -24298,7 +24298,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Eritrosit berinti atau normoblas dapat ikut terhitung sebagai leukosit pada metode yang tidak membedakannya. Karena itu jumlah leukosit dapat memerlukan koreksi saat terdapat normoblastemia. Ini berbeda dari retikulosit, yang sudah tidak berinti dan biasanya dikenali dengan pewarnaan supravital untuk memperlihatkan sisa RNA.",
+   "explanation": "**Kenapa benar:** Normoblas (eritrosit berinti) terhitung sebagai leukosit pada pengenceran Turk karena intinya tidak lisis, sehingga jumlah leukosit harus dikoreksi.\n**Opsi lain:** leukositosis, retikulositosis, anemia, dan polisitemia tidak memengaruhi jumlah leukosit lewat cara ini.",
    "sources": [
     {
      "kind": "pdf",
@@ -24340,7 +24340,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "MCV 70 fL menunjukkan eritrosit kecil atau mikrositik, sedangkan MCH 22 pg dan MCHC 28 g/dL menunjukkan hemoglobin sel yang rendah atau hipokromia. Kombinasi ini disebut hipokromik mikrositik. Penyebabnya perlu dibedakan dengan pemeriksaan lanjutan, misalnya defisiensi besi dan talasemia.",
+   "explanation": "**Kenapa benar:** MCV 70 fL (kecil) dan MCH 22 pg serta MCHC 28 g/dL (rendah) berarti eritrosit kecil dan pucat, yaitu hipokromik mikrositik.\n**Opsi lain:** makrositik memerlukan MCV di atas 100; normokromik normositik memerlukan nilai normal; hanya mikrositik atau hipokromik tidak lengkap.",
    "sources": [
     {
      "kind": "pdf",
@@ -24382,7 +24382,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Larutan Turk mengandung asam asetat glasial untuk melisiskan eritrosit dan gentian violet untuk mewarnai inti leukosit sehingga digunakan dalam hitung leukosit manual.",
+   "explanation": "**Kenapa benar:** Larutan Turk mengandung asam asetat yang melisiskan eritrosit dan gentian violet yang mewarnai inti leukosit, sehingga dipakai menghitung leukosit.\n**Opsi lain:** eritrosit dihitung dengan Hayem; trombosit dengan Rees-Ecker; retikulosit dengan pewarnaan supravital; normoblas dihitung bersama leukosit.",
    "sources": [
     {
      "kind": "pdf",
@@ -24424,7 +24424,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Darah lengkap dan hapusan darah tepi menilai jumlah, ukuran, kematangan, serta morfologi sel darah. Red Cell Distribution Width (RDW-CV) mengukur derajat variasi ukuran eritrosit (anisositosis) secara kuantitatif.",
+   "explanation": "**Kenapa benar:** RDW-CV (red cell distribution width) mengukur variasi ukuran eritrosit (anisositosis).\n**Opsi lain:** MCV adalah rata-rata ukuran; MCH dan MCHC berkaitan dengan hemoglobin; P-LCR adalah rasio trombosit besar.",
    "sources": [
     {
      "kind": "pdf",
@@ -24470,7 +24470,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Poliploidisasi melalui penggandaan DNA tanpa pembelahan sitoplasma merupakan ciri penting pematangan megakariosit. Dalam soal ini istilah myelosit dan opsi yang saling tumpang tindih membuat sasaran pertanyaan tidak jelas. Pengertian dasar tersebut dapat dipelajari, tetapi satu pilihan benar tidak layak dipaksakan dari redaksi yang tersedia.",
+   "explanation": "**Kenapa benar:** Endomitosis atau endoduplikasi terjadi pada megakariosit: DNA digandakan tanpa pembelahan sel, sehingga menghasilkan sel poliploid (4n, 8n, 16n, 32n).\nCatatan: soal menyebut 'myelosit' padahal proses ini milik megakariosit, dan kunci belum ditetapkan.\n**Opsi lain:** pernyataan tentang duplikasi DNA tanpa pembelahan sel dan ploidi berlapis memang benar, tetapi untuk lini megakariositik, bukan mielositik.",
    "sources": [
     {
      "kind": "pdf",
@@ -25020,7 +25020,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Jawaban lengkap: MCV (Mean Cell Volume). MCV atau mean corpuscular volume menunjukkan ukuran rata-rata eritrosit dalam femtoliter. Nilainya membantu membedakan anemia mikrositik, normositik, dan makrositik. RDW menunjukkan variasi ukuran antareritrosit, sedangkan MCH dan MCHC berkaitan dengan hemoglobin; ketiganya tidak dapat dipertukarkan dengan ukuran rata-rata sel.",
+   "explanation": "**Kenapa benar:** MCV adalah volume rata-rata eritrosit, sehingga menggambarkan ukuran sel.\n**Opsi lain:** RDW-CV menunjukkan variasi ukuran; MCH dan MCHC menunjukkan hemoglobin; P-LCR menunjukkan trombosit besar.",
    "sources": [
     {
      "kind": "pdf",
