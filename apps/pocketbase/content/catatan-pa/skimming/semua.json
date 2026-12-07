@@ -8142,7 +8142,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Infeksi kronis Helicobacter pylori memicu stimulasi antigenik persisten sel limfosit B mukosa lambung yang mendasari terjadinya MALT lymphoma gaster.",
+   "explanation": "**Kenapa benar:** Infeksi kronis H. pylori menimbulkan gastritis dengan folikel limfoid (MALT) dan stimulasi antigen yang terus-menerus pada limfosit B. Klon B yang berproliferasi dapat mengalami mutasi (mis. t(11;18)) menjadi limfoma MALT, yang sering regresi bila H. pylori dieradikasi.\n**Opsi lain:** HPV terkait kanker serviks; HTLV-1 terkait leukemia/limfoma sel T dewasa; HBV terkait karsinoma hepatoseluler; EBV terkait limfoma Burkitt dan karsinoma nasofaring.",
    "sources": [
     {
      "kind": "html",
@@ -8188,7 +8188,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Infeksi HBV kronis memicu siklus inflamasi persisten, jejas hepatosit, dan regenerasi kompensatorik berulang yang meningkatkan risiko akumulasi mutasi genetik penyebab HCC.",
+   "explanation": "**Kenapa benar:** HBV kronis menyebabkan siklus jejas hepatosit, inflamasi, dan regenerasi berulang. Pembelahan sel yang terus-menerus meningkatkan peluang mutasi menumpuk (ditambah efek integrasi DNA virus), sehingga HCC berkembang pada hati sirotik.\n**Opsi lain:** HBV tidak melepas endotoksin ke sitoplasma; nekrosis iskemik masif tidak terjadi pada hepatitis kronis; virus tidak menggantikan DNA mitokondria; granuloma kaseosa khas tuberkulosis dan tidak berubah ganas.",
    "sources": [
     {
      "kind": "html",
@@ -8234,7 +8234,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Neoplasia merupakan pertumbuhan klonal yang tidak terkontrol; sifat sel serta kemampuannya menginvasi jaringan membantu membedakan tumor jinak dan ganas. Carcinoma in situ ditandai oleh sel-sel atipik dan pleomorfik yang melibatkan seluruh ketebalan epitel skuamosa tetapi masih terbatas di atas membran basalis yang utuh.",
+   "explanation": "**Kenapa benar:** Carcinoma in situ adalah atipia dan pleomorfisme sel yang meliputi seluruh ketebalan epitel, tetapi membran basalis masih utuh sehingga belum invasif.\n**Opsi lain:** metaplasia skuamosa adalah perubahan adaptif tanpa atipia; displasia ringan hanya mengenai sepertiga bawah epitel; karsinoma invasif sudah menembus membran basalis; hiperplasia reaktif tidak memperlihatkan atipia.",
    "sources": [
     {
      "kind": "html",
@@ -8281,7 +8281,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Konsumsi ikan laut predator besar yang terakumulasi methyl merkuri menyebabkan neurotoksisitas khas berupa gangguan penglihatan, ataksia, dan parestesia (penyakit Minamata).",
+   "explanation": "**Kenapa benar:** Ikan laut predator besar (tuna, swordfish) mengakumulasi methyl merkuri melalui rantai makanan (biomagnifikasi). Merkuri organik ini lipofilik, masuk ke otak, dan menimbulkan gangguan penglihatan, ataksia, dan parestesia (penyakit Minamata).\n**Opsi lain:** timbal menyebabkan anemia, kolik, dan neuropati perifer; kadmium merusak ginjal dan tulang (itai-itai); arsenik organik di ikan relatif tidak toksik; besi tidak berhubungan dengan gejala neurologis ini.",
    "sources": [
     {
      "kind": "html",
@@ -8327,7 +8327,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Methyl mercury dari limbah pencemaran dapat menembus plasenta dan terakumulasi di ikan sehingga memicu ensefalopati berat serta cerebral palsy kongenital pada bayi.",
+   "explanation": "**Kenapa benar:** Methyl merkuri dari limbah pertambangan terakumulasi di ikan dan melewati plasenta, sehingga janin terpajan dan mengalami kerusakan otak berat (ensefalopati, cerebral palsy), seperti kasus Minamata.\n**Opsi lain:** kadmium menyebabkan kerusakan ginjal dan tulang; timbal menyebabkan penurunan IQ dan neuropati; arsen menyebabkan lesi kulit dan kanker; berilium menyebabkan berilliosis paru.",
    "sources": [
     {
      "kind": "html",
@@ -8373,7 +8373,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Paparan kronis timbal (plumbum) pada pekerja baterai memicu anemia mikrositik hipokromik dengan basophilic stippling, kolik abdomen, dan neuropati motorik wrist drop.",
+   "explanation": "**Kenapa benar:** Pekerja peleburan baterai terpajan timbal: anemia mikrositik hipokromik dengan basophilic stippling, kolik perut, dan neuropati motorik perifer (wrist drop) adalah gambaran plumbisme.\n**Opsi lain:** arsen menyebabkan lesi kulit dan neuropati sensorik; merkuri menyebabkan tremor dan gangguan neuropsikiatri; kadmium merusak ginjal; ozon adalah polutan udara yang mengiritasi saluran napas.",
    "sources": [
     {
      "kind": "html",
@@ -8419,7 +8419,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Timbal (plumbum) menghambat enzim sintesis heme (ALA dehidratase dan ferokelatase) serta ribonuklease sehingga menimbulkan anemia mikrositik hipokromik dengan basophilic stippling.",
+   "explanation": "**Kenapa benar:** Timbal menghambat enzim sintesis heme (ALA dehidratase, ferokelatase) dan pirimidin 5'-nukleotidase. Heme turun menjadi anemia mikrositik hipokromik, dan RNA ribosom yang tak terdegradasi tampak sebagai basophilic stippling.\n**Opsi lain:** kadmium, merkuri, dan arsen terutama menyerang ginjal, saraf, atau kulit; karbon monoksida mengikat hemoglobin tanpa mengubah morfologi eritrosit menjadi stippling.",
    "sources": [
     {
      "kind": "html",
@@ -8465,7 +8465,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Keracunan subklinis timbal (timah hitam) pada anak bahkan pada kadar darah rendah (<10 mikrogram/dL) menyebabkan penurunan IQ, gangguan pendengaran, pertumbuhan, dan hiperaktivitas.",
+   "explanation": "**Kenapa benar:** Pada anak, bahkan kadar timbal darah <10 µg/dL berkaitan dengan penurunan IQ, gangguan pendengaran, pertumbuhan terhambat, dan hiperaktivitas, karena otak yang berkembang sangat rentan.\n**Opsi lain:** kadmium dan arsen menimbulkan gangguan ginjal dan kulit pada pajanan kronis; merkuri menimbulkan tremor dan gangguan saraf pada kadar tinggi; karbon monoksida menyebabkan hipoksia akut.",
    "sources": [
     {
      "kind": "html",
@@ -8511,7 +8511,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Partikulat halus (PM2.5) dari emisi lalu lintas berukuran <2,5 µm sehingga menembus saluran napas kecil dan alveoli, memicu inflamasi kronis serta eksaserbasi asma.",
+   "explanation": "**Kenapa benar:** Partikulat halus (PM2.5) dari emisi kendaraan cukup kecil untuk mencapai saluran napas kecil dan alveoli, memicu inflamasi dan eksaserbasi asma pada kawasan padat lalu lintas.\n**Opsi lain:** nitrogen oksida, ozon, dan sulfur trioksida juga mengiritasi saluran napas tetapi yang paling konsisten mendalam ke saluran kecil dan menetap adalah partikulat; karbon monoksida menyebabkan hipoksia, bukan inflamasi saluran napas.",
    "sources": [
     {
      "kind": "html",
@@ -8557,7 +8557,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Heatstroke ditandai kegagalan termoregulasi akibat paparan panas berlebih, menimbulkan hipertermia berat, kulit panas dan kering akibat berhentinya keringat, serta gangguan kesadaran.",
+   "explanation": "**Kenapa benar:** Heatstroke adalah kegagalan termoregulasi: suhu inti sangat tinggi, keringat berhenti (kulit kering dan panas), dan kesadaran terganggu. Kondisi ini mengancam jiwa.\n**Opsi lain:** heat cramps adalah kram otot akibat kehilangan elektrolit tanpa gangguan kesadaran; hipotermia dan frostbite adalah cedera dingin; anafilaksis adalah reaksi alergi dengan urtikaria dan syok, bukan hipertermia.",
    "sources": [
     {
      "kind": "html",
@@ -8603,7 +8603,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Paparan benzena kronis bersifat mielotoksik yang menekan hemopoiesis di sumsum tulang sehingga menimbulkan anemia aplastik (pansitopenia) dan meningkatkan risiko leukemia mieloid akut.",
+   "explanation": "**Kenapa benar:** Benzena bersifat mielotoksik: menekan sel punca sumsum tulang sehingga semua lini sel turun (pansitopenia), dan pajanan kronis meningkatkan risiko leukemia mieloid akut.\n**Opsi lain:** polisitemia vera dan trombositosis esensial adalah peningkatan sel (sindrom mieloproliferatif); hemolisis intravaskular akut menurunkan eritrosit saja; hiperplasia mieloid reaktif adalah peningkatan, bukan penurunan.",
    "sources": [
     {
      "kind": "html",
@@ -8649,7 +8649,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Karbon monoksida berikatan dengan hemoglobin sekitar 200 kali lebih kuat daripada oksigen membentuk HbCO, sehingga menghambat pengikatan serta pelepasan oksigen ke jaringan.",
+   "explanation": "**Kenapa benar:** CO berikatan dengan hemoglobin sekitar 200 kali lebih kuat daripada O2 dan menggeser kurva disosiasi ke kiri. Oksigen tidak dilepas ke jaringan dan hipoksia terjadi walau PaO2 normal; HbCO tampak merah cerah (cherry-red).\n**Opsi lain:** CO tidak melisis eritrosit; tidak menghambat karbonik anhidrase; vasokonstriksi koroner bukan mekanisme utama; oksidasi besi fero menjadi methemoglobin terjadi pada nitrit dan anilin, bukan CO.",
    "sources": [
     {
      "kind": "html",
@@ -8695,7 +8695,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Karbon monoksida merupakan gas tidak berwarna, tidak berbau, dan tidak mengiritasi yang membentuk karboksihemoglobin, memberikan warna khas merah cerah (cherry-red) pada kulit dan mukosa.",
+   "explanation": "**Kenapa benar:** Karbon monoksida tidak berwarna, berbau, berasa, dan tidak mengiritasi sehingga tidak disadari. Korban lemas dan kulit serta mukosa merah cerah karena karboksihemoglobin.\n**Opsi lain:** timah, kadmium, dan jelaga adalah partikel/logam yang tidak menimbulkan warna cherry-red; ozon berbau tajam dan mengiritasi saluran napas.",
    "sources": [
     {
      "kind": "html",
@@ -8741,7 +8741,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. PAH, nitrosamin, benzopyrene, dan tar adalah karsinogen utama dalam asap rokok, sedangkan fenol lebih berperan sebagai iritan saluran napas dan promotor tumor, bukan karsinogen inisiator.",
+   "explanation": "**Kenapa benar:** Fenol dalam asap rokok adalah iritan dan kokarsinogen (promotor), bukan karsinogen inisiator utama.\n**Opsi lain:** PAH, benzopyrene, nitrosamin, dan tar adalah karsinogen langsung atau prokarsinogen yang membentuk DNA adduct sehingga menginduksi mutasi.",
    "sources": [
     {
      "kind": "html",
@@ -8787,7 +8787,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Benzopyrene adalah senyawa polycyclic aromatic hydrocarbon (PAH) dalam asap rokok yang terbukti kuat bersifat karsinogenik dengan membentuk DNA adduct pemicu mutasi.",
+   "explanation": "**Kenapa benar:** Benzopyrene adalah PAH yang diaktifkan sitokrom P450 menjadi epoksida reaktif dan membentuk DNA adduct (mis. pada kodon gen TP53), sehingga kuat bersifat karsinogenik.\n**Opsi lain:** nikotin bersifat adiktif, bukan karsinogen langsung; karbon monoksida menyebabkan hipoksia; karbon dioksida tidak karsinogenik; oksida nitrogen adalah iritan pernapasan.",
    "sources": [
     {
      "kind": "html",
@@ -8833,7 +8833,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Konsumsi alkohol kronis mengganggu asupan dan absorpsi tiamin (vitamin B1), memicu ensefalopati Wernicke dengan lesi perdarahan khas pada corpus mammillare dan batang otak.",
+   "explanation": "**Kenapa benar:** Alkoholisme kronis mengganggu asupan dan penyerapan tiamin (B1). Defisiensi B1 menyebabkan perdarahan kecil dan nekrosis di corpus mammillare dan sekitar ventrikel: ensefalopati Wernicke (ataksia, oftalmoplegia, konfusi).\n**Opsi lain:** heroin, marijuana, kokain, dan asetaminofen tidak menyebabkan defisiensi tiamin; asetaminofen berlebih merusak hati, bukan otak.",
    "sources": [
     {
      "kind": "html",
@@ -8879,7 +8879,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Paparan asbes (asbestosis) secara khas menimbulkan efusi pleura, adhesi pleura, serta plak fibrokalsifikasi pada pleura parietalis dan diafragma.",
+   "explanation": "**Kenapa benar:** Asbes menyebabkan efusi pleura, adhesi, dan plak fibrokalsifikasi pada pleura parietal dan diafragma, serta meningkatkan risiko mesotelioma dan kanker paru.\n**Opsi lain:** besi (siderosis) dan karbon (antrakosis) umumnya tidak menimbulkan plak pleura; silika menyebabkan nodul fibrotik; kadmium bukan debu pleuropulmoner klasik.",
    "sources": [
     {
      "kind": "html",
@@ -8925,7 +8925,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Silikosis akibat inhalasi debu silika kristalin khas membentuk nodul kolagen fibrotik terutama di lobus superior paru disertai gambaran eggshell calcification pada KGB hilus.",
+   "explanation": "**Kenapa benar:** Silikosis ditandai nodul kolagen fibrotik di lobus atas dan kalsifikasi tipis melingkar seperti kulit telur (eggshell) pada KGB hilus; pekerja tambang dan pabrik terpajan debu silika.\n**Opsi lain:** asbes memberi plak pleura dan fibrosis lobus bawah; batu bara menyebabkan antrakosis atau pneumokoniosis tanpa eggshell khas; berilium menyebabkan granuloma nonkaseosa; kadmium merusak ginjal.",
    "sources": [
     {
      "kind": "html",
@@ -8971,7 +8971,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Arsenik anorganik larut dalam air, tidak berwarna, tidak berbau, dan tidak berasa sehingga sering mencemari air tanah atau air minum tanpa disadari.",
+   "explanation": "**Kenapa benar:** Arsenik anorganik larut dalam air serta tidak berwarna, berbau, atau berasa, sehingga mencemari air minum tanpa disadari.\n**Opsi lain:** sianida dan timbal tidak sekhas itu sebagai pencemar air tak terdeteksi; merkuri metalik tidak larut baik dalam air; kadmium mencemar air terutama dari pertambangan dan industri, tetapi bukan yang dimaksud karakteristik ini.",
    "sources": [
     {
      "kind": "html",
@@ -9017,7 +9017,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Keracunan arsenik kronis melalui air minum tercemar khas menimbulkan kelainan kulit berupa hiperpigmentasi dan hiperkeratosis/keratoma pada telapak tangan serta kaki.",
+   "explanation": "**Kenapa benar:** Arsen kronis dalam air minum menyebabkan hiperpigmentasi dan hiperkeratosis (keratoma) terutama telapak tangan dan kaki, serta meningkatkan risiko kanker kulit dan paru.\n**Opsi lain:** berilium memengaruhi paru; kadmium merusak ginjal dan tulang; timbal memengaruhi darah dan saraf; merkuri memengaruhi saraf dan ginjal.",
    "sources": [
     {
      "kind": "html",
@@ -9063,7 +9063,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Ganja (kanabinoid) dimanfaatkan secara medis sebagai antiemetik untuk mengatasi mual muntah berat akibat kemoterapi, namun memiliki risiko penyalahgunaan dan ketergantungan.",
+   "explanation": "**Kenapa benar:** Ganja mengandung kanabinoid (THC) yang bekerja pada reseptor CB1 dan secara medis digunakan sebagai antiemetik pada mual muntah akibat kemoterapi, namun berisiko ketergantungan.\n**Opsi lain:** heroin dan barbiturat adalah depresan; kokain dan metamfetamin adalah stimulan; tidak satu pun dipakai sebagai antiemetik kemoterapi.",
    "sources": [
     {
      "kind": "html",
@@ -9109,7 +9109,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pajanan lingkungan dapat melukai sel secara langsung atau melalui metabolit dan respons peradangan, dengan pola kerusakan yang bergantung jenis agen. Penyalahgunaan steroid anabolik dosis tinggi memicu hiperstimulasi kelenjar sebasea sehingga menimbulkan akne berat, selain menyebabkan atrofi testis, ginekomastia, dan gangguan hati.",
+   "explanation": "**Kenapa benar:** Dosis tinggi steroid anabolik menstimulasi kelenjar sebasea sehingga timbul jerawat berat; efek lain: atrofi testis (umpan balik menekan gonadotropin), ginekomastia, dan gangguan hati.\n**Opsi lain:** otot rangka justru hipertrofi; nekrosis hepatoseluler masif jarang (lebih sering kolestasis); testis mengalami atrofi, bukan hipertrofi; galaktorea tidak khas, yang muncul adalah ginekomastia.",
    "sources": [
     {
      "kind": "html",
@@ -9155,7 +9155,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. Nude mice mengalami mutasi genetik yang menyebabkan aplasia timus (atimik) sehingga mengalami defisiensi sel limfosit T dan tidak mampu menolak transplantasi tumor (xenograft).",
+   "explanation": "**Kenapa benar:** Nude mice membawa mutasi Foxn1 sehingga timus tidak terbentuk dan limfosit T tidak matang. Mereka tidak menolak xenograft, sehingga dipakai untuk mempelajari tumor manusia.\n**Opsi lain:** SCID mice kekurangan sel T dan B (bukan hanya T, dan timus ada); inbred mice seragam secara genetik; transgenic mice membawa gen asing; knockout mice kehilangan gen yang ditargetkan.",
    "sources": [
     {
      "kind": "html",
@@ -9201,7 +9201,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. Mutasi gen Foxn1 pada nude mice mengganggu perkembangan folikel rambut dan epitel timus, menghasilkan fenotipe khas mencit tidak berbulu dan tidak memiliki timus.",
+   "explanation": "**Kenapa benar:** Foxn1 diperlukan untuk perkembangan folikel rambut dan epitel timus; mutasinya menghasilkan mencit tanpa bulu dan tanpa timus: nude mice.\n**Opsi lain:** inbred dan outbred hanya menunjukkan derajat kesamaan genetik; knockout dan transgenic adalah teknik rekayasa umum, bukan fenotipe tanpa bulu dan timus.",
    "sources": [
     {
      "kind": "html",
@@ -9247,7 +9247,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. Transgenic mouse dibuat dengan menyisipkan gen asing (transgen) ke dalam genom mencit untuk mempelajari ekspresi gen atau patogenesis penyakit, sedangkan knockout mouse menonaktifkan gen.",
+   "explanation": "**Kenapa benar:** Mencit transgenik dibuat dengan menyuntikkan gen asing (transgen) ke pronukleus sehingga terintegrasi ke genom dan diekspresikan, dipakai untuk mempelajari fungsi gen atau patogenesis.\n**Opsi lain:** knockout menonaktifkan gen (bukan menyisipkan); inbred adalah hasil kawin sedarah untuk keseragaman genetik; DMBA adalah karsinogen kimia, bukan rekayasa genetik; \"bukan semuanya\" salah karena ada jawaban benar.",
    "sources": [
     {
      "kind": "html",
@@ -9293,7 +9293,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. Kelebihan utama kultur jaringan (in vitro) adalah kondisi fisikokimia, lingkungan, dan sifat genetik sel lebih homogen serta terkendali dibandingkan sistem in vivo yang kompleks.",
+   "explanation": "**Kenapa benar:** Kultur jaringan (in vitro) memakai sel yang seragam dalam medium terkontrol sehingga variabel genetik dan lingkungan dapat dikendalikan, berbeda dengan hewan utuh yang kompleks.\n**Opsi lain:** kultur tetap memerlukan kondisi aseptik; jumlah sel tidak otomatis lebih sedikit; sistem imun utuh tidak dapat disimulasikan sempurna; sel primer normal berhenti membelah setelah batas Hayflick.",
    "sources": [
     {
      "kind": "html",
@@ -9339,7 +9339,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. Dimethyl-benzanthracene (DMBA) merupakan karsinogen kimia klasik golongan PAH yang digunakan untuk menginduksi model hewan coba kanker kulit secara eksperimental.",
+   "explanation": "**Kenapa benar:** DMBA adalah PAH yang diaktifkan menjadi epoksida reaktif dan membentuk DNA adduct; satu karsinogen ini sudah cukup menginduksi tumor kulit pada hewan coba, terutama bersama promotor.\n**Opsi lain:** metallothionein adalah protein pengikat logam, bukan karsinogen; MNU lazim dipakai untuk model tumor lain (mis. payudara) dan bukan pilihan yang dimaksud untuk model kulit ini.",
    "sources": [
     {
      "kind": "html",
@@ -9385,7 +9385,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. DMBA bertindak sebagai inisiator karsinogenesis kulit dengan memicu mutasi titik aktivasi pada proto-onkogen RAS (khususnya H-RAS kodon 61).",
+   "explanation": "**Kenapa benar:** DMBA memicu mutasi titik aktivasi pada proto-onkogen RAS (terutama H-RAS kodon 61), yang membuat sinyal proliferasi selalu menyala: perubahan inisiasi pada gen jenis onkogen.\n**Opsi lain:** APC adalah gen supresor tumor yang berperan pada karsinoma kolon; gen MMR adalah perbaikan DNA; reseptor growth factor di permukaan bukan target mutasi khas DMBA; metallothionein bukan gen yang bermutasi pada karsinogenesis ini.",
    "sources": [
     {
      "kind": "html",
@@ -9431,7 +9431,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. Pada karsinogenesis dua tahap, inisiator (PAH) diberikan sekali untuk menginduksi mutasi ireversibel, lalu diikuti aplikasi promotor (croton oil) berulang agar terjadi ekspansi klonal tumor.",
+   "explanation": "**Kenapa benar:** Pada karsinogenesis dua tahap, inisiator (PAH) dosis tunggal menginduksi mutasi ireversibel; setelah jeda, promotor (croton oil/phorbol ester) diberikan berulang sehingga sel yang terinisiasi berproliferasi menjadi tumor. Urutan dan pengulangan penting.\n**Opsi lain:** promotor saja tidak menciptakan mutasi; inisiator saja tidak cukup; promotor lebih dulu lalu inisiator tidak efektif; pemberian bergantian dengan jeda berbulan-bulan tidak memenuhi urutan inisiasi-promosi.",
    "sources": [
     {
      "kind": "html",
@@ -9477,7 +9477,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. Model kanker payudara tikus yang bergantung hormon (hormonal-dependent) secara klasik dapat diinduksi menggunakan karsinogen kimia methyl-nitroso-urea (MNU) maupun dimethyl-benzanthracene (DMBA).",
+   "explanation": "**Kenapa benar:** Tumor mamma tikus yang bergantung hormon dapat diinduksi oleh karsinogen kimia, yaitu MNU atau DMBA.\n**Opsi lain:** DMBA saja tidak mencakup MNU, sehingga tidak lengkap; TPA adalah promotor dan tidak menginisiasi mutasi; DMBA dan TPA bersamaan adalah model kulit dua tahap; metallothionein bukan karsinogen.",
    "sources": [
     {
      "kind": "html",
@@ -9523,7 +9523,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. Pemberian 7,12-Dimethylbenz(a)anthracene (DMBA) secara oral atau sistemik merupakan metode karsinogen kimiawi standar untuk menginduksi karsinoma mammae pada hewan coba rodentia.",
+   "explanation": "**Kenapa benar:** DMBA (7,12-dimetilbenz[a]antrasen) adalah karsinogen kimia standar yang dapat diberikan pada rodensia untuk menginduksi karsinoma mammae.\n**Opsi lain:** benzo[a]pyrene intramuskular lebih lazim memicu sarkoma lokal; croton oil adalah promotor yang tidak menginisiasi tumor; klorambusil adalah obat alkilator; metallothionein tidak karsinogenik.",
    "sources": [
     {
      "kind": "html",
@@ -9569,7 +9569,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jawaban lengkap: PhIP (2-amino-1-methyl-6-phenylimidazo[4,5-b]pyridine). Model eksperimental digunakan untuk mempelajari mekanisme penyakit, tetapi kesesuaian model dengan pertanyaan penelitian menentukan makna hasilnya. PhIP adalah senyawa amina heterosiklik dari daging matang yang secara eksperimental dapat menginduksi karsinoma kolon disertai mutasi gen supresor tumor APC pada tikus.",
+   "explanation": "**Kenapa benar:** PhIP adalah amina heterosiklik dari daging yang dimasak matang; diaktifkan dan membentuk DNA adduct sehingga memicu mutasi APC dan karsinoma kolon pada tikus, sesuai kolon.\n**Opsi lain:** MNU dan MNNG adalah alkilator yang lebih sering dipakai untuk model lambung atau mamma; DMBA khas untuk kulit dan payudara; \"semua salah\" tidak benar karena PhIP tepat.",
    "sources": [
     {
      "kind": "html",
@@ -9615,7 +9615,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. Pengambilan sel dengan menyikat permukaan mukosa atau massa endobronkial (bronchial brushing) termasuk sitologi eksfoliatif abrasif karena melepaskan sel permukaan secara mekanis.",
+   "explanation": "**Kenapa benar:** Brushing massa endobronkial melepas sel permukaan secara mekanis untuk diperiksa di bawah mikroskop. Teknik ini termasuk sitologi eksfoliatif (abrasif), yang mengambil sel dari permukaan mukosa.\n**Opsi lain:** sitologi efusi memeriksa cairan tubuh; FNAB memakai jarum menembus jaringan; potong beku adalah histopatologi intraoperatif; sitologi intraoperatif dilakukan saat operasi, bukan bronkoskopi.",
    "sources": [
     {
      "kind": "html",
@@ -9661,7 +9661,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. Pap smear merupakan pemeriksaan skrining sitologi eksfoliatif utama untuk mendeteksi lesi prakanker (SIL/CIN) dan kanker serviks secara dini.",
+   "explanation": "**Kenapa benar:** Pap smear adalah skrining sitologi eksfoliatif serviks untuk mendeteksi lesi prakanker (SIL/CIN) dan karsinoma serviks sebelum bergejala. Keputihan pada wanita usia reproduktif sering menjadi alasan pemeriksaan.\n**Opsi lain:** kanker payudara dideteksi dengan mamografi/SADARI; kista ovarium dan mioma uteri dengan USG; jamur vagina hanya satu temuan insidental, bukan tujuan utama skrining.",
    "sources": [
     {
      "kind": "html",
@@ -9707,7 +9707,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Jawaban lengkap: Area peralihan ektoserviks dan endoserviks (zona transformasi/squamocolumnar junction). Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. Sampel Pap smear harus mencakup zona transformasi atau squamocolumnar junction (peralihan ektoserviks dan endoserviks) agar sensitivitas deteksi lesi prakanker optimal.",
+   "explanation": "**Kenapa benar:** Zona transformasi (squamocolumnar junction), tempat epitel skuamosa ektoserviks bertemu epitel kolumnar endoserviks, adalah lokasi lesi prakanker dan kanker serviks, sehingga sampel harus mencakup area peralihan ini.\n**Opsi lain:** dinding vagina dan forniks tidak mewakili serviks; ektoserviks saja atau endoserviks proksimal saja akan melewatkan zona transformasi.",
    "sources": [
     {
      "kind": "html",
@@ -9753,7 +9753,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. Zona transformasi (squamocolumnar junction) mengalami metaplasia skuamosa aktif sehingga menjadi lokasi tersering terjadinya infeksi HPV persisten dan karsinogenesis serviks.",
+   "explanation": "**Kenapa benar:** Zona transformasi mengalami metaplasia skuamosa aktif; sel yang sedang membelah di sini mudah terinfeksi HPV persisten dan mengalami transformasi, sehingga hampir semua kanker serviks bermula di sini.\n**Opsi lain:** menghindari flora vagina, perdarahan, pengeringan hapusan, atau hanya menghasilkan mukus bukanlah alasan utama pengambilan sampel di tempat ini.",
    "sources": [
     {
      "kind": "html",
@@ -9799,7 +9799,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. Sediaan apusan Pap smear konvensional harus segera difiksasi basah dalam etanol 95% untuk mencegah artefak pengeringan udara yang merusak detail morfologi inti sel.",
+   "explanation": "**Kenapa benar:** Sediaan Pap smear konvensional harus segera difiksasi basah dengan etanol 95%. Pengeringan di udara menyebabkan artefak (sel membengkak, inti pucat) yang menghilangkan detail kromatin.\n**Opsi lain:** pengeringan udara menimbulkan artefak (kecuali untuk pewarnaan Giemsa); formalin dipakai untuk jaringan, bukan apusan; etanol 70% atau 50% kurang efektif dan tidak lazim; fiksasi tidak boleh ditunda.",
    "sources": [
     {
      "kind": "html",
@@ -9845,7 +9845,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. Clue cells (sel epitel skuamosa yang dilapisi bakteri kokobasil hingga tepinya kabur) disertai keputihan berbau amis merupakan temuan khas vaginosis bakterialis akibat Gardnerella vaginalis.",
+   "explanation": "**Kenapa benar:** Keputihan berbau amis dengan clue cells (sel skuamosa tertutup kokobasil sehingga tepinya kabur) adalah vaginosis bakterialis akibat Gardnerella vaginalis, dengan pH vagina meningkat dan tes whiff positif.\n**Opsi lain:** Trichomonas menimbulkan keputihan berbusa dengan protozoa berflagela; Candida memberi keputihan seperti keju dengan pseudohifa; gonore dan klamidia menyebabkan servisitis, bukan clue cells.",
    "sources": [
     {
      "kind": "html",
@@ -9891,7 +9891,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. FNAB/BAJH terutama digunakan sebagai pemeriksaan diagnostik awal preoperatif yang cepat dan minimal invasif untuk membedakan lesi jinak dari lesi ganas sebelum tindakan bedah.",
+   "explanation": "**Kenapa benar:** FNAB/BAJH cepat, murah, dan minimal invasif, dipakai sebagai diagnosis awal preoperatif untuk membedakan lesi jinak dari ganas sehingga rencana terapi dapat disiapkan.\n**Opsi lain:** FNAB tidak menggantikan histopatologi (diagnosis definitif tetap dari spesimen bedah); standar emas penyakit degeneratif bukan FNAB; FNAB dipakai untuk lesi teraba (atau dengan panduan USG); batas sayatan bebas tumor dinilai dari spesimen operasi.",
    "sources": [
     {
      "kind": "html",
@@ -9937,7 +9937,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. Biopsi aspirasi jarum halus (FNAB) merupakan metode patologi yang cepat, efektif, dan minimal invasif untuk mendeteksi radang granulomatosa kaseosa pada limfadenitis tuberkulosis.",
+   "explanation": "**Kenapa benar:** FNAB menembus KGB dengan jarum halus, cepat, minimal invasif, dan sampelnya dapat menunjukkan radang granulomatosa dengan nekrosis kaseosa (dan BTA) pada limfadenitis TB, tanpa operasi.\n**Opsi lain:** kultur memakan waktu berminggu-minggu; potong beku dipakai saat operasi; mikroskop elektron tidak rutin dan lambat; eksisi biopsi terbuka invasif dan baru dipertimbangkan bila FNAB tidak menegakkan diagnosis.",
    "sources": [
     {
      "kind": "html",
@@ -9983,7 +9983,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. Sitologi urin eksfoliatif terutama diindikasikan untuk deteksi dini dan pemantauan kekambuhan karsinoma urotelial (kandung kemih), khususnya tumor derajat tinggi.",
+   "explanation": "**Kenapa benar:** Sitologi urin eksfoliatif mendeteksi sel urotel ganas yang terlepas ke urin, terutama pada karsinoma urotelial derajat tinggi, sekaligus memantau kekambuhan setelah terapi.\n**Opsi lain:** ISK tanpa komplikasi didiagnosis dari urinalisis dan kultur; piuria pielonefritis tidak memerlukan sitologi; elektrolit diukur secara kimia; batu ginjal dinilai dengan pencitraan atau analisis batu.",
    "sources": [
     {
      "kind": "html",
@@ -10029,7 +10029,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sitologi menilai sel yang dilepas atau diambil dari jaringan; susunan serta ciri inti sel menjadi petunjuk untuk menentukan proses penyakit. Urin pagi pertama yang tertahan semalaman di kandung kemih bersifat asam dan hipertonik sehingga menyebabkan degenerasi serta lisis sel epitel urotelial, menyulitkan evaluasi sitologi.",
+   "explanation": "**Kenapa benar:** Urin pagi pertama tertahan semalaman, bersifat asam dan hipertonik; sel urotel yang terendam lama mengalami degenerasi dan lisis sehingga morfologi inti tidak dapat dinilai.\n**Opsi lain:** jumlah sel tumor tidak berlebih akibat urin pagi; sifat urin tidak menghalangi fiksasi etanol; eritrosit tidak berubah menyerupai sel ganas; spesimen pekat, bukan terlalu encer.",
    "sources": [
     {
      "kind": "html",
@@ -10075,7 +10075,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Fragmen komplemen C5a merupakan kemotaksin poten yang menarik neutrofil, monosit, dan makrofag menuju lokasi inflamasi, sekaligus berperan sebagai anafilatoksin.",
+   "explanation": "**Kenapa benar:** C5a adalah anafilatoksin dan kemotaksin kuat yang menarik neutrofil serta monosit/makrofag ke lokasi radang, dan memicu degranulasi sel mast.\n**Opsi lain:** C3b berfungsi sebagai opsonin; C4b dan C2b membentuk C3 konvertase; C4a adalah anafilatoksin lemah, bukan kemotaksin utama.",
    "sources": [
     {
      "kind": "html",
@@ -10121,7 +10121,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Sebagian besar protein sistem komplemen disintesis oleh hepatosit di hati (hepar), sehingga gagal hati berat menurunkan kadar komplemen serum secara signifikan.",
+   "explanation": "**Kenapa benar:** Sebagian besar protein komplemen disintesis hepatosit, sehingga kegagalan fungsi hati menurunkan hampir semua komponen komplemen dalam darah.\n**Opsi lain:** jantung, ginjal, paru, dan lambung tidak menjadi sumber utama sintesis komplemen (sebagian kecil dibuat makrofag).",
    "sources": [
     {
      "kind": "html",
@@ -10167,7 +10167,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. IFN-gamma berperan memperkuat respons imun bawaan dan meningkatkan aktivitas sitotoksik sel NK serta makrofag terhadap sel terinfeksi virus, sedangkan IL-4, IL-5, dan IL-10 bukan aktivator utamanya.",
+   "explanation": "**Kenapa benar:** IFN-gamma (dan IL-12 dari makrofag) mengaktifkan sel NK sehingga lebih efektif melisiskan sel terinfeksi virus. NK sendiri juga menghasilkan IFN-gamma.\n**Opsi lain:** IL-4 dan IL-5 adalah sitokin Th2 untuk IgE dan eosinofil; IL-10 menekan respons imun; TNF-beta (limfotoksin) bukan aktivator utama NK.",
    "sources": [
     {
      "kind": "html",
@@ -10213,7 +10213,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. IL-12 yang diproduksi makrofag dan sel dendritik merupakan stimulator utama aktivasi sel NK, yang selanjutnya mensekresikan IFN-gamma untuk memperkuat penghancuran sel tumor.",
+   "explanation": "**Kenapa benar:** Makrofag dan sel dendritik menghasilkan IL-12 yang mengaktifkan NK, lalu NK mengeluarkan IFN-gamma yang memperkuat makrofag; keduanya menjadi pasangan aktivator utama NK terhadap tumor.\n**Opsi lain:** IL-4 dan IL-5 adalah sitokin Th2; IL-6 adalah sitokin fase akut dan bukan aktivator NK utama; TGF-beta menekan imunitas.",
    "sources": [
     {
      "kind": "html",
@@ -10259,7 +10259,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Reaksi alergi cepat (hipersensitivitas tipe I) dipicu secara langsung oleh ikatan silang alergen pada antibodi IgE yang melekat di reseptor FcεRI permukaan sel mast.",
+   "explanation": "**Kenapa benar:** Hipersensitivitas tipe I terjadi ketika alergen mengikat silang IgE yang menempel pada FcεRI sel mast, sehingga sel mast berdegranulasi dalam hitungan menit.\n**Opsi lain:** IgG saja tidak memicu degranulasi sel mast; sel mast saja tanpa IgE tidak dapat mengenali alergen; IgA sekretorik bekerja pada mukosa sebagai pertahanan.",
    "sources": [
     {
      "kind": "html",
@@ -10305,7 +10305,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Imunoglobulin E (IgE) adalah kelas antibodi spesifik yang menyensitisasi sel mast dan basofil untuk memediasi reaksi alergi serta hipersensitivitas tipe cepat.",
+   "explanation": "**Kenapa benar:** IgE disintesis sel plasma setelah class switching (dipicu IL-4 dari Th2) dan melekat pada sel mast serta basofil. Paparan ulang alergen memicu degranulasi dan reaksi tipe I.\n**Opsi lain:** IgA bekerja di sekret mukosa, IgM adalah antibodi pertama pada infeksi dan mengaktivasi komplemen, IgG melewati plasenta dan memediasi tipe II/III, IgD adalah reseptor sel B.",
    "sources": [
     {
      "kind": "html",
@@ -10351,7 +10351,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Hipersensitivitas tipe I (anafilaksis/alergi) ditandai oleh polarisasi sel Th2 yang menghasilkan IL-4 untuk memicu produksi IgE dan degranulasi sel mast.",
+   "explanation": "**Kenapa benar:** Reaksi dengan IgE yang berikatan silang pada sel mast dan ketergantungan IL-4 (Th2) adalah hipersensitivitas tipe I (alergi dan anafilaksis).\n**Opsi lain:** tipe II diperantarai IgG/IgM terhadap sel atau jaringan; tipe III oleh kompleks imun; tipe IV oleh sel T tanpa antibodi; penyakit autoimun sistemik bukan reaksi IgE.",
    "sources": [
     {
      "kind": "html",
@@ -10397,7 +10397,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Degranulasi sel mast melepaskan histamin sebagai mediator vasoaktif utama yang memicu vasodilatasi, peningkatan permeabilitas vaskular, dan kontraksi otot polos bronkus.",
+   "explanation": "**Kenapa benar:** Degranulasi sel mast melepaskan histamin: vasodilatasi, permeabilitas meningkat (edema, urtikaria), dan kontraksi otot polos bronkus (bronkospasme).\n**Opsi lain:** IgG dan IgE adalah antibodi, bukan mediator yang dilepas sel mast; IFN-alfa adalah sitokin antivirus; IL-2 adalah faktor pertumbuhan sel T.",
    "sources": [
     {
      "kind": "html",
@@ -10443,7 +10443,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Antigen lingkungan tidak berbahaya (seperti debu rumah atau tungau) yang memicu respons IgE pada individu atopik disebut alergen.",
+   "explanation": "**Kenapa benar:** Zat tidak berbahaya yang memicu respons IgE pada individu atopik disebut alergen; debu rumah (tungau) adalah contohnya.\n**Opsi lain:** superantigen mengaktifkan sel T secara nonspesifik; hapten harus berikatan dengan protein pembawa; epitop autoimun berasal dari tubuh sendiri; imunogen sitotoksik bukan istilah untuk alergen.",
    "sources": [
     {
      "kind": "html",
@@ -10489,7 +10489,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Sitokin IL-4 yang disekresikan oleh sel limfosit Th2 merupakan sinyal utama yang menginduksi pergantian kelas (class switching) sel B untuk memproduksi antibodi IgE.",
+   "explanation": "**Kenapa benar:** IL-4 dari Th2 menginduksi class switching sel B ke IgE. Sitokin ini juga menaikkan ekspresi molekul adhesi dan mempolarisasi Th2.\n**Opsi lain:** IL-12 dan IFN-gamma mendorong Th1; IL-5 mengaktifkan eosinofil dan membantu switching ke IgA; IL-6 adalah sitokin fase akut dan pematangan sel plasma.",
    "sources": [
     {
      "kind": "html",
@@ -10535,7 +10535,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Sel Th1 menghasilkan IFN-gamma yang secara fisiologis menghambat diferensiasi Th2 dan produksi IL-4; penurunan inhibisi Th1 menyebabkan dominasi Th2 dan peningkatan IL-4 pada atopi.",
+   "explanation": "**Kenapa benar:** Th1 menghasilkan IFN-gamma yang menghambat diferensiasi Th2 dan produksi IL-4. Bila inhibisi dari Th1 melemah, Th2 mendominasi dan IL-4 serta IgE meningkat (atopi).\n**Opsi lain:** Th2 sendiri adalah penghasil IL-4, bukan penghambatnya; sel plasma, eosinofil, dan sel mast adalah efektor, bukan pengatur keseimbangan Th1/Th2.",
    "sources": [
     {
      "kind": "html",
@@ -10581,7 +10581,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Antibody-Dependent Cell-Mediated Cytotoxicity (ADCC), di mana sel NK melisiskan sel target berlapis IgG, merupakan salah satu mekanisme kerusakan sel pada hipersensitivitas tipe II.",
+   "explanation": "**Kenapa benar:** Pada ADCC, sel NK mengenali bagian Fc IgG yang melekat pada sel target dan melisiskannya. Mekanisme antibodi terhadap permukaan sel ini adalah hipersensitivitas tipe II.\n**Opsi lain:** tipe I bergantung IgE dan sel mast; tipe III oleh kompleks imun yang larut; tipe IV oleh sel T (DTH); imunodefisiensi primer bukan reaksi hipersensitivitas.",
    "sources": [
     {
      "kind": "html",
@@ -10627,7 +10627,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Reaksi transfusi inkompatibel ABO diperantarai antibodi IgM yang mengaktivasi kaskade komplemen hingga membentuk Membrane Attack Complex (MAC/C5b-9), menyebabkan hemolisis intravaskular.",
+   "explanation": "**Kenapa benar:** Pada transfusi ABO yang tidak cocok, IgM menyelimuti eritrosit lalu mengaktifkan komplemen klasik sampai terbentuk MAC (C5b-9) yang melubangi membran sehingga terjadi hemolisis intravaskular.\n**Opsi lain:** makrofag limpa menimbulkan hemolisis ekstravaskular; sel NK menjalankan ADCC; IgE dan sel mast adalah mediator alergi (tipe I), bukan hemolisis ABO.",
    "sources": [
     {
      "kind": "html",
@@ -10673,7 +10673,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Aktivasi sistem komplemen merupakan mekanisme humoral utama pada hipersensitivitas tipe III (kompleks imun) maupun tipe II (sitotoksik transfusi) yang memicu inflamasi dan lisis sel.",
+   "explanation": "**Kenapa benar:** Pada tipe II (reaksi transfusi) dan tipe III (kompleks imun), antibodi mengaktifkan komplemen: C5a dan C3a menarik neutrofil, sedangkan MAC melisiskan sel, sehingga jaringan rusak.\n**Opsi lain:** sel NK, sel mast, dan limfosit T sitotoksik adalah komponen seluler; IgA tidak mengaktivasi komplemen secara klasik.",
    "sources": [
     {
      "kind": "html",
@@ -10719,7 +10719,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Kelas imunoglobulin ditentukan oleh regio konstan rantai berat (heavy chain); rantai berat miu (μ) membentuk IgM, sedangkan γ membentuk IgG, α IgA, δ IgD, dan ε IgE.",
+   "explanation": "**Kenapa benar:** Kelas imunoglobulin ditentukan oleh rantai berat konstan: μ untuk IgM, γ untuk IgG, α untuk IgA, δ untuk IgD, dan ε untuk IgE.\n**Opsi lain:** IgA memakai rantai α, IgE rantai ε, IgD rantai δ, dan IgG rantai γ, sehingga hanya IgM yang memakai μ.",
    "sources": [
     {
      "kind": "html",
@@ -10765,7 +10765,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Molekul HLA kelas I (HLA-A, HLA-B, HLA-C) terdapat pada semua sel berinti dan mempresentasikan peptida antigen endogen intraseluler kepada sel limfosit T sitotoksik CD8+.",
+   "explanation": "**Kenapa benar:** HLA kelas I (A, B, C) ada pada semua sel berinti dan mempresentasikan peptida endogen (mis. antigen virus atau tumor) kepada sel T CD8+ sitotoksik.\n**Opsi lain:** HLA-DR, DP, dan DQ adalah kelas II yang mempresentasikan antigen eksogen kepada CD4+; komplemen kelas III adalah gen komplemen di MHC, bukan presentasi antigen.",
    "sources": [
     {
      "kind": "html",
@@ -10811,7 +10811,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Systemic Lupus Erythematosus (SLE) adalah prototipe penyakit autoimun sistemik dengan disregulasi imun berat yang juga berkaitan dengan imunodefisiensi sekunder akibat penyakit maupun terapi imunosupresif.",
+   "explanation": "**Kenapa benar:** SLE adalah autoimun sistemik prototipe: toleransi diri hilang, terbentuk autoantibodi (ANA, anti-dsDNA) dan kompleks imun. Imunosupresi dan penyakitnya membuat disregulasi sekaligus defisiensi imun sekunder.\n**Opsi lain:** DTH fisiologis, flu ringan, stres ringan, dan rinitis alergi musiman adalah respons imun normal atau hipersensitivitas lokal, bukan penyakit autoimun sistemik.",
    "sources": [
     {
      "kind": "html",
@@ -10857,7 +10857,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Patogenesis autoimunitas melibatkan berbagai mekanisme, termasuk pelepasan sequestrated antigen akibat rusaknya barier anatomis, mimikri molekuler, serta pemicu infeksi kronis pada individu rentan secara genetik.",
+   "explanation": "**Kenapa benar:** Autoimunitas dapat timbul lewat beberapa mekanisme sekaligus: pelepasan antigen tersembunyi (sequestered) saat barier anatomis rusak, mimikri molekuler (epitop mikroba mirip epitop tubuh), dan infeksi kronis pada individu yang rentan secara genetik.\n**Opsi lain:** tiap pernyataan benar sendiri-sendiri, sehingga pilihan yang hanya memuat salah satunya tidak lengkap; pilihan semua benar adalah jawaban.",
    "sources": [
     {
      "kind": "html",
@@ -10903,7 +10903,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Glikoprotein gp120 pada virus HIV berikatan secara spesifik dengan molekul reseptor permukaan CD4, sehingga HIV terutama menginfeksi dan menghancurkan limfosit T helper CD4+.",
+   "explanation": "**Kenapa benar:** gp120 HIV berikatan dengan CD4 pada limfosit T helper, makrofag, dan sel dendritik, lalu menghancurkan sel CD4+ sehingga imunitas seluler runtuh.\n**Opsi lain:** CD3 adalah penanda semua sel T; CD8 penanda T sitotoksik; CD25 adalah reseptor IL-2 (Treg dan sel T teraktivasi); CD33 adalah penanda sel mieloid.",
    "sources": [
     {
      "kind": "html",
@@ -10949,7 +10949,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sistem imun melindungi tubuh dari agen asing, tetapi aktivasi yang salah sasaran atau berlebihan dapat menimbulkan penyakit pada jaringan sendiri. Setelah gp120 berikatan dengan CD4, masuknya virus HIV ke dalam sel inang memerlukan koreseptor kemokin spesifik yaitu CCR5 (galur R5) atau CXCR4 (galur X4).",
+   "explanation": "**Kenapa benar:** Setelah gp120 mengikat CD4, perubahan konformasi membuka tempat ikatan koreseptor kemokin CCR5 (galur R5, makrofag) atau CXCR4 (galur X4, sel T). Koreseptor memungkinkan fusi dan masuknya virus.\n**Opsi lain:** CD8/CD28, CD95 (Fas, apoptosis), CD19/CD20 (sel B), dan MHC kelas II bukan koreseptor HIV.",
    "sources": [
     {
      "kind": "html",
@@ -10995,7 +10995,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Virus adalah agen infeksius obligat intraseluler berukuran sangat kecil yang hanya tersusun atas genom asam nukleat (DNA atau RNA) dan selubung protein (kapsid), bergantung pada mesin sel inang.",
+   "explanation": "**Kenapa benar:** Virus adalah agen obligat intraseluler yang hanya berisi satu jenis asam nukleat (DNA atau RNA) dalam kapsid dan memakai mesin sel inang untuk berkembang biak.\n**Opsi lain:** bakteri punya DNA dan RNA, ribosom, serta dapat hidup bebas; prion hanya protein tanpa asam nukleat; protozoa dan jamur adalah eukariota; helminth adalah cacing.",
    "sources": [
     {
      "kind": "html",
@@ -11041,7 +11041,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Tonjolan bertangkai pada kulit genital (kondiloma akuminata) disebabkan oleh Human Papillomavirus (HPV), yaitu virus berukuran 20–300 nm dengan genom asam nukleat terbungkus kapsid.",
+   "explanation": "**Kenapa benar:** Tonjolan bertangkai (kondiloma akuminata) di genital dengan agen 20-300 nm yang berisi asam nukleat dalam kapsid adalah virus (HPV).\n**Opsi lain:** helminth adalah cacing besar; bakteri berukuran sekitar 1000 nm dan punya dinding sel; prion hanya protein; jamur berukuran beberapa mikrometer dengan dinding sel kitin.",
    "sources": [
     {
      "kind": "html",
@@ -11087,7 +11087,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jawaban lengkap: Reaksi sitopatik (cytopathic-cytoproliferative). Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Infeksi virus seperti Varicella-Zoster secara khas menimbulkan pola reaksi sitopatik-sitoproliferatif, berupa kerusakan langsung sel epitel yang membentuk lepuh/vesikel dan badan inklusi.",
+   "explanation": "**Kenapa benar:** Virus varicella-zoster menginfeksi sel epitel dan merusaknya langsung (sitopatik): sel membengkak, berfusi menjadi sel datia berinti banyak, mengalami degenerasi balon sehingga terbentuk vesikel intraepidermal.\n**Opsi lain:** radang supuratif ditandai nanah neutrofil oleh bakteri piogenik; granulomatosa oleh mikobakteri dan jamur; jaringan parut primer bukan pola reaksi infeksi virus; radang kronik nonspesifik tidak menjelaskan vesikel.",
    "sources": [
     {
      "kind": "html",
@@ -11133,7 +11133,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Tropisme virus (virus tropism) menentukan spesifisitas jenis sel atau jaringan yang dapat diinfeksi virus, terutama bergantung pada kecocokan protein permukaan virus dengan reseptor sel inang.",
+   "explanation": "**Kenapa benar:** Tropisme virus ditentukan oleh pasangan antara protein permukaan virus dan reseptor di sel inang, sehingga tiap virus hanya menginfeksi sel atau jaringan tertentu.\n**Opsi lain:** protein F, protein M, dan hialuronidase adalah faktor virulensi bakteri; TLR makrofag adalah reseptor imun bawaan, bukan penentu tropisme virus.",
    "sources": [
     {
      "kind": "html",
@@ -11179,7 +11179,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Bercak putih kecil di mukosa bukal (Koplik spots) yang diikuti ruam makulopapular kemerahan merupakan manifestasi patognomonik infeksi Measles virus (virus campak).",
+   "explanation": "**Kenapa benar:** Demam disertai bercak putih di mukosa bukal (Koplik spots) lalu ruam makulopapular yang menyebar adalah campak (measles virus), paramyxovirus.\n**Opsi lain:** varicella memberi vesikel pada tahap berbeda-beda; CMV memberi infeksi kongenital atau oportunistik; HPV memberi kutil dan lesi serviks; HSV memberi vesikel berkelompok pada bibir atau genital.",
    "sources": [
     {
      "kind": "html",
@@ -11225,7 +11225,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Koilositosis (koilosit) ditandai inti hiperkromatik keriput (raisinoid) dengan halo perinuklear jernih, merupakan perubahan sitopatik khas akibat infeksi HPV pada epitel skuamosa.",
+   "explanation": "**Kenapa benar:** Koilositosis adalah perubahan sitopatik HPV: inti membesar, hiperkromatik, berkerut (raisinoid), dikelilingi halo perinuklear jernih karena sitoplasma vakuolisasi.\n**Opsi lain:** hipoplasia adalah perkembangan jaringan kurang; metaplasia adalah perubahan tipe epitel; ground-glass giant cell khas virus herpes; hiperkeratosis ortokeratotik adalah penebalan lapisan tanduk tanpa inti.",
    "sources": [
     {
      "kind": "html",
@@ -11271,7 +11271,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Human Papillomavirus (HPV) penyebab koilositosis merupakan virus DNA untai ganda (dsDNA) tak berselubung yang menginfeksi sel epitel skuamosa.",
+   "explanation": "**Kenapa benar:** HPV, penyebab koilositosis, adalah virus DNA untai ganda tanpa selubung, sehingga ia hanya berupa asam nukleat dalam kapsid.\n**Opsi lain:** pewarnaan Gram, kista berdinding tebal (protozoa), organisme eukariotik bersel tunggal (protozoa), dan dinding sel karbohidrat kompleks (bakteri atau jamur) tidak berlaku pada virus.",
    "sources": [
     {
      "kind": "html",
@@ -11317,7 +11317,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Bakteri Gram negatif memiliki lapisan peptidoglikan tipis yang dikelilingi membran luar (outer membrane) kaya lipopolisakarida (LPS), berbeda dari Gram positif yang berpeptidoglikan tebal.",
+   "explanation": "**Kenapa benar:** Bakteri Gram negatif punya peptidoglikan tipis di ruang periplasma dan membran luar yang kaya LPS, sehingga warnanya merah pada pewarnaan Gram.\n**Opsi lain:** peptidoglikan sangat tebal adalah ciri Gram positif; dinding berkitin milik jamur; dimorfisme termal juga milik jamur; filamen helikal tanpa dinding sel tidak sesuai dengan Gram negatif.",
    "sources": [
     {
      "kind": "html",
@@ -11363,7 +11363,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Lipopolisakarida (LPS) merupakan endotoksin struktural yang terletak pada membran luar (outer membrane) bakteri Gram negatif dan memicu pelepasan sitokin masif pada syok septik.",
+   "explanation": "**Kenapa benar:** LPS adalah endotoksin struktural pada membran luar bakteri Gram negatif. Lipid A mengikat TLR4 pada makrofag, melepas TNF dan IL-1 yang menyebabkan vasodilatasi, DIC, dan syok septik.\n**Opsi lain:** Gram positif tidak punya membran luar atau LPS; endotoksin tidak berada di sitoplasma dan tidak disekresikan aktif (itu eksotoksin); enzim protease bukan LPS.",
    "sources": [
     {
      "kind": "html",
@@ -11409,7 +11409,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jawaban lengkap: Menghasilkan enzim litik dan toksin eksfoliatif (A-B). Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Staphylococcus aureus merusak jaringan kulit melalui berbagai enzim litik dan toksin seperti toksin eksfoliatif yang membelah desmoglein-1 pada epidermis serta menimbulkan lesi purulen.",
+   "explanation": "**Kenapa benar:** S. aureus memakai enzim litik (hialuronidase, koagulase, lipase) dan toksin (eksfoliatif yang memecah desmoglein-1), sehingga terjadi radang bernanah dan kulit terkelupas.\n**Opsi lain:** neurotoksin penghambat asetilkolin adalah botulinum; endotoksin LPS dimiliki Gram negatif; S. aureus tidak berflagela; tidak membentuk spora intraseluler.",
    "sources": [
     {
      "kind": "html",
@@ -11455,7 +11455,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Faktor virulensi utama Streptococcus pneumoniae meliputi kapsul polisakarida antifagositik dan enzim/toksin litik seperti pneumolisin yang merusak epitel saluran napas.",
+   "explanation": "**Kenapa benar:** S. pneumoniae memakai kapsul polisakarida antifagositik dan toksin litik (pneumolisin) yang merusak epitel saluran napas, sehingga menimbulkan pneumonia lobaris dengan eksudat.\n**Opsi lain:** toksin A-B diare adalah milik kolera/ETEC; neurotoksin penghambat GABA adalah tetanospasmin; membran luar LPS ada pada Gram negatif; invasi mukosa kolon bukan sifat pneumokokus.",
    "sources": [
     {
      "kind": "html",
@@ -11501,7 +11501,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Streptococcus pyogenes memiliki protein M yang menyerupai antigen jaringan inang (mimikri molekuler), sehingga dapat memicu reaksi silang autoimun pascainfeksi seperti demam reumatik.",
+   "explanation": "**Kenapa benar:** Protein M S. pyogenes mirip antigen miosin dan jaringan jantung manusia (mimikri molekuler). Antibodi terhadapnya bereaksi silang dengan jaringan tubuh dan menyebabkan demam reumatik pascainfeksi.\n**Opsi lain:** S. aureus, S. epidermidis, C. diphtheriae, dan S. pneumoniae memiliki faktor virulensi lain (toksin, kapsul, biofilm) dan bukan contoh klasik reaksi silang pascainfeksi.",
    "sources": [
     {
      "kind": "html",
@@ -11547,7 +11547,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Mycobacterium tuberculosis memiliki dinding sel kaya lipid dan asam mikolat sehingga bersifat tahan asam (BTA) serta mampu bertahan hidup lama dalam droplet kering atau debu lingkungan.",
+   "explanation": "**Kenapa benar:** Dinding M. tuberculosis kaya lipid (asam mikolat), sehingga tahan asam (BTA) dan tahan kering; kuman bertahan lama dalam droplet atau debu dan ditularkan lewat udara.\n**Opsi lain:** kuman mampu menembus barier mukosiliaris sampai alveolus; TB bukan parasit obligat seperti virus; sukar dilihat dengan Gram sehingga memakai Ziehl-Neelsen; penularan melalui udara, bukan kontak kulit.",
    "sources": [
     {
      "kind": "html",
@@ -11593,7 +11593,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Jamur (fungi) merupakan organisme eukariotik yang memiliki dinding sel kaku mengandung kitin dan membran sel yang mengandung ergosterol.",
+   "explanation": "**Kenapa benar:** Jamur adalah eukariota dengan dinding sel kaku berkitin dan membran sel berergosterol (target amfoterisin dan azol).\n**Opsi lain:** jamur dapat uniseluler (ragi) atau multiseluler; punya inti sejati; dapat berbentuk ragi atau hifa, tidak selalu spora; punya organel, tidak hanya asam nukleat.",
    "sources": [
     {
      "kind": "html",
@@ -11639,7 +11639,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Cryptococcus neoformans adalah jamur ragi berkapsul polisakarida tebal yang menjadi penyebab tersering meningitis kronik/aseptik oportunistik pada penderita HIV-AIDS stadium lanjut.",
+   "explanation": "**Kenapa benar:** Cryptococcus neoformans adalah ragi berkapsul polisakarida; infeksi oportunistik pada AIDS stadium lanjut (CD4 rendah) menyebabkan meningitis kronik dengan radang minimal (CSF tampak aseptik), dibuktikan dengan tinta India atau antigen kriptokokus.\n**Opsi lain:** N. meningitidis menyebabkan meningitis bakterial akut; enterovirus menyebabkan meningitis virus akut; M. leprae menyerang saraf perifer dan kulit; E. histolytica menyebabkan amoebiasis usus dan abses hati.",
    "sources": [
     {
      "kind": "html",
@@ -11685,7 +11685,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Rapid Plasma Reagin (RPR) adalah uji serologis non-treponemal untuk mendeteksi antibodi antikardiolipin sebagai skrining awal infeksi sifilis (Treponema pallidum).",
+   "explanation": "**Kenapa benar:** RPR mengukur antibodi antikardiolipin (reagin) yang timbul pada infeksi Treponema pallidum, sehingga digunakan untuk skrining dan memantau terapi sifilis.\n**Opsi lain:** herpes genitalis, gonore, trikomoniasis, dan kondiloma akuminata didiagnosis dengan PCR/kultur, mikroskopi, atau gambaran klinis, bukan RPR.",
    "sources": [
     {
      "kind": "html",
@@ -11731,7 +11731,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Kulit sehat melindungi tubuh dari invasi mikroba melalui barier fisik lapisan keratin yang padat dan kering serta barier kimiawi berupa pH permukaan yang asam (<5,5) dan asam lemak.",
+   "explanation": "**Kenapa benar:** Kulit sehat memiliki barier fisik (stratum korneum keratin yang rapat dan kering) dan barier kimia (pH asam <5,5, asam lemak), yang menghambat kolonisasi mikroba.\n**Opsi lain:** permukaan basah dan lembab, pH basa, hialuronidase, atau koagulase justru mendukung invasi atau merupakan faktor virulensi kuman, bukan pertahanan kulit.",
    "sources": [
     {
      "kind": "html",
@@ -11777,7 +11777,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Kondisi kulit yang hangat dan lembab melemahkan barier keratin serta mendukung kolonisasi dan proliferasi mikroorganisme sehingga mempercepat penyebaran infeksi kulit.",
+   "explanation": "**Kenapa benar:** Kulit hangat dan lembab melunakkan stratum korneum dan memicu maserasi, sehingga barier keratin melemah dan bakteri berkembang biak lebih cepat serta menyebar di jaringan (selulitis).\n**Opsi lain:** suhu rendah, kulit kering dan intak, lapisan keratin tebal, dan pH asam adalah pertahanan kulit yang justru menghambat kolonisasi dan penyebaran mikroba.",
    "sources": [
     {
      "kind": "html",
@@ -11823,7 +11823,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Disbiosis atau gangguan keseimbangan flora normal usus (misalnya akibat antibiotik) menghilangkan efek proteksi kompetitif sehingga mempermudah kolonisasi dan infeksi patogen enterik.",
+   "explanation": "**Kenapa benar:** Disbiosis (mis. akibat antibiotik) mengurangi flora normal yang bersaing dengan patogen untuk nutrisi dan tempat menempel, sehingga patogen enterik mudah berkolonisasi.\n**Opsi lain:** musin tebal, asam lambung dan enzim pankreas, serta defensin sel Paneth adalah pertahanan mukosa saluran cerna; diet serat justru menjaga flora normal.",
    "sources": [
     {
      "kind": "html",
@@ -11869,7 +11869,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Neisseria gonorrhoeae (Gonorrhea). Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Neisseria gonorrhoeae (bersama Chlamydia trachomatis) merupakan penyebab utama infeksi menular seksual yang sering naik ke traktus genital atas memicu penyakit radang panggul (PID) dan infertilitas.",
+   "explanation": "**Kenapa benar:** N. gonorrhoeae (bersama Chlamydia) naik dari serviks ke uterus dan tuba, menimbulkan penyakit radang panggul; jaringan parut tuba menyebabkan infertilitas dan kehamilan ektopik.\n**Opsi lain:** Trichomonas dan Gardnerella menyebabkan vaginitis atau vaginosis; S. viridans dan S. epidermidis adalah flora normal yang bukan penyebab infeksi menular seksual.",
    "sources": [
     {
      "kind": "html",
@@ -11915,7 +11915,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Stroke (penyakit serebrovaskular) adalah penyakit non-infeksi, sedangkan HIV, SARS, Dengue Fever, dan MRSA termasuk dalam kategori emerging atau re-emerging infectious diseases.",
+   "explanation": "**Kenapa benar:** Penyakit serebrovaskular (stroke) adalah penyakit tidak menular yang disebabkan trombosis atau perdarahan, bukan infeksi baru.\n**Opsi lain:** HIV, SARS, peningkatan dengue, dan MRSA adalah penyakit infeksi baru atau yang muncul kembali (emerging/re-emerging).",
    "sources": [
     {
      "kind": "html",
@@ -11961,7 +11961,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. Multidrug-resistant tuberculosis (MDR-TB) muncul akibat mutasi genetik bakteri terhadap obat antituberkulosis sehingga digolongkan sebagai perkembangan strain atau organisme baru yang resisten.",
+   "explanation": "**Kenapa benar:** MDR-TB muncul karena mutasi M. tuberculosis dan seleksi akibat pengobatan tidak adekuat. Strain resisten ini dianggap strain atau organisme baru yang berkembang dari patogen lama.\n**Opsi lain:** TB tidak khusus menyerang sapi atau endemik pada hewan lain (itu M. bovis), bukan komensal kulit, dan bukan sekadar peningkatan insiden tanpa perubahan genetik.",
    "sources": [
     {
      "kind": "html",
@@ -12007,7 +12007,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pola penyakit infeksi mencerminkan interaksi sifat mikroorganisme dengan pertahanan tubuh, sehingga gambaran jaringan dan klinis perlu dihubungkan. SARS-CoV-2 berasal dari transmisi zoonosis lintas spesies (reservoir hewan ke manusia), sehingga diklasifikasikan sebagai patogen yang endemik pada spesies lain.",
+   "explanation": "**Kenapa benar:** SARS-CoV-2 berasal dari reservoir hewan (kelelawar atau hospes antara) yang melompat ke manusia, sehingga digolongkan sebagai patogen yang endemik pada spesies lain (zoonosis).\n**Opsi lain:** COVID-19 bukan patogen lama yang hanya naik di daerah tropis, bukan bakteri komensal, dan tidak terbatas pada unggas atau sapi.",
    "sources": [
     {
      "kind": "html",
@@ -12053,7 +12053,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Mastitis akut laktasional terjadi pada ibu menyusui akibat stasis ASI dan infeksi bakteri (tersering Staphylococcus aureus) melalui fisura puting, menimbulkan nyeri, eritema, bengkak, dan hangat.",
+   "explanation": "**Kenapa benar:** Pada ibu menyusui, bakteri (terutama S. aureus) masuk lewat fisura puting dan membuat ASI menumpuk, sehingga timbul radang akut: nyeri, kemerahan, bengkak, dan hangat (mastitis akut).\n**Opsi lain:** mastitis granulomatosa bersifat kronik dengan benjolan; fibroadenoma tidak nyeri dan tidak hangat; karsinoma inflamatorik berkembang cepat tanpa infeksi dengan kulit seperti kulit jeruk; perubahan fibrokistik tidak radang.",
    "sources": [
     {
      "kind": "html",
@@ -12099,7 +12099,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Fibrocystic changes (FCC) merupakan spektrum perubahan morfologi non-neoplastik jinak pada payudara yang timbul akibat respons jaringan terhadap fluktuasi hormon ovarium bulanan.",
+   "explanation": "**Kenapa benar:** FCC adalah perubahan jinak (kista, fibrosis, adenosis) akibat fluktuasi estrogen dan progesteron selama siklus haid; nyeri dan benjolan sering memberat sebelum haid.\n**Opsi lain:** bukan radang menahun atau granulomatosa; bukan neoplasma sejati; bukan keganasan praklinis, meskipun bentuk proliferatif atipik dapat meningkatkan risiko.",
    "sources": [
     {
      "kind": "html",
@@ -12145,7 +12145,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Kista sederhana (simple cyst) termasuk perubahan payudara non-proliferatif yang tidak meningkatkan risiko karsinoma mammae (RR 1,0), berbeda dari lesi proliferatif dan hiperplasia atipik.",
+   "explanation": "**Kenapa benar:** Kista sederhana adalah perubahan non-proliferatif tanpa peningkatan risiko karsinoma (RR sekitar 1,0).\n**Opsi lain:** sclerosing adenosis, hiperplasia duktal florid, dan papilomatosis meningkatkan risiko sedikit hingga sedang (lesi proliferatif); hiperplasia atipik meningkatkan risiko paling tinggi (4-5 kali).",
    "sources": [
     {
      "kind": "html",
@@ -12191,7 +12191,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Fibroadenoma mammae adalah neoplasma jinak payudara yang paling sering ditemukan pada wanita remaja dan dewasa muda usia 15–35 tahun.",
+   "explanation": "**Kenapa benar:** Fibroadenoma adalah tumor jinak payudara tersering pada wanita 15-35 tahun, bertumbuh karena pengaruh estrogen.\n**Opsi lain:** fibroma kulit, fibrohistiositoma, dan fibrosarkoma jarang di payudara; fibrocystic change adalah perubahan non-neoplastik, bukan tumor jinak.",
    "sources": [
     {
      "kind": "html",
@@ -12237,7 +12237,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Massa payudara soliter berbatas tegas, mobile, tidak nyeri pada wanita muda dengan proliferasi duktuli berlapis ganda dalam stroma fibromiksoid adalah gambaran khas fibroadenoma mammae.",
+   "explanation": "**Kenapa benar:** Massa soliter berbatas tegas, mudah digerakkan, tidak nyeri pada wanita muda, dengan duktuli dilapisi dua sel (epitel dan mioepitel) dalam stroma fibromiksoid adalah fibroadenoma.\n**Opsi lain:** fibrosarkoma dan tumor filodes ganas berisi stroma atipik dengan mitosis; fibroma subkutan tidak mengandung duktuli; karsinoma duktal invasif terdiri atas sel ganas tanpa mioepitel.",
    "sources": [
     {
      "kind": "html",
@@ -12283,7 +12283,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Fibroadenoma mammae sangat responsif terhadap hormon estrogen, sehingga sering membesar pada masa reproduktif atau kehamilan dan mengalami regresi setelah menopause.",
+   "explanation": "**Kenapa benar:** Fibroadenoma dipengaruhi estrogen: membesar pada masa reproduksi dan kehamilan, serta menyusut setelah menopause.\n**Opsi lain:** testosteron, oksitosin, hormon tiroid, dan parathormon tidak berperan sebagai pendorong pertumbuhan lesi ini.",
    "sources": [
     {
      "kind": "html",
@@ -12329,7 +12329,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Fibroadenoma adalah tumor jinak berkapsul tegas, sehingga bila diindikasikan pengangkatan, terapi definitif yang tepat adalah pembedahan eksisi lokal (enukleasi/eksisi tumor).",
+   "explanation": "**Kenapa benar:** Fibroadenoma adalah tumor jinak berkapsul tegas, sehingga bila perlu diangkat, eksisi lokal (enukleasi) adalah terapi definitif.\n**Opsi lain:** kemoterapi, radioterapi, imunoterapi target, dan terapi antihormonal jangka panjang untuk keganasan atau kanker reseptor hormon, bukan tumor jinak lokal.",
    "sources": [
     {
      "kind": "html",
@@ -12375,7 +12375,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jawaban lengkap: Tidak memiliki riwayat menyusui (atau nulipara). Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Nulipara dan tidak menyusui meningkatkan paparan estrogen endogen kumulatif sehingga menjadi faktor risiko epidemiologis penting karsinoma payudara, sedangkan menarke lambat dan menopause dini bersifat protektif.",
+   "explanation": "**Kenapa benar:** Tidak menyusui (nulipara atau tidak laktasi) memperpanjang paparan estrogen tanpa jeda kehamilan sehingga meningkatkan risiko kanker payudara.\n**Opsi lain:** fibroadenoma sederhana tidak meningkatkan risiko; menarke terlambat dan menopause dini memperpendek paparan estrogen (protektif); mastitis akut tidak berhubungan dengan karsinoma.",
    "sources": [
     {
      "kind": "html",
@@ -12422,7 +12422,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Menarke dini, menopause terlambat, nulipara, dan obesitas pascamenopause merupakan faktor risiko klasik karsinoma payudara terkait paparan estrogen, sedangkan diabetes mellitus bukan faktor risiko utamanya.",
+   "explanation": "**Kenapa benar:** Diabetes melitus bukan faktor risiko utama kanker payudara.\n**Opsi lain:** menarke dini, menopause terlambat, nulipara, dan obesitas pascamenopause (jaringan lemak mengubah androgen menjadi estrogen) memperpanjang atau meningkatkan paparan estrogen.",
    "sources": [
     {
      "kind": "html",
@@ -12468,7 +12468,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Lesi payudara dapat berasal dari epitel maupun stroma; ciri jaringan dan ekspresi penanda membantu membedakan jenis lesi serta perilakunya. Penyakit Paget puting (Paget disease of the nipple) ditandai lesi ekzematosa kronis pada puting dengan infiltrasi sel ganas besar bersitoplasma pucat di epidermis yang disebut Paget cells.",
+   "explanation": "**Kenapa benar:** Penyakit Paget puting adalah lesi eksematosa kronis pada puting yang berisi sel ganas besar bersitoplasma pucat dalam epidermis (Paget cells), umumnya berhubungan dengan karsinoma duktal di bawahnya.\n**Opsi lain:** Reed-Sternberg pada limfoma Hodgkin; koilosit pada infeksi HPV; sel Hurthle pada tiroiditis atau tumor tiroid; sel Anitschkow pada demam reumatik.",
    "sources": [
     {
      "kind": "html",
@@ -12514,7 +12514,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Jawaban lengkap: Warna putih, batas jelas, berbentuk plak (plaque), disertai hiperkeratosis. Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Leukoplakia rongga mulut secara klinis berupa plak berwarna putih berbatas jelas yang tidak dapat dikerok, dengan gambaran histopatologi bervariasi dari hiperkeratosis hingga displasia epitel skuamosa.",
+   "explanation": "**Kenapa benar:** Leukoplakia adalah plak putih berbatas jelas yang tidak dapat dikerok dengan hiperkeratosis pada epitel skuamosa (dan dapat disertai displasia), sehingga bersifat prakanker.\n**Opsi lain:** warna abu-abu, batas tidak jelas, ulserasi dalam, atau metaplasia kolumnar tidak sesuai dengan definisi leukoplakia.",
    "sources": [
     {
      "kind": "html",
@@ -12560,7 +12560,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Mucoepidermoid carcinoma merupakan jenis tumor ganas primer kelenjar saliva yang paling sering dijumpai, tersusun atas campuran sel skuamosa, sel penghasil mukus, dan sel intermediate.",
+   "explanation": "**Kenapa benar:** Karsinoma mukoepidermoid adalah keganasan kelenjar saliva tersering; terdiri atas sel skuamosa, penghasil mukus, dan sel intermediet; paling sering di parotis.\n**Opsi lain:** karsinoma adenoid kistik, sel asinus, adenokarsinoma, dan tumor campuran ganas lebih jarang.",
    "sources": [
     {
      "kind": "html",
@@ -12606,7 +12606,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Barrett esophagus adalah komplikasi GERD kronis berupa metaplasia intestinal di esofagus distal yang merupakan faktor risiko utama terjadinya adenokarsinoma esofagus.",
+   "explanation": "**Kenapa benar:** Barrett esophagus adalah metaplasia intestinal (epitel kolumnar dengan sel goblet) akibat GERD kronis. Epitel ini dapat berkembang menjadi displasia lalu adenokarsinoma esofagus.\n**Opsi lain:** varises timbul pada hipertensi portal; divertikel adalah kantong dinding; fibroadenoma adalah tumor payudara; ulkus peptikum duodenum terkait H. pylori.",
    "sources": [
     {
      "kind": "html",
@@ -12652,7 +12652,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Perubahan metaplastik epitel skuamosa berlapis esofagus distal menjadi epitel kolumnar bermusin dengan sel goblet akibat refluks asam kronis adalah definisi patologis Barrett esophagus.",
+   "explanation": "**Kenapa benar:** Penggantian epitel skuamosa esofagus distal oleh epitel kolumnar dengan sel goblet akibat refluks kronis adalah definisi Barrett esophagus.\n**Opsi lain:** esofagitis refluks tanpa metaplasia hanya radang; akalasia adalah gangguan relaksasi sfingter; varises adalah pelebaran vena; esofagitis kandidiasis menunjukkan plak putih dengan ragi.",
    "sources": [
     {
      "kind": "html",
@@ -12698,7 +12698,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Adenokarsinoma esofagus paling sering timbul di sepertiga bawah (distal) esofagus karena erat kaitannya dengan refluks gastroesofageal kronis dan Barrett esophagus.",
+   "explanation": "**Kenapa benar:** Adenokarsinoma esofagus muncul dari Barrett esophagus di esofagus distal (sepertiga bawah), tempat refluks asam mengenai mukosa.\n**Opsi lain:** sepertiga tengah dan atas serta faringoesofageal lebih sering ditempati karsinoma sel skuamosa.",
    "sources": [
     {
      "kind": "html",
@@ -12744,7 +12744,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Leukoplakia rongga mulut (risiko karsinoma sel skuamosa) dan Barrett esophagus (risiko adenokarsinoma esofagus) adalah lesi praganas klasik saluran cerna, sedangkan stomatitis aftosa jinak dan linitis plastica sudah ganas.",
+   "explanation": "**Kenapa benar:** Leukoplakia (menjadi karsinoma sel skuamosa) dan Barrett esophagus (menjadi adenokarsinoma) adalah lesi prakanker klasik saluran cerna.\n**Opsi lain:** canker sores (stomatitis aftosa) jinak dan sembuh sendiri; linitis plastica adalah karsinoma gaster difus, sudah ganas.",
    "sources": [
     {
      "kind": "html",
@@ -12790,7 +12790,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Hipertensi portal akibat alkoholisme kronis memicu pelebaran pleksus vena submukosa esofagus distal (varises esofagus) yang bila ruptur menyebabkan hematemesis masif tanpa didahului muntah sebelumnya.",
+   "explanation": "**Kenapa benar:** Sirosis alkoholik menyebabkan hipertensi portal sehingga vena submukosa esofagus distal melebar berkelok-kelok (varises). Dinding tipis ini mudah ruptur, menyebabkan hematemesis masif tanpa muntah sebelumnya dan syok hipovolemik.\n**Opsi lain:** radang neutrofil ringan, polip hiperplastik, metaplasia goblet, dan hilangnya sel ganglion (Hirschsprung/akalasia) tidak menjelaskan perdarahan masif.",
    "sources": [
     {
      "kind": "html",
@@ -12836,7 +12836,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Hematemesis merah terang disertai syok hipovolemik dan splenomegali (tanda hipertensi portal) paling khas disebabkan oleh ruptur varises esofagus.",
+   "explanation": "**Kenapa benar:** Hematemesis merah terang, syok (TD 85/50, nadi cepat, Ht 21%), dan splenomegali (hipertensi portal) menunjuk pada ruptur varises esofagus.\n**Opsi lain:** karsinoma sel skuamosa dan Barrett jarang memberi perdarahan masif sekejap; esofagitis refluks ringan tidak menyebabkan syok; kandidiasis menimbulkan plak putih.",
    "sources": [
     {
      "kind": "html",
@@ -12882,7 +12882,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Penggunaan NSAID seperti ibuprofen menyebabkan gastritis akut yang secara histopatologis ditandai edema lamina propria dan perdarahan mukosa tanpa ulserasi dalam yang menembus muskularis mukosa.",
+   "explanation": "**Kenapa benar:** NSAID (ibuprofen) menyebabkan gastritis akut: edema dan perdarahan mukosa tanpa ulserasi yang menembus muskularis mukosa.\n**Opsi lain:** gastritis autoimun dan kronik aktif atau inaktif ditandai infiltrat limfoplasmasitik kronik; ulkus peptikum menembus muskularis mukosa.",
    "sources": [
     {
      "kind": "html",
@@ -12928,7 +12928,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. NSAID menghambat enzim siklooksigenase (COX), sehingga menurunkan sintesis prostaglandin yang berfungsi melindungi mukosa lambung melalui sekresi mukus, bikarbonat, dan aliran darah mukosa.",
+   "explanation": "**Kenapa benar:** NSAID menghambat COX, sehingga prostaglandin berkurang. Akibatnya mukus, bikarbonat, dan aliran darah mukosa menurun, barier lambung lemah, lalu terjadi erosi dan perdarahan petekie.\n**Opsi lain:** gastrinoma menyebabkan ulkus berulang (Zollinger-Ellison); autoimun menyerang sel parietal pada gastritis kronik; H. pylori menyebabkan gastritis kronik; obstruksi arteri gastrika tidak dibicarakan dalam gastritis NSAID.",
    "sources": [
     {
      "kind": "html",
@@ -12974,7 +12974,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Infeksi kronis Helicobacter pylori merupakan penyebab tersering penyakit tukak lambung (peptic ulcer disease), diikuti oleh penggunaan NSAID jangka panjang.",
+   "explanation": "**Kenapa benar:** H. pylori adalah penyebab tersering tukak lambung dan duodenum (sekitar 70-90%), diikuti NSAID.\n**Opsi lain:** merokok, kopi, puasa, alkohol sesekali, dan pengosongan lambung melambat hanya faktor pendukung, bukan penyebab utama.",
    "sources": [
     {
      "kind": "html",
@@ -13020,7 +13020,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Adenokarsinoma saluran cerna paling banyak muncul pada organ yang dilapisi epitel kolumnar penghasil mukus, terutama lambung, kolon, dan rektum.",
+   "explanation": "**Kenapa benar:** Adenokarsinoma timbul dari epitel kolumnar penghasil mukus: lambung, kolon, dan rektum adalah tempat tersering.\n**Opsi lain:** rongga mulut, faring, dan esofagus atas dilapisi epitel skuamosa sehingga tumornya karsinoma sel skuamosa; usus halus jarang menjadi tempat keganasan.",
    "sources": [
     {
      "kind": "html",
@@ -13066,7 +13066,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Kolon dilapisi epitel kolumnar sehingga adenokarsinoma merupakan keganasan utamanya, sedangkan rongga mulut, faring, esofagus atas, dan kanalis analis distal didominasi karsinoma sel skuamosa.",
+   "explanation": "**Kenapa benar:** Kolon berepitel kolumnar sehingga keganasan terbanyaknya adalah adenokarsinoma (jalur adenoma-karsinoma).\n**Opsi lain:** rongga mulut, faring, esofagus atas, dan anus distal berepitel skuamosa sehingga tumornya karsinoma sel skuamosa.",
    "sources": [
     {
      "kind": "html",
@@ -13112,7 +13112,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Empat penyebab utama (~80%) obstruksi usus mekanis menurut Robbins adalah adhesi, hernia, volvulus, dan intususepsi; sumbatan batu empedu, fekalit, atau benda asing bukan termasuk empat penyebab utama tersebut.",
+   "explanation": "**Kenapa benar:** Empat penyebab utama obstruksi usus mekanis adalah adhesi, hernia, volvulus, dan intususepsi (sekitar 80%). Sumbatan batu empedu, fekalit, dan benda asing termasuk penyebab lain yang lebih jarang.\n**Opsi lain:** hernia umbilikus atau inguinal, volvulus, adhesi pascaoperasi, dan intususepsi adalah empat penyebab utama itu.",
    "sources": [
     {
      "kind": "html",
@@ -13158,7 +13158,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Empat kategori patofisiologis utama diare menurut Robbins adalah diare sekretorik, osmotik, malabsorptif, dan eksudatif; diare infeksiosa merupakan klasifikasi etiologis, bukan patofisiologis.",
+   "explanation": "**Kenapa benar:** Klasifikasi patofisiologis diare: sekretorik, osmotik, malabsorptif, dan eksudatif. Diare infeksiosa adalah klasifikasi berdasarkan penyebab (etiologi), bukan mekanisme patofisiologi.\n**Opsi lain:** diare eksudatif, malabsorptif, sekretorik, dan osmotik adalah empat kategori mekanisme yang dimaksud.",
    "sources": [
     {
      "kind": "html",
@@ -13204,7 +13204,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Giardia lamblia tidak menginvasi mukosa sehingga menimbulkan diare malabsorptif, sedangkan Salmonella, Shigella, Campylobacter, dan Entamoeba histolytica merusak mukosa dan memicu diare eksudatif.",
+   "explanation": "**Kenapa benar:** Giardia lamblia menempel pada mukosa duodenum tanpa invasi dan merusak brush border, sehingga menimbulkan diare malabsorptif.\n**Opsi lain:** Salmonella, Shigella, Campylobacter, dan E. histolytica menginvasi atau merusak mukosa dan menimbulkan radang, sehingga tinja berdarah atau berleukosit (diare eksudatif).",
    "sources": [
     {
      "kind": "html",
@@ -13250,7 +13250,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Crohn disease secara khas ditandai inflamasi transmural yang tersebar diskontinu dengan segmen usus normal di antaranya (skip lesions) di sepanjang saluran cerna.",
+   "explanation": "**Kenapa benar:** Penyakit Crohn bersifat transmural dan segmental dengan skip lesions (area sakit berselang-seling dengan usus normal), bisa di sepanjang saluran cerna.\n**Opsi lain:** kolitis ulseratif kontinu dari rektum dan terbatas pada mukosa; kolitis iskemik mengikuti wilayah vaskular; IBS tanpa lesi patologis; divertikulosis adalah kantong mukosa.",
    "sources": [
     {
      "kind": "html",
@@ -13296,7 +13296,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Kolitis ulseratif melibatkan inflamasi terbatas pada mukosa dan submukosa yang bersifat difus serta kontinu mulai dari rektum meluas ke proksimal tanpa skip lesions.",
+   "explanation": "**Kenapa benar:** Inflamasi difus dan kontinu dari rektum ke proksimal tanpa skip lesions, terbatas pada mukosa dan submukosa, dengan diare berdarah kronik, adalah kolitis ulseratif.\n**Opsi lain:** Crohn bersifat transmural dengan skip lesions; IBS tidak ada lesi; penyakit celiac menyerang usus halus; poliposis adenomatosa familial menunjukkan banyak polip.",
    "sources": [
     {
      "kind": "html",
@@ -13342,7 +13342,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Entamoeba histolytica menginvasi mukosa kolon membentuk ulkus berbentuk botol labu (flask-shaped ulcer) dengan gambaran khas trofozoit yang memfagosit eritrosit (eritrofagositosis).",
+   "explanation": "**Kenapa benar:** E. histolytica menginvasi mukosa kolon dan menyebabkan ulkus berbentuk botol (flask-shaped) dengan trofozoit yang memfagositosis eritrosit.\n**Opsi lain:** adenokarsinoma menunjukkan kelenjar ganas; Giardia tidak menginvasi; TB kolon memberi granuloma kaseosa; infark hemoragik usus menunjukkan nekrosis iskemik.",
    "sources": [
     {
      "kind": "html",
@@ -13389,7 +13389,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Nyeri akut di kuadran kanan bawah disertai demam ringan dan nyeri tekan lepas (rebound tenderness) merupakan presentasi klinis klasik apendisitis akut.",
+   "explanation": "**Kenapa benar:** Nyeri perut kanan bawah akut, demam ringan, dan nyeri tekan lepas (rebound) adalah apendisitis akut: obstruksi lumen menyebabkan peradangan dan iritasi peritoneum.\n**Opsi lain:** TB apendiks dan amoebiasis sekum berjalan kronik; adenokarsinoma sekum jarang dan tidak akut; infark mesenterika menimbulkan nyeri hebat dengan tanda iskemia.",
    "sources": [
     {
      "kind": "html",
@@ -13435,7 +13435,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Pada apendisitis akut, pemeriksaan laboratorium yang paling mendukung adalah leukositosis sedang dengan pergeseran ke kiri (neutrophil left shift) akibat respons inflamasi akut.",
+   "explanation": "**Kenapa benar:** Apendisitis akut ditandai leukositosis dengan pergeseran ke kiri (neutrofil muda meningkat) akibat respons radang akut.\n**Opsi lain:** CEA adalah penanda tumor; ALP meningkat pada kelainan hati-empedu atau tulang; kista amoeba pada feses menunjukkan amoebiasis; bilirubin indirek meningkat pada hemolisis.",
    "sources": [
     {
      "kind": "html",
@@ -13481,7 +13481,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Massa nodul kecil berukuran 8 mm yang menonjol di atas permukaan mukosa kolon dan bertangkai merupakan definisi makroskopis polip bertangkai (pedunculated polyp).",
+   "explanation": "**Kenapa benar:** Nodul kecil bertangkai yang menonjol di atas mukosa kolon didefinisikan sebagai polip (pedunculated); polip adenomatosa dapat menjadi prakanker.\n**Opsi lain:** karsinoma invasif tidak berbentuk polip kecil sederhana; hamartoma vaskular, papiloma skuamosa, dan choristoma bukan temuan khas polip kolon.",
    "sources": [
     {
      "kind": "html",
@@ -13527,7 +13527,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Konstipasi kronis meningkatkan tekanan vena pleksus hemoroidalis dan trauma mukosa kanal anus saat defekasi, sehingga paling sering memicu hemoroid atau fisura ani.",
+   "explanation": "**Kenapa benar:** Konstipasi kronis menaikkan tekanan pleksus vena hemoroidalis (hemoroid) dan feses keras melukai mukosa anus (fisura ani), sehingga timbul nyeri, gatal, dan perdarahan.\n**Opsi lain:** kanker anus dan rektum lanjut menyebabkan perubahan kebiasaan buang air besar dan massa; prolaps kolon transversum bukan kelainan anorektal; abses iskiorektalis menimbulkan demam dan nyeri hebat.",
    "sources": [
     {
      "kind": "html",
@@ -13573,7 +13573,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Jawaban lengkap: Kanker rektum (rectal cancer). Dinding saluran cerna memiliki lapisan dan jenis sel berbeda; lokasi serta pola kerusakan membantu menjelaskan keluhan dan komplikasi penyakit. Perdarahan rektal darah segar pada usia 50 tahun disertai terabanya massa keras pada dinding rektum saat colok dubur paling mengarah pada kanker rektum.",
+   "explanation": "**Kenapa benar:** Usia 50 tahun dengan darah segar bersama tinja dan massa keras di dinding rektum pada colok dubur adalah kanker rektum (adenokarsinoma).\n**Opsi lain:** hemoroid eksterna dan fisura ani umumnya lunak atau nyeri tanpa massa keras di dinding rektum; kanker kulit perianal berada di luar anus; fistula perianal memberi cairan atau nanah.",
    "sources": [
     {
      "kind": "html",
