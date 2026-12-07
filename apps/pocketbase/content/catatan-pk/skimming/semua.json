@@ -15461,7 +15461,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Rumus Cockcroft–Gault memperkirakan klirens kreatinin sebagai (140 dikurangi umur) dikali berat badan, dibagi 72 dikali kreatinin serum dalam mg/dL, lalu dikalikan 0,85 untuk perempuan. Hasilnya adalah perkiraan klirens kreatinin, bukan persamaan eGFR terindeks luas permukaan tubuh yang sama dengan CKD-EPI.",
+   "explanation": "**Kenapa benar:** Rumus Cockcroft-Gault: klirens kreatinin = (140 dikurangi umur) dikali berat badan, dibagi 72 dikali kreatinin serum, lalu dikalikan 0,85 untuk wanita karena massa ototnya lebih kecil.\n**Opsi lain:** menukar berat badan dan umur dalam pembilang, atau memakai 7,2 sebagai pembagi, menyimpang dari rumus; koreksi 0,85 hanya untuk wanita, bukan pria.",
    "sources": [
     {
      "kind": "html",
@@ -15507,7 +15507,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan ginjal menilai filtrasi, penanganan zat di tubulus, serta bukti kerusakan pada darah atau urin. Syarat utama bahan ideal untuk mengukur GFR adalah difiltrasi bebas di glomerulus tanpa mengalami reabsorbsi, sekresi, maupun metabolisme di tubulus ginjal.",
+   "explanation": "**Kenapa benar:** Zat penanda GFR ideal harus difiltrasi bebas, sehingga seluruh yang masuk filtrat terukur, dan tidak diubah oleh tubulus.\n**Opsi lain:** reabsorbsi (sebagian atau sempurna), sekresi, dan metabolisme di tubulus mengubah jumlah zat setelah filtrasi sehingga klirens tidak sama dengan GFR.",
    "sources": [
     {
      "kind": "html",
@@ -15573,7 +15573,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pemeriksaan ginjal menilai filtrasi, penanganan zat di tubulus, serta bukti kerusakan pada darah atau urin. Metode Jaffe (reaksi pikrat alkalis) rentan mengalami interferensi positif oleh kromogen non-kreatinin dalam serum seperti glukosa, keton, protein, dan sefalosporin.",
+   "explanation": "**Kenapa benar:** Kekurangan metode Jaffe adalah reaksi pikrat alkalis yang tidak spesifik: kromogen non-kreatinin seperti glukosa, keton, protein, dan sefalosporin ikut bereaksi sehingga kadar tampak lebih tinggi.\n**Opsi lain:** puasa tidak menjadi masalah utama; metode ini cukup akurat dan valid untuk klinis meski ada interferensi; rentang pengukurannya tidak sangat besar sebagai kekurangan utama.",
    "sources": [
     {
      "kind": "html",
@@ -15619,7 +15619,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan ginjal menilai filtrasi, penanganan zat di tubulus, serta bukti kerusakan pada darah atau urin. Kreatinin merupakan zat endogen yang diproduksi secara relatif konstan sepanjang 24 jam dari metabolisme kreatin otot, difiltrasi bebas di glomerulus, dan tidak direabsorbsi.",
+   "explanation": "**Kenapa benar:** Kreatinin berasal dari metabolisme kreatin otot dan diproduksi relatif konstan selama 24 jam, sehingga kadarnya stabil dan layak mencerminkan GFR.\n**Opsi lain:** dimetabolisme sempurna, disekresi sedikit di tubulus, direabsorbsi sebagian, dan difiltrasi sebagian adalah kelemahan atau pernyataan keliru, bukan keunggulan.",
    "sources": [
     {
      "kind": "html",
@@ -15665,7 +15665,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Diagnosis infeksi memerlukan pemilihan spesimen, waktu pengambilan, dan metode yang sesuai dengan perjalanan penyakit. Spesimen klinis untuk isolasi atau deteksi Leptospira adalah darah (2) dan CSF (3) pada fase septikemia minggu pertama, serta urin (1) mulai minggu kedua; bukan feses.",
+   "explanation": "**Kenapa benar:** Leptospira berada di darah dan cairan serebrospinal pada fase septikemia (minggu pertama), lalu diekskresi lewat urin mulai minggu kedua, sehingga darah, CSS, dan urin adalah bahan pemeriksaan.\n**Opsi lain:** feses tidak dipakai karena bakteri tidak diekskresi lewat saluran cerna.",
    "sources": [
     {
      "kind": "html",
@@ -15711,7 +15711,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Diagnosis infeksi memerlukan pemilihan spesimen, waktu pengambilan, dan metode yang sesuai dengan perjalanan penyakit. Karena IgG melewati plasenta dari ibu, pemeriksaan serologis untuk mendeteksi infeksi CMV kongenital pada bayi baru lahir menggunakan Anti-IgM CMV (sebagai pelengkap PCR urin/saliva).",
+   "explanation": "**Kenapa benar:** IgG ibu melewati plasenta sehingga IgG bayi tidak membedakan infeksi bayi dari antibodi ibu. IgM tidak melewati plasenta, sehingga anti-IgM CMV yang positif menunjukkan infeksi kongenital.\n**Opsi lain:** anti-IgG tidak informatif pada bayi baru lahir; avidity IgG dan IgM dipakai menentukan usia infeksi pada ibu; IgA tidak menjadi uji standar.",
    "sources": [
     {
      "kind": "html",
@@ -15761,7 +15761,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Diagnosis infeksi memerlukan pemilihan spesimen, waktu pengambilan, dan metode yang sesuai dengan perjalanan penyakit. Prion adalah partikel protein infeksius tanpa asam nukleat (DNA/RNA) penyebab ensefalopati spongiformis menular seperti Creutzfeldt-Jakob Disease (CJD).",
+   "explanation": "**Kenapa benar:** Prion adalah protein infeksius tanpa asam nukleat yang menyebabkan protein normal berlipat salah dan menimbulkan ensefalopati spongiformis, misalnya penyakit Creutzfeldt-Jakob.\n**Opsi lain:** TBC disebabkan Mycobacterium, sistitis oleh bakteri, malnutrisi oleh kekurangan gizi, dan antibiotik bukan penyakit.",
    "sources": [
     {
      "kind": "html",
@@ -15811,7 +15811,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan saluran cerna dapat mencari infeksi, perubahan sekresi, atau tanda inflamasi dan gangguan penyerapan. Nilai Maximal Acid Output (MAO) sama dengan 0 setelah stimulasi maksimal (pentagastrin/histamin) menunjukkan ketidakmampuan absolut lambung menghasilkan asam, yaitu true achlorhydria.",
+   "explanation": "**Kenapa benar:** Maximal Acid Output diukur setelah stimulasi maksimal; hasil nol berarti sel parietal tidak dapat menghasilkan asam sama sekali, yaitu true achlorhydria.\n**Opsi lain:** gastritis dan kanker lambung biasanya masih menghasilkan sedikit asam; tukak duodenum cenderung meningkatkan asam; hasil normal memiliki MAO yang terukur.",
    "sources": [
     {
      "kind": "html",
@@ -15861,7 +15861,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pemeriksaan saluran cerna dapat mencari infeksi, perubahan sekresi, atau tanda inflamasi dan gangguan penyerapan. Sekresi cairan pankreas yang bersifat basa (kaya bikarbonat dan enzim pencernaan) diatur oleh hormon sekretin dan kolesistokinin (CCK).",
+   "explanation": "**Kenapa benar:** Cairan pankreas bersifat basa (kaya bikarbonat) dan sekresinya dirangsang oleh sekretin (air dan bikarbonat) serta CCK (enzim).\n**Opsi lain:** faktor intrinsik, pepsin, dan HCl berasal dari lambung; cairan pankreas tidak asam; cystic fibrosis ditandai berkurangnya sekresi cairan, bukan hipersekresi.",
    "sources": [
     {
      "kind": "html",
@@ -15911,7 +15911,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan saluran cerna dapat mencari infeksi, perubahan sekresi, atau tanda inflamasi dan gangguan penyerapan. Kultur H. pylori dari biopsi mukosa lambung memiliki spesifisitas 100% sehingga secara mikrobiologis menjadi gold standard (sedangkan Urea Breath Test adalah baku emas non-invasif).",
+   "explanation": "**Kenapa benar:** Kultur dari biopsi mukosa lambung langsung menumbuhkan kuman dan spesifisitasnya sangat tinggi, sehingga baku emas (urea breath test baku emas non-invasif).\n**Opsi lain:** antigen feses, serologi ELISA, dan antibodi urin kurang spesifik atau tidak membedakan infeksi lampau dari infeksi aktif; urea breath test adalah uji nonivasif, bukan baku emas definitif.",
    "sources": [
     {
      "kind": "html",
@@ -15961,7 +15961,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan saluran cerna dapat mencari infeksi, perubahan sekresi, atau tanda inflamasi dan gangguan penyerapan. Helicobacter pylori menghasilkan enzim urease yang sangat aktif untuk menghidrolisis urea menjadi amonia (menetralkan asam lambung) dan gas CO2.",
+   "explanation": "**Kenapa benar:** H. pylori menghasilkan enzim urease yang menghidrolisis urea menjadi amonia dan CO2, sehingga asam lambung di sekitarnya dinetralkan dan kuman bertahan.\n**Opsi lain:** lipopolisakarida adalah komponen dinding sel; fakultatif anaerob adalah sifat pernapasan; flagella dan motilitas membantu menembus mukus, bukan memecah urea.",
    "sources": [
     {
      "kind": "html",
@@ -16011,7 +16011,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan saluran cerna dapat mencari infeksi, perubahan sekresi, atau tanda inflamasi dan gangguan penyerapan. Pada prosedur Urea Breath Test (menggunakan 13C-urea secara non-invasif berdasarkan enzim urease H. pylori), pasien berbaring miring ke kiri (bukan ke kanan) agar cairan urea melapisi seluruh mukosa lambung.",
+   "explanation": "**Kenapa benar:** Pada urea breath test, pasien berbaring miring ke kiri (bukan kanan) agar urea berkontak dengan seluruh mukosa lambung.\n**Opsi lain:** prinsip bakteri memecah urea menjadi amonia dan CO2, mendeteksi infeksi H. pylori, tidak invasif, dan memakai 13C urea semuanya benar.",
    "sources": [
     {
      "kind": "html",
@@ -16069,7 +16069,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pemeriksaan saluran cerna dapat mencari infeksi, perubahan sekresi, atau tanda inflamasi dan gangguan penyerapan. Cairan lambung normal bersifat sangat asam (pH ~1–2), tidak pekat, berwarna jernih/muda, serta mengandung HCl, pepsinogen, mukus, dan faktor intrinsik dari sel parietal.",
+   "explanation": "**Kenapa benar:** Cairan lambung tidak pekat, berwarna muda atau jernih, sangat asam, dan mengandung faktor intrinsik dari sel parietal.\n**Opsi lain:** campuran makanan, sekretin, dan pankreozimin adalah cairan duodenum; tes sekretin dan pH 8 serta enzim tripsin, amilase, lipase adalah ciri cairan pankreas.",
    "sources": [
     {
      "kind": "html",
@@ -16123,7 +16123,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Pemeriksaan saluran cerna dapat mencari infeksi, perubahan sekresi, atau tanda inflamasi dan gangguan penyerapan. True achlorhydria (tidak adanya sekresi asam lambung sama sekali bahkan setelah stimulasi maksimal, MAO = 0) merupakan temuan diagnostik khas pada anemia pernisiosa akibat atrofi sel parietal.",
+   "explanation": "**Kenapa benar:** True achlorhydria berarti tidak ada asam sama sekali walaupun distimulasi maksimal, dan menjadi temuan diagnostik anemia pernisiosa akibat atrofi sel parietal yang juga tidak membuat faktor intrinsik.\n**Opsi lain:** MAO 60 bukan achlorhydria; uji sekretin dipakai untuk menilai gastrinoma atau pankreas; rasio BAO/MAO lebih dari 60 persen mengarah ke gastrinoma; achlorhydria berarti sekresi asam menurun, bukan meningkat.",
    "sources": [
     {
      "kind": "html",
@@ -16177,7 +16177,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pemeriksaan saluran cerna dapat mencari infeksi, perubahan sekresi, atau tanda inflamasi dan gangguan penyerapan. True achlorhydria menandakan ketiadaan total produksi asam lambung akibat destruksi sel parietal dan merupakan kriteria diagnostik klasik anemia pernisiosa.",
+   "explanation": "**Kenapa benar:** True achlorhydria berarti tidak ada produksi asam lambung bahkan setelah stimulasi maksimal, akibat destruksi sel parietal, dan menjadi kriteria diagnostik anemia pernisiosa.\n**Opsi lain:** uji sekretin tidak dipakai untuk achlorhydria; MAO lebih dari 60 menunjukkan hipersekresi, bukan achlorhydria; rasio BAO/MAO lebih dari 60 persen mengarah ke gastrinoma; achlorhydria menunjukkan kurangnya sekresi, tetapi pernyataan khasnya adalah diagnostik pernisiosa.",
    "sources": [
     {
      "kind": "html",
@@ -16231,7 +16231,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Tahap pengambilan spesimen harus membedakan flora normal dari patogen agar hasil pemeriksaan mewakili tempat penyakit. Pengambilan spesimen radang saluran napas atas dilakukan dengan menentukan lokasi peradangan secara tepat, menggunakan spatula/penekan lidah untuk visualisasi, dan melakukan usap (swab) steril.",
+   "explanation": "**Kenapa benar:** Pengambilan spesimen radang saluran napas atas harus menentukan lokasi peradangan, memakai swab dan spatula (untuk menekan lidah) dengan benar, agar sampel mewakili tempat infeksi dan bukan flora normal.\n**Opsi lain:** setiap langkah yang disebut adalah bagian prosedur sehingga pilihan sebagian tidak lengkap.\nCatatan: soal berupa potongan langkah yang disusun kurang jelas; kunci meragukan.",
    "sources": [
     {
      "kind": "html",
@@ -16277,7 +16277,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Tahap pengambilan spesimen harus membedakan flora normal dari patogen agar hasil pemeriksaan mewakili tempat penyakit. Flora normal membantu memproduksi vitamin (seperti vitamin K dan B), namun dapat bersifat patogen oportunistik bila terjadi kerusakan barier jaringan atau ketidakseimbangan akibat antibiotik berkepanjangan.",
+   "explanation": "**Kenapa benar:** Flora normal membantu tubuh (misalnya membuat vitamin K dan B), tetapi dapat menjadi patogen oportunis bila jaringan rusak atau keseimbangan terganggu oleh antibiotik berkepanjangan.\n**Opsi lain:** setiap pernyataan lain hanya sebagian dari sifat flora normal sehingga yang mencakup semuanya adalah jawaban yang tepat.",
    "sources": [
     {
      "kind": "html",
@@ -16323,7 +16323,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Eksudat terbentuk akibat proses inflamasi/infeksi sehingga memiliki kadar protein tinggi (>3 g/dL), hitung leukosit tinggi, tes Rivalta positif, BJ >1,018, dan kadar glukosa rendah.",
+   "explanation": "**Kenapa benar:** Eksudat terbentuk oleh radang yang meningkatkan permeabilitas kapiler, sehingga protein dan leukosit tinggi. Sel radang dan bakteri menggunakan glukosa sehingga kadar glukosa rendah.\n**Opsi lain:** glukosa tinggi tidak sesuai; Rivalta positif dengan berat jenis di bawah 1,018 dan glukosa rendah tidak konsisten (berat jenis eksudat di atas 1,018).",
    "sources": [
     {
      "kind": "html",
@@ -16369,7 +16369,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Tes Rivalta merupakan uji kualitatif sederhana dengan asam asetat encer untuk membedakan transudat (awan tipis menghilang) dari eksudat (kekeruhan pekat tenggelam) saat hasil protein meragukan.",
+   "explanation": "**Kenapa benar:** Rivalta dikerjakan bila hasil protein rebus meragukan: asam asetat encer mengendapkan protein, sehingga bisa membedakan transudat dan eksudat.\n**Opsi lain:** eksudat memiliki protein di atas 3 g/dL; Rivalta tidak bergantung pada protein rebus 2 atau lebih; transudat tidak berwarna putih tenggelam, melainkan membentuk awan tipis yang menghilang.",
    "sources": [
     {
      "kind": "html",
@@ -16419,7 +16419,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Gambaran makroskopis jernih, encer/tipis, dan berwarna kuning muda merupakan ciri khas transudat, sedangkan eksudat umumnya keruh, kental, protein >3 g/dL, leukosit >1000/µL, dan Rivalta positif.",
+   "explanation": "**Kenapa benar:** Cairan jernih, tipis, dan kuning muda adalah ciri transudat, karena sedikit protein dan sel; eksudat keruh dan kental.\n**Opsi lain:** glukosa lebih rendah daripada plasma, leukosit lebih dari 1000, Rivalta keruh lalu tenggelam, dan protein lebih dari 3 g/dL adalah ciri eksudat.",
    "sources": [
     {
      "kind": "html",
@@ -16469,7 +16469,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Tes Rivalta membedakan transudat dan eksudat berdasarkan presipitasi protein dalam suasana asam: transudat membentuk awan tipis lalu menghilang, sedangkan eksudat keruh pekat lalu tenggelam (semua benar).",
+   "explanation": "**Kenapa benar:** Rivalta memanfaatkan presipitasi protein dalam suasana asam untuk membedakan transudat (awan tipis lalu hilang) dari eksudat (keruh pekat lalu tenggelam).\n**Opsi lain:** setiap pernyataan yang disebut benar, sehingga jawaban yang mencakup semuanya adalah yang tepat.",
    "sources": [
     {
      "kind": "html",
@@ -16519,7 +16519,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Cairan pleura dengan kadar protein <3 g/dL (dan rasio protein pleura/serum <0,5) dikategorikan sebagai transudat; sampelnya diambil melalui torakosentesis (bukan pungsi lumbal).",
+   "explanation": "**Kenapa benar:** Cairan pleura dengan protein di bawah 3 g/dL (dan rasio protein pleura-serum di bawah 0,5) tergolong transudat.\n**Opsi lain:** rasio 0,5 atau lebih tinggi menunjukkan eksudat; sampel diambil lewat torakosentesis, bukan pungsi lumbal; cairan pleura normal hanya sedikit; dibentuk oleh pleura parietal, bukan viseral.",
    "sources": [
     {
      "kind": "html",
@@ -16569,7 +16569,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Pengambilan sampel cairan serebrospinal (CSS) melalui pungsi lumbal dilakukan pada sela vertebra lumbal L3–L4 atau L4–L5 (bukan vertebra torakal VT 1–2 yang berisiko mencederai medula spinalis).",
+   "explanation": "**Kenapa benar:** Pengambilan cairan serebrospinal dilakukan lewat pungsi lumbal di antara vertebra lumbar L3-L4 atau L4-L5, di bawah ujung medula spinalis, bukan vertebra torakal (VT) 1 dan 2 yang berisiko melukai medula.\n**Opsi lain:** indikasi (meningitis, keganasan, perdarahan subaraknoid), risiko (infeksi, perdarahan, nyeri kepala), pemeriksaan kimia (Nonne, Pandy, glukosa, protein), dan jenis pemeriksaan (fisik, kimia, kultur, hematologi) semuanya benar.",
    "sources": [
     {
      "kind": "html",
@@ -16623,7 +16623,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Ketiga pernyataan interpretasi cairan pleura benar: kriteria Light membedakan transudat-eksudat, peningkatan ADA mencurigakan TB pleura, dan cairan putih susu menandakan kilotoraks (opsi A merupakan 'A, B, dan C benar').",
+   "explanation": "**Kenapa benar:** Ketiga pernyataan interpretasi cairan pleura benar: kriteria Light membedakan transudat dari eksudat, ADA yang meningkat mencurigakan TB pleura, dan cairan putih susu menandakan kilotoraks.\n**Opsi lain:** menyebut semuanya salah menyalahi ketiganya, dan mengambil satu pernyataan saja tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -16673,7 +16673,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Sirosis hepatis menyebabkan hipertensi portal dan hipoalbuminemia sehingga menghasilkan akumulasi cairan transudat, sedangkan trauma, keganasan, dan infeksi menghasilkan eksudat.",
+   "explanation": "**Kenapa benar:** Sirosis menimbulkan hipertensi portal dan hipoalbuminemia sehingga cairan keluar karena gaya hidrostatik dan tekanan onkotik, bukan radang, sehingga cairannya transudat.\n**Opsi lain:** trauma, hematoma, keganasan, dan infeksi merusak pembuluh atau membran dan meningkatkan permeabilitas sehingga cairan eksudat.",
    "sources": [
     {
      "kind": "html",
@@ -16723,7 +16723,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Eksudat memiliki kadar protein >3 g/dL dan terjadi akibat peningkatan permeabilitas kapiler pada kondisi seperti luka bakar, infeksi, maupun asites keganasan.",
+   "explanation": "**Kenapa benar:** Luka bakar dan asites keganasan meningkatkan permeabilitas kapiler sehingga protein masuk ke cairan dan kadarnya melebihi 3 g/dL, ciri eksudat.\n**Opsi lain:** hipoalbuminemia pada sirosis, edema pada gagal ginjal, dan hipertensi portal menghasilkan transudat (protein rendah, Rivalta negatif, berat jenis di bawah 1,018).",
    "sources": [
     {
      "kind": "html",
@@ -16773,7 +16773,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Pemeriksaan CSS diindikasikan untuk diagnosis meningitis, perdarahan subaraknoid/CVA, keterlibatan SSP pada leukemia, serta tumor SSP (semua benar).",
+   "explanation": "**Kenapa benar:** CSS diperiksa untuk meningitis, perdarahan subaraknoid atau stroke, keterlibatan sistem saraf pusat oleh leukemia, dan tumor, sehingga semuanya merupakan indikasi.\n**Opsi lain:** setiap pilihan lain hanya satu indikasi sehingga tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -16823,7 +16823,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Pada kecurigaan efusi pleura tuberkulosis, pemeriksaan kadar Adenosine Deaminase (ADA) cairan pleura merupakan penanda spesifik dan sensitif untuk mendukung diagnosis TB pleura.",
+   "explanation": "**Kenapa benar:** Pada kecurigaan TB pleura, enzim ADA (adenosine deaminase) dari limfosit T meningkat di cairan pleura, sehingga membantu menegakkan diagnosis.\n**Opsi lain:** pungsi lumbar bukan jalur pengambilan cairan pleura (torakosentesis); rasio protein lebih dari 0,5 berarti eksudat; LDH dipakai pada kriteria Light, tetapi tidak khas TB; protein di bawah 3 g/dL berarti transudat, yang tidak menunjuk ke TB.",
    "sources": [
     {
      "kind": "html",
@@ -16869,7 +16869,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Pungsi lumbal untuk mengambil sampel CSS dilakukan pada celah intervertebralis L3–L4 atau L4–L5 di bawah ujung konus medularis, bukan melalui vertebra torakal VT 1–2.",
+   "explanation": "**Kenapa benar:** Pungsi lumbal dilakukan di L3-L4 atau L4-L5 di bawah ujung konus medularis, bukan lewat vertebra torakal 1 dan 2 yang berisiko melukai medula spinalis.\n**Opsi lain:** jenis pemeriksaan (fisik, kimia, kultur, hematologi), indikasi (meningitis, keganasan, perdarahan subaraknoid), pemeriksaan kimia (Nonne, Pandy, glukosa, protein), dan risiko (infeksi, perdarahan, nyeri kepala) semuanya benar.",
    "sources": [
     {
      "kind": "html",
@@ -16915,7 +16915,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Indikasi analisis cairan serebrospinal mencakup kecurigaan meningitis, perdarahan SSP/CVA, infiltrasi leukemia, dan tumor sistem saraf pusat (semua benar).",
+   "explanation": "**Kenapa benar:** CSS diperiksa untuk meningitis, perdarahan subaraknoid atau stroke, keterlibatan sistem saraf pusat oleh leukemia, dan tumor, sehingga semuanya merupakan indikasi.\n**Opsi lain:** setiap pilihan lain hanya satu indikasi sehingga tidak lengkap.",
    "sources": [
     {
      "kind": "html",
@@ -16961,7 +16961,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Luka bakar dan asites keganasan menghasilkan cairan eksudat dengan kadar protein >3 g/dL, berbeda dari sirosis hati, hipoalbuminemia, dan GGK yang menghasilkan transudat.",
+   "explanation": "**Kenapa benar:** Luka bakar dan asites keganasan meningkatkan permeabilitas kapiler sehingga protein cairan melebihi 3 g/dL, ciri eksudat.\n**Opsi lain:** gagal ginjal, hipoalbuminemia, dan hipertensi portal menghasilkan transudat dengan berat jenis di bawah 1,018, Rivalta negatif, dan glukosa mendekati serum.",
    "sources": [
     {
      "kind": "html",
@@ -17007,7 +17007,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Aglutinasi adalah reaksi penggumpalan kasatmata dari partikel (seperti eritrosit, bakteri, atau partikel lateks) yang memiliki antigen di permukaannya akibat ikatan silang dengan antibodi.",
+   "explanation": "**Kenapa benar:** Aglutinasi adalah penggumpalan partikel yang membawa antigen di permukaannya (eritrosit, bakteri, lateks) karena antibodi mengikat silang antar partikel.\n**Opsi lain:** endapan dari antigen terlarut adalah presipitasi, bukan aglutinasi; agregasi antigen terlarut bukan aglutinasi; antibodi yang melapisi partikel adalah varian aglutinasi pasif, bukan definisi dasar.",
    "sources": [
     {
      "kind": "html",
@@ -17057,7 +17057,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Konsep fundamental seluruh pengujian serologis klinik adalah mendeteksi dan mengukur interaksi spesifik antara antigen dan antibodi.",
+   "explanation": "**Kenapa benar:** Semua uji serologi berdasarkan ikatan spesifik antigen dan antibodi, yang kemudian dideteksi dengan berbagai cara.\n**Opsi lain:** menghitung titer antigen atau antibodi dan menilai komposisi antibodi adalah penerapan konsep itu, bukan konsep dasarnya.",
    "sources": [
     {
      "kind": "html",
@@ -17095,7 +17095,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Fenomena prozone (high-dose hook effect) terjadi akibat kelebihan antibodi sehingga menghambat ikatan silang optimal dan memberikan hasil NEGATIF palsu, bukan positif palsu.",
+   "explanation": "**Kenapa benar:** Prozone terjadi saat antibodi berlebih sehingga ikatan silang antar partikel tidak terbentuk, jadi tidak ada aglutinasi dan hasilnya negatif palsu, bukan positif palsu.\n**Opsi lain:** fenomena prozone juga disebut efek hook, yang benar; karena soal meminta pernyataan keliru, hasil positif palsu adalah jawabannya.",
    "sources": [
     {
      "kind": "html",
@@ -17141,7 +17141,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. ELISA (Enzyme-Linked Immunosorbent Assay) memiliki sensitivitas analitik sangat tinggi sehingga mampu mendeteksi kadar antigen atau antibodi sangat rendah hingga skala pg/mL atau ng/mL.",
+   "explanation": "**Kenapa benar:** ELISA memakai enzim yang memperkuat sinyal reaksi antigen-antibodi sehingga sensitif sampai skala pg/mL atau ng/mL.\n**Opsi lain:** presipitasi, imunoelektroforesis, fiksasi komplemen, dan aglutinasi lebih kasar dan hanya mendeteksi kadar lebih tinggi.",
    "sources": [
     {
      "kind": "html",
@@ -17191,7 +17191,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Pada Complement Fixation Test, bila antibodi spesifik ada dalam serum pasien, komplemen akan terikat (terfiksasi) pada kompleks Ag-Ab sehingga saat indikator (eritrosit + hemolisin) ditambahkan TIDAK terjadi lisis (positif).",
+   "explanation": "**Kenapa benar:** Pada fiksasi komplemen, bila serum pasien mengandung antibodi spesifik, komplemen terikat pada kompleks antigen-antibodi sehingga tidak tersisa untuk melisiskan eritrosit indikator (tidak terjadi lisis berarti positif).\n**Opsi lain:** lisis berarti komplemen masih bebas sehingga tidak ada antibodi (negatif); tanpa indikator, lisis tidak dapat dinilai.",
    "sources": [
     {
      "kind": "html",
@@ -17245,7 +17245,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. Hormon kontra-regulasi (antagonis insulin) yang meningkatkan glukosa darah adalah glukagon, epinefrin, kortisol, dan growth hormone; hormon paratiroid mengatur kalsium-fosfat.",
+   "explanation": "**Kenapa benar:** Antagonis insulin (hormon kontra-regulasi) meningkatkan glukosa darah: glukagon, epinefrin, kortisol, dan hormon pertumbuhan. Hormon paratiroid mengatur kalsium dan fosfat.\n**Opsi lain:** growth hormone, epinefrin, glukagon, dan kortisol semuanya melawan kerja insulin.",
    "sources": [
     {
      "kind": "html",
@@ -17295,7 +17295,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. Syarat persiapan TTGO dewasa antara lain pasien dalam kondisi rawat jalan/ambulatory (tidak tirah baring), diet karbohidrat cukup ≥150 g/hari selama 3 hari, puasa 8–12 jam, dan minum 75 gram glukosa (1,75 g/kgBB adalah dosis anak).",
+   "explanation": "**Kenapa benar:** Persiapan TTGO dewasa meliputi pasien tetap beraktivitas biasa (ambulatory), diet karbohidrat cukup 3 hari sebelumnya, puasa 8 sampai 12 jam, lalu minum 75 g glukosa.\n**Opsi lain:** glukosa puasa 100 sampai 150 bukan syarat; 1,75 g/kgBB adalah dosis anak; olahraga sedang dapat memengaruhi hasil; karbohidrat lebih dari 300 g per hari berlebihan, syaratnya hanya sekitar 150 g.",
    "sources": [
     {
      "kind": "html",
@@ -17345,7 +17345,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "HbA1c mencerminkan glikasi hemoglobin selama eritrosit berada dalam sirkulasi. Pemendekan umur eritrosit, misalnya karena hemolisis, dapat membuat nilainya lebih rendah daripada paparan glukosa yang sebenarnya; keadaan hamil dan beberapa hemoglobinopati juga memengaruhi interpretasi. Pada talasemia, efeknya bergantung bentuk penyakit, turnover, transfusi, serta metode pemeriksaan.",
+   "explanation": "**Kenapa benar:** HbA1c mencerminkan glikasi hemoglobin selama umur eritrosit. Pada hemolisis, eritrosit lebih pendek umurnya sehingga terpapar glukosa kurang lama dan HbA1c tampak rendah palsu.\n**Opsi lain:** anemia defisiensi besi, splenektomi, dan keracunan timbal atau alkohol memperpanjang umur eritrosit atau mengubah hemoglobin sehingga HbA1c cenderung tinggi palsu.\nCatatan: pada talasemia, efek bervariasi.",
    "sources": [
     {
      "kind": "html",
@@ -17404,7 +17404,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. HOMA-IR (Homeostatic Model Assessment of Insulin Resistance) dihitung dari glukosa puasa dan insulin puasa untuk menilai derajat resistensi insulin.",
+   "explanation": "**Kenapa benar:** HOMA-IR dihitung dari glukosa puasa dan insulin puasa untuk menilai resistensi insulin.\n**Opsi lain:** GLUT 4 adalah pengangkut glukosa; insulin absolut dan peptida C menilai sekresi; antibodi sel pulau menilai autoimunitas DM tipe 1.",
    "sources": [
     {
      "kind": "html",
@@ -17454,7 +17454,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. Epinefrin merupakan hormon antagonis/inhibitor kerja insulin yang menghambat sekresi insulin dan merangsang glikogenolisis serta glukoneogenesis sehingga meningkatkan glukosa darah.",
+   "explanation": "**Kenapa benar:** Epinefrin menghambat sekresi insulin dan merangsang glikogenolisis serta glukoneogenesis, sehingga bekerja sebagai antagonis insulin dan dapat menaikkan glukosa.\n**Opsi lain:** antibodi reseptor TSH menimbulkan Graves; GADA dan HLA DR menandai autoimun DM tipe 1; gangguan mobilisasi GLUT 4 adalah mekanisme resistensi insulin, bukan inhibitor hormonal.",
    "sources": [
     {
      "kind": "html",
@@ -17504,7 +17504,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. Keberadaan autoantibodi sel pulau Langerhans seperti Islet Cell Antibody (ICA) positif (atau GADA positif) mengonfirmasi etiologi autoimun pada Diabetes Mellitus tipe 1.",
+   "explanation": "**Kenapa benar:** Islet Cell Antibody positif menunjukkan autoimunitas terhadap sel beta pulau pankreas, ciri DM tipe 1.\n**Opsi lain:** GADA dan HLA DR yang negatif tidak mendukung tipe 1; albumin glikat 18 persen dan A1c 6,5 persen hanya menunjukkan hiperglikemia, bukan penyebab autoimun.",
    "sources": [
     {
      "kind": "html",
@@ -17550,7 +17550,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. C-peptide dilepaskan dalam jumlah ekuimolar bersama insulin endogen dari proinsulin sel beta pankreas sehingga digunakan untuk menilai kapasitas sekresi atau defisiensi insulin endogen.",
+   "explanation": "**Kenapa benar:** Peptida C dilepaskan sama banyak dengan insulin saat proinsulin dipecah, sehingga kadarnya menggambarkan sekresi atau kekurangan insulin endogen.\n**Opsi lain:** resistensi insulin dinilai dengan HOMA-IR; autoimunitas seluler dengan antibodi sel pulau; diagnosis tipe 2 tidak bergantung pada peptida C saja.",
    "sources": [
     {
      "kind": "html",
@@ -17600,7 +17600,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. Keunggulan utama Point-of-Care Testing (POCT) adalah pemeriksaan dapat dilakukan langsung di samping pasien (bedside) dengan sampel darah minimal dan hasil yang cepat.",
+   "explanation": "**Kenapa benar:** POCT (point-of-care testing) dilakukan di dekat pasien dengan sampel sedikit dan hasil cepat, tanpa transportasi ke laboratorium.\n**Opsi lain:** POCT tetap perlu kalibrasi dan kontrol kualitas; sampel yang dipakai sedikit; tenaga terlatih tetap diperlukan tetapi tidak harus ahli; waktunya singkat.",
    "sources": [
     {
      "kind": "html",
@@ -17650,7 +17650,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. Karena mengukur glikasi protein albumin serum (bukan hemoglobin eritrosit), albumin glikat tidak dipengaruhi oleh kelainan usia eritrosit seperti anemia hemolitik atau hemoglobinopati.",
+   "explanation": "**Kenapa benar:** Albumin glikat mengukur glikasi albumin serum, bukan hemoglobin, sehingga tidak dipengaruhi umur eritrosit pada anemia hemolitik atau hemoglobinopati.\n**Opsi lain:** albumin glikat belum terstandardisasi sebaik HbA1c; kadarnya dipengaruhi hipertiroid, steroid, dan sindrom nefrotik karena metabolisme albumin berubah.",
    "sources": [
     {
      "kind": "html",
@@ -17700,7 +17700,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. Hipertiroidisme meningkatkan metabolisme basal dan sensitivitas simpatis sehingga menimbulkan penurunan berat badan, takikardia/palpitasi, serta eksoftalmos (khas penyakit Graves), dengan kadar kolesterol cenderung menurun.",
+   "explanation": "**Kenapa benar:** Hipertiroid menaikkan metabolisme basal dan sensitivitas simpatis, sehingga berat badan turun, takikardia, dan eksoftalmos (khas Graves).\n**Opsi lain:** berat badan naik dan amenorea tidak khas; kolesterol cenderung turun, bukan naik; diplopia dan tremor memang muncul tetapi kolesterol tinggi tidak sesuai; defisiensi vitamin tidak khas.",
    "sources": [
     {
      "kind": "html",
@@ -36111,7 +36111,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Luka bakar dan asites keganasan menghasilkan cairan eksudat dengan kadar protein >3 g/dL, berbeda dari sirosis hati, hipoalbuminemia, dan GGK yang menghasilkan transudat.",
+   "explanation": "**Kenapa benar:** Luka bakar dan asites keganasan meningkatkan permeabilitas kapiler sehingga protein cairan melebihi 3 g/dL, ciri eksudat.\n**Opsi lain:** gagal ginjal, hipoalbuminemia, dan hipertensi portal menghasilkan transudat dengan berat jenis di bawah 1,018, Rivalta negatif, dan glukosa mendekati serum.",
    "sources": [
     {
      "kind": "pdf",
