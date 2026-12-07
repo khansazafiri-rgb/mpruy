@@ -186,7 +186,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Sel parietal di fundus lambung memompa ion H⁺ (asam) ke lumen lambung melalui \"pintu keluar terakhir\" bernama pompa proton H⁺/K⁺-ATPase. Pompa ini dirangsang oleh tiga sinyal: histamin (reseptor H2), asetilkolin (reseptor M3), dan gastrin (reseptor CCK-B).: Dalam studi preklinis: pemakaian jangka panjang karsinoma gaster.",
+   "explanation": "**Kenapa benar:** Pada studi preklinis (hewan), penekanan asam jangka panjang oleh omeprazol menaikkan gastrin, memicu hiperplasia sel ECL dan tumor karsinoid lambung. Itulah dasar pernyataan tentang tumor lambung pada pemakaian lama.\n**Opsi lain:** Omeprazol justru PPI (menghambat H+/K+-ATPase), bukan penghambat H2. Ia diberikan sebelum makan karena prodrug yang diaktifkan saat pompa proton aktif. Proteksi mukosa adalah sifat sukralfat dan bismut.",
    "sources": [
     {
      "kind": "html",
@@ -288,7 +288,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Obat antidiare dibagi menjadi dua kelompok besar. Adsorben (adsorbent antidiarrheal drugs): bekerja secara fisik di dalam lumen usus dengan menyerap (mengadsorpsi) toksin bakteri, bakteri, cairan berlebih, dan gas tanpa diserap ke dalam darah. Contohnya.",
+   "explanation": "**Kenapa benar:** Adsorben antidiare bekerja di lumen usus dengan mengikat toksin, bakteri, dan cairan: atapulgit, kaolin-pektin, dan bismut subsalisilat termasuk di dalamnya.\n**Opsi lain:** Aluminium hidroksida adalah antasida penetral asam dan bukan adsorben antidiare, walau bersifat konstipasi. Karena itu kombinasi yang memasukkan (4) tidak dipilih.",
    "sources": [
     {
      "kind": "html",
@@ -339,7 +339,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Karena obat kemoterapi merangsang pelepasan serotonin dari sel enterokromafin usus yang mengaktifkan reseptor 5-HT3 di aferen vagal dan CTZ, sedangkan dimenhidrinat bekerja pada reseptor H1 sistem vestibular.",
+   "explanation": "**Kenapa benar:** Domperidon bekerja sebagai antagonis reseptor dopamin D2 di CTZ dan saluran cerna, tanpa menembus sawar darah otak sehingga jarang menimbulkan efek ekstrapiramidal.\n**Opsi lain:** Reseptor D4 relevan untuk klozapin. Reseptor H1 adalah target dimenhidrinat dan antihistamin. Reseptor neurokinin-1 adalah target aprepitant. Reseptor serotonin 5-HT3 adalah target ondansetron.",
    "sources": [
     {
      "kind": "html",
@@ -390,7 +390,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antagonis Reseptor H2 (H2RA) — Ranitidin, Simetidin, Famotidin, Nizatidin — Memblok kompetitif reseptor H2 sel parietal → menurunkan sekresi asam lambung (terutama asam nokturnal/basal) — Simetidin: inhibitor kuat CYP450 dan bersifat antiandrogen → ginekomastia, galaktorea, impotensi. Ranitidin & famotidin jarang menimbulkan efek hormonal.",
+   "explanation": "**Kenapa benar:** Ranitidin adalah antagonis kompetitif reseptor H2 di sel parietal, sehingga menurunkan sekresi asam yang dirangsang histamin.\n**Opsi lain:** Melapisi mukosa adalah sifat sukralfat. Menghambat pompa proton adalah PPI. Netralisasi asam adalah antasida. Blokade H1 adalah antihistamin klasik.",
    "sources": [
     {
      "kind": "html",
@@ -441,7 +441,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Proton Pump Inhibitor (PPI) — Omeprazol, Lansoprazol, Esomeprazol, Pantoprazol, Rabeprazol — Prodrug (diminum sebelum makan) yang diaktifkan di lingkungan asam kanalikuli lalu menghambat enzim H⁺/K⁺-ATPase secara IREVERSIBEL → penekanan asam terkuat (>90%) — ES: hipergastrinemia kompensatorik, rebound hipersekresi HCl bila dihentikan mendadak, karsinoma/tumor gaster pada studi preklinis hewan jangka panjang, diare (risiko C. difficile), penurunan absorpsi vitamin B12 (dan Ca/Mg/Fe). Omeprazol menghambat CYP2C19 → menurunkan efektivitas Clopidogrel! Tidak menyebabkan perdarahan gaster maupun galaktorea.",
+   "explanation": "**Kenapa benar:** Eradikasi H. pylori memerlukan penekanan asam dengan PPI agar antibiotik stabil dan aktif, ditambah antibiotik (misal amoksisilin dan klaritromisin) untuk membunuh bakteri.\n**Opsi lain:** Antagonis H2 dan pelindung mukosa bukan komponen utama regimen eradikasi standar, walaupun bismut dipakai pada terapi kuadrupel.\n**Catatan:** Bismut (protektor mukosa) dipakai dalam terapi kuadrupel; kunci mengikuti regimen tripel standar.",
    "sources": [
     {
      "kind": "html",
@@ -492,7 +492,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sel parietal di fundus lambung memompa ion H⁺ (asam) ke lumen lambung melalui \"pintu keluar terakhir\" bernama pompa proton H⁺/K⁺-ATPase. Pompa ini dirangsang oleh tiga sinyal: histamin (reseptor H2), asetilkolin (reseptor M3), dan gastrin (reseptor CCK-B).",
+   "explanation": "**Kenapa benar:** Simetidin menghambat reseptor androgen dan menaikkan prolaktin, sehingga menimbulkan ginekomastia, galaktorea, dan impotensi. Efek ini khas simetidin dan tidak dimiliki ranitidin.\n**Opsi lain:** Pansitopenia sangat jarang pada simetidin dan bukan efek khas. Malaise, dispepsia, nokturia, dan flatulensi bukan efek samping yang khas untuk H2 blocker ini.",
    "sources": [
     {
      "kind": "html",
@@ -543,7 +543,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sel parietal di fundus lambung memompa ion H⁺ (asam) ke lumen lambung melalui \"pintu keluar terakhir\" bernama pompa proton H⁺/K⁺-ATPase. Pompa ini dirangsang oleh tiga sinyal: histamin (reseptor H2), asetilkolin (reseptor M3), dan gastrin (reseptor CCK-B).",
+   "explanation": "**Kenapa benar:** Omeprazol adalah PPI yang menghambat H+/K+-ATPase sel parietal secara ireversibel, efek penekanan asamnya paling kuat untuk keluhan heartburn.\n**Opsi lain:** Simetidin dan ranitidin adalah antagonis H2. Pirenzepin adalah antagonis muskarinik M1. Simetikon adalah antiflatulen yang memecah gelembung gas.",
    "sources": [
     {
      "kind": "html",
@@ -594,7 +594,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Metoklopramid (antagonis reseptor D2 sentral & perifer): bekerja sebagai antiemetik, mempercepat pengosongan lambung, dan MENINGKATKAN tekanan sfingter esofagus bawah (LES) (bukan menurunkan!) sehingga mencegah refluks asam pada GERD. Karena menembus BBB, berisiko menyebabkan sindrom ekstrapiramidal (EPS).",
+   "explanation": "**Kenapa benar:** Metoklopramid adalah antagonis D2 sentral dan perifer yang bekerja sebagai antiemetik, mempercepat pengosongan lambung, dan menaikkan tonus sfingter esofagus bawah, sehingga mengurangi refluks.\n**Opsi lain:** Pernyataan bahwa obat ini menurunkan tekanan sfingter esofagus bawah salah. Efeknya justru menaikkan tonus sfingter.",
    "sources": [
     {
      "kind": "html",
@@ -645,7 +645,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Motilitas saluran cerna dikendalikan oleh sistem saraf enterik: asetilkolin (reseptor M3) mempercepat kontraksi otot polos usus, sedangkan dopamin (reseptor D2) mengerem pelepasan asetilkolin. Jadi. Cisapride (agonis reseptor 5-HT4): merangsang pelepasan ACh di pleksus mienterikus → meningkatkan motilitas esofagus, lambung, dan tekanan LES untuk GERD.",
+   "explanation": "**Kenapa benar:** Sisaprid adalah agonis reseptor 5-HT4 yang meningkatkan pelepasan asetilkolin di pleksus mienterikus sehingga mempercepat motilitas dan pengosongan lambung, berguna pada GERD.\n**Opsi lain:** Sumatriptan adalah agonis 5-HT1B/1D untuk migrain. Fenoksibenzamin adalah penghambat alfa. Nitroprusid adalah vasodilator. Siproheptadin adalah antagonis 5-HT2 dan H1.\n**Catatan:** Sisaprid sudah ditarik dari peredaran di banyak negara karena risiko perpanjangan QT.",
    "sources": [
     {
      "kind": "html",
@@ -696,7 +696,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Ergotamin memiliki absorpsi oral yang terbatas. Dalam kombinasi yang dibahas soal, kafein dapat meningkatkan absorpsi ergotamin sehingga jumlah obat yang tersedia untuk bekerja bertambah. Ini merupakan contoh interaksi pada tahap farmakokinetik; efek tersebut perlu dibedakan dari perubahan metabolisme atau penghambatan reseptor secara langsung.",
+   "explanation": "**Kenapa benar:** Ergotamin diserap buruk dari saluran cerna. Kafein menaikkan absorpsinya dan juga memperkuat kerja analgesiknya sehingga dosis ergotamin bisa lebih kecil.\n**Opsi lain:** Kafein tidak mempercepat eliminasi ergotamin. Tidak mencegah mual pada fase prodromal dan tidak mencegah serangan berikutnya (itu tujuan profilaksis).",
    "sources": [
     {
      "kind": "html",
@@ -747,7 +747,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Proton Pump Inhibitor (PPI) — Omeprazol, Lansoprazol, Esomeprazol, Pantoprazol, Rabeprazol — Prodrug (diminum sebelum makan) yang diaktifkan di lingkungan asam kanalikuli lalu menghambat enzim H⁺/K⁺-ATPase secara IREVERSIBEL → penekanan asam terkuat (>90%) — ES: hipergastrinemia kompensatorik, rebound hipersekresi HCl bila dihentikan mendadak, karsinoma/tumor gaster pada studi preklinis hewan jangka panjang, diare (risiko C. difficile), penurunan absorpsi vitamin B12 (dan Ca/Mg/Fe). Omeprazol menghambat CYP2C19 → menurunkan efektivitas Clopidogrel! Tidak menyebabkan perdarahan gaster maupun galaktorea.",
+   "explanation": "**Kenapa benar:** Pada tukak kambuhan yang diduga akibat H. pylori, penekanan asam kuat dengan omeprazol, antagonis H2, dan bismut (yang punya aktivitas terhadap H. pylori dan melindungi mukosa) menjadi kombinasi terbaik di antara pilihan.\n**Opsi lain:** Antasida hanya meredakan gejala. Kombinasi dengan metronidazol atau amoksisilin tanpa PPI kurang efektif.\n**Catatan:** Regimen eradikasi baku adalah PPI + dua antibiotik; kombinasi pada kunci tidak memuat antibiotik selain bismut. Kunci mengikuti sumber.",
    "sources": [
     {
      "kind": "html",
@@ -798,7 +798,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pencahar pelumas seperti minyak mineral membantu melunakkan atau melumasi feses agar lebih mudah dikeluarkan, berbeda dari pencahar stimulan yang terutama meningkatkan aktivitas usus. Nama minyak harus dibaca cermat karena minyak jarak atau castor oil mempunyai mekanisme stimulan. Menyamakan semua jenis minyak sebagai satu golongan dapat menimbulkan salah konsep.",
+   "explanation": "**Kenapa benar:** Minyak zaitun adalah pencahar pelumas (emolien) yang melunakkan feses dengan melapisinya, bukan menaikkan peristaltik.\n**Opsi lain:** Bisakodil adalah stimulan yang langsung merangsang pleksus usus. Garam magnesium bersifat osmotik dan menarik air sehingga meregangkan usus. Metilselulosa adalah pembentuk massa yang merangsang peristaltik lewat distensi. Laktulosa adalah pencahar osmotik.",
    "sources": [
     {
      "kind": "html",
@@ -849,7 +849,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Obat antidiare dibagi menjadi dua kelompok besar. Kaolin-pektin = menyerap toksin, bakteri, gas; Activated charcoal (norit) = kegawatan keracunan obat. Dalam soal ini, pilihan yang sesuai adalah Kaolin pektin.",
+   "explanation": "**Kenapa benar:** Kaolin-pektin adalah adsorben yang mengikat toksin, bakteri, dan gas di lumen usus.\n**Opsi lain:** Papaverin adalah spasmolitik otot polos. Loperamid dan difenoksilat adalah agonis opioid yang menurunkan motilitas. Dantron adalah pencahar stimulan.",
    "sources": [
     {
      "kind": "html",
@@ -900,7 +900,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Obat antidiare dibagi menjadi dua kelompok besar. Karbon aktif (activated charcoal / norit): adsorben terkuat dengan luas permukaan sangat besar, dipakai khusus untuk mengatasi kegawatan keracunan obat per oral agar racun tidak terserap usus.",
+   "explanation": "**Kenapa benar:** Karbon aktif (norit) adalah adsorben terkuat dengan luas permukaan besar, dipakai pada keracunan obat oral untuk mengikat racun sebelum diserap.\n**Opsi lain:** Loperamid menekan motilitas dan tidak mengikat racun. Atapulgit dan kaolin-pektin adalah adsorben lemah untuk diare biasa. Garam magnesium adalah pencahar osmotik.",
    "sources": [
     {
      "kind": "html",
@@ -951,7 +951,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antasida (basa lemah) — Magnesium hidroksida (diare), Aluminium hidroksida (konstipasi), Kalsium karbonat, Natrium bikarbonat — Menetralkan asam HCl di lumen lambung secara kimiawi (basa + asam → garam + air) — Cepat meredakan nyeri ulu hati. Sering dikombinasi Alginat untuk membentuk lapisan busa pelindung guna meningkatkan pertahanan mukosa.",
+   "explanation": "**Kenapa benar:** Keluhan nyeri ulu hati dengan pola makan tidak teratur dan makanan pedas sesuai dispepsia atau tukak. Antagonis H2, antasida, dan PPI menurunkan atau menetralkan asam sehingga meredakan gejala.\n**Opsi lain:** Asam mefenamat adalah NSAID yang menghambat prostaglandin pelindung mukosa sehingga memperberat iritasi lambung dan tidak dipilih.",
    "sources": [
     {
      "kind": "html",
@@ -1002,7 +1002,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Pencahar pelumas seperti minyak mineral membantu melunakkan atau melumasi feses agar lebih mudah dikeluarkan, berbeda dari pencahar stimulan yang terutama meningkatkan aktivitas usus. Nama minyak harus dibaca cermat karena minyak jarak atau castor oil mempunyai mekanisme stimulan. Menyamakan semua jenis minyak sebagai satu golongan dapat menimbulkan salah konsep.",
+   "explanation": "**Kenapa benar:** Minyak zaitun adalah pencahar pelumas (emolien) yang melunakkan feses dengan melapisinya, bukan menaikkan peristaltik.\n**Opsi lain:** Bisakodil adalah stimulan yang langsung merangsang pleksus usus. Garam magnesium bersifat osmotik dan menarik air sehingga meregangkan usus. Metilselulosa adalah pembentuk massa yang merangsang peristaltik lewat distensi. Laktulosa adalah pencahar osmotik.",
    "sources": [
     {
      "kind": "html",
@@ -1053,7 +1053,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Obat antidiare dibagi menjadi dua kelompok besar. Kaolin-pektin = menyerap toksin, bakteri, gas; Activated charcoal (norit) = kegawatan keracunan obat. Dalam soal ini, pilihan yang sesuai adalah Kaolin pektin.",
+   "explanation": "**Kenapa benar:** Kaolin-pektin adalah adsorben yang mengikat toksin, bakteri, dan gas di lumen usus.\n**Opsi lain:** Papaverin adalah spasmolitik otot polos. Loperamid dan difenoksilat adalah agonis opioid yang menurunkan motilitas. Dantron adalah pencahar stimulan.",
    "sources": [
     {
      "kind": "html",
@@ -1104,7 +1104,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Distribusi & ekskresi: minosiklin mencapai kadar sangat tinggi di air mata dan air liur (cocok untuk eradikasi karier meningokokus). Doksisiklin dan tigesiklin diekskresi dominan di empedu (aman pada gagal ginjal). Tetrasiklin menembus plasenta dan ASI lalu mengikat kalsium di tulang dan gigi yang sedang tumbuh → kontraindikasi pada kehamilan dan anak < 8 tahun.",
+   "explanation": "**Kenapa benar:** Laktulosa adalah disakarida yang dipecah bakteri kolon menjadi asam, menurunkan pH, dan mengubah amonia menjadi amonium yang tidak diserap, sehingga mencegah ensefalopati hepatik dan menurunkan kadar amonia darah.\n**Opsi lain:** Laktulosa tidak mencegah pecahnya varises (itu tugas penyekat beta atau ligasi). Juga tidak menghentikan melena karena perdarahan saluran cerna bukan sasarannya.",
    "sources": [
     {
      "kind": "html",
@@ -1155,7 +1155,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Antasida (basa lemah) — Magnesium hidroksida (diare), Aluminium hidroksida (konstipasi), Kalsium karbonat, Natrium bikarbonat — Menetralkan asam HCl di lumen lambung secara kimiawi (basa + asam → garam + air) — Cepat meredakan nyeri ulu hati. Sering dikombinasi Alginat untuk membentuk lapisan busa pelindung guna meningkatkan pertahanan mukosa.",
+   "explanation": "**Kenapa benar:** Alginat bereaksi dengan asam lambung membentuk gel kental seperti rakit di atas isi lambung yang menghalangi refluks asam ke esofagus, sehingga meningkatkan pertahanan mukosa esofagus.\n**Opsi lain:** Pengurangan gas adalah fungsi simetikon. Alginat tidak membunuh bakteri. Pengurangan produksi asam adalah kerja PPI atau H2 blocker, bukan alginat.",
    "sources": [
     {
      "kind": "html",
@@ -1206,7 +1206,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Sel parietal di fundus lambung memompa ion H⁺ (asam) ke lumen lambung melalui \"pintu keluar terakhir\" bernama pompa proton H⁺/K⁺-ATPase. Pompa ini dirangsang oleh tiga sinyal: histamin (reseptor H2), asetilkolin (reseptor M3), dan gastrin (reseptor CCK-B). Nyeri ulu hati / dispepsia: gunakan Ranitidin, Antasida, atau Omeprazol — hindari OAINS seperti asam mefenamat karena memperberat iritasi mukosa lambung!",
+   "explanation": "**Kenapa benar:** Tukak kambuhan umumnya terkait H. pylori sehingga membutuhkan PPI (omeprazol) bersama antibiotik (amoksisilin), ditambah antagonis H2 untuk menekan asam.\n**Opsi lain:** Antasida hanya meredakan gejala. Ranitidin + metronidazol atau antasida + amoksisilin tidak memuat PPI. Antasida + omeprazol tanpa antibiotik tidak membasmi bakteri.",
    "sources": [
     {
      "kind": "html",
@@ -1257,7 +1257,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hyoscine (Hyoscine-N-butylbromide / butilskopolamin): spasmolitik yang merupakan antagonis reseptor kolinergik M3 di saluran cerna → menurunkan tonus otot polos dinding usus dan meredakan nyeri kolik perut. Karena berbentuk amina kuartener (butilskopolamin), tidak menembus sawar darah otak (BBB) sehingga efek samping SSP minimal!",
+   "explanation": "**Kenapa benar:** Hiosin (butilskopolamin) adalah antagonis muskarinik yang merelaksasi otot polos usus sehingga meredakan nyeri kolik.\n**Opsi lain:** Karbakol, pilokarpin, dan metakolin adalah agonis kolinergik yang justru menambah kontraksi dan motilitas. Pirenzepin adalah antagonis M1 selektif untuk tukak, bukan spasmolitik.",
    "sources": [
     {
      "kind": "html",
@@ -1308,7 +1308,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Alergi pada pengemudi mobil: pengemudi tidak boleh mengantuk! Pilih antihistamin H1 generasi 2 (non-sedatif) yang tidak menembus BBB, yaitu Loratadine. (Siklizin, prometazin, difenhidramin, dan hidroksizin semuanya generasi 1 yang bikin mengantuk berat!).",
+   "explanation": "**Kenapa benar:** Loratadin adalah antihistamin H1 generasi kedua yang sedikit menembus sawar darah otak sehingga hampir tidak membuat mengantuk, penting untuk pasien yang akan menyetir.\n**Opsi lain:** Siklizin, prometazin, difenhidramin, dan hidroksizin adalah generasi pertama yang menembus otak dan menimbulkan sedasi.",
    "sources": [
     {
      "kind": "html",
@@ -1359,7 +1359,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Motilitas saluran cerna dikendalikan oleh sistem saraf enterik: asetilkolin (reseptor M3) mempercepat kontraksi otot polos usus, sedangkan dopamin (reseptor D2) mengerem pelepasan asetilkolin. Jadi. Untuk mempercepat gerakan lambung pada GERD / gastroparesis (prokinetik), kita memblok rem dopamin (metoklopramid, domperidon) atau mengaktifkan reseptor 5-HT4 yang memicu pelepasan asetilkolin (cisapride).",
+   "explanation": "**Kenapa benar:** Sisaprid adalah agonis reseptor 5-HT4 yang meningkatkan pelepasan asetilkolin di pleksus mienterikus sehingga mempercepat motilitas dan pengosongan lambung, berguna pada GERD.\n**Opsi lain:** Sumatriptan adalah agonis 5-HT1B/1D untuk migrain. Fenoksibenzamin adalah penghambat alfa. Nitroprusid adalah vasodilator. Siproheptadin adalah antagonis 5-HT2 dan H1.\n**Catatan:** Sisaprid sudah ditarik dari peredaran di banyak negara karena risiko perpanjangan QT.",
    "sources": [
     {
      "kind": "html",
@@ -1410,7 +1410,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hyoscine (Hyoscine-N-butylbromide / butilskopolamin): spasmolitik yang merupakan antagonis reseptor kolinergik M3 di saluran cerna → menurunkan tonus otot polos dinding usus dan meredakan nyeri kolik perut. Karena berbentuk amina kuartener (butilskopolamin), tidak menembus sawar darah otak (BBB) sehingga efek samping SSP minimal!",
+   "explanation": "**Kenapa benar:** Hiosin adalah antagonis reseptor muskarinik M3 yang menurunkan tonus otot polos usus sehingga menjadi spasmolitik.\n**Opsi lain:** Butilbromida bersifat amonium kuaterner yang tidak menembus sawar darah otak, sehingga pernyataan (4) salah.",
    "sources": [
     {
      "kind": "html",
@@ -1461,7 +1461,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antasida (basa lemah) — Magnesium hidroksida (diare), Aluminium hidroksida (konstipasi), Kalsium karbonat, Natrium bikarbonat — Menetralkan asam HCl di lumen lambung secara kimiawi (basa + asam → garam + air) — Cepat meredakan nyeri ulu hati. Sering dikombinasi Alginat untuk membentuk lapisan busa pelindung guna meningkatkan pertahanan mukosa.",
+   "explanation": "**Kenapa benar:** Obat berefek basa untuk nyeri ulu hati adalah antasida, dan magnesium hidroksida menetralkan asam lambung dengan reaksi basa-asam.\n**Opsi lain:** Natrium fosfat adalah pencahar osmotik. Kalium karbonat, kalium nitrat, dan natrium klorida tidak dipakai sebagai antasida.",
    "sources": [
     {
      "kind": "html",
@@ -1512,7 +1512,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "GERD (rasa panas terbakar di ulu hati menjalar ke dada/leher, mulut asam, mual/muntah, batuk kronis karena refluks asam): terapi meliputi PPI (paling efektif), Antasida, serta Prokinetik / Antiemetik bila ada mual-muntah. Batuk pada GERD disebabkan refluks asam sehingga bukan diterapi ekspektoran atau antitusif!",
+   "explanation": "**Kenapa benar:** Omeprazol adalah PPI yang menghambat H+/K+-ATPase sel parietal secara ireversibel, efek penekanan asamnya paling kuat untuk keluhan heartburn.\n**Opsi lain:** Simetidin dan ranitidin adalah antagonis H2. Pirenzepin adalah antagonis muskarinik M1. Simetikon adalah antiflatulen yang memecah gelembung gas.",
    "sources": [
     {
      "kind": "html",
@@ -1563,7 +1563,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Alkaloid dari tanaman: Atropin sulfat adalah contoh klasik alkaloid asal tumbuhan (Atropa belladonna). (Neomisin = antibiotik mikroorganisme; KI & MgSO₄ = mineral; digitalis = glikosida jantung, bukan alkaloid).",
+   "explanation": "**Kenapa benar:** Atropin adalah alkaloid dari Atropa belladonna, contoh klasik alkaloid tumbuhan.\n**Opsi lain:** Neomisin adalah antibiotik dari mikroorganisme. Kalium iodida dan magnesium sulfat adalah mineral. Digitalis adalah glikosida jantung, bukan alkaloid.",
    "sources": [
     {
      "kind": "html",
@@ -1614,7 +1614,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antagonis Reseptor H2 (H2RA) — Ranitidin, Simetidin, Famotidin, Nizatidin — Memblok kompetitif reseptor H2 sel parietal → menurunkan sekresi asam lambung (terutama asam nokturnal/basal) — Simetidin: inhibitor kuat CYP450 dan bersifat antiandrogen → ginekomastia, galaktorea, impotensi. Ranitidin & famotidin jarang menimbulkan efek hormonal.",
+   "explanation": "**Kenapa benar:** Simetidin menghambat reseptor androgen dan menaikkan prolaktin, sehingga menimbulkan ginekomastia, galaktorea, dan impotensi. Efek ini khas simetidin dan tidak dimiliki ranitidin.\n**Opsi lain:** Pansitopenia sangat jarang pada simetidin dan bukan efek khas. Malaise, dispepsia, nokturia, dan flatulensi bukan efek samping yang khas untuk H2 blocker ini.",
    "sources": [
     {
      "kind": "html",
@@ -1665,7 +1665,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Overdosis Aspirin / Salisilisme berat: aspirin dosis toksik melepaskan fosforilasi oksidatif mitokondria dan mengganggu asam-basa sehingga menimbulkan trias khas: hipertermia, asidosis metabolik, dan koma (disertai tinitus dan hiperventilasi pada tahap awal). (Bandingkan: gagal hati fulminan = parasetamol; anemia aplastik = kloramfenikol; sindrom Reye = aspirin pada anak infeksi virus).",
+   "explanation": "**Kenapa benar:** Dosis toksik salisilat mengurai fosforilasi oksidatif sehingga panas meningkat (hipertermia), asidosis metabolik, dan koma, disertai tinitus dan hiperventilasi.\n**Opsi lain:** Ruam, nefritis interstisial, dan gagal ginjal akut mengarah ke reaksi obat lain. Supresi sumsum tulang khas kloramfenikol. Disfungsi hati dengan ensefalopati dan gagal hati fulminan khas parasetamol atau toksisitas hati lain.",
    "sources": [
     {
      "kind": "html",
@@ -1716,7 +1716,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antagonis Dopamin (D2) — Metoklopramid, Domperidon, Proklorperazin — Reseptor D2 di CTZ & saluran cerna — Mual muntah umum & GERD. Metoklopramid menembus BBB (risiko EPS); Domperidon hampir tidak menembus BBB (EPS sangat jarang).",
+   "explanation": "**Kenapa benar:** Domperidon memblokir reseptor dopamin D2 di CTZ yang berada di luar sawar darah otak, sehingga antiemetik dan prokinetik tanpa efek ekstrapiramidal yang bermakna.\n**Opsi lain:** Skopolamin adalah antikolinergik muskarinik. Dronabinol adalah kanabinoid. Prometazin adalah antihistamin H1. Klorpromazin juga memblok D2 tetapi menembus otak dan bersifat antipsikotik, bukan obat mual rutin.\n**Catatan:** Klorpromazin juga antagonis dopamin; kunci memilih domperidon sebagai antiemetik selektif.",
    "sources": [
     {
      "kind": "html",
@@ -1767,7 +1767,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kalsium polikarbofil (calcium polycarbophil) melepaskan ion Ca²⁺ di saluran cerna. Bila diminum bersamaan dengan tetrasiklin, ion Ca²⁺ akan mengkelasi tetrasiklin dan menggagalkan penyerapannya (sehingga tidak boleh diberikan bersama!).",
+   "explanation": "**Kenapa benar:** Polikarbofil kalsium melepaskan ion kalsium di saluran cerna yang mengkelat tetrasiklin dan menggagalkan absorpsinya, sehingga tidak boleh diberikan bersama.\n**Opsi lain:** Sena adalah stimulan, laktulosa dan sorbitol adalah osmotik, dan tidak mengandung kation pengkelat.\n**Catatan:** Kalsium dokusat juga mengandung kalsium sehingga ikut ambigu; kunci memilih polikarbofil kalsium.",
    "sources": [
     {
      "kind": "html",
@@ -1818,7 +1818,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Antihistamin H1 (gen 1) — Dimenhidrinat (Antimo), Difenhidramin, Prometazin — Reseptor H1 (& muskarinik) di sistem vestibular — Mabuk perjalanan & vertigo. Dimenhidrinat = antiemetik bebas terbatas (OTC) yang dapat dibeli tanpa resep di apotek!",
+   "explanation": "**Kenapa benar:** Dimenhidrinat (antihistamin H1 generasi pertama) menekan sistem vestibular dan termasuk obat bebas terbatas yang dapat dibeli tanpa resep untuk mabuk perjalanan.\n**Opsi lain:** Domperidon, flufenazin, skopolamin, dan prometazin umumnya perlu resep atau lebih terbatas peredarannya.\n**Catatan:** Dimenhidrinat menimbulkan kantuk, padahal pasien adalah sopir bus; kunci mengikuti aspek bebas beli.",
    "sources": [
     {
      "kind": "html",
@@ -1869,7 +1869,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "GERD (rasa panas terbakar di ulu hati menjalar ke dada/leher, mulut asam, mual/muntah, batuk kronis karena refluks asam): terapi meliputi PPI (paling efektif), Antasida, serta Prokinetik / Antiemetik bila ada mual-muntah. Batuk pada GERD disebabkan refluks asam sehingga bukan diterapi ekspektoran atau antitusif!",
+   "explanation": "**Kenapa benar:** GERD memerlukan penekanan asam (PPI, paling efektif), antasida untuk gejala cepat, dan antiemetik atau prokinetik untuk mual muntah dan pengosongan lambung.\n**Opsi lain:** Ekspektoran dan antitusif tidak mengobati penyebab batuk kronis karena refluks asam. Batuk membaik bila refluks terkontrol, jadi pernyataan (4) tidak dipilih.",
    "sources": [
     {
      "kind": "html",
@@ -1920,7 +1920,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "GERD (rasa panas terbakar di ulu hati menjalar ke dada/leher, mulut asam, mual/muntah, batuk kronis karena refluks asam): terapi meliputi PPI (paling efektif), Antasida, serta Prokinetik / Antiemetik bila ada mual-muntah. Batuk pada GERD disebabkan refluks asam sehingga bukan diterapi ekspektoran atau antitusif!",
+   "explanation": "**Kenapa benar:** GERD memerlukan penekanan asam (PPI, paling efektif), antasida untuk gejala cepat, dan antiemetik atau prokinetik untuk mual muntah dan pengosongan lambung.\n**Opsi lain:** Ekspektoran dan antitusif tidak mengobati penyebab batuk kronis karena refluks asam. Batuk membaik bila refluks terkontrol, jadi pernyataan (4) tidak dipilih.",
    "sources": [
     {
      "kind": "html",
@@ -1971,7 +1971,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Antagonis Dopamin (D2) — Metoklopramid, Domperidon, Proklorperazin — Reseptor D2 di CTZ & saluran cerna — Mual muntah umum & GERD. Metoklopramid menembus BBB (risiko EPS); Domperidon hampir tidak menembus BBB (EPS sangat jarang).",
+   "explanation": "**Kenapa benar:** Domperidon memblokir reseptor dopamin D2 di CTZ yang berada di luar sawar darah otak, sehingga antiemetik dan prokinetik tanpa efek ekstrapiramidal yang bermakna.\n**Opsi lain:** Skopolamin adalah antikolinergik muskarinik. Dronabinol adalah kanabinoid. Prometazin adalah antihistamin H1. Klorpromazin juga memblok D2 tetapi menembus otak dan bersifat antipsikotik, bukan obat mual rutin.\n**Catatan:** Klorpromazin juga antagonis dopamin; kunci memilih domperidon sebagai antiemetik selektif.",
    "sources": [
     {
      "kind": "html",
@@ -2022,7 +2022,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Antagonis Reseptor H2 (H2RA) — Ranitidin, Simetidin, Famotidin, Nizatidin — Memblok kompetitif reseptor H2 sel parietal → menurunkan sekresi asam lambung (terutama asam nokturnal/basal) — Simetidin: inhibitor kuat CYP450 dan bersifat antiandrogen → ginekomastia, galaktorea, impotensi. Ranitidin & famotidin jarang menimbulkan efek hormonal.",
+   "explanation": "**Kenapa benar:** Simetidin dan ranitidin menekan sekresi asam dengan memblok H2, sedangkan lansoprazol dan omeprazol menghambat pompa proton, sehingga keempatnya menurunkan sekresi asam lambung.\n**Opsi lain:** Tidak ada yang salah: seluruhnya bekerja pada sel parietal, hanya mekanisme berbeda.",
    "sources": [
     {
      "kind": "html",
