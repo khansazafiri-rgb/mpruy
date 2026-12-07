@@ -1,6 +1,6 @@
 import clsx from 'clsx';
 import {
-  FlaskConical, Bell, BookOpen, CalendarDays, ClipboardList, ChevronDown, History, Home, LayoutDashboard, LogOut, Menu, MessageCircle, School, Stethoscope, Trophy, TrendingUp, User, X,
+  FlaskConical, Bell, BookOpen, BookMarked, CalendarDays, ClipboardList, ChevronDown, History, Home, LayoutDashboard, LogOut, Menu, MessageCircle, School, Stethoscope, Trophy, TrendingUp, User, X,
 } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
@@ -17,6 +17,7 @@ import ScrollableNav from './ScrollableNav';
 const ALL_NAV = [
   { to: '/beranda', label: 'Beranda', short: 'Beranda', icon: Home },
   { to: '/mata-kuliah', label: 'Mata kuliah', short: 'Matkul', icon: BookOpen },
+  { to: '/catatan-dm', label: 'Catatan Dokter Muda', desk: 'Catatan DM', icon: BookMarked, noBottom: true },
   { to: '/simulasi-dokter', label: 'Simulasi dokter', desk: 'Simulasi', icon: Stethoscope, noBottom: true },
   { to: '/anatomy', label: 'Human Anatomy', icon: FlaskConical, noBottom: true },
   { to: '/lab', label: 'MEDCOEL Lab', desk: 'Lab', icon: FlaskConical, noBottom: true },
