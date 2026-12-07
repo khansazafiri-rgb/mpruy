@@ -34931,7 +34931,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penanda tumor membantu evaluasi tertentu dan pemantauan, tetapi banyak yang tidak cukup spesifik untuk memastikan kanker sendirian. Beta-hCG diproduksi oleh sel sinsitiotrofoblas sehingga kadar tinggi pada wanita tidak hamil sangat mengarah pada koriokarsinoma.",
+   "explanation": "**Kenapa benar:** Beta-hCG normalnya dibuat sel sinsitiotrofoblas plasenta; pada wanita tidak hamil, kadar tinggi berarti ada jaringan trofoblas ganas yang memproduksinya, yaitu koriokarsinoma.\n**Opsi lain:** karsinoma pankreas ditandai CA 19-9, payudara CA 15-3, ovarium epitelial CA-125, dan small cell lung carcinoma NSE; tidak ada yang menghasilkan hCG secara khas.",
    "sources": [
     {
      "kind": "pdf",
@@ -34973,7 +34973,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Beta-hCG diproduksi jaringan trofoblas dan dipakai untuk memantau penyakit trofoblastik gestasional. Kadar yang menetap tinggi atau naik kembali setelah evakuasi mola mengarah pada neoplasia trofoblastik gestasional; koriokarsinoma merupakan salah satu kemungkinan. Namun jenis histologisnya tidak dapat dipastikan hanya dengan kenaikan hCG.",
+   "explanation": "**Kenapa benar:** Setelah evakuasi mola, hCG seharusnya turun sampai tidak terdeteksi. Kadar yang tetap tinggi atau naik lagi menandakan sel trofoblas masih tumbuh, dan koriokarsinoma adalah keganasan yang berkembang dari mola.\n**Opsi lain:** karsinoma ovarium, kolon, pankreas, dan payudara tidak memproduksi hCG secara khas dan tidak berhubungan dengan mola.",
    "sources": [
     {
      "kind": "pdf",
@@ -35015,7 +35015,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "CA 19-9 dapat meningkat pada keganasan pankreas atau saluran empedu dan juga pada beberapa keganasan saluran cerna, termasuk kolorektal. Penanda ini tidak spesifik untuk satu kanker dan dapat meningkat pada kolestasis jinak. Karena itu kegunaannya harus dihubungkan dengan temuan klinis, pencitraan, dan tujuan pemantauan.",
+   "explanation": "**Kenapa benar:** CA 19-9 adalah antigen karbohidrat sialil Lewis yang meningkat terutama pada karsinoma pankreas dan kolorektal, serta kolangiokarsinoma; nilainya juga naik pada kolestasis jinak.\n**Opsi lain:** ovarium memakai CA-125, hepatoselular AFP, paru NSE atau CEA, dan payudara CA 15-3.",
    "sources": [
     {
      "kind": "pdf",
@@ -35057,7 +35057,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jawaban lengkap: Total PSA dengan hasil 4-10 ng/ml ditemui pada pasien dengan benign prostate hypertrophy (BPH). PSA dapat meningkat pada kanker prostat maupun kondisi jinak seperti pembesaran prostat. Kadar empat sampai sepuluh ng/mL merupakan rentang yang tumpang tindih, sehingga tidak memastikan keganasan. PSA density membandingkan PSA dengan volume prostat; rasio free PSA dan perubahan serial merupakan informasi tambahan, bukan penentu stadium tunggal.",
+   "explanation": "**Kenapa benar:** PSA total 4 sampai 10 ng/mL adalah zona abu-abu yang dapat ditemukan pada hiperplasia prostat jinak maupun kanker, karena PSA dibuat sel epitel prostat dan naik pada pembesaran volume.\n**Opsi lain:** persen free PSA dipakai untuk membedakan jinak dan ganas pada zona abu-abu, bukan pada kanker metastasis; density PSA membandingkan PSA dengan volume prostat, bukan menentukan stadium; velocity adalah laju kenaikan antarwaktu; sebagian besar PSA terikat protein, bukan bebas.",
    "sources": [
     {
      "kind": "pdf",
@@ -35099,7 +35099,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Penanda tumor membantu evaluasi tertentu dan pemantauan, tetapi banyak yang tidak cukup spesifik untuk memastikan kanker sendirian. Beta-hCG diproduksi oleh sel sinsitiotrofoblas sehingga kadar tinggi pada wanita tidak hamil sangat mengarah pada koriokarsinoma.",
+   "explanation": "**Kenapa benar:** Beta-hCG dibuat sel sinsitiotrofoblas; pada wanita tidak hamil kadar tinggi berarti ada jaringan trofoblas ganas, yaitu koriokarsinoma.\n**Opsi lain:** karsinoma pankreas ditandai CA 19-9, payudara CA 15-3, ovarium epitelial CA-125, dan small cell lung carcinoma NSE; tidak ada yang menghasilkan hCG secara khas.",
    "sources": [
     {
      "kind": "pdf",
@@ -35141,7 +35141,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Penanda tumor membantu evaluasi tertentu dan pemantauan, tetapi banyak yang tidak cukup spesifik untuk memastikan kanker sendirian. CEA dapat meningkat pada karsinoma kolorektal (terutama untuk pemantauan kekambuhan pascaoperasi), juga dapat meningkat pada Ca mammae dan Ca paru namun tidak selalu meningkat pada semua kasus.",
+   "explanation": "**Kenapa benar:** CEA adalah penanda yang paling sering naik pada karsinoma kolorektal, dan digunakan terutama untuk memantau kekambuhan pascaoperasi.\n**Opsi lain:** kadar tidak berkorelasi sempurna dengan stadium; histopatologi tidak menentukan nilainya; CEA dapat naik pada payudara dan paru walau tidak selalu.\n**Catatan:** kata selalu pada kunci terlalu mutlak karena sebagian kanker kolorektal memiliki CEA normal; pilihan ini dipertahankan sebagai yang paling benar di antara opsi lain yang jelas salah.",
    "sources": [
     {
      "kind": "pdf",
@@ -35183,7 +35183,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Alpha-fetoprotein atau AFP dapat meningkat pada karsinoma hepatoseluler dan digunakan sebagai bagian evaluasi atau pemantauan pada konteks yang sesuai. AFP juga dapat meningkat pada kondisi lain dan sebagian kanker hati tidak meningkatkan AFP. Diagnosis karena itu tetap memerlukan hubungan dengan risiko, pencitraan, dan temuan klinis.",
+   "explanation": "**Kenapa benar:** AFP adalah glikoprotein fetal yang dibuat kembali oleh sel hepatoma, sehingga kadarnya naik dan menjadi penanda tumor utama karsinoma hepatoselular.\n**Opsi lain:** SGOT dan SGPT menandai kerusakan hepatosit, ALP dan GGT menandai kolestasis, dan CA 19-9 menandai kanker pankreas atau saluran empedu.",
    "sources": [
     {
      "kind": "pdf",
@@ -35225,7 +35225,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Beta-hCG diproduksi jaringan trofoblas dan dipakai untuk memantau penyakit trofoblastik gestasional. Kadar yang menetap tinggi atau naik kembali setelah evakuasi mola mengarah pada neoplasia trofoblastik gestasional; koriokarsinoma merupakan salah satu kemungkinan. Namun jenis histologisnya tidak dapat dipastikan hanya dengan kenaikan hCG.",
+   "explanation": "**Kenapa benar:** Kenaikan kembali beta-hCG pada wanita tidak hamil berarti ada jaringan trofoblas aktif yang kambuh atau ganas, sehingga dicurigai koriokarsinoma.\n**Opsi lain:** karsinoma pankreas, payudara, ovarium, dan small cell lung carcinoma tidak menghasilkan hCG secara khas.",
    "sources": [
     {
      "kind": "pdf",
@@ -35267,7 +35267,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Jawaban lengkap: Pada kadar 4–10 ng/mL (mikrogram/L) dapat ditemukan pada keadaan Benign Prostatic Hyperplasia (BPH). PSA dapat meningkat pada kanker prostat maupun kondisi jinak seperti pembesaran prostat. Kadar empat sampai sepuluh ng/mL merupakan rentang yang tumpang tindih, sehingga tidak memastikan keganasan. PSA density membandingkan PSA dengan volume prostat; rasio free PSA dan perubahan serial merupakan informasi tambahan, bukan penentu stadium tunggal.",
+   "explanation": "**Kenapa benar:** PSA 4 sampai 10 ng/mL adalah zona abu-abu yang dapat ditemukan pada hiperplasia prostat jinak karena pembesaran volume meningkatkan PSA yang bocor ke sirkulasi.\n**Opsi lain:** persen free PSA dipakai untuk membedakan jinak dan ganas pada zona abu-abu, bukan wajib pada metastasis; density PSA membandingkan PSA dengan volume prostat; velocity adalah laju kenaikan antarwaktu, bukan rasio free ke total; mayoritas PSA di sirkulasi terikat protein.",
    "sources": [
     {
      "kind": "pdf",
@@ -35309,7 +35309,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Alpha-fetoprotein atau AFP dapat meningkat pada karsinoma hepatoseluler dan digunakan sebagai bagian evaluasi atau pemantauan pada konteks yang sesuai. AFP juga dapat meningkat pada kondisi lain dan sebagian kanker hati tidak meningkatkan AFP. Diagnosis karena itu tetap memerlukan hubungan dengan risiko, pencitraan, dan temuan klinis.",
+   "explanation": "**Kenapa benar:** AFP adalah glikoprotein fetal yang dibuat sel hepatoma, sehingga naik pada karsinoma hepatoselular dan menjadi penanda utamanya.\n**Opsi lain:** PSA untuk prostat, NSE untuk small cell lung dan neuroblastoma, CA 15-3 untuk payudara, dan CA 19-9 untuk pankreas atau saluran empedu.",
    "sources": [
     {
      "kind": "pdf",
@@ -35351,7 +35351,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Beta-hCG diproduksi jaringan trofoblas dan dipakai untuk memantau penyakit trofoblastik gestasional. Kadar yang menetap tinggi atau naik kembali setelah evakuasi mola mengarah pada neoplasia trofoblastik gestasional; koriokarsinoma merupakan salah satu kemungkinan. Namun jenis histologisnya tidak dapat dipastikan hanya dengan kenaikan hCG.",
+   "explanation": "**Kenapa benar:** Kenaikan kembali beta-hCG pada wanita tidak hamil berarti ada jaringan trofoblas aktif yang kambuh atau ganas, sehingga dicurigai koriokarsinoma.\n**Opsi lain:** karsinoma pankreas, payudara, ovarium, dan small cell lung carcinoma tidak menghasilkan hCG secara khas.",
    "sources": [
     {
      "kind": "pdf",
@@ -35393,7 +35393,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Penanda tumor membantu evaluasi tertentu dan pemantauan, tetapi banyak yang tidak cukup spesifik untuk memastikan kanker sendirian. CA-125 merupakan glikoprotein penanda tumor yang paling luas digunakan pada karsinoma ovarium epitelial.",
+   "explanation": "**Kenapa benar:** CA-125 adalah glikoprotein yang dibuat sel epitel selom dan paling luas dipakai sebagai penanda karsinoma ovarium epitelial untuk memantau terapi dan kekambuhan.\n**Opsi lain:** karsinoma hepatoselular ditandai AFP, pankreas CA 19-9, payudara CA 15-3, dan kolorektal CEA.",
    "sources": [
     {
      "kind": "pdf",
@@ -35435,7 +35435,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "PSA dapat meningkat pada kanker prostat maupun kondisi jinak seperti pembesaran prostat. Kadar empat sampai sepuluh ng/mL merupakan rentang yang tumpang tindih, sehingga tidak memastikan keganasan. PSA density membandingkan PSA dengan volume prostat; rasio free PSA dan perubahan serial merupakan informasi tambahan, bukan penentu stadium tunggal.",
+   "explanation": "**Kenapa benar:** PSA density membandingkan PSA dengan volume prostat; nilai di atas 0,15 menandakan PSA tinggi tidak sekadar karena prostat besar sehingga risiko keganasan lebih tinggi.\n**Opsi lain:** PSA tidak dapat menentukan stadium sendirian; velocity dihitung dari PSA total berulang, bukan free PSA tunggal; persen free PSA bukan wajib pada metastasis; kadar 4 sampai 10 ng/mL tidak pasti kanker.",
    "sources": [
     {
      "kind": "pdf",
@@ -35477,7 +35477,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penanda tumor membantu evaluasi tertentu dan pemantauan, tetapi banyak yang tidak cukup spesifik untuk memastikan kanker sendirian. Beta-hCG diproduksi oleh sel sinsitiotrofoblas sehingga kadar tinggi pada wanita tidak hamil sangat mengarah pada koriokarsinoma.",
+   "explanation": "**Kenapa benar:** Beta-hCG dibuat sel sinsitiotrofoblas; pada wanita tidak hamil kadar tinggi menandakan jaringan trofoblas ganas, yaitu koriokarsinoma.\n**Opsi lain:** karsinoma pankreas ditandai CA 19-9, payudara CA 15-3, ovarium epitelial CA-125, dan small cell lung carcinoma NSE; tidak ada yang menghasilkan hCG secara khas.",
    "sources": [
     {
      "kind": "pdf",
@@ -35519,7 +35519,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Diagnosis infeksi memerlukan pemilihan spesimen, waktu pengambilan, dan metode yang sesuai dengan perjalanan penyakit. Spesimen klinis untuk isolasi atau deteksi Leptospira adalah darah (2) dan CSF (3) pada fase septikemia minggu pertama, serta urin (1) mulai minggu kedua; bukan feses.",
+   "explanation": "**Kenapa benar:** Leptospira beredar di darah dan cairan serebrospinal pada minggu pertama (fase septikemia), lalu diekskresikan lewat urin mulai minggu kedua, sehingga darah, CSF, dan urin adalah spesimen yang sesuai fasenya.\n**Opsi lain:** feses bukan spesimen karena Leptospira tidak diekskresikan lewat saluran cerna; pernyataan yang memasukkan feses atau hanya sebagian spesimen salah.",
    "sources": [
     {
      "kind": "pdf",
@@ -35561,7 +35561,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Diagnosis infeksi memerlukan pemilihan spesimen, waktu pengambilan, dan metode yang sesuai dengan perjalanan penyakit. Komplikasi berat leptospirosis (termasuk sindrom Weil) meliputi gagal ginjal akut, perdarahan paru (pulmonary hemorrhage), meningoensefalitis, dan uveitis; bukan gastroenteritis usus primer.",
+   "explanation": "**Kenapa benar:** Leptospirosis berat (sindrom Weil) menyerang ginjal (gagal ginjal), paru (perdarahan), otak (meningoensefalitis), dan mata (uveitis) karena vaskulitis dan invasi spiroket. Gastroenteritis bukan manifestasi khas.\n**Opsi lain:** gagal ginjal, perdarahan paru, uveitis, dan meningoensefalitis semuanya komplikasi yang diketahui sehingga bukan pengecualian.",
    "sources": [
     {
      "kind": "pdf",
@@ -35603,7 +35603,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Jawaban lengkap: Anti-tissue transglutaminase (tTG) IgA. Penyakit celiac merupakan respons imun terhadap gluten pada individu rentan yang dapat merusak mukosa usus halus. Anti-tissue transglutaminase IgA membantu pemeriksaan serologi, dengan mempertimbangkan kadar IgA total dan konsumsi gluten. Fecal elastase lebih berkaitan dengan fungsi pankreas, sedangkan urea breath test menilai infeksi H. pylori.",
+   "explanation": "**Kenapa benar:** Penyakit celiac adalah respons imun terhadap gluten; antibodi anti-tissue transglutaminase IgA adalah uji serologi skrining utamanya karena tTG adalah autoantigen yang dikenali pada penyakit ini.\n**Opsi lain:** fecal elastase menilai insufisiensi pankreas, kultur feses mencari patogen, fecal nitrate bukan uji celiac, dan urea breath test mendeteksi Helicobacter pylori.",
    "sources": [
     {
      "kind": "pdf",
@@ -35645,7 +35645,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Calprotectin feses berasal terutama dari neutrofil dan meningkat pada inflamasi usus. Pemeriksaan ini membantu menilai atau memantau aktivitas inflammatory bowel disease, tetapi kenaikan tidak khusus untuk penyakit tersebut. Antibodi serologis seperti p-ANCA bukan pengganti penilaian aktivitas inflamasi pada mukosa secara langsung.",
+   "explanation": "**Kenapa benar:** Kalprotektin feses adalah protein neutrofil yang bocor ke lumen saat mukosa usus meradang, sehingga kadarnya mencerminkan aktivitas penyakit radang usus dan dipakai untuk memantaunya secara noninvasif.\n**Opsi lain:** ferritin dipengaruhi inflamasi sistemik dan zat besi, kultur feses mencari patogen, p-ANCA dan ASCA adalah serologi untuk membedakan jenis dan bukan memantau aktivitas.",
    "sources": [
     {
      "kind": "pdf",
@@ -35687,7 +35687,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Pengambilan swab saluran napas atas harus diarahkan ke lokasi lesi dengan alat steril dan visualisasi yang cukup. Lampu dan spatula lidah dapat membantu mencapai lokasi yang benar sambil mengurangi kontaminasi. Kualitas tahap pra-analitik ini menentukan apakah hasil kultur atau pemeriksaan lain mewakili daerah yang ingin diperiksa.",
+   "explanation": "**Kenapa benar:** Pengambilan spesimen saluran napas atas harus tepat sasaran dan bebas kontaminasi: swab steril menjaga sterilitas, lampu memadai dan spatula lidah memberi akses ke faring tanpa menyentuh lidah, dan lokasi radang ditentukan lebih dulu agar sampel diambil dari area yang tepat.\n**Opsi lain:** setiap pernyataan benar, sehingga jawaban yang mengabaikan salah satunya tidak lengkap.",
    "sources": [
     {
      "kind": "pdf",
@@ -35733,7 +35733,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Tahap pengambilan spesimen harus membedakan flora normal dari patogen agar hasil pemeriksaan mewakili tempat penyakit. Pungsi lumbal untuk mengambil sampel CSS dilakukan pada celah intervertebralis L3–L4 atau L4–L5 di bawah ujung konus medularis, bukan melalui vertebra torakal VT 1–2.",
+   "explanation": "**Kenapa benar:** Pungsi lumbal dilakukan di antara L3 sampai L5 di bawah ujung konus medularis agar tidak melukai sumsum tulang belakang, bukan lewat vertebra torakal 1 dan 2.\n**Opsi lain:** analisis CSS memang meliputi fisik, kimia, kultur, dan hematologi; indikasinya curiga meningitis, keganasan, dan perdarahan subaraknoid; uji kimia mencakup Nonne, Pandy, glukosa, protein; risiko pungsi adalah infeksi, perdarahan, dan nyeri kepala.",
    "sources": [
     {
      "kind": "pdf",
@@ -35775,7 +35775,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Tes Nonne dan Pandy merupakan pemeriksaan presipitasi protein cairan serebrospinal secara manual. Nonne menggunakan amonium sulfat, sedangkan Pandy menggunakan fenol; peningkatan protein menimbulkan kekeruhan. Keduanya tidak dilakukan dengan hematology analyzer, yang mempunyai prinsip dan sasaran analisis sel yang berbeda.",
+   "explanation": "**Kenapa benar:** Nonne dan Pandy adalah uji manual presipitasi protein di tabung, bukan dikerjakan oleh hematology analyzer, sehingga pernyataan itu salah.\n**Opsi lain:** keduanya mendeteksi peningkatan protein, Nonne memakai amonium sulfat jenuh, Pandy memakai fenol jenuh, dan hasil positif berupa kekeruhan atau cincin putih.",
    "sources": [
     {
      "kind": "pdf",
@@ -35817,7 +35817,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Eksudat terbentuk akibat peningkatan permeabilitas atau inflamasi dan dapat berhubungan dengan infeksi, trauma, keganasan, maupun radang steril. Protein dan selnya cenderung lebih tinggi dibanding transudat, dengan glukosa yang dapat menurun. Untuk cairan pleura, kriteria Light lebih berguna daripada hanya mengandalkan warna atau batas protein tunggal.",
+   "explanation": "**Kenapa benar:** Eksudat terjadi karena kenaikan permeabilitas kapiler akibat radang, sehingga protein dan sel keluar lebih banyak; leukosit dan protein tinggi, dan glukosa turun karena dipakai sel radang dan bakteri.\n**Opsi lain:** glukosa tinggi tidak khas eksudat; Rivalta positif benar untuk eksudat tetapi berat jenis di bawah 1,018 itu milik transudat; Rivalta negatif, protein rendah, dan sel sedikit adalah ciri transudat.",
    "sources": [
     {
      "kind": "pdf",
@@ -35859,7 +35859,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Eksudat memiliki kadar protein >3 g/dL dan terjadi akibat peningkatan permeabilitas kapiler pada kondisi seperti luka bakar, infeksi, maupun asites keganasan.",
+   "explanation": "**Kenapa benar:** Eksudat adalah cairan dengan protein di atas 3 g/dL akibat kenaikan permeabilitas kapiler, misalnya pada luka bakar, infeksi, dan asites keganasan.\n**Opsi lain:** glukosa mirip serum, Rivalta negatif, berat jenis rendah, hipoalbuminemia, gagal ginjal kronis, sirosis, dan hipertensi portal adalah penyebab transudat karena tekanan hidrostatik atau onkotik, bukan radang.",
    "sources": [
     {
      "kind": "pdf",
@@ -35901,7 +35901,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Cairan tubuh dapat terbentuk melalui perubahan tekanan atau proses inflamasi; mekanisme itu memengaruhi protein dan sel di dalamnya. Pada kecurigaan efusi pleura tuberkulosis, pemeriksaan kadar Adenosine Deaminase (ADA) cairan pleura merupakan penanda spesifik dan sensitif untuk mendukung diagnosis TB pleura.",
+   "explanation": "**Kenapa benar:** Adenosine deaminase (ADA) dilepas limfosit T yang aktif pada TB, sehingga ADA cairan pleura yang tinggi sangat sensitif dan spesifik mendukung efusi tuberkulosis.\n**Opsi lain:** sampel pleura diambil lewat torakosentesis, bukan pungsi lumbal; rasio protein pleura terhadap serum di atas 0,5 adalah kriteria eksudat, bukan transudat; protein di bawah 3 g/dL tidak menyingkirkan TB; LDH menilai eksudat, bukan khas TB.\n**Catatan:** pernyataan LDH dan protein di bawah 3 g/dL secara umum benar tetapi tidak spesifik TB; kunci ADA dipertahankan.",
    "sources": [
     {
      "kind": "pdf",
@@ -35943,7 +35943,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Eksudat terbentuk akibat peningkatan permeabilitas atau inflamasi dan dapat berhubungan dengan infeksi, trauma, keganasan, maupun radang steril. Protein dan selnya cenderung lebih tinggi dibanding transudat, dengan glukosa yang dapat menurun. Untuk cairan pleura, kriteria Light lebih berguna daripada hanya mengandalkan warna atau batas protein tunggal.",
+   "explanation": "**Kenapa benar:** Eksudat terbentuk bila permeabilitas kapiler naik, yang dapat terjadi pada infeksi, trauma, keganasan, maupun radang steril, sehingga seluruh penyebab itu benar.\n**Opsi lain:** jawaban yang memilih hanya satu penyebab tidak lengkap karena empat-empatnya sah.",
    "sources": [
     {
      "kind": "pdf",
@@ -35985,7 +35985,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Transudat terutama terjadi karena perubahan tekanan hidrostatik atau onkotik tanpa inflamasi lokal dominan. Cairannya biasanya jernih kekuningan dengan kandungan protein dan sel relatif rendah. Gambaran ini berbeda dari eksudat, tetapi klasifikasi cairan pleura tetap sebaiknya menggunakan perbandingan protein dan LDH melalui kriteria Light.",
+   "explanation": "**Kenapa benar:** Transudat terbentuk karena gangguan tekanan hidrostatik atau onkotik tanpa radang, sehingga cairannya jernih, kuning pucat, rendah protein dan sel, tidak membeku.\n**Opsi lain:** purulen, keruh kental, tenggelam pada Rivalta, dan banyak fibrin yang membeku spontan adalah ciri eksudat.",
    "sources": [
     {
      "kind": "pdf",
@@ -36027,7 +36027,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Efusi pleura tuberkulosis sering bersifat eksudatif dengan dominasi limfosit. ADA yang tinggi dapat mendukung diagnosis pada konteks yang sesuai, tetapi batas dan akurasinya bergantung populasi serta pemeriksaan. Redaksi pilihan yang menyebut beberapa rongga atau jenis sel secara tidak jelas dapat membuat lebih dari satu pernyataan tidak tepat.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Pada efusi pleura TB, ADA cairan pleura biasanya tinggi (di atas sekitar 40 U/L), dengan dominasi sel mononuklear dan kadang M. tuberculosis ditemukan; nilai ADA di bawah 40 tidak sesuai TB sehingga paling cocok sebagai pengecualian.\n**Opsi lain:** sel mononuklear dan sel plasma meningkat pada radang kronis TB, dan penemuan basil pada cairan pleura atau cairan lain adalah temuan sah.\n**Catatan:** kunci kosong dan satu opsi menyebut cairan asites; kunci yang mungkin ADA di bawah 40, verifikasi dengan sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -36069,7 +36069,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Transudat terutama terjadi karena perubahan tekanan hidrostatik atau onkotik tanpa inflamasi lokal dominan. Cairannya biasanya jernih kekuningan dengan kandungan protein dan sel relatif rendah. Gambaran ini berbeda dari eksudat, tetapi klasifikasi cairan pleura tetap sebaiknya menggunakan perbandingan protein dan LDH melalui kriteria Light.",
+   "explanation": "**Kenapa benar:** Transudat terjadi tanpa radang sehingga proteinnya rendah, di bawah 3 g/dL, dan berat jenisnya di bawah 1,018.\n**Opsi lain:** eksudat berat jenisnya di atas 1,018; pada Rivalta transudat tidak membentuk endapan awan dan tidak tenggelam; glukosa transudat hampir sama dengan serum, bukan jauh lebih rendah.",
    "sources": [
     {
      "kind": "pdf",
@@ -36153,7 +36153,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Protein memiliki muatan yang bergantung pada pH lingkungan. Saat pH mendekati titik isoelektriknya, muatan bersih berkurang sehingga tolakan antarprotein melemah dan protein lebih mudah beragregasi atau mengendap. Mekanisme ini menjelaskan presipitasi pada beberapa uji protein, bukan semata karena protein selalu bersifat asam atau basa.",
+   "explanation": "**Kenapa benar:** Pada titik isoelektrik (pH sekitar 4 sampai 5) muatan bersih protein nol sehingga tolakan antarmolekul hilang dan protein mengendap, itulah prinsip uji Rivalta dengan asam asetat.\n**Opsi lain:** sifat asam atau basa protein tidak menjelaskan presipitasi; ketidakseimbangan muatan atau gangguan metode bukan mekanismenya.",
    "sources": [
     {
      "kind": "pdf",
@@ -36195,7 +36195,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Transudat terutama terjadi karena perubahan tekanan hidrostatik atau onkotik tanpa inflamasi lokal dominan. Cairannya biasanya jernih kekuningan dengan kandungan protein dan sel relatif rendah. Gambaran ini berbeda dari eksudat, tetapi klasifikasi cairan pleura tetap sebaiknya menggunakan perbandingan protein dan LDH melalui kriteria Light.",
+   "explanation": "**Kenapa benar:** Transudat terbentuk karena gangguan tekanan tanpa radang, sehingga cairannya jernih kuning pucat dengan protein dan sel rendah.\n**Opsi lain:** purulen, kental keruh, tenggelam pekat pada Rivalta, dan hemoragik dengan bekuan spontan adalah ciri eksudat atau cairan berdarah.",
    "sources": [
     {
      "kind": "pdf",
@@ -36241,7 +36241,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Eksudat terbentuk akibat peningkatan permeabilitas atau inflamasi dan dapat berhubungan dengan infeksi, trauma, keganasan, maupun radang steril. Protein dan selnya cenderung lebih tinggi dibanding transudat, dengan glukosa yang dapat menurun. Untuk cairan pleura, kriteria Light lebih berguna daripada hanya mengandalkan warna atau batas protein tunggal.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Eksudat terbentuk bila permeabilitas kapiler naik oleh infeksi, trauma, keganasan, atau radang steril, sehingga pilihan semua penyebab itulah yang benar.\n**Opsi lain:** memilih hanya satu penyebab tidak lengkap karena keempatnya sah.\n**Catatan:** kunci kosong dan opsi yang berbunyi salah semua ambigu; kunci yang mungkin opsi semua penyebab.",
    "sources": [
     {
      "kind": "pdf",
@@ -36283,7 +36283,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Asites adalah penumpukan cairan di rongga peritoneum yang dapat menyebabkan distensi abdomen. Penyebabnya beragam, termasuk hipertensi portal, keganasan, atau infeksi. Istilah ini menjelaskan lokasi cairan; efusi pleura berada di rongga dada dan efusi perikardium berada di sekitar jantung.",
+   "explanation": "**Kenapa benar:** Penumpukan cairan serosa di rongga peritoneum membuat perut membuncit dan disebut asites, bisa dari hipertensi portal, keganasan, atau infeksi.\n**Opsi lain:** pus purulen adalah nanah, limfedema adalah pembengkakan jaringan akibat gangguan limfe, efusi pleura di rongga dada, dan efusi perikardium di selaput jantung.",
    "sources": [
     {
      "kind": "pdf",
@@ -36325,7 +36325,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Eksudat terbentuk akibat peningkatan permeabilitas atau inflamasi dan dapat berhubungan dengan infeksi, trauma, keganasan, maupun radang steril. Protein dan selnya cenderung lebih tinggi dibanding transudat, dengan glukosa yang dapat menurun. Untuk cairan pleura, kriteria Light lebih berguna daripada hanya mengandalkan warna atau batas protein tunggal.",
+   "explanation": "**Kenapa benar:** Eksudat terbentuk karena kenaikan permeabilitas kapiler oleh infeksi, trauma, keganasan, maupun radang steril, sehingga semua penyebab itu benar.\n**Opsi lain:** memilih hanya satu penyebab tidak lengkap karena keempatnya sah.",
    "sources": [
     {
      "kind": "pdf",
@@ -36367,7 +36367,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Fenomena prozone (high-dose hook effect) terjadi akibat kelebihan antibodi sehingga menghambat ikatan silang optimal dan memberikan hasil NEGATIF palsu, bukan positif palsu.",
+   "explanation": "**Kenapa benar:** Prozone terjadi bila antibodi berlebihan sehingga tiap antigen dikelilingi antibodi tanpa jembatan silang, aglutinasi tidak terlihat dan hasil negatif palsu, bukan positif palsu.\n**Opsi lain:** disebut juga hook effect, diatasi dengan pengenceran serial, dan sering pada sifilis sekunder karena titer antibodi sangat tinggi.",
    "sources": [
     {
      "kind": "pdf",
@@ -36409,7 +36409,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Prozone adalah hasil reaksi serologi yang melemah atau negatif akibat kelebihan antibodi sehingga kisi antigen-antibodi tidak terbentuk optimal. Fenomena ini dapat terjadi pada sifilis dan terungkap setelah pengenceran serum. Istilah hook effect kadang digunakan lebih luas, sehingga konteks metode perlu dibedakan dari kelebihan antigen.",
+   "explanation": "**Kenapa benar:** Prozone adalah efek pengait: antibodi berlebih menghambat ikatan silang dengan antigen sehingga aglutinasi tidak terlihat pada serum tidak diencerkan, dan dapat muncul pada sifilis sekunder yang titernya tinggi.\n**Opsi lain:** keempat pernyataan benar, sehingga jawaban yang menghilangkan salah satunya tidak lengkap.",
    "sources": [
     {
      "kind": "pdf",
@@ -36451,7 +36451,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. Splenektomi memperpanjang masa hidup eritrosit di sirkulasi sehingga paparan hemoglobin terhadap glukosa lebih lama dan menghasilkan kadar HbA1c tinggi palsu.",
+   "explanation": "**Kenapa benar:** Splenektomi memperpanjang umur eritrosit sehingga paparan hemoglobin terhadap glukosa lebih lama dan HbA1c tinggi palsu.\n**Opsi lain:** kehamilan, perdarahan kronis, dan anemia hemolitik memperpendek umur eritrosit atau menambah eritrosit muda sehingga HbA1c rendah palsu; gagal ginjal kronis dapat menurunkan atau menaikkan tergantung anemia dan karbamilasi.",
    "sources": [
     {
      "kind": "pdf",
@@ -36501,7 +36501,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. Keberadaan autoantibodi sel pulau Langerhans seperti Islet Cell Antibody (ICA) positif (atau GADA positif) mengonfirmasi etiologi autoimun pada Diabetes Mellitus tipe 1.",
+   "explanation": "**Kenapa benar:** Anak enam tahun dengan glukosa 250 mg/dL dan lemas paling mungkin diabetes tipe 1 autoimun; islet cell antibody positif menunjukkan destruksi sel beta oleh autoimun.\n**Opsi lain:** GADA dan HLA DR negatif menyingkirkan autoimun, sedangkan glycated albumin 18 persen dan HbA1c 6,5 persen hanya mengukur kontrol glukosa dan tidak menentukan penyebab.",
    "sources": [
     {
      "kind": "pdf",
@@ -36543,7 +36543,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Diabetes ditandai hiperglikemia akibat gangguan sekresi atau kerja insulin; pemeriksaan berbeda menilai kadar sesaat atau paparan glukosa jangka panjang. Sesuai kriteria ADA/PERKENI, diagnosis Diabetes Mellitus ditegakkan bila HbA1c ≥6,5%, atau glukosa puasa ≥126 mg/dL, atau glukosa 2 jam TTGO ≥200 mg/dL, atau glukosa sewaktu ≥200 mg/dL dengan gejala klasik.",
+   "explanation": "**Kenapa benar:** Diagnosis diabetes ditegakkan bila HbA1c 6,5 persen atau lebih, atau glukosa puasa 126 atau lebih, atau 2 jam setelah TTGO 200 atau lebih, atau glukosa acak 200 atau lebih dengan gejala.\n**Opsi lain:** glukosa puasa di atas 100 itu rentang prediabetes; glukosa acak di atas 149 dan 2 jam PP di atas 126 di bawah ambang diagnosis.",
    "sources": [
     {
      "kind": "pdf",
@@ -36597,7 +36597,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "HbA1c mencerminkan glikasi hemoglobin selama eritrosit berada dalam sirkulasi. Pemendekan umur eritrosit, misalnya karena hemolisis, dapat membuat nilainya lebih rendah daripada paparan glukosa yang sebenarnya; keadaan hamil dan beberapa hemoglobinopati juga memengaruhi interpretasi. Pada talasemia, efeknya bergantung bentuk penyakit, turnover, transfusi, serta metode pemeriksaan.",
+   "explanation": "**Kenapa benar:** Talasemia memperpendek umur eritrosit dan menghasilkan varian hemoglobin sehingga HbA1c rendah palsu.\n**Opsi lain:** splenektomi, anemia defisiensi besi, intoksikasi alkohol, dan intoksikasi timbal membuat HbA1c tinggi palsu karena umur eritrosit lebih panjang atau modifikasi hemoglobin.",
    "sources": [
     {
      "kind": "pdf",
@@ -36644,7 +36644,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "HbA1c mencerminkan glikasi hemoglobin selama eritrosit berada dalam sirkulasi. Pemendekan umur eritrosit, misalnya karena hemolisis, dapat membuat nilainya lebih rendah daripada paparan glukosa yang sebenarnya; keadaan hamil dan beberapa hemoglobinopati juga memengaruhi interpretasi. Pada talasemia, efeknya bergantung bentuk penyakit, turnover, transfusi, serta metode pemeriksaan.",
+   "explanation": "**Kenapa benar:** Kehamilan meningkatkan turnover eritrosit dan menurunkan glukosa puasa sehingga HbA1c rendah palsu.\n**Opsi lain:** anemia defisiensi besi, splenektomi, keracunan timbal, dan alkohol membuat HbA1c tinggi palsu.",
    "sources": [
     {
      "kind": "pdf",
@@ -36691,7 +36691,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "HbA1c mencerminkan glikasi hemoglobin selama eritrosit berada dalam sirkulasi. Pemendekan umur eritrosit, misalnya karena hemolisis, dapat membuat nilainya lebih rendah daripada paparan glukosa yang sebenarnya; keadaan hamil dan beberapa hemoglobinopati juga memengaruhi interpretasi. Pada talasemia, efeknya bergantung bentuk penyakit, turnover, transfusi, serta metode pemeriksaan.",
+   "explanation": "**Kenapa benar:** Talasemia memperpendek umur eritrosit dan menghasilkan varian hemoglobin sehingga HbA1c rendah palsu.\n**Opsi lain:** splenektomi, intoksikasi alkohol, defisiensi besi, dan intoksikasi timbal membuat HbA1c tinggi palsu.",
    "sources": [
     {
      "kind": "pdf",
@@ -36738,7 +36738,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Diagnosis demam tifoid ditegakkan melalui kenaikan titer Widal ≥4 kali lipat pada serum berpasangan (1), biakan darah/urin/feses positif Salmonella typhi (2, 3), atau uji serologi IgM anti-Salmonella positif (4).",
+   "explanation": "**Kenapa benar:** Demam tifoid ditegakkan dengan kenaikan titer aglutinin O empat kali pada serum berpasangan, atau biakan positif Salmonella Typhi dari darah, urin, atau feses, atau IgM Salmonella positif, sehingga keempat pernyataan benar.\n**Opsi lain:** jawaban yang menghilangkan salah satu pernyataan tidak lengkap karena masing-masing kriteria sah.",
    "sources": [
     {
      "kind": "pdf",
@@ -36780,7 +36780,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Antigen O9 merupakan komponen lipopolisakarida (LPS) yang spesifik dimiliki oleh Salmonella typhi (grup D).",
+   "explanation": "**Kenapa benar:** Antigen O9 adalah komponen lipopolisakarida somatik khas Salmonella grup D yang mencakup S. Typhi, sehingga menjadi dasar uji serologi.\n**Opsi lain:** O2 milik grup A, O4 milik grup B, O3 milik grup E, dan O12 adalah faktor yang juga dimiliki grup D, bukan spesifik untuk S. Typhi.",
    "sources": [
     {
      "kind": "pdf",
@@ -36822,7 +36822,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Kultur darah merupakan baku emas pemeriksaan mikrobiologi untuk menegakkan diagnosis demam tifoid (Salmonella typhi), terutama pada minggu pertama penyakit.",
+   "explanation": "**Kenapa benar:** Kasus tampak demam tifoid dengan rose spot, hepatosplenomegali, leukopenia, dan trombositopenia; baku emas diagnosis adalah biakan darah, paling sensitif pada minggu pertama.\n**Opsi lain:** kultur tinja dan urin positif lebih lambat dan kurang sensitif, sedangkan sputum dan CSS tidak sesuai tanpa gejala paru atau saraf.",
    "sources": [
     {
      "kind": "pdf",
@@ -36864,7 +36864,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Pada anak dengan diare akut 3 hari yang dicurigai infeksi enterik/demam tifoid, panel pemeriksaan laboratorium yang tepat adalah darah lengkap, kultur darah, dan kultur tinja.",
+   "explanation": "**Kenapa benar:** Anak dengan diare tiga hari dan kemungkinan infeksi enterik memerlukan darah lengkap (leukosit dan anemia), kultur darah (bakteremia), dan kultur tinja (patogen penyebab).\n**Opsi lain:** kultur urin tidak relevan untuk diare; kombinasi tanpa kultur tinja melewatkan patogen utama.",
    "sources": [
     {
      "kind": "pdf",
@@ -36906,7 +36906,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Pada pasien dengan batuk berdahak bercampur darah (curiga tuberkulosis paru atau infeksi paru bakteri), pemeriksaan dahak BTA dan pewarnaan Gram merupakan pemeriksaan prioritas utama.",
+   "explanation": "**Kenapa benar:** Batuk berdahak berdarah dengan rujukan ke poli paru mengarah ke TB paru atau infeksi bakteri paru, sehingga pemeriksaan dahak BTA dan pewarnaan Gram paling sesuai.\n**Opsi lain:** urin lengkap dan darah lengkap tidak menjawab sumber infeksi paru; kombinasi dengan keduanya menambah pemeriksaan yang tidak langsung.",
    "sources": [
     {
      "kind": "pdf",
@@ -36948,7 +36948,7 @@
     }
    ],
    "answer": null,
-   "explanation": "Salmonella memiliki antigen O yang berkaitan dengan lipopolisakarida, antigen H pada flagel, dan pada S. Typhi antigen Vi pada kapsul. Tes serologi yang menyebut H menargetkan respons terhadap flagel, sedangkan O9 berhubungan dengan kelompok antigen somatik tertentu. Penanda serologi tidak menggantikan isolasi kuman untuk membuktikan infeksi aktif.",
+   "explanation": "**Kenapa benar:** Kunci belum ditetapkan di sumber. Uji serologi Widal mendeteksi antibodi terhadap antigen O somatik (lipopolisakarida dinding sel) dan antigen H flagel, sehingga LPS adalah target antibodi O.\n**Opsi lain:** Vi terletak di kapsul dan dipakai untuk vaksin; flagel menghasilkan antigen H; istilah inti somatik atau sitoplasmik tidak sesuai istilah serologi.\n**Catatan:** kunci kosong dan istilah opsi tidak baku; kunci yang mungkin LPS, verifikasi dengan sumber.",
    "sources": [
     {
      "kind": "pdf",
@@ -36990,7 +36990,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Serologi memanfaatkan interaksi antigen dan antibodi; perbandingan keduanya memengaruhi terbentuknya reaksi yang dapat dideteksi. Pada pasien curiga demam tifoid (demam tinggi, bradikardia relatif, hepatosplenomegali, rose spot), pemeriksaan laboratorium skrining pertama yang paling disarankan di IGD adalah Darah Lengkap.",
+   "explanation": "**Kenapa benar:** Pada demam tifoid dengan leukopenia dan trombositopenia, pemeriksaan pertama yang paling mudah dan memberi petunjuk awal adalah darah lengkap.\n**Opsi lain:** urin lengkap, tinja lengkap, dan dahak tidak memberi informasi awal yang spesifik, dan hematokrit hanya bagian dari darah lengkap.",
    "sources": [
     {
      "kind": "pdf",
@@ -37032,7 +37032,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Salmonella memiliki antigen O yang berkaitan dengan lipopolisakarida, antigen H pada flagel, dan pada S. Typhi antigen Vi pada kapsul. Tes serologi yang menyebut H menargetkan respons terhadap flagel, sedangkan O9 berhubungan dengan kelompok antigen somatik tertentu. Penanda serologi tidak menggantikan isolasi kuman untuk membuktikan infeksi aktif.",
+   "explanation": "**Kenapa benar:** Antigen H adalah antigen flagel Salmonella (termasuk Paratyphi), sehingga serologi H menilai antibodi terhadap flagel.\n**Opsi lain:** antigen somatik dan dinding LPS adalah antigen O, kapsul memuat antigen Vi pada S. Typhi, dan antigen sitogenik bukan istilah baku.",
    "sources": [
     {
      "kind": "pdf",
@@ -37074,7 +37074,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Antigen Vi merupakan antigen kapsular yang dimiliki kebanyakan strain S. Typhi dan menjadi sasaran vaksin tifoid berbasis Vi. Antigen H terletak di flagel, sedangkan antigen O merupakan bagian antigen somatik lipopolisakarida. Jenis vaksin perlu diketahui karena tidak semua vaksin tifoid memiliki komposisi yang sama.",
+   "explanation": "**Kenapa benar:** Antigen Vi (virulensi) pada S. Typhi terletak di kapsul, melindungi bakteri dari fagositosis, dan menjadi dasar vaksin tifoid.\n**Opsi lain:** flagel membawa antigen H, dinding LPS dan antigen somatik adalah antigen O, dan antigen sitoplasma bukan lokasi Vi.",
    "sources": [
     {
      "kind": "pdf",
@@ -37116,7 +37116,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "TST dan IGRA menilai respons imun terhadap antigen tuberkulosis dan dapat membantu evaluasi infeksi TB, termasuk yang laten. QuantiFERON dan T-SPOT merupakan bentuk IGRA. Hasil positif tidak dengan sendirinya membedakan infeksi laten dari penyakit aktif, sehingga gejala dan pemeriksaan lain tetap perlu dievaluasi.",
+   "explanation": "**Kenapa benar:** TB laten didiagnosis dengan uji imun: tes tuberkulin (Mantoux) dan IGRA, seperti QuantiFERON-TB Gold In-Tube dan T-SPOT.TB, sehingga keempatnya sah.\n**Opsi lain:** jawaban yang menghilangkan salah satunya tidak lengkap; hasil positif tidak membedakan laten dari aktif sehingga perlu klinis dan foto toraks.",
    "sources": [
     {
      "kind": "pdf",
