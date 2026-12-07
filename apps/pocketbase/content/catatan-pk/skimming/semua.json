@@ -33,7 +33,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Pada anemia pernisiosa terjadi aklorhidria akibat atrofi sel parietal lambung dan anemia megaloblastik akibat defisiensi vitamin B12, namun keduanya sama-sama akibat kerusakan sel parietal (bukan sebab-akibat langsung satu sama lain).",
+   "explanation": "**Kenapa benar:** Pada anemia pernisiosa, antibodi menyerang sel parietal lambung sehingga terjadi atrofi gaster. Akibatnya asam lambung hilang (achlorhydria) dan faktor intrinsik tidak dibentuk, sehingga vitamin B12 tidak terserap. Defisiensi B12 mengganggu sintesis DNA → anemia megaloblastik. Pernyataan dan alasan sama-sama benar, tetapi achlorhydria bukan penyebab defisiensi B12: keduanya adalah akibat paralel dari kerusakan sel parietal. Yang memutus penyerapan B12 adalah hilangnya faktor intrinsik.\n**Opsi lain:** A salah karena hubungan sebab-akibat langsung tidak ada; C, D, dan E salah karena pernyataan dan alasan keduanya benar.",
    "sources": [
     {
      "kind": "html",
@@ -125,7 +125,7 @@
     }
    ],
    "answer": "C",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Pada anemia defisiensi besi, kadar retikulosit justru normal atau menurun (hipoproliferatif) karena sumsum tulang kekurangan besi untuk membentuk eritrosit baru.",
+   "explanation": "**Kenapa benar:** Pada anemia defisiensi besi sumsum tulang kekurangan bahan baku (besi), sehingga eritropoiesisnya hipoproliferatif: retikulosit normal atau rendah (indeks retikulosit < 2%), tidak meningkat. Retikulosit baru naik setelah besi diberikan.\n**Opsi lain (semuanya benar):** penyebab bisa asupan turun, kehilangan darah, atau kebutuhan naik; cadangan besi (feritin) habis lebih dulu, baru besi serum turun, lalu Hb turun; gambaran darah tepi hipokromik mikrositik; TIBC meningkat pada defisiensi besi tetapi normal atau turun pada anemia penyakit kronik, sehingga bisa membedakan keduanya.",
    "sources": [
     {
      "kind": "html",
@@ -175,7 +175,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Anemia megaloblastik akibat defisiensi vitamin B12/asam folat khas menunjukkan makroovalosit, neutrofil hipersegmentasi, dan eritropoiesis inefektif di sumsum tulang (1, 2, 3, dan 4 benar).",
+   "explanation": "**Kenapa benar:** Defisiensi B12 atau asam folat mengganggu sintesis DNA, sehingga pematangan inti terlambat sementara sitoplasma (sintesis RNA dan hemoglobin) tetap jalan (asinkroni inti-sitoplasma). Hasilnya: megaloblas besar di sumsum tulang dan makroovalosit di darah tepi (1), neutrofil hipersegmentasi ≥5 lobus (2), penyebabnya defisiensi B12 dan/atau folat (3). Banyak prekursor mati di sumsum sebelum keluar (hemolisis intramedular), itulah eritropoiesis inefektif (4), dengan LDH dan bilirubin indirek naik.\n**Opsi lain:** semua pilihan lain menghilangkan satu atau lebih pernyataan yang sebenarnya benar.",
    "sources": [
     {
      "kind": "html",
@@ -321,7 +321,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Anemia berarti berkurangnya kadar hemoglobin sehingga kapasitas darah membawa oksigen menurun. Pada anemia penyakit kronik, IL-6 merangsang hepar memproduksi hepsidin yang menghambat ferroportin sehingga pelepasan besi dari makrofag ke sirkulasi terhambat.",
+   "explanation": "**Kenapa benar:** Pada inflamasi kronik, IL-6 merangsang hepatosit membuat hepsidin. Hepsidin menutup/menurunkan ferroportin, sehingga besi terjebak di makrofag dan enterosit dan tidak bisa dipakai sumsum tulang: besi serum rendah, tetapi cadangan (feritin) normal atau tinggi.\n**Opsi lain:** B kurang tepat karena IL-6 dihasilkan sel imun (makrofag, limfosit), bukan hepar, dan hepar hanya menjadi targetnya; C salah, transferin masih mampu mengangkut besi, masalahnya besi tidak dilepas dari makrofag; D benar sebagai fakta (hepsidin dibuat hepatosit) tetapi tidak menjelaskan patogenesis anemianya; E salah, makrofag menahan besi karena ferroportin terhambat, bukan karena afinitas yang tinggi.",
    "sources": [
     {
      "kind": "html",

@@ -33,7 +33,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Salisilat merupakan asam lemah. Ketika urin dibuat lebih basa dalam tata laksana yang sesuai, lebih banyak salisilat berada dalam bentuk terionisasi yang sulit berdifusi kembali melalui epitel tubulus. Reabsorpsi berkurang dan ekskresi meningkat; mekanisme ini disebut urinary ion trapping, bukan peningkatan bioavailabilitas atau perubahan filtrasi sebagai tujuan utamanya.",
+   "explanation": "**Kenapa benar:** Salisilat adalah asam lemah. Natrium bikarbonat membuat urin basa, sehingga lebih banyak salisilat berada dalam bentuk terionisasi di tubulus. Bentuk ion tidak larut lemak dan tidak bisa berdifusi kembali ke darah, sehingga \"terperangkap\" di urin dan ekskresinya naik. Hal yang sama berlaku untuk obat asam lemah lain (mis. fenobarbital).\n**Opsi lain:** transpor aktif salisilat di tubulus dan biotransformasi di ginjal tidak diubah oleh pH urin; bioavailabilitas sudah ditentukan saat obat ditelan, bukan oleh urin; filtrasi glomerulus bergantung pada aliran darah ginjal dan ukuran molekul, tidak pada pH.",
    "sources": [
     {
      "kind": "html",
@@ -135,7 +135,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Eliminasi obat terjadi melalui ekskresi ginjal (filtrasi glomerulus, sekresi tubulus aktif di PCT, dan reabsorpsi pasif di tubulus distal), ekskresi bilier/feses (termasuk sirkulasi enterohepatik), serta paru (anestetik inhalasi). Klirens Total (Cl_total = Cl_hepar + Cl_ginjal + Cl_lain, slide 109–110): Volume plasma yang dibersihkan dari obat per satuan waktu (Cl = Laju eliminasi ÷ Cp).",
+   "explanation": "**Kenapa benar:** Eliminasi oleh hepar = Cl hepar ÷ Cl total × 100%. Cl total = 4,86 + 0,54 = 5,40 L/jam, sehingga 4,86 ÷ 5,40 = 0,90 = 90%. Klirens total adalah penjumlahan klirens semua organ eliminasi, dan bagian tiap organ ditentukan dari proporsinya terhadap total.\n**Opsi lain:** 20–60% muncul bila Cl ginjal dipakai sebagai pembilang atau penyebut yang salah. Cl ginjal hanya 0,54 ÷ 5,40 = 10%, jadi hepar pasti dominan.",
    "sources": [
     {
      "kind": "html",
@@ -186,7 +186,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Biotransformasi (metabolisme) berlangsung terutama di hati untuk mengubah obat lipofilik menjadi metabolit lebih polar agar mudah diekskresi (atau mengaktifkan prodrug). G6PD (Glucose-6-Phosphate Dehydrogenase) — Defisiensi enzim G6PD (polimorfisme genetik) — Klorokuin, Primakuin, Sulfonamid — Anemia hemolitik akut (sklera/kulit kuning, lemah, fatigue).",
+   "explanation": "**Kenapa benar:** G6PD menghasilkan NADPH yang menjaga glutation tetap tereduksi, yaitu pelindung eritrosit dari stres oksidatif. Obat pengoksidasi (klorokuin, primakuin, sulfonamid, dll.) pada orang dengan polimorfisme/defisiensi G6PD merusak Hb (badan Heinz) lalu menyebabkan anemia hemolitik akut dengan ikterus dan lemas.\n**Opsi lain:** N-asetiltransferase (isoniazid, hidralazin: slow acetylator → neuropati atau lupus obat); pseudokolinesterase (suksinilkolin: apnea berkepanjangan); NADH-methemoglobin reduktase (methemoglobinemia, mis. akibat dapson); glukuronosiltransferase (ikterus tanpa hemolisis, seperti sindrom Gilbert).",
    "sources": [
     {
      "kind": "html",
@@ -288,7 +288,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Air plasma: ~0,045 L/kg (~3–4 L) → obat bermolekul besar atau terikat kuat pada protein plasma (albumin) (mis. heparin, warfarin). Vd kecil seperti 8 L berarti obat bertahan di ruang vaskular/ekstrasel karena ikatan kuat dengan albumin.",
+   "explanation": "**Kenapa benar:** Vd adalah volume \"semu\" yang menghubungkan dosis dengan kadar plasma. Vd 8 L sangat kecil, mendekati ruang plasma-ekstrasel (plasma ±3 L, cairan ekstrasel ±14–16 L pada dewasa 70 kg). Obat yang terikat kuat pada albumin tertahan di pembuluh darah dan sulit masuk jaringan, sehingga Vd-nya kecil (contoh: warfarin).\n**Opsi lain:** sekuestrasi di jaringan justru membuat Vd sangat besar (puluhan sampai ratusan liter, lebih besar dari total cairan tubuh); orde nol dan jalur eliminasi (ginjal) ditentukan oleh klirens, bukan oleh Vd; gangguan fungsi ginjal tidak bisa disimpulkan dari satu nilai Vd.",
    "sources": [
     {
      "kind": "html",

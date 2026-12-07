@@ -17,7 +17,7 @@ test('all supplied HTML questions and all 883 PDF entries are accounted for', ()
     for (const q of d.questions) {
       assert.ok(!ids.has(q.id), `duplicate ID ${q.id}`);ids.add(q.id);
       assert.ok(q.stem.trim().length > 0);assert.ok(q.explanation.trim().split(/\s+/).length >= 25, `context missing ${q.id}`);
-      assert.ok(!q.explanation.includes('\n'), `not one paragraph ${q.id}`);
+      assert.ok(q.explanation.trim().split('\n').length <= 3 && q.explanation.trim().split(/\s+/).length <= 180, `explanation too long or too many lines ${q.id}`);
       assert.ok(q.sources.length > 0);
       if (!['meragukan', 'belum-dipastikan'].includes(q.status)) assert.ok(q.options.some((o) => o.label === q.answer), `invalid key ${q.id}`);
       if (mk === 'fk') assert.equal(q.exam, packet.toUpperCase());

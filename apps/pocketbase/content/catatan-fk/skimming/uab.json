@@ -33,7 +33,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Antagonis Dopamin (D2) — Metoklopramid, Domperidon, Proklorperazin — Reseptor D2 di CTZ & saluran cerna — Mual muntah umum & GERD. Metoklopramid menembus BBB (risiko EPS); Domperidon hampir tidak menembus BBB (EPS sangat jarang).",
+   "explanation": "**Kenapa benar:** Metoklopramid memblok reseptor dopamin D2 di chemoreceptor trigger zone (menekan mual-muntah) dan di saluran cerna (prokinetik). Karena menembus sawar darah otak, efek sampingnya adalah gejala ekstrapiramidal.\n**Opsi lain:** deksametason adalah kortikosteroid (adjuvan antiemesis kemoterapi); ondansetron adalah antagonis 5-HT3; skopolamin adalah antimuskarinik untuk mabuk perjalanan (jalur vestibular); aprepitant adalah antagonis reseptor NK1 (substansi P).",
    "sources": [
     {
      "kind": "html",
@@ -84,7 +84,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Penghambatan asam oleh omeprazol dapat menaikkan gastrin melalui hilangnya umpan balik asam dan dapat diikuti rebound sekresi asam setelah penghentian. Istilah “tumor gaster” pada bahan lama mencampur temuan praklinis atau asosiasi observasional dengan efek klinis yang sudah pasti. Klaim bahwa PPI langsung menyebabkan tumor pada setiap pengguna tidak dapat disimpulkan dari soal ini.",
+   "explanation": "**Kenapa benar:** Omeprazol menghambat pompa proton secara ireversibel sehingga asam sangat menurun. (1) Hipergastrinemia: umpan balik negatif asam hilang, sel G melepas gastrin lebih banyak. (2) Rebound hipersekresi asam: setelah dihentikan mendadak, sel parietal yang terpacu gastrin mengeluarkan asam berlebih. (3) Tumor gaster: ditemukan pada studi praklinis (hewan) dengan penekanan asam jangka panjang, yaitu hiperplasia sel ECL dan karsinoid; soal ini mengikuti kunci kuliah, sedangkan bukti pada manusia belum meyakinkan.\n**Opsi lain:** (4) perdarahan gaster bukan efek samping; PPI justru dipakai untuk mengobati ulkus dan perdarahan saluran cerna atas.",
    "sources": [
     {
      "kind": "html",
@@ -135,7 +135,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Obat antidiare dibagi menjadi dua kelompok besar. Golongan adsorben: atapulgit, bismut subsalisilat, kaolin-pektin (bukan aluminium hidroksida). Dalam soal ini, pilihan yang sesuai adalah (1), (2), (3).",
+   "explanation": "**Kenapa benar:** Adsorben antidiare bekerja di lumen usus: menyerap toksin bakteri, bakteri, gas, dan cairan berlebih tanpa diserap ke darah. Atapulgit (1), bismut subsalisilat (2; juga bersifat antisekretori dan antimikroba), dan kombinasi kaolin-pektin (3) termasuk golongan ini.\n**Opsi lain:** aluminium hidroksida (4) adalah antasida, yaitu menetralkan asam lambung dan efek sampingnya justru konstipasi. Pilihan yang memuat (4) salah, dan pilihan yang membuang (1), (2), atau (3) juga salah karena ketiganya adsorben.",
    "sources": [
     {
      "kind": "html",
@@ -237,7 +237,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Proton Pump Inhibitor (PPI) — Omeprazol, Lansoprazol, Esomeprazol, Pantoprazol, Rabeprazol — Prodrug (diminum sebelum makan) yang diaktifkan di lingkungan asam kanalikuli lalu menghambat enzim H⁺/K⁺-ATPase secara IREVERSIBEL → penekanan asam terkuat (>90%) — ES: hipergastrinemia kompensatorik, rebound hipersekresi HCl bila dihentikan mendadak, karsinoma/tumor gaster pada studi preklinis hewan jangka panjang, diare (risiko C. difficile), penurunan absorpsi vitamin B12 (dan Ca/Mg/Fe). Omeprazol menghambat CYP2C19 → menurunkan efektivitas Clopidogrel! Tidak menyebabkan perdarahan gaster maupun galaktorea.",
+   "explanation": "**Kenapa benar:** (1) Diare adalah efek samping umum PPI (juga risiko infeksi enterik karena asam lambung turun). (2) Absorpsi vitamin B12 turun: asam lambung dibutuhkan untuk melepas B12 dari protein makanan, sehingga penggunaan jangka panjang bisa menyebabkan defisiensi. (3) Rebound acid hypersecretion bila dihentikan mendadak akibat hipergastrinemia.\n**Opsi lain:** (4) galaktorea bukan efek PPI; galaktorea muncul pada obat yang menaikkan prolaktin, yaitu antagonis dopamin seperti metoklopramid, domperidon, dan antipsikotik.",
    "sources": [
     {
      "kind": "html",

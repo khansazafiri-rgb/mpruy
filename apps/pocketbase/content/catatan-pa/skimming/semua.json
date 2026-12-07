@@ -33,7 +33,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Patologi anatomi menilai perubahan jaringan dan sel; pewarnaan atau teknik tambahan dipilih menurut struktur yang ingin dibuktikan. Imunohistokimia (IHC) mendeteksi ekspresi reseptor estrogen (ER), progesteron (PR), dan HER2 pada jaringan karsinoma payudara untuk menentukan indikasi terapi hormonal serta terapi target atau kemoterapi lanjutan.",
+   "explanation": "**Kenapa benar:** Terapi lanjutan karsinoma payudara ditentukan oleh profil molekul tumor, bukan oleh diagnosis ganasnya saja. IHC memakai antibodi untuk menilai ER, PR, dan HER2 (serta Ki-67 untuk proliferasi) pada jaringan hasil mastektomi: ER/PR positif → layak terapi hormonal, HER2 positif → terapi target anti-HER2, triple negative → andalan kemoterapi.\n**Opsi lain:** histopatologi rutin (HE) hanya memastikan jenis dan derajat tumor, tidak menunjukkan status reseptor; FNAB dan hapusan sitologi menilai sel lepas untuk diagnosis awal; potongan beku dipakai saat operasi untuk keputusan cepat, bukan untuk menentukan terapi hormonal.",
    "sources": [
     {
      "kind": "html",
@@ -79,7 +79,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Patologi anatomi menilai perubahan jaringan dan sel; pewarnaan atau teknik tambahan dipilih menurut struktur yang ingin dibuktikan. Frozen section (potong beku) memberikan konfirmasi histopatologi cepat secara intraoperatif untuk memastikan keganasan dan menilai batas sayatan ketika terdapat diskordansi antara temuan klinis-radiologis dan FNAB.",
+   "explanation": "**Kenapa benar:** Jaringan dibekukan lalu dipotong dengan kriostat sehingga hasilnya keluar dalam ±15–20 menit, selagi pasien masih di meja operasi. Karena klinis-radiologi terkesan jinak tetapi FNAB ganas, ahli bedah perlu konfirmasi keganasan dan penilaian batas sayatan saat itu juga untuk menentukan luas operasi.\n**Opsi lain:** imunohistokimia membutuhkan fiksasi dan pemrosesan jaringan berhari-hari sehingga tidak bisa intraoperatif; FNAB ulang tidak menambah informasi (keganasan sudah terdeteksi) dan tidak menilai batas sayatan; sitologi cairan efusi tidak relevan karena tidak ada efusi; mikroskop elektron adalah pemeriksaan ultrastruktur yang lama dan tidak dipakai untuk keputusan operasi.",
    "sources": [
     {
      "kind": "html",
@@ -125,7 +125,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Patologi anatomi menilai perubahan jaringan dan sel; pewarnaan atau teknik tambahan dipilih menurut struktur yang ingin dibuktikan. Pewarnaan Acid Fast (Ziehl-Neelsen) menargetkan asam mikolat pada dinding sel Mycobacterium tuberculosis sehingga basil tahan asam tampak berwarna merah terang pada sediaan jaringan.",
+   "explanation": "**Kenapa benar:** Dinding sel Mycobacterium kaya asam mikolat (lipid lilin), sehingga setelah diwarnai karbol fuksin panas, warnanya tidak luntur oleh pelarut asam-alkohol. Basil tampak merah terang di latar biru (tahan asam).\n**Opsi lain:** Gram tidak mewarnai mikobakteri dengan baik karena dinding lipidnya menghalangi zat warna; Giemsa untuk parasit, sel darah, dan H. pylori; PAS untuk jamur dan glikogen; pewarnaan perak (mis. GMS) untuk jamur dan beberapa mikroorganisme lain seperti Pneumocystis.",
    "sources": [
     {
      "kind": "html",
@@ -263,7 +263,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "Apoptosis ditandai penyusutan sel, kondensasi kromatin, dan pembentukan apoptotic bodies dengan membran plasma tetap utuh sehingga tidak memicu kebocoran isi sel maupun reaksi inflamasi. Kondensasi kromatin benar, tetapi apoptosis tidak mengeluarkan sitokin proinflamasi karena membran utuh. Sebukan sel radang akut adalah respons terhadap nekrosis; apoptosis tidak menimbulkan radang.",
+   "explanation": "**Kenapa benar:** Apoptosis adalah kematian sel terprogram yang digerakkan kaspase: sel mengerut, kromatin memadat (piknosis) lalu inti terfragmentasi, membran menonjol (blebbing) dan sel pecah menjadi apoptotic bodies. Membran plasma tetap utuh, jadi tidak ada isi sel yang bocor, dan badan apoptotik difagosit makrofag tanpa memicu radang.\n**Opsi lain:** A salah di bagian akhir (kondensasi kromatin memang khas, tetapi tidak ada sitokin proinflamasi karena membran utuh); C, sebukan sel radang akut, adalah respons terhadap nekrosis; D salah karena sel apoptotik mengerut, bukan membesar (sel membengkak adalah ciri nekrosis); E, membran pecah dan isi sel bocor, juga khas nekrosis.",
    "sources": [
     {
      "kind": "html",
