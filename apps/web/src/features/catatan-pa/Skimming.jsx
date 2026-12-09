@@ -51,9 +51,9 @@ const Question = memo(function Question({ q, pick, marked, mode, showExplanation
       <button className={`skim-mark ${marked ? 'is-marked' : ''}`} type="button" aria-label={`${marked ? tt('Hapus penanda') : tt('Tandai')} ${tt('soal {0}', q.code || q.number)}`} aria-pressed={marked} onClick={() => onMark(q.id)}><Bookmark size={17} aria-hidden="true" /></button>
     </div>
     <h2 id={heading} className="skim-stem"><RichContent value={q.stem} /></h2>
-    {q.image && (q.image.startsWith('data:image/')
-      ? <div className="skim-figure">{imageFailed ? <p>{tt('Gambar belum bisa ditampilkan.')}</p> : <img src={q.image} alt={tt('Gambar pendamping soal {0}', q.number)} loading="lazy" onError={() => setImageFailed(true)} />}</div>
-      : <PaImage key={q.image} path={q.image.replace(/^assets\//, '')} alt={tt('Gambar pendamping soal {0}', q.number)} />)}
+    {(q.images?.length ? q.images : q.image ? [q.image] : []).map((src) => (src.startsWith('data:image/')
+      ? <div className="skim-figure" key={src}>{imageFailed ? <p>{tt('Gambar belum bisa ditampilkan.')}</p> : <img src={src} alt={tt('Gambar pendamping soal {0}', q.number)} loading="lazy" onError={() => setImageFailed(true)} />}</div>
+      : <PaImage key={src} path={src.replace(/^assets\//, '')} alt={tt('Gambar pendamping soal {0}', q.number)} />))}
     {q.imageNote && <p className="skim-note">{q.imageNote}</p>}
     {!graded && <p className="skim-warning">{tt('Perlu ditinjau')} · {q.note || tt('Kunci belum dapat dipastikan; soal ini tidak dihitung sebagai benar atau salah.')}</p>}
     {!(compact && mode === 'skimming') && <fieldset className="skim-options"><legend className="sr-only">{tt('Pilihan jawaban soal {0}', q.code || q.number)}</legend>
@@ -163,6 +163,8 @@ export default function Skimming() {
     if (!packet) return <Navigate to={`${subject.base}/skimming`} replace />;
     return <Package key={packet.id} packet={packet} subject={subject} />;
   }
-  if (ujian || !packets[0]) return <Navigate to={`${subject.base}/skimming`} replace />;
-  return <Package key={packets[0].id} packet={packets[0]} subject={subject} />;
+  // PA punya dua paket: "semua" di /skimming (alamat lama tetap) dan "praktikum" di /skimming/praktikum.
+  const packet = ujian ? packets.find((p) => p.slug === ujian && p.slug !== 'semua') : packets.find((p) => p.slug === 'semua');
+  if (!packet) return <Navigate to={`${subject.base}/skimming`} replace />;
+  return <Package key={packet.id} packet={packet} subject={subject} />;
 }

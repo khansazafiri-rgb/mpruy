@@ -36,7 +36,7 @@ const N = await account('none');
 const T = await account('tulis', { campusOther: 'FK Universitas Airlangga' });
 const A = await account('admin', { role: 'admin' });
 const sk = (mk, paket) => `/api/medcoel/catatan/${mk}/skimming/${paket}`;
-const PAKET = [['pa', 'semua', 460], ['pk', 'semua', 852], ['fk', 'utb', 591], ['fk', 'uab', 409]];
+const PAKET = [['pa', 'semua', 460], ['pa', 'praktikum', 156], ['pk', 'semua', 852], ['fk', 'utb', 591], ['fk', 'uab', 409]];
 
 await step('tanpa login 401; kampus lain, tanpa kampus, dan "tulis sendiri" 403 untuk SEMUA paket', async () => {
   for (const [mk, p] of PAKET) { await call('GET', sk(mk, p), undefined, undefined, 401); for (const who of [O, N, T]) await call('GET', sk(mk, p), undefined, who.token, 403); }

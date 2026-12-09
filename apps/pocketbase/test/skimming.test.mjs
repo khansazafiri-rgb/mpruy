@@ -7,7 +7,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const pb = path.resolve(import.meta.dirname, '..');
 const core = require('../pb_hooks/lib/catatanPaCore.js');
-const packets = [['pa', 'semua', 460], ['pk', 'semua', 852], ['fk', 'utb', 591], ['fk', 'uab', 409]];
+const packets = [['pa', 'semua', 460], ['pa', 'praktikum', 156], ['pk', 'semua', 852], ['fk', 'utb', 591], ['fk', 'uab', 409]];
 const read = (mk, p) => JSON.parse(fs.readFileSync(path.join(pb, 'content', `catatan-${mk}`, 'skimming', `${p}.json`), 'utf8'));
 
 test('all supplied HTML questions and all 883 PDF entries are accounted for', () => {
@@ -137,4 +137,22 @@ test('tidak ada pola "jawaban benar satu-satunya opsi berketerangan kurung" di s
     }
   }
   assert.deepEqual(bocor, []);
+});
+
+test('PA practical-exam packet: ids, images on disk, and uncertain keys are consistent', () => {
+  const d = read('pa', 'praktikum');
+  const assets = path.join(pb, 'content', 'catatan-pa', 'assets');
+  assert.deepEqual(d.questions.map((q) => q.number), Array.from({ length: 156 }, (_, i) => i + 1));
+  assert.equal(d.questions.filter((q) => q.id.startsWith('prak-c')).length, 60);
+  assert.equal(d.questions.filter((q) => q.id.startsWith('prak-n')).length, 74);
+  assert.equal(d.questions.filter((q) => q.id.startsWith('prak-x')).length, 22);
+  for (const q of d.questions) {
+    assert.ok(q.id.startsWith('prak-'), q.id);
+    assert.ok(q.options.length >= 4 && q.options.length <= 5, `options ${q.id}`);
+    for (const img of q.images || (q.image ? [q.image] : [])) {
+      assert.ok(core.safeAsset(img, 'pa'), `asset path not servable: ${img}`);
+      assert.ok(fs.existsSync(path.join(assets, img)), `missing image ${img}`);
+    }
+  }
+  assert.deepEqual(d.questions.filter((q) => q.status === 'meragukan').map((q) => q.id).sort(), ['prak-c34', 'prak-c48']);
 });

@@ -33,6 +33,8 @@ const EN = {
   'Pilih cara belajar': 'Choose how to study',
   'Latihan soal': 'Practice questions',
   'Satu halaman': 'One page',
+  'Ujian praktikum': 'Practical exam', '{0} soal bergambar': '{0} questions with images', 'Ujian Praktikum PA': 'Anatomical Pathology practical exam',
+  'Soal ujian praktikum (Clavicle 2021, Neuron 2025, P2–P6) lengkap dengan foto lesi.': 'Practical exam questions (Clavicle 2021, Neuron 2025, P2–P6) with lesion photos.',
   'Cari bab, istilah, atau lesi (mis. nekrosis)': 'Search chapters, terms or lesions (e.g. necrosis)',
   'Cari bab atau istilah (mis. anemia)': 'Search chapters or terms (e.g. anemia)',
   'Khusus mahasiswa FK Universitas Airlangga': 'For FK Universitas Airlangga students only',

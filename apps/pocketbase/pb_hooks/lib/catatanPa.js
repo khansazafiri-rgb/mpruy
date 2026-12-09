@@ -184,7 +184,7 @@ function soal(mk, id) {
 // Private source snapshots: never put question banks in the web public directory.
 function skimming(mk, paket) {
   subj(mk);
-  if (!((mk === 'pa' || mk === 'pk') && paket === 'semua') && !(mk === 'fk' && (paket === 'utb' || paket === 'uab'))) {
+  if (!((mk === 'pa' || mk === 'pk') && paket === 'semua') && !(mk === 'pa' && paket === 'praktikum') && !(mk === 'fk' && (paket === 'utb' || paket === 'uab'))) {
     throw new NotFoundError('Paket skimming tidak ditemukan.');
   }
   const data = tryJson(baseOf(mk) + '/skimming/' + paket + '.json', null);
