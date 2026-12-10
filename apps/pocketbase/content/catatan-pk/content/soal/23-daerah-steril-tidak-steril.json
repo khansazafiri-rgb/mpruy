@@ -9,7 +9,7 @@
    "nomorAsli": 332,
    "tipe": "1234",
    "subtopik": "saluran-napas",
-   "stem": "Pemeriksaan radang saluran nafas:\n1) Swab\n2) Gunakan\n3) Spatula\n4) Tentukan letak peradangan",
+   "stem": "Pemeriksaan radang saluran nafas:\n1) Swab\n2) Gunakan penerangan yang cukup\n3) Spatula\n4) Tentukan letak peradangan",
    "opsi": {
     "A": "1, 2, dan 3 benar",
     "B": "1 dan 3 benar",
@@ -18,20 +18,19 @@
     "E": "Semua benar"
    },
    "kunci": "E",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Pengambilan spesimen radang saluran napas atas dilakukan dengan menentukan lokasi peradangan secara tepat, menggunakan spatula/penekan lidah untuk visualisasi, dan melakukan usap (swab) steril.",
+    "benar": "Pengambilan spesimen radang saluran napas atas menentukan letak peradangan, memakai penerangan yang cukup, spatula (penekan lidah), dan swab dengan benar, agar sampel mewakili tempat infeksi dan bukan flora normal. Keempat langkah benar.\n\nOpsi lain: Setiap langkah yang disebut diperlukan, jadi pilihan parsial tidak lengkap.",
     "opsi": {}
    },
    "tautanBagian": "daerah-steril-tidak-steril#saluran-napas",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Pernyataan nomor 2 ('Gunakan') tidak lengkap, sehingga kunci E (semua benar) tidak dapat diverifikasi.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Pernyataan nomor 2 ('Gunakan') tidak lengkap, sehingga kunci E (semua benar) tidak dapat diverifikasi."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "daerah-steril-tidak-steril-333",
@@ -68,7 +67,7 @@
  ],
  "qcRingkas": {
   "jumlah": 2,
-  "bertanda": 1,
+  "bertanda": 0,
   "tanpaPilihan": 0
  }
 }

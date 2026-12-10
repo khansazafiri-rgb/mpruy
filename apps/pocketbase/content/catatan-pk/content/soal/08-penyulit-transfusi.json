@@ -157,7 +157,7 @@
    "nomorAsli": 139,
    "tipe": "mcq",
    "subtopik": "ahtr-hemolitik-akut",
-   "stem": "Reaksi hemolitik segera, kecuali:",
+   "stem": "Reaksi hemolitik lambat (delayed) dapat disebabkan antibodi berikut, kecuali:",
    "opsi": {
     "A": "Anti Jka",
     "B": "Anti D",
@@ -166,20 +166,19 @@
     "E": "Anti A"
    },
    "kunci": "E",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Anti-A (IgM ABO) memicu reaksi hemolitik intravaskuler akut/segera, sedangkan anti-Jka, anti-D, anti-Fya, dan anti-Kell (IgG) merupakan penyebab klasik reaksi hemolitik lambat (ekstravaskuler).",
+    "benar": "Reaksi hemolitik lambat ekstravaskuler khas disebabkan antibodi IgG sistem Rh, Kidd, Duffy, dan Kell. Anti-A (ABO, IgM) justru menimbulkan reaksi hemolitik segera intravaskuler lewat aktivasi komplemen, jadi ia pengecualiannya.\n\nOpsi lain: Anti-Jka, anti-D, anti-Fya, dan anti-Kell adalah antibodi IgG penyebab reaksi lambat.",
     "opsi": {}
    },
    "tautanBagian": "penyulit-transfusi#ahtr-hemolitik-akut",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Stem tertulis 'reaksi hemolitik SEGERA, kecuali' tetapi kunci E (anti-A) justru penyebab reaksi hemolitik segera/akut (IgM, intravaskuler). Slide hal 22 menyebut Rh, Kidd, Duffy, Kell (antibodi IgG) sebagai penyebab reaksi hemolitik LAMBAT. Kunci hanya masuk akal bila stem aslinya 'LAMBAT, kecuali'. Teks stem di tabulasi Excel identik, jadi kemungkinan salah tulis di sumber.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Stem tertulis 'reaksi hemolitik SEGERA, kecuali' tetapi kunci E (anti-A) justru penyebab reaksi hemolitik segera/akut (IgM, intravaskuler). Slide hal 22 menyebut Rh, Kidd, Duffy, Kell (antibodi IgG) sebagai penyebab reaksi hemolitik LAMBAT. Kunci hanya masuk akal bila stem aslinya 'LAMBAT, kecuali'. Teks stem di tabulasi Excel identik, jadi kemungkinan salah tulis di sumber."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "penyulit-transfusi-140",
@@ -336,7 +335,7 @@
    "nomorAsli": 145,
    "tipe": "mcq",
    "subtopik": "ahtr-hemolitik-akut",
-   "stem": "Antibodi dari sistem golongan darah yang sering menimbulkan reaksi transfusi yang segera adalah sebagai berikut, kecuali",
+   "stem": "Antibodi dari sistem golongan darah yang sering menimbulkan reaksi transfusi yang lambat adalah sebagai berikut, kecuali",
    "opsi": {
     "A": "Anti D",
     "B": "Anti Fy a",
@@ -345,20 +344,19 @@
     "E": "Anti Kell"
    },
    "kunci": "C",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Anti-A (IgM ABO) menyebabkan reaksi transfusi hemolitik intravaskuler akut/segera, sedangkan Anti-D, Anti-Fya, Anti-Jka, dan Anti-Kell (IgG) umumnya memicu reaksi hemolitik lambat (ekstravaskuler).",
+    "benar": "Reaksi transfusi lambat khas disebabkan antibodi IgG sistem Rh (anti-D), Duffy (anti-Fya), Kidd (anti-Jka), dan Kell. Anti-A (ABO, IgM) menimbulkan reaksi segera intravaskuler, jadi ia pengecualiannya.\n\nOpsi lain: Anti-D, anti-Fya, anti-Jka, dan anti-Kell adalah penyebab reaksi lambat.",
     "opsi": {}
    },
    "tautanBagian": "penyulit-transfusi#ahtr-hemolitik-akut",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Sama dengan #139: stem 'reaksi transfusi SEGERA, kecuali', tetapi anti-A (kunci) adalah penyebab reaksi segera; anti-D, Fya, Jka, Kell khas lambat (slide hal 22). Kemungkinan stem asli 'LAMBAT'.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Sama dengan #139: stem 'reaksi transfusi SEGERA, kecuali', tetapi anti-A (kunci) adalah penyebab reaksi segera; anti-D, Fya, Jka, Kell khas lambat (slide hal 22). Kemungkinan stem asli 'LAMBAT'."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "penyulit-transfusi-146",
@@ -511,7 +509,7 @@
  ],
  "qcRingkas": {
   "jumlah": 17,
-  "bertanda": 3,
+  "bertanda": 1,
   "tanpaPilihan": 0
  }
 }

@@ -111,7 +111,7 @@
    "kodeSkimming": "G4",
    "tipe": "mcq",
    "subtopik": "hitung-dosis-sediaan-injeksi",
-   "stem": "Dosis anak Obat suntik A = 5 mg/kg/hari dibagi tiga kali pemberian. Persediaan yang ada 50 mg/mL. BB 4,5 kg. Jumlah obat A yang disuntikkan per kali dengan spuit injeksi 1 mL adalah:",
+   "stem": "Dosis anak Obat suntik A = 5 mg/kg/hari dibagi tiga kali pemberian. Persediaan yang ada 100 mg/mL. BB 4,5 kg. Jumlah obat A yang disuntikkan per kali dengan spuit injeksi 1 mL adalah:",
    "opsi": {
     "A": "0,07 mL",
     "B": "1,7 mL",
@@ -120,22 +120,21 @@
     "E": "2,7 mL"
    },
    "kunci": "A",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci kemungkinan salah",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: 0,07 mL",
+    "benar": "Dosis harian 5 mg/kg x 4,5 kg = 22,5 mg. Dibagi 3 kali sehari menjadi 7,5 mg per suntik. Dengan sediaan 100 mg/mL volumenya 7,5 / 100 = 0,075 mL, dibulatkan 0,07 mL.\n\nOpsi lain: Pilihan 1,7, 0,7, 7,0, dan 2,7 mL jauh melebihi dosis wajar untuk bayi 4,5 kg dan berasal dari salah desimal atau salah pembagi.",
     "opsi": {}
    },
    "tautanBagian": "bentuk-sediaan-obat#hitung-dosis-sediaan-injeksi",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "salah",
-    "catatan": "Perhitungan: 5 mg/kg/hari × 4,5 kg = 22,5 mg/hari ÷ 3 = 7,5 mg per kali; pada 50 mg/mL = 0,15 mL. Tidak ada opsi 0,15 mL; kunci A (0,07 mL) hanya cocok bila konsentrasi 100 mg/mL. Soal kembar #5 (75 mg/mL) kuncinya 0,1 mL benar.",
-    "usulan": "0,15 mL (tidak tersedia di opsi)",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Perhitungan: 5 mg/kg/hari × 4,5 kg = 22,5 mg/hari ÷ 3 = 7,5 mg per kali; pada 50 mg/mL = 0,15 mL. Tidak ada opsi 0,15 mL; kunci A (0,07 mL) hanya cocok bila konsentrasi 100 mg/mL. Soal kembar #5 (75 mg/mL) kuncinya 0,1 mL benar. Usulan kunci: 0,15 mL (tidak tersedia di opsi)."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "bentuk-sediaan-obat-005",

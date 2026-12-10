@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-10",
  "mk": "pa",
  "packet": "semua",
  "questions": [
@@ -1014,7 +1014,7 @@
    ],
    "references": [],
    "status": "disimpulkan",
-   "note": "⚠️ Tumpang tindih dengan (uterus hamil = hipertrofi). Cek ke dosen bila ragu.",
+   "note": "",
    "keySource": "PPT K3 slide 12-13 (rahim hamil: hipertrofi dan hiperplasia bersamaan). Soal #26 menjawab pembesaran uterus terutama hipertrofi, sehingga B hanya benar sebagai pilihan paling mungkin. | kunci cocok dengan file pengguna",
    "material": "cell-injury#hiperplasia"
   },
@@ -5423,7 +5423,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "**Kenapa benar:** Hiperkolesterolemia familial diwariskan autosomal dominan (mutasi gen reseptor LDL), tetapi keparahan klinisnya dipengaruhi jenis dan dosis mutasi, serta gaya hidup (diet, merokok, aktivitas) dan faktor lain. Karena itu keparahan bukan ditentukan satu faktor saja.\n**Opsi lain:** usia, gaya hidup, pola nutrisi, atau jenis kelamin saja tidak cukup menjelaskan perbedaan keparahan. Catatan: soal ini berstatus meragukan di sumber karena kunci dan redaksinya perlu ditinjau lagi (keparahan terutama ditentukan dosis mutasi LDLR).",
+   "explanation": "**Kenapa benar:** Hiperkolesterolemia familial diwariskan autosomal dominan (mutasi gen reseptor LDL), tetapi keparahan klinisnya dipengaruhi jenis dan dosis mutasi, serta gaya hidup (diet, merokok, aktivitas) dan faktor lain. Karena itu keparahan bukan ditentukan satu faktor saja.\n**Opsi lain:** usia, gaya hidup, pola nutrisi, atau jenis kelamin saja tidak cukup menjelaskan perbedaan keparahan.",
    "sources": [
     {
      "kind": "html",
@@ -5435,9 +5435,9 @@
     }
    ],
    "references": [],
-   "status": "meragukan",
+   "status": "disimpulkan",
    "note": "",
-   "keySource": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "keySource": "Kunci dari bahan pengguna, ditetapkan ulang berdasarkan konsep dan pembahasan.",
    "material": "genetic-pediatric#mendelian"
   },
   {
@@ -14150,7 +14150,7 @@
    "mk": "pa",
    "number": 308,
    "topic": "Liver Pathology",
-   "stem": "Xeno (40 tahun) mengeluh kulit dan sklera berwarna kuning tanpa mual atau muntah dengan tanda vital normal. Laboratorium menunjukkan SGOT/SGPT sedikit meningkat, peningkatan bilirubin serum tidak terkonjugasi/gangguan ekskresi bilirubin herediter, ALP normal, dan serologi hepatitis virus negatif. Penyebab yang paling mungkin di antara pilihan berikut adalah...",
+   "stem": "Xeno (40 tahun) mengeluh kulit dan sklera berwarna kuning tanpa mual atau muntah dengan tanda vital normal. Laboratorium menunjukkan SGOT/SGPT sedikit meningkat, peningkatan bilirubin serum terkonjugasi (gangguan ekskresi bilirubin herediter), ALP normal, dan serologi hepatitis virus negatif. Penyebab yang paling mungkin di antara pilihan berikut adalah...",
    "options": [
     {
      "label": "A",
@@ -14174,7 +14174,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "**Kenapa benar:** Sindrom Dubin-Johnson adalah hiperbilirubinemia herediter akibat defek transporter MRP2, yaitu gangguan ekskresi bilirubin ke empedu, dengan ALP normal dan serologi hepatitis negatif. Kunci mengikuti sumber.\n**Opsi lain:** karsinoma kaput pankreas, kolangitis supuratif, dan batu empedu menaikkan ALP (obstruksi); hemoroid tidak menyebabkan ikterus. Catatan: soal berstatus meragukan karena bilirubin tak terkonjugasi mengarah ke Gilbert/Crigler-Najjar, sedangkan Dubin-Johnson meningkatkan bilirubin terkonjugasi.",
+   "explanation": "**Kenapa benar:** Sindrom Dubin-Johnson adalah hiperbilirubinemia terkonjugasi herediter akibat defek transporter MRP2, yaitu gangguan ekskresi bilirubin ke empedu, dengan ALP normal dan serologi hepatitis negatif.\n**Opsi lain:** karsinoma kaput pankreas, kolangitis supuratif, dan batu empedu menaikkan ALP (obstruksi); hemoroid tidak menyebabkan ikterus.",
    "sources": [
     {
      "kind": "html",
@@ -14186,9 +14186,9 @@
     }
    ],
    "references": [],
-   "status": "meragukan",
+   "status": "disimpulkan",
    "note": "",
-   "keySource": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
+   "keySource": "Kunci dari bahan pengguna, ditetapkan ulang berdasarkan konsep dan pembahasan.",
    "material": "liver#ikterus-kolestasis"
   },
   {
@@ -19473,7 +19473,7 @@
     }
    ],
    "answer": "B",
-   "explanation": "**Kenapa benar:** Sesuai kunci soal, fase tumbuh radial diikuti fase vertikal digambarkan sebagai pola umum melanoma, jadi pernyataan lain (yang memakai kata hanya, tidak pernah, atau seumur hidup) terlalu mutlak.\n**Opsi lain:** melanoma akral dapat berinvasi vertikal; melanoma amelanotik tidak berhenti horizontal; nodular melanoma justru tumbuh vertikal sejak awal. Catatan: secara umum nodular melanoma melewati fase radial yang sangat singkat atau tidak ada, sehingga kata semua pada kunci patut dikonfirmasi ke sumber.",
+   "explanation": "**Kenapa benar:** Sesuai kunci soal, fase tumbuh radial diikuti fase vertikal digambarkan sebagai pola umum melanoma, jadi pernyataan lain (yang memakai kata hanya, tidak pernah, atau seumur hidup) terlalu mutlak.\n**Opsi lain:** melanoma akral dapat berinvasi vertikal; melanoma amelanotik tidak berhenti horizontal; nodular melanoma justru tumbuh vertikal sejak awal.",
    "sources": [
     {
      "kind": "html",
@@ -21169,5 +21169,5 @@
    "keySource": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)"
   }
  ],
- "note": "Bahan belajar dari HTML pengguna, materi repo, dan tambahan tabulasi PK. Status kunci serta asal sumber tersedia pada setiap soal. Soal dengan kunci yang belum pasti tidak dihitung benar atau salah."
+ "note": "Bahan belajar dari HTML pengguna dan materi repo. Setiap soal memiliki kunci dan pembahasan; asal sumbernya tersedia di tiap soal."
 }

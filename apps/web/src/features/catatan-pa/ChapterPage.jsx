@@ -72,7 +72,6 @@ function PartBody({ bab, part, depth, data, glos, glosList }) {
         if (x.kind === 'viz') return data.visual[x.arg] ? <Visual key={i} spec={data.visual[x.arg]} glos={glos} /> : null;
         return null;
       })}
-      {(part.perluDicek || []).map((t, i) => <Kotak key={`c${i}`} k={{ jenis: 'cek', isi: typeof t === 'string' ? t : JSON.stringify(t) }} glos={glos} />)}
       <CekDiri items={part.cekDiri} glos={glos} />
       <PartCards bab={bab} part={part} />
     </div>

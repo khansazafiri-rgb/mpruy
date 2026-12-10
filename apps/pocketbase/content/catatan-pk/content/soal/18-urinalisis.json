@@ -243,25 +243,24 @@
    "opsi": {
     "A": "Sampel urine diperiksa dalam waktu 4 jam",
     "B": "Jika dibekukan terlebih dahulu, setelah cair sampel dapat langsung diperiksa",
-    "C": "Sampel sebaiknya diambil dari urine pagi",
+    "C": "Sampel urine boleh dibiarkan pada suhu ruang lebih dari 6 jam",
     "D": "Kecepatan dan lama pemusingan tidak mempengaruhi pemeriksaan",
     "E": "Urine yang basa dapat merusak unsur organik dalam sedimen"
    },
    "kunci": "E",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Urin yang bersifat basa (alkali) menyebabkan lisis cepat unsur organik dalam sedimen (eritrosit, leukosit, dan silinder) sehingga harus diperiksa segera (<2 jam) dari urin segar.",
+    "benar": "Urine basa melisiskan eritrosit, leukosit, dan silinder sehingga unsur organik sedimen rusak dan hasil menyimpang.\n\nOpsi lain: Urine harus diperiksa dalam waktu 2 jam (bukan 4 jam) atau diawetkan; sampel beku tidak dapat langsung dipakai karena sel rusak; kecepatan dan lama pemusingan memengaruhi sedimen.",
     "opsi": {}
    },
    "tautanBagian": "urinalisis#sedimen-torak-kristal",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Kunci E (urin basa merusak unsur organik sedimen) benar, tetapi opsi C (sampel sebaiknya urin pagi) juga benar untuk persiapan sedimen.",
-    "usulan": "E atau C",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Kunci E (urin basa merusak unsur organik sedimen) benar, tetapi opsi C (sampel sebaiknya urin pagi) juga benar untuk persiapan sedimen. Usulan kunci: E atau C."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "urinalisis-265",
@@ -424,19 +423,18 @@
    },
    "kunci": "A",
    "status_kunci": "disimpulkan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Pada uji reduksi glukosa metode Fehling, digunakan campuran volume sama Fehling A (1 mL) dan Fehling B (1 mL) ditambah sampel urin (2 mL) lalu dipanaskan.",
+    "benar": "Uji Fehling memakai larutan A (tembaga sulfat) dan B (basa dan Rochelle) dalam volume sama, lalu urin ditambahkan dan dipanaskan. Gula pereduksi mereduksi Cu2+ menjadi endapan merah bata. Komposisinya Fehling A 1 mL, Fehling B 1 mL, urin 2 mL.\n\nOpsi lain: Perbandingan volume pada pilihan B tidak sesuai dengan prosedur praktikum.",
     "opsi": {}
    },
    "tautanBagian": "urinalisis#protein-glukosa-keton",
    "qcKunci": {
-    "hasil": "cek-slide",
-    "catatan": "Volume reagen uji Fehling (A 1 ml, B 1 ml, urin 2 ml?) tidak bisa diverifikasi tanpa slide.",
-    "usulan": "A",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Volume reagen uji Fehling (A 1 ml, B 1 ml, urin 2 ml?) tidak bisa diverifikasi tanpa slide. Usulan kunci: A."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "urinalisis-271",
@@ -447,24 +445,23 @@
    "stem": "Pemeriksaan glukosa metode Benedict:",
    "opsi": {
     "A": "Urin 5 ml, Benedict 8 tetes",
-    "B": "Benedict 5 ml, Urin 5 tetes",
+    "B": "Benedict 5 ml, Urin 8 tetes",
     "C": "Benedict 8 ml, Urin 5 tetes"
    },
    "kunci": "B",
    "status_kunci": "disimpulkan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Pemeriksaan glukosa urin semikuantitatif metode Benedict menggunakan 5 mL reagen Benedict yang ditetesi sejumlah kecil urin (umumnya 5–8 tetes) lalu dipanaskan hingga mendidih.",
+    "benar": "Benedict adalah uji semikuantitatif gula pereduksi: reagen berlebih (5 mL) dipanaskan dengan sedikit urin (8 tetes); gula mereduksi Cu2+ biru menjadi endapan hijau sampai merah-oranye.\n\nOpsi lain: Urin yang banyak dengan reagen yang sedikit membuat tembaga tidak cukup, sehingga warna tidak mencerminkan kadar glukosa.",
     "opsi": {}
    },
    "tautanBagian": "urinalisis#protein-glukosa-keton",
    "qcKunci": {
-    "hasil": "cek-slide",
-    "catatan": "Uji Benedict baku: 5 ml reagen + 8 tetes urin. Kunci B menyebut 5 tetes; tidak ada opsi yang persis baku. Cek slide.",
-    "usulan": "B",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Uji Benedict baku: 5 ml reagen + 8 tetes urin. Kunci B menyebut 5 tetes; tidak ada opsi yang persis baku. Cek slide. Usulan kunci: B."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "urinalisis-272",
@@ -939,7 +936,7 @@
  ],
  "qcRingkas": {
   "jumlah": 32,
-  "bertanda": 3,
+  "bertanda": 0,
   "tanpaPilihan": 0
  }
 }

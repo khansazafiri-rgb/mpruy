@@ -1,1 +1,47 @@
-{"v":1,"s":{"/judul":"Drugs (Introduction to Medicine) is a book about drugs.","/soal/0/stem":"The following is TRUE about OTC drugs:","/soal/0/opsi/A":"Can be purchased without a prescription","/soal/0/opsi/B":"Not for sale in supermarkets and pharmacies","/soal/0/opsi/C":"The active ingredient in a dangerous drug","/soal/0/opsi/D":"Contains an O-list drug","/soal/0/opsi/E":"Patients can buy large quantities when needed","/soal/0/pembahasan/benar":"Answer: It is available without a prescription.","/soal/1/stem":"Which of the following statements is TRUE:","/soal/1/opsi/A":"Narcotic drugs can be repeated as long as the doctor writes ITER.","/soal/1/opsi/B":"All the new drugs are O-listed.","/soal/1/opsi/C":"Hallucinogens are classified as narcotics","/soal/1/opsi/D":"Class I narcotics used for therapy","/soal/1/opsi/E":"Cocaine can be obtained with a prescription.","/soal/1/pembahasan/benar":"Answer: Hallucinogens are classified as narcotics.","/soal/1/catatan":"[QC key] The slide (pages 30-34) places hallucinogens (LSD, DMT, psilocybin) as psychotropic drugs, not narcotics. Key C can follow the newer Narcotics Act. Key suggestion: check with the lecturer.","/soal/2/stem":"The expiration date of a drug is the time that indicates that at that point:","/soal/2/opsi/A":"Drug levels remain at 90%.","/soal/2/opsi/B":"The drug's potency remains at 50%.","/soal/2/opsi/C":"The effects of the drugs are no longer accounted for.","/soal/2/opsi/D":"It's half time the drugs are being traded","/soal/2/opsi/E":"The drugs are completely destroyed.","/soal/2/pembahasan/benar":"Answer: drug levels remain at 90%.","/soal/2/catatan":"[QC key] Slide thing 39 just says the safety of use can't be held accountable anymore after the expiration date (option C). The 90% figure (key A) is a generic pharmaceutical definition that's not on the slide. Key suggestion: check with the lecturer."},"h":{"/judul":"1a2aa65f","/soal/0/stem":"a670c341","/soal/0/opsi/A":"8ef4f95a","/soal/0/opsi/B":"2a88186c","/soal/0/opsi/C":"3c90ea4d","/soal/0/opsi/D":"8ac23b1d","/soal/0/opsi/E":"198035f7","/soal/0/pembahasan/benar":"d045e275","/soal/1/stem":"145b7e60","/soal/1/opsi/A":"1d5e99bb","/soal/1/opsi/B":"b609d737","/soal/1/opsi/C":"772d2c7e","/soal/1/opsi/D":"0b45ef97","/soal/1/opsi/E":"27401515","/soal/1/pembahasan/benar":"3541452d","/soal/1/catatan":"1bcf6005","/soal/2/stem":"6efd12f4","/soal/2/opsi/A":"f56a7206","/soal/2/opsi/B":"766af879","/soal/2/opsi/C":"6d3a2b9b","/soal/2/opsi/D":"f3ef85bc","/soal/2/opsi/E":"a0aa7901","/soal/2/pembahasan/benar":"d4cea3a8","/soal/2/catatan":"9e7ad06a"}}
+{
+ "v": 1,
+ "s": {
+  "/judul": "Drugs (Introduction to Medicine) is a book about drugs.",
+  "/soal/0/opsi/A": "Can be purchased without a prescription",
+  "/soal/0/opsi/B": "Not for sale in supermarkets and pharmacies",
+  "/soal/0/opsi/C": "The active ingredient in a dangerous drug",
+  "/soal/0/opsi/D": "Contains an O-list drug",
+  "/soal/0/opsi/E": "Patients can buy large quantities when needed",
+  "/soal/0/pembahasan/benar": "Answer: It is available without a prescription.",
+  "/soal/0/stem": "The following is TRUE about OTC drugs:",
+  "/soal/1/opsi/A": "Narcotic drugs can be repeated as long as the doctor writes ITER.",
+  "/soal/1/opsi/B": "All the new drugs are O-listed.",
+  "/soal/1/opsi/C": "Hallucinogens are classified as narcotics",
+  "/soal/1/opsi/D": "Class I narcotics used for therapy",
+  "/soal/1/opsi/E": "Cocaine can be obtained with a prescription.",
+  "/soal/1/stem": "Which of the following statements is TRUE:",
+  "/soal/2/opsi/A": "Drug levels remain at 90%.",
+  "/soal/2/opsi/B": "The drug's potency remains at 50%.",
+  "/soal/2/opsi/C": "The effects of the drugs are no longer accounted for.",
+  "/soal/2/opsi/D": "It's half time the drugs are being traded",
+  "/soal/2/opsi/E": "The drugs are completely destroyed.",
+  "/soal/2/stem": "The expiration date of a drug is the time that indicates that at that point:"
+ },
+ "h": {
+  "/judul": "1a2aa65f",
+  "/soal/0/opsi/A": "8ef4f95a",
+  "/soal/0/opsi/B": "2a88186c",
+  "/soal/0/opsi/C": "3c90ea4d",
+  "/soal/0/opsi/D": "8ac23b1d",
+  "/soal/0/opsi/E": "198035f7",
+  "/soal/0/pembahasan/benar": "d045e275",
+  "/soal/0/stem": "a670c341",
+  "/soal/1/opsi/A": "1d5e99bb",
+  "/soal/1/opsi/B": "b609d737",
+  "/soal/1/opsi/C": "772d2c7e",
+  "/soal/1/opsi/D": "0b45ef97",
+  "/soal/1/opsi/E": "27401515",
+  "/soal/1/stem": "145b7e60",
+  "/soal/2/opsi/A": "f56a7206",
+  "/soal/2/opsi/B": "766af879",
+  "/soal/2/opsi/C": "6d3a2b9b",
+  "/soal/2/opsi/D": "f3ef85bc",
+  "/soal/2/opsi/E": "a0aa7901",
+  "/soal/2/stem": "6efd12f4"
+ }
+}

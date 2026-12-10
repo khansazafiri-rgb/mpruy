@@ -4,15 +4,16 @@ import { canGrade, cleanSaved, filterQuestions, packetById, packetStats, storage
 
 const questions = [
   { id: 'q1', number: 1, code: 'A1', topic: 'Ginjal', stem: 'Mekanisme ion trapping', options: [{ label: 'A', text: 'Alkalinisasi urin' }, { label: 'B', text: 'Absorpsi' }], answer: 'A', status: 'disimpulkan', sources: [{ kind: 'html' }] },
-  { id: 'q2', number: 2, code: 'A2', topic: 'Hati', stem: 'Enzim', options: [{ label: 'A', text: 'ALT' }, { label: 'B', text: 'AST' }], answer: 'B', status: 'meragukan', sources: [{ kind: 'pdf' }] },
+  { id: 'q2', number: 2, code: 'A2', topic: 'Hati', stem: 'Enzim', options: [{ label: 'A', text: 'ALT' }, { label: 'B', text: 'AST' }], answer: 'B', status: 'disimpulkan', sources: [{ kind: 'pdf' }] },
   { id: 'q3', number: 3, topic: 'Ginjal', stem: 'Filtrasi', options: [{ label: 'A', text: 'Inulin' }], answer: 'A', status: 'dari-pengguna', sources: [{ kind: 'html' }, { kind: 'pdf' }] },
 ];
 
-test('uncertain and unavailable keys never enter right/wrong scoring', () => {
+test('only questions whose key is a real option enter right/wrong scoring', () => {
   assert.equal(canGrade(questions[0]), true);
-  assert.equal(canGrade(questions[1]), false);
+  assert.equal(canGrade(questions[1]), true);
+  assert.equal(canGrade({ ...questions[1], options: [] }), false);
   assert.equal(canGrade({ ...questions[0], answer: 'E' }), false);
-  assert.deepEqual(packetStats(questions, { answers: { q1: 'B', q2: 'B', q3: 'A' } }), { total: 3, answered: 3, right: 1, wrong: 1, ungraded: 1 });
+  assert.deepEqual(packetStats(questions, { answers: { q1: 'B', q2: 'B', q3: 'A' } }), { total: 3, answered: 3, right: 2, wrong: 1, ungraded: 0 });
 });
 test('all matching questions are returned without pagination, including sources', () => {
   const many = Array.from({ length: 1400 }, (_, i) => ({ ...questions[0], id: `q${i}` }));
@@ -23,10 +24,9 @@ test('all matching questions are returned without pagination, including sources'
 });
 test('wrong, unanswered, marked, and review filters retain their semantics', () => {
   const saved = { answers: { q1: 'B', q2: 'A' }, marked: { q3: true } };
-  assert.deepEqual(filterQuestions(questions, { filter: 'salah' }, saved).map((q) => q.id), ['q1']);
+  assert.deepEqual(filterQuestions(questions, { filter: 'salah' }, saved).map((q) => q.id), ['q1', 'q2']);
   assert.deepEqual(filterQuestions(questions, { filter: 'belum' }, saved).map((q) => q.id), ['q3']);
   assert.deepEqual(filterQuestions(questions, { filter: 'tandai' }, saved).map((q) => q.id), ['q3']);
-  assert.deepEqual(filterQuestions(questions, { filter: 'tinjau' }, saved).map((q) => q.id), ['q2']);
 });
 test('saved answers are checked against actual options; each account and exam has its own key', () => {
   assert.deepEqual(cleanSaved({ answers: { q1: 'E', q2: 'A', missing: 'A' }, marked: { q1: true, unknown: true } }, questions), { answers: { q2: 'A' }, marked: { q1: true } });

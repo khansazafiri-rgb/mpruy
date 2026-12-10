@@ -111,28 +111,27 @@
    "kodeSkimming": "V4",
    "tipe": "mcq",
    "subtopik": "prostaglandin-vitamin-mineral",
-   "stem": "Vitamin yang jangka waktu ada gangguan ginjal",
+   "stem": "Vitamin yang dosis besarnya berisiko memperburuk fungsi ginjal (batu oksalat) pada pasien dengan gangguan ginjal adalah:",
    "opsi": {
     "A": "Vitamin B",
     "B": "Vitamin C"
    },
    "kunci": "B",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Vitamin C",
+    "benar": "Vitamin C dosis besar diubah menjadi oksalat sehingga pada gangguan ginjal dapat menimbulkan batu oksalat dan memperburuk fungsi ginjal.\n\nOpsi lain: Vitamin B larut air dan tidak menjadi masalah khas pada gangguan ginjal.",
     "opsi": {}
    },
    "tautanBagian": "lain-lain-gtau#prostaglandin-vitamin-mineral",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Stem tidak terbaca (\"Vitamin yang jangka waktu ada gangguan ginjal\") dan hanya 2 opsi; tidak dapat dinilai.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Stem tidak terbaca (\"Vitamin yang jangka waktu ada gangguan ginjal\") dan hanya 2 opsi; tidak dapat dinilai."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "lain-lain-gtau-005",
@@ -171,28 +170,27 @@
    "kodeSkimming": "V6",
    "tipe": "mcq",
    "subtopik": "toksikologi-alkohol-dan-uji-klinis",
-   "stem": "Cara atasi intoksikasi etanol adalah",
+   "stem": "Cara mengatasi intoksikasi alkohol toksik (metanol atau etilen glikol) adalah",
    "opsi": {
     "A": "Kompetisi dengan Alkohol dehydrogenase",
     "B": "Kompetisi dengan Aldehyde dehydrogenase"
    },
    "kunci": "A",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Kompetisi dengan Alkohol dehydrogenase",
+    "benar": "Metanol dan etilen glikol dimetabolisme oleh alkohol dehidrogenase menjadi metabolit toksik. Etanol atau fomepizol berkompetisi dengan alkohol dehidrogenase sehingga pembentukan metabolit toksik tertahan.\n\nOpsi lain: Kompetisi dengan aldehida dehidrogenase tidak dipakai.",
     "opsi": {}
    },
    "tautanBagian": "lain-lain-gtau#toksikologi-alkohol-dan-uji-klinis",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Mengatasi intoksikasi etanol dengan kompetisi pada alkohol dehidrogenase tidak lazim (itu terapi keracunan metanol/etilen glikol dengan etanol atau fomepizol); stem kemungkinan salah tulis.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Mengatasi intoksikasi etanol dengan kompetisi pada alkohol dehidrogenase tidak lazim (itu terapi keracunan metanol/etilen glikol dengan etanol atau fomepizol); stem kemungkinan salah tulis. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "lain-lain-gtau-007",

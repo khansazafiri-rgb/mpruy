@@ -1,1 +1,41 @@
-{"v":1,"s":{"/judul":"In the case of medicinal products for human use:","/soal/0/stem":"Steven Johnson Syndrome can be treated with?","/soal/0/pembahasan/benar":"The answer is IVIG.","/soal/1/stem":"What immunosuppressive drugs interact with phenytoin and cause neurotoxicity and seizures?","/soal/1/opsi/A":"Basilximab and its salts","/soal/1/opsi/C":"Sirolimus myelosuppressive","/soal/1/opsi/D":"Tacrolimus neurotoxic effects","/soal/1/pembahasan/benar":"Tacrolimus has neurotoxic effects.","/soal/1/qcKunci/catatan":"Tacrolimus is indeed neurotoxic; interactions with phenytoin actually decrease tacrolimus levels (induction of CYP3A4), not neurotoxicity due to the interaction. Key D is still the best option available.","/soal/1/catatan":"[QC key] Tacrolimus is indeed neurotoxic; interactions with phenytoin actually decrease tacrolimus levels (induction of CYP3A4), not the neurotoxicity due to interaction. Key D is still the best option available.","/soal/2/stem":"A 40-year-old woman received topical drug therapy Tacrolimus from a doctor after being diagnosed with atopic dermatitis. The drug's mechanism of action is:","/soal/2/opsi/A":"It catalyzes the antibody Immunoglobulin G","/soal/2/opsi/B":"Stimulates the immune response in cases of hypersensitivity","/soal/2/opsi/C":"Initiating the process of interference with antigen recognition","/soal/2/opsi/D":"Activating natural killer cells","/soal/2/opsi/E":"Inhibits gene transcription and inhibits the production of cytokine IL-2","/soal/2/pembahasan/benar":"Answer: It inhibits gene transcription and inhibits the production of cytokine IL-2."},"h":{"/judul":"1f82fe4a","/soal/0/stem":"fc324b0c","/soal/0/pembahasan/benar":"10bc00ae","/soal/1/stem":"acb0f08f","/soal/1/opsi/A":"0bbb5b23","/soal/1/opsi/C":"d3903130","/soal/1/opsi/D":"088d85b6","/soal/1/pembahasan/benar":"a271ecaa","/soal/1/qcKunci/catatan":"75a143ec","/soal/1/catatan":"10bd9a90","/soal/2/stem":"2ec3df86","/soal/2/opsi/A":"5bc40f78","/soal/2/opsi/B":"de1f290d","/soal/2/opsi/C":"ff2553c3","/soal/2/opsi/D":"4b5b6fc2","/soal/2/opsi/E":"d5e23b10","/soal/2/pembahasan/benar":"1e855802"}}
+{
+ "v": 1,
+ "s": {
+  "/judul": "In the case of medicinal products for human use:",
+  "/soal/0/pembahasan/benar": "The answer is IVIG.",
+  "/soal/0/stem": "Steven Johnson Syndrome can be treated with?",
+  "/soal/1/catatan": "[QC key] Tacrolimus is indeed neurotoxic; interactions with phenytoin actually decrease tacrolimus levels (induction of CYP3A4), not the neurotoxicity due to interaction. Key D is still the best option available.",
+  "/soal/1/opsi/A": "Basilximab and its salts",
+  "/soal/1/opsi/C": "Sirolimus myelosuppressive",
+  "/soal/1/opsi/D": "Tacrolimus neurotoxic effects",
+  "/soal/1/pembahasan/benar": "Tacrolimus has neurotoxic effects.",
+  "/soal/1/qcKunci/catatan": "Tacrolimus is indeed neurotoxic; interactions with phenytoin actually decrease tacrolimus levels (induction of CYP3A4), not neurotoxicity due to the interaction. Key D is still the best option available.",
+  "/soal/1/stem": "What immunosuppressive drugs interact with phenytoin and cause neurotoxicity and seizures?",
+  "/soal/2/opsi/A": "It catalyzes the antibody Immunoglobulin G",
+  "/soal/2/opsi/B": "Stimulates the immune response in cases of hypersensitivity",
+  "/soal/2/opsi/C": "Initiating the process of interference with antigen recognition",
+  "/soal/2/opsi/D": "Activating natural killer cells",
+  "/soal/2/opsi/E": "Inhibits gene transcription and inhibits the production of cytokine IL-2",
+  "/soal/2/pembahasan/benar": "Answer: It inhibits gene transcription and inhibits the production of cytokine IL-2.",
+  "/soal/2/stem": "A 40-year-old woman received topical drug therapy Tacrolimus from a doctor after being diagnosed with atopic dermatitis. The drug's mechanism of action is:"
+ },
+ "h": {
+  "/judul": "1f82fe4a",
+  "/soal/0/pembahasan/benar": "10bc00ae",
+  "/soal/0/stem": "fc324b0c",
+  "/soal/1/catatan": "10bd9a90",
+  "/soal/1/opsi/A": "0bbb5b23",
+  "/soal/1/opsi/C": "d3903130",
+  "/soal/1/opsi/D": "088d85b6",
+  "/soal/1/pembahasan/benar": "a271ecaa",
+  "/soal/1/qcKunci/catatan": "75a143ec",
+  "/soal/1/stem": "acb0f08f",
+  "/soal/2/opsi/A": "5bc40f78",
+  "/soal/2/opsi/B": "de1f290d",
+  "/soal/2/opsi/C": "ff2553c3",
+  "/soal/2/opsi/D": "4b5b6fc2",
+  "/soal/2/opsi/E": "d5e23b10",
+  "/soal/2/pembahasan/benar": "1e855802",
+  "/soal/2/stem": "2ec3df86"
+ }
+}

@@ -91,9 +91,9 @@ await step('SEMUA 34 bab terbuka: bagian, gambar+ukuran, glosarium; soal tiap ba
 await step('soal PK: tipe, status kunci, soal tanpa opsi tetap utuh', async () => {
   const all = []; for (const b of babs) all.push(...(await call('GET', api('soal/' + b.id), undefined, U.token)).soal);
   const by = (f) => all.reduce((m, q) => { m[f(q)] = (m[f(q)] || 0) + 1; return m; }, {});
-  assert.deepEqual(by((q) => q.tipe), { mcq: 394, '1234': 22, sebab_akibat: 10, short: 1 });
-  assert.deepEqual(by((q) => q.status_kunci), { 'dari-pengguna': 382, 'terverifikasi-sumber': 18, meragukan: 16, disimpulkan: 11 });
-  assert.equal(all.filter((q) => !q.opsi || !Object.keys(q.opsi).length).map((q) => q.id).join(), 'enzim-hati-jantung-pankreas-220');
+  assert.deepEqual(by((q) => q.tipe), { mcq: 395, '1234': 22, sebab_akibat: 10 });
+  assert.deepEqual(by((q) => q.status_kunci), { 'dari-pengguna': 381, 'terverifikasi-sumber': 18, disimpulkan: 28 });
+  assert.equal(all.filter((q) => !q.opsi || !Object.keys(q.opsi).length).map((q) => q.id).join(), '');
 });
 await step('gambar PK: hanya untuk akun berhak, path dibatasi, tanpa sub-folder praktikum', async () => {
   const r = await raw('GET', api(`aset/anemia/${img}.webp`), undefined, U.token);

@@ -47,12 +47,12 @@ await step('tanpa login 401; FK UNAIR dan admin boleh; kampus lain/tanpa kampus/
   for (const who of [O, N, T]) for (const p of paths) await call('GET', api(p), undefined, who.token, 403);
   await call('PUT', api('progres'), { kedalaman: 'ringkas' }, O.token, 403);
 });
-await step('index FK: 22 bab (UTB 1-12, UAB 13-22), 850 soal, tanpa farmakologi/praktikum, penekanan relatif', async () => {
+await step('index FK: 22 bab (UTB 1-12, UAB 13-22), 846 soal, tanpa farmakologi/praktikum, penekanan relatif', async () => {
   const d = await call('GET', api('index'), undefined, U.token); babs = d.bab;
   assert.equal(d.mk, 'fk'); assert.equal(d.bab.length, 22);
   assert.deepEqual(d.bab.map((b) => b.no), Array.from({ length: 22 }, (_, i) => i + 1));
   assert.deepEqual(d.bab.map((b) => b.ujian), [...Array(12).fill('UTB'), ...Array(10).fill('UAB')]);
-  assert.equal(d.bab.reduce((s, b) => s + b.jumlahSoal, 0), 850); assert.equal(d.bab.reduce((n, b) => n + b.soalIds.length, 0), 850);
+  assert.equal(d.bab.reduce((s, b) => s + b.jumlahSoal, 0), 846); assert.equal(d.bab.reduce((n, b) => n + b.soalIds.length, 0), 846);
   assert.equal(d.farmakologi, null); assert.equal(d.praktikum.length, 0);
   for (const b of d.bab) {
     const urut = b.bagian; const avg = (urut.reduce((t, x) => t + x.frekuensi, 0) / Math.max(urut.length, 1)) || 1;
@@ -84,12 +84,12 @@ await step('SEMUA 22 bab terbuka (bagian, gambar+ukuran, glosarium, visual) dan 
   assert.ok(vis >= 100, 'visual ' + vis);
   await call('GET', api('bab/..%2F..%2Fetc'), undefined, U.token, 404);
 });
-await step('soal FK: tipe, status kunci, 21 soal tanpa opsi, 3 soal bergambar', async () => {
+await step('soal FK: tipe, status kunci, 10 soal tanpa opsi, 3 soal bergambar', async () => {
   const all = []; for (const b of babs) all.push(...(await call('GET', api('soal/' + b.id), undefined, U.token)).soal);
   const by = (f) => all.reduce((m, q) => { m[f(q)] = (m[f(q)] || 0) + 1; return m; }, {});
-  assert.deepEqual(by((q) => q.tipe), { mcq: 672, '1234': 157, short: 21 });
-  assert.deepEqual(by((q) => q.status_kunci), { 'dari-pengguna': 775, 'terverifikasi-sumber': 37, meragukan: 35, disimpulkan: 3 });
-  assert.equal(all.filter((q) => !q.opsi || !Object.keys(q.opsi).length).length, 21);
+  assert.deepEqual(by((q) => q.tipe), { mcq: 678, '1234': 158, short: 10 });
+  assert.deepEqual(by((q) => q.status_kunci), { 'dari-pengguna': 765, 'terverifikasi-sumber': 37, disimpulkan: 44 });
+  assert.equal(all.filter((q) => !q.opsi || !Object.keys(q.opsi).length).length, 10);
   const gambar = all.filter((q) => q.gambar); assert.equal(gambar.length, 3);
   for (const q of gambar) { const r = await raw('GET', api('aset/' + q.gambar.replace(/^assets\//, '')), undefined, U.token); assert.equal(r.status, 200, q.gambar); assert.equal(r.headers.get('content-type'), 'image/png'); assert.ok((await r.arrayBuffer()).byteLength > 1000); checks += 2; }
 });

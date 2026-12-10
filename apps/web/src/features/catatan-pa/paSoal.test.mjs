@@ -35,12 +35,12 @@ test('toQuestion: tidak mengubah teks soal pada seluruh 460 soal', () => {
   assert.equal(n, 460);
 });
 
-test('lencana kunci: #118 dan #308 tampil peringatan', () => {
+test('lencana kunci: tidak ada soal bab yang diberi peringatan', () => {
   const warn = [];
   for (const f of fs.readdirSync(SOAL).filter((x) => /^\d\d-.*(?<!\.en)\.json$/.test(x))) {
     for (const q of load(f).soal) if (keyBadge(q)?.chip === 'chip-warn') warn.push(q.id);
   }
-  assert.deepEqual(warn.sort(), ['genetic-pediatric-118', 'liver-308']);
+  assert.deepEqual(warn, []);
   assert.equal(keyBadge({ status_kunci: 'dari-pengguna' }), null);
 });
 
@@ -81,14 +81,15 @@ test('groupStats menghitung dikerjakan dan salah', () => {
   assert.deepEqual(groupStats(undefined, undefined), { total: 0, done: 0, wrong: 0 });
 });
 
-test('PK: lencana hanya meragukan/disimpulkan, soal tanpa opsi, catatan QC', () => {
+test('PK: tanpa lencana status kunci, soal tanpa opsi, catatan QC', () => {
   assert.equal(keyBadge({ status_kunci: 'terverifikasi-sumber' }, 'pk'), null);
   assert.equal(keyBadge({ status_kunci: 'terverifikasi-sumber' }, 'pa').label, 'Kunci cocok dengan sumber');
   assert.equal(keyBadge({ status_kunci: 'dari-pengguna' }, 'pk'), null);
   assert.equal(keyBadge({ status_kunci: 'terverifikasi-sumber' }, 'fk'), null); // Farmakologi mengikuti aturan PK
-  assert.equal(keyBadge({ status_kunci: 'meragukan' }, 'fk').label, 'Kunci diragukan, cek dosen');
-  assert.equal(keyBadge({ status_kunci: 'meragukan' }, 'pk').label, 'Kunci diragukan, cek dosen');
-  assert.equal(keyBadge({ status_kunci: 'disimpulkan' }, 'pk').label, 'Kunci disimpulkan');
+  assert.equal(keyBadge({ status_kunci: 'meragukan' }, 'fk'), null);
+  assert.equal(keyBadge({ status_kunci: 'meragukan' }, 'pa'), null);
+  assert.equal(keyBadge({ status_kunci: 'disimpulkan' }, 'pk'), null);
+  assert.equal(keyBadge({ status_kunci: 'disimpulkan' }, 'pa'), null);
   assert.equal(hasOptions({ opsi: { A: 'x' } }), true); assert.equal(hasOptions({ opsi: {} }), false); assert.equal(hasOptions({}), false);
   assert.deepEqual(toQuestion({ id: 's', stem: 'x', kunci: '', pembahasan: { benar: 'jawab' } }).options, []);
   assert.equal(qcNote({}), null); assert.equal(qcNote({ qcKunci: { hasil: 'setuju', catatan: '', usulan: '' } }), null);
@@ -103,5 +104,5 @@ test('paket PK: semua soal dapat dikonversi dan tipe 1234 / sebab_akibat tetap p
     assert.ok(c.options.length >= 2 && c.options.every((o) => /^[A-E]$/.test(o.label)), q.id);
     assert.ok(c.options.some((o) => o.label === q.kunci), q.id);
   }
-  assert.equal(n, 427); assert.equal(tanpa, 1);
+  assert.equal(n, 427); assert.equal(tanpa, 0);
 });

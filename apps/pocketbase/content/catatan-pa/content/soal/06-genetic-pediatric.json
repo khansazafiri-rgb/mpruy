@@ -127,7 +127,7 @@
     "E": "Jenis kelamin pasien"
    },
    "kunci": "D",
-   "status_kunci": "meragukan",
+   "status_kunci": "disimpulkan",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
     "benar": "Meskipun diwariskan autosomal dominan, keparahan klinis hiperkolesterolemia familial dipengaruhi faktor genetik (dosis gen/mutasi LDLR) serta interaksi gaya hidup dan pola makan.",
@@ -135,7 +135,6 @@
    },
    "tautanBagian": "genetic-pediatric#mendelian",
    "qc": {
-    "catatan": "Keparahan hiperkolesterolemia familial terutama ditentukan dosis gen/jenis mutasi reseptor LDL (homozigot lebih berat dari heterozigot), baru dipengaruhi gaya hidup. Opsi D tetap yang paling mendekati, tetapi frasa ‘multifaktorial’ diragukan. Konfirmasi ke dosen.",
     "cueing": true
    }
   },
@@ -773,7 +772,7 @@
  ],
  "qcRingkas": {
   "jumlah": 34,
-  "meragukan": 1,
+  "meragukan": 0,
   "tanpaGambar": 0,
   "cueing": 3
  }

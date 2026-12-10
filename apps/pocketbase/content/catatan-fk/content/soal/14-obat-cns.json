@@ -2,7 +2,7 @@
  "bab": "obat-cns",
  "ujian": "UAB",
  "judul": "Obat Sistem Saraf Pusat (CNS)",
- "jumlah": 87,
+ "jumlah": 84,
  "soal": [
   {
    "id": "obat-cns-001",
@@ -735,35 +735,6 @@
    }
   },
   {
-   "id": "obat-cns-029",
-   "bab": "obat-cns",
-   "ujian": "UAB",
-   "nomorAsli": 29,
-   "kodeSkimming": "N29",
-   "tipe": "short",
-   "subtopik": "antikejang-antiepilepsi",
-   "stem": "Seorang perempuan berusia 44 tahun sedang dirawat di rumah sakit dengan gejala kejang dan mendapat terapi obat golongan Hidantoin. Dokter akan memilih salah satu obat anti kejang per oral yang memiliki karakteristik farmakokinetik terbaik diantara beberapa obat yang aktivitas antikonvulsannya setara dengan Phenytoin. Obat yang dipilih oleh dokter adalah  [Pilihan di tabulasi: A. Obat A; B. Obat B; C. Obat C; D. Obat D; E. Obat E]",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
-   "pembahasan": {
-    "benar": "Jawaban: Tabel perbandingan Obat A–E tidak terlampir pada sheet asli",
-    "opsi": {}
-   },
-   "tautanBagian": "obat-cns#antikejang-antiepilepsi",
-   "freq": 1,
-   "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Tabel perbandingan Obat A–E tidak terlampir pada sheet asli",
-   "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Tabel perbandingan Obat A-E tidak terlampir di tabulasi; soal tidak dapat dinilai.",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Tabel perbandingan Obat A-E tidak terlampir di tabulasi; soal tidak dapat dinilai."
-  },
-  {
    "id": "obat-cns-030",
    "bab": "obat-cns",
    "ujian": "UAB",
@@ -1092,64 +1063,6 @@
     "usulan": "",
     "diperiksa": "2026-12-02"
    }
-  },
-  {
-   "id": "obat-cns-040",
-   "bab": "obat-cns",
-   "ujian": "UAB",
-   "nomorAsli": 40,
-   "kodeSkimming": "N40",
-   "tipe": "short",
-   "subtopik": "antidepresan",
-   "stem": "Berikut ini pernyataan yang benar mengenai mekanisme kerja antidepresan (1) Buproprion pada No 3 (2) Phenetzine pada No 4 (3) Amitriptyline pada No 5 (4) Fluoxetine pada No 6  [Pilihan di tabulasi: A. (1), (2), (3); B. (1), (3); C. (2), (4); D. (4) saja; E. (1), (2), (3), (4)]",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
-   "pembahasan": {
-    "benar": "Jawaban: Gambar skema antidepresan tidak terlampir pada sheet asli",
-    "opsi": {}
-   },
-   "tautanBagian": "obat-cns#antidepresan",
-   "freq": 1,
-   "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Gambar skema antidepresan tidak terlampir pada sheet asli",
-   "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Gambar skema antidepresan tidak terlampir; pilihan tidak dapat dinilai.",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Gambar skema antidepresan tidak terlampir; pilihan tidak dapat dinilai."
-  },
-  {
-   "id": "obat-cns-041",
-   "bab": "obat-cns",
-   "ujian": "UAB",
-   "nomorAsli": 41,
-   "kodeSkimming": "N41",
-   "tipe": "short",
-   "subtopik": "antiparkinson",
-   "stem": "Perhatikan gambar! Berikut ini yang benar mengenai mekanisme kerja obat antiparkinson pada skema di atas  [Pilihan di tabulasi: A. Levodopa pada No. 4; B. Paramipexole pada No 8; C. Selegiline pada No 5; D. Tolcapone pada No 6; E. Ropinirole pada No 7]",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
-   "pembahasan": {
-    "benar": "Jawaban: Gambar skema antiparkinson tidak terlampir pada sheet asli",
-    "opsi": {}
-   },
-   "tautanBagian": "obat-cns#antiparkinson",
-   "freq": 2,
-   "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Gambar skema antiparkinson tidak terlampir pada sheet asli",
-   "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Gambar skema antiparkinson tidak terlampir; pilihan tidak dapat dinilai.",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Gambar skema antiparkinson tidak terlampir; pilihan tidak dapat dinilai."
   },
   {
    "id": "obat-cns-042",
@@ -1755,7 +1668,7 @@
    "kodeSkimming": "N61",
    "tipe": "mcq",
    "subtopik": "antipsikotik",
-   "stem": "Orang HT dan psikosis, ada riwayat alergi. Tbtb dia TD:140/90 dan suhu aga panas. Kenapa? (*Seingatku soalnya Orang tiba-tiba hipertensi, tidak ada riwayat alergi, suhu tubuh tinggi = NMS, efek samping obat antipsikosis)",
+   "stem": "Orang dengan hipertensi dan psikosis yang mendapat obat antipsikosis tiba-tiba mengalami TD 140/90 dan suhu agak panas, tanpa riwayat alergi. Kenapa?",
    "opsi": {
     "A": "Alergi obat HT",
     "B": "Alergi obat antipsikosis",
@@ -1763,22 +1676,21 @@
     "D": "Efek samping obat antipsikosis"
    },
    "kunci": "D",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Efek samping obat antipsikosis",
+    "benar": "Pasien psikosis yang mendapat antipsikotik lalu mengalami kenaikan tekanan darah dan demam tanpa riwayat alergi mengarah ke sindrom neuroleptik maligna, yaitu efek samping antipsikotik akibat blokade D2 berlebih.\n\nOpsi lain: Alergi tidak lazim menimbulkan demam dan hipertensi tanpa ruam atau sesak; kompensasi hipertensi tidak menjelaskan suhu tinggi.",
     "opsi": {}
    },
    "tautanBagian": "obat-cns#antipsikotik",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Stem ditulis ulang dari ingatan (HT dan alergi bertentangan dengan catatan dalam kurung); kunci D (NMS karena efek samping antipsikotik) hanya masuk akal menurut catatan itu.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Stem ditulis ulang dari ingatan (HT dan alergi bertentangan dengan catatan dalam kurung); kunci D (NMS karena efek samping antipsikotik) hanya masuk akal menurut catatan itu."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "obat-cns-062",
@@ -2582,31 +2494,30 @@
    "kodeSkimming": "N88",
    "tipe": "mcq",
    "subtopik": "toksikologi-napza-dan-alkohol",
-   "stem": "Keracunan midriasis keringetan pencandu napza, dikasi antidotum, metabolik asidosis",
+   "stem": "Keracunan dengan midriasis, berkeringat, pecandu napza, dan asidosis metabolik, diberi antidotum. Mekanisme antidotum tersebut adalah",
    "opsi": {
     "A": "Pengahambat acetaminofen dehydrogenase",
     "B": "Inducer acetaminof dehidro",
     "C": "Penghambat alkohol dehidro",
     "D": "Inducer alkohol dehidro",
-    "E": "[*Seingatku ada aldehyde dehydro juga(?)]"
+    "E": "Penghambat aldehid dehidrogenase"
    },
    "kunci": "C",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Penghambat alkohol dehidro",
+    "benar": "Asidosis metabolik pada keracunan alkohol toksik (metanol atau etilen glikol) ditangani dengan penghambat alkohol dehidrogenase seperti fomepizol atau etanol, yang mencegah pembentukan metabolit toksik.\n\nOpsi lain: Penghambatan atau induksi asetaminofen dehidrogenase tidak relevan. Induksi alkohol dehidrogenase justru mempercepat pembentukan metabolit toksik.",
     "opsi": {}
    },
    "tautanBagian": "obat-cns#toksikologi-napza-dan-alkohol",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Stem tidak lengkap/campur (midriasis, berkeringat, pecandu napza, asidosis metabolik, antidotum) dan opsi E berisi catatan penulis; kunci C (penghambat alkohol dehidrogenase = fomepizol) hanya cocok untuk keracunan metanol/etilen glikol.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Stem tidak lengkap/campur (midriasis, berkeringat, pecandu napza, asidosis metabolik, antidotum) dan opsi E berisi catatan penulis; kunci C (penghambat alkohol dehidrogenase = fomepizol) hanya cocok untuk keracunan metanol/etilen glikol."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "obat-cns-089",
@@ -2824,9 +2735,9 @@
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Amonium klorida merupakan dispositional antagonist yang dapat meningkatkan ekskresi Amphetamine",
+    "benar": "Amfetamin adalah basa lemah. Amonium klorida mengasamkan urin sehingga amfetamin terionisasi dan lebih banyak diekskresi, disebut antagonis dispositional.\n\nOpsi lain: Natrium bikarbonat membasakan urin dan menurunkan ekskresi amfetamin. Fentolamin memblok alfa-adrenoseptor, bukan takikardi. Suksimer mengikat logam, bukan amfetamin.",
     "opsi": {}
    },
    "tautanBagian": "obat-cns#toksikologi-napza-dan-alkohol",
@@ -2836,7 +2747,7 @@
     "hasil": "setuju",
     "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
+    "diperiksa": "2026-12-10"
    }
   },
   {

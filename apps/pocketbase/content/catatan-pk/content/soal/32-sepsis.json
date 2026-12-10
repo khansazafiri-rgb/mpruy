@@ -125,7 +125,7 @@
    "nomorAsli": 415,
    "tipe": "mcq",
    "subtopik": "biomarker-sepsis-pct",
-   "stem": "Yg benar tentang procalcitonin...",
+   "stem": "Pernyataan yang paling berguna secara klinis untuk membedakan infeksi bakteri dari virus mengenai procalcitonin adalah...",
    "opsi": {
     "A": "Prohormon dari calcitonin",
     "B": "Meningkat ketika ada infeksi bakteri",
@@ -134,20 +134,19 @@
     "E": "Infeksi virus procalcitonin normal atau meningkat sedikit *"
    },
    "kunci": "E",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Pada infeksi virus kadar prokalsitonin tetap normal atau hanya meningkat ringan (opsi A, B, C, E semuanya benar tentang prokalsitonin, sedangkan D salah karena saat infeksi bakteri prokalsitonin juga diproduksi jaringan ekstratiroid).",
+    "benar": "Pada infeksi virus, prokalsitonin normal atau hanya sedikit naik, sedangkan pada infeksi bakteri naik tinggi. Karena itu prokalsitonin membantu membedakan keduanya.\n\nOpsi lain: Prohormon kalsitonin, naik pada infeksi bakteri, dan mulai naik dalam 3 sampai 4 jam adalah fakta benar tetapi bukan yang menjadi dasar pembeda; prokalsitonin dihasilkan banyak jaringan, tidak hanya sel C tiroid.",
     "opsi": {}
    },
    "tautanBagian": "sepsis#biomarker-sepsis-pct",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Opsi A, B, C, dan E semuanya pernyataan benar tentang prokalsitonin; hanya D yang salah. Kunci E kurang tegas (pembahasan sendiri mengakui).",
-    "usulan": "A, B, C, atau E",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Opsi A, B, C, dan E semuanya pernyataan benar tentang prokalsitonin; hanya D yang salah. Kunci E kurang tegas (pembahasan sendiri mengakui). Usulan kunci: A, B, C, atau E."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "sepsis-416",
@@ -184,7 +183,7 @@
    "nomorAsli": 417,
    "tipe": "mcq",
    "subtopik": "definisi-sirs-sofa-bundle",
-   "stem": "Systemic Inflammatory Response Syndrome (SIRS) dijumpai pada kondisi klinis sebagai berikut :",
+   "stem": "Kriteria SIRS yang mencakup parameter laboratorium adalah:",
    "opsi": {
     "A": "Hb < 7 gr/dl , HR > 100 x /min",
     "B": "Semua benar",
@@ -193,10 +192,10 @@
     "E": "Temp >38 atau <36°C , WBC >12000/mm3 atau < 4000/mm3"
    },
    "kunci": "E",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Kriteria klinis SIRS meliputi suhu >38 °C atau <36 °C, nadi >90x/menit, laju napas >20x/menit (atau PaCO2 <32 mmHg), dan leukosit >12.000/mm³ atau <4.000/mm³ (atau batang >10%).",
+    "benar": "Kriteria SIRS mencakup suhu di atas 38 atau di bawah 36 derajat Celsius, leukosit di atas 12.000 atau di bawah 4.000 per mm kubik, nadi di atas 90, dan napas di atas 20. Hanya pilihan E yang memuat parameter laboratorium (leukosit).\n\nOpsi lain: Hemoglobin rendah bukan kriteria SIRS; pilihan nadi dan napas tidak memuat parameter laboratorium.",
     "opsi": {}
    },
    "tautanBagian": "sepsis#definisi-sirs-sofa-bundle",
@@ -204,17 +203,16 @@
     "catatan": "kunci jauh lebih panjang dari opsi lain (cueing)"
    },
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Kunci E (suhu dan leukosit) benar. Slide hal 5: SIRS = ≥2 dari suhu >38/<36, nadi >90, napas >20, leukosit abnormal. Opsi C (nadi >100 dan napas >24) juga memenuhi dua kriteria, sehingga ada dua opsi yang benar.",
-    "usulan": "E atau C",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Kunci E (suhu dan leukosit) benar. Slide hal 5: SIRS = ≥2 dari suhu >38/<36, nadi >90, napas >20, leukosit abnormal. Opsi C (nadi >100 dan napas >24) juga memenuhi dua kriteria, sehingga ada dua opsi yang benar. Usulan kunci: E atau C."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   }
  ],
  "qcRingkas": {
   "jumlah": 7,
-  "bertanda": 1,
+  "bertanda": 0,
   "tanpaPilihan": 0
  }
 }

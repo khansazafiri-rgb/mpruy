@@ -283,7 +283,7 @@
    "bab": "liver",
    "nomorAsli": 308,
    "subtopik": "ikterus-kolestasis",
-   "stem": "Xeno (40 tahun) mengeluh kulit dan sklera berwarna kuning tanpa mual atau muntah dengan tanda vital normal. Laboratorium menunjukkan SGOT/SGPT sedikit meningkat, peningkatan bilirubin serum tidak terkonjugasi/gangguan ekskresi bilirubin herediter, ALP normal, dan serologi hepatitis virus negatif. Penyebab yang paling mungkin di antara pilihan berikut adalah...",
+   "stem": "Xeno (40 tahun) mengeluh kulit dan sklera berwarna kuning tanpa mual atau muntah dengan tanda vital normal. Laboratorium menunjukkan SGOT/SGPT sedikit meningkat, peningkatan bilirubin serum terkonjugasi (gangguan ekskresi bilirubin herediter), ALP normal, dan serologi hepatitis virus negatif. Penyebab yang paling mungkin di antara pilihan berikut adalah...",
    "opsi": {
     "A": "Karsinoma kaput pankreas",
     "B": "Kolangitis supuratif akut",
@@ -292,7 +292,7 @@
     "E": "Batu saluran empedu obstruktif"
    },
    "kunci": "D",
-   "status_kunci": "meragukan",
+   "status_kunci": "disimpulkan",
    "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_anatomi_2026_460_soal.html)",
    "pembahasan": {
     "benar": "Jawaban lengkap: Dubin-Johnson syndrome (kelainan genetik metabolisme bilirubin). Ikterus tanpa tanda obstruksi bilier (ALP normal) maupun infeksi hepatitis virus yang berkaitan dengan gangguan ekskresi bilirubin herediter sesuai dengan sindrom Dubin-Johnson (defek transporter MRP2).",
@@ -300,7 +300,6 @@
    },
    "tautanBagian": "liver#ikterus-kolestasis",
    "qc": {
-    "catatan": "Stem menyebut bilirubin ‘tidak terkonjugasi’, sedangkan sindrom Dubin-Johnson menyebabkan hiperbilirubinemia TERKONJUGASI. Opsi D tetap satu-satunya kelainan ekskresi bilirubin herediter di antara pilihan; sebaiknya stem diperbaiki.",
     "cueing": true
    }
   },
@@ -464,7 +463,7 @@
  ],
  "qcRingkas": {
   "jumlah": 20,
-  "meragukan": 1,
+  "meragukan": 0,
   "tanpaGambar": 2,
   "cueing": 4
  }

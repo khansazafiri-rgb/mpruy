@@ -33,7 +33,7 @@ referensi/
 `gambar.json` : `{ "<idGambar>": { alt, caption, lihat, slide } }`; file di `assets/<id-bab>/<idGambar>.webp`. Tampilkan caption dan kalimat "Yang perlu kamu lihat: …" (`lihat`). Sediakan zoom.
 
 ## Soal (`soal/NN-<bab>.json`)
-`{ bab, judul, jumlah, soal[], qcRingkas }`; tiap soal: `id, bab, nomorAsli, subtopik (id bagian), stem, opsi {A..E}, kunci, status_kunci (terverifikasi-sumber|disimpulkan|meragukan|dari-pengguna), sumberKunci, pembahasan {benar, ...}, tautanBagian ("bab#bagian"), gambar?/catatanGambar?, qc?`. Soal berstatus `meragukan` (#118, #308) harus tampil dengan lencana peringatan.
+`{ bab, judul, jumlah, soal[], qcRingkas }`; tiap soal: `id, bab, nomorAsli, subtopik (id bagian), stem, opsi {A..E}, kunci, status_kunci (terverifikasi-sumber|disimpulkan|meragukan|dari-pengguna), sumberKunci, pembahasan {benar, ...}, tautanBagian ("bab#bagian"), gambar?/catatanGambar?, qc?`. Semua kunci sudah ditetapkan (tidak ada lagi soal berstatus `meragukan`); UI tidak menampilkan lencana atau catatan peninjauan. Kotak `cek` dan `perluDicek[]` pada data bab tidak ditampilkan.
 
 ## Visual interaktif (`visual/<id>.json`)
 Semua punya `judul, caption, statusVisual, dibuatOleh, sumberCek, luarBab, cek[], jenis`. Jenis dan isinya:

@@ -8,7 +8,7 @@ import { OptionList } from '@/components/QuestionView';
 import { EmptyState, ErrorState, PageLoader, Segmented } from '@/components/ui';
 import { useApi } from '@/lib/useApi';
 import { useContentLang, withLang } from './paLang';
-import { DataTable, Figure, Kotak, Rich } from './Blocks';
+import { DataTable, Figure, Rich } from './Blocks';
 import { PaImage, usePaIndex } from './paApi';
 import { PA_BASE } from './paBase';
 import { tt } from './paText';
@@ -134,8 +134,6 @@ function Lesi({ lesi }) {
           {lap && LAP_TAB[tab] && <LaporanBlok lap={lap} tab={tab} />}
         </div>
         {lesi.pembeda && <aside className="pa-box pa-box-progress" aria-label={tt('Pembeda')}><p className="pa-box-h"><span aria-hidden>↔️</span> {tt('Pembeda')}</p><Rich text={lesi.pembeda} /></aside>}
-        {(lesi.perluDicek || []).map((t, i) => <Kotak key={i} k={{ jenis: 'cek', isi: t }} />)}
-        {(lap?.perluDicek || []).map((t, i) => <Kotak key={`lap-${i}`} k={{ jenis: 'cek', isi: t }} />)}
       </div>
     </article>
   );

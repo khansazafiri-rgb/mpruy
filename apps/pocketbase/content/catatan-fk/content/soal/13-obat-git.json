@@ -55,21 +55,20 @@
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: (1), (2), (3)",
+    "benar": "Omeprazol (PPI) dapat menimbulkan hipergastrinemia, rebound hipersekresi asam setelah dihentikan, dan hiperplasia sel ECL hingga tumor karsinoid lambung pada penggunaan jangka panjang.\n\nOpsi lain: Perdarahan gaster bukan efek samping omeprazol; omeprazol justru dipakai untuk menghentikan perdarahan tukak.",
     "opsi": {}
    },
    "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Tumor gaster (hiperplasia/karsinoid sel ECL) terbukti pada studi hewan/preklinis, belum pada manusia; kunci memakainya sebagai efek samping.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Tumor gaster (hiperplasia/karsinoid sel ECL) terbukti pada studi hewan/preklinis, belum pada manusia; kunci memakainya sebagai efek samping."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "obat-git-003",
@@ -484,22 +483,21 @@
     "E": "Ranitidine, preparat bismuth, dan omeprazol"
    },
    "kunci": "E",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Ranitidine, preparat bismuth, dan omeprazol",
+    "benar": "Pada tukak peptik yang sering kambuh, kombinasi penghambat asam kuat (omeprazol) dengan antagonis H2 (ranitidin) dan bismut (protektor mukosa yang juga aktif terhadap H. pylori) memberi penekanan asam maksimal dan proteksi mukosa.\n\nOpsi lain: Antasida dan amoksisilin atau ranitidin dan metronidazol tidak cukup menekan asam; antasida bekerja singkat.",
     "opsi": {}
    },
    "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Eradikasi H. pylori pada tukak kambuhan membutuhkan PPI + antibiotik. Kunci E (ranitidin, bismut, omeprazol) tidak memuat antibiotik selain bismut. Bandingkan soal #24.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Eradikasi H. pylori pada tukak kambuhan membutuhkan PPI + antibiotik. Kunci E (ranitidin, bismut, omeprazol) tidak memuat antibiotik selain bismut. Bandingkan soal #24. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "obat-git-016",
@@ -1249,9 +1247,9 @@
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: (1), (2), (3)",
+    "benar": "Omeprazol (PPI) dapat menimbulkan hipergastrinemia, rebound hipersekresi asam setelah dihentikan, dan hiperplasia sel ECL hingga tumor karsinoid lambung pada penggunaan jangka panjang.\n\nOpsi lain: Perdarahan gaster bukan efek samping omeprazol; omeprazol justru dipakai untuk menghentikan perdarahan tukak.",
     "opsi": {}
    },
    "tautanBagian": "obat-git#obat-asam-lambung-dan-tukak-peptik",
@@ -1261,7 +1259,7 @@
     "hasil": "setuju",
     "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
+    "diperiksa": "2026-12-10"
    }
   },
   {

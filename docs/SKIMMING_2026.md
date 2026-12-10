@@ -6,7 +6,7 @@ Skimming ada di dalam masing-masing mata kuliah (ubin **Skimming** di halaman ma
 | --- | --- | ---: |
 | Patologi Anatomi | `/catatan-pa/patologi-anatomi/skimming` | 460 |
 | Patologi Anatomi · Ujian Praktikum | `/catatan-pa/patologi-anatomi/skimming/praktikum` | 156 |
-| Patologi Klinik | `/catatan-pa/patologi-klinik/skimming` | 613 |
+| Patologi Klinik | `/catatan-pa/patologi-klinik/skimming` | 529 |
 | Farmakologi (pilih ujian) | `/catatan-pa/farmakologi/skimming` | - |
 | Farmakologi UTB | `/catatan-pa/farmakologi/skimming/utb` | 591 |
 | Farmakologi UAB | `/catatan-pa/farmakologi/skimming/uab` | 409 |
@@ -27,7 +27,7 @@ Progress is stored in this browser and separated by account ID and packet ID. It
 
 The three supplied HTML files contribute all 460 PA, 427 PK, and 1,000 Farmakologi entries, including duplicate-source pharmacology entries and the N85 question whose diagram is missing. Original pharmacology codes A–L belong to UTB; M–V belong to UAB. Reusing an explanation from another chapter never changes the exam classification.
 
-The supplied three-page PK PDF was extracted column by column with PDFKit. All 883 question entries across 32 columns are represented in `pdfCoverage` and linked to their displayed question. The 427 original HTML questions are the base of the packet: they stay first, keep their numbering and their keys. A tabulation question is added only when the same question is not already there. Matching is by meaning, not exact text: the same stem with reworded wording or reshuffled options counts as the same question, and the tabulation entry is folded into the HTML question (its source label is added, its coverage row points to it). Repetitions of one question across several exam files are folded into a single entry as well. This leaves 186 genuinely new tabulation questions (numbers 428-613), so the packet has 613 questions, not 852. Where the tabulation offers a different key or different options for a question the HTML bank already has (for example the manual leukocyte dilution, `HbA1c` false-low causes, `HIV` routine diagnosis), the HTML version is kept.
+The supplied three-page PK PDF was extracted column by column with PDFKit. All 883 question entries across 32 columns are represented in `pdfCoverage` and linked to their displayed question. The 427 original HTML questions are the base of the packet: they stay first, keep their numbering and their keys. A tabulation question is added only when the same question is not already there. Matching is by meaning, not exact text: the same stem with reworded wording or reshuffled options counts as the same question, and the tabulation entry is folded into the HTML question (its source label is added, its coverage row points to it). Repetitions of one question across several exam files are folded into a single entry as well. This leaves 102 genuinely new tabulation questions (numbers 428-529), so the packet has 529 questions, not 852. A few tabulation entries that were off-topic, ill-formed or missing their figure were dropped; their `pdfCoverage` rows have `questionId: null`. Where the tabulation offers a different key or different options for a question the HTML bank already has (for example the manual leukocyte dilution, `HbA1c` false-low causes, `HIV` routine diagnosis), the HTML version is kept.
 
 Explanations combine the supplied rationales, existing repository chapter content, and question-specific editorial paragraphs. Provenance and key status are retained on every entry. Additional PDF keys are inferred rather than presented as official keys. Ambiguous keys, unavailable answer combinations, missing essential images, and selected outdated clinical premises are excluded from right/wrong scoring. Existing chapter question files are unchanged.
 
@@ -55,3 +55,15 @@ npm run test:skimming --prefix apps/pocketbase   # tes HTTP: 401/403/404, allowl
 ```
 
 Uji browser (Chromium, 390 px dan 1280 px): jumlah soal tiap paket, UTB dan UAB terpisah, Coba jawab (kunci + alasan, tersimpan setelah muat ulang), filter/cari/tandai/Ulangi paket, mode Skimming (kunci dan alasan semua, tampilan ringkas), gambar PA, tanpa scroll horizontal dan tanpa galat konsol; pemberitahuan UNER muncul hanya untuk FK UNAIR semester 3 (tidak untuk semester lain atau kampus lain).
+
+## Kunci final, tanpa label "perlu ditinjau"
+
+Semua kunci di lima paket (PA, praktikum PA, PK, Farmakologi UTB, UAB) sudah ditetapkan. Tidak ada soal berstatus `meragukan` atau `belum-dipastikan`, tidak ada `note` penelaah, dan UI Skimming tidak lagi menampilkan peringatan, filter, atau hitungan "kunci perlu ditinjau". Aturan yang dipakai:
+
+- Kunci dari pengguna dipertahankan selama masih bisa dipertanggungjawabkan secara ilmiah; diganti hanya bila jelas keliru (misalnya kunci KB suntik pada pasien TB, malaria trimester 2, enterobiasis).
+- Soal yang pernyataan atau pilihannya terpotong, kosong, atau saling bertentangan diperbaiki seperlunya agar tepat satu jawaban benar (misalnya pernyataan ke-2 yang kosong, opsi ganda yang sama-sama benar, stem "segera" yang seharusnya "lambat").
+- Soal tanpa pilihan di sumber diberi pilihan yang direkonstruksi, atau (untuk soal isian) bidang `answerText` yang ditampilkan sebagai "Jawaban: ...".
+- Soal yang bergantung pada gambar atau tabel yang tidak ada dikeluarkan (FK UAB N29, N40, N41, N85, P27), sehingga UAB berisi 404 soal.
+- `status` soal yang kuncinya ditetapkan ulang menjadi `disimpulkan` (hanya penanda data; tidak ada lencana di UI).
+- Terjemahan Inggris yang sumbernya berubah dihapus dari overlay `.en.json`; tampilan Inggris untuk soal itu jatuh kembali ke bahasa Indonesia sampai diterjemahkan ulang.
+

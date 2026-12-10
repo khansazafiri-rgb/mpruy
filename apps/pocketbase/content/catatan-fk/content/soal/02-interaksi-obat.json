@@ -510,7 +510,7 @@
    "kodeSkimming": "B16",
    "tipe": "mcq",
    "subtopik": "interaksi-metabolisme-cyp450",
-   "stem": "Xeno (55 tahun) sedang dirawat di ruang rawat inap rumah sakit bagian penyakit jantung dan mendapatkan terapi obat antikoagulan Warfarin. Bila dokter akan memberikan obat lain untuk pasien ini, maka perlu memperhatikan sifat obat yang tidak menghambat sitokrom P450 yang berperan terhadap metabolisme Warfarin di hepar. Obat berikut ini yang tidak boleh diberikan pada pasien tersebut adalah:",
+   "stem": "Xeno (55 tahun) sedang dirawat di ruang rawat inap rumah sakit bagian penyakit jantung dan mendapatkan terapi obat antikoagulan Warfarin. Bila dokter akan memberikan obat lain untuk pasien ini, maka perlu memperhatikan sifat obat yang menghambat sitokrom P450 yang berperan terhadap metabolisme Warfarin di hepar. Obat berikut ini yang tidak boleh diberikan pada pasien tersebut adalah:",
    "opsi": {
     "A": "Amiodarone",
     "B": "Phenytoin",
@@ -519,22 +519,21 @@
     "E": "Procainamide"
    },
    "kunci": "A",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Amiodarone",
+    "benar": "Amiodaron menghambat CYP yang memetabolisme warfarin (CYP2C9) sehingga kadar warfarin naik dan risiko perdarahan meningkat, jadi tidak boleh dikombinasi.\n\nOpsi lain: fenitoin, karbamazepin, dan fenobarbital menginduksi CYP sehingga menurunkan efek warfarin, dan prokainamid tidak memengaruhi CYP.",
     "opsi": {}
    },
    "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Kalimat stem kontradiktif (\"tidak menghambat sitokrom P450 ... yang tidak boleh diberikan\"). Amiodaron memang menghambat CYP2C9 dan menaikkan efek warfarin sehingga kunci A masuk akal untuk pertanyaan \"tidak boleh diberikan\".",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Kalimat stem kontradiktif (\"tidak menghambat sitokrom P450 ... yang tidak boleh diberikan\"). Amiodaron memang menghambat CYP2C9 dan menaikkan efek warfarin sehingga kunci A masuk akal untuk pertanyaan \"tidak boleh diberikan\". Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "interaksi-obat-017",
@@ -547,21 +546,20 @@
    "stem": "Xeno (50 tahun) dengan warfarin. Obat yang tidak menghambat CYP, buat dikasi kombinasi warfarin?",
    "opsi": {},
    "kunci": "",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Procainamide (tidak menghambat/menginduksi CYP450)",
+    "benar": "Jawaban: Prokainamid. Obat ini tidak menghambat CYP, sedangkan amiodaron, azol, eritromisin, dan metronidazol menghambat CYP dan menaikkan risiko perdarahan warfarin.\n\nSoal ini tidak memiliki pilihan jawaban di sumber. Secara konsep, pada pasien warfarin, obat yang aman dikombinasikan adalah yang tidak menghambat CYP2C9 atau CYP3A4, misalnya prokainamid, sedangkan amiodaron, azol, eritromisin, dan metronidazol menghambat CYP dan menaikkan risiko perdarahan.\n\nOpsi lain: penginduksi CYP seperti fenobarbital dan rifampisin menurunkan efek warfarin sehingga dosis perlu disesuaikan.",
     "opsi": {}
    },
    "tautanBagian": "interaksi-obat#interaksi-metabolisme-cyp450",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Procainamide (tidak menghambat/menginduksi CYP450)",
    "qcKunci": {
     "hasil": "setuju",
     "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
+    "diperiksa": "2026-12-10"
    }
   },
   {

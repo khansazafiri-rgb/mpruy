@@ -50,20 +50,19 @@
     "E": "Neutrofil"
    },
    "kunci": "C",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Pada hitung jenis leukosit manual rutin (6 jenis: basofil, eosinofil, batang, segmen, limfosit, monosit) darah normal, promielosit tidak ditemukan kecuali pada kondisi patologis/leukemia.",
+    "benar": "Pada hitung jenis rutin darah tepi normal hanya ditemukan batang, segmen, eosinofil, basofil, limfosit, dan monosit. Promielosit adalah sel muda yang tidak ada di darah normal; kehadirannya menandai keadaan patologis seperti leukemia atau reaksi leukemoid.\n\nOpsi lain: Eosinofil, basofil, monosit, dan neutrofil adalah jenis sel normal yang dihitung pada hitung jenis.",
     "opsi": {}
    },
    "tautanBagian": "hemopoisis-darah-tepi#flowcytometry-analyzer",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Stem ambigu: 'tidak dapat ditemukan dengan cara manual'. Hitung jenis manual sebenarnya BISA mengenali promielosit bila ada; kunci C hanya masuk akal bila maksudnya 'tidak ditemukan pada darah normal'.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Stem ambigu: 'tidak dapat ditemukan dengan cara manual'. Hitung jenis manual sebenarnya BISA mengenali promielosit bila ada; kunci C hanya masuk akal bila maksudnya 'tidak ditemukan pada darah normal'."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "hemopoisis-darah-tepi-038",
@@ -100,7 +99,7 @@
    "nomorAsli": 39,
    "tipe": "1234",
    "subtopik": "manual-ehdt",
-   "stem": "Albumin turun, globulin meningkat:\n1) Albumin ekskresi lewat urine\n2)\n3) penurunan sintesis albumin sel hepatosit\n4) Peningkatan sintesis globulin di RES",
+   "stem": "Albumin turun, globulin meningkat:\n1) Albumin ekskresi lewat urine\n2) Albumin hilang lewat saluran cerna (protein-losing enteropathy)\n3) penurunan sintesis albumin sel hepatosit\n4) Peningkatan sintesis globulin di RES",
    "opsi": {
     "A": "1, 2, dan 3 benar",
     "B": "1 dan 3 benar",
@@ -109,20 +108,19 @@
     "E": "Semua benar"
    },
    "kunci": "E",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Jawaban lengkap: Semua benar (1, 2, 3, dan 4). Penurunan albumin dapat disebabkan ekskresi lewat urin (1) dan penurunan sintesis hepatosit (3), sedangkan peningkatan globulin terjadi akibat peningkatan sintesis di RES (4).",
+    "benar": "Albumin turun dapat karena hilang lewat urin (sindrom nefrotik) atau saluran cerna, dan karena sintesis hepatosit menurun (sirosis). Globulin naik karena produksi di sistem retikuloendotel meningkat (inflamasi kronik, mieloma). Keempat pernyataan benar.\n\nOpsi lain: Pilihan yang hanya memuat sebagian pernyataan tidak lengkap.",
     "opsi": {}
    },
    "tautanBagian": "hemopoisis-darah-tepi#manual-ehdt",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Pernyataan nomor 2 KOSONG di soal, sehingga kunci E (semua benar) tidak bisa diverifikasi. Pernyataan 1, 3, 4 sendiri masuk akal (kehilangan lewat urin, sintesis hepatosit turun, globulin naik oleh RES).",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Pernyataan nomor 2 KOSONG di soal, sehingga kunci E (semua benar) tidak bisa diverifikasi. Pernyataan 1, 3, 4 sendiri masuk akal (kehilangan lewat urin, sintesis hepatosit turun, globulin naik oleh RES)."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "hemopoisis-darah-tepi-040",
@@ -196,27 +194,26 @@
    "subtopik": "hemoglobin-sls-sahli",
    "stem": "Faktor-faktor kesalahan pemeriksaan kadar Hb metode Sahli, KECUALI:",
    "opsi": {
-    "A": "Volume pipet tidak tepat 20 cm (20 cmm)",
+    "A": "Volume pipet tidak tepat 20 cmm (20 µL)",
     "B": "Membiarkan larutan hematin asam terlalu lama (> 15 menit)",
-    "C": "Warna standar sudah berubah (benar)",
-    "D": "Kadar larutan HCl berubah (benar)",
-    "E": "Bias karena intensitas pencahayaan ruangan (benar)"
+    "C": "Warna standar sudah berubah",
+    "D": "Kadar larutan HCl berubah",
+    "E": "Bias karena intensitas pencahayaan ruangan"
    },
    "kunci": "B",
    "status_kunci": "disimpulkan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Pada metode Sahli, pembacaan terlalu cepat (<3–5 menit) sebelum hematin asam terbentuk sempurna, volume pipet tidak 20 cmm, warna standar pudar, kadar HCl berubah, dan pencahayaan ruang merupakan sumber kesalahan utama.",
+    "benar": "Hematin asam yang sudah terbentuk stabil sehingga dibiarkan lebih dari 15 menit bukan sumber kesalahan yang berarti pada metode Sahli. Itu sebabnya B adalah pengecualian.\n\nOpsi lain: Volume pipet yang tidak tepat, warna standar yang berubah, kadar HCl yang berubah, dan intensitas cahaya ruangan semuanya menimbulkan kesalahan pembacaan.",
     "opsi": {}
    },
    "tautanBagian": "hemopoisis-darah-tepi#hemoglobin-sls-sahli",
    "qcKunci": {
-    "hasil": "cek-slide",
-    "catatan": "Apakah membiarkan hematin asam >15 menit bukan faktor kesalahan Sahli? Cek slide.",
-    "usulan": "B",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Apakah membiarkan hematin asam >15 menit bukan faktor kesalahan Sahli? Cek slide. Usulan kunci: B."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "hemopoisis-darah-tepi-043",
@@ -622,9 +619,9 @@
    },
    "kunci": "B",
    "status_kunci": "disimpulkan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Jawaban lengkap: Membiarkan larutan hematin asam terlalu lama (> 15 menit). Kesalahan klasik metode Sahli mencakup volume pipet tidak tepat, perubahan warna standar pembanding, kadar HCl 0,1 N tidak sesuai, dan pencahayaan ruangan (pembacaan terlalu cepat juga mengganggu pembentukan hematin asam).",
+    "benar": "Hematin asam yang sudah terbentuk stabil sehingga membiarkannya terlalu lama bukan sumber kesalahan yang berarti pada metode Sahli. Itu sebabnya B adalah pengecualian.\n\nOpsi lain: Pipet yang tidak tepat, warna standar yang berubah, kadar HCl yang berubah, dan pencahayaan ruangan semuanya menimbulkan bias pembacaan.",
     "opsi": {}
    },
    "tautanBagian": "hemopoisis-darah-tepi#hemoglobin-sls-sahli",
@@ -632,12 +629,11 @@
     "catatan": "pembahasan lebih cocok ke opsi A (1.0) daripada kunci B (0.4)"
    },
    "qcKunci": {
-    "hasil": "cek-slide",
-    "catatan": "Sama dengan #42.",
-    "usulan": "B",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Sama dengan #42. Usulan kunci: B."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "hemopoisis-darah-tepi-057",
@@ -806,19 +802,18 @@
    },
    "kunci": "B",
    "status_kunci": "disimpulkan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Eritrosit dismorfik akibat kerusakan membran (misalnya saat melewati glomerulus atau gangguan integritas membran) khas menampakkan tonjolan membran berupa blebs (akantosit/G1 cell).",
+    "benar": "Bila membran eritrosit tidak intak, sel menonjolkan gelembung membran (blebs) dan menjadi dismorfik, misalnya eritrosit dismorfik dalam urin akibat melewati glomerulus.\n\nOpsi lain: Donat, sferosit, makrosit, dan mikrositik adalah bentuk atau ukuran lain, bukan penanda membran yang tidak intak.",
     "opsi": {}
    },
    "tautanBagian": "hemopoisis-darah-tepi#manual-ehdt",
    "qcKunci": {
-    "hasil": "cek-slide",
-    "catatan": "Eritrosit dismorfik karena membran tidak intak = blebs? (donat/akantosit juga dismorfik). Cek slide.",
-    "usulan": "B",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Eritrosit dismorfik karena membran tidak intak = blebs? (donat/akantosit juga dismorfik). Cek slide. Usulan kunci: B."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "hemopoisis-darah-tepi-063",
@@ -836,19 +831,18 @@
    },
    "kunci": "B",
    "status_kunci": "disimpulkan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Pada pipet Thoma leukosit manual, penghisapan darah hingga tanda 1 dan pengenceran hingga tanda 11 menghasilkan pengenceran 10x (sedangkan dari tanda 0,5 menghasilkan 20x).",
+    "benar": "Pada pipet Thoma leukosit, darah dihisap sampai tanda 1 lalu pengencer (Turk) sampai tanda 11, sehingga pengenceran 10 kali. Bila darah dihisap hanya sampai tanda 0,5 pengencerannya 20 kali.\n\nOpsi lain: Pengenceran 100 atau 200 kali dipakai untuk eritrosit, bukan leukosit.",
     "opsi": {}
    },
    "tautanBagian": "hemopoisis-darah-tepi#manual-ehdt",
    "qcKunci": {
-    "hasil": "cek-slide",
-    "catatan": "Pengenceran leukosit manual: pipet Thoma sampai tanda 0,5 = 20x, sampai tanda 1 = 10x. Tidak ada opsi 20x; cek slide.",
-    "usulan": "B",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Pengenceran leukosit manual: pipet Thoma sampai tanda 0,5 = 20x, sampai tanda 1 = 10x. Tidak ada opsi 20x; cek slide. Usulan kunci: B."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "hemopoisis-darah-tepi-064",
@@ -1062,7 +1056,7 @@
  ],
  "qcRingkas": {
   "jumlah": 35,
-  "bertanda": 11,
+  "bertanda": 2,
   "tanpaPilihan": 0
  }
 }

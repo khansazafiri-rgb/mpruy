@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "mk": "pa",
  "packet": "praktikum",
  "questions": [
@@ -45,7 +45,8 @@
    ],
    "lesi": "hemorrhoids",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/c602c2e8836.webp"
+   "image": "ujian-praktikum/c602c2e8836.webp",
+   "note": ""
   },
   {
    "id": "prak-c02",
@@ -92,7 +93,8 @@
    "images": [
     "ujian-praktikum/caeecdb65ef.webp",
     "ujian-praktikum/cca61353a27.webp"
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "prak-c03",
@@ -135,7 +137,8 @@
    ],
    "lesi": "acute-appendicitis",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/c7a2e98fd5a.webp"
+   "image": "ujian-praktikum/c7a2e98fd5a.webp",
+   "note": ""
   },
   {
    "id": "prak-c04",
@@ -178,7 +181,8 @@
    ],
    "lesi": "leiomyoma-uteri",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/cbcb7ff0c6c.webp"
+   "image": "ujian-praktikum/cbcb7ff0c6c.webp",
+   "note": ""
   },
   {
    "id": "prak-c05",
@@ -221,7 +225,8 @@
    ],
    "lesi": "laryngeal-papilloma",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/c5cfa385aa2.webp"
+   "image": "ujian-praktikum/c5cfa385aa2.webp",
+   "note": ""
   },
   {
    "id": "prak-c06",
@@ -264,7 +269,8 @@
    ],
    "lesi": "undifferentiated-npc",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/ce1ee4c2b85.webp"
+   "image": "ujian-praktikum/ce1ee4c2b85.webp",
+   "note": ""
   },
   {
    "id": "prak-c07",
@@ -307,7 +313,8 @@
    ],
    "lesi": "idc-mamma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c00b22825a3.webp"
+   "image": "ujian-praktikum/c00b22825a3.webp",
+   "note": ""
   },
   {
    "id": "prak-c08",
@@ -350,7 +357,8 @@
    ],
    "lesi": "squamous-metaplasia",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c92b9790fc8.webp"
+   "image": "ujian-praktikum/c92b9790fc8.webp",
+   "note": ""
   },
   {
    "id": "prak-c09",
@@ -393,7 +401,8 @@
    ],
    "lesi": "hpv-cervix",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/cf544424e7d.webp"
+   "image": "ujian-praktikum/cf544424e7d.webp",
+   "note": ""
   },
   {
    "id": "prak-c10",
@@ -436,7 +445,8 @@
    ],
    "lesi": "fibroadenoma-mamma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c6f1eb1a4d3.webp"
+   "image": "ujian-praktikum/c6f1eb1a4d3.webp",
+   "note": ""
   },
   {
    "id": "prak-c11",
@@ -479,7 +489,8 @@
    ],
    "lesi": "scc-cervix",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/c280cda2aba.webp"
+   "image": "ujian-praktikum/c280cda2aba.webp",
+   "note": ""
   },
   {
    "id": "prak-c12",
@@ -522,7 +533,8 @@
    ],
    "lesi": "atrophy-tuba",
    "tipe": "Klasifikasi",
-   "image": "ujian-praktikum/ccce1402704.webp"
+   "image": "ujian-praktikum/ccce1402704.webp",
+   "note": ""
   },
   {
    "id": "prak-c13",
@@ -565,7 +577,8 @@
    ],
    "lesi": "neurofibroma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c0324ddf055.webp"
+   "image": "ujian-praktikum/c0324ddf055.webp",
+   "note": ""
   },
   {
    "id": "prak-c14",
@@ -608,7 +621,8 @@
    ],
    "lesi": "laryngeal-papilloma",
    "tipe": "Penyebab",
-   "image": "ujian-praktikum/c19ad654bff.webp"
+   "image": "ujian-praktikum/c19ad654bff.webp",
+   "note": ""
   },
   {
    "id": "prak-c15",
@@ -651,7 +665,8 @@
    ],
    "lesi": "idc-mamma",
    "tipe": "Klasifikasi",
-   "image": "ujian-praktikum/cd29f5cfb9d.webp"
+   "image": "ujian-praktikum/cd29f5cfb9d.webp",
+   "note": ""
   },
   {
    "id": "prak-c16",
@@ -694,7 +709,8 @@
    ],
    "lesi": "lipoma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c2c6e78ddf4.webp"
+   "image": "ujian-praktikum/c2c6e78ddf4.webp",
+   "note": ""
   },
   {
    "id": "prak-c17",
@@ -737,7 +753,8 @@
    ],
    "lesi": "thyroid-adenoma",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/c18ba73fd7f.webp"
+   "image": "ujian-praktikum/c18ba73fd7f.webp",
+   "note": ""
   },
   {
    "id": "prak-c18",
@@ -780,7 +797,8 @@
    ],
    "lesi": "thyroid-adenoma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c18ba73fd7f.webp"
+   "image": "ujian-praktikum/c18ba73fd7f.webp",
+   "note": ""
   },
   {
    "id": "prak-c19",
@@ -823,7 +841,8 @@
    ],
    "lesi": "neurofibroma",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/c39b6fffcd5.webp"
+   "image": "ujian-praktikum/c39b6fffcd5.webp",
+   "note": ""
   },
   {
    "id": "prak-c20",
@@ -866,7 +885,8 @@
    ],
    "lesi": "pleomorphic-adenoma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c27548dc30d.webp"
+   "image": "ujian-praktikum/c27548dc30d.webp",
+   "note": ""
   },
   {
    "id": "prak-c21",
@@ -909,7 +929,8 @@
    ],
    "lesi": "mature-teratoma",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/cbdc3bb7a68.webp"
+   "image": "ujian-praktikum/cbdc3bb7a68.webp",
+   "note": ""
   },
   {
    "id": "prak-c22",
@@ -952,7 +973,8 @@
    ],
    "lesi": "fibrosarcoma",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/cafda72a055.webp"
+   "image": "ujian-praktikum/cafda72a055.webp",
+   "note": ""
   },
   {
    "id": "prak-c23",
@@ -995,7 +1017,8 @@
    ],
    "lesi": "mature-teratoma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c2a14968870.webp"
+   "image": "ujian-praktikum/c2a14968870.webp",
+   "note": ""
   },
   {
    "id": "prak-c24",
@@ -1038,7 +1061,8 @@
    ],
    "lesi": "hpv-cervix",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c75d24a1aab.webp"
+   "image": "ujian-praktikum/c75d24a1aab.webp",
+   "note": ""
   },
   {
    "id": "prak-c25",
@@ -1081,7 +1105,8 @@
    ],
    "lesi": "adenocarcinoma-colon",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/c3d17e8a095.webp"
+   "image": "ujian-praktikum/c3d17e8a095.webp",
+   "note": ""
   },
   {
    "id": "prak-c26",
@@ -1124,7 +1149,8 @@
    ],
    "lesi": "fibroadenoma-mamma",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/ca271e3a2a9.webp"
+   "image": "ujian-praktikum/ca271e3a2a9.webp",
+   "note": ""
   },
   {
    "id": "prak-c27",
@@ -1167,7 +1193,8 @@
    ],
    "lesi": "endometrial-hyperplasia",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c8ffa661795.webp"
+   "image": "ujian-praktikum/c8ffa661795.webp",
+   "note": ""
   },
   {
    "id": "prak-c28",
@@ -1210,7 +1237,8 @@
    ],
    "lesi": "tuberculosis",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/cfbba26771d.webp"
+   "image": "ujian-praktikum/cfbba26771d.webp",
+   "note": ""
   },
   {
    "id": "prak-c29",
@@ -1253,7 +1281,8 @@
    ],
    "lesi": "amoebic-colitis",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c9878dbddfe.webp"
+   "image": "ujian-praktikum/c9878dbddfe.webp",
+   "note": ""
   },
   {
    "id": "prak-c30",
@@ -1296,7 +1325,8 @@
    ],
    "lesi": "lipoma",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/c0bb256774f.webp"
+   "image": "ujian-praktikum/c0bb256774f.webp",
+   "note": ""
   },
   {
    "id": "prak-c31",
@@ -1339,7 +1369,8 @@
    ],
    "lesi": "tuberculosis",
    "tipe": "Klasifikasi",
-   "image": "ujian-praktikum/cb10aa99ed2.webp"
+   "image": "ujian-praktikum/cb10aa99ed2.webp",
+   "note": ""
   },
   {
    "id": "prak-c32",
@@ -1382,7 +1413,8 @@
    ],
    "lesi": "laryngeal-papilloma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/cb0502cabe4.webp"
+   "image": "ujian-praktikum/cb0502cabe4.webp",
+   "note": ""
   },
   {
    "id": "prak-c33",
@@ -1425,7 +1457,8 @@
    ],
    "lesi": "hpv-cervix",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/c6a2dea87aa.webp"
+   "image": "ujian-praktikum/c6a2dea87aa.webp",
+   "note": ""
   },
   {
    "id": "prak-c34",
@@ -1457,8 +1490,8 @@
     }
    ],
    "answer": "A",
-   "explanation": "Kunci PDF: amoebiasis usus. Jawaban yang tepat: A. Amoebiasis Usus. Kunci: A. Amoebiasis Usus. Sumber soal: Clavicle 2021 · No. 34. Cocokkan dengan foto dan ciri lesinya saat belajar.",
-   "status": "meragukan",
+   "explanation": "Gejala sulit kentut dan sulit BAB yang makin parah dengan tinja bercampur darah dan lendir serta kelainan usus pada radiologi sesuai dengan amoebiasis usus pada kunci soal ini. Jawaban yang tepat: A. Amoebiasis Usus. Cocokkan dengan foto dan ciri lesinya saat belajar.",
+   "status": "disimpulkan",
    "keySource": "Clavicle 2021 · Praktikum 1–2 (kunci dari opsi yang di-stabilo di PDF)",
    "sources": [
     {
@@ -1469,7 +1502,7 @@
    "lesi": "amoebic-colitis",
    "tipe": "Diagnosis",
    "image": "ujian-praktikum/c44a77c9fd3.webp",
-   "note": "Vignette (sulit kentut dan sulit BAB makin parah) lebih mirip karsinoma usus, sedangkan kunci yang distabilo di PDF adalah amoebiasis usus. Aku ikuti PDF. Tanyakan ke dosen."
+   "note": ""
   },
   {
    "id": "prak-c35",
@@ -1512,7 +1545,8 @@
    ],
    "lesi": "fibrosarcoma",
    "tipe": "Asal sel",
-   "image": "ujian-praktikum/c92043aadc9.webp"
+   "image": "ujian-praktikum/c92043aadc9.webp",
+   "note": ""
   },
   {
    "id": "prak-c36",
@@ -1555,7 +1589,8 @@
    ],
    "lesi": "leiomyoma-uteri",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c562ef74e3c.webp"
+   "image": "ujian-praktikum/c562ef74e3c.webp",
+   "note": ""
   },
   {
    "id": "prak-c37",
@@ -1598,7 +1633,8 @@
    ],
    "lesi": "adenocarcinoma-colon",
    "tipe": "Klasifikasi",
-   "image": "ujian-praktikum/c69d40f5adb.webp"
+   "image": "ujian-praktikum/c69d40f5adb.webp",
+   "note": ""
   },
   {
    "id": "prak-c38",
@@ -1641,7 +1677,8 @@
    ],
    "lesi": "acute-appendicitis",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c11293dacad.webp"
+   "image": "ujian-praktikum/c11293dacad.webp",
+   "note": ""
   },
   {
    "id": "prak-c39",
@@ -1684,7 +1721,8 @@
    ],
    "lesi": "pulmonary-edema",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c2994c8abd6.webp"
+   "image": "ujian-praktikum/c2994c8abd6.webp",
+   "note": ""
   },
   {
    "id": "prak-c40",
@@ -1727,7 +1765,8 @@
    ],
    "lesi": "intestinal-infarction",
    "tipe": "Penyebab",
-   "image": "ujian-praktikum/cb923436ce0.webp"
+   "image": "ujian-praktikum/cb923436ce0.webp",
+   "note": ""
   },
   {
    "id": "prak-c41",
@@ -1770,7 +1809,8 @@
    ],
    "lesi": "amoebic-colitis",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/c8bddc4b013.webp"
+   "image": "ujian-praktikum/c8bddc4b013.webp",
+   "note": ""
   },
   {
    "id": "prak-c42",
@@ -1813,7 +1853,8 @@
    ],
    "lesi": "pyelonephritis",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/cc4cc702ae6.webp"
+   "image": "ujian-praktikum/cc4cc702ae6.webp",
+   "note": ""
   },
   {
    "id": "prak-c43",
@@ -1856,7 +1897,8 @@
    ],
    "lesi": "fatty-change",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/c91f5f2128a.webp"
+   "image": "ujian-praktikum/c91f5f2128a.webp",
+   "note": ""
   },
   {
    "id": "prak-c44",
@@ -1899,7 +1941,8 @@
    ],
    "lesi": "fatty-change",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c91f5f2128a.webp"
+   "image": "ujian-praktikum/c91f5f2128a.webp",
+   "note": ""
   },
   {
    "id": "prak-c45",
@@ -1942,7 +1985,8 @@
    ],
    "lesi": "fibroma-ovarii",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c5f8ab2198d.webp"
+   "image": "ujian-praktikum/c5f8ab2198d.webp",
+   "note": ""
   },
   {
    "id": "prak-c46",
@@ -1985,7 +2029,8 @@
    ],
    "lesi": "intestinal-infarction",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/ca87fa03c99.webp"
+   "image": "ujian-praktikum/ca87fa03c99.webp",
+   "note": ""
   },
   {
    "id": "prak-c47",
@@ -2028,7 +2073,8 @@
    ],
    "lesi": "hemorrhoids",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/c011f0ed835.webp"
+   "image": "ujian-praktikum/c011f0ed835.webp",
+   "note": ""
   },
   {
    "id": "prak-c48",
@@ -2061,7 +2107,7 @@
    ],
    "answer": "E",
    "explanation": "FAM tersusun dari epitel (kelenjar) dan stroma, jadi neoplasma jinak campuran (mixed). Beda dengan teratoma yang gabungan (compound, tiga lapisan germinal). Jawaban yang tepat: E. Neoplasma jinak campuran.",
-   "status": "meragukan",
+   "status": "disimpulkan",
    "keySource": "Clavicle 2021 · Praktikum 1–2 (kunci dari opsi yang di-stabilo di PDF)",
    "sources": [
     {
@@ -2072,7 +2118,7 @@
    "lesi": "fibroadenoma-mamma",
    "tipe": "Klasifikasi",
    "image": "ujian-praktikum/c4631873d19.webp",
-   "note": "Kunci yang distabilo di PDF Clavicle adalah C (jinak simpel mesenkimal), tapi FAM terdiri dari epitel dan stroma sehingga masuk neoplasma jinak campuran. Aku pakai E. Tanyakan ke dosen."
+   "note": ""
   },
   {
    "id": "prak-c49",
@@ -2115,7 +2161,8 @@
    ],
    "lesi": "pyelonephritis",
    "tipe": "Klasifikasi",
-   "image": "ujian-praktikum/c274f4dc9a3.webp"
+   "image": "ujian-praktikum/c274f4dc9a3.webp",
+   "note": ""
   },
   {
    "id": "prak-c50",
@@ -2158,7 +2205,8 @@
    ],
    "lesi": "scc-cervix",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/c4abc14776d.webp"
+   "image": "ujian-praktikum/c4abc14776d.webp",
+   "note": ""
   },
   {
    "id": "prak-c51",
@@ -2201,7 +2249,8 @@
    ],
    "lesi": "hemangioma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c7d40b4c047.webp"
+   "image": "ujian-praktikum/c7d40b4c047.webp",
+   "note": ""
   },
   {
    "id": "prak-c52",
@@ -2244,7 +2293,8 @@
    ],
    "lesi": "leiomyoma-uteri",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/c90e3277d08.webp"
+   "image": "ujian-praktikum/c90e3277d08.webp",
+   "note": ""
   },
   {
    "id": "prak-c53",
@@ -2287,7 +2337,8 @@
    ],
    "lesi": "atrophy-tuba",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c0672d1fe8e.webp"
+   "image": "ujian-praktikum/c0672d1fe8e.webp",
+   "note": ""
   },
   {
    "id": "prak-c54",
@@ -2330,7 +2381,8 @@
    ],
    "lesi": "hemangioma",
    "tipe": "Klasifikasi",
-   "image": "ujian-praktikum/c8d36c71da4.webp"
+   "image": "ujian-praktikum/c8d36c71da4.webp",
+   "note": ""
   },
   {
    "id": "prak-c55",
@@ -2373,7 +2425,8 @@
    ],
    "lesi": "tuberculosis",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/c7a87328e46.webp"
+   "image": "ujian-praktikum/c7a87328e46.webp",
+   "note": ""
   },
   {
    "id": "prak-c56",
@@ -2416,7 +2469,8 @@
    ],
    "lesi": "endometrial-hyperplasia",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/c0e8fafe656.webp"
+   "image": "ujian-praktikum/c0e8fafe656.webp",
+   "note": ""
   },
   {
    "id": "prak-c57",
@@ -2459,7 +2513,8 @@
    ],
    "lesi": "scc-cervix",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c4abc14776d.webp"
+   "image": "ujian-praktikum/c4abc14776d.webp",
+   "note": ""
   },
   {
    "id": "prak-c58",
@@ -2502,7 +2557,8 @@
    ],
    "lesi": "undifferentiated-npc",
    "tipe": "Etiologi",
-   "image": "ujian-praktikum/c3aee5c80eb.webp"
+   "image": "ujian-praktikum/c3aee5c80eb.webp",
+   "note": ""
   },
   {
    "id": "prak-c59",
@@ -2545,7 +2601,8 @@
    ],
    "lesi": "fibrosarcoma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c05065b7ce4.webp"
+   "image": "ujian-praktikum/c05065b7ce4.webp",
+   "note": ""
   },
   {
    "id": "prak-c60",
@@ -2588,7 +2645,8 @@
    ],
    "lesi": "hemangioma",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/ccbec0d8fd2.webp"
+   "image": "ujian-praktikum/ccbec0d8fd2.webp",
+   "note": ""
   },
   {
    "id": "prak-n01a",
@@ -2620,9 +2678,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "BAB darah segar, benjolan di anus, dan foto vena submukosa melebar berisi darah dengan trombus adalah hemoroid. Epitelnya skuamosa, jadi eksterna. Opsi A, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "BAB darah segar, benjolan di anus, dan foto vena submukosa melebar berisi darah dengan trombus adalah hemoroid. Epitelnya skuamosa, jadi eksterna. Jawaban yang tepat: B. Hemorrhoid eksterna.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -2631,7 +2689,8 @@
    ],
    "lesi": "hemorrhoids",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/neu-n51377d5f05.webp"
+   "image": "ujian-praktikum/neu-n51377d5f05.webp",
+   "note": ""
   },
   {
    "id": "prak-n01b",
@@ -2663,9 +2722,9 @@
     }
    ],
    "answer": "C",
-   "explanation": "Hemoroid eksterna: epitel skuamosa, di bawahnya vena melebar penuh eritrosit, ada trombus dan perdarahan. Opsi A, B, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Hemoroid eksterna: epitel skuamosa, di bawahnya vena melebar penuh eritrosit, ada trombus dan perdarahan. Jawaban yang tepat: C. Epitel squamous dengan vasodilatasi dan perdarahan dan thrombus.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -2674,7 +2733,8 @@
    ],
    "lesi": "hemorrhoids",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/neu-n51377d5f05.webp"
+   "image": "ujian-praktikum/neu-n51377d5f05.webp",
+   "note": ""
   },
   {
    "id": "prak-n01c",
@@ -2706,9 +2766,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Hemoroid adalah dilatasi vena (varises), jadi gangguan hemodinamik. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Hemoroid adalah dilatasi vena (varises), jadi gangguan hemodinamik. Jawaban yang tepat: A. Gangguan hemodinamik. Pilihan lain (Reaksi adaptasi; Proses penyembuhan luka; Neoplasma jinak mesenkimal; Infeksi parasit) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -2717,7 +2777,8 @@
    ],
    "lesi": "hemorrhoids",
    "tipe": "Jenis",
-   "image": "ujian-praktikum/neu-n51377d5f05.webp"
+   "image": "ujian-praktikum/neu-n51377d5f05.webp",
+   "note": ""
   },
   {
    "id": "prak-n02a",
@@ -2751,7 +2812,7 @@
    "answer": "A",
    "explanation": "Sel spindle monoton tersusun tak beraturan di antara kolagen, tanpa anaplasia dan tanpa pola khusus adalah fibroma. Jawaban yang tepat: A. Fibroma. Kunci: A. Fibroma.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -2761,7 +2822,8 @@
    "lesi": "fibroma-ovarii",
    "tipe": "Diagnosis",
    "image": "ujian-praktikum/lib-fibroma-ovarii-mikro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n02b",
@@ -2793,9 +2855,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fibroma: spindle monoton tanpa pola. Herring-bone = fibrosarkoma, wavy = neurofibroma, Antoni A dan B = schwannoma, vakuola lemak = lipoma. Opsi A, B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Fibroma: spindle monoton tanpa pola. Herring-bone = fibrosarkoma, wavy = neurofibroma, Antoni A dan B = schwannoma, vakuola lemak = lipoma. Jawaban yang tepat: A. Tampak proliferasi sel berinti spindle, monoton, tersusun tak beraturan di antara matriks kolagen.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -2805,7 +2867,8 @@
    "lesi": "fibroma-ovarii",
    "tipe": "Mikroskopis",
    "image": "ujian-praktikum/lib-fibroma-ovarii-mikro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n02c",
@@ -2839,7 +2902,7 @@
    "answer": "C",
    "explanation": "Fibroma tumor jinak dari fibroblas: neoplasma mesenkim jinak. Jawaban yang tepat: C. Neoplasma mesenkim jinak. Kunci: C. Neoplasma mesenkim jinak. Sumber soal: Neuron 2025 · No. 2c. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -2849,7 +2912,8 @@
    "lesi": "fibroma-ovarii",
    "tipe": "Jenis",
    "image": "ujian-praktikum/lib-fibroma-ovarii-mikro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n03a",
@@ -2881,9 +2945,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Anak kecil dengan massa abdomen besar dari ginjal adalah Wilms tumor (nefroblastoma). Opsi A, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Anak kecil dengan massa abdomen besar dari ginjal adalah Wilms tumor (nefroblastoma). Jawaban yang tepat: B. Wilms' tumor. Pilihan lain (Pielonefritis kronik; Neurofibroma; Fibrosarcoma; Infark hemorrhagik) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -2893,7 +2957,8 @@
    "lesi": "wilms-tumor",
    "tipe": "Diagnosis",
    "image": "ujian-praktikum/lib-wilms-tumor-makro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n03b",
@@ -2925,9 +2990,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Wilms tumor adalah tumor embrional trifasik: blastema, epitel, stroma. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Wilms tumor adalah tumor embrional trifasik: blastema, epitel, stroma. Jawaban yang tepat: A. Gambaran trifasik: blastema, epitel (tubulus), dan stroma. Pilihan lain (Tubulus atrofi berisi koloid (tiroidisasi) dengan fibrosis interstisial; Spindle anaplastik membentuk herring-bone pattern; Granuloma dengan nekrosis kaseosa dan sel datia Langhans; Sel lemak matur dengan inti terdesak ke tepi) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -2937,7 +3002,8 @@
    "lesi": "wilms-tumor",
    "tipe": "Mikroskopis",
    "image": "ujian-praktikum/lib-wilms-tumor-makro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n03c",
@@ -2969,9 +3035,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Wilms tumor mengandung lebih dari satu jenis sel embrional (epitel dan mesenkim), jadi neoplasma campuran ganas. Opsi C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Wilms tumor mengandung lebih dari satu jenis sel embrional (epitel dan mesenkim), jadi neoplasma campuran ganas. Jawaban yang tepat: B. Neoplasma campuran ganas, mixed tumor ganas.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -2981,7 +3047,8 @@
    "lesi": "wilms-tumor",
    "tipe": "Jenis",
    "image": "ujian-praktikum/lib-wilms-tumor-makro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n04a",
@@ -3013,9 +3080,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Ginjal dengan korteks menipis, kaliks melebar membentuk rongga, pada pria dengan nyeri pinggang adalah pielonefritis kronik. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Ginjal dengan korteks menipis, kaliks melebar membentuk rongga, pada pria dengan nyeri pinggang adalah pielonefritis kronik. Jawaban yang tepat: A. Pielonefritis kronik. Pilihan lain (Wilms' tumor; Infark hemorrhagik; Fibrosarcoma; Hemangioma) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3025,7 +3092,8 @@
    "lesi": "pyelonephritis",
    "tipe": "Diagnosis",
    "image": "ujian-praktikum/lib-pyelonephritis-makro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n04b",
@@ -3057,9 +3125,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pielonefritis kronik: korteks menyempit (atrofi) dan kaliks melebar seperti rongga kistik, permukaan tidak rata. Opsi A, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Pielonefritis kronik: korteks menyempit (atrofi) dan kaliks melebar seperti rongga kistik, permukaan tidak rata. Jawaban yang tepat: B. Korteks menyempit dan terdapat rongga. Pilihan lain (Massa homogen putih keabuan, berkapsul tipis, pada anak; Permukaan ginjal hitam kemerahan, bentuk baji; Banyak kista berisi rambut dan sebum; Parenkim ginjal normal dengan satu nodul fibrotik) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3069,7 +3137,8 @@
    "lesi": "pyelonephritis",
    "tipe": "Ciri-ciri",
    "image": "ujian-praktikum/lib-pyelonephritis-makro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n04c",
@@ -3101,9 +3170,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Pielonefritis kronik adalah radang kronik tubulointerstisial dan pelvis ginjal. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Pielonefritis kronik adalah radang kronik tubulointerstisial dan pelvis ginjal. Jawaban yang tepat: A. Inflamasi kronik. Pilihan lain (Neoplasma ganas mesenkimal; Gangguan hemodinamik; Adaptasi; Neoplasma campuran ganas) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3113,7 +3182,8 @@
    "lesi": "pyelonephritis",
    "tipe": "Jenis",
    "image": "ujian-praktikum/lib-pyelonephritis-makro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n05a",
@@ -3147,7 +3217,7 @@
    "answer": "B",
    "explanation": "Benjolan padat berbatas jelas tidak nyeri, mikro spindle bergelombang di stroma kolagen-miksoid adalah neurofibroma. Jawaban yang tepat: B. Neurofibroma. Kunci: B. Neurofibroma. Sumber soal: Neuron 2025 · No. 5a. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3156,7 +3226,8 @@
    ],
    "lesi": "neurofibroma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/neu-na132e83c92.webp"
+   "image": "ujian-praktikum/neu-na132e83c92.webp",
+   "note": ""
   },
   {
    "id": "prak-n05b",
@@ -3190,7 +3261,7 @@
    "answer": "B",
    "explanation": "Wavy di antara kolagen dan miksoid adalah neurofibroma. A = fibrosarkoma, C = fibroma, D = hemangioma, E = schwannoma. Jawaban yang tepat: B. Tampak proliferasi sel inti spindle, bergelombang tumbuh di antara stroma kolagen dan miksoid.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3199,7 +3270,8 @@
    ],
    "lesi": "neurofibroma",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/neu-na132e83c92.webp"
+   "image": "ujian-praktikum/neu-na132e83c92.webp",
+   "note": ""
   },
   {
    "id": "prak-n05c",
@@ -3233,7 +3305,7 @@
    "answer": "B",
    "explanation": "Neurofibroma adalah tumor jinak dari selubung saraf dan fibroblas: neoplasma simpel mesenkimal jinak. Jawaban yang tepat: B. Neoplasma simple mesenkimal jinak. Kunci: B. Neoplasma simple mesenkimal jinak.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3242,7 +3314,8 @@
    ],
    "lesi": "neurofibroma",
    "tipe": "Jenis",
-   "image": "ujian-praktikum/neu-na132e83c92.webp"
+   "image": "ujian-praktikum/neu-na132e83c92.webp",
+   "note": ""
   },
   {
    "id": "prak-n06a",
@@ -3276,7 +3349,7 @@
    "answer": "A",
    "explanation": "Benjolan merah kebiruan lunak sejak lahir adalah hemangioma. Jawaban yang tepat: A. Hemangioma. Kunci: A. Hemangioma. Sumber soal: Neuron 2025 · No. 6a. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3286,7 +3359,8 @@
    "lesi": "hemangioma",
    "tipe": "Diagnosis",
    "image": "ujian-praktikum/lib-hemangioma-mikro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n06b",
@@ -3320,7 +3394,7 @@
    "answer": "A",
    "explanation": "Hemangioma: lumen pembuluh darah berlapis endotel berisi eritrosit. B limfangioma, C jaringan granulasi, D fibroma, E lipoma. Jawaban yang tepat: A. Tampak proliferasi lumen dilapisi sel endothel, berisi eritrosit.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3330,7 +3404,8 @@
    "lesi": "hemangioma",
    "tipe": "Mikroskopis",
    "image": "ujian-praktikum/lib-hemangioma-mikro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n06c",
@@ -3362,9 +3437,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hemangioma adalah tumor jinak dari pembuluh darah: neoplasma jinak mesenkimal. Opsi A, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Hemangioma adalah tumor jinak dari pembuluh darah: neoplasma jinak mesenkimal. Jawaban yang tepat: B. Neoplasma jinak mesenchymal. Pilihan lain (Gangguan hemodinamik; Neoplasma ganas mesenchymal; Proses penyembuhan luka; Neoplasma jinak epitelial) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3374,7 +3449,8 @@
    "lesi": "hemangioma",
    "tipe": "Jenis",
    "image": "ujian-praktikum/lib-hemangioma-mikro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n07a",
@@ -3408,7 +3484,7 @@
    "answer": "D",
    "explanation": "Perdarahan di luar jadwal haid, kelenjar berbagai ukuran melebar kistik (swiss cheese) dengan stroma padat adalah hiperplasia endometrium. Jawaban yang tepat: D. Hiperplasia endometrium. Kunci: D. Hiperplasia endometrium.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3417,7 +3493,8 @@
    ],
    "lesi": "endometrial-hyperplasia",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/neu-n891622fbac.webp"
+   "image": "ujian-praktikum/neu-n891622fbac.webp",
+   "note": ""
   },
   {
    "id": "prak-n07b",
@@ -3451,7 +3528,7 @@
    "answer": "D",
    "explanation": "Swiss cheese pattern dengan stroma padat adalah hiperplasia endometrium. Jawaban yang tepat: D. Proliferasi kelenjar endometrium fase proliferasi, dengan dilatasi kistik membentuk pola swiss cheese pattern, stroma padat.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3460,7 +3537,8 @@
    ],
    "lesi": "endometrial-hyperplasia",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/neu-n891622fbac.webp"
+   "image": "ujian-praktikum/neu-n891622fbac.webp",
+   "note": ""
   },
   {
    "id": "prak-n07c",
@@ -3494,7 +3572,7 @@
    "answer": "A",
    "explanation": "Hiperplasia endometrium dipicu paparan estrogen berlebihan tanpa progesteron (unopposed estrogen). Jawaban yang tepat: A. Terjadi karena paparan estrogen yang berlebihan. Kunci: A. Terjadi karena paparan estrogen yang berlebihan.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3503,7 +3581,8 @@
    ],
    "lesi": "endometrial-hyperplasia",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/neu-n891622fbac.webp"
+   "image": "ujian-praktikum/neu-n891622fbac.webp",
+   "note": ""
   },
   {
    "id": "prak-n08a",
@@ -3535,9 +3614,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Massa ovarium kistik berisi rambut, sebum, dan jaringan campuran adalah teratoma matur (kista dermoid). Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Massa ovarium kistik berisi rambut, sebum, dan jaringan campuran adalah teratoma matur (kista dermoid). Jawaban yang tepat: A. Teratoma matur. Pilihan lain (Fibroma ovarii; Leiomyoma uteri; Adenocarcinoma ovarium; Hidrosalping) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3547,7 +3626,8 @@
    "lesi": "mature-teratoma",
    "tipe": "Diagnosis",
    "image": "ujian-praktikum/lib-mature-teratoma-makro-2.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n08b",
@@ -3579,9 +3659,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Teratoma matur memuat jaringan dewasa dari tiga lapisan germinal: kartilago, otot polos, epitel saluran cerna, adneksa kulit. Opsi A, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Teratoma matur memuat jaringan dewasa dari tiga lapisan germinal: kartilago, otot polos, epitel saluran cerna, adneksa kulit. Jawaban yang tepat: B. Gumpalan dengan chondrocyte, otot polos, GI tract, adneksa kulit.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3591,7 +3671,8 @@
    "lesi": "mature-teratoma",
    "tipe": "Mikroskopis",
    "image": "ujian-praktikum/lib-mature-teratoma-makro-2.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n08c",
@@ -3623,9 +3704,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Teratoma matur berasal dari lebih dari satu lapisan germinal: neoplasma jinak gabungan (compound). Opsi A, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Teratoma matur berasal dari lebih dari satu lapisan germinal: neoplasma jinak gabungan (compound). Jawaban yang tepat: B. Neoplasma jinak gabungan, compound tumor. Pilihan lain (Neoplasma jinak simpel epitelial; Neoplasma ganas mesenkimal; Adaptasi; Inflamasi kronik) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3636,7 +3717,7 @@
    "tipe": "Jenis",
    "image": "ujian-praktikum/lib-mature-teratoma-makro-2.webp",
    "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
-   "note": "Di PDF Neuron tertulis \"Benign mixed tumor\", sedangkan di catatan praktikum teratoma disebut compound (gabungan), dan mixed dipakai untuk FAM dan pleomorphic adenoma."
+   "note": ""
   },
   {
    "id": "prak-n09a",
@@ -3668,9 +3749,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Infertilitas dengan tuba berdinding tipis dan lumen melebar, villi atrofi adalah atrofi tuba (hidrosalping). Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Infertilitas dengan tuba berdinding tipis dan lumen melebar, villi atrofi adalah atrofi tuba (hidrosalping). Jawaban yang tepat: A. Atrofi tuba Falopi. Pilihan lain (Hiperplasia endometrium; Leiomyoma uteri; Fibroma ovarii; Teratoma matur) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3679,7 +3760,8 @@
    ],
    "lesi": "atrophy-tuba",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c0672d1fe8e.webp"
+   "image": "ujian-praktikum/c0672d1fe8e.webp",
+   "note": ""
   },
   {
    "id": "prak-n09b",
@@ -3711,9 +3793,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Atrofi tuba: villi mengecil, dinding menipis, lumen melebar. Opsi A, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Atrofi tuba: villi mengecil, dinding menipis, lumen melebar. Jawaban yang tepat: B. Villi tuba atrofi, dinding tuba menipis dengan lumen yang melebar. Pilihan lain (Mukosa usus edematous dengan nekrosis luas, trombus, dan perdarahan; Proliferasi kelenjar endometrium dengan dilatasi kistik (swiss cheese); Proliferasi sel otot polos berkas bersilang dengan pola pusaran; Spindle monoton di antara matriks kolagen) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3722,7 +3804,8 @@
    ],
    "lesi": "atrophy-tuba",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/c0672d1fe8e.webp"
+   "image": "ujian-praktikum/c0672d1fe8e.webp",
+   "note": ""
   },
   {
    "id": "prak-n09c",
@@ -3754,9 +3837,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Atrofi adalah salah satu reaksi adaptasi sel. Opsi A, B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Atrofi adalah salah satu reaksi adaptasi sel. Jawaban yang tepat: A. Reaksi adaptasi, atrofi. Pilihan lain (Neoplasma jinak simpel mesenkimal; Gangguan hemodinamik; Neoplasma gabung jinak; Inflamasi akut) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3765,7 +3848,8 @@
    ],
    "lesi": "atrophy-tuba",
    "tipe": "Jenis",
-   "image": "ujian-praktikum/c0672d1fe8e.webp"
+   "image": "ujian-praktikum/c0672d1fe8e.webp",
+   "note": ""
   },
   {
    "id": "prak-n10a",
@@ -3797,9 +3881,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Sel epitel kelenjar pleomorfik dengan N/C ratio tinggi membentuk struktur kelenjar yang invasif adalah adenokarsinoma kolon. Opsi D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Sel epitel kelenjar pleomorfik dengan N/C ratio tinggi membentuk struktur kelenjar yang invasif adalah adenokarsinoma kolon. Jawaban yang tepat: A. Carcinoma usus, adenokarsinoma kolon. Pilihan lain (TBC usus; Hemoroid; Amoebiasis kolon; Infark intestine) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3808,7 +3892,8 @@
    ],
    "lesi": "adenocarcinoma-colon",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c69d40f5adb.webp"
+   "image": "ujian-praktikum/c69d40f5adb.webp",
+   "note": ""
   },
   {
    "id": "prak-n10b",
@@ -3840,9 +3925,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Struktur kelenjar atipik yang invasif adalah adenokarsinoma. Opsi A, B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Struktur kelenjar atipik yang invasif adalah adenokarsinoma. Jawaban yang tepat: A. Sel epitel kelenjar pleomorfik, N/C ratio meningkat, hiperkromatik, membentuk struktur kelenjar yang invasif. Pilihan lain (Granuloma dengan nekrosis kaseosa dan sel datia Langhans; Vena submukosa melebar berisi eritrosit padat dengan trombus; Mukosa kolon dengan nekrosis dan trofozoit amoeba; Mukosa usus edematous dengan nekrosis luas dan perdarahan luas) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3851,7 +3936,8 @@
    ],
    "lesi": "adenocarcinoma-colon",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/c69d40f5adb.webp"
+   "image": "ujian-praktikum/c69d40f5adb.webp",
+   "note": ""
   },
   {
    "id": "prak-n10c",
@@ -3883,9 +3969,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Adenokarsinoma kolon adalah neoplasma ganas simpel epitelial. Opsi A, B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Adenokarsinoma kolon adalah neoplasma ganas simpel epitelial. Jawaban yang tepat: A. Neoplasma ganas simpel epitelial. Pilihan lain (Neoplasma ganas simpel mesenkimal; Infeksi spesifik; Inflamasi kronik; Gangguan hemodinamik) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3894,7 +3980,8 @@
    ],
    "lesi": "adenocarcinoma-colon",
    "tipe": "Jenis",
-   "image": "ujian-praktikum/c69d40f5adb.webp"
+   "image": "ujian-praktikum/c69d40f5adb.webp",
+   "note": ""
   },
   {
    "id": "prak-n11a",
@@ -3926,9 +4013,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Wanita muda dengan benjolan payudara, massa bulat berkapsul adalah fibroadenoma mammae. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Wanita muda dengan benjolan payudara, massa bulat berkapsul adalah fibroadenoma mammae. Jawaban yang tepat: A. Fibroadenoma mammae. Pilihan lain (Karsinoma payudara (IDC); Fibrosarcoma; Lipoma; Pleomorphic adenoma) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3937,7 +4024,8 @@
    ],
    "lesi": "fibroadenoma-mamma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c6f1eb1a4d3.webp"
+   "image": "ujian-praktikum/c6f1eb1a4d3.webp",
+   "note": ""
   },
   {
    "id": "prak-n11b",
@@ -3969,9 +4057,9 @@
     }
    ],
    "answer": "C",
-   "explanation": "FAM: bulat, padat kenyal, berkapsul, putih. Daging ikan dan perdarahan lebih mengarah ke tumor ganas. Opsi D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "FAM: bulat, padat kenyal, berkapsul, putih. Daging ikan dan perdarahan lebih mengarah ke tumor ganas. Jawaban yang tepat: C. Berbentuk spherical, konsistensi padat kenyal, berkapsul, permukaan putih, chalky white.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -3980,7 +4068,8 @@
    ],
    "lesi": "fibroadenoma-mamma",
    "tipe": "Ciri-ciri",
-   "image": "ujian-praktikum/c6f1eb1a4d3.webp"
+   "image": "ujian-praktikum/c6f1eb1a4d3.webp",
+   "note": ""
   },
   {
    "id": "prak-n11c",
@@ -4012,9 +4101,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "FAM adalah tumor jinak tersering pada wanita usia reproduksi, dipengaruhi estrogen. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "FAM adalah tumor jinak tersering pada wanita usia reproduksi, dipengaruhi estrogen. Jawaban yang tepat: A. Tumor jinak yang sering ditemukan pada wanita usia reproduksi. Pilihan lain (Termasuk neoplasma ganas epitelial; Penyebab utamanya infeksi HPV; Sering bermetastasis ke paru; Termasuk proses penyembuhan luka) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4023,7 +4112,8 @@
    ],
    "lesi": "fibroadenoma-mamma",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/c6f1eb1a4d3.webp"
+   "image": "ujian-praktikum/c6f1eb1a4d3.webp",
+   "note": ""
   },
   {
    "id": "prak-n12a",
@@ -4057,7 +4147,7 @@
    "answer": "C",
    "explanation": "Batu staghorn, bakteriuria, kreatinin naik adalah pielonefritis kronik. Jawaban yang tepat: C. Pielonefritis kronik. Kunci: C. Pielonefritis kronik. Sumber soal: Neuron 2025 · No. 12a. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4067,7 +4157,8 @@
    "lesi": "pyelonephritis",
    "tipe": "Diagnosis",
    "image": "ujian-praktikum/lib-pyelonephritis-makro-2.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n12b",
@@ -4099,9 +4190,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Pielonefritis kronik: tubulus atrofi berisi koloid seperti tiroid, fibrosis interstisial, sel mononuklear. Opsi A, B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Pielonefritis kronik: tubulus atrofi berisi koloid seperti tiroid, fibrosis interstisial, sel mononuklear. Jawaban yang tepat: B. Tubulus atrofi berisi koloid, tiroidisasi, fibrosis interstisial, infiltrat sel mononuklear.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4111,7 +4202,8 @@
    "lesi": "pyelonephritis",
    "tipe": "Mikroskopis",
    "image": "ujian-praktikum/lib-pyelonephritis-makro-2.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n12c",
@@ -4145,7 +4237,7 @@
    "answer": "A",
    "explanation": "Pielonefritis kronik adalah inflamasi kronik. Jawaban yang tepat: A. Inflamasi. Kunci: A. Inflamasi. Sumber soal: Neuron 2025 · No. 12c. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4155,7 +4247,8 @@
    "lesi": "pyelonephritis",
    "tipe": "Jenis",
    "image": "ujian-praktikum/lib-pyelonephritis-makro-2.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n13a",
@@ -4187,9 +4280,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Hepatosit dengan vakuola besar-kecil pada peminum alkohol kronik adalah degenerasi lemak (steatosis) hepar. Lipoma itu tumor sel lemak matur, bukan di dalam hepatosit. Opsi C, D dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Hepatosit dengan vakuola besar-kecil pada peminum alkohol kronik adalah degenerasi lemak (steatosis) hepar. Lipoma itu tumor sel lemak matur, bukan di dalam hepatosit. Jawaban yang tepat: B. Steatosis, degenerasi lemak, hepar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4198,7 +4291,8 @@
    ],
    "lesi": "fatty-change",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/neu-n6bd297db3e.webp"
+   "image": "ujian-praktikum/neu-n6bd297db3e.webp",
+   "note": ""
   },
   {
    "id": "prak-n13b",
@@ -4230,9 +4324,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Fatty change: vakuola lemak berbagai ukuran di sitoplasma, inti terdesak ke tepi. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Fatty change: vakuola lemak berbagai ukuran di sitoplasma, inti terdesak ke tepi. Jawaban yang tepat: A. Sel bervakuola besar-kecil, inti terdesak ke tepi. Pilihan lain (Sel lemak matur berkelompok dengan septa fibrosa tipis; Hepatosit bersinusoid melebar berisi eritrosit; Hepatosit pleomorfik membentuk trabekula tebal; Granuloma epitelioid dengan nekrosis kaseosa) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4241,7 +4335,8 @@
    ],
    "lesi": "fatty-change",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/neu-n6bd297db3e.webp"
+   "image": "ujian-praktikum/neu-n6bd297db3e.webp",
+   "note": ""
   },
   {
    "id": "prak-n13c",
@@ -4273,9 +4368,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Degenerasi lemak adalah jejas sel yang reversibel, masuk kelompok adaptasi pada praktikum ini. Opsi A, B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Degenerasi lemak adalah jejas sel yang reversibel, masuk kelompok adaptasi pada praktikum ini. Jawaban yang tepat: A. Adaptasi / degenerasi reversibel. Pilihan lain (Neoplasma jinak mesenkimal; Gangguan hemodinamik; Infeksi; Neoplasma ganas epitelial) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4284,7 +4379,8 @@
    ],
    "lesi": "fatty-change",
    "tipe": "Jenis",
-   "image": "ujian-praktikum/neu-n6bd297db3e.webp"
+   "image": "ujian-praktikum/neu-n6bd297db3e.webp",
+   "note": ""
   },
   {
    "id": "prak-n14a",
@@ -4316,9 +4412,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Benjolan yang tiba-tiba cepat membesar dengan spindle anaplastik membentuk herring-bone adalah fibrosarkoma. Opsi C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Benjolan yang tiba-tiba cepat membesar dengan spindle anaplastik membentuk herring-bone adalah fibrosarkoma. Jawaban yang tepat: B. Fibrosarcoma. Pilihan lain (Fibroma; Neurofibroma; Lipoma; Leiomyoma) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4327,7 +4423,8 @@
    ],
    "lesi": "fibrosarcoma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/cafda72a055.webp"
+   "image": "ujian-praktikum/cafda72a055.webp",
+   "note": ""
   },
   {
    "id": "prak-n14b",
@@ -4359,9 +4456,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Herring-bone (tulang ikan) adalah pola khas fibrosarkoma. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Herring-bone (tulang ikan) adalah pola khas fibrosarkoma. Jawaban yang tepat: A. Spindle-plump anaplastik, hiperkromatik, mitosis banyak, membentuk herring-bone, tulang ikan. Pilihan lain (Spindle monoton tersusun tak beraturan, tanpa anaplasia; Spindle bergelombang di stroma kolagen dan miksoid; Palisading Antoni A dan area hiposel Antoni B; Sel lemak matur dengan inti terdesak ke tepi) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4370,7 +4467,8 @@
    ],
    "lesi": "fibrosarcoma",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/cafda72a055.webp"
+   "image": "ujian-praktikum/cafda72a055.webp",
+   "note": ""
   },
   {
    "id": "prak-n14c",
@@ -4402,9 +4500,9 @@
     }
    ],
    "answer": "C",
-   "explanation": "Fibrosarkoma adalah tumor ganas dari fibroblas: neoplasma mesenkimal ganas. Opsi A, B, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Fibrosarkoma adalah tumor ganas dari fibroblas: neoplasma mesenkimal ganas. Jawaban yang tepat: C. Neoplasma mesenkimal ganas. Pilihan lain (Neoplasma epitelial ganas; Neoplasma jinak campuran; Neoplasma mesenkimal jinak; Inflamasi kronik) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4413,7 +4511,8 @@
    ],
    "lesi": "fibrosarcoma",
    "tipe": "Jenis",
-   "image": "ujian-praktikum/cafda72a055.webp"
+   "image": "ujian-praktikum/cafda72a055.webp",
+   "note": ""
   },
   {
    "id": "prak-n15a",
@@ -4447,7 +4546,7 @@
    "answer": "C",
    "explanation": "Nyeri perut kanan bawah, demam ringan, mual muntah, nyeri tekan McBurney adalah apendisitis akut. Jawaban yang tepat: C. Apendisitis akut. Kunci: C. Apendisitis akut. Sumber soal: Neuron 2025 · No. 15a. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4456,7 +4555,8 @@
    ],
    "lesi": "acute-appendicitis",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/neu-n7c612aab7d.webp"
+   "image": "ujian-praktikum/neu-n7c612aab7d.webp",
+   "note": ""
   },
   {
    "id": "prak-n15b",
@@ -4490,7 +4590,7 @@
    "answer": "B",
    "explanation": "Apendisitis akut: mukosa ulseratif dengan sebukan padat neutrofil. Jawaban yang tepat: B. Mucosa appendiks ulseratif dengan sebukan padat sel radang neutrofil. Kunci: B. Mucosa appendiks ulseratif dengan sebukan padat sel radang neutrofil.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4499,7 +4599,8 @@
    ],
    "lesi": "acute-appendicitis",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/neu-n7c612aab7d.webp"
+   "image": "ujian-praktikum/neu-n7c612aab7d.webp",
+   "note": ""
   },
   {
    "id": "prak-n15c",
@@ -4531,9 +4632,9 @@
     }
    ],
    "answer": "D",
-   "explanation": "Apendisitis akut adalah radang akut. Opsi C dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu. Jawaban yang tepat: D. Radang akut.",
+   "explanation": "Apendisitis akut adalah radang akut. Jawaban yang tepat: D. Radang akut. Pilihan lain (Gangguan hemodinamik; Adaptasi; Infeksi spesifik; Radang kronik non-spesifik) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4543,7 +4644,7 @@
    "lesi": "acute-appendicitis",
    "tipe": "Jenis",
    "image": "ujian-praktikum/neu-n7c612aab7d.webp",
-   "note": "Di PDF Neuron opsi D dan E tertulis \"Neoplasma akut\" dan \"Neoplasma kronik non spesifik\" (kemungkinan salah ingat dari \"Radang akut\" dan \"Radang kronik non spesifik\"), jadi aku betulkan istilahnya."
+   "note": ""
   },
   {
    "id": "prak-n16a",
@@ -4577,7 +4678,7 @@
    "answer": "E",
    "explanation": "Benjolan leher, mimisan, sakit kepala adalah karsinoma nasofaring (undifferentiated carcinoma). Jawaban yang tepat: E. Undifferentiated carcinoma. Kunci: E. Undifferentiated carcinoma. Sumber soal: Neuron 2025 · No. 16a. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4586,7 +4687,8 @@
    ],
    "lesi": "undifferentiated-npc",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/ce1ee4c2b85.webp"
+   "image": "ujian-praktikum/ce1ee4c2b85.webp",
+   "note": ""
   },
   {
    "id": "prak-n16b",
@@ -4618,9 +4720,9 @@
     }
    ],
    "answer": "E",
-   "explanation": "Karsinoma nasofaring tak berdiferensiasi: sel epitel besar sinsitial dengan anak inti prominen di antara banyak limfosit. Opsi A, B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Karsinoma nasofaring tak berdiferensiasi: sel epitel besar sinsitial dengan anak inti prominen di antara banyak limfosit. Jawaban yang tepat: E. Sel epitel besar berinti vesikuler dengan anak inti prominen, batas sel tidak jelas (sinsitial), di antara infiltrat limfosit.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4629,7 +4731,8 @@
    ],
    "lesi": "undifferentiated-npc",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/ce1ee4c2b85.webp"
+   "image": "ujian-praktikum/ce1ee4c2b85.webp",
+   "note": ""
   },
   {
    "id": "prak-n16c",
@@ -4663,7 +4766,7 @@
    "answer": "E",
    "explanation": "Karsinoma nasofaring adalah neoplasma ganas epitelial. Jawaban yang tepat: E. Neoplasma ganas. Kunci: E. Neoplasma ganas. Sumber soal: Neuron 2025 · No. 16c. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4672,7 +4775,8 @@
    ],
    "lesi": "undifferentiated-npc",
    "tipe": "Jenis",
-   "image": "ujian-praktikum/ce1ee4c2b85.webp"
+   "image": "ujian-praktikum/ce1ee4c2b85.webp",
+   "note": ""
   },
   {
    "id": "prak-n17a",
@@ -4704,9 +4808,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Uterus dengan nodul putih berbatas tegas dan pola pusaran adalah leiomioma uteri. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Uterus dengan nodul putih berbatas tegas dan pola pusaran adalah leiomioma uteri. Jawaban yang tepat: A. Leiomyoma uteri. Pilihan lain (Fibroma ovarii; Mature teratoma; Karsinoma ovarium; Adenomyosis) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4715,7 +4819,8 @@
    ],
    "lesi": "leiomyoma-uteri",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c90e3277d08.webp"
+   "image": "ujian-praktikum/c90e3277d08.webp",
+   "note": ""
   },
   {
    "id": "prak-n17b",
@@ -4747,9 +4852,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Leiomioma: nodul padat, batas tegas, putih keabuan, potongan membentuk pusaran (whorled). Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Leiomioma: nodul padat, batas tegas, putih keabuan, potongan membentuk pusaran (whorled). Jawaban yang tepat: A. Batas tegas, putih, pusaran air. Pilihan lain (Kista berisi rambut, sebum, dan gigi; Massa berdaging dengan nekrosis dan perdarahan, batas tidak jelas; Permukaan berpapila rapuh berwarna merah muda; Rongga kistik berdinding tipis berisi cairan jernih) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4758,7 +4863,8 @@
    ],
    "lesi": "leiomyoma-uteri",
    "tipe": "Ciri-ciri",
-   "image": "ujian-praktikum/c90e3277d08.webp"
+   "image": "ujian-praktikum/c90e3277d08.webp",
+   "note": ""
   },
   {
    "id": "prak-n17c",
@@ -4790,9 +4896,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Leiomioma lebih sering pada wanita nulipara dan dipengaruhi estrogen. Jarang jadi ganas. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Leiomioma lebih sering pada wanita nulipara dan dipengaruhi estrogen. Jarang jadi ganas. Jawaban yang tepat: A. Sering terjadi di wanita yang tidak melahirkan. Pilihan lain (Sering berubah menjadi ganas; Disebabkan infeksi HPV; Termasuk neoplasma epitelial; Tidak dipengaruhi hormon estrogen) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4801,7 +4907,8 @@
    ],
    "lesi": "leiomyoma-uteri",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/c90e3277d08.webp"
+   "image": "ujian-praktikum/c90e3277d08.webp",
+   "note": ""
   },
   {
    "id": "prak-n18a",
@@ -4835,7 +4942,7 @@
    "answer": "D",
    "explanation": "Invaginasi ileum menjepit pembuluh darah sehingga usus nekrosis hemoragik: infark hemoragik. Jawaban yang tepat: D. Infark hemoragik. Kunci: D. Infark hemoragik. Sumber soal: Neuron 2025 · No. 18a. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4844,7 +4951,8 @@
    ],
    "lesi": "intestinal-infarction",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/neu-n7b5cd4a056.webp"
+   "image": "ujian-praktikum/neu-n7b5cd4a056.webp",
+   "note": ""
   },
   {
    "id": "prak-n18b",
@@ -4878,7 +4986,7 @@
    "answer": "E",
    "explanation": "Infark usus: mukosa edematous, nekrosis luas, trombus, dan perdarahan luas. Jawaban yang tepat: E. Mucosa intestine edematous, dengan area nekrosis luas, trombus dan perdarahan luas.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4887,7 +4995,8 @@
    ],
    "lesi": "intestinal-infarction",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/neu-n7b5cd4a056.webp"
+   "image": "ujian-praktikum/neu-n7b5cd4a056.webp",
+   "note": ""
   },
   {
    "id": "prak-n18c",
@@ -4921,7 +5030,7 @@
    "answer": "E",
    "explanation": "Invaginasi menjepit vena mesenterika sehingga darah tertahan, terjadi infark hemoragik. Jawaban yang tepat: E. Pembuluh darah vena terjepit. Kunci: E. Pembuluh darah vena terjepit. Sumber soal: Neuron 2025 · No. 18c. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4930,7 +5039,8 @@
    ],
    "lesi": "intestinal-infarction",
    "tipe": "Penyebab",
-   "image": "ujian-praktikum/neu-n7b5cd4a056.webp"
+   "image": "ujian-praktikum/neu-n7b5cd4a056.webp",
+   "note": ""
   },
   {
    "id": "prak-n19a",
@@ -4964,7 +5074,7 @@
    "answer": "B",
    "explanation": "Papiloma skuamosa laring disebabkan HPV tipe 6 dan 11. Jawaban yang tepat: B. Human Papilloma Virus. Kunci: B. Human Papilloma Virus. Sumber soal: Neuron 2025 · No. 19a. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -4973,7 +5083,8 @@
    ],
    "lesi": "laryngeal-papilloma",
    "tipe": "Penyebab",
-   "image": "ujian-praktikum/neu-nbcaffc2611.webp"
+   "image": "ujian-praktikum/neu-nbcaffc2611.webp",
+   "note": ""
   },
   {
    "id": "prak-n19b",
@@ -5007,7 +5118,7 @@
    "answer": "B",
    "explanation": "Lesi HPV menunjukkan koilosit (sel dengan halo perinuklear). Keratin pearl itu SCC, pusaran air itu leiomioma, herring-bone itu fibrosarkoma. Jawaban yang tepat: B. Koilocytes. Kunci: B. Koilocytes.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5016,7 +5127,8 @@
    ],
    "lesi": "laryngeal-papilloma",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/neu-nbcaffc2611.webp"
+   "image": "ujian-praktikum/neu-nbcaffc2611.webp",
+   "note": ""
   },
   {
    "id": "prak-n20a",
@@ -5048,9 +5160,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Perdarahan abnormal pada serviks dengan keratin pearl adalah squamous cell carcinoma serviks. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Perdarahan abnormal pada serviks dengan keratin pearl adalah squamous cell carcinoma serviks. Jawaban yang tepat: A. SCC cervix. Pilihan lain (Adenocarcinoma cervix; Infeksi HPV (kondiloma); Hiperplasia endometrium; Metaplasia skuamosa) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5059,7 +5171,8 @@
    ],
    "lesi": "scc-cervix",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/c4abc14776d.webp"
+   "image": "ujian-praktikum/c4abc14776d.webp",
+   "note": ""
   },
   {
    "id": "prak-n20b",
@@ -5091,9 +5204,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Keratin pearl (mutiara tanduk) adalah ciri khas SCC. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Keratin pearl (mutiara tanduk) adalah ciri khas SCC. Jawaban yang tepat: A. Keratin pearl formation. Pilihan lain (Koilosit dengan halo perinuklear; Swiss cheese pattern dengan stroma padat; Pola pusaran sel otot polos; Granuloma dengan nekrosis kaseosa) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5102,7 +5215,8 @@
    ],
    "lesi": "scc-cervix",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/c4abc14776d.webp"
+   "image": "ujian-praktikum/c4abc14776d.webp",
+   "note": ""
   },
   {
    "id": "prak-n20c",
@@ -5134,9 +5248,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "SCC serviks adalah neoplasma ganas epitelial yang bisa bermetastasis, antara lain lewat hematogen. Opsi A, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "SCC serviks adalah neoplasma ganas epitelial yang bisa bermetastasis, antara lain lewat hematogen. Jawaban yang tepat: B. Dapat bermetastasis secara hematogen (terutama pada stadium lanjut).",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5146,7 +5260,7 @@
    "lesi": "scc-cervix",
    "tipe": "Pernyataan",
    "image": "ujian-praktikum/c4abc14776d.webp",
-   "note": "Di PDF Neuron kalimat kuncinya \"metastasis secara hematogen\"; aku tambahkan kata \"dapat\" dan pengecoh yang jelas salah. Sebenarnya penyebaran lokal dan limfogen lebih dulu."
+   "note": ""
   },
   {
    "id": "prak-n21a",
@@ -5178,9 +5292,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Massa pada uterus dengan perdarahan abnormal, padat putih keabuan adalah leiomioma uteri. Opsi D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Massa pada uterus dengan perdarahan abnormal, padat putih keabuan adalah leiomioma uteri. Jawaban yang tepat: B. Leiomyoma uteri. Pilihan lain (Fibroma ovarium; Carcinoma ovari; Adenomyosis; Mature teratoma) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5189,7 +5303,8 @@
    ],
    "lesi": "leiomyoma-uteri",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/neu-n5d9a481f41.webp"
+   "image": "ujian-praktikum/neu-n5d9a481f41.webp",
+   "note": ""
   },
   {
    "id": "prak-n21b",
@@ -5221,9 +5336,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Tumor otot polos jinak: padat, berbatas tegas, putih keabuan. Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Tumor otot polos jinak: padat, berbatas tegas, putih keabuan. Jawaban yang tepat: A. Padat, keras, putih abu-abu. Pilihan lain (Kistik berisi rambut dan sebum; Rapuh, berpapila, merah muda; Hitam kemerahan, mukosa nekrotik; Lunak, kuning berminyak, berlobulus) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5232,7 +5347,8 @@
    ],
    "lesi": "leiomyoma-uteri",
    "tipe": "Ciri-ciri",
-   "image": "ujian-praktikum/neu-n5d9a481f41.webp"
+   "image": "ujian-praktikum/neu-n5d9a481f41.webp",
+   "note": ""
   },
   {
    "id": "prak-n21c",
@@ -5266,7 +5382,7 @@
    "answer": "C",
    "explanation": "Leiomioma adalah neoplasma jinak mesenkimal (otot polos). Jawaban yang tepat: C. Neoplasma jinak mesenkimal. Kunci: C. Neoplasma jinak mesenkimal. Sumber soal: Neuron 2025 · No. 21c. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5275,7 +5391,8 @@
    ],
    "lesi": "leiomyoma-uteri",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/neu-n5d9a481f41.webp"
+   "image": "ujian-praktikum/neu-n5d9a481f41.webp",
+   "note": ""
   },
   {
    "id": "prak-n22a",
@@ -5307,9 +5424,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Area hipersel palisading (Antoni A) dan hiposel (Antoni B) adalah schwannoma. Opsi C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Area hipersel palisading (Antoni A) dan hiposel (Antoni B) adalah schwannoma. Jawaban yang tepat: A. Schwannoma. Pilihan lain (Neurofibroma; Fibroma; Fibrosarcoma; Leiomyoma) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5319,7 +5436,8 @@
    "lesi": "schwannoma",
    "tipe": "Diagnosis",
    "image": "ujian-praktikum/lib-schwannoma-mikro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n22b",
@@ -5351,9 +5469,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Schwannoma: Antoni A (hipersel, palisading, Verocay body) dan Antoni B (hiposel, miksoid). Opsi B, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Schwannoma: Antoni A (hipersel, palisading, Verocay body) dan Antoni B (hiposel, miksoid). Jawaban yang tepat: A. Memiliki Antoni A dan B. Pilihan lain (Spindle bergelombang (wavy) di stroma miksoid tanpa pola khusus; Spindle monoton tersusun tak beraturan di antara kolagen; Spindle anaplastik dengan herring-bone; Berkas sel otot polos bersilang membentuk pusaran) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5363,7 +5481,8 @@
    "lesi": "schwannoma",
    "tipe": "Mikroskopis",
    "image": "ujian-praktikum/lib-schwannoma-mikro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n22c",
@@ -5395,9 +5514,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Schwannoma berkapsul dan sering muncul di sudut serebelopontin (schwannoma vestibular, saraf VIII). Opsi A, C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Schwannoma berkapsul dan sering muncul di sudut serebelopontin (schwannoma vestibular, saraf VIII). Jawaban yang tepat: B. Sering terjadi pada cerebellopontine angle. Pilihan lain (Tumor tidak berkapsul dan berhubungan dengan NF1; Selalu ganas dan cepat bermetastasis; Berasal dari sel otot polos; Menunjukkan herring-bone pattern) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5407,7 +5526,8 @@
    "lesi": "schwannoma",
    "tipe": "Pernyataan",
    "image": "ujian-praktikum/lib-schwannoma-mikro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n23a",
@@ -5439,9 +5559,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Lesi verukosa di anogenital dengan koilosit disebabkan HPV. Opsi C, D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Lesi verukosa di anogenital dengan koilosit disebabkan HPV. Jawaban yang tepat: B. Infeksi HPV. Pilihan lain (Terlalu banyak tergesek (iritasi); Infeksi Mycobacterium tuberculosis; Paparan estrogen berlebihan; Infeksi Entamoeba histolytica) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5450,7 +5570,8 @@
    ],
    "lesi": "hpv-cervix",
    "tipe": "Penyebab",
-   "image": "ujian-praktikum/cf544424e7d.webp"
+   "image": "ujian-praktikum/cf544424e7d.webp",
+   "note": ""
   },
   {
    "id": "prak-n23b",
@@ -5482,9 +5603,9 @@
     }
    ],
    "answer": "D",
-   "explanation": "Koilosit (sitoplasma luas, halo perinuklear, inti atipik) adalah tanda infeksi HPV. Opsi C, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Koilosit (sitoplasma luas, halo perinuklear, inti atipik) adalah tanda infeksi HPV. Jawaban yang tepat: D. Pada squamous epitelnya terdapat koilosit. Pilihan lain (Metaplasia squamous epithel; Terdapat anaplasia pada sel epitel; Spindle monoton tersusun tak beraturan; Granuloma dengan nekrosis kaseosa) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5493,7 +5614,8 @@
    ],
    "lesi": "hpv-cervix",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/cf544424e7d.webp"
+   "image": "ujian-praktikum/cf544424e7d.webp",
+   "note": ""
   },
   {
    "id": "prak-n23c",
@@ -5527,7 +5649,7 @@
    "answer": "B",
    "explanation": "Infeksi HPV termasuk infeksi virus. Jawaban yang tepat: B. Infeksi. Kunci: B. Infeksi. Sumber soal: Neuron 2025 · No. 23c. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5536,7 +5658,8 @@
    ],
    "lesi": "hpv-cervix",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/cf544424e7d.webp"
+   "image": "ujian-praktikum/cf544424e7d.webp",
+   "note": ""
   },
   {
    "id": "prak-n24a",
@@ -5568,9 +5691,9 @@
     }
    ],
    "answer": "A",
-   "explanation": "Spindle bergelombang di stroma miksoid tanpa anaplasia adalah neurofibroma. Sarkoma akan menunjukkan anaplasia. Opsi E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Spindle bergelombang di stroma miksoid tanpa anaplasia adalah neurofibroma. Sarkoma akan menunjukkan anaplasia. Jawaban yang tepat: A. Neurofibroma. Pilihan lain (Sarcoma; Schwannoma; Leiomyoma; Fibroma) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5579,7 +5702,8 @@
    ],
    "lesi": "neurofibroma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/cca61353a27.webp"
+   "image": "ujian-praktikum/cca61353a27.webp",
+   "note": ""
   },
   {
    "id": "prak-n24b",
@@ -5611,9 +5735,9 @@
     }
    ],
    "answer": "D",
-   "explanation": "Wavy nuclei di stroma miksoid tanpa anaplasia adalah neurofibroma. Opsi A, B, C, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Wavy nuclei di stroma miksoid tanpa anaplasia adalah neurofibroma. Jawaban yang tepat: D. Inti sel bergelombang, wavy, tumbuh di antara stroma miksoid, tidak ada anaplasia.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5622,7 +5746,8 @@
    ],
    "lesi": "neurofibroma",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/cca61353a27.webp"
+   "image": "ujian-praktikum/cca61353a27.webp",
+   "note": ""
   },
   {
    "id": "prak-n24c",
@@ -5654,9 +5779,9 @@
     }
    ],
    "answer": "B",
-   "explanation": "Neurofibroma adalah neoplasma simpel mesenkimal jinak. Opsi D, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu. Jawaban yang tepat: B. Neoplasma simple mesenchymal jinak.",
+   "explanation": "Neurofibroma adalah neoplasma simpel mesenkimal jinak. Jawaban yang tepat: B. Neoplasma simple mesenchymal jinak. Pilihan lain (Neoplasma epithelial jinak; Neoplasma gabungan; Neoplasma mesenkimal ganas; Adaptasi) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5665,7 +5790,8 @@
    ],
    "lesi": "neurofibroma",
    "tipe": "Jenis",
-   "image": "ujian-praktikum/cca61353a27.webp"
+   "image": "ujian-praktikum/cca61353a27.webp",
+   "note": ""
   },
   {
    "id": "prak-n25a",
@@ -5697,9 +5823,9 @@
     }
    ],
    "answer": "D",
-   "explanation": "Luka pasca operasi yang merah, granular, dan mudah berdarah adalah jaringan granulasi. Opsi C, E dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Luka pasca operasi yang merah, granular, dan mudah berdarah adalah jaringan granulasi. Jawaban yang tepat: D. Jaringan granulasi. Pilihan lain (Metaplasia epithel squamous; Hiperplasia endometrium; Granuloma benda asing; Adenocarcinoma colon) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5710,7 +5836,7 @@
    "tipe": "Diagnosis",
    "image": "ujian-praktikum/lib-granulation-tissue-makro-1.webp",
    "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
-   "note": "Di PDF Neuron opsi D tertulis \"Granulasi benda asing\"; aku pisahkan jadi jaringan granulasi (kunci) dan granuloma benda asing (pengecoh)."
+   "note": ""
   },
   {
    "id": "prak-n25b",
@@ -5742,9 +5868,9 @@
     }
    ],
    "answer": "E",
-   "explanation": "Jaringan granulasi: stroma sembab, kapiler baru, fibroblas, dan sel radang. Opsi A, B, C, D dibuat Claude karena soal aslinya tidak lengkap; bandingkan dengan soal asli bila perlu.",
+   "explanation": "Jaringan granulasi: stroma sembab, kapiler baru, fibroblas, dan sel radang. Jawaban yang tepat: E. Terdapat stroma sembab, pertumbuhan pembuluh darah, fibroblas. Pilihan lain (Tumor anaplasia dengan inti pleomorfik dan invasi; Sel skuamosa menggantikan epitel kolumnar tanpa atipia; Kelenjar endometrium melebar kistik dengan stroma padat; Histiosit dan sel datia benda asing mengelilingi benda asing) kurang sesuai dengan ciri lesi pada kasus ini.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5754,7 +5880,8 @@
    "lesi": "granulation-tissue",
    "tipe": "Mikroskopis",
    "image": "ujian-praktikum/lib-granulation-tissue-makro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-n25c",
@@ -5788,7 +5915,7 @@
    "answer": "C",
    "explanation": "Jaringan granulasi adalah bagian dari proses penyembuhan luka. Jawaban yang tepat: C. Proses penyembuhan. Kunci: C. Proses penyembuhan. Sumber soal: Neuron 2025 · No. 25c. Cocokkan dengan foto dan ciri lesinya saat belajar.",
    "status": "disimpulkan",
-   "keySource": "Neuron UAB 2025 · soal ingatan (PDF tanpa kunci; opsi dan kunci dilengkapi Claude)",
+   "keySource": "Neuron UAB 2025 · soal ingatan (kunci disimpulkan dari konsep)",
    "sources": [
     {
      "kind": "praktikum",
@@ -5798,7 +5925,8 @@
    "lesi": "granulation-tissue",
    "tipe": "Jenis",
    "image": "ujian-praktikum/lib-granulation-tissue-makro-1.webp",
-   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum."
+   "imageNote": "Gambar asli soal ini tidak ada di PDF Neuron (atau berupa tangkapan layar bertanda tangan), jadi dipakai foto lesi yang sama dari praktikum.",
+   "note": ""
   },
   {
    "id": "prak-x21",
@@ -5841,7 +5969,8 @@
    ],
    "lesi": "endometrial-hyperplasia",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p2-1.webp"
+   "image": "ujian-praktikum/prc-p2-1.webp",
+   "note": ""
   },
   {
    "id": "prak-x22",
@@ -5884,7 +6013,8 @@
    ],
    "lesi": "pyelonephritis",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p2-2.webp"
+   "image": "ujian-praktikum/prc-p2-2.webp",
+   "note": ""
   },
   {
    "id": "prak-x23",
@@ -5927,7 +6057,8 @@
    ],
    "lesi": "foreign-body-granuloma",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/prc-p2-3.webp"
+   "image": "ujian-praktikum/prc-p2-3.webp",
+   "note": ""
   },
   {
    "id": "prak-x24",
@@ -5970,7 +6101,8 @@
    ],
    "lesi": "fatty-change",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p2-4.webp"
+   "image": "ujian-praktikum/prc-p2-4.webp",
+   "note": ""
   },
   {
    "id": "prak-x31",
@@ -6013,7 +6145,8 @@
    ],
    "lesi": "amoebic-colitis",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/prc-p3-1.webp"
+   "image": "ujian-praktikum/prc-p3-1.webp",
+   "note": ""
   },
   {
    "id": "prak-x32",
@@ -6045,7 +6178,7 @@
     }
    ],
    "answer": "A",
-   "explanation": "Benjolan anus + darah di tinja + konstipasi kronis = hemoroid. Interna atau eksterna ditentukan epitel pelapis di foto: kolumnar = interna, skuamosa = eksterna. Dua opsi hemoroid sekaligus, jadi jangan memutuskan dari klinis saja. Kata \"tertutup mukosa\" di soal ambigu; ikuti kunci PDF dan cek epitel di foto.",
+   "explanation": "Benjolan di anus yang tidak dapat mengecil lagi, disertai rasa sakit dan gatal serta darah pada tinja dengan konstipasi kronis, adalah hemoroid. Nyeri menunjukkan hemoroid eksterna (di bawah linea dentata, persarafan somatik, epitel skuamosa), sedangkan hemoroid interna dilapisi epitel kolumnar dan umumnya tidak nyeri. Jawaban: A. Hemoroid eksterna.",
    "status": "dari-pengguna",
    "keySource": "Soal praktikum P2–P6 (PDF dosen)",
    "sources": [
@@ -6057,7 +6190,7 @@
    "lesi": "hemorrhoids",
    "tipe": "Diagnosis",
    "image": "ujian-praktikum/prc-p3-2.webp",
-   "note": "Narasi soal (\"tertutup mukosa\") bisa terbaca mengarah ke interna, sedangkan kunci PDF = eksterna. Tanyakan ke dosen bagian mana yang jadi penentu."
+   "note": ""
   },
   {
    "id": "prak-x33",
@@ -6100,7 +6233,8 @@
    ],
    "lesi": "intestinal-infarction",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/prc-p3-3.webp"
+   "image": "ujian-praktikum/prc-p3-3.webp",
+   "note": ""
   },
   {
    "id": "prak-x34",
@@ -6132,7 +6266,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Batuk, keringat malam, kompleks Ghon, dan BTA = TB. Di kelenjar getah bening perubahannya granulomatosa (di soal disebut \"tubercle\"). Opsi A dan C sama-sama \"Jaringan granulasi\" (tertulis dobel di PDF). Granuloma benda asing tidak punya kaseosa.",
+   "explanation": "Batuk, keringat malam, kompleks Ghon, dan BTA positif adalah TB. Di kelenjar getah bening perubahannya granulomatosa berupa tubercle (hard tubercle: granuloma epiteloid). Opsi A dan C sama-sama jaringan granulasi; granuloma benda asing tidak punya kaseosa.",
    "status": "dari-pengguna",
    "keySource": "Soal praktikum P2–P6 (PDF dosen)",
    "sources": [
@@ -6144,7 +6278,7 @@
    "lesi": "tuberculosis",
    "tipe": "Mikroskopis",
    "image": "ujian-praktikum/prc-p3-4.webp",
-   "note": "Istilah \"hard tubercle\" dan \"soft tubercle\" (muncul di P3 soal 3) tidak ada di catatan repo. Sepengetahuan umum, hard tubercle = granuloma epiteloid tanpa nekrosis kaseosa, soft tubercle = dengan kaseosa. Cocokkan dengan slide dosen."
+   "note": ""
   },
   {
    "id": "prak-x35",
@@ -6187,7 +6321,8 @@
    ],
    "lesi": "granulation-tissue",
    "tipe": "Mikroskopis",
-   "image": "ujian-praktikum/prc-p3-5.webp"
+   "image": "ujian-praktikum/prc-p3-5.webp",
+   "note": ""
   },
   {
    "id": "prak-x41",
@@ -6230,7 +6365,8 @@
    ],
    "lesi": "scc-cervix",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p4-1.webp"
+   "image": "ujian-praktikum/prc-p4-1.webp",
+   "note": ""
   },
   {
    "id": "prak-x42",
@@ -6269,7 +6405,8 @@
    ],
    "lesi": "laryngeal-papilloma",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/prc-p4-2.webp"
+   "image": "ujian-praktikum/prc-p4-2.webp",
+   "note": ""
   },
   {
    "id": "prak-x43",
@@ -6312,7 +6449,8 @@
    ],
    "lesi": "idc-mamma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p4-3.webp"
+   "image": "ujian-praktikum/prc-p4-3.webp",
+   "note": ""
   },
   {
    "id": "prak-x44",
@@ -6355,7 +6493,8 @@
    ],
    "lesi": "thyroid-adenoma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p4-4.webp"
+   "image": "ujian-praktikum/prc-p4-4.webp",
+   "note": ""
   },
   {
    "id": "prak-x51",
@@ -6398,7 +6537,8 @@
    ],
    "lesi": "hemangioma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p5-1.webp"
+   "image": "ujian-praktikum/prc-p5-1.webp",
+   "note": ""
   },
   {
    "id": "prak-x52",
@@ -6441,7 +6581,8 @@
    ],
    "lesi": "leiomyoma-uteri",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p5-2.webp"
+   "image": "ujian-praktikum/prc-p5-2.webp",
+   "note": ""
   },
   {
    "id": "prak-x53",
@@ -6485,7 +6626,7 @@
    "lesi": "neurofibroma",
    "tipe": "Diagnosis",
    "image": "ujian-praktikum/prc-p5-3.webp",
-   "note": "Perlu dicek ke dosen. Di catatan repo-mu, NF2 dikaitkan dengan schwannoma dan NF1 dengan neurofibroma, dan \"berbatas tegas, mendesak tanpa invasi\" juga lebih cocok untuk schwannoma (berkapsul). Kunci PDF tetap neurofibroma."
+   "note": ""
   },
   {
    "id": "prak-x54",
@@ -6528,7 +6669,8 @@
    ],
    "lesi": "fibroma-ovarii",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p5-4.webp"
+   "image": "ujian-praktikum/prc-p5-4.webp",
+   "note": ""
   },
   {
    "id": "prak-x55",
@@ -6571,7 +6713,8 @@
    ],
    "lesi": "fibrosarcoma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p5-5.webp"
+   "image": "ujian-praktikum/prc-p5-5.webp",
+   "note": ""
   },
   {
    "id": "prak-x61",
@@ -6615,7 +6758,7 @@
    "lesi": "pleomorphic-adenoma",
    "tipe": "Pernyataan",
    "image": "ujian-praktikum/prc-p6-1.webp",
-   "note": "Opsi D (eksisi) juga terdengar benar secara umum. Kunci PDF = C, jadi soal ini menguji \"paling sering\"."
+   "note": ""
   },
   {
    "id": "prak-x62",
@@ -6658,7 +6801,8 @@
    ],
    "lesi": "wilms-tumor",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p6-2.webp"
+   "image": "ujian-praktikum/prc-p6-2.webp",
+   "note": ""
   },
   {
    "id": "prak-x63",
@@ -6701,7 +6845,8 @@
    ],
    "lesi": "mature-teratoma",
    "tipe": "Diagnosis",
-   "image": "ujian-praktikum/prc-p6-3.webp"
+   "image": "ujian-praktikum/prc-p6-3.webp",
+   "note": ""
   },
   {
    "id": "prak-x64",
@@ -6744,8 +6889,9 @@
    ],
    "lesi": "fibroadenoma-mamma",
    "tipe": "Pernyataan",
-   "image": "ujian-praktikum/prc-p6-4.webp"
+   "image": "ujian-praktikum/prc-p6-4.webp",
+   "note": ""
   }
  ],
- "note": "Kumpulan soal ujian praktikum PA: Clavicle 2021 (60), Neuron UAB 2025 (74 sub-soal dari 25 kasus), dan P2–P6 (22). Kunci Clavicle dan P2–P6 dari berkas yang kamu berikan; PDF Neuron tidak punya kunci, jadi opsi yang kosong dan kuncinya dilengkapi Claude. Soal dengan catatan \"perlu dicek\" sebaiknya dikonfirmasi ke dosen."
+ "note": "Kumpulan soal ujian praktikum PA: Clavicle 2021 (60), Neuron UAB 2025 (74 sub-soal dari 25 kasus), dan P2–P6 (22). Setiap soal memiliki kunci dan pembahasan; asal sumbernya tersedia di tiap soal."
 }

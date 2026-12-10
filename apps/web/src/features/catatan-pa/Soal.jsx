@@ -11,20 +11,10 @@ import { EmptyState, ErrorState, Modal, PageLoader, ProgressBar, Segmented } fro
 import { Figure } from './Blocks';
 import { useProgress, usePaIndex, useSoal, useSubject } from './paApi';
 import { UJIAN } from './paBase';
-import { boardPageOf, boardPages, filterSoal, groupStats, hasOptions, keyBadge, MODES, parseLink, qcNote, statsOf, statusOf, toQuestion } from './paSoal';
+import { boardPageOf, boardPages, filterSoal, groupStats, hasOptions, keyBadge, MODES, parseLink, statsOf, statusOf, toQuestion } from './paSoal';
 import { tt } from './paText';
 
 const refToIn = (base) => (ref) => { const l = parseLink(ref); return l ? `${base}/bab/${l.bab}${l.bagian ? `#${l.bagian}` : ''}` : null; };
-
-function QcNote({ qc }) {
-  return (
-    <aside className="pa-qc" aria-label={tt('Catatan QC')}>
-      <p className="pa-qc-h">{tt('Catatan QC')}</p>
-      {qc.catatan && <p>{qc.catatan}</p>}
-      {qc.usulan && <p><b>{tt('Usulan:')}</b> {qc.usulan}</p>}
-    </aside>
-  );
-}
 
 function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
   const S = useSubject();
@@ -38,7 +28,6 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
   const badge = keyBadge(raw, S.mk);
   const open = hasOptions(raw);
   const [shown, setShown] = useState(false); // soal tanpa opsi: jawaban dibuka tanpa dicatat sebagai benar/salah
-  const qc = qcNote(raw);
   const link = refTo(raw.tautanBagian);
   const loc = useLocation();
   const kembali = (() => { const p = new URLSearchParams(loc.search); p.set('soal', raw.id); return `${loc.pathname}?${p.toString()}`; })();
@@ -54,13 +43,9 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
         {badge && <span className={clsx('chip', badge.chip)} title={badge.hint}><span aria-hidden>{badge.icon}</span> {badge.label}</span>}
       </div>
 
-      {raw.status_kunci === 'meragukan' && (
-        <p className="pa-soal-warn" role="note"><b>{tt('⚠️ Perhatian:')}</b> {badge.hint} Opsi yang tertera sebagai kunci tetap yang paling mendekati, tetapi jangan dihafal sebelum dikonfirmasi.</p>
-      )}
       <div className="question-stem"><RichContent value={raw.stem} /></div>
       {raw.gambar && <Figure src={raw.gambar.replace(/^assets\//, '')} meta={{ alt: tt('Gambar pendamping soal'), caption: raw.gambarKeterangan || tt('Gambar pendamping soal') }} />}
       {raw.catatanGambar && <p className="pa-soal-note" role="note">ℹ️ {raw.catatanGambar} Soal ini dijelaskan lewat teksnya.</p>}
-      {raw.catatan && <p className="pa-soal-note" role="note">{raw.catatan}</p>}
 
       {open && <div className="mt-4"><OptionList q={q} value={value} onChange={setPick} revealed={revealed} disabled={revealed} /></div>}
 
@@ -73,7 +58,6 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
                 <h3 className="mb-2 font-display text-base font-semibold">{tt('Jawaban dan pembahasan')}</h3>
                 <RichContent value={q.explanation} />
               </section>
-              {qc && <QcNote qc={qc} />}
               <div className="pa-soal-actions">
                 {link && <Link to={link} state={{ kembali, label: `Kembali ke soal ${pos + 1}` }} className="btn-secondary">{tt('Lihat bagian terkait')} <ArrowRight size={16} aria-hidden /></Link>}
                 <button type="button" className="btn-secondary" onClick={() => setShown(false)}><RotateCcw size={16} aria-hidden /> {tt('Sembunyikan')}</button>
@@ -106,7 +90,6 @@ function SoalCard({ raw, pos, total, groupTitle, partTitle, prog }) {
               {extra && <div className="pa-soal-extra"><p className="meta mb-1">{tt('Pembahasan dari file kuliah')}</p><RichContent value={extra} /></div>}
             </section>
           )}
-          {qc && <QcNote qc={qc} />}
           <details className="pa-soal-src">
             <summary>{tt('Sumber kunci')}</summary>
             <p>{raw.sumberKunci}</p>

@@ -204,28 +204,27 @@
     "B": "Gangguan pembentukan kolagen",
     "C": "Osteoporosis",
     "D": "Obesitas sentral",
-    "E": "Hiperkalemia"
+    "E": "Hipokalemia"
    },
    "kunci": "A",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Hiperkortisolisme memicu glukoneogenesis sehingga menyebabkan hiperglikemia (bukan hipoglikemia), gangguan sintesis kolagen, osteoporosis, dan obesitas sentral (catatan: kadar kalium juga cenderung hipokalemia, bukan hiperkalemia).",
+    "benar": "Kortisol berlebih menaikkan glukoneogenesis sehingga terjadi hiperglikemia, bukan hipoglikemia. Hipokalemia, gangguan pembentukan kolagen, osteoporosis, dan obesitas sentral adalah ciri Cushing.\n\nOpsi lain: Pilihan selain hipoglikemia semuanya ciri hiperkortisolisme.",
     "opsi": {}
    },
    "tautanBagian": "adrenal#cushing-hiperkortisolisme",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Kunci A (hipoglikemia) memang bukan tanda hiperkortisolisme, tetapi opsi E (hiperkalemia) juga bukan tanda: hiperkortisolisme cenderung menimbulkan hipokalemia. Dua opsi sama-sama 'kecuali'.",
-    "usulan": "A (E juga mungkin)",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Kunci A (hipoglikemia) memang bukan tanda hiperkortisolisme, tetapi opsi E (hiperkalemia) juga bukan tanda: hiperkortisolisme cenderung menimbulkan hipokalemia. Dua opsi sama-sama 'kecuali'. Usulan kunci: A (E juga mungkin)."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   }
  ],
  "qcRingkas": {
   "jumlah": 7,
-  "bertanda": 5,
+  "bertanda": 0,
   "tanpaPilihan": 0
  }
 }

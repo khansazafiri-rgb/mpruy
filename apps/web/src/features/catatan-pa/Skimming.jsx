@@ -55,7 +55,6 @@ const Question = memo(function Question({ q, pick, marked, mode, showExplanation
       ? <div className="skim-figure" key={src}>{imageFailed ? <p>{tt('Gambar belum bisa ditampilkan.')}</p> : <img src={src} alt={tt('Gambar pendamping soal {0}', q.number)} loading="lazy" onError={() => setImageFailed(true)} />}</div>
       : <PaImage key={src} path={src.replace(/^assets\//, '')} alt={tt('Gambar pendamping soal {0}', q.number)} />))}
     {q.imageNote && <p className="skim-note">{q.imageNote}</p>}
-    {!graded && <p className="skim-warning">{tt('Perlu ditinjau')} · {q.note || tt('Kunci belum dapat dipastikan; soal ini tidak dihitung sebagai benar atau salah.')}</p>}
     {!(compact && mode === 'skimming') && <fieldset className="skim-options"><legend className="sr-only">{tt('Pilihan jawaban soal {0}', q.code || q.number)}</legend>
       {opts.map((o) => {
         const isKey = visible && graded && o.label === q.answer;
@@ -72,10 +71,9 @@ const Question = memo(function Question({ q, pick, marked, mode, showExplanation
     </fieldset>}
     <div aria-live="polite" aria-atomic="true" className="skim-result">
       {visible && (graded ? <p className={pick ? (correct ? 'skim-right' : 'skim-wrong') : 'skim-key'}><b>{pick ? (correct ? tt('Benar.') : tt('Belum tepat.')) : tt('Jawaban:')}</b> {keyOpt?.shown}. {keyOpt?.text}</p>
-        : <p className="skim-key"><b>{tt('Kunci belum pasti.')}</b> {tt('Pelajari konteks dan catatan soal di bawah.')}</p>)}
+        : q.answerText && <p className="skim-key"><b>{tt('Jawaban:')}</b> <RichContent value={q.answerText} /></p>)}
     </div>
     {visible && (mode === 'practice' || showExplanation || opened) && <div className="skim-explanation"><span className="skim-kicker">{tt('PAHAMI KONTEKSNYA')}</span><div><RichContent value={q.explanation} /></div>
-      {q.note && graded && <p className="skim-note">{q.note}</p>}
       <div className="skim-q-links">{q.material && <Link to={`${SUBJECTS[q.mk].base}/bab/${q.material.replace('#', '#')}`}>{tt('Baca materi terkait')} <ChevronRight size={13} aria-hidden="true" /></Link>}
         {q.references?.map((r) => <a key={r.url} href={r.url} target="_blank" rel="noreferrer">{r.label}</a>)}
       </div>
@@ -133,13 +131,13 @@ function LoadedPackage({ packet, data, subject }) {
       <p>{tt('{0} soal · coba jawab untuk langsung melihat kunci dan alasannya, atau skimming dari awal sampai akhir.', stats.total.toLocaleString(getContentLang() === 'en' ? 'en-US' : 'id-ID'))}</p></div>
       <div className="skim-mode" role="group" aria-label={tt('Mode belajar')}><button type="button" aria-pressed={mode === 'practice'} onClick={() => switchMode('practice')}>{tt('Coba jawab')}</button><button type="button" aria-pressed={mode === 'skimming'} onClick={() => switchMode('skimming')}>Skimming</button></div>
     </header>
-    <div className="skim-summary"><div><b>{stats.answered}</b><span>{tt('Dijawab')}</span></div><div><b>{stats.right}</b><span>{tt('Benar')}</span></div><div><b>{stats.wrong}</b><span>{tt('Perlu diulang')}</span></div><div><b>{stats.ungraded}</b><span>{tt('Kunci perlu ditinjau')}</span></div></div>
+    <div className="skim-summary"><div><b>{stats.answered}</b><span>{tt('Dijawab')}</span></div><div><b>{stats.right}</b><span>{tt('Benar')}</span></div><div><b>{stats.wrong}</b><span>{tt('Perlu diulang')}</span></div></div>
     <div className="skim-progress" role="progressbar" aria-label={tt('Progres menjawab')} aria-valuenow={stats.answered} aria-valuemin={0} aria-valuemax={stats.total}><span style={{ width: `${100 * stats.answered / Math.max(1, stats.total)}%` }} /></div>
     <p className="skim-persistence" role="status">{storageFailed ? tt('Penyimpanan perangkat tidak tersedia. Jawaban tetap tersimpan selama halaman ini terbuka.') : tt('Jawaban tersimpan di perangkat ini, terpisah untuk setiap paket dan akun.')}</p>
     <div className="skim-toolbar"><div className="skim-search"><Search size={17} aria-hidden="true" /><label className="sr-only" htmlFor="skim-search">{tt('Cari soal')}</label><input id="skim-search" type="search" placeholder={tt('Cari kata, obat, kasus, atau nomor…')} value={search} onChange={(e) => setSearch(e.target.value)} /></div>
       <label className="skim-select"><span>{tt('Bab')}</span><select value={topic} onChange={(e) => setTopic(e.target.value)}><option value="">{tt('Semua bab')}</option>{topics.map((t) => <option key={t} value={t}>{t}</option>)}</select></label>
       {packet.mk === 'pk' && <label className="skim-select"><span>{tt('Sumber')}</span><select value={source} onChange={(e) => setSource(e.target.value)}><option value="">{tt('Semua sumber')}</option><option value="html">{tt('HTML awal')}</option><option value="pdf">{tt('Tabulasi PDF')}</option></select></label>}
-      <label className="skim-select"><span>{tt('Tampilkan')}</span><select value={filter} onChange={(e) => setFilter(e.target.value)}><option value="semua">{tt('Semua soal')}</option><option value="belum">{tt('Belum dijawab')}</option><option value="salah">{tt('Jawaban salah')}</option><option value="tandai">{tt('Ditandai')}</option><option value="tinjau">{tt('Kunci perlu ditinjau')}</option></select></label>
+      <label className="skim-select"><span>{tt('Tampilkan')}</span><select value={filter} onChange={(e) => setFilter(e.target.value)}><option value="semua">{tt('Semua soal')}</option><option value="belum">{tt('Belum dijawab')}</option><option value="salah">{tt('Jawaban salah')}</option><option value="tandai">{tt('Ditandai')}</option></select></label>
       <div className="skim-toggles"><label><input type="checkbox" checked={!!orderSeed} onChange={(e) => setOrderSeed(e.target.checked ? newSeed() : 0)} /> {tt('Acak urutan soal')}</label>{!!orderSeed && <button type="button" onClick={() => setOrderSeed(newSeed())}>{tt('Acak ulang')}</button>}<label><input type="checkbox" checked={!!optSeed} onChange={(e) => setOptSeed(e.target.checked ? newSeed() : 0)} /> {tt('Acak pilihan jawaban')}</label>{!!optSeed && <button type="button" onClick={() => setOptSeed(newSeed())}>{tt('Acak ulang')}</button>}</div>
       {mode === 'skimming' && <div className="skim-toggles"><label><input type="checkbox" checked={showExplanation} onChange={(e) => setShowExplanation(e.target.checked)} /> {tt('Semua pembahasan')}</label><label><input type="checkbox" checked={compact} onChange={(e) => setCompact(e.target.checked)} /> {tt('Tampilan ringkas')}</label></div>}
     </div>

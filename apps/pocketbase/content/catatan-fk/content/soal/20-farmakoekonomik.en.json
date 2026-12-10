@@ -1,1 +1,13 @@
-{"v":1,"s":{"/soal/0/pembahasan/benar":"Answer: 78,000 to 42.","/soal/1/stem":"Analysis using QALY and DALY","/soal/1/pembahasan/benar":"The answer is cost-utility analysis."},"h":{"/soal/0/pembahasan/benar":"f9c8f3c1","/soal/1/stem":"6ad6b633","/soal/1/pembahasan/benar":"be532356"}}
+{
+ "v": 1,
+ "s": {
+  "/soal/0/pembahasan/benar": "Answer: 78,000 to 42.",
+  "/soal/1/pembahasan/benar": "The answer is cost-utility analysis.",
+  "/soal/1/stem": "Analysis using QALY and DALY"
+ },
+ "h": {
+  "/soal/0/pembahasan/benar": "f9c8f3c1",
+  "/soal/1/pembahasan/benar": "be532356",
+  "/soal/1/stem": "6ad6b633"
+ }
+}

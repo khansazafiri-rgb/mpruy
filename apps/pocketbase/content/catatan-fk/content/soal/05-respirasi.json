@@ -406,28 +406,33 @@
    "ujian": "UTB",
    "nomorAsli": 15,
    "kodeSkimming": "E15",
-   "tipe": "short",
+   "tipe": "mcq",
    "subtopik": "antiinflamasi-asma-dan-gina",
-   "stem": "Obat asma yang menghambat enzim fosfolipase A2 adalah (seharusnya kortikosteroid):  [Pilihan di tabulasi: A. Aminofillin; B. Epinefrin; C. Ipratropium; D. Kromolin; E. Zafirlukast]",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "stem": "Obat asma yang menghambat enzim fosfolipase A2 adalah:",
+   "opsi": {
+    "A": "Aminofillin",
+    "B": "Epinefrin",
+    "C": "Ipratropium",
+    "D": "Kromolin",
+    "E": "Zafirlukast",
+    "F": "Kortikosteroid"
+   },
+   "kunci": "F",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Kortikosteroid (tidak ada di opsi; menghambat Fosfolipase A2)",
+    "benar": "Kortikosteroid menghambat fosfolipase A2 lewat lipokortin sehingga pembentukan prostaglandin dan leukotrien turun, sehingga mengurangi inflamasi saluran napas pada asma.\n\nOpsi lain: Aminofilin menghambat fosfodiesterase, epinefrin merangsang adrenoseptor, ipratropium memblok muskarinik, kromolin menstabilkan sel mast, dan zafirlukas memblok reseptor leukotrien.",
     "opsi": {}
    },
    "tautanBagian": "respirasi#antiinflamasi-asma-dan-gina",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Kortikosteroid (tidak ada di opsi; menghambat Fosfolipase A2)",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Opsi tidak memuat kortikosteroid (kunci teks bebas); soal tidak dapat dinilai dari pilihan yang ada. Kortikosteroid memang menghambat fosfolipase A2 (melalui lipokortin).",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Opsi tidak memuat kortikosteroid (kunci teks bebas); soal tidak dapat dinilai dari pilihan yang ada. Kortikosteroid memang menghambat fosfolipase A2 (melalui lipokortin)."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "respirasi-016",

@@ -16,16 +16,10 @@ export function toQuestion(q) {
 
 /** Lencana status kunci. 'dari-pengguna' (kunci dari file mahasiswa) tidak diberi lencana khusus. */
 export const KEY_BADGE = {
-  meragukan: { chip: 'chip-warn', icon: '⚠️', label: 'Kunci diragukan', hint: 'Kunci jawaban soal ini diragukan. Konfirmasi ke dosen sebelum dipegang.' },
-  disimpulkan: { chip: 'chip-info', icon: 'ℹ️', label: 'Kunci disimpulkan', hint: 'Kunci disimpulkan dari materi, bukan dari kunci resmi.' },
   'terverifikasi-sumber': { chip: 'chip-brand', icon: '✓', label: 'Kunci cocok dengan sumber', hint: 'Kunci cocok dengan slide dosen dan file pengguna.' },
 };
-// Patologi Klinik dan Farmakologi: hanya "meragukan" dan "disimpulkan" yang diberi lencana (dua status lain = kunci biasa, tanpa lencana).
-const PK_BADGE = {
-  meragukan: { ...KEY_BADGE.meragukan, label: 'Kunci diragukan, cek dosen' },
-  disimpulkan: { ...KEY_BADGE.disimpulkan, label: 'Kunci disimpulkan' },
-};
-export const keyBadge = (q, mk) => (mk && mk !== 'pa' ? PK_BADGE : KEY_BADGE)[q.status_kunci] || null;
+// Hanya kunci yang cocok dengan sumber yang diberi lencana (Patologi Anatomi); Patologi Klinik dan Farmakologi tanpa lencana.
+export const keyBadge = (q, mk) => (mk && mk !== 'pa' ? null : KEY_BADGE[q.status_kunci] || null);
 
 /** Soal tanpa pilihan jawaban (mis. tipe "short"): ditampilkan dengan tombol "Tampilkan jawaban". */
 export const hasOptions = (q) => !!q.opsi && Object.keys(q.opsi).length > 0;

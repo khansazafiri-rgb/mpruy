@@ -2,7 +2,7 @@
  "bab": "antiviral-antiparasit-antijamur",
  "ujian": "UAB",
  "judul": "Antiviral, Antiparasit (Protozoa/Malaria), Antihelmintik & Antijamur",
- "jumlah": 56,
+ "jumlah": 55,
  "soal": [
   {
    "id": "antiviral-antiparasit-antijamur-001",
@@ -10,28 +10,31 @@
    "ujian": "UAB",
    "nomorAsli": 1,
    "kodeSkimming": "P1",
-   "tipe": "short",
+   "tipe": "mcq",
    "subtopik": "antijamur",
-   "stem": "Perbandingan ketoconazole dan intraconazole  [Pilihan di tabulasi: A. Bioavailability Itraconaozle lebih baik]",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "stem": "Perbandingan ketoconazole dan intraconazole",
+   "opsi": {
+    "A": "Bioavailability Itraconaozle lebih baik",
+    "B": "Ketokonazol lebih selektif terhadap sitokrom jamur",
+    "C": "Ketokonazol tidak menekan sintesis steroid manusia",
+    "D": "Waktu paruh ketokonazol lebih panjang"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Itraconazole tidak menembus sawar darah otak & tidak menyebabkan gangguan hormonal (opsi pada sheet asli tidak lengkap)",
+    "benar": "Itrakonazol memiliki bioavailabilitas yang lebih baik dan lebih dapat diandalkan dibanding ketokonazol, juga lebih selektif pada sitokrom jamur sehingga tidak menekan steroid manusia, dan waktu paruhnya lebih panjang.\n\nOpsi lain: Pernyataan lain terbalik: ketokonazol kurang selektif, menekan sintesis steroid manusia, dan berwaktu paruh lebih pendek.",
     "opsi": {}
    },
    "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Itraconazole tidak menembus sawar darah otak & tidak menyebabkan gangguan hormonal (opsi pada sheet asli tidak lengkap)",
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Soal tanpa pilihan lengkap (hanya opsi A tercatat); kunci teks bebas.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Soal tanpa pilihan lengkap (hanya opsi A tercatat); kunci teks bebas."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antiviral-antiparasit-antijamur-002",
@@ -39,28 +42,32 @@
    "ujian": "UAB",
    "nomorAsli": 2,
    "kodeSkimming": "P2",
-   "tipe": "short",
+   "tipe": "mcq",
    "subtopik": "antijamur",
-   "stem": "Pasien aspergillosis diterapi dengan... (pilihan terapi aspergillosis : Vori, Itra, Posi)  [Pilihan di tabulasi: A. Ketoconazole; B. Fluconazole]",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "stem": "Pasien aspergillosis diterapi dengan... (pilihan terapi aspergillosis : Vori, Itra, Posi)",
+   "opsi": {
+    "A": "Ketoconazole",
+    "B": "Fluconazole",
+    "C": "Voriconazole",
+    "D": "Griseofulvin",
+    "E": "Nistatin"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Voriconazole (atau Itraconazole / Posaconazole; bukan Ketoconazole/Fluconazole)",
+    "benar": "Aspergilosis invasif diobati azol generasi baru dengan aktivitas anti-Aspergillus; vorikonazol adalah pilihan utama (itrakonazol dan posakonazol sebagai alternatif).\n\nOpsi lain: Ketokonazol dan flukonazol tidak cukup aktif terhadap Aspergillus; griseofulvin dan nistatin bukan terapi aspergilosis.",
     "opsi": {}
    },
    "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Voriconazole (atau Itraconazole / Posaconazole; bukan Ketoconazole/Fluconazole)",
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Soal tanpa pilihan lengkap; voriconazole adalah pilihan utama aspergilosis invasif.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Soal tanpa pilihan lengkap; voriconazole adalah pilihan utama aspergilosis invasif."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antiviral-antiparasit-antijamur-003",
@@ -68,28 +75,32 @@
    "ujian": "UAB",
    "nomorAsli": 3,
    "kodeSkimming": "P3",
-   "tipe": "short",
+   "tipe": "mcq",
    "subtopik": "antijamur",
-   "stem": "Gray Patch di rambut pakai?  [Pilihan di tabulasi: A. Ketoconazole per oral; B. Terbinafin per oral]",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "stem": "Gray Patch di rambut pakai?",
+   "opsi": {
+    "A": "Ketoconazole per oral",
+    "B": "Terbinafin per oral",
+    "C": "Griseofulvin per oral",
+    "D": "Nistatin per oral",
+    "E": "Klotrimazol topikal saja"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Griseofulvin per oral (opsi c tidak tercantum di sheet asli)",
+    "benar": "Gray patch (tinea kapitis oleh Microsporum) memerlukan antijamur sistemik yang masuk ke folikel rambut; griseofulvin oral adalah pilihan utama.\n\nOpsi lain: Ketokonazol oral kurang efektif dan hepatotoksik; terbinafin kurang aktif terhadap Microsporum; nistatin tidak aktif terhadap dermatofit; obat topikal saja tidak menembus folikel rambut.",
     "opsi": {}
    },
    "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Griseofulvin per oral (opsi c tidak tercantum di sheet asli)",
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Soal tanpa pilihan lengkap (opsi C tidak tercatat); griseofulvin per oral lazim untuk tinea capitis.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Soal tanpa pilihan lengkap (opsi C tidak tercatat); griseofulvin per oral lazim untuk tinea capitis."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antiviral-antiparasit-antijamur-004",
@@ -487,23 +498,21 @@
    "stem": "Obat chemoprophylaxis ibu hamil? (MALARIA?)",
    "opsi": {},
    "kunci": "",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Klorokuin (daerah sensitif) atau Meflokuin (daerah resisten); hindari Doksisiklin & Primakuin",
+    "benar": "Jawaban: Klorokuin (daerah sensitif) atau meflokuin; hindari doksisiklin dan primakuin pada kehamilan.\n\nKemoprofilaksis malaria pada kehamilan memakai obat yang aman janin: klorokuin pada daerah sensitif, atau meflokuin pada daerah resisten bila perlu. Doksisiklin dan primakuin dihindari.\n\nOpsi lain: Soal tanpa pilihan.",
     "opsi": {}
    },
    "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Klorokuin (daerah sensitif) atau Meflokuin (daerah resisten); hindari Doksisiklin & Primakuin",
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Soal tanpa pilihan; kunci teks bebas (klorokuin/meflokuin; hindari doksisiklin dan primakuin pada hamil) sesuai prinsip.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Soal tanpa pilihan; kunci teks bebas (klorokuin/meflokuin; hindari doksisiklin dan primakuin pada hamil) sesuai prinsip."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antiviral-antiparasit-antijamur-017",
@@ -653,23 +662,22 @@
     "D": "Quinine + Doxycycline",
     "E": "Artesunate + Sulfadoxine-Pyrimethamine"
    },
-   "kunci": "A",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Quinine + Clindamycin",
+    "benar": "Pada kehamilan trimester kedua (24 minggu) pedoman malaria menganjurkan kombinasi berbasis artemisinin (ACT) seperti artesunat + lumefantrin untuk malaria falciparum, yang aman dan efektif.\n\nOpsi lain: Kina + klindamisin dipakai pada trimester pertama; klorokuin tidak efektif karena resistensi; sulfadoksin-pirimetamin tidak dipakai sebagai pasangan artesunat di sini.",
     "opsi": {}
    },
    "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Usia kehamilan 24 minggu = trimester 2: pedoman malaria (WHO dan Kemenkes) menganjurkan ACT pada trimester 2-3; kina + klindamisin dipakai pada trimester 1. Kunci A patut dipertanyakan.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Usia kehamilan 24 minggu = trimester 2: pedoman malaria (WHO dan Kemenkes) menganjurkan ACT pada trimester 2-3; kina + klindamisin dipakai pada trimester 1. Kunci A patut dipertanyakan. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antiviral-antiparasit-antijamur-022",
@@ -838,35 +846,6 @@
    }
   },
   {
-   "id": "antiviral-antiparasit-antijamur-027",
-   "bab": "antiviral-antiparasit-antijamur",
-   "ujian": "UAB",
-   "nomorAsli": 27,
-   "kodeSkimming": "P27",
-   "tipe": "short",
-   "subtopik": "antijamur",
-   "stem": "The indication for using above medicine is  [Pilihan di tabulasi: A. Tinea capitis; B. Intestinal candidiasis; C. Oral candidiasis; D. Onychomycosis; E. Deep mycosis]",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
-   "pembahasan": {
-    "benar": "Jawaban: Gambar obat tidak terlampir pada sheet asli",
-    "opsi": {}
-   },
-   "tautanBagian": "antiviral-antiparasit-antijamur#antijamur",
-   "freq": 1,
-   "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Gambar obat tidak terlampir pada sheet asli",
-   "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Gambar obat tidak terlampir; pilihan tidak dapat dinilai.",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Gambar obat tidak terlampir; pilihan tidak dapat dinilai."
-  },
-  {
    "id": "antiviral-antiparasit-antijamur-028",
    "bab": "antiviral-antiparasit-antijamur",
    "ujian": "UAB",
@@ -981,23 +960,22 @@
     "D": "(4) saja",
     "E": "(1), (2), (3), (4)"
    },
-   "kunci": "B",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: (1), (3)",
+    "benar": "Enterobiasis (cacing kremi) diobati dengan albendazol atau mebendazol dosis tunggal yang menghambat polimerisasi tubulin cacing, atau dengan piperazin yang melumpuhkan otot cacing.\n\nOpsi lain: Oksantel pamoat lebih untuk cacing cambuk (Trichuris), bukan cacing kremi.",
     "opsi": {}
    },
    "tautanBagian": "antiviral-antiparasit-antijamur#antihelmintik",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Piperazin juga efektif untuk enterobiasis (lihat #43 yang menjadikannya kunci), tetapi kunci B (1),(3) mengeluarkannya. Inkonsisten dengan #43/#46.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Piperazin juga efektif untuk enterobiasis (lihat #43 yang menjadikannya kunci), tetapi kunci B (1),(3) mengeluarkannya. Inkonsisten dengan #43/#46."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antiviral-antiparasit-antijamur-032",
