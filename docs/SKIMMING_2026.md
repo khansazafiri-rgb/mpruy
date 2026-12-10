@@ -5,12 +5,19 @@ Skimming ada di dalam masing-masing mata kuliah (ubin **Skimming** di halaman ma
 | Mata kuliah | Rute | Soal |
 | --- | --- | ---: |
 | Patologi Anatomi | `/catatan-pa/patologi-anatomi/skimming` | 460 |
+| Patologi Anatomi · Ujian Praktikum | `/catatan-pa/patologi-anatomi/skimming/praktikum` | 156 |
 | Patologi Klinik | `/catatan-pa/patologi-klinik/skimming` | 852 |
 | Farmakologi (pilih ujian) | `/catatan-pa/farmakologi/skimming` | - |
 | Farmakologi UTB | `/catatan-pa/farmakologi/skimming/utb` | 591 |
 | Farmakologi UAB | `/catatan-pa/farmakologi/skimming/uab` | 409 |
 
 PA dan PK langsung membuka paketnya. Farmakologi punya satu layar pilihan UTB/UAB; tidak ada daftar gabungan. Alamat sementara `/catatan-pa/skimming/...` (PR #350) dialihkan ke rute di atas. Data per paket (`/api/medcoel/catatan/{mk}/skimming/{paket}`): `pa`/`pk` memakai `semua`; `fk` memakai `utb` atau `uab`.
+
+### Paket Ujian Praktikum PA (`praktikum`)
+
+Kumpulan soal ujian praktikum Patologi Anatomi dengan foto lesi: Clavicle 2021 (60 soal, kunci dari opsi yang di-stabilo di PDF), Neuron UAB 2025 (74 sub-soal dari 25 kasus; PDF aslinya tanpa kunci dan banyak opsi hilang, jadi opsi kosong dan kuncinya dilengkapi Claude mengikuti pola Clavicle), dan P2–P6 (22 soal). Data: `content/catatan-pa/skimming/praktikum.json` (id berawalan `prak-`; `CL-`/`NE-`/`P2-…` di kolom `code`); foto: `content/catatan-pa/assets/ujian-praktikum/*.webp` lewat jalur `/aset/` yang sama. Soal dengan lebih dari satu foto memakai `images[]`. Ubin "Ujian praktikum" ada di halaman Patologi Anatomi.
+
+Catatan kualitas: `prak-c34` dan `prak-c48` berstatus `meragukan` (kunci PDF diragukan; tidak dihitung benar/salah). Delapan soal lain membawa `note` "perlu dicek ke dosen". Opsi buatan Claude disebut di pembahasan soalnya. Opsi kunci tidak boleh satu-satunya yang berkurung (dites).
 
 Each packet renders all matching questions in one document. Practice mode reveals feedback and explanation immediately on selection. Skimming mode reveals all keys, with optional explanations and compact display. Search, topic/source/status filters, bookmarks, and per-question retries are available. Reset requires an inline confirmation and affects only the current packet.
 

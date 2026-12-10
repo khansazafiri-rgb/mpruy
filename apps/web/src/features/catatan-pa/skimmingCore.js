@@ -1,6 +1,7 @@
 // Pure helpers: every question stays in the document; filtering never paginates.
 export const PACKETS = [
   { id: 'pa', mk: 'pa', slug: 'semua', name: 'Patologi Anatomi', short: 'PA', description: 'Kenali perubahan sel, jaringan, dan organ.', tone: 'rose' },
+  { id: 'pa-praktikum', mk: 'pa', slug: 'praktikum', name: 'Ujian Praktikum PA', short: 'PRAKTIKUM', description: 'Soal ujian praktikum (Clavicle 2021, Neuron 2025, P2–P6) lengkap dengan foto lesi.', tone: 'blue' },
   { id: 'pk', mk: 'pk', slug: 'semua', name: 'Patologi Klinik', short: 'PK', description: 'Pahami hasil laboratorium dan makna klinisnya.', tone: 'blue' },
   { id: 'fk-utb', mk: 'fk', slug: 'utb', name: 'Farmakologi · UTB', short: 'UTB', description: 'Paket Ujian Tengah Blok, terpisah dari UAB.', tone: 'mint' },
   { id: 'fk-uab', mk: 'fk', slug: 'uab', name: 'Farmakologi · UAB', short: 'UAB', description: 'Paket Ujian Akhir Blok, terpisah dari UTB.', tone: 'mint' },
