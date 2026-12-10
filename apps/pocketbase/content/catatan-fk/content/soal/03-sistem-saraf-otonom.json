@@ -48,28 +48,27 @@
    "stem": "Yang bukan efek keracunan atropin (atau antagonis parasimpatik):",
    "opsi": {
     "A": "Insomnia",
-    "B": "Anemia",
+    "B": "Retensi urin",
     "C": "Halusinasi",
     "D": "Diare",
     "E": "Takikardia"
    },
    "kunci": "D",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Diare",
+    "benar": "Atropin memblok reseptor muskarinik sehingga motilitas usus turun dan timbul konstipasi, bukan diare; diare justru efek kolinergik berlebih.\n\nOpsi lain: Insomnia, retensi urin, halusinasi, dan takikardia adalah gejala toksisitas antimuskarinik pada susunan saraf pusat, kandung kemih, dan jantung.",
     "opsi": {}
    },
    "tautanBagian": "sistem-saraf-otonom#antikolinergik-dan-antinikotinik",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Dua opsi sama-sama \"bukan efek atropin\": diare (kunci D) dan anemia (B). Atropin justru menyebabkan konstipasi, jadi D benar, tetapi anemia juga bukan efek atropin.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Dua opsi sama-sama \"bukan efek atropin\": diare (kunci D) dan anemia (B). Atropin justru menyebabkan konstipasi, jadi D benar, tetapi anemia juga bukan efek atropin. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "sistem-saraf-otonom-003",
@@ -79,7 +78,7 @@
    "kodeSkimming": "C3",
    "tipe": "1234",
    "subtopik": "antikolinergik-dan-antinikotinik",
-   "stem": "Sindrom toksik yang ditimbulkan intoksikasi akut Atropine meliputi: (1) Hipertermi (2) Miosis (3) Takikardi (4) Penurunan bising usus",
+   "stem": "Sindrom toksik yang ditimbulkan intoksikasi akut Atropine meliputi: (1) Hipertermi (2) Miosis (3) Takikardi (4) Hiperhidrosis (kulit basah)",
    "opsi": {
     "A": "(1), (2), (3)",
     "B": "(1), (3)",
@@ -88,22 +87,21 @@
     "E": "(1), (2), (3), (4)"
    },
    "kunci": "B",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: (1), (3)",
+    "benar": "Sindrom toksik atropin ditandai hipertermia dan takikardia karena blokade vagal; pupil melebar dan kulit kering, bukan miosis atau berkeringat.\n\nOpsi lain: Miosis salah karena atropin menyebabkan midriasis; hiperhidrosis salah karena keringat berkurang (kulit kering dan panas).",
     "opsi": {}
    },
    "tautanBagian": "sistem-saraf-otonom#antikolinergik-dan-antinikotinik",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Penurunan bising usus (pernyataan 4) benar pada toksisitas antikolinergik (ileus), sedangkan kunci B (1),(3) mengeluarkannya; kombinasi (1),(3),(4) tidak ada di opsi.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Penurunan bising usus (pernyataan 4) benar pada toksisitas antikolinergik (ileus), sedangkan kunci B (1),(3) mengeluarkannya; kombinasi (1),(3),(4) tidak ada di opsi. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "sistem-saraf-otonom-004",

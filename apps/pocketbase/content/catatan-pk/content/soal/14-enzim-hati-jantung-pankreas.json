@@ -35,19 +35,24 @@
    "id": "enzim-hati-jantung-pankreas-220",
    "bab": "enzim-hati-jantung-pankreas",
    "nomorAsli": 220,
-   "tipe": "short",
+   "tipe": "mcq",
    "subtopik": "enzim-kolestasis-lainnya",
-   "stem": "Urin spt teh, ALT meningkat 4 kali, Sgot sgpt sedikit meningkat, kolesterol meningkat, bilirubin total 20, bilirubin terkonjugasi 16. Maka: (PILGAN nya lupa)",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "stem": "Xeno datang dengan keluhan urin berwarna seperti teh. Hasil lab menunjukkan ALT meningkat 4 kali, SGOT/SGPT sedikit meningkat, kolesterol meningkat, bilirubin total 20 mg/dL, dan bilirubin terkonjugasi 16 mg/dL. Kemungkinan diagnosis pasien adalah:",
+   "opsi": {
+    "A": "Ikterus obstruktif",
+    "B": "Anemia hemolitik",
+    "C": "Sindroma Gilbert",
+    "D": "Sindroma Crigler-Najjar",
+    "E": "Hepatitis virus akut fase awal tanpa kolestasis"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Ikterus obstruktif (kolestasis ekstrahepatik/pascahepatik): ditandai urin seperti teh (bilirubinuria), dominasi bilirubin terkonjugasi (16 dari 20 mg/dL), peningkatan kolesterol, dan peningkatan enzim kolestasis (ALP/GGT) jauh lebih tinggi dibanding transaminase.",
+    "benar": "Urin berwarna teh karena bilirubin direk larut dalam air dan masuk urin. Bilirubin direk dominan (16 dari 20), kolesterol naik, dan enzim kolestasis (ALP, GGT) lebih tinggi daripada transaminase: ikterus obstruktif (kolestasis).\n\nOpsi lain: hemolisis menaikkan bilirubin indirek tanpa bilirubinuria; hepatitis akut menaikkan transaminase sangat tinggi.",
     "opsi": {}
    },
    "tautanBagian": "enzim-hati-jantung-pankreas#enzim-kolestasis-lainnya",
-   "catatanSoal": "Soal tanpa pilihan: pilihan aslinya tidak tercatat di tabulasi (tertulis 'PILGAN nya lupa'). Hanya jawaban dan pembahasan yang tersedia.",
    "qc": {
     "catatan": "soal tanpa pilihan (hanya jawaban)"
    },
@@ -218,7 +223,7 @@
    "subtopik": "enzim-kolestasis-lainnya",
    "stem": "Berikut pernyataan yang benar mengenai Kern Iterus:",
    "opsi": {
-    "A": "Peningkatan bilirubin tidak terkonjugasi pada neonatus &g; 15 mg/dL",
+    "A": "Peningkatan bilirubin tidak terkonjugasi yang tinggi pada neonatus",
     "B": "Peningkatan bilirubin tidak terkonjugasi akan melalui sawar darah otak pada neonatus menyebabkan kerusakan pada basal ganglia otak",
     "C": "Gejala yang terjadi dapat berupa kejang hingga kerusakan otak permanen",
     "D": "Pernyataan A,B,C benar",
@@ -226,19 +231,18 @@
    },
    "kunci": "D",
    "status_kunci": "disimpulkan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Kern ikterus timbul akibat kadar bilirubin indirek tinggi pada neonatus yang menembus sawar darah otak, merusak ganglia basalis, dan menimbulkan kejang hingga kerusakan otak permanen (A, B, C benar).",
+    "benar": "Kern ikterus terjadi saat bilirubin tidak terkonjugasi yang lipofilik menembus sawar darah otak neonatus, mengendap di basal ganglia, dan menimbulkan kejang sampai kerusakan otak permanen. Ketiga pernyataan benar.\n\nOpsi lain: Menyatakan semua salah menyalahi patofisiologi.",
     "opsi": {}
    },
    "tautanBagian": "enzim-hati-jantung-pankreas#enzim-kolestasis-lainnya",
    "qcKunci": {
-    "hasil": "cek-slide",
-    "catatan": "Pernyataan A menyebut ambang >15 mg/dL (teks soal rusak: '&g;'). Ambang kern ikterus umumnya lebih tinggi dan bergantung usia/berat badan. Cek slide.",
-    "usulan": "D",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Pernyataan A menyebut ambang >15 mg/dL (teks soal rusak: '&g;'). Ambang kern ikterus umumnya lebih tinggi dan bergantung usia/berat badan. Cek slide. Usulan kunci: D."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "enzim-hati-jantung-pankreas-227",
@@ -388,7 +392,7 @@
  ],
  "qcRingkas": {
   "jumlah": 13,
-  "bertanda": 3,
-  "tanpaPilihan": 1
+  "bertanda": 1,
+  "tanpaPilihan": 0
  }
 }

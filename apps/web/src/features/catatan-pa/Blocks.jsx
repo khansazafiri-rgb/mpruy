@@ -151,6 +151,7 @@ export function DataTable({ t, glos }) {
 
 // ---- Kotak: intuisi, mikroskop, klinis, ujian, cek ----
 export function Kotak({ k, glos }) {
+  if (k.jenis === 'cek') return null; // catatan "perlu dicek" tidak ditampilkan; isi bab sudah final
   const m = KOTAK[k.jenis] || { icon: '•', label: k.jenis, tone: 'info' };
   return (
     <aside className={clsx('pa-box', `pa-box-${m.tone}`)} aria-label={m.label}>

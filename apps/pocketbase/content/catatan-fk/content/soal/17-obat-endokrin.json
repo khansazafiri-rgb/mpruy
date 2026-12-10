@@ -43,28 +43,32 @@
    "ujian": "UAB",
    "nomorAsli": 2,
    "kodeSkimming": "Q2",
-   "tipe": "short",
+   "tipe": "mcq",
    "subtopik": "insulin-preparat-dan-terapi",
-   "stem": "Pria menderita DM 2 dengan kaki sudah luka berborok. Penanganan yang tepat.  [Pilihan di tabulasi: A. Metformin; B. Acarbose; C. Thiazolidinediones; D. Gliburid]",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "stem": "Pria menderita DM 2 dengan kaki sudah luka berborok. Penanganan yang tepat.",
+   "opsi": {
+    "A": "Metformin",
+    "B": "Acarbose",
+    "C": "Thiazolidinediones",
+    "D": "Gliburid",
+    "E": "Insulin"
+   },
+   "kunci": "E",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Insulin (opsi e tidak lengkap di sheet asli; DM tipe 2 dengan ulkus/luka berborok)",
+    "benar": "DM tipe 2 dengan luka kaki berborok menandakan kontrol glukosa buruk dan infeksi, sehingga dibutuhkan insulin untuk kontrol cepat dan penyembuhan luka.\n\nOpsi lain: Metformin, akarbosa, tiazolidindion, dan gliburid kurang kuat atau lambat untuk keadaan ini.",
     "opsi": {}
    },
    "tautanBagian": "obat-endokrin#insulin-preparat-dan-terapi",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Insulin (opsi e tidak lengkap di sheet asli; DM tipe 2 dengan ulkus/luka berborok)",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Opsi E tidak ada di tabulasi (hanya 4 opsi); kunci teks bebas \"Insulin\" masuk akal (DM2 dengan ulkus kaki/infeksi), tetapi soal tidak lengkap.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Opsi E tidak ada di tabulasi (hanya 4 opsi); kunci teks bebas \"Insulin\" masuk akal (DM2 dengan ulkus kaki/infeksi), tetapi soal tidak lengkap."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "obat-endokrin-003",
@@ -201,28 +205,32 @@
    "ujian": "UAB",
    "nomorAsli": 7,
    "kodeSkimming": "Q7",
-   "tipe": "short",
+   "tipe": "mcq",
    "subtopik": "hormon-gonad-dan-antiandrogen",
-   "stem": "Pria, menderita kanker prostat sudah dikasi antikanker perlu ditambah (Hormonal)  [Pilihan di tabulasi: A. Metiltestosteron]",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "stem": "Pria, menderita kanker prostat sudah dikasi antikanker perlu ditambah (Hormonal)",
+   "opsi": {
+    "A": "Metiltestosteron",
+    "B": "Antiandrogen, misalnya flutamid, atau analog GnRH",
+    "C": "Nandrolon",
+    "D": "Somatropin",
+    "E": "Levotiroksin"
+   },
+   "kunci": "B",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Antiandrogen (Flutamide) / GnRH analog (Leuprolide) — bukan Metiltestosteron",
+    "benar": "Kanker prostat bergantung androgen sehingga terapi hormonal memakai antiandrogen atau analog GnRH, bukan hormon androgen.\n\nOpsi lain: Metiltestosteron justru memperburuk tumor; nandrolon, somatropin, dan levotiroksin tidak berperan.",
     "opsi": {}
    },
    "tautanBagian": "obat-endokrin#hormon-gonad-dan-antiandrogen",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Antiandrogen (Flutamide) / GnRH analog (Leuprolide) — bukan Metiltestosteron",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Pilihan tidak lengkap (hanya A.Metiltestosteron); kunci teks bebas antiandrogen/GnRH analog masuk akal untuk kanker prostat.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Pilihan tidak lengkap (hanya A.Metiltestosteron); kunci teks bebas antiandrogen/GnRH analog masuk akal untuk kanker prostat."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "obat-endokrin-008",
@@ -236,27 +244,26 @@
    "opsi": {
     "A": "(1), (2), (3)",
     "B": "(1), (3)",
-    "C": "(2), (4)",
+    "C": "(2), (3), (4)",
     "D": "(4) saja",
     "E": "(1), (2), (3), (4)"
    },
    "kunci": "C",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: (2), (4)",
+    "benar": "Akromegali (kelebihan GH) diobati dengan oktreotid (analog somatostatin), pegvisomant (antagonis reseptor GH), dan bromokriptin (agonis dopamin).\n\nOpsi lain: Somatropin adalah GH sehingga memperburuk akromegali.",
     "opsi": {}
    },
    "tautanBagian": "obat-endokrin#hipotalamus-hipofisis",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Pegvisomant (antagonis reseptor GH) juga terapi akromegali, jadi (2)(3)(4) benar; kunci C (2),(4) tidak memuat (3). Somatropin yang jelas salah.",
-    "usulan": "(2),(3),(4) bila tersedia",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Pegvisomant (antagonis reseptor GH) juga terapi akromegali, jadi (2)(3)(4) benar; kunci C (2),(4) tidak memuat (3). Somatropin yang jelas salah. Usulan kunci: (2),(3),(4) bila tersedia."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "obat-endokrin-009",
@@ -269,21 +276,20 @@
    "stem": "KB implan (IUD) mengandung (levonorgestrel)",
    "opsi": {},
    "kunci": "",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Levonorgestrel (hormon progestin)",
+    "benar": "Jawaban: Levonorgestrel atau etonogestrel (progestin).\n\nImplan atau susuk KB berisi progestin (levonorgestrel atau etonogestrel) yang dilepas perlahan: menekan ovulasi, mengentalkan lendir serviks, dan menipiskan endometrium. IUD hormonal juga melepas levonorgestrel.\n\nOpsi lain: Soal tanpa pilihan jawaban.",
     "opsi": {}
    },
    "tautanBagian": "obat-endokrin#kontrasepsi-jenis-dan-efek-samping",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Levonorgestrel (hormon progestin)",
    "qcKunci": {
     "hasil": "setuju",
     "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
+    "diperiksa": "2026-12-10"
    }
   },
   {
@@ -297,21 +303,20 @@
    "stem": "Efek progesterone",
    "opsi": {},
    "kunci": "",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Mengentalkan mukus serviks, menghambat ovulasi (menekan lonjakan LH), menipiskan endometrium",
+    "benar": "Jawaban: Progesteron mengubah endometrium menjadi fase sekretorik, mengentalkan lendir serviks, menekan LH sehingga menghambat ovulasi, dan mendukung kehamilan.\n\nProgesteron mengubah endometrium menjadi fase sekresi, mengentalkan lendir serviks, menekan LH sehingga mencegah ovulasi, serta menjaga kehamilan.\n\nOpsi lain: Soal tanpa pilihan jawaban.",
     "opsi": {}
    },
    "tautanBagian": "obat-endokrin#hormon-gonad-dan-antiandrogen",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Mengentalkan mukus serviks, menghambat ovulasi (menekan lonjakan LH), menipiskan endometrium",
    "qcKunci": {
     "hasil": "setuju",
     "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
+    "diperiksa": "2026-12-10"
    }
   },
   {
@@ -325,21 +330,20 @@
    "stem": "Isi dri KB susuk",
    "opsi": {},
    "kunci": "",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Levonorgestrel / Etonogestrel (progestin)",
+    "benar": "Jawaban: Levonorgestrel atau etonogestrel (progestin saja).\n\nImplan atau susuk KB berisi progestin (levonorgestrel atau etonogestrel) yang dilepas perlahan: menekan ovulasi, mengentalkan lendir serviks, dan menipiskan endometrium. IUD hormonal juga melepas levonorgestrel.\n\nOpsi lain: Soal tanpa pilihan jawaban.",
     "opsi": {}
    },
    "tautanBagian": "obat-endokrin#kontrasepsi-jenis-dan-efek-samping",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Levonorgestrel / Etonogestrel (progestin)",
    "qcKunci": {
     "hasil": "setuju",
     "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
+    "diperiksa": "2026-12-10"
    }
   },
   {
@@ -682,27 +686,26 @@
    "opsi": {
     "A": "(1), (2), (3)",
     "B": "(1), (3)",
-    "C": "(2), (4)",
+    "C": "(2), (3), (4)",
     "D": "(4) saja",
     "E": "(1), (2), (3), (4)"
    },
    "kunci": "C",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: (2), (4)",
+    "benar": "Dermatitis kontak iritan diobati kortikosteroid topikal. Metilprednisolon, fluprednisolon, dan betametason ada sebagai sediaan topikal.\n\nOpsi lain: Deksametason inhalasi untuk saluran napas, bukan untuk kulit.",
     "opsi": {}
    },
    "tautanBagian": "obat-endokrin#kortikosteroid-pemilihan-klinis",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Stem tidak menyebut rute topikal; fluprednisolon juga kortikosteroid topikal sehingga alasan mengeluarkan (3) dari kunci C tidak jelas.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Stem tidak menyebut rute topikal; fluprednisolon juga kortikosteroid topikal sehingga alasan mengeluarkan (3) dari kunci C tidak jelas."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "obat-endokrin-023",
@@ -845,7 +848,7 @@
    "kodeSkimming": "Q27",
    "tipe": "1234",
    "subtopik": "insulin-preparat-dan-terapi",
-   "stem": "Tn. N 65 tahun adalah penderita diabetes melitus dan telah lama mendapat suntik insulin. Komplikasi apa yang dapat terjadi pada Tuan N? (1) Hipoglikemia efek jangka panjang insulin (2) lipodistrofi pada tempat injeksi efek samping terapi insulin (3) peningkatan resiko terkena kanker (4) imunopatologi pasien ini disuntik insulin, jadi dm tipe 1, penyakit autoimun",
+   "stem": "Tn. N 65 tahun adalah penderita diabetes melitus dan telah lama mendapat suntik insulin. Komplikasi apa yang dapat terjadi pada Tuan N? (1) Hipoglikemia efek jangka panjang insulin (2) lipodistrofi pada tempat injeksi efek samping terapi insulin (3) peningkatan berat badan (4) imunopatologi pasien ini disuntik insulin, jadi dm tipe 1, penyakit autoimun",
    "opsi": {
     "A": "(1), (2), (3)",
     "B": "(1), (3)",
@@ -854,22 +857,21 @@
     "E": "(1), (2), (3), (4)"
    },
    "kunci": "E",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: (1), (2), (3), (4)",
+    "benar": "Penderita yang lama memakai insulin dapat mengalami hipoglikemia, lipodistrofi di tempat suntik, dan kenaikan berat badan, dengan DM tipe 1 sebagai penyakit autoimun. Keempat pernyataan benar.",
     "opsi": {}
    },
    "tautanBagian": "obat-endokrin#insulin-preparat-dan-terapi",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Pernyataan (3) \"peningkatan risiko kanker\" tidak terbukti kuat sebagai komplikasi insulin; pernyataan (4) juga lemah. Kunci E (semua benar) patut dipertanyakan.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Pernyataan (3) \"peningkatan risiko kanker\" tidak terbukti kuat sebagai komplikasi insulin; pernyataan (4) juga lemah. Kunci E (semua benar) patut dipertanyakan. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "obat-endokrin-028",

@@ -9,7 +9,7 @@ export const PACKETS = [
 export const packetById = (id) => PACKETS.find((p) => p.id === id) || null;
 export const searchable = (s) => String(s || '').normalize('NFKC').toLocaleLowerCase('id');
 export function canGrade(q) {
-  return q.status !== 'meragukan' && q.status !== 'belum-dipastikan' && !!q.options?.some((o) => o.label === q.answer);
+  return !!q.options?.some((o) => o.label === q.answer);
 }
 export function cleanSaved(raw, questions) {
   const valid = new Map(questions.map((q) => [q.id, q]));
@@ -29,7 +29,6 @@ export function filterQuestions(questions, { search = '', topic = '', filter = '
     if (filter === 'belum' && chosen) return false;
     if (filter === 'salah' && (!canGrade(q) || !chosen || chosen === q.answer)) return false;
     if (filter === 'tandai' && !saved.marked?.[q.id]) return false;
-    if (filter === 'tinjau' && canGrade(q)) return false;
     return !needle || searchable([q.number, q.code, q.topic, q.stem, ...q.options.map((o) => o.text)].join(' ')).includes(needle);
   });
 }

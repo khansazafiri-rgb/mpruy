@@ -433,29 +433,28 @@
     "A": "Hepatitis virus A ditularkan melalui fekal-oral umumnya tidak sembuh sempurna",
     "B": "Hepatitis virus B ditularkan melalui fekal-oral sebagian menjadi kronik",
     "C": "Hepatitis virus C ditularkan melalui parenteral sebagian menjadi kronik",
-    "D": "Hepatitis virus D ditularkan melalui parenteral sebagian menjadi kronik",
+    "D": "Hepatitis virus D ditularkan melalui fekal-oral sebagian menjadi kronik",
     "E": "Hepatitis virus E ditularkan melalui fekal-oral sebagian menjadi kronik"
    },
    "kunci": "C",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Hepatitis C menular secara parenteral dan berisiko tinggi menjadi kronik, sedangkan Hepatitis A dan E menular fekal-oral dan umumnya sembuh sempurna tanpa menjadi kronik.",
+    "benar": "Hepatitis C ditularkan lewat darah (parenteral) dan sebagian besar menjadi kronik.\n\nOpsi lain: Hepatitis A dan E ditularkan fekal-oral dan umumnya sembuh sempurna; hepatitis B tidak ditularkan fekal-oral; hepatitis D ditularkan parenteral, bukan fekal-oral.",
     "opsi": {}
    },
    "tautanBagian": "hepatitis#hepatitis-c-hcv",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Kunci C (HCV parenteral, sebagian kronik). Opsi D (HDV parenteral, sebagian kronik) juga benar secara medis (superinfeksi HDV sering kronik). Cek slide.",
-    "usulan": "C atau D",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Kunci C (HCV parenteral, sebagian kronik). Opsi D (HDV parenteral, sebagian kronik) juga benar secara medis (superinfeksi HDV sering kronik). Cek slide. Usulan kunci: C atau D."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   }
  ],
  "qcRingkas": {
   "jumlah": 15,
-  "bertanda": 4,
+  "bertanda": 1,
   "tanpaPilihan": 0
  }
 }

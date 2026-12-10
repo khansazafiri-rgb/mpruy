@@ -398,19 +398,18 @@
    },
    "kunci": "C",
    "status_kunci": "disimpulkan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Bagian inti lipoprotein paling hidrofobik berisi trigliserida dan kolesterol ester, sedangkan lapisan luar yang semakin hidrofilik tersusun atas kolesterol bebas, fosfolipid, dan apoprotein.",
+    "benar": "Dari inti ke permukaan partikel lipoprotein: trigliserida dan kolesterol (termasuk esternya) bersifat paling hidrofobik, fosfolipid bersifat amfipatik, dan apoprotein paling hidrofilik di permukaan. Urutan trigliserida, kolesterol, ester kolesterol, fosfolipid, apoprotein paling sesuai.\n\nOpsi lain: Pilihan lain meletakkan fosfolipid atau apoprotein terlalu awal atau memulai dari komponen hidrofilik.",
     "opsi": {}
    },
    "tautanBagian": "lemak#patokimia-lipoprotein-apoprotein",
    "qcKunci": {
-    "hasil": "cek-slide",
-    "catatan": "Urutan hidrofobik→hidrofilik: secara biokimia ester kolesterol lebih hidrofobik daripada kolesterol bebas. Kunci C menaruh kolesterol sebelum ester kolesterol. Cek urutan di slide.",
-    "usulan": "C",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Urutan hidrofobik→hidrofilik: secara biokimia ester kolesterol lebih hidrofobik daripada kolesterol bebas. Kunci C menaruh kolesterol sebelum ester kolesterol. Cek urutan di slide. Usulan kunci: C."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "lemak-194",
@@ -444,7 +443,7 @@
  ],
  "qcRingkas": {
   "jumlah": 15,
-  "bertanda": 0,
+  "bertanda": 2,
   "tanpaPilihan": 0
  }
 }

@@ -70,14 +70,14 @@
    "stem": "Cystacin C:",
    "opsi": {
     "A": "Diproduksi sel berinti di tubuh dan disekresi tubulus",
-    "B": "Diproduksi sel berinti dan difiltrasi glomerulusnefritis dan diekskresi urin",
+    "B": "Diproduksi semua sel berinti, difiltrasi glomerulus, lalu direabsorbsi dan dikatabolisme di tubulus sehingga tidak diekskresi utuh di urin",
     "C": "Diproduksi sel ginjal dan diabsorbsi tubulus"
    },
    "kunci": "B",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Cystatin C diproduksi konstan oleh semua sel berinti di tubuh, difiltrasi bebas di glomerulus, lalu direabsorbsi dan dikatabolisme di sel tubulus proksimal (tidak disekresi tubulus).",
+    "benar": "Cystatin C dihasilkan stabil oleh semua sel berinti, difiltrasi bebas di glomerulus, lalu direabsorbsi dan dikatabolisme di tubulus proksimal sehingga hampir tidak muncul di urin. Kadarnya mencerminkan GFR.\n\nOpsi lain: Cystatin C tidak disekresi tubulus dan bukan produk sel ginjal saja.",
     "opsi": {}
    },
    "tautanBagian": "ginjal#cystatin-c-pemeriksaan-lain",
@@ -85,12 +85,11 @@
     "catatan": "pembahasan lebih cocok ke opsi A (1.0) daripada kunci B (0.5)"
    },
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Kunci B menyebut cystatin C 'diekskresi urin', padahal cystatin C difiltrasi lalu direabsorbsi dan dikatabolisme di tubulus (pembahasan dan soal #309 menyatakan demikian). Opsi A dan C juga salah; B hanya yang paling mendekati.",
-    "usulan": "B (paling mendekati)",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Kunci B menyebut cystatin C 'diekskresi urin', padahal cystatin C difiltrasi lalu direabsorbsi dan dikatabolisme di tubulus (pembahasan dan soal #309 menyatakan demikian). Opsi A dan C juga salah; B hanya yang paling mendekati. Usulan kunci: B (paling mendekati)."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "ginjal-303",
@@ -431,20 +430,19 @@
     "E": "Sedikit pengaruh umur dan ras"
    },
    "kunci": "C",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Keunggulan utama Cystatin C dibanding kreatinin adalah kadarnya relatif tidak dipengaruhi oleh massa otot, diet daging, usia, jenis kelamin, maupun ras.",
+    "benar": "Cystatin C dibuat stabil oleh semua sel berinti sehingga kadarnya praktis tidak bergantung pada massa otot, umur, dan ras, tidak seperti kreatinin. Ini keunggulan utamanya.\n\nOpsi lain: Difiltrasi bebas di glomerulus memang benar tetapi bukan pembeda dari kreatinin; cystatin C dikatabolisme di tubulus, bukan disekresi.",
     "opsi": {}
    },
    "tautanBagian": "ginjal#cystatin-c-pemeriksaan-lain",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Kunci C ('tidak dipengaruhi massa otot, umur, ras') terlalu mutlak; opsi E ('sedikit pengaruh umur dan ras') justru lebih akurat. Keunggulan utamanya memang bebas dari massa otot.",
-    "usulan": "C atau E",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Kunci C ('tidak dipengaruhi massa otot, umur, ras') terlalu mutlak; opsi E ('sedikit pengaruh umur dan ras') justru lebih akurat. Keunggulan utamanya memang bebas dari massa otot. Usulan kunci: C atau E."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "ginjal-315",

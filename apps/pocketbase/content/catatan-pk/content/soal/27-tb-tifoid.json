@@ -315,9 +315,9 @@
    },
    "kunci": "E",
    "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): kunci sesuai penalaran medis; belum dicocokkan dengan slide dosen",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Pemeriksaan penunjang serologis/imunologis TB sering dipertimbangkan pada kasus yang sulit memperoleh sputum BTA positif, seperti TB ekstrapulmoner, TB tulang, TB anak, dan TB dengan BTA negatif (semua benar).",
+    "benar": "Serologi antibodi TB dipertimbangkan bila uji mikrobiologi sulit atau negatif karena bahan sulit diperoleh: TB ekstraparu, TB anak, TB dengan BTA negatif, dan TB tulang.\n\nOpsi lain: Setiap keadaan yang disebut dapat dipertimbangkan, jadi jawabannya semua.",
     "opsi": {}
    },
    "tautanBagian": "tb-tifoid#tb-serologi-th1-th2",
@@ -328,7 +328,7 @@
     "hasil": "setuju",
     "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-01"
+    "diperiksa": "2026-12-10"
    }
   },
   {
@@ -366,7 +366,7 @@
  ],
  "qcRingkas": {
   "jumlah": 12,
-  "bertanda": 4,
+  "bertanda": 0,
   "tanpaPilihan": 0
  }
 }

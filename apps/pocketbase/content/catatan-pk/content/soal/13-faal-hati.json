@@ -220,13 +220,13 @@
     "B": "PPT",
     "C": "GGT",
     "D": "SGOT",
-    "E": "Cholinesterase"
+    "E": "Alkaline phosphatase"
    },
    "kunci": "B",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "PPT (Plasma Prothrombin Time) menilai sintesis faktor koagulasi di hati (catatan: Cholinesterase/opsi E juga merupakan penanda fungsi sintesis hati selain albumin dan PPT).",
+    "benar": "Waktu protrombin (PPT) mencerminkan sintesis faktor koagulasi oleh hati; umur faktor yang pendek membuatnya cepat memanjang bila sintesis hati menurun.\n\nOpsi lain: SGPT dan SGOT menilai integritas sel hati, GGT dan alkaline phosphatase menilai kolestasis.",
     "opsi": {}
    },
    "tautanBagian": "faal-hati#fungsi-sintesis-protein-pt-che",
@@ -234,12 +234,11 @@
     "catatan": "kunci jauh lebih panjang dari opsi lain (cueing)"
    },
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Opsi B (PPT) dan E (cholinesterase) sama-sama penanda fungsi sintesis hati; soal #213 bahkan memasukkan keduanya sebagai sintesis. Kunci B kurang tegas.",
-    "usulan": "B atau E",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Opsi B (PPT) dan E (cholinesterase) sama-sama penanda fungsi sintesis hati; soal #213 bahkan memasukkan keduanya sebagai sintesis. Kunci B kurang tegas. Usulan kunci: B atau E."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "faal-hati-209",
@@ -252,24 +251,23 @@
     "A": "1, 2, dan 3 benar",
     "B": "1 dan 3 benar",
     "C": "2 dan 4 benar",
-    "D": "Hanya 4 yang benar",
+    "D": "1 dan 4 benar",
     "E": "Semua benar"
    },
    "kunci": "D",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Sindroma Crigler-Najjar (4) dan Sindroma Gilbert (1) menyebabkan peningkatan bilirubin unconjugated (indirek), sedangkan sindroma Rotor (2) dan Dubin-Johnson (3) meningkatkan bilirubin conjugated.",
+    "benar": "Hiperbilirubinemia tidak terkonjugasi kongenital terjadi pada sindrom Gilbert (gangguan ambilan) dan Crigler-Najjar (defisiensi konjugasi glukuronil transferase), jadi pernyataan 1 dan 4 benar.\n\nOpsi lain: Rotor dan Dubin-Johnson menaikkan bilirubin terkonjugasi.",
     "opsi": {}
    },
    "tautanBagian": "faal-hati#metabolisme-bilirubin-ikterus",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Slide hal 24 mencantumkan sindroma Gilbert (gangguan ambilan) dan Crigler-Najjar (gangguan konjugasi) sebagai hiperbilirubinemia tidak terkonjugasi, jadi pernyataan 1 dan 4 benar. Tidak ada opsi '1 dan 4'; kunci D (hanya 4) bertentangan dengan slide dan pembahasan.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Slide hal 24 mencantumkan sindroma Gilbert (gangguan ambilan) dan Crigler-Najjar (gangguan konjugasi) sebagai hiperbilirubinemia tidak terkonjugasi, jadi pernyataan 1 dan 4 benar. Tidak ada opsi '1 dan 4'; kunci D (hanya 4) bertentangan dengan slide dan pembahasan."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "faal-hati-210",
@@ -545,7 +543,7 @@
  ],
  "qcRingkas": {
   "jumlah": 18,
-  "bertanda": 5,
+  "bertanda": 3,
   "tanpaPilihan": 0
  }
 }

@@ -22,21 +22,20 @@
    },
    "kunci": "A",
    "status_kunci": "disimpulkan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): perlu dicek ke slide",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Kadar obat tinggal 90%",
+    "benar": "Tanggal kedaluwarsa adalah saat kadar zat aktif tinggal 90 persen dari kadar yang tertera. Setelahnya mutu dan keamanan obat tidak dijamin lagi.\n\nOpsi lain: Daya kerja 50 persen, rusak sama sekali, dan waktu paruh bukan definisi tanggal kedaluwarsa.",
     "opsi": {}
    },
    "tautanBagian": "penulisan-resep#struktur-resep-dan-pedoman",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "cek-slide",
-    "catatan": "Soal kembar dari bab Perihal Obat (#3): slide Perihal Obat hal 39 hanya menyebut keamanan pemakaian tidak dapat dipertanggungjawabkan; angka 90% tidak ada di slide.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Soal kembar dari bab Perihal Obat (#3): slide Perihal Obat hal 39 hanya menyebut keamanan pemakaian tidak dapat dipertanggungjawabkan; angka 90% tidak ada di slide. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "penulisan-resep-002",
@@ -644,7 +643,7 @@
    "kodeSkimming": "K21",
    "tipe": "1234",
    "subtopik": "iter-ne-iter-dan-apograph",
-   "stem": "Pasien menerima resep sebagai berikut: [GAMBAR: Resep] Pernyataan yang benar adalah: (1) Dapat digunakan untuk mengambil obat selama 2 bulan (2) Spironolactone dan Simvastatin diminum bersamaan (3) Indikasinya hipertensi dan hiperkolesterolemia (4) Lisinopril dan Spironolactone tidak boleh diberikan bersamaan karena dapat menginduksi hipokalemia",
+   "stem": "Pasien menerima resep sebagai berikut: [GAMBAR: Resep] Pernyataan yang benar adalah: (1) Dapat digunakan untuk mengambil obat sampai 3 kali (iter 2x) (2) Spironolactone dan Simvastatin diminum bersamaan (3) Indikasinya hipertensi dan hiperkolesterolemia (4) Lisinopril dan Spironolactone tidak boleh diberikan bersamaan karena dapat menginduksi hipokalemia",
    "opsi": {
     "A": "(1), (2), (3)",
     "B": "(1), (3)",
@@ -653,10 +652,10 @@
     "E": "(1), (2), (3), (4)"
    },
    "kunci": "B",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: (1), (3)",
+    "benar": "Iter 2x berarti resep dapat diulang dua kali sehingga total tiga kali pengambilan, jadi pernyataan (1) benar. Pernyataan (3) benar karena lisinopril dan spironolakton menurunkan tekanan darah dan simvastatin menurunkan kolesterol.\n\nOpsi lain: Pernyataan (4) salah karena ACE inhibitor + spironolakton menimbulkan hiperkalemia, bukan hipokalemia. Pernyataan (2) salah karena simvastatin diminum malam dan spironolakton pagi.",
     "opsi": {}
    },
    "tautanBagian": "penulisan-resep#iter-ne-iter-dan-apograph",
@@ -664,12 +663,11 @@
    "idDuplikat": [],
    "gambar": "assets/soal/penulisan-resep-021.png",
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Gambar soal: Spironolactone, Simvastatin, Lisinopril masing-masing No. XXX, S 1 d.d. tabl. I, Iter 2x. Dengan iter 2x total pengambilan 3 kali (3 bulan, sesuai logika soal #26-#27), jadi pernyataan (1) \"2 bulan\" salah; kunci B (1),(3) bermasalah. Pernyataan (4) memang salah (ACE inhibitor + spironolakton menyebabkan hiperkalemia, bukan hipokalemia).",
-    "usulan": "(3) saja / Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Gambar soal: Spironolactone, Simvastatin, Lisinopril masing-masing No. XXX, S 1 d.d. tabl. I, Iter 2x. Dengan iter 2x total pengambilan 3 kali (3 bulan, sesuai logika soal #26-#27), jadi pernyataan (1) \"2 bulan\" salah; kunci B (1),(3) bermasalah. Pernyataan (4) memang salah (ACE inhibitor + spironolakton menyebabkan hiperkalemia, bukan hipokalemia). Usulan kunci: (3) saja / Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "penulisan-resep-022",

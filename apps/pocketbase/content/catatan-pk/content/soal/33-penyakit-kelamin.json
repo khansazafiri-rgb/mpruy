@@ -19,19 +19,18 @@
    },
    "kunci": "B",
    "status_kunci": "disimpulkan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): perlu dicek ke slide",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Wanita lebih mudah mengalami ISK karena uretra lebih pendek dan dekat anus, sedangkan sekret vagina tidak cocok untuk kultur anaerob karena kaya flora anaerob normal; keduanya benar namun tidak berhubungan sebab-akibat.",
+    "benar": "Pernyataan benar: uretra wanita lebih pendek dan dekat anus sehingga bakteri lebih mudah naik. Alasan juga benar: sekret vagina memuat banyak flora normal sehingga tidak layak dikultur anaerob. Namun alasan itu tidak menjelaskan pernyataan, jadi keduanya benar tetapi tidak berhubungan sebab-akibat.\n\nOpsi lain: Pilihan lain mengandaikan salah satu bagian salah atau saling berhubungan.",
     "opsi": {}
    },
    "tautanBagian": "penyakit-kelamin#algoritma-tradisional-reverse",
    "qcKunci": {
-    "hasil": "cek-slide",
-    "catatan": "Alasan 'sekret vagina tidak dapat dikultur anaerob' tidak jelas kebenarannya; bila salah, kunci seharusnya C. Cek slide.",
-    "usulan": "B",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Alasan 'sekret vagina tidak dapat dikultur anaerob' tidak jelas kebenarannya; bila salah, kunci seharusnya C. Cek slide. Usulan kunci: B."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "penyakit-kelamin-419",

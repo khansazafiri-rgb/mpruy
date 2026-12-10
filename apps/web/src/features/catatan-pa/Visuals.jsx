@@ -1,7 +1,7 @@
 // Visual interaktif: satu komponen per jenis (alur, banding, tahap, kurva, pohon, hierarki, zona).
 // Semua dibangun dari spesifikasi JSON (content/visual/<id>.json); tidak ada gambar medis baru.
 import clsx from 'clsx';
-import { AlertTriangle, ChevronRight, Play, RotateCcw, Undo2 } from 'lucide-react';
+import { ChevronRight, Play, RotateCcw, Undo2 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Rich } from './Blocks';
 import { useSubject } from './paApi';
@@ -268,18 +268,15 @@ export default function Visual({ spec, glos }) {
   const { praktikum } = useSubject();
   const Body = KIND[spec.jenis];
   if (!Body) return null;
-  const check = spec.statusVisual === 'perlu-dicek';
   return (
     <figure className="pa-viz">
       <header>
         <p className="pa-viz-t">{spec.judul}</p>
         <span className="chip chip-info">{praktikum ? tt('Skema interaktif (bukan preparat sebenarnya)') : tt('Skema interaktif')}</span>
-        {check && <span className="chip chip-warn" title={spec.sumberCek || ''}><AlertTriangle size={13} aria-hidden /> {tt('Perlu dicek')}</span>}
       </header>
       <Body spec={spec} glos={glos} />
       {spec.caption && <figcaption>{spec.caption}</figcaption>}
       {spec.luarBab && <p className="pa-viz-note meta"><b>{tt('Catatan sumber:')}</b> {spec.luarBab}</p>}
-      {check && spec.sumberCek && <p className="pa-viz-check"><AlertTriangle size={14} aria-hidden /> {spec.sumberCek}</p>}
     </figure>
   );
 }

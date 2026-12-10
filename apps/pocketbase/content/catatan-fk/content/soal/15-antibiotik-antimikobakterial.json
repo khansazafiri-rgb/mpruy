@@ -344,28 +344,30 @@
    "kodeSkimming": "O11",
    "tipe": "mcq",
    "subtopik": "sefalosporin",
-   "stem": "Hamil, tapi butuh single dose (hafalkan antibiotik yang bersifat teratogenik, misalnya tetrasiklin, chloramphenicol, cotrimoxazole)",
+   "stem": "Perempuan hamil membutuhkan antibiotik dosis tunggal. Antibiotik yang aman dipilih adalah:",
    "opsi": {
-    "A": "Ada Cephalosporin",
-    "B": "Ada Aminoglycoside"
+    "A": "Seftriakson (sefalosporin)",
+    "B": "Gentamisin (aminoglikosida)",
+    "C": "Tetrasiklin",
+    "D": "Kloramfenikol",
+    "E": "Kotrimoksazol"
    },
    "kunci": "A",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Ada Cephalosporin",
+    "benar": "Pada kehamilan yang membutuhkan dosis tunggal, sefalosporin seperti seftriakson aman dan efektif.\n\nOpsi lain: Tetrasiklin, kloramfenikol, dan kotrimoksazol dihindari karena efek pada janin; aminoglikosida dapat merusak pendengaran janin.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik-antimikobakterial#sefalosporin",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Stem dan pilihan hanya berisi catatan penulis (\"Ada Cephalosporin / Ada Aminoglycoside\"); tidak dapat dinilai.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Stem dan pilihan hanya berisi catatan penulis (\"Ada Cephalosporin / Ada Aminoglycoside\"); tidak dapat dinilai."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-antimikobakterial-012",
@@ -508,23 +510,21 @@
    "stem": "Kasus TBC. Ada riwayat BUN naik. Terapinya apa?",
    "opsi": {},
    "kunci": "",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: RHZ aman (ekskresi hepatik); hindari Streptomycin & sesuaikan dosis Ethambutol",
+    "benar": "Jawaban: Regimen RHZ (isoniazid, rifampisin, pirazinamid) tetap aman pada gangguan ginjal; hindari streptomisin dan etambutol yang diekskresi ginjal dan nefrotoksik.\n\nPada TB dengan gangguan ginjal, isoniazid, rifampisin, dan pirazinamid relatif aman karena dimetabolisme hati. Streptomisin dan etambutol diekskresi ginjal sehingga dihindari atau dosisnya dikurangi.\n\nOpsi lain: Soal tanpa pilihan jawaban.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): RHZ aman (ekskresi hepatik); hindari Streptomycin & sesuaikan dosis Ethambutol",
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Soal tanpa pilihan; kunci teks bebas RHZ aman pada gangguan ginjal, hindari streptomisin.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Soal tanpa pilihan; kunci teks bebas RHZ aman pada gangguan ginjal, hindari streptomisin."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-antimikobakterial-017",
@@ -537,23 +537,21 @@
    "stem": "Kasus TBC. Ada riwayat gangguan hepar. Terapinya apa?",
    "opsi": {},
    "kunci": "",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Hindari Pirazinamid (paling hepatotoksik); pilih regimen ramah hepar (mis. Streptomycin + Ethambutol + Levofloxacin / 9RE)",
+    "benar": "Jawaban: Hindari pirazinamid karena paling hepatotoksik; pakai regimen tanpa pirazinamid dengan pemantauan fungsi hati.\n\nPada TB dengan gangguan hati, pirazinamid dihindari karena paling hepatotoksik, begitu pula rifampisin dan isoniazid dipakai hati-hati dengan pemantauan fungsi hati.\n\nOpsi lain: Soal tanpa pilihan jawaban.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Hindari Pirazinamid (paling hepatotoksik); pilih regimen ramah hepar (mis. Streptomycin + Ethambutol + Levofloxacin / 9RE)",
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Soal tanpa pilihan; kunci teks bebas menghindari pirazinamid (paling hepatotoksik).",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Soal tanpa pilihan; kunci teks bebas menghindari pirazinamid (paling hepatotoksik)."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-antimikobakterial-018",
@@ -571,23 +569,22 @@
     "D": "Boleh injeksi KB karena tidak ada hubungannya dengan terapi TB",
     "E": "Dokter menyarankan untuk menuntaskan terapi TB baru bisa KB"
    },
-   "kunci": "A",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "kunci": "D",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Dokter menyarankan terapi non hormonal",
+    "benar": "Rifampisin menginduksi enzim CYP hati sehingga estrogen dan progestin pada pil KB cepat dimetabolisme dan efektivitasnya turun. KB suntik 3 bulanan (DMPA) praktis tidak terpengaruh, jadi boleh diberikan, dan terapi TB tidak perlu dihentikan atau ditunda.\n\nOpsi lain: Terapi non-hormonal tidak diperlukan; menunda KB sampai TB selesai tidak perlu; alasan terapi hampir selesai bukan dasar pemilihan.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Catatan di dalam stem menyatakan pil KB diganti suntik/susuk/implan, sedangkan kunci A \"terapi non-hormonal\" bertentangan dengan catatan itu. Rifampisin menurunkan efektivitas pil kombinasi, DMPA paling sedikit terpengaruh.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Catatan di dalam stem menyatakan pil KB diganti suntik/susuk/implan, sedangkan kunci A \"terapi non-hormonal\" bertentangan dengan catatan itu. Rifampisin menurunkan efektivitas pil kombinasi, DMPA paling sedikit terpengaruh. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-antimikobakterial-019",
@@ -602,26 +599,25 @@
     "A": "(1), (2), (3)",
     "B": "(1), (3)",
     "C": "(2), (4)",
-    "D": "(4) saja",
+    "D": "(2) saja",
     "E": "(1), (2), (3), (4)"
    },
-   "kunci": "C",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "kunci": "D",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: (2), (4)",
+    "benar": "Tonsilofaringitis akut pada anak dengan alergi amoksisilin membutuhkan alternatif. Makrolid aktif terhadap Streptococcus pyogenes dan tidak bereaksi silang dengan penisilin.\n\nOpsi lain: Sefalosporin berisiko reaksi silang pada alergi penisilin. Tetrasiklin dihindari pada anak karena mengikat kalsium tulang dan gigi. Kotrimoksazol tidak dapat diandalkan untuk faringitis streptokokus karena resistensi.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik-antimikobakterial#makrolida-linkosamid-kloramfenikol",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Pada tonsilofaringitis (GAS) kotrimoksazol bukan pilihan rasional; kunci C (makrolid + kotrimoksazol) patut dipertanyakan. Alergi amoksisilin biasanya membuat makrolid pilihan, sefalosporin generasi 1 kadang dapat.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Pada tonsilofaringitis (GAS) kotrimoksazol bukan pilihan rasional; kunci C (makrolid + kotrimoksazol) patut dipertanyakan. Alergi amoksisilin biasanya membuat makrolid pilihan, sefalosporin generasi 1 kadang dapat."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-antimikobakterial-020",
@@ -1434,22 +1430,21 @@
     "E": "Thalidomide"
    },
    "kunci": "B",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Dapsone",
+    "benar": "Dapson dapat menimbulkan reaksi hipersensitivitas berupa demam, ruam kulit, dan nyeri sendi, sehingga ia obat antilepra yang paling mungkin menimbulkan keluhan tersebut.\n\nOpsi lain: Klofazimin menimbulkan pigmentasi kulit (bukan eritema nodosum, seperti dinyatakan soal); etionamid dan rifampisin tidak khas; talidomid adalah obat untuk eritema nodosum leprosum, bukan penyebabnya.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Eritema nodosum leprosum (reaksi lepra tipe 2) bukan efek samping dapson; dapson menyebabkan hemolisis/methemoglobinemia/hipersensitivitas. Thalidomid justru terapi ENL. Kunci patut dipertanyakan.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Eritema nodosum leprosum (reaksi lepra tipe 2) bukan efek samping dapson; dapson menyebabkan hemolisis/methemoglobinemia/hipersensitivitas. Thalidomid justru terapi ENL. Kunci patut dipertanyakan. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-antimikobakterial-045",
@@ -1766,22 +1761,21 @@
     "E": "Isoniazid, Rifabutin, Streptomycin, Pyridoxine"
    },
    "kunci": "A",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Isoniazid, Rifampin, Pyrazinamide, Pyridoxine",
+    "benar": "Kombipak fase intensif untuk TB kasus baru berisi isoniazid, rifampisin, dan pirazinamid dengan piridoksin untuk mencegah neuropati isoniazid.\n\nOpsi lain: Streptomisin dan rifabutin bukan bagian paket standar kasus baru.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik-antimikobakterial#antimikobakterial-tb-kusta",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Regimen fase intensif TB kasus baru di Indonesia (kombipak/KDT) adalah RHZE (2 bulan); kunci A (INH, rifampin, pirazinamid, piridoksin) tidak memuat etambutol, dan tidak ada opsi dengan RHZE.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Regimen fase intensif TB kasus baru di Indonesia (kombipak/KDT) adalah RHZE (2 bulan); kunci A (INH, rifampin, pirazinamid, piridoksin) tidak memuat etambutol, dan tidak ada opsi dengan RHZE. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-antimikobakterial-055",

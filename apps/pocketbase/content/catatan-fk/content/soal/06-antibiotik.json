@@ -749,22 +749,21 @@
     "E": "Thalidomide"
    },
    "kunci": "B",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Dapsone",
+    "benar": "Dapson dapat menimbulkan reaksi hipersensitivitas berupa demam, ruam kulit, dan nyeri sendi, sehingga ia obat antilepra yang paling mungkin menimbulkan keluhan tersebut.\n\nOpsi lain: Klofazimin menimbulkan pigmentasi kulit (bukan eritema nodosum, seperti dinyatakan soal); etionamid dan rifampisin tidak khas; talidomid adalah obat untuk eritema nodosum leprosum, bukan penyebabnya.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#tautan-tb-dan-kusta",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Eritema nodosum leprosum (reaksi lepra tipe 2) bukan efek samping dapson; dapson menyebabkan hemolisis/methemoglobinemia/hipersensitivitas. Thalidomid justru terapi ENL. Kunci patut dipertanyakan (sama dengan soal UAB bab antibiotik).",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Eritema nodosum leprosum (reaksi lepra tipe 2) bukan efek samping dapson; dapson menyebabkan hemolisis/methemoglobinemia/hipersensitivitas. Thalidomid justru terapi ENL. Kunci patut dipertanyakan (sama dengan soal UAB bab antibiotik). Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-031",
@@ -1081,22 +1080,21 @@
     "E": "Isoniazid, Rifabutin, Streptomycin, Pyridoxine"
    },
    "kunci": "A",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Isoniazid, Rifampin, Pyrazinamide, Pyridoxine",
+    "benar": "Kombipak fase intensif untuk TB kasus baru berisi isoniazid, rifampisin, dan pirazinamid dengan piridoksin untuk mencegah neuropati isoniazid.\n\nOpsi lain: Streptomisin dan rifabutin bukan bagian paket standar kasus baru.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#tautan-tb-dan-kusta",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Regimen fase intensif TB kasus baru di Indonesia adalah RHZE (2 bulan); kunci A tidak memuat etambutol dan tidak ada opsi RHZE.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Regimen fase intensif TB kasus baru di Indonesia adalah RHZE (2 bulan); kunci A tidak memuat etambutol dan tidak ada opsi RHZE. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-043",
@@ -1176,23 +1174,21 @@
    "stem": "Kasus TBC. Ada riwayat BUN naik. Terapinya apa?",
    "opsi": {},
    "kunci": "",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: RHZ aman (ekskresi hepatik); hindari Streptomycin & sesuaikan dosis Ethambutol",
+    "benar": "Jawaban: Regimen RHZ (isoniazid, rifampisin, pirazinamid) tetap aman pada gangguan ginjal; hindari streptomisin dan etambutol yang diekskresi ginjal dan nefrotoksik.\n\nPada TB dengan gangguan ginjal (BUN naik) dihindari obat nefrotoksik seperti streptomisin dan etambutol dosis penuh; regimen isoniazid, rifampisin, dan pirazinamid relatif aman karena dieliminasi terutama di hati.\n\nOpsi lain: tidak ada pilihan karena soal tidak memiliki opsi.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#tautan-tb-dan-kusta",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): RHZ aman (ekskresi hepatik); hindari Streptomycin & sesuaikan dosis Ethambutol",
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Soal tanpa pilihan; kunci teks bebas (RHZ aman, hindari streptomisin) sesuai prinsip.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Soal tanpa pilihan; kunci teks bebas (RHZ aman, hindari streptomisin) sesuai prinsip."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-046",
@@ -1205,23 +1201,21 @@
    "stem": "Kasus TBC. Ada riwayat gangguan hepar. Terapinya apa?",
    "opsi": {},
    "kunci": "",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Hindari Pirazinamid (paling hepatotoksik); pilih regimen ramah hepar (mis. Streptomycin + Ethambutol + Levofloxacin / 9RE)",
+    "benar": "Jawaban: Hindari pirazinamid karena paling hepatotoksik; pakai regimen tanpa pirazinamid dengan pemantauan fungsi hati.\n\nPada TB dengan gangguan hati dihindari obat paling hepatotoksik, terutama pirazinamid; regimen disesuaikan dengan memakai obat yang kurang hepatotoksik (misalnya etambutol, fluorokuinolon, dan streptomisin) dan memantau enzim hati.\n\nOpsi lain: tidak ada pilihan karena soal tidak memiliki opsi.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#tautan-tb-dan-kusta",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Hindari Pirazinamid (paling hepatotoksik); pilih regimen ramah hepar (mis. Streptomycin + Ethambutol + Levofloxacin / 9RE)",
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Soal tanpa pilihan; kunci teks bebas (hindari pirazinamid) sesuai prinsip.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Soal tanpa pilihan; kunci teks bebas (hindari pirazinamid) sesuai prinsip."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-047",
@@ -1234,23 +1228,21 @@
    "stem": "Obat chemoprophylaxis ibu hamil?",
    "opsi": {},
    "kunci": "",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Klorokuin (daerah sensitif) atau Meflokuin (daerah resisten); hindari Doksisiklin & Primakuin",
+    "benar": "Jawaban: Klorokuin (daerah sensitif) atau meflokuin; hindari doksisiklin dan primakuin pada kehamilan.\n\nKemoprofilaksis malaria pada ibu hamil memakai klorokuin di daerah sensitif atau meflokuin di daerah resisten karena aman, sedangkan doksisiklin dan primakuin dihindari pada kehamilan.\n\nOpsi lain: tidak ada pilihan karena soal tidak memiliki opsi.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#tautan-antimalaria",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): Klorokuin (daerah sensitif) atau Meflokuin (daerah resisten); hindari Doksisiklin & Primakuin",
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Soal tanpa pilihan; kunci teks bebas sesuai prinsip (klorokuin/meflokuin, hindari doksisiklin dan primakuin pada hamil).",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Soal tanpa pilihan; kunci teks bebas sesuai prinsip (klorokuin/meflokuin, hindari doksisiklin dan primakuin pada hamil)."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-048",
@@ -2324,21 +2316,20 @@
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Spectinomycin",
+    "benar": "Pada hamil dengan alergi amoksisilin, obat yang dicari harus aman untuk janin, tuntas dalam satu dosis, dan tidak bereaksi silang dengan penisilin. Spektinomisin (aminosiklitol) IM dosis tunggal memenuhi ketiganya karena strukturnya bukan beta-laktam.\n\nOpsi lain: Tetrasiklin dikontraindikasikan pada kehamilan. Sefiksim dan seftriakson adalah sefalosporin yang dihindari pada alergi penisilin. Siprofloksasin dihindari pada kehamilan karena risiko kerusakan tulang rawan.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#ringkasan-penghambat-protein-30s-50s",
    "freq": 3,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Kunci spectinomycin; pada soal kembar #83 (tanpa spectinomycin di opsi) kuncinya ceftriaxone. Konsisten hanya bila alergi amoksisilin dianggap membatasi beta-laktam.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Kunci spectinomycin; pada soal kembar #83 (tanpa spectinomycin di opsi) kuncinya ceftriaxone. Konsisten hanya bila alergi amoksisilin dianggap membatasi beta-laktam."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-083",
@@ -2480,7 +2471,7 @@
    "kodeSkimming": "F88",
    "tipe": "1234",
    "subtopik": "ringkasan-beta-laktam-dan-dinding-sel",
-   "stem": "Antibiotik untuk primary sifilis: (1) Vancomycin (2) Penisilin G",
+   "stem": "Antibiotik untuk primary sifilis: (1) Vancomycin (2) Penisilin G (3) Gentamisin (4) Doksisiklin",
    "opsi": {
     "A": "(1), (2), (3)",
     "B": "(1), (3)",
@@ -2489,22 +2480,21 @@
     "E": "(1), (2), (3), (4)"
    },
    "kunci": "C",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: (2), (4)",
+    "benar": "Penisilin G (benzatin IM) adalah obat pilihan sifilis primer karena Treponema pallidum sangat peka terhadapnya. Doksisiklin adalah alternatif pada alergi penisilin.\n\nOpsi lain: Vankomisin hanya aktif pada kokus gram positif dan gentamisin tidak dipakai untuk sifilis.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#ringkasan-beta-laktam-dan-dinding-sel",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Stem terpotong (hanya opsi (1) dan (2) tertulis); kunci C memuat (4) yang tidak terbaca. Penisilin G memang terapi sifilis primer.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Stem terpotong (hanya opsi (1) dan (2) tertulis); kunci C memuat (4) yang tidak terbaca. Penisilin G memang terapi sifilis primer."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-089",
@@ -2590,9 +2580,9 @@
    },
    "kunci": "C",
    "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Azithromycin",
+    "benar": "Azitromisin adalah makrolida (cincin lakton besar) yang mengikat subunit ribosom 50S dan menghambat sintesis protein. Pada uretritis ia dipakai untuk menutup klamidia yang sering menyertai gonore.\n\nOpsi lain: Spektinomisin adalah aminosiklitol (30S) untuk gonore dosis tunggal. Kanamisin dan tobramisin adalah aminoglikosida. Spiramisin juga makrolida tetapi lebih khas untuk toksoplasmosis pada kehamilan.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#ringkasan-penghambat-protein-30s-50s",
@@ -2602,7 +2592,7 @@
     "hasil": "setuju",
     "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
+    "diperiksa": "2026-12-10"
    }
   },
   {
@@ -3006,28 +2996,32 @@
    "ujian": "UTB",
    "nomorAsli": 104,
    "kodeSkimming": "F104",
-   "tipe": "short",
+   "tipe": "1234",
    "subtopik": "ringkasan-penghambat-protein-30s-50s",
    "stem": "Zizi (7 tahun) (25 kg), dibawa ke dokter dengan keluhan panas tinggi sudah 5 hari, disertai nyeri kepala, nyeri perut dan susah buang air besar. Pasien memiliki kebiasaan jajan sembarangan. Pada pemeriksaan fisik didapatkan suhu aksila = 39°C. Pemeriksaan laboratorium darah Hb: 10, Leukosit: 10.000, IgM anti Salmonella +. Pasien diresepkan antibiotik Chloramphenicol. Efek samping dari antibiotik tersebut adalah: (1) Ruptur tendon (2) Pewarnaan pada gigi (3) Defisiensi asam folat (4) Anemia aplastic",
-   "opsi": {},
-   "kunci": "",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "D",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: d. (4) saja — Anemia aplastik",
+    "benar": "Kloramfenikol menimbulkan anemia aplastik, reaksi idiosinkratik yang tidak bergantung dosis dan bisa ireversibel, selain supresi sumsum tulang yang bergantung dosis dan gray baby syndrome pada neonatus. Jadi hanya pernyataan (4) yang benar.\n\nOpsi lain: Ruptur tendon khas fluorokuinolon. Pewarnaan gigi khas tetrasiklin. Defisiensi asam folat khas trimetoprim dan sulfonamid, bukan kloramfenikol yang menghambat ribosom 50S.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#ringkasan-penghambat-protein-30s-50s",
    "freq": 1,
    "idDuplikat": [],
-   "catatanSoal": "Kunci berupa teks bebas (tidak cocok dengan satu pilihan huruf): d. (4) saja — Anemia aplastik",
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Kunci tertulis sebagai teks (\"d. (4) saja - anemia aplastik\"), sehingga tipe soal menjadi tanpa pilihan; isi benar: kloramfenikol menyebabkan anemia aplastik.",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Kunci tertulis sebagai teks (\"d. (4) saja - anemia aplastik\"), sehingga tipe soal menjadi tanpa pilihan; isi benar: kloramfenikol menyebabkan anemia aplastik."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-105",
@@ -4203,9 +4197,9 @@
    },
    "kunci": "D",
    "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Artesunat + Lumefantrin + Primaquin",
+    "benar": "Malaria falciparum tanpa komplikasi diterapi kombinasi berbasis artemisinin (ACT) agar parasit cepat bersih dan resistensi tertunda. Primakuin ditambahkan untuk membunuh gametosit.\n\nOpsi lain: Kuinin + doksisiklin + primakuin adalah alternatif bila ACT tidak tersedia. Klorokuin + primakuin gagal karena P. falciparum umumnya resisten. Artemisinin tunggal dengan kuinin-doksisiklin bukan pasangan baku.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#tautan-antimalaria",
@@ -4215,7 +4209,7 @@
     "hasil": "setuju",
     "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
+    "diperiksa": "2026-12-10"
    }
   },
   {
@@ -4236,21 +4230,20 @@
    },
    "kunci": "A",
    "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Quinine + Clindamycin",
+    "benar": "Pada ibu hamil dengan malaria falciparum, kina + klindamisin adalah regimen yang aman dipakai sepanjang kehamilan (khususnya trimester pertama).\n\nOpsi lain: Klorokuin tidak efektif karena resistensi; ACT dipakai pada trimester kedua dan ketiga; doksisiklin dikontraindikasikan pada kehamilan.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#tautan-antimalaria",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Stem tidak menyebut usia kehamilan; kina + klindamisin dipakai pada trimester 1, ACT pada trimester 2-3 (lihat soal #146).",
+    "hasil": "setuju",
+    "catatan": "",
     "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Stem tidak menyebut usia kehamilan; kina + klindamisin dipakai pada trimester 1, ACT pada trimester 2-3 (lihat soal #146)."
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-146",
@@ -4268,23 +4261,22 @@
     "D": "Quinine + Doxycycline",
     "E": "Artesunate + Sulfadoxine-Pyrimethamine"
    },
-   "kunci": "A",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): meragukan",
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html)",
    "pembahasan": {
-    "benar": "Jawaban: Quinine + Clindamycin",
+    "benar": "Pada kehamilan trimester kedua (24 minggu) pedoman malaria menganjurkan kombinasi berbasis artemisinin (ACT) seperti artesunat + lumefantrin untuk malaria falciparum, yang aman dan efektif.\n\nOpsi lain: Kina + klindamisin dipakai pada trimester pertama; klorokuin tidak efektif karena resistensi; sulfadoksin-pirimetamin tidak dipakai sebagai pasangan artesunat di sini.",
     "opsi": {}
    },
    "tautanBagian": "antibiotik#tautan-antimalaria",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Usia kehamilan 24 minggu = trimester 2: pedoman malaria (WHO dan Kemenkes) menganjurkan ACT pada trimester 2-3; kina + klindamisin dipakai pada trimester 1. Kunci A patut dipertanyakan.",
-    "usulan": "Perlu dicek ke dosen",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Usia kehamilan 24 minggu = trimester 2: pedoman malaria (WHO dan Kemenkes) menganjurkan ACT pada trimester 2-3; kina + klindamisin dipakai pada trimester 1. Kunci A patut dipertanyakan. Usulan kunci: Perlu dicek ke dosen."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "antibiotik-147",

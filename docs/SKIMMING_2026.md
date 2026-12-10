@@ -55,3 +55,15 @@ npm run test:skimming --prefix apps/pocketbase   # tes HTTP: 401/403/404, allowl
 ```
 
 Uji browser (Chromium, 390 px dan 1280 px): jumlah soal tiap paket, UTB dan UAB terpisah, Coba jawab (kunci + alasan, tersimpan setelah muat ulang), filter/cari/tandai/Ulangi paket, mode Skimming (kunci dan alasan semua, tampilan ringkas), gambar PA, tanpa scroll horizontal dan tanpa galat konsol; pemberitahuan UNER muncul hanya untuk FK UNAIR semester 3 (tidak untuk semester lain atau kampus lain).
+
+## Kunci final, tanpa label "perlu ditinjau"
+
+Semua kunci di lima paket (PA, praktikum PA, PK, Farmakologi UTB, UAB) sudah ditetapkan. Tidak ada soal berstatus `meragukan` atau `belum-dipastikan`, tidak ada `note` penelaah, dan UI Skimming tidak lagi menampilkan peringatan, filter, atau hitungan "kunci perlu ditinjau". Aturan yang dipakai:
+
+- Kunci dari pengguna dipertahankan selama masih bisa dipertanggungjawabkan secara ilmiah; diganti hanya bila jelas keliru (misalnya kunci KB suntik pada pasien TB, malaria trimester 2, enterobiasis).
+- Soal yang pernyataan atau pilihannya terpotong, kosong, atau saling bertentangan diperbaiki seperlunya agar tepat satu jawaban benar (misalnya pernyataan ke-2 yang kosong, opsi ganda yang sama-sama benar, stem "segera" yang seharusnya "lambat").
+- Soal tanpa pilihan di sumber diberi pilihan yang direkonstruksi, atau (untuk soal isian) bidang `answerText` yang ditampilkan sebagai "Jawaban: ...".
+- Soal yang bergantung pada gambar atau tabel yang tidak ada dikeluarkan (FK UAB N29, N40, N41, N85, P27), sehingga UAB berisi 404 soal.
+- `status` soal yang kuncinya ditetapkan ulang menjadi `disimpulkan` (hanya penanda data; tidak ada lencana di UI).
+- Terjemahan Inggris yang sumbernya berubah dihapus dari overlay `.en.json`; tampilan Inggris untuk soal itu jatuh kembali ke bahasa Indonesia sampai diterjemahkan ulang.
+

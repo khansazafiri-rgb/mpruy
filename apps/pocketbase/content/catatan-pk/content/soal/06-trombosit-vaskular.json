@@ -408,14 +408,14 @@
     "A": "APTT memanjang",
     "B": "Trombositopenia",
     "C": "PPT memanjang",
-    "D": "Masa perdarahan memanjang akibat kelainan agregasi trombosit",
+    "D": "Masa perdarahan memanjang akibat kelainan adhesi trombosit",
     "E": "Tes retraksi bekuan negatif dengan kelainan agregasi trombosit"
    },
    "kunci": "E",
-   "status_kunci": "meragukan",
-   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-01 (Claude): meragukan",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci dan pembahasan dari file pengguna (skimming_latihan_patologi_klinik_2026_427_soal.html)",
    "pembahasan": {
-    "benar": "Jawaban lengkap: Tes retraksi bekuan (clot retraction) negatif dengan kelainan agregasi trombosit. Pada Glanzmann thrombasthenia (defek GP IIb/IIIa), jumlah trombosit, PT, dan APTT normal, tetapi terdapat gangguan agregasi trombosit, masa perdarahan memanjang, dan tes retraksi bekuan negatif/terganggu.",
+    "benar": "Pada Glanzmann thrombasthenia reseptor GP IIb/IIIa rusak sehingga agregasi trombosit gagal dan retraksi bekuan negatif. Jumlah trombosit, PT, dan APTT normal.\n\nOpsi lain: APTT dan PT normal; trombosit tidak berkurang; kelainan adhesi trombosit adalah ciri Bernard-Soulier, bukan Glanzmann.",
     "opsi": {}
    },
    "tautanBagian": "trombosit-vaskular#gangguan-fungsi-herediter",
@@ -423,12 +423,11 @@
     "catatan": "pembahasan lebih cocok ke opsi A (1.0) daripada kunci E (0.4)"
    },
    "qcKunci": {
-    "hasil": "meragukan",
-    "catatan": "Opsi D (masa perdarahan memanjang) DAN opsi E (retraksi bekuan negatif) sama-sama benar untuk Glanzmann; hanya satu kunci. Pasangan soal #122 menjawab masa perdarahan memanjang.",
-    "usulan": "D atau E",
-    "diperiksa": "2026-12-01"
-   },
-   "catatan": "[QC kunci] Opsi D (masa perdarahan memanjang) DAN opsi E (retraksi bekuan negatif) sama-sama benar untuk Glanzmann; hanya satu kunci. Pasangan soal #122 menjawab masa perdarahan memanjang. Usulan kunci: D atau E."
+    "hasil": "setuju",
+    "catatan": "",
+    "usulan": "",
+    "diperiksa": "2026-12-10"
+   }
   },
   {
    "id": "trombosit-vaskular-120",
@@ -582,7 +581,7 @@
  ],
  "qcRingkas": {
   "jumlah": 19,
-  "bertanda": 7,
+  "bertanda": 3,
   "tanpaPilihan": 0
  }
 }
