@@ -6,7 +6,7 @@ Skimming ada di dalam masing-masing mata kuliah (ubin **Skimming** di halaman ma
 | --- | --- | ---: |
 | Patologi Anatomi | `/catatan-pa/patologi-anatomi/skimming` | 460 |
 | Patologi Anatomi · Ujian Praktikum | `/catatan-pa/patologi-anatomi/skimming/praktikum` | 156 |
-| Patologi Klinik | `/catatan-pa/patologi-klinik/skimming` | 852 |
+| Patologi Klinik | `/catatan-pa/patologi-klinik/skimming` | 613 |
 | Farmakologi (pilih ujian) | `/catatan-pa/farmakologi/skimming` | - |
 | Farmakologi UTB | `/catatan-pa/farmakologi/skimming/utb` | 591 |
 | Farmakologi UAB | `/catatan-pa/farmakologi/skimming/uab` | 409 |
@@ -27,7 +27,7 @@ Progress is stored in this browser and separated by account ID and packet ID. It
 
 The three supplied HTML files contribute all 460 PA, 427 PK, and 1,000 Farmakologi entries, including duplicate-source pharmacology entries and the N85 question whose diagram is missing. Original pharmacology codes A–L belong to UTB; M–V belong to UAB. Reusing an explanation from another chapter never changes the exam classification.
 
-The supplied three-page PK PDF was extracted column by column with PDFKit. All 883 question entries across 32 columns are represented in `pdfCoverage` and linked to their displayed question. Exact repetitions are merged with their source references; distinct variants remain separate. The 427 original HTML questions remain first and retain their numbering.
+The supplied three-page PK PDF was extracted column by column with PDFKit. All 883 question entries across 32 columns are represented in `pdfCoverage` and linked to their displayed question. The 427 original HTML questions are the base of the packet: they stay first, keep their numbering and their keys. A tabulation question is added only when the same question is not already there. Matching is by meaning, not exact text: the same stem with reworded wording or reshuffled options counts as the same question, and the tabulation entry is folded into the HTML question (its source label is added, its coverage row points to it). Repetitions of one question across several exam files are folded into a single entry as well. This leaves 186 genuinely new tabulation questions (numbers 428-613), so the packet has 613 questions, not 852. Where the tabulation offers a different key or different options for a question the HTML bank already has (for example the manual leukocyte dilution, `HbA1c` false-low causes, `HIV` routine diagnosis), the HTML version is kept.
 
 Explanations combine the supplied rationales, existing repository chapter content, and question-specific editorial paragraphs. Provenance and key status are retained on every entry. Additional PDF keys are inferred rather than presented as official keys. Ambiguous keys, unavailable answer combinations, missing essential images, and selected outdated clinical premises are excluded from right/wrong scoring. Existing chapter question files are unchanged.
 

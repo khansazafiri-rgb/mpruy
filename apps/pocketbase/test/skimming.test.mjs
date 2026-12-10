@@ -7,7 +7,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const pb = path.resolve(import.meta.dirname, '..');
 const core = require('../pb_hooks/lib/catatanPaCore.js');
-const packets = [['pa', 'semua', 460], ['pa', 'praktikum', 156], ['pk', 'semua', 852], ['fk', 'utb', 591], ['fk', 'uab', 409]];
+const packets = [['pa', 'semua', 460], ['pa', 'praktikum', 156], ['pk', 'semua', 613], ['fk', 'utb', 591], ['fk', 'uab', 409]];
 const read = (mk, p) => JSON.parse(fs.readFileSync(path.join(pb, 'content', `catatan-${mk}`, 'skimming', `${p}.json`), 'utf8'));
 
 test('all supplied HTML questions and all 883 PDF entries are accounted for', () => {
