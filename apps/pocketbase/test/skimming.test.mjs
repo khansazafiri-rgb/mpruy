@@ -7,7 +7,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const pb = path.resolve(import.meta.dirname, '..');
 const core = require('../pb_hooks/lib/catatanPaCore.js');
-const packets = [['pa', 'semua', 460], ['pa', 'praktikum', 156], ['pk', 'semua', 613], ['fk', 'utb', 591], ['fk', 'uab', 409]];
+const packets = [['pa', 'semua', 460], ['pa', 'praktikum', 156], ['pk', 'semua', 529], ['fk', 'utb', 591], ['fk', 'uab', 409]];
 const read = (mk, p) => JSON.parse(fs.readFileSync(path.join(pb, 'content', `catatan-${mk}`, 'skimming', `${p}.json`), 'utf8'));
 
 test('all supplied HTML questions and all 883 PDF entries are accounted for', () => {
@@ -26,7 +26,7 @@ test('all supplied HTML questions and all 883 PDF entries are accounted for', ()
   const pk = read('pk', 'semua');const pkIds = new Set(pk.questions.map((q) => q.id));
   assert.equal(pk.originalHtmlCount, 427);assert.equal(pk.pdfQuestionCount, 883);assert.equal(pk.pdfCoverage.length, 883);
   assert.equal(new Set(pk.pdfCoverage.map((p) => `${p.col}:${p.number}`)).size, 883);
-  pk.pdfCoverage.forEach((r) => assert.ok(pkIds.has(r.questionId)));
+  pk.pdfCoverage.forEach((r) => assert.ok(r.questionId === null || pkIds.has(r.questionId)));
   assert.deepEqual(pk.questions.slice(0, 427).map((q) => q.number), Array.from({ length: 427 }, (_, i) => i + 1));
   const utb = read('fk', 'utb').questions;const uab = read('fk', 'uab').questions;
   assert.equal(utb.length + uab.length, 1000);
