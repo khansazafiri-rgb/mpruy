@@ -7,7 +7,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const pb = path.resolve(import.meta.dirname, '..');
 const core = require('../pb_hooks/lib/catatanPaCore.js');
-const packets = [['pa', 'semua', 460], ['pa', 'praktikum', 156], ['pk', 'semua', 529], ['fk', 'utb', 591], ['fk', 'uab', 404]];
+const packets = [['pa', 'semua', 460], ['pa', 'praktikum', 156], ['pk', 'semua', 529], ['fk', 'utb', 591], ['fk', 'uab', 595]];
 const read = (mk, p) => JSON.parse(fs.readFileSync(path.join(pb, 'content', `catatan-${mk}`, 'skimming', `${p}.json`), 'utf8'));
 
 test('all supplied HTML questions and all 883 PDF entries are accounted for', () => {
@@ -29,8 +29,8 @@ test('all supplied HTML questions and all 883 PDF entries are accounted for', ()
   pk.pdfCoverage.forEach((r) => assert.ok(r.questionId === null || pkIds.has(r.questionId)));
   assert.deepEqual(pk.questions.slice(0, 427).map((q) => q.number), Array.from({ length: 427 }, (_, i) => i + 1));
   const utb = read('fk', 'utb').questions;const uab = read('fk', 'uab').questions;
-  assert.equal(utb.length + uab.length, 995);
-  assert.ok(utb.every((q) => /^[A-L]\d+$/.test(q.code)));assert.ok(uab.every((q) => /^[M-V]\d+$/.test(q.code)));
+  assert.equal(utb.length + uab.length, 1186);
+  assert.ok(utb.every((q) => /^[A-L]\d+$/.test(q.code)));assert.ok(uab.every((q) => /^[M-Z]\d+$/.test(q.code)));
   assert.ok(!uab.find((q) => q.code === 'N85'), 'question that needs a missing figure is not served');
 });
 
@@ -63,7 +63,7 @@ test('the real handler rejects unauthenticated and other-campus users before rea
     const { pa, reads } = runtime();assert.throws(() => pa.handle(event(setup), () => pa.skimming('pa', 'semua'), 300), (e) => e.status === (setup.loggedIn === false ? 401 : 403));assert.equal(reads.length, 0);
   }
   const { pa } = runtime();const out = pa.handle(event(), () => pa.skimming('fk', 'uab'), 300);
-  assert.equal(out.body.questions.length, 404);assert.equal(out.headers.get('Cache-Control'), 'private, max-age=300');assert.equal(out.headers.get('Vary'), 'Authorization');
+  assert.equal(out.body.questions.length, 595);assert.equal(out.headers.get('Cache-Control'), 'private, max-age=300');assert.equal(out.headers.get('Vary'), 'Authorization');
 });
 test('packet allowlist rejects traversal and cross-subject packet names before filesystem access', () => {
   const { pa, reads } = runtime();
