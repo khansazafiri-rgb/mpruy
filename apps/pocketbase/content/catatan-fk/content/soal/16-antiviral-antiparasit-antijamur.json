@@ -2,7 +2,7 @@
  "bab": "antiviral-antiparasit-antijamur",
  "ujian": "UAB",
  "judul": "Antiviral, Antiparasit (Protozoa/Malaria), Antihelmintik & Antijamur",
- "jumlah": 55,
+ "jumlah": 53,
  "soal": [
   {
    "id": "antiviral-antiparasit-antijamur-001",
@@ -678,40 +678,6 @@
     "usulan": "",
     "diperiksa": "2026-12-10"
    }
-  },
-  {
-   "id": "antiviral-antiparasit-antijamur-022",
-   "bab": "antiviral-antiparasit-antijamur",
-   "ujian": "UAB",
-   "nomorAsli": 22,
-   "kodeSkimming": "P22",
-   "tipe": "1234",
-   "subtopik": "soal-lintas-bab-16",
-   "stem": "Dibawah ini termasuk obat golongan SSRI (1) Clorpheniramine (2) Sertraline (3) Imipramine TCA (4) Fluoxetine",
-   "opsi": {
-    "A": "(1), (2), (3)",
-    "B": "(1), (3)",
-    "C": "(2), (4)",
-    "D": "(4) saja",
-    "E": "(1), (2), (3), (4)"
-   },
-   "kunci": "C",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
-   "pembahasan": {
-    "benar": "Jawaban: (2), (4)",
-    "opsi": {}
-   },
-   "tautanBagian": "antiviral-antiparasit-antijamur#soal-lintas-bab-16",
-   "freq": 1,
-   "idDuplikat": [],
-   "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Soal tampak salah bab (SSRI, bukan antiinfeksi); kunci sesuai (sertraline, fluoxetine).",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Soal tampak salah bab (SSRI, bukan antiinfeksi); kunci sesuai (sertraline, fluoxetine)."
   },
   {
    "id": "antiviral-antiparasit-antijamur-023",
@@ -1673,40 +1639,6 @@
     "usulan": "",
     "diperiksa": "2026-12-02"
    }
-  },
-  {
-   "id": "antiviral-antiparasit-antijamur-054",
-   "bab": "antiviral-antiparasit-antijamur",
-   "ujian": "UAB",
-   "nomorAsli": 54,
-   "kodeSkimming": "P54",
-   "tipe": "mcq",
-   "subtopik": "antimalaria",
-   "stem": "Wanita 30 tahun, datang ke IGD rumah sakit dengan keluhan panas tinggi dan menggigil. Pasien mengaku setelah bepergian dari daerah endemis malaria. Setelah dilakukan pemeriksaan, oleh dokter yang merawat pasien tersebut didiagnosis dengan malaria falciparum. Obat malaria di bawah ini yang tepat diberikan oleh pasien tersebut adalah..",
-   "opsi": {
-    "A": "Dihydroartemisinin-piperaquine dan Primaquine",
-    "B": "Quinine dan doxycycline",
-    "C": "Artemisinin dan Quinine-doxicycline",
-    "D": "Artesunate-sulfadoxine-pyrimethamine dan Clindamycin",
-    "E": "Artemether-lumefantrine"
-   },
-   "kunci": "A",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
-   "pembahasan": {
-    "benar": "Jawaban: Dihydroartemisinin-piperaquine dan Primaquine",
-    "opsi": {}
-   },
-   "tautanBagian": "antiviral-antiparasit-antijamur#antimalaria",
-   "freq": 2,
-   "idDuplikat": [],
-   "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Artemeter-lumefantrine (opsi E) juga ACT lini pertama; kunci DHP + primakuin sesuai program Indonesia.",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Artemeter-lumefantrine (opsi E) juga ACT lini pertama; kunci DHP + primakuin sesuai program Indonesia."
   },
   {
    "id": "antiviral-antiparasit-antijamur-055",

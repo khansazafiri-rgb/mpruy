@@ -254,7 +254,7 @@ test('progres tiga mata kuliah: PA datar, pk dan fk di kunci sendiri, tidak sali
   assert.deepEqual(core.readProgress(s, 'fk').jawab, { 'dosis-1': 'C' }); assert.equal(core.readProgress(s, 'pa').fk, undefined);
 });
 
-test('paket FK: 22 bab (UTB 1-12, UAB 13-22), 846 soal, 119 visual', () => {
+test('paket FK: 22 bab (UTB 1-12, UAB 13-22), 822 soal, 119 visual', () => {
   assert.equal(fkBab.length, 22);
   const babs = fkBab.map((d) => JF(`content/${d}/bab.json`));
   assert.deepEqual(babs.map((b) => b.no), Array.from({ length: 22 }, (_, i) => i + 1));
@@ -262,7 +262,7 @@ test('paket FK: 22 bab (UTB 1-12, UAB 13-22), 846 soal, 119 visual', () => {
   const files = readdirSync(FK + 'content/soal').filter((n) => /^\d\d-.*(?<!\.en)\.json$/.test(n));
   assert.equal(files.length, 22);
   let n = 0; for (const f of files) { const d = JF('content/soal/' + f); n += d.soal.length; assert.ok(['UTB', 'UAB'].includes(d.ujian), f); }
-  assert.equal(n, 846);
+  assert.equal(n, 822);
   assert.equal(readdirSync(FK + 'content/visual').filter((x) => x.endsWith('.json') && !x.endsWith('.en.json') && x !== '_peta.json').length, 119);
 });
 
@@ -279,7 +279,7 @@ test('paket FK: id tidak bentrok dengan PA/PK; soal aman sebagai kunci progres; 
     assert.ok(['mcq', '1234', 'short'].includes(q.tipe), q.id); assert.ok(['dari-pengguna', 'terverifikasi-sumber', 'disimpulkan', 'meragukan'].includes(q.status_kunci), q.id);
     if (q.opsi && Object.keys(q.opsi).length) assert.ok(q.opsi[q.kunci], 'kunci ada di opsi: ' + q.id); else assert.equal(q.tipe, 'short', q.id);
   }
-  assert.equal(seen.size, 846);
+  assert.equal(seen.size, 822);
 });
 
 test('paket FK: gambar bab ada + berukuran + lolos penjaga path; gambar soal PNG ada', () => {

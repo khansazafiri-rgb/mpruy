@@ -9,7 +9,7 @@ Skimming ada di dalam masing-masing mata kuliah (ubin **Skimming** di halaman ma
 | Patologi Klinik | `/catatan-pa/patologi-klinik/skimming` | 529 |
 | Farmakologi (pilih ujian) | `/catatan-pa/farmakologi/skimming` | - |
 | Farmakologi UTB | `/catatan-pa/farmakologi/skimming/utb` | 591 |
-| Farmakologi UAB | `/catatan-pa/farmakologi/skimming/uab` | 595 |
+| Farmakologi UAB | `/catatan-pa/farmakologi/skimming/uab` | 545 |
 
 PA dan PK langsung membuka paketnya. Farmakologi punya satu layar pilihan UTB/UAB; tidak ada daftar gabungan. Alamat sementara `/catatan-pa/skimming/...` (PR #350) dialihkan ke rute di atas. Data per paket (`/api/medcoel/catatan/{mk}/skimming/{paket}`): `pa`/`pk` memakai `semua`; `fk` memakai `utb` atau `uab`.
 
@@ -70,7 +70,7 @@ Semua kunci di lima paket (PA, praktikum PA, PK, Farmakologi UTB, UAB) sudah dit
 
 ## Tambahan UAB dari "Tabulasi Farmakologi UAB 2026" (Google Sheet)
 
-Sheet tabulasi UAB (11 kolom topik, 745 soal tanpa kunci; sumber: UAB 1 Farmakologi 2016-2021, Neuron, Cranium, Sternum, Oculus, dan tambahan Salah Arsir) dibandingkan dengan paket UAB dan UTB yang sudah ada. Paket lama tidak diubah; hanya soal yang belum ada ditambahkan di akhir paket UAB (nomor 1001 dan seterusnya), sehingga UAB menjadi 595 soal (404 + 191).
+Sheet tabulasi UAB (11 kolom topik, 745 soal tanpa kunci; sumber: UAB 1 Farmakologi 2016-2021, Neuron, Cranium, Sternum, Oculus, dan tambahan Salah Arsir) dibandingkan dengan paket UAB dan UTB yang sudah ada. Paket lama tidak diubah; hanya soal yang belum ada ditambahkan di akhir paket UAB (nomor 1001 dan seterusnya), sehingga UAB menjadi 595 soal (404 + 191); setelah pembersihan duplikat di bawah menjadi 545.
 
 - 745 soal sheet digabung per topik menjadi 486 soal unik (parafrase dalam sheet disatukan; `frequency` = jumlah kemunculan).
 - Yang sudah punya padanan di skimming (UAB maupun UTB) tidak ditambahkan lagi. Soal yang sama pokok tetapi beda sudut pandang atau beda pilihan tetap dimasukkan.
@@ -80,3 +80,11 @@ Sheet tabulasi UAB (11 kolom topik, 745 soal tanpa kunci; sumber: UAB 1 Farmakol
 - Kelompok baru: W Antitrombotik, Hemostatik & Dislipidemia (21), X Histamin, Serotonin & Ergot (14), Y NSAID & Gout (23), Z Toksikologi (13). Tambahan di kelompok lama: M 12, N 19, O 10, P 38, Q 26, R 3, U 12.
 - Soal latihan per bab (`content/soal`) tidak ditambah; hanya Skimming.
 - Overlay Inggris tidak ada untuk soal baru (jatuh kembali ke bahasa Indonesia).
+
+## Pembersihan soal ganda (UAB)
+
+Soal yang sama muncul dua sampai empat kali karena berasal dari beberapa tahun atau berkas sumber (misalnya Cefuroxime pasca-pneumonia 4×, Pak Gendut/azithromycin 3×, antiemetik dopamin 2×). Di Skimming UAB 45 kelompok soal kembar digabung menjadi satu soal (50 salinan dihapus), jadi UAB 595 → **545 soal**. Soal yang memakai kasus sama tetapi menanyakan hal lain (kunci berbeda, misalnya Pak Gendut "Macrolides" vs "Azithromycin", kejang anak "Diazepam" vs "Rektal") dipertahankan.
+
+- Salinan dengan kode terkecil dipertahankan (kecuali bila salinan lain ejaannya benar: N67, O89, S21); `frequency` memakai nilai terbesar.
+- Soal latihan per bab (`content/soal`) yang kembar ikut dihapus (24 soal, 846 → 822), nomornya dicabut dari daftar `soal` bagian terkait, dan overlay Inggris `*.en.json` disesuaikan urutannya. Kemajuan pengguna pada soal yang dihapus tidak terbawa.
+- Skimming UTB belum dibersihkan (lihat laporan terpisah).
