@@ -53,5 +53,5 @@ test('semua spesifikasi simulasi dan kalkulator paket Farmakologi dapat dihitung
       (s.contoh || []).forEach((c) => run({ ...Object.fromEntries(s.input.map((x) => [x.k, x.v])), ...c.nilai }));
     }
   }
-  assert.equal(sim, 7); assert.equal(kal, 11);
+  assert.equal(sim, 8); assert.equal(kal, 12);
 });
