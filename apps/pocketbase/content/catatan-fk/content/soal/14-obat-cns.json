@@ -2,7 +2,7 @@
  "bab": "obat-cns",
  "ujian": "UAB",
  "judul": "Obat Sistem Saraf Pusat (CNS)",
- "jumlah": 84,
+ "jumlah": 82,
  "soal": [
   {
    "id": "obat-cns-001",
@@ -404,40 +404,6 @@
    }
   },
   {
-   "id": "obat-cns-017",
-   "bab": "obat-cns",
-   "ujian": "UAB",
-   "nomorAsli": 17,
-   "kodeSkimming": "N17",
-   "tipe": "mcq",
-   "subtopik": "pengantar-cns-dan-sedatif-hipnotik",
-   "stem": "\"38. Seorang laki laki umur 80 tahun, mengeluh terganggu dengan pola tidurnya yang tidak teratur. Karakteristik obat hipnotik yang paling ideal untuk penderita tersebut adalah mula kerja cepat, mempertahankan tidur sepanjang malam, dan tidak meninggalkan efek residu pada keesokan harinya. Pilihan obat hipnotik yang paling sesuai dengan kriteria tersebut adalah",
-   "opsi": {
-    "A": "Triazolam",
-    "B": "Alprazolam",
-    "C": "Diazepam",
-    "D": "Fluazepam",
-    "E": "Quazepam \""
-   },
-   "kunci": "A",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai, ada catatan",
-   "pembahasan": {
-    "benar": "Jawaban: Triazolam",
-    "opsi": {}
-   },
-   "tautanBagian": "obat-cns#pengantar-cns-dan-sedatif-hipnotik",
-   "freq": 1,
-   "idDuplikat": [],
-   "qcKunci": {
-    "hasil": "setuju-catatan",
-    "catatan": "Duplikat soal #7 (stem masih memuat nomor \"38.\").",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   },
-   "catatan": "[QC kunci] Duplikat soal #7 (stem masih memuat nomor \"38.\")."
-  },
-  {
    "id": "obat-cns-020",
    "bab": "obat-cns",
    "ujian": "UAB",
@@ -494,39 +460,6 @@
     "opsi": {}
    },
    "tautanBagian": "obat-cns#antipsikotik",
-   "freq": 1,
-   "idDuplikat": [],
-   "qcKunci": {
-    "hasil": "setuju",
-    "catatan": "",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   }
-  },
-  {
-   "id": "obat-cns-022",
-   "bab": "obat-cns",
-   "ujian": "UAB",
-   "nomorAsli": 22,
-   "kodeSkimming": "N22",
-   "tipe": "mcq",
-   "subtopik": "antidepresan",
-   "stem": "Obat antidepressan yang dapat menyebabkan krisis hipertensi bila diberikan bersama dengan makanan yang mengandung tyramin adalah",
-   "opsi": {
-    "A": "Sertraline",
-    "B": "Phenetzine",
-    "C": "Doxepine",
-    "D": "Amitriptyline",
-    "E": "Fuoxetine"
-   },
-   "kunci": "B",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
-   "pembahasan": {
-    "benar": "Jawaban: Phenetzine",
-    "opsi": {}
-   },
-   "tautanBagian": "obat-cns#antidepresan",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {

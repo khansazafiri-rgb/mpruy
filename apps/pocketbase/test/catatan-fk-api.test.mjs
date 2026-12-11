@@ -47,12 +47,12 @@ await step('tanpa login 401; FK UNAIR dan admin boleh; kampus lain/tanpa kampus/
   for (const who of [O, N, T]) for (const p of paths) await call('GET', api(p), undefined, who.token, 403);
   await call('PUT', api('progres'), { kedalaman: 'ringkas' }, O.token, 403);
 });
-await step('index FK: 22 bab (UTB 1-12, UAB 13-22), 846 soal, tanpa farmakologi/praktikum, penekanan relatif', async () => {
+await step('index FK: 22 bab (UTB 1-12, UAB 13-22), 822 soal, tanpa farmakologi/praktikum, penekanan relatif', async () => {
   const d = await call('GET', api('index'), undefined, U.token); babs = d.bab;
   assert.equal(d.mk, 'fk'); assert.equal(d.bab.length, 22);
   assert.deepEqual(d.bab.map((b) => b.no), Array.from({ length: 22 }, (_, i) => i + 1));
   assert.deepEqual(d.bab.map((b) => b.ujian), [...Array(12).fill('UTB'), ...Array(10).fill('UAB')]);
-  assert.equal(d.bab.reduce((s, b) => s + b.jumlahSoal, 0), 846); assert.equal(d.bab.reduce((n, b) => n + b.soalIds.length, 0), 846);
+  assert.equal(d.bab.reduce((s, b) => s + b.jumlahSoal, 0), 822); assert.equal(d.bab.reduce((n, b) => n + b.soalIds.length, 0), 822);
   assert.equal(d.farmakologi, null); assert.equal(d.praktikum.length, 0);
   for (const b of d.bab) {
     const urut = b.bagian; const avg = (urut.reduce((t, x) => t + x.frekuensi, 0) / Math.max(urut.length, 1)) || 1;

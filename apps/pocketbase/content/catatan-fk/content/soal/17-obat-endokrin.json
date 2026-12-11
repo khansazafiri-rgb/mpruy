@@ -2,7 +2,7 @@
  "bab": "obat-endokrin",
  "ujian": "UAB",
  "judul": "Obat Endokrin (Kortikosteroid, Antidiabetik, Tiroid, Hormon Gonad, Kontrasepsi)",
- "jumlah": 60,
+ "jumlah": 56,
  "soal": [
   {
    "id": "obat-endokrin-001",
@@ -1402,72 +1402,6 @@
    }
   },
   {
-   "id": "obat-endokrin-044",
-   "bab": "obat-endokrin",
-   "ujian": "UAB",
-   "nomorAsli": 44,
-   "kodeSkimming": "Q44",
-   "tipe": "mcq",
-   "subtopik": "obat-hipoglikemik-oral",
-   "stem": "Penggunaan obat antidiabetik golongan Biguanid (Metformin) dapat menimbulkan efek yang TIDAK DIINGINKAN (adverse effect) yaitu:",
-   "opsi": {
-    "A": "Dapat terjadi efek hipoglikemia",
-    "B": "Dapat terjadi peningkatan berat badan",
-    "C": "Dapat terjadi pentngkatan kolesterol darah",
-    "D": "Dapat terjadi alkalosis bila diberikan pada pasien DM dengan gagal jantung",
-    "E": "Dapat menyebabkan gangguan gastrointestinal."
-   },
-   "kunci": "E",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
-   "pembahasan": {
-    "benar": "Jawaban: Dapat menyebabkan gangguan gastrointestinal.",
-    "opsi": {}
-   },
-   "tautanBagian": "obat-endokrin#obat-hipoglikemik-oral",
-   "freq": 1,
-   "idDuplikat": [],
-   "qcKunci": {
-    "hasil": "setuju",
-    "catatan": "",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   }
-  },
-  {
-   "id": "obat-endokrin-045",
-   "bab": "obat-endokrin",
-   "ujian": "UAB",
-   "nomorAsli": 45,
-   "kodeSkimming": "Q45",
-   "tipe": "mcq",
-   "subtopik": "tiroid-dan-antitiroid",
-   "stem": "Seorang laki-laki berusia 55 tahun datang ke poli rumah sakit dengan keluhan sulit tidur, rambut rontok dan penurunan gairah seksual. Pada pemeriksaan fisik didapatkan takikardia dan pembesaran kelenjar tiroid. Pada pemeriksaan penunjang laboratorium didapatkan kadar T3 dan T4 meningkat. Dokter memulai terapi pada pasien ini dengan memberikan obat Propylthiouracil. Mekanisme kerja obat ini adalah :",
-   "opsi": {
-    "A": "Menghambat penyerapan iodida oleh sel-sel di tiroid",
-    "B": "Menghambat sekresi TSH",
-    "C": "Mempercepat metabolisme perifer T3",
-    "D": "Mencegah penambahan lodium ke residu tirosin pada tiroglobulin",
-    "E": "Menghambat proteolisis globulin pengikat cat tiroid"
-   },
-   "kunci": "D",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
-   "pembahasan": {
-    "benar": "Jawaban: Mencegah penambahan lodium ke residu tirosin pada tiroglobulin",
-    "opsi": {}
-   },
-   "tautanBagian": "obat-endokrin#tiroid-dan-antitiroid",
-   "freq": 1,
-   "idDuplikat": [],
-   "qcKunci": {
-    "hasil": "setuju",
-    "catatan": "",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   }
-  },
-  {
    "id": "obat-endokrin-046",
    "bab": "obat-endokrin",
    "ujian": "UAB",
@@ -1765,39 +1699,6 @@
    }
   },
   {
-   "id": "obat-endokrin-059",
-   "bab": "obat-endokrin",
-   "ujian": "UAB",
-   "nomorAsli": 59,
-   "kodeSkimming": "Q59",
-   "tipe": "mcq",
-   "subtopik": "tiroid-dan-antitiroid",
-   "stem": "Seorang laki-laki berusia 55 tahun datang ke poli rumah sakit dengan hipertiroidisme. Dokter memberikan obat Methimazole. Mekanisme kerja obat ini adalah :",
-   "opsi": {
-    "A": "Menghambat proteolisis globulin pengikat tiroid",
-    "B": "Mempercepat metabolisme perifer T3",
-    "C": "Menghambat penyerapan iodida oleh sel-sel di tiroid",
-    "D": "Mencegah penambahan iodium ke residu tirosin pada tiroglobulin",
-    "E": "Menghambat sekresi TSH"
-   },
-   "kunci": "D",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
-   "pembahasan": {
-    "benar": "Jawaban: Mencegah penambahan iodium ke residu tirosin pada tiroglobulin",
-    "opsi": {}
-   },
-   "tautanBagian": "obat-endokrin#tiroid-dan-antitiroid",
-   "freq": 1,
-   "idDuplikat": [],
-   "qcKunci": {
-    "hasil": "setuju",
-    "catatan": "",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   }
-  },
-  {
    "id": "obat-endokrin-060",
    "bab": "obat-endokrin",
    "ujian": "UAB",
@@ -1854,39 +1755,6 @@
     "opsi": {}
    },
    "tautanBagian": "obat-endokrin#obat-hipoglikemik-oral",
-   "freq": 1,
-   "idDuplikat": [],
-   "qcKunci": {
-    "hasil": "setuju",
-    "catatan": "",
-    "usulan": "",
-    "diperiksa": "2026-12-02"
-   }
-  },
-  {
-   "id": "obat-endokrin-062",
-   "bab": "obat-endokrin",
-   "ujian": "UAB",
-   "nomorAsli": 62,
-   "kodeSkimming": "Q62",
-   "tipe": "mcq",
-   "subtopik": "kontrasepsi-interaksi-obat-dan-non-hormonal",
-   "stem": "Seorang ibu usia 35 tahun secara rutin & teratur mengonsumsi Pil Oral Kombinasi untuk mencegah kehamilan. Ibu tersebut datang ke dokter karena dua minggu terakhir merasakan mual setiap pagi hari, sudah satu bulan tidak menstruasi, hasil tes pack positif. Kegagalan kontrasepsi bisa terjadi karena ibu tersebut juga mengkonsumsi obat yang bersifat enzim inducer, yaitu :",
-   "opsi": {
-    "A": "Ethambutol",
-    "B": "Streptomycin",
-    "C": "Cimetidine",
-    "D": "Erythromycin",
-    "E": "Rifampicin"
-   },
-   "kunci": "E",
-   "status_kunci": "dari-pengguna",
-   "sumberKunci": "Kunci dari file skimming pengguna (skimming_cepat_tabulasi_farmakologi_utb_2026.html); belum dicocokkan dengan slide dosen | QC kunci 2026-12-02 (Claude): kunci sesuai penalaran farmakologi; belum dicocokkan dengan slide dosen",
-   "pembahasan": {
-    "benar": "Jawaban: Rifampicin",
-    "opsi": {}
-   },
-   "tautanBagian": "obat-endokrin#kontrasepsi-interaksi-obat-dan-non-hormonal",
    "freq": 1,
    "idDuplikat": [],
    "qcKunci": {
