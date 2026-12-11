@@ -1,0 +1,52 @@
+{
+ "id": "nsaid-efek-zona",
+ "jenis": "zona",
+ "judul": "Empat organ sasaran efek samping NSAID",
+ "caption": "Ketuk tiap organ. Semua berpangkal pada satu hal: prostaglandin pelindung ikut hilang.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "",
+ "cek": [
+  "gastropati",
+  "bronkospasme"
+ ],
+ "zona": [
+  {
+   "t": "Saluran cerna",
+   "sub": "Gastropati, tukak, perdarahan",
+   "nada": "bad",
+   "butir": [
+    "PGE₂/PGI₂ lambung turun → mukus dan bikarbonat berkurang, aliran darah mukosa turun; asam obat juga mengiritasi langsung.",
+    "Risiko naik: usia >60, riwayat tukak, kortikosteroid/antikoagulan, dosis tinggi. Pilihan lebih aman: selektif COX-2, atau tambah PPI/misoprostol."
+   ]
+  },
+  {
+   "t": "Ginjal",
+   "sub": "GFR turun, retensi garam-air, hiperkalemia",
+   "nada": "warn",
+   "butir": [
+    "PGE₂/PGI₂ melebarkan arteriol aferen; tanpa prostaglandin GFR jatuh, terutama pada hipovolemia, gagal jantung, sirosis, lansia.",
+    "Retensi Na⁺/air → edema dan tekanan darah naik; nefritis interstisial dan nefropati analgesik pada pemakaian lama."
+   ]
+  },
+  {
+   "t": "Kardiovaskular",
+   "sub": "Hipertensi, trombosis, gagal jantung",
+   "nada": "info",
+   "butir": [
+    "Hambat COX-2 → PGI₂ endotel turun tanpa TXA₂ turun → condong trombosis (infark, stroke).",
+    "Naproxen relatif paling rendah risikonya; koksib dihindari pada penyakit jantung iskemik."
+   ]
+  },
+  {
+   "t": "Saluran napas",
+   "sub": "Bronkospasme (AERD)",
+   "nada": "good",
+   "butir": [
+    "COX terhambat → asam arakidonat dialihkan ke leukotrien → bronkokonstriksi pada penderita asma dengan polip hidung.",
+    "Kontraindikasi aspirin dan sebagian besar NSAID nonselektif pada pasien tersebut."
+   ]
+  }
+ ]
+}

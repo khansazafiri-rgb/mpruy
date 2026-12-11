@@ -1,0 +1,148 @@
+{
+ "istilah": [
+  {
+   "k": "cox",
+   "t": "COX",
+   "a": "Siklooksigenase: enzim yang mengubah asam arakidonat menjadi prostaglandin dan tromboksan. Target NSAID.",
+   "cari": [
+    "COX",
+    "siklooksigenase"
+   ]
+  },
+  {
+   "k": "prostaglandin",
+   "t": "Prostaglandin",
+   "a": "Mediator lemak hasil COX (PGE₂, PGI₂): sensitisasi nyeri, demam, vasodilatasi, proteksi lambung dan ginjal, kontraksi rahim.",
+   "cari": [
+    "prostaglandin"
+   ]
+  },
+  {
+   "k": "asam-arakidonat",
+   "t": "Asam arakidonat",
+   "a": "Asam lemak dari fosfolipid membran (via fosfolipase A₂), bahan baku prostaglandin, tromboksan, dan leukotrien.",
+   "cari": [
+    "asam arakidonat"
+   ]
+  },
+  {
+   "k": "aspirin-ireversibel",
+   "t": "Aspirin (ireversibel)",
+   "a": "Satu-satunya NSAID yang meng-asetilasi COX secara permanen; efek antiplatelet bertahan selama umur trombosit.",
+   "cari": [
+    "aspirin"
+   ]
+  },
+  {
+   "k": "kelas-nsaid",
+   "t": "Kelas NSAID",
+   "a": "Salisilat, propionat, asetat, fenamat, oksikam, dan selektif COX-2 (koksib).",
+   "cari": [
+    "salisilat",
+    "propionat",
+    "fenamat",
+    "oksikam"
+   ]
+  },
+  {
+   "k": "napqi",
+   "t": "NAPQI",
+   "a": "N-asetil-p-benzokuinon imina; metabolit toksik parasetamol yang merusak hati bila glutation habis.",
+   "cari": [
+    "NAPQI"
+   ]
+  },
+  {
+   "k": "n-asetilsistein",
+   "t": "N-asetilsistein",
+   "a": "Antidotum overdosis parasetamol; mengisi ulang glutation hati.",
+   "cari": [
+    "N-asetilsistein",
+    "NAC"
+   ]
+  },
+  {
+   "k": "sindrom-reye",
+   "t": "Sindrom Reye",
+   "a": "Ensefalopati akut dengan perlemakan hati pada anak yang minum aspirin saat infeksi virus.",
+   "cari": [
+    "Reye"
+   ]
+  },
+  {
+   "k": "aerd",
+   "t": "AERD",
+   "a": "Aspirin-exacerbated respiratory disease: asma, polip hidung, dan intoleransi aspirin karena pengalihan ke jalur leukotrien.",
+   "cari": [
+    "AERD",
+    "Samter"
+   ]
+  },
+  {
+   "k": "triple-whammy",
+   "t": "Triple whammy",
+   "a": "Kombinasi NSAID + ACEi/ARB + diuretik yang sangat menaikkan risiko gagal ginjal akut.",
+   "cari": [
+    "triple whammy"
+   ]
+  },
+  {
+   "k": "gastropati-nsaid",
+   "t": "Gastropati NSAID",
+   "a": "Kerusakan mukosa lambung (erosi, tukak, perdarahan) akibat hilangnya prostaglandin pelindung.",
+   "cari": [
+    "gastropati"
+   ]
+  },
+  {
+   "k": "gout",
+   "t": "Gout",
+   "a": "Artritis akibat kristal monosodium urat pada hiperurisemia; khas MTP-1 (podagra).",
+   "cari": [
+    "gout",
+    "podagra"
+   ]
+  },
+  {
+   "k": "xantin-oksidase",
+   "t": "Xantin oksidase",
+   "a": "Enzim yang mengubah hipoksantin → xantin → asam urat; target alopurinol dan febuksostat.",
+   "cari": [
+    "xantin oksidase"
+   ]
+  },
+  {
+   "k": "urikosurik",
+   "t": "Urikosurik",
+   "a": "Obat yang menaikkan ekskresi urat ginjal dengan memblok URAT1 (probenesid, sulfinpirazon).",
+   "cari": [
+    "urikosurik",
+    "probenesid"
+   ]
+  },
+  {
+   "k": "kolkisin",
+   "t": "Kolkisin",
+   "a": "Alkaloid yang mengikat tubulin dan menghambat migrasi neutrofil; obat serangan gout akut dan profilaksis.",
+   "cari": [
+    "kolkisin"
+   ]
+  },
+  {
+   "k": "pegloticase",
+   "t": "Pegloticase",
+   "a": "Urikase rekombinan yang memecah asam urat menjadi alantoin; untuk gout kronik refrakter.",
+   "cari": [
+    "pegloticase"
+   ]
+  },
+  {
+   "k": "tofus",
+   "t": "Tofus",
+   "a": "Timbunan kristal urat di jaringan lunak/sendi pada gout kronik.",
+   "cari": [
+    "tofus"
+   ]
+  }
+ ]
+}

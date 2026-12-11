@@ -1,0 +1,249 @@
+{
+ "id": "nsaid-mekanisme-dan-klasifikasi",
+ "judul": "NSAID: mekanisme, klasifikasi, efek terapi, dan farmakokinetik",
+ "slides": [],
+ "soal": [
+  3,
+  4,
+  5,
+  6,
+  39,
+  41,
+  7,
+  21,
+  53
+ ],
+ "pemicu": "Mengapa ibuprofen bisa meredakan sakit kepala setelah kepanasan di sawah padahal tidak ada luka sama sekali, tetapi parasetamol yang sama-sama menurunkan demam tidak dianggap obat antiinflamasi?",
+ "dariNol": "Bayangkan tubuh punya 'pabrik sinyal sakit'. Saat sel rusak, **fosfolipase A₂** memotong lemak membran dan melepas **asam arakidonat**. Bahan ini diolah oleh dua mesin: **siklooksigenase (COX)** yang menghasilkan **prostaglandin (PGE₂, PGI₂) dan tromboksan (TXA₂)**, dan **lipooksigenase (LOX)** yang menghasilkan **leukotrien**. Prostaglandin tidak langsung menimbulkan nyeri; ia membuat ujung saraf nyeri lebih peka, mengatur suhu di hipotalamus (demam), dan melebarkan pembuluh darah (bengkak, sakit kepala akibat vasodilatasi). **NSAID** bekerja dengan **menghambat kerja enzim COX**, sehingga prostaglandin turun dan tiga efek muncul: **analgesik, antipiretik, antiinflamasi**.\n\nCOX punya dua bentuk. **COX-1** selalu ada dan menjaga 'rumah tangga' tubuh (mukus lambung, aliran darah ginjal, agregasi trombosit). **COX-2** dinaikkan saat radang. Karena NSAID klasik memblok keduanya, efek terapinya datang bersama efek sampingnya. NSAID selektif COX-2 (celecoxib, etoricoxib) lahir untuk menyelamatkan lambung.",
+ "standar": "### Dari cedera ke prostaglandin\n{{viz:nsaid-asam-arakidonat}}\n\n{{rantai:0}}\n\n### Satu mekanisme, jangan tertukar (soal #4, #5, #6, #19, #20, #25, #36, #39, #41)\nKunci: **NSAID menghambat KERJA (aktivitas) enzim siklooksigenase (COX)**. Pilihan jebakan yang selalu salah: menghambat *prostaglandin* itu sendiri, menghambat *sintesis* enzim COX, menghambat fosfolipase A₂ (itu kortikosteroid), menghambat lipooksigenase, menghambat reseptor TRPV1, menghambat interleukin atau faktor kemotaktik.\n\n{{kotak:0}}\n\n### COX-1 vs COX-2\n{{viz:nsaid-cox-banding}}\n\n### Aspirin berbeda: ireversibel\n{{viz:nsaid-aspirin-tahap}}\n\n### Parasetamol: analgesik-antipiretik, bukan antiinflamasi\n{{viz:nsaid-parasetamol-banding}}\n\n### Klasifikasi dan contoh obat\n{{viz:nsaid-klasifikasi}}\n\n{{tabel:0}}\n\n{{viz:nsaid-pasangan-kelas}}\n\n### Efek terapi (kenapa sakit kepala setelah kepanasan hilang dengan NSAID? soal #7)\n- **Analgesik**: PGE₂ turun → nosiseptor tidak lagi disensitisasi bradikinin dan histamin. Nyeri akibat radang atau vasodilatasi bisa reda walau tidak ada luka.\n- **Antipiretik**: PGE₂ di hipotalamus turun → titik setel suhu kembali normal. Suhu normal tidak turun.\n- **Antiinflamasi**: vasodilatasi dan edema turun; tidak mengubah perjalanan penyakit (bukan DMARD).\n- **Antiplatelet**: aspirin (TXA₂ trombosit); NSAID lain reversibel dan lemah.\n- **Menutup duktus arteriosus** bayi prematur: indometasin, ibuprofen.\n\n### Farmakokinetik yang sering ditanyakan\n{{tabel:1}}\n\n{{viz:nsaid-ionisasi}}\n\n{{kotak:1}}\n\n### Dosis antipiretik anak\n{{viz:nsaid-dosis-anak}}\n\n{{kotak:2}}",
+ "ringkas": [
+  "**NSAID** menghambat **kerja enzim COX** (bukan sintesis enzim, bukan prostaglandin, bukan PLA₂) → PGE₂ turun → **analgesik, antipiretik, antiinflamasi**.",
+  "**COX-1** = lambung, ginjal, trombosit. **COX-2** = nyeri, demam, radang. **Celecoxib, etoricoxib** = selektif COX-2 (lambung lebih aman, tetapi risiko kardiovaskular).",
+  "**Aspirin** = asetilasi ireversibel COX → antiplatelet 7–10 hari. **Parasetamol** = analgesik-antipiretik **tanpa** efek antiinflamasi bermakna.",
+  "Kelas: salisilat (aspirin), propionat (ibuprofen, naproxen, ketoprofen, oxaprozin), asetat (indometasin, diklofenak, ketorolac), fenamat (asam mefenamat), oksikam (piroxicam, meloksikam).",
+  "NSAID = **asam lemah**, ±95% terikat albumin. Pada lambung asam bentuk tak terion → **absorpsi meloksikam meningkat** (kunci soal #3). Ibuprofen anak 5–10 mg/kgBB/kali (20 kg × 10 = **200 mg**)."
+ ],
+ "rantai": [
+  {
+   "langkah": "Cedera jaringan → **fosfolipase A₂** melepas **asam arakidonat** dari fosfolipid membran",
+   "kenapa": "kortikosteroid menghambat langkah ini",
+   "tanya": "Dari mana prostaglandin berasal?"
+  },
+  {
+   "langkah": "Asam arakidonat diubah **COX-1/COX-2** menjadi **PGG₂ → PGH₂ → PGE₂, PGI₂, TXA₂**",
+   "kenapa": "langkah yang dihambat NSAID",
+   "tanya": "Enzim apa yang dihambat?"
+  },
+  {
+   "langkah": "**PGE₂** menyensitisasi nosiseptor, menaikkan titik setel suhu hipotalamus, dan melebarkan pembuluh",
+   "kenapa": "sumber nyeri, demam, bengkak",
+   "tanya": "Efek PGE₂?"
+  },
+  {
+   "langkah": "NSAID menghambat COX → **PGE₂ turun** → nyeri, demam, radang berkurang; PG pelindung lambung-ginjal-trombosit ikut turun",
+   "kenapa": "efek terapi dan efek samping satu paket",
+   "tanya": "Akibatnya?"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "Pola yang berulang (±10 soal): 'mekanisme utama NSAID' → **hambatan kerja enzim siklooksigenase (COX)**. Jika ada dua opsi mirip ('kerja enzim COX' vs 'sintesis enzim COX'), pilih **kerja/aktivitas**."
+  },
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #3 (meloksikam, perut kosong, 7,5 mg)**: asam lemah di lambung asam → **bentuk tak terion meningkat → absorpsi meningkat**. Opsi 'tidak diabsorpsi' dan 'terionisasi sehingga turun' adalah jebakan."
+  },
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #21 (Zizi 20 kg, ibuprofen 10 mg/kgBB/kali)**: 10 × 20 = **200 mg** per kali (opsi C). **Soal #53 / #26 / #37 / #55**: selektif COX-2 → **celecoxib / etoricoxib**."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Kelas NSAID dan contoh obat",
+   "kolom": [
+    "Kelas",
+    "Contoh",
+    "Catatan khas ujian"
+   ],
+   "baris": [
+    [
+     "**Salisilat**",
+     "Aspirin, salsalat, diflunisal",
+     "Aspirin ireversibel; antiplatelet; Reye pada anak; salisilisme (tinitus)"
+    ],
+    [
+     "**Propionat**",
+     "Ibuprofen, naproxen, ketoprofen, flurbiprofen, oxaprozin",
+     "Ibuprofen = antipiretik anak, relatif aman GI; naproxen t½ panjang, KV relatif aman"
+    ],
+    [
+     "**Asetat**",
+     "Indometasin, sulindac, etodolac, ketorolac, diklofenak",
+     "Indometasin: efek SSP (pusing, nyeri kepala); ketorolac: nyeri pasca-bedah, risiko GI/ginjal tinggi; diklofenak: hati"
+    ],
+    [
+     "**Fenamat**",
+     "Asam mefenamat, meklofenamat",
+     "Nyeri haid; hindari trimester III; diare"
+    ],
+    [
+     "**Oksikam**",
+     "Piroxicam, meloksikam",
+     "Piroxicam t½ ±50 jam, 1×/hari, GI berat; meloksikam cenderung COX-2"
+    ],
+    [
+     "**Selektif COX-2**",
+     "Celecoxib, etoricoxib",
+     "Lambung lebih aman; risiko trombosis/hipertensi"
+    ]
+   ]
+  },
+  {
+   "judul": "Farmakokinetik NSAID",
+   "kolom": [
+    "Aspek",
+    "Fakta",
+    "Konsekuensi klinis"
+   ],
+   "baris": [
+    [
+     "**Sifat kimia**",
+     "Asam lemah (pKa 3–5)",
+     "Tak terion di lambung asam → mudah diserap; terjebak di ginjal/sinovium"
+    ],
+    [
+     "**Absorpsi**",
+     "Oral baik",
+     "Meloksikam: pH lambung asam → absorpsi meningkat (soal #3)"
+    ],
+    [
+     "**Distribusi**",
+     "±95–99% terikat albumin",
+     "Menggeser warfarin, sulfonilurea, metotreksat"
+    ],
+    [
+     "**Metabolisme**",
+     "Hati (CYP2C9 untuk banyak NSAID)",
+     "Hepatotoksisitas (diklofenak); interaksi CYP2C9"
+    ],
+    [
+     "**Ekskresi**",
+     "Ginjal (metabolit)",
+     "Hati-hati pada GFR rendah; naproxen/piroxicam kumulasi pada lansia"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa mekanisme kerja utama NSAID?",
+   "jawab": "Menghambat kerja (aktivitas) enzim siklooksigenase (COX), sehingga sintesis prostaglandin, prostasiklin, dan tromboksan turun."
+  },
+  {
+   "tanya": "Sebutkan fungsi COX-1 dan COX-2.",
+   "jawab": "COX-1: mukus lambung, perfusi ginjal, agregasi trombosit. COX-2: nyeri, demam, radang."
+  },
+  {
+   "tanya": "Mengapa aspirin dosis rendah memengaruhi trombosit berhari-hari?",
+   "jawab": "Aspirin menghambat COX-1 secara ireversibel dan trombosit tidak punya inti sehingga tidak bisa membuat enzim baru; pulih setelah ±7–10 hari."
+  },
+  {
+   "tanya": "Apakah parasetamol antiinflamasi?",
+   "jawab": "Tidak bermakna: ia analgesik-antipiretik tetapi tidak meredam radang dan tidak mengiritasi lambung."
+  },
+  {
+   "tanya": "Dosis ibuprofen sekali minum anak 20 kg bila 10 mg/kgBB?",
+   "jawab": "200 mg."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Mekanisme NSAID",
+   "belakang": "Menghambat KERJA enzim COX (bukan sintesis enzim, bukan prostaglandin, bukan PLA₂)"
+  },
+  {
+   "depan": "NSAID selektif COX-2",
+   "belakang": "Celecoxib, etoricoxib"
+  },
+  {
+   "depan": "Obat yang menghambat fosfolipase A₂",
+   "belakang": "Kortikosteroid"
+  },
+  {
+   "depan": "Aspirin: tipe hambatan COX",
+   "belakang": "Ireversibel (asetilasi) → antiplatelet"
+  },
+  {
+   "depan": "Piroxicam: ciri khas",
+   "belakang": "t½ ±50 jam, 1×/hari, toksisitas GI tinggi"
+  },
+  {
+   "depan": "NSAID di lambung asam",
+   "belakang": "Asam lemah → tak terion → diabsorpsi lebih baik"
+  },
+  {
+   "depan": "Antipiretik tanpa antiinflamasi",
+   "belakang": "Parasetamol"
+  }
+ ],
+ "istilah": [
+  "cox",
+  "prostaglandin",
+  "asam-arakidonat",
+  "aspirin-ireversibel",
+  "kelas-nsaid"
+ ],
+ "tautan": [
+  "farmakologi-umum",
+  "obat-endokrin#kortikosteroid-pemilihan-klinis",
+  "dosis"
+ ],
+ "perluDicek": [
+  "⚠️ Sumber: slide kuliah NSAID dan Gout tidak ditemukan di folder; isi disusun dari Katzung 14e bab 36 dan materi farmakologi repo (bab-07 NSAID). Cocokkan dengan slide dosen bila sudah tersedia.",
+  "⚠️ Kunci soal #3 (meloksikam): absorpsi meningkat pada pH asam didasarkan pada sifat asam lemah; makanan hanya memperlambat laju, bukan jumlah. Cocokkan dengan slide dosen."
+ ],
+ "visual": [
+  {
+   "id": "nsaid-asam-arakidonat",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-asam-arakidonat.json"
+  },
+  {
+   "id": "nsaid-cox-banding",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-cox-banding.json"
+  },
+  {
+   "id": "nsaid-aspirin-tahap",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-aspirin-tahap.json"
+  },
+  {
+   "id": "nsaid-parasetamol-banding",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-parasetamol-banding.json"
+  },
+  {
+   "id": "nsaid-klasifikasi",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-klasifikasi.json"
+  },
+  {
+   "id": "nsaid-pasangan-kelas",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-pasangan-kelas.json"
+  },
+  {
+   "id": "nsaid-ionisasi",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-ionisasi.json"
+  },
+  {
+   "id": "nsaid-dosis-anak",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-dosis-anak.json"
+  }
+ ]
+}

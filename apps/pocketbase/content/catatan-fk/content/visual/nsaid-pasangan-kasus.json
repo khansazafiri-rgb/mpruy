@@ -1,0 +1,44 @@
+{
+ "id": "nsaid-pasangan-kasus",
+ "jenis": "pasangan",
+ "judul": "Kondisi ↔ obat yang paling tepat atau dihindari",
+ "caption": "Tiap pasangan adalah satu soal tabulasi.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "",
+ "cek": [
+  "Reye",
+  "NAC"
+ ],
+ "pasangan": [
+  {
+   "a": "**Tifoid + saluran cerna terganggu**",
+   "b": "Parasetamol"
+  },
+  {
+   "a": "**Gastritis + nyeri sendi**",
+   "b": "Celecoxib / etoricoxib"
+  },
+  {
+   "a": "**Hamil 35 minggu**",
+   "b": "Hindari NSAID: duktus arteriosus menutup, persalinan memanjang"
+  },
+  {
+   "a": "**Anak demam virus**",
+   "b": "Hindari aspirin (sindrom Reye)"
+  },
+  {
+   "a": "**Captopril + ketoprofen**",
+   "b": "Tekanan darah tetap tinggi, nyeri berkurang"
+  },
+  {
+   "a": "**Overdosis parasetamol**",
+   "b": "N-asetilsistein"
+  },
+  {
+   "a": "**Asma + polip hidung**",
+   "b": "Hindari aspirin (AERD)"
+  }
+ ]
+}

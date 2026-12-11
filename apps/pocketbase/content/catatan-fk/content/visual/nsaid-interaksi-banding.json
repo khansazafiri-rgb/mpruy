@@ -1,0 +1,62 @@
+{
+ "id": "nsaid-interaksi-banding",
+ "jenis": "banding",
+ "judul": "NSAID bertabrakan dengan obat apa saja?",
+ "caption": "Satu kata kunci per obat: mekanisme tabrakannya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "",
+ "cek": [
+  "ACE",
+  "warfarin",
+  "litium",
+  "metotreksat"
+ ],
+ "baris": [
+  "Mekanisme",
+  "Akibat klinis"
+ ],
+ "panel": [
+  {
+   "judul": "ACEi (captopril), ARB, diuretik",
+   "nada": "bad",
+   "nilai": [
+    "Prostaglandin vasodilator dihambat + retensi Na⁺/air",
+    "Tekanan darah tetap tinggi (efek antihipertensi turun), risiko AKI ('triple whammy')"
+   ]
+  },
+  {
+   "judul": "Warfarin",
+   "nada": "bad",
+   "nilai": [
+    "Terdesak dari albumin + antiplatelet + iritasi lambung",
+    "Perdarahan, INR naik"
+   ]
+  },
+  {
+   "judul": "Litium",
+   "nada": "warn",
+   "nilai": [
+    "Klirens ginjal litium turun",
+    "Kadar litium naik → toksisitas (tremor, bingung)"
+   ]
+  },
+  {
+   "judul": "Metotreksat",
+   "nada": "warn",
+   "nilai": [
+    "Ekskresi ginjal turun + terdesak dari protein",
+    "Toksisitas MTX (sumsum tulang, mukosa), terutama dosis tinggi"
+   ]
+  },
+  {
+   "judul": "Sulfonilurea (glibenklamid)",
+   "nada": "info",
+   "nilai": [
+    "Terdesak dari albumin oleh NSAID berikatan protein >95%",
+    "Hipoglikemia"
+   ]
+  }
+ ]
+}

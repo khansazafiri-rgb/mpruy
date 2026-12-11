@@ -1,0 +1,94 @@
+{
+ "id": "nsaid-pilih-pohon",
+ "jenis": "pohon",
+ "judul": "Memilih obat antinyeri/antipiretik menurut pasiennya",
+ "caption": "Pilih keadaan yang paling menonjol pada stem soal; ini pola yang berulang pada kasus ujian.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "Pilihan mengikuti kunci soal; selalu sesuaikan dengan klinis.",
+ "cek": [
+  "parasetamol",
+  "celecoxib"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Apa keadaan pasien yang paling menentukan?",
+   "opsi": [
+    {
+     "t": "Demam tifoid / gangguan saluran cerna",
+     "ke": "tifoid"
+    },
+    {
+     "t": "Nyeri sendi + riwayat gastritis",
+     "ke": "gastritis"
+    },
+    {
+     "t": "Lansia, hipertensi berat, lambung bermasalah",
+     "ke": "lansia"
+    },
+    {
+     "t": "Hipertensi dengan captopril",
+     "ke": "ace"
+    },
+    {
+     "t": "Hamil 35 minggu",
+     "ke": "hamil"
+    },
+    {
+     "t": "Anak demam (infeksi virus)",
+     "ke": "reye"
+    },
+    {
+     "t": "Harus menyetir jauh",
+     "ke": "nyetir"
+    },
+    {
+     "t": "Diabetes dengan glibenklamid",
+     "ke": "dm"
+    }
+   ]
+  },
+  "tifoid": {
+   "hasil": "Parasetamol",
+   "nada": "good",
+   "alasan": "NSAID/aspirin menambah risiko perdarahan dan perforasi usus pada tukak tifoid, dan menekan trombosit."
+  },
+  "gastritis": {
+   "hasil": "Celecoxib atau etoricoxib (selektif COX-2)",
+   "nada": "good",
+   "alasan": "COX-1 lambung tetap bekerja. Asam mefenamat, diklofenak, ketoprofen, piroxicam nonselektif sehingga lebih iritatif."
+  },
+  "lansia": {
+   "hasil": "Parasetamol",
+   "nada": "good",
+   "alasan": "Tekanan darah 180/110 + riwayat lambung: NSAID menaikkan tekanan darah dan melukai lambung; koksib juga menaikkan tekanan darah."
+  },
+  "ace": {
+   "hasil": "Hindari NSAID; pakai parasetamol",
+   "nada": "bad",
+   "alasan": "Ketoprofen: nyeri berkurang, tetapi tekanan darah tetap tinggi karena efek captopril diredam."
+  },
+  "hamil": {
+   "hasil": "Parasetamol",
+   "nada": "good",
+   "alasan": "NSAID menutup duktus arteriosus janin dan memperpanjang persalinan."
+  },
+  "reye": {
+   "hasil": "Parasetamol (atau ibuprofen); hindari aspirin",
+   "nada": "info",
+   "alasan": "Aspirin + infeksi virus pada anak → sindrom Reye (ensefalopati dan perlemakan hati)."
+  },
+  "nyetir": {
+   "hasil": "Ibuprofen",
+   "nada": "info",
+   "alasan": "Indometasin sering menyebabkan pusing dan nyeri kepala (efek SSP); antihistamin/diazepam bersifat sedatif."
+  },
+  "dm": {
+   "hasil": "Waspada hipoglikemia bila ibuprofen + sulfonilurea",
+   "nada": "warn",
+   "alasan": "NSAID berikatan protein tinggi menggeser sulfonilurea; nyeri tetap hilang, glukosa bisa turun."
+  }
+ }
+}

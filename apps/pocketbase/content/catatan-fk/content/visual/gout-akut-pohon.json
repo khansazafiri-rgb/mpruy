@@ -1,0 +1,122 @@
+{
+ "id": "gout-akut-pohon",
+ "jenis": "pohon",
+ "judul": "Gout: obat apa untuk situasi apa?",
+ "caption": "Ikuti cabang yang cocok dengan stem soal.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "Dosis dan lini pertama dapat berbeda antar pedoman.",
+ "cek": [
+  "kolkisin",
+  "alopurinol",
+  "probenesid"
+ ],
+ "mulai": "q",
+ "simpul": {
+  "q": {
+   "tanya": "Pasien gout, fase apa?",
+   "opsi": [
+    {
+     "t": "Serangan akut (sendi merah-bengkak-nyeri)",
+     "ke": "akut"
+    },
+    {
+     "t": "Di luar serangan, urat tinggi",
+     "ke": "kronik"
+    },
+    {
+     "t": "Baru akan memulai alopurinol",
+     "ke": "prof"
+    }
+   ]
+  },
+  "akut": {
+   "tanya": "Ada penyulit?",
+   "opsi": [
+    {
+     "t": "Tanpa penyulit",
+     "ke": "nsaid"
+    },
+    {
+     "t": "Tukak/gastritis berat atau gagal ginjal",
+     "ke": "steroid"
+    },
+    {
+     "t": "Datang dalam 12–36 jam pertama",
+     "ke": "kolk"
+    }
+   ]
+  },
+  "nsaid": {
+   "hasil": "NSAID dosis penuh, singkat (indometasin, naproxen, meloksikam, etoricoxib)",
+   "nada": "good",
+   "alasan": "Tidak dengan aspirin: salisilat dosis rendah menaikkan kadar urat."
+  },
+  "steroid": {
+   "hasil": "Kortikosteroid (prednisolon oral atau suntik intra-artikular)",
+   "nada": "info",
+   "alasan": "Pilihan bila NSAID dan kolkisin dikontraindikasikan."
+  },
+  "kolk": {
+   "hasil": "Kolkisin dosis rendah",
+   "nada": "info",
+   "alasan": "Menghambat polimerisasi mikrotubulus → neutrofil tidak bermigrasi; paling efektif dini. Efek samping: diare, mual, supresi sumsum tulang."
+  },
+  "kronik": {
+   "tanya": "Keadaan pasien?",
+   "opsi": [
+    {
+     "t": "Umum / overproduksi",
+     "ke": "alo"
+    },
+    {
+     "t": "Ada batu ginjal",
+     "ke": "nostone"
+    },
+    {
+     "t": "Underekskresi, GFR baik, tanpa batu",
+     "ke": "prob"
+    },
+    {
+     "t": "Ruam/SJS dengan alopurinol",
+     "ke": "febu"
+    },
+    {
+     "t": "Refrakter, tofus besar",
+     "ke": "peg"
+    }
+   ]
+  },
+  "alo": {
+   "hasil": "Alopurinol",
+   "nada": "good",
+   "alasan": "Xantin oksidase diblok; produksi urat turun."
+  },
+  "nostone": {
+   "hasil": "Alopurinol; hindari probenesid",
+   "nada": "bad",
+   "alasan": "Urikosurik menambah beban urat di urin → batu asam urat."
+  },
+  "prob": {
+   "hasil": "Probenesid",
+   "nada": "info",
+   "alasan": "Urikosurik; minum banyak air, alkalinisasi urin."
+  },
+  "febu": {
+   "hasil": "Febuksostat",
+   "nada": "info",
+   "alasan": "Inhibitor xantin oksidase non-purin; perhatikan riwayat penyakit jantung."
+  },
+  "peg": {
+   "hasil": "Pegloticase (IV)",
+   "nada": "warn",
+   "alasan": "Urikase; periksa G6PD; risiko anafilaksis."
+  },
+  "prof": {
+   "hasil": "Tambahkan kolkisin dosis rendah 3–6 bulan",
+   "nada": "good",
+   "alasan": "Menurunkan urat dapat memobilisasi kristal dan memicu serangan, sehingga perlu profilaksis."
+  }
+ }
+}

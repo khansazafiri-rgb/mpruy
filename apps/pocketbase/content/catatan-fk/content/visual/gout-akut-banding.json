@@ -1,0 +1,48 @@
+{
+ "id": "gout-akut-banding",
+ "jenis": "banding",
+ "judul": "Tiga obat serangan akut: NSAID, kolkisin, kortikosteroid",
+ "caption": "Ketiganya meredakan radang tetapi TIDAK menurunkan kadar urat.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "",
+ "cek": [
+  "kolkisin",
+  "NSAID"
+ ],
+ "baris": [
+  "Mekanisme",
+  "Efek samping utama",
+  "Catatan"
+ ],
+ "panel": [
+  {
+   "judul": "NSAID dosis penuh",
+   "nada": "good",
+   "nilai": [
+    "Hambat COX → prostaglandin turun",
+    "Lambung, ginjal, tekanan darah",
+    "Singkat saja; indometasin/naproxen/meloksikam; bukan aspirin"
+   ]
+  },
+  {
+   "judul": "Kolkisin",
+   "nada": "info",
+   "nilai": [
+    "Mengikat tubulin → neutrofil tidak bergerak/memfagositosis; menekan inflamasom",
+    "Diare, mual, muntah; toksik pada dosis tinggi (sumsum tulang, neuromiopati)",
+    "Efektif dini; interaksi CYP3A4/P-gp (klaritromisin); kurangi dosis pada gagal ginjal"
+   ]
+  },
+  {
+   "judul": "Kortikosteroid",
+   "nada": "warn",
+   "nilai": [
+    "Hambat PLA₂ dan sitokin",
+    "Hiperglikemia, retensi cairan",
+    "Untuk pasien dengan kontraindikasi NSAID/kolkisin, atau suntik intra-artikular"
+   ]
+  }
+ ]
+}

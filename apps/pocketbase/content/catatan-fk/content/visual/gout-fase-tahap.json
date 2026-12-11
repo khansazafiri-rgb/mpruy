@@ -1,0 +1,51 @@
+{
+ "id": "gout-fase-tahap",
+ "jenis": "tahap",
+ "judul": "Empat fase gout dan obat tiap fase",
+ "caption": "Geser dari fase 1 ke 4. Rumus inti: serangan = antiradang; di antara serangan = turunkan urat.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "",
+ "cek": [
+  "interkritikal",
+  "tofus"
+ ],
+ "tahap": [
+  {
+   "label": "1",
+   "judul": "Hiperurisemia asimtomatik",
+   "nada": "info",
+   "butir": [
+    "Urat tinggi tanpa gejala; umumnya tidak diobati dengan obat, perbaiki gaya hidup (jeroan, emping, alkohol, fruktosa)."
+   ]
+  },
+  {
+   "label": "2",
+   "judul": "Serangan akut (podagra)",
+   "nada": "bad",
+   "butir": [
+    "Sendi MTP-1 merah, bengkak, panas, sangat nyeri; sering malam/pagi hari.",
+    "Obat: NSAID dosis penuh singkat, kolkisin, atau kortikosteroid. BUKAN alopurinol (dapat memicu atau memperpanjang serangan)."
+   ]
+  },
+  {
+   "label": "3",
+   "judul": "Interkritikal",
+   "nada": "warn",
+   "butir": [
+    "Tanpa tanda radang, urat tetap tinggi (soal: 10 mg/dL).",
+    "Mulai obat penurun urat (alopurinol) dengan target <6 mg/dL, dengan profilaksis kolkisin 3–6 bulan."
+   ]
+  },
+  {
+   "label": "4",
+   "judul": "Gout tofus kronik",
+   "nada": "good",
+   "butir": [
+    "Tofus (timbunan MSU), kerusakan sendi, batu ginjal.",
+    "Dosis penurun urat dititrasi; pegloticase bila refrakter."
+   ]
+  }
+ ]
+}

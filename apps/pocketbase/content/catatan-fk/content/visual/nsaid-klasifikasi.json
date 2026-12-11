@@ -1,0 +1,63 @@
+{
+ "id": "nsaid-klasifikasi",
+ "jenis": "hierarki",
+ "judul": "Peta NSAID menurut struktur kimia dan selektivitas",
+ "caption": "Ketuk untuk membuka cabang. Soal biasanya meminta satu contoh obat per kelas atau selektivitasnya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "Pengelompokan menurut Katzung 14e (tabel 36-1).",
+ "cek": [
+  "salisilat",
+  "oksikam"
+ ],
+ "akar": {
+  "t": "NSAID",
+  "d": "Menghambat COX → prostaglandin turun",
+  "nada": "info",
+  "anak": [
+   {
+    "t": "Nonselektif (COX-1 dan COX-2)",
+    "d": "",
+    "nada": "warn",
+    "anak": [
+     {
+      "t": "Salisilat",
+      "d": "Aspirin (ireversibel), salsalat, diflunisal",
+      "nada": "info"
+     },
+     {
+      "t": "Propionat",
+      "d": "Ibuprofen, naproxen, ketoprofen, flurbiprofen, oxaprozin",
+      "nada": "info"
+     },
+     {
+      "t": "Asetat",
+      "d": "Indometasin, sulindac, etodolac, ketorolac, diklofenak (fenilasetat), nabumeton",
+      "nada": "info"
+     },
+     {
+      "t": "Fenamat",
+      "d": "Asam mefenamat, meklofenamat",
+      "nada": "info"
+     },
+     {
+      "t": "Oksikam",
+      "d": "Piroxicam (t½ ±50 jam, 1×/hari), meloksikam (cenderung COX-2)",
+      "nada": "info"
+     }
+    ]
+   },
+   {
+    "t": "Selektif COX-2 (koksib)",
+    "d": "Celecoxib, etoricoxib",
+    "nada": "good"
+   },
+   {
+    "t": "Bukan NSAID klasik",
+    "d": "Parasetamol: analgesik-antipiretik, antiinflamasi sangat lemah",
+    "nada": "bad"
+   }
+  ]
+ }
+}

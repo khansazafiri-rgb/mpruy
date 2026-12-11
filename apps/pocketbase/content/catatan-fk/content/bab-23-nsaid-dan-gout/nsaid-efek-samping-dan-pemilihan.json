@@ -1,0 +1,277 @@
+{
+ "id": "nsaid-efek-samping-dan-pemilihan",
+ "judul": "Efek samping NSAID, parasetamol, kehamilan, interaksi, dan memilih obat",
+ "slides": [],
+ "soal": [
+  1,
+  2,
+  28,
+  44,
+  8,
+  26,
+  9,
+  18,
+  24,
+  29,
+  31,
+  54,
+  38,
+  42
+ ],
+ "pemicu": "Mengapa seorang penderita hipertensi yang minum captopril secara rutin tetap tekanan darahnya tinggi setelah minum ketoprofen untuk nyeri lutut, dan mengapa asam mefenamat tidak boleh dipakai ibu hamil 35 minggu?",
+ "dariNol": "Hampir semua efek samping NSAID adalah **bayangan cermin dari fungsi prostaglandin**. Prostaglandin yang 'baik' menjaga mukus lambung, melebarkan arteriol ginjal, menjaga duktus arteriosus janin tetap terbuka, dan memicu kontraksi rahim. Bila COX diblok, semuanya menurun: tukak lambung, GFR turun dan tekanan darah naik, duktus janin menutup, persalinan memanjang.\n\n**Parasetamol** berbeda: ia jarang menyakiti lambung atau ginjal, tetapi pada dosis berlebihan sebagian kecil diubah menjadi **NAPQI** yang menghabiskan **glutation** hati. Karena itu efek samping utamanya adalah **hepatotoksisitas** dan antidotumnya **N-asetilsistein**. Dari sini pilihan obat mengikuti pasiennya: tifoid, lansia dengan hipertensi dan lambung rapuh, ibu hamil, atau anak demam virus → **parasetamol**; gastritis dengan tekanan darah normal → **koksib**.",
+ "standar": "### Empat organ sasaran\n{{viz:nsaid-efek-zona}}\n\n{{tabel:0}}\n\n{{kotak:0}}\n\n### Parasetamol dan NAPQI\n{{viz:nsaid-napqi}}\n\n{{rantai:0}}\n\n{{kotak:1}}\n\n### Kehamilan trimester III\n{{viz:nsaid-hamil-alur}}\n\n{{kotak:2}}\n\n### Sindrom Reye\nAspirin + infeksi virus (influenza, varisela) pada anak → **ensefalopati akut dan perlemakan hati**. Demam anak: parasetamol atau ibuprofen, **bukan aspirin**.\n\n### Interaksi\n{{viz:nsaid-interaksi-banding}}\n\n{{kotak:3}}\n\n### Memilih NSAID untuk pasien\n{{viz:nsaid-pilih-pohon}}\n\n{{tabel:1}}\n\n{{viz:nsaid-pasangan-kasus}}\n\n{{kotak:4}}",
+ "ringkas": [
+  "**GI**: PG pelindung turun → gastropati, tukak, perdarahan. **Ginjal**: GFR turun, retensi garam. **KV**: hipertensi, trombosis (koksib). **Napas**: bronkospasme (AERD).",
+  "**Parasetamol**: efek samping utama **hepatotoksisitas** (NAPQI menghabiskan glutation) → antidotum **N-asetilsistein**.",
+  "**Trimester III**: NSAID → **duktus arteriosus menutup prematur** dan **persalinan memanjang**; pilih parasetamol (soal asam mefenamat 35 minggu).",
+  "**Interaksi**: ACEi/ARB/diuretik (efek antihipertensi turun, AKI), warfarin (perdarahan), litium dan metotreksat (toksisitas), sulfonilurea (hipoglikemia).",
+  "**Pilihan**: gastritis → celecoxib/etoricoxib; tifoid → parasetamol; hipertensi/captopril, lansia dengan lambung → parasetamol; menyetir jauh → ibuprofen; **aspirin** hindari pada anak dengan infeksi virus (Reye)."
+ ],
+ "rantai": [
+  {
+   "langkah": "Dosis terapi: ±90% parasetamol dikonjugasi (glukuronida, sulfat); sedikit menjadi **NAPQI** lalu diikat **glutation**",
+   "kenapa": "aman",
+   "tanya": "Jalur normal?"
+  },
+  {
+   "langkah": "Overdosis: konjugasi jenuh → **NAPQI** menumpuk, **glutation habis**",
+   "kenapa": "alkohol kronik, puasa, penginduksi CYP memperburuk",
+   "tanya": "Apa yang berubah?"
+  },
+  {
+   "langkah": "NAPQI mengikat protein hepatosit → **nekrosis sentrilobular** (ALT/AST melonjak 24–72 jam)",
+   "kenapa": "gagal hati fulminan",
+   "tanya": "Akibat pada organ?"
+  },
+  {
+   "langkah": "Beri **N-asetilsistein** (mengisi ulang glutation); gunakan nomogram Rumack-Matthew",
+   "kenapa": "paling baik <8–10 jam",
+   "tanya": "Terapi?"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Soal 'gastritis + nyeri'** muncul 7× (#1, #8, #22, #26, #33, #37, #44, #55): jawabannya **celecoxib / etoricoxib**. Jika ada 'hipertensi' dan 'lambung' sekaligus (#2, #28, #46) → **parasetamol**."
+  },
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #18, #32, #43** (efek samping utama parasetamol) → **hepatotoksisitas**. Opsi lain (neuro-, nefro-, gastropati, ototoksik) adalah pengecoh."
+  },
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #31, #45, #49, #54** (asam mefenamat pada 35 minggu): pernyataan benar = **(4) persalinan memanjang** (dan **(2) duktus arteriosus menutup prematur** bila tertulis). Pernyataan 'aman', 'ketoprofen sebagai pengganti', dan 'tidak mengganggu kontraksi' semuanya salah."
+  },
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #24, #29, #35, #50, #51** (captopril + ketoprofen): **tekanan darah tetap tinggi** (efek antihipertensi turun) dan **nyeri berkurang** → **(2),(4)**. **Soal #9, #10, #23, #34, #47, #48** (ibuprofen + glibenklamid): **nyeri hilang** dan **hipoglikemia** (obat terdesak dari albumin) → **(1),(3)**."
+  },
+  {
+   "jenis": "ujian",
+   "isi": "**Soal #38, #40, #52** (tifoid, antipiretik): **parasetamol**. **Soal #42** (menyetir jauh, minim efek SSP): **ibuprofen**, bukan indometasin."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Efek samping NSAID menurut sistem organ",
+   "kolom": [
+    "Sistem",
+    "Mekanisme",
+    "Gambaran",
+    "Cara mengurangi"
+   ],
+   "baris": [
+    [
+     "**Saluran cerna**",
+     "PGE₂/PGI₂ turun + iritasi langsung",
+     "Dispepsia, tukak, perdarahan",
+     "Koksib, PPI/misoprostol, hindari bersama steroid"
+    ],
+    [
+     "**Ginjal**",
+     "Vasodilatasi aferen hilang",
+     "GFR turun, edema, hiperkalemia",
+     "Hindari pada dehidrasi, CKD, 'triple whammy'"
+    ],
+    [
+     "**Kardiovaskular**",
+     "PGI₂ turun tanpa TXA₂ turun (koksib); retensi Na⁺",
+     "Hipertensi, infark, stroke, gagal jantung",
+     "Naproxen relatif aman; hindari koksib pada PJK"
+    ],
+    [
+     "**Napas**",
+     "Pengalihan ke leukotrien",
+     "Bronkospasme (Samter)",
+     "Hindari aspirin/NSAID; koksib mungkin ditoleransi"
+    ],
+    [
+     "**Lain**",
+     "-",
+     "Hati (diklofenak), SSP (indometasin), tinitus (salisilat), trombosit",
+     "Pilih obat sesuai profil"
+    ]
+   ]
+  },
+  {
+   "judul": "Memilih obat antinyeri-antipiretik",
+   "kolom": [
+    "Pasien",
+    "Pilihan",
+    "Hindari",
+    "Alasan"
+   ],
+   "baris": [
+    [
+     "Gastritis, nyeri sendi",
+     "**Celecoxib/etoricoxib**",
+     "Asam mefenamat, diklofenak, ketoprofen, piroxicam",
+     "COX-1 lambung tetap bekerja"
+    ],
+    [
+     "Hipertensi berat + lambung + lansia",
+     "**Parasetamol**",
+     "NSAID nonselektif, indometasin",
+     "Tekanan darah dan lambung"
+    ],
+    [
+     "Hipertensi pada captopril",
+     "**Parasetamol**",
+     "Ketoprofen dan NSAID lain",
+     "Efek ACEi diredam"
+    ],
+    [
+     "Tifoid / gangguan GI",
+     "**Parasetamol**",
+     "Aspirin, ibuprofen, diklofenak",
+     "Perdarahan dan perforasi usus"
+    ],
+    [
+     "Hamil 35 minggu",
+     "**Parasetamol**",
+     "Semua NSAID",
+     "Duktus arteriosus, persalinan"
+    ],
+    [
+     "Anak demam virus",
+     "**Parasetamol/ibuprofen**",
+     "Aspirin",
+     "Sindrom Reye"
+    ],
+    [
+     "Harus menyetir jauh",
+     "**Ibuprofen**",
+     "Indometasin, antihistamin sedatif",
+     "Efek SSP"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Mengapa NSAID menyebabkan tukak lambung?",
+   "jawab": "PGE₂/PGI₂ pelindung (mukus, bikarbonat, aliran darah mukosa) turun karena COX-1 diblok, ditambah iritasi langsung oleh asam obat."
+  },
+  {
+   "tanya": "Efek samping utama parasetamol dan antidotumnya?",
+   "jawab": "Hepatotoksisitas (NAPQI menghabiskan glutation); antidotum N-asetilsistein."
+  },
+  {
+   "tanya": "Apa risiko NSAID pada trimester III?",
+   "jawab": "Penutupan prematur duktus arteriosus janin, oligohidramnion, dan persalinan memanjang."
+  },
+  {
+   "tanya": "Mengapa ketoprofen mengurangi efek captopril?",
+   "jawab": "NSAID menghambat prostaglandin vasodilator dan menahan Na⁺/air sehingga tekanan darah tetap tinggi dan risiko AKI naik."
+  },
+  {
+   "tanya": "Kapan aspirin dihindari pada anak?",
+   "jawab": "Saat infeksi virus (influenza, varisela) karena risiko sindrom Reye."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Antidotum parasetamol",
+   "belakang": "N-asetilsistein (mengisi ulang glutation)"
+  },
+  {
+   "depan": "Metabolit toksik parasetamol",
+   "belakang": "NAPQI (via CYP2E1/3A4)"
+  },
+  {
+   "depan": "NSAID + ACEi",
+   "belakang": "Tekanan darah tetap tinggi, risiko AKI"
+  },
+  {
+   "depan": "NSAID + warfarin",
+   "belakang": "Perdarahan (desak protein + antiplatelet + iritasi GI)"
+  },
+  {
+   "depan": "NSAID + litium / metotreksat",
+   "belakang": "Klirens ginjal turun → toksisitas"
+  },
+  {
+   "depan": "NSAID trimester III",
+   "belakang": "Duktus arteriosus menutup prematur; persalinan memanjang"
+  },
+  {
+   "depan": "Aspirin pada anak + virus",
+   "belakang": "Sindrom Reye"
+  },
+  {
+   "depan": "Pilihan antipiretik tifoid",
+   "belakang": "Parasetamol"
+  }
+ ],
+ "istilah": [
+  "napqi",
+  "n-asetilsistein",
+  "sindrom-reye",
+  "aerd",
+  "triple-whammy",
+  "gastropati-nsaid"
+ ],
+ "tautan": [
+  "interaksi-obat-uab",
+  "kardiovaskular",
+  "obat-git"
+ ],
+ "perluDicek": [
+  "⚠️ Sumber: slide kuliah NSAID dan Gout tidak ditemukan di folder; isi disusun dari Katzung 14e bab 36 dan materi farmakologi repo (bab-07 NSAID). Cocokkan dengan slide dosen bila sudah tersedia.",
+  "⚠️ Kunci #54 (asam mefenamat 35 minggu, 'menyebabkan penutupan duktus arteriosus prematur' + 'prolonged labor') disimpulkan (2),(4); pada #31/#45/#49 hanya (4) yang ada sebagai opsi tunggal. Cocokkan dengan kunci resmi.",
+  "⚠️ Kunci #9/#10/#23 (ibuprofen + glibenklamid) disimpulkan (1),(3): nyeri hilang dan hipoglikemia; pernyataan 'gula darah naik' ditolak."
+ ],
+ "visual": [
+  {
+   "id": "nsaid-efek-zona",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-efek-zona.json"
+  },
+  {
+   "id": "nsaid-napqi",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-napqi.json"
+  },
+  {
+   "id": "nsaid-hamil-alur",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-hamil-alur.json"
+  },
+  {
+   "id": "nsaid-interaksi-banding",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-interaksi-banding.json"
+  },
+  {
+   "id": "nsaid-pilih-pohon",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-pilih-pohon.json"
+  },
+  {
+   "id": "nsaid-pasangan-kasus",
+   "tipe": "spec",
+   "file": "content/visual/nsaid-pasangan-kasus.json"
+  }
+ ]
+}
