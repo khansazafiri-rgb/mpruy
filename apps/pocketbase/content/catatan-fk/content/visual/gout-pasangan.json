@@ -1,0 +1,48 @@
+{
+ "id": "gout-pasangan",
+ "jenis": "pasangan",
+ "judul": "Gout: soal ↔ jawaban",
+ "caption": "Sembilan pasangan ini mencakup hampir semua kunci pada soal gout.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "",
+ "cek": [
+  "probenesid",
+  "aspirin"
+ ],
+ "pasangan": [
+  {
+   "a": "**Menurunkan produksi asam urat**",
+   "b": "Alopurinol"
+  },
+  {
+   "a": "**Serangan akut, tanpa penyulit**",
+   "b": "NSAID dosis penuh singkat atau kolkisin"
+  },
+  {
+   "a": "**Interkritikal, urat 10 mg/dL**",
+   "b": "Alopurinol"
+  },
+  {
+   "a": "**Gout + batu ginjal**",
+   "b": "Hindari probenesid"
+  },
+  {
+   "a": "**NSAID yang tidak boleh**",
+   "b": "Aspirin (menaikkan kadar urat)"
+  },
+  {
+   "a": "**Obat hipertensi yang menaikkan urat**",
+   "b": "Tiazid dan diuretik kuat"
+  },
+  {
+   "a": "**Urikase rekombinan**",
+   "b": "Pegloticase (periksa G6PD)"
+  },
+  {
+   "a": "**Mulai alopurinol**",
+   "b": "Profilaksis kolkisin dosis rendah 3–6 bulan"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "nsaid-pasangan-kelas",
+ "jenis": "pasangan",
+ "judul": "Obat ↔ kelas atau sifat khasnya",
+ "caption": "Cocokkan nama obat dengan identitasnya; semuanya pernah dipakai sebagai pilihan jawaban.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "",
+ "cek": [
+  "etoricoxib",
+  "oxaprozin"
+ ],
+ "pasangan": [
+  {
+   "a": "**Aspirin**",
+   "b": "Salisilat; asetilasi COX ireversibel → antiplatelet"
+  },
+  {
+   "a": "**Ibuprofen**",
+   "b": "Propionat; antipiretik anak 5–10 mg/kgBB/kali"
+  },
+  {
+   "a": "**Asam mefenamat**",
+   "b": "Fenamat; dihindari pada trimester III"
+  },
+  {
+   "a": "**Piroxicam**",
+   "b": "Oksikam; t½ panjang, 1×/hari; toksisitas GI tinggi"
+  },
+  {
+   "a": "**Meloksikam**",
+   "b": "Oksikam; cenderung COX-2; tablet 7,5 mg"
+  },
+  {
+   "a": "**Indometasin**",
+   "b": "Asetat; efek SSP (pusing, nyeri kepala); menutup duktus arteriosus bayi prematur"
+  },
+  {
+   "a": "**Etoricoxib**",
+   "b": "Selektif COX-2; lambung lebih aman"
+  },
+  {
+   "a": "**Parasetamol**",
+   "b": "Bukan antiinflamasi; toksik di hati (NAPQI)"
+  }
+ ]
+}

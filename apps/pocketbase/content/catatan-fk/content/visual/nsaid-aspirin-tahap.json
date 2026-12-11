@@ -1,0 +1,52 @@
+{
+ "id": "nsaid-aspirin-tahap",
+ "jenis": "tahap",
+ "judul": "Mengapa aspirin dosis rendah cukup sekali sehari?",
+ "caption": "Geser dari awal sampai hari ke-10. Trombosit tidak punya inti, jadi COX-1 yang telah diasetilasi tidak bisa dibuat ulang.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "Rentang 7–10 hari = umur trombosit.",
+ "cek": [
+  "aspirin",
+  "trombosit",
+  "irreversible"
+ ],
+ "tahap": [
+  {
+   "label": "Jam 0",
+   "judul": "Aspirin meng-asetilasi COX-1 trombosit",
+   "nada": "warn",
+   "butir": [
+    "Ikatan kovalen (ireversibel) pada serin di sisi aktif COX.",
+    "TXA₂ trombosit anjlok dalam hitungan jam."
+   ]
+  },
+  {
+   "label": "Hari 1",
+   "judul": "Aspirin sudah keluar dari tubuh, efek tetap ada",
+   "nada": "bad",
+   "butir": [
+    "t½ aspirin hanya ±15–20 menit, tetapi COX-1 tetap mati.",
+    "Trombosit tanpa inti tidak dapat mensintesis enzim baru."
+   ]
+  },
+  {
+   "label": "Hari 3–5",
+   "judul": "Trombosit baru dari megakariosit perlahan muncul",
+   "nada": "info",
+   "butir": [
+    "Setiap hari ±10% trombosit diganti. Fungsi hemostasis pulih bertahap."
+   ]
+  },
+  {
+   "label": "Hari 7–10",
+   "judul": "Pulih penuh",
+   "nada": "good",
+   "butir": [
+    "Dasar: hentikan aspirin 7–10 hari sebelum operasi elektif.",
+    "NSAID lain bersifat reversibel: efek hilang mengikuti kadar obat (±1 hari)."
+   ]
+  }
+ ]
+}

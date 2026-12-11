@@ -1,0 +1,16 @@
+{
+ "id": "nsaid-ionisasi",
+ "jenis": "simulasi",
+ "judul": "Absorpsi NSAID: asam lemah di lambung yang asam",
+ "caption": "Isi pKa 4,1 (meloksikam) lalu geser pH lambung dari 7 ke 2: bagian tak terion yang bisa menembus membran melonjak. Kaitkan dengan kunci soal meloksikam.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "Nilai pKa: meloksikam ±4,1; ibuprofen ±4,4; aspirin ±3,5.",
+ "cek": [
+  "pKa",
+  "tak terion",
+  "asam lemah"
+ ],
+ "model": "ionisasi"
+}

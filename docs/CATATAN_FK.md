@@ -4,8 +4,8 @@ Memakai fitur yang sama dengan PA dan PK (lihat `CATATAN_PA.md`, `CATATAN_PK.md`
 flashcard, glosarium, dan pencarian. Hak akses sama (FK UNAIR resmi atau admin). Data + konfigurasi, ditambah empat jenis visual baru.
 
 ## Isi
-22 bab (UTB 12 bab No 1–12 = ujian yang sudah dilaksanakan; UAB 10 bab No 13–22 = ujian berikutnya), 850 soal (672 `mcq`, 157 `1234`, 21 `short` tanpa opsi),
-119 visual (7 jenis lama + `pasangan` 18, `skema` 12, `kalkulator` 11, `simulasi` 7), 62 gambar slide (WebP) + 3 gambar soal (PNG).
+23 bab (UTB 12 bab No 1–12 = ujian yang sudah dilaksanakan; UAB 11 bab No 13–23 = ujian berikutnya; bab 23 NSAID & Gout berdiri sendiri), 853 soal (684 `mcq`, 159 `1234`, 10 `short` tanpa opsi; 31 soal bab 23 berkunci `disimpulkan`),
+140 visual (7 jenis lama + `pasangan` 21, `skema` 15, `kalkulator` 12, `simulasi` 8), 62 gambar slide (WebP) + 3 gambar soal (PNG).
 
 ## Alamat
 `/catatan-pa/farmakologi/...` (`bab/:id`, `soal`, `flashcard`, `cari`); API `/api/medcoel/catatan/fk/...`. Daftar bab dikelompokkan UAB dulu lalu UTB.

@@ -312,5 +312,34 @@
    "gtau-vitd",
    "gtau-pasangan"
   ]
+ },
+ "nsaid-dan-gout": {
+  "nsaid-mekanisme-dan-klasifikasi": [
+   "nsaid-asam-arakidonat",
+   "nsaid-cox-banding",
+   "nsaid-klasifikasi",
+   "nsaid-pasangan-kelas",
+   "nsaid-aspirin-tahap",
+   "nsaid-ionisasi",
+   "nsaid-dosis-anak",
+   "nsaid-parasetamol-banding"
+  ],
+  "nsaid-efek-samping-dan-pemilihan": [
+   "nsaid-efek-zona",
+   "nsaid-napqi",
+   "nsaid-hamil-alur",
+   "nsaid-interaksi-banding",
+   "nsaid-pilih-pohon",
+   "nsaid-pasangan-kasus"
+  ],
+  "gout-terapi-akut-dan-jangka-panjang": [
+   "gout-purin-skema",
+   "gout-fase-tahap",
+   "gout-akut-pohon",
+   "gout-obat-banding",
+   "gout-akut-banding",
+   "gout-pasangan",
+   "gout-urat-kurva"
+  ]
  }
 }

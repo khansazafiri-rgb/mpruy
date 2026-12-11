@@ -1,0 +1,88 @@
+{
+ "id": "nsaid-dosis-anak",
+ "jenis": "kalkulator",
+ "judul": "Dosis antipiretik anak dan volume sirup",
+ "caption": "Ubah BB dan dosis mg/kg: lihat dosis sekali minum, dosis harian, dan mL sirup. Ibuprofen 10 mg/kg × 20 kg = 200 mg.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "Dosis rujukan: ibuprofen 5–10 mg/kg tiap 6–8 jam (maks 40 mg/kg/hari); parasetamol 10–15 mg/kg tiap 4–6 jam (maks 75 mg/kg/hari).",
+ "cek": [
+  "mg/kgBB",
+  "ibuprofen"
+ ],
+ "input": [
+  {
+   "k": "d",
+   "l": "Dosis per kali",
+   "v": 10,
+   "u": "mg/kgBB"
+  },
+  {
+   "k": "bb",
+   "l": "Berat badan",
+   "v": 20,
+   "u": "kg"
+  },
+  {
+   "k": "f",
+   "l": "Frekuensi",
+   "v": 3,
+   "u": "kali/hari"
+  },
+  {
+   "k": "c",
+   "l": "Konsentrasi sirup",
+   "v": 20,
+   "u": "mg/mL"
+  }
+ ],
+ "langkah": [
+  {
+   "k": "dk",
+   "l": "Dosis sekali minum",
+   "f": "d*bb",
+   "tampil": "mg/kg × BB",
+   "u": "mg"
+  },
+  {
+   "k": "dh",
+   "l": "Dosis harian",
+   "f": "dk*f",
+   "tampil": "dosis sekali × frekuensi",
+   "u": "mg/hari"
+  },
+  {
+   "k": "mk",
+   "l": "Dosis harian per kgBB",
+   "f": "dh/bb",
+   "tampil": "bandingkan batas 40 mg/kg/hari (ibuprofen)",
+   "u": "mg/kg/hari"
+  }
+ ],
+ "hasil": {
+  "l": "Volume sirup sekali minum",
+  "f": "dk/c",
+  "u": "mL"
+ },
+ "contoh": [
+  {
+   "nama": "Zizi: ibuprofen 10 mg/kg, 20 kg (soal)",
+   "nilai": {
+    "d": 10,
+    "bb": 20,
+    "f": 3,
+    "c": 20
+   }
+  },
+  {
+   "nama": "Parasetamol 15 mg/kg, 12 kg, sirup 24 mg/mL",
+   "nilai": {
+    "d": 15,
+    "bb": 12,
+    "f": 4,
+    "c": 24
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "nsaid-cox-banding",
+ "jenis": "banding",
+ "judul": "COX-1 vs COX-2: dua enzim, dua pekerjaan",
+ "caption": "Semua efek terapi dan efek samping NSAID dapat dibaca dari tabel ini.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "",
+ "cek": [
+  "COX-1",
+  "COX-2"
+ ],
+ "baris": [
+  "Sifat",
+  "Peran fisiologis",
+  "Bila dihambat",
+  "Contoh obat penghambat"
+ ],
+ "panel": [
+  {
+   "judul": "COX-1",
+   "nada": "good",
+   "nilai": [
+    "Konstitutif (selalu ada) di lambung, ginjal, trombosit",
+    "Mukus-bikarbonat lambung, perfusi ginjal (PGE₂/PGI₂), agregasi trombosit (TXA₂)",
+    "Tukak/perdarahan lambung, GFR turun, waktu perdarahan memanjang",
+    "Aspirin (paling kuat), ibuprofen, naproxen, piroxicam, ketorolac"
+   ]
+  },
+  {
+   "judul": "COX-2",
+   "nada": "bad",
+   "nilai": [
+    "Diinduksi sitokin di tempat radang (juga konstitutif di ginjal dan endotel)",
+    "Nyeri, demam, bengkak (PGE₂); PGI₂ endotel vasodilator-antitrombotik",
+    "Nyeri-demam-radang turun, tetapi PGI₂ turun → risiko trombosis dan hipertensi",
+    "Celecoxib, etoricoxib (selektif); meloksikam (cenderung COX-2 pada dosis rendah)"
+   ]
+  }
+ ]
+}

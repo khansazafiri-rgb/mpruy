@@ -1,0 +1,1117 @@
+{
+ "bab": "nsaid-dan-gout",
+ "ujian": "UAB",
+ "judul": "NSAID & Gout",
+ "jumlah": 31,
+ "soal": [
+  {
+   "id": "nsaid-dan-gout-001",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 3,
+   "tipe": "mcq",
+   "subtopik": "nsaid-mekanisme-dan-klasifikasi",
+   "stem": "Nava (45 tahun) meminum Meloksikam 7,5 mg pagi hari saat perut kosong untuk menghilangkan nyeri bekas luka jahitan. Pernyataan yang benar tentang absorpsi Meloksikam adalah:",
+   "opsi": {
+    "A": "Absorpsi Meloksikam akan meningkat karena pH lambung semakin asam",
+    "B": "Absorpsi Meloksikam tidak akan terjadi di lambung karena pH lambung yang semakin asam",
+    "C": "Absorpsi Meloksikam menurun karena tidak ada makanan dalam lambung",
+    "D": "Absorpsi akan menurun karena banyak Meloksikam yang terionisasi pada kondisi tersebut",
+    "E": "Absorpsi Meloksikam akan menurun karena diminum pagi hari"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Absorpsi Meloksikam akan meningkat karena pH lambung semakin asam. Meloksikam adalah asam lemah (pKa ±4). Di lambung yang asam, sebagian besar berada dalam bentuk tak terion yang larut lemak sehingga absorpsinya meningkat. Makanan hanya memperlambat laju absorpsi.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-mekanisme-dan-klasifikasi",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    3
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-002",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 4,
+   "tipe": "mcq",
+   "subtopik": "nsaid-mekanisme-dan-klasifikasi",
+   "stem": "Mekanisme kerja utama obat golongan NSAID adalah:",
+   "opsi": {
+    "A": "Hambatan kerja prostaglandin",
+    "B": "Hambatan kerja enzim siklooksigenase",
+    "C": "Hambatan sintesis faktor kemotaktik",
+    "D": "Hambatan sintesis enzim siklooksigenase",
+    "E": "Hambatan sintesis interleukin-1"
+   },
+   "kunci": "B",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021; Oculus; Cranium. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Hambatan kerja enzim siklooksigenase. NSAID menghambat kerja (aktivitas) enzim COX; bukan menghambat prostaglandin yang sudah jadi dan bukan menghambat sintesis enzimnya.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-mekanisme-dan-klasifikasi",
+   "freq": 4,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    4,
+    19,
+    25,
+    36
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-003",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 5,
+   "tipe": "mcq",
+   "subtopik": "nsaid-mekanisme-dan-klasifikasi",
+   "stem": "Mekanisme kerja obat golongan NSAID adalah:",
+   "opsi": {
+    "A": "Hambatan enzim prostaglandin",
+    "B": "Hambatan enzim fosfolipase A2",
+    "C": "Hambatan enzim siklooksigenase, yaitu COX",
+    "D": "Hambatan reseptor TRPV1",
+    "E": "Hambatan enzim lipooksigenase"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Hambatan enzim siklooksigenase, yaitu COX. NSAID menghambat COX. Fosfolipase A₂ dihambat oleh kortikosteroid; lipooksigenase bukan target NSAID klasik.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-mekanisme-dan-klasifikasi",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    5
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-004",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 6,
+   "tipe": "mcq",
+   "subtopik": "nsaid-mekanisme-dan-klasifikasi",
+   "stem": "Mekanisme kerja NSAID adalah:",
+   "opsi": {
+    "A": "Penghambatan enzim prostaglandin",
+    "B": "Penghambatan reseptor TRPV1",
+    "C": "Penghambatan enzim fosfolipase A2",
+    "D": "Penghambatan enzim lipooksigenase",
+    "E": "Penghambatan enzim siklooksigenase, yaitu COX"
+   },
+   "kunci": "E",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Penghambatan enzim siklooksigenase, yaitu COX. Mekanisme NSAID: penghambatan enzim siklooksigenase (COX) sehingga prostaglandin turun.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-mekanisme-dan-klasifikasi",
+   "freq": 2,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    6,
+    20
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-005",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 39,
+   "tipe": "mcq",
+   "subtopik": "nsaid-mekanisme-dan-klasifikasi",
+   "stem": "Mekanisme kerja utama obat golongan NSAID adalah:",
+   "opsi": {
+    "A": "Menghambat kerja enzim siklooksigenase, yaitu COX",
+    "B": "Menghambat reseptor opioid mu secara langsung",
+    "C": "Menghambat sintesis enzim fosfolipase A2",
+    "D": "Meningkatkan produksi leukotrien secara langsung",
+    "E": "Menghambat pelepasan histamin dari sel mast"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Cranium. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Menghambat kerja enzim siklooksigenase, yaitu COX. NSAID menghambat COX. Opioid bekerja di reseptor mu; PLA₂ dihambat kortikosteroid.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-mekanisme-dan-klasifikasi",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    39
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-006",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 41,
+   "tipe": "mcq",
+   "subtopik": "nsaid-mekanisme-dan-klasifikasi",
+   "stem": "Mekanisme kerja utama dari obat golongan NSAID adalah:",
+   "opsi": {
+    "A": "Menghambat aktivasi/kerja enzim siklooksigenase",
+    "B": "Menghambat sintesis enzim siklooksigenase",
+    "C": "Menghambat reseptor prostaglandin E2",
+    "D": "Menghambat enzim lipooksigenase",
+    "E": "Menghambat kanal natrium voltage-gated"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Cranium. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Menghambat aktivasi/kerja enzim siklooksigenase. Yang dihambat adalah aktivitas enzim COX yang sudah ada, bukan pembentukan enzimnya atau reseptor prostaglandin.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-mekanisme-dan-klasifikasi",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    41
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-007",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 7,
+   "tipe": "mcq",
+   "subtopik": "nsaid-mekanisme-dan-klasifikasi",
+   "stem": "Xeno (28 tahun) mengeluh nyeri kepala setelah pulang dari sawah pada siang hari. TD dan tanda vital normal serta tidak ada riwayat benturan atau luka. Pernyataan yang benar tentang penggunaan NSAID pada kasus ini adalah:",
+   "opsi": {
+    "A": "NSAID tidak akan memberikan efek terapi karena tidak ada luka",
+    "B": "NSAID akan memperberat rasa nyeri kepala karena terjadi vasodilatasi berlebihan",
+    "C": "NSAID dapat menghilangkan keluhan nyeri kepala akibat vasodilatasi karena paparan sinar matahari",
+    "D": "NSAID hanya dapat digunakan bila terjadi pelepasan fosfolipid",
+    "E": "NSAID akan menyebabkan penurunan tekanan darah pada pasien"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: NSAID dapat menghilangkan keluhan nyeri kepala akibat vasodilatasi karena paparan sinar matahari. Prostaglandin menyebabkan vasodilatasi dan sensitisasi nyeri; NSAID menurunkannya sehingga nyeri kepala akibat vasodilatasi (paparan matahari) mereda walau tidak ada luka.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-mekanisme-dan-klasifikasi",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    7
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-008",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 21,
+   "tipe": "mcq",
+   "subtopik": "nsaid-mekanisme-dan-klasifikasi",
+   "stem": "Zizi (berat badan 20 kg) mengalami demam tinggi dan diberikan antipiretik ibuprofen dengan dosis 10 mg/kgBB/kali. Berapakah dosis sekali minum yang tepat?",
+   "opsi": {
+    "A": "50 mg",
+    "B": "100 mg",
+    "C": "200 mg",
+    "D": "400 mg",
+    "E": "500 mg"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Sternum. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: 200 mg. 10 mg/kgBB × 20 kg = 200 mg per kali minum.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-mekanisme-dan-klasifikasi",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    21
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-009",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 53,
+   "tipe": "mcq",
+   "subtopik": "nsaid-mekanisme-dan-klasifikasi",
+   "stem": "Obat antiinflamasi nonsteroid yang bekerja secara selektif menghambat enzim COX-2 adalah:",
+   "opsi": {
+    "A": "Celecoxib",
+    "B": "Ibuprofen",
+    "C": "Asam mefenamat",
+    "D": "Piroxicam",
+    "E": "Indometasin"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Neuron. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Celecoxib. Celecoxib dan etoricoxib adalah NSAID selektif COX-2; lainnya nonselektif.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-mekanisme-dan-klasifikasi",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    53
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-010",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 1,
+   "tipe": "mcq",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Nava (32 tahun) mengeluh nyeri lengan kanan karena terbentur pintu. Ia memiliki riwayat gastritis. Pilihan obat antinyeri yang paling tepat adalah:",
+   "opsi": {
+    "A": "Asam mefenamat",
+    "B": "Natrium diklofenak",
+    "C": "Kalium diklofenak",
+    "D": "Ketoprofen",
+    "E": "Celecoxib"
+   },
+   "kunci": "E",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021; Oculus; Cranium. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Celecoxib. Pada gastritis pilih NSAID selektif COX-2 (celecoxib) yang tidak menghambat COX-1 pelindung lambung; keempat lainnya nonselektif.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 3,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    1,
+    22,
+    33
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-011",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 2,
+   "tipe": "mcq",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Xeno (70 tahun) datang dengan nyeri punggung bawah sejak 2 hari lalu. TD 180/110 mmHg dan memiliki riwayat iritasi lambung. Obat yang paling sesuai adalah:",
+   "opsi": {
+    "A": "Natrium diklofenak",
+    "B": "Ketoprofen",
+    "C": "Asam mefenamat",
+    "D": "Parasetamol",
+    "E": "Indometasin"
+   },
+   "kunci": "D",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Parasetamol. NSAID menaikkan tekanan darah dan melukai lambung; pada hipertensi berat dengan iritasi lambung pilih parasetamol.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    2
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-012",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 28,
+   "tipe": "mcq",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Xeno (70 tahun) menderita nyeri punggung bawah sejak 2 hari lalu dengan tekanan darah 180/100 mmHg dan riwayat iritasi lambung. Obat yang tepat untuk mengatasi nyeri adalah:",
+   "opsi": {
+    "A": "Meloksikam",
+    "B": "Parasetamol",
+    "C": "Ketoprofen",
+    "D": "Indometasin",
+    "E": "Asam mefenamat"
+   },
+   "kunci": "B",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Oculus; Neuron. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Parasetamol. Hipertensi dan iritasi lambung menghindarkan NSAID; parasetamol tidak mengiritasi lambung dan tidak menaikkan tekanan darah.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 2,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    28,
+    46
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-013",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 44,
+   "tipe": "mcq",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Xeno (70 tahun) mengeluh nyeri punggung bawah dan memiliki riwayat masalah gaster. Obat antinyeri yang lebih aman untuk lambung adalah:",
+   "opsi": {
+    "A": "Meloksikam",
+    "B": "Celecoxib",
+    "C": "Asam mefenamat",
+    "D": "Indometasin",
+    "E": "Piroxicam"
+   },
+   "kunci": "B",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Neuron. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Celecoxib. Celecoxib selektif COX-2 sehingga lebih aman untuk lambung dibanding NSAID nonselektif.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    44
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-014",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 8,
+   "tipe": "mcq",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Pilihan obat NSAID yang paling aman untuk penderita dengan keluhan nyeri lutut disertai riwayat gastritis adalah:",
+   "opsi": {
+    "A": "Celecoxib",
+    "B": "Natrium diklofenak",
+    "C": "Piroxicam",
+    "D": "Asam mefenamat",
+    "E": "Ibuprofen"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Celecoxib. Celecoxib (selektif COX-2) paling aman untuk lambung.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    8
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-015",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 26,
+   "tipe": "mcq",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Obat NSAID golongan COX-2 selektif yang paling aman untuk penderita dengan keluhan nyeri lutut disertai riwayat gastritis adalah:",
+   "opsi": {
+    "A": "Piroxicam",
+    "B": "Ibuprofen",
+    "C": "Etoricoxib",
+    "D": "Asam mefenamat",
+    "E": "Natrium diklofenak"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Oculus; Cranium; Neuron. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Etoricoxib. Etoricoxib adalah NSAID selektif COX-2; lainnya nonselektif.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 3,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    26,
+    37,
+    55
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-016",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 9,
+   "tipe": "1234",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Xeno (56 tahun) mengeluh nyeri lutut kanan sejak beberapa minggu dengan tanda radang akut. Ia juga memiliki riwayat DM dan rutin mengonsumsi glibenclamide (sulfonilurea), gula darah acak 130 mg/dL. Apabila Xeno diberi ibuprofen untuk menghilangkan rasa nyeri, maka yang dapat terjadi adalah: (1) Rasa nyeri pada lutut hilang (2) Kadar gula darah acak naik (3) Hipoglikemia (4) Rasa nyeri hilang dan sangat aman",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "B",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021; Oculus; Cranium; Neuron. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: (1), (3). Ibuprofen meredakan nyeri (1). Ibuprofen berikatan protein plasma tinggi dan menggeser sulfonilurea dari albumin → kadar bebas naik → hipoglikemia (3). Gula darah tidak naik (2) dan tidak 'sangat aman' (4).",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 6,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    9,
+    10,
+    23,
+    34,
+    47,
+    48
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-017",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 18,
+   "tipe": "mcq",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Zizi (2 tahun) dibawa ibunya ke dokter, didiagnosis observasi febris, dan mendapat terapi Parasetamol. Efek samping utama yang perlu diwaspadai dari Parasetamol adalah:",
+   "opsi": {
+    "A": "Neurotoksisitas",
+    "B": "Gastropati",
+    "C": "Nefrotoksisitas",
+    "D": "Hepatotoksisitas",
+    "E": "Limfadenopati"
+   },
+   "kunci": "D",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021; Cranium. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Hepatotoksisitas. Parasetamol dimetabolisme sebagian menjadi NAPQI yang menghabiskan glutation; efek samping utamanya hepatotoksisitas.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 3,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    18,
+    32,
+    43
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-018",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 24,
+   "tipe": "1234",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Seseorang mengeluhkan nyeri pada lututnya. Ia memiliki riwayat hipertensi dan rutin mengonsumsi Captopril. Untuk menghilangkan nyeri sendinya, ia meminum Ketoprofen. Hal yang akan terjadi adalah: (1) Tekanan darah turun secara mendadak (2) Tekanan darah tetap tinggi (3) Nyeri sendi semakin parah (4) Nyeri sendi berkurang",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Oculus; Cranium; Neuron. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4). Ketoprofen mengurangi nyeri (4) tetapi menghambat prostaglandin vasodilator dan menahan Na⁺/air sehingga efek antihipertensi captopril terganggu: tekanan darah tetap tinggi (2).",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 3,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    24,
+    35,
+    51
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-019",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 29,
+   "tipe": "1234",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Seorang pasien penderita hipertensi rutin mengonsumsi captopril, lalu datang karena mengeluh nyeri lutut dan diberikan ketoprofen. Efek yang terjadi adalah: (1) Menurunkan tekanan darah (2) Meningkatkan tekanan darah (efek antihipertensi menurun) (3) Nyeri lutut tidak hilang (4) Nyeri lutut berkurang dan hilang",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Oculus; Neuron. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4). Nyeri berkurang (4) sementara efek antihipertensi captopril berkurang sehingga tekanan darah naik (2).",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 2,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    29,
+    50
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-020",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 31,
+   "tipe": "1234",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Nava (hamil 35 minggu) mengeluh nyeri punggung bawah dan menanyakan penggunaan asam mefenamat. Pernyataan yang benar mengenai penggunaan asam mefenamat pada kondisi tersebut adalah: (1) Penggunaan asam mefenamat sangat aman bagi janin (2) Asam mefenamat dapat diganti dengan ketoprofen karena tidak menyebabkan penutupan duktus arteriosus janin (3) Asam mefenamat dapat diganti dengan ketoprofen karena tidak mengganggu kontraksi uterus (4) Penggunaan asam mefenamat berisiko menyebabkan persalinan memanjang (prolonged labor) akibat penurunan kontraksi uterus",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "D",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Oculus; Neuron. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: (4) saja. Semua NSAID, termasuk ketoprofen, menutup duktus arteriosus janin dan menekan kontraksi rahim. Hanya pernyataan (4) benar.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 3,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    31,
+    45,
+    49
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-021",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 54,
+   "tipe": "1234",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Efek penggunaan asam mefenamat pada Nava dengan usia kehamilan 35 minggu adalah: (1) Asam mefenamat tidak memengaruhi kandungan (2) Asam mefenamat menyebabkan penutupan duktus arteriosus prematur (3) Asam mefenamat meningkatkan kontraksi uterus (4) Asam mefenamat menyebabkan prolonged labor",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Neuron. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4). NSAID menghambat PGE₂ sehingga duktus arteriosus menutup prematur (2) dan kontraksi uterus berkurang → persalinan memanjang (4).",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    54
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-022",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 38,
+   "tipe": "mcq",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Seorang pasien didiagnosis demam tifoid dengan gangguan saluran cerna. Obat antipiretik yang paling tepat dipakai untuk mengobati demam tersebut adalah:",
+   "opsi": {
+    "A": "Ibuprofen",
+    "B": "Parasetamol",
+    "C": "Obat herbal",
+    "D": "Diklofenak",
+    "E": "Asam mefenamat"
+   },
+   "kunci": "B",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Cranium; Neuron. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Parasetamol. Pada tifoid dengan gangguan saluran cerna, hindari NSAID dan aspirin (risiko perdarahan/perforasi); pilih parasetamol.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 3,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    38,
+    40,
+    52
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-023",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 42,
+   "tipe": "mcq",
+   "subtopik": "nsaid-efek-samping-dan-pemilihan",
+   "stem": "Seorang pasien meminta obat antiinflamasi golongan NSAID yang tidak mengganggu aktivitas mengemudi jarak jauh (tidak menimbulkan efek sedasi/pusing SSP yang dominan). Obat yang paling sesuai adalah:",
+   "opsi": {
+    "A": "Ibuprofen",
+    "B": "Indometasin",
+    "C": "Promethazine",
+    "D": "Diazepam",
+    "E": "Diphenhydramine"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Cranium. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Ibuprofen. Ibuprofen minim efek SSP; indometasin sering menimbulkan pusing/nyeri kepala, sedangkan prometazin, diazepam, dan difenhidramin sedatif.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#nsaid-efek-samping-dan-pemilihan",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    42
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-024",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 11,
+   "tipe": "1234",
+   "subtopik": "gout-terapi-akut-dan-jangka-panjang",
+   "stem": "Xeno (36 tahun) datang dengan keluhan nyeri pada pangkal ibu jari kaki kanan disertai bengkak, kemerahan, dan nyeri tekan tanpa riwayat trauma. Kadar asam urat 9,2 mg/dL. Tatalaksana yang dipilih adalah: (1) Allopurinol (2) NSAID dosis besar dalam waktu singkat (3) Kortikosteroid dosis besar (4) Kolkisin",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4). Serangan akut diobati dengan antiradang: NSAID dosis besar singkat (2) dan kolkisin (4). Alopurinol tidak untuk serangan akut.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#gout-terapi-akut-dan-jangka-panjang",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    11
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-025",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 12,
+   "tipe": "mcq",
+   "subtopik": "gout-terapi-akut-dan-jangka-panjang",
+   "stem": "Nava (34 tahun) menderita gout artritis 1 minggu lalu. Pada pemeriksaan fisik sudah tidak didapatkan tanda radang sendi akut, namun kadar asam urat 10 mg/dL. Pilihan obat yang tepat adalah:",
+   "opsi": {
+    "A": "Allopurinol",
+    "B": "Metilprednisolon",
+    "C": "Glukosamin",
+    "D": "Ibuprofen",
+    "E": "Kolkisin"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021; Oculus. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Allopurinol. Fase interkritikal dengan hiperurisemia: turunkan produksi urat dengan alopurinol (profilaksis kolkisin menyertai bila perlu).",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#gout-terapi-akut-dan-jangka-panjang",
+   "freq": 2,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    12,
+    30
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-026",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 13,
+   "tipe": "1234",
+   "subtopik": "gout-terapi-akut-dan-jangka-panjang",
+   "stem": "Xeno datang dengan nyeri di daerah pangkal ibu jari kaki kanan sejak 2 hari disertai tanda radang sendi akut tanpa riwayat trauma. Kadar asam urat beberapa minggu lalu 9,8 mg/dL. Pilihan obat yang rasional adalah: (1) Allopurinol (2) Ketoprofen (3) Parasetamol (4) Kolkisin",
+   "opsi": {
+    "A": "(1), (2), (3)",
+    "B": "(1), (3)",
+    "C": "(2), (4)",
+    "D": "(4) saja",
+    "E": "(1), (2), (3), (4)"
+   },
+   "kunci": "C",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: (2), (4). Serangan akut: NSAID (ketoprofen) dan kolkisin. Parasetamol tidak antiradang; alopurinol bukan obat serangan akut.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#gout-terapi-akut-dan-jangka-panjang",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    13
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-027",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 14,
+   "tipe": "mcq",
+   "subtopik": "gout-terapi-akut-dan-jangka-panjang",
+   "stem": "Xeno (60 tahun) datang dengan nyeri dan bengkak pada jempol kaki kiri saat bangun pagi, suka mengonsumsi jeroan, dan memiliki riwayat gastritis. TD 140/90 mmHg, suhu 37 C, jempol kaki kiri bengkak, panas, kemerahan, serum uric acid 10 mg/dL. Diagnosis gout artritis akut. Obat yang paling tepat adalah:",
+   "opsi": {
+    "A": "Allopurinol",
+    "B": "Sulfinpirazon",
+    "C": "Probenesid",
+    "D": "Meloksikam",
+    "E": "Parasetamol"
+   },
+   "kunci": "D",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Meloksikam. Serangan akut perlu obat antiradang; dari pilihan yang ada hanya meloksikam (NSAID cenderung COX-2, lebih ramah lambung). Alopurinol, sulfinpirazon, probenesid menurunkan urat, bukan untuk serangan.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#gout-terapi-akut-dan-jangka-panjang",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    14
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-028",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 15,
+   "tipe": "mcq",
+   "subtopik": "gout-terapi-akut-dan-jangka-panjang",
+   "stem": "Obat antigout yang bekerja dengan menurunkan produksi asam urat adalah:",
+   "opsi": {
+    "A": "Allopurinol",
+    "B": "Sulfinpirazon",
+    "C": "Indometasin",
+    "D": "Kolkisin",
+    "E": "Probenesid"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Allopurinol. Alopurinol menghambat xantin oksidase; sulfinpirazon dan probenesid meningkatkan ekskresi (urikosurik).",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#gout-terapi-akut-dan-jangka-panjang",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    15
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-029",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 16,
+   "tipe": "mcq",
+   "subtopik": "gout-terapi-akut-dan-jangka-panjang",
+   "stem": "Xeno mengalami hiperurisemia dan juga menderita batu ginjal. Obat untuk menurunkan kadar asam urat yang harus dihindari adalah:",
+   "opsi": {
+    "A": "Probenesid",
+    "B": "Asam mefenamat",
+    "C": "Allopurinol",
+    "D": "Deksametason",
+    "E": "Ibuprofen"
+   },
+   "kunci": "A",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Probenesid. Probenesid (urikosurik) menaikkan ekskresi urat di urin sehingga memperburuk batu ginjal.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#gout-terapi-akut-dan-jangka-panjang",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    16
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-030",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 17,
+   "tipe": "mcq",
+   "subtopik": "gout-terapi-akut-dan-jangka-panjang",
+   "stem": "Nava (50 tahun) datang dengan nyeri persendian terutama kaki setelah makan emping dan didiagnosis gout artritis. Obat NSAID yang TIDAK dapat diberikan adalah:",
+   "opsi": {
+    "A": "Natrium diklofenak",
+    "B": "Aspirin",
+    "C": "Oxaprozin",
+    "D": "Indometasin",
+    "E": "Naproxen"
+   },
+   "kunci": "B",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI 2016-2021. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Aspirin. Aspirin (salisilat dosis rendah) menghambat ekskresi urat sehingga menaikkan kadar asam urat; NSAID lain boleh.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#gout-terapi-akut-dan-jangka-panjang",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    17
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  },
+  {
+   "id": "nsaid-dan-gout-031",
+   "bab": "nsaid-dan-gout",
+   "ujian": "UAB",
+   "nomorAsli": 27,
+   "tipe": "mcq",
+   "subtopik": "gout-terapi-akut-dan-jangka-panjang",
+   "stem": "Obat pilihan yang tepat untuk terapi gout artritis akut adalah:",
+   "opsi": {
+    "A": "Allopurinol",
+    "B": "Probenesid",
+    "C": "Sulfinpirazon",
+    "D": "Meloksikam",
+    "E": "Parasetamol"
+   },
+   "kunci": "D",
+   "status_kunci": "disimpulkan",
+   "sumberKunci": "Kunci disimpulkan dari farmakologi baku (Katzung 14e bab 36); tabulasi tidak memuat kunci. Soal dari UAB 1 FARMAKOLOGI Oculus. Mohon dicocokkan dengan kunci dosen.",
+   "pembahasan": {
+    "benar": "Jawaban: Meloksikam. Terapi akut = antiradang (NSAID, kolkisin, kortikosteroid); meloksikam adalah NSAID.",
+    "opsi": {}
+   },
+   "tautanBagian": "nsaid-dan-gout#gout-terapi-akut-dan-jangka-panjang",
+   "freq": 1,
+   "idDuplikat": [],
+   "nomorTabulasi": [
+    27
+   ],
+   "qcKunci": {
+    "hasil": "disimpulkan",
+    "catatan": "Kunci dibuat oleh Claude dari penalaran farmakologi; belum dicocokkan dengan slide/kunci resmi.",
+    "usulan": "",
+    "diperiksa": "2026-12-11"
+   }
+  }
+ ]
+}

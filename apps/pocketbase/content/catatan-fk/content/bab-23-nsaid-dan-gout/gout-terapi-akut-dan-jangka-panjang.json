@@ -1,0 +1,247 @@
+{
+ "id": "gout-terapi-akut-dan-jangka-panjang",
+ "judul": "Gout: patofisiologi, terapi serangan akut, dan terapi jangka panjang",
+ "slides": [],
+ "soal": [
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  27
+ ],
+ "pemicu": "Mengapa pasien dengan jempol kaki yang sedang bengkak, merah, dan nyeri tidak diberi alopurinol meskipun kadar asam uratnya 9,8 mg/dL, sedangkan pasien lain dengan sendi tenang tetapi urat 10 mg/dL justru wajib diberi alopurinol?",
+ "dariNol": "**Gout** adalah radang sendi akibat **kristal monosodium urat (MSU)**. Manusia tidak punya enzim **urikase**, sehingga **asam urat** adalah produk akhir **purin** (jeroan, emping, seafood, bir). Asam urat dibentuk dari hipoksantin → xantin oleh **xantin oksidase**, lalu dikeluarkan ginjal; ±90% pasien mengeluarkan urat terlalu sedikit (reabsorpsi URAT1). Bila kadar urat melewati ±6,8 mg/dL, kristal mengendap di sendi yang dingin dan asam (sendi **MTP-1**, 'podagra'), difagosit neutrofil dan makrofag, mengaktifkan **inflamasom NLRP3 → IL-1β** dan menimbulkan serangan akut.\n\nKarena itu terapi dibagi dua: **saat serangan** yang diobati adalah **radangnya** (NSAID, kolkisin, kortikosteroid), bukan kadar urat. **Di antara serangan** barulah **kadar urat** diturunkan (alopurinol, febuksostat, probenesid, pegloticase) dengan target <6 mg/dL, disertai profilaksis kolkisin agar tidak memicu serangan baru.",
+ "standar": "### Patofisiologi\n{{viz:gout-purin-skema}}\n\n{{viz:gout-urat-kurva}}\n\n{{viz:gout-fase-tahap}}\n\n### Serangan akut: obati radang\n{{viz:gout-akut-banding}}\n\n{{kotak:0}}\n\n### Jangka panjang: turunkan urat\n{{viz:gout-obat-banding}}\n\n{{tabel:0}}\n\n{{rantai:0}}\n\n{{kotak:1}}\n\n### Pilih obat menurut keadaan pasien\n{{viz:gout-akut-pohon}}\n\n### Hindari ini pada gout\n{{tabel:1}}\n\n{{viz:gout-pasangan}}\n\n{{kotak:2}}",
+ "ringkas": [
+  "**Serangan akut** → **NSAID dosis penuh singkat**, **kolkisin**, atau **kortikosteroid** (bukan alopurinol).",
+  "**Alopurinol** = inhibitor xantin oksidase → **menurunkan produksi** asam urat; untuk **interkritikal** (urat tinggi, sendi tenang). Febuksostat: sama, non-purin.",
+  "**Probenesid** = urikosurik (blok URAT1) → **kontraindikasi batu ginjal**. **Pegloticase** = urikase rekombinan (periksa G6PD).",
+  "**Hindari**: **aspirin** (urat naik), **tiazid** dan diuretik kuat; alkohol, jeroan, fruktosa.",
+  "Memulai penurun urat → beri **profilaksis kolkisin** 3–6 bulan untuk mencegah serangan akibat mobilisasi kristal."
+ ],
+ "rantai": [
+  {
+   "langkah": "Purin → hipoksantin → xantin → **asam urat** (oleh **xantin oksidase**)",
+   "kenapa": "target alopurinol/febuksostat",
+   "tanya": "Dari mana urat dibuat?"
+  },
+  {
+   "langkah": "Urat >6,8 mg/dL dan sendi dingin/asam → **kristal MSU** mengendap",
+   "kenapa": "podagra: MTP-1",
+   "tanya": "Mengapa kristal?"
+  },
+  {
+   "langkah": "Neutrofil memfagosit kristal → **NLRP3 → IL-1β** → radang akut",
+   "kenapa": "kolkisin mengganggu migrasi neutrofil",
+   "tanya": "Mengapa nyeri?"
+  },
+  {
+   "langkah": "Di antara serangan: **turunkan urat <6 mg/dL** + **profilaksis kolkisin**",
+   "kenapa": "mencegah tofus dan batu",
+   "tanya": "Apa tujuan jangka panjang?"
+  }
+ ],
+ "kotak": [
+  {
+   "jenis": "ujian",
+   "isi": "**Serangan akut** (#11, #13, #14, #27): NSAID dosis penuh singkat dan/atau kolkisin; alopurinol, probenesid, sulfinpirazon, parasetamol **bukan** pilihan. Pada #14 (gastritis, TD 140/90) pilihan tersedia adalah **meloksikam**."
+  },
+  {
+   "jenis": "ujian",
+   "isi": "**Interkritikal, urat 10 mg/dL** (#12, #30) → **alopurinol**. **'Menurunkan produksi asam urat'** (#15) → **alopurinol**. **Batu ginjal** (#16) → hindari **probenesid**."
+  },
+  {
+   "jenis": "ujian",
+   "isi": "**NSAID yang TIDAK boleh pada gout** (#17) → **aspirin**. Diklofenak, indometasin, naproxen, oxaprozin boleh."
+  }
+ ],
+ "tabel": [
+  {
+   "judul": "Obat gout: kelas, mekanisme, kewaspadaan",
+   "kolom": [
+    "Obat",
+    "Kelas/mekanisme",
+    "Dipakai untuk",
+    "Waspada"
+   ],
+   "baris": [
+    [
+     "**NSAID** (indometasin, naproxen, meloksikam)",
+     "Hambat COX",
+     "Serangan akut",
+     "Lambung, ginjal; **bukan aspirin**"
+    ],
+    [
+     "**Kolkisin**",
+     "Mengikat tubulin → neutrofil dan inflamasom terganggu",
+     "Serangan akut dini; profilaksis",
+     "Diare, mual; dosis tinggi toksik; interaksi CYP3A4"
+    ],
+    [
+     "**Kortikosteroid**",
+     "Hambat PLA₂ dan sitokin",
+     "Akut bila NSAID/kolkisin dikontraindikasikan",
+     "Hiperglikemia, retensi cairan"
+    ],
+    [
+     "**Alopurinol**",
+     "Hambat xantin oksidase",
+     "Jangka panjang (menurunkan produksi urat)",
+     "Ruam, SJS (HLA-B*58:01); azatioprin/6-MP"
+    ],
+    [
+     "**Febuksostat**",
+     "Hambat xantin oksidase non-purin",
+     "Intoleran alopurinol",
+     "Kardiovaskular, hati"
+    ],
+    [
+     "**Probenesid / sulfinpirazon**",
+     "Urikosurik: hambat URAT1",
+     "Underekskresi",
+     "**Batu ginjal = kontraindikasi**; GFR rendah"
+    ],
+    [
+     "**Pegloticase**",
+     "Urikase rekombinan",
+     "Refrakter, tofus berat",
+     "Anafilaksis, G6PD"
+    ]
+   ]
+  },
+  {
+   "judul": "Obat yang menaikkan asam urat",
+   "kolom": [
+    "Obat",
+    "Mekanisme",
+    "Konsekuensi"
+   ],
+   "baris": [
+    [
+     "**Aspirin dosis rendah**",
+     "Bersaing di sekresi tubulus",
+     "Urat naik; **NSAID yang tidak boleh pada gout** (#17)"
+    ],
+    [
+     "**Tiazid, diuretik kuat**",
+     "Deplesi volume + bersaing OAT",
+     "Urat naik, serangan gout"
+    ],
+    [
+     "**Niasin, pirazinamid, etambutol, siklosporin**",
+     "Ekskresi urat turun",
+     "Hiperurisemia"
+    ]
+   ]
+  }
+ ],
+ "cekDiri": [
+  {
+   "tanya": "Apa obat serangan gout akut?",
+   "jawab": "NSAID dosis penuh singkat (indometasin, naproxen, meloksikam), kolkisin, atau kortikosteroid."
+  },
+  {
+   "tanya": "Mengapa alopurinol tidak diberikan saat serangan akut?",
+   "jawab": "Ia menurunkan kadar urat tetapi tidak meredakan radang, dan mobilisasi kristal dapat memicu atau memperpanjang serangan."
+  },
+  {
+   "tanya": "Obat gout yang menurunkan produksi asam urat?",
+   "jawab": "Alopurinol (dan febuksostat), inhibitor xantin oksidase."
+  },
+  {
+   "tanya": "Mengapa probenesid dihindari pada batu ginjal?",
+   "jawab": "Ia meningkatkan ekskresi urat di urin sehingga memperbesar risiko batu asam urat."
+  },
+  {
+   "tanya": "NSAID mana yang tidak boleh pada gout?",
+   "jawab": "Aspirin, karena menaikkan kadar asam urat."
+  }
+ ],
+ "flashcard": [
+  {
+   "depan": "Alopurinol: mekanisme",
+   "belakang": "Inhibitor xantin oksidase → produksi urat turun"
+  },
+  {
+   "depan": "Probenesid: mekanisme",
+   "belakang": "Urikosurik: blok URAT1; kontraindikasi batu ginjal"
+  },
+  {
+   "depan": "Kolkisin: mekanisme",
+   "belakang": "Mengikat tubulin → menghambat migrasi neutrofil; diare efek samping"
+  },
+  {
+   "depan": "Pegloticase",
+   "belakang": "Urikase rekombinan; urat → alantoin; periksa G6PD"
+  },
+  {
+   "depan": "Hiperurisemia: batas larut",
+   "belakang": "±6,8 mg/dL; target terapi <6 mg/dL"
+  },
+  {
+   "depan": "Hindari pada gout",
+   "belakang": "Aspirin, tiazid, diuretik kuat"
+  },
+  {
+   "depan": "Memulai alopurinol",
+   "belakang": "Profilaksis kolkisin 3–6 bulan"
+  }
+ ],
+ "istilah": [
+  "gout",
+  "xantin-oksidase",
+  "urikosurik",
+  "kolkisin",
+  "pegloticase",
+  "tofus"
+ ],
+ "tautan": [
+  "interaksi-obat-uab",
+  "obat-endokrin#kortikosteroid-pemilihan-klinis"
+ ],
+ "perluDicek": [
+  "⚠️ Sumber: slide kuliah NSAID dan Gout tidak ditemukan di folder; isi disusun dari Katzung 14e bab 36 dan materi farmakologi repo (bab-07 NSAID). Cocokkan dengan slide dosen bila sudah tersedia.",
+  "⚠️ Memulai obat penurun urat saat serangan: pedoman ACR 2020 membolehkan; kunci ujian 'alopurinol bukan obat serangan akut' tetap dipakai pada soal tabulasi.",
+  "⚠️ Soal #11 (NSAID dan kortikosteroid dosis besar bersamaan dengan kolkisin) tidak punya opsi (2),(3),(4); kunci disimpulkan (2),(4)."
+ ],
+ "visual": [
+  {
+   "id": "gout-purin-skema",
+   "tipe": "spec",
+   "file": "content/visual/gout-purin-skema.json"
+  },
+  {
+   "id": "gout-urat-kurva",
+   "tipe": "spec",
+   "file": "content/visual/gout-urat-kurva.json"
+  },
+  {
+   "id": "gout-fase-tahap",
+   "tipe": "spec",
+   "file": "content/visual/gout-fase-tahap.json"
+  },
+  {
+   "id": "gout-akut-banding",
+   "tipe": "spec",
+   "file": "content/visual/gout-akut-banding.json"
+  },
+  {
+   "id": "gout-obat-banding",
+   "tipe": "spec",
+   "file": "content/visual/gout-obat-banding.json"
+  },
+  {
+   "id": "gout-akut-pohon",
+   "tipe": "spec",
+   "file": "content/visual/gout-akut-pohon.json"
+  },
+  {
+   "id": "gout-pasangan",
+   "tipe": "spec",
+   "file": "content/visual/gout-pasangan.json"
+  }
+ ]
+}

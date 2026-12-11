@@ -1,0 +1,56 @@
+{
+ "id": "nsaid-parasetamol-banding",
+ "jenis": "banding",
+ "judul": "Parasetamol vs ibuprofen vs aspirin",
+ "caption": "Parasetamol hanya 'setengah NSAID': ia menurunkan nyeri dan demam, tetapi tidak meredam radang.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "",
+ "cek": [
+  "parasetamol",
+  "hepatotoksik"
+ ],
+ "baris": [
+  "Analgesik/antipiretik",
+  "Antiinflamasi",
+  "Lambung",
+  "Trombosit",
+  "Toksisitas utama"
+ ],
+ "panel": [
+  {
+   "judul": "Parasetamol",
+   "nada": "good",
+   "nilai": [
+    "Ya",
+    "Hampir tidak ada",
+    "Aman",
+    "Tidak memengaruhi",
+    "Hati (overdosis, NAPQI)"
+   ]
+  },
+  {
+   "judul": "Ibuprofen",
+   "nada": "info",
+   "nilai": [
+    "Ya",
+    "Ya (dosis tinggi)",
+    "Iritasi/tukak",
+    "Reversibel",
+    "Lambung, ginjal"
+   ]
+  },
+  {
+   "judul": "Aspirin",
+   "nada": "warn",
+   "nilai": [
+    "Ya",
+    "Ya (dosis tinggi)",
+    "Iritasi/tukak berat",
+    "Ireversibel (antiplatelet)",
+    "Reye (anak), salisilisme, asma"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "gout-obat-banding",
+ "jenis": "banding",
+ "judul": "Empat obat penurun urat berdampingan",
+ "caption": "Satu pertanyaan ujian biasanya menanyakan mekanisme atau kontraindikasinya.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "",
+ "cek": [
+  "alopurinol",
+  "febuksostat",
+  "probenesid",
+  "pegloticase"
+ ],
+ "baris": [
+  "Mekanisme",
+  "Kapan dipakai",
+  "Waspada"
+ ],
+ "panel": [
+  {
+   "judul": "Alopurinol",
+   "nada": "good",
+   "nilai": [
+    "Inhibitor xantin oksidase → produksi urat turun",
+    "Pilihan utama jangka panjang",
+    "Ruam, SJS/TEN (HLA-B*58:01); interaksi azatioprin/6-MP; dosis turun pada gagal ginjal"
+   ]
+  },
+  {
+   "judul": "Febuksostat",
+   "nada": "info",
+   "nilai": [
+    "Inhibitor xantin oksidase non-purin",
+    "Intoleran alopurinol",
+    "Peringatan kardiovaskular; transaminase"
+   ]
+  },
+  {
+   "judul": "Probenesid",
+   "nada": "warn",
+   "nilai": [
+    "Urikosurik: blok URAT1/OAT",
+    "Underekskresi, fungsi ginjal baik",
+    "KONTRAINDIKASI batu ginjal; meninggikan kadar penisilin"
+   ]
+  },
+  {
+   "judul": "Pegloticase",
+   "nada": "bad",
+   "nilai": [
+    "Urikase rekombinan: urat → alantoin",
+    "Gout refrakter, tofus berat",
+    "Anafilaksis; defisiensi G6PD (hemolisis)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "nsaid-hamil-alur",
+ "jenis": "alur",
+ "judul": "NSAID pada kehamilan trimester III: dua akibat khas",
+ "caption": "Soal asam mefenamat pada 35 minggu menguji dua rantai ini. Semua NSAID sama, termasuk ketoprofen.",
+ "statusVisual": "dicek-sumber",
+ "dibuatOleh": "claude",
+ "sumberCek": "Dibuat dari isi bab ini (soal tabulasi UAB) dan farmakologi baku (Katzung 14e bab 36)",
+ "luarBab": "Parasetamol adalah analgesik pilihan pada kehamilan.",
+ "cek": [
+  "duktus arteriosus",
+  "persalinan memanjang"
+ ],
+ "langkah": [
+  {
+   "t": "PGE₂ menjaga duktus arteriosus janin tetap terbuka",
+   "d": "Janin tidak bernapas; darah dialirkan dari arteri pulmonalis ke aorta.",
+   "nada": "info"
+  },
+  {
+   "t": "NSAID memblok COX → PGE₂ turun",
+   "d": "Duktus menyempit/menutup prematur → hipertensi pulmonal janin; oligohidramnion (ginjal janin).",
+   "nada": "bad"
+  },
+  {
+   "t": "Prostaglandin juga mendorong kontraksi rahim",
+   "d": "NSAID menekan kontraksi → persalinan memanjang (prolonged labor), perdarahan pascasalin lebih mungkin.",
+   "nada": "warn"
+  },
+  {
+   "t": "Kesimpulan ujian",
+   "d": "Asam mefenamat tidak aman dan tidak bisa 'diganti ketoprofen'. Pilih parasetamol.",
+   "nada": "good"
+  }
+ ]
+}

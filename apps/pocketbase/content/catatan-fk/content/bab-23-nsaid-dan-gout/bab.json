@@ -1,0 +1,21 @@
+{
+ "id": "nsaid-dan-gout",
+ "no": 23,
+ "judul": "NSAID & Gout: antiinflamasi nonsteroid, parasetamol, dan terapi gout",
+ "judulId": "Mekanisme COX, klasifikasi NSAID, efek samping dan pemilihan obat, parasetamol (NAPQI), kehamilan, interaksi, serta terapi gout akut dan jangka panjang",
+ "sumberPpt": "Katzung 14e bab 36 dan materi farmakologi repo bab-07 (slide dosen NSAID & Gout belum ada di folder)",
+ "kolomSoal": "GTAU",
+ "pembuka": {
+  "pertanyaan": "Mengapa pasien hipertensi yang minum captopril tetap bertekanan darah tinggi setelah minum ketoprofen, dan mengapa alopurinol tidak diberikan pada saat serangan gout akut?",
+  "jawabanDiBagian": "nsaid-efek-samping-dan-pemilihan"
+ },
+ "urutan": [
+  "nsaid-mekanisme-dan-klasifikasi",
+  "nsaid-efek-samping-dan-pemilihan",
+  "gout-terapi-akut-dan-jangka-panjang"
+ ],
+ "slideTotal": 0,
+ "slideDilewati": {},
+ "peta": null,
+ "ppt": null
+}
