@@ -8,8 +8,8 @@ export const SUBJECTS = {
     blurb: 'Bab bergambar, latihan soal, flashcard, praktikum, dan Spot Test.', storeKey: 'medcoel.pa.progres',
   },
   pk: {
-    mk: 'pk', slug: 'patologi-klinik', nama: 'Patologi Klinik', art: 'patologi-klinik', emphasis: [3, 2], praktikum: false,
-    blurb: 'Bab bergambar, skema interaktif, latihan soal, dan flashcard.', storeKey: 'medcoel.pk.progres',
+    mk: 'pk', slug: 'patologi-klinik', nama: 'Patologi Klinik', art: 'patologi-klinik', emphasis: [3, 2], praktikum: false, praktikumVideo: true,
+    blurb: 'Bab bergambar, skema interaktif, latihan soal, flashcard, dan praktikum video.', storeKey: 'medcoel.pk.progres',
   },
 };
 SUBJECTS.fk = {

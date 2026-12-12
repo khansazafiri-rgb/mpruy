@@ -8,3 +8,4 @@
 - Tests: `npm test` (web + pocketbase format), `npm run test:anatomy-integration`, `npm run test:4d-lab`. UI language is Indonesian.
 - Never commit secrets, restricted medical datasets (e.g. CTACardio), licence keys or model weights.
 - Catatan Dokter Muda (`/catatan-dm`): konten di `apps/pocketbase/content/catatan-dm` (dibangun dari docx lewat `tools/catatan-dm/build_dm.py`, lihat README di sana), UI di `apps/web/src/features/catatan-dm`, hook `pb_hooks/catatan-dm.pb.js`.
+- Praktikum video Patologi Klinik (`/catatan-pa/patologi-klinik/praktikum`): modul = folder di `apps/pocketbase/content/catatan-pk-praktikum/modul/<id>/` (video + materi + post-test + flashcard); tanpa ubah kode. Format: `README_FORMAT.md` di folder itu, alat bantu `apps/pocketbase/scripts/praktikum-video.mjs`, dokumentasi `docs/CATATAN_PK.md`.

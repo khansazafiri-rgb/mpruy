@@ -12,6 +12,7 @@ import Home from './Home';
 import Cari from './Cari';
 import { FlashcardBab, FlashcardList } from './Flashcard';
 import { PraktikumList, PraktikumModul } from './Praktikum';
+import { PraktikumVideoList, PraktikumVideoModul } from './PraktikumVideo';
 import Soal from './Soal';
 import Skimming from './Skimming';
 import { ProgressProvider, SubjectProvider, useAccess } from './paApi';
@@ -40,6 +41,8 @@ function SubjectShell({ subject }) {
             <Route path="flashcard/:id" element={<FlashcardBab />} />
             {subject.praktikum && <Route path="praktikum" element={<PraktikumList />} />}
             {subject.praktikum && <Route path="praktikum/:n" element={<PraktikumModul />} />}
+            {subject.praktikumVideo && <Route path="praktikum" element={<PraktikumVideoList />} />}
+            {subject.praktikumVideo && <Route path="praktikum/:id" element={<PraktikumVideoModul />} />}
             <Route path="skimming" element={<Skimming />} />
             <Route path="skimming/:ujian" element={<Skimming />} />
             <Route path="cari" element={<Cari />} />

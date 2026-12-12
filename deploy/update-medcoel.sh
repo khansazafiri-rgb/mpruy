@@ -384,7 +384,18 @@ verify_user() {
       chk "Catatan PK: soal Anemia" 200 "$(acode "$a/catatan/pk/soal/anemia")"
       chk "Catatan PK: progres" 200 "$(acode "$a/catatan/pk/progres")"
       chk "Catatan PK: tidak ada praktikum" 404 "$(acode "$a/catatan/pk/praktikum/p2")"
-    else for p in akses index soal/anemia progres aset/anemia/s106c.webp; do chk "Catatan PK ditolak untuk non-FK UNAIR: $p" 403 "$(acode "$a/catatan/pk/$p")"; done; fi
+      # Praktikum video (modul = folder di content/catatan-pk-praktikum/modul; boleh kosong). Video diputar lewat token ?t= tanpa header Authorization.
+      if [ "$(acode "$a/catatan/pk/praktikum-video")" = 404 ]; then echo "  info  versi ini belum punya praktikum video PK"; else
+        chk "Catatan PK: daftar praktikum video" 200 "$(acode "$a/catatan/pk/praktikum-video")"
+        pvid=$(acurl "$a/catatan/pk/praktikum-video" | jget 'd["modul"][0]["id"] if d["modul"] else ""')
+        if [ -n "$pvid" ]; then
+          pvm=$(acurl "$a/catatan/pk/praktikum-video/$pvid" | jget 'd["media"]["video"]')
+          chk "Catatan PK: modul praktikum $pvid" 200 "$(acode "$a/catatan/pk/praktikum-video/$pvid")"
+          [ -n "$pvm" ] && chk "Catatan PK: video $pvid (token, Range 206)" 206 "$(code_of -H 'Range: bytes=0-9' "$a/catatan/pk/$pvm")"
+          chk "Catatan PK: video tanpa token ditolak" 401 "$(code_of "$a/catatan/pk/media/$pvid/video.mp4")"
+        else echo "  info  belum ada modul praktikum video PK"; fi
+      fi
+    else for p in akses index soal/anemia progres aset/anemia/s106c.webp praktikum-video; do chk "Catatan PK ditolak untuk non-FK UNAIR: $p" 403 "$(acode "$a/catatan/pk/$p")"; done; fi
   fi
   if [ "$(code_of "$a/catatan/fk/akses")" = 401 ]; then   # Farmakologi
     if [ "$fk" = yes ]; then

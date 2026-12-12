@@ -5,6 +5,8 @@
 // Kampus yang berhak. Bisa diganti lewat MEDCOEL_PA_CAMPUSES (dipisah koma) tanpa mengubah kode.
 const DEFAULT_CAMPUSES = ['FK Universitas Airlangga'];
 
+const pv = typeof __hooks !== 'undefined' ? require(__hooks + '/lib/praktikumVideoCore.js') : require('./praktikumVideoCore.js');
+
 const norm = (s) => String(s == null ? '' : s).normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
 
 function allowedCampuses(raw) {
@@ -29,7 +31,8 @@ function canAccess(role, campus, allowedRaw) {
 // emphasis = [ambang "sering", ambang "penting"] (jumlah soal per bagian). PK punya rata-rata soal per bab lebih sedikit.
 const SUBJECTS = {
   pa: { id: 'pa', folder: 'catatan-pa', nama: 'Patologi Anatomi', emphasis: [4, 2], praktikum: ['p2', 'p3', 'p4', 'p5', 'p6'], farmakologi: true, laporan: 'catatan-pa-laporan' },
-  pk: { id: 'pk', folder: 'catatan-pk', nama: 'Patologi Klinik', emphasis: [3, 2], praktikum: [], farmakologi: false },
+  // praktikumVideo = folder paket Praktikum berbasis video (video + materi + post-test + flashcard), lihat praktikumVideoCore.js.
+  pk: { id: 'pk', folder: 'catatan-pk', nama: 'Patologi Klinik', emphasis: [3, 2], praktikum: [], farmakologi: false, praktikumVideo: 'catatan-pk-praktikum' },
   // Farmakologi: penekanan RELATIF terhadap rata-rata frekuensi soal per bagian dalam bab itu (bab 144 soal dan bab 3 soal sama-sama punya 🔴🟡🟢);
   // soal bergambar berformat PNG (assets/soal), bab dibedakan ujian UTB/UAB.
   fk: { id: 'fk', folder: 'catatan-fk', nama: 'Farmakologi', emphasis: 'relatif', praktikum: [], farmakologi: false, png: true },
@@ -51,6 +54,7 @@ function safeAsset(path, mk) {
   const p = String(path || '');
   if (p.length > 160 || p.indexOf('..') >= 0 || p.indexOf('//') >= 0 || p.charAt(0) === '/') return null;
   if (s.png && ASSET_PNG.test(p)) return p;
+  if (s.praktikumVideo && p.indexOf('praktikum-video/') === 0) return pv.safeModulImage(p) ? p : null; // gambar materi modul video
   if (!ASSET.test(p)) return null;
   const parts = p.split('/');
   const sub = /^p[2-6]$/.test(parts[1] || '') && parts.length === 3;

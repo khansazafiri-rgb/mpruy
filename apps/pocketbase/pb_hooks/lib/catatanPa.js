@@ -42,14 +42,13 @@ function readJson(path) {
 }
 const tryJson = (path, fallback) => { try { return readJson(path); } catch (_) { return fallback; } };
 
-/** Pengguna yang berhak, atau 401/403. */
-function guard(e) {
-  const user = util.requireUser(e);
+/** Akun ini berhak (kampus resmi FK UNAIR atau admin)? Dipakai guard() dan token media video. */
+function checkCampus(app, user) {
   let campus = null;
   const id = user.getString('campus');
   if (id) {
     try {
-      const c = e.app.findRecordById('campuses', id);
+      const c = app.findRecordById('campuses', id);
       campus = { name: c.getString('name'), unverified: c.getBool('unverified') };
     } catch (_) { campus = null; }
   }
@@ -57,6 +56,11 @@ function guard(e) {
     throw new ForbiddenError('Catatan eksklusif ini hanya untuk mahasiswa FK Universitas Airlangga.');
   }
   return user;
+}
+
+/** Pengguna yang berhak, atau 401/403. */
+function guard(e) {
+  return checkCampus(e.app, util.requireUser(e));
 }
 
 function noStore(e, maxAge) {
@@ -115,7 +119,9 @@ function index(mk) {
     const p = tryJson(BASE + '/content/praktikum-' + n + '.json', null);
     return p ? { id: n, judul: p.judul, jumlahLesi: (p.lesi || []).length } : null;
   }).filter(Boolean);
-  return { mk: S.id, nama: S.nama, bab: bab, farmakologi: far ? { id: 'farmakologi', judul: 'Farmakologi', jumlahSoal: far.jumlah, soalIds: far.soal.map((q) => q.id) } : null, praktikum: prak };
+  const out = { mk: S.id, nama: S.nama, bab: bab, farmakologi: far ? { id: 'farmakologi', judul: 'Farmakologi', jumlahSoal: far.jumlah, soalIds: far.soal.map((q) => q.id) } : null, praktikum: prak };
+  if (S.praktikumVideo) out.praktikumVideo = pvList(mk).map((m) => ({ id: m.id, no: m.no, judul: m.judul }));
+  return out;
 }
 
 /** Satu bab utuh: metadata, semua bagian, gambar (+ukuran), glosarium, dan spesifikasi visual. Dimuat lazy per bab. */
@@ -204,12 +210,105 @@ function praktikum(mk, n) {
   return mod;
 }
 
+
+// ---------------------------------------------------------------------------
+// Praktikum berbasis video (mis. Patologi Klinik): content/<folder>/modul/<id>/{modul.json, video.mp4, poster.webp, subtitle.vtt, gambar/*.webp}.
+// Format dan validator: lib/praktikumVideoCore.js. Folder yang diawali "_" (mis. _template) tidak dilayani.
+// <video>/<track> tidak bisa mengirim header Authorization, jadi berkas media dilayani lewat alamat bertoken: token JWT berumur
+// 6 jam yang ditandatangani dengan tokenKey akun (berubah bila kata sandi diganti), hanya untuk satu modul, dan akses kampus
+// diperiksa ulang di setiap permintaan. Streaming memakai FileFS (Range/seek didukung, berkas tidak dimuat utuh ke memori).
+// ---------------------------------------------------------------------------
+const pvCore = () => require(root + '/lib/praktikumVideoCore.js');
+const MEDIA_TTL = 6 * 3600;
+
+function pvBase(mk) {
+  const f = subj(mk).praktikumVideo;
+  if (!f) throw new NotFoundError('Praktikum tidak ditemukan.');
+  return root + '/../content/' + f + '/modul';
+}
+function pvIds(mk) {
+  let names = [];
+  try { names = $os.readDir(pvBase(mk)).map((x) => x.name()); } catch (err) { if (err instanceof NotFoundError) throw err; return []; }
+  return names.filter((n) => pvCore().isId(n)).sort();
+}
+function pvExists(dir, name) { try { return $os.stat(dir + '/' + name) != null; } catch (_) { return false; } }
+function pvRead(mk, id) {
+  if (!pvCore().isId(id)) throw new NotFoundError('Modul praktikum tidak ditemukan.');
+  const dir = pvBase(mk) + '/' + id;
+  try { return readJson(dir + '/modul.json'); } catch (_) { throw new NotFoundError('Modul praktikum tidak ditemukan.'); }
+}
+// Modul yang tidak lolos validator (format rusak, video hilang) disembunyikan dari mahasiswa supaya halaman tidak kosong/error;
+// penulis modul melihat penyebabnya lewat `node scripts/praktikum-video.mjs validate` dan `npm test`.
+function pvNames(dir) { try { return $os.readDir(dir).map((x) => x.name()); } catch (_) { return []; } }
+function pvUsable(mk, id, mod) {
+  const dir = pvBase(mk) + '/' + id;
+  return !!mod && pvCore().validateModul(mod, id, { files: new Set(pvNames(dir)), images: new Set(pvNames(dir + '/gambar')) }).length === 0;
+}
+function pvList(mk) {
+  const out = [];
+  pvIds(mk).forEach((id) => {
+    let m = null;
+    try { m = readJson(pvBase(mk) + '/' + id + '/modul.json'); } catch (_) { m = null; }
+    if (pvUsable(mk, id, m)) out.push(pvCore().summarize(m, pvExists(pvBase(mk) + '/' + id, 'poster.webp')));
+  });
+  out.sort((a, b) => a.no - b.no);
+  return out;
+}
+
+const pvKey = (user) => user.tokenKey() + ':praktikum-video';
+function pvToken(user, mk, id) { return $security.createJWT({ uid: user.id, mk: mk, mod: id }, pvKey(user), MEDIA_TTL); }
+
+/** Daftar modul untuk halaman Praktikum. */
+function praktikumVideoList(mk) {
+  return { mk: subj(mk).id, modul: pvList(mk) };
+}
+
+/** Satu modul utuh + alamat media bertoken (relatif terhadap /api/medcoel/catatan/{mk}/). */
+function praktikumVideo(user, mk, id) {
+  const mod = pvRead(mk, id);
+  const dir = pvBase(mk) + '/' + id;
+  if (!pvUsable(mk, id, mod)) throw new NotFoundError('Modul praktikum tidak ditemukan.');
+  const t = '?t=' + pvToken(user, subj(mk).id, id);
+  const media = { video: 'media/' + id + '/video.mp4' + t };
+  if (mod.video && mod.video.poster && pvExists(dir, 'poster.webp')) media.poster = 'media/' + id + '/poster.webp' + t;
+  if (mod.video && mod.video.subtitle && pvExists(dir, 'subtitle.vtt')) media.subtitle = 'media/' + id + '/subtitle.vtt' + t;
+  mod.media = media;
+  return mod;
+}
+
+/** Berkas media (video/poster/subtitle) dengan token; Range dilayani PocketBase. */
+function pvMedia(e, mk, id, file) {
+  const c = pvCore();
+  const S = subj(mk);
+  if (!S.praktikumVideo || !c.isId(id) || !c.isMediaFile(file)) throw new NotFoundError('Berkas tidak ditemukan.');
+  const token = String(util.query(e, 't') || '');
+  if (!token) throw new UnauthorizedError('Silakan masuk dulu.');
+  let claims; let user;
+  try {
+    claims = $security.parseUnverifiedJWT(token);
+    user = e.app.findRecordById('users', String(claims.uid));
+    $security.parseJWT(token, pvKey(user));
+  } catch (_) { throw new UnauthorizedError('Tautan video sudah kedaluwarsa. Muat ulang halaman.'); }
+  if (claims.mk !== S.id || claims.mod !== id) throw new ForbiddenError('Tautan video ini bukan untuk modul tersebut.');
+  if (user.getBool('disabled') || user.getString('deletedAt')) throw new ForbiddenError('Akun ini sedang nonaktif.');
+  checkCampus(e.app, user);
+  const dir = pvBase(mk) + '/' + id;
+  if (!pvExists(dir, file)) throw new NotFoundError('Berkas tidak ditemukan.');
+  const h = e.response.header();
+  h.set('Cache-Control', 'private, max-age=3600');
+  h.set('X-Content-Type-Options', 'nosniff');
+  h.set('Content-Type', c.mediaType(file));
+  return e.fileFS($os.dirFS(dir), file);
+}
+
 function asset(e, mk, path) {
   const p = core.safeAsset(path, mk);
   if (!p) throw new NotFoundError('Gambar tidak ditemukan.');
   let bytes;
   const lp = laporanPath(mk);
-  const dir = lp && /^laporan-praktikum\//.test(p) ? lp + '/assets/' + p.slice('laporan-praktikum/'.length) : baseOf(mk) + '/assets/' + p;
+  const pvImg = pvCore().safeModulImage(p);
+  const dir = pvImg ? pvBase(mk) + '/' + pvImg.modul + '/gambar/' + pvImg.file
+    : lp && /^laporan-praktikum\//.test(p) ? lp + '/assets/' + p.slice('laporan-praktikum/'.length) : baseOf(mk) + '/assets/' + p;
   try { bytes = $os.readFile(dir); } catch (_) { throw new NotFoundError('Gambar tidak ditemukan.'); }
   noStore(e, 86400);
   return e.blob(200, /\.png$/.test(p) ? 'image/png' : 'image/webp', bytes);
@@ -247,5 +346,5 @@ function handle(e, fn, maxAge) {
   return e.json(200, out);
 }
 
-module.exports = { applyOverlay, handle, guard, noStore, index, chapter, searchIndex, soal, skimming, praktikum, asset, getProgress, putProgress };
+module.exports = { applyOverlay, handle, guard, checkCampus, noStore, praktikumVideoList, praktikumVideo, pvMedia, index, chapter, searchIndex, soal, skimming, praktikum, asset, getProgress, putProgress };
 
