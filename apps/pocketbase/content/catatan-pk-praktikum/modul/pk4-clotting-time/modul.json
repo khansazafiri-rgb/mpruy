@@ -1,0 +1,331 @@
+{
+  "id": "pk4-clotting-time",
+  "no": 16,
+  "judul": "PK4 · Clotting time dan ringkasan hemostasis",
+  "ringkas": "Apa yang dinilai (jalur intrinsik), cara memakai 3 tabung, inkubasi 37 °C, cara menghitung rata-rata, dan nilai normal.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 80,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "koagulasi-fibrinolisis"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Apa yang dinilai (jalur intrinsik), cara memakai 3 tabung, inkubasi 37 °C, cara menghitung rata-rata, dan nilai normal."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Mengukur waktu yang dibutuhkan darah tanpa antikoagulan untuk membeku → menilai fungsi jalur koagulasi intrinsik.\n\nPerumpamaan: Agar-agar yang dimiringkan berkali-kali sampai akhirnya tidak mengalir lagi."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Darah vena 3 mL tanpa antikoagulan\n- 3 tabung clotting (10 × 1 cm) bersih kering\n- Waterbath/inkubator 37 °C (atau digenggam)\n- Stopwatch"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Darah tanpa antikoagulan",
+              "Harus dibiarkan membeku sendiri; antikoagulan akan menggagalkan tes."
+            ],
+            [
+              "Waterbath / inkubator 37 °C",
+              "Menjaga suhu fisiologis agar pembekuan berjalan wajar."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Ambil 3 mL darah vena; nyalakan stopwatch saat darah tampak di pangkal jarum.",
+              "Titik awal pembekuan dihitung dari darah keluar dari vena."
+            ],
+            [
+              "2",
+              "Bagi ke 3 tabung @ 1 mL.",
+              "Tiga ulangan untuk rata-rata."
+            ],
+            [
+              "3",
+              "Inkubasi di 37 °C.",
+              "Suhu tubuh."
+            ],
+            [
+              "4",
+              "Setelah 4 menit pertama, tiap 30 detik miringkan tabung I sampai membeku; catat waktu (I).",
+              "Cek pembekuan tanpa mengganggu tabung lain."
+            ],
+            [
+              "5",
+              "Lanjutkan tabung II (II) lalu tabung III (III), tiap 30 detik.",
+              "Memberi tiga waktu."
+            ],
+            [
+              "6",
+              "Hitung rata-rata (I + II + III) ÷ 3.",
+              "Hasil akhir."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Modifikasi I: **(I + II + III) ÷ 3**.\n- Modifikasi II: clotting time = waktu pembekuan **tabung III**."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- 5–15 menit."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: 4:30 + 5:55 + 6:05 → rata-rata **5 menit 30 detik** → normal."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Tes retraksi bekuan (clot retraction): setelah membeku, bekuan mengkerut dan melepas serum. Normal: 2 jam setelah membeku retraksi sebagian; 24 jam retraksi lengkap. Sangat dipengaruhi jumlah dan fungsi trombosit; negatif pada Glanzmann thrombasthenia. McFarlane: % retraksi = (vol serum ÷ 5) × 100%, normal 48–64% (1 jam)."
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "Rumpel-Leede",
+              "Resistensi kapiler dan trombosit"
+            ],
+            [
+              "Bleeding time",
+              "Vaskular + jumlah/fungsi trombosit"
+            ],
+            [
+              "Clotting time",
+              "Jalur koagulasi intrinsik"
+            ],
+            [
+              "Retraksi bekuan",
+              "Fungsi/jumlah trombosit (retraksi)"
+            ]
+          ],
+          "judul": "Pasangkan pemeriksaan dengan yang dinilai"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada pasien ini, clotting time rata-rata lima menit tiga puluh detik, dalam batas normal.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Stopwatch dinyalakan saat darah dimasukkan tabung, bukan saat muncul di pangkal jarum.\n- Memakai tabung berantikoagulan.\n- Tidak diinkubasi di 37 °C.\n- Mencampur dua modifikasi (rata-rata 3 tabung vs tabung III)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Penuntun mencantumkan dua modifikasi (rata-rata 3 tabung vs tabung III). Laporan Ejo memakai rata-rata; ikuti dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa yang dinilai clotting time?\n\n**J:** Waktu pembekuan darah → jalur intrinsik.\n\n**T:** Kapan stopwatch dinyalakan?\n\n**J:** Saat darah tampak masuk ke pangkal jarum.\n\n**T:** Normal clotting time?\n\n**J:** 5–15 menit."
+        }
+      ]
+    },
+    {
+      "id": "ringkasan-pos",
+      "judul": "Ringkasan: yang dibawa ke pos",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "- LED: darah EDTA : NaCl = 4 : 1, pipet Westergren tegak, baca tepat 1 jam, yang dibaca tinggi plasma. ♂ 0–15, ♀ 0–20 mm/jam.\n- Hematokrit: kapiler 75 × 1 mm, isi ¾, sumbat plastisin, sentrifus 10.000–15.000 rpm 3–5 menit, baca batas plasma–eritrosit. ♂ 40–54%, ♀ 37–47%.\n- Rumpel-Leede: manset antara sistol dan diastol (maks 100 mmHg) 5 menit, hitung petekie di lingkaran Ø 5 cm. Bleeding time (Duke): bercak × 30 detik, normal 1–3 menit. Clotting time: rata-rata 3 tabung, normal 5–15 menit."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk4-clotting-time-q1",
+        "tipe": "mcq",
+        "stem": "Pemeriksaan yang menilai jalur koagulasi intrinsik adalah…",
+        "opsi": {
+          "A": "Rumpel-Leede",
+          "B": "Bleeding time",
+          "C": "Clotting time",
+          "D": "LED",
+          "E": "Hematokrit"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Clotting time menilai jalur intrinsik."
+        }
+      },
+      {
+        "id": "pk4-clotting-time-q2",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Harus dibiarkan membeku sendiri;»",
+        "opsi": {
+          "A": "Plastisin",
+          "B": "Darah EDTA",
+          "C": "Heparin / EDTA",
+          "D": "Darah tanpa antikoagulan"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Darah tanpa antikoagulan: Harus dibiarkan membeku sendiri; antikoagulan akan menggagalkan tes."
+        }
+      },
+      {
+        "id": "pk4-clotting-time-q3",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menjaga suhu fisiologis agar pembekuan berjalan wajar.»",
+        "opsi": {
+          "A": "Plastisin",
+          "B": "Waterbath / inkubator 37 °C",
+          "C": "Pipet Westergren",
+          "D": "Lancet steril"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Waterbath / inkubator 37 °C: Menjaga suhu fisiologis agar pembekuan berjalan wajar."
+        }
+      },
+      {
+        "id": "pk4-clotting-time-q4",
+        "tipe": "mcq",
+        "stem": "Pasangan yang paling tepat untuk «Bleeding time» adalah…",
+        "opsi": {
+          "A": "Vaskular + jumlah/fungsi trombosit",
+          "B": "Resistensi kapiler dan trombosit",
+          "C": "Jalur koagulasi intrinsik",
+          "D": "Fungsi/jumlah trombosit (retraksi)"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Bleeding time → Vaskular + jumlah/fungsi trombosit."
+        }
+      },
+      {
+        "id": "pk4-clotting-time-q5",
+        "tipe": "mcq",
+        "stem": "Pasangan yang paling tepat untuk «Rumpel-Leede» adalah…",
+        "opsi": {
+          "A": "Vaskular + jumlah/fungsi trombosit",
+          "B": "Fungsi/jumlah trombosit (retraksi)",
+          "C": "Resistensi kapiler dan trombosit",
+          "D": "Jalur koagulasi intrinsik"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Rumpel-Leede → Resistensi kapiler dan trombosit."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Clotting time menilai",
+      "belakang": "Jalur koagulasi intrinsik"
+    },
+    {
+      "depan": "Normal clotting time",
+      "belakang": "5–15 menit"
+    },
+    {
+      "depan": "Jumlah darah dan tabung clotting time",
+      "belakang": "3 mL darah vena → 3 tabung @ 1 mL"
+    },
+    {
+      "depan": "Suhu inkubasi clotting time",
+      "belakang": "37 °C"
+    },
+    {
+      "depan": "Perhitungan hasil clotting time (modifikasi I)",
+      "belakang": "(I + II + III) ÷ 3"
+    },
+    {
+      "depan": "Retraksi bekuan normal",
+      "belakang": "2 jam: parsial; 24 jam: lengkap; negatif pada Glanzmann"
+    },
+    {
+      "depan": "Fungsi: Darah tanpa antikoagulan?",
+      "belakang": "Harus dibiarkan membeku sendiri; antikoagulan akan menggagalkan tes."
+    },
+    {
+      "depan": "Fungsi: Waterbath / inkubator 37 °C?",
+      "belakang": "Menjaga suhu fisiologis agar pembekuan berjalan wajar."
+    },
+    {
+      "depan": "Normal clotting time (menit)? tulis rentang.",
+      "belakang": "5–15 menit. Clotting time normal 5–15 menit."
+    },
+    {
+      "depan": "Tabung clotting time membeku pada 4:30, 5:55, dan 6:05. Rata-rata (menit:detik)?",
+      "belakang": "5:30. Rata-rata = (270 + 355 + 365) ÷ 3 = 330 detik = 5:30."
+    }
+  ]
+}

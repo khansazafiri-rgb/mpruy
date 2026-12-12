@@ -1,0 +1,526 @@
+{
+  "id": "pk3-eritrosit",
+  "no": 9,
+  "judul": "PK3 · Evaluasi eritrosit pada apusan",
+  "ringkas": "Menilai ukuran, warna, bentuk, inklusi, dan susunan eritrosit; mengenali nama-nama sel khusus.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 83,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "anemia"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Menilai ukuran, warna, bentuk, inklusi, dan susunan eritrosit; mengenali nama-nama sel khusus."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Eritrosit dinilai dalam urutan: ukuran → warna → bentuk → inklusi → susunan. Penggaris untuk ukuran adalah inti limfosit kecil yang ada di lapang pandang; penanda warna adalah central pallor.\n\nPerumpamaan: Eritrosit normal seperti donat dengan lubang pucat di tengah. Kalau lubangnya melebar jelas, selnya pucat (hipokromik)."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Mikroskop objektif 100× + minyak imersi\n- Apusan terwarnai baik"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Inti limfosit kecil",
+              "Pembanding ukuran eritrosit di lapang pandang: lebih kecil = mikrositik; sama = normositik; lebih besar = makrositik."
+            ],
+            [
+              "Central pallor",
+              "Bagian pucat di tengah eritrosit; diameternya dibandingkan dengan diameter eritrosit untuk menilai normokromik atau hipokromik."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Ukuran: bandingkan eritrosit dengan inti limfosit kecil → mikrositik / normositik / makrositik.",
+              "Penggaris sudah ada di lapang pandang."
+            ],
+            [
+              "2",
+              "Warna: bandingkan diameter central pallor dengan diameter eritrosit → normokromik / hipokromik; bila warna bervariasi antar sel → anisokromik.",
+              "Hb sedikit = pucat melebar."
+            ],
+            [
+              "3",
+              "Bentuk: anisositosis (ukuran bervariasi), poikilositosis (bentuk bervariasi), lalu sebut bentuk khusus.",
+              "Bentuk khusus menunjuk mekanisme penyakit."
+            ],
+            [
+              "4",
+              "Inklusi: normoblast, Howell-Jolly, basophilic stippling, cincin Cabot, Heinz body, granula siderotik, parasit malaria.",
+              "Benda di dalam/antara eritrosit."
+            ],
+            [
+              "5",
+              "Susunan: rouleaux (tumpukan koin) atau autoaglutinasi (menggerombol tak beraturan).",
+              "Menunjukkan faktor plasma/antibodi."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Normal central pallor ≈ ⅓ diameter eritrosit; **hipokromik bila central pallor jelas melebar**. Batas pasti: ikuti penuntun dosen."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Normositik normokromik: ukuran = inti limfosit kecil, central pallor normal."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo FN-18: anemia **hipokromik mikrositik** dengan anisopoikilositosis, **tear drop**, **ovalosit**, **sel target**.\n- Contoh Ejo FN-22: **normokromik normositik**.\n- Makro-ovalosit + neutrofil hipersegmentasi → gambaran anemia megaloblastik."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Sel",
+            "Ciri",
+            "Catatan"
+          ],
+          "baris": [
+            [
+              "Sel target (codocyte)",
+              "Bagian tengah central pallor tercat gelap",
+              "Seperti sasaran tembak"
+            ],
+            [
+              "Tear drop (dakrosit)",
+              "Berbentuk tetesan air mata",
+              ""
+            ],
+            [
+              "Sferosit",
+              "Bundar, tercat lebih gelap, lebih kecil, **tanpa** central pallor",
+              "Sering herediter"
+            ],
+            [
+              "Ovalosit (eliptosit)",
+              "Oval seperti telur",
+              "Sering herediter"
+            ],
+            [
+              "Fragmentosit (skistosit)",
+              "Pecahan eritrosit",
+              "Pada proses hemolisis"
+            ],
+            [
+              "Stomatosit",
+              "Central pallor berbentuk celah (mangkuk)",
+              ""
+            ],
+            [
+              "Akantosit",
+              "Taju tak beraturan panjangnya",
+              ""
+            ],
+            [
+              "Echinosit (krenasi)",
+              "Taju beraturan",
+              ""
+            ],
+            [
+              "Drepanosit",
+              "Sel sabit",
+              ""
+            ],
+            [
+              "Rouleaux",
+              "Tumpukan koin",
+              "Susunan, bukan bentuk sel"
+            ]
+          ],
+          "judul": "Bentuk eritrosit: ciri dan catatan"
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Inklusi",
+            "Ciri"
+          ],
+          "baris": [
+            [
+              "Howell-Jolly body",
+              "Sisa inti"
+            ],
+            [
+              "Basophilic stippling",
+              "Bintik basofilik (agregat ribosom); menyolok pada keracunan timah"
+            ],
+            [
+              "Badan Heinz",
+              "Presipitat Hb di dekat tepi membran; tampak dengan cat supravital (methyl violet); tanda kerusakan oksidatif"
+            ],
+            [
+              "Granula siderotik (Pappenheimer)",
+              "Mengandung besi; tercat dengan pengecatan besi"
+            ],
+            [
+              "Cincin Cabot",
+              "Cincin/bentukan seperti angka 8 (inklusi)"
+            ],
+            [
+              "Normoblast",
+              "Eritrosit berinti"
+            ],
+            [
+              "Plasmodium",
+              "Parasit malaria dalam eritrosit"
+            ]
+          ],
+          "judul": "Inklusi eritrosit"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Bila normoblast ≥ 10 per 100 leukosit, hitung leukosit harus dikoreksi: 100 ÷ (100 + N) × hitung leukosit."
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "Sel target",
+              "Titik gelap di tengah central pallor"
+            ],
+            [
+              "Tear drop",
+              "Bentuk tetesan air mata"
+            ],
+            [
+              "Sferosit",
+              "Bundar, gelap, tanpa central pallor"
+            ],
+            [
+              "Ovalosit",
+              "Oval seperti telur"
+            ],
+            [
+              "Fragmentosit",
+              "Pecahan eritrosit (hemolisis)"
+            ],
+            [
+              "Rouleaux",
+              "Tumpukan koin"
+            ],
+            [
+              "Stomatosit",
+              "Central pallor berbentuk celah"
+            ],
+            [
+              "Akantosit",
+              "Taju tak beraturan"
+            ]
+          ],
+          "judul": "Pasangkan sel dengan cirinya"
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "Howell-Jolly",
+              "Sisa inti"
+            ],
+            [
+              "Basophilic stippling",
+              "Agregat ribosom; keracunan timah"
+            ],
+            [
+              "Badan Heinz",
+              "Presipitat Hb; kerusakan oksidatif"
+            ],
+            [
+              "Pappenheimer",
+              "Granula siderotik (mengandung besi)"
+            ]
+          ],
+          "judul": "Pasangkan inklusi dengan cirinya"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Eritrosit mikrositik hipokromik dengan anisopoikilositosis; ditemukan sel target dan tear drop.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Menyebut hipokromik hanya dari ukuran (hipokromik itu soal central pallor, mikrositik soal ukuran).\n- Membandingkan ukuran dengan eritrosit lain, bukan inti limfosit kecil.\n- Rouleaux dikira autoaglutinasi (rouleaux = tumpukan koin; autoaglutinasi = gerombol tak beraturan)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Batas lebar central pallor untuk 'hipokromik' tidak disebut angka pasti di sumber; ikuti dosen.\n- Gambaran 'cincin Cabot' pada laporan Ejo dicantumkan sebagai inklusi; detail bentuk ikuti atlas dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Pembanding ukuran eritrosit?\n\n**J:** Inti limfosit kecil.\n\n**T:** Apa beda anisositosis dan poikilositosis?\n\n**J:** Anisositosis: ukuran bervariasi. Poikilositosis: bentuk bervariasi.\n\n**T:** Apa beda rouleaux dan autoaglutinasi?\n\n**J:** Rouleaux seperti tumpukan koin; autoaglutinasi menggerombol tidak beraturan."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk3-eritrosit-q1",
+        "tipe": "mcq",
+        "stem": "Pembanding ukuran eritrosit pada apusan adalah…",
+        "opsi": {
+          "A": "Neutrofil segmen",
+          "B": "Inti limfosit kecil",
+          "C": "Trombosit",
+          "D": "Eritrosit lain",
+          "E": "Monosit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Eritrosit dibandingkan dengan inti limfosit kecil."
+        }
+      },
+      {
+        "id": "pk3-eritrosit-q2",
+        "tipe": "mcq",
+        "stem": "Eritrosit dengan bagian tengah central pallor tercat gelap seperti sasaran tembak disebut…",
+        "opsi": {
+          "A": "Sel target",
+          "B": "Tear drop",
+          "C": "Sferosit",
+          "D": "Stomatosit",
+          "E": "Rouleaux"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Sel target (codocyte)."
+        }
+      },
+      {
+        "id": "pk3-eritrosit-q3",
+        "tipe": "mcq",
+        "stem": "Eritrosit berbentuk tetesan air mata disebut…",
+        "opsi": {
+          "A": "Ovalosit",
+          "B": "Dakrosit (tear drop)",
+          "C": "Akantosit",
+          "D": "Fragmentosit",
+          "E": "Drepanosit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Tear drop = dakrosit."
+        }
+      },
+      {
+        "id": "pk3-eritrosit-q4",
+        "tipe": "mcq",
+        "stem": "Eritrosit bundar, lebih kecil, tercat lebih gelap, tanpa central pallor adalah…",
+        "opsi": {
+          "A": "Stomatosit",
+          "B": "Sferosit",
+          "C": "Ovalosit",
+          "D": "Sel target",
+          "E": "Echinosit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Sferosit."
+        }
+      },
+      {
+        "id": "pk3-eritrosit-q5",
+        "tipe": "mcq",
+        "stem": "Tumpukan eritrosit seperti tumpukan koin disebut…",
+        "opsi": {
+          "A": "Autoaglutinasi",
+          "B": "Rouleaux",
+          "C": "Anisositosis",
+          "D": "Poikilositosis",
+          "E": "Krenasi"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Rouleaux; autoaglutinasi menggerombol tak beraturan."
+        }
+      },
+      {
+        "id": "pk3-eritrosit-q6",
+        "tipe": "mcq",
+        "stem": "Basophilic stippling menyolok pada…",
+        "opsi": {
+          "A": "Infeksi virus",
+          "B": "Keracunan timah",
+          "C": "AML",
+          "D": "Hemolisis oksidatif",
+          "E": "Anemia megaloblastik"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Agregat ribosom; menyolok pada keracunan timah."
+        }
+      },
+      {
+        "id": "pk3-eritrosit-q7",
+        "tipe": "mcq",
+        "stem": "Badan Heinz tampak dengan pengecatan…",
+        "opsi": {
+          "A": "Giemsa",
+          "B": "Supravital (methyl violet)",
+          "C": "Cat besi (Prussian blue)",
+          "D": "Ziehl-Neelsen",
+          "E": "Gram"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Presipitat Hb; cat supravital; tanda kerusakan oksidatif."
+        }
+      },
+      {
+        "id": "pk3-eritrosit-q8",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Pembanding ukuran eritrosit di lapang pandang: lebih kecil = mikrositik;»",
+        "opsi": {
+          "A": "Central pallor",
+          "B": "Inti limfosit kecil",
+          "C": "Objektif 10×",
+          "D": "Hitung jenis 100 leukosit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Inti limfosit kecil: Pembanding ukuran eritrosit di lapang pandang: lebih kecil = mikrositik; sama = normositik; lebih besar = makrositik."
+        }
+      },
+      {
+        "id": "pk3-eritrosit-q9",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Bagian pucat di tengah eritrosit;»",
+        "opsi": {
+          "A": "Hitung jenis 100 leukosit",
+          "B": "Objektif 10×",
+          "C": "Inti limfosit kecil",
+          "D": "Central pallor"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Central pallor: Bagian pucat di tengah eritrosit; diameternya dibandingkan dengan diameter eritrosit untuk menilai normokromik atau hipokromik."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Pembanding ukuran eritrosit",
+      "belakang": "Inti limfosit kecil (lebih kecil = mikrositik; sama = normositik; lebih besar = makrositik)"
+    },
+    {
+      "depan": "Hipokromik dinilai dari apa",
+      "belakang": "Central pallor melebar dibanding diameter eritrosit"
+    },
+    {
+      "depan": "Sel target",
+      "belakang": "Titik gelap di tengah central pallor (seperti sasaran tembak)"
+    },
+    {
+      "depan": "Tear drop",
+      "belakang": "Eritrosit berbentuk tetesan air mata (dakrosit)"
+    },
+    {
+      "depan": "Sferosit",
+      "belakang": "Bundar, gelap, lebih kecil, tanpa central pallor"
+    },
+    {
+      "depan": "Fragmentosit / skistosit",
+      "belakang": "Pecahan eritrosit (hemolisis)"
+    },
+    {
+      "depan": "Rouleaux",
+      "belakang": "Eritrosit menumpuk seperti tumpukan koin"
+    },
+    {
+      "depan": "Basophilic stippling menyolok pada",
+      "belakang": "Keracunan timah"
+    },
+    {
+      "depan": "Badan Heinz",
+      "belakang": "Presipitat Hb di tepi membran; cat supravital; kerusakan oksidatif"
+    },
+    {
+      "depan": "Fungsi: Inti limfosit kecil?",
+      "belakang": "Pembanding ukuran eritrosit di lapang pandang: lebih kecil = mikrositik; sama = normositik; lebih besar = makrositik."
+    },
+    {
+      "depan": "Fungsi: Central pallor?",
+      "belakang": "Bagian pucat di tengah eritrosit; diameternya dibandingkan dengan diameter eritrosit untuk menilai normokromik atau hipokromik."
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "id": "pk4-led",
+  "no": 12,
+  "judul": "PK4 · Laju endap darah (LED) Westergren",
+  "ringkas": "Prinsip LED, rasio pengenceran, cara membaca (tinggi plasma, tepat 1 jam), nilai normal laki-laki dan perempuan, serta faktor yang mengubah LED.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 58,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "anemia"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Prinsip LED, rasio pengenceran, cara membaca (tinggi plasma, tepat 1 jam), nilai normal laki-laki dan perempuan, serta faktor yang mengubah LED."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Mengukur kecepatan pengendapan eritrosit dalam plasmanya, dinyatakan dalam mm/jam. Sedimentasi berlangsung tiga tahap: pembentukan rouleaux → pengendapan cepat (jam pertama) → pengendapan lambat.\n\nPerumpamaan: Sebotol air keruh berisi pasir: diamkan sebentar, pasir mengendap, air jernih tinggal di atas. Eritrosit dalam plasma bekerja sama; yang kita ukur tinggi air jernihnya."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Pipet Westergren (300 mm, skala 0–200 mm) + rak tegak lurus\n- Darah EDTA 2 mL\n- NaCl 0,5 mL (atau Na-sitrat 3,2/3,8% dengan rasio 4 : 1)\n- Stopwatch"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Darah EDTA",
+              "Sampel; EDTA mengikat Ca²⁺ sehingga darah tidak membeku selama mengendap."
+            ],
+            [
+              "NaCl (atau Na-sitrat 3,2%)",
+              "Pengencer; rasio darah : pengencer = 4 : 1."
+            ],
+            [
+              "Pipet Westergren",
+              "Tabung pengukur; harus tegak lurus (miring membuat LED palsu tinggi)."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Siapkan 2 mL darah EDTA + 0,5 mL NaCl (4 : 1).",
+              "Rasio baku metode Westergren."
+            ],
+            [
+              "2",
+              "Isi pipet Westergren sampai angka 0.",
+              "Titik nol = awal pengukuran."
+            ],
+            [
+              "3",
+              "Berdirikan tegak lurus di rak, suhu kamar.",
+              "Posisi miring dan suhu tinggi meningkatkan LED."
+            ],
+            [
+              "4",
+              "Baca tepat 1 jam.",
+              "LED adalah laju per jam; waktu bergeser = angka bergeser."
+            ],
+            [
+              "5",
+              "Yang dibaca: tinggi plasma jernih di bagian atas (mm).",
+              "Jarak turunnya batas eritrosit = LED."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- LED = tinggi plasma jernih setelah **1 jam** (mm/jam)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Westergren: ♂ 0–15 mm/jam; ♀ 0–20 mm/jam.\n- Wintrobe: ♂ 0–10; ♀ 0–20 mm/jam (tanpa pengenceran, darah EDTA 1 mL, tabung 120 mm)."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: **2 mm/jam** → normal."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "",
+            "Westergren (rujukan)",
+            "Wintrobe"
+          ],
+          "baris": [
+            [
+              "Tabung",
+              "300 × ≥ 2,5 mm; skala 0–200 mm",
+              "120 × 2,5 mm; skala 0–10 cm"
+            ],
+            [
+              "Sampel",
+              "2 mL darah EDTA",
+              "1 mL darah EDTA"
+            ],
+            [
+              "Pengenceran",
+              "Ya: 4 darah : 1 NaCl (atau Na-sitrat)",
+              "**Tidak** diencerkan"
+            ],
+            [
+              "Normal",
+              "♂ 0–15; ♀ 0–20 mm/jam",
+              "♂ 0–10; ♀ 0–20 mm/jam"
+            ]
+          ],
+          "judul": "Westergren vs Wintrobe"
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Keadaan",
+            "LED"
+          ],
+          "baris": [
+            [
+              "Tabung lebih panjang/lebar",
+              "↑"
+            ],
+            [
+              "Tabung miring",
+              "↑"
+            ],
+            [
+              "Suhu kamar tinggi",
+              "↑"
+            ],
+            [
+              "Antikoagulan berlebih",
+              "↓"
+            ],
+            [
+              "Darah sebagian membeku",
+              "↓"
+            ],
+            [
+              "Darah > 2 jam (eritrosit jadi sferis, rouleaux terhambat)",
+              "↓"
+            ]
+          ],
+          "judul": "Faktor teknik yang mengubah LED"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "LED meningkat pada keradangan, infeksi, keganasan, mieloma multipel, leukemia, keracunan logam, dan anemia. LED tidak spesifik; bandingkan dengan CRP."
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Tabung pencampur",
+              "Darah EDTA 2 mL → NaCl 0,5 mL"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Racik sampel LED Westergren"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Darah EDTA 2 mL + NaCl 0,5 mL → rasio 4 : 1; lalu pipet Westergren diisi sampai 0."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "Pipet miring",
+              "LED ↑ (palsu)"
+            ],
+            [
+              "Antikoagulan berlebih",
+              "LED ↓"
+            ],
+            [
+              "Darah > 2 jam",
+              "LED ↓ (sferis, rouleaux terhambat)"
+            ],
+            [
+              "Infeksi / keradangan",
+              "LED ↑"
+            ]
+          ],
+          "judul": "Pasangkan keadaan dengan efek pada LED"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada pasien ini, LED metode Westergren dua milimeter per jam, dalam batas normal.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Dibaca bukan tepat 1 jam.\n- Yang dibaca tinggi eritrosit, bukan tinggi plasma.\n- Pipet miring atau suhu terlalu tinggi.\n- Rasio 4 : 1 salah (mis. lupa pengenceran pada Westergren)."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa yang dibaca pada LED?\n\n**J:** Tinggi plasma jernih di atas eritrosit setelah tepat 1 jam.\n\n**T:** Apa beda Westergren dan Wintrobe?\n\n**J:** Westergren darah diencerkan 4 : 1; Wintrobe tidak diencerkan.\n\n**T:** Mengapa pipet harus tegak lurus?\n\n**J:** Miring membuat LED meningkat palsu."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk4-led-q1",
+        "tipe": "mcq",
+        "stem": "Pada LED Westergren, perbandingan darah EDTA : NaCl adalah…",
+        "opsi": {
+          "A": "1 : 1",
+          "B": "2 : 1",
+          "C": "4 : 1",
+          "D": "9 : 1",
+          "E": "Tidak diencerkan"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "4 : 1 (2 mL darah : 0,5 mL NaCl)."
+        }
+      },
+      {
+        "id": "pk4-led-q2",
+        "tipe": "mcq",
+        "stem": "Yang dibaca pada pemeriksaan LED setelah tepat 1 jam adalah…",
+        "opsi": {
+          "A": "Tinggi eritrosit yang mengendap",
+          "B": "Tinggi plasma jernih di atas eritrosit",
+          "C": "Tinggi buffy coat",
+          "D": "Volume darah total",
+          "E": "Warna plasma"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "LED = tinggi plasma jernih (mm/jam)."
+        }
+      },
+      {
+        "id": "pk4-led-q3",
+        "tipe": "mcq",
+        "stem": "Faktor yang MENURUNKAN LED adalah…",
+        "opsi": {
+          "A": "Tabung miring",
+          "B": "Suhu kamar tinggi",
+          "C": "Antikoagulan berlebih",
+          "D": "Tabung lebih panjang",
+          "E": "Infeksi"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Antikoagulan berlebih, darah membeku sebagian, dan darah > 2 jam menurunkan LED."
+        }
+      },
+      {
+        "id": "pk4-led-q4",
+        "tipe": "mcq",
+        "stem": "Perbedaan utama Wintrobe dengan Westergren adalah…",
+        "opsi": {
+          "A": "Wintrobe memakai heparin",
+          "B": "Wintrobe tidak mengencerkan darah",
+          "C": "Wintrobe dibaca 2 jam",
+          "D": "Wintrobe memakai kapiler",
+          "E": "Tidak ada perbedaan"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Wintrobe: darah EDTA tanpa pengenceran."
+        }
+      },
+      {
+        "id": "pk4-led-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Tabung pengukur; harus tegak lurus (miring membuat LED palsu tinggi).»",
+        "opsi": {
+          "A": "NaCl (atau Na-sitrat 3,2%)",
+          "B": "Pipet Westergren",
+          "C": "Darah EDTA",
+          "D": "Waterbath / inkubator 37 °C"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Pipet Westergren: Tabung pengukur; harus tegak lurus (miring membuat LED palsu tinggi)."
+        }
+      },
+      {
+        "id": "pk4-led-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Sampel; EDTA mengikat Ca²⁺ sehingga darah tidak membeku selama mengendap.»",
+        "opsi": {
+          "A": "Darah tanpa antikoagulan",
+          "B": "Tabel mikrohematokrit",
+          "C": "Darah EDTA",
+          "D": "Waterbath / inkubator 37 °C"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Darah EDTA: Sampel; EDTA mengikat Ca²⁺ sehingga darah tidak membeku selama mengendap."
+        }
+      },
+      {
+        "id": "pk4-led-q7",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Pengencer; rasio darah : pengencer = 4 : 1.»",
+        "opsi": {
+          "A": "NaCl (atau Na-sitrat 3,2%)",
+          "B": "Kertas saring",
+          "C": "Lancet steril",
+          "D": "Alkohol 70%"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "NaCl (atau Na-sitrat 3,2%): Pengencer; rasio darah : pengencer = 4 : 1."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Satuan dan waktu baca LED",
+      "belakang": "mm/jam; dibaca tepat 1 jam"
+    },
+    {
+      "depan": "Rasio darah : pengencer Westergren",
+      "belakang": "4 : 1 (darah EDTA : NaCl, atau darah : Na-sitrat)"
+    },
+    {
+      "depan": "Normal LED Westergren",
+      "belakang": "♂ 0–15; ♀ 0–20 mm/jam"
+    },
+    {
+      "depan": "Normal LED Wintrobe",
+      "belakang": "♂ 0–10; ♀ 0–20 mm/jam; tanpa pengenceran"
+    },
+    {
+      "depan": "Faktor yang menaikkan LED",
+      "belakang": "Tabung miring, suhu tinggi, tabung lebih panjang/lebar"
+    },
+    {
+      "depan": "Faktor yang menurunkan LED",
+      "belakang": "Antikoagulan berlebih, darah membeku sebagian, darah > 2 jam"
+    },
+    {
+      "depan": "Tiga tahap sedimentasi",
+      "belakang": "Rouleaux → pengendapan cepat → pengendapan lambat"
+    },
+    {
+      "depan": "Fungsi: Darah EDTA?",
+      "belakang": "Sampel; EDTA mengikat Ca²⁺ sehingga darah tidak membeku selama mengendap."
+    },
+    {
+      "depan": "Fungsi: NaCl (atau Na-sitrat 3,2%)?",
+      "belakang": "Pengencer; rasio darah : pengencer = 4 : 1."
+    },
+    {
+      "depan": "Fungsi: Pipet Westergren?",
+      "belakang": "Tabung pengukur; harus tegak lurus (miring membuat LED palsu tinggi)."
+    },
+    {
+      "depan": "Nilai normal LED Westergren untuk laki-laki (mm/jam)? tulis rentang, mis. 0–10.",
+      "belakang": "0–15. ♂ 0–15; ♀ 0–20 mm/jam."
+    }
+  ]
+}

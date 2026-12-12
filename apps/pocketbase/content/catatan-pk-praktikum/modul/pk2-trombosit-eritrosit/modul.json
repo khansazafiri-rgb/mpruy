@@ -1,0 +1,402 @@
+{
+  "id": "pk2-trombosit-eritrosit",
+  "no": 4,
+  "judul": "PK2 · Hitung trombosit dan eritrosit manual",
+  "ringkas": "Larutan pengencer yang benar, pengenceran 200×, kotak yang dihitung, dan rumus trombosit (500 × R) serta eritrosit (10.000 × Q).",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 80,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "trombosit-vaskular",
+    "anemia"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Larutan pengencer yang benar, pengenceran 200×, kotak yang dihitung, dan rumus trombosit (500 × R) serta eritrosit (10.000 × Q)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Sama dengan hitung leukosit: darah diencerkan, dimasukkan ke kamar hitung Neubauer, sel dihitung di kotak yang volumenya diketahui. Bedanya: pengencer, pengenceran, kotak, dan objektif.\n\nPerumpamaan: Masih sensus kota yang sama, tetapi yang dihitung warga yang jauh lebih banyak (eritrosit) atau jauh lebih kecil (trombosit), jadi kotaknya dan faktornya berbeda."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Kamar hitung Improved Neubauer + gelas penutup\n- Pipet Thoma eritrosit (0,5 → 101)\n- Larutan Rees-Ecker (trombosit)\n- Larutan Hayem (eritrosit)\n- Mikroskop objektif 45×"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Larutan Rees-Ecker",
+              "Pengencer trombosit (pengenceran 200×)."
+            ],
+            [
+              "Larutan Hayem",
+              "Pengencer eritrosit (pengenceran 200×); eritrosit tetap utuh dan tidak lisis."
+            ],
+            [
+              "Larutan Turk",
+              "Pengencer leukosit (20×) — bukan untuk eritrosit/trombosit."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Hisap darah dengan pipet Thoma sampai tanda 0,5.",
+              "Mengambil 1 bagian darah."
+            ],
+            [
+              "2",
+              "Hisap larutan pengencer sampai tanda 101 (Hayem untuk eritrosit, Rees-Ecker untuk trombosit).",
+              "Pengenceran 200× (0,5 darah : 100 pengencer)."
+            ],
+            [
+              "3",
+              "Campur rata di bagian bulat pipet, buang beberapa tetes pertama.",
+              "Isi batang pipet hanya pengencer."
+            ],
+            [
+              "4",
+              "Teteskan lewat tepi gelas penutup; biarkan sel mengendap.",
+              "Sel berada satu bidang."
+            ],
+            [
+              "5",
+              "Lihat dengan objektif 45×.",
+              "Sel kecil perlu perbesaran lebih besar daripada leukosit."
+            ],
+            [
+              "6",
+              "Trombosit: hitung di 4 kotak W. Eritrosit: hitung di 5 kotak R/E (1 tengah + 4 sudut).",
+              "Eritrosit jauh lebih banyak sehingga cukup kotak kecil (volume 0,004 mm³ per kotak)."
+            ],
+            [
+              "7",
+              "Cek sebaran: selisih antar kotak eritrosit < 20. Lalu hitung.",
+              "Selisih besar = sebaran tidak merata."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Trombosit: (1 ÷ 0,4) × 200 × R = **500 × R** /mm³ (R = jumlah di 4 kotak W).\n- Eritrosit: (1 ÷ 0,02) × 200 × Q = **10.000 × Q** /mm³ (Q = jumlah di 5 kotak R)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Bandingkan dengan rujukan dosen."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Misal 5 kotak R berisi 450 eritrosit → 450 × 10.000 = 4.500.000/mm³ (4,5 juta/mm³).\n- Misal 4 kotak W berisi 300 trombosit → 300 × 500 = 150.000/mm³."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Sel",
+            "Pengencer",
+            "Pengenceran",
+            "Kotak",
+            "Rumus /mm³",
+            "Syarat sebaran"
+          ],
+          "baris": [
+            [
+              "Leukosit",
+              "Turk",
+              "20×",
+              "4 kotak W",
+              "50 × P",
+              "selisih < 15"
+            ],
+            [
+              "Trombosit",
+              "Rees-Ecker",
+              "200×",
+              "4 kotak W",
+              "500 × R",
+              "—"
+            ],
+            [
+              "Eritrosit",
+              "Hayem",
+              "200×",
+              "5 kotak R",
+              "10.000 × Q",
+              "selisih < 20"
+            ]
+          ],
+          "judul": "Ringkasan kamar hitung"
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Pipet Thoma eritrosit",
+              "Darah sampai tanda 0,5 → Larutan Hayem sampai tanda 101"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Racik pipet Thoma untuk eritrosit"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Darah sampai 0,5 lalu Hayem sampai 101 → pengenceran 200×."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Pipet Thoma trombosit",
+              "Darah sampai tanda 0,5 → Larutan Rees-Ecker sampai tanda 101"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Racik pipet Thoma untuk trombosit"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Darah sampai 0,5 lalu Rees-Ecker sampai 101 → pengenceran 200×."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Jumlah trombosit pasien dengan kamar hitung Neubauer adalah sekian per milimeter kubik, dihitung dari empat kotak W dengan pengenceran dua ratus kali.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Tertukar pengencer (Turk untuk trombosit).\n- Menghitung eritrosit di kotak W atau trombosit di kotak R.\n- Faktor tertukar: trombosit × 500, eritrosit × 10.000, leukosit × 50.\n- Objektif salah: leukosit 10×; eritrosit dan trombosit 45×."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Dari mana angka 500 pada trombosit?\n\n**J:** (1 ÷ 0,4 mm³) × pengenceran 200 = 500.\n\n**T:** Dari mana angka 10.000 pada eritrosit?\n\n**J:** (1 ÷ 0,02 mm³) × pengenceran 200 = 10.000.\n\n**T:** Mengapa eritrosit cukup dihitung di 5 kotak R saja?\n\n**J:** Eritrosit sangat banyak; 5 kotak kecil sudah mewakili (volume total 0,02 mm³)."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk2-trombosit-eritrosit-q1",
+        "tipe": "mcq",
+        "stem": "Larutan pengencer untuk hitung trombosit manual adalah…",
+        "opsi": {
+          "A": "Turk",
+          "B": "Hayem",
+          "C": "Rees-Ecker",
+          "D": "Drabkin",
+          "E": "Wright"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Trombosit: Rees-Ecker; eritrosit: Hayem; leukosit: Turk."
+        }
+      },
+      {
+        "id": "pk2-trombosit-eritrosit-q2",
+        "tipe": "mcq",
+        "stem": "Hitung trombosit dan eritrosit manual memakai pipet Thoma (darah sampai tanda 0,5, pengencer sampai tanda 101). Pengencerannya…",
+        "opsi": {
+          "A": "100×",
+          "B": "20×",
+          "C": "400×",
+          "D": "200×"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Pipet Thoma 0,5 → 101 = pengenceran 200×. (Hitung leukosit dengan pengencer 20×.)"
+        }
+      },
+      {
+        "id": "pk2-trombosit-eritrosit-q3",
+        "tipe": "mcq",
+        "stem": "Di 4 kotak W ditemukan 300 trombosit. Jumlah trombosit per mm³ adalah…",
+        "opsi": {
+          "A": "300.000",
+          "B": "150.000",
+          "C": "15.000",
+          "D": "60.000"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "300 × 500 = 150.000/mm³ (faktor 500 untuk 4 kotak W, pengenceran 200×)."
+        }
+      },
+      {
+        "id": "pk2-trombosit-eritrosit-q4",
+        "tipe": "mcq",
+        "stem": "Di 5 kotak R ditemukan 450 eritrosit. Jumlah eritrosit per mm³ adalah…",
+        "opsi": {
+          "A": "2.250.000",
+          "B": "450.000",
+          "C": "4.500.000",
+          "D": "9.000.000"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "450 × 10.000 = 4.500.000/mm³ (faktor 10.000 untuk 5 kotak R, pengenceran 200×)."
+        }
+      },
+      {
+        "id": "pk2-trombosit-eritrosit-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Pengencer eritrosit (pengenceran 200×);»",
+        "opsi": {
+          "A": "Differential counter / tabel tally",
+          "B": "Metanol",
+          "C": "Larutan Hayem",
+          "D": "Larutan Rees-Ecker"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Larutan Hayem: Pengencer eritrosit (pengenceran 200×); eritrosit tetap utuh dan tidak lisis."
+        }
+      },
+      {
+        "id": "pk2-trombosit-eritrosit-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Pengencer leukosit (20×) — bukan untuk eritrosit/trombosit.»",
+        "opsi": {
+          "A": "Cat Wright",
+          "B": "Cat Giemsa",
+          "C": "Larutan Turk",
+          "D": "Brilliant Cresyl Blue 1%"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Larutan Turk: Pengencer leukosit (20×) — bukan untuk eritrosit/trombosit."
+        }
+      },
+      {
+        "id": "pk2-trombosit-eritrosit-q7",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Pengencer trombosit (pengenceran 200×).»",
+        "opsi": {
+          "A": "Cat Giemsa",
+          "B": "Minyak imersi",
+          "C": "Larutan Rees-Ecker",
+          "D": "Air / buffer-air"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Larutan Rees-Ecker: Pengencer trombosit (pengenceran 200×)."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Pengencer dan rumus trombosit",
+      "belakang": "Rees-Ecker, 200×, 4 kotak W, × 500"
+    },
+    {
+      "depan": "Pengencer dan rumus eritrosit",
+      "belakang": "Hayem, 200×, 5 kotak R, × 10.000"
+    },
+    {
+      "depan": "Tanda pipet Thoma eritrosit/trombosit",
+      "belakang": "Darah 0,5, pengencer sampai 101"
+    },
+    {
+      "depan": "Objektif untuk leukosit vs eritrosit/trombosit",
+      "belakang": "Leukosit 10×; eritrosit dan trombosit 45×"
+    },
+    {
+      "depan": "Batas selisih antar kotak eritrosit",
+      "belakang": "< 20"
+    },
+    {
+      "depan": "Fungsi: Larutan Rees-Ecker?",
+      "belakang": "Pengencer trombosit (pengenceran 200×)."
+    },
+    {
+      "depan": "Fungsi: Larutan Hayem?",
+      "belakang": "Pengencer eritrosit (pengenceran 200×); eritrosit tetap utuh dan tidak lisis."
+    },
+    {
+      "depan": "Fungsi: Larutan Turk?",
+      "belakang": "Pengencer leukosit (20×) — bukan untuk eritrosit/trombosit."
+    },
+    {
+      "depan": "Pengenceran pada hitung trombosit dan eritrosit manual (kali)?",
+      "belakang": "200×. Pipet Thoma 0,5 → 101 = pengenceran 200×."
+    },
+    {
+      "depan": "Di 4 kotak W ditemukan 300 trombosit. Trombosit per mm³?",
+      "belakang": "150.000. 300 × 500 = 150.000/mm³."
+    },
+    {
+      "depan": "Di 5 kotak R ditemukan 450 eritrosit. Eritrosit per mm³?",
+      "belakang": "4.500.000. 450 × 10.000 = 4.500.000/mm³."
+    }
+  ]
+}

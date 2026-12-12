@@ -1,0 +1,283 @@
+{
+  "id": "pk4-rumpel-leede",
+  "no": 14,
+  "judul": "PK4 · Uji Rumpel-Leede",
+  "ringkas": "Apa yang dinilai, tekanan manset dan lama, tempat menghitung petekie, nilai normal, dan fakta bahwa tes bisa positif walau bleeding time normal.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 61,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "trombosit-vaskular"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Apa yang dinilai, tekanan manset dan lama, tempat menghitung petekie, nilai normal, dan fakta bahwa tes bisa positif walau bleeding time normal."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Menilai kerapuhan dinding pembuluh darah (resistensi kapiler) serta jumlah dan fungsi trombosit. Tekanan manset membuat kapiler mengalami stres; kapiler rapuh atau trombosit kurang akan 'bocor' sebagai petekie.\n\nPerumpamaan: Selang air kecil yang ditekan dari luar: kalau dindingnya rapuh atau tambalannya kurang, muncul bocoran kecil. Di kulit bocoran itu tampak sebagai bintik merah (petekie)."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Tensimeter (manset)\n- Stopwatch\n- Penanda lingkaran Ø 5 cm"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Manset tensimeter",
+              "Memberi tekanan antara sistol dan diastol (maks 100 mmHg) sehingga aliran vena terbendung dan kapiler diuji."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Pasang manset di lengan atas, tekanan antara sistol dan diastol (maksimal 100 mmHg).",
+              "Tekanan cukup membendung vena tanpa menutup arteri."
+            ],
+            [
+              "2",
+              "Pertahankan 5 menit.",
+              "Waktu stres kapiler yang baku."
+            ],
+            [
+              "3",
+              "Lepaskan manset.",
+              "Darah mengalir kembali; petekie tampak."
+            ],
+            [
+              "4",
+              "Hitung petekie pada daerah volar antebrachii, 5 cm distal dari fossa cubiti, dalam lingkaran Ø 5 cm.",
+              "Area baku supaya hasil dapat dibandingkan."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Tekanan = antara **sistol dan diastol**, maks **100 mmHg**, **5 menit**.\n- Hitung petekie di lingkaran Ø 5 cm, 5 cm distal fossa cubiti (volar antebrachii)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Normal: < 5 petekie per lingkaran Ø 5 cm (laporan Ejo menulis ≤ 5)."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: **0 petekie** → normal (negatif).\n- Modifikasi lain: 15 menit setelah dilepas, seluruh volar antebrachii: < 10 negatif; 10–20 meragukan; > 20 positif."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Tes ini sering positif pada trombositopenia dan bisa positif walaupun bleeding time normal."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada uji Rumpel-Leede ini ditemukan nol petekie, hasilnya negatif, dalam batas normal.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Tekanan > 100 mmHg.\n- Menghitung petekie di luar area baku (5 cm distal fossa cubiti, Ø 5 cm).\n- Mengira tes normal berarti bleeding time pasti normal (tidak selalu)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Batas normal: penuntun '< 5'; laporan Ejo '≤ 5'; teori MEDCOEL menyebut '< 5'. Ikuti dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa yang dinilai uji Rumpel-Leede?\n\n**J:** Resistensi/kerapuhan kapiler serta jumlah (dan fungsi) trombosit.\n\n**T:** Berapa tekanan dan lama manset?\n\n**J:** Antara sistol dan diastol (maks 100 mmHg), 5 menit."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk4-rumpel-leede-q1",
+        "tipe": "mcq",
+        "stem": "Tekanan manset pada uji Rumpel-Leede adalah…",
+        "opsi": {
+          "A": "Di atas sistol",
+          "B": "Di bawah diastol",
+          "C": "Antara sistol dan diastol, maksimal 100 mmHg",
+          "D": "200 mmHg",
+          "E": "40 mmHg"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Antara sistol dan diastol (maks 100 mmHg) selama 5 menit."
+        }
+      },
+      {
+        "id": "pk4-rumpel-leede-q2",
+        "tipe": "mcq",
+        "stem": "Uji Rumpel-Leede menilai…",
+        "opsi": {
+          "A": "Jalur intrinsik",
+          "B": "Resistensi kapiler dan trombosit",
+          "C": "Fibrinolisis",
+          "D": "Jalur ekstrinsik",
+          "E": "Fungsi hati"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Kerapuhan kapiler serta jumlah/fungsi trombosit."
+        }
+      },
+      {
+        "id": "pk4-rumpel-leede-q3",
+        "tipe": "mcq",
+        "stem": "Rumpel-Leede dapat positif walaupun…",
+        "opsi": {
+          "A": "LED normal",
+          "B": "Bleeding time normal",
+          "C": "Clotting time memanjang",
+          "D": "Hematokrit tinggi",
+          "E": "Leukosit normal"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Penuntun: Rumpel-Leede bisa positif walaupun bleeding time normal."
+        }
+      },
+      {
+        "id": "pk4-rumpel-leede-q4",
+        "tipe": "mcq",
+        "stem": "Berapa lama manset dipertahankan pada uji Rumpel-Leede?",
+        "opsi": {
+          "A": "3 menit",
+          "B": "5 menit",
+          "C": "10 menit",
+          "D": "1 menit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Manset dipertahankan 5 menit pada tekanan antara sistolik dan diastolik."
+        }
+      },
+      {
+        "id": "pk4-rumpel-leede-q5",
+        "tipe": "mcq",
+        "stem": "Tekanan manset pada uji Rumpel-Leede diatur di antara sistolik dan diastolik, dengan batas maksimal…",
+        "opsi": {
+          "A": "140 mmHg",
+          "B": "80 mmHg",
+          "C": "100 mmHg",
+          "D": "120 mmHg"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Tekanan antara sistolik dan diastolik, maksimal 100 mmHg."
+        }
+      },
+      {
+        "id": "pk4-rumpel-leede-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Memberi tekanan antara sistol dan diastol (maks 100 mmHg) sehingga aliran vena terbendung dan kapiler diuji.»",
+        "opsi": {
+          "A": "Alkohol 70%",
+          "B": "Waterbath / inkubator 37 °C",
+          "C": "Darah EDTA",
+          "D": "Manset tensimeter"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Manset tensimeter: Memberi tekanan antara sistol dan diastol (maks 100 mmHg) sehingga aliran vena terbendung dan kapiler diuji."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Nama lain Rumpel-Leede",
+      "belakang": "Tes tourniquet / tes resistensi kapiler"
+    },
+    {
+      "depan": "Tekanan dan lama manset Rumpel-Leede",
+      "belakang": "Antara sistol–diastol, maks 100 mmHg; 5 menit"
+    },
+    {
+      "depan": "Area baca petekie",
+      "belakang": "Volar antebrachii, 5 cm distal fossa cubiti, lingkaran Ø 5 cm"
+    },
+    {
+      "depan": "Normal Rumpel-Leede",
+      "belakang": "< 5 petekie per lingkaran Ø 5 cm"
+    },
+    {
+      "depan": "Rumpel-Leede dan bleeding time",
+      "belakang": "Rumpel-Leede bisa positif walau bleeding time normal"
+    },
+    {
+      "depan": "Fungsi: Manset tensimeter?",
+      "belakang": "Memberi tekanan antara sistol dan diastol (maks 100 mmHg) sehingga aliran vena terbendung dan kapiler diuji."
+    },
+    {
+      "depan": "Apa yang dinilai uji Rumpel-Leede?",
+      "belakang": "Resistensi/kerapuhan kapiler serta jumlah (dan fungsi) trombosit."
+    },
+    {
+      "depan": "Berapa tekanan dan lama manset?",
+      "belakang": "Antara sistol dan diastol (maks 100 mmHg), 5 menit."
+    }
+  ]
+}

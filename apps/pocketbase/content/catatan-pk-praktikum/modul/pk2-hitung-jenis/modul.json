@@ -1,0 +1,306 @@
+{
+  "id": "pk2-hitung-jenis",
+  "no": 7,
+  "judul": "PK2 · Hitung jenis leukosit",
+  "ringkas": "Jumlah sel minimal, objektif, pola menggeser, enam jenis leukosit, membaca persentase terhadap rujukan, dan istilah (eosinofilia, shift to the left, dst).",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 93,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "hemopoisis-darah-tepi"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Jumlah sel minimal, objektif, pola menggeser, enam jenis leukosit, membaca persentase terhadap rujukan, dan istilah (eosinofilia, shift to the left, dst)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Mengidentifikasi minimal 100 leukosit pada apusan terwarnai, dikelompokkan menjadi 6 jenis. Karena totalnya 100, jumlah tiap jenis langsung menjadi persen.\n\nPerumpamaan: Survei: kita tidak menanyai semua orang, cukup 100 orang, lalu melaporkan persentasenya."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Apusan darah tepi terwarnai\n- Mikroskop objektif 100× + minyak imersi\n- Differential counter atau tabel tally"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Minyak imersi",
+              "Menambah daya pisah pada objektif 100× untuk mengenali morfologi sel."
+            ],
+            [
+              "Differential counter / tabel tally",
+              "Mencatat hitungan 6 jenis sampai total 100."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Pasang objektif 100× dengan minyak imersi pada counting area (daerah tipis).",
+              "Di daerah tebal sel menumpuk dan sulit dikenali."
+            ],
+            [
+              "2",
+              "Mulai dari satu tepi, geser sampai tepi lain, pindah 2–3 lapang pandang, lalu kembali (zig-zag).",
+              "Menyisir merata dan tidak menghitung sel yang sama dua kali."
+            ],
+            [
+              "3",
+              "Identifikasi dan hitung minimal 100 leukosit.",
+              "Sampel 100 sel membuat jumlah = persen."
+            ],
+            [
+              "4",
+              "Kelompokkan: eosinofil, basofil, neutrofil batang (stab), neutrofil segmen, limfosit, monosit.",
+              "Enam jenis standar."
+            ],
+            [
+              "5",
+              "Laporkan Eos / Baso / Stab / Segm / Limfo / Mono dan simpulkan.",
+              "Dibandingkan rujukan: eosinofilia, limfositosis, monositopenia, shift to the left, dll."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Total harus **100**. Jumlah tiap jenis = persen jenis itu.\n- Urutan laporan: **Eos / Baso / Stab / Segm / Limfo / Mono**."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Rujukan di laporan Ejo: eosinofil 0,6–5,4%; basofil 0,3–1,4%; neutrofil 39,8–70,5%; limfosit 28,1–49,9%; monosit 4,3–10%.\n- Ikuti rujukan dari dosen."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: Eos 4, Baso 1, Stab 6, Segm 57, Limfo 30, Mono 2 (total 100). Monosit 2% < 4,3% → **monositopenia**.\n- Contoh penuntun: 4 / 1 / 5 / 59 / 27 / 4.\n- **Shift to the left** = ↑ stab ± leukositosis (infeksi bakterial)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Bila banyak normoblast (≥ 10 per 100 leukosit), inti normoblast ikut terhitung sebagai leukosit, sehingga hitung leukosit perlu dikoreksi: Leukosit koreksi = 100 ÷ (100 + N) × hitung leukosit (N = jumlah normoblast per 100 leukosit)."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada hitung jenis seratus leukosit saya mendapatkan eosinofil sekian, basofil sekian, neutrofil batang sekian, neutrofil segmen sekian, limfosit sekian, dan monosit sekian persen, dengan kesimpulan sesuai rujukan.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Total bukan 100.\n- Menghitung di daerah tebal / ekor apusan.\n- Tidak zig-zag sehingga menghitung sel dobel.\n- Mencampur stab dengan segmen.\n- Menyimpulkan dengan rujukan sendiri, bukan dari dosen."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Rujukan persentase di laporan Ejo; ikuti rujukan dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Mengapa menghitung 100 sel?\n\n**J:** Agar jumlah tiap jenis langsung menjadi persen.\n\n**T:** Sebut enam jenis leukosit yang dilaporkan.\n\n**J:** Eosinofil, basofil, neutrofil batang, neutrofil segmen, limfosit, monosit.\n\n**T:** Apa itu shift to the left?\n\n**J:** Peningkatan neutrofil batang (± sel muda), umumnya pada infeksi bakterial."
+        }
+      ]
+    },
+    {
+      "id": "ringkasan-pos",
+      "judul": "Ringkasan: yang dibawa ke pos",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "- Trombosit: Rees-Ecker, pengenceran 200×, 4 kotak W, × 500. Eritrosit: Hayem, 200×, 5 kotak R, × 10.000.\n- Retikulosit: BCB 1% (anemia: darah 2 : BCB 1), 15 menit, 1000 eritrosit, % = n/1000 × 100, koreksi dengan PCV pada anemia.\n- Apusan: sudut ≤ 30°, gerak mantap, keringkan di udara (jangan ditiup). Giemsa: fiksasi metanol, cat 20–30 menit.\n- Hitung jenis: 100 leukosit, objektif 100× minyak imersi, zig-zag, 6 jenis."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk2-hitung-jenis-q1",
+        "tipe": "mcq",
+        "stem": "Pola menggeser yang benar pada hitung jenis adalah…",
+        "opsi": {
+          "A": "Acak",
+          "B": "Zig-zag dari tepi ke tepi",
+          "C": "Hanya di ekor apusan",
+          "D": "Hanya di satu lapang pandang",
+          "E": "Dari tengah ke luar"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Zig-zag, pindah 2–3 lapang pandang, supaya merata dan tidak dobel."
+        }
+      },
+      {
+        "id": "pk2-hitung-jenis-q2",
+        "tipe": "mcq",
+        "stem": "Hasil hitung jenis: Eos 4, Baso 1, Stab 6, Segm 57, Limfo 30, Mono 2 dengan rujukan monosit 4,3–10%. Kesimpulan?",
+        "opsi": {
+          "A": "Eosinofilia",
+          "B": "Limfositosis",
+          "C": "Monositopenia",
+          "D": "Shift to the left",
+          "E": "Normal sempurna"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Monosit 2% < 4,3% → monositopenia; yang lain dalam rujukan laporan."
+        }
+      },
+      {
+        "id": "pk2-hitung-jenis-q3",
+        "tipe": "mcq",
+        "stem": "Jumlah leukosit minimal yang dihitung pada hitung jenis adalah…",
+        "opsi": {
+          "A": "500 sel",
+          "B": "25 sel",
+          "C": "50 sel",
+          "D": "100 sel"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Minimal 100 leukosit."
+        }
+      },
+      {
+        "id": "pk2-hitung-jenis-q4",
+        "tipe": "mcq",
+        "stem": "Berapa jenis sel leukosit yang dibedakan pada hitung jenis di praktikum ini?",
+        "opsi": {
+          "A": "3 jenis",
+          "B": "6 jenis",
+          "C": "8 jenis",
+          "D": "4 jenis"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Eosinofil, basofil, neutrofil batang, neutrofil segmen, limfosit, dan monosit."
+        }
+      },
+      {
+        "id": "pk2-hitung-jenis-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menambah daya pisah pada objektif 100× untuk mengenali morfologi sel.»",
+        "opsi": {
+          "A": "Larutan Hayem",
+          "B": "Brilliant Cresyl Blue 1%",
+          "C": "Larutan Turk",
+          "D": "Minyak imersi"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Minyak imersi: Menambah daya pisah pada objektif 100× untuk mengenali morfologi sel."
+        }
+      },
+      {
+        "id": "pk2-hitung-jenis-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mencatat hitungan 6 jenis sampai total 100.»",
+        "opsi": {
+          "A": "Air / buffer-air",
+          "B": "Gelas penggeser",
+          "C": "Differential counter / tabel tally",
+          "D": "Larutan buffer"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Differential counter / tabel tally: Mencatat hitungan 6 jenis sampai total 100."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Jumlah minimal leukosit pada hitung jenis",
+      "belakang": "100 sel; objektif 100× minyak imersi"
+    },
+    {
+      "depan": "Pola menggeser pada hitung jenis",
+      "belakang": "Zig-zag dari tepi ke tepi, pindah 2–3 lapang pandang"
+    },
+    {
+      "depan": "Enam jenis leukosit",
+      "belakang": "Eosinofil, basofil, neutrofil batang, neutrofil segmen, limfosit, monosit"
+    },
+    {
+      "depan": "Urutan pelaporan",
+      "belakang": "Eos / Baso / Stab / Segm / Limfo / Mono"
+    },
+    {
+      "depan": "Shift to the left",
+      "belakang": "↑ neutrofil batang ± leukositosis → infeksi bakterial"
+    },
+    {
+      "depan": "Koreksi leukosit bila normoblast ≥ 10/100 leukosit",
+      "belakang": "100 ÷ (100 + N) × hitung leukosit"
+    },
+    {
+      "depan": "Fungsi: Minyak imersi?",
+      "belakang": "Menambah daya pisah pada objektif 100× untuk mengenali morfologi sel."
+    },
+    {
+      "depan": "Fungsi: Differential counter / tabel tally?",
+      "belakang": "Mencatat hitungan 6 jenis sampai total 100."
+    },
+    {
+      "depan": "Jumlah leukosit minimal yang dihitung pada hitung jenis?",
+      "belakang": "100. Minimal 100 leukosit."
+    }
+  ]
+}

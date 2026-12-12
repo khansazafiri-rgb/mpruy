@@ -1,0 +1,349 @@
+{
+  "id": "pk3-mutu-sediaan",
+  "no": 8,
+  "judul": "PK3 · Mutu sediaan apusan dan taksiran jumlah",
+  "ringkas": "Menilai apakah sediaan layak dibaca dan menaksir jumlah leukosit/trombosit per lapang pandang dengan FN-18 atau FN-22.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 49,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "hemopoisis-darah-tepi"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Menilai apakah sediaan layak dibaca dan menaksir jumlah leukosit/trombosit per lapang pandang dengan FN-18 atau FN-22."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Evaluasi dilakukan bertahap: objektif 10× untuk mutu sediaan dan taksiran leukosit, lalu objektif 100× minyak imersi untuk morfologi sel.\n\nPerumpamaan: Seperti membaca peta: lihat dulu seluruh kota, baru masuk ke jalan-jalannya. Di tahap ini yang dinilai bukan selnya, tetapi sediaannya."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Apusan darah tepi terwarnai\n- Mikroskop (objektif 10× dan 100× minyak imersi)"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Objektif 10×",
+              "Menilai mutu sediaan dan menaksir jumlah leukosit per lapang pandang."
+            ],
+            [
+              "Objektif 100× + minyak imersi",
+              "Menilai morfologi eritrosit, leukosit, dan trombosit; menaksir trombosit."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Objektif 10×: nilai mutu sediaan — lapisan cukup tipis, eritrosit dan leukosit terpisah.",
+              "Mutu jelek membuat penilaian sel di bawahnya menipu."
+            ],
+            [
+              "2",
+              "Pastikan tidak ada endapan cat, semua sel tercat baik, dan leukosit tidak menumpuk di ekor.",
+              "Leukosit besar cenderung terdorong ke ekor apusan."
+            ],
+            [
+              "3",
+              "Pastikan panjang hapusan sekitar ½ gelas objek.",
+              "Ukuran standar apusan yang baik."
+            ],
+            [
+              "4",
+              "Taksir jumlah leukosit per lapang pandang di counting area.",
+              "Memberi kesan jumlah leukosit tanpa kamar hitung."
+            ],
+            [
+              "5",
+              "Ganti ke objektif 100× dengan minyak imersi.",
+              "Morfologi sel butuh perbesaran besar."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Leukosit/lp (obj. 10×): FN-18 normal **15–35**; FN-22 normal **22–50**.\n- Leukosit/mm³ ≈ rata-rata per lp × **300** (FN-18) atau × **200** (FN-22).\n- Trombosit (obj. 100×): FN-18: jumlah dalam **18 lp × 1000** = /mm³; FN-22: jumlah dalam **11 lp × 1000** = /mm³."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Trombosit/lp: FN-18 normal 8–25; FN-22 normal 13–40 (atau tampak menggerombol). Ikuti angka dari dosen."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- FN-18, rata-rata 25 leukosit/lp → ≈ 25 × 300 = 7.500/mm³."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Parameter",
+            "FN-18",
+            "FN-22"
+          ],
+          "baris": [
+            [
+              "Leukosit/lp (10×)",
+              "15–35",
+              "22–50"
+            ],
+            [
+              "Pengali leukosit",
+              "× 300",
+              "× 200"
+            ],
+            [
+              "Trombosit/lp (100×)",
+              "8–25",
+              "13–40"
+            ],
+            [
+              "Taksir trombosit/mm³",
+              "jumlah dalam 18 lp × 1000",
+              "jumlah dalam 11 lp × 1000"
+            ]
+          ],
+          "judul": "Normal per lapang pandang menurut FN"
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "Leukosit/lp FN-18",
+              "15–35"
+            ],
+            [
+              "Leukosit/lp FN-22",
+              "22–50"
+            ],
+            [
+              "Trombosit/lp FN-18",
+              "8–25"
+            ],
+            [
+              "Trombosit/lp FN-22",
+              "13–40"
+            ]
+          ],
+          "judul": "Pasangkan FN dengan nilai normal"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada apusan darah tepi ini mutu sediaan baik: tipis, eritrosit dan leukosit terpisah, tanpa endapan cat, dan leukosit tidak menumpuk di ekor.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Langsung ke 100× tanpa menilai mutu sediaan.\n- Salah memakai angka FN (FN-18 vs FN-22).\n- Menilai di daerah tebal atau ekor."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Angka normal per lapang pandang bergantung FN mikroskop; ikuti angka dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa yang dinilai pada objektif 10×?\n\n**J:** Mutu sediaan dan taksiran jumlah leukosit per lapang pandang.\n\n**T:** Normal leukosit per lapang pandang FN-18 dan FN-22?\n\n**J:** FN-18: 15–35; FN-22: 22–50."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk3-mutu-sediaan-q1",
+        "tipe": "mcq",
+        "stem": "Pada evaluasi apusan, objektif 10× dipakai untuk…",
+        "opsi": {
+          "A": "Menilai morfologi trombosit",
+          "B": "Menilai mutu sediaan dan menaksir leukosit",
+          "C": "Menghitung retikulosit",
+          "D": "Mencari Auer rod",
+          "E": "Menilai inklusi eritrosit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "10×: mutu sediaan + taksiran leukosit; 100× minyak imersi: morfologi."
+        }
+      },
+      {
+        "id": "pk3-mutu-sediaan-q2",
+        "tipe": "mcq",
+        "stem": "Normal leukosit per lapang pandang pada mikroskop FN-18 (objektif 10×) adalah…",
+        "opsi": {
+          "A": "5–10",
+          "B": "15–35",
+          "C": "22–50",
+          "D": "50–100",
+          "E": "8–25"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "FN-18: 15–35; FN-22: 22–50."
+        }
+      },
+      {
+        "id": "pk3-mutu-sediaan-q3",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menilai morfologi eritrosit, leukosit, dan trombosit;»",
+        "opsi": {
+          "A": "Inti limfosit kecil",
+          "B": "Central pallor",
+          "C": "Objektif 100× + minyak imersi",
+          "D": "Hitung jenis 100 leukosit"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Objektif 100× + minyak imersi: Menilai morfologi eritrosit, leukosit, dan trombosit; menaksir trombosit."
+        }
+      },
+      {
+        "id": "pk3-mutu-sediaan-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menilai mutu sediaan dan menaksir jumlah leukosit per lapang pandang.»",
+        "opsi": {
+          "A": "Objektif 100× + minyak imersi",
+          "B": "Objektif 10×",
+          "C": "Hitung jenis 100 leukosit",
+          "D": "Inti limfosit kecil"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Objektif 10×: Menilai mutu sediaan dan menaksir jumlah leukosit per lapang pandang."
+        }
+      },
+      {
+        "id": "pk3-mutu-sediaan-q5",
+        "tipe": "mcq",
+        "stem": "Pasangan yang paling tepat untuk «Trombosit/lp FN-22» adalah…",
+        "opsi": {
+          "A": "13–40",
+          "B": "8–25",
+          "C": "22–50",
+          "D": "15–35"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Trombosit/lp FN-22 → 13–40."
+        }
+      },
+      {
+        "id": "pk3-mutu-sediaan-q6",
+        "tipe": "mcq",
+        "stem": "Pasangan yang paling tepat untuk «Leukosit/lp FN-18» adalah…",
+        "opsi": {
+          "A": "13–40",
+          "B": "15–35",
+          "C": "22–50",
+          "D": "8–25"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Leukosit/lp FN-18 → 15–35."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Normal leukosit/lp (10×) FN-18 dan FN-22",
+      "belakang": "FN-18: 15–35; FN-22: 22–50"
+    },
+    {
+      "depan": "Normal trombosit/lp FN-18 dan FN-22",
+      "belakang": "FN-18: 8–25; FN-22: 13–40"
+    },
+    {
+      "depan": "Ciri mutu apusan baik",
+      "belakang": "Tipis, sel terpisah, tanpa endapan cat, semua sel tercat baik, leukosit tak menumpuk di ekor, panjang ±½ gelas objek"
+    },
+    {
+      "depan": "Pengali taksir leukosit",
+      "belakang": "FN-18 × 300; FN-22 × 200"
+    },
+    {
+      "depan": "Fungsi: Objektif 10×?",
+      "belakang": "Menilai mutu sediaan dan menaksir jumlah leukosit per lapang pandang."
+    },
+    {
+      "depan": "Fungsi: Objektif 100× + minyak imersi?",
+      "belakang": "Menilai morfologi eritrosit, leukosit, dan trombosit; menaksir trombosit."
+    },
+    {
+      "depan": "Apa yang dinilai pada objektif 10×?",
+      "belakang": "Mutu sediaan dan taksiran jumlah leukosit per lapang pandang."
+    },
+    {
+      "depan": "Normal leukosit per lapang pandang FN-18 dan FN-22?",
+      "belakang": "FN-18: 15–35; FN-22: 22–50."
+    }
+  ]
+}

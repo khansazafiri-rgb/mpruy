@@ -1,0 +1,356 @@
+{
+  "id": "pk2-retikulosit",
+  "no": 5,
+  "judul": "PK2 · Hitung retikulosit",
+  "ringkas": "Pewarna supravital, perbandingan darah : pewarna (normal vs anemia), jumlah sel yang dihitung, rumus persen, dan koreksi pada anemia.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 117,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "anemia"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Pewarna supravital, perbandingan darah : pewarna (normal vs anemia), jumlah sel yang dihitung, rumus persen, dan koreksi pada anemia."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Retikulosit = eritrosit muda tak berinti yang masih menyimpan sisa ribosom/RNA. Sisa RNA ini bereaksi dengan Brilliant Cresyl Blue (BCB) atau New Methylene Blue membentuk presipitat granul/filamen hijau-biru pada sel yang masih hidup (supravital). Jumlahnya dihitung per 1000 eritrosit.\n\nPerumpamaan: Di stadion penuh, kita tidak mencari satu orang. Kita menghitung berapa orang di antara 1000 penonton yang memakai baju khusus (name tag). BCB adalah name tag-nya."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- BCB 1% (atau NMB 1%)\n- Tabung kecil\n- Object glass, cover glass (sediaan basah), vaselin bila perlu\n- Mikroskop objektif 100× + minyak imersi"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Brilliant Cresyl Blue 1%",
+              "Cat supravital: mengendapkan sisa RNA/ribosom pada retikulosit menjadi granul/filamen hijau-biru (sel masih hidup, belum difiksasi)."
+            ],
+            [
+              "Cat Wright",
+              "Dipakai bila sediaan kering ingin dicat ulang setelah BCB."
+            ],
+            [
+              "Minyak imersi",
+              "Memperbesar daya pisah objektif 100×."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Campur darah dan BCB 1%: sama banyak (1 : 1). Pada pasien anemia dikurangi pewarnanya: darah 2 : BCB 1.",
+              "Pada anemia eritrosit sedikit, jadi darah dibuat lebih banyak agar jumlah sel cukup untuk dihitung."
+            ],
+            [
+              "2",
+              "Campur baik-baik, inkubasi 15 menit.",
+              "Waktu agar RNA sisa menyerap cat."
+            ],
+            [
+              "3",
+              "Buat sediaan: kering (apusan dari campuran, boleh dicat ulang Wright) atau basah (1 tetes + cover glass; tepi bisa diberi vaselin).",
+              "Sediaan basah cepat; sediaan kering awet."
+            ],
+            [
+              "4",
+              "Periksa dengan objektif 100× minyak imersi.",
+              "Butiran retikulum halus perlu perbesaran besar."
+            ],
+            [
+              "5",
+              "Hitung 1000 eritrosit, catat berapa yang berupa retikulosit.",
+              "Jumlah sel besar menurunkan galat (CV)."
+            ],
+            [
+              "6",
+              "Hitung persen, lalu koreksi dengan PCV bila pasien anemia.",
+              "Eritrosit sedikit membuat persen tampak terlalu tinggi."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- **% retikulosit = retikulosit ÷ 1000 × 100** (bisa juga ‰ = per mil)\n- **Retikulosit terkoreksi = % retik × PCV pasien ÷ PCV normal**\n- Penuntun: PCV normal ♂ 50%, ♀ 40%; bab teori: 45%. **Ikuti angka dosen.**"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Laporan Ejo: 2% dianggap normal. Rujukan lain ikut dosen."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- 20 retikulosit per 1000 eritrosit → 20/1000 × 100 = **2%**.\n- Contoh koreksi: retik 5%, PCV pasien 20%, PCV normal 40% → 5 × 20/40 = **2,5%**."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Retikulosit terkoreksi menggambarkan respons sumsum tulang terhadap anemia. Setelah dikoreksi, bila masih tinggi berarti sumsum merespons (mis. perdarahan, hemolisis); bila rendah berarti produksi sumsum tidak adekuat."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Jebakan klasik: granula trombosit dan leukosit ikut terwarnai BCB dan sering dikira retikulosit. Inklusi HbH (penyakit HbH) juga tercat BCB; bedakan dari retikulosit."
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Tabung kecil",
+              "Darah 1 bagian → BCB 1% 1 bagian"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Pasien NORMAL: racik campuran retikulosit"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Pasien normal: darah 1 : BCB 1."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Tabung kecil",
+              "Darah 2 bagian → BCB 1% 1 bagian"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Pasien ANEMIA: racik campuran retikulosit"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Pasien anemia: darah 2 : BCB 1 (pewarna dikurangi)."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Persentase retikulosit pasien dengan pewarnaan Brilliant Cresyl Blue adalah sekian persen dari seribu eritrosit, dan setelah dikoreksi dengan PCV hasilnya normal, rendah, atau tinggi dibanding rujukan.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Sel yang dihitung kurang dari 1000.\n- Menghitung granula trombosit/leukosit sebagai retikulosit.\n- Lupa koreksi PCV pada pasien anemia.\n- Pasien anemia tetap dicampur 1 : 1 (seharusnya darah 2 : BCB 1).\n- Memakai objektif 40× bukan 100× minyak imersi."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- PCV normal untuk koreksi: penuntun 50% (♂) dan 40% (♀); bab teori 45%. Ikuti dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Mengapa pewarnaan retikulosit disebut supravital?\n\n**J:** Sel yang diwarnai masih hidup (belum difiksasi); sisa RNA bereaksi dengan BCB.\n\n**T:** Mengapa persen retikulosit pada anemia harus dikoreksi?\n\n**J:** Eritrosit total menurun sehingga persen retikulosit tampak tinggi secara semu.\n\n**T:** Apa yang sering dikira retikulosit?\n\n**J:** Granula trombosit/leukosit yang ikut tercat dan inklusi HbH."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk2-retikulosit-q1",
+        "tipe": "mcq",
+        "stem": "Cat supravital yang dipakai pada hitung retikulosit adalah…",
+        "opsi": {
+          "A": "Giemsa",
+          "B": "Wright",
+          "C": "Brilliant Cresyl Blue",
+          "D": "Turk",
+          "E": "Hayem"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "BCB 1% (atau NMB) mewarnai sisa RNA pada sel yang masih hidup."
+        }
+      },
+      {
+        "id": "pk2-retikulosit-q2",
+        "tipe": "mcq",
+        "stem": "Perbandingan darah : BCB pada pasien anemia adalah…",
+        "opsi": {
+          "A": "1 : 1",
+          "B": "1 : 2",
+          "C": "2 : 1",
+          "D": "4 : 1",
+          "E": "1 : 4"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Pada anemia pewarna dikurangi: darah 2 : BCB 1."
+        }
+      },
+      {
+        "id": "pk2-retikulosit-q3",
+        "tipe": "mcq",
+        "stem": "Mengapa persen retikulosit pada anemia perlu dikoreksi?",
+        "opsi": {
+          "A": "Karena retikulosit mudah rusak",
+          "B": "Karena eritrosit total rendah sehingga persen tampak tinggi semu",
+          "C": "Karena BCB mewarnai leukosit",
+          "D": "Karena sediaan basah tidak akurat",
+          "E": "Karena objektif 100× kurang jelas"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Eritrosit sedikit → persen tampak terlalu tinggi; koreksi dengan PCV pasien ÷ PCV normal."
+        }
+      },
+      {
+        "id": "pk2-retikulosit-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Memperbesar daya pisah objektif 100×.»",
+        "opsi": {
+          "A": "Cat Wright",
+          "B": "Brilliant Cresyl Blue 1%",
+          "C": "Minyak imersi",
+          "D": "Metanol"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Minyak imersi: Memperbesar daya pisah objektif 100×."
+        }
+      },
+      {
+        "id": "pk2-retikulosit-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Cat supravital: mengendapkan sisa RNA/ribosom pada retikulosit menjadi granul/filamen hijau-biru (sel masih hidup, belum difiksasi).»",
+        "opsi": {
+          "A": "Minyak imersi",
+          "B": "Kipas angin (boleh) / udara",
+          "C": "Differential counter / tabel tally",
+          "D": "Brilliant Cresyl Blue 1%"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Brilliant Cresyl Blue 1%: Cat supravital: mengendapkan sisa RNA/ribosom pada retikulosit menjadi granul/filamen hijau-biru (sel masih hidup, belum difiksasi)."
+        }
+      },
+      {
+        "id": "pk2-retikulosit-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Dipakai bila sediaan kering ingin dicat ulang setelah BCB.»",
+        "opsi": {
+          "A": "Differential counter / tabel tally",
+          "B": "Larutan Rees-Ecker",
+          "C": "Metanol",
+          "D": "Cat Wright"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Cat Wright: Dipakai bila sediaan kering ingin dicat ulang setelah BCB."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Pewarna supravital retikulosit",
+      "belakang": "Brilliant Cresyl Blue (BCB) 1% atau New Methylene Blue"
+    },
+    {
+      "depan": "Perbandingan darah : BCB normal vs anemia",
+      "belakang": "Normal 1 : 1; anemia darah 2 : BCB 1"
+    },
+    {
+      "depan": "Inkubasi darah + BCB",
+      "belakang": "15 menit"
+    },
+    {
+      "depan": "Jumlah eritrosit yang dihitung pada retikulosit",
+      "belakang": "1000 eritrosit (objektif 100× minyak imersi)"
+    },
+    {
+      "depan": "Rumus % retikulosit",
+      "belakang": "retikulosit ÷ 1000 × 100"
+    },
+    {
+      "depan": "Koreksi retikulosit pada anemia",
+      "belakang": "% retik × PCV pasien ÷ PCV normal"
+    },
+    {
+      "depan": "Fungsi: Brilliant Cresyl Blue 1%?",
+      "belakang": "Cat supravital: mengendapkan sisa RNA/ribosom pada retikulosit menjadi granul/filamen hijau-biru (sel masih hidup, belum difiksasi)."
+    },
+    {
+      "depan": "Fungsi: Cat Wright?",
+      "belakang": "Dipakai bila sediaan kering ingin dicat ulang setelah BCB."
+    },
+    {
+      "depan": "Fungsi: Minyak imersi?",
+      "belakang": "Memperbesar daya pisah objektif 100×."
+    },
+    {
+      "depan": "Retikulosit ditemukan 20 per 1000 eritrosit. Persen retikulosit?",
+      "belakang": "2%. 20/1000 × 100 = 2%."
+    }
+  ]
+}

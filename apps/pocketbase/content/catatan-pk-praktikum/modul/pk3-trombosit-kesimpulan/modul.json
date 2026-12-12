@@ -1,0 +1,499 @@
+{
+  "id": "pk3-trombosit-kesimpulan",
+  "no": 11,
+  "judul": "PK3 · Trombosit, kesimpulan, dan galeri apusan ujian",
+  "ringkas": "Taksiran jumlah per lapang pandang dan morfologi trombosit. Menyusun kesimpulan dari temuan, dan mengenali gambar yang sering dipakai: normal, anemia hipokromik mikrositik, AML M2/M4, CML, ALL, limfosit atipik, metamielosit.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 68,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "keganasan-hematologi",
+    "anemia"
+  ],
+  "materi": [
+    {
+      "id": "trombo-diuji",
+      "judul": "Evaluasi trombosit: Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Taksiran jumlah per lapang pandang dan morfologi trombosit."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Trombosit dinilai jumlahnya per lapang pandang dan morfologinya (bergerombol atau tidak, ada yang raksasa atau tidak)."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Apusan darah tepi\n- Mikroskop 100× minyak imersi"
+        }
+      ]
+    },
+    {
+      "id": "trombo-langkah",
+      "judul": "Evaluasi trombosit: Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Trombosit: taksir jumlah per lp, lihat apakah bergerombol, dan cari trombosit raksasa.",
+              "Jumlah dan ukuran menunjukkan produksi/turn-over."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "trombo-hasil",
+      "judul": "Evaluasi trombosit: Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Trombosit normal/lp: FN-18 **8–25**; FN-22 **13–40** atau tampak menggerombol."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh laporan HDT normal: Eritrosit normokromik normositik; leukosit kesan jumlah normal, morfologi normal; trombosit kesan jumlah normal, morfologi normal.\n- Contoh laporan: leukosit kesan meningkat didominasi PMN bergranula toksik, tak tampak sel muda; trombosit kesan meningkat, giant thrombosit (+)."
+        }
+      ]
+    },
+    {
+      "id": "trombo-presentasi",
+      "judul": "Evaluasi trombosit: Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Trombosit kesan jumlah cukup, tanpa trombosit raksasa.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Giant trombosit dikira artefak: ini tanda turn-over trombosit meningkat (mis. perdarahan)."
+        }
+      ]
+    },
+    {
+      "id": "galeri-diuji",
+      "judul": "Menyimpulkan dan galeri gambar ujian: Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Menyusun kesimpulan dari temuan, dan mengenali gambar yang sering dipakai: normal, anemia hipokromik mikrositik, AML M2/M4, CML, ALL, limfosit atipik, metamielosit."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Urutkan temuan (mutu → eritrosit → leukosit → trombosit), lalu rangkum dalam satu kalimat kesimpulan. Galeri ujian berasal dari gambar diskusi praktikum PK topik 3.\n\nPerumpamaan: Seperti dokter jaga menyerahkan laporan: sebutkan hal yang paling penting dulu, lalu ringkas jadi satu diagnosis kerja."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Foto apusan di tab Spot Test"
+        }
+      ]
+    },
+    {
+      "id": "galeri-langkah",
+      "judul": "Menyimpulkan dan galeri gambar ujian: Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Sebut mutu sediaan.",
+              "Menandai hasil layak dipercaya."
+            ],
+            [
+              "2",
+              "Sebut eritrosit: ukuran, warna, bentuk khusus, inklusi.",
+              "Inti dari banyak kesimpulan anemia."
+            ],
+            [
+              "3",
+              "Sebut leukosit: jumlah (kesan), sel imatur, inklusi.",
+              "Membedakan infeksi/leukemia."
+            ],
+            [
+              "4",
+              "Sebut trombosit: jumlah dan morfologi.",
+              "Melengkapi gambaran."
+            ],
+            [
+              "5",
+              "Tutup dengan kesimpulan satu kalimat.",
+              "Penguji menilai kemampuan merangkum."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "galeri-hasil",
+      "judul": "Menyimpulkan dan galeri gambar ujian: Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Format: **Mutu sediaan → Eritrosit → Leukosit → Trombosit → Kesimpulan**."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- **Anemia hipokromik mikrositik:** eritrosit hipokromik mikrositik, anisopoikilositosis, sel target, tear drop, ovalosit, fragmentosit; leukosit jumlah normal dengan metamielosit dan limfosit atipik; trombosit kesan menurun, giant platelet (+). Kesimpulan: anemia hipokromik mikrositik anisopoikilositosis; **curiga talasemia** → saran elektroforesis Hb (slide dosen).\n- **AML M4:** monoblas, promonosit, monosit. **AML M2:** mieloblas dengan Auer rod. **CML:** semua tahap maturasi seri mieloid. **ALL:** limfoblas."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Galeri yang sering muncul: (1) darah tepi normal, (2) anemia hipokromik mikrositik dengan anisopoikilositosis (target, tear drop, ovalosit, fragmentosit, sferosit), (3) AML M4 monoblas, (4) AML M2 mieloblas + Auer rod, (5) CML semua tahap maturasi, (6) ALL limfoblas, (7) limfosit atipik, (8) metamielosit."
+        }
+      ]
+    },
+    {
+      "id": "galeri-presentasi",
+      "judul": "Menyimpulkan dan galeri gambar ujian: Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada apusan darah tepi ini mutu sediaan baik. Eritrosit mikrositik hipokromik dengan anisopoikilositosis, ditemukan sel target dan tear drop. Leukosit dan trombosit dalam batas yang diberikan dosen. Kesimpulannya, gambaran anemia hipokromik mikrositik.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Kesimpulan tanpa menyebut temuan pendukung.\n- Menyebut AML tanpa Auer rod/blas yang jelas, atau CML tanpa 'semua tahap maturasi'.\n- Tertukar monoblas (AML M4) dan mieloblas Auer rod (AML M2)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Kesimpulan 'curiga talasemia' pada slide dosen berasal dari satu kasus contoh; jangan menyamaratakan untuk setiap anemia hipokromik mikrositik."
+        }
+      ]
+    },
+    {
+      "id": "galeri-cek-diri",
+      "judul": "Menyimpulkan dan galeri gambar ujian: Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa ciri khas CML pada apusan?\n\n**J:** Semua tahap maturasi seri mieloid hadir (mieloblas, promielosit, mielosit, metamielosit, stab, segmen).\n\n**T:** Apa ciri khas AML M2 pada apusan?\n\n**J:** Mieloblas dengan Auer rod.\n\n**T:** Apa ciri khas ALL?\n\n**J:** Limfoblas (dan prolimfosit) di antara limfosit matang."
+        }
+      ]
+    },
+    {
+      "id": "galeri-apusan",
+      "judul": "Galeri apusan yang sering keluar di ujian",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Lihat dulu gambarnya, tebak diagnosisnya, baru baca petunjuk di bawah tiap gambar. Latihan spot test acak ada di halaman interaktif."
+        },
+        {
+          "tipe": "gambar",
+          "file": "normal.webp",
+          "alt": "Foto apusan darah tepi: Darah tepi normal",
+          "caption": "Darah tepi normal",
+          "lihat": "Eritrosit: ukuran seragam, central pallor ±⅓ diameter. · Leukosit: ada neutrofil segmen dan limfosit tampak matang. · Tidak ada sel muda, tidak ada bentuk aneh.",
+          "w": 627,
+          "h": 468
+        },
+        {
+          "tipe": "teks",
+          "isi": "Eritrosit normokromik normositik dengan central pallor jelas, leukosit matang, tanpa sel abnormal → darah tepi normal."
+        },
+        {
+          "tipe": "gambar",
+          "file": "anemia-1.webp",
+          "alt": "Foto apusan darah tepi: Anemia hipokromik mikrositik dengan anisopoikilositosis",
+          "caption": "Anemia hipokromik mikrositik dengan anisopoikilositosis",
+          "lihat": "Eritrosit lebih kecil dari inti limfosit kecil dan tampak pucat. · Central pallor melebar, ukuran dan bentuk bervariasi. · Ada sel target / ovalosit / tear drop.",
+          "w": 720,
+          "h": 689
+        },
+        {
+          "tipe": "teks",
+          "isi": "Eritrosit mikrositik hipokromik dengan anisopoikilositosis → anemia hipokromik mikrositik."
+        },
+        {
+          "tipe": "gambar",
+          "file": "anemia-2.webp",
+          "alt": "Foto apusan darah tepi: Anemia hipokromik mikrositik dengan anisopoikilositosis",
+          "caption": "Anemia hipokromik mikrositik dengan anisopoikilositosis",
+          "lihat": "Eritrosit pucat dan kecil (hipokromik mikrositik). · Terlihat sferosit, ovalosit, dan fragmentosit. · Satu neutrofil segmen tampak di dasar gambar.",
+          "w": 720,
+          "h": 711
+        },
+        {
+          "tipe": "teks",
+          "isi": "Anemia hipokromik mikrositik dengan anisopoikilositosis (sferosit, ovalosit, fragmentosit, neutrofil segmen)."
+        },
+        {
+          "tipe": "gambar",
+          "file": "anemia-3.webp",
+          "alt": "Foto apusan darah tepi: Anemia hipokromik mikrositik dengan anisopoikilositosis",
+          "caption": "Anemia hipokromik mikrositik dengan anisopoikilositosis",
+          "lihat": "Eritrosit hipokromik, ukuran bervariasi. · Cari sel dengan titik gelap di tengah (sasaran tembak). · Cari sel berbentuk tetesan air mata.",
+          "w": 550,
+          "h": 463
+        },
+        {
+          "tipe": "teks",
+          "isi": "Ada sel target dan tear drop di latar eritrosit hipokromik mikrositik → anemia hipokromik mikrositik anisopoikilositosis."
+        },
+        {
+          "tipe": "gambar",
+          "file": "metamielosit.webp",
+          "alt": "Foto apusan darah tepi: Metamielosit (leukosit imatur)",
+          "caption": "Metamielosit (leukosit imatur)",
+          "lihat": "Latar: eritrosit hipokromik dengan bentuk bervariasi. · Satu leukosit besar di tengah dengan inti berlekuk seperti ginjal. · Sitoplasma sudah berbutir, inti belum bersegmen.",
+          "w": 640,
+          "h": 512
+        },
+        {
+          "tipe": "teks",
+          "isi": "Inti berlekuk (tapal kuda/ginjal) tanpa nukleolus = metamielosit, leukosit imatur seri neutrofil (immature granulocyte)."
+        },
+        {
+          "tipe": "gambar",
+          "file": "limfosit-atipik.webp",
+          "alt": "Foto apusan darah tepi: Limfosit atipik",
+          "caption": "Limfosit atipik",
+          "lihat": "Latar: eritrosit hipokromik. · Satu leukosit besar dengan inti bulat dan sitoplasma luas, biru, tepi 'menyesuaikan' eritrosit di sekitarnya. · Konteks klasik: infeksi virus.",
+          "w": 640,
+          "h": 512
+        },
+        {
+          "tipe": "teks",
+          "isi": "Limfosit besar bersitoplasma luas dan tepi tidak teratur = limfosit atipik (plasmasitoid/monositoid), khas infeksi virus."
+        },
+        {
+          "tipe": "gambar",
+          "file": "aml-m4.webp",
+          "alt": "Foto apusan darah tepi: AML M4 (monoblas)",
+          "caption": "AML M4 (monoblas)",
+          "lihat": "Banyak sel besar dengan inti besar berlekuk/lipatan halus. · Sitoplasma kebiruan luas. · Ada sel dengan inti seperti otak/berlipat (monosit/promonosit).",
+          "w": 720,
+          "h": 576
+        },
+        {
+          "tipe": "teks",
+          "isi": "Monoblas, promonosit, dan monosit pada latar eritrosit → AML M4 (monoblas)."
+        },
+        {
+          "tipe": "gambar",
+          "file": "aml-m2.webp",
+          "alt": "Foto apusan darah tepi: AML M2 (mieloblas dengan Auer rod)",
+          "caption": "AML M2 (mieloblas dengan Auer rod)",
+          "lihat": "Satu sel besar dengan inti bulat, kromatin halus, nukleolus. · Di sitoplasma ada batang merah-ungu tipis. · Batang itu adalah agregat lisosom.",
+          "w": 640,
+          "h": 480
+        },
+        {
+          "tipe": "teks",
+          "isi": "Mieloblas dengan Auer rod = AML M2."
+        },
+        {
+          "tipe": "gambar",
+          "file": "cml.webp",
+          "alt": "Foto apusan darah tepi: CML (semua tahap maturasi seri mieloid)",
+          "caption": "CML (semua tahap maturasi seri mieloid)",
+          "lihat": "Sangat banyak leukosit pada satu lapang pandang. · Ada semua tahap kematangan seri mieloid: mieloblas → promielosit → mielosit → metamielosit → stab → segmen. · Spektrum kematangan lengkap, bukan hanya sel muda.",
+          "w": 700,
+          "h": 720
+        },
+        {
+          "tipe": "teks",
+          "isi": "Semua tahap maturasi seri mieloid pada satu apusan = CML."
+        },
+        {
+          "tipe": "gambar",
+          "file": "all.webp",
+          "alt": "Foto apusan darah tepi: ALL (limfoblas)",
+          "caption": "ALL (limfoblas)",
+          "lihat": "Beberapa sel besar dengan inti bulat, kromatin halus, nukleolus. · Sitoplasma sedikit, kebiruan. · Ada limfosit matang kecil di sekitarnya sebagai pembanding.",
+          "w": 720,
+          "h": 716
+        },
+        {
+          "tipe": "teks",
+          "isi": "Limfoblas (dan prolimfosit) di antara limfosit matang = ALL."
+        },
+        {
+          "tipe": "gambar",
+          "file": "normal-berlabel.webp",
+          "alt": "Apusan normal berlabel: central pallor, neutrofil segmen, neutrofil batang, trombosit",
+          "caption": "Gambar berlabel dari slide dosen (Galeri Apusan Darah Tepi, Dept. Patologi Klinik FK Unair 2021).",
+          "w": 567,
+          "h": 390
+        }
+      ]
+    },
+    {
+      "id": "ringkasan-pos",
+      "judul": "Ringkasan: yang dibawa ke pos",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "- Urutan: mutu sediaan (10×) → eritrosit (ukuran, warna, bentuk, inklusi, susunan) → leukosit (jenis + sel muda + inklusi) → trombosit.\n- Ukuran eritrosit dibandingkan dengan inti limfosit kecil; warna dari central pallor (hipokromik bila melebar).\n- Kalimat presentasi: 'Mutu sediaan baik. Eritrosit ... Leukosit ... Trombosit ... Kesimpulan ...'."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk3-trombosit-kesimpulan-q1",
+        "tipe": "mcq",
+        "stem": "Apusan dengan eritrosit hipokromik mikrositik, anisopoikilositosis, sel target, dan tear drop menunjukkan…",
+        "opsi": {
+          "A": "Darah tepi normal",
+          "B": "Anemia hipokromik mikrositik anisopoikilositosis",
+          "C": "AML M2",
+          "D": "CML",
+          "E": "ALL"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Eritrosit pucat-kecil dengan bentuk bervariasi (sel target, tear drop) → anemia hipokromik mikrositik anisopoikilositosis."
+        }
+      },
+      {
+        "id": "pk3-trombosit-kesimpulan-q2",
+        "tipe": "mcq",
+        "stem": "Sel besar dengan batang merah-ungu di sitoplasma mengarah ke…",
+        "opsi": {
+          "A": "AML M4",
+          "B": "AML M2",
+          "C": "ALL",
+          "D": "Limfosit atipik",
+          "E": "Metamielosit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Mieloblas dengan Auer rod → AML M2."
+        }
+      },
+      {
+        "id": "pk3-trombosit-kesimpulan-q3",
+        "tipe": "mcq",
+        "stem": "Semua tahap maturasi seri mieloid pada satu apusan mengarah ke…",
+        "opsi": {
+          "A": "AML M2",
+          "B": "CML",
+          "C": "ALL",
+          "D": "Anemia megaloblastik",
+          "E": "Leukemoid"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Spektrum maturasi mieloid lengkap = CML."
+        }
+      },
+      {
+        "id": "pk3-trombosit-kesimpulan-q4",
+        "tipe": "mcq",
+        "stem": "Sel-sel besar berinti bulat dengan sitoplasma sedikit di antara limfosit matang mengarah ke…",
+        "opsi": {
+          "A": "AML M4",
+          "B": "CML",
+          "C": "ALL",
+          "D": "Limfosit atipik",
+          "E": "Normal"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Limfoblas dan prolimfosit → ALL."
+        }
+      },
+      {
+        "id": "pk3-trombosit-kesimpulan-q5",
+        "tipe": "mcq",
+        "stem": "Trombosit raksasa (giant platelet) yang terlihat pada apusan dibaca sebagai…",
+        "opsi": {
+          "A": "Kontaminasi debu pada sediaan",
+          "B": "Artefak pewarnaan yang boleh diabaikan",
+          "C": "Tanda turn-over trombosit meningkat, mis. setelah perdarahan",
+          "D": "Tanda sediaan terlalu tebal"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Giant trombosit bukan artefak: ini tanda turn-over trombosit meningkat."
+        }
+      },
+      {
+        "id": "pk3-trombosit-kesimpulan-q6",
+        "tipe": "mcq",
+        "stem": "Urutan menyampaikan hasil evaluasi apusan ke penguji yang benar adalah…",
+        "opsi": {
+          "A": "Mutu sediaan → eritrosit → leukosit → trombosit → kesimpulan",
+          "B": "Kesimpulan → eritrosit → leukosit → trombosit → mutu sediaan",
+          "C": "Trombosit → leukosit → eritrosit → kesimpulan → mutu sediaan",
+          "D": "Leukosit → eritrosit → trombosit → mutu sediaan → kesimpulan"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Format: mutu sediaan → eritrosit → leukosit → trombosit → kesimpulan."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Giant trombosit menunjukkan",
+      "belakang": "Turn-over trombosit meningkat (mis. perdarahan)"
+    },
+    {
+      "depan": "AML M2 pada apusan",
+      "belakang": "Mieloblas dengan Auer rod"
+    },
+    {
+      "depan": "AML M4 pada apusan",
+      "belakang": "Monoblas, promonosit, monosit"
+    },
+    {
+      "depan": "CML pada apusan",
+      "belakang": "Semua tahap maturasi seri mieloid"
+    },
+    {
+      "depan": "ALL pada apusan",
+      "belakang": "Limfoblas"
+    },
+    {
+      "depan": "Anemia hipokromik mikrositik anisopoikilositosis",
+      "belakang": "Eritrosit pucat-kecil, target cell, tear drop, ovalosit, fragmentosit, sferosit"
+    },
+    {
+      "depan": "Format menyampaikan hasil apusan",
+      "belakang": "Mutu → eritrosit → leukosit → trombosit → kesimpulan"
+    },
+    {
+      "depan": "Apa ciri khas CML pada apusan?",
+      "belakang": "Semua tahap maturasi seri mieloid hadir (mieloblas, promielosit, mielosit, metamielosit, stab, segmen)."
+    },
+    {
+      "depan": "Apa ciri khas AML M2 pada apusan?",
+      "belakang": "Mieloblas dengan Auer rod."
+    },
+    {
+      "depan": "Apa ciri khas ALL?",
+      "belakang": "Limfoblas (dan prolimfosit) di antara limfosit matang."
+    }
+  ]
+}

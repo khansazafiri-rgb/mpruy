@@ -1,0 +1,337 @@
+{
+  "id": "pk6-essbach",
+  "no": 28,
+  "judul": "PK6 · Tes Essbach dan ringkasan urinalisis",
+  "ringkas": "Syarat urine, cara mengisi tabung (U dan R), cara membalik, lama diamkan, dan perhitungan protein 24 jam.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 69,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "urinalisis"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Syarat urine, cara mengisi tabung (U dan R), cara membalik, lama diamkan, dan perhitungan protein 24 jam."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Uji kuantitatif protein urine: asam pikrat (reagen Essbach) mengendapkan protein; tinggi endapan dibaca pada skala tabung dalam g/L.\n\nPerumpamaan: Protein mengendap pelan-pelan seperti pasir di botol: tinggi endapannya dibaca setelah dibiarkan semalam."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Albuminometer (tabung) Essbach bertanda U dan R\n- Reagen Essbach (asam pikrat)\n- Gabus penutup\n- Kertas pH, asam asetat"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Reagen Essbach (asam pikrat + asam sitrat)",
+              "Mengendapkan protein dalam urine; diisi sampai tanda R."
+            ],
+            [
+              "Urine",
+              "Diisi sampai tanda U; syarat: jernih, asam (pH 6), tidak pekat."
+            ],
+            [
+              "Asam asetat",
+              "Menurunkan pH urine ke 6 bila perlu."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Kumpulkan urine 24 jam, ukur volumenya, aduk rata.",
+              "Ekskresi protein dihitung per 24 jam."
+            ],
+            [
+              "2",
+              "Pastikan urine jernih, asam (pH 6), tidak pekat; saring/atur pH dengan asam asetat bila perlu.",
+              "Syarat reaksi pikrat."
+            ],
+            [
+              "3",
+              "Isi tabung Essbach dengan urine sampai tanda U.",
+              "Volume urine standar."
+            ],
+            [
+              "4",
+              "Tambahkan reagen Essbach sampai tanda R.",
+              "Volume reagen standar."
+            ],
+            [
+              "5",
+              "Tutup gabus, balik 12 kali.",
+              "Mencampur tanpa membuat busa."
+            ],
+            [
+              "6",
+              "Diamkan tegak 24 jam, baca tinggi endapan (g/L).",
+              "Waktu endapan stabil."
+            ],
+            [
+              "7",
+              "Hitung: protein 24 jam = volume urine 24 jam (L) × hasil (g/L).",
+              "Menyetarakan dengan seluruh urine 24 jam."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- **Protein 24 jam (g) = volume urine 24 jam (L) × hasil Essbach (g/L)**"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Protein urine 24 jam normal < 50 mg; proteinuria > 300 mg/24 jam; mikroalbuminuria 50–300 mg/24 jam."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Volume 1,5 L, hasil 1 g/L → 1,5 g protein/24 jam."
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Tabung Essbach",
+              "Urine sampai tanda U → Reagen Essbach sampai tanda R"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Isi tabung Essbach"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Urine sampai U, lalu reagen Essbach sampai R; tutup gabus, balik 12 kali, diamkan 24 jam."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada tes Essbach ini, kadar protein urine dua puluh empat jam sekian gram per liter, lalu bandingkan dengan nilai rujukan dosen.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Urine keruh, basa, atau pekat dipakai tanpa persiapan.\n- Membalik kurang/lebih dari 12 kali, atau mengocok hingga berbusa.\n- Lupa mengalikan dengan volume 24 jam.\n- Tidak mendiamkan 24 jam."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa syarat urine untuk Essbach?\n\n**J:** Jernih, asam (pH 6), tidak pekat; urine 24 jam.\n\n**T:** Bagaimana menghitung protein 24 jam?\n\n**J:** Volume urine 24 jam (L) × hasil (g/L)."
+        }
+      ]
+    },
+    {
+      "id": "ringkasan-pos",
+      "judul": "Ringkasan: yang dibawa ke pos",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "- Dipstick: celup ≤ 1 detik, tiriskan, baca setelah 60 detik (leukosit 60–120 detik), baca berurutan sesuai bantalan.\n- Protein rebus: panaskan; bila keruh, asam asetat 6% 3–4 tetes membuang kekeruhan palsu (fosfat/karbonat). Tetap keruh = positif.\n- Benedict: 5 mL reagen + 8 tetes urine, didihkan ±3 menit; biru → hijau → kuning → jingga → merah bata. Sedimen: 10–12 mL, 1500–2000 rpm, 5 menit; 100× untuk cast, 400× untuk sel.\n- Rivalta: endapan putih yang tenggelam = positif = eksudat; awan yang menghilang = negatif = transudat. Essbach: urine 24 jam, tabung U–R, 24 jam, hasil g/L."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk6-essbach-q1",
+        "tipe": "mcq",
+        "stem": "Tes Essbach digunakan untuk…",
+        "opsi": {
+          "A": "Glukosa urine",
+          "B": "Protein urine 24 jam (kuantitatif)",
+          "C": "Keton",
+          "D": "Bilirubin",
+          "E": "Sedimen"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Kuantitatif protein urine 24 jam, dibaca g/L."
+        }
+      },
+      {
+        "id": "pk6-essbach-q2",
+        "tipe": "mcq",
+        "stem": "Volume urine 24 jam 1,5 L dan hasil Essbach 1 g/L. Protein urine 24 jam adalah…",
+        "opsi": {
+          "A": "1,5 g",
+          "B": "2,5 g",
+          "C": "1 g",
+          "D": "0,67 g"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "1,5 L × 1 g/L = 1,5 g/24 jam."
+        }
+      },
+      {
+        "id": "pk6-essbach-q3",
+        "tipe": "mcq",
+        "stem": "Hasil Essbach (g/L) dikalikan apa untuk mendapat protein 24 jam?",
+        "opsi": {
+          "A": "Volume urine 24 jam (L)",
+          "B": "pH urine",
+          "C": "Berat badan (kg)",
+          "D": "Berat jenis urine"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "g/L × L = g per 24 jam."
+        }
+      },
+      {
+        "id": "pk6-essbach-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mengendapkan protein dalam urine;»",
+        "opsi": {
+          "A": "Indikator universal",
+          "B": "Reagen Essbach (asam pikrat + asam sitrat)",
+          "C": "Sampel cairan tubuh",
+          "D": "Sedistain (opsional)"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Reagen Essbach (asam pikrat + asam sitrat): Mengendapkan protein dalam urine; diisi sampai tanda R."
+        }
+      },
+      {
+        "id": "pk6-essbach-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menurunkan pH urine ke 6 bila perlu.»",
+        "opsi": {
+          "A": "Bantalan keton (nitroprusid)",
+          "B": "Asam asetat",
+          "C": "Bantalan protein (tetrabromophenol blue, pH 3)",
+          "D": "Aquadest 100 mL + asam asetat glasial"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Asam asetat: Menurunkan pH urine ke 6 bila perlu."
+        }
+      },
+      {
+        "id": "pk6-essbach-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Diisi sampai tanda U;»",
+        "opsi": {
+          "A": "Urine",
+          "B": "Sentrifus 1500–2000 rpm, 5 menit",
+          "C": "Bantalan urobilinogen / bilirubin (diazo)",
+          "D": "Urine 8 tetes"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Urine: Diisi sampai tanda U; syarat: jernih, asam (pH 6), tidak pekat."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Tes Essbach mengukur",
+      "belakang": "Protein urine 24 jam secara kuantitatif (g/L)"
+    },
+    {
+      "depan": "Reagen Essbach",
+      "belakang": "Asam pikrat (+ asam sitrat) — mengendapkan protein"
+    },
+    {
+      "depan": "Tanda pada tabung Essbach",
+      "belakang": "Urine sampai U; reagen sampai R"
+    },
+    {
+      "depan": "Cara mencampur Essbach",
+      "belakang": "Gabus, balik 12 kali, diamkan 24 jam"
+    },
+    {
+      "depan": "Syarat urine Essbach",
+      "belakang": "Jernih, asam (pH 6), tidak pekat"
+    },
+    {
+      "depan": "Rumus protein 24 jam",
+      "belakang": "Volume 24 jam (L) × hasil Essbach (g/L)"
+    },
+    {
+      "depan": "Fungsi: Reagen Essbach (asam pikrat + asam sitrat)?",
+      "belakang": "Mengendapkan protein dalam urine; diisi sampai tanda R."
+    },
+    {
+      "depan": "Fungsi: Urine?",
+      "belakang": "Diisi sampai tanda U; syarat: jernih, asam (pH 6), tidak pekat."
+    },
+    {
+      "depan": "Fungsi: Asam asetat?",
+      "belakang": "Menurunkan pH urine ke 6 bila perlu."
+    },
+    {
+      "depan": "Volume urine 24 jam 1,5 L, hasil Essbach 1 g/L. Protein 24 jam (g)?",
+      "belakang": "1,5. 1,5 L × 1 g/L = 1,5 g/24 jam."
+    }
+  ]
+}

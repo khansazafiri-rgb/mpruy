@@ -1,0 +1,433 @@
+{
+  "id": "pk6-dipstick",
+  "no": 22,
+  "judul": "PK6 · Dipstick urine (carik celup)",
+  "ringkas": "Parameter pada strip, cara mencelup dan membaca, waktu baca, prinsip tiap bantalan, hal yang bisa memberi hasil palsu, dan cara menyampaikan hasil.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 66,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "urinalisis"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Parameter pada strip, cara mencelup dan membaca, waktu baca, prinsip tiap bantalan, hal yang bisa memberi hasil palsu, dan cara menyampaikan hasil."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Tiap bantalan berisi reagen spesifik; bila urine mengandung zat yang dicari, bantalan berganti warna. Intensitas warna dibaca visual (dibandingkan tabel di botol) atau dengan reflectance photometer.\n\nPerumpamaan: Kertas lakmus bertingkat: tiap bantalan kecil di strip berganti warna kalau ada zat tertentu di dalam urine."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Strip reagen (10 parameter)\n- Pot urine bersih dan kering\n- Tissue\n- Tabel warna di botol"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Bantalan pH (metil merah + bromtimol biru)",
+              "Mengukur derajat keasaman (normal 4,8–7,5; pita 5–9)."
+            ],
+            [
+              "Bantalan leukosit (indoxyl ester)",
+              "Mendeteksi esterase granulosit: indoxyl + garam diazonium → ungu."
+            ],
+            [
+              "Bantalan nitrit (Griess)",
+              "Mendeteksi nitrit (hasil reduksi nitrat oleh bakteri)."
+            ],
+            [
+              "Bantalan protein (tetrabromophenol blue, pH 3)",
+              "'Kesalahan protein indikator': kuning → hijau-biru bila ada protein (terutama albumin)."
+            ],
+            [
+              "Bantalan glukosa (glukosa oksidase + peroksidase)",
+              "Spesifik glukosa; reaksi enzimatik."
+            ],
+            [
+              "Bantalan keton (nitroprusid)",
+              "Mendeteksi asam asetoasetat/aseton (β-hidroksibutirat tidak terdeteksi)."
+            ],
+            [
+              "Bantalan urobilinogen / bilirubin (diazo)",
+              "Urobilinogen: reaksi azo merah. Bilirubin: diazotasi → azobilirubin merah-ungu."
+            ],
+            [
+              "Bantalan darah (hidroperoksida organik)",
+              "Mendeteksi aktivitas mirip peroksidase pada Hb/mioglobin."
+            ],
+            [
+              "Bantalan berat jenis",
+              "Kation + bromtimol biru; menilai kemampuan ginjal memekatkan/mengencerkan urine."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Pakai urine segar dalam wadah bersih dan kering.",
+              "Urine lama: lisis sel, bakteri tumbuh, glukosa terurai, pH naik, bilirubin/urobilinogen teroksidasi."
+            ],
+            [
+              "2",
+              "Celup seluruh bantalan ke urine ≤ 1 detik.",
+              "Terlalu lama melarutkan reagen."
+            ],
+            [
+              "3",
+              "Tiriskan: goreskan tepi strip ke sisi wadah / tegak lurus di atas tissue.",
+              "Membuang sisa urine agar warna antarbantalan tidak bercampur."
+            ],
+            [
+              "4",
+              "Baca setelah 60 detik (leukosit 60–120 detik), berurutan dari bantalan pertama.",
+              "Tiap reaksi punya waktu optimum."
+            ],
+            [
+              "5",
+              "Cocokkan warna dengan tabel di botol; catat hasil tiap parameter.",
+              "Hasil semi-kuantitatif (negatif, trace, +1 sampai +4)."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Parameter: SG, pH, leukosit, nitrit, protein, glukosa, keton, urobilinogen, bilirubin, darah (Hb/eritrosit)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- pH normal 4,8–7,5; SG 1,005–1,035 (asupan cairan normal: 1,015–1,022). Protein normal < 50 mg/24 jam."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: pH 5,5; leukosit +3; nitrit −; protein +1; glukosa +2; keton −; urobilinogen normal; bilirubin −; eritrosit −; Hb − (ditulis 'urine normal', padahal leukosit, protein, glukosa positif → **cek dosen**)."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Hal",
+            "Dampak"
+          ],
+          "baris": [
+            [
+              "Tertunda > 2 jam (simpan 4 °C bila ditunda)",
+              "Sel lisis, bakteri tumbuh, glukosa turun, pH naik, bilirubin/urobilinogen teroksidasi"
+            ],
+            [
+              "Kontaminasi sisa pembersih/desinfektan",
+              "Positif palsu darah, protein, glukosa"
+            ],
+            [
+              "Asam askorbat (vitamin C) tinggi",
+              "Negatif palsu darah dan glukosa"
+            ],
+            [
+              "Urine dibekukan / disentrifus sebelum dipstick / terkena sinar matahari",
+              "Dihindari: merusak sel dan reagen"
+            ]
+          ],
+          "judul": "Dipstick: yang perlu diwaspadai"
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "Leukosit",
+              "Esterase granulosit"
+            ],
+            [
+              "Nitrit",
+              "Reaksi Griess"
+            ],
+            [
+              "Glukosa",
+              "Glukosa oksidase + peroksidase"
+            ],
+            [
+              "Keton",
+              "Nitroprusid"
+            ],
+            [
+              "Bilirubin",
+              "Diazotasi (azobilirubin)"
+            ],
+            [
+              "Protein",
+              "Kesalahan protein indikator (pH 3)"
+            ]
+          ],
+          "judul": "Pasangkan bantalan dengan prinsipnya"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada dipstick urine ini, pH lima koma lima, leukosit positif tiga, protein positif satu, glukosa positif dua, dan parameter lainnya negatif atau normal.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Celup terlalu lama atau tidak ditiriskan.\n- Membaca terlalu cepat atau terlalu lambat.\n- Menyebut 'normal' padahal ada parameter positif.\n- Mengabaikan vitamin C yang memberi negatif palsu.\n- Lupa bahwa urine tertunda > 2 jam harus disimpan di kulkas."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Contoh Ejo 'urine normal' dengan leukosit +3, protein +1, glukosa +2: secara klinis abnormal; ikuti kesimpulan dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Berapa lama bantalan dicelup dan kapan dibaca?\n\n**J:** ≤ 1 detik; dibaca setelah 60 detik (leukosit 60–120 detik).\n\n**T:** Mengapa urine > 2 jam tidak boleh dipakai langsung?\n\n**J:** Sel lisis, bakteri tumbuh, glukosa terurai, pH naik, bilirubin/urobilinogen teroksidasi.\n\n**T:** Zat yang memberi negatif palsu darah dan glukosa?\n\n**J:** Asam askorbat (vitamin C)."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk6-dipstick-q1",
+        "tipe": "mcq",
+        "stem": "Waktu mencelup bantalan dipstick dan waktu membaca (kecuali leukosit) adalah…",
+        "opsi": {
+          "A": "Celup 10 detik, baca 5 menit",
+          "B": "Celup ≤ 1 detik, baca 60 detik",
+          "C": "Celup 30 detik, baca 30 detik",
+          "D": "Celup ≤ 1 detik, baca 5 menit",
+          "E": "Tidak ada ketentuan"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Celup ≤ 1 detik, baca 60 detik (leukosit 60–120 detik)."
+        }
+      },
+      {
+        "id": "pk6-dipstick-q2",
+        "tipe": "mcq",
+        "stem": "Zat yang memberi hasil negatif palsu pada glukosa dan darah dipstick adalah…",
+        "opsi": {
+          "A": "Disinfektan",
+          "B": "Asam askorbat (vitamin C)",
+          "C": "Bakteri",
+          "D": "Sinar matahari",
+          "E": "Nitrit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Vitamin C menghambat reaksi oksidasi pada bantalan glukosa dan darah."
+        }
+      },
+      {
+        "id": "pk6-dipstick-q3",
+        "tipe": "mcq",
+        "stem": "Prinsip bantalan glukosa pada dipstick adalah…",
+        "opsi": {
+          "A": "Reduksi tembaga",
+          "B": "Glukosa oksidase + peroksidase",
+          "C": "Reaksi Griess",
+          "D": "Nitroprusid",
+          "E": "Diazotasi"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Enzimatik; spesifik glukosa."
+        }
+      },
+      {
+        "id": "pk6-dipstick-q4",
+        "tipe": "mcq",
+        "stem": "Urine tertunda lebih dari 2 jam sebaiknya…",
+        "opsi": {
+          "A": "Dibekukan",
+          "B": "Disimpan di kulkas ±4 °C",
+          "C": "Disentrifus lalu dipstick",
+          "D": "Diberi sinar matahari",
+          "E": "Dipanaskan"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Disimpan di kulkas ±4 °C; jangan dibekukan atau disentrifus sebelum dipstick."
+        }
+      },
+      {
+        "id": "pk6-dipstick-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Spesifik glukosa; reaksi enzimatik.»",
+        "opsi": {
+          "A": "Reagen Essbach (asam pikrat + asam sitrat)",
+          "B": "Bantalan glukosa (glukosa oksidase + peroksidase)",
+          "C": "Bantalan keton (nitroprusid)",
+          "D": "Pemanasan ±3 menit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Bantalan glukosa (glukosa oksidase + peroksidase): Spesifik glukosa; reaksi enzimatik."
+        }
+      },
+      {
+        "id": "pk6-dipstick-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mendeteksi esterase granulosit: indoxyl + garam diazonium → ungu.»",
+        "opsi": {
+          "A": "Bantalan leukosit (indoxyl ester)",
+          "B": "Bantalan keton (nitroprusid)",
+          "C": "Pemanasan ±3 menit",
+          "D": "Bantalan glukosa (glukosa oksidase + peroksidase)"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Bantalan leukosit (indoxyl ester): Mendeteksi esterase granulosit: indoxyl + garam diazonium → ungu."
+        }
+      },
+      {
+        "id": "pk6-dipstick-q7",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mengukur derajat keasaman (normal 4,8–7,5;»",
+        "opsi": {
+          "A": "Indikator universal",
+          "B": "Bantalan pH (metil merah + bromtimol biru)",
+          "C": "Bantalan keton (nitroprusid)",
+          "D": "Asam asetat"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Bantalan pH (metil merah + bromtimol biru): Mengukur derajat keasaman (normal 4,8–7,5; pita 5–9)."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Waktu mencelup dan membaca dipstick",
+      "belakang": "Celup ≤ 1 detik; baca 60 detik (leukosit 60–120 detik)"
+    },
+    {
+      "depan": "Sepuluh parameter dipstick",
+      "belakang": "SG, pH, leukosit, nitrit, protein, glukosa, keton, urobilinogen, bilirubin, darah"
+    },
+    {
+      "depan": "Maksimal penundaan sebelum dipstick",
+      "belakang": "2 jam; bila lebih, simpan di kulkas ±4 °C"
+    },
+    {
+      "depan": "Vitamin C pada dipstick",
+      "belakang": "Negatif palsu darah dan glukosa"
+    },
+    {
+      "depan": "Prinsip bantalan glukosa",
+      "belakang": "Glukosa oksidase + peroksidase (spesifik glukosa)"
+    },
+    {
+      "depan": "Prinsip bantalan leukosit",
+      "belakang": "Esterase granulosit (indoxyl ester + diazonium → ungu)"
+    },
+    {
+      "depan": "Normal pH urine",
+      "belakang": "4,8–7,5"
+    },
+    {
+      "depan": "Normal berat jenis urine",
+      "belakang": "1,005–1,035 (asupan normal 1,015–1,022)"
+    },
+    {
+      "depan": "Fungsi: Bantalan pH (metil merah + bromtimol biru)?",
+      "belakang": "Mengukur derajat keasaman (normal 4,8–7,5; pita 5–9)."
+    },
+    {
+      "depan": "Fungsi: Bantalan leukosit (indoxyl ester)?",
+      "belakang": "Mendeteksi esterase granulosit: indoxyl + garam diazonium → ungu."
+    },
+    {
+      "depan": "Fungsi: Bantalan nitrit (Griess)?",
+      "belakang": "Mendeteksi nitrit (hasil reduksi nitrat oleh bakteri)."
+    },
+    {
+      "depan": "Fungsi: Bantalan protein (tetrabromophenol blue, pH 3)?",
+      "belakang": "'Kesalahan protein indikator': kuning → hijau-biru bila ada protein (terutama albumin)."
+    },
+    {
+      "depan": "Fungsi: Bantalan glukosa (glukosa oksidase + peroksidase)?",
+      "belakang": "Spesifik glukosa; reaksi enzimatik."
+    },
+    {
+      "depan": "Fungsi: Bantalan keton (nitroprusid)?",
+      "belakang": "Mendeteksi asam asetoasetat/aseton (β-hidroksibutirat tidak terdeteksi)."
+    },
+    {
+      "depan": "Fungsi: Bantalan urobilinogen / bilirubin (diazo)?",
+      "belakang": "Urobilinogen: reaksi azo merah. Bilirubin: diazotasi → azobilirubin merah-ungu."
+    },
+    {
+      "depan": "Fungsi: Bantalan darah (hidroperoksida organik)?",
+      "belakang": "Mendeteksi aktivitas mirip peroksidase pada Hb/mioglobin."
+    },
+    {
+      "depan": "Fungsi: Bantalan berat jenis?",
+      "belakang": "Kation + bromtimol biru; menilai kemampuan ginjal memekatkan/mengencerkan urine."
+    }
+  ]
+}

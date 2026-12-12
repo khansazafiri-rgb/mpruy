@@ -1,0 +1,395 @@
+{
+  "id": "pk5-crossmatch",
+  "no": 19,
+  "judul": "PK5 · Crossmatch (uji silang serasi)",
+  "ringkas": "Tiga campuran (mayor, minor, autokontrol), isi tiap tabung, cara membaca, dan keputusan boleh/tidaknya darah diberikan.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 62,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "pra-transfusi"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Tiga campuran (mayor, minor, autokontrol), isi tiap tabung, cara membaca, dan keputusan boleh/tidaknya darah diberikan."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Mencoba darah donor di tabung sebelum masuk ke tubuh pasien. Bila terjadi aglutinasi/hemolisis berarti ada antibodi yang bereaksi dengan eritrosit → darah tidak cocok.\n\nPerumpamaan: Gladi resik sebelum pertunjukan: darah donor dicoba dulu di tabung sebelum benar-benar dimasukkan ke pasien."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Tabung\n- Serum pasien dan donor\n- Suspensi eritrosit 2–5% pasien dan donor\n- Sentrifus 1000 rpm"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Serum pasien + sel donor (MAYOR)",
+              "Menguji apakah antibodi pasien akan menghancurkan eritrosit donor (paling krusial)."
+            ],
+            [
+              "Serum donor + sel pasien (MINOR)",
+              "Menguji apakah antibodi pada plasma donor bereaksi dengan eritrosit pasien."
+            ],
+            [
+              "Serum pasien + sel pasien (AUTOKONTROL)",
+              "Mendeteksi autoantibodi; bila positif, hasil mayor/minor sulit ditafsirkan."
+            ],
+            [
+              "Albumin 22% dan Coombs (AHG)",
+              "Fase lanjutan (bukan praktikum): memperkuat/mendeteksi antibodi inkomplet."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Siapkan 3 tabung: mayor, minor, autokontrol.",
+              "Tiga campuran dengan tujuan berbeda."
+            ],
+            [
+              "2",
+              "Mayor: serum pasien + sel donor. Minor: serum donor + sel pasien. Autokontrol: serum pasien + sel pasien.",
+              "Mayor menjaga eritrosit donor dari antibodi pasien."
+            ],
+            [
+              "3",
+              "Tiap tabung: 2 tetes serum + 1 tetes suspensi sel 2–5%.",
+              "Volume standar."
+            ],
+            [
+              "4",
+              "Inkubasi (laporan: 45–60 menit), sentrifus 1000 rpm 1 menit.",
+              "Memberi waktu reaksi lalu memadatkan sel."
+            ],
+            [
+              "5",
+              "Lihat aglutinasi atau hemolisis.",
+              "Tanda reaksi antigen–antibodi."
+            ],
+            [
+              "6",
+              "Putuskan: tidak ada reaksi di mayor dan minor = kompatibel.",
+              "Darah boleh diberikan."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Mayor **inkompatibel** → darah donor **tidak boleh diberikan**.\n- Minor inkompatibel + mendesak → boleh **packed red cells** (plasma donor dikurangi)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Kompatibel: tidak ada aglutinasi/hemolisis pada mayor dan minor."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Pasien gol. O, donor gol. A: serum pasien (anti-A, anti-B) + sel A donor → **menggumpal** = mayor inkompatibel → tidak boleh."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Tes",
+            "Serum dari",
+            "Sel dari",
+            "Menjawab"
+          ],
+          "baris": [
+            [
+              "Mayor",
+              "Pasien",
+              "Donor",
+              "Apakah antibodi pasien menghancurkan sel donor? (paling penting)"
+            ],
+            [
+              "Minor",
+              "Donor",
+              "Pasien",
+              "Apakah antibodi donor bereaksi dengan sel pasien?"
+            ],
+            [
+              "Autokontrol",
+              "Pasien",
+              "Pasien",
+              "Ada autoantibodi?"
+            ]
+          ],
+          "judul": "Tiga campuran crossmatch"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Lima elemen uji pratransfusi pada sampel resipien: identifikasi/riwayat transfusi, ABO, Rh, skrining antibodi, crossmatch. Skrining IMLTD (HIV, HBsAg, anti-HCV, sifilis) dikerjakan pada darah DONOR, bukan pada sampel resipien."
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "Crossmatch mayor",
+              "Serum pasien + sel donor"
+            ],
+            [
+              "Crossmatch minor",
+              "Serum donor + sel pasien"
+            ],
+            [
+              "Autokontrol",
+              "Serum pasien + sel pasien"
+            ],
+            [
+              "Skrining IMLTD",
+              "Dikerjakan pada darah donor"
+            ]
+          ],
+          "judul": "Pasangkan tes dengan isinya"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada crossmatch fase satu, mayor dan minor tidak menunjukkan aglutinasi maupun hemolisis, hasilnya kompatibel.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Tertukar mayor (serum pasien + sel donor) dengan minor.\n- Menganggap minor inkompatibel selalu menolak darah (masih bisa packed red cells bila mendesak).\n- Menyebut skrining HIV/HBsAg sebagai bagian crossmatch.\n- Mengira albumin 22%/Coombs adalah bagian fase 1."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Lama inkubasi di laporan Ejo: 45–60 menit; tanyakan dosen karena fase saline pada umumnya lebih singkat."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Isi tabung mayor?\n\n**J:** Serum pasien + eritrosit donor.\n\n**T:** Mayor inkompatibel, apa keputusannya?\n\n**J:** Darah donor tidak boleh diberikan.\n\n**T:** Apa beda autokontrol dengan mayor?\n\n**J:** Autokontrol: serum pasien + sel pasien sendiri; mayor: serum pasien + sel donor."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk5-crossmatch-q1",
+        "tipe": "mcq",
+        "stem": "Crossmatch mayor adalah…",
+        "opsi": {
+          "A": "Serum donor + sel pasien",
+          "B": "Serum pasien + sel donor",
+          "C": "Serum pasien + sel pasien",
+          "D": "Plasma donor + plasma pasien",
+          "E": "Anti-A + sel donor"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Mayor = serum/plasma resipien + eritrosit donor."
+        }
+      },
+      {
+        "id": "pk5-crossmatch-q2",
+        "tipe": "mcq",
+        "stem": "Crossmatch mayor inkompatibel. Keputusan yang benar…",
+        "opsi": {
+          "A": "Tetap diberikan",
+          "B": "Darah donor tidak boleh diberikan",
+          "C": "Berikan hanya plasma",
+          "D": "Ulangi dengan donor sama",
+          "E": "Berikan dengan steroid"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Mayor inkompatibel = darah donor tidak boleh diberikan."
+        }
+      },
+      {
+        "id": "pk5-crossmatch-q3",
+        "tipe": "mcq",
+        "stem": "Serum pasien + eritrosit pasien sendiri adalah…",
+        "opsi": {
+          "A": "Mayor",
+          "B": "Minor",
+          "C": "Autokontrol",
+          "D": "Reverse grouping",
+          "E": "Skrining IMLTD"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Autokontrol untuk mendeteksi autoantibodi."
+        }
+      },
+      {
+        "id": "pk5-crossmatch-q4",
+        "tipe": "mcq",
+        "stem": "Skrining HIV, HBsAg, anti-HCV, dan sifilis (IMLTD) dikerjakan pada…",
+        "opsi": {
+          "A": "Sampel resipien",
+          "B": "Darah donor",
+          "C": "Keduanya wajib",
+          "D": "Hanya pada sampel kapiler",
+          "E": "Tidak diwajibkan"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "IMLTD diskrining pada darah donor, bukan bagian 5 elemen pratransfusi resipien."
+        }
+      },
+      {
+        "id": "pk5-crossmatch-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Fase lanjutan (bukan praktikum): memperkuat/mendeteksi antibodi inkomplet.»",
+        "opsi": {
+          "A": "Buffer",
+          "B": "Garis T",
+          "C": "Darah kapiler / suspensi eritrosit",
+          "D": "Albumin 22% dan Coombs (AHG)"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Albumin 22% dan Coombs (AHG): Fase lanjutan (bukan praktikum): memperkuat/mendeteksi antibodi inkomplet."
+        }
+      },
+      {
+        "id": "pk5-crossmatch-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menguji apakah antibodi pada plasma donor bereaksi dengan eritrosit pasien.»",
+        "opsi": {
+          "A": "Anti-A (biru)",
+          "B": "Strip glukosa oksidase",
+          "C": "Serum donor + sel pasien (MINOR)",
+          "D": "Albumin 22% dan Coombs (AHG)"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Serum donor + sel pasien (MINOR): Menguji apakah antibodi pada plasma donor bereaksi dengan eritrosit pasien."
+        }
+      },
+      {
+        "id": "pk5-crossmatch-q7",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menguji apakah antibodi pasien akan menghancurkan eritrosit donor (paling krusial).»",
+        "opsi": {
+          "A": "Serum/plasma pasien",
+          "B": "Serum pasien + sel donor (MAYOR)",
+          "C": "Kode strip",
+          "D": "Anti-D"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Serum pasien + sel donor (MAYOR): Menguji apakah antibodi pasien akan menghancurkan eritrosit donor (paling krusial)."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Crossmatch mayor",
+      "belakang": "Serum pasien + eritrosit donor (paling penting)"
+    },
+    {
+      "depan": "Crossmatch minor",
+      "belakang": "Serum donor + eritrosit pasien"
+    },
+    {
+      "depan": "Autokontrol",
+      "belakang": "Serum pasien + eritrosit pasien"
+    },
+    {
+      "depan": "Kompatibel jika",
+      "belakang": "Tidak ada aglutinasi/hemolisis pada mayor dan minor"
+    },
+    {
+      "depan": "Mayor inkompatibel",
+      "belakang": "Darah donor tidak boleh diberikan"
+    },
+    {
+      "depan": "Minor inkompatibel + mendesak",
+      "belakang": "Boleh packed red cells"
+    },
+    {
+      "depan": "Fase lanjutan crossmatch",
+      "belakang": "Albumin 22% dan Coombs (AHG); bukan bagian praktikum"
+    },
+    {
+      "depan": "Fungsi: Serum pasien + sel donor (MAYOR)?",
+      "belakang": "Menguji apakah antibodi pasien akan menghancurkan eritrosit donor (paling krusial)."
+    },
+    {
+      "depan": "Fungsi: Serum donor + sel pasien (MINOR)?",
+      "belakang": "Menguji apakah antibodi pada plasma donor bereaksi dengan eritrosit pasien."
+    },
+    {
+      "depan": "Fungsi: Serum pasien + sel pasien (AUTOKONTROL)?",
+      "belakang": "Mendeteksi autoantibodi; bila positif, hasil mayor/minor sulit ditafsirkan."
+    },
+    {
+      "depan": "Fungsi: Albumin 22% dan Coombs (AHG)?",
+      "belakang": "Fase lanjutan (bukan praktikum): memperkuat/mendeteksi antibodi inkomplet."
+    }
+  ]
+}
