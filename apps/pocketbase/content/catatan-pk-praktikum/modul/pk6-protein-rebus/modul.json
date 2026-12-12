@@ -1,0 +1,335 @@
+{
+  "id": "pk6-protein-rebus",
+  "no": 24,
+  "judul": "PK6 · Tes protein urine dengan perebusan",
+  "ringkas": "Prinsip (pH isoelektrik), alur uji (jernih vs keruh), fungsi asam asetat, dan skala +1 sampai +4.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 82,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "urinalisis"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Prinsip (pH isoelektrik), alur uji (jernih vs keruh), fungsi asam asetat, dan skala +1 sampai +4."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Protein pada pH isoelektrik (±pH 5) akan mengendap saat dipanaskan. Fosfat dan karbonat juga bisa membuat urine keruh saat dipanaskan; asam asetat dipakai untuk menghilangkan kekeruhan palsu itu dan menurunkan pH ke titik isoelektrik.\n\nPerumpamaan: Putih telur yang dipanaskan: bening, lalu menggumpal putih. Protein urine berperilaku sama."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Tabung reaksi\n- Pembakar/penangas\n- Asam asetat 6%\n- Urine jernih (disaring/disentrifus bila keruh)"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Pemanasan",
+              "Mengendapkan (denaturasi) protein sehingga urine keruh."
+            ],
+            [
+              "Asam asetat 6% (3–4 tetes)",
+              "Menurunkan pH ke isoelektrik (protein mengendap maksimal) dan melarutkan fosfat/karbonat (kekeruhan palsu)."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Ambil 3 mL urine jernih (saring/sentrifus bila keruh).",
+              "Sampel keruh sejak awal mengacaukan pembacaan."
+            ],
+            [
+              "2",
+              "Panaskan ±3 menit.",
+              "Protein mengendap bila ada."
+            ],
+            [
+              "3",
+              "Bila tetap jernih: tambah asam asetat 6% 3–4 tetes, panaskan lagi. Jernih = negatif; keruh = positif.",
+              "Asam membawa pH ke isoelektrik sehingga protein yang tersembunyi mengendap."
+            ],
+            [
+              "4",
+              "Bila keruh sejak dipanaskan: tambah asam asetat 3–4 tetes, panaskan. Jernih = negatif (fosfat/karbonat hilang); tetap keruh = positif.",
+              "Fosfat/karbonat larut dalam asam; protein tidak."
+            ],
+            [
+              "5",
+              "Baca derajat kekeruhan dengan skala +1 sampai +4.",
+              "Semi-kuantitatif."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Skala: **negatif** jernih; **+1** kekeruhan minimal, huruf cetak masih terbaca (0,01–0,05 g/dL); **+2** kekeruhan nyata, butir halus (0,05–0,2); **+3** gumpalan nyata (0,2–0,5); **+4** gumpalan besar/padat (> 0,5 g/dL)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Protein urine normal < 50 mg/24 jam; proteinuria > 300 mg/24 jam; mikroalbuminuria 50–300 mg/24 jam."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Urine tetap keruh setelah asam asetat dengan kekeruhan minimal → protein **positif 1**."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Protein Bence Jones: rantai ringan Ig monoklonal berberat molekul kecil, mengendap pada 40–60 °C dan larut kembali saat mendidih. Uji kuantitatif protein urine 24 jam: Essbach."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Pertanyaan",
+            "Jawaban pengamatan",
+            "Lanjut ke / hasil"
+          ],
+          "baris": [
+            [
+              "Urine 3 mL dipanaskan ±3 menit. Bagaimana tampaknya?",
+              "Tetap jernih",
+              "Lanjut: Tambah asam asetat 6% 3–4 tetes, panaskan lagi. Hasilnya?"
+            ],
+            [
+              "Urine 3 mL dipanaskan ±3 menit. Bagaimana tampaknya?",
+              "Menjadi keruh",
+              "Lanjut: Tambah asam asetat 3–4 tetes, panaskan. Hasilnya?"
+            ],
+            [
+              "Tambah asam asetat 6% 3–4 tetes, panaskan lagi. Hasilnya?",
+              "Tetap jernih",
+              "Hasil: Protein NEGATIF Tidak ada protein yang mengendap pada pH isoelektrik."
+            ],
+            [
+              "Tambah asam asetat 6% 3–4 tetes, panaskan lagi. Hasilnya?",
+              "Menjadi keruh",
+              "Hasil: Protein POSITIF Kekeruhan menetap setelah asam: protein mengendap. Nilai derajatnya dengan skala +1 sampai +4."
+            ],
+            [
+              "Tambah asam asetat 3–4 tetes, panaskan. Hasilnya?",
+              "Menjadi jernih",
+              "Hasil: Protein NEGATIF Kekeruhan tadi fosfat/karbonat yang larut dalam asam (kekeruhan palsu)."
+            ],
+            [
+              "Tambah asam asetat 3–4 tetes, panaskan. Hasilnya?",
+              "Tetap keruh",
+              "Hasil: Protein POSITIF Kekeruhan menetap setelah asam: protein mengendap. Nilai derajatnya dengan skala +1 sampai +4."
+            ]
+          ],
+          "judul": "Alur keputusan: Alur tes protein rebus"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada tes protein rebus ini, urine tetap keruh setelah ditambah asam asetat dengan kekeruhan minimal, protein positif satu.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Menganggap keruh setelah dipanaskan pasti protein (bisa fosfat/karbonat).\n- Lupa menambah asam asetat.\n- Menyampaikan skala tanpa menyebut ambang g/dL.\n- Sampel keruh sejak awal tidak disaring."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Mengapa ditambah asam asetat?\n\n**J:** Menurunkan pH ke isoelektrik dan menghilangkan kekeruhan palsu fosfat/karbonat.\n\n**T:** Pada pH berapa protein paling mudah mengendap?\n\n**J:** pH isoelektrik (±5).\n\n**T:** Apa arti 'jernih setelah asam asetat'?\n\n**J:** Kekeruhan tadi bukan protein → negatif."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk6-protein-rebus-q1",
+        "tipe": "mcq",
+        "stem": "Fungsi asam asetat pada tes protein rebus adalah…",
+        "opsi": {
+          "A": "Mengendapkan glukosa",
+          "B": "Membuang kekeruhan palsu (fosfat/karbonat) dan membawa pH ke isoelektrik",
+          "C": "Mewarnai protein",
+          "D": "Mengencerkan urine",
+          "E": "Mematikan bakteri"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Asam melarutkan fosfat/karbonat dan menurunkan pH ke isoelektrik."
+        }
+      },
+      {
+        "id": "pk6-protein-rebus-q2",
+        "tipe": "mcq",
+        "stem": "Urine keruh saat dipanaskan, lalu jernih setelah asam asetat. Hasil protein…",
+        "opsi": {
+          "A": "Positif",
+          "B": "Negatif",
+          "C": "+2",
+          "D": "+4",
+          "E": "Invalid"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Kekeruhan palsu fosfat/karbonat hilang oleh asam → negatif."
+        }
+      },
+      {
+        "id": "pk6-protein-rebus-q3",
+        "tipe": "mcq",
+        "stem": "Kadar protein urine pada tes rebus +3 setara…",
+        "opsi": {
+          "A": "> 0,5 g/dL",
+          "B": "0,2–0,5 g/dL",
+          "C": "0,01–0,05 g/dL",
+          "D": "0,05–0,2 g/dL"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "+1: 0,01–0,05; +2: 0,05–0,2; +3: 0,2–0,5; +4: > 0,5 g/dL."
+        }
+      },
+      {
+        "id": "pk6-protein-rebus-q4",
+        "tipe": "mcq",
+        "stem": "Tes protein rebus dengan kadar protein > 0,5 g/dL dilaporkan sebagai…",
+        "opsi": {
+          "A": "+2",
+          "B": "+1",
+          "C": "+4",
+          "D": "+3"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "+4 = gumpalan besar, kadar > 0,5 g/dL."
+        }
+      },
+      {
+        "id": "pk6-protein-rebus-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menurunkan pH ke isoelektrik (protein mengendap maksimal) dan melarutkan fosfat/karbonat (kekeruhan palsu).»",
+        "opsi": {
+          "A": "Reagen Benedict (CuSO₄ alkali)",
+          "B": "Pemanasan",
+          "C": "Bantalan darah (hidroperoksida organik)",
+          "D": "Asam asetat 6% (3–4 tetes)"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Asam asetat 6% (3–4 tetes): Menurunkan pH ke isoelektrik (protein mengendap maksimal) dan melarutkan fosfat/karbonat (kekeruhan palsu)."
+        }
+      },
+      {
+        "id": "pk6-protein-rebus-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mengendapkan (denaturasi) protein sehingga urine keruh.»",
+        "opsi": {
+          "A": "Pemanasan",
+          "B": "Bantalan leukosit (indoxyl ester)",
+          "C": "Bantalan protein (tetrabromophenol blue, pH 3)",
+          "D": "Cover glass"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Pemanasan: Mengendapkan (denaturasi) protein sehingga urine keruh."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Prinsip protein rebus",
+      "belakang": "Protein mengendap saat dipanaskan pada pH isoelektrik (±5)"
+    },
+    {
+      "depan": "Fungsi asam asetat pada protein rebus",
+      "belakang": "Menurunkan pH ke isoelektrik dan membuang kekeruhan palsu (fosfat/karbonat)"
+    },
+    {
+      "depan": "Protein +1",
+      "belakang": "Kekeruhan minimal, huruf cetak masih terbaca; 0,01–0,05 g/dL"
+    },
+    {
+      "depan": "Protein +2",
+      "belakang": "Kekeruhan nyata, butir halus; 0,05–0,2 g/dL"
+    },
+    {
+      "depan": "Protein +3",
+      "belakang": "Gumpalan nyata; 0,2–0,5 g/dL"
+    },
+    {
+      "depan": "Protein +4",
+      "belakang": "Gumpalan besar/padat; > 0,5 g/dL"
+    },
+    {
+      "depan": "Normal protein urine 24 jam",
+      "belakang": "< 50 mg/24 jam; proteinuria > 300 mg/24 jam"
+    },
+    {
+      "depan": "Fungsi: Pemanasan?",
+      "belakang": "Mengendapkan (denaturasi) protein sehingga urine keruh."
+    },
+    {
+      "depan": "Fungsi: Asam asetat 6% (3–4 tetes)?",
+      "belakang": "Menurunkan pH ke isoelektrik (protein mengendap maksimal) dan melarutkan fosfat/karbonat (kekeruhan palsu)."
+    },
+    {
+      "depan": "Protein +3 setara kadar (g/dL)? tulis rentang.",
+      "belakang": "0,2–0,5. +1: 0,01–0,05; +2: 0,05–0,2; +3: 0,2–0,5; +4: > 0,5 g/dL."
+    }
+  ]
+}

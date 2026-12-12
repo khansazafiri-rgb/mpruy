@@ -1,0 +1,450 @@
+{
+  "id": "pk6-sedimen-urine",
+  "no": 26,
+  "judul": "PK6 · Sedimen urine (mikroskopis)",
+  "ringkas": "Cara menyiapkan sedimen, pengaturan mikroskop (kondensor/diafragma), apa dilihat di 100× vs 400×, cara melaporkan, dan mengenali eritrosit, leukosit, epitel, cast, kristal.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 81,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "urinalisis"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Cara menyiapkan sedimen, pengaturan mikroskop (kondensor/diafragma), apa dilihat di 100× vs 400×, cara melaporkan, dan mengenali eritrosit, leukosit, epitel, cast, kristal."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Urine disentrifus sehingga unsur padat (sel, cast, kristal, mikroorganisme) berkumpul di dasar tabung. Endapan itulah (sedimen) yang diperiksa di mikroskop.\n\nPerumpamaan: Ampas kopi yang mengendap di dasar gelas: sentrifus mengumpulkan ampasnya, lalu ampas itu dilihat di mikroskop."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Tabung sentrifus\n- Sentrifus\n- Pipet\n- Object glass + cover glass\n- Mikroskop"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Sentrifus 1500–2000 rpm, 5 menit",
+              "Mengendapkan unsur sedimen."
+            ],
+            [
+              "Kondensor diturunkan, diafragma dikecilkan",
+              "Meningkatkan kontras sehingga unsur transparan (cast hialin, sel lemah bias) tampak."
+            ],
+            [
+              "Sedistain (opsional)",
+              "Cat sedimen (kristal violet + safranin O) untuk memperjelas unsur."
+            ],
+            [
+              "Cover glass",
+              "Meratakan sediaan agar bisa dilihat dengan 100× dan 400×."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Campur urine rata (segar, idealnya urine pagi pertama), ambil 10–12 mL.",
+              "Standar volume; urine lama merusak sel dan cast."
+            ],
+            [
+              "2",
+              "Sentrifus 1500–2000 rpm, 5 menit.",
+              "Mengumpulkan sedimen."
+            ],
+            [
+              "3",
+              "Buang supernatan, sisakan ±1 mL, lalu resuspensi.",
+              "Pemekatan 12 : 1."
+            ],
+            [
+              "4",
+              "Teteskan 1 tetes ke object glass, tutup cover glass.",
+              "Satu lapisan tipis."
+            ],
+            [
+              "5",
+              "Turunkan kondensor, kecilkan diafragma.",
+              "Meningkatkan kontras unsur transparan."
+            ],
+            [
+              "6",
+              "100× (lpf): cast, kristal abnormal, epitel skuamosa, mukus. 400× (hpf): eritrosit, leukosit, kristal normal, epitel, bakteri, ragi, Trichomonas, spermatozoa.",
+              "Unsur besar cukup 100×; sel kecil perlu 400×."
+            ],
+            [
+              "7",
+              "Laporkan: Eritrosit …/lp, Leukosit …/lp, Epitel …/lp, Cast …/lp, Kristal …, Lain-lain …",
+              "Format pelaporan."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Pemekatan sedimen: 12 mL → 1 mL (12 : 1)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Rujukan: eritrosit 0–2/hpf (400×); leukosit 0–5/hpf; cast hialin 0–2/lpf (100×); epitel sedikit (+); bakteri negatif; kristal abnormal negatif.\n- Grading per lp (400×) eritrosit/leukosit: 0–2, 2–5, 5–10, 10–25, 25–50, 50–99, > 100. Bakteri/ragi/Trichomonas/kristal normal: + / ++ / +++."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: eritrosit 10–25/lpb, leukosit 50–99/lpb, epitel −, cast −, kristal −, bakteri +, ragi ++ → **abnormal** (hematuria mikroskopik, piuria, bakteriuria, ragi)."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Perbesaran",
+            "Unsur"
+          ],
+          "baris": [
+            [
+              "100× (lpf)",
+              "Cast, kristal abnormal, epitel skuamosa, mukus"
+            ],
+            [
+              "400× (hpf)",
+              "Eritrosit, leukosit, kristal normal, epitel, bakteri, jamur/ragi, Trichomonas, spermatozoa"
+            ]
+          ],
+          "judul": "Perbesaran dan unsur yang dicari"
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Cast",
+            "Asal / arti"
+          ],
+          "baris": [
+            [
+              "Hialin",
+              "Mukoprotein Tamm-Horsfall dari sel tubulus; boleh sedikit (0–2/lpf)"
+            ],
+            [
+              "Granular",
+              "Protein serum yang melewati glomerulus; matriks Tamm-Horsfall"
+            ],
+            [
+              "Eritrosit",
+              "Eritrosit dari glomerulus + matriks Tamm-Horsfall"
+            ],
+            [
+              "Leukosit",
+              "Leukosit bermigrasi dari interstisial ke tubulus"
+            ],
+            [
+              "Epitel",
+              "Sel epitel tubulus yang terlepas"
+            ],
+            [
+              "Lilin (waxy)",
+              "Protein plasma + matriks Tamm-Horsfall"
+            ]
+          ],
+          "judul": "Cast (silinder)"
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Kristal",
+            "Ciri",
+            "pH urine"
+          ],
+          "baris": [
+            [
+              "Asam urat",
+              "Kuning kecokelatan; rosette/pipih",
+              "Asam"
+            ],
+            [
+              "Kalsium oksalat",
+              "Tidak berwarna; dua piramid / amplop",
+              "Asam, netral, atau agak basa"
+            ],
+            [
+              "Triple fosfat (amonium-magnesium-fosfat)",
+              "Prisma, 'tutup peti mati'",
+              "Netral/basa"
+            ],
+            [
+              "Sistin",
+              "Heksagonal; batu ginjal",
+              "—"
+            ],
+            [
+              "Tirosin, leusin",
+              "Pada penyakit hati",
+              "—"
+            ]
+          ],
+          "judul": "Kristal"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "mikroskop",
+          "isi": "Cast terbentuk di tubulus distal dan duktus koligentes bila aliran urine ↓, protein urine ↑, pH urine ↓, osmolalitas ↑. Eritrosit dalam urine bisa globular, ghost cell, atau crenated; ragi bertunas (budding) mirip eritrosit. Leukosit: inti berlobus. Epitel: tubulus ginjal, transisional, skuamosa (dari uretra/vagina)."
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "Cast hialin",
+              "Mukoprotein Tamm-Horsfall"
+            ],
+            [
+              "Cast eritrosit",
+              "Eritrosit dari glomerulus"
+            ],
+            [
+              "Cast leukosit",
+              "Leukosit dari interstisial ke tubulus"
+            ],
+            [
+              "Cast lilin",
+              "Protein plasma + Tamm-Horsfall"
+            ]
+          ],
+          "judul": "Pasangkan cast dengan asalnya"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada sedimen urine ini, eritrosit sepuluh sampai dua puluh lima dan leukosit lima puluh sampai sembilan puluh sembilan per lapang pandang besar, bakteri positif satu, dan ragi positif dua.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Cast dicari di 400× (seharusnya 100×).\n- Kondensor dibuka lebar sehingga unsur transparan tidak tampak.\n- Ragi bertunas dikira eritrosit.\n- Urine lama dipakai (sel lisis, cast rusak)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Rujukan sedimen dari slide Practical Guide; ikuti rujukan dosen. Contoh Ejo (leukosit 50–99) jelas melebihi rujukan."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa yang dicari pada 100×?\n\n**J:** Cast, kristal abnormal, epitel skuamosa, mukus.\n\n**T:** Mengapa kondensor diturunkan dan diafragma dikecilkan?\n\n**J:** Meningkatkan kontras unsur transparan.\n\n**T:** Bagaimana cast terbentuk?\n\n**J:** Mukoprotein Tamm-Horsfall di tubulus distal/duktus koligentes bila aliran ↓, protein ↑, pH ↓, osmolalitas ↑."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk6-sedimen-urine-q1",
+        "tipe": "mcq",
+        "stem": "Cast dicari pada perbesaran…",
+        "opsi": {
+          "A": "40× saja",
+          "B": "100×",
+          "C": "400×",
+          "D": "1000×",
+          "E": "Semua sama"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "100× untuk cast, kristal abnormal, epitel skuamosa, mukus; 400× untuk sel dan bakteri."
+        }
+      },
+      {
+        "id": "pk6-sedimen-urine-q2",
+        "tipe": "mcq",
+        "stem": "Mengapa kondensor diturunkan dan diafragma dikecilkan pada sedimen?",
+        "opsi": {
+          "A": "Agar lebih terang",
+          "B": "Meningkatkan kontras unsur transparan",
+          "C": "Mengurangi panas",
+          "D": "Memperbesar bayangan",
+          "E": "Tidak ada alasan"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Kontras lebih tinggi menampakkan unsur transparan."
+        }
+      },
+      {
+        "id": "pk6-sedimen-urine-q3",
+        "tipe": "mcq",
+        "stem": "Kristal berbentuk prisma 'tutup peti mati' pada urine netral/basa adalah…",
+        "opsi": {
+          "A": "Asam urat",
+          "B": "Triple fosfat",
+          "C": "Kalsium oksalat",
+          "D": "Sistin",
+          "E": "Tirosin"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Amonium-magnesium-fosfat (triple fosfat)."
+        }
+      },
+      {
+        "id": "pk6-sedimen-urine-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Cat sedimen (kristal violet + safranin O) untuk memperjelas unsur.»",
+        "opsi": {
+          "A": "Sedistain (opsional)",
+          "B": "Pemanasan",
+          "C": "Sampel cairan tubuh",
+          "D": "Indikator universal"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Sedistain (opsional): Cat sedimen (kristal violet + safranin O) untuk memperjelas unsur."
+        }
+      },
+      {
+        "id": "pk6-sedimen-urine-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Meningkatkan kontras sehingga unsur transparan (cast hialin, sel lemah bias) tampak.»",
+        "opsi": {
+          "A": "Bantalan urobilinogen / bilirubin (diazo)",
+          "B": "Reagen Benedict (CuSO₄ alkali)",
+          "C": "Asam asetat",
+          "D": "Kondensor diturunkan, diafragma dikecilkan"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Kondensor diturunkan, diafragma dikecilkan: Meningkatkan kontras sehingga unsur transparan (cast hialin, sel lemah bias) tampak."
+        }
+      },
+      {
+        "id": "pk6-sedimen-urine-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mengendapkan unsur sedimen.»",
+        "opsi": {
+          "A": "Pemanasan ±3 menit",
+          "B": "Pemanasan",
+          "C": "Indikator universal",
+          "D": "Sentrifus 1500–2000 rpm, 5 menit"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Sentrifus 1500–2000 rpm, 5 menit: Mengendapkan unsur sedimen."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Volume dan sentrifus sedimen",
+      "belakang": "10–12 mL; 1500–2000 rpm; 5 menit; sisakan ±1 mL"
+    },
+    {
+      "depan": "Unsur yang dicari pada 100×",
+      "belakang": "Cast, kristal abnormal, epitel skuamosa, mukus"
+    },
+    {
+      "depan": "Unsur yang dicari pada 400×",
+      "belakang": "Eritrosit, leukosit, kristal normal, epitel, bakteri, ragi, Trichomonas, spermatozoa"
+    },
+    {
+      "depan": "Rujukan eritrosit dan leukosit urine",
+      "belakang": "Eritrosit 0–2/hpf; leukosit 0–5/hpf"
+    },
+    {
+      "depan": "Cast hialin normal",
+      "belakang": "0–2/lpf (100×)"
+    },
+    {
+      "depan": "Protein pembentuk cast",
+      "belakang": "Mukoprotein Tamm-Horsfall"
+    },
+    {
+      "depan": "Kristal asam urat",
+      "belakang": "Kuning kecokelatan; urine asam"
+    },
+    {
+      "depan": "Kristal triple fosfat",
+      "belakang": "Prisma 'tutup peti mati'; urine netral/basa"
+    },
+    {
+      "depan": "Fungsi: Sentrifus 1500–2000 rpm, 5 menit?",
+      "belakang": "Mengendapkan unsur sedimen."
+    },
+    {
+      "depan": "Fungsi: Kondensor diturunkan, diafragma dikecilkan?",
+      "belakang": "Meningkatkan kontras sehingga unsur transparan (cast hialin, sel lemah bias) tampak."
+    },
+    {
+      "depan": "Fungsi: Sedistain (opsional)?",
+      "belakang": "Cat sedimen (kristal violet + safranin O) untuk memperjelas unsur."
+    },
+    {
+      "depan": "Fungsi: Cover glass?",
+      "belakang": "Meratakan sediaan agar bisa dilihat dengan 100× dan 400×."
+    },
+    {
+      "depan": "Kecepatan dan lama sentrifus untuk sedimen urine (rpm, menit)?",
+      "belakang": "1500–2000 rpm, 5 menit. 1500–2000 rpm selama 5 menit; 10–12 mL urine, sisakan ±1 mL."
+    }
+  ]
+}

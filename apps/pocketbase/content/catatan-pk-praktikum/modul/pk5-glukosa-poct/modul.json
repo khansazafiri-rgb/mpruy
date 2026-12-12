@@ -1,0 +1,316 @@
+{
+  "id": "pk5-glukosa-poct",
+  "no": 21,
+  "judul": "PK5 · Glukosa darah dengan POCT dan ringkasan",
+  "ringkas": "Prinsip enzimatik biosensor, langkah memakai alat, arti kode strip, arti High/Low, dan sumber kesalahan.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 93,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "diabetes-mellitus"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Prinsip enzimatik biosensor, langkah memakai alat, arti kode strip, arti High/Low, dan sumber kesalahan."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Strip berisi enzim glukosa oksidase. Glukosa + H₂O + O₂ → asam glukonat + H₂O₂; lalu elektron dari H₂O₂ menjadi sinyal listrik (amperometrik). Makin banyak glukosa, makin besar sinyalnya.\n\nPerumpamaan: Enzim kecil yang mengubah gula menjadi listrik, lalu alat membaca listriknya."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Glukometer\n- Strip glukosa (kode cocok dengan vial)\n- Lancet\n- Kapas alkohol\n- Sarung tangan"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Strip glukosa oksidase",
+              "Berisi enzim glukosa oksidase yang bereaksi dengan glukosa dan menghasilkan sinyal listrik."
+            ],
+            [
+              "Kode strip",
+              "Harus sama dengan kode alat/vial; tidak cocok = hasil salah."
+            ],
+            [
+              "Lancet",
+              "Menusuk ujung jari untuk darah kapiler (sampel kecil)."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Cuci tangan 6 langkah.",
+              "Kontaminasi (mis. gula di jari) memberi hasil palsu tinggi."
+            ],
+            [
+              "2",
+              "Siapkan lancet; ambil strip baru, pastikan kode cocok dengan vial.",
+              "Kode tidak cocok = galat analitik."
+            ],
+            [
+              "3",
+              "Masukkan strip ke alat.",
+              "Alat menyala dan siap."
+            ],
+            [
+              "4",
+              "Tusuk jari dengan lancet; teteskan darah ke celah kuning pada strip.",
+              "Kapilaritas menarik darah ke area enzim."
+            ],
+            [
+              "5",
+              "Alat berbunyi tanda proses berjalan; tunggu hasil.",
+              "Pembacaan otomatis."
+            ],
+            [
+              "6",
+              "Baca hasil (mg/dL atau mmol/L) dan bandingkan dengan rujukan dosen.",
+              "Interpretasi klinis."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Satuan: mg/dL atau mmol/L (mg/dL ÷ 18 ≈ mmol/L)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Alat menampilkan High bila > 600 mg/dL (33,3 mmol/L) dan Low bila < 10 mg/dL (0,6 mmol/L). Rujukan klinis: ikuti dosen; kriteria DM: GDP ≥ 126, GD sewaktu ≥ 200 mg/dL + gejala."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: 85 dan 180 mg/dL."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Keunggulan POCT: dilakukan di samping pasien (bedside), cepat, sampel kapiler kecil. Sumber error: kode strip tidak cocok, tekanan darah sistolik < 80 mmHg, hematokrit/glukosa ekstrem, pO₂. Metode rujukan laboratorium: hexokinase; metode glukosa oksidase bisa rendah palsu oleh asam urat, bilirubin, asam askorbat."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada pasien ini, kadar glukosa dengan POCT delapan puluh lima miligram per desiliter, lalu bandingkan dengan nilai rujukan dosen.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Kode strip tidak cocok dengan vial.\n- Memakai strip lama/kedaluwarsa atau vial terbuka lama.\n- Tidak mencuci tangan (gula di jari).\n- Menyentuh/menekan strip, tidak meneteskan darah ke celah kuning."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Rujukan glukosa klinis untuk contoh 85 dan 180 mg/dL: ikuti dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Enzim pada strip glukometer?\n\n**J:** Glukosa oksidase.\n\n**T:** Apa keunggulan utama POCT?\n\n**J:** Bedside, cepat, sampel kapiler kecil.\n\n**T:** Metode rujukan pemeriksaan glukosa lab?\n\n**J:** Hexokinase."
+        }
+      ]
+    },
+    {
+      "id": "ringkasan-pos",
+      "judul": "Ringkasan: yang dibawa ke pos",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "- Forward (slide): antigen di eritrosit dites dengan anti-A, anti-B, anti-AB (+ anti-D untuk Rh). Reverse (tabung): antibodi di serum dites dengan sel A, sel B, sel O.\n- Crossmatch: MAYOR = serum pasien + sel donor (paling penting); MINOR = serum donor + sel pasien; autokontrol = serum pasien + sel pasien. Mayor inkompatibel = darah donor tidak boleh diberikan.\n- Rapid test: garis C + T = positif; C saja = negatif; tanpa C = invalid. Baca pada 15 menit.\n- POCT glukosa: strip baru, kode cocok dengan vial, darah ke celah kuning; enzim glukosa oksidase → sinyal listrik."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk5-glukosa-poct-q1",
+        "tipe": "mcq",
+        "stem": "Enzim yang dipakai pada strip glukometer adalah…",
+        "opsi": {
+          "A": "Hexokinase",
+          "B": "Glukosa oksidase",
+          "C": "Amilase",
+          "D": "Lipase",
+          "E": "Urease"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Glukosa oksidase: glukosa → asam glukonat + H₂O₂ → sinyal listrik."
+        }
+      },
+      {
+        "id": "pk5-glukosa-poct-q2",
+        "tipe": "mcq",
+        "stem": "Yang harus dicocokkan sebelum memakai strip glukometer adalah…",
+        "opsi": {
+          "A": "Warna strip",
+          "B": "Kode strip dengan kode vial/alat",
+          "C": "Nama pasien",
+          "D": "Jam pengambilan",
+          "E": "Suhu ruang"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Kode strip harus sama dengan kode alat/vial."
+        }
+      },
+      {
+        "id": "pk5-glukosa-poct-q3",
+        "tipe": "mcq",
+        "stem": "Glukometer menampilkan 'High' bila glukosa…",
+        "opsi": {
+          "A": "> 100 mg/dL",
+          "B": "> 200 mg/dL",
+          "C": "> 600 mg/dL",
+          "D": "> 1000 mg/dL",
+          "E": "< 10 mg/dL"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "High: > 600 mg/dL; Low: < 10 mg/dL."
+        }
+      },
+      {
+        "id": "pk5-glukosa-poct-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Berisi enzim glukosa oksidase yang bereaksi dengan glukosa dan menghasilkan sinyal listrik.»",
+        "opsi": {
+          "A": "Garis C (kontrol)",
+          "B": "Anti-B (kuning)",
+          "C": "Sel A",
+          "D": "Strip glukosa oksidase"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Strip glukosa oksidase: Berisi enzim glukosa oksidase yang bereaksi dengan glukosa dan menghasilkan sinyal listrik."
+        }
+      },
+      {
+        "id": "pk5-glukosa-poct-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menusuk ujung jari untuk darah kapiler (sampel kecil).»",
+        "opsi": {
+          "A": "Serum donor + sel pasien (MINOR)",
+          "B": "Lancet",
+          "C": "Strip glukosa oksidase",
+          "D": "Sel B"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Lancet: Menusuk ujung jari untuk darah kapiler (sampel kecil)."
+        }
+      },
+      {
+        "id": "pk5-glukosa-poct-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Harus sama dengan kode alat/vial;»",
+        "opsi": {
+          "A": "Kode strip",
+          "B": "Sampel",
+          "C": "Albumin 22% dan Coombs (AHG)",
+          "D": "Sel A"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Kode strip: Harus sama dengan kode alat/vial; tidak cocok = hasil salah."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Enzim strip POCT glukosa",
+      "belakang": "Glukosa oksidase"
+    },
+    {
+      "depan": "Reaksi glukosa oksidase",
+      "belakang": "Glukosa + H₂O + O₂ → asam glukonat + H₂O₂; elektron → sinyal listrik"
+    },
+    {
+      "depan": "Tampilan High dan Low pada glukometer",
+      "belakang": "High > 600 mg/dL; Low < 10 mg/dL"
+    },
+    {
+      "depan": "Hal yang dicocokkan sebelum memakai strip",
+      "belakang": "Kode strip dengan kode vial/alat"
+    },
+    {
+      "depan": "Keunggulan POCT",
+      "belakang": "Bedside, cepat"
+    },
+    {
+      "depan": "Metode rujukan glukosa",
+      "belakang": "Hexokinase"
+    },
+    {
+      "depan": "Fungsi: Strip glukosa oksidase?",
+      "belakang": "Berisi enzim glukosa oksidase yang bereaksi dengan glukosa dan menghasilkan sinyal listrik."
+    },
+    {
+      "depan": "Fungsi: Kode strip?",
+      "belakang": "Harus sama dengan kode alat/vial; tidak cocok = hasil salah."
+    },
+    {
+      "depan": "Fungsi: Lancet?",
+      "belakang": "Menusuk ujung jari untuk darah kapiler (sampel kecil)."
+    }
+  ]
+}

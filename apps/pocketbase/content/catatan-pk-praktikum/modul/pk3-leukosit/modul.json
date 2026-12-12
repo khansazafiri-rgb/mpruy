@@ -1,0 +1,365 @@
+{
+  "id": "pk3-leukosit",
+  "no": 10,
+  "judul": "PK3 · Evaluasi leukosit pada apusan",
+  "ringkas": "Hitung jenis, sel imatur, shift to the left/right, inklusi leukosit, dan limfosit atipik.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 37,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "keganasan-hematologi"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Hitung jenis, sel imatur, shift to the left/right, inklusi leukosit, dan limfosit atipik."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Selain menghitung jenis seperti di PK2, sekarang juga mencari sel yang tidak seharusnya ada (sel muda, blas) dan inklusi abnormal di leukosit.\n\nPerumpamaan: Shift to the left: pabrik yang terburu-buru mengirim barang yang belum matang (banyak neutrofil batang dan sel muda)."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Apusan darah tepi\n- Mikroskop 100× minyak imersi"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Hitung jenis 100 leukosit",
+              "Sama seperti PK2: 6 jenis, ditambah catatan sel imatur."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Lakukan hitung jenis (100 sel, 6 jenis).",
+              "Dasar kesan komposisi leukosit."
+            ],
+            [
+              "2",
+              "Cari leukosit imatur: mieloblas sampai metamielosit, limfoblas, monoblas.",
+              "Sel muda di darah tepi = tidak normal."
+            ],
+            [
+              "3",
+              "Nilai pergeseran: banyak stab = shift to the left; hipersegmentasi = shift to the right; hiposegmentasi = Pelger-Huët.",
+              "Menggambarkan kematangan seri neutrofil."
+            ],
+            [
+              "4",
+              "Cari inklusi leukosit: granula toksik, vakuola, Auer rod, badan Döhle, limfosit atipik.",
+              "Petunjuk infeksi bakteri/virus atau leukemia."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Leukosit normal: komposisi sesuai rujukan, tanpa sel imatur."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Temuan",
+            "Ciri",
+            "Konteks"
+          ],
+          "baris": [
+            [
+              "Granula toksik",
+              "Granula kasar, gelap di sitoplasma neutrofil",
+              "Infeksi bakteri berat/septikemia"
+            ],
+            [
+              "Vakuola",
+              "Rongga di sitoplasma neutrofil",
+              "Infeksi bakteri; bersama granula toksik = degenerasi neutrofil"
+            ],
+            [
+              "Auer rod",
+              "Batang merah (agregat lisosom) di mieloblas/monoblas",
+              "AML"
+            ],
+            [
+              "Badan Döhle",
+              "Inklusi oval kebiruan (RNA)",
+              "Infeksi berat, kemoterapi; May-Hegglin, Chediak-Higashi"
+            ],
+            [
+              "Limfosit atipik",
+              "Plasmasitoid atau monositoid",
+              "Infeksi virus"
+            ],
+            [
+              "Hipersegmentasi",
+              "Neutrofil terlalu bersegmen (shift to the right)",
+              "Gambaran anemia megaloblastik"
+            ],
+            [
+              "Pelger-Huët",
+              "Inti ≤ 2 lobus, kromatin padat",
+              "Kegagalan segmentasi herediter"
+            ],
+            [
+              "Shift to the left",
+              "↑ neutrofil batang dan sel muda",
+              "Infeksi bakterial"
+            ]
+          ],
+          "judul": "Inklusi dan kelainan leukosit"
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "Auer rod",
+              "AML"
+            ],
+            [
+              "Granula toksik + vakuola",
+              "Infeksi bakteri berat"
+            ],
+            [
+              "Limfosit atipik",
+              "Infeksi virus"
+            ],
+            [
+              "Hipersegmentasi neutrofil",
+              "Anemia megaloblastik"
+            ],
+            [
+              "Neutrofil batang meningkat",
+              "Shift to the left (infeksi bakterial)"
+            ],
+            [
+              "Inti ≤ 2 lobus, kromatin padat",
+              "Pelger-Huët"
+            ]
+          ],
+          "judul": "Pasangkan temuan leukosit dengan konteksnya"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Leukosit dalam batas yang diberikan dosen, tidak ditemukan sel imatur.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Tidak mencari sel imatur dan inklusi (cuma menghitung 6 jenis).\n- Tertukar shift to the left (stab ↑) dan shift to the right (hipersegmentasi)."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa itu Auer rod dan di mana ditemukan?\n\n**J:** Batang merah agregat lisosom di sitoplasma mieloblas/monoblas pada AML.\n\n**T:** Konteks klasik limfosit atipik?\n\n**J:** Infeksi virus.\n\n**T:** Konteks klasik granula toksik?\n\n**J:** Infeksi bakteri berat/septikemia."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk3-leukosit-q1",
+        "tipe": "mcq",
+        "stem": "Batang merah di sitoplasma mieloblas yang merupakan agregat lisosom disebut…",
+        "opsi": {
+          "A": "Badan Döhle",
+          "B": "Auer rod",
+          "C": "Granula toksik",
+          "D": "Howell-Jolly",
+          "E": "Cincin Cabot"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Auer rod → AML."
+        }
+      },
+      {
+        "id": "pk3-leukosit-q2",
+        "tipe": "mcq",
+        "stem": "Limfosit atipik (plasmasitoid/monositoid) paling sering ditemukan pada…",
+        "opsi": {
+          "A": "Infeksi bakteri berat",
+          "B": "Infeksi virus",
+          "C": "Keracunan timah",
+          "D": "Defisiensi besi",
+          "E": "ITP"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Limfosit atipik khas infeksi virus."
+        }
+      },
+      {
+        "id": "pk3-leukosit-q3",
+        "tipe": "mcq",
+        "stem": "Peningkatan neutrofil batang (± sel muda) disebut…",
+        "opsi": {
+          "A": "Shift to the right",
+          "B": "Shift to the left",
+          "C": "Hipersegmentasi",
+          "D": "Pelger-Huët",
+          "E": "Leukopenia"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Shift to the left, umumnya infeksi bakterial."
+        }
+      },
+      {
+        "id": "pk3-leukosit-q4",
+        "tipe": "mcq",
+        "stem": "Neutrofil hipersegmentasi dan makro-ovalosit mengarah ke…",
+        "opsi": {
+          "A": "Anemia hipokromik mikrositik",
+          "B": "Anemia megaloblastik",
+          "C": "ALL",
+          "D": "CML",
+          "E": "ITP"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Gambaran anemia megaloblastik."
+        }
+      },
+      {
+        "id": "pk3-leukosit-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Sama seperti PK2: 6 jenis, ditambah catatan sel imatur.»",
+        "opsi": {
+          "A": "Objektif 100× + minyak imersi",
+          "B": "Inti limfosit kecil",
+          "C": "Objektif 10×",
+          "D": "Hitung jenis 100 leukosit"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Hitung jenis 100 leukosit: Sama seperti PK2: 6 jenis, ditambah catatan sel imatur."
+        }
+      },
+      {
+        "id": "pk3-leukosit-q6",
+        "tipe": "mcq",
+        "stem": "Pasangan yang paling tepat untuk «Auer rod» adalah…",
+        "opsi": {
+          "A": "AML",
+          "B": "Pelger-Huët",
+          "C": "Shift to the left (infeksi bakterial)",
+          "D": "Infeksi virus"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Auer rod → AML."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Auer rod",
+      "belakang": "Batang merah di mieloblas/monoblas → AML"
+    },
+    {
+      "depan": "Granula toksik + vakuola",
+      "belakang": "Degenerasi neutrofil; infeksi bakterial berat"
+    },
+    {
+      "depan": "Limfosit atipik",
+      "belakang": "Plasmasitoid / monositoid; infeksi virus"
+    },
+    {
+      "depan": "Badan Döhle",
+      "belakang": "Inklusi biru oval (RNA) pada infeksi berat/kemoterapi"
+    },
+    {
+      "depan": "Shift to the left vs right",
+      "belakang": "Left: ↑ stab/sel muda. Right: hipersegmentasi"
+    },
+    {
+      "depan": "Pelger-Huët",
+      "belakang": "Inti ≤ 2 lobus, kromatin padat (herediter)"
+    },
+    {
+      "depan": "Fungsi: Hitung jenis 100 leukosit?",
+      "belakang": "Sama seperti PK2: 6 jenis, ditambah catatan sel imatur."
+    },
+    {
+      "depan": "Apa itu Auer rod dan di mana ditemukan?",
+      "belakang": "Batang merah agregat lisosom di sitoplasma mieloblas/monoblas pada AML."
+    },
+    {
+      "depan": "Konteks klasik limfosit atipik?",
+      "belakang": "Infeksi virus."
+    },
+    {
+      "depan": "Konteks klasik granula toksik?",
+      "belakang": "Infeksi bakteri berat/septikemia."
+    }
+  ]
+}

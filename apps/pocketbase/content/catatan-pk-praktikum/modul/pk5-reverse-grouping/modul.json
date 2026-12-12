@@ -1,0 +1,434 @@
+{
+  "id": "pk5-reverse-grouping",
+  "no": 18,
+  "judul": "PK5 · Reverse grouping (tabung)",
+  "ringkas": "Apa yang dicari (antibodi), isi tiap tabung, sentrifus, membaca, dan pola golongan A/B/AB/O (serta Oh).",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 50,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "golongan-darah"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Apa yang dicari (antibodi), isi tiap tabung, sentrifus, membaca, dan pola golongan A/B/AB/O (serta Oh)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Kebalikan forward: kini yang dicari adalah antibodi di serum/plasma pasien, memakai sel reagen yang antigennya diketahui (sel A, sel B, sel O).\n\nPerumpamaan: Tadi kita mencari bendera di sel. Sekarang kita mencari pasukannya di serum."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- 3 tabung bertanda A, B, O\n- Serum/plasma pasien\n- Suspensi sel A, sel B, sel O (3% menurut slide; 5% di laporan)\n- Sentrifus 1000 rpm\n- Pipet"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Serum/plasma pasien",
+              "Sumber antibodi (anti-A/anti-B alami) yang diuji."
+            ],
+            [
+              "Sel A",
+              "Eritrosit reagen bergolongan A: menggumpal bila serum mengandung anti-A."
+            ],
+            [
+              "Sel B",
+              "Eritrosit reagen bergolongan B: menggumpal bila serum mengandung anti-B."
+            ],
+            [
+              "Sel O",
+              "Kontrol: tidak punya antigen A/B; seharusnya tidak menggumpal (bila menggumpal curiga antibodi lain/autoantibodi/Bombay)."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Masukkan 2 tetes serum ke masing-masing 3 tabung (A, B, O).",
+              "Volume serum standar."
+            ],
+            [
+              "2",
+              "Tambahkan 1 tetes suspensi sel: sel A di tabung A, sel B di tabung B, sel O di tabung O.",
+              "Mengujikan serum terhadap tiap antigen."
+            ],
+            [
+              "3",
+              "Campur; (slide dosen: biarkan suhu kamar 5 menit).",
+              "Memberi waktu reaksi antigen–antibodi."
+            ],
+            [
+              "4",
+              "Sentrifus 1000 rpm, 1 menit (slide: 1000–1500 rpm 1–2 menit).",
+              "Memadatkan sel sehingga reaksi mudah terbaca."
+            ],
+            [
+              "5",
+              "Lihat hemolisis; bila tidak ada, resuspensi pelan dan lihat aglutinasi.",
+              "Hemolisis atau aglutinasi = reaksi antigen–antibodi spesifik."
+            ],
+            [
+              "6",
+              "Tentukan golongan dari tabel reaksi dan cocokkan dengan forward.",
+              "Dua metode harus sama; bila beda = diskrepansi."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Tabung **A+ B+ O−** → **O**\n- Tabung A+ B− O− → **B**\n- Tabung A− B+ O− → **A**\n- Tabung A− B− O− → **AB**"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Reverse harus sesuai forward (sel A menggumpal bila serum punya anti-A, dst)."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh: A (+), B (+), O (−) → golongan O. A (+), B (−), O (−) → golongan B."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Golongan",
+            "Sel A",
+            "Sel B",
+            "Sel O",
+            "Antibodi di serum"
+          ],
+          "baris": [
+            [
+              "A",
+              "−",
+              "+",
+              "−",
+              "anti-B"
+            ],
+            [
+              "B",
+              "+",
+              "−",
+              "−",
+              "anti-A"
+            ],
+            [
+              "AB",
+              "−",
+              "−",
+              "−",
+              "tidak ada"
+            ],
+            [
+              "O",
+              "+",
+              "+",
+              "−",
+              "anti-A dan anti-B"
+            ],
+            [
+              "Oh (Bombay)",
+              "+",
+              "+",
+              "+",
+              "anti-A, anti-B, anti-H"
+            ]
+          ],
+          "judul": "Pola reaksi reverse grouping"
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Kelompok",
+            "Contoh"
+          ],
+          "baris": [
+            [
+              "Antibodi lemah",
+              "Bayi baru lahir, usia tua, hipogamaglobulinemia, CLL, limfoma, imunosupresi, imunodefisiensi"
+            ],
+            [
+              "Antigen lemah",
+              "Subgrup A/B, Hodgkin, leukemia"
+            ],
+            [
+              "Protein/plasma abnormal (rouleaux, pseudo-aglutinasi)",
+              "Mieloma multipel, fibrinogen tinggi, plasma expander (dekstran)"
+            ],
+            [
+              "Lain-lain",
+              "Poliaglutinasi, antibodi dingin, autoantibodi hangat"
+            ]
+          ],
+          "judul": "Penyebab forward ≠ reverse (diskrepansi)"
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Tabung A",
+              "Serum pasien 2 tetes → Sel A 1 tetes"
+            ],
+            [
+              "Tabung B",
+              "Serum pasien 2 tetes → Sel B 1 tetes"
+            ],
+            [
+              "Tabung O",
+              "Serum pasien 2 tetes → Sel O 1 tetes"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Siapkan tiga tabung reverse grouping"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Tiap tabung: serum pasien + sel reagen yang sesuai (A, B, O). Antiserum dipakai di forward, bukan di reverse."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada reverse grouping, aglutinasi dengan sel A positif, dengan sel B positif, dan dengan sel O negatif, golongan darah O.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Menaruh serum dan sel di tabung yang salah.\n- Tidak mencocokkan dengan hasil forward.\n- Rouleaux dianggap aglutinasi sejati.\n- Lupa bahwa sel O adalah kontrol."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Konsentrasi suspensi sel: slide dosen 3%, laporan Ejo 5%. Waktu/rpm sentrifus juga sedikit berbeda. Ikuti dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa yang dideteksi reverse grouping?\n\n**J:** Antibodi anti-A / anti-B di serum.\n\n**T:** Apa fungsi tabung O?\n\n**J:** Kontrol; seharusnya negatif.\n\n**T:** Golongan A: tabung mana yang menggumpal?\n\n**J:** Tabung B saja (serum punya anti-B)."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk5-reverse-grouping-q1",
+        "tipe": "mcq",
+        "stem": "Pada reverse grouping, hasil sel A (+), sel B (+), sel O (−) menunjukkan golongan…",
+        "opsi": {
+          "A": "A",
+          "B": "B",
+          "C": "AB",
+          "D": "O",
+          "E": "Oh (Bombay)"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Serum punya anti-A dan anti-B → golongan O."
+        }
+      },
+      {
+        "id": "pk5-reverse-grouping-q2",
+        "tipe": "mcq",
+        "stem": "Pada reverse grouping, hasil sel A (+), sel B (−), sel O (−) menunjukkan golongan…",
+        "opsi": {
+          "A": "A",
+          "B": "B",
+          "C": "AB",
+          "D": "O",
+          "E": "Oh"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Serum hanya punya anti-A → golongan B."
+        }
+      },
+      {
+        "id": "pk5-reverse-grouping-q3",
+        "tipe": "mcq",
+        "stem": "Fungsi tabung sel O pada reverse grouping adalah…",
+        "opsi": {
+          "A": "Menentukan Rh",
+          "B": "Kontrol (seharusnya negatif)",
+          "C": "Mendeteksi anti-A",
+          "D": "Mengukur titer",
+          "E": "Menentukan subgrup"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Sel O tidak punya antigen A/B; bila positif curiga antibodi lain/autoantibodi/Bombay."
+        }
+      },
+      {
+        "id": "pk5-reverse-grouping-q4",
+        "tipe": "mcq",
+        "stem": "Forward tampak seperti O, tetapi reverse: sel A, sel B, dan sel O semuanya menggumpal. Fenotipnya…",
+        "opsi": {
+          "A": "Golongan A2",
+          "B": "Bombay (Oh)",
+          "C": "Golongan AB",
+          "D": "Rh null",
+          "E": "Normal O"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Tanpa antigen H → Oh (Bombay); serum punya anti-H."
+        }
+      },
+      {
+        "id": "pk5-reverse-grouping-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Eritrosit reagen bergolongan B: menggumpal bila serum mengandung anti-B.»",
+        "opsi": {
+          "A": "Serum pasien + sel pasien (AUTOKONTROL)",
+          "B": "Anti-D",
+          "C": "Garis T",
+          "D": "Sel B"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Sel B: Eritrosit reagen bergolongan B: menggumpal bila serum mengandung anti-B."
+        }
+      },
+      {
+        "id": "pk5-reverse-grouping-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Sumber antibodi (anti-A/anti-B alami) yang diuji.»",
+        "opsi": {
+          "A": "Anti-AB (tak berwarna)",
+          "B": "Serum/plasma pasien",
+          "C": "Buffer",
+          "D": "Sel A"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Serum/plasma pasien: Sumber antibodi (anti-A/anti-B alami) yang diuji."
+        }
+      },
+      {
+        "id": "pk5-reverse-grouping-q7",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Eritrosit reagen bergolongan A: menggumpal bila serum mengandung anti-A.»",
+        "opsi": {
+          "A": "Sel O",
+          "B": "Anti-A (biru)",
+          "C": "Sel A",
+          "D": "Anti-B (kuning)"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Sel A: Eritrosit reagen bergolongan A: menggumpal bila serum mengandung anti-A."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Reverse grouping mendeteksi",
+      "belakang": "Antibodi di serum (serum grouping)"
+    },
+    {
+      "depan": "Golongan O pada reverse",
+      "belakang": "Sel A +, sel B +, sel O −"
+    },
+    {
+      "depan": "Golongan AB pada reverse",
+      "belakang": "Semua negatif"
+    },
+    {
+      "depan": "Golongan A pada reverse",
+      "belakang": "Sel A −, sel B +, sel O − (serum punya anti-B)"
+    },
+    {
+      "depan": "Fungsi sel O",
+      "belakang": "Kontrol (harus negatif)"
+    },
+    {
+      "depan": "Sentrifus reverse (laporan)",
+      "belakang": "1000 rpm, 1 menit"
+    },
+    {
+      "depan": "Penyebab diskrepansi forward–reverse",
+      "belakang": "Antibodi lemah, antigen lemah, rouleaux/pseudoaglutinasi, antibodi dingin/autoantibodi hangat"
+    },
+    {
+      "depan": "Fungsi: Serum/plasma pasien?",
+      "belakang": "Sumber antibodi (anti-A/anti-B alami) yang diuji."
+    },
+    {
+      "depan": "Fungsi: Sel A?",
+      "belakang": "Eritrosit reagen bergolongan A: menggumpal bila serum mengandung anti-A."
+    },
+    {
+      "depan": "Fungsi: Sel B?",
+      "belakang": "Eritrosit reagen bergolongan B: menggumpal bila serum mengandung anti-B."
+    },
+    {
+      "depan": "Fungsi: Sel O?",
+      "belakang": "Kontrol: tidak punya antigen A/B; seharusnya tidak menggumpal (bila menggumpal curiga antibodi lain/autoantibodi/Bombay)."
+    }
+  ]
+}

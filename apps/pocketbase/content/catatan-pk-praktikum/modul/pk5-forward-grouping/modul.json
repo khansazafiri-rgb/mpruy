@@ -1,0 +1,418 @@
+{
+  "id": "pk5-forward-grouping",
+  "no": 17,
+  "judul": "PK5 · Golongan darah ABO/Rh: forward grouping (slide)",
+  "ringkas": "Reagen apa saja, warna reagen, cara meneteskan dan mencampur, membaca aglutinasi, menentukan golongan dari tabel reaksi, dan menyebut Rh.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 77,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "golongan-darah"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Reagen apa saja, warna reagen, cara meneteskan dan mencampur, membaca aglutinasi, menentukan golongan dari tabel reaksi, dan menyebut Rh."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Aglutinasi: antigen eritrosit (aglutinogen) bertemu antibodi reagen (aglutinin) → sel saling menempel dan menggumpal. Aturan dasar bank darah: antigen ada di eritrosit; antibodi ada di serum/plasma.\n\nPerumpamaan: Eritrosit membawa bendera di permukaannya (antigen A atau B). Antibodi adalah pasukan yang hanya mengunci bendera yang cocok; begitu terkunci, sel-sel saling menempel dan menggumpal."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Gelas objek bertanda A, B, AB (± D)\n- Lancet + swab alkohol\n- Tusuk gigi / pengaduk\n- Anti-A (biru), anti-B (kuning), anti-AB (tak berwarna), anti-D (rhesus)"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Anti-A (biru)",
+              "Antibodi reagen yang menggumpalkan eritrosit bergolongan A (antigen A)."
+            ],
+            [
+              "Anti-B (kuning)",
+              "Antibodi reagen yang menggumpalkan eritrosit bergolongan B (antigen B)."
+            ],
+            [
+              "Anti-AB (tak berwarna)",
+              "Menggumpalkan eritrosit yang memiliki antigen A dan/atau B (kontrol silang: positif pada A, B, AB; negatif pada O)."
+            ],
+            [
+              "Anti-D",
+              "Menentukan Rhesus: menggumpal = Rh positif."
+            ],
+            [
+              "Darah kapiler / suspensi eritrosit",
+              "Sumber antigen yang diperiksa (kapiler dari ujung jari atau suspensi eritrosit 40% dari darah vena)."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Beri tanda A, B, AB (dan D) pada gelas objek.",
+              "Mencegah tertukar reagen."
+            ],
+            [
+              "2",
+              "Teteskan 1 tetes antiserum pada tiap titik.",
+              "Anti-A di A, anti-B di B, anti-AB di AB, anti-D di D."
+            ],
+            [
+              "3",
+              "Tambahkan 1 tetes darah (kapiler) pada tiap titik.",
+              "Antigen eritrosit bertemu antibodi."
+            ],
+            [
+              "4",
+              "Campur dengan tusuk gigi/pengaduk (tiap titik pengaduk baru).",
+              "Pengaduk yang sama memindahkan reagen antar titik."
+            ],
+            [
+              "5",
+              "Amati aglutinasi.",
+              "Gumpalan = positif."
+            ],
+            [
+              "6",
+              "Tentukan golongan dari tabel reaksi; anti-D menggumpal = Rh positif.",
+              "Pola reaksi menentukan golongan."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Anti-A **+**, anti-B **−** → **A**\n- Anti-A −, anti-B + → **B**\n- Anti-A +, anti-B + → **AB**\n- Anti-A −, anti-B − → **O**"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Frekuensi (slide dosen): O 45%, A 41%, B 10%, AB 4%."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: anti-A −, anti-B +, anti-AB + → **golongan B**. Contoh lain: ketiganya negatif → **golongan O**."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Golongan",
+            "Anti-A",
+            "Anti-B",
+            "Anti-AB"
+          ],
+          "baris": [
+            [
+              "A",
+              "+",
+              "−",
+              "+"
+            ],
+            [
+              "B",
+              "−",
+              "+",
+              "+"
+            ],
+            [
+              "AB",
+              "+",
+              "+",
+              "+"
+            ],
+            [
+              "O",
+              "−",
+              "−",
+              "−"
+            ]
+          ],
+          "judul": "Pola reaksi forward grouping"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Forward grouping = cell grouping = menentukan antigen (cara langsung). Reverse = serum grouping = menentukan antibodi (konfirmasi, cara tidak langsung)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Bombay (Oh): tanpa antigen H sehingga A dan B tak terbentuk. Forward tampak seperti O, tetapi reverse: sel A, B, dan O semuanya menggumpal. Subgrup A1/A2 dibedakan dengan anti-A1 (lektin Dolichos biflorus)."
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Titik A",
+              "Anti-A (biru) → Darah 1 tetes"
+            ],
+            [
+              "Titik B",
+              "Anti-B (kuning) → Darah 1 tetes"
+            ],
+            [
+              "Titik AB",
+              "Anti-AB (bening) → Darah 1 tetes"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Siapkan gelas objek forward grouping"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Tiap titik mendapat 1 tetes antiserum yang sesuai + 1 tetes darah; campur dengan pengaduk terpisah."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada pasien ini, anti-A negatif, anti-B positif, anti-AB positif, golongan darah B.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Tertukar warna reagen (anti-A biru, anti-B kuning).\n- Pengaduk dipakai ulang antar titik.\n- Tidak mencantumkan Rh (anti-D).\n- Membaca pseudo-aglutinasi (rouleaux) sebagai aglutinasi sejati."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Contoh Ejo (A, B, AB) = (−, +, +) ditulis golongan B."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa yang dideteksi forward grouping?\n\n**J:** Antigen A/B pada eritrosit.\n\n**T:** Anti-A negatif dan anti-B positif, golongan apa?\n\n**J:** B.\n\n**T:** Apa arti anti-D menggumpal?\n\n**J:** Rhesus positif."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk5-forward-grouping-q1",
+        "tipe": "mcq",
+        "stem": "Yang dideteksi pada forward grouping adalah…",
+        "opsi": {
+          "A": "Antibodi di serum",
+          "B": "Antigen di eritrosit",
+          "C": "Autoantibodi",
+          "D": "Antibodi ireguler",
+          "E": "Faktor Rh saja"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Forward (cell grouping) = antigen pada eritrosit; reverse = antibodi di serum."
+        }
+      },
+      {
+        "id": "pk5-forward-grouping-q2",
+        "tipe": "mcq",
+        "stem": "Warna reagen anti-A dan anti-B berturut-turut adalah…",
+        "opsi": {
+          "A": "Kuning dan biru",
+          "B": "Biru dan kuning",
+          "C": "Bening dan biru",
+          "D": "Merah dan kuning",
+          "E": "Biru dan bening"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Anti-A biru, anti-B kuning, anti-AB tak berwarna."
+        }
+      },
+      {
+        "id": "pk5-forward-grouping-q3",
+        "tipe": "mcq",
+        "stem": "Anti-A negatif, anti-B positif, anti-AB positif. Golongan darahnya…",
+        "opsi": {
+          "A": "A",
+          "B": "B",
+          "C": "AB",
+          "D": "O",
+          "E": "Tidak dapat ditentukan"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Hanya anti-B yang menggumpal → B."
+        }
+      },
+      {
+        "id": "pk5-forward-grouping-q4",
+        "tipe": "mcq",
+        "stem": "Anti-D menggumpal berarti…",
+        "opsi": {
+          "A": "Rh negatif",
+          "B": "Rh positif",
+          "C": "Golongan O",
+          "D": "Golongan AB",
+          "E": "Hasil invalid"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Anti-D menggumpal = Rh positif."
+        }
+      },
+      {
+        "id": "pk5-forward-grouping-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Antibodi reagen yang menggumpalkan eritrosit bergolongan A (antigen A).»",
+        "opsi": {
+          "A": "Darah kapiler / suspensi eritrosit",
+          "B": "Anti-A (biru)",
+          "C": "Lancet",
+          "D": "Anti-AB (tak berwarna)"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Anti-A (biru): Antibodi reagen yang menggumpalkan eritrosit bergolongan A (antigen A)."
+        }
+      },
+      {
+        "id": "pk5-forward-grouping-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menggumpalkan eritrosit yang memiliki antigen A dan/atau B (kontrol silang: positif pada A, B, AB;»",
+        "opsi": {
+          "A": "Sel B",
+          "B": "Anti-B (kuning)",
+          "C": "Anti-AB (tak berwarna)",
+          "D": "Sampel"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Anti-AB (tak berwarna): Menggumpalkan eritrosit yang memiliki antigen A dan/atau B (kontrol silang: positif pada A, B, AB; negatif pada O)."
+        }
+      },
+      {
+        "id": "pk5-forward-grouping-q7",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Sumber antigen yang diperiksa (kapiler dari ujung jari atau suspensi eritrosit 40% dari darah vena).»",
+        "opsi": {
+          "A": "Sel O",
+          "B": "Serum pasien + sel donor (MAYOR)",
+          "C": "Darah kapiler / suspensi eritrosit",
+          "D": "Anti-D"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Darah kapiler / suspensi eritrosit: Sumber antigen yang diperiksa (kapiler dari ujung jari atau suspensi eritrosit 40% dari darah vena)."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Warna reagen anti-A, anti-B, anti-AB",
+      "belakang": "Anti-A biru; anti-B kuning; anti-AB tak berwarna"
+    },
+    {
+      "depan": "Forward grouping mendeteksi",
+      "belakang": "Antigen pada eritrosit (cell grouping, cara langsung)"
+    },
+    {
+      "depan": "Pola golongan O pada forward",
+      "belakang": "Anti-A −, anti-B −, anti-AB −"
+    },
+    {
+      "depan": "Pola golongan AB pada forward",
+      "belakang": "Anti-A +, anti-B +, anti-AB +"
+    },
+    {
+      "depan": "Anti-D menggumpal berarti",
+      "belakang": "Rhesus positif"
+    },
+    {
+      "depan": "Aturan dasar bank darah",
+      "belakang": "Antigen di eritrosit; antibodi di serum/plasma"
+    },
+    {
+      "depan": "Fenotip Bombay (Oh)",
+      "belakang": "Tanpa antigen H; forward seperti O, reverse: A, B, dan O semua positif"
+    },
+    {
+      "depan": "Fungsi: Anti-A (biru)?",
+      "belakang": "Antibodi reagen yang menggumpalkan eritrosit bergolongan A (antigen A)."
+    },
+    {
+      "depan": "Fungsi: Anti-B (kuning)?",
+      "belakang": "Antibodi reagen yang menggumpalkan eritrosit bergolongan B (antigen B)."
+    },
+    {
+      "depan": "Fungsi: Anti-AB (tak berwarna)?",
+      "belakang": "Menggumpalkan eritrosit yang memiliki antigen A dan/atau B (kontrol silang: positif pada A, B, AB; negatif pada O)."
+    },
+    {
+      "depan": "Fungsi: Anti-D?",
+      "belakang": "Menentukan Rhesus: menggumpal = Rh positif."
+    },
+    {
+      "depan": "Fungsi: Darah kapiler / suspensi eritrosit?",
+      "belakang": "Sumber antigen yang diperiksa (kapiler dari ujung jari atau suspensi eritrosit 40% dari darah vena)."
+    },
+    {
+      "depan": "Semua reagen (anti-A, anti-B, anti-AB) negatif. Golongan darahnya?",
+      "belakang": "O. Tidak ada antigen A/B → O."
+    }
+  ]
+}

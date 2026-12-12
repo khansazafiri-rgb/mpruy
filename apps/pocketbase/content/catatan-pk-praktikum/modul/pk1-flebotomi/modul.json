@@ -1,0 +1,395 @@
+{
+  "id": "pk1-flebotomi",
+  "no": 1,
+  "judul": "PK1 · Pengambilan darah vena (flebotomi)",
+  "ringkas": "Urutan dan alasan tiap langkah pengambilan darah vena: lokasi, tourniquet, desinfeksi, sudut jarum, cara memasukkan darah ke tabung, dan pilihan antikoagulan.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 97,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Urutan dan alasan tiap langkah pengambilan darah vena: lokasi, tourniquet, desinfeksi, sudut jarum, cara memasukkan darah ke tabung, dan pilihan antikoagulan."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Darah diambil dari vena superfisial yang cukup besar dan mudah difiksasi (utamanya v. mediana cubiti di lipat siku) memakai spuit steril. Bendungan (tourniquet) membuat vena menggembung sehingga mudah ditemukan.\n\nPerumpamaan: Seperti menjepit selang air: air menumpuk, selang membesar, mudah ditemukan. Tetapi kalau dijepit terlalu lama, darah di bawah jepitan menjadi lebih pekat dan hasil lab bisa bergeser."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Spuit + jarum steril (penuntun: no. 18–21)\n- Tourniquet\n- Tabung penampung (polos atau berantikoagulan)\n- Kapas alkohol 70%\n- Plester\n- Handschoen"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Alkohol 70%",
+              "Desinfeksi kulit; diusap sirkular dari dalam ke luar supaya kotoran tidak terseret ke titik tusukan."
+            ],
+            [
+              "Tourniquet",
+              "Membendung aliran vena sehingga vena membesar dan mudah ditemukan. Maksimal < 1 menit (lebih lama = hemokonsentrasi)."
+            ],
+            [
+              "EDTA (K₂/K₃/Na₂)",
+              "Antikoagulan: chelating agent yang mengikat Ca²⁺ sehingga darah tidak membeku. Dosis 1–2 mg/mL darah. Dipakai untuk hematologi rutin."
+            ],
+            [
+              "Na-sitrat 3,2%",
+              "Antikoagulan untuk LED (darah : sitrat = 4 : 1) dan tes hemostasis (9 : 1)."
+            ],
+            [
+              "Heparin",
+              "Antikoagulan untuk Osmotic Fragility Test dan mikrohematokrit (1 mg atau 10–20 IU/mL darah)."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Periksa formulir permintaan, siapkan pasien dan alat.",
+              "Formulir menentukan jenis dan jumlah sampel serta persiapan pasien (puasa? obat yang dihindari?)."
+            ],
+            [
+              "2",
+              "Pasang tourniquet ±5 cm di atas fossa cubiti, tidak lebih dari 1 menit.",
+              "Vena membesar dan mudah ditemukan; lebih dari 1 menit membuat darah pekat dan hasil bergeser."
+            ],
+            [
+              "3",
+              "Desinfeksi kulit dengan alkohol 70%, melingkar dari dalam ke luar.",
+              "Mencegah kuman kulit masuk ke tusukan."
+            ],
+            [
+              "4",
+              "Fiksasi vena dengan ibu jari kiri, di bawah lokasi tusukan.",
+              "Vena tidak bergeser saat ditusuk."
+            ],
+            [
+              "5",
+              "Tusuk dengan jarum sejajar vena, sudut < 30°.",
+              "Sudut landai menembus kulit lalu masuk lumen vena tanpa menembus dinding belakang."
+            ],
+            [
+              "6",
+              "Bila darah tampak di pangkal jarum, longgarkan tourniquet lalu hisap darah pelan sampai volume cukup.",
+              "Tanda jarum ada di lumen vena; menghisap pelan mencegah vena kolaps dan sel pecah."
+            ],
+            [
+              "7",
+              "Lepas bendungan, letakkan kapas di tempat tusukan tanpa menekan, baru cabut jarum.",
+              "Urutan standar penuntun/laporan."
+            ],
+            [
+              "8",
+              "Setelah jarum lepas: tekan kapas, angkat lengan lebih tinggi dari dada, siku jangan dilipat.",
+              "Menghentikan perdarahan (alasan tepat 'siku tidak dilipat': cek dosen)."
+            ],
+            [
+              "9",
+              "Lepas jarum dari spuit, alirkan darah pelan lewat dinding tabung.",
+              "Aliran kuat membuat sel pecah (hemolisis) dan darah berbusa."
+            ],
+            [
+              "10",
+              "Bila tabung berantikoagulan, balik 4–5 kali. Jangan dikocok.",
+              "Mengocok = hemolisis, busa, dan trombosit ikut aktif."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Tidak ada hitungan; yang diuji adalah **urutan dan alasan** tiap langkah."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Sitrat untuk LED: darah : sitrat = 4 : 1; untuk hemostasis 9 : 1."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Pengambilan **kapiler** (bila kebutuhan darah < 0,5 mL): ujung jari III–IV, lobulus auricularis, atau calcaneus/halux bayi. **Tetes pertama dibuang** dan **jangan dipijat**."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "",
+            "Vena",
+            "Kapiler"
+          ],
+          "baris": [
+            [
+              "Lokasi",
+              "v. mediana cubiti (juga v. cephalica, vv. dorsum manus, v. saphena magna)",
+              "Ujung jari III–IV, lobulus auricularis, calcaneus/halux bayi"
+            ],
+            [
+              "Kapan dipakai",
+              "Volume darah besar / banyak pemeriksaan",
+              "Kebutuhan darah ≤ 0,5 mL"
+            ],
+            [
+              "Hal khusus",
+              "Tourniquet < 1 menit",
+              "Tetes pertama dibuang, jangan dipijat"
+            ]
+          ],
+          "judul": "Vena vs kapiler"
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "EDTA",
+              "Hematologi rutin (mengikat Ca²⁺)"
+            ],
+            [
+              "Na-sitrat 4 : 1",
+              "LED Westergren"
+            ],
+            [
+              "Na-sitrat 9 : 1",
+              "Tes faal hemostasis"
+            ],
+            [
+              "Heparin",
+              "Osmotic Fragility Test dan mikrohematokrit"
+            ]
+          ],
+          "judul": "Pasangkan antikoagulan dengan kegunaannya"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Saya melakukan flebotomi pada vena mediana kubiti dengan teknik aseptik, tourniquet kurang dari satu menit, dan darah dimasukkan ke tabung yang sesuai.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Tourniquet > 1 menit → hemokonsentrasi.\n- Darah dikocok / disemprot keras ke tabung → hemolisis, busa, trombosit aktif.\n- Sudut jarum > 30° atau tidak sejajar vena.\n- Salah antikoagulan: EDTA untuk hematologi; sitrat 4:1 untuk LED, 9:1 untuk hemostasis; heparin untuk OFT/mikrohematokrit."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Alasan 'siku tidak dilipat' tidak dijelaskan di sumber; sebut hanya sebagai langkah standar."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Mengapa tourniquet tidak boleh lebih dari 1 menit?\n\n**J:** Darah di bawah bendungan menjadi pekat (hemokonsentrasi) sehingga hasil laboratorium bergeser.\n\n**T:** Mengapa darah dialirkan lewat dinding tabung dan tidak dikocok?\n\n**J:** Mencegah hemolisis, busa, dan aktivasi trombosit.\n\n**T:** Apa fungsi EDTA?\n\n**J:** Mengikat Ca²⁺ (chelating agent) sehingga darah tidak membeku."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk1-flebotomi-q1",
+        "tipe": "mcq",
+        "stem": "Alat yang dipakai untuk membendung vena saat flebotomi harus terpasang paling lama…",
+        "opsi": {
+          "A": "30 detik",
+          "B": "1 menit",
+          "C": "3 menit",
+          "D": "5 menit",
+          "E": "10 menit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Tourniquet < 1 menit; lebih lama membuat hemokonsentrasi."
+        }
+      },
+      {
+        "id": "pk1-flebotomi-q2",
+        "tipe": "mcq",
+        "stem": "Sudut jarum yang benar saat menusuk vena adalah…",
+        "opsi": {
+          "A": "> 45°",
+          "B": "< 30°, sejajar vena",
+          "C": "90°, tegak lurus",
+          "D": "60°",
+          "E": "Tidak penting"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Jarum sejajar vena dengan sudut < 30°."
+        }
+      },
+      {
+        "id": "pk1-flebotomi-q3",
+        "tipe": "mcq",
+        "stem": "Antikoagulan yang bekerja dengan **mengikat Ca²⁺** (chelating agent) adalah…",
+        "opsi": {
+          "A": "Heparin",
+          "B": "EDTA",
+          "C": "Warfarin",
+          "D": "Streptokinase",
+          "E": "Larutan Turk"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "EDTA mengikat Ca²⁺ sehingga kaskade koagulasi tidak berjalan."
+        }
+      },
+      {
+        "id": "pk1-flebotomi-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Antikoagulan: chelating agent yang mengikat Ca²⁺ sehingga darah tidak membeku.»",
+        "opsi": {
+          "A": "Gelas standar cokelat",
+          "B": "Tissue lembab di petri dish",
+          "C": "HCl 0,1 N",
+          "D": "EDTA (K₂/K₃/Na₂)"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "EDTA (K₂/K₃/Na₂): Antikoagulan: chelating agent yang mengikat Ca²⁺ sehingga darah tidak membeku. Dosis 1–2 mg/mL darah. Dipakai untuk hematologi rutin."
+        }
+      },
+      {
+        "id": "pk1-flebotomi-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Desinfeksi kulit; diusap sirkular dari dalam ke luar supaya kotoran tidak terseret ke titik tusukan.»",
+        "opsi": {
+          "A": "Alkohol 70%",
+          "B": "Gelas standar cokelat",
+          "C": "Gelas penutup",
+          "D": "Larutan Turk"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Alkohol 70%: Desinfeksi kulit; diusap sirkular dari dalam ke luar supaya kotoran tidak terseret ke titik tusukan."
+        }
+      },
+      {
+        "id": "pk1-flebotomi-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Antikoagulan untuk LED (darah : sitrat = 4 : 1) dan tes hemostasis (9 : 1).»",
+        "opsi": {
+          "A": "Pipet Sahli 20 µL",
+          "B": "Tissue lembab di petri dish",
+          "C": "Larutan Turk",
+          "D": "Na-sitrat 3,2%"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Na-sitrat 3,2%: Antikoagulan untuk LED (darah : sitrat = 4 : 1) dan tes hemostasis (9 : 1)."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Vena utama untuk flebotomi",
+      "belakang": "V. mediana cubiti"
+    },
+    {
+      "depan": "Batas waktu tourniquet",
+      "belakang": "< 1 menit; terpasang ±5 cm di atas fossa cubiti"
+    },
+    {
+      "depan": "Sudut jarum saat menusuk vena",
+      "belakang": "< 30°, sejajar vena"
+    },
+    {
+      "depan": "Cara mencampur darah dengan antikoagulan",
+      "belakang": "Dibalik pelan 4–5 kali, jangan dikocok"
+    },
+    {
+      "depan": "Rasio darah : sitrat untuk LED vs hemostasis",
+      "belakang": "LED 4 : 1; hemostasis 9 : 1"
+    },
+    {
+      "depan": "Indikasi darah kapiler",
+      "belakang": "Kebutuhan darah ≤ 0,5 mL; tetes pertama dibuang, jangan dipijat"
+    },
+    {
+      "depan": "Fungsi: Alkohol 70%?",
+      "belakang": "Desinfeksi kulit; diusap sirkular dari dalam ke luar supaya kotoran tidak terseret ke titik tusukan."
+    },
+    {
+      "depan": "Fungsi: Tourniquet?",
+      "belakang": "Membendung aliran vena sehingga vena membesar dan mudah ditemukan. Maksimal < 1 menit (lebih lama = hemokonsentrasi)."
+    },
+    {
+      "depan": "Fungsi: EDTA (K₂/K₃/Na₂)?",
+      "belakang": "Antikoagulan: chelating agent yang mengikat Ca²⁺ sehingga darah tidak membeku. Dosis 1–2 mg/mL darah. Dipakai untuk hematologi rutin."
+    },
+    {
+      "depan": "Fungsi: Na-sitrat 3,2%?",
+      "belakang": "Antikoagulan untuk LED (darah : sitrat = 4 : 1) dan tes hemostasis (9 : 1)."
+    },
+    {
+      "depan": "Fungsi: Heparin?",
+      "belakang": "Antikoagulan untuk Osmotic Fragility Test dan mikrohematokrit (1 mg atau 10–20 IU/mL darah)."
+    },
+    {
+      "depan": "Rasio darah : sitrat 3,2% untuk pemeriksaan LED Westergren (isi dengan angka, mis. 1:1)?",
+      "belakang": "4 : 1. LED memakai darah : sitrat = 4 : 1 (hemostasis 9 : 1)."
+    }
+  ]
+}

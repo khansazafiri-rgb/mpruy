@@ -1,0 +1,339 @@
+{
+  "id": "pk4-hematokrit",
+  "no": 13,
+  "judul": "PK4 · Hematokrit (mikrohematokrit)",
+  "ringkas": "Cara mengisi dan menyumbat kapiler, kecepatan dan lama sentrifus, cara membaca batas plasma–eritrosit, nilai normal, dan interpretasi (anemia/polisitemia).",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 66,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "anemia"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Cara mengisi dan menyumbat kapiler, kecepatan dan lama sentrifus, cara membaca batas plasma–eritrosit, nilai normal, dan interpretasi (anemia/polisitemia)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Hematokrit (PCV) = proporsi eritrosit (packed red cells) terhadap volume darah total setelah dipusing. Nilainya sebanding dengan jumlah dan ukuran eritrosit.\n\nPerumpamaan: Es teh bertingkat yang didiamkan: yang paling berat (merah pekat) turun ke dasar; di tengah lapisan putih tipis (buffy coat); cairan kuning (plasma) di atas. Sentrifus hanya mempercepat proses itu."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Kapiler mikrohematokrit 75 × 1 mm\n- Plastisin (penyumbat)\n- Sentrifus mikrohematokrit\n- Tabel/pembaca mikrohematokrit"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Plastisin",
+              "Menyumbat satu ujung kapiler agar darah tidak keluar saat disentrifus."
+            ],
+            [
+              "Heparin / EDTA",
+              "Antikoagulan pada sampel (kapiler juga boleh darah tanpa antikoagulan, kapiler berheparin)."
+            ],
+            [
+              "Tabel mikrohematokrit",
+              "Pembaca skala: darah paling bawah = 0%, plasma paling atas = 100%."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Isi kapiler 75 × 1 mm dengan darah sampai ¾ tabung.",
+              "Menyisakan ruang untuk sumbat."
+            ],
+            [
+              "2",
+              "Sumbat salah satu ujung dengan plastisin.",
+              "Mencegah darah terlempar keluar."
+            ],
+            [
+              "3",
+              "Sentrifus 10.000–15.000 rpm, 3–5 menit (laporan: 3 menit), ujung tersumbat di sisi luar.",
+              "Eritrosit terpisah sempurna ke dasar."
+            ],
+            [
+              "4",
+              "Letakkan di tabel mikrohematokrit: eritrosit dasar sejajar 0%, plasma paling atas sejajar 100%.",
+              "Skala dibuat sesuai tinggi total kolom."
+            ],
+            [
+              "5",
+              "Baca angka pada batas antara plasma dan eritrosit (buffy coat tidak ikut dihitung).",
+              "Hct = tinggi kolom eritrosit ÷ tinggi total × 100%."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- **Hct (%) = tinggi kolom eritrosit ÷ tinggi total kolom sampel × 100%**"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- ♂ 40–54%; ♀ 37–47% (penuntun)."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: **69%** (laporan menulis normal 45–50%) → **polisitemia**. Untuk angka rujukan, ikuti dosen."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "",
+            "Mikrohematokrit",
+            "Wintrobe"
+          ],
+          "baris": [
+            [
+              "Tabung",
+              "Kapiler 75 × 1 mm",
+              "10 cm × 2,5 mm"
+            ],
+            [
+              "Sampel",
+              "Darah EDTA/heparin/tanpa antikoagulan",
+              "Darah EDTA/heparin 1 mL"
+            ],
+            [
+              "Sentrifus",
+              "10.000–15.000 rpm, 3–5 menit",
+              "2000 rpm, 30 menit"
+            ],
+            [
+              "Normal",
+              "♂ 40–54%; ♀ 37–47%",
+              "♂ 40–54%; ♀ 37–47%"
+            ]
+          ],
+          "judul": "Mikro vs makro (Wintrobe)"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Sumber galat: antikoagulan berlebih (eritrosit mengkerut → PCV ↓), sampel kurang homogen, kecepatan/lama sentrifus tidak tepat, dan trapped plasma (1–3%) yang meningkat pada sferositosis, anemia makrositik, talasemia, anemia hipokromik."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada pasien ini, hematokrit enam puluh sembilan persen, di atas normal, sesuai dengan polisitemia.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Mengisi kapiler penuh sampai ujung (tidak ada ruang sumbat).\n- Sentrifus kurang dari 3 menit atau kecepatan kurang.\n- Membaca di puncak buffy coat atau di plasma, bukan batas plasma–eritrosit.\n- Tertukar nilai normal laki-laki dan perempuan."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Laporan Ejo menulis normal 45–50% pada contoh 69%, sedangkan penuntun ♂ 40–54%, ♀ 37–47%. Ikuti rujukan dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa fungsi plastisin?\n\n**J:** Menyumbat ujung kapiler agar darah tidak keluar saat sentrifus.\n\n**T:** Pada tabel mikrohematokrit, apa yang sejajar 0% dan 100%?\n\n**J:** Dasar eritrosit = 0%; permukaan plasma paling atas = 100%.\n\n**T:** Apa itu trapped plasma?\n\n**J:** Plasma yang terperangkap di antara eritrosit (1–3%), meningkat pada sferositosis, makrositik, talasemia, hipokromik."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk4-hematokrit-q1",
+        "tipe": "mcq",
+        "stem": "Fungsi plastisin pada mikrohematokrit adalah…",
+        "opsi": {
+          "A": "Mengikat Ca²⁺",
+          "B": "Menyumbat ujung kapiler",
+          "C": "Memisahkan buffy coat",
+          "D": "Mewarnai plasma",
+          "E": "Antikoagulan"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Menyumbat satu ujung kapiler agar darah tidak keluar saat disentrifus."
+        }
+      },
+      {
+        "id": "pk4-hematokrit-q2",
+        "tipe": "mcq",
+        "stem": "Pada pembacaan tabel mikrohematokrit, 0% sejajar dengan…",
+        "opsi": {
+          "A": "Permukaan plasma paling atas",
+          "B": "Dasar kolom eritrosit",
+          "C": "Buffy coat",
+          "D": "Plastisin",
+          "E": "Tengah kapiler"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Darah (eritrosit) paling bawah = 0%; plasma paling atas = 100%."
+        }
+      },
+      {
+        "id": "pk4-hematokrit-q3",
+        "tipe": "mcq",
+        "stem": "Hematokrit laki-laki 69% menunjukkan…",
+        "opsi": {
+          "A": "Normal",
+          "B": "Anemia",
+          "C": "Polisitemia",
+          "D": "Hemolisis",
+          "E": "Leukositosis"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Jauh di atas rujukan laki-laki (40–54%) → polisitemia."
+        }
+      },
+      {
+        "id": "pk4-hematokrit-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menyumbat satu ujung kapiler agar darah tidak keluar saat disentrifus.»",
+        "opsi": {
+          "A": "Pipet Westergren",
+          "B": "Waterbath / inkubator 37 °C",
+          "C": "Tabel mikrohematokrit",
+          "D": "Plastisin"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Plastisin: Menyumbat satu ujung kapiler agar darah tidak keluar saat disentrifus."
+        }
+      },
+      {
+        "id": "pk4-hematokrit-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Pembaca skala: darah paling bawah = 0%, plasma paling atas = 100%.»",
+        "opsi": {
+          "A": "Manset tensimeter",
+          "B": "Lancet steril",
+          "C": "Plastisin",
+          "D": "Tabel mikrohematokrit"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Tabel mikrohematokrit: Pembaca skala: darah paling bawah = 0%, plasma paling atas = 100%."
+        }
+      },
+      {
+        "id": "pk4-hematokrit-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Antikoagulan pada sampel (kapiler juga boleh darah tanpa antikoagulan, kapiler berheparin).»",
+        "opsi": {
+          "A": "Plastisin",
+          "B": "Heparin / EDTA",
+          "C": "Waterbath / inkubator 37 °C",
+          "D": "Tabel mikrohematokrit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Heparin / EDTA: Antikoagulan pada sampel (kapiler juga boleh darah tanpa antikoagulan, kapiler berheparin)."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Kapiler mikrohematokrit",
+      "belakang": "75 × 1 mm; diisi ¾ tabung; satu ujung disumbat plastisin"
+    },
+    {
+      "depan": "Sentrifus mikrohematokrit",
+      "belakang": "10.000–15.000 rpm, 3–5 menit"
+    },
+    {
+      "depan": "Normal Hct",
+      "belakang": "♂ 40–54%; ♀ 37–47%"
+    },
+    {
+      "depan": "Rumus Hct",
+      "belakang": "Tinggi kolom eritrosit ÷ tinggi total × 100%"
+    },
+    {
+      "depan": "Tiga lapisan setelah sentrifus",
+      "belakang": "Eritrosit (bawah), buffy coat (tipis, putih), plasma (atas, kuning)"
+    },
+    {
+      "depan": "Polisitemia pada hematokrit",
+      "belakang": "Hct di atas rujukan (contoh Ejo 69%)"
+    },
+    {
+      "depan": "Antikoagulan berlebih pada PCV",
+      "belakang": "Eritrosit mengkerut → PCV ↓"
+    },
+    {
+      "depan": "Fungsi: Plastisin?",
+      "belakang": "Menyumbat satu ujung kapiler agar darah tidak keluar saat disentrifus."
+    },
+    {
+      "depan": "Fungsi: Heparin / EDTA?",
+      "belakang": "Antikoagulan pada sampel (kapiler juga boleh darah tanpa antikoagulan, kapiler berheparin)."
+    },
+    {
+      "depan": "Fungsi: Tabel mikrohematokrit?",
+      "belakang": "Pembaca skala: darah paling bawah = 0%, plasma paling atas = 100%."
+    },
+    {
+      "depan": "Kapiler mikrohematokrit diisi darah sampai bagian berapa tabung?",
+      "belakang": "¾ tabung. Diisi ¾ tabung, sisakan ruang untuk sumbat plastisin."
+    }
+  ]
+}

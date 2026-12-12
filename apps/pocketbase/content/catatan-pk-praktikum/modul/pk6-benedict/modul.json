@@ -1,0 +1,315 @@
+{
+  "id": "pk6-benedict",
+  "no": 25,
+  "judul": "PK6 · Tes Benedict (glukosa urine)",
+  "ringkas": "Prinsip reduksi tembaga, komposisi campuran (5 mL reagen + 8 tetes urine), pemanasan, urutan warna, dan keterbatasan tes.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 41,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "urinalisis"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Prinsip reduksi tembaga, komposisi campuran (5 mL reagen + 8 tetes urine), pemanasan, urutan warna, dan keterbatasan tes."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Dalam larutan tembaga sulfat alkali yang dipanaskan, glukosa mereduksi Cu²⁺ menjadi Cu₂O (cuprous) yang mengendap merah bata. Makin banyak glukosa, makin merah.\n\nPerumpamaan: Reagen biru berubah warna seperti lampu lalu lintas yang bergeser: biru → hijau → kuning → jingga → merah bata."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Tabung reaksi\n- Reagen Benedict\n- Pipet tetes\n- Penangas air/pembakar"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Reagen Benedict (CuSO₄ alkali)",
+              "Sumber Cu²⁺ biru yang direduksi glukosa menjadi Cu₂O merah bata."
+            ],
+            [
+              "Urine 8 tetes",
+              "Sampel yang diuji kandungan zat pereduksi (glukosa)."
+            ],
+            [
+              "Pemanasan ±3 menit",
+              "Mempercepat reaksi reduksi."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Isi tabung dengan 5 mL reagen Benedict.",
+              "Volume reagen berlebih terhadap urine."
+            ],
+            [
+              "2",
+              "Tambahkan 8 tetes urine, campur.",
+              "Perbandingan baku."
+            ],
+            [
+              "3",
+              "Didihkan ±3 menit, sedikit goyang.",
+              "Reduksi berjalan pada suhu tinggi."
+            ],
+            [
+              "4",
+              "Catat warna: biru tua negatif, biru muda trace, hijau +, kuning ++, jingga +++, merah bata ++++.",
+              "Warna menunjukkan banyaknya Cu₂O (≈ kadar glukosa)."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Biru tua = negatif; biru muda = trace; **hijau = +** (±1 g/dL); **kuning = ++** (1–1,5); **jingga = +++** (1,5–2); **merah bata = ++++** (> 2 g/dL)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Negatif = biru tua (reagen tidak berubah)."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Biru tua → glukosa urine negatif."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Benedict adalah tes reduksi, tidak spesifik glukosa: positif juga untuk galaktosa, laktosa, fruktosa, maltosa, pentosa, dan zat pereduksi kuat (vitamin C, asam homogentisat, tetrasiklin/antibiotik tertentu, kontras radiologi). Dipstick (glukosa oksidase) lebih spesifik untuk glukosa. Benedict tidak tercantum di slide PK6 tetapi ada di laporan: kuasai sebagai jaga-jaga."
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Tabung reaksi",
+              "Reagen Benedict 5 mL → Urine 8 tetes"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Racik tes Benedict"
+        },
+        {
+          "tipe": "teks",
+          "isi": "5 mL reagen Benedict + 8 tetes urine, lalu didihkan ±3 menit."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada tes Benedict ini, warna larutan biru tua, glukosa urine negatif.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Menyebut Benedict spesifik glukosa.\n- Tertukar urutan warna.\n- Memakai 8 mL urine dan 5 tetes reagen (terbalik).\n- Tidak dipanaskan."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Kadar g/dL per tingkat warna diambil dari laporan Ejo; ikuti tabel dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Endapan apa yang menandakan Benedict positif kuat?\n\n**J:** Cu₂O merah bata.\n\n**T:** Mengapa Benedict tidak spesifik glukosa?\n\n**J:** Mendeteksi semua zat pereduksi (galaktosa, laktosa, fruktosa, vitamin C, dll.)."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk6-benedict-q1",
+        "tipe": "mcq",
+        "stem": "Warna akhir Benedict positif kuat (++++) adalah…",
+        "opsi": {
+          "A": "Biru tua",
+          "B": "Hijau",
+          "C": "Kuning",
+          "D": "Jingga",
+          "E": "Merah bata"
+        },
+        "kunci": "E",
+        "pembahasan": {
+          "benar": "Merah bata (Cu₂O) = ++++."
+        }
+      },
+      {
+        "id": "pk6-benedict-q2",
+        "tipe": "mcq",
+        "stem": "Perbandingan reagen dan urine pada tes Benedict adalah…",
+        "opsi": {
+          "A": "5 mL reagen + 8 tetes urine",
+          "B": "8 mL reagen + 5 tetes urine",
+          "C": "1 mL reagen + 1 mL urine",
+          "D": "2 mL reagen + 2 mL urine",
+          "E": "5 tetes reagen + 8 mL urine"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "5 mL reagen + 8 tetes urine, didihkan ±3 menit."
+        }
+      },
+      {
+        "id": "pk6-benedict-q3",
+        "tipe": "mcq",
+        "stem": "Kelemahan tes Benedict adalah…",
+        "opsi": {
+          "A": "Terlalu mahal",
+          "B": "Tidak spesifik glukosa (zat pereduksi lain positif)",
+          "C": "Hanya untuk keton",
+          "D": "Butuh sentrifus",
+          "E": "Hanya untuk protein"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Benedict mendeteksi semua zat pereduksi."
+        }
+      },
+      {
+        "id": "pk6-benedict-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mempercepat reaksi reduksi.»",
+        "opsi": {
+          "A": "Pemanasan ±3 menit",
+          "B": "Asam asetat 6% (3–4 tetes)",
+          "C": "Asam asetat",
+          "D": "Bantalan keton (nitroprusid)"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Pemanasan ±3 menit: Mempercepat reaksi reduksi."
+        }
+      },
+      {
+        "id": "pk6-benedict-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Sampel yang diuji kandungan zat pereduksi (glukosa).»",
+        "opsi": {
+          "A": "Sampel cairan tubuh",
+          "B": "Urine",
+          "C": "Urine 8 tetes",
+          "D": "Bantalan urobilinogen / bilirubin (diazo)"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Urine 8 tetes: Sampel yang diuji kandungan zat pereduksi (glukosa)."
+        }
+      },
+      {
+        "id": "pk6-benedict-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Sumber Cu²⁺ biru yang direduksi glukosa menjadi Cu₂O merah bata.»",
+        "opsi": {
+          "A": "Sentrifus 1500–2000 rpm, 5 menit",
+          "B": "Reagen Essbach (asam pikrat + asam sitrat)",
+          "C": "Reagen Benedict (CuSO₄ alkali)",
+          "D": "Kertas saring"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Reagen Benedict (CuSO₄ alkali): Sumber Cu²⁺ biru yang direduksi glukosa menjadi Cu₂O merah bata."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Komposisi uji Benedict",
+      "belakang": "5 mL reagen Benedict + 8 tetes urine, didihkan ±3 menit"
+    },
+    {
+      "depan": "Prinsip Benedict",
+      "belakang": "Glukosa mereduksi Cu²⁺ → Cu₂O merah bata (suasana alkali, panas)"
+    },
+    {
+      "depan": "Urutan warna Benedict",
+      "belakang": "Biru tua (−) → biru muda (trace) → hijau (+) → kuning (++) → jingga (+++) → merah bata (++++)"
+    },
+    {
+      "depan": "Kelemahan Benedict",
+      "belakang": "Tidak spesifik glukosa (zat pereduksi lain juga positif)"
+    },
+    {
+      "depan": "Tes glukosa urine yang spesifik",
+      "belakang": "Enzimatik: glukosa oksidase (dipstick)"
+    },
+    {
+      "depan": "Fungsi: Reagen Benedict (CuSO₄ alkali)?",
+      "belakang": "Sumber Cu²⁺ biru yang direduksi glukosa menjadi Cu₂O merah bata."
+    },
+    {
+      "depan": "Fungsi: Urine 8 tetes?",
+      "belakang": "Sampel yang diuji kandungan zat pereduksi (glukosa)."
+    },
+    {
+      "depan": "Fungsi: Pemanasan ±3 menit?",
+      "belakang": "Mempercepat reaksi reduksi."
+    }
+  ]
+}

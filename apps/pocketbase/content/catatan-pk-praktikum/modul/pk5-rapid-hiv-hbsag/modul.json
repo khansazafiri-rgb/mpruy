@@ -1,0 +1,405 @@
+{
+  "id": "pk5-rapid-hiv-hbsag",
+  "no": 20,
+  "judul": "PK5 · Rapid test HIV dan HBsAg",
+  "ringkas": "Prinsip, jumlah sampel dan buffer, waktu membaca, membaca garis C dan T, serta hasil invalid.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 60,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "hiv",
+    "hepatitis"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Prinsip, jumlah sampel dan buffer, waktu membaca, membaca garis C dan T, serta hasil invalid."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Imunokromatografi (lateral flow): reaksi antigen–antibodi menimbulkan garis berwarna. Garis C = kontrol; garis T = tes. Pada rapid test anti-HIV, antigen rekombinan HIV dilapiskan di garis T untuk menangkap antibodi pasien; pada HBsAg, antibodi dilapiskan untuk menangkap antigen HBsAg.\n\nPerumpamaan: Seperti tes kehamilan: C memastikan tes berjalan, T menunjukkan hasil."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Kaset/strip rapid test HIV\n- Strip/kaset HBsAg\n- Pipet\n- Buffer\n- Sampel: darah utuh/serum/plasma/kapiler\n- Timer"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Buffer",
+              "Mengalirkan sampel sepanjang membran (kromatografi)."
+            ],
+            [
+              "Garis C (kontrol)",
+              "Harus muncul; menandakan sampel mengalir dan reagen bekerja."
+            ],
+            [
+              "Garis T",
+              "Garis hasil: muncul bila ada antibodi anti-HIV (atau antigen HBsAg pada tes HBsAg)."
+            ],
+            [
+              "Sampel",
+              "HIV: darah utuh/serum/plasma/kapiler (1 tetes). HBsAg: serum/plasma (2–3 tetes)."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Siapkan kaset dan sampel; cek tanggal kedaluwarsa dan kondisi kaset.",
+              "Kaset rusak/kedaluwarsa menghasilkan hasil tidak valid."
+            ],
+            [
+              "2",
+              "HIV: 1 tetes sampel + 1 tetes buffer. HBsAg: 2–3 tetes serum/plasma + buffer.",
+              "Volume sesuai kit."
+            ],
+            [
+              "3",
+              "Tunggu dan baca pada 15 menit.",
+              "Terlalu cepat = belum selesai; terlalu lama (HBsAg > 15 menit) = tidak boleh dibaca."
+            ],
+            [
+              "4",
+              "Baca garis C dan T.",
+              "Interpretasi bergantung pada pola garis."
+            ],
+            [
+              "5",
+              "Tentukan: C + T = positif, C saja = negatif, tanpa C = invalid.",
+              "Tanpa C berarti tes tidak berjalan."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- **C + T → positif**\n- **C saja → negatif**\n- **Tanpa C (T muncul atau tidak) → INVALID**"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Waktu baca 15 menit (teori: 10–20 menit); HBsAg tidak boleh dibaca setelah 15 menit."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: HIV negatif ×2; HBsAg negatif dan invalid."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Garis C",
+            "Garis T",
+            "Hasil"
+          ],
+          "baris": [
+            [
+              "Ada",
+              "Ada",
+              "POSITIF (reaktif)"
+            ],
+            [
+              "Ada",
+              "Tidak ada",
+              "NEGATIF (non-reaktif)"
+            ],
+            [
+              "Tidak ada",
+              "Ada / tidak ada",
+              "INVALID (ulang dengan kaset baru)"
+            ]
+          ],
+          "judul": "Interpretasi garis"
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "",
+            "Rapid test HIV",
+            "Rapid test HBsAg"
+          ],
+          "baris": [
+            [
+              "Yang dideteksi",
+              "Antibodi anti-HIV",
+              "Antigen HBsAg"
+            ],
+            [
+              "Yang dilapiskan di garis T",
+              "Antigen rekombinan HIV (T1 = HIV-1, T2 = HIV-2)",
+              "Antibodi anti-HBs"
+            ],
+            [
+              "Sampel",
+              "Darah utuh/serum/plasma/kapiler, 1 tetes + buffer",
+              "Serum/plasma 2–3 tetes + buffer"
+            ],
+            [
+              "Waktu baca",
+              "15 menit",
+              "15 menit; jangan dibaca lewat 15 menit"
+            ]
+          ],
+          "judul": "Dua tes, dua target"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Negatif palsu anti-HIV: window period (antibodi baru terdeteksi ±minggu ke-3), AIDS lanjut, disfungsi sel B (hipogamaglobulinemia). Bayi dari ibu HIV positif < 18 bulan memakai HIV DNA-PCR, karena IgG ibu masih beredar. HBsAg adalah penanda yang pertama muncul (2–10 minggu pascapaparan) dan dipakai untuk skrining donor."
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "C dan T muncul",
+              "Positif"
+            ],
+            [
+              "Hanya C muncul",
+              "Negatif"
+            ],
+            [
+              "C tidak muncul",
+              "Invalid"
+            ],
+            [
+              "HBsAg dibaca setelah > 15 menit",
+              "Tidak boleh dibaca"
+            ]
+          ],
+          "judul": "Pasangkan pola garis dengan hasil"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada rapid test HIV ini hanya terlihat garis C, hasilnya negatif.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Membaca HBsAg setelah lewat 15 menit.\n- Menyebut hasil positif/negatif padahal garis C tidak muncul (harus invalid).\n- Tertukar objek deteksi: anti-HIV mendeteksi antibodi; HBsAg mendeteksi antigen.\n- Menganggap rapid test negatif pasti menyingkirkan infeksi (window period)."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa arti garis C?\n\n**J:** Kontrol; wajib muncul agar tes valid.\n\n**T:** Hanya garis T muncul tanpa C, hasilnya?\n\n**J:** Invalid.\n\n**T:** Mengapa garis T HIV dilapisi antigen?\n\n**J:** Karena yang dicari adalah antibodi pasien; antibodi tertangkap oleh antigen HIV di garis T."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk5-rapid-hiv-hbsag-q1",
+        "tipe": "mcq",
+        "stem": "Prinsip rapid test HIV dan HBsAg adalah…",
+        "opsi": {
+          "A": "ELISA",
+          "B": "Imunokromatografi",
+          "C": "PCR",
+          "D": "Aglutinasi lateks",
+          "E": "Western blot"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Imunokromatografi (lateral flow)."
+        }
+      },
+      {
+        "id": "pk5-rapid-hiv-hbsag-q2",
+        "tipe": "mcq",
+        "stem": "Hanya garis C yang muncul. Hasil?",
+        "opsi": {
+          "A": "Positif",
+          "B": "Negatif",
+          "C": "Invalid",
+          "D": "Indeterminate",
+          "E": "Ulangi dengan sampel lain"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "C saja = negatif."
+        }
+      },
+      {
+        "id": "pk5-rapid-hiv-hbsag-q3",
+        "tipe": "mcq",
+        "stem": "Garis C tidak muncul, garis T muncul. Hasil?",
+        "opsi": {
+          "A": "Positif",
+          "B": "Negatif",
+          "C": "Invalid",
+          "D": "Reaktif lemah",
+          "E": "Borderline"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Tanpa C → invalid."
+        }
+      },
+      {
+        "id": "pk5-rapid-hiv-hbsag-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Garis hasil: muncul bila ada antibodi anti-HIV (atau antigen HBsAg pada tes HBsAg).»",
+        "opsi": {
+          "A": "Garis T",
+          "B": "Anti-A (biru)",
+          "C": "Sel O",
+          "D": "Serum pasien + sel pasien (AUTOKONTROL)"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Garis T: Garis hasil: muncul bila ada antibodi anti-HIV (atau antigen HBsAg pada tes HBsAg)."
+        }
+      },
+      {
+        "id": "pk5-rapid-hiv-hbsag-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mengalirkan sampel sepanjang membran (kromatografi).»",
+        "opsi": {
+          "A": "Serum pasien + sel pasien (AUTOKONTROL)",
+          "B": "Sel B",
+          "C": "Sel A",
+          "D": "Buffer"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Buffer: Mengalirkan sampel sepanjang membran (kromatografi)."
+        }
+      },
+      {
+        "id": "pk5-rapid-hiv-hbsag-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «HIV: darah utuh/serum/plasma/kapiler (1 tetes).»",
+        "opsi": {
+          "A": "Serum pasien + sel donor (MAYOR)",
+          "B": "Serum donor + sel pasien (MINOR)",
+          "C": "Sampel",
+          "D": "Sel A"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Sampel: HIV: darah utuh/serum/plasma/kapiler (1 tetes). HBsAg: serum/plasma (2–3 tetes)."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Prinsip rapid test HIV dan HBsAg",
+      "belakang": "Imunokromatografi (lateral flow)"
+    },
+    {
+      "depan": "Garis C",
+      "belakang": "Kontrol; wajib muncul"
+    },
+    {
+      "depan": "C + T",
+      "belakang": "Positif"
+    },
+    {
+      "depan": "C saja",
+      "belakang": "Negatif"
+    },
+    {
+      "depan": "Tanpa garis C",
+      "belakang": "Invalid"
+    },
+    {
+      "depan": "Waktu membaca rapid test",
+      "belakang": "15 menit (HBsAg tidak boleh dibaca setelah 15 menit)"
+    },
+    {
+      "depan": "Zat di garis T rapid test anti-HIV",
+      "belakang": "Antigen rekombinan HIV"
+    },
+    {
+      "depan": "Diagnosis HIV pada bayi < 18 bulan",
+      "belakang": "HIV DNA-PCR (bukan antibodi)"
+    },
+    {
+      "depan": "Fungsi: Buffer?",
+      "belakang": "Mengalirkan sampel sepanjang membran (kromatografi)."
+    },
+    {
+      "depan": "Fungsi: Garis C (kontrol)?",
+      "belakang": "Harus muncul; menandakan sampel mengalir dan reagen bekerja."
+    },
+    {
+      "depan": "Fungsi: Garis T?",
+      "belakang": "Garis hasil: muncul bila ada antibodi anti-HIV (atau antigen HBsAg pada tes HBsAg)."
+    },
+    {
+      "depan": "Fungsi: Sampel?",
+      "belakang": "HIV: darah utuh/serum/plasma/kapiler (1 tetes). HBsAg: serum/plasma (2–3 tetes)."
+    },
+    {
+      "depan": "Rapid test HIV dibaca pada menit ke- (angka)?",
+      "belakang": "15 menit. Dibaca pada 15 menit; HBsAg tidak boleh dibaca lewat 15 menit."
+    }
+  ]
+}

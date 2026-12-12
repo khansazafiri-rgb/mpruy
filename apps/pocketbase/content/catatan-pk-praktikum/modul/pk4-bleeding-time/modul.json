@@ -1,0 +1,288 @@
+{
+  "id": "pk4-bleeding-time",
+  "no": 15,
+  "judul": "PK4 · Bleeding time metode Duke",
+  "ringkas": "Lokasi tusukan, cara menyerap darah, cara menghitung, normal Duke, dan apa yang dinilai.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 45,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "trombosit-vaskular"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Lokasi tusukan, cara menyerap darah, cara menghitung, normal Duke, dan apa yang dinilai."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Bleeding time = waktu sejak luka standar pada kulit sampai perdarahan berhenti (terbentuknya sumbat trombosit). Menilai fungsi vaskular, jumlah, dan fungsi trombosit.\n\nPerumpamaan: Menambal bocoran pipa: yang dicatat adalah berapa lama sampai bocornya berhenti."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Lancet steril\n- Kertas saring\n- Stopwatch\n- Alkohol 70%"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Alkohol 70%",
+              "Desinfeksi lobulus auricularis sebelum ditusuk."
+            ],
+            [
+              "Kertas saring",
+              "Menyerap tetes darah tanpa menyentuh kulit tiap 30 detik; jumlah bercak dihitung."
+            ],
+            [
+              "Lancet steril",
+              "Membuat luka standar tegak lurus pada cuping telinga."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Desinfeksi cuping telinga (lobulus auricularis) dengan alkohol 70%; bebaskan dari perhiasan/rambut.",
+              "Mencegah infeksi dan gangguan aliran."
+            ],
+            [
+              "2",
+              "Tegangkan cuping, tusuk dengan lancet steril, tegak lurus pada tepi bawah cuping.",
+              "Luka standar."
+            ],
+            [
+              "3",
+              "Nyalakan stopwatch saat darah pertama muncul.",
+              "Titik awal pengukuran."
+            ],
+            [
+              "4",
+              "Setiap 30 detik, serap tetes darah dengan kertas saring tanpa menyentuh kulit.",
+              "Kulit tersentuh = menghambat pembentukan sumbat."
+            ],
+            [
+              "5",
+              "Berhenti saat tidak ada bercak baru.",
+              "Perdarahan sudah berhenti."
+            ],
+            [
+              "6",
+              "Hitung jumlah bercak × 30 detik.",
+              "Cara praktis menghitung masa perdarahan."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- **Bleeding time = jumlah bercak × 30 detik**"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Metode Duke: 1–3 menit.\n- Metode Ivy/template: 1–7 menit (volar lengan bawah, tensimeter 40 mmHg, 2 luka standar 6 × 1 mm, jarak 1 cm)."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: 4 bercak × 30 detik = 120 detik = **2 menit** → normal."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "BT memanjang pada trombositopenia, penyakit von Willebrand, dan Glanzmann thrombasthenia. Hati-hati pada trombositopenia berat (< 50 × 10⁹/L): perdarahan sulit berhenti. Bila BT memanjang, lanjutkan dengan pemeriksaan agregasi trombosit."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada pasien ini, bleeding time metode Duke dua menit, dalam batas normal.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Kertas saring menyentuh kulit.\n- Stopwatch dinyalakan sebelum darah muncul (harus saat darah pertama muncul).\n- Lupa mengalikan 30 detik.\n- Menyebut normal Duke dengan angka Ivy (1–7 menit)."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa yang dinilai bleeding time?\n\n**J:** Fungsi vaskular serta jumlah dan fungsi trombosit (hemostasis primer).\n\n**T:** Mengapa kertas saring tidak boleh menyentuh kulit?\n\n**J:** Agar tidak mengganggu pembentukan sumbat trombosit.\n\n**T:** Normal bleeding time Duke?\n\n**J:** 1–3 menit."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk4-bleeding-time-q1",
+        "tipe": "mcq",
+        "stem": "Lokasi tusukan bleeding time metode Duke adalah…",
+        "opsi": {
+          "A": "Ujung jari",
+          "B": "Lobulus auricularis",
+          "C": "Volar lengan bawah",
+          "D": "Tumit",
+          "E": "Vena mediana cubiti"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Cuping telinga; Ivy memakai volar lengan bawah."
+        }
+      },
+      {
+        "id": "pk4-bleeding-time-q2",
+        "tipe": "mcq",
+        "stem": "Normal bleeding time metode Duke adalah…",
+        "opsi": {
+          "A": "< 1 menit",
+          "B": "1–3 menit",
+          "C": "5–15 menit",
+          "D": "10–20 menit",
+          "E": "1–7 menit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Duke 1–3 menit; Ivy 1–7 menit; clotting time 5–15 menit."
+        }
+      },
+      {
+        "id": "pk4-bleeding-time-q3",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menyerap tetes darah tanpa menyentuh kulit tiap 30 detik;»",
+        "opsi": {
+          "A": "Kertas saring",
+          "B": "Manset tensimeter",
+          "C": "Heparin / EDTA",
+          "D": "Lancet steril"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Kertas saring: Menyerap tetes darah tanpa menyentuh kulit tiap 30 detik; jumlah bercak dihitung."
+        }
+      },
+      {
+        "id": "pk4-bleeding-time-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Desinfeksi lobulus auricularis sebelum ditusuk.»",
+        "opsi": {
+          "A": "Plastisin",
+          "B": "NaCl (atau Na-sitrat 3,2%)",
+          "C": "Darah tanpa antikoagulan",
+          "D": "Alkohol 70%"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Alkohol 70%: Desinfeksi lobulus auricularis sebelum ditusuk."
+        }
+      },
+      {
+        "id": "pk4-bleeding-time-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Membuat luka standar tegak lurus pada cuping telinga.»",
+        "opsi": {
+          "A": "Lancet steril",
+          "B": "Darah tanpa antikoagulan",
+          "C": "Heparin / EDTA",
+          "D": "Manset tensimeter"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Lancet steril: Membuat luka standar tegak lurus pada cuping telinga."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Lokasi tusukan Duke",
+      "belakang": "Lobulus auricularis (cuping telinga)"
+    },
+    {
+      "depan": "Normal bleeding time Duke",
+      "belakang": "1–3 menit"
+    },
+    {
+      "depan": "Normal bleeding time Ivy",
+      "belakang": "1–7 menit"
+    },
+    {
+      "depan": "Rumus bleeding time Duke",
+      "belakang": "Jumlah bercak × 30 detik"
+    },
+    {
+      "depan": "Interval serap darah",
+      "belakang": "Tiap 30 detik, tanpa menyentuh kulit"
+    },
+    {
+      "depan": "BT memanjang pada",
+      "belakang": "Trombositopenia, von Willebrand, Glanzmann thrombasthenia"
+    },
+    {
+      "depan": "Fungsi: Alkohol 70%?",
+      "belakang": "Desinfeksi lobulus auricularis sebelum ditusuk."
+    },
+    {
+      "depan": "Fungsi: Kertas saring?",
+      "belakang": "Menyerap tetes darah tanpa menyentuh kulit tiap 30 detik; jumlah bercak dihitung."
+    },
+    {
+      "depan": "Fungsi: Lancet steril?",
+      "belakang": "Membuat luka standar tegak lurus pada cuping telinga."
+    },
+    {
+      "depan": "Pada bleeding time Duke ditemukan 4 bercak (tiap 30 detik). Bleeding time (menit)?",
+      "belakang": "2 menit. 4 × 30 = 120 detik = 2 menit."
+    }
+  ]
+}

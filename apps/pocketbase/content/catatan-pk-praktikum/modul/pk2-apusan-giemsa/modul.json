@@ -1,0 +1,602 @@
+{
+  "id": "pk2-apusan-giemsa",
+  "no": 6,
+  "judul": "PK2 · Apusan darah tepi dan pewarnaan Giemsa",
+  "ringkas": "Sudut dan kecepatan penggeser, cara mengeringkan, serta ciri apusan baik (tipis, rata). Fungsi tiap cairan (metanol, cat, buffer), prinsip azure B vs eosin, hasil pewarnaan yang baik, serta penyebab apusan terlalu merah atau terlalu biru.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 125,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "hemopoisis-darah-tepi"
+  ],
+  "materi": [
+    {
+      "id": "apusan-diuji",
+      "judul": "Membuat apusan darah tepi: Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Sudut dan kecepatan penggeser, cara mengeringkan, serta ciri apusan baik (tipis, rata)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Satu tetes darah disebar tipis oleh tepi gelas penggeser sehingga sel-sel terpisah dan bisa dinilai morfologinya di mikroskop.\n\nPerumpamaan: Seperti mengoles mentega di roti: kalau pelan dan sudut kecil, olesan tipis; kalau cepat dan sudut besar, olesan tebal."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- 2 gelas objek: 1 alas, 1 penggeser (tepi rata, bersih)\n- Darah kapiler atau EDTA"
+        }
+      ]
+    },
+    {
+      "id": "apusan-bahan",
+      "judul": "Membuat apusan darah tepi: Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Gelas penggeser",
+              "Menyebar tetesan darah merata sepanjang tepinya menjadi lapisan tipis."
+            ],
+            [
+              "Kipas angin (boleh) / udara",
+              "Mengeringkan apusan. Tidak boleh ditiup dengan mulut."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "apusan-langkah",
+      "judul": "Membuat apusan darah tepi: Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Teteskan 1 tetes darah di salah satu ujung gelas objek.",
+              "Jumlah darah menentukan ketebalan; terlalu banyak = apusan tebal."
+            ],
+            [
+              "2",
+              "Tempatkan tepi penggeser dengan sudut 30° di depan tetesan darah.",
+              "Sudut menentukan ketebalan."
+            ],
+            [
+              "3",
+              "Geser mundur sampai tepi menyentuh tetesan; biarkan darah menyebar sepanjang tepi penggeser.",
+              "Darah tersebar rata sebelum didorong."
+            ],
+            [
+              "4",
+              "Dorong ke depan dengan kecepatan cukup, mantap, satu gerakan.",
+              "Gerak ragu menghasilkan apusan bergelombang."
+            ],
+            [
+              "5",
+              "Keringkan di udara (boleh dengan kipas). Jangan ditiup mulut.",
+              "Napas lembap merusak morfologi sel."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "apusan-hasil",
+      "judul": "Membuat apusan darah tepi: Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Gerak **pelan**, sudut **< 30°** → apusan **tipis**.\n- Gerak **cepat**, sudut **> 30°** → apusan **tebal**."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Apusan baik: tipis, eritrosit dan leukosit terpisah, tidak ada endapan, leukosit tidak menumpuk di ekor, panjang ±½ gelas objek."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Tetes darah terlalu banyak: setelah darah merata di tepi penggeser, angkat dan pindahkan tepi penggeser sedikit lebih ke depan, baru geser."
+        }
+      ]
+    },
+    {
+      "id": "apusan-peta",
+      "judul": "Membuat apusan darah tepi: Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "Gerak pelan, sudut < 30°",
+              "Apusan tipis"
+            ],
+            [
+              "Gerak cepat, sudut > 30°",
+              "Apusan tebal"
+            ],
+            [
+              "Ditiup dengan mulut",
+              "Morfologi rusak (tidak boleh)"
+            ],
+            [
+              "Tetes darah terlalu banyak",
+              "Pindahkan tepi penggeser lebih ke depan"
+            ]
+          ],
+          "judul": "Pasangkan teknik dengan hasil apusan"
+        }
+      ]
+    },
+    {
+      "id": "apusan-presentasi",
+      "judul": "Membuat apusan darah tepi: Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Saya membuat apusan darah tepi dengan sudut penggeser tiga puluh derajat, satu gerakan mantap, dikeringkan di udara.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Ditiup dengan mulut.\n- Sudut > 30° atau gerak terlalu cepat → tebal.\n- Tetes darah terlalu besar.\n- Gelas penggeser kotor atau tepinya tidak rata."
+        }
+      ]
+    },
+    {
+      "id": "apusan-cek-diri",
+      "judul": "Membuat apusan darah tepi: Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Apa yang terjadi bila sudut > 30° dan gerak cepat?\n\n**J:** Apusan menjadi tebal.\n\n**T:** Mengapa apusan tidak boleh ditiup mulut?\n\n**J:** Uap napas merusak morfologi/mengganggu pengecatan; keringkan di udara atau dengan kipas."
+        }
+      ]
+    },
+    {
+      "id": "giemsa-diuji",
+      "judul": "Pewarnaan Giemsa: Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Fungsi tiap cairan (metanol, cat, buffer), prinsip azure B vs eosin, hasil pewarnaan yang baik, serta penyebab apusan terlalu merah atau terlalu biru."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Cat Romanowsky memuat azure B (basa) yang mengikat gugus asam (inti, asam nukleat) dan eosin Y (asam) yang mengikat gugus basa (hemoglobin, protein bermuatan positif).\n\nPerumpamaan: Seperti magnet berbeda kutub: azure (basa) menempel pada inti (asam), eosin (asam) menempel pada Hb (basa)."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Apusan kering\n- Metanol anhidrat murni\n- Cat Giemsa (stok)\n- Larutan buffer\n- Air untuk mencuci\n- Rak pewarnaan"
+        }
+      ]
+    },
+    {
+      "id": "giemsa-bahan",
+      "judul": "Pewarnaan Giemsa: Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Metanol",
+              "Fiksasi: melekatkan sel ke kaca dan mempertahankan morfologi (≥ 1 menit; harus anhidrat dan murni)."
+            ],
+            [
+              "Cat Giemsa",
+              "Cat Romanowsky: azure B mewarnai inti biru-ungu, eosin Y mewarnai Hb/eritrosit merah muda dan granula eosinofil oranye."
+            ],
+            [
+              "Larutan buffer",
+              "Mengencerkan cat (stok : buffer = 1 : 4–5 volume) dan menjaga pH supaya warna benar."
+            ],
+            [
+              "Air / buffer-air",
+              "Mencuci sisa cat; dikeringkan dengan memiringkan, bukan ditiup."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "giemsa-langkah",
+      "judul": "Pewarnaan Giemsa: Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Fiksasi apusan kering dengan metanol (minimal 1 menit).",
+              "Sel menempel kuat dan morfologi terjaga; fiksasi kurang → sel lepas saat dicuci."
+            ],
+            [
+              "2",
+              "Tuang Giemsa yang sudah diencerkan buffer (cat : buffer = 1 : 4–5).",
+              "Cat jadi bekerja pada pH yang tepat."
+            ],
+            [
+              "3",
+              "Biarkan 20–30 menit.",
+              "Waktu pengecatan minimal 2× lama fiksasi."
+            ],
+            [
+              "4",
+              "Cuci hati-hati dengan air/buffer.",
+              "Menghilangkan sisa cat dan presipitat."
+            ],
+            [
+              "5",
+              "Keringkan dengan memiringkan gelas, jangan ditiup.",
+              "Pengeringan paksa mengganggu intensitas warna."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "giemsa-hasil",
+      "judul": "Pewarnaan Giemsa: Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Hasil baik: **eritrosit salmon-pink**, **inti leukosit biru-ungu**, **sitoplasma trombosit ungu-biru/lilac** (granula merah-ungu), **granula eosinofil oranye**."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Apusan baik tampak merah-kecokelatan secara makroskopis."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Granula neutrofil tercat lemah (kompleks azure); granula eosinofil (derivat spermine, basa) tercat kuat oleh eosin; granula basofil (heparin) tercat kuat oleh cat basa."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Terlalu MERAH",
+            "Terlalu BIRU"
+          ],
+          "baris": [
+            [
+              "Cat/buffer terlalu asam (pH < 6,4)",
+              "Cat/buffer terlalu basa"
+            ],
+            [
+              "Pengecatan kurang lama",
+              "Waktu pengecatan kurang"
+            ],
+            [
+              "Apusan terlalu tipis",
+              "Apusan terlalu tebal"
+            ],
+            [
+              "Buffer berlebihan",
+              "Buffer kurang"
+            ],
+            [
+              "Kontaminasi klorin dari air",
+              "Pencucian kurang"
+            ],
+            [
+              "Cat lama (metanol teroksidasi jadi asam)",
+              "Pengeringan terlalu singkat / leukositosis dengan blas"
+            ]
+          ],
+          "judul": "Warna menyimpang dan penyebabnya"
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Aspek",
+            "Terlalu MERAH",
+            "Terlalu BIRU"
+          ],
+          "baris": [
+            [
+              "Pemicu 1",
+              "Terlalu asam (pH < 6,4)",
+              "Terlalu basa"
+            ],
+            [
+              "Pemicu 2",
+              "Kurang lama dicat",
+              "Kurang dicuci"
+            ],
+            [
+              "Pemicu 3",
+              "Apusan tipis",
+              "Apusan tebal"
+            ],
+            [
+              "Pemicu 4",
+              "Klorin dari air",
+              "Kering terlalu singkat"
+            ]
+          ],
+          "judul": "Merah atau biru?"
+        }
+      ]
+    },
+    {
+      "id": "giemsa-peta",
+      "judul": "Pewarnaan Giemsa: Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Apusan di rak pewarnaan",
+              "Metanol (fiksasi) → Giemsa + buffer (1 : 4–5) → Air cuci"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Urutan cairan pada pewarnaan Giemsa"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Metanol (fiksasi) → Giemsa diencerkan buffer 20–30 menit → cuci air → keringkan miring."
+        }
+      ]
+    },
+    {
+      "id": "giemsa-presentasi",
+      "judul": "Pewarnaan Giemsa: Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Saya membuat apusan darah tepi dan memulasnya dengan Giemsa setelah fiksasi metanol, dan hasil pewarnaan baik: eritrosit salmon-pink, inti leukosit biru ungu.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Fiksasi kurang → sel lepas saat dicuci.\n- Air keran dipakai untuk buffer (pH tidak terkontrol, ada klorin).\n- Ditiup untuk mengeringkan.\n- Salah menyebut penyebab merah vs biru (merah = terlalu asam; biru = terlalu basa)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Lama pengecatan di laporan: 20–30 menit; slide dosen menyebut minimal 2× lama fiksasi. Ikuti dosen."
+        }
+      ]
+    },
+    {
+      "id": "giemsa-cek-diri",
+      "judul": "Pewarnaan Giemsa: Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Zat apa yang mewarnai inti dan zat apa yang mewarnai eritrosit?\n\n**J:** Azure B (basa) mewarnai inti; eosin Y (asam) mewarnai eritrosit/Hb.\n\n**T:** Apa fungsi metanol?\n\n**J:** Fiksasi.\n\n**T:** Apusan terlalu merah, apa penyebabnya?\n\n**J:** Cat/buffer terlalu asam, pengecatan kurang lama, apusan terlalu tipis, kontaminasi klorin.\n\n**T:** Apusan terlalu biru, apa penyebabnya?\n\n**J:** Cat/buffer terlalu basa, pencucian kurang, apusan terlalu tebal, pengeringan terlalu singkat."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk2-apusan-giemsa-q1",
+        "tipe": "mcq",
+        "stem": "Apusan darah yang tebal dihasilkan oleh…",
+        "opsi": {
+          "A": "Gerak pelan dan sudut < 30°",
+          "B": "Gerak cepat dan sudut > 30°",
+          "C": "Gerak mantap dan sudut 30°",
+          "D": "Tetes darah sangat kecil",
+          "E": "Dikeringkan dengan kipas"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Gerak cepat + sudut > 30° → tebal; pelan + < 30° → tipis."
+        }
+      },
+      {
+        "id": "pk2-apusan-giemsa-q2",
+        "tipe": "mcq",
+        "stem": "Fungsi metanol pada pewarnaan apusan darah adalah…",
+        "opsi": {
+          "A": "Mewarnai inti",
+          "B": "Fiksasi",
+          "C": "Mencuci cat",
+          "D": "Mengencerkan cat",
+          "E": "Melisiskan eritrosit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Metanol memfiksasi sel pada kaca dan mempertahankan morfologi."
+        }
+      },
+      {
+        "id": "pk2-apusan-giemsa-q3",
+        "tipe": "mcq",
+        "stem": "Komponen cat Romanowsky yang bersifat basa dan mewarnai inti adalah…",
+        "opsi": {
+          "A": "Eosin Y",
+          "B": "Azure B",
+          "C": "Metanol",
+          "D": "Buffer",
+          "E": "Heparin"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Azure B (basa) mengikat asam nukleat; eosin Y (asam) mengikat Hb."
+        }
+      },
+      {
+        "id": "pk2-apusan-giemsa-q4",
+        "tipe": "mcq",
+        "stem": "Apusan tampak terlalu BIRU. Penyebab yang mungkin adalah…",
+        "opsi": {
+          "A": "Buffer terlalu asam",
+          "B": "Pengecatan terlalu lama",
+          "C": "Buffer terlalu basa / apusan terlalu tebal",
+          "D": "Apusan terlalu tipis",
+          "E": "Kontaminasi klorin"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Terlalu biru: terlalu basa, cuci kurang, apusan tebal, kering terlalu singkat."
+        }
+      },
+      {
+        "id": "pk2-apusan-giemsa-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Fiksasi: melekatkan sel ke kaca dan mempertahankan morfologi (≥ 1 menit;»",
+        "opsi": {
+          "A": "Cat Giemsa",
+          "B": "Brilliant Cresyl Blue 1%",
+          "C": "Larutan Turk",
+          "D": "Metanol"
+        },
+        "kunci": "D",
+        "pembahasan": {
+          "benar": "Metanol: Fiksasi: melekatkan sel ke kaca dan mempertahankan morfologi (≥ 1 menit; harus anhidrat dan murni)."
+        }
+      },
+      {
+        "id": "pk2-apusan-giemsa-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mengencerkan cat (stok : buffer = 1 : 4–5 volume) dan menjaga pH supaya warna benar.»",
+        "opsi": {
+          "A": "Kipas angin (boleh) / udara",
+          "B": "Larutan buffer",
+          "C": "Larutan Hayem",
+          "D": "Metanol"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Larutan buffer: Mengencerkan cat (stok : buffer = 1 : 4–5 volume) dan menjaga pH supaya warna benar."
+        }
+      },
+      {
+        "id": "pk2-apusan-giemsa-q7",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Cat Romanowsky: azure B mewarnai inti biru-ungu, eosin Y mewarnai Hb/eritrosit merah muda dan granula eosinofil oranye.»",
+        "opsi": {
+          "A": "Cat Giemsa",
+          "B": "Brilliant Cresyl Blue 1%",
+          "C": "Cat Wright",
+          "D": "Larutan buffer"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Cat Giemsa: Cat Romanowsky: azure B mewarnai inti biru-ungu, eosin Y mewarnai Hb/eritrosit merah muda dan granula eosinofil oranye."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Sudut gelas penggeser",
+      "belakang": "30°"
+    },
+    {
+      "depan": "Apusan tipis vs tebal",
+      "belakang": "Tipis: pelan, sudut < 30°. Tebal: cepat, sudut > 30°"
+    },
+    {
+      "depan": "Cara mengeringkan apusan",
+      "belakang": "Di udara (boleh kipas); jangan ditiup mulut"
+    },
+    {
+      "depan": "Ciri apusan yang baik",
+      "belakang": "Tipis, sel terpisah, tanpa endapan cat, leukosit tak menumpuk di ekor, panjang ±½ gelas objek"
+    },
+    {
+      "depan": "Komponen cat Romanowsky",
+      "belakang": "Azure B (basa) + Eosin Y (asam)"
+    },
+    {
+      "depan": "Azure B mengikat apa; eosin mengikat apa",
+      "belakang": "Azure B → inti/asam nukleat; eosin → Hb/protein basa"
+    },
+    {
+      "depan": "Fungsi metanol pada pewarnaan",
+      "belakang": "Fiksasi (min. 1 menit; anhidrat dan murni)"
+    },
+    {
+      "depan": "Pengenceran Giemsa dan lama pengecatan",
+      "belakang": "Cat : buffer = 1 : 4–5; 20–30 menit"
+    },
+    {
+      "depan": "Warna hasil pewarnaan baik",
+      "belakang": "Eritrosit salmon-pink, inti biru-ungu, trombosit lilac, granula eosinofil oranye"
+    },
+    {
+      "depan": "Penyebab apusan terlalu merah",
+      "belakang": "Terlalu asam (pH < 6,4), kurang lama, apusan tipis, klorin"
+    },
+    {
+      "depan": "Penyebab apusan terlalu biru",
+      "belakang": "Terlalu basa, cuci kurang, apusan tebal, kering terlalu singkat"
+    },
+    {
+      "depan": "Fungsi: Gelas penggeser?",
+      "belakang": "Menyebar tetesan darah merata sepanjang tepinya menjadi lapisan tipis."
+    },
+    {
+      "depan": "Fungsi: Kipas angin (boleh) / udara?",
+      "belakang": "Mengeringkan apusan. Tidak boleh ditiup dengan mulut."
+    },
+    {
+      "depan": "Fungsi: Metanol?",
+      "belakang": "Fiksasi: melekatkan sel ke kaca dan mempertahankan morfologi (≥ 1 menit; harus anhidrat dan murni)."
+    },
+    {
+      "depan": "Fungsi: Cat Giemsa?",
+      "belakang": "Cat Romanowsky: azure B mewarnai inti biru-ungu, eosin Y mewarnai Hb/eritrosit merah muda dan granula eosinofil oranye."
+    },
+    {
+      "depan": "Fungsi: Larutan buffer?",
+      "belakang": "Mengencerkan cat (stok : buffer = 1 : 4–5 volume) dan menjaga pH supaya warna benar."
+    },
+    {
+      "depan": "Fungsi: Air / buffer-air?",
+      "belakang": "Mencuci sisa cat; dikeringkan dengan memiringkan, bukan ditiup."
+    }
+  ]
+}

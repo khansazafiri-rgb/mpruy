@@ -1,0 +1,329 @@
+{
+  "id": "pk1-hb-sahli",
+  "no": 2,
+  "judul": "PK1 · Kadar hemoglobin metode Sahli",
+  "ringkas": "Prinsip hematin asam, urutan memasukkan cairan ke tabung Sahli, cara membaca skala (meniskus), faktor koreksi, dan menghitung Hb akhir.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 123,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "anemia"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Prinsip hematin asam, urutan memasukkan cairan ke tabung Sahli, cara membaca skala (meniskus), faktor koreksi, dan menghitung Hb akhir."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Darah + HCl 0,1 N → Hb berubah menjadi hematin asam (cokelat). Kadarnya dibaca dengan membandingkan warna secara visual dengan gelas standar cokelat.\n\nPerumpamaan: Seperti mencocokkan warna es teh dengan gelas contoh: kita encerkan sedikit demi sedikit sampai warnanya sama persis."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Hemometer Sahli: gelas standar cokelat + tabung Sahli berskala (g% dan %)\n- Pipet Sahli 20 µL (tanda '20 cmm')\n- Gelas pengaduk\n- Pipet Pasteur\n- Larutan HCl 0,1 N\n- Aquadest"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "HCl 0,1 N",
+              "Mengubah Hb menjadi hematin asam yang berwarna cokelat dan bisa dibandingkan dengan gelas standar. Diisi sampai tanda 2 g% lebih dulu."
+            ],
+            [
+              "Aquadest",
+              "Mengencerkan hematin asam sedikit demi sedikit sampai warnanya sama dengan gelas standar."
+            ],
+            [
+              "Gelas standar cokelat",
+              "Pembanding warna. Warnanya bisa berubah oleh waktu, suhu, dan sinar matahari, jadi harus dikalibrasi terhadap sianmetHb (Drabkin, 540 nm) → muncul faktor koreksi."
+            ],
+            [
+              "Pipet Sahli 20 µL",
+              "Mengambil volume darah yang tepat (20 µL = 20 cmm)."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Isi tabung Sahli dengan HCl 0,1 N sampai tanda 2 g%.",
+              "Volume dasar pengenceran harus tepat karena skala dikalibrasi untuk volume itu."
+            ],
+            [
+              "2",
+              "Hisap darah (kapiler atau EDTA) tepat sampai tanda 20 µL; bersihkan darah di luar pipet.",
+              "Darah yang menempel di luar pipet menambah volume palsu."
+            ],
+            [
+              "3",
+              "Tiup darah ke dalam tabung, bilas pipet beberapa kali dengan HCl di tabung.",
+              "Semua darah harus masuk."
+            ],
+            [
+              "4",
+              "Campur rata, diamkan 10 menit.",
+              "Waktu untuk Hb benar-benar berubah menjadi hematin asam."
+            ],
+            [
+              "5",
+              "Encerkan dengan aquadest sedikit demi sedikit sambil diaduk sampai warna = gelas standar.",
+              "Menurunkan kepekatan warna sampai sama dengan pembanding."
+            ],
+            [
+              "6",
+              "Baca skala tepat setinggi meniskus cekung.",
+              "Pembacaan di tempat lain menggeser angka."
+            ],
+            [
+              "7",
+              "Kalikan angka terbaca dengan faktor koreksi alat.",
+              "Warna gelas standar bergeser seiring waktu; faktor koreksi menyetarakan dengan metode rujukan."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- **Hb (g/dL) = angka terbaca × faktor koreksi**\n- Faktor koreksi f = Y ÷ X (X = rata-rata Hb Sahli, Y = rata-rata Hb sianmetHb dari ≥ 10 sampel)"
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Bandingkan dengan nilai rujukan dari dosen. Jauh di bawah → pikirkan anemia; jauh di atas → pikirkan polisitemia."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh laporan Ejo: terbaca 13,2 × faktor koreksi 1,28 = **16,896 g/dL** (ditulis normal; secara klinis meragukan, cek dosen).\n- Galat metode: **5–10%** (volume pipet, warna gelas standar, kadar HCl, penglihatan petugas)."
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Tabung Sahli",
+              "HCl 0,1 N → Darah 20 µL → Aquadest"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Racik tabung Sahli: apa masuk dulu, apa berikutnya?"
+        },
+        {
+          "tipe": "teks",
+          "isi": "HCl 0,1 N dulu sampai tanda 2 g%, lalu darah 20 µL (jadi hematin asam, tunggu 10 menit), terakhir aquadest sedikit demi sedikit sampai warnanya sama dengan standar."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Kadar hemoglobin pasien dengan metode Sahli adalah sekian gram per desiliter setelah dikalikan faktor koreksi, dan hasilnya normal, rendah, atau tinggi dibanding rujukan.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- HCl tidak tepat di tanda 2 g%.\n- Tidak menunggu 10 menit.\n- Mengencerkan terlalu banyak (warna lebih muda dari standar).\n- Membaca bukan di meniskus cekung.\n- Lupa mengalikan faktor koreksi."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Cek ke dosen (sumber belum seragam):\n- Contoh Hb 16,9 g/dL ditulis 'normal' di laporan Ejo; cocokkan dengan rujukan dosen."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Mengapa Hb diubah menjadi hematin asam?\n\n**J:** Hematin asam berwarna cokelat sehingga bisa dibandingkan visual dengan gelas standar cokelat (prinsip kolorimetri).\n\n**T:** Mengapa harus menunggu 10 menit sebelum mengencerkan?\n\n**J:** Agar konversi Hb → hematin asam sempurna.\n\n**T:** Mengapa perlu faktor koreksi?\n\n**J:** Warna gelas standar dapat berubah oleh waktu, suhu, dan sinar matahari; dikalibrasi terhadap sianmetHb.\n\n**T:** Metode rujukan pengukuran Hb?\n\n**J:** Sianmethemoglobin (Drabkin), spektrofotometer λ 540 nm."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk1-hb-sahli-q1",
+        "tipe": "mcq",
+        "stem": "Pada Hb metode Sahli, tabung Sahli pertama-tama diisi…",
+        "opsi": {
+          "A": "Darah 20 µL",
+          "B": "Aquadest sampai tanda 2 g%",
+          "C": "HCl 0,1 N sampai tanda 2 g%",
+          "D": "Larutan Turk",
+          "E": "NaCl 0,9%"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "HCl 0,1 N diisi lebih dulu sampai tanda 2 g%, baru darah."
+        }
+      },
+      {
+        "id": "pk1-hb-sahli-q2",
+        "tipe": "mcq",
+        "stem": "Fungsi HCl 0,1 N pada metode Sahli adalah…",
+        "opsi": {
+          "A": "Mengencerkan hematin asam",
+          "B": "Mengubah Hb menjadi hematin asam",
+          "C": "Melisiskan leukosit",
+          "D": "Mencegah pembekuan",
+          "E": "Mewarnai trombosit"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Darah + HCl → hematin asam cokelat yang dibandingkan dengan gelas standar."
+        }
+      },
+      {
+        "id": "pk1-hb-sahli-q3",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mengubah Hb menjadi hematin asam yang berwarna cokelat dan bisa dibandingkan dengan gelas standar.»",
+        "opsi": {
+          "A": "Tissue lembab di petri dish",
+          "B": "Larutan Hayem",
+          "C": "HCl 0,1 N",
+          "D": "Gelas penutup"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "HCl 0,1 N: Mengubah Hb menjadi hematin asam yang berwarna cokelat dan bisa dibandingkan dengan gelas standar. Diisi sampai tanda 2 g% lebih dulu."
+        }
+      },
+      {
+        "id": "pk1-hb-sahli-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mengencerkan hematin asam sedikit demi sedikit sampai warnanya sama dengan gelas standar.»",
+        "opsi": {
+          "A": "Aquadest",
+          "B": "Tissue lembab di petri dish",
+          "C": "HCl 0,1 N",
+          "D": "Larutan Hayem"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Aquadest: Mengencerkan hematin asam sedikit demi sedikit sampai warnanya sama dengan gelas standar."
+        }
+      },
+      {
+        "id": "pk1-hb-sahli-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mengambil volume darah yang tepat (20 µL = 20 cmm).»",
+        "opsi": {
+          "A": "Gelas standar cokelat",
+          "B": "Aquadest",
+          "C": "Pipet Sahli 20 µL",
+          "D": "Heparin"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Pipet Sahli 20 µL: Mengambil volume darah yang tepat (20 µL = 20 cmm)."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Prinsip Hb metode Sahli",
+      "belakang": "Darah + HCl 0,1 N → hematin asam (cokelat), dibandingkan dengan gelas standar"
+    },
+    {
+      "depan": "Volume darah dan tanda HCl pada Sahli",
+      "belakang": "Darah 20 µL; HCl sampai tanda 2 g%"
+    },
+    {
+      "depan": "Waktu inkubasi sebelum diencerkan",
+      "belakang": "10 menit"
+    },
+    {
+      "depan": "Rumus Hb Sahli akhir",
+      "belakang": "Angka terbaca × faktor koreksi"
+    },
+    {
+      "depan": "Galat metode Sahli",
+      "belakang": "5–10%"
+    },
+    {
+      "depan": "Metode rujukan kadar Hb",
+      "belakang": "Sianmethemoglobin (Drabkin), λ 540 nm"
+    },
+    {
+      "depan": "Fungsi: HCl 0,1 N?",
+      "belakang": "Mengubah Hb menjadi hematin asam yang berwarna cokelat dan bisa dibandingkan dengan gelas standar. Diisi sampai tanda 2 g% lebih dulu."
+    },
+    {
+      "depan": "Fungsi: Aquadest?",
+      "belakang": "Mengencerkan hematin asam sedikit demi sedikit sampai warnanya sama dengan gelas standar."
+    },
+    {
+      "depan": "Fungsi: Gelas standar cokelat?",
+      "belakang": "Pembanding warna. Warnanya bisa berubah oleh waktu, suhu, dan sinar matahari, jadi harus dikalibrasi terhadap sianmetHb (Drabkin, 540 nm) → muncul faktor koreksi."
+    },
+    {
+      "depan": "Fungsi: Pipet Sahli 20 µL?",
+      "belakang": "Mengambil volume darah yang tepat (20 µL = 20 cmm)."
+    },
+    {
+      "depan": "Berapa lama campuran darah + HCl didiamkan sebelum diencerkan dengan aquadest (menit)?",
+      "belakang": "10 menit. 10 menit agar konversi ke hematin asam sempurna."
+    },
+    {
+      "depan": "Terbaca 13,2 g% dengan faktor koreksi 1,28. Hb akhir (g/dL, bulatkan 1 desimal)?",
+      "belakang": "16,9. 13,2 × 1,28 = 16,896 ≈ 16,9 g/dL."
+    }
+  ]
+}

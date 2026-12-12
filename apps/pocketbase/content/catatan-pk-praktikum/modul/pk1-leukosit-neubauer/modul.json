@@ -1,0 +1,461 @@
+{
+  "id": "pk1-leukosit-neubauer",
+  "no": 3,
+  "judul": "PK1 · Hitung leukosit manual (kamar hitung Neubauer)",
+  "ringkas": "Pipet Thoma (tanda 0,5 dan 11), pengenceran 20×, kotak mana yang dihitung (4 kotak W), rumus 50 × P, dan syarat sebaran sel.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 99,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "hemopoisis-darah-tepi"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Pipet Thoma (tanda 0,5 dan 11), pengenceran 20×, kotak mana yang dihitung (4 kotak W), rumus 50 × P, dan syarat sebaran sel."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Darah diencerkan dengan larutan pengencer tertentu, dimasukkan ke kamar hitung, lalu sel dihitung di mikroskop pada kotak berukuran/volume yang diketahui, dikalikan faktor pengenceran.\n\nPerumpamaan: Seperti sensus: kita tidak menghitung seluruh kota, cukup 4 kotak di sudut kota lalu mengalikannya dengan faktor untuk memperkirakan seluruh kota."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Kamar hitung Neubauer (Improved Neubauer) + gelas penutup\n- Pipet Thoma leukosit\n- Larutan Turk\n- Mikroskop (objektif 10×)\n- Petri dish + tissue lembab"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Larutan Turk",
+              "Pengencer leukosit. Berisi asam asetat yang melisiskan eritrosit sehingga hanya leukosit yang terhitung (dan inti leukosit tercat)."
+            ],
+            [
+              "Larutan Hayem",
+              "Pengencer eritrosit (pengenceran 200×)."
+            ],
+            [
+              "Larutan Rees-Ecker",
+              "Pengencer trombosit (pengenceran 200×)."
+            ],
+            [
+              "Gelas penutup",
+              "Menjaga jarak 0,1 mm di atas dasar kotak sehingga volume tiap kotak tetap (kotak W = 0,1 mm³)."
+            ],
+            [
+              "Tissue lembab di petri dish",
+              "Mencegah larutan di kamar hitung mengering selama sel mengendap."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Hisap darah dengan pipet Thoma sampai tanda 0,5.",
+              "Mengambil 1 bagian darah."
+            ],
+            [
+              "2",
+              "Lanjut hisap larutan Turk sampai tanda 11.",
+              "Menghasilkan pengenceran 20× (0,5 darah : 10 pengencer)."
+            ],
+            [
+              "3",
+              "Campur di bagian pipet yang bulat; buang 4–5 tetes pertama.",
+              "Isi batang pipet hanya larutan pengencer, bukan campuran."
+            ],
+            [
+              "4",
+              "Teteskan lewat tepi gelas penutup sampai mengisi seluruh area hitung.",
+              "Kapilaritas mengisi kamar hitung merata tanpa gelembung."
+            ],
+            [
+              "5",
+              "Diamkan sebentar di tissue lembab sampai sel mengendap.",
+              "Sel berada di satu bidang sehingga mudah dihitung."
+            ],
+            [
+              "6",
+              "Lihat dengan objektif 10×; pastikan sel tersebar merata.",
+              "Sebaran tidak merata = pencampuran buruk."
+            ],
+            [
+              "7",
+              "Hitung sel di 4 kotak W (4 sudut).",
+              "Kotak W dipakai untuk leukosit."
+            ],
+            [
+              "8",
+              "Periksa selisih antar kotak W < 15, lalu hitung dengan rumus.",
+              "Selisih besar = sebaran tidak merata, ulangi."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Volume 4 kotak W = 4 × 0,1 = **0,4 mm³**; pengenceran **20×**.\n- Leukosit/mm³ = (1 ÷ 0,4) × 20 × P = **50 × P** (P = jumlah sel di 4 kotak W)."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Di atas rujukan = leukositosis; di bawah rujukan = leukopenia. Rujukan ikut dosen."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Contoh Ejo: 40 sel × 4 kotak = 160 sel → 160 × 50 = **8.000/mm³** (normal)."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Sel",
+            "Pengencer",
+            "Pengenceran",
+            "Kotak dihitung",
+            "Rumus /mm³",
+            "Objektif"
+          ],
+          "baris": [
+            [
+              "Leukosit",
+              "Turk",
+              "20×",
+              "4 kotak W",
+              "50 × P",
+              "10×"
+            ],
+            [
+              "Eritrosit",
+              "Hayem",
+              "200×",
+              "5 kotak R (tengah + 4 sudut)",
+              "10.000 × Q",
+              "45×"
+            ],
+            [
+              "Trombosit",
+              "Rees-Ecker",
+              "200×",
+              "4 kotak W",
+              "500 × R",
+              "45×"
+            ]
+          ],
+          "judul": "Kamar hitung: sel, pengencer, kotak, faktor"
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Kotak",
+            "Ukuran",
+            "Volume"
+          ],
+          "baris": [
+            [
+              "1 kotak W (leukosit)",
+              "1 × 1 mm",
+              "0,1 mm³"
+            ],
+            [
+              "1 kotak R/E (eritrosit)",
+              "0,2 × 0,2 mm",
+              "0,004 mm³"
+            ],
+            [
+              "4 kotak W",
+              "",
+              "0,4 mm³"
+            ],
+            [
+              "5 kotak R",
+              "",
+              "0,02 mm³"
+            ]
+          ],
+          "judul": "Volume kotak"
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Wadah / tempat",
+            "Isi (urutan masuknya)"
+          ],
+          "baris": [
+            [
+              "Pipet Thoma leukosit",
+              "Darah sampai tanda 0,5 → Larutan Turk sampai tanda 11"
+            ]
+          ],
+          "judul": "Cairan masuk ke mana: Racik pipet Thoma leukosit"
+        },
+        {
+          "tipe": "teks",
+          "isi": "Darah dulu sampai 0,5, lalu larutan Turk sampai 11 → pengenceran 20×."
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Jumlah leukosit pasien dengan kamar hitung Neubauer adalah sekian per milimeter kubik, dihitung dari empat kotak W dengan pengenceran dua puluh kali.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Lupa membuang 4–5 tetes pertama.\n- Isi kamar hitung tidak rata / ada gelembung.\n- Menghitung kotak yang salah (kotak R untuk leukosit).\n- Selisih antar kotak W ≥ 15 tetapi tetap dipakai.\n- Salah faktor: leukosit ×50 (bukan ×500 atau ×10.000)."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Mengapa 4–5 tetes pertama dibuang?\n\n**J:** Batang pipet hanya berisi larutan pengencer, bukan campuran darah.\n\n**T:** Dari mana angka 50?\n\n**J:** (1 ÷ 0,4 mm³) × pengenceran 20 = 50.\n\n**T:** Apa fungsi larutan Turk?\n\n**J:** Pengencer leukosit; asam asetatnya melisiskan eritrosit.\n\n**T:** Batas perbedaan jumlah leukosit antar kotak W?\n\n**J:** < 15."
+        }
+      ]
+    },
+    {
+      "id": "ringkasan-pos",
+      "judul": "Ringkasan: yang dibawa ke pos",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "- Flebotomi: tourniquet < 1 menit, sudut jarum < 30°, darah dialirkan pelan lewat dinding tabung, jangan dikocok.\n- Sahli: HCl 0,1 N sampai tanda 2 g%, darah 20 µL, tunggu 10 menit, encerkan dengan aquadest, baca di meniskus, lalu × faktor koreksi.\n- Leukosit: pengenceran 20× (Turk, pipet Thoma 0,5 → 11), hitung 4 kotak W, leukosit/mm³ = 50 × jumlah sel."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk1-leukosit-neubauer-q1",
+        "tipe": "mcq",
+        "stem": "Cairan pengencer yang dipakai pada hitung leukosit manual adalah…",
+        "opsi": {
+          "A": "Hayem",
+          "B": "Rees-Ecker",
+          "C": "Turk",
+          "D": "Drabkin",
+          "E": "Giemsa"
+        },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Turk untuk leukosit, Hayem untuk eritrosit, Rees-Ecker untuk trombosit."
+        }
+      },
+      {
+        "id": "pk1-leukosit-neubauer-q2",
+        "tipe": "mcq",
+        "stem": "Pengenceran darah pada hitung leukosit manual dengan pipet Thoma (0,5 → 11) adalah…",
+        "opsi": {
+          "A": "10×",
+          "B": "20×",
+          "C": "100×",
+          "D": "200×",
+          "E": "250×"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "0,5 bagian darah dalam 10 bagian pengencer = 20×."
+        }
+      },
+      {
+        "id": "pk1-leukosit-neubauer-q3",
+        "tipe": "mcq",
+        "stem": "Kotak yang dihitung pada hitung leukosit manual adalah…",
+        "opsi": {
+          "A": "5 kotak R (tengah + 4 sudut)",
+          "B": "4 kotak W di sudut",
+          "C": "Kotak paling tengah saja",
+          "D": "Seluruh 9 kotak besar",
+          "E": "1 kotak W"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Leukosit: 4 kotak W (kotak sudut)."
+        }
+      },
+      {
+        "id": "pk1-leukosit-neubauer-q4",
+        "tipe": "mcq",
+        "stem": "Mengapa 4–5 tetes pertama dari pipet Thoma dibuang?",
+        "opsi": {
+          "A": "Karena berisi leukosit terbanyak",
+          "B": "Karena batang pipet hanya berisi larutan pengencer",
+          "C": "Agar darah tidak membeku",
+          "D": "Agar eritrosit lisis",
+          "E": "Tidak ada alasan khusus"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Isi batang pipet belum bercampur dengan darah."
+        }
+      },
+      {
+        "id": "pk1-leukosit-neubauer-q5",
+        "tipe": "mcq",
+        "stem": "Perbedaan jumlah leukosit antar kotak W yang masih dapat diterima adalah…",
+        "opsi": {
+          "A": "< 5",
+          "B": "< 15",
+          "C": "< 50",
+          "D": "< 100",
+          "E": "Tidak ada batas"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Selisih antar kotak W harus < 15; bila lebih, sebaran tidak merata."
+        }
+      },
+      {
+        "id": "pk1-leukosit-neubauer-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Mencegah larutan di kamar hitung mengering selama sel mengendap.»",
+        "opsi": {
+          "A": "Tissue lembab di petri dish",
+          "B": "Larutan Turk",
+          "C": "Heparin",
+          "D": "Aquadest"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Tissue lembab di petri dish: Mencegah larutan di kamar hitung mengering selama sel mengendap."
+        }
+      },
+      {
+        "id": "pk1-leukosit-neubauer-q7",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menjaga jarak 0,1 mm di atas dasar kotak sehingga volume tiap kotak tetap (kotak W = 0,1 mm³).»",
+        "opsi": {
+          "A": "Alkohol 70%",
+          "B": "Gelas penutup",
+          "C": "Larutan Turk",
+          "D": "Tourniquet"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Gelas penutup: Menjaga jarak 0,1 mm di atas dasar kotak sehingga volume tiap kotak tetap (kotak W = 0,1 mm³)."
+        }
+      },
+      {
+        "id": "pk1-leukosit-neubauer-q8",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Pengencer trombosit (pengenceran 200×).»",
+        "opsi": {
+          "A": "EDTA (K₂/K₃/Na₂)",
+          "B": "Larutan Rees-Ecker",
+          "C": "Tissue lembab di petri dish",
+          "D": "Tourniquet"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Larutan Rees-Ecker: Pengencer trombosit (pengenceran 200×)."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Pengenceran, pengencer, dan kotak leukosit",
+      "belakang": "20×, larutan Turk, 4 kotak W"
+    },
+    {
+      "depan": "Rumus leukosit manual",
+      "belakang": "50 × jumlah sel di 4 kotak W"
+    },
+    {
+      "depan": "Tanda pipet Thoma leukosit",
+      "belakang": "Darah sampai 0,5, pengencer sampai 11"
+    },
+    {
+      "depan": "Volume 1 kotak W",
+      "belakang": "0,1 mm³ (1 × 1 mm × tinggi 0,1 mm)"
+    },
+    {
+      "depan": "Batas selisih leukosit antar kotak W",
+      "belakang": "< 15"
+    },
+    {
+      "depan": "Fungsi gelas penutup",
+      "belakang": "Menjaga tinggi 0,1 mm sehingga volume kotak tetap"
+    },
+    {
+      "depan": "Fungsi: Larutan Turk?",
+      "belakang": "Pengencer leukosit. Berisi asam asetat yang melisiskan eritrosit sehingga hanya leukosit yang terhitung (dan inti leukosit tercat)."
+    },
+    {
+      "depan": "Fungsi: Larutan Hayem?",
+      "belakang": "Pengencer eritrosit (pengenceran 200×)."
+    },
+    {
+      "depan": "Fungsi: Larutan Rees-Ecker?",
+      "belakang": "Pengencer trombosit (pengenceran 200×)."
+    },
+    {
+      "depan": "Fungsi: Gelas penutup?",
+      "belakang": "Menjaga jarak 0,1 mm di atas dasar kotak sehingga volume tiap kotak tetap (kotak W = 0,1 mm³)."
+    },
+    {
+      "depan": "Fungsi: Tissue lembab di petri dish?",
+      "belakang": "Mencegah larutan di kamar hitung mengering selama sel mengendap."
+    },
+    {
+      "depan": "Ada 160 sel di 4 kotak W. Leukosit per mm³?",
+      "belakang": "8.000. 160 × 50 = 8.000/mm³."
+    }
+  ]
+}

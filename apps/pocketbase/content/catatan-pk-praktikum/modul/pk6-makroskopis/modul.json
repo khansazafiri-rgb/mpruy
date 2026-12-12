@@ -1,0 +1,366 @@
+{
+  "id": "pk6-makroskopis",
+  "no": 23,
+  "judul": "PK6 · Pemeriksaan makroskopis urine",
+  "ringkas": "Volume, bau, buih, warna, kejernihan, serta lima penyebab urine keruh dan cara membedakannya.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 65,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": [
+    "urinalisis"
+  ],
+  "materi": [
+    {
+      "id": "diuji",
+      "judul": "Yang diuji dan prinsipnya",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Pos ini menguji: Volume, bau, buih, warna, kejernihan, serta lima penyebab urine keruh dan cara membedakannya."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "intuisi",
+          "isi": "Pemeriksaan fisik tanpa mikroskop: hanya mata dan hidung. Warna dinilai pada tabung yang terisi ¾ dengan cahaya tembus.\n\nPerumpamaan: Urine bercerita lewat warna, kekeruhan, endapan, dan kimianya."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Alat dan bahan yang disiapkan**\n\n- Tabung reaksi\n- Pot urine\n- Corong + kertas saring\n- Sumber panas dan asam asetat (uji keruh)"
+        }
+      ]
+    },
+    {
+      "id": "bahan",
+      "judul": "Cairan dan komponen: fungsinya apa?",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Pertanyaan jawab cepat paling mungkin: **kenapa cairan ini dipakai** dan **fungsinya apa**. Hafalkan tabel ini."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Bahan / komponen",
+            "Fungsi"
+          ],
+          "baris": [
+            [
+              "Asam asetat",
+              "Menghilangkan kekeruhan fosfat amorf."
+            ],
+            [
+              "Pemanasan",
+              "Menghilangkan kekeruhan urat amorf."
+            ],
+            [
+              "Kertas saring",
+              "Menghilangkan kekeruhan nanah; bakteri tetap keruh."
+            ]
+          ],
+          "judul": "Bahan dan fungsinya"
+        }
+      ]
+    },
+    {
+      "id": "langkah",
+      "judul": "Langkah kerja dan alasannya",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "No",
+            "Langkah",
+            "Kenapa begitu?"
+          ],
+          "baris": [
+            [
+              "1",
+              "Ukur/catat volume (normal 1200–1500 mL/24 jam).",
+              "Dipengaruhi luas permukaan tubuh, asupan cairan, kelembapan."
+            ],
+            [
+              "2",
+              "Nilai bau (normal samar aromatik).",
+              "Bau abnormal bisa petunjuk (infeksi, keton, dll.)."
+            ],
+            [
+              "3",
+              "Kocok dan lihat buih: putih normal; mudah berbuih = protein; buih kuning = bilirubin.",
+              "Buih mencerminkan tegangan permukaan urine."
+            ],
+            [
+              "4",
+              "Warna: isi tabung ¾, lihat miring dengan cahaya tembus.",
+              "Lapisan cairan 7–10 cm dengan cahaya tembus."
+            ],
+            [
+              "5",
+              "Kejernihan: jernih (normal) atau keruh; bila keruh, tentukan penyebabnya.",
+              "Penyebab keruh menentukan kelanjutan pemeriksaan."
+            ]
+          ],
+          "judul": "Langkah demi langkah"
+        }
+      ]
+    },
+    {
+      "id": "hasil",
+      "judul": "Membaca dan menafsirkan hasil",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**Rumus dan aturan**\n\n- Normal: **kuning muda (urokrom), jernih, bau tidak keras, buih putih, 1200–1500 mL/24 jam**."
+        },
+        {
+          "tipe": "kotak",
+          "jenis": "klinis",
+          "isi": "Nilai normal:\n- Berat jenis 1,005–1,035; pH 4,8–7,5."
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Contoh**\n\n- Warna abnormal non-patologis: merah (fenolftalein, rifampisin, vit B12), kuning (karoten, riboflavin), hijau/biru (metilen biru).\n- Warna patologis: kuning-cokelat seperti teh (bilirubin); merah-cokelat (urobilin, porfirin); merah keruh cokelat (darah dan pigmen darah)."
+        },
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Penyebab",
+            "Ciri",
+            "Diuji dengan"
+          ],
+          "baris": [
+            [
+              "Fosfat amorf",
+              "Putih; urine alkali/netral",
+              "**Hilang dengan asam**"
+            ],
+            [
+              "Urat amorf",
+              "Kuning-cokelat; urine asam",
+              "**Hilang bila dipanaskan**"
+            ],
+            [
+              "Darah",
+              "Merah sampai cokelat",
+              "Tidak hilang; mikroskop/dipstick"
+            ],
+            [
+              "Nanah (leukosit)",
+              "Putih seperti susu",
+              "**Hilang bila disaring**"
+            ],
+            [
+              "Bakteri",
+              "Keruh merata",
+              "**Tetap keruh walau disaring**"
+            ]
+          ],
+          "judul": "Penyebab urine keruh"
+        }
+      ]
+    },
+    {
+      "id": "peta",
+      "judul": "Peta cepat: cairan dan pasangan istilah",
+      "blok": [
+        {
+          "tipe": "tabel",
+          "kolom": [
+            "Istilah",
+            "Pasangannya"
+          ],
+          "baris": [
+            [
+              "Fosfat amorf",
+              "Putih; hilang dengan asam"
+            ],
+            [
+              "Urat amorf",
+              "Kuning-cokelat; hilang dengan pemanasan"
+            ],
+            [
+              "Nanah",
+              "Putih susu; hilang bila disaring"
+            ],
+            [
+              "Bakteri",
+              "Tetap keruh walau disaring"
+            ]
+          ],
+          "judul": "Pasangkan penyebab keruh dengan cirinya"
+        }
+      ]
+    },
+    {
+      "id": "presentasi",
+      "judul": "Presentasi dan jebakan",
+      "blok": [
+        {
+          "tipe": "kotak",
+          "jenis": "ujian",
+          "isi": "Kalimat presentasi ke penguji: “Pada urine ini warnanya kuning muda, jernih, baunya tidak keras, dan buihnya putih.”"
+        },
+        {
+          "tipe": "teks",
+          "isi": "**Jebakan yang sering terjadi**\n\n- Menyebut kuning-cokelat seperti teh sebagai normal (itu bilirubin).\n- Tertukar: fosfat hilang oleh asam; urat hilang oleh panas.\n- Mengira keruh pasti infeksi (bisa fosfat/urat amorf)."
+        }
+      ]
+    },
+    {
+      "id": "cek-diri",
+      "judul": "Cek diri",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "**T:** Mengapa urine normal berwarna kuning muda?\n\n**J:** Pigmen urokrom.\n\n**T:** Buih kuning mengarah ke?\n\n**J:** Bilirubin.\n\n**T:** Bagaimana membedakan nanah dari bakteri sebagai penyebab keruh?\n\n**J:** Nanah hilang bila disaring; bakteri tetap keruh."
+        }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "pk6-makroskopis-q1",
+        "tipe": "mcq",
+        "stem": "Urine keruh putih yang hilang dengan penambahan asam disebabkan oleh…",
+        "opsi": {
+          "A": "Urat amorf",
+          "B": "Fosfat amorf",
+          "C": "Nanah",
+          "D": "Bakteri",
+          "E": "Darah"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Fosfat amorf hilang dengan asam; urat amorf hilang dengan panas."
+        }
+      },
+      {
+        "id": "pk6-makroskopis-q2",
+        "tipe": "mcq",
+        "stem": "Urine keruh yang menjadi jernih setelah disaring disebabkan oleh…",
+        "opsi": {
+          "A": "Bakteri",
+          "B": "Nanah",
+          "C": "Fosfat amorf",
+          "D": "Darah",
+          "E": "Kristal oksalat"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Nanah hilang bila disaring; bakteri tetap keruh."
+        }
+      },
+      {
+        "id": "pk6-makroskopis-q3",
+        "tipe": "mcq",
+        "stem": "Urine kuning-cokelat seperti teh dan buih kuning mengarah ke…",
+        "opsi": {
+          "A": "Protein",
+          "B": "Bilirubin",
+          "C": "Glukosa",
+          "D": "Keton",
+          "E": "Urokrom"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Bilirubin; buih kuning = bilirubin."
+        }
+      },
+      {
+        "id": "pk6-makroskopis-q4",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menghilangkan kekeruhan fosfat amorf.»",
+        "opsi": {
+          "A": "Reagen Benedict (CuSO₄ alkali)",
+          "B": "Asam asetat",
+          "C": "Urine 8 tetes",
+          "D": "Bantalan leukosit (indoxyl ester)"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Asam asetat: Menghilangkan kekeruhan fosfat amorf."
+        }
+      },
+      {
+        "id": "pk6-makroskopis-q5",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menghilangkan kekeruhan urat amorf.»",
+        "opsi": {
+          "A": "Urine",
+          "B": "Pemanasan",
+          "C": "Kertas saring",
+          "D": "Bantalan urobilinogen / bilirubin (diazo)"
+        },
+        "kunci": "B",
+        "pembahasan": {
+          "benar": "Pemanasan: Menghilangkan kekeruhan urat amorf."
+        }
+      },
+      {
+        "id": "pk6-makroskopis-q6",
+        "tipe": "mcq",
+        "stem": "Bahan atau komponen mana yang berfungsi sebagai berikut? «Menghilangkan kekeruhan nanah;»",
+        "opsi": {
+          "A": "Kertas saring",
+          "B": "Urine 8 tetes",
+          "C": "Bantalan nitrit (Griess)",
+          "D": "Bantalan urobilinogen / bilirubin (diazo)"
+        },
+        "kunci": "A",
+        "pembahasan": {
+          "benar": "Kertas saring: Menghilangkan kekeruhan nanah; bakteri tetap keruh."
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    {
+      "depan": "Volume urine normal",
+      "belakang": "1200–1500 mL/24 jam"
+    },
+    {
+      "depan": "Warna normal urine dan pigmennya",
+      "belakang": "Kuning muda; urokrom"
+    },
+    {
+      "depan": "Mudah berbuih / buih kuning",
+      "belakang": "Protein / bilirubin"
+    },
+    {
+      "depan": "Keruh karena fosfat amorf",
+      "belakang": "Putih; hilang dengan asam"
+    },
+    {
+      "depan": "Keruh karena urat amorf",
+      "belakang": "Kuning-cokelat; urine asam; hilang dengan pemanasan"
+    },
+    {
+      "depan": "Keruh karena nanah",
+      "belakang": "Putih seperti susu; hilang bila disaring"
+    },
+    {
+      "depan": "Keruh karena bakteri",
+      "belakang": "Tetap keruh walau disaring"
+    },
+    {
+      "depan": "Urine kuning-cokelat seperti teh",
+      "belakang": "Bilirubin"
+    },
+    {
+      "depan": "Fungsi: Asam asetat?",
+      "belakang": "Menghilangkan kekeruhan fosfat amorf."
+    },
+    {
+      "depan": "Fungsi: Pemanasan?",
+      "belakang": "Menghilangkan kekeruhan urat amorf."
+    },
+    {
+      "depan": "Fungsi: Kertas saring?",
+      "belakang": "Menghilangkan kekeruhan nanah; bakteri tetap keruh."
+    }
+  ]
+}
