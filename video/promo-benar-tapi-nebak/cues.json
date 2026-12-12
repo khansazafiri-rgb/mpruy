@@ -1,0 +1,133 @@
+{
+ "dur": 40.0,
+ "cut": 34.21,
+ "w": {
+  "benar": 0.42,
+  "kenapa": 2.42,
+  "pilihB": 3.16,
+  "cuma": 4.12,
+  "nebak": 5.34,
+  "pas": 7.22,
+  "medcoel": 8.46,
+  "catet": 9.28,
+  "satuhal": 9.52,
+  "cekjawab": 10.26,
+  "yakin": 11.44,
+  "ragu": 12.66,
+  "bener2": 14.08,
+  "ragu2": 14.98,
+  "geser": 16.08,
+  "baca": 16.92,
+  "pembahasan": 17.26,
+  "cari": 18.62,
+  "petunjuk": 19.06,
+  "lainnya": 21.9,
+  "dicatatan": 23.5,
+  "tulis": 24.1,
+  "petunjuknya": 24.64,
+  "bukan": 25.56,
+  "hurufnya": 25.72,
+  "berubah": 27.5,
+  "tapi2": 27.94,
+  "dipakai": 30.22,
+  "coba": 31.06,
+  "url": 33.04
+ },
+ "cap": [
+  [
+   0.0,
+   1.24,
+   "Jawabanmu benar."
+  ],
+  [
+   1.26,
+   3.66,
+   "Tapi kalau aku tanya kenapa kamu pilih B,"
+  ],
+  [
+   3.7,
+   4.8,
+   "jawabannya cuma,"
+  ],
+  [
+   4.96,
+   6.4,
+   "“Tadi nebak.”"
+  ],
+  [
+   7.22,
+   9.26,
+   "Pas latihan soal di MEDCOEL,"
+  ],
+  [
+   9.28,
+   11.0,
+   "catat satu hal sebelum cek jawaban:"
+  ],
+  [
+   11.22,
+   13.3,
+   "kamu yakin atau masih ragu?"
+  ],
+  [
+   13.54,
+   15.6,
+   "Kalau ternyata benar tapi tadi ragu,"
+  ],
+  [
+   15.66,
+   17.2,
+   "jangan langsung geser."
+  ],
+  [
+   17.22,
+   18.55,
+   "Baca pembahasannya."
+  ],
+  [
+   18.62,
+   20.5,
+   "Cari satu petunjuk yang bikin jawaban itu"
+  ],
+  [
+   20.52,
+   22.9,
+   "lebih masuk akal daripada pilihan yang lain."
+  ],
+  [
+   23.5,
+   25.5,
+   "Di catatanmu, tulis petunjuknya,"
+  ],
+  [
+   25.54,
+   26.7,
+   "bukan hurufnya."
+  ],
+  [
+   26.8,
+   27.9,
+   "Soalnya bisa berubah."
+  ],
+  [
+   27.94,
+   29.7,
+   "Tapi cara kamu mengenali petunjuk itu"
+  ],
+  [
+   29.72,
+   30.95,
+   "masih bisa dipakai."
+  ],
+  [
+   31.06,
+   32.9,
+   "Coba di sesi latihan berikutnya,"
+  ],
+  [
+   32.92,
+   34.21,
+   "di medcoel.com"
+  ]
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "durasi_edu": 40.0,
+ "potong_narasi": 34.21,
+ "skalar_normalisasi": 1.3884,
+ "catatan": "Efek meja dan musik: sintesis dari kode, CC0. Narasi asli utuh.",
+ "peristiwa": [
+  {
+   "t": 0.0,
+   "sfx": "room tone kos tipis"
+  },
+  {
+   "t": 0.02,
+   "sfx": "pena-centang"
+  },
+  {
+   "t": 0.1,
+   "sfx": "pena-centang"
+  },
+  {
+   "t": 2.2,
+   "sfx": "kertas-geser"
+  },
+  {
+   "t": 3.2,
+   "sfx": "kertas-tap"
+  },
+  {
+   "t": 4.55,
+   "sfx": "pena-menggantung"
+  },
+  {
+   "t": 6.2,
+   "sfx": "kertas-geser"
+  },
+  {
+   "t": 7.0,
+   "sfx": "peralihan-kamera"
+  },
+  {
+   "t": 8.35,
+   "sfx": "tutup-spidol"
+  },
+  {
+   "t": 9.0,
+   "sfx": "spidol-tulis"
+  },
+  {
+   "t": 10.05,
+   "sfx": "spidol-tulis"
+  },
+  {
+   "t": 11.44,
+   "sfx": "spidol-ketuk"
+  },
+  {
+   "t": 12.7,
+   "sfx": "spidol-lingkar"
+  },
+  {
+   "t": 13.5,
+   "sfx": "peralihan-kamera"
+  },
+  {
+   "t": 14.05,
+   "sfx": "pena-centang"
+  },
+  {
+   "t": 14.92,
+   "sfx": "kartu-tap"
+  },
+  {
+   "t": 15.02,
+   "sfx": "kartu-tap"
+  },
+  {
+   "t": 15.7,
+   "sfx": "pena-geser"
+  },
+  {
+   "t": 16.9,
+   "sfx": "pena-ketuk"
+  },
+  {
+   "t": 17.2,
+   "sfx": "kertas-geser"
+  },
+  {
+   "t": 18.65,
+   "sfx": "sorot-kuning"
+  },
+  {
+   "t": 18.7,
+   "sfx": "kartu-muncul"
+  },
+  {
+   "t": 19.1,
+   "sfx": "kartu-geser"
+  },
+  {
+   "t": 20.12,
+   "sfx": "kartu-tap"
+  },
+  {
+   "t": 20.2,
+   "sfx": "garis-bawah"
+  },
+  {
+   "t": 22.9,
+   "sfx": "kertas-geser"
+  },
+  {
+   "t": 23.9,
+   "sfx": "pena-tulis"
+  },
+  {
+   "t": 25.8,
+   "sfx": "pena-coret"
+  },
+  {
+   "t": 27.5,
+   "sfx": "kartu-goyang"
+  },
+  {
+   "t": 28.0,
+   "sfx": "postit-geser"
+  },
+  {
+   "t": 28.35,
+   "sfx": "postit-tempel"
+  },
+  {
+   "t": 31.5,
+   "sfx": "peralihan-iris"
+  },
+  {
+   "t": 33.35,
+   "sfx": "logo-denting"
+  }
+ ]
+}

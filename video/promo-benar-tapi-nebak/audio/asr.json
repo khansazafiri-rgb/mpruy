@@ -1,0 +1,487 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.34,
+  "text": "Jawaban mi bener, tapi kalau aku tanya kenapa kamu pilih B, jawabannya cuma,",
+  "words": [
+   {
+    "w": "Jawaban",
+    "s": 0.0,
+    "e": 0.3
+   },
+   {
+    "w": "mi",
+    "s": 0.3,
+    "e": 0.42
+   },
+   {
+    "w": "bener,",
+    "s": 0.42,
+    "e": 0.9
+   },
+   {
+    "w": "tapi",
+    "s": 1.26,
+    "e": 1.68
+   },
+   {
+    "w": "kalau",
+    "s": 1.68,
+    "e": 2.06
+   },
+   {
+    "w": "aku",
+    "s": 2.06,
+    "e": 2.22
+   },
+   {
+    "w": "tanya",
+    "s": 2.22,
+    "e": 2.42
+   },
+   {
+    "w": "kenapa",
+    "s": 2.42,
+    "e": 2.7
+   },
+   {
+    "w": "kamu",
+    "s": 2.7,
+    "e": 2.92
+   },
+   {
+    "w": "pilih",
+    "s": 2.92,
+    "e": 3.16
+   },
+   {
+    "w": "B,",
+    "s": 3.16,
+    "e": 3.4
+   },
+   {
+    "w": "jawabannya",
+    "s": 3.7,
+    "e": 4.12
+   },
+   {
+    "w": "cuma,",
+    "s": 4.12,
+    "e": 4.34
+   }
+  ]
+ },
+ {
+  "start": 4.96,
+  "end": 5.82,
+  "text": "Tadi nebak.",
+  "words": [
+   {
+    "w": "Tadi",
+    "s": 4.96,
+    "e": 5.34
+   },
+   {
+    "w": "nebak.",
+    "s": 5.34,
+    "e": 5.82
+   }
+  ]
+ },
+ {
+  "start": 7.220000000000001,
+  "end": 10.64,
+  "text": "Pas latihan soal di med cool, catet satu hal sebelum cek jawaban.",
+  "words": [
+   {
+    "w": "Pas",
+    "s": 7.220000000000001,
+    "e": 7.82
+   },
+   {
+    "w": "latihan",
+    "s": 7.82,
+    "e": 8.18
+   },
+   {
+    "w": "soal",
+    "s": 8.18,
+    "e": 8.36
+   },
+   {
+    "w": "di",
+    "s": 8.36,
+    "e": 8.46
+   },
+   {
+    "w": "med",
+    "s": 8.46,
+    "e": 8.62
+   },
+   {
+    "w": "cool,",
+    "s": 8.62,
+    "e": 8.9
+   },
+   {
+    "w": "catet",
+    "s": 9.28,
+    "e": 9.52
+   },
+   {
+    "w": "satu",
+    "s": 9.52,
+    "e": 9.7
+   },
+   {
+    "w": "hal",
+    "s": 9.7,
+    "e": 9.86
+   },
+   {
+    "w": "sebelum",
+    "s": 9.86,
+    "e": 10.12
+   },
+   {
+    "w": "cek",
+    "s": 10.12,
+    "e": 10.26
+   },
+   {
+    "w": "jawaban.",
+    "s": 10.26,
+    "e": 10.64
+   }
+  ]
+ },
+ {
+  "start": 11.22,
+  "end": 12.98,
+  "text": "Kamu yakin atau masih ragu?",
+  "words": [
+   {
+    "w": "Kamu",
+    "s": 11.22,
+    "e": 11.44
+   },
+   {
+    "w": "yakin",
+    "s": 11.44,
+    "e": 11.96
+   },
+   {
+    "w": "atau",
+    "s": 11.96,
+    "e": 12.44
+   },
+   {
+    "w": "masih",
+    "s": 12.44,
+    "e": 12.66
+   },
+   {
+    "w": "ragu?",
+    "s": 12.66,
+    "e": 12.98
+   }
+  ]
+ },
+ {
+  "start": 13.54,
+  "end": 17.88,
+  "text": "Kalau ternyata bener tapi tadi ragu, jangan langsung geser, baca pembahasannya.",
+  "words": [
+   {
+    "w": "Kalau",
+    "s": 13.54,
+    "e": 13.82
+   },
+   {
+    "w": "ternyata",
+    "s": 13.82,
+    "e": 14.08
+   },
+   {
+    "w": "bener",
+    "s": 14.08,
+    "e": 14.56
+   },
+   {
+    "w": "tapi",
+    "s": 14.56,
+    "e": 14.78
+   },
+   {
+    "w": "tadi",
+    "s": 14.78,
+    "e": 14.98
+   },
+   {
+    "w": "ragu,",
+    "s": 14.98,
+    "e": 15.42
+   },
+   {
+    "w": "jangan",
+    "s": 15.66,
+    "e": 15.86
+   },
+   {
+    "w": "langsung",
+    "s": 15.86,
+    "e": 16.08
+   },
+   {
+    "w": "geser,",
+    "s": 16.08,
+    "e": 16.58
+   },
+   {
+    "w": "baca",
+    "s": 16.92,
+    "e": 17.26
+   },
+   {
+    "w": "pembahasannya.",
+    "s": 17.26,
+    "e": 17.88
+   }
+  ]
+ },
+ {
+  "start": 18.62,
+  "end": 22.54,
+  "text": "Cari satu petunjuk yang bikin jawaban itu lebih masuk akal daripada pilihan yang lain.",
+  "words": [
+   {
+    "w": "Cari",
+    "s": 18.62,
+    "e": 18.9
+   },
+   {
+    "w": "satu",
+    "s": 18.9,
+    "e": 19.06
+   },
+   {
+    "w": "petunjuk",
+    "s": 19.06,
+    "e": 19.66
+   },
+   {
+    "w": "yang",
+    "s": 19.66,
+    "e": 19.84
+   },
+   {
+    "w": "bikin",
+    "s": 19.84,
+    "e": 20.08
+   },
+   {
+    "w": "jawaban",
+    "s": 20.08,
+    "e": 20.38
+   },
+   {
+    "w": "itu",
+    "s": 20.38,
+    "e": 20.54
+   },
+   {
+    "w": "lebih",
+    "s": 20.54,
+    "e": 20.68
+   },
+   {
+    "w": "masuk",
+    "s": 20.68,
+    "e": 20.88
+   },
+   {
+    "w": "akal",
+    "s": 20.88,
+    "e": 21.4
+   },
+   {
+    "w": "daripada",
+    "s": 21.4,
+    "e": 21.9
+   },
+   {
+    "w": "pilihan",
+    "s": 21.9,
+    "e": 22.22
+   },
+   {
+    "w": "yang",
+    "s": 22.22,
+    "e": 22.3
+   },
+   {
+    "w": "lain.",
+    "s": 22.3,
+    "e": 22.54
+   }
+  ]
+ },
+ {
+  "start": 23.5,
+  "end": 26.16,
+  "text": "Dicatatanmu tulis petunjuknya, bukan hurufnya.",
+  "words": [
+   {
+    "w": "Dicatatanmu",
+    "s": 23.5,
+    "e": 24.1
+   },
+   {
+    "w": "tulis",
+    "s": 24.1,
+    "e": 24.64
+   },
+   {
+    "w": "petunjuknya,",
+    "s": 24.64,
+    "e": 25.32
+   },
+   {
+    "w": "bukan",
+    "s": 25.56,
+    "e": 25.72
+   },
+   {
+    "w": "hurufnya.",
+    "s": 25.72,
+    "e": 26.16
+   }
+  ]
+ },
+ {
+  "start": 26.8,
+  "end": 27.94,
+  "text": "Soalnya bisa berubah.",
+  "words": [
+   {
+    "w": "Soalnya",
+    "s": 26.8,
+    "e": 27.3
+   },
+   {
+    "w": "bisa",
+    "s": 27.3,
+    "e": 27.5
+   },
+   {
+    "w": "berubah.",
+    "s": 27.5,
+    "e": 27.94
+   }
+  ]
+ },
+ {
+  "start": 27.94,
+  "end": 30.64,
+  "text": "Tapi cara kamu mengenali petunjuk itu masih bisa dipakai.",
+  "words": [
+   {
+    "w": "Tapi",
+    "s": 27.94,
+    "e": 28.38
+   },
+   {
+    "w": "cara",
+    "s": 28.38,
+    "e": 28.56
+   },
+   {
+    "w": "kamu",
+    "s": 28.56,
+    "e": 28.78
+   },
+   {
+    "w": "mengenali",
+    "s": 28.78,
+    "e": 29.2
+   },
+   {
+    "w": "petunjuk",
+    "s": 29.2,
+    "e": 29.62
+   },
+   {
+    "w": "itu",
+    "s": 29.62,
+    "e": 29.78
+   },
+   {
+    "w": "masih",
+    "s": 29.78,
+    "e": 30.02
+   },
+   {
+    "w": "bisa",
+    "s": 30.02,
+    "e": 30.22
+   },
+   {
+    "w": "dipakai.",
+    "s": 30.22,
+    "e": 30.64
+   }
+  ]
+ },
+ {
+  "start": 31.06,
+  "end": 33.84,
+  "text": "Coba deh di sisi latihan berikutnya di medcool.com",
+  "words": [
+   {
+    "w": "Coba",
+    "s": 31.06,
+    "e": 31.44
+   },
+   {
+    "w": "deh",
+    "s": 31.44,
+    "e": 31.58
+   },
+   {
+    "w": "di",
+    "s": 31.58,
+    "e": 31.82
+   },
+   {
+    "w": "sisi",
+    "s": 31.82,
+    "e": 31.98
+   },
+   {
+    "w": "latihan",
+    "s": 31.98,
+    "e": 32.24
+   },
+   {
+    "w": "berikutnya",
+    "s": 32.24,
+    "e": 32.66
+   },
+   {
+    "w": "di",
+    "s": 32.66,
+    "e": 33.04
+   },
+   {
+    "w": "medcool",
+    "s": 33.04,
+    "e": 33.48
+   },
+   {
+    "w": ".com",
+    "s": 33.48,
+    "e": 33.84
+   }
+  ]
+ }
+]
