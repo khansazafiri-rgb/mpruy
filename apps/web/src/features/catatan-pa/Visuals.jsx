@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Rich } from './Blocks';
 import { useSubject } from './paApi';
 import { Kalkulator, Pasangan, Simulasi, Skema } from './VisualsFk';
+import { Racik, Spot, Urutkan } from './VisualsPraktikum';
 import { tt } from './paText';
 
 const NADA = { bad: 'bad', good: 'good', info: 'info', warn: 'warn' };
@@ -261,7 +262,7 @@ function Zona({ spec, glos }) {
   );
 }
 
-const KIND = { pasangan: Pasangan, skema: Skema, kalkulator: Kalkulator, simulasi: Simulasi, alur: Alur, banding: Banding, tahap: Tahap, kurva: Kurva, pohon: Pohon, hierarki: Hierarki, zona: Zona };
+const KIND = { racik: Racik, urutkan: Urutkan, spot: Spot, pasangan: Pasangan, skema: Skema, kalkulator: Kalkulator, simulasi: Simulasi, alur: Alur, banding: Banding, tahap: Tahap, kurva: Kurva, pohon: Pohon, hierarki: Hierarki, zona: Zona };
 
 /** Satu visual interaktif dengan lencana tt('Skema interaktif') dan ⚠️ untuk status perlu-dicek. */
 export default function Visual({ spec, glos }) {

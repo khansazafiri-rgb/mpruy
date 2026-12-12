@@ -121,6 +121,176 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Forward grouping: tetes apa di titik mana, dan urutannya",
+            "wadah": [
+              {
+                "id": "a",
+                "label": "Titik A",
+                "bentuk": "slide"
+              },
+              {
+                "id": "b",
+                "label": "Titik B",
+                "bentuk": "slide"
+              },
+              {
+                "id": "ab",
+                "label": "Titik AB",
+                "bentuk": "slide"
+              },
+              {
+                "id": "d",
+                "label": "Titik D",
+                "bentuk": "slide"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "anti-a",
+                "label": "Anti-A (biru)",
+                "warna": "#4a78c9"
+              },
+              {
+                "id": "anti-b",
+                "label": "Anti-B (kuning)",
+                "warna": "#e7c53a"
+              },
+              {
+                "id": "anti-ab",
+                "label": "Anti-AB (bening)",
+                "warna": "#e9eef2"
+              },
+              {
+                "id": "anti-d",
+                "label": "Anti-D (rhesus)",
+                "warna": "#d9d4c0"
+              },
+              {
+                "id": "darah",
+                "label": "Darah 1 tetes",
+                "warna": "#b3202a"
+              },
+              {
+                "id": "serum",
+                "label": "Serum pasien",
+                "warna": "#f4e2b0"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "a",
+                "bahan": "anti-a",
+                "t": "Teteskan 1 tetes **anti-A** pada **titik A**.",
+                "kenapa": "Anti-A di A, anti-B di B, anti-AB di AB, anti-D di D.",
+                "jumlah": "1 tetes",
+                "grup": 1
+              },
+              {
+                "wadah": "b",
+                "bahan": "anti-b",
+                "t": "Teteskan 1 tetes **anti-B** pada **titik B**.",
+                "kenapa": "Anti-A di A, anti-B di B, anti-AB di AB, anti-D di D.",
+                "jumlah": "1 tetes",
+                "grup": 1
+              },
+              {
+                "wadah": "ab",
+                "bahan": "anti-ab",
+                "t": "Teteskan 1 tetes **anti-AB** pada **titik AB**.",
+                "kenapa": "Anti-A di A, anti-B di B, anti-AB di AB, anti-D di D.",
+                "jumlah": "1 tetes",
+                "grup": 1
+              },
+              {
+                "wadah": "d",
+                "bahan": "anti-d",
+                "t": "Teteskan 1 tetes **anti-D** pada **titik D**.",
+                "kenapa": "Anti-A di A, anti-B di B, anti-AB di AB, anti-D di D.",
+                "jumlah": "1 tetes",
+                "grup": 1
+              },
+              {
+                "wadah": "a",
+                "bahan": "darah",
+                "t": "Tambahkan 1 tetes **darah** pada **titik A**.",
+                "kenapa": "Antigen eritrosit bertemu antibodi.",
+                "jumlah": "1 tetes",
+                "grup": 2
+              },
+              {
+                "wadah": "b",
+                "bahan": "darah",
+                "t": "Tambahkan 1 tetes **darah** pada **titik B**.",
+                "kenapa": "Antigen eritrosit bertemu antibodi.",
+                "jumlah": "1 tetes",
+                "grup": 2
+              },
+              {
+                "wadah": "ab",
+                "bahan": "darah",
+                "t": "Tambahkan 1 tetes **darah** pada **titik AB**.",
+                "kenapa": "Antigen eritrosit bertemu antibodi.",
+                "jumlah": "1 tetes",
+                "grup": 2
+              },
+              {
+                "wadah": "d",
+                "bahan": "darah",
+                "t": "Tambahkan 1 tetes **darah** pada **titik D**.",
+                "kenapa": "Antigen eritrosit bertemu antibodi.",
+                "jumlah": "1 tetes",
+                "grup": 2
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Golongan darah ABO/Rh: forward grouping",
+            "langkah": [
+              {
+                "t": "Beri tanda A, B, AB (dan D) pada gelas objek.",
+                "kenapa": "Mencegah tertukar reagen."
+              },
+              {
+                "t": "Teteskan 1 tetes antiserum pada tiap titik.",
+                "kenapa": "Anti-A di A, anti-B di B, anti-AB di AB, anti-D di D."
+              },
+              {
+                "t": "Tambahkan 1 tetes darah (kapiler) pada tiap titik.",
+                "kenapa": "Antigen eritrosit bertemu antibodi."
+              },
+              {
+                "t": "Campur dengan tusuk gigi/pengaduk (tiap titik pengaduk baru).",
+                "kenapa": "Pengaduk yang sama memindahkan reagen antar titik."
+              },
+              {
+                "t": "Amati aglutinasi.",
+                "kenapa": "Gumpalan = positif."
+              },
+              {
+                "t": "Tentukan golongan dari tabel reaksi; anti-D menggumpal = Rh positif.",
+                "kenapa": "Pola reaksi menentukan golongan."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

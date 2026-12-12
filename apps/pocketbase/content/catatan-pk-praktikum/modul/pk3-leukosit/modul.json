@@ -95,6 +95,74 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan temuan leukosit dengan konteksnya",
+            "pasangan": [
+              {
+                "a": "Auer rod",
+                "b": "AML"
+              },
+              {
+                "a": "Granula toksik + vakuola",
+                "b": "Infeksi bakteri berat"
+              },
+              {
+                "a": "Limfosit atipik",
+                "b": "Infeksi virus"
+              },
+              {
+                "a": "Hipersegmentasi neutrofil",
+                "b": "Anemia megaloblastik"
+              },
+              {
+                "a": "Neutrofil batang meningkat",
+                "b": "Shift to the left (infeksi bakterial)"
+              },
+              {
+                "a": "Inti ≤ 2 lobus, kromatin padat",
+                "b": "Pelger-Huët"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Evaluasi leukosit",
+            "langkah": [
+              {
+                "t": "Lakukan hitung jenis (100 sel, 6 jenis).",
+                "kenapa": "Dasar kesan komposisi leukosit."
+              },
+              {
+                "t": "Cari leukosit imatur: mieloblas sampai metamielosit, limfoblas, monoblas.",
+                "kenapa": "Sel muda di darah tepi = tidak normal."
+              },
+              {
+                "t": "Nilai pergeseran: banyak stab = shift to the left; hipersegmentasi = shift to the right; hiposegmentasi = Pelger-Huët.",
+                "kenapa": "Menggambarkan kematangan seri neutrofil."
+              },
+              {
+                "t": "Cari inklusi leukosit: granula toksik, vakuola, Auer rod, badan Döhle, limfosit atipik.",
+                "kenapa": "Petunjuk infeksi bakteri/virus atau leukemia."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

@@ -11,6 +11,7 @@ import RichContent from '@/components/RichContent';
 import { EmptyState, ErrorState, PageLoader, ProgressBar } from '@/components/ui';
 import { useApi } from '@/lib/useApi';
 import { DataTable, Figure, Kotak, Rich } from './Blocks';
+import Visual from './Visuals';
 import { mkUrl, usePaIndex, useProgress, useSubject } from './paApi';
 import { useContentLang, withLang } from './paLang';
 import { toQuestion } from './paSoal';
@@ -105,6 +106,7 @@ function Blok({ b, modulId }) {
   if (b.tipe === 'gambar') return <Figure src={modulImagePath(modulId, b.file)} size={b.w && b.h ? { w: b.w, h: b.h } : undefined} meta={{ alt: b.alt, caption: b.caption, lihat: b.lihat }} />;
   if (b.tipe === 'tabel') return <DataTable t={b} />;
   if (b.tipe === 'kotak') return <Kotak k={{ jenis: b.jenis, isi: b.isi }} />;
+  if (b.tipe === 'visual') return <Visual spec={{ ...b.spec, modul: modulId }} />;
   return null;
 }
 

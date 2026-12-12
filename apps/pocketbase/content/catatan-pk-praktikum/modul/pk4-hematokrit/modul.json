@@ -108,6 +108,45 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Hematokrit / PCV",
+            "langkah": [
+              {
+                "t": "Isi kapiler 75 × 1 mm dengan darah sampai ¾ tabung.",
+                "kenapa": "Menyisakan ruang untuk sumbat."
+              },
+              {
+                "t": "Sumbat salah satu ujung dengan plastisin.",
+                "kenapa": "Mencegah darah terlempar keluar."
+              },
+              {
+                "t": "Sentrifus 10.000–15.000 rpm, 3–5 menit (laporan: 3 menit), ujung tersumbat di sisi luar.",
+                "kenapa": "Eritrosit terpisah sempurna ke dasar."
+              },
+              {
+                "t": "Letakkan di tabel mikrohematokrit: eritrosit dasar sejajar 0%, plasma paling atas sejajar 100%.",
+                "kenapa": "Skala dibuat sesuai tinggi total kolom."
+              },
+              {
+                "t": "Baca angka pada batas antara plasma dan eritrosit (buffy coat tidak ikut dihitung).",
+                "kenapa": "Hct = tinggi kolom eritrosit ÷ tinggi total × 100%."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

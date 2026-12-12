@@ -113,6 +113,231 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Retikulosit pasien NORMAL: perbandingan campuran",
+            "wadah": [
+              {
+                "id": "tabung",
+                "label": "Tabung kecil",
+                "bentuk": "tabung"
+              },
+              {
+                "id": "slide",
+                "label": "Gelas objek (sediaan basah)",
+                "bentuk": "slide"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "d1",
+                "label": "Darah 1 bagian",
+                "warna": "#b3202a"
+              },
+              {
+                "id": "d2",
+                "label": "Darah 2 bagian",
+                "warna": "#8e1822"
+              },
+              {
+                "id": "bcb",
+                "label": "BCB 1% 1 bagian",
+                "warna": "#3b6ea8"
+              },
+              {
+                "id": "giemsa",
+                "label": "Giemsa",
+                "warna": "#7a4f9e"
+              },
+              {
+                "id": "campur",
+                "label": "Campuran darah + BCB",
+                "warna": "#a5506f"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "tabung",
+                "bahan": "d1",
+                "t": "Masukkan **darah** ke tabung kecil (pasien normal: darah : BCB = 1 : 1).",
+                "kenapa": "Pada anemia eritrosit sedikit, jadi darah dibuat lebih banyak agar jumlah sel cukup untuk dihitung.",
+                "jumlah": "1 bagian",
+                "grup": 1
+              },
+              {
+                "wadah": "tabung",
+                "bahan": "bcb",
+                "t": "Masukkan **BCB 1%** ke tabung yang sama.",
+                "kenapa": "Pada anemia eritrosit sedikit, jadi darah dibuat lebih banyak agar jumlah sel cukup untuk dihitung.",
+                "jumlah": "1 bagian",
+                "grup": 1
+              },
+              {
+                "wadah": "slide",
+                "bahan": "campur",
+                "t": "Buat sediaan: **kering** (apusan dari campuran, boleh dicat ulang Wright) atau **basah** (1 tetes + cover glass; tepi bisa diberi vaselin).",
+                "kenapa": "Sediaan basah cepat; sediaan kering awet.",
+                "jeda": "Campur baik-baik, inkubasi 15 menit."
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Retikulosit pasien ANEMIA: perbandingan campuran",
+            "wadah": [
+              {
+                "id": "tabung",
+                "label": "Tabung kecil",
+                "bentuk": "tabung"
+              },
+              {
+                "id": "slide",
+                "label": "Gelas objek (sediaan basah)",
+                "bentuk": "slide"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "d1",
+                "label": "Darah 1 bagian",
+                "warna": "#b3202a"
+              },
+              {
+                "id": "d2",
+                "label": "Darah 2 bagian",
+                "warna": "#8e1822"
+              },
+              {
+                "id": "bcb",
+                "label": "BCB 1% 1 bagian",
+                "warna": "#3b6ea8"
+              },
+              {
+                "id": "giemsa",
+                "label": "Giemsa",
+                "warna": "#7a4f9e"
+              },
+              {
+                "id": "campur",
+                "label": "Campuran darah + BCB",
+                "warna": "#a5506f"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "tabung",
+                "bahan": "d2",
+                "t": "Masukkan **darah** ke tabung kecil (pasien anemia: darah : BCB = 2 : 1, pewarna dikurangi).",
+                "kenapa": "Pada anemia eritrosit sedikit, jadi darah dibuat lebih banyak agar jumlah sel cukup untuk dihitung.",
+                "jumlah": "2 bagian",
+                "grup": 1
+              },
+              {
+                "wadah": "tabung",
+                "bahan": "bcb",
+                "t": "Masukkan **BCB 1%** ke tabung yang sama.",
+                "kenapa": "Pada anemia eritrosit sedikit, jadi darah dibuat lebih banyak agar jumlah sel cukup untuk dihitung.",
+                "jumlah": "1 bagian",
+                "grup": 1
+              },
+              {
+                "wadah": "slide",
+                "bahan": "campur",
+                "t": "Buat sediaan: **kering** (apusan dari campuran, boleh dicat ulang Wright) atau **basah** (1 tetes + cover glass; tepi bisa diberi vaselin).",
+                "kenapa": "Sediaan basah cepat; sediaan kering awet.",
+                "jeda": "Campur baik-baik, inkubasi 15 menit."
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "kalkulator",
+            "judul": "Retikulosit: persen dan koreksi pada anemia",
+            "input": [
+              {
+                "k": "n",
+                "l": "Retikulosit per 1000 eritrosit",
+                "v": 25
+              },
+              {
+                "k": "pcv",
+                "l": "PCV pasien",
+                "v": 25,
+                "u": "%"
+              },
+              {
+                "k": "pcvn",
+                "l": "PCV normal (♂ 50 / ♀ 40 menurut penuntun)",
+                "v": 50,
+                "u": "%"
+              }
+            ],
+            "langkah": [
+              {
+                "l": "Persen retikulosit",
+                "f": "n/1000*100",
+                "k": "pct",
+                "u": "%"
+              }
+            ],
+            "hasil": {
+              "l": "Retikulosit terkoreksi",
+              "f": "pct*pcv/pcvn",
+              "u": "%",
+              "catatan": "Koreksi = % retikulosit × PCV pasien ÷ PCV normal. Nilai PCV normal ikut dosen."
+            }
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Hitung retikulosit",
+            "langkah": [
+              {
+                "t": "Campur darah dan BCB 1%: sama banyak (1 : 1). Pada pasien anemia dikurangi pewarnanya: darah 2 : BCB 1.",
+                "kenapa": "Pada anemia eritrosit sedikit, jadi darah dibuat lebih banyak agar jumlah sel cukup untuk dihitung."
+              },
+              {
+                "t": "Campur baik-baik, inkubasi 15 menit.",
+                "kenapa": "Waktu agar RNA sisa menyerap cat."
+              },
+              {
+                "t": "Buat sediaan: kering (apusan dari campuran, boleh dicat ulang Wright) atau basah (1 tetes + cover glass; tepi bisa diberi vaselin).",
+                "kenapa": "Sediaan basah cepat; sediaan kering awet."
+              },
+              {
+                "t": "Periksa dengan objektif 100× minyak imersi.",
+                "kenapa": "Butiran retikulum halus perlu perbesaran besar."
+              },
+              {
+                "t": "Hitung 1000 eritrosit, catat berapa yang berupa retikulosit.",
+                "kenapa": "Jumlah sel besar menurunkan galat (CV)."
+              },
+              {
+                "t": "Hitung persen, lalu koreksi dengan PCV bila pasien anemia.",
+                "kenapa": "Eritrosit sedikit membuat persen tampak terlalu tinggi."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

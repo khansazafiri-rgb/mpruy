@@ -104,6 +104,111 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan sel dengan cirinya",
+            "pasangan": [
+              {
+                "a": "Sel target",
+                "b": "Titik gelap di tengah central pallor"
+              },
+              {
+                "a": "Tear drop",
+                "b": "Bentuk tetesan air mata"
+              },
+              {
+                "a": "Sferosit",
+                "b": "Bundar, gelap, tanpa central pallor"
+              },
+              {
+                "a": "Ovalosit",
+                "b": "Oval seperti telur"
+              },
+              {
+                "a": "Fragmentosit",
+                "b": "Pecahan eritrosit (hemolisis)"
+              },
+              {
+                "a": "Rouleaux",
+                "b": "Tumpukan koin"
+              },
+              {
+                "a": "Stomatosit",
+                "b": "Central pallor berbentuk celah"
+              },
+              {
+                "a": "Akantosit",
+                "b": "Taju tak beraturan"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan inklusi dengan cirinya",
+            "pasangan": [
+              {
+                "a": "Howell-Jolly",
+                "b": "Sisa inti"
+              },
+              {
+                "a": "Basophilic stippling",
+                "b": "Agregat ribosom; keracunan timah"
+              },
+              {
+                "a": "Badan Heinz",
+                "b": "Presipitat Hb; kerusakan oksidatif"
+              },
+              {
+                "a": "Pappenheimer",
+                "b": "Granula siderotik (mengandung besi)"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Evaluasi eritrosit",
+            "langkah": [
+              {
+                "t": "Ukuran: bandingkan eritrosit dengan inti limfosit kecil → mikrositik / normositik / makrositik.",
+                "kenapa": "Penggaris sudah ada di lapang pandang."
+              },
+              {
+                "t": "Warna: bandingkan diameter central pallor dengan diameter eritrosit → normokromik / hipokromik; bila warna bervariasi antar sel → anisokromik.",
+                "kenapa": "Hb sedikit = pucat melebar."
+              },
+              {
+                "t": "Bentuk: anisositosis (ukuran bervariasi), poikilositosis (bentuk bervariasi), lalu sebut bentuk khusus.",
+                "kenapa": "Bentuk khusus menunjuk mekanisme penyakit."
+              },
+              {
+                "t": "Inklusi: normoblast, Howell-Jolly, basophilic stippling, cincin Cabot, Heinz body, granula siderotik, parasit malaria.",
+                "kenapa": "Benda di dalam/antara eritrosit."
+              },
+              {
+                "t": "Susunan: rouleaux (tumpukan koin) atau autoaglutinasi (menggerombol tak beraturan).",
+                "kenapa": "Menunjukkan faktor plasma/antibodi."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

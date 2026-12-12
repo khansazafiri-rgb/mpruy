@@ -122,6 +122,131 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Sedimen urine: dari tabung sentrifus ke object glass",
+            "wadah": [
+              {
+                "id": "tabung",
+                "label": "Tabung sentrifus",
+                "bentuk": "tabung"
+              },
+              {
+                "id": "slide",
+                "label": "Object glass + cover glass",
+                "bentuk": "slide"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "urine",
+                "label": "Urine segar 10–12 mL",
+                "warna": "#e8d04a"
+              },
+              {
+                "id": "sedimen",
+                "label": "Sedimen (±1 mL setelah supernatan dibuang)",
+                "warna": "#c9a93a"
+              },
+              {
+                "id": "aq",
+                "label": "Aquadest",
+                "warna": "#bfe3f2"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "tabung",
+                "bahan": "urine",
+                "t": "Campur urine rata (segar, idealnya urine pagi pertama), ambil **10–12 mL**.",
+                "kenapa": "Standar volume; urine lama merusak sel dan cast.",
+                "jumlah": "10–12 mL"
+              },
+              {
+                "wadah": "slide",
+                "bahan": "sedimen",
+                "t": "**Teteskan 1 tetes** ke object glass, tutup cover glass.",
+                "kenapa": "Satu lapisan tipis.",
+                "jumlah": "1 tetes",
+                "jeda": "Sentrifus 1500–2000 rpm 5 menit, buang supernatan, sisakan ±1 mL, lalu resuspensi."
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan cast dengan asalnya",
+            "pasangan": [
+              {
+                "a": "Cast hialin",
+                "b": "Mukoprotein Tamm-Horsfall"
+              },
+              {
+                "a": "Cast eritrosit",
+                "b": "Eritrosit dari glomerulus"
+              },
+              {
+                "a": "Cast leukosit",
+                "b": "Leukosit dari interstisial ke tubulus"
+              },
+              {
+                "a": "Cast lilin",
+                "b": "Protein plasma + Tamm-Horsfall"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Sedimen urine",
+            "langkah": [
+              {
+                "t": "Campur urine rata (segar, idealnya urine pagi pertama), ambil 10–12 mL.",
+                "kenapa": "Standar volume; urine lama merusak sel dan cast."
+              },
+              {
+                "t": "Sentrifus 1500–2000 rpm, 5 menit.",
+                "kenapa": "Mengumpulkan sedimen."
+              },
+              {
+                "t": "Buang supernatan, sisakan ±1 mL, lalu resuspensi.",
+                "kenapa": "Pemekatan 12 : 1."
+              },
+              {
+                "t": "Teteskan 1 tetes ke object glass, tutup cover glass.",
+                "kenapa": "Satu lapisan tipis."
+              },
+              {
+                "t": "Turunkan kondensor, kecilkan diafragma.",
+                "kenapa": "Meningkatkan kontras unsur transparan."
+              },
+              {
+                "t": "100× (lpf): cast, kristal abnormal, epitel skuamosa, mukus. 400× (hpf): eritrosit, leukosit, kristal normal, epitel, bakteri, ragi, Trichomonas, spermatozoa.",
+                "kenapa": "Unsur besar cukup 100×; sel kecil perlu 400×."
+              },
+              {
+                "t": "Laporkan: Eritrosit …/lp, Leukosit …/lp, Epitel …/lp, Cast …/lp, Kristal …, Lain-lain …",
+                "kenapa": "Format pelaporan."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

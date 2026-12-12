@@ -6,7 +6,11 @@ const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const SOAL_ID = /^[a-z0-9-]{1,64}$/;           // sama dengan kunci progres "jawab" (catatanPaCore.cleanProgress)
 const GAMBAR = /^[A-Za-z0-9][A-Za-z0-9._-]{0,80}\.webp$/;
 const KOTAK_JENIS = ['intuisi', 'mikroskop', 'klinis', 'ujian'];
-const BLOK_TIPE = ['teks', 'gambar', 'tabel', 'kotak'];
+const BLOK_TIPE = ['teks', 'gambar', 'tabel', 'kotak', 'visual'];
+const VISUAL_JENIS = ['racik', 'urutkan', 'pasangan', 'pohon', 'banding', 'alur', 'kalkulator', 'spot'];
+const BENTUK = ['tabung', 'pipet', 'gelas', 'slide'];
+const HEX = /^#[0-9a-fA-F]{6}$/;
+const MAX_VISUAL_JSON = 16000;
 
 // Nama berkas media tetap supaya tidak ada nama liar yang bisa diminta lewat alamat.
 const MEDIA_FILES = { 'video.mp4': 'video/mp4', 'poster.webp': 'image/webp', 'subtitle.vtt': 'text/vtt; charset=utf-8' };
@@ -25,6 +29,97 @@ function safeModulImage(path) {
   const p = String(path || '');
   const m = /^praktikum-video\/([a-z0-9-]+)\/([^/]+)$/.exec(p);
   return m && isId(m[1]) && GAMBAR.test(m[2]) && p.length <= 160 ? { modul: m[1], file: m[2] } : null;
+}
+
+
+/** Memeriksa satu blok visual interaktif (spec). Pesan galat berbahasa Indonesia ditambahkan lewat bad(). */
+function validateVisual(spec, at, bad, images) {
+  if (!spec || typeof spec !== 'object' || Array.isArray(spec)) return bad(`${at}.spec harus objek`);
+  if (VISUAL_JENIS.indexOf(spec.jenis) < 0) return bad(`${at}.spec.jenis harus salah satu: ${VISUAL_JENIS.join(', ')}`);
+  if (!str(spec.judul, 140)) bad(`${at}.spec.judul wajib`);
+  if (JSON.stringify(spec).length > MAX_VISUAL_JSON) bad(`${at}.spec terlalu besar (maks ${MAX_VISUAL_JSON} karakter)`);
+  const arr = (v, min, max) => Array.isArray(v) && v.length >= min && v.length <= max;
+  const j = spec.jenis;
+  if (j === 'racik') {
+    if (!arr(spec.wadah, 1, 6)) return bad(`${at}.spec.wadah harus 1-6 wadah`);
+    if (!arr(spec.bahan, 1, 12)) return bad(`${at}.spec.bahan harus 1-12 bahan`);
+    if (!arr(spec.langkah, 2, 24)) return bad(`${at}.spec.langkah harus 2-24 langkah`);
+    const wid = new Set(); const bid = new Set();
+    spec.wadah.forEach((w, i) => {
+      if (!w || !isId(w.id) || wid.has(w.id)) bad(`${at}.spec.wadah[${i}].id harus kebab-case dan unik`); else wid.add(w.id);
+      if (!str(w && w.label, 60)) bad(`${at}.spec.wadah[${i}].label wajib`);
+      if (w && w.bentuk != null && BENTUK.indexOf(w.bentuk) < 0) bad(`${at}.spec.wadah[${i}].bentuk harus salah satu: ${BENTUK.join(', ')}`);
+      if (w && w.tanda != null && !str(w.tanda, 80)) bad(`${at}.spec.wadah[${i}].tanda harus teks`);
+    });
+    spec.bahan.forEach((b, i) => {
+      if (!b || !isId(b.id) || bid.has(b.id)) bad(`${at}.spec.bahan[${i}].id harus kebab-case dan unik`); else bid.add(b.id);
+      if (!str(b && b.label, 80)) bad(`${at}.spec.bahan[${i}].label wajib`);
+      if (!b || !HEX.test(String(b.warna || ''))) bad(`${at}.spec.bahan[${i}].warna harus hex #rrggbb`);
+    });
+    spec.langkah.forEach((l, i) => {
+      const lt = `${at}.spec.langkah[${i}]`;
+      if (!l || typeof l !== 'object') return bad(`${lt} harus objek`);
+      if (!wid.has(l.wadah)) bad(`${lt}.wadah "${l.wadah}" tidak ada di daftar wadah`);
+      if (!bid.has(l.bahan)) bad(`${lt}.bahan "${l.bahan}" tidak ada di daftar bahan`);
+      if (!str(l.t, 300)) bad(`${lt}.t wajib (maks 300 karakter)`);
+      if (!str(l.kenapa, 400)) bad(`${lt}.kenapa wajib (maks 400 karakter)`);
+      if (l.jumlah != null && !str(l.jumlah, 60)) bad(`${lt}.jumlah harus teks (maks 60)`);
+      if (l.jeda != null && !str(l.jeda, 200)) bad(`${lt}.jeda harus teks (maks 200)`);
+      if (l.grup != null && !int(l.grup)) bad(`${lt}.grup harus bilangan bulat ≥ 0`);
+    });
+    // kelompok `grup` harus berurutan (tidak terpotong kelompok lain), supaya urutan antar kelompok tidak ambigu
+    const seen = []; let prev = null;
+    spec.langkah.forEach((l, i) => {
+      const k = l && l.grup != null ? 'g' + l.grup : '#' + i;
+      if (k !== prev) { if (seen.indexOf(k) >= 0) bad(`${at}.spec.langkah[${i}].grup ${l.grup} terpotong kelompok lain; satu grup harus berurutan`); seen.push(k); prev = k; }
+    });
+    // setiap bahan yang dipakai di wadah-nya hanya boleh satu kali per wadah (menghindari langkah ganda yang tak terbedakan)
+    const pair = new Set();
+    spec.langkah.forEach((l, i) => { const k = l && l.wadah + '|' + l.bahan; if (pair.has(k)) bad(`${at}.spec.langkah[${i}] menuang bahan yang sama ke wadah yang sama dua kali`); pair.add(k); });
+  } else if (j === 'urutkan') {
+    if (!arr(spec.langkah, 3, 14)) return bad(`${at}.spec.langkah harus 3-14 langkah`);
+    spec.langkah.forEach((l, i) => {
+      if (!l || !str(l.t, 300)) bad(`${at}.spec.langkah[${i}].t wajib (maks 300 karakter)`);
+      if (l && l.kenapa != null && !str(l.kenapa, 400)) bad(`${at}.spec.langkah[${i}].kenapa harus teks (maks 400)`);
+    });
+  } else if (j === 'pasangan') {
+    if (!arr(spec.pasangan, 2, 8)) return bad(`${at}.spec.pasangan harus 2-8 pasang`);
+    spec.pasangan.forEach((p, i) => { if (!p || !str(p.a, 200) || !str(p.b, 200)) bad(`${at}.spec.pasangan[${i}] butuh a dan b (teks)`); });
+  } else if (j === 'pohon') {
+    const sm = spec.simpul;
+    if (!sm || typeof sm !== 'object' || !str(spec.mulai, 40) || !sm[spec.mulai]) return bad(`${at}.spec.mulai harus menunjuk simpul yang ada`);
+    Object.keys(sm).forEach((id) => {
+      const n = sm[id];
+      if (!n || typeof n !== 'object') return bad(`${at}.spec.simpul.${id} harus objek`);
+      if (n.hasil != null) { if (!str(n.hasil, 200)) bad(`${at}.spec.simpul.${id}.hasil harus teks`); return; }
+      if (!str(n.tanya, 300)) bad(`${at}.spec.simpul.${id}.tanya wajib`);
+      if (!arr(n.opsi, 2, 6)) return bad(`${at}.spec.simpul.${id}.opsi harus 2-6 pilihan`);
+      n.opsi.forEach((o, i) => { if (!o || !str(o.t, 200) || !sm[o.ke]) bad(`${at}.spec.simpul.${id}.opsi[${i}] butuh t dan ke (simpul yang ada)`); });
+    });
+  } else if (j === 'banding') {
+    if (!arr(spec.panel, 2, 4)) return bad(`${at}.spec.panel harus 2-4 panel`);
+    spec.panel.forEach((p, i) => { if (!p || !str(p.judul, 80) || !arr(p.nilai, 1, 14) || !p.nilai.every((x) => typeof x === 'string')) bad(`${at}.spec.panel[${i}] butuh judul dan nilai (daftar teks)`); });
+    if (spec.baris != null && !(Array.isArray(spec.baris) && spec.baris.every((x) => typeof x === 'string'))) bad(`${at}.spec.baris harus daftar teks`);
+  } else if (j === 'alur') {
+    if (!arr(spec.langkah, 2, 16)) return bad(`${at}.spec.langkah harus 2-16 langkah`);
+    spec.langkah.forEach((l, i) => { if (!l || !str(l.t, 200)) bad(`${at}.spec.langkah[${i}].t wajib`); });
+  } else if (j === 'kalkulator') {
+    if (!arr(spec.input, 1, 6) || !spec.input.every((f) => f && /^[a-z][a-z0-9]{0,11}$/.test(String(f.k)) && str(f.l, 80) && typeof f.v === 'number')) return bad(`${at}.spec.input harus 1-6 isian {k, l, v(angka)}`);
+    if (!spec.hasil || !str(spec.hasil.l, 80) || !str(spec.hasil.f, 200)) bad(`${at}.spec.hasil butuh l dan f (rumus)`);
+    if (spec.langkah != null && !(arr(spec.langkah, 1, 8) && spec.langkah.every((l) => l && str(l.l, 120) && str(l.f, 200)))) bad(`${at}.spec.langkah harus daftar {l, f}`);
+  } else if (j === 'spot') {
+    if (!arr(spec.pilihan, 2, 10) || !spec.pilihan.every((p) => p && isId(p.id) && str(p.nama, 120))) return bad(`${at}.spec.pilihan harus 2-10 pilihan {id, nama}`);
+    if (!arr(spec.kasus, 1, 20)) return bad(`${at}.spec.kasus harus 1-20 foto`);
+    const ids = new Set(spec.pilihan.map((p) => p.id));
+    spec.kasus.forEach((k, i) => {
+      const kt = `${at}.spec.kasus[${i}]`;
+      if (!k || !GAMBAR.test(String(k.file || ''))) bad(`${kt}.file harus nama berkas .webp di gambar/`);
+      else if (images && !images.has(k.file)) bad(`${kt}.file "${k.file}" tidak ada di gambar/`);
+      if (!k || !ids.has(k.jawab)) bad(`${kt}.jawab harus id pilihan`);
+      if (!k || !arr(k.petunjuk, 1, 5) || !k.petunjuk.every((x) => str(x, 300))) bad(`${kt}.petunjuk harus 1-5 teks`);
+      if (!k || !str(k.penjelasan, 500)) bad(`${kt}.penjelasan wajib`);
+    });
+  }
 }
 
 /**
@@ -95,6 +190,7 @@ function validateModul(mod, folder, ctx) {
           if (KOTAK_JENIS.indexOf(b.jenis) < 0) bad(`${bt}.jenis harus salah satu: ${KOTAK_JENIS.join(', ')}`);
           if (!str(b.isi, 2000)) bad(`${bt}.isi wajib`);
         }
+        if (b.tipe === 'visual') validateVisual(b.spec, bt, bad, images);
       });
     });
   }
@@ -151,4 +247,4 @@ function summarize(mod, hasPoster) {
   };
 }
 
-module.exports = { ID, SOAL_ID, MEDIA_FILES, MAX_VIDEO_BYTES, KOTAK_JENIS, BLOK_TIPE, isId, isMediaFile, mediaType, safeModulImage, validateModul, summarize };
+module.exports = { VISUAL_JENIS, validateVisual, ID, SOAL_ID, MEDIA_FILES, MAX_VIDEO_BYTES, KOTAK_JENIS, BLOK_TIPE, isId, isMediaFile, mediaType, safeModulImage, validateModul, summarize };

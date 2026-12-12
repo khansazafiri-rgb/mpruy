@@ -95,6 +95,41 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Uji Rumpel-Leede",
+            "langkah": [
+              {
+                "t": "Pasang manset di lengan atas, tekanan antara sistol dan diastol (maksimal 100 mmHg).",
+                "kenapa": "Tekanan cukup membendung vena tanpa menutup arteri."
+              },
+              {
+                "t": "Pertahankan 5 menit.",
+                "kenapa": "Waktu stres kapiler yang baku."
+              },
+              {
+                "t": "Lepaskan manset.",
+                "kenapa": "Darah mengalir kembali; petekie tampak."
+              },
+              {
+                "t": "Hitung petekie pada daerah volar antebrachii, 5 cm distal dari fossa cubiti, dalam lingkaran Ø 5 cm.",
+                "kenapa": "Area baku supaya hasil dapat dibandingkan."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

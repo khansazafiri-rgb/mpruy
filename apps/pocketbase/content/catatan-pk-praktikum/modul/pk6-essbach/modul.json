@@ -118,6 +118,133 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Tabung Essbach: isi sampai tanda apa?",
+            "wadah": [
+              {
+                "id": "tabung",
+                "label": "Tabung Essbach",
+                "bentuk": "tabung",
+                "tanda": "tanda U dan R"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "urine",
+                "label": "Urine sampai tanda U",
+                "warna": "#e8d04a"
+              },
+              {
+                "id": "reagen",
+                "label": "Reagen Essbach sampai tanda R",
+                "warna": "#e6c84a"
+              },
+              {
+                "id": "benedict",
+                "label": "Reagen Benedict",
+                "warna": "#2f64b5"
+              },
+              {
+                "id": "asetat",
+                "label": "Asam asetat 6%",
+                "warna": "#f3f3d0"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "tabung",
+                "bahan": "urine",
+                "t": "Isi tabung Essbach dengan urine sampai **tanda U**.",
+                "kenapa": "Volume urine standar.",
+                "jumlah": "sampai tanda U"
+              },
+              {
+                "wadah": "tabung",
+                "bahan": "reagen",
+                "t": "Tambahkan **reagen Essbach sampai tanda R**.",
+                "kenapa": "Volume reagen standar.",
+                "jumlah": "sampai tanda R"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "kalkulator",
+            "judul": "Protein urine 24 jam (Essbach)",
+            "input": [
+              {
+                "k": "vol",
+                "l": "Volume urine 24 jam",
+                "v": 1.5,
+                "u": "L"
+              },
+              {
+                "k": "kons",
+                "l": "Hasil Essbach",
+                "v": 1,
+                "u": "g/L"
+              }
+            ],
+            "hasil": {
+              "l": "Protein urine 24 jam",
+              "f": "vol*kons",
+              "u": "g/24 jam",
+              "catatan": "Volume 24 jam (L) × hasil (g/L)."
+            }
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Tes Essbach",
+            "langkah": [
+              {
+                "t": "Kumpulkan urine 24 jam, ukur volumenya, aduk rata.",
+                "kenapa": "Ekskresi protein dihitung per 24 jam."
+              },
+              {
+                "t": "Pastikan urine jernih, asam (pH 6), tidak pekat; saring/atur pH dengan asam asetat bila perlu.",
+                "kenapa": "Syarat reaksi pikrat."
+              },
+              {
+                "t": "Isi tabung Essbach dengan urine sampai tanda U.",
+                "kenapa": "Volume urine standar."
+              },
+              {
+                "t": "Tambahkan reagen Essbach sampai tanda R.",
+                "kenapa": "Volume reagen standar."
+              },
+              {
+                "t": "Tutup gabus, balik 12 kali.",
+                "kenapa": "Mencampur tanpa membuat busa."
+              },
+              {
+                "t": "Diamkan tegak 24 jam, baca tinggi endapan (g/L).",
+                "kenapa": "Waktu endapan stabil."
+              },
+              {
+                "t": "Hitung: protein 24 jam = volume urine 24 jam (L) × hasil (g/L).",
+                "kenapa": "Menyetarakan dengan seluruh urine 24 jam."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

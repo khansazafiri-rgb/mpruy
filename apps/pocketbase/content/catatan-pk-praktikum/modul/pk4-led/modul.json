@@ -108,6 +108,142 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "LED Westergren: menyiapkan sampel",
+            "wadah": [
+              {
+                "id": "tabung",
+                "label": "Tabung pencampur",
+                "bentuk": "tabung"
+              },
+              {
+                "id": "pipet",
+                "label": "Pipet Westergren",
+                "bentuk": "pipet",
+                "tanda": "skala 0–200 mm"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "edta",
+                "label": "Darah EDTA 2 mL",
+                "warna": "#8e1822"
+              },
+              {
+                "id": "nacl",
+                "label": "NaCl 0,5 mL",
+                "warna": "#e6e6e6"
+              },
+              {
+                "id": "campur",
+                "label": "Campuran darah + NaCl (4 : 1)",
+                "warna": "#a5506f"
+              },
+              {
+                "id": "hcl",
+                "label": "HCl 0,1 N",
+                "warna": "#f2d57a"
+              },
+              {
+                "id": "giemsa",
+                "label": "Giemsa",
+                "warna": "#7a4f9e"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "tabung",
+                "bahan": "edta",
+                "t": "Masukkan **2 mL darah EDTA** ke tabung pencampur.",
+                "kenapa": "Rasio baku metode Westergren.",
+                "jumlah": "2 mL",
+                "grup": 1
+              },
+              {
+                "wadah": "tabung",
+                "bahan": "nacl",
+                "t": "Tambahkan **0,5 mL NaCl** (rasio darah : NaCl = 4 : 1).",
+                "kenapa": "Rasio baku metode Westergren.",
+                "jumlah": "0,5 mL",
+                "grup": 1
+              },
+              {
+                "wadah": "pipet",
+                "bahan": "campur",
+                "t": "Isi pipet Westergren sampai angka **0**.",
+                "kenapa": "Titik nol = awal pengukuran.",
+                "jumlah": "sampai angka 0"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan keadaan dengan efek pada LED",
+            "pasangan": [
+              {
+                "a": "Pipet miring",
+                "b": "LED ↑ (palsu)"
+              },
+              {
+                "a": "Antikoagulan berlebih",
+                "b": "LED ↓"
+              },
+              {
+                "a": "Darah > 2 jam",
+                "b": "LED ↓ (sferis, rouleaux terhambat)"
+              },
+              {
+                "a": "Infeksi / keradangan",
+                "b": "LED ↑"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Laju endap darah",
+            "langkah": [
+              {
+                "t": "Siapkan 2 mL darah EDTA + 0,5 mL NaCl (4 : 1).",
+                "kenapa": "Rasio baku metode Westergren."
+              },
+              {
+                "t": "Isi pipet Westergren sampai angka 0.",
+                "kenapa": "Titik nol = awal pengukuran."
+              },
+              {
+                "t": "Berdirikan tegak lurus di rak, suhu kamar.",
+                "kenapa": "Posisi miring dan suhu tinggi meningkatkan LED."
+              },
+              {
+                "t": "Baca tepat 1 jam.",
+                "kenapa": "LED adalah laju per jam; waktu bergeser = angka bergeser."
+              },
+              {
+                "t": "Yang dibaca: tinggi plasma jernih di bagian atas (mm).",
+                "kenapa": "Jarak turunnya batas eritrosit = LED."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

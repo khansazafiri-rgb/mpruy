@@ -113,6 +113,141 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Rapid test: sampel dan buffer ke kaset yang mana?",
+            "wadah": [
+              {
+                "id": "hiv",
+                "label": "Kaset HIV",
+                "bentuk": "slide"
+              },
+              {
+                "id": "hbs",
+                "label": "Kaset HBsAg",
+                "bentuk": "slide"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "sampel",
+                "label": "Sampel HIV (darah utuh/serum/plasma/kapiler)",
+                "warna": "#c0507a"
+              },
+              {
+                "id": "serum",
+                "label": "Serum atau plasma (HBsAg)",
+                "warna": "#f4e2b0"
+              },
+              {
+                "id": "buffer",
+                "label": "Buffer",
+                "warna": "#cfe8d5"
+              },
+              {
+                "id": "nacl",
+                "label": "NaCl 0,9%",
+                "warna": "#e6e6e6"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "hiv",
+                "bahan": "sampel",
+                "t": "**HIV**: teteskan 1 tetes **sampel** ke lubang sampel.",
+                "kenapa": "Volume sesuai kit.",
+                "jumlah": "1 tetes"
+              },
+              {
+                "wadah": "hiv",
+                "bahan": "buffer",
+                "t": "**HIV**: tambahkan 1 tetes **buffer**.",
+                "kenapa": "Volume sesuai kit.",
+                "jumlah": "1 tetes"
+              },
+              {
+                "wadah": "hbs",
+                "bahan": "serum",
+                "t": "**HBsAg**: teteskan 2–3 tetes **serum/plasma**.",
+                "kenapa": "Volume sesuai kit.",
+                "jumlah": "2–3 tetes"
+              },
+              {
+                "wadah": "hbs",
+                "bahan": "buffer",
+                "t": "**HBsAg**: tambahkan **buffer**.",
+                "kenapa": "Volume sesuai kit.",
+                "jumlah": "sesuai petunjuk kit"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan pola garis dengan hasil",
+            "pasangan": [
+              {
+                "a": "C dan T muncul",
+                "b": "Positif"
+              },
+              {
+                "a": "Hanya C muncul",
+                "b": "Negatif"
+              },
+              {
+                "a": "C tidak muncul",
+                "b": "Invalid"
+              },
+              {
+                "a": "HBsAg dibaca setelah > 15 menit",
+                "b": "Tidak boleh dibaca"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Rapid test HIV dan HBsAg",
+            "langkah": [
+              {
+                "t": "Siapkan kaset dan sampel; cek tanggal kedaluwarsa dan kondisi kaset.",
+                "kenapa": "Kaset rusak/kedaluwarsa menghasilkan hasil tidak valid."
+              },
+              {
+                "t": "HIV: 1 tetes sampel + 1 tetes buffer. HBsAg: 2–3 tetes serum/plasma + buffer.",
+                "kenapa": "Volume sesuai kit."
+              },
+              {
+                "t": "Tunggu dan baca pada 15 menit.",
+                "kenapa": "Terlalu cepat = belum selesai; terlalu lama (HBsAg > 15 menit) = tidak boleh dibaca."
+              },
+              {
+                "t": "Baca garis C dan T.",
+                "kenapa": "Interpretasi bergantung pada pola garis."
+              },
+              {
+                "t": "Tentukan: C + T = positif, C saja = negatif, tanpa C = invalid.",
+                "kenapa": "Tanpa C berarti tes tidak berjalan."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

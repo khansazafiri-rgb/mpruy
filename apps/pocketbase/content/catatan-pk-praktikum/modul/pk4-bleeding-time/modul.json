@@ -113,6 +113,78 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "kalkulator",
+            "judul": "Bleeding time Duke dari jumlah bercak",
+            "input": [
+              {
+                "k": "b",
+                "l": "Jumlah bercak darah di kertas saring",
+                "v": 6
+              }
+            ],
+            "langkah": [
+              {
+                "l": "Waktu dalam detik",
+                "f": "b*30",
+                "k": "dt",
+                "u": "detik",
+                "tampil": "bercak × 30 detik"
+              }
+            ],
+            "hasil": {
+              "l": "Bleeding time",
+              "f": "dt/60",
+              "u": "menit",
+              "catatan": "Normal 1–3 menit."
+            }
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Bleeding time",
+            "langkah": [
+              {
+                "t": "Desinfeksi cuping telinga (lobulus auricularis) dengan alkohol 70%; bebaskan dari perhiasan/rambut.",
+                "kenapa": "Mencegah infeksi dan gangguan aliran."
+              },
+              {
+                "t": "Tegangkan cuping, tusuk dengan lancet steril, tegak lurus pada tepi bawah cuping.",
+                "kenapa": "Luka standar."
+              },
+              {
+                "t": "Nyalakan stopwatch saat darah pertama muncul.",
+                "kenapa": "Titik awal pengukuran."
+              },
+              {
+                "t": "Setiap 30 detik, serap tetes darah dengan kertas saring tanpa menyentuh kulit.",
+                "kenapa": "Kulit tersentuh = menghambat pembentukan sumbat."
+              },
+              {
+                "t": "Berhenti saat tidak ada bercak baru.",
+                "kenapa": "Perdarahan sudah berhenti."
+              },
+              {
+                "t": "Hitung jumlah bercak × 30 detik.",
+                "kenapa": "Cara praktis menghitung masa perdarahan."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

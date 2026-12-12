@@ -4,7 +4,7 @@ Bagian **Praktikum** di Catatan Patologi Klinik (FK Universitas Airlangga, `/cat
 yang berisi foto. Tiap **modul** PK berisi, berurutan di satu halaman:
 
 1. **Video** praktikum (diputar langsung di halaman; ada tombol lompat ke menit tertentu dari materi),
-2. **Materi pembahasan** di bawah video (teks, gambar, tabel, kotak),
+2. **Materi pembahasan** di bawah video (teks, gambar, tabel, kotak, visual interaktif),
 3. **Post-test** (soal pilihan ganda dengan kunci + pembahasan, skor tersimpan di akun),
 4. **Flashcard** (kartu balik, tandai hafal).
 
@@ -79,6 +79,11 @@ Setiap bagian: `{ "id": "kebab-case unik", "judul": "...", "detik": 95?, "blok":
   (`ffmpeg -i foto.png -c:v libwebp -quality 82 gambar/nama.webp`). Boleh tambah `"w"` dan `"h"` (piksel) agar tata letak tidak melompat. Bisa diperbesar.
 - `{ "tipe": "tabel", "judul": "...", "kolom": ["A", "B"], "baris": [["...", "..."]] }`: jumlah sel tiap baris = jumlah kolom; sel boleh pakai **tebal**/*miring*.
 - `{ "tipe": "kotak", "jenis": "intuisi|mikroskop|klinis|ujian", "isi": "..." }`: kotak berwarna (💡 Intuisi, 🔬 Yang tampak di mikroskop, 🩺 Klinis, ⭐ Poin ujian).
+- `{ "tipe": "visual", "spec": { "jenis": "...", "judul": "...", ... } }`: latihan interaktif. `jenis`:
+  - `racik`: tabung/pipet/gelas/slide bertahap. `wadah` (1–6, `bentuk` tabung|pipet|gelas|slide), `bahan` (`warna` hex `#rrggbb`), `langkah` (2–24, urut: `{wadah, bahan, t, kenapa, jumlah?, jeda?, grup?}`). Langkah ber-`grup` sama boleh dikerjakan dalam urutan bebas; antar grup tetap berurutan. Mahasiswa bisa *Lihat urutannya* atau *Coba sendiri* (apa yang dituang dulu, kedua, ketiga).
+  - `urutkan`: `langkah` 3–14 `{t, kenapa?}`; mahasiswa mengetuk dalam urutan benar.
+  - `pasangan` (`pasangan:[{a,b}]`), `pohon` (`mulai`, `simpul`), `banding` (`panel`, `baris`), `alur`, `kalkulator` (`input`, `langkah?`, `hasil`), `spot` (foto di `gambar/` + `pilihan` + `kasus`).
+  Spesifikasi diperiksa `validateVisual` di `praktikumVideoCore.js`; modul yang gagal tidak ditampilkan.
 
 ### `posttest.soal[]`
 

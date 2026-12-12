@@ -122,6 +122,120 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Tabung Sahli: apa yang dimasukkan dulu?",
+            "wadah": [
+              {
+                "id": "tabung",
+                "label": "Tabung Sahli",
+                "bentuk": "tabung",
+                "tanda": "tanda 2 g%"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "hcl",
+                "label": "HCl 0,1 N",
+                "warna": "#f2d57a"
+              },
+              {
+                "id": "darah",
+                "label": "Darah 20 µL",
+                "warna": "#b3202a"
+              },
+              {
+                "id": "aq",
+                "label": "Aquadest",
+                "warna": "#bfe3f2"
+              },
+              {
+                "id": "nacl",
+                "label": "NaCl 0,9%",
+                "warna": "#e6e6e6"
+              },
+              {
+                "id": "turk",
+                "label": "Larutan Turk",
+                "warna": "#b9a6d6"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "tabung",
+                "bahan": "hcl",
+                "t": "Isi tabung Sahli dengan HCl 0,1 N **sampai tanda 2 g%**.",
+                "kenapa": "Volume dasar pengenceran harus tepat karena skala dikalibrasi untuk volume itu.",
+                "jumlah": "sampai tanda 2 g%"
+              },
+              {
+                "wadah": "tabung",
+                "bahan": "darah",
+                "t": "Tiup darah ke dalam tabung, bilas pipet beberapa kali dengan HCl di tabung.",
+                "kenapa": "Semua darah harus masuk.",
+                "jumlah": "20 µL",
+                "jeda": "Darah dihisap tepat sampai tanda 20 µL, lalu bagian luar pipet dibersihkan."
+              },
+              {
+                "wadah": "tabung",
+                "bahan": "aq",
+                "t": "Encerkan dengan **aquadest** sedikit demi sedikit sambil diaduk sampai warna = gelas standar.",
+                "kenapa": "Menurunkan kepekatan warna sampai sama dengan pembanding.",
+                "jumlah": "sedikit demi sedikit",
+                "jeda": "Campur rata lalu diamkan 10 menit."
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Kadar hemoglobin metode Sahli",
+            "langkah": [
+              {
+                "t": "Isi tabung Sahli dengan HCl 0,1 N sampai tanda 2 g%.",
+                "kenapa": "Volume dasar pengenceran harus tepat karena skala dikalibrasi untuk volume itu."
+              },
+              {
+                "t": "Hisap darah (kapiler atau EDTA) tepat sampai tanda 20 µL; bersihkan darah di luar pipet.",
+                "kenapa": "Darah yang menempel di luar pipet menambah volume palsu."
+              },
+              {
+                "t": "Tiup darah ke dalam tabung, bilas pipet beberapa kali dengan HCl di tabung.",
+                "kenapa": "Semua darah harus masuk."
+              },
+              {
+                "t": "Campur rata, diamkan 10 menit.",
+                "kenapa": "Waktu untuk Hb benar-benar berubah menjadi hematin asam."
+              },
+              {
+                "t": "Encerkan dengan aquadest sedikit demi sedikit sambil diaduk sampai warna = gelas standar.",
+                "kenapa": "Menurunkan kepekatan warna sampai sama dengan pembanding."
+              },
+              {
+                "t": "Baca skala tepat setinggi meniskus cekung.",
+                "kenapa": "Pembacaan di tempat lain menggeser angka."
+              },
+              {
+                "t": "Kalikan angka terbaca dengan faktor koreksi alat.",
+                "kenapa": "Warna gelas standar bergeser seiring waktu; faktor koreksi menyetarakan dengan metode rujukan."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

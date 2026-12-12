@@ -104,6 +104,45 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Hitung jenis leukosit",
+            "langkah": [
+              {
+                "t": "Pasang objektif 100× dengan minyak imersi pada counting area (daerah tipis).",
+                "kenapa": "Di daerah tebal sel menumpuk dan sulit dikenali."
+              },
+              {
+                "t": "Mulai dari satu tepi, geser sampai tepi lain, pindah 2–3 lapang pandang, lalu kembali (zig-zag).",
+                "kenapa": "Menyisir merata dan tidak menghitung sel yang sama dua kali."
+              },
+              {
+                "t": "Identifikasi dan hitung minimal 100 leukosit.",
+                "kenapa": "Sampel 100 sel membuat jumlah = persen."
+              },
+              {
+                "t": "Kelompokkan: eosinofil, basofil, neutrofil batang (stab), neutrofil segmen, limfosit, monosit.",
+                "kenapa": "Enam jenis standar."
+              },
+              {
+                "t": "Laporkan Eos / Baso / Stab / Segm / Limfo / Mono dan simpulkan.",
+                "kenapa": "Dibandingkan rujukan: eosinofilia, limfositosis, monositopenia, shift to the left, dll."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

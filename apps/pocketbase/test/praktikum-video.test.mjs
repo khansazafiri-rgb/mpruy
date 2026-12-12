@@ -88,3 +88,50 @@ for (const d of dirs) {
   });
 }
 test('nomor urut modul unik', () => { assert.equal(new Set(nos).size, nos.length, `no dobel: ${nos}`); });
+
+// ---- blok "visual" interaktif (racik tabung bertahap, urutkan, pasangan, pohon, banding, alur, kalkulator, spot) ----
+const racik = () => ({
+  jenis: 'racik', judul: 'Isi tabung Sahli',
+  wadah: [{ id: 'tabung', label: 'Tabung Sahli' }],
+  bahan: [{ id: 'hcl', label: 'HCl 0,1 N', warna: '#f2d57a' }, { id: 'darah', label: 'Darah 20 µL', warna: '#b3202a' }],
+  langkah: [{ wadah: 'tabung', bahan: 'hcl', t: 'Isi HCl.', kenapa: 'Melisiskan eritrosit.' }, { wadah: 'tabung', bahan: 'darah', t: 'Tambah darah.', kenapa: 'Sampel.', jeda: 'Bilas pipet.' }],
+});
+const withVisual = (spec) => { const m = clone(tpl()); m.materi[0].blok.push({ tipe: 'visual', spec }); return pv.validateModul(m, 'contoh-modul', FULL).join(' | '); };
+
+test('visual racik: spesifikasi sah lolos; rujukan, warna, kelompok, dan duplikat ditolak', () => {
+  assert.equal(withVisual(racik()), '');
+  const bad = (mut) => { const s = racik(); mut(s); return withVisual(s); };
+  assert.match(bad((s) => { s.langkah[0].wadah = 'tidak-ada'; }), /tidak ada di daftar wadah/);
+  assert.match(bad((s) => { s.langkah[1].bahan = 'x'; }), /tidak ada di daftar bahan/);
+  assert.match(bad((s) => { s.bahan[0].warna = 'kuning'; }), /warna harus hex/);
+  assert.match(bad((s) => { s.wadah[0].bentuk = 'kotak'; }), /bentuk harus/);
+  assert.match(bad((s) => { s.langkah[1].kenapa = ''; }), /kenapa wajib/);
+  assert.match(bad((s) => { s.langkah = [s.langkah[0]]; }), /2-24 langkah/);
+  assert.match(bad((s) => { s.langkah[1] = { ...s.langkah[0] }; }), /dua kali/);
+  assert.match(bad((s) => { s.bahan.push({ id: 'hcl', label: 'x', warna: '#ffffff' }); }), /unik/);
+  // grup yang terpotong kelompok lain
+  assert.match(bad((s) => { s.wadah.push({ id: 'b', label: 'B' }); s.langkah = [{ wadah: 'tabung', bahan: 'hcl', grup: 1, t: 'a', kenapa: 'k' }, { wadah: 'tabung', bahan: 'darah', grup: 2, t: 'b', kenapa: 'k' }, { wadah: 'b', bahan: 'hcl', grup: 1, t: 'c', kenapa: 'k' }]; }), /terpotong/);
+  assert.equal(bad((s) => { s.wadah.push({ id: 'b', label: 'B', bentuk: 'slide' }); s.langkah = [{ wadah: 'tabung', bahan: 'hcl', grup: 1, t: 'a', kenapa: 'k' }, { wadah: 'b', bahan: 'hcl', grup: 1, t: 'b', kenapa: 'k' }, { wadah: 'tabung', bahan: 'darah', grup: 2, t: 'c', kenapa: 'k' }]; }), '');
+});
+
+test('visual lain: jenis tak dikenal, urutkan, pasangan, pohon, banding, alur, kalkulator, spot', () => {
+  assert.match(withVisual({ jenis: 'game', judul: 'x' }), /spec\.jenis harus/);
+  assert.match(withVisual('teks'), /spec harus objek/);
+  assert.equal(withVisual({ jenis: 'urutkan', judul: 'U', langkah: [{ t: 'a' }, { t: 'b' }, { t: 'c', kenapa: 'k' }] }), '');
+  assert.match(withVisual({ jenis: 'urutkan', judul: 'U', langkah: [{ t: 'a' }, { t: 'b' }] }), /3-14 langkah/);
+  assert.equal(withVisual({ jenis: 'pasangan', judul: 'P', pasangan: [{ a: 'x', b: 'y' }, { a: 'z', b: 'w' }] }), '');
+  assert.match(withVisual({ jenis: 'pasangan', judul: 'P', pasangan: [{ a: 'x' }, { a: 'z', b: 'w' }] }), /butuh a dan b/);
+  const pohon = { jenis: 'pohon', judul: 'T', mulai: 'q', simpul: { q: { tanya: 'Jernih?', opsi: [{ t: 'Ya', ke: 'neg' }, { t: 'Tidak', ke: 'pos' }] }, neg: { hasil: 'Negatif' }, pos: { hasil: 'Positif' } } };
+  assert.equal(withVisual(pohon), '');
+  pohon.simpul.q.opsi[1].ke = 'hilang';
+  assert.match(withVisual(pohon), /simpul yang ada/);
+  assert.equal(withVisual({ jenis: 'banding', judul: 'B', baris: ['a'], panel: [{ judul: 'P1', nilai: ['x'] }, { judul: 'P2', nilai: ['y'] }] }), '');
+  assert.match(withVisual({ jenis: 'banding', judul: 'B', panel: [{ judul: 'P1', nilai: ['x'] }] }), /2-4 panel/);
+  assert.equal(withVisual({ jenis: 'alur', judul: 'A', langkah: [{ t: 'a' }, { t: 'b', d: 'detail' }] }), '');
+  assert.equal(withVisual({ jenis: 'kalkulator', judul: 'K', input: [{ k: 'n', l: 'Jumlah', v: 40 }], langkah: [{ l: 'Per mm³', f: 'n/0.4' }], hasil: { l: 'Hasil', f: 'n*50' } }), '');
+  assert.match(withVisual({ jenis: 'kalkulator', judul: 'K', input: [{ k: 'N!', l: 'Jumlah', v: 40 }], hasil: { l: 'Hasil', f: 'n' } }), /isian/);
+  const spot = { jenis: 'spot', judul: 'S', pilihan: [{ id: 'a', nama: 'A' }, { id: 'b', nama: 'B' }], kasus: [{ file: 'contoh.webp', jawab: 'a', petunjuk: ['h1'], penjelasan: 'p' }] };
+  assert.equal(withVisual(spot), '');
+  spot.kasus[0].file = 'tidak-ada.webp';
+  assert.match(withVisual(spot), /tidak ada di gambar/);
+});

@@ -148,6 +148,188 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Menyimpulkan dan galeri gambar ujian: Urutkan langkah kerja: Menyimpulkan dan galeri gambar ujian",
+            "langkah": [
+              {
+                "t": "Sebut mutu sediaan.",
+                "kenapa": "Menandai hasil layak dipercaya."
+              },
+              {
+                "t": "Sebut eritrosit: ukuran, warna, bentuk khusus, inklusi.",
+                "kenapa": "Inti dari banyak kesimpulan anemia."
+              },
+              {
+                "t": "Sebut leukosit: jumlah (kesan), sel imatur, inklusi.",
+                "kenapa": "Membedakan infeksi/leukemia."
+              },
+              {
+                "t": "Sebut trombosit: jumlah dan morfologi.",
+                "kenapa": "Melengkapi gambaran."
+              },
+              {
+                "t": "Tutup dengan kesimpulan satu kalimat.",
+                "kenapa": "Penguji menilai kemampuan merangkum."
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "spot",
+            "judul": "Spot test: tebak gambaran apusan",
+            "pilihan": [
+              {
+                "id": "normal",
+                "nama": "Darah tepi normal"
+              },
+              {
+                "id": "ahm",
+                "nama": "Anemia hipokromik mikrositik dengan anisopoikilositosis"
+              },
+              {
+                "id": "metamielosit",
+                "nama": "Metamielosit (leukosit imatur)"
+              },
+              {
+                "id": "limfosit-atipik",
+                "nama": "Limfosit atipik"
+              },
+              {
+                "id": "aml-m4",
+                "nama": "AML M4 (monoblas)"
+              },
+              {
+                "id": "aml-m2",
+                "nama": "AML M2 (mieloblas dengan Auer rod)"
+              },
+              {
+                "id": "cml",
+                "nama": "CML (semua tahap maturasi seri mieloid)"
+              },
+              {
+                "id": "all",
+                "nama": "ALL (limfoblas)"
+              }
+            ],
+            "kasus": [
+              {
+                "file": "normal.webp",
+                "jawab": "normal",
+                "petunjuk": [
+                  "Eritrosit: ukuran seragam, central pallor ±⅓ diameter.",
+                  "Leukosit: ada neutrofil segmen dan limfosit tampak matang.",
+                  "Tidak ada sel muda, tidak ada bentuk aneh."
+                ],
+                "penjelasan": "Eritrosit normokromik normositik dengan central pallor jelas, leukosit matang, tanpa sel abnormal → darah tepi normal."
+              },
+              {
+                "file": "anemia-1.webp",
+                "jawab": "ahm",
+                "petunjuk": [
+                  "Eritrosit tampak pucat dengan central pallor melebar (hipokromik) dan lebih kecil dari normal (mikrositik).",
+                  "Ukuran dan bentuk sel bervariasi (anisopoikilositosis).",
+                  "Slide dosen menandai fragmentosit pada gambar ini."
+                ],
+                "penjelasan": "Eritrosit mikrositik hipokromik dengan anisopoikilositosis → anemia hipokromik mikrositik."
+              },
+              {
+                "file": "anemia-2.webp",
+                "jawab": "ahm",
+                "petunjuk": [
+                  "Eritrosit pucat dan kecil (hipokromik mikrositik).",
+                  "Terlihat sferosit, ovalosit, dan fragmentosit.",
+                  "Satu neutrofil segmen tampak di dasar gambar."
+                ],
+                "penjelasan": "Anemia hipokromik mikrositik dengan anisopoikilositosis (sferosit, ovalosit, fragmentosit, neutrofil segmen)."
+              },
+              {
+                "file": "anemia-3.webp",
+                "jawab": "ahm",
+                "petunjuk": [
+                  "Eritrosit pucat, ukuran dan bentuk bervariasi.",
+                  "Slide dosen menandai satu limfosit (sel kecil gelap di tengah) sebagai pembanding.",
+                  "Cari sel target dan sel berbentuk tetesan air mata (tear drop)."
+                ],
+                "penjelasan": "Ada sel target dan tear drop di latar eritrosit hipokromik mikrositik → anemia hipokromik mikrositik anisopoikilositosis."
+              },
+              {
+                "file": "metamielosit.webp",
+                "jawab": "metamielosit",
+                "petunjuk": [
+                  "Satu leukosit besar di tengah gambar dengan inti berlekuk (seperti ginjal), belum bersegmen.",
+                  "Latar eritrosit dengan bentuk bervariasi.",
+                  "Slide dosen menandai sel ini sebagai metamielosit (leukosit imatur seri neutrofil)."
+                ],
+                "penjelasan": "Leukosit dengan inti berlekuk dan belum bersegmen = metamielosit, leukosit imatur seri neutrofil (immature granulocyte)."
+              },
+              {
+                "file": "limfosit-atipik.webp",
+                "jawab": "limfosit-atipik",
+                "petunjuk": [
+                  "Satu leukosit besar dengan sitoplasma luas berwarna biru pucat.",
+                  "Inti besar dan tidak beraturan (berlekuk), bukan bulat rapi seperti limfosit kecil.",
+                  "Konteks klasik: infeksi virus (bentuk plasmasitoid atau monositoid)."
+                ],
+                "penjelasan": "Limfosit besar bersitoplasma luas dengan inti tidak beraturan = limfosit atipik (plasmasitoid/monositoid), khas infeksi virus."
+              },
+              {
+                "file": "aml-m4.webp",
+                "jawab": "aml-m4",
+                "petunjuk": [
+                  "Banyak sel besar dengan inti besar yang berlekuk atau berlipat.",
+                  "Sitoplasma kebiruan dan cukup luas.",
+                  "Slide dosen menandai monoblas, promonosit, dan monosit pada gambar ini."
+                ],
+                "penjelasan": "Monoblas, promonosit, dan monosit pada latar eritrosit → AML M4 (monoblas)."
+              },
+              {
+                "file": "aml-m2.webp",
+                "jawab": "aml-m2",
+                "petunjuk": [
+                  "Satu sel besar di bagian bawah gambar dengan inti bulat besar di antara eritrosit.",
+                  "Slide dosen menandai sel ini sebagai mieloblas dengan Auer rod positif.",
+                  "Auer rod adalah batang merah-ungu (agregat lisosom). Di foto kecil ini sulit terlihat, jadi andalkan keterangan slide dosen."
+                ],
+                "penjelasan": "Mieloblas dengan Auer rod = AML M2."
+              },
+              {
+                "file": "cml.webp",
+                "jawab": "cml",
+                "petunjuk": [
+                  "Sangat banyak leukosit pada satu lapang pandang.",
+                  "Ada semua tahap kematangan seri mieloid: mieloblas → promielosit → mielosit → metamielosit → stab → segmen.",
+                  "Spektrum kematangan lengkap, bukan hanya sel muda."
+                ],
+                "penjelasan": "Semua tahap maturasi seri mieloid pada satu apusan = CML."
+              },
+              {
+                "file": "all.webp",
+                "jawab": "all",
+                "petunjuk": [
+                  "Beberapa sel dengan inti bulat besar dan sitoplasma sedikit, lebih besar daripada limfosit matang di sekitarnya.",
+                  "Slide dosen menandai limfoblas, prolimfosit, dan limfosit matang pada gambar ini.",
+                  "Limfosit matang yang kecil dipakai sebagai pembanding ukuran."
+                ],
+                "penjelasan": "Limfoblas (dan prolimfosit) di antara limfosit matang = ALL."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "galeri-hasil",
       "judul": "Menyimpulkan dan galeri gambar ujian: Membaca dan menafsirkan hasil",
       "blok": [
@@ -222,7 +404,7 @@
           "file": "anemia-1.webp",
           "alt": "Foto apusan darah tepi: Anemia hipokromik mikrositik dengan anisopoikilositosis",
           "caption": "Anemia hipokromik mikrositik dengan anisopoikilositosis",
-          "lihat": "Eritrosit lebih kecil dari inti limfosit kecil dan tampak pucat. · Central pallor melebar, ukuran dan bentuk bervariasi. · Ada sel target / ovalosit / tear drop.",
+          "lihat": "Eritrosit tampak pucat dengan central pallor melebar (hipokromik) dan lebih kecil dari normal (mikrositik). · Ukuran dan bentuk sel bervariasi (anisopoikilositosis). · Slide dosen menandai fragmentosit pada gambar ini.",
           "w": 720,
           "h": 689
         },
@@ -248,7 +430,7 @@
           "file": "anemia-3.webp",
           "alt": "Foto apusan darah tepi: Anemia hipokromik mikrositik dengan anisopoikilositosis",
           "caption": "Anemia hipokromik mikrositik dengan anisopoikilositosis",
-          "lihat": "Eritrosit hipokromik, ukuran bervariasi. · Cari sel dengan titik gelap di tengah (sasaran tembak). · Cari sel berbentuk tetesan air mata.",
+          "lihat": "Eritrosit pucat, ukuran dan bentuk bervariasi. · Slide dosen menandai satu limfosit (sel kecil gelap di tengah) sebagai pembanding. · Cari sel target dan sel berbentuk tetesan air mata (tear drop).",
           "w": 550,
           "h": 463
         },
@@ -261,33 +443,33 @@
           "file": "metamielosit.webp",
           "alt": "Foto apusan darah tepi: Metamielosit (leukosit imatur)",
           "caption": "Metamielosit (leukosit imatur)",
-          "lihat": "Latar: eritrosit hipokromik dengan bentuk bervariasi. · Satu leukosit besar di tengah dengan inti berlekuk seperti ginjal. · Sitoplasma sudah berbutir, inti belum bersegmen.",
+          "lihat": "Satu leukosit besar di tengah gambar dengan inti berlekuk (seperti ginjal), belum bersegmen. · Latar eritrosit dengan bentuk bervariasi. · Slide dosen menandai sel ini sebagai metamielosit (leukosit imatur seri neutrofil).",
           "w": 640,
           "h": 512
         },
         {
           "tipe": "teks",
-          "isi": "Inti berlekuk (tapal kuda/ginjal) tanpa nukleolus = metamielosit, leukosit imatur seri neutrofil (immature granulocyte)."
+          "isi": "Leukosit dengan inti berlekuk dan belum bersegmen = metamielosit, leukosit imatur seri neutrofil (immature granulocyte)."
         },
         {
           "tipe": "gambar",
           "file": "limfosit-atipik.webp",
           "alt": "Foto apusan darah tepi: Limfosit atipik",
           "caption": "Limfosit atipik",
-          "lihat": "Latar: eritrosit hipokromik. · Satu leukosit besar dengan inti bulat dan sitoplasma luas, biru, tepi 'menyesuaikan' eritrosit di sekitarnya. · Konteks klasik: infeksi virus.",
+          "lihat": "Satu leukosit besar dengan sitoplasma luas berwarna biru pucat. · Inti besar dan tidak beraturan (berlekuk), bukan bulat rapi seperti limfosit kecil. · Konteks klasik: infeksi virus (bentuk plasmasitoid atau monositoid).",
           "w": 640,
           "h": 512
         },
         {
           "tipe": "teks",
-          "isi": "Limfosit besar bersitoplasma luas dan tepi tidak teratur = limfosit atipik (plasmasitoid/monositoid), khas infeksi virus."
+          "isi": "Limfosit besar bersitoplasma luas dengan inti tidak beraturan = limfosit atipik (plasmasitoid/monositoid), khas infeksi virus."
         },
         {
           "tipe": "gambar",
           "file": "aml-m4.webp",
           "alt": "Foto apusan darah tepi: AML M4 (monoblas)",
           "caption": "AML M4 (monoblas)",
-          "lihat": "Banyak sel besar dengan inti besar berlekuk/lipatan halus. · Sitoplasma kebiruan luas. · Ada sel dengan inti seperti otak/berlipat (monosit/promonosit).",
+          "lihat": "Banyak sel besar dengan inti besar yang berlekuk atau berlipat. · Sitoplasma kebiruan dan cukup luas. · Slide dosen menandai monoblas, promonosit, dan monosit pada gambar ini.",
           "w": 720,
           "h": 576
         },
@@ -300,7 +482,7 @@
           "file": "aml-m2.webp",
           "alt": "Foto apusan darah tepi: AML M2 (mieloblas dengan Auer rod)",
           "caption": "AML M2 (mieloblas dengan Auer rod)",
-          "lihat": "Satu sel besar dengan inti bulat, kromatin halus, nukleolus. · Di sitoplasma ada batang merah-ungu tipis. · Batang itu adalah agregat lisosom.",
+          "lihat": "Satu sel besar di bagian bawah gambar dengan inti bulat besar di antara eritrosit. · Slide dosen menandai sel ini sebagai mieloblas dengan Auer rod positif. · Auer rod adalah batang merah-ungu (agregat lisosom). Di foto kecil ini sulit terlihat, jadi andalkan keterangan slide dosen.",
           "w": 640,
           "h": 480
         },
@@ -326,7 +508,7 @@
           "file": "all.webp",
           "alt": "Foto apusan darah tepi: ALL (limfoblas)",
           "caption": "ALL (limfoblas)",
-          "lihat": "Beberapa sel besar dengan inti bulat, kromatin halus, nukleolus. · Sitoplasma sedikit, kebiruan. · Ada limfosit matang kecil di sekitarnya sebagai pembanding.",
+          "lihat": "Beberapa sel dengan inti bulat besar dan sitoplasma sedikit, lebih besar daripada limfosit matang di sekitarnya. · Slide dosen menandai limfoblas, prolimfosit, dan limfosit matang pada gambar ini. · Limfosit matang yang kecil dipakai sebagai pembanding ukuran.",
           "w": 720,
           "h": 716
         },
