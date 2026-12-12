@@ -108,6 +108,70 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan penyebab keruh dengan cirinya",
+            "pasangan": [
+              {
+                "a": "Fosfat amorf",
+                "b": "Putih; hilang dengan asam"
+              },
+              {
+                "a": "Urat amorf",
+                "b": "Kuning-cokelat; hilang dengan pemanasan"
+              },
+              {
+                "a": "Nanah",
+                "b": "Putih susu; hilang bila disaring"
+              },
+              {
+                "a": "Bakteri",
+                "b": "Tetap keruh walau disaring"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Pemeriksaan makroskopis urine",
+            "langkah": [
+              {
+                "t": "Ukur/catat volume (normal 1200–1500 mL/24 jam).",
+                "kenapa": "Dipengaruhi luas permukaan tubuh, asupan cairan, kelembapan."
+              },
+              {
+                "t": "Nilai bau (normal samar aromatik).",
+                "kenapa": "Bau abnormal bisa petunjuk (infeksi, keton, dll.)."
+              },
+              {
+                "t": "Kocok dan lihat buih: putih normal; mudah berbuih = protein; buih kuning = bilirubin.",
+                "kenapa": "Buih mencerminkan tegangan permukaan urine."
+              },
+              {
+                "t": "Warna: isi tabung ¾, lihat miring dengan cahaya tembus.",
+                "kenapa": "Lapisan cairan 7–10 cm dengan cahaya tembus."
+              },
+              {
+                "t": "Kejernihan: jernih (normal) atau keruh; bila keruh, tentukan penyebabnya.",
+                "kenapa": "Penyebab keruh menentukan kelanjutan pemeriksaan."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

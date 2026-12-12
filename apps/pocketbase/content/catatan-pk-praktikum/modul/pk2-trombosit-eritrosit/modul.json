@@ -119,6 +119,263 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Eritrosit: urutan di pipet Thoma",
+            "wadah": [
+              {
+                "id": "pipet",
+                "label": "Pipet Thoma eritrosit",
+                "bentuk": "pipet"
+              },
+              {
+                "id": "kamar",
+                "label": "Kamar hitung Neubauer",
+                "bentuk": "slide"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "darah",
+                "label": "Darah",
+                "warna": "#b3202a"
+              },
+              {
+                "id": "hayem",
+                "label": "Larutan Hayem",
+                "warna": "#e8c9a4"
+              },
+              {
+                "id": "rees",
+                "label": "Larutan Rees-Ecker",
+                "warna": "#9fd6c2"
+              },
+              {
+                "id": "turk",
+                "label": "Larutan Turk",
+                "warna": "#b9a6d6"
+              },
+              {
+                "id": "campur",
+                "label": "Campuran dalam pipet",
+                "warna": "#a5506f"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "pipet",
+                "bahan": "darah",
+                "t": "Hisap darah dengan pipet Thoma sampai tanda **0,5**.",
+                "kenapa": "Mengambil 1 bagian darah.",
+                "jumlah": "sampai tanda 0,5"
+              },
+              {
+                "wadah": "pipet",
+                "bahan": "hayem",
+                "t": "Hisap larutan **Hayem** sampai tanda 101.",
+                "kenapa": "Pengenceran **200×** (0,5 darah : 100 pengencer).",
+                "jumlah": "sampai tanda 101"
+              },
+              {
+                "wadah": "kamar",
+                "bahan": "campur",
+                "t": "Teteskan lewat tepi gelas penutup; biarkan sel mengendap.",
+                "kenapa": "Sel berada satu bidang.",
+                "jeda": "Campur rata di bagian bulat pipet, buang beberapa tetes pertama."
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Trombosit: urutan di pipet Thoma",
+            "wadah": [
+              {
+                "id": "pipet",
+                "label": "Pipet Thoma trombosit",
+                "bentuk": "pipet"
+              },
+              {
+                "id": "kamar",
+                "label": "Kamar hitung Neubauer",
+                "bentuk": "slide"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "darah",
+                "label": "Darah",
+                "warna": "#b3202a"
+              },
+              {
+                "id": "hayem",
+                "label": "Larutan Hayem",
+                "warna": "#e8c9a4"
+              },
+              {
+                "id": "rees",
+                "label": "Larutan Rees-Ecker",
+                "warna": "#9fd6c2"
+              },
+              {
+                "id": "turk",
+                "label": "Larutan Turk",
+                "warna": "#b9a6d6"
+              },
+              {
+                "id": "campur",
+                "label": "Campuran dalam pipet",
+                "warna": "#a5506f"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "pipet",
+                "bahan": "darah",
+                "t": "Hisap darah dengan pipet Thoma sampai tanda **0,5**.",
+                "kenapa": "Mengambil 1 bagian darah.",
+                "jumlah": "sampai tanda 0,5"
+              },
+              {
+                "wadah": "pipet",
+                "bahan": "rees",
+                "t": "Hisap larutan **Rees-Ecker** sampai tanda 101.",
+                "kenapa": "Pengenceran **200×** (0,5 darah : 100 pengencer).",
+                "jumlah": "sampai tanda 101"
+              },
+              {
+                "wadah": "kamar",
+                "bahan": "campur",
+                "t": "Teteskan lewat tepi gelas penutup; biarkan sel mengendap.",
+                "kenapa": "Sel berada satu bidang.",
+                "jeda": "Campur rata di bagian bulat pipet, buang beberapa tetes pertama."
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "kalkulator",
+            "judul": "Hitung trombosit per mm³",
+            "input": [
+              {
+                "k": "n",
+                "l": "Jumlah trombosit di 4 kotak W",
+                "v": 300,
+                "u": "sel"
+              }
+            ],
+            "langkah": [
+              {
+                "l": "Volume 4 kotak W",
+                "f": "4*0.1",
+                "k": "vol",
+                "u": "mm³",
+                "tampil": "4 kotak × 1 mm² × 0,1 mm"
+              },
+              {
+                "l": "Sel per mm³ di kamar hitung",
+                "f": "n/vol",
+                "k": "per",
+                "u": "sel/mm³"
+              }
+            ],
+            "hasil": {
+              "l": "Trombosit per mm³ darah",
+              "f": "per*200",
+              "u": "/mm³",
+              "catatan": "Pengenceran 200× (Rees-Ecker). Sama dengan jumlah × 500."
+            }
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "kalkulator",
+            "judul": "Hitung eritrosit per mm³",
+            "input": [
+              {
+                "k": "n",
+                "l": "Jumlah eritrosit di 5 kotak R",
+                "v": 450,
+                "u": "sel"
+              }
+            ],
+            "langkah": [
+              {
+                "l": "Volume 5 kotak R",
+                "f": "5*0.2*0.2*0.1",
+                "k": "vol",
+                "u": "mm³",
+                "tampil": "5 kotak × 0,2 × 0,2 mm × 0,1 mm"
+              },
+              {
+                "l": "Sel per mm³ di kamar hitung",
+                "f": "n/vol",
+                "k": "per",
+                "u": "sel/mm³"
+              }
+            ],
+            "hasil": {
+              "l": "Eritrosit per mm³ darah",
+              "f": "per*200",
+              "u": "/mm³",
+              "catatan": "Pengenceran 200× (Hayem). Sama dengan jumlah × 10.000."
+            }
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Hitung trombosit dan eritrosit manual",
+            "langkah": [
+              {
+                "t": "Hisap darah dengan pipet Thoma sampai tanda 0,5.",
+                "kenapa": "Mengambil 1 bagian darah."
+              },
+              {
+                "t": "Hisap larutan pengencer sampai tanda 101 (Hayem untuk eritrosit, Rees-Ecker untuk trombosit).",
+                "kenapa": "Pengenceran 200× (0,5 darah : 100 pengencer)."
+              },
+              {
+                "t": "Campur rata di bagian bulat pipet, buang beberapa tetes pertama.",
+                "kenapa": "Isi batang pipet hanya pengencer."
+              },
+              {
+                "t": "Teteskan lewat tepi gelas penutup; biarkan sel mengendap.",
+                "kenapa": "Sel berada satu bidang."
+              },
+              {
+                "t": "Lihat dengan objektif 45×.",
+                "kenapa": "Sel kecil perlu perbesaran lebih besar daripada leukosit."
+              },
+              {
+                "t": "Trombosit: hitung di 4 kotak W. Eritrosit: hitung di 5 kotak R/E (1 tengah + 4 sudut).",
+                "kenapa": "Eritrosit jauh lebih banyak sehingga cukup kotak kecil (volume 0,004 mm³ per kotak)."
+              },
+              {
+                "t": "Cek sebaran: selisih antar kotak eritrosit < 20. Lalu hitung.",
+                "kenapa": "Selisih besar = sebaran tidak merata."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

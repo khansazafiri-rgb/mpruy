@@ -278,6 +278,226 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Membuat apusan darah tepi: Pasangkan teknik dengan hasil apusan",
+            "pasangan": [
+              {
+                "a": "Gerak pelan, sudut < 30°",
+                "b": "Apusan tipis"
+              },
+              {
+                "a": "Gerak cepat, sudut > 30°",
+                "b": "Apusan tebal"
+              },
+              {
+                "a": "Ditiup dengan mulut",
+                "b": "Morfologi rusak (tidak boleh)"
+              },
+              {
+                "a": "Tetes darah terlalu banyak",
+                "b": "Pindahkan tepi penggeser lebih ke depan"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Membuat apusan darah tepi: Urutkan langkah kerja: Membuat apusan darah tepi",
+            "langkah": [
+              {
+                "t": "Teteskan 1 tetes darah di salah satu ujung gelas objek.",
+                "kenapa": "Jumlah darah menentukan ketebalan; terlalu banyak = apusan tebal."
+              },
+              {
+                "t": "Tempatkan tepi penggeser dengan sudut 30° di depan tetesan darah.",
+                "kenapa": "Sudut menentukan ketebalan."
+              },
+              {
+                "t": "Geser mundur sampai tepi menyentuh tetesan; biarkan darah menyebar sepanjang tepi penggeser.",
+                "kenapa": "Darah tersebar rata sebelum didorong."
+              },
+              {
+                "t": "Dorong ke depan dengan kecepatan cukup, mantap, satu gerakan.",
+                "kenapa": "Gerak ragu menghasilkan apusan bergelombang."
+              },
+              {
+                "t": "Keringkan di udara (boleh dengan kipas). Jangan ditiup mulut.",
+                "kenapa": "Napas lembap merusak morfologi sel."
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Pewarnaan Giemsa: Pewarnaan Giemsa: urutan cairan",
+            "wadah": [
+              {
+                "id": "tabung",
+                "label": "Tabung pencampur",
+                "bentuk": "tabung"
+              },
+              {
+                "id": "slide",
+                "label": "Apusan kering di rak pewarnaan",
+                "bentuk": "slide"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "meoh",
+                "label": "Metanol",
+                "warna": "#d9e7f4"
+              },
+              {
+                "id": "stok",
+                "label": "Giemsa stok",
+                "warna": "#7a4f9e"
+              },
+              {
+                "id": "buffer",
+                "label": "Larutan buffer",
+                "warna": "#cfe8d5"
+              },
+              {
+                "id": "kerja",
+                "label": "Giemsa + buffer (cat kerja)",
+                "warna": "#9a7cc0"
+              },
+              {
+                "id": "air",
+                "label": "Air cuci",
+                "warna": "#bfe3f2"
+              },
+              {
+                "id": "hcl",
+                "label": "HCl 0,1 N",
+                "warna": "#f2d57a"
+              },
+              {
+                "id": "turk",
+                "label": "Larutan Turk",
+                "warna": "#b9a6d6"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "slide",
+                "bahan": "meoh",
+                "t": "**Fiksasi** apusan kering dengan metanol (minimal 1 menit).",
+                "kenapa": "Sel menempel kuat dan morfologi terjaga; fiksasi kurang → sel lepas saat dicuci.",
+                "jumlah": "minimal 1 menit"
+              },
+              {
+                "wadah": "tabung",
+                "bahan": "stok",
+                "t": "Siapkan cat kerja: ambil **Giemsa stok** (1 bagian).",
+                "kenapa": "Cat stok terlalu pekat; diencerkan dengan buffer (stok : buffer = 1 : 4–5).",
+                "jumlah": "1 bagian",
+                "grup": 1
+              },
+              {
+                "wadah": "tabung",
+                "bahan": "buffer",
+                "t": "Campurkan **larutan buffer** (4–5 bagian).",
+                "kenapa": "Buffer mengencerkan cat dan menjaga pH supaya warna benar.",
+                "jumlah": "4–5 bagian",
+                "grup": 1
+              },
+              {
+                "wadah": "slide",
+                "bahan": "kerja",
+                "t": "Tuang **Giemsa yang sudah diencerkan buffer** ke apusan, biarkan 20–30 menit.",
+                "kenapa": "Cat bekerja pada pH yang tepat; waktu pengecatan 20–30 menit.",
+                "jumlah": "20–30 menit"
+              },
+              {
+                "wadah": "slide",
+                "bahan": "air",
+                "t": "**Cuci** hati-hati dengan air/buffer.",
+                "kenapa": "Menghilangkan sisa cat dan presipitat."
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "banding",
+            "judul": "Pewarnaan Giemsa: Merah atau biru?",
+            "baris": [
+              "Pemicu 1",
+              "Pemicu 2",
+              "Pemicu 3",
+              "Pemicu 4"
+            ],
+            "panel": [
+              {
+                "judul": "Terlalu MERAH",
+                "nilai": [
+                  "Terlalu asam (pH < 6,4)",
+                  "Kurang lama dicat",
+                  "Apusan tipis",
+                  "Klorin dari air"
+                ]
+              },
+              {
+                "judul": "Terlalu BIRU",
+                "nilai": [
+                  "Terlalu basa",
+                  "Kurang dicuci",
+                  "Apusan tebal",
+                  "Kering terlalu singkat"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Pewarnaan Giemsa: Urutkan langkah kerja: Pewarnaan Giemsa",
+            "langkah": [
+              {
+                "t": "Fiksasi apusan kering dengan metanol (minimal 1 menit).",
+                "kenapa": "Sel menempel kuat dan morfologi terjaga; fiksasi kurang → sel lepas saat dicuci."
+              },
+              {
+                "t": "Tuang Giemsa yang sudah diencerkan buffer (cat : buffer = 1 : 4–5).",
+                "kenapa": "Cat jadi bekerja pada pH yang tepat."
+              },
+              {
+                "t": "Biarkan 20–30 menit.",
+                "kenapa": "Waktu pengecatan minimal 2× lama fiksasi."
+              },
+              {
+                "t": "Cuci hati-hati dengan air/buffer.",
+                "kenapa": "Menghilangkan sisa cat dan presipitat."
+              },
+              {
+                "t": "Keringkan dengan memiringkan gelas, jangan ditiup.",
+                "kenapa": "Pengeringan paksa mengganggu intensitas warna."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "giemsa-hasil",
       "judul": "Pewarnaan Giemsa: Membaca dan menafsirkan hasil",
       "blok": [

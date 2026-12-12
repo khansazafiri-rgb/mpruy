@@ -117,6 +117,170 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Crossmatch fase 1: serum dan sel siapa di tabung mana?",
+            "wadah": [
+              {
+                "id": "mayor",
+                "label": "Tabung Mayor",
+                "bentuk": "tabung"
+              },
+              {
+                "id": "minor",
+                "label": "Tabung Minor",
+                "bentuk": "tabung"
+              },
+              {
+                "id": "auto",
+                "label": "Autokontrol",
+                "bentuk": "tabung"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "sp",
+                "label": "Serum pasien",
+                "warna": "#f4e2b0"
+              },
+              {
+                "id": "sd",
+                "label": "Serum donor",
+                "warna": "#e8d2a0"
+              },
+              {
+                "id": "cp",
+                "label": "Sel pasien 2–5%",
+                "warna": "#c0507a"
+              },
+              {
+                "id": "cd",
+                "label": "Sel donor 2–5%",
+                "warna": "#a3242c"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "mayor",
+                "bahan": "sp",
+                "t": "**Mayor**: masukkan 2 tetes **serum pasien**.",
+                "kenapa": "Mayor menguji antibodi pasien terhadap eritrosit donor.",
+                "jumlah": "2 tetes",
+                "grup": 1
+              },
+              {
+                "wadah": "minor",
+                "bahan": "sd",
+                "t": "**Minor**: masukkan 2 tetes **serum donor**.",
+                "kenapa": "Minor menguji antibodi donor terhadap eritrosit pasien.",
+                "jumlah": "2 tetes",
+                "grup": 1
+              },
+              {
+                "wadah": "auto",
+                "bahan": "sp",
+                "t": "**Autokontrol**: masukkan 2 tetes **serum pasien**.",
+                "kenapa": "Autokontrol membandingkan serum dan sel pasien sendiri.",
+                "jumlah": "2 tetes",
+                "grup": 1
+              },
+              {
+                "wadah": "mayor",
+                "bahan": "cd",
+                "t": "**Mayor**: tambahkan 1 tetes **sel donor** 2–5%.",
+                "kenapa": "Pasangan mayor = serum pasien + sel donor.",
+                "jumlah": "1 tetes",
+                "grup": 2
+              },
+              {
+                "wadah": "minor",
+                "bahan": "cp",
+                "t": "**Minor**: tambahkan 1 tetes **sel pasien** 2–5%.",
+                "kenapa": "Pasangan minor = serum donor + sel pasien.",
+                "jumlah": "1 tetes",
+                "grup": 2
+              },
+              {
+                "wadah": "auto",
+                "bahan": "cp",
+                "t": "**Autokontrol**: tambahkan 1 tetes **sel pasien** 2–5%.",
+                "kenapa": "Pasangan autokontrol = serum pasien + sel pasien.",
+                "jumlah": "1 tetes",
+                "grup": 2
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan tes dengan isinya",
+            "pasangan": [
+              {
+                "a": "Crossmatch mayor",
+                "b": "Serum pasien + sel donor"
+              },
+              {
+                "a": "Crossmatch minor",
+                "b": "Serum donor + sel pasien"
+              },
+              {
+                "a": "Autokontrol",
+                "b": "Serum pasien + sel pasien"
+              },
+              {
+                "a": "Skrining IMLTD",
+                "b": "Dikerjakan pada darah donor"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Crossmatch",
+            "langkah": [
+              {
+                "t": "Siapkan 3 tabung: mayor, minor, autokontrol.",
+                "kenapa": "Tiga campuran dengan tujuan berbeda."
+              },
+              {
+                "t": "Mayor: serum pasien + sel donor. Minor: serum donor + sel pasien. Autokontrol: serum pasien + sel pasien.",
+                "kenapa": "Mayor menjaga eritrosit donor dari antibodi pasien."
+              },
+              {
+                "t": "Tiap tabung: 2 tetes serum + 1 tetes suspensi sel 2–5%.",
+                "kenapa": "Volume standar."
+              },
+              {
+                "t": "Inkubasi (laporan: 45–60 menit), sentrifus 1000 rpm 1 menit.",
+                "kenapa": "Memberi waktu reaksi lalu memadatkan sel."
+              },
+              {
+                "t": "Lihat aglutinasi atau hemolisis.",
+                "kenapa": "Tanda reaksi antigen–antibodi."
+              },
+              {
+                "t": "Putuskan: tidak ada reaksi di mayor dan minor = kompatibel.",
+                "kenapa": "Darah boleh diberikan."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

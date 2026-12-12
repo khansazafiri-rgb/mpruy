@@ -104,6 +104,159 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Protein rebus: apa yang masuk ke tabung?",
+            "wadah": [
+              {
+                "id": "tabung",
+                "label": "Tabung reaksi",
+                "bentuk": "tabung"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "urine",
+                "label": "Urine jernih 3 mL",
+                "warna": "#e8d04a"
+              },
+              {
+                "id": "asetat",
+                "label": "Asam asetat 6%",
+                "warna": "#f3f3d0"
+              },
+              {
+                "id": "benedict",
+                "label": "Reagen Benedict",
+                "warna": "#2f64b5"
+              },
+              {
+                "id": "hcl",
+                "label": "HCl 0,1 N",
+                "warna": "#f2d57a"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "tabung",
+                "bahan": "urine",
+                "t": "Ambil **3 mL urine** jernih (saring/sentrifus bila keruh).",
+                "kenapa": "Sampel keruh sejak awal mengacaukan pembacaan.",
+                "jumlah": "3 mL"
+              },
+              {
+                "wadah": "tabung",
+                "bahan": "asetat",
+                "t": "**Bila tetap jernih**: tambah **asam asetat 6% 3–4 tetes**, panaskan lagi. Jernih = **negatif**; keruh = **positif**.",
+                "kenapa": "Asam membawa pH ke isoelektrik sehingga protein yang tersembunyi mengendap.",
+                "jumlah": "3–4 tetes",
+                "jeda": "Panaskan ±3 menit."
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pohon",
+            "judul": "Alur tes protein rebus",
+            "mulai": "n1",
+            "simpul": {
+              "n1": {
+                "tanya": "Urine 3 mL dipanaskan ±3 menit. Bagaimana tampaknya?",
+                "opsi": [
+                  {
+                    "t": "Tetap jernih",
+                    "ke": "n2"
+                  },
+                  {
+                    "t": "Menjadi keruh",
+                    "ke": "n3"
+                  }
+                ]
+              },
+              "n2": {
+                "tanya": "Tambah asam asetat 6% 3–4 tetes, panaskan lagi. Hasilnya?",
+                "opsi": [
+                  {
+                    "t": "Tetap jernih",
+                    "ke": "neg"
+                  },
+                  {
+                    "t": "Menjadi keruh",
+                    "ke": "pos"
+                  }
+                ]
+              },
+              "n3": {
+                "tanya": "Tambah asam asetat 3–4 tetes, panaskan. Hasilnya?",
+                "opsi": [
+                  {
+                    "t": "Menjadi jernih",
+                    "ke": "neg2"
+                  },
+                  {
+                    "t": "Tetap keruh",
+                    "ke": "pos"
+                  }
+                ]
+              },
+              "neg": {
+                "hasil": "Protein NEGATIF",
+                "alasan": "Tidak ada protein yang mengendap pada pH isoelektrik."
+              },
+              "neg2": {
+                "hasil": "Protein NEGATIF",
+                "alasan": "Kekeruhan tadi fosfat/karbonat yang larut dalam asam (kekeruhan palsu)."
+              },
+              "pos": {
+                "hasil": "Protein POSITIF",
+                "alasan": "Kekeruhan menetap setelah asam: protein mengendap. Nilai derajatnya dengan skala +1 sampai +4."
+              }
+            }
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Tes protein dengan perebusan",
+            "langkah": [
+              {
+                "t": "Ambil 3 mL urine jernih (saring/sentrifus bila keruh).",
+                "kenapa": "Sampel keruh sejak awal mengacaukan pembacaan."
+              },
+              {
+                "t": "Panaskan ±3 menit.",
+                "kenapa": "Protein mengendap bila ada."
+              },
+              {
+                "t": "Bila tetap jernih: tambah asam asetat 6% 3–4 tetes, panaskan lagi. Jernih = negatif; keruh = positif.",
+                "kenapa": "Asam membawa pH ke isoelektrik sehingga protein yang tersembunyi mengendap."
+              },
+              {
+                "t": "Bila keruh sejak dipanaskan: tambah asam asetat 3–4 tetes, panaskan. Jernih = negatif (fosfat/karbonat hilang); tetap keruh = positif.",
+                "kenapa": "Fosfat/karbonat larut dalam asam; protein tidak."
+              },
+              {
+                "t": "Baca derajat kekeruhan dengan skala +1 sampai +4.",
+                "kenapa": "Semi-kuantitatif."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

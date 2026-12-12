@@ -132,6 +132,78 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan bantalan dengan prinsipnya",
+            "pasangan": [
+              {
+                "a": "Leukosit",
+                "b": "Esterase granulosit"
+              },
+              {
+                "a": "Nitrit",
+                "b": "Reaksi Griess"
+              },
+              {
+                "a": "Glukosa",
+                "b": "Glukosa oksidase + peroksidase"
+              },
+              {
+                "a": "Keton",
+                "b": "Nitroprusid"
+              },
+              {
+                "a": "Bilirubin",
+                "b": "Diazotasi (azobilirubin)"
+              },
+              {
+                "a": "Protein",
+                "b": "Kesalahan protein indikator (pH 3)"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Dipstick urine",
+            "langkah": [
+              {
+                "t": "Pakai urine segar dalam wadah bersih dan kering.",
+                "kenapa": "Urine lama: lisis sel, bakteri tumbuh, glukosa terurai, pH naik, bilirubin/urobilinogen teroksidasi."
+              },
+              {
+                "t": "Celup seluruh bantalan ke urine ≤ 1 detik.",
+                "kenapa": "Terlalu lama melarutkan reagen."
+              },
+              {
+                "t": "Tiriskan: goreskan tepi strip ke sisi wadah / tegak lurus di atas tissue.",
+                "kenapa": "Membuang sisa urine agar warna antarbantalan tidak bercampur."
+              },
+              {
+                "t": "Baca setelah 60 detik (leukosit 60–120 detik), berurutan dari bantalan pertama.",
+                "kenapa": "Tiap reaksi punya waktu optimum."
+              },
+              {
+                "t": "Cocokkan warna dengan tabel di botol; catat hasil tiap parameter.",
+                "kenapa": "Hasil semi-kuantitatif (negatif, trace, +1 sampai +4)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

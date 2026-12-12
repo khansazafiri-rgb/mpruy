@@ -117,6 +117,150 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Reverse grouping: serum dulu, lalu sel yang mana?",
+            "wadah": [
+              {
+                "id": "ta",
+                "label": "Tabung A",
+                "bentuk": "tabung"
+              },
+              {
+                "id": "tb",
+                "label": "Tabung B",
+                "bentuk": "tabung"
+              },
+              {
+                "id": "to",
+                "label": "Tabung O",
+                "bentuk": "tabung"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "serum",
+                "label": "Serum pasien 2 tetes",
+                "warna": "#f4e2b0"
+              },
+              {
+                "id": "sa",
+                "label": "Sel A 1 tetes",
+                "warna": "#d96a6a"
+              },
+              {
+                "id": "sb",
+                "label": "Sel B 1 tetes",
+                "warna": "#c0507a"
+              },
+              {
+                "id": "so",
+                "label": "Sel O 1 tetes",
+                "warna": "#a3242c"
+              },
+              {
+                "id": "anti",
+                "label": "Antiserum anti-A",
+                "warna": "#4a78c9"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "ta",
+                "bahan": "serum",
+                "t": "Masukkan 2 tetes **serum pasien** ke **tabung A**.",
+                "kenapa": "Volume serum standar.",
+                "jumlah": "2 tetes",
+                "grup": 1
+              },
+              {
+                "wadah": "tb",
+                "bahan": "serum",
+                "t": "Masukkan 2 tetes **serum pasien** ke **tabung B**.",
+                "kenapa": "Volume serum standar.",
+                "jumlah": "2 tetes",
+                "grup": 1
+              },
+              {
+                "wadah": "to",
+                "bahan": "serum",
+                "t": "Masukkan 2 tetes **serum pasien** ke **tabung O**.",
+                "kenapa": "Volume serum standar.",
+                "jumlah": "2 tetes",
+                "grup": 1
+              },
+              {
+                "wadah": "ta",
+                "bahan": "sa",
+                "t": "Tambahkan 1 tetes **sel A** ke **tabung A**.",
+                "kenapa": "Mengujikan serum terhadap tiap antigen.",
+                "jumlah": "1 tetes",
+                "grup": 2
+              },
+              {
+                "wadah": "tb",
+                "bahan": "sb",
+                "t": "Tambahkan 1 tetes **sel B** ke **tabung B**.",
+                "kenapa": "Mengujikan serum terhadap tiap antigen.",
+                "jumlah": "1 tetes",
+                "grup": 2
+              },
+              {
+                "wadah": "to",
+                "bahan": "so",
+                "t": "Tambahkan 1 tetes **sel O** ke **tabung O**.",
+                "kenapa": "Mengujikan serum terhadap tiap antigen.",
+                "jumlah": "1 tetes",
+                "grup": 2
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Reverse grouping",
+            "langkah": [
+              {
+                "t": "Masukkan 2 tetes serum ke masing-masing 3 tabung (A, B, O).",
+                "kenapa": "Volume serum standar."
+              },
+              {
+                "t": "Tambahkan 1 tetes suspensi sel: sel A di tabung A, sel B di tabung B, sel O di tabung O.",
+                "kenapa": "Mengujikan serum terhadap tiap antigen."
+              },
+              {
+                "t": "Campur; (slide dosen: biarkan suhu kamar 5 menit).",
+                "kenapa": "Memberi waktu reaksi antigen–antibodi."
+              },
+              {
+                "t": "Sentrifus 1000 rpm, 1 menit (slide: 1000–1500 rpm 1–2 menit).",
+                "kenapa": "Memadatkan sel sehingga reaksi mudah terbaca."
+              },
+              {
+                "t": "Lihat hemolisis; bila tidak ada, resuspensi pelan dan lihat aglutinasi.",
+                "kenapa": "Hemolisis atau aglutinasi = reaksi antigen–antibodi spesifik."
+              },
+              {
+                "t": "Tentukan golongan dari tabel reaksi dan cocokkan dengan forward.",
+                "kenapa": "Dua metode harus sama; bila beda = diskrepansi."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

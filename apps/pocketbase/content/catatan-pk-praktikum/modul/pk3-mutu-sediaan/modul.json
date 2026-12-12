@@ -104,6 +104,70 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan FN dengan nilai normal",
+            "pasangan": [
+              {
+                "a": "Leukosit/lp FN-18",
+                "b": "15–35"
+              },
+              {
+                "a": "Leukosit/lp FN-22",
+                "b": "22–50"
+              },
+              {
+                "a": "Trombosit/lp FN-18",
+                "b": "8–25"
+              },
+              {
+                "a": "Trombosit/lp FN-22",
+                "b": "13–40"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Mutu sediaan dan taksiran jumlah",
+            "langkah": [
+              {
+                "t": "Objektif 10×: nilai mutu sediaan — lapisan cukup tipis, eritrosit dan leukosit terpisah.",
+                "kenapa": "Mutu jelek membuat penilaian sel di bawahnya menipu."
+              },
+              {
+                "t": "Pastikan tidak ada endapan cat, semua sel tercat baik, dan leukosit tidak menumpuk di ekor.",
+                "kenapa": "Leukosit besar cenderung terdorong ke ekor apusan."
+              },
+              {
+                "t": "Pastikan panjang hapusan sekitar ½ gelas objek.",
+                "kenapa": "Ukuran standar apusan yang baik."
+              },
+              {
+                "t": "Taksir jumlah leukosit per lapang pandang di counting area.",
+                "kenapa": "Memberi kesan jumlah leukosit tanpa kamar hitung."
+              },
+              {
+                "t": "Ganti ke objektif 100× dengan minyak imersi.",
+                "kenapa": "Morfologi sel butuh perbesaran besar."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

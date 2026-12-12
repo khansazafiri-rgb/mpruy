@@ -103,6 +103,93 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Tes Benedict: reagen dulu atau urine dulu?",
+            "wadah": [
+              {
+                "id": "tabung",
+                "label": "Tabung reaksi",
+                "bentuk": "tabung"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "benedict",
+                "label": "Reagen Benedict 5 mL",
+                "warna": "#2f64b5"
+              },
+              {
+                "id": "urine",
+                "label": "Urine 8 tetes",
+                "warna": "#e8d04a"
+              },
+              {
+                "id": "asetat",
+                "label": "Asam asetat 6%",
+                "warna": "#f3f3d0"
+              },
+              {
+                "id": "turk",
+                "label": "Larutan Turk",
+                "warna": "#b9a6d6"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "tabung",
+                "bahan": "benedict",
+                "t": "Isi tabung dengan **5 mL reagen Benedict**.",
+                "kenapa": "Volume reagen berlebih terhadap urine.",
+                "jumlah": "5 mL"
+              },
+              {
+                "wadah": "tabung",
+                "bahan": "urine",
+                "t": "Tambahkan **8 tetes urine**, campur.",
+                "kenapa": "Perbandingan baku.",
+                "jumlah": "8 tetes"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Tes Benedict",
+            "langkah": [
+              {
+                "t": "Isi tabung dengan 5 mL reagen Benedict.",
+                "kenapa": "Volume reagen berlebih terhadap urine."
+              },
+              {
+                "t": "Tambahkan 8 tetes urine, campur.",
+                "kenapa": "Perbandingan baku."
+              },
+              {
+                "t": "Didihkan ±3 menit, sedikit goyang.",
+                "kenapa": "Reduksi berjalan pada suhu tinggi."
+              },
+              {
+                "t": "Catat warna: biru tua negatif, biru muda trace, hijau +, kuning ++, jingga +++, merah bata ++++.",
+                "kenapa": "Warna menunjukkan banyaknya Cu₂O (≈ kadar glukosa)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

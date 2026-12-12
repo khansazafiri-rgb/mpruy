@@ -103,6 +103,100 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Reaktor Rivalta: urutan bahan",
+            "wadah": [
+              {
+                "id": "gelas",
+                "label": "Gelas ukur 100 mL",
+                "bentuk": "gelas"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "aq",
+                "label": "Aquadest 100 mL",
+                "warna": "#bfe3f2"
+              },
+              {
+                "id": "asetat",
+                "label": "Asam asetat glasial (tetes)",
+                "warna": "#f3f3d0"
+              },
+              {
+                "id": "sampel",
+                "label": "Sampel cairan tubuh (tetes)",
+                "warna": "#e6d9a8"
+              },
+              {
+                "id": "hcl",
+                "label": "HCl 0,1 N",
+                "warna": "#f2d57a"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "gelas",
+                "bahan": "aq",
+                "t": "Isi gelas ukur dengan **100 mL aquadest**.",
+                "kenapa": "Membuat suasana asam encer.",
+                "jumlah": "100 mL"
+              },
+              {
+                "wadah": "gelas",
+                "bahan": "asetat",
+                "t": "Tambahkan **asam asetat glasial** 1–2 tetes sampai pH ±4 (cek indikator universal).",
+                "kenapa": "Membuat suasana asam encer.",
+                "jumlah": "1–2 tetes"
+              },
+              {
+                "wadah": "gelas",
+                "bahan": "sampel",
+                "t": "**Teteskan sampel** cairan tubuh ke permukaan reaktor.",
+                "kenapa": "Protein bertemu asam.",
+                "jumlah": "tetes"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Tes Rivalta",
+            "langkah": [
+              {
+                "t": "Siapkan 100 mL aquadest dan tambahkan asam asetat glasial (1–2 tetes) sampai pH ±4 (cek indikator universal).",
+                "kenapa": "Membuat suasana asam encer."
+              },
+              {
+                "t": "Teteskan sampel cairan tubuh ke permukaan reaktor.",
+                "kenapa": "Protein bertemu asam."
+              },
+              {
+                "t": "Amati tetesan saat turun: endapan putih yang tenggelam atau awan yang menghilang.",
+                "kenapa": "Pola endapan menunjukkan kadar protein."
+              },
+              {
+                "t": "Simpulkan: endapan tenggelam = Rivalta positif = eksudat; awan menghilang = negatif = transudat.",
+                "kenapa": "Eksudat protein > 3 g/dL."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

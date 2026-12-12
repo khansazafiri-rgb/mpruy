@@ -131,6 +131,177 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Pipet Thoma leukosit: urutan isi dan ke mana campurannya?",
+            "wadah": [
+              {
+                "id": "pipet",
+                "label": "Pipet Thoma leukosit",
+                "bentuk": "pipet"
+              },
+              {
+                "id": "kamar",
+                "label": "Kamar hitung Neubauer",
+                "bentuk": "slide"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "darah",
+                "label": "Darah",
+                "warna": "#b3202a"
+              },
+              {
+                "id": "turk",
+                "label": "Larutan Turk",
+                "warna": "#b9a6d6"
+              },
+              {
+                "id": "campur",
+                "label": "Campuran darah + Turk",
+                "warna": "#a5506f"
+              },
+              {
+                "id": "hayem",
+                "label": "Larutan Hayem",
+                "warna": "#e8c9a4"
+              },
+              {
+                "id": "rees",
+                "label": "Larutan Rees-Ecker",
+                "warna": "#9fd6c2"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "pipet",
+                "bahan": "darah",
+                "t": "Hisap darah dengan pipet Thoma sampai tanda **0,5**.",
+                "kenapa": "Mengambil 1 bagian darah.",
+                "jumlah": "sampai tanda 0,5"
+              },
+              {
+                "wadah": "pipet",
+                "bahan": "turk",
+                "t": "Lanjut hisap larutan Turk sampai tanda **11**.",
+                "kenapa": "Menghasilkan pengenceran **20×** (0,5 darah : 10 pengencer).",
+                "jumlah": "sampai tanda 11"
+              },
+              {
+                "wadah": "kamar",
+                "bahan": "campur",
+                "t": "Teteskan lewat **tepi gelas penutup** sampai mengisi seluruh area hitung.",
+                "kenapa": "Kapilaritas mengisi kamar hitung merata tanpa gelembung.",
+                "jumlah": "mengisi area hitung",
+                "jeda": "Campur di bagian pipet yang bulat; buang 4–5 tetes pertama."
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "kalkulator",
+            "judul": "Hitung leukosit per mm³",
+            "input": [
+              {
+                "k": "n",
+                "l": "Jumlah leukosit di 4 kotak W",
+                "v": 40,
+                "u": "sel"
+              }
+            ],
+            "langkah": [
+              {
+                "l": "Volume 4 kotak W",
+                "f": "4*0.1",
+                "k": "vol",
+                "u": "mm³",
+                "tampil": "4 kotak × 1 mm² × 0,1 mm"
+              },
+              {
+                "l": "Sel per mm³ di kamar hitung",
+                "f": "n/vol",
+                "k": "per",
+                "u": "sel/mm³"
+              }
+            ],
+            "hasil": {
+              "l": "Leukosit per mm³ darah",
+              "f": "per*20",
+              "u": "/mm³",
+              "catatan": "Pengenceran 20× (darah 0,5 + Turk sampai 11). Sama dengan jumlah × 50."
+            },
+            "contoh": [
+              {
+                "nama": "40 sel",
+                "nilai": {
+                  "n": 40
+                }
+              },
+              {
+                "nama": "180 sel",
+                "nilai": {
+                  "n": 180
+                }
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Hitung leukosit manual",
+            "langkah": [
+              {
+                "t": "Hisap darah dengan pipet Thoma sampai tanda 0,5.",
+                "kenapa": "Mengambil 1 bagian darah."
+              },
+              {
+                "t": "Lanjut hisap larutan Turk sampai tanda 11.",
+                "kenapa": "Menghasilkan pengenceran 20× (0,5 darah : 10 pengencer)."
+              },
+              {
+                "t": "Campur di bagian pipet yang bulat; buang 4–5 tetes pertama.",
+                "kenapa": "Isi batang pipet hanya larutan pengencer, bukan campuran."
+              },
+              {
+                "t": "Teteskan lewat tepi gelas penutup sampai mengisi seluruh area hitung.",
+                "kenapa": "Kapilaritas mengisi kamar hitung merata tanpa gelembung."
+              },
+              {
+                "t": "Diamkan sebentar di tissue lembab sampai sel mengendap.",
+                "kenapa": "Sel berada di satu bidang sehingga mudah dihitung."
+              },
+              {
+                "t": "Lihat dengan objektif 10×; pastikan sel tersebar merata.",
+                "kenapa": "Sebaran tidak merata = pencampuran buruk."
+              },
+              {
+                "t": "Hitung sel di 4 kotak W (4 sudut).",
+                "kenapa": "Kotak W dipakai untuk leukosit."
+              },
+              {
+                "t": "Periksa selisih antar kotak W < 15, lalu hitung dengan rumus.",
+                "kenapa": "Selisih besar = sebaran tidak merata, ulangi."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

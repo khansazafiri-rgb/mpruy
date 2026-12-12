@@ -113,6 +113,49 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Glukosa darah dengan POCT",
+            "langkah": [
+              {
+                "t": "Cuci tangan 6 langkah.",
+                "kenapa": "Kontaminasi (mis. gula di jari) memberi hasil palsu tinggi."
+              },
+              {
+                "t": "Siapkan lancet; ambil strip baru, pastikan kode cocok dengan vial.",
+                "kenapa": "Kode tidak cocok = galat analitik."
+              },
+              {
+                "t": "Masukkan strip ke alat.",
+                "kenapa": "Alat menyala dan siap."
+              },
+              {
+                "t": "Tusuk jari dengan lancet; teteskan darah ke celah kuning pada strip.",
+                "kenapa": "Kapilaritas menarik darah ke area enzim."
+              },
+              {
+                "t": "Alat berbunyi tanda proses berjalan; tunggu hasil.",
+                "kenapa": "Pembacaan otomatis."
+              },
+              {
+                "t": "Baca hasil (mg/dL atau mmol/L) dan bandingkan dengan rujukan dosen.",
+                "kenapa": "Interpretasi klinis."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

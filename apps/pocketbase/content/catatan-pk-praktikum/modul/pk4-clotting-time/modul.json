@@ -109,6 +109,182 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "racik",
+            "judul": "Clotting time: membagi darah ke tiga tabung",
+            "wadah": [
+              {
+                "id": "t1",
+                "label": "Tabung I",
+                "bentuk": "tabung"
+              },
+              {
+                "id": "t2",
+                "label": "Tabung II",
+                "bentuk": "tabung"
+              },
+              {
+                "id": "t3",
+                "label": "Tabung III",
+                "bentuk": "tabung"
+              }
+            ],
+            "bahan": [
+              {
+                "id": "darah",
+                "label": "Darah vena tanpa antikoagulan",
+                "warna": "#b3202a"
+              },
+              {
+                "id": "edta",
+                "label": "Darah EDTA",
+                "warna": "#8e1822"
+              },
+              {
+                "id": "nacl",
+                "label": "NaCl 0,9%",
+                "warna": "#e6e6e6"
+              }
+            ],
+            "langkah": [
+              {
+                "wadah": "t1",
+                "bahan": "darah",
+                "t": "Masukkan **1 mL darah** ke tabung I.",
+                "kenapa": "Tiga ulangan untuk rata-rata.",
+                "jumlah": "1 mL",
+                "grup": 1
+              },
+              {
+                "wadah": "t2",
+                "bahan": "darah",
+                "t": "Masukkan **1 mL darah** ke tabung II.",
+                "kenapa": "Tiga ulangan untuk rata-rata.",
+                "jumlah": "1 mL",
+                "grup": 1
+              },
+              {
+                "wadah": "t3",
+                "bahan": "darah",
+                "t": "Masukkan **1 mL darah** ke tabung III.",
+                "kenapa": "Tiga ulangan untuk rata-rata.",
+                "jumlah": "1 mL",
+                "grup": 1
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "kalkulator",
+            "judul": "Clotting time: rata-rata tiga tabung",
+            "input": [
+              {
+                "k": "t1",
+                "l": "Tabung I",
+                "v": 6,
+                "u": "menit"
+              },
+              {
+                "k": "t2",
+                "l": "Tabung II",
+                "v": 7,
+                "u": "menit"
+              },
+              {
+                "k": "t3",
+                "l": "Tabung III",
+                "v": 8,
+                "u": "menit"
+              }
+            ],
+            "langkah": [
+              {
+                "l": "Jumlah ketiga tabung",
+                "f": "t1+t2+t3",
+                "k": "tot",
+                "u": "menit"
+              }
+            ],
+            "hasil": {
+              "l": "Clotting time rata-rata",
+              "f": "tot/3",
+              "u": "menit",
+              "catatan": "Normal 5–15 menit."
+            }
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan pemeriksaan dengan yang dinilai",
+            "pasangan": [
+              {
+                "a": "Rumpel-Leede",
+                "b": "Resistensi kapiler dan trombosit"
+              },
+              {
+                "a": "Bleeding time",
+                "b": "Vaskular + jumlah/fungsi trombosit"
+              },
+              {
+                "a": "Clotting time",
+                "b": "Jalur koagulasi intrinsik"
+              },
+              {
+                "a": "Retraksi bekuan",
+                "b": "Fungsi/jumlah trombosit (retraksi)"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Clotting time",
+            "langkah": [
+              {
+                "t": "Ambil 3 mL darah vena; nyalakan stopwatch saat darah tampak di pangkal jarum.",
+                "kenapa": "Titik awal pembekuan dihitung dari darah keluar dari vena."
+              },
+              {
+                "t": "Bagi ke 3 tabung @ 1 mL.",
+                "kenapa": "Tiga ulangan untuk rata-rata."
+              },
+              {
+                "t": "Inkubasi di 37 °C.",
+                "kenapa": "Suhu tubuh."
+              },
+              {
+                "t": "Setelah 4 menit pertama, tiap 30 detik miringkan tabung I sampai membeku; catat waktu (I).",
+                "kenapa": "Cek pembekuan tanpa mengganggu tabung lain."
+              },
+              {
+                "t": "Lanjutkan tabung II (II) lalu tabung III (III), tiap 30 detik.",
+                "kenapa": "Memberi tiga waktu."
+              },
+              {
+                "t": "Hitung rata-rata (I + II + III) ÷ 3.",
+                "kenapa": "Hasil akhir."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [

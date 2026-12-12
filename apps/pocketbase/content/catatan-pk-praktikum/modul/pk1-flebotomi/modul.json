@@ -138,6 +138,90 @@
       ]
     },
     {
+      "id": "latihan-interaktif",
+      "judul": "Latihan interaktif: coba sendiri langkahnya",
+      "blok": [
+        {
+          "tipe": "teks",
+          "isi": "Latihan di bawah dipakai untuk menghafal **urutan** dan **fungsi** tiap cairan. Mode *Lihat urutannya* menampilkan isi wadah per langkah, mode *Coba sendiri* menantangmu menuang bahan dalam urutan yang benar."
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "pasangan",
+            "judul": "Pasangkan antikoagulan dengan kegunaannya",
+            "pasangan": [
+              {
+                "a": "EDTA",
+                "b": "Hematologi rutin (mengikat Ca²⁺)"
+              },
+              {
+                "a": "Na-sitrat 4 : 1",
+                "b": "LED Westergren"
+              },
+              {
+                "a": "Na-sitrat 9 : 1",
+                "b": "Tes faal hemostasis"
+              },
+              {
+                "a": "Heparin",
+                "b": "Osmotic Fragility Test dan mikrohematokrit"
+              }
+            ]
+          }
+        },
+        {
+          "tipe": "visual",
+          "spec": {
+            "jenis": "urutkan",
+            "judul": "Urutkan langkah kerja: Pengambilan darah vena",
+            "langkah": [
+              {
+                "t": "Periksa formulir permintaan, siapkan pasien dan alat.",
+                "kenapa": "Formulir menentukan jenis dan jumlah sampel serta persiapan pasien (puasa? obat yang dihindari?)."
+              },
+              {
+                "t": "Pasang tourniquet ±5 cm di atas fossa cubiti, tidak lebih dari 1 menit.",
+                "kenapa": "Vena membesar dan mudah ditemukan; lebih dari 1 menit membuat darah pekat dan hasil bergeser."
+              },
+              {
+                "t": "Desinfeksi kulit dengan alkohol 70%, melingkar dari dalam ke luar.",
+                "kenapa": "Mencegah kuman kulit masuk ke tusukan."
+              },
+              {
+                "t": "Fiksasi vena dengan ibu jari kiri, di bawah lokasi tusukan.",
+                "kenapa": "Vena tidak bergeser saat ditusuk."
+              },
+              {
+                "t": "Tusuk dengan jarum sejajar vena, sudut < 30°.",
+                "kenapa": "Sudut landai menembus kulit lalu masuk lumen vena tanpa menembus dinding belakang."
+              },
+              {
+                "t": "Bila darah tampak di pangkal jarum, longgarkan tourniquet lalu hisap darah pelan sampai volume cukup.",
+                "kenapa": "Tanda jarum ada di lumen vena; menghisap pelan mencegah vena kolaps dan sel pecah."
+              },
+              {
+                "t": "Lepas bendungan, letakkan kapas di tempat tusukan tanpa menekan, baru cabut jarum.",
+                "kenapa": "Urutan standar penuntun/laporan."
+              },
+              {
+                "t": "Setelah jarum lepas: tekan kapas, angkat lengan lebih tinggi dari dada, siku jangan dilipat.",
+                "kenapa": "Menghentikan perdarahan (alasan tepat 'siku tidak dilipat': cek dosen)."
+              },
+              {
+                "t": "Lepas jarum dari spuit, alirkan darah pelan lewat dinding tabung.",
+                "kenapa": "Aliran kuat membuat sel pecah (hemolisis) dan darah berbusa."
+              },
+              {
+                "t": "Bila tabung berantikoagulan, balik 4–5 kali. Jangan dikocok.",
+                "kenapa": "Mengocok = hemolisis, busa, dan trombosit ikut aktif."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hasil",
       "judul": "Membaca dan menafsirkan hasil",
       "blok": [
