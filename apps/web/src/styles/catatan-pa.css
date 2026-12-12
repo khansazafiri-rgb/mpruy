@@ -545,3 +545,39 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pa-lang button:focus-visible { outline: 3px solid rgb(var(--gold)); outline-offset: 2px; }
 .pa-lang-note { margin: -8px 0 16px; padding: 8px 12px; border-radius: 12px; font-size: 13px; line-height: 1.5; color: #6b4f00; background: rgb(var(--gold-soft)); }
 .pa-hub-lang { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+
+/* ---- Praktikum video (PK): video + materi + post-test + flashcard ---- */
+.pv-modul { display: grid; gap: 28px; min-width: 0; }
+.pv-block { display: grid; gap: 14px; min-width: 0; scroll-margin-top: calc(var(--pa-sticky, 64px) + 56px); }
+.pv-meta { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.pv-meta > span { display: inline-flex; align-items: center; gap: 5px; }
+.pv-list .pv-card { align-items: flex-start; }
+.pv-nav { position: sticky; top: var(--pa-sticky, 64px); z-index: 20; display: flex; gap: 8px; overflow-x: auto; padding: 8px 0; margin: 0 -2px; background: rgb(var(--page) / .94); backdrop-filter: blur(10px); border-bottom: 1px solid rgb(var(--line)); scrollbar-width: none; }
+.pv-nav::-webkit-scrollbar { display: none; }
+.pv-nav-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; flex-shrink: 0; cursor: pointer; font-weight: 700; }
+.pv-nav-chip:hover { border-color: rgb(var(--brand)); color: rgb(var(--brand-dark)); }
+.pv-player { display: grid; gap: 8px; max-width: 56rem; }
+.pv-stage { position: relative; aspect-ratio: 16 / 9; width: 100%; border-radius: 16px; overflow: hidden; background: #0b1b1a; border: 1.5px solid rgb(var(--line)); box-shadow: 0 2px 0 rgb(var(--line)); }
+.pv-video { display: block; width: 100%; height: 100%; background: #000; object-fit: contain; }
+.pv-fail { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; padding: 20px; text-align: center; color: #fff; }
+.pv-fail p { max-width: 28rem; font-size: 14px; }
+.pv-player-note { display: flex; align-items: flex-start; gap: 6px; }
+.pv-materi { display: grid; gap: 14px; max-width: 56rem; }
+.pv-sec { display: grid; gap: 12px; padding: 18px; scroll-margin-top: calc(var(--pa-sticky, 64px) + 56px); }
+.pv-sec-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.pv-sec-h { font-family: var(--font-display, inherit); font-size: 18px; font-weight: 700; line-height: 1.3; min-width: 0; }
+.pv-seek { min-height: 40px; flex-shrink: 0; }
+.pv-sec-body { display: grid; gap: 12px; min-width: 0; }
+.pv-sec-body .pa-fig { margin: 0; }
+.pv-related { display: grid; gap: 8px; max-width: 56rem; }
+.pv-related ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.pv-soal { max-width: 56rem; }
+.pv-qnav { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0 0 10px; }
+.pv-qdot { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; border: 1.5px solid rgb(var(--line)); background: rgb(var(--surface)); font-weight: 700; font-size: 14px; cursor: pointer; }
+.pv-qdot.is-now { border-color: rgb(var(--brand)); box-shadow: 0 0 0 2px rgb(var(--brand) / .25); }
+.pv-qdot.is-ok { background: rgb(var(--brand-soft)); color: rgb(var(--brand-dark)); border-color: rgb(var(--brand)); }
+.pv-qdot.is-bad { background: rgb(var(--coral-soft, 254 226 226)); color: rgb(var(--coral, 190 18 60)); border-color: rgb(var(--coral, 190 18 60)); }
+.pv-hasil { display: grid; gap: 12px; max-width: 56rem; padding: 18px; }
+.pv-finish { display: flex; justify-content: center; padding: 16px; max-width: 56rem; }
+.pv-finish .btn-primary, .pv-finish .btn-secondary { min-height: 48px; }
+@media (max-width: 480px) { .pv-sec { padding: 14px; } .pv-qdot { width: 44px; height: 44px; } }

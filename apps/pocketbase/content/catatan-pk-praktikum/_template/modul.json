@@ -1,0 +1,52 @@
+{
+  "id": "contoh-modul",
+  "no": 1,
+  "judul": "CONTOH FORMAT: Judul praktikum (ganti)",
+  "ringkas": "Satu atau dua kalimat tentang apa yang dipelajari di praktikum ini. Tampil di kartu daftar praktikum.",
+  "video": {
+    "file": "video.mp4",
+    "durasiDetik": 300,
+    "poster": "poster.webp",
+    "subtitle": "subtitle.vtt"
+  },
+  "bab": ["urinalisis"],
+  "materi": [
+    {
+      "id": "tujuan-alat",
+      "judul": "Tujuan dan alat",
+      "detik": 0,
+      "blok": [
+        { "tipe": "teks", "isi": "Paragraf biasa. **Tebal**, *miring*.\n\n- butir pertama\n- butir kedua\n\n1. langkah satu\n2. langkah dua\n\n### Sub-judul kecil\nTeks lanjutan." },
+        { "tipe": "kotak", "jenis": "intuisi", "isi": "Kotak penjelasan singkat. Jenis: intuisi, mikroskop, klinis, ujian." }
+      ]
+    },
+    {
+      "id": "langkah-kerja",
+      "judul": "Langkah kerja",
+      "detik": 95,
+      "blok": [
+        { "tipe": "teks", "isi": "Penjelasan langkah kerja yang mengikuti video." },
+        { "tipe": "gambar", "file": "contoh.webp", "alt": "Deskripsi gambar untuk pembaca layar", "caption": "Keterangan gambar.", "lihat": "Yang perlu diperhatikan pada gambar (opsional)." },
+        { "tipe": "tabel", "judul": "Judul tabel (opsional)", "kolom": ["Parameter", "Nilai", "Makna"], "baris": [["Isi sel 1", "Isi sel 2", "Isi sel 3"], ["Isi sel 4", "Isi sel 5", "Isi sel 6"]] }
+      ]
+    }
+  ],
+  "posttest": {
+    "soal": [
+      {
+        "id": "contoh-modul-q1",
+        "tipe": "mcq",
+        "stem": "Teks soal. Awalan id soal WAJIB sama dengan id modul + tanda hubung.",
+        "opsi": { "A": "Pilihan A", "B": "Pilihan B", "C": "Pilihan C", "D": "Pilihan D", "E": "Pilihan E" },
+        "kunci": "C",
+        "pembahasan": {
+          "benar": "Mengapa C benar, dalam beberapa kalimat.",
+          "opsi": { "A": "Mengapa A salah (opsional).", "B": "Mengapa B salah (opsional)." }
+        }
+      }
+    ]
+  },
+  "flashcard": [
+    { "depan": "Pertanyaan atau istilah di sisi depan kartu", "belakang": "Jawaban atau penjelasan di sisi belakang kartu" }
+  ]
+}

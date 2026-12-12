@@ -1,6 +1,6 @@
 // Pintu masuk satu mata kuliah (PA atau PK): pilihan mode belajar + daftar bab.
 import clsx from 'clsx';
-import { BookOpen, ClipboardList, FlaskConical, Layers, ListChecks, Lock, Microscope } from 'lucide-react';
+import { BookOpen, Clapperboard, ClipboardList, FlaskConical, Layers, ListChecks, Lock, Microscope } from 'lucide-react';
 import { Search } from 'lucide-react';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
@@ -17,6 +17,8 @@ const modesOf = (S, n) => [
   { key: 'kartu', label: 'Flashcard', n: n.kartu ? tt('{0} kartu', n.kartu) : '', icon: Layers, to: `${S.base}/flashcard`, route: true },
   { key: 'skim', label: 'Skimming', n: S.mk === 'fk' ? 'UTB · UAB' : tt('Satu halaman'), icon: ListChecks, to: `${S.base}/skimming`, route: true },
   ...(S.praktikum ? [{ key: 'praktikum', label: 'Praktikum', n: n.prak ? tt('{0} modul', n.prak) : '', icon: FlaskConical, to: `${S.base}/praktikum`, route: true }] : []),
+  // Praktikum video (PK): ubin aktif bila sudah ada modul; sebelum itu tampil "Segera".
+  ...(S.praktikumVideo ? [{ key: 'praktikum-video', label: 'Praktikum', n: n.pv ? tt('{0} modul', n.pv) : '', icon: Clapperboard, to: n.pv ? `${S.base}/praktikum` : '', route: n.pv > 0 }] : []),
   ...(S.mk === 'pa' ? [{ key: 'ujian-prak', label: tt('Ujian praktikum'), n: tt('{0} soal bergambar', 156), icon: Microscope, to: `${S.base}/skimming/praktikum`, route: true }] : []),
 ];
 
@@ -28,7 +30,7 @@ export default function Home() {
   const [q, setQ] = useState('');
   const bab = data?.bab || [];
   const totalSoal = bab.reduce((s, b) => s + b.jumlahSoal, 0) + (data?.farmakologi?.jumlahSoal || 0);
-  const MODES = modesOf(S, { bab: bab.length, soal: totalSoal, kartu: bab.reduce((s, b) => s + (b.jumlahKartu || 0), 0), prak: (data?.praktikum || []).length });
+  const MODES = modesOf(S, { bab: bab.length, soal: totalSoal, kartu: bab.reduce((s, b) => s + (b.jumlahKartu || 0), 0), prak: (data?.praktikum || []).length, pv: (data?.praktikumVideo || []).length });
   return (
     <div className="pa-home">
       <header className="page-head">

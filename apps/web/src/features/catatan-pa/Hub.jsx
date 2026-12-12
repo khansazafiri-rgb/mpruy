@@ -15,7 +15,9 @@ function Tile({ s }) {
   const { data, error } = useCatatanIndex(s.mk);
   const prog = useApi(`catatan/${s.mk}/progres`);
   const soal = data ? data.bab.reduce((n, b) => n + b.jumlahSoal, 0) + (data.farmakologi?.jumlahSoal || 0) : 0;
-  const done = Object.keys(prog.data?.jawab || {}).length;
+  // Hanya soal bab/farmakologi yang dihitung; jawaban post-test praktikum (id di luar daftar ini) tidak menambah pembilang.
+  const ids = data ? new Set([...data.bab.flatMap((b) => b.soalIds || []), ...(data.farmakologi?.soalIds || [])]) : null;
+  const done = ids ? Object.keys(prog.data?.jawab || {}).filter((k) => ids.has(k)).length : 0;
   const cls = clsx('subject-tile card-chunky tone-surface group text-left', toneClass(s.art));
   const body = (
     <>
