@@ -76,6 +76,8 @@ const EN = {
   'Semua pembahasan': 'All explanations',
   'Tampilan ringkas': 'Compact view',
   'Acak urutan soal': 'Shuffle question order',
+  'Hanya soal yang sering keluar (≥{0}× di tabulasi) · {1} soal': 'Only frequently tested questions (≥{0}× in the tabulations) · {1} questions',
+  'Muncul {0}×': 'Appeared {0}×',
   'Acak pilihan jawaban': 'Shuffle answer choices',
   'Acak ulang': 'Reshuffle',
   'Ulangi paket': 'Reset package',

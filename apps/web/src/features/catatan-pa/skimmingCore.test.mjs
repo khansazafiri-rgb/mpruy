@@ -51,3 +51,22 @@ test('shuffle keeps every question/option, is deterministic, and spares letter-r
   assert.equal(canShuffleOptions({ options: [{ label: 'A', text: 'x' }, { label: 'B', text: 'A dan B benar' }] }), false);
   assert.equal(canShuffleOptions({ options: [{ label: 'A', text: 'x' }, { label: 'B', text: 'Semua jawaban benar' }] }), false);
 });
+
+test('"sering keluar" = 3x atau lebih di tabulasi: Farmakologi memakai frequency, PK menghitung sumber pdf, PA tanpa data', async () => {
+  const { FREQ_MIN, freqOf, isSering, bySeringDesc } = await import('./skimmingCore.js');
+  assert.equal(FREQ_MIN, 3);
+  const fk = (id, frequency) => ({ ...questions[0], id, frequency, sources: [{ kind: 'html' }, { kind: 'repo' }] });
+  const pk = (id, n) => ({ ...questions[0], id, sources: [{ kind: 'html' }, { kind: 'repo' }, ...Array.from({ length: n }, () => ({ kind: 'pdf' }))] });
+  assert.equal(freqOf(fk('a', '4')), 4);
+  assert.equal(freqOf(pk('b', 3)), 3);
+  assert.equal(freqOf(pk('c', 0)), 0);
+  assert.equal(freqOf({ ...questions[0], sources: [{ kind: 'html' }, { kind: 'repo' }] }), 0);
+  assert.equal(isSering(fk('d', '2')), false);
+  assert.equal(isSering(fk('e', '3')), true);
+  assert.equal(isSering(pk('f', 2)), false);
+  assert.equal(isSering(pk('g', 3)), true);
+  const list = [fk('a', '2'), fk('b', '5'), fk('c', '3'), fk('d', '5'), fk('e', '1')];
+  assert.deepEqual(filterQuestions(list, { sering: true }).map((q) => q.id), ['b', 'c', 'd']);
+  assert.deepEqual(filterQuestions(list, { sering: false }).map((q) => q.id), ['a', 'b', 'c', 'd', 'e']);
+  assert.deepEqual(bySeringDesc(filterQuestions(list, { sering: true })).map((q) => q.id), ['b', 'd', 'c']);
+});

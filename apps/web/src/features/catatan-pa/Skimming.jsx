@@ -8,7 +8,7 @@ import { useApi } from '@/lib/useApi';
 import { SUBJECTS } from './paBase';
 import { PaImage, useSubject } from './paApi';
 import { getContentLang, useContentLang, withLang } from './paLang';
-import { PACKETS, canGrade, cleanSaved, displayOptions, filterQuestions, packetStats, shuffleQuestions, storageKey } from './skimmingCore.js';
+import { FREQ_MIN, PACKETS, bySeringDesc, canGrade, cleanSaved, displayOptions, filterQuestions, freqOf, isSering, packetStats, shuffleQuestions, storageKey } from './skimmingCore.js';
 import '@/styles/skimming.css';
 import { tt } from './paText';
 
@@ -48,6 +48,7 @@ const Question = memo(function Question({ q, pick, marked, mode, showExplanation
   const keyOpt = opts.find((o) => o.label === q.answer);
   return <article className={`skim-question ${compact ? 'skim-compact' : ''}`} id={`q-${q.id}`} aria-labelledby={heading}>
     <div className="skim-q-meta"><span className="skim-number">{q.code || String(q.number).padStart(3, '0')}</span><span>{q.topic}</span>
+      {isSering(q) && <span className="skim-freq" title={tt('Berapa kali soal ini muncul di tabulasi')}>{tt('Muncul {0}×', freqOf(q))}</span>}
       <button className={`skim-mark ${marked ? 'is-marked' : ''}`} type="button" aria-label={`${marked ? tt('Hapus penanda') : tt('Tandai')} ${tt('soal {0}', q.code || q.number)}`} aria-pressed={marked} onClick={() => onMark(q.id)}><Bookmark size={17} aria-hidden="true" /></button>
     </div>
     <h2 id={heading} className="skim-stem"><RichContent value={q.stem} /></h2>
@@ -102,6 +103,7 @@ function LoadedPackage({ packet, data, subject }) {
   const [topic, setTopic] = useState('');
   const [filter, setFilter] = useState('semua');
   const [source, setSource] = useState('');
+  const [sering, setSering] = useState(params.get('sering') === '1');
   const [showExplanation, setShowExplanation] = useState(true);
   const [compact, setCompact] = useState(false);
   const [orderSeed, setOrderSeed] = useState(0);
@@ -113,18 +115,20 @@ function LoadedPackage({ packet, data, subject }) {
   const [saved, setSaved] = useState(() => { try { return cleanSaved(JSON.parse(localStorage.getItem(key) || '{}'), questions); } catch { return EMPTY; } });
   useEffect(() => { try { localStorage.setItem(key, JSON.stringify(saved)); } catch { setStorageFailed(true); } }, [key, saved]);
   const topics = useMemo(() => [...new Set(questions.map((q) => q.topic))], [questions]);
-  const filtered = useMemo(() => filterQuestions(questions, { search, topic, filter, source }, saved), [questions, search, topic, filter, source, saved]);
+  const seringCount = useMemo(() => questions.filter(isSering).length, [questions]);
+  const filtered = useMemo(() => filterQuestions(questions, { search, topic, filter, source, sering: sering && seringCount > 0 }, saved), [questions, search, topic, filter, source, sering, seringCount, saved]);
   // Urutan acak hanya mengikuti seed dan daftar id, bukan jawaban, supaya soal tidak melompat saat dijawab.
   const idsKey = filtered.map((q) => q.id).join('|');
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  const shown = useMemo(() => shuffleQuestions(filtered, orderSeed), [idsKey, orderSeed]);
+  const shown = useMemo(() => shuffleQuestions(sering && seringCount > 0 && !orderSeed ? bySeringDesc(filtered) : filtered, orderSeed), [idsKey, orderSeed, sering]);
   const newSeed = () => (Math.floor(Math.random() * 2147483646) + 1);
   const stats = useMemo(() => packetStats(questions, saved), [questions, saved]);
   const answer = useCallback((id, letter) => setSaved((s) => ({ ...s, answers: { ...s.answers, [id]: letter } })), []);
   const mark = useCallback((id) => setSaved((s) => ({ ...s, marked: { ...s.marked, [id]: !s.marked[id] } })), []);
   const clear = useCallback((id) => setSaved((s) => { const answers = { ...s.answers }; delete answers[id]; return { ...s, answers }; }), []);
   const switchMode = (next) => { setMode(next); setParams((p) => { const n = new URLSearchParams(p); n.set('mode', next); return n; }, { replace: true }); };
-  const clearFilters = () => { setSearch(''); setTopic(''); setFilter('semua'); setSource(''); };
+  const toggleSering = (on) => { setSering(on); setParams((p) => { const n = new URLSearchParams(p); if (on) n.set('sering', '1'); else n.delete('sering'); return n; }, { replace: true }); };
+  const clearFilters = () => { setSearch(''); setTopic(''); setFilter('semua'); setSource(''); toggleSering(false); };
   return <div className={`skim-root skim-${packet.tone}`}>
     <Link className="skim-back" to={back}><ArrowLeft size={16} aria-hidden="true" /> {packet.mk === 'fk' ? tt('Pilih UTB / UAB') : subject.nama}</Link>
     <header className="skim-package-head"><div><span className="skim-kicker">{tt('SATU HALAMAN')} · {packet.short}</span><h1>{tt(packet.name)}</h1>
@@ -138,6 +142,7 @@ function LoadedPackage({ packet, data, subject }) {
       <label className="skim-select"><span>{tt('Bab')}</span><select value={topic} onChange={(e) => setTopic(e.target.value)}><option value="">{tt('Semua bab')}</option>{topics.map((t) => <option key={t} value={t}>{t}</option>)}</select></label>
       {packet.mk === 'pk' && <label className="skim-select"><span>{tt('Sumber')}</span><select value={source} onChange={(e) => setSource(e.target.value)}><option value="">{tt('Semua sumber')}</option><option value="html">{tt('HTML awal')}</option><option value="pdf">{tt('Tabulasi PDF')}</option></select></label>}
       <label className="skim-select"><span>{tt('Tampilkan')}</span><select value={filter} onChange={(e) => setFilter(e.target.value)}><option value="semua">{tt('Semua soal')}</option><option value="belum">{tt('Belum dijawab')}</option><option value="salah">{tt('Jawaban salah')}</option><option value="tandai">{tt('Ditandai')}</option></select></label>
+      {seringCount > 0 && <div className="skim-toggles skim-sering"><label><input type="checkbox" checked={sering} onChange={(e) => toggleSering(e.target.checked)} /> {tt('Hanya soal yang sering keluar (≥{0}× di tabulasi) · {1} soal', FREQ_MIN, seringCount)}</label></div>}
       <div className="skim-toggles"><label><input type="checkbox" checked={!!orderSeed} onChange={(e) => setOrderSeed(e.target.checked ? newSeed() : 0)} /> {tt('Acak urutan soal')}</label>{!!orderSeed && <button type="button" onClick={() => setOrderSeed(newSeed())}>{tt('Acak ulang')}</button>}<label><input type="checkbox" checked={!!optSeed} onChange={(e) => setOptSeed(e.target.checked ? newSeed() : 0)} /> {tt('Acak pilihan jawaban')}</label>{!!optSeed && <button type="button" onClick={() => setOptSeed(newSeed())}>{tt('Acak ulang')}</button>}</div>
       {mode === 'skimming' && <div className="skim-toggles"><label><input type="checkbox" checked={showExplanation} onChange={(e) => setShowExplanation(e.target.checked)} /> {tt('Semua pembahasan')}</label><label><input type="checkbox" checked={compact} onChange={(e) => setCompact(e.target.checked)} /> {tt('Tampilan ringkas')}</label></div>}
     </div>
