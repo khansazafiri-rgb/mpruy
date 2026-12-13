@@ -20,10 +20,23 @@ export function cleanSaved(raw, questions) {
   if (raw?.marked && typeof raw.marked === 'object') Object.keys(raw.marked).forEach((id) => { if (valid.has(id) && raw.marked[id]) marked[id] = true; });
   return { answers, marked };
 }
-export function filterQuestions(questions, { search = '', topic = '', filter = 'semua', source = '' } = {}, saved = {}) {
+// "Sering keluar" = muncul di tabulasi lebih dari 2 kali (3 kali atau lebih).
+export const FREQ_MIN = 3;
+// Berapa kali satu soal muncul di tabulasi. Farmakologi menyimpannya di `frequency`; Patologi Klinik mencatat tiap
+// kemunculan sebagai satu sumber berjenis `pdf`. Paket tanpa data kemunculan (mis. Patologi Anatomi) bernilai 0.
+export function freqOf(q) {
+  const f = Number(q?.frequency);
+  if (Number.isFinite(f) && f > 0) return Math.floor(f);
+  return (q?.sources || []).filter((s) => s.kind === 'pdf').length;
+}
+export const isSering = (q) => freqOf(q) >= FREQ_MIN;
+// Urut dari yang paling sering keluar; soal sama sering tetap berurutan seperti semula.
+export const bySeringDesc = (list) => list.map((q, i) => ({ q, i, f: freqOf(q) })).sort((a, b) => b.f - a.f || a.i - b.i).map((x) => x.q);
+export function filterQuestions(questions, { search = '', topic = '', filter = 'semua', source = '', sering = false } = {}, saved = {}) {
   const needle = searchable(search).trim();
   return questions.filter((q) => {
     if (topic && q.topic !== topic) return false;
+    if (sering && !isSering(q)) return false;
     if (source && !(q.sources || []).some((s) => s.kind === source)) return false;
     const chosen = saved.answers?.[q.id];
     if (filter === 'belum' && chosen) return false;
