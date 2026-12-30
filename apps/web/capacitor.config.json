@@ -2,7 +2,7 @@
   "appId": "com.medcoel.app",
   "appName": "MedCoel",
   "webDir": "dist",
-  "backgroundColor": "#F8F7F3",
+  "backgroundColor": "#F6F3EA",
   "plugins": {
     "SystemBars": {
       "style": "LIGHT",
