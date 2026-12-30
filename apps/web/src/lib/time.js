@@ -108,9 +108,9 @@ export function duration(sec) {
   const h = Math.floor(s / 3600);
   const m = Math.floor((s % 3600) / 60);
   const r = s % 60;
-  if (h) return `${h} j ${m} m`;
-  if (m) return `${m} m ${r} d`;
-  return `${r} d`;
+  if (h) return `${h} jam ${m} menit`;
+  if (m) return `${m} menit ${r} detik`;
+  return `${r} detik`;
 }
 
 export function clock(sec) {

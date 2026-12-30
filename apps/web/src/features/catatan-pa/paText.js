@@ -123,6 +123,7 @@ const EN = {
   '{0} bab · {1} soal': '{0} chapters · {1} questions', 'Memuat…': 'Loading…', 'Catatan {0}': '{0} notes',
   'Patologi Anatomi': 'Anatomical Pathology', 'Patologi Klinik': 'Clinical Pathology', 'Farmakologi': 'Pharmacology',
   'Bab bergambar, latihan soal, flashcard, praktikum, dan Spot Test.': 'Illustrated chapters, practice questions, flashcards, practicals and Spot Test.',
+  'Bab bergambar, latihan soal, dan flashcard.': 'Illustrated chapters, practice questions and flashcards.',
   'Bab bergambar, skema interaktif, latihan soal, dan flashcard.': 'Illustrated chapters, interactive diagrams, practice questions and flashcards.',
   'Bab bergambar, skema interaktif, kalkulator dosis, dan latihan soal UAB dan UTB.': 'Illustrated chapters, interactive diagrams, a dose calculator and UAB and UTB practice questions.',
   'Progres soal {0}': '{0} question progress', 'Cari di Catatan {0}': 'Search in {0} notes',

@@ -266,14 +266,14 @@ const KIND = { racik: Racik, urutkan: Urutkan, spot: Spot, pasangan: Pasangan, s
 
 /** Satu visual interaktif dengan lencana tt('Skema interaktif') dan ⚠️ untuk status perlu-dicek. */
 export default function Visual({ spec, glos }) {
-  const { praktikum } = useSubject();
+  const { mk } = useSubject();
   const Body = KIND[spec.jenis];
   if (!Body) return null;
   return (
     <figure className="pa-viz">
       <header>
         <p className="pa-viz-t">{spec.judul}</p>
-        <span className="chip chip-info">{praktikum ? tt('Skema interaktif (bukan preparat sebenarnya)') : tt('Skema interaktif')}</span>
+        <span className="chip chip-info">{mk === 'pa' ? tt('Skema interaktif (bukan preparat sebenarnya)') : tt('Skema interaktif')}</span>
       </header>
       <Body spec={spec} glos={glos} />
       {spec.caption && <figcaption>{spec.caption}</figcaption>}

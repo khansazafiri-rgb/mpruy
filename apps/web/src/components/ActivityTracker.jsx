@@ -16,7 +16,7 @@ export default function ActivityTracker() {
   useEffect(() => {
     if (!enabled) return undefined;
     const t = createTracker({
-      send: (payload) => sendActivity(pb.authStore.token, payload),
+      send: (payload) => sendActivity(pb.authStore.token, payload, pb.buildURL('/api/medcoel/activity')),
       isVisible: () => document.visibilityState === 'visible',
     });
     tracker.current = t;

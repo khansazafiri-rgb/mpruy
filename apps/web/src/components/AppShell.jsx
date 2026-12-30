@@ -3,13 +3,17 @@ import {
   FlaskConical, Bell, BookOpen, BookMarked, CalendarDays, ClipboardList, ChevronDown, History, Home, LayoutDashboard, LogOut, Menu, MessageCircle, School, Stethoscope, Trophy, TrendingUp, User, X,
 } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
+import { Link, Navigate, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '@/context/AuthContext';
 import { api } from '@/lib/api';
 import { serverIsBehind } from '@/lib/serverVersion';
+import AppBar from '@/features/app/AppBar';
+import { savedFaculty, setupSteps } from '@/features/app/faculties';
+import { isApp } from '@/lib/native';
 import AnnouncementPopup from './AnnouncementPopup';
 import ChatAdminWidget from './ChatAdminWidget';
 import TutorialGate from '@/features/onboarding/TutorialGate';
+import { SHOW_ATLAS } from '@/lib/visibility';
 import Logo from './Logo';
 import LanguageSwitch from './LanguageSwitch';
 import ScrollableNav from './ScrollableNav';
@@ -32,13 +36,19 @@ const ALL_NAV = [
 export default function AppShell() {
   const { me, logout, isAdmin, refresh } = useAuth();
   // Menu Kampusmu selalu tampil (server mengirim drillingAvailable = true); isinya tetap hanya milik kampus pengguna.
-  const NAV = ALL_NAV.filter((n) => !n.drilling || me?.drillingAvailable);
+  const NAV = ALL_NAV.filter((n) => (!n.drilling || me?.drillingAvailable) && (SHOW_ATLAS || n.to !== '/anatomy'));
   const [menu, setMenu] = useState(false);
   const [drawer, setDrawer] = useState(false);
   const loc = useLocation();
   const nav = useNavigate();
 
   useEffect(() => { setMenu(false); setDrawer(false); }, [loc.pathname]);
+  useEffect(() => {
+    if (!drawer) return undefined;
+    const onKey = (e) => { if (e.key === 'Escape') setDrawer(false); };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [drawer]);
   // Hitungan notifikasi diperbarui saat pindah halaman.
   useEffect(() => { refresh(); }, [loc.pathname, refresh]);
 
@@ -55,10 +65,13 @@ export default function AppShell() {
   const unread = me?.unreadNotifications || 0;
   const doLogout = () => { logout(); nav('/masuk'); };
 
+  // Aplikasi: setelah masuk, tanyakan fakultas dan fokus yang belum ada di akun.
+  if (isApp && setupSteps(me, savedFaculty(me?.id)).length) return <Navigate to="/mulai" replace />;
+
   return (
-    <div className="app-frame min-h-screen pb-20 lg:pb-0">
+    <div className="app-frame min-h-dvh">
       <a href="#isi" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-surface focus:px-3 focus:py-2">Lewati ke isi</a>
-      <header className="app-header sticky top-0 z-40 border-b border-line">
+      {isApp ? <AppBar me={me} unread={unread} /> : <header className="app-header sticky top-0 z-40 border-b border-line">
         <div className="app-header-inner mx-auto flex h-16 min-w-0 max-w-6xl items-center gap-3 px-4">
           <button type="button" className="btn-icon rounded-lg lg:hidden" onClick={() => setDrawer(true)} aria-label="Buka menu">
             <Menu size={22} />
@@ -92,11 +105,11 @@ export default function AppShell() {
             </div>
           </div>
         </div>
-      </header>
+      </header>}
 
       {drawer && (
         <div className="fixed inset-0 z-50 bg-ink/40 lg:hidden" onClick={() => setDrawer(false)}>
-          <div className="mobile-drawer h-full w-72 bg-surface p-4 shadow-pop" onClick={(e) => e.stopPropagation()}>
+          <div role="dialog" aria-modal="true" aria-label="Menu" className="mobile-drawer w-64 bg-surface shadow-pop" onClick={(e) => e.stopPropagation()}>
             <div className="mb-4 flex items-center justify-between">
               <Logo />
               <button type="button" onClick={() => setDrawer(false)} className="btn-icon rounded-lg" aria-label="Tutup menu"><X size={20} /></button>
@@ -124,11 +137,12 @@ export default function AppShell() {
       <nav className="bottom-nav fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-line bg-surface lg:hidden" aria-label="Navigasi bawah">
         {NAV.filter((n) => !n.noBottom && n.to !== '/chat-admin').map((n) => (
           <NavLink key={n.to} to={n.to} className={({ isActive }) => clsx('flex flex-col items-center gap-0.5 py-2 text-[12px] font-semibold', isActive ? 'is-active text-brand' : 'text-ink-muted')}>
-            <n.icon size={21} aria-hidden /> <span className="truncate">{n.short || n.label}</span>
+            <n.icon size={isApp ? 24 : 21} aria-hidden /> <span className="truncate">{n.short || n.label}</span>
           </NavLink>
         ))}
       </nav>
-      <ChatAdminWidget />
+      {/* Di aplikasi Chat Admin ada di deretan fitur Beranda, supaya tidak menutupi isi. */}
+      {!isApp && <ChatAdminWidget />}
       <AnnouncementPopup />
       <TutorialGate />
     </div>

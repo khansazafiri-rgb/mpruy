@@ -1,5 +1,5 @@
 /* Catatan Dokter Muda (DM). Hanya memakai token MEDCOEL (index.css); tampilan terang, tenang, mudah dipindai. */
-.dm-root { min-width: 0; --dm-sticky: 72px; }
+.dm-root { min-width: 0; --dm-sticky: calc(72px + var(--sat)); }
 .dm-root .meta { font-size: 13px; color: rgb(var(--ink-muted)); }
 .dm-crumb { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-bottom: 14px; font-size: 14px; font-weight: 700; color: rgb(var(--ink-muted)); }
 .dm-crumb a:hover { color: rgb(var(--brand)); }
@@ -222,7 +222,7 @@ kbd { font-family: ui-monospace, monospace; font-size: 11px; padding: 1px 6px; m
 .dm-fig-btn { position: relative; display: block; padding: 0; width: 100%; cursor: zoom-in; text-align: left; }
 .dm-fig-zoom { position: absolute; right: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: rgb(var(--ink) / .78); color: #fff; font-size: 12px; font-weight: 600; }
 .dm-fig figcaption { font-size: 13.5px; color: rgb(var(--ink-muted)); line-height: 1.5; }
-.dm-lightbox { position: fixed; inset: 0; z-index: 90; background: rgb(10 20 26 / .92); display: grid; grid-template-rows: auto 1fr auto; gap: 10px; padding: 12px; }
+.dm-lightbox { position: fixed; inset: 0; z-index: 90; background: rgb(10 20 26 / .92); display: grid; grid-template-rows: auto 1fr auto; gap: 10px; padding: calc(12px + var(--sat)) calc(12px + var(--sar)) calc(12px + var(--sab)) calc(12px + var(--sal)); }
 .dm-lb-bar { display: flex; gap: 8px; justify-content: flex-end; }
 .dm-lb-body { overflow: auto; display: grid; place-items: center; min-height: 0; }
 .dm-lb-body .dm-img { width: min(100%, 1400px); border: 0; background: #fff; }
@@ -282,7 +282,7 @@ kbd { font-family: ui-monospace, monospace; font-size: 11px; padding: 1px 6px; m
 /* =====================================================================
    Tampilan baru (meniru catatan eksklusif PA/PK): jalur belajar, stase bergambar, SKDI, kartu per bagian.
    ===================================================================== */
-.dm-root.pa-root { --pa-sticky: 64px; }
+.dm-root.pa-root { --pa-sticky: var(--header-h); }
 
 /* pilih jalur */
 .dm-jalur { display: grid; gap: 16px; grid-template-columns: 1fr; }

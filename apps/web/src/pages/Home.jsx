@@ -16,6 +16,8 @@ import { api } from '@/lib/api';
 import { KIND } from '@/lib/labels';
 import pb from '@/lib/pb';
 import { daysUntil, fmtDateTime, relative } from '@/lib/time';
+import FeatureGrid from '@/features/app/FeatureGrid';
+import { isApp } from '@/lib/native';
 import { fmtMinutes } from '@/features/study/studyLib';
 import { toneClass } from '@/lib/tone';
 import { pendingTutorials } from '@/lib/tutorial';
@@ -33,7 +35,7 @@ const DAILY_TIPS = [
 function homeTip({ progress, ongoing, next }) {
   const days = next ? daysUntil(next.examAt, next.timezone) : null;
   if (days !== null && days >= 0 && days <= 3) return { mascot: 'nilo', mood: 'think', text: `${days === 0 ? 'Ujian hari ini' : days === 1 ? 'Ujian besok' : `Ujian ${days} hari lagi`}. Ulangi soal yang pernah salah, lalu tidur cukup ya.` };
-  if (ongoing.length) return { mascot: 'kori', mood: 'wave', text: 'Ada latihan yang belum selesai. Lanjutkan dari bagian Lanjutkan di bawah.' };
+  if (ongoing.length) return { mascot: 'kori', mood: 'wave', text: 'Ada latihan yang belum selesai. Lanjutkan dari bagian Lanjutkan di atas.' };
   if ((progress?.streak || 0) >= 3) return { mascot: 'kila', mood: 'cheer', text: `${progress.streak} hari aktif berturut-turut! Satu BAB kecil hari ini sudah cukup untuk menjaganya.` };
   const n = Math.floor(Date.now() / 86400000) % DAILY_TIPS.length;
   return { mascot: DAILY_TIPS[n][0], mood: 'idle', text: DAILY_TIPS[n][1] };
@@ -96,6 +98,7 @@ export default function Home() {
     api('study/overview').then(setStudy).catch(() => {});
   }, []);
 
+  const firstName = (me?.name || '').trim().split(/\s+/)[0];
   const next = exams[0];
   const banners = exams.filter((x) => {
     const d = daysUntil(x.examAt, x.timezone);
@@ -109,13 +112,44 @@ export default function Home() {
   const dayName = (d) => new Intl.DateTimeFormat(getLanguage() === 'en' ? 'en-GB' : 'id-ID', { weekday: 'narrow', timeZone: 'UTC' }).format(new Date(`${d}T00:00:00Z`));
 
   return (
-    <div className="space-y-10">
+    <div className="space-y-8 md:space-y-10">
       <header className="page-head home-head">
         <p className="eyebrow mb-3">{today}</p>
-        <h1 className="page-title">Halo, <span className="hl" translate="no">{me?.name?.split(' ')[0]}</span>.</h1>
+        <h1 className="page-title">{firstName ? <>Halo, <span className="hl" translate="no">{firstName}</span>.</> : 'Halo!'}</h1>
         <p className="mt-3 max-w-xl text-[17px] text-ink-muted">Mau mulai dari mana hari ini? Satu BAB kecil pun tetap dihitung.</p>
         <p className="hand page-head-note home-note" aria-hidden>sedikit lebih paham, setiap hari ✎</p>
       </header>
+      {/* Aksi belajar lebih dulu, baru tips dan jadwal. */}
+      {ongoing.length > 0 && (
+        <section aria-labelledby="ongoing-title">
+          <h2 id="ongoing-title" className="section-title mb-4">Lanjutkan pengerjaan</h2>
+          <div className="resume-rail grid gap-3 md:grid-cols-3">
+            {ongoing.map((a) => (
+              <Link key={a.id} to={`/kerjakan/${a.id}`} className="resume-card card-chunky tone-surface tone-sky group">
+                <span className="resume-icon"><PlayCircle size={22} aria-hidden /></span>
+                <span className="min-w-0">
+                  <span className="block truncate font-bold text-ink">{a.title}</span>
+                  <span className="block text-[13px] font-medium text-[rgb(var(--tone-fg))]">{KIND[a.kind]} · dimulai {relative(a.created)}</span>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {!ongoing.length && (
+        <Link to="/mata-kuliah?soal=1" className="resume-card card-chunky tone-surface tone-sky group">
+          <span className="resume-icon"><PlayCircle size={22} aria-hidden /></span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-bold text-ink">Mulai latihan soal</span>
+            <span className="block text-[14px] font-medium text-[rgb(var(--tone-fg))]">Pilih mata kuliah yang soalnya sudah siap</span>
+          </span>
+          <ArrowRight size={18} className="shrink-0" aria-hidden />
+        </Link>
+      )}
+
+      {isApp && <FeatureGrid />}
+
       {(() => { const t = homeTip({ progress, ongoing, next }); return <MascotTip mascot={t.mascot} mood={t.mood} size={68} className="max-w-2xl">{t.text}</MascotTip>; })()}
       <Alert>{error}</Alert>
 
@@ -201,23 +235,6 @@ export default function Home() {
           </section>
         );
       })()}
-
-      {ongoing.length > 0 && (
-        <section aria-labelledby="ongoing-title">
-          <h2 id="ongoing-title" className="section-title mb-4">Lanjutkan pengerjaan</h2>
-          <div className="grid gap-3 md:grid-cols-3">
-            {ongoing.map((a) => (
-              <Link key={a.id} to={`/kerjakan/${a.id}`} className="resume-card card-chunky tone-surface tone-sky group">
-                <span className="resume-icon"><PlayCircle size={22} aria-hidden /></span>
-                <span className="min-w-0">
-                  <span className="block truncate font-bold text-ink">{a.title}</span>
-                  <span className="block text-[13px] font-medium text-[rgb(var(--tone-fg))]">{KIND[a.kind]} · dimulai {relative(a.created)}</span>
-                </span>
-              </Link>
-            ))}
-          </div>
-        </section>
-      )}
 
       {(me?.role || 'user') === 'user' && <TutorialCard me={me} compact={!pendingTutorials(me).length} />}
 

@@ -12,7 +12,7 @@ import Home from './Home';
 import Cari from './Cari';
 import { FlashcardBab, FlashcardList } from './Flashcard';
 import { PraktikumList, PraktikumModul } from './Praktikum';
-import { PraktikumVideoList, PraktikumVideoModul } from './PraktikumVideo';
+import { PraktikumVideoList, PraktikumVideoModul } from './PraktikumVideo.jsx';
 import Soal from './Soal';
 import Skimming from './Skimming';
 import { ProgressProvider, SubjectProvider, useAccess } from './paApi';

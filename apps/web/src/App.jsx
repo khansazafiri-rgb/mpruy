@@ -2,8 +2,11 @@ import { lazy, Suspense, useEffect } from 'react';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import ActivityTracker from './components/ActivityTracker';
 import AppShell from './components/AppShell';
+import NativeBack from './components/NativeBack';
 import { PageLoader } from './components/ui';
 import { useAuth } from './context/AuthContext';
+import { isApp } from './lib/native';
+import { SHOW_ATLAS } from '@/lib/visibility';
 import Landing from './pages/Landing';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
@@ -61,6 +64,10 @@ const AdminSim = lazy(() => import('./pages/admin/SimCases'));
 const AdminDrilling = lazy(() => import('./pages/admin/DrillingAdmin'));
 const AdminActivity = lazy(() => import('./pages/admin/ActivityAdmin'));
 
+const GuestHome = lazy(() => import('./features/app/GuestHome'));
+const TryQuestion = lazy(() => import('./features/app/TryQuestion'));
+const Setup = lazy(() => import('./features/app/Setup'));
+
 function ScrollTop() {
   const { pathname } = useLocation();
   useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
@@ -76,6 +83,14 @@ function RequireAuth({ children, admin = false }) {
   return children;
 }
 
+// Dibuka dari ikon aplikasi dengan sesi yang masih aktif: langsung ke ruang belajar. Di browser landing tetap tampil.
+function Start() {
+  const { me, ready } = useAuth();
+  if (isApp && !ready) return <PageLoader />;
+  if (isApp) return me ? <Navigate to="/beranda" replace /> : <GuestHome />;
+  return <Landing />;
+}
+
 function GuestOnly({ children }) {
   const { me, ready } = useAuth();
   if (!ready) return <PageLoader />;
@@ -87,15 +102,18 @@ export default function App() {
   return (
     <>
       <ScrollTop />
+      <NativeBack />
       <ActivityTracker />
       <Suspense fallback={<PageLoader />}>
         <Routes>
-          <Route path="/" element={<Landing />} />
+          <Route path="/" element={<Start />} />
           <Route path="/masuk" element={<GuestOnly><Login /></GuestOnly>} />
           <Route path="/daftar" element={<GuestOnly><Signup /></GuestOnly>} />
+          {isApp && <Route path="/coba" element={<TryQuestion />} />}
+          {isApp && <Route path="/mulai" element={<RequireAuth><Setup /></RequireAuth>} />}
           <Route path="/lupa-password" element={<ForgotPassword />} />
           <Route path="/kebijakan-privasi" element={<Privacy />} />
-          <Route path="/anatomy/*" element={<RequireAuth><AnatomyProduct /></RequireAuth>} />
+          <Route path="/anatomy/*" element={<RequireAuth>{SHOW_ATLAS ? <AnatomyProduct /> : <Navigate to="/beranda" replace />}</RequireAuth>} />
           <Route path="/kerjakan/:id" element={<RequireAuth><Runner /></RequireAuth>} />
           <Route element={<RequireAuth><AppShell /></RequireAuth>}>
             <Route path="/beranda" element={<Home />} />
@@ -134,7 +152,7 @@ export default function App() {
             <Route path="pesan" element={<AdminSupport />} />
             <Route path="pengajuan" element={<AdminSubmissions />} />
             <Route path="lab" element={<LabAdmin />} />
-            <Route path="anatomy" element={<AnatomyAnnotator />} />
+            {SHOW_ATLAS && <Route path="anatomy" element={<AnatomyAnnotator />} />}
             <Route path="soal" element={<AdminQuestions />} />
             <Route path="laporan" element={<AdminReports />} />
             <Route path="pengumuman" element={<AdminAnnouncements />} />

@@ -1,5 +1,5 @@
 import { ArrowLeft, BookOpen, BookOpenCheck, CheckCircle2, ChevronDown, ChevronRight, Clock, Layers, MessageCircle, Minus, Package, PlayCircle, Plus, School, SlidersHorizontal } from 'lucide-react';
-import { useEffect, useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
 import Ecg from '@/components/Ecg';
@@ -292,10 +292,10 @@ function ChapterRow({ c, n, onPick, withMateri }) {
   );
 }
 
-function ChoiceCard({ step, icon: Icon, title, text, meta, disabled, onClick }) {
+function ChoiceCard({ step, icon: Icon, title, text, meta, onClick }) {
   return (
-    <button type="button" onClick={onClick} disabled={disabled} className="choice-card card-chunky group flex flex-col items-start gap-1.5 p-4 text-left">
-      <span className="choice-top"><span className="choice-icon"><Icon size={22} aria-hidden /></span><span className="choice-step" aria-hidden>Langkah {step}</span></span>
+    <button type="button" onClick={onClick} className="choice-card card-chunky group flex flex-col items-start gap-1.5 p-4 text-left">
+      <span className="choice-top"><span className="choice-icon"><Icon size={22} aria-hidden /></span>{step && <span className="choice-step" aria-hidden>Langkah {step}</span>}</span>
       <span className="font-display text-lg font-bold text-ink group-enabled:group-hover:text-brand">{title}</span>
       <span className="text-[14px] leading-relaxed text-ink-muted">{text}</span>
       <span className="mt-auto pt-1 text-[13px] font-semibold text-[rgb(var(--tone-fg,var(--brand)))]">{meta}</span>
@@ -308,15 +308,22 @@ function ChapterChoice({ subject, chapter, onPractice, onClose }) {
   const nav = useNavigate();
   const hasQ = chapter.total > 0;
   const base = `/mata-kuliah/${subject.slug}`;
+  const all = [
+    { key: 'materi', name: 'Materi', icon: BookOpen, title: 'Belajar materi', text: 'Catatan bergambar per bagian, lengkap dengan poin high-yield.', meta: 'Siap dibaca', ready: chapter.hasNotes, go: () => nav(`${base}/materi/${chapter.id}`) },
+    { key: 'flashcard', name: 'Flashcard', icon: Layers, title: 'Flashcard', text: 'Kartu hafalan istilah dan poin penting. Balik kartu, tandai hafal.', meta: 'Siap dipakai', ready: chapter.hasCards, go: () => nav(`${base}/flashcard/${chapter.id}`) },
+    { key: 'soal', name: 'Latihan soal', icon: PlayCircle, title: 'Latihan soal', text: 'Atur jumlah soal dan caranya. Pembahasan muncul per soal.', meta: `${chapter.answered}/${chapter.total} soal dikerjakan`, ready: hasQ, go: () => { onClose(); onPractice(chapter); } },
+  ];
+  // Hanya yang bisa dibuka yang jadi tombol; yang belum ada cukup disebut di satu baris.
+  const open = all.filter((x) => x.ready);
+  const soon = all.filter((x) => !x.ready).map((x) => x.name);
   return (
     <Modal open title={chapter.title} onClose={onClose}>
       <div className="space-y-4">
-        <MascotTip mascot="kori" mood="wave" size={56}>Urutan yang enak: baca materi, hafalkan lewat flashcard, lalu uji dengan latihan soal. Boleh juga langsung loncat ke mana saja.</MascotTip>
-        <div className="grid gap-3 sm:grid-cols-3">
-          <ChoiceCard step={1} icon={BookOpen} title="Belajar materi" text="Catatan bergambar per bagian, lengkap dengan poin high-yield." meta={chapter.hasNotes ? 'Siap dibaca' : 'Segera hadir'} disabled={!chapter.hasNotes} onClick={() => nav(`${base}/materi/${chapter.id}`)} />
-          <ChoiceCard step={2} icon={Layers} title="Flashcard" text="Kartu hafalan istilah dan poin penting. Balik kartu, tandai hafal." meta={chapter.hasCards ? 'Siap dipakai' : 'Segera hadir'} disabled={!chapter.hasCards} onClick={() => nav(`${base}/flashcard/${chapter.id}`)} />
-          <ChoiceCard step={3} icon={PlayCircle} title="Latihan soal" text="Atur jumlah soal dan caranya. Pembahasan muncul per soal." meta={hasQ ? `${chapter.answered}/${chapter.total} soal dikerjakan` : 'Soal segera hadir'} disabled={!hasQ} onClick={() => { onClose(); onPractice(chapter); }} />
+        {open.length === 3 && <MascotTip mascot="kori" mood="wave" size={56}>Urutan yang enak: baca materi, hafalkan lewat flashcard, lalu uji dengan latihan soal. Boleh juga langsung loncat ke mana saja.</MascotTip>}
+        <div className={`grid gap-3 ${['', '', 'sm:grid-cols-2', 'sm:grid-cols-3'][open.length] || ''}`}>
+          {open.map((x, i) => <ChoiceCard key={x.key} step={open.length === 3 ? i + 1 : null} icon={x.icon} title={x.title} text={x.text} meta={x.meta} onClick={x.go} />)}
         </div>
+        {soon.length > 0 && <p className="card-source">Segera hadir: {soon.join(', ')}</p>}
       </div>
     </Modal>
   );
@@ -340,6 +347,13 @@ export default function SubjectDetail() {
     const c = chapters.find((x) => x.id === babParam && x.total > 0);
     if (c) setPractice(c);
   }, [babParam, chapters]);
+  // Datang dari saringan "ada soal": di HP dan tablet langsung ke daftar BAB, tidak perlu menggulir melewati kartu mata kuliah.
+  const cameFiltered = useRef(searchParams.has('ada'));
+  useEffect(() => {
+    if (!chapters.length || !cameFiltered.current) return;
+    cameFiltered.current = false;
+    if (window.matchMedia('(max-width: 1023px)').matches) document.getElementById('pilih-bab')?.scrollIntoView({ block: 'start' });
+  }, [chapters]);
 
   if (loading) return <PageLoader />;
   if (error) return <Alert>{error.message}</Alert>;
@@ -356,6 +370,11 @@ export default function SubjectDetail() {
   // BAB yang sudah bisa dibuka (punya materi atau soal) di daftar utama; sisanya "segera hadir".
   const ready = numbered.filter((c) => c.total > 0 || (withMateri && (c.hasNotes || c.hasCards)));
   const soon = numbered.filter((c) => !ready.includes(c));
+  // Saring BAB menurut yang tersedia; disimpan di alamat supaya bertahan saat kembali dari materi atau kuis.
+  const show = ['materi', 'soal'].includes(searchParams.get('ada')) ? searchParams.get('ada') : 'semua';
+  const setShow = (v) => setSearchParams((p) => { const n = new URLSearchParams(p); if (v === 'semua') n.delete('ada'); else n.set('ada', v); return n; }, { replace: true });
+  const canFilter = withMateri && withQ.length > 0 && withQ.length < ready.length;
+  const listed = !canFilter || show === 'semua' ? ready : ready.filter((c) => (show === 'soal' ? c.total > 0 : c.hasNotes));
   const pick = (c) => (withMateri ? setChoice(c) : c.total > 0 && setPractice(c));
 
   return (
@@ -409,7 +428,7 @@ export default function SubjectDetail() {
         <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
           <div>
             <p className="eyebrow mb-2">{campusOnly ? 'Materi kampusmu' : 'Pilih BAB'}</p>
-            <h2 id="pilih-bab" className="section-title">{campusOnly ? 'Materi yang sudah tersedia' : withMateri ? 'Mau mulai dari BAB mana?' : 'Pilih BAB, lalu atur sesi latihanmu'}</h2>
+            <h2 id="pilih-bab" className="section-title review-section">{campusOnly ? 'Materi yang sudah tersedia' : withMateri ? 'Mau mulai dari BAB mana?' : 'Pilih BAB, lalu atur sesi latihanmu'}</h2>
           </div>
           {chapters.length > 0 && <p className="text-sm text-ink-muted">{withMateri && <><b className="text-ink">{noted.length}</b> ada materi · </>}<b className="text-ink">{withQ.length}</b> ada soal · <b className="text-ink">{soon.length}</b> segera hadir</p>}
         </div>
@@ -420,9 +439,16 @@ export default function SubjectDetail() {
           <EmptyState icon={BookOpenCheck} title="Belum ada BAB">Admin sedang menyiapkan soal untuk mata kuliah ini. Kamu juga bisa mengirim PDF soal lewat Chat Admin.</EmptyState>
         ) : (
           <div className="space-y-5">
+            {canFilter && (
+              <div className="filter-pills" role="group" aria-label="Saring BAB">
+                {[['semua', 'Semua', ready.length], ['soal', 'Ada soal', withQ.length], ['materi', 'Ada materi', noted.length]].map(([k, label, n]) => (
+                  <button key={k} type="button" aria-pressed={show === k} onClick={() => setShow(k)}>{label}<span>{n}</span></button>
+                ))}
+              </div>
+            )}
             {ready.length > 0 ? (
               <ul className="chapter-sheet card-chunky">
-                {ready.map((c) => <ChapterRow key={c.id} c={c} n={c.n} onPick={pick} withMateri={withMateri} />)}
+                {listed.map((c) => <ChapterRow key={c.id} c={c} n={c.n} onPick={pick} withMateri={withMateri} />)}
               </ul>
             ) : (
               <div className="paper-sheet flex flex-col items-start gap-3 p-6 sm:flex-row sm:items-center">

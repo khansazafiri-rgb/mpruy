@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MedCoel</string>
+    <string name="title_activity_main">MedCoel</string>
+    <string name="package_name">com.medcoel.app</string>
+    <string name="custom_url_scheme">com.medcoel.app</string>
+</resources>

@@ -86,8 +86,9 @@ function Player({ modul, videoRef, onReload }) {
             <button type="button" className="btn-primary btn-sm" onClick={() => { setFailed(false); onReload(); }}><RotateCcw size={15} aria-hidden /> {tt('Muat ulang video')}</button>
           </div>
         ) : (
+          // crossOrigin: di aplikasi HP server beda origin, dan tanpa ini subtitle ditolak.
           // key = alamat bertoken: muat ulang data (token baru) memasang ulang elemen video
-          <video key={m.video} ref={videoRef} className="pv-video" controls playsInline preload="metadata" controlsList="nodownload"
+          <video key={m.video} ref={videoRef} crossOrigin="anonymous" className="pv-video" controls playsInline preload="metadata" controlsList="nodownload"
             poster={m.poster ? mkUrl(mk, m.poster) : undefined} onError={() => setFailed(true)} aria-label={`${tt('Video praktikum')}: ${modul.judul}`}>
             <source src={mkUrl(mk, m.video)} type="video/mp4" />
             {m.subtitle && <track kind="subtitles" srcLang="id" label="Indonesia" src={mkUrl(mk, m.subtitle)} default />}

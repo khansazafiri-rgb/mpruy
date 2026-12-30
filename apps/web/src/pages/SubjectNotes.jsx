@@ -53,7 +53,7 @@ export default function SubjectNotes() {
   // Catatan lama (tanpa penanda materi:v2): tampilan sederhana seperti sebelumnya.
   if (!doc) {
     return (
-      <article className="mx-auto max-w-3xl space-y-6 pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-10">
+      <article className="mx-auto max-w-3xl space-y-6 pb-[calc(6rem+var(--sab))] lg:pb-10">
         {backLink}
         <header className="space-y-2">
           <p className="eyebrow">Pelajari materi{total > 0 ? ` · ${position} dari ${total}` : ''}</p>
@@ -71,7 +71,7 @@ export default function SubjectNotes() {
   }
 
   return (
-    <article className={`${toneClass(subject.slug)} mx-auto max-w-6xl space-y-6 pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-12`}>
+    <article className={`${toneClass(subject.slug)} mx-auto max-w-6xl space-y-6 pb-[calc(6rem+var(--sab))] lg:pb-12`}>
       {backLink}
 
       <header className="notes-hero tone-surface card-chunky">

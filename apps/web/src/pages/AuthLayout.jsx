@@ -2,7 +2,10 @@ import { Link } from 'react-router-dom';
 import Ecg from '@/components/Ecg';
 import Logo from '@/components/Logo';
 import LanguageSwitch from '@/components/LanguageSwitch';
+import Flow, { Ask } from '@/features/app/Flow';
+import { isApp } from '@/lib/native';
 import { toneClass } from '@/lib/tone';
+import { useNavigate } from 'react-router-dom';
 
 const STICKERS = [
   { key: 'anatomi', tilt: -7, x: '6%', y: '0%' },
@@ -12,9 +15,25 @@ const STICKERS = [
 
 // Halaman masuk/daftar: panel papan hijau berisi stiker di kiri (layar lebar),
 // formulir di atas kertas di kanan.
-export default function AuthLayout({ title, subtitle, children, wide = false }) {
+// Di aplikasi: layar penuh dengan maskot yang bertanya, tanpa header website. ask/onBack/step/total hanya dipakai di sana.
+export default function AuthLayout(props) {
+  return isApp ? <AppAuth {...props} /> : <WebAuth {...props} />;
+}
+
+function AppAuth({ title, subtitle, children, ask, onBack, step, total }) {
+  const nav = useNavigate();
+  const back = onBack === undefined ? () => nav('/') : onBack;
   return (
-    <div className="auth-frame min-h-screen lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+    <Flow onBack={back} step={step} total={total}>
+      <Ask mascot={ask?.mascot} mood={ask?.mood || 'wave'} title={ask?.title || title}>{ask ? ask.text : subtitle}</Ask>
+      <div className="flow-form">{children}</div>
+    </Flow>
+  );
+}
+
+function WebAuth({ title, subtitle, children, wide = false }) {
+  return (
+    <div className="auth-frame min-h-dvh lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
       <aside className="auth-panel surface-forest hidden lg:flex" aria-hidden>
         <span className="auth-dots tex-halftone-light" />
         <Ecg className="auth-ecg" />
@@ -33,12 +52,12 @@ export default function AuthLayout({ title, subtitle, children, wide = false }) 
           </div>
         </div>
       </aside>
-      <div className="flex min-h-screen flex-col">
-        <header className="mx-auto flex w-full max-w-6xl items-center px-4 py-4 lg:px-10">
+      <div className="flex min-h-dvh flex-col">
+        <header className="auth-header mx-auto flex w-full max-w-6xl items-center">
           <Link to="/" aria-label="Kembali ke halaman utama"><Logo /></Link>
           <div className="ml-auto"><LanguageSwitch /></div>
         </header>
-        <main className={`mx-auto w-full flex-1 px-4 pb-16 pt-4 lg:pt-10 ${wide ? 'max-w-2xl' : 'max-w-md'}`}>
+        <main className={`auth-main mx-auto w-full flex-1 ${wide ? 'max-w-2xl' : 'max-w-md'}`}>
           <h1 className="font-display text-[30px] font-extrabold leading-tight tracking-tight md:text-[36px]">{title}</h1>
           {subtitle && <p className="mt-2 text-[16px] text-ink-muted">{subtitle}</p>}
           <div className="mt-7">{children}</div>

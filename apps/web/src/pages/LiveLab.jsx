@@ -19,7 +19,7 @@ export default function LiveLab() {
     return () => controller.abort();
   }, [attempt]);
   return (
-    <main aria-label="Anatomy Live 4D Lab" style={{ height: '100dvh', position: 'relative', background: 'rgb(var(--paper))' }}>
+    <main aria-label="Anatomy Live 4D Lab" className="device-frame" style={{ position: 'relative', background: 'rgb(var(--paper))' }}>
       {state.status === 'ready' && (
         <iframe key={attempt} ref={frame} title="MEDCOEL Anatomy Live 4D Lab" src={liveLabSrc(search)} allow="fullscreen; autoplay" allowFullScreen
           style={{ width: '100%', height: '100%', border: 0, display: 'block' }} />

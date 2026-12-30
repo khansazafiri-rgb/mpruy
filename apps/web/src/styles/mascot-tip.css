@@ -14,6 +14,6 @@
 .mtip-name { display: block; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: rgb(var(--brand)); margin-bottom: 1px; }
 .mtip.is-pop { animation: mtip-pop .45s cubic-bezier(.3,1.5,.5,1) both; }
 @keyframes mtip-pop { from { opacity: 0; transform: translateY(10px) scale(.92); } to { opacity: 1; transform: none; } }
-.mtip-toast { position: fixed; z-index: 60; left: 50%; bottom: 92px; transform: translateX(-50%); width: min(92vw, 420px); pointer-events: none; }
-@media (min-width: 1024px) { .mtip-toast { bottom: 28px; } }
+.mtip-toast { position: fixed; z-index: 60; left: 50%; bottom: calc(var(--tabbar-h) + 2rem); transform: translateX(-50%); width: min(92vw, 420px); pointer-events: none; }
+@media (min-width: 1024px) { .mtip-toast { bottom: calc(28px + var(--sab)); } }
 @media (prefers-reduced-motion: reduce) { .mtip.is-pop { animation: none; } }

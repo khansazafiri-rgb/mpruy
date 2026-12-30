@@ -153,7 +153,7 @@ export default function ChapterPage() {
         {bab.pembuka?.pertanyaan && (
           <aside className="card-callout pa-open">
             <p className="font-semibold">{tt('Pertanyaan pembuka')}</p>
-            <p>{bab.pembuka.pertanyaan}</p>
+            <p><Rich inlineOnly text={bab.pembuka.pertanyaan} /></p>
             {bab.pembuka.jawabanDiBagian && <a href={`#${bab.pembuka.jawabanDiBagian}`} className="pa-link">{tt('Jawabannya ada di bagian ini')} <ArrowRight size={14} aria-hidden /></a>}
           </aside>
         )}
@@ -187,7 +187,7 @@ export default function ChapterPage() {
                     {n > 0 ? <Link to={`${base}/soal?mulai=1&bab=${bab.id}&bagian=${p.id}`} className="pa-link pa-practice">{tt('Latihan {0} soal', n)} <ArrowRight size={14} aria-hidden /></Link> : <span className="meta">{tt('0 soal')}</span>}
                   </div>
                 </header>
-                {p.pemicu && depth !== 'ringkas' && <p className="pa-pemicu">{p.pemicu}</p>}
+                {p.pemicu && depth !== 'ringkas' && <p className="pa-pemicu"><Rich inlineOnly text={p.pemicu} /></p>}
                 <PartBody bab={bab.id} part={p} depth={depth} data={data} glos={glos} glosList={glosList} />
                 {(p.tautan || []).length > 0 && (
                   <p className="pa-see">Lihat juga: {p.tautan.map((t, k) => <span key={t}>{k > 0 && ', '}<Link to={refTo(t)} className="pa-link">{titleOf(t)}</Link></span>)}</p>

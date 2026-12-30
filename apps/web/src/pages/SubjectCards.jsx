@@ -29,7 +29,7 @@ export default function SubjectCards() {
   const hasPractice = data.practice ? data.practice.total > 0 : true;
 
   return (
-    <div className={`${toneClass(subject.slug)} mx-auto max-w-3xl space-y-6 pb-[calc(6rem+env(safe-area-inset-bottom))] lg:pb-12`}>
+    <div className={`${toneClass(subject.slug)} mx-auto max-w-3xl space-y-6 pb-[calc(6rem+var(--sab))] lg:pb-12`}>
       <Link to={back} className="inline-flex min-h-9 items-center gap-1.5 text-sm font-semibold text-brand hover:underline"><ArrowLeft size={16} aria-hidden /> {subject.name}</Link>
 
       <header className="fc-head tone-surface card-chunky">

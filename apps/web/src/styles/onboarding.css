@@ -27,7 +27,7 @@
   background-image: radial-gradient(ellipse 60% 50% at 85% 0%, rgb(0 140 115 / .5), transparent 70%), radial-gradient(ellipse 50% 50% at 0% 100%, rgb(248 192 56 / .14), transparent 70%), linear-gradient(rgb(255 255 255 / .045) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / .045) 1px, transparent 1px);
   background-size: auto, auto, 32px 32px, 32px 32px; animation: onb-fade .3s ease both; }
 .onb-overlay-dots { position: fixed; inset: 0; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse 50% 50% at 90% 10%, #000, transparent 70%); mask-image: radial-gradient(ellipse 50% 50% at 90% 10%, #000, transparent 70%); }
-.onb-chooser { position: relative; width: min(980px, calc(100% - 32px)); margin: 0 auto; padding: 18px 0 40px; }
+.onb-chooser { position: relative; width: min(980px, calc(100% - 32px - var(--sal) - var(--sar))); margin: 0 auto; padding: calc(18px + var(--sat)) 0 calc(40px + var(--sab)); }
 .onb-topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
 .onb-brand { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: rgb(var(--mint)); }
 .onb-overlay .onb-bubble-title { font-size: 24px; }
@@ -48,13 +48,13 @@
 
 /* ---------- Pengingat ---------- */
 .onb-reminder.card-chunky { position: fixed; }
-.onb-reminder { position: fixed; z-index: 45; left: 16px; bottom: 88px; width: min(380px, calc(100% - 32px)); display: flex; align-items: flex-start; gap: 10px; padding: 14px 40px 14px 12px; background: #fffdf7; animation: onb-up .4s cubic-bezier(.2,.8,.2,1) both; }
+.onb-reminder { position: fixed; z-index: 45; left: calc(16px + var(--sal)); bottom: calc(var(--tabbar-h) + 1.5rem); width: min(380px, calc(100% - 32px)); display: flex; align-items: flex-start; gap: 10px; padding: 14px 40px 14px 12px; background: #fffdf7; animation: onb-up .4s cubic-bezier(.2,.8,.2,1) both; }
 .onb-reminder-title { font-weight: 800; font-size: 15px; line-height: 1.3; }
 .onb-reminder-text { margin-top: 3px; font-size: 14px; line-height: 1.45; color: rgb(var(--ink-muted)); }
 .onb-reminder-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .onb-reminder-x { position: absolute; top: 8px; right: 8px; padding: 6px; border-radius: 10px; color: rgb(var(--ink-muted)); }
 .onb-reminder-x:hover { background: rgb(var(--paper-2) / .6); color: rgb(var(--ink)); }
-@media (min-width: 1024px) { .onb-reminder { bottom: 24px; left: 24px; } }
+@media (min-width: 1024px) { .onb-reminder { bottom: calc(24px + var(--sab)); left: calc(24px + var(--sal)); } }
 
 /* ---------- Kartu tutorial (Beranda/Profil) ---------- */
 .onb-card { display: flex; align-items: center; gap: 14px; width: 100%; padding: 14px 18px 14px 12px; color: rgb(var(--ink)); }
@@ -72,12 +72,12 @@
 .onb-dots li.is-done { background: rgb(var(--brand) / .55); }
 .onb-dots li.is-now { width: 40px; background: rgb(var(--gold)); }
 .onb-layout { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 26px; align-items: start; }
-.onb-guide { position: sticky; top: 100px; display: flex; flex-direction: column; gap: 14px; }
+.onb-guide { position: sticky; top: calc(100px + var(--sat)); display: flex; flex-direction: column; gap: 14px; }
 .onb-guide .onb-speech { flex-direction: column; align-items: flex-start; }
 .onb-guide .onb-speech.is-side .onb-bubble { border-bottom-left-radius: 20px; border-top-left-radius: 6px; }
 .onb-guide .onb-speech.is-side .onb-bubble::before { left: 34px; top: -9px; bottom: auto; transform: rotate(135deg); }
 .onb-nav { display: flex; justify-content: space-between; gap: 8px; }
-.onb-stage { min-width: 0; scroll-margin-top: 96px; }
+.onb-stage { min-width: 0; scroll-margin-top: calc(96px + var(--sat)); }
 
 .onb-mock { border-radius: 24px; background: rgb(var(--paper)); border: 1.5px solid rgb(var(--ink) / .1); box-shadow: 0 5px 0 rgb(var(--ink) / .07), 0 24px 44px -26px rgb(var(--ink) / .45); overflow: hidden; animation: onb-up .4s cubic-bezier(.2,.8,.2,1) both; }
 .onb-mock-bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; background: #fff; border-bottom: 1px solid rgb(var(--ink) / .08); }
@@ -173,7 +173,7 @@
   .onb-hero-art { width: 72px; height: 72px; }
   .onb-hero-title { font-size: 22px; }
   .onb-dialog { padding: 16px; }
-  .onb-reminder { bottom: calc(84px + env(safe-area-inset-bottom)); width: calc(100% - 96px); } /* sisakan tempat tombol Chat Admin di kanan */
+  .onb-reminder { bottom: calc(var(--tabbar-h) + 1.25rem); width: calc(100% - 96px); } /* sisakan tempat tombol Chat Admin di kanan */
   .onb-nav .btn-primary { flex: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -187,8 +187,8 @@
 @media (max-width: 639px) { .onb-hist-row > .text-right { margin-left: auto; } }
 
 /* ---------- Paket UNER (FK Universitas Airlangga semester 3) ---------- */
-.onb-uner { display: grid; place-items: center; padding: 16px; }
-.onb-uner-card { position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px; width: min(520px, 100%); max-height: calc(100dvh - 32px); overflow-y: auto; padding: 22px 22px 18px; border-radius: 26px; background: #fffdf7; color: rgb(var(--ink)); text-align: center; box-shadow: 0 6px 0 rgb(var(--ink) / .12), 0 30px 60px -20px rgb(0 0 0 / .5); animation: onb-up .45s cubic-bezier(.2,.8,.2,1) both; }
+.onb-uner { display: grid; place-items: center; padding: calc(16px + var(--sat)) calc(16px + var(--sar)) calc(16px + var(--sab)) calc(16px + var(--sal)); }
+.onb-uner-card { position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px; width: min(520px, 100%); max-height: calc(100dvh - 32px - var(--sat) - var(--sab)); overflow-y: auto; padding: 22px 22px 18px; border-radius: 26px; background: #fffdf7; color: rgb(var(--ink)); text-align: center; box-shadow: 0 6px 0 rgb(var(--ink) / .12), 0 30px 60px -20px rgb(0 0 0 / .5); animation: onb-up .45s cubic-bezier(.2,.8,.2,1) both; }
 .onb-uner-card .onb-brand { color: rgb(var(--brand)); }
 .onb-uner-art { filter: drop-shadow(0 10px 14px rgb(10 56 48 / .18)); }
 .onb-uner-card h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 25px; letter-spacing: -.025em; line-height: 1.2; }

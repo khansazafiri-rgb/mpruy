@@ -1,4 +1,4 @@
-import { Check, GraduationCap, KeyRound, School, UserRound } from 'lucide-react';
+import { Check, ChevronRight, GraduationCap, History, KeyRound, LayoutDashboard, LogOut, School, UserRound } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import CampusPicker from '@/components/CampusPicker';
@@ -12,6 +12,7 @@ import pb from '@/lib/pb';
 import { fmtDate } from '@/lib/time';
 import PageHead from '@/components/PageHead';
 import { openTutorialChooser } from '@/features/onboarding/state';
+import { isApp } from '@/lib/native';
 import { tutorialStatus } from '@/lib/tutorial';
 
 const TUT_LABEL = { done: 'Selesai', skipped: 'Dilewati', '': 'Belum dicoba' };
@@ -204,10 +205,24 @@ function PasswordForm() {
   );
 }
 
+// Di aplikasi tidak ada menu akun di bar atas, jadi pintunya ada di sini.
+function AccountLinks() {
+  const { isAdmin, logout } = useAuth();
+  const nav = useNavigate();
+  return (
+    <ul className="row-list">
+      <li><Link to="/riwayat"><History size={22} aria-hidden /><span><strong>Riwayat</strong></span><ChevronRight size={18} aria-hidden /></Link></li>
+      {isAdmin && <li><Link to="/admin"><LayoutDashboard size={22} aria-hidden /><span><strong>Dashboard admin</strong></span><ChevronRight size={18} aria-hidden /></Link></li>}
+      <li><button type="button" className="text-coral" onClick={() => { logout(); nav('/', { replace: true }); }}><LogOut size={22} aria-hidden /><span><strong>Keluar</strong></span></button></li>
+    </ul>
+  );
+}
+
 export default function Profile() {
   return (
     <div className="space-y-7">
       <PageHead eyebrow="Akunmu" title="Profil">Data diri, asal kampus, dan password.</PageHead>
+      {isApp && <AccountLinks />}
       <Section icon={UserRound} title="Data diri"><ProfileForm /></Section>
       <Section icon={School} title="Program studi dan kampus"><CampusForm /></Section>
       <Section icon={KeyRound} title="Password"><PasswordForm /></Section>

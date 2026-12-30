@@ -2,7 +2,7 @@
    Hanya memakai token MEDCOEL (index.css). Register "tenang": .card, garis 1px, tanpa hiasan berlebih.
    Tampilan mengikuti MEDCOEL (terang); tidak ada mode gelap. */
 
-.pa-root { --pa-sticky: 64px; min-width: 0; }
+.pa-root { --pa-sticky: var(--header-h); min-width: 0; }
 .pa-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 20px; }
 .pa-bar { justify-content: flex-start; gap: 4px; }
 .pa-bar-l { font-size: 14px; font-weight: 700; color: rgb(var(--ink-muted)); min-height: 44px; display: inline-flex; align-items: center; }
@@ -378,7 +378,7 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pa-board-slot.is-mobile.is-open { display: block; }
 @media (min-width: 1024px) {
   .pa-soal-layout { grid-template-columns: minmax(0, 1fr) 300px; }
-  .pa-soal-side { display: block; position: sticky; top: 84px; }
+  .pa-soal-side { display: block; position: sticky; top: calc(84px + var(--sat)); }
   .pa-board-slot.is-mobile.is-open { display: none; }
   .pa-soal-count { pointer-events: none; }
 }
@@ -548,11 +548,11 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 
 /* ---- Praktikum video (PK): video + materi + post-test + flashcard ---- */
 .pv-modul { display: grid; gap: 28px; min-width: 0; }
-.pv-block { display: grid; gap: 14px; min-width: 0; scroll-margin-top: calc(var(--pa-sticky, 64px) + 56px); }
+.pv-block { display: grid; gap: 14px; min-width: 0; scroll-margin-top: calc(var(--pa-sticky, var(--header-h)) + 56px); }
 .pv-meta { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 .pv-meta > span { display: inline-flex; align-items: center; gap: 5px; }
 .pv-list .pv-card { align-items: flex-start; }
-.pv-nav { position: sticky; top: var(--pa-sticky, 64px); z-index: 20; display: flex; gap: 8px; overflow-x: auto; padding: 8px 0; margin: 0 -2px; background: rgb(var(--page) / .94); backdrop-filter: blur(10px); border-bottom: 1px solid rgb(var(--line)); scrollbar-width: none; }
+.pv-nav { position: sticky; top: var(--pa-sticky, var(--header-h)); z-index: 20; display: flex; gap: 8px; overflow-x: auto; padding: 8px 0; margin: 0 -2px; background: rgb(var(--page) / .94); backdrop-filter: blur(10px); border-bottom: 1px solid rgb(var(--line)); scrollbar-width: none; }
 .pv-nav::-webkit-scrollbar { display: none; }
 .pv-nav-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; flex-shrink: 0; cursor: pointer; font-weight: 700; }
 .pv-nav-chip:hover { border-color: rgb(var(--brand)); color: rgb(var(--brand-dark)); }
@@ -563,7 +563,7 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pv-fail p { max-width: 28rem; font-size: 14px; }
 .pv-player-note { display: flex; align-items: flex-start; gap: 6px; }
 .pv-materi { display: grid; gap: 14px; max-width: 56rem; }
-.pv-sec { display: grid; gap: 12px; padding: 18px; scroll-margin-top: calc(var(--pa-sticky, 64px) + 56px); }
+.pv-sec { display: grid; gap: 12px; padding: 18px; scroll-margin-top: calc(var(--pa-sticky, var(--header-h)) + 56px); }
 .pv-sec-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
 .pv-sec-h { font-family: var(--font-display, inherit); font-size: 18px; font-weight: 700; line-height: 1.3; min-width: 0; }
 .pv-seek { min-height: 40px; flex-shrink: 0; }

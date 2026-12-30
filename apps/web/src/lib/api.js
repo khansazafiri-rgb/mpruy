@@ -23,6 +23,8 @@ const stepOf = (path) => String(path || '').replace(/^\/api\/medcoel\//, '').rep
 
 function friendly(status, message, path) {
   if (status === 0) return 'Tidak tersambung ke server. Periksa koneksi internetmu lalu coba lagi.';
+  // Pesan khusus dari server kita dipakai apa adanya; bawaan PocketBase (bahasa Inggris) diganti.
+  if (status === 429 && message && !/^too many|rate limit/i.test(message)) return message;
   if (status === 429) return 'Terlalu banyak percobaan dalam waktu singkat. Tunggu beberapa menit lalu coba lagi.';
   if (status === 401 && (!message || /authorization|token/i.test(message))) return 'Sesi masuk sudah berakhir. Silakan masuk lagi.';
   if (status >= 500 && !message) return 'Server sedang bermasalah. Coba lagi beberapa saat lagi.';

@@ -191,9 +191,12 @@
 .progress-thumb img { border-radius: 9px; background: rgb(var(--paper)); }
 
 /* ---------- Masuk / daftar ---------- */
+.auth-header { padding: calc(1rem + var(--sat)) calc(1rem + var(--sar)) 1rem calc(1rem + var(--sal)); }
+.auth-main { padding: 1rem calc(1rem + var(--sar)) calc(3rem + max(var(--sab), var(--kb))) calc(1rem + var(--sal)); }
+@media (min-width: 1024px) { .auth-header { padding-inline: 40px calc(40px + var(--sar)); } .auth-main { padding-top: 40px; } }
 .auth-frame { position: relative; isolation: isolate; }
 .auth-frame::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background-image: var(--grain); opacity: .11; mix-blend-mode: multiply; }
-.auth-panel { position: sticky; top: 0; height: 100vh; padding: 48px 48px 40px; flex-direction: column; border-radius: 0 34px 34px 0; }
+.auth-panel { position: sticky; top: 0; height: 100dvh; padding: calc(48px + var(--sat)) 48px calc(40px + var(--sab)) calc(48px + var(--sal)); flex-direction: column; border-radius: 0 34px 34px 0; }
 .auth-ecg { position: absolute; left: 0; right: 0; bottom: 26px; width: 100%; height: 70px; color: rgb(var(--mint) / .3); }
 .auth-stickers { position: relative; flex: 1; min-height: 260px; margin-top: 28px; }
 .auth-sticker { position: absolute; width: 46%; max-width: 230px; aspect-ratio: 4 / 3; transform: rotate(var(--tilt)); }
@@ -273,6 +276,9 @@
 .subject-tile:hover .subject-tile-art { transform: rotate(-2deg) scale(1.03); box-shadow: 0 4px 0 rgb(var(--tone-mid) / .8), 0 22px 36px -16px rgb(var(--tone-fg) / .55); }
 .subject-go { display: grid; place-items: center; width: 30px; height: 30px; flex-shrink: 0; border-radius: 50%; background: #fff; color: rgb(var(--tone-fg)); box-shadow: 0 2px 0 rgb(var(--tone-mid)); transition: transform .2s; }
 .subject-tile:hover .subject-go { transform: rotate(45deg); }
+/* Nama panjang (mis. Muskuloskeletal) tidak boleh melebarkan halaman; di HP seluruh kartu sudah bisa diketuk, jadi panahnya dilepas. */
+.subject-tile .font-display { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+@media (max-width: 479px) { .subject-tile .subject-go { display: none; } }
 .subject-meta { padding: 2px 9px; border-radius: 999px; background: rgb(255 255 255 / .75); }
 @media (max-width: 767px) { .subject-tile { padding: 9px 9px 14px; } .subject-tile .font-display.text-\[18px\] { font-size: 16px; } .filter-pills button { padding: 8px 13px; font-size: 14px; } }
 
@@ -330,7 +336,7 @@
 .chapter-tag b { color: rgb(var(--ink)); font-weight: 700; }
 .chapter-tag.is-materi { padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; color: rgb(var(--brand-dark)); background: rgb(var(--brand-soft)); }
 .chapter-tag.is-off { font-size: 12px; font-style: italic; color: rgb(var(--ink-faint)); }
-.choice-card { min-height: 12.5rem; }
+@media (min-width: 640px) { .choice-card { min-height: 12.5rem; } }
 .choice-top { display: flex; align-items: center; justify-content: space-between; gap: .5rem; width: 100%; }
 .choice-step { font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: rgb(var(--ink-faint)); }
 .chapter-tag.is-cards { padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; color: rgb(var(--progress)); background: rgb(var(--progress-soft)); }

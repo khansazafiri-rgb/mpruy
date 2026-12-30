@@ -84,9 +84,10 @@ function SearchSelect({ id, value, options, extras = [], placeholder, searchPlac
 
 /**
  * value: { none, program, programOther, campus, campusOther } (lihat lib/campus.js)
+ * hideProgram: prodi sudah dipilih di layar sebelumnya (aplikasi).
  * errors: { program, campus } (opsional). includeUnverified: hanya untuk admin.
  */
-export default function CampusPicker({ value, onChange, errors = {}, id = 'campus', includeUnverified = false, allowNone = true }) {
+export default function CampusPicker({ value, onChange, errors = {}, id = 'campus', includeUnverified = false, allowNone = true, hideProgram = false }) {
   const [programs, setPrograms] = useState([]);
   const [campuses, setCampuses] = useState([]);
   const [loadErr, setLoadErr] = useState('');
@@ -125,7 +126,7 @@ export default function CampusPicker({ value, onChange, errors = {}, id = 'campu
 
       {!value.none && (
         <>
-          <div>
+          {!hideProgram && <div>
             <label className="label" htmlFor={`${id}-program`}>Program studi / fakultas</label>
             <SearchSelect
               id={`${id}-program`}
@@ -142,7 +143,7 @@ export default function CampusPicker({ value, onChange, errors = {}, id = 'campu
               <input className="input mt-2" placeholder="Tulis nama program studimu, mis. Teknik Biomedis" value={value.programOther || ''} onChange={(e) => set({ programOther: e.target.value })} aria-label="Nama program studi lainnya" maxLength={120} />
             )}
             {errors.program && <p className="mt-1 text-sm text-coral" role="alert">{errors.program}</p>}
-          </div>
+          </div>}
 
           <div>
             <label className="label" htmlFor={`${id}-campus`}>Asal kampus</label>

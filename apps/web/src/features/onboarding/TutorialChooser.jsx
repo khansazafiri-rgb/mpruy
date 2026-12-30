@@ -3,6 +3,7 @@ import clsx from 'clsx';
 import { ArrowRight, CheckCircle2, Clock } from 'lucide-react';
 import { useEffect, useRef } from 'react';
 import Mascot from '@/components/Mascot';
+import { useDarkStatusBar } from '@/lib/native';
 import { tutorialStatus } from '@/lib/tutorial';
 import SkipButton from './SkipButton';
 import Speech from './Speech';
@@ -20,9 +21,10 @@ const OPTIONS = [
 
 export default function TutorialChooser({ me, first, busy, onPick, onSkip, onClose }) {
   const panel = useRef(null);
+  useDarkStatusBar(true);
   useEffect(() => {
     const prev = document.activeElement;
-    const t = setTimeout(() => panel.current?.querySelector('.onb-choice')?.focus(), 60);
+    const t = setTimeout(() => panel.current?.querySelector('.onb-choice')?.focus({ preventScroll: true }), 60);
     const onKey = (e) => {
       if (e.key === 'Escape') { e.preventDefault(); (first ? onSkip : onClose)(); }
       if (e.key === 'Tab' && panel.current) {

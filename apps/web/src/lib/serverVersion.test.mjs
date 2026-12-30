@@ -30,7 +30,8 @@ test('serverIsBehind', () => {
   assert.equal(serverIsBehind('1800003200_study_planner.js'), true);
   assert.equal(serverIsBehind('1800003300_studio_progress.js'), true);
   assert.equal(serverIsBehind('1800003400_catatan_pa_progress.js'), true);
-  assert.equal(serverIsBehind('1800003500_catatan_progress_size.js'), false);
+  assert.equal(serverIsBehind('1800003500_catatan_progress_size.js'), true);
+  assert.equal(serverIsBehind('1800003600_batas_jaringan_kampus.js'), false);
   assert.equal(serverIsBehind('1800001500_drilling_chapters.js'), true);
   assert.equal(serverIsBehind('1800001600_explanation_english.js'), true);
   assert.equal(serverIsBehind('1800001700_global_language.js'), true);

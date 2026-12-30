@@ -4,7 +4,7 @@
 // draftId + token disimpan di browser supaya pendaftaran bisa dilanjutkan
 // bila halaman tertutup (berlaku 24 jam).
 import { Check, CheckCircle2, ExternalLink, Eye, EyeOff, ImagePlus, Instagram, MessageCircle, RotateCcw } from 'lucide-react';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import CampusPicker from '@/components/CampusPicker';
 import { placeErrors, placePayload, placeState } from '@/lib/campus';
@@ -14,6 +14,10 @@ import Illustration from '@/components/Illustration';
 import Turnstile from '@/components/Turnstile';
 import { Alert, Field, Spinner } from '@/components/ui';
 import { useAuth } from '@/context/AuthContext';
+import { FacultyPicker, FocusPicker } from '@/features/app/Pickers';
+import { facultyByProgram, facultyOf, saveFaculty, savedFaculty, subjectsFor } from '@/features/app/faculties';
+import { loadPrograms } from '@/components/CampusPicker';
+import { isApp } from '@/lib/native';
 import { api } from '@/lib/api';
 import { compressImage, uploadFile } from '@/lib/upload';
 import AuthLayout from './AuthLayout';
@@ -31,6 +35,18 @@ const STEP_TIPS = [
   'Cek kotak masuk emailmu. Kalau belum ada, intip folder Spam atau Promosi.',
   'Pilih mata kuliah yang lagi kamu pelajari. Tenang, semua mata kuliah tetap bisa dibuka.',
 ];
+
+// Di aplikasi langkah pertama dipecah jadi beberapa layar pendek; datanya tetap dikirim sekali di layar terakhir.
+const APP_PAGES = ['fakultas', 'kampus', 'akun', 'kontak'];
+const APP_ASK = {
+  fakultas: { title: 'Kamu dari fakultas apa?', text: 'Supaya mata kuliah yang pas muncul duluan.' },
+  kampus: { mood: 'happy', title: 'Kuliah di mana?', text: 'Soal dari kampusmu akan terbuka untukmu.' },
+  akun: { mood: 'idle', title: 'Buat akunmu' },
+  kontak: { mood: 'idle', title: 'Ke mana kode verifikasinya?', text: 'Kami kirim 6 digit ke emailmu.' },
+  2: { mood: 'think', title: 'Cek emailmu', text: 'Belum ada? Intip folder Spam atau Promosi.' },
+  3: { mood: 'happy', title: 'Mau fokus ke mana dulu?', text: 'Pilih satu atau lebih. Yang lain tetap bisa dibuka.' },
+};
+const pageOfError = (e) => (e.program || e.campus || e.semester ? 'kampus' : e.name || e.loginId || e.password || e.passwordConfirm ? 'akun' : 'kontak');
 
 function saved() {
   try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { return null; }
@@ -60,8 +76,11 @@ function Stepper({ step, steps }) {
 }
 
 export default function Signup() {
-  const { settings } = useAuth();
+  const { settings, login } = useAuth();
   const nav = useNavigate();
+  const [page, setPage] = useState('fakultas');
+  const skipCampus = useRef(false); // belum kuliah: layar kampus dilewati
+  const password = useRef(''); // hanya di memori, untuk masuk otomatis setelah akun jadi
   const proofs = settings?.signup?.proofs ?? DEFAULT_PROOFS;
   const steps = [...BASE_STEPS, ...proofs.map((p) => p.short || p.title)];
   const total = steps.length;
@@ -77,9 +96,12 @@ export default function Signup() {
     try {
       const r = await api('signup/finish', { method: 'POST', body: c });
       save(null);
+      if (isApp && password.current) {
+        try { await login(r.loginId, password.current); return; } catch { /* lanjut ke layar masuk */ }
+      }
       nav(`/masuk?baru=1&id=${encodeURIComponent(r.loginId)}`, { replace: true });
     } catch (err) { setFinishError(err.message); }
-  }, [nav]);
+  }, [nav, login]);
 
   const apply = useCallback(async (d, token) => {
     setDraft(d);
@@ -103,27 +125,36 @@ export default function Signup() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const restart = () => { save(null); setCred(null); setDraft(null); setStep(1); setDevCode(''); };
+  const restart = () => { setPage('fakultas'); save(null); setCred(null); setDraft(null); setStep(1); setDevCode(''); };
 
   if (loading) return <AuthLayout title="Daftar akun MEDCOEL"><Spinner label="Memuat pendaftaranmu" /></AuthLayout>;
   const proof = step > 3 ? proofs[step - 4] : null;
 
+  const at = APP_PAGES.indexOf(page);
+  const movePage = (dir) => { let i = at + dir; if (APP_PAGES[i] === 'kampus' && skipCampus.current) i += dir; setPage(APP_PAGES[i]); window.scrollTo(0, 0); };
+  const app = !isApp ? {} : {
+    step: step === 1 ? at + 1 : APP_PAGES.length + step - 1,
+    total: APP_PAGES.length + total,
+    onBack: step === 1 ? (at > 0 ? () => movePage(-1) : undefined) : step === 2 ? () => setStep(1) : null,
+    ask: APP_ASK[step === 1 ? page : step] || { mascot: PROOF_MASCOT[proof?.key]?.[0], title: proof?.title },
+  };
+
   return (
-    <AuthLayout title="Daftar akun MEDCOEL" subtitle="Gratis, langsung aktif, dan bisa dipakai di banyak perangkat." wide>
-      <Stepper step={step} steps={steps} />
-      {step <= 3 && <MascotTip mascot="kori" mood={step === 1 ? 'wave' : 'idle'} size={60} className="mb-4">{STEP_TIPS[step - 1]}</MascotTip>}
+    <AuthLayout title="Daftar akun MEDCOEL" subtitle="Gratis, langsung aktif, dan bisa dipakai di banyak perangkat." wide {...app}>
+      {!isApp && <Stepper step={step} steps={steps} />}
+      {!isApp && step <= 3 && <MascotTip mascot="kori" mood={step === 1 ? 'wave' : 'idle'} size={60} className="mb-4">{STEP_TIPS[step - 1]}</MascotTip>}
       {cred && step > 1 && (
         <p className="mb-3 flex flex-wrap items-center gap-2 text-[13px] text-ink-muted">
           Pendaftaranmu tersimpan sementara selama 24 jam.
-          <button type="button" onClick={restart} className="inline-flex items-center gap-1 font-semibold text-academic hover:underline"><RotateCcw size={13} /> Mulai dari awal</button>
+          <button type="button" onClick={restart} className="flow-restart inline-flex items-center gap-1 font-semibold text-academic hover:underline"><RotateCcw size={13} /> Mulai dari awal</button>
         </p>
       )}
       <Alert className="mb-3">{finishError}</Alert>
-      {step === 1 && <StepProfile draft={draft} cred={cred} settings={settings} onDone={(d) => apply(d, d.draftToken)} />}
+      {step === 1 && <StepProfile draft={draft} cred={cred} settings={settings} page={isApp ? page : null} onMove={movePage} onPage={setPage} skipCampus={skipCampus} onDone={(d, pw) => { password.current = pw; return apply(d, d.draftToken); }} />}
       {step === 2 && <StepVerify draft={draft} cred={cred} devCode={devCode} onDone={apply} onBack={() => setStep(1)} onDevCode={setDevCode} />}
       {step === 3 && <StepSubjects draft={draft} cred={cred} onDone={apply} last={total === 3} />}
       {proof && <StepProof key={proof.key} proof={proof} draft={draft} cred={cred} settings={settings} last={step === total} onDone={apply} />}
-      <p className="mt-6 text-center text-sm text-ink-muted">
+      <p className="flow-foot mt-6 text-center text-sm text-ink-muted">
         Sudah punya akun? <Link to="/masuk" className="font-semibold text-brand hover:underline">Masuk</Link>
         {' · '}
         <Link to="/kebijakan-privasi" className="font-semibold text-academic hover:underline">Kebijakan privasi</Link>
@@ -136,7 +167,7 @@ export default function Signup() {
 // Langkah 1: data diri
 // ---------------------------------------------------------------------------
 
-function StepProfile({ draft, cred, settings, onDone }) {
+function StepProfile({ draft, cred, settings, onDone, page, onMove, onPage, skipCampus }) {
   const p = draft?.profile || {};
   const builtin = settings?.signup?.builtin || { whatsapp: 'required', semester: 'required' };
   const fields = (settings?.signup?.fields || []).filter((x) => x.where === 'signup');
@@ -152,6 +183,20 @@ function StepProfile({ draft, cred, settings, onDone }) {
   const [token, setToken] = useState('');
   const [busy, setBusy] = useState(false);
   const [show, setShow] = useState(false);
+  const show1 = (name) => !page || page === name;
+  const [faculty, setFaculty] = useState(() => (p.program || p.programOther ? '' : savedFaculty('tamu')?.key || ''));
+  // Fakultas yang dipilih mengisi program studi di pemilih kampus.
+  const pickFaculty = async (key) => {
+    setFaculty(key);
+    saveFaculty('tamu', key);
+    skipCampus.current = key === 'belum';
+    if (key === 'belum') { setPlace({ ...placeState(null), none: true }); return; }
+    const programs = await loadPrograms().catch(() => []);
+    const id = programs.find((x) => x.name === facultyOf(key)?.program)?.id || '';
+    setPlace((x) => (id && x.program === id ? { ...x, none: false } : { ...placeState(null), program: id }));
+  };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useEffect(() => { if (page && faculty) pickFaculty(faculty); }, []);
   const set = (k) => (e) => setF((x) => ({ ...x, [k]: e.target.value }));
 
   const checkId = async () => {
@@ -167,16 +212,32 @@ function StepProfile({ draft, cred, settings, onDone }) {
     e.preventDefault();
     setError('');
     const local = {};
+    if (page && page !== 'kontak') {
+      if (page === 'kampus') {
+        Object.assign(local, placeErrors(place));
+        if (builtin.semester === 'required' && !place.none && !f.semester) local.semester = 'Pilih semestermu.';
+      }
+      if (page === 'akun') {
+        if (!f.name.trim()) local.name = 'Isi nama lengkapmu.';
+        if (!f.loginId.trim()) local.loginId = 'Buat Login ID untuk masuk.';
+        else if (idState && !idState.available) local.loginId = idState.reason;
+        if (f.password.length < 8) local.password = 'Password minimal 8 karakter.';
+      }
+      setErrors(local);
+      if (!Object.keys(local).length) onMove(1);
+      return;
+    }
     if (f.password.length < 8) local.password = 'Password minimal 8 karakter.';
-    else if (f.password !== f.passwordConfirm) local.passwordConfirm = 'Ulangi password belum sama.';
+    else if (!page && f.password !== f.passwordConfirm) local.passwordConfirm = 'Ulangi password belum sama.';
     Object.assign(local, placeErrors(place));
-    if (Object.keys(local).length) { setErrors(local); return; }
+    if (Object.keys(local).length) { setErrors(local); if (page) onPage(pageOfError(local)); return; }
     if (settings?.turnstileSiteKey && !token) { setError('Selesaikan captcha dulu.'); return; }
     setBusy(true);
     setErrors({});
     try {
       const body = {
         ...f,
+        ...(page ? { passwordConfirm: f.password } : {}),
         loginId: f.loginId.trim().toLowerCase(),
         semester: f.semester ? Number(f.semester) : 0,
         extra,
@@ -184,10 +245,11 @@ function StepProfile({ draft, cred, settings, onDone }) {
         turnstileToken: token,
         ...(cred || {}),
       };
-      onDone(await api('signup/start', { method: 'POST', body }));
+      onDone(await api('signup/start', { method: 'POST', body }), f.password);
     } catch (err) {
       setErrors(err.fields || {});
       setError(err.message);
+      if (page && Object.keys(err.fields || {}).length) onPage(pageOfError(err.fields));
       if (window.turnstile) window.turnstile.reset();
       setToken('');
     } finally {
@@ -199,31 +261,34 @@ function StepProfile({ draft, cred, settings, onDone }) {
     <form onSubmit={submit} className="card space-y-4 p-5 md:p-6" noValidate>
       <h2 className="section-title">Data diri</h2>
       <Alert>{error}</Alert>
+      {page === 'fakultas' && (
+        <FacultyPicker value={faculty} onPick={pickFaculty} others={[{ key: 'lain', label: 'Fakultas atau prodi lain' }, { key: 'belum', label: 'Belum kuliah', sub: 'Misalnya masih SMA' }]} />
+      )}
       <div className="grid gap-4 sm:grid-cols-2">
-        <Field label="Login ID" htmlFor="loginId" error={errors.loginId || (idState && !idState.available ? idState.reason : '')} hint={idState?.available ? 'Login ID tersedia.' : 'Dipakai untuk masuk. Huruf kecil, angka, titik, garis bawah.'}>
+        {show1('akun') && <Field label="Login ID" htmlFor="loginId" error={errors.loginId || (idState && !idState.available ? idState.reason : '')} hint={idState?.available ? 'Login ID tersedia.' : 'Dipakai untuk masuk. Huruf kecil, angka, titik, garis bawah.'}>
           <input id="loginId" className="input" autoCapitalize="none" autoComplete="username" value={f.loginId} onChange={(e) => { set('loginId')(e); setIdState(null); }} onBlur={checkId} maxLength={30} />
-        </Field>
-        <Field label="Nama lengkap" htmlFor="name" error={errors.name}>
+        </Field>}
+        {show1('akun') && <Field label="Nama lengkap" htmlFor="name" error={errors.name}>
           <input id="name" className="input" autoComplete="name" value={f.name} onChange={set('name')} maxLength={100} />
-        </Field>
-        <Field label="Email" htmlFor="email" error={errors.email} hint="Kode verifikasi dikirim ke sini.">
+        </Field>}
+        {show1('kontak') && <Field label="Email" htmlFor="email" error={errors.email} hint="Kode verifikasi dikirim ke sini.">
           <input id="email" type="email" className="input" autoComplete="email" value={f.email} onChange={set('email')} />
-        </Field>
-        {builtin.whatsapp !== 'hidden' && (
+        </Field>}
+        {show1('kontak') && builtin.whatsapp !== 'hidden' && (
           <Field label={`Nomor WhatsApp${builtin.whatsapp === 'optional' ? ' (opsional)' : ''}`} htmlFor="wa" error={errors.whatsapp} hint="Hanya terlihat olehmu dan admin.">
             <input id="wa" type="tel" inputMode="tel" className="input" autoComplete="tel" placeholder="081234567890" value={f.whatsapp} onChange={set('whatsapp')} />
           </Field>
         )}
-        <Field label="Password" htmlFor="pw" error={errors.password} hint="Minimal 8 karakter.">
+        {show1('akun') && <Field label="Password" htmlFor="pw" error={errors.password} hint="Minimal 8 karakter.">
           <div className="relative">
             <input id="pw" type={show ? 'text' : 'password'} className="input pr-11" autoComplete="new-password" value={f.password} onChange={set('password')} />
             <button type="button" className="absolute right-2 top-1/2 -translate-y-1/2 p-1.5 text-ink-muted" onClick={() => setShow((v) => !v)} aria-label={show ? 'Sembunyikan password' : 'Tampilkan password'}>{show ? <EyeOff size={18} /> : <Eye size={18} />}</button>
           </div>
-        </Field>
-        <Field label="Ulangi password" htmlFor="pw2" error={errors.passwordConfirm}>
+        </Field>}
+        {!page && <Field label="Ulangi password" htmlFor="pw2" error={errors.passwordConfirm}>
           <input id="pw2" type={show ? 'text' : 'password'} className="input" autoComplete="new-password" value={f.passwordConfirm} onChange={set('passwordConfirm')} />
-        </Field>
-        {builtin.semester !== 'hidden' && (
+        </Field>}
+        {show1('kampus') && builtin.semester !== 'hidden' && (
           <Field label={`Semester${builtin.semester === 'optional' || place.none ? ' (opsional)' : ''}`} htmlFor="sem" error={errors.semester}>
             <select id="sem" className="input" value={f.semester} onChange={set('semester')}>
               <option value="">Pilih semester</option>
@@ -231,13 +296,13 @@ function StepProfile({ draft, cred, settings, onDone }) {
             </select>
           </Field>
         )}
-        <div className="sm:col-span-2">
-          <CampusPicker value={place} onChange={setPlace} errors={errors} />
-        </div>
-        <ExtraFields defs={fields} values={extra} onChange={setExtra} errors={errors} idPrefix="su" />
+        {show1('kampus') && <div className="sm:col-span-2 flow-first">
+          <CampusPicker allowNone={!page} hideProgram={!!page && !!facultyOf(faculty) && !!place.program && !errors.program} value={place} onChange={setPlace} errors={errors} />
+        </div>}
+        {show1('kontak') && <ExtraFields defs={fields} values={extra} onChange={setExtra} errors={errors} idPrefix="su" />}
       </div>
-      <Turnstile siteKey={settings?.turnstileSiteKey} onToken={setToken} />
-      <button type="submit" className="btn-primary w-full py-3" disabled={busy}>{busy ? 'Menyimpan...' : 'Lanjut, kirim kode ke email'}</button>
+      {show1('kontak') && <Turnstile siteKey={settings?.turnstileSiteKey} onToken={setToken} />}
+      <button type="submit" className="btn-primary w-full py-3" disabled={busy || (page === 'fakultas' && !faculty)}>{busy ? 'Menyimpan...' : page && page !== 'kontak' ? 'Lanjut' : 'Lanjut, kirim kode ke email'}</button>
     </form>
   );
 }
@@ -296,6 +361,8 @@ function StepSubjects({ draft, cred, onDone, last }) {
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   useEffect(() => { api('public-subjects').then((d) => setList(d.items)).catch((e) => setError(e.message)); }, []);
+  const f = savedFaculty('tamu') || facultyByProgram(draft?.profile?.programName);
+  const shown = subjectsFor(f, list);
   const toggle = (id) => setPicked((s) => { const n = new Set(s); if (n.has(id)) n.delete(id); else n.add(id); return n; });
   const submit = async () => {
     setError('');
@@ -306,8 +373,10 @@ function StepSubjects({ draft, cred, onDone, last }) {
   return (
     <div className="card space-y-4 p-5 md:p-6">
       <h2 className="section-title">Mata kuliah yang sedang dipelajari</h2>
-      <p className="text-ink-muted">Centang satu atau lebih. Pilihan ini hanya menaruh mata kuliah itu di urutan pertama. Semua mata kuliah tetap bisa kamu buka.</p>
+      {isApp && f?.slugs && <p className="flow-note">Ini ilmu dasar yang juga dipelajari di {f.label}. Mata kuliah khusus {f.label} belum tersedia.</p>}
+      <p className="text-ink-muted app-hide">Centang satu atau lebih. Pilihan ini hanya menaruh mata kuliah itu di urutan pertama. Semua mata kuliah tetap bisa kamu buka.</p>
       <Alert>{error}</Alert>
+      {isApp ? <FocusPicker subjects={shown} picked={picked} onToggle={toggle} /> : <>
       <div className="selection-summary" role="status"><span>{picked.size} mata kuliah dipilih</span><span>Bisa diubah nanti</span></div><div className="grid gap-3 sm:grid-cols-2">
         {list.map((s) => {
           const on = picked.has(s.id);
@@ -320,6 +389,7 @@ function StepSubjects({ draft, cred, onDone, last }) {
           );
         })}
       </div>
+      </>}
       <button type="button" className="btn-primary w-full py-3" onClick={submit} disabled={busy}>{busy ? 'Menyimpan...' : last ? 'Selesai, buat akun' : 'Lanjut'}</button>
     </div>
   );

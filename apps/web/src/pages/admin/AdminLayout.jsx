@@ -1,3 +1,4 @@
+import { SHOW_ATLAS } from '@/lib/visibility';
 import clsx from 'clsx';
 import { Activity, FlaskConical, ArrowLeft, BookMarked, Crosshair, FileQuestion, Flag, Inbox, LayoutDashboard, Megaphone, MessageCircle, Package, Settings, Stethoscope, Users } from 'lucide-react';
 import { useEffect, useState } from 'react';
@@ -18,7 +19,7 @@ export const ADMIN_GROUPS = [
   ] },
   { label: 'Konten belajar', items: [
     { to: '/admin/lab', label: 'MEDCOEL Lab', icon: FlaskConical },
-    { to: '/admin/anatomy', label: 'Human Anatomy', icon: Stethoscope },
+    ...(SHOW_ATLAS ? [{ to: '/admin/anatomy', label: 'Human Anatomy', icon: Stethoscope }] : []),
     { to: '/admin/soal', label: 'Edit Soal', icon: FileQuestion },
     { to: '/admin/mata-kuliah', label: 'Mata kuliah & BAB', icon: BookMarked },
     { to: '/admin/paket', label: 'Paket simulasi', icon: Package },
@@ -78,8 +79,8 @@ export default function AdminLayout() {
     </NavLink>
   );
   return (
-    <div className="min-h-screen bg-page lg:flex">
-      <aside className="border-b border-line bg-surface lg:sticky lg:top-0 lg:h-screen lg:w-64 lg:shrink-0 lg:overflow-y-auto lg:border-b-0 lg:border-r">
+    <div className="admin-frame min-h-dvh bg-page lg:flex">
+      <aside className="border-b border-line bg-surface lg:sticky lg:top-0 lg:h-dvh lg:w-64 lg:shrink-0 lg:overflow-y-auto lg:border-b-0 lg:border-r">
         <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 lg:py-4">
           <Logo />
           <div className="flex items-center gap-2"><LanguageSwitch /><span className="chip chip-warn">Admin</span></div>

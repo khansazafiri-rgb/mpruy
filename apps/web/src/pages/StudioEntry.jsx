@@ -2,11 +2,21 @@ import { useCallback, useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import { api, errorText } from '@/lib/api';
+import OpenInBrowser from '@/features/app/OpenInBrowser';
+import { isNative } from '@/lib/native';
 import StudioHost from '@/features/studios/StudioHost';
 import { MODES, modeFrom, modeErrorText, progressLines } from '@/features/studios/studioProgress.mjs';
 
+// Studio berjalan di bingkai satu situs dengan cookie sesi HttpOnly (pb_hooks/lib/studio-runtime.js). Aplikasi HP punya
+// alamat sendiri (capacitor://localhost), jadi bingkai dan cookie itu ditolak. Di aplikasi, studio dibuka di browser.
 export default function StudioEntry() {
   const { id } = useParams();
+  const { search } = useLocation();
+  if (isNative) return <OpenInBrowser title="Studio ini dibuka di browser" path={`/lab/studio/${encodeURIComponent(id)}${search}`} back="/lab/studios" backLabel="Kembali ke Clinical Studios">Clinical Studios belum bisa berjalan di dalam aplikasi. Kalau diminta, masuk dengan akun yang sama.</OpenInBrowser>;
+  return <StudioPage id={id} />;
+}
+
+function StudioPage({ id }) {
   const location = useLocation();
   const navigate = useNavigate();
   const mode = modeFrom(location.search);

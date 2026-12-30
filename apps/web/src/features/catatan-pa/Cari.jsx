@@ -9,6 +9,10 @@ import { search } from './paSearch';
 import { SUBJECT_LIST } from './paBase';
 import { useSubject } from './paApi';
 import { tt } from './paText';
+import { SHOW_PRAKTIKUM } from '@/lib/visibility';
+
+// Tanpa halaman praktikum, hasil lesi tidak punya tujuan: jangan ikut dicari.
+const find = (index, q, opt) => search(SHOW_PRAKTIKUM || !index ? index : { ...index, lesi: [] }, q, opt);
 
 const sections = () => [
   ['bab', tt('Bab')],
@@ -39,11 +43,11 @@ export default function Cari() {
     return () => clearTimeout(t);
   }, [q, urlQ, semua, setSp]);
   const res = useMemo(() => {
-    const own = search(idx[S.mk].data, q, { limit: 8, base: S.base });
+    const own = find(idx[S.mk].data, q, { limit: 8, base: S.base });
     if (!semua) return own;
     const out = { total: 0 };
     sections().forEach(([k]) => {
-      out[k] = SUBJECT_LIST.flatMap((x) => (x.mk === S.mk ? own : search(idx[x.mk].data, q, { limit: 8, base: x.base }))[k].map((r) => ({ ...r, mk: x })))
+      out[k] = SUBJECT_LIST.flatMap((x) => (x.mk === S.mk ? own : find(idx[x.mk].data, q, { limit: 8, base: x.base }))[k].map((r) => ({ ...r, mk: x })))
         .sort((p, r) => r.score - p.score).slice(0, 12);
       out.total += out[k].length;
     });
@@ -56,7 +60,7 @@ export default function Cari() {
       <header className="page-head">
         <Link to={S.base} className="pa-back"><ArrowLeft size={16} aria-hidden /> {tt(S.nama)}</Link>
         <h1 className="page-title mt-2">{tt('Cari')}</h1>
-        <p className="page-lead mt-2">Cari bab, bagian, istilah{S.praktikum || semua ? ', atau lesi praktikum' : ''}.</p>
+        <p className="page-lead mt-2">Cari bab, bagian, istilah{SHOW_PRAKTIKUM && (S.praktikum || semua) ? ', atau lesi praktikum' : ''}.</p>
       </header>
       <div className="pa-scope" role="group" aria-label={tt('Lingkup pencarian')}>
         <button type="button" className={`pa-tab ${!semua ? 'is-on' : ''}`} aria-pressed={!semua} onClick={() => setParams(params({ lingkup: undefined }))}>{tt(S.nama)}</button>

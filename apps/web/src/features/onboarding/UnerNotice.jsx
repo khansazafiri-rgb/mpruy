@@ -1,9 +1,11 @@
 // Pemberitahuan "Paket UNER": akses eksklusif FK Universitas Airlangga semester 3.
 // Tampil sekali per akun setelah tutorial dilewati atau selesai, lalu menunjukkan cara membukanya.
+import { SHOW_PRAKTIKUM } from '@/lib/visibility';
 import { ArrowRight, BookOpenCheck, Languages, ListChecks, MousePointerClick, School, Sparkles } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import Mascot from '@/components/Mascot';
+import { useDarkStatusBar } from '@/lib/native';
 import { useAccess } from '@/features/catatan-pa/paApi';
 
 export const UNER_SEMESTER = 3;
@@ -25,6 +27,7 @@ export default function UnerNotice({ me, onVisible }) {
   const [open, setOpen] = useState(false);
   const [step, setStep] = useState(0);
   const panel = useRef(null);
+  useDarkStatusBar(open);
   const eligible = !!data?.ok && !seen(me);
 
   useEffect(() => {
@@ -70,7 +73,7 @@ export default function UnerNotice({ me, onVisible }) {
             <ul className="onb-uner-list">
               <li><BookOpenCheck size={17} aria-hidden /> Catatan bab bergambar: Patologi Anatomi, Patologi Klinik, Farmakologi</li>
               <li><ListChecks size={17} aria-hidden /> Skimming satu halaman, lengkap dengan kunci dan alasan jawaban</li>
-              <li><Sparkles size={17} aria-hidden /> Latihan soal, flashcard, dan praktikum PA</li>
+              <li><Sparkles size={17} aria-hidden /> {SHOW_PRAKTIKUM ? 'Latihan soal, flashcard, dan praktikum PA' : 'Latihan soal dan flashcard'}</li>
               <li><Languages size={17} aria-hidden /> Skimming dan Farmakologi bisa dibaca dalam English (tombol ID/EN)</li>
             </ul>
           </>

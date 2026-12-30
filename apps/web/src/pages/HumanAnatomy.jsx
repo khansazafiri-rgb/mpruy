@@ -22,7 +22,7 @@ function Atlas({back}){
   checkViewerAsset(fetch,controller.signal).catch(error=>{if(!controller.signal.aborted){setMessage(error.message);setStatus(current=>['interactive','ready'].includes(current)?current:'error');}});
  };
  const retry=()=>{setStatus('loading');setMessage('Menyiapkan atlas…');setAttempt(x=>x+1);};
- return <main aria-label="Human Anatomy" style={{height:'100dvh',position:'relative',background:'rgb(var(--paper))'}}>
+ return <main aria-label="Human Anatomy" className="device-frame" style={{position:'relative',background:'rgb(var(--paper))'}}>
   <iframe key={attempt} ref={iframe} title="Atlas Anatomi 3D MEDCOEL" src={withBackLink(atlasFrameSrc(hash),back)} allow="clipboard-write" onLoad={loaded} onError={()=>{setMessage('Viewer belum tersedia.');setStatus('error');}} style={{width:'100%',height:'100%',border:0,display:'block'}}/>
   {!['interactive','ready'].includes(status)&&<section role={status==='error'?'alert':'status'} className="card p-4" style={{position:'absolute',bottom:16,left:16,right:16,maxWidth:480,margin:'auto',zIndex:20}}>
    <p className="text-sm font-semibold">{status==='error'?'Human Anatomy belum dapat dibuka':status==='slow'?'Viewer masih memuat; tampilan tetap dapat dilihat.':message}</p>

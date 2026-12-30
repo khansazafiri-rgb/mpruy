@@ -32,13 +32,18 @@ export function AuthProvider({ children }) {
     (async () => {
       await loadSettings();
       if (pb.authStore.isValid) {
-        try { await pb.collection('users').authRefresh(); } catch { pb.authStore.clear(); }
+        try { await pb.collection('users').authRefresh(); } catch (err) {
+          // Sinyal putus atau server sibuk bukan alasan mengeluarkan pengguna; hanya penolakan server yang menghapus sesi.
+          if ([401, 403, 404].includes(err?.status)) pb.authStore.clear();
+        }
       }
       await loadMe();
       setReady(true);
     })();
     const off = pb.authStore.onChange(() => { if (!pb.authStore.isValid) setMe(null); });
-    return () => off();
+    const online = () => { if (pb.authStore.isValid) loadMe(); };
+    window.addEventListener('online', online);
+    return () => { off(); window.removeEventListener('online', online); };
   }, [loadMe, loadSettings]);
 
   const login = useCallback(async (identity, password) => {

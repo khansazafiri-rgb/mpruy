@@ -19,7 +19,7 @@ const modesOf = (S, n) => [
   ...(S.praktikum ? [{ key: 'praktikum', label: 'Praktikum', n: n.prak ? tt('{0} modul', n.prak) : '', icon: FlaskConical, to: `${S.base}/praktikum`, route: true }] : []),
   // Praktikum video (PK): ubin aktif bila sudah ada modul; sebelum itu tampil "Segera".
   ...(S.praktikumVideo ? [{ key: 'praktikum-video', label: 'Praktikum', n: n.pv ? tt('{0} modul', n.pv) : '', icon: Clapperboard, to: n.pv ? `${S.base}/praktikum` : '', route: n.pv > 0 }] : []),
-  ...(S.mk === 'pa' ? [{ key: 'ujian-prak', label: tt('Ujian praktikum'), n: tt('{0} soal bergambar', 156), icon: Microscope, to: `${S.base}/skimming/praktikum`, route: true }] : []),
+  ...(S.mk === 'pa' && S.praktikum ? [{ key: 'ujian-prak', label: tt('Ujian praktikum'), n: tt('{0} soal bergambar', 156), icon: Microscope, to: `${S.base}/skimming/praktikum`, route: true }] : []),
 ];
 
 export default function Home() {

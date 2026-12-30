@@ -12,11 +12,15 @@
     <meta name="apple-mobile-web-app-title" content="MEDCOEL" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <!-- Tidak menahan tampilan: tanpa ini halaman kosong sampai server font menjawab (sinyal buruk, offline). -->
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" /></noscript>
     <title>MEDCOEL - Belajar kedokteran bareng komunitas</title>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Aplikasi HP: logo pembuka tetap terlihat sampai React siap (React mengganti isi #root). Website tidak menampilkannya. -->
+    <div id="root"><svg id="boot" viewBox="0 0 1024 1024" width="180" height="180" aria-hidden="true" style="display:none;position:fixed;inset:0;margin:auto"><path fill="#047564" d="M282 215H636a14 14 0 0 1 14 14V273a14 14 0 0 1-14 14H321a74 74 0 0 0-74 74V678a74 74 0 0 0 74 74H780a20 20 0 0 1 20 20V805a20 20 0 0 1-20 20H278A106 106 0 0 1 172 719V325A110 110 0 0 1 282 215Z"/><path fill="#047564" d="M379 338H636a14 14 0 0 1 14 14V393a14 14 0 0 1-14 14H416a43 43 0 0 0-43 43V583a43 43 0 0 0 43 43H667a49 49 0 0 0 49-49V422a18 18 0 0 1 18-18H784a16 16 0 0 1 16 16V625A76 76 0 0 1 724 701H374A77 77 0 0 1 297 624V420A82 82 0 0 1 379 338Z"/><path fill="#fac23c" d="M761 199Q765 195 769 199Q786 268 851 289Q855 292 851 295Q786 312 765 379Q761 384 757 379Q738 312 673 294Q669 291 673 288Q741 268 761 199Z"/></svg></div>
+    <script>if (window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform()) { document.body.style.background = '#F6F3EA'; document.getElementById('boot').style.display = 'block'; }</script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
