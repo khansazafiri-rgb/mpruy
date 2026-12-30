@@ -20,6 +20,8 @@ import { useSimContent } from '@/features/simulasi/content';
 import { PageLoader } from '@/components/ui';
 import { useSim } from '@/features/simulasi/useSim';
 import { api } from '@/lib/api';
+import { finishRequired, readMode } from '@/features/onboarding/appRules';
+import { isApp } from '@/lib/native';
 import { markTutorial } from '@/lib/tutorial';
 import '@/styles/simulasi.css';
 
@@ -70,12 +72,14 @@ function Consultation({ caseKey, prefs, tutorial, onNext, onExit }) {
   useEffect(() => {
     if (!finishedTour || marked.current) return;
     marked.current = true;
+    if (isApp) finishRequired(me);
     markTutorial('dokter', 'done').then(() => refresh()).catch(() => {});
-  }, [finishedTour, refresh]);
+  }, [finishedTour, refresh, me]);
+  const required = readMode(isApp, me) === 'required';
   const skip = useCallback(async () => {
-    if (me?.tutorials?.dokter !== 'done') { try { await markTutorial('dokter', 'skipped'); await refresh(); } catch { /* tetap keluar */ } }
+    if (!required && me?.tutorials?.dokter !== 'done') { try { await markTutorial('dokter', 'skipped'); await refresh(); } catch { /* tetap keluar */ } }
     nav('/beranda');
-  }, [me, nav, refresh]);
+  }, [me, nav, refresh, required]);
 
   const retry = () => { sim.restart(); setSaved(''); setUi({ phase: 'anam', area: null, sys: null, q: '' }); window.scrollTo({ top: 0 }); };
 
@@ -104,6 +108,7 @@ function Consultation({ caseKey, prefs, tutorial, onNext, onExit }) {
           sim={presented}
           ui={ui}
           onSkip={skip}
+          skipLabel={required ? 'Ganti tutorial' : 'Lewati'}
           finished={finishedTour}
           onDone={(
             <>

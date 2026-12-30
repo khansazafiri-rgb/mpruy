@@ -13,7 +13,7 @@ export default function TryQuestion() {
   const { q, name } = TUT_SUBJECTS[at];
   const right = pick === q.answer;
   const last = at === TUT_SUBJECTS.length - 1;
-  const leave = () => nav('/');
+  const leave = () => nav('/jelajah');
   const next = () => { setAt(at + 1); setPick(''); setChecked(false); window.scrollTo(0, 0); };
   const picked = q.options.find(([k]) => k === pick);
   const answer = q.options.find(([k]) => k === q.answer);

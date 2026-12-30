@@ -4,16 +4,17 @@
 // percakapan dengan admin manusia; asisten hanya mengarahkan.
 import '@/styles/chat.css';
 import clsx from 'clsx';
-import { CircleHelp, FileText, FileUp, Lightbulb, ListChecks, MessageCircle, Pencil, RotateCcw, Trash2, TriangleAlert, X } from 'lucide-react';
+import { CircleHelp, FileText, FileUp, Lightbulb, ListChecks, MessageCircle, Pencil, Plus, RotateCcw, Trash2, TriangleAlert, X } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Mascot from '@/components/Mascot';
 import { useMascotsOn } from '@/components/MascotTip';
 import logoMark from '@/assets/logo-mark.webp';
 import SubmissionCard from '@/components/SubmissionCard';
-import { CATEGORIES, Composer, SupportMessage, useStickToBottom, useSupportThread } from '@/components/SupportConversation';
+import { CATEGORIES, Composer, dayLabel, SupportMessage, useStickToBottom, useSupportThread } from '@/components/SupportConversation';
 import { Alert, Spinner } from '@/components/ui';
 import { useAuth } from '@/context/AuthContext';
+import { isApp } from '@/lib/native';
 import { api } from '@/lib/api';
 import { chatRef, claimChat, useChatState } from '@/lib/chatStore';
 import { looksLikePdf, uploadFile } from '@/lib/upload';
@@ -415,6 +416,8 @@ export function ChatAdminBody({ compact = false }) {
     }
   };
 
+  // Tombol tambah di aplikasi: menu bantuan lengkap, kapan pun, tanpa menggulir ke atas.
+  const openMenu = () => { scroller.toBottom(); say([{ kind: 'menu' }]); };
   const lastMenu = [...events].reverse().find((e) => e.kind === 'menu')?.id;
   const firstName = (me?.name || '').trim().split(/\s+/)[0];
   const waHello = `Halo Admin MEDCOEL, saya ${me?.name || ''}${me?.loginId ? ` (${me.loginId})` : ''}. `;
@@ -425,7 +428,7 @@ export function ChatAdminBody({ compact = false }) {
       case 'user': return <Bubble key={e.id} from="me">{e.text}</Bubble>;
       case 'msg': {
         const m = byId.get(e.msgId);
-        return m ? <SupportMessage key={e.id} m={m} mine={m.senderRole !== 'admin'} /> : null;
+        return m ? <SupportMessage key={e.id} m={m} hour={isApp} mine={m.senderRole !== 'admin'} /> : null;
       }
       case 'menu': {
         const active = e.id === lastMenu && !e.picked;
@@ -473,7 +476,7 @@ export function ChatAdminBody({ compact = false }) {
         aria-live="polite"
       >
         <div className="chat-thread-inner">
-          <p className="chat-day"><span>Chat Admin MEDCOEL</span></p>
+          {isApp ? <p className="chat-private">Pesanmu hanya terlihat olehmu dan admin. <Link to="/kebijakan-privasi">Kebijakan privasi</Link></p> : <p className="chat-day"><span>Chat Admin MEDCOEL</span></p>}
           <Bubble>
             <span className="hand chat-hello">Halo{firstName ? `, ${firstName}` : ''}! 👋</span>
             Aku Kori, asisten Chat Admin MEDCOEL. Mau ngapain hari ini? Pilih salah satu di bawah, atau langsung tulis pesan untuk admin.
@@ -482,7 +485,15 @@ export function ChatAdminBody({ compact = false }) {
             <>
               <Bubble>Ini percakapanmu dengan admin sebelumnya. Balasan baru juga akan muncul di sini.</Bubble>
               {support.older && <button type="button" onClick={() => { scroller.release(); support.loadOlder(); }} disabled={support.loadingOlder} className="chat-older">{support.loadingOlder ? 'Memuat...' : 'Muat pesan sebelumnya'}</button>}
-              {past.map((m) => <SupportMessage key={m.id} m={m} mine={m.senderRole !== 'admin'} />)}
+              {past.map((m, i) => {
+                const day = isApp && dayLabel(m.created);
+                return (
+                  <div key={m.id} className="contents">
+                    {day && day !== (i > 0 && dayLabel(past[i - 1].created)) && <p className="chat-day"><span>{day}</span></p>}
+                    <SupportMessage m={m} hour={isApp} mine={m.senderRole !== 'admin'} />
+                  </div>
+                );
+              })}
               <p className="chat-day"><span>Sekarang</span></p>
             </>
           )}
@@ -501,9 +512,10 @@ export function ChatAdminBody({ compact = false }) {
         inputRef={input}
         disabled={support.loading}
         placeholder="Tulis pesan untuk admin…"
-        note={<>Pesanmu hanya terlihat olehmu dan admin. <Link to="/kebijakan-privasi" className="underline">Kebijakan privasi</Link></>}
+        lead={isApp && <button type="button" className="chat-plus" onClick={openMenu} aria-label="Upload soal dan bantuan lain"><Plus size={24} /></button>}
+        note={!isApp && <>Pesanmu hanya terlihat olehmu dan admin. <Link to="/kebijakan-privasi" className="underline">Kebijakan privasi</Link></>}
       >
-        <div className="chat-category">
+        <div className={clsx('chat-category', category === 'question' && 'is-default')}>
           <label htmlFor={compact ? 'chat-cat-compact' : 'chat-cat'}>Dikirim sebagai</label>
           <select id={compact ? 'chat-cat-compact' : 'chat-cat'} value={category} onChange={(e) => setCategory(e.target.value)}>
             {Object.entries(CATEGORIES).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
@@ -520,7 +532,7 @@ const MAX_PDF = 10;
 export default function ChatAdmin() {
   return (
     <div className="chat-admin-page mx-auto max-w-3xl">
-      <div className="mb-5">
+      <div className={isApp ? 'sr-only' : 'mb-5'}>
         <p className="eyebrow">Bantuan</p>
         <h1 className="page-title mt-1">Chat Admin</h1>
         <p className="mt-1 text-ink-muted">Upload PDF soal, tanya admin, laporkan kendala, atau kasih masukan. Semua lewat obrolan ini.</p>

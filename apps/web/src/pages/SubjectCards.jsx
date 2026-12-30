@@ -5,6 +5,7 @@ import { useEffect, useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import FlashcardDeck from '@/components/FlashcardDeck';
 import Mascot from '@/components/Mascot';
+import Confetti from '@/features/app/Confetti';
 import MascotTip, { useMascotsOn } from '@/components/MascotTip';
 import { EmptyState, ErrorState, PageLoader } from '@/components/ui';
 import { isNotesV2, parseNotes } from '@/lib/notesMarkup';
@@ -51,6 +52,7 @@ export default function SubjectCards() {
           chapterKey={chapter.id}
           finish={({ restart }) => (
             <section className="fc-done card-chunky tone-surface" aria-live="polite">
+              <Confetti count={26} />
               <MascotTip mascot="kila" mood="cheer" size={84} className="max-w-xl">Mantap! Semua {cards.length} kartu sudah kamu hafal. Sekarang uji dengan latihan soal supaya ingatannya makin kuat.</MascotTip>
               <div className="flex flex-wrap gap-2">
                 {hasPractice

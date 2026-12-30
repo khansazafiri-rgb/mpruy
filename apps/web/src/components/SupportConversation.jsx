@@ -105,6 +105,7 @@ export function useStickToBottom() {
     if (!el) return undefined;
     const ro = new ResizeObserver(() => { if (stick.current) el.scrollTop = el.scrollHeight; });
     ro.observe(el.firstElementChild);
+    ro.observe(el); // tinggi kotak berubah saat keyboard terbuka
     const intent = () => { userAt.current = Date.now(); };
     const keyIntent = (e) => { if (['PageUp', 'PageDown', 'ArrowUp', 'ArrowDown', 'Home', 'End'].includes(e.key)) intent(); };
     const onScroll = () => {
@@ -136,8 +137,23 @@ export function fmtTime(created) {
   return new Intl.DateTimeFormat(getLanguage() === 'en' ? 'en-GB' : 'id-ID', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }).format(d);
 }
 
+const asDate = (created) => new Date(String(created).replace(' ', 'T'));
+/** Jam saja, untuk gelembung di aplikasi yang harinya sudah ditulis di pemisah. */
+export function fmtHour(created) {
+  const d = asDate(created);
+  return Number.isNaN(d.getTime()) ? '' : new Intl.DateTimeFormat(getLanguage() === 'en' ? 'en-GB' : 'id-ID', { hour: '2-digit', minute: '2-digit' }).format(d);
+}
+export function dayLabel(created, now = new Date()) {
+  const d = asDate(created);
+  if (Number.isNaN(d.getTime())) return '';
+  const days = Math.round((new Date(now).setHours(0, 0, 0, 0) - new Date(d).setHours(0, 0, 0, 0)) / 86400000);
+  if (days === 0) return 'Hari ini';
+  if (days === 1) return 'Kemarin';
+  return new Intl.DateTimeFormat(getLanguage() === 'en' ? 'en-GB' : 'id-ID', { weekday: 'long', day: 'numeric', month: 'long', ...(d.getFullYear() !== new Date(now).getFullYear() && { year: 'numeric' }) }).format(d);
+}
+
 // Satu pesan percakapan admin. mine = pesan dari sisi yang sedang membaca.
-export function SupportMessage({ m, mine, admin = false }) {
+export function SupportMessage({ m, mine, admin = false, hour = false }) {
   const fromAdmin = m.senderRole === 'admin';
   const who = fromAdmin ? (m.auto ? 'Admin MEDCOEL · Otomatis' : 'Admin MEDCOEL') : admin ? 'Pengguna' : 'Kamu';
   const cat = m.category && m.category !== 'question' ? CATEGORIES[m.category] : '';
@@ -147,7 +163,7 @@ export function SupportMessage({ m, mine, admin = false }) {
       <div className="chat-msg">
         <span className="chat-meta">{who}{cat ? ` · ${cat}` : ''}</span>
         <p className={`chat-bubble ${mine ? 'is-me' : fromAdmin ? 'is-admin' : 'is-bot'}`}>{m.text}</p>
-        <time className="chat-time" dateTime={String(m.created).replace(' ', 'T')}>{fmtTime(m.created)}{mine && <Check size={12} aria-label="Terkirim" />}</time>
+        <time className="chat-time" dateTime={String(m.created).replace(' ', 'T')}>{hour ? fmtHour(m.created) : fmtTime(m.created)}{mine && <Check size={12} aria-label="Terkirim" />}</time>
       </div>
     </div>
   );
@@ -156,7 +172,7 @@ export function SupportMessage({ m, mine, admin = false }) {
 // Kolom tulis pesan, dipakai pengguna dan admin.
 // draftKey (opsional): tulisan yang belum terkirim disimpan di chatStore, jadi tidak hilang
 // saat chat dipindah dari panel ke halaman penuh.
-export function Composer({ onSend, disabled, placeholder, note, inputRef, children, draftKey }) {
+export function Composer({ onSend, disabled, placeholder, note, inputRef, children, draftKey, lead }) {
   const id = useId();
   const [localText, setLocalText] = useState('');
   const [storedText, setStoredText] = useChatState(`draft:${draftKey || 'lokal'}`, '');
@@ -175,6 +191,7 @@ export function Composer({ onSend, disabled, placeholder, note, inputRef, childr
       {children}
       {error && <Alert className="mb-2">{error}</Alert>}
       <div className="chat-input">
+        {lead}
         <label className="sr-only" htmlFor={id}>{placeholder}</label>
         <textarea
           id={id} ref={inputRef} rows={1} placeholder={placeholder} maxLength={4000} value={text} disabled={disabled || busy}

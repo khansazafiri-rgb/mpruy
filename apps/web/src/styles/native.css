@@ -20,6 +20,8 @@
 .is-app .input { min-height: 54px; border-width: 2px; border-radius: 16px; font-size: 17px; padding-inline: 16px; }
 .is-app .label { font-size: 15px; margin-bottom: 8px; }
 
+.is-app body { overflow-x: clip; } /* kartu yang digeser tidak melebarkan halaman */
+
 /* Bar atas dan tab bawah */
 .app-bar { position: sticky; top: 0; z-index: 40; padding: var(--sat) var(--sar) 0 var(--sal); background: rgb(var(--paper) / .94); backdrop-filter: blur(16px); }
 .app-frame > .app-bar { margin: 0 calc(-1 * var(--sar)) 0 calc(-1 * var(--sal)); }
@@ -160,3 +162,40 @@
 @media (min-width: 1024px) { .is-app .app-frame { padding-bottom: calc(var(--tabbar-h) + 1rem); } }
 .is-app .app-content a.inline-flex { min-height: 44px; }
 .is-app .onb-reminder { width: min(380px, calc(100% - 32px - var(--sal) - var(--sar))); }
+
+/* Chat Admin: satu layar obrolan penuh di antara bar atas dan bilah bawah */
+.bar-chat { display: flex; align-items: center; gap: 10px; min-width: 0; margin-left: -6px; }
+.bar-chat i { display: grid; flex: none; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: rgb(var(--mint)); }
+.bar-chat p { min-width: 0; line-height: 1.2; }
+.bar-chat strong { display: block; font-size: 17px; font-weight: 800; }
+.bar-chat small { display: block; overflow: hidden; font-size: 13px; color: rgb(var(--ink-muted)); text-overflow: ellipsis; white-space: nowrap; }
+.is-app .chat-admin-page { position: fixed; z-index: 5; top: var(--header-h); right: var(--sar); bottom: var(--tabbar-h); left: var(--sal); max-width: none; }
+.is-app[data-keyboard] .chat-admin-page { top: calc(var(--header-h) + var(--vv-top, 0px)); bottom: max(var(--sab), var(--kb)); }
+.is-app[data-keyboard] .app-bar:has(~ * .chat-admin-page) { transform: translateY(var(--vv-top, 0px)); }
+.is-app .chat-admin-page .chat-shell { height: 100%; min-height: 0; max-height: none; border: 0; border-top: 1px solid rgb(var(--paper-2)); border-radius: 0; box-shadow: none; }
+.is-app .chat-admin-page .chat-thread { background: rgb(var(--brand-soft)); }
+.is-app .chat-admin-page :is(.chat-thread-inner, .chat-composer) { width: 100%; max-width: 760px; margin: 0 auto; }
+.is-app .chat-admin-page .chat-thread-inner { gap: 6px; min-height: 100%; padding: 14px 12px 18px; }
+.is-app .chat-admin-page .chat-composer { padding: 8px 10px; border: 0; background: none; }
+.is-app .chat-admin-page .chat-input { padding: 4px; border: 0; background: none; box-shadow: none; }
+.is-app .chat-admin-page .chat-input textarea { min-height: 44px; padding: 10px 16px; border-radius: 22px; background: rgb(var(--paper)); font-size: 16px; }
+.is-app .chat-admin-page .chat-input button { border-radius: 50%; }
+.is-app .chat-admin-page .chat-input .chat-plus { background: none; color: rgb(var(--brand)); }
+.is-app .chat-admin-page :is(.chat-category.is-default, .chat-note, .is-mine .chat-meta) { display: none; }
+.is-app .chat-admin-page .chat-bubble { padding: 9px 14px; border: 0; border-radius: 20px; box-shadow: 0 1px 1px rgb(var(--ink) / .1); font-size: 16px; line-height: 1.45; }
+.is-app .chat-admin-page .chat-bubble:is(.is-bot, .is-admin) { border-bottom-left-radius: 5px; background: #fff; }
+.is-app .chat-admin-page .chat-bubble.is-me { border-bottom-right-radius: 5px; background: rgb(var(--brand)); }
+.is-app .chat-admin-page .chat-row.is-mine + .chat-row.is-bot, .is-app .chat-admin-page .chat-row.is-bot + .chat-row.is-mine { margin-top: 8px; }
+.is-app .chat-admin-page .chat-chips { gap: 8px; margin: 6px 0; padding-left: 40px; }
+.is-app .chat-admin-page .chat-chip { min-height: 44px; border-radius: 16px; font-size: 15px; }
+.is-app .chat-admin-page .chat-time { color: rgb(var(--ink-muted)); }
+.chat-private { align-self: center; max-width: 34ch; margin-bottom: 8px; font-size: 13px; line-height: 1.45; text-align: center; color: rgb(var(--ink-muted)); }
+.chat-private a { font-weight: 600; text-decoration: underline; }
+/* Flashcard di aplikasi: kartunya yang jadi pusat, bukan kepalanya */
+.is-app .fc-head { padding: 14px 18px; border-radius: 20px; }
+.is-app .fc-head h1 { margin-top: 6px; font-size: 20px; }
+.is-app .fc-head :is(.fc-head-mascot, .meta) { display: none; }
+.is-app .fc-btn { min-height: 56px; }
+.is-app .fc-tools button, .is-app .fc-steps > * { min-height: 44px; }
+.is-app .fc-meter { height: 14px; }
+.is-app .fc-meter span { background: rgb(var(--gold)); }

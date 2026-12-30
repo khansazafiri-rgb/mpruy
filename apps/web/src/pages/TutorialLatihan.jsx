@@ -22,6 +22,8 @@ import Speech from '@/features/onboarding/Speech';
 import { PACKAGES, TUT_STUDY, TUT_SUBJECTS, toCards, toQuestion } from '@/features/onboarding/samples';
 import { DIFF, DIFF_CLASS } from '@/lib/labels';
 import { toneClass } from '@/lib/tone';
+import { finishRequired, readMode } from '@/features/onboarding/appRules';
+import { isApp } from '@/lib/native';
 import { markTutorial, tutorialStatus } from '@/lib/tutorial';
 import '@/styles/cards.css';
 import '@/styles/onboarding.css';
@@ -144,15 +146,18 @@ export default function TutorialLatihan() {
   useEffect(() => {
     if (step !== S.DONE || marked.current) return;
     marked.current = true;
+    if (isApp) finishRequired(me);
     markTutorial('fk', 'done').then(() => refresh()).catch(() => {});
-  }, [step, refresh]);
+  }, [step, refresh, me]);
 
   // Pindah langkah: gulir ke atas panggung supaya instruksi terlihat.
   useEffect(() => {
     stage.current?.scrollIntoView({ block: 'nearest', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }, [step]);
 
+  const required = readMode(isApp, me) === 'required';
   const skip = async () => {
+    if (required) { nav('/beranda'); return; } // kembali ke pemilih tutorial, belum dianggap selesai
     setBusy(true);
     try {
       if (tutorialStatus(me, 'fk') !== 'done') await markTutorial('fk', 'skipped');
@@ -196,7 +201,7 @@ export default function TutorialLatihan() {
         : { mood: 'think', title: 'Coba keluar dulu', text: 'Kalau harus berhenti di tengah, tekan tombol Keluar di kanan atas layar pengerjaan. Coba tekan sekarang.', ok: false, need: 'Tekan tombol Keluar' };
       case S.HISTORY: return resumed
         ? { mood: 'happy', title: 'Begitu caranya!', text: 'Tekan sesi yang belum selesai untuk melanjutkan. Sesi yang sudah selesai bisa dibuka lagi untuk review skor dan pembahasan. Progres per BAB ada di menu Progres.', ok: true }
-        : { mood: 'idle', title: 'Ini Riwayat', text: 'Semua simulasi, paket, dan latihan yang kamu kerjakan tercatat di Riwayat (menu profil di kanan atas). Sesimu barusan ada paling atas. Coba tekan sesi itu.', ok: false, need: 'Tekan sesimu di Riwayat' };
+        : { mood: 'idle', title: 'Ini Riwayat', text: `Semua simulasi, paket, dan latihan yang kamu kerjakan tercatat di Riwayat (${isApp ? 'ada di Beranda' : 'menu profil di kanan atas'}). Sesimu barusan ada paling atas. Coba tekan sesi itu.`, ok: false, need: 'Tekan sesimu di Riwayat' };
       default: return { mood: 'cheer', title: 'Kamu siap!', text: 'Sekarang kamu tahu alur belajarnya: baca materi, hafalkan lewat flashcard, lalu latihan soal dengan tiga cara. Kamu juga tahu cara keluar dan di mana melihat riwayatmu. Selamat belajar!', ok: true };
     }
   })();
@@ -205,17 +210,6 @@ export default function TutorialLatihan() {
   const back = () => setStep((s) => Math.max(0, s - 1));
   const startSim = () => setStep(S.RUN);
 
-  // Pemicu "sudah mencoba" untuk komponen asli: ditangkap dari kejadian di panggung.
-  const onFlashClick = (e) => { if (e.target.closest?.('.fc-btn.is-yes, .fc-btn.is-no')) setCardsDone(true); };
-  useEffect(() => {
-    if (step !== S.CARDS) return undefined;
-    const onKey = (e) => {
-      if (!['ArrowLeft', 'ArrowRight', '1', '2'].includes(e.key)) return;
-      if (stage.current?.querySelector('.fc-stage.is-flipped')) setCardsDone(true);
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [step]);
 
   const runnerTitle = subject ? `Simulasi: ${subject.name}` : 'Simulasi';
   const simModeLabel = simMode === 'learning' ? 'Learning' : 'Ujian';
@@ -229,7 +223,7 @@ export default function TutorialLatihan() {
             {STEP_LABELS.map((l, i) => <li key={l} className={clsx(i < step && 'is-done', i === step && 'is-now')} aria-hidden />)}
           </ol>
         </div>
-        {step < S.DONE && <SkipButton onClick={skip} busy={busy} />}
+        {step < S.DONE && <SkipButton onClick={skip} busy={busy} label={required ? 'Ganti tutorial' : 'Lewati'} />}
       </div>
 
       <div className="onb-layout">
@@ -302,9 +296,10 @@ export default function TutorialLatihan() {
 
           {step === S.CARDS && subject && cards.length > 0 && (
             <Mock label={`Flashcard · ${study.chapter}`} className="onb-cards">
-              <div onClick={onFlashClick}>
+              <div>
                 <FlashcardDeck
                   cards={cards}
+                  onAnswer={() => setCardsDone(true)}
                   chapterKey={studyKey(subjectKey)}
                   finish={({ restart }) => (
                     <section className="fc-done card-chunky tone-surface" aria-live="polite">

@@ -16,7 +16,7 @@ import { api } from '@/lib/api';
 import { KIND } from '@/lib/labels';
 import pb from '@/lib/pb';
 import { daysUntil, fmtDateTime, relative } from '@/lib/time';
-import FeatureGrid from '@/features/app/FeatureGrid';
+import AppHome from '@/features/app/AppHome';
 import { isApp } from '@/lib/native';
 import { fmtMinutes } from '@/features/study/studyLib';
 import { toneClass } from '@/lib/tone';
@@ -111,6 +111,52 @@ export default function Home() {
   const week = (progress?.daily || []).slice(-7);
   const dayName = (d) => new Intl.DateTimeFormat(getLanguage() === 'en' ? 'en-GB' : 'id-ID', { weekday: 'narrow', timeZone: 'UTC' }).format(new Date(`${d}T00:00:00Z`));
 
+  const todayStudy = study?.todaySessions?.length > 0 && (() => {
+        const total = study.todaySessions.reduce((a, x) => a + x.minutes, 0), left = study.todaySessions.filter((x) => x.status !== 'done').reduce((a, x) => a + x.minutes, 0);
+        return (
+          <section className="card flex flex-wrap items-center gap-4 p-5" aria-labelledby="today-study">
+            <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-soft text-brand" aria-hidden><ClipboardList size={22} /></span>
+            <div className="min-w-0 flex-1">
+              <h2 id="today-study" className="card-title">Belajar hari ini</h2>
+              <p className="meta">{study.todaySessions.length} sesi · {fmtMinutes(total)} · {left ? `sisa ${fmtMinutes(left)}` : 'semua selesai ✓'}</p>
+              <ProgressBar value={total - left} max={Math.max(1, total)} label="Progres belajar hari ini" className="mt-2 !h-2 max-w-sm" />
+            </div>
+            <Link to="/rencana-belajar" className="btn btn-primary">Buka tugas <ArrowRight size={16} aria-hidden /></Link>
+          </section>
+        );
+      })();
+  const requests = (
+      <section aria-labelledby="req-title">
+        <div className="mb-4 flex items-end justify-between gap-3">
+          <h2 id="req-title" className="section-title">Progres permintaan saya</h2>
+          <Link to="/chat-admin" className="section-head-link text-sm font-semibold text-brand hover:underline">Chat Admin</Link>
+        </div>
+        {subs.length ? (
+          <div className="grid gap-3 md:grid-cols-2">{subs.map((s) => <SubmissionCard key={s.id} s={s} />)}</div>
+        ) : (
+          <div className="upload-invite card-chunky tone-surface tone-lilac tex-halftone">
+            <span className="upload-invite-icon"><FileUp size={22} aria-hidden /></span>
+            <div className="min-w-0 flex-1">
+              <p className="font-display text-[19px] font-extrabold text-ink">Punya PDF soal dari kakak tingkat?</p>
+              <p className="mt-1 text-[15px] text-[rgb(var(--tone-fg))]">Kirim lewat Chat Admin. Setelah diperiksa, soalnya jadi latihan di sini.</p>
+            </div>
+            <Link to="/chat-admin" className="btn btn-primary btn-press shrink-0"><MessageCircle size={18} aria-hidden /> Upload soal</Link>
+          </div>
+        )}
+      </section>
+  );
+
+  if (isApp) {
+    return (
+      <AppHome {...{ me, today, dayName, progress, ongoing, exams, studying, subjects, study, error }}>
+        {todayStudy}
+        <SimHomeCard />
+        {(me?.role || 'user') === 'user' && <TutorialCard me={me} compact={!pendingTutorials(me).length} />}
+        {requests}
+      </AppHome>
+    );
+  }
+
   return (
     <div className="space-y-8 md:space-y-10">
       <header className="page-head home-head">
@@ -147,8 +193,6 @@ export default function Home() {
           <ArrowRight size={18} className="shrink-0" aria-hidden />
         </Link>
       )}
-
-      {isApp && <FeatureGrid />}
 
       {(() => { const t = homeTip({ progress, ongoing, next }); return <MascotTip mascot={t.mascot} mood={t.mood} size={68} className="max-w-2xl">{t.text}</MascotTip>; })()}
       <Alert>{error}</Alert>
@@ -221,20 +265,7 @@ export default function Home() {
         </section>
       </div>
 
-      {study?.todaySessions?.length > 0 && (() => {
-        const total = study.todaySessions.reduce((a, x) => a + x.minutes, 0), left = study.todaySessions.filter((x) => x.status !== 'done').reduce((a, x) => a + x.minutes, 0);
-        return (
-          <section className="card flex flex-wrap items-center gap-4 p-5" aria-labelledby="today-study">
-            <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-soft text-brand" aria-hidden><ClipboardList size={22} /></span>
-            <div className="min-w-0 flex-1">
-              <h2 id="today-study" className="card-title">Belajar hari ini</h2>
-              <p className="meta">{study.todaySessions.length} sesi · {fmtMinutes(total)} · {left ? `sisa ${fmtMinutes(left)}` : 'semua selesai ✓'}</p>
-              <ProgressBar value={total - left} max={Math.max(1, total)} label="Progres belajar hari ini" className="mt-2 !h-2 max-w-sm" />
-            </div>
-            <Link to="/rencana-belajar" className="btn btn-primary">Buka tugas <ArrowRight size={16} aria-hidden /></Link>
-          </section>
-        );
-      })()}
+      {todayStudy}
 
       {(me?.role || 'user') === 'user' && <TutorialCard me={me} compact={!pendingTutorials(me).length} />}
 
@@ -251,24 +282,7 @@ export default function Home() {
 
       <SimHomeCard />
 
-      <section aria-labelledby="req-title">
-        <div className="mb-4 flex items-end justify-between gap-3">
-          <h2 id="req-title" className="section-title">Progres permintaan saya</h2>
-          <Link to="/chat-admin" className="section-head-link text-sm font-semibold text-brand hover:underline">Chat Admin</Link>
-        </div>
-        {subs.length ? (
-          <div className="grid gap-3 md:grid-cols-2">{subs.map((s) => <SubmissionCard key={s.id} s={s} />)}</div>
-        ) : (
-          <div className="upload-invite card-chunky tone-surface tone-lilac tex-halftone">
-            <span className="upload-invite-icon"><FileUp size={22} aria-hidden /></span>
-            <div className="min-w-0 flex-1">
-              <p className="font-display text-[19px] font-extrabold text-ink">Punya PDF soal dari kakak tingkat?</p>
-              <p className="mt-1 text-[15px] text-[rgb(var(--tone-fg))]">Kirim lewat Chat Admin. Setelah diperiksa, soalnya jadi latihan di sini.</p>
-            </div>
-            <Link to="/chat-admin" className="btn btn-primary btn-press shrink-0"><MessageCircle size={18} aria-hidden /> Upload soal</Link>
-          </div>
-        )}
-      </section>
+      {requests}
     </div>
   );
 }

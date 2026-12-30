@@ -9,6 +9,7 @@ import { api } from '@/lib/api';
 import { DIFF, DIFF_CLASS } from '@/lib/labels';
 import { toneClass } from '@/lib/tone';
 import { useApi } from '@/lib/useApi';
+import SubjectVideos, { useVideos } from '@/features/video/SubjectVideos';
 
 const DIFFS = ['easy', 'medium', 'hard'];
 
@@ -66,7 +67,7 @@ function PracticeDialog({ chapter, campusOnly, onClose }) {
     } catch (e) { setError(e.message); setBusy(false); }
   };
   return (
-    <Modal open title="Siapkan sesi belajarmu" onClose={onClose} footer={<>
+    <Modal open center title="Siapkan sesi belajarmu" onClose={onClose} footer={<>
       <button type="button" className="btn-ghost" onClick={onClose}>Batal</button>
       <button type="button" className="btn-primary" onClick={start} disabled={busy || count < 1}>{busy ? 'Menyiapkan...' : `Mulai ${count} soal`}</button>
     </>}>
@@ -292,39 +293,30 @@ function ChapterRow({ c, n, onPick, withMateri }) {
   );
 }
 
-function ChoiceCard({ step, icon: Icon, title, text, meta, onClick }) {
-  return (
-    <button type="button" onClick={onClick} className="choice-card card-chunky group flex flex-col items-start gap-1.5 p-4 text-left">
-      <span className="choice-top"><span className="choice-icon"><Icon size={22} aria-hidden /></span>{step && <span className="choice-step" aria-hidden>Langkah {step}</span>}</span>
-      <span className="font-display text-lg font-bold text-ink group-enabled:group-hover:text-brand">{title}</span>
-      <span className="text-[14px] leading-relaxed text-ink-muted">{text}</span>
-      <span className="mt-auto pt-1 text-[13px] font-semibold text-[rgb(var(--tone-fg,var(--brand)))]">{meta}</span>
-    </button>
-  );
-}
-
-// Setelah memilih BAB: tiga langkah belajar, berurutan: materi -> flashcard -> latihan soal.
+// Setelah memilih BAB: kotak di tengah berisi cara belajarnya, berurutan materi -> flashcard -> latihan soal.
 function ChapterChoice({ subject, chapter, onPractice, onClose }) {
   const nav = useNavigate();
-  const hasQ = chapter.total > 0;
   const base = `/mata-kuliah/${subject.slug}`;
   const all = [
-    { key: 'materi', name: 'Materi', icon: BookOpen, title: 'Belajar materi', text: 'Catatan bergambar per bagian, lengkap dengan poin high-yield.', meta: 'Siap dibaca', ready: chapter.hasNotes, go: () => nav(`${base}/materi/${chapter.id}`) },
-    { key: 'flashcard', name: 'Flashcard', icon: Layers, title: 'Flashcard', text: 'Kartu hafalan istilah dan poin penting. Balik kartu, tandai hafal.', meta: 'Siap dipakai', ready: chapter.hasCards, go: () => nav(`${base}/flashcard/${chapter.id}`) },
-    { key: 'soal', name: 'Latihan soal', icon: PlayCircle, title: 'Latihan soal', text: 'Atur jumlah soal dan caranya. Pembahasan muncul per soal.', meta: `${chapter.answered}/${chapter.total} soal dikerjakan`, ready: hasQ, go: () => { onClose(); onPractice(chapter); } },
+    { key: 'materi', tone: 'sky', icon: BookOpen, title: 'Baca materi', text: 'Catatan bergambar dan poin high-yield', ready: chapter.hasNotes, go: () => nav(`${base}/materi/${chapter.id}`) },
+    { key: 'flashcard', tone: 'sun', icon: Layers, title: 'Flashcard', text: 'Balik kartu, tandai yang sudah hafal', ready: chapter.hasCards, go: () => nav(`${base}/flashcard/${chapter.id}`) },
+    { key: 'soal', tone: 'mint', icon: PlayCircle, title: 'Latihan soal', text: `${chapter.answered}/${chapter.total} soal dikerjakan`, ready: chapter.total > 0, go: () => { onClose(); onPractice(chapter); } },
   ];
-  // Hanya yang bisa dibuka yang jadi tombol; yang belum ada cukup disebut di satu baris.
-  const open = all.filter((x) => x.ready);
-  const soon = all.filter((x) => !x.ready).map((x) => x.name);
   return (
-    <Modal open title={chapter.title} onClose={onClose}>
-      <div className="space-y-4">
-        {open.length === 3 && <MascotTip mascot="kori" mood="wave" size={56}>Urutan yang enak: baca materi, hafalkan lewat flashcard, lalu uji dengan latihan soal. Boleh juga langsung loncat ke mana saja.</MascotTip>}
-        <div className={`grid gap-3 ${['', '', 'sm:grid-cols-2', 'sm:grid-cols-3'][open.length] || ''}`}>
-          {open.map((x, i) => <ChoiceCard key={x.key} step={open.length === 3 ? i + 1 : null} icon={x.icon} title={x.title} text={x.text} meta={x.meta} onClick={x.go} />)}
-        </div>
-        {soon.length > 0 && <p className="card-source">Segera hadir: {soon.join(', ')}</p>}
-      </div>
+    <Modal open center title={chapter.title} onClose={onClose}>
+      <p className="pick-ask">Mau belajar apa?</p>
+      <ul className="pick-ways">
+        {all.map((x) => (
+          <li key={x.key}>
+            <button type="button" onClick={x.go} disabled={!x.ready} className={`card-chunky tone-surface tone-${x.tone}`}>
+              <i><x.icon size={26} aria-hidden /></i>
+              <span><strong>{x.title}</strong><small>{x.ready ? x.text : 'Segera hadir'}</small></span>
+              {x.ready && <ChevronRight size={20} aria-hidden />}
+            </button>
+          </li>
+        ))}
+      </ul>
+      {!chapter.total && <p className="pick-more">Punya soal BAB ini? <Link to="/chat-admin">Kirim PDF-nya ke admin</Link></p>}
     </Modal>
   );
 }
@@ -334,6 +326,7 @@ export default function SubjectDetail() {
   const [searchParams, setSearchParams] = useSearchParams();
   const campusOnly = searchParams.get('kampus') === '1';
   const { data, error, loading } = useApi(`subjects/${slug}${campusOnly ? '?campusOnly=1' : ''}`);
+  const videos = useVideos(campusOnly ? '' : data?.subject?.id);
   const [practice, setPractice] = useState(null);
   const [choice, setChoice] = useState(null);
   const [sim, setSim] = useState(false);
@@ -475,6 +468,8 @@ export default function SubjectDetail() {
           </div>
         )}
       </section>
+
+      <SubjectVideos videos={videos} chapters={chapters} />
 
       {data.packages.length > 0 && (
         <section id="paket" aria-labelledby="paket-title">
