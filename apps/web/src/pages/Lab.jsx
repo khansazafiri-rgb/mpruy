@@ -14,7 +14,7 @@ import { markProgress } from '@/features/lab/labProgress';
 import LabHub from '@/features/lab/LabHub';
 
 // Lab pages sit above the fixed bottom navigation (and the safe area on phones) so nothing is ever covered.
-const PAGE = 'min-w-0 space-y-5 pb-[calc(6.5rem+env(safe-area-inset-bottom))] lg:pb-8';
+const PAGE = 'min-w-0 space-y-5 pb-[calc(6.5rem+var(--sab))] lg:pb-8';
 
 function useLab(path, query) {
   const [state, setState] = useState({ data: null, error: '', loading: !!path });

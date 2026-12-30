@@ -42,7 +42,7 @@ export default function Runner() {
 
 function Frame({ title, children, right }) {
   return (
-    <div className="study-frame min-h-screen">
+    <div className="study-frame min-h-dvh">
       <header className="study-header sticky top-0 z-30 border-b border-line">
         <div className="study-header-inner mx-auto flex items-center gap-3">
           <Link to="/beranda" aria-label="Beranda"><Logo variant="mark" className="sm:hidden" /><Logo className="hidden sm:block" /></Link>
@@ -134,6 +134,8 @@ function Work({ data, setData, repeats }) {
       setChecked((c) => ({ ...c, [q.id]: r.result }));
       if (r.result?.scored !== false) setStreak((n) => (r.result?.correct ? n + 1 : 0));
       setRevealedQ((m) => ({ ...m, [q.id]: r.question }));
+      // Hasil muncul di bawah pilihan; di layar pendek itu sering di luar pandangan.
+      requestAnimationFrame(() => requestAnimationFrame(() => document.querySelector('.question-card p.answer-status')?.scrollIntoView({ block: 'nearest', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })));
     } catch (e) { setError(e.message); } finally { setChecking(false); }
   };
 
@@ -197,8 +199,13 @@ function Work({ data, setData, repeats }) {
           <Alert className="mt-3">{error}</Alert>
           <div className="question-actions flex flex-wrap items-center gap-2">
             <button type="button" className="btn-ghost" onClick={() => go(idx - 1)} disabled={idx === 0}><ChevronLeft size={16} /><span className="sr-only sm:not-sr-only">Sebelumnya</span></button>
-            {learning && !isChecked && <button type="button" className="btn-primary ml-auto" onClick={check} disabled={checking}>{checking ? <Loader2 size={16} className="animate-spin" /> : <Check size={16} />}{checking ? 'Memeriksa...' : q.qtype === 'esai' ? 'Lihat kunci' : 'Cek jawaban'}</button>}
-            {idx < qs.length - 1 ? <button type="button" className={clsx(learning && !isChecked ? 'btn-secondary' : 'btn-primary ml-auto')} onClick={() => go(idx + 1)}>Berikutnya <ChevronRight size={16} /></button> : <button type="button" className={clsx(learning && !isChecked ? 'btn-secondary' : 'btn-primary ml-auto')} onClick={() => setConfirm(true)}>Selesai <Check size={16} /></button>}
+            {/* Satu aksi utama: sebelum diperiksa hanya "Cek jawaban"; pindah soal menjadi aksi samping. */}
+            {learning && !isChecked ? <>
+              {idx < qs.length - 1 && <button type="button" className="btn-ghost ml-auto" onClick={() => go(idx + 1)}>Lewati <ChevronRight size={16} /></button>}
+              <button type="button" className={clsx('btn-primary', idx === qs.length - 1 && 'ml-auto')} onClick={check} disabled={checking}>{checking ? <Loader2 size={16} className="animate-spin" /> : <Check size={16} />}{checking ? 'Memeriksa...' : q.qtype === 'esai' ? 'Lihat kunci' : 'Cek jawaban'}</button>
+            </> : idx < qs.length - 1
+              ? <button type="button" className="btn-primary ml-auto" onClick={() => go(idx + 1)}>Berikutnya <ChevronRight size={16} /></button>
+              : <button type="button" className="btn-primary ml-auto" onClick={() => setConfirm(true)}>Selesai <Check size={16} /></button>}
           </div>
           <p className="study-save mt-3 justify-center lg:hidden" role="status">{saveStatus}</p>
         </div>
@@ -270,6 +277,12 @@ function Result({ data }) {
   const [retrying, setRetrying] = useState(false);
   const [error, setError] = useState('');
   const [report, setReport] = useState(null);
+  const reviewRef = useRef(null);
+  const wrongCount = data.questions.filter((q) => q.qtype !== 'esai' && !data.answers[q.id]?.correct).length;
+  const review = () => {
+    setFilter(wrongCount ? 'wrong' : 'all');
+    reviewRef.current?.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  };
   const bd = a.breakdown || {};
 
   const list = useMemo(() => data.questions.map((q, i) => ({ q, i, ans: data.answers[q.id] })).filter(({ q, ans }) => {
@@ -308,7 +321,8 @@ function Result({ data }) {
           </div>
           {(() => { const t = resultTip(a.score); return <MascotTip mascot={t.mascot} mood={t.mood} size={64} className="mt-4">{t.text}</MascotTip>; })()}
           <div className="mt-4 flex flex-wrap gap-2">
-            <button type="button" className="btn-primary" onClick={retry} disabled={retrying}><RotateCcw size={16} /> {retrying ? 'Menyiapkan...' : 'Ulangi dengan pengaturan sama'}</button>
+            <button type="button" className="btn-primary" onClick={review}><BookOpen size={16} /> {wrongCount ? `Tinjau ${wrongCount} jawaban salah` : 'Tinjau pembahasan'}</button>
+            <button type="button" className="btn-secondary" onClick={retry} disabled={retrying}><RotateCcw size={16} /> {retrying ? 'Menyiapkan...' : 'Ulangi dengan pengaturan sama'}</button>
             <Link to="/beranda" className="btn-secondary">Beranda</Link>
           </div>
           <Alert className="mt-3">{error}</Alert>
@@ -341,7 +355,7 @@ function Result({ data }) {
         </section>
       </div>
 
-      <section>
+      <section ref={reviewRef} className="review-section">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <h2 className="section-title">Review pembahasan</h2>
           <Tabs value={filter} onChange={setFilter} tabs={[{ value: 'all', label: 'Semua' }, { value: 'wrong', label: 'Salah' }, { value: 'right', label: 'Benar' }]} />

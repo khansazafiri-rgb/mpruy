@@ -4,6 +4,7 @@ import { ArrowRight, BookOpenCheck, Languages, ListChecks, MousePointerClick, Sc
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import Mascot from '@/components/Mascot';
+import { useDarkStatusBar } from '@/lib/native';
 import { useAccess } from '@/features/catatan-pa/paApi';
 
 export const UNER_SEMESTER = 3;
@@ -25,6 +26,7 @@ export default function UnerNotice({ me, onVisible }) {
   const [open, setOpen] = useState(false);
   const [step, setStep] = useState(0);
   const panel = useRef(null);
+  useDarkStatusBar(open);
   const eligible = !!data?.ok && !seen(me);
 
   useEffect(() => {

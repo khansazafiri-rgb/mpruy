@@ -6,7 +6,7 @@
   border: 1px solid rgb(var(--paper-2)); border-radius: 24px; background: #fffdf7;
   box-shadow: 0 1px 0 #fff inset, 0 22px 50px -30px rgb(10 56 48 / .45), 0 2px 4px rgb(10 56 48 / .05);
 }
-.chat-admin-page .chat-shell { height: calc(100dvh - 290px); min-height: 480px; max-height: 780px; }
+.chat-admin-page .chat-shell { height: calc(100dvh - 290px - var(--sat) - var(--sab)); min-height: 480px; max-height: 780px; }
 .chat-shell.is-compact { flex: 1; height: auto; border: 0; border-radius: 0; box-shadow: none; }
 .chat-shell.is-inbox { height: min(680px, 75dvh); min-height: 420px; }
 
@@ -99,7 +99,7 @@
 
 /* Kolom tulis */
 .chat-composer { padding: 10px 14px 10px; border-top: 1px solid rgb(var(--paper-2)); background: #fffdf7; }
-.is-compact .chat-composer { padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); }
+.is-compact .chat-composer { padding: 10px 12px; }
 .chat-category { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 12px; color: rgb(var(--ink-muted)); }
 .chat-category select {
   font-size: 12px; font-weight: 600; color: rgb(var(--forest)); background: rgb(var(--brand-soft) / .7);
@@ -127,6 +127,19 @@
 
 /* Widget pojok kanan bawah */
 .chat-widget-head { display: flex; align-items: center; gap: 10px; padding: 12px 12px 12px 14px; flex-shrink: 0; }
+/* HP (tegak maupun rebah): layar penuh, isi di antara status bar dan bar gestur atau keyboard. Tablet dan laptop: panel di pojok. */
+.chat-widget { inset: 0; padding: 0 var(--sar) max(var(--sab), var(--kb)) var(--sal); background: rgb(var(--forest)); }
+.chat-widget > * { min-width: 0; }
+.chat-widget .chat-widget-head { padding-top: calc(12px + var(--sat)); }
+.chat-widget-head a, .chat-widget-head button { display: grid; place-items: center; width: 44px; height: 44px; }
+@media (min-width: 640px) and (min-height: 500px) {
+  .chat-widget { inset: auto calc(1.5rem + var(--sar)) calc(var(--tabbar-h) + 5rem) auto; width: 400px; padding: 0; height: min(640px, calc(100dvh - var(--sat) - var(--tabbar-h) - 7rem)); border: 1px solid rgb(var(--paper-2)); border-radius: 22px; background: rgb(var(--paper)); }
+  .chat-widget .chat-widget-head { padding-top: 12px; }
+  [data-keyboard] .chat-widget { bottom: calc(1rem + max(var(--sab), var(--kb))); height: min(640px, calc(100dvh - var(--sat) - var(--kb) - 2rem)); }
+}
+@media (min-width: 1024px) and (min-height: 500px) { .chat-widget { bottom: calc(6rem + var(--sab)); height: min(640px, calc(100dvh - var(--header-h) - var(--sab) - 7rem)); } }
+/* Layar penuh: tombol melayang dan "halaman penuh" tidak perlu ikut tampil. */
+@media (max-width: 639px), (max-height: 499px) { .chat-fab[aria-expanded='true'], .chat-widget-head a { display: none; } }
 .chat-widget-mark { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 12px; background: #fff; flex-shrink: 0; box-shadow: 0 3px 0 rgb(0 0 0 / .18); }
 .chat-widget-mark img { width: 28px; height: 28px; object-fit: contain; }
 .chat-fab {
@@ -135,8 +148,10 @@
 }
 .chat-fab:hover { transform: translateY(-2px); }
 /* Above the fixed bottom navigation including the device safe area; never over a practice answer on phones. */
-.chat-fab { bottom: calc(5rem + env(safe-area-inset-bottom)); }
-@media (min-width: 1024px) { .chat-fab { bottom: 1.5rem; } }
+.chat-fab { right: calc(1rem + var(--sar)); bottom: calc(var(--tabbar-h) + 1rem); }
+@media (min-width: 1024px) { .chat-fab { right: calc(1.5rem + var(--sar)); bottom: calc(1.5rem + var(--sab)); } }
+/* Layar yang aksinya ada di bawah (flashcard, materi, simulasi, tutorial): chat tetap ada di menu, bukan melayang di atas tombol. */
+@media (max-width: 1023px) { .chat-fab.is-focus-route { display: none; } }
 @media (max-width: 1023px) { body[data-lab-focus] .chat-fab { display: none; } }
 .chat-fab:active { transform: translateY(2px); box-shadow: 0 1px 0 rgb(var(--forest)); }
 
@@ -144,7 +159,7 @@
 @keyframes chat-dot { 0%, 80%, 100% { transform: translateY(0); opacity: .45; } 40% { transform: translateY(-4px); opacity: 1; } }
 
 @media (max-width: 639px) {
-  .chat-admin-page .chat-shell { height: calc(100dvh - 270px); min-height: 440px; border-radius: 20px; }
+  .chat-admin-page .chat-shell { height: calc(100dvh - 270px - var(--sat) - var(--sab)); min-height: 440px; border-radius: 20px; }
   .chat-thread-inner { padding: 14px 12px 18px; }
   .chat-msg { max-width: 86%; }
   .chat-chips { padding-left: 0; }

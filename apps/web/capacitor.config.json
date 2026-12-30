@@ -1,5 +1,12 @@
 {
   "appId": "com.medcoel.app",
   "appName": "MedCoel",
-  "webDir": "dist"
+  "webDir": "dist",
+  "backgroundColor": "#F8F7F3",
+  "plugins": {
+    "SystemBars": {
+      "style": "LIGHT",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
 }

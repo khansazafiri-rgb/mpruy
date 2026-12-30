@@ -14,7 +14,11 @@ import { useMascotsOn } from '@/components/MascotTip';
 import logoMark from '@/assets/logo-mark.webp';
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { useDarkStatusBar } from '@/lib/native';
 import { Spinner } from './ui';
+
+// Halaman yang tombol aksinya berada di bagian bawah layar.
+const FOCUS_ROUTE = /\/(flashcard|materi)\/|^\/(simulasi-dokter|tutorial)/;
 
 // Isi chat baru dimuat saat panel pertama kali dibuka.
 const ChatAdminBody = lazy(() => import('@/pages/ChatAdmin').then((m) => ({ default: m.ChatAdminBody })));
@@ -27,6 +31,8 @@ export default function ChatAdminWidget() {
   const button = useRef(null);
   const { pathname } = useLocation();
   const onPage = pathname.startsWith('/chat-admin');
+  // Hanya saat panelnya layar penuh (lihat .chat-widget di chat.css).
+  useDarkStatusBar(open && !onPage && !window.matchMedia('(min-width: 640px) and (min-height: 500px)').matches);
 
   useEffect(() => { if (open) setMounted(true); }, [open]);
   useEffect(() => { if (onPage) setOpen(false); }, [onPage]);
@@ -34,7 +40,7 @@ export default function ChatAdminWidget() {
     if (!open) return undefined;
     const onKey = (e) => { if (e.key === 'Escape') { setOpen(false); button.current?.focus(); } };
     document.addEventListener('keydown', onKey);
-    setTimeout(() => panel.current?.querySelector('button, a, input')?.focus(), 30);
+    setTimeout(() => panel.current?.querySelector('.chat-widget-head button')?.focus(), 30);
     return () => document.removeEventListener('keydown', onKey);
   }, [open]);
 
@@ -50,9 +56,8 @@ export default function ChatAdminWidget() {
           aria-label="Chat Admin"
           className={clsx(
             open ? 'flex' : 'hidden',
-            'chat-widget fixed z-50 flex-col overflow-hidden bg-paper shadow-pop',
-            // HP: layar penuh di atas navigasi bawah. Laptop: panel di pojok kanan bawah.
-            'inset-x-0 bottom-0 top-0 sm:inset-auto sm:bottom-24 sm:right-6 sm:h-[min(640px,calc(100vh-8rem))] sm:w-[400px] sm:rounded-[22px] sm:border sm:border-paper-2',
+            // Letak dan ukuran per perangkat ada di styles/chat.css (.chat-widget).
+            'chat-widget fixed z-50 flex-col overflow-hidden shadow-pop',
           )}
         >
           <header className="chat-widget-head surface-forest">
@@ -68,7 +73,7 @@ export default function ChatAdminWidget() {
               <X size={20} />
             </button>
           </header>
-          <div className="flex min-h-0 flex-1 flex-col">
+          <div className="flex min-h-0 flex-1 flex-col bg-paper">
             <Suspense fallback={<div className="grid flex-1 place-items-center"><Spinner /></div>}><ChatAdminBody compact /></Suspense>
           </div>
         </section>
@@ -81,10 +86,8 @@ export default function ChatAdminWidget() {
         aria-controls="chat-admin-panel"
         aria-label={open ? 'Tutup Chat Admin' : 'Buka Chat Admin'}
         className={clsx(
-          'chat-fab fixed right-4 z-50 flex items-center gap-2 rounded-full px-4 py-3 font-semibold text-white transition',
-          // Di HP berada di atas navigasi bawah; saat panel layar penuh terbuka, tombolnya disembunyikan.
-          'sm:right-6',
-          open && 'max-sm:hidden',
+          'chat-fab fixed z-50 flex items-center gap-2 rounded-full px-4 py-3 font-semibold text-white transition',
+          !open && FOCUS_ROUTE.test(pathname) && 'is-focus-route',
           onPage && '!hidden',
         )}
       >

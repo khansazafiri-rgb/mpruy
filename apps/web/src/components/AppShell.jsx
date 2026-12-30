@@ -39,6 +39,12 @@ export default function AppShell() {
   const nav = useNavigate();
 
   useEffect(() => { setMenu(false); setDrawer(false); }, [loc.pathname]);
+  useEffect(() => {
+    if (!drawer) return undefined;
+    const onKey = (e) => { if (e.key === 'Escape') setDrawer(false); };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [drawer]);
   // Hitungan notifikasi diperbarui saat pindah halaman.
   useEffect(() => { refresh(); }, [loc.pathname, refresh]);
 
@@ -56,7 +62,7 @@ export default function AppShell() {
   const doLogout = () => { logout(); nav('/masuk'); };
 
   return (
-    <div className="app-frame min-h-screen pb-20 lg:pb-0">
+    <div className="app-frame min-h-dvh">
       <a href="#isi" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-surface focus:px-3 focus:py-2">Lewati ke isi</a>
       <header className="app-header sticky top-0 z-40 border-b border-line">
         <div className="app-header-inner mx-auto flex h-16 min-w-0 max-w-6xl items-center gap-3 px-4">
@@ -96,7 +102,7 @@ export default function AppShell() {
 
       {drawer && (
         <div className="fixed inset-0 z-50 bg-ink/40 lg:hidden" onClick={() => setDrawer(false)}>
-          <div className="mobile-drawer h-full w-72 bg-surface p-4 shadow-pop" onClick={(e) => e.stopPropagation()}>
+          <div role="dialog" aria-modal="true" aria-label="Menu" className="mobile-drawer w-64 bg-surface shadow-pop" onClick={(e) => e.stopPropagation()}>
             <div className="mb-4 flex items-center justify-between">
               <Logo />
               <button type="button" onClick={() => setDrawer(false)} className="btn-icon rounded-lg" aria-label="Tutup menu"><X size={20} /></button>

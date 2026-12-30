@@ -2,8 +2,10 @@ import { lazy, Suspense, useEffect } from 'react';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import ActivityTracker from './components/ActivityTracker';
 import AppShell from './components/AppShell';
+import NativeBack from './components/NativeBack';
 import { PageLoader } from './components/ui';
 import { useAuth } from './context/AuthContext';
+import { isNative } from './lib/native';
 import Landing from './pages/Landing';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
@@ -76,6 +78,13 @@ function RequireAuth({ children, admin = false }) {
   return children;
 }
 
+// Dibuka dari ikon aplikasi dengan sesi yang masih aktif: langsung ke ruang belajar. Di browser landing tetap tampil.
+function Start() {
+  const { me, ready } = useAuth();
+  if (isNative && !ready) return <PageLoader />;
+  return isNative && me ? <Navigate to="/beranda" replace /> : <Landing />;
+}
+
 function GuestOnly({ children }) {
   const { me, ready } = useAuth();
   if (!ready) return <PageLoader />;
@@ -87,10 +96,11 @@ export default function App() {
   return (
     <>
       <ScrollTop />
+      <NativeBack />
       <ActivityTracker />
       <Suspense fallback={<PageLoader />}>
         <Routes>
-          <Route path="/" element={<Landing />} />
+          <Route path="/" element={<Start />} />
           <Route path="/masuk" element={<GuestOnly><Login /></GuestOnly>} />
           <Route path="/daftar" element={<GuestOnly><Signup /></GuestOnly>} />
           <Route path="/lupa-password" element={<ForgotPassword />} />

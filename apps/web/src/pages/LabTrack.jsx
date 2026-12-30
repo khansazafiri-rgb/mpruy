@@ -10,7 +10,7 @@ import { Alert, EmptyState, ErrorState, PageLoader, ProgressBar } from '@/compon
 import { api, errorText } from '@/lib/api';
 import { KIND_LABEL, TRACKS, findTrack, groupOf, nextStep, resolveSteps, trackHref, trackSummary } from '@/features/lab/labTracks';
 
-const PAGE = 'min-w-0 space-y-5 pb-[calc(6.5rem+env(safe-area-inset-bottom))] lg:pb-8';
+const PAGE = 'min-w-0 space-y-5 pb-[calc(6.5rem+var(--sab))] lg:pb-8';
 
 export default function LabTrack({ group }) {
   const { track: key } = useParams();

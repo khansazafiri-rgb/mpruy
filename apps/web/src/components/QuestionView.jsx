@@ -28,7 +28,7 @@ export function OptionList({ q, value, onChange, revealed, disabled }) {
               <input type="radio" className="sr-only" name={`q-${q.id}`} checked={picked} disabled={disabled} onChange={() => onChange(o.label)} />
               <span className="option-letter">{o.label}</span>
               <span className="rich min-w-0 flex-1 font-medium"><Content value={o.text} inline /></span>
-              {picked && !revealed && <CheckCircle2 className="shrink-0 text-brand" size={18} aria-hidden />}
+              {picked && !revealed && <CheckCircle2 className="shrink-0 text-academic" size={18} aria-hidden />}
 
               {isKey && <CheckCircle2 className="mt-1 shrink-0 text-brand" size={20} aria-label="Kunci jawaban" />}
               {wrongPick && <XCircle className="mt-1 shrink-0 text-coral" size={20} aria-label="Jawabanmu salah" />}
@@ -79,6 +79,9 @@ export function IsianInputs({ q, value = {}, onChange, revealed, detail, disable
                   placeholder={n > 1 ? `Jawaban ${i + 1}` : 'Tulis jawabanmu'}
                   aria-label={`Jawaban ${s.label}${n > 1 ? ` nomor ${i + 1}` : ''}`}
                   maxLength={2000}
+                  // Istilah medis sering "diperbaiki" keyboard HP (Femur -> Gempur).
+                  autoCorrect="off" autoCapitalize="none" autoComplete="off" spellCheck={false} enterKeyHint="done"
+                  onKeyDown={(e) => { if (e.key === 'Enter') e.currentTarget.blur(); }}
                 />
               ))}
             </div>

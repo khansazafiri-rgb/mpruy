@@ -9,7 +9,7 @@ import PageHead from '@/components/PageHead';
 import { PageLoader, Segmented } from '@/components/ui';
 import { NORMAL, PAPER, PHASES, RHYTHMS, beats, measure, phaseAt, practiceRound, rhythmByKey, stripPath } from '@/features/lab/ecg/ecgModel';
 
-const PAGE = 'min-w-0 space-y-5 pb-[calc(6.5rem+env(safe-area-inset-bottom))] lg:pb-8';
+const PAGE = 'min-w-0 space-y-5 pb-[calc(6.5rem+var(--sab))] lg:pb-8';
 const DURATION = 6000;
 const GLOW = '#f8c038';
 
