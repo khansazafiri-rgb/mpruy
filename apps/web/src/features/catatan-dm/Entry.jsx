@@ -9,7 +9,7 @@ import { ErrorState, Modal, PageLoader, Segmented } from '@/components/ui';
 import { DM, butirKey, dmAct, useDmBab, useDmGlosarium, useDmIndex, useProgres } from './dmApi';
 import { Alur, Blok, Faq, Jebakan, Langkah, Ringkasan, Skenario, Sumber, Tilik, Vinyet } from './Interaktif';
 import Kompetensi from './Kompetensi';
-import { AlatBagian, LatihanSingkat } from './Latihan';
+import { AlatBagian, LatihanSingkat } from './Latihan.jsx';
 import { GlosProvider, SumberProvider, Teks, useGlosarium } from './Markup';
 import { tingkatBaku } from './skdi';
 import { TingkatChip, tingkatInfo } from './Tingkat';
