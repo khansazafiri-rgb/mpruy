@@ -2,7 +2,10 @@ import { Link } from 'react-router-dom';
 import Ecg from '@/components/Ecg';
 import Logo from '@/components/Logo';
 import LanguageSwitch from '@/components/LanguageSwitch';
+import Flow, { Ask } from '@/features/app/Flow';
+import { isApp } from '@/lib/native';
 import { toneClass } from '@/lib/tone';
+import { useNavigate } from 'react-router-dom';
 
 const STICKERS = [
   { key: 'anatomi', tilt: -7, x: '6%', y: '0%' },
@@ -12,7 +15,23 @@ const STICKERS = [
 
 // Halaman masuk/daftar: panel papan hijau berisi stiker di kiri (layar lebar),
 // formulir di atas kertas di kanan.
-export default function AuthLayout({ title, subtitle, children, wide = false }) {
+// Di aplikasi: layar penuh dengan maskot yang bertanya, tanpa header website. ask/onBack/step/total hanya dipakai di sana.
+export default function AuthLayout(props) {
+  return isApp ? <AppAuth {...props} /> : <WebAuth {...props} />;
+}
+
+function AppAuth({ title, subtitle, children, ask, onBack, step, total }) {
+  const nav = useNavigate();
+  const back = onBack === undefined ? () => nav('/') : onBack;
+  return (
+    <Flow onBack={back} step={step} total={total}>
+      <Ask mascot={ask?.mascot} mood={ask?.mood || 'wave'} title={ask?.title || title}>{ask ? ask.text : subtitle}</Ask>
+      <div className="flow-form">{children}</div>
+    </Flow>
+  );
+}
+
+function WebAuth({ title, subtitle, children, wide = false }) {
   return (
     <div className="auth-frame min-h-dvh lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
       <aside className="auth-panel surface-forest hidden lg:flex" aria-hidden>

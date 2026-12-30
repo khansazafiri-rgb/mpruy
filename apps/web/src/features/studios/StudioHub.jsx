@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Layers, ArrowLeft } from 'lucide-react';
 import { api, errorText } from '@/lib/api';
+import { isApp } from '@/lib/native';
 
 const LABELS = { planned: 'Direncanakan', building: 'Dalam pengembangan', review: 'Menunggu review', blocked: 'Belum tersedia', failed: 'Gangguan rilis', ready: 'Tersedia' };
 export default function StudioHub() {
@@ -13,7 +14,8 @@ export default function StudioHub() {
     return () => { mounted = false; };
   }, []);
   return <section className="min-w-0 space-y-5 pb-24 lg:pb-8" aria-labelledby="studios-title">
-    <Link to="/lab" className="inline-flex items-center gap-2 text-sm font-semibold text-brand"><ArrowLeft size={16} aria-hidden /> Kembali ke Lab</Link>
+    {/* Di aplikasi, tombol kembali sudah ada di bilah atas. */}
+    {!isApp && <Link to="/lab" className="inline-flex items-center gap-2 text-sm font-semibold text-brand"><ArrowLeft size={16} aria-hidden /> Kembali ke Lab</Link>}
     <div className="space-y-1">
       <p className="eyebrow">MEDCOEL Lab Hub</p>
       <h1 className="section-title" id="studios-title">Clinical Studios</h1>

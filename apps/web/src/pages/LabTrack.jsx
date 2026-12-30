@@ -8,13 +8,15 @@ import { TRACK_ICON, statusChip, useTrackData } from '@/features/lab/trackUi';
 import PageHead from '@/components/PageHead';
 import { Alert, EmptyState, ErrorState, PageLoader, ProgressBar } from '@/components/ui';
 import { api, errorText } from '@/lib/api';
-import { KIND_LABEL, TRACKS, findTrack, groupOf, nextStep, resolveSteps, trackHref, trackSummary } from '@/features/lab/labTracks';
+import { SHOW_ATLAS } from '@/lib/visibility';
+import { KIND_LABEL, visibleTracks, findTrack, groupOf, nextStep, resolveSteps, trackHref, trackSummary } from '@/features/lab/labTracks';
 
 const PAGE = 'min-w-0 space-y-5 pb-[calc(6.5rem+var(--sab))] lg:pb-8';
 
 export default function LabTrack({ group }) {
   const { track: key } = useParams();
-  const track = findTrack(group, key);
+  const tracks = useMemo(() => visibleTracks(), []);
+  const track = findTrack(group, key, tracks);
   const data = useTrackData();
   const [error, setError] = useState('');
   const steps = useMemo(() => (track ? resolveSteps(track, data) : []), [track, data]);
@@ -31,7 +33,7 @@ export default function LabTrack({ group }) {
     setError('');
     try { data.setProgress(await api(`lab/tracks/${track.key}`, { method: 'POST', body: { step: step.key, ...payload } })); } catch (e) { setError(errorText(e)); }
   }
-  const others = TRACKS.filter((t) => t.group === group && t.key !== track.key);
+  const others = tracks.filter((t) => t.group === group && t.key !== track.key);
   return (
     <div className={PAGE}>
       <Link to="/lab" className="inline-flex min-h-9 items-center gap-1 text-sm font-semibold text-brand"><ArrowLeft size={16} aria-hidden /> MEDCOEL Lab</Link>
@@ -61,7 +63,7 @@ export default function LabTrack({ group }) {
           </li>;
         })}
       </ol>
-      <p className="meta">Tanda selesai adalah catatanmu sendiri. Simulasi Live 4D Lab dan pola skematik adalah alat belajar, bukan alat diagnosis.</p>
+      <p className="meta">Tanda selesai adalah catatanmu sendiri. {SHOW_ATLAS ? 'Simulasi Live 4D Lab dan pola skematik' : 'Pola skematik'} adalah alat belajar, bukan alat diagnosis.</p>
       {others.length > 0 && <nav aria-label="Jalur lain" className="space-y-2"><h2 className="section-title !text-lg">Jalur lain</h2>
         <div className="flex flex-wrap gap-2">{others.map((t) => <Link key={t.key} to={trackHref(t)} className="chip chip-brand min-h-9 px-3 text-[13px] hover:bg-brand hover:text-white">{t.title}</Link>)}</div>
       </nav>}

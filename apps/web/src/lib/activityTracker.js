@@ -58,10 +58,10 @@ export function createTracker({ send, now = () => Date.now(), isVisible = () => 
 }
 
 /** Kirim ke server tanpa mengganggu halaman. Galat diabaikan: pelacakan tidak boleh merusak apa pun. */
-export function sendActivity(token, payload) {
+export function sendActivity(token, payload, url = '/api/medcoel/activity') {
   if (!token) return;
   try {
-    fetch('/api/medcoel/activity', {
+    fetch(url, {
       method: 'POST', keepalive: true,
       headers: { 'Content-Type': 'application/json', Authorization: token },
       body: JSON.stringify(payload),

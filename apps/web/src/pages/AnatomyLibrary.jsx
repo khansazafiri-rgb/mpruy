@@ -19,6 +19,8 @@ import {
 import { PROGRESS_STATES, recordAnswer, setProgressStatus } from '../features/anatomy/libraryProgress.mjs';
 import { STUDY_MODES, makeQuestion, evaluateStudyAttempt, studyScope } from '../features/anatomy/study.mjs';
 import LibraryViewer from '../features/anatomy/LibraryViewer';
+import AnatomyInBrowser from '../features/anatomy/AnatomyInBrowser';
+import { isNative } from '../lib/native';
 import StructureThumbnail from '../features/anatomy/StructureThumbnail';
 import './AnatomyLibrary.css';
 
@@ -44,6 +46,7 @@ function cardSubtitle(row) {
 
 export default function AnatomyProduct() {
   const location = useLocation();
+  if (isNative) return <AnatomyInBrowser path={location.pathname + location.search} />;
   const path = location.pathname.replace(/\/$/, '');
   const legacy = new URLSearchParams(location.hash.slice(1)).has('atlas') || new URLSearchParams(location.search).has('landmarks');
   if (path === '/anatomy' && legacy) return <HumanAnatomy back={{ path: '/anatomy', label: 'Anatomi' }} />;

@@ -140,7 +140,7 @@
 .notes-fig-broken { display: flex; align-items: center; justify-content: center; gap: .6rem; min-height: 8rem; padding: 1rem; text-align: center; font-size: 14px; color: rgb(var(--ink-muted)); }
 .notes-fig figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; margin-top: .85rem; padding: 0 .25rem; }
 .notes-fig-n { display: inline-flex; align-items: center; padding: .12rem .6rem; border-radius: 99px; background: rgb(var(--nb)); color: rgb(var(--nf)); font-size: 12px; font-weight: 800; white-space: nowrap; }
-.notes-fig-cap { flex: 1 1 14rem; min-width: 0; font-size: 14.5px; line-height: 1.6; color: rgb(var(--ink)); }
+.notes-fig-cap { flex: 1 1 14rem; min-width: 0; overflow-wrap: anywhere; font-size: 14.5px; line-height: 1.6; color: rgb(var(--ink)); }
 .notes-fig-credit { flex-basis: 100%; display: flex; align-items: flex-start; gap: .35rem; font-size: 12.5px; line-height: 1.5; color: rgb(var(--ink-muted)); }
 .notes-fig-credit svg { flex-shrink: 0; margin-top: .2em; }
 .notes-lightbox img { display: block; margin: 0 auto; max-width: 100%; max-height: 68dvh; object-fit: contain; }

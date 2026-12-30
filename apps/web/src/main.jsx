@@ -8,6 +8,7 @@ import './index.css';
 import './experience.css';
 import './styles/foundation.css';
 import './styles/app.css';
+import './styles/native.css';
 
 watchKeyboard();
 

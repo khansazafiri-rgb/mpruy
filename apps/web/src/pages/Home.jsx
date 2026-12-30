@@ -16,6 +16,8 @@ import { api } from '@/lib/api';
 import { KIND } from '@/lib/labels';
 import pb from '@/lib/pb';
 import { daysUntil, fmtDateTime, relative } from '@/lib/time';
+import FeatureGrid from '@/features/app/FeatureGrid';
+import { isApp } from '@/lib/native';
 import { fmtMinutes } from '@/features/study/studyLib';
 import { toneClass } from '@/lib/tone';
 import { pendingTutorials } from '@/lib/tutorial';
@@ -121,7 +123,7 @@ export default function Home() {
       {ongoing.length > 0 && (
         <section aria-labelledby="ongoing-title">
           <h2 id="ongoing-title" className="section-title mb-4">Lanjutkan pengerjaan</h2>
-          <div className="grid gap-3 md:grid-cols-3">
+          <div className="resume-rail grid gap-3 md:grid-cols-3">
             {ongoing.map((a) => (
               <Link key={a.id} to={`/kerjakan/${a.id}`} className="resume-card card-chunky tone-surface tone-sky group">
                 <span className="resume-icon"><PlayCircle size={22} aria-hidden /></span>
@@ -145,6 +147,8 @@ export default function Home() {
           <ArrowRight size={18} className="shrink-0" aria-hidden />
         </Link>
       )}
+
+      {isApp && <FeatureGrid />}
 
       {(() => { const t = homeTip({ progress, ongoing, next }); return <MascotTip mascot={t.mascot} mood={t.mood} size={68} className="max-w-2xl">{t.text}</MascotTip>; })()}
       <Alert>{error}</Alert>

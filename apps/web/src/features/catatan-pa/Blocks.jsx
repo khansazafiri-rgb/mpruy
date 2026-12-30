@@ -182,7 +182,7 @@ export function Rantai({ steps, glos }) {
           <li className="pa-chain-guess">
             <span className="pa-chain-n" aria-hidden>?</span>
             <div>
-              <p>{steps[n].tanya || tt('Menurutmu, apa langkah berikutnya?')}</p>
+              <p><Rich inlineOnly text={steps[n].tanya || tt('Menurutmu, apa langkah berikutnya?')} glos={glos} /></p>
               <button type="button" className="btn-primary btn-sm" onClick={() => setN(n + 1)}>{tt('Tampilkan jawabannya')}</button>
             </div>
           </li>

@@ -1,3 +1,4 @@
+import { SHOW_ATLAS } from '@/lib/visibility';
 import clsx from 'clsx';
 import { Activity, FlaskConical, ArrowLeft, BookMarked, Crosshair, FileQuestion, Flag, Inbox, LayoutDashboard, Megaphone, MessageCircle, Package, Settings, Stethoscope, Users } from 'lucide-react';
 import { useEffect, useState } from 'react';
@@ -18,7 +19,7 @@ export const ADMIN_GROUPS = [
   ] },
   { label: 'Konten belajar', items: [
     { to: '/admin/lab', label: 'MEDCOEL Lab', icon: FlaskConical },
-    { to: '/admin/anatomy', label: 'Human Anatomy', icon: Stethoscope },
+    ...(SHOW_ATLAS ? [{ to: '/admin/anatomy', label: 'Human Anatomy', icon: Stethoscope }] : []),
     { to: '/admin/soal', label: 'Edit Soal', icon: FileQuestion },
     { to: '/admin/mata-kuliah', label: 'Mata kuliah & BAB', icon: BookMarked },
     { to: '/admin/paket', label: 'Paket simulasi', icon: Package },

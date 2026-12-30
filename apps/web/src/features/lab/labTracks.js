@@ -5,6 +5,7 @@
 import data from '../../../../../shared/lab-tracks.json' with { type: 'json' };
 import { UNAVAILABLE_SYSTEMS } from '../anatomy/registry.mjs';
 import { authoredExplore, datasetFor } from './labDiscovery.js';
+import { SHOW_ATLAS } from '../../lib/visibility.js';
 
 export const TRACK_GROUPS = data.groups;
 export const TRACKS = data.tracks;
@@ -12,7 +13,23 @@ export const KIND_LABEL = { atlas: 'Atlas 3D', quiz: 'Kuis Atlas', live: 'Live 4
 
 export const groupOf = (key) => TRACK_GROUPS.find((g) => g.key === key);
 export const trackHref = (t) => `${groupOf(t.group).path}${t.key}`;
-export function findTrack(group, key) { return TRACKS.find((t) => t.key === key && t.group === group) || null; }
+export function findTrack(group, key, tracks = TRACKS) { return tracks.find((t) => t.key === key && t.group === group) || null; }
+
+const ATLAS_KINDS = new Set(['atlas', 'quiz', 'live']);
+// Deskripsi jalur menyebut anatomi 3D, USG, dan auskultasi dari atlas; ini versi untuk langkah yang tersisa.
+const SUMMARY_NO_ATLAS = {
+  'dada-pernapasan': 'Membaca foto toraks: normal dan pneumonia.',
+  'jantung-kardiovaskular': 'Konduksi jantung dan dasar EKG.',
+  'saraf-otak': 'Neuroanatomi dan indra, mulai dari OCT retina.',
+  'abdomen-cerna': 'Histologi kolorektal.',
+  'darah-imun': 'Mengenali sel darah perifer.',
+};
+/** Jalur yang boleh tampil. Atlas disembunyikan: langkahnya dibuang, dan jalur yang tersisa hanya rencana ikut hilang. */
+export function visibleTracks(showAtlas = SHOW_ATLAS) {
+  if (showAtlas) return TRACKS;
+  return TRACKS.map((t) => ({ ...t, summary: SUMMARY_NO_ATLAS[t.key] || t.summary, steps: t.steps.filter((s) => !ATLAS_KINDS.has(s.kind)) }))
+    .filter((t) => t.steps.some((s) => s.kind !== 'planned'));
+}
 
 /** Steps with `available`, `href` and, when unavailable, a readable `reason`. */
 // features: what the server released for this user (e.g. { ecg: false } until clinical review); live: Live 4D Lab

@@ -8,6 +8,7 @@ import { useApi } from '@/lib/useApi';
 import { SUBJECTS } from './paBase';
 import { PaImage, useSubject } from './paApi';
 import { getContentLang, useContentLang, withLang } from './paLang';
+import { SHOW_PRAKTIKUM } from '@/lib/visibility';
 import { FREQ_MIN, PACKETS, bySeringDesc, canGrade, cleanSaved, displayOptions, filterQuestions, freqOf, isSering, packetStats, shuffleQuestions, storageKey } from './skimmingCore.js';
 import '@/styles/skimming.css';
 import { tt } from './paText';
@@ -159,7 +160,7 @@ function LoadedPackage({ packet, data, subject }) {
 export default function Skimming() {
   const subject = useSubject();
   const { ujian } = useParams();
-  const packets = PACKETS.filter((p) => p.mk === subject.mk);
+  const packets = PACKETS.filter((p) => p.mk === subject.mk && (SHOW_PRAKTIKUM || p.slug !== 'praktikum'));
   if (subject.mk === 'fk') {
     if (!ujian) return <ExamPicker subject={subject} />;
     const packet = packets.find((p) => p.slug === ujian);

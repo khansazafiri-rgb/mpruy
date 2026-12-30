@@ -1,6 +1,7 @@
 // KONDUKSI JANTUNG & EKG SKEMATIK (/lab/ekg, latihan: /lab/ekg?latihan=1).
 // Pola dibuat dari model matematis sederhana (features/lab/ecg/ecgModel.js) untuk belajar konsep. Bukan rekaman pasien,
 // bukan simulasi elektrofisiologi tervalidasi, dan tidak untuk diagnosis. Latihan di sini mandiri: tanpa poin/peringkat.
+import { SHOW_ATLAS } from '@/lib/visibility';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { api } from '@/lib/api';
 import { Link, useSearchParams } from 'react-router-dom';
@@ -26,7 +27,7 @@ export default function LabEcg() {
       <Link to="/lab" className="inline-flex min-h-9 items-center gap-1 text-sm font-semibold text-brand"><ArrowLeft size={16} aria-hidden /> MEDCOEL Lab</Link>
       <PageHead eyebrow="MEDCOEL Lab · Modul interaktif" title="Konduksi jantung & EKG skematik">Modul ini sedang ditinjau pendidik klinis dan akan dibuka setelah review selesai.</PageHead>
       <div className="flex flex-wrap gap-2">
-        <Link className="btn btn-secondary btn-sm" to="/anatomy/system/cardiovascular"><Box size={15} aria-hidden /> Jantung di Atlas 3D</Link>
+        {SHOW_ATLAS && <Link className="btn btn-secondary btn-sm" to="/anatomy/system/cardiovascular"><Box size={15} aria-hidden /> Jantung di Atlas 3D</Link>}
         <Link className="btn btn-secondary btn-sm" to="/lab/keterampilan/ekg">Jalur EKG Dasar</Link>
       </div>
     </div>
@@ -103,8 +104,8 @@ function Learn() {
         <h2 id="ecg-points-h" className="section-title !text-lg">Ciri yang dicari</h2>
         <ul className="list-disc space-y-1 pl-5 text-sm">{rhythm.points.map((p) => <li key={p}>{p}</li>)}</ul>
         <div className="flex flex-wrap gap-2 pt-1">
-          <Link className="btn btn-secondary btn-sm" to="/anatomy/system/cardiovascular"><Box size={15} aria-hidden /> Jantung di Atlas 3D</Link>
-          <Link className="btn btn-secondary btn-sm" to="/anatomy/study?mode=identify&system=cardiovascular&region=thorax"><Target size={15} aria-hidden /> Kuis struktur jantung</Link>
+          {SHOW_ATLAS && <Link className="btn btn-secondary btn-sm" to="/anatomy/system/cardiovascular"><Box size={15} aria-hidden /> Jantung di Atlas 3D</Link>}
+          {SHOW_ATLAS && <Link className="btn btn-secondary btn-sm" to="/anatomy/study?mode=identify&system=cardiovascular&region=thorax"><Target size={15} aria-hidden /> Kuis struktur jantung</Link>}
         </div>
       </section>
     </div>

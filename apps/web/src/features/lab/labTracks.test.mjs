@@ -6,7 +6,7 @@ import taxonomy from '../../../../../shared/lab-taxonomy.json' with { type: 'jso
 import { SYSTEMS, REGIONS } from '../anatomy/registry.mjs';
 import { STUDY_MODES } from '../anatomy/study.mjs';
 import { SCENARIOS } from '../../../../4d-lab/src/sim/pathology.js';
-import { KIND_LABEL, TRACKS, TRACK_GROUPS, findTrack, nextStep, resolveSteps, trackHref, trackSummary } from './labTracks.js';
+import { KIND_LABEL, TRACKS, TRACK_GROUPS, findTrack, nextStep, resolveSteps, trackHref, trackSummary, visibleTracks } from './labTracks.js';
 
 const app = readFileSync(new URL('../../App.jsx', import.meta.url), 'utf8');
 const WS = ['imaging', 'ausc', 'physio', 'patho', 'learn'];
@@ -93,4 +93,15 @@ test('clinical-review gate and missing Live 4D build make steps unavailable (and
   assert.equal(trackSummary(resolveSteps(usg, { catalog, live: 'missing' }), null).status, 'soon');
   assert.match(resolveSteps(usg, { catalog, live: 'missing' })[0].reason, /belum terpasang/);
   assert.equal(trackSummary(resolveSteps(usg, { catalog }), null).available, 6);
+});
+
+test('atlas hidden: no step leads to /anatomy and no track is left with plans only', () => {
+  const shown = visibleTracks(false);
+  assert.ok(shown.length > 0 && shown.length < TRACKS.length);
+  for (const t of shown) {
+    assert.ok(t.steps.every((s) => !String(s.href || '').startsWith('/anatomy')), t.key);
+    assert.ok(t.steps.some((s) => s.kind !== 'planned'), t.key);
+  }
+  assert.equal(findTrack('keterampilan', 'usg-dasar', shown), null);
+  assert.equal(visibleTracks(true), TRACKS);
 });
