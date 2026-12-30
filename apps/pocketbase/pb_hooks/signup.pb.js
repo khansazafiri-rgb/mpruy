@@ -48,6 +48,12 @@ routerAdd("POST", "/api/medcoel/signup/start", (e) => {
     draft = new Record(e.app.findCollectionByNameOrId("signup_drafts"));
     draft.set("emailCodeSends", 0);
   }
+  // Batas per email, tidak tergantung IP (satu kampus = satu IP): pendaftaran baru ke email yang sama.
+  if (emailChanged) {
+    const sejam = u.pbDate(new Date(Date.now() - 3600 * 1000));
+    const recent = e.app.countRecords("signup_drafts", $dbx.exp("email = {:e} AND created > {:t}", { e: p.email, t: sejam }));
+    if (recent >= 5) throw new BadRequestError("Kode sudah dikirim 5 kali ke email ini dalam satu jam. Periksa folder Spam, atau coba lagi nanti.");
+  }
   const token = $security.randomString(48);
   draft.set("tokenHash", u.hash(token));
   draft.set("loginId", p.loginId);
