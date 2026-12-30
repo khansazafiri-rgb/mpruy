@@ -65,3 +65,26 @@
   .fc-stage.is-flipped .fc-back { visibility: visible; }
   .fc-stage.is-flipped .fc-front { visibility: hidden; }
 }
+
+/* Tumpukan, geser, dan cap jawaban */
+.fc-stage { --dx: 0px; position: relative; isolation: isolate; touch-action: pan-y; }
+.fc-stage::before, .fc-stage::after { content: ''; position: absolute; z-index: -1; inset: 0; border: 1.5px solid rgb(var(--ink) / .1); border-radius: 24px; background: #fff; box-shadow: 0 5px 0 rgb(var(--nm) / .5); }
+.fc-stage::before { transform: translateY(11px) scale(.955); }
+.fc-stage::after { z-index: -2; transform: translateY(22px) scale(.91); }
+.fc-stage[data-left='1']::before, .fc-stage:not([data-left='3'])::after { display: none; }
+.fc-stage + .fc-actions { margin-top: 2.6rem; }
+.fc-card { translate: var(--dx) 0; rotate: calc(var(--dx) / 18px * 1deg); }
+.fc-stage:not(.is-drag) .fc-card { transition: transform .55s cubic-bezier(.3,1.1,.4,1), translate .22s ease-out, rotate .22s ease-out, opacity .2s; }
+.fc-stage.is-out .fc-card { opacity: 0; }
+.fc-stage.is-yes .fc-card { translate: 120% -4% 0; rotate: 14deg; }
+.fc-stage.is-no .fc-card { translate: -120% -4% 0; rotate: -14deg; }
+.fc-stamp { position: absolute; z-index: 3; top: 22px; padding: 4px 14px; border: 3px solid; border-radius: 12px; background: #fff; font-size: 19px; font-weight: 800; pointer-events: none; opacity: 0; }
+.fc-stamp.is-yes { left: 20px; color: rgb(var(--brand)); rotate: -10deg; opacity: var(--yes, 0); }
+.fc-stamp.is-no { right: 20px; color: rgb(var(--coral)); rotate: 10deg; opacity: var(--no, 0); }
+.is-out .fc-stamp { opacity: 0; }
+.fc-hint-swipe { display: none; }
+@media (hover: none) { .fc-hint-swipe { display: block; } }
+.fc-left { display: flex; align-items: center; gap: 8px; }
+.fc-combo { display: inline-flex; align-items: center; gap: 3px; padding: 2px 9px; border-radius: 99px; background: rgb(var(--gold)); color: rgb(var(--forest)); font-size: 13px; animation: fc-in .3s both; }
+.fc-done { position: relative; }
+@media (prefers-reduced-motion: reduce) { .fc-stage .fc-card { transition: none !important; rotate: none; } .fc-combo { animation: none; } }

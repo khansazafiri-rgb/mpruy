@@ -1,0 +1,16 @@
+/* Video per mata kuliah */
+.vd-soon { display: flex; align-items: center; gap: 14px; padding: 16px; border: 2px dashed rgb(var(--ink) / .18); border-radius: 20px; }
+.vd-soon i { display: grid; flex: none; place-items: center; width: 52px; height: 52px; border-radius: 16px; background: rgb(var(--tone-bg, var(--brand-soft))); color: rgb(var(--tone-fg, var(--brand))); }
+.vd-soon strong { display: block; font-size: 17px; font-weight: 800; }
+.vd-soon span { font-size: 15px; color: rgb(var(--ink-muted)); }
+.vd-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px; }
+.vd-card { display: flex; align-items: center; gap: 14px; width: 100%; padding: 10px 14px 10px 10px; border-radius: 20px; text-align: left; }
+.vd-card > svg { flex: none; color: rgb(var(--ink-muted)); }
+.vd-thumb { position: relative; display: grid; flex: none; place-items: center; width: 120px; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; background: rgb(var(--forest)); }
+.vd-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.vd-thumb i { position: relative; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: rgb(var(--gold)); color: rgb(var(--forest)); }
+.vd-text { flex: 1; min-width: 0; }
+.vd-text strong { display: block; font-size: 16px; font-weight: 700; line-height: 1.35; }
+.vd-text small { display: block; margin-top: 2px; font-size: 14px; color: rgb(var(--ink-muted)); }
+.vd-frame { overflow: hidden; aspect-ratio: 16 / 9; border-radius: 14px; background: #000; }
+.vd-frame :is(iframe, video) { display: block; width: 100%; height: 100%; border: 0; }

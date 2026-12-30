@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect } from 'react';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import ActivityTracker from './components/ActivityTracker';
 import AppShell from './components/AppShell';
+import LogoIntro from './features/app/LogoIntro';
 import NativeBack from './components/NativeBack';
 import { PageLoader } from './components/ui';
 import { useAuth } from './context/AuthContext';
@@ -64,6 +65,7 @@ const AdminSim = lazy(() => import('./pages/admin/SimCases'));
 const AdminDrilling = lazy(() => import('./pages/admin/DrillingAdmin'));
 const AdminActivity = lazy(() => import('./pages/admin/ActivityAdmin'));
 
+const Welcome = lazy(() => import('./features/app/Welcome'));
 const GuestHome = lazy(() => import('./features/app/GuestHome'));
 const TryQuestion = lazy(() => import('./features/app/TryQuestion'));
 const Setup = lazy(() => import('./features/app/Setup'));
@@ -87,7 +89,7 @@ function RequireAuth({ children, admin = false }) {
 function Start() {
   const { me, ready } = useAuth();
   if (isApp && !ready) return <PageLoader />;
-  if (isApp) return me ? <Navigate to="/beranda" replace /> : <GuestHome />;
+  if (isApp) return me ? <Navigate to="/beranda" replace /> : <Welcome />;
   return <Landing />;
 }
 
@@ -99,16 +101,19 @@ function GuestOnly({ children }) {
 }
 
 export default function App() {
+  const { ready } = useAuth();
   return (
     <>
       <ScrollTop />
       <NativeBack />
       <ActivityTracker />
+      {isApp && <LogoIntro ready={ready} />}
       <Suspense fallback={<PageLoader />}>
         <Routes>
           <Route path="/" element={<Start />} />
           <Route path="/masuk" element={<GuestOnly><Login /></GuestOnly>} />
           <Route path="/daftar" element={<GuestOnly><Signup /></GuestOnly>} />
+          {isApp && <Route path="/jelajah" element={<GuestOnly><GuestHome /></GuestOnly>} />}
           {isApp && <Route path="/coba" element={<TryQuestion />} />}
           {isApp && <Route path="/mulai" element={<RequireAuth><Setup /></RequireAuth>} />}
           <Route path="/lupa-password" element={<ForgotPassword />} />

@@ -18,6 +18,7 @@ import { FacultyPicker, FocusPicker } from '@/features/app/Pickers';
 import { facultyByProgram, facultyOf, saveFaculty, savedFaculty, subjectsFor } from '@/features/app/faculties';
 import { loadPrograms } from '@/components/CampusPicker';
 import { isApp } from '@/lib/native';
+import { rememberSignup } from '@/features/onboarding/appRules';
 import { api } from '@/lib/api';
 import { compressImage, uploadFile } from '@/lib/upload';
 import AuthLayout from './AuthLayout';
@@ -96,6 +97,7 @@ export default function Signup() {
     try {
       const r = await api('signup/finish', { method: 'POST', body: c });
       save(null);
+      if (isApp) rememberSignup(r.loginId);
       if (isApp && password.current) {
         try { await login(r.loginId, password.current); return; } catch { /* lanjut ke layar masuk */ }
       }

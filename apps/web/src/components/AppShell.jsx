@@ -8,10 +8,12 @@ import { useAuth } from '@/context/AuthContext';
 import { api } from '@/lib/api';
 import { serverIsBehind } from '@/lib/serverVersion';
 import AppBar from '@/features/app/AppBar';
+import { TABS } from '@/features/app/tabs';
 import { savedFaculty, setupSteps } from '@/features/app/faculties';
 import { isApp } from '@/lib/native';
 import AnnouncementPopup from './AnnouncementPopup';
 import ChatAdminWidget from './ChatAdminWidget';
+import AppTutorialGate from '@/features/onboarding/AppTutorialGate';
 import TutorialGate from '@/features/onboarding/TutorialGate';
 import { SHOW_ATLAS } from '@/lib/visibility';
 import Logo from './Logo';
@@ -135,16 +137,16 @@ export default function AppShell() {
       </main>
 
       <nav className="bottom-nav fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-line bg-surface lg:hidden" aria-label="Navigasi bawah">
-        {NAV.filter((n) => !n.noBottom && n.to !== '/chat-admin').map((n) => (
+        {(isApp ? TABS : NAV.filter((n) => !n.noBottom && n.to !== '/chat-admin')).map((n) => (
           <NavLink key={n.to} to={n.to} className={({ isActive }) => clsx('flex flex-col items-center gap-0.5 py-2 text-[12px] font-semibold', isActive ? 'is-active text-brand' : 'text-ink-muted')}>
             <n.icon size={isApp ? 24 : 21} aria-hidden /> <span className="truncate">{n.short || n.label}</span>
           </NavLink>
         ))}
       </nav>
-      {/* Di aplikasi Chat Admin ada di deretan fitur Beranda, supaya tidak menutupi isi. */}
+      {/* Di aplikasi Chat Admin ada di bilah bawah. */}
       {!isApp && <ChatAdminWidget />}
       <AnnouncementPopup />
-      <TutorialGate />
+      {isApp ? <AppTutorialGate /> : <TutorialGate />}
     </div>
   );
 }

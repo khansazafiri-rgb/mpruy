@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { FACULTIES, facultyByProgram, setupSteps, subjectsFor } from './faculties.js';
+import { FACULTIES, facultyByProgram, facultyOfUser, hasSkdi, setupSteps, subjectsFor } from './faculties.js';
 
 const subjects = [{ slug: 'anatomi' }, { slug: 'ilmu-bedah' }, { slug: 'farmakologi' }];
 
@@ -18,4 +18,11 @@ test('penyiapan hanya menanyakan yang belum ada di akun', () => {
   assert.deepEqual(setupSteps({ role: 'user', programName: 'Farmasi', studyingSubjects: [] }), ['fokus']);
   assert.deepEqual(setupSteps({ role: 'user', studyingSubjects: ['x'] }, { key: 'farmasi' }), []);
   assert.deepEqual(setupSteps({ role: 'user', programName: 'Farmasi', studyingSubjects: ['x'] }), []);
+});
+
+test('SKDI hanya untuk kedokteran; akun tanpa fakultas dikenal tetap melihat semuanya', () => {
+  assert.equal(hasSkdi(facultyOfUser({ id: 'a', programName: 'Kedokteran' })), true);
+  assert.equal(hasSkdi(facultyOfUser({ id: 'a', programName: 'Farmasi' })), false);
+  assert.equal(hasSkdi(facultyOfUser({ id: 'a', programName: 'Kedokteran Gigi' })), false);
+  assert.equal(hasSkdi(facultyOfUser({ id: 'a', programName: '' })), true);
 });

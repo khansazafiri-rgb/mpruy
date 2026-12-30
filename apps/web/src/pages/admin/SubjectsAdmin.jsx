@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUp, Eye, EyeOff, NotebookPen, Pencil, Plus, Trash2 } from 'lucide-react';
+import { ArrowDown, ArrowUp, Eye, EyeOff, NotebookPen, Pencil, Plus, Trash2, Video } from 'lucide-react';
 import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import ChapterNotesEditor from '@/components/admin/ChapterNotesEditor';
@@ -7,6 +7,7 @@ import Illustration, { ILLUSTRATION_KEYS } from '@/components/Illustration';
 import { Alert, Field, Modal } from '@/components/ui';
 import { errorText } from '@/lib/api';
 import pb from '@/lib/pb';
+import VideoAdmin from '@/features/video/VideoAdmin';
 
 const slugify = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -66,6 +67,7 @@ export default function SubjectsAdmin() {
   const [error, setError] = useState('');
   const [notesFor, setNotesFor] = useState(null); // { chapter, subjectName }
   // Hanya id BAB yang punya catatan, bukan isinya.
+  const [videoFor, setVideoFor] = useState(null);
   const [noted, setNoted] = useState(() => new Set());
   const loadNoted = useCallback(() => pb.collection('chapter_notes').getFullList({ filter: "content != ''", fields: 'chapter', requestKey: null })
     .then((rows) => setNoted(new Set(rows.map((r) => r.chapter)))).catch(() => {}), []);
@@ -108,6 +110,7 @@ export default function SubjectsAdmin() {
                   <p className="text-xs text-ink-muted">/{s.slug} · urutan {s.order} · {chs.length} BAB</p>
                 </div>
                 <button type="button" className="btn-secondary btn-sm" onClick={() => setOpen(open === s.id ? '' : s.id)}>{open === s.id ? 'Tutup BAB' : 'Kelola BAB'}</button>
+                <button type="button" className="btn-secondary btn-sm" onClick={() => setVideoFor(s)}><Video size={15} aria-hidden /> Video</button>
                 <button type="button" className="btn-ghost btn-sm" onClick={() => setEdit(s)} aria-label="Ubah"><Pencil size={15} /></button>
                 <button type="button" className="btn-ghost btn-sm" onClick={() => run(() => pb.collection('subjects').update(s.id, { hidden: !s.hidden }))} aria-label={s.hidden ? 'Tampilkan' : 'Sembunyikan'}>{s.hidden ? <Eye size={15} /> : <EyeOff size={15} />}</button>
                 <button type="button" className="btn-ghost btn-sm text-coral" onClick={() => removeSubject(s)} aria-label="Hapus"><Trash2 size={15} /></button>
@@ -140,6 +143,7 @@ export default function SubjectsAdmin() {
         })}
       </div>
       {notesFor && <ChapterNotesEditor chapter={notesFor.chapter} subjectName={notesFor.subjectName} onClose={() => setNotesFor(null)} onSaved={loadNoted} />}
+      {videoFor && <VideoAdmin subject={videoFor} chapters={chaptersOf(videoFor.id)} onClose={() => setVideoFor(null)} />}
       {edit && <SubjectForm initial={edit === 'new' ? null : edit} count={subjects.length} onClose={() => setEdit(null)} onSaved={() => { setEdit(null); reload(); }} />}
     </div>
   );

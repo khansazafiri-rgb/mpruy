@@ -19,14 +19,14 @@ const OPTIONS = [
   },
 ];
 
-export default function TutorialChooser({ me, first, busy, onPick, onSkip, onClose }) {
+export default function TutorialChooser({ me, first, busy, onPick, onSkip, onClose, closeLabel = 'Tutup', required = false, onLogout }) {
   const panel = useRef(null);
   useDarkStatusBar(true);
   useEffect(() => {
     const prev = document.activeElement;
     const t = setTimeout(() => panel.current?.querySelector('.onb-choice')?.focus({ preventScroll: true }), 60);
     const onKey = (e) => {
-      if (e.key === 'Escape') { e.preventDefault(); (first ? onSkip : onClose)(); }
+      if (e.key === 'Escape') { e.preventDefault(); (first ? onSkip : onClose)?.(); }
       if (e.key === 'Tab' && panel.current) {
         const f = [...panel.current.querySelectorAll('button:not([disabled]), a[href]')];
         if (!f.length) return;
@@ -48,13 +48,15 @@ export default function TutorialChooser({ me, first, busy, onPick, onSkip, onClo
       <div className="onb-chooser">
         <div className="onb-topbar">
           <span className="onb-brand">Tutorial MEDCOEL</span>
-          {first ? <SkipButton onClick={onSkip} busy={busy} /> : <SkipButton onClick={onClose} label="Tutup" />}
+          {first ? <SkipButton onClick={onSkip} busy={busy} /> : !required && <SkipButton onClick={onClose} label={closeLabel} />}
         </div>
         <h2 id="onb-chooser-title" className="sr-only">Pilih tutorial</h2>
         <Speech
           mascot="kori" mood="wave" size={150} layout="hero"
-          title={first ? `Hai, ${firstName}! Aku Kori.` : 'Mau coba tutorial yang mana?'}
-          text={first
+          title={first || required ? `Hai, ${firstName}! Aku Kori.` : 'Mau coba tutorial yang mana?'}
+          text={required
+            ? 'Selamat bergabung di MEDCOEL. Sebelum mulai, selesaikan satu tutorial dulu, ya. Pilih yang paling kamu suka.'
+            : first
             ? 'Selamat bergabung di MEDCOEL. Biar nggak bingung, yuk coba salah satu tutorial dulu. Kamu bisa coba yang satunya kapan saja.'
             : 'Pilih salah satu. Tutorial bisa diulang kapan saja dari Beranda atau Profil.'}
         />
@@ -74,7 +76,7 @@ export default function TutorialChooser({ me, first, busy, onPick, onSkip, onClo
             );
           })}
         </div>
-        <p className="onb-foot">Tutorial bisa diulang kapan saja dari Beranda atau menu Profil.</p>
+        <p className="onb-foot">{required ? <>Cukup satu tutorial, sekitar 5 menit. <button type="button" className="onb-out" onClick={onLogout}>Keluar akun</button></> : 'Tutorial bisa diulang kapan saja dari Beranda atau menu Profil.'}</p>
       </div>
     </div>
   );

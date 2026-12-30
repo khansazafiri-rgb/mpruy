@@ -1,11 +1,11 @@
 import { SHOW_ATLAS } from '@/lib/visibility';
 import clsx from 'clsx';
-import { Activity, FlaskConical, ArrowLeft, BookMarked, Crosshair, FileQuestion, Flag, Inbox, LayoutDashboard, Megaphone, MessageCircle, Package, Settings, Stethoscope, Users } from 'lucide-react';
+import { Activity, FlaskConical, ArrowLeft, BookMarked, Menu, Crosshair, FileQuestion, Flag, Inbox, LayoutDashboard, Megaphone, MessageCircle, Package, Settings, Stethoscope, Users } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { NavLink, Outlet, useLocation } from 'react-router-dom';
+import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import Logo from '@/components/Logo';
 import LanguageSwitch from '@/components/LanguageSwitch';
-import { Alert } from '@/components/ui';
+import { Alert, Modal } from '@/components/ui';
 import { api } from '@/lib/api';
 import { migrationNumber, REQUIRED_MIGRATION, serverIsBehind } from '@/lib/serverVersion';
 
@@ -71,7 +71,13 @@ function ServerBehind() {
 
 export default function AdminLayout() {
   const badges = useNavBadges();
-  const anatomy = useLocation().pathname === '/admin/anatomy';
+  const { pathname } = useLocation();
+  const anatomy = pathname === '/admin/anatomy';
+  const [menu, setMenu] = useState(false);
+  useEffect(() => setMenu(false), [pathname]);
+  const all = ADMIN_GROUPS.flatMap((g) => g.items);
+  const here = all.filter((n) => pathname === n.to || pathname.startsWith(`${n.to}/`)).sort((a, b) => b.to.length - a.to.length)[0];
+  const waiting = Object.values(badges).reduce((a, n) => a + (n || 0), 0);
   const link = (n) => (
     <NavLink key={n.to} to={n.to} end={n.end} className={({ isActive }) => clsx('flex min-h-[44px] shrink-0 items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold lg:min-h-[40px]', isActive ? 'bg-brand-soft text-brand-dark' : 'text-ink-muted hover:bg-page hover:text-ink')}>
       <n.icon size={18} aria-hidden /> {n.label}
@@ -80,15 +86,32 @@ export default function AdminLayout() {
   );
   return (
     <div className="admin-frame min-h-dvh bg-page lg:flex">
-      <aside className="border-b border-line bg-surface lg:sticky lg:top-0 lg:h-dvh lg:w-64 lg:shrink-0 lg:overflow-y-auto lg:border-b-0 lg:border-r">
+      {/* HP dan tablet tegak: jalan kembali selalu terlihat, semua bagian ada di satu menu. */}
+      <header className="admin-bar lg:hidden">
+        <Link to="/beranda" className="admin-back"><ArrowLeft size={20} aria-hidden /> Beranda</Link>
+        <p>{here?.label || 'Dashboard admin'}</p>
+        <button type="button" onClick={() => setMenu(true)} aria-haspopup="dialog"><Menu size={20} aria-hidden /> Menu{waiting > 0 && <span aria-label={`${waiting} perlu dicek`}>{waiting > 99 ? '99+' : waiting}</span>}</button>
+      </header>
+      <Modal open={menu} center onClose={() => setMenu(false)} title="Menu admin">
+        <nav className="admin-menu" aria-label="Menu admin">
+          {ADMIN_GROUPS.map((g, i) => (
+            <div key={g.label || i}>
+              {g.label && <p>{g.label}</p>}
+              <div>{g.items.map(link)}</div>
+            </div>
+          ))}
+          <div className="flex justify-between"><LanguageSwitch /><Link to="/beranda" className="btn-secondary">Kembali ke Beranda</Link></div>
+        </nav>
+      </Modal>
+      <aside className="hidden border-b border-line bg-surface lg:block lg:sticky lg:top-0 lg:h-dvh lg:w-64 lg:shrink-0 lg:overflow-y-auto lg:border-b-0 lg:border-r">
         <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 lg:py-4">
           <Logo />
           <div className="flex items-center gap-2"><LanguageSwitch /><span className="chip chip-warn">Admin</span></div>
         </div>
-        <nav className="flex gap-1 overflow-x-auto px-3 pb-3 lg:flex-col lg:gap-0 lg:overflow-visible" aria-label="Menu admin">
+        <nav className="flex flex-col px-3 pb-3" aria-label="Menu admin">
           {ADMIN_GROUPS.map((g, i) => (
-            <div key={g.label || i} className="flex gap-1 lg:flex-col lg:py-1">
-              {g.label && <p className="hidden px-3 pb-1 pt-3 text-xs font-semibold text-ink-faint lg:block">{g.label}</p>}
+            <div key={g.label || i} className="flex flex-col py-1">
+              {g.label && <p className="px-3 pb-1 pt-3 text-xs font-semibold text-ink-faint">{g.label}</p>}
               {g.items.map(link)}
             </div>
           ))}

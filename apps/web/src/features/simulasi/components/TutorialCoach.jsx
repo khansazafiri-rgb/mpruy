@@ -92,7 +92,7 @@ function useSpotlight(target, step, ringRef, dimRef, bubbleRef) {
   }, [target, step, ringRef, dimRef, bubbleRef]);
 }
 
-export default function TutorialCoach({ step, setStep, sim, ui, onSkip, onDone, finished }) {
+export default function TutorialCoach({ step, setStep, sim, ui, onSkip, skipLabel = 'Lewati', onDone, finished }) {
   const cur = TOUR[step];
   const ring = useRef(null);
   const dim = useRef(null);
@@ -116,7 +116,7 @@ export default function TutorialCoach({ step, setStep, sim, ui, onSkip, onDone, 
     <div className="tour-layer" aria-live="polite">
       {!hidden && <div ref={ring} className="tour-ring" style={{ display: 'none' }} aria-hidden />}
       {!finished && !hidden && <div ref={dim} className="tour-dim" aria-hidden />}
-      {!finished && <button type="button" className="tour-skip" onClick={onSkip}>Lewati</button>}
+      {!finished && <button type="button" className="tour-skip" onClick={onSkip}>{skipLabel}</button>}
       {finished ? (
         <div key="final" className="tour-bubble is-center is-final" role="dialog" aria-label="Tutorial selesai">
           <Mascot name="nilo" mood="cheer" size={110} />

@@ -349,6 +349,8 @@ await langkah('leaderboard hanya berisi nama aman', async () => {
 await langkah('progres dan riwayat hanya milik sendiri', async () => {
   const pr = (await call('GET', '/api/medcoel/progress', undefined, userA.token, 200)).data;
   assert.ok(pr.last7.answered > 0);
+  assert.equal(pr.weekly.length, 12);
+  assert.ok(pr.weekly[11].answered > 0 && pr.weekly[11].active === 1);
   const hist = (await call('GET', '/api/collections/attempts/records', undefined, userB.token, 200)).data;
   assert.ok(hist.items.every((a) => a.user === userB.id));
 });

@@ -34,7 +34,7 @@ export default function GuestHome() {
 
   return (
     <div className="guest">
-      <header className="app-bar"><div className="app-bar-in"><Logo /></div></header>
+      <header className="app-bar"><div className="app-bar-in"><Link to="/" aria-label="Kembali ke layar mulai"><Logo /></Link></div></header>
       <main className="guest-main">
         <section className="guest-hello surface-forest">
           <Mascot name="kori" mood="wave" size={104} label="Kori, maskot MEDCOEL" />

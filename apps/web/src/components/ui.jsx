@@ -129,7 +129,8 @@ export function ProgressBar({ value, max = 100, color = 'bg-brand', className = 
 
 // Modal. dismissable=false: hanya bisa ditutup lewat tombol silang
 // (dipakai pengumuman pop-up: tidak tertutup klik di luar atau Escape).
-export function Modal({ open, onClose, title, children, footer, size = 'md', dismissable = true, labelledBy }) {
+// center: di HP pun tampil sebagai kotak di tengah, bukan lembar dari bawah.
+export function Modal({ open, onClose, title, children, footer, size = 'md', dismissable = true, labelledBy, center = false }) {
   const ref = useRef(null);
   const closeRef = useRef(onClose);
   closeRef.current = onClose;
@@ -178,7 +179,7 @@ export function Modal({ open, onClose, title, children, footer, size = 'md', dis
   if (!present) return null;
   const widths = { sm: 'max-w-md', md: 'max-w-lg', lg: 'max-w-2xl', xl: 'max-w-4xl' };
   return createPortal(
-    <div className={clsx('modal-overlay fixed inset-0 z-50 flex items-end justify-center sm:items-center sm:p-5', closing && 'is-closing')} onMouseDown={(e) => { if (dismissable && e.target === e.currentTarget) closeRef.current?.(); }}>
+    <div className={clsx('modal-overlay fixed inset-0 z-50 flex items-end justify-center sm:items-center sm:p-5', closing && 'is-closing', center && 'is-center')} onMouseDown={(e) => { if (dismissable && e.target === e.currentTarget) closeRef.current?.(); }}>
       <div ref={ref} role="dialog" tabIndex={-1} aria-modal="true" aria-labelledby={titleId} className={clsx('modal-panel flex max-h-[90dvh] w-full flex-col bg-surface outline-none', widths[size])}>
         <div className="flex items-start justify-between gap-4 border-b border-line px-5 py-4 sm:px-6">
           <h2 id={titleId} className="section-title">{title}</h2>

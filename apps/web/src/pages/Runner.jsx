@@ -4,7 +4,7 @@
 // Jawaban dikirim ke server satu per satu; kunci tidak pernah ada di browser
 // sebelum waktunya.
 import clsx from 'clsx';
-import { ArrowLeft, ChevronLeft, ChevronRight, BookOpen, Check, ChevronDown, Clock, Grid3X3, Loader2, RotateCcw, Trophy } from 'lucide-react';
+import { ArrowLeft, ChevronLeft, ChevronRight, BookOpen, Check, ChevronDown, Clock, Grid3X3, Loader2, RotateCcw, Trophy, X } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import QuestionView from '@/components/QuestionView';
@@ -14,6 +14,8 @@ import Logo from '@/components/Logo';
 import LanguageSwitch from '@/components/LanguageSwitch';
 import MascotTip from '@/components/MascotTip';
 import { api } from '@/lib/api';
+import AppRunner, { AppResult } from '@/features/app/AppRunner';
+import { isApp } from '@/lib/native';
 import { DIFF, KIND, QTYPE, scoreText } from '@/lib/labels';
 import { clock, duration, fmtDateTime } from '@/lib/time';
 
@@ -41,6 +43,7 @@ export default function Runner() {
 }
 
 function Frame({ title, children, right }) {
+  if (isApp) return <AppFrame>{children}</AppFrame>;
   return (
     <div className="study-frame min-h-dvh">
       <header className="study-header sticky top-0 z-30 border-b border-line">
@@ -51,6 +54,16 @@ function Frame({ title, children, right }) {
         </div>
       </header>
       <main className="study-main mx-auto">{children}</main>
+    </div>
+  );
+}
+
+// Hasil, galat, dan pemuatan di aplikasi: bar kembali saja, tanpa header website.
+function AppFrame({ children }) {
+  return (
+    <div className="run">
+      <header className="run-bar"><Link to="/beranda" className="flow-back" aria-label="Tutup"><X size={26} /></Link></header>
+      <main className="run-body is-wide">{children}</main>
     </div>
   );
 }
@@ -76,6 +89,7 @@ function Work({ data, setData, repeats }) {
   const [error, setError] = useState('');
   const [grid, setGrid] = useState(false);
   const [confirm, setConfirm] = useState(false);
+  const [exit, setExit] = useState(false); // aplikasi: tombol silang
   const [report, setReport] = useState(null);
   const [finishing, setFinishing] = useState(false);
   const [checking, setChecking] = useState(false);
@@ -173,6 +187,49 @@ function Work({ data, setData, repeats }) {
   const navProps = { questions: qs, index: idx, values, checked, flags, onGo: go, learning };
   const saveStatus = learning ? (isChecked ? 'Jawaban diperiksa' : 'Diperiksa per soal') : saving;
 
+  const question = (
+    <QuestionView key={q.id} q={q} index={idx} total={qs.length} value={values[q.id]} onChange={change} revealed={learning && isChecked} result={checked[q.id]} onReport={() => setReport(q.id)} flagged={flags.has(q.id)} onFlag={learning ? undefined : () => setFlags((s) => { const n = new Set(s); if (n.has(q.id)) n.delete(q.id); else n.add(q.id); return n; })} />
+  );
+  const dialogs = (
+    <>
+      <Modal open={grid} onClose={() => setGrid(false)} title="Navigasi soal" size="lg"><QuestionNavigator {...navProps} expanded /></Modal>
+
+      <Modal open={confirm} onClose={() => setConfirm(false)} title="Selesaikan pengerjaan?" size="sm" footer={<>
+        <button type="button" className="btn-ghost" onClick={() => setConfirm(false)}>Lanjut mengerjakan</button>
+        <button type="button" className="btn-primary" onClick={() => { setConfirm(false); finish(); }} disabled={finishing}>{finishing ? 'Menghitung...' : 'Ya, selesai'}</button>
+      </>}>
+        <p>{unanswered > 0 ? <>Masih ada <b>{unanswered} soal</b> yang belum dijawab dan akan dihitung salah.</> : 'Semua soal sudah dijawab.'}</p>
+        {flags.size > 0 && <p className="mt-2 text-sm text-ink-muted">{flags.size} soal masih ditandai ragu-ragu.</p>}
+      </Modal>
+      {report && <ReportDialog questionId={report} onClose={() => setReport(null)} />}
+    </>
+  );
+
+  if (isApp) {
+    return (
+      <>
+        <AppRunner
+          title={a.title} chapter={q.chapterTitle} index={idx} total={qs.length} done={doneCount} left={left} streak={streak}
+          learning={learning} checked={isChecked} result={checked[q.id]} checking={checking} essay={q.qtype === 'esai'} error={error} saveStatus={saveStatus}
+          line={checkLine(checked[q.id], idx, streak)}
+          onPrev={() => go(idx - 1)} onNext={() => go(idx + 1)} onCheck={check} onFinish={() => setConfirm(true)} onExit={() => setExit(true)} onGrid={() => setGrid(true)}
+        >
+          {repeats > 0 && idx === 0 && <Alert kind="info" className="mb-4">Soal baru sudah habis di beberapa BAB, jadi {repeats} soal di paket ini pernah kamu kerjakan.</Alert>}
+          {question}
+        </AppRunner>
+        {dialogs}
+        <Modal open={exit} center onClose={() => setExit(false)} title="Berhenti dulu?" size="sm">
+          <p className="text-ink-muted">Jawaban yang sudah {learning ? 'diperiksa' : 'dipilih'} tersimpan. Kamu bisa lanjut lagi dari Beranda.{left !== null && ' Waktunya tetap berjalan.'}</p>
+          <div className="mt-5 grid gap-3">
+            <button type="button" className="btn-primary app-cta" onClick={() => setExit(false)}>Lanjut mengerjakan</button>
+            <Link to="/beranda" className="btn-secondary app-cta">Simpan dan keluar</Link>
+            <button type="button" className="btn-ghost app-cta" onClick={() => { setExit(false); setConfirm(true); }}>Selesaikan sekarang</button>
+          </div>
+        </Modal>
+      </>
+    );
+  }
+
   return (
     <Frame title={a.title} right={<>
       {left !== null && <span className={clsx('study-timer', left < 300 ? 'bg-coral-soft text-coral' : 'bg-page text-ink')} role="timer" aria-label={`Waktu tersisa ${clock(left)}`}><Clock size={16} />{clock(left)}</span>}
@@ -194,7 +251,7 @@ function Work({ data, setData, repeats }) {
       {repeats > 0 && idx === 0 && <Alert kind="info" className="mb-4">Soal baru yang belum pernah kamu kerjakan sudah habis di beberapa BAB, jadi {repeats} soal di paket ini pernah kamu kerjakan.</Alert>}
       <div className="study-layout">
         <div className="study-content">
-          <QuestionView key={q.id} q={q} index={idx} total={qs.length} value={values[q.id]} onChange={change} revealed={learning && isChecked} result={checked[q.id]} onReport={() => setReport(q.id)} flagged={flags.has(q.id)} onFlag={learning ? undefined : () => setFlags((s) => { const n = new Set(s); if (n.has(q.id)) n.delete(q.id); else n.add(q.id); return n; })} />
+          {question}
           {learning && isChecked && <CheckTip result={checked[q.id]} index={idx} streak={streak} />}
           <Alert className="mt-3">{error}</Alert>
           <div className="question-actions flex flex-wrap items-center gap-2">
@@ -219,16 +276,7 @@ function Work({ data, setData, repeats }) {
           <p className="mt-6 border-t border-line pt-4 text-[13px] leading-relaxed text-ink-muted">{learning ? 'Cek jawaban untuk membuka pembahasan. Pahami konsepnya sebelum lanjut.' : 'Tandai soal yang ingin kamu tinjau lagi sebelum menyelesaikan simulasi.'}</p>
         </aside>
       </div>
-      <Modal open={grid} onClose={() => setGrid(false)} title="Navigasi soal" size="lg"><QuestionNavigator {...navProps} expanded /></Modal>
-
-      <Modal open={confirm} onClose={() => setConfirm(false)} title="Selesaikan pengerjaan?" size="sm" footer={<>
-        <button type="button" className="btn-ghost" onClick={() => setConfirm(false)}>Lanjut mengerjakan</button>
-        <button type="button" className="btn-primary" onClick={() => { setConfirm(false); finish(); }} disabled={finishing}>{finishing ? 'Menghitung...' : 'Ya, selesai'}</button>
-      </>}>
-        <p>{unanswered > 0 ? <>Masih ada <b>{unanswered} soal</b> yang belum dijawab dan akan dihitung salah.</> : 'Semua soal sudah dijawab.'}</p>
-        {flags.size > 0 && <p className="mt-2 text-sm text-ink-muted">{flags.size} soal masih ditandai ragu-ragu.</p>}
-      </Modal>
-      {report && <ReportDialog questionId={report} onClose={() => setReport(null)} />}
+      {dialogs}
     </Frame>
   );
 }
@@ -254,13 +302,18 @@ function QuestionNavigator({ questions, index, values, checked, flags, onGo, lea
 // Reaksi maskot setelah "Cek jawaban" di mode Learning. Pilihan kalimat tetap per soal.
 const RIGHT = ['Mantap, benar! Konsepnya sudah nyambung.', 'Tepat sekali! Lanjut ke soal berikutnya.', 'Benar! Coba baca pembahasannya juga, siapa tahu ada poin baru.', 'Yes, benar! Kamu makin jago.'];
 const WRONG = ['Belum tepat, nggak apa-apa. Baca pembahasannya pelan-pelan ya.', 'Hampir! Lihat kenapa pilihan lain kurang tepat di pembahasan.', 'Salah itu bagian dari belajar. Catat poin pentingnya, nanti soal ini muncul lagi.'];
+function checkLine(result, index, streak) {
+  if (!result || result.scored === false) return '';
+  if (!result.correct) return WRONG[index % WRONG.length];
+  return streak >= 3 ? `${streak} benar berturut-turut! Pertahankan!` : RIGHT[index % RIGHT.length];
+}
 function CheckTip({ result, index, streak }) {
   if (!result || result.scored === false) return null;
-  const pick = (list) => list[index % list.length];
+  const text = checkLine(result, index, streak);
   if (result.correct) {
-    return <MascotTip key={`ok-${index}`} pop mascot="kila" mood={streak >= 3 ? 'cheer' : 'happy'} size={64} className="mt-4">{streak >= 3 ? `${streak} benar berturut-turut! Pertahankan!` : pick(RIGHT)}</MascotTip>;
+    return <MascotTip key={`ok-${index}`} pop mascot="kila" mood={streak >= 3 ? 'cheer' : 'happy'} size={64} className="mt-4">{text}</MascotTip>;
   }
-  return <MascotTip key={`no-${index}`} pop mascot="nilo" mood="think" size={64} className="mt-4">{pick(WRONG)}</MascotTip>;
+  return <MascotTip key={`no-${index}`} pop mascot="nilo" mood="think" size={64} className="mt-4">{text}</MascotTip>;
 }
 
 function resultTip(score) {
@@ -305,6 +358,9 @@ function Result({ data }) {
 
   return (
     <div className="space-y-5">
+      {isApp ? (
+        <AppResult a={a} tip={resultTip(a.score)} sub={`${KIND[a.kind]} · ${a.mode === 'learning' ? 'Mode Learning' : 'Mode ujian'}`} scoreText={scoreText} wrongCount={wrongCount} onReview={review} onRetry={retry} retrying={retrying} error={error} />
+      ) : <>
       <Link to="/riwayat" className="inline-flex items-center gap-1 text-sm font-semibold text-ink-muted hover:text-brand"><ArrowLeft size={16} /> Riwayat</Link>
       <section className="card grid gap-4 p-5 md:grid-cols-[auto_1fr] md:items-center md:p-6">
         <div className="flex h-32 w-32 flex-col items-center justify-center rounded-full border-8 border-brand-soft bg-surface text-center">
@@ -328,6 +384,7 @@ function Result({ data }) {
           <Alert className="mt-3">{error}</Alert>
         </div>
       </section>
+      </>}
 
       <div className="grid gap-4 md:grid-cols-2">
         <section className="card p-4">

@@ -1,0 +1,26 @@
+/* Pembuka logo dan layar mulai aplikasi */
+.lg { position: relative; display: block; width: 132px; }
+.lg svg { display: block; width: 100%; overflow: visible; }
+.lg-name { position: absolute; top: calc(100% + 18px); left: 50%; width: 210px; aspect-ratio: 601 / 92; background-repeat: no-repeat; background-position: 100% 63%; background-size: 132.1% auto; transform: translateX(-50%); }
+.lg-star { transform-box: view-box; transform-origin: 222px 44px; }
+.intro { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; background: rgb(var(--paper)); }
+.intro.is-out { opacity: 0; transition: opacity .32s ease; pointer-events: none; }
+.is-draw .lg-track { opacity: .1; }
+.is-draw :is(.lg-a, .lg-b) { stroke-dasharray: 1 1.1; stroke-dashoffset: 1.05; animation: lg-draw .8s cubic-bezier(.6,.05,.2,1) .1s forwards; }
+.is-draw .lg-b { animation-delay: .45s; }
+.is-draw .lg-star { opacity: 0; animation: lg-star .55s cubic-bezier(.3,1.7,.5,1) 1.1s forwards; }
+.is-draw .lg-name { clip-path: inset(0 100% 0 0); animation: lg-name .5s cubic-bezier(.3,.8,.3,1) 1.3s forwards; }
+@keyframes lg-draw { to { stroke-dashoffset: 0; } }
+@keyframes lg-star { from { opacity: 0; transform: scale(0) rotate(-120deg); } to { opacity: 1; transform: none; } }
+@keyframes lg-name { to { clip-path: inset(0); } }
+
+.st { display: flex; flex-direction: column; min-height: 100dvh; background: rgb(var(--paper)); }
+.st-logo { display: grid; flex: 1; place-items: center; min-height: 260px; padding: calc(var(--sat) + 16px) 20px 60px; }
+.st-panel.surface-forest { display: grid; gap: 12px; padding: 30px calc(22px + var(--sar)) calc(16px + var(--sab)) calc(22px + var(--sal)); border-radius: 30px 30px 0 0; }
+.st-panel > * { position: relative; width: 100%; max-width: 480px; margin-inline: auto; }
+.st-panel h1 { font-size: 29px; font-weight: 800; line-height: 1.18; letter-spacing: -.03em; text-wrap: balance; }
+.st-panel p { margin-bottom: 10px; font-size: 16px; line-height: 1.5; color: rgb(255 255 255 / .82); }
+.st-peek { display: grid; place-items: center; min-height: 44px; font-size: 16px; font-weight: 700; color: rgb(255 255 255 / .88); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-height: 640px) { .st-logo { min-height: 190px; padding-bottom: 48px; } .st-logo .lg { width: 92px; } .st-logo .lg-name { top: calc(100% + 12px); width: 160px; } .st-panel.surface-forest { gap: 8px; padding-top: 22px; } .st-panel h1 { font-size: 25px; } .st-panel p { margin-bottom: 4px; } }
+@media (min-width: 700px) { .st-panel.surface-forest { padding-block: 44px calc(32px + var(--sab)); } .st-panel h1 { font-size: 36px; } }
+@media (prefers-reduced-motion: reduce) { .is-draw * { animation: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important; clip-path: none !important; } }

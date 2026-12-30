@@ -30,6 +30,8 @@ export function watchKeyboard() {
     full = typing ? Math.max(full, window.innerHeight) : window.innerHeight;
     const s = keyboardState({ typing, layoutHeight: window.innerHeight, fullHeight: full, visualHeight: vv.height, offsetTop: vv.offsetTop, scale: vv.scale });
     root.style.setProperty('--kb', `${s.inset}px`);
+    // iOS menggeser layar ke bawah saat keyboard muncul; bar atas dan chat ikut turun sejauh ini supaya tetap terlihat.
+    root.style.setProperty('--vv-top', `${s.open ? Math.round(vv.offsetTop) : 0}px`);
     const opened = s.open && !root.hasAttribute('data-keyboard');
     root.toggleAttribute('data-keyboard', s.open);
     // Kolom bisa tertutup bar aksi yang menempel di atas keyboard: geser ke tengah area yang terlihat.

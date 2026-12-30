@@ -33,6 +33,18 @@ routerAdd("GET", "/api/medcoel/progress", (e) => {
     streak++;
     cursor++;
   }
+  // 12 minggu terakhir (Senin sampai Minggu, WIB) untuk grafik di halaman Progres.
+  const monday = u.startOfWeekWib(new Date()).getTime();
+  const weekly = [];
+  for (let i = 11; i >= 0; i--) weekly.push({ start: u.localDate(new Date(monday - i * 7 * 86400000), "WIB"), answered: 0, correct: 0, active: 0 });
+  all.forEach((d) => {
+    const date = d.getString("date");
+    for (let i = 11; i >= 0; i--) {
+      if (date < weekly[i].start) continue;
+      weekly[i].answered += d.getInt("answered"); weekly[i].correct += d.getInt("correct"); weekly[i].active++;
+      break;
+    }
+  });
   const sum = (arr, k) => arr.reduce((a, x) => a + x[k], 0);
 
   // Per mata kuliah.
@@ -99,6 +111,7 @@ routerAdd("GET", "/api/medcoel/progress", (e) => {
     last7: { answered: sum(daily.slice(-7), "answered"), correct: sum(daily.slice(-7), "correct"), activeDays: daily.slice(-7).filter((d) => d.answered > 0).length },
     last30: { answered: sum(daily, "answered"), correct: sum(daily, "correct"), activeDays: daily.filter((d) => d.answered > 0).length },
     daily: daily,
+    weekly: weekly,
     subjects: perSubject.sort(require(`${__hooks}/lib/catalogOrder.js`).byPreference),
     scores: scores,
     nextExam: nextExam,
