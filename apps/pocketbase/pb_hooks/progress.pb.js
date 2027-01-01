@@ -106,7 +106,12 @@ routerAdd("GET", "/api/medcoel/progress", (e) => {
     }
   } catch (_) {}
 
+  const videos = require(`${__hooks}/lib/video.js`).summary(e.app, user);
+  perSubject.forEach((s) => { s.videos = videos.perSubject[s.id] || null; });
+  delete videos.perSubject;
+
   return e.json(200, {
+    videos: videos,
     streak: streak,
     last7: { answered: sum(daily.slice(-7), "answered"), correct: sum(daily.slice(-7), "correct"), activeDays: daily.slice(-7).filter((d) => d.answered > 0).length },
     last30: { answered: sum(daily, "answered"), correct: sum(daily, "correct"), activeDays: daily.filter((d) => d.answered > 0).length },

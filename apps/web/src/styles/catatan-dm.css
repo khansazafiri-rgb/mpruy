@@ -459,3 +459,9 @@ kbd { font-family: ui-monospace, monospace; font-size: 11px; padding: 1px 6px; m
 /* Di layar sempit (HP) justify membuat celah antarkata terlalu lebar, jadi hanya mulai tablet/desktop. */
 @media (min-width: 640px) { .dm-rata p, .dm-rata li, .dm-rata.dm-p, dd.dm-rata p { text-align: justify; text-justify: inter-word; -webkit-hyphens: auto; hyphens: auto; } }
 .dm-rata strong { color: rgb(var(--ink)); font-weight: 700; }
+.dm-bab-video { display: inline-flex; align-items: center; gap: 7px; }
+.dm-bab-video .vd-mark { width: 22px; height: 22px; }
+.dm-bab-video .vd-mark svg { width: 10px; height: 10px; }
+.dm-isi { scroll-margin-top: calc(var(--pa-sticky, var(--header-h)) + 60px); }
+.dm-filter.segmented { max-width: 32rem; grid-auto-columns: auto; overflow-x: auto; }
+.dm-filter .segmented-item { padding-inline: .5rem; white-space: nowrap; }

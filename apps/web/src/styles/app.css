@@ -335,6 +335,7 @@
 .chapter-tag { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: rgb(var(--ink-muted)); }
 .chapter-tag b { color: rgb(var(--ink)); font-weight: 700; }
 .chapter-tag.is-materi { padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; color: rgb(var(--brand-dark)); background: rgb(var(--brand-soft)); }
+.chapter-tag.is-video { padding: 2px 10px 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; color: rgb(var(--forest)); background: rgb(var(--gold)); }
 .chapter-tag.is-off { font-size: 12px; font-style: italic; color: rgb(var(--ink-faint)); }
 @media (min-width: 640px) { .choice-card { min-height: 12.5rem; } }
 .choice-top { display: flex; align-items: center; justify-content: space-between; gap: .5rem; width: 100%; }

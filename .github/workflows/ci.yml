@@ -89,4 +89,6 @@ jobs:
           # temporary, fully bound engineering release. Never reads production configuration.
           node test/studios-secure-api.test.mjs
           node test/studios-challenge-api.test.mjs
+          # Learning videos: migration over existing rows, access rules, bulk import, mapping, and watch progress.
+          node test/video-api.test.mjs
 

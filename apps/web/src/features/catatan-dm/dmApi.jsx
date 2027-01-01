@@ -1,6 +1,6 @@
 // Akses data Catatan Dokter Muda (DM): indeks, bab, gambar (butuh login), dan progres belajar di perangkat.
 import { ImageOff } from 'lucide-react';
-import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import pb from '@/lib/pb';
 import { useApi } from '@/lib/useApi';
 
@@ -9,6 +9,16 @@ export const useDmIndex = () => useApi('catatan-dm/index');
 export const useDmCari = () => useApi('catatan-dm/cari');
 export const useDmCakupan = () => useApi('catatan-dm/cakupan');
 export const useDmGlosarium = () => useApi('catatan-dm/glosarium');
+/** Penanda butir yang punya video: { ada, selesai }. Gagal dimuat = tanpa penanda; catatannya tidak terpengaruh. */
+export function useDmVideoMarks() {
+  const { data } = useApi('catatan-dm/video');
+  return useMemo(() => ({ ada: new Set(data?.butir), selesai: new Set(data?.selesai) }), [data]);
+}
+/** Video satu butir; null selama belum diketahui. */
+export function useDmVideos(butir) {
+  const { data, error } = useApi(`catatan-dm/video/${butir}`);
+  return data?.butir === butir ? data.videos : error ? [] : null;
+}
 export const useDmBab = (id) => useApi(id ? `catatan-dm/bab/${id}` : null);
 
 // Gambar: endpoint menuntut login, jadi diambil dengan header Authorization lalu dipasang sebagai blob.

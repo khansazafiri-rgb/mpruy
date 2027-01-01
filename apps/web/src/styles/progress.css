@@ -36,3 +36,13 @@
 .pg-next strong { display: block; font-size: 18px; font-weight: 800; letter-spacing: -.02em; }
 .pg-next small { display: block; margin-top: 2px; font-size: 15px; line-height: 1.45; color: rgb(var(--ink-muted)); }
 .pg-next svg { flex: none; color: rgb(var(--brand)); }
+
+/* Video pembelajaran */
+.pg-video { max-width: 720px; }
+.pg-video ul { margin-top: 14px; border-top: 1px solid rgb(var(--ink) / .12); }
+.pg-video li { border-bottom: 1px solid rgb(var(--ink) / .12); }
+.pg-video li a { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 12px 0; }
+.pg-video li a > span:nth-child(2) { flex: 1; min-width: 0; }
+.pg-video li b { display: block; font-size: 16px; font-weight: 700; line-height: 1.35; }
+.pg-video li small { display: block; margin: 1px 0 7px; font-size: 14px; color: rgb(var(--ink-muted)); }
+.pg-video li a > svg { flex: none; color: rgb(var(--brand)); }

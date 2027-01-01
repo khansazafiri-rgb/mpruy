@@ -75,6 +75,8 @@ routerAdd("GET", "/api/medcoel/subjects/{slug}", (e) => {
   const packages = e.app.findRecordsByFilter("packages", "subject = {:s} && active = true", "order,name", 50, 0, { s: s.id });
   const noted = learn.notedChapters(e.app, s.id);
   const carded = learn.cardChapters(e.app, s.id);
+  const video = require(`${__hooks}/lib/video.js`);
+  const filmed = campusOnly ? new Set() : video.videoChapters(e.app, s.id);
   return e.json(200, {
     campusName: campusOnly && user.getString("campus") ? e.app.findRecordById("campuses", user.getString("campus")).getString("name") : "",
     subject: {
@@ -87,7 +89,7 @@ routerAdd("GET", "/api/medcoel/subjects/{slug}", (e) => {
       collectionId: s.collection().id,
       studying: user.getStringSlice("studyingSubjects").indexOf(s.id) >= 0,
     },
-    chapters: chapters.filter((c) => !campusOnly || !!per[c.id]).map((c) => Object.assign({ id: c.id, title: c.getString("title"), order: c.getInt("order"), hasNotes: noted.has(c.id), hasCards: carded.has(c.id) }, per[c.id] || { total: 0, answered: 0, wrong: 0, easy: 0, medium: 0, hard: 0, A: 0, K: 0, isian: 0, esai: 0 })).sort(require(`${__hooks}/lib/catalogOrder.js`).byOrder),
+    chapters: chapters.filter((c) => !campusOnly || !!per[c.id]).map((c) => Object.assign({ id: c.id, title: c.getString("title"), order: c.getInt("order"), hasNotes: noted.has(c.id), hasCards: carded.has(c.id), hasVideo: filmed.has(c.id) }, per[c.id] || { total: 0, answered: 0, wrong: 0, easy: 0, medium: 0, hard: 0, A: 0, K: 0, isian: 0, esai: 0 })).sort(require(`${__hooks}/lib/catalogOrder.js`).byOrder),
     packages: (campusOnly ? [] : packages).map((p) => ({
       id: p.id,
       name: p.getString("name"),
@@ -97,6 +99,7 @@ routerAdd("GET", "/api/medcoel/subjects/{slug}", (e) => {
       timerMinutes: p.getInt("timerMinutes"),
     })),
     simulationTypes: u.jsonSetting(e.app, "simulationTypes", ["A", "K"]),
+    videos: campusOnly ? [] : video.ofSubject(e.app, user, s.id),
   });
 });
 
@@ -444,7 +447,7 @@ onRecordAfterUpdateSuccess((e) => {
   e.next();
 }, "question_reports");
 
-// Catatan materi satu BAB, beserta BAB bercatatan sebelum/berikutnya (urutan sama
+// Catatan materi satu BAB beserta videonya (bila ada), dan BAB bermateri sebelum/berikutnya (urutan sama
 // dengan halaman mata kuliah). BAB atau mata kuliah tersembunyi tidak terbaca siswa.
 routerAdd("GET", "/api/medcoel/chapters/{id}/notes", (e) => {
   const u = require(`${__hooks}/lib/util.js`);
@@ -455,10 +458,14 @@ routerAdd("GET", "/api/medcoel/chapters/{id}/notes", (e) => {
   let c, s;
   try { c = e.app.findRecordById("chapters", e.request.pathValue("id")); s = e.app.findRecordById("subjects", c.getString("subject")); } catch (_) { throw missing(); }
   if (c.getBool("drilling") || (!admin && (c.getBool("hidden") || s.getBool("hidden")))) throw missing();
-  let note;
-  try { note = e.app.findFirstRecordByFilter("chapter_notes", "chapter = {:c}", { c: c.id }); } catch (_) { throw missing(); }
-  if (!note.getString("content").trim()) throw missing();
+  let note = null;
+  try { note = e.app.findFirstRecordByFilter("chapter_notes", "chapter = {:c}", { c: c.id }); } catch (_) { note = null; }
+  const content = note && note.getString("content").trim() ? note.getString("content") : "";
+  const video = require(`${__hooks}/lib/video.js`);
+  const videos = video.ofChapter(e.app, user, c.id);
+  if (!content && !videos.length) throw missing();
   const noted = learn.notedChapters(e.app, s.id);
+  video.videoChapters(e.app, s.id).forEach((id) => noted.add(id));
   const list = e.app.findRecordsByFilter("chapters", "subject = {:s} && hidden = false && drilling = false", "order,created", 500, 0, { s: s.id })
     .filter((x) => noted.has(x.id)).map((x) => ({ id: x.id, title: x.getString("title"), order: x.getInt("order") })).sort(require(`${__hooks}/lib/catalogOrder.js`).byOrder);
   const i = list.findIndex((x) => x.id === c.id);
@@ -468,8 +475,9 @@ routerAdd("GET", "/api/medcoel/chapters/{id}/notes", (e) => {
     subject: { id: s.id, name: s.getString("name"), slug: s.getString("slug") },
     chapter: { id: c.id, title: c.getString("title") },
     practice: { total: items.length, answered: items.filter((x) => x.seen).length },
-    content: note.getString("content"),
-    updated: note.getString("updated"),
+    videos: videos,
+    content: content,
+    updated: content ? note.getString("updated") : "",
     prev: i > 0 ? list[i - 1] : null,
     next: i >= 0 && i < list.length - 1 ? list[i + 1] : null,
     position: i + 1,
