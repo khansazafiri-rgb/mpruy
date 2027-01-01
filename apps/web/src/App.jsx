@@ -58,6 +58,7 @@ const AdminReports = lazy(() => import('./pages/admin/Reports'));
 const AdminAnnouncements = lazy(() => import('./pages/admin/Announcements'));
 const AdminSubjects = lazy(() => import('./pages/admin/SubjectsAdmin'));
 const AdminPackages = lazy(() => import('./pages/admin/Packages'));
+const AdminVideo = lazy(() => import('@/pages/admin/VideoAdmin'));
 const AdminUsers = lazy(() => import('./pages/admin/Users'));
 const AdminSupport = lazy(() => import('./pages/admin/SupportInbox'));
 const AdminSettings = lazy(() => import('./pages/admin/SettingsAdmin'));
@@ -162,6 +163,7 @@ export default function App() {
             <Route path="laporan" element={<AdminReports />} />
             <Route path="pengumuman" element={<AdminAnnouncements />} />
             <Route path="mata-kuliah" element={<AdminSubjects />} />
+            <Route path="video" element={<AdminVideo />} />
             <Route path="paket" element={<AdminPackages />} />
             <Route path="simulasi" element={<AdminSim />} />
             <Route path="drilling" element={<AdminDrilling />} />

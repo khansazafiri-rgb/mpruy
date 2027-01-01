@@ -6,7 +6,8 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
 import { ErrorState, Modal, PageLoader, Segmented } from '@/components/ui';
-import { DM, butirKey, dmAct, useDmBab, useDmGlosarium, useDmIndex, useProgres } from './dmApi';
+import VideoSection, { VideoSkeleton } from '@/features/video/VideoSection';
+import { DM, butirKey, dmAct, useDmBab, useDmGlosarium, useDmIndex, useDmVideoMarks, useDmVideos, useProgres } from './dmApi';
 import { Alur, Blok, Faq, Jebakan, Langkah, Ringkasan, Skenario, Sumber, Tilik, Vinyet } from './Interaktif';
 import Kompetensi from './Kompetensi';
 import { AlatBagian, LatihanSingkat } from './Latihan.jsx';
@@ -113,6 +114,8 @@ export default function Entry() {
   const { bab, butir } = useParams();
   const { data, error, loading, reload } = useDmBab(bab);
   const idx = useDmIndex().data;
+  const videos = useDmVideos(butir);
+  const adaVideo = useDmVideoMarks().ada.has(butir);
   const p = useProgres();
   const mode = p.mode || 'lengkap';
   const [tocOpen, setTocOpen] = useState(false);
@@ -180,6 +183,8 @@ export default function Entry() {
           {info && <p className="page-lead dm-info">{info}</p>}
         </header>
 
+        {videos ? <VideoSection key={butir} videos={videos} place={stase?.nama || 'Catatan DM'} notesId="isi-catatan" mascot={e.jenis === 'keterampilan' ? 'nilo' : 'kila'} /> : adaVideo && <VideoSkeleton />}
+
         <Kompetensi e={e} k={k} tingkat={tingkat} ke={(i) => tampil.has(i)} />
 
         {e.catatan?.length > 0 && <aside className="pa-box pa-box-gold"><p className="pa-box-h"><span aria-hidden>📌</span> Catatan penyusun</p><div className="pa-rich">{e.catatan.map((c, i) => <p key={i}><Teks text={c} /></p>)}</div></aside>}
@@ -200,7 +205,7 @@ export default function Entry() {
         </div>
         {tocOpen && <Modal open size="md" title="Daftar isi" onClose={() => setTocOpen(false)}><Toc secs={secs} aktif={aktif} onPick={() => setTocOpen(false)} /></Modal>}
 
-        <div className="pa-layout">
+        <div id="isi-catatan" className="pa-layout dm-isi">
           <nav className="pa-toc" aria-label="Daftar isi butir">
             <p className="pa-toc-h">Daftar isi</p>
             <Toc secs={secs} aktif={aktif} />

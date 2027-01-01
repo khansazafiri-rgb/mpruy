@@ -8,7 +8,6 @@
     "build": "vite build",
     "build:uji-praktikum": "vite build --mode uji-praktikum --outDir dist-uji",
     "preview:uji-praktikum": "vite preview --mode uji-praktikum --outDir dist-uji --host 127.0.0.1 --port 3000",
-=======
     "build:android": "vite build --mode mobile && cap sync android",
     "preview": "vite preview --host 127.0.0.1 --port 3000",
     "lint": "eslint src --quiet",
@@ -21,6 +20,7 @@
     "@capacitor/ios": "^9.2.1",
     "clsx": "^2.1.1",
     "dompurify": "^3.4.17",
+    "hls.js": "^1.7.5",
     "lucide-react": "^0.469.0",
     "pocketbase": "^0.25.2",
     "react": "^18.3.1",

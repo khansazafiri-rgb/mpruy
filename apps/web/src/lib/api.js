@@ -35,7 +35,7 @@ function friendly(status, message, path) {
   return message || 'Terjadi kesalahan. Coba lagi.';
 }
 
-export async function api(path, { method = 'GET', body, query } = {}) {
+export async function api(path, { method = 'GET', body, query, keepalive } = {}) {
   let url = path.startsWith('/') ? path : `/api/medcoel/${path}`;
   if (query) {
     const qs = new URLSearchParams();
@@ -55,7 +55,7 @@ export async function api(path, { method = 'GET', body, query } = {}) {
   }
   let res;
   try {
-    res = await fetch(pb.buildURL(url), { method, headers, body: payload });
+    res = await fetch(pb.buildURL(url), { method, headers, body: payload, keepalive });
   } catch {
     throw new ApiError(friendly(0), 0);
   }

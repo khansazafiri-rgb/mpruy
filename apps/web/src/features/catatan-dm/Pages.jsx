@@ -2,9 +2,10 @@
 import clsx from 'clsx';
 import { ArrowLeft, ArrowRight, BookOpenText, Check, ChevronRight, ClipboardCheck, Layers, Search, Siren } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useParams, useSearchParams } from 'react-router-dom';
+import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { EmptyState, ErrorState, PageLoader, ProgressBar, Segmented } from '@/components/ui';
-import { DM, butirKey, dmAct, useDmBab, useDmCakupan, useDmCari, useDmIndex, useProgres } from './dmApi';
+import { VideoMark } from '@/features/video/VideoSection';
+import { DM, butirKey, dmAct, useDmBab, useDmCakupan, useDmCari, useDmIndex, useDmVideoMarks, useProgres } from './dmApi';
 import { polos, Teks } from './Markup';
 import { TingkatChip } from './Tingkat';
 
@@ -14,12 +15,25 @@ const jml = (a, f) => a.reduce((n, x) => n + f(x), 0);
 // Beranda
 // ---------------------------------------------------------------------------
 // ---------------------------------------------------------------------------
+// Alamat pendek /catatan-dm/butir/<id>: id butir unik di semua stase, jadi babnya dicarikan di sini.
+// ---------------------------------------------------------------------------
+export function ButirLink() {
+  const { butir } = useParams();
+  const { data, error, loading, reload } = useDmIndex();
+  if (loading) return <PageLoader />;
+  if (error) return <ErrorState onRetry={reload}>{error.message}</ErrorState>;
+  const b = data.stase.flatMap((s) => s.bab).find((x) => x.butir.some((y) => y.id === butir));
+  return <Navigate to={b ? `${DM}/${b.id}/${butir}` : DM} replace />;
+}
+
+// ---------------------------------------------------------------------------
 // Satu bab: daftar butir
 // ---------------------------------------------------------------------------
 export function BabPage() {
   const { bab } = useParams();
   const { data, error, loading, reload } = useDmIndex();
   const p = useProgres();
+  const video = useDmVideoMarks();
   const [filter, setFilter] = useState('semua');
   const found = useMemo(() => {
     if (!data) return null;
@@ -31,7 +45,8 @@ export function BabPage() {
   if (!found) return <ErrorState>Bab tidak ditemukan.</ErrorState>;
   const { s, b, i } = found;
   const pahamN = b.butir.filter((x) => p.paham[butirKey(b.id, x.id)]).length;
-  const list = b.butir.filter((x) => (filter === 'belum' ? !p.paham[butirKey(b.id, x.id)] : filter === 'gawat' ? x.gawat : true));
+  const list = b.butir.filter((x) => (filter === 'belum' ? !p.paham[butirKey(b.id, x.id)] : filter === 'gawat' ? x.gawat : filter === 'video' ? video.ada.has(x.id) : true));
+  const videoN = b.butir.filter((x) => video.ada.has(x.id)).length;
   const sebelum = s.bab[i - 1];
   const sesudah = s.bab[i + 1];
   const pertama = b.butir.find((x) => !p.paham[butirKey(b.id, x.id)]) || b.butir[0];
@@ -46,10 +61,11 @@ export function BabPage() {
       <div className="dm-bab-tools">
         <ProgressBar value={pahamN} max={b.butir.length || 1} className="!h-2" label="Progres bab" />
         <span className="meta">{pahamN}/{b.butir.length} sudah paham</span>
+        {videoN > 0 && <span className="meta dm-bab-video"><VideoMark /> {videoN} ada video</span>}
         {pertama && <Link to={`${DM}/${b.id}/${pertama.id}`} className="btn-primary btn-sm">{pahamN ? 'Lanjutkan' : 'Mulai'} <ArrowRight size={16} aria-hidden /></Link>}
         <Link to={`${DM}/kartu/${b.id}`} className="btn-secondary btn-sm"><Layers size={16} aria-hidden /> Kartu bab ini</Link>
       </div>
-      <Segmented label="Saring" value={filter} onChange={setFilter} items={[{ value: 'semua', label: 'Semua' }, { value: 'belum', label: 'Belum paham' }, { value: 'gawat', label: 'Gawat darurat' }]} className="dm-filter" />
+      <Segmented label="Saring" value={filter} onChange={setFilter} items={[{ value: 'semua', label: 'Semua' }, { value: 'belum', label: 'Belum paham' }, { value: 'gawat', label: 'Gawat darurat' }, ...(videoN ? [{ value: 'video', label: 'Ada video' }] : [])]} className="dm-filter" />
       {list.length === 0 && <EmptyState icon={Check} title="Tidak ada butir pada saringan ini">Ganti saringan di atas.</EmptyState>}
       <ul className="dm-butir-list">
         {list.map((x) => {
@@ -68,6 +84,7 @@ export function BabPage() {
                     {x.gambar > 0 && <span className="chip">{x.gambar} gambar</span>}
                   </span>
                 </span>
+                {video.ada.has(x.id) && <VideoMark done={video.selesai.has(x.id)} />}
                 <ChevronRight size={18} aria-hidden />
               </Link>
             </li>
@@ -91,6 +108,7 @@ export function Cari() {
   const q = sp.get('q') || '';
   const { data, error, loading, reload } = useDmCari();
   const idx = useDmIndex();
+  const video = useDmVideoMarks();
   const stase = useMemo(() => {
     const m = {};
     (idx.data?.stase || []).forEach((s) => s.bab.forEach((b) => { m[b.id] = s.singkatan; }));
@@ -128,7 +146,7 @@ export function Cari() {
         {hasil.map(({ r }) => (
           <li key={`${r.b}/${r.e}`}>
             <Link to={`${DM}/${r.b}/${r.e}`} className="card-link dm-hasil-i">
-              <span className="dm-hasil-h"><b>{r.j}</b><span className="chip chip-brand">{stase[r.b] || r.b.toUpperCase()}</span></span>
+              <span className="dm-hasil-h"><b>{r.j}</b>{video.ada.has(r.e) && <VideoMark done={video.selesai.has(r.e)} />}<span className="chip chip-brand">{stase[r.b] || r.b.toUpperCase()}</span></span>
               <small>{r.r.slice(0, 190)}{r.r.length > 190 ? '…' : ''}</small>
             </Link>
           </li>

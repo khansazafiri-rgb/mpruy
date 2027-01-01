@@ -1,4 +1,4 @@
-import { ArrowLeft, BookOpen, BookOpenCheck, CheckCircle2, ChevronDown, ChevronRight, Clock, Layers, MessageCircle, Minus, Package, PlayCircle, Plus, School, SlidersHorizontal } from 'lucide-react';
+import { ArrowLeft, BookOpen, BookOpenCheck, CheckCircle2, ChevronDown, ChevronRight, Clock, Layers, MessageCircle, Minus, Package, Play, PlayCircle, Plus, School, SlidersHorizontal } from 'lucide-react';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
@@ -9,7 +9,7 @@ import { api } from '@/lib/api';
 import { DIFF, DIFF_CLASS } from '@/lib/labels';
 import { toneClass } from '@/lib/tone';
 import { useApi } from '@/lib/useApi';
-import SubjectVideos, { useVideos } from '@/features/video/SubjectVideos';
+import VideoSection from '@/features/video/VideoSection';
 
 const DIFFS = ['easy', 'medium', 'hard'];
 
@@ -280,6 +280,7 @@ function ChapterRow({ c, n, onPick, withMateri }) {
           <span className="block font-display text-[16px] font-semibold leading-snug text-ink group-hover:text-brand">{c.title}</span>
           <span className="chapter-meta">
             {withMateri && (c.hasNotes ? <span className="chapter-tag is-materi"><BookOpen size={12} aria-hidden /> Materi</span> : <span className="chapter-tag is-off">Materi segera hadir</span>)}
+            {c.hasVideo && <span className="chapter-tag is-video"><Play size={11} fill="currentColor" aria-hidden /> Video</span>}
             {withMateri && c.hasCards && <span className="chapter-tag is-cards"><Layers size={12} aria-hidden /> Flashcard</span>}
             {c.total > 0
               ? <span className="chapter-tag"><b>{c.answered}</b>/{c.total} soal{c.wrong ? <> · <span className="text-coral">{c.wrong} pernah salah</span></> : null}</span>
@@ -298,7 +299,7 @@ function ChapterChoice({ subject, chapter, onPractice, onClose }) {
   const nav = useNavigate();
   const base = `/mata-kuliah/${subject.slug}`;
   const all = [
-    { key: 'materi', tone: 'sky', icon: BookOpen, title: 'Baca materi', text: 'Catatan bergambar dan poin high-yield', ready: chapter.hasNotes, go: () => nav(`${base}/materi/${chapter.id}`) },
+    { key: 'materi', tone: 'sky', icon: chapter.hasVideo ? PlayCircle : BookOpen, title: !chapter.hasVideo ? 'Baca materi' : chapter.hasNotes ? 'Tonton video & baca materi' : 'Tonton video', text: !chapter.hasVideo ? 'Catatan bergambar dan poin high-yield' : chapter.hasNotes ? 'Video di atas, catatan lengkap di bawahnya' : 'Catatannya sedang disiapkan', ready: chapter.hasNotes || chapter.hasVideo, go: () => nav(`${base}/materi/${chapter.id}`) },
     { key: 'flashcard', tone: 'sun', icon: Layers, title: 'Flashcard', text: 'Balik kartu, tandai yang sudah hafal', ready: chapter.hasCards, go: () => nav(`${base}/flashcard/${chapter.id}`) },
     { key: 'soal', tone: 'mint', icon: PlayCircle, title: 'Latihan soal', text: `${chapter.answered}/${chapter.total} soal dikerjakan`, ready: chapter.total > 0, go: () => { onClose(); onPractice(chapter); } },
   ];
@@ -326,7 +327,6 @@ export default function SubjectDetail() {
   const [searchParams, setSearchParams] = useSearchParams();
   const campusOnly = searchParams.get('kampus') === '1';
   const { data, error, loading } = useApi(`subjects/${slug}${campusOnly ? '?campusOnly=1' : ''}`);
-  const videos = useVideos(campusOnly ? '' : data?.subject?.id);
   const [practice, setPractice] = useState(null);
   const [choice, setChoice] = useState(null);
   const [sim, setSim] = useState(false);
@@ -356,18 +356,18 @@ export default function SubjectDetail() {
   const total = withQ.reduce((a, c) => a + c.total, 0);
   const answered = withQ.reduce((a, c) => a + c.answered, 0);
   const pct = total ? Math.round((answered / total) * 100) : 0;
-  const noted = numbered.filter((c) => c.hasNotes);
+  const noted = numbered.filter((c) => c.hasNotes || c.hasVideo);
   // Materi hanya ada untuk bank soal umum (bukan "Soal kampusmu"). Bila belum ada satu pun catatan,
-  // BAB langsung membuka pengaturan latihan seperti sebelumnya.
+  // BAB langsung membuka pengaturan latihan seperti sebelumnya. Video BAB tampil di halaman materinya, jadi dihitung materi.
   const withMateri = !campusOnly && noted.length > 0;
   // BAB yang sudah bisa dibuka (punya materi atau soal) di daftar utama; sisanya "segera hadir".
-  const ready = numbered.filter((c) => c.total > 0 || (withMateri && (c.hasNotes || c.hasCards)));
+  const ready = numbered.filter((c) => c.total > 0 || (withMateri && (c.hasNotes || c.hasCards || c.hasVideo)));
   const soon = numbered.filter((c) => !ready.includes(c));
   // Saring BAB menurut yang tersedia; disimpan di alamat supaya bertahan saat kembali dari materi atau kuis.
   const show = ['materi', 'soal'].includes(searchParams.get('ada')) ? searchParams.get('ada') : 'semua';
   const setShow = (v) => setSearchParams((p) => { const n = new URLSearchParams(p); if (v === 'semua') n.delete('ada'); else n.set('ada', v); return n; }, { replace: true });
   const canFilter = withMateri && withQ.length > 0 && withQ.length < ready.length;
-  const listed = !canFilter || show === 'semua' ? ready : ready.filter((c) => (show === 'soal' ? c.total > 0 : c.hasNotes));
+  const listed = !canFilter || show === 'semua' ? ready : ready.filter((c) => (show === 'soal' ? c.total > 0 : noted.includes(c)));
   const pick = (c) => (withMateri ? setChoice(c) : c.total > 0 && setPractice(c));
 
   return (
@@ -469,7 +469,8 @@ export default function SubjectDetail() {
         )}
       </section>
 
-      <SubjectVideos videos={videos} chapters={chapters} />
+      {/* Video per BAB ada di halaman materi BAB. Di sini hanya video yang berlaku untuk seluruh mata kuliah. */}
+      <VideoSection videos={data.videos} place={s.name} title="Video mata kuliah ini" />
 
       {data.packages.length > 0 && (
         <section id="paket" aria-labelledby="paket-title">

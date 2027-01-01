@@ -1,6 +1,6 @@
 import { SHOW_ATLAS } from '@/lib/visibility';
 import clsx from 'clsx';
-import { Activity, FlaskConical, ArrowLeft, BookMarked, Menu, Crosshair, FileQuestion, Flag, Inbox, LayoutDashboard, Megaphone, MessageCircle, Package, Settings, Stethoscope, Users } from 'lucide-react';
+import { Activity, FlaskConical, ArrowLeft, BookMarked, Clapperboard, Menu, Crosshair, FileQuestion, Flag, Inbox, LayoutDashboard, Megaphone, MessageCircle, Package, Settings, Stethoscope, Users } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import Logo from '@/components/Logo';
@@ -22,6 +22,7 @@ export const ADMIN_GROUPS = [
     ...(SHOW_ATLAS ? [{ to: '/admin/anatomy', label: 'Human Anatomy', icon: Stethoscope }] : []),
     { to: '/admin/soal', label: 'Edit Soal', icon: FileQuestion },
     { to: '/admin/mata-kuliah', label: 'Mata kuliah & BAB', icon: BookMarked },
+    { to: '/admin/video', label: 'Video pembelajaran', icon: Clapperboard },
     { to: '/admin/paket', label: 'Paket simulasi', icon: Package },
     { to: '/admin/simulasi', label: 'Simulasi Dokter', icon: Stethoscope },
     { to: '/admin/drilling', label: 'Drilling', icon: Crosshair },

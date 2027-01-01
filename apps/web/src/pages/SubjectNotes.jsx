@@ -8,6 +8,7 @@ import Mascot from '@/components/Mascot';
 import MascotTip, { useMascotsOn } from '@/components/MascotTip';
 import RichContent from '@/components/RichContent';
 import { ErrorState, PageLoader } from '@/components/ui';
+import VideoSection from '@/features/video/VideoSection';
 import { fmtDateTime } from '@/lib/time';
 import { toneClass } from '@/lib/tone';
 import { useApi } from '@/lib/useApi';
@@ -48,6 +49,9 @@ export default function SubjectNotes() {
   const cards = doc ? doc.cards.length : 0;
   const sections = doc ? doc.sections.filter((s) => s.kind === 'isi' || s.kind === 'klinis').length : 0;
 
+  const film = data.videos?.length > 0;
+  const video = film && <VideoSection key={chapter.id} videos={data.videos} place={subject.name} notesId={content ? 'mulai' : undefined} />;
+
   const backLink = <Link to={back} className="inline-flex min-h-9 items-center gap-1.5 text-sm font-semibold text-brand hover:underline"><ArrowLeft size={16} aria-hidden /> {subject.name}</Link>;
 
   // Catatan lama (tanpa penanda materi:v2): tampilan sederhana seperti sebelumnya.
@@ -60,8 +64,11 @@ export default function SubjectNotes() {
           <h1 className="page-title">{chapter.title}</h1>
           {updated && <p className="meta">Diperbarui {fmtDateTime(updated)}</p>}
         </header>
-        <div className="card p-5 sm:p-8"><RichContent value={content} className="max-w-[70ch]" marks /></div>
-        <MascotTip mascot="kila" mood="happy" size={56}>Sudah selesai membaca? Uji pemahamanmu dengan latihan soal BAB ini, pembahasannya muncul per soal.</MascotTip>
+        {video}
+        {content
+          ? <div id="mulai" className="card scroll-mt-24 p-5 sm:p-8"><RichContent value={content} className="max-w-[70ch]" marks /></div>
+          : <p className="card p-5 text-ink-muted">Catatan BAB ini sedang disiapkan. Videonya sudah bisa kamu tonton.</p>}
+        <MascotTip mascot="kila" mood="happy" size={56}>Sudah selesai? Uji pemahamanmu dengan latihan soal BAB ini, pembahasannya muncul per soal.</MascotTip>
         <div className="flex flex-wrap gap-2">
           <PracticeLink to={practice} ok={hasPractice} />
         </div>
@@ -74,7 +81,7 @@ export default function SubjectNotes() {
     <article className={`${toneClass(subject.slug)} mx-auto max-w-6xl space-y-6 pb-[calc(6rem+var(--sab))] lg:pb-12`}>
       {backLink}
 
-      <header className="notes-hero tone-surface card-chunky">
+      <header className={`notes-hero tone-surface card-chunky${film ? ' is-brief' : ''}`}>
         <div className="notes-hero-grid">
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
@@ -87,14 +94,22 @@ export default function SubjectNotes() {
               <span><Layers size={15} aria-hidden /> {sections} bagian</span>
               {doc.figures > 0 && <span><Images size={15} aria-hidden /> {doc.figures} gambar</span>}
             </p>
-            <div className="notes-hero-cta">
-              <a href="#mulai" className="btn btn-primary btn-press px-5"><BookOpen size={18} aria-hidden /> Mulai membaca</a>
-              {cards > 0 && <Link className="btn btn-secondary" to={cardsTo}><Layers size={18} aria-hidden /> Flashcard</Link>}
-              <PracticeLink to={practice} ok={hasPractice} secondary />
-            </div>
-            {updated && <p className="meta mt-3">Diperbarui {fmtDateTime(updated)}</p>}
+            {!film && (
+              <div className="notes-hero-cta">
+                <a href="#mulai" className="btn btn-primary btn-press px-5"><BookOpen size={18} aria-hidden /> Mulai membaca</a>
+                {cards > 0 && <Link className="btn btn-secondary" to={cardsTo}><Layers size={18} aria-hidden /> Flashcard</Link>}
+                <PracticeLink to={practice} ok={hasPractice} secondary />
+              </div>
+            )}
+            {updated && !film && <p className="meta mt-3">Diperbarui {fmtDateTime(updated)}</p>}
           </div>
-          {mascots && (
+          {film && (cards > 0 || hasPractice) && (
+            <div className="notes-hero-cta">
+              {cards > 0 && <Link className="btn btn-secondary" to={cardsTo}><Layers size={18} aria-hidden /> Flashcard</Link>}
+              {hasPractice && <PracticeLink to={practice} ok secondary />}
+            </div>
+          )}
+          {mascots && !film && (
             <div className="notes-hero-art" aria-hidden>
               <Mascot name="kori" mood="wave" size={132} label="" />
               <p className="hand">baca pelan-pelan,<br />nanti kita uji ya!</p>
@@ -102,6 +117,8 @@ export default function SubjectNotes() {
           )}
         </div>
       </header>
+
+      {video}
 
       <div id="mulai" className="scroll-mt-24" />
       <NotesView doc={doc} chapterKey={chapter.id} />

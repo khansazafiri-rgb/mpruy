@@ -7,6 +7,7 @@ import Illustration from '@/components/Illustration';
 import { Alert, PageLoader, ProgressBar } from '@/components/ui';
 import { useApi } from '@/lib/useApi';
 import { fmtDate, fmtDateTime } from '@/lib/time';
+import VideoProgress from '@/features/progress/VideoProgress';
 import ProgressTop from '@/features/progress/ProgressTop';
 import Achievements from '@/features/achievements/Achievements';
 import { toneClass } from '@/lib/tone';
@@ -44,7 +45,7 @@ export default function Progress() {
   if (error) return <Alert>{error.message}</Alert>;
 
   // Mata kuliah yang belum disentuh dilipat supaya daftarnya tidak penuh angka nol.
-  const touched = data.subjects.filter((s) => s.answered > 0 || s.studying);
+  const touched = data.subjects.filter((s) => s.answered > 0 || s.studying || s.videos?.done > 0);
   const rows = every || !touched.length ? data.subjects : touched;
   const scores = data.scores.map((s, i) => ({ ...s, n: i + 1 }));
 
@@ -60,6 +61,8 @@ export default function Progress() {
         </section>
       )}
 
+      <VideoProgress videos={data.videos} />
+
       <section>
         <h2 className="section-title mb-3">Per mata kuliah</h2>
         <div className="card divide-y divide-line">
@@ -67,7 +70,7 @@ export default function Progress() {
             <Link key={s.id} to={`/mata-kuliah/${s.slug}`} className="grid gap-2 p-4 hover:bg-brand-soft/40 sm:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)_7rem_8rem] sm:items-center sm:gap-5">
               <p className="flex items-center gap-3 font-semibold"><span className={`progress-thumb sticker-tone ${toneClass(s.slug)}`} aria-hidden><Illustration subject={s} className="h-full w-full" /></span><span className="min-w-0">{s.name}{s.studying && <span className="ml-2 chip bg-gold-soft text-[#6b4f00]">Sedang dipelajari</span>}</span></p>
               <div>
-                <p className="mb-1 text-[13px] text-ink-muted">BAB tuntas {s.chaptersDone}/{s.chaptersWithQuestions}</p>
+                <p className="mb-1 text-[13px] text-ink-muted">BAB tuntas {s.chaptersDone}/{s.chaptersWithQuestions}{s.videos && ` · Video ${s.videos.done}/${s.videos.total}`}</p>
                 <ProgressBar value={s.chaptersDone} max={s.chaptersWithQuestions || 1} color="bg-forest" className="!h-2" label={`BAB tuntas ${s.name}`} />
               </div>
               <p className="text-sm"><span className="text-ink-muted">Dikerjakan</span> <b>{s.answered}</b></p>

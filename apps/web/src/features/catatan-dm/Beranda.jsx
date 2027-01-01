@@ -8,8 +8,9 @@ import Illustration from '@/components/Illustration';
 import Mascot from '@/components/Mascot';
 import MascotTip, { useMascotsOn } from '@/components/MascotTip';
 import { EmptyState, ErrorState, PageLoader, ProgressBar, Segmented } from '@/components/ui';
+import { VideoMark } from '@/features/video/VideoSection';
 import { toneClass } from '@/lib/tone';
-import { DM, butirKey, dmAct, useDmIndex, useProgres } from './dmApi';
+import { DM, butirKey, dmAct, useDmIndex, useDmVideoMarks, useProgres } from './dmApi';
 import { KELOMPOK, artOf, butirSkdi, statusKompetensi, targetKompetensi, tingkatBaku, urutButir } from './skdi';
 
 const jml = (a, f) => a.reduce((n, x) => n + f(x), 0);
@@ -164,7 +165,8 @@ export function StaseList() {
 // ---------------------------------------------------------------------------
 // Satu stase: bab penyakit dan bab keterampilan
 // ---------------------------------------------------------------------------
-function BabCard({ b, p }) {
+function BabCard({ b, p, video }) {
+  const videoN = b.butir.filter((x) => video.ada.has(x.id)).length;
   const paham = b.butir.filter((x) => p.paham[butirKey(b.id, x.id)]).length;
   const capai = b.butir.filter((x) => statusButir(p, b.id, x, b.jenis) === 'tercapai').length;
   const gawat = b.butir.filter((x) => x.gawat).length;
@@ -174,7 +176,7 @@ function BabCard({ b, p }) {
         <span className="pa-chap-no">{String(b.no).padStart(2, '0')}</span>
         <span className="min-w-0 flex-1">
           <b className="card-title block">{b.judul}</b>
-          <span className="meta pa-chap-stats">{b.butir.length} {b.jenis === 'keterampilan' ? 'keterampilan' : 'penyakit'}{gawat ? ` · ${gawat} gawat darurat` : ''}</span>
+          <span className="meta pa-chap-stats">{b.butir.length} {b.jenis === 'keterampilan' ? 'keterampilan' : 'penyakit'}{gawat ? ` · ${gawat} gawat darurat` : ''}{videoN ? ` · ${videoN} video` : ''}</span>
           <span className="dm-babcard-prog">
             <ProgressBar value={paham} max={b.butir.length || 1} className="!h-1.5 flex-1" label={`Progres ${b.judul}`} />
             <span className="meta">{paham} paham · {capai} kompeten</span>
@@ -189,6 +191,7 @@ function BabCard({ b, p }) {
 export function StasePage() {
   const { kode } = useParams();
   const { data, error, loading, reload } = useDmIndex();
+  const video = useDmVideoMarks();
   const p = useProgres();
   if (loading) return <PageLoader />;
   if (error) return <ErrorState onRetry={reload}>{error.message}</ErrorState>;
@@ -216,7 +219,7 @@ export function StasePage() {
       {grup.map((g) => (
         <section key={g.j} className="dm-stase-grup" aria-labelledby={`g-${g.j}`}>
           <h2 id={`g-${g.j}`} className="section-title">{g.t}</h2>
-          <ul className="pa-chap-grid dm-babgrid2">{g.bab.map((b) => <BabCard key={b.id} b={b} p={p} />)}</ul>
+          <ul className="pa-chap-grid dm-babgrid2">{g.bab.map((b) => <BabCard key={b.id} b={b} p={p} video={video} />)}</ul>
         </section>
       ))}
     </div>
@@ -228,7 +231,7 @@ export function StasePage() {
 // ---------------------------------------------------------------------------
 const STATUS_IC = { tercapai: 'Tercapai', sebagian: 'Sebagian', belum: 'Belum' };
 
-function SkdiRow({ u, p }) {
+function SkdiRow({ u, p, video }) {
   const st = u.lokasi.map((l) => statusButir(p, l.bab, { ...u, id: l.id }, u.jenis));
   const status = st.includes('tercapai') ? 'tercapai' : st.includes('sebagian') ? 'sebagian' : 'belum';
   const l = u.lokasi[0];
@@ -238,6 +241,7 @@ function SkdiRow({ u, p }) {
       <Link to={`${DM}/${l.bab}/${l.id}`} className={clsx('dm-skdi-row', `is-${status}`)}>
         <span className="dm-skdi-ck" title={STATUS_IC[status]} aria-label={`Kompetensi: ${STATUS_IC[status]}`}>{status === 'tercapai' ? <Check size={15} aria-hidden /> : status === 'sebagian' ? '½' : ''}</span>
         <span className="dm-skdi-t">{u.judul}</span>
+        {u.lokasi.some((x) => video.ada.has(x.id)) && <VideoMark done={u.lokasi.some((x) => video.selesai.has(x.id))} />}
         <span className="dm-skdi-chips">
           {u.gawat && <span className="chip chip-danger"><Siren size={12} aria-hidden /> Gawat</span>}
           {stase.map((k) => <span key={k} className="chip">{k}</span>)}
@@ -247,7 +251,7 @@ function SkdiRow({ u, p }) {
   );
 }
 
-function Kelompok({ k, items, p, buka }) {
+function Kelompok({ k, items, p, buka, video }) {
   const sistem = useMemo(() => {
     const m = new Map();
     items.forEach((u) => { const s = u.sistem && !/^\(|^$/.test(u.sistem) ? u.sistem : 'Lain-lain'; if (!m.has(s)) m.set(s, []); m.get(s).push(u); });
@@ -271,7 +275,7 @@ function Kelompok({ k, items, p, buka }) {
         {sistem.map(([s, arr], i) => (
           <details key={s} className="dm-sistem" open={buka && i < 2}>
             <summary><span>{s}</span><span className="meta">{arr.length}</span></summary>
-            <ul className="dm-skdi-list">{arr.map((u) => <SkdiRow key={`${u.skdi}|${u.judul}`} u={u} p={p} />)}</ul>
+            <ul className="dm-skdi-list">{arr.map((u) => <SkdiRow key={`${u.skdi}|${u.judul}`} u={u} p={p} video={video} />)}</ul>
           </details>
         ))}
       </div>
@@ -282,6 +286,7 @@ function Kelompok({ k, items, p, buka }) {
 export function SkdiPage() {
   const { data, error, loading, reload } = useDmIndex();
   const p = useProgres();
+  const video = useDmVideoMarks();
   const [jenis, setJenis] = useState('penyakit');
   const [saring, setSaring] = useState('semua');
   const all = useMemo(() => (data ? butirSkdi(data) : []), [data]);
@@ -314,7 +319,7 @@ export function SkdiPage() {
         </div>
       </div>
       {grup.length === 0 && <EmptyState icon={Check} mascot="nilo" title="Semua sudah tercapai">Hebat! Ganti saringan ke Semua untuk mengulang.</EmptyState>}
-      {grup.map((g, i) => <Kelompok key={g.k.t || 'x'} k={g.k} items={g.items} p={p} buka={i === 0} />)}
+      {grup.map((g, i) => <Kelompok key={g.k.t || 'x'} k={g.k} items={g.items} p={p} buka={i === 0} video={video} />)}
     </div>
   );
 }

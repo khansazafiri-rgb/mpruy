@@ -4,7 +4,7 @@ import '@/styles/cards.css';
 import '@/styles/catatan-pa.css';
 import '@/styles/catatan-dm.css';
 import Entry from './Entry';
-import { BabPage, Cakupan, Cari, KartuDek, KartuIndex } from './Pages';
+import { BabPage, ButirLink, Cakupan, Cari, KartuDek, KartuIndex } from './Pages';
 import { Hub, SkdiPage, StaseList, StasePage } from './Beranda';
 import { DM } from './dmApi';
 
@@ -21,6 +21,7 @@ export default function CatatanDm() {
         <Route path="kartu" element={<KartuIndex />} />
         <Route path="kartu/:bab" element={<KartuDek />} />
         <Route path="kartu/:bab/:butir" element={<KartuDek />} />
+        <Route path="butir/:butir" element={<ButirLink />} />
         <Route path=":bab" element={<BabPage />} />
         <Route path=":bab/:butir" element={<Entry />} />
         <Route path="*" element={<Navigate to={DM} replace />} />
