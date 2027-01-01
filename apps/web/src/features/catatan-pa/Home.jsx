@@ -6,6 +6,7 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import MascotTip from '@/components/MascotTip';
 import { CardSkeleton, ErrorState, ProgressBar } from '@/components/ui';
+import { praktikumVideoBoleh } from '@/lib/visibility';
 import { useProgress, usePaIndex, useSubject } from './paApi';
 import { UJIAN } from './paBase';
 import { tt } from './paText';
@@ -30,7 +31,7 @@ export default function Home() {
   const [q, setQ] = useState('');
   const bab = data?.bab || [];
   const totalSoal = bab.reduce((s, b) => s + b.jumlahSoal, 0) + (data?.farmakologi?.jumlahSoal || 0);
-  const MODES = modesOf(S, { bab: bab.length, soal: totalSoal, kartu: bab.reduce((s, b) => s + (b.jumlahKartu || 0), 0), prak: (data?.praktikum || []).length, pv: (data?.praktikumVideo || []).length });
+  const MODES = modesOf(S, { bab: bab.length, soal: totalSoal, kartu: bab.reduce((s, b) => s + (b.jumlahKartu || 0), 0), prak: (data?.praktikum || []).length, pv: (data?.praktikumVideo || []).filter((m) => praktikumVideoBoleh(m.id)).length });
   return (
     <div className="pa-home">
       <header className="page-head">

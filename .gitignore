@@ -25,6 +25,9 @@ __pycache__/
 # Local Anatomy integration QA build
 apps/web/dist-anatomy-preview/
 
+# Build uji coba pemutar Praktikum (npm run build:uji-praktikum)
+apps/web/dist-uji/
+
 # Licensing quarantine: originals kept only in non-public local development storage
 local-data/
 apps/pocketbase/pb_data_*/

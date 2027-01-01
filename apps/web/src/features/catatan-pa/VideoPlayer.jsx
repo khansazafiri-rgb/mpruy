@@ -7,6 +7,9 @@
 //   • Pratinjau memakai sprite + WebVTT (thumbs.jpg/thumbs.vtt) yang diunduh SEKALI (saat pertama dibutuhkan), bukan seek video.
 //     Bila berkas itu tidak ada atau gagal dimuat, yang tampil hanya cap waktu; putar dan seek tetap jalan.
 //   • crossOrigin="anonymous": di aplikasi HP server beda origin; tanpa ini subtitle ditolak (pelajaran dari pemutar sebelumnya).
+// Tata letak: kontrol berupa kapsul mengambang (gaya pemutar Safari) di BAWAH gambar, bukan menimpanya. Video praktikum punya
+// teks yang menyatu dengan gambar di tepi bawah. Di layar penuh kapsul tetap punya tempat sendiri dan hanya memudar.
+// Karena teks sudah ada di gambar, subtitle .vtt MATI sejak awal (kalau menyala jadi dobel); tombol Teks menyalakannya.
 import { Captions, Maximize, Minimize, Pause, Play, Volume2, VolumeX } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { tt } from './paText';
@@ -39,7 +42,7 @@ export default function VideoPlayer({ src, poster, subtitle, thumbs, thumbsVtt, 
   const [muted, setMuted] = useState(false);
   const [vol, setVol] = useState(1);
   const [rate, setRate] = useState(1);
-  const [cc, setCc] = useState(!!subtitle);
+  const [cc, setCc] = useState(false);
   const [isFs, setIsFs] = useState(false);
   const [awake, setAwake] = useState(false);
   const [dragging, setDragging] = useState(false);
@@ -72,6 +75,15 @@ export default function VideoPlayer({ src, poster, subtitle, thumbs, thumbsVtt, 
     document.addEventListener('webkitfullscreenchange', on);
     return () => { document.removeEventListener('fullscreenchange', on); document.removeEventListener('webkitfullscreenchange', on); };
   }, []);
+
+  // Teks bisa juga dinyalakan dari luar (menu layar penuh iPhone, setelan aksesibilitas Safari): tombol Teks mengikuti.
+  useEffect(() => {
+    const list = videoRef.current?.textTracks;
+    if (!list?.addEventListener) return undefined;
+    const on = () => setCc(list[0]?.mode === 'showing');
+    list.addEventListener('change', on);
+    return () => list.removeEventListener('change', on);
+  }, [videoRef, subtitle]);
 
   // ---- sprite + WebVTT: diunduh sekali, saat pratinjau pertama kali dibutuhkan ----
   const loadThumbs = () => {
@@ -113,9 +125,12 @@ export default function VideoPlayer({ src, poster, subtitle, thumbs, thumbsVtt, 
     const el = stageRef.current;
     const v = video();
     if (fsElement()) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
-    if (el?.requestFullscreen) el.requestFullscreen().catch(() => {});
-    else if (el?.webkitRequestFullscreen) el.webkitRequestFullscreen();
-    else if (v?.webkitEnterFullscreen) v.webkitEnterFullscreen(); // iPhone: hanya layar penuh bawaan
+    // iPhone (Safari maupun WKWebView aplikasi): layar penuh elemen tidak ada atau dimatikan -> layar penuh bawaan <video>.
+    const allowed = document.fullscreenEnabled || document.webkitFullscreenEnabled;
+    const builtIn = () => { try { v?.webkitEnterFullscreen?.(); } catch { /* metadata belum dimuat: putar dulu, lalu coba lagi */ } };
+    if (allowed && el?.requestFullscreen) el.requestFullscreen().catch(builtIn);
+    else if (allowed && el?.webkitRequestFullscreen) el.webkitRequestFullscreen();
+    else builtIn();
   };
 
   // ---- garis waktu ----
@@ -184,17 +199,19 @@ export default function VideoPlayer({ src, poster, subtitle, thumbs, thumbsVtt, 
   const sheetOk = !!sheet && !sheet.off;
   const cue = sheetOk && prev ? cueAt(sheet.cues, prev.t) : null;
   const boxW = cue ? THUMB_W : STAMP_W;
-  const ctlOn = !playing || awake || dragging;
+  const ctlOn = !isFs || !playing || awake || dragging; // di dalam halaman bilah selalu tampil
 
   return (
     <div ref={stageRef} className={`pv-vp${isFs ? ' is-fs' : ''}`} tabIndex={0} role="group" aria-label={`${tt('Pemutar video')}: ${title}`}
       onPointerMove={wake} onPointerDown={wake} onPointerLeave={(e) => { if (e.pointerType === 'mouse' && !drag.current) setAwake(false); }} onKeyDown={onStageKey}>
-      <video ref={videoRef} className="pv-video" src={src} crossOrigin="anonymous" playsInline preload="metadata" poster={poster} aria-label={title} onClick={toggle} onError={onError}
-        onPlay={sync} onPause={sync} onEnded={sync} onTimeUpdate={sync} onLoadedMetadata={sync} onDurationChange={sync} onProgress={sync} onSeeked={sync} onVolumeChange={sync} onRateChange={sync}>
-        {subtitle && <track kind="subtitles" srcLang="id" label="Indonesia" src={subtitle} default />}
-        {tt('Peramban kamu tidak mendukung pemutar video.')}
-      </video>
-      {!playing && <button type="button" className="pv-big" aria-label={tt('Putar video')} onClick={toggle}><Play size={28} aria-hidden /></button>}
+      <div className="pv-screen">
+        <video ref={videoRef} className="pv-video" src={src} crossOrigin="anonymous" playsInline preload="metadata" poster={poster} aria-label={title} onClick={toggle} onError={onError}
+          onPlay={sync} onPause={sync} onEnded={sync} onTimeUpdate={sync} onLoadedMetadata={sync} onDurationChange={sync} onProgress={sync} onSeeked={sync} onVolumeChange={sync} onRateChange={sync}>
+          {subtitle && <track kind="subtitles" srcLang="id" label="Indonesia" src={subtitle} />}
+          {tt('Peramban kamu tidak mendukung pemutar video.')}
+        </video>
+        {!playing && <button type="button" className="pv-big" aria-label={tt('Putar video')} onClick={toggle}><Play size={28} aria-hidden /></button>}
+      </div>
       <div ref={ctlRef} className={`pv-ctl${ctlOn ? ' is-on' : ''}`}>
         {prev && (
           <div className="pv-prev" style={{ left: previewCenter(prev.x, boxW, prev.w) }} aria-hidden="true" data-testid="pv-preview">
@@ -204,7 +221,7 @@ export default function VideoPlayer({ src, poster, subtitle, thumbs, thumbsVtt, 
         )}
         <div className="pv-bar">
           <button type="button" className="pv-btn" onClick={toggle} aria-label={playing ? tt('Jeda') : tt('Putar')}>{playing ? <Pause size={20} aria-hidden /> : <Play size={20} aria-hidden />}</button>
-          <span className="pv-time">{formatDetik(shown)} / {formatDetik(dur)}</span>
+          <span className="pv-time">{formatDetik(shown)}</span>
           <div ref={trackRef} className={`pv-track${dragging ? ' is-drag' : ''}`} role="slider" tabIndex={0} aria-label={tt('Posisi video')}
             aria-valuemin={0} aria-valuemax={Math.round(dur)} aria-valuenow={Math.round(shown)} aria-valuetext={`${formatDetik(shown)} ${tt('dari')} ${formatDetik(dur)}`}
             onPointerEnter={onTrackEnter} onPointerMove={onTrackMove} onPointerLeave={onTrackLeave} onPointerDown={onTrackDown}
@@ -216,6 +233,7 @@ export default function VideoPlayer({ src, poster, subtitle, thumbs, thumbsVtt, 
               <b className="pv-knob" style={{ left: `${pct(shown)}%` }} />
             </div>
           </div>
+          <span className="pv-time">{formatDetik(dur)}</span>
           <button type="button" className="pv-btn pv-mute" onClick={toggleMute} aria-label={muted ? tt('Suarakan') : tt('Bisukan')} aria-pressed={muted}>{muted ? <VolumeX size={20} aria-hidden /> : <Volume2 size={20} aria-hidden />}</button>
           <input type="range" className="pv-vol" min="0" max="1" step="0.05" value={muted ? 0 : vol} aria-label={tt('Volume')}
             onChange={(e) => { const v = video(); if (!v) return; const n = Number(e.target.value); v.volume = n; v.muted = n === 0; }} />

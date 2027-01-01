@@ -10,6 +10,7 @@ import { OptionList } from '@/components/QuestionView';
 import RichContent from '@/components/RichContent';
 import { EmptyState, ErrorState, PageLoader, ProgressBar } from '@/components/ui';
 import { useApi } from '@/lib/useApi';
+import { PRAKTIKUM_UJI, praktikumVideoBoleh } from '@/lib/visibility';
 import { DataTable, Figure, Kotak, Rich } from './Blocks';
 import Visual from './Visuals';
 import { mkUrl, usePaIndex, useProgress, useSubject } from './paApi';
@@ -29,7 +30,7 @@ export function PraktikumVideoList() {
   const { data, error, loading, reload } = useApi(withLang(`catatan/${S.mk}/praktikum-video`, lang));
   if (loading) return <PageLoader />;
   if (error) return <ErrorState onRetry={reload}>{error.message}</ErrorState>;
-  const list = data?.modul || [];
+  const list = (data?.modul || []).filter((m) => praktikumVideoBoleh(m.id));
   return (
     <div className="pa-home">
       <header className="page-head">
@@ -72,11 +73,35 @@ export function PraktikumVideoList() {
 }
 
 // ---- Pemutar video ----
+// Hanya ada di build `--mode uji-praktikum`: memaksa pratinjau garis waktu gagal (alamat berkas yang tidak ada -> 404 sungguhan),
+// supaya cadangan "cap waktu saja" bisa diuji di HP tanpa alat pengembang. Di build biasa tidak ikut sama sekali.
+const UJI_PRATINJAU = [['normal', 'Normal'], ['sprite', 'Gambar gagal'], ['vtt', 'VTT gagal']];
+const rusak = (url) => url.replace(/\/thumbs\.(jpg|vtt)/, '/thumbs-uji-hilang.$1');
+
+function PanelUji({ pilihan, onPilih, adaThumbs }) {
+  const elemen = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+  return (
+    <div className="pv-uji" data-testid="pv-uji">
+      <b>Build uji</b>
+      <span>Layar penuh: {elemen ? 'kontrol MedCoel' : 'bawaan iOS'} · Thumbnail dari server: {adaThumbs ? 'ada' : 'tidak ada'}</span>
+      <div role="group" aria-label="Uji pratinjau">
+        {UJI_PRATINJAU.map(([k, label]) => <button key={k} type="button" className="chip" aria-pressed={pilihan === k} onClick={() => onPilih(k)}>{label}</button>)}
+      </div>
+    </div>
+  );
+}
+
 function Player({ modul, videoRef, onReload }) {
   const { mk } = useSubject();
   const m = modul.media || {};
   const [failed, setFailed] = useState(false);
+  const [uji, setUji] = useState('normal');
   useEffect(() => { setFailed(false); }, [m.video]);
+  const adaThumbs = !!(m.thumbs && m.thumbsVtt);
+  let thumbs = adaThumbs ? mkUrl(mk, m.thumbs) : undefined;
+  let thumbsVtt = adaThumbs ? mkUrl(mk, m.thumbsVtt) : undefined;
+  if (PRAKTIKUM_UJI && adaThumbs && uji === 'sprite') thumbs = rusak(thumbs);
+  if (PRAKTIKUM_UJI && adaThumbs && uji === 'vtt') thumbsVtt = rusak(thumbsVtt);
   return (
     <div className="pv-player">
       <div className="pv-stage">
@@ -88,12 +113,13 @@ function Player({ modul, videoRef, onReload }) {
           </div>
         ) : (
           // key = alamat bertoken: muat ulang data (token baru) memasang ulang pemutar
-          <VideoPlayer key={m.video} src={mkUrl(mk, m.video)} poster={m.poster ? mkUrl(mk, m.poster) : undefined} subtitle={m.subtitle ? mkUrl(mk, m.subtitle) : undefined}
-            thumbs={m.thumbs && m.thumbsVtt ? mkUrl(mk, m.thumbs) : undefined} thumbsVtt={m.thumbs && m.thumbsVtt ? mkUrl(mk, m.thumbsVtt) : undefined}
+          <VideoPlayer key={`${m.video}|${uji}`} src={mkUrl(mk, m.video)} poster={m.poster ? mkUrl(mk, m.poster) : undefined} subtitle={m.subtitle ? mkUrl(mk, m.subtitle) : undefined}
+            thumbs={thumbs} thumbsVtt={thumbsVtt}
             durasi={modul.video.durasiDetik} title={`${tt('Video praktikum')}: ${modul.judul}`} videoRef={videoRef} onError={() => setFailed(true)} />
         )}
       </div>
       <p className="meta pv-player-note"><Clock size={13} aria-hidden /> {formatDetik(modul.video.durasiDetik)} · {tt('Ketuk tombol "Putar dari" pada materi untuk melompat ke bagian video yang dibahas.')}</p>
+      {PRAKTIKUM_UJI && <PanelUji pilihan={uji} onPilih={setUji} adaThumbs={adaThumbs} />}
     </div>
   );
 }
@@ -263,7 +289,7 @@ export function PraktikumVideoModul() {
   const prog = useProgress();
   const videoRef = useRef(null);
   const { data, error, reload } = useApi(withLang(`catatan/${S.mk}/praktikum-video/${id}`, lang));
-  if (error?.status === 404) {
+  if (error?.status === 404 || !praktikumVideoBoleh(id)) {
     return <EmptyState icon={Clapperboard} title={tt('Modul praktikum tidak ditemukan')} action={<Link to={`${S.base}/praktikum`} className="btn-primary">{tt('Semua praktikum')}</Link>}>{tt('Modul ini belum ada atau sudah dipindahkan.')}</EmptyState>;
   }
   if (error) return <ErrorState onRetry={reload}>{error.message || tt('Modul belum bisa dimuat.')}</ErrorState>;
