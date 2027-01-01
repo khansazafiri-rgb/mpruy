@@ -558,7 +558,47 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pv-nav-chip:hover { border-color: rgb(var(--brand)); color: rgb(var(--brand-dark)); }
 .pv-player { display: grid; gap: 8px; max-width: 56rem; }
 .pv-stage { position: relative; aspect-ratio: 16 / 9; width: 100%; border-radius: 16px; overflow: hidden; background: #0b1b1a; border: 1.5px solid rgb(var(--line)); box-shadow: 0 2px 0 rgb(var(--line)); }
-.pv-video { display: block; width: 100%; height: 100%; background: #000; object-fit: contain; }
+.pv-video { display: block; width: 100%; height: 100%; background: #000; object-fit: contain; cursor: pointer; }
+/* Pemutar video buatan sendiri (VideoPlayer.jsx): bilah kontrol minimal mengambang di bawah video; pratinjau garis waktu di atas kursor. */
+.pv-vp { position: relative; width: 100%; height: 100%; outline: none; user-select: none; -webkit-user-select: none; background: #000; }
+.pv-vp:focus-visible { box-shadow: inset 0 0 0 3px rgb(var(--brand) / .6); }
+.pv-vp:fullscreen { width: 100%; height: 100%; }
+.pv-vp:-webkit-full-screen { width: 100%; height: 100%; }
+.pv-big { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 64px; height: 64px; border: 0; border-radius: 50%; background: rgb(11 27 26 / .62); color: #fff; cursor: pointer; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.pv-big:hover { background: rgb(11 27 26 / .8); }
+.pv-ctl { position: absolute; left: 8px; right: 8px; bottom: 8px; opacity: 0; transform: translateY(4px); pointer-events: none; transition: opacity .18s ease, transform .18s ease; }
+.pv-ctl.is-on, .pv-ctl:has(:focus-visible) { opacity: 1; transform: none; pointer-events: auto; }
+.pv-bar { display: flex; align-items: center; gap: 2px; padding: 0 8px 0 4px; border-radius: 14px; background: rgb(11 27 26 / .74); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: #fff; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.pv-btn { display: grid; place-items: center; flex-shrink: 0; min-width: 40px; height: 40px; padding: 0 4px; border: 0; border-radius: 10px; background: none; color: inherit; font: inherit; cursor: pointer; }
+.pv-btn:hover { background: rgb(255 255 255 / .14); }
+.pv-btn:focus-visible, .pv-vol:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+.pv-off { opacity: .5; }
+.pv-time { flex-shrink: 0; padding: 0 6px; white-space: nowrap; }
+.pv-track { position: relative; flex: 1; min-width: 56px; height: 40px; display: flex; align-items: center; cursor: pointer; touch-action: none; outline: none; }
+.pv-rail { position: relative; width: 100%; height: 4px; border-radius: 99px; background: rgb(255 255 255 / .24); transition: height .12s ease; }
+.pv-track:hover .pv-rail, .pv-track.is-drag .pv-rail, .pv-track:focus-visible .pv-rail { height: 6px; }
+.pv-track:focus-visible { outline: 2px solid #fff; outline-offset: 2px; border-radius: 6px; }
+.pv-buf, .pv-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: inherit; }
+.pv-buf { background: rgb(255 255 255 / .34); }
+.pv-fill { background: rgb(var(--brand)); transition: width .25s linear; }
+.pv-track.is-drag .pv-fill { transition: none; }
+.pv-knob { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: #fff; box-shadow: 0 1px 4px rgb(0 0 0 / .4); transform: scale(0); transition: transform .12s ease; }
+.pv-track:hover .pv-knob, .pv-track.is-drag .pv-knob, .pv-track:focus-visible .pv-knob { transform: scale(1); }
+.pv-vol { width: 64px; flex-shrink: 0; margin: 0 4px; accent-color: #fff; cursor: pointer; }
+.pv-rate { min-width: 44px; font-size: 13px; font-weight: 700; }
+.pv-prev { position: absolute; bottom: calc(100% + 8px); transform: translateX(-50%); display: grid; justify-items: center; gap: 4px; pointer-events: none; }
+.pv-prev-img { display: block; border-radius: 8px; background-color: #0b1b1a; background-repeat: no-repeat; box-shadow: 0 0 0 2px #fff, 0 6px 18px rgb(0 0 0 / .4); }
+.pv-prev-time { min-width: 48px; padding: 2px 8px; border-radius: 999px; background: rgb(11 27 26 / .86); color: #fff; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; text-align: center; }
+@media (hover: none) { .pv-vol { display: none; } }
+@media (max-width: 520px) {
+  .pv-ctl { left: 6px; right: 6px; bottom: 6px; }
+  .pv-bar { flex-wrap: wrap; row-gap: 0; padding: 0 6px 2px; }
+  .pv-track { order: -1; flex: 1 0 100%; height: 36px; }
+  .pv-time { margin-right: auto; }
+  .pv-vol, .pv-mute { display: none; } /* di HP volume diatur tombol perangkat; memberi ruang bagi tombol lain */
+  .pv-btn { min-width: 40px; height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { .pv-ctl, .pv-rail, .pv-knob, .pv-fill { transition: none; } }
 .pv-fail { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; padding: 20px; text-align: center; color: #fff; }
 .pv-fail p { max-width: 28rem; font-size: 14px; }
 .pv-player-note { display: flex; align-items: flex-start; gap: 6px; }

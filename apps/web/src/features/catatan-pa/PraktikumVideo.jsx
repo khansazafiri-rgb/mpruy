@@ -16,6 +16,7 @@ import { mkUrl, usePaIndex, useProgress, useSubject } from './paApi';
 import { useContentLang, withLang } from './paLang';
 import { toQuestion } from './paSoal';
 import { tt } from './paText';
+import VideoPlayer from './VideoPlayer';
 import { firstUnanswered, formatDetik, formatDurasi, modulImagePath, postTestStats, SELESAI_BAB, skorLabel } from './praktikumVideo';
 
 const answeredIn = (jawab, modulId) => Object.keys(jawab || {}).filter((k) => k.startsWith(`${modulId}-`)).length;
@@ -86,14 +87,10 @@ function Player({ modul, videoRef, onReload }) {
             <button type="button" className="btn-primary btn-sm" onClick={() => { setFailed(false); onReload(); }}><RotateCcw size={15} aria-hidden /> {tt('Muat ulang video')}</button>
           </div>
         ) : (
-          // crossOrigin: di aplikasi HP server beda origin, dan tanpa ini subtitle ditolak.
-          // key = alamat bertoken: muat ulang data (token baru) memasang ulang elemen video
-          <video key={m.video} ref={videoRef} crossOrigin="anonymous" className="pv-video" controls playsInline preload="metadata" controlsList="nodownload"
-            poster={m.poster ? mkUrl(mk, m.poster) : undefined} onError={() => setFailed(true)} aria-label={`${tt('Video praktikum')}: ${modul.judul}`}>
-            <source src={mkUrl(mk, m.video)} type="video/mp4" />
-            {m.subtitle && <track kind="subtitles" srcLang="id" label="Indonesia" src={mkUrl(mk, m.subtitle)} default />}
-            {tt('Peramban kamu tidak mendukung pemutar video.')}
-          </video>
+          // key = alamat bertoken: muat ulang data (token baru) memasang ulang pemutar
+          <VideoPlayer key={m.video} src={mkUrl(mk, m.video)} poster={m.poster ? mkUrl(mk, m.poster) : undefined} subtitle={m.subtitle ? mkUrl(mk, m.subtitle) : undefined}
+            thumbs={m.thumbs && m.thumbsVtt ? mkUrl(mk, m.thumbs) : undefined} thumbsVtt={m.thumbs && m.thumbsVtt ? mkUrl(mk, m.thumbsVtt) : undefined}
+            durasi={modul.video.durasiDetik} title={`${tt('Video praktikum')}: ${modul.judul}`} videoRef={videoRef} onError={() => setFailed(true)} />
         )}
       </div>
       <p className="meta pv-player-note"><Clock size={13} aria-hidden /> {formatDetik(modul.video.durasiDetik)} · {tt('Ketuk tombol "Putar dari" pada materi untuk melompat ke bagian video yang dibahas.')}</p>

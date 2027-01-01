@@ -30,14 +30,18 @@ Data PA tidak disentuh.
 
 ## Praktikum video (`/catatan-pa/patologi-klinik/praktikum`)
 Beda dengan Praktikum PA yang berupa foto lesi: satu **modul** PK = halaman berisi **Video → Materi pembahasan → Post-test → Flashcard**.
-- **Menambah modul tanpa mengubah kode:** taruh satu folder di `apps/pocketbase/content/catatan-pk-praktikum/modul/<id>/` (`modul.json` + `video.mp4` + opsional `poster.webp`, `subtitle.vtt`, `gambar/*.webp`).
+- **Menambah modul tanpa mengubah kode:** taruh satu folder di `apps/pocketbase/content/catatan-pk-praktikum/modul/<id>/` (`modul.json` + `video.mp4` + opsional `poster.webp`, `subtitle.vtt`, `thumbs.jpg` + `thumbs.vtt`, `gambar/*.webp`).
   Format lengkap + contoh: `content/catatan-pk-praktikum/README_FORMAT.md` dan `_template/modul.json`; prompt siap tempel untuk Claude penulis: `PROMPT_UNTUK_CLAUDE.md`.
-  Alat bantu: `node apps/pocketbase/scripts/praktikum-video.mjs init <id> <video.mp4>` (kerangka + durasi + poster) dan `... validate [id]`.
+  Alat bantu: `node apps/pocketbase/scripts/praktikum-video.mjs init <id> <video.mp4>` (kerangka + durasi + poster + pratinjau garis waktu), `... thumbs [id] [--force]` (buat/ulang pratinjau garis waktu) dan `... validate [id]`.
 - Ubin **Praktikum** di beranda PK menampilkan "Segera" selama belum ada modul, lalu otomatis aktif ("N modul").
-- **API:** `GET /api/medcoel/catatan/pk/praktikum-video` (daftar), `.../praktikum-video/{id}` (modul utuh + alamat media bertoken), `.../media/{id}/{video.mp4|poster.webp|subtitle.vtt}?t=<token>`,
+- **API:** `GET /api/medcoel/catatan/pk/praktikum-video` (daftar), `.../praktikum-video/{id}` (modul utuh + alamat media bertoken), `.../media/{id}/{video.mp4|poster.webp|subtitle.vtt|thumbs.jpg|thumbs.vtt}?t=<token>`,
   gambar materi lewat `.../aset/praktikum-video/{id}/{berkas}.webp` (header Authorization seperti gambar bab). Hanya PK (mata kuliah lain 404).
 - **Keamanan video:** `<video>` tidak bisa mengirim header Authorization, jadi detail modul memberi token JWT 6 jam (ditandatangani `tokenKey` akun, hanya untuk satu modul). Setiap permintaan media memeriksa ulang akun
   (aktif) dan kampus FK UNAIR; ganti kata sandi atau pindah kampus langsung mematikan akses. Streaming memakai `FileFS` (Range/seek, tidak dimuat utuh ke memori). Video tidak ada di folder publik web.
+- **Pemutar & pratinjau garis waktu:** pemutar buatan sendiri (`apps/web/src/features/catatan-pa/VideoPlayer.jsx`, kontrol minimal: putar/jeda, waktu, garis waktu, volume, kecepatan, teks, layar penuh). Mouse melintas di garis waktu = thumbnail + cap waktu di atas kursor
+  (video tidak bergeser); klik atau geser-lalu-lepas = pindah posisi. Sentuh-geser: pratinjau tampil selama jari di layar, video pindah saat jari diangkat. Keyboard di garis waktu: ←/→ 5 dtk, PageUp/PageDown 10 dtk, Home/End.
+  Pratinjau memakai **satu sprite JPEG + WebVTT** (`thumbs.jpg#xywh=`) yang diunduh sekali lewat token media yang sama (tanpa seek/unduh segmen video). Bila `thumbs.*` tidak ada atau gagal dimuat, hanya cap waktu yang tampil. Fungsi murni: `seekPreview.js` (+ tes).
+  Video dan thumbnail dilayani dari disk server lewat PocketBase; repo ini tidak memakai bucket S3/Biznet, jadi tidak ada kredensial S3 di sisi klien maupun di repo.
 - **Progres:** jawaban post-test disimpan di `jawab` PK (id soal berawalan `<id-modul>-`), penanda selesai di `paham["praktikum#<id>"]`; **tanpa migrasi**. Hasil "Latihan soal" PK tidak berubah (modul tidak ikut bank soal bab).
   Kemajuan "Bab" di kartu mata kuliah hanya menghitung soal bab.
 - **Ukuran:** anjuran ≤ 30 MB per video (batas tes 120 MB); video ikut repo/deploy seperti gambar bab.

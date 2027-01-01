@@ -272,11 +272,13 @@ function praktikumVideo(user, mk, id) {
   const media = { video: 'media/' + id + '/video.mp4' + t };
   if (mod.video && mod.video.poster && pvExists(dir, 'poster.webp')) media.poster = 'media/' + id + '/poster.webp' + t;
   if (mod.video && mod.video.subtitle && pvExists(dir, 'subtitle.vtt')) media.subtitle = 'media/' + id + '/subtitle.vtt' + t;
+  // pratinjau garis waktu: hanya bila sprite dan WebVTT-nya lengkap; bila tidak, pemutar menampilkan cap waktu saja
+  if (pvExists(dir, 'thumbs.jpg') && pvExists(dir, 'thumbs.vtt')) { media.thumbs = 'media/' + id + '/thumbs.jpg' + t; media.thumbsVtt = 'media/' + id + '/thumbs.vtt' + t; }
   mod.media = media;
   return mod;
 }
 
-/** Berkas media (video/poster/subtitle) dengan token; Range dilayani PocketBase. */
+/** Berkas media (video/poster/subtitle/thumbs) dengan token; Range dilayani PocketBase. */
 function pvMedia(e, mk, id, file) {
   const c = pvCore();
   const S = subj(mk);
