@@ -15,7 +15,7 @@ Halaman, daftar, dan tombol di beranda PK muncul otomatis begitu ada minimal sat
 
 ```bash
 cd apps/pocketbase
-node scripts/praktikum-video.mjs init <id-modul> <path/video.mp4>   # folder modul + video + poster + durasi + modul.json kerangka (penanda TODO)
+node scripts/praktikum-video.mjs init <id-modul> <path/video.mp4>   # folder modul + video + poster + pratinjau garis waktu + durasi + modul.json kerangka (penanda TODO)
 node scripts/praktikum-video.mjs validate [id-modul]                 # periksa; pesan galat menyebut kolom yang salah (juga: npm run praktikum:validate)
 ```
 Prompt siap tempel untuk Claude penulis modul: `PROMPT_UNTUK_CLAUDE.md` di folder ini.
@@ -32,6 +32,9 @@ apps/pocketbase/content/catatan-pk-praktikum/
       video.mp4               WAJIB: videonya (nama harus persis video.mp4)
       poster.webp             opsional: gambar sampul sebelum video diputar
       subtitle.vtt            opsional: teks (WebVTT, bahasa Indonesia)
+      thumbs.jpg + thumbs.vtt opsional, SEPASANG: pratinjau saat kursor/jari melintas di garis waktu (sprite + WebVTT, 1 bingkai / 5 detik).
+                              Dibuat otomatis oleh `init`; untuk video yang sudah ada: `node scripts/praktikum-video.mjs thumbs <id-modul>`.
+                              Tidak perlu ditulis di modul.json. Tanpa berkas ini pemutar hanya menampilkan cap waktu (seek tetap jalan).
       gambar/                 opsional: gambar untuk materi, semuanya .webp
         <nama>.webp
 ```

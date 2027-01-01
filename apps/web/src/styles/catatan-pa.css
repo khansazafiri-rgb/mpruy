@@ -557,9 +557,59 @@ button.pa-hh:hover { background: rgb(var(--ns) / .6); }
 .pv-nav-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; flex-shrink: 0; cursor: pointer; font-weight: 700; }
 .pv-nav-chip:hover { border-color: rgb(var(--brand)); color: rgb(var(--brand-dark)); }
 .pv-player { display: grid; gap: 8px; max-width: 56rem; }
-.pv-stage { position: relative; aspect-ratio: 16 / 9; width: 100%; border-radius: 16px; overflow: hidden; background: #0b1b1a; border: 1.5px solid rgb(var(--line)); box-shadow: 0 2px 0 rgb(var(--line)); }
-.pv-video { display: block; width: 100%; height: 100%; background: #000; object-fit: contain; }
-.pv-fail { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; padding: 20px; text-align: center; color: #fff; }
+.pv-uji { display: grid; gap: 6px; padding: 10px 12px; border: 1.5px dashed rgb(var(--line)); border-radius: 12px; font-size: 13px; }
+.pv-uji > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.pv-uji button { min-height: 36px; cursor: pointer; }
+.pv-uji button[aria-pressed="true"] { border-color: rgb(var(--brand)); color: rgb(var(--brand-dark)); font-weight: 700; }
+.pv-stage { position: relative; width: 100%; }
+.pv-video { display: block; width: 100%; height: 100%; background: #000; object-fit: contain; cursor: pointer; }
+/* Pemutar video buatan sendiri (VideoPlayer.jsx): gambar di atas, kapsul kontrol mengambang di bawahnya; pratinjau garis waktu di atas kursor. */
+.pv-vp { position: relative; display: flex; flex-direction: column; gap: 10px; width: 100%; border-radius: 16px; outline: none; user-select: none; -webkit-user-select: none; }
+.pv-vp:focus-visible { box-shadow: 0 0 0 3px rgb(var(--brand) / .5); }
+.pv-vp.is-fs { width: 100%; height: 100%; padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px)); border-radius: 0; background: #000; }
+.pv-screen { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; isolation: isolate; background: #0b1b1a; box-shadow: 0 0 0 1.5px rgb(var(--line)); }
+.pv-vp.is-fs .pv-screen { flex: 1; min-height: 0; aspect-ratio: auto; border-radius: 0; box-shadow: none; }
+.pv-big { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 56px; height: 56px; border: 0; border-radius: 50%; background: rgb(40 46 45 / .58); color: #fff; cursor: pointer; backdrop-filter: blur(14px) saturate(1.6); -webkit-backdrop-filter: blur(14px) saturate(1.6); }
+.pv-big:hover { background: rgb(40 46 45 / .76); }
+.pv-ctl { position: relative; width: 100%; max-width: 44rem; margin: 0 auto; opacity: 0; pointer-events: none; transition: opacity .18s ease; } /* tempatnya tetap: memudar tanpa menggeser gambar */
+.pv-ctl.is-on, .pv-ctl:has(:focus-visible) { opacity: 1; pointer-events: auto; }
+.pv-vp.is-fs .pv-ctl { width: calc(100% - 24px); }
+.pv-bar { display: flex; align-items: center; gap: 2px; height: 44px; padding: 0 8px; border-radius: 999px; background: rgb(46 52 51 / .82); border: 1px solid rgb(255 255 255 / .14); box-shadow: 0 6px 18px rgb(0 0 0 / .16); backdrop-filter: blur(20px) saturate(1.8); -webkit-backdrop-filter: blur(20px) saturate(1.8); color: #fff; font-size: 12.5px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.pv-btn { display: grid; place-items: center; flex-shrink: 0; min-width: 34px; height: 36px; padding: 0 4px; border: 0; border-radius: 999px; background: none; color: inherit; font: inherit; cursor: pointer; }
+.pv-btn svg { width: 17px; height: 17px; }
+.pv-btn:hover { background: rgb(255 255 255 / .14); }
+.pv-btn:focus-visible, .pv-vol:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+.pv-off { opacity: .5; }
+.pv-time { flex-shrink: 0; min-width: 34px; text-align: center; white-space: nowrap; opacity: .92; }
+.pv-track { position: relative; flex: 1; min-width: 56px; height: 36px; margin: 0 8px; display: flex; align-items: center; cursor: pointer; touch-action: none; outline: none; }
+.pv-rail { position: relative; width: 100%; height: 5px; border-radius: 99px; background: rgb(255 255 255 / .22); transition: height .12s ease; }
+.pv-track:hover .pv-rail, .pv-track.is-drag .pv-rail, .pv-track:focus-visible .pv-rail { height: 7px; }
+.pv-track:focus-visible { outline: 2px solid #fff; outline-offset: 2px; border-radius: 6px; }
+.pv-buf, .pv-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: inherit; }
+.pv-buf { background: rgb(255 255 255 / .26); }
+.pv-fill { background: #fff; transition: width .25s linear; }
+.pv-track.is-drag .pv-fill { transition: none; }
+.pv-knob { position: absolute; top: 50%; width: 13px; height: 13px; margin: -6.5px 0 0 -6.5px; border-radius: 50%; background: #fff; box-shadow: 0 1px 4px rgb(0 0 0 / .35); transition: transform .12s ease; }
+.pv-track:hover .pv-knob, .pv-track.is-drag .pv-knob, .pv-track:focus-visible .pv-knob { transform: scale(1.3); }
+.pv-bar .pv-vol { width: 60px; flex-shrink: 0; margin: 0 4px; accent-color: #fff; cursor: pointer; }
+.pv-rate { min-width: 36px; font-size: 12.5px; font-weight: 700; }
+.pv-prev { position: absolute; bottom: calc(100% + 12px); transform: translateX(-50%); display: grid; justify-items: center; gap: 4px; pointer-events: none; }
+.pv-prev-img { display: block; border-radius: 10px; background-color: #0b1b1a; background-repeat: no-repeat; box-shadow: 0 0 0 2px #fff, 0 6px 18px rgb(0 0 0 / .4); }
+.pv-prev-time { min-width: 48px; padding: 2px 8px; border-radius: 999px; background: rgb(46 52 51 / .92); color: #fff; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; text-align: center; }
+@media (hover: none) { .pv-vol { display: none; } }
+@media (max-width: 520px) {
+  .pv-vp { gap: 8px; }
+  .pv-bar { height: 42px; gap: 0; padding: 0 4px; font-size: 11.5px; }
+  .pv-time { min-width: 28px; }
+  .pv-track { min-width: 0; margin: 0 7px; }
+  .pv-vol, .pv-mute { display: none; } /* di HP volume diatur tombol perangkat; memberi ruang bagi tombol lain */
+  .pv-btn { min-width: 32px; padding: 0 2px; }
+  .pv-rate { min-width: 30px; font-size: 11.5px; }
+  .pv-big { width: 48px; height: 48px; }
+  .pv-big svg { width: 22px; height: 22px; }
+}
+@media (prefers-reduced-motion: reduce) { .pv-ctl, .pv-rail, .pv-knob, .pv-fill { transition: none; } }
+.pv-fail { aspect-ratio: 16 / 9; display: grid; place-content: center; justify-items: center; gap: 10px; padding: 20px; border-radius: 16px; background: #0b1b1a; text-align: center; color: #fff; }
 .pv-fail p { max-width: 28rem; font-size: 14px; }
 .pv-player-note { display: flex; align-items: flex-start; gap: 6px; }
 .pv-materi { display: grid; gap: 14px; max-width: 56rem; }

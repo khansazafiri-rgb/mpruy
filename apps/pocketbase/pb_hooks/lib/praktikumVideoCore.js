@@ -13,7 +13,8 @@ const HEX = /^#[0-9a-fA-F]{6}$/;
 const MAX_VISUAL_JSON = 16000;
 
 // Nama berkas media tetap supaya tidak ada nama liar yang bisa diminta lewat alamat.
-const MEDIA_FILES = { 'video.mp4': 'video/mp4', 'poster.webp': 'image/webp', 'subtitle.vtt': 'text/vtt; charset=utf-8' };
+// thumbs.jpg + thumbs.vtt = pratinjau garis waktu (sprite + WebVTT dengan #xywh), dibuat oleh `praktikum-video.mjs thumbs`. Opsional.
+const MEDIA_FILES = { 'video.mp4': 'video/mp4', 'poster.webp': 'image/webp', 'subtitle.vtt': 'text/vtt; charset=utf-8', 'thumbs.jpg': 'image/jpeg', 'thumbs.vtt': 'text/vtt; charset=utf-8' };
 const MAX_VIDEO_BYTES = 120 * 1024 * 1024;     // batas keras; anjuran ≤ 30 MB per video (H.264 720p, faststart)
 const MAX_SOAL = 40;
 const MAX_KARTU = 80;

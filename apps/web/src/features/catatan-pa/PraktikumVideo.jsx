@@ -10,12 +10,14 @@ import { OptionList } from '@/components/QuestionView';
 import RichContent from '@/components/RichContent';
 import { EmptyState, ErrorState, PageLoader, ProgressBar } from '@/components/ui';
 import { useApi } from '@/lib/useApi';
+import { PRAKTIKUM_UJI, praktikumVideoBoleh } from '@/lib/visibility';
 import { DataTable, Figure, Kotak, Rich } from './Blocks';
 import Visual from './Visuals';
 import { mkUrl, usePaIndex, useProgress, useSubject } from './paApi';
 import { useContentLang, withLang } from './paLang';
 import { toQuestion } from './paSoal';
 import { tt } from './paText';
+import VideoPlayer from './VideoPlayer';
 import { firstUnanswered, formatDetik, formatDurasi, modulImagePath, postTestStats, SELESAI_BAB, skorLabel } from './praktikumVideo';
 
 const answeredIn = (jawab, modulId) => Object.keys(jawab || {}).filter((k) => k.startsWith(`${modulId}-`)).length;
@@ -28,7 +30,7 @@ export function PraktikumVideoList() {
   const { data, error, loading, reload } = useApi(withLang(`catatan/${S.mk}/praktikum-video`, lang));
   if (loading) return <PageLoader />;
   if (error) return <ErrorState onRetry={reload}>{error.message}</ErrorState>;
-  const list = data?.modul || [];
+  const list = (data?.modul || []).filter((m) => praktikumVideoBoleh(m.id));
   return (
     <div className="pa-home">
       <header className="page-head">
@@ -71,11 +73,35 @@ export function PraktikumVideoList() {
 }
 
 // ---- Pemutar video ----
+// Hanya ada di build `--mode uji-praktikum`: memaksa pratinjau garis waktu gagal (alamat berkas yang tidak ada -> 404 sungguhan),
+// supaya cadangan "cap waktu saja" bisa diuji di HP tanpa alat pengembang. Di build biasa tidak ikut sama sekali.
+const UJI_PRATINJAU = [['normal', 'Normal'], ['sprite', 'Gambar gagal'], ['vtt', 'VTT gagal']];
+const rusak = (url) => url.replace(/\/thumbs\.(jpg|vtt)/, '/thumbs-uji-hilang.$1');
+
+function PanelUji({ pilihan, onPilih, adaThumbs }) {
+  const elemen = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+  return (
+    <div className="pv-uji" data-testid="pv-uji">
+      <b>Build uji</b>
+      <span>Layar penuh: {elemen ? 'kontrol MedCoel' : 'bawaan iOS'} · Thumbnail dari server: {adaThumbs ? 'ada' : 'tidak ada'}</span>
+      <div role="group" aria-label="Uji pratinjau">
+        {UJI_PRATINJAU.map(([k, label]) => <button key={k} type="button" className="chip" aria-pressed={pilihan === k} onClick={() => onPilih(k)}>{label}</button>)}
+      </div>
+    </div>
+  );
+}
+
 function Player({ modul, videoRef, onReload }) {
   const { mk } = useSubject();
   const m = modul.media || {};
   const [failed, setFailed] = useState(false);
+  const [uji, setUji] = useState('normal');
   useEffect(() => { setFailed(false); }, [m.video]);
+  const adaThumbs = !!(m.thumbs && m.thumbsVtt);
+  let thumbs = adaThumbs ? mkUrl(mk, m.thumbs) : undefined;
+  let thumbsVtt = adaThumbs ? mkUrl(mk, m.thumbsVtt) : undefined;
+  if (PRAKTIKUM_UJI && adaThumbs && uji === 'sprite') thumbs = rusak(thumbs);
+  if (PRAKTIKUM_UJI && adaThumbs && uji === 'vtt') thumbsVtt = rusak(thumbsVtt);
   return (
     <div className="pv-player">
       <div className="pv-stage">
@@ -86,17 +112,14 @@ function Player({ modul, videoRef, onReload }) {
             <button type="button" className="btn-primary btn-sm" onClick={() => { setFailed(false); onReload(); }}><RotateCcw size={15} aria-hidden /> {tt('Muat ulang video')}</button>
           </div>
         ) : (
-          // crossOrigin: di aplikasi HP server beda origin, dan tanpa ini subtitle ditolak.
-          // key = alamat bertoken: muat ulang data (token baru) memasang ulang elemen video
-          <video key={m.video} ref={videoRef} crossOrigin="anonymous" className="pv-video" controls playsInline preload="metadata" controlsList="nodownload"
-            poster={m.poster ? mkUrl(mk, m.poster) : undefined} onError={() => setFailed(true)} aria-label={`${tt('Video praktikum')}: ${modul.judul}`}>
-            <source src={mkUrl(mk, m.video)} type="video/mp4" />
-            {m.subtitle && <track kind="subtitles" srcLang="id" label="Indonesia" src={mkUrl(mk, m.subtitle)} default />}
-            {tt('Peramban kamu tidak mendukung pemutar video.')}
-          </video>
+          // key = alamat bertoken: muat ulang data (token baru) memasang ulang pemutar
+          <VideoPlayer key={`${m.video}|${uji}`} src={mkUrl(mk, m.video)} poster={m.poster ? mkUrl(mk, m.poster) : undefined} subtitle={m.subtitle ? mkUrl(mk, m.subtitle) : undefined}
+            thumbs={thumbs} thumbsVtt={thumbsVtt}
+            durasi={modul.video.durasiDetik} title={`${tt('Video praktikum')}: ${modul.judul}`} videoRef={videoRef} onError={() => setFailed(true)} />
         )}
       </div>
       <p className="meta pv-player-note"><Clock size={13} aria-hidden /> {formatDetik(modul.video.durasiDetik)} · {tt('Ketuk tombol "Putar dari" pada materi untuk melompat ke bagian video yang dibahas.')}</p>
+      {PRAKTIKUM_UJI && <PanelUji pilihan={uji} onPilih={setUji} adaThumbs={adaThumbs} />}
     </div>
   );
 }
@@ -266,7 +289,7 @@ export function PraktikumVideoModul() {
   const prog = useProgress();
   const videoRef = useRef(null);
   const { data, error, reload } = useApi(withLang(`catatan/${S.mk}/praktikum-video/${id}`, lang));
-  if (error?.status === 404) {
+  if (error?.status === 404 || !praktikumVideoBoleh(id)) {
     return <EmptyState icon={Clapperboard} title={tt('Modul praktikum tidak ditemukan')} action={<Link to={`${S.base}/praktikum`} className="btn-primary">{tt('Semua praktikum')}</Link>}>{tt('Modul ini belum ada atau sudah dipindahkan.')}</EmptyState>;
   }
   if (error) return <ErrorState onRetry={reload}>{error.message || tt('Modul belum bisa dimuat.')}</ErrorState>;

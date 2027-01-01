@@ -6,6 +6,7 @@
     "setup": "npm install && bash apps/pocketbase/scripts/download-pocketbase.sh",
     "dev": "concurrently --kill-others --raw \"npm run dev --prefix apps/web\" \"npm run dev --prefix apps/pocketbase\"",
     "build": "npm run build --prefix apps/web",
+    "uji:praktikum": "node scripts/uji-praktikum.mjs",
     "lint": "npm run lint --prefix apps/web",
     "test": "npm run test --prefix apps/web && npm run test --prefix apps/pocketbase",
     "test:anatomy-integration": "node --test scripts/anatomy-*.test.mjs",

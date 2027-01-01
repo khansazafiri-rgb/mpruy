@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { test } from 'node:test';
+import { THUMB, thumbPlan, thumbVtt, vttTime } from '../scripts/praktikum-thumbs.mjs';
 
 const require = createRequire(import.meta.url);
 const pv = require('../pb_hooks/lib/praktikumVideoCore.js');
@@ -134,4 +135,29 @@ test('visual lain: jenis tak dikenal, urutkan, pasangan, pohon, banding, alur, k
   assert.equal(withVisual(spot), '');
   spot.kasus[0].file = 'tidak-ada.webp';
   assert.match(withVisual(spot), /tidak ada di gambar/);
+});
+
+// ---- pratinjau garis waktu (sprite + WebVTT) ----
+
+test('thumbPlan: satu bingkai tiap 5 detik, kolom × baris, video sangat pendek/panjang', () => {
+  assert.deepEqual(thumbPlan(123.29), { interval: 5, n: 25, cols: 10, rows: 3, w: THUMB.w, h: THUMB.h, durasi: 123.29 });
+  assert.equal(thumbPlan(3).n, 1);
+  assert.equal(thumbPlan(3).cols, 1);
+  assert.equal(thumbPlan(0).n, 1); // durasi tidak terbaca: tetap satu bingkai, tidak meledak
+  assert.equal(thumbPlan(600).n, 120);
+  const long = thumbPlan(7200); // 2 jam: selang dilebarkan supaya sprite tidak lebih dari 120 bingkai
+  assert.ok(long.n <= 120 && long.interval === 60, JSON.stringify(long));
+});
+test('vttTime dan thumbVtt: cue berurutan, #xywh sesuai kolom, cue terakhir berakhir di durasi', () => {
+  assert.deepEqual([0, 5, 65.5, 3723.4].map(vttTime), ['00:00:00.000', '00:00:05.000', '00:01:05.500', '01:02:03.400']);
+  const vtt = thumbVtt(thumbPlan(123.29));
+  assert.match(vtt, /^WEBVTT\n\n00:00:00\.000 --> 00:00:05\.000\nthumbs\.jpg#xywh=0,0,256,144\n/);
+  assert.match(vtt, /00:00:50\.000 --> 00:00:55\.000\nthumbs\.jpg#xywh=0,144,256,144\n/); // bingkai ke-11 = baris kedua
+  assert.match(vtt, /00:02:00\.000 --> 00:02:03\.290\nthumbs\.jpg#xywh=1024,288,256,144\n$/);
+  assert.equal(vtt.split('-->').length - 1, 25);
+});
+test('media yang boleh dilayani: thumbs.jpg/thumbs.vtt masuk daftar putih, nama lain tetap ditolak', () => {
+  assert.equal(pv.mediaType('thumbs.jpg'), 'image/jpeg');
+  assert.match(pv.mediaType('thumbs.vtt'), /^text\/vtt/);
+  for (const bad of ['thumbs.png', '../thumbs.jpg', 'thumbs.jpg/', 'modul.json', 'constructor', '__proto__']) assert.equal(pv.isMediaFile(bad), false, bad);
 });

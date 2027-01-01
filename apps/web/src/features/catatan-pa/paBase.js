@@ -1,6 +1,6 @@
 // Mata kuliah di dalam akses eksklusif kampus. Modul murni (tanpa React) supaya bisa dipakai pencarian dan dites.
 // emphasis = [ambang "sering", ambang "penting"] = jumlah soal per bagian; sama dengan server (catatanPaCore.js).
-import { SHOW_PRAKTIKUM } from '../../lib/visibility.js';
+import { PRAKTIKUM_UJI, SHOW_PRAKTIKUM } from '../../lib/visibility.js';
 
 export const HUB = '/catatan-pa';
 
@@ -10,7 +10,7 @@ export const SUBJECTS = {
     blurb: SHOW_PRAKTIKUM ? 'Bab bergambar, latihan soal, flashcard, praktikum, dan Spot Test.' : 'Bab bergambar, latihan soal, dan flashcard.', storeKey: 'medcoel.pa.progres',
   },
   pk: {
-    mk: 'pk', slug: 'patologi-klinik', nama: 'Patologi Klinik', art: 'patologi-klinik', emphasis: [3, 2], praktikum: false, praktikumVideo: SHOW_PRAKTIKUM,
+    mk: 'pk', slug: 'patologi-klinik', nama: 'Patologi Klinik', art: 'patologi-klinik', emphasis: [3, 2], praktikum: false, praktikumVideo: SHOW_PRAKTIKUM || !!PRAKTIKUM_UJI,
     blurb: SHOW_PRAKTIKUM ? 'Bab bergambar, skema interaktif, latihan soal, flashcard, dan praktikum video.' : 'Bab bergambar, skema interaktif, latihan soal, dan flashcard.', storeKey: 'medcoel.pk.progres',
   },
 };

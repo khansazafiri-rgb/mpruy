@@ -41,6 +41,9 @@ try {
   ff(['-f', 'lavfi', '-i', 'color=c=orange:size=64x48', '-frames:v', '1', '-c:v', 'libwebp', DIR + 'gambar/g1.webp']);
   writeFileSync(DIR + 'subtitle.vtt', 'WEBVTT\n\n00:00.000 --> 00:02.000\nHalo uji\n');
   writeFileSync(DIR + 'modul.json', JSON.stringify(modul));
+  // pratinjau garis waktu dibuat oleh alat yang sama dengan yang dipakai penulis modul (ffmpeg -> thumbs.jpg + thumbs.vtt)
+  const th = spawnSync('node', [new URL('../scripts/praktikum-video.mjs', import.meta.url).pathname, 'thumbs', ID], { encoding: 'utf8' });
+  assert.equal(th.status, 0, th.stdout + th.stderr);
   const SIZE = statSync(DIR + 'video.mp4').size;
   // modul rusak (tanpa materi) dengan video sungguhan: harus tersembunyi, bukan membuat halaman error
   mkdirSync(BROKEN, { recursive: true });
@@ -119,6 +122,23 @@ try {
     const po = await fetch(mediaUrl(detail.media.poster)); assert.equal(po.status, 200); assert.equal(po.headers.get('content-type'), 'image/webp'); await po.arrayBuffer();
     const st = await fetch(mediaUrl(detail.media.subtitle)); assert.equal(st.status, 200); assert.match(st.headers.get('content-type'), /text\/vtt/); assert.match(await st.text(), /WEBVTT/);
     checks += 8;
+  });
+  await step('media: pratinjau garis waktu (thumbs.jpg + thumbs.vtt) hanya bila lengkap, tetap lewat token', async () => {
+    assert.match(detail.media.thumbs, new RegExp(`^media/${ID}/thumbs\\.jpg\\?t=`)); assert.match(detail.media.thumbsVtt, new RegExp(`^media/${ID}/thumbs\\.vtt\\?t=`));
+    assert.equal((await fetch(mediaUrl(`media/${ID}/thumbs.jpg`))).status, 401); assert.equal((await fetch(mediaUrl(`media/${ID}/thumbs.vtt`))).status, 401);
+    assert.equal((await fetch(mediaUrl(detail.media.thumbs.replace(`media/${ID}`, 'media/uji-lain')))).status, 403);
+    const jpg = await fetch(mediaUrl(detail.media.thumbs)); assert.equal(jpg.status, 200); assert.equal(jpg.headers.get('content-type'), 'image/jpeg'); assert.equal(jpg.headers.get('x-content-type-options'), 'nosniff');
+    assert.ok((await jpg.arrayBuffer()).byteLength > 200);
+    const vtt = await fetch(mediaUrl(detail.media.thumbsVtt)); assert.equal(vtt.status, 200); assert.match(vtt.headers.get('content-type'), /text\/vtt/);
+    const text = await vtt.text();
+    assert.match(text, /^WEBVTT/); assert.match(text, /00:00:00\.000 --> 00:00:0[1-5]\.000\nthumbs\.jpg#xywh=0,0,\d+,\d+/); // video uji 3 detik = satu cue
+    // berkas tidak lengkap: API tidak menawarkan pratinjau (pemutar hanya menampilkan cap waktu)
+    writeFileSync(DIR + 'thumbs.vtt.bak', text); rmSync(DIR + 'thumbs.vtt');
+    const d2 = await call('GET', api(`praktikum-video/${ID}`), undefined, U.token);
+    assert.equal(d2.media.thumbs, undefined); assert.equal(d2.media.thumbsVtt, undefined); assert.ok(d2.media.video);
+    assert.equal((await fetch(mediaUrl(detail.media.thumbsVtt))).status, 404);
+    writeFileSync(DIR + 'thumbs.vtt', text); rmSync(DIR + 'thumbs.vtt.bak');
+    checks += 13;
   });
   await step('media: akses diperiksa ulang tiap permintaan (pindah kampus / nonaktif = ditolak) dan ganti kata sandi mematikan token', async () => {
     const d2 = await call('GET', api(`praktikum-video/${ID}`), undefined, U2.token);

@@ -6,6 +6,9 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 3000",
     "build": "vite build",
+    "build:uji-praktikum": "vite build --mode uji-praktikum --outDir dist-uji",
+    "preview:uji-praktikum": "vite preview --mode uji-praktikum --outDir dist-uji --host 127.0.0.1 --port 3000",
+=======
     "build:android": "vite build --mode mobile && cap sync android",
     "preview": "vite preview --host 127.0.0.1 --port 3000",
     "lint": "eslint src --quiet",

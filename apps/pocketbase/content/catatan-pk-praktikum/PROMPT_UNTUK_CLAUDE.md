@@ -10,7 +10,7 @@ Tolong buatkan **satu modul Praktikum Patologi Klinik** untuk web MEDCOEL (akses
 **Sumber materi:** `<slide/ppt/modul dosen, atau tulis "dari video yang sudah saya buat">`
 **Video:** `<file mp4 yang sudah dibuat / minta dibuat>`
 
-Satu modul = satu folder berisi `video.mp4`, `modul.json`, (opsional) `poster.webp`, `subtitle.vtt`, `gambar/*.webp`.
+Satu modul = satu folder berisi `video.mp4`, `modul.json`, (opsional) `poster.webp`, `subtitle.vtt`, `gambar/*.webp`, dan pasangan `thumbs.jpg` + `thumbs.vtt` (pratinjau garis waktu; dibuat otomatis oleh `init`, jangan diedit tangan).
 Halaman web akan menampilkan berurutan: **Video → Materi pembahasan di bawah video → Post-test → Flashcard**. Praktikum Patologi Klinik ini
 berbeda dari Patologi Anatomi (yang berisi foto lesi): di sini kontennya video + pembahasan.
 
@@ -59,7 +59,7 @@ Aturan yang dicek validator (semuanya wajib):
 
 ```bash
 cd apps/pocketbase
-node scripts/praktikum-video.mjs init <id-modul> <path/video.mp4>   # membuat folder + modul.json kerangka + poster + durasi
+node scripts/praktikum-video.mjs init <id-modul> <path/video.mp4>   # membuat folder + modul.json kerangka + poster + pratinjau garis waktu (thumbs) + durasi
 # isi apps/pocketbase/content/catatan-pk-praktikum/modul/<id-modul>/modul.json, taruh gambar di gambar/
 node scripts/praktikum-video.mjs validate <id-modul>                 # harus hijau, pesan galat menyebut kolom yang salah
 npm test                                                             # harus hijau
