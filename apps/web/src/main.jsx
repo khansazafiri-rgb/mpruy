@@ -14,7 +14,8 @@ watchKeyboard();
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    {/* useTransitions={false}: pergantian halaman diterapkan langsung seperti di React Router 6 (v7 membungkusnya dalam startTransition). */}
+    <BrowserRouter useTransitions={false}>
       <AuthProvider>
         <App />
       </AuthProvider>
