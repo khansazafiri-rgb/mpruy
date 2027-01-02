@@ -18,7 +18,7 @@ Bila prompt, naskah, atau adegan video menyebut **"Raka"**, ambil karakternya da
 | `preview.html` | Halaman pratinjau: semua ekspresi, menoleh, gerak langsung, filmstrip, ukuran kecil, bingkai 1080 x 1920. |
 | `render-preview.mjs` | Merender `preview.html` ke `preview/*.png`. `--serve` menyalakan server lokal untuk dilihat di peramban. |
 | `render-frames.mjs` | Contoh memakai Raka di render video: frame PNG 1080 x 1920 dari urutan contoh, lalu MP4. |
-| `preview/` | Hasil render (PNG dan `raka-demo.mp4`, 11 detik). Untuk logo: `raka-logo-pose.png`, `raka-logo-closeup.png`, `raka-logo-kecil.png`. Untuk pakaian dan kaki: `raka-pakaian.png`, `raka-jalan.png`, `raka-demo-pose.png`. |
+| `preview/` | Hasil render (PNG; `raka-demo.mp4`, 11 detik, tidak disimpan di git, buat dengan `node brand/characters/raka/render-frames.mjs --mp4 raka-demo.mp4`). Untuk logo: `raka-logo-pose.png`, `raka-logo-closeup.png`, `raka-logo-kecil.png`. Untuk pakaian dan kaki: `raka-pakaian.png`, `raka-jalan.png`, `raka-demo-pose.png`. |
 | `reference/raka-referensi.jpg` | Gambar acuan desain dari pemesan. Hanya referensi. |
 | `raka.test.mjs` | Tes: `node --test brand/characters/raka/raka.test.mjs` (di Node 22 argumen folder saja tidak ditemukan; pakai berkas atau `node --test "brand/characters/raka/*.test.mjs"`). |
 
