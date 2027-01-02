@@ -1244,8 +1244,8 @@ await langkah('urutan BAB semua mata kuliah mengikuti Google Doc (bukan A-Z), ju
   assert.equal(anat[0], 'Anatomi Umum & Terminologi Anatomis');
 });
 
-await langkah('catatan materi bawaan: Anatomi (20 BAB), Histologi (12), Fisiologi (20), Biokimia (18), Genetika Kedokteran (6), Patologi Anatomi (13), Parasitologi (8), Mikrobiologi (11), Farmakologi (14), Patologi Klinik (8), Sistem Saraf (16), Sistem Respirasi (15), Sistem Kardiovaskular (14), Sistem Indra: Mata (10), Sistem Indra: THT (13), dan Psikiatri (14) terbaca siswa, berurutan, dengan flashcard', async () => {
-  for (const [slug, jumlah] of [['anatomi', 20], ['histologi', 12], ['fisiologi', 20], ['biokimia', 18], ['genetika-kedokteran', 6], ['patologi-anatomi', 13], ['parasitologi', 8], ['mikrobiologi', 11], ['farmakologi', 14], ['patologi-klinik', 8], ['sistem-saraf', 16], ['sistem-respirasi', 15], ['sistem-kardiovaskular', 14], ['sistem-indra-mata', 10], ['sistem-indra-tht', 13], ['psikiatri-kesehatan-jiwa', 14]]) {
+await langkah('catatan materi bawaan: Anatomi (20 BAB), Histologi (12), Fisiologi (20), Biokimia (18), Genetika Kedokteran (6), Patologi Anatomi (13), Parasitologi (8), Mikrobiologi (12), Farmakologi (14), Patologi Klinik (8), Sistem Saraf (16), Sistem Respirasi (15), Sistem Kardiovaskular (14), Sistem Indra: Mata (10), Sistem Indra: THT (13), dan Psikiatri (14) terbaca siswa, berurutan, dengan flashcard', async () => {
+  for (const [slug, jumlah] of [['anatomi', 20], ['histologi', 12], ['fisiologi', 20], ['biokimia', 18], ['genetika-kedokteran', 6], ['patologi-anatomi', 13], ['parasitologi', 8], ['mikrobiologi', 12], ['farmakologi', 14], ['patologi-klinik', 8], ['sistem-saraf', 16], ['sistem-respirasi', 15], ['sistem-kardiovaskular', 14], ['sistem-indra-mata', 10], ['sistem-indra-tht', 13], ['psikiatri-kesehatan-jiwa', 14]]) {
     const sub = subjects.find((s) => s.slug === slug);
     assert.ok(sub, `mata kuliah ${slug} dari katalog`);
     const noted = (await call('GET', `/api/medcoel/subjects/${slug}`, undefined, userA.token, 200)).data.chapters.filter((c) => c.hasNotes);
@@ -1268,9 +1268,9 @@ await langkah('catatan materi bawaan: Anatomi (20 BAB), Histologi (12), Fisiolog
       assert.equal(n.next?.id ?? null, noted[i + 1]?.id ?? null);
     }
   }
-  // BAB tanpa catatan tidak punya flashcard.
+  // BAB tanpa catatan tidak punya flashcard (Radiologi Dasar kini bercatatan, jadi yang diperiksa aturannya).
   const plain = (await call('GET', `/api/medcoel/subjects/${subjects.find((s) => s.slug === 'radiologi-dasar').slug}`, undefined, userA.token, 200)).data.chapters;
-  assert.ok(plain.every((c) => !c.hasNotes && !c.hasCards));
+  assert.ok(plain.every((c) => c.hasNotes || !c.hasCards));
 });
 
 console.log('Pencapaian');

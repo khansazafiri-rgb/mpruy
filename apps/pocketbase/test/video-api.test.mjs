@@ -49,7 +49,8 @@ try {
   const chapters = (await call('GET', rec('chapters') + '?perPage=500&filter=' + encodeURIComponent('drilling=false && hidden=false'), undefined, S)).items;
   const notes = (await call('GET', rec('chapter_notes') + '?perPage=500&fields=chapter', undefined, S)).items.map((n) => n.chapter);
   const c1 = chapters.find((c) => notes.includes(c.id)); // BAB bercatatan
-  const c2 = chapters.find((c) => c.subject === c1.subject && !notes.includes(c.id)) || chapters.find((c) => !notes.includes(c.id)); // BAB tanpa catatan
+  // Dibuat sendiri: semua BAB bawaan kini bercatatan.
+  const c2 = await call('POST', rec('chapters'), { subject: c1.subject, title: 'BAB uji tanpa catatan', order: 999 }, S); // BAB tanpa catatan
   const s1 = subjects.find((s) => s.id === c1.subject);
   const lama = [];
   for (const b of [
