@@ -61,6 +61,8 @@ jobs:
         run: npm run check:licensing-dist -- apps/anatomy/dist apps/4d-lab/dist
       - name: Tes API per peran
         working-directory: apps/pocketbase
+        env:
+          MEDCOEL_SOAL_DM: '0'
         run: |
           bash scripts/download-pocketbase.sh
           ./pocketbase migrate up --dir=./pb_data --migrationsDir=./pb_migrations --hooksDir=./pb_hooks

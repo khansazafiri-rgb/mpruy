@@ -11,6 +11,7 @@ import { DM, butirKey, dmAct, useDmBab, useDmGlosarium, useDmIndex, useDmVideoMa
 import { Alur, Blok, Faq, Jebakan, Langkah, Ringkasan, Skenario, Sumber, Tilik, Vinyet } from './Interaktif';
 import Kompetensi from './Kompetensi';
 import { AlatBagian, LatihanSingkat } from './Latihan.jsx';
+import { SoalUkmppd, useSoalBab } from './SoalUkmppd';
 import { GlosProvider, SumberProvider, Teks, useGlosarium } from './Markup';
 import { tingkatBaku } from './skdi';
 import { TingkatChip, tingkatInfo } from './Tingkat';
@@ -23,7 +24,7 @@ export const MODE = [
 const CEPAT = new Set(['ringkasan', 'banding', 'tatalaksana', 'langkah', 'tilik', 'jebakan', 'faq', 'alur', 'skenario']);
 const NAMA = {
   ringkasan: 'Inti dalam 5 poin', stase: 'Yang akan kamu temui di stase', vinyet: 'Latihan kasus', faq: 'Tanya jawab', jebakan: 'Jebakan dan high-yield',
-  latihan: 'Latihan singkat', tilik: 'Daftar tilik OSCE', skenario: 'Simulasi stasiun OSCE', sumber: 'Sumber', terkait: 'Terkait di stase lain',
+  latihan: 'Latihan singkat', ukmppd: 'Soal UKMPPD', tilik: 'Daftar tilik OSCE', skenario: 'Simulasi stasiun OSCE', sumber: 'Sumber', terkait: 'Terkait di stase lain',
 };
 // Penanda bagian (chip di kepala kartu): membantu memilih mana yang dibaca dulu.
 const TANDA = {
@@ -32,6 +33,7 @@ const TANDA = {
   alur: { e: '🧭', l: 'Interaktif', c: 'chip-info' },
   tatalaksana: { e: '💊', l: 'Sering ditanya', c: 'chip-brand' },
   latihan: { e: '🎯', l: 'Soal ringan, bukan ujian', c: 'chip-warn' },
+  ukmppd: { e: '📝', l: 'Latihan ujian', c: 'chip-brand' },
   vinyet: { e: '🧠', l: 'Uji diri', c: 'chip-brand' },
   faq: { e: '🧠', l: 'Uji diri', c: 'chip-brand' },
   jebakan: { e: '⚠️', l: 'Sering menjebak', c: 'chip-danger' },
@@ -121,6 +123,7 @@ export default function Entry() {
   const [tocOpen, setTocOpen] = useState(false);
   const e = useMemo(() => data?.butir.find((x) => x.id === butir), [data, butir]);
   const idxE = data ? data.butir.findIndex((x) => x.id === butir) : -1;
+  const soal = useSoalBab(bab).butir[butir] || 0;
   const k = butirKey(bab, butir);
   useEffect(() => { if (e) dmAct.terakhir(k); }, [e, k]);
   useEffect(() => { window.scrollTo({ top: 0 }); }, [bab, butir]);
@@ -134,9 +137,11 @@ export default function Entry() {
     });
     // Latihan singkat (dibangun dari isi catatan) disisipkan sebelum kasus/tanya jawab/sumber.
     const at = ['vinyet', 'skenario', 'faq', 'jebakan', 'sumber'].map((key) => list.findIndex(({ s }) => s.key === key)).find((x) => x >= 0);
-    list.splice(at ?? list.length, 0, { s: { key: 'latihan', judul: 'Latihan singkat' }, i: 'latihan' });
+    const tambahan = [{ s: { key: 'latihan', judul: 'Latihan singkat' }, i: 'latihan' }];
+    if (soal > 0) tambahan.push({ s: { key: 'ukmppd', judul: 'Soal UKMPPD' }, i: 'ukmppd' });
+    list.splice(at ?? list.length, 0, ...tambahan);
     return list;
-  }, [e, mode]);
+  }, [e, mode, soal]);
   const ids = useMemo(() => secs.map(({ i }) => `s-${i}`), [secs]);
   const aktif = useScrollSpy(ids);
   const glosData = useDmGlosarium().data;
@@ -227,8 +232,8 @@ export default function Entry() {
                   </header>
                   <div className="pa-part-body">
                     {pandu && <Pemandu sk={s.key} mode={mode} />}
-                    <Isi sec={s} k={k} mode={mode} e={e} tingkat={tingkat} />
-                    {s.key !== 'latihan' && <AlatBagian sec={s} judulButir={e.judul} k={k} />}
+                    {s.key === 'ukmppd' ? <SoalUkmppd key={butir} bab={bab} butir={butir} jumlah={soal} /> : <Isi sec={s} k={k} mode={mode} e={e} tingkat={tingkat} />}
+                    {s.key !== 'latihan' && s.key !== 'ukmppd' && <AlatBagian sec={s} judulButir={e.judul} k={k} />}
                   </div>
                 </section>
               );

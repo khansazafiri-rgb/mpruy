@@ -67,7 +67,8 @@ routerAdd("GET", "/api/medcoel/progress", (e) => {
   const accMap = {};
   acc.forEach((r) => { accMap[r.subject] = r; });
   const studying = user.getStringSlice("studyingSubjects");
-  const perSubject = subjects.map((s) => {
+  // Stase Dokter Muda hanya ikut tampil bila sudah pernah dikerjakan, supaya daftar preklinik tidak membengkak.
+  const perSubject = subjects.filter((s) => s.getString("faculty") !== "dokter-muda" || accMap[s.id]).map((s) => {
     const chs = Object.keys(chSubject).filter((c) => chSubject[c] === s.id && perCh[c]);
     const done = chs.filter((c) => perCh[c].seen / perCh[c].total >= TUNTAS).length;
     const a = accMap[s.id] || { answered: 0, correct: 0 };

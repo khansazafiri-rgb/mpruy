@@ -7,6 +7,7 @@ import { EmptyState, ErrorState, PageLoader, ProgressBar, Segmented } from '@/co
 import { VideoMark } from '@/features/video/VideoSection';
 import { DM, butirKey, dmAct, useDmBab, useDmCakupan, useDmCari, useDmIndex, useDmVideoMarks, useProgres } from './dmApi';
 import { polos, Teks } from './Markup';
+import { SoalUkmppd, useSoalBab } from './SoalUkmppd';
 import { TingkatChip } from './Tingkat';
 
 const jml = (a, f) => a.reduce((n, x) => n + f(x), 0);
@@ -34,6 +35,7 @@ export function BabPage() {
   const { data, error, loading, reload } = useDmIndex();
   const p = useProgres();
   const video = useDmVideoMarks();
+  const soal = useSoalBab(bab);
   const [filter, setFilter] = useState('semua');
   const found = useMemo(() => {
     if (!data) return null;
@@ -65,6 +67,7 @@ export function BabPage() {
         {pertama && <Link to={`${DM}/${b.id}/${pertama.id}`} className="btn-primary btn-sm">{pahamN ? 'Lanjutkan' : 'Mulai'} <ArrowRight size={16} aria-hidden /></Link>}
         <Link to={`${DM}/kartu/${b.id}`} className="btn-secondary btn-sm"><Layers size={16} aria-hidden /> Kartu bab ini</Link>
       </div>
+      {soal.total > 0 && <section className="card space-y-1 p-4" aria-label="Soal UKMPPD bab ini"><h2 className="section-title">Soal UKMPPD</h2><SoalUkmppd key={b.id} bab={b.id} jumlah={soal.total} /></section>}
       <Segmented label="Saring" value={filter} onChange={setFilter} items={[{ value: 'semua', label: 'Semua' }, { value: 'belum', label: 'Belum paham' }, { value: 'gawat', label: 'Gawat darurat' }, ...(videoN ? [{ value: 'video', label: 'Ada video' }] : [])]} className="dm-filter" />
       {list.length === 0 && <EmptyState icon={Check} title="Tidak ada butir pada saringan ini">Ganti saringan di atas.</EmptyState>}
       <ul className="dm-butir-list">
@@ -82,6 +85,7 @@ export function BabPage() {
                     {x.faq > 0 && <span className="chip">{x.faq} tanya jawab</span>}
                     {(x.kasus > 0 || x.tilik > 0) && <span className="chip">{b.jenis === 'keterampilan' ? `${x.tilik} butir tilik` : `${x.kasus} soal kasus`}</span>}
                     {x.gambar > 0 && <span className="chip">{x.gambar} gambar</span>}
+                    {soal.butir[x.id] > 0 && <span className="chip chip-brand">{soal.butir[x.id]} soal UKMPPD</span>}
                   </span>
                 </span>
                 {video.ada.has(x.id) && <VideoMark done={video.selesai.has(x.id)} />}

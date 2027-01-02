@@ -18,7 +18,9 @@ export const facultyOf = (key) => FACULTIES.find((f) => f.key === key) || null;
 export const facultyByProgram = (name) => FACULTIES.find((f) => f.program === name) || null;
 
 /** Mata kuliah untuk satu fakultas. Fakultas lain (tidak dikenal) melihat semuanya. */
-export function subjectsFor(faculty, subjects) {
+export function subjectsFor(faculty, semua) {
+  // Soal Dokter Muda dibuka dari Catatan DM, bukan dari katalog mata kuliah.
+  const subjects = semua.filter((s) => s.faculty !== 'dokter-muda');
   if (!faculty) return subjects;
   const own = subjects.filter((s) => (s.faculty || '') === (faculty.key === 'kedokteran' ? '' : faculty.key));
   if (own.length || !faculty.slugs) return own;
