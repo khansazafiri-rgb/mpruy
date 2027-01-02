@@ -52,6 +52,7 @@ function chapterIndex(app, subjectId) {
 //   submission   id pengajuan (opsional)
 //   skipInvalid  true = soal valid tetap masuk walau ada yang bermasalah
 //   setTitle     judul bagian untuk soal Drilling (mis. judul PDF); soal Drilling dikelompokkan per judul ini
+//   butirByCode  { kodeSoal: idButir } untuk soal Catatan DM; disimpan di setTitle supaya bisa dilatih per butir
 //   dryRun       true = hanya pratinjau
 //   status       "published" (bawaan) | "draft"
 function run(app, opts) {
@@ -202,6 +203,7 @@ function run(app, opts) {
       r.set("campuses", campuses);
       r.set("source", opts.source || "admin");
       if (drilling) r.set("setTitle", String(opts.setTitle || "").slice(0, 200));
+      else if (q.code && opts.butirByCode && opts.butirByCode[q.code]) r.set("setTitle", String(opts.butirByCode[q.code]).slice(0, 200));
       if (opts.submission) r.set("submission", opts.submission);
       r.set("status", opts.status === "draft" ? "draft" : "published");
       r.set("schemaVersion", format.SCHEMA_VERSION);

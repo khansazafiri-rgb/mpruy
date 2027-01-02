@@ -237,7 +237,7 @@ function Work({ data, setData, repeats }) {
     </>}>
       <div className="study-heading">
         <div className="mb-3 flex items-center justify-between gap-2">
-          <Link to="/mata-kuliah" className="inline-flex min-h-9 items-center gap-2 text-sm font-medium text-ink-muted hover:text-brand"><ArrowLeft size={14} /> Mata kuliah</Link>
+          <Link to={a.settings?.dmBab ? `/catatan-dm/${a.settings.dmBab}${a.settings.dmButir ? `/${a.settings.dmButir}` : ''}` : '/mata-kuliah'} className="inline-flex min-h-9 items-center gap-2 text-sm font-medium text-ink-muted hover:text-brand"><ArrowLeft size={14} /> {a.settings?.dmBab ? 'Catatan DM' : 'Mata kuliah'}</Link>
           <Badge className={learning ? 'bg-brand-soft text-brand-dark' : 'bg-progress-soft text-progress'}><BookOpen size={12} /> {learning ? 'Mode Learning' : 'Mode ujian'}</Badge>
         </div>
         <h1>{a.title}</h1>
@@ -349,7 +349,8 @@ function Result({ data }) {
     const s = a.settings || {};
     try {
       let r;
-      if (a.kind === 'practice') r = await api('attempts/practice', { method: 'POST', body: { chapter: s.chapter, count: s.count, mode: s.mode } });
+      if (a.kind === 'practice' && s.dmBab) r = await api(`catatan-dm/soal/${s.dmBab}/mulai`, { method: 'POST', body: { butir: s.dmButir, count: s.count, mode: s.mode } });
+      else if (a.kind === 'practice') r = await api('attempts/practice', { method: 'POST', body: { chapter: s.chapter, count: s.count, mode: s.mode } });
       else if (a.kind === 'simulation') r = await api('attempts/simulation', { method: 'POST', body: { ...s } });
       else r = await api('attempts/package', { method: 'POST', body: { package: s.package, mode: s.mode } });
       nav(`/kerjakan/${r.attempt.id}`);
