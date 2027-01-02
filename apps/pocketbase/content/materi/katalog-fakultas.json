@@ -2713,7 +2713,7 @@
   "slug": "farmasi-farmakognosi",
   "name": "Farmakognosi",
   "group": "Bahan alam",
-  "description": "6 BAB catatan dan flashcard",
+  "description": "7 BAB catatan dan flashcard",
   "chapters": [
    {
     "title": "Simplisia dan pascapanen",
@@ -2732,12 +2732,16 @@
     "file": "farmasi-farmakognosi/bab-04-alkaloid.md"
    },
    {
+    "title": "Terpenoid dan minyak atsiri",
+    "file": "farmasi-farmakognosi/bab-05-terpenoid-dan-minyak-atsiri.md"
+   },
+   {
     "title": "Fenolik dan tanin",
-    "file": "farmasi-farmakognosi/bab-05-fenolik-dan-tanin.md"
+    "file": "farmasi-farmakognosi/bab-06-fenolik-dan-tanin.md"
    },
    {
     "title": "Obat dari hewan, mineral, dan laut",
-    "file": "farmasi-farmakognosi/bab-06-obat-dari-hewan-mineral-dan-laut.md"
+    "file": "farmasi-farmakognosi/bab-07-obat-dari-hewan-mineral-dan-laut.md"
    }
   ]
  },
@@ -3056,31 +3060,35 @@
   "slug": "farmasi-bioteknologi-farmasi",
   "name": "Bioteknologi Farmasi",
   "group": "Sediaan dan industri",
-  "description": "6 BAB catatan dan flashcard",
+  "description": "7 BAB catatan dan flashcard",
   "chapters": [
    {
+    "title": "DNA rekombinan",
+    "file": "farmasi-bioteknologi-farmasi/bab-01-dna-rekombinan.md"
+   },
+   {
     "title": "Kultur sel dan fermentasi",
-    "file": "farmasi-bioteknologi-farmasi/bab-01-kultur-sel-dan-fermentasi.md"
+    "file": "farmasi-bioteknologi-farmasi/bab-02-kultur-sel-dan-fermentasi.md"
    },
    {
     "title": "Protein terapeutik",
-    "file": "farmasi-bioteknologi-farmasi/bab-02-protein-terapeutik.md"
+    "file": "farmasi-bioteknologi-farmasi/bab-03-protein-terapeutik.md"
    },
    {
     "title": "Antibodi monoklonal",
-    "file": "farmasi-bioteknologi-farmasi/bab-03-antibodi-monoklonal.md"
+    "file": "farmasi-bioteknologi-farmasi/bab-04-antibodi-monoklonal.md"
    },
    {
     "title": "Vaksin modern",
-    "file": "farmasi-bioteknologi-farmasi/bab-04-vaksin-modern.md"
+    "file": "farmasi-bioteknologi-farmasi/bab-05-vaksin-modern.md"
    },
    {
     "title": "Terapi gen dan sel",
-    "file": "farmasi-bioteknologi-farmasi/bab-05-terapi-gen-dan-sel.md"
+    "file": "farmasi-bioteknologi-farmasi/bab-06-terapi-gen-dan-sel.md"
    },
    {
     "title": "Formulasi produk biologi",
-    "file": "farmasi-bioteknologi-farmasi/bab-06-formulasi-produk-biologi.md"
+    "file": "farmasi-bioteknologi-farmasi/bab-07-formulasi-produk-biologi.md"
    }
   ]
  },
@@ -3089,7 +3097,7 @@
   "slug": "farmasi-farmakologi",
   "name": "Farmakologi (Farmasi)",
   "group": "Farmakologi dan klinik",
-  "description": "7 BAB catatan dan flashcard",
+  "description": "8 BAB catatan dan flashcard",
   "chapters": [
    {
     "title": "Pengantar obat",
@@ -3100,24 +3108,28 @@
     "file": "farmasi-farmakologi/bab-02-farmakodinamik.md"
    },
    {
+    "title": "Saraf otonom",
+    "file": "farmasi-farmakologi/bab-03-saraf-otonom.md"
+   },
+   {
     "title": "Autakoid dan antiradang",
-    "file": "farmasi-farmakologi/bab-03-autakoid-dan-antiradang.md"
+    "file": "farmasi-farmakologi/bab-04-autakoid-dan-antiradang.md"
    },
    {
     "title": "Saraf pusat",
-    "file": "farmasi-farmakologi/bab-04-saraf-pusat.md"
+    "file": "farmasi-farmakologi/bab-05-saraf-pusat.md"
    },
    {
     "title": "Kardiovaskular dan ginjal",
-    "file": "farmasi-farmakologi/bab-05-kardiovaskular-dan-ginjal.md"
+    "file": "farmasi-farmakologi/bab-06-kardiovaskular-dan-ginjal.md"
    },
    {
     "title": "Endokrin",
-    "file": "farmasi-farmakologi/bab-06-endokrin.md"
+    "file": "farmasi-farmakologi/bab-07-endokrin.md"
    },
    {
     "title": "Kemoterapi dan antimikroba",
-    "file": "farmasi-farmakologi/bab-07-kemoterapi-dan-antimikroba.md"
+    "file": "farmasi-farmakologi/bab-08-kemoterapi-dan-antimikroba.md"
    }
   ]
  },
@@ -3126,7 +3138,7 @@
   "slug": "farmasi-farmakokinetika",
   "name": "Farmakokinetika",
   "group": "Farmakologi dan klinik",
-  "description": "7 BAB catatan dan flashcard",
+  "description": "8 BAB catatan dan flashcard",
   "chapters": [
    {
     "title": "Konsep dasar ADME",
@@ -3141,20 +3153,24 @@
     "file": "farmasi-farmakokinetika/bab-03-pemberian-oral-dan-absorpsi.md"
    },
    {
+    "title": "Infus dan dosis berulang",
+    "file": "farmasi-farmakokinetika/bab-04-infus-dan-dosis-berulang.md"
+   },
+   {
     "title": "Model multikompartemen",
-    "file": "farmasi-farmakokinetika/bab-04-model-multikompartemen.md"
+    "file": "farmasi-farmakokinetika/bab-05-model-multikompartemen.md"
    },
    {
     "title": "Farmakokinetik nonlinear",
-    "file": "farmasi-farmakokinetika/bab-05-farmakokinetik-nonlinear.md"
+    "file": "farmasi-farmakokinetika/bab-06-farmakokinetik-nonlinear.md"
    },
    {
     "title": "Analisis nonkompartemen",
-    "file": "farmasi-farmakokinetika/bab-06-analisis-nonkompartemen.md"
+    "file": "farmasi-farmakokinetika/bab-07-analisis-nonkompartemen.md"
    },
    {
     "title": "Hitung dosis dan TDM klinik",
-    "file": "farmasi-farmakokinetika/bab-07-hitung-dosis-dan-tdm-klinik.md"
+    "file": "farmasi-farmakokinetika/bab-08-hitung-dosis-dan-tdm-klinik.md"
    }
   ]
  },
