@@ -48,25 +48,42 @@ kompleksitas kuadratik).
 Kesimpulan: aman diterima untuk sekarang. Rekomendasi: migrasi ke Tailwind 4
 sebagai pekerjaan terpisah, dengan pengecekan tampilan di semua halaman.
 
-### React Router 6.x (2 moderate), runtime, celah ditutup di kode
+### React Router 6.x
 
-- **GHSA-wrjc-x8rr-h8h6**: open redirect lewat garis miring terbalik (`/\evil.com`)
-  di `<Link>`/`useNavigate`. Perbaikannya hanya ada di react-router 7.18.
-  Celah ini **memang bisa dipicu** di kode lama: halaman Masuk meneruskan
-  `?lanjut=` ke `navigate()` hanya dengan cek `startsWith('/')`. Sekarang
-  semua jalur dinamis (`?lanjut=` dan tautan notifikasi) lewat
-  `src/lib/safePath.js`, yang hanya menerima jalur internal biasa dan menolak
-  `//`, `/\`, karakter kontrol, spasi, serta bentuk ter-encode
-  (`/%5C`, `/%2F%2F`). Ada tesnya di `src/lib/safePath.test.mjs`.
-  Aturan untuk kode baru: jangan memberi `navigate()`/`<Link to>` nilai dari URL
-  atau data pengguna tanpa `safeInternalPath()`.
-- **GHSA-337j-9hxr-rhxg**: injeksi constructor lewat `deserializeErrors()` saat
-  hidrasi SSR. MEDCOEL tidak memakai SSR maupun data router
-  (`createBrowserRouter`); hanya `<BrowserRouter>` biasa. Tidak terdampak.
+Sudah diselesaikan, lihat pembaruan di bawah.
 
-Rekomendasi: naik ke react-router 7 saat ada waktu untuk menguji ulang semua
-halaman (API yang dipakai, seperti `BrowserRouter`, `Routes`, `Link`,
-`useNavigate`, dan `useSearchParams`, tetap ada di v7).
+## Pembaruan 2 Januari 2027: React Router 7 dan DOMPurify 3.5
+
+Gerbang audit di `deploy/update-medcoel.sh` (`npm audit --omit=dev`, berhenti
+pada high/critical) menahan rilis: dompurify high, react-router high,
+react-router-dom moderate. Seri 6.x berakhir di 6.30.6 tanpa tambalan.
+
+| Paket | Sebelum | Sesudah |
+|---|---|---|
+| react-router-dom / react-router | 6.30.6 | 7.18.8 (`@remix-run/router` hilang) |
+| dompurify | 3.4.17 | 3.5.3 |
+
+Apakah celahnya terpakai di aplikasi ini (dilihat dari isi bundle produksi):
+
+| Advisory | Terpakai? |
+|---|---|
+| GHSA-wrjc-x8rr-h8h6, open redirect `\` di `<Link>`/`useNavigate` | Ya. Sebelumnya sudah ditutup di kode lewat `safeInternalPath()` |
+| GHSA-x8j4-g9rr-8j87, ReDoS `matchPath`/`matchRoutes` | Kodenya ikut (`<Routes>`), tetapi hanya berjalan di browser pengunjung sendiri |
+| GHSA-7m2v-44vx-v55w, open redirect di `redirect()` | Tidak, `redirect()` tidak dipakai |
+| GHSA-337j-9hxr-rhxg, `deserializeErrors()` saat hidrasi SSR | Tidak, tidak ada SSR dan kodenya tidak ikut |
+| GHSA-qm7q-q8h9-jg8q dan GHSA-hrxw-jjj6-2g2j, bypass `SAFE_FOR_TEMPLATES` | Tidak, opsi itu tidak dinyalakan |
+
+Catatan upgrade:
+
+- Impor tetap dari `react-router-dom`.
+- `<BrowserRouter useTransitions={false}>` di `src/main.jsx` menjaga pergantian
+  halaman tetap seperti v6. Jangan dilepas tanpa menguji ulang halaman yang
+  menyimpan isian di URL (`useSearchParams`).
+- v7 butuh Node >= 20 dan React >= 18.
+
+Sesudahnya `npm audit --omit=dev`: **0**. `npm audit` penuh masih 5 temuan
+build/dev (vite dan cross-spawn critical, js-yaml high, postcss-selector-parser
+dan semver moderate); tidak ikut ke `dist` dan belum ditangani.
 
 ## Cara mengulang audit
 

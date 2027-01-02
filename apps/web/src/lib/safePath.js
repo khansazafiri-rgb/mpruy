@@ -1,10 +1,9 @@
 // Jalur internal yang aman untuk navigate()/<Link> dari sumber yang bisa
 // dikendalikan orang lain (parameter ?lanjut=, tautan notifikasi).
 //
-// React Router 6.x masih rentan open redirect lewat garis miring terbalik
-// ("/\evil.com" dibaca browser sebagai "//evil.com"); perbaikannya baru ada di
-// v7 (GHSA-wrjc-x8rr-h8h6). Selama masih di v6, semua jalur dinamis wajib
-// lewat fungsi ini: hanya jalur relatif-root biasa yang diterima.
+// Open redirect lewat garis miring terbalik (GHSA-wrjc-x8rr-h8h6) sudah ditambal
+// di React Router 7.18, tetapi saringan ini tetap dipakai sebagai lapisan kedua:
+// semua jalur dinamis wajib lewat fungsi ini, hanya jalur relatif-root biasa yang diterima.
 export function safeInternalPath(raw, fallback = '/beranda') {
   if (typeof raw !== 'string') return fallback;
   const p = raw.trim();
