@@ -62,23 +62,6 @@ Durasi infeksius tidak dapat disimpulkan hanya dari gejala: shedding virus dapat
 
 **KORELASI TERAPI**: oseltamivir menghambat neuraminidase; baloxavir menghambat cap-dependent endonuclease pada kompleks polymerase. Target antivirus ini tidak berlaku otomatis pada RSV/SARS-CoV-2. [CDC influenza antivirals 2026]
 
-## Antigenic Drift vs Shift — Topik Paling High-Yield {highyield}
-
-ANTIGENIC DRIFT adalah akumulasi mutasi kecil yang mengubah antigen permukaan virus, terutama HA/NA. Imunitas dari infeksi atau vaksin sebelumnya mungkin kurang cocok; drift adalah salah satu alasan formulasi vaksin influenza diperbarui dan vaksinasi dilakukan secara musiman. Drift terjadi pada influenza A dan B.
-
-ANTIGENIC SHIFT adalah perubahan antigenik besar pada influenza A, biasanya melalui reassortment segmen genom saat dua virus influenza A menginfeksi sel yang sama. Virus progeni dapat menerima kombinasi segmen dari kedua virus sehingga menghasilkan subtipe/konstelasi antigen baru. Karena populasi mungkin memiliki imunitas rendah, perubahan ini dapat berhubungan dengan risiko pandemi apabila transmisi manusia-ke-manusia efisien.
-
-- PENTING: shift bukan sinonim semua mutasi besar, dan tidak semua reassortment menyebabkan pandemi. Influenza B tidak menjadi sumber antigenic shift pandemi seperti influenza A dalam pengertian klasik.
-
-> [!warning] Jebakan ujian
-> 'Influenza berubah sedikit tiap musim' → DRIFT. 'Subtipe influenza A baru muncul karena pertukaran segmen dari inang berbeda' → SHIFT. Jangan menyebut perubahan varian SARS-CoV-2 sebagai influenza antigenic shift.
-
-![Antigenic drift (mutasi bertahap) vs antigenic shift (reassortment segmen influenza A).](https://lh3.googleusercontent.com/d/1crtFyx8fMhM6_pN8XQMUCFUOF8NA7JET)
-
-**GAMBAR BAGIAN KIRI**: satu garis keturunan virus mengalami mutasi bertahap, menyebabkan perubahan bentuk epitope HA/NA. Perhatikan anak panah berurutan sebagai perubahan yang terakumulasi dari waktu ke waktu (drift). Konsekuensi: antibodi yang terbentuk terhadap antigen lama mungkin mengenali antigen baru dengan afinitas lebih rendah.
-
-**GAMBAR BAGIAN KANAN**: dua virus influenza A dengan segmen genom yang berbeda masuk ke sel yang sama; saat perakitan, delapan segmen dapat tersusun sebagai kombinasi baru (reassortment/shift). Ilustrasi adalah model konsep, bukan bukti setiap peristiwa shift otomatis menimbulkan strain pandemi. [WHO/CDC influenza virology]
-
 ## Epidemiologi Influenza: Masa Inkubasi, Transmisi, dan Pola Gejala
 
 Masa inkubasi influenza biasanya sekitar 1–4 hari (rata-rata 2 hari). Gejala dapat mulai mendadak: demam/meriang, menggigil, sakit kepala, nyeri otot, lelah berat, batuk kering, nyeri tenggorok dan rinore. Demam tidak wajib ada; pasien tua atau imunokompromais kadang tidak menunjukkan demam jelas.
@@ -132,6 +115,10 @@ Terapi RSV pada kebanyakan pasien adalah SUPORTIF, bukan oseltamivir. Oksigen bi
 - **HMPV**: Gejala dominan — ISPA, wheezing, bronkiolitis/pneumonia; Kelompok yang patut diwaspadai — bayi, lansia, imunokompromais; Antiviral khusus — suportif.
 
 **Catatan**: banyak gejala saling bertumpang tindih. Gambaran tidak menggantikan tes dan evaluasi klinis, serta pilihan antiviral dipengaruhi usia, durasi, kontraindikasi dan ketersediaan. [CDC 2025–2026]
+
+```visual
+{"jenis":"banding","judul":"Virus saluran napas yang sering dibandingkan","panel":[{"judul":"Influenza","nilai":["Mendadak demam, mialgia, batuk","Lansia, hamil, komorbid"],"nada":"warn"},{"judul":"RSV","nilai":["Bronkiolitis dengan mengi","Bayi dan lansia"],"nada":"info"},{"judul":"Rhinovirus","nilai":["Pilek ringan","Pencetus serangan asma"],"nada":"good"},{"judul":"Parainfluenza","nilai":["Croup dengan batuk menggonggong","Anak kecil"],"nada":"info"}],"baris":["Ciri khas","Kelompok paling rawan"]}
+```
 
 ## Gejala, Temuan Fisik, dan Cara Menilai Tingkat Keparahan
 
@@ -296,6 +283,10 @@ Bagan adalah alat pemahaman, bukan resep otomatis. Jangan menyamakan batas 48 ja
 9. RSV/bentuk ringan lain: tata laksana suportif, tetapi evaluasi ulang pada bayi/lansia bila makan-minum atau napas memburuk.
 10. SAKSIKAN kembali red flags, instruksikan kontrol, edukasi penularan dan larangan antibiotik tanpa indikasi.
 
+```visual
+{"jenis":"alur","judul":"Pasien demam dan batuk dengan dugaan virus","langkah":[{"t":"Nilai tanda bahaya lebih dulu","nada":"bad"},{"t":"Tentukan onset dan faktor risiko","nada":"info"},{"t":"Tes bila mengubah keputusan","nada":"info"},{"t":"Antivirus secepatnya pada risiko tinggi","nada":"warn"},{"t":"Suportif, isolasi, dan jadwal kontrol","nada":"good"}]}
+```
+
 ## Perbandingan Terapi Spesifik Berdasarkan Waktu Onset
 
 **INFLUENZA**: manfaat antiviral paling besar jika dimulai dalam 48 jam untuk pasien tidak berkomplikasi; bagi pasien rawat inap, berat, progresif, atau high-risk, terapi dimulai secepat mungkin meskipun >48 jam.
@@ -369,33 +360,30 @@ KASUS 12. RSV pada lansia 80 tahun dengan PPOK makin sesak, SpO₂ rendah. Jawab
 
 Influenza klasik sering berawal mendadak dengan demam, mialgia, malaise dan batuk; strukturnya RNA (-) 8 segmen, HA untuk perlekatan dan NA untuk pelepasan. Antigenic DRIFT menjelaskan mutasi musiman; SHIFT pada influenza A dapat menghasilkan kombinasi segmen baru. SARS-CoV-2 memiliki spike–ACE2 dengan spektrum klinis luas dan pilihan antiviral untuk pasien berisiko. RSV menimbulkan bronkiolitis pada bayi serta penyakit berat pada lansia/komorbid dan umumnya ditangani suportif. Tes NAAT/RT-PCR lebih sensitif daripada sebagian antigen cepat; negatif rapid flu tidak mengeksklusi influenza. Pada influenza berat/dirawat/high risk, antivirus tidak menunggu tes dan tidak dibatasi secara mutlak oleh 48 jam. Evaluasi red flags serta kerja napas selalu menjadi prioritas. Vaksinasi, kebersihan tangan, udara bersih, dan tindakan pencegahan penularan adalah dasar pencegahan.
 
+## Antigenic Drift vs Shift — Topik Paling High-Yield {highyield}
+
+ANTIGENIC DRIFT adalah akumulasi mutasi kecil yang mengubah antigen permukaan virus, terutama HA/NA. Imunitas dari infeksi atau vaksin sebelumnya mungkin kurang cocok; drift adalah salah satu alasan formulasi vaksin influenza diperbarui dan vaksinasi dilakukan secara musiman. Drift terjadi pada influenza A dan B.
+
+ANTIGENIC SHIFT adalah perubahan antigenik besar pada influenza A, biasanya melalui reassortment segmen genom saat dua virus influenza A menginfeksi sel yang sama. Virus progeni dapat menerima kombinasi segmen dari kedua virus sehingga menghasilkan subtipe/konstelasi antigen baru. Karena populasi mungkin memiliki imunitas rendah, perubahan ini dapat berhubungan dengan risiko pandemi apabila transmisi manusia-ke-manusia efisien.
+
+- PENTING: shift bukan sinonim semua mutasi besar, dan tidak semua reassortment menyebabkan pandemi. Influenza B tidak menjadi sumber antigenic shift pandemi seperti influenza A dalam pengertian klasik.
+
+> [!warning] Jebakan ujian
+> 'Influenza berubah sedikit tiap musim' → DRIFT. 'Subtipe influenza A baru muncul karena pertukaran segmen dari inang berbeda' → SHIFT. Jangan menyebut perubahan varian SARS-CoV-2 sebagai influenza antigenic shift.
+
+![Antigenic drift (mutasi bertahap) vs antigenic shift (reassortment segmen influenza A).](https://lh3.googleusercontent.com/d/1crtFyx8fMhM6_pN8XQMUCFUOF8NA7JET)
+
+**GAMBAR BAGIAN KIRI**: satu garis keturunan virus mengalami mutasi bertahap, menyebabkan perubahan bentuk epitope HA/NA. Perhatikan anak panah berurutan sebagai perubahan yang terakumulasi dari waktu ke waktu (drift). Konsekuensi: antibodi yang terbentuk terhadap antigen lama mungkin mengenali antigen baru dengan afinitas lebih rendah.
+
+**GAMBAR BAGIAN KANAN**: dua virus influenza A dengan segmen genom yang berbeda masuk ke sel yang sama; saat perakitan, delapan segmen dapat tersusun sebagai kombinasi baru (reassortment/shift). Ilustrasi adalah model konsep, bukan bukti setiap peristiwa shift otomatis menimbulkan strain pandemi. [WHO/CDC influenza virology]
+
 ## Flashcard {kartu}
 
-- [Virus Utama — Taksonomi dan Gambaran yang Harus Dibedakan] Apa yang dimaksud dengan INFLUENZA A/B pada Virus Utama — Taksonomi dan Gambaran yang Harus Dibedakan? :: Famili Orthomyxoviridae; genom RNA sense-negatif BERSEGMEN. Influenza A dapat diklasifikasikan menurut protein H (hemagglutinin) dan N (neuraminidase), seperti A(H1N1) dan A(H3N2). Influenza B tidak dikelompokkan sebagai H1N1/H3N2; sirkulasi dan formulasi vaksin mengikuti pemantauan virologis.
-- [Virus Utama — Taksonomi dan Gambaran yang Harus Dibedakan] Apa yang dimaksud dengan SARS-CoV-2 pada Virus Utama — Taksonomi dan Gambaran yang Harus Dibedakan? :: Famili Coronaviridae; RNA sense-positif tidak bersegmen, protein spike (S) berinteraksi dengan ACE2; spektrum dari asimtomatik hingga pneumonia berat/ARDS. Variasi antigenik terjadi karena perubahan genom, tetapi bukan mekanisme reassortment delapan segmen khas influenza.
-- [Virus Utama — Taksonomi dan Gambaran yang Harus Dibedakan] Pada Virus Utama — Taksonomi dan Gambaran yang Harus Dibedakan, apa LAINNYAnya? :: Rhinovirus (common cold), parainfluenza virus (croup), adenovirus (faringokonjungtivitis dan kadang pneumonia), human metapneumovirus/HMPV (bronkiolitis/pneumonia), serta coronavirus musiman. Adenovirus adalah DNA virus, sehingga tidak semua virus respiratori memiliki genom RNA.
-- [SARS-CoV-2 — Masuknya Virus, Spektrum Klinis, dan Komplikasi] Apa yang dimaksud dengan KONTEXT pada SARS-CoV-2 — Masuknya Virus, Spektrum Klinis, dan Komplikasi? :: Terapi COVID-19 rawat jalan untuk pasien berisiko mempunyai jendela waktu berbeda dari influenza dan memerlukan pemeriksaan interaksi obat, terutama bila menggunakan nirmatrelvir/ritonavir. [CDC COVID outpatient 8 Oktober 2026]
-- [Virus Parainfluenza, Adenovirus, Rhinovirus, HMPV] Jelaskan ADENOVIRUS pada Virus Parainfluenza, Adenovirus, Rhinovirus, HMPV (Influenza & Infeksi Virus Respirasi). :: Virus DNA nonenveloped yang dapat menyebabkan demam, faringitis eksudatif, konjungtivitis dan penyakit respiratori; beberapa kasus berat pada populasi tertentu. Pharyngoconjunctival fever adalah petunjuk klasik, tetapi tidak setiap pasien adenovirus memiliki konjungtivitis.
-- [Virus Parainfluenza, Adenovirus, Rhinovirus, HMPV] Jelaskan HUMAN METAPNEUMOVIRUS (HMPV) dalam konteks Virus Parainfluenza, Adenovirus, Rhinovirus, HMPV. :: Virus respiratori yang dapat memberi ISPA, bronkiolitis, atau pneumonia; terutama penting pada anak kecil, lansia dan pasien imunokompromais. Secara klinis sulit dibedakan dari RSV tanpa tes.
-- [Tabel 2.1 — Perbandingan Sindrom Respiratori Virus] Apa yang dimaksud dengan Influenza A/B pada Tabel 2.1 — Perbandingan Sindrom Respiratori Virus? :: Gejala dominan — onset sering mendadak; demam/menggigil, mialgia, sakit kepala, batuk; Kelompok yang patut diwaspadai — rawat inap, ibu hamil, lansia, anak kecil, komorbid, imunokompromais; Antiviral khusus — oseltamivir dan opsi lain sesuai usia/indikasi.
-- [Tabel 2.1 — Perbandingan Sindrom Respiratori Virus] Apa yang dimaksud dengan RSV pada Tabel 2.1 — Perbandingan Sindrom Respiratori Virus? :: Gejala dominan — pilek diikuti batuk, wheezing, takipnea; bronkiolitis pada bayi; Kelompok yang patut diwaspadai — bayi, lansia, penyakit jantung-paru, imunokompromais; Antiviral khusus — terapi suportif pada mayoritas; tanpa antivirus rutin.
-- [Tabel 2.1 — Perbandingan Sindrom Respiratori Virus] Apa yang dimaksud dengan Adenovirus pada Tabel 2.1 — Perbandingan Sindrom Respiratori Virus? :: Gejala dominan — faringitis ± konjungtivitis; beberapa pneumonia; Kelompok yang patut diwaspadai — anak, kelompok padat, imunokompromais; Antiviral khusus — suportif pada kasus biasa.
-- [Tabel 2.1 — Perbandingan Sindrom Respiratori Virus] Apa yang dimaksud dengan Rhinovirus pada Tabel 2.1 — Perbandingan Sindrom Respiratori Virus? :: Gejala dominan — bersin, rinore, kongesti, batuk; Kelompok yang patut diwaspadai — penderita asma/PPOK; Antiviral khusus — suportif.
-- [Gejala, Temuan Fisik, dan Cara Menilai Tingkat Keparahan] Apa yang dimaksud dengan Anamnesis pada Gejala, Temuan Fisik, dan Cara Menilai Tingkat Keparahan? :: Tanggal onset, demam, menggigil, batuk, pilek, anosmia, dispnea, nyeri dada, mual, penurunan asupan, jumlah BAK (dehidrasi), status vaksin, kontak epidemiologis, obat yang dikonsumsi dan kondisi imunosupresi/kehamilan. Cari tanda infeksi bakteri sekunder bila sempat membaik lalu kembali demam atau terjadi perburukan.
-- [Gejala, Temuan Fisik, dan Cara Menilai Tingkat Keparahan] Apa yang dimaksud dengan Hindari anchoring pada Gejala, Temuan Fisik, dan Cara Menilai Tingkat Keparahan? :: Hasil tes virus positif tidak menghalangi infeksi bakteri sekunder atau koinfeksi virus lain. [CDC Clinical Signs Influenza 2026]
-- [Pemeriksaan Laboratorium: Antigen vs RT-Pcr/NAAT] Apa yang dimaksud dengan SWAB NASOFARING/AN-NASAL pada Pemeriksaan Laboratorium: Antigen vs RT-Pcr/NAAT? :: Kualitas dan waktu pengambilan sampel memengaruhi sensitivitas. Pada penyakit saluran bawah berat, sampel bawah dapat dipertimbangkan oleh tim klinis. Gunakan panel multiplex influenza A/B + SARS-CoV-2 ± RSV bila tersedia/tepat; koinfeksi mungkin terjadi.
-- [Faktor Risiko Influenza Berat dan Kelompok Prioritas Antiviral] Jelaskan Contoh risiko dalam konteks Faktor Risiko Influenza Berat dan Kelompok Prioritas Antiviral. :: Usia lanjut, anak usia kecil (khususnya <2 tahun), kehamilan dan sampai 2 minggu postpartum, imunokompromais, asma/PPOK, penyakit jantung/renal/hepar/metabolik tertentu, obesitas sangat berat, serta penghuni fasilitas perawatan jangka panjang.
-- [Influenza pada Kehamilan, Anak, dan Pasien Imunokompromais] Jelaskan IMUNOKOMPROMAIS pada Influenza pada Kehamilan, Anak, dan Pasien Imunokompromais (Influenza & Infeksi Virus Respirasi). :: Gejala dapat atipikal, shedding lebih lama, replikasi virus berkepanjangan, dan kadang membutuhkan terapi yang disesuaikan dengan kondisi; konsultasi spesialis bila penyakit berat atau tidak responsif. [CDC Obstetric Antiviral Guidance; CDC Influenza Clinical Signs]
-- [Terapi Covid-19 Rawat Jalan Berisiko Tinggi — Jendela Waktu] Apa yang dimaksud dengan REMDESIVIR pada Terapi Covid-19 Rawat Jalan Berisiko Tinggi — Jendela Waktu? :: Membutuhkan 3 hari infus berturut-turut untuk pasien rawat jalan yang memenuhi syarat, evaluasi fungsi hati dan prothrombin time sesuai protokol.
-- [Vaksin dan Imunisasi: Influenza, Covid-19, Rsv] Jelaskan COVID-19 pada Vaksin dan Imunisasi: Influenza, Covid-19, Rsv (Influenza & Infeksi Virus Respirasi). :: Anjuran dosis pembaruan serta kelompok prioritas dapat berubah seiring epidemiologi, otoritas regulasi, dan kebijakan lokal; gunakan panduan Kemenkes dan program imunisasi Indonesia yang berlaku, bukan mengimpor angka rekomendasi negara lain secara mentah.
-- [Komplikasi Influenza, Covid-19 dan Rsv] Apa yang dimaksud dengan ARDS pada Komplikasi Influenza, Covid-19 dan Rsv? :: Respons inflamasi berat menyebabkan kerusakan sawar alveolo-kapiler, edema nonkardiogenik dan hipoksemia yang signifikan. Ini kegawatdaruratan, bukan 'ISPA berat' yang cukup ditangani simptomatik.
-- [Komplikasi Influenza, Covid-19 dan Rsv] Jelaskan EKSAERBASI PENYAKIT KRONIK dalam konteks Komplikasi Influenza, Covid-19 dan Rsv. :: Virus dapat memicu asma, PPOK, dan membebani jantung. COVID-19 dapat disertai komplikasi sistemik/keluhan berkepanjangan pada sebagian pasien. RSV dapat berbahaya bagi bayi prematur, pasien dengan penyakit jantung bawaan, dan lansia.
-- [Red Flags dan Kapan Membutuhkan Evaluasi Darurat] Apa yang dimaksud dengan Khusus LANSIA pada Red Flags dan Kapan Membutuhkan Evaluasi Darurat? :: Perubahan mental akut, jatuh, penurunan kemampuan aktivitas, atau anoreksia tanpa demam jelas dapat menyertai infeksi berat.
-- [Koinfeksi dan Antibiotic Stewardship] Apa yang dimaksud dengan SAFETY-NETTING pada Koinfeksi dan Antibiotic Stewardship? :: Jelaskan kapan kontrol, red flags, pencegahan penularan, obat yang boleh digunakan, dan bahwa batuk residual tidak selalu berarti membutuhkan antibiotik.
-- [Perbandingan Terapi Spesifik Berdasarkan Waktu Onset] Apa yang dimaksud dengan INFLUENZA pada Perbandingan Terapi Spesifik Berdasarkan Waktu Onset? :: Manfaat antiviral paling besar jika dimulai dalam 48 jam untuk pasien tidak berkomplikasi; bagi pasien rawat inap, berat, progresif, atau high-risk, terapi dimulai secepat mungkin meskipun >48 jam.
-- [Perbandingan Terapi Spesifik Berdasarkan Waktu Onset] Apa yang dimaksud dengan RSV pada Perbandingan Terapi Spesifik Berdasarkan Waktu Onset? :: Tidak ada antiviral rutin untuk bronkiolitis biasa, sehingga fokusnya bukan 'hari keberapa harus diberi oseltamivir' melainkan kestabilan, hidrasi dan dukungan respirasi. Vaksin/antibodi RSV adalah pencegahan, bukan terapi akut.
-- [Perbandingan Terapi Spesifik Berdasarkan Waktu Onset] Jelaskan TABEL WAKTU UNTUK CBT dalam konteks Perbandingan Terapi Spesifik Berdasarkan Waktu Onset. :: Flu sehat ringan → 48 jam; Flu berat/high risk → segera meskipun >48 jam; COVID high risk → 5 atau 7 hari sesuai pilihan; RSV → suportif.
-- [OSCE: Pemeriksaan Klinis Terarah Infeksi Virus Respirasi] Apa yang dimaksud dengan HISTORY pada OSCE: Pemeriksaan Klinis Terarah Infeksi Virus Respirasi? :: Awitan gejala, karakter batuk, durasi demam, mialgia, sesak, wheezing, gangguan menelan, kemampuan minum, riwayat asma/PPOK, penyakit jantung/diabetes/renal, riwayat obat, alergi, imunisasi, kehamilan, dan anggota rumah dengan penyakit serupa.
-- [OSCE: Pemeriksaan Klinis Terarah Infeksi Virus Respirasi] Apa yang dimaksud dengan ASSESSMENT pada OSCE: Pemeriksaan Klinis Terarah Infeksi Virus Respirasi? :: Jelaskan sindrom (URTI, ILI, bronkiolitis, pneumonia), kemungkinan etiologi tanpa memaksakan kepastian, dan alasan tes bila perlu. Jelaskan antiviral hanya jika memenuhi syarat dan waktunya tepat.
-- [Influenza & Infeksi Virus Respirasi] Apa yang dimaksud dengan ANTIGENIC SHIFT pada Influenza & Infeksi Virus Respirasi? :: Perubahan antigenik besar pada influenza A, biasanya melalui reassortment segmen genom saat dua virus influenza A menginfeksi sel yang sama. Virus progeni dapat menerima kombinasi segmen dari kedua virus sehingga menghasilkan subtipe/konstelasi antigen baru. Karena populasi mungkin memiliki imunitas rendah, perubahan ini dapat berhubungan dengan risiko pandemi apabila transmisi manusia-ke-manusia efisien
-- [Antigenic Drift vs Shift — Topik Paling High-Yield] Apa jebakan yang sering muncul pada soal tentang Antigenic Drift vs Shift — Topik Paling High-Yield? :: 'Influenza berubah sedikit tiap musim' → DRIFT. 'Subtipe influenza A baru muncul karena pertukaran segmen dari inang berbeda' → SHIFT. Jangan menyebut perubahan varian SARS-CoV-2 sebagai influenza antigenic shift.
+- [Antigen] Apa yang dimaksud antigenic drift pada virus influenza? :: Mutasi kecil bertahap pada HA/NA.
+- [Antigen] Apa yang dimaksud antigenic shift pada virus influenza? :: Reassortment segmen menghasilkan antigen baru.
+- [Antigen] Tipe influenza apa yang dapat mengalami antigenic shift? :: Influenza A.
+- [Antigen] Mengapa vaksin influenza perlu diberikan ulang setiap tahun? :: Antigen berubah karena drift.
+- [Klinis] Bagaimana gejala influenza dibandingkan dengan selesma biasa? :: Mendadak, demam tinggi, mialgia, lemas berat.
+- [Klinis] Apa obat antivirus yang dipakai pada penyakit influenza? :: Oseltamivir (penghambat neuraminidase).
+- [Klinis] Kapan antivirus influenza paling bermanfaat jika diberikan? :: Dalam 48 jam sejak gejala.
+- [Klinis] Komplikasi paru apa yang sering menyusul penyakit influenza? :: Pneumonia bakteri sekunder.

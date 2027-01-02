@@ -89,11 +89,9 @@ test('setiap catatan di index.json menunjuk BAB yang ada di katalog', () => {
   assert.deepEqual(index.filter((e) => e.subject === 'patologi-anatomi').map((e) => e.chapter).sort(), [...patologi].sort(), 'ke-13 BAB Patologi Anatomi lengkap');
   const parasit = cat.find((s) => s.slug === 'parasitologi').chapters;
   assert.deepEqual(index.filter((e) => e.subject === 'parasitologi').map((e) => e.chapter).sort(), [...parasit].sort(), 'ke-8 BAB Parasitologi lengkap');
-  // Mikrobiologi: BAB 10 (Virus Eksantematous) masih kosong di dokumen sumber, jadi sengaja belum ada catatannya.
+  // Mikrobiologi BAB 10 tidak ada di dokumen sumber; catatannya disusun terpisah.
   const mikro = cat.find((s) => s.slug === 'mikrobiologi').chapters;
-  const have = index.filter((e) => e.subject === 'mikrobiologi').map((e) => e.chapter);
-  assert.deepEqual([...mikro.filter((c) => !have.includes(c))], ['Virus Eksantematous (Campak, Rubella, Varicella)']);
-  assert.equal(have.length, 11);
+  assert.deepEqual(index.filter((e) => e.subject === 'mikrobiologi').map((e) => e.chapter).sort(), [...mikro].sort(), 'ke-12 BAB Mikrobiologi lengkap');
   const farmako = cat.find((s) => s.slug === 'farmakologi').chapters;
   assert.deepEqual(index.filter((e) => e.subject === 'farmakologi').map((e) => e.chapter).sort(), [...farmako].sort(), 'ke-14 BAB Farmakologi lengkap');
   const pk = cat.find((s) => s.slug === 'patologi-klinik').chapters;
@@ -151,7 +149,7 @@ function runSync(app) {
   const mod = { exports: {} };
   const logs = [];
   vm.runInNewContext(readFileSync(new URL('../pb_hooks/lib/materiSync.js', import.meta.url), 'utf8'), {
-    module: mod, __hooks: hooks, $os: { readFile: (p) => readFileSync(p) }, toString: (b) => b.toString('utf8'), Record, JSON,
+    module: mod, __hooks: hooks, $os: { readFile: (p) => { if (p.endsWith('katalog-fakultas.json')) throw new Error('diuji di katalog-fakultas.test.mjs'); return readFileSync(p); } }, toString: (b) => b.toString('utf8'), Record, JSON,
     $security: { sha256: (t) => createHash('sha256').update(t).digest('hex') },
     console: { log: (m) => logs.push(m) },
   });

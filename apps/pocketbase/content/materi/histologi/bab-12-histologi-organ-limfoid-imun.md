@@ -126,6 +126,8 @@ Dibungkus connective tissue capsule yang mengirim trabeculae ke dalam parenkim.
 
 Afferent lymphatics masuk pada convex surface. Efferent lymphatic keluar melalui hilum.
 
+![Struktur dan histologi kelenjar getah bening.](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2207_Structure_and_Histology_of_a_Lymph_Node.jpg/960px-2207_Structure_and_Histology_of_a_Lymph_Node.jpg "2207 Structure and Histology of a Lymph Node, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Cortex Lymph Node
 
 Cortex berada tepat di bawah capsule dan tampak lebih gelap.
@@ -241,6 +243,8 @@ Parenkim tidak terbagi menjadi cortex dan medulla. Sebaliknya terdiri atas: - wh
 > [!highyield] High-yield
 > Kalau melihat islands of dark lymphoid tissue tersebar dalam background merah/eosinofilik dengan central arterioles -> spleen.
 
+![Limpa: pulpa putih, pulpa merah, dan arteriol sentral.](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2208_Spleen.jpg/960px-2208_Spleen.jpg "2208 Spleen, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## White Pulp Spleen
 
 White pulp adalah lymphoid tissue yang mengelilingi central arterioles.
@@ -353,6 +357,8 @@ Dengan usia, struktur ini dapat membesar, berkeratinisasi, mengalami degenerasi,
 
 **Spot-slide clue**: concentric pink "onion-like" body in pale medulla = Hassall corpuscle -> thymus.
 
+![Korpuskel Hassall di medula timus.](https://upload.wikimedia.org/wikipedia/commons/f/ff/Hassall_corpuscle.jpg "Hassall corpuscle, Drvasilerus, via Wikimedia Commons, CC BY-SA 4.0")
+
 ## Epithelial Reticular Cells pada Thymus
 
 Berbeda dengan lymph node dan spleen yang menggunakan reticular connective tissue, thymus memiliki epithelial reticular cells sebagai framework.
@@ -395,6 +401,8 @@ MALT = mucosa-associated lymphoid tissue.
 MALT dapat berupa diffuse lymphoid tissue atau organized follicles.
 
 Biasanya tidak berkapsul lengkap dan berhubungan erat dengan surface epithelium.
+
+![Nodul limfoid terkait mukosa (MALT).](https://upload.wikimedia.org/wikipedia/commons/e/e4/2210_Mucosa_Associated_Lymphoid_Tissue_%28MALT%29_Nodule.jpg "2210 Mucosa Associated Lymphoid Tissue (MALT) Nodule, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## GALT dan Peyer Patches
 
@@ -489,6 +497,21 @@ Peyer patch = aggregated follicles in ileal mucosa/submucosa.
 
 Diffuse MALT = unencapsulated lymphocytes/follicles associated with mucosa.
 
+## Tambahan: Seleksi Sel T dan Sel Penunjang
+
+- **Seleksi positif** memastikan sel T mengenali MHC sendiri; **seleksi negatif** membuang yang bereaksi kuat terhadap antigen diri.
+- **Sel dendritik folikular** mempertahankan kompleks imun untuk sel B (berbeda dari sel dendritik konvensional yang menyajikan antigen ke sel T).
+- Pembuluh limfe aferen masuk lewat kapsul konveks, eferen keluar di **hilus**. Limpa **tidak** punya limfe aferen dan menjadi cadangan trombosit.
+- Stroma organ limfoid sekunder umumnya serat **retikulin**; stroma timus adalah **sel epitel retikular** (positif sitokeratin).
+
+```visual
+{"jenis":"banding","judul":"Nodus limfe, limpa, timus","panel":[{"judul":"Nodus limfe","nilai":["Korteks, medula, sinus subkapsular","Limfe","Ada"],"nada":"info"},{"judul":"Limpa","nilai":["Pulpa putih dan merah","Darah","Ada"],"nada":"warn"},{"judul":"Timus","nilai":["Badan Hassall di medula","Tidak menyaring","Tidak ada"],"nada":"good"}],"baris":["Ciri khas","Menyaring","Folikel"]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Daerah dan penghuninya","pasangan":[{"a":"Folikel korteks nodus","b":"Sel B"},{"a":"Parakorteks","b":"Daerah sel T di nodus limfe"},{"a":"Selubung periarteriolar limpa","b":"Daerah sel T di limpa"},{"a":"Korteks timus","b":"Timosit yang sedang dipilih"}]}
+```
+
 ## Checklist Identifikasi Praktikum {praktikum}
 
 - lymphatic capillary; - diffuse lymphoid tissue; - primary follicle; - secondary follicle; - germinal center; - mantle zone; - plasma cell; - lymph node capsule; - subcapsular sinus; - cortex; - paracortex; - medullary cord; - medullary sinus; - palatine tonsil crypt; - lingual tonsil + mucous gland; - pharyngeal tonsil + respiratory epithelium; - spleen white pulp; - central arteriole; - PALS; - marginal zone; - red pulp; - splenic sinusoid; - Cords of Billroth; - thymic lobule; - thymic cortex; - thymic medulla; - Hassall corpuscle; - MALT/GALT/Peyer patches.
@@ -525,56 +548,21 @@ Diffuse MALT = unencapsulated lymphocytes/follicles associated with mucosa.
 
 ## Flashcard {kartu}
 
-- [Peta Besar Sistem Limfatik dan Imun] Jelaskan Organ limfoid primer dalam konteks Histologi Organ Limfoid & Imun. :: - bone marrow -> pembentukan sel darah dan pematangan limfosit B; - thymus -> pematangan dan seleksi limfosit T.
-- [Peta Besar Sistem Limfatik dan Imun] Jelaskan Organ limfoid sekunder dalam konteks Histologi Organ Limfoid & Imun. :: - lymph node -> menyaring limfe; - spleen -> menyaring darah; - tonsils dan MALT -> menghadapi antigen pada permukaan mukosa.
-- [Pembuluh Limfatik: Konsep Dasar] Pada Pembuluh Limfatik: Konsep Dasar, apa urutan alirannya? :: Interstitial fluid -> lymphatic capillary -> collecting lymphatic vessel -> lymphatic trunk -> thoracic duct/right lymphatic duct -> venous circulation.
-- [Kapiler Limfatik versus Kapiler Darah] Apa yang dimaksud dengan Lymphatic capillary pada Kapiler Limfatik versus Kapiler Darah? :: - blind-ended; - lumen lebih irregular dan dapat lebih lebar; - endothelial cells overlap membentuk flap-like openings; - basal lamina tidak kontinu atau sangat tipis; - tidak berisi eritrosit pada keadaan normal.
-- [Kapiler Limfatik versus Kapiler Darah] Apa yang dimaksud dengan Blood capillary pada Kapiler Limfatik versus Kapiler Darah? :: - merupakan bagian sirkuit tertutup; - lumen biasanya lebih teratur; - basal lamina lebih kontinu; - sering mengandung erythrocytes.
-- [Sel Utama pada Jaringan Limfoid] Jelaskan Plasma cells memiliki dalam konteks Sel Utama pada Jaringan Limfoid. :: - eccentric nucleus; - clumped "clock-face/cartwheel" chromatin; - basophilic cytoplasm; - pale perinuclear hof karena Golgi apparatus.
-- [Jaringan Limfoid Difus] Pada Jaringan Limfoid Difus, apa lokasi umumnya? :: - lamina propria saluran pencernaan; - saluran respirasi; - saluran genitourinaria; - area interfollicular MALT.
-- [Lymphoid Follicle Primer] Pada Lymphoid Follicle Primer, apa histologinya (Histologi Organ Limfoid & Imun)? :: - bulat/oval; - homogen; - padat; - basofilik gelap; - tidak memiliki germinal center.
-- [Organ Limfoid Primer versus Sekunder] Jelaskan Primary lymphoid organs dalam konteks Organ Limfoid Primer versus Sekunder. :: - bone marrow; - thymus.
-- [Medulla Lymph Node] Jelaskan Medulla terdiri atas dalam konteks Medulla Lymph Node. :: - medullary cords; - medullary sinuses.
-- [Sinus pada Lymph Node] Jelaskan Urutan utama sinus dalam konteks Sinus pada Lymph Node. :: Subcapsular sinus -> cortical/trabecular sinuses -> medullary sinuses.
-- [Aliran Limfe melalui Lymph Node] Jelaskan Urutan yang wajib hafal dalam konteks Aliran Limfe melalui Lymph Node. :: Afferent lymphatic -> subcapsular sinus -> trabecular/cortical sinus -> medullary sinus -> efferent lymphatic.
-- [Aliran Limfe melalui Lymph Node] Bagaimana cara menghindari kesalahan berikut: Jangan tertukar dengan spleen pada Aliran Limfe melalui Lymph Node? :: Spleen tidak menyaring limfe dan tidak memiliki pola afferent lymphatics seperti lymph node.
-- [Tonsils dan Waldeyer Ring] Jelaskan Tiga preparat penting dalam konteks Tonsils dan Waldeyer Ring. :: - palatine tonsil; - lingual tonsil; - pharyngeal tonsil.
-- [Palatine Tonsil] Pada Palatine Tonsil, apa ciri histologinya (Histologi Organ Limfoid & Imun)? :: - stratified squamous non-keratinized epithelium; - banyak deep branching tonsillar crypts; - lymphoid follicles dengan germinal centers; - lymphocytes sering menginfiltrasi epithelium; - partial connective tissue capsule pada deep surface.
-- [Perbandingan Tiga Tonsil] Apa yang dimaksud dengan Palatine pada Perbandingan Tiga Tonsil? :: - stratified squamous; - multiple deep crypts; - partial capsule.
-- [Perbandingan Tiga Tonsil] Apa yang dimaksud dengan Lingual pada Perbandingan Tiga Tonsil? :: - stratified squamous; - usually one crypt per nodule; - mucous glands dan tongue skeletal muscle.
-- [Perbandingan Tiga Tonsil] Apa yang dimaksud dengan Pharyngeal pada Perbandingan Tiga Tonsil? :: - respiratory epithelium; - folds, bukan deep crypts; - nasopharyngeal location.
-- [Sirkulasi Spleen] Pada Sirkulasi Spleen, apa urutan sederhananya (Histologi Organ Limfoid & Imun)? :: Splenic artery -> trabecular artery -> central arteriole -> penicillar arterioles -> sheathed capillaries -> red pulp/sinusoids -> pulp veins -> trabecular veins -> splenic vein.
-- [Lymph Node versus Spleen] Jelaskan Lymph node pada Lymph Node versus Spleen (Histologi Organ Limfoid & Imun). :: - cortex dan medulla; - follicles dominan di cortex; - subcapsular sinus; - medullary cords/sinuses; - menyaring lymph.
-- [Lymph Node versus Spleen] Jelaskan Spleen pada Lymph Node versus Spleen (Histologi Organ Limfoid & Imun). :: - tidak ada cortex-medulla; - white pulp dan red pulp; - central arteriole; - menyaring blood.
-- [Thymus: Gambaran Umum] Jelaskan Setiap lobule mempunyai dalam konteks Thymus: Gambaran Umum. :: - dark peripheral cortex; - pale central medulla.
-- [Hassall Corpuscles] Pada Hassall Corpuscles, apa spot-slide cluenya (Histologi Organ Limfoid & Imun)? :: Concentric pink "onion-like" body in pale medulla = Hassall corpuscle -> thymus.
-- [Blood-Thymus Barrier] Apa yang dimaksud dengan Komponen konseptual pada Blood-Thymus Barrier (Histologi Organ Limfoid & Imun)? :: - continuous capillary endothelium dengan tight junctions; - basal lamina; - perivascular connective tissue dengan macrophages; - epithelial reticular cells dan basal lamina.
-- [Thymus versus Lymph Node] Jelaskan Thymus pada Thymus versus Lymph Node (Histologi Organ Limfoid & Imun). :: - lobulated; - dark cortex + pale medulla tiap lobule; - Hassall corpuscles; - tidak ada follicles/germinal centers; - tidak ada lymphatic sinuses seperti lymph node.
-- [Thymus versus Lymph Node] Jelaskan Lymph node pada Thymus versus Lymph Node (Histologi Organ Limfoid & Imun). :: - cortex dengan follicles; - paracortex; - medulla dengan cords dan sinuses; - tidak ada Hassall corpuscles.
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan Primary lymphoid organs pada Histologi Organ Limfoid & Imun? :: Bone marrow + thymus
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan Secondary lymphoid organs pada Histologi Organ Limfoid & Imun? :: Lymph node + spleen + tonsils/MALT
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan Primary follicle pada Histologi Organ Limfoid & Imun? :: Dark and homogeneous, no germinal center
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan Secondary follicle pada Histologi Organ Limfoid & Imun? :: Pale germinal center + dark mantle
-- [Histologi Organ Limfoid & Imun] Apa yang perlu diketahui tentang Lymph node pada Histologi Organ Limfoid & Imun? :: Capsule -> subcapsular sinus -> cortex follicles -> paracortex -> medullary cords/sinuses
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan B cells pada Histologi Organ Limfoid & Imun? :: Follicles
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan T cells pada Histologi Organ Limfoid & Imun? :: Paracortex
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan Palatine tonsil pada Histologi Organ Limfoid & Imun? :: Squamous + deep crypts
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan Lingual tonsil pada Histologi Organ Limfoid & Imun? :: Squamous + one crypt + mucous glands
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan Pharyngeal tonsil pada Histologi Organ Limfoid & Imun? :: Respiratory epithelium + folds
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan red pulp pada Histologi Organ Limfoid & Imun? :: Sinusoids + Cords of Billroth
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan PALS pada Histologi Organ Limfoid & Imun? :: T cells
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan cortex pada Histologi Organ Limfoid & Imun? :: Peripheral dark, immature T cells
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan medulla pada Histologi Organ Limfoid & Imun? :: Central pale
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan Hassall corpuscles pada Histologi Organ Limfoid & Imun? :: Concentric epithelial structures in medulla
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan MALT pada Histologi Organ Limfoid & Imun? :: Lymphoid tissue associated with mucosa, usually without complete capsule
-- [Histologi Organ Limfoid & Imun] Apa yang dimaksud dengan Peyer patches pada Histologi Organ Limfoid & Imun? :: Aggregated GALT in ileum
-- [Peta Besar Sistem Limfatik dan Imun] Apa clue praktikum untuk Histologi Organ Limfoid & Imun? :: Lymph node = cortex + medulla + sinus; spleen = white pulp + red pulp + central arteriole; thymus = lobules + dark cortex + pale medulla + Hassall corpuscles; tonsil = epithelium + crypts/folds + lymphoid follicles.
-- [Pembuluh Limfatik: Konsep Dasar] Apa clue praktikum untuk Pembuluh Limfatik: Konsep Dasar? :: Pembuluh limfatik sering tampak lebih tipis, kolaps, dan irregular dibanding vena dengan ukuran sebanding.
-- [Jaringan Limforetikuler] Apa poin high-yield (pearl) tentang Jaringan Limforetikuler (Histologi Organ Limfoid & Imun)? :: Thymus = epithelial reticular stroma.
-- [Lymphoid Follicle Sekunder] Apa clue praktikum untuk Lymphoid Follicle Sekunder? :: Pale center + dark mantle = secondary follicle.
-- [Paracortex Lymph Node] Apa poin high-yield (pearl) tentang Paracortex Lymph Node? :: Follicle/cortex = B-cell dominant.
-- [Palatine Tonsil] Apa clue praktikum untuk Palatine Tonsil (Histologi Organ Limfoid & Imun)? :: Squamous epithelium + banyak deep crypts + lymphoid follicles = palatine tonsil.
-- [Pharyngeal Tonsil] Apa clue praktikum untuk Pharyngeal Tonsil (Histologi Organ Limfoid & Imun)? :: Respiratory epithelium + lymphoid tissue = pharyngeal tonsil.
-- [White Pulp Spleen] Apa clue praktikum untuk White Pulp Spleen? :: Lymphoid nodule + eccentric central arteriole = spleen white pulp.
-- [Cortex Thymus] Apa clue praktikum untuk Cortex Thymus (Histologi Organ Limfoid & Imun)? :: Dark outer rim of each lobule = thymic cortex.
-- [Involusi Thymus] Apa jebakan yang sering muncul pada soal tentang Involusi Thymus (Histologi Organ Limfoid & Imun)? :: Adanya banyak adipocytes pada thymus dewasa bukan berarti seluruh organ berubah menjadi lemak tanpa fungsi.
+- [Organ dan sel] Apa saja organ limfoid primer di tubuh? :: Sumsum tulang dan timus.
+- [Organ dan sel] Di bagian nodus limfa mana limfosit T berada? :: Parakorteks.
+- [Organ dan sel] Di bagian nodus limfa mana limfosit B berkumpul? :: Folikel di korteks superfisial.
+- [Organ dan sel] Apa arti adanya sentrum germinativum pada folikel? :: Aktivasi dan proliferasi limfosit B.
+- [Organ dan sel] Di mana limfosit darah masuk ke nodus limfa? :: High endothelial venule di parakorteks.
+- [Organ dan sel] Sebutkan urutan aliran limfe di nodus limfa! :: Aferen, sinus subkapsular, trabekular, medularis, eferen.
+- [Limpa] Apa ciri histologis pembeda limpa yang paling khas? :: Arteriol sentral di dalam pulpa putih.
+- [Limpa] Apa isi selubung PALS pada pulpa putih? :: Limfosit T.
+- [Limpa] Apa dua komponen penyusun pulpa merah limpa? :: Sinusoid dan korda Billroth.
+- [Limpa] Apa fungsi utama limpa bagi darah kita? :: Menyaring darah dan membuang eritrosit tua.
+- [Timus] Apa ciri histologis khas pada organ timus? :: Lobulus, korteks gelap, badan Hassall di medula.
+- [Timus] Mengapa korteks timus tampak lebih gelap warnanya? :: Padat timosit kecil.
+- [Timus] Apa perubahan timus setelah seseorang mengalami pubertas? :: Involusi, diganti jaringan lemak.
+- [Timus] Apa fungsi sawar darah-timus pada bagian korteks? :: Melindungi timosit imatur dari antigen darah.
+- [Tonsil dan MALT] Epitel apa yang menutupi permukaan tonsil palatina? :: Skuamosa berlapis tak berkeratin dengan kripta dalam.
+- [Tonsil dan MALT] Epitel apa yang menutupi permukaan tonsil faringeal? :: Pseudostratified silindris bersilia.
+- [Tonsil dan MALT] Di mana plak Peyer terutama dapat ditemukan? :: Ileum.
+- [Tonsil dan MALT] Apa fungsi sel M di atas plak Peyer? :: Mengangkut antigen lumen ke sel imun.

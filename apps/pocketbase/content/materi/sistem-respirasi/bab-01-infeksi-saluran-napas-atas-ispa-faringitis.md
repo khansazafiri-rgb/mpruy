@@ -53,6 +53,10 @@ Ilustrasi 1.1 — anatomi, faringitis, dan laringitis.
 
 **Cara membaca tiap panel**: panel kiri menunjukkan mengapa pilek, sakit tenggorok dan serak bisa muncul bersamaan; panel tengah menonjolkan hiperemia dan edema mukosa faring yang menimbulkan odinofagia; panel kanan memperlihatkan penebalan dan hiperemia pita suara yang mengacaukan fonasi. Warna dan tampilan pada pasien asli dapat berbeda.
 
+```visual
+{"jenis":"pasangan","judul":"Lokasi infeksi dan gejala utamanya","pasangan":[{"a":"Hidung","b":"Pilek dan hidung tersumbat"},{"a":"Faring","b":"Nyeri telan"},{"a":"Laring","b":"Suara serak"},{"a":"Epiglotis","b":"Stridor dan liur menetes"}]}
+```
+
 ## Etiologi: Virus Paling Sering, Tetapi Bukan Satu Virus Saja
 
 Penyebab common cold dan sebagian besar faringitis adalah virus, termasuk rhinovirus, coronavirus musiman, adenovirus, parainfluenza dan virus respiratori lain. SARS-CoV-2 atau influenza juga dapat hadir dengan gejala mirip ISPA; diagnosis dan terapi spesifik sesuai risiko serta kebijakan pengujian, dibahas di bab Influenza dan Infeksi Virus Respirasi.
@@ -125,6 +129,10 @@ Modified Centor/McIsaac menambahkan komponen usia: 3–14 tahun +1, 15–44 tahu
 **INTERPRETASI**: skor lebih tinggi menunjukkan peluang GAS lebih besar dan membantu menentukan SIAPA yang patut diuji atau bagaimana menyusun tata laksana dalam guideline tertentu. Skor tinggi bukan pengganti RADT/kultur karena faringitis virus dapat memberikan tanda serupa.
 
 **Contoh**: pasien demam 38,5°C, eksudat tonsil, nodus anterior nyeri, tidak batuk = Centor 4. Langkah yang aman: penilaian komplikasi, lalu pengujian GAS sesuai pedoman; bila positif, berikan antibiotik yang sesuai. [IDSA 2025; CDC GAS 2025]
+
+```visual
+{"jenis":"kalkulator","judul":"Skor Centor","input":[{"k":"f","l":"Demam (1 ada, 0 tidak)","v":1},{"k":"e","l":"Eksudat atau pembengkakan tonsil (1/0)","v":1},{"k":"n","l":"Nodus servikal anterior nyeri (1/0)","v":0},{"k":"b","l":"Tidak batuk (1/0)","v":1}],"langkah":[{"k":"s","l":"Skor Centor","f":"f+e+n+b"}],"hasil":{"l":"Tindak lanjut","f":"s <= 1 ? 'Kemungkinan streptokokus rendah' : (s == 2 ? 'Pertimbangkan tes' : 'Tes atau terapi sesuai pedoman')","catatan":"Skor menyaring, bukan memastikan."},"contoh":[{"nama":"Batuk pilek biasa","nilai":{"f":0,"e":0,"n":0,"b":0}},{"nama":"Sangat khas","nilai":{"f":1,"e":1,"n":1,"b":1}}]}
+```
 
 ## Feverpain Score: Lima Kriteria yang Sering Keluar di Cbt
 
@@ -227,6 +235,9 @@ CURIGA DIFTERI (pada konteks epidemiologis): membran pseudomembran abu-abu melek
 
 **KUNCI**: klasifikasi stabil vs tidak stabil dulu; jangan mengutamakan swab skor Centor ketika airway terancam. [AAO-HNS; CDC]
 
+> [!warning] Jalan napas dulu
+> - Stridor, liur menetes, suara "hot potato", atau trismus: rujuk gawat darurat, jangan paksa periksa tenggorok
+
 ## Diferensial Diagnosis yang Sering Menjebak di Ujian
 
 **FARINGITIS GAS vs EBV**: GAS sering KGB anterior dan awitan cepat; EBV dapat memberi KGB posterior, kelelahan berat, splenomegali, dan eksudat. Aminopenisilin pada mononukleosis EBV dapat memicu ruam; hindari antibiotik tanpa indikasi.
@@ -285,21 +296,6 @@ Pencegahan faringitis GAS juga meliputi cuci tangan dan tidak berbagi benda yang
 
 **LANGKAH 8**: Dokumentasikan safety-netting: tanda bahaya, evaluasi ulang saat memburuk, dan follow-up 4 minggu pada disfonia yang persisten. [CDC, IDSA, NICE, AAO-HNS]
 
-## Mini Vignette Cbt — 12 Kasus High-Yield {highyield}
-
-- KASUS 1. Pria 21 tahun pilek, batuk, bersin, nyeri tenggorok ringan, afebris; tenggorok sedikit eritema. Jawaban: selesma/ISPA virus; suportif, tidak perlu antibiotik atau tes GAS rutin.
-- KASUS 2. Anak 9 tahun demam, nyeri telan mendadak, eksudat tonsil, nyeri KGB servikal anterior, tidak batuk. Jawaban: kemungkinan GAS tinggi; RADT dan/atau kultur sesuai protokol. Jangan menganggap skor saja sudah konfirmasi.
-- KASUS 3. Anak 7 tahun RADT GAS negatif, gejala klinis sesuai GAS dan tidak ada tanda virus. Jawaban: kultur cadangan diperlukan menurut CDC pada anak simptomatik ≥3 tahun.
-- KASUS 4. Pria 25 tahun RADT GAS positif. Jawaban: faringitis GAS terkonfirmasi; terapi pilihan penisilin/amoksisilin jika tidak alergi, lazimnya 10 hari.
-- KASUS 5. Wanita 20 tahun faringitis eksudatif dengan kelelahan bermakna, KGB servikal posterior membesar dan splenomegali. Jawaban: curiga mononukleosis EBV, bukan otomatis GAS.
-- KASUS 6. Guru 34 tahun batuk pilek diikuti serak 3 hari, tanpa sesak atau disfagia. Jawaban: kemungkinan laringitis akut virus; istirahat suara relatif, hidrasi dan suportif.
-- KASUS 7. Perokok 54 tahun serak 6 minggu tanpa membaik. Jawaban: rujuk/lakukan laringoskopi; jangan terus mengobati sebagai laringitis akut.
-- KASUS 8. Anak 4 tahun suara serak, batuk menggonggong, stridor saat istirahat. Jawaban: pertimbangkan croup sedang/berat; evaluasi dan terapi segera menurut protokol pediatrik; jangan samakan dengan faringitis biasa.
-- KASUS 9. Pria 19 tahun nyeri tenggorok unilateral progresif, trismus dan suara hot-potato. Jawaban: curiga abses peritonsil; konsultasi THT, airway dan evaluasi drainase.
-- KASUS 10. Pasien suhu tinggi, drooling, nyeri menelan hebat, stridor, tampak toksik. Jawaban: curiga ancaman airway seperti supraglotitis/epiglotitis; jangan paksa swab; penanganan darurat.
-- KASUS 11. Pasien pilek dengan lendir hijau selama 3 hari, tanpa demam atau nyeri wajah berat. Jawaban: warna lendir sendiri tidak memastikan infeksi bakteri; antibiotik tidak otomatis.
-- KASUS 12. Mahasiswa nyeri tenggorok, suhu 38,3°C, eksudat tonsil, tidak batuk, KGB servikal anterior nyeri. Jawaban: Centor klasik 4/4; gunakan untuk seleksi tes GAS dan identifikasi komplikasi.
-
 ## Clinical Pearls dan Exam Traps
 
 - ISPA atas ≠ infeksi paru; pneumonia memerlukan pendekatan berbeda.
@@ -318,37 +314,32 @@ Pencegahan faringitis GAS juga meliputi cuci tangan dan tidak berbagi benda yang
 - Penilaian airway didahulukan sebelum swab/tes apa pun bila keadaan tidak stabil.
 - Demam rematik akut adalah komplikasi nonsupuratif GAS, bukan 'demam tinggi biasa'.
 
+## Mini Vignette Cbt — 12 Kasus High-Yield {highyield}
+
+- KASUS 1. Pria 21 tahun pilek, batuk, bersin, nyeri tenggorok ringan, afebris; tenggorok sedikit eritema. Jawaban: selesma/ISPA virus; suportif, tidak perlu antibiotik atau tes GAS rutin.
+- KASUS 2. Anak 9 tahun demam, nyeri telan mendadak, eksudat tonsil, nyeri KGB servikal anterior, tidak batuk. Jawaban: kemungkinan GAS tinggi; RADT dan/atau kultur sesuai protokol. Jangan menganggap skor saja sudah konfirmasi.
+- KASUS 3. Anak 7 tahun RADT GAS negatif, gejala klinis sesuai GAS dan tidak ada tanda virus. Jawaban: kultur cadangan diperlukan menurut CDC pada anak simptomatik ≥3 tahun.
+- KASUS 4. Pria 25 tahun RADT GAS positif. Jawaban: faringitis GAS terkonfirmasi; terapi pilihan penisilin/amoksisilin jika tidak alergi, lazimnya 10 hari.
+- KASUS 5. Wanita 20 tahun faringitis eksudatif dengan kelelahan bermakna, KGB servikal posterior membesar dan splenomegali. Jawaban: curiga mononukleosis EBV, bukan otomatis GAS.
+- KASUS 6. Guru 34 tahun batuk pilek diikuti serak 3 hari, tanpa sesak atau disfagia. Jawaban: kemungkinan laringitis akut virus; istirahat suara relatif, hidrasi dan suportif.
+- KASUS 7. Perokok 54 tahun serak 6 minggu tanpa membaik. Jawaban: rujuk/lakukan laringoskopi; jangan terus mengobati sebagai laringitis akut.
+- KASUS 8. Anak 4 tahun suara serak, batuk menggonggong, stridor saat istirahat. Jawaban: pertimbangkan croup sedang/berat; evaluasi dan terapi segera menurut protokol pediatrik; jangan samakan dengan faringitis biasa.
+- KASUS 9. Pria 19 tahun nyeri tenggorok unilateral progresif, trismus dan suara hot-potato. Jawaban: curiga abses peritonsil; konsultasi THT, airway dan evaluasi drainase.
+- KASUS 10. Pasien suhu tinggi, drooling, nyeri menelan hebat, stridor, tampak toksik. Jawaban: curiga ancaman airway seperti supraglotitis/epiglotitis; jangan paksa swab; penanganan darurat.
+- KASUS 11. Pasien pilek dengan lendir hijau selama 3 hari, tanpa demam atau nyeri wajah berat. Jawaban: warna lendir sendiri tidak memastikan infeksi bakteri; antibiotik tidak otomatis.
+- KASUS 12. Mahasiswa nyeri tenggorok, suhu 38,3°C, eksudat tonsil, tidak batuk, KGB servikal anterior nyeri. Jawaban: Centor klasik 4/4; gunakan untuk seleksi tes GAS dan identifikasi komplikasi.
+
 ## Ringkasan 30 Detik {highyield}
 
 ISPA atas terutama disebabkan virus: pilek, bersin, kongesti dan batuk → terapi suportif. Faringitis GAS dicurigai bila nyeri telan mendadak, demam, nodus servikal anterior nyeri, eksudat tonsil, dan tidak batuk; skor Centor/FeverPAIN membantu pemilihan pasien untuk tes/tatalaksana, sedangkan RADT atau kultur digunakan untuk konfirmasi bila indikasi. Anak simptomatik ≥3 tahun dengan RADT negatif memerlukan kultur cadangan menurut CDC. Laringitis menimbulkan serak akibat edema pita suara, biasanya suportif; laringoskopi bila tidak membaik dalam 4 minggu atau lebih cepat jika ada red flag. Stridor/drooling/gangguan menelan sekret selalu menempatkan keselamatan airway sebagai prioritas.
 
 ## Flashcard {kartu}
 
-- [Manifestasi ISPA Atas Tanpa Komplikasi] Pada Manifestasi ISPA Atas Tanpa Komplikasi, apa gejala lazimnya? :: Rinore, kongesti nasal, bersin, tenggorok tidak nyaman, batuk, suara sengau, sakit kepala ringan, rasa lelah, kadang demam ringan. Pada common cold, gejala sering memuncak dalam 2–3 hari dan kemudian membaik; variasi antarindividu dan agen penyebab cukup besar.
-- [Manifestasi ISPA Atas Tanpa Komplikasi] Pada Manifestasi ISPA Atas Tanpa Komplikasi, apa pemeriksaannya? :: Mukosa hidung edematous, sekret serosa/mukoid, eritema ringan orofaring; paru sering bersih dengan respirasi normal. Demam tinggi yang menetap, takipnea, hipoksemia, ronki fokal atau nyeri pleuritik harus mendorong evaluasi komplikasi atau diagnosis alternatif, tidak cukup diberi label selesma.
-- [Manifestasi ISPA Atas Tanpa Komplikasi] Pada Manifestasi ISPA Atas Tanpa Komplikasi, apa DIAGNOSIS UTAMAnya? :: Secara klinis untuk ISPA virus tidak rumit. Tes laboratorium atau pencitraan tidak rutin diperlukan jika penyakit ringan, stabil, dan tanpa kriteria pengujian spesifik. [CDC Common Cold 2026; CDC Adult Outpatient]
-- [Faringitis Virus vs Faringitis Streptokokus] Jelaskan FARINGITIS VIRUS pada Faringitis Virus vs Faringitis Streptokokus (Infeksi Saluran Napas Atas (ISPA, Faringitis, Laringitis)). :: Sering disertai batuk, rinore, serak, konjungtivitis, atau ulkus mulut; dapat ada eritema faring, bahkan sebagian virus dapat menyebabkan eksudat. Bila gejala virus sangat jelas, tes GAS biasanya tidak diperlukan.
-- [Faringitis Virus vs Faringitis Streptokokus] Apa yang dimaksud dengan GAS pada Faringitis Virus vs Faringitis Streptokokus? :: Awitan nyeri tenggorok mendadak, demam, nyeri telan, eksudat/hiperemia tonsil, palatal petechiae, pembesaran kelenjar servikal anterior yang nyeri, dan umumnya TANPA batuk/rinore. Keluhan anak bisa disertai mual, muntah, atau nyeri perut.
-- [Tabel Pembeda — Tiga Kondisi yang Sering Dianggap Sama] Jelaskan Common cold/ISPA virus dalam konteks Tabel Pembeda — Tiga Kondisi yang Sering Dianggap Sama. :: Lokasi dominan — mukosa hidung/nasofaring; Gejala utama — pilek, batuk, bersin, kongesti, nyeri tenggorok ringan; Pemeriksaan — diagnosis klinis; Terapi dasar — suportif; antibiotik tidak rutin.
-- [Tabel Pembeda — Tiga Kondisi yang Sering Dianggap Sama] Apa yang dimaksud dengan Faringitis virus pada Tabel Pembeda — Tiga Kondisi yang Sering Dianggap Sama? :: Lokasi dominan — orofaring ± tonsil; Gejala utama — nyeri telan dengan batuk/rinore/serak atau konjungtivitis; Pemeriksaan — klinis bila gejala virus jelas; Terapi dasar — suportif.
-- [Tabel Pembeda — Tiga Kondisi yang Sering Dianggap Sama] Apa yang dimaksud dengan Faringitis GAS pada Tabel Pembeda — Tiga Kondisi yang Sering Dianggap Sama? :: Lokasi dominan — orofaring/tonsil; Gejala utama — demam, nyeri telan akut, eksudat, nodus anterior nyeri, batuk sering absen; Pemeriksaan — RADT atau kultur bila indikasi; Terapi dasar — penicillin/amoxicillin bila konfirmasi atau sesuai algoritme lokal yang tervalidasi.
-- [Tabel Pembeda — Tiga Kondisi yang Sering Dianggap Sama] Apa yang dimaksud dengan Laringitis akut pada Tabel Pembeda — Tiga Kondisi yang Sering Dianggap Sama? :: Lokasi dominan — laring/pita suara; Gejala utama — suara serak, afonia, batuk, lelah suara; Pemeriksaan — klinis pada kasus akut tipikal; Terapi dasar — hidrasi, istirahat suara relatif, analgesik jika perlu; antibiotik dan steroid tidak rutin.
-- [Centor Score: Cara Menghitung dan Menginterpretasi] Apa INTERPRETASInya pada Centor Score: Cara Menghitung dan Menginterpretasi (Infeksi Saluran Napas Atas (ISPA, Faringitis, Laringitis))? :: Skor lebih tinggi menunjukkan peluang GAS lebih besar dan membantu menentukan SIAPA yang patut diuji atau bagaimana menyusun tata laksana dalam guideline tertentu. Skor tinggi bukan pengganti RADT/kultur karena faringitis virus dapat memberikan tanda serupa.
-- [Laringitis Akut: Mengapa Suara Menjadi Serak?] Pada Laringitis Akut: Mengapa Suara Menjadi Serak?, apa gambarannya? :: Suara kasar, pecah, atau hilang; rasa menggelitik di tenggorok, batuk kering, kadang nyeri ringan. Bila pasien masih stabil, tanpa sesak/stridor, dan gejala baru beberapa hari, penanganan awal biasanya konservatif.
-- [Laringitis Akut: Mengapa Suara Menjadi Serak?] Apa yang dimaksud dengan PERHATIKAN pada Laringitis Akut: Mengapa Suara Menjadi Serak? :: Laringitis dan epiglotitis bukan sinonim. Epiglotitis/supraglotitis dengan drooling, kesulitan menelan, stridor, atau pasien tampak sakit berat memerlukan penilaian airway segera. [AAO-HNS Dysphonia 2018]
-- [Red Flags Nyeri Tenggorok dan Serak: Prioritas Airway] Jelaskan CURIGA ABSES PERITONSILAR dalam konteks Red Flags Nyeri Tenggorok dan Serak: Prioritas Airway. :: Nyeri hebat unilateral, trismus, suara 'hot-potato', pembengkakan palatum/tonsil asimetris, uvula terdorong, disfagia; memerlukan pemeriksaan THT dan drainase/antibiotik pada indikasi sesuai keadaan.
-- [Red Flags Nyeri Tenggorok dan Serak: Prioritas Airway] Apa yang dimaksud dengan CURIGA EPIGLOTITIS/SUPRAGLOTITIS pada Red Flags Nyeri Tenggorok dan Serak: Prioritas Airway? :: Nyeri tenggorok berat dengan disfagia/drooling, suara berubah, posisi tripod, stridor atau distress; hindari pemeriksaan orofaring yang memicu agitasi pada pasien dengan ancaman jalan napas, panggil tim airway/IGD.
-- [Red Flags Nyeri Tenggorok dan Serak: Prioritas Airway] Apa yang dimaksud dengan KUNCI pada Red Flags Nyeri Tenggorok dan Serak: Prioritas Airway? :: Klasifikasi stabil vs tidak stabil dulu; jangan mengutamakan swab skor Centor ketika airway terancam. [AAO-HNS; CDC]
-- [Diferensial Diagnosis yang Sering Menjebak di Ujian] Jelaskan FARINGITIS GAS vs EBV dalam konteks Diferensial Diagnosis yang Sering Menjebak di Ujian. :: GAS sering KGB anterior dan awitan cepat; EBV dapat memberi KGB posterior, kelelahan berat, splenomegali, dan eksudat. Aminopenisilin pada mononukleosis EBV dapat memicu ruam; hindari antibiotik tanpa indikasi.
-- [Diferensial Diagnosis yang Sering Menjebak di Ujian] Jelaskan FARINGITIS vs ABSES PERITONSILAR dalam konteks Diferensial Diagnosis yang Sering Menjebak di Ujian. :: Nyeri tenggorok biasa relatif difus; abses dapat unilateral hebat dengan trismus, suara hot-potato, uvula bergeser. Pemeriksaan dan drainase oleh tenaga terlatih bila indikasi.
-- [Diferensial Diagnosis yang Sering Menjebak di Ujian] Jelaskan LARINGITIS vs CROUP (anak) dalam konteks Diferensial Diagnosis yang Sering Menjebak di Ujian. :: Croup biasanya batuk menggonggong, serak, dan kadang stridor; terapinya berbeda, sering melibatkan kortikosteroid serta nebulisasi epinefrin pada kasus tertentu berdasarkan derajat berat. Jangan samakan dengan disfonia virus biasa pada dewasa.
-- [Diferensial Diagnosis yang Sering Menjebak di Ujian] Jelaskan LARINGITIS vs EPIGLOTITIS dalam konteks Diferensial Diagnosis yang Sering Menjebak di Ujian. :: Epiglotitis lebih berbahaya karena gangguan airway, drooling, disfagia berat/tampak toksik; penanganan airway prioritas.
-- [Diferensial Diagnosis yang Sering Menjebak di Ujian] Jelaskan ISPA vs PNEUMONIA dalam konteks Diferensial Diagnosis yang Sering Menjebak di Ujian. :: Demam tinggi, takipnea, hipoksemia, nyeri dada pleuritik, temuan fokal paru dapat mengarah pneumonia. Pemeriksaan/imagen sesuai evaluasi klinis. [CDC; NICE]
-- [Pendekatan OSCE: Anamnesis dan Pemeriksaan] Apa yang dimaksud dengan ANAMNESIS SISTEMATIS pada Pendekatan OSCE: Anamnesis dan Pemeriksaan? :: Onset dan hari keberapa, keluhan utama (pilek, nyeri telan, batuk, suara serak), demam, risiko infeksi menular, kontak serumah, alergi obat, penyakit komorbid, status imun, riwayat vaksinasi, penggunaan suara, merokok, gejala berat (sesak, drooling, ketidakmampuan telan, nyeri unilateral, trismus).
-- [Pendekatan OSCE: Anamnesis dan Pemeriksaan] Apa PEMERIKSAANnya pada Pendekatan OSCE: Anamnesis dan Pemeriksaan (Infeksi Saluran Napas Atas (ISPA, Faringitis, Laringitis))? :: Tanda vital termasuk SpO2 bila tersedia dan perlu; status umum; kerja napas; hidrasi; inspeksi hidung/orofaring (eritema, eksudat, palatal petechiae, ulkus, asimetri tonsil, deviasi uvula); palpasi KGB anterior/posterior; auskultasi paru bila batuk, sesak atau demam; evaluasi suara.
-- [Pendekatan OSCE: Anamnesis dan Pemeriksaan] Apa yang dimaksud dengan PENUTUP pada Pendekatan OSCE: Anamnesis dan Pemeriksaan? :: Jelaskan dugaan diagnosis, perlunya/tidak perlunya tes, alasan penggunaan/tidak penggunaan antibiotik, tindak lanjut, dan red flags. [CDC GAS; AAO-HNS]
-- [Infeksi Saluran Napas Atas (ISPA, Faringitis, Laringitis)] Apa yang perlu diketahui tentang ISPA atas terutama disebabkan virus pada Infeksi Saluran Napas Atas (ISPA, Faringitis, Laringitis)? :: Pilek, bersin, kongesti dan batuk → terapi suportif. Faringitis GAS dicurigai bila nyeri telan mendadak, demam, nodus servikal anterior nyeri, eksudat tonsil, dan tidak batuk; skor Centor/FeverPAIN membantu pemilihan pasien untuk tes/tatalaksana, sedangkan RADT atau kultur digunakan untuk konfirmasi bila indikasi. Anak simptomatik ≥3 tahun dengan RADT negatif memerlukan kultur cadangan menurut CDC. Laringitis menimbulkan serak akibat edema pita suara, biasanya suportif; laringoskopi bila tidak membaik dalam 4 minggu atau lebih cepat jika ada red flag. Stridor/drooling/gangguan menelan sekret selalu menempatkan keselamatan airway sebagai prioritas
-- [Anatomi Fungsional: Lokasi → Gejala] Sebutkan jalur gejala pada Anatomi Fungsional: Lokasi → Gejala. :: • Mukosa nasal terinflamasi → edema dan sekresi meningkat → hidung tersumbat/rinore/bersin
-  • Mukosa faring terinflamasi → stimulasi nosiseptor saat menelan → nyeri menelan (odinofagia)
-  • Mukosa laring/pita suara edema → vibrasi tidak teratur → disfonia/afonia, kadang batuk
-  • Bila lumen laring menyempit bermakna → stridor inspirasi, retraksi, kerja napas meningkat: ini bukan 'laringitis ringan'
+- [ISPA] Apa penyebab tersering selesma pada orang dewasa sehat? :: Virus.
+- [ISPA] Apakah selesma tanpa komplikasi memerlukan obat antibiotik? :: Tidak; cukup terapi suportif.
+- [ISPA] Sebutkan gambaran yang mengarah faringitis akibat Streptococcus grup A. :: Demam, eksudat, KGB anterior nyeri, tanpa batuk.
+- [ISPA] Apa kegunaan skor Centor pada keluhan nyeri tenggorok? :: Memperkirakan peluang GAS, bukan memastikan.
+- [ISPA] Pemeriksaan apa memastikan faringitis akibat Streptococcus grup A? :: Tes antigen cepat atau kultur.
+- [ISPA] Apa tindakan bila tes cepat GAS anak negatif? :: Lanjutkan kultur cadangan.
+- [ISPA] Antibiotik apa pilihan utama faringitis Streptococcus grup A? :: Penisilin atau amoksisilin.
+- [ISPA] Apa tujuan utama mengobati faringitis Streptococcus grup A? :: Mencegah demam rematik dan komplikasi supuratif.

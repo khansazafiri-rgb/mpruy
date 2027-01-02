@@ -60,6 +60,8 @@ Thin skin:
 
 stratum corneum sangat tebal + no hair → thick skin.
 
+![Susunan kulit dan adneksanya.](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/501_Structure_of_the_skin.jpg/960px-501_Structure_of_the_skin.jpg "501 Structure of the skin, OpenStax College : J. Gordon Betts, Peter Desaix, Eddie John, via Wikimedia Commons, CC BY 3.0")
+
 ## Epidermis: Gambaran Umum
 
 Epidermis adalah keratinized stratified squamous epithelium dan bersifat avaskular. Nutrisi diperoleh melalui difusi dari capillaries di papillary dermis.
@@ -69,6 +71,8 @@ Urutan lapisan dari dalam ke luar: stratum basale → stratum spinosum → strat
 Stratum lucidum terutama jelas pada thick skin.
 
 Pada permukaan paling luar dapat terlihat bagian stratum corneum yang mulai terlepas, kadang disebut stratum disjunctum.
+
+![Lapisan epidermis.](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/502_Layers_of_epidermis.jpg/960px-502_Layers_of_epidermis.jpg "502 Layers of epidermis, OpenStax College : J. Gordon Betts, Peter Desaix, Eddie John, via Wikimedia Commons, CC BY 3.0")
 
 ## Stratum Basale
 
@@ -281,6 +285,8 @@ Fungsi utama adalah thermoregulation.
 > [!praktikum] Practical clue
 > Banyak coiled tubules di deep dermis, sebagian pucat dan sebagian lebih gelap → eccrine gland.
 
+![Kelenjar keringat ekrin bermuara di permukaan kulit.](https://upload.wikimedia.org/wikipedia/commons/f/f7/508_Eccrine_gland.jpg "508 Eccrine gland, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Secretory Portion versus Duct Eccrine
 
 Secretory portion:
@@ -385,6 +391,8 @@ Komponen dari dalam ke luar secara konseptual: hair shaft → inner root sheath 
 Outer root sheath berkesinambungan dengan epidermis.
 
 Bagian bawah follicle membentuk hair bulb yang mengelilingi dermal papilla.
+
+![Folikel rambut, bulbus, dan unit pilosebasea.](https://upload.wikimedia.org/wikipedia/commons/6/68/506_Hair.jpg "506 Hair, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Hair Bulb dan Dermal Papilla
 
@@ -571,6 +579,14 @@ Jika hair follicle terlihat jelas, hampir selalu thin skin.
 - **thick skin dicari hair follicle**: thick skin normalnya tidak memiliki hair follicles.
 - **Meissner dan Pacinian tertukar**: Meissner superficial; Pacinian deep dan onion-like.
 
+```visual
+{"jenis":"zona","judul":"Lapisan epidermis (luar ke dalam)","zona":[{"t":"Korneum","butir":["Sel mati berkeratin"],"bobot":3,"nada":"neu"},{"t":"Lusidum","butir":["Hanya telapak tangan dan kaki"],"sub":"kulit tebal","bobot":1,"nada":"neu"},{"t":"Granulosum","butir":["Granula keratohialin"],"bobot":1,"nada":"warn"},{"t":"Spinosum","butir":["Desmosom tampak seperti duri"],"bobot":3,"nada":"info"},{"t":"Basale","butir":["Sel induk dan melanosit"],"bobot":1,"nada":"good"}]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Sel khusus epidermis","pasangan":[{"a":"Melanosit","b":"Pigmen"},{"a":"Sel Langerhans","b":"Penyaji antigen"},{"a":"Sel Merkel","b":"Sentuhan"},{"a":"Keratinosit","b":"Sel terbanyak"}]}
+```
+
 ## Checklist Identifikasi Cepat {praktikum}
 
 - thick versus thin skin;
@@ -616,70 +632,19 @@ Epidermis dari dalam ke luar: basale → spinosum → granulosum → lucidum →
 
 ## Flashcard {kartu}
 
-- [Stratum Basale] Jelaskan: Istilah yang sering digunakan pada Stratum Basale (Histologi Kulit & Adneksa). :: Stratum germinativum karena aktivitas mitosis; stratum pigmentosum karena melanin banyak terlihat di bagian basal.
-- [Keratinisasi] Pada Keratinisasi, apa gambaran sederhananya (Histologi Kulit & Adneksa)? :: Mitosis di basale → diferensiasi di spinosum → keratohyalin granules di granulosum → kehilangan nucleus/organelles → corneocyte di corneum.
-- [Holocrine Secretion] Apa yang dimaksud dengan Bandingkan pada Holocrine Secretion (Histologi Kulit & Adneksa)? :: Merocrine = exocytosis tanpa kehilangan cytoplasm; apocrine = sebagian apical cytoplasm ikut terlepas; holocrine = seluruh cell menjadi secretion.
-- [Practical Traps yang Sering Salah] Jelaskan: stratum lucidum dicari pada semua kulit pada Practical Traps yang Sering Salah. :: Terutama jelas pada thick skin.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: dermal papilla dianggap epidermal ridge pada Practical Traps yang Sering Salah? :: Dermal papilla naik; epidermal ridge turun.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: melanocyte dan melanophage tertukar pada Practical Traps yang Sering Salah? :: Melanocyte di basal epidermis dan menghasilkan melanin; melanophage di dermis dan memfagositosis melanin.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: eccrine duct dianggap secretory portion pada Practical Traps yang Sering Salah? :: Duct lebih gelap, dua lapis cuboidal, lumen sempit.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: apocrine dianggap eccrine pada Practical Traps yang Sering Salah? :: Apocrine punya lumen jauh lebih lebar dan terkait hair follicle.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: sebaceous dianggap sweat gland pada Practical Traps yang Sering Salah? :: Sebaceous berupa lobules pale foamy cells, bukan coiled tubules.
-- [Practical Traps yang Sering Salah] Jelaskan: thick skin dicari hair follicle pada Practical Traps yang Sering Salah (Histologi Kulit & Adneksa). :: Thick skin normalnya tidak memiliki hair follicles.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: Meissner dan Pacinian tertukar pada Practical Traps yang Sering Salah? :: Meissner superficial; Pacinian deep dan onion-like.
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Thick skin pada Histologi Kulit & Adneksa? :: Thick corneum + lucidum + no hair + many eccrine glands
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Thin skin pada Histologi Kulit & Adneksa? :: Hair follicles + sebaceous glands + arrector pili
-- [Histologi Kulit & Adneksa] Apa yang perlu diketahui tentang Epidermis dari dalam ke luar pada Histologi Kulit & Adneksa? :: Basale → spinosum → granulosum → lucidum → corneum
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Basale pada Histologi Kulit & Adneksa? :: Mitosis
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Spinosum pada Histologi Kulit & Adneksa? :: Desmosomal spines
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Granulosum pada Histologi Kulit & Adneksa? :: Keratohyalin granules
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Lucidum pada Histologi Kulit & Adneksa? :: Clear layer pada thick skin
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Corneum pada Histologi Kulit & Adneksa? :: Anucleate keratin
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Melanocyte pada Histologi Kulit & Adneksa? :: Basal epidermis, produces melanin
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Langerhans pada Histologi Kulit & Adneksa? :: Immune APC, terutama spinosum
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Merkel pada Histologi Kulit & Adneksa? :: Basal sensory cell
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Papillary dermis pada Histologi Kulit & Adneksa? :: Loose CT, superficial
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Reticular dermis pada Histologi Kulit & Adneksa? :: Dense irregular CT, deep
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Eccrine pada Histologi Kulit & Adneksa? :: Small lumen, direct to surface
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Apocrine pada Histologi Kulit & Adneksa? :: Large lumen, opens to hair follicle
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Sebaceous pada Histologi Kulit & Adneksa? :: Holocrine, pale foamy cells, attached to hair
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Hair follicle + sebaceous gland + arrector pili pada Histologi Kulit & Adneksa? :: Pilosebaceous unit
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Nail matrix pada Histologi Kulit & Adneksa? :: Growth
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Meissner pada Histologi Kulit & Adneksa? :: Superficial light touch
-- [Histologi Kulit & Adneksa] Apa yang dimaksud dengan Pacinian pada Histologi Kulit & Adneksa? :: Deep onion-like pressure receptor
-- [Empat Tipe Sel Utama Epidermis] Sebutkan empat tipe sel utama pada Empat Tipe Sel Utama Epidermis. :: • Keratinocytes
-  • Melanocytes
-  • Langerhans cells
-  • Merkel cells
-- [Dermis: Gambaran Umum] Sebutkan dua lapisan pada Dermis: Gambaran Umum. :: • Papillary dermis
-  • Reticular dermis
-- [Secretory Portion versus Duct Eccrine] Sebutkan hal-hal penting tentang Secretory portion pada Secretory Portion versus Duct Eccrine (Histologi Kulit & Adneksa). :: • Lumen relatif lebih lebar
-  • Satu lapis secretory cells
-  • Clear cells dan dark cells dapat dibedakan pada preparasi tertentu
-  • Myoepithelial cells berada di perifer
-- [Nail: Gambaran Umum] Sebutkan komponen utama pada Nail: Gambaran Umum. :: • Nail plate
-  • Nail bed
-  • Nail matrix
-  • Nail root
-  • Nail folds
-  • Eponychium
-  • Hyponychium
-  • Lunula
-- [Sensory Receptors pada Kulit] Sebutkan dua struktur yang sangat high-yield pada Sensory Receptors pada Kulit. :: • Meissner corpuscle
-  • Pacinian corpuscle
-- [Thick Skin: Spot Diagnosis] Sebutkan hal-hal penting tentang Cari kombinasi pada Thick Skin: Spot Diagnosis (Histologi Kulit & Adneksa). :: • Very thick stratum corneum
-  • Clear stratum lucidum
-  • Prominent epidermal ridges
-  • No hair follicles
-  • No sebaceous glands
-  • Numerous eccrine sweat glands
-- [Stratum Basale] Apa clue praktikum untuk Stratum Basale (Histologi Kulit & Adneksa)? :: Satu baris sel paling basal, paling dekat dermis = stratum basale.
-- [Stratum Spinosum] Apa clue praktikum untuk Stratum Spinosum (Histologi Kulit & Adneksa)? :: Lapisan paling tebal dari sel hidup polygonal dengan spiny appearance = stratum spinosum.
-- [Stratum Granulosum] Apa clue praktikum untuk Stratum Granulosum (Histologi Kulit & Adneksa)? :: Dark granular band tepat di bawah lucidum/corneum = stratum granulosum.
-- [Keratinisasi] Apa poin high-yield (pearl) tentang Keratinisasi (Histologi Kulit & Adneksa)? :: Keratinocyte adalah sel terbanyak epidermis dan bertanggung jawab terhadap pembentukan keratin serta barrier kulit.
-- [Dermal Melanophage / Chromatophore] Apa jebakan yang sering muncul pada soal tentang Dermal Melanophage / Chromatophore? :: Melanocyte = menghasilkan melanin; melanophage = memakan/menyimpan melanin.
-- [Reticular Dermis] Apa clue praktikum untuk Reticular Dermis (Histologi Kulit & Adneksa)? :: Coarse collagen bundles + adnexal structures = reticular dermis.
-- [Eccrine Sweat Gland] Apa clue praktikum untuk Eccrine Sweat Gland? :: Banyak coiled tubules di deep dermis, sebagian pucat dan sebagian lebih gelap → eccrine gland.
-- [Sebaceous Gland] Apa clue praktikum untuk Sebaceous Gland (Histologi Kulit & Adneksa)? :: Lobules of pale foamy cells melekat ke hair follicle = sebaceous gland.
-- [Arrector Pili Muscle] Apa clue praktikum untuk Arrector Pili Muscle? :: Oblique eosinophilic smooth-muscle bundle menempel pada follicle = arrector pili.
-- [Meissner Corpuscle] Apa clue praktikum untuk Meissner Corpuscle (Histologi Kulit & Adneksa)? :: Small oval receptor di dermal papilla tepat di bawah epidermis = Meissner corpuscle.
+- [Epidermis] Sebutkan lapisan epidermis dari dalam ke luar! :: Basale, spinosum, granulosum, lusidum, korneum.
+- [Epidermis] Lapisan epidermis mana tempat terjadinya mitosis utama? :: Stratum basale.
+- [Epidermis] Mengapa stratum spinosum tampak seperti berduri-duri? :: Desmosom bertahan saat sel mengerut pada preparasi.
+- [Epidermis] Apa isi granula khas pada stratum granulosum? :: Keratohialin.
+- [Epidermis] Di bagian kulit mana stratum lusidum jelas? :: Kulit tebal (telapak tangan dan kaki).
+- [Epidermis] Sel apa penghasil pigmen melanin pada epidermis? :: Melanosit di stratum basale.
+- [Epidermis] Sel apa penyaji antigen di dalam epidermis? :: Sel Langerhans.
+- [Epidermis] Sel apa berperan sebagai reseptor raba basal? :: Sel Merkel.
+- [Dermis dan adneksa] Apa beda dermis papiler dengan dermis retikuler? :: Papiler jaringan longgar; retikuler padat tak teratur.
+- [Dermis dan adneksa] Apa dua ciri utama dari kulit tebal? :: Korneum tebal dan tanpa folikel rambut.
+- [Dermis dan adneksa] Bagaimana membedakan kelenjar ekrin dari kelenjar apokrin? :: Apokrin berlumen lebar, bermuara ke folikel rambut.
+- [Dermis dan adneksa] Bagaimana cara sekresi pada kelenjar sebasea itu? :: Holokrin.
+- [Dermis dan adneksa] Apa tiga komponen penyusun unit pilosebasea itu? :: Folikel rambut, kelenjar sebasea, arrector pili.
+- [Dermis dan adneksa] Bagian kuku mana yang menjadi tempat pertumbuhan? :: Matriks kuku.
+- [Reseptor] Apa fungsi badan Meissner pada lapisan kulit? :: Raba halus; letaknya di papila dermis.
+- [Reseptor] Apa fungsi badan Pacini pada lapisan kulit? :: Tekanan dan getaran; letak dalam berlapis-lapis.

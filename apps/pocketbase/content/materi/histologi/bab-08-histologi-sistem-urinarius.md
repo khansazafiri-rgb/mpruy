@@ -335,6 +335,30 @@ Urothelial carcinoma berasal dari urothelium dan dapat terjadi di renal pelvis, 
 
 Hydronephrosis akibat obstruction kronik dapat menyebabkan dilatasi renal pelvis dan kerusakan parenchyma.
 
+## Practical Traps yang Sering Salah
+
+- PCT dianggap DCT hanya karena lumen terlihat cukup besar pada satu potongan.
+- Thin limb dianggap capillary tanpa mencari erythrocytes.
+- Collecting duct dianggap DCT karena sama-sama cuboidal.
+- Semua epithelium multilayer di urinary tract disebut stratified squamous.
+- Ureter dan bladder dibedakan hanya berdasarkan urothelium, padahal keduanya sama-sama urothelial.
+- Medullary ray dianggap medulla murni meskipun masih berada di cortex.
+
+## Tambahan: Sel Duktus Koligentes dan Sawar Filtrasi
+
+- **Sel prinsipal**: respons terhadap **ADH** (air) dan **aldosteron** (Na+ masuk, K+ keluar).
+- **Sel interkalaris**: asam-basa; tipe alfa mensekresi H+.
+- **Nefrin** adalah protein slit diaphragm; kerusakan podosit menimbulkan proteinuria. Membrana basal glomerulus menyaring berdasarkan ukuran dan muatan.
+- **Trigonum** vesika urinaria: mukosa halus, tidak berlipat. Uretra pria pars prostatika dilapisi urotelium; dekat meatus epitel skuamosa berlapis.
+
+```visual
+{"jenis":"alur","judul":"Perjalanan filtrat di nefron","langkah":[{"t":"Korpuskulum ginjal","d":"Glomerulus dan kapsul Bowman","nada":"info"},{"t":"Tubulus proksimal","d":"Brush border, sitoplasma sangat merah muda","nada":"warn"},{"t":"Lengkung Henle","nada":"info"},{"t":"Tubulus distal","d":"Lumen lebih bersih, ada makula densa","nada":"good"},{"t":"Duktus koligens","d":"Batas sel jelas","nada":"good"}]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Sawar filtrasi","pasangan":[{"a":"Endotel berfenestra","b":"Menahan sel darah"},{"a":"Membran basal glomerulus","b":"Saringan ukuran dan muatan"},{"a":"Podosit","b":"Celah filtrasi"}]}
+```
+
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
 Jika preparat adalah ginjal:
@@ -352,15 +376,6 @@ Jika preparat adalah urinary passage:
 3. Nilai pola smooth muscle.
 4. Stellate lumen + organized muscular wall → ureter.
 5. Very thick interlacing detrusor → bladder.
-
-## Practical Traps yang Sering Salah
-
-- PCT dianggap DCT hanya karena lumen terlihat cukup besar pada satu potongan.
-- Thin limb dianggap capillary tanpa mencari erythrocytes.
-- Collecting duct dianggap DCT karena sama-sama cuboidal.
-- Semua epithelium multilayer di urinary tract disebut stratified squamous.
-- Ureter dan bladder dibedakan hanya berdasarkan urothelium, padahal keduanya sama-sama urothelial.
-- Medullary ray dianggap medulla murni meskipun masih berada di cortex.
 
 ## Ringkasan Super High-Yield {highyield}
 
@@ -383,42 +398,17 @@ Jika preparat adalah urinary passage:
 
 ## Flashcard {kartu}
 
-- [Peta Besar Sistem Urinarius] Apa yang dimaksud dengan renal parenchyma pada Histologi Sistem Urinarius? :: Nephron + collecting system
-- [Peta Besar Sistem Urinarius] Apa yang dimaksud dengan urinary passages pada Histologi Sistem Urinarius? :: Pelvis renalis, ureter, bladder, dan urethra.
-- [Renal Microcirculation] Jelaskan Alur arteri utama dalam konteks Renal Microcirculation (Histologi Sistem Urinarius). :: Renal artery → segmental → interlobar → arcuate → interlobular/cortical radiate artery → afferent arteriole → glomerulus → efferent arteriole.
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan Cortex ginjal pada Histologi Sistem Urinarius? :: Renal corpuscles + PCT + DCT
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan Medulla pada Histologi Sistem Urinarius? :: Loops of Henle + collecting ducts; tidak ada renal corpuscles
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan Renal corpuscle pada Histologi Sistem Urinarius? :: Glomerulus + Bowman capsule
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan Filtration barrier pada Histologi Sistem Urinarius? :: Fenestrated endothelium + GBM + podocyte slit diaphragm
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan PCT pada Histologi Sistem Urinarius? :: Eosinophilic + brush border + fuzzy lumen
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan DCT pada Histologi Sistem Urinarius? :: Paler + no prominent brush border + clean lumen
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan Macula densa pada Histologi Sistem Urinarius? :: Dense nuclei pada DCT dekat vascular pole
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan JGA pada Histologi Sistem Urinarius? :: Macula densa + juxtaglomerular cells + extraglomerular mesangial cells
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan Thin limb pada Histologi Sistem Urinarius? :: Simple squamous
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan Collecting duct pada Histologi Sistem Urinarius? :: Wide clean lumen + clear cell borders
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan Urothelium pada Histologi Sistem Urinarius? :: Transitional epithelium + umbrella cells + uroplakin
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan Ureter pada Histologi Sistem Urinarius? :: Stellate lumen + urothelium + thick organized smooth muscle
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan Bladder pada Histologi Sistem Urinarius? :: Urothelium + very thick detrusor bundles
-- [Histologi Sistem Urinarius] Apa yang dimaksud dengan Urethra pada Histologi Sistem Urinarius? :: Epithelium berubah dari proximal ke distal
-- [Proximal Convoluted Tubule (PCT / TC I)] Sebutkan ciri histologis pada Proximal Convoluted Tubule. :: • Simple cuboidal epithelium
-  • Brush border sangat berkembang
-  • Cytoplasm lebih eosinophilic
-  • Batas antar sel kurang jelas
-  • Lumen tampak sempit, irregular, atau seperti "kotor" karena brush border
-- [Distal Convoluted Tubule (DCT / TC II)] Sebutkan ciri histologis pada Distal Convoluted Tubule. :: • Lumen lebih lebar dan lebih bersih
-  • Sel tampak lebih kecil dan lebih pucat daripada PCT
-  • Lebih banyak nuclei dapat terlihat mengelilingi satu lumen
-  • Batas lumen lebih tegas
-- [Collecting Tubules dan Collecting Ducts] Sebutkan ciri histologis pada Collecting Tubules dan Collecting Ducts. :: • Lumen relatif lebar dan sangat jelas
-  • Cell borders lebih mudah terlihat
-  • Epithelium berubah dari simple cuboidal di bagian lebih proximal menjadi lebih columnar menuju papilla
-  • Tersusun lurus/paralel di medulla
-- [Renal Corpuscle] Apa clue praktikum untuk Renal Corpuscle (Histologi Sistem Urinarius)? :: Cari struktur bulat dengan tuft kapiler padat di tengah dan clear space di perifer.
-- [Glomerular Filtration Barrier] Apa poin high-yield (pearl) tentang Glomerular Filtration Barrier? :: Endothelial fenestrae → GBM → podocyte slit diaphragm.
-- [Proximal Convoluted Tubule (PCT / TC I)] Apa clue praktikum untuk Proximal Convoluted Tubule? :: PCT = pinker cytoplasm + fuzzy/dirty lumen.
-- [Distal Convoluted Tubule (DCT / TC II)] Apa clue praktikum untuk Distal Convoluted Tubule? :: DCT = clearer, wider lumen; PCT = fuzzy, narrower lumen.
-- [Macula Densa] Apa clue praktikum untuk Macula Densa (Histologi Sistem Urinarius)? :: Patch nuclei rapat pada DCT yang menempel ke vascular pole glomerulus.
-- [Loop of Henle] Apa jebakan yang sering muncul pada soal tentang Loop of Henle? :: Thin limb vs capillary. Cari erythrocytes di lumen untuk mendukung bahwa struktur tersebut adalah blood vessel.
-- [Collecting Tubules dan Collecting Ducts] Apa clue praktikum untuk Collecting Tubules dan Collecting Ducts? :: Lumen clean + batas sel sangat jelas + susunan lurus di medulla.
-- [Ureter] Apa clue praktikum untuk Ureter (Histologi Sistem Urinarius)? :: Star-shaped lumen + urothelium + thick smooth muscle wall.
-- [Vesica Urinaria / Urinary Bladder] Apa clue praktikum untuk Vesica Urinaria / Urinary Bladder? :: Urothelium + very thick irregular/interlacing smooth muscle = bladder.
+- [Korpuskulus ginjal] Di bagian ginjal mana glomerulus dapat ditemukan? :: Korteks.
+- [Korpuskulus ginjal] Sebutkan tiga komponen sawar filtrasi glomerulus ginjal! :: Endotel fenestrata, membrana basal, celah filtrasi podosit.
+- [Korpuskulus ginjal] Sel apa penyusun lapisan viseral kapsula Bowman? :: Podosit.
+- [Korpuskulus ginjal] Apa fungsi sel mesangial pada daerah glomerulus? :: Menopang, fagositosis, mengatur luas filtrasi.
+- [Tubulus] Apa ciri histologis khas tubulus kontortus proksimal? :: Brush border, sitoplasma eosinofilik, lumen kabur.
+- [Tubulus] Apa ciri histologis khas tubulus kontortus distal? :: Lumen jernih tanpa brush border nyata.
+- [Tubulus] Apa yang dideteksi oleh makula densa itu? :: Kadar NaCl cairan tubulus.
+- [Tubulus] Sel apa penghasil renin pada aparatus jukstaglomerular? :: Sel jukstaglomerular di arteriol aferen.
+- [Tubulus] Sel apa yang merespons ADH di duktus koligentes? :: Sel prinsipal.
+- [Tubulus] Apa fungsi sel interkalaris duktus koligentes ginjal? :: Mengatur keseimbangan asam-basa.
+- [Saluran kemih] Epitel apa yang melapisi ureter dan kandung kemih? :: Urotelium (epitel transisional).
+- [Saluran kemih] Bagaimana bentuk lumen ureter pada potongan melintang? :: Berbentuk bintang karena lipatan mukosa.
+- [Saluran kemih] Apa nama otot tebal pada dinding kandung kemih? :: Otot detrusor.
+- [Saluran kemih] Apa fungsi uroplakin pada sel payung urotelium? :: Membentuk sawar kedap terhadap urine.

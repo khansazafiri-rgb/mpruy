@@ -52,6 +52,10 @@ TB TIDAK secara khas menular melalui berjabat tangan, berbagi alat makan, atau m
 
 **Kaitan klinis**: pasien dengan imunitas turun (misalnya HIV lanjut, penggunaan anti-TNF, diabetes tidak terkontrol, malnutrisi) lebih berisiko progresi; nekrosis dan kavitas dapat meningkatkan batuk serta potensi aerosol infeksius. Ilustrasi skematis orisinal, bukan foto histopatologi.
 
+```visual
+{"jenis":"alur","judul":"Perjalanan infeksi tuberkulosis","langkah":[{"t":"Droplet inti terhirup","nada":"info"},{"t":"Makrofag alveolus menelan kuman","nada":"info"},{"t":"Respons Th1 membentuk granuloma","nada":"warn"},{"t":"Infeksi laten terkendali","d":"Tanpa gejala, tidak menular","nada":"good"},{"t":"Imun turun: reaktivasi","d":"Penyakit aktif","nada":"bad"}]}
+```
+
 ## Infeksi Tb vs Penyakit Tb Aktif — Definisi Kunci
 
 INFEKSI TB (sebelumnya sering disebut TB laten/LTBI): terdapat respons imun terhadap M. tuberculosis tetapi tidak ada bukti klinis maupun pemeriksaan bahwa pasien mengalami TB aktif. Orang dengan infeksi TB tidak menularkan TB hanya karena TST/IGRA positif.
@@ -172,6 +176,10 @@ Peran mikroskopi di Indonesia tetap ada untuk pemantauan pengobatan dan sebagai 
 
 Gambar menyederhanakan algoritme untuk mahasiswa; percabangan hasil Ultra trace, error, riwayat pengobatan baru selesai, atau kategori resistansi spesifik wajib dicek pada buku Juknis 2025, bukan hanya bagan edukasi.
 
+```visual
+{"jenis":"alur","judul":"Diagnosis dengan tes cepat molekuler","langkah":[{"t":"Terduga TB","nada":"info"},{"t":"Periksa TCM dari dahak","nada":"info"},{"t":"MTB terdeteksi: lihat resistansi rifampisin","d":"Sensitif: 2HRZE/4HR","nada":"good"},{"t":"Rifampisin resistan: rujuk TB resistan obat","nada":"bad"},{"t":"MTB tidak terdeteksi: foto toraks dan evaluasi klinis","nada":"warn"}]}
+```
+
 ## TST Mantoux, IGRA dan Perbedaannya dengan TCM
 
 Tuberculin skin test (TST/Mantoux) mengukur reaksi hipersensitivitas tipe IV terhadap PPD yang dibaca berdasarkan DIAMETER INDURASI pada 48–72 jam, bukan eritemanya. Interpretasi ambang bergantung risiko; vaksin BCG dan infeksi beberapa mycobacteria lain dapat memengaruhi spesifisitas TST.
@@ -247,6 +255,10 @@ Bagian atas diagram menunjukkan dua fase paduan standar 6 bulan: 2 bulan HRZE di
 **ETAMBUTOL (E)**: menghambat arabinosyl transferase pada pembentukan dinding sel; efek utama neuritis optik—perubahan ketajaman visual dan persepsi warna merah-hijau. Pemeriksaan penglihatan awal serta gejala visual penting dalam pemantauan.
 
 Ini ringkasan HIGH-YIELD, bukan daftar efek samping lengkap; pasien dengan ikterus, muntah berat, ruam hebat, penglihatan kabur, atau parestesia progresif perlu evaluasi segera.
+
+```visual
+{"jenis":"pasangan","judul":"Efek samping khas OAT lini pertama","pasangan":[{"a":"Isoniazid","b":"Neuropati perifer (cegah dengan vitamin B6)"},{"a":"Rifampisin","b":"Urine merah dan banyak interaksi obat"},{"a":"Pirazinamid","b":"Asam urat naik"},{"a":"Etambutol","b":"Gangguan penglihatan warna"}]}
+```
 
 ## Monitoring Terapi: Klinis, Sputum, Adherence, Efek Samping
 
@@ -352,17 +364,6 @@ SARKOIDOSIS dan penyakit inflamasi granulomatosa lain juga dapat memberi granulo
 
 **Jebakan**: kavitasi apikal ≠ pasti TB; BTA positif ≠ pasti M. tuberculosis; X-ray normal ≠ selalu bukan TB.
 
-## Ringkasan Tabel High-Yield: Pemeriksaan dan Fungsi {highyield}
-
-- **TCM/NAAT sputum**: Menjawab pertanyaan — adakah material genetik MTB, status RIF pada platform tertentu; Keterbatasan — negatif tidak selalu mengeksklusi; tidak membuktikan basil hidup untuk monitoring kesembuhan.
-- **BTA sputum**: Menjawab pertanyaan — ada basil tahan asam dan perkiraan beban smear; Keterbatasan — bukan spesifik MTB, tidak memberi resistansi.
-- **Kultur MTB**: Menjawab pertanyaan — adakah basil hidup; dapat DST fenotipik; Keterbatasan — lambat, butuh biosafety dan fasilitas.
-- **TST/Mantoux**: Menjawab pertanyaan — ada respons imun terhadap antigen TB; Keterbatasan — tidak membedakan infeksi tertahan/aktif; bisa dipengaruhi BCG.
-- **IGRA**: Menjawab pertanyaan — ada respons IFN-gamma terhadap antigen TB; Keterbatasan — tidak membedakan infeksi tertahan/aktif.
-- **Foto toraks**: Menjawab pertanyaan — luas/letak lesi dan komplikasi; Keterbatasan — bukan tes etiologi atau resistansi.
-- **CT toraks**: Menjawab pertanyaan — lesi rumit, komplikasi, diferensial; Keterbatasan — bukan pemeriksaan awal semua pasien.
-- **Urine LF-LAM pada ODHIV terpilih**: Menjawab pertanyaan — bantu diagnosis TB pada HIV lanjut/penyakit berat; Keterbatasan — untuk kelompok tertentu, bukan tes semua pasien.
-
 ## Algoritme OSCE Tb Paru — 12 Langkah
 
 1. Periksa keselamatan dan triase red flags: hemoptisis berat, SpO₂ rendah, distress napas, syok atau gangguan kesadaran.
@@ -442,39 +443,29 @@ SARKOIDOSIS dan penyakit inflamasi granulomatosa lain juga dapat memberi granulo
 - Pemberian OAT harus kombinasi penuh, cukup durasi, dengan pemantauan kepatuhan serta efek samping.
 - Pasien hemoptisis masif atau gagal napas memerlukan IGD sebelum evaluasi program rutin.
 
+## Ringkasan Tabel High-Yield: Pemeriksaan dan Fungsi {highyield}
+
+- **TCM/NAAT sputum**: Menjawab pertanyaan — adakah material genetik MTB, status RIF pada platform tertentu; Keterbatasan — negatif tidak selalu mengeksklusi; tidak membuktikan basil hidup untuk monitoring kesembuhan.
+- **BTA sputum**: Menjawab pertanyaan — ada basil tahan asam dan perkiraan beban smear; Keterbatasan — bukan spesifik MTB, tidak memberi resistansi.
+- **Kultur MTB**: Menjawab pertanyaan — adakah basil hidup; dapat DST fenotipik; Keterbatasan — lambat, butuh biosafety dan fasilitas.
+- **TST/Mantoux**: Menjawab pertanyaan — ada respons imun terhadap antigen TB; Keterbatasan — tidak membedakan infeksi tertahan/aktif; bisa dipengaruhi BCG.
+- **IGRA**: Menjawab pertanyaan — ada respons IFN-gamma terhadap antigen TB; Keterbatasan — tidak membedakan infeksi tertahan/aktif.
+- **Foto toraks**: Menjawab pertanyaan — luas/letak lesi dan komplikasi; Keterbatasan — bukan tes etiologi atau resistansi.
+- **CT toraks**: Menjawab pertanyaan — lesi rumit, komplikasi, diferensial; Keterbatasan — bukan pemeriksaan awal semua pasien.
+- **Urine LF-LAM pada ODHIV terpilih**: Menjawab pertanyaan — bantu diagnosis TB pada HIV lanjut/penyakit berat; Keterbatasan — untuk kelompok tertentu, bukan tes semua pasien.
+
 ## Ringkasan 30 Detik — Bahan Cbt {highyield}
 
 TB paru disebabkan M. tuberculosis kompleks, ditularkan airborne dan dapat menginfeksi makrofag alveolar. Respons Th1/IFN-gamma membentuk granuloma; infeksi dapat tertahan atau menjadi TB aktif melalui progresi/reaktivasi. Gejala kunci: batuk lama, demam, keringat malam, BB turun, kadang hemoptisis; foto toraks apikal berkavitas hanya petunjuk, bukan konfirmasi. Diagnosis mengutamakan TCM/NAAT dengan penilaian resistansi RIF/INH, disusul kultur/DST dan pemeriksaan tambahan sesuai kasus. TST/IGRA dipakai menilai infeksi dan tidak membedakan TB aktif. Juknis RI 2025: TB SO standar 2HRZE/4HR enam bulan; empat bulan 2HPMZ/2HPM hanya untuk pasien eligible. TB RO memerlukan regimen khusus, sementara TPT untuk kontak berisiko diberikan setelah menyingkirkan TB aktif. WHO diagnosis baru 3 November 2026 mencakup NPOC molecular tests dan tongue swab terpilih; implementasi lokal mengikuti program nasional.
 
 ## Flashcard {kartu}
 
-- Apa yang dimaksud dengan PERINGATAN KESELAMATAN pada Tuberkulosis Paru? :: Tuberkulosis merupakan penyakit akibat BAKTERI Mycobacterium tuberculosis complex, bukan virus. Regimen TB perlu kombinasi obat selama bulan-bulan tertentu; jangan melakukan monoterapi, menghentikan obat sendiri, atau menyamakan TB SO dengan TB RO.
-- [Mikrobiologi Mycobacterium tuberculosis] Pada Mikrobiologi Mycobacterium tuberculosis, apa KONSEP CBTnya? :: Dinding kaya asam mikolat → acid-fast; INH menghambat sintesis asam mikolat; RIF menghambat RNA polymerase; etambutol menghambat arabinosyl transferase pada dinding sel; pirazinamid aktif terutama dalam lingkungan tertentu pada populasi persisten.
-- [Penularan Airborne: Bukan Sekadar Kontak Permukaan] Jelaskan Perbedaan potensi menular dalam konteks Penularan Airborne: Bukan Sekadar Kontak Permukaan. :: Pasien TB paru BTA positif dan/atau kavitas luas sering berpotensi lebih tinggi, tetapi BTA negatif tidak menjamin sama sekali tidak menular. Pengurangan penularan pascaterapi tidak boleh ditentukan hanya dari 'sudah minum obat dua minggu'; keputusan isolasi mengikuti respons, hasil pemeriksaan, dan protokol klinis.
-- [Patogenesis: Inhalasi, Makrofag, Respon Th1, Granuloma] Apa yang dimaksud dengan Kaitan klinis pada Patogenesis: Inhalasi, Makrofag, Respon Th1, Granuloma? :: Pasien dengan imunitas turun (misalnya HIV lanjut, penggunaan anti-TNF, diabetes tidak terkontrol, malnutrisi) lebih berisiko progresi; nekrosis dan kavitas dapat meningkatkan batuk serta potensi aerosol infeksius. Ilustrasi skematis orisinal, bukan foto histopatologi.
-- [Infeksi Tb vs Penyakit Tb Aktif — Definisi Kunci] Jelaskan PENYAKIT TB AKTIF pada Infeksi Tb vs Penyakit Tb Aktif — Definisi Kunci (Tuberkulosis Paru). :: Terdapat manifestasi klinis dan/atau bukti mikrobiologis/diagnostik TB yang memerlukan pengobatan penyakit aktif. Penyakit paru/laryngeal aktif dapat menular, terutama bila beban bakteri tinggi dan belum mendapat pengobatan efektif.
-- [Faktor Risiko: HIV, DM, Gizi, Merokok dan Kontak] Apa yang dimaksud dengan RISIKO INFEKSI pada Faktor Risiko: HIV, DM, Gizi, Merokok dan Kontak? :: Tinggal serumah dengan TB paru menular, paparan lama di ruangan dengan ventilasi buruk, lingkungan hunian padat, pekerjaan berisiko di fasilitas kesehatan/penjara, dan riwayat kontak dekat dengan kasus terkonfirmasi.
-- [Faktor Risiko: HIV, DM, Gizi, Merokok dan Kontak] Apa yang dimaksud dengan RISIKO PROGRESI pada Faktor Risiko: HIV, DM, Gizi, Merokok dan Kontak? :: HIV, diabetes melitus, malnutrisi, bayi/anak sangat kecil, gangguan ginjal tertentu, penggunaan steroid/imunosupresan atau terapi anti-TNF, silikosis, dan sebagian keganasan.
-- [Gejala Tb Paru — Batuk dan Gejala Konstitusional] Pada Gejala Tb Paru — Batuk dan Gejala Konstitusional, apa gejala klasiknya? :: Batuk yang menetap (sering ≥2 minggu dalam strategi skrining), dahak, hemoptisis kadang, demam ringan/meriang atau demam lama, keringat malam, berat badan turun, berkurangnya nafsu makan, lemas dan nyeri dada. Gejala bertahap dan tidak spesifik; sebagian pasien dapat tanpa gejala mencolok.
-- [Diagnosis Laboratorium: TCM/NAAT Menjadi Pintu Masuk] Pada Diagnosis Laboratorium: TCM/NAAT Menjadi Pintu Masuk, apa interpretasi TCMnya? :: MTB terdeteksi dengan RIF sensitif → mendukung TB terkonfirmasi bakteriologis dan jalur TB SO apabila parameter lain sesuai; RIF resistan → jalur evaluasi dan tatalaksana TB RO; MTB tidak terdeteksi → TIDAK 100% mengeksklusi TB bila kecurigaan kuat.
-- [Pembaruan Who 3 November 2026: Tes Npoc dan Swab Lidah] Pada Pembaruan Who 3 November 2026: Tes Npoc dan Swab Lidah, apa KONSEP UJIANnya? :: Tuliskan bahwa WHO 2026 mengizinkan tes NPOC dan swab lidah dalam KASUS TERPILIH; implementasi di Indonesia harus mengikuti izin produk, kapasitas laboratorium dan instruksi program nasional. [WHO 2026 Module 3; WHO technical work]
-- [BTA Mikroskopis: Ziehl–Neelsen dan Auramine] Apa yang dimaksud dengan KELIRU pada BTA Mikroskopis: Ziehl–Neelsen dan Auramine? :: BTA negatif = tidak menular atau tidak ada TB; BTA positif = rifampisin sensitif. Keduanya salah.
-- [Klasifikasi Kasus: Bakteriologis vs Klinis; Tb So vs Tb RO] Jelaskan TB TERKONFIRMASI BAKTERIOLOGIS dalam konteks Klasifikasi Kasus: Bakteriologis vs Klinis; Tb So vs Tb RO. :: Terdapat hasil pengujian laboratorium yang membuktikan M. tuberculosis complex menurut standar yang berlaku (misalnya TCM positif). TB TERDIAGNOSIS KLINIS: setelah penilaian terstruktur, kasus tetap ditetapkan sebagai TB meski tidak ada konfirmasi mikrobiologi, terutama pada kondisi tertentu.
-- [Rejimen Standar Tb So 6 Bulan: 2HRZE/4HR] Apa yang dimaksud dengan Makna 2HRZE/4HR pada Rejimen Standar Tb So 6 Bulan: 2HRZE/4HR? :: Angka menunjukkan DURASI bulan; huruf menunjukkan komposisi obat, bukan dosis. Jangan menafsirkan '2HRZE' sebagai dua tablet atau dua hari.
-- [Rejimen Tb So 4 Bulan pada Pasien Terpilih: 2HPMZ/2HPM] Jelaskan Syarat pokok menurut dokumen dalam konteks Rejimen Tb So 4 Bulan pada Pasien Terpilih: 2HPMZ/2HPM. :: TB PARU pada usia ≥12 tahun dan berat badan >40 kg; beberapa pasien ODHIV dapat dipertimbangkan dengan CD4 >100 sel/mm³ dan ketentuan lain. Regimen ini TIDAK dianjurkan untuk hamil, menyusui, atau TB ekstraparu berat, dan pelaksanaannya bergantung pada ketersediaan logistik Program TB Nasional.
-- [Rejimen Tb So 4 Bulan pada Pasien Terpilih: 2HPMZ/2HPM] Apa yang dimaksud dengan BACA KETERANGAN pada Rejimen Tb So 4 Bulan pada Pasien Terpilih: 2HPMZ/2HPM? :: H=isoniazid, R=rifampisin, Z=pirazinamid, E=etambutol, P=rifapentine, M=moksifloksasin. Kedua paduan membutuhkan penilaian sensitivitas, klinis, berat badan, serta kepatuhan. Diagram bukan tabel dosis; gunakan KDT berdasarkan berat badan dan formularium/pedoman nasional.
-- [Empat OAT Lini Pertama: Mekanisme dan Efek Samping] Apa yang dimaksud dengan RIFAMPISIN (R) pada Empat OAT Lini Pertama: Mekanisme dan Efek Samping? :: Menghambat DNA-dependent RNA polymerase bakteri. Efek: hepatotoksisitas, warna oranye-merah pada urin/air mata yang dapat tidak berbahaya, interaksi CYP yang luas termasuk kontrasepsi hormonal dan ART. Jangan menyalahartikan air mata oranye sebagai perdarahan tanpa evaluasi.
-- [Empat OAT Lini Pertama: Mekanisme dan Efek Samping] Apa yang dimaksud dengan PIRAZINAMID (Z) pada Empat OAT Lini Pertama: Mekanisme dan Efek Samping? :: Prodrug yang diubah menjadi pyrazinoic acid, bekerja pada populasi bakteri tertentu; efek: hepatotoksisitas, hiperurisemia dan artralgia. Hiperurisemia asimtomatik tidak otomatis alasan menghentikan semua obat tanpa penilaian.
-- [Empat OAT Lini Pertama: Mekanisme dan Efek Samping] Apa yang dimaksud dengan ETAMBUTOL (E) pada Empat OAT Lini Pertama: Mekanisme dan Efek Samping? :: Menghambat arabinosyl transferase pada pembentukan dinding sel; efek utama neuritis optik—perubahan ketajaman visual dan persepsi warna merah-hijau. Pemeriksaan penglihatan awal serta gejala visual penting dalam pemantauan.
-- [Pembaruan Who September 2026 untuk MDR/RR dan Pre-XDR] Apa yang dimaksud dengan Poin belajar pada Pembaruan Who September 2026 untuk MDR/RR dan Pre-XDR? :: Bagi mahasiswa, kenali keluarga obat baru dan prinsip all-oral short regimen; keputusan regimen nyata merupakan kewenangan tim TB RO setelah tes yang tepat. [WHO Module 4 2026]
-- [Terapi Pencegahan Tb (TPT): 6H, 3HP, 3HR, 4R, 1HP] Apa yang dimaksud dengan Bagian kiri pada Terapi Pencegahan Tb (TPT): 6H, 3HP, 3HR, 4R, 1HP? :: Seseorang memiliki tes infeksi yang positif tetapi tidak ada tanda penyakit aktif. Orang tersebut bukan sumber penularan hanya karena hasil TST/IGRA positif; pertimbangkan TPT jika masuk kelompok sasaran dan penyakit aktif telah disingkirkan.
-- [Terapi Pencegahan Tb (TPT): 6H, 3HP, 3HR, 4R, 1HP] Apa yang dimaksud dengan Bagian kanan pada Terapi Pencegahan Tb (TPT): 6H, 3HP, 3HR, 4R, 1HP? :: Pasien dengan batuk lama, gejala sistemik atau tes NAAT terdeteksi MTB memerlukan evaluasi penyakit aktif, penilaian resistansi dan terapi kombinasi yang tepat. PESAN JEBATAN CBT: Mantoux positif ≠ diagnosis pasti TB aktif; TPT ≠ 2HRZE/4HR.
-- [Komplikasi Paru dan Ekstraparu] Jelaskan Komplikasi TB paru dalam konteks Komplikasi Paru dan Ekstraparu. :: Kavitas luas, hemoptisis, bronkiektasis pasca-TB, fibrosis, obstruksi jalan napas, aspergilloma dalam kavitas residu, pneumotoraks, efusi pleura TB, dan kerusakan fungsi paru jangka panjang (post-TB lung disease).
-- [Tuberkulosis Paru] Apa yang perlu diketahui tentang TCM/NAAT sputum pada Tuberkulosis Paru? :: Menjawab pertanyaan — adakah material genetik MTB, status RIF pada platform tertentu; Keterbatasan — negatif tidak selalu mengeksklusi; tidak membuktikan basil hidup untuk monitoring kesembuhan
-- [Tuberkulosis Paru] Apa yang perlu diketahui tentang BTA sputum pada Tuberkulosis Paru? :: Menjawab pertanyaan — ada basil tahan asam dan perkiraan beban smear; Keterbatasan — bukan spesifik MTB, tidak memberi resistansi
-- [Tuberkulosis Paru] Apa yang perlu diketahui tentang Kultur MTB pada Tuberkulosis Paru? :: Menjawab pertanyaan — adakah basil hidup; dapat DST fenotipik; Keterbatasan — lambat, butuh biosafety dan fasilitas
-- [Tuberkulosis Paru] Apa yang perlu diketahui tentang TST/Mantoux pada Tuberkulosis Paru? :: Menjawab pertanyaan — ada respons imun terhadap antigen TB; Keterbatasan — tidak membedakan infeksi tertahan/aktif; bisa dipengaruhi BCG
-- [Tuberkulosis Paru] Apa yang perlu diketahui tentang IGRA pada Tuberkulosis Paru? :: Menjawab pertanyaan — ada respons IFN-gamma terhadap antigen TB; Keterbatasan — tidak membedakan infeksi tertahan/aktif
-- [Tuberkulosis Paru] Apa yang perlu diketahui tentang Foto toraks pada Tuberkulosis Paru? :: Menjawab pertanyaan — luas/letak lesi dan komplikasi; Keterbatasan — bukan tes etiologi atau resistansi
-- [Tuberkulosis Paru] Apa yang perlu diketahui tentang CT toraks pada Tuberkulosis Paru? :: Menjawab pertanyaan — lesi rumit, komplikasi, diferensial; Keterbatasan — bukan pemeriksaan awal semua pasien
-- [Tuberkulosis Paru] Apa yang perlu diketahui tentang Urine LF-LAM pada ODHIV terpilih pada Tuberkulosis Paru? :: Menjawab pertanyaan — bantu diagnosis TB pada HIV lanjut/penyakit berat; Keterbatasan — untuk kelompok tertentu, bukan tes semua pasien
+- [Pemeriksaan] Apa yang dinilai oleh tes cepat molekuler dahak? :: DNA M. tuberculosis dan resistansi rifampisin.
+- [Pemeriksaan] Apa keterbatasan pemeriksaan BTA pada dahak seorang pasien? :: Tidak spesifik MTB, tanpa data resistansi.
+- [Pemeriksaan] Apa keunggulan pemeriksaan kultur pada kuman penyebab tuberkulosis? :: Mendeteksi basil hidup dan uji kepekaan.
+- [Pemeriksaan] Apa keterbatasan tes Mantoux pada seorang pasien dewasa? :: Tidak membedakan infeksi laten dan aktif.
+- [Terapi] Sebutkan empat obat fase intensif tuberkulosis sensitif obat. :: Rifampisin, INH, pirazinamid, etambutol.
+- [Terapi] Bagaimana mekanisme kerja obat isoniazid terhadap kuman tuberkulosis? :: Menghambat sintesis asam mikolat.
+- [Terapi] Apa efek samping khas dari obat etambutol itu? :: Neuritis optik.
+- [Terapi] Vitamin apa mencegah neuropati akibat pemakaian isoniazid? :: Piridoksin (vitamin B6).
+- [Terapi] Apa efek samping yang wajar dari obat rifampisin? :: Urine dan cairan tubuh kemerahan.

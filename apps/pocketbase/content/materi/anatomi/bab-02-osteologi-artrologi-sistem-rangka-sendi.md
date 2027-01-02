@@ -40,6 +40,8 @@ Appendicular skeleton terdiri dari pectoral girdles dan upper limbs, serta pelvi
 
 Long bone memiliki diaphysis (shaft), epiphyses pada ujung tulang, dan metaphysis sebagai zona transisi. Permukaan artikular epiphysis dilapisi articular cartilage. Cortex didominasi compact bone, sedangkan epiphysis banyak mengandung cancellous/spongy bone. Medullary cavity berada di dalam shaft. Periosteum melapisi permukaan luar tulang kecuali permukaan artikular, sedangkan endosteum melapisi permukaan internal. Detail histologis dibahas pada Histologi; di sini konsep ini penting untuk memahami fraktur, pertumbuhan, dan perlekatan jaringan lunak.
 
+![Bagian tulang panjang: epifisis, metafisis, diafisis, periosteum, endosteum, dan arteri nutrisia.](https://upload.wikimedia.org/wikipedia/commons/2/23/603_Anatomy_of_Long_Bone.jpg "603 Anatomy of Long Bone, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Bone Markings: Cara Membaca Nama Struktur Tulang
 
 K2 secara eksplisit meminta mahasiswa meninjau cara memberi nama struktur tulang. Nama landmark biasanya memberi petunjuk tentang bentuk atau fungsinya.
@@ -275,6 +277,10 @@ Materi K12 menampilkan beberapa istilah:
 > [!warning] Exam trap
 > Jangan menyamakan “fibrous = selalu synarthrosis” atau “cartilaginous = selalu amphiarthrosis”. Klasifikasi struktural menjawab “dihubungkan oleh apa?”, sedangkan klasifikasi fungsional menjawab “seberapa banyak geraknya?”.
 
+```visual
+{"jenis":"hierarki","judul":"Klasifikasi sendi","akar":{"t":"Sendi","d":"menurut jaringan penghubung","anak":[{"t":"Fibrosa","d":"hampir tidak bergerak","nada":"neu","anak":[{"t":"Sutura, sindesmosis, gomfosis"}]},{"t":"Kartilaginosa","d":"gerak terbatas","nada":"info","anak":[{"t":"Sinkondrosis, simfisis"}]},{"t":"Sinovial","d":"gerak bebas","nada":"good","anak":[{"t":"Engsel, pivot, pelana, peluru, kondiloid, datar"}]}]}}
+```
+
 ## Struktur Synovial Joint
 
 Synovial joint merupakan tipe sendi yang paling penting untuk gerak ekstremitas. Komponen dasar:
@@ -284,6 +290,8 @@ Synovial joint merupakan tipe sendi yang paling penting untuk gerak ekstremitas.
 - joint/synovial cavity;
 - synovial fluid;
 - ligaments.
+
+![Struktur umum sendi sinovial.](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/907_Synovial_Joints.jpg/960px-907_Synovial_Joints.jpg "907 Synovial Joints, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ### Articular capsule
 
@@ -306,7 +314,6 @@ Ligament dapat:
 
 Fungsi utama ligament adalah membatasi gerak berlebihan dan meningkatkan stabilitas; ligament yang terlalu ketat membatasi ROM, sedangkan overstretch atau tear menurunkan stabilitas.
 
-![Struktur umum synovial joint: articular cartilage, capsule, synovial membrane, cavity, fluid, dan ligament.](https://lh3.googleusercontent.com/d/1qx_erCafjapJkeXJeYOlrg59NjB99k7d "“Synovial Joint.png”, Wikimedia Commons, CC BY-SA 4.0")
 
 ### Accessory structures
 
@@ -333,6 +340,10 @@ Materi K12 menghubungkan bentuk sendi dengan jumlah axes dan jenis gerak.
 ### Prinsip biomekanik
 
 Bentuk articular surfaces menentukan gerak yang mungkin, tetapi actual ROM juga dipengaruhi capsule, ligament, muscle/tendon, fascia, soft-tissue approximation, nyeri, dan kondisi patologis. Semakin besar mobility, umumnya semakin besar tuntutan pada stabilizer aktif dan pasif.
+
+```visual
+{"jenis":"pasangan","judul":"Bentuk sendi sinovial dan contohnya","pasangan":[{"a":"Engsel","b":"Siku (humeroulnar)"},{"a":"Pivot","b":"Atlantoaksial"},{"a":"Pelana","b":"Karpometakarpal ibu jari"},{"a":"Peluru","b":"Panggul"},{"a":"Kondiloid","b":"Pergelangan tangan (radiokarpal)"}]}
+```
 
 ## Blood Supply, Lymphatics, dan Innervation of Joints
 
@@ -426,6 +437,89 @@ Sprain terutama mengenai ligament, sedangkan fracture mengenai bone. Keduanya da
 
 Konsep trade-off ini lebih berguna daripada sekadar menghafal daftar ligament.
 
+## Jaringan Tulang: Sel, Matriks, dan Susunan Mikro
+
+Matriks tulang punya dua komponen. **Osteoid** adalah matriks organik (terutama kolagen) yang disekresikan osteoblas sebelum mineralisasi. **Kristal hidroksiapatit** (kalsium dan fosfat) adalah komponen anorganik yang memberi kekerasan dan kekuatan tekan.
+
+- **Osteoblas**: membentuk osteoid dan memulai mineralisasi.
+- **Osteosit**: osteoblas yang terkurung dalam matriks, menempati ruang kecil bernama **lakuna**.
+- **Osteoklas**: sel besar berinti banyak dari garis monosit–makrofag. Ia menciptakan lingkungan asam untuk melarutkan mineral.
+
+Pada tulang kompak, lamela konsentris mengelilingi **kanal Havers** yang berisi pembuluh dan saraf; satuannya disebut osteon. **Kanal Volkmann** berjalan tegak lurus atau miring, menghubungkan pembuluh dari periosteum ke kanal Havers. Susunan **tulang lamelar**, dengan serat kolagen teratur berlapis, membuat tulang kuat terhadap gaya dari berbagai arah. Sebagian tulang kepala berisi rongga udara yang berhubungan dengan rongga hidung dan disebut **tulang pneumatik**.
+
+![Tulang kompak: osteon, kanal Havers, kanal perforans (Volkmann), dan lamela.](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/624_Diagram_of_Compact_Bone-new.jpg/960px-624_Diagram_of_Compact_Bone-new.jpg "624 Diagram of Compact Bone-new, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+### Pembuluh darah tulang
+
+**Arteri nutrisia** masuk lewat foramen nutricium dan terutama menyuplai diafisis serta rongga medula. Pembuluh periosteum menyuplai bagian luar korteks, dan arteri epifisis serta metafisis menyuplai ujung tulang.
+
+## Pembentukan, Pertumbuhan, dan Perbaikan Tulang
+
+- **Osifikasi intramembranosa**: tulang terbentuk langsung dari mesenkim, misalnya tulang pipih kubah tengkorak.
+- **Osifikasi endokondral**: mesenkim membentuk model kartilago dulu, lalu diganti tulang. Ini cara sebagian besar tulang panjang.
+
+Pertambahan **panjang** terjadi di lempeng epifisis. **Zona proliferasi** kondrositnya membelah dan mendorong pertumbuhan memanjang; di bawahnya sel membesar, matriks mengapur, lalu menjadi tulang. Cedera lempeng ini pada anak dapat mengganggu panjang tulang. Pertambahan **tebal** (aposisional) terjadi dari periosteum. Saat lempeng menutup, epifisis dan diafisis menyatu (**sinostosis**).
+
+Tulang terus mengalami **remodeling** dan mengikuti beban. Lama tidak menumpu berat membuat massa tulang turun.
+
+> [!klinis] Penyembuhan fraktur sekunder
+> Urutannya: **hematoma dan inflamasi → kalus lunak → kalus keras → remodeling**. Lapisan osteogenik periosteum menjadi sumber sel yang penting.
+
+> [!klinis] Osteomalasia dan osteoporosis
+> Pada **osteomalasia** matriks terbentuk tetapi mineralisasinya kurang. Pada **osteoporosis** massa tulang berkurang, terutama mengurangi kekuatan tulang trabekular, sehingga korpus vertebra bisa mengalami fraktur kompresi setelah trauma ringan.
+
+![Tahapan osifikasi endokondral.](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/608_Endochrondal_Ossification.jpg/960px-608_Endochrondal_Ossification.jpg "608 Endochrondal Ossification, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+![Tahapan penyembuhan fraktur.](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/613_Stages_of_Fracture_Repair.jpg/960px-613_Stages_of_Fracture_Repair.jpg "613 Stages of Fracture Repair, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+## Sendi yang Sering Ditanyakan Satu per Satu
+
+### Menurut jumlah tulang dan isinya
+
+- **Sendi sederhana**: dua tulang, misalnya interfalang.
+- **Sendi komposit (majemuk)**: lebih dari dua tulang dalam satu kapsul, misalnya siku.
+- **Sendi kompleks**: punya diskus atau meniskus di dalamnya, misalnya temporomandibular dan lutut.
+
+### Dua jenis sendi kartilaginosa
+
+- **Sinkondrosis (primer)**: dihubungkan kartilago hialin. Contoh: lempeng epifisis, iga pertama dengan manubrium.
+- **Simfisis (sekunder)**: permukaan tulang berlapis hialin, lalu dihubungkan fibrokartilago. Contoh: simfisis pubis, diskus intervertebralis, manubriosternal (dapat mengalami osifikasi pada usia lanjut).
+
+Pada sendi fibrosa, besar gerak terutama ditentukan **panjang serat** penghubungnya: sutura sangat pendek, sindesmosis lebih panjang.
+
+### Gelang bahu
+
+- **Sternoklavikular**: ujung medial klavikula, manubrium, dan kartilago iga pertama. Satu-satunya hubungan tulang langsung ekstremitas atas dengan rangka aksial. Punya diskus artikularis, berbentuk pelana.
+- **Akromioklavikular**: sendi datar. Kestabilan vertikalnya terutama dari ligamentum korakoklavikular yang menambatkan klavikula ke **prosesus korakoid**.
+- **Glenohumeral**: kepala humerus besar dengan rongga glenoid dangkal. **Labrum** memperdalamnya.
+
+![Sendi bahu: labrum, kapsul, bursa, dan ligamen di sekitar akromion.](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/914_Shoulder_Joint.jpg/960px-914_Shoulder_Joint.jpg "914 Shoulder Joint, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+### Vertebra, sakroiliaka, dan kepala
+
+- **Antar prosesus artikularis vertebra**: sendi datar, gerak meluncur kecil.
+- **Atlantooksipital**: kondiloid, gerakan mengangguk.
+- **Atlantoaksial median**: sendi putar, dens sebagai poros, gerakan menggeleng.
+- **Sakroiliaka**: menghubungkan rangka aksial dengan apendikular bawah. Bagian depan sinovial (permukaan aurikular), bagian belakang sindesmosis antar tuberositas.
+- **Temporomandibular**: diartrosis dengan diskus yang membagi rongga menjadi atas dan bawah. Membuka mulut lebar memerlukan rotasi **dan translasi** kondilus bersama diskus ke depan.
+
+### Panggul
+
+Serat lapisan fibrosa kapsul berjalan **spiral** dari tulang panggul ke linea intertrochanterica. Serat dalam yang melingkari leher femur membentuk **zona orbicularis**. Di posterior, membran sinovial menonjol membentuk bursa untuk tendon **obturator eksternus**.
+
+> [!klinis] Fraktur leher femur intrakapsular
+> Kepala femur terutama disuplai **cabang retinakular arteri sirkumfleksa femoris medialis** yang berjalan sepanjang leher. Bila putus, dapat terjadi nekrosis avaskular.
+
+![Kapsul panggul dari depan; perhatikan serat miring menuju linea intertrochanterica.](https://upload.wikimedia.org/wikipedia/commons/f/f1/Gray339.png "Gray339, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Sendi panggul yang dibuka: acetabulum, labrum, dan ligamentum capitis femoris.](https://upload.wikimedia.org/wikipedia/commons/c/c4/Gray342.png "Gray342, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+### Lutut
+
+Lapisan fibrosanya **tipis dan tidak lengkap**, dengan penebalan yang menjadi ligamen intrinsik. **ACL** berada di dalam kapsul fibrosa tetapi di luar rongga sinovial (intrakapsular, ekstrasinovial). **Meniskus** fibrokartilago memperdalam permukaan tibia dan membagi beban. **M. popliteus** membuka kunci lutut yang ekstensi penuh, dengan memutar femur ke lateral saat kaki menapak.
+
+![Sendi lutut: potongan sagital, meniskus dan ligamen krusiatum, serta tampak depan.](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/917_Knee_Joint.jpg/960px-917_Knee_Joint.jpg "917 Knee Joint, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## High-Yield & Exam Traps {highyield}
 
 - Appendicular skeleton = girdles + limbs; bukan seluruh rangka.
@@ -451,63 +545,36 @@ Konsep trade-off ini lebih berguna daripada sekadar menghafal daftar ligament.
 
 ## Flashcard {kartu}
 
-- [Klasifikasi tulang berdasarkan bentuk] Apa yang dimaksud dengan Long bones pada Konsep Dasar Osteologi? :: Lebih panjang daripada lebar dan bekerja sebagai lever; contoh humerus, radius, ulna, femur, tibia, fibula, metacarpals, metatarsals, dan phalanges.
-- [Klasifikasi tulang berdasarkan bentuk] Apa yang dimaksud dengan Flat bones pada Konsep Dasar Osteologi? :: Tipis dan sering melengkung; contoh scapula, sternum, ribs, dan sebagian tulang cranium. Memberi permukaan luas untuk perlekatan dan proteksi.
-- [Depressions dan openings] Apa yang dimaksud dengan Fissure pada Depressions dan openings? :: Celah sempit di antara bagian tulang; sering menjadi jalur neurovascular.
-- [Depressions dan openings] Apa yang dimaksud dengan Foramen pada Depressions dan openings? :: Lubang yang dilalui pembuluh, saraf, atau struktur lain.
-- [Processes dan prominences] Apa yang dimaksud dengan Condyle pada Processes dan prominences? :: Tonjolan besar, membulat, biasanya memiliki permukaan artikular.
-- [Processes dan prominences] Apa yang dimaksud dengan Head pada Processes dan prominences? :: Ujung artikular membulat yang sering ditopang oleh neck.
-- [Processes dan prominences] Apa yang dimaksud dengan Line/linea pada Processes dan prominences? :: Ridge yang lebih rendah daripada crest.
-- [Processes dan prominences] Apa yang dimaksud dengan Trochanter pada Processes dan prominences? :: Proyeksi sangat besar; istilah khas femur.
-- [Clavicle] Apa yang dimaksud dengan sternal end pada Clavicle (Osteologi & Artrologi (Sistem Rangka & Sendi))? :: Lebih besar dan medial
-- [Clavicle] Apa yang dimaksud dengan Orientasi pada Clavicle (Osteologi & Artrologi (Sistem Rangka & Sendi))? :: Medial 2/3 cembung ke anterior dan lateral 1/3 cekung ke anterior. Conoid tubercle berada inferoposterior dekat ujung lateral.
-- [Femur] Apa yang dimaksud dengan Proximal pada Femur (Osteologi & Artrologi (Sistem Rangka & Sendi))? :: Head dengan fovea capitis, neck, greater dan lesser trochanters, intertrochanteric line anterior, intertrochanteric crest posterior.
-- [Femur] Apa struktur atau batas distal pada Femur (Osteologi & Artrologi (Sistem Rangka & Sendi))? :: Medial/lateral condyles dan epicondyles, intercondylar fossa posterior, patellar surface anterior, serta adductor tubercle di medial.
-- [Klasifikasi struktural] Apa yang dimaksud dengan Cartilaginous joints pada Klasifikasi Sendi (Osteologi & Artrologi (Sistem Rangka & Sendi))? :: Tulang dihubungkan oleh hyaline cartilage atau fibrocartilage.
-- [Klasifikasi fungsional] Apa yang dimaksud dengan Synarthrosis pada Klasifikasi Sendi (Osteologi & Artrologi (Sistem Rangka & Sendi))? :: Immobile atau hampir immobile.
-- [Synarthroses dan fibrous/cartilaginous unions] Apa yang dimaksud dengan Syndesmosis pada Synarthroses dan fibrous/cartilaginous unions? :: Tulang dihubungkan ligament/interosseous membrane; mobilitas lebih besar daripada suture, contoh distal tibiofibular articulation.
-- [Synarthroses dan fibrous/cartilaginous unions] Apa yang dimaksud dengan Symphysis pada Synarthroses dan fibrous/cartilaginous unions? :: Fibrocartilage menghubungkan tulang, contoh pubic symphysis dan intervertebral discs.
-- [Articular capsule] Jelaskan inner synovial membrane dalam konteks Articular capsule (Osteologi & Artrologi (Sistem Rangka & Sendi)). :: Jaringan vascular yang melapisi permukaan internal capsule kecuali permukaan articular cartilage; menghasilkan synovial fluid.
-- [Ligaments] Apa yang dimaksud dengan extracapsular/extrinsic pada Ligaments (Osteologi & Artrologi (Sistem Rangka & Sendi))? :: Berada di luar capsule
-- [Accessory structures] Apa yang dimaksud dengan Labrum/articular lip pada Accessory structures (Osteologi & Artrologi (Sistem Rangka & Sendi))? :: Fibrocartilaginous rim yang memperdalam socket, misalnya glenoid labrum dan acetabular labrum.
-- [Accessory structures] Jelaskan Synovial tendon sheath dalam konteks Accessory structures (Osteologi & Artrologi (Sistem Rangka & Sendi)). :: Elongated bursa yang membungkus tendon yang bergerak dalam jalur dengan friction tinggi.
-- [Bentuk Synovial Joint, Axis, dan Gerak] Jelaskan Pivot joint — uniaxial dalam konteks Bentuk Synovial Joint, Axis, dan Gerak. :: Rotation; contoh proximal radioulnar joint dan median atlanto-axial joint.
-- [Bentuk Synovial Joint, Axis, dan Gerak] Jelaskan Saddle joint — biaxial dalam konteks Bentuk Synovial Joint, Axis, dan Gerak. :: Flexion–extension + abduction–adduction dengan rotasi aksesoris; contoh first carpometacarpal joint.
-- [Blood supply] Jelaskan Fibrous capsule dan ligament dalam konteks Blood supply (Osteologi & Artrologi (Sistem Rangka & Sendi)). :: Relatif poor vascularity.
-- [Peran otot selama gerak] Apa yang dimaksud dengan Secondary/assisting mover pada Peran otot selama gerak? :: Membantu prime mover.
-- [Peran otot selama gerak] Apa yang dimaksud dengan Stabilizer/fixator pada Peran otot selama gerak? :: Menahan segmen agar agonist dapat bekerja efisien.
-- [Joint stability–mobility trade-off] Apa yang dimaksud dengan Shoulder pada Joint stability–mobility trade-off? :: Mobility tinggi, bony stability relatif rendah.
-- [Osteologi & Artrologi (Sistem Rangka & Sendi)] Apa yang dimaksud dengan Appendicular skeleton pada Osteologi & Artrologi (Sistem Rangka & Sendi)? :: Girdles + limbs; bukan seluruh rangka
-- [Osteologi & Artrologi (Sistem Rangka & Sendi)] Apa yang dimaksud dengan Semua synovial joints pada Osteologi & Artrologi (Sistem Rangka & Sendi)? :: Diarthroses, tetapi tidak semua diarthroses memiliki ROM yang sama
-- [Osteologi & Artrologi (Sistem Rangka & Sendi)] Apa yang dimaksud dengan Meniscus/disc, labrum, bursa, dan tendon sheath pada Osteologi & Artrologi (Sistem Rangka & Sendi)? :: Accessory structures—tidak ada pada setiap synovial joint
-- [Humerus] Sebutkan hal-hal penting tentang Landmark proximal pada Humerus (Osteologi & Artrologi (Sistem Rangka & Sendi)). :: • Head menghadap superomedial
-  • Anatomical neck mengelilingi head
-  • Surgical neck berada distal terhadap tubercles dan clinically important pada fraktur
-  • Greater dan lesser tubercles dipisahkan intertubercular sulcus
-- [Humerus] Sebutkan hal-hal penting tentang Distal humerus (Osteologi & Artrologi (Sistem Rangka & Sendi)). :: • Capitulum lateral berartikulasi dengan radius
-  • Trochlea lebih medial berartikulasi dengan ulna
-  • Medial dan lateral epicondyles sebagai prominences
-  • Radial dan coronoid fossae di anterior, olecranon fossa di posterior
-  • Ulnar nerve berjalan posterior terhadap medial epicondyle
-- [Bony pelvis dan hip bone] Sebutkan landmark penting pada Bony pelvis dan hip bone. :: • Iliac crest
-  • ASIS, AIIS, PSIS, PIIS
-  • Greater dan lesser sciatic notches
-  • Acetabulum
-  • Obturator foramen
-  • Ischial spine dan ischial tuberosity
-  • Superior dan inferior pubic rami
-  • Pubic symphysis
-- [Struktur Synovial Joint] Sebutkan komponen dasar pada Struktur Synovial Joint. :: • Articular surfaces yang umumnya dilapisi hyaline articular cartilage
-  • Articular capsule
-  • Joint/synovial cavity
-  • Synovial fluid
-  • Ligaments
-- [Articular capsule] Sebutkan hal-hal penting tentang Capsule pada Articular capsule (Osteologi & Artrologi (Sistem Rangka & Sendi)). :: • Outer fibrous layer/capsule: dense irregular connective tissue yang berlanjut dengan periosteum dan menahan kedua tulang agar tidak terpisah berlebihan
-  • Inner synovial membrane: jaringan vascular yang melapisi permukaan internal capsule kecuali permukaan articular cartilage; menghasilkan synovial fluid
-- [Range of Motion dan Peran Otot] Sebutkan faktor yang membatasi ROM pada Range of Motion dan Peran Otot. :: • Shape dan congruency tulang
-  • Capsule dan ligament tension
-  • Muscle/tendon extensibility
-  • Soft-tissue approximation
-  • Nyeri, effusion, atau pathology
-- [Tibia dan fibula] Apa korelasi klinis dari Tibia dan fibula? :: Common fibular nerve berhubungan erat dengan neck of fibula.
-- [Synarthroses dan fibrous/cartilaginous unions] Apa jebakan yang sering muncul pada soal tentang Synarthroses dan fibrous/cartilaginous unions? :: Jangan menyamakan “fibrous = selalu synarthrosis” atau “cartilaginous = selalu amphiarthrosis”. Klasifikasi struktural menjawab “dihubungkan oleh apa?”, sedangkan klasifikasi fungsional menjawab “seberapa banyak geraknya?”.
+- [Jaringan tulang] Apa komponen mineral utama penyusun tulang? :: Kristal hidroksiapatit (kalsium dan fosfat).
+- [Jaringan tulang] Apa yang dimaksud osteoid pada tulang? :: Matriks organik tulang sebelum mineralisasi, disekresikan osteoblas.
+- [Jaringan tulang] Apa ciri khas dan fungsi osteoklas? :: Besar, berinti banyak, dari garis monosit-makrofag; meresorpsi tulang.
+- [Jaringan tulang] Apa nama ruang tempat osteosit berada? :: Lakuna.
+- [Jaringan tulang] Kanal Havers vs kanal Volkmann? :: Havers di pusat osteon, memanjang. Volkmann melintang, menghubungkan pembuluh periosteum ke Havers.
+- [Jaringan tulang] Arteri nutrisia terutama menyuplai apa? :: Diafisis dan rongga medula.
+- [Pertumbuhan dan perbaikan] Tulang atap tengkorak terbentuk dengan cara apa? :: Osifikasi intramembranosa.
+- [Pertumbuhan dan perbaikan] Zona lempeng epifisis yang membuat tulang memanjang? :: Zona proliferasi.
+- [Pertumbuhan dan perbaikan] Bagaimana urutan tahap penyembuhan fraktur sekunder? :: Hematoma dan inflamasi, kalus lunak, kalus keras, remodeling.
+- [Pertumbuhan dan perbaikan] Apa fungsi lapisan dalam dari periosteum? :: Menyediakan sel osteoprogenitor untuk pertumbuhan tebal dan perbaikan.
+- [Pertumbuhan dan perbaikan] Apa beda osteomalasia dengan osteoporosis pada tulang? :: Osteomalasia: mineralisasi kurang. Osteoporosis: massa tulang berkurang.
+- [Bentuk dan penanda tulang] Apa beda condyle dan epicondyle pada tulang? :: Condyle: tonjolan besar bersendi. Epicondyle: tonjolan di atasnya tempat perlekatan.
+- [Bentuk dan penanda tulang] Apa arti fossa, foramen, dan sulcus? :: Fossa: cekungan. Foramen: lubang. Sulcus: alur.
+- [Bentuk dan penanda tulang] Karpal baris proksimal dari lateral? :: Scaphoid, lunate, triquetrum, pisiform.
+- [Bentuk dan penanda tulang] Karpal baris distal dari lateral? :: Trapezium, trapezoid, capitate, hamate.
+- [Klasifikasi sendi] Apa contoh sindesmosis, gomfosis, dan sutura? :: Tibiofibular distal; gigi dengan alveolus; antar tulang tengkorak.
+- [Klasifikasi sendi] Apa beda sendi sinkondrosis dengan simfisis? :: Sinkondrosis: kartilago hialin. Simfisis: fibrokartilago.
+- [Klasifikasi sendi] Apa itu sendi komposit dan kompleks? :: Komposit: lebih dari dua tulang. Kompleks: punya diskus atau meniskus.
+- [Klasifikasi sendi] Apa bentuk sendi atlantoaksial dan atlantooksipital? :: Atlantoaksial median: putar. Atlantooksipital: kondiloid.
+- [Klasifikasi sendi] Karpometakarpal ibu jari berbentuk apa? :: Pelana, memungkinkan oposisi.
+- [Struktur sendi] Apa dua lapisan penyusun kapsul sendi sinovial? :: Fibrosa di luar, membran sinovial di dalam.
+- [Struktur sendi] Nutrisi kartilago artikular datang dari mana? :: Difusi dari cairan sinovial, dibantu gerak dan kompresi.
+- [Struktur sendi] Apa fungsi labrum pada sendi sinovial? :: Memperdalam rongga sendi (glenoid, acetabulum).
+- [Struktur sendi] Pembatas pasif utama gerak berlebihan? :: Ligamen. Penstabil aktif: otot dan tendon.
+- [Struktur sendi] Kenapa bahu lebih mudah dislokasi daripada panggul? :: Glenoid dangkal dibanding kepala humerus.
+- [Sendi tertentu] Satu-satunya sendi yang menghubungkan ekstremitas atas dengan rangka aksial? :: Sternoklavikular.
+- [Sendi tertentu] Suplai utama kepala femur dewasa? :: Cabang retinakular arteri sirkumfleksa femoris medialis.
+- [Sendi tertentu] Apa yang dibentuk serat melingkar kapsul panggul? :: Zona orbicularis.
+- [Sendi tertentu] Ligamen ACL di lutut tergolong ligamen apa? :: Intrakapsular (di luar rongga sinovial).
+- [Sendi tertentu] Otot apa yang membuka kunci sendi lutut? :: M. popliteus.
+- [Sendi tertentu] Gerak sendi temporomandibular saat membuka mulut lebar? :: Rotasi disertai translasi kondilus dan diskus ke anterior.
+- [Sendi tertentu] Apa fungsi meniskus pada sendi lutut? :: Meningkatkan kesesuaian permukaan dan membagi beban.
+- [Sendi tertentu] Kenapa patela memperkuat gerakan ekstensi lutut? :: Memperbesar lengan momen tendon quadriceps.

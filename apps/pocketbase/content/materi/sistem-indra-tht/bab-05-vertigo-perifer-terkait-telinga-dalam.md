@@ -6,14 +6,6 @@
 
 Setelah mempelajari bab ini, mahasiswa mampu: (1) menghubungkan anatomi labirin vestibular dengan vertigo dan nistagmus; (2) membedakan triggered episodic, spontaneous episodic, dan acute vestibular syndrome; (3) mendiagnosis BPPV dengan Dix–Hallpike atau supine roll test sesuai indikasi; (4) menjelaskan mekanisme serta manuver reposisi kanalit; (5) membedakan vestibular neuritis, penyakit Ménière, labyrinthitis, vestibular migraine, dan stroke; (6) menggunakan prinsip HINTS hanya pada pasien yang memenuhi indikasi serta oleh pemeriksa terlatih; (7) menguraikan penanganan dan rujukan berbasis guideline.
 
-## High-Yield Core — “Vertigo” Bukan Diagnosis {highyield}
-
-Vertigo adalah persepsi keliru adanya gerakan diri atau lingkungan (misalnya berputar) ketika tidak terjadi atau sensasi gerakan terdistorsi saat pergerakan kepala. Istilah dizziness lebih luas: light-headedness, imbalance, presyncope, dan vertigo dapat dilaporkan dengan kosakata yang tidak konsisten.
-
-**PENDEKATAN PALING BERGUNA**: tanyakan durasi, onset, kontinuitas, dan apakah episode benar-benar DIPICU gerakan kepala, bukan sekadar MEMBURUK saat bergerak. Hampir semua vertigo akut menjadi lebih buruk bila kepala bergerak; fakta tersebut sendiri tidak membuktikan BPPV.
-
-**Red flags**: diplopia, disartria, disfagia, kelemahan/baal satu sisi, gangguan koordinasi berat, ataksia berat atau tidak mampu duduk/berjalan, nyeri kepala/leher baru yang hebat, vertigo akut disertai gangguan pendengaran mendadak, atau nistagmus sentral. Stroke sirkulasi posterior dapat menyebabkan vertigo tanpa hemiparesis yang jelas. [SAEM GRACE-3, 2023]
-
 ## Anatomi & Fisiologi Vestibular
 
 Sistem vestibular perifer terletak di labirin membranosa telinga dalam dan terhubung dengan nervus vestibularis (komponen CN VIII). Terdapat tiga semicircular canals: lateral/horizontal, superior/anterior, dan posterior. Ketiganya mendeteksi PERCEPATAN ANGULAR kepala. Pada ampulla terdapat crista ampullaris dan cupula yang terdorong oleh gerakan relatif endolimfe sehingga mengubah firing rate sel rambut.
@@ -71,6 +63,10 @@ Epley (canalith repositioning maneuver) bertujuan memindahkan otoconia keluar da
 Jelaskan prosedur kepada pasien, periksa keselamatan cervical spine, kehamilan/mobilitas, risiko jatuh, dan toleransi mual. Terapi dapat menimbulkan vertigo atau mual sementara. Menurut guideline, tidak ada kebutuhan rutin pembatasan posisi tidur/head movement setelah reposisi pada BPPV posterior tanpa komplikasi.
 
 Epley bukan obat untuk vestibular neuritis, Ménière, stroke, atau semua dizziness. Pada posterior-canal BPPV terkonfirmasi, manuver reposisi lebih tepat daripada anti-vertigo jangka panjang. [AAO-HNS 2017; GRACE-3 2023]
+
+```visual
+{"jenis":"alur","judul":"Manuver Epley (ringkas)","langkah":[{"t":"Duduk, kepala toleh 45 derajat ke sisi sakit","nada":"info"},{"t":"Rebahkan cepat dengan kepala agak menggantung","d":"Tunggu nistagmus reda","nada":"warn"},{"t":"Putar kepala 90 derajat ke sisi sehat","nada":"info"},{"t":"Gulingkan badan ke sisi sehat, wajah ke bawah","nada":"info"},{"t":"Duduk kembali perlahan","nada":"good"}]}
+```
 
 ## Gambar Langkah Epley
 
@@ -150,6 +146,10 @@ Vestibular rehabilitation therapy (VRT) dianjurkan untuk acute/subacute unilater
 
 Tabel 5.1. Diagnosis banding berbasis durasi/trigger, temuan pendengaran, dan pemeriksaan kunci. Pattern recognition harus diikuti pemeriksaan objektif dan assessment red flags; stroke posterior circulation dapat meniru penyakit perifer.
 
+```visual
+{"jenis":"banding","judul":"BPPV, neuritis, Meniere","panel":[{"judul":"BPPV","nilai":["Detik","Normal","Perubahan posisi kepala"],"nada":"good"},{"judul":"Neuritis vestibular","nilai":["Hari","Normal","Sering setelah infeksi virus"],"nada":"warn"},{"judul":"Meniere","nilai":["20 menit sampai jam","Turun, tinitus, rasa penuh","Spontan"],"nada":"info"}],"baris":["Lama serangan","Pendengaran","Pencetus"]}
+```
+
 ## Algoritme Cepat Pasien Vertigo
 
 **LANGKAH 1**: cari red flags neurologis, gait instability berat, acute unilateral hearing loss, severe headache/neck pain, atau faktor vaskular; jika ada → evaluasi emergensi untuk stroke/penyebab sentral.
@@ -184,21 +184,21 @@ Tabel 5.1. Diagnosis banding berbasis durasi/trigger, temuan pendengaran, dan pe
 
 Vertigo perifer harus dinilai berdasarkan waktu dan pemicu. BPPV: vertigo posisional dalam detik, Dix–Hallpike memicu torsional upbeat nystagmus, manuver Epley adalah terapi utama posterior-canal BPPV. Vestibular neuritis/AUVP: vertigo kontinu ≥24 jam, direction-fixed nystagmus, unilateral VOR loss, tanpa hearing loss baru. Ménière: episode 20 menit–12 jam plus fluktuasi low/mid-frequency SNHL/tinnitus/aural fullness. Vestibular migraine: ≥5 episode 5 menit–72 jam dengan kriteria migrain. HINTS hanya pada AVS dengan nistagmus oleh pemeriksa terlatih. Stroke posterior dapat meniru penyakit perifer—perhatikan gangguan berjalan berat, deficit focal, gangguan pendengaran mendadak, dan sakit kepala/leher baru.
 
+## High-Yield Core — “Vertigo” Bukan Diagnosis {highyield}
+
+Vertigo adalah persepsi keliru adanya gerakan diri atau lingkungan (misalnya berputar) ketika tidak terjadi atau sensasi gerakan terdistorsi saat pergerakan kepala. Istilah dizziness lebih luas: light-headedness, imbalance, presyncope, dan vertigo dapat dilaporkan dengan kosakata yang tidak konsisten.
+
+**PENDEKATAN PALING BERGUNA**: tanyakan durasi, onset, kontinuitas, dan apakah episode benar-benar DIPICU gerakan kepala, bukan sekadar MEMBURUK saat bergerak. Hampir semua vertigo akut menjadi lebih buruk bila kepala bergerak; fakta tersebut sendiri tidak membuktikan BPPV.
+
+**Red flags**: diplopia, disartria, disfagia, kelemahan/baal satu sisi, gangguan koordinasi berat, ataksia berat atau tidak mampu duduk/berjalan, nyeri kepala/leher baru yang hebat, vertigo akut disertai gangguan pendengaran mendadak, atau nistagmus sentral. Stroke sirkulasi posterior dapat menyebabkan vertigo tanpa hemiparesis yang jelas. [SAEM GRACE-3, 2023]
+
 ## Flashcard {kartu}
 
-- [Klasifikasi Berdasarkan Timing–Triggers] Jelaskan: Kesalahan CBT yang sering pada Klasifikasi Berdasarkan Timing–Triggers (Vertigo Perifer (Terkait Telinga Dalam)). :: Pasien AVS biasanya merasa vertigo MEMBURUK ketika bergerak, tetapi gejalanya TIDAK hilang begitu kepala diam; pola ini berbeda dengan serangan BPPV yang benar-benar triggered dan episodik. [GRACE-3, 2023]
-- [Benign Paroxysmal Positional Vertigo (Bppv): Definisi & Patofisiologi] Jelaskan Canalithiasis dalam konteks Benign Paroxysmal Positional Vertigo (Bppv): Definisi & Patofisiologi. :: Partikel otoconia bebas bergerak dalam kanalis; perubahan posisi menyebabkan aliran endolimfe abnormal dan deviasi cupula yang sementara, sehingga vertigo dan nistagmus biasanya bersifat singkat, dapat memiliki latensi, dan reda ketika partikel berhenti bergerak.
-- [Benign Paroxysmal Positional Vertigo (Bppv): Definisi & Patofisiologi] Jelaskan Cupulolithiasis dalam konteks Benign Paroxysmal Positional Vertigo (Bppv): Definisi & Patofisiologi. :: Debris melekat pada cupula sehingga cupula menjadi sensitif terhadap gravitasi; pada pola tertentu nistagmus dapat bertahan lebih lama. Tidak semua nistagmus posisional berkepanjangan membuktikan cupulolithiasis—perlu memikirkan etiologi sentral juga.
-- [Benign Paroxysmal Positional Vertigo (Bppv): Definisi & Patofisiologi] Jelaskan Faktor pemicu/asosiasi dalam konteks Benign Paroxysmal Positional Vertigo (Bppv): Definisi & Patofisiologi. :: Usia, cedera kepala, riwayat BPPV, dan kelainan vestibular lainnya. BPPV bukan radang telinga dan antibiotik tidak memiliki peran rutin.
-- [Dix–Hallpike Test: Diagnosis Bppv Kanal Posterior] Apa yang dimaksud dengan POSITIF KHAS pada Dix–Hallpike Test: Diagnosis Bppv Kanal Posterior? :: Vertigo disertai torsional upbeating nystagmus (komponen torsional menuju telinga yang berada di bawah), umumnya muncul setelah latensi singkat dan mereda dalam kurang dari 1 menit pada canalithiasis. Hasil dapat bervariasi oleh posisi, pengulangan, atau penggunaan kacamata Frenzel/video goggles.
-- [Bppv: Terapi Tambahan, Follow-Up & Kesalahan Umum] Jelaskan Manajemen awal yang dianjurkan dalam konteks Bppv: Terapi Tambahan, Follow-Up & Kesalahan Umum. :: Diagnosis bedside sesuai gejala + nistagmus, manuver reposisi untuk posterior-canal BPPV, penilaian risiko jatuh dan faktor yang memodifikasi terapi, serta edukasi kekambuhan. Pada gejala residual atau gangguan keseimbangan, vestibular rehabilitation dapat membantu sebagian pasien setelah evaluasi.
-- [Penyakit Ménière: Vertigo Spontan + Gejala Telinga] Apa yang dimaksud dengan Probable Ménière pada Penyakit Ménière: Vertigo Spontan + Gejala Telinga? :: ≥2 episode vertigo atau dizziness yang berlangsung 20 menit–24 jam ditambah gejala telinga berfluktuasi, tanpa penyebab yang lebih sesuai. Audiometri direkomendasikan bila dicurigai Ménière, dan vestibular migraine harus dipertimbangkan sebagai diagnosis banding.
-- [HINTS/HINTS-Plus: Jangan Dipakai Sembarangan] Jelaskan H (Head impulse) dalam konteks HINTS/HINTS-Plus: Jangan Dipakai Sembarangan. :: Abnormal corrective saccade mendukung hipofungsi vestibular perifer unilateral; HIT tampak normal pada AVS berat meningkatkan kecurigaan sentral, tetapi beberapa stroke terutama AICA dapat meniru temuan perifer.
-- [HINTS/HINTS-Plus: Jangan Dipakai Sembarangan] Apa yang dimaksud dengan N (Nystagmus) pada HINTS/HINTS-Plus: Jangan Dipakai Sembarangan? :: Direction-changing gaze-evoked, vertical, atau pure torsional nystagmus mengarah ke sentral; unidirectional horizontal-torsional nystagmus dapat mendukung perifer dalam konteks tepat.
-- [HINTS/HINTS-Plus: Jangan Dipakai Sembarangan] Jelaskan TS (Test of Skew) dalam konteks HINTS/HINTS-Plus: Jangan Dipakai Sembarangan. :: Vertical ocular misalignment pada alternate cover test mengarah ke sentral.
-- [HINTS/HINTS-Plus: Jangan Dipakai Sembarangan] Apa yang dimaksud dengan PLUS hearing pada HINTS/HINTS-Plus: Jangan Dipakai Sembarangan? :: Hearing loss baru bersama AVS menimbulkan kekhawatiran penyebab sentral (AICA) atau penyakit koklea, tidak boleh mengandalkan diagnosis “neuritis” saja.
-- [Pemeriksaan di Klinik & Penunjang Terarah] Apa yang dimaksud dengan Anamnesis pada Pemeriksaan di Klinik & Penunjang Terarah? :: Onset/durasi, kontinu vs episodik, trigger nyata, hearing loss/tinnitus/ear fullness, headache/migraine, infeksi telinga, obat (aminoglikosida/ototoksik), riwayat stroke dan faktor risiko vaskular.
-- [Pemeriksaan di Klinik & Penunjang Terarah] Apa pemeriksaannya pada Pemeriksaan di Klinik & Penunjang Terarah (Vertigo Perifer (Terkait Telinga Dalam))? :: Tanda vital/ortostatik sesuai gejala; otoskopi; pemeriksaan saraf kranialis, cerebellar testing dan gait; nistagmus spontan/gaze-evoked; Dix–Hallpike/roll test pada t-EVS; HIT/HINTS pada AVS dengan indikasi dan kompetensi; pemeriksaan pendengaran sederhana dan audiometri bila relevan.
-- [Vertigo Perifer (Terkait Telinga Dalam)] Apa yang dimaksud dengan Vertigo pada Vertigo Perifer (Terkait Telinga Dalam)? :: Persepsi keliru adanya gerakan diri atau lingkungan (misalnya berputar) ketika tidak terjadi atau sensasi gerakan terdistorsi saat pergerakan kepala. Istilah dizziness lebih luas: light-headedness, imbalance, presyncope, dan vertigo dapat dilaporkan dengan kosakata yang tidak konsisten
-- [Vertigo Perifer (Terkait Telinga Dalam)] Apa yang perlu diketahui tentang PENDEKATAN PALING BERGUNA pada Vertigo Perifer (Terkait Telinga Dalam)? :: Tanyakan durasi, onset, kontinuitas, dan apakah episode benar-benar DIPICU gerakan kepala, bukan sekadar MEMBURUK saat bergerak. Hampir semua vertigo akut menjadi lebih buruk bila kepala bergerak; fakta tersebut sendiri tidak membuktikan BPPV
-- [Vertigo Perifer (Terkait Telinga Dalam)] Apa yang perlu diketahui tentang Red flags pada Vertigo Perifer (Terkait Telinga Dalam)? :: Diplopia, disartria, disfagia, kelemahan/baal satu sisi, gangguan koordinasi berat, ataksia berat atau tidak mampu duduk/berjalan, nyeri kepala/leher baru yang hebat, vertigo akut disertai gangguan pendengaran mendadak, atau nistagmus sentral. Stroke sirkulasi posterior dapat menyebabkan vertigo tanpa hemiparesis yang jelas. [SAEM GRACE-3, 2023]
+- [Pendekatan] Apa yang dimaksud dengan keluhan vertigo pada pasien? :: Sensasi gerak palsu, biasanya berputar.
+- [Pendekatan] Hal apa paling penting ditanyakan pada keluhan vertigo? :: Durasi, onset, dan pemicu gerakan kepala.
+- [Penyakit] Berapa lama biasanya serangan vertigo pada BPPV berlangsung? :: Kurang dari satu menit.
+- [Penyakit] Pemeriksaan apa untuk mendiagnosis BPPV kanal semisirkular posterior? :: Manuver Dix-Hallpike.
+- [Penyakit] Apa terapi utama untuk BPPV kanal posterior pasien? :: Manuver reposisi Epley.
+- [Penyakit] Sebutkan gejala khas pada penyakit Meniere seorang pasien. :: Vertigo berulang, tinnitus, tuli, telinga penuh.
+- [Penyakit] Apa beda neuritis vestibularis dengan penyakit labirinitis itu? :: Labirinitis disertai gangguan pendengaran.
+- [Penyakit] Sebutkan tanda bahaya yang mengarah vertigo penyebab sentral. :: Defisit neurologis, tidak bisa berdiri, nistagmus vertikal.

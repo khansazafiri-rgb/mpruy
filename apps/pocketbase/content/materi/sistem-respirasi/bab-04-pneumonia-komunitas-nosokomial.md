@@ -126,6 +126,10 @@ Risiko resistensi meningkat bila ada antibiotik IV dalam 90 hari terakhir, kolon
 > [!warning] Jebakan ujian
 > 'HAP pada hari ke-2 rawat inap' tidak otomatis benar; lihat definisi >48 jam dan apakah infeksi sudah dibawa dari komunitas.
 
+```visual
+{"jenis":"banding","judul":"CAP, HAP, VAP","panel":[{"judul":"CAP","nilai":["Didapat di masyarakat","Pneumokokus, atipikal, virus"],"nada":"info"},{"judul":"HAP","nilai":["48 jam atau lebih setelah dirawat","Gram negatif, MRSA"],"nada":"warn"},{"judul":"VAP","nilai":["48 jam atau lebih setelah intubasi","Termasuk kuman resisten"],"nada":"bad"}],"baris":["Kapan muncul","Kuman yang dipikirkan"]}
+```
+
 ## Gejala Klinis Utama, Presentasi Atipik, dan Red Flags
 
 **Manifestasi tipikal pneumonia**: batuk baru/berubah, dahak purulen atau tidak, demam, menggigil, takipnea, dispnea, nyeri pleuritik, malaise dan nafsu makan menurun. Tidak semua pasien mengeluarkan sputum, khususnya pneumonia virus atau dehidrasi.
@@ -145,6 +149,10 @@ Pada konsolidasi yang mencapai dinding toraks, fremitus taktil dapat meningkat, 
 Efusi pleura memberi fremitus menurun dan suara napas berkurang di area berisi cairan; batas atas efusi kadang memiliki egofoni. Pneumotoraks cenderung hipersonor dan suara napas menurun. Temuan bergantung lokasi dan ukuran lesi.
 
 **PENTING**: auskultasi normal tidak menyingkirkan pneumonia, terutama infiltrat kecil/dalam, dehidrasi, atau pasien imunosupresi. Pemeriksaan objektif, saturasi oksigen dan imaging diperlukan pada keadaan yang sesuai.
+
+```visual
+{"jenis":"pasangan","judul":"Temuan fisik dan artinya","pasangan":[{"a":"Ronki basah halus","b":"Cairan atau eksudat di alveolus"},{"a":"Suara bronkial","b":"Konsolidasi"},{"a":"Perkusi pekak dan suara melemah","b":"Efusi"},{"a":"Mengi","b":"Penyempitan jalan napas"}]}
+```
 
 ## Alur Diagnosis: Sindrom, Imaging, dan Korelasi Etiologi
 
@@ -213,6 +221,10 @@ Perhatikan empat kriteria identik pada kedua skor (C, R, B, 65). Hanya CURB-65 y
 Bagian kotak kanan memperjelas ambang urea dan bedanya dari BUN laboratorium; penggunaan satuan yang salah dapat menyebabkan interpretasi skor tidak tepat. Skema ini UNTUK DEWASA, tidak berlaku langsung pada anak.
 
 **Cara kerja saat OSCE**: sebutkan semua kriteria, hitung satu per satu, kemudian jangan lupa SpO₂ dan tanda sepsis yang tidak termasuk skor. [NICE NG250]
+
+```visual
+{"jenis":"kalkulator","judul":"Skor CURB-65","input":[{"k":"c","l":"Bingung baru (1 ada, 0 tidak)","v":0},{"k":"u","l":"Urea","v":8,"u":"mmol/L"},{"k":"r","l":"Frekuensi napas","v":32,"u":"x/menit"},{"k":"s","l":"Sistolik","v":110,"u":"mmHg"},{"k":"d","l":"Diastolik","v":70,"u":"mmHg"},{"k":"a","l":"Usia","v":70,"u":"tahun"}],"langkah":[{"k":"n","l":"Skor","f":"c+(u > 7 ? 1 : 0)+(r >= 30 ? 1 : 0)+(s < 90 ? 1 : (d <= 60 ? 1 : 0))+(a >= 65 ? 1 : 0)"}],"hasil":{"l":"Arah perawatan","f":"n <= 1 ? 'Umumnya rawat jalan' : (n == 2 ? 'Pertimbangkan rawat inap' : 'Berat: rawat, nilai perlu ICU')","catatan":"Skor tidak menggantikan penilaian saturasi dan klinis."},"contoh":[{"nama":"Muda stabil","nilai":{"a":30,"u":4,"r":18,"s":120,"d":80}},{"nama":"Berat","nilai":{"c":1,"a":80,"u":12,"r":34,"s":85,"d":50}}]}
+```
 
 ## Definisi Severe Cap Ats/IDSA: Kriteria MAYOR dan Minor
 
@@ -410,27 +422,6 @@ Gambar tidak menuliskan satu regimen antibiotik yang berlaku semua RS karena pol
 9. Evaluasi 48–72 jam: periksa stabilitas, kultur, de-eskalasi dan lama terapi (ATS vs NICE dan PNPK lokal).
 10. Discharge/safety-netting: pastikan kemampuan minum, pernapasan stabil, edukasi kontrol serta red flags; pencegahan vaksinasi dan berhenti merokok.
 
-## Mini Vignette Cbt — 18 Kasus High-Yield dan Pembahasan {highyield}
-
-- KASUS 1. Pria 24 tahun datang dari rumah dengan demam, batuk berdahak dan foto toraks konsolidasi kanan. Diagnosis lokasi perolehan? JAWAB: CAP, karena gejala muncul sebelum rawat inap; diagnosis kuman belum pasti.
-- KASUS 2. Wanita 72 tahun dirawat karena stroke; pada hari ke-5 demam, sekret purulen, infiltrat baru, tidak memakai ventilator. JAWAB: curiga HAP, evaluasi aspirasi dan risiko patogen resisten.
-- KASUS 3. Pria 58 tahun dengan ETT sejak 4 hari, peningkatan FiO₂, sekret purulen dan infiltrat baru. JAWAB: curiga VAP; ambil sampel respiratori, nilai noninfeksi dan antibiotik sesuai antibiogram.
-- KASUS 4. Pria 67 tahun RR 32, BP 110/70, sadar baik, urea 8 mmol/L. CRB-65? JAWAB: 2 (RR + usia). CURB-65? 3 (urea + RR + usia), perlu penilaian perawatan rumah sakit.
-- KASUS 5. Pria 43 tahun dengan CAP datang hipotensi, membutuhkan vasopressor. JAWAB: memenuhi satu kriteria MAYOR severe CAP menurut ATS/IDSA, evaluasi ICU.
-- KASUS 6. Pasien CAP dengan RR 34, PaO₂/FiO₂ 230 dan infiltrat multilobar, tanpa vasopressor. JAWAB: ≥3 kriteria minor severe CAP; pertimbangkan perawatan intensif.
-- KASUS 7. Pada foto toraks terlihat garis gelap bercabang di dalam infiltrat putih. JAWAB: air bronchogram: bronkus masih berisi udara dan alveoli di sekitarnya terkonsolidasi.
-- KASUS 8. Hasil lung ultrasound menunjukkan konsolidasi subpleural dan dynamic air bronchogram. JAWAB: temuan mendukung pneumonia dalam konteks klinis; ATS 2025 mengizinkan LUS sebagai alternatif diagnosis di pusat yang kompeten.
-- KASUS 9. Dewasa CAP rawat jalan sehat, tes virus positif, stabil, tanpa komorbid. JAWAB: menurut ATS 2025 dapat dipertimbangkan TIDAK memberi antibiotik empiris rutin, dengan penilaian individual dan safety-netting.
-- KASUS 10. Pasien CAP rawat inap berat, hasil virus positif dan konsolidasi. JAWAB: ATS 2025 menyarankan antibiotik empiris karena koinfeksi bakteri mungkin, plus terapi antiviral jika indikasi.
-- KASUS 11. CAP nonberat stabil klinis, ditanya durasi menurut NICE NG250. JAWAB: umumnya 5 hari pada dewasa bila memenuhi stabilitas, kecuali alasan memperpanjang.
-- KASUS 12. CAP nonberat stabil terpilih, ditanya pembaruan ATS 2025. JAWAB: durasi <5 hari dapat dipertimbangkan minimal 3 hari, bersyarat; bukan untuk severe CAP/komplikasi.
-- KASUS 13. Pasien ICU dengan severe CAP akibat influenza, ditanya steroid berdasarkan ATS CAP 2025. JAWAB: rekomendasi steroid severe CAP mengecualikan influenza pneumonia; evaluasi indikasi spesifik lain.
-- KASUS 14. Pasien aspirasi makanan tanpa abses/efusi purulen, dokter ingin menambah metronidazole otomatis. JAWAB: cakupan anaerob tambahan tidak rutin untuk semua pneumonia aspirasi.
-- KASUS 15. Pasien VAP membaik setelah kultur menunjukkan MSSA sensitif. JAWAB: pertimbangkan de-eskalasi dari empiris luas ke antibiotik target dan total terapi sekitar 7 hari jika tanpa komplikasi/menurut respons.
-- KASUS 16. HAP pada pasien dengan riwayat Pseudomonas respiratori dan antibiotik IV 2 minggu lalu. JAWAB: faktor risiko resistensi bermakna; empiris harus mempertimbangkan antipseudomonas sesuai antibiogram dan kultur.
-- KASUS 17. Pneumonia dengan efusi pleura bersepta dan cairan purulen. JAWAB: empyema/complicated parapneumonic effusion; perlu evaluasi drainase/source control di samping antibiotik.
-- KASUS 18. Lansia tidak demam tetapi delirium baru, RR 34 dan SpO₂ rendah. JAWAB: pneumonia berat tetap mungkin; usia lanjut dapat memiliki presentasi atipik, prioritas resusitasi dan penilaian sepsis/hipoksemia.
-
 ## Clinical Pearls dan Exam Traps
 
 - Pneumonia = infeksi/inflamasi parenkim paru, bukan sinonim bronkitis biasa atau TB.
@@ -453,36 +444,38 @@ Gambar tidak menuliskan satu regimen antibiotik yang berlaku semua RS karena pol
 - Efusi bersepta/pus perlu source control, tidak cukup memperpanjang obat.
 - Imaging yang membaik lambat bukan satu-satunya alasan meneruskan antibiotik jika pasien sudah stabil.
 
+## Mini Vignette Cbt — 18 Kasus High-Yield dan Pembahasan {highyield}
+
+- KASUS 1. Pria 24 tahun datang dari rumah dengan demam, batuk berdahak dan foto toraks konsolidasi kanan. Diagnosis lokasi perolehan? JAWAB: CAP, karena gejala muncul sebelum rawat inap; diagnosis kuman belum pasti.
+- KASUS 2. Wanita 72 tahun dirawat karena stroke; pada hari ke-5 demam, sekret purulen, infiltrat baru, tidak memakai ventilator. JAWAB: curiga HAP, evaluasi aspirasi dan risiko patogen resisten.
+- KASUS 3. Pria 58 tahun dengan ETT sejak 4 hari, peningkatan FiO₂, sekret purulen dan infiltrat baru. JAWAB: curiga VAP; ambil sampel respiratori, nilai noninfeksi dan antibiotik sesuai antibiogram.
+- KASUS 4. Pria 67 tahun RR 32, BP 110/70, sadar baik, urea 8 mmol/L. CRB-65? JAWAB: 2 (RR + usia). CURB-65? 3 (urea + RR + usia), perlu penilaian perawatan rumah sakit.
+- KASUS 5. Pria 43 tahun dengan CAP datang hipotensi, membutuhkan vasopressor. JAWAB: memenuhi satu kriteria MAYOR severe CAP menurut ATS/IDSA, evaluasi ICU.
+- KASUS 6. Pasien CAP dengan RR 34, PaO₂/FiO₂ 230 dan infiltrat multilobar, tanpa vasopressor. JAWAB: ≥3 kriteria minor severe CAP; pertimbangkan perawatan intensif.
+- KASUS 7. Pada foto toraks terlihat garis gelap bercabang di dalam infiltrat putih. JAWAB: air bronchogram: bronkus masih berisi udara dan alveoli di sekitarnya terkonsolidasi.
+- KASUS 8. Hasil lung ultrasound menunjukkan konsolidasi subpleural dan dynamic air bronchogram. JAWAB: temuan mendukung pneumonia dalam konteks klinis; ATS 2025 mengizinkan LUS sebagai alternatif diagnosis di pusat yang kompeten.
+- KASUS 9. Dewasa CAP rawat jalan sehat, tes virus positif, stabil, tanpa komorbid. JAWAB: menurut ATS 2025 dapat dipertimbangkan TIDAK memberi antibiotik empiris rutin, dengan penilaian individual dan safety-netting.
+- KASUS 10. Pasien CAP rawat inap berat, hasil virus positif dan konsolidasi. JAWAB: ATS 2025 menyarankan antibiotik empiris karena koinfeksi bakteri mungkin, plus terapi antiviral jika indikasi.
+- KASUS 11. CAP nonberat stabil klinis, ditanya durasi menurut NICE NG250. JAWAB: umumnya 5 hari pada dewasa bila memenuhi stabilitas, kecuali alasan memperpanjang.
+- KASUS 12. CAP nonberat stabil terpilih, ditanya pembaruan ATS 2025. JAWAB: durasi <5 hari dapat dipertimbangkan minimal 3 hari, bersyarat; bukan untuk severe CAP/komplikasi.
+- KASUS 13. Pasien ICU dengan severe CAP akibat influenza, ditanya steroid berdasarkan ATS CAP 2025. JAWAB: rekomendasi steroid severe CAP mengecualikan influenza pneumonia; evaluasi indikasi spesifik lain.
+- KASUS 14. Pasien aspirasi makanan tanpa abses/efusi purulen, dokter ingin menambah metronidazole otomatis. JAWAB: cakupan anaerob tambahan tidak rutin untuk semua pneumonia aspirasi.
+- KASUS 15. Pasien VAP membaik setelah kultur menunjukkan MSSA sensitif. JAWAB: pertimbangkan de-eskalasi dari empiris luas ke antibiotik target dan total terapi sekitar 7 hari jika tanpa komplikasi/menurut respons.
+- KASUS 16. HAP pada pasien dengan riwayat Pseudomonas respiratori dan antibiotik IV 2 minggu lalu. JAWAB: faktor risiko resistensi bermakna; empiris harus mempertimbangkan antipseudomonas sesuai antibiogram dan kultur.
+- KASUS 17. Pneumonia dengan efusi pleura bersepta dan cairan purulen. JAWAB: empyema/complicated parapneumonic effusion; perlu evaluasi drainase/source control di samping antibiotik.
+- KASUS 18. Lansia tidak demam tetapi delirium baru, RR 34 dan SpO₂ rendah. JAWAB: pneumonia berat tetap mungkin; usia lanjut dapat memiliki presentasi atipik, prioritas resusitasi dan penilaian sepsis/hipoksemia.
+
 ## Ringkasan 30 Detik dan Peta ke Bab Berikutnya {highyield}
 
 Pneumonia menyebabkan alveoli berisi eksudat sehingga paru terkonsolidasi dan pertukaran gas terganggu (hipoksemia). CAP didapat di komunitas, HAP setelah ≥48 jam admisi, VAP setelah >48 jam intubasi. Diagnosis menggabungkan klinis, tanda vital, imaging dan mikrobiologi terarah. CRB-65/CURB-65 membantu triase; ATS severe CAP memakai 1 major atau ≥3 minor. Pilihan empiris CAP dipengaruhi berat, komorbid dan risiko MDR; HAP/VAP harus mengacu antibiogram/kultur serta de-eskalasi. NICE 2025 pada CAP dewasa umumnya 5 hari jika stabil, sedangkan ATS 2025 membuka <5 hari (minimal 3 hari) pada pasien nonberat stabil terpilih, dan severe CAP ≥5 hari. HAP/VAP umumnya 7 hari jika respons baik. Pneumonia dengan hipoksemia/syok/empyema memerlukan tindakan lebih dari sekadar antibiotik.
 
 ## Flashcard {kartu}
 
-- [Cap vs HAP vs VAP — Tabel Perbandingan Klinis] Apa yang dimaksud dengan Tempat/waktu perolehan pada Cap vs HAP vs VAP — Tabel Perbandingan Klinis? :: CAP — di komunitas/awal admisi; HAP — ≥48 jam setelah masuk tanpa infeksi berinkubasi; VAP — >48 jam setelah intubasi invasif.
-- [Cap vs HAP vs VAP — Tabel Perbandingan Klinis] Apa yang dimaksud dengan Host pada Cap vs HAP vs VAP — Tabel Perbandingan Klinis? :: CAP — masyarakat, komorbid beragam; HAP — pasien rawat inap; VAP — pasien dengan jalan napas buatan/ventilasi.
-- [Cap vs HAP vs VAP — Tabel Perbandingan Klinis] Apa yang dimaksud dengan Kuman umum pada Cap vs HAP vs VAP — Tabel Perbandingan Klinis? :: CAP — S. pneumoniae, H. influenzae, atypical, virus; HAP — Gram-negatif dan S. aureus, sesuai lingkungan; VAP — Gram-negatif/MRSA sesuai ICU antibiogram.
-- [Cap vs HAP vs VAP — Tabel Perbandingan Klinis] Pada Cap vs HAP vs VAP — Tabel Perbandingan Klinis, apa gejalanya? :: CAP — demam, batuk, dahak, sesak, nyeri pleuritik; HAP — demam baru, sekret purulen, hipoksemia, infiltrat; VAP — kebutuhan oksigen meningkat, sekret ETT, demam, infiltrat baru.
-- [Cap vs HAP vs VAP — Tabel Perbandingan Klinis] Pada Cap vs HAP vs VAP — Tabel Perbandingan Klinis, apa pemeriksaannya? :: CAP — foto toraks ± USG paru, tes mikro selektif; HAP — kultur respiratori, darah jika indikasi, imaging; VAP — aspirat endotrakeal atau sampel respiratori lain sesuai protokol.
-- [Cap vs HAP vs VAP — Tabel Perbandingan Klinis] Apa yang dimaksud dengan Antibiotik pada Cap vs HAP vs VAP — Tabel Perbandingan Klinis? :: CAP — menurut komorbid dan berat CAP; HAP — menurut risiko resistensi dan antibiogram; VAP — menurut risiko resistensi dan antibiogram ICU.
-- [Cap vs HAP vs VAP — Tabel Perbandingan Klinis] Pada Cap vs HAP vs VAP — Tabel Perbandingan Klinis, apa durasi referensinya? :: CAP — NICE 5 hari pada dewasa stabil; ATS 2025 minimal 3 hari pada pasien nonberat stabil terpilih; HAP — sering sekitar 7 hari, individualisasi; VAP — umumnya 7 hari bila respons baik.
-- [Gejala Klinis Utama, Presentasi Atipik, dan Red Flags] Jelaskan Manifestasi tipikal pneumonia dalam konteks Gejala Klinis Utama, Presentasi Atipik, dan Red Flags. :: Batuk baru/berubah, dahak purulen atau tidak, demam, menggigil, takipnea, dispnea, nyeri pleuritik, malaise dan nafsu makan menurun. Tidak semua pasien mengeluarkan sputum, khususnya pneumonia virus atau dehidrasi.
-- [Pemeriksaan Fisik Paru: Apa Arti Suara Napas?] Pada Pemeriksaan Fisik Paru: Apa Arti Suara Napas?, apa langkah terarahnya? :: Inspeksi frekuensi napas, bentuk toraks, gerak napas simetris, retraksi, pola kerja napas; palpasi ekspansi dan fremitus; perkusi; auskultasi.
-- [Radiologi: Konsolidasi, Air Bronchogram, Interstisial, Efusi] Apa yang dimaksud dengan Silhouette sign pada Radiologi: Konsolidasi, Air Bronchogram, Interstisial, Efusi? :: Bila infiltrat menyentuh batas anatomi dengan densitas sama, batas jantung/diafragma dapat menghilang, membantu menentukan lobus. Misalnya opasitas lobus tengah kanan dapat mengaburkan batas jantung kanan; lobus bawah kiri sering mengaburkan hemidiafragma kiri.
-- [Radiologi: Konsolidasi, Air Bronchogram, Interstisial, Efusi] Jelaskan CARA MENGANALISIS GAMBAR ASLI dalam konteks Radiologi: Konsolidasi, Air Bronchogram, Interstisial, Efusi. :: Pastikan nama, tanggal, proyeksi AP/PA, kualitas inspirasi, rotasi, dan paparan; kemudian evaluasi lung fields dari apex sampai basal, pleura, sudut kostofrenikus, mediastinum, jantung, dan diafragma. Sebutkan lokasi lesi dan hubungkan dengan auskultasi dan saturasi pasien.
-- [Mikrobiologi: Kapan Kultur Sputum, Darah, Antigen Urin?] Jelaskan Kultur sputum dinilai KUALITASnya dalam konteks Mikrobiologi: Kapan Kultur Sputum, Darah, Antigen Urin?. :: Sputum dari saluran bawah berbeda dari ludah. Preparat Gram dengan banyak epitel skuamosa menandakan kontaminasi orofaring. Hasil kultur harus dibedakan dari kolonisasi—terutama pasien bronkiektasis/VAP.
-- [CRB-65 dan CURB-65 — Bedakan 4 vs 5 Komponen] Apa yang dimaksud dengan KASUS pada CRB-65 dan CURB-65 — Bedakan 4 vs 5 Komponen? :: Usia 70, RR 32, sadar penuh, BP 112/70, urea 9 mmol/L -> CRB-65=2 (R+65), CURB-65=3 (U+R+65). [NICE NG250 2025]
-- [CRB-65 dan CURB-65 — Bedakan 4 vs 5 Komponen] Jelaskan Cara kerja saat OSCE dalam konteks CRB-65 dan CURB-65 — Bedakan 4 vs 5 Komponen. :: Sebutkan semua kriteria, hitung satu per satu, kemudian jangan lupa SpO₂ dan tanda sepsis yang tidak termasuk skor. [NICE NG250]
-- [Definisi Severe Cap Ats/IDSA: Kriteria MAYOR dan Minor] Apa KRITERIA MAYORnya pada Definisi Severe Cap Ats/IDSA: Kriteria MAYOR dan Minor (Pneumonia (Komunitas & Nosokomial))? :: (1) syok septik yang memerlukan vasopressor; (2) gagal napas yang membutuhkan ventilasi mekanik invasif.
-- [Definisi Severe Cap Ats/IDSA: Kriteria MAYOR dan Minor] Pada Definisi Severe Cap Ats/IDSA: Kriteria MAYOR dan Minor, apa KRITERIA MINORnya? :: RR ≥30/menit, PaO₂/FiO₂ ≤250, infiltrat multilobar, confusion/disorientation, uremia (BUN ≥20 mg/dL; beberapa sumber menggunakan >20), leukopenia <4.000/µL, trombositopenia <100.000/µL, hipotermia inti <36°C, atau hipotensi yang membutuhkan resusitasi cairan agresif.
-- [Lung Ultrasound (LUS) — Apa Pembaruan Ats 2025?] Apa yang dimaksud dengan FINDING LUS pada Lung Ultrasound (LUS) — Apa Pembaruan Ats 2025? :: Konsolidasi subpleural dapat tampak sebagai jaringan hypoechoic 'tissue-like', kadang dengan dynamic air bronchograms; B-lines menandakan perubahan aerasi/interstisial tetapi TIDAK spesifik pneumonia dan dapat ditemukan pada edema paru; efusi pleura tampak sebagai cairan di rongga pleura.
-- [Lung Ultrasound (LUS) — Apa Pembaruan Ats 2025?] Apa yang dimaksud dengan KETERBATASAN pada Lung Ultrasound (LUS) — Apa Pembaruan Ats 2025? :: Lesi yang tidak mencapai pleura dapat luput; obesitas, dressing, luka, atau ventilasi tertentu mengganggu jendela; operator dan interpretasi menentukan reliabilitas. LUS tidak menggantikan CT bila curiga emboli paru, keganasan, atau lesi alternatif tertentu.
-- [Lung Ultrasound (LUS) — Apa Pembaruan Ats 2025?] Apa yang dimaksud dengan Kekuatan LUS pada Lung Ultrasound (LUS) — Apa Pembaruan Ats 2025? :: Tanpa radiasi, bedside, membantu mendeteksi konsolidasi perifer dan efusi; bermanfaat pada pasien yang sulit dipindahkan. Interpretasi selalu digabungkan dengan gejala, pemeriksaan fisik, dan konteks klinis.
-- [Lama Antibiotik Cap: Nice 2025 vs Ats 2025 — Jangan Tertukar] Apa yang dimaksud dengan PRAKTIS pada Lama Antibiotik Cap: Nice 2025 vs Ats 2025 — Jangan Tertukar? :: Gunakan PNPK Indonesia dan protokol RS bila menerapkan terapi nyata, verifikasi jenis kuman serta stabilitas harian; jangan berhenti otomatis hanya karena hari ke-3 tiba. [NICE NG250 2025; ATS 2025]
-- [Pneumonia Aspirasi dan Abses Paru] Apa yang dimaksud dengan Risiko aspirasi pada Pneumonia Aspirasi dan Abses Paru? :: Disfagia pascastroke, gangguan kesadaran, sedasi, kejang, refleks protektif menurun, penyakit neurologis. Distribusi infiltrat cenderung di segmen paru yang dependen terhadap posisi, tetapi hal ini tidak spesifik.
-- [VAP: Endotracheal Tube, Biofilm, dan Kontaminasi Sekret] Jelaskan Penanda klinis yang mendukung dalam konteks VAP: Endotracheal Tube, Biofilm, dan Kontaminasi Sekret. :: Peningkatan FiO₂ atau PEEP yang diperlukan, sekret trakea purulen, demam atau leukositosis, infiltrat baru/progresif, serta perubahan keadaan pasien. Karena temuan ini tidak spesifik pada ICU, diagnosis harus menggabungkan data.
-- [VAP: Endotracheal Tube, Biofilm, dan Kontaminasi Sekret] Jelaskan: Evaluasi juga komplikasi noninfeksi pada VAP: Endotracheal Tube, Biofilm, dan Kontaminasi Sekret (Pneumonia (Komunitas & Nosokomial)). :: ARDS, edema paru, emboli, atelectasis, pneumotoraks. [ATS/IDSA HAP-VAP 2016]
-- [Durasi HAP/VAP dan De-Eskalasi] Jelaskan Evaluasi ulang 48–72 jam dalam konteks Durasi HAP/VAP dan De-Eskalasi. :: Apakah diagnosis infeksi benar? Bagaimana tekanan darah, demam, saturasi, kerja napas, sekresi, leukosit, kultur, dan status organ? Bila etiologi jelas dan sensitif, sempitkan ke agen target; bila bukti infeksi lemah dan ada diagnosis alternatif, nilai penghentian.
-- [Komplikasi Pneumonia: Efusi, Empyema, Abses, Sepsis, Ards] Pada Komplikasi Pneumonia: Efusi, Empyema, Abses, Sepsis, Ards, apa KOMPLIKASI EMERGENSInya? :: Hipoksemia progresif, syok septik, penurunan kesadaran, atau gagal ventilasi membutuhkan penilaian kritis segera.
-- [Gagal Terapi dan Penilaian Ulang 48–72 Jam] Apa yang dimaksud dengan PANDUAN MEMBACA pada Gagal Terapi dan Penilaian Ulang 48–72 Jam? :: Diagram dimulai dari dugaan pneumonia, bukan langsung pemilihan antibiotik. Pertama nilai ABC/SpO₂/sepsis; jika tidak stabil, resusitasi dan evaluasi critical care berjalan paralel dengan diagnostik.
-- [Cap vs HAP vs VAP — Tabel Perbandingan Klinis] Apa jebakan yang sering muncul pada soal tentang Cap vs HAP vs VAP — Tabel Perbandingan Klinis? :: 'HAP pada hari ke-2 rawat inap' tidak otomatis benar; lihat definisi >48 jam dan apakah infeksi sudah dibawa dari komunitas.
+- [Klasifikasi] Apa definisi pneumonia komunitas (CAP) pada seorang pasien? :: Didapat di luar rumah sakit.
+- [Klasifikasi] Kapan pneumonia disebut nosokomial (HAP) pada pasien rawat? :: Muncul 48 jam atau lebih setelah dirawat.
+- [Klasifikasi] Apa yang dimaksud pneumonia terkait ventilator (VAP) itu? :: Muncul lebih 48 jam setelah intubasi.
+- [Diagnosis] Temuan foto toraks apa mendukung diagnosis penyakit pneumonia? :: Infiltrat atau konsolidasi baru.
+- [Diagnosis] Sebutkan komponen skor CURB-65 untuk menilai berat pneumonia. :: Confusion, urea, RR, tekanan darah, usia 65.
+- [Tata laksana] Kapan sampel pernapasan diambil pada dugaan pneumonia berat? :: Sebelum antibiotik, tanpa menunda terapi.
+- [Tata laksana] Faktor apa perlu dipertimbangkan memilih antibiotik pneumonia nosokomial? :: Risiko patogen resisten dan antibiogram.
+- [Tata laksana] Apa risiko pneumonia pada pasien stroke yang dirawat? :: Aspirasi.

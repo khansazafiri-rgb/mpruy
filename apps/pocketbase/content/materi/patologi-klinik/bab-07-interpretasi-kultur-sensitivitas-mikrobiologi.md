@@ -563,6 +563,14 @@ Urutan 60 detik:
 9. Tidak melakukan de-escalation setelah hasil final.
 10. Mengabaikan source control.
 
+```visual
+{"jenis":"alur","judul":"Dari spesimen sampai laporan","langkah":[{"t":"Ambil sebelum antibiotik","nada":"warn"},{"t":"Teknik aseptik dan wadah tepat","nada":"info"},{"t":"Kirim cepat","nada":"info"},{"t":"Pewarnaan Gram: hasil awal","nada":"good"},{"t":"Biakan dan uji kepekaan","d":"S, I, atau R","nada":"good"}]}
+```
+
+```visual
+{"jenis":"banding","judul":"Infeksi sejati atau kontaminan","panel":[{"judul":"Cenderung sejati","nilai":["S. aureus, basil Gram negatif, jamur","Sering lebih dari satu set"],"nada":"bad"},{"judul":"Cenderung kontaminan","nilai":["Flora kulit","Satu botol saja"],"nada":"neu"}],"baris":["Kuman","Botol positif"]}
+```
+
 ## High-Yield Exam Pearls — Kultur & Sensitivitas {highyield}
 
 1. Culture positive tidak sama dengan infection.
@@ -622,68 +630,20 @@ Kultur harus dimulai dari kualitas spesimen. Tentukan dulu apakah organisme meru
 
 ## Flashcard {kartu}
 
-- [Alur Pemeriksaan Mikrobiologi] Pada Alur Pemeriksaan Mikrobiologi, apa alur umumnya? :: Spesimen → pemeriksaan langsung/Gram stain bila relevan → inokulasi media → inkubasi → pertumbuhan koloni → identifikasi organisme → antimicrobial susceptibility testing (AST) → interpretasi S/I/R → pelaporan → korelasi klinis.
-- [Empiric vs Definitive Therapy] Jelaskan Target utama stewardship dalam konteks Empiric vs Definitive Therapy. :: De-escalation bila memungkinkan.
-- [Interpretasi Kultur & Sensitivitas Mikrobiologi] Apa yang dimaksud dengan MIC pada Interpretasi Kultur & Sensitivitas Mikrobiologi? :: Lowest concentration inhibiting visible growth
-- [Interpretasi Kultur & Sensitivitas Mikrobiologi] Apa yang dimaksud dengan Dalam EUCAST, I pada Interpretasi Kultur & Sensitivitas Mikrobiologi? :: Susceptible, increased exposure
-- [Interpretasi Kultur & Sensitivitas Mikrobiologi] Apa yang dimaksud dengan De-escalation pada Interpretasi Kultur & Sensitivitas Mikrobiologi? :: Prinsip stewardship penting
-- [Interpretasi Kultur & Sensitivitas Mikrobiologi] Apa yang perlu diketahui tentang Selalu baca report dengan urutan pada Interpretasi Kultur & Sensitivitas Mikrobiologi? :: Specimen → significance → organism → AST → resistance pattern → patient context
-- [Gram Stain — Nilai Klinis] Sebutkan hal-hal penting tentang Gram stain memberi informasi cepat tentang pada Gram Stain — Nilai Klinis. :: • Gram-positive vs Gram-negative
-  • Cocci vs bacilli
-  • Pola susunan organisme
-  • Jumlah leukosit
-  • Kualitas spesimen tertentu
-  • Kemungkinan infeksi polimikroba
-- [Gram Stain — Nilai Klinis] Sebutkan contoh clue klasik pada Gram Stain — Nilai Klinis. :: • Gram-positive cocci in clusters → curiga Staphylococcus
-  • Gram-positive cocci in chains/pairs → Streptococcus/Enterococcus
-  • Gram-negative diplococci → dapat mengarah ke Neisseria pada konteks tepat
-  • Gram-negative rods → kelompok Enterobacterales/non-fermenter dan lain-lain
-- [Kultur Darah — Prinsip Dasar] Sebutkan prinsip praktis pada Kultur Darah — Prinsip Dasar. :: • Volume darah merupakan faktor utama yield kultur
-  • “Set” biasanya terdiri dari botol aerob dan anaerob
-  • Pengambilan dari dua lokasi perifer yang berbeda membantu membedakan kontaminasi dari bakteremia sejati
-  • Hindari mengambil hanya dari catheter kecuali ada alasan khusus untuk menilai catheter-related bloodstream infection
-  • Antibiotik sebelum kultur dapat menurunkan yield
-- [Kultur Urin — Interpretasi] Sebutkan hal-hal penting tentang Kultur urin harus dibaca bersama pada Kultur Urin — Interpretasi. :: • Gejala urinary tract infection
-  • Urinalysis
-  • Pyuria
-  • Metode pengambilan
-  • Jumlah koloni
-  • Jenis organisme
-  • Kehamilan atau kondisi khusus
-- [Wound Culture] Sebutkan hal-hal penting tentang Interpretasi harus memperhatikan pada Wound Culture (Interpretasi Kultur & Sensitivitas Mikrobiologi). :: • Kedalaman luka
-  • Debridement
-  • Necrosis
-  • Diabetic foot
-  • Device/prosthesis
-  • Kemungkinan polymicrobial infection
-- [Antimicrobial Susceptibility Testing (AST)] Sebutkan metode umum pada Antimicrobial Susceptibility Testing. :: • Disk diffusion/Kirby–Bauer
-  • Broth microdilution
-  • Automated AST systems
-  • Gradient diffusion strips
-  • Molecular resistance testing sebagai pelengkap
-- [Breakpoint] Sebutkan hal-hal penting tentang Breakpoint mempertimbangkan (Interpretasi Kultur & Sensitivitas Mikrobiologi). :: • Distribusi MIC
-  • PK/PD
-  • Dosis dan regimen
-  • Site of infection
-  • Data outcome
-  • Mekanisme resistensi
-- [Biofilm] Sebutkan hal-hal penting tentang Relevansi klinis pada Biofilm (Interpretasi Kultur & Sensitivitas Mikrobiologi). :: • Prosthetic joint infection
-  • Central-line infection
-  • Catheter-associated UTI
-  • Endocarditis
-  • Chronic wound
-- [Resistensi Intrinsik vs Acquired] Sebutkan mekanisme umum pada Resistensi Intrinsik vs Acquired. :: • Drug-inactivating enzyme
-  • Target modification
-  • Decreased permeability
-  • Efflux pump
-  • Metabolic bypass
-- [Beta-Lactamase] Sebutkan kelompok klinis penting pada Beta-Lactamase (Interpretasi Kultur & Sensitivitas Mikrobiologi). :: • Penicillinase
-  • ESBL
-  • AmpC
-  • Carbapenemase
-- [Carbapenemase] Sebutkan contoh mekanisme pada Carbapenemase (Interpretasi Kultur & Sensitivitas Mikrobiologi). :: • KPC
-  • NDM dan metallo-beta-lactamase lain
-  • OXA-48-like
-- [Asymptomatic Bacteriuria] Apa poin high-yield (pearl) tentang Asymptomatic Bacteriuria (Interpretasi Kultur & Sensitivitas Mikrobiologi)? :: Jangan menyamakan bacteriuria dengan symptomatic UTI. Interpretasi dan indikasi terapi bergantung pada kelompok pasien serta pedoman klinis.
-- [MIC — Minimum Inhibitory Concentration] Apa jebakan yang sering muncul pada soal tentang MIC — Minimum Inhibitory Concentration? :: MIC lebih rendah tidak otomatis berarti antibiotik “lebih kuat” dibanding antibiotik lain. MIC harus dibandingkan dengan breakpoint untuk kombinasi organisme–antibiotik tersebut. Jangan membandingkan angka MIC antar-antibiotik secara langsung tanpa konteks breakpoint dan farmakokinetik/farmakodinamik.
-- [S / I / R] Apa poin high-yield (pearl) tentang S / I / R? :: Kategori S/I/R tidak boleh dibaca tanpa mengetahui standard/breakpoint system yang dipakai lab.
+- [Spesimen] Kapan kultur darah sebaiknya diambil pada sepsis? :: Sebelum antibiotik, tanpa menunda terapi.
+- [Spesimen] Mengapa kultur darah diambil lebih dari satu set? :: Membedakan kontaminasi dari bakteremia sejati.
+- [Spesimen] Apa arti banyak sel epitel skuamosa pada sputum? :: Sampel berupa ludah, kualitas buruk.
+- [Spesimen] Spesimen apa paling baik untuk dugaan infeksi anaerob? :: Aspirat pus dalam media transpor anaerob.
+- [Interpretasi] Apa arti satu botol kultur tumbuh flora kulit? :: Kemungkinan kontaminasi, korelasikan klinis.
+- [Interpretasi] Bagaimana menyikapi Staphylococcus aureus dalam kultur darah? :: Anggap bermakna sampai terbukti sebaliknya.
+- [Interpretasi] Apa arti flora campuran pada kultur urine porsi tengah? :: Kemungkinan kontaminasi.
+- [Interpretasi] Pada siapa bakteriuria asimtomatik perlu tetap diterapi? :: Ibu hamil dan sebelum tindakan urologi invasif.
+- [Interpretasi] Apa arti kultur negatif setelah pemberian antibiotik? :: Infeksi belum tentu tersingkirkan.
+- [Uji kepekaan] Apa arti kadar hambat minimum pada uji kepekaan? :: Kadar terendah yang menghambat pertumbuhan kasat mata.
+- [Uji kepekaan] Mengapa MIC antarantibiotik tidak boleh dibandingkan langsung? :: Breakpoint tiap obat berbeda.
+- [Uji kepekaan] Apa guna antibiogram bagi dokter di rumah sakit? :: Memandu terapi empiris.
+- [Uji kepekaan] Apa yang dimaksud dengan de-eskalasi terapi antibiotik? :: Mempersempit antibiotik sesuai hasil kultur.
+- [Uji kepekaan] Gen apa yang menandai bakteri MRSA itu? :: mecA atau mecC.
+- [Uji kepekaan] Gen apa yang sering terkait enterokokus resisten vankomisin? :: vanA atau vanB.
+- [Uji kepekaan] Uji apa yang mendeteksi resistensi klindamisin terinduksi? :: D-test.
+- [Uji kepekaan] Bagaimana membaca isolat Klebsiella yang peka ampisilin? :: Periksa ulang; Klebsiella resisten intrinsik.

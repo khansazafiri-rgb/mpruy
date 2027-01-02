@@ -234,6 +234,14 @@ Gunakan alur berikut:
 9. Bila obat berinteraksi dengan clopidogrel → PPI menjadi pola penting.
 10. Bila disebut ginekomastia/galaktorea/impotensi serta inhibisi CYP450 → pikirkan H2 antagonist, terutama pola cimetidine yang telah dibahas pada bab sebelumnya.
 
+```visual
+{"jenis":"pasangan","judul":"Obat lambung","pasangan":[{"a":"Antasida","b":"Menetralkan asam dengan cepat"},{"a":"Antagonis H2","b":"Memblok reseptor histamin sel parietal"},{"a":"PPI","b":"Menghambat pompa proton"},{"a":"Sukralfat","b":"Melapisi tukak"}]}
+```
+
+```visual
+{"jenis":"alur","judul":"Kapan PPI diminum dan bekerja","langkah":[{"t":"Diminum sebelum makan","nada":"info"},{"t":"Diaktifkan di kanalikuli sel parietal","nada":"warn"},{"t":"Mengikat pompa proton secara menetap","nada":"good"},{"t":"Sekresi pulih saat pompa baru dibuat","nada":"info"}]}
+```
+
 ## Pola Kasus High-Yield {highyield}
 
 1. GERD dengan komplikasi → PPI.
@@ -292,42 +300,13 @@ Terapi penyakit asam-peptik dapat dipahami melalui tiga strategi: menekan produk
 
 ## Flashcard {kartu}
 
-- [Antagonis Reseptor H2] Apa yang dimaksud dengan Potensi pada Antagonis Reseptor H2? :: Famotidine > Ranitidine > Cimetidine.
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa yang perlu diingat tentang GERD tanpa komplikasi pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: H2 antagonist atau antimuskarinik termasuk opsi
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa jawaban atau kesimpulan untuk petunjuk berikut: PPI + pertanyaan mekanisme pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Inhibisi H+/K+-ATPase secara ireversibel
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa jawaban atau kesimpulan untuk petunjuk berikut: PPI baru diminum tetapi efek maksimal belum tercapai pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Membutuhkan sekitar 2–4 hari pemakaian rutin
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Ginekomastia + inhibisi CYP450 pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Pola H2 antagonist/cimetidine
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Obat menetralisir asam secara langsung pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Antasida
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa yang perlu diingat tentang Kombinasi antasida ideal pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Mg(OH)2 + Al(OH)3
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa jawaban atau kesimpulan untuk petunjuk berikut: NSAID jangka panjang + perlu pencegahan ulkus pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Misoprostol relevan
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa jawaban atau kesimpulan untuk petunjuk berikut: NSAID jangka panjang + kehamilan pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Jangan berikan misoprostol
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Obat meningkatkan mukus, bikarbonat, dan blood flow pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Misoprostol
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Obat membentuk gel pelindung di area ulkus pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Sucralfate
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa yang perlu diingat tentang Sucralfate + tetracycline/warfarin/phenytoin/digoxin pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Beri jarak sekitar 2 jam
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa yang perlu diingat tentang Gagal ginjal pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Sucralfate termasuk kontraindikasi
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Bismuth + feses/lidah hitam pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Adverse effect khas
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa yang dimaksud dengan PPI pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Penekan sekresi asam yang paling poten
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa yang perlu diketahui tentang Contoh PPI pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Omeprazole, lansoprazole, pantoprazole, esomeprazole, rabeprazole
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa yang perlu diketahui tentang H2 antagonist pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Cimetidine, ranitidine, famotidine, nizatidine
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa yang perlu diketahui tentang Efek H2 antagonist pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Ginekomastia, galaktorea, impotensi/penurunan libido, inhibisi CYP450
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Apa efek samping antimuskarinik pada Obat Sistem Gastrointestinal (Antasida, PPI)? :: Mulut kering, pandangan kabur, retensi urin
-- [Obat Sistem Gastrointestinal (Antasida, PPI)] Jelaskan: Terapi penyakit asam-peptik dapat dipahami melalui tiga strategi pada Obat Sistem Gastrointestinal (Antasida, PPI). :: Menekan produksi asam, menetralkan asam, dan melindungi mukosa. PPI merupakan prodrug yang diaktifkan dalam lingkungan asam dan menghambat H+/K+-ATPase secara ireversibel; contoh utamanya omeprazole, lansoprazole, pantoprazole, esomeprazole, dan rabeprazole. H2 antagonist seperti cimetidine, ranitidine, famotidine, dan nizatidine memblok reseptor H2 pada sel parietal. Antasida bekerja dengan menetralkan asam; kombinasi yang disebut ideal adalah Mg(OH)2 + Al(OH)3. Misoprostol meningkatkan bikarbonat, mukus, dan aliran darah mukosa serta digunakan pada ulkus akibat NSAID, tetapi kontraindikasi pada kehamilan. Sucralfate membentuk gel pelindung dalam lingkungan asam dan dapat menghambat absorpsi beberapa obat. Colloidal bismuth digunakan pada konteks H. pylori dan dapat menyebabkan perubahan warna hitam pada mulut, gigi, lidah, atau feses
-- [Mekanisme] Sebutkan efek samping pada Proton Pump Inhibitor. :: • Penurunan absorpsi vitamin B12
-  • Hipergastrinemia
-- [Mekanisme] Sebutkan efek samping pada Antagonis Reseptor H2. :: • Ginekomastia
-  • Galaktorea
-  • Impotensi dan penurunan libido
-  • Inhibisi sitokrom P450
-- [Antimuskarinik pada Penyakit Asam-Peptik] Sebutkan efek samping pada Antimuskarinik pada Penyakit Asam-Peptik. :: • Mulut kering
-  • Pandangan kabur
-  • Retensi urin
-- [Sucralfate] Sebutkan karakteristik penting pada Sucralfate (Obat Sistem Gastrointestinal (Antasida, PPI)). :: • Bekerja pada lingkungan asam
-  • Dianjurkan menghindari pemberian bersama antasida dan antagonis H2
-- [Colloidal Bismuth] Sebutkan efek samping khas pada Colloidal Bismuth (Obat Sistem Gastrointestinal (Antasida, PPI)). :: • Mulut dapat menjadi hitam
-  • Gigi dapat menjadi hitam
-  • Lidah dapat menjadi hitam
-  • Feses dapat menjadi hitam
-- [Mekanisme] Apa poin high-yield (pearl) tentang Proton Pump Inhibitor? :: PPI = prodrug + aktif pada lingkungan asam + menghambat H+/K+-ATPase secara ireversibel. Walaupun t1/2 plasma singkat, efeknya berlangsung jauh lebih lama karena pompa proton dihambat secara ireversibel.
-- [Catatan integrasi dengan bab Obat Sistem Respirasi: Bronkodilator dan Antihistamin] Apa poin high-yield (pearl) tentang Antagonis Reseptor H2? :: PPI dan H2 antagonist sama-sama menurunkan produksi asam, tetapi targetnya berbeda: PPI langsung menghambat H+/K+-ATPase, sedangkan H2 antagonist memblok reseptor H2 pada sel parietal.
-- [Antasida] Apa poin high-yield (pearl) tentang Antasida (Obat Sistem Gastrointestinal (Antasida, PPI))? :: Antasida ≠ PPI. Antasida menetralkan asam yang sudah terbentuk, sedangkan PPI menekan produksi asam melalui inhibisi pompa proton.
-- [Sucralfate] Apa poin high-yield (pearl) tentang Sucralfate (Obat Sistem Gastrointestinal (Antasida, PPI))? :: Sucralfate membutuhkan lingkungan asam untuk bekerja. Jadi bila soal menyebut obat pembentuk gel protektif yang harus dijauhkan dari antasida/H2 antagonist dan dapat menghambat absorpsi tetracycline, warfarin, phenytoin, atau digoxin, pikirkan sucralfate.
+- [Penekan asam] Bagaimana mekanisme kerja obat golongan PPI tersebut? :: Menghambat pompa H+/K+-ATPase secara ireversibel.
+- [Penekan asam] Kapan sebaiknya obat golongan PPI diminum pasien? :: Sekitar satu jam sebelum makan.
+- [Penekan asam] Berapa lama PPI mencapai efek maksimal bila rutin? :: Sekitar 2–4 hari.
+- [Penekan asam] H2 blocker mana menimbulkan ginekomastia dan interaksi? :: Simetidin.
+- [Antasida dan pelindung] Mengapa antasida magnesium dikombinasikan dengan garam aluminium? :: Saling mengimbangi diare dan konstipasi.
+- [Antasida dan pelindung] Obat apa membentuk lapisan pelindung di atas ulkus? :: Sukralfat.
+- [Antasida dan pelindung] Mengapa sukralfat diberi jarak dengan obat lain? :: Mengikat dan mengurangi absorpsinya.
+- [Antasida dan pelindung] Obat apa mencegah ulkus pada pemakai NSAID lama? :: Misoprostol atau PPI.
+- [Antasida dan pelindung] Mengapa misoprostol dilarang diberikan pada ibu hamil? :: Memicu kontraksi uterus dan keguguran.
+- [Antasida dan pelindung] Efek samping apa yang khas dari obat bismut? :: Feses dan lidah berwarna hitam.

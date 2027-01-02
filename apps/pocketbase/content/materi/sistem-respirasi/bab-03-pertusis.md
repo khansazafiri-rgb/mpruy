@@ -63,6 +63,10 @@ Epitel respiratori memiliki barier mukus, gerak silia, tight junction dan respon
 
 **Poin klinis**: pada tahap awal gejala masih menyerupai pilek biasa karena kerusakan belum maksimal. Ini alasan pertusis sering terlewat ketika peluang terbesar mencegah progresivitas melalui terapi dini masih terbuka. Batuk paroksismal berat kemudian muncul akibat proses yang telah berjalan beberapa waktu.
 
+```visual
+{"jenis":"alur","judul":"Patogenesis Bordetella pertussis","langkah":[{"t":"Menempel pada silia","nada":"info"},{"t":"Toksin pertusis mengganggu sinyal","d":"Limfositosis","nada":"warn"},{"t":"Sitotoksin trakea merusak silia","nada":"warn"},{"t":"Lendir tertahan","d":"Batuk paroksismal","nada":"bad"}]}
+```
+
 ## Patogenesis Langkah 2 — Pertussis Toxin dan Limfositosis
 
 Pertussis toxin (PT) mempunyai organisasi AB5, memodifikasi protein G inhibitory (Gi) melalui ADP-ribosylation, sehingga mengganggu kontrol jalur sinyal yang melibatkan cAMP. Dampaknya kompleks: perubahan fungsi dan pergerakan sel imun, gangguan respons jaringan, serta limfositosis perifer yang khas terutama pada bayi.
@@ -96,6 +100,10 @@ Durasi tiap fase bervariasi menurut usia, imunitas, derajat penyakit dan waktu t
 **BACA GAMBAR**: panel kataral berisi gejala mirip pilek, sehingga dokter mudah melewatkan diagnosis. Paroksismal menampilkan rentetan batuk, muntah pascabatuk, dan whoop pada sebagian pasien. Panel konvalesen menjelaskan mengapa batuk belum lenyap segera setelah antibiotik. Garis waktu menunjukkan URUTAN UMUM, bukan batas pasti yang berlaku pada semua orang.
 
 Bagian bawah menandai perhatian khusus: bayi dapat memiliki APNEA atau SIANOSIS meskipun tidak batuk keras. Jadi diagnosis dan keputusan rujukan pada bayi tidak menunggu lengkapnya tiga fase klasik. [CDC Clinical Features]
+
+```visual
+{"jenis":"tahap","judul":"Tiga fase pertusis","tahap":[{"label":"1","judul":"Kataral","butir":["Seperti pilek, sekitar 1–2 minggu; paling menular"],"nada":"info"},{"label":"2","judul":"Paroksismal","butir":["Batuk beruntun, whoop, muntah; beberapa minggu"],"nada":"bad"},{"label":"3","judul":"Konvalesen","butir":["Batuk mereda perlahan dalam minggu sampai bulan"],"nada":"good"}]}
+```
 
 ## Manifestasi Berdasarkan Usia dan Status Vaksinasi
 
@@ -269,6 +277,9 @@ Pada bayi, laporan 'berhenti napas atau membiru saat batuk' lebih mengkhawatirka
 
 Langkah pertama dokter di lapangan adalah evaluasi ABC, oksigenasi bila perlu, dan akses layanan darurat/rumah sakit. Swab atau penjadwalan antibiotik bukan pengganti stabilisasi.
 
+> [!warning] Bayi kecil
+> - Dapat tampil sebagai henti napas tanpa whoop: rawat dan pantau
+
 ## Post-Exposure Prophylaxis (PEP) — SIAPA yang Memerlukan?
 
 Profilaksis antibiotik pascapajanan bertujuan melindungi orang yang berisiko mengalami pertusis berat serta mencegah transmisi dari kontak dekat, terutama dalam rumah tangga. CDC mendukung PEP untuk:
@@ -407,35 +418,11 @@ Pertusis adalah batuk rejan akibat B. pertussis. Bakteri menempel ke epitel bers
 
 ## Flashcard {kartu}
 
-- [Epidemiologi dan Mengapa Bisa Terjadi Lagi Setelah Vaksinasi] Jelaskan Risiko epidemiologis penting dalam konteks Epidemiologi dan Mengapa Bisa Terjadi Lagi Setelah Vaksinasi. :: Kontak dengan kasus terkonfirmasi/klaster sekolah, anggota rumah yang mengalami batuk lama, dan bayi yang belum mendapatkan seri DPT lengkap. Kasus pada dewasa dapat berupa batuk tanpa whoop sehingga menjadi sumber transmisi tak dikenali.
-- [Patogenesis Langkah 1 — Adhesi dan Kolonisasi Epitel] Apa yang dimaksud dengan Poin klinis pada Patogenesis Langkah 1 — Adhesi dan Kolonisasi Epitel? :: Pada tahap awal gejala masih menyerupai pilek biasa karena kerusakan belum maksimal. Ini alasan pertusis sering terlewat ketika peluang terbesar mencegah progresivitas melalui terapi dini masih terbuka. Batuk paroksismal berat kemudian muncul akibat proses yang telah berjalan beberapa waktu.
-- [Manifestasi Berdasarkan Usia dan Status Vaksinasi] Jelaskan BAYI <6 BULAN dalam konteks Manifestasi Berdasarkan Usia dan Status Vaksinasi. :: Dapat datang dengan episode apnea, sianosis, gagging, tersedak, sulit menyusu, bradikardia, berat badan tidak naik, atau kelelahan, TANPA whoop. Banyak bayi membutuhkan observasi/rawat inap karena cadangan napas terbatas dan belum imunisasi lengkap.
-- [Manifestasi Berdasarkan Usia dan Status Vaksinasi] Jelaskan ANAK USIA SEKOLAH dalam konteks Manifestasi Berdasarkan Usia dan Status Vaksinasi. :: Lebih mungkin menunjukkan batuk berturut-turut, inspiratory whoop, dan muntah setelah batuk. Demam tinggi yang menetap tidak khas pada pertusis tanpa komplikasi, sehingga pikirkan pneumonia/koinfeksi.
-- [Manifestasi Berdasarkan Usia dan Status Vaksinasi] Apa yang dimaksud dengan REMAJA/DEWASA pada Manifestasi Berdasarkan Usia dan Status Vaksinasi? :: Sering hanya batuk lama berulang yang lebih berat malam hari; episode whoop bisa jarang atau tidak muncul karena imunitas parsial. Komplikasi batuk yang menekan tekanan intratoraks dapat menyebabkan sinkop, inkontinensia urine atau fraktur iga pada sebagian kasus.
-- [Manifestasi Berdasarkan Usia dan Status Vaksinasi] Jelaskan PASIEN TELAH DIVAKSINASI dalam konteks Manifestasi Berdasarkan Usia dan Status Vaksinasi. :: Gejala cenderung lebih ringan, tetapi diagnosis tetap mungkin dan penularan ke bayi belum terlindungi masih berbahaya. [CDC Clinical Features 2025]
-- [Batuk Paroksismal, Whoop, dan Post-Tussive Vomiting] Apa yang dimaksud dengan Konteks penalaran pada Batuk Paroksismal, Whoop, dan Post-Tussive Vomiting? :: Batuk 2 minggu atau lebih + paroksisme / whoop / muntah pascabatuk meningkatkan kecurigaan. Namun pada bayi dengan apnea atau kontak kasus, evaluasi dimulai segera walau durasi batuk belum 2 minggu. Kriteria surveilans ≠ syarat tunggu terapi klinis.
-- [Malignant/Severe Pertussis — Hiperleukositosis dan Hipertensi Pulmonal] Jelaskan Hipotesis mekanistik dalam konteks Malignant/Severe Pertussis — Hiperleukositosis dan Hipertensi Pulmonal. :: Kadar leukosit yang sangat tinggi (khususnya limfosit) dapat meningkatkan gangguan mikrosirkulasi paru bersama inflamasi yang berat; pulmonary hypertension menyebabkan beban ventrikel kanan serta kegagalan oksigenasi. Proses ini paling mengkhawatirkan pada bayi sangat muda.
-- [Malignant/Severe Pertussis — Hiperleukositosis dan Hipertensi Pulmonal] Jelaskan Perhatian dalam konteks Malignant/Severe Pertussis — Hiperleukositosis dan Hipertensi Pulmonal. :: Tindakan lanjutan seperti leukoreduksi, exchange transfusion atau extracorporeal support bukan tindakan rutin pertusis; bukti dan indikasinya terbatas, diputuskan oleh tim intensif pediatri. [Labe et al. 2026; World J Pediatr 2024/2025]
-- [Diagnosis Banding: Membedakan Pertusis dari Batuk Lain] Apa yang dimaksud dengan ISPA VIRUS pada Diagnosis Banding: Membedakan Pertusis dari Batuk Lain? :: Batuk dapat terjadi bersama demam/rinore, umumnya lebih singkat, tetapi tidak selalu. Influenza sering onset akut dengan demam dan mialgia menonjol; pertusis lebih mungkin batuk bertahap yang berakhir paroksismal dan demam ringan.
-- [Diagnosis Banding: Membedakan Pertusis dari Batuk Lain] Apa yang dimaksud dengan BRONKIOLITIS RSV pada Diagnosis Banding: Membedakan Pertusis dari Batuk Lain? :: Terutama bayi dengan takipnea, wheeze, retraksi, krepitasi serta kesulitan menyusu; bisa juga apnea. Riwayat kontak, fase batuk, dan tes spesifik membantu; satu bayi dapat mengalami lebih dari satu infeksi.
-- [Diagnosis Banding: Membedakan Pertusis dari Batuk Lain] Apa yang dimaksud dengan ASMA pada Diagnosis Banding: Membedakan Pertusis dari Batuk Lain? :: Episodik mengi/dispnea dan batuk, dipicu alergen/aktivitas/virus, dapat respons terhadap bronkodilator; whoop dan post-tussive vomiting bukan gambaran utama.
-- [Diagnosis Banding: Membedakan Pertusis dari Batuk Lain] Apa yang dimaksud dengan TUBERKULOSIS pada Diagnosis Banding: Membedakan Pertusis dari Batuk Lain? :: Batuk kronik dengan gejala sistemik/kontak TB, dapat disertai keringat malam, berat badan turun; evaluasi sesuai pedoman TB.
-- [Diagnosis Banding: Membedakan Pertusis dari Batuk Lain] Apa yang dimaksud dengan PNEUMONIA pada Diagnosis Banding: Membedakan Pertusis dari Batuk Lain? :: Demam tinggi, takipnea, hipoksemia, ronki fokal dan infiltrat dapat hadir; pneumonia juga merupakan KOMPLIKASI pertusis.
-- [Diagnosis Banding: Membedakan Pertusis dari Batuk Lain] Jelaskan ASPIRASI BENDA ASING dalam konteks Diagnosis Banding: Membedakan Pertusis dari Batuk Lain. :: Episode tersedak mendadak, wheeze unilateral atau pneumonia berulang. Tidak boleh terlupakan pada anak batuk lama.
-- [Anamnesis Terarah OSCE: Menemukan Petunjuk] Jelaskan Tanya KONTAK dan VAKSINASI dalam konteks Anamnesis Terarah OSCE: Menemukan Petunjuk. :: Anggota rumah/kelas batuk lama, status DPT/DTaP/Tdap sesuai usia, bayi belum imunisasi, ibu hamil trimester tiga, riwayat paparan di fasilitas kesehatan.
-- [Anamnesis Terarah OSCE: Menemukan Petunjuk] Pada Anamnesis Terarah OSCE: Menemukan Petunjuk, apa tanya KEGAWATANnya? :: Sulit menyusu, berkurangnya popok basah, apnea, bibir membiru, retraksi, nyeri dada, penurunan kesadaran, kejang, sesak, atau demam tinggi/penyakit menyertai.
-- [Anamnesis Terarah OSCE: Menemukan Petunjuk] Pada Anamnesis Terarah OSCE: Menemukan Petunjuk, apa tanya kondisi medisnya? :: Penyakit jantung-paru, asma berat, imunosupresi, alergi makrolida, obat yang dapat memanjangkan QT, dan kemungkinan hamil.
-- [Pemilihan Pemeriksaan Mikrobiologi: Kultur, Pcr, Serologi] Jelaskan KULTUR pada Pemilihan Pemeriksaan Mikrobiologi: Kultur, Pcr, Serologi (Pertusis). :: Standar rujukan dengan spesifisitas sangat tinggi untuk identifikasi B. pertussis bila isolat didapat, tetapi membutuhkan media khusus dan waktu beberapa hari. Sensitivitas tertinggi pada 2 minggu pertama sejak awal BATUK; menurun setelahnya, khususnya setelah antibiotik.
-- [Pemilihan Pemeriksaan Mikrobiologi: Kultur, Pcr, Serologi] Jelaskan SEROLOGI pada Pemilihan Pemeriksaan Mikrobiologi: Kultur, Pcr, Serologi (Pertusis). :: Lebih berguna pada batuk yang sudah berlangsung 2–8 minggu; pada beberapa situasi dapat dipakai sampai 12 minggu, namun standardisasi tes bervariasi dan riwayat imunisasi memengaruhi interpretasi. Serologi bukan otomatis tes konfirmasi kasus surveilans di semua negara.
-- [Antibiotik Pertusis: Mengapa Macrolide dan Kapan Terapi?] Jelaskan CDC 25 Agustus 2026 dalam konteks Antibiotik Pertusis: Mengapa Macrolide dan Kapan Terapi?. :: Umumnya terapi pada pasien usia ≥1 tahun jika dalam 3 minggu sejak AWAL BATUK; bayi <1 tahun dan ibu hamil (khususnya dekat persalinan) dapat dipertimbangkan hingga 6 minggu dari onset karena risiko terhadap bayi baru lahir.
-- [Regimen Antibiotik — Contoh Dosis untuk Pembelajaran] Apa yang dimaksud dengan Dewasa pada Regimen Antibiotik — Contoh Dosis untuk Pembelajaran? :: Azithromycin 500 mg oral hari pertama, dilanjutkan 250 mg sekali sehari pada hari ke-2 hingga ke-5 (total 5 hari). Clarithromycin 500 mg dua kali sehari selama 7 hari merupakan alternatif. Erythromycin dapat digunakan tetapi mempunyai efek samping gastrointestinal lebih sering dan regimen lebih panjang.
-- [Regimen Antibiotik — Contoh Dosis untuk Pembelajaran] Jelaskan Anak usia ≥6 bulan dalam konteks Regimen Antibiotik — Contoh Dosis untuk Pembelajaran. :: Azithromycin 10 mg/kg pada hari ke-1 (maks 500 mg), kemudian 5 mg/kg/hari pada hari ke-2 hingga ke-5 (maks 250 mg/hari). Bayi <6 bulan: azithromycin 10 mg/kg sekali sehari selama 5 hari menurut pedoman CDC/ACDC 2025.
-- [Red Flags Pertusis — Bayi dan Kegawatdaruratan] Jelaskan DARURAT pada Red Flags Pertusis — Bayi dan Kegawatdaruratan (Pertusis). :: Apnea (berhenti napas), sianosis, bradikardia, saturasi oksigen rendah, retraksi berat, grunting, kelelahan napas, kejang, gangguan kesadaran, syok, atau tidak mampu menyusu/minum.
-- [Red Flags Pertusis — Bayi dan Kegawatdaruratan] Apa yang dimaksud dengan CURIGA KOMPLIKASI pada Red Flags Pertusis — Bayi dan Kegawatdaruratan? :: Demam tinggi/meningkat setelah batuk lama, takipnea menetap, ronki fokal/pneumonia, jumlah leukosit sangat tinggi yang meningkat, atau tanda hipertensi pulmonal pada bayi berat.
-- [Vaksinasi Pertusis: Whole-Cell vs Acellular, DTaP vs Tdap] Jelaskan Menurut CDC AS 2026 dalam konteks Vaksinasi Pertusis: Whole-Cell vs Acellular, DTaP vs Tdap. :: Seri DTaP anak 2, 4, 6, 15–18 bulan dan 4–6 tahun; Tdap usia 11–12 tahun; Tdap pada setiap kehamilan terutama 27–36 minggu. Ini angka PEDOMAN AS untuk perbandingan.
-- [Pertusis] Apa yang dimaksud dengan Pertusis pada Pertusis? :: BAKTERI B. pertussis, bukan virus; termasuk penyakit yang dapat dicegah dengan imunisasi
-- [Pertusis] Apa yang perlu diketahui tentang Fase kataral pada Pertusis? :: Gejala mirip pilek, sangat menular, antibiotik paling berpotensi mengurangi perjalanan penyakit
-- [Pertusis] Apa yang perlu diketahui tentang Fase paroksismal pada Pertusis? :: Batuk bertubi-tubi, whoop/post-tussive vomiting pada sebagian pasien
-- [Pertusis] Apa yang perlu diketahui tentang Fase konvalesen pada Pertusis? :: Batuk menurun perlahan, dapat bertahan lama
-- [Pertusis] Apa yang perlu diketahui tentang CDC pada Pertusis? :: Pertimbangkan terapi usia ≥1 tahun hingga 3 pekan; bayi <1 tahun atau ibu hamil dekat term hingga 6 pekan dari awal batuk
-- [Pertusis] Apa yang dimaksud dengan Leukositosis ekstrem + apnea/hipoksemia bayi pada Pertusis? :: Curiga severe pertussis dan komplikasi paru
+- [Mikrobiologi] Apa bakteri penyebab penyakit pertusis pada anak itu? :: Bordetella pertussis, Gram negatif.
+- [Mikrobiologi] Toksin apa menyebabkan limfositosis pada penyakit pertusis? :: Pertussis toxin.
+- [Klinis] Sebutkan tiga fase klinis penyakit pertusis secara berurutan. :: Kataral, paroksismal, konvalesen.
+- [Klinis] Pada fase apa pertusis paling menular kepada orang? :: Fase kataral.
+- [Klinis] Apa manifestasi berbahaya pertusis pada bayi muda itu? :: Apnea, bisa tanpa whoop.
+- [Terapi] Golongan antibiotik apa pilihan untuk pertusis pasien tersebut? :: Makrolida (misalnya azitromisin).
+- [Terapi] Bagaimana cara utama mencegah penyakit pertusis pada anak? :: Imunisasi DPT.
+- [Terapi] Apakah anak yang vaksinnya lengkap masih bisa pertusis? :: Masih bisa.

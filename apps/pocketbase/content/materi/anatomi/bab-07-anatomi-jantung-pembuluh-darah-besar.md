@@ -21,6 +21,8 @@ Jantung berada terutama dalam middle mediastinum, terbungkus pericardial sac, da
 
 Materi K15 menggambarkan jantung sebagai organ berbentuk pyramidal/conical dengan apex, base, beberapa surfaces, dan borders. Apex terutama dibentuk oleh left ventricle dan mengarah anteroinferior ke kiri. Base terletak berlawanan dengan apex, menghadap terutama posterior, dan dibentuk terutama oleh left atrium dengan kontribusi right atrium. Ini exam trap penting: “base of heart” bukan bagian inferior yang menempel pada diafragma.
 
+![Posisi jantung di mediastinum, tampak depan dan sagital.](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2001_Heart_Position_in_ThoraxN.jpg/960px-2001_Heart_Position_in_ThoraxN.jpg "2001 Heart Position in ThoraxN, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ### Apex dan base
 
 - **Apex**: terutama left ventricle; pada orang dewasa biasanya diproyeksikan dekat left fifth intercostal space di sekitar midclavicular line, tetapi posisi aktual bervariasi dengan habitus, respirasi, dan posisi tubuh.
@@ -69,6 +71,8 @@ Refleksi serous pericardium di sekitar great vessels membentuk recesses penting:
 
 > [!warning] Exam trap
 > Pericardial sinus bukan venous sinus dan bukan coronary sinus. Istilah sinus di sini mengacu pada recess dalam pericardial cavity.
+
+![Dinding belakang kantong perikardium setelah jantung diangkat: tepi refleksi serosa dan sinus.](https://upload.wikimedia.org/wikipedia/commons/7/7e/Gray489.png "Gray489, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Blood supply pericardium
 
@@ -151,6 +155,8 @@ Darah mengalir dari right atrium ke right ventricle melalui right AV orifice yan
 
 Right ventricle menerima darah melalui tricuspid valve dan memompanya ke pulmonary trunk melalui pulmonary valve. Internal wall memiliki muscular ridges dan specialized structures yang membantu valve apparatus serta conduction.
 
+![Atrium dan ventrikel kanan dibuka: crista terminalis, limbus fossae ovalis, muara sinus coronarius.](https://upload.wikimedia.org/wikipedia/commons/6/6c/Gray493.png "Gray493, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Trabeculae carneae
 
 Trabeculae carneae adalah irregular muscular ridges pada ventricular wall. Jangan tertukar dengan pectinate muscles yang merupakan karakter atria.
@@ -187,6 +193,8 @@ Sebagian besar internal wall left atrium smooth. Pectinate muscles terutama terb
 
 Left ventricle membentuk apex, sebagian besar diaphragmatic surface, dan left pulmonary surface. Myocardium lebih tebal daripada right ventricle karena systemic vascular resistance lebih tinggi.
 
+![Potongan ventrikel: septum, m. papillaris, chordae tendineae, dan pars membranacea.](https://upload.wikimedia.org/wikipedia/commons/0/0c/Gray_internal_structure_of_heart.png "Gray498, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Internal structures
 
 - trabeculae carneae;
@@ -216,6 +224,8 @@ Empat valve utama adalah:
 - aortic valve — left ventricle → ascending aorta.
 
 ![Empat ruang jantung, great vessels, dan empat katup utama.](https://lh3.googleusercontent.com/d/13P6XXJihTi-G7vSPtS7DY1lbUHTYuhTZ "diagram empat ruang jantung dan katup, Wikimedia Commons, lisensi terbuka")
+
+![Empat katup jantung dilihat dari atas.](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2011_Heart_Valves.jpg/960px-2011_Heart_Valves.jpg "2011 Heart Valves, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ### Atrioventricular valves
 
@@ -267,9 +277,15 @@ Coronary dominance ditentukan oleh artery yang memberi posterior interventricula
 
 Terdapat anastomoses antara coronary branches, tetapi pada acute occlusion aliran kolateral sering tidak cukup untuk mempertahankan myocardium distal. Karena itu coronary arteries secara klinis sering diperlakukan sebagai functional end arteries. Derajat collateral circulation berbeda antarindividu.
 
+```visual
+{"jenis":"pasangan","judul":"Arteri koroner dan wilayahnya","pasangan":[{"a":"LAD","b":"Dinding depan dan septum depan"},{"a":"Sirkumfleksa","b":"Dinding lateral kiri"},{"a":"Koroner kanan","b":"Ventrikel kanan dan sering dinding bawah"}]}
+```
+
 ## Cardiac Venous Drainage
 
 Sebagian besar venous blood dari myocardium kembali ke right atrium melalui coronary sinus. Coronary sinus terletak pada posterior part of coronary sulcus dan bermuara ke right atrium dekat IVC/tricuspid region.
+
+![Jantung dari belakang-bawah: sinus coronarius dan vena-vena yang bermuara ke sana.](https://upload.wikimedia.org/wikipedia/commons/5/5f/Gray491.png "Gray491, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Tributaries utama
 
@@ -282,8 +298,6 @@ Anterior cardiac veins adalah pengecualian penting: mereka terutama mengalirkan 
 
 > [!warning] Exam trap
 > Coronary sinus adalah vena besar di posterior AV groove, bukan “sinus” pada pericardium atau aortic sinus.
-
-![Cardiac venous drainage: coronary sinus dan hubungan vena utama pada permukaan posterior jantung.](https://lh3.googleusercontent.com/d/19x7JYZ_Hos-ggrLyP8FDN04t3ZrMZIt8 "XR Anatomy via Wikimedia Commons, CC BY-SA 4.0")
 
 ## Cardiac Conduction System
 
@@ -311,6 +325,10 @@ Bundle branches memberi jaringan subendocardial Purkinje fibers yang mendistribu
 
 Pada right ventricle, septomarginal trabecula/moderator band membawa bagian right bundle branch menuju anterior papillary muscle/anterior wall. Ini menjelaskan mengapa moderator band bukan hanya muscular ridge, tetapi juga landmark conduction anatomy.
 
+```visual
+{"jenis":"alur","judul":"Sistem konduksi","langkah":[{"t":"Nodus SA","d":"Pacemaker utama","nada":"good"},{"t":"Nodus AV","d":"Memperlambat impuls","nada":"warn"},{"t":"Berkas His","nada":"info"},{"t":"Cabang berkas kanan dan kiri","nada":"info"},{"t":"Serabut Purkinje","nada":"info"}]}
+```
+
 ## Autonomic Innervation of the Heart
 
 Intrinsic conduction system menghasilkan ritme dasar, tetapi autonomic nervous system memodulasi heart rate, conduction, dan contractility melalui cardiac plexus.
@@ -332,6 +350,8 @@ Pain fibers dari ischemic myocardium umumnya berjalan kembali bersama sympatheti
 ## Surface Projection dan Auscultation
 
 Surface anatomy membantu menghubungkan struktur dalam dengan pemeriksaan klinis. Projection of heart pada chest wall tidak identik dengan auscultation points.
+
+![Proyeksi jantung (merah), paru, dan pleura pada dinding dada.](https://upload.wikimedia.org/wikipedia/commons/8/8a/Gray1216.png "Gray1216, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Apex beat
 
@@ -372,6 +392,10 @@ Karena itu pulmonary arteries membawa deoxygenated blood dari right ventricle ke
 
 Detail arch of aorta dan mediastinal relations sudah dipetakan pada bab Anatomi Toraks; detail pulmonary hilum disimpan untuk bab Anatomi Paru dan Saluran Napas.
 
+```visual
+{"jenis":"alur","judul":"Aliran darah melalui jantung","langkah":[{"t":"Vena kava ke atrium kanan","nada":"info"},{"t":"Katup trikuspid ke ventrikel kanan","nada":"info"},{"t":"Katup pulmonal ke arteri pulmonalis lalu paru","nada":"warn"},{"t":"Vena pulmonalis ke atrium kiri","nada":"good"},{"t":"Katup mitral ke ventrikel kiri","nada":"good"},{"t":"Katup aorta ke aorta","nada":"bad"}]}
+```
+
 ## Clinical Correlations {klinis}
 
 ### Pericarditis dan pericardial pain
@@ -401,6 +425,35 @@ K15 menampilkan transcatheter aortic valve implantation/replacement sebagai clin
 ### CPR: dasar anatomi
 
 Pada chest compression, gaya diterapkan pada anterior thorax untuk menghasilkan perubahan tekanan dan membantu mempertahankan aliran darah ketika effective cardiac output hilang. Alasan anatominya berhubungan dengan posisi heart di mediastinum di antara sternum dan vertebral column serta perubahan intrathoracic pressure. Algoritme resusitasi klinis mengikuti guideline terkini dan tidak disimpulkan dari slide anatomi lama.
+
+## Detail Jantung yang Sering Ditanyakan
+
+### Ruang dan katup
+
+- **Atrium kanan**: **limbus fossae ovalis** adalah tepi menonjol di sekitar fossa ovalis. Muara sinus coronarius punya katup kecil, **valvula Thebesii**.
+- **Venae cordis minimae (Thebesius)** bermuara langsung ke ruang jantung. Jangan tertukar dengan valvula Thebesii.
+- **Ventrikel kiri**: dua m. papillaris, **anterolateral** dan **posteromedial**.
+- **Cusp anterior mitral** berhubungan langsung dengan ostium aorta.
+- **Cusp posterior katup aorta** disebut cusp **nonkoronaria**.
+- **Septum interventrikular pars membranacea** berdekatan dengan berkas atrioventrikular, sehingga cedera atau defek di sini berisiko menimbulkan blok AV.
+
+### Pembuluh
+
+- Arteri koronaria terisi terutama saat **diastol**.
+- **A. nodus sinoatrialis** paling sering berasal dari a. koronaria kanan.
+- **LAD** menyuplai dinding anterior ventrikel kiri dan **dua pertiga anterior septum**.
+- **V. cardiaca parva** menyertai ramus marginalis dexter; **v. cardiaca media** menyertai ramus interventrikularis posterior.
+- **Crux cordis**: pertemuan sulcus coronarius dan sulcus interventricularis posterior.
+
+### Pembuluh besar
+
+- **V. cava superior** terbentuk di belakang kartilago kosta I kanan. **V. cava inferior** menembus diafragma di T8.
+- **Truncus pulmonalis** berada di depan-kiri aorta ascendens dan bercabang di bawah arkus aorta (sekitar T4–T5).
+- **A. pulmonalis kanan** lewat di belakang aorta ascendens dan v. cava superior.
+- **Ligamentum arteriosum** menghubungkan a. pulmonalis kiri dengan arkus aorta; di sini n. laryngeus recurrens kiri berbelok.
+
+> [!klinis] Dua akibat hubungan letak
+> **Atrium kiri yang membesar** menekan esofagus dan bisa menimbulkan disfagia. Pada **tamponade yang cepat**, ruang bertekanan rendah, terutama **atrium kanan**, tertekan lebih dulu.
 
 ## High-Yield & Exam Traps {highyield}
 
@@ -439,36 +492,30 @@ Pada chest compression, gaya diterapkan pada anterior thorax untuk menghasilkan 
 
 ## Flashcard {kartu}
 
-- [Apex dan base] Jelaskan Apex pada Apex dan base (Anatomi Jantung & Pembuluh Darah Besar). :: Terutama left ventricle; pada orang dewasa biasanya diproyeksikan dekat left fifth intercostal space di sekitar midclavicular line, tetapi posisi aktual bervariasi dengan habitus, respirasi, dan posisi tubuh.
-- [Apex dan base] Jelaskan Base pada Apex dan base (Anatomi Jantung & Pembuluh Darah Besar). :: Terutama posterior surface dari left atrium; menerima empat pulmonary veins dan berhubungan dekat dengan esophagus di posterior.
-- [Tributaries utama] Jelaskan Great cardiac vein dalam konteks Tributaries utama (Anatomi Jantung & Pembuluh Darah Besar). :: Berjalan bersama LAD di anterior interventricular sulcus, lalu mengikuti circumflex region menuju coronary sinus.
-- [Tributaries utama] Jelaskan Middle cardiac vein dalam konteks Tributaries utama (Anatomi Jantung & Pembuluh Darah Besar). :: Berjalan di posterior interventricular sulcus bersama posterior interventricular artery.
-- [Tributaries utama] Jelaskan Small cardiac vein dalam konteks Tributaries utama (Anatomi Jantung & Pembuluh Darah Besar). :: Berhubungan dengan right margin/right coronary sulcus dan bermuara ke coronary sinus.
-- [Visceral pain afferents] Jelaskan Pericardial pain berbeda dalam konteks Visceral pain afferents. :: Fibrous/parietal pericardium mempunyai somatic sensory fibers melalui phrenic nerve, sehingga irritation dapat direferensikan ke shoulder region.
-- [Valve auscultation areas] Apa yang dimaksud dengan Aortic area pada Valve auscultation areas? :: Right second intercostal space di parasternal/right sternal border.
-- [Valve auscultation areas] Apa yang dimaksud dengan Pulmonary area pada Valve auscultation areas? :: Left second intercostal space di left sternal border.
-- [Valve auscultation areas] Apa yang dimaksud dengan Tricuspid area pada Valve auscultation areas? :: Lower left sternal border, sekitar fourth–fifth intercostal spaces.
-- [Valve auscultation areas] Apa yang dimaksud dengan Mitral area pada Valve auscultation areas? :: Apex region, sekitar left fifth intercostal space dekat midclavicular line.
-- [Anatomi Jantung & Pembuluh Darah Besar] Apa yang dimaksud dengan Visceral serous pericardium pada Anatomi Jantung & Pembuluh Darah Besar? :: Epicardium
-- [Anatomi Jantung & Pembuluh Darah Besar] Apa yang dimaksud dengan Pericardial cavity pada Anatomi Jantung & Pembuluh Darah Besar? :: Potential space, bukan rongga besar normal
-- [Anatomi Jantung & Pembuluh Darah Besar] Apa yang perlu diketahui tentang Right atrium pada Anatomi Jantung & Pembuluh Darah Besar? :: Sinus venarum smooth; anterior/auricle pectinate; crista terminalis memisahkan keduanya
-- [Anatomi Jantung & Pembuluh Darah Besar] Apa yang perlu diketahui tentang Right ventricle pada Anatomi Jantung & Pembuluh Darah Besar? :: Trabeculae carneae, papillary muscles, chordae, moderator band, conus arteriosus
-- [Anatomi Jantung & Pembuluh Darah Besar] Apa yang dimaksud dengan AV bundle pada Anatomi Jantung & Pembuluh Darah Besar? :: Normal electrical bridge melalui fibrous skeleton
-- [Fibrous skeleton of the heart] Sebutkan fungsi penting fibrous skeleton pada Fibrous skeleton of the heart. :: • Menjaga valve orifices tetap terbuka dan mempertahankan bentuknya
-  • Memberi attachment untuk valve cusps
-  • Memberi attachment untuk atrial dan ventricular myocardium
-  • Menjadi electrical insulator antara atrial dan ventricular myocardium
-- [Cardiac Valves dan One-Way Flow] Sebutkan empat valve utama pada Cardiac Valves dan One-Way Flow. :: • Tricuspid valve — right atrium → right ventricle
-  • Pulmonary valve — right ventricle → pulmonary trunk
-  • Mitral valve — left atrium → left ventricle
-  • Aortic valve — left ventricle → ascending aorta
-- [Right coronary artery] Sebutkan cabang yang sering diuji pada Right coronary artery. :: • Right marginal branch, menuju acute/right margin
-  • Posterior interventricular artery/PDA pada banyak individu, berjalan di posterior interventricular sulcus
-  • SA nodal branch pada banyak tetapi tidak semua individu
-  • AV nodal branch yang sering berasal dekat crux of heart
-- [Pericardial sinuses] Apa jebakan yang sering muncul pada soal tentang Pericardial sinuses (Anatomi Jantung & Pembuluh Darah Besar)? :: Pericardial sinus bukan venous sinus dan bukan coronary sinus. Istilah sinus di sini mengacu pada recess dalam pericardial cavity.
-- [Right atrioventricular orifice] Apa jebakan yang sering muncul pada soal tentang Right atrioventricular orifice? :: Right atrium tidak seluruhnya berisi pectinate muscles. Sinus venarum adalah smooth; pectinate muscles dominan di anterior wall/auricle.
-- [Papillary muscles dan chordae tendineae] Apa poin high-yield (pearl) tentang Papillary muscles dan chordae tendineae? :: Papillary muscles tidak “menutup” valve. Closure terjadi terutama karena pressure gradient; papillary muscles dan chordae mempertahankan coaptation dan mencegah prolapse.
-- [Left Atrium] Apa jebakan yang sering muncul pada soal tentang Left Atrium (Anatomi Jantung & Pembuluh Darah Besar)? :: Pulmonary veins tidak memiliki valve besar seperti AV valves pada ostia normalnya. Fokus utama adalah empat venous openings ke smooth left atrium.
-- [Tributaries utama] Apa jebakan yang sering muncul pada soal tentang Tributaries utama (Anatomi Jantung & Pembuluh Darah Besar)? :: Coronary sinus adalah vena besar di posterior AV groove, bukan “sinus” pada pericardium atau aortic sinus.
-- [Valve auscultation areas] Apa jebakan yang sering muncul pada soal tentang Valve auscultation areas? :: Anatomical valve locations berada lebih sentral/retrosternal daripada standard auscultation sites. Jangan menukar “letak valve” dengan “tempat paling baik mendengar bunyinya”.
+- [Letak dan perikardium] Ruang pembentuk apex dan basis jantung? :: Apex: ventrikel kiri. Basis: terutama atrium kiri.
+- [Letak dan perikardium] Ruang pembentuk permukaan sternokostal terbesar? :: Ventrikel kanan.
+- [Letak dan perikardium] Apa dua lapisan penyusun perikardium serosum jantung? :: Parietal dan viseral (epikardium).
+- [Letak dan perikardium] Di mana letak sinus transversus di sekitar jantung? :: Di belakang aorta ascendens dan truncus pulmonalis, di depan v. cava superior.
+- [Letak dan perikardium] Sinus obliquus berada di belakang ruang apa? :: Atrium kiri.
+- [Letak dan perikardium] Saraf apa yang membawa nyeri perikardium parietal? :: N. phrenicus (C3-C5), nyeri alih ke bahu.
+- [Ruang jantung] Pembatas sinus venarum dengan otot pektinata? :: Crista terminalis.
+- [Ruang jantung] Apa sisa foramen ovale pada jantung dewasa? :: Fossa ovalis.
+- [Ruang jantung] Struktur khas ventrikel kanan yang membawa cabang kanan berkas? :: Trabecula septomarginalis (moderator band).
+- [Ruang jantung] Berapa m. papillaris ventrikel kiri? :: Dua: anterolateral dan posteromedial.
+- [Ruang jantung] Apa fungsi otot papilaris pada ventrikel jantung? :: Menegangkan chordae agar katup AV tidak prolaps.
+- [Katup] Jumlah cusp trikuspid dan mitral? :: Tiga dan dua.
+- [Katup] Kenapa katup semilunar tidak butuh chordae? :: Cusp terisi darah balik dan menutup sendiri.
+- [Katup] Titik auskultasi aorta dan pulmonal? :: ICS II kanan dan ICS II kiri tepi sternum.
+- [Katup] Di mana titik auskultasi untuk katup mitral? :: ICS V kiri dekat garis midklavikula.
+- [Pembuluh koroner] Apa yang menentukan dominansi sirkulasi koroner jantung? :: Arteri asal ramus interventrikularis posterior.
+- [Pembuluh koroner] Cabang utama a. koronaria kiri? :: LAD dan circumflexa.
+- [Pembuluh koroner] Bagian jantung mana yang dipasok arteri LAD? :: Dinding anterior ventrikel kiri dan 2/3 anterior septum.
+- [Pembuluh koroner] Asal a. nodus sinoatrialis tersering? :: A. koronaria kanan.
+- [Pembuluh koroner] Pada fase apa arteri koroner paling terisi? :: Diastol.
+- [Pembuluh koroner] Vena apa yang langsung ke atrium kanan tanpa sinus coronarius? :: Vv. cardiacae anteriores (dan venae minimae).
+- [Pembuluh koroner] Vena penyerta LAD dan ramus interventrikularis posterior? :: Magna dan media.
+- [Konduksi dan saraf] Letak SA node dan AV node? :: SA: dekat muara v. cava superior. AV: septum interatrial dekat ostium sinus coronarius.
+- [Konduksi dan saraf] Urutan hantaran setelah SA node? :: AV node, berkas AV, cabang berkas, Purkinje.
+- [Konduksi dan saraf] Di mana impuls jantung sengaja diperlambat sesaat? :: AV node.
+- [Konduksi dan saraf] Satu-satunya jembatan listrik atrium-ventrikel normal? :: Berkas atrioventrikular (menembus rangka fibrosa).
+- [Konduksi dan saraf] Nyeri iskemik miokardium dihantarkan lewat serabut apa? :: Aferen yang menyertai saraf simpatis.

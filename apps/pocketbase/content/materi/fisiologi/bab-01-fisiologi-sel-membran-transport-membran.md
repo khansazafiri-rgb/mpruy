@@ -78,6 +78,10 @@ Negative feedback adalah mekanisme ketika respons sistem melawan arah perubahan 
 
 Negative feedback adalah pola kontrol utama homeostasis.
 
+```visual
+{"jenis":"alur","judul":"Umpan balik negatif","langkah":[{"t":"Variabel menyimpang","nada":"warn"},{"t":"Reseptor mendeteksi","nada":"info"},{"t":"Pusat kendali membandingkan dengan set point","nada":"info"},{"t":"Efektor mengoreksi","nada":"good"},{"t":"Penyimpangan berkurang","d":"Sinyal ikut mereda","nada":"good"}]}
+```
+
 ## Positive Feedback
 
 Positive feedback memperkuat perubahan awal dan biasanya membutuhkan endpoint eksternal untuk menghentikan siklus.
@@ -189,6 +193,10 @@ Nernst equation memperkirakan equilibrium potential untuk satu ion berdasarkan r
 
 **Shortcut**: semakin besar gradien konsentrasi suatu ion, semakin besar potensial listrik yang dibutuhkan untuk menyeimbangkannya.
 
+```visual
+{"jenis":"kalkulator","judul":"Potensial kesetimbangan ion (Nernst)","input":[{"k":"o","l":"Konsentrasi luar sel","v":4,"u":"mmol/L"},{"k":"i","l":"Konsentrasi dalam sel","v":140,"u":"mmol/L"},{"k":"z","l":"Muatan ion (misal 1, 2, atau -1)","v":1}],"langkah":[{"k":"r","l":"Rasio luar/dalam","f":"o/i"}],"hasil":{"l":"Potensial kesetimbangan","f":"61.5/z*Math.log(r)/Math.log(10)","u":"mV","catatan":"Pada suhu tubuh."},"contoh":[{"nama":"Kalium","nilai":{"o":4,"i":140,"z":1}},{"nama":"Natrium","nilai":{"o":145,"i":12,"z":1}}]}
+```
+
 ## Membrane Potential
 
 Membrane potential adalah beda potensial listrik antara sisi dalam dan luar membran.
@@ -224,34 +232,115 @@ Goldman equation memperhitungkan:
 
 Artinya, perubahan permeability dapat mengubah membrane potential walaupun konsentrasi ion belum berubah secara besar.
 
+## Struktur Membran Sel
+
+Membran sel adalah **dwilapis fosfolipid**: kepala hidrofilik menghadap cairan ekstrasel dan sitosol, ekor hidrofobik saling berhadapan di tengah.
+
+- **Kolesterol** menstabilkan fluiditas dan menurunkan permeabilitas. Ekor asam lemak tidak jenuh dan suhu tinggi membuat membran lebih cair.
+- **Protein integral** tertanam atau menembus membran (kanal, carrier, pompa, sebagian besar reseptor hormon peptida); **protein perifer** menempel di permukaan.
+- **Karbohidrat** (glikokaliks) berada di permukaan luar: perlindungan, adhesi, dan pengenalan antarsel.
+
+![Susunan fosfolipid, kolesterol, protein, dan glikokaliks.](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Cell_membrane_detailed_diagram_en.svg/960px-Cell_membrane_detailed_diagram_en.svg.png "Cell membrane detailed diagram en, Mariana Ruiz, via Wikimedia Commons, Public domain")
+
+## Peta Transport Membran
+
+![Difusi lewat kanal dan protein carrier.](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Scheme_facilitated_diffusion_in_cell_membrane-en.svg/960px-Scheme_facilitated_diffusion_in_cell_membrane-en.svg.png "Scheme facilitated diffusion in cell membrane-en, LadyofHats Mariana Ruiz Villarreal, via Wikimedia Commons, Public domain")
+
+![Pompa Na+/K+: 3 Na+ keluar dan 2 K+ masuk tiap siklus.](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Scheme_sodium-potassium_pump-en.svg/960px-Scheme_sodium-potassium_pump-en.svg.png "Scheme sodium-potassium pump-en, LadyofHats Mariana Ruiz Villarreal, via Wikimedia Commons, Public domain")
+
+### Difusi sederhana (pasif, tanpa protein)
+
+Untuk zat larut lipid dan gas (O2, CO2, hormon steroid). **Hukum Fick**: laju difusi
+
+- naik bila luas permukaan, beda konsentrasi, dan koefisien difusi (kelarutan lipid) naik;
+- turun bila membran menebal (tebal dua kali, laju menjadi setengah).
+
+Pada keadaan setimbang molekul tetap bergerak acak, tetapi **tidak ada perpindahan netto**.
+
+### Difusi terfasilitasi (pasif, lewat protein)
+
+- **Kanal**: pori berair, aliran ion sangat cepat. Bisa bocor (leak), berpintu tegangan (dibuka depolarisasi), atau berpintu ligan.
+- **Carrier**: mengikat zat lalu berubah bentuk tiap siklus. Contoh GLUT (GLUT4 dipicu insulin).
+- Carrier punya **Vmax** (kejenuhan) dan bisa dihambat secara kompetitif.
+- **Aquaporin**: kanal air.
+
+### Transport aktif
+
+- **Primer**: memakai ATP langsung. Pompa Na+/K+, Ca2+ ATPase (membran sel dan retikulum sarkoplasma, menjaga Ca2+ sitosol rendah).
+- **Sekunder**: memakai gradien ion (biasanya Na+) yang dibuat pompa primer.
+  - **Simport**: SGLT (Na+ dan glukosa di usus dan tubulus), NIS (Na+ dan iodida di tiroid).
+  - **Antiport**: penukar Na+/Ca2+ (NCX). Bila Na+ intrasel naik, kemampuan membuang Ca2+ turun.
+- **Uniport**: satu jenis zat saja (GLUT).
+
+> [!klinis] Hipoksia dan ouabain
+> Tanpa ATP, pompa Na+/K+ langsung terganggu: Na+ intrasel naik, K+ turun, sel membengkak. Gradien Na+ yang hilang ikut mematikan kotranspor glukosa. Ouabain (dan digoksin) menghambat pompa ini.
+
+### Transport vesikel dan filtrasi
+
+- **Endositosis**: memasukkan zat dalam vesikel. **Fagositosis** untuk partikel besar (bakteri oleh makrofag); **endositosis berperantara reseptor** mengambil molekul tertentu secara selektif.
+- **Eksositosis**: mengeluarkan isi vesikel, dipicu Ca2+ (contoh pelepasan insulin).
+- **Filtrasi**: perpindahan akibat beda tekanan hidrostatik.
+
+## Osmosis, Osmolaritas, dan Volume Sel
+
+Osmosis: air bergerak dari larutan encer ke larutan pekat melintasi membran semipermeabel. Tekanan osmotik bergantung pada **jumlah partikel**, bukan jenisnya (CaCl2 1 mmol/L memberi sekitar 3 mOsm/L).
+
+- **Hipertonik**: sel mengerut. **Hipotonik**: sel membengkak. **Isotonik**: volume tetap.
+- Zat yang bebas menembus membran (urea) tidak mempertahankan gradien: **iso-osmotik belum tentu isotonik**.
+- Air steril intravena berbahaya karena membuat plasma hipotonik dan memicu hemolisis.
+- Sel membengkak mengeluarkan ion (regulatory volume decrease); sel mengerut mengambil ion (regulatory volume increase).
+
+**Hitungan**: volume baru = (osmolaritas awal × volume awal) / osmolaritas baru. Sel 1 L, 300 mOsm, dalam larutan 150 mOsm menjadi 2 L; dalam 600 mOsm menjadi 0,5 L.
+
+![Eritrosit pada larutan hipertonik, isotonik, dan hipotonik.](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Osmotic_pressure_on_blood_cells_diagram.svg/960px-Osmotic_pressure_on_blood_cells_diagram.svg.png "Osmotic pressure on blood cells diagram, LadyofHats, via Wikimedia Commons, Public domain")
+
+## Angka Potensial Membran
+
+Persamaan Nernst pada 37 °C: E = (61/z) × log([luar]/[dalam]) mV.
+
+- **EK** sekitar −90 mV; **ENa** sekitar +60 mV.
+- K+ ekstrasel **naik** → membran istirahat terdepolarisasi (kurang negatif).
+- K+ ekstrasel **turun** → hiperpolarisasi, lebih sulit mencapai ambang.
+- Kanal K+ dibuka lebih banyak → K+ keluar, mendekati EK (hiperpolarisasi).
+- Kanal bocor K+ ditutup, atau kanal Na+ / kation nonselektif dibuka → depolarisasi.
+- Pompa Na+/K+ menyumbang langsung sedikit saja (netto 1 muatan positif keluar), tetapi membangun gradien yang menentukan RMP.
+
+## Ringkasan High-Yield {highyield}
+
+- Feedback negatif menstabilkan; feedback positif memperkuat sampai ada titik akhir.
+- Pompa Na+/K+: 3 Na+ keluar, 2 K+ masuk, pakai ATP.
+- Transport aktif sekunder bergantung pada gradien Na+.
+- Carrier bisa jenuh; difusi sederhana tidak.
+- RMP terutama ditentukan permeabilitas K+.
+- Tonisitas hanya ditentukan zat yang tidak bebas menembus membran.
+
 ## Flashcard {kartu}
 
-- [Effector] Apa yang dimaksud dengan Contoh termoregulasi pada Effector (Fisiologi Sel & Membran, Transport Membran)? :: Kenaikan suhu inti → thermoreceptor → hypothalamus → aktivasi keringat + vasodilatasi kulit → suhu turun.
-- [Positive Feedback] Apa yang dimaksud dengan Contoh klasik pada Positive Feedback (Fisiologi Sel & Membran, Transport Membran)? :: Kontraksi uterus → cervical stretch → oxytocin ↑ → kontraksi lebih kuat → stretch makin besar → berlanjut sampai bayi lahir.
-- [Positive Feedback] Apa yang dimaksud dengan Contoh lain pada Positive Feedback (Fisiologi Sel & Membran, Transport Membran)? :: Aktivasi platelet pada pembentukan clot.
-- [Feedforward Control] Jelaskan Feedforward adalah respons anticipatory dalam konteks Feedforward Control (Fisiologi Sel & Membran, Transport Membran). :: Tubuh menyiapkan respons sebelum perubahan internal penuh terjadi.
-- [Feedforward Control] Pada Feedforward Control, apa perbedaannya (Fisiologi Sel & Membran, Transport Membran)? :: Feedback merespons error yang sudah terjadi; feedforward memprediksi kebutuhan yang akan datang.
-- [Homeostasis vs Allostasis] Jelaskan Contoh allostatic response dalam konteks Homeostasis vs Allostasis. :: Exercise → heart rate, ventilation, dan cardiac output meningkat untuk memenuhi kebutuhan metabolik.
-- [Excitable Tissue] Apa yang dimaksud dengan conductivity pada Excitable Tissue (Fisiologi Sel & Membran, Transport Membran)? :: Menghantarkan perubahan listrik
-- [Excitable Tissue] Apa yang dimaksud dengan contractility pada Excitable Tissue (Fisiologi Sel & Membran, Transport Membran)? :: Menghasilkan force/shortening
-- [Excitable Tissue] Apa yang dimaksud dengan elasticity pada Excitable Tissue (Fisiologi Sel & Membran, Transport Membran)? :: Kembali menuju panjang awal setelah regangan.
-- [Electrochemical Gradient] Jelaskan chemical gradient pada Electrochemical Gradient (Fisiologi Sel & Membran, Transport Membran). :: Kecenderungan bergerak dari konsentrasi tinggi ke rendah
-- [Electrochemical Gradient] Apa yang dimaksud dengan electrical gradient pada Electrochemical Gradient (Fisiologi Sel & Membran, Transport Membran)? :: Tarikan/tolakan akibat beda muatan.
-- [Excitable Tissue] Sebutkan jaringan utama pada Excitable Tissue (Fisiologi Sel & Membran, Transport Membran). :: • Neuron
-  • Skeletal muscle
-  • Cardiac muscle
-  • Smooth muscle tertentu
-- [Excitable Tissue] Sebutkan sifat otot yang sering diuji pada Excitable Tissue (Fisiologi Sel & Membran, Transport Membran). :: • Excitability: merespons stimulus
-  • Conductivity: menghantarkan perubahan listrik
-  • Contractility: menghasilkan force/shortening
-  • Extensibility: dapat diregangkan
-  • Elasticity: kembali menuju panjang awal setelah regangan
-- [Na+/K+-ATPase] Sebutkan fungsi utama pada Na+/K+-ATPase (Fisiologi Sel & Membran, Transport Membran). :: • Mempertahankan gradien Na+ dan K+ jangka panjang
-  • Membantu mempertahankan volume sel
-  • Bersifat electrogenic karena net satu muatan positif keluar per siklus
-- [Konsep Goldman-Hodgkin-Katz] Sebutkan hal-hal penting tentang Goldman equation memperhitungkan pada Konsep Goldman-Hodgkin-Katz (Fisiologi Sel & Membran, Transport Membran). :: • Concentration gradient beberapa ion
-  • Relative permeability membran terhadap masing-masing ion
-- [Milieu Intérieur: “Lingkungan Internal”] Apa poin high-yield (pearl) tentang Milieu Intérieur: “Lingkungan Internal”? :: Tubuh mempertahankan “rentang” fisiologis, bukan angka yang benar-benar konstan setiap detik.
-- [Positive Feedback] Apa poin high-yield (pearl) tentang Positive Feedback (Fisiologi Sel & Membran, Transport Membran)? :: Positive feedback bukan mekanisme utama pemeliharaan stabilitas harian.
-- [Na+/K+-ATPase] Apa jebakan yang sering muncul pada soal tentang Na+/K+-ATPase (Fisiologi Sel & Membran, Transport Membran)? :: Pompa Na+/K+ bukan penyebab langsung fase repolarisasi action potential. Repolarisasi cepat terutama disebabkan perubahan conductance kanal ion, khususnya K+ efflux.
-- [Resting Membrane Potential (RMP)] Apa poin high-yield (pearl) tentang Resting Membrane Potential? :: RMP paling dekat dengan equilibrium potential K+, tetapi tidak identik karena membran juga permeabel terhadap ion lain.
+- [Homeostasis] Apa yang dimaksud dengan homeostasis tubuh? :: Menjaga lingkungan internal dalam rentang fisiologis lewat regulasi dinamis.
+- [Homeostasis] Sebutkan tiga komponen utama sistem kontrol fisiologis. :: Sensor, pusat integrasi, dan efektor.
+- [Homeostasis] Apa beda feedback negatif dengan feedback positif? :: Negatif melawan perubahan awal; positif memperkuatnya sampai titik akhir.
+- [Homeostasis] Apa contoh klasik dari feedback positif? :: Kontraksi uterus saat persalinan (oksitosin) dan pembentukan sumbat trombosit.
+- [Homeostasis] Apa yang dimaksud dengan kontrol feedforward? :: Respons antisipatif sebelum variabel berubah, misalnya salivasi saat melihat makanan.
+- [Homeostasis] Apa arti allostasis dalam fisiologi tubuh? :: Stabilitas melalui perubahan: aktivitas sistem disesuaikan dengan beban.
+- [Membran] Apa susunan dasar penyusun membran sel? :: Dwilapis fosfolipid dengan kepala hidrofilik di kedua sisi.
+- [Membran] Apa fungsi kolesterol pada membran sel? :: Menstabilkan fluiditas dan menurunkan permeabilitas.
+- [Membran] Di permukaan mana karbohidrat membran berada? :: Permukaan luar, sebagai glikokaliks.
+- [Transport] Apa saja yang meningkatkan laju difusi sederhana? :: Luas permukaan, beda konsentrasi, dan kelarutan lipid; membran tipis.
+- [Transport] Apa beda utama kanal dengan protein carrier? :: Kanal membentuk pori cepat; carrier mengikat zat dan berubah bentuk.
+- [Transport] Mengapa transport lewat carrier bisa mencapai maksimum? :: Jumlah carrier terbatas sehingga terjadi kejenuhan (Vmax).
+- [Transport] Dari mana energi transport aktif sekunder berasal? :: Dari gradien ion (terutama Na+) yang dibuat pompa primer.
+- [Transport] Bagaimana glukosa masuk enterosit melawan gradiennya? :: Lewat SGLT, ikut aliran Na+ menuruni gradiennya.
+- [Transport] Apa contoh transporter antiport pada membran? :: Penukar Na+/Ca2+ (NCX).
+- [Transport] Berapa ion yang dipindahkan pompa natrium-kalium? :: 3 Na+ keluar dan 2 K+ masuk per ATP.
+- [Transport] Apa akibat pompa natrium-kalium dihambat lama? :: Na+ intrasel naik, K+ turun, sel membengkak.
+- [Transport] Ion apa yang memicu eksositosis vesikel? :: Kalsium (Ca2+).
+- [Osmosis] Apa penentu besar tekanan osmotik suatu larutan? :: Jumlah partikel terlarut.
+- [Osmosis] Mengapa larutan urea iso-osmotik bisa melisiskan eritrosit? :: Urea menembus membran sehingga bukan osmol efektif; air ikut masuk.
+- [Osmosis] Apa yang terjadi pada eritrosit dalam larutan hipertonik? :: Air keluar dan sel mengerut.
+- [Osmosis] Berapa volume sel 1 L bila osmolaritas luar setengahnya? :: Menjadi 2 L.
+- [Potensial membran] Apa penentu utama potensial membran istirahat? :: Permeabilitas tinggi terhadap K+ lewat kanal bocor.
+- [Potensial membran] Apa definisi potensial ekuilibrium suatu ion? :: Potensial saat gaya kimia dan listrik seimbang sehingga fluks netto nol.
+- [Potensial membran] Berapa kira-kira nilai EK dan ENa neuron? :: EK sekitar -90 mV; ENa sekitar +60 mV.
+- [Potensial membran] Apa efek hiperkalemia pada potensial membran istirahat? :: Depolarisasi: membran menjadi kurang negatif.
+- [Potensial membran] Apa efek hipokalemia pada eksitabilitas sel saraf? :: Hiperpolarisasi sehingga lebih sulit mencapai ambang.
+- [Potensial membran] Mengapa pompa natrium-kalium disebut elektrogenik? :: Memindahkan netto satu muatan positif ke luar tiap siklus.

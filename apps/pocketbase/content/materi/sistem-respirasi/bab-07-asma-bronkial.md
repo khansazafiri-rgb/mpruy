@@ -42,6 +42,10 @@ Saat alergen yang sama muncul kembali, crosslink IgE pada mast cell menimbulkan 
 
 Fase lambat terjadi beberapa jam kemudian, berkaitan dengan rekrutmen eosinofil dan sel inflamasi lain. Mediator eosinofil merusak epitel dan mengakibatkan hiperresponsivitas jalan napas berkepanjangan. Ini menerangkan mengapa bronkodilator cepat memperbaiki sesak, tetapi ICS diperlukan untuk mengendalikan inflamasi dan menurunkan risiko kambuh.
 
+```visual
+{"jenis":"alur","judul":"Sensitisasi sampai serangan","langkah":[{"t":"Alergen pertama kali dikenali","d":"Th2, IgE terbentuk","nada":"info"},{"t":"IgE menempel pada sel mast","nada":"info"},{"t":"Paparan ulang: degranulasi","d":"Bronkokonstriksi cepat","nada":"bad"},{"t":"Fase lambat: eosinofil","d":"Radang dan hiperresponsif","nada":"warn"},{"t":"Berulang: remodeling","d":"Obstruksi menetap","nada":"bad"}]}
+```
+
 ## Asma Type 2 High vs Type 2 Low — Bukan Semua Pasien Eosinofilik
 
 Inflamasi tipe 2 sering ditandai IL-4, IL-5, IL-13, eosinofil, FeNO meningkat dan/atau atopi/IgE. Namun kadar eosinofil darah dan FeNO dipengaruhi obat steroid, infeksi, pajanan alergen dan faktor populasi; nilai normal tidak menyingkirkan asma.
@@ -122,6 +126,10 @@ Pada ANAK usia 6–17 tahun, respons FEV1 ≥12% dari nilai PREDIKSI (predicted)
 
 **Perhatikan kurva volume-waktu**: garis pascaterapi berada di atas garis praterapi, menunjukkan volume yang lebih cepat dikeluarkan pada detik pertama. Ini adalah kurva didaktik BUKAN rekaman pasien sesungguhnya. Gejala kronik dan pemeriksaan diferensial tetap diperlukan.
 
+```visual
+{"jenis":"kalkulator","judul":"Uji bronkodilator","input":[{"k":"a","l":"FEV1 sebelum","v":2,"u":"L"},{"k":"b","l":"FEV1 sesudah","v":2.4,"u":"L"}],"langkah":[{"k":"d","l":"Selisih","f":"(b-a)*1000","u":"mL"},{"k":"p","l":"Persen perubahan","f":"(b-a)/a*100","u":"%"}],"hasil":{"l":"Tafsiran dewasa","f":"p > 12 ? (d > 200 ? 'Reversibel bermakna' : 'Belum bermakna') : 'Belum bermakna'","catatan":"Kriteria dewasa: naik lebih dari 12% dan lebih dari 200 mL. Hasil negatif tidak menyingkirkan asma."},"contoh":[{"nama":"Reversibel","nilai":{"a":1.8,"b":2.3}},{"nama":"Tidak bermakna","nilai":{"a":2.5,"b":2.6}}]}
+```
+
 ## Peak Expiratory Flow: Diary 2 Minggu
 
 PEF adalah aliran ekspirasi puncak yang diukur dengan peak flow meter. Untuk memeriksa variabilitas, pasien melakukan manuver tiga kali setiap sesi, mencatat hasil TERTINGGI; dilakukan pada pagi dan malam, sebaiknya dengan alat yang sama dan teknik konsisten selama 1–2 minggu.
@@ -200,16 +208,6 @@ Setiap tingkat bukan semata ditentukan satu frekuensi batuk; tinjau risiko eksas
 
 Diagram adalah ilustrasi konseptual orisinal, tidak mengkopi figur GINA. Dosis maksimum per hari serta eligibilitas merek harus diambil dari tabel resmi GINA dan aturan produk yang tersedia secara lokal.
 
-## Farmkologi High-Yield: ICS, SABA, LABA, Lama, LTRA {highyield}
-
-ICS (budesonide, beclometasone, fluticasone) menekan ekspresi mediator inflamasi; efek lokal termasuk kandidiasis oral dan disfonia, dapat dikurangi dengan teknik baik, spacer untuk pMDI dan berkumur setelah dosis maintenance. Risiko efek sistemik meningkat pada dosis tinggi/kombinasi obat tertentu.
-
-SABA (salbutamol) merelaksasi otot polos cepat; dosis berlebihan menyebabkan takikardia, tremor, hipokalemia, dan dapat menimbulkan asidosis laktat yang membuat pasien tampak takipnea meski obstruksi sudah membaik. LABA (formoterol, salmeterol, vilanterol) beraksi lebih lama; jangan berikan LABA monoterapi pada asma.
-
-LAMA seperti tiotropium menjadi add-on pasien terpilih dengan terapi ICS-LABA yang telah dioptimalkan. LTRA seperti montelukast memiliki efektivitas keseluruhan di bawah ICS untuk mencegah eksaserbasi dan memerlukan diskusi risiko efek neuropsikiatrik.
-
-Kortikosteroid sistemik (OCS) terutama untuk eksaserbasi sedang/berat atau terapi jangka pendek pada kondisi tertentu. Paparan berulang meningkatkan risiko infeksi, osteoporosis, diabetes, tekanan darah, gangguan psikiatri; perlu strategi meminimalkan penggunaan.
-
 ## Teknik Inhaler pMDI + Spacer — 8 Langkah
 
 (1) Periksa nama obat, dosis, kedaluwarsa dan ketentuan alat; (2) kocok pMDI formulasi suspensi sebelum setiap semprotan; (3) pasang ke spacer yang sesuai; (4) hembuskan napas secara nyaman sebelum inhalasi; (5) tutup mulut rapat pada mouthpiece atau masker untuk anak; (6) tekan SATU puff lalu hirup perlahan dalam satu tarikan dengan tahan napas singkat bila mampu, atau lakukan beberapa napas tidal pada anak/pasien terlalu sesak; (7) tunggu sesuai petunjuk produk sebelum puff berikutnya dan ulang satu puff setiap kali; (8) berkumur setelah ICS jika sesuai petunjuk.
@@ -273,6 +271,10 @@ Eksaserbasi adalah perburukan akut/subakut gejala dan fungsi paru dibanding kond
 GINA 2026 memperbarui penilaian serangan menjadi kategori ringan, sedang, berat, dan mengancam nyawa dengan alur berbeda menurut usia serta setting (primer vs IGD). Penilaian mencakup kemampuan bicara, laju napas, penggunaan otot bantu, kesadaran, SpO₂, PEF/FEV1 bila aman dan respons terapi awal.
 
 **Tanda life-threatening**: pasien mengantuk/bingung, silent chest, kelelahan respiratori, kesulitan bicara yang berat, sianosis atau gagal napas. Memerlukan penanganan emergensi dan kesiapan dukungan ventilasi, tanpa menunggu tes alergi atau analisis spirometri lengkap.
+
+```visual
+{"jenis":"banding","judul":"Derajat serangan asma","panel":[{"judul":"Ringan sampai sedang","nilai":["Kalimat","Saturasi relatif baik"],"nada":"good"},{"judul":"Berat","nilai":["Kata demi kata","Otot bantu napas, nadi dan napas cepat"],"nada":"warn"},{"judul":"Mengancam nyawa","nilai":["Tidak mampu","Silent chest, mengantuk, sianosis"],"nada":"bad"}],"baris":["Bicara","Tanda"]}
+```
 
 ## Target Oksigen dan Pembaruan Gina 2026
 
@@ -377,6 +379,16 @@ KASUS 19. Pasien hamil menghentikan ICS karena takut bayi cacat. Jawaban: asma t
 
 KASUS 20. Pasien usia 40 tahun mengi dengan edema tungkai, ortopnea dan rontgen kongesti. Jawaban: gagal jantung ('cardiac asthma') sebagai diagnosis banding, bukan otomatis asma bronkial.
 
+## Farmkologi High-Yield: ICS, SABA, LABA, Lama, LTRA {highyield}
+
+ICS (budesonide, beclometasone, fluticasone) menekan ekspresi mediator inflamasi; efek lokal termasuk kandidiasis oral dan disfonia, dapat dikurangi dengan teknik baik, spacer untuk pMDI dan berkumur setelah dosis maintenance. Risiko efek sistemik meningkat pada dosis tinggi/kombinasi obat tertentu.
+
+SABA (salbutamol) merelaksasi otot polos cepat; dosis berlebihan menyebabkan takikardia, tremor, hipokalemia, dan dapat menimbulkan asidosis laktat yang membuat pasien tampak takipnea meski obstruksi sudah membaik. LABA (formoterol, salmeterol, vilanterol) beraksi lebih lama; jangan berikan LABA monoterapi pada asma.
+
+LAMA seperti tiotropium menjadi add-on pasien terpilih dengan terapi ICS-LABA yang telah dioptimalkan. LTRA seperti montelukast memiliki efektivitas keseluruhan di bawah ICS untuk mencegah eksaserbasi dan memerlukan diskusi risiko efek neuropsikiatrik.
+
+Kortikosteroid sistemik (OCS) terutama untuk eksaserbasi sedang/berat atau terapi jangka pendek pada kondisi tertentu. Paparan berulang meningkatkan risiko infeksi, osteoporosis, diabetes, tekanan darah, gangguan psikiatri; perlu strategi meminimalkan penggunaan.
+
 ## High-Yield Clinical Pearls dan Exam Traps {highyield}
 
 - Asma: GEJALA VARIABEL + bukti VARIABILITAS aliran udara; spirometri bisa normal saat bebas gejala.
@@ -405,24 +417,11 @@ Asma adalah inflamasi jalan napas kronik heterogen dengan bronkokonstriksi, edem
 
 ## Flashcard {kartu}
 
-- [Gejala dan Pola Klinis Khas Asma] Jelaskan Empat gejala klasik dalam konteks Gejala dan Pola Klinis Khas Asma. :: Wheezing (mengi), dyspnea (sesak), chest tightness (dada berat/tertekan), dan cough (batuk). Sifat kunci adalah VARIABILITAS: berbeda antarhari, dapat memburuk malam atau dini hari, dipicu olahraga/udara dingin/alergen/infeksi, dan dapat membaik spontan atau setelah bronkodilator.
-- [Pemeriksaan Fisik dan Temuan Saat Serangan] Pada Pemeriksaan Fisik dan Temuan Saat Serangan, apa tanda beratnya? :: Tidak mampu menyelesaikan kalimat, kesadaran menurun, postur condong ke depan, penggunaan otot bantu yang meningkat kemudian kelelahan, SpO₂ rendah dan silent chest. Bunyi mengi berkurang bersamaan memburuknya kerja napas adalah RED FLAG.
-- [Diagnosis Asma Gina 2026 — Dua Pilar] Jelaskan Diagnosis asma memerlukan dalam konteks Diagnosis Asma Gina 2026 — Dua Pilar. :: (A) RIWAYAT gejala respiratori khas yang berubah-ubah terhadap waktu/intensitas; dan (B) BUKTI OBJEKTIF variabilitas aliran udara ekspirasi yang berlebihan, bila dapat didokumentasikan. Tidak ada tes tunggal yang sempurna, dan pengukuran mungkin perlu diulang.
-- [Spirometri: FEV1, FVC, Rasio dan Tes Bronkodilator] Apa yang dimaksud dengan Contoh dewasa pada Spirometri: FEV1, FVC, Rasio dan Tes Bronkodilator? :: FEV1 sebelum bronkodilator 1,90 L dan sesudah 2,20 L. Selisih = 0,30 L = 300 mL; kenaikan relatif terhadap baseline = 0,30 / 1,90 × 100% = 15,8%. Karena >200 mL dan ≥12%, hasil mendukung variabilitas aliran ekspirasi konsisten dengan asma pada konteks gejala yang cocok.
-- [Spirometri: FEV1, FVC, Rasio dan Tes Bronkodilator] Jelaskan Perhatikan kurva volume-waktu dalam konteks Spirometri: FEV1, FVC, Rasio dan Tes Bronkodilator. :: Garis pascaterapi berada di atas garis praterapi, menunjukkan volume yang lebih cepat dikeluarkan pada detik pertama. Ini adalah kurva didaktik BUKAN rekaman pasien sesungguhnya. Gejala kronik dan pemeriksaan diferensial tetap diperlukan.
-- [Peak Expiratory Flow: Diary 2 Minggu] Apa yang dimaksud dengan GINA 2026 pada Peak Expiratory Flow: Diary 2 Minggu? :: Variabilitas PEF diurnal harian = (nilai tertinggi – terendah) / rerata keduanya ×100%. Kemudian variasi harian itu dirata-rata selama periode pencatatan. Ambang variabilitas berlebihan adalah rerata >10% pada dewasa dan >13% pada anak.
-- [Diagnosis Banding Mengi dan Sesak Berulang] Apa yang dimaksud dengan Gagal jantung pada Diagnosis Banding Mengi dan Sesak Berulang? :: Orthopnea, edema, kongesti paru; mungkin wheezing ('cardiac asthma') tetapi mekanisme berbeda. Disfungsi napas/anxiety: gejala perlu dinilai hati-hati tanpa menutup kemungkinan penyakit organik. Bronkiektasis, GERD, aspirasi, tumor saluran napas, benda asing dan infeksi dapat meniru asma.
-- [Penilaian Kontrol Gejala Gina: Empat Pertanyaan dalam 4 Minggu] Apa NILAInya pada Penilaian Kontrol Gejala Gina: Empat Pertanyaan dalam 4 Minggu (Asma Bronkial)? :: Tidak ada jawaban 'ya' = well-controlled; 1–2 'ya' = partly controlled; 3–4 'ya' = uncontrolled. Pertanyaan penggunaan reliever merujuk SABA, bukan otomatis dihitung sebagai penggunaan ICS-formoterol pada Track 1; penggunaan sebelum latihan juga dikecualikan dari penilaian SABA tersebut.
-- [Track 2 Gina 2026 — Alternatif Jika Track 1 Tidak Bisa] Apa yang dimaksud dengan DIAGRAM kiri pada Track 2 Gina 2026 — Alternatif Jika Track 1 Tidak Bisa? :: Track 1 memakai ICS-formoterol saat gejala pada semua Step dan sebagai maintenance pada Step 3–4. Diagram kanan: Track 2 memakai ICS-SABA bila tersedia atau strategi ICS bersamaan SABA, ditambah controller harian sesuai Step.
-- [Teknik Inhaler pMDI + Spacer — 8 Langkah] Apa yang dimaksud dengan Kesalahan lazim pada Teknik Inhaler pMDI + Spacer — 8 Langkah? :: Menyemprot beberapa puff sekaligus ke spacer, inspirasi terlalu cepat, kebocoran masker, tidak mengocok suspensi, tidak membersihkan alat, atau kehabisan obat tanpa sadar.
-- [Severe Asthma vs Difficult-to-Treat Asthma] Apa yang dimaksud dengan Biologik terpilih pada Severe Asthma vs Difficult-to-Treat Asthma? :: Omalizumab (anti-IgE), mepolizumab/reslizumab/benralizumab (jalur IL-5), dupilumab (IL-4Rα), tezepelumab (TSLP). Eligibilitas bergantung usia, biomarker, eksaserbasi, kriteria asma berat dan izin lokal. Terapi ini bukan obat penyelamat serangan akut. [GINA 2026 Severe Asthma Guide]
-- [Serangan Asma: Mild, Moderate, Severe, Life-Threatening] Pada Serangan Asma: Mild, Moderate, Severe, Life-Threatening, apa tanda life-threateningnya? :: Pasien mengantuk/bingung, silent chest, kelelahan respiratori, kesulitan bicara yang berat, sianosis atau gagal napas. Memerlukan penanganan emergensi dan kesiapan dukungan ventilasi, tanpa menunggu tes alergi atau analisis spirometri lengkap.
-- [Anafilaksis dengan Mengi: Adrenalin Dulu] Jelaskan Kotak keselamatan menekankan dalam konteks Anafilaksis dengan Mengi: Adrenalin Dulu. :: Anafilaksis → adrenalin lebih dulu; tidak memakai antibiotik rutin tanpa diagnosis infeksi bakteri; setelah serangan pasien memerlukan controller ICS dan rencana aksi. Bagan orisinal ringkas dan tidak menggantikan flowchart lengkap khusus usia/setting dari pedoman GINA.
-- [Asma Bronkial] Apa yang perlu diketahui tentang Asma pada Asma Bronkial? :: GEJALA VARIABEL + bukti VARIABILITAS aliran udara; spirometri bisa normal saat bebas gejala
-- [Asma Bronkial] Apa yang perlu diketahui tentang BDR dewasa GINA 2026 pada Asma Bronkial? :: FEV1 atau FVC naik ≥12% DAN ≥200 mL dari baseline; anak kriteria ≥12% predicted untuk FEV1
-- [Asma Bronkial] Apa yang perlu diketahui tentang Empat kontrol gejala 4 minggu pada Asma Bronkial? :: Siang >2/minggu, bangun malam, SABA PRN >2/minggu, pembatasan aktivitas
-- [Asma Bronkial] Apa yang perlu diketahui tentang Track 1 diutamakan pada Asma Bronkial? :: ICS-formoterol low-dose AIR-only Step 1–2; Step 3–4 memakai MART
-- [Asma Bronkial] Apa yang perlu diketahui tentang Track 2 2026 pada Asma Bronkial? :: ICS-SABA sebagai pilihan reliever; bila tak tersedia, ICS bersama SABA di Step 1; Step lain tetap memerlukan controller
-- [Asma Bronkial] Apa yang dimaksud dengan Mengi menghilang bersama napas makin berat pada Asma Bronkial? :: SILENT CHEST → emergensi
-- [Asma Bronkial] Apa yang perlu diketahui tentang GINA 2026 pada Asma Bronkial? :: Oksigen bila SpO2 <92%; jika diberikan target sekitar 92–95% dewasa/remaja/anak 6–11 tahun
-- [Asma Bronkial] Apa yang perlu diingat tentang Anafilaksis + mengi pada Asma Bronkial? :: ADRENALIN dahulu
+- [Dasar] Sebutkan ciri khas obstruksi saluran napas pada asma. :: Variabel dan reversibel.
+- [Dasar] Sel radang apa yang khas pada penyakit asma itu? :: Eosinofil (dan sel mast).
+- [Obat] Apa obat pengontrol utama pada terapi penyakit asma? :: Kortikosteroid inhalasi (ICS).
+- [Obat] Mengapa LABA tidak boleh diberikan tunggal pada asma? :: Meningkatkan risiko eksaserbasi fatal.
+- [Obat] Sebutkan efek samping yang timbul dari salbutamol berlebihan. :: Takikardia, tremor, hipokalemia.
+- [Obat] Bagaimana mencegah kandidiasis mulut akibat obat steroid inhalasi? :: Teknik baik, spacer, berkumur.
+- [Serangan] Apa terapi awal pada serangan asma yang akut? :: Bronkodilator inhalasi, oksigen, kortikosteroid sistemik.
+- [Serangan] Apa tanda serangan asma yang mengancam nyawa pasien? :: Silent chest, sianosis, kesadaran turun.

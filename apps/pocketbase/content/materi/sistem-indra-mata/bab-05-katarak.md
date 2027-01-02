@@ -13,13 +13,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - mengenali komplikasi intraoperatif dan pascaoperasi serta red flags yang membutuhkan penanganan segera;
 - memahami kekhususan pediatric/congenital cataract dan risiko deprivation amblyopia.
 
-## High-Yield Core: Katarak = Kekeruhan Lensa Yang Menurunkan Fungsi Visual {highyield}
-
-Katarak adalah opasifikasi atau hilangnya transparansi lensa kristalin yang cukup bermakna untuk mengganggu fungsi visual. Katarak bukan sekadar “lensa putih”; pada tahap awal kekeruhan dapat hanya terlihat dengan slit lamp namun sudah menimbulkan glare, penurunan contrast sensitivity, atau perubahan refraksi.
-
-- Katarak paling sering terkait penuaan, tetapi dapat muncul akibat diabetes, steroid, trauma, radiasi, uveitis, kelainan metabolik/genetik, atau sejak lahir.
-- Pearl ujian: katarak tipikal menyebabkan penurunan visus perlahan, progresif, dan tidak nyeri. Nyeri berat, red eye, atau kehilangan visus mendadak tidak boleh dijelaskan hanya dengan “katarak”.
-
 ## Anatomi Lensa yang Relevan
 
 Lensa terletak di belakang iris dan pupil, bersifat avaskular, transparan, dan dibungkus lens capsule.
@@ -57,6 +50,10 @@ Tiga morfologi age-related yang wajib dibedakan:
 - Posterior subcapsular cataract (PSC) — opacity di posterior cortex tepat anterior terhadap posterior capsule; sering sangat mengganggu reading vision dan glare meski ukuran opacity kecil.
 
 Pasien sering mempunyai mixed cataract.
+
+```visual
+{"jenis":"banding","judul":"Tiga bentuk katarak senilis","panel":[{"judul":"Nuklear","nilai":["Inti lensa","Jauh kabur, baca dekat sementara membaik"],"nada":"warn"},{"judul":"Kortikal","nilai":["Korteks, seperti jari-jari","Silau"],"nada":"info"},{"judul":"Subkapsular posterior","nilai":["Belakang lensa","Silau dan dekat terganggu, cepat"],"nada":"bad"}],"baris":["Letak","Keluhan khas"]}
+```
 
 ## Nuclear Sclerotic Cataract
 
@@ -108,6 +105,10 @@ Clues:
 **Hypermature cataract**: proses lebih lanjut dengan liquefaction cortex dan perubahan nucleus; pada Morgagnian cataract, nucleus dapat tenggelam dalam liquefied cortex.
 
 Komplikasi advanced lens dapat meliputi lens-induced inflammation atau glaucoma, misalnya phacomorphic atau phacolytic glaucoma.
+
+```visual
+{"jenis":"tahap","judul":"Kematangan katarak","tahap":[{"label":"1","judul":"Insipien","butir":["Kekeruhan sebagian"],"nada":"good"},{"label":"2","judul":"Imatur","butir":["Lensa bertambah keruh dan bisa menyerap air"],"nada":"info"},{"label":"3","judul":"Matur","butir":["Seluruh lensa keruh"],"nada":"warn"},{"label":"4","judul":"Hipermatur","butir":["Korteks mencair; bisa memicu radang atau glaukoma"],"nada":"bad"}]}
+```
 
 ## Traumatic Cataract
 
@@ -525,6 +526,9 @@ TASS:
 
 Karena overlap, diagnosis harus cepat dan specialist-led. Jangan menunda terapi bila endophthalmitis dicurigai.
 
+> [!warning] Nyeri setelah operasi
+> - Nyeri dan visus turun beberapa hari setelah operasi: curigai endoftalmitis, rujuk hari itu
+
 ## Posterior Capsule Opacification (Pco) = “Secondary Cataract”
 
 PCO terjadi akibat proliferation/migration residual lens epithelial cells pada posterior capsule setelah operasi.
@@ -705,75 +709,21 @@ Cari retinal, optic nerve, corneal, glaucoma, atau neurologic disease.
 
 Katarak adalah opasifikasi lensa yang paling sering menyebabkan painless progressive visual loss, glare, halos, contrast loss, dan perubahan refraksi. Nuclear sclerosis memberi myopic shift/second sight; cortical cataract memberi radial spokes dan glare; PSC sering memberi glare dan near-vision impairment yang berat serta terkait steroid dan diabetes. Diagnosis dibuat dengan visual assessment dan slit lamp, dengan evaluasi retina/optic nerve untuk memastikan penyebab visual loss. Operasi diindikasikan ketika fungsi visual terganggu atau terdapat complication, bukan berdasarkan satu threshold Snellen. Phacoemulsification dengan IOL adalah teknik utama, sedangkan MSICS tetap penting pada dense cataract dan setting terbatas. Intracameral antibiotic menurunkan risiko endophthalmitis. PCO ditangani dengan Nd:YAG capsulotomy. Pada anak, cataract adalah time-sensitive karena deprivation amblyopia, dan leukocoria harus segera mengeksklusi retinoblastoma.
 
+## High-Yield Core: Katarak = Kekeruhan Lensa Yang Menurunkan Fungsi Visual {highyield}
+
+Katarak adalah opasifikasi atau hilangnya transparansi lensa kristalin yang cukup bermakna untuk mengganggu fungsi visual. Katarak bukan sekadar “lensa putih”; pada tahap awal kekeruhan dapat hanya terlihat dengan slit lamp namun sudah menimbulkan glare, penurunan contrast sensitivity, atau perubahan refraksi.
+
+- Katarak paling sering terkait penuaan, tetapi dapat muncul akibat diabetes, steroid, trauma, radiasi, uveitis, kelainan metabolik/genetik, atau sejak lahir.
+- Pearl ujian: katarak tipikal menyebabkan penurunan visus perlahan, progresif, dan tidak nyeri. Nyeri berat, red eye, atau kehilangan visus mendadak tidak boleh dijelaskan hanya dengan “katarak”.
+
 ## Flashcard {kartu}
 
-- [Mature dan Hypermature Cataract] Jelaskan Mature cataract pada Mature dan Hypermature Cataract (Katarak). :: Seluruh cortex/nucleus menjadi opaque sehingga red reflex sangat berkurang atau hilang.
-- [Mature dan Hypermature Cataract] Jelaskan Hypermature cataract pada Mature dan Hypermature Cataract (Katarak). :: Proses lebih lanjut dengan liquefaction cortex dan perubahan nucleus; pada Morgagnian cataract, nucleus dapat tenggelam dalam liquefied cortex.
-- [Phacoemulsification: Gold-Standard Modern] Apa yang dimaksud dengan Keunggulan pada Phacoemulsification: Gold-Standard Modern? :: Incision kecil, recovery cepat, induced astigmatism relatif rendah, dan hasil refraksi baik.
-- [Posterior Capsule Opacification (Pco) = “Secondary Cataract”] Pada Posterior Capsule Opacification (Pco) = “Secondary Cataract”, apa terapi standarnya? :: Nd:YAG laser posterior capsulotomy bila visually significant.
-- [Dysphotopsia dan Refractive Surprise] Apa yang dimaksud dengan negative pada Dysphotopsia dan Refractive Surprise? :: Temporal shadow/crescent.
-- [Immediate Sequential Bilateral Cataract Surgery (ISBCS)] Apa yang dimaksud dengan Keuntungan pada Immediate Sequential Bilateral Cataract Surgery? :: Recovery lebih cepat secara binocular dan mengurangi kunjungan.
-- [Immediate Sequential Bilateral Cataract Surgery (ISBCS)] Apa yang dimaksud dengan Risiko utama pada Immediate Sequential Bilateral Cataract Surgery? :: Bilateral complication yang walau sangat jarang dapat katastrofik. Karena itu selection dan protocol sangat ketat.
-- [Katarak] Apa yang dimaksud dengan Katarak pada Katarak? :: Opasifikasi atau hilangnya transparansi lensa kristalin yang cukup bermakna untuk mengganggu fungsi visual. Katarak bukan sekadar “lensa putih”; pada tahap awal kekeruhan dapat hanya terlihat dengan slit lamp namun sudah menimbulkan glare, penurunan contrast sensitivity, atau perubahan refraksi
-- [Katarak] Apa yang perlu diketahui tentang Pearl ujian pada Katarak? :: Katarak tipikal menyebabkan penurunan visus perlahan, progresif, dan tidak nyeri. Nyeri berat, red eye, atau kehilangan visus mendadak tidak boleh dijelaskan hanya dengan “katarak”
-- [Anatomi Lensa yang Relevan] Sebutkan komponen penting pada Anatomi Lensa yang Relevan. :: • Anterior dan posterior capsule
-  • Anterior lens epithelium
-  • Cortex
-  • Nucleus
-  • Zonular fibers yang menahan lensa pada ciliary body
-- [Cataract Akibat Steroid] Sebutkan hal-hal penting tentang Pesan klinis pada Cataract Akibat Steroid (Katarak). :: • Jangan menghentikan steroid sistemik penting secara mendadak hanya karena katarak
-  • Gunakan dosis efektif terendah sesuai penyakit dasar
-  • Pasien dengan chronic steroid exposure membutuhkan monitoring mata bila sesuai risiko
-- [Cataract pada Uveitis] Sebutkan hal-hal penting tentang Masalah khusus pada Cataract pada Uveitis (Katarak). :: • Posterior synechiae
-  • Small pupil
-  • Zonular weakness
-  • Macular edema
-  • Postoperative inflammation lebih tinggi
-- [Gejala Klinis Cataract] Sebutkan keluhan khas pada Gejala Klinis Cataract. :: • Painless progressive blurred vision
-  • Glare
-  • Halos sekitar lampu
-  • Night-driving difficulty
-  • Contrast sensitivity menurun
-  • Colors tampak pudar/kuning
-  • Frequent spectacle prescription change
-  • Monocular diplopia/polyopia
-  • Reading difficulty
-- [Monocular Diplopia: Clue Optik] Sebutkan penyebab optik pada Monocular Diplopia: Clue Optik. :: • Cataract
-  • Irregular cornea/keratoconus
-  • Tear-film abnormality
-  • Refractive error
-- [Slit-Lamp Examination] Sebutkan hal-hal penting tentang Slit lamp menentukan pada Slit-Lamp Examination (Katarak). :: • Lokasi opacity
-  • Morphology
-  • Density
-  • Anterior chamber status
-  • Cornea
-  • Pupil
-  • Zonular clues seperti phacodonesis
-  • Pseudoexfoliation
-  • Inflammation
-- [Kapan Cataract Cukup Diobservasi?] Sebutkan hal-hal penting tentang Observasi sesuai bila pada Kapan Cataract Cukup Diobservasi?. :: • Gejala ringan
-  • Visual function masih memenuhi kebutuhan pasien
-  • Aktivitas harian tidak terganggu bermakna
-  • Koreksi refraksi masih membantu
-  • Tidak ada complication yang memerlukan lens removal
-- [Indikasi Cataract Surgery] Sebutkan indikasi lain pada Indikasi Cataract Surgery. :: • Lens-induced glaucoma/inflammation
-  • Cataract menghalangi pemeriksaan atau terapi retina
-  • Significant anisometropia/refractive indication tertentu
-  • Pediatric visual-axis cataract yang mengancam perkembangan visual
-- [Endophthalmitis vs TASS] Sebutkan hal-hal penting tentang Acute postoperative endophthalmitis pada Endophthalmitis vs TASS. :: • Infeksi intraocular
-  • Pain dapat berat
-  • Decreased vision
-  • Red eye
-  • Anterior chamber reaction/hypopyon
-  • Vitritis
-- [Retinal Detachment After Cataract Surgery] Sebutkan risiko retinal tear/detachment meningkat pada kelompok tertentu, terutama pada Retinal Detachment After Cataract Surgery. :: • High myopia/long axial length
-  • Younger patient
-  • Posterior capsule rupture/vitreous loss
-  • Prior retinal pathology
-- [Dysphotopsia dan Refractive Surprise] Sebutkan hal-hal penting tentang Postoperative dysphotopsia pada Dysphotopsia dan Refractive Surprise (Katarak). :: • Positive: glare, halos, arcs
-  • Negative: temporal shadow/crescent
-- [Lens-Induced Glaucoma] Sebutkan hal-hal penting tentang Phacomorphic glaucoma pada Lens-Induced Glaucoma (Katarak). :: • Swollen/intumescent lens mendorong iris anterior
-  • Angle closure
-  • High IOP
-  • Pain/red eye
-- [Posterior Subcapsular Cataract (PSC)] Apa poin high-yield (pearl) tentang Posterior Subcapsular Cataract? :: Pasien steroid kronik + glare + near vision cepat memburuk → pikirkan PSC.
+- [Dasar] Apa definisi katarak pada lensa kristalina manusia? :: Kekeruhan lensa yang mengganggu penglihatan.
+- [Dasar] Mengapa refleks fundus hilang pada katarak matur? :: Cahaya tidak menembus lensa yang keruh.
+- [Dasar] Sebutkan faktor risiko katarak selain dari usia tua. :: Diabetes, steroid, trauma, uveitis, radiasi.
+- [Operasi] Kapan katarak perlu dipertimbangkan untuk menjalani operasi? :: Saat mengganggu fungsi dan aktivitas pasien.
+- [Operasi] Di mana lensa intraokular paling ideal ditanam dokter? :: Kamera posterior dalam kantong kapsul.
+- [Operasi] Apa yang sengaja dipertahankan pada operasi teknik ECCE? :: Kapsul posterior.
+- [Operasi] Mengapa uveitis harus tenang sebelum operasi katarak? :: Mengurangi peradangan berat pascaoperasi.
+- [Komplikasi] Apa nama glaukoma akibat protein lensa yang bocor? :: Glaukoma fakolitik.
+- [Komplikasi] Apa risiko katarak kongenital yang terlambat ditangani dokter? :: Ambliopia deprivasi.

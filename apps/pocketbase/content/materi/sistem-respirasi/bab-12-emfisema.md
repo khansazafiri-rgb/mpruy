@@ -38,6 +38,10 @@ Pada CT terlihat area low attenuation kecil tanpa dinding yang jelas di pusat lo
 
 **Jebakan**: 'centrilobular berarti seluruh asinus rusak homogen' SALAH; justru mulai dari pusat lobulus. Pada penyakit campuran lanjut, batas morfologis antar subtipe bisa sulit dikenali.
 
+```visual
+{"jenis":"banding","judul":"Tiga pola emfisema","panel":[{"judul":"Sentriasinar","nilai":["Bronkiolus respiratorius","Merokok","Lobus atas"],"nada":"warn"},{"judul":"Panasinar","nilai":["Seluruh asinus","Defisiensi alfa-1 antitripsin","Lobus bawah"],"nada":"bad"},{"judul":"Paraseptal","nilai":["Bagian distal dekat pleura","Bula, pneumotoraks","Tepi paru"],"nada":"info"}],"baris":["Bagian asinus","Kaitan","Lokasi"]}
+```
+
 ## Panlobular / Panacinar Emphysema
 
 Pada emfisema panlobular, sebagian besar atau SELURUH ASINUS terdampak relatif merata, dari bronkiolus respiratorius hingga alveoli distal. Pola ini sering dikaitkan dengan defisiensi alfa-1 antitripsin berat, dan dapat lebih dominan lobus bawah/basal, tetapi distribusi tidak absolut.
@@ -83,6 +87,10 @@ Paparan asap/partikel mengaktifkan makrofag dan neutrofil sehingga enzim seperti
 ROS dari asap rokok, neutrofil dan mitokondria menyebabkan stres oksidatif, merusak epitel, mengaktifkan jalur inflamasi dan dapat menurunkan aktivitas protektif antiprotease. Ketika protease dominan, septum alveolus rusak, elastisitas paru turun dan terbentuk ruangan udara besar yang tidak efisien.
 
 Model ini menjelaskan mengapa merokok meningkatkan risiko emfisema dan mengapa AATD membuat kerusakan dapat muncul lebih dini. Mekanisme juga mencakup senescence, apoptosis sel, gangguan reparasi serta vascular remodeling; bukan sekadar satu enzim.
+
+```visual
+{"jenis":"alur","judul":"Protease melawan antiprotease","langkah":[{"t":"Asap rokok memanggil neutrofil dan makrofag","nada":"warn"},{"t":"Protease dilepaskan, antiprotease dilemahkan","nada":"warn"},{"t":"Dinding alveolus hancur","nada":"bad"},{"t":"Elastic recoil hilang","d":"Udara terperangkap","nada":"bad"}]}
+```
 
 ## Defisiensi Alfa-1 Antitripsin (AATD): Gen SERPINA1
 
@@ -365,20 +373,6 @@ KASUS 24. Emfisema/PPOK mengalami batuk purulen baru, sesak bertambah, saturasi 
 
 KASUS 25. Pria emfisema sesak mendadak, nyeri pleuritik dan napas kanan menurun. JAWAB: pneumotoraks spontan sekunder harus disingkirkan segera, jangan melabel semua sebagai AECOPD.
 
-## Tabel Perbandingan High-Yield {highyield}
-
-- **Centrilobular**: Definisi/pola — sentral asinus, sering rokok/lobus atas; Petunjuk pemeriksaan — CT low attenuation centrilobular; Jebakan cbt — bukan seluruh asinus.
-- **Panlobular**: Definisi/pola — asinus terdampak difus, sering AATD; Petunjuk pemeriksaan — CT lobus bawah + AAT test pada risiko; Jebakan cbt — bukan otomatis Pi*ZZ.
-- **Paraseptal**: Definisi/pola — distal dekat pleura/fisura; Petunjuk pemeriksaan — CT subpleural, bulla; Jebakan cbt — pneumotoraks adalah komplikasi, bukan definisi.
-- **Emfisema vs PPOK**: Definisi/pola — emfisema struktur, PPOK penyakit obstruktif; Petunjuk pemeriksaan — CT vs FEV1/FVC post-BD <0,70; Jebakan cbt — CT-emphysema bisa tanpa obstruksi.
-- **Air trapping**: Definisi/pola — udara residu meningkat; Petunjuk pemeriksaan — RV/TLC meningkat; Jebakan cbt — bukan alveolus makin efektif.
-- **Hilang recoil**: Definisi/pola — kolaps bronkiolus saat ekspirasi; Petunjuk pemeriksaan — ekspirasi memanjang/hiperinflasi; Jebakan cbt — berbeda dari fibrosis dengan elastic recoil meningkat.
-- **DLCO**: Definisi/pola — transfer gas alveolo-kapiler; Petunjuk pemeriksaan — menurun bila permukaan kapiler rusak; Jebakan cbt — dapat rendah juga pada anemia/PH/fibrosis.
-- **AATD**: Definisi/pola — defisiensi protease inhibitor; Petunjuk pemeriksaan — AAT serum + CRP + genotipe; Jebakan cbt — normal saat inflamasi tidak selalu menyingkirkan.
-- **Endobronchial valve**: Definisi/pola — BLVR untuk target yang sesuai; Petunjuk pemeriksaan — CT, fisura dan ventilasi kolateral; Jebakan cbt — risiko pneumotoraks pascakatup.
-- **LVRS**: Definisi/pola — reseksi bagian sangat rusak; Petunjuk pemeriksaan — upper lobe dominant + kandidat; Jebakan cbt — bukan tindakan untuk semua emfisema.
-- **LTOT**: Definisi/pola — oksigen lama pada hipoksemia berat; Petunjuk pemeriksaan — PaO2/SaO2 sesuai kriteria stabil; Jebakan cbt — sesak saja tidak cukup.
-
 ## Clinical Pearls, Red Flags, dan Kesalahan yang Sering Terjadi
 
 - Emfisema = pembesaran ruang udara distal bronkiolus terminal DENGAN destruksi septum; volume besar tidak berarti pertukaran gas lebih baik.
@@ -401,24 +395,31 @@ KASUS 25. Pria emfisema sesak mendadak, nyeri pleuritik dan napas kanan menurun.
 - SpO2 normal pada istirahat tidak otomatis berarti tidak ada hiperinflasi atau gangguan difusi.
 - Obat inhalasi mengendalikan gejala/eksaserbasi, tidak membangun ulang alveoli yang telah hancur.
 
+## Tabel Perbandingan High-Yield {highyield}
+
+- **Centrilobular**: Definisi/pola — sentral asinus, sering rokok/lobus atas; Petunjuk pemeriksaan — CT low attenuation centrilobular; Jebakan cbt — bukan seluruh asinus.
+- **Panlobular**: Definisi/pola — asinus terdampak difus, sering AATD; Petunjuk pemeriksaan — CT lobus bawah + AAT test pada risiko; Jebakan cbt — bukan otomatis Pi*ZZ.
+- **Paraseptal**: Definisi/pola — distal dekat pleura/fisura; Petunjuk pemeriksaan — CT subpleural, bulla; Jebakan cbt — pneumotoraks adalah komplikasi, bukan definisi.
+- **Emfisema vs PPOK**: Definisi/pola — emfisema struktur, PPOK penyakit obstruktif; Petunjuk pemeriksaan — CT vs FEV1/FVC post-BD <0,70; Jebakan cbt — CT-emphysema bisa tanpa obstruksi.
+- **Air trapping**: Definisi/pola — udara residu meningkat; Petunjuk pemeriksaan — RV/TLC meningkat; Jebakan cbt — bukan alveolus makin efektif.
+- **Hilang recoil**: Definisi/pola — kolaps bronkiolus saat ekspirasi; Petunjuk pemeriksaan — ekspirasi memanjang/hiperinflasi; Jebakan cbt — berbeda dari fibrosis dengan elastic recoil meningkat.
+- **DLCO**: Definisi/pola — transfer gas alveolo-kapiler; Petunjuk pemeriksaan — menurun bila permukaan kapiler rusak; Jebakan cbt — dapat rendah juga pada anemia/PH/fibrosis.
+- **AATD**: Definisi/pola — defisiensi protease inhibitor; Petunjuk pemeriksaan — AAT serum + CRP + genotipe; Jebakan cbt — normal saat inflamasi tidak selalu menyingkirkan.
+- **Endobronchial valve**: Definisi/pola — BLVR untuk target yang sesuai; Petunjuk pemeriksaan — CT, fisura dan ventilasi kolateral; Jebakan cbt — risiko pneumotoraks pascakatup.
+- **LVRS**: Definisi/pola — reseksi bagian sangat rusak; Petunjuk pemeriksaan — upper lobe dominant + kandidat; Jebakan cbt — bukan tindakan untuk semua emfisema.
+- **LTOT**: Definisi/pola — oksigen lama pada hipoksemia berat; Petunjuk pemeriksaan — PaO2/SaO2 sesuai kriteria stabil; Jebakan cbt — sesak saja tidak cukup.
+
 ## Ringkasan 30 Detik dan Transisi bab Edema Paru {highyield}
 
 Emfisema adalah pembesaran permanen ruang udara distal bronkiolus terminal dengan destruksi dinding alveolus. Pola utamanya centrilobular (pusat asinus, sering terkait rokok, dominan atas), panlobular (seluruh asinus, pikirkan AATD, dapat dominan bawah), dan paraseptal (distal dekat pleura/bulla, risiko pneumotoraks). Destruksi septum menurunkan luas difusi dan elastic recoil, menyebabkan kolaps jalan napas kecil saat ekspirasi, air trapping, hiperinflasi dinamis dan DLCO rendah. CXR dapat menunjukkan hiperinflasi dan diafragma mendatar; CT mendeteksi pola kerusakan dan area low attenuation termasuk densitometri <−950 HU, tetapi diagnosis PPOK tetap membutuhkan spirometri pascabronkodilator FEV1/FVC <0,70 pada klinis sesuai. Evaluasi AAT bila indikasi, hentikan rokok/biomassa, optimalkan bronkodilator, rehabilitasi, serta seleksi pasien emfisema berat untuk BLVR/LVRS/bullectomy. Waspadai pneumotoraks dan komplikasi gagal napas.
 
 ## Flashcard {kartu}
 
-- [Paraseptal / Distal Acinar Emphysema] Jelaskan Kaitannya dengan bab Pneumotoraks dalam konteks Paraseptal / Distal Acinar Emphysema. :: Pecahnya struktur udara dekat pleura dapat membuat udara masuk ruang pleura → paru kolaps. Penanganan pneumotoraks akut bergantung stabilitas serta kondisi klinis, tidak hanya jenis emfisema.
-- [Defisiensi Alfa-1 Antitripsin (AATD): Gen SERPINA1] Pada Defisiensi Alfa-1 Antitripsin (AATD): Gen SERPINA1, apa alur diagramnya? :: ASAP ROKOK/PARTIKEL → respons inflamasi makrofag-neutrofil → elastase/MMP/ROS meningkat → destruksi elastin septum alveolus. Kotak bawah menunjukkan AAT normal dapat menghambat neutrophil elastase; bila AAT berkurang karena genetik atau fungsi terganggu, keseimbangan protease–antiprotease semakin buruk.
-- [Terapi Dasar Emfisema: Gunakan Prinsip Gold 2026] Pada Terapi Dasar Emfisema: Gunakan Prinsip Gold 2026, apa terapi nonobatnya? :: Konseling berhenti merokok yang aktif, pengurangan biomassa/debu, vaksinasi sesuai usia dan risiko, rehabilitasi paru, nutrisi, aktivitas bertahap, edukasi teknik inhaler serta penanganan komorbid. Emfisema morfologis irreversibel, tetapi sesak dan kapasitas aktivitas dapat membaik melalui intervensi.
-- [Emfisema] Apa yang perlu diketahui tentang Centrilobular pada Emfisema? :: Definisi/pola — sentral asinus, sering rokok/lobus atas; Petunjuk pemeriksaan — CT low attenuation centrilobular; Jebakan cbt — bukan seluruh asinus
-- [Emfisema] Apa yang perlu diketahui tentang Panlobular pada Emfisema? :: Definisi/pola — asinus terdampak difus, sering AATD; Petunjuk pemeriksaan — CT lobus bawah + AAT test pada risiko; Jebakan cbt — bukan otomatis Pi*ZZ
-- [Emfisema] Apa yang perlu diketahui tentang Paraseptal pada Emfisema? :: Definisi/pola — distal dekat pleura/fisura; Petunjuk pemeriksaan — CT subpleural, bulla; Jebakan cbt — pneumotoraks adalah komplikasi, bukan definisi
-- [Emfisema] Apa yang perlu diketahui tentang Emfisema vs PPOK pada Emfisema? :: Definisi/pola — emfisema struktur, PPOK penyakit obstruktif; Petunjuk pemeriksaan — CT vs FEV1/FVC post-BD <0,70; Jebakan cbt — CT-emphysema bisa tanpa obstruksi
-- [Emfisema] Apa yang perlu diketahui tentang Air trapping pada Emfisema? :: Definisi/pola — udara residu meningkat; Petunjuk pemeriksaan — RV/TLC meningkat; Jebakan cbt — bukan alveolus makin efektif
-- [Emfisema] Apa yang perlu diketahui tentang Hilang recoil pada Emfisema? :: Definisi/pola — kolaps bronkiolus saat ekspirasi; Petunjuk pemeriksaan — ekspirasi memanjang/hiperinflasi; Jebakan cbt — berbeda dari fibrosis dengan elastic recoil meningkat
-- [Emfisema] Apa yang perlu diketahui tentang DLCO pada Emfisema? :: Definisi/pola — transfer gas alveolo-kapiler; Petunjuk pemeriksaan — menurun bila permukaan kapiler rusak; Jebakan cbt — dapat rendah juga pada anemia/PH/fibrosis
-- [Emfisema] Apa yang perlu diketahui tentang AATD pada Emfisema? :: Definisi/pola — defisiensi protease inhibitor; Petunjuk pemeriksaan — AAT serum + CRP + genotipe; Jebakan cbt — normal saat inflamasi tidak selalu menyingkirkan
-- [Emfisema] Apa yang perlu diketahui tentang Endobronchial valve pada Emfisema? :: Definisi/pola — BLVR untuk target yang sesuai; Petunjuk pemeriksaan — CT, fisura dan ventilasi kolateral; Jebakan cbt — risiko pneumotoraks pascakatup
-- [Emfisema] Apa yang perlu diketahui tentang LVRS pada Emfisema? :: Definisi/pola — reseksi bagian sangat rusak; Petunjuk pemeriksaan — upper lobe dominant + kandidat; Jebakan cbt — bukan tindakan untuk semua emfisema
-- [Emfisema] Apa yang perlu diketahui tentang LTOT pada Emfisema? :: Definisi/pola — oksigen lama pada hipoksemia berat; Petunjuk pemeriksaan — PaO2/SaO2 sesuai kriteria stabil; Jebakan cbt — sesak saja tidak cukup
-- [Emfisema] Apa yang dimaksud dengan Emfisema pada Emfisema? :: Pembesaran permanen ruang udara distal bronkiolus terminal dengan destruksi dinding alveolus. Pola utamanya centrilobular (pusat asinus, sering terkait rokok, dominan atas), panlobular (seluruh asinus, pikirkan AATD, dapat dominan bawah), dan paraseptal (distal dekat pleura/bulla, risiko pneumotoraks). Destruksi septum menurunkan luas difusi dan elastic recoil, menyebabkan kolaps jalan napas kecil saat ekspirasi, air trapping, hiperinflasi dinamis dan DLCO rendah. CXR dapat menunjukkan hiperinflasi dan diafragma mendatar; CT mendeteksi pola kerusakan dan area low attenuation termasuk densitometri <−950 HU, tetapi diagnosis PPOK tetap membutuhkan spirometri pascabronkodilator FEV1/FVC <0,70 pada klinis sesuai. Evaluasi AAT bila indikasi, hentikan rokok/biomassa, optimalkan bronkodilator, rehabilitasi, serta seleksi pasien emfisema berat untuk BLVR/LVRS/bullectomy. Waspadai pneumotoraks dan komplikasi gagal napas
+- [Jenis] Jenis emfisema apa yang terkait erat dengan rokok? :: Sentrilobular (lobus atas).
+- [Jenis] Jenis emfisema apa terkait defisiensi alfa-1 antitripsin? :: Panlobular (lobus bawah).
+- [Jenis] Jenis emfisema apa yang dapat menimbulkan pneumotoraks spontan? :: Paraseptal.
+- [Patofisiologi] Apa definisi emfisema menurut perubahan struktur paru seseorang? :: Pelebaran rongga udara akibat rusaknya dinding.
+- [Patofisiologi] Apa mekanisme ketidakseimbangan yang mendasari penyakit emfisema itu? :: Protease berlebih melawan antiprotease.
+- [Patofisiologi] Mengapa kapasitas difusi (DLCO) menurun pada penyakit emfisema? :: Luas permukaan alveolus berkurang.
+- [Diagnosis] Apa beda emfisema dengan istilah PPOK secara diagnostik? :: Emfisema struktural; PPOK dibuktikan spirometri.
+- [Diagnosis] Apa temuan fisik khas paru yang mengalami hiperinflasi? :: Hipersonor dan suara napas melemah.

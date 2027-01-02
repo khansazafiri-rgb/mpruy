@@ -121,6 +121,10 @@ Reversible causes yang harus dicari cepat:
 - Opioid toxicity dengan respiratory depression → airway/ventilation + naloxone sesuai protokol.
 - Malnutrisi/alkohol berisiko defisiensi tiamin → berikan tiamin bila sesuai, tetapi jangan menunda glukosa pada hipoglikemia berat.
 
+```visual
+{"jenis":"alur","judul":"Pendekatan awal pasien tidak sadar","langkah":[{"t":"Jalan napas, napas, sirkulasi","nada":"bad"},{"t":"Gula darah segera","nada":"bad"},{"t":"Antidotum sesuai dugaan","nada":"warn"},{"t":"Nilai GCS, pupil, dan tanda lateralisasi","nada":"info"},{"t":"Pencitraan dan laboratorium","nada":"info"}]}
+```
+
 ## Structural vs Metabolic/Toxic Coma
 
 Pola yang lebih mendukung lesi struktural:
@@ -170,6 +174,10 @@ Bilateral symmetric reactive pupils:
 **SAFETY PEARL**: Anisokoria baru + penurunan GCS = emergency sampai terbukti sebaliknya.
 
 ![Ilustrasi pendukung: Pemeriksaan Pupil](https://lh3.googleusercontent.com/d/1A5FkWX_05kfMsePG1iovOI2Ao6n2YPVY)
+
+```visual
+{"jenis":"pasangan","judul":"Pupil pada koma","pasangan":[{"a":"Pinpoint","b":"Opioid atau lesi pons"},{"a":"Satu pupil lebar tidak reaktif","b":"Herniasi menekan saraf III"},{"a":"Keduanya lebar tidak reaktif","b":"Cedera berat atau obat tertentu"},{"a":"Kecil reaktif","b":"Sering metabolik"}]}
+```
 
 ## Eye Movements & Brainstem Reflexes
 
@@ -369,27 +377,6 @@ Menurut consensus practice guideline AAN/AAP/CNS/SCCM 2023, penentuan BD/DNC mem
 > [!highyield] EXAM PEARL
 > “Pasien koma, pupil tidak reaktif” belum cukup untuk menyatakan brain death. Jangan menyamakan coma, vegetative/unresponsive wakefulness state, locked-in syndrome, dan BD/DNC.
 
-## Pattern Recognition — 18 Vignette High-Yield {highyield}
-
-1. Pasien diabetes berkeringat, tremor, lalu bingung/tidak responsif → cek bedside glucose segera; hipoglikemia adalah reversible emergency.
-2. Pasien tidak sadar, RR 6/menit, pupil pinpoint → opioid toxicity sangat mungkin; airway/ventilation adalah prioritas bersama naloxone sesuai protokol.
-3. Demam + nyeri kepala + kaku kuduk + penurunan kesadaran → meningitis sampai terbukti sebaliknya.
-4. Demam + perubahan perilaku + kejang → encephalitis, terutama HSV dalam differential.
-5. Trauma kepala + sempat lucid + kemudian GCS turun + pupil unilateral melebar → pikirkan expanding mass/EDH dengan uncal herniation.
-6. Thunderclap headache lalu sinkop/koma → SAH.
-7. Hemiparesis mendadak + muntah + GCS turun pada hipertensi berat → pikirkan ICH.
-8. Pasien tetap tidak sadar setelah convulsive seizure berhenti → bedakan postictal berkepanjangan dari nonconvulsive status; pertimbangkan EEG.
-9. Sirosis + kebingungan + asterixis → hepatic encephalopathy.
-10. Gagal ginjal berat + confusion + myoclonus → uremic encephalopathy.
-11. Natrium sangat rendah + kejang + koma → symptomatic severe hyponatremia adalah emergency.
-12. Beberapa anggota keluarga sakit kepala dan bingung di ruang tertutup → carbon monoxide poisoning.
-13. Pasien tampak “koma” tetapi dapat berkedip/gerakkan mata vertikal sesuai perintah, quadriplegia → locked-in syndrome.
-14. Pupil sangat kecil + koma tetapi ada focal brainstem signs tanpa konteks opioid → pertimbangkan lesi pontin.
-15. Sakit kepala progresif + muntah + papiledema + GCS turun → raised ICP/mass effect; jangan blind LP.
-16. Pasien tidak bicara tetapi mengikuti perintah nonverbal dan sadar → jangan salah menilai aphasia sebagai coma.
-17. Pasien terintubasi → verbal GCS tidak dapat dinilai normal; dokumentasikan modifier/not testable.
-18. Koma + hilangnya beberapa brainstem reflexes → bukan otomatis BD/DNC; pastikan prerequisites dan evaluasi formal.
-
 ## Exam Traps
 
 - Tidak bicara ≠ tidak sadar: pikir aphasia, intubasi, locked-in.
@@ -445,6 +432,27 @@ Menurut consensus practice guideline AAN/AAP/CNS/SCCM 2023, penentuan BD/DNC mem
 34. Cegah secondary brain injury: hindari hypoxia dan hypotension.
 35. Serial neurologic examination/trend sering lebih informatif daripada satu GCS terisolasi.
 
+## Pattern Recognition — 18 Vignette High-Yield {highyield}
+
+1. Pasien diabetes berkeringat, tremor, lalu bingung/tidak responsif → cek bedside glucose segera; hipoglikemia adalah reversible emergency.
+2. Pasien tidak sadar, RR 6/menit, pupil pinpoint → opioid toxicity sangat mungkin; airway/ventilation adalah prioritas bersama naloxone sesuai protokol.
+3. Demam + nyeri kepala + kaku kuduk + penurunan kesadaran → meningitis sampai terbukti sebaliknya.
+4. Demam + perubahan perilaku + kejang → encephalitis, terutama HSV dalam differential.
+5. Trauma kepala + sempat lucid + kemudian GCS turun + pupil unilateral melebar → pikirkan expanding mass/EDH dengan uncal herniation.
+6. Thunderclap headache lalu sinkop/koma → SAH.
+7. Hemiparesis mendadak + muntah + GCS turun pada hipertensi berat → pikirkan ICH.
+8. Pasien tetap tidak sadar setelah convulsive seizure berhenti → bedakan postictal berkepanjangan dari nonconvulsive status; pertimbangkan EEG.
+9. Sirosis + kebingungan + asterixis → hepatic encephalopathy.
+10. Gagal ginjal berat + confusion + myoclonus → uremic encephalopathy.
+11. Natrium sangat rendah + kejang + koma → symptomatic severe hyponatremia adalah emergency.
+12. Beberapa anggota keluarga sakit kepala dan bingung di ruang tertutup → carbon monoxide poisoning.
+13. Pasien tampak “koma” tetapi dapat berkedip/gerakkan mata vertikal sesuai perintah, quadriplegia → locked-in syndrome.
+14. Pupil sangat kecil + koma tetapi ada focal brainstem signs tanpa konteks opioid → pertimbangkan lesi pontin.
+15. Sakit kepala progresif + muntah + papiledema + GCS turun → raised ICP/mass effect; jangan blind LP.
+16. Pasien tidak bicara tetapi mengikuti perintah nonverbal dan sadar → jangan salah menilai aphasia sebagai coma.
+17. Pasien terintubasi → verbal GCS tidak dapat dinilai normal; dokumentasikan modifier/not testable.
+18. Koma + hilangnya beberapa brainstem reflexes → bukan otomatis BD/DNC; pastikan prerequisites dan evaluasi formal.
+
 ## Ringkasan 30 Detik — bab ini {highyield}
 
 - Consciousness = arousal (ARAS) + awareness (bilateral cortex).
@@ -458,80 +466,11 @@ Menurut consensus practice guideline AAN/AAP/CNS/SCCM 2023, penentuan BD/DNC mem
 
 ## Flashcard {kartu}
 
-- [Spektrum Penurunan Kesadaran] Apa yang dimaksud dengan Alert pada Spektrum Penurunan Kesadaran? :: Terjaga dan berinteraksi normal.
-- [Spektrum Penurunan Kesadaran] Apa yang dimaksud dengan Drowsy/somnolent pada Spektrum Penurunan Kesadaran? :: Mudah tertidur tetapi mudah dibangunkan.
-- [Spektrum Penurunan Kesadaran] Apa yang dimaksud dengan Obtunded pada Spektrum Penurunan Kesadaran? :: Membutuhkan stimulasi lebih kuat dan respons melambat.
-- [Spektrum Penurunan Kesadaran] Apa yang dimaksud dengan Stupor pada Spektrum Penurunan Kesadaran? :: Hanya merespons stimulasi kuat/repetitif.
-- [Spektrum Penurunan Kesadaran] Apa yang dimaksud dengan Coma pada Spektrum Penurunan Kesadaran? :: Tidak dapat dibangunkan dan tidak menunjukkan respons bermakna terhadap lingkungan.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan E4 pada AVPU & Glasgow Coma Scale? :: Membuka mata spontan.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan E3 pada AVPU & Glasgow Coma Scale? :: Membuka mata terhadap suara.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan E2 pada AVPU & Glasgow Coma Scale? :: Membuka mata terhadap tekanan/nyeri.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan V4 pada AVPU & Glasgow Coma Scale? :: Confused conversation.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan V3 pada AVPU & Glasgow Coma Scale? :: Inappropriate words.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan V2 pada AVPU & Glasgow Coma Scale? :: Incomprehensible sounds.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan V1 pada AVPU & Glasgow Coma Scale? :: Tidak ada respons verbal.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan M5 pada AVPU & Glasgow Coma Scale? :: Melokalisasi stimulus nyeri.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan M4 pada AVPU & Glasgow Coma Scale? :: Withdraw terhadap nyeri.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan M3 pada AVPU & Glasgow Coma Scale? :: Abnormal flexion/decorticate.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan M2 pada AVPU & Glasgow Coma Scale? :: Extension/decerebrate.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan M1 pada AVPU & Glasgow Coma Scale? :: Tidak ada respons motorik.
-- [AVPU & Glasgow Coma Scale] Apa yang dimaksud dengan SAFETY PEARL pada AVPU & Glasgow Coma Scale? :: GCS ≤8 adalah red flag klasik untuk gangguan kesadaran berat dan risiko proteksi airway, tetapi keputusan airway tidak boleh hanya bergantung pada satu angka. Nilai refleks protektif, ventilasi, oksigenasi, trajectory, dan etiologi.
-- [Pemeriksaan Pupil] Apa yang dimaksud dengan SAFETY PEARL pada Pemeriksaan Pupil (Penurunan Kesadaran & Koma)? :: Anisokoria baru + penurunan GCS = emergency sampai terbukti sebaliknya.
-- [Penurunan Kesadaran & Koma] Apa jawaban atau kesimpulan untuk petunjuk berikut: Pasien diabetes berkeringat, tremor, lalu bingung/tidak responsif pada Penurunan Kesadaran & Koma? :: Cek bedside glucose segera; hipoglikemia adalah reversible emergency
-- [Penurunan Kesadaran & Koma] Apa jawaban atau kesimpulan untuk petunjuk berikut: Pasien tidak sadar, RR 6/menit, pupil pinpoint pada Penurunan Kesadaran & Koma? :: Opioid toxicity sangat mungkin; airway/ventilation adalah prioritas bersama naloxone sesuai protokol
-- [Penurunan Kesadaran & Koma] Apa jawaban atau kesimpulan untuk petunjuk berikut: Demam + perubahan perilaku + kejang pada Penurunan Kesadaran & Koma? :: Encephalitis, terutama HSV dalam differential
-- [Penurunan Kesadaran & Koma] Apa jawaban atau kesimpulan untuk petunjuk berikut: Pasien tetap tidak sadar setelah convulsive seizure berhenti pada Penurunan Kesadaran & Koma? :: Bedakan postictal berkepanjangan dari nonconvulsive status; pertimbangkan EEG
-- [Penurunan Kesadaran & Koma] Apa jawaban atau kesimpulan untuk petunjuk berikut: Sirosis + kebingungan + asterixis pada Penurunan Kesadaran & Koma? :: Hepatic encephalopathy
-- [Penurunan Kesadaran & Koma] Apa jawaban atau kesimpulan untuk petunjuk berikut: Gagal ginjal berat + confusion + myoclonus pada Penurunan Kesadaran & Koma? :: Uremic encephalopathy
-- [Penurunan Kesadaran & Koma] Apa jawaban atau kesimpulan untuk petunjuk berikut: Natrium sangat rendah + kejang + koma pada Penurunan Kesadaran & Koma? :: Symptomatic severe hyponatremia adalah emergency
-- [Penurunan Kesadaran & Koma] Apa jawaban atau kesimpulan untuk petunjuk berikut: Pasien tidak bicara tetapi mengikuti perintah nonverbal dan sadar pada Penurunan Kesadaran & Koma? :: Jangan salah menilai aphasia sebagai coma
-- [Penurunan Kesadaran & Koma] Apa yang perlu diingat tentang Pasien terintubasi pada Penurunan Kesadaran & Koma? :: Verbal GCS tidak dapat dinilai normal; dokumentasikan modifier/not testable
-- [Penurunan Kesadaran & Koma] Apa jawaban atau kesimpulan untuk petunjuk berikut: Koma + hilangnya beberapa brainstem reflexes pada Penurunan Kesadaran & Koma? :: Bukan otomatis BD/DNC; pastikan prerequisites dan evaluasi formal
-- [Penurunan Kesadaran & Koma] Apa yang dimaksud dengan Consciousness pada Penurunan Kesadaran & Koma? :: Arousal (ARAS) + awareness (bilateral cortex)
-- [Penurunan Kesadaran & Koma] Apa yang dimaksud dengan Anisokoria/fixed dilated pupil + falling GCS pada Penurunan Kesadaran & Koma? :: Herniation emergency
-- [Penurunan Kesadaran & Koma] Apa jawaban atau kesimpulan untuk petunjuk berikut: Tidak pulih setelah kejang pada Penurunan Kesadaran & Koma? :: Pikir nonconvulsive status dan EEG
-- [Pendekatan Awal ABCDE] Sebutkan hal-hal penting tentang Reversible causes yang harus dicari cepat pada Pendekatan Awal ABCDE. :: • Hipoglikemia → cek glukosa dan koreksi segera
-  • Hipoksia/hiperkapnia → koreksi oksigenasi/ventilasi
-  • Opioid toxicity dengan respiratory depression → airway/ventilation + naloxone sesuai protokol
-  • Malnutrisi/alkohol berisiko defisiensi tiamin → berikan tiamin bila sesuai, tetapi jangan menunda glukosa pada hipoglikemia berat
-- [Structural vs Metabolic/Toxic Coma] Sebutkan pola yang lebih mendukung lesi struktural pada Structural vs Metabolic/Toxic Coma. :: • Defisit neurologis fokal
-  • Anisokoria atau pupil asimetris
-  • Gaze deviation
-  • Respons motorik/posturing asimetris
-  • Kejang fokal
-  • Tanda peningkatan tekanan intrakranial
-  • Onset neurologis fokal yang jelas
-- [Structural vs Metabolic/Toxic Coma] Sebutkan pola yang lebih mendukung metabolik/toksik pada Structural vs Metabolic/Toxic Coma. :: • Disfungsi global relatif simetris
-  • Tidak ada lateralizing sign yang konsisten
-  • Pupil sering simetris dan reaktif, walaupun toxidrome tertentu dapat menyebabkan miosis atau midriasis
-  • Asterixis, multifocal myoclonus, atau tremor dapat muncul
-- [Pemeriksaan Pupil] Sebutkan hal-hal penting tentang Unilateral fixed dilated pupil pada Pemeriksaan Pupil (Penurunan Kesadaran & Koma). :: • Sangat mengkhawatirkan kompresi nervus III/uncal herniation bila disertai penurunan kesadaran
-  • Differential lain termasuk trauma okular atau efek obat/topikal, tetapi herniasi harus diprioritaskan pada pasien neurologis yang memburuk
-- [Pemeriksaan Pupil] Sebutkan hal-hal penting tentang Pinpoint pupils pada Pemeriksaan Pupil (Penurunan Kesadaran & Koma). :: • Opioid toxicity: terutama bila disertai respiratory depression
-  • Lesi pontin juga dapat menyebabkan pupil kecil; cari tanda batang otak lain
-- [Pemeriksaan Penunjang: Pilih Berdasarkan Clue] Sebutkan hal-hal penting tentang Lumbar puncture pada Pemeriksaan Penunjang: Pilih Berdasarkan Clue (Penurunan Kesadaran & Koma). :: • Dipertimbangkan pada dugaan meningitis/encephalitis bila aman
-  • Jangan melakukan LP secara buta bila ada red flags mass effect/raised ICP seperti papiledema, focal deficit tertentu, atau penurunan kesadaran berat yang belum dievaluasi
-- [Herniasi Serebri — NEUROLOGIC EMERGENCY] Sebutkan hal-hal penting tentang Uncal herniation pada Herniasi Serebri — NEUROLOGIC EMERGENCY (Penurunan Kesadaran & Koma). :: • Penurunan kesadaran
-  • Pupil ipsilateral melebar/fiks akibat kompresi CN III
-  • Dapat muncul hemiparesis kontralateral
-  • Memerlukan tindakan emergen untuk mengendalikan ICP dan penyebab mass effect
-- [Herniasi Serebri — NEUROLOGIC EMERGENCY] Sebutkan hal-hal penting tentang Central transtentorial herniation pada Herniasi Serebri — NEUROLOGIC EMERGENCY. :: • Penurunan kesadaran progresif
-  • Perubahan pupil
-  • Pola respirasi abnormal
-  • Decorticate yang dapat berkembang menjadi decerebrate dalam pola klasik
-- [Herniasi Serebri — NEUROLOGIC EMERGENCY] Sebutkan hal-hal penting tentang Tonsillar herniation pada Herniasi Serebri — NEUROLOGIC EMERGENCY (Penurunan Kesadaran & Koma). :: • Cerebellar tonsils terdorong melalui foramen magnum
-  • Menekan medula → gangguan respirasi dan kardiovaskular yang mengancam nyawa
-  • Posterior fossa mass sangat berbahaya karena ruang yang sempit
-- [Herniasi Serebri — NEUROLOGIC EMERGENCY] Sebutkan prinsip awal bila herniasi dicurigai pada Herniasi Serebri — NEUROLOGIC EMERGENCY. :: • ABC dan cegah hipoksia/hipotensi
-  • Elevasi kepala sekitar 30° bila tidak kontraindikasi
-  • Posisi leher netral untuk membantu venous drainage
-  • Hyperosmolar therapy dan airway/ventilation sesuai protokol neurocritical/emergency
-  • Konsultasi neurosurgery/neurocritical care segera dan terapi penyebab definitif
-- [Mimics & Disorders of Consciousness] Sebutkan hal-hal penting tentang Locked-in syndrome pada Mimics & Disorders of Consciousness (Penurunan Kesadaran & Koma). :: • Awareness dipertahankan
-  • Quadriplegia + anarthria
-  • Vertical eye movement dan blinking klasiknya masih dapat dipakai untuk komunikasi
-  • Sering terkait lesi ventral pons, misalnya basilar artery occlusion
-- [Konsep Dasar Kesadaran] Apa poin high-yield (pearl) tentang Konsep Dasar Kesadaran? :: “Tidak bisa bicara” atau “tidak bisa bergerak” tidak otomatis berarti tidak sadar. Aphasia, intubasi, locked-in syndrome, atau paralisis neuromuskular dapat menurunkan respons tanpa menghilangkan awareness.
-- [Structural vs Metabolic/Toxic Coma] Apa jebakan yang sering muncul pada soal tentang Structural vs Metabolic/Toxic Coma? :: Pola ini bukan hukum absolut. Gangguan metabolik dapat memberikan temuan fokal sementara, sedangkan lesi struktural dapat tampak simetris.
-- [Eye Movements & Brainstem Reflexes] Apa jebakan yang sering muncul pada soal tentang Eye Movements & Brainstem Reflexes? :: Hilangnya refleks batang otak pada pasien koma tidak otomatis sama dengan brain death. BD/DNC memiliki prasyarat dan prosedur formal tersendiri.
-- [Brain Death / Death by Neurologic Criteria — GUIDELINE UPDATE] Apa poin high-yield (pearl) tentang Brain Death / Death by Neurologic Criteria — GUIDELINE UPDATE? :: “Pasien koma, pupil tidak reaktif” belum cukup untuk menyatakan brain death. Jangan menyamakan coma, vegetative/unresponsive wakefulness state, locked-in syndrome, dan BD/DNC.
+- [Pendekatan] Apa pemeriksaan bedside pertama pada pasien tidak sadar? :: Gula darah sewaktu.
+- [Pendekatan] Apa prioritas pertama pada pasien dengan penurunan kesadaran? :: Jalan napas, pernapasan, sirkulasi.
+- [Pendekatan] Sebutkan kelompok penyebab utama terjadinya suatu keadaan koma. :: Struktural, metabolik, toksik, infeksi.
+- [Petunjuk klinis] Apa arti pupil pinpoint dengan napas sangat lambat? :: Intoksikasi opioid.
+- [Petunjuk klinis] Apa arti satu pupil melebar pada pasien koma? :: Herniasi menekan saraf III.
+- [Petunjuk klinis] Apa pola khas pada perdarahan epidural setelah trauma? :: Lucid interval lalu kesadaran turun.
+- [Petunjuk klinis] Apa arti trias Cushing pada pasien dengan trauma? :: Tekanan intrakranial naik: hipertensi, bradikardia, napas ireguler.
+- [Petunjuk klinis] Demam dengan kaku kuduk dan bingung mengarah apa? :: Meningitis.

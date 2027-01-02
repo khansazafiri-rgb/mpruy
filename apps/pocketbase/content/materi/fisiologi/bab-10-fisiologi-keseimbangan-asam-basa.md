@@ -20,6 +20,8 @@ pH naik = H⁺ turun = lebih basa.
 
 Rentang pH arterial normal sekitar 7.35–7.45.
 
+![Skala pH beserta contoh cairan.](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/216_pH_Scale-01.jpg/960px-216_pH_Scale-01.jpg "216 pH Scale-01, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Acidemia vs Acidosis
 
 Acidemia = pH darah <7.35.
@@ -136,6 +138,10 @@ Dipakai mengelompokkan metabolic acidosis.
 
 **Normal AG**: sering akibat kehilangan HCO₃⁻ dengan compensatory Cl⁻ retention.
 
+```visual
+{"jenis":"kalkulator","judul":"Anion gap","input":[{"k":"n","l":"Natrium","v":140,"u":"mEq/L"},{"k":"c","l":"Klorida","v":104,"u":"mEq/L"},{"k":"h","l":"Bikarbonat","v":12,"u":"mEq/L"}],"langkah":[{"k":"g","l":"Anion gap","f":"n-c-h","u":"mEq/L"}],"hasil":{"l":"Tafsiran","f":"g > 12 ? 'Anion gap tinggi' : 'Anion gap normal'","catatan":"Rujukan sekitar 8–12 tanpa kalium; tergantung laboratorium."},"contoh":[{"nama":"Ketoasidosis","nilai":{"n":135,"c":100,"h":8}},{"nama":"Diare","nilai":{"n":140,"c":116,"h":14}}]}
+```
+
 ## High Anion Gap Metabolic Acidosis
 
 Contoh penting:
@@ -190,6 +196,10 @@ Kompensasi berupa hypoventilation, tetapi dibatasi risiko hypoxemia.
 **Langkah 4**: bila metabolic acidosis → hitung anion gap.
 
 **Langkah 5**: bila perlu cari mixed disorder.
+
+```visual
+{"jenis":"pohon","judul":"Membaca gas darah","simpul":{"p":{"tanya":"pH?","opsi":[{"t":"Rendah","ke":"a"},{"t":"Tinggi","ke":"b"}]},"a":{"tanya":"Yang searah dengan asidosis?","opsi":[{"t":"PaCO2 tinggi","ke":"ra"},{"t":"HCO3 rendah","ke":"ma"}]},"b":{"tanya":"Yang searah dengan alkalosis?","opsi":[{"t":"PaCO2 rendah","ke":"rb"},{"t":"HCO3 tinggi","ke":"mb"}]},"ra":{"hasil":"Asidosis respiratorik","alasan":"Ventilasi kurang","nada":"warn"},"ma":{"hasil":"Asidosis metabolik","alasan":"Hitung anion gap","nada":"bad"},"rb":{"hasil":"Alkalosis respiratorik","alasan":"Ventilasi berlebih","nada":"info"},"mb":{"hasil":"Alkalosis metabolik","alasan":"Muntah atau diuretik","nada":"info"}},"labelHasil":"Gangguan primer","mulai":"p"}
+```
 
 ## Shortcut Arah PaCO₂ dan HCO₃⁻
 
@@ -258,20 +268,6 @@ Pada emphysema, elastic recoil menurun dan compliance dapat meningkat.
 
 Pada COPD berat, chronic CO₂ retention dapat menghasilkan compensated respiratory acidosis.
 
-## Exam Traps Respirasi
-
-- Inspirasi tenang aktif; ekspirasi tenang terutama pasif.
-- Pip normal lebih negatif daripada Palv.
-- Surfactant menurunkan surface tension dan meningkatkan compliance.
-- FEV₁/FVC turun pada pola obstruktif.
-- RV tidak dapat diukur langsung dengan spirometri sederhana.
-- Minute ventilation ≠ alveolar ventilation.
-- CO₂ jauh lebih soluble daripada O₂.
-- Apex memiliki V/Q lebih tinggi daripada basis.
-- Hypoxia alveolar → pulmonary vasoconstriction, bukan vasodilation.
-- Sebagian besar O₂ terikat Hb; sebagian besar CO₂ dibawa sebagai HCO₃⁻.
-- Right shift = O₂ lebih mudah dilepas ke jaringan.
-
 ## Exam Traps Asam-Basa
 
 - pH rendah disebut acidemia; acidosis adalah proses.
@@ -284,72 +280,62 @@ Pada COPD berat, chronic CO₂ retention dapat menghasilkan compensated respirat
 - Anion gap terutama dipakai pada metabolic acidosis.
 - Vomiting cenderung metabolic alkalosis; diarrhea cenderung metabolic acidosis.
 
-## Master Flow Respirasi
-
-Udara masuk → alveolar ventilation → PAO₂/PaCO₂ ditentukan → diffusion across membrane → matching dengan pulmonary perfusion → Hb loading/unloading → O₂ ke jaringan & CO₂ kembali ke paru → chemoreceptor + respiratory center menyesuaikan ventilation.
-
 ## Master Flow Asam-Basa
 
 Acid/base disturbance → chemical buffer segera → paru mengubah PaCO₂ dalam menit → ginjal mengubah H⁺ excretion dan HCO₃⁻ dalam jam-hari → pH mendekati rentang fisiologis.
 
-## Ringkasan Super High-Yield {highyield}
+## Aturan Kompensasi (Hitungan Cepat)
 
-- Inspirasi: diaphragm contract → Pip makin negatif → Palv turun → udara masuk.
-- Ekspirasi tenang: elastic recoil → Palv naik → udara keluar.
-- Compliance = ΔV/ΔP.
-- Surfactant ↓ surface tension, ↑ compliance, ↓ atelectasis.
-- V̇E = TV × RR.
-- V̇A = (TV − VD) × RR.
-- PaCO₂ berbanding terbalik dengan alveolar ventilation.
-- Obstruktif → FEV₁/FVC ↓.
-- Restriktif → volumes ↓, rasio biasanya normal/↑.
-- V/Q rendah → shunt-like.
-- V/Q tinggi → dead-space-like.
-- Hypoxic pulmonary vasoconstriction mengalihkan perfusion ke alveoli yang lebih baik.
-- O₂ mayoritas terikat Hb.
-- CO₂ mayoritas sebagai HCO₃⁻.
-- Bohr effect membantu O₂ unloading di jaringan.
-- Haldane effect membantu CO₂ transport/unloading.
-- pH normal arterial ≈ 7.35–7.45.
-- Respiratory acidosis: PaCO₂ ↑.
-- Respiratory alkalosis: PaCO₂ ↓.
-- Metabolic acidosis: HCO₃⁻ ↓.
-- Metabolic alkalosis: HCO₃⁻ ↑.
+- **Asidosis metabolik**: PaCO2 harapan = 1,5 × HCO3− + 8 (± 2). HCO3− 12 → PaCO2 24–28.
+- **Alkalosis metabolik**: PaCO2 naik sekitar 0,7 mmHg tiap kenaikan HCO3− 1 mEq/L.
+- **Asidosis respiratorik**: tiap PaCO2 naik 10, HCO3− naik sekitar 1 (akut) atau 3–4 (kronik).
+- **Alkalosis respiratorik**: tiap PaCO2 turun 10, HCO3− turun sekitar 2 (akut) atau 4–5 (kronik).
 
-**ABG**: pH → PaCO₂/HCO₃⁻ → compensation → anion gap → mixed disorder.
+Hasil yang jauh dari angka harapan berarti ada gangguan kedua. Contoh: HCO3− 12 dengan PaCO2 40 menandakan tambahan asidosis respiratorik; PaCO2 18 menandakan tambahan alkalosis respiratorik. **Anion gap** contoh: 140 − (104 + 12) = 24 (tinggi).
+
+## Buffer dan Waktu Respons
+
+- ECF: **bikarbonat** (paling penting; asam kuat mula-mula dibuffer di sini). Intrasel: **protein dan fosfat**; di darah juga **hemoglobin**.
+- Pada asidosis respiratorik akut, kenaikan HCO3− berasal dari buffer nonbikarbonat intrasel.
+- Respons napas dimulai sekitar **3–12 menit** setelah asam bertambah; misalnya pH yang cenderung jatuh ke 7,0 tertahan di 7,2–7,3. Ginjal butuh beberapa hari untuk maksimal.
+
+## Peran Ginjal Lebih Rinci
+
+- Sekitar 4.320 mEq HCO3− difiltrasi per hari dan hampir seluruhnya direabsorpsi.
+- **Sel interkalasi alfa**: sekresi H+, kembalikan HCO3−. **Beta**: sekresi HCO3−.
+- H+ dibuang terikat **fosfat** (asam tertitrasi) atau sebagai **amonium** (dari glutamin di tubulus proksimal; meningkat besar saat asidosis kronik).
+
+## Penyebab dan Terapi yang Sering Diuji
+
+- **RTA distal (tipe 1)**: sekresi H+ distal terganggu. **RTA proksimal (tipe 2)**: reabsorpsi HCO3− terganggu. **Hipoaldosteronisme**: ekskresi H+ dan K+ berkurang. **Asetazolamid**: asidosis metabolik.
+- **Muntah**: kehilangan H+ lambung sambil HCO3− masuk darah. Alkalosis yang responsif klorida (muntah, diuretik) diperbaiki dengan **NaCl** (volume dan Cl−) dan **KCl** (hipokalemia mempertahankan alkalosis).
+
+## Ringkasan High-Yield {highyield}
+
+- pH arteri normal 7,35–7,45; ditentukan rasio HCO3− terhadap PaCO2.
+- Buffer (detik) → paru (menit) → ginjal (hari).
+- Respiratorik: pH dan PaCO2 berlawanan arah. Metabolik: pH dan HCO3− searah.
+- Asidosis metabolik: hitung anion gap, cek rumus Winter.
+- Kompensasi tidak membuat pH melewati normal.
 
 ## Flashcard {kartu}
 
-- [Definisi Asam dan Basa] Apa yang dimaksud dengan Menurut Brønsted-Lowry pada Definisi Asam dan Basa? :: Asam = proton donor.
-- [Anion Gap] Jelaskan Anion gap (Fisiologi Keseimbangan Asam-Basa). :: AG = Na⁺ − (Cl⁻ + HCO₃⁻).
-- [Anion Gap] Apa yang dimaksud dengan High AG pada Anion Gap (Fisiologi Keseimbangan Asam-Basa)? :: Ada unmeasured anions meningkat.
-- [Anion Gap] Apa yang dimaksud dengan Normal AG pada Anion Gap (Fisiologi Keseimbangan Asam-Basa)? :: Sering akibat kehilangan HCO₃⁻ dengan compensatory Cl⁻ retention.
-- [Shortcut Arah PaCO₂ dan HCO₃⁻] Apa yang dimaksud dengan Respiratory pada Shortcut Arah PaCO₂ dan HCO₃⁻? :: PH dan PaCO₂ bergerak berlawanan arah sebagai perubahan primer.
-- [Shortcut Arah PaCO₂ dan HCO₃⁻] Apa yang dimaksud dengan Metabolic pada Shortcut Arah PaCO₂ dan HCO₃⁻? :: PH dan HCO₃⁻ bergerak searah sebagai perubahan primer.
-- [Clinical Pattern: Hypoventilation] Jelaskan Hypoventilation pada Clinical Pattern: Hypoventilation (Fisiologi Keseimbangan Asam-Basa). :: Alveolar ventilation ↓ → PaCO₂ ↑ → respiratory acidosis.
-- [Clinical Pattern: Hyperventilation] Jelaskan Hyperventilation pada Clinical Pattern: Hyperventilation (Fisiologi Keseimbangan Asam-Basa). :: Alveolar ventilation ↑ → PaCO₂ ↓ → respiratory alkalosis.
-- [Clinical Pattern: Pulmonary Embolism] Jelaskan Pulmonary embolism pada Clinical Pattern: Pulmonary Embolism (Fisiologi Keseimbangan Asam-Basa). :: Perfusion pada sebagian unit ↓ → V/Q tinggi / dead-space effect.
-- [Fisiologi Keseimbangan Asam-Basa] Apa yang perlu diketahui tentang Inspirasi pada Fisiologi Keseimbangan Asam-Basa? :: Diaphragm contract → Pip makin negatif → Palv turun → udara masuk
-- [Fisiologi Keseimbangan Asam-Basa] Apa yang perlu diketahui tentang Ekspirasi tenang pada Fisiologi Keseimbangan Asam-Basa? :: Elastic recoil → Palv naik → udara keluar
-- [Fisiologi Keseimbangan Asam-Basa] Apa yang dimaksud dengan V̇E pada Fisiologi Keseimbangan Asam-Basa? :: TV × RR
-- [Fisiologi Keseimbangan Asam-Basa] Apa yang dimaksud dengan V̇A pada Fisiologi Keseimbangan Asam-Basa? :: (TV − VD) × RR
-- [Fisiologi Keseimbangan Asam-Basa] Apa yang perlu diingat tentang Obstruktif pada Fisiologi Keseimbangan Asam-Basa? :: FEV₁/FVC ↓
-- [Fisiologi Keseimbangan Asam-Basa] Apa yang perlu diingat tentang Restriktif pada Fisiologi Keseimbangan Asam-Basa? :: Volumes ↓, rasio biasanya normal/↑
-- [Fisiologi Keseimbangan Asam-Basa] Apa yang perlu diingat tentang V/Q rendah pada Fisiologi Keseimbangan Asam-Basa? :: Shunt-like
-- [Fisiologi Keseimbangan Asam-Basa] Apa yang perlu diingat tentang V/Q tinggi pada Fisiologi Keseimbangan Asam-Basa? :: Dead-space-like
-- [Fisiologi Keseimbangan Asam-Basa] Apa yang perlu diketahui tentang ABG pada Fisiologi Keseimbangan Asam-Basa? :: PH → PaCO₂/HCO₃⁻ → compensation → anion gap → mixed disorder
-- [Sistem Buffer] Sebutkan buffer utama pada Sistem Buffer (Fisiologi Keseimbangan Asam-Basa). :: • Bicarbonate
-  • Protein/hemoglobin
-  • Phosphate
-  • Buffer tulang pada konteks kronik
-- [Tiga Lapis Regulasi pH] Sebutkan urutan atau langkah pada Tiga Lapis Regulasi pH? :: • Chemical buffers → detik
-  • Respiratory compensation → menit
-  • Renal compensation → jam hingga hari
-- [Metabolic Acidosis] Sebutkan hal-hal penting tentang HCO₃⁻ turun akibat pada Metabolic Acidosis (Fisiologi Keseimbangan Asam-Basa). :: • Penambahan asam
-  • Kehilangan bicarbonate
-  • Gangguan renal acid excretion
-- [High Anion Gap Metabolic Acidosis] Sebutkan contoh penting pada High Anion Gap Metabolic Acidosis. :: • Lactic acidosis
-  • Ketoacidosis
-  • Renal failure/uremia
-  • Toxins tertentu
-- [Shortcut Arah PaCO₂ dan HCO₃⁻] Bagaimana cara mengingat Shortcut Arah PaCO₂ dan HCO₃⁻? :: ROME = Respiratory Opposite, Metabolic Equal.
+- [Dasar] Berapa rentang normal pH darah arteri manusia? :: 7,35 sampai 7,45.
+- [Dasar] Apa beda istilah asidemia dengan asidosis darah? :: Asidemia: pH rendah; asidosis: proses yang menurunkannya.
+- [Dasar] Apa dapar utama pada cairan ekstrasel tubuh? :: Sistem bikarbonat-asam karbonat.
+- [Dasar] Sebutkan tiga lapis pertahanan pH dan kecepatannya. :: Buffer (detik), paru (menit), ginjal (hari).
+- [Gangguan primer] Apa perubahan primer pada asidosis respiratorik akut? :: PaCO2 naik akibat hipoventilasi.
+- [Gangguan primer] Apa perubahan primer pada alkalosis metabolik seseorang? :: HCO3- naik.
+- [Gangguan primer] Sebutkan penyebab asidosis metabolik anion gap tinggi. :: Laktat, ketoasidosis, gagal ginjal, dan toksin.
+- [Gangguan primer] Mengapa diare menyebabkan asidosis metabolik hiperkloremik? :: HCO3- hilang dan Cl- relatif tertahan.
+- [Gangguan primer] Mengapa muntah berkepanjangan menyebabkan alkalosis metabolik? :: H+ lambung hilang dan HCO3- masuk ke darah.
+- [Hitungan] Bagaimana rumus untuk menghitung anion gap? :: Na+ - (Cl- + HCO3-).
+- [Hitungan] Bagaimana rumus Winter pada kasus asidosis metabolik? :: PaCO2 = 1,5 x HCO3- + 8 (plus minus 2).
+- [Hitungan] Apa arti PaCO2 lebih tinggi dari rumus Winter? :: Ada asidosis respiratorik tambahan.
+- [Hitungan] Apa arti pH normal tetapi PaCO2 dan HCO3- rendah? :: Gangguan campuran: asidosis metabolik dan alkalosis respiratorik.
+- [Kompensasi dan ginjal] Apa kompensasi napas terhadap asidosis metabolik berat? :: Hiperventilasi (napas Kussmaul).
+- [Kompensasi dan ginjal] Apa kompensasi ginjal pada alkalosis respiratorik kronik? :: Ekskresi HCO3- meningkat.
+- [Kompensasi dan ginjal] Sel apa yang mensekresi H+ di duktus kolektivus? :: Sel interkalasi alfa.
+- [Kompensasi dan ginjal] Dari zat apa ginjal membentuk amonium? :: Glutamin, di tubulus proksimal.
+- [Kompensasi dan ginjal] Apa gangguan dasar pada RTA distal tipe satu? :: Sekresi H+ nefron distal terganggu.
+- [Kompensasi dan ginjal] Mengapa KCl diberikan pada alkalosis metabolik tertentu? :: Hipokalemia dan hipokloremia mempertahankan alkalosis.

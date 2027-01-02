@@ -94,10 +94,6 @@ Terbatas pada kolon, selalu melibatkan rektum dan menyebar kontinu secara proksi
 
 ![Crohn Disease vs Ulcerative Colitis](https://lh3.googleusercontent.com/d/1Fjb5OCJtUPcErBqtzikKoxxAlNa6vTaZ)
 
-## Crohn vs UC — Jebakan Soal {highyield}
-
-- Crohn: transmural, skip, fistula, granuloma, terminal ileum. UC: continuous, rectum involved, mucosal, crypt abscess, toxic megacolon. Keduanya dapat meningkatkan risiko colorectal cancer, tetapi pola dan derajat risikonya berbeda.
-
 ## Colorectal Adenoma
 
 Adenoma adalah neoplasma displastik premaligna. Tipe arsitektur: tubular, tubulovillous, dan villous. Risiko transformasi meningkat pada ukuran besar, villous architecture, dan high-grade dysplasia.
@@ -272,6 +268,18 @@ Sirosis + massa hepar + AFP meningkat → curiga HCC.
 
 Painless jaundice + massa caput pancreas → pancreatic ductal adenocarcinoma.
 
+```visual
+{"jenis":"alur","judul":"Perjalanan penyakit hati","langkah":[{"t":"Jejas menahun","d":"Virus, alkohol, perlemakan","nada":"info"},{"t":"Peradangan","nada":"warn"},{"t":"Fibrosis","d":"Sel stelata membuat kolagen","nada":"warn"},{"t":"Sirosis: nodul regenerasi dengan sekat","nada":"bad"},{"t":"Hipertensi porta dan karsinoma hepatoseluler","nada":"bad"}]}
+```
+
+```visual
+{"jenis":"banding","judul":"Kolitis ulseratif atau Crohn","panel":[{"judul":"Kolitis ulseratif","nilai":["Dari rektum, berkesinambungan","Mukosa","Abses kripta"],"nada":"warn"},{"judul":"Crohn","nilai":["Seluruh saluran cerna, melompat-lompat","Transmural","Granuloma dan fistula"],"nada":"bad"}],"baris":["Sebaran","Kedalaman","Ciri"]}
+```
+
+## Crohn vs UC — Jebakan Soal {highyield}
+
+- Crohn: transmural, skip, fistula, granuloma, terminal ileum. UC: continuous, rectum involved, mucosal, crypt abscess, toxic megacolon. Keduanya dapat meningkatkan risiko colorectal cancer, tetapi pola dan derajat risikonya berbeda.
+
 ## High-Yield Exam Pearls — Digestif & Hepar {highyield}
 
 1. Barrett = intestinal metaplasia dengan goblet cells; risiko adenokarsinoma.
@@ -299,25 +307,12 @@ Barrett → goblet cells → adenocarcinoma. H. pylori → gastritis/PUD/MALT/ga
 
 ## Flashcard {kartu}
 
-- [Acute Appendicitis] Jelaskan Kriteria histopatologi penting dalam konteks Acute Appendicitis (Patologi Sistem Digestif & Hepar). :: Neutrofil masuk ke muscularis propria. Mukosa dapat mengalami ulserasi dengan inflamasi transmural, edema, dan serositis. Komplikasi: perforasi dan peritonitis.
-- [Alcohol-Related Liver Disease] Pada Alcohol-Related Liver Disease, apa spektrumnya (Patologi Sistem Digestif & Hepar)? :: Steatosis → steatohepatitis → fibrosis/sirosis. Mallory–Denk bodies berupa agregat intermediate filaments eosinofilik dalam hepatosit dan tidak eksklusif untuk alkohol.
-- [Hepatocellular Carcinoma] Pada Hepatocellular Carcinoma, apa faktor risiko utamanya (Patologi Sistem Digestif & Hepar)? :: Sirosis berbagai etiologi, HBV, HCV, aflatoxin, dan penyakit hati kronik tertentu. Histologi dapat menunjukkan trabecular pattern, pseudoacinar pattern, bile production, dan atypical hepatocytes.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan Barrett pada Pattern Recognition Praktikum? :: Goblet cells di mukosa esofagus distal.
-- [Pattern Recognition Praktikum] Jelaskan Gastric diffuse carcinoma dalam konteks Pattern Recognition Praktikum. :: Signet-ring cells ± linitis plastica.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan Celiac pada Pattern Recognition Praktikum? :: Villous atrophy + crypt hyperplasia + intraepithelial lymphocytes.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan Crohn pada Pattern Recognition Praktikum? :: Transmural inflammation + granuloma ± fistula.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan UC pada Pattern Recognition Praktikum? :: Mucosal continuous inflammation + crypt abscess.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan Appendicitis pada Pattern Recognition Praktikum? :: Neutrophils di muscularis propria.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan Alcoholic steatohepatitis pada Pattern Recognition Praktikum? :: Ballooning + Mallory–Denk bodies + neutrophils.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan Cirrhosis pada Pattern Recognition Praktikum? :: Regenerative nodules dikelilingi fibrous septa.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan HCC pada Pattern Recognition Praktikum? :: Trabecular malignant hepatocytes ± bile.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan Pancreatic adenocarcinoma pada Pattern Recognition Praktikum? :: Malignant glands + dense desmoplasia.
-- [Patologi Sistem Digestif & Hepar] Apa yang dimaksud dengan Barrett pada Patologi Sistem Digestif & Hepar? :: Intestinal metaplasia dengan goblet cells; risiko adenokarsinoma
-- [Patologi Sistem Digestif & Hepar] Apa yang perlu diingat tentang H. pylori pada Patologi Sistem Digestif & Hepar? :: Chronic gastritis, peptic ulcer, gastric adenocarcinoma, MALT lymphoma
-- [Patologi Sistem Digestif & Hepar] Apa yang perlu diingat tentang Diffuse gastric carcinoma pada Patologi Sistem Digestif & Hepar? :: Signet-ring cells + E-cadherin/CDH1
-- [Patologi Sistem Digestif & Hepar] Apa yang dimaksud dengan Celiac pada Patologi Sistem Digestif & Hepar? :: Villous atrophy + crypt hyperplasia + ↑ intraepithelial lymphocytes
-- [Patologi Sistem Digestif & Hepar] Apa yang dimaksud dengan Steatohepatitis pada Patologi Sistem Digestif & Hepar? :: Steatosis + hepatocyte injury + inflammation
-- [Patologi Sistem Digestif & Hepar] Apa yang dimaksud dengan Cirrhosis pada Patologi Sistem Digestif & Hepar? :: Diffuse fibrosis + regenerative nodules + architectural distortion
-- [Patologi Sistem Digestif & Hepar] Apa yang dimaksud dengan A1AT deficiency hepatocyte globules pada Patologi Sistem Digestif & Hepar? :: PAS-positive, diastase-resistant
-- [Patologi Sistem Digestif & Hepar] Apa yang perlu diingat tentang Acute pancreatitis pada Patologi Sistem Digestif & Hepar? :: Enzymatic fat necrosis + saponification
-- [Patologi Sistem Digestif & Hepar] Apa yang perlu diingat tentang Pancreatic ductal adenocarcinoma pada Patologi Sistem Digestif & Hepar? :: Malignant glands dalam dense desmoplastic stroma
+- [Penyakit radang usus] Sebutkan ciri patologi khas pada penyakit Crohn tersebut. :: Transmural, skip lesion, fistula, granuloma.
+- [Penyakit radang usus] Sebutkan ciri patologi khas pada penyakit kolitis ulseratif. :: Kontinu dari rektum, mukosa, abses kripta.
+- [Penyakit radang usus] Bagian usus mana yang khas terkena penyakit Crohn? :: Ileum terminal.
+- [Penyakit radang usus] Komplikasi akut berbahaya apa pada kolitis ulseratif berat? :: Megakolon toksik.
+- [Hati dan lambung] Apa gambaran histologis yang khas pada penyakit sirosis? :: Fibrosis dan nodul regenerasi.
+- [Hati dan lambung] Bakteri apa penyebab utama gastritis kronik pada manusia? :: Helicobacter pylori.
+- [Hati dan lambung] Apa perubahan sel khas pada kondisi Barrett esofagus? :: Metaplasia kolumnar dengan sel goblet.
+- [Hati dan lambung] Apa kanker hati primer yang paling sering terjadi? :: Karsinoma hepatoseluler.
+- [Hati dan lambung] Sebutkan urutan klasik perkembangan karsinoma pada usus besar. :: Mukosa normal, adenoma, lalu karsinoma.

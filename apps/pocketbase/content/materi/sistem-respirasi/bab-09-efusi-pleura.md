@@ -48,6 +48,10 @@ Empyema = pus/nanah di ruang pleura; tidak sama dengan efusi pleura biasa. Parap
 
 Hydropneumothorax = udara DAN cairan di rongga pleura, bukan efusi cairan murni; menimbulkan air-fluid level horizontal pada imaging, berbeda dari meniscus free-flowing.
 
+```visual
+{"jenis":"banding","judul":"Transudat atau eksudat","panel":[{"judul":"Transudat","nilai":["Tekanan hidrostatik naik atau onkotik turun","Gagal jantung, sirosis, sindrom nefrotik"],"sub":"tekanan","nada":"info"},{"judul":"Eksudat","nilai":["Permeabilitas naik atau limfe tersumbat","Pneumonia, TB, keganasan"],"sub":"peradangan","nada":"warn"}],"baris":["Mekanisme","Contoh penyebab"]}
+```
+
 ## Transudat — Penyebab dan Korelasi Klinis {klinis}
 
 Gagal jantung kongestif merupakan penyebab umum transudat: peningkatan tekanan hidrostatik vaskular mendorong cairan keluar ke rongga pleura. Efusi sering bilateral, walau dapat asimetris atau unilateral. Edema kaki, ortopnea, JVP meningkat, atau bukti ekokardiografi dapat mendukung.
@@ -81,6 +85,10 @@ Nyeri pleuritik terjadi karena iritasi pleura parietal; batuk biasanya kering at
 Jangan menyamakan dengan konsolidasi pneumonia lobar yang lebih sering memberi fremitus meningkat, suara napas bronkial dan pekak tanpa selalu mengurangi transmisi suara. Pneumotoraks memberi perkusi hipersonor dan suara napas menurun; penyebabnya udara, bukan cairan.
 
 Temuan fisik menurun sensitivitasnya bila efusi kecil, pasien obesitas, posisi pasien tidak optimal, atau penyakit paru lain menyertai. Ultrasound/foto toraks tetap membantu penilaian.
+
+```visual
+{"jenis":"pasangan","judul":"Tanda fisik efusi","pasangan":[{"a":"Inspeksi","b":"Gerak dada tertinggal"},{"a":"Palpasi","b":"Fremitus melemah"},{"a":"Perkusi","b":"Pekak"},{"a":"Auskultasi","b":"Suara napas melemah"}]}
+```
 
 ## Radiologi Foto Toraks: Meniscus Sign dan Costophrenic Blunting
 
@@ -147,6 +155,10 @@ Gambar memuat seluruh rumus dan dua contoh lengkap. Kasus A: protein 2,8/7,0 = 0
 **Kasus B**: protein 4,2/6,8 ≈ 0,618; LDH 280/300 ≈ 0,933; ULN serum LDH 240 sehingga ambang ketiga 160; LDH pleura 280 > 160. Ketiganya positif → EKSUDAT.
 
 Hafalkan aturan 'SATU POSITIF SAJA = EKSUDAT'. Contoh bukan data pasien. Jika cairan terklasifikasi eksudat, investigasi diarahkan ke penyebab seperti infeksi/TB/keganasan/emboli berdasarkan klinis dan pemeriksaan lain, bukan menganggap eksudat otomatis infeksi bakteri.
+
+```visual
+{"jenis":"kalkulator","judul":"Kriteria Light","input":[{"k":"pp","l":"Protein cairan pleura","v":4,"u":"g/dL"},{"k":"ps","l":"Protein serum","v":6.5,"u":"g/dL"},{"k":"lp","l":"LDH cairan pleura","v":250,"u":"U/L"},{"k":"ls","l":"LDH serum","v":200,"u":"U/L"},{"k":"u","l":"Batas atas normal LDH serum","v":225,"u":"U/L"}],"langkah":[{"k":"rp","l":"Rasio protein","f":"pp/ps"},{"k":"rl","l":"Rasio LDH","f":"lp/ls"}],"hasil":{"l":"Jenis cairan","f":"rp > 0.5 ? 'Eksudat' : (rl > 0.6 ? 'Eksudat' : (lp > u*2/3 ? 'Eksudat' : 'Transudat'))","catatan":"Cukup satu kriteria untuk eksudat. Diuretik bisa membuat transudat tampak eksudat."},"contoh":[{"nama":"Gagal jantung","nilai":{"pp":2,"lp":90}},{"nama":"Empiema","nilai":{"pp":4.8,"lp":1200}}]}
+```
 
 ## Light’s Criteria — Contoh Soal Ambang dan Cara Hitung
 
@@ -465,18 +477,11 @@ Efusi pleura adalah akumulasi cairan pada ruang antara pleura viseral dan pariet
 
 ## Flashcard {kartu}
 
-- Apa yang dimaksud dengan PESAN PEMBUKA pada Efusi Pleura? :: EFUSI PLEURA = cairan berlebih di antara pleura viseral dan parietal, BUKAN cairan di dalam alveoli. Light’s criteria menentukan eksudat vs transudat, tetapi tidak memberi etiologi spesifik, dan terdapat pseudoexudate setelah penggunaan diuretik.
-- [Fisiologi Cairan Pleura: Tekanan Starling dan Limfatik] Pada Fisiologi Cairan Pleura: Tekanan Starling dan Limfatik, apa MEKANISME 1nya? :: Tekanan hidrostatik meningkat (gagal jantung) → cairan relatif miskin protein lebih banyak masuk.
-- [Fisiologi Cairan Pleura: Tekanan Starling dan Limfatik] Pada Fisiologi Cairan Pleura: Tekanan Starling dan Limfatik, apa MEKANISME 2nya? :: Tekanan onkotik plasma menurun (sindrom nefrotik, hipoalbuminemia) → cairan mudah berpindah.
-- [Fisiologi Cairan Pleura: Tekanan Starling dan Limfatik] Pada Fisiologi Cairan Pleura: Tekanan Starling dan Limfatik, apa MEKANISME 3nya? :: Permeabilitas meningkat (pneumonia, pleuritis TB, keganasan, inflamasi autoimun) → protein/LDH/sel meningkat.
-- [Fisiologi Cairan Pleura: Tekanan Starling dan Limfatik] Pada Fisiologi Cairan Pleura: Tekanan Starling dan Limfatik, apa MEKANISME 4nya? :: Obstruksi drainase limfatik (malignansi atau cedera duktus torasikus) → penumpukan cairan/chylous effusion.
-- [Keluhan Utama dan Faktor yang Memengaruhi Gejala] Jelaskan Curigai sebab berdasarkan konteks dalam konteks Keluhan Utama dan Faktor yang Memengaruhi Gejala. :: Edema/ortopnea → gagal jantung; demam dan pneumonia → parapneumonic; batuk kronik/kontak TB → TB; riwayat kanker → malignansi; sesak mendadak/nyeri pleuritik dan faktor tromboemboli → emboli paru.
-- [Pemeriksaan Fisik Efusi Pleura: Empat Tanda Klasik] Apa yang dimaksud dengan INSPEKSI pada Pemeriksaan Fisik Efusi Pleura: Empat Tanda Klasik? :: Gerak hemitoraks yang terkena dapat berkurang, takipnea serta penggunaan otot bantu bila efusi besar. Palpasi: ekspansi berkurang dan fremitus taktil MENURUN di atas cairan karena cairan menghambat transmisi vibrasi suara bronkus ke permukaan dada.
-- [Pemeriksaan Fisik Efusi Pleura: Empat Tanda Klasik] Apa yang dimaksud dengan PERKUSI pada Pemeriksaan Fisik Efusi Pleura: Empat Tanda Klasik? :: DULLNESS/REDUP pada daerah cairan. AUSKULTASI: suara napas menurun atau menghilang di atas efusi yang cukup besar; pada tepi superior dapat muncul egofoni atau suara napas bronkial akibat kompresi paru yang masih berisi udara.
-- [Light’s Criteria: Definisi Formal dan Cara Memakai] Apa yang dimaksud dengan Kasus B pada Light’s Criteria: Definisi Formal dan Cara Memakai? :: Protein 4,2/6,8 ≈ 0,618; LDH 280/300 ≈ 0,933; ULN serum LDH 240 sehingga ambang ketiga 160; LDH pleura 280 > 160. Ketiganya positif → EKSUDAT.
-- [Light’s Criteria — Contoh Soal Ambang dan Cara Hitung] Jelaskan SOAL AMBANG pada Light’s Criteria — Contoh Soal Ambang dan Cara Hitung (Efusi Pleura). :: Protein pleura 3,0 g/dL, serum 6,0 g/dL, LDH pleura 150 U/L, serum LDH 250 U/L, ULN LDH serum 225 U/L. HITUNG: K1 = 3,0 ÷ 6,0 = 0,50. Karena syarat >0,50, tepat 0,50 belum positif.
-- [Light’s Criteria — Contoh Soal Ambang dan Cara Hitung] Jelaskan SOAL SATU KRITERIA POSITIF dalam konteks Light’s Criteria — Contoh Soal Ambang dan Cara Hitung. :: Protein 2,5/6,5 = 0,385; LDH pleura 190, serum 400 = 0,475; ULN serum LDH 240 memberi ambang 160. K1 negatif, K2 negatif, tetapi K3 positif karena 190>160 → EKSUDAT. Ini sering mengecoh peserta CBT.
-- [Kasus Light’s Criteria Bertahap — Soal Berhitung] Apa yang dimaksud dengan Jawaban pada Kasus Light’s Criteria Bertahap — Soal Berhitung? :: TRANSUDAT menurut Light; korelasi dengan gagal jantung/sirosis/dll.
-- [Penatalaksanaan Awal di Instalasi Gawat Darurat] Pada Penatalaksanaan Awal di Instalasi Gawat Darurat, apa langkah pertamanya? :: Nilai ABC, SpO2, tekanan darah, kerja napas, kesadaran, perfusi, tanda sepsis atau syok, dan apakah efusi menyebabkan kompromi respiratori. Bila ada hipoksemia/gagal napas atau sepsis, oksigenasi serta resusitasi berjalan bersamaan dengan konsultasi spesialis.
-- [Efusi Pleura] Apa yang dimaksud dengan Efusi pleura pada Efusi Pleura? :: Akumulasi cairan pada ruang antara pleura viseral dan parietal. Secara fisiologis transudat timbul akibat perubahan tekanan hidrostatik/onkotik dan eksudat karena inflamasi, permeabilitas atau hambatan drainase limfe. Gejala meliputi sesak, nyeri pleuritik dan batuk; pemeriksaan menemukan redup perkusi, suara napas serta fremitus menurun. Foto toraks menunjukkan blunting/meniscus, sedangkan USG penting untuk mendeteksi cairan kecil dan panduan torakosentesis
-- [Efusi Pleura] Apa yang perlu diketahui tentang Kunci Light’s criteria pada Efusi Pleura? :: Eksudat jika salah satu protein pleura/serum >0,5; LDH pleura/serum >0,6; atau LDH pleura >2/3 ULN LDH serum. Jika pasien gagal jantung pascadiuretik tampak eksudat, SPAG >1,2 g/dL membantu mengenali pseudoexudate. Efusi infeksi dengan pus atau pH ≤7,2 memerlukan penilaian drainase aman; cairan limfosit-dominan dengan ADA tinggi mendukung TB pleura dan sitologi/biopsi membantu menilai malignansi. Tata laksana disesuaikan etiologi dan gejala, tidak semua efusi harus dipasang chest tube
+- [Dasar] Sebutkan tiga kriteria Light untuk menentukan cairan eksudat. :: Protein >0,5; LDH >0,6; LDH >2/3 batas.
+- [Dasar] Apa penyebab tersering efusi pleura yang bersifat transudat? :: Gagal jantung.
+- [Dasar] Sebutkan penyebab efusi pleura eksudat yang sering dijumpai. :: Infeksi (termasuk TB) dan keganasan.
+- [Pemeriksaan] Bagaimana hasil perkusi pada daerah paru dengan efusi? :: Redup.
+- [Pemeriksaan] Bagaimana gambaran khas efusi pada foto toraks tegak? :: Sudut kostofrenikus tumpul (meniskus).
+- [Pemeriksaan] Pemeriksaan apa memandu tindakan torakosentesis pada efusi pleura? :: USG toraks.
+- [Komplikasi] Apa arti cairan pleura berupa pus pada pasien? :: Empiema, perlu drainase.
+- [Komplikasi] Apa penyebab efusi pleura yang berwarna seperti susu? :: Kilotoraks (cedera duktus torasikus).

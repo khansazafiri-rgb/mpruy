@@ -22,6 +22,10 @@ ISKEMIA berarti suplai O2 miokard tidak mencukupi kebutuhan sehingga metabolisme
 
 Karena itu 'troponin positif = NSTEMI' adalah kesalahan besar. Troponin dapat meningkat akibat miokarditis, gagal jantung akut, takiaritmia, emboli paru, sepsis, gagal ginjal dan cedera nonkoroner. Untuk menegakkan MI diperlukan dinamika troponin dan bukti bahwa cedera tersebut iskemik; pada pasien STEMI yang jelas, jangan menunggu hasil troponin sebelum memulai jalur reperfusi [2–4].
 
+```visual
+{"jenis":"pohon","judul":"STEMI, NSTEMI, atau angina tidak stabil?","simpul":{"e":{"tanya":"EKG menunjukkan elevasi ST atau pola oklusi?","opsi":[{"t":"Ya","ke":"s"},{"t":"Tidak","ke":"t"}]},"t":{"tanya":"Troponin serial naik atau turun sesuai infark?","opsi":[{"t":"Ya","ke":"n"},{"t":"Tidak","ke":"u"}]},"s":{"hasil":"STEMI","alasan":"Reperfusi secepatnya, jangan tunggu troponin","nada":"bad"},"n":{"hasil":"NSTEMI","alasan":"Stratifikasi risiko dan angiografi sesuai urgensi","nada":"warn"},"u":{"hasil":"Angina tidak stabil","alasan":"Tetap diobati sebagai ACS","nada":"info"}},"labelHasil":"Diagnosis kerja","mulai":"e"}
+```
+
 ## PEMBARUAN PENTING 2026 — Fifth Universal Definition of MI
 
 Dokumen ESC/ACC/AHA/WHF tahun 2026 menggantikan pengelompokan numerik lama (Type 1, 2, 3, 4, 5) dengan TIGA kategori klinis yang mengikuti patofisiologi: (1) PRIMARY MI, timbul spontan akibat patologi koroner akut termasuk aterotrombosis, spontaneous coronary artery dissection/SCAD, emboli, vasospasme, dan beberapa gangguan stent/graft; (2) SECONDARY MI, akibat kondisi akut lain yang menciptakan ketidakseimbangan suplai–kebutuhan oksigen, tanpa patologi koroner primer akut yang menjadi pemicu; dan (3) PROCEDURE-RELATED MI, komplikasi prosedur jantung. Istilah 'Type 1/Type 2 MI' masih banyak dipakai dalam buku dan publikasi sebelum 2026; gunakan terminologi baru bila menjelaskan standar definisi terkini, sambil memahami padanan historisnya [2].
@@ -55,6 +59,10 @@ Nilai ST elevasi pada J-point di sedikitnya dua lead anatomis bersebelahan. Krit
 **Inferior**: II, III, aVF → sering RCA, dapat LCx. Anterior/septal: V1–V4 → terutama LAD. Lateral: I, aVL, V5–V6 → terutama LCx atau cabang diagonal LAD. Posterior: V7–V9, atau perubahan resiprokal V1–V3 → sering LCx/RCA tergantung dominansi. Ventrikel kanan: V3R–V4R → sering RCA proksimal. Lokasi koroner aktual tetap harus dinilai berdasarkan dominansi dan angiografi; perubahan resiprokal dapat meningkatkan keyakinan iskemia akut tetapi tidak selalu terlihat [2–4].
 
 ![Peta wilayah infark dan hubungan kelompok lead elektrokardiografi. Gunakan untuk menghubungkan V1–V4 dengan anterior/septal, I–aVL–V5–V6 dengan lateral, serta II–III–aVF dengan inferior, sembari mempertimbangkan dominansi koroner dan variasi anatomi.](https://lh3.googleusercontent.com/d/1u9Pg55x4OGwxo7ExuwA4YRyeJn_oGrVb "CardioNetworks ECGpedia. Wikimedia Commons.jpg)")
+
+```visual
+{"jenis":"pasangan","judul":"Sadapan dan arteri yang biasanya terlibat","pasangan":[{"a":"II, III, aVF","b":"Inferior, sering arteri koroner kanan"},{"a":"V1 sampai V4","b":"Anterior, arteri desendens anterior kiri"},{"a":"I, aVL, V5, V6","b":"Lateral, arteri sirkumfleks"},{"a":"Depresi ST V1 sampai V3","b":"Curigai infark posterior"}]}
+```
 
 ## Prinsip high-sensitivity cardiac troponin (hs-cTn)
 
@@ -99,6 +107,10 @@ Fibrinolisis (tenecteplase/alteplase sesuai ketersediaan) memecah fibrin bekuan 
 Primary PCI merupakan metode reperfusi pilihan karena membuka arteri secara mekanik dan umumnya lebih baik daripada fibrinolisis bila waktu tercapai. ACC/AHA 2025: pasien STEMI dengan estimasi first medical contact-to-device ≤120 menit (termasuk transfer) diarahkan ke primary PCI; pada rumah sakit PCI-capable target ideal lebih cepat, sering ≤90 menit. Bila onset gejala <12 jam dan perkiraan PCI >120 menit sejak first medical contact, fibrinolisis segera dianjurkan bila tidak ada kontraindikasi, diikuti transfer ke pusat PCI dalam strategi pharmaco-invasive. Jangan menunda keputusan STEMI dengan menunggu troponin, foto toraks atau EKG serial berkepanjangan saat diagnosis oklusi meyakinkan [1,3,4].
 
 ![CONTOH ANGIOGRAFI LESI LAD setelah trombus diaspirasi, menunjukkan penyempitan koroner proksimal yang masih signifikan. Pada penatalaksanaan ACS, angiografi mendefinisikan anatomi lesi dan membantu strategi PCI; citra tunggal bukan pengganti penilaian aliran dan reperfusi lengkap.](https://lh3.googleusercontent.com/d/12NBhgIcG8wpZnktjHCzgjO-M0MntYL4o "6129bm. Wikimedia Commons")
+
+```visual
+{"jenis":"pohon","judul":"Memilih cara reperfusi STEMI","simpul":{"p":{"tanya":"Primary PCI bisa dilakukan dalam 120 menit?","opsi":[{"t":"Ya","ke":"a"},{"t":"Tidak","ke":"f"}]},"f":{"tanya":"Ada kontraindikasi fibrinolisis?","opsi":[{"t":"Tidak","ke":"b"},{"t":"Ya","ke":"c"}]},"a":{"hasil":"Primary PCI","alasan":"Di pusat PCI targetnya lebih cepat, sering 90 menit","nada":"good"},"b":{"hasil":"Fibrinolisis segera lalu rujuk","alasan":"Berlaku bila onset di bawah 12 jam","nada":"warn"},"c":{"hasil":"Rujuk untuk PCI","nada":"bad"}},"labelHasil":"Pilihan","mulai":"p"}
+```
 
 ## Sesudah fibrinolisis: penilaian berhasil/gagal
 
@@ -156,23 +168,11 @@ Pengendalian glukosa, berhenti merokok, tekanan darah, tidur, kepatuhan minum ob
 
 ## Flashcard {kartu}
 
-- Jelaskan bukan semua nyeri dada adalah ACS, tetapi ACS harus dipikirkan dahulu. :: ACS biasanya timbul karena perubahan akut suplai oksigen koroner yang mengakibatkan iskemia.
-- Jelaskan patofisiologi aterotrombosis: ruptur/erosi plak hingga oklusi. :: Pada aterosklerosis, LDL/apoB terperangkap di intima, teroksidasi, direkrut makrofag dan terbentuk inti lipid serta fibrous cap.
-- Jelaskan iskemia, injury dan infark: tiga konsep yang tidak identik. :: ISKEMIA berarti suplai O2 miokard tidak mencukupi kebutuhan sehingga metabolisme aerob menurun, ATP turun, ion terganggu dan fungsi kontraktil cepat berkurang.
-- Jelaskan triase 10 menit pertama: keselamatan dan keputusan jalur. :: Saat pasien diduga ACS: nilai ABCDE, tanda vital (nadi, TD, RR, SpO2, suhu), perfusi, kesadaran, tanda edema paru/syok, irama jantung; akses IV dan monitor jantung serta kesiapan defibrilator sesuai tingkat keparahan.
-- Jelaskan membaca EKG STEMI: kriteria ST elevasi dan contiguous leads. :: Nilai ST elevasi pada J-point di sedikitnya dua lead anatomis bersebelahan.
-- Jelaskan perubahan EKG yang memerlukan kewaspadaan khusus. :: POSTERIOR INFARCTION: pada lead V1–V3 dapat terlihat depresi ST horizontal, gelombang R yang relatif tinggi, T tegak; rekam V7–V9 untuk mencari elevasi ST posterior.
-- Jelaskan teritori EKG dan arteri penyebab (Sindrom Koroner Akut (STEMI, NSTEMI)). :: Inferior: II, III, aVF → sering RCA, dapat LCx. Anterior/septal: V1–V4 → terutama LAD. Lateral: I, aVL, V5–V6 → terutama LCx atau cabang diagonal LAD. Posterior: V7–V9, atau perubahan resiprokal V1–V3 → sering LCx/RCA tergantung dominansi.
-- Jelaskan prinsip high-sensitivity cardiac troponin (hs-cTn) (Sindrom Koroner Akut (STEMI, NSTEMI)). :: Troponin I/T merupakan protein aparat kontraktil kardiosit yang dilepas saat injury.
-- Jelaskan bedakan myocardial injury, MI primer, MI sekunder dan kondisi noniskemik. :: Pada acute myocardial injury: troponin naik/turun dengan setidaknya satu hasil di atas URL. Bila terdapat bukti iskemia, barulah MI dipertimbangkan.
-- Jelaskan pemeriksaan lanjutan dan peran ekokardiografi (Sindrom Koroner Akut (STEMI, NSTEMI)). :: Selain EKG dan serial hs-cTn, lakukan darah rutin (Hb, trombosit), fungsi ginjal/eGFR, glukosa, elektrolit terutama K/Mg, profil lipid dan koagulasi sesuai keperluan terapi; foto toraks bila diperlukan untuk diferensial/komplikasi tanpa menunda reperfusi.
-- Jelaskan terapi awal: prioritas keselamatan, gejala dan perfusi. :: Lakukan penilaian ulang A–B–C–D–E, monitor ritme, penanganan nyeri/ansietas secara proporsional, pemasangan jalur IV, pemeriksaan kontraindikasi antitrombotik serta aktivasi reperfusi/rujukan.
-- Jelaskan antikoagulan parenteral, fibrinolitik dan keselamatan obat. :: Antikoagulan parenteral seperti unfractionated heparin (UFH), enoxaparin atau pilihan lain digunakan sesuai pendekatan invasif/trombolitik, fungsi ginjal, risiko perdarahan dan protokol rumah sakit.
-- Jelaskan STEMI: pemilihan reperfusi primary PCI vs fibrinolisis. :: Primary PCI merupakan metode reperfusi pilihan karena membuka arteri secara mekanik dan umumnya lebih baik daripada fibrinolisis bila waktu tercapai.
-- Jelaskan sesudah fibrinolisis: penilaian berhasil/gagal (Sindrom Koroner Akut (STEMI, NSTEMI)). :: Setelah fibrinolisis, semua pasien tetap perlu rujukan ke pusat PCI-capable tanpa menunggu perbaikan.
-- Jelaskan kontraindikasi penting fibrinolisis dan penilaian perdarahan. :: Kontraindikasi mayor meliputi riwayat perdarahan intrakranial, stroke iskemik dalam periode tertentu sesuai agen/protokol, kecurigaan diseksi aorta, perdarahan aktif bermakna, lesi struktural intrakranial berisiko tinggi, trauma kepala berat terkini atau hipertensi berat tak terkontrol dalam konteks tertentu.
-- Jelaskan prinsip angiografi dan PCI modern (Sindrom Koroner Akut (STEMI, NSTEMI)). :: Invasive coronary angiography menentukan anatomi lesi; PCI menggunakan guidewire, balon dan stent (sering drug-eluting stent) untuk revascularization pada lesi culprit.
-- Jelaskan komplikasi pompa dan mekanik: ketika pasien tiba-tiba memburuk. :: Gagal jantung akut/edema paru timbul akibat fungsi LV berkurang, insufisiensi mitral akut atau kelainan hemodinamik lainnya.
-- Jelaskan populasi khusus: lansia, CKD, kehamilan, SCAD dan MINOCA. :: LANSIA: gejala tidak khas, perdarahan dan frailty lebih sering; tetap tidak boleh menahan reperfusi yang bermanfaat hanya karena usia, tetapi dosis antitrombotik, fungsi ginjal, dan pilihan akses harus diperhatikan.
-- Jelaskan obat lanjutan saat rawat dan terapi pencegahan sekunder. :: High-intensity statin dimulai pada hampir seluruh pasien ACS tanpa kontraindikasi.
-- Jelaskan follow-up, pemantauan dan rehabilitasi (Sindrom Koroner Akut (STEMI, NSTEMI)). :: Sebelum pulang: pastikan diagnosis akhir dan etiologi probable, tindakan yang telah dilakukan, LVEF bila tersedia, obat dan dosis final, lama DAPT, kontraindikasi, gejala yang perlu kewaspadaan, jadwal kontrol dan rencana rehabilitasi.
+- [Diagnosis] Sebutkan tiga kondisi yang tergolong sindrom koroner akut. :: STEMI, NSTEMI, angina tidak stabil.
+- [Diagnosis] Apa syarat diagnosis infark miokard selain troponin naik? :: Ada bukti iskemia akut.
+- [Diagnosis] Berapa lama target perekaman EKG sejak pasien datang? :: Dalam sepuluh menit.
+- [Diagnosis] Sadapan apa dipakai menilai infark dinding posterior jantung? :: V7 sampai V9.
+- [Diagnosis] Sadapan apa dipakai menilai adanya infark ventrikel kanan? :: V3R dan V4R.
+- [Diagnosis] Apakah reperfusi STEMI perlu menunggu hasil pemeriksaan troponin? :: Tidak perlu.
+- [Tata laksana] Apa strategi reperfusi terpilih pada pasien dengan STEMI? :: PCI primer bila cepat tersedia.
+- [Tata laksana] Obat apa dikunyah segera pada dugaan serangan koroner? :: Aspirin.

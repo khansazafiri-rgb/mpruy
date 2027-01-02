@@ -77,6 +77,10 @@ Hubungan ini bukan sekadar hafalan: bidang menggambarkan “di mana gerak terjad
 
 Pada axial CT, pembaca biasanya melihat potongan seolah-olah berdiri di kaki pasien dan menghadap ke arah kepala; akibatnya sisi kanan pasien tampil di sisi kiri gambar. Kebiasaan ini penting agar tidak tertukar ketika mulai membaca pencitraan.
 
+```visual
+{"jenis":"banding","judul":"Tiga bidang tubuh","panel":[{"judul":"Sagital","nilai":["Kanan dan kiri","Fleksi dan ekstensi"],"nada":"info"},{"judul":"Koronal","nilai":["Depan dan belakang","Abduksi dan aduksi"],"nada":"warn"},{"judul":"Transversal","nilai":["Atas dan bawah","Rotasi"],"nada":"good"}],"baris":["Membagi menjadi","Gerak khas"]}
+```
+
 ## Istilah Arah dan Hubungan Antarstruktur
 
 Istilah arah tidak berdiri sendiri; hampir selalu menjelaskan posisi satu struktur relatif terhadap struktur lain.
@@ -121,9 +125,15 @@ Istilah rostral dan caudal sering digunakan pada sistem saraf pusat. Karena neur
 
 Medial ≠ median. Median berarti tepat pada bidang tengah; medial berarti relatif lebih dekat ke tengah. Superficial ≠ superior. Proximal/distal paling informatif untuk ekstremitas atau struktur yang mempunyai titik asal/perlekatan yang jelas.
 
+```visual
+{"jenis":"pasangan","judul":"Istilah arah","pasangan":[{"a":"Superior","b":"Lebih dekat ke kepala"},{"a":"Anterior","b":"Lebih ke depan"},{"a":"Medial","b":"Lebih dekat ke garis tengah"},{"a":"Proksimal","b":"Lebih dekat ke pangkal anggota gerak"},{"a":"Superfisial","b":"Lebih dekat ke permukaan"}]}
+```
+
 ## Pembagian dan Regio Tubuh
 
 Secara luas, tubuh dapat dibagi menjadi komponen aksial dan apendikular.
+
+![Sembilan regio dan empat kuadran abdomen.](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Abdominal_Quadrant_Regions.jpg/960px-Abdominal_Quadrant_Regions.jpg "Abdominal Quadrant Regions, OpenStax, via Wikimedia Commons, CC BY 3.0")
 
 ### Komponen aksial
 
@@ -152,6 +162,10 @@ Dalam praktik klinis, abdomen sering dibagi menjadi empat kuadran—right upper 
 
 Rongga tubuh membantu mengorganisasi dan melindungi organ. Pembagian besar yang sering digunakan adalah dorsal/posterior cavity dan ventral/anterior cavity.
 
+![Rongga tubuh utama: rongga dorsal (kranial dan vertebral) dan ventral (toraks dan abdominopelvik).](https://upload.wikimedia.org/wikipedia/commons/b/bc/Body_Cavities_Frontal_view.jpg "Body Cavities Frontal view, OpenStax, via Wikimedia Commons, CC BY 3.0")
+
+![Membran serosa: bayangkan kepalan tangan yang didorong ke balon. Lapisan yang menempel pada organ adalah viseral, lapisan luar adalah parietal.](https://upload.wikimedia.org/wikipedia/commons/6/69/Serous_Membrane.jpg "Serous Membrane, Connexions, via Wikimedia Commons, CC BY 3.0")
+
 ### Dorsal cavity
 
 - **Cranial cavity**: menampung otak.
@@ -162,7 +176,6 @@ Rongga tubuh membantu mengorganisasi dan melindungi organ. Pembagian besar yang 
 - **Thoracic cavity**: berada superior terhadap diafragma dan mencakup dua rongga pleura serta mediastinum. Jantung berada dalam rongga perikardial di mediastinum.
 - **Abdominopelvic cavity**: berada inferior terhadap diafragma dan secara praktis dibagi menjadi abdominal dan pelvic cavities.
 
-![Rongga tubuh utama dan hubungan rongga dorsal–ventral.](https://lh3.googleusercontent.com/d/1LTmGeQabEvYqsg3rNwYx5X17Fb-ujAsI "“Body Cavities labeled.png”, Wikimedia Commons, CC BY 3.0")
 
 ### Membran serosa
 
@@ -179,6 +192,10 @@ Di antara keduanya terdapat ruang potensial berisi sedikit cairan serosa yang me
 ## Istilah Gerak Dasar
 
 Gerakan anatomi didefinisikan dari posisi anatomis standar.
+
+![Fleksi, ekstensi, abduksi, adduksi, sirkumduksi, dan rotasi.](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Body_Movements_I.jpg/960px-Body_Movements_I.jpg "Body Movements I, Tonye Ogele CNX, via Wikimedia Commons, CC BY-SA 3.0")
+
+![Gerak khusus: pronasi–supinasi, dorsifleksi–plantarfleksi, inversi–eversi, protraksi–retraksi, elevasi–depresi, dan oposisi.](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Body_Movements_II.jpg/960px-Body_Movements_II.jpg "Body Movements II, Tonye Ogele CNX, via Wikimedia Commons, CC BY 4.0")
 
 ### Flexion dan extension
 
@@ -224,8 +241,6 @@ Opposition adalah gerakan ibu jari menuju bantalan jari lain sehingga memungkink
 
 Gerak membengkokkan leher atau trunk ke samping pada bidang coronal.
 
-![Contoh flexion dan extension. Istilah gerak lain harus selalu dikaitkan dengan sendi dan bidang gerak yang relevan.](https://lh3.googleusercontent.com/d/1A919GvlH5uv6xFnA-SxK2b-2fB9dWxJl "“Flexion and extension movements.jpg”, Wikimedia Commons, CC BY-SA 3.0")
-
 ## Variasi Anatomi dan Bahasa Klinis
 
 Tidak semua tubuh manusia identik. Variasi dapat berupa perbedaan pola pembuluh, cabang saraf, bentuk tulang, posisi organ, atau keberadaan struktur aksesori. Variasi normal tidak otomatis berarti penyakit. Dalam prosedur dan operasi, variasi menjadi penting karena struktur yang “biasanya” berada pada lokasi tertentu dapat mengikuti pola berbeda.
@@ -250,6 +265,87 @@ Pembaca harus memahami axial plane sekaligus orientasi kanan-kiri gambar radiolo
 
 Dorsum pada kaki berarti permukaan atas; ini berbeda dengan plantar surface di telapak.
 
+## Tingkat Organisasi dan Klasifikasi Rangka
+
+Tubuh tersusun bertingkat: **sel → jaringan → organ → sistem organ → organisme**. Disebut **organ** bila beberapa jenis jaringan tersusun dan bekerja bersama untuk satu fungsi. Lambung (epitel, jaringan ikat, otot polos, saraf) dan kulit adalah contohnya. Struktur yang tampak tanpa mikroskop dipelajari sebagai anatomi **makroskopis**, sisanya **mikroskopis**.
+
+![Bentuk tulang: panjang, pendek, pipih, ireguler, dan sesamoid.](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/601_Bone_Classification.jpg/960px-601_Bone_Classification.jpg "601 Bone Classification, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+### Aksial atau apendikular
+
+- **Rangka aksial** (sumbu tubuh): tengkorak, tulang hioid, kolumna vertebralis, sternum, dan iga.
+- **Rangka apendikular**: tulang ekstremitas beserta gelangnya. **Klavikula dan skapula** termasuk di sini walaupun menempel dekat batang tubuh, karena membentuk gelang bahu.
+
+### Bentuk tulang
+
+- **Panjang**: panjangnya lebih besar daripada lebarnya, punya batang dan dua ujung. Femur, humerus, juga **metakarpal** walaupun kecil.
+- **Pendek**: kira-kira sama panjang dan lebar, misalnya karpal dan tarsal.
+- **Pipih**: sternum, skapula, tulang atap tengkorak.
+- **Ireguler**: vertebra.
+- **Sesamoid**: tertanam di dalam tendon. **Patela** berada dalam tendon quadriceps femoris dan memperbesar lengan momen otot.
+
+**Periosteum** adalah lapisan di permukaan luar tulang. Lapisan dalamnya menyediakan sel osteogenik, sehingga penting pada penyembuhan fraktur.
+
+## Sendi Sinovial
+
+Sendi sinovial punya **rongga sendi** berisi cairan sinovial. Permukaan tulang dilapisi **kartilago artikular**, lalu seluruhnya dibungkus **kapsul sendi**: lapisan fibrosa di luar dan **membran sinovial** di dalam.
+
+Kartilago artikular tidak punya perikondrium dan tidak mendapat pembuluh darah langsung. Karena itu kerusakannya **sulit sembuh**.
+
+![Potongan sendi sinovial: kartilago artikular, rongga sendi, membran sinovial, dan kapsul.](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/907_Synovial_Joints.jpg/960px-907_Synovial_Joints.jpg "907 Synovial Joints, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+![Enam bentuk sendi sinovial beserta contohnya.](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/909_Types_of_Synovial_Joints.jpg/960px-909_Types_of_Synovial_Joints.jpg "909 Types of Synovial Joints, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+### Jenis menurut bentuk dan sumbu
+
+- **Engsel (hinge)**: satu sumbu, fleksi dan ekstensi. Contoh: siku.
+- **Putar (pivot)**: satu sumbu, rotasi. Contoh: atlas–aksis, radioulnar proksimal.
+- **Kondiloid**: dua sumbu, fleksi–ekstensi dan abduksi–adduksi, tanpa rotasi aksial. Contoh: radiokarpal.
+- **Pelana (saddle)**: dua sumbu. Contoh: karpometakarpal ibu jari.
+- **Datar (plane)**: gerak meluncur. Contoh: antar tulang karpal.
+- **Peluru (ball and socket)**: banyak sumbu, termasuk rotasi dan sirkumduksi. Contoh: bahu (glenohumeral) dan panggul.
+
+## Otot, Fasia, dan Struktur Pendukung
+
+- **Tendon** menghubungkan otot dengan tulang. **Ligamen** menghubungkan tulang dengan tulang.
+- **Aponeurosis** adalah tendon yang lebar dan pipih, misalnya pada dinding abdomen, yang meneruskan tarikan otot ke garis tengah.
+- **Bursa** adalah kantong kecil berisi cairan sinovial yang mengurangi gesekan tendon terhadap tulang. Radangnya disebut bursitis.
+- **Origo** biasanya perlekatan yang diam dan **insersio** yang bergerak. Saat siku difleksikan dengan lengan bawah bebas, insersio brachialis di ulna mendekati origonya. Bila ujung distal terfiksasi (misalnya saat pull-up), yang bergerak justru sisi origo.
+- **Fasia profunda** membagi anggota gerak menjadi **kompartemen** yang hampir tidak bisa meregang.
+
+> [!klinis] Sindrom kompartemen
+> Perdarahan atau edema setelah fraktur menaikkan tekanan di dalam kompartemen. Perfusi otot dan saraf turun. Tandanya nyeri hebat yang tidak sebanding, bertambah saat otot diregangkan pasif, disertai kompartemen yang tegang. Ini kegawatan bedah: jangan menunggu nadi hilang.
+
+![Potongan melintang tungkai: empat kompartemen yang dipisahkan fasia.](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Gray440_-_Fascial_compartments_of_leg.svg/960px-Gray440_-_Fascial_compartments_of_leg.svg.png "Gray440 - Fascial compartments of leg, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+## Pembuluh dan Saraf: Konsep Umum
+
+- **Arteri** membawa darah **menjauhi** jantung, apa pun kadar oksigennya. Karena itu arteri pulmonalis tetap disebut arteri.
+- **Anastomosis** adalah hubungan antarcabang pembuluh. Ia menyediakan jalur kolateral bila satu cabang tersumbat atau diikat.
+- **Arteri ujung (end artery)** hampir tidak punya kolateral. Sumbatan **arteri sentral retina** langsung menyebabkan iskemia retina dan kehilangan penglihatan.
+- **Selubung saraf tepi**, dari dalam ke luar: endoneurium (tiap serabut), **perineurium** (tiap fasikulus, ikut membentuk sawar darah–saraf), epineurium (seluruh saraf).
+
+![Peta dermatom tubuh.](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Dermatoms.svg/960px-Dermatoms.svg.png "Dermatoms, Ralf Stephan ( mailto:ralf@ark.in-berlin.de ), via Wikimedia Commons, Public domain")
+
+![Daerah kulit tempat nyeri organ dalam sering dirasakan.](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/1506_Referred_Pain_Chart.jpg/960px-1506_Referred_Pain_Chart.jpg "1506 Referred Pain Chart, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+### Dermatom dan miotom
+
+**Dermatom** adalah daerah kulit yang dipersarafi satu akar saraf spinal. **Miotom** adalah kelompok otot yang dipersarafi satu segmen. Patokan dermatom yang sering dipakai: **C6** ibu jari, **T4** puting, **T10** umbilikus, **L4** lutut dan sisi medial pergelangan kaki, **S1** sisi lateral kaki. Herpes zoster dan hernia diskus memberi pola mengikuti dermatom.
+
+### Nyeri alih
+
+Serabut nyeri dari organ dan dari kulit masuk ke **segmen medula spinalis yang sama**, sehingga otak bisa keliru membaca sumbernya. Contoh: infark miokard terasa di lengan kiri, radang kandung empedu terasa di bahu kanan.
+
+## Istilah Tambahan yang Sering Ditanyakan
+
+- **Mediastinum**: ruang tengah toraks di antara kedua rongga pleura, berisi jantung, pembuluh besar, trakea, dan esofagus. Jantung dalam perikardium berada di **mediastinum tengah**.
+- **Retroperitoneal**: di belakang peritoneum parietal, misalnya ginjal.
+- **Mesenterium**: lipatan peritoneum yang menggantung usus halus ke dinding posterior dan menjadi jalan pembuluh, saraf, dan limfatik.
+- **Dekubitus lateral kanan**: berbaring dengan sisi kanan menempel di meja.
+- **Garis tegangan kulit (Langer/relaxed skin tension lines)**: sayatan yang sejajar garis ini mengalami tarikan tepi lebih kecil sehingga parutnya cenderung lebih halus.
+- **Variasi anatomi** yang lazim tanpa gejala: limpa aksesori, arteri renalis tambahan, tidak adanya palmaris longus. Tetap penting diketahui sebelum operasi.
+
 ## High-Yield & Exam Traps {highyield}
 
 - Semua istilah arah tetap menggunakan posisi anatomis standar meskipun pasien sedang duduk, supine, atau prone.
@@ -266,34 +362,43 @@ Dorsum pada kaki berarti permukaan atas; ini berbeda dengan plantar surface di t
 
 ## Flashcard {kartu}
 
-- [Pendekatan mempelajari anatomi] Apa yang dimaksud dengan Anatomi regional pada Pendekatan mempelajari anatomi? :: Mempelajari seluruh struktur dalam satu regio, misalnya toraks atau pelvis, sekaligus hubungan tulang, otot, pembuluh, saraf, dan organ di regio tersebut.
-- [Pendekatan mempelajari anatomi] Apa yang dimaksud dengan Anatomi sistemik pada Pendekatan mempelajari anatomi? :: Mempelajari satu sistem di seluruh tubuh, misalnya sistem kardiovaskular atau sistem saraf.
-- [Pendekatan mempelajari anatomi] Apa yang dimaksud dengan Anatomi klinis/aplikatif pada Pendekatan mempelajari anatomi? :: Menggunakan hubungan anatomi untuk memahami pemeriksaan, prosedur, trauma, dan penyakit.
-- [Pendekatan mempelajari anatomi] Apa yang dimaksud dengan Anatomi radiologis pada Pendekatan mempelajari anatomi? :: Mempelajari struktur pada X-ray, CT, MRI, ultrasonografi, dan modalitas pencitraan lain.
-- [Posisi klinis terkait] Apa yang dimaksud dengan Prone pada Posisi Anatomis Standar? :: Berbaring tengkurap, wajah menghadap ke bawah.
-- [Posisi klinis terkait] Apa yang dimaksud dengan Lateral/side-lying pada Posisi Anatomis Standar? :: Berbaring pada salah satu sisi.
-- [Bidang utama] Apa yang dimaksud dengan Sagittal plane pada Bidang, Potongan, dan Sumbu Tubuh? :: Bidang vertikal sejajar dengan bidang median; bila tidak tepat di garis tengah sering disebut parasagittal.
-- [Bidang utama] Apa yang dimaksud dengan Coronal/frontal plane pada Bidang, Potongan, dan Sumbu Tubuh? :: Bidang vertikal yang membagi struktur menjadi bagian anterior dan posterior.
-- [Bidang utama] Apa yang dimaksud dengan Oblique plane pada Bidang, Potongan, dan Sumbu Tubuh? :: Bidang yang memotong tubuh pada sudut yang tidak sejajar dengan tiga bidang utama.
-- [Istilah utama] Apa yang dimaksud dengan Anterior (ventral) pada Istilah Arah dan Hubungan Antarstruktur? :: Lebih dekat ke permukaan depan tubuh. Sternum anterior terhadap jantung.
-- [Istilah utama] Apa yang dimaksud dengan Superior (cranial) pada Istilah Arah dan Hubungan Antarstruktur? :: Lebih dekat ke arah kepala. Jantung superior terhadap diafragma.
-- [Istilah utama] Apa yang dimaksud dengan Inferior (caudal) pada Istilah Arah dan Hubungan Antarstruktur? :: Lebih dekat ke arah kaki. Lambung inferior terhadap jantung.
-- [Istilah utama] Apa struktur atau batas lateral pada Istilah Arah dan Hubungan Antarstruktur? :: Lebih jauh dari bidang median. Paru lateral terhadap mediastinum.
-- [Istilah utama] Apa yang dimaksud dengan Intermediate pada Istilah Arah dan Hubungan Antarstruktur? :: Berada di antara struktur medial dan lateral.
-- [Istilah utama] Apa struktur atau batas distal pada Istilah Arah dan Hubungan Antarstruktur? :: Lebih jauh dari pangkal atau titik perlekatan. Siku proximal terhadap pergelangan tangan; jari distal terhadap pergelangan.
-- [Istilah utama] Apa yang dimaksud dengan Superficial pada Istilah Arah dan Hubungan Antarstruktur? :: Lebih dekat ke permukaan tubuh.
-- [Istilah utama] Jelaskan Internal dan external dalam konteks Istilah Arah dan Hubungan Antarstruktur. :: Lebih dekat ke atau lebih jauh dari bagian dalam suatu organ/rongga; penggunaannya tergantung konteks.
-- [Istilah utama] Jelaskan Central dan peripheral dalam konteks Istilah Arah dan Hubungan Antarstruktur. :: Lebih dekat ke pusat atau lebih jauh ke perifer suatu struktur/sistem.
-- [Hubungan sisi tubuh] Apa yang dimaksud dengan Contralateral pada Hubungan sisi tubuh? :: Berada pada sisi yang berlawanan.
-- [Istilah khusus ekstremitas] Apa yang dimaksud dengan Palmar/volar pada Istilah Arah dan Hubungan Antarstruktur? :: Permukaan telapak tangan.
-- [Istilah khusus ekstremitas] Jelaskan Dorsum of foot dalam konteks Istilah Arah dan Hubungan Antarstruktur. :: Permukaan atas kaki.
-- [Contoh regio permukaan yang sering muncul] Apa yang dimaksud dengan Kepala/wajah pada Pembagian dan Regio Tubuh? :: Frontal, orbital, nasal, buccal, oral, mental.
-- [Contoh regio permukaan yang sering muncul] Apa yang dimaksud dengan Abdomen/pelvis pada Pembagian dan Regio Tubuh? :: Abdominal, umbilical, inguinal, pubic.
-- [Contoh regio permukaan yang sering muncul] Apa yang dimaksud dengan Ekstremitas atas pada Pembagian dan Regio Tubuh? :: Acromial, brachial, antecubital, olecranal, antebrachial, carpal, palmar, digital.
-- [Dorsal cavity] Apa yang dimaksud dengan Vertebral/spinal cavity pada Dorsal cavity (Anatomi Umum & Terminologi Anatomis)? :: Menampung medula spinalis.
-- [Ventral cavity] Apa yang dimaksud dengan Thoracic cavity pada Ventral cavity (Anatomi Umum & Terminologi Anatomis)? :: Berada superior terhadap diafragma dan mencakup dua rongga pleura serta mediastinum. Jantung berada dalam rongga perikardial di mediastinum.
-- [Anatomi Umum & Terminologi Anatomis] Apa yang dimaksud dengan Kanan/kiri pada Anatomi Umum & Terminologi Anatomis? :: Milik pasien, bukan pengamat
-- [Anatomi Umum & Terminologi Anatomis] Apa yang dimaksud dengan Dorsiflexion–plantarflexion pada Anatomi Umum & Terminologi Anatomis? :: Istilah utama untuk gerak di ankle
-- [Anatomi Umum & Terminologi Anatomis] Apa yang dimaksud dengan Circumduction pada Anatomi Umum & Terminologi Anatomis? :: Gerakan kombinasi, bukan satu jenis rotation
-- [Anatomi Umum & Terminologi Anatomis] Apa yang dimaksud dengan “Rongga serosa” dalam kondisi normal pada Anatomi Umum & Terminologi Anatomis? :: Ruang potensial, bukan ruang kosong besar
-- [Membran serosa] Apa korelasi klinis dari Membran serosa (Anatomi Umum & Terminologi Anatomis)? :: Cairan berlebih dalam pleural cavity dapat memisahkan pleura parietal dan visceral. Prinsip yang sama membantu memahami pericardial effusion dan cairan intraperitoneal, walaupun detail patologi dibahas pada blok klinis.
+- [Posisi dan bidang] Bagaimana sikap tubuh pada posisi anatomis standar? :: Berdiri tegak, pandangan ke depan, lengan di samping dengan telapak menghadap depan, kaki lurus mengarah ke depan.
+- [Posisi dan bidang] Kanan dan kiri dalam laporan klinis merujuk pada siapa? :: Selalu pasien, bukan pemeriksa.
+- [Posisi dan bidang] Bidang apa membagi tubuh menjadi kanan dan kiri sama besar? :: Bidang median (midsagital).
+- [Posisi dan bidang] Bidang apa membagi anterior dan posterior? :: Bidang koronal (frontal).
+- [Posisi dan bidang] Bidang apa membagi superior dan inferior? :: Bidang transversal (aksial).
+- [Posisi dan bidang] Apa beda posisi prone dan supine? :: Prone: tengkurap. Supine: telentang.
+- [Istilah arah] Apa arti istilah medial, lateral, dan intermediate? :: Medial lebih dekat garis tengah, lateral lebih jauh, intermediate di antara keduanya.
+- [Istilah arah] Apa beda istilah proksimal dan distal? :: Proksimal lebih dekat pangkal anggota gerak, distal lebih jauh.
+- [Istilah arah] Pada posisi anatomis, mana yang lateral: radius atau ulna? Fibula atau tibia? :: Radius lateral terhadap ulna. Fibula lateral terhadap tibia.
+- [Istilah arah] Apa istilah anatomi lawan dari superfisial? :: Profunda (lebih jauh dari permukaan).
+- [Istilah arah] Apa beda ipsilateral dan kontralateral pada tubuh? :: Ipsilateral: sisi yang sama. Kontralateral: sisi berlawanan.
+- [Regio] Regio popliteal dan antekubital ada di mana? :: Popliteal: belakang lutut. Antekubital: depan siku.
+- [Regio] Apa isi mediastinum, dan di bagian mana jantung? :: Jantung, pembuluh besar, trakea, esofagus, dan lain-lain. Jantung dalam perikardium di mediastinum tengah.
+- [Regio] Apa contoh organ yang letaknya retroperitoneal? :: Ginjal.
+- [Regio] Apa beda pleura viseral dan pleura parietal? :: Viseral menempel di paru, parietal melapisi dinding dada. Di antaranya rongga pleura.
+- [Gerak] Apa beda gerakan abduksi dan adduksi? :: Abduksi menjauhi bidang median, adduksi mendekati.
+- [Gerak] Apa yang dimaksud dengan gerakan sirkumduksi? :: Gabungan fleksi, abduksi, ekstensi, adduksi sehingga ujung distal membentuk lingkaran.
+- [Gerak] Apa beda gerakan pronasi dan supinasi? :: Supinasi: telapak ke depan. Pronasi: telapak ke belakang, radius menyilang ulna.
+- [Gerak] Apa beda gerakan inversi dan eversi? :: Inversi: telapak kaki menghadap medial. Eversi: menghadap lateral.
+- [Gerak] Elevasi scapula itu gerak ke mana? :: Ke superior, seperti mengangkat bahu.
+- [Gerak] Gerak ibu jari kembali dari oposisi disebut? :: Reposisi.
+- [Tulang dan sendi] Sebutkan tulang yang termasuk rangka aksial. :: Tengkorak, hioid, vertebra, sternum, iga.
+- [Tulang dan sendi] Klavikula dan skapula termasuk rangka apa? :: Apendikular (gelang bahu).
+- [Tulang dan sendi] Patela termasuk tulang apa, dan apa fungsinya? :: Sesamoid di tendon quadriceps; memperbesar lengan momen.
+- [Tulang dan sendi] Metakarpal termasuk bentuk tulang apa? :: Tulang panjang.
+- [Tulang dan sendi] Lapisan mana yang menyediakan sel pembentuk tulang pada fraktur? :: Periosteum.
+- [Tulang dan sendi] Lapisan dalam kapsul sendi sinovial? :: Membran sinovial.
+- [Tulang dan sendi] Kenapa kartilago artikular sulit sembuh? :: Tidak punya perikondrium dan tidak mendapat darah langsung.
+- [Tulang dan sendi] Sendi bahu termasuk bentuk apa? :: Peluru (ball and socket).
+- [Tulang dan sendi] Sendi radiokarpal termasuk jenis sendi apa? :: Kondiloid, dua sumbu.
+- [Jaringan penunjang] Apa beda tendon, ligamen, dan aponeurosis? :: Tendon: otot ke tulang. Ligamen: tulang ke tulang. Aponeurosis: tendon lebar pipih.
+- [Jaringan penunjang] Apa fungsi bursa di sekitar sendi? :: Mengurangi gesekan, misalnya antara tendon dan tulang.
+- [Jaringan penunjang] Kenapa sindrom kompartemen bisa terjadi pada anggota gerak? :: Fasia profunda sulit meregang, sehingga tekanan naik dan perfusi turun.
+- [Pembuluh dan saraf] Apa definisi arteri menurut arah alirannya? :: Pembuluh yang membawa darah menjauhi jantung.
+- [Pembuluh dan saraf] Apa itu end artery? Contohnya? :: Arteri tanpa kolateral berarti; arteri sentral retina.
+- [Pembuluh dan saraf] Apa nama selubung tiap fasikulus saraf? :: Perineurium.
+- [Pembuluh dan saraf] Apa beda pengertian dermatom dan miotom? :: Dermatom: kulit dari satu akar saraf. Miotom: otot dari satu segmen.
+- [Pembuluh dan saraf] Dermatom berapa untuk puting dan umbilikus? :: T4 dan T10.
+- [Pembuluh dan saraf] Bagaimana mekanisme terjadinya nyeri alih viseral? :: Aferen viseral dan somatik masuk segmen medula spinalis yang sama.
+- [Pembuluh dan saraf] Nyeri kandung empedu sering dirasakan di mana selain perut? :: Bahu kanan.

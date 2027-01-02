@@ -62,6 +62,10 @@ Evaluasi awal sebaiknya mencakup inspeksi aurikula dan mastoid, palpasi tragus/p
 
 **Dermatitis kontak/eczema**: pruritus dominan, sisik, kulit kering, atau erupsi setelah paparan obat tetes/produk tertentu. Neomisin, misalnya, dapat menimbulkan sensitisasi pada sebagian pasien.
 
+```visual
+{"jenis":"banding","judul":"Otitis eksterna atau otitis media","panel":[{"judul":"Eksterna","nilai":["Nyeri","Edema dan sekret","Biasanya normal"],"nada":"info"},{"judul":"Media akut","nilai":["Tidak","Umumnya normal","Merah, menonjol"],"nada":"warn"}],"baris":["Nyeri tarik aurikula","Liang telinga","Membran timpani"]}
+```
+
 ## Tatalaksana Acute Uncomplicated Otitis Externa
 
 Prinsip utama adalah mengendalikan nyeri, membersihkan kanal bila diperlukan dan aman, serta memberikan terapi topikal. Pada AOE difus tanpa komplikasi, terapi topikal merupakan lini pertama dan antibiotik sistemik tidak diberikan secara rutin.
@@ -144,6 +148,9 @@ NOE adalah indikasi rujukan THT segera. Evaluasi dapat mencakup kultur jaringan/
 
 Jangan memperlakukan pasien diabetes dengan nyeri telinga berat persisten dan granulation tissue sebagai ‘swimmer’s ear biasa’.
 
+> [!warning] Otitis eksterna nekrotikans
+> - Diabetes lansia dengan nyeri hebat dan jaringan granulasi di liang telinga: rujuk segera
+
 ## Pencegahan & Edukasi
 
 Pencegahan berfokus pada mempertahankan integritas kulit kanal dan mengurangi kelembapan berlebih.
@@ -181,23 +188,11 @@ Seorang perempuan 68 tahun dengan diabetes tidak terkontrol mengalami nyeri teli
 
 ## Flashcard {kartu}
 
-- [Diagnosis Banding] Jelaskan Otitis media akut (AOM) dalam konteks Diagnosis Banding (Otitis Eksterna). :: Nyeri telinga dan demam dapat menyerupai OE, tetapi temuan utama terletak pada membran timpani dan telinga tengah. Tragal tenderness biasanya tidak dominan.
-- [Diagnosis Banding] Apa yang dimaksud dengan Mastoiditis pada Diagnosis Banding (Otitis Eksterna)? :: Nyeri dan bengkak retroaurikular, eritema mastoid, serta aurikula terdorong ke depan. Ini bukan gambaran AOE sederhana dan membutuhkan evaluasi segera.
-- [Diagnosis Banding] Apa yang dimaksud dengan Myringitis pada Diagnosis Banding (Otitis Eksterna)? :: Inflamasi terutama pada membran timpani, kadang terdapat bula/vesikel; edema kanal tidak menjadi temuan utama.
-- [Diagnosis Banding] Jelaskan Ramsay Hunt syndrome dalam konteks Diagnosis Banding (Otitis Eksterna). :: Vesikel herpetik di pinna atau kanal disertai nyeri, dapat disertai paralisis fasialis dan gangguan rasa.
-- [Diagnosis Banding] Apa yang dimaksud dengan Referred otalgia pada Diagnosis Banding (Otitis Eksterna)? :: Pemeriksaan telinga dapat normal; sumber nyeri dapat berasal dari gigi, temporomandibular joint, faring, laring, atau struktur kepala-leher lain.
-- [Diagnosis Banding] Apa yang dimaksud dengan Dermatitis kontak/eczema pada Diagnosis Banding (Otitis Eksterna)? :: Pruritus dominan, sisik, kulit kering, atau erupsi setelah paparan obat tetes/produk tertentu. Neomisin, misalnya, dapat menimbulkan sensitisasi pada sebagian pasien.
-- [Otitis Eksterna] Apa yang dimaksud dengan Otitis eksterna pada Otitis Eksterna? :: Inflamasi/infeksi external auditory canal
-- [Otitis Eksterna] Apa yang dimaksud dengan Faktor risiko klasik pada Otitis Eksterna? :: Berenang, kanal lembap, dan trauma cotton bud
-- [Otitis Eksterna] Apa yang dimaksud dengan Patogen tersering pada Otitis Eksterna? :: Pseudomonas aeruginosa dan Staphylococcus aureus
-- [Otitis Eksterna] Apa yang dimaksud dengan Otoskopi pada Otitis Eksterna? :: Edema + eritema kanal ± debris/otorrhea
-- [Otitis Eksterna] Apa yang perlu diingat tentang Uncomplicated AOE pada Otitis Eksterna? :: Terapi topikal adalah lini pertama
-- [Otitis Eksterna] Apa yang perlu diingat tentang Kanal sangat bengkak pada Otitis Eksterna? :: Pertimbangkan ear wick agar obat topikal masuk
-- [Otitis Eksterna] Apa jawaban atau kesimpulan untuk petunjuk berikut: Membran timpani perforasi/tidak jelas pada Otitis Eksterna? :: Hindari preparat ototoksik; quinolone otic biasanya lebih aman
-- [Otitis Eksterna] Apa jawaban atau kesimpulan untuk petunjuk berikut: Tidak membaik 48–72 jam pada Otitis Eksterna? :: Evaluasi ulang diagnosis, teknik, obstruksi, jamur, atau NOE
-- [Otitis Eksterna] Apa jawaban atau kesimpulan untuk petunjuk berikut: Pruritus dominan + debris jamur pada Otitis Eksterna? :: Otomycosis; Aspergillus/Candida sering ditemukan
-- [Otitis Eksterna] Apa yang perlu diingat tentang Necrotizing otitis externa pada Otitis Eksterna? :: Urgent ENT, kultur, imaging sesuai indikasi, dan terapi antimikroba sistemik berbasis kultur
-- [Tatalaksana Acute Uncomplicated Otitis Externa] Sebutkan hal-hal penting tentang Pertimbangkan bila pada Tatalaksana Acute Uncomplicated Otitis Externa (Otitis Eksterna). :: • Infeksi menyebar melampaui EAC, misalnya selulitis aurikula/wajah
-  • Pasien memiliki diabetes tidak terkontrol atau imunokompromais dengan risiko penyebaran
-  • Terdapat kondisi yang membuat terapi topikal tidak mungkin diberikan
-  • Terdapat kecurigaan NOE, yang justru membutuhkan pendekatan sistemik yang jauh lebih agresif
+- [Otitis eksterna] Di bagian telinga mana otitis eksterna itu terjadi? :: Liang telinga luar.
+- [Otitis eksterna] Sebutkan faktor risiko klasik untuk kejadian otitis eksterna. :: Berenang, liang lembap, trauma cotton bud.
+- [Otitis eksterna] Sebutkan patogen tersering penyebab otitis eksterna akut itu. :: Pseudomonas aeruginosa dan Staphylococcus aureus.
+- [Otitis eksterna] Tanda fisik apa paling khas pada otitis eksterna? :: Nyeri saat tragus ditekan atau daun telinga ditarik.
+- [Otitis eksterna] Apa terapi lini pertama otitis eksterna tanpa komplikasi? :: Obat tetes telinga topikal.
+- [Otitis eksterna] Apa kegunaan ear wick pada liang yang bengkak? :: Membantu obat topikal masuk.
+- [Otitis eksterna] Obat tetes apa dihindari bila membran timpani perforasi? :: Preparat ototoksik (misalnya aminoglikosida).
+- [Otitis eksterna] Apakah antibiotik oral rutin diperlukan pada kasus sederhana? :: Tidak rutin.

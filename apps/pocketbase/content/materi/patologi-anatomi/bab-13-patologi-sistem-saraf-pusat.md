@@ -420,6 +420,14 @@ Kenali pola berikut secepat mungkin:
 - Meningioma adalah extra-axial; gliomas adalah intra-axial.
 - Medulloblastoma dapat menyebar melalui CSF dan menghasilkan drop metastases.
 
+```visual
+{"jenis":"pasangan","judul":"Penanda histologis otak","pasangan":[{"a":"Alzheimer","b":"Plak amiloid dan neurofibrillary tangle"},{"a":"Parkinson","b":"Badan Lewy"},{"a":"Rabies","b":"Badan Negri"},{"a":"Glioblastoma","b":"Nekrosis dengan pseudopalisade"},{"a":"Meningioma","b":"Badan psammoma dan pusaran"}]}
+```
+
+```visual
+{"jenis":"alur","judul":"Infark otak","langkah":[{"t":"12–24 jam: neuron merah","nada":"warn"},{"t":"Hari 1–3: neutrofil","nada":"warn"},{"t":"Hari 3–7: makrofag membersihkan","nada":"info"},{"t":"Berminggu-minggu: rongga dan gliosis","d":"Nekrosis likuefaktif","nada":"bad"}]}
+```
+
 ## High-Yield Exam Pearls — Sistem Saraf Pusat {highyield}
 
 1. Red neuron = acute hypoxic-ischemic neuronal injury.
@@ -465,90 +473,11 @@ Kenali pola berikut secepat mungkin:
 
 ## Flashcard {kartu}
 
-- [Cerebral Edema] Pada Cerebral Edema, apa clinical cluenya (Patologi Sistem Saraf Pusat)? :: Edema serebri berat → peningkatan ICP → sakit kepala, muntah, penurunan kesadaran, papilledema, dan risiko herniasi.
-- [Herniasi Otak] Apa yang dimaksud dengan Subfalcine herniation pada Herniasi Otak (Patologi Sistem Saraf Pusat)? :: Cingulate gyrus terdorong di bawah falx cerebri. Dapat menekan anterior cerebral artery.
-- [Herniasi Otak] Apa yang dimaksud dengan Transtentorial/uncal herniation pada Herniasi Otak (Patologi Sistem Saraf Pusat)? :: Medial temporal lobe terdorong melalui tentorial notch. Dapat menekan CN III → pupil ipsilateral dilatasi, serta posterior cerebral artery. Kompresi batang otak dapat menyebabkan Duret hemorrhages.
-- [Herniasi Otak] Apa yang dimaksud dengan Tonsillar herniation pada Herniasi Otak (Patologi Sistem Saraf Pusat)? :: Cerebellar tonsils terdorong melalui foramen magnum dan dapat menekan medulla. Ini merupakan keadaan yang sangat berbahaya karena dapat mengganggu pusat respirasi dan kardiovaskular.
-- [Cerebral Infarction] Apa yang dimaksud dengan minggu berikutnya pada Cerebral Infarction (Patologi Sistem Saraf Pusat)? :: Reactive gliosis dan vascular proliferation
-- [Intracerebral Hemorrhage] Pada Intracerebral Hemorrhage, apa lokasi klasiknya (Patologi Sistem Saraf Pusat)? :: Basal ganglia, thalamus, pons, dan cerebellum.
-- [Subarachnoid Hemorrhage] Pada Subarachnoid Hemorrhage, apa clinical cluenya (Patologi Sistem Saraf Pusat)? :: Sudden severe “worst headache of life”, neck stiffness, dan kehilangan kesadaran.
-- [Diffuse Axonal Injury] Pada Diffuse Axonal Injury, apa clinical cluenya? :: Severe trauma dengan koma yang tidak dapat dijelaskan oleh mass lesion besar.
-- [Acute Bacterial Meningitis] Pada Acute Bacterial Meningitis, apa komplikasinya (Patologi Sistem Saraf Pusat)? :: Cerebral edema, vasculitis, infarction, hydrocephalus, dan cranial nerve injury.
-- [HSV Encephalitis] Pada HSV Encephalitis, apa clinical cluenya (Patologi Sistem Saraf Pusat)? :: Fever + altered mental status + seizures + temporal-lobe abnormalities.
-- [Multiple Sclerosis] Pada Multiple Sclerosis, apa lokasi umumnya (Patologi Sistem Saraf Pusat)? :: Periventricular white matter, optic nerves, brainstem, cerebellar pathways, dan spinal cord.
-- [Multiple Sclerosis] Pada Multiple Sclerosis, apa imaging cluenya (Patologi Sistem Saraf Pusat)? :: Periventricular lesions yang dapat tersusun seperti Dawson fingers.
-- [Parkinson Disease] Apa yang dimaksud dengan Signature pathology pada Parkinson Disease (Patologi Sistem Saraf Pusat)? :: Lewy bodies, yaitu intracytoplasmic inclusions yang mengandung α-synuclein.
-- [Huntington Disease] Pada Huntington Disease, apa morfologi khasnya (Patologi Sistem Saraf Pusat)? :: Atrophy caudate nucleus dan putamen → enlargement of lateral ventricles.
-- [Huntington Disease] Pada Huntington Disease, apa clinical cluenya (Patologi Sistem Saraf Pusat)? :: Chorea + psychiatric symptoms + progressive cognitive decline.
-- [Amyotrophic Lateral Sclerosis] Pada Amyotrophic Lateral Sclerosis, apa clinical cluenya? :: Progressive weakness dengan kombinasi UMN + LMN signs, umumnya tanpa sensory loss dominan.
-- [Glioblastoma] Pada Glioblastoma, apa clinical cluenya (Patologi Sistem Saraf Pusat)? :: Rapidly progressive neurologic deficit dengan infiltrative cerebral mass.
-- [Oligodendroglioma] Jelaskan Definisi molecular klasik dalam konteks Oligodendroglioma (Patologi Sistem Saraf Pusat). :: IDH-mutant dan 1p/19q-codeleted.
-- [Ependymoma] Apa yang dimaksud dengan Signature morphology pada Ependymoma (Patologi Sistem Saraf Pusat)? :: Perivascular pseudorosettes, dengan tumor cells tersusun mengelilingi pembuluh darah dan processes menuju vessel wall.
-- [Medulloblastoma] Pada Medulloblastoma, apa histologinya (Patologi Sistem Saraf Pusat)? :: Densely packed small round blue cells dengan high mitotic activity. Homer Wright rosettes dapat ditemukan.
-- [Schwannoma] Apa yang dimaksud dengan Verocay bodies pada Schwannoma (Patologi Sistem Saraf Pusat)? :: Palisading nuclei dengan acellular zones.
-- [Patologi Sistem Saraf Pusat] Apa yang dimaksud dengan Red neuron pada Patologi Sistem Saraf Pusat? :: Acute hypoxic-ischemic neuronal injury
-- [Patologi Sistem Saraf Pusat] Apa jawaban atau kesimpulan untuk petunjuk berikut: Uncal herniation dapat menekan CN III pada Patologi Sistem Saraf Pusat? :: Ipsilateral dilated pupil
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Berry aneurysm rupture pada Patologi Sistem Saraf Pusat? :: Subarachnoid hemorrhage
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Epidural hematoma pada Patologi Sistem Saraf Pusat? :: Middle meningeal artery + lucid interval
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Subdural hematoma pada Patologi Sistem Saraf Pusat? :: Bridging veins + crescent-shaped collection
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Diffuse axonal injury pada Patologi Sistem Saraf Pusat? :: Rotational acceleration/deceleration + corpus callosum/brainstem lesions
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Bacterial meningitis pada Patologi Sistem Saraf Pusat? :: Neutrophils, high protein, low glucose
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Viral meningitis pada Patologi Sistem Saraf Pusat? :: Lymphocytes dan glucose relatif normal
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang HSV encephalitis pada Patologi Sistem Saraf Pusat? :: Temporal-lobe hemorrhagic necrosis
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Negri bodies pada Patologi Sistem Saraf Pusat? :: Rabies
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang PML pada Patologi Sistem Saraf Pusat? :: JC virus infects oligodendrocytes
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang NMOSD pada Patologi Sistem Saraf Pusat? :: Anti-AQP4, optic nerve + spinal cord dominant
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Alzheimer pada Patologi Sistem Saraf Pusat? :: Extracellular Aβ plaques + intracellular hyperphosphorylated tau tangles
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Parkinson pada Patologi Sistem Saraf Pusat? :: Substantia nigra neuronal loss + α-synuclein Lewy bodies
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Huntington pada Patologi Sistem Saraf Pusat? :: CAG expansion + caudate atrophy
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang CJD pada Patologi Sistem Saraf Pusat? :: Spongiform change + rapidly progressive dementia + minimal inflammation
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Glioblastoma pada Patologi Sistem Saraf Pusat? :: Pseudopalisading necrosis + microvascular proliferation
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Pilocytic astrocytoma pada Patologi Sistem Saraf Pusat? :: Rosenthal fibers + eosinophilic granular bodies
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Oligodendroglioma pada Patologi Sistem Saraf Pusat? :: IDH-mutant + 1p/19q-codeleted + fried egg/chicken wire
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Ependymoma pada Patologi Sistem Saraf Pusat? :: Perivascular pseudorosettes
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Medulloblastoma pada Patologi Sistem Saraf Pusat? :: Child + cerebellum + small round blue cells + CSF drop metastases
-- [Patologi Sistem Saraf Pusat] Apa yang perlu diingat tentang Meningioma pada Patologi Sistem Saraf Pusat? :: Dural-based + whorls + psammoma bodies
-- [Hypoxic-Ischemic Encephalopathy] Sebutkan hal-hal penting tentang Selective vulnerability pada Hypoxic-Ischemic Encephalopathy (Patologi Sistem Saraf Pusat). :: • Hippocampal CA1 neurons sangat sensitif
-  • Purkinje cells di cerebellum sensitif
-  • Cortical neurons pada watershed zones juga rentan
-- [Cerebral Infarction] Sebutkan perubahan morfologis secara umum pada Cerebral Infarction (Patologi Sistem Saraf Pusat). :: • 12–24 jam: red neurons
-  • 1–3 hari: neutrophils meningkat
-  • 3–7 hari: macrophages/microglia membersihkan debris
-  • Minggu berikutnya: reactive gliosis dan vascular proliferation
-  • Akhirnya terbentuk cystic cavity dengan gliotic wall
-- [Epidural, Subdural, dan Subarachnoid Hemorrhage] Sebutkan hal-hal penting tentang Epidural hematoma pada Epidural, Subdural, dan Subarachnoid Hemorrhage (Patologi Sistem Saraf Pusat). :: • Biasanya middle meningeal artery
-  • Sering terkait temporal bone fracture
-  • Lucid interval dapat terjadi
-  • Bentuk imaging klasik lentiform/biconvex
-- [Epidural, Subdural, dan Subarachnoid Hemorrhage] Sebutkan hal-hal penting tentang Subdural hematoma pada Epidural, Subdural, dan Subarachnoid Hemorrhage (Patologi Sistem Saraf Pusat). :: • Rupture bridging veins
-  • Risiko meningkat pada elderly dan brain atrophy
-  • Bentuk imaging crescent-shaped
-- [Epidural, Subdural, dan Subarachnoid Hemorrhage] Sebutkan hal-hal penting tentang Subarachnoid hemorrhage pada Epidural, Subdural, dan Subarachnoid Hemorrhage (Patologi Sistem Saraf Pusat). :: • Darah berada di subarachnoid space dan bercampur CSF
-  • Aneurysmal rupture adalah penyebab klasik nontraumatik
-- [Multiple Sclerosis] Sebutkan hal-hal penting tentang Active plaque pada Multiple Sclerosis (Patologi Sistem Saraf Pusat). :: • Demyelination
-  • Macrophages berisi myelin debris
-  • Perivascular lymphocytes
-  • Relative axonal preservation pada fase awal
-- [Alzheimer Disease] Sebutkan hal-hal penting tentang Signature pathology pada Alzheimer Disease (Patologi Sistem Saraf Pusat). :: • Extracellular β-amyloid plaques
-  • Intracellular neurofibrillary tangles berisi hyperphosphorylated tau
-  • Neuronal loss dan gliosis
-- [Glioblastoma] Sebutkan hal-hal penting tentang Signature histology pada Glioblastoma (Patologi Sistem Saraf Pusat). :: • Necrosis dengan pseudopalisading tumor cells
-  • Microvascular/endothelial proliferation
-  • Marked pleomorphism dan mitotic activity
-- [Pilocytic Astrocytoma] Sebutkan hal-hal penting tentang Signature morphology pada Pilocytic Astrocytoma (Patologi Sistem Saraf Pusat). :: • Biphasic pattern
-  • Piloid cells
-  • Rosenthal fibers
-  • Eosinophilic granular bodies
-- [Oligodendroglioma] Sebutkan hal-hal penting tentang Signature morphology pada Oligodendroglioma (Patologi Sistem Saraf Pusat). :: • Round nuclei dengan perinuclear halos → “fried-egg” appearance
-  • Delicate branching “chicken-wire” capillaries
-  • Calcification dapat ditemukan
-- [Meningioma] Sebutkan hal-hal penting tentang Signature morphology pada Meningioma (Patologi Sistem Saraf Pusat). :: • Whorled architecture
-  • Psammoma bodies
-- [Schwannoma] Sebutkan hal-hal penting tentang Signature morphology pada Schwannoma (Patologi Sistem Saraf Pusat). :: • Antoni A areas: hypercellular
-  • Antoni B areas: hypocellular/myxoid
-  • Verocay bodies: palisading nuclei dengan acellular zones
-- [Watershed Infarction] Apa poin high-yield (pearl) tentang Watershed Infarction (Patologi Sistem Saraf Pusat)? :: Severe hypotension → bilateral border-zone infarcts.
-- [Neuromyelitis Optica Spectrum Disorder] Apa jebakan yang sering muncul pada soal tentang Neuromyelitis Optica Spectrum Disorder? :: NMOSD bukan sekadar “MS yang lebih berat”; patogenesis dan target antigennya berbeda.
-- [Parkinson Disease] Apa korelasi klinis dari Parkinson Disease (Patologi Sistem Saraf Pusat)? :: Bradykinesia, rigidity, resting tremor, dan postural instability.
-- [Prion Disease — Creutzfeldt–Jakob Disease] Apa poin high-yield (pearl) tentang Prion Disease — Creutzfeldt–Jakob Disease? :: Spongiform encephalopathy + rapidly progressive dementia → pikirkan prion disease.
-- [Oligodendroglioma] Apa poin high-yield (pearl) tentang Oligodendroglioma (Patologi Sistem Saraf Pusat)? :: Fried egg + chicken wire + 1p/19q codeletion → oligodendroglioma.
+- [Iskemia dan edema] Apa tanda jejas hipoksik-iskemik akut pada sel neuron? :: Red neuron.
+- [Iskemia dan edema] Jenis nekrosis apa yang terjadi pada infark otak? :: Nekrosis likuefaktif.
+- [Iskemia dan edema] Sebutkan bagian otak yang sangat rentan terhadap hipoksia. :: Hipokampus CA1 dan sel Purkinje.
+- [Iskemia dan edema] Apa beda edema vasogenik dengan edema sitotoksik otak? :: Vasogenik: sawar rusak; sitotoksik: pompa gagal.
+- [Herniasi dan perdarahan] Saraf apa tertekan pada kejadian herniasi unkus otak? :: Saraf III, pupil ipsilateral melebar.
+- [Herniasi dan perdarahan] Mengapa herniasi tonsil serebelum sangat mengancam nyawa? :: Menekan medula oblongata.
+- [Herniasi dan perdarahan] Sebutkan lokasi khas perdarahan otak akibat hipertensi kronik. :: Ganglia basal, talamus, pons, serebelum.
+- [Herniasi dan perdarahan] Apa nama mikroaneurisma akibat hipertensi kronik di otak? :: Charcot-Bouchard.

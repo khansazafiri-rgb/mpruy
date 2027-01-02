@@ -58,6 +58,8 @@ Ginjal menerima proporsi cardiac output yang sangat besar untuk ukurannya, sekit
 
 **Keunikan**: glomerular capillaries berada di antara dua arteriol.
 
+![Nefron beserta pembuluh darahnya.](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2611_Blood_Flow_in_the_Nephron.jpg/960px-2611_Blood_Flow_in_the_Nephron.jpg "2611 Blood Flow in the Nephron, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Empat Proses Dasar Renal
 
 **Filtration**: plasma → Bowman space.
@@ -71,6 +73,10 @@ Ginjal menerima proporsi cardiac output yang sangat besar untuk ukurannya, sekit
 Jika zat difiltrasi dan seluruhnya direabsorpsi → excretion ≈ 0.
 
 Jika zat difiltrasi dan tidak direabsorpsi/sekresi → excretion = filtered load.
+
+```visual
+{"jenis":"alur","judul":"Empat proses ginjal","langkah":[{"t":"Filtrasi di glomerulus","nada":"info"},{"t":"Reabsorpsi kembali ke darah","d":"Terbanyak di tubulus proksimal","nada":"good"},{"t":"Sekresi ke tubulus","nada":"warn"},{"t":"Ekskresi dalam urine","d":"filtrasi - reabsorpsi + sekresi","nada":"neu"}]}
+```
 
 ## Renal Corpuscle dan Filtration Barrier
 
@@ -222,6 +228,8 @@ Macula densa mendeteksi tubular NaCl.
 
 JG cells adalah modified smooth muscle cells afferent arteriole yang menghasilkan renin.
 
+![Aparatus jukstaglomerular: makula densa dan sel granular.](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Juxtaglomerular_Apparatus_and_Glomerulus.jpg/960px-Juxtaglomerular_Apparatus_and_Glomerulus.jpg "Juxtaglomerular Apparatus and Glomerulus, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Stimulus Pelepasan Renin
 
 Renin meningkat pada:
@@ -276,6 +284,10 @@ V = urine flow rate.
 Pₓ = plasma concentration.
 
 Clearance bukan sekadar “jumlah zat yang keluar”.
+
+```visual
+{"jenis":"kalkulator","judul":"Klirens","input":[{"k":"u","l":"Kadar zat dalam urine","v":100,"u":"mg/dL"},{"k":"v","l":"Aliran urine","v":1,"u":"mL/menit"},{"k":"p","l":"Kadar zat dalam plasma","v":1,"u":"mg/dL"}],"langkah":[{"k":"e","l":"Laju ekskresi","f":"u*v/100","u":"mg/menit"}],"hasil":{"l":"Klirens","f":"u*v/p","u":"mL/menit","catatan":"Untuk inulin, nilai ini sama dengan GFR."},"contoh":[{"nama":"Seperti inulin","nilai":{"u":125,"v":1,"p":1}},{"nama":"Glukosa normal","nilai":{"u":0,"v":1,"p":90}}]}
+```
 
 ## Inulin Clearance
 
@@ -586,6 +598,8 @@ Flow berkelanjutan mengulang proses ini sepanjang loop.
 
 **Hasil**: corticomedullary osmotic gradient.
 
+![Reabsorpsi dan sekresi di tiap segmen nefron.](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2618_Nephron_Secretion_Reabsorption.jpg/960px-2618_Nephron_Secretion_Reabsorption.jpg "2618 Nephron Secretion Reabsorption, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Vasa Recta: Countercurrent Exchange
 
 Vasa recta mempertahankan medullary gradient dengan aliran lambat dan hairpin arrangement.
@@ -762,6 +776,10 @@ Site of action menentukan potency dan efek elektrolit.
 
 **Urutan high-yield**: PCT → loop → DCT → collecting duct.
 
+```visual
+{"jenis":"pasangan","judul":"Segmen nefron dan diuretiknya","pasangan":[{"a":"Tubulus proksimal","b":"Penghambat karbonat anhidrase"},{"a":"Lengkung Henle tebal","b":"Furosemid pada NKCC2"},{"a":"Tubulus distal awal","b":"Tiazid"},{"a":"Duktus kolektivus","b":"Spironolakton dan amilorid"}]}
+```
+
 ## Carbonic Anhydrase Inhibitor
 
 **Contoh**: acetazolamide.
@@ -934,6 +952,28 @@ NaCl pumping TAL → medullary gradient + urea recycling + vasa recta preserves 
 
 effective circulating volume ↓ → renal perfusion/NaCl delivery ↓ + sympathetic β₁ ↑ → renin → Ang II → efferent support + vasoconstriction + aldosterone + thirst/ADH → Na⁺/water retention → volume/pressure restored.
 
+## Latihan Hitung Klirens dan Ekskresi
+
+- **Klirens**: (60 mg/mL × 2 mL/menit) / 2 mg/mL = 60 mL/menit.
+- **GFR dari inulin**: (100 mg/mL × 1 mL/menit) / 1 mg/mL = 100 mL/menit.
+- **Beban filtrasi glukosa**: 120 mL/menit × 1 mg/mL = 120 mg/menit.
+- **Fraksi filtrasi**: 125 / 625 = 20%.
+- **Sekresi netto**: difiltrasi 50 mg/menit, diekskresi 70 → disekresi 20 mg/menit.
+- **Klirens osmolar**: (600 × 1 L/hari) / 300 = 2 L/hari. **Klirens air bebas** = V − Cosm = 1 − 2 = −1 L/hari (air ditahan).
+
+Klirens lebih besar dari GFR (misalnya PAH) menandakan sekresi; lebih kecil menandakan reabsorpsi.
+
+## Obat dan Keadaan yang Mengubah Hemodinamik Glomerulus
+
+- **NSAID** menghambat prostaglandin pelebar arteriol aferen → GFR turun saat perfusi ginjal rendah.
+- **Penghambat ACE / ARB** menghilangkan konstriksi eferen → GFR turun, terutama pada **stenosis arteri renalis bilateral**.
+- **Simpatis kuat** (perdarahan berat) menyempitkan arteriol ginjal → GFR turun.
+- **Obstruksi ureter** menaikkan tekanan kapsula Bowman → GFR turun.
+- Aliran darah medula yang terlalu deras **mencuci gradien** osmotik → kemampuan memekatkan urin turun.
+
+> [!klinis] Petunjuk dari urin
+> Proteinuria (terutama albumin) menunjuk gangguan sawar filtrasi. **Hematuria dengan silinder eritrosit** menunjukkan sumber perdarahan dari glomerulus.
+
 ## Ringkasan Super High-Yield {highyield}
 
 - Excretion = filtration + secretion − reabsorption.
@@ -974,81 +1014,35 @@ effective circulating volume ↓ → renal perfusion/NaCl delivery ↓ + sympath
 
 ## Flashcard {kartu}
 
-- [Peta Besar Fisiologi Ginjal] Pada Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi, apa alur utamanya? :: Renal blood flow → glomerular filtration → tubular reabsorption + tubular secretion → urinary excretion.
-- [Peta Besar Fisiologi Ginjal] Jelaskan Persamaan paling penting dalam konteks Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi. :: Excretion = Filtration + Secretion − Reabsorption.
-- [Aliran Darah Ginjal] Apa yang dimaksud dengan Keunikan pada Aliran Darah Ginjal? :: Glomerular capillaries berada di antara dua arteriol.
-- [Empat Proses Dasar Renal] Apa yang dimaksud dengan Filtration pada Empat Proses Dasar Renal? :: Plasma → Bowman space.
-- [Empat Proses Dasar Renal] Apa yang dimaksud dengan Secretion pada Empat Proses Dasar Renal? :: Blood → tubular lumen.
-- [Filtered Load] Jelaskan Filtered load zat X (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: Filtered loadₓ = GFR × Pₓ.
-- [Filtered Load] Apa yang dimaksud dengan Contoh konseptual pada Filtered Load (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi)? :: Jika plasma glucose meningkat, filtered glucose load juga meningkat selama GFR relatif tetap.
-- [Konstriksi Arteriol Eferen] Jelaskan Severe efferent constriction dalam konteks Konstriksi Arteriol Eferen. :: RBF turun berat dan oncotic pressure glomerulus meningkat sepanjang kapiler sehingga GFR akhirnya dapat menurun.
-- [Transcellular vs Paracellular] Jelaskan Transcellular pada Transcellular vs Paracellular (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: Zat melewati apical membrane → cytoplasm → basolateral membrane.
-- [Transcellular vs Paracellular] Jelaskan Paracellular pada Transcellular vs Paracellular (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: Zat bergerak di antara sel melalui tight-junction pathway.
-- [Reabsorpsi Na⁺ di PCT] Apa yang dimaksud dengan Late PCT pada Reabsorpsi Na⁺ di PCT? :: Cl⁻ concentration lumen meningkat sehingga NaCl reabsorption menjadi lebih dominan, termasuk paracellular transport.
-- [Reabsorpsi Glucose: SGLT] Apa yang dimaksud dengan SGLT1 pada Reabsorpsi Glucose: SGLT? :: Lebih distal, high-affinity.
-- [Loop of Henle: Fungsi Besar] Apa yang dimaksud dengan Descending limb pada Loop of Henle: Fungsi Besar? :: Lebih water-permeable.
-- [Late Distal Tubule dan Collecting Duct] Apa yang dimaksud dengan Principal cells pada Late Distal Tubule dan Collecting Duct? :: Na⁺ reabsorption, K⁺ secretion, water reabsorption regulated by ADH.
-- [Countercurrent Multiplier] Pada Countercurrent Multiplier, apa hasilnya (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi)? :: Corticomedullary osmotic gradient.
-- [Osmolar Clearance] Jelaskan Osmolar clearance (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: Cosm = Uosm × V / Posm.
-- [Free-Water Clearance] Apa yang dimaksud dengan CH₂O negatif pada Free-Water Clearance (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi)? :: Ginjal menahan free water → urine concentrated.
-- [Volume Regulation: RAAS vs ANP] Jelaskan Volume atrial meningkat dalam konteks Volume Regulation: RAAS vs ANP. :: ANP/BNP pathways mendukung natriuresis dan menekan RAAS.
-- [Volume Regulation: RAAS vs ANP] Pada Volume Regulation: RAAS vs ANP, apa konsep besarnya? :: RAAS mempertahankan volume/pressure; natriuretic peptides membantu membuang excess Na⁺/volume.
-- [Renal Compensation pada Respiratory Disorders] Jelaskan Chronic respiratory alkalosis dalam konteks Renal Compensation pada Respiratory Disorders. :: Renal HCO₃⁻ excretion ↑.
-- [Diuretik: Peta Besar] Pada Diuretik: Peta Besar, apa urutan high-yieldnya? :: PCT → loop → DCT → collecting duct.
-- [Carbonic Anhydrase Inhibitor] Pada Carbonic Anhydrase Inhibitor, apa efeknya (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi)? :: HCO₃⁻ reabsorption ↓ → bicarbonaturia + mild natriuresis.
-- [Thiazide] Pada Thiazide, apa efeknya (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi)? :: Moderate natriuresis.
-- [Diuretic Exam Map] Apa yang dimaksud dengan PCT pada Diuretic Exam Map? :: Acetazolamide, mannitol.
-- [Diuretic Exam Map] Apa yang dimaksud dengan Collecting duct pada Diuretic Exam Map? :: Amiloride/triamterene → ENaC; spironolactone/eplerenone → aldosterone receptor; vaptan → V2 receptor.
-- [Common Calculation Patterns] Apa yang dimaksud dengan Net reabsorption pada Common Calculation Patterns? :: Filtered load − excretion rate, jika tidak ada secretion yang relevan.
-- [Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi] Apa yang dimaksud dengan Excretion pada Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi? :: Filtration + secretion − reabsorption
-- [Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi] Apa yang perlu diketahui tentang PCT pada Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi? :: ~65% Na⁺/water; glucose/amino acid hampir seluruhnya; HCO₃⁻ banyak direabsorpsi
-- [Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi] Apa yang perlu diketahui tentang TAL pada Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi? :: NKCC2, water-impermeable, diluting segment
-- [Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi] Apa yang dimaksud dengan Countercurrent exchange pada Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi? :: Vasa recta
-- [Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi] Apa yang perlu diketahui tentang PTH pada Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi? :: Ca²⁺ reabsorption ↑, phosphate reabsorption ↓, calcitriol ↑
-- [Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi] Apa yang perlu diketahui tentang Miksi pada Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi? :: Parasympathetic contracts detrusor; pudendal controls external sphincter
-- [Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi] Apa yang perlu diketahui tentang Diuretic map pada Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi? :: Acetazolamide PCT; loop TAL; thiazide DCT; K-sparing collecting; vaptan V2
-- [Fungsi Multifungsi Ginjal] Sebutkan fungsi utama pada Fungsi Multifungsi Ginjal. :: • Ekskresi waste products, obat, dan toksin
-  • Regulasi volume ECF dan tekanan darah
-  • Regulasi osmolality dan keseimbangan air
-  • Regulasi elektrolit
-  • Regulasi asam-basa
-  • Sekresi renin dan erythropoietin
-  • Aktivasi vitamin D
-  • Gluconeogenesis pada kondisi tertentu
-- [Nefron Kortikal vs Juxtamedullary] Sebutkan hal-hal penting tentang Cortical nephron pada Nefron Kortikal vs Juxtamedullary (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: • Mayoritas
-  • Glomerulus lebih superfisial
-  • Loop of Henle relatif pendek
-  • Terutama kapiler peritubular
-- [Nefron Kortikal vs Juxtamedullary] Sebutkan hal-hal penting tentang Juxtamedullary nephron pada Nefron Kortikal vs Juxtamedullary (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: • Jumlah lebih sedikit
-  • Glomerulus dekat corticomedullary junction
-  • Loop panjang ke medulla dalam
-  • Berhubungan dengan vasa recta
-  • Sangat penting untuk membentuk concentrated urine
-- [Konstriksi Arteriol Aferen] Sebutkan hal-hal penting tentang Afferent constriction pada Konstriksi Arteriol Aferen (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: • Renal blood flow ↓
-  • Glomerular capillary pressure ↓
-  • GFR ↓
-- [Dilatasi Arteriol Aferen] Sebutkan hal-hal penting tentang Afferent dilation pada Dilatasi Arteriol Aferen (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: • RBF ↑
-  • Glomerular capillary pressure ↑
-  • GFR cenderung ↑
-- [Konstriksi Arteriol Eferen] Sebutkan hal-hal penting tentang Mild–moderate efferent constriction pada Konstriksi Arteriol Eferen. :: • RPF ↓
-  • Glomerular capillary pressure ↑
-  • GFR dapat dipertahankan atau meningkat
-  • FF ↑
-- [Autoregulasi Ginjal] Sebutkan dua mekanisme utama pada Autoregulasi Ginjal (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: • Myogenic response
-  • Tubuloglomerular feedback
-- [Juxtaglomerular Apparatus] Sebutkan hal-hal penting tentang JGA pada Juxtaglomerular Apparatus (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: • Macula densa
-  • Juxtaglomerular/granular cells
-  • Extraglomerular mesangial cells
-- [Proximal Tubule: Overview] Sebutkan hal-hal penting tentang PCT mereabsorpsi kira-kira pada Proximal Tubule: Overview. :: • ~65% filtered Na⁺ dan water
-  • Sebagian besar HCO₃⁻
-  • Hampir seluruh glucose dan amino acids dalam keadaan normal
-  • Phosphate dan berbagai solut lain
-- [Thin Ascending Limb] Sebutkan hal-hal penting tentang Thin ascending limb. :: • Impermeabel terhadap water
-  • NaCl dapat keluar secara pasif di bagian tertentu
-- [Regulasi ADH] Sebutkan hal-hal penting tentang ADH meningkat terutama ketika pada Regulasi ADH (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: • Plasma osmolality ↑
-  • Effective circulating volume turun bermakna
-- [Clinical Pattern: Aldosterone Excess vs Deficiency] Sebutkan hal-hal penting tentang Aldosterone excess pada Clinical Pattern: Aldosterone Excess vs Deficiency (Fisiologi Ginjal: Filtrasi, Reabsorpsi, Sekresi). :: • Na⁺ retention/volume expansion
-  • Hypertension
-  • Hypokalemia
-  • Metabolic alkalosis tendency
-- [Konstriksi Arteriol Eferen] Apa jebakan yang sering muncul pada soal tentang Konstriksi Arteriol Eferen? :: Efek eferen pada GFR tidak selalu satu arah pada semua derajat konstriksi.
+- [Dasar] Bagaimana rumus dasar ekskresi zat oleh ginjal? :: Ekskresi = filtrasi + sekresi - reabsorpsi.
+- [Dasar] Berapa kira-kira GFR orang dewasa sehat normal? :: Sekitar 125 mL/menit (180 L/hari).
+- [Dasar] Berapa porsi curah jantung yang menuju ginjal? :: Sekitar 20-25% saat istirahat.
+- [Dasar] Apa saja tiga lapisan sawar filtrasi glomerulus? :: Endotel berfenestra, membran basal, dan slit diaphragm podosit.
+- [Filtrasi] Gaya apa yang mendorong terjadinya filtrasi glomerulus? :: Tekanan hidrostatik kapiler glomerulus.
+- [Filtrasi] Gaya apa saja yang melawan filtrasi glomerulus? :: Tekanan hidrostatik Bowman dan onkotik plasma.
+- [Filtrasi] Apa efek konstriksi arteriol aferen pada GFR? :: Aliran darah ginjal dan GFR turun.
+- [Filtrasi] Apa efek konstriksi ringan arteriol eferen ginjal? :: GFR dan fraksi filtrasi naik, aliran plasma turun.
+- [Filtrasi] Bagaimana cara menghitung fraksi filtrasi ginjal? :: GFR dibagi renal plasma flow (sekitar 20%).
+- [Filtrasi] Apa dua mekanisme autoregulasi aliran darah ginjal? :: Respons miogenik dan umpan balik tubuloglomerular.
+- [Filtrasi] Mengapa NSAID bisa menurunkan GFR pasien dehidrasi? :: Prostaglandin pelebar arteriol aferen dihambat.
+- [Klirens] Zat apa yang ideal untuk mengukur GFR? :: Inulin.
+- [Klirens] Mengapa klirens kreatinin sedikit melebihi GFR sebenarnya? :: Kreatinin juga sedikit disekresi tubulus.
+- [Klirens] Zat apa dipakai memperkirakan renal plasma flow? :: Para-aminohipurat (PAH).
+- [Klirens] Apa rumus klirens suatu zat oleh ginjal? :: C = (U x V) / P.
+- [Tubulus] Segmen mana yang mereabsorpsi natrium dan air terbanyak? :: Tubulus proksimal (sekitar 65%).
+- [Tubulus] Di mana glukosa direabsorpsi pada tubulus ginjal? :: Tubulus proksimal lewat SGLT2 lalu SGLT1.
+- [Tubulus] Mengapa glukosuria terjadi pada diabetes melitus berat? :: Beban filtrasi melampaui transport maksimum.
+- [Tubulus] Segmen mana yang permeabel air tetapi minim transport? :: Ansa Henle desendens tipis.
+- [Tubulus] Kotransporter apa yang bekerja di ansa asendens tebal? :: NKCC2 (Na+, K+, 2Cl-).
+- [Tubulus] Transporter apa dihambat tiazid di tubulus distal? :: Kotransporter Na+-Cl- (NCC).
+- [Tubulus] Apa fungsi sel prinsipal duktus kolektivus ginjal? :: Reabsorpsi Na+, sekresi K+, dan air (ADH).
+- [Tubulus] Apa fungsi sel interkalasi alfa saat asidosis? :: Sekresi H+ dan mengembalikan HCO3- ke darah.
+- [Konsentrasi urin] Bagaimana cara ADH meningkatkan reabsorpsi air ginjal? :: Lewat reseptor V2, memasang aquaporin-2 di membran apikal.
+- [Konsentrasi urin] Apa fungsi vasa recta pada medula ginjal? :: Menjaga gradien medula (penukar arus balik).
+- [Konsentrasi urin] Apa peran urea dalam pemekatan urin ginjal? :: Daur ulang urea menambah osmolaritas medula dalam.
+- [Konsentrasi urin] Mengapa furosemid mengganggu kemampuan memekatkan urin? :: Reabsorpsi NaCl turun sehingga gradien medula hilang.
+- [Konsentrasi urin] Apa arti klirens air bebas bernilai positif? :: Urin encer: air bebas dibuang.
+- [Hormon dan klinis] Apa efek PTH pada kalsium dan fosfat ginjal? :: Reabsorpsi Ca2+ naik; reabsorpsi fosfat turun.
+- [Hormon dan klinis] Hormon apa dihasilkan ginjal untuk membentuk eritrosit? :: Eritropoietin.
+- [Hormon dan klinis] Apa beda diabetes insipidus sentral dan nefrogenik? :: Sentral kurang ADH; nefrogenik ginjal tidak respons.
+- [Hormon dan klinis] Saraf apa mengendalikan sfingter uretra eksterna? :: Nervus pudendus (somatik).

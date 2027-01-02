@@ -40,6 +40,10 @@ Parameter severe high-gradient AS yang lazim dipakai: peak aortic jet velocity (
 
 ![Rekaman continuous-wave Doppler aliran transaorta. Kontur dan kecepatan puncak spektrum dipakai untuk menghitung Vmax dan mean gradient stenosis aorta. Ini rekaman fisiologis sungguhan; penentuan severe AS memerlukan angka terukur dan pemeriksaan multiparameter, bukan hanya bentuk amplop Doppler.](https://lh3.googleusercontent.com/d/16CfK2DEJmwJUmuwvYYmIN81kwekAeCIq "CardioNetworks ECHOpedia, CC BY-SA 3.0. Wikimedia Commons:.jpg. Lisensi dan ketentuan atribusi sesuai halaman sumber")
 
+```visual
+{"jenis":"pasangan","judul":"Kriteria stenosis aorta berat","pasangan":[{"a":"Kecepatan puncak","b":"4,0 m/s atau lebih"},{"a":"Gradien rata-rata","b":"40 mmHg atau lebih"},{"a":"Luas katup","b":"1,0 cm² atau kurang"}]}
+```
+
 ## AS: keputusan SAVR versus TAVI/TAVR dan pembaruan ESC 2025
 
 Symptomatic severe AS memerlukan penilaian cepat oleh Heart Team untuk valve replacement pada pasien dengan perkiraan usia harapan hidup bermakna dan manfaat neto prosedur. 2025 ESC/EACTS memperbarui pendekatan: transfemoral TAVI direkomendasikan pada pasien usia ≥70 tahun dengan tricuspid aortic valve stenosis dan anatomi sesuai; surgical aortic valve replacement (SAVR) direkomendasikan pada usia <70 tahun dengan risiko operasi rendah. Pada kelompok lainnya Heart Team mempertimbangkan komorbiditas, frailty, aortopati/BAV, anatomi annulus, akses vaskular, penyakit koroner, kebutuhan prosedur bersamaan, risiko paravalvular leak/pacemaker, durability prosthesis, kemampuan antikoagulasi dan preferensi pasien. Angka 70 bukan batas mutlak universal: bukan berarti semua usia 70 wajib TAVI tanpa mempertimbangkan anatomi. Balloon aortic valvuloplasty dapat menjadi jembatan dalam keadaan terpilih, bukan terapi definitif mayoritas calcific AS [1].
@@ -110,10 +114,6 @@ Infective endocarditis dapat menyebabkan perforasi leaflet, ruptur korda, abses 
 
 Mechanical heart valve sangat durable namun memerlukan vitamin K antagonist (warfarin) jangka panjang dengan target INR ditentukan posisi/tipe prostesis dan faktor trombotik; DOAC tidak dipakai untuk mechanical valves. Bioprosthetic valves umumnya tidak membutuhkan warfarin seumur hidup HANYA karena jenis prostesis, tetapi durability dapat terbatas akibat structural valve degeneration, dan antitrombotik pascaoperasi disesuaikan fase awal, komorbid AF dan guideline. Prosthetic dysfunction dapat berupa trombus, pannus, infeksi, paravalvular leak atau structural degeneration; echocardiography serial dan cardiac CT berguna membedakan sebab. Keluhan baru setelah valve intervention memerlukan penilaian cepat, bukan otomatis menaikkan antikoagulan.
 
-## Mixed dan multiple valve disease: jebakan hemodinamik {highyield}
-
-Pada satu katup dapat terjadi stenosis dan regurgitasi bersamaan (mis. mixed AS+AR), dan beberapa katup dapat sakit sekaligus (MS+TR atau AS+MR). Gradien transvalvular dipengaruhi flow dari lesi regurgitasi lain sehingga mungkin tampak tinggi walau area stenosis sedang. Sebaliknya low-flow akibat MR berat dapat merendahkan gradien AS. Penentuan risiko menggabungkan gejala, echo, cardiac CT/CMR, tekanan pulmonal, ukuran ventrikel serta keuntungan–risiko koreksi beberapa katup bersamaan atau bertahap. ESC/EACTS 2025 menggarisbawahi pentingnya Heart Team pada kondisi multipel; tidak semua lesi moderate aman jika dampak kumulatifnya besar.
-
 ## Kehamilan, operasi nonjantung, dan perencanaan prekonsepsi
 
 Kehamilan meningkatkan HR, volume plasma dan CO; stenosis katup yang fixed seperti severe MS/AS lebih mudah menyebabkan dekompensasi karena flow meningkat. AR/MR kronik tertentu dapat lebih ditoleransi selama afterload menurun, tetapi tidak jika sudah terdapat LV dysfunction. Pasien dengan severe stenotic lesion atau mechanical valve memerlukan konseling sebelum hamil, pemilihan anticoagulation regimen khusus, serta Pregnancy Heart Team. Operasi nonjantung pada severe symptomatic AS menaikkan risiko hemodinamik; intervensi katup sebelum prosedur elektif atau strategi bridging pada keadaan mendesak dibahas Heart Team. Tidak semua murmur pada ibu hamil patologis—tetapi keluhan sesak progresif, sinkop dan murmur diastolik memerlukan pemeriksaan lanjut.
@@ -130,9 +130,17 @@ Pemantauan bergantung lesi, severity, gejala, LV/RV remodeling serta laju progre
 
 **AORTIC STENOSIS**: ejection systolic RUSB → karotis, pressure overload LV, angina-sinkop-dispnea. AORTIC REGURGITATION: early diastolic decrescendo LSB, wide pulse pressure, LV volume overload. MITRAL STENOSIS: opening snap + diastolic rumble apex, LA pressure tinggi, AF dan emboli. MITRAL REGURGITATION: holosystolic blowing apex → axilla, LA/LV volume overload. TRICUSPID REGURGITATION: holosystolic LLSB bertambah inspirasi, kongesti vena sistemik. PULMONIC STENOSIS: systolic ejection LUSB, RV pressure overload. PULMONIC REGURGITATION: diastolic murmur LUSB, RV volume overload. Hubungkan timing murmur dengan kapan katup seharusnya membuka/menutup, bukan hanya menghafal lokasi stetoskop.
 
+```visual
+{"jenis":"banding","judul":"Empat murmur utama","panel":[{"judul":"Stenosis aorta","nilai":["Ejeksi sistolik","Sela iga 2 kanan, ke karotis"],"nada":"bad"},{"judul":"Regurgitasi aorta","nilai":["Diastolik awal, mengecil","Tepi sternum kiri"],"nada":"warn"},{"judul":"Stenosis mitral","nilai":["Diastolik tengah, ada opening snap","Apeks"],"nada":"info"},{"judul":"Regurgitasi mitral","nilai":["Sepanjang sistol","Apeks, ke aksila"],"nada":"good"}],"baris":["Fase","Lokasi dan penjalaran"]}
+```
+
 ## Algoritme klinis terintegrasi (tanpa latihan CBT)
 
 1. Murmur atau gejala baru → tentukan emergensi dan lakukan pemeriksaan klinis sistematis. 2) TTE Doppler lengkap → identifikasi katup, etiologi primer/sekunder, jenis stenosis/regurgitasi, severity multiparameter, LV/RV, tekanan pulmonal dan lesi lain. 3) Jika hasil tidak konsisten → review kualitas pengukuran; tambah TEE/3D, CT calcium score atau CMR sesuai kasus. 4) Bila severe symptomatic, severe dengan penurunan fungsi/ukuran chamber, komplikasi aritmia/PH/embolism atau acute regurgitation → rujuk Heart Valve Team untuk menentukan waktu intervensi. 5) Bedakan mekanisme pilihan: SAVR/TAVI untuk AS, repair/TEER untuk MR tertentu, PMC untuk rheumatic MS anatomi sesuai, dan operasi/transcatheter TR terpilih. 6) Optimalkan HF/AF/HTN/risiko operasi, edukasi antitrombotik prostesis serta rencana echo follow-up. 7) Jangan menetapkan tindakan hanya dari satu Vmax, gradient, atau ukuran jet warna.
+
+## Mixed dan multiple valve disease: jebakan hemodinamik {highyield}
+
+Pada satu katup dapat terjadi stenosis dan regurgitasi bersamaan (mis. mixed AS+AR), dan beberapa katup dapat sakit sekaligus (MS+TR atau AS+MR). Gradien transvalvular dipengaruhi flow dari lesi regurgitasi lain sehingga mungkin tampak tinggi walau area stenosis sedang. Sebaliknya low-flow akibat MR berat dapat merendahkan gradien AS. Penentuan risiko menggabungkan gejala, echo, cardiac CT/CMR, tekanan pulmonal, ukuran ventrikel serta keuntungan–risiko koreksi beberapa katup bersamaan atau bertahap. ESC/EACTS 2025 menggarisbawahi pentingnya Heart Team pada kondisi multipel; tidak semua lesi moderate aman jika dampak kumulatifnya besar.
 
 ## Ringkasan high-yield dan kesalahan konseptual {highyield}
 
@@ -140,18 +148,11 @@ Pemantauan bergantung lesi, severity, gejala, LV/RV remodeling serta laju progre
 
 ## Flashcard {kartu}
 
-- Jelaskan anatomi keempat katup dan arah aliran normal. :: Katup ATRIOVENTRIKULAR: mitral (LA → LV) dengan leaflet anterior dan posterior, annulus, chordae tendineae dan dua papillary muscles; trikuspid (RA → RV) umumnya anterior, posterior, septal leaflet dengan aparatus korda dan annulus.
-- Jelaskan hemodinamika: stenosis dan regurgitasi mempunyai konsekuensi berbeda. :: STENOSIS = orifisium menyempit sehingga ruang sebelum katup harus menghasilkan tekanan lebih tinggi untuk mendorong darah ke arah fisiologis.
-- Jelaskan etiologi: degeneratif, reumatik, kongenital, infektif, fungsional. :: Aortic stenosis (AS) pada lansia banyak akibat degenerasi dan kalsifikasi leaflet; pada pasien muda pikirkan BAV atau penyakit bawaan.
-- Jelaskan pemeriksaan diagnostik bertahap: TTE, TEE, CCT, CMR, kateterisasi. :: Transthoracic echocardiography (TTE) merupakan pemeriksaan utama untuk diagnosis dan grading.
-- Jelaskan aortic stenosis: mekanisme dan gejala (Penyakit Jantung Katup). :: Pada AS, narrowing outflow LV membuat LV menghasilkan tekanan sistolik tinggi sehingga concentric hypertrophy, peningkatan wall stress, kebutuhan oksigen, dan akhirnya fibrosis.
-- Jelaskan aortic regurgitation: akut versus kronik (Penyakit Jantung Katup). :: Pada AR, darah aorta mengalir kembali ke LV sewaktu diastol.
-- Jelaskan mitral stenosis: reumatik versus degeneratif (Penyakit Jantung Katup). :: Rheumatic MS ditandai komisura menyatu, leaflet-tip thickening, chordal shortening/fusion dan diastolic doming 'hockey-stick'; degenerative MS pada lansia/CKD sering disebabkan mitral annular calcification (MAC) dengan mekanisme obstruksi berbeda.
-- Jelaskan mitral stenosis: pilihan balloon commissurotomy atau operasi. :: Pada symptomatic clinically significant rheumatic MS dengan anatomi favorable, percutaneous mitral commissurotomy (PMC) sering menjadi pilihan jika tidak ada LA thrombus, MR tidak lebih dari mild, kalsifikasi/kerusakan subvalvular tidak berat, serta komisura masih dapat dipisahkan.
-- Jelaskan mitral regurgitation primer dan sekunder: perbedaan mekanisme. :: PRIMARY MR berasal dari kelainan leaflet/chordae/komponen katup, terutama degenerative mitral valve prolapse, flail leaflet karena ruptur chordae, endokarditis atau reumatik.
-- Jelaskan MR: pemeriksaan murmur dan ekokardiografi (Penyakit Jantung Katup). :: MR kronik menyebabkan LA menerima aliran balik saat sistol dan LV menerima volume tambahan saat diastol.
-- Jelaskan penyakit katup pulmonal: stenosis dan regurgitasi. :: Pulmonary stenosis (PS) paling sering kongenital, dapat berupa valvular, subvalvular atau supravalvular.
-- Jelaskan prosthetic valves: mekanik, bioprostetik, thrombosis dan degeneration. :: Mechanical heart valve sangat durable namun memerlukan vitamin K antagonist (warfarin) jangka panjang dengan target INR ditentukan posisi/tipe prostesis dan faktor trombotik; DOAC tidak dipakai untuk mechanical valves.
-- Jelaskan kehamilan, operasi nonjantung, dan perencanaan prekonsepsi. :: Kehamilan meningkatkan HR, volume plasma dan CO; stenosis katup yang fixed seperti severe MS/AS lebih mudah menyebabkan dekompensasi karena flow meningkat.
-- Jelaskan pemantauan dan frekuensi ekokardiografi pada pasien stabil. :: Pemantauan bergantung lesi, severity, gejala, LV/RV remodeling serta laju progresi.
-- Jelaskan ringkasan perbandingan murmur dan komplikasi utama (Penyakit Jantung Katup). :: AORTIC STENOSIS: ejection systolic RUSB → karotis, pressure overload LV, angina-sinkop-dispnea.
+- [Bising] Bagaimana bising khas pada kelainan stenosis mitral itu? :: Diastolik rumbling di apeks, opening snap.
+- [Bising] Bagaimana bising khas pada kelainan regurgitasi mitral itu? :: Pansistolik di apeks menjalar ke aksila.
+- [Bising] Bagaimana bising khas pada kelainan stenosis aorta itu? :: Ejeksi sistolik menjalar ke karotis.
+- [Bising] Bagaimana bising khas pada kelainan regurgitasi aorta itu? :: Diastolik dini di tepi sternum kiri.
+- [Klinis] Sebutkan trias gejala klasik pada penyakit stenosis aorta. :: Angina, sinkop, gagal jantung.
+- [Klinis] Pemeriksaan apa utama untuk menilai berat kelainan katup? :: Ekokardiografi.
+- [Klinis] Mengapa gradien katup bisa menyesatkan pada lesi ganda? :: Dipengaruhi besarnya aliran darah.
+- [Klinis] Siapa yang memutuskan intervensi pada kelainan katup multipel? :: Tim jantung (Heart Team).

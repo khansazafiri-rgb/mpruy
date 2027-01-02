@@ -24,6 +24,10 @@ Plak fibrous cap tebal relatif stabil dan menyebabkan hambatan aliran yang serin
 
 ![FOTO HISTOPATOLOGI arteri koroner yang mengalami aterosklerosis. Amati lumen yang tersisa dan bagian dinding/plak yang mempersempit penampang; sumber melaporkan estimasi stenosis sekitar 45–50%. Ini menunjukkan lesi struktural, bukan bukti ruptur atau trombus aktif.](https://lh3.googleusercontent.com/d/1wjU-cbhxOnhWHqHD3TkLKShmHaHJhsGm "Mikael Häggström, MD (CC0). Wikimedia Commons")
 
+```visual
+{"jenis":"alur","judul":"Terbentuknya plak aterosklerosis","langkah":[{"t":"Disfungsi endotel","d":"Rokok, tekanan, gula, LDL","nada":"info"},{"t":"LDL masuk dan tertahan di intima","nada":"warn"},{"t":"Makrofag memakan LDL menjadi sel busa","nada":"warn"},{"t":"Fibrous cap terbentuk di atas inti lemak","d":"Tebal: relatif stabil","nada":"info"},{"t":"Cap tipis pecah atau terkikis","d":"Trombus: sindrom koroner akut","nada":"bad"}]}
+```
+
 ## Fisiologi iskemia: supply–demand mismatch
 
 Kebutuhan oksigen miokard bergantung terutama pada heart rate (HR), kontraktilitas dan wall stress (dipengaruhi tekanan intraventrikel serta radius ventrikel, konsep hukum Laplace). Suplai oksigen dipengaruhi kandungan oksigen darah (hemoglobin dan saturasi), durasi diastol, perfusion pressure dan kemampuan arteri koroner berodilatasi. Pada pembuluh normal, aktivitas menaikkan aliran koroner sesuai kebutuhan; pada stenosis tetap, perfusi distal sudah beradaptasi saat istirahat sehingga cadangan vasodilatasi berkurang dan kenaikan demand tidak lagi tertutupi.
@@ -37,6 +41,10 @@ Kebutuhan oksigen miokard bergantung terutama pada heart rate (HR), kontraktilit
 **ANGINA STABIL**: rasa tidak nyaman dada berulang dengan pencetus relatif dapat diprediksi (jalan cepat, naik tangga, aktivitas setelah makan, dingin, stres), biasanya berhenti saat istirahat atau berkurang setelah nitrat kerja singkat. Pola yang konsisten mendukung CCS tetapi tidak membuktikan secara tunggal obstruksi koroner. Angina yang semakin sering, muncul saat aktivitas semakin ringan, berkepanjangan, atau timbul saat istirahat harus diperlakukan sebagai kemungkinan ACS.
 
 **ANGINA VASOSPASTIK (VARIANT/PRINZMETAL)**: konstriksi sementara arteri epikardial menyebabkan nyeri, sering saat istirahat atau malam/dini hari; ketika terjadi dapat tampak perubahan segmen ST transien. Diagnosis memerlukan interpretasi gejala, EKG saat episode, dan kadang uji provokasi spesialis; terapi utamanya CCB dan nitrat. ANGINA MIKROVASKULAR: disfungsi coronary microvascular dilatation/resistance menyebabkan gejala atau iskemia tanpa penyempitan arteri besar yang bermakna; gejala dapat dipicu aktivitas atau terjadi pada istirahat dan dapat menetap lebih lama.
+
+```visual
+{"jenis":"banding","judul":"Membedakan jenis angina","panel":[{"judul":"Stabil","nilai":["Saat aktivitas, hilang dengan istirahat atau nitrat","Stenosis tetap"],"nada":"info"},{"judul":"Tidak stabil","nilai":["Baru, makin berat, atau saat istirahat","Plak pecah, trombus"],"nada":"bad"},{"judul":"Vasospastik","nilai":["Sering saat istirahat, malam atau dini hari","Spasme arteri"],"nada":"warn"}],"baris":["Kapan muncul","Mekanisme"]}
+```
 
 ## Karakter gejala: tipikal, anginal equivalent dan variasi presentasi
 
@@ -92,6 +100,10 @@ Canadian Cardiovascular Society (CCS) angina grading: Kelas I, kegiatan biasa ti
 
 Penilaian kualitas hidup juga penting: perubahan kemampuan naik tangga, frekuensi berhenti berjalan, pemakaian nitrat rescue, gangguan tidur, kecemasan aktivitas, kemampuan bekerja, dan keterlibatan program rehabilitasi. Jangan menganggap hasil tes yang tidak menunjukkan stenosis berat berarti gejala pasien tidak relevan.
 
+```visual
+{"jenis":"zona","judul":"Derajat angina CCS","zona":[{"t":"I","butir":["Angina hanya pada kerja berat atau lama"],"sub":"aktivitas berat","bobot":1,"nada":"good"},{"t":"II","butir":["Jalan jauh, menanjak, naik tangga cepat"],"sub":"terbatas ringan","bobot":1,"nada":"info"},{"t":"III","butir":["Aktivitas ringan sehari-hari"],"sub":"terbatas nyata","bobot":1,"nada":"warn"},{"t":"IV","butir":["Tidak bisa beraktivitas tanpa nyeri"],"sub":"saat istirahat","bobot":1,"nada":"bad"}]}
+```
+
 ## Dua tujuan terapi yang tidak boleh tercampur
 
 **Tujuan A — ANTIANGINAL**: mengurangi frekuensi/berat nyeri dan meningkatkan toleransi aktivitas, dengan mengoptimalkan balance supply–demand. Tujuan B — EVENT PREVENTION: menekan peluang infark, stroke dan kematian kardiovaskular melalui penurunan LDL, antitrombotik pada indikasi, berhenti merokok, kendali tekanan darah/DM dan terapi penyakit terkait. Obat antianginal yang efektif mengurangi gejala belum tentu terbukti menurunkan kejadian kardiovaskular pada seluruh kelompok. Sebaliknya statin mungkin tidak langsung menghilangkan nyeri tetapi menurunkan risiko kejadian.
@@ -140,23 +152,11 @@ Evaluasi ulang bila gejala bertambah, muncul dispnea atau sinkop, kemampuan akti
 
 ## Flashcard {kartu}
 
-- [Penyakit Jantung Koroner: Angina Pektoris] Apa yang dimaksud dengan (1) Angina pada Penyakit Jantung Koroner: Angina Pektoris? :: Gejala iskemia; CAD obstruktif bukan satu-satunya mekanisme. (2) Koroner kiri terutama diperdarahi saat diastol; takikardia meningkatkan kebutuhan sekaligus mengurangi waktu perfusi. (3) Nyeri crescendo/saat istirahat disertai tanda sistemik → singkirkan ACS terlebih dahulu. (4) Satu EKG/troponin normal tidak menyingkirkan ACS. (5) EKG normal tidak menyingkirkan angina kronis. (6) ESC 2024 menggunakan RF-CL: sangat rendah ≤5% mungkin tanpa tes lanjut; CCTA untuk melihat anatomi/plak; functional imaging untuk menilai iskemia. (7) Lesi stenosis sedang dapat dinilai FFR/iFR sebelum revaskularisasi. (8) ANOCA/INOCA mencakup vasospasme dan disfungsi mikrovaskular. (9) Terapkan dua tujuan berbeda: obat antianginal untuk gejala, statin/antitrombotik berindikasi serta gaya hidup untuk mengurangi kejadian. (10) Revaskularisasi dipilih berdasarkan gejala, anatomi, fisiologi lesi, risiko dan preferensi—bukan persentase stenosis saja
-- Jelaskan definisi: PJK, CAD, CCS, angina dan ACS. :: Penyakit jantung koroner (PJK/coronary artery disease) biasanya merujuk pada aterosklerosis arteri koroner epikardial, yang dapat berupa plak nonobstruktif ataupun penyempitan aliran bermakna.
-- Jelaskan anatomi koroner dan konsekuensi teritori iskemia. :: Arteri koroner berasal dari sinus aorta.
-- Jelaskan aterosklerosis: dari disfungsi endotel sampai plak. :: Aterosklerosis dimulai dengan disfungsi endotel dan retensi partikel apoB/LDL di intima, modifikasi oksidatif, rekrutmen monosit, pembentukan makrofag dan foam cells, lalu fatty streak.
-- Jelaskan spektrum angina: stabil, unstable, vasospastik, mikrovaskular. :: ANGINA STABIL: rasa tidak nyaman dada berulang dengan pencetus relatif dapat diprediksi (jalan cepat, naik tangga, aktivitas setelah makan, dingin, stres), biasanya berhenti saat istirahat atau berkurang setelah nitrat kerja singkat.
-- Jelaskan karakter gejala: tipikal, anginal equivalent dan variasi presentasi. :: Gejala iskemik sering berupa rasa tertekan, tertindih, berat, penuh, terbakar atau sesak di retrosternal, dapat menjalar ke rahang, leher, bahu, punggung, atau satu/dua lengan.
-- Jelaskan red flags: kapan harus menyingkirkan ACS lebih dulu. :: Nyeri dada yang baru pertama kali berat, tidak terprediksi, berlangsung lama, timbul saat istirahat, meningkat frekuensi/beratnya (crescendo), atau disertai keringat dingin, sesak berat, hipotensi, sinkop, gangguan kesadaran atau tanda gagal jantung akut memerlukan evaluasi gawat darurat.
-- Jelaskan pemeriksaan fisik dan diagnosis banding (Penyakit Jantung Koroner: Angina Pektoris). :: Pemeriksaan fisik saat angina stabil dapat sepenuhnya normal.
-- Jelaskan EKG dan pemeriksaan dasar: apa yang dapat dan tidak dapat dipastikan. :: EKG istirahat berguna untuk mengidentifikasi Q wave bekas MI, gangguan konduksi, hipertrofi ventrikel, aritmia, serta ST–T yang mungkin menunjukkan iskemia.
-- Jelaskan clinical likelihood: dari 'typical/atypical' ke penilaian berbobot risiko. :: ESC 2024 memperkenalkan risk factor–weighted clinical likelihood (RF-CL) untuk peluang CAD obstruktif berdasarkan usia, jenis kelamin, gejala dan faktor risiko, kemudian dimodifikasi oleh EKG, temuan echo dan coronary artery calcium score (CACS) bila tepat.
-- Jelaskan pemilihan tes: CCTA versus pencitraan fungsional. :: CCTA (coronary CT angiography) memperlihatkan lumen dan plak koroner menggunakan kontras iodinated.
-- Jelaskan interpretasi stenosis: anatomi tidak sama dengan signifikansi fungsi. :: Stenosis pada CCTA/angiografi dapat dilaporkan sebagai persentase penyempitan diameter, tetapi lesi 50–69% tidak otomatis menyebabkan iskemia bermakna pada semua pasien.
-- Jelaskan ANOCA/INOCA: angiografi 'normal' tidak selalu akhir evaluasi. :: ANOCA = angina with no or non-obstructive coronary arteries; INOCA = ischemia with no or non-obstructive coronary arteries.
-- Jelaskan dua tujuan terapi yang tidak boleh tercampur. :: Tujuan A — ANTIANGINAL: mengurangi frekuensi/berat nyeri dan meningkatkan toleransi aktivitas, dengan mengoptimalkan balance supply–demand.
-- Jelaskan terapi antianginal lini awal: beta-blocker, CCB, nitrat. :: Beta-blocker menurunkan HR dan kontraktilitas sehingga kebutuhan oksigen turun dan diastol relatif lebih panjang; bermanfaat bila HR tinggi atau ada indikasi lain seperti aritmia dan keadaan pasca infark tertentu.
-- Jelaskan terapi tambahan bila gejala persisten (Penyakit Jantung Koroner: Angina Pektoris). :: Bila dosis pertama telah dioptimalkan dan masih bergejala, gabungkan obat dari kelas mekanisme yang berbeda sesuai tekanan darah/denyut dan kondisi jantung.
-- Jelaskan pencegahan kejadian: statin, LDL dan faktor risiko. :: Aterosklerosis ditopang paparan partikel LDL/apoB sepanjang hidup.
-- Jelaskan pencegahan kejadian: antiplatelet dan pembedaan dengan antikoagulan. :: Pada CAD aterosklerotik obstruktif terkonfirmasi dan tanpa kebutuhan oral anticoagulant, ESC 2024 umumnya merekomendasikan single antiplatelet therapy (SAPT) jangka panjang berupa aspirin dosis rendah atau alternatif clopidogrel, dengan penilaian risiko perdarahan.
-- Jelaskan peran revaskularisasi PCI versus CABG (Penyakit Jantung Koroner: Angina Pektoris). :: Percutaneous coronary intervention (PCI) menggunakan balon dan sering stent untuk memulihkan lumen; coronary artery bypass grafting (CABG) menggunakan pembuluh graft melewati segmen sakit.
-- Jelaskan edukasi pasien dan follow-up jangka panjang. :: Jelaskan gejala red flags yang memerlukan IGD, penggunaan nitrat rescue sebagaimana diresepkan, penghindaran kombinasi berisiko, kepatuhan obat penurun lipid dan antitrombotik bila indikasi, serta rencana kontrol.
+- [Fisiologi] Kapan arteri koroner kiri terutama mendapat aliran darah? :: Saat diastol.
+- [Fisiologi] Mengapa takikardia memperberat iskemia pada jantung seseorang? :: Kebutuhan naik, waktu perfusi berkurang.
+- [Diagnosis] Apakah rekaman EKG normal menyingkirkan angina pektoris kronik? :: Tidak.
+- [Diagnosis] Apa yang disingkirkan bila nyeri dada muncul saat istirahat? :: Sindrom koroner akut.
+- [Diagnosis] Pemeriksaan apa dipakai melihat anatomi dan plak koroner? :: CT angiografi koroner.
+- [Diagnosis] Pemeriksaan apa menilai dampak fungsional stenosis koroner sedang? :: FFR atau iFR.
+- [Diagnosis] Sebutkan ciri nyeri dada yang khas untuk angina stabil. :: Saat aktivitas, reda istirahat atau nitrat.
+- [Terapi] Obat apa meredakan serangan angina secara cepat itu? :: Nitrat sublingual.

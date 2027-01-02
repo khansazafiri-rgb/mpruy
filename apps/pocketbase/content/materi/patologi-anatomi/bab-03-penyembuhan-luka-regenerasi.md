@@ -145,25 +145,6 @@ Basement membrane:
 
 Basement membrane yang tetap utuh sangat membantu regenerasi epitel terorganisasi.
 
-## Collagen — Tipe High-Yield {highyield}
-
-Type I:
-
-- skin, bone, tendon, scar.
-
-Type II:
-
-- cartilage.
-
-Type III:
-
-- reticulin; early granulation tissue dan jaringan penunjang tertentu.
-
-Type IV:
-
-- basement membrane.
-- Pattern soal wound healing: collagen III lebih dominan awal → kemudian diremodel menjadi collagen I yang lebih kuat.
-
 ## Angiogenesis
 
 Angiogenesis = pembentukan pembuluh darah baru dari pembuluh yang sudah ada.
@@ -562,6 +543,33 @@ F. Chronic organ injury dengan collagen deposition luas → fibrosis.
 - Diabetes + foot ulcer → impaired wound healing karena vascular compromise, neuropathy, infection risk.
 - Myocardial infarction beberapa minggu kemudian → collagenous scar.
 
+```visual
+{"jenis":"tahap","judul":"Penyembuhan luka","tahap":[{"label":"1","judul":"Hemostasis","butir":["Menit: bekuan"],"nada":"bad"},{"label":"2","judul":"Inflamasi","butir":["Hari 1–3: neutrofil lalu makrofag"],"nada":"warn"},{"label":"3","judul":"Proliferasi","butir":["Jaringan granulasi, epitel, kolagen III"],"nada":"info"},{"label":"4","judul":"Remodeling","butir":["Kolagen III diganti I, berbulan-bulan"],"nada":"good"}]}
+```
+
+```visual
+{"jenis":"banding","judul":"Sembuh primer atau sekunder","panel":[{"judul":"Primer","nilai":["Bersih, tepi dirapatkan","Tipis"],"nada":"good"},{"judul":"Sekunder","nilai":["Luas, dibiarkan terbuka","Besar, ada kontraksi luka"],"nada":"warn"}],"baris":["Luka","Parut"]}
+```
+
+## Collagen — Tipe High-Yield {highyield}
+
+Type I:
+
+- skin, bone, tendon, scar.
+
+Type II:
+
+- cartilage.
+
+Type III:
+
+- reticulin; early granulation tissue dan jaringan penunjang tertentu.
+
+Type IV:
+
+- basement membrane.
+- Pattern soal wound healing: collagen III lebih dominan awal → kemudian diremodel menjadi collagen I yang lebih kuat.
+
 ## High-Yield Exam Pearls — Penyembuhan Luka & Regenerasi {highyield}
 
 1. Regeneration mengembalikan sel sejenis; repair menghasilkan scar.
@@ -596,66 +604,11 @@ REGENERATION membutuhkan proliferative cells + ECM scaffold yang relatif utuh. B
 
 ## Flashcard {kartu}
 
-- [Granulation Tissue] Bagaimana cara menghindari kesalahan berikut: Jangan tertukar pada Granulation Tissue (Penyembuhan Luka & Regenerasi)? :: Granulation tissue ≠ granuloma. Granulation tissue = wound repair; granuloma = chronic inflammatory structure.
-- [Penyembuhan Luka & Regenerasi] Apa jawaban atau kesimpulan untuk petunjuk berikut: Pattern soal wound healing: collagen III lebih dominan awal pada Penyembuhan Luka & Regenerasi? :: Kemudian diremodel menjadi collagen I yang lebih kuat
-- [Penyembuhan Luka & Regenerasi] Apa yang dimaksud dengan Hepatocyte pada Penyembuhan Luka & Regenerasi? :: Stable cell
-- [Penyembuhan Luka & Regenerasi] Apa yang dimaksud dengan Neuron dan cardiomyocyte pada Penyembuhan Luka & Regenerasi? :: Permanent cells
-- [Penyembuhan Luka & Regenerasi] Apa yang dimaksud dengan VEGF pada Penyembuhan Luka & Regenerasi? :: Angiogenesis
-- [Penyembuhan Luka & Regenerasi] Apa yang dimaksud dengan TGF-β pada Penyembuhan Luka & Regenerasi? :: Mediator fibrosis paling penting
-- [Penyembuhan Luka & Regenerasi] Apa yang dimaksud dengan Granulation tissue pada Penyembuhan Luka & Regenerasi? :: New vessels + fibroblasts + loose ECM + inflammatory cells
-- [Penyembuhan Luka & Regenerasi] Apa jawaban atau kesimpulan untuk petunjuk berikut: Macrophage adalah sel kunci transisi inflammation pada Penyembuhan Luka & Regenerasi? :: Repair
-- [Penyembuhan Luka & Regenerasi] Apa yang dimaksud dengan First intention pada Penyembuhan Luka & Regenerasi? :: Little tissue loss, little contraction, small scar
-- [Penyembuhan Luka & Regenerasi] Apa yang dimaksud dengan Second intention pada Penyembuhan Luka & Regenerasi? :: More granulation tissue, contraction, larger scar
-- [Penyembuhan Luka & Regenerasi] Apa yang dimaksud dengan Infection pada Penyembuhan Luka & Regenerasi? :: Faktor lokal terpenting yang menunda healing
-- [Penyembuhan Luka & Regenerasi] Apa yang dimaksud dengan Dehiscence pada Penyembuhan Luka & Regenerasi? :: Wound reopening
-- [Penyembuhan Luka & Regenerasi] Apa yang dimaksud dengan Contracture pada Penyembuhan Luka & Regenerasi? :: Excessive contraction, klasik setelah burn
-- [Regenerasi vs Repair] Sebutkan hal-hal penting tentang Regeneration dominan bila pada Regenerasi vs Repair. :: • Sel yang tersisa mampu membelah
-  • Stem/progenitor cells tersedia
-  • ECM scaffold masih relatif utuh
-- [Regenerasi vs Repair] Sebutkan hal-hal penting tentang Repair dengan scar dominan bila pada Regenerasi vs Repair. :: • Jaringan tersusun dari permanent cells
-  • Injury luas atau berulang
-  • ECM rusak berat
-  • Terdapat necrosis yang menghancurkan arsitektur jaringan
-- [Tiga Kategori Proliferasi Sel] Sebutkan hal-hal penting tentang Labile cells pada Tiga Kategori Proliferasi Sel (Penyembuhan Luka & Regenerasi). :: • Terus membelah sepanjang hidup
-  • Contoh: epidermis, epitel GI, epitel serviks, bone marrow hematopoietic cells
-- [Tiga Kategori Proliferasi Sel] Sebutkan hal-hal penting tentang Permanent cells pada Tiga Kategori Proliferasi Sel (Penyembuhan Luka & Regenerasi). :: • Terminally differentiated dan hampir tidak mampu bereplikasi
-  • Contoh utama: neurons dan cardiomyocytes
-- [Stem Cells & Progenitor Cells] Sebutkan contoh penting pada Stem Cells & Progenitor Cells. :: • Intestinal crypt stem cells
-  • Basal cells epidermis
-  • Hematopoietic stem cells di bone marrow
-  • Hepatic progenitor cells pada keadaan tertentu
-- [Extracellular Matrix — Kenapa Penting?] Sebutkan komponen utama pada Extracellular Matrix — Kenapa Penting?. :: • Collagen
-  • Elastin
-  • Proteoglycans dan hyaluronan
-  • Adhesive glycoproteins seperti fibronectin dan laminin
-- [Interstitial Matrix vs Basement Membrane] Sebutkan hal-hal penting tentang Interstitial matrix pada Interstitial Matrix vs Basement Membrane (Penyembuhan Luka & Regenerasi). :: • Berada di antara sel connective tissue
-  • Kaya collagen fibrillar, elastin, fibronectin, proteoglycans
-- [Interstitial Matrix vs Basement Membrane] Sebutkan hal-hal penting tentang Basement membrane pada Interstitial Matrix vs Basement Membrane (Penyembuhan Luka & Regenerasi). :: • Berada di bawah epitel dan mengelilingi beberapa sel seperti muscle/adipocyte
-  • Terutama mengandung type IV collagen dan laminin
-- [Granulation Tissue] Sebutkan hal-hal penting tentang Gross appearance pada Granulation Tissue (Penyembuhan Luka & Regenerasi). :: • Merah muda/merah
-  • Lunak
-  • Granular
-  • Mudah berdarah karena banyak kapiler baru
-- [Fase Hemostasis] Sebutkan peristiwa utama pada Fase Hemostasis (Penyembuhan Luka & Regenerasi). :: • Vasoconstriction singkat
-  • Platelet adhesion dan aggregation
-  • Fibrin clot formation
-- [Faktor Lokal yang Mengganggu Healing] Sebutkan faktor lokal terpenting pada Faktor Lokal yang Mengganggu Healing. :: • Infection — penyebab paling penting delayed healing
-  • Poor blood supply/ischemia
-  • Foreign body
-  • Mechanical stress
-  • Ukuran, lokasi, dan tipe luka
-  • Edema atau hematoma berlebihan
-- [Faktor Sistemik] Sebutkan faktor sistemik (Penyembuhan Luka & Regenerasi). :: • Malnutrition, terutama protein deficiency
-  • Vitamin C deficiency
-  • Diabetes mellitus
-  • Glucocorticoids
-  • Poor perfusion/anemia berat dalam konteks tertentu
-  • Usia dan kondisi umum pasien
-- [Regenerasi vs Repair] Apa poin high-yield (pearl) tentang Regenerasi vs Repair? :: Kerusakan parenkim ringan + basement membrane utuh → regenerasi lebih mungkin; kerusakan luas + ECM hancur → scar/fibrosis.
-- [Tiga Kategori Proliferasi Sel] Apa poin high-yield (pearl) tentang Tiga Kategori Proliferasi Sel? :: Hepatosit = stable, bukan labile; neuron dan cardiac myocyte = permanent.
-- [Collagen Synthesis] Apa poin high-yield (pearl) tentang Collagen Synthesis (Penyembuhan Luka & Regenerasi)? :: Vitamin C deficiency → defective collagen → poor wound healing, bleeding gums, mudah memar.
-- [Tensile Strength] Apa poin high-yield (pearl) tentang Tensile Strength (Penyembuhan Luka & Regenerasi)? :: Sekitar akhir minggu pertama kekuatan masih rendah, meningkat cepat selama beberapa minggu berikutnya, setelah beberapa bulan dapat mencapai sekitar 70–80% tensile strength jaringan normal, biasanya tidak pernah kembali 100%.
-- [Healing by Second Intention] Apa poin high-yield (pearl) tentang Healing by Second Intention? :: Secondary intention = more granulation + more contraction + larger scar.
-- [Faktor Lokal yang Mengganggu Healing] Apa poin high-yield (pearl) tentang Faktor Lokal yang Mengganggu Healing? :: Kalau ditanya faktor paling penting yang memperlambat wound healing secara lokal → infection.
-- [Excessive Scar — Hypertrophic Scar vs Keloid] Apa poin high-yield (pearl) tentang Excessive Scar — Hypertrophic Scar vs Keloid? :: Keluar melewati original wound margin = keloid.
-- [Repair pada Myocardial Infarction] Apa poin high-yield (pearl) tentang Repair pada Myocardial Infarction? :: Infarct jantung → repair by fibrosis/scar, bukan regeneration sejati.
+- [Kolagen] Di jaringan mana kolagen tipe I terutama ditemukan? :: Kulit, tulang, tendon, jaringan parut.
+- [Kolagen] Kolagen tipe berapa yang khas pada tulang rawan? :: Tipe II.
+- [Kolagen] Kolagen tipe berapa penyusun utama membran basal itu? :: Tipe IV.
+- [Kolagen] Kolagen apa dominan pada jaringan granulasi yang awal? :: Tipe III.
+- [Penyembuhan] Bagaimana perubahan kolagen saat proses remodeling luka berlangsung? :: Tipe III diganti tipe I yang kuat.
+- [Penyembuhan] Apa komponen utama penyusun suatu jaringan granulasi baru? :: Kapiler baru, fibroblas, sel radang.
+- [Penyembuhan] Apa beda penyembuhan luka primer dengan sekunder itu? :: Sekunder: defek luas, granulasi dan kontraksi.
+- [Penyembuhan] Sebutkan faktor yang dapat menghambat proses penyembuhan luka. :: Infeksi, diabetes, kurang gizi, steroid, iskemia.

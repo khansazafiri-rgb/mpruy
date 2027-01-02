@@ -623,6 +623,22 @@ Satu IgM negatif tidak menyingkirkan dengue pada fase awal. Gunakan timing-appro
 14. Tidak mempertimbangkan prozone/interference saat klinis sangat discordant.
 15. Menggunakan classification criteria sebagai diagnostic rule absolut.
 
+## Tambahan: Praktik Laboratorium dan Transfusi
+
+- **Kontrol gagal** atau garis kontrol tidak muncul → hasil **invalid**, ulangi; jangan dilaporkan.
+- **Widal dan TUBEX** harus dibaca bersama klinis; titer H dapat menetap setelah vaksinasi atau infeksi lama.
+- **Dengue**: NS1 untuk fase awal; hematokrit naik menandakan kebocoran plasma.
+- **Crossmatch mayor**: serum penerima + eritrosit donor. **Minor**: serum donor + eritrosit penerima.
+- Identitas sampel transfusi yang tidak lengkap harus **ditolak** dan diambil ulang.
+
+```visual
+{"jenis":"kalkulator","judul":"Sensitivitas, spesifisitas, nilai duga","input":[{"k":"a","l":"Positif benar","v":90},{"k":"b","l":"Positif palsu","v":30},{"k":"c","l":"Negatif palsu","v":10},{"k":"d","l":"Negatif benar","v":870}],"langkah":[{"k":"se","l":"Sensitivitas","f":"a/(a+c)*100","u":"%"},{"k":"sp","l":"Spesifisitas","f":"d/(b+d)*100","u":"%"},{"k":"npv","l":"Nilai duga negatif","f":"d/(c+d)*100","u":"%"}],"hasil":{"l":"Nilai duga positif","f":"a/(a+b)*100","u":"%","catatan":"Nilai duga berubah mengikuti prevalensi."},"contoh":[{"nama":"Prevalensi tinggi","nilai":{"a":450,"b":15,"c":50,"d":485}},{"nama":"Penyakit langka","nilai":{"a":9,"b":100,"c":1,"d":9890}}]}
+```
+
+```visual
+{"jenis":"banding","judul":"IgM dan IgG","panel":[{"judul":"IgM","nilai":["Lebih awal","Infeksi baru atau akut"],"nada":"warn"},{"judul":"IgG","nilai":["Belakangan, bertahan lama","Paparan lampau atau kekebalan"],"nada":"info"}],"baris":["Waktu muncul","Arti umum"]}
+```
+
 ## High-Yield Exam Pearls — Imunoserologi {highyield}
 
 1. Serology harus dibaca bersama timing penyakit.
@@ -672,53 +688,19 @@ Imunoserologi adalah interpretasi reaksi antigen–antibodi, bukan sekadar memba
 
 ## Flashcard {kartu}
 
-- [ELISA / Eia] Pada ELISA / Eia, apa kelebihannya (Dasar Imunoserologi Klinik)? :: Dapat diotomasi, throughput tinggi, sensitivitas baik.
-- [ELISA / Eia] Apa yang dimaksud dengan Keterbatasan pada ELISA / Eia? :: Cross-reactivity dan cutoff-dependent interpretation tetap mungkin.
-- [Kualitatif, Semi-Kuantitatif, dan Kuantitatif] Jelaskan Kualitatif pada Kualitatif, Semi-Kuantitatif, dan Kuantitatif (Dasar Imunoserologi Klinik). :: Reactive/nonreactive.
-- [Kualitatif, Semi-Kuantitatif, dan Kuantitatif] Jelaskan Semi-kuantitatif pada Kualitatif, Semi-Kuantitatif, dan Kuantitatif (Dasar Imunoserologi Klinik). :: Titer atau kategori.
-- [Kualitatif, Semi-Kuantitatif, dan Kuantitatif] Jelaskan Kuantitatif pada Kualitatif, Semi-Kuantitatif, dan Kuantitatif (Dasar Imunoserologi Klinik). :: Nilai konsentrasi dengan unit tertentu.
-- [Prozone Effect] Apa yang dimaksud dengan Contoh high-yield pada Prozone Effect (Dasar Imunoserologi Klinik)? :: Prozone dapat terjadi pada nontreponemal syphilis testing. Bila clinical suspicion tinggi tetapi hasil tidak sesuai, laboratorium dapat melakukan dilution sesuai prosedur.
-- [Hepatitis C — Antibody vs RNA] Apa yang dimaksud dengan Algoritme dasar pada Hepatitis C — Antibody vs RNA? :: Anti-HCV reactive → lakukan HCV RNA NAT.
-- [Syphilis — Dua Algoritme yang Diterima] Apa yang dimaksud dengan Traditional sequence pada Syphilis — Dua Algoritme yang Diterima? :: Nontreponemal test → bila reactive, treponemal confirmation.
-- [Syphilis — Dua Algoritme yang Diterima] Apa yang dimaksud dengan Reverse sequence pada Syphilis — Dua Algoritme yang Diterima? :: Treponemal immunoassay → bila reactive, quantitative nontreponemal test → bila discordant, gunakan second treponemal assay dengan format/antigen berbeda.
-- [Anti-dsDNA, Anti-Sm, dan ENA] Apa yang dimaksud dengan Pesan penting pada Anti-dsDNA, Anti-Sm, dan ENA? :: Jangan memesan broad ENA panel hanya karena keluhan nonspesifik tanpa clinical suspicion.
-- [Pola Kasus: HIV Acute Infection] Pada Dasar Imunoserologi Klinik, apa interpretasinya? :: Acute HIV-1 infection sangat mungkin sesuai algoritme laboratorium.
-- [Pola Kasus: Syphilis Reverse Sequence Discordant] Pada Dasar Imunoserologi Klinik, apa langkah berikutnya? :: Second treponemal assay dengan antigen/format berbeda sesuai algoritme.
-- [Dasar Imunoserologi Klinik] Apa yang dimaksud dengan RPR/VDRL pada Dasar Imunoserologi Klinik? :: Nontreponemal tests
-- [Dasar Imunoserologi Klinik] Apa yang dimaksud dengan Imunoserologi pada Dasar Imunoserologi Klinik? :: Interpretasi reaksi antigen–antibodi, bukan sekadar membaca “positif” atau “negatif”. Mulai dari pretest probability, tentukan marker dan timing, lalu pahami metode, sensitivity/specificity, PPV/NPV, window period, cross-reactivity, dan kebutuhan confirmatory testing. Pada infeksi, bedakan bukti exposure dari active infection. Pada autoimunitas, mulai dari clinical phenotype dan hindari broad panel testing tanpa indikasi. HBV membutuhkan kombinasi HBsAg, anti-HBc, dan anti-HBs; HCV antibody reactive memerlukan HCV RNA; HIV mengikuti sequential algorithm; syphilis membutuhkan kombinasi treponemal dan nontreponemal testing. Autoantibody positive tidak sama dengan diagnosis
-- [Metode Immunoassay — Gambar Besar] Sebutkan metode yang sering dijumpai pada Metode Immunoassay — Gambar Besar. :: • ELISA/EIA
-  • Chemiluminescent immunoassay (CLIA)
-  • Electrochemiluminescence immunoassay (ECLIA)
-  • Lateral-flow/rapid immunochromatographic assay
-  • Agglutination
-  • Indirect immunofluorescence (IIF/IFA)
-  • Immunoblot/line immunoassay pada indikasi tertentu
-- [ELISA / Eia] Sebutkan format umum pada ELISA / Eia. :: • Indirect assay → sering untuk mendeteksi antibodi
-  • Sandwich assay → sering untuk mendeteksi antigen
-  • Competitive assay → berguna untuk target tertentu
-- [Agglutination] Sebutkan contoh prinsip pada Agglutination (Dasar Imunoserologi Klinik). :: • Latex agglutination
-  • Particle agglutination
-  • Hemagglutination
-- [Cutoff, Borderline, dan Gray Zone] Sebutkan hal-hal penting tentang Nilai dekat cutoff lebih rentan terhadap pada Cutoff, Borderline, dan Gray Zone. :: • Analytical variation
-  • Biological variation
-  • Hasil discordant saat diulang dengan metode lain
-- [Window Period] Sebutkan contoh konsep pada Window Period (Dasar Imunoserologi Klinik). :: • Nucleic acid dapat muncul sebelum antibodi
-  • Antigen tertentu dapat muncul sebelum seroconversion
-  • Antibodi dapat membutuhkan hari hingga minggu untuk menjadi detectable
-- [Prinsip Interpretasi Serologi Infeksi] Sebutkan urutan atau langkah pada Prinsip Interpretasi Serologi Infeksi? :: • Tentukan marker yang diperiksa
-  • Cocokkan dengan hari sakit/paparan
-  • Bedakan evidence of exposure vs evidence of active infection
-  • Cari marker konfirmasi atau molecular test bila diperlukan
-  • Perhatikan vaksinasi dan infeksi lampau
-  • Nilai cross-reactivity
-  • Jangan abaikan epidemiologi lokal
-- [Syphilis — Nontreponemal vs Treponemal] Sebutkan hal-hal penting tentang Nontreponemal test pada Syphilis — Nontreponemal vs Treponemal (Dasar Imunoserologi Klinik). :: • RPR
-  • VDRL
-- [Dengue — Timing Menentukan Test] Sebutkan prinsip praktis pada Dengue — Timing Menentukan Test. :: • Hari 0–7 → NAAT + IgM atau NS1 + IgM merupakan strategi yang digunakan dalam guidance CDC
-  • Setelah hari ke-7 → IgM menjadi test utama serologis pada banyak konteks
-- [EBV — VCA dan EBNA] Sebutkan pola dasar EBV serology pada EBV — VCA dan EBNA. :: • VCA IgM positif + EBNA negatif → mendukung primary/recent EBV infection
-  • VCA IgG positif + EBNA positif → lebih konsisten dengan past infection
-- [Antiphospholipid Antibodies] Sebutkan panel laboratorium utama pada Antiphospholipid Antibodies (Dasar Imunoserologi Klinik). :: • Lupus anticoagulant
-  • Anticardiolipin antibody
-  • Anti-β2-glycoprotein I antibody
-- [IgM, IgG, dan Keterbatasan “Aturan Klasik”] Apa poin high-yield (pearl) tentang IgM, IgG, dan Keterbatasan “Aturan Klasik”? :: Interpretasi IgM/IgG harus disease-specific, bukan memakai satu aturan untuk semua infeksi.
+- [Konsep uji] Apa yang dimaksud dengan masa jendela infeksi? :: Periode terinfeksi tetapi tes masih negatif.
+- [Konsep uji] Apa yang dimaksud dengan titer pada uji serologi? :: Pengenceran tertinggi yang masih positif.
+- [Konsep uji] Apa penyebab efek prozone pada pemeriksaan serologi? :: Antibodi berlebihan; positif setelah diencerkan.
+- [Konsep uji] Bagaimana nilai prediksi positif saat prevalensi penyakit rendah? :: Menurun.
+- [Konsep uji] Karakteristik tes apa yang diutamakan untuk skrining? :: Sensitivitas tinggi.
+- [Penyakit tertentu] Apa arti HBsAg positif pada pemeriksaan serologi hepatitis? :: Sedang terinfeksi hepatitis B.
+- [Penyakit tertentu] Bagaimana pola serologi kekebalan hepatitis B akibat vaksin? :: Anti-HBs positif, anti-HBc negatif.
+- [Penyakit tertentu] Apa lanjutan bila anti-HCV reaktif pada pasien? :: Periksa HCV RNA.
+- [Penyakit tertentu] Pemeriksaan apa untuk dengue pada awal demam? :: Antigen NS1.
+- [Penyakit tertentu] Uji sifilis mana yang dipakai memantau respons terapi? :: Titer nontreponemal (RPR/VDRL).
+- [Penyakit tertentu] Pemeriksaan apa untuk diagnosis HIV pada bayi muda? :: PCR DNA/NAT HIV.
+- [Penyakit tertentu] Apakah ANA positif sudah cukup mendiagnosis penyakit lupus? :: Tidak; korelasikan dengan klinis.
+- [Penyakit tertentu] Antibodi apa lebih spesifik untuk artritis reumatoid? :: Anti-CCP.
+- [Transfusi] Apa yang direaksikan pada uji crossmatch mayor? :: Serum penerima dengan eritrosit donor.
+- [Transfusi] Apa yang direaksikan pada uji crossmatch minor? :: Serum donor dengan eritrosit penerima.
+- [Transfusi] Apa arti garis kontrol rapid test tidak muncul? :: Hasil invalid, harus diulang.

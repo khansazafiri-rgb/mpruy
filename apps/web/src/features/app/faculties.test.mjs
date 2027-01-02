@@ -11,6 +11,13 @@ test('kedokteran melihat semua, fakultas lain hanya ilmu dasarnya', () => {
   assert.equal(FACULTIES.length, 3);
 });
 
+test('fakultas dengan mata kuliah sendiri melihat miliknya; kedokteran tidak tercampur', () => {
+  const all = [...subjects, { slug: 'fkg-karies', faculty: 'kedokteran-gigi' }];
+  assert.deepEqual(subjectsFor(facultyByProgram('Kedokteran Gigi'), all).map((s) => s.slug), ['fkg-karies']);
+  assert.equal(subjectsFor(facultyByProgram('Kedokteran'), all).length, 3);
+  assert.deepEqual(subjectsFor(facultyByProgram('Farmasi'), all).map((s) => s.slug), ['anatomi', 'farmakologi']);
+});
+
 test('penyiapan hanya menanyakan yang belum ada di akun', () => {
   assert.deepEqual(setupSteps(null), []);
   assert.deepEqual(setupSteps({ role: 'admin', studyingSubjects: [] }), []);

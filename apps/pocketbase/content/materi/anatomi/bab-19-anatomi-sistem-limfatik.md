@@ -21,6 +21,10 @@ Berbeda dengan sirkulasi darah, tidak ada pompa sentral setara jantung. Aliran l
 > [!highyield] Konsep high-yield
 > Pikirkan alurnya sebagai jaringan bertingkat—tissue → lymphatic capillary → collecting vessel → regional node → lymphatic trunk → duct → venous angle.
 
+```visual
+{"jenis":"alur","judul":"Perjalanan limfe","langkah":[{"t":"Kapiler limfe","nada":"info"},{"t":"Pembuluh pengumpul","nada":"info"},{"t":"Kelenjar getah bening","d":"Penyaringan","nada":"warn"},{"t":"Trunkus limfatik","nada":"info"},{"t":"Duktus torasikus atau duktus limfatikus kanan ke vena","nada":"good"}]}
+```
+
 ## Lymphatic Capillaries dan Collecting Vessels
 
 Lymphatic capillaries dimulai sebagai blind-ended channels di jaringan. Endotelnya tipis dan saling overlap membentuk flap-like openings yang memudahkan cairan interstisial, protein besar, sel imun, dan partikel masuk. Anchoring filaments membantu menjaga lumen tetap terbuka saat tekanan jaringan meningkat.
@@ -28,6 +32,8 @@ Lymphatic capillaries dimulai sebagai blind-ended channels di jaringan. Endoteln
 Kapiler limfatik kecil bergabung menjadi collecting lymphatic vessels. Pembuluh ini memiliki katup yang memberi tampilan bersegmen dan menjaga aliran tetap menuju proksimal. Di ekstremitas, superficial lymphatics umumnya berjalan bersama vena superfisial, sedangkan deep lymphatics mengikuti neurovascular bundles dan vena profunda.
 
 Di villi usus halus terdapat lymphatic capillary khusus bernama lacteal. Lacteal menyerap lipid dalam bentuk chylomicrons; limfe kaya lipid dari usus disebut chyle.
+
+![Kapiler limfatik buntu dengan katup berbentuk tingkap.](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2202_Lymphatic_Capillaries.jpg/960px-2202_Lymphatic_Capillaries.jpg "2202 Lymphatic Capillaries, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Lymph Node: Struktur dan Arah Aliran
 
@@ -47,6 +53,8 @@ Lapisan utama:
 > [!klinis] Clinical anchor
 > Pembesaran node dapat terjadi pada respons inflamasi, infeksi, atau infiltrasi tumor. Lokasi node yang membesar sering membantu menebak organ atau regio asal proses penyakit.
 
+![Struktur kelenjar limfe: kapsul, korteks, sinus, serta pembuluh aferen dan eferen.](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2207_Structure_and_Histology_of_a_Lymph_Node.jpg/960px-2207_Structure_and_Histology_of_a_Lymph_Node.jpg "2207 Structure and Histology of a Lymph Node, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Lymphatic Trunks
 
 Setelah melewati rangkaian regional nodes, limfe dikumpulkan menjadi trunks yang lebih besar. Trunks utama yang perlu diingat:
@@ -58,6 +66,8 @@ Setelah melewati rangkaian regional nodes, limfe dikumpulkan menjadi trunks yang
 - intestinal trunk — sebagian besar gastrointestinal tract dan organ terkait.
 
 Trunks ini kemudian bermuara ke thoracic duct, right lymphatic duct, atau langsung ke venous angle dengan variasi anatomi yang cukup sering.
+
+![Wilayah aliran ductus thoracicus dan ductus lymphaticus dexter.](https://upload.wikimedia.org/wikipedia/commons/4/43/2203_Lymphatic_Trunks_and_Ducts_System.jpg "2203 Lymphatic Trunks and Ducts System, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Thoracic Duct dan Cisterna Chyli
 
@@ -78,6 +88,8 @@ Course high-yield:
 > [!klinis] Clinical anchor
 > Trauma atau operasi thorax dapat mencederai thoracic duct dan menyebabkan chylothorax. Cairan pleura menjadi kaya triglyceride karena berisi chyle.
 
+![Perjalanan ductus thoracicus dari cisterna chyli ke sudut vena kiri.](https://upload.wikimedia.org/wikipedia/commons/7/75/Gray599.png "Gray599, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Right Lymphatic Duct
 
 Right lymphatic duct biasanya menerima right jugular, right subclavian, dan right bronchomediastinal trunks. Saluran ini bermuara ke right venous angle. Namun secara anatomi, ketiga trunks tersebut dapat juga masuk ke vena secara terpisah; jadi jangan menganggap selalu ada satu duct pendek yang sempurna.
@@ -90,6 +102,10 @@ Territory right lymphatic duct:
 
 > [!tip] Mnemonic wilayah
 > Right upper quadrant. Semua wilayah lain pada prinsipnya kembali melalui thoracic duct.
+
+```visual
+{"jenis":"banding","judul":"Dua duktus utama","panel":[{"judul":"Duktus torasikus","nilai":["Tubuh bawah dan kiri atas","Sudut vena kiri"],"nada":"info"},{"judul":"Duktus limfatikus kanan","nilai":["Kanan atas","Sudut vena kanan"],"nada":"warn"}],"baris":["Wilayah","Muara"]}
+```
 
 ## Head and Neck Lymphatic Drainage
 
@@ -104,6 +120,8 @@ Efferents deep cervical nodes membentuk jugular trunks. Di kanan menuju right ly
 
 > [!klinis] Clinical anchor
 > Lokasi cervical lymphadenopathy harus selalu dihubungkan dengan territory kepala–leher yang dialirinya, bukan hanya dianggap “node leher”.
+
+![Kelompok kelenjar limfe kepala dan leher.](https://upload.wikimedia.org/wikipedia/commons/6/63/Gray602.png "Gray602, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Upper Limb dan Axillary Nodes
 
@@ -131,6 +149,8 @@ Subareolar plexus menjadi jaringan pengumpul penting di sekitar nipple–areola 
 
 > [!klinis] Clinical anchor
 > Sentinel lymph node adalah node pertama pada jalur drainage tumor. Status sentinel node membantu menilai apakah metastasis regional telah terjadi tanpa harus langsung mengangkat seluruh axillary nodes.
+
+![Aliran limfe payudara menuju kelompok aksila.](https://upload.wikimedia.org/wikipedia/commons/7/73/Gray607.png "Gray607, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Thoracic Lymphatics: Lung dan Mediastinum
 
@@ -185,6 +205,8 @@ Deep lymphatics mengikuti deep vessels dan juga menuju popliteal/deep inguinal n
 
 Superficial inguinal nodes dibagi secara praktis menjadi horizontal dan vertical groups. Horizontal group menerima limfe dari lower anterior abdominal wall, buttock, superficial perineum, external genital skin, dan anal canal di bawah pectinate line. Vertical group terutama menerima superficial lymphatics lower limb.
 
+![Nodi popliteales di fossa poplitea.](https://upload.wikimedia.org/wikipedia/commons/6/66/Gray609.png "Gray609, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Spleen
 
 Spleen adalah secondary lymphoid organ terbesar, terletak intraperitoneal di left hypochondrium, dalam hubungan dengan ribs 9–11, dengan long axis kira-kira mengikuti rib ke-10. Permukaan visceral berhubungan dengan stomach, left kidney, colon, dan tail of pancreas di sekitar hilum.
@@ -219,6 +241,8 @@ Waldeyer ring mengelilingi jalur masuk pharynx:
 
 Palatine tonsil berhubungan klinis dengan jugulodigastric node. Jaringan limfoid mukosa lain meliputi Peyer patches di ileum dan lymphoid tissue appendix. Struktur-struktur ini merupakan bagian dari MALT dan tidak selalu memiliki capsule lengkap seperti lymph node.
 
+![Letak tonsila faringea, palatina, dan lingualis.](https://upload.wikimedia.org/wikipedia/commons/1/1f/2209_Location_and_Histology_of_Tonsils.jpg "2209 Location and Histology of Tonsils, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Sentinel Nodes, Virchow Node, dan Metastatic Spread
 
 Tumor sering menyebar melalui jalur limfatik yang sama dengan drainage normal organ asal. Karena itu lokasi node pertama yang menerima drainage menjadi petunjuk anatomi penting.
@@ -230,6 +254,9 @@ Left supraclavicular/Virchow node berada dekat termination thoracic duct. Pembes
 > [!klinis] Clinical reasoning
 > Bila sebuah lesi ditemukan, tanyakan secara berurutan “superficial atau deep?”, “node regional pertama apa?”, “trunk apa?”, lalu “duct mana?”.
 
+> [!highyield] Nodus Virchow
+> - Nodus supraklavikula kiri yang membesar: curigai keganasan perut
+
 ## Lymphedema dan Chylous Leakage
 
 Lymphedema terjadi bila drainage limfatik terganggu sehingga cairan kaya protein menumpuk di jaringan. Penyebab dapat berupa congenital malformation, obstruction oleh tumor, infeksi, atau iatrogenic injury setelah lymph node dissection/radiotherapy.
@@ -237,6 +264,30 @@ Lymphedema terjadi bila drainage limfatik terganggu sehingga cairan kaya protein
 **Contoh penting**: axillary node dissection dapat mengganggu drainage upper limb dan menyebabkan arm lymphedema.
 
 Cedera thoracic duct menyebabkan kebocoran chyle. Bila masuk pleural cavity → chylothorax; bila ke peritoneal cavity → chylous ascites. Lokasi cedera relatif terhadap titik crossing thoracic duct dapat memengaruhi sisi akumulasi pleural.
+
+## Detail Limfatik yang Sering Ditanyakan
+
+### Aliran menurut daerah
+
+- **Nodi cervicales superficiales** tersusun di sepanjang **v. jugularis externa**.
+- **Nodi submentales**: ujung lidah, bagian tengah bibir bawah, dan dagu. **Submandibulares** di sepanjang tepi bawah mandibula.
+- **Dinding perut superfisial**: di atas umbilikus ke **aksila**, di bawah umbilikus ke **inguinal superfisial**.
+- **Sisi lateral kaki dan posterolateral tungkai** (mengikuti v. saphena parva): **nodi popliteales** dulu.
+- **Kolon sigmoid**: nodi mesenterica inferior, lalu nodi di sekitar aorta. **Ampula rectum bawah**: mengikuti a. rectalis media ke **iliaka interna**.
+- **Pleura parietal**: nodi intercostales, parasternales, mediastinales, dan phrenici. **Esofagus torakal**: nodi mediastinales posteriores.
+
+### Saluran dan alirannya
+
+- **Cisterna chyli** ada di depan vertebra L1-L2, di antara crus kanan diafragma dan aorta. Bentuk kantong yang jelas tidak selalu ada.
+- **Rute lemak makanan**: lacteal, nodi mesenterici, truncus intestinalis, cisterna chyli, ductus thoracicus. **Chyle** keruh karena **kilomikron**.
+- Sumbatan ductus thoracicus mengganggu tungkai bawah, perut, dan sisi kiri tubuh.
+- Aliran dibantu **katup**, kontraksi otot, dan **denyut arteri** yang berjalan di samping pembuluh.
+
+### Organ limfoid
+
+- **Primer**: timus (limfosit T, punya **korpuskulum Hassall**) dan **sumsum tulang** (limfosit B).
+- **Limpa**: hilum ada di permukaan **viseral**; a. lienalis lewat ligamentum splenorenale; **pulpa putih** adalah jaringan limfoid di sekitar arteri sentralis, **pulpa merah** menyaring eritrosit tua.
+- **Cincin Waldeyer** menangkap antigen di pintu masuk saluran napas dan cerna. Pembesaran tonsila faringea disebut **adenoid**.
 
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
@@ -272,45 +323,25 @@ Saat melihat specimen atau gambar sistem limfatik, identifikasi dengan urutan be
 
 ## Flashcard {kartu}
 
-- [Lymph Node: Struktur dan Arah Aliran] Apa yang dimaksud dengan Aliran limfe pada Lymph Node: Struktur dan Arah Aliran? :: Afferent vessels → subcapsular sinus → cortical/trabecular sinuses → medullary sinuses → efferent vessel di hilum.
-- [Thoracic Duct dan Cisterna Chyli] Jelaskan Territory thoracic duct dalam konteks Thoracic Duct dan Cisterna Chyli. :: Hampir seluruh tubuh kecuali right upper quadrant.
-- [Lymphedema dan Chylous Leakage] Apa yang dimaksud dengan Contoh penting pada Lymphedema dan Chylous Leakage? :: Axillary node dissection dapat mengganggu drainage upper limb dan menyebabkan arm lymphedema.
-- [Anatomi Sistem Limfatik] Apa yang perlu diketahui tentang Lymph pada Anatomi Sistem Limfatik? :: Tissue → capillary → collecting vessel → node → trunk → duct → venous angle
-- [Anatomi Sistem Limfatik] Apa yang perlu diketahui tentang Thoracic duct pada Anatomi Sistem Limfatik? :: Cisterna chyli L1–L2 → aortic hiatus T12 → cross sekitar T5 → left venous angle
-- [Anatomi Sistem Limfatik] Apa yang perlu diketahui tentang Lymph node pada Anatomi Sistem Limfatik? :: Banyak afferent vessels masuk di convex surface; satu/lebih sedikit efferent keluar di hilum
-- [Anatomi Sistem Limfatik] Apa yang perlu diketahui tentang Axillary flow pada Anatomi Sistem Limfatik? :: Pectoral/subscapular/humeral → central → apical → subclavian trunk
-- [Lymph Node: Struktur dan Arah Aliran] Sebutkan lapisan utama pada Lymph Node: Struktur dan Arah Aliran. :: • Capsule jaringan ikat dengan trabeculae ke arah dalam
-  • Cortex, terutama mengandung lymphoid follicles dan germinal centers
-  • Paracortex, kaya T lymphocytes
-  • Medulla, terdiri atas medullary cords dan medullary sinuses
-- [Thoracic Duct dan Cisterna Chyli] Sebutkan course high-yield pada Thoracic Duct dan Cisterna Chyli. :: • Berasal di abdomen sekitar L1–L2
-  • Masuk thorax melalui aortic hiatus sekitar T12
-  • Naik di posterior mediastinum, biasanya di antara aorta dan azygos vein serta anterior terhadap vertebral bodies
-  • Awalnya berada di kanan garis tengah lalu menyilang ke kiri sekitar T5
-  • Naik ke root of neck, membentuk arch, lalu berakhir di left venous angle—pertemuan left internal jugular dan left subclavian veins
-- [Right Lymphatic Duct] Sebutkan hal-hal penting tentang Territory right lymphatic duct. :: • Right side of head and neck
-  • Right upper limb
-  • Right side of thorax
-- [Upper Limb dan Axillary Nodes] Sebutkan lima kelompok utama axillary nodes pada Upper Limb dan Axillary Nodes. :: • Pectoral/anterior — anterior thoracic wall dan sebagian besar breast
-  • Subscapular/posterior — posterior thoracic wall dan scapular region
-  • Humeral/lateral — sebagian besar upper limb
-  • Central — menerima dari pectoral, subscapular, dan humeral groups
-  • Apical — menerima dari central group dan jalur cephalic/deltopectoral
-- [Lower Limb dan Inguinal Nodes] Sebutkan superficial lymphatics lower limb terbagi mengikuti vena superfisial pada Lower Limb dan Inguinal Nodes. :: • Jalur great saphenous vein → superficial inguinal nodes
-  • Jalur small saphenous vein → popliteal nodes → deep inguinal nodes
-- [Spleen] Sebutkan ligaments penting pada Spleen (Anatomi Sistem Limfatik). :: • Gastrosplenic ligament — membawa short gastric dan left gastro-omental vessels
-  • Splenorenal/lienorenal ligament — membawa splenic vessels dan berhubungan dekat dengan tail of pancreas
-- [Tonsils dan Mucosa-Associated Lymphoid Tissue] Sebutkan hal-hal penting tentang Waldeyer ring mengelilingi jalur masuk pharynx pada Tonsils dan Mucosa-Associated Lymphoid Tissue. :: • Pharyngeal tonsil di roof/posterior wall nasopharynx
-  • Paired tubal tonsils dekat openings auditory tubes
-  • Paired palatine tonsils di oropharynx
-  • Lingual tonsil di posterior tongue
-- [Peta Besar Sistem Limfatik] Apa poin high-yield (pearl) tentang Anatomi Sistem Limfatik? :: Pikirkan alurnya sebagai jaringan bertingkat—tissue → lymphatic capillary → collecting vessel → regional node → lymphatic trunk → duct → venous angle.
-- [Lymph Node: Struktur dan Arah Aliran] Apa korelasi klinis dari Lymph Node: Struktur dan Arah Aliran? :: Pembesaran node dapat terjadi pada respons inflamasi, infeksi, atau infiltrasi tumor. Lokasi node yang membesar sering membantu menebak organ atau regio asal proses penyakit.
-- [Thoracic Duct dan Cisterna Chyli] Apa korelasi klinis dari Thoracic Duct dan Cisterna Chyli? :: Trauma atau operasi thorax dapat mencederai thoracic duct dan menyebabkan chylothorax. Cairan pleura menjadi kaya triglyceride karena berisi chyle.
-- [Right Lymphatic Duct] Bagaimana cara mengingat Right Lymphatic Duct (Anatomi Sistem Limfatik)? :: Right upper quadrant. Semua wilayah lain pada prinsipnya kembali melalui thoracic duct.
-- [Head and Neck Lymphatic Drainage] Apa korelasi klinis dari Head and Neck Lymphatic Drainage? :: Lokasi cervical lymphadenopathy harus selalu dihubungkan dengan territory kepala–leher yang dialirinya, bukan hanya dianggap “node leher”.
-- [Thoracic Lymphatics: Lung dan Mediastinum] Apa korelasi klinis dari Thoracic Lymphatics: Lung dan Mediastinum? :: Metastasis lung cancer dapat mengikuti nodal chains dari hilar ke mediastinal dan supraclavicular regions. Karena adanya komunikasi lintas sisi, pola metastasis tidak selalu ipsilateral secara sederhana.
-- [Abdomen: Pre-aortic dan Para-aortic Logic] Apa poin high-yield (pearl) tentang Abdomen: Pre-aortic dan Para-aortic Logic? :: Organ gastrointestinal cenderung mengikuti arterial supply ke pre-aortic nodes, sedangkan organ retroperitoneal dan gonads banyak menuju lumbar/para-aortic nodes.
-- [Pelvis dan Perineum] Apa korelasi klinis dari Pelvis dan Perineum? :: “testis ≠ scrotum” adalah pembeda klasik. Massa testis menyebar ke para-aortic nodes, sedangkan lesi kulit scrotum cenderung ke superficial inguinal nodes.
-- [Spleen] Apa poin high-yield (pearl) tentang Spleen (Anatomi Sistem Limfatik)? :: Spleen memfilter darah, bukan lymph. Ia tidak berada “di tengah” aliran limfe seperti lymph node dan pada dasarnya tidak memiliki afferent lymphatic vessels. Efferent lymphatics keluar di hilum.
-- [Thymus] Apa poin high-yield (pearl) tentang Thymus (Anatomi Sistem Limfatik)? :: Thymus juga tidak memiliki afferent lymphatic vessels; lymphatics yang ada terutama efferent.
+- [Saluran] Wilayah mana dialirkan ductus lymphaticus dexter? :: Kepala-leher kanan, lengan kanan, dan toraks kanan.
+- [Saluran] Di mana muara ductus thoracicus? :: Sudut vena kiri (jugularis interna dan subklavia).
+- [Saluran] Di mana letak cisterna chyli? :: Di depan vertebra L1-L2.
+- [Saluran] Di tingkat mana ductus thoracicus menyilang ke kiri? :: Sekitar T5.
+- [Saluran] Apa nama limfe keruh kaya lemak? :: Chyle, mengandung kilomikron.
+- [Saluran] Apa akibat cedera ductus thoracicus di toraks? :: Chylothorax.
+- [Kelenjar limfe] Di mana pembuluh aferen masuk ke nodus? :: Permukaan cembung; eferen keluar di hilum.
+- [Kelenjar limfe] Bagian nodus mana kaya limfosit B? :: Korteks (folikel limfoid).
+- [Kelenjar limfe] Bagian nodus mana kaya limfosit T? :: Parakorteks.
+- [Kelenjar limfe] Apa yang dimaksud dengan sentinel node? :: Kelenjar pertama yang menerima aliran dari tumor.
+- [Kelenjar limfe] Apa arti pembesaran nodus Virchow kiri? :: Curiga keganasan intraabdomen.
+- [Aliran daerah] Ke mana aliran limfe testis dan ovarium? :: Nodi paraaorta.
+- [Aliran daerah] Ke mana aliran limfe kulit skrotum? :: Nodi inguinales superficiales.
+- [Aliran daerah] Ke mana aliran limfe glans penis? :: Nodi inguinales profundi.
+- [Aliran daerah] Ke mana limfe kanalis anal bawah linea pectinata? :: Nodi inguinales superficiales.
+- [Aliran daerah] Ke mana sebagian besar limfe payudara lateral? :: Nodi axillares pectorales.
+- [Aliran daerah] Kelompok aksila mana menerima dari ketiga kelompok? :: Nodi centrales, lalu apikal.
+- [Aliran daerah] Ke mana limfe ujung lidah mengalir? :: Nodi submentales.
+- [Organ] Organ mana yang merupakan limfoid primer? :: Timus dan sumsum tulang.
+- [Organ] Organ apa yang tidak punya limfe aferen? :: Limpa dan timus.
+- [Organ] Apa ciri histologis khas kelenjar timus? :: Korpuskulum Hassall.
+- [Organ] Apa beda fungsi pulpa putih dan merah? :: Putih untuk imunitas; merah menyaring darah.

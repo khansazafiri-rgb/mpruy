@@ -14,6 +14,10 @@ Secara klinis tekanan arteri rata-rata (MAP) mendekati curah jantung (cardiac ou
 
 **Contoh konsep**: bila CO tidak berubah tetapi SVR meningkat 25%, MAP cenderung meningkat. Angka tersebut pendekatan hemodinamik, bukan rumus untuk mendiagnosis hipertensi pada individu karena kompensasi barorefleks, RAAS, compliance arteri, dan perfusi jaringan turut menentukan hasil klinis.
 
+```visual
+{"jenis":"kalkulator","judul":"Tekanan arteri rata-rata","input":[{"k":"s","l":"Sistolik","v":150,"u":"mmHg"},{"k":"d","l":"Diastolik","v":90,"u":"mmHg"}],"langkah":[{"k":"pp","l":"Tekanan nadi","f":"s-d","u":"mmHg"}],"hasil":{"l":"MAP kira-kira","f":"d+pp/3","u":"mmHg","catatan":"Perkiraan: diastolik ditambah sepertiga tekanan nadi."},"contoh":[{"nama":"Normal","nilai":{"s":120,"d":80}},{"nama":"Sangat tinggi","nilai":{"s":210,"d":130}}]}
+```
+
 ## Mekanisme hipertensi primer yang saling memperkuat
 
 **(1) Simpatis**: stimulasi β1 jantung mempercepat denyut dan kontraktilitas, β1 ginjal meningkatkan renin, sedangkan α1 pembuluh menyebabkan vasokonstriksi. Stres kronis dan sleep-disordered breathing dapat meningkatkan drive simpatis. (2) Gangguan ekskresi natrium: perubahan pressure natriuresis membuat ginjal membutuhkan tekanan lebih tinggi untuk mengekskresikan beban garam yang sama; volume ekstrasel dan CO meningkat. (3) RAAS: renin dari sel jukstaglomerular memecah angiotensinogen hati menjadi angiotensin I; ACE menghasilkan angiotensin II yang berikatan dengan reseptor AT1 sehingga timbul vasokonstriksi, aldosteron, stimulasi simpatis dan remodeling. (4) Disfungsi endotel: bioavailabilitas nitric oxide menurun, stres oksidatif dan endotelin meningkat. (5) Remodeling vaskular dan kekakuan aorta membuat tekanan sistolik lebih tinggi, terutama seiring bertambahnya usia.
@@ -29,6 +33,10 @@ Mekanisme tersebut berkaitan dua arah: obesitas dapat menimbulkan retensi natriu
 **ACC/AHA 2025**: normal <120 DAN <80; elevated systolic 120–129 DAN diastolic <80; stage 1 hipertensi bila sistolik 130–139 ATAU diastolik 80–89; stage 2 bila sistolik ≥140 ATAU diastolik ≥90. Gunakan kategori yang lebih tinggi jika sistolik dan diastolik masuk kategori berbeda. ACC/AHA menggunakan <130/80 mmHg sebagai target umum kebanyakan dewasa, dengan individualisasi.
 
 **JANGAN MENYAMAKAN**: istilah “elevated” ESC 2024 tidak identik dengan “elevated BP” ACC/AHA. Contoh 134/84 mmHg = elevated BP menurut ESC 2024, tetapi stage 1 hypertension menurut ACC/AHA 2025. Ambang pengobatan juga harus mempertimbangkan risiko kardiovaskular, komorbid, tolerabilitas dan acuan sistem pelayanan.
+
+```visual
+{"jenis":"banding","judul":"Dua pedoman, dua ambang","panel":[{"judul":"ESC 2024","nilai":["Non-elevated di bawah 120/70","Elevated 120–139 atau 70–89","140/90 ke atas"],"nada":"info"},{"judul":"ACC/AHA 2025","nilai":["Normal di bawah 120/80","Elevated 120–129 dan di bawah 80","130/80 ke atas"],"nada":"warn"}],"baris":["Paling rendah","Kategori tengah","Hipertensi mulai"]}
+```
 
 ## Teknik mengukur tekanan darah secara valid
 
@@ -114,6 +122,10 @@ HYPERTENSIVE EMERGENCY adalah tekanan darah sangat tinggi disertai acute hyperte
 
 ![Fotografi fundus retina dengan retinopati hipertensif. Cari perubahan vaskular retina dan lesi fundus yang berkaitan dengan kerusakan organ target; stadium spesifik harus dinilai dari keseluruhan citra dan pemeriksaan mata oleh klinisi.](https://lh3.googleusercontent.com/d/1tbOIPQFiRa7E54U7g4LgqP1tIeb1oLi4 "Frank Wood. Wikimedia Commons")
 
+```visual
+{"jenis":"pohon","judul":"Tekanan sangat tinggi: emergensi atau bukan?","simpul":{"o":{"tanya":"Ada kerusakan organ akut (otak, jantung, ginjal, aorta, retina)?","opsi":[{"t":"Ya","ke":"e"},{"t":"Tidak","ke":"a"}]},"e":{"hasil":"Hipertensi emergensi","alasan":"Rawat intensif, obat intravena, turunkan bertahap","nada":"bad"},"a":{"hasil":"Tinggi berat tanpa kerusakan akut","alasan":"Ulang ukur, mulai atau atur obat oral, kontrol dekat","nada":"warn"}},"labelHasil":"Jalur","mulai":"o"}
+```
+
 ## Hipertensi dalam kehamilan: jalur khusus
 
 Kehamilan perlu algoritme tersendiri karena preeklamsia/eklamsia, gangguan perfusi uteroplasenta dan risiko janin. ACEi/ARB kontraindikasi pada kehamilan; alternatif yang lazim untuk hipertensi kehamilan mencakup labetalol atau nifedipin lepas lambat sesuai diagnosis, kondisi dan protokol. Hipertensi berat pada kehamilan, sakit kepala hebat, gangguan penglihatan, nyeri epigastrium atau kejang membutuhkan penilaian obstetri segera. Rujuk pedoman PERHI–POGI 2025 untuk peripartum, jangan menerapkan seluruh ambang populasi dewasa umum tanpa penyesuaian.
@@ -132,20 +144,11 @@ A. Pria 49 tahun, tekanan klinik 152/94 berulang, HBPM 145/90, tanpa gejala gawa
 
 ## Flashcard {kartu}
 
-- [Fisiologi tekanan darah dan persamaan hemodinamik] Apa yang dimaksud dengan Contoh konsep pada Fisiologi tekanan darah dan persamaan hemodinamik? :: Bila CO tidak berubah tetapi SVR meningkat 25%, MAP cenderung meningkat. Angka tersebut pendekatan hemodinamik, bukan rumus untuk mendiagnosis hipertensi pada individu karena kompensasi barorefleks, RAAS, compliance arteri, dan perfusi jaringan turut menentukan hasil klinis.
-- [Klasifikasi menurut pedoman: jangan mencampur ambang] Apa yang dimaksud dengan JANGAN MENYAMAKAN pada Klasifikasi menurut pedoman: jangan mencampur ambang? :: Istilah “elevated” ESC 2024 tidak identik dengan “elevated BP” ACC/AHA. Contoh 134/84 mmHg = elevated BP menurut ESC 2024, tetapi stage 1 hypertension menurut ACC/AHA 2025. Ambang pengobatan juga harus mempertimbangkan risiko kardiovaskular, komorbid, tolerabilitas dan acuan sistem pelayanan.
-- Jelaskan pengertian hipertensi: risiko kontinu, bukan hanya satu angka. :: Hipertensi sistemik ialah peningkatan tekanan darah arteri yang menetap, bukan kenaikan sesaat ketika pasien cemas, baru berolahraga atau mengalami nyeri.
-- Jelaskan mekanisme hipertensi primer yang saling memperkuat. :: (1) Simpatis: stimulasi β1 jantung mempercepat denyut dan kontraktilitas, β1 ginjal meningkatkan renin, sedangkan α1 pembuluh menyebabkan vasokonstriksi.
-- Jelaskan klasifikasi menurut pedoman: jangan mencampur ambang. :: ESC 2024: non-elevated <120/70 mmHg; elevated BP bila sistolik 120–139 ATAU diastolik 70–89 mmHg (tanpa mencapai kriteria hipertensi); hipertensi bila tekanan darah klinik sistolik ≥140 ATAU diastolik ≥90 mmHg. ESC merekomendasikan konfirmasi memakai HBPM/ABPM bila memungkinkan.
-- Jelaskan teknik mengukur tekanan darah secara valid. :: Pasien duduk tenang sekurangnya lima menit, punggung ditopang, kaki menyentuh lantai tanpa menyilang, lengan disangga setinggi jantung dan manset sesuai lingkar lengan.
-- Jelaskan HBPM, ABPM dan fenotipe hipertensi (Hipertensi (Primer & Sekunder)). :: HBPM (home blood pressure monitoring) dilakukan dengan manset lengan tervalidasi pada waktu terstandar, biasanya dua pengukuran pagi dan malam selama sekitar 3–7 hari menurut protokol setempat; rerata beberapa hari digunakan untuk menilai tekanan di rumah.
-- Jelaskan kerusakan organ akibat hipertensi (Hipertensi (Primer & Sekunder)). :: JANTUNG: afterload kronis menimbulkan hipertrofi ventrikel kiri, disfungsi diastolik dan akhirnya gagal jantung; aterosklerosis memperbesar risiko koroner.
-- Jelaskan aldosteronisme primer: penyebab yang sering terlewat. :: Pada primary aldosteronism (PA), sekresi aldosteron menjadi relatif otonom, menyebabkan retensi Na+/air, peningkatan ekskresi K+, supresi renin, fibrosis organ target dan hipertensi.
-- Jelaskan penyakit ginjal dan hipertensi renovaskular (Hipertensi (Primer & Sekunder)). :: Pada CKD, penurunan fungsi nefron, retensi natrium, aktivasi simpatis/RAAS dan disfungsi endotel meningkatkan tekanan darah; hipertensi selanjutnya mempercepat kerusakan ginjal sehingga terjadi lingkaran setan.
-- Jelaskan OSA, endokrin, koarktasio dan penyebab iatrogenik. :: OSA berhubungan dengan hipoksemia intermiten dan aktivasi simpatis; petunjuknya dengkur keras, henti napas disaksikan, rasa mengantuk siang dan obesitas. Konfirmasi memerlukan studi tidur sesuai fasilitas; terapi penurunan berat badan dan CPAP pada indikasi membantu kualitas tidur, sementara efek penurunan BP bervariasi.
-- Jelaskan intervensi gaya hidup dengan rasional fisiologis. :: Intervensi utama meliputi pembatasan garam/natrium, pola makan DASH (sayur, buah, kacang, sumber protein rendah lemak), aktivitas aerobik rutin ditambah latihan kekuatan, penurunan berat badan bila overweight/obesitas, berhenti merokok, pembatasan alkohol, tidur cukup dan menangani OSA, serta pengelolaan stres.
-- Jelaskan perbedaan efek samping dan pengawasan obat. :: ACEi: batuk kering akibat bradikinin, angioedema (jarang namun gawat), hiperkalemia dan kenaikan kreatinin; hindari pada kehamilan.
-- Jelaskan hipertensi resisten versus pseudoresistance (Hipertensi (Primer & Sekunder)). :: Hipertensi resisten secara umum berarti tekanan tetap di atas target meski memakai ≥3 kelas antihipertensi dengan dosis optimal/ditoleransi (biasanya ACEi/ARB, CCB kerja panjang dan diuretik yang tepat), atau terkontrol dengan ≥4 obat.
-- Jelaskan tekanan sangat tinggi: urgensi ditentukan kerusakan organ akut. :: HYPERTENSIVE EMERGENCY adalah tekanan darah sangat tinggi disertai acute hypertension-mediated organ damage, contohnya ensefalopati hipertensif, edema paru akut, diseksi aorta, ACS, stroke tertentu, eklampsia dan AKI akut.
-- Jelaskan hipertensi dalam kehamilan: jalur khusus (Hipertensi (Primer & Sekunder)). :: Kehamilan perlu algoritme tersendiri karena preeklamsia/eklamsia, gangguan perfusi uteroplasenta dan risiko janin.
-- Jelaskan algoritme praktis untuk OSCE dan layanan primer. :: LANGKAH 1 — Validasi: ukur dengan posisi/manset tepat, ulangi, lihat data rumah/ABPM jika tersedia.
+- [Diagnosis] Berapa ambang tekanan darah klinik untuk diagnosis hipertensi? :: 140/90 mmHg atau lebih (ESC).
+- [Diagnosis] Mengapa diagnosis hipertensi tidak cukup dari satu pengukuran? :: Perlu konfirmasi berulang dengan teknik benar.
+- [Diagnosis] Apa yang dimaksud hipertensi jas putih pada pasien? :: Tinggi di klinik, normal di rumah.
+- [Diagnosis] Apa yang dimaksud hipertensi terselubung (masked) pada pasien? :: Normal di klinik, tinggi di rumah.
+- [Diagnosis] Rasio apa dipakai menapis hiperaldosteronisme primer pada pasien? :: Rasio aldosteron terhadap renin (ARR).
+- [Terapi] Sebutkan golongan obat lini pertama untuk terapi hipertensi. :: ACE-I/ARB, CCB dihidropiridin, tiazid.
+- [Terapi] Kombinasi obat apa tidak boleh diberikan pada hipertensi? :: ACE-I bersama ARB.
+- [Terapi] Sebutkan penyebab yang dicari pada hipertensi sulit terkontrol. :: NSAID, dekongestan, OSA, penyakit ginjal.

@@ -484,6 +484,14 @@ Gunakan urutan berikut:
 7. Hipertiroid → bedakan methimazole, PTU, terapi simptomatik propranolol, dan adjuvan Lugol.
 8. Cari kondisi khusus: trimester I kehamilan, thyroid storm, penyakit hati, penyakit jantung, atau gejala agranulositosis.
 
+```visual
+{"jenis":"banding","judul":"Obat antidiabetes","panel":[{"judul":"Metformin","nilai":["Menekan produksi glukosa hati","Saluran cerna; hati-hati pada gagal ginjal"],"nada":"good"},{"judul":"Sulfonilurea","nilai":["Merangsang insulin","Hipoglikemia, berat naik"],"nada":"warn"},{"judul":"SGLT2 inhibitor","nilai":["Membuang glukosa lewat urine","Infeksi genital, deplesi volume"],"nada":"info"},{"judul":"GLP-1 agonis","nilai":["Menambah insulin sesuai glukosa","Mual"],"nada":"info"}],"baris":["Cara kerja","Perhatian"]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Jenis insulin dan perannya","pasangan":[{"a":"Kerja cepat","b":"Menutup lonjakan setelah makan"},{"a":"Kerja pendek (reguler)","b":"Bisa diberikan intravena"},{"a":"Kerja menengah","b":"Kebutuhan sebagian hari"},{"a":"Kerja panjang","b":"Kebutuhan basal"}]}
+```
+
 ## Pola Kasus High-Yield {highyield}
 
 1. DM tipe 1 → insulin merupakan terapi utama.
@@ -544,78 +552,15 @@ Insulin meningkatkan translokasi GLUT-4, uptake glukosa perifer, dan sintesis gl
 
 ## Flashcard {kartu}
 
-- [Sulfonilurea] Pada Sulfonilurea, apa mekanismenya (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid))? :: Menutup kanal KATP pada sel β pankreas → meningkatkan sekresi insulin.
-- [Thiazolidinedione (TZD)] Pada Thiazolidinedione (TZD), apa mekanismenya (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid))? :: Agonis PPAR-γ → meningkatkan sensitivitas insulin pada jaringan perifer.
-- [Sumbu Hipotalamus–Hipofisis–Tiroid] Apa yang dimaksud dengan Sumbu regulasi pada Sumbu Hipotalamus–Hipofisis–Tiroid (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid))? :: Hipotalamus → TRH → hipofisis anterior → TSH → kelenjar tiroid → T4 dan T3 → organ target.
-- [Levotiroksin (L-T4)] Pada Levotiroksin, apa mekanismenya (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid))? :: T4 dikonversi menjadi T3 di jaringan perifer → T3 berikatan dengan reseptor hormon tiroid di inti sel → meningkatkan transkripsi gen dan aktivitas metabolik.
-- [Levotiroksin (L-T4)] Jelaskan Sediaan di Indonesia dalam konteks Levotiroksin (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)). :: 25, 50, 75, 100, 125, dan 150 µg.
-- [Methimazole] Pada Methimazole, apa mekanismenya (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid))? :: Menghambat thyroid peroxidase (TPO) → menghambat oksidasi iodida, organifikasi, dan coupling iodotyrosine → sintesis T3/T4 menurun.
-- [Methimazole] Apa yang dimaksud dengan sedang–berat pada Methimazole (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid))? :: 20–40 mg/hari, kemudian diturunkan menjadi maintenance setelah euthyroid.
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang perlu diingat tentang DM tipe 1 pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Insulin merupakan terapi utama
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa jawaban atau kesimpulan untuk petunjuk berikut: DM tipe 2 belum terkontrol dengan OHO pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Insulin dapat digunakan
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Insulin + berkeringat/gemetar/gejala hipoglikemia pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Pikirkan adverse effect insulin
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Insulin basal baru dimulai pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: 10 unit/hari atau 0,1–0,2 U/kgBB/hari
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa jawaban atau kesimpulan untuk petunjuk berikut: DM tipe 2 + pilihan lini pertama pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Metformin
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Metformin + eGFR <30 mL/menit/1,73 m² pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Kontraindikasi
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Glimepirid + hipoglikemia/berat badan naik pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Sulfonilurea
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Empagliflozin + infeksi genital/poliuria pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Pola SGLT2 inhibitor
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Pioglitazone + edema/gagal jantung memburuk pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Pola TZD
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang perlu diingat tentang Hipotiroidisme primer pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Levotiroksin
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Levotiroksin + besi/kalsium/antasida bersamaan pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Absorpsi dapat menurun
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Methimazole + demam/sakit tenggorok pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Pikirkan agranulositosis
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang perlu diingat tentang Hipertiroid + takikardia/tremor pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Propranolol untuk gejala
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang perlu diingat tentang Persiapan operasi tiroid pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Lugol dapat digunakan untuk menghambat release hormon dan menurunkan vaskularisasi kelenjar
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang dimaksud dengan Regular insulin pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Short acting
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang dimaksud dengan NPH pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Intermediate acting
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang dimaksud dengan Glargine, detemir, degludec pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Long acting
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang dimaksud dengan Metformin pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Lini pertama DM tipe 2
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang dimaksud dengan eGFR <30 mL/menit/1,73 m² pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Kontraindikasi metformin
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang dimaksud dengan Sitagliptin pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Contoh DPP-4 inhibitor
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang dimaksud dengan Empagliflozin pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Contoh SGLT2 inhibitor; adverse effect meliputi infeksi genital, poliuria, dehidrasi
-- [Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)] Apa yang dimaksud dengan Pioglitazone pada Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)? :: Agonis PPAR-γ dan meningkatkan sensitivitas insulin perifer
-- [Tujuan Terapi Diabetes Melitus] Sebutkan empat tujuan utama terapi diabetes pada Tujuan Terapi Diabetes Melitus. :: • Mengontrol glukosa darah
-  • Mencegah komplikasi mikrovaskular dan makrovaskular
-  • Menurunkan mortalitas
-  • Meningkatkan kualitas hidup pasien
-- [Insulin Basal: Dosis Awal, Titrasi, Efek Samping, Monitoring] Sebutkan hal-hal penting tentang Dosis awal insulin basal pada Insulin Basal: Dosis Awal, Titrasi, Efek Samping, Monitoring. :: • 10 unit/hari; atau
-  • 0,1–0,2 unit/kgBB/hari
-- [Biguanid — Metformin] Sebutkan mekanisme kerja pada Biguanid — Metformin. :: • Menurunkan glukoneogenesis hati
-  • Meningkatkan sensitivitas insulin
-  • Menurunkan absorpsi glukosa usus
-- [Biguanid — Metformin] Sebutkan efek samping pada Biguanid — Metformin. :: • Mual
-  • Diare
-  • Nyeri perut
-  • Defisiensi vitamin B12
-  • Asidosis laktat — jarang
-- [SGLT2 inhibitor] Sebutkan efek samping pada SGLT2 inhibitor (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)). :: • Infeksi genital
-  • Poliuria
-  • Dehidrasi
-- [Thiazolidinedione (TZD)] Sebutkan hal-hal penting tentang Sediaan dan dosis pada Thiazolidinedione (TZD) (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)). :: • Tablet 15 mg dan 30 mg
-  • Dosis 15–45 mg/hari
-- [Sumbu Hipotalamus–Hipofisis–Tiroid] Sebutkan hal-hal penting tentang Proporsi hormon pada Sumbu Hipotalamus–Hipofisis–Tiroid (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)). :: • T4 sekitar 90%
-  • T3 sekitar 10%
-- [Sumbu Hipotalamus–Hipofisis–Tiroid] Sebutkan tujuan terapi pada Sumbu Hipotalamus–Hipofisis–Tiroid (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)). :: • Hipotiroidisme → mengganti hormon yang kurang
-  • Hipertiroidisme → mengurangi produksi hormon atau memblok efeknya
-- [Levotiroksin (L-T4)] Sebutkan efek samping bila dosis berlebih pada Levotiroksin (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)). :: • Takikardia
-  • Palpitasi
-  • Tremor
-  • Insomnia
-  • Penurunan berat badan
-  • Osteoporosis pada penggunaan berlebih jangka panjang
-  • Aritmia
-- [Methimazole] Sebutkan kontraindikasi/perhatian penting pada Methimazole (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)). :: • Hipersensitivitas
-  • Kehamilan trimester I — PTU lebih dipilih
-- [Propylthiouracil (PTU)] Sebutkan indikasi utama pada Propylthiouracil (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)). :: • Hipertiroidisme pada trimester I kehamilan
-  • Thyroid storm
-  • Intoleransi terhadap methimazole
-- [Propranolol] Sebutkan efek samping pada Propranolol (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid)). :: • Bradikardia
-  • Hipotensi
-  • Bronkospasme
-  • Fatigue
-- [Insulin: Mekanisme Kerja] Apa poin high-yield (pearl) tentang Insulin: Mekanisme Kerja? :: Jika stem menyebut translokasi GLUT-4 ke membran sel, peningkatan uptake glukosa di otot/adiposa, penurunan glukoneogenesis hati, dan peningkatan sintesis glikogen, pikirkan efek insulin yang dirangkum.
-- [Insulin Basal: Dosis Awal, Titrasi, Efek Samping, Monitoring] Apa poin high-yield (pearl) tentang Insulin Basal: Dosis Awal, Titrasi, Efek Samping, Monitoring? :: Insulin + gejala hipoglikemia adalah pola adverse effect paling penting. Pada insulin basal, titik awalnya 10 unit/hari atau 0,1–0,2 U/kgBB/hari.
-- [Biguanid — Metformin] Apa poin high-yield (pearl) tentang Biguanid — Metformin? :: DM tipe 2 + obat lini pertama + gangguan gastrointestinal → metformin adalah pola yang sangat khas. eGFR <30 mL/menit/1,73 m² merupakan kontraindikasi yang tertulis jelas.
-- [Sulfonilurea] Apa poin high-yield (pearl) tentang Sulfonilurea (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid))? :: “Menutup KATP sel β pankreas” + “sekresi insulin meningkat” → sulfonilurea. Efek samping yang paling mudah dikenali pada soal adalah hipoglikemia dan peningkatan berat badan.
-- [Levotiroksin (L-T4)] Apa poin high-yield (pearl) tentang Levotiroksin (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid))? :: Levotiroksin biasanya merupakan terapi jangka panjang pada hipotiroidisme primer. Cara minum pada perut kosong dan jarak dari besi/kalsium/antasida adalah pola soal interaksi absorpsi yang penting.
-- [Methimazole] Apa poin high-yield (pearl) tentang Methimazole (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid))? :: Pasien methimazole mengalami demam + sakit tenggorok → pikirkan agranulositosis dan evaluasi leukosit.
-- [Propylthiouracil (PTU)] Pola banding cepat: apa isi atau ringkasannya pada Propylthiouracil (Obat Sistem Endokrin (Insulin, OAD, Hormon Tiroid))? :: Methimazole → lini pertama pada sebagian besar pasien hipertiroid. PTU → trimester I kehamilan atau thyroid storm. Pembeda mekanisme high-yield → PTU juga menghambat konversi perifer T4 menjadi T3.
+- [Diabetes] Apa obat lini pertama pada diabetes tipe dua? :: Metformin.
+- [Diabetes] Kapan metformin dikontraindikasikan berdasarkan fungsi ginjal itu? :: eGFR kurang dari 30.
+- [Diabetes] Vitamin apa dipantau pada pemakaian metformin lama? :: Vitamin B12.
+- [Diabetes] Sebutkan efek samping utama dari golongan obat sulfonilurea. :: Hipoglikemia dan berat badan naik.
+- [Diabetes] Sebutkan efek samping khas dari golongan SGLT2 inhibitor. :: Infeksi genital dan poliuria.
+- [Diabetes] Mengapa pioglitazon dihindari pada pasien gagal jantung? :: Menyebabkan retensi cairan.
+- [Diabetes] Berapa dosis awal insulin basal yang lazim dipakai? :: 10 unit atau 0,1–0,2 U/kgBB per hari.
+- [Tiroid] Apa terapi utama untuk hipotiroidisme primer pada pasien? :: Levotiroksin.
+- [Tiroid] Mengapa levotiroksin diberi jarak dari besi dan kalsium? :: Absorpsinya berkurang.
+- [Tiroid] Obat antitiroid apa dipilih pada trimester pertama? :: Propiltiourasil (PTU).
+- [Tiroid] Apa yang dicurigai bila pemakai metimazol demam? :: Agranulositosis.
+- [Tiroid] Mengapa PTU dipilih pada keadaan badai tiroid? :: Juga menghambat konversi T4 ke T3.

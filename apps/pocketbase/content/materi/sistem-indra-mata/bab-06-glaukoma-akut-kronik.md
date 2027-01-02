@@ -14,19 +14,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - mengenali kapan laser atau operasi diperlukan;
 - menghindari exam traps terkait IOP “normal”, cup-to-disc ratio, steroid response, dan kontraindikasi obat.
 
-## High-Yield Core: Glaukoma Adalah Optic Neuropathy, Bukan Sekadar “Tekanan Mata Tinggi” {highyield}
-
-- Glaukoma adalah kelompok penyakit dengan progressive glaucomatous optic neuropathy yang ditandai kehilangan retinal ganglion cells, perubahan optic nerve head/RNFL, dan characteristic visual field loss.
-
-IOP adalah faktor risiko yang paling dapat dimodifikasi, tetapi:
-
-- IOP tinggi tidak otomatis berarti glaucoma;
-- glaucoma dapat terjadi pada IOP yang berada dalam rentang statistik “normal”;
-- diagnosis tidak boleh hanya berdasarkan satu angka tonometry.
-
-> [!highyield] Exam pearl
-> “tekanan mata normal” tidak menyingkirkan glaucoma. Normal-tension glaucoma tetap merupakan glaucoma bila terdapat kerusakan struktural/fungsional khas dan penyebab lain telah disingkirkan.
-
 ## Aqueous Humor Dynamics
 
 Aqueous humor diproduksi terutama oleh ciliary processes, mengalir: posterior chamber → melalui pupil → anterior chamber → keluar terutama melalui trabecular meshwork dan Schlemm canal.
@@ -37,6 +24,10 @@ Jalur outflow:
 - **unconventional/uveoscleral pathway**: melalui ciliary muscle/suprachoroidal route.
 
 IOP ditentukan oleh keseimbangan aqueous production, outflow resistance, dan episcleral venous pressure.
+
+```visual
+{"jenis":"alur","judul":"Aliran cairan bilik mata","langkah":[{"t":"Badan siliaris menghasilkan humor akuos","nada":"info"},{"t":"Melewati pupil ke bilik depan","d":"Blok pupil: iris menonjol menutup sudut","nada":"warn"},{"t":"Keluar lewat trabekula dan jalur uveosklera","nada":"good"},{"t":"Aliran terhambat: tekanan naik, saraf optik rusak","nada":"bad"}]}
+```
 
 ## Apa yang Meningkatkan IOP?
 
@@ -287,6 +278,10 @@ Ini adalah sight-threatening emergency.
 
 [Gambar 6.2. Acute angle-closure glaucoma pada mata kanan dengan conjunctival injection dan pupil mid-dilated yang tidak reaktif. Presentasi seperti ini membutuhkan penurunan IOP segera dan definitive treatment untuk pupillary block. Sumber: James Heilman, MD, Wikimedia Commons, “Acute angle closure glaucoma.JPG” (CC BY-SA/GFDL).](https://commons.wikimedia.org/wiki/File:Acute_angle_closure_glaucoma.JPG)
 
+```visual
+{"jenis":"banding","judul":"Glaukoma sudut terbuka atau tertutup akut","panel":[{"judul":"Sudut terbuka kronik","nilai":["Perlahan bertahun-tahun","Sering tanpa keluhan sampai lapang pandang hilang","Cupping, sudut terbuka"],"nada":"info"},{"judul":"Sudut tertutup akut","nilai":["Mendadak","Nyeri hebat, mual, halo, visus turun","Kornea keruh, pupil mid-dilatasi, mata keras"],"nada":"bad"}],"baris":["Perjalanan","Keluhan","Temuan"]}
+```
+
 ## Differential Acute Red Painful Eye
 
 Bandingkan dengan:
@@ -423,6 +418,10 @@ Evidence modern, termasuk extended LiGHT trial data, mendukung SLT-first pada ba
 - 6-year data menunjukkan visual field progression lebih lambat pada SLT-first dibanding drops-first pada cohort LiGHT.
 
 Namun pemilihan tetap individualized berdasarkan angle anatomy, disease severity, availability, preference, dan kontraindikasi.
+
+```visual
+{"jenis":"pasangan","judul":"Golongan obat tetes dan kerjanya","pasangan":[{"a":"Analog prostaglandin","b":"Menambah aliran keluar uveosklera"},{"a":"Beta-blocker","b":"Mengurangi produksi cairan"},{"a":"Penghambat karbonat anhidrase","b":"Mengurangi produksi lewat enzim"},{"a":"Pilokarpin","b":"Membuka trabekula dengan miosis"}]}
+```
 
 ## Prostaglandin Analogs
 
@@ -831,79 +830,27 @@ Long-term optic nerve + IOP follow-up.
 
 Glaukoma adalah progressive optic neuropathy; IOP hanyalah faktor risiko utama yang dapat dimodifikasi, bukan definisi penyakit. POAG memiliki open angle dan biasanya kronik tanpa gejala; diagnosis/monitoring memakai optic nerve examination, OCT, dan visual field. Target IOP bersifat individual, umumnya dimulai sekitar 20–30% di bawah baseline pada POAG lalu disesuaikan menurut progression. SLT maupun obat dapat menjadi initial therapy. Acute angle-closure crisis adalah emergency dengan painful red eye, headache, nausea/vomiting, corneal edema, markedly high IOP, shallow chamber, dan mid-dilated pupil. Turunkan IOP segera, lalu definitive pupillary-block treatment umumnya laser peripheral iridotomy.
 
+## High-Yield Core: Glaukoma Adalah Optic Neuropathy, Bukan Sekadar “Tekanan Mata Tinggi” {highyield}
+
+- Glaukoma adalah kelompok penyakit dengan progressive glaucomatous optic neuropathy yang ditandai kehilangan retinal ganglion cells, perubahan optic nerve head/RNFL, dan characteristic visual field loss.
+
+IOP adalah faktor risiko yang paling dapat dimodifikasi, tetapi:
+
+- IOP tinggi tidak otomatis berarti glaucoma;
+- glaucoma dapat terjadi pada IOP yang berada dalam rentang statistik “normal”;
+- diagnosis tidak boleh hanya berdasarkan satu angka tonometry.
+
+> [!highyield] Exam pearl
+> “tekanan mata normal” tidak menyingkirkan glaucoma. Normal-tension glaucoma tetap merupakan glaucoma bila terdapat kerusakan struktural/fungsional khas dan penyebab lain telah disingkirkan.
+
 ## Flashcard {kartu}
 
-- [Aqueous Humor Dynamics] Apa yang dimaksud dengan conventional/trabecular pathway pada Aqueous Humor Dynamics? :: Trabecular meshwork → Schlemm canal → collector channels → episcleral veins
-- [Aqueous Humor Dynamics] Apa yang dimaksud dengan unconventional/uveoscleral pathway pada Aqueous Humor Dynamics? :: Melalui ciliary muscle/suprachoroidal route.
-- [Primary Angle-Closure Disease (PACD): Spectrum] Apa yang dimaksud dengan PACS pada Primary Angle-Closure Disease (PACD): Spectrum? :: ≥180° iridotrabecular contact tanpa elevated IOP, PAS, atau glaucomatous optic neuropathy
-- [Primary Angle-Closure Disease (PACD): Spectrum] Jelaskan PAC pada Primary Angle-Closure Disease (PACD): Spectrum (Glaukoma Akut & Kronik). :: ≥180° iridotrabecular contact dengan elevated IOP dan/atau PAS, tanpa glaucomatous optic neuropathy
-- [Primary Angle-Closure Disease (PACD): Spectrum] Apa yang dimaksud dengan PACG pada Primary Angle-Closure Disease (PACD): Spectrum? :: Angle closure + elevated IOP/PAS + glaucomatous optic neuropathy
-- [Primary Angle-Closure Disease (PACD): Spectrum] Jelaskan acute angle-closure crisis (AACC) dalam konteks Primary Angle-Closure Disease (PACD): Spectrum. :: Acute symptomatic angle occlusion dengan markedly elevated IOP.
-- [Plateau Iris] Jelaskan Plateau iris syndrome (Glaukoma Akut & Kronik). :: Angle tetap occludable/closed setelah patent LPI.
-- [Pilocarpine: Jangan Terlalu Cepat] Apa yang dimaksud dengan Pearl penting pada Pilocarpine: Jangan Terlalu Cepat? :: Pada IOP sangat tinggi, iris sphincter dapat ischemic sehingga pilocarpine kurang efektif. Banyak emergency protocols memberikannya setelah IOP mulai turun, misalnya <40 mmHg.
-- [Mannitol: untuk Kasus Berat/Refractory] Jelaskan Contoh regimen emergency dalam konteks Mannitol: untuk Kasus Berat/Refractory. :: Sekitar 1–2 g/kg IV sesuai protokol.
-- [Prostaglandin Analogs] Pada Prostaglandin Analogs, apa mekanisme utamanya (Glaukoma Akut & Kronik)? :: Meningkatkan uveoscleral outflow.
-- [Beta-Blocker Topikal] Pada Beta-Blocker Topikal, apa mekanismenya (Glaukoma Akut & Kronik)? :: Menurunkan aqueous production.
-- [Carbonic Anhydrase Inhibitors] Pada Carbonic Anhydrase Inhibitors, apa mekanismenya (Glaukoma Akut & Kronik)? :: Menurunkan aqueous production.
-- [Trabeculectomy] Pada Trabeculectomy, apa kelebihannya (Glaukoma Akut & Kronik)? :: Dapat menghasilkan IOP sangat rendah, penting pada advanced glaucoma.
-- [MIGS] Apa yang dimaksud dengan Keterbatasan pada MIGS (Glaukoma Akut & Kronik)? :: IOP reduction sering tidak sedalam trabeculectomy sehingga tidak selalu cukup untuk advanced disease.
-- [Rapid Review Algorithm — Acute Angle Closure] Apa yang dimaksud dengan Suspect AACC pada Rapid Review Algorithm — Acute Angle Closure? :: High IOP + corneal edema + shallow chamber + mid-dilated pupil
-- [Glaukoma Akut & Kronik] Apa yang dimaksud dengan Glaukoma pada Glaukoma Akut & Kronik? :: Kelompok penyakit dengan progressive glaucomatous optic neuropathy yang ditandai kehilangan retinal ganglion cells, perubahan optic nerve head/RNFL, dan characteristic visual field loss
-- [Glaukoma Akut & Kronik] Apa yang dimaksud dengan IOP pada Glaukoma Akut & Kronik? :: Faktor risiko yang paling dapat dimodifikasi, tetapi:
-- [Aqueous Humor Dynamics] Sebutkan jalur outflow pada Aqueous Humor Dynamics. :: • Conventional/trabecular pathway: trabecular meshwork → Schlemm canal → collector channels → episcleral veins
-  • Unconventional/uveoscleral pathway: melalui ciliary muscle/suprachoroidal route
-- [Apa yang Meningkatkan IOP?] Sebutkan mekanisme utama pada Apa yang Meningkatkan IOP?. :: • Peningkatan resistance pada trabecular outflow — sangat penting pada POAG
-  • Mechanical closure dari anterior chamber angle — angle-closure
-  • Peningkatan episcleral venous pressure
-  • Steroid-induced trabecular dysfunction
-  • Pigment/pseudoexfoliative material
-  • Inflammation, neovascularization, trauma, atau lens-related mechanism
-- [Primary Open-Angle Glaucoma (POAG)] Sebutkan hal-hal penting tentang POAG ditandai pada Primary Open-Angle Glaucoma (Glaukoma Akut & Kronik). :: • Anterior chamber angle terbuka pada gonioscopy
-  • Glaucomatous optic nerve/RNFL damage
-  • Characteristic visual field defect
-  • Tidak terdapat penyebab secondary glaucoma yang lebih menjelaskan
-- [OCT RNFL & Macular Ganglion Cell Analysis] Sebutkan hal-hal penting tentang Optical coherence tomography membantu menilai pada OCT RNFL & Macular Ganglion Cell Analysis. :: • Peripapillary RNFL
-  • Macular ganglion cell/inner plexiform layer
-  • Optic nerve head parameters
-- [Visual Field: Functional Damage] Sebutkan pola glaucomatous klasik pada Visual Field: Functional Damage. :: • Paracentral defect
-  • Nasal step
-  • Arcuate scotoma
-  • Temporal wedge
-  • Advanced constriction/tunnel vision
-- [Risk Factors Angle Closure] Sebutkan faktor anatomis/klinis pada Risk Factors Angle Closure. :: • Usia lebih tua
-  • Perempuan
-  • Hyperopia
-  • Shallow anterior chamber
-  • Shorter axial length
-  • Thicker/anterior lens
-  • Family history
-  • Populasi Asian dan Inuit memiliki risiko lebih tinggi
-- [Target IOP] Sebutkan hal-hal penting tentang Target lebih rendah bila pada Target IOP (Glaukoma Akut & Kronik). :: • Advanced damage
-  • Rapid progression
-  • Long life expectancy
-  • Disc hemorrhage/other risk
-  • Progression tetap terjadi pada target sebelumnya
-- [Prostaglandin Analogs] Sebutkan efek samping pada Prostaglandin Analogs (Glaukoma Akut & Kronik). :: • Conjunctival hyperemia
-  • Eyelash growth
-  • Iris pigmentation
-  • Periocular skin pigmentation
-  • Prostaglandin-associated periorbitopathy
-- [Alpha-2 Agonist] Sebutkan efek samping pada Alpha-2 Agonist (Glaukoma Akut & Kronik). :: • Allergic follicular conjunctivitis
-  • Dry mouth
-  • Fatigue/somnolence
-- [Adherence: Masalah Besar Glaukoma Kronik] Sebutkan penyebab poor adherence pada Adherence: Masalah Besar Glaukoma Kronik. :: • Lupa
-  • Kompleksitas regimen
-  • Cost
-  • Side effects
-  • Difficulty instilling drops
-  • Tidak memahami bahwa kerusakan irreversible
-- [When to Escalate to Surgery] Sebutkan hal-hal penting tentang Pertimbangkan escalation bila pada When to Escalate to Surgery. :: • Progression despite tolerated medical/laser therapy
-  • Target IOP tidak tercapai
-  • Advanced disease membutuhkan IOP sangat rendah
-  • Adherence/tolerance sangat buruk
-  • Secondary mechanism membutuhkan procedure khusus
-- [Neovascular Glaucoma] Sebutkan hal-hal penting tentang Management harus menangani pada Neovascular Glaucoma (Glaukoma Akut & Kronik). :: • IOP
-  • Retinal ischemic drive, termasuk anti-VEGF dan retinal laser sesuai indikasi
-  • Pain dan inflammation
-  • Surgery bila diperlukan
-- [High-Yield Core: Glaukoma Adalah Optic Neuropathy, Bukan Sekadar “Tekanan Mata Tinggi”] Apa poin high-yield (pearl) tentang High-Yield Core: Glaukoma Adalah Optic Neuropathy, Bukan Sekadar “Tekanan Mata Tinggi”? :: “tekanan mata normal” tidak menyingkirkan glaucoma. Normal-tension glaucoma tetap merupakan glaucoma bila terdapat kerusakan struktural/fungsional khas dan penyebab lain telah disingkirkan.
+- [Konsep] Apa definisi glaukoma menurut kerusakan yang ditimbulkan? :: Neuropati optik progresif dengan defek lapang pandang.
+- [Konsep] Apa faktor risiko glaukoma yang bisa dimodifikasi? :: Tekanan intraokular.
+- [Konsep] Di mana tahanan utama aliran keluar humor akuos? :: Trabekulum jukstakanalikular dekat kanal Schlemm.
+- [Akut] Sebutkan gejala khas serangan glaukoma sudut tertutup akut. :: Nyeri hebat, mual, visus turun, halo.
+- [Akut] Bagaimana kondisi pupil dan kornea pada serangan akut? :: Pupil mid-dilatasi, kornea edema.
+- [Akut] Apa tindakan definitif pada glaukoma sudut tertutup primer? :: Iridotomi perifer laser.
+- [Kronik] Bagaimana perjalanan glaukoma sudut terbuka primer pada pasien? :: Pelan tanpa gejala; lapang pandang menyempit.
+- [Kronik] Apa tujuan terapi pada semua jenis glaukoma? :: Menurunkan tekanan intraokular.
+- [Kronik] Apa yang dipikirkan bila diskus optik makin cupping? :: Glaukoma; periksa TIO dan lapang pandang.

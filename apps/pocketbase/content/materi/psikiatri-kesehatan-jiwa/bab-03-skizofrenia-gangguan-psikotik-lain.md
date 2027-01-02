@@ -11,19 +11,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - Menyusun prinsip terapi akut, maintenance, psychosocial treatment, metabolic monitoring, dan relapse prevention.
 - Mengenali indikasi clozapine, long-acting injectable (LAI), coordinated specialty care, dan kondisi kegawatdaruratan psikiatri.
 
-## High-Yield Core: Psikosis Adalah Sindrom, Bukan Diagnosis Tunggal {highyield}
-
-Psychosis adalah keadaan ketika kemampuan menilai realitas terganggu, biasanya melalui delusion, hallucination, disorganized thinking/speech, atau markedly disorganized behavior. Psikosis dapat muncul pada skizofrenia, gangguan mood, gangguan penggunaan zat, penyakit neurologis/medis, atau keadaan akut lain.
-
-Kunci ujian:
-
-- PSIKOSIS ≠ otomatis SKIZOFRENIA.
-- First-episode psychosis (FEP) harus dinilai penyebab organik, zat/obat, mood disorder, dan keselamatan sebelum menetapkan primary psychotic disorder.
-- Delirium biasanya disertai gangguan attention/awareness yang akut-fluktuatif; skizofrenia primer umumnya tidak menyebabkan clouding of consciousness.
-- Gejala positive lebih responsif terhadap antipsikotik dibanding negative/cognitive symptoms.
-- Functional decline dan durasi penyakit sangat membantu membedakan spektrum gangguan psikotik.
-- Jangan menyamakan “mendengar suara” dengan schizophrenia tanpa menilai konteks klinis, budaya, zat, trauma, mood, dan kondisi neurologis.
-
 ## Domain Gejala Skizofrenia
 
 ### Positive symptoms
@@ -66,6 +53,10 @@ Gangguan kognitif sering sangat menentukan fungsi akademik, pekerjaan, dan sosia
 
 Depresi, anxiety, irritability, dan suicidality dapat menyertai schizophrenia dan harus dinilai secara aktif.
 
+```visual
+{"jenis":"banding","judul":"Domain gejala skizofrenia","panel":[{"judul":"Positif","nilai":["Waham, halusinasi","Relatif baik"],"nada":"warn"},{"judul":"Negatif","nilai":["Menarik diri, afek tumpul","Kurang"],"nada":"info"},{"judul":"Kognitif","nilai":["Perhatian dan memori","Kurang"],"nada":"neu"}],"baris":["Contoh","Respons terhadap antipsikotik"]}
+```
+
 ## Kriteria Durasi — ICD-11 vs DSM-5-TR
 
 ICD-11:
@@ -82,6 +73,10 @@ DSM-5-TR:
 
 > [!klinis] Clinical pearl
 > Angka durasi berbeda antar sistem klasifikasi. Untuk ujian, perhatikan apakah soal meminta ICD-11/PPDGJ atau DSM.
+
+```visual
+{"jenis":"zona","judul":"Durasi gangguan psikotik menurut DSM-5-TR","zona":[{"t":"Psikotik singkat","butir":["Pulih penuh"],"sub":"1 hari sampai 1 bulan","bobot":1,"nada":"good"},{"t":"Skizofreniform","butir":["Belum memenuhi durasi skizofrenia"],"sub":"1 sampai 6 bulan","bobot":3,"nada":"warn"},{"t":"Skizofrenia","butir":["Termasuk gejala aktif sedikitnya 1 bulan"],"sub":"6 bulan atau lebih","bobot":4,"nada":"bad"}]}
+```
 
 ## Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks
 
@@ -356,6 +351,9 @@ Neuroleptic malignant syndrome (NMS):
 
 Suicide risk pada schizophrenia meningkat, terutama pada fase awal, depresi, substance use, recent discharge, dan hopelessness. Assessment harus eksplisit, bukan hanya “pasien tidak tampak sedih”.
 
+> [!warning] Sindrom neuroleptik maligna
+> - Demam, kaku, kesadaran berubah, dan tensi tidak stabil setelah antipsikotik: hentikan obat dan rujuk darurat
+
 ## Prognosis — Apa yang Memperbaiki Outcome?
 
 Faktor yang cenderung berkaitan dengan outcome lebih baik:
@@ -389,48 +387,6 @@ Poin penting untuk mahasiswa:
 - Ini adalah perkembangan penting, tetapi availability dan posisi dalam guideline berbeda antar negara.
 - Standard care tetap membutuhkan diagnosis tepat, antipsychotic evidence-based, psychosocial care, monitoring, dan shared decision-making.
 - Jangan menganggap terapi baru otomatis lebih unggul untuk semua domain atau semua pasien.
-
-## Jebakan Soal & Clinical Pearls {highyield}
-
-1. “Pasien 22 tahun mendengar suara 3 hari setelah memakai methamphetamine.”
-
-- → Jangan langsung diagnosis schizophrenia; evaluasi substance-induced psychosis.
-
-1. “Halusinasi visual + fluctuating attention + demam.”
-
-- → Pikirkan delirium/organic cause terlebih dahulu.
-
-1. “Delusion + hallucination selama 2 minggu, consciousness jernih.”
-
-- → Psychosis ada, tetapi durasi belum otomatis memenuhi schizophrenia pada semua sistem klasifikasi.
-
-1. “Skizofrenia = kelebihan dopamin di seluruh otak.”
-
-- → Salah. Dopamine dysregulation bersifat pathway-specific dan penyakit jauh lebih kompleks.
-
-1. “Negative symptoms = depresi.”
-
-- → Salah. Bisa overlap, tetapi avolition/blunted affect/alogia dapat menjadi primary negative symptoms; cari penyebab secondary.
-
-1. “Gagal satu antipsychotic = treatment resistant.”
-
-- → Salah. Pastikan minimal dua adequate trials dan adherence sebelum TRS.
-
-1. “Clozapine hanya untuk sedasi pasien agresif.”
-
-- → Salah. Indikasi utama adalah TRS; juga memiliki peran pada suicidality/aggression tertentu di bawah specialist care.
-
-1. “LAI hanya untuk pasien yang tidak kooperatif.”
-
-- → Salah. LAI dapat dipilih secara proaktif melalui shared decision-making.
-
-1. “Psychotherapy tidak berguna karena penyakitnya biologis.”
-
-- → Salah. Psychosocial intervention adalah bagian evidence-based treatment.
-
-1. “Pasien psychosis tidak perlu dinilai suicide risk bila tidak mengeluh depresi.”
-
-- → Salah. Suicide assessment tetap wajib.
 
 ## Algoritme Rapid Review
 
@@ -489,86 +445,68 @@ Shared decision-making + recovery goals + long-term physical health
 - WHO 2023: setelah FEP remission, maintenance antipsychotic minimal 7–12 bulan; terapi established schizophrenia sering lebih lama dan individual.
 - Tujuan akhir = recovery dan fungsi, bukan hanya hilangnya hallucination.
 
+## High-Yield Core: Psikosis Adalah Sindrom, Bukan Diagnosis Tunggal {highyield}
+
+Psychosis adalah keadaan ketika kemampuan menilai realitas terganggu, biasanya melalui delusion, hallucination, disorganized thinking/speech, atau markedly disorganized behavior. Psikosis dapat muncul pada skizofrenia, gangguan mood, gangguan penggunaan zat, penyakit neurologis/medis, atau keadaan akut lain.
+
+Kunci ujian:
+
+- PSIKOSIS ≠ otomatis SKIZOFRENIA.
+- First-episode psychosis (FEP) harus dinilai penyebab organik, zat/obat, mood disorder, dan keselamatan sebelum menetapkan primary psychotic disorder.
+- Delirium biasanya disertai gangguan attention/awareness yang akut-fluktuatif; skizofrenia primer umumnya tidak menyebabkan clouding of consciousness.
+- Gejala positive lebih responsif terhadap antipsikotik dibanding negative/cognitive symptoms.
+- Functional decline dan durasi penyakit sangat membantu membedakan spektrum gangguan psikotik.
+- Jangan menyamakan “mendengar suara” dengan schizophrenia tanpa menilai konteks klinis, budaya, zat, trauma, mood, dan kondisi neurologis.
+
+## Jebakan Soal & Clinical Pearls {highyield}
+
+1. “Pasien 22 tahun mendengar suara 3 hari setelah memakai methamphetamine.”
+
+- → Jangan langsung diagnosis schizophrenia; evaluasi substance-induced psychosis.
+
+1. “Halusinasi visual + fluctuating attention + demam.”
+
+- → Pikirkan delirium/organic cause terlebih dahulu.
+
+1. “Delusion + hallucination selama 2 minggu, consciousness jernih.”
+
+- → Psychosis ada, tetapi durasi belum otomatis memenuhi schizophrenia pada semua sistem klasifikasi.
+
+1. “Skizofrenia = kelebihan dopamin di seluruh otak.”
+
+- → Salah. Dopamine dysregulation bersifat pathway-specific dan penyakit jauh lebih kompleks.
+
+1. “Negative symptoms = depresi.”
+
+- → Salah. Bisa overlap, tetapi avolition/blunted affect/alogia dapat menjadi primary negative symptoms; cari penyebab secondary.
+
+1. “Gagal satu antipsychotic = treatment resistant.”
+
+- → Salah. Pastikan minimal dua adequate trials dan adherence sebelum TRS.
+
+1. “Clozapine hanya untuk sedasi pasien agresif.”
+
+- → Salah. Indikasi utama adalah TRS; juga memiliki peran pada suicidality/aggression tertentu di bawah specialist care.
+
+1. “LAI hanya untuk pasien yang tidak kooperatif.”
+
+- → Salah. LAI dapat dipilih secara proaktif melalui shared decision-making.
+
+1. “Psychotherapy tidak berguna karena penyakitnya biologis.”
+
+- → Salah. Psychosocial intervention adalah bagian evidence-based treatment.
+
+1. “Pasien psychosis tidak perlu dinilai suicide risk bila tidak mengeluh depresi.”
+
+- → Salah. Suicide assessment tetap wajib.
+
 ## Flashcard {kartu}
 
-- [Positive symptoms] Apa yang dimaksud dengan Delusion pada Positive symptoms (Skizofrenia & Gangguan Psikotik Lain)? :: Keyakinan salah yang menetap dan tidak sesuai bukti/konteks budaya, misalnya persecutory, referential, grandiose, somatic, erotomanic.
-- [Positive symptoms] Apa yang dimaksud dengan Hallucination pada Positive symptoms (Skizofrenia & Gangguan Psikotik Lain)? :: Persepsi tanpa stimulus eksternal; auditory hallucinations paling klasik pada schizophrenia, tetapi visual/olfactory/tactile hallucinations mendorong evaluasi penyebab lain sesuai konteks.
-- [Positive symptoms] Jelaskan: Thought interference / passivity phenomena pada Positive symptoms (Skizofrenia & Gangguan Psikotik Lain). :: Pengalaman pikiran atau tindakan dikendalikan/dimasukkan/diambil oleh kekuatan luar.
-- [Positive symptoms] Apa yang dimaksud dengan Disorganized thinking/speech pada Positive symptoms (Skizofrenia & Gangguan Psikotik Lain)? :: Derailment, tangentiality, incoherence, loosening of associations.
-- [Negative symptoms] Apa yang dimaksud dengan Avolition pada Negative symptoms (Skizofrenia & Gangguan Psikotik Lain)? :: Penurunan motivasi dan goal-directed behavior.
-- [Negative symptoms] Apa yang dimaksud dengan Anhedonia pada Negative symptoms (Skizofrenia & Gangguan Psikotik Lain)? :: Berkurangnya kemampuan merasakan kesenangan.
-- [Negative symptoms] Apa yang dimaksud dengan Asociality pada Negative symptoms (Skizofrenia & Gangguan Psikotik Lain)? :: Berkurangnya minat/interaksi sosial.
-- [Negative symptoms] Apa yang dimaksud dengan Alogia pada Negative symptoms (Skizofrenia & Gangguan Psikotik Lain)? :: Berkurangnya kuantitas spontan speech.
-- [Negative symptoms] Apa yang dimaksud dengan Blunted affect pada Negative symptoms (Skizofrenia & Gangguan Psikotik Lain)? :: Berkurangnya ekspresi emosi.
-- [Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks] Jelaskan: Brief psychotic disorder / acute and transient psychotic presentation pada Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks. :: Onset akut dan durasi singkat; terminology dan batas durasi bergantung sistem klasifikasi.
-- [Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks] Jelaskan Schizophreniform disorder (DSM) dalam konteks Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks. :: Gejala seperti schizophrenia tetapi total durasi 1–6 bulan.
-- [Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks] Apa yang dimaksud dengan Schizophrenia pada Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks? :: Sindrom psikotik khas dengan durasi dan functional impairment sesuai kriteria sistem yang dipakai.
-- [Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks] Apa yang dimaksud dengan Schizoaffective disorder pada Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks? :: Terdapat episode mood mayor dan gejala schizophrenia, dengan periode psychosis yang dapat terjadi tanpa episode mood yang dominan; detail kriterianya berbeda antar klasifikasi.
-- [Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks] Jelaskan: Mood disorder with psychotic features pada Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks (Skizofrenia & Gangguan Psikotik Lain). :: Psychosis muncul hanya selama episode mood.
-- [Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks] Jelaskan Substance/medication-induced psychotic disorder dalam konteks Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks. :: Hubungan temporal dengan intoxication, withdrawal, atau obat tertentu.
-- [Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks] Jelaskan: Psychotic disorder due to another medical condition pada Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks. :: Bukti hubungan fisiologis dengan penyakit medis/neurologis.
-- [Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks] Apa yang dimaksud dengan Delusional disorder pada Spektrum Gangguan Psikotik — Bedakan dengan Durasi & Konteks? :: Delusion menetap dengan fungsi relatif lebih terjaga dan tanpa gambaran schizophrenia penuh; dibahas lebih rinci pada bab Gangguan Waham.
-- [Memilih Antipsychotic — Pikirkan Profil Efek Samping] Jelaskan weight gain/metabolic syndrome dalam konteks Memilih Antipsychotic — Pikirkan Profil Efek Samping. :: Terutama menonjol pada beberapa agen seperti olanzapine dan clozapine
-- [Memilih Antipsychotic — Pikirkan Profil Efek Samping] Apa yang dimaksud dengan EPS/akathisia/parkinsonism pada Memilih Antipsychotic — Pikirkan Profil Efek Samping? :: Lebih menonjol pada potent D2 blockade
-- [Memilih Antipsychotic — Pikirkan Profil Efek Samping] Apa yang dimaksud dengan hyperprolactinemia pada Memilih Antipsychotic — Pikirkan Profil Efek Samping? :: Dapat menonjol pada risperidone/paliperidone dan agen tertentu
-- [Memilih Antipsychotic — Pikirkan Profil Efek Samping] Apa yang dimaksud dengan QT prolongation pada Memilih Antipsychotic — Pikirkan Profil Efek Samping? :: Berbeda antar obat dan dipengaruhi faktor pasien
-- [Skizofrenia & Gangguan Psikotik Lain] Apa yang dimaksud dengan Psychosis pada Skizofrenia & Gangguan Psikotik Lain? :: Keadaan ketika kemampuan menilai realitas terganggu, biasanya melalui delusion, hallucination, disorganized thinking/speech, atau markedly disorganized behavior. Psikosis dapat muncul pada skizofrenia, gangguan mood, gangguan penggunaan zat, penyakit neurologis/medis, atau keadaan akut lain
-- [Skizofrenia & Gangguan Psikotik Lain] Apa yang dimaksud dengan “Skizofrenia pada Skizofrenia & Gangguan Psikotik Lain? :: Kelebihan dopamin di seluruh otak.”
-- [Skizofrenia & Gangguan Psikotik Lain] Apa yang dimaksud dengan “Negative symptoms pada Skizofrenia & Gangguan Psikotik Lain? :: Depresi.”
-- [Skizofrenia & Gangguan Psikotik Lain] Apa yang dimaksud dengan “Gagal satu antipsychotic pada Skizofrenia & Gangguan Psikotik Lain? :: Treatment resistant.”
-- [First-Episode Psychosis — Evaluasi Awal] Sebutkan nilai segera pada First-Episode Psychosis — Evaluasi Awal. :: • Suicidal ideation/attempt
-  • Homicidal/violent intent
-  • Severe agitation atau inability to care for self
-  • Catatonia
-  • Severe self-neglect/dehydration
-  • Command hallucinations
-  • Akses terhadap senjata/alat berbahaya
-  • Risiko exploitation atau vulnerability
-- [Neurobiologi — Dopamin Penting, Tapi Bukan Seluruh Cerita] Sebutkan model dopamin klasik pada Neurobiologi — Dopamin Penting, Tapi Bukan Seluruh Cerita. :: • Mesolimbic hyperdopaminergic signaling berkaitan dengan positive symptoms
-  • Mesocortical dopaminergic dysfunction dikaitkan dengan negative/cognitive symptoms
-  • Nigrostriatal dopamine blockade oleh antipsychotic dapat menimbulkan extrapyramidal symptoms
-  • Tuberoinfundibular dopamine blockade dapat meningkatkan prolactin
-- [Neurobiologi — Dopamin Penting, Tapi Bukan Seluruh Cerita] Sebutkan faktor lain pada Neurobiologi — Dopamin Penting, Tapi Bukan Seluruh Cerita. :: • Genetic polygenicity
-  • Glutamatergic/NMDA dysfunction
-  • GABAergic interneuron abnormalities
-  • Synaptic development/pruning
-  • Neuroinflammation dan stress biology sebagai area riset
-  • Prenatal/perinatal risks
-  • Cannabis exposure pada individu rentan
-  • Social adversity dan environmental stress
-- [Tatalaksana Akut — Antipsychotic + Psychosocial Care] Sebutkan prinsip penting pada Tatalaksana Akut — Antipsychotic + Psychosocial Care. :: • Gunakan effective dose serendah mungkin
-  • Hindari antipsychotic polypharmacy rutin
-  • Evaluasi respons dan adherence secara sistematis sebelum menyatakan treatment failure
-  • First-episode psychosis sering lebih sensitif terhadap efek samping sehingga titrasi konservatif penting
-- [Memilih Antipsychotic — Pikirkan Profil Efek Samping] Sebutkan hal-hal penting tentang Risiko yang perlu dibandingkan pada Memilih Antipsychotic — Pikirkan Profil Efek Samping. :: • Weight gain/metabolic syndrome: terutama menonjol pada beberapa agen seperti olanzapine dan clozapine
-  • EPS/akathisia/parkinsonism: lebih menonjol pada potent D2 blockade
-  • Hyperprolactinemia: dapat menonjol pada risperidone/paliperidone dan agen tertentu
-  • QT prolongation: berbeda antar obat dan dipengaruhi faktor pasien
-  • Sedation/orthostasis
-  • Anticholinergic burden
-  • Sexual dysfunction
-  • Seizure risk pada obat tertentu
-- [Treatment-Resistant Schizophrenia & Clozapine] Sebutkan hal-hal penting tentang Monitoring clozapine pada Treatment-Resistant Schizophrenia & Clozapine (Skizofrenia & Gangguan Psikotik Lain). :: • Blood count/ANC sesuai regulasi lokal
-  • Myocarditis/cardiomyopathy risk
-  • Seizure risk
-  • Severe constipation/ileus
-  • Metabolic adverse effects
-  • Sialorrhea/sedation
-  • Infection risk dan interaksi dengan smoking status
-- [Catatonia, Agitation, Suicide, dan NMS — Red Flags Khusus] Sebutkan hal-hal penting tentang Neuroleptic malignant syndrome (NMS) pada Catatonia, Agitation, Suicide, dan NMS — Red Flags Khusus. :: • Hyperthermia
-  • Severe rigidity
-  • Altered mental state
-  • Autonomic instability
-  • CK elevation sering ada
-- [Prognosis — Apa yang Memperbaiki Outcome?] Sebutkan faktor outcome buruk pada Prognosis — Apa yang Memperbaiki Outcome?. :: • Repeated relapse
-  • Untreated substance use
-  • Severe persistent negative/cognitive symptoms
-  • Homelessness/social isolation
-  • Medical comorbidity
-  • Long duration of untreated psychosis
-- [Update 2026 — Arah Terapi Baru] Sebutkan poin penting untuk mahasiswa pada Update 2026 — Arah Terapi Baru. :: • Ini adalah perkembangan penting, tetapi availability dan posisi dalam guideline berbeda antar negara
-  • Standard care tetap membutuhkan diagnosis tepat, antipsychotic evidence-based, psychosocial care, monitoring, dan shared decision-making
-  • Jangan menganggap terapi baru otomatis lebih unggul untuk semua domain atau semua pasien
-- [Kriteria Durasi — ICD-11 vs DSM-5-TR] Apa korelasi klinis dari Kriteria Durasi — ICD-11 vs DSM-5-TR? :: Angka durasi berbeda antar sistem klasifikasi. Untuk ujian, perhatikan apakah soal meminta ICD-11/PPDGJ atau DSM.
-- [Red Flags Psikosis Organik / Neurologis] Apa poin high-yield (pearl) tentang Red Flags Psikosis Organik / Neurologis? :: “young adult + hallucination” belum cukup untuk menyingkirkan penyebab organik. Red flags menentukan perlu tidaknya work-up yang lebih luas.
-- [Metabolic & Safety Monitoring] Apa korelasi klinis dari Metabolic & Safety Monitoring? :: Peningkatan berat badan awal dapat memprediksi masalah metabolik berikutnya. Jangan menunggu obesity berat sebelum intervensi lifestyle atau mempertimbangkan perubahan terapi.
+- [Psikosis] Sebutkan gejala utama yang menandai suatu keadaan psikosis. :: Waham, halusinasi, bicara atau perilaku kacau.
+- [Psikosis] Apa yang harus disingkirkan pada episode psikosis pertama? :: Penyebab organik, zat, dan gangguan mood.
+- [Skizofrenia] Sebutkan contoh gejala negatif pada gangguan skizofrenia itu. :: Afek tumpul, alogia, avolisi, anhedonia, asosialitas.
+- [Skizofrenia] Berapa lama gejala minimal untuk diagnosis skizofrenia (PPDGJ)? :: Satu bulan atau lebih.
+- [Skizofrenia] Apa terapi farmakologi utama pada gangguan skizofrenia itu? :: Antipsikotik.
+- [Skizofrenia] Antipsikotik apa dipakai pada skizofrenia yang resisten terapi? :: Klozapin.
+- [Skizofrenia] Apa arti istilah gangguan skizoafektif pada seorang pasien? :: Gejala psikotik dan mood menonjol bersamaan.
+- [Skizofrenia] Berapa lama gejala gangguan psikotik singkat berlangsung maksimal? :: Kurang dari satu bulan.

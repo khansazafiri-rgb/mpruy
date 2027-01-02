@@ -13,18 +13,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - Mengenali pola klinis utama Alzheimer disease, vascular cognitive impairment, dementia with Lewy bodies, dan frontotemporal dementia.
 - Menentukan red flags yang memerlukan evaluasi neurologis/medis segera.
 
-## High-Yield Core: Kenali Polanya Dulu {highyield}
-
-Delirium adalah perubahan akut atau subakut pada perhatian (attention) dan kesadaran/awareness, disertai gangguan kognitif lain, yang berfluktuasi selama jam–hari dan biasanya merupakan manifestasi gangguan medis, efek zat/obat, atau kombinasi beberapa faktor. Diagnosis delirium tetap merupakan diagnosis klinis.
-
-Kunci ujian:
-
-- AKUT + FLUKTUATIF + INATTENTION = pikirkan DELIRIUM.
-- KRONIK + PROGRESIF + fungsi sehari-hari makin terganggu = pikirkan MAJOR NEUROCOGNITIVE DISORDER/DEMENSIA.
-- Keluhan kognitif dengan fungsi independen relatif terjaga = pertimbangkan MILD COGNITIVE IMPAIRMENT (MCI).
-- Pasien tua yang tiba-tiba “pendiam, mengantuk, tidak mau makan” dapat mengalami HYPOACTIVE DELIRIUM — bukan berarti “tenang” atau “hanya lelah”.
-- Pada pasien dengan demensia yang mendadak memburuk, anggap DELIRIUM SUPERIMPOSED ON DEMENTIA sampai penyebab akut dievaluasi.
-
 ## Delirium — Definisi dan Karakteristik
 
 Ciri inti delirium:
@@ -217,6 +205,10 @@ Pemeriksaan selektif:
 
 Tidak ada satu “delirium panel” yang wajib untuk semua pasien. Investigasi harus diarahkan oleh riwayat dan pemeriksaan.
 
+```visual
+{"jenis":"alur","judul":"Delirium berarti cari penyebab","langkah":[{"t":"Kenali dengan skrining 4AT atau CAM","nada":"info"},{"t":"Periksa tanda vital, gula, oksigen","nada":"bad"},{"t":"Cari infeksi, obat, elektrolit, nyeri, retensi","nada":"warn"},{"t":"Obati penyebab dan dukung orientasi","d":"Obat penenang hanya bila berbahaya","nada":"good"}]}
+```
+
 ## Red Flags — Jangan Berhenti di Label 'Delirium'
 
 Cari evaluasi segera bila terdapat:
@@ -243,6 +235,10 @@ Cari evaluasi segera bila terdapat:
 - **Hallucination**: dapat terjadi, sering visual.
 - **Reversibility**: sering membaik bila penyebab diatasi, tetapi pemulihan dapat memerlukan waktu.
 - **Etiologi**: kondisi medis/zat/obat biasanya ada.
+
+```visual
+{"jenis":"banding","judul":"Delirium, demensia, depresi","panel":[{"judul":"Delirium","nilai":["Jam sampai hari","Terganggu","Naik turun dalam sehari"],"nada":"bad"},{"judul":"Demensia","nilai":["Bulan sampai tahun","Umumnya baik sampai lanjut","Menurun perlahan"],"nada":"info"},{"judul":"Depresi","nilai":["Minggu","Baik, konsentrasi menurun","Menetap, sering mengeluh lupa"],"nada":"warn"}],"baris":["Onset","Kesadaran dan perhatian","Perjalanan"]}
+```
 
 ## Demensia / Major Ncd
 
@@ -481,48 +477,6 @@ Farmakoterapi demensia, ringkas:
 
 Untuk MCI, intervensi utama tetap mengidentifikasi etiologi, memodifikasi faktor risiko, mengoptimalkan kesehatan vaskular/metabolik, hearing/vision, aktivitas, tidur, mood, dan mengurangi obat yang mengganggu kognisi. Jangan otomatis memberi obat demensia hanya karena skor screening rendah.
 
-## Jebakan Soal & Clinical Pearls {highyield}
-
-1. “Pasien 75 tahun mendadak bingung sejak kemarin setelah pneumonia, sulit fokus, kadang normal kadang gelisah.”
-
-- → Delirium.
-
-1. “Pasien 78 tahun makin pelupa 2 tahun, salah mengelola uang dan obat, kesadaran jernih.”
-
-- → Major neurocognitive disorder/demensia lebih mungkin.
-
-1. “Pasien tua pascaoperasi tampak diam, mengantuk, lambat menjawab.”
-
-- → Jangan abaikan: hypoactive delirium.
-
-1. “Pasien demensia mendadak lebih kacau.”
-
-- → Delirium superimposed on dementia sampai terbukti lain.
-
-1. “Halusinasi visual + parkinsonism + cognitive fluctuation kronik.”
-
-- → Pikirkan DLB; hati-hati antipsikotik.
-
-1. “Perubahan kepribadian/disinhibisi lebih dulu daripada gangguan memori.”
-
-- → Pikirkan FTD.
-
-1. “Delirium = harus CT kepala.”
-
-- → Salah. Imaging berdasarkan indikasi klinis, bukan otomatis pada semua pasien.
-
-1. “Delirium agitasi = benzodiazepin.”
-
-- → Salah pada kebanyakan kasus. Benzodiazepin dapat memperburuk delirium; pikirkan terutama bila withdrawal alkohol/benzodiazepin atau indikasi spesifik.
-
-1. “Skor 4AT ≥4 sudah pasti delirium.”
-
-- → Salah. Menunjukkan possible delirium dan harus dilanjutkan clinical assessment.
-
-1. “Urine keruh pada lansia bingung = pasti UTI penyebab delirium.”
-
-- → Jangan terlalu cepat. Cari gejala/tanda infeksi dan diagnosis alternatif; asymptomatic bacteriuria pada lansia dapat menyesatkan.
-
 ## Algoritme Rapid Review
 
 AKUT/FLUKTUATIF perubahan mental?
@@ -567,66 +521,67 @@ Reassess sampai baseline dan rencanakan follow-up bila kognisi/fungsi belum puli
 - MCI = penurunan kognitif objektif dengan independensi relatif terjaga.
 - Red flags neurologis/medis harus dievaluasi segera.
 
+## High-Yield Core: Kenali Polanya Dulu {highyield}
+
+Delirium adalah perubahan akut atau subakut pada perhatian (attention) dan kesadaran/awareness, disertai gangguan kognitif lain, yang berfluktuasi selama jam–hari dan biasanya merupakan manifestasi gangguan medis, efek zat/obat, atau kombinasi beberapa faktor. Diagnosis delirium tetap merupakan diagnosis klinis.
+
+Kunci ujian:
+
+- AKUT + FLUKTUATIF + INATTENTION = pikirkan DELIRIUM.
+- KRONIK + PROGRESIF + fungsi sehari-hari makin terganggu = pikirkan MAJOR NEUROCOGNITIVE DISORDER/DEMENSIA.
+- Keluhan kognitif dengan fungsi independen relatif terjaga = pertimbangkan MILD COGNITIVE IMPAIRMENT (MCI).
+- Pasien tua yang tiba-tiba “pendiam, mengantuk, tidak mau makan” dapat mengalami HYPOACTIVE DELIRIUM — bukan berarti “tenang” atau “hanya lelah”.
+- Pada pasien dengan demensia yang mendadak memburuk, anggap DELIRIUM SUPERIMPOSED ON DEMENTIA sampai penyebab akut dievaluasi.
+
+## Jebakan Soal & Clinical Pearls {highyield}
+
+1. “Pasien 75 tahun mendadak bingung sejak kemarin setelah pneumonia, sulit fokus, kadang normal kadang gelisah.”
+
+- → Delirium.
+
+1. “Pasien 78 tahun makin pelupa 2 tahun, salah mengelola uang dan obat, kesadaran jernih.”
+
+- → Major neurocognitive disorder/demensia lebih mungkin.
+
+1. “Pasien tua pascaoperasi tampak diam, mengantuk, lambat menjawab.”
+
+- → Jangan abaikan: hypoactive delirium.
+
+1. “Pasien demensia mendadak lebih kacau.”
+
+- → Delirium superimposed on dementia sampai terbukti lain.
+
+1. “Halusinasi visual + parkinsonism + cognitive fluctuation kronik.”
+
+- → Pikirkan DLB; hati-hati antipsikotik.
+
+1. “Perubahan kepribadian/disinhibisi lebih dulu daripada gangguan memori.”
+
+- → Pikirkan FTD.
+
+1. “Delirium = harus CT kepala.”
+
+- → Salah. Imaging berdasarkan indikasi klinis, bukan otomatis pada semua pasien.
+
+1. “Delirium agitasi = benzodiazepin.”
+
+- → Salah pada kebanyakan kasus. Benzodiazepin dapat memperburuk delirium; pikirkan terutama bila withdrawal alkohol/benzodiazepin atau indikasi spesifik.
+
+1. “Skor 4AT ≥4 sudah pasti delirium.”
+
+- → Salah. Menunjukkan possible delirium dan harus dilanjutkan clinical assessment.
+
+1. “Urine keruh pada lansia bingung = pasti UTI penyebab delirium.”
+
+- → Jangan terlalu cepat. Cari gejala/tanda infeksi dan diagnosis alternatif; asymptomatic bacteriuria pada lansia dapat menyesatkan.
+
 ## Flashcard {kartu}
 
-- [Delirium — Definisi dan Karakteristik] Apa yang dimaksud dengan Hyperactive delirium pada Delirium — Definisi dan Karakteristik? :: Agitasi, gelisah, agresif, mencabut infus, halusinasi; lebih mudah dikenali.
-- [Delirium — Definisi dan Karakteristik] Apa yang dimaksud dengan Hypoactive delirium pada Delirium — Definisi dan Karakteristik? :: Apatis, lambat, mengantuk, withdrawal, mobilitas menurun; sering terlewat dan dapat disalahartikan sebagai depresi atau kelelahan.
-- [Delirium — Definisi dan Karakteristik] Apa yang dimaksud dengan Mixed delirium pada Delirium — Definisi dan Karakteristik? :: Berganti antara hiperaktif dan hipoaktif.
-- [Faktor presipitasi / trigger] Apa yang dimaksud dengan Prinsip high-yield pada Faktor presipitasi / trigger? :: Pasien yang sangat vulnerable dapat mengalami delirium akibat pencetus yang relatif kecil; pasien muda dengan otak sehat biasanya membutuhkan insult yang lebih berat.
-- [Patofisiologi — yang Perlu Dipahami] Apa yang dimaksud dengan Neuroinflammation pada Patofisiologi — yang Perlu Dipahami? :: Penyakit sistemik atau pembedahan memicu mediator inflamasi yang mengganggu fungsi neuronal dan blood–brain barrier.
-- [Patofisiologi — yang Perlu Dipahami] Apa yang dimaksud dengan Neurotransmitter imbalance pada Patofisiologi — yang Perlu Dipahami? :: Hipotesis klasik mencakup penurunan aktivitas kolinergik dan peningkatan dopaminergik; sistem serotonin, GABA, glutamat, dan noradrenergik juga dapat terlibat.
-- [Patofisiologi — yang Perlu Dipahami] Jelaskan Gangguan metabolik/energi otak dalam konteks Patofisiologi — yang Perlu Dipahami. :: Hipoksia, hipoglikemia, gangguan elektrolit, atau disfungsi organ dapat mengganggu homeostasis neuronal.
-- [4AT — Skrining Delirium Cepat] Apa yang dimaksud dengan Skor pada 4AT — Skrining Delirium Cepat? :: Semua benar = 0; 1 salah = 1; ≥2 salah atau untestable = 2.
-- [Diagnostic Approach — Delirium Adalah “Find the Cause”] Apa yang dimaksud dengan Sering dipertimbangkan pada Diagnostic Approach — Delirium Adalah “Find the Cause”? :: Darah lengkap, elektrolit, ureum/kreatinin, glukosa, fungsi hati, kalsium; pemeriksaan lain sesuai dugaan klinis. ECG penting bila ada dugaan efek obat, gangguan elektrolit, aritmia, atau rencana obat yang memengaruhi QT.
-- [Delirium] Apa yang dimaksud dengan Hallucination pada Delirium (Delirium & Gangguan Kognitif)? :: Dapat terjadi, sering visual.
-- [Delirium] Apa yang dimaksud dengan Reversibility pada Delirium (Delirium & Gangguan Kognitif)? :: Sering membaik bila penyebab diatasi, tetapi pemulihan dapat memerlukan waktu.
-- [Delirium] Pada Delirium, apa etiologinya (Delirium & Gangguan Kognitif)? :: Kondisi medis/zat/obat biasanya ada.
-- [Demensia / Major Ncd] Pada Demensia / Major Ncd, apa onsetnya? :: Bulan–tahun, biasanya insidious.
-- [Demensia / Major Ncd] Apa yang dimaksud dengan Course pada Demensia / Major Ncd? :: Progresif atau stepwise tergantung etiologi.
-- [Demensia / Major Ncd] Apa yang dimaksud dengan Attention pada Demensia / Major Ncd? :: Relatif lebih baik pada fase awal, kecuali subtype/derajat tertentu.
-- [Demensia / Major Ncd] Apa yang dimaksud dengan Consciousness pada Demensia / Major Ncd? :: Umumnya jernih hingga fase lanjut.
-- [Pendekatan Pasien dengan Keluhan Kognitif Kronik] Apa yang dimaksud dengan Contoh IADL pada Pendekatan Pasien dengan Keluhan Kognitif Kronik? :: Mengatur keuangan, obat, belanja, memasak, transportasi, komunikasi. Kehilangan kemampuan melakukan tugas yang sebelumnya dikuasai sangat penting.
-- [Frontotemporal dementia (FTD)] Apa yang dimaksud dengan Poin high-yield pada Frontotemporal dementia (FTD)? :: Delirium dapat terjadi di atas semua tipe demensia. Fluktuasi pada DLB tidak menghapus kemungkinan delirium; cari perubahan akut dari baseline.
-- [Algoritme Rapid Review] Apa yang dimaksud dengan Cari pencetus pada Algoritme Rapid Review? :: INFECTION • HYPOXIA • METABOLIC • DRUGS • WITHDRAWAL • PAIN • URINARY RETENTION • CONSTIPATION • DEHYDRATION • CNS EVENT
-- [Delirium & Gangguan Kognitif] Apa yang dimaksud dengan Delirium pada Delirium & Gangguan Kognitif? :: Perubahan akut atau subakut pada perhatian (attention) dan kesadaran/awareness, disertai gangguan kognitif lain, yang berfluktuasi selama jam–hari dan biasanya merupakan manifestasi gangguan medis, efek zat/obat, atau kombinasi beberapa faktor. Diagnosis delirium tetap merupakan diagnosis klinis
-- [Delirium & Gangguan Kognitif] Apa yang dimaksud dengan AKUT + FLUKTUATIF + INATTENTION pada Delirium & Gangguan Kognitif? :: Pikirkan DELIRIUM
-- [Delirium & Gangguan Kognitif] Apa yang dimaksud dengan KRONIK + PROGRESIF + fungsi sehari-hari makin terganggu pada Delirium & Gangguan Kognitif? :: Pikirkan MAJOR NEUROCOGNITIVE DISORDER/DEMENSIA
-- [Delirium & Gangguan Kognitif] Apa yang dimaksud dengan Keluhan kognitif dengan fungsi independen relatif terjaga pada Delirium & Gangguan Kognitif? :: Pertimbangkan MILD COGNITIVE IMPAIRMENT (MCI)
-- [Delirium & Gangguan Kognitif] Apa yang dimaksud dengan “Delirium pada Delirium & Gangguan Kognitif? :: Harus CT kepala.”
-- [Delirium & Gangguan Kognitif] Apa yang dimaksud dengan “Delirium agitasi pada Delirium & Gangguan Kognitif? :: Benzodiazepin.”
-- [Delirium & Gangguan Kognitif] Apa yang dimaksud dengan “Urine keruh pada lansia bingung pada Delirium & Gangguan Kognitif? :: Pasti UTI penyebab delirium.”
-- [Delirium — Definisi dan Karakteristik] Sebutkan subtipe psikomotor pada Delirium — Definisi dan Karakteristik. :: • Hyperactive delirium: agitasi, gelisah, agresif, mencabut infus, halusinasi; lebih mudah dikenali
-  • Hypoactive delirium: apatis, lambat, mengantuk, withdrawal, mobilitas menurun; sering terlewat dan dapat disalahartikan sebagai depresi atau kelelahan
-  • Mixed delirium: berganti antara hiperaktif dan hipoaktif
-- [Presentasi Klinis dan Mental Status Examination] Sebutkan hal-hal penting tentang Mental status exam sebaiknya mencatat pada Presentasi Klinis dan Mental Status Examination. :: • Appearance & behavior
-  • Level of consciousness/alertness
-  • Attention dan concentration
-  • Orientation
-  • Memory
-  • Speech dan thought process
-  • Perception
-  • Mood/affect
-  • Insight/judgment bila dapat dinilai
-- [4AT — Skrining Delirium Cepat] Sebutkan empat komponen 4AT pada 4AT — Skrining Delirium Cepat. :: • Alertness
-  • Normal atau hanya mengantuk singkat setelah dibangunkan = 0
-  • Jelas abnormal (mis. sangat mengantuk atau agitasi/hiperaktif) = 4
-  • AMT4 — tanyakan:
-  • Umur
-  • Tanggal lahir
-  • Tempat
-  • Tahun sekarang
-- [CAM/CAM-ICU — Konsep yang Sering Ditanya] Sebutkan prinsip klasik Confusion Assessment Method (CAM) menilai pada CAM/CAM-ICU — Konsep yang Sering Ditanya. :: • Acute onset and fluctuating course
-  • Inattention
-  • Disorganized thinking
-  • Altered level of consciousness
-- [Gangguan Kognitif — Spektrum Klinis] Sebutkan hal-hal penting tentang Domain kognitif yang dinilai pada Gangguan Kognitif — Spektrum Klinis. :: • Complex attention
-  • Executive function
-  • Learning and memory
-  • Language
-  • Perceptual-motor
-  • Social cognition
-- [Delirium — Definisi dan Karakteristik] Apa poin high-yield (pearl) tentang Delirium — Definisi dan Karakteristik? :: Tidak semua pasien delirium tampak “bingung berat”. Inattention dan perubahan akut dari baseline dapat lebih diagnostik daripada sekadar disorientasi.
-- [Psikosis Primer] Apa poin high-yield (pearl) tentang Psikosis Primer (Delirium & Gangguan Kognitif)? :: Bila sulit membedakan delirium dan demensia pada pasien akut, tata laksana dan evaluasi delirium terlebih dahulu.
-- [Alzheimer disease] Apa clue praktikum untuk Alzheimer disease (Delirium & Gangguan Kognitif)? :: Onset insidious, progresif. Gangguan episodic memory sering dominan awal, kemudian bahasa, visuospasial, executive function. Tidak biasanya dimulai dengan defisit neurologis fokal akut.
-- [Vascular cognitive impairment / vascular dementia] Apa clue praktikum untuk Vascular cognitive impairment / vascular dementia? :: Riwayat stroke atau faktor risiko vaskular. Dapat stepwise atau progresif. Executive dysfunction dan processing speed sering menonjol. Focal neurological signs dapat ada. Sering mixed pathology dengan Alzheimer pada usia lanjut.
-- [Frontotemporal dementia (FTD)] Apa clue praktikum untuk Frontotemporal dementia (FTD)? :: Onset sering lebih muda dibanding Alzheimer tipikal. Perubahan perilaku/kepribadian atau gangguan bahasa dapat mendominasi awal. Disinhibisi, apati, kehilangan empati, perilaku kompulsif, hyperorality pada behavioral variant. Memory dapat relatif lebih terjaga pada fase awal dibanding perubahan perilaku/executive.
+- [Delirium] Sebutkan ciri utama yang khas pada keadaan delirium. :: Akut, fluktuatif, gangguan perhatian dan kesadaran.
+- [Delirium] Apa penyebab dasar yang harus dicari pada delirium? :: Kondisi medis, obat, atau zat.
+- [Delirium] Apa tata laksana utama pada pasien dengan delirium? :: Atasi penyebab, reorientasi, lingkungan aman.
+- [Delirium] Obat apa sebaiknya dihindari pada delirium orang lanjut? :: Benzodiazepin, kecuali delirium putus alkohol.
+- [Gangguan kognitif] Apa beda utama demensia dengan delirium pada pasien? :: Demensia kronik progresif, kesadaran umumnya jernih.
+- [Gangguan kognitif] Apa arti gangguan kognitif ringan (MCI) pada pasien? :: Kognisi turun, kemandirian relatif terjaga.
+- [Gangguan kognitif] Apa penyebab demensia tersering pada orang usia lanjut? :: Penyakit Alzheimer.
+- [Gangguan kognitif] Demensia apa yang khas memburuk secara bertahap bertangga? :: Demensia vaskular.

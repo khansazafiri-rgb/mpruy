@@ -37,6 +37,8 @@ Hip bone terbentuk dari ilium, ischium, dan pubis yang menyatu di sekitar acetab
 
 Landmark ilium yang penting adalah iliac crest, ASIS, AIIS, PSIS, PIIS, greater sciatic notch, dan gluteal lines. ASIS menjadi landmark ligamentum inguinale dan origin sartorius. AIIS berhubungan dengan origin rectus femoris. Ischial tuberosity adalah weight-bearing point saat duduk sekaligus origin utama hamstrings. Ischial spine memisahkan greater dan lesser sciatic notches. Pubic tubercle penting untuk orientasi inguinal ligament dan femoral region.
 
+![Os coxae dari lateral: acetabulum dan tempat lekat otot.](https://upload.wikimedia.org/wikipedia/commons/a/a1/Gray235.png "Gray235, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Femur
 
 Proksimal femur terdiri dari head, neck, greater trochanter, lesser trochanter, intertrochanteric line anteriorly, dan intertrochanteric crest posteriorly. Fovea capitis menjadi tempat perlekatan ligament of head of femur. Greater trochanter mudah dipalpasi dan menjadi attachment penting bagi gluteal muscles dan short lateral rotators.
@@ -56,13 +58,21 @@ Tibia adalah weight-bearing bone utama leg. Proksimal tibia memiliki medial dan 
 
 Fibula hanya menanggung sebagian kecil beban tetapi penting untuk attachment dan stabilitas ankle. Head of fibula menjadi landmark klinis karena common fibular nerve melingkari neck of fibula secara superfisial. Distal fibula membentuk lateral malleolus yang lebih distal dibanding medial malleolus.
 
+![Tibia dan fibula.](https://upload.wikimedia.org/wikipedia/commons/4/45/Gray258.png "Gray258, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Tulang Kaki
 
 Foot terdiri dari 7 tarsals, 5 metatarsals, dan 14 phalanges. Tarsal utama: talus, calcaneus, navicular, cuboid, serta medial, intermediate, dan lateral cuneiforms. Talus menerima beban dari tibia dan tidak memiliki muscular attachment. Calcaneus merupakan tulang terbesar kaki dan menerima Achilles tendon pada posterior surface.
 
 Base of fifth metatarsal memiliki tuberosity untuk fibularis brevis. Navicular tuberosity dan sustentaculum tali merupakan landmark medial penting.
 
+![Tulang-tulang kaki dari dorsal.](https://upload.wikimedia.org/wikipedia/commons/9/9e/Gray268.png "Gray268, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Regio Glutea dan Hip Joint
+
+![Ligamentum iliofemorale (bentuk Y) di depan sendi panggul.](https://upload.wikimedia.org/wikipedia/commons/f/f1/Gray339.png "Gray339, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Sendi panggul dibuka: acetabulum, labrum, dan ligamentum capitis femoris.](https://upload.wikimedia.org/wikipedia/commons/c/c4/Gray342.png "Gray342, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Gluteal Muscles
 
@@ -77,6 +87,8 @@ Piriformis adalah landmark kunci. Struktur yang keluar melalui greater sciatic f
 Struktur penting inferior to piriformis meliputi sciatic nerve, inferior gluteal nerve and vessels, posterior femoral cutaneous nerve, pudendal nerve, internal pudendal vessels, serta nerves to obturator internus dan quadratus femoris.
 
 Sciatic nerve adalah nerve terbesar tubuh dan biasanya berjalan deep to gluteus maximus di antara greater trochanter dan ischial tuberosity. Karena itu, injeksi intramuskular gluteal secara klasik diarahkan ke superolateral quadrant atau ventrogluteal site untuk meminimalkan risiko cedera sciatic nerve.
+
+![Otot gluteal dan paha posterior.](https://upload.wikimedia.org/wikipedia/commons/e/ed/Gray434.png "Gray434, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Hip Joint
 
@@ -97,6 +109,10 @@ Iliopsoas merupakan hip flexor terkuat. Sartorius melakukan kombinasi hip flexio
 Mayoritas anterior thigh diinervasi femoral nerve (L2–L4). Quadriceps tendon berlanjut melalui patella menjadi patellar ligament menuju tibial tuberosity.
 
 Patellar tendon reflex terutama menguji L3–L4, dominan L4, melalui femoral nerve.
+
+![Otot paha depan dan medial.](https://upload.wikimedia.org/wikipedia/commons/b/b2/Gray430.png "Gray430, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Potongan melintang paha: kompartemen anterior, medial, dan posterior.](https://upload.wikimedia.org/wikipedia/commons/8/82/Gray432.png "Gray432, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Femoral Triangle
 
@@ -120,6 +136,10 @@ Adductor canal membentang dari apex femoral triangle menuju adductor hiatus. Bat
 
 Isi utama adalah femoral artery, femoral vein, saphenous nerve, dan nerve to vastus medialis. Femoral vessels melewati adductor hiatus untuk menjadi popliteal vessels; saphenous nerve tidak melewati hiatus dan menjadi superficial di medial knee.
 
+```visual
+{"jenis":"alur","judul":"Isi segitiga femoralis dari lateral ke medial","langkah":[{"t":"Nervus femoralis","nada":"warn"},{"t":"Arteri femoralis","nada":"bad"},{"t":"Vena femoralis","nada":"info"},{"t":"Kanalis femoralis dan limfe","nada":"good"}]}
+```
+
 ## Medial Thigh dan Obturator Pathway
 
 Kompartemen medial terutama berisi adductor longus, adductor brevis, adductor magnus, gracilis, dan obturator externus. Pectineus berada di zona transisi anterior-medial dan dapat menerima innervasi femoral maupun obturator.
@@ -135,7 +155,11 @@ Adductor hiatus pada distal adductor magnus menjadi jalur femoral artery dan vei
 
 Lesi obturator nerve dapat menyebabkan kelemahan hip adduction dan gangguan sensorik kecil di medial thigh.
 
+![Pleksus lumbalis: n. femoralis dan n. obturatorius.](https://upload.wikimedia.org/wikipedia/commons/8/8d/Gray822.png "Gray822, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Posterior Thigh dan Popliteal Fossa
+
+![A. poplitea dan cabangnya dari belakang.](https://upload.wikimedia.org/wikipedia/commons/6/60/Gray551.png "Gray551, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Hamstrings
 
@@ -144,6 +168,10 @@ True hamstrings berasal dari ischial tuberosity, melintasi hip dan knee, diinerv
 Short head of biceps femoris bukan true hamstring karena berasal dari femur dan diinervasi common fibular division of sciatic nerve.
 
 Sciatic nerve biasanya membelah menjadi tibial dan common fibular nerves di sekitar superior angle popliteal fossa, walaupun level bifurcation bervariasi.
+
+![Pleksus sacralis dan pembentukan n. ischiadicus.](https://upload.wikimedia.org/wikipedia/commons/1/1a/Gray828.png "Gray828, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Perjalanan n. ischiadicus di tungkai, tampak belakang.](https://upload.wikimedia.org/wikipedia/commons/9/9d/Gray832.png "Gray832, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Popliteal Fossa
 
@@ -167,6 +195,10 @@ Knee adalah modified hinge synovial joint dengan komponen tibiofemoral dan patel
 ### Menisci
 
 Medial meniscus berbentuk lebih C dan lebih melekat ke capsule serta MCL, sehingga kurang mobile. Lateral meniscus lebih circular dan lebih mobile. Menisci memperdalam articular surface, mendistribusikan beban, dan membantu shock absorption.
+
+![Lutut dibuka dari depan: meniskus dan ligamentum cruciatum.](https://upload.wikimedia.org/wikipedia/commons/a/a8/Gray347.png "Gray347, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Lutut kiri dari belakang: PCL, meniskus, dan ligamentum kolateral.](https://upload.wikimedia.org/wikipedia/commons/1/19/Gray348.png "Gray348, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Ligamen Utama
 
@@ -194,6 +226,8 @@ Pada terminal extension, knee “locks” sehingga stabil dengan aktivitas otot 
 ![Cross-section leg compartments.](https://lh3.googleusercontent.com/d/1NJL_Oi88xklabs7pZxEU5MD2qfpxLmAX "Beckie Palmer, CC BY 4.0, via Wikimedia Commons")
 
 Crural fascia dan interosseous membrane membagi leg menjadi anterior, lateral, dan posterior compartments. Posterior compartment dibagi lagi menjadi superficial dan deep.
+
+![Otot kompartemen anterior dan lateral tungkai.](https://upload.wikimedia.org/wikipedia/commons/a/a4/Gray437.png "Gray437, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Anterior Compartment
 
@@ -231,6 +265,12 @@ Popliteus, tibialis posterior, flexor digitorum longus, dan flexor hallucis long
 
 Deep posterior structures berjalan ke belakang medial malleolus melalui tarsal tunnel.
 
+![Otot tungkai posterior lapisan dalam.](https://upload.wikimedia.org/wikipedia/commons/c/c1/Gray439.png "Gray439, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+```visual
+{"jenis":"pasangan","judul":"Kompartemen tungkai bawah","pasangan":[{"a":"Anterior","b":"Nervus peroneus profundus, dorsofleksi"},{"a":"Lateral","b":"Nervus peroneus superfisialis, eversi"},{"a":"Posterior","b":"Nervus tibialis, plantarfleksi"}]}
+```
+
 ## Ankle Joint, Retinacula, dan Tarsal Tunnel
 
 Talocrural joint dibentuk distal tibia dan fibula sebagai mortise yang menerima trochlea talus. Gerak utama adalah dorsiflexion dan plantarflexion.
@@ -242,6 +282,12 @@ Inversion ankle sprain adalah mekanisme paling umum. ATFL paling sering cedera, 
 Di belakang medial malleolus, urutan struktur tarsal tunnel dapat diingat “Tom, Dick, And Very Nervous Harry”: Tibialis posterior tendon → flexor Digitorum longus → posterior tibial Artery/veins → tibial Nerve → flexor Hallucis longus.
 
 Dorsalis pedis artery adalah kelanjutan anterior tibial artery di dorsum foot dan menjadi pulse point penting.
+
+![Sisi medial: ligamentum deltoideum.](https://upload.wikimedia.org/wikipedia/commons/4/46/Gray354.png "Gray354, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Sisi lateral: ligamentum talofibulare dan calcaneofibulare.](https://upload.wikimedia.org/wikipedia/commons/8/8e/Gray355.png "Gray355, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Retinaculum dan selubung tendon di sisi lateral pergelangan kaki.](https://upload.wikimedia.org/wikipedia/commons/8/8b/Gray441.png "Gray441, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Foot: Dorsum, Sole, dan Arches
 
@@ -262,6 +308,10 @@ Plantar aponeurosis adalah penebalan deep fascia yang melindungi struktur sole d
 **Layer 4**: plantar dan dorsal interossei, bersama tendons fibularis longus dan tibialis posterior.
 
 Medial plantar nerve secara fungsional mirip median nerve di hand; lateral plantar nerve mirip ulnar nerve. Sebagian besar intrinsic muscles foot diinervasi lateral plantar nerve.
+
+![Otot telapak kaki: lapisan yang memuat quadratus plantae dan lumbricales.](https://upload.wikimedia.org/wikipedia/commons/a/a3/Gray444.png "Gray444, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![N. plantaris medialis dan lateralis.](https://upload.wikimedia.org/wikipedia/commons/5/51/Gray833.png "Gray833, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Arches
 
@@ -292,6 +342,10 @@ Superficial veins:
 - Small saphenous vein berjalan posterior to lateral malleolus dan biasanya berakhir di popliteal vein.
 
 Perforating veins menghubungkan superficial dan deep systems. Incompetent venous valves dapat menyebabkan varicose veins dan chronic venous insufficiency.
+
+![V. saphena magna di sisi medial.](https://upload.wikimedia.org/wikipedia/commons/4/4e/Gray581.png "Gray581, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![V. saphena parva di betis belakang.](https://upload.wikimedia.org/wikipedia/commons/6/62/Gray582.png "Gray582, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Peta Saraf, Dermatomes, dan Clinical Localization
 
@@ -384,6 +438,42 @@ Tibial nerve lesion:
 
 **Compartment syndrome**: Peningkatan tekanan dalam closed fascial compartment mengganggu perfusi dan nerve function. Nyeri out of proportion dan pain on passive stretch merupakan tanda awal penting; pulselessness adalah tanda terlambat.
 
+## Detail Ekstremitas Bawah yang Sering Ditanyakan
+
+### Saraf sendi dan kulit
+
+- **Hukum Hilton**: saraf yang mempersarafi otot penggerak suatu sendi juga memberi cabang ke sendi itu dan ke kulit di atasnya.
+- **Lutut**: aspek anterior terutama dari **n. femoralis**, posterior dari **n. tibialis** (juga dibantu n. obturatorius dan n. fibularis communis).
+- **Paha medial** sebagian besar dipersarafi ramus cutaneus anterior **n. femoralis**; n. obturatorius hanya area kecil.
+- **Tumit**: cabang calcaneus medial (**n. tibialis**) dan lateral (**n. suralis**).
+- **Telapak**: n. plantaris medialis untuk tiga setengah jari medial, lateralis untuk satu setengah jari lateral (batasnya membelah jari keempat).
+- **N. ischiadicus**: bagian tibialis dari divisi **anterior** (L4-S3), bagian fibularis communis dari divisi **posterior** (L4-S2), terbungkus satu selubung.
+
+### Otot dan insersi
+
+- **Pes anserinus**: sartorius, gracilis, semitendinosus.
+- **Tensor fasciae latae**: fleksi, abduksi, rotasi medial paha; menegangkan tractus iliotibialis.
+- **Iliopsoas** berinsersi di **trochanter minor**.
+- **Fibularis longus** menyilang telapak ke basis metatarsal I dan cuneiforme mediale; **fibularis brevis** ke tuberositas metatarsal V.
+- **Flexor hallucis longus** ke basis falang distal ibu jari.
+- **Popliteus** membuka kunci lutut pada awal fleksi.
+
+### Sendi dan ligamen
+
+- **LCL** melekat ke **caput fibulae**.
+- **Tibiofibular proksimal**: sinovial datar. **Tibiofibular distal**: **sindesmosis** (jaringan fibrosa, bukan sinovial).
+- **Talokrural**: dorsifleksi dan plantarfleksi. **Subtalar**: inversi dan eversi.
+- **Spring ligament** (lig. calcaneonaviculare plantare) menopang caput tali, penyangga pasif arkus longitudinal medial.
+- **Ischium** membentuk bagian posterior acetabulum; **labrum acetabulare** memperdalam mangkuknya.
+
+### Fossa poplitea
+
+N. fibularis communis adalah struktur paling **lateral**, berjalan di sepanjang tepi medial biceps femoris.
+
+```visual
+{"jenis":"pasangan","judul":"Lesi saraf tungkai","pasangan":[{"a":"Peroneus komunis","b":"Foot drop"},{"a":"Tibialis","b":"Tidak bisa jinjit"},{"a":"Gluteus superior","b":"Tanda Trendelenburg"},{"a":"Femoralis","b":"Ekstensi lutut lemah"}]}
+```
+
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
 Jika melihat spesimen tulang:
@@ -426,72 +516,31 @@ Jika melihat neurovascular bundle:
 
 ## Flashcard {kartu}
 
-- [Femoral Triangle] Apa struktur atau batas lateral pada Femoral Triangle (Anatomi Ekstremitas Bawah)? :: Medial border sartorius.
-- [Femoral Triangle] Apa struktur atau batas medial pada Femoral Triangle (Anatomi Ekstremitas Bawah)? :: Medial border adductor longus.
-- [Femoral Triangle] Apa yang dimaksud dengan Floor pada Femoral Triangle (Anatomi Ekstremitas Bawah)? :: Iliopsoas dan pectineus.
-- [Femoral Triangle] Apa yang dimaksud dengan Roof pada Femoral Triangle (Anatomi Ekstremitas Bawah)? :: Fascia lata dan superficial fascia.
-- [Popliteal Fossa] Apa yang dimaksud dengan Superomedial pada Popliteal Fossa (Anatomi Ekstremitas Bawah)? :: Semimembranosus dan semitendinosus.
-- [Popliteal Fossa] Apa yang dimaksud dengan Inferolateral pada Popliteal Fossa (Anatomi Ekstremitas Bawah)? :: Lateral head gastrocnemius.
-- [Popliteal Fossa] Apa yang dimaksud dengan Inferomedial pada Popliteal Fossa (Anatomi Ekstremitas Bawah)? :: Medial head gastrocnemius.
-- [Anterior Compartment] Apa yang dimaksud dengan Otot utama pada Anterior Compartment (Anatomi Ekstremitas Bawah)? :: Tibialis anterior, extensor hallucis longus, extensor digitorum longus, dan fibularis tertius.
-- [Anterior Compartment] Apa yang dimaksud dengan Aksi dominan pada Anterior Compartment (Anatomi Ekstremitas Bawah)? :: Dorsiflexion; toe extension; tibialis anterior juga inversion.
-- [Anterior Compartment] Pada Anterior Compartment, apa innervasinya (Anatomi Ekstremitas Bawah)? :: Deep fibular nerve.
-- [Anterior Compartment] Pada Anterior Compartment, apa vaskularisasinya (Anatomi Ekstremitas Bawah)? :: Anterior tibial artery.
-- [Lateral Compartment] Apa yang dimaksud dengan Otot utama pada Lateral Compartment (Anatomi Ekstremitas Bawah)? :: Fibularis longus dan fibularis brevis.
-- [Lateral Compartment] Apa yang dimaksud dengan Aksi dominan pada Lateral Compartment (Anatomi Ekstremitas Bawah)? :: Eversion; membantu plantarflexion.
-- [Lateral Compartment] Pada Lateral Compartment, apa innervasinya (Anatomi Ekstremitas Bawah)? :: Superficial fibular nerve.
-- [Posterior Compartment — Superficial] Pada Posterior Compartment — Superficial, apa innervasinya? :: Tibial nerve. Blood supply terutama posterior tibial dan fibular arteries.
-- [Sole of Foot] Apa yang dimaksud dengan Layer 1 pada Sole of Foot? :: Abductor hallucis, flexor digitorum brevis, abductor digiti minimi.
-- [Sole of Foot] Apa yang dimaksud dengan Layer 2 pada Sole of Foot? :: Quadratus plantae dan lumbricals, bersama tendons FDL/FHL.
-- [Sole of Foot] Apa yang dimaksud dengan Layer 3 pada Sole of Foot? :: Flexor hallucis brevis, adductor hallucis, flexor digiti minimi brevis.
-- [Sole of Foot] Apa yang dimaksud dengan Layer 4 pada Sole of Foot? :: Plantar dan dorsal interossei, bersama tendons fibularis longus dan tibialis posterior.
-- [Vaskularisasi dan Vena Superfisial] Apa yang dimaksud dengan Popliteal pulse pada Vaskularisasi dan Vena Superfisial? :: Deep di popliteal fossa dengan knee flexed.
-- [Vaskularisasi dan Vena Superfisial] Jelaskan Posterior tibial pulse dalam konteks Vaskularisasi dan Vena Superfisial. :: Posterior-inferior to medial malleolus.
-- [Vaskularisasi dan Vena Superfisial] Jelaskan Dorsalis pedis pulse dalam konteks Vaskularisasi dan Vena Superfisial. :: Dorsum foot, lateral to tendon extensor hallucis longus.
-- [Integrasi Klinis High-Yield] Apa yang dimaksud dengan Compartment syndrome pada Integrasi Klinis High-Yield? :: Peningkatan tekanan dalam closed fascial compartment mengganggu perfusi dan nerve function. Nyeri out of proportion dan pain on passive stretch merupakan tanda awal penting; pulselessness adalah tanda terlambat.
-- [Anatomi Ekstremitas Bawah] Apa yang dimaksud dengan Lower limb pada Anatomi Ekstremitas Bawah? :: Stability + weight-bearing + locomotion
-- [Anatomi Ekstremitas Bawah] Apa jawaban atau kesimpulan untuk petunjuk berikut: Gluteus medius/minimus menjaga pelvis level; lesi superior gluteal pada Anatomi Ekstremitas Bawah? :: Trendelenburg
-- [Anatomi Ekstremitas Bawah] Apa yang perlu diketahui tentang Popliteal fossa pada Anatomi Ekstremitas Bawah? :: Tibial nerve → popliteal vein → popliteal artery dari superficial ke deep
-- [Anatomi Ekstremitas Bawah] Apa jawaban atau kesimpulan untuk petunjuk berikut: Common fibular nerve rentan di fibular neck pada Anatomi Ekstremitas Bawah? :: Foot drop
-- [Anatomi Ekstremitas Bawah] Apa yang dimaksud dengan ATFL pada Anatomi Ekstremitas Bawah? :: Ligament ankle yang paling sering cedera pada inversion sprain
-- [Anatomi Ekstremitas Bawah] Apa yang perlu diketahui tentang Tarsal tunnel pada Anatomi Ekstremitas Bawah? :: TP → FDL → posterior tibial vessels → tibial nerve → FHL
-- [Anatomi Ekstremitas Bawah] Apa yang dimaksud dengan Dorsalis pedis dan posterior tibial pulses pada Anatomi Ekstremitas Bawah? :: Pemeriksaan vaskular distal utama
-- [Femoral Triangle] Sebutkan hal-hal penting tentang Batas femoral triangle (Anatomi Ekstremitas Bawah). :: • Superior: inguinal ligament
-  • Lateral: medial border sartorius
-  • Medial: medial border adductor longus
-  • Floor: iliopsoas dan pectineus
-  • Roof: fascia lata dan superficial fascia
-- [Popliteal Fossa] Sebutkan hal-hal penting tentang Batas popliteal fossa (Anatomi Ekstremitas Bawah). :: • Superolateral: biceps femoris
-  • Superomedial: semimembranosus dan semitendinosus
-  • Inferolateral: lateral head gastrocnemius
-  • Inferomedial: medial head gastrocnemius
-- [Ligamen Utama] Sebutkan hal-hal penting tentang Clinical tests pada Ligamen Utama (Anatomi Ekstremitas Bawah). :: • Anterior drawer/Lachman → ACL
-  • Posterior drawer → PCL
-  • Valgus stress → MCL
-  • Varus stress → LCL
-- [Vaskularisasi dan Vena Superfisial] Sebutkan pulse points penting pada Vaskularisasi dan Vena Superfisial. :: • Femoral pulse: mid-inguinal point
-  • Popliteal pulse: deep di popliteal fossa dengan knee flexed
-  • Posterior tibial pulse: posterior-inferior to medial malleolus
-  • Dorsalis pedis pulse: dorsum foot, lateral to tendon extensor hallucis longus
-- [Vaskularisasi dan Vena Superfisial] Sebutkan hal-hal penting tentang Superficial veins pada Vaskularisasi dan Vena Superfisial (Anatomi Ekstremitas Bawah). :: • Great saphenous vein berjalan anterior to medial malleolus, naik di medial leg/thigh, lalu masuk femoral vein melalui saphenous opening
-  • Small saphenous vein berjalan posterior to lateral malleolus dan biasanya berakhir di popliteal vein
-- [Sensory Landmarks] Sebutkan dermatome high-yield pada Sensory Landmarks (Anatomi Ekstremitas Bawah). :: • L1 → inguinal region
-  • L2 → anterior thigh
-  • L3 → medial knee
-  • L4 → medial leg/medial malleolus
-  • L5 → dorsum foot/great toe
-  • S1 → lateral foot/little toe
-  • S2 → posterior thigh
-- [Integrasi Klinis High-Yield] Sebutkan hal-hal penting tentang Femoral nerve lesion pada Integrasi Klinis High-Yield. :: • Weak knee extension
-  • Reduced/absent patellar reflex
-  • Sensory loss anterior thigh dan medial leg via saphenous distribution
-- [Integrasi Klinis High-Yield] Sebutkan hal-hal penting tentang Obturator nerve lesion pada Integrasi Klinis High-Yield. :: • Weak hip adduction
-  • Sensory deficit kecil medial thigh
-- [Integrasi Klinis High-Yield] Sebutkan hal-hal penting tentang Superior gluteal nerve lesion pada Integrasi Klinis High-Yield. :: • Positive Trendelenburg sign
-  • Pelvis drops contralateral to lesion during single-leg stance
-- [Integrasi Klinis High-Yield] Sebutkan hal-hal penting tentang Sciatic nerve lesion pada Integrasi Klinis High-Yield. :: • Weak knee flexion plus severe weakness below knee tergantung level
-  • Sensory deficit luas kecuali medial leg yang dipersarafi saphenous nerve
-- [Integrasi Klinis High-Yield] Sebutkan hal-hal penting tentang Tibial nerve lesion pada Integrasi Klinis High-Yield. :: • Weak plantarflexion dan toe flexion
-  • Difficulty standing on tiptoe
-  • Sensory loss sole
-- [Femur] Apa korelasi klinis dari Femur (Anatomi Ekstremitas Bawah)? :: Fracture of femoral neck dapat mengganggu retinacular branches terutama dari medial circumflex femoral artery dan meningkatkan risiko avascular necrosis of femoral head.
+- [Tulang dan sendi] Tulang apa saja yang membentuk os coxae? :: Ilium, ischium, dan pubis.
+- [Tulang dan sendi] Arteri apa pemasok utama caput femoris dewasa? :: A. circumflexa femoris medialis.
+- [Tulang dan sendi] Ligamen panggul mana yang membatasi hiperekstensi? :: Lig. iliofemorale, yang terkuat.
+- [Tulang dan sendi] Tulang tarsal mana yang tanpa perlekatan otot? :: Talus.
+- [Tulang dan sendi] Gerak apa yang terjadi di sendi subtalar? :: Inversi dan eversi kaki.
+- [Tulang dan sendi] Apa yang dijaga ligamentum cruciatum anterius? :: Mencegah tibia bergeser ke depan.
+- [Tulang dan sendi] Apa yang dijaga ligamentum cruciatum posterius? :: Mencegah tibia bergeser ke belakang.
+- [Tulang dan sendi] Meniskus mana yang lebih mudah cedera dan kenapa? :: Medial, karena melekat ke kapsul dan MCL sehingga kurang mobile.
+- [Tulang dan sendi] Ligamen ankle mana tersering cedera saat inversi? :: Ligamentum talofibulare anterius.
+- [Regio glutea dan paha] Saraf apa yang menjaga panggul tetap datar? :: N. gluteus superior (gluteus medius dan minimus).
+- [Regio glutea dan paha] Ke arah mana panggul turun pada Trendelenburg? :: Ke sisi yang berlawanan dengan lesi.
+- [Regio glutea dan paha] Kuadran mana yang aman untuk injeksi gluteal? :: Superolateral.
+- [Regio glutea dan paha] Apa yang keluar di atas otot piriformis? :: A. v. dan n. glutea superior.
+- [Regio glutea dan paha] Saraf apa untuk kompartemen medial paha? :: N. obturatorius.
+- [Regio glutea dan paha] Otot apa yang membentuk pes anserinus? :: Sartorius, gracilis, semitendinosus.
+- [Regio glutea dan paha] Apa urutan isi trigonum femorale dari lateral? :: Nervus, arteri, vena, lalu kanalis femoralis dan limfe.
+- [Regio glutea dan paha] Di mana arteri femoralis menjadi arteri poplitea? :: Setelah melewati hiatus adductorius.
+- [Regio glutea dan paha] Struktur apa yang terdalam di fossa poplitea? :: A. poplitea.
+- [Tungkai bawah dan kaki] Saraf apa pada kompartemen anterior tungkai? :: N. fibularis profundus; dorsifleksi.
+- [Tungkai bawah dan kaki] Saraf apa pada kompartemen lateral tungkai? :: N. fibularis superficialis; eversi.
+- [Tungkai bawah dan kaki] Apa akibat cedera saraf di collum fibulae? :: Foot drop dan lemah eversi.
+- [Tungkai bawah dan kaki] Apa urutan struktur di belakang malleolus medialis? :: Tibialis posterior, FDL, a. tibialis posterior, n. tibialis, FHL.
+- [Tungkai bawah dan kaki] Saraf apa untuk kulit sela jari pertama? :: N. fibularis profundus.
+- [Tungkai bawah dan kaki] Saraf apa untuk kulit medial tungkai bawah? :: N. saphenus, cabang n. femoralis.
+- [Tungkai bawah dan kaki] Vena mana yang lewat depan malleolus medialis? :: V. saphena magna.
+- [Tungkai bawah dan kaki] Di mana denyut arteri dorsalis pedis diraba? :: Dorsum kaki, lateral dari tendon extensor hallucis longus.
+- [Tungkai bawah dan kaki] Refleks patella dan Achilles menguji segmen apa? :: Patella L3-L4; Achilles S1-S2.
+- [Tungkai bawah dan kaki] Dermatom berapa untuk ibu jari dan kelingking kaki? :: Ibu jari L5, kelingking S1.

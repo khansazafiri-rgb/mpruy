@@ -45,6 +45,10 @@ Nondisjunction = kegagalan kromosom homolog atau sister chromatids berpisah seca
 > - Risiko beberapa trisomy meningkat seiring maternal age, terutama trisomy 21.
 > - Nondisjunction mitotik setelah fertilisasi dapat menghasilkan mosaicism.
 
+```visual
+{"jenis":"alur","judul":"Bagaimana nondisjunction menghasilkan trisomi","langkah":[{"t":"Kromosom gagal berpisah saat meiosis","nada":"warn"},{"t":"Terbentuk gamet dengan 24 atau 22 kromosom","nada":"warn"},{"t":"Dibuahi gamet normal","nada":"info"},{"t":"Zigot trisomi (47) atau monosomi (45)","nada":"bad"}]}
+```
+
 ## Mosaicism
 
 Mosaicism = terdapat ≥2 populasi sel dengan genotipe/karyotype berbeda yang berasal dari satu zygote.
@@ -320,6 +324,10 @@ Klinefelter syndrome:
 - Gynecomastia.
 - Barr body 1.
 
+```visual
+{"jenis":"banding","judul":"Turner atau Klinefelter","panel":[{"judul":"Turner","nilai":["45,X","Perempuan","Pendek","Disgenesis ovarium","Tidak ada"],"nada":"info"},{"judul":"Klinefelter","nilai":["47,XXY","Laki-laki","Tinggi","Testis kecil","Satu"],"nada":"warn"}],"baris":["Kariotipe","Jenis kelamin","Tinggi","Gonad","Barr body"]}
+```
+
 ## Triple X Syndrome
 
 Karyotype:
@@ -464,18 +472,6 @@ Konsep biologis:
 
 **PENTING**: faktor usia meningkatkan risiko, tetapi aneuploidy juga dapat terjadi pada ibu muda.
 
-## Nondisjunction Meiosis I vs Meiosis II — High-Yield {highyield}
-
-Meiosis I:
-
-- Homologous chromosomes gagal berpisah.
-- Gamet abnormal membawa kedua homolog atau tidak membawa homolog tersebut.
-
-Meiosis II:
-
-- Sister chromatids gagal berpisah.
-- Sebagian gamet dapat tetap normal dan sebagian abnormal.
-
 ## Autosomal Trisomy yang Dapat Hidup Sampai Lahir
 
 Tiga trisomy autosom yang klasik dapat ditemukan pada live birth:
@@ -485,6 +481,10 @@ Tiga trisomy autosom yang klasik dapat ditemukan pada live birth:
 - Trisomy 13 — Patau syndrome.
 
 Secara umum, trisomy kromosom autosom lain lebih sering menyebabkan miscarriage karena ketidakseimbangan dosis gen yang berat.
+
+```visual
+{"jenis":"pasangan","judul":"Cocokkan trisomi dengan cirinya","pasangan":[{"a":"Trisomi 21","b":"Hipotonia dan lipatan epikantus"},{"a":"Trisomi 18","b":"Tangan mengepal dan kaki rocker bottom"},{"a":"Trisomi 13","b":"Holoprosensefali dan polidaktili"}]}
+```
 
 ## Mengapa Sex-Chromosome Aneuploidy Sering Lebih Ringan?
 
@@ -503,18 +503,6 @@ Namun gen yang escape X-inactivation, termasuk gen di pseudoautosomal region, te
 4. Bayi dengan polydactyly + cleft lip/palate + holoprosencephaly → Patau syndrome.
 5. Bayi dengan clenched fists + overlapping fingers + rocker-bottom feet → Edwards syndrome.
 
-## Jebakan Soal Paling Sering {highyield}
-
-- Down syndrome = trisomy 21, bukan selalu “47 kromosom”; Robertsonian Down dapat memiliki jumlah kromosom total yang berbeda dari trisomy bebas.
-- NIPT = screening, bukan diagnosis.
-- Turner klasik = 45,X, phenotypic female, hypergonadotropic hypogonadism.
-- Klinefelter = 47,XXY, phenotypic male, hypergonadotropic hypogonadism.
-- Barr body = jumlah X − 1 sebagai aturan praktis.
-- Balanced translocation carrier dapat sehat tetapi reproductive risk meningkat.
-- Mosaicism berasal dari satu zygote; chimerism berasal dari lebih dari satu zygote.
-- Nondisjunction dapat terjadi pada meiosis I, meiosis II, atau mitosis.
-- Karyotype cocok untuk perubahan besar; CMA lebih sensitif untuk copy-number variation kecil.
-
 ## Memory Map
 
 Kelainan jumlah:
@@ -531,6 +519,38 @@ Kelainan jumlah:
 
 **Down**: 21 → hypotonia + AV canal + duodenal atresia + leukemia/early Alzheimer risk.
 
+## Tambahan: Kaitan Klinis yang Sering Ditanyakan
+
+- **Trisomi 21**: defek septum atrioventrikular, atresia duodenum, *transient abnormal myelopoiesis* (mutasi **GATA1**), Alzheimer dini (tambahan dosis **APP**).
+- Asal trisomi 21 tersering: nondisjungsi **meiosis I ibu**. Mosaik: nondisjungsi mitosis pasca-fertilisasi atau hilangnya kromosom ekstra (*trisomy rescue*).
+- Skrining serum trimester kedua: AFP dan estriol turun, hCG naik. **Skrining** (termasuk cfDNA) harus dikonfirmasi dengan **amniosentesis atau biopsi vili** dan kariotipe.
+- **Turner**: koarktasio dan dilatasi/diseksi aorta, ginjal tapal kuda, higroma kistik, streak gonad (FSH tinggi). Ada materi kromosom Y → risiko **gonadoblastoma**.
+- **Klinefelter**: hialinisasi tubulus seminiferus, azoospermia, ginekomastia; satu badan Barr. Gen **SHOX** tambahan membuat tubuh tinggi.
+
+## Nondisjunction Meiosis I vs Meiosis II — High-Yield {highyield}
+
+Meiosis I:
+
+- Homologous chromosomes gagal berpisah.
+- Gamet abnormal membawa kedua homolog atau tidak membawa homolog tersebut.
+
+Meiosis II:
+
+- Sister chromatids gagal berpisah.
+- Sebagian gamet dapat tetap normal dan sebagian abnormal.
+
+## Jebakan Soal Paling Sering {highyield}
+
+- Down syndrome = trisomy 21, bukan selalu “47 kromosom”; Robertsonian Down dapat memiliki jumlah kromosom total yang berbeda dari trisomy bebas.
+- NIPT = screening, bukan diagnosis.
+- Turner klasik = 45,X, phenotypic female, hypergonadotropic hypogonadism.
+- Klinefelter = 47,XXY, phenotypic male, hypergonadotropic hypogonadism.
+- Barr body = jumlah X − 1 sebagai aturan praktis.
+- Balanced translocation carrier dapat sehat tetapi reproductive risk meningkat.
+- Mosaicism berasal dari satu zygote; chimerism berasal dari lebih dari satu zygote.
+- Nondisjunction dapat terjadi pada meiosis I, meiosis II, atau mitosis.
+- Karyotype cocok untuk perubahan besar; CMA lebih sensitif untuk copy-number variation kecil.
+
 ## Ringkasan 30 Detik {highyield}
 
 - Aneuploidy terutama berasal dari nondisjunction.
@@ -544,83 +564,20 @@ Kelainan jumlah:
 
 ## Flashcard {kartu}
 
-- [Big Picture] Apa yang dimaksud dengan Normal manusia pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)? :: 46 kromosom = 22 pasang autosom + 1 pasang kromosom seks.
-- [Nondisjunction — Mekanisme Utama Aneuploidy] Jelaskan Meiosis I nondisjunction dalam konteks Nondisjunction — Mekanisme Utama Aneuploidy. :: Kromosom homolog gagal berpisah.
-- [Nondisjunction — Mekanisme Utama Aneuploidy] Jelaskan Meiosis II nondisjunction dalam konteks Nondisjunction — Mekanisme Utama Aneuploidy. :: Sister chromatids gagal berpisah.
-- [Fenotipe Klinefelter Syndrome] Pada Fenotipe Klinefelter Syndrome, apa mekanismenya (Kelainan Kromosom (Down Syndrome, Turner, Klinefelter))? :: Primary testicular failure → hilangnya negative feedback → gonadotropin meningkat.
-- [Memory Map] Jelaskan Turner pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter). :: SHORT female → short stature, streak ovaries, coarctation, high FSH/LH.
-- [Memory Map] Jelaskan Klinefelter pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter). :: TALL male → small testes, gynecomastia, infertility, high FSH/LH.
-- [Memory Map] Jelaskan Down pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter). :: 21 → hypotonia + AV canal + duodenal atresia + leukemia/early Alzheimer risk.
-- [Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)] Apa yang dimaksud dengan Down syndrome pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)? :: Trisomy 21, bukan selalu “47 kromosom”; Robertsonian Down dapat memiliki jumlah kromosom total yang berbeda dari trisomy bebas
-- [Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)] Apa yang dimaksud dengan NIPT pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)? :: Screening, bukan diagnosis
-- [Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)] Apa yang dimaksud dengan Turner klasik pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)? :: 45,X, phenotypic female, hypergonadotropic hypogonadism
-- [Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)] Apa yang dimaksud dengan Klinefelter pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)? :: 47,XXY, phenotypic male, hypergonadotropic hypogonadism
-- [Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)] Apa yang dimaksud dengan Barr body pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)? :: Jumlah X − 1 sebagai aturan praktis
-- [Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)] Apa yang dimaksud dengan Down syndrome paling klasik pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)? :: Trisomy 21; dapat juga akibat Robertsonian translocation atau mosaicism
-- [Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)] Apa yang dimaksud dengan Turner pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)? :: 45,X → phenotypic female, short stature, streak ovaries, coarctation, estrogen ↓ dan FSH/LH ↑
-- [Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)] Apa yang perlu diketahui tentang Structural abnormalities pada Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)? :: Deletion, duplication, inversion, translocation, ring, isochromosome
-- [Down Syndrome — Trisomy 21] Sebutkan karyotype klasik pada Down Syndrome — Trisomy 21. :: • 47,XX,+21 atau
-  • 47,XY,+21
-- [Manifestasi Klinis Down Syndrome] Sebutkan temuan klasik pada Manifestasi Klinis Down Syndrome. :: • Hypotonia neonatal
-  • Flat facial profile
-  • Upslanting palpebral fissures
-  • Epicanthal folds
-  • Single transverse palmar crease dapat ditemukan
-  • Intellectual disability dengan derajat bervariasi
-  • Short stature
-- [Manifestasi Klinis Down Syndrome] Sebutkan kelainan terkait yang HIGH-YIELD pada Manifestasi Klinis Down Syndrome. :: • Congenital heart disease, terutama atrioventricular septal defect/endocardial cushion defect
-  • Duodenal atresia
-  • Hirschsprung disease
-  • Peningkatan risiko leukemia tertentu
-  • Risiko Alzheimer disease onset lebih awal; APP terletak pada kromosom 21
-  • Hypothyroidism lebih sering
-  • Gangguan pendengaran dan penglihatan lebih sering
-- [Edwards Syndrome — Trisomy 18] Sebutkan hal-hal penting tentang Trisomy 18 / Edwards syndrome pada Edwards Syndrome — Trisomy 18. :: • Severe developmental impairment
-  • Low birth weight
-  • Prominent occiput
-  • Micrognathia
-  • Low-set ears
-  • Clenched fists dengan overlapping fingers
-  • Rocker-bottom feet
-  • Congenital heart disease
-  • Mortalitas tinggi pada infancy
-- [Patau Syndrome — Trisomy 13] Sebutkan temuan klasik pada Patau Syndrome — Trisomy 13. :: • Severe intellectual/developmental impairment
-  • Holoprosencephaly
-  • Cleft lip/palate
-  • Microphthalmia
-  • Polydactyly
-  • Congenital heart disease
-  • Mortalitas tinggi pada infancy
-- [Fenotipe Klinefelter Syndrome] Sebutkan hormonal pattern klasik pada Fenotipe Klinefelter Syndrome. :: • Testosterone ↓
-  • FSH ↑
-  • LH ↑
-  • Estradiol relatif meningkat terhadap androgen
-- [Perbandingan Turner vs Klinefelter] Sebutkan hal-hal penting tentang Turner syndrome pada Perbandingan Turner vs Klinefelter (Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)). :: • 45,X
-  • Phenotypic female
-  • Short stature
-  • Streak ovaries
-  • Primary amenorrhea
-  • Estrogen ↓, FSH/LH ↑
-  • Coarctation, bicuspid aortic valve
-  • Barr body 0
-- [Perbandingan Turner vs Klinefelter] Sebutkan hal-hal penting tentang Klinefelter syndrome pada Perbandingan Turner vs Klinefelter (Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)). :: • 47,XXY
-  • Phenotypic male
-  • Tall stature
-  • Small firm testes
-  • Infertility/azoospermia
-  • Testosterone ↓, FSH/LH ↑
-  • Gynecomastia
-  • Barr body 1
-- [Duplication] Sebutkan konsekuensi utama pada Duplication (Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)). :: • Gene dosage meningkat
-  • Fenotipe tergantung ukuran dan gen yang terdampak
-- [Ring Chromosome dan Isochromosome] Sebutkan hal-hal penting tentang Ring chromosome pada Ring Chromosome dan Isochromosome (Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)). :: • Ujung kromosom mengalami break lalu menyatu membentuk cincin
-  • Dapat disertai kehilangan material genetik terminal
-- [Balanced vs Unbalanced Rearrangement] Sebutkan hal-hal penting tentang Unbalanced rearrangement pada Balanced vs Unbalanced Rearrangement (Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)). :: • Ada deletion dan/atau duplication material genetik
-  • Lebih sering menyebabkan kelainan fenotip
-- [Maternal Age] Sebutkan konsep biologis pada Maternal Age (Kelainan Kromosom (Down Syndrome, Turner, Klinefelter)). :: • Oocyte primer berhenti lama pada prophase I sejak masa fetal
-  • Dengan bertambahnya usia, cohesin dan mekanisme segregasi kromosom dapat mengalami penurunan fungsi
-- [Nondisjunction — Mekanisme Utama Aneuploidy] Apa poin high-yield (pearl) tentang Nondisjunction — Mekanisme Utama Aneuploidy? :: Risiko beberapa trisomy meningkat seiring maternal age, terutama trisomy 21. Nondisjunction mitotik setelah fertilisasi dapat menghasilkan mosaicism.
-- [Fenotipe Turner Syndrome] Apa poin high-yield (pearl) tentang Fenotipe Turner Syndrome? :: Phenotypic female. Short stature. Webbed neck. Shield chest dan widely spaced nipples. Lymphedema tangan/kaki dapat tampak pada neonatus. Streak ovaries / gonadal dysgenesis. Primary amenorrhea. Infertility sering terjadi.
-- [Fenotipe Klinefelter Syndrome] Apa poin high-yield (pearl) tentang Fenotipe Klinefelter Syndrome? :: Phenotypic male. Tall stature dengan long limbs / eunuchoid habitus dapat ditemukan. Small, firm testes. Testicular failure. Infertility, sering karena azoospermia atau severe oligospermia. Gynecomastia dapat terjadi. Facial/body hair dapat berkurang.
-- [Klinefelter dan Barr Body] Apa jebakan yang sering muncul pada soal tentang Klinefelter dan Barr Body? :: Ada kromosom Y → phenotypic male karena SRY biasanya hadir. Adanya extra X tidak membuat individu menjadi perempuan.
-- [XYY Syndrome] Apa jebakan yang sering muncul pada soal tentang XYY Syndrome (Kelainan Kromosom (Down Syndrome, Turner, Klinefelter))? :: XYY tidak identik dengan perilaku agresif; stereotip tersebut tidak boleh dipakai sebagai dasar diagnosis.
+- [Mekanisme] Apa mekanisme utama terjadinya aneuploidi pada manusia? :: Nondisjungsi saat pembelahan sel.
+- [Mekanisme] Apa beda nondisjungsi meiosis I dengan meiosis II? :: I: homolog gagal pisah; II: kromatid saudara.
+- [Mekanisme] Apa yang dimaksud dengan mosaikisme kromosom itu? :: Dua garis sel dari satu zigot.
+- [Mekanisme] Mengapa usia ibu meningkatkan risiko trisomi 21? :: Oosit lama tertahan; kohesi dan gelendong melemah.
+- [Mekanisme] Translokasi apa yang menyebabkan Down bersifat familial? :: Translokasi Robertsonian, misalnya rob(14;21).
+- [Down syndrome] Apa kelainan jantung khas pada sindrom Down? :: Defek septum atrioventrikular.
+- [Down syndrome] Gen apa yang terkait Alzheimer dini pada Down? :: APP pada kromosom 21.
+- [Down syndrome] Bagaimana memastikan hasil skrining cfDNA risiko tinggi? :: Amniosentesis atau biopsi vili, lalu kariotipe.
+- [Turner] Apa kariotipe klasik pada kasus sindrom Turner? :: 45,X.
+- [Turner] Apa kelainan aorta yang khas pada sindrom Turner? :: Koarktasio serta dilatasi atau diseksi aorta.
+- [Turner] Gen apa penyebab perawakan pendek pada Turner? :: Haploinsufisiensi SHOX.
+- [Turner] Mengapa materi kromosom Y pada Turner penting? :: Meningkatkan risiko gonadoblastoma.
+- [Klinefelter dan lainnya] Apa kariotipe klasik pada kasus sindrom Klinefelter? :: 47,XXY.
+- [Klinefelter dan lainnya] Bagaimana gambaran hormonal pada sindrom Klinefelter itu? :: Testosteron rendah, FSH dan LH tinggi.
+- [Klinefelter dan lainnya] Berapa badan Barr pada laki-laki 47,XXY? :: Satu badan Barr.
+- [Klinefelter dan lainnya] Sindrom apa yang disebabkan oleh trisomi 18? :: Sindrom Edwards.
+- [Klinefelter dan lainnya] Sindrom apa yang disebabkan oleh trisomi 13? :: Sindrom Patau.

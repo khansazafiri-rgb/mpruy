@@ -545,6 +545,18 @@ J. Acute pancreatitis dengan chalky deposits → fat necrosis.
 - Acute pancreatitis + peripancreatic chalky white deposits → fat necrosis.
 - DNA damage dengan individual shrunken cells tanpa inflammation → apoptosis.
 
+```visual
+{"jenis":"banding","judul":"Empat adaptasi sel","panel":[{"judul":"Hipertrofi","nilai":["Ukuran sel membesar","Jantung pada hipertensi"],"nada":"info"},{"judul":"Hiperplasia","nilai":["Jumlah sel bertambah","Kelenjar payudara saat hamil"],"nada":"good"},{"judul":"Atrofi","nilai":["Ukuran dan fungsi menyusut","Otot yang lama tidak dipakai"],"nada":"warn"},{"judul":"Metaplasia","nilai":["Satu jenis sel diganti jenis lain","Esofagus Barrett"],"nada":"bad"}],"baris":["Yang berubah","Contoh"]}
+```
+
+```visual
+{"jenis":"banding","judul":"Nekrosis atau apoptosis","panel":[{"judul":"Nekrosis","nilai":["Rusak","Membengkak, sekelompok","Ada"],"nada":"bad"},{"judul":"Apoptosis","nilai":["Utuh","Menyusut, satuan","Tidak ada"],"nada":"info"}],"baris":["Membran","Sel","Radang"]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Pola nekrosis","pasangan":[{"a":"Koagulatif","b":"Infark ginjal atau jantung"},{"a":"Likuefaktif","b":"Infark otak dan abses"},{"a":"Kaseosa","b":"Tuberkulosis"},{"a":"Lemak","b":"Pankreatitis"},{"a":"Fibrinoid","b":"Vaskulitis"}]}
+```
+
 ## High-Yield Exam Pearls — Jejas & Adaptasi Sel {highyield}
 
 1. Hypertrophy = ↑ cell size; hyperplasia = ↑ cell number.
@@ -578,61 +590,12 @@ J. Acute pancreatitis dengan chalky deposits → fat necrosis.
 
 ## Flashcard {kartu}
 
-- [Konsep Besar] Pada Jejas Sel & Adaptasi Sel, apa alur intinya? :: NORMAL → STRESS → ADAPTATION
-- [Hypertrophy] Apa yang dimaksud dengan Mechanism pada Hypertrophy (Jejas Sel & Adaptasi Sel)? :: Mechanical stretch + growth factors → activation of signaling pathways → peningkatan ekspresi gen → peningkatan sintesis protein.
-- [Hyperplasia] Jelaskan hormonal hyperplasia (Jejas Sel & Adaptasi Sel). :: Proliferasi glandular epithelium payudara pada pubertas/kehamilan.
-- [Hyperplasia] Jelaskan compensatory hyperplasia (Jejas Sel & Adaptasi Sel). :: Regenerasi hati setelah partial hepatectomy.
-- [Atrophy] Apa yang dimaksud dengan Mechanism pada Atrophy (Jejas Sel & Adaptasi Sel)? :: ↓ protein synthesis + ↑ protein degradation melalui ubiquitin-proteasome pathway + autophagy.
-- [Metaplasia] Apa yang dimaksud dengan smoker’s bronchus pada Metaplasia (Jejas Sel & Adaptasi Sel)? :: Ciliated columnar epithelium → stratified squamous epithelium.
-- [Metaplasia] Apa yang dimaksud dengan Barrett esophagus pada Metaplasia (Jejas Sel & Adaptasi Sel)? :: Stratified squamous epithelium esofagus → intestinal-type columnar epithelium akibat chronic GERD.
-- [Metaplasia] Pada Metaplasia, apa konsekuensinya (Jejas Sel & Adaptasi Sel)? :: Sel baru lebih tahan terhadap stres, tetapi fungsi khusus jaringan dapat hilang. Persistent metaplasia dapat meningkatkan risiko dysplasia dan kanker.
-- [ATP Depletion] Apa yang dimaksud dengan Exam chain pada ATP Depletion (Jejas Sel & Adaptasi Sel)? :: ISCHEMIA → ↓ O₂ → ↓ oxidative phosphorylation → ↓ ATP → pump failure → CELL SWELLING.
-- [Reperfusion Injury] Apa yang dimaksud dengan Contoh klasik pada Reperfusion Injury (Jejas Sel & Adaptasi Sel)? :: Myocardial ischemia yang direperfusi.
-- [Necrosis vs Apoptosis] Apa yang dimaksud dengan Pengecualian penting pada Necrosis vs Apoptosis? :: Necrosis juga dapat memiliki regulated pathways seperti necroptosis.
-- [Caspases] Jelaskan executioner caspases (Jejas Sel & Adaptasi Sel). :: Memecah cytoskeleton, nuclear proteins, dan cellular substrates.
-- [Intracellular Accumulations] Apa yang dimaksud dengan Contoh penting pada Intracellular Accumulations (Jejas Sel & Adaptasi Sel)? :: Steatosis, cholesterol accumulation, protein reabsorption droplets, glycogen accumulation pada diabetes/glycogen storage diseases.
-- [Pathologic Calcification] Pada Pathologic Calcification, apa penyebabnya (Jejas Sel & Adaptasi Sel)? :: Hyperparathyroidism, bone destruction, vitamin D disorders, renal failure tertentu.
-- [Jejas Sel & Adaptasi Sel] Apa yang dimaksud dengan Metaplasia pada Jejas Sel & Adaptasi Sel? :: Reversible reprogramming menuju differentiated cell type lain
-- [Jejas Sel & Adaptasi Sel] Apa yang perlu diketahui tentang Irreversible injury pada Jejas Sel & Adaptasi Sel? :: Severe mitochondrial dysfunction + membrane damage
-- [Jejas Sel & Adaptasi Sel] Apa yang dimaksud dengan Necrosis pada Jejas Sel & Adaptasi Sel? :: Swelling + membrane rupture + inflammation
-- [Jejas Sel & Adaptasi Sel] Apa yang dimaksud dengan Apoptosis pada Jejas Sel & Adaptasi Sel? :: Shrinkage + apoptotic bodies + minimal inflammation
-- [Jejas Sel & Adaptasi Sel] Apa yang dimaksud dengan Coagulative necrosis pada Jejas Sel & Adaptasi Sel? :: Ischemia solid organs kecuali brain
-- [Jejas Sel & Adaptasi Sel] Apa yang dimaksud dengan Liquefactive necrosis pada Jejas Sel & Adaptasi Sel? :: Brain infarct + abscess
-- [Jejas Sel & Adaptasi Sel] Apa yang dimaksud dengan Fat necrosis pada Jejas Sel & Adaptasi Sel? :: Pancreatitis/trauma adipose tissue
-- [Jejas Sel & Adaptasi Sel] Apa yang perlu diingat tentang STRESS pada Jejas Sel & Adaptasi Sel? :: ADAPTATION: hypertrophy, hyperplasia, atrophy, metaplasia
-- [Jejas Sel & Adaptasi Sel] Apa yang perlu diingat tentang MILD INJURY pada Jejas Sel & Adaptasi Sel? :: Reversible: cell swelling, hydropic change, fatty change
-- [Jejas Sel & Adaptasi Sel] Apa yang perlu diketahui tentang APOPTOSIS pada Jejas Sel & Adaptasi Sel? :: Shrinkage, caspases, apoptotic bodies, minimal inflammation
-- [Adaptasi Sel — Empat Pola Utama] Sebutkan empat adaptasi klasik pada Adaptasi Sel — Empat Pola Utama. :: • Hypertrophy = peningkatan ukuran sel
-  • Hyperplasia = peningkatan jumlah sel
-  • Atrophy = penurunan ukuran sel, kadang disertai penurunan jumlah sel
-  • Metaplasia = perubahan reversibel satu tipe sel matur menjadi tipe sel matur lain yang lebih tahan terhadap stres
-- [Hypertrophy vs Hyperplasia] Sebutkan hal-hal penting tentang Pattern soal pada Hypertrophy vs Hyperplasia (Jejas Sel & Adaptasi Sel). :: • Organ membesar karena sel makin besar → hypertrophy
-  • Jaringan membesar karena jumlah sel bertambah → hyperplasia
-- [Metaplasia] Sebutkan contoh klasik pada Metaplasia (Jejas Sel & Adaptasi Sel). :: • Smoker’s bronchus: ciliated columnar epithelium → stratified squamous epithelium
-  • Barrett esophagus: stratified squamous epithelium esofagus → intestinal-type columnar epithelium akibat chronic GERD
-- [Hypoxia vs Ischemia] Sebutkan penyebab hypoxia pada Hypoxia vs Ischemia. :: • Ischemia
-  • Respiratory failure
-  • Anemia
-  • Carbon monoxide poisoning
-- [Reactive Oxygen Species (ROS)] Sebutkan ROS penting pada Reactive Oxygen Species. :: • Superoxide anion O₂•⁻
-  • Hydrogen peroxide H₂O₂
-  • Hydroxyl radical •OH
-- [Reversible Cell Injury] Sebutkan dua pola morfologi utama pada Reversible Cell Injury. :: • Cellular swelling / hydropic change
-  • Fatty change, terutama pada liver dan myocardium
-- [Hydropic Change] Sebutkan hal-hal penting tentang Light microscopy pada Hydropic Change (Jejas Sel & Adaptasi Sel). :: • Sel membesar
-  • Sitoplasma pucat
-  • Vakuola jernih kecil
-- [Irreversible Cell Injury — Point of No Return] Sebutkan dua perubahan penting yang menandai irreversible injury pada Irreversible Cell Injury — Point of No Return. :: • Ketidakmampuan membalikkan mitochondrial dysfunction
-  • Kerusakan berat membrane, terutama plasma membrane dan lysosomal membrane
-- [Pola-Pola Necrosis] Sebutkan hal-hal penting tentang Coagulative necrosis pada Pola-Pola Necrosis (Jejas Sel & Adaptasi Sel). :: • Architecture jaringan awalnya masih tampak
-  • Khas ischemic infarction solid organs selain brain
-- [Pola-Pola Necrosis] Sebutkan hal-hal penting tentang Caseous necrosis pada Pola-Pola Necrosis (Jejas Sel & Adaptasi Sel). :: • Debris granular friable seperti keju
-  • Khas tuberculosis dan beberapa granulomatous infections
-- [Pola-Pola Necrosis] Sebutkan hal-hal penting tentang Fibrinoid necrosis pada Pola-Pola Necrosis (Jejas Sel & Adaptasi Sel). :: • Bright eosinophilic deposition di dinding pembuluh
-  • Immune-mediated vascular injury atau severe hypertension tertentu
-- [Caspases] Sebutkan dua kelompok fungsional pada Caspases (Jejas Sel & Adaptasi Sel). :: • Initiator caspases: memulai cascade
-  • Executioner caspases: memecah cytoskeleton, nuclear proteins, dan cellular substrates
-- [Adaptasi Sel — Empat Pola Utama] Apa poin high-yield (pearl) tentang Adaptasi Sel — Empat Pola Utama? :: Adaptasi bukan berarti sel normal sepenuhnya. Adaptasi adalah keadaan baru yang memungkinkan sel bertahan di bawah tekanan tertentu.
-- [Hypertrophy] Apa poin high-yield (pearl) tentang Hypertrophy (Jejas Sel & Adaptasi Sel)? :: Kardiomiosit tidak merespons peningkatan beban terutama dengan hyperplasia, tetapi dengan hypertrophy.
-- [Necrosis — Perubahan Nukleus] Bagaimana cara mengingat Necrosis — Perubahan Nukleus? :: Pyknotic = packed. Karyorrhexis = cracked. Karyolysis = lost.
-- [Pathologic Calcification] Bagaimana cara mengingat Pathologic Calcification (Jejas Sel & Adaptasi Sel)? :: DYSTROPHIC = DEAD tissue, calcium serum biasanya normal. METASTATIC = METABOLIC calcium problem.
+- [Adaptasi] Apa beda hipertrofi dengan hiperplasia pada jaringan tubuh? :: Hipertrofi: sel membesar; hiperplasia: sel bertambah.
+- [Adaptasi] Bagaimana otot jantung merespons beban berlebih yang menetap? :: Terutama dengan hipertrofi.
+- [Adaptasi] Apa yang dimaksud dengan metaplasia pada suatu jaringan? :: Penggantian satu jenis sel matang, reversibel.
+- [Adaptasi] Sebutkan mekanisme utama terjadinya atrofi pada sebuah sel. :: Sintesis protein turun, degradasi dan autofagi naik.
+- [Jejas sel] Mengapa kekurangan ATP membuat sel menjadi bengkak? :: Pompa natrium-kalium gagal.
+- [Jejas sel] Apa akibat masuknya kalsium berlebih ke dalam sel? :: Mengaktifkan fosfolipase, protease, endonuklease.
+- [Jejas sel] Sebutkan target utama kerusakan oleh radikal bebas (ROS). :: Lipid, protein, dan DNA.
+- [Jejas sel] Mengapa iskemia lebih merusak daripada hipoksia saja? :: Pasokan nutrisi dan pembuangan sisa terhenti.
+- [Jejas sel] Apa tanda mikroskopik jejas yang masih reversibel itu? :: Pembengkakan hidropik dan perlemakan.

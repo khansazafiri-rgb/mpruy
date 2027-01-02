@@ -11,17 +11,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - Menjelaskan peran CBT, exposure-based therapy, SSRI/SNRI, serta keterbatasan benzodiazepine.
 - Mengidentifikasi clinical pearls dan jebakan soal yang sering muncul pada ujian.
 
-## High-Yield Core: Fear ≠ Anxiety ≠ Panic {highyield}
-
-- Fear adalah respons emosional terhadap ancaman yang dianggap segera atau nyata. Anxiety lebih berorientasi pada ancaman masa depan dan sering disertai worry, tension, hypervigilance, serta avoidance.
-
-Panic attack adalah episode mendadak berupa fear atau discomfort intens yang meningkat cepat dan disertai gejala fisik/kognitif seperti palpitasi, sesak, tremor, berkeringat, nyeri dada, pusing, parestesia, derealization, fear of losing control, atau fear of dying. Panic attack dapat terjadi pada banyak diagnosis dan bukan otomatis berarti panic disorder.
-
-Panic disorder adalah diagnosis ketika terdapat recurrent unexpected panic attacks yang diikuti kekhawatiran menetap tentang serangan berikutnya atau perubahan perilaku maladaptif terkait serangan. Karena itu, satu panic attack setelah melihat ular pada specific phobia tidak sama dengan panic disorder.
-
-> [!klinis] Clinical pearl
-> Tanyakan “Apakah serangannya muncul tiba-tiba tanpa pemicu yang jelas?” dan “Apa yang berubah dalam hidup Anda setelah serangan itu?”
-
 ## Spektrum Anxiety Or Fear-Related Disorders
 
 Dalam ICD-11, anxiety or fear-related disorders mencakup antara lain GAD, panic disorder, agoraphobia, specific phobia, social anxiety disorder, separation anxiety disorder, selective mutism, serta kategori specified/unspecified.
@@ -35,6 +24,10 @@ Cara berpikir praktis:
 - Jika masalah utama adalah banyak kekhawatiran sehari-hari yang sulit dikontrol → pikirkan GAD.
 - Jika takut utama adalah dinilai negatif atau dipermalukan → pikirkan social anxiety disorder.
 - Jika takut utama adalah sulit melarikan diri/mendapat pertolongan bila gejala muncul → pikirkan agoraphobia.
+
+```visual
+{"jenis":"pasangan","judul":"Cocokkan gangguan cemas","pasangan":[{"a":"Gangguan panik","b":"Serangan berulang tak terduga"},{"a":"Agorafobia","b":"Takut tempat yang sulit keluar atau sulit mendapat bantuan"},{"a":"Cemas sosial","b":"Takut dinilai orang lain"},{"a":"GAD","b":"Khawatir berlebihan tentang banyak hal"},{"a":"Fobia spesifik","b":"Takut pada satu objek atau situasi"}]}
+```
 
 ## Panic Attack: Apa yang Sebenarnya Terjadi?
 
@@ -56,6 +49,10 @@ Gejala yang sering:
 - Fear of dying.
 
 Panic attack mencapai intensitas tinggi dalam waktu singkat. Namun, diagnosis psikiatri tidak boleh dibuat hanya karena ECG awal normal jika red flags medis masih ada.
+
+```visual
+{"jenis":"alur","judul":"Lingkaran serangan panik","langkah":[{"t":"Sensasi tubuh muncul","nada":"info"},{"t":"Ditafsirkan sebagai bahaya","nada":"warn"},{"t":"Takut meningkat, adrenalin naik","nada":"bad"},{"t":"Sensasi makin kuat","d":"Kembali ke awal","nada":"bad"}]}
+```
 
 ## Panic Disorder
 
@@ -225,6 +222,9 @@ Red flags:
 
 > [!klinis] Clinical pearl
 > “panic-like” tidak berarti “benign”.
+
+> [!warning] Singkirkan penyebab medis
+> - Nyeri dada dan berdebar pertama kali: periksa jantung, tiroid, gula, dan zat
 
 ## Pemeriksaan Penunjang
 
@@ -426,21 +426,6 @@ Sebelum menyebut treatment-resistant:
 
 Evidence untuk strategi setelah first-line failure lebih terbatas dan heterogen. Switching, combining evidence-based psychotherapy with pharmacotherapy, atau specialist referral sering lebih rasional daripada polypharmacy acak.
 
-## Jebakan Soal & Clinical Pearls {highyield}
-
-1. Panic attack ≠ panic disorder.
-2. Panic disorder tidak harus disertai agoraphobia.
-3. Agoraphobia ≠ hanya takut ruang terbuka.
-4. Social anxiety ≠ introversion.
-5. Specific phobia → exposure adalah core treatment.
-6. GAD → worry mengenai banyak domain dan sulit dikontrol.
-7. Panic-like symptoms tetap harus dinilai untuk medical causes.
-8. Benzodiazepine bekerja cepat, tetapi bukan first-line long-term.
-9. SSRI/SNRI benefit membutuhkan waktu; early activation dapat terjadi.
-10. CBT bukan sekadar “memberi nasihat positif”; exposure dan behavioral learning adalah komponen inti.
-11. Hindari repeated unnecessary investigations yang menjadi reassurance cycle pada pasien tanpa red flags.
-12. Selalu cari depression, bipolarity, substance use, dan suicide risk.
-
 ## Algoritme Rapid Review
 
 Pasien dengan “cemas”
@@ -496,56 +481,39 @@ Monitor response, function, adherence, adverse effects, relapse.
 - Cari depression, bipolarity, substance use, dan suicide risk.
 - Target terapi adalah pemulihan fungsi dan berkurangnya avoidance, bukan menghilangkan semua anxiety normal.
 
+## High-Yield Core: Fear ≠ Anxiety ≠ Panic {highyield}
+
+- Fear adalah respons emosional terhadap ancaman yang dianggap segera atau nyata. Anxiety lebih berorientasi pada ancaman masa depan dan sering disertai worry, tension, hypervigilance, serta avoidance.
+
+Panic attack adalah episode mendadak berupa fear atau discomfort intens yang meningkat cepat dan disertai gejala fisik/kognitif seperti palpitasi, sesak, tremor, berkeringat, nyeri dada, pusing, parestesia, derealization, fear of losing control, atau fear of dying. Panic attack dapat terjadi pada banyak diagnosis dan bukan otomatis berarti panic disorder.
+
+Panic disorder adalah diagnosis ketika terdapat recurrent unexpected panic attacks yang diikuti kekhawatiran menetap tentang serangan berikutnya atau perubahan perilaku maladaptif terkait serangan. Karena itu, satu panic attack setelah melihat ular pada specific phobia tidak sama dengan panic disorder.
+
+> [!klinis] Clinical pearl
+> Tanyakan “Apakah serangannya muncul tiba-tiba tanpa pemicu yang jelas?” dan “Apa yang berubah dalam hidup Anda setelah serangan itu?”
+
+## Jebakan Soal & Clinical Pearls {highyield}
+
+1. Panic attack ≠ panic disorder.
+2. Panic disorder tidak harus disertai agoraphobia.
+3. Agoraphobia ≠ hanya takut ruang terbuka.
+4. Social anxiety ≠ introversion.
+5. Specific phobia → exposure adalah core treatment.
+6. GAD → worry mengenai banyak domain dan sulit dikontrol.
+7. Panic-like symptoms tetap harus dinilai untuk medical causes.
+8. Benzodiazepine bekerja cepat, tetapi bukan first-line long-term.
+9. SSRI/SNRI benefit membutuhkan waktu; early activation dapat terjadi.
+10. CBT bukan sekadar “memberi nasihat positif”; exposure dan behavioral learning adalah komponen inti.
+11. Hindari repeated unnecessary investigations yang menjadi reassurance cycle pada pasien tanpa red flags.
+12. Selalu cari depression, bipolarity, substance use, dan suicide risk.
+
 ## Flashcard {kartu}
 
-- [Special Populations] Apa yang dimaksud dengan Pregnancy/postpartum pada Special Populations (Gangguan Cemas: Fobia, Panik, GAD)? :: Pertimbangkan risiko untreated illness vs treatment exposure. Keputusan obat individualized; prioritaskan non-pharmacologic therapy bila sesuai dan konsultasikan bila kasus kompleks.
-- [Special Populations] Apa yang dimaksud dengan Older adults pada Special Populations (Gangguan Cemas: Fobia, Panik, GAD)? :: Lebih hati-hati terhadap benzodiazepine karena falls, cognitive impairment, dan interaction.
-- [Special Populations] Apa yang dimaksud dengan Children/adolescents pada Special Populations (Gangguan Cemas: Fobia, Panik, GAD)? :: Presentasi dapat berbeda; school avoidance, somatic complaints, irritability, dan family involvement penting. Gunakan developmental context.
-- [Gangguan Cemas: Fobia, Panik, GAD] Apa yang dimaksud dengan Fear pada Gangguan Cemas: Fobia, Panik, GAD? :: Respons emosional terhadap ancaman yang dianggap segera atau nyata. Anxiety lebih berorientasi pada ancaman masa depan dan sering disertai worry, tension, hypervigilance, serta avoidance
-- [Gangguan Cemas: Fobia, Panik, GAD] Apa yang dimaksud dengan Panic attack pada Gangguan Cemas: Fobia, Panik, GAD? :: Episode mendadak berupa fear atau discomfort intens yang meningkat cepat dan disertai gejala fisik/kognitif seperti palpitasi, sesak, tremor, berkeringat, nyeri dada, pusing, parestesia, derealization, fear of losing control, atau fear of dying. Panic attack dapat terjadi pada banyak diagnosis dan bukan otomatis berarti panic disorder
-- [Gangguan Cemas: Fobia, Panik, GAD] Apa yang dimaksud dengan Panic disorder pada Gangguan Cemas: Fobia, Panik, GAD? :: Diagnosis ketika terdapat recurrent unexpected panic attacks yang diikuti kekhawatiran menetap tentang serangan berikutnya atau perubahan perilaku maladaptif terkait serangan. Karena itu, satu panic attack setelah melihat ular pada specific phobia tidak sama dengan panic disorder
-- [Gangguan Cemas: Fobia, Panik, GAD] Apa yang perlu diingat tentang Specific phobia pada Gangguan Cemas: Fobia, Panik, GAD? :: Exposure adalah core treatment
-- [Gangguan Cemas: Fobia, Panik, GAD] Apa yang perlu diingat tentang GAD pada Gangguan Cemas: Fobia, Panik, GAD? :: Worry mengenai banyak domain dan sulit dikontrol
-- [Panic Disorder] Sebutkan hal-hal penting tentang Core picture pada Panic Disorder (Gangguan Cemas: Fobia, Panik, GAD). :: • Recurrent panic attacks yang tidak selalu dapat diprediksi
-  • Setidaknya sebagian serangan bersifat unexpected
-  • Setelah serangan muncul persistent concern tentang serangan berikutnya/konsekuensinya atau maladaptive behavior change, misalnya menghindari olahraga karena takut palpitasi
-- [Agoraphobia] Sebutkan situasi klasik pada Agoraphobia (Gangguan Cemas: Fobia, Panik, GAD). :: • Transportasi umum
-  • Ruang terbuka
-  • Tempat tertutup seperti toko/bioskop
-  • Antrean atau kerumunan
-  • Berada di luar rumah sendirian
-- [Generalized Anxiety Disorder (GAD)] Sebutkan contoh worry pada Generalized Anxiety Disorder. :: • Akademik/pekerjaan
-  • Keuangan
-  • Kesehatan
-  • Keselamatan keluarga
-  • Hal-hal kecil sehari-hari
-- [Neurobiologi dan Model Belajar] Sebutkan hal-hal penting tentang Model modern pada Neurobiologi dan Model Belajar (Gangguan Cemas: Fobia, Panik, GAD). :: • Hyper-responsivity pada fear/threat circuitry, termasuk amygdala dan salience-related networks
-  • Regulasi prefrontal terhadap threat processing
-  • Neurotransmitter systems seperti serotonin, norepinephrine, GABA, dan glutamate
-  • Genetic vulnerability dan temperament
-  • Conditioning dan observational learning
-  • Cognitive bias terhadap ancaman
-  • Avoidance yang diperkuat melalui negative reinforcement
-- [Terapi Menurut Diagnosis] Sebutkan hal-hal penting tentang Panic disorder pada Terapi Menurut Diagnosis (Gangguan Cemas: Fobia, Panik, GAD). :: • CBT dengan interoceptive exposure
-  • SSRI/SNRI
-  • Hindari ketergantungan pada benzodiazepine
-- [Terapi Menurut Diagnosis] Sebutkan hal-hal penting tentang Social anxiety disorder pada Terapi Menurut Diagnosis. :: • Individual CBT dengan exposure/cognitive work
-  • SSRI/SNRI bila farmakoterapi dipilih
-  • Performance anxiety tertentu dapat memiliki pendekatan berbeda, tetapi jangan menggeneralisasi propranolol sebagai terapi utama semua social anxiety
-- [Terapi Menurut Diagnosis] Sebutkan hal-hal penting tentang Specific phobia pada Terapi Menurut Diagnosis (Gangguan Cemas: Fobia, Panik, GAD). :: • Exposure therapy adalah core treatment
-  • Farmakoterapi rutin bukan first-line
-- [Suicide Risk & Kapan Perlu Urgent Care] Sebutkan hal-hal penting tentang Tanyakan langsung pada Suicide Risk & Kapan Perlu Urgent Care (Gangguan Cemas: Fobia, Panik, GAD). :: • Passive death wish
-  • Suicidal ideation
-  • Plan
-  • Intent
-  • Access to means
-  • Previous attempt
-  • Protective factors
-- [Suicide Risk & Kapan Perlu Urgent Care] Sebutkan hal-hal penting tentang Urgent psychiatric/medical evaluation bila pada Suicide Risk & Kapan Perlu Urgent Care. :: • Active suicidal intent/plan
-  • Severe agitation atau inability to maintain safety
-  • Intoxication/withdrawal
-  • Psychosis/mania
-  • Medical red flags
-  • Inability to eat/drink/care for self karena avoidance ekstrem
-- [High-Yield Core: Fear ≠ Anxiety ≠ Panic] Apa korelasi klinis dari High-Yield Core: Fear ≠ Anxiety ≠ Panic? :: Tanyakan “Apakah serangannya muncul tiba-tiba tanpa pemicu yang jelas?” dan “Apa yang berubah dalam hidup Anda setelah serangan itu?”
-- [Medical Mimics & Red Flags] Apa korelasi klinis dari Medical Mimics & Red Flags? :: “panic-like” tidak berarti “benign”.
+- [Konsep] Apa beda rasa takut dengan kecemasan pada seseorang? :: Takut terhadap ancaman nyata; cemas antisipatif.
+- [Konsep] Sebutkan gejala khas pada suatu serangan panik mendadak. :: Palpitasi, sesak, tremor, takut mati.
+- [Gangguan] Apa ciri khas pada diagnosis gangguan panik itu? :: Serangan berulang tak terduga disertai cemas antisipasi.
+- [Gangguan] Apa ciri utama gangguan cemas menyeluruh (GAD) itu? :: Khawatir berlebihan banyak hal, menetap berbulan-bulan.
+- [Gangguan] Apa ciri khas pada keadaan agorafobia seorang pasien? :: Takut situasi sulit keluar atau ditolong.
+- [Gangguan] Apa terapi psikologis utama pada gangguan jenis cemas? :: Terapi kognitif perilaku (CBT).
+- [Gangguan] Obat apa pilihan jangka panjang pada gangguan cemas? :: SSRI atau SNRI.
+- [Gangguan] Mengapa benzodiazepin hanya dipakai dalam jangka pendek? :: Risiko ketergantungan.

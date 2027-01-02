@@ -61,9 +61,9 @@ Contoh klasik:
 
 Jadi penyakitnya hanya sekitar 1/10.000, tetapi carrier sekitar 1/50.
 
-## High-Yield Shortcut {highyield}
-
-- Untuk alel recessive yang sangat jarang, p ≈ 1 sehingga carrier frequency ≈ 2q.
+```visual
+{"jenis":"kalkulator","judul":"Hardy-Weinberg untuk penyakit resesif","input":[{"k":"n","l":"Satu penderita per berapa orang","v":2500}],"langkah":[{"k":"q","l":"Frekuensi alel penyakit (q)","f":"Math.pow(1/n, 0.5)"},{"k":"p","l":"Frekuensi alel normal (p)","f":"1-q"},{"k":"h","l":"Frekuensi pembawa (2pq)","f":"2*p*q"}],"hasil":{"l":"Kira-kira satu pembawa per","f":"1/h","u":"orang","catatan":"Berlaku bila syarat keseimbangan Hardy-Weinberg terpenuhi."},"contoh":[{"nama":"1 per 10000","nilai":{"n":10000}},{"nama":"1 per 400","nilai":{"n":400}}]}
+```
 
 ## X-Linked dan Population Frequency
 
@@ -225,6 +225,10 @@ Indikasi umum:
 
 ![Pedigree sebagai alat utama genetic counseling untuk memetakan affected, unaffected, dan hubungan keluarga](https://lh3.googleusercontent.com/d/1qw4n4oQnLH_i4Bk8OFIcfQMl_nr_g8Ni)
 
+```visual
+{"jenis":"alur","judul":"Langkah konseling genetik","langkah":[{"t":"Pastikan diagnosis","nada":"info"},{"t":"Susun silsilah tiga generasi","nada":"info"},{"t":"Hitung risiko berulang","nada":"warn"},{"t":"Jelaskan pilihan tanpa mengarahkan","nada":"good"},{"t":"Dukung dan tindak lanjuti","nada":"good"}]}
+```
+
 ## Pedigree dalam Konseling Genetik
 
 Pedigree membantu:
@@ -337,6 +341,10 @@ SCREEN NEGATIVE ≠ RISK ZERO.
 >
 > - Pada kondisi sangat jarang, false positive dapat tetap menjadi masalah meski specificity tinggi.
 > - Family history kuat menaikkan pre-test probability dan dapat mengubah interpretasi hasil.
+
+```visual
+{"jenis":"kalkulator","judul":"Nilai duga positif skrining","input":[{"k":"s","l":"Sensitivitas","v":99,"u":"%"},{"k":"p","l":"Spesifisitas","v":99,"u":"%"},{"k":"v","l":"Prevalensi","v":0.1,"u":"%"}],"langkah":[{"k":"tp","l":"Positif benar per 100.000","f":"v*1000*s/100"},{"k":"fp","l":"Positif palsu per 100.000","f":"(100000-v*1000)*(100-p)/100"}],"hasil":{"l":"Nilai duga positif","f":"tp/(tp+fp)*100","u":"%","catatan":"Pada penyakit langka, hasil skrining positif sering masih palsu: konfirmasi."},"contoh":[{"nama":"Penyakit lebih sering","nilai":{"v":2}},{"nama":"Sangat langka","nilai":{"v":0.01}}]}
+```
 
 ## Variant Classification dan Konseling
 
@@ -463,6 +471,21 @@ per pregnancy.
 - Jangan langsung menyatakan penyebab penyakit.
 - Evaluasi segregation, phenotype fit, database/evidence, dan kemungkinan reclassification.
 
+## Tambahan: Prinsip Konseling yang Sering Diuji
+
+- **Skrining bukan diagnosis**: cfDNA atau skrining bayi positif harus dikonfirmasi.
+- **VUS** tidak dipakai sebagai satu-satunya dasar keputusan medis atau tes prediktif keluarga.
+- **Tes prediktif pada anak** untuk penyakit onset dewasa tanpa tindakan pencegahan di masa kanak ditunda sampai anak dapat memutuskan sendiri.
+- Tes pembawa negatif **menurunkan** risiko, tidak menghilangkannya (*residual risk*).
+- **PGT-M**: embrio hasil fertilisasi in vitro diperiksa untuk penyakit monogenik sebelum ditanam.
+- **Efek Wahlund**: penggabungan subpopulasi dengan frekuensi alel berbeda membuat heterozigot tampak lebih sedikit.
+- **Stratifikasi populasi** dapat menimbulkan asosiasi semu pada studi kasus-kontrol.
+- Penyakit **mitokondria**: keparahan antar anak bervariasi karena **heteroplasmi**.
+
+## High-Yield Shortcut {highyield}
+
+- Untuk alel recessive yang sangat jarang, p ≈ 1 sehingga carrier frequency ≈ 2q.
+
 ## High-Yield Traps {highyield}
 
 - q ≠ q².
@@ -495,68 +518,19 @@ per pregnancy.
 
 ## Flashcard {kartu}
 
-- [Bayesian Thinking dalam Genetika] Apa yang dimaksud dengan Kerangka dasar pada Bayesian Thinking dalam Genetika? :: Posterior risk ∝ Prior risk × Evidence dari hasil tes/family history.
-- [Genetika Populasi & Konseling Genetik] Apa yang dimaksud dengan Hardy–Weinberg pada Genetika Populasi & Konseling Genetik? :: Model populasi, bukan hukum bahwa semua populasi selalu equilibrium
-- [Genetika Populasi & Konseling Genetik] Apa yang dimaksud dengan Heritability pada Genetika Populasi & Konseling Genetik? :: Parameter populasi, bukan persentase penyebab penyakit pada individu
-- [Genetika Populasi & Konseling Genetik] Apa yang dimaksud dengan Drift pada Genetika Populasi & Konseling Genetik? :: Perubahan acak; founder effect dan bottleneck adalah bentuk drift
-- [Genetika Populasi & Konseling Genetik] Apa yang dimaksud dengan Genetic counseling pada Genetika Populasi & Konseling Genetik? :: Phenotype + pedigree + inheritance + risk + testing + patient values
-- [Hardy–Weinberg Equilibrium] Sebutkan hal-hal penting tentang Asumsi ideal HWE pada Hardy–Weinberg Equilibrium (Genetika Populasi & Konseling Genetik). :: • Population size sangat besar → genetic drift minimal
-  • Random mating
-  • Tidak ada migration/gene flow bermakna
-  • Tidak ada mutation bermakna
-  • Tidak ada natural selection yang membedakan fitness genotype
-- [Hardy–Weinberg Equilibrium] Sebutkan interpretasi grafik pada Hardy–Weinberg Equilibrium (Genetika Populasi & Konseling Genetik). :: • Saat q rendah, q² jauh lebih kecil daripada q
-  • Heterozygote 2pq mencapai maksimum ketika p dan q mendekati 0,5
-  • Untuk penyakit autosomal recessive langka, jumlah carrier biasanya jauh lebih besar daripada jumlah affected
-- [Menghitung Carrier Frequency pada Autosomal Recessive] Sebutkan contoh klasik pada Menghitung Carrier Frequency pada Autosomal Recessive. :: • Penyakit AR terjadi pada 1 dari 10.000 individu
-  • Q² = 1/10.000 = 0,0001
-  • Q = 0,01 = 1/100
-  • P ≈ 0,99
-  • 2pq ≈ 2 × 0,99 × 0,01 ≈ 0,0198 ≈ 1/50
-- [Founder Effect dan Population Bottleneck] Sebutkan hal-hal penting tentang Founder effect pada Founder Effect dan Population Bottleneck (Genetika Populasi & Konseling Genetik). :: • Populasi baru dibentuk oleh sedikit individu dari populasi asal
-  • Alel yang kebetulan dibawa founders dapat menjadi jauh lebih sering daripada di populasi asal
-- [Nonrandom Mating, Consanguinity, dan Inbreeding] Sebutkan hal-hal penting tentang Inbreeding coefficient (F) pada Nonrandom Mating, Consanguinity, dan Inbreeding. :: • Menggambarkan probabilitas dua alel pada suatu locus identik karena berasal dari ancestor yang sama (identical by descent)
-  • Semakin dekat hubungan biologis orang tua, semakin tinggi F keturunannya
-- [Polygenic dan Multifactorial Inheritance] Sebutkan hal-hal penting tentang Threshold model pada Polygenic dan Multifactorial Inheritance (Genetika Populasi & Konseling Genetik). :: • Liability adalah kecenderungan total dari faktor genetik + lingkungan
-  • Penyakit muncul ketika liability melewati threshold tertentu
-  • Risiko recurrence biasanya lebih tinggi bila: lebih banyak anggota keluarga affected,; phenotype pada proband lebih berat,; hubungan kerabat lebih dekat,; penyakit terjadi pada sex yang lebih jarang terkena untuk trait tertentu
-- [Genetic Counseling — Tujuan Utama] Sebutkan hal-hal penting tentang Genetic counseling bertujuan membantu individu/keluarga pada Genetic Counseling — Tujuan Utama. :: • Memahami diagnosis atau kemungkinan diagnosis genetik
-  • Memahami pola inheritance
-  • Memperkirakan recurrence risk
-  • Memahami pilihan testing
-  • Memahami potensi hasil dan keterbatasan tes
-  • Membuat keputusan yang sesuai nilai dan preferensi mereka
-  • Mempersiapkan dampak medis, reproduktif, dan psikososial
-- [Genetic Counseling — Tujuan Utama] Sebutkan prinsip inti pada Genetic Counseling — Tujuan Utama. :: • Autonomy
-  • Informed consent
-  • Confidentiality
-  • Nondirectiveness
-  • Respect terhadap nilai pasien
-  • Komunikasi risiko yang jelas
-  • Dukungan psikososial
-- [Pedigree dalam Konseling Genetik] Sebutkan informasi penting pada pedigree pada Pedigree dalam Konseling Genetik. :: • Sex
-  • Affected/unaffected
-  • Usia sekarang atau usia meninggal
-  • Diagnosis spesifik
-  • Age at diagnosis
-  • Hasil tes genetik bila ada
-  • Pregnancy loss
-  • Consanguinity
-  • Ancestry yang relevan terhadap diagnosis tertentu
-- [Recurrence Risk: Empiric vs Mendelian] Sebutkan hal-hal penting tentang Mendelian risk pada Recurrence Risk: Empiric vs Mendelian (Genetika Populasi & Konseling Genetik). :: • Dihitung dari genotype dan pola inheritance
-  • Contoh carrier AR × carrier AR → 25% affected per pregnancy
-- [Recurrence Risk: Empiric vs Mendelian] Sebutkan hal-hal penting tentang Empiric risk pada Recurrence Risk: Empiric vs Mendelian (Genetika Populasi & Konseling Genetik). :: • Dipakai bila mekanisme tidak sederhana atau genotype belum diketahui
-  • Berdasarkan data observasi populasi/family studies
-- [Bayesian Thinking dalam Genetika] Sebutkan contoh konsep pada Bayesian Thinking dalam Genetika. :: • Seseorang punya prior carrier risk dari pedigree
-  • Tes carrier negatif menurunkan risiko, tetapi tidak selalu menjadi nol karena tes mungkin tidak mendeteksi seluruh pathogenic variant
-  • Residual risk bergantung pada detection rate tes dan prior probability
-- [Big Picture: dari Individu ke Populasi] Apa jebakan yang sering muncul pada soal tentang Genetika Populasi & Konseling Genetik? :: Population frequency ≠ individual risk secara otomatis. Family history dapat menaikkan atau menurunkan prior probability seseorang dibanding angka populasi umum. Genetic test tidak berdiri sendiri: hasil harus dibaca bersama phenotype, pedigree, dan jenis tes yang digunakan.
-- [Istilah Dasar Population Genetics] Apa poin high-yield (pearl) tentang Istilah Dasar Population Genetics? :: Frekuensi alel dan frekuensi genotype adalah konsep berbeda. Jangan menyamakan q dengan q².
-- [Founder Effect dan Population Bottleneck] Apa jebakan yang sering muncul pada soal tentang Founder Effect dan Population Bottleneck? :: Founder effect dan bottleneck adalah bentuk genetic drift. Keduanya tidak membutuhkan keuntungan biologis alel tertentu.
-- [Nonrandom Mating, Consanguinity, dan Inbreeding] Apa jebakan yang sering muncul pada soal tentang Nonrandom Mating, Consanguinity, dan Inbreeding? :: Consanguinity tidak membuat alel recessive baru; ia meningkatkan kemungkinan dua copy alel recessive yang sudah ada bertemu pada anak.
-- [Linkage Disequilibrium] Apa jebakan yang sering muncul pada soal tentang Linkage Disequilibrium (Genetika Populasi & Konseling Genetik)? :: Association ≠ causation. SNP yang berasosiasi dengan penyakit belum tentu merupakan variant kausal.
-- [Recurrence Risk: Empiric vs Mendelian] Apa jebakan yang sering muncul pada soal tentang Recurrence Risk: Empiric vs Mendelian? :: Setiap pregnancy merupakan event independen. Jika pasangan carrier AR sudah punya satu anak affected, risiko anak berikutnya tetap 25%, bukan “sudah terpakai”.
-- [Bayesian Thinking dalam Genetika] Apa jebakan yang sering muncul pada soal tentang Bayesian Thinking dalam Genetika? :: “Negative test” tidak selalu berarti “bukan carrier”.
-- [Sensitivity, Specificity, PPV, NPV dalam Genetic Screening] Apa jebakan yang sering muncul pada soal tentang Sensitivity, Specificity, PPV, NPV dalam Genetic Screening? :: PPV dan NPV dipengaruhi prevalence/pre-test probability. Pada kondisi sangat jarang, false positive dapat tetap menjadi masalah meski specificity tinggi. Family history kuat menaikkan pre-test probability dan dapat mengubah interpretasi hasil.
-- [Variant Classification dan Konseling] Apa jebakan yang sering muncul pada soal tentang Variant Classification dan Konseling? :: VUS ≠ diagnosis molekuler definitif.
-- [Cascade Testing] Apa jebakan yang sering muncul pada soal tentang Cascade Testing (Genetika Populasi & Konseling Genetik)? :: Targeted familial variant testing biasanya berbeda dari mengulang seluruh panel pada setiap anggota keluarga.
+- [Genetika populasi] Apa rumus keseimbangan Hardy-Weinberg untuk dua alel? :: p² + 2pq + q² = 1, dengan p + q = 1.
+- [Genetika populasi] Berapa frekuensi pembawa bila penyakit resesif 1:10.000? :: Sekitar 1 dari 50.
+- [Genetika populasi] Bagaimana menaksir frekuensi pembawa alel sangat jarang? :: Kira-kira 2q.
+- [Genetika populasi] Sebutkan syarat keseimbangan Hardy-Weinberg pada suatu populasi. :: Populasi besar, kawin acak, tanpa mutasi, migrasi, seleksi.
+- [Genetika populasi] Apa yang dimaksud dengan efek pendiri populasi? :: Frekuensi alel khas karena pendiri sedikit.
+- [Genetika populasi] Apa yang dimaksud dengan efek leher botol? :: Populasi menyusut drastis sehingga alel berubah acak.
+- [Genetika populasi] Apa dampak perkawinan kerabat terhadap frekuensi genotipe? :: Homozigot meningkat, heterozigot menurun.
+- [Genetika populasi] Mengapa alel HbS bertahan di daerah endemik malaria? :: Keuntungan selektif pada heterozigot.
+- [Genetika populasi] Apa yang dimaksud dengan linkage disequilibrium itu? :: Alel dua lokus muncul bersama melebihi acak.
+- [Konseling] Sebutkan prinsip utama dalam sebuah konseling genetik. :: Informasi seimbang, non-direktif, menghormati otonomi pasien.
+- [Konseling] Apa yang dilakukan bila hasil tes berupa VUS? :: Tidak dipakai sebagai dasar keputusan sendirian.
+- [Konseling] Apa yang dimaksud dengan cascade testing keluarga? :: Tes terarah pada kerabat untuk varian yang ditemukan.
+- [Konseling] Kapan tes prediktif pada anak sebaiknya ditunda? :: Bila onset dewasa tanpa manfaat medis saat anak.
+- [Konseling] Apa beda uji skrining dengan uji diagnostik? :: Skrining menaksir risiko; diagnostik memastikan.
+- [Konseling] Apa kepanjangan dan kegunaan pemeriksaan PGT-M itu? :: Tes genetik praimplantasi untuk penyakit monogenik.
+- [Konseling] Dari mana risiko kambuh kelainan multifaktorial diperkirakan? :: Data empiris.

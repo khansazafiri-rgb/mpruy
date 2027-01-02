@@ -30,11 +30,17 @@ Landmark yang harus dikenali:
 > [!klinis] Clinical anchor
 > Dinding medial dan floor orbita relatif tipis. Blow-out fracture pada floor orbita dapat menjebak m. rectus inferior dan menyebabkan diplopia, terutama saat melihat ke atas.
 
+![Bola mata di dalam orbita beserta otot dan konjungtiva.](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/1411_Eye_in_The_Orbit.jpg/960px-1411_Eye_in_The_Orbit.jpg "1411 Eye in The Orbit, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Bulbus Oculi: Tiga Tunica
 
 ![Sagittal view bulbus oculi.](https://lh3.googleusercontent.com/d/1faTSKnh_D7zDgXiZmVFCccK6NQkqlPcg "National Eye Institute/NIH, public domain, via Wikimedia Commons")
 
 Bulbus oculi memiliki tiga lapisan utama.
+
+![Potongan bola mata: tiga tunika, lensa, dan rongga-rongganya.](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/1413_Structure_of_the_Eye.jpg/960px-1413_Structure_of_the_Eye.jpg "1413 Structure of the Eye, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+![Lapisan retina: sel batang, kerucut, bipolar, dan ganglion.](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/1414_Rods_and_Cones.jpg/960px-1414_Rods_and_Cones.jpg "1414 Rods and Cones, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ### Tunica fibrosa
 
@@ -69,6 +75,8 @@ Aqueous humor diproduksi oleh processus ciliares, mengalir dari camera posterior
 
 Lens terletak posterior terhadap iris dan digantung oleh fibrae zonulares pada corpus ciliare. Kontraksi m. ciliaris mengurangi tegangan zonular sehingga lens menjadi lebih cembung untuk melihat dekat. Corpus vitreum mengisi bagian terbesar rongga posterior lens dan membantu mempertahankan bentuk bulbus.
 
+![Sudut iridokornea: trabekula dan sinus venosus sclerae.](https://upload.wikimedia.org/wikipedia/commons/5/55/Gray883.png "Gray883, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Otot Ekstraokular dan Arah Gerak Bola Mata
 
 ![Otot ekstraokular dan hubungan dengan trochlea serta annulus of Zinn.](https://lh3.googleusercontent.com/d/1g0dwGqW2b5VFk5D5snFA2BtoTnA40Tdl "Wikimedia Commons, open license")
@@ -96,6 +104,10 @@ Clinical localization:
 - palsy CN IV → kesulitan depresi mata saat adducted, keluhan sering saat turun tangga;
 - palsy CN III → ptosis, mata ‘down and out’, dan dapat disertai mydriasis bila serabut parasimpatik terkena.
 
+```visual
+{"jenis":"pasangan","judul":"Otot bola mata dan sarafnya","pasangan":[{"a":"Rektus lateralis","b":"Nervus VI"},{"a":"Oblik superior","b":"Nervus IV"},{"a":"Rektus medialis, superior, inferior, oblik inferior","b":"Nervus III"}]}
+```
+
 ## Pupil, Iris, dan Autonomic Control
 
 M. sphincter pupillae menyebabkan miosis dan dipersarafi parasimpatik dari Edinger–Westphal → CN III → ganglion ciliare → short ciliary nerves. M. dilator pupillae menyebabkan mydriasis melalui serabut simpatik yang berasal dari cervical sympathetic pathway dan mencapai mata melalui long/short ciliary routes.
@@ -108,6 +120,8 @@ Glandula lacrimalis terletak superolateral di orbita. Air mata menyebar di permu
 
 Hubungan ini menjelaskan mengapa menangis dapat menyebabkan cairan keluar melalui hidung dan mengapa obstruksi ductus nasolacrimalis menyebabkan epiphora.
 
+![Kelenjar lakrimal dan jalur drainase air mata.](https://upload.wikimedia.org/wikipedia/commons/c/cf/Gray896.png "Gray896, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Nervus Opticus dan Jalur Visual Dasar
 
 Axon ganglion cell retina membentuk nervus opticus. Kedua nervi optici bertemu pada chiasma opticum. Serabut dari hemiretina nasal menyilang, sedangkan serabut temporal tetap ipsilateral. Setelah chiasma, tractus opticus membawa informasi dari contralateral visual field menuju terutama corpus geniculatum laterale, lalu optic radiation ke visual cortex di lobus occipitalis.
@@ -118,6 +132,8 @@ Pola lesi high-yield:
 - lesi chiasma tengah → bitemporal hemianopia;
 - lesi tractus opticus/optic radiation/cortex → contralateral homonymous visual field defect.
 
+![Jalur visual: serabut nasal menyilang di chiasma.](https://upload.wikimedia.org/wikipedia/commons/c/c0/Gray722.png "Gray722, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Telinga Luar
 
 ![Anatomi telinga luar, tengah, dan dalam.](https://lh3.googleusercontent.com/d/1_249AiWmboaRZdClf091TRn2nHerRuNj "OpenStax, CC BY 4.0, via Wikimedia Commons")
@@ -127,6 +143,8 @@ Auris externa terdiri atas auricula dan meatus acusticus externus hingga membran
 Bagian lateral meatus memiliki kerangka kartilago, sedangkan bagian medial berada dalam os temporale. Kulit di bagian lateral mengandung rambut dan glandula ceruminosa.
 
 Membrana tympanica memisahkan telinga luar dan tengah. Manubrium mallei melekat pada permukaan medial membran. Secara klinis membran sering dibagi menjadi kuadran; prosedur drainase telinga tengah mempertimbangkan posisi ossicles dan chorda tympani.
+
+![Potongan telinga luar, tengah, dan tuba auditiva.](https://upload.wikimedia.org/wikipedia/commons/2/29/Gray907.png "Gray907, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Telinga Tengah dan Ossicula Auditus
 
@@ -142,11 +160,15 @@ Dua otot kecil:
 > [!klinis] Clinical anchor
 > Paralisis m. stapedius pada lesi CN VII dapat menyebabkan hyperacusis.
 
+![Stapes: caput, crus, dan basis.](https://upload.wikimedia.org/wikipedia/commons/c/c1/Gray918.png "Gray918, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Tuba Auditiva dan Hubungan Nasopharynx
 
 Tuba pharyngotympanica menghubungkan cavitas tympani dengan nasopharynx dan membantu menyamakan tekanan di kedua sisi membrana tympanica. Pada anak, orientasinya lebih pendek dan lebih horizontal sehingga infeksi nasopharynx lebih mudah mencapai telinga tengah.
 
 Bagian lateral tuba terutama bertulang dan bagian medial lebih kartilaginosa. Pembukaan tuba berada pada dinding lateral nasopharynx.
+
+![Tuba auditiva dari kavum timpani ke nasofaring.](https://upload.wikimedia.org/wikipedia/commons/b/b9/Gray915.png "Gray915, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Telinga Dalam: Bony dan Membranous Labyrinth
 
@@ -160,6 +182,8 @@ Komponen sensorik utama:
 
 Nervus vestibulocochlearis (CN VIII) memiliki divisi cochlear dan vestibular dan memasuki cranium melalui meatus acusticus internus bersama CN VII.
 
+![Labirin tulang: vestibulum, kanalis semisirkularis, dan cochlea.](https://upload.wikimedia.org/wikipedia/commons/2/22/Gray920.png "Gray920, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Cochlea dan Organ of Corti
 
 Cochlea berputar mengelilingi modiolus. Secara konseptual terdapat scala vestibuli dan scala tympani yang berisi perilymph serta scala media/cochlear duct yang berisi endolymph.
@@ -170,6 +194,14 @@ Fenestration penting:
 
 - oval window menerima gerakan footplate stapes;
 - round window memungkinkan pelepasan tekanan dalam sistem fluida cochlea.
+
+![Perjalanan gelombang suara sampai membrana basilaris.](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/1405_Sound_Waves_and_the_Ear.jpg/960px-1405_Sound_Waves_and_the_Ear.jpg "1405 Sound Waves and the Ear, OpenStax, via Wikimedia Commons, CC BY 4.0")
+
+![Potongan cochlea: scala, ductus cochlearis, dan organ Corti.](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/1406_Cochlea.jpg/960px-1406_Cochlea.jpg "1406 Cochlea, OpenStax, via Wikimedia Commons, CC BY 4.0")
+
+```visual
+{"jenis":"alur","judul":"Jalur pendengaran","langkah":[{"t":"Aurikula dan liang telinga","nada":"info"},{"t":"Membran timpani dan tulang pendengaran","d":"Memperkuat tekanan","nada":"info"},{"t":"Jendela oval ke koklea","nada":"warn"},{"t":"Sel rambut organ Corti","d":"Mengubah getaran menjadi listrik","nada":"warn"},{"t":"Nervus koklearis ke batang otak dan korteks","nada":"good"}]}
+```
 
 ## Vestibular Apparatus dan Keseimbangan
 
@@ -206,6 +238,12 @@ Drainase high-yield:
 > [!klinis] Clinical anchor
 > Ostium sinus maxillaris berada relatif tinggi pada dinding medial sinus sehingga drainase alami tidak selalu optimal saat berdiri. Hubungan sinus dengan gigi molar superior juga penting pada penyebaran infeksi.
 
+![Dinding lateral rongga hidung: concha, meatus, dan sinus.](https://upload.wikimedia.org/wikipedia/commons/8/87/Gray855.png "Gray855, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+```visual
+{"jenis":"pasangan","judul":"Muara sinus","pasangan":[{"a":"Meatus inferior","b":"Duktus nasolakrimalis"},{"a":"Meatus medius","b":"Sinus frontal, maksila, etmoid anterior"},{"a":"Meatus superior","b":"Etmoid posterior"},{"a":"Resesus sfenoetmoidal","b":"Sinus sfenoid"}]}
+```
+
 ## Sinus Paranasales
 
 Empat kelompok sinus paranasal adalah frontal, ethmoidal, sphenoidal, dan maxillary. Semua berhubungan dengan cavum nasi dan dilapisi mukosa respiratorik.
@@ -226,11 +264,7 @@ Dari bulbus, informasi berjalan melalui tractus olfactorius menuju area olfaktor
 > [!klinis] Clinical anchor
 > Fraktur cribriform plate dapat merusak fila olfactoria dan menyebabkan anosmia serta dapat disertai rhinorrhea cairan serebrospinal.
 
-## Vaskularisasi dan Epistaxis High-Yield {highyield}
-
-- Mukosa hidung memiliki vaskularisasi kaya dari cabang sistem carotis externa dan interna. Area anterior septum, sering disebut Kiesselbach/Little area, merupakan lokasi umum epistaxis karena anastomosis beberapa cabang arteri.
-- Area posterior hidung, terutama cabang sphenopalatine, menjadi sumber penting epistaxis posterior yang cenderung lebih berat.
-- Pada mata, arteria ophthalmica dari internal carotid artery memberi cabang termasuk central retinal artery. Oklusi central retinal artery dapat menyebabkan kehilangan penglihatan akut dan berat.
+![Epitel olfaktorius dan jalurnya menembus lamina cribrosa.](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/1403_Olfaction.jpg/960px-1403_Olfaction.jpg "1403 Olfaction, OpenStax, via Wikimedia Commons, CC BY 4.0")
 
 ## Integrasi Klinis: Localization Cepat {klinis}
 
@@ -253,6 +287,40 @@ Nyeri sinus + komplikasi orbita → pikirkan ethmoidal/maxillary/frontal relatio
 Anosmia setelah trauma kepala → pikirkan cribriform plate dan fila olfactoria.
 
 Epistaxis anterior berulang → pikirkan Kiesselbach area.
+
+## Detail Panca Indra yang Sering Ditanyakan
+
+### Mata
+
+- **Refleks kornea**: aferen **n. ophthalmicus (V1)**, eferen n. facialis (orbicularis oculi).
+- **M. tarsalis superior** (simpatis) lumpuh pada sindrom Horner: ptosis ringan. Ptosis berat menandakan **levator palpebrae superioris** (n. III).
+- **Cara menguji otot mata**: dalam posisi **adduksi**, obliquus superior menurunkan dan obliquus inferior mengangkat; dalam posisi **abduksi**, rectus superior mengangkat dan rectus inferior menurunkan.
+- **Jalur air mata (parasimpatis)**: n. facialis, ganglion pterygopalatinum, n. zygomaticus (V2), ramus komunikans, n. lacrimalis (V1).
+- Pupil yang tidak mengecil saat mata kanan **maupun** kiri disinari menunjukkan gangguan **eferen** (n. III, ganglion ciliare, nn. ciliares breves).
+- **A. centralis retinae** memperdarahi lapisan retina **dalam**.
+- **Sel kerucut** untuk warna dan ketajaman; **sel batang** untuk cahaya redup.
+
+### Telinga
+
+- **Chorda tympani** melintas di kavum timpani, di antara maleus dan inkus.
+- Dinding posterior liang telinga dipersarafi **ramus auricularis n. vagus**, sehingga sentuhan di sana bisa memicu batuk.
+- **Membrana vestibularis** memisahkan scala vestibuli dari ductus cochlearis; **membrana basilaris** menjadi alas organ spirale.
+- **Utriculus** peka percepatan horizontal, **sacculus** vertikal.
+- **Processus mastoideus** dan sel-sel mastoid adalah bagian os temporale.
+
+### Hidung
+
+- **Vestibulum nasi** dilapisi kulit dengan vibrissae; sisanya **regio respiratoria** dan regio olfaktoria.
+- **Concha superior dan media** bagian os ethmoidale; **concha inferior** tulang tersendiri.
+- Septum tulang: **lamina perpendicularis** (atas) dan **vomer** (bawah-belakang). **Palatum durum** memisahkan rongga hidung dari mulut.
+- Sensasi septum anterior: **n. ethmoidalis anterior** (V1).
+- Epistaksis posterior terutama dari **a. sphenopalatina**.
+
+## Vaskularisasi dan Epistaxis High-Yield {highyield}
+
+- Mukosa hidung memiliki vaskularisasi kaya dari cabang sistem carotis externa dan interna. Area anterior septum, sering disebut Kiesselbach/Little area, merupakan lokasi umum epistaxis karena anastomosis beberapa cabang arteri.
+- Area posterior hidung, terutama cabang sphenopalatine, menjadi sumber penting epistaxis posterior yang cenderung lebih berat.
+- Pada mata, arteria ophthalmica dari internal carotid artery memberi cabang termasuk central retinal artery. Oklusi central retinal artery dapat menyebabkan kehilangan penglihatan akut dan berat.
 
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
@@ -298,74 +366,26 @@ Hidung:
 
 ## Flashcard {kartu}
 
-- [Orbita: Dinding, Apertura, dan Isi] Apa yang dimaksud dengan canalis opticus pada Orbita: Dinding, Apertura, dan Isi? :: Membawa nervus opticus (CN II) dan arteria ophthalmica
-- [Orbita: Dinding, Apertura, dan Isi] Jelaskan fissura orbitalis superior dalam konteks Orbita: Dinding, Apertura, dan Isi. :: Jalur CN III, IV, V1, VI dan vena ophthalmica superior
-- [Orbita: Dinding, Apertura, dan Isi] Jelaskan fissura orbitalis inferior dalam konteks Orbita: Dinding, Apertura, dan Isi. :: Berhubungan dengan fossa pterygopalatina dan infratemporalis
-- [Orbita: Dinding, Apertura, dan Isi] Jelaskan foramen/kanalis supraorbitalis dan infraorbitalis dalam konteks Orbita: Dinding, Apertura, dan Isi. :: Jalur saraf serta pembuluh dengan nama yang sama.
-- [Tunica fibrosa] Apa yang dimaksud dengan sclera pada Tunica fibrosa (Anatomi Panca Indra (Mata, Telinga, Hidung))? :: Kuat, opak, mempertahankan bentuk bola mata dan menjadi tempat perlekatan otot ekstraokular
-- [Tunica fibrosa] Apa yang dimaksud dengan cornea pada Tunica fibrosa (Anatomi Panca Indra (Mata, Telinga, Hidung))? :: Transparan, avaskular, merupakan media refraktif paling kuat.
-- [Tunica vasculosa atau uvea] Apa yang dimaksud dengan choroidea pada Tunica vasculosa atau uvea? :: Kaya vaskular, memberi nutrisi terutama pada lapisan luar retina
-- [Tunica vasculosa atau uvea] Apa yang dimaksud dengan corpus ciliare pada Tunica vasculosa atau uvea? :: Mengandung m. ciliaris dan processus ciliares
-- [Tunica vasculosa atau uvea] Apa yang dimaksud dengan iris pada Tunica vasculosa atau uvea? :: Membentuk aperture central berupa pupil.
-- [Tunica interna] Jelaskan discus nervi optici dalam konteks Tunica interna (Anatomi Panca Indra (Mata, Telinga, Hidung)). :: Tempat keluarnya CN II; tidak memiliki photoreceptor sehingga menjadi blind spot
-- [Tunica interna] Apa yang dimaksud dengan macula lutea pada Tunica interna (Anatomi Panca Indra (Mata, Telinga, Hidung))? :: Area penglihatan sentral
-- [Tunica interna] Apa yang dimaksud dengan fovea centralis pada Tunica interna (Anatomi Panca Indra (Mata, Telinga, Hidung))? :: Titik ketajaman visual tertinggi.
-- [Otot Ekstraokular dan Arah Gerak Bola Mata] Apa yang dimaksud dengan LR6 pada Otot Ekstraokular dan Arah Gerak Bola Mata? :: Lateral rectus — CN VI
-- [Otot Ekstraokular dan Arah Gerak Bola Mata] Apa yang dimaksud dengan SO4 pada Otot Ekstraokular dan Arah Gerak Bola Mata? :: Superior oblique — CN IV
-- [Otot Ekstraokular dan Arah Gerak Bola Mata] Apa yang dimaksud dengan rectus superior pada Otot Ekstraokular dan Arah Gerak Bola Mata? :: Elevation, adduction, intorsion
-- [Otot Ekstraokular dan Arah Gerak Bola Mata] Apa yang dimaksud dengan rectus inferior pada Otot Ekstraokular dan Arah Gerak Bola Mata? :: Depression, adduction, extorsion
-- [Otot Ekstraokular dan Arah Gerak Bola Mata] Apa yang dimaksud dengan obliquus superior pada Otot Ekstraokular dan Arah Gerak Bola Mata? :: Intorsion, depression, abduction
-- [Otot Ekstraokular dan Arah Gerak Bola Mata] Apa yang dimaksud dengan obliquus inferior pada Otot Ekstraokular dan Arah Gerak Bola Mata? :: Extorsion, elevation, abduction.
-- [Telinga Tengah dan Ossicula Auditus] Pada Telinga Tengah dan Ossicula Auditus, apa urutan konduksinya? :: Membrana tympanica → malleus → incus → stapes → fenestra vestibuli.
-- [Anatomi Panca Indra (Mata, Telinga, Hidung)] Apa yang dimaksud dengan Cornea pada Anatomi Panca Indra (Mata, Telinga, Hidung)? :: Bagian transparan tunica fibrosa dan media refraktif utama
-- [Anatomi Panca Indra (Mata, Telinga, Hidung)] Apa yang perlu diketahui tentang Aqueous humor pada Anatomi Panca Indra (Mata, Telinga, Hidung)? :: Ciliary processes → posterior chamber → pupil → anterior chamber → trabecular meshwork → canal of Schlemm
-- [Anatomi Panca Indra (Mata, Telinga, Hidung)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Chiasma opticum: nasal retinal fibers menyilang; lesi tengah pada Anatomi Panca Indra (Mata, Telinga, Hidung)? :: Bitemporal hemianopia
-- [Anatomi Panca Indra (Mata, Telinga, Hidung)] Jelaskan: Meatus medius menerima sebagian besar sinus penting pada Anatomi Panca Indra (Mata, Telinga, Hidung). :: Frontal, maxillary, anterior/middle ethmoid
-- [Anatomi Panca Indra (Mata, Telinga, Hidung)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Meatus inferior menerima nasolacrimal duct; sphenoid sinus pada Anatomi Panca Indra (Mata, Telinga, Hidung)? :: Sphenoethmoidal recess
-- [Anatomi Panca Indra (Mata, Telinga, Hidung)] Apa yang dimaksud dengan Kiesselbach area pada Anatomi Panca Indra (Mata, Telinga, Hidung)? :: Lokasi klasik epistaxis anterior
-- [Orbita: Dinding, Apertura, dan Isi] Sebutkan hal-hal penting tentang Landmark yang harus dikenali pada Orbita: Dinding, Apertura, dan Isi. :: • Canalis opticus: membawa nervus opticus (CN II) dan arteria ophthalmica
-  • Fissura orbitalis superior: jalur CN III, IV, V1, VI dan vena ophthalmica superior
-  • Fissura orbitalis inferior: berhubungan dengan fossa pterygopalatina dan infratemporalis
-  • Foramen/kanalis supraorbitalis dan infraorbitalis: jalur saraf serta pembuluh dengan nama yang sama
-- [Tunica interna] Sebutkan landmark retina penting pada Tunica interna (Anatomi Panca Indra (Mata, Telinga, Hidung)). :: • Discus nervi optici: tempat keluarnya CN II; tidak memiliki photoreceptor sehingga menjadi blind spot
-  • Macula lutea: area penglihatan sentral
-  • Fovea centralis: titik ketajaman visual tertinggi
-- [Otot Ekstraokular dan Arah Gerak Bola Mata] Sebutkan innervasi wajib hafal pada Otot Ekstraokular dan Arah Gerak Bola Mata. :: • LR6: lateral rectus — CN VI
-  • SO4: superior oblique — CN IV
-  • Semua yang lain terutama oleh CN III
-- [Otot Ekstraokular dan Arah Gerak Bola Mata] Sebutkan aksi high-yield pada Otot Ekstraokular dan Arah Gerak Bola Mata. :: • Rectus medialis: adduction
-  • Rectus lateralis: abduction
-  • Rectus superior: elevation, adduction, intorsion
-  • Rectus inferior: depression, adduction, extorsion
-  • Obliquus superior: intorsion, depression, abduction
-  • Obliquus inferior: extorsion, elevation, abduction
-- [Otot Ekstraokular dan Arah Gerak Bola Mata] Sebutkan hal-hal penting tentang Clinical localization pada Otot Ekstraokular dan Arah Gerak Bola Mata (Anatomi Panca Indra (Mata, Telinga, Hidung)). :: • Palsy CN VI → gagal abduksi dan mata cenderung deviasi medial
-  • Palsy CN IV → kesulitan depresi mata saat adducted, keluhan sering saat turun tangga
-  • Palsy CN III → ptosis, mata ‘down and out’, dan dapat disertai mydriasis bila serabut parasimpatik terkena
-- [Nervus Opticus dan Jalur Visual Dasar] Sebutkan pola lesi high-yield pada Nervus Opticus dan Jalur Visual Dasar. :: • Lesi CN II → monocular visual loss ipsilateral
-  • Lesi chiasma tengah → bitemporal hemianopia
-  • Lesi tractus opticus/optic radiation/cortex → contralateral homonymous visual field defect
-- [Telinga Tengah dan Ossicula Auditus] Sebutkan dua otot kecil pada Telinga Tengah dan Ossicula Auditus. :: • M. tensor tympani — CN V3
-  • M. stapedius — CN VII
-- [Telinga Dalam: Bony dan Membranous Labyrinth] Sebutkan komponen sensorik utama pada Telinga Dalam: Bony dan Membranous Labyrinth. :: • Cochlear duct → pendengaran
-  • Utriculus dan sacculus → percepatan linear dan posisi kepala relatif terhadap gravitasi
-  • Semicircular ducts → percepatan angular/rotasi
-- [Cochlea dan Organ of Corti] Sebutkan fenestration penting pada Cochlea dan Organ of Corti. :: • Oval window menerima gerakan footplate stapes
-  • Round window memungkinkan pelepasan tekanan dalam sistem fluida cochlea
-- [Hidung Luar dan Cavum Nasi] Sebutkan komponen septum utama pada Hidung Luar dan Cavum Nasi. :: • Lamina perpendicularis ossis ethmoidalis
-  • Vomer
-  • Cartilago septi nasi
-- [Conchae, Meatus, dan Drainase Sinus] Sebutkan drainase high-yield pada Conchae, Meatus, dan Drainase Sinus. :: • Meatus superior menerima posterior ethmoidal air cells
-  • Meatus medius menerima sinus frontalis, sinus maxillaris, serta anterior/middle ethmoidal cells melalui kompleks hiatus semilunaris–infundibulum
-  • Meatus inferior menerima ductus nasolacrimalis
-  • Recessus sphenoethmoidalis menerima sinus sphenoidalis
-- [Sinus Paranasales] Sebutkan hubungan anatomi penting pada Sinus Paranasales (Anatomi Panca Indra (Mata, Telinga, Hidung)). :: • Sinus frontalis berada di frontal bone dan berhubungan dekat dengan orbita
-  • Ethmoidal air cells berada di antara cavum nasi dan orbita; lamina papyracea yang sangat tipis memungkinkan penyebaran infeksi ke orbita
-  • Sinus sphenoidalis berada dekat sella turcica, optic canal, cavernous sinus, dan internal carotid artery
-  • Sinus maxillaris merupakan sinus terbesar dan dekat dengan akar gigi posterior maxilla
-- [Orbita: Dinding, Apertura, dan Isi] Apa korelasi klinis dari Orbita: Dinding, Apertura, dan Isi? :: Dinding medial dan floor orbita relatif tipis. Blow-out fracture pada floor orbita dapat menjebak m. rectus inferior dan menyebabkan diplopia, terutama saat melihat ke atas.
-- [Chambers, Aqueous Humor, Lens, dan Vitreous Body] Apa korelasi klinis dari Chambers, Aqueous Humor, Lens, dan Vitreous Body? :: Hambatan aliran keluar aqueous humor dapat meningkatkan tekanan intraokular dan berkontribusi terhadap glaucoma.
-- [Telinga Tengah dan Ossicula Auditus] Apa korelasi klinis dari Telinga Tengah dan Ossicula Auditus? :: Paralisis m. stapedius pada lesi CN VII dapat menyebabkan hyperacusis.
-- [Vestibular Apparatus dan Keseimbangan] Apa korelasi klinis dari Vestibular Apparatus dan Keseimbangan? :: Gangguan vestibular dapat menimbulkan vertigo, nystagmus, dan gangguan keseimbangan. Hubungan vestibulo-ocular reflex menjelaskan keterkaitan kuat antara input telinga dalam dan gerakan mata.
-- [Conchae, Meatus, dan Drainase Sinus] Apa korelasi klinis dari Conchae, Meatus, dan Drainase Sinus? :: Ostium sinus maxillaris berada relatif tinggi pada dinding medial sinus sehingga drainase alami tidak selalu optimal saat berdiri. Hubungan sinus dengan gigi molar superior juga penting pada penyebaran infeksi.
-- [Olfactory Region dan Jalur Olfaktorius Dasar] Apa korelasi klinis dari Olfactory Region dan Jalur Olfaktorius Dasar? :: Fraktur cribriform plate dapat merusak fila olfactoria dan menyebabkan anosmia serta dapat disertai rhinorrhea cairan serebrospinal.
+- [Mata] Saraf apa yang lewat canalis opticus? :: N. opticus, disertai a. ophthalmica.
+- [Mata] Apa tiga lapisan dinding bola mata? :: Tunika fibrosa, vaskulosa (uvea), dan retina.
+- [Mata] Di mana titik ketajaman visual tertinggi? :: Fovea centralis.
+- [Mata] Apa urutan aliran humor aqueous? :: Processus ciliares, camera posterior, pupil, camera anterior, sinus Schlemm.
+- [Mata] Apa rumus persarafan otot bola mata? :: LR6, SO4, sisanya n. oculomotorius.
+- [Mata] Apa gambaran khas lumpuh nervus III? :: Ptosis, mata ke bawah-luar, pupil melebar.
+- [Mata] Apa aferen dan eferen refleks cahaya? :: Aferen n. II, eferen n. III.
+- [Mata] Apa aferen dan eferen refleks kornea? :: Aferen V1, eferen n. facialis.
+- [Mata] Lesi di mana memberi hemianopia bitemporal? :: Bagian tengah chiasma opticum.
+- [Mata] Apa urutan aliran air mata ke hidung? :: Punctum, canaliculus, saccus, ductus nasolacrimalis, meatus inferior.
+- [Telinga] Apa urutan hantaran getaran di telinga tengah? :: Membrana tympanica, maleus, inkus, stapes, fenestra vestibuli.
+- [Telinga] Saraf apa untuk tensor tympani dan stapedius? :: Tensor tympani V3; stapedius n. VII.
+- [Telinga] Kenapa anak lebih mudah kena otitis media? :: Tuba auditiva lebih pendek dan lebih datar.
+- [Telinga] Apa fungsi dari fenestra cochleae? :: Melepas tekanan gelombang cairan cochlea.
+- [Telinga] Di mana reseptor pendengaran berada? :: Organ spirale di atas membrana basilaris.
+- [Telinga] Reseptor apa mendeteksi putaran kepala? :: Crista ampullaris di duktus semisirkularis.
+- [Telinga] Apa yang dideteksi utriculus dan sacculus? :: Percepatan linear dan posisi kepala.
+- [Hidung] Sinus apa bermuara di meatus medius? :: Frontalis, maxillaris, ethmoid anterior dan media.
+- [Hidung] Apa yang bermuara di meatus inferior? :: Ductus nasolacrimalis.
+- [Hidung] Sinus apa bermuara di recessus sphenoethmoidalis? :: Sinus sphenoidalis.
+- [Hidung] Di mana sumber tersering epistaksis? :: Pleksus Kiesselbach di septum anterior.
+- [Hidung] Arteri apa sumber epistaksis posterior? :: A. sphenopalatina.
+- [Hidung] Apa akibat fraktur lamina cribrosa? :: Anosmia dan rinorea cairan serebrospinal.

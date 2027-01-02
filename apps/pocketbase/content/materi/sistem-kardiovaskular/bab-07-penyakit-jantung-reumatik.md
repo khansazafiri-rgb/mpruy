@@ -18,6 +18,10 @@ Protein M dan antigen GAS tertentu memicu antibodi dan limfosit T yang dapat ber
 
 Katup mitral adalah lokasi utama kerusakan RHD, sering bersama keterlibatan katup aorta. Lesi trikuspid lebih jarang; pulmonal sangat jarang. Pada ARF dini, regurgitasi mitral (MR) lebih khas daripada stenosis mitral (MS), karena inflamasi mengganggu penutupan leaflet. Pada penyakit kronik, fusi komisura dan fibrosis menimbulkan orifisium menyempit (MS) yang khas. Penyakit katup campuran MS+MR, MR+AR dan kombinasi lain dapat terjadi. Tidak semua MS disebabkan RHD; mitral annular calcification degeneratif memiliki patogenesis berbeda, terutama pada lansia.
 
+```visual
+{"jenis":"alur","judul":"Dari radang tenggorok ke katup rusak","langkah":[{"t":"Faringitis Streptococcus grup A","nada":"info"},{"t":"Antibodi salah sasaran (molecular mimicry)","d":"Beberapa minggu kemudian","nada":"warn"},{"t":"Demam reumatik akut","nada":"bad"},{"t":"Serangan berulang merusak katup","nada":"bad"},{"t":"Penyakit jantung reumatik","d":"Terutama mitral","nada":"bad"}]}
+```
+
 ## Manifestasi ARF: kelainan sendi, jantung, saraf dan kulit
 
 Karditis reumatik dapat menyebabkan murmur baru MR/AR, takikardia tidak sebanding dengan demam, edema paru atau gagal jantung; subclinical carditis dapat ditemukan hanya melalui Doppler echocardiography. Arthritis klasik berupa migratory polyarthritis sendi besar (lutut, pergelangan kaki, siku), nyeri dan bengkak. Sydenham chorea ditandai gerakan involunter, perubahan perilaku atau tulisan dan kadang kelemahan, sering muncul lebih lambat. Erythema marginatum berupa lesi ruam annular/serpiginous tidak gatal, sedangkan nodul subkutan merupakan benjolan kecil relatif tidak nyeri pada permukaan ekstensor. Manifestasi minor meliputi demam, artralgia sesuai kelompok risiko, ESR/CRP meningkat dan PR interval memanjang di EKG. Gejala tenggorok sering sudah pulih ketika ARF didiagnosis.
@@ -27,6 +31,10 @@ Karditis reumatik dapat menyebabkan murmur baru MR/AR, takikardia tidak sebandin
 Untuk populasi risiko rendah, MAYOR: karditis klinis/subklinis, polyarthritis, Sydenham chorea, erythema marginatum dan nodul subkutan. MINOR: polyarthralgia, demam, ESR atau CRP tinggi, serta PR interval memanjang jika carditis belum dihitung sebagai mayor. Pada populasi risiko sedang/tinggi, monoarthritis atau polyarthritis masuk mayor; polyarthralgia dapat juga menjadi mayor setelah penyebab lain dikecualikan; monoarthralgia dapat menjadi minor. Ambang ESR lebih rendah pada kelompok risiko tinggi (sekitar 30 mm/jam vs 60 mm/jam pada risiko rendah), sedangkan kriteria suhu dan CRP dibaca dari tabel Jones yang digunakan institusi. Jangan menghitung arthritis dan arthralgia yang berasal dari episode sendi sama sebagai dua kriteria independen (CDC; WHO).
 
 ARF EPISODE PERTAMA biasanya didiagnosis dengan 2 MAYOR atau 1 MAYOR + 2 MINOR disertai bukti infeksi GAS sebelumnya. ARF BERULANG pada orang dengan riwayat ARF/RHD dapat memenuhi 2 mayor, 1 mayor + 2 minor, atau 3 minor, disertai bukti GAS dan eksklusi diagnosis lain. Pengecualian dapat berlaku pada Sydenham chorea atau carditis insidiosus, yang mungkin muncul jauh setelah infeksi. Jones adalah kerangka probabilitas klinis, bukan satu tes laboratorium yang memastikan diagnosis sendirian.
+
+```visual
+{"jenis":"pasangan","judul":"Kriteria mayor Jones","pasangan":[{"a":"Karditis","b":"Murmur baru atau temuan ekokardiografi"},{"a":"Poliartritis","b":"Berpindah-pindah"},{"a":"Korea Sydenham","b":"Gerakan tak terkendali"},{"a":"Eritema marginatum","b":"Ruam bertepi"},{"a":"Nodul subkutan","b":"Benjolan keras tak nyeri"}]}
+```
 
 ## Bukti infeksi GAS terdahulu dan laboratorium
 
@@ -72,6 +80,10 @@ Pada pasien dengan riwayat ARF/RHD yang memenuhi indikasi, WHO 2024 merekomendas
 
 **Tabel AHA/ACC klasik**: riwayat ARF TANPA carditis → minimal 5 tahun sejak serangan terakhir atau sampai usia 21 tahun, mana yang lebih lama. Dengan carditis namun TANPA penyakit katup residu → minimal 10 tahun atau sampai 21 tahun. Dengan carditis DAN residual valvular disease → minimal 10 tahun atau sampai usia 40 tahun, mana yang lebih lama; pasien berisiko paparan tinggi dapat memerlukan lebih lama bahkan seumur hidup. Penggantian katup akibat RHD tidak otomatis menghentikan kebutuhan profilaksis. Keputusan akhir mempertimbangkan panduan nasional/WHO terbaru, status katup, paparan GAS dan akses layanan.
 
+```visual
+{"jenis":"zona","judul":"Lama profilaksis sekunder","zona":[{"t":"Tanpa karditis","butir":["Atau sampai usia 21, mana yang lebih lama"],"sub":"5 tahun","bobot":5,"nada":"good"},{"t":"Karditis tanpa sisa","butir":["Atau sampai usia 21, mana yang lebih lama"],"sub":"10 tahun","bobot":10,"nada":"warn"},{"t":"Dengan katup rusak","butir":["Atau sampai usia 40; bisa seumur hidup"],"sub":"10 tahun atau lebih","bobot":15,"nada":"bad"}]}
+```
+
 ## Tatalaksana fase demam reumatik akut
 
 ARF aktif membutuhkan eradikasi GAS dengan antibiotik sesuai regimen klinis meski faringitis sudah sembuh. Arthritis dan inflamasi dapat dikendalikan NSAID (misalnya naproxen) atau aspirin sesuai indikasi, tetapi bukti bahwa pemberian antiinflamasi menghindarkan RHD residual belum kuat. Karditis berat dengan gagal jantung memerlukan penanganan hemodinamik/HF dan konsultasi kardiologi; corticosteroid dapat dipertimbangkan dalam keadaan terpilih, bukan terapi rutin penawar fibrosis. Sydenham chorea memerlukan dukungan neurologis, keselamatan pasien serta obat simptomatik pada gejala signifikan. ARF yang membaik secara klinis tetap membutuhkan evaluasi echo dan rencana profilaksis sekunder jangka panjang.
@@ -112,10 +124,6 @@ Profilaksis sekunder RHD bertujuan mencegah serangan ARF berulang, biasanya deng
 
 WHF 2023 menggunakan pendekatan active case finding dengan portable echocardiography, skrining terstruktur, konfirmasi echo lengkap, kemudian stratifikasi stage A–D. Temuan subklinis dapat ditemukan pada anak tanpa riwayat ARF yang terdiagnosis. Meski skrining dapat mendeteksi lebih dini, manfaat program harus dinilai bersama kapasitas konfirmasi, ketersediaan tenaga terlatih, risiko overdiagnosis regurgitasi fisiologis, kepatuhan BPG dan akses kontrol. WHO 2024 mendorong pencegahan berbasis layanan dan komunitas, termasuk peningkatan keberlangsungan profilaksis. Jangan mendiagnosis seluruh jet regurgitasi ringan anak sebagai RHD.
 
-## Diferensial dan jebakan interpretasi klinis {highyield}
-
-Demam dan murmur baru juga dapat mengarah infective endocarditis yang memerlukan kultur darah dan pendekatan infeksi; congenital mitral malformation, prolapse katup, degenerative MS/MR, penyakit autoimun serta kelainan miokard dapat meniru sebagian manifestasi RHD. ASO tinggi tidak sama dengan ARF aktif. EKG PR memanjang nonspecific. Pada MS, gradien transkatup tinggi saat AF-RVR bukan bukti otomatis MVA semakin kecil. Pada pasien dengan RHD berat dan LVEF normal, kongesti dan stroke tetap dapat terjadi. Setelah balloon commissurotomy berhasil, risiko AF dan kebutuhan profilaksis/antikoagulasi tidak otomatis hilang.
-
 ## Penilaian risiko, pemantauan echocardiography dan kapan dirujuk
 
 Dokumentasi kontrol mencakup NYHA/kemampuan aktivitas, episode demam/sakit tenggorok, ketepatan jadwal BPG, palpitasi/AF, ortopnea, edema, stroke/TIA, rencana kehamilan, INR bila warfarin dan efek samping terapi. TTE mengevaluasi MVA, gradien pada HR terukur, MR/AR, ukuran LA, SPAP, fungsi ventrikel kiri/kanan serta perubahan struktur katup. Tanda rujukan segera: edema paru berat, AF-RVR tidak stabil, nyeri dada/sinkop, defisit neurologis akut atau syok. Rujukan terencana ke kardiologi/Heart Valve Centre diprioritaskan jika MVA ≤1,5 cm² dengan gejala, risiko emboli, PH progresif, atau kebutuhan intervensi/perencanaan kehamilan.
@@ -124,29 +132,21 @@ Dokumentasi kontrol mencakup NYHA/kemampuan aktivitas, episode demam/sakit tengg
 
 1 — Riwayat faringitis/infeksi GAS, ARF, BPG, epidemiologi dan gejala katup/HF/AF. 2 — Jika ARF dicurigai, periksa Jones sesuai risiko populasi dan bukti GAS lewat RADT/kultur atau ASO/anti-DNase B, ESR/CRP, EKG dan TTE. 3 — Jika RHD, lakukan echo Doppler untuk lesi mitral/aorta, MVA, regurgitasi, LA, SPAP, RV/LV dan stage WHF A–D bila sesuai. 4 — Eradikasi GAS bila ARF aktif dan mulai/teruskan BPG sekunder sesuai indikasi. 5 — Atasi kongesti, AF dan risiko emboli dengan terapi individual; pada AF dengan rheumatic moderate/severe MS pertimbangkan VKA. 6 — Pada MS clinically severe, nilai kandidat PMC (tanpa trombus LA, MR tidak >ringan dan anatomi komisura baik) atau operasi. 7 — Rencanakan follow-up, kepatuhan profilaksis, INR/echo dan konseling kehamilan.
 
+## Diferensial dan jebakan interpretasi klinis {highyield}
+
+Demam dan murmur baru juga dapat mengarah infective endocarditis yang memerlukan kultur darah dan pendekatan infeksi; congenital mitral malformation, prolapse katup, degenerative MS/MR, penyakit autoimun serta kelainan miokard dapat meniru sebagian manifestasi RHD. ASO tinggi tidak sama dengan ARF aktif. EKG PR memanjang nonspecific. Pada MS, gradien transkatup tinggi saat AF-RVR bukan bukti otomatis MVA semakin kecil. Pada pasien dengan RHD berat dan LVEF normal, kongesti dan stroke tetap dapat terjadi. Setelah balloon commissurotomy berhasil, risiko AF dan kebutuhan profilaksis/antikoagulasi tidak otomatis hilang.
+
 ## Ringkasan high-yield bab ini {highyield}
 
 (1) GAS dapat memicu ARF autoimun; RHD adalah sekuela valvular. (2) Molecular mimicry, bukan kolonisasi bakteri kronik di katup. (3) ARF awal lebih sering MR; fibrosis jangka panjang mencetus MS. (4) Jones episode pertama = 2 mayor atau 1 mayor + 2 minor dengan bukti GAS pada kebanyakan kasus. (5) Jones berbeda pada populasi risiko rendah vs sedang/tinggi; carditis subklinis dinilai mayor. (6) Echo MS reumatik: commissural fusion, hockey-stick, chordal thickening dan fish-mouth. (7) MS membuat LA pressure naik sehingga AF, edema paru dan emboli. (8) WHF 2023 menggunakan stage A–D bukan borderline/definite sebagai staging utama. (9) BPG IM tiap 3–4 minggu adalah profilaksis sekunder utama WHO 2024. (10) Durasi profilaksis lebih panjang jika carditis dengan katup residu, bahkan pasca operasi. (11) MVA ≤1,5 cm² disertai kriteria klinis mengarah clinically severe MS. (12) PMC cocok jika anatomi komisura baik, tanpa LA thrombus dan MR tidak >ringan. (13) AF terkait MS reumatik sedang–berat memakai VKA/warfarin, bukan rivaroxaban rutin (INVICTUS). (14) Kehamilan dapat memicu dekompensasi MS. (15) Profilaksis RHD berbeda dari profilaksis IE.
 
 ## Flashcard {kartu}
 
-- Jelaskan molecular mimicry dan patofisiologi inflamasi katup. :: Protein M dan antigen GAS tertentu memicu antibodi dan limfosit T yang dapat bereaksi silang dengan jaringan tubuh (molecular mimicry). Respons imun abnormal menimbulkan valvulitis, aktivasi endotel, infiltrasi sel imun dan perubahan matriks ekstraseluler; bukan berarti GAS terus tumbuh di dalam katup kronik.
-- Jelaskan manifestasi ARF: kelainan sendi, jantung, saraf dan kulit. :: Karditis reumatik dapat menyebabkan murmur baru MR/AR, takikardia tidak sebanding dengan demam, edema paru atau gagal jantung; subclinical carditis dapat ditemukan hanya melalui Doppler echocardiography.
-- Jelaskan jones Criteria revisi 2015: kriteria mayor dan minor. :: Untuk populasi risiko rendah, MAYOR: karditis klinis/subklinis, polyarthritis, Sydenham chorea, erythema marginatum dan nodul subkutan.
-- Jelaskan pemeriksaan karditis akut: EKG, foto toraks dan TTE. :: EKG berguna untuk irama, PR interval, aritmia atau perubahan konduksi; PR normal tidak meniadakan karditis.
-- Jelaskan morfologi katup mitral reumatik pada ekokardiografi. :: Mitral stenosis reumatik mempunyai hallmark penebalan ujung leaflet, fusi komisura, subvalvular chordal thickening/shortening dan diastolic doming pada anterior mitral leaflet yang disebut bentuk 'hockey-stick'. Short-axis atau 3D echo dapat memperlihatkan orifisium menyerupai fish-mouth.
-- Jelaskan hemodinamika mitral stenosis dan mitral regurgitasi. :: MITRAL STENOSIS: darah LA ke LV melewati pintu sempit sewaktu DIASTOL. Akibatnya LA pressure naik, darah terhambat dari vena pulmonalis sehingga muncul dispnea/ortopnea, hipertensi pulmonal dan risiko edema paru; LA dilatasi memicu atrial fibrillation dan pembentukan trombus.
-- Jelaskan auskultasi dan korelasi fisik (Penyakit Jantung Reumatik). :: MS klasik: S1 keras bila leaflet masih mobil, opening snap setelah S2 dan low-pitched diastolic rumble di apeks dengan bell stetoskop saat posisi left lateral decubitus.
-- Jelaskan pembaruan WHF 2023: staging RHD berdasarkan echocardiography. :: World Heart Federation (WHF) 2023 tidak lagi menganjurkan nomenklatur 'borderline' dan 'definite' dari kriteria 2012 sebagai klasifikasi utamanya.
-- Jelaskan diferensial mitral stenosis reumatik vs degeneratif. :: Rheumatic MS didominasi fusi komisura, penebalan tepi leaflet dan aparatus subvalvular, sehingga PMC/balloon commissurotomy dapat efektif pada anatomi sesuai.
-- Jelaskan pencegahan primer: tata laksana infeksi GAS. :: WHO 2024 menekankan diagnosis dan pengobatan infeksi GAS yang sesuai serta kondisi lingkungan yang mengurangi penularan.
-- Jelaskan pencegahan sekunder: benzathine penicillin G berkala. :: Pada pasien dengan riwayat ARF/RHD yang memenuhi indikasi, WHO 2024 merekomendasikan benzathine benzylpenicillin (benzathine penicillin G/BPG) INTRAMUSKULAR sebagai pilihan utama untuk mencegah ARF berulang, lazim diberikan tiap 3–4 minggu menurut protokol dan risiko lokal.
-- Jelaskan durasi profilaksis reumatik sekunder (Penyakit Jantung Reumatik). :: Tabel AHA/ACC klasik: riwayat ARF TANPA carditis → minimal 5 tahun sejak serangan terakhir atau sampai usia 21 tahun, mana yang lebih lama.
-- Jelaskan tatalaksana fase demam reumatik akut (Penyakit Jantung Reumatik). :: ARF aktif membutuhkan eradikasi GAS dengan antibiotik sesuai regimen klinis meski faringitis sudah sembuh.
-- Jelaskan terapi medikamentosa RHD kronis (Penyakit Jantung Reumatik). :: Diuretik dipakai ketika ada kongesti untuk mengurangi edema paru dan gejala, tetapi tidak membuka orifisium mitral yang menyempit.
-- Jelaskan pembedahan katup dan prostesis (Penyakit Jantung Reumatik). :: Mitral valve repair mempertahankan jaringan asli bila anatomi memungkinkan, tetapi fibrosis dan kalsifikasi reumatik dapat membuat reparasi sulit.
-- Jelaskan AF, LA enlargement dan emboli sistemik pada MS reumatik. :: Mitral stenosis menaikkan tekanan atrium kiri dan menyebabkan dilatasi serta fibrosis atrium, sehingga atrial fibrillation (AF) semakin mudah terjadi.
-- Jelaskan hipertensi pulmonal dan gagal jantung kanan. :: Tekanan LA yang tinggi menular ke vena dan kapiler paru; tekanan yang menetap menyebabkan postcapillary pulmonary hypertension dan pada fase lanjut remodeling arteri pulmonalis.
-- Jelaskan kehamilan dan penyakit katup reumatik (Penyakit Jantung Reumatik). :: Kehamilan menaikkan volume plasma, curah jantung dan denyut jantung.
-- Jelaskan profilaksis RHD bukan profilaksis infective endocarditis. :: Profilaksis sekunder RHD bertujuan mencegah serangan ARF berulang, biasanya dengan BPG berkala bertahun-tahun.
-- Jelaskan screening RHD pada populasi berisiko (Penyakit Jantung Reumatik). :: WHF 2023 menggunakan pendekatan active case finding dengan portable echocardiography, skrining terstruktur, konfirmasi echo lengkap, kemudian stratifikasi stage A–D. Temuan subklinis dapat ditemukan pada anak tanpa riwayat ARF yang terdiagnosis.
+- [Demam rematik] Bakteri apa memicu demam rematik setelah infeksi tenggorok? :: Streptococcus pyogenes (grup A).
+- [Demam rematik] Sebutkan kriteria mayor Jones pada kasus demam rematik. :: Karditis, artritis, korea, eritema marginatum, nodul.
+- [Demam rematik] Apakah titer ASO tinggi berarti demam rematik aktif? :: Tidak otomatis.
+- [Demam rematik] Apa temuan EKG minor yang sering pada demam rematik? :: Interval PR memanjang.
+- [Penyakit katup] Katup mana paling sering terkena pada penyakit jantung rematik? :: Katup mitral.
+- [Penyakit katup] Kelainan katup apa khas pada penyakit jantung rematik kronik? :: Stenosis mitral.
+- [Penyakit katup] Antibiotik apa dipakai untuk profilaksis sekunder demam rematik? :: Benzatin penisilin G berkala.
+- [Penyakit katup] Komplikasi irama apa sering timbul pada stenosis mitral? :: Fibrilasi atrium.

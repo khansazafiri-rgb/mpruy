@@ -67,7 +67,9 @@ Capsule melekat pada margin glenoid dan anatomical neck humerus, relatif longgar
 
 Anterior-inferior dislocation paling umum. Axillary nerve harus diperhatikan karena berjalan dekat inferior capsule dan surgical neck. Rotator cuff pathology paling sering melibatkan supraspinatus tendon, terutama di subacromial space.
 
-![Glenohumeral joint dan struktur penstabil utama.](https://lh3.googleusercontent.com/d/1jjs9RI4yO8OZkaIioZGUkbOQ8iEBvVrI "“202107 Anterior view of the shoulder joint.svg”, Wikimedia Commons; open-license. Digunakan sebagai orientasi glenohumeral joint")
+![Potongan sendi glenohumeral: labrum, bursa subacromialis, tendon supraspinatus.](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/914_Shoulder_Joint.jpg/960px-914_Shoulder_Joint.jpg "914 Shoulder Joint, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+![Cavitas glenoidalis, labrum, dan lengkung coracoacromial.](https://upload.wikimedia.org/wikipedia/commons/e/ec/Gray328.png "Gray328, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Axilla
 
@@ -91,6 +93,8 @@ Subscapular artery biasanya cabang terbesar part 3 dan membagi menjadi circumfle
 
 Axillary vein terbentuk sekitar inferior border teres major dari basilic vein yang bergabung dengan brachial venae comitantes dan menjadi subclavian vein pada lateral border costa I. Cephalic vein berjalan di deltopectoral groove, menembus clavipectoral fascia, kemudian bermuara ke axillary vein.
 
+![Vena superfisial lengan: cephalica, basilica, mediana cubiti.](https://upload.wikimedia.org/wikipedia/commons/b/ba/Gray574.png "Gray574, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Axillary Lymph Nodes
 
 Kelompok utama adalah pectoral/anterior, subscapular/posterior, humeral/lateral, central, dan apical. Drainase mammae banyak menuju axillary nodes. Secara klinis, level nodal mammae sering dijelaskan relatif terhadap pectoralis minor: level I lateral, level II posterior/deep, level III medial terhadap otot tersebut.
@@ -113,11 +117,17 @@ Terminal branches utama:
 
 ![Brachial plexus: roots, trunks, divisions, cords, dan terminal branches.](https://lh3.googleusercontent.com/d/1qhhMHVoR6BdQG0abgkKxNYagq8TAOp42 "“Brachialplexusdetaileddiagram.jpg”, Patrick John Duggan via Wikimedia Commons, public domain")
 
+![Pleksus brakialis pada tubuh, di atas dan bawah clavicula.](https://upload.wikimedia.org/wikipedia/commons/3/3a/Gray808.png "Gray808, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Lesi Upper dan Lower Trunk
 
 Upper trunk injury (C5–C6, Erb pattern) dapat mengganggu shoulder abduction/lateral rotation dan elbow flexion sehingga muncul pola “waiter’s tip” pada lesi berat. Lower trunk injury (C8–T1, Klumpke pattern) lebih dominan memengaruhi intrinsic hand muscles dan dapat disertai tanda Horner bila T1 sympathetic pathway ikut terlibat.
 
 Interpretasi lesion harus memakai pola motor + sensory + reflex, bukan mnemonic saja, karena cedera klinis sering tidak mengikuti satu level secara sempurna.
+
+```visual
+{"jenis":"hierarki","judul":"Pleksus brakialis","akar":{"t":"Akar C5 sampai T1","d":"pleksus brakialis","anak":[{"t":"Trunkus","d":"superior, medius, inferior","nada":"info","anak":[{"t":"Divisi anterior dan posterior"}]},{"t":"Fasikulus","d":"lateral, posterior, medial","nada":"warn","anak":[{"t":"Muskulokutaneus, aksilaris, radialis, medianus, ulnaris"}]}]}}
+```
 
 ## Arm
 
@@ -133,7 +143,6 @@ Median nerve berjalan bersama brachial artery namun biasanya tidak memberi major
 
 Triceps brachii dan anconeus dipersarafi radial nerve. Radial nerve berjalan bersama profunda brachii artery dalam radial groove humerus, membuat keduanya rentan pada midshaft humeral fracture.
 
-![Otot posterior shoulder/arm dan hubungan regional humerus.](https://lh3.googleusercontent.com/d/182RRAxhQp40WX0fr0c67vNneVUw1WjYC "“UpperArmMuscles.jpg”, Leo Testut via Wikimedia Commons, public domain")
 
 ### Brachial Artery
 
@@ -143,6 +152,8 @@ Brachial artery merupakan kelanjutan axillary artery setelah inferior border ter
 
 Elbow complex mencakup humeroulnar, humeroradial, dan proximal radioulnar articulations. Flexion-extension terutama pada humeroulnar/humeroradial joints; pronation-supination melibatkan proximal dan distal radioulnar joints.
 
+![Sendi siku: kapsul, ligamentum anulare, dan ligamentum kolateral.](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/915_Elbow_Joint.jpg/960px-915_Elbow_Joint.jpg "915 Elbow Joint, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ### Cubital Fossa
 
 **Batas umum cubital fossa**: superior garis antara epicondyles; medial pronator teres; lateral brachioradialis. Floor terutama brachialis dan supinator. Roof mencakup skin, superficial fascia, deep fascia, median cubital vein, dan bicipital aponeurosis.
@@ -151,7 +162,6 @@ Isi utama dari lateral ke medial sering diingat sebagai TAN: biceps Tendon, brac
 
 Median cubital vein sering digunakan untuk venipuncture. Bicipital aponeurosis memberi lapisan proteksi terhadap brachial artery dan median nerve yang lebih dalam.
 
-![Anterior elbow/cubital fossa dan struktur neurovaskular utamanya.](https://lh3.googleusercontent.com/d/1F1mYj6EtQGb9u6O0EBCAzuakWBrlw-6i "“202107 Anterior view of the elbow joint.svg”, Wikimedia Commons; open-license")
 
 ### Landmark Trauma di Sekitar Elbow
 
@@ -189,6 +199,8 @@ Distal row — trapezium, trapezoid, capitate, hamate.
 
 Flexor retinaculum melekat secara umum pada scaphoid tubercle dan trapezium lateral, serta pisiform dan hook of hamate medial, membentuk roof carpal tunnel.
 
+![Tulang pergelangan dan tangan, tampak depan dan belakang.](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/806_Hand_and_Wrist.jpg/960px-806_Hand_and_Wrist.jpg "806 Hand and Wrist, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ### Carpal Tunnel
 
 Isi carpal tunnel adalah median nerve dan sembilan flexor tendons: empat FDS, empat FDP, dan satu FPL. Flexor carpi radialis berjalan dalam compartment tersendiri terkait retinaculum dan bukan isi tunnel utama. Ulnar nerve dan ulnar artery juga berada di luar carpal tunnel, berjalan lebih superficial melalui Guyon canal.
@@ -206,6 +218,10 @@ Guyon canal berada di sisi ulnar wrist antara pisiform dan hook of hamate region
 ### Palmar Aponeurosis dan Flexor Tendon System
 
 Palmar aponeurosis menstabilkan skin palm dan melindungi struktur lebih dalam. Flexor tendons berjalan dalam synovial sheaths. FDS berinsersi pada middle phalanges setelah membelah untuk memberi jalan FDP; FDP menuju distal phalanges. Extensor expansion mengintegrasikan tendon extensor dengan lumbricals dan interossei.
+
+![Selubung sinovial tendon fleksor di tangan.](https://upload.wikimedia.org/wikipedia/commons/0/02/Gray423.png "Gray423, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Aponeurosis palmaris beserta saraf dan pembuluh superfisial.](https://upload.wikimedia.org/wikipedia/commons/9/98/Gray425.png "Gray425, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Thenar dan Hypothenar Muscles
 
@@ -245,6 +261,8 @@ Peripheral nerve territories tidak sama dengan dermatomes. Axillary nerve member
 
 Dermatomes upper limb secara umum: C5 lateral upper arm, C6 thumb/lateral forearm, C7 middle digit, C8 little digit/medial forearm, T1 medial arm; batas nyata overlap dan variasi individual.
 
+![Peta dermatom: perhatikan C5 sampai T1 di lengan.](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Grant_1962_663.png/960px-Grant_1962_663.png "Grant 1962 663, Grant, John Charles Boileau, via Wikimedia Commons, Public domain")
+
 ## Integrated Peripheral Nerve Lesion Map
 
 ### Axillary Nerve
@@ -266,6 +284,10 @@ Proximal lesion memengaruhi pronation, banyak wrist/finger flexors, thenar funct
 ### Ulnar Nerve
 
 Lesion di elbow dapat memengaruhi FCU, medial FDP, dan intrinsic hand muscles; lesion di Guyon canal lebih distal sehingga forearm muscles dapat spared. Ulnar claw tampak lebih nyata pada distal lesion dibanding proximal lesion karena pada proximal lesion FDP medial juga lemah—fenomena “ulnar paradox”.
+
+```visual
+{"jenis":"pasangan","judul":"Lesi saraf dan tandanya","pasangan":[{"a":"Radialis","b":"Wrist drop"},{"a":"Medianus di pergelangan","b":"Kelemahan oposisi ibu jari"},{"a":"Ulnaris","b":"Claw hand jari manis dan kelingking"},{"a":"Aksilaris","b":"Abduksi bahu lemah"},{"a":"Toraksikus longus","b":"Skapula bersayap"}]}
+```
 
 ## Clinical Correlations {klinis}
 
@@ -292,6 +314,49 @@ Lateral epicondylitis berkaitan dengan common extensor origin; medial epicondyli
 ### Compartment dan Vascular Injury
 
 Brachial artery injury dapat mengancam perfusi forearm/hand. Volkmann ischemic contracture dapat terjadi setelah ischemic injury forearm compartment, terutama dalam konteks trauma supracondylar pada anak.
+
+## Tulang dan Sendi Ekstremitas Atas
+
+- **Clavicula**: menyambungkan sternum dengan acromion (**articulatio acromioclavicularis**). Fraktur sepertiga tengah membuat fragmen medial tertarik ke atas oleh **sternocleidomastoideus**.
+- **Scapula**: cavitas glenoidalis menerima caput humeri; acromion dan processus coracoideus menjadi tempat lekat.
+- **Humerus**: **trochlea** bersendi dengan incisura trochlearis ulnae; capitulum dengan caput radii.
+- **Lengan bawah**: **radius di lateral** (sisi ibu jari), ulna di medial. **Olecranon** adalah tonjolan siku.
+- **Karpal**: **scaphoideum** dan lunatum bersendi dengan radius. **Pisiforme** adalah tulang sesamoid pada tendon flexor carpi ulnaris. **Hamatum** punya kait (hamulus).
+- **Pronasi-supinasi**: radius berputar mengelilingi ulna di sendi radioulnar proksimal dan distal.
+
+> [!klinis] Lengan anak ditarik tiba-tiba
+> Caput radii bisa lolos dari **ligamentum anulare** (*pulled elbow*). Anak menolak memakai lengannya, yang biasanya tergantung dalam posisi pronasi.
+
+![Clavicula kiri beserta tempat lekat ototnya.](https://upload.wikimedia.org/wikipedia/commons/b/b9/Gray200.png "Gray200, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Scapula dari belakang: fossa supraspinata dan infraspinata.](https://upload.wikimedia.org/wikipedia/commons/f/f0/Gray203.png "Gray203, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Humerus dari depan.](https://upload.wikimedia.org/wikipedia/commons/a/ad/Gray207.png "Gray207, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+## Fakta Tambahan yang Sering Ditanyakan
+
+### Otot
+
+- **Brachialis**: fleksor siku paling kuat, bekerja dalam pronasi maupun supinasi. **Biceps** (insersi tuberositas radii): supinator kuat saat siku fleksi.
+- **Latissimus dorsi** (n. thoracodorsalis): ekstensi, adduksi, rotasi medial humerus.
+- **Rhomboideus** dipersarafi n. dorsalis scapulae. **Subscapularis** berinsersi di tuberculum minus.
+- **FDP** berinsersi di basis falang distal, jadi satu-satunya penekuk sendi DIP.
+- **Lumbricales**: fleksi MCP dan ekstensi IP.
+
+### Saraf, vena, limfe
+
+- Kulit puncak bahu dipersarafi **nn. supraclaviculares** dari **pleksus servikalis**, bukan pleksus brakialis.
+- Saraf kulit lengan ada yang lateral, medial, dan posterior; **tidak ada saraf kulit "anterior"** bernama.
+- Fasciculus posterior = gabungan **divisi posterior ketiga truncus**; cabang terminalnya n. axillaris dan n. radialis.
+- **V. cephalica** (lateral) masuk lewat sulcus deltopectoralis. **V. basilica** bergabung dengan vv. brachiales menjadi v. axillaris.
+- Limfe superfisial sisi lateral tangan bisa langsung menuju **nodi deltopectorales**.
+- Nyeri rujukan jantung ke sisi medial lengan kiri mengikuti dermatom **T1-T2**.
+
+### Tangan
+
+- **Bursa ulnaris** menyelubungi tendon fleksor bersama dan bersambung dengan selubung jari kelingking, sehingga infeksinya mudah naik.
+- **Kontraktur Dupuytren**: penebalan **aponeurosis palmaris**, jari manis dan kelingking tertarik fleksi.
+- Setelah fraktur radius distal, tendon **extensor pollicis longus** (kompartemen ekstensor ke-3) bisa ruptur: IP ibu jari tidak bisa diekstensikan.
 
 ## High-Yield dan Exam Traps {highyield}
 
@@ -328,31 +393,29 @@ Brachial artery injury dapat mengancam perfusi forearm/hand. Volkmann ischemic c
 
 ## Flashcard {kartu}
 
-- [Quadrangular Space] Pada Quadrangular Space, apa batas umumnya (Anatomi Ekstremitas Atas)? :: Superior teres minor, inferior teres major, medial long head triceps, lateral surgical neck humerus. Isinya adalah axillary nerve dan posterior circumflex humeral artery. Karena itu, fracture surgical neck humerus dapat mencederai keduanya.
-- [Cubital Fossa] Jelaskan Batas umum cubital fossa (Anatomi Ekstremitas Atas). :: Superior garis antara epicondyles; medial pronator teres; lateral brachioradialis. Floor terutama brachialis dan supinator. Roof mencakup skin, superficial fascia, deep fascia, median cubital vein, dan bicipital aponeurosis.
-- [Anatomi Ekstremitas Atas] Apa jawaban atau kesimpulan untuk petunjuk berikut: Long thoracic nerve berada superficial pada serratus anterior; injury pada Anatomi Ekstremitas Atas? :: Winged scapula
-- [Anatomi Ekstremitas Atas] Apa yang dimaksud dengan SITS pada Anatomi Ekstremitas Atas? :: Supraspinatus, infraspinatus, teres minor, subscapularis
-- [Anatomi Ekstremitas Atas] Apa yang dimaksud dengan Brachial plexus pada Anatomi Ekstremitas Atas? :: C5–T1 → roots, trunks, divisions, cords, branches
-- [Anatomi Ekstremitas Atas] Apa yang perlu diketahui tentang Cubital fossa pada Anatomi Ekstremitas Atas? :: Tendon–artery–median nerve; radial nerve berada lebih lateral
-- [Anatomi Ekstremitas Atas] Apa yang dimaksud dengan Anatomical snuffbox floor pada Anatomi Ekstremitas Atas? :: Scaphoid + trapezium; radial artery melintas
-- [Anatomi Ekstremitas Atas] Apa yang dimaksud dengan Recurrent branch median nerve pada Anatomi Ekstremitas Atas? :: Motor thenar branch; jangan disamakan dengan palmar cutaneous branch
-- [Anatomi Ekstremitas Atas] Apa yang dimaksud dengan Shoulder abduction 0–15/15–90/>90 pada Anatomi Ekstremitas Atas? :: Simplifikasi fungsional, bukan batas absolut
-- [Brachial Plexus] Sebutkan terminal branches utama pada Brachial Plexus (Anatomi Ekstremitas Atas). :: • Musculocutaneous nerve — lateral cord
-  • Median nerve — kontribusi lateral dan medial cords
-  • Ulnar nerve — medial cord
-  • Axillary nerve — posterior cord
-  • Radial nerve — posterior cord
-- Jelaskan peta Besar Ekstremitas Atas dan Compartment Logic (Anatomi Ekstremitas Atas). :: Ekstremitas atas dirancang terutama untuk mobilitas dan positioning tangan.
-- Jelaskan pectoral Region (Anatomi Ekstremitas Atas). :: Pectoralis major memiliki clavicular head dan sternocostal head.
-- Jelaskan scapular Region dan Scapular Spaces (Anatomi Ekstremitas Atas). :: Posterior shoulder mencakup trapezius, deltoid, supraspinatus, infraspinatus, teres minor, teres major, dan long head triceps.
-- Jelaskan shoulder Complex (Anatomi Ekstremitas Atas). :: Shoulder complex mencakup sternoclavicular, acromioclavicular, dan glenohumeral joints serta scapulothoracic articulation fungsional. Glenohumeral joint adalah synovial ball-and-socket joint dengan mobility besar namun stability osseous relatif kecil karena glenoid fossa dangkal. Glenoid labrum memperdalam socket.
-- Apa yang dimaksud dengan Axilla (Anatomi Ekstremitas Atas)? :: Axilla merupakan ruang pyramidal antara thoracic wall dan upper limb yang berfungsi sebagai distribution center neurovascular dan lymphatic.
-- Jelaskan brachial Plexus (Anatomi Ekstremitas Atas). :: Brachial plexus terutama berasal dari anterior rami C5–T1. Organisasi klasik adalah Roots → Trunks → Divisions → Cords → Branches.
-- Apa yang dimaksud dengan Arm (Anatomi Ekstremitas Atas)? :: Deep brachial fascia dan medial/lateral intermuscular septa membagi arm menjadi anterior dan posterior compartments.
-- Jelaskan elbow dan Cubital Fossa (Anatomi Ekstremitas Atas). :: Elbow complex mencakup humeroulnar, humeroradial, dan proximal radioulnar articulations. Flexion-extension terutama pada humeroulnar/humeroradial joints; pronation-supination melibatkan proximal dan distal radioulnar joints.
-- Jelaskan forearm Anterior: Flexor–Pronator Compartment (Anatomi Ekstremitas Atas). :: Mayoritas otot anterior berasal dari common flexor origin pada medial epicondyle dan dipersarafi median nerve.
-- Apa yang dimaksud dengan Wrist (Anatomi Ekstremitas Atas)? :: Carpal bones dari lateral ke medial: Proximal row — scaphoid, lunate, triquetrum, pisiform.
-- Apa yang dimaksud dengan Hand (Anatomi Ekstremitas Atas)? :: Palmar aponeurosis menstabilkan skin palm dan melindungi struktur lebih dalam. Flexor tendons berjalan dalam synovial sheaths. FDS berinsersi pada middle phalanges setelah membelah untuk memberi jalan FDP; FDP menuju distal phalanges. Extensor expansion mengintegrasikan tendon extensor dengan lumbricals dan interossei.
-- Jelaskan anatomical Snuffbox (Anatomi Ekstremitas Atas). :: Batas lateral/anterior dibentuk tendons abductor pollicis longus dan extensor pollicis brevis; batas medial/posterior oleh extensor pollicis longus. Floor terutama scaphoid dan trapezium. Radial artery melintasi floor.
-- Jelaskan cutaneous Innervation dan Dermatomes (Anatomi Ekstremitas Atas). :: Peripheral nerve territories tidak sama dengan dermatomes.
-- Jelaskan integrated Peripheral Nerve Lesion Map (Anatomi Ekstremitas Atas). :: Risk: surgical neck fracture, inferior shoulder dislocation. Motor: deltoid dan teres minor. Defisit: abduction terutama setelah fase awal, flattened shoulder contour pada denervation berat. Sensory: superior lateral arm.
+- [Tulang dan sendi] Karpal deret proksimal dari lateral? :: Scaphoideum, lunatum, triquetrum, pisiforme.
+- [Tulang dan sendi] Karpal deret distal dari lateral? :: Trapezium, trapezoideum, capitatum, hamatum.
+- [Tulang dan sendi] Tulang karpal tersering fraktur dan risikonya? :: Scaphoideum; nekrosis avaskular kutub proksimal.
+- [Tulang dan sendi] Struktur apa yang cedera pada pulled elbow? :: Caput radii lolos dari ligamentum anulare.
+- [Bahu dan aksila] Otot apa saja pembentuk rotator cuff bahu? :: Supraspinatus, infraspinatus, teres minor, subscapularis.
+- [Bahu dan aksila] Siapa memulai abduksi, siapa melanjutkan? :: Supraspinatus, lalu deltoid; di atas 90 derajat trapezius dan serratus anterior.
+- [Bahu dan aksila] Apa yang melewati spatium quadrangulare di bahu? :: N. axillaris dan a. circumflexa humeri posterior.
+- [Bahu dan aksila] Pembagi a. axillaris menjadi tiga bagian? :: M. pectoralis minor.
+- [Bahu dan aksila] Apa akibat lesi nervus thoracicus longus? :: Scapula alata (serratus anterior lumpuh).
+- [Pleksus dan saraf] Dari akar saraf mana pleksus brakialis berasal? :: C5 sampai T1.
+- [Pleksus dan saraf] Apa cabang terminal fasciculus posterior pleksus brakialis? :: N. axillaris dan n. radialis.
+- [Pleksus dan saraf] N. medianus dibentuk dari mana? :: Fasciculus lateralis dan medialis.
+- [Pleksus dan saraf] Bagaimana gambaran lesi trunkus superior C5-C6? :: Erb: lengan adduksi, rotasi medial, siku ekstensi.
+- [Pleksus dan saraf] Fraktur batang humerus berisiko mencederai struktur apa? :: N. radialis dan a. profunda brachii; wrist drop.
+- [Pleksus dan saraf] Saraf apa yang terancam fraktur epicondylus medialis? :: N. ulnaris.
+- [Lengan bawah] Isi fossa cubiti dari lateral ke medial? :: Tendon biceps, a. brachialis, n. medianus.
+- [Lengan bawah] Otot anterior yang dipersarafi ulnaris? :: Flexor carpi ulnaris dan separuh medial FDP.
+- [Lengan bawah] Apa tanda khas lesi nervus interosseus anterior? :: Tidak bisa membentuk tanda OK; tanpa hilang rasa.
+- [Lengan bawah] Otot posterior lengan bawah dipersarafi? :: N. radialis dan cabangnya.
+- [Tangan] Struktur apa saja yang mengisi carpal tunnel? :: N. medianus, 4 tendon FDS, 4 FDP, 1 FPL.
+- [Tangan] Apa yang melewati canalis Guyon di pergelangan? :: N. dan a. ulnaris, antara pisiforme dan hamulus hamati.
+- [Tangan] Kenapa rasa telapak tengah utuh pada CTS? :: Ramus palmaris berjalan di luar terowongan.
+- [Tangan] Apa fungsi otot interossei dorsal dan palmar? :: Dorsal abduksi, palmar adduksi.
+- [Tangan] Arcus palmaris superfisialis dan profundus? :: Superfisialis dari ulnaris, profundus dari radialis.
+- [Tangan] Apa batas dan dasar anatomical snuffbox? :: APL dan EPB; EPL. Dasar scaphoideum, dilewati a. radialis.
+- [Tangan] Tes apa untuk menilai fungsi adductor pollicis? :: Tanda Froment (n. ulnaris).

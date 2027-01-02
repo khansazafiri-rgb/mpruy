@@ -77,6 +77,8 @@ Transversalis fascia melapisi permukaan internal transversus abdominis dan merup
 
 Tiga flat muscles menyusun dinding lateral: external oblique, internal oblique, dan transversus abdominis. Di anterior terdapat rectus abdominis, dengan pyramidalis kecil yang tidak selalu ada.
 
+![M. obliquus externus dan anulus inguinalis superficialis.](https://upload.wikimedia.org/wikipedia/commons/e/e8/Gray392.png "Gray392, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### External oblique
 
 External oblique adalah layer paling superficial dari tiga flat muscles. Serabutnya berjalan terutama inferomedial—sering dianalogikan seperti arah tangan masuk saku. Aponeurosisnya berkontribusi pada rectus sheath, linea alba, superficial inguinal ring, dan inferiorly melipat membentuk inguinal ligament.
@@ -110,6 +112,8 @@ Bersama-sama otot abdominal wall:
 ## Rectus Sheath, Linea Alba, dan Arcuate Line
 
 Rectus sheath dibentuk oleh aponeuroses external oblique, internal oblique, dan transversus abdominis. Susunannya berubah pada level arcuate line, sehingga gambar cross-section jauh lebih berguna daripada hafalan satu kalimat.
+
+![Dinding perut dibuka: linea arcuata (semicircularis), pembuluh epigastrika inferior, conjoint tendon, dan funikulus spermatikus.](https://upload.wikimedia.org/wikipedia/commons/d/df/Gray398.png "Gray398, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Di atas arcuate line
 
@@ -178,6 +182,8 @@ Inguinal ligament adalah rolled inferior border external oblique aponeurosis dar
 
 Inguinal canal adalah passage oblik kira-kira 4 cm di lower anterior abdominal wall, superior dan hampir paralel terhadap medial half inguinal ligament. Canal berjalan dari deep inguinal ring menuju superficial inguinal ring.
 
+![M. transversus abdominis, funikulus spermatikus, dan lapisan di sekitarnya.](https://upload.wikimedia.org/wikipedia/commons/6/68/Gray396.png "Gray396, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Deep inguinal ring
 
 Deep ring adalah opening pada transversalis fascia, terletak lateral terhadap inferior epigastric vessels. Ini adalah entrance utama spermatic cord pada male dan round ligament of uterus pada female.
@@ -197,8 +203,6 @@ Superficial ring adalah triangular opening pada external oblique aponeurosis, su
 
 Pada male, canal mengandung spermatic cord; pada female, round ligament of uterus. Genital branch of genitofemoral nerve mengikuti struktur canal. Ilioinguinal nerve adalah exam trap penting: saraf ini berjalan melalui sebagian inguinal canal dan keluar superficial ring, tetapi tidak memasuki canal melalui deep inguinal ring.
 
-![Skema pembentukan inguinal canal oleh abdominal wall muscles dan aponeuroses.](https://lh3.googleusercontent.com/d/1XS7L5CVBpJflj9mQ0Ch_EZfCUZyU3ro_ "Regione Inguinale Schema, Wikimedia Commons, public domain")
-
 ## Hesselbach Triangle dan Inguinal Hernia
 
 Inguinal/Hesselbach triangle adalah area lemah relatif pada lower anterior abdominal wall. Batas yang paling berguna:
@@ -208,6 +212,8 @@ Inguinal/Hesselbach triangle adalah area lemah relatif pada lower anterior abdom
 - **inferior**: inguinal ligament.
 
 Hubungan terhadap inferior epigastric vessels adalah landmark terpenting dalam membedakan direct dan indirect inguinal hernia.
+
+![Letak anulus inguinalis dan anulus femoralis di permukaan.](https://upload.wikimedia.org/wikipedia/commons/b/b4/Gray1227.png "Gray1227, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Indirect inguinal hernia
 
@@ -224,6 +230,10 @@ Ringkasan spatial:
 
 ![Inguinal triangle dan hubungannya dengan inferior epigastric vessels serta deep inguinal ring, tampak dari sisi internal abdomen. Dennis M. DePace via Wikimedia Commons, CC BY-SA 4.0.](https://lh3.googleusercontent.com/d/1nGVqJPcEQKmdDp4muqPOfcXKRTyy4afa "“Inguinal Region Interior View.jpg”, Dennis M. DePace via Wikimedia Commons, CC BY-SA 4.0")
 
+```visual
+{"jenis":"banding","judul":"Hernia inguinalis lateralis atau medialis","panel":[{"judul":"Indirek (lateral)","nilai":["Lewat anulus inguinalis profundus","Lateral"],"nada":"info"},{"judul":"Direk (medial)","nilai":["Lewat segitiga Hesselbach","Medial"],"nada":"warn"}],"baris":["Jalur","Letak terhadap pembuluh epigastrik inferior"]}
+```
+
 ## Peritoneum dan Peritoneal Cavity
 
 Peritoneum adalah serous membrane terbesar tubuh dan mempunyai dua lapisan kontinu:
@@ -232,6 +242,10 @@ Peritoneum adalah serous membrane terbesar tubuh dan mempunyai dua lapisan konti
 - visceral peritoneum menutupi permukaan organ.
 
 Peritoneal cavity adalah potential space di antara keduanya, normalnya hanya mengandung sedikit lubricating fluid. Pada male cavity tertutup; pada female terdapat komunikasi tidak langsung dengan exterior melalui uterine tubes, uterus, dan vagina.
+
+![Potongan sagital perempuan: greater sac, lesser sac, omentum, dan kantong panggul.](https://upload.wikimedia.org/wikipedia/commons/8/8d/Gray1035.png "Gray1035, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Potongan melintang: organ dengan mesenterium dan organ retroperitoneal.](https://upload.wikimedia.org/wikipedia/commons/1/19/Gray1038.png "Gray1038, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Innervation
 
@@ -248,6 +262,8 @@ Sebagian organ berkembang sebagai secondarily retroperitoneal karena mesentery p
 Mesentery adalah double layer of peritoneum yang menghubungkan organ dengan dinding, terutama posterior abdominal wall, sekaligus menjadi conduit untuk arteries, veins, lymphatics, nodes, autonomic nerves, dan connective tissue.
 
 Peritoneal ligament adalah double layer peritoneum yang menghubungkan organ dengan organ atau organ dengan wall. Istilah “ligament” di sini tidak selalu berarti ligament fibrous seperti pada joint.
+
+![Potongan melintang lesser sac: foramen epiploicum, ligamentum falciforme, omentum minus, dan ligamentum gastrolienale.](https://upload.wikimedia.org/wikipedia/commons/8/8d/Gray1039.png "Gray1039, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Greater omentum
 
@@ -296,6 +312,8 @@ Peritoneal reflections tidak memisahkan abdomen menjadi ruang tertutup sempurna.
 
 Diaphragm adalah musculotendinous partition berbentuk dome antara thoracic dan abdominal cavities. Central tendon berada superiorly, sedangkan muscular fibers berasal dari peripheral attachments.
 
+![Diafragma dari bawah: foramen vena cava, hiatus esofagus, hiatus aorta, crus, dan ligamentum arcuatum.](https://upload.wikimedia.org/wikipedia/commons/4/4d/Gray391.png "Gray391, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Attachments
 
 - **Sternal part**: posterior xiphoid region.
@@ -331,8 +349,6 @@ Small passages juga membawa sympathetic trunks, splanchnic nerves, dan vessels m
 
 Motor supply utama diaphragm berasal dari right dan left phrenic nerves (C3–C5). Sensory supply central diaphragm terutama phrenic; peripheral portions juga mendapat sensory contribution dari lower intercostal/subcostal nerves. Iritasi central diaphragmatic peritoneum atau pleura dapat memberi referred pain ke shoulder melalui C3–C5.
 
-![Diaphragm tampak inferior: central tendon, crura, dan openings untuk IVC, esophagus, dan aorta. Wikimedia Commons, CC BY 1.0.](https://lh3.googleusercontent.com/d/1u6MzP9qAsVmSO8pETPwvO-9K_iOUskp9 "“Le diaphragme vue inférieure.jpg”, Raziel via Wikimedia Commons, CC BY 1.0")
-
 ## Posterior Abdominal Wall
 
 Posterior abdominal wall adalah boundary sekaligus conduit besar antara thorax, abdomen, pelvis, dan lower limbs. Bony framework mencakup lumbar vertebrae, upper sacrum, iliac bones, serta ribs XI–XII superiorly.
@@ -366,6 +382,10 @@ Thoracolumbar fascia membungkus deep back/posterior abdominal muscles dan menjad
 ## Lumbar Plexus dan Hubungan Neurovascular Posterior Wall
 
 Lumbar plexus dibentuk terutama anterior rami L1–L4 di dalam posterior part psoas major. Cara paling efektif menghafalnya adalah dari hubungan cabang dengan psoas.
+
+![Skema plexus lumbalis L1–L4.](https://upload.wikimedia.org/wikipedia/commons/8/8d/Gray822.png "Gray822, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Plexus lumbalis di dinding belakang perut dan hubungannya dengan psoas.](https://upload.wikimedia.org/wikipedia/commons/7/7c/Gray823.png "Gray823, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Cabang relatif terhadap psoas
 
@@ -419,6 +439,46 @@ Congenital defects dapat memungkinkan abdominal viscera masuk thorax, misalnya p
 
 Secara anatomi, akses ke peritoneal cavity harus mempertimbangkan inferior epigastric vessels, organ distension, scars, dan fluid location. Pemilihan site/procedure nyata membutuhkan clinical examination, imaging bila perlu, serta protokol keterampilan klinis; catatan ini tidak menggantikan pelatihan prosedural.
 
+## Lipatan Peritoneum Satu per Satu
+
+- **Ligamentum falciforme**: hepar ke dinding depan dan diafragma; di tepi bebasnya ada ligamentum teres hepatis. Isinya **bukan** triad portal.
+- **Ligamentum hepatoduodenale**: berisi triad portal (v. porta, a. hepatica propria, ductus choledochus).
+- **Ligamentum gastrocolicum**: bagian omentum majus antara curvatura major dan colon transversum.
+- **Ligamentum gastrolienale (gastrosplenicum)**: berisi vasa gastrica brevia dan a. gastro-omentalis sinistra.
+- **Akar mesenterium**: miring dari flexura duodenojejunalis ke junctio ileocaecalis, melintasi duodenum bagian horizontal, aorta, dan v. cava inferior.
+
+## Retroperitoneal atau Intraperitoneal?
+
+- **Retroperitoneal primer** (sejak awal di belakang): ginjal, ureter, kelenjar adrenal, aorta, v. cava inferior.
+- **Retroperitoneal sekunder** (awalnya punya mesenterium lalu menempel): colon ascendens dan descendens, sebagian besar duodenum, pankreas **kecuali cauda**.
+- **V. renalis sinistra** melintas di **depan aorta, di belakang a. mesenterica superior**.
+- **Ureter** turun di permukaan depan m. psoas major.
+
+```visual
+{"jenis":"pasangan","judul":"Intraperitoneal atau retroperitoneal","pasangan":[{"a":"Lambung","b":"Intraperitoneal"},{"a":"Ginjal","b":"Retroperitoneal primer"},{"a":"Pankreas (kecuali ekor)","b":"Retroperitoneal sekunder"}]}
+```
+
+## Ruang Peritoneum di Panggul dan Jalur Cairan
+
+- Laki-laki: titik terendah **excavatio rectovesicalis**, rongga tertutup.
+- Perempuan: titik terendah **excavatio rectouterina (kavum Douglas)**; rongga berhubungan dengan luar lewat tuba, uterus, dan vagina.
+- Kandung kemih yang penuh **naik di antara peritoneum dan dinding depan**, sehingga bisa ditusuk suprapubik tanpa menembus peritoneum.
+- **Sulcus paracolicus kanan** adalah jalur utama cairan antara ruang infrakolik dan suprakolik.
+- Saat telentang, cairan berkumpul di **recessus hepatorenalis**.
+
+![Lantai peritoneum panggul laki-laki: fossa paravesical dan pararectal.](https://upload.wikimedia.org/wikipedia/commons/1/1e/Gray1037.png "Gray1037, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+## Hernia dan Lipatan Selangkangan
+
+- **Hernia femoralis**: lewat kanalis femoralis, **di bawah** ligamentum inguinale dan medial dari v. femoralis.
+- **Hernia Spigelian**: lewat titik lemah di **linea semilunaris**.
+- **Processus vaginalis yang tetap terbuka** menyebabkan hidrokel komunikans atau hernia indirek sampai skrotum.
+- **Fascia cremasterica** berasal dari m. obliquus internus.
+- **Fascia Camper** (lemak) dan **Scarpa** (membran). Ke perineum, Scarpa berlanjut sebagai **fascia Colles**. Karena Scarpa menyatu dengan fascia lata, urin yang keluar ke dinding perut **tidak turun ke paha**.
+
+> [!klinis] Abses psoas
+> M. psoas major lewat di bawah ligamentum inguinale menuju trochanter minor, sehingga abses dari retroperitoneum bisa muncul sebagai benjolan di paha.
+
 ## High-Yield & Exam Traps {highyield}
 
 - Four quadrants ≠ nine regions; keduanya adalah sistem surface localization.
@@ -452,57 +512,25 @@ Secara anatomi, akses ke peritoneal cavity harus mempertimbangkan inferior epiga
 
 ## Flashcard {kartu}
 
-- [Di atas arcuate line] Jelaskan anterior rectus sheath dalam konteks Di atas arcuate line. :: External oblique aponeurosis + anterior lamina internal oblique
-- [Di atas arcuate line] Jelaskan posterior rectus sheath dalam konteks Di atas arcuate line. :: Posterior lamina internal oblique + transversus abdominis aponeurosis.
-- [Walls of the inguinal canal] Apa struktur atau batas anterior wall pada Walls of the inguinal canal? :: External oblique aponeurosis, diperkuat laterally oleh internal oblique fibers.
-- [Walls of the inguinal canal] Apa struktur atau batas posterior wall pada Walls of the inguinal canal? :: Transversalis fascia, diperkuat medially oleh conjoint tendon/falx inguinalis pada banyak individu.
-- [Walls of the inguinal canal] Apa yang dimaksud dengan Roof pada Walls of the inguinal canal? :: Arching fibers internal oblique dan transversus abdominis.
-- [Walls of the inguinal canal] Apa yang dimaksud dengan Floor pada Walls of the inguinal canal? :: Inguinal ligament, dengan lacunar ligament memberi kontribusi medial.
-- [Hesselbach Triangle dan Inguinal Hernia] Apa struktur atau batas medial pada Hesselbach Triangle dan Inguinal Hernia? :: Lateral border rectus abdominis
-- [Hesselbach Triangle dan Inguinal Hernia] Apa struktur atau batas lateral pada Hesselbach Triangle dan Inguinal Hernia? :: Inferior epigastric vessels
-- [Omental/epiploic foramen] Apa struktur atau batas anterior pada Omental/epiploic foramen (Anatomi Abdomen (Dinding, Rongga Peritoneum))? :: Hepatoduodenal ligament dengan portal triad
-- [Omental/epiploic foramen] Apa struktur atau batas superior pada Omental/epiploic foramen (Anatomi Abdomen (Dinding, Rongga Peritoneum))? :: Caudate lobe of liver
-- [Omental/epiploic foramen] Apa struktur atau batas inferior pada Omental/epiploic foramen (Anatomi Abdomen (Dinding, Rongga Peritoneum))? :: First/superior part of duodenum.
-- [Attachments] Apa yang dimaksud dengan Sternal part pada Attachments (Anatomi Abdomen (Dinding, Rongga Peritoneum))? :: Posterior xiphoid region.
-- [Attachments] Apa yang dimaksud dengan Costal part pada Attachments (Anatomi Abdomen (Dinding, Rongga Peritoneum))? :: Internal surfaces lower six ribs/costal cartilages.
-- [Attachments] Apa yang dimaksud dengan Lumbar part pada Attachments (Anatomi Abdomen (Dinding, Rongga Peritoneum))? :: Right dan left crura serta arcuate ligaments.
-- [Anatomi Abdomen (Dinding, Rongga Peritoneum)] Apa yang dimaksud dengan Layer deep setelah abdominal muscles pada Anatomi Abdomen (Dinding, Rongga Peritoneum)? :: Transversalis fascia → extraperitoneal tissue → parietal peritoneum
-- [Anatomi Abdomen (Dinding, Rongga Peritoneum)] Apa yang dimaksud dengan Inguinal ligament pada Anatomi Abdomen (Dinding, Rongga Peritoneum)? :: ASIS → pubic tubercle
-- [Anatomi Abdomen (Dinding, Rongga Peritoneum)] Apa yang dimaksud dengan Deep inguinal ring pada Anatomi Abdomen (Dinding, Rongga Peritoneum)? :: Opening transversalis fascia dan lateral terhadap inferior epigastric vessels
-- [Anatomi Abdomen (Dinding, Rongga Peritoneum)] Apa yang dimaksud dengan Superficial inguinal ring pada Anatomi Abdomen (Dinding, Rongga Peritoneum)? :: Opening external oblique aponeurosis
-- [Anatomi Abdomen (Dinding, Rongga Peritoneum)] Apa yang perlu diketahui tentang Hesselbach triangle pada Anatomi Abdomen (Dinding, Rongga Peritoneum)? :: Rectus lateral border, inferior epigastric vessels, inguinal ligament
-- [Anatomi Abdomen (Dinding, Rongga Peritoneum)] Apa yang dimaksud dengan Peritoneal cavity pada Anatomi Abdomen (Dinding, Rongga Peritoneum)? :: Potential space, bukan rongga normal berisi udara
-- [Anatomi Abdomen (Dinding, Rongga Peritoneum)] Apa yang perlu diketahui tentang Omental foramen boundaries pada Anatomi Abdomen (Dinding, Rongga Peritoneum)? :: Hepatoduodenal ligament anterior, IVC posterior, caudate lobe superior, first duodenum inferior
-- [Anatomi Abdomen (Dinding, Rongga Peritoneum)] Apa yang dimaksud dengan Phrenic C3–C5 pada Anatomi Abdomen (Dinding, Rongga Peritoneum)? :: Motor utama diaphragm
-- [Nine regions] Sebutkan nama regio pada Nine regions (Anatomi Abdomen (Dinding, Rongga Peritoneum)). :: • Right hypochondriac – epigastric – left hypochondriac
-  • Right lumbar – umbilical – left lumbar
-  • Right inguinal/iliac – hypogastric/pubic – left inguinal/iliac
-- [Fungsi integratif] Sebutkan bersama-sama otot abdominal wall pada Otot Anterolateral Abdominal Wall dan Aponeurosis. :: • Support dan compress abdominal viscera
-  • Meningkatkan intra-abdominal pressure pada coughing, defecation, micturition, parturition, dan forced expiration
-  • Flex, rotate, dan laterally flex trunk
-  • Membantu stabilisasi pelvis dan lumbar spine
-  • Bekerja sebagai accessory expiratory muscles
-- [Deep arterial supply] Sebutkan jalur penting pada Deep arterial supply. :: • Superior epigastric artery adalah continuation dari internal thoracic artery
-  • Inferior epigastric artery berasal dari external iliac artery
-  • Keduanya berjalan pada deep/posterior aspect rectus region dan beranastomosis
-  • Deep circumflex iliac artery berjalan lateral mengikuti iliac crest region
-  • Lower posterior intercostal dan subcostal arteries memberi kontribusi lateral/posterior
-- [Direct inguinal hernia] Sebutkan hal-hal penting tentang Ringkasan spatial pada Direct inguinal hernia (Anatomi Abdomen (Dinding, Rongga Peritoneum)). :: • Indirect = lateral to inferior epigastric vessels + via deep ring
-  • Direct = medial to inferior epigastric vessels + through posterior wall/Hesselbach triangle
-- [Lesser omentum] Sebutkan dua bagian utama pada Lesser omentum (Anatomi Abdomen (Dinding, Rongga Peritoneum)). :: • Hepatogastric ligament
-  • Hepatoduodenal ligament
-- [Omental/epiploic foramen] Sebutkan batas high-yield pada Omental/epiploic foramen (Anatomi Abdomen (Dinding, Rongga Peritoneum)). :: • Anterior: hepatoduodenal ligament dengan portal triad
-  • Posterior: inferior vena cava
-  • Superior: caudate lobe of liver
-  • Inferior: first/superior part of duodenum
-- [Attachments] Sebutkan hal-hal penting tentang T8 — caval opening pada Attachments (Anatomi Abdomen (Dinding, Rongga Peritoneum)). :: • Berada pada central tendon
-  • Dilalui inferior vena cava
-  • Dapat disertai terminal branches right phrenic nerve
-- [Attachments] Sebutkan hal-hal penting tentang T10 — esophageal hiatus pada Attachments (Anatomi Abdomen (Dinding, Rongga Peritoneum)). :: • Terutama terbentuk dalam right crus
-  • Dilalui esophagus
-  • Anterior dan posterior vagal trunks
-  • Esophageal vessels dan lymphatics kecil
-- [Attachments] Sebutkan hal-hal penting tentang T12 — aortic hiatus pada Attachments (Anatomi Abdomen (Dinding, Rongga Peritoneum)). :: • Posterior terhadap diaphragm antara crura/median arcuate region
-  • Dilalui aorta dan thoracic duct
-  • Azygos vein dapat menggunakan hiatus atau jalur berdekatan dan anatominya bervariasi
-- [Transversalis fascia dan extraperitoneal layer] Apa jebakan yang sering muncul pada soal tentang Transversalis fascia dan extraperitoneal layer? :: “transversalis fascia” tidak sama dengan “transversus abdominis”. Yang pertama adalah fascia; yang kedua adalah muscle.
+- [Dinding perut] Urutan lapisan dinding depan perut? :: Kulit, fascia superficialis, otot/aponeurosis, fascia transversalis, lemak ekstraperitoneal, peritoneum parietal.
+- [Dinding perut] Arah serabut obliquus externus, internus, transversus? :: Inferomedial, superomedial, transversal.
+- [Dinding perut] Beda rectus sheath di bawah linea arcuata? :: Semua aponeurosis di depan rectus; lapisan belakang tidak ada.
+- [Dinding perut] Asal a. epigastrica superior dan inferior? :: Thoracica interna; iliaca externa.
+- [Dinding perut] Dermatom berapa yang berada setinggi pusar? :: Dermatom T10.
+- [Inguinal] Anulus inguinalis profundus dan superficialis berada di lapisan apa? :: Profundus: fascia transversalis. Superficialis: aponeurosis obliquus externus.
+- [Inguinal] Atap, lantai, depan, belakang kanalis inguinalis? :: Atap: obliquus internus + transversus. Lantai: lig. inguinale. Depan: aponeurosis obliquus externus. Belakang: fascia transversalis.
+- [Inguinal] Isi kanalis inguinalis pada perempuan? :: Lig. teres uteri (dan n. ilioinguinalis).
+- [Inguinal] Apa saja struktur pembatas segitiga Hesselbach? :: Tepi lateral rectus, vasa epigastrica inferior, lig. inguinale.
+- [Inguinal] Hernia indirek vs direk terhadap vasa epigastrica inferior? :: Indirek: lateral. Direk: medial.
+- [Inguinal] Di mana letak keluarnya benjolan hernia femoralis? :: Di bawah lig. inguinale, medial v. femoralis.
+- [Peritoneum] Nyeri peritoneum parietal vs viseral? :: Parietal: tajam, terlokalisasi. Viseral: tumpul, difus.
+- [Peritoneum] Batas depan dan belakang foramen epiploicum? :: Depan: lig. hepatoduodenale. Belakang: v. cava inferior.
+- [Peritoneum] Di mana letak bursa omentalis dalam abdomen? :: Di belakang gaster dan omentum minus.
+- [Peritoneum] Apa contoh organ yang retroperitoneal secara sekunder? :: Colon ascendens/descendens, duodenum, pankreas kecuali cauda.
+- [Peritoneum] Titik terendah peritoneum pada laki-laki dan perempuan? :: Rectovesicalis; rectouterina (Douglas).
+- [Peritoneum] Cairan berkumpul di mana saat telentang? :: Recessus hepatorenalis.
+- [Diafragma dan dinding belakang] Tingkat lubang v. cava, esofagus, aorta? :: T8, T10, T12.
+- [Diafragma dan dinding belakang] Saraf motorik apa yang menggerakkan diafragma? :: N. phrenicus C3-C5.
+- [Diafragma dan dinding belakang] Plexus lumbalis terbentuk di dalam otot apa? :: Psoas major.
+- [Diafragma dan dinding belakang] Saraf di depan, lateral, dan medial psoas? :: Genitofemoralis; femoralis; obturatorius.
+- [Diafragma dan dinding belakang] Di mana tempat insersio otot iliopsoas? :: Trochanter minor.

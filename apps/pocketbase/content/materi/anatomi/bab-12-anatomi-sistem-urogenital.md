@@ -43,7 +43,7 @@ Pada hilum, susunan klasik dari anterior ke posterior adalah: renal Vein → ren
 
 Hilum biasanya berada dekat transpyloric plane, sekitar L1, dengan left renal hilum sedikit lebih tinggi daripada right.
 
-![Ilustrasi pendukung: Kidney: Posisi, Orientasi, dan Surface Anatomy](https://lh3.googleusercontent.com/d/1peKM699GTcZgKxXkGLj_MHbAoVelRcu-)
+![Letak ginjal dari belakang terhadap iga XI–XII dan vertebra.](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2608_Kidney_Position_in_Abdomen.jpg/960px-2608_Kidney_Position_in_Abdomen.jpg "2608 Kidney Position in Abdomen, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Coverings dan Fixation Kidney
 
@@ -99,6 +99,10 @@ Left kidney:
 > [!warning] Exam trap
 > Posterior surface kidney tidak hanya “menempel pada psoas”; ada diaphragm, tiga muscles posterior abdominal wall, rib relations, serta nerves yang melintas.
 
+![Permukaan depan ginjal dan organ yang menempel di tiap area.](https://upload.wikimedia.org/wikipedia/commons/7/76/Gray1122.png "Gray1122, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Hubungan belakang ginjal: diafragma, iga, psoas, quadratus lumborum.](https://upload.wikimedia.org/wikipedia/commons/f/f0/Gray1123.png "Gray1123, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Internal Anatomy Kidney
 
 Pada section longitudinal, kidney dibagi menjadi cortex dan medulla. Cortex terletak perifer dan juga masuk di antara medullary pyramids sebagai renal columns. Medulla tersusun atas renal pyramids, dengan apex berupa renal papilla yang menonjol ke minor calyx.
@@ -111,6 +115,8 @@ Renal sinus adalah ruang di dalam kidney yang berkomunikasi dengan hilum dan ber
 > - renal hilum = “pintu” pada medial border;
 > - renal sinus = cavity internal setelah melewati hilum;
 > - renal pelvis = collecting funnel di dalam sinus.
+
+![Potongan ginjal: korteks, piramida, calyx, pelvis, dan hilum.](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2610_The_Kidney.jpg/960px-2610_The_Kidney.jpg "2610 The Kidney, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Renal Vessels dan Segmental Anatomy
 
@@ -159,6 +165,12 @@ Abdominal course:
 
 Ureter memasuki bladder secara oblique melalui bladder wall. Intramural oblique course membantu membentuk mekanisme antireflux saat bladder berkontraksi.
 
+![Ginjal, pembuluh besar, dan perjalanan ureter ke kandung kemih.](https://upload.wikimedia.org/wikipedia/commons/6/61/Gray1121.png "Gray1121, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+```visual
+{"jenis":"alur","judul":"Perjalanan urine","langkah":[{"t":"Kaliks dan pelvis ginjal","nada":"info"},{"t":"Ureter","d":"Menyempit di tiga tempat","nada":"warn"},{"t":"Kandung kemih","nada":"info"},{"t":"Uretra","nada":"good"}]}
+```
+
 ## Tiga Penyempitan Ureter
 
 Tiga lokasi klasik yang relatif sempit dan menjadi tempat batu dapat tersangkut:
@@ -169,6 +181,10 @@ Tiga lokasi klasik yang relatif sempit dan menjadi tempat batu dapat tersangkut:
 
 > [!warning] Exam trap
 > Jangan menghafal “tiga titik” tanpa memahami course. Jika ditanya lokasi batu pada imaging atau pain migration, ikuti ureter dari kidney ke bladder.
+
+```visual
+{"jenis":"pasangan","judul":"Tiga penyempitan ureter","pasangan":[{"a":"Sambungan pelvis-ureter","b":"Penyempitan pertama"},{"a":"Persilangan pembuluh iliaka","b":"Penyempitan kedua"},{"a":"Masuk dinding kandung kemih","b":"Penyempitan ketiga"}]}
+```
 
 ## Blood Supply, Lymphatics, dan Innervation Ureter
 
@@ -209,6 +225,10 @@ Trigone dibatasi oleh:
 Interureteric ridge menghubungkan kedua ureteric orifices.
 
 Bladder wall sebagian besar terdiri dari detrusor muscle. Pada male bladder neck, smooth muscle berkontribusi pada internal urethral sphincter region, yang juga berperan mencegah retrograde ejaculation selama emission/ejaculation.
+
+![Kandung kemih: detrusor, sfingter, dan epitel transisional.](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2605_The_Bladder.jpg/960px-2605_The_Bladder.jpg "2605 The Bladder, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+![Bagian dalam kandung kemih: trigonum dan muara ureter.](https://upload.wikimedia.org/wikipedia/commons/2/28/Gray1140.png "Gray1140, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Relations of the Bladder
 
@@ -412,6 +432,9 @@ ureter = “water” → water runs under the bridge.
 
 Setelah mencapai uterus, uterine artery naik di sepanjang lateral uterus dan memberi arcuate/radial branches serta anastomosis dengan ovarian artery superiorly dan vaginal artery inferiorly.
 
+> [!highyield] Air di bawah jembatan
+> - Ureter berjalan di bawah arteri uterina: rawan cedera saat histerektomi
+
 ## Uterine Venous Drainage dan Lymphatics
 
 Uterine venous plexus mengalir terutama menuju internal iliac veins, dengan communications ke ovarian and vaginal venous pathways.
@@ -467,6 +490,8 @@ Arterial supply terutama internal pudendal artery dengan tambahan external puden
 
 Lymph external genitalia mayoritas menuju superficial inguinal nodes; glans clitoris memiliki deeper drainage menuju deep inguinal/internal iliac pathways.
 
+![Vulva: tampak luar dan struktur di bawahnya (clitoris, bulbus vestibuli, kelenjar Bartholin).](https://upload.wikimedia.org/wikipedia/commons/7/79/Vulva_Figure_28_02_02.jpg "Figure 28 02 02, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Clinical Anatomy Female Genitalia {klinis}
 
 **Ectopic pregnancy**: tubal ectopic pregnancy paling sering berada di ampulla. Rupture dapat menyebabkan intraperitoneal hemorrhage.
@@ -497,7 +522,7 @@ Organ utama:
 
 **Pathway sperm**: seminiferous tubules → straight tubules → rete testis → efferent ductules → epididymis → ductus deferens → ampulla → ejaculatory duct → prostatic urethra → membranous/intermediate urethra → spongy urethra.
 
-![Ilustrasi pendukung: Peta Besar Genitalia Pria](https://lh3.googleusercontent.com/d/11tw00q2COXu_P_DID0jqYIb47EshC3b2)
+![Sistem reproduksi laki-laki, potongan sagital.](https://upload.wikimedia.org/wikipedia/commons/4/46/Figure_28_01_01.jpg "Figure 28 01 01, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Scrotum dan Testicular Coverings
 
@@ -524,6 +549,8 @@ Derivasi dinding abdomen:
 Transversus abdominis tidak memberi lapisan utama karena arching fibers berada superior terhadap deep inguinal ring/course testis.
 
 Tunica vaginalis adalah peritoneal-derived serous sac terkait descent testis.
+
+![Skrotum dan funikulus spermaticus dibuka per lapisan.](https://upload.wikimedia.org/wikipedia/commons/c/c3/Gray1144.png "Gray1144, kontributor Commons, via Wikimedia Commons, Public domain")
 
 ## Testis: Gross Anatomy dan Vessels
 
@@ -672,6 +699,10 @@ Venous drainage melibatkan deep dorsal vein menuju prostatic/pelvic venous plexu
 
 Sensory innervation terutama dorsal nerve of penis, terminal branch pudendal nerve. Autonomic cavernous nerves dari prostatic/inferior hypogastric plexus mengatur vascular response erectile tissue.
 
+![Potongan melintang penis: dua corpora cavernosa dan corpus spongiosum.](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gray1155.png/960px-Gray1155.png "Gray1155, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Suplai arteri penis dari a. pudenda interna.](https://upload.wikimedia.org/wikipedia/commons/7/7c/Gray1158.png "Gray1158, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Erection, Emission, dan Ejaculation: Anatomy of Control
 
 **Erection**: terutama parasympathetic pathways S2–S4 melalui pelvic splanchnic nerves dan cavernous nerves menyebabkan vasodilation erectile tissue.
@@ -684,6 +715,10 @@ Sensory innervation terutama dorsal nerve of penis, terminal branch pudendal ner
 > “point” = parasympathetic; “shoot” = sympathetic + somatic coordination.
 
 Mnemonic berguna, tetapi jangan mengabaikan bahwa ejaculation merupakan coordinated reflex multipathway.
+
+```visual
+{"jenis":"alur","judul":"Jalur sperma","langkah":[{"t":"Tubulus seminiferus","nada":"info"},{"t":"Rete testis dan duktus eferen","nada":"info"},{"t":"Epididimis","d":"Pematangan","nada":"warn"},{"t":"Vas deferens","nada":"info"},{"t":"Duktus ejakulatorius lalu uretra","nada":"good"}]}
+```
 
 ## Male Urethra dalam Konteks Genitalia
 
@@ -800,6 +835,34 @@ scrotal skin → superficial inguinal nodes.
 
 External sphincters dan rhythmic perineal contractions: somatic pudendal contribution.
 
+## Detail Urogenital yang Sering Ditanyakan
+
+### Ginjal dan ureter
+
+- **Kelenjar suprarenalis** duduk di kutub atas ginjal, dipisahkan oleh septum tipis fascia renalis.
+- **Columna renalis**: korteks yang masuk di antara piramida medula.
+- Suplai ureter datang dari arah **medial di abdomen** dan dari arah **lateral di pelvis**. Ini penting saat operasi: peritoneum disayat di sisi yang berlawanan dengan datangnya pembuluh.
+- Ureter yang terlalu banyak dibebaskan bisa **iskemik**, lalu nekrosis dan bocor beberapa hari setelah operasi.
+- **Ligamentum umbilicale medianum** adalah sisa **urachus**, menempel di apex vesica.
+
+### Urethra
+
+- **Perempuan**: pendek, lurus, mudah melebar, sehingga kateter mudah masuk tetapi infeksi asendens lebih sering. Ia menempel di dinding depan vagina dan bermuara di vestibulum, di depan ostium vaginae.
+- **Laki-laki**: bagian membranosa paling pendek dan paling sulit melebar; bagian spongiosa paling panjang.
+
+### Pasangan homolog
+
+- Penis — **clitoris** (corpora cavernosa keduanya).
+- Skrotum — **labium majus**.
+- Glandula bulbourethralis — **glandula vestibularis mayor**.
+- Prostata — **kelenjar paraurethral**.
+
+### Lain-lain
+
+- **V. dorsalis profunda penis** bermuara ke plexus venosus prostaticus.
+- Sekret **bulbourethralis** melumasi urethra sebelum ejakulasi.
+- Dinding uterus: **endometrium** (siklik, tempat implantasi), **miometrium** (kontraksi persalinan), perimetrium.
+
 ## High-Yield & Exam Traps {highyield}
 
 1. Right kidney lebih rendah daripada left karena liver.
@@ -830,95 +893,29 @@ External sphincters dan rhythmic perineal contractions: somatic pudendal contrib
 
 ## Flashcard {kartu}
 
-- [Internal Anatomy Kidney] Apa yang dimaksud dengan Urine mengalir pada Internal Anatomy Kidney? :: Collecting ducts → papilla → minor calyx → major calyx → renal pelvis → ureter.
-- [Ureter: Course dan Relations] Apa yang dimaksud dengan Pelvic course pada Ureter: Course dan Relations? :: Ureter berjalan pada lateral pelvic wall lalu berbelok anteromedial menuju bladder. Hubungan distal berbeda pada kedua jenis kelamin.
-- [Urinary Bladder: Parts dan Internal Features] Apa yang dimaksud dengan apex pada Urinary Bladder: Parts dan Internal Features? :: Mengarah anterosuperior dan berhubungan dengan median umbilical ligament/urachal remnant
-- [Urinary Bladder: Parts dan Internal Features] Apa yang dimaksud dengan neck pada Urinary Bladder: Parts dan Internal Features? :: Bagian inferior yang berlanjut menjadi urethra.
-- [Clinical Anatomy Urinary Tract] Apa yang dimaksud dengan Urolithiasis pada Clinical Anatomy Urinary Tract? :: Stones sering tersangkut pada tiga constrictions ureter. Pain dapat bermigrasi dari loin/flank menuju groin, scrotum, atau labium majus seiring stone bergerak distal.
-- [Clinical Anatomy Urinary Tract] Apa yang dimaksud dengan Ureteric injury pada Clinical Anatomy Urinary Tract? :: Pelvic surgery terutama dekat uterine artery/cervix berisiko mencederai ureter. Identifikasi ureter sebelum ligation struktur vascular adalah prinsip operasi penting.
-- [Clinical Anatomy Urinary Tract] Apa yang dimaksud dengan Suprapubic access pada Clinical Anatomy Urinary Tract? :: Bladder yang distended naik superior terhadap pubic symphysis dan mendorong peritoneum ke atas, sehingga akses suprapubic tertentu dapat mencapai bladder tanpa memasuki peritoneal cavity jika dilakukan pada plane yang tepat.
-- [Ovarian Vessels, Lymphatics, dan Innervation] Apa yang dimaksud dengan Lymphatic drainage pada Ovarian Vessels, Lymphatics, dan Innervation? :: Ovary → lumbar/lateral aortic (para-aortic) nodes, bukan superficial inguinal nodes.
-- [Vagina] Pada Vagina, apa konsekuensi klinisnya (Anatomi Sistem Urogenital)? :: Sensitivity dan pain character berbeda antara upper dan lower vagina.
-- [Clinical Anatomy Female Genitalia] Apa yang dimaksud dengan Ureter injury pada Clinical Anatomy Female Genitalia? :: Uterine artery–ureter relation membuat ureter vulnerable saat uterine artery ligation/hysterectomy.
-- [Clinical Anatomy Female Genitalia] Apa yang dimaksud dengan Ovarian torsion pada Clinical Anatomy Female Genitalia? :: Rotation ovary/adnexa dapat mengganggu venous/lymphatic outflow lebih dulu dan kemudian arterial inflow. Suspensory and ovarian ligament relationships menjelaskan axis of twisting.
-- [Clinical Anatomy Female Genitalia] Apa struktur atau batas posterior fornix pada Clinical Anatomy Female Genitalia? :: Kedekatan dengan rectouterine pouch merupakan landmark penting untuk drainage/access procedures dan untuk memahami spread of pelvic fluid.
-- [Testis: Gross Anatomy dan Vessels] Apa yang dimaksud dengan Arterial supply pada Testis: Gross Anatomy dan Vessels? :: Testicular artery dari abdominal aorta.
-- [Testicular Lymphatics versus Scrotal Lymphatics] Apa yang dimaksud dengan Scrotal skin pada Testicular Lymphatics versus Scrotal Lymphatics? :: → superficial inguinal nodes.
-- [Bulbourethral Glands] Apa yang dimaksud dengan Homolog wanita pada Bulbourethral Glands (Anatomi Sistem Urogenital)? :: Greater vestibular glands.
-- [Erection, Emission, dan Ejaculation: Anatomy of Control] Jelaskan Erection pada Erection, Emission, dan Ejaculation: Anatomy of Control (Anatomi Sistem Urogenital). :: Terutama parasympathetic pathways S2–S4 melalui pelvic splanchnic nerves dan cavernous nerves menyebabkan vasodilation erectile tissue.
-- [Erection, Emission, dan Ejaculation: Anatomy of Control] Jelaskan Emission pada Erection, Emission, dan Ejaculation: Anatomy of Control (Anatomi Sistem Urogenital). :: Sympathetic pathways mendorong sperm/secretions menuju prostatic urethra dan mengontraksikan internal bladder neck region untuk mengurangi retrograde flow.
-- [Clinical Anatomy Male Genitalia] Apa yang dimaksud dengan Testicular torsion pada Clinical Anatomy Male Genitalia? :: Twisting spermatic cord dapat menghambat venous outflow dan kemudian arterial inflow. Ini adalah surgical emergency. Anatomy cord and tunica vaginalis menentukan mobility.
-- [Clinical Anatomy Male Genitalia] Apa yang dimaksud dengan Hydrocele pada Clinical Anatomy Male Genitalia? :: Fluid dapat terkumpul dalam tunica vaginalis; congenital communicating hydrocele terkait patent processus vaginalis.
-- [Clinical Anatomy Male Genitalia] Apa yang dimaksud dengan Vasectomy pada Clinical Anatomy Male Genitalia? :: Ductus deferens dipotong/dioklusi pada spermatic cord/scrotal region; testicular endocrine function dan testosterone production tetap karena vascular supply testis dipertahankan.
-- [Clinical Anatomy Male Genitalia] Apa yang dimaksud dengan Prostate carcinoma pada Clinical Anatomy Male Genitalia? :: Sering berasal dari peripheral zone; posterior location memungkinkan digital rectal examination mendeteksi sebagian lesions.
-- [Comparison of Gonadal Vessels] Apa yang dimaksud dengan Clinical implication pada Comparison of Gonadal Vessels? :: Left gonadal venous system memiliki hubungan langsung dengan left renal vein, penting pada varicocele dan pelvic/retroperitoneal venous anatomy.
-- [Ureter Relations yang Wajib Dikuasai] Apa yang dimaksud dengan Male pada Ureter Relations yang Wajib Dikuasai? :: Ductus deferens crosses over distal ureter dekat posterior bladder.
-- [Ureter Relations yang Wajib Dikuasai] Jelaskan Posterior abdominal wall dalam konteks Ureter Relations yang Wajib Dikuasai. :: Ureter descends on psoas major.
-- [Innervation Map: Somatic versus Autonomic] Apa yang dimaksud dengan Urinary bladder pada Innervation Map: Somatic versus Autonomic? :: Parasympathetic S2–S4 penting untuk detrusor contraction; pudendal somatic control untuk external urethral sphincter.
-- [Innervation Map: Somatic versus Autonomic] Jelaskan Lower vagina/vulva dan penis/scrotum dalam konteks Innervation Map: Somatic versus Autonomic. :: Somatic sensation terutama melalui pudendal dan regional somatic nerves.
-- [Anatomi Sistem Urogenital] Apa yang dimaksud dengan Renal segmental arteries pada Anatomi Sistem Urogenital? :: Functional end arteries
-- [Anatomi Sistem Urogenital] Apa yang dimaksud dengan Ampulla uterine tube pada Anatomi Sistem Urogenital? :: Lokasi fertilization tersering
-- [Anatomi Sistem Urogenital] Apa yang dimaksud dengan External urethral meatus pada Anatomi Sistem Urogenital? :: Bagian normal tersempit male urethra
-- [Relations of the Kidneys] Sebutkan hal-hal penting tentang Rib relation pada Relations of the Kidneys (Anatomi Sistem Urogenital). :: • Left kidney berhubungan dengan ribs XI dan XII
-  • Right kidney terutama dengan rib XII
-- [Relations of the Kidneys] Sebutkan hal-hal penting tentang Right kidney pada Relations of the Kidneys (Anatomi Sistem Urogenital). :: • Right suprarenal gland pada superior pole
-  • Liver pada area anterior yang luas
-  • Second part of duodenum dekat medial region
-  • Right colic flexure/ascending colon inferolateral
-  • Loops of small intestine pada bagian inferior
-- [Ureter: Course dan Relations] Sebutkan hal-hal penting tentang Abdominal course pada Ureter: Course dan Relations (Anatomi Sistem Urogenital). :: • Dimulai dari ureteropelvic junction
-  • Turun pada anterior surface psoas major
-  • Gonadal vessels dapat berhubungan dengannya
-  • Menyeberangi pelvic brim dekat bifurcation common iliac atau external iliac vessels, tergantung level anatomi individu
-- [Urinary Bladder: Parts dan Internal Features] Sebutkan bagian utama pada Urinary Bladder: Parts dan Internal Features. :: • Apex: mengarah anterosuperior dan berhubungan dengan median umbilical ligament/urachal remnant
-  • Body
-  • Fundus/base: terutama posteroinferior
-  • Neck: bagian inferior yang berlanjut menjadi urethra
-- [Peta Besar Genitalia Wanita] Sebutkan internal genital organs utama pada Anatomi Sistem Urogenital. :: • Ovaries
-  • Uterine tubes
-  • Uterus
-  • Vagina
-- [Ovarian Vessels, Lymphatics, dan Innervation] Sebutkan hal-hal penting tentang Venous drainage pada Ovarian Vessels, Lymphatics, dan Innervation (Anatomi Sistem Urogenital). :: • Right ovarian vein → inferior vena cava
-  • Left ovarian vein → left renal vein
-- [Broad Ligament dan Uterine Supports] Sebutkan hal-hal penting tentang Broad ligament pada Broad Ligament dan Uterine Supports (Anatomi Sistem Urogenital). :: • Mesometrium — bagian terbesar terkait uterus
-  • Mesosalpinx — terkait uterine tube
-  • Mesovarium — terkait ovary
-- [Broad Ligament dan Uterine Supports] Sebutkan support penting pada Broad Ligament dan Uterine Supports. :: • Pelvic diaphragm
-  • Perineal body dan fascial support
-  • Transverse cervical/cardinal ligaments
-  • Uterosacral ligaments
-  • Pubocervical ligaments
-- [Peta Besar Genitalia Pria] Sebutkan organ utama pada Anatomi Sistem Urogenital. :: • Testes
-  • Epididymides
-  • Ductus deferentes
-  • Seminal vesicles
-  • Ejaculatory ducts
-  • Prostate
-  • Bulbourethral glands
-  • Penis
-  • Scrotum
-- [Scrotum dan Testicular Coverings] Sebutkan hal-hal penting tentang Derivasi dinding abdomen pada Scrotum dan Testicular Coverings. :: • External spermatic fascia ← external oblique aponeurosis
-  • Cremasteric fascia/muscle ← internal oblique
-  • Internal spermatic fascia ← transversalis fascia
-- [Spermatic Cord] Sebutkan contents utama pada Spermatic Cord (Anatomi Sistem Urogenital). :: • Ductus deferens
-  • Testicular artery
-  • Artery to ductus deferens
-  • Cremasteric artery
-  • Pampiniform venous plexus
-  • Genital branch of genitofemoral nerve
-  • Sympathetic/autonomic fibers
-  • Lymphatic vessels
-  • Remnant processus vaginalis bila ada
-- [Prostate] Sebutkan zones yang penting klinis pada Prostate (Anatomi Sistem Urogenital). :: • Peripheral zone — lokasi tersering prostate carcinoma
-  • Transition zone — mengelilingi proximal urethra dan merupakan lokasi khas benign prostatic hyperplasia
-  • Central zone — mengelilingi ejaculatory ducts
-- [Coverings dan Fixation Kidney] Apa korelasi klinis dari Coverings dan Fixation Kidney? :: Hilangnya supporting fat yang ekstrem dapat meningkatkan mobilitas kidney, tetapi istilah nephroptosis harus dibedakan dari variasi normal descent saat inspirasi.
-- [Relations of the Kidneys] Apa jebakan yang sering muncul pada soal tentang Relations of the Kidneys? :: Posterior surface kidney tidak hanya “menempel pada psoas”; ada diaphragm, tiga muscles posterior abdominal wall, rib relations, serta nerves yang melintas.
-- [Internal Anatomy Kidney] Apa poin high-yield (pearl) tentang Internal Anatomy Kidney? :: Renal hilum = “pintu” pada medial border; renal sinus = cavity internal setelah melewati hilum; renal pelvis = collecting funnel di dalam sinus.
-- [Ureter: Course dan Relations] Bagaimana cara mengingat Ureter: Course dan Relations? :: “water under the bridge” — ureter (water) lewat di bawah uterine artery (bridge).
-- [Tiga Penyempitan Ureter] Apa jebakan yang sering muncul pada soal tentang Tiga Penyempitan Ureter? :: Jangan menghafal “tiga titik” tanpa memahami course. Jika ditanya lokasi batu pada imaging atau pain migration, ikuti ureter dari kidney ke bladder.
-- [Urethra] Apa jebakan yang sering muncul pada soal tentang Urethra (Anatomi Sistem Urogenital)? :: Bagian paling sempit dari male urethra secara anatomi normal adalah external urethral meatus; membranous urethra penting karena relatif fixed dan berkaitan dengan sphincter/deep perineal structures.
-- [Ovarian Vessels, Lymphatics, dan Innervation] Apa poin high-yield (pearl) tentang Ovarian Vessels, Lymphatics, dan Innervation? :: Gonadal blood supply dan lymphatics “mengingat” tempat asal embrioniknya yang tinggi di abdomen.
-- [Broad Ligament dan Uterine Supports] Apa jebakan yang sering muncul pada soal tentang Broad Ligament dan Uterine Supports? :: Broad ligament = peritoneal fold/mesentery-like structure, bukan primary anti-prolapse ligament.
-- [Ductus Deferens] Mnemonic relation near bladder: apa isi atau ringkasannya pada Ductus Deferens (Anatomi Sistem Urogenital)? :: Pada pria, ductus deferens crosses over ureter.
-- [Spermatic Cord] Apa jebakan yang sering muncul pada soal tentang Spermatic Cord (Anatomi Sistem Urogenital)? :: Ilioinguinal nerve berjalan melalui bagian inguinal canal dan keluar superficial ring, tetapi bukan true content spermatic cord karena tidak masuk melalui deep inguinal ring dan tidak berada dalam seluruh cord coverings.
+- [Ginjal] Pada tingkat vertebra berapa ginjal berada? :: T12 sampai L3; kanan lebih rendah karena hepar.
+- [Ginjal] Urutan hilum dari depan ke belakang? :: Vena renalis, arteri renalis, pelvis renalis.
+- [Ginjal] Lapisan pembungkus ginjal dari dalam? :: Capsula fibrosa, lemak perirenal, fascia renalis, lemak pararenal.
+- [Ginjal] Aliran urine di dalam ginjal? :: Papilla, calyx minor, calyx mayor, pelvis renalis, ureter.
+- [Ginjal] Bagaimana lintasan vena renalis sinistra menuju kava? :: Di depan aorta, di bawah a. mesenterica superior.
+- [Ginjal] Kenapa a. segmentalis renalis penting? :: Merupakan end artery; sumbatan membuat infark segmen.
+- [Ureter dan kandung kemih] Di mana tiga lokasi penyempitan fisiologis ureter? :: UPJ, persilangan pembuluh iliaka, UVJ.
+- [Ureter dan kandung kemih] Hubungan ureter dengan a. uterina? :: Ureter lewat di bawah arteri.
+- [Ureter dan kandung kemih] Apa saja pembatas trigonum vesicae urinaria? :: Dua ostium ureter dan ostium urethrae internum.
+- [Ureter dan kandung kemih] Saraf apa yang mengontraksikan otot detrusor? :: Parasimpatis S2-S4.
+- [Ureter dan kandung kemih] Sfingter urethrae eksternus: jenis otot dan saraf? :: Otot rangka; n. pudendus.
+- [Ureter dan kandung kemih] Struktur apa yang merupakan sisa urachus? :: Ligamentum umbilicale medianum.
+- [Limfe dan vena gonad] Ke mana aliran limfe testis dan skrotum? :: Testis: paraaorta. Skrotum: inguinal superfisial.
+- [Limfe dan vena gonad] Ke kelenjar mana limfe ovarium mengalir? :: Paraaorta.
+- [Limfe dan vena gonad] Vena gonad kanan dan kiri? :: Kanan ke v. cava inferior, kiri ke v. renalis sinistra.
+- [Limfe dan vena gonad] Kenapa varikokel lebih sering di kiri? :: V. testicularis kiri bermuara tegak lurus ke v. renalis kiri.
+- [Genitalia pria] Bagaimana urutan jalur sperma menuju ke luar? :: Tubulus seminiferus, rete testis, ductuli efferentes, epididimis, ductus deferens, ductus ejaculatorius, urethra.
+- [Genitalia pria] Fascia spermatica berasal dari mana? :: Eksterna: obliquus externus. Kremaster: obliquus internus. Interna: fascia transversalis.
+- [Genitalia pria] Apa fungsi plexus pampiniformis di sekitar testis? :: Mendinginkan darah arteri menuju testis.
+- [Genitalia pria] Zona prostat untuk karsinoma dan BPH? :: Karsinoma: perifer. BPH: transisional.
+- [Genitalia pria] Saraf apa untuk ereksi, emisi, dan ejakulasi? :: Ereksi: parasimpatis. Emisi: simpatis. Ejakulasi: simpatis dan somatik.
+- [Genitalia wanita dan homolog] Bagian tuba uterina dari uterus ke ovarium? :: Pars uterina, isthmus, ampulla, infundibulum.
+- [Genitalia wanita dan homolog] Apa penyangga mekanik utama posisi uterus? :: Lig. cardinale, uterosacrale, dan dasar panggul; bukan lig. latum.
+- [Genitalia wanita dan homolog] Ke kelenjar mana limfe cervix uteri mengalir? :: Iliaka interna dan sakral.
+- [Genitalia wanita dan homolog] Apa homolog pria dari glandula vestibularis mayor? :: Glandula bulbourethralis.
+- [Genitalia wanita dan homolog] Apa homolog labium majus pada laki-laki? :: Skrotum.

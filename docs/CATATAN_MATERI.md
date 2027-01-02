@@ -80,6 +80,7 @@ Paragraf biasa. Baris yang berurutan tanpa baris kosong menjadi satu paragraf.
 - Kotak sorot: `[!klinis]`, `[!warning]` (jebakan ujian), `[!highyield]`, `[!tip]`, `[!praktikum]`, `[!info]`.
 - Beberapa baris gambar berurutan menjadi satu **galeri** (misalnya tiga sediaan histologi); keterangan dan sumber ditulis di baris
   terakhir dan berlaku untuk semuanya. Pembaca bisa membuka lightbox dan berpindah antargambar.
+- Gambar dari Wikimedia Commons (`upload.wikimedia.org` / `thumb.wikimedia.org`) juga diterima, asalkan kreditnya ditulis.
 - Gambar: satu baris, tautan `lh3.googleusercontent.com/d/FILE_ID` (tautan Drive biasa juga diubah otomatis). Nomor "Gambar N"
   dibuat otomatis menurut urutan kemunculan, jadi rujukan di teks harus ditulis "Gambar 3", dan nomor itu mengikuti urutan gambar di BAB.
   Teks dalam tanda kutip setelah tautan menjadi baris "Sumber: ...".
@@ -204,6 +205,11 @@ Bila ada kata yang perlu dibuang lagi, tambahkan pola di `INTERNAL_LINE` / `SCRU
 
 Keluarannya (`content/materi`) ikut di-commit supaya migrasi bisa memasukkannya tanpa Python di server.
 
+## Catatan yang disunting tangan
+
+Isi tambahan dan flashcard di `content/materi` sudah ditulis ulang dengan tangan, tidak lagi sama dengan hasil konverter.
+Menjalankan ulang `docx_to_materi.py` akan menimpanya, jadi periksa `git diff content/materi` sebelum commit.
+
 ## Sinkronisasi otomatis
 
 Setelah `deploy/update.sh` (git pull, build, restart), PocketBase menjalankan migrasi `1800002500`/`1800002600` dan
@@ -238,3 +244,10 @@ baru cukup ditambahkan ke `index.json` lalu diimpor dengan skrip (atau dibuat mi
 Bila memakai migrasi baru, naikkan `REQUIRED_MIGRATION` di `apps/web/src/lib/serverVersion.js`.
 Mata kuliah baru tanpa migrasi pun akan terpasang oleh sinkronisasi otomatis di atas selama ada di `index.json`.
 Atribusi gambar yang di dokumen tidak tertulis per gambar dapat ditambahkan lewat `CREDIT_OVERRIDES` di konverter.
+
+## Mata kuliah per fakultas (FKG, Farmasi)
+
+- `content/materi/katalog-fakultas.json` mendaftar mata kuliah FKG dan Farmasi beserta BAB dan berkas catatannya. Mata kuliah dan BAB yang belum ada dibuat otomatis saat PocketBase mulai; yang sudah ada tidak diubah.
+- Kolom `subjects.faculty` (kosong = kedokteran) dan `subjects.groupName` ditambahkan migrasi `1800003900`.
+- Halaman Mata kuliah menampilkan fakultas akun lebih dulu; fakultas lain bisa dibuka lewat pemilih di atas daftar.
+- Blok ```` ```visual ```` di catatan dirender dengan komponen Catatan FK (`components/NotesVisual.jsx`).

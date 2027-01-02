@@ -185,7 +185,7 @@ test('catatan di apps/pocketbase/content/materi terurai utuh', { skip: !existsSy
       assert.ok(s.blocks.length > 0, `${e.file}: bagian kosong "${s.title}"`);
     }
     for (const s of d.sections) for (const b of s.blocks) {
-      if (b.type === 'figure') for (const u of b.urls) assert.match(u, /^https:\/\/lh3\.googleusercontent\.com\/d\/[\w-]+$/, `${e.file}: tautan gambar`);
+      if (b.type === 'figure') for (const u of b.urls) assert.match(u, /^https:\/\/(lh3\.googleusercontent\.com\/d\/[\w-]+|(upload|thumb)\.wikimedia\.org\/wikipedia\/\S+)$/, `${e.file}: tautan gambar`);
       if (b.type === 'figure') assert.ok(b.caption, `${e.file}: gambar tanpa keterangan`);
       if (b.type === 'callout') assert.ok(b.blocks.length > 0, `${e.file}: kotak kosong`);
     }

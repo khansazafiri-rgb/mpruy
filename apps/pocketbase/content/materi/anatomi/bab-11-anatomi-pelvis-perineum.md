@@ -22,8 +22,6 @@ Pelvic brim membagi ruang menjadi:
 - **Greater pelvis (false pelvis)**: superior terhadap pelvic inlet, secara fungsional lebih merupakan bagian inferior abdominal cavity.
 - **Lesser pelvis (true pelvis)**: inferior terhadap pelvic inlet, merupakan pelvic cavity sejati yang menampung pelvic viscera dan berlanjut ke perineum melalui pelvic outlet.
 
-![Orientasi bony pelvis dan perbedaan umum pelvis laki-laki–perempuan. Fokuskan identifikasi pada pelvic brim/inlet, subpubic angle, sacrum, ischial spines, dan pelvic outlet.](https://lh3.googleusercontent.com/d/1qJkqE79DjTtIKgPv3a0glpPsOnfMnAyL "Male vs female pelvis LT.PNG, Henry Vandyke Carter/Gray’s Anatomy, Wikimedia Commons — public domain")
-
 ## Bony Pelvis: Komponen dan Landmark
 
 ### Hip Bone (Os Coxae)
@@ -156,14 +154,25 @@ Male pelvis umumnya:
 - Sacrum relatif lebih panjang dan lebih melengkung.
 - Lesser pelvis lebih sempit dan lebih dalam.
 
-![Pelvic inlet dan outlet sebagai landmark obstetric. Bandingkan bentuk inlet, luas outlet, dan subpubic angle.](https://lh3.googleusercontent.com/d/19psqB4PcBWTsuPJjGt0xMO4MzaW0yZGQ "Comparison human male and female pelvis.png, derived from Gray/Carter anatomical plates, Wikimedia Commons — public domain")
 
 > [!warning] Exam trap
 > “greater pelvis” tidak berarti bagian yang lebih penting secara obstetric. Birth canal terutama melibatkan lesser pelvis, yaitu ruang di bawah pelvic inlet.
 
+![Pelvis laki-laki: arcus pubis sempit.](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Gray241.png/960px-Gray241.png "Gray241, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Pelvis perempuan: pintu atas lebih lebar dan arcus pubis lebih besar.](https://upload.wikimedia.org/wikipedia/commons/0/0f/Gray242.png "Gray242, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+```visual
+{"jenis":"banding","judul":"Panggul wanita dan pria","panel":[{"judul":"Wanita","nilai":["Bulat atau oval lebar","Lebar"],"nada":"warn"},{"judul":"Pria","nilai":["Berbentuk jantung","Sempit"],"nada":"info"}],"baris":["Pintu atas","Arkus pubis"]}
+```
+
 ## Obstetric Diameters dan Pelvic Measurements
 
 K22 menekankan hubungan bentuk pelvis dengan childbirth. Secara anatomi, adequacy birth canal dinilai melalui beberapa diameter inlet, midpelvis, dan outlet.
+
+![Pintu atas panggul beserta diameternya.](https://upload.wikimedia.org/wikipedia/commons/e/e1/Gray238.png "Gray238, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Pintu bawah panggul beserta diameternya.](https://upload.wikimedia.org/wikipedia/commons/2/29/Gray239.png "Gray239, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Conjugates of Pelvic Inlet
 
@@ -202,7 +211,7 @@ Obturator fascia menebal sebagai tendinous arch of levator ani, salah satu origi
 
 Pelvic diaphragm adalah musculofascial floor utama pelvis, tersusun terutama oleh levator ani dan coccygeus beserta fasciae superior-inferior. Ia menutup sebagian besar pelvic outlet sambil mempertahankan openings untuk urethra, vagina (pada perempuan), dan anal canal.
 
-![Pelvic diaphragm. Pelajari hubungan levator ani, coccygeus, obturator internus, urethral/vaginal openings, dan anal canal.](https://lh3.googleusercontent.com/d/1pQ8G4fNvDkkSMNm6vSpzGyo9kRdUWweO "Pelvic diaphragm.jpg, Athikhun.suw, Wikimedia Commons — CC BY-SA 4.0")
+![Diafragma pelvis dari atas: pubococcygeus dan iliococcygeus (levator ani).](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/1115_Muscles_of_the_Pelvic_Floor.jpg/960px-1115_Muscles_of_the_Pelvic_Floor.jpg "1115 Muscles of the Pelvic Floor, OpenStax, via Wikimedia Commons, CC BY 4.0")
 
 ### Levator Ani
 
@@ -280,6 +289,8 @@ Female pelvis:
 ## Arterial Supply of the Pelvis
 
 Arterial supply pelvis didominasi oleh internal iliac artery, dengan kontribusi dari ovarian/testicular arteries, median sacral artery, superior rectal artery, dan beberapa anastomoses.
+
+![Arteri di panggul dan cabang a. iliaca interna.](https://upload.wikimedia.org/wikipedia/commons/3/3e/Gray539.png "Gray539, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Internal Iliac Artery
 
@@ -361,7 +372,7 @@ Pudendal nerve:
 
 Pudendal nerve membawa somatic sensory dari sebagian besar perineum dan external genitalia serta somatic motor ke external anal sphincter, external urethral sphincter complex, dan beberapa perineal muscles.
 
-![Jalur pudendal neurovascular bundle. Ingat urutan: greater sciatic foramen → sekitar ischial spine/sacrospinous ligament → lesser sciatic foramen → pudendal canal.](https://lh3.googleusercontent.com/d/1ciN4ee7j2qdYIcrIs3LLW99RVgAlFrLF "Pudendal nerve.jpg, Alice Roberts, Wikimedia Commons — CC BY 2.0")
+![Plexus sacralis dan perjalanan n. pudendus di panggul laki-laki.](https://upload.wikimedia.org/wikipedia/commons/5/55/Gray837.png "Gray837, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Autonomic Innervation
 
@@ -394,6 +405,10 @@ Garis transversal antara kedua ischial tuberosities membagi perineum menjadi:
 - Posterior anal triangle.
 
 Perineal body berada di midline pada junction kedua triangles dan menjadi pusat attachment beberapa muscles.
+
+```visual
+{"jenis":"hierarki","judul":"Perineum","akar":{"t":"Perineum","d":"berbentuk belah ketupat","anak":[{"t":"Segitiga urogenital","d":"depan","nada":"info","anak":[{"t":"Ruang perineal superfisial dan dalam"}]},{"t":"Segitiga anal","d":"belakang","nada":"warn","anak":[{"t":"Sfingter anal dan fossa ischioanal"}]}]}}
+```
 
 ## Perineal Body
 
@@ -468,6 +483,10 @@ Contents penting:
 Jangan menyamakan “deep pouch” dengan seluruh pelvic cavity.
 
 ## Perineal Muscles
+
+![Otot perineum laki-laki.](https://upload.wikimedia.org/wikipedia/commons/b/b5/Muscles_of_the_male_perineum-Gray406.png "Gray406, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Otot perineum perempuan: bulbospongiosus, ischiocavernosus, transversus superficialis, sfingter ani.](https://upload.wikimedia.org/wikipedia/commons/f/fb/Gray408.png "Gray408, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Ischiocavernosus
 
@@ -551,6 +570,9 @@ Branching nerve:
 2. Perineal nerve — memberi deep muscular branch serta superficial posterior scrotal/labial branches.
 3. Dorsal nerve of penis/clitoris — terminal sensory branch ke erectile organ.
 
+> [!highyield] Nervus pudendus
+> - Akar S2 sampai S4 dan berjalan di kanal Alcock: dasar blok pudendus
+
 ## Clinical Correlations {klinis}
 
 ### Pudendal Nerve Block
@@ -602,6 +624,49 @@ Infeksi pada ischioanal space menimbulkan nyeri perianal dan dapat menyebar mela
 
 Pudendal nerve dapat terkompresi di antara sacrospinous dan sacrotuberous ligaments atau dalam pudendal canal. Gejala dapat berupa perineal pain dan sensory disturbance; diagnosis klinis memerlukan korelasi lebih luas.
 
+## Batas Cakupan Bab
+
+Bab ini fokus pada structural framework pelvis dan perineum. Anatomi organ urogenital—urinary tract, male genitalia, dan female genitalia—diperdalam pada bab Anatomi Sistem Urogenital. Detail ekstremitas bawah dan sacral plexus distal diperdalam pada bab regional lower limb/peripheral nerves.
+
+## Organ Panggul yang Sering Keluar Bersama Bab Ini
+
+Rincian lengkap ada di bab Urogenital. Yang berikut sering ditanyakan sebagai hubungan letak.
+
+![Uterus, tuba, ovarium, dan ligamentum latum.](https://upload.wikimedia.org/wikipedia/commons/5/5c/Gray1161.png "Gray1161, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Perdarahan uterus, tuba, dan vagina: a. uterina dan a. ovarica.](https://upload.wikimedia.org/wikipedia/commons/3/36/Gray540.png "Gray540, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Potongan sagital panggul perempuan.](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Gray1168.png/960px-Gray1168.png "Gray1138, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Potongan sagital panggul laki-laki.](https://upload.wikimedia.org/wikipedia/commons/0/03/Gray1135.png "Gray1135, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Prostat, vesicula seminalis, ampulla ductus deferens, dan ductus ejaculatorius.](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Prostate_-_Gray1153.png/960px-Prostate_-_Gray1153.png "Gray1153, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+### Perempuan
+
+- **Uterus** berada di belakang kandung kemih dan di depan rektum, umumnya **anteversi dan antefleksi**. **Fundus** di atas muara tuba; **cervix** menonjol ke vagina, dikelilingi **fornix**.
+- **Fornix posterior** berbatasan dengan excavatio rectouterina.
+- **Ligamentum latum**: bagian yang membungkus tuba disebut **mesosalpinx**.
+- **Lig. cardinale** (penyangga utama cervix, ke dinding lateral) dan **lig. uterosacrale** (ke sakrum).
+- **Lig. teres uteri** lewat kanalis inguinalis ke labium majus. **Lig. ovarii proprium** menghubungkan ovarium dengan uterus.
+- **Lig. suspensorium ovarii** membawa vasa ovarica. Limfe ovarium mengalir ke **nodi lumbales (paraaorta)**.
+- **A. uterina** (dari iliaka interna) melintas **di atas ureter** di samping cervix.
+- **Tuba uterina**: infundibulum berfimbria; fertilisasi paling sering di **ampulla**.
+
+### Laki-laki
+
+- **Vesicula seminalis** di belakang kandung kemih, menghasilkan cairan kaya fruktosa. Salurannya bergabung dengan ductus deferens menjadi **ductus ejaculatorius**, yang bermuara di **urethra prostatica**.
+- **Ductus deferens melintas di atas ureter**.
+- **Urethra membranacea** paling mudah cedera pada fraktur pelvis.
+- **Glandula bulbourethralis** ada di deep perineal pouch.
+
+### Ruang dan penanda
+
+- **Spatium retropubicum**: ruang potensial antara simfisis pubis dan kandung kemih.
+- **Trigonum vesicae**: dibatasi kedua muara ureter dan, di bawah, ostium urethrae internum.
+- **Arcus tendineus fasciae pelvis**: penebalan fascia dari pubis ke belakang di sepanjang dasar panggul.
+- **Kelenjar vestibularis mayor** bermuara ke vestibulum vagina. **Bulbus vestibuli** adalah homolog bulbus penis.
+
 ## High-Yield & Exam Traps {highyield}
 
 1. Greater pelvis = di atas pelvic inlet dan lebih dekat secara fungsional dengan abdominal cavity; lesser pelvis = true pelvis.
@@ -625,94 +690,32 @@ Pudendal nerve dapat terkompresi di antara sacrospinous dan sacrotuberous ligame
 19. Anal canal below pectinate line memiliki somatic pain sensitivity dan lymphatic drainage menuju superficial inguinal nodes; bagian superior memiliki pola visceral/pelvic drainage.
 20. Pelvic floor injury dapat melibatkan muscle, fascia, perineal body, dan nerve secara bersamaan.
 
-## Batas Cakupan Bab
-
-Bab ini fokus pada structural framework pelvis dan perineum. Anatomi organ urogenital—urinary tract, male genitalia, dan female genitalia—diperdalam pada bab Anatomi Sistem Urogenital. Detail ekstremitas bawah dan sacral plexus distal diperdalam pada bab regional lower limb/peripheral nerves.
-
 ## Flashcard {kartu}
 
-- [Orientasi Umum Pelvis] Jelaskan Greater pelvis (false pelvis) dalam konteks Orientasi Umum Pelvis. :: Superior terhadap pelvic inlet, secara fungsional lebih merupakan bagian inferior abdominal cavity.
-- [Orientasi Umum Pelvis] Jelaskan Lesser pelvis (true pelvis) dalam konteks Orientasi Umum Pelvis. :: Inferior terhadap pelvic inlet, merupakan pelvic cavity sejati yang menampung pelvic viscera dan berlanjut ke perineum melalui pelvic outlet.
-- [Pelvic Inlet] Apa struktur atau batas lateral pada Pelvic Inlet (Anatomi Pelvis & Perineum)? :: Arcuate line of ilium.
-- [Pelvic Inlet] Apa yang dimaksud dengan Anterolateral pada Pelvic Inlet (Anatomi Pelvis & Perineum)? :: Pecten pubis/pectineal line.
-- [Pelvic Inlet] Apa struktur atau batas anterior pada Pelvic Inlet (Anatomi Pelvis & Perineum)? :: Pubic crest dan superior margin of pubic symphysis.
-- [Pelvic Outlet] Apa struktur atau batas anterior pada Pelvic Outlet (Anatomi Pelvis & Perineum)? :: Inferior border of pubic symphysis.
-- [Pelvic Outlet] Apa struktur atau batas lateral pada Pelvic Outlet (Anatomi Pelvis & Perineum)? :: Ischial tuberosities.
-- [Pelvic Outlet] Apa yang dimaksud dengan Posterolateral pada Pelvic Outlet (Anatomi Pelvis & Perineum)? :: Sacrotuberous ligaments.
-- [Conjugates of Pelvic Inlet] Apa yang dimaksud dengan Anatomical/true conjugate pada Conjugates of Pelvic Inlet? :: Sacral promontory → superior border of pubic symphysis.
-- [Conjugates of Pelvic Inlet] Apa yang dimaksud dengan Obstetric conjugate pada Conjugates of Pelvic Inlet? :: Sacral promontory → titik terdekat pada posterior surface pubic symphysis. Ini merupakan diameter anteroposterior paling sempit yang penting untuk passage fetal head.
-- [Conjugates of Pelvic Inlet] Apa yang dimaksud dengan Diagonal conjugate pada Conjugates of Pelvic Inlet? :: Sacral promontory → inferior border pubic symphysis; dapat diperkirakan secara klinis melalui pemeriksaan vaginal dan digunakan untuk mengestimasi obstetric conjugate.
-- [Perineum: Batas dan Pembagian] Apa struktur atau batas lateral pada Perineum: Batas dan Pembagian? :: Ischial tuberosities.
-- [Perineum: Batas dan Pembagian] Apa yang dimaksud dengan Posterolateral pada Perineum: Batas dan Pembagian? :: Sacrotuberous ligaments.
-- [Ischioanal Fossa] Apa struktur atau batas medial pada Ischioanal Fossa (Anatomi Pelvis & Perineum)? :: External anal sphincter dan levator ani.
-- [Ischioanal Fossa] Apa struktur atau batas lateral pada Ischioanal Fossa (Anatomi Pelvis & Perineum)? :: Obturator internus dan obturator fascia.
-- [Ischioanal Fossa] Apa struktur atau batas posterior pada Ischioanal Fossa (Anatomi Pelvis & Perineum)? :: Sacrotuberous ligament/gluteus maximus region.
-- [Ischioanal Fossa] Apa struktur atau batas anterior pada Ischioanal Fossa (Anatomi Pelvis & Perineum)? :: Recess yang dapat memanjang ke urogenital triangle di atas perineal membrane.
-- [Perineal Tears] Apa yang dimaksud dengan First degree pada Perineal Tears (Anatomi Pelvis & Perineum)? :: Skin/perineal mucosa.
-- [Perineal Tears] Apa yang dimaksud dengan Second degree pada Perineal Tears (Anatomi Pelvis & Perineum)? :: Perineal muscles tanpa anal sphincter.
-- [Perineal Tears] Apa yang dimaksud dengan Third degree pada Perineal Tears (Anatomi Pelvis & Perineum)? :: Melibatkan anal sphincter complex.
-- [Perineal Tears] Apa yang dimaksud dengan Fourth degree pada Perineal Tears (Anatomi Pelvis & Perineum)? :: Meluas melalui anal sphincter sampai anorectal mucosa.
-- [Perineal Tears] Apa yang dimaksud dengan Anatomical importance pada Perineal Tears (Anatomi Pelvis & Perineum)? :: Semakin posterior/deep tear, semakin besar risiko kerusakan perineal body dan anal continence mechanism.
-- [Anatomi Pelvis & Perineum] Apa yang dimaksud dengan Pelvic inlet pada Anatomi Pelvis & Perineum? :: Sacral promontory + arcuate line + pecten pubis + superior pubic symphysis
-- [Anatomi Pelvis & Perineum] Apa yang dimaksud dengan Pelvic outlet pada Anatomi Pelvis & Perineum? :: Pubic symphysis inferiorly/anteriorly, ischiopubic rami, ischial tuberosities, sacrotuberous ligaments, coccyx
-- [Anatomi Pelvis & Perineum] Apa yang perlu diketahui tentang Pudendal nerve/internal pudendal vessels pada Anatomi Pelvis & Perineum? :: Greater sciatic foramen → around ischial spine/sacrospinous ligament → lesser sciatic foramen → pudendal canal
-- [Anatomi Pelvis & Perineum] Apa yang dimaksud dengan Levator ani pada Anatomi Pelvis & Perineum? :: Puborectalis + pubococcygeus + iliococcygeus
-- [Anatomi Pelvis & Perineum] Apa yang dimaksud dengan Obstetric conjugate pada Anatomi Pelvis & Perineum? :: AP diameter inlet yang paling relevan untuk passage fetal head; diagonal conjugate dapat dinilai klinis untuk estimasi
-- [Anatomi Pelvis & Perineum] Apa yang dimaksud dengan Rectouterine pouch (Douglas) pada Anatomi Pelvis & Perineum? :: Dependent peritoneal recess pada female pelvis; rectovesical pouch pada male
-- [Ilium] Sebutkan landmark penting pada Ilium (Anatomi Pelvis & Perineum). :: • Iliac crest
-  • Anterior superior iliac spine (ASIS) dan anterior inferior iliac spine (AIIS)
-  • Posterior superior iliac spine (PSIS) dan posterior inferior iliac spine (PIIS)
-  • Iliac fossa pada permukaan medial
-  • Auricular surface untuk articulatio sacroiliaca
-  • Arcuate line sebagai bagian linea terminalis/pelvic brim
-  • Greater sciatic notch posterior-inferior
-- [Ischium] Sebutkan landmark penting pada Ischium (Anatomi Pelvis & Perineum). :: • Ischial spine, landmark klinis penting dan tempat melekat sacrospinous ligament
-  • Lesser sciatic notch
-  • Ischial tuberosity, menerima berat badan saat duduk dan merupakan attachment sacrotuberous ligament serta hamstrings
-  • Ischial ramus yang bergabung dengan inferior pubic ramus membentuk ischiopubic ramus
-- [Functions of Pelvic Floor] Sebutkan hal-hal penting tentang Pelvic floor pada Functions of Pelvic Floor (Anatomi Pelvis & Perineum). :: • Menopang bladder, uterus/prostate, rectum, dan pelvic viscera lainnya
-  • Menahan peningkatan intra-abdominal pressure saat batuk, mengejan, mengangkat beban, dan aktivitas lainnya
-  • Berkontribusi pada urinary dan fecal continence
-  • Berpartisipasi dalam micturition, defecation, sexual function, serta childbirth
-  • Menjaga hubungan anatomi pelvic organs melalui integrasi muscle + fascia
-- [Pelvic Peritoneum dan Pouches] Sebutkan hal-hal penting tentang Female pelvis pada Pelvic Peritoneum dan Pouches (Anatomi Pelvis & Perineum). :: • Vesicouterine pouch berada antara bladder dan uterus
-  • Rectouterine pouch (pouch of Douglas) berada antara uterus/posterior fornix vagina dan rectum; merupakan bagian terendah peritoneal cavity pada perempuan saat berdiri
-- [Somatic Nerves] Sebutkan hal-hal penting tentang Pudendal nerve pada Somatic Nerves (Anatomi Pelvis & Perineum). :: • Roots: ventral rami S2–S4
-  • Keluar greater sciatic foramen inferior to piriformis
-  • Melintas dekat ischial spine dan sacrospinous ligament
-  • Masuk lesser sciatic foramen
-  • Berjalan dalam pudendal/Alcock canal pada obturator fascia
-  • Branches utama: inferior rectal nerve, perineal nerve, dorsal nerve of penis/clitoris
-- [Autonomic Innervation] Sebutkan hal-hal penting tentang Key distinction pada Autonomic Innervation (Anatomi Pelvis & Perineum). :: • Pudendal nerve = somatic S2–S4
-  • Pelvic splanchnic nerves = parasympathetic S2–S4
-- [Superficial Perineal Space (Superficial Pouch)] Sebutkan hal-hal penting tentang Common contents pada Superficial Perineal Space (Anatomi Pelvis & Perineum). :: • Roots/erectile tissues of external genitalia
-  • Ischiocavernosus
-  • Bulbospongiosus
-  • Superficial transverse perineal muscles
-  • Branches of internal pudendal vessels dan pudendal nerve
-- [Superficial Perineal Space (Superficial Pouch)] Sebutkan hal-hal penting tentang Male-specific emphasis pada Superficial Perineal Space (Anatomi Pelvis & Perineum). :: • Root of penis: bulb dan paired crura
-  • Proximal spongy urethra berada dalam bulb
-  • Bulbospongiosus menutupi bulb; ischiocavernosus menutupi crura
-- [Ischioanal Fossa] Sebutkan boundaries konseptual pada Ischioanal Fossa (Anatomi Pelvis & Perineum). :: • Medial: external anal sphincter dan levator ani
-  • Lateral: obturator internus dan obturator fascia
-  • Inferior: skin
-  • Posterior: sacrotuberous ligament/gluteus maximus region
-  • Anterior: recess yang dapat memanjang ke urogenital triangle di atas perineal membrane
-- [Anal Sphincters dan Continence] Sebutkan hal-hal penting tentang Internal anal sphincter pada Anal Sphincters dan Continence. :: • Thickening of circular smooth muscle of rectum
-  • Involuntary/autonomic
-  • Memberikan tonic closure besar pada anal canal
-- [Anal Sphincters dan Continence] Sebutkan hal-hal penting tentang External anal sphincter pada Anal Sphincters dan Continence. :: • Skeletal muscle
-  • Voluntary/somatic, terutama via inferior rectal branches of pudendal nerve dengan kontribusi langsung sacral roots
-  • Berintegrasi dengan puborectalis dan perineal body
-- [Pudendal Canal dan Pudendal Neurovascular Bundle] Sebutkan hal-hal penting tentang Branching nerve pada Pudendal Canal dan Pudendal Neurovascular Bundle (Anatomi Pelvis & Perineum). :: • Inferior rectal nerve — sering menembus medial wall canal menuju ischioanal fossa dan external anal sphincter
-  • Perineal nerve — memberi deep muscular branch serta superficial posterior scrotal/labial branches
-  • Dorsal nerve of penis/clitoris — terminal sensory branch ke erectile organ
-- [Sexual Dimorphism of the Pelvis] Apa jebakan yang sering muncul pada soal tentang Sexual Dimorphism of the Pelvis? :: “greater pelvis” tidak berarti bagian yang lebih penting secara obstetric. Birth canal terutama melibatkan lesser pelvis, yaitu ruang di bawah pelvic inlet.
-- [Pelvic Outlet] Apa korelasi klinis dari Pelvic Outlet (Anatomi Pelvis & Perineum)? :: Pelvimetry harus dipahami sebagai kombinasi dimensi tiga dimensi dan hubungan fetus–pelvis; satu angka tunggal tidak menggambarkan seluruh mekanisme persalinan.
-- [Functions of Pelvic Floor] Apa jebakan yang sering muncul pada soal tentang Functions of Pelvic Floor? :: Pelvic floor bukan hanya “levator ani”. Coccygeus dan fascial support juga penting.
-- [Pelvic Peritoneum dan Pouches] Apa korelasi klinis dari Pelvic Peritoneum dan Pouches? :: Free intraperitoneal fluid dapat terkumpul di dependent pouches. Hubungan posterior fornix vagina dengan rectouterine pouch menjelaskan akses klinis historis melalui culdocentesis, walaupun penggunaan klinis modern bergantung konteks dan modalitas imaging.
-- [Internal Iliac Artery] Apa poin high-yield (pearl) tentang Internal Iliac Artery? :: Branch pattern internal iliac sangat bervariasi. Untuk ujian, kuasai territory dan hubungan klinis, bukan hanya satu diagram branching.
-- [Deep Perineal Space (Deep Pouch)] Apa jebakan yang sering muncul pada soal tentang Deep Perineal Space? :: Superficial pouch = erectile roots + superficial perineal muscles. Deep pouch = external urethral sphincter complex + urethral structures + deeper neurovascular elements.
-- [Ischioanal Fossa] Apa korelasi klinis dari Ischioanal Fossa (Anatomi Pelvis & Perineum)? :: Abscess dapat terbentuk di ischioanal fossa dan dapat menyebar ke sisi berlawanan melalui posterior communication, menghasilkan pola horseshoe abscess.
-- [Anal Sphincters dan Continence] Apa poin high-yield (pearl) tentang Anal Sphincters dan Continence? :: Continence adalah fungsi terpadu internal anal sphincter + external anal sphincter + puborectalis + rectal sensation + stool consistency; jangan menganggap satu muscle bekerja sendiri.
-- [Pudendal Nerve Block] Apa jebakan yang sering muncul pada soal tentang Pudendal Nerve Block? :: Pudendal block tidak memblok visceral pain dari uterine contractions pada first stage labor; target utamanya somatic perineal pain pada distribusi pudendal.
+- [Tulang dan ligamen] Tiga tulang pembentuk os coxae? :: Ilium, ischium, pubis.
+- [Tulang dan ligamen] Batas posterior pintu atas panggul? :: Promontorium sakral.
+- [Tulang dan ligamen] Ligamen yang mengubah incisura ischiadica menjadi foramen? :: Sacrospinale dan sacrotuberale.
+- [Tulang dan ligamen] Penanda pemisah incisura ischiadica mayor dan minor? :: Spina ischiadica.
+- [Tulang dan ligamen] Diameter tersempit rongga panggul tengah? :: Antar spina ischiadica.
+- [Tulang dan ligamen] Dari mana ke mana konjugata obstetrik diukur? :: Promontorium ke permukaan belakang simfisis pubis.
+- [Dasar panggul] Otot apa saja yang membentuk diafragma pelvis? :: Levator ani dan coccygeus.
+- [Dasar panggul] Apa tiga bagian dari otot levator ani? :: Puborectalis, pubococcygeus, iliococcygeus.
+- [Dasar panggul] Otot apa yang mempertahankan sudut anorektal? :: Puborectalis.
+- [Dasar panggul] Apa yang lewat hiatus urogenitalis perempuan? :: Uretra dan vagina.
+- [Saraf dan pembuluh] Bagaimana perjalanan nervus pudendus menuju perineum? :: Keluar foramen ischiadicum mayus, memutari spina ischiadica, masuk foramen minus, lalu kanalis Alcock.
+- [Saraf dan pembuluh] Akar n. pudendus dan n. splanchnici pelvici? :: Keduanya S2-S4; pudendus somatik, splanchnici parasimpatis.
+- [Saraf dan pembuluh] Apa penanda tulang untuk blok saraf pudendus? :: Spina ischiadica.
+- [Saraf dan pembuluh] Yang keluar di atas m. piriformis? :: A. v. dan n. glutea superior.
+- [Saraf dan pembuluh] Arteri apa pemasok utama daerah perineum? :: A. pudenda interna.
+- [Perineum] Garis apa yang membagi perineum menjadi dua? :: Garis antar tuber ischiadicum: segitiga urogenital dan anal.
+- [Perineum] Apa saja isi superficial perineal pouch laki-laki? :: Akar penis, bulbospongiosus, ischiocavernosus, transversus superficialis.
+- [Perineum] Isi deep pouch yang khas pada laki-laki? :: Urethra membranacea dan glandula bulbourethralis.
+- [Perineum] Apa pembentuk dinding lateral fossa ischioanalis? :: M. obturator internus dan fascianya.
+- [Perineum] Apa yang membentuk atap dari fossa ischioanalis? :: Diafragma pelvis.
+- [Organ] Hubungan ureter dengan a. uterina? :: Ureter lewat di bawah arteri.
+- [Organ] Hubungan ductus deferens dengan ureter? :: Ductus deferens lewat di atas ureter.
+- [Organ] Fornix yang berbatasan dengan kavum Douglas? :: Posterior.
+- [Organ] Ligamen apa penyangga utama cervix uteri? :: Ligamentum cardinale.
+- [Organ] Ligamen mana yang membawa pembuluh darah ovarium? :: Ligamentum suspensorium ovarii.
+- [Organ] Di mana lokasi tersering terjadinya fertilisasi ovum? :: Ampulla tuba uterina.
+- [Organ] Di mana muara dari ductus ejaculatorius? :: Urethra prostatica.

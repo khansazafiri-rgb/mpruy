@@ -10,17 +10,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - Menjelaskan prinsip exposure and response prevention (ERP), CBT, SSRI, clomipramine, augmentation, dan pendekatan treatment-resistant OCD.
 - Mengidentifikasi suicide risk, red flags, dan situasi yang membutuhkan rujukan psikiatri segera.
 
-## High-Yield Core: OCD Bukan Sekadar “Suka Rapi” {highyield}
-
-Obsessive-compulsive disorder (OCD) adalah gangguan yang ditandai oleh obsessions dan/atau compulsions yang menetap, menimbulkan distress, menghabiskan waktu, atau mengganggu fungsi. Gejala dapat berupa pikiran, dorongan, atau gambaran mental intrusif serta ritual perilaku maupun mental.
-
-> [!highyield] Poin penting
-> - Obsession = pikiran, image, atau urge berulang yang dialami sebagai intrusif/tidak diinginkan dan biasanya menimbulkan distress.
-> - Compulsion = perilaku repetitif atau tindakan mental yang dilakukan untuk mengurangi distress atau mencegah outcome yang ditakuti.
-> - Hubungan obsession–compulsion sering tampak “logis” bagi pasien, tetapi tindakan tersebut biasanya berlebihan atau tidak realistis dibanding ancaman sebenarnya.
-> - Tidak semua pasien memiliki insight baik; insight dapat fair-to-good hingga poor/absent.
-> - OCD tidak sama dengan kepribadian perfeksionis atau sekadar kebiasaan bersih/rapi.
-
 ## Obsession vs Compulsion
 
 Contoh obsession yang umum:
@@ -126,6 +115,10 @@ Relief jangka pendek membuat otak “belajar” bahwa ritual seolah diperlukan. 
 
 [Gambar 8.1. Siklus OCD: obsession memicu distress, kemudian compulsion menghasilkan temporary relief sehingga ritual diperkuat melalui negative reinforcement. Sumber: M. Bitton, Wikimedia Commons, “OCD Cycle.svg” (CC BY-SA 4.0, 2025).](https://commons.wikimedia.org/wiki/File:OCD_Cycle.svg)
 
+```visual
+{"jenis":"alur","judul":"Siklus OCD","langkah":[{"t":"Pikiran obsesif muncul","nada":"warn"},{"t":"Cemas meningkat","nada":"bad"},{"t":"Melakukan kompulsi","nada":"warn"},{"t":"Lega sementara","d":"Memperkuat siklus","nada":"info"}]}
+```
+
 ## Neurobiologi: Jangan Terjebak “Serotonin Saja”
 
 Model modern OCD melibatkan interaksi genetic vulnerability, learning processes, cognitive factors, dan neural circuits.
@@ -190,6 +183,10 @@ Obsessive-compulsive personality disorder (OCPD):
 - Pola menetap perfeksionisme, orderliness, rigidity, control.
 - Sering ego-syntonic: dianggap “cara yang benar”.
 - Bukan ditandai oleh intrusive taboo obsessions dan ritual netralisasi.
+
+```visual
+{"jenis":"banding","judul":"OCD atau OCPD","panel":[{"judul":"OCD","nilai":["Merasa mengganggu dan ingin berhenti","Obsesi dan kompulsi"],"nada":"warn"},{"judul":"OCPD","nilai":["Sering merasa caranya benar","Pola kepribadian kaku dan perfeksionis"],"nada":"info"}],"baris":["Sikap pasien","Inti"]}
+```
 
 ## Mental Status Examination pada OCD
 
@@ -472,77 +469,24 @@ Severe refractory → specialty OCD service; neuromodulation/DBS hanya pada kand
 - Severe refractory OCD dapat memerlukan rTMS/deep TMS, DBS, atau intervensi spesialis lain.
 - Suicide risk tetap harus dinilai.
 
+## High-Yield Core: OCD Bukan Sekadar “Suka Rapi” {highyield}
+
+Obsessive-compulsive disorder (OCD) adalah gangguan yang ditandai oleh obsessions dan/atau compulsions yang menetap, menimbulkan distress, menghabiskan waktu, atau mengganggu fungsi. Gejala dapat berupa pikiran, dorongan, atau gambaran mental intrusif serta ritual perilaku maupun mental.
+
+> [!highyield] Poin penting
+> - Obsession = pikiran, image, atau urge berulang yang dialami sebagai intrusif/tidak diinginkan dan biasanya menimbulkan distress.
+> - Compulsion = perilaku repetitif atau tindakan mental yang dilakukan untuk mengurangi distress atau mencegah outcome yang ditakuti.
+> - Hubungan obsession–compulsion sering tampak “logis” bagi pasien, tetapi tindakan tersebut biasanya berlebihan atau tidak realistis dibanding ancaman sebenarnya.
+> - Tidak semua pasien memiliki insight baik; insight dapat fair-to-good hingga poor/absent.
+> - OCD tidak sama dengan kepribadian perfeksionis atau sekadar kebiasaan bersih/rapi.
+
 ## Flashcard {kartu}
 
-- [Obsession vs Compulsion] Apa yang dimaksud dengan Contamination pada Obsession vs Compulsion? :: Takut kuman, cairan tubuh, bahan kimia, “tercemar”.
-- [Obsession vs Compulsion] Apa yang dimaksud dengan Harm pada Obsession vs Compulsion? :: Takut melukai diri/orang lain walaupun tidak menginginkannya.
-- [Obsession vs Compulsion] Apa yang dimaksud dengan Symmetry/exactness pada Obsession vs Compulsion? :: Rasa “belum pas”, harus tepat, simetris, atau lengkap.
-- [Obsession vs Compulsion] Apa yang dimaksud dengan Responsibility/checking themes pada Obsession vs Compulsion? :: Takut menyebabkan kebakaran, kecelakaan, kesalahan fatal.
-- [ICD-11: Diagnosis dan Insight] Apa yang dimaksud dengan Fair-to-good insight pada ICD-11: Diagnosis dan Insight? :: Pasien mengakui keyakinan OCD mungkin tidak benar atau mungkin berlebihan.
-- [ICD-11: Diagnosis dan Insight] Apa yang dimaksud dengan Poor-to-absent insight pada ICD-11: Diagnosis dan Insight? :: Pasien sebagian besar atau sepenuhnya yakin keyakinan OCD benar.
-- [OCPD] Jelaskan Personality pattern yang ego-syntonic dalam konteks OCPD (Gangguan Obsesif-Kompulsif). :: Perfectionism, control, rigidity. Tidak sama dengan intrusive obsession + ritual.
-- [Mental Status Examination pada OCD] Apa yang dimaksud dengan Appearance pada Mental Status Examination pada OCD? :: Dermatitis akibat washing, luka karena picking, keterlambatan karena ritual.
-- [Mental Status Examination pada OCD] Apa yang dimaksud dengan Behavior pada Mental Status Examination pada OCD? :: Checking, avoidance, reassurance seeking.
-- [Mental Status Examination pada OCD] Apa yang dimaksud dengan Speech pada Mental Status Examination pada OCD? :: Biasanya terorganisasi kecuali komorbid lain.
-- [Mental Status Examination pada OCD] Apa yang dimaksud dengan Mood/affect pada Mental Status Examination pada OCD? :: Anxiety, shame, depression.
-- [Mental Status Examination pada OCD] Apa yang dimaksud dengan Thought form pada Mental Status Examination pada OCD? :: Umumnya terorganisasi.
-- [Mental Status Examination pada OCD] Apa yang dimaksud dengan Thought content pada Mental Status Examination pada OCD? :: Obsession, feared consequences, guilt, responsibility.
-- [Mental Status Examination pada OCD] Apa yang dimaksud dengan Perception pada Mental Status Examination pada OCD? :: Hallucination bukan fitur inti OCD.
-- [Mental Status Examination pada OCD] Apa yang dimaksud dengan Insight pada Mental Status Examination pada OCD? :: Fair-good hingga poor-absent.
-- [Pediatric OCD] Apa yang dimaksud dengan PANS/PANDAS pada Pediatric OCD (Gangguan Obsesif-Kompulsif)? :: Istilah ini merujuk pada proposed acute-onset syndromes pada sebagian anak. Jangan menganggap semua sudden-onset OCD disebabkan streptococcal infection atau langsung memberikan antibiotik/imunoterapi tanpa evaluasi pediatrik/neurologi/psikiatri yang tepat.
-- [↓] Apa yang dimaksud dengan Tentukan fenomenologi pada ↓ (Gangguan Obsesif-Kompulsif)? :: Obsession? compulsion? rumination? delusion? tic?
-- [Gangguan Obsesif-Kompulsif] Apa yang dimaksud dengan Obsessive-compulsive disorder (OCD) pada Gangguan Obsesif-Kompulsif? :: Gangguan yang ditandai oleh obsessions dan/atau compulsions yang menetap, menimbulkan distress, menghabiskan waktu, atau mengganggu fungsi. Gejala dapat berupa pikiran, dorongan, atau gambaran mental intrusif serta ritual perilaku maupun mental
-- [Obsession vs Compulsion] Sebutkan contoh obsession yang umum pada Obsession vs Compulsion. :: • Contamination: takut kuman, cairan tubuh, bahan kimia, “tercemar”
-  • Harm: takut melukai diri/orang lain walaupun tidak menginginkannya
-  • Sexual/religious/taboo intrusive thoughts
-  • Symmetry/exactness: rasa “belum pas”, harus tepat, simetris, atau lengkap
-  • Responsibility/checking themes: takut menyebabkan kebakaran, kecelakaan, kesalahan fatal
-- [Obsession vs Compulsion] Sebutkan contoh compulsion pada Obsession vs Compulsion. :: • Washing/cleaning
-  • Checking berulang
-  • Counting, repeating, arranging
-  • Mental rituals: berdoa, mengulang kata, mengganti “bad thought” dengan “good thought”
-  • Reassurance seeking berulang
-  • Avoidance dapat menjadi bagian penting dari siklus OCD walaupun bukan compulsion klasik
-- [Intrusive Thought ≠ Intent] Sebutkan hal-hal penting tentang Tetap nilai pada Intrusive Thought ≠ Intent (Gangguan Obsesif-Kompulsif). :: • Apakah ada desire/intent?
-  • Ada plan atau preparation?
-  • Ada pleasure, command hallucination, delusional belief, atau loss of control?
-  • Ada substance intoxication, mania, psychosis, atau personality pathology?
-- [Obsession vs Rumination vs Delusion] Sebutkan hal-hal penting tentang Obsessive thought pada Obsession vs Rumination vs Delusion (Gangguan Obsesif-Kompulsif). :: • Intrusif, repetitif, tidak diinginkan
-  • Biasanya memicu distress dan usaha menetralisasi
-  • Insight dapat bervariasi
-- [Obsession vs Rumination vs Delusion] Sebutkan hal-hal penting tentang Depressive rumination pada Obsession vs Rumination vs Delusion (Gangguan Obsesif-Kompulsif). :: • Pikiran berulang berfokus pada kegagalan, kehilangan, rasa bersalah, atau penyebab depresi
-  • Lebih “mood-congruent” dan tidak selalu memiliki ritual netralisasi
-- [ICD-11: Diagnosis dan Insight] Sebutkan hal-hal penting tentang ICD-11 juga menekankan insight qualifier pada ICD-11: Diagnosis dan Insight. :: • Fair-to-good insight: pasien mengakui keyakinan OCD mungkin tidak benar atau mungkin berlebihan
-  • Poor-to-absent insight: pasien sebagian besar atau sepenuhnya yakin keyakinan OCD benar
-- [Time, Distress, dan Functional Impairment] Sebutkan hal-hal penting tentang Pertanyaan yang harus ditanyakan pada Time, Distress, dan Functional Impairment. :: • Berapa lama per hari gejala menghabiskan waktu?
-  • Seberapa sulit ditahan?
-  • Seberapa besar distress?
-  • Apakah sekolah/kuliah/kerja terganggu?
-  • Apakah hubungan keluarga terganggu?
-  • Apakah pasien menghindari aktivitas tertentu?
-  • Apakah keluarga ikut membantu ritual (family accommodation)?
-- [Y-BOCS: Alat Ukur, Bukan Pengganti Diagnosis] Sebutkan prinsip penting pada Y-BOCS: Alat Ukur, Bukan Pengganti Diagnosis. :: • Berguna untuk baseline dan monitoring
-  • Tidak menggantikan wawancara diagnostik
-  • Penurunan skor dapat membantu menilai response, tetapi keputusan klinis tetap mempertimbangkan fungsi dan distress
-  • Pada anak/remaja digunakan versi pediatric seperti CY-BOCS
-- [OCD vs OCPD — Exam Favorite] Sebutkan hal-hal penting tentang Obsessive-compulsive personality disorder (OCPD) pada OCD vs OCPD — Exam Favorite. :: • Pola menetap perfeksionisme, orderliness, rigidity, control
-  • Sering ego-syntonic: dianggap “cara yang benar”
-  • Bukan ditandai oleh intrusive taboo obsessions dan ritual netralisasi
-- [Work-Up: Tidak Ada “Lab OCD”] Sebutkan pertimbangkan evaluasi tambahan bila pada Work-Up: Tidak Ada “Lab OCD”. :: • Onset sangat mendadak atau atipikal
-  • Ada focal neurological signs, seizure, delirium, cognitive decline
-  • Ada substance/medication exposure
-  • Ada gejala endocrine/metabolic yang relevan
-  • Ada kondisi dermatologis atau cedera akibat ritual
-  • Sebelum obat tertentu diperlukan baseline ECG/laboratory monitoring sesuai profil obat dan pasien
-- [First-Line Psychological Treatment: CBT dengan ERP] Sebutkan hal-hal penting tentang ERP pada First-Line Psychological Treatment: CBT dengan ERP (Gangguan Obsesif-Kompulsif). :: • Exposure: secara terencana menghadapi stimulus, situasi, pikiran, image, atau uncertainty yang memicu obsession
-  • Response prevention: menahan compulsion, avoidance, reassurance, atau mental ritual yang biasanya dilakukan
-- [Clomipramine] Sebutkan efek samping/risiko pada Clomipramine (Gangguan Obsesif-Kompulsif). :: • Anticholinergic effects: dry mouth, constipation, urinary retention, blurred vision
-  • Sedation
-  • Orthostatic hypotension
-  • Weight gain
-  • Cardiac conduction/QT concerns
-  • Seizure risk pada dosis tinggi/predisposisi
-  • Toxicity berbahaya pada overdose
-- [Obsession vs Compulsion] Apa korelasi klinis dari Obsession vs Compulsion? :: Compulsion tidak harus terlihat. Mental rituals dan covert checking sering terlewat.
-- [ICD-11: Diagnosis dan Insight] Apa jebakan yang sering muncul pada soal tentang ICD-11: Diagnosis dan Insight? :: Poor insight tidak otomatis berarti schizophrenia atau delusional disorder.
-- [ERP: Prinsip Pelaksanaan] Apa korelasi klinis dari ERP: Prinsip Pelaksanaan? :: Reassurance berulang dari dokter/keluarga dapat tanpa sengaja menjadi compulsion eksternal.
+- [Konsep] Apa yang dimaksud dengan obsesi pada penyakit OCD? :: Pikiran atau dorongan intrusif yang berulang.
+- [Konsep] Apa yang dimaksud dengan kompulsi pada penyakit OCD? :: Perilaku berulang untuk meredakan cemas.
+- [Konsep] Apa beda OCD dengan kepribadian obsesif-kompulsif itu? :: OCD dirasa mengganggu (ego-distonik).
+- [Tata laksana] Apa terapi psikologis pilihan untuk gangguan OCD itu? :: Paparan dengan pencegahan respons (ERP).
+- [Tata laksana] Obat apa lini pertama pada gangguan obsesif-kompulsif? :: SSRI, sering dosis tinggi.
+- [Tata laksana] Antidepresan trisiklik mana yang efektif untuk OCD? :: Klomipramin.
+- [Tata laksana] Sebutkan contoh kompulsi mental pada seorang pasien OCD. :: Menghitung, berdoa berulang, memeriksa ingatan.
+- [Tata laksana] Apa arti tingkat insight pada penilaian pasien OCD? :: Kesadaran bahwa keyakinannya berlebihan.

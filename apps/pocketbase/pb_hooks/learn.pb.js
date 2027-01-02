@@ -19,7 +19,7 @@ routerAdd("GET", "/api/medcoel/subjects", (e) => {
   const u = require(`${__hooks}/lib/util.js`);
   const learn = require(`${__hooks}/lib/learn.js`);
   const user = u.requireUser(e);
-  const subjects = e.app.findRecordsByFilter("subjects", "hidden = false", "order,name", 200, 0);
+  const subjects = e.app.findRecordsByFilter("subjects", "hidden = false", "order,name", 500, 0);
   const studying = user.getStringSlice("studyingSubjects");
   const items = learn.pool(e.app, user, {});
   const count = {};
@@ -39,6 +39,7 @@ routerAdd("GET", "/api/medcoel/subjects", (e) => {
     slug: s.getString("slug"),
     description: s.getString("description"),
     illustrationKey: s.getString("illustrationKey"),
+    faculty: s.getString("faculty"), groupName: s.getString("groupName"),
     illustration: s.getString("illustration"),
     collectionId: s.collection().id,
     studying: studying.indexOf(s.id) >= 0,

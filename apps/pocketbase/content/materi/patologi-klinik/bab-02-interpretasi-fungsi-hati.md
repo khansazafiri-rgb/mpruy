@@ -663,6 +663,14 @@ Perbaikan perfusi biasanya diikuti penurunan enzim yang relatif cepat bila tidak
 14. Mengabaikan bilirubin dan INR saat menilai severity acute hepatitis.
 15. Mengabaikan platelet sebagai petunjuk portal hypertension pada chronic liver disease.
 
+```visual
+{"jenis":"banding","judul":"Pola gangguan hati","panel":[{"judul":"Hepatoseluler","nilai":["Naik menonjol","Naik ringan","Hepatitis virus atau obat"],"nada":"warn"},{"judul":"Kolestatik","nilai":["Naik ringan","Naik menonjol","Batu atau tumor saluran empedu"],"nada":"info"}],"baris":["ALT dan AST","ALP dan GGT","Contoh"]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Arti tiap penanda","pasangan":[{"a":"ALT","b":"Cukup khas untuk sel hati"},{"a":"Albumin","b":"Kemampuan sintesis jangka panjang"},{"a":"PT atau INR","b":"Kemampuan sintesis jangka pendek"},{"a":"Bilirubin direk","b":"Sudah dikonjugasi"}]}
+```
+
 ## High-Yield Exam Pearls — Interpretasi Fungsi Hati {highyield}
 
 1. AST/ALT terutama marker hepatocellular injury, bukan true hepatic function.
@@ -712,61 +720,19 @@ Baca panel hati dengan urutan AST/ALT → ALP/GGT → bilirubin total/direct →
 
 ## Flashcard {kartu}
 
-- [GGT — Gamma-Glutamyl Transferase] Pada GGT — Gamma-Glutamyl Transferase, apa pola high-yieldnya? :: ALP ↑ + GGT ↑ → sumber hepatobiliary lebih mungkin.
-- [Acute Hepatitis Pattern] Apa yang dimaksud dengan Red flag pada Acute Hepatitis Pattern? :: Jaundice + coagulopathy + altered mental status → pikirkan acute liver failure.
-- [Pola Kasus: Acute Viral Hepatitis] Apa yang dimaksud dengan Contoh pola pada Interpretasi Fungsi Hati? :: AST 600 U/L, ALT 900 U/L, ALP sedikit meningkat, bilirubin 5 mg/dL.
-- [Interpretasi Fungsi Hati] Apa yang perlu diingat tentang Aminotransferase ribuan pada Interpretasi Fungsi Hati? :: Pikirkan ischemic, toxin/drug, acute viral, dan severe acute hepatitis lainnya
-- [Interpretasi Fungsi Hati] Apa yang dimaksud dengan Cholestatic pattern pada Interpretasi Fungsi Hati? :: ALP dominan
-- [Interpretasi Fungsi Hati] Apa yang dimaksud dengan Hepatocellular pattern pada Interpretasi Fungsi Hati? :: AST/ALT dominan
-- [Interpretasi Fungsi Hati] Apa yang dimaksud dengan R factor ≥5 pada Interpretasi Fungsi Hati? :: Hepatocellular
-- [Interpretasi Fungsi Hati] Apa yang dimaksud dengan R factor ≤2 pada Interpretasi Fungsi Hati? :: Cholestatic
-- [Interpretasi Fungsi Hati] Apa yang perlu diingat tentang Hemolysis pada Interpretasi Fungsi Hati? :: Indirect bilirubin ↑ + LDH ↑ + haptoglobin ↓ + reticulocyte ↑
-- [Interpretasi Fungsi Hati] Apa yang perlu diingat tentang Gilbert syndrome pada Interpretasi Fungsi Hati? :: Isolated mild unconjugated hyperbilirubinemia dengan enzim hati normal
-- [Interpretasi Fungsi Hati] Apa jawaban atau kesimpulan untuk petunjuk berikut: Pale stool + pruritus + direct bilirubin ↑ pada Interpretasi Fungsi Hati? :: Pikirkan cholestasis/obstruction
-- [Langkah Pertama — Tentukan Pola, Bukan Satu Angka] Sebutkan urutan atau langkah pada Langkah Pertama — Tentukan Pola, Bukan Satu Angka? :: • Lihat AST dan ALT
-  • Lihat ALP
-  • Bandingkan derajat kenaikan AST/ALT dengan ALP
-  • Lihat bilirubin total dan direct
-  • Nilai albumin dan PT/INR
-  • Integrasikan gejala, obat, alkohol, faktor risiko infeksi, imaging, dan pemeriksaan etiologi
-- [Derajat Kenaikan Aminotransferase] Sebutkan aminotransferase yang mencapai ribuan U/L terutama mengarahkan pada beberapa penyebab penting seperti pada Derajat Kenaikan Aminotransferase. :: • Ischemic hepatitis / hypoxic liver injury
-  • Drug/toxin-induced injury, terutama acetaminophen
-  • Acute viral hepatitis
-  • Acute severe autoimmune hepatitis
-  • Acute vascular injury tertentu
-- [R Factor — Cara Formal Membedakan Pola] Sebutkan interpretasi umum pada R Factor — Cara Formal Membedakan Pola. :: • R ≥5 → hepatocellular pattern
-  • R ≤2 → cholestatic pattern
-  • R >2 dan <5 → mixed pattern
-- [Unconjugated vs Conjugated Bilirubin] Sebutkan hal-hal penting tentang Unconjugated / indirect bilirubin pada Unconjugated vs Conjugated Bilirubin. :: • Belum larut air
-  • Berikatan dengan albumin
-  • Tidak diekskresikan ke urin
-- [Hyperbilirubinemia Terkonjugasi] Sebutkan penyebab utama pada Hyperbilirubinemia Terkonjugasi (Interpretasi Fungsi Hati). :: • Hepatocellular dysfunction
-  • Impaired canalicular secretion
-  • Intrahepatic cholestasis
-  • Extrahepatic obstruction
-  • Dubin–Johnson syndrome
-  • Rotor syndrome
-- [Urine Bilirubin dan Urobilinogen] Sebutkan hal-hal penting tentang Complete biliary obstruction pada Urine Bilirubin dan Urobilinogen. :: • Urine bilirubin positif
-  • Urobilinogen dapat sangat rendah/absen
-- [Total Protein dan Globulin] Sebutkan perubahan penting pada Total Protein dan Globulin. :: • Albumin rendah → chronic liver disease, nephrotic syndrome, malnutrition, dll
-  • Globulin dapat meningkat pada chronic inflammatory liver disease
-  • Polyclonal hypergammaglobulinemia dapat terlihat pada autoimmune hepatitis atau cirrhosis
-- [MASLD / Steatotic Liver Disease] Sebutkan pola laboratorium pada MASLD / Steatotic Liver Disease. :: • ALT dapat sedikit meningkat
-  • AST dapat sedikit meningkat
-  • Enzim dapat normal meskipun penyakit ada
-- [Drug-Induced Liver Injury (DILI)] Sebutkan urutan atau langkah pada Drug-Induced Liver Injury? :: • Buat timeline obat/suplemen
-  • Hitung R factor bila sesuai
-  • Eksklusi penyebab lain
-  • Perhatikan bilirubin dan INR untuk severity
-- [Ischemic / Hypoxic Hepatitis] Sebutkan konteks klasik pada Ischemic / Hypoxic Hepatitis. :: • Shock
-  • Severe hypotension
-  • Cardiac failure
-  • Severe hypoxemia
-- [Primary Biliary Cholangitis (PBC)] Sebutkan pola laboratorium pada Primary Biliary Cholangitis. :: • ALP meningkat dominan
-  • GGT meningkat
-  • Bilirubin dapat meningkat pada penyakit lanjut
-  • Antimitochondrial antibody (AMA) sering positif
-- [Pola Kasus: Acute Viral Hepatitis] Sebutkan urutan atau langkah pada Interpretasi Fungsi Hati? :: • Nilai PT/INR
-  • Serologi hepatitis sesuai konteks
-  • Review obat/toxin
-  • Nilai severity klinis
+- [Enzim] Enzim transaminase mana yang lebih spesifik untuk hati? :: ALT (SGPT).
+- [Enzim] Rasio AST/ALT berapa yang mendukung hepatitis alkoholik? :: Lebih dari 2.
+- [Enzim] Apa arti ALP tinggi disertai GGT yang normal? :: Sumbernya tulang atau luar hati.
+- [Enzim] Berapa nilai R factor untuk pola hepatoseluler itu? :: Lima atau lebih.
+- [Enzim] Berapa nilai R factor untuk pola kolestatik itu? :: Dua atau kurang.
+- [Enzim] Penyebab apa yang dipikirkan bila transaminase ribuan? :: Iskemik, toksin/obat, atau hepatitis virus akut.
+- [Bilirubin] Mengapa bilirubin indirek tidak muncul dalam urine? :: Tidak larut air, terikat albumin.
+- [Bilirubin] Apa pola laboratorium ikterus akibat proses hemolisis? :: Bilirubin indirek dan LDH naik, haptoglobin turun.
+- [Bilirubin] Apa tanda khas ikterus akibat obstruksi saluran empedu? :: Feses pucat, urine gelap, gatal.
+- [Bilirubin] Bagaimana gambaran laboratorium khas pada sindrom Gilbert? :: Bilirubin indirek naik ringan, enzim normal.
+- [Fungsi sintesis] Penanda sintesis hati apa yang berubah paling cepat? :: PT/INR.
+- [Fungsi sintesis] Mengapa albumin kurang baik untuk menilai gagal akut? :: Waktu paruhnya panjang.
+- [Fungsi sintesis] Apa arti PT memanjang yang membaik dengan vitamin K? :: Kekurangan vitamin K, bukan gagal hati.
+- [Fungsi sintesis] Mengapa penurunan transaminase belum tentu tanda membaik? :: Hepatosit habis; lihat INR dan bilirubin.
+- [Fungsi sintesis] Penyebab apa selain hati untuk albumin yang rendah? :: Kehilangan lewat ginjal atau usus, inflamasi.
+- [Fungsi sintesis] Bagaimana rasio albumin/globulin pada penyakit hati kronik? :: Menurun atau terbalik.

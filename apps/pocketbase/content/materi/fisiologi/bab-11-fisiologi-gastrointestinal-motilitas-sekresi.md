@@ -6,6 +6,8 @@
 
 Sistem pencernaan mencakup saluran cerna dari mulut hingga anus dan organ aksesori berupa kelenjar ludah, hati, kandung empedu, dan pankreas. Fungsi utamanya adalah motilitas, sekresi, pencernaan, absorpsi, dan ekskresi.
 
+![Organ-organ sistem pencernaan.](https://upload.wikimedia.org/wikipedia/commons/0/03/2401_Components_of_the_Digestive_System.jpg "2401 Components of the Digestive System, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Aliran Cairan GI
 
 Sumber mencantumkan sekitar 2 L cairan masuk per hari dan sekitar 7 L sekresi gastrointestinal. Sekitar 8,8 L diabsorpsi kembali dan sekitar 0,2 L diekskresikan.
@@ -66,6 +68,8 @@ Sumber membagi sekresi lambung menjadi fase sefalik, gastrik, dan intestinal. Fa
 
 Sel parietal menghasilkan HCl dan intrinsic factor; chief cell menghasilkan pepsinogen; G cell menghasilkan gastrin. Sumber juga mencantumkan sel mukosa sebagai penghasil mukus.
 
+![Dinding lambung dan kelenjar dengan sel parietal serta chief.](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2415_Histology_of_StomachN.jpg/960px-2415_Histology_of_StomachN.jpg "2415 Histology of StomachN, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Regulasi Sekresi H+
 
 **Stimulator yang disebut**: ACh melalui reseptor M3, gastrin melalui CCK-B, dan histamin melalui H2. Inhibitor: somatostatin dan prostaglandin. Jalur akhir sekresi H+ menggunakan H+-K+ ATPase.
@@ -82,6 +86,8 @@ Usus halus adalah lokasi utama pencernaan dan absorpsi. Permukaan diperluas oleh
 
 Gerakan yang disebut meliputi tonik, pendulum, segmentasi, dan peristaltik. Sumber juga menyebut gradient theory dengan frekuensi lebih tinggi di duodenum daripada ileum.
 
+![Gelombang peristaltik mendorong isi usus.](https://upload.wikimedia.org/wikipedia/commons/e/ef/2404_PeristalsisN.jpg "2404 PeristalsisN, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Sekresi Usus Halus
 
 Kelenjar Brunner terutama di duodenum proksimal menghasilkan mukus protektif. Kripta Lieberkühn menghasilkan succus entericus yang mengandung elektrolit, terutama HCO3−, dan enzim pencernaan.
@@ -89,6 +95,10 @@ Kelenjar Brunner terutama di duodenum proksimal menghasilkan mukus protektif. Kr
 ## Pencernaan Lipid dan Misel
 
 Trigliserida dipecah oleh lipase menjadi monogliserida dan asam lemak bebas. Produk lipid bersama kolesterol dan komponen lain membentuk misel untuk membantu absorpsi oleh mukosa usus.
+
+```visual
+{"jenis":"alur","judul":"Pencernaan lemak","langkah":[{"t":"Empedu mengemulsi","nada":"info"},{"t":"Lipase pankreas memecah trigliserida","nada":"warn"},{"t":"Misel membawa asam lemak ke enterosit","nada":"info"},{"t":"Disusun lagi menjadi kilomikron","nada":"good"},{"t":"Masuk limfe","nada":"good"}]}
+```
 
 ## Katup Ileocecal
 
@@ -130,65 +140,71 @@ Sumber mengaitkan gastritis dan peptic ulcer dengan ketidakseimbangan faktor agr
 
 Malabsorpsi dapat berkaitan dengan kekurangan nutrien, osteomalasia, anemia pernisiosa, atau steatorrhea. Gangguan kolon yang disebut meliputi konstipasi, diare, dan megakolon/Hirschsprung.
 
-## Common Exam Traps bab ini
+## Motilitas Lebih Rinci
 
-- Sertoli ≠ Leydig: Sertoli menunjang spermatogenesis; Leydig menghasilkan testosteron.
-- Blood–testis barrier dikaitkan dengan Sertoli.
-- Estrogen dan progesteron memiliki target jaringan berbeda dalam sumber.
-- Serum ≠ plasma; serum tidak mengandung faktor pembekuan.
-- Platelet plug adalah bagian hemostasis primer; fibrin memperkuat bekuan.
-- EPO meningkat saat oksigenasi jaringan rendah.
-- IgG lewat plasenta; IgM dominan pada respons awal; IgA dominan pada sekret.
-- Auerbach terutama motorik; Meissner terutama sekresi/sensorik.
-- Slow wave bukan action potential; spike adalah action potential.
-- Parietal cell menghasilkan HCl + intrinsic factor; chief cell menghasilkan pepsinogen.
-- H+-K+ ATPase adalah langkah akhir sekresi asam lambung.
-- Usus halus adalah lokasi utama pencernaan dan absorpsi.
-- Pankreas eksokrin menghasilkan HCO3− dan enzim pencernaan.
-- Vena porta membawa darah dari organ cerna menuju hati.
+- **Sel interstisial Cajal** bersama otot polos membentuk gelombang lambat. Kontraksi kuat terjadi bila gelombang mencapai ambang dan muncul **spike** (Ca2+ masuk).
+- **Refleks peristaltik**: regangan atau iritasi epitel → kontraksi sirkular 2–3 cm di belakang (oral) oleh neuron eksitatorik, relaksasi di depan (anal) lewat **NO dan VIP**.
+- **Segmentasi** mengaduk tanpa mendorong. **Migrating motor complex** (dipicu **motilin**) menyapu sisa makanan saat puasa.
+- **Relaksasi reseptif** fundus lewat refleks vagovagal. Retropulsi terjadi saat kimus memantul dari pilorus yang hampir tertutup.
+- Pengosongan lambung dipercepat distensi, diperlambat **lemak** di duodenum dan **CCK**.
+- **Refleks gastroileal**: setelah makan, peristaltik ileum naik dan sfingter ileosekal relaks. Tahanan katup ileosekal memperlama kimus di ileum.
+- Motilitas kolon turun → air terserap lebih banyak → feses keras. **Sfingter ani interna** otot polos; **eksterna** otot rangka.
 
-## Ringkasan Super High-Yield {highyield}
+## Hormon dan Pengatur Sekresi
 
-**REPRODUKSI**: GnRH → FSH/LH → gonad.
+- **Gastrin** (sel G antrum; dipicu peptida dan distensi): menaikkan asam, terutama tak langsung lewat **histamin dari sel ECL**.
+- **Somatostatin** (sel D): menghambat; dilepas saat pH antrum sangat rendah.
+- **CCK** (dipicu lemak dan asam amino duodenum): enzim pankreas, kontraksi kandung empedu, memperlambat pengosongan lambung.
+- **Sekretin** (dipicu kimus asam): bikarbonat dari sel duktus pankreas.
+- **GIP**: menambah insulin setelah nutrien oral.
+- Prostaglandin menambah mukus dan bikarbonat. **Famotidin** memblok H2; vagotomi mengurangi fase sefalik.
 
-- **Sertoli**: support + blood–testis barrier + ABP/inhibin.
-- **Leydig**: testosteron.
-- **Siklus wanita**: folikular → ovulasi → luteal → menstruasi bila tidak hamil.
-- **Kontrasepsi**: alamiah, barrier, hormonal, IUD, permanen.
+```visual
+{"jenis":"pasangan","judul":"Hormon saluran cerna","pasangan":[{"a":"Gastrin","b":"Merangsang asam lambung"},{"a":"Sekretin","b":"Bikarbonat pankreas"},{"a":"CCK","b":"Kontraksi kandung empedu dan enzim pankreas"},{"a":"GIP","b":"Merangsang insulin"},{"a":"Somatostatin","b":"Menghambat banyak sekresi"}]}
+```
 
-**DARAH & IMUN**: Plasma: albumin, globulin, fibrinogen.
+## Pencernaan dan Absorpsi
 
-- **RBC**: Hb, umur ±120 hari.
-- Hipoksia → EPO ginjal ↑ → eritropoiesis ↑.
-- **Innate**: inflamasi, interferon, NK, komplemen.
-- **Adaptive**: B/humoral dan T/cell-mediated.
-- **Hemostasis**: spasme → platelet plug → koagulasi → repair.
-- Protrombin → trombin → fibrinogen → fibrin.
-- **Fibrinolisis**: plasmin memecah fibrin.
+- Zimogen pankreas mencegah autodigesti; **enteropeptidase** mengaktifkan tripsinogen, lalu tripsin mengaktifkan yang lain.
+- **Glukosa/galaktosa**: SGLT1 (bersama Na+); **fruktosa**: GLUT5; keluar lewat GLUT2. Disakaridase ada di brush border.
+- **Protein**: asam amino ikut Na+; di- dan tripeptida lewat **PepT1** (bergantung H+).
+- **Lemak**: misel → enterosit → **kilomikron** → lakteal. Asam lemak rantai pendek langsung ke darah portal. Vitamin A, D, E, K ikut lemak; obstruksi empedu mengganggu keduanya.
+- **B12 + faktor intrinsik**: ileum terminal. **Besi**: duodenum dan jejunum proksimal (dibantu vitamin C).
+- **Air** mengikuti solut; aldosteron di kolon menaikkan absorpsi Na+ dan sekresi K+.
 
-**PENCERNAAN**: ENS: Auerbach = motorik; Meissner = sekresi/sensorik.
+> [!klinis] Diare dan oralit
+> **Oralit** bekerja karena kotranspor Na+-glukosa tetap aktif. **Diare sekretorik**: sekresi elektrolit melebihi absorpsi. **Intoleransi laktosa**: laktosa tertinggal menarik air (osmotik).
 
-- Slow wave + spike mengatur aktivitas listrik GI.
-- Parietal = HCl + intrinsic factor.
-- Chief = pepsinogen.
-- G cell = gastrin.
-- Usus halus = pencernaan + absorpsi utama.
-- Kolon = absorpsi air + pembentukan/penyimpanan feses.
-- Pankreas = HCO3− + enzim.
-- Hepar = empedu + fungsi sirkulasi portal.
+## Ringkasan High-Yield {highyield}
+
+- Auerbach: motilitas. Meissner: sekresi dan aliran darah mukosa.
+- Parasimpatis mendorong, simpatis menekan.
+- Parietal: HCl dan faktor intrinsik; chief: pepsinogen; G: gastrin; D: somatostatin.
+- Jalur akhir asam lambung: H+/K+-ATPase.
+- CCK untuk enzim dan empedu; sekretin untuk bikarbonat.
+- Absorpsi utama di usus halus.
 
 ## Flashcard {kartu}
 
-- [Regulasi Sekresi H+] Apa yang dimaksud dengan Stimulator pada Regulasi Sekresi H+? :: ACh melalui reseptor M3, gastrin melalui CCK-B, dan histamin melalui H2. Inhibitor: somatostatin dan prostaglandin. Jalur akhir sekresi H+ menggunakan H+-K+ ATPase.
-- [Refleks Gastrointestinal] Jelaskan Refleks pada Refleks Gastrointestinal (Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi). :: Gastrocolic, enterogastric, ileogastric, duodenocolic, ileocolic, colonoileal, dan rectosphincteric. Masing-masing menghubungkan distensi segmen tertentu dengan perubahan motilitas atau sfingter.
-- [Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi] Apa yang perlu diketahui tentang Sertoli pada Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi? :: Support + blood–testis barrier + ABP/inhibin
-- [Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi] Apa yang perlu diketahui tentang Siklus wanita pada Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi? :: Folikular → ovulasi → luteal → menstruasi bila tidak hamil
-- [Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi] Apa yang perlu diketahui tentang Kontrasepsi pada Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi? :: Alamiah, barrier, hormonal, IUD, permanen
-- [Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi] Apa yang perlu diketahui tentang Hemostasis pada Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi? :: Spasme → platelet plug → koagulasi → repair
-- [Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi] Apa yang dimaksud dengan Parietal pada Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi? :: HCl + intrinsic factor
-- [Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi] Apa yang dimaksud dengan Chief pada Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi? :: Pepsinogen
-- [Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi] Apa yang dimaksud dengan G cell pada Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi? :: Gastrin
-- [Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi] Apa yang dimaksud dengan Usus halus pada Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi? :: Pencernaan + absorpsi utama
-- [Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi] Apa yang dimaksud dengan Kolon pada Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi? :: Absorpsi air + pembentukan/penyimpanan feses
-- [Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi] Apa yang dimaksud dengan Pankreas pada Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi? :: HCO3− + enzim
-- [Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi] Apa yang dimaksud dengan Hepar pada Fisiologi Gastrointestinal: Motilitas, Sekresi, Absorpsi? :: Empedu + fungsi sirkulasi portal
+- [Motilitas] Apa beda fungsi pleksus Auerbach dan Meissner? :: Auerbach: motilitas; Meissner: sekresi dan aliran darah.
+- [Motilitas] Sel apa yang berperan membentuk gelombang lambat usus? :: Sel interstisial Cajal.
+- [Motilitas] Apa beda gelombang lambat dengan potensial spike? :: Gelombang lambat bukan potensial aksi; spike memicu kontraksi.
+- [Motilitas] Apa fungsi utama kontraksi segmentasi usus halus? :: Mengaduk kimus dengan sekret dan mukosa.
+- [Motilitas] Hormon apa yang memicu migrating motor complex? :: Motilin.
+- [Motilitas] Apa faktor duodenum penghambat terkuat pengosongan lambung? :: Lemak.
+- [Sekresi] Apa saja yang disekresikan sel parietal lambung? :: HCl dan faktor intrinsik.
+- [Sekresi] Sebutkan tiga perangsang utama sekresi asam lambung. :: Asetilkolin (M3), gastrin, dan histamin (H2).
+- [Sekresi] Pompa apa jalur akhir sekresi asam lambung? :: H+/K+-ATPase.
+- [Sekresi] Apa efek utama hormon kolesistokinin (CCK)? :: Enzim pankreas naik dan kandung empedu berkontraksi.
+- [Sekresi] Apa efek utama sekretin pada kelenjar pankreas? :: Menambah sekresi bikarbonat.
+- [Sekresi] Mengapa enzim protease pankreas disekresi sebagai zimogen? :: Mencegah pankreas mencerna dirinya sendiri.
+- [Sekresi] Enzim apa yang pertama mengaktifkan tripsinogen usus? :: Enteropeptidase.
+- [Absorpsi] Transporter apa membawa glukosa masuk ke enterosit? :: SGLT1 bersama Na+.
+- [Absorpsi] Transporter apa membawa fruktosa masuk ke enterosit? :: GLUT5.
+- [Absorpsi] Dalam bentuk apa lemak rantai panjang meninggalkan enterosit? :: Kilomikron lewat limfe.
+- [Absorpsi] Di mana vitamin B12 terutama diserap usus? :: Ileum terminal.
+- [Absorpsi] Di mana zat besi terutama diserap usus? :: Duodenum dan jejunum proksimal.
+- [Absorpsi] Mengapa larutan oralit efektif mengatasi dehidrasi diare? :: Kotranspor Na+-glukosa tetap bekerja dan air mengikuti.
+- [Klinis] Apa gangguan dasar pada penyakit akalasia esofagus? :: Pleksus mienterik rusak sehingga sfingter bawah tak relaks.
+- [Klinis] Apa akibat defisiensi faktor intrinsik pada tubuh? :: Gangguan absorpsi B12 (anemia pernisiosa).
+- [Klinis] Mengapa obstruksi empedu menyebabkan feses berlemak? :: Garam empedu tidak ada untuk membentuk misel.

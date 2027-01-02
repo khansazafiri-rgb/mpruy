@@ -565,45 +565,25 @@ Acetyl-CoA + OAA → Citrate → Isocitrate → α-Ketoglutarate + CO₂ + NADH 
 
 OAA diregenerasi dan siap menerima acetyl-CoA berikutnya.
 
+```visual
+{"jenis":"alur","judul":"Satu putaran siklus Krebs","langkah":[{"t":"Asetil KoA bergabung dengan oksaloasetat: sitrat","nada":"info"},{"t":"Isositrat menjadi alfa-ketoglutarat","d":"NADH dan CO2","nada":"warn"},{"t":"Suksinil KoA","d":"NADH dan CO2","nada":"warn"},{"t":"Suksinat","d":"GTP atau ATP","nada":"good"},{"t":"Fumarat","d":"FADH2","nada":"info"},{"t":"Malat kembali ke oksaloasetat","d":"NADH","nada":"good"}]}
+```
+
+```visual
+{"jenis":"kalkulator","judul":"Hasil energi dari asetil KoA","input":[{"k":"n","l":"Jumlah asetil KoA","v":2}],"langkah":[{"k":"h","l":"NADH","f":"3*n"},{"k":"f","l":"FADH2","f":"n"}],"hasil":{"l":"Perkiraan ATP","f":"10*n","u":"ATP","catatan":"3 NADH x 2,5 ditambah FADH2 x 1,5 ditambah 1 GTP per putaran."},"contoh":[{"nama":"Satu glukosa","nilai":{"n":2}},{"nama":"Palmitat","nilai":{"n":8}}]}
+```
+
 ## Ringkasan Super High-Yield {highyield}
 
 Siklus TCA berlangsung terutama di matriks mitokondria dan mengoksidasi acetyl-CoA menjadi CO₂ sambil menghasilkan NADH, FADH₂, dan GTP. Piruvat terlebih dahulu diubah secara irreversibel menjadi acetyl-CoA oleh PDH dengan lima kofaktor: TPP, lipoate, CoA, FAD, dan NAD⁺. Dalam satu putaran TCA terbentuk 3 NADH, 1 FADH₂, 1 GTP, dan 2 CO₂, setara sekitar 10 ATP. Tiga titik regulasi utama adalah citrate synthase, isocitrate dehydrogenase, dan α-ketoglutarate dehydrogenase. ATP dan NADH umumnya menghambat, sedangkan ADP dan Ca²⁺ mendukung aliran saat kebutuhan energi meningkat. Succinate dehydrogenase adalah satu-satunya enzim TCA pada membran dalam mitokondria sekaligus Kompleks II ETC. Siklus bersifat amphibolic: intermediate dapat dipakai untuk biosintesis, lalu diisi kembali melalui anaplerosis, terutama pyruvate carboxylase. Malonate menghambat succinate dehydrogenase, fluorocitrate menghambat aconitase, dan defisiensi thiamine mengganggu PDH serta α-ketoglutarate dehydrogenase.
 
 ## Flashcard {kartu}
 
-- [Lokasi Siklus TCA] Apa yang dimaksud dengan Pengecualian penting pada Lokasi Siklus TCA? :: Succinate dehydrogenase berada pada membran dalam mitokondria karena enzim ini sekaligus merupakan Kompleks II rantai transpor elektron.
-- [Jembatan Glikolisis ke TCA] Pada Jembatan Glikolisis ke TCA, apa reaksinya? :: Piruvat + CoA-SH + NAD⁺ → Acetyl-CoA + CO₂ + NADH + H⁺.
-- [Regulasi PDH] Apa yang dimaksud dengan PDH kinase pada Regulasi PDH (Siklus Asam Sitrat (Krebs))? :: Memfosforilasi PDH → PDH inaktif.
-- [Regulasi PDH] Apa yang dimaksud dengan PDH phosphatase pada Regulasi PDH (Siklus Asam Sitrat (Krebs))? :: Mendefosforilasi PDH → PDH aktif.
-- [Fluoroacetate dan Aconitase] Apa yang dimaksud dengan Clinical/toxicology anchor pada Fluoroacetate dan Aconitase? :: Fluoroacetate → fluorocitrate → aconitase inhibition → penurunan produksi energi.
-- [Reaksi 3 — Isocitrate Dehydrogenase] Pada Reaksi 3 — Isocitrate Dehydrogenase, apa enzimnya? :: Isocitrate dehydrogenase.
-- [Reaksi 4 — α-Ketoglutarate Dehydrogenase] Pada Reaksi 4 — α-Ketoglutarate Dehydrogenase, apa enzimnya? :: Α-ketoglutarate dehydrogenase complex.
-- [Reaksi 5 — Succinyl-CoA Synthetase] Pada Reaksi 5 — Succinyl-CoA Synthetase, apa enzimnya? :: Succinyl-CoA synthetase, juga disebut succinate thiokinase.
-- [Reaksi 6 — Succinate Dehydrogenase] Pada Reaksi 6 — Succinate Dehydrogenase, apa enzimnya? :: Succinate dehydrogenase.
-- [Reaksi 7 — Fumarase] Pada Reaksi 7 — Fumarase, apa enzimnya? :: Fumarase/fumarate hydratase.
-- [Reaksi 8 — Malate Dehydrogenase] Pada Reaksi 8 — Malate Dehydrogenase, apa enzimnya? :: Malate dehydrogenase.
-- [Mengapa TCA Disebut Amphibolic?] Apa yang dimaksud dengan katabolisme pada Mengapa TCA Disebut Amphibolic? :: Mengoksidasi acetyl-CoA untuk menghasilkan energi
-- [Mengapa TCA Disebut Amphibolic?] Apa yang dimaksud dengan anabolisme pada Mengapa TCA Disebut Amphibolic? :: Menyediakan intermediate untuk biosintesis.
-- [Anaplerosis] Jelaskan Reaksi paling penting dalam konteks Anaplerosis (Siklus Asam Sitrat (Krebs)). :: Piruvat + CO₂ + ATP → Oxaloacetate.
-- [Anaplerosis] Pada Anaplerosis, apa enzimnya (Siklus Asam Sitrat (Krebs))? :: Pyruvate carboxylase.
-- [Mnemonic Produk Energi] Jelaskan: Mulai dari isocitrate pada Mnemonic Produk Energi (Siklus Asam Sitrat (Krebs)). :: NADH → NADH → GTP → FADH₂ → — → NADH.
-- [Mnemonic Produk Energi] Jelaskan Urutan enzim penghasil energi dalam konteks Mnemonic Produk Energi. :: Isocitrate DH → α-KGDH → Succinyl-CoA synthetase → Succinate DH → Malate DH.
-- [Lima Kofaktor PDH] Sebutkan lima kofaktor klasik PDH pada Lima Kofaktor PDH. :: • TPP (thiamine pyrophosphate; vitamin B1)
-  • Lipoic acid/lipoamide
-  • CoA (berasal dari vitamin B5)
-  • FAD (vitamin B2)
-  • NAD⁺ (vitamin B3)
-- [Reaksi 3 — Isocitrate Dehydrogenase] Sebutkan produk penting pada Reaksi 3 — Isocitrate Dehydrogenase. :: • 1 NADH
-  • 1 CO₂
-  • Α-ketoglutarate (5C)
-- [Reaksi 6 — Succinate Dehydrogenase] Sebutkan poin high-yield pada Reaksi 6 — Succinate Dehydrogenase. :: • Satu-satunya enzim TCA yang berada di membran dalam mitokondria
-  • Merupakan Kompleks II ETC
-  • Menghasilkan FADH₂
-  • Tidak memompa proton ketika berfungsi sebagai Kompleks II
-- [Tiga Titik Regulasi Utama TCA] Sebutkan enzim regulasi utama pada Tiga Titik Regulasi Utama TCA. :: • Citrate synthase
-  • Isocitrate dehydrogenase
-  • Α-ketoglutarate dehydrogenase
-- [Succinate Dehydrogenase: Jembatan TCA–ETC] Sebutkan hal-hal penting tentang Succinate dehydrogenase unik karena merupakan pada Succinate Dehydrogenase: Jembatan TCA–ETC. :: • Enzim siklus TCA
-  • Kompleks II rantai transpor elektron
-- [Malonate] Bagaimana cara mengingat Malonate (Siklus Asam Sitrat (Krebs))? :: Malonate blocks succinate dehydrogenase.
-- [Mnemonic Urutan Intermediate] Bagaimana cara mengingat Mnemonic Urutan Intermediate (Siklus Asam Sitrat (Krebs))? :: Can I Keep Selling Sex For Money, Officer?
+- [Siklus] Di mana siklus asam sitrat berlangsung di sel? :: Matriks mitokondria.
+- [Siklus] Sebutkan lima kofaktor kompleks enzim piruvat dehidrogenase itu. :: TPP, lipoat, CoA, FAD, NAD+.
+- [Siklus] Apa hasil satu putaran siklus asam sitrat itu? :: 3 NADH, 1 FADH2, 1 GTP, 2 CO2.
+- [Siklus] Sebutkan tiga titik regulasi utama pada siklus Krebs. :: Sitrat sintase, isositrat DH, alfa-ketoglutarat DH.
+- [Siklus] Ion apa yang mengaktifkan siklus saat otot berkontraksi? :: Kalsium.
+- [Siklus] Enzim siklus mana yang juga menjadi kompleks II? :: Suksinat dehidrogenase.
+- [Siklus] Apa arti siklus Krebs yang bersifat amfibolik itu? :: Berperan pada katabolisme sekaligus anabolisme.
+- [Siklus] Berapa ATP setara dari satu molekul asetil-KoA? :: Sekitar sepuluh ATP.

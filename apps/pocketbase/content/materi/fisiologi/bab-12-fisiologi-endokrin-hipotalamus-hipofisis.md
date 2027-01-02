@@ -79,6 +79,10 @@ Hormon hidrofilik memakai reseptor membran. Jalur penting:
 > [!tip] Mnemonic konseptual
 > Hormon adalah first messenger; molekul intrasel seperti cAMP, IP3, DAG, dan Ca²⁺ adalah second messenger.
 
+```visual
+{"jenis":"banding","judul":"Hormon larut air atau larut lemak","panel":[{"judul":"Larut air","nilai":["Membran","Bebas","Cepat"],"sub":"peptida, katekolamin","nada":"info"},{"judul":"Larut lemak","nilai":["Dalam sel atau inti","Terikat protein","Lambat, lewat gen"],"sub":"steroid, tiroid","nada":"warn"}],"baris":["Reseptor","Transport","Kecepatan"]}
+```
+
 ## Reseptor Tirosin Kinase: Insulin
 
 Reseptor insulin adalah receptor tyrosine kinase. Ikatan insulin memicu autophosphorylation reseptor, aktivasi insulin receptor substrate, lalu jalur PI3K/Akt dan jalur lain.
@@ -153,6 +157,10 @@ Hormon akhir umumnya memberikan negative feedback ke hipofisis dan hipotalamus.
 
 **Ultra-short loop**: hormon hipotalamus memodulasi neuron penghasilnya sendiri.
 
+```visual
+{"jenis":"alur","judul":"Sumbu dan umpan balik","langkah":[{"t":"Hipotalamus: hormon pelepas","nada":"info"},{"t":"Hipofisis anterior: hormon tropik","nada":"info"},{"t":"Kelenjar target: hormon akhir","nada":"good"},{"t":"Hormon akhir menekan dua tingkat di atasnya","nada":"warn"}]}
+```
+
 ## Hipotalamus: Penghubung Saraf dan Endokrin
 
 Hipotalamus mengintegrasikan informasi neural, lingkungan, osmolalitas, energi, stres, suhu, dan ritme biologis lalu menerjemahkannya menjadi output endokrin.
@@ -168,12 +176,16 @@ Hormon utama:
 
 ADH dan oksitosin disintesis di hipotalamus lalu dilepas dari neurohipofisis.
 
+![Letak hipotalamus dan hipofisis.](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/1806_The_Hypothalamus-Pituitary_Complex.jpg/960px-1806_The_Hypothalamus-Pituitary_Complex.jpg "1806 The Hypothalamus-Pituitary Complex, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Sistem Porta Hipotalamus–Hipofisis
 
 Releasing hormone hipotalamus mencapai adenohipofisis melalui hypothalamo-hypophyseal portal system. Sistem ini memungkinkan konsentrasi hormon hipotalamus yang kecil mencapai hipofisis anterior tanpa terdilusi di sirkulasi sistemik.
 
 > [!warning] Trap
 > Adenohipofisis diatur terutama melalui sistem porta, sedangkan neurohipofisis menerima hormon melalui transport akson.
+
+![Sistem porta menuju hipofisis anterior.](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/1808_The_Anterior_Pituitary_Complex.jpg/960px-1808_The_Anterior_Pituitary_Complex.jpg "1808 The Anterior Pituitary Complex, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Adenohipofisis vs Neurohipofisis
 
@@ -183,6 +195,8 @@ Neurohipofisis tidak mensintesis ADH atau oksitosin. Kedua hormon dibuat di neur
 
 > [!warning] High-yield trap
 > “posterior pituitary produces ADH” adalah salah. Posterior pituitary stores and releases ADH.
+
+![Jalur akson hipotalamus ke hipofisis posterior.](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/1807_The_Posterior_Pituitary_Complex.jpg/960px-1807_The_Posterior_Pituitary_Complex.jpg "1807 The Posterior Pituitary Complex, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## ADH / Vasopresin: Stimulus Utama
 
@@ -361,65 +375,46 @@ Hipotalamus → ADH/oxytocin → neurohipofisis → release.
 
 Gunakan flow ini sebagai peta sebelum menghafal detail.
 
+## Tambahan yang Sering Diuji
+
+- **Adenohipofisis** berasal dari **kantung Rathke** (ektoderm mulut); **neurohipofisis** perpanjangan saraf hipotalamus.
+- ADH dan oksitosin dibuat di **nukleus supraoptik dan paraventrikular**, diangkut bersama **neurofisin**.
+- **ACTH** berasal dari **POMC**, yang juga menghasilkan peptida perangsang melanosit: ACTH berlebih → hiperpigmentasi.
+- **Tumor hipofisis besar** menekan **kiasma optikum** → hemianopsia bitemporal.
+- **Lesi tangkai hipofisis**: hormon anterior lain turun, **prolaktin naik** karena dopamin tidak sampai.
+- **Prolaktin tinggi** menghambat GnRH → amenore, galaktorea, gangguan gonad.
+- **GnRH** harus **pulsatil**; pemberian terus-menerus menurunkan kepekaan reseptor.
+- **Estrogen tinggi** menjelang ovulasi memberi feedback **positif** → lonjakan LH.
+- **FSH** merangsang folikel dan sel Sertoli.
+- **Alkohol** menghambat ADH sehingga diuresis. **Desmopresin** memperbaiki diabetes insipidus sentral, bukan nefrogenik.
+- Hiperglikemia menekan GH; tidur dalam dan hipoglikemia menaikkannya.
+
+## Ringkasan High-Yield {highyield}
+
+- Anterior: GH, prolaktin, ACTH, TSH, LH, FSH. Posterior: melepas ADH dan oksitosin.
+- Dopamin menahan prolaktin.
+- Primer: hormon target rendah, tropik tinggi. Sekunder: keduanya rendah.
+- Prolaktin membuat ASI; oksitosin mengeluarkannya.
+
 ## Flashcard {kartu}
 
-- [Empat Pola Komunikasi Kimia] Apa yang dimaksud dengan Autocrine pada Empat Pola Komunikasi Kimia? :: Mediator bekerja pada sel yang mensekresikannya sendiri.
-- [Empat Pola Komunikasi Kimia] Apa yang dimaksud dengan Paracrine pada Empat Pola Komunikasi Kimia? :: Mediator bekerja pada sel tetangga.
-- [Empat Pola Komunikasi Kimia] Apa yang dimaksud dengan Endocrine pada Empat Pola Komunikasi Kimia? :: Hormon masuk darah dan bekerja pada target jauh.
-- [Empat Pola Komunikasi Kimia] Apa yang dimaksud dengan Synaptic/neurocrine pada Empat Pola Komunikasi Kimia? :: Neurotransmiter dilepas ke celah sinaps.
-- [Klasifikasi Hormon Berdasarkan Kimia] Apa yang dimaksud dengan Peptida/protein pada Klasifikasi Hormon Berdasarkan Kimia? :: Insulin, glukagon, GH, prolaktin, ACTH, ADH.
-- [Klasifikasi Hormon Berdasarkan Kimia] Apa yang dimaksud dengan Steroid pada Klasifikasi Hormon Berdasarkan Kimia? :: Kortisol, aldosteron, androgen, estrogen, progesteron.
-- [Klasifikasi Hormon Berdasarkan Kimia] Jelaskan Turunan asam amino dalam konteks Klasifikasi Hormon Berdasarkan Kimia. :: Katekolamin dan hormon tiroid.
-- [Up-Regulation dan Down-Regulation] Apa yang dimaksud dengan Contoh konseptual pada Up-Regulation dan Down-Regulation? :: Stimulasi terus-menerus oleh agonis dapat membuat respons sel berkurang meskipun hormon tetap tinggi.
-- [Interaksi Antarhormon] Apa yang dimaksud dengan Permissive pada Interaksi Antarhormon (Fisiologi Endokrin: Hipotalamus-Hipofisis)? :: Satu hormon memungkinkan hormon lain bekerja optimal. Contoh: hormon tiroid meningkatkan ekspresi reseptor β-adrenergik sehingga memperkuat respons terhadap katekolamin.
-- [Interaksi Antarhormon] Apa yang dimaksud dengan Synergistic pada Interaksi Antarhormon (Fisiologi Endokrin: Hipotalamus-Hipofisis)? :: Dua hormon bersama menghasilkan efek lebih besar daripada masing-masing.
-- [Interaksi Antarhormon] Apa yang dimaksud dengan Antagonistic pada Interaksi Antarhormon (Fisiologi Endokrin: Hipotalamus-Hipofisis)? :: Hormon menghasilkan efek berlawanan, misalnya insulin vs glukagon terhadap glukosa darah.
-- [Ritme Sekresi Hormon] Apa yang dimaksud dengan ultradian pada Ritme Sekresi Hormon? :: Beberapa siklus dalam 24 jam
-- [Ritme Sekresi Hormon] Apa yang dimaksud dengan circadian pada Ritme Sekresi Hormon? :: Kira-kira satu siklus per 24 jam
-- [Sumbu Hipotalamus–Hipofisis–Target] Pada Sumbu Hipotalamus–Hipofisis–Target, apa pola klasiknya (Fisiologi Endokrin: Hipotalamus-Hipofisis)? :: Hipotalamus → releasing/inhibiting hormone → adenohipofisis → tropic hormone → kelenjar target → hormon akhir.
-- [Sumbu Hipotalamus–Hipofisis–Target] Apa yang dimaksud dengan Long-loop feedback pada Sumbu Hipotalamus–Hipofisis–Target (Fisiologi Endokrin: Hipotalamus-Hipofisis)? :: Hormon target menghambat pusat atas.
-- [Sumbu Hipotalamus–Hipofisis–Target] Apa yang dimaksud dengan Short-loop feedback pada Sumbu Hipotalamus–Hipofisis–Target (Fisiologi Endokrin: Hipotalamus-Hipofisis)? :: Hormon hipofisis memengaruhi hipotalamus.
-- [Sumbu Hipotalamus–Hipofisis–Target] Apa yang dimaksud dengan Ultra-short loop pada Sumbu Hipotalamus–Hipofisis–Target (Fisiologi Endokrin: Hipotalamus-Hipofisis)? :: Hormon hipotalamus memodulasi neuron penghasilnya sendiri.
-- [Diabetes Insipidus dan SIADH] Jelaskan Central diabetes insipidus dalam konteks Diabetes Insipidus dan SIADH. :: Produksi/pelepasan ADH tidak adekuat.
-- [Diabetes Insipidus dan SIADH] Jelaskan Nephrogenic diabetes insipidus dalam konteks Diabetes Insipidus dan SIADH. :: Ginjal tidak responsif terhadap ADH.
-- [Diabetes Insipidus dan SIADH] Jelaskan SIADH pada Diabetes Insipidus dan SIADH (Fisiologi Endokrin: Hipotalamus-Hipofisis). :: Aktivitas ADH berlebihan → retensi air → hiponatremia dilusional dan urin yang tidak seencer yang seharusnya.
-- [Primary, Secondary, dan Tertiary Endocrine Disorders] Apa yang dimaksud dengan Primary disorder pada Primary, Secondary, dan Tertiary Endocrine Disorders? :: Masalah pada target endocrine gland.
-- [Primary, Secondary, dan Tertiary Endocrine Disorders] Apa yang dimaksud dengan Secondary disorder pada Primary, Secondary, dan Tertiary Endocrine Disorders? :: Masalah pada pituitary.
-- [Primary, Secondary, dan Tertiary Endocrine Disorders] Apa yang dimaksud dengan Tertiary disorder pada Primary, Secondary, dan Tertiary Endocrine Disorders? :: Masalah pada hypothalamus.
-- [Primary, Secondary, dan Tertiary Endocrine Disorders] Apa yang dimaksud dengan Contoh pola pada Primary, Secondary, dan Tertiary Endocrine Disorders? :: Primary hypothyroidism → T4 rendah, TSH tinggi.
-- [Primary, Secondary, dan Tertiary Endocrine Disorders] Apa yang dimaksud dengan Strategi soal pada Primary, Secondary, dan Tertiary Endocrine Disorders? :: Selalu tentukan “hormon target” dan “hormon tropik” lalu gunakan prinsip negative feedback.
-- [Klasifikasi Hormon Berdasarkan Kimia] Sebutkan tiga kelompok utama pada Klasifikasi Hormon Berdasarkan Kimia. :: • Peptida/protein: insulin, glukagon, GH, prolaktin, ACTH, ADH
-  • Steroid: kortisol, aldosteron, androgen, estrogen, progesteron
-  • Turunan asam amino: katekolamin dan hormon tiroid
-- [Protein Carrier dan Free Hormone] Sebutkan contoh carrier pada Protein Carrier dan Free Hormone. :: • TBG untuk T3/T4
-  • CBG/transcortin untuk kortisol
-  • SHBG untuk hormon seks
-  • Albumin dengan afinitas lebih rendah tetapi kapasitas besar
-- [Reseptor Membran dan Second Messenger] Sebutkan jalur penting pada Reseptor Membran dan Second Messenger. :: • Gs → adenylate cyclase → cAMP → PKA
-  • Gi → ↓ adenylate cyclase → ↓ cAMP
-  • Gq → phospholipase C → IP3 + DAG → Ca²⁺/PKC
-  • Receptor tyrosine kinase → phosphorylation cascade
-  • JAK/STAT untuk beberapa reseptor sitokin/hormon
-- [Hipotalamus: Penghubung Saraf dan Endokrin] Sebutkan hormon utama pada Hipotalamus: Penghubung Saraf dan Endokrin. :: • TRH → ↑ TSH
-  • CRH → ↑ ACTH
-  • GnRH → ↑ LH/FSH
-  • GHRH → ↑ GH
-  • Somatostatin → ↓ GH dan dapat ↓ TSH
-  • Dopamine → ↓ prolaktin
-- [ADH / Vasopresin: Stimulus Utama] Sebutkan hal-hal penting tentang ADH terutama meningkat ketika pada ADH / Vasopresin: Stimulus Utama. :: • Osmolalitas plasma naik
-  • Volume efektif sirkulasi atau tekanan darah turun bermakna
-- [GH: Efek Langsung dan IGF-1] Sebutkan efek pertumbuhan pada GH: Efek Langsung dan IGF-1. :: • Meningkatkan proliferasi chondrocyte
-  • Mendukung pertumbuhan tulang panjang sebelum epiphyseal closure
-  • Meningkatkan sintesis protein dan pertumbuhan jaringan
-- [Dynamic Endocrine Testing: Konsep] Sebutkan contoh klasik pada Dynamic Endocrine Testing: Konsep. :: • Oral glucose suppression test pada GH excess
-  • Dexamethasone suppression principle pada hypercortisolism
-- [Peta Besar Sistem Endokrin] Apa poin high-yield (pearl) tentang Fisiologi Endokrin: Hipotalamus-Hipofisis? :: “endokrin” tidak identik dengan “lambat”. Katekolamin dapat bekerja sangat cepat, sedangkan hormon steroid atau tiroid cenderung memiliki onset lebih lambat karena banyak efeknya melibatkan perubahan ekspresi gen.
-- [Empat Pola Komunikasi Kimia] Apa clue praktikum untuk Empat Pola Komunikasi Kimia? :: Yang menentukan kategori adalah jalur dan jarak penyampaian sinyal, bukan jenis molekulnya. Satu molekul dapat berperan sebagai neurotransmiter maupun hormon tergantung lokasi pelepasan.
-- [Hormon Hidrofilik vs Lipofilik] Apa poin high-yield (pearl) tentang Hormon Hidrofilik vs Lipofilik? :: Fraksi bebas adalah fraksi yang paling langsung tersedia untuk masuk ke jaringan dan menimbulkan efek biologis. Protein carrier memperpanjang half-life dan menjadi reservoir.
-- [Reseptor Membran dan Second Messenger] Bagaimana cara mengingat Reseptor Membran dan Second Messenger? :: Hormon adalah first messenger; molekul intrasel seperti cAMP, IP3, DAG, dan Ca²⁺ adalah second messenger.
-- [Amplifikasi Sinyal] Apa poin high-yield (pearl) tentang Amplifikasi Sinyal (Fisiologi Endokrin: Hipotalamus-Hipofisis)? :: Amplifikasi terjadi di berbagai tingkat, termasuk sumbu hipotalamus → hipofisis → kelenjar target.
-- [Ritme Sekresi Hormon] Apa jebakan yang sering muncul pada soal tentang Ritme Sekresi Hormon? :: Satu nilai hormon acak tidak selalu mencerminkan fungsi sumbu endokrin karena sekresi dapat sangat dipengaruhi waktu.
-- [Sistem Porta Hipotalamus–Hipofisis] Apa jebakan yang sering muncul pada soal tentang Sistem Porta Hipotalamus–Hipofisis? :: Adenohipofisis diatur terutama melalui sistem porta, sedangkan neurohipofisis menerima hormon melalui transport akson.
-- [ADH: Reseptor V2 dan Reabsorpsi Air] Apa poin high-yield (pearl) tentang ADH: Reseptor V2 dan Reabsorpsi Air? :: ADH mengatur water permeability, bukan terutama reabsorpsi Na⁺ secara langsung.
-- [Diabetes Insipidus dan SIADH] Apa jebakan yang sering muncul pada soal tentang Diabetes Insipidus dan SIADH? :: Masalah utama SIADH adalah excess water relative to solute, bukan “kelebihan natrium”.
-- [Kekurangan dan Kelebihan GH] Apa poin high-yield (pearl) tentang Kekurangan dan Kelebihan GH? :: IGF-1 sering lebih stabil daripada GH acak karena GH disekresikan pulsatile.
+- [Prinsip hormon] Apa beda reseptor hormon peptida dengan hormon steroid? :: Peptida di membran; steroid di dalam sel dan mengatur gen.
+- [Prinsip hormon] Apa fungsi protein pengikat hormon dalam plasma? :: Memperpanjang waktu paruh dan menjadi cadangan.
+- [Prinsip hormon] Fraksi hormon mana yang aktif secara biologis? :: Fraksi bebas.
+- [Prinsip hormon] Apa jalur sinyal yang dipakai reseptor insulin? :: Reseptor tirosin kinase.
+- [Prinsip hormon] Apa arti down-regulation reseptor pada sel target? :: Paparan tinggi lama mengurangi jumlah atau kepekaan reseptor.
+- [Sumbu] Sebutkan hormon hipofisis anterior yang penting. :: GH, prolaktin, ACTH, TSH, LH, FSH.
+- [Sumbu] Bagaimana hormon hipotalamus mencapai hipofisis anterior? :: Lewat sistem porta hipotalamus-hipofisis.
+- [Sumbu] Di mana ADH dan oksitosin disintesis tubuh? :: Nukleus supraoptik dan paraventrikular hipotalamus.
+- [Sumbu] Apa pola hormon pada hipotiroidisme primer pasien? :: T4 rendah dan TSH tinggi.
+- [Sumbu] Mengapa kortisol eksogen lama berbahaya bila dihentikan mendadak? :: CRH dan ACTH tertekan sehingga adrenal tidak siap.
+- [Hormon] Apa penghambat utama sekresi prolaktin dari hipofisis? :: Dopamin.
+- [Hormon] Mengapa lesi tangkai hipofisis menaikkan kadar prolaktin? :: Dopamin tidak sampai ke laktotrof.
+- [Hormon] Apa beda peran prolaktin dan oksitosin saat menyusui? :: Prolaktin membentuk ASI; oksitosin mengeluarkannya.
+- [Hormon] Apa mediator utama efek pertumbuhan hormon GH? :: IGF-1, terutama dari hati.
+- [Hormon] Apa akibat kelebihan GH sebelum epifisis menutup? :: Gigantisme.
+- [Hormon] Apa akibat kelebihan GH setelah epifisis menutup? :: Akromegali.
+- [Hormon] Apa efek GH terhadap kadar glukosa darah? :: Menaikkan (melawan insulin).
+- [Hormon] Apa rangsang utama sekresi ADH oleh hipofisis? :: Kenaikan osmolalitas plasma.
+- [Hormon] Apa gejala khas tumor hipofisis menekan kiasma? :: Hemianopsia bitemporal.
+- [Hormon] Mengapa GnRH harus dilepaskan secara berdenyut (pulsatil)? :: Pemberian terus-menerus membuat reseptor tidak peka.

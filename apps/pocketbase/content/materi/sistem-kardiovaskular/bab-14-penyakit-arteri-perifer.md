@@ -56,6 +56,10 @@ Istirahatkan pasien telentang sekitar 5–10 menit; ukur tekanan sistolik kedua 
 
 ![Ilustrasi pemeriksaan ABI oleh National Heart, Lung, and Blood Institute/NIH: manset lengan dan pergelangan kaki, deteksi sinyal arteri dengan Doppler, lalu bandingkan tekanan sistolik. Perhatikan titik pengukuran ankle, bukan tekanan pada ujung jari. Public domain.](https://lh3.googleusercontent.com/d/1sRsye_IzKx7iIoe74qDlWBIi2KMAl3SV)
 
+```visual
+{"jenis":"kalkulator","judul":"Ankle-brachial index","input":[{"k":"a","l":"Sistolik pergelangan kaki (tertinggi)","v":90,"u":"mmHg"},{"k":"l","l":"Sistolik lengan (tertinggi)","v":130,"u":"mmHg"}],"langkah":[{"k":"i","l":"ABI","f":"a/l"}],"hasil":{"l":"Tafsiran","f":"i <= 0.9 ? 'Abnormal (PAD)' : (i < 1 ? 'Borderline' : (i <= 1.4 ? 'Normal' : 'Arteri kaku, tak bisa ditekan'))","catatan":"Dihitung per tungkai."},"contoh":[{"nama":"Iskemia berat","nilai":{"a":45,"l":140}},{"nama":"Diabetes dengan kalsifikasi","nilai":{"a":220,"l":130}}]}
+```
+
 ## Interpretasi ABI sesuai kategori ACC/AHA 2024
 
 Kategori ABI saat istirahat adalah: ≤0,90 abnormal; 0,91–0,99 borderline; 1,00–1,40 normal; dan >1,40 noncompressible (arteri sangat kaku/tidak dapat dikompresi). ABI 0,63 pada contoh di atas mendukung PAD, tetapi nilai ABI tunggal tidak langsung menentukan apakah revaskularisasi diperlukan; hubungkan dengan intensitas gejala, luka, status fungsional dan terapi sebelumnya. ABI normal tidak menyingkirkan PAD pada pasien dengan gejala aktivitas karena aliran masih cukup saat istirahat; exercise ABI dapat mengungkap penurunan pasca-latihan. ABI tinggi bukan berarti perfusi 'lebih bagus': pada diabetes/CKD, medial calcification dapat membuat angka palsu tinggi. Pasien dengan luka kaki dan ABI tampak normal tetap memerlukan evaluasi perfusi bila dugaan iskemia kuat [1].
@@ -106,9 +110,17 @@ ALI adalah penurunan perfusi tungkai mendadak, biasanya gejala timbul dalam <2 m
 
 ![Contoh CTA rekonstruksi 3D oklusi arteri poplitea kanan setelah dislokasi lutut; gambar ini mengilustrasikan kehilangan kontinuitas aliran arteri akut akibat trauma, BUKAN contoh khas aterosklerosis kronik.](https://lh3.googleusercontent.com/d/1z9li6LfZoLMuqXW_LRWvsWnzeaHdBo3h "Godfrey et al. (2017), CC BY 4.0")
 
+```visual
+{"jenis":"pasangan","judul":"6 P iskemia tungkai akut","pasangan":[{"a":"Pain","b":"Nyeri"},{"a":"Pallor","b":"Pucat"},{"a":"Pulselessness","b":"Nadi tidak teraba"},{"a":"Paresthesia","b":"Kesemutan atau baal"},{"a":"Paralysis","b":"Lumpuh"},{"a":"Poikilothermia","b":"Dingin"}]}
+```
+
 ## Rutherford ALI I, IIa, IIb, III dan urgensi tindakan
 
 Rutherford ALI kelas I (viable): tidak ada defisit sensorik/motorik, arterial serta venous Doppler signal masih terdengar; tungkai tidak langsung terancam. Kelas IIa (marginally threatened): kehilangan sensasi minimal pada jari atau ringan, tanpa kelemahan otot, masih dapat diselamatkan bila diobati cepat. Kelas IIb (immediately threatened): defisit sensorik lebih luas dan kelemahan motorik ringan–sedang; butuh revaskularisasi EMERGENSI karena penundaan mengancam otot/saraf. Kelas III (irreversible): anestesia mendalam, paralisis/rigor, serta tanda kerusakan ireversibel; revaskularisasi dapat berbahaya akibat reperfusion injury, dan keputusan amputasi primer/paliatif dibahas tim spesialis. Doppler venous signal dapat tetap ada pada IIb tetapi hilang pada III. Skema ini mengarahkan seberapa cepat imaging atau operasi dilakukan, bukan boleh digunakan tanpa pemeriksaan bedside lengkap [4].
+
+```visual
+{"jenis":"zona","judul":"Rutherford iskemia akut","zona":[{"t":"I","butir":["Tanpa defisit sensorik atau motorik"],"sub":"masih hidup","bobot":2,"nada":"good"},{"t":"IIa","butir":["Baal terbatas di jari"],"sub":"terancam ringan","bobot":2,"nada":"warn"},{"t":"IIb","butir":["Nyeri istirahat, kelemahan: revaskularisasi segera"],"sub":"terancam segera","bobot":2,"nada":"bad"},{"t":"III","butir":["Anestesi dan kaku"],"sub":"tidak reversibel","bobot":1,"nada":"neu"}]}
+```
 
 ## Tata laksana awal ALI: tindakan paralel, bukan menunggu konfirmasi berjam-jam
 
@@ -182,23 +194,11 @@ Ajarkan pasien terutama dengan diabetes/PAD untuk memeriksa telapak, sela jari d
 
 ## Flashcard {kartu}
 
-- Jelaskan definisi PAD dan empat kelompok klinis menurut ACC/AHA 2024. :: PAD ekstremitas bawah adalah penyakit arteri yang menyebabkan aliran darah menuju tungkai menurun, paling sering karena aterosklerosis pada arteri aortoiliaka, femoropoplitea atau infrapoplitea.
-- Jelaskan peta anatomi arteri ekstremitas bawah dan arti lokasi stenosis. :: Dari aorta abdominalis, aliran melalui common iliac, external iliac, common femoral artery (CFA), superficial femoral artery (SFA), popliteal artery, lalu arteri anterior tibial (menuju dorsalis pedis), posterior tibial (menuju arteri plantar), serta peroneal/fibular artery.
-- Jelaskan mekanika perfusi: mengapa stenosis yang tenang menjadi nyeri saat berjalan. :: Secara fisiologi, aliran ditentukan gradien tekanan dan resistensi.
-- Jelaskan faktor risiko yang perlu ditanyakan satu per satu. :: Merokok merupakan faktor risiko besar untuk terjadinya PAD, perkembangan gejala, kegagalan graft, dan risiko amputasi; tanyakan rokok aktif, bekas perokok, paparan nikotin dan kesiapan berhenti.
-- Jelaskan intermittent claudication dan gejala kronis yang tidak klasik. :: Klaudikasio klasik ialah nyeri, kram atau rasa berat otot tungkai yang dipicu berjalan pada intensitas relatif dapat diprediksi, lokasinya sesuai kelompok otot di bawah stenosis, dan menghilang dengan istirahat dalam beberapa menit.
-- Jelaskan pemeriksaan fisik vaskular yang benar (Penyakit Arteri Perifer). :: Inspeksi kedua tungkai dari pangkal paha sampai jari: warna, asimetri, atrofi otot, rambut, kuku, kulit tipis mengkilap, luka dan gangren.
-- Jelaskan teknik ankle–brachial index (ABI): ukuran dan rumus. :: Istirahatkan pasien telentang sekitar 5–10 menit; ukur tekanan sistolik kedua lengan dengan Doppler dan manset sesuai ukuran, lalu tekanan sistolik ankle pada a. dorsalis pedis serta a. tibialis posterior di masing-masing tungkai.
-- Jelaskan TBI, toe pressure, TcPO₂ dan skin perfusion pressure (SPP). :: Ketika ABI >1,40 atau dicurigai false-normal akibat kalsifikasi, ukur tekanan sistolik ibu jari kaki dan toe–brachial index (TBI), disertai waveform; TBI ≤0,70 biasanya dinilai abnormal.
-- Jelaskan segmental pressure: mencari level lesi tanpa langsung CTA. :: Tekanan sistolik dapat diukur pada paha tinggi, paha rendah, betis, dan ankle memakai manset berbeda.
-- Jelaskan duplex ultrasound arteri: B-mode, color Doppler dan spectral Doppler. :: Duplex menggabungkan B-mode untuk dinding/plak/kalsifikasi, color Doppler untuk peta aliran, dan spectral Doppler untuk arah, kecepatan serta pola gelombang.
-- Jelaskan acute limb ischemia (ALI): 6 Ps dan penilaian viabilitas. :: ALI adalah penurunan perfusi tungkai mendadak, biasanya gejala timbul dalam <2 minggu, akibat emboli, trombosis akut di atas PAD, trombosis graft/stent atau cedera vaskular.
-- Jelaskan rutherford ALI I, IIa, IIb, III dan urgensi tindakan. :: Rutherford ALI kelas I (viable): tidak ada defisit sensorik/motorik, arterial serta venous Doppler signal masih terdengar; tungkai tidak langsung terancam.
-- Jelaskan tata laksana awal ALI: tindakan paralel, bukan menunggu konfirmasi berjam-jam. :: Ketika ALI dicurigai: lakukan penilaian ABC, nyeri, perfusi, status sensorimotor, akses intravena, monitor dan segera konsultasikan bedah vaskular/intervensi.
-- Jelaskan diferensial penting: penyakit vena, neuropati diabetik dan ulkus campuran. :: PAD klasik menurunkan nadi, perfusi dan menimbulkan klaudikasio/rest pain.
-- Jelaskan pilar terapi PAD: pencegahan kardiovaskular sejak diagnosis. :: Penanganan dasar PAD meliputi penghentian merokok (konseling, dukungan perilaku, farmakoterapi sesuai indikasi), high-intensity statin atau dosis maksimal yang dapat ditoleransi, kontrol hipertensi dan diabetes, aktivitas terstruktur, antitrombotik yang sesuai, serta perawatan kaki.
-- Jelaskan terapi latihan terstruktur untuk klaudikasio (Penyakit Arteri Perifer). :: Supervised exercise therapy (SET) atau structured community/home-based exercise merupakan komponen utama, bukan pilihan kecil setelah obat.
-- Jelaskan cilostazol untuk gejala: indikasi dan kontraindikasi wajib. :: Cilostazol adalah phosphodiesterase-3 inhibitor yang memiliki efek antiplatelet dan vasodilatasi serta dapat meningkatkan jarak berjalan pada claudication; contoh regimen dewasa yang lazim digunakan ialah 100 mg oral dua kali sehari, dengan penyesuaian bila ada interaksi atau intoleransi sesuai informasi produk/protokol.
-- Jelaskan pilihan revaskularisasi: endovascular, bypass, dan hybrid. :: Endovascular therapy menggunakan akses kateter untuk balloon angioplasty, drug-coated balloon, stent, atherectomy pada indikasi terpilih, dan teknik recanalization sesuai lesi.
-- Jelaskan wound care, offloading, infeksi dan kebutuhan amputasi. :: Luka CLTI perlu pengukuran panjang–lebar–kedalaman, dokumentasi jaringan nekrotik, eksudat, tanda infeksi, probe-to-bone sesuai indikasi, status perfusi dan beban mekanis.
-- Jelaskan setelah tindakan: antitrombotik, patensi dan pemeriksaan ulang. :: Pasien pasca-endovascular atau bypass memerlukan antiplatelet dan pada pasien sesuai kombinasi rivaroxaban dosis vaskular plus aspirin, sambil mempertimbangkan risiko perdarahan.
+- [Klinis] Apa keluhan khas klaudikasio pada penyakit arteri perifer? :: Nyeri saat jalan, reda dengan istirahat.
+- [Klinis] Di mana nyeri muncul pada sumbatan daerah aortoiliaka? :: Bokong dan paha.
+- [Klinis] Sebutkan tanda iskemia tungkai akut pada seorang pasien. :: Nyeri, pucat, dingin, tanpa nadi, parestesia, paralisis.
+- [ABI] Bagaimana cara menghitung nilai ankle-brachial index pada kaki? :: Tekanan ankle tertinggi dibagi brakialis tertinggi.
+- [ABI] Berapa nilai ABI yang dianggap abnormal pada pasien? :: 0,90 atau kurang.
+- [ABI] Berapa rentang nilai ABI yang dianggap masih normal? :: 1,00–1,40.
+- [ABI] Apa arti nilai ABI lebih dari 1,40? :: Arteri kaku; periksa toe-brachial index.
+- [Terapi] Sebutkan terapi dasar pada pasien penyakit arteri perifer. :: Berhenti merokok, latihan, statin, antiplatelet.

@@ -12,15 +12,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - mengenali risiko steroid pada infectious keratitis;
 - mengenali corneal thinning, descemetocele, perforation, endophthalmitis, dan indikasi urgent ophthalmology.
 
-## High-Yield Core: Keratitis = Cornea Terlibat, Potensi Vision-Threatening {highyield}
-
-- Keratitis adalah inflamasi kornea. Bila disebabkan mikroorganisme disebut infectious/microbial keratitis. Corneal ulcer secara klinis biasanya berarti epithelial defect dengan underlying stromal infiltrate/inflammation.
-
-Simple conjunctivitis umumnya tidak menyebabkan focal corneal infiltrate, epithelial ulcer, severe pain, marked photophobia, atau penurunan visus bermakna. Begitu kornea terlibat, prioritas berubah karena scar, melting, perforation, dan permanent visual loss dapat terjadi.
-
-> [!highyield] Exam pearl
-> Painful red eye + photophobia + decreased vision + corneal opacity/infiltrate = keratitis sampai terbukti sebaliknya.
-
 ## Anatomi Kornea yang Relevan
 
 Lapisan utama kornea:
@@ -149,6 +140,10 @@ Streptococcus pneumoniae:
 
 Gram-negative organisms lain juga penting sesuai setting.
 
+```visual
+{"jenis":"pasangan","judul":"Petunjuk penyebab keratitis","pasangan":[{"a":"Bakteri","b":"Pemakai lensa kontak, infiltrat cepat memburuk"},{"a":"Jamur","b":"Trauma tumbuhan, tepi berbulu dan lesi satelit"},{"a":"Acanthamoeba","b":"Nyeri tak sebanding, terpapar air"},{"a":"Herpes simpleks","b":"Ulkus dendritik"}]}
+```
+
 ## Contact Lens + Corneal Infiltrate = High-Risk
 
 Contact lens wearer dengan pain/red eye harus melepas lens segera.
@@ -255,12 +250,6 @@ Yeast:
 
 Pattern membantu tetapi tidak cukup untuk menentukan organisme tanpa microbiology.
 
-## Natamycin 5% — High-Yield Fungal Therapy {highyield}
-
-- Topical natamycin 5% adalah terapi standar untuk filamentous fungal keratitis, terutama Fusarium.
-- Meta-analysis 2026 dari randomized trials menunjukkan natamycin memberi visual outcome lebih baik daripada topical voriconazole pada Fusarium dan menurunkan risiko corneal perforation/therapeutic keratoplasty.
-- Pearl ujian: trauma vegetatif + feathery infiltrate + satellite lesions → curiga fungal → natamycin adalah keyword klasik.
-
 ## Voriconazole dan Antifungal Lain
 
 Topical voriconazole dapat digunakan pada selected fungal cases, tetapi tidak menggantikan natamycin sebagai pilihan utama unselected Fusarium keratitis.
@@ -268,19 +257,6 @@ Topical voriconazole dapat digunakan pada selected fungal cases, tetapi tidak me
 Systemic antifungal dipertimbangkan pada severe/deep stromal disease, scleral extension, limbal involvement, atau organisme tertentu berdasarkan ophthalmologist dan microbiology.
 
 Persistent disease dapat memerlukan therapeutic keratoplasty.
-
-## Acanthamoeba Keratitis — High-Yield Risk Factor {highyield}
-
-- Acanthamoeba adalah free-living protozoa.
-
-Clue epidemiologi paling penting:
-
-- contact lens;
-- water exposure saat memakai lens;
-- rinsing lens/case dengan tap water;
-- swimming/showering/hot tub dengan lens;
-- poor lens hygiene.
-- Trauma dengan contaminated water/soil juga dapat menjadi faktor pada non-contact-lens wearers.
 
 ## Acanthamoeba: Clinical Clues
 
@@ -448,6 +424,9 @@ Hindari steroid bila dicurigai:
 
 Jangan pernah memberi steroid empiris pada undifferentiated corneal ulcer.
 
+> [!warning] Jangan tutup rapat
+> - Pada dugaan infeksi kornea mata tidak dibebat dan steroid tidak diberikan sembarangan
+
 ## Cycloplegic dan Supportive Therapy
 
 Cycloplegic agents dapat digunakan pada moderate/severe anterior chamber inflammation untuk:
@@ -574,86 +553,51 @@ Pasien dengan pain + photophobia + decreased vision
 
 1. Worsening/thinning/Seidel+ → emergency surgical evaluation.
 
+```visual
+{"jenis":"alur","judul":"Lesi kornea yang nyeri","langkah":[{"t":"Ukur visus dan warnai fluorescein","nada":"info"},{"t":"Nilai faktor risiko","nada":"info"},{"t":"Kerokan dan kultur bila berat atau sentral","nada":"warn"},{"t":"Antimikroba intensif","nada":"bad"},{"t":"Pantau harian dan rujuk","nada":"warn"}]}
+```
+
 ## 30-Second Summary
 
 Keratitis adalah corneal inflammation dan infectious keratitis merupakan ophthalmic urgency karena dapat menyebabkan scar, melting, perforation, dan permanent visual loss. Corneal ulcer biasanya berupa epithelial defect dengan stromal infiltrate. Contact lens adalah risk factor utama bacterial keratitis dan Pseudomonas penting. Trauma vegetatif + feathery/satellite infiltrate mengarah ke fungal keratitis; natamycin 5% adalah terapi utama filamentous/Fusarium. Contact lens + water exposure + severe pain/ring infiltrate mengarah ke Acanthamoeba, dengan PHMB/chlorhexidine sebagai mainstay. HSV epithelial disease menghasilkan dendritic ulcer dan diterapi antiviral tanpa steroid, sedangkan HSV stromal disease dapat membutuhkan steroid dengan antiviral coverage. Large/central/deep/melting/atypical ulcers perlu scraping/culture dan close ophthalmology follow-up. Corneal thinning, descemetocele, Seidel positive, atau perforation adalah emergency.
 
+## High-Yield Core: Keratitis = Cornea Terlibat, Potensi Vision-Threatening {highyield}
+
+- Keratitis adalah inflamasi kornea. Bila disebabkan mikroorganisme disebut infectious/microbial keratitis. Corneal ulcer secara klinis biasanya berarti epithelial defect dengan underlying stromal infiltrate/inflammation.
+
+Simple conjunctivitis umumnya tidak menyebabkan focal corneal infiltrate, epithelial ulcer, severe pain, marked photophobia, atau penurunan visus bermakna. Begitu kornea terlibat, prioritas berubah karena scar, melting, perforation, dan permanent visual loss dapat terjadi.
+
+> [!highyield] Exam pearl
+> Painful red eye + photophobia + decreased vision + corneal opacity/infiltrate = keratitis sampai terbukti sebaliknya.
+
+## Natamycin 5% — High-Yield Fungal Therapy {highyield}
+
+- Topical natamycin 5% adalah terapi standar untuk filamentous fungal keratitis, terutama Fusarium.
+- Meta-analysis 2026 dari randomized trials menunjukkan natamycin memberi visual outcome lebih baik daripada topical voriconazole pada Fusarium dan menurunkan risiko corneal perforation/therapeutic keratoplasty.
+- Pearl ujian: trauma vegetatif + feathery infiltrate + satellite lesions → curiga fungal → natamycin adalah keyword klasik.
+
+## Acanthamoeba Keratitis — High-Yield Risk Factor {highyield}
+
+- Acanthamoeba adalah free-living protozoa.
+
+Clue epidemiologi paling penting:
+
+- contact lens;
+- water exposure saat memakai lens;
+- rinsing lens/case dengan tap water;
+- swimming/showering/hot tub dengan lens;
+- poor lens hygiene.
+- Trauma dengan contaminated water/soil juga dapat menjadi faktor pada non-contact-lens wearers.
+
 ## Flashcard {kartu}
 
-- [Corneal Infiltrate vs Epithelial Defect] Jelaskan Infectious ulcer klasik dalam konteks Corneal Infiltrate vs Epithelial Defect. :: Epithelial defect + stromal infiltrate.
-- [Empiric Therapy Bacterial Keratitis] Pada Empiric Therapy Bacterial Keratitis, apa tujuan awalnya? :: Mencapai konsentrasi antimicrobial tinggi secepat mungkin.
-- [Keratitis & Ulkus Kornea] Apa yang dimaksud dengan Keratitis pada Keratitis & Ulkus Kornea? :: Inflamasi kornea. Bila disebabkan mikroorganisme disebut infectious/microbial keratitis. Corneal ulcer secara klinis biasanya berarti epithelial defect dengan underlying stromal infiltrate/inflammation
-- [Keratitis & Ulkus Kornea] Apa yang dimaksud dengan Topical natamycin 5% pada Keratitis & Ulkus Kornea? :: Terapi standar untuk filamentous fungal keratitis, terutama Fusarium
-- [Keratitis & Ulkus Kornea] Apa yang perlu diketahui tentang Pearl ujian pada Keratitis & Ulkus Kornea? :: Trauma vegetatif + feathery infiltrate + satellite lesions → curiga fungal → natamycin adalah keyword klasik
-- [Keratitis & Ulkus Kornea] Apa yang dimaksud dengan Acanthamoeba pada Keratitis & Ulkus Kornea? :: Free-living protozoa
-- [Anatomi Kornea yang Relevan] Sebutkan lapisan utama kornea pada Anatomi Kornea yang Relevan. :: • Epithelium
-  • Bowman layer
-  • Stroma
-  • Descemet membrane
-  • Endothelium
-- [Gejala Klinis Keratitis] Sebutkan keluhan utama pada Gejala Klinis Keratitis. :: • Ocular pain
-  • Foreign-body sensation
-  • Photophobia
-  • Tearing
-  • Redness
-  • Blurred/decreased vision
-  • Discharge dapat ada
-  • Blepharospasm
-- [Bacterial Pathogens yang Sering Diuji] Sebutkan hal-hal penting tentang Pseudomonas aeruginosa pada Bacterial Pathogens yang Sering Diuji (Keratitis & Ulkus Kornea). :: • Sangat penting pada contact-lens wear
-  • Dapat progres cepat
-  • Stromal necrosis dan large suppurative ulcer dapat terjadi
-- [Monitoring Response pada Bacterial Keratitis] Sebutkan tanda membaik pada Monitoring Response pada Bacterial Keratitis. :: • Pain berkurang
-  • Epithelial defect mengecil
-  • Infiltrate menjadi lebih kecil/lebih terdefinisi
-  • Stromal edema berkurang
-  • Anterior chamber reaction berkurang
-- [Fungal Keratitis — Kapan Curiga?] Sebutkan risk factors klasik pada Fungal Keratitis — Kapan Curiga?. :: • Trauma dengan plant/soil/organic matter
-  • Agricultural exposure
-  • Chronic ocular surface disease
-  • Topical steroid
-  • Tropical/humid environment
-  • Contact lens pada sebagian kasus
-- [Fungal Keratitis — Kapan Curiga?] Sebutkan hal-hal penting tentang Clues klinis pada Fungal Keratitis — Kapan Curiga? (Keratitis & Ulkus Kornea). :: • Indolent progression dibanding sebagian bacterial cases
-  • Dry-looking stromal infiltrate
-  • Feathery/serrated borders
-  • Satellite lesions
-  • Endothelial plaque
-  • Hypopyon
-- [Filamentous vs Yeast Keratitis] Sebutkan hal-hal penting tentang Filamentous fungi pada Filamentous vs Yeast Keratitis (Keratitis & Ulkus Kornea). :: • Fusarium
-  • Aspergillus
-  • Lebih sering terkait trauma vegetatif dan iklim tropis
-- [HSV Epithelial Keratitis] Sebutkan hal-hal penting tentang Classic lesion pada HSV Epithelial Keratitis (Keratitis & Ulkus Kornea). :: • Branching dendritic epithelial ulcer
-  • Terminal bulbs
-  • Fluorescein staining pada epithelial defect
-  • Reduced corneal sensation dapat ditemukan
-- [Noninfectious Keratitis — Jangan Overdiagnose Infection] Sebutkan hal-hal penting tentang Differential noninfectious pada Noninfectious Keratitis — Jangan Overdiagnose Infection (Keratitis & Ulkus Kornea). :: • Sterile contact-lens infiltrate
-  • Marginal keratitis terkait blepharitis
-  • Autoimmune peripheral ulcerative keratitis
-  • Exposure keratopathy
-  • Neurotrophic keratopathy
-  • Severe dry eye
-  • Toxic keratopathy
-  • Recurrent corneal erosion
-  • Post-surgical inflammatory disease
-- [Corneal Melting, Descemetocele, dan Perforation] Sebutkan hal-hal penting tentang Perforation clues pada Corneal Melting, Descemetocele, dan Perforation (Keratitis & Ulkus Kornea). :: • Sudden decrease pain setelah severe ulcer kadang dapat terjadi
-  • Shallow/flat anterior chamber
-  • Irregular pupil
-  • Positive Seidel test
-  • Iris prolapse
-  • Severe hypotony
-- [Steroid pada Microbial Keratitis: Exam Trap Besar] Sebutkan hal-hal penting tentang Hindari steroid bila dicurigai pada Steroid pada Microbial Keratitis: Exam Trap Besar. :: • Fungal keratitis
-  • Acanthamoeba
-  • Nocardia
-  • Active HSV epithelial keratitis
-- [Kapan Perlu Hospitalization?] Sebutkan hal-hal penting tentang Pertimbangkan rawat inap bila pada Kapan Perlu Hospitalization?. :: • Severe central ulcer
-  • Rapid progression
-  • Impending/perforated cornea
-  • Inability to administer hourly drops
-  • Poor adherence/social support
-  • Monocular patient dengan severe disease
-  • Pediatric/uncooperative patient
-  • Immunocompromised
-  • Concern extension/endophthalmitis
-- [High-Yield Core: Keratitis = Cornea Terlibat, Potensi Vision-Threatening] Apa poin high-yield (pearl) tentang High-Yield Core: Keratitis = Cornea Terlibat, Potensi Vision-Threatening? :: Painful red eye + photophobia + decreased vision + corneal opacity/infiltrate = keratitis sampai terbukti sebaliknya.
-- [HSV Epithelial Keratitis: Terapi] Apa poin high-yield (pearl) tentang HSV Epithelial Keratitis: Terapi? :: Topical corticosteroid dikontraindikasikan pada active HSV epithelial keratitis karena dapat meningkatkan viral replication dan memperbesar ulcer.
-- [HSV Stromal Keratitis ≠ HSV Epithelial Keratitis] Apa jebakan yang sering muncul pada soal tentang HSV Stromal Keratitis ≠ HSV Epithelial Keratitis? :: “steroid dilarang pada HSV” terlalu sederhana. Steroid dilarang pada active epithelial viral replication, tetapi justru penting pada selected stromal/endothelial HSV dengan antiviral coverage.
+- [Umum] Apa beda keratitis dengan konjungtivitis secara klinis? :: Keratitis: nyeri, fotofobia, visus turun, infiltrat.
+- [Umum] Pemeriksaan apa dilakukan pada ulkus kornea sebelum antibiotik? :: Kerokan: Gram, Giemsa, dan kultur.
+- [Umum] Mengapa steroid berbahaya pada keratitis yang infeksius? :: Memperburuk infeksi dan memicu perforasi.
+- [Penyebab] Gambaran apa yang khas pada keratitis herpes simpleks? :: Lesi dendritik dengan ujung terminal.
+- [Penyebab] Faktor risiko apa paling terkait keratitis akibat Acanthamoeba? :: Lensa kontak dan air.
+- [Penyebab] Gambaran apa yang khas pada keratitis Acanthamoeba lanjut? :: Infiltrat cincin dan nyeri berat.
+- [Penyebab] Faktor risiko apa yang khas untuk keratitis jamur? :: Trauma dengan bahan tumbuhan.
+- [Penyebab] Bakteri apa penyebab ulkus kornea bertepi menjalar? :: Streptococcus pneumoniae (ulkus serpiginosa).
+- [Penyebab] Apa penyebab keratitis neurotropik pada seorang pasien? :: Hilangnya sensibilitas kornea.
+- [Penyebab] Apa tindakan pada pemakai lensa kontak mata merah? :: Lepas lensa dan rujuk segera.

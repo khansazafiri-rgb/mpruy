@@ -191,28 +191,6 @@ CDC dan guideline IDSA/ASTMH menekankan regimen berdasarkan jumlah, lokasi, dan 
 
 Jangan hafal regimen tanpa mempertimbangkan lokasi cyst dan ICP.
 
-## Taeniasis vs Cysticercosis — Jebakan Favorit {highyield}
-
-Taeniasis:
-
-- manusia = definitive host,
-- cacing dewasa di usus,
-- infeksi dari makan cysticercus dalam daging,
-- diagnosis = stool egg/proglottid,
-- gejala terutama GI.
-
-Cysticercosis:
-
-- manusia = accidental intermediate host,
-- larva/cysticercus di jaringan,
-- infeksi dari menelan TELUR T. solium,
-- diagnosis terutama imaging/serologi sesuai lokasi,
-- NCC menyebabkan seizures dan gejala neurologis.
-
-> [!tip] Mnemonic
-> - CYST in meat → adult in gut.
-> - EGG of solium → cyst in human tissue.
-
 ## Echinococcus — Konsep Dasar
 
 Echinococcus adalah cestoda kecil dengan definitive host utama berupa canid, terutama anjing. Manusia merupakan dead-end accidental intermediate host setelah menelan telur.
@@ -293,24 +271,6 @@ Imaging adalah dasar diagnosis:
 Serologi dapat mendukung tetapi sensitivitas bervariasi menurut organ dan stage.
 
 WHO menggunakan ultrasound stage CE1–CE5 untuk membantu pemilihan terapi, bukan hanya ukuran cyst.
-
-## WHO Staging CE1–CE5 — High-Yield {highyield}
-
-Gambaran sederhana:
-
-- CE1 = active, unilocular simple cyst dengan hydatid sand; “double line sign”.
-- CE2 = active, multivesicular/multiseptated dengan daughter cysts; “honeycomb/rosette”.
-- CE3a = transitional, detached membranes; “water-lily sign”.
-- CE3b = transitional, daughter cysts dalam matrix solid.
-- CE4 = inactive, heterogenous degenerative contents.
-- CE5 = inactive, dinding sebagian/seluruhnya calcified.
-
-> [!tip] Mnemonic
-> - 1 simple active.
-> - 2 daughter cysts.
-> - 3 membrane/daughter transition.
-> - 4 degenerating.
-> - 5 calcified.
 
 ## Terapi Cystic Echinococcosis — Prinsip Stage-Specific
 
@@ -423,6 +383,54 @@ G. CT/MRI “cyst with eccentric dot” → cysticercus dengan scolex.
 - Hydatid cyst rupture + hypotension/urticaria → anaphylaxis.
 - Infiltrative liver lesion seperti malignancy di area endemic fox/canid → alveolar echinococcosis.
 
+```visual
+{"jenis":"banding","judul":"Taenia saginata atau solium","panel":[{"judul":"T. saginata","nilai":["Sapi","Tanpa kait","Tidak"],"sub":"sapi","nada":"info"},{"judul":"T. solium","nilai":["Babi","Berkait","Ya, bila menelan telur"],"sub":"babi","nada":"bad"}],"baris":["Hospes antara","Skoleks","Risiko sistiserkosis"]}
+```
+
+```visual
+{"jenis":"pohon","judul":"Apa yang tertelan menentukan penyakitnya","simpul":{"a":{"tanya":"Yang tertelan?","opsi":[{"t":"Larva dalam daging kurang matang","ke":"t"},{"t":"Telur dari tinja penderita","ke":"c"}]},"t":{"hasil":"Taeniasis: cacing dewasa di usus","alasan":"Gejala ringan","nada":"info"},"c":{"hasil":"Sistiserkosis","alasan":"Dapat mengenai otak dan menimbulkan kejang","nada":"bad"}},"labelHasil":"Hasil","mulai":"a"}
+```
+
+## Taeniasis vs Cysticercosis — Jebakan Favorit {highyield}
+
+Taeniasis:
+
+- manusia = definitive host,
+- cacing dewasa di usus,
+- infeksi dari makan cysticercus dalam daging,
+- diagnosis = stool egg/proglottid,
+- gejala terutama GI.
+
+Cysticercosis:
+
+- manusia = accidental intermediate host,
+- larva/cysticercus di jaringan,
+- infeksi dari menelan TELUR T. solium,
+- diagnosis terutama imaging/serologi sesuai lokasi,
+- NCC menyebabkan seizures dan gejala neurologis.
+
+> [!tip] Mnemonic
+> - CYST in meat → adult in gut.
+> - EGG of solium → cyst in human tissue.
+
+## WHO Staging CE1–CE5 — High-Yield {highyield}
+
+Gambaran sederhana:
+
+- CE1 = active, unilocular simple cyst dengan hydatid sand; “double line sign”.
+- CE2 = active, multivesicular/multiseptated dengan daughter cysts; “honeycomb/rosette”.
+- CE3a = transitional, detached membranes; “water-lily sign”.
+- CE3b = transitional, daughter cysts dalam matrix solid.
+- CE4 = inactive, heterogenous degenerative contents.
+- CE5 = inactive, dinding sebagian/seluruhnya calcified.
+
+> [!tip] Mnemonic
+> - 1 simple active.
+> - 2 daughter cysts.
+> - 3 membrane/daughter transition.
+> - 4 degenerating.
+> - 5 calcified.
+
 ## High-Yield Exam Pearls — Cestoda {highyield}
 
 1. Cestoda tidak memiliki saluran cerna.
@@ -461,66 +469,19 @@ ECHINOCOCCUS = dog/canid → eggs → human accidental intermediate host → hyd
 
 ## Flashcard {kartu}
 
-- [Konsep Dasar Cestoda] Jelaskan Exam pearl paling penting dalam konteks Konsep Dasar Cestoda. :: Makan daging sapi/babi yang mengandung CYSTICERCUS → TAENIASIS.
-- [Terapi Taeniasis] Apa yang dimaksud dengan Perhatian penting pada Terapi Taeniasis (Cestoda (Taenia, Echinococcus))? :: Praziquantel atau albendazole dapat memicu gejala neurologis pada pasien dengan cysticercosis yang tidak terdiagnosis karena kematian larva memicu inflamasi.
-- [Terapi NCC — Prioritas Pertama] Apa yang dimaksud dengan Prinsip modern pada Terapi NCC — Prioritas Pertama? :: Kendalikan masalah neurologis yang mengancam terlebih dahulu.
-- [Struktur Hydatid Cyst] Apa yang dimaksud dengan pericyst pada Struktur Hydatid Cyst? :: Reaksi fibrotik host
-- [Struktur Hydatid Cyst] Apa yang dimaksud dengan laminated membrane pada Struktur Hydatid Cyst? :: Lapisan parasit non-seluler
-- [Struktur Hydatid Cyst] Apa yang dimaksud dengan germinal layer pada Struktur Hydatid Cyst? :: Lapisan hidup yang menghasilkan brood capsules
-- [Organ yang Paling Sering Terkena] Jelaskan Gejala bergantung efek massa dalam konteks Organ yang Paling Sering Terkena. :: Liver → abdominal pain, hepatomegaly, biliary complications.
-- [Watch-and-Wait] Jelaskan Ini konsep penting dalam konteks Watch-and-Wait (Cestoda (Taenia, Echinococcus)). :: ACTIVE cyst ≠ INACTIVE calcified cyst.
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan manusia pada Cestoda (Taenia, Echinococcus)? :: Definitive host,
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan diagnosis pada Cestoda (Taenia, Echinococcus)? :: Stool egg/proglottid,
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan CE1 pada Cestoda (Taenia, Echinococcus)? :: Active, unilocular simple cyst dengan hydatid sand; “double line sign”
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan CE2 pada Cestoda (Taenia, Echinococcus)? :: Active, multivesicular/multiseptated dengan daughter cysts; “honeycomb/rosette”
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan CE3a pada Cestoda (Taenia, Echinococcus)? :: Transitional, detached membranes; “water-lily sign”
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan CE3b pada Cestoda (Taenia, Echinococcus)? :: Transitional, daughter cysts dalam matrix solid
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan CE4 pada Cestoda (Taenia, Echinococcus)? :: Inactive, heterogenous degenerative contents
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan CE5 pada Cestoda (Taenia, Echinococcus)? :: Inactive, dinding sebagian/seluruhnya calcified
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan “Hole-with-dot sign” pada Cestoda (Taenia, Echinococcus)? :: Cyst + eccentric scolex
-- [Cestoda (Taenia, Echinococcus)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Anthelmintic pada NCC dapat memperberat inflamasi pada Cestoda (Taenia, Echinococcus)? :: Corticosteroid sering diperlukan
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan Echinococcus definitive host utama pada Cestoda (Taenia, Echinococcus)? :: Dog/canid
-- [Cestoda (Taenia, Echinococcus)] Apa yang perlu diingat tentang E. granulosus pada Cestoda (Taenia, Echinococcus)? :: Hydatid cyst / cystic echinococcosis
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan Liver dan lung pada Cestoda (Taenia, Echinococcus)? :: Organ tersering CE
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan Daughter cysts + hydatid sand pada Cestoda (Taenia, Echinococcus)? :: Classic echinococcosis
-- [Cestoda (Taenia, Echinococcus)] Apa yang perlu diingat tentang Rupture hydatid cyst pada Cestoda (Taenia, Echinococcus)? :: Anaphylaxis + secondary seeding
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan PAIR pada Cestoda (Taenia, Echinococcus)? :: Puncture–Aspiration–Injection–Re-aspiration
-- [Cestoda (Taenia, Echinococcus)] Apa yang perlu diketahui tentang Cara tercepat soal cestoda pada Cestoda (Taenia, Echinococcus)? :: Tentukan apakah pasien punya ADULT WORM di usus atau LARVAL CYST di jaringan
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan NCC pada Cestoda (Taenia, Echinococcus)? :: Seizure + cystic brain lesions; terapi harus mempertimbangkan inflamasi, ICP, lokasi, dan jumlah cyst
-- [Cestoda (Taenia, Echinococcus)] Apa yang dimaksud dengan ECHINOCOCCUS pada Cestoda (Taenia, Echinococcus)? :: Dog/canid → eggs → human accidental intermediate host → hydatid cyst, terutama liver/lung; daughter cysts, hydatid sand, risiko anaphylaxis bila rupture. Treatment CE stage-specific: albendazole, PAIR, surgery, atau watch-and-wait
-- [Manifestasi Klinis Taeniasis] Sebutkan gejala yang mungkin pada Manifestasi Klinis Taeniasis. :: • Rasa tidak nyaman abdomen
-  • Mual
-  • Perubahan nafsu makan
-  • Gangguan pola defekasi
-  • Penurunan berat badan ringan
-- [Cysticercosis — Konsep Kunci] Sebutkan hal-hal penting tentang Sumber telur pada Cysticercosis — Konsep Kunci (Cestoda (Taenia, Echinococcus)). :: • Kontaminasi fekal-oral dari carrier taeniasis T. solium
-  • Makanan/air terkontaminasi
-  • Autoinfeksi secara fekal-oral pada orang yang memiliki adult T. solium
-- [Diagnosis NCC — Prinsip] Sebutkan diagnosis menggabungkan pada Diagnosis NCC — Prinsip. :: • Gambaran klinis
-  • Neuroimaging
-  • Epidemiologi
-  • Serologi bila relevan
-- [Echinococcus — Konsep Dasar] Sebutkan spesies penting pada Echinococcus — Konsep Dasar. :: • E. granulosus sensu lato → cystic echinococcosis (CE), hydatid cyst klasik
-  • E. multilocularis → alveolar echinococcosis (AE), infiltratif seperti tumor
-- [Struktur Hydatid Cyst] Sebutkan hydatid cyst klasik pada Struktur Hydatid Cyst. :: • Pericyst: reaksi fibrotik host
-  • Laminated membrane: lapisan parasit non-seluler
-  • Germinal layer: lapisan hidup yang menghasilkan brood capsules
-  • Protoscolices
-  • Daughter cysts
-- [Organ yang Paling Sering Terkena] Sebutkan hal-hal penting tentang Lebih jarang pada Organ yang Paling Sering Terkena (Cestoda (Taenia, Echinococcus)). :: • Spleen
-  • Kidney
-  • Bone
-  • Brain
-  • Muscle
-- [Diagnosis Cystic Echinococcosis] Sebutkan hal-hal penting tentang Imaging adalah dasar diagnosis pada Diagnosis Cystic Echinococcosis. :: • Ultrasound sangat penting untuk liver CE
-  • CT/MRI membantu menentukan lokasi, komplikasi, dan struktur cyst
-- [Terapi Cystic Echinococcosis — Prinsip Stage-Specific] Sebutkan pilihan utama pada Terapi Cystic Echinococcosis — Prinsip Stage-Specific. :: • Albendazole
-  • PAIR / catheter-based percutaneous treatment pada cyst tertentu
-  • Surgery
-  • Watch-and-wait untuk inactive uncomplicated cyst
-- [Diagnosis Taeniasis] Apa poin high-yield (pearl) tentang Diagnosis Taeniasis (Cestoda (Taenia, Echinococcus))? :: Telur T. saginata dan T. solium tampak sangat mirip. Species identification lebih baik menggunakan morfologi gravid proglottid atau scolex. Pemeriksaan beberapa spesimen feses pada hari berbeda dapat meningkatkan sensitivitas.
-- [Fase Lesi NCC] Apa poin high-yield (pearl) tentang Fase Lesi NCC? :: Gejala dapat memburuk justru ketika cyst mati karena respons inflamasi host meningkat.
-- [Taeniasis vs Cysticercosis — Jebakan Favorit] Bagaimana cara mengingat Taeniasis vs Cysticercosis — Jebakan Favorit? :: CYST in meat → adult in gut. EGG of solium → cyst in human tissue.
-- [Struktur Hydatid Cyst] Apa poin high-yield (pearl) tentang Struktur Hydatid Cyst? :: Daughter cysts di dalam mother cyst sangat khas cystic echinococcosis.
-- [WHO Staging CE1–CE5 — High-Yield] Bagaimana cara mengingat WHO Staging CE1–CE5 — High-Yield? :: 1 simple active. 2 daughter cysts. 3 membrane/daughter transition. 4 degenerating. 5 calcified.
-- [PAIR] Apa poin high-yield (pearl) tentang PAIR (Cestoda (Taenia, Echinococcus))? :: “PAIR” sangat identik dengan hydatid cyst/Echinococcus.
+- [Taenia] Dari mana manusia mendapat infeksi taeniasis dewasa? :: Makan daging mengandung sistiserkus.
+- [Taenia] Dari mana manusia bisa mendapat penyakit sistiserkosis? :: Menelan telur Taenia solium.
+- [Taenia] Spesies Taenia mana yang dapat menyebabkan sistiserkosis? :: Taenia solium.
+- [Taenia] Apa hospes perantara Taenia saginata dan solium? :: Sapi dan babi.
+- [Taenia] Apa manifestasi neurologis khas dari neurosistiserkosis itu? :: Kejang.
+- [Taenia] Gambaran imaging apa khas untuk neurosistiserkosis aktif? :: Kista dengan skoleks (hole-with-dot).
+- [Taenia] Mengapa orang tidak makan babi bisa sistiserkosis? :: Menelan telur dari penderita lain.
+- [Echinococcus] Siapa hospes definitif Echinococcus granulosus yang utama? :: Anjing dan canid lain.
+- [Echinococcus] Apa peran manusia pada siklus Echinococcus itu? :: Hospes perantara kebetulan.
+- [Echinococcus] Organ apa yang paling sering terkena kista hidatid? :: Hati, lalu paru.
+- [Echinococcus] Mengapa aspirasi kista hidatid harus sangat hati-hati? :: Tumpahan dapat memicu anafilaksis.
+- [Echinococcus] Apa kepanjangan teknik PAIR pada kista hidatid? :: Puncture, aspiration, injection, re-aspiration.
+- [Echinococcus] Spesies mana penyebab echinococcosis alveolar yang infiltratif? :: Echinococcus multilocularis.
+- [Pencegahan] Bagaimana mencegah taeniasis dari daging sapi/babi? :: Memasak daging sampai matang.
+- [Pencegahan] Bagaimana mencegah sistiserkosis pada masyarakat endemis itu? :: Sanitasi, cuci tangan, obati pembawa Taenia.
+- [Pencegahan] Bagaimana memutus siklus hidatid pada anjing ternak? :: Jangan beri jeroan mentah ke anjing.

@@ -343,6 +343,22 @@ Jika melihat vessel:
 6. bandingkan wall thickness dengan lumen;
 7. cari valves atau vasa vasorum bila ada.
 
+## Tambahan: Sistem Konduksi dan Pembuluh Limfe
+
+- **Nodus SA**: dinding atrium kanan dekat muara vena kava superior; selnya lebih kecil dengan sedikit miofibril; pacemaker utama.
+- **Nodus AV**: dinding atrium kanan dekat septum; memberi jeda konduksi dan bisa mengambil alih dengan laju lebih lambat.
+- **Urutan**: SA → AV → berkas His → serat Purkinje.
+- **Kapiler limfatik**: berawal buntu, endotel tumpang tindih sebagai katup mikro, lamina basal tidak lengkap, **filamen penambat** mencegah kolaps saat jaringan membengkak.
+- Pembuluh limfe besar mirip vena (berkatup). **Duktus torasikus** bermuara di pertemuan v. subklavia kiri dan v. jugularis interna kiri.
+
+```visual
+{"jenis":"zona","judul":"Lapisan dinding pembuluh","zona":[{"t":"Tunika intima","butir":["Endotel dan jaringan subendotel"],"sub":"dalam","bobot":1,"nada":"info"},{"t":"Tunika media","butir":["Otot polos dan elastin; tebal pada arteri"],"sub":"tengah","bobot":3,"nada":"bad"},{"t":"Tunika adventisia","butir":["Jaringan ikat; paling tebal pada vena besar"],"sub":"luar","bobot":2,"nada":"good"}]}
+```
+
+```visual
+{"jenis":"banding","judul":"Arteri, vena, kapiler","panel":[{"judul":"Arteri","nilai":["Media tebal","Bulat, sempit","Lamina elastika jelas"],"nada":"bad"},{"judul":"Vena","nilai":["Adventisia tebal","Lebar, sering kolaps","Sering berkatup"],"nada":"info"},{"judul":"Kapiler","nilai":["Endotel saja","Selebar eritrosit","Ada perisit"],"nada":"good"}],"baris":["Dinding","Lumen","Ciri"]}
+```
+
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
 - epicardium;
@@ -385,61 +401,19 @@ Jika melihat vessel:
 
 ## Flashcard {kartu}
 
-- [Endothelium sebagai Jaringan Aktif] Pada Endothelium sebagai Jaringan Aktif, apa histologisnya tetap sederhananya? :: Satu lapis flattened cells dengan nuclei memanjang menonjol sedikit ke lumen.
-- [Histologi Sistem Kardiovaskular] Apa yang dimaksud dengan Purkinje pada Histologi Sistem Kardiovaskular? :: Large pale glycogen-rich modified cardiomyocytes di subendocardium
-- [Histologi Sistem Kardiovaskular] Apa yang perlu diketahui tentang Vessel wall pada Histologi Sistem Kardiovaskular? :: Intima = endothelium; media = smooth muscle ± elastic tissue; adventitia = fibroelastic CT ± vasa/nervi vasorum
-- [Histologi Sistem Kardiovaskular] Apa yang dimaksud dengan Elastic artery pada Histologi Sistem Kardiovaskular? :: Many elastic lamellae in media
-- [Histologi Sistem Kardiovaskular] Apa yang dimaksud dengan Muscular artery pada Histologi Sistem Kardiovaskular? :: Smooth-muscle media + prominent internal elastic lamina
-- [Histologi Sistem Kardiovaskular] Apa yang dimaksud dengan Arteriole pada Histologi Sistem Kardiovaskular? :: 1–few smooth-muscle layers
-- [Histologi Sistem Kardiovaskular] Apa yang dimaksud dengan Capillary pada Histologi Sistem Kardiovaskular? :: Endothelium + basal lamina ± pericyte
-- [Histologi Sistem Kardiovaskular] Apa yang dimaksud dengan Vein pada Histologi Sistem Kardiovaskular? :: Large irregular lumen + thin media + relatively thick adventitia
-- [Histologi Sistem Kardiovaskular] Apa yang perlu diketahui tentang Capillary types pada Histologi Sistem Kardiovaskular? :: Continuous = continuous endothelium/basal lamina; fenestrated = endothelial pores, basal lamina continuous; sinusoidal = wide irregular lumen + discontinuous endothelial/basal-lamina barrier
-- [Intercalated Discs] Sebutkan komponen utama pada Intercalated Discs (Histologi Sistem Kardiovaskular). :: • Fascia adherens — menambatkan actin terminal
-  • Desmosomes — memberi mechanical adhesion
-  • Gap junctions — memungkinkan electrical coupling
-- [Purkinje Fibers dan Subendocardial Layer] Sebutkan ciri histologis pada Purkinje Fibers dan Subendocardial Layer. :: • Lebih besar daripada working cardiomyocytes
-  • Sitoplasma lebih pucat karena kaya glycogen
-  • Myofibrils lebih sedikit dan terutama di perifer
-  • Nucleus sentral
-  • Terletak terutama pada subendocardial connective tissue
-- [Cardiac Skeleton] Sebutkan fungsi anatomi-histologis pada Cardiac Skeleton (Histologi Sistem Kardiovaskular). :: • Memberi attachment bagi cardiac muscle
-  • Menopang valves
-  • Mempertahankan bentuk orifices
-  • Menjadi electrical insulation antara atrial dan ventricular myocardium, sehingga konduksi normal harus melewati AV conduction system
-- [Prinsip Umum Dinding Pembuluh Darah] Sebutkan hal-hal penting tentang Tunica intima pada Prinsip Umum Dinding Pembuluh Darah (Histologi Sistem Kardiovaskular). :: • Endothelium
-  • Basal lamina
-  • Subendothelial connective tissue
-  • Internal elastic lamina dapat menonjol pada muscular arteries
-- [Prinsip Umum Dinding Pembuluh Darah] Sebutkan hal-hal penting tentang Tunica media pada Prinsip Umum Dinding Pembuluh Darah (Histologi Sistem Kardiovaskular). :: • Terutama smooth muscle arranged circumferentially
-  • Jumlah smooth muscle dan elastic material berbeda menurut jenis vessel
-- [Prinsip Umum Dinding Pembuluh Darah] Sebutkan hal-hal penting tentang Tunica adventitia/externa pada Prinsip Umum Dinding Pembuluh Darah (Histologi Sistem Kardiovaskular). :: • Connective tissue terutama collagen dan elastic fibers
-  • Dapat mengandung vasa vasorum dan nervi vasorum pada vessel besar
-- [Arterioles] Sebutkan ciri histologis pada Arterioles (Histologi Sistem Kardiovaskular). :: • Lumen kecil
-  • Intima sangat tipis
-  • Tunica media hanya sekitar 1–2 lapisan smooth muscle pada arterioles kecil dan beberapa lapis pada arterioles lebih besar
-  • Adventitia tipis
-- [Capillaries: Struktur Umum] Sebutkan dindingnya terutama pada Capillaries: Struktur Umum. :: • Satu lapis endothelial cells
-  • Basal lamina
-  • Pericytes pada sisi abluminal di banyak lokasi
-- [Continuous Capillaries] Sebutkan lokasi penting pada Continuous Capillaries (Histologi Sistem Kardiovaskular). :: • Skeletal dan cardiac muscle
-  • Lung
-  • Connective tissue
-  • CNS, dengan tight junction yang sangat ketat sebagai bagian blood–brain barrier
-- [Fenestrated Capillaries] Sebutkan lokasi klasik pada Fenestrated Capillaries (Histologi Sistem Kardiovaskular). :: • Endocrine glands
-  • Intestinal mucosa
-  • Kidney glomeruli, dengan caveat bahwa glomerular endothelial fenestrae khas tidak memiliki diaphragm seperti banyak fenestrated capillaries lain
-- [Endothelium sebagai Jaringan Aktif] Sebutkan fungsi penting pada Endothelium sebagai Jaringan Aktif. :: • Mengatur permeability
-  • Mengontrol leukocyte adhesion dan migration
-  • Menghasilkan mediators vasodilation seperti nitric oxide
-  • Menghasilkan vasoconstrictors seperti endothelin
-  • Mengatur thrombosis dan fibrinolysis
-  • Memengaruhi smooth muscle growth
-- [Pericardium dan Epicardium] Apa clue praktikum untuk Pericardium dan Epicardium? :: Epicardium sering dikenali sebagai mesothelium tipis dengan loose connective tissue/adipose tissue dan coronary vessels di bawahnya.
-- [Pericardium dan Epicardium] Apa korelasi klinis dari Pericardium dan Epicardium? :: Pericardial effusion yang berlebihan dapat meningkatkan tekanan intrapericardial dan menyebabkan cardiac tamponade.
-- [Purkinje Fibers dan Subendocardial Layer] Apa poin high-yield (pearl) tentang Purkinje Fibers dan Subendocardial Layer? :: Jangan menyebut SA node atau AV node sebagai Purkinje fibers. Purkinje fibers adalah bagian distal sistem konduksi ventricular.
-- [Arterioles] Apa clue praktikum untuk Arterioles (Histologi Sistem Kardiovaskular)? :: Jika vessel sangat kecil tetapi memiliki satu atau beberapa continuous rings of smooth muscle around the lumen, pikirkan arteriole, bukan capillary.
-- [Fenestrated Capillaries] Apa poin high-yield (pearl) tentang Fenestrated Capillaries (Histologi Sistem Kardiovaskular)? :: “fenestrated” mengacu pada endothelium, bukan berarti basal lamina ikut terputus.
-- [Venules] Apa clue praktikum untuk Venules (Histologi Sistem Kardiovaskular)? :: Postcapillary venule dapat tampak seperti capillary yang lebih lebar, dengan lumen relatif besar dibanding ketebalan dinding.
-- [Veins] Apa clue praktikum untuk Veins (Histologi Sistem Kardiovaskular)? :: Lumen kolaps + media tipis + adventitia relatif tebal adalah kombinasi clue kuat untuk vein.
-- [Artery versus Vein: Cara Cepat] Apa jebakan yang sering muncul pada soal tentang Artery versus Vein: Cara Cepat? :: Jangan mengidentifikasi hanya berdasarkan ada/tidaknya erythrocytes karena keduanya dapat mengandung darah atau tampak kosong akibat processing.
-- [Microcirculation dan Lymphatic Contrast] Apa poin high-yield (pearl) tentang Microcirculation dan Lymphatic Contrast? :: Keberadaan erythrocytes sangat membantu mengenali blood capillary tetapi ketiadaannya tidak selalu membuktikan bahwa struktur adalah lymphatic.
+- [Jantung] Sebutkan tiga lapisan dinding jantung dari dalam! :: Endokardium, miokardium, epikardium.
+- [Jantung] Lapisan jantung mana yang sama dengan epikardium? :: Lapisan viseral perikardium serosum.
+- [Jantung] Di lapisan mana serat Purkinje terutama berada? :: Subendokardium ventrikel.
+- [Jantung] Di mana letak nodus sinoatrial pada jantung? :: Atrium kanan dekat muara vena kava superior.
+- [Jantung] Apa fungsi histologis rangka fibrosa pada jantung? :: Menopang katup dan mengisolasi listrik atrium-ventrikel.
+- [Pembuluh darah] Sebutkan tiga tunika pembuluh darah dari lumen! :: Intima, media, adventitia.
+- [Pembuluh darah] Apa ciri khas tunika media arteri elastik? :: Banyak lamela elastik konsentris.
+- [Pembuluh darah] Apa ciri histologis khas pada arteri muskular? :: Media otot polos tebal, lamina elastika interna jelas.
+- [Pembuluh darah] Berapa lapisan otot polos pada arteriol kecil? :: Satu sampai dua lapis.
+- [Pembuluh darah] Tunika mana yang paling tebal pada vena besar? :: Tunika adventitia.
+- [Pembuluh darah] Apa fungsi vasa vasorum pada pembuluh besar? :: Memberi nutrisi dinding bagian luar.
+- [Kapiler dan limfe] Di mana kapiler kontinu dapat ditemukan? :: Otot, paru, jaringan ikat, sistem saraf pusat.
+- [Kapiler dan limfe] Di mana kapiler bertipe fenestrata dapat ditemukan? :: Kelenjar endokrin, mukosa usus, glomerulus.
+- [Kapiler dan limfe] Di organ mana sinusoid dapat ditemukan tubuh? :: Hati, limpa, sumsum tulang.
+- [Kapiler dan limfe] Venula mana tempat utama diapedesis sel leukosit? :: Venula pascakapiler.
+- [Kapiler dan limfe] Bagaimana membedakan kapiler limfatik dari kapiler darah? :: Berawal buntu, lumen tidak teratur, tanpa eritrosit.

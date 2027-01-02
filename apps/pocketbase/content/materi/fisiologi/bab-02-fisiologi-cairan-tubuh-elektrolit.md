@@ -17,6 +17,8 @@ Nilai pendekatan:
 
 Nilai tersebut adalah pendekatan belajar, bukan angka absolut untuk semua individu.
 
+![Kandungan air pada berbagai organ.](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2701_Water_Content_in_the_Body-01.jpg/960px-2701_Water_Content_in_the_Body-01.jpg "2701 Water Content in the Body-01, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Pembagian ICF dan ECF
 
 TBW secara klasik dibagi menjadi:
@@ -52,6 +54,10 @@ ECF terutama dibagi menjadi:
 plasma ≈ 3.5 L.
 
 Terdapat pula transcellular fluid dalam jumlah lebih kecil, misalnya CSF, synovial fluid, pleural fluid, dan cairan saluran cerna.
+
+```visual
+{"jenis":"zona","judul":"Kompartemen cairan (kira-kira, orang dewasa 70 kg)","zona":[{"t":"Intrasel","butir":["Sekitar 28 liter; kaya kalium"],"sub":"2/3 cairan tubuh","bobot":28,"nada":"info"},{"t":"Interstisial","butir":["Sekitar 11 liter"],"sub":"bagian ekstrasel","bobot":11,"nada":"good"},{"t":"Plasma","butir":["Sekitar 3 liter; kaya natrium dan protein"],"sub":"bagian ekstrasel","bobot":3,"nada":"bad"}]}
+```
 
 ## Komposisi Ion ICF dan ECF
 
@@ -162,6 +168,10 @@ Contoh penggunaan khusus adalah hypertonic saline, tetapi penggunaannya memerluk
 
 Untuk soal kehilangan cairan, arah perubahan tergantung jenis cairan yang hilang, bukan sekadar jumlahnya.
 
+```visual
+{"jenis":"banding","judul":"Ke mana cairan infus pergi","panel":[{"judul":"NaCl 0,9%","nilai":["Ekstrasel","Mengisi volume"],"sub":"isotonik","nada":"info"},{"judul":"Dekstrosa 5%","nilai":["Tersebar ke seluruh kompartemen","Memberi air, bukan mengisi volume"],"sub":"menjadi air bebas","nada":"warn"},{"judul":"NaCl 3%","nilai":["Menarik air dari sel","Hiponatremia berat bergejala"],"sub":"hipertonik","nada":"bad"}],"baris":["Tetap di","Contoh pakai"]}
+```
+
 ## Perpindahan Cairan Plasma–Interstitium
 
 Pertukaran air antara plasma dan interstitium dipengaruhi oleh Starling forces.
@@ -172,6 +182,8 @@ Konsep utama:
 - plasma colloid osmotic/oncotic pressure menarik air ke arah plasma;
 - interstitial hydrostatic dan oncotic pressures ikut memodulasi arah filtrasi;
 - lymphatic drainage mengembalikan excess interstitial fluid dan protein ke sirkulasi.
+
+![Gaya Starling: filtrasi di ujung arteri, reabsorpsi di ujung vena.](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2108_Capillary_Exchange.jpg/960px-2108_Capillary_Exchange.jpg "2108 Capillary Exchange, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Tekanan Onkotik
 
@@ -311,6 +323,8 @@ Posterior hypothalamic mechanisms berperan dalam heat conservation dan heat prod
 
 Input berasal dari central dan peripheral thermoreceptors.
 
+![Umpan balik negatif pada pengaturan suhu tubuh.](https://upload.wikimedia.org/wikipedia/commons/2/22/105_Negative_Feedback_Loops.jpg "105 Negative Feedback Loops, OpenStax, via Wikimedia Commons, CC BY 4.0")
+
 ## Respons terhadap Panas
 
 Ketika core temperature meningkat:
@@ -402,6 +416,60 @@ stressor/perubahan → sensor → control center → effector → variabel dikor
 
 Jika variabel yang terganggu adalah volume/osmolality: perubahan ECF → osmoreceptor/baroreceptor → ADH + thirst + autonomic/RAAS responses → water/Na+ handling berubah → volume dan osmolality dikoreksi.
 
+## Mengukur Volume Kompartemen Cairan
+
+Prinsip pengenceran zat penanda: **volume = jumlah zat / konsentrasi setimbang**. Contoh: 10 mg dengan konsentrasi 2 mg/L berarti 5 L.
+
+- **Total cairan tubuh**: air berat (deuterium oksida).
+- **Cairan ekstrasel**: inulin (melewati kapiler, tidak masuk sel).
+- **Plasma**: Evans blue (atau albumin berlabel).
+- **ICF** = TBW − ECF. **Interstisial** = ECF − plasma.
+
+Hafalan cepat: TBW 60% berat badan, ICF 40%, ECF 20%.
+
+## Natrium dan Air
+
+- Jumlah **natrium total** menentukan **volume** ECF; **konsentrasi** Na+ mencerminkan perbandingan natrium terhadap air.
+- **Hipernatremia**: defisit air relatif (misalnya diabetes insipidus tanpa akses minum). Sel otak menyusut.
+- **Hiponatremia karena kelebihan air**: air masuk ke sel. Pada **SIADH** osmolalitas dan Na+ plasma turun.
+- **Kehilangan isotonik** (diare akut, perdarahan): ECF berkurang, osmolalitas hampir tetap.
+- **Kehilangan hipotonik** (keringat): ECF menjadi hiperosmotik, air keluar dari sel.
+
+### Hormon pengatur
+
+- **ADH**: dipicu kenaikan osmolalitas (sensor utama) atau penurunan volume yang bermakna; meningkatkan permeabilitas air di tubulus distal dan duktus kolektivus lewat aquaporin. **Rasa haus** dipicu osmolalitas dan angiotensin II.
+- **RAAS**: aktif saat perfusi ginjal atau volume arteri efektif turun. Angiotensin II: reabsorpsi Na+, haus, vasokonstriksi.
+- **Aldosteron**: reabsorpsi Na+ dan sekresi K+ di nefron distal; dirangsang angiotensin II dan K+ plasma.
+- **ANP**: dilepas saat atrium teregang, membuang Na+ dan air.
+
+> [!klinis] Volume arteri efektif
+> Pada gagal jantung, cairan total berlebih dan ada edema, tetapi ginjal merasa perfusi kurang sehingga RAAS tetap aktif.
+
+## Kalium
+
+Sekitar 98% K+ berada di dalam sel. Sedikit perubahan K+ plasma sangat memengaruhi potensial membran jantung.
+
+- **Masuk sel** (K+ plasma turun): insulin, agonis beta-2, alkalosis.
+- **Keluar sel** (K+ plasma naik): asidosis, defisiensi insulin.
+- **Jangka panjang** diatur ginjal: sekresi naik oleh aldosteron dan aliran tubulus distal yang tinggi (diuretik loop → hipokalemia).
+
+> [!klinis] Kasus yang sering diuji
+> - Ketoasidosis diabetik: K+ plasma bisa tinggi padahal K+ total rendah; insulin dapat menjatuhkannya.
+> - Muntah berkepanjangan: alkalosis metabolik dan hipokalemia.
+> - Insufisiensi adrenal / hipoaldosteronisme: hiperkalemia dan cenderung asidosis.
+> - Hiperaldosteronisme primer: retensi Na+, hipertensi, hipokalemia.
+> - Hiperkalemia dengan perubahan EKG: kalsium glukonat menstabilkan membran miokard.
+
+## Kalsium, Fosfat, dan Magnesium
+
+- Sebagian besar Ca2+ ada di **tulang**. Di plasma, bentuk aktifnya **kalsium terionisasi**.
+- **Albumin rendah**: kalsium total turun, ion bisa tetap normal. **Alkalosis**: lebih banyak Ca2+ terikat albumin → ion turun (parestesia, tetani). **Asidosis** sebaliknya.
+- **PTH** (dilepas saat Ca2+ ion turun; ditekan lewat calcium-sensing receptor): reabsorpsi Ca2+ ginjal naik, reabsorpsi fosfat turun, resorpsi tulang, dan aktivasi vitamin D.
+- **Vitamin D aktif**: menaikkan absorpsi Ca2+ (dan fosfat) usus.
+- **Kalsitonin**: menghambat osteoklas.
+- **Fosfat** naik pada gagal ginjal. Anion intrasel utama: fosfat dan protein.
+- **Magnesium**: kofaktor enzim; defisiensi berat mengganggu sekresi dan kerja PTH → hipokalsemia.
+
 ## Ringkasan Super High-Yield {highyield}
 
 - Homeostasis = dynamic regulation dalam physiological range.
@@ -436,70 +504,29 @@ Jika variabel yang terganggu adalah volume/osmolality: perubahan ECF → osmorec
 
 ## Flashcard {kartu}
 
-- [Total Body Water (TBW)] Jelaskan adult male muda dalam konteks Total Body Water. :: Sekitar 60% berat badan
-- [Total Body Water (TBW)] Apa yang dimaksud dengan adult female pada Total Body Water? :: Rata-rata lebih rendah, sering sekitar 50–55%
-- [Total Body Water (TBW)] Apa yang dimaksud dengan bayi pada Total Body Water? :: Persentase lebih tinggi
-- [Total Body Water (TBW)] Jelaskan obesitas dan usia lanjut dalam konteks Total Body Water. :: Persentase TBW cenderung lebih rendah karena jaringan adiposa mengandung lebih sedikit air.
-- [Total Body Water (TBW)] Apa yang dimaksud dengan Contoh sederhana pada Total Body Water? :: Pria 70 kg dengan asumsi TBW 60% → TBW ≈ 42 L.
-- [Tonicity: Shortcut Ujian] Apa yang dimaksud dengan Isotonic pada Tonicity: Shortcut Ujian? :: ECF volume ↑; ICF ↔; osmolality ↔.
-- [Tonicity: Shortcut Ujian] Apa yang dimaksud dengan Hypertonic pada Tonicity: Shortcut Ujian? :: ECF volume ↑; ICF volume ↓; osmolality ↑.
-- [Tonicity: Shortcut Ujian] Apa yang dimaksud dengan Hypotonic pada Tonicity: Shortcut Ujian? :: ECF volume ↑; ICF volume ↑; osmolality ↓.
-- [Termoregulasi: Tujuan Utama] Apa yang dimaksud dengan Keseimbangan panas pada Termoregulasi: Tujuan Utama? :: Heat production = heat loss → suhu stabil.
-- [Fever vs Hyperthermia] Jelaskan Fever pada Fever vs Hyperthermia (Fisiologi Cairan Tubuh & Elektrolit). :: Hypothalamic set point meningkat, biasanya dipicu pyrogens melalui mediator seperti prostaglandin E2.
-- [Fever vs Hyperthermia] Jelaskan Hyperthermia pada Fever vs Hyperthermia (Fisiologi Cairan Tubuh & Elektrolit). :: Set point tidak meningkat; produksi/masuknya panas melebihi kemampuan heat loss.
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Homeostasis pada Fisiologi Cairan Tubuh & Elektrolit? :: Dynamic regulation dalam physiological range
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Negative feedback pada Fisiologi Cairan Tubuh & Elektrolit? :: Melawan perubahan awal
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Positive feedback pada Fisiologi Cairan Tubuh & Elektrolit? :: Memperkuat perubahan sampai endpoint
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Feedforward pada Fisiologi Cairan Tubuh & Elektrolit? :: Anticipatory response
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Allostasis pada Fisiologi Cairan Tubuh & Elektrolit? :: Stability through change
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan ICF pada Fisiologi Cairan Tubuh & Elektrolit? :: 2/3 TBW
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan ECF pada Fisiologi Cairan Tubuh & Elektrolit? :: 1/3 TBW
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Plasma pada Fisiologi Cairan Tubuh & Elektrolit? :: 1/4 ECF
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Interstitial pada Fisiologi Cairan Tubuh & Elektrolit? :: 3/4 ECF
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Osmolarity pada Fisiologi Cairan Tubuh & Elektrolit? :: Semua osmotically active particles per liter
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Tonicity pada Fisiologi Cairan Tubuh & Elektrolit? :: Efek effective osmoles terhadap cell volume
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang perlu diingat tentang 0.9% NaCl pada Fisiologi Cairan Tubuh & Elektrolit? :: ECF expansion, ICF relatif tetap
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang perlu diingat tentang Hypotonic pada Fisiologi Cairan Tubuh & Elektrolit? :: Air masuk sel
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang perlu diingat tentang Hypertonic pada Fisiologi Cairan Tubuh & Elektrolit? :: Air keluar sel
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang perlu diketahui tentang Heat loss pada Fisiologi Cairan Tubuh & Elektrolit? :: Radiation, conduction, convection, evaporation
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Sweat gland pada Fisiologi Cairan Tubuh & Elektrolit? :: Sympathetic cholinergic
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Fever pada Fisiologi Cairan Tubuh & Elektrolit? :: Set point naik
-- [Fisiologi Cairan Tubuh & Elektrolit] Apa yang dimaksud dengan Hyperthermia pada Fisiologi Cairan Tubuh & Elektrolit? :: Set point tidak naik
-- [Total Body Water (TBW)] Sebutkan nilai pendekatan pada Total Body Water. :: • Adult male muda: sekitar 60% berat badan
-  • Adult female: rata-rata lebih rendah, sering sekitar 50–55%
-  • Bayi: persentase lebih tinggi
-  • Obesitas dan usia lanjut: persentase TBW cenderung lebih rendah karena jaringan adiposa mengandung lebih sedikit air
-- [Komposisi Ion ICF dan ECF] Sebutkan hal-hal penting tentang ECF dominan pada Komposisi Ion ICF dan ECF (Fisiologi Cairan Tubuh & Elektrolit). :: • Na+
-  • Cl−
-  • HCO3−
-- [Komposisi Ion ICF dan ECF] Sebutkan hal-hal penting tentang ICF dominan pada Komposisi Ion ICF dan ECF (Fisiologi Cairan Tubuh & Elektrolit). :: • K+
-  • Mg2+
-  • Phosphate
-  • Protein bermuatan negatif
-- [Perpindahan Cairan Plasma–Interstitium] Sebutkan konsep utama pada Perpindahan Cairan Plasma–Interstitium. :: • Capillary hydrostatic pressure mendorong cairan keluar kapiler
-  • Plasma colloid osmotic/oncotic pressure menarik air ke arah plasma
-  • Interstitial hydrostatic dan oncotic pressures ikut memodulasi arah filtrasi
-  • Lymphatic drainage mengembalikan excess interstitial fluid dan protein ke sirkulasi
-- [Tekanan Onkotik] Sebutkan contoh penyebab pada Tekanan Onkotik (Fisiologi Cairan Tubuh & Elektrolit). :: • Gangguan sintesis albumin
-  • Kehilangan protein melalui ginjal
-  • Malnutrisi berat
-- [Dehidrasi dan Perdarahan] Sebutkan hal-hal penting tentang Respons kompensasi pada Dehidrasi dan Perdarahan (Fisiologi Cairan Tubuh & Elektrolit). :: • Simpatis ↑
-  • Heart rate ↑
-  • Vasoconstriction ↑
-  • RAAS ↑
-  • ADH ↑
-  • Rasa haus ↑
-- [Produksi Panas] Sebutkan sumber panas utama pada Produksi Panas (Fisiologi Cairan Tubuh & Elektrolit). :: • Basal metabolism
-  • Aktivitas otot
-  • Shivering
-  • Efek hormon, terutama thyroid hormone
-  • Aktivitas simpatis/catecholamine
-  • Thermic effect of food
-- [Pola Hitungan Kompartemen Cairan] Sebutkan urutan atau langkah pada Pola Hitungan Kompartemen Cairan? :: • Tentukan berat badan
-  • Tentukan asumsi TBW yang sesuai soal
-  • ICF = 2/3 TBW
-  • ECF = 1/3 TBW
-  • Plasma = 1/4 ECF
-  • Interstitial = 3/4 ECF
-- [Effective vs Ineffective Osmoles] Apa poin high-yield (pearl) tentang Effective vs Ineffective Osmoles? :: Hyperosmotic tidak selalu identik dengan hypertonic.
-- [Respons terhadap Panas] Apa poin high-yield (pearl) tentang Respons terhadap Panas? :: Simpatis tidak selalu adrenergik; innervasi kelenjar keringat adalah contoh penting sympathetic cholinergic.
+- [Kompartemen] Berapa persen berat badan total cairan tubuh pria? :: Sekitar 60% (pria 70 kg: 42 L).
+- [Kompartemen] Bagaimana pembagian cairan intrasel dan ekstrasel? :: Intrasel 2/3, ekstrasel 1/3 dari total cairan tubuh.
+- [Kompartemen] Berapa volume plasma pria dengan berat 70 kg? :: Sekitar 3,5 L (seperempat ECF).
+- [Kompartemen] Zat apa untuk mengukur total cairan tubuh? :: Deuterium oksida (air berat).
+- [Kompartemen] Zat apa untuk mengukur cairan ekstrasel dan plasma? :: Inulin untuk ECF; Evans blue untuk plasma.
+- [Kompartemen] Apa kation utama cairan ekstrasel dan intrasel? :: Ekstrasel Na+; intrasel K+.
+- [Tonisitas] Apa beda osmolaritas dengan tonisitas suatu larutan? :: Osmolaritas menghitung semua partikel; tonisitas hanya osmol yang efektif.
+- [Tonisitas] Kompartemen mana bertambah setelah infus NaCl isotonik? :: Hanya ekstrasel: seperempat plasma, tiga perempat interstisial.
+- [Tonisitas] Apa efek infus NaCl hipertonik pada kompartemen? :: ECF bertambah dan ICF berkurang.
+- [Tonisitas] Apa efek minum air bebas berlebihan? :: Volume ICF dan ECF naik, osmolalitas turun.
+- [Edema] Sebutkan empat mekanisme besar terjadinya edema. :: Tekanan hidrostatik naik, onkotik turun, permeabilitas naik, limfe terganggu.
+- [Edema] Mengapa hipoalbuminemia dapat menyebabkan edema tubuh? :: Tekanan onkotik plasma turun sehingga cairan tertahan di interstisium.
+- [Termoregulasi] Apa saja mekanisme tubuh kehilangan panas? :: Radiasi, konduksi, konveksi, evaporasi.
+- [Termoregulasi] Serabut apa yang merangsang kelenjar keringat ekrin? :: Simpatis kolinergik.
+- [Termoregulasi] Apa beda demam dengan hipertermia biasa? :: Demam: set point naik; hipertermia: set point tetap.
+- [Natrium] Apa rangsang utama untuk sekresi hormon ADH? :: Kenaikan osmolalitas plasma.
+- [Natrium] Apa pola laboratorium khas pada SIADH? :: Osmolalitas dan natrium plasma rendah akibat retensi air.
+- [Natrium] Apa arti hipernatremia bagi keseimbangan air? :: Defisit air relatif terhadap natrium.
+- [Natrium] Apa efek aldosteron pada natrium dan kalium? :: Reabsorpsi Na+ naik dan sekresi K+ naik.
+- [Natrium] Kapan atrial natriuretic peptide dilepaskan jantung? :: Saat atrium teregang oleh volume darah berlebih.
+- [Kalium dan kalsium] Sebutkan hal yang mendorong kalium masuk sel. :: Insulin, stimulasi beta-2, dan alkalosis.
+- [Kalium dan kalsium] Mengapa ketoasidosis diabetik bisa disertai hiperkalemia? :: Defisiensi insulin dan asidosis menggeser K+ keluar sel.
+- [Kalium dan kalsium] Apa bentuk kalsium plasma yang aktif fisiologis? :: Kalsium terionisasi.
+- [Kalium dan kalsium] Mengapa alkalosis akut dapat memicu gejala tetani? :: Pengikatan Ca2+ ke albumin naik sehingga Ca2+ ion turun.
+- [Kalium dan kalsium] Apa efek PTH pada kalsium dan fosfat? :: Kalsium plasma naik; fosfat turun karena diekskresi.
+- [Kalium dan kalsium] Apa hubungan magnesium rendah dengan kalsium rendah? :: Sekresi dan kerja PTH terganggu.

@@ -400,6 +400,10 @@ Lab pattern:
 - Transferrin saturation meningkat.
 - Ferritin meningkat.
 
+```visual
+{"jenis":"pasangan","judul":"Cocokkan penyakit resesif dengan gangguannya","pasangan":[{"a":"Fenilketonuria","b":"Fenilalanin hidroksilase"},{"a":"Wilson","b":"Penumpukan tembaga"},{"a":"Tay-Sachs","b":"Heksosaminidase A"},{"a":"Cystic fibrosis","b":"Kanal klorida CFTR"},{"a":"Galaktosemia klasik","b":"Enzim GALT"}]}
+```
+
 ## Penetrance vs Expressivity
 
 Penetrance:
@@ -529,6 +533,10 @@ Autosomal recessive:
 - Consanguinity merupakan clue.
 - Contoh: cystic fibrosis, PKU, Tay–Sachs, Wilson, classic galactosemia, 21-hydroxylase deficiency.
 
+```visual
+{"jenis":"banding","judul":"Dominan atau resesif","panel":[{"judul":"Autosomal dominan","nilai":["Tiap generasi","50% bila satu orang tua sakit","Tidak berpengaruh khusus"],"nada":"warn"},{"judul":"Autosomal resesif","nilai":["Sering pada saudara sekandung","25% bila kedua orang tua pembawa","Menaikkan risiko"],"nada":"info"}],"baris":["Kemunculan","Risiko anak","Konsanguinitas"]}
+```
+
 ## Pendekatan Soal Pedigree Step-by-Step
 
 1. Apakah laki-laki dan perempuan sama-sama terkena?
@@ -538,6 +546,40 @@ Autosomal recessive:
 5. Apakah consanguinity disebutkan?
 6. Apakah penyakit muncul di setiap generasi?
 7. Pertimbangkan penetrance tidak lengkap, de novo variant, atau small pedigree sebelum membuat kesimpulan absolut.
+
+## Memory Map
+
+**Autosomal dominant**: “Vertical + 50% + one allele” → Marfan, Achondroplasia, Huntington, NF1, ADPKD.
+
+**Autosomal recessive**: “Horizontal + 25% + two alleles” → CF, PKU, Tay–Sachs, Wilson, Galactosemia, CAH.
+
+Probability shortcuts:
+
+- Aa × aa → 1/2 affected.
+- Aa × Aa → 1/4 affected, 1/2 carrier, 1/4 non-carrier.
+- Unaffected offspring of Aa × Aa → 2/3 carrier.
+
+## Tambahan: Penyakit Lain yang Muncul di Soal
+
+**Autosomal dominan**
+
+- **Kardiomiopati hipertrofik** familial (penyebab sesak dan hampir pingsan saat olahraga).
+- **Poliposis adenomatosa familial** (APC): risiko kanker kolorektal sangat tinggi.
+- **MEN2B** (RET): karsinoma tiroid medular dan neuroma mukosa.
+- **HHT** (telangiektasia herediter): epistaksis berulang; AVM paru dapat menyebabkan emboli paradoks.
+- **Retinoblastoma** herediter (RB1): sering bilateral; tumor muncul setelah salinan kedua hilang.
+- **Sklerosis tuberosa**, **sferositosis herediter**, **angioedema herediter** (kurang inhibitor C1 → bradikinin naik), **osteokondroma multipel**.
+
+**Autosomal resesif**
+
+- **Ataksia-telangiektasia** (ATM), **alkaptonuria** (homogentisat dioksigenase; urine menggelap), **sistinuria** (batu sistin), **albinisme okulokutan**.
+- **Homosistinuria** (sistationin beta-sintase): mirip Marfan tetapi trombosis.
+- **Atrofi otot spinal** (bayi hipotonik) dan **von Gierke** (glukosa-6-fosfatase: hepatomegali, hipoglikemia puasa).
+- **PKU maternal**: fenilalanin tinggi pada ibu merusak janin walaupun janin tidak sakit PKU.
+
+```visual
+{"jenis":"pasangan","judul":"Cocokkan penyakit dominan dengan kuncinya","pasangan":[{"a":"Marfan","b":"Fibrilin-1"},{"a":"Akondroplasia","b":"Reseptor FGFR3"},{"a":"Huntington","b":"Pengulangan CAG"},{"a":"Neurofibromatosis tipe 1","b":"Bercak cafe au lait"},{"a":"Hiperkolesterolemia familial","b":"Reseptor LDL"}]}
+```
 
 ## High-Yield Traps {highyield}
 
@@ -557,18 +599,6 @@ Autosomal recessive:
 - Wilson = ATP7B + copper accumulation + Kayser–Fleischer.
 - CAH 21-hydroxylase = AR + 17-OHP ↑ + androgen ↑ ± salt wasting.
 
-## Memory Map
-
-**Autosomal dominant**: “Vertical + 50% + one allele” → Marfan, Achondroplasia, Huntington, NF1, ADPKD.
-
-**Autosomal recessive**: “Horizontal + 25% + two alleles” → CF, PKU, Tay–Sachs, Wilson, Galactosemia, CAH.
-
-Probability shortcuts:
-
-- Aa × aa → 1/2 affected.
-- Aa × Aa → 1/4 affected, 1/2 carrier, 1/4 non-carrier.
-- Unaffected offspring of Aa × Aa → 2/3 carrier.
-
 ## Ringkasan 30 Detik {highyield}
 
 - Autosomal dominant membutuhkan satu pathogenic allele dan biasanya menunjukkan vertical transmission; laki-laki serta perempuan terkena dengan peluang serupa, dan father-to-son transmission dapat terjadi.
@@ -581,65 +611,21 @@ Probability shortcuts:
 
 ## Flashcard {kartu}
 
-- [Anticipation] Apa yang dimaksud dengan Huntington pada Anticipation (Penyakit Genetik Autosomal (Dominan & Resesif))? :: CAG repeat, paternal anticipation menonjol.
-- [Anticipation] Apa yang dimaksud dengan Myotonic dystrophy pada Anticipation (Penyakit Genetik Autosomal (Dominan & Resesif))? :: CTG repeat, anticipation juga penting.
-- [Risk Calculation — Autosomal Dominant] Apa yang dimaksud dengan Kasus klasik pada Risk Calculation — Autosomal Dominant? :: Affected heterozygote (Aa) × unaffected (aa)
-- [Penyakit Genetik Autosomal (Dominan & Resesif)] Apa yang dimaksud dengan Huntington pada Penyakit Genetik Autosomal (Dominan & Resesif)? :: CAG repeat + AD + anticipation
-- [Penyakit Genetik Autosomal (Dominan & Resesif)] Apa yang dimaksud dengan Achondroplasia pada Penyakit Genetik Autosomal (Dominan & Resesif)? :: FGFR3 gain-of-function + AD + advanced paternal age
-- [Penyakit Genetik Autosomal (Dominan & Resesif)] Apa yang dimaksud dengan Marfan pada Penyakit Genetik Autosomal (Dominan & Resesif)? :: FBN1 + aortic root disease + ectopia lentis superotemporal
-- [Penyakit Genetik Autosomal (Dominan & Resesif)] Apa yang dimaksud dengan NF1 pada Penyakit Genetik Autosomal (Dominan & Resesif)? :: Chromosome 17 + neurofibromin/RAS + café-au-lait + neurofibromas
-- [Penyakit Genetik Autosomal (Dominan & Resesif)] Apa yang dimaksud dengan PKU pada Penyakit Genetik Autosomal (Dominan & Resesif)? :: PAH + AR + phenylalanine ↑
-- [Penyakit Genetik Autosomal (Dominan & Resesif)] Apa yang dimaksud dengan Tay–Sachs pada Penyakit Genetik Autosomal (Dominan & Resesif)? :: HEXA + cherry-red spot TANPA hepatosplenomegaly
-- [Penyakit Genetik Autosomal (Dominan & Resesif)] Apa yang dimaksud dengan Wilson pada Penyakit Genetik Autosomal (Dominan & Resesif)? :: ATP7B + copper accumulation + Kayser–Fleischer
-- [Penyakit Genetik Autosomal (Dominan & Resesif)] Apa yang dimaksud dengan CAH 21-hydroxylase pada Penyakit Genetik Autosomal (Dominan & Resesif)? :: AR + 17-OHP ↑ + androgen ↑ ± salt wasting
-- [Penyakit Genetik Autosomal (Dominan & Resesif)] Apa yang perlu diketahui tentang AD high-yield pada Penyakit Genetik Autosomal (Dominan & Resesif)? :: Marfan–FBN1, achondroplasia–FGFR3, Huntington–HTT CAG, NF1, ADPKD
-- [Penyakit Genetik Autosomal (Dominan & Resesif)] Apa yang perlu diketahui tentang AR high-yield pada Penyakit Genetik Autosomal (Dominan & Resesif)? :: CF–CFTR, PKU–PAH, Tay–Sachs–HEXA, Wilson–ATP7B, GALT deficiency, 21-hydroxylase deficiency
-- [Cara Membaca Pedigree Autosomal Dominant] Sebutkan petunjuk klasik pada Penyakit Genetik Autosomal (Dominan & Resesif). :: • Penyakit muncul di hampir setiap generasi
-  • Individu terkena biasanya memiliki salah satu orang tua yang terkena
-  • Affected male dapat menurunkan penyakit kepada anak laki-laki
-  • Affected heterozygous parent × unaffected parent sering menghasilkan sekitar 50% affected offspring dalam populasi besar
-- [Marfan Syndrome] Sebutkan manifestasi high-yield pada Marfan Syndrome (Penyakit Genetik Autosomal (Dominan & Resesif)). :: • Tall stature, long limbs, arachnodactyly
-  • Pectus deformity dan scoliosis dapat terjadi
-  • Aortic root dilatation → risiko aneurysm/dissection
-  • Mitral valve prolapse dapat terjadi
-  • Ectopia lentis klasiknya superotemporal
-- [Neurofibromatosis Type 1] Sebutkan manifestasi klasik pada Neurofibromatosis Type 1. :: • Café-au-lait macules
-  • Axillary/inguinal freckling
-  • Multiple neurofibromas
-  • Plexiform neurofibroma
-  • Lisch nodules pada iris
-  • Risiko optic pathway glioma dan malignancy tertentu meningkat
-- [Compound Heterozygosity dan Pseudodominance] Sebutkan hal-hal penting tentang Compound heterozygote pada Compound Heterozygosity dan Pseudodominance (Penyakit Genetik Autosomal (Dominan & Resesif)). :: • Individu memiliki dua pathogenic variants yang berbeda pada gen yang sama, satu dari masing-masing orang tua
-  • Secara fungsional tetap merupakan penyakit recessive karena kedua copy gen terganggu
-- [Cystic Fibrosis] Sebutkan fungsi CFTR pada Cystic Fibrosis (Penyakit Genetik Autosomal (Dominan & Resesif)). :: • Chloride channel pada epitel
-  • Gangguan transport Cl− dan air menghasilkan secretions yang lebih kental pada berbagai organ
-- [Phenylketonuria (PKU)] Sebutkan manifestasi tanpa terapi pada Phenylketonuria (Penyakit Genetik Autosomal (Dominan & Resesif)). :: • Intellectual disability
-  • Seizure
-  • Eczema
-  • Musty/mousy odor
-  • Hypopigmentation dapat terjadi
-- [Phenylketonuria (PKU)] Sebutkan terapi konsep pada Phenylketonuria (Penyakit Genetik Autosomal (Dominan & Resesif)). :: • Restrict phenylalanine
-  • Supplement tyrosine
-  • Beberapa pasien responsif terhadap BH4 (tetrahydrobiopterin)
-- [Wilson Disease] Sebutkan laboratorium klasik pada Wilson Disease (Penyakit Genetik Autosomal (Dominan & Resesif)). :: • Ceruloplasmin sering rendah
-  • Urinary copper meningkat
-  • Hepatic copper meningkat
-- [Locus Heterogeneity vs Allelic Heterogeneity] Sebutkan hal-hal penting tentang Locus heterogeneity pada Locus Heterogeneity vs Allelic Heterogeneity (Penyakit Genetik Autosomal (Dominan & Resesif)). :: • Mutasi pada gen berbeda dapat menghasilkan phenotype yang mirip
-  • Contoh konsep: hereditary hearing loss dapat disebabkan banyak gen berbeda
-- [Locus Heterogeneity vs Allelic Heterogeneity] Sebutkan hal-hal penting tentang Allelic heterogeneity pada Locus Heterogeneity vs Allelic Heterogeneity (Penyakit Genetik Autosomal (Dominan & Resesif)). :: • Varian berbeda dalam satu gen dapat menyebabkan phenotype yang sama atau spektrum phenotype berbeda
-  • CFTR memiliki sangat banyak pathogenic variants dengan dampak klinis berbeda
-- [Autosomal Dominant vs Autosomal Recessive — Rapid Comparison] Sebutkan hal-hal penting tentang Autosomal recessive pada Autosomal Dominant vs Autosomal Recessive — Rapid Comparison (Penyakit Genetik Autosomal (Dominan & Resesif)). :: • Dua pathogenic alleles diperlukan
-  • Sering horizontal pattern
-  • Orang tua affected child sering carrier dan tampak sehat
-  • Aa × Aa → 25% affected
-  • Consanguinity merupakan clue
-  • Contoh: cystic fibrosis, PKU, Tay–Sachs, Wilson, classic galactosemia, 21-hydroxylase deficiency
-- [Big Picture] Apa poin high-yield (pearl) tentang Penyakit Genetik Autosomal (Dominan & Resesif)? :: AD biasanya tampak vertikal antar-generasi. AR sering tampak horizontal pada saudara kandung dengan orang tua tidak terkena. Father-to-son transmission dapat terjadi pada penyakit autosomal; ini membantu membedakan dari X-linked inheritance.
-- [Cara Membaca Pedigree Autosomal Dominant] Apa jebakan yang sering muncul pada soal tentang Penyakit Genetik Autosomal (Dominan & Resesif)? :: Pedigree kecil dapat tampak “skip generation” hanya karena kebetulan statistik. Reduced penetrance dapat benar-benar membuat individu membawa varian tetapi tidak menunjukkan fenotipe. De novo mutation dapat menyebabkan anak terkena walau kedua orang tua klinis normal.
-- [Marfan Syndrome] Apa jebakan yang sering muncul pada soal tentang Marfan Syndrome (Penyakit Genetik Autosomal (Dominan & Resesif))? :: Penyebab mortalitas utama yang harus diingat adalah komplikasi aorta. Marfan berbeda dari homocystinuria: pada homocystinuria lens displacement klasiknya inferonasal dan terdapat risiko thrombosis.
-- [Achondroplasia] Apa poin high-yield (pearl) tentang Achondroplasia (Penyakit Genetik Autosomal (Dominan & Resesif))? :: Banyak kasus berasal dari de novo mutation. Risiko de novo meningkat dengan advanced paternal age. Homozygous achondroplasia biasanya jauh lebih berat dan sering lethal.
-- [Autosomal Dominant Polycystic Kidney Disease (ADPKD)] Apa jebakan yang sering muncul pada soal tentang Autosomal Dominant Polycystic Kidney Disease? :: ADPKD biasanya muncul lebih lambat daripada autosomal recessive polycystic kidney disease yang klasik pada anak.
-- [Osteogenesis Imperfecta — Konsep Dominant-Negative] Apa poin high-yield (pearl) tentang Osteogenesis Imperfecta — Konsep Dominant-Negative? :: Quantitative collagen defect sering lebih ringan dibanding dominant-negative qualitative defect yang mengganggu triple helix.
-- [Thalassemia — Konsep Autosomal Recessive] Apa jebakan yang sering muncul pada soal tentang Thalassemia — Konsep Autosomal Recessive? :: Thalassemia = quantitative globin synthesis defect. Sickle cell = qualitative structural hemoglobin variant.
-- [Classic Galactosemia] Apa jebakan yang sering muncul pada soal tentang Classic Galactosemia (Penyakit Genetik Autosomal (Dominan & Resesif))? :: Galactokinase deficiency juga dapat menyebabkan cataract, tetapi biasanya tanpa severe liver disease seperti classic galactosemia.
-- [Penetrance vs Expressivity] Apa poin high-yield (pearl) tentang Penetrance vs Expressivity? :: Penetrance = apakah phenotype muncul atau tidak. Expressivity = seberapa berat/bagaimana phenotype muncul.
+- [Pola pewarisan] Berapa risiko anak dari penderita autosomal dominan? :: 50% tiap kehamilan (penderita heterozigot).
+- [Pola pewarisan] Berapa risiko anak sakit dari dua pembawa resesif? :: 25% tiap kehamilan.
+- [Pola pewarisan] Pewarisan apa yang tersingkir bila ayah-ke-anak laki? :: Pewarisan terkait kromosom X.
+- [Autosomal dominan] Gen apa yang bermutasi pada sindrom Marfan? :: FBN1 (fibrilin-1).
+- [Autosomal dominan] Gen apa yang bermutasi pada penyakit akondroplasia? :: FGFR3 (gain-of-function).
+- [Autosomal dominan] Pengulangan apa yang menjadi penyebab penyakit Huntington? :: CAG pada gen HTT.
+- [Autosomal dominan] Apa yang dimaksud dengan antisipasi pada genetika? :: Gejala makin dini atau berat antargenerasi.
+- [Autosomal dominan] Gen apa yang terkait familial adenomatous polyposis? :: Gen penekan tumor APC.
+- [Autosomal dominan] Reseptor apa yang cacat pada hiperkolesterolemia familial? :: Reseptor LDL.
+- [Autosomal dominan] Apa mekanisme dasar angioedema herediter pada pasien? :: Kurang inhibitor C1, bradikinin meningkat.
+- [Autosomal resesif] Gen apa yang cacat pada fibrosis kistik? :: CFTR.
+- [Autosomal resesif] Enzim apa yang kurang pada penyakit fenilketonuria? :: Fenilalanin hidroksilase.
+- [Autosomal resesif] Enzim apa yang kurang pada penyakit Tay-Sachs? :: Heksosaminidase A.
+- [Autosomal resesif] Enzim apa yang kurang pada galaktosemia klasik? :: GALT.
+- [Autosomal resesif] Gen apa yang cacat pada penyakit Wilson? :: ATP7B (penumpukan tembaga).
+- [Autosomal resesif] Gen apa tersering pada hiperplasia adrenal kongenital? :: CYP21A2 (21-hidroksilase).
+- [Autosomal resesif] Enzim apa yang kurang pada penyakit alkaptonuria? :: Homogentisat 1,2-dioksigenase.
+- [Autosomal resesif] Mutasi gen apa yang menyebabkan anemia sel sabit? :: HBB (hemoglobin S).

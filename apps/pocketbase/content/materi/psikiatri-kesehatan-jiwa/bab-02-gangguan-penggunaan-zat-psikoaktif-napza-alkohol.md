@@ -11,20 +11,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - Menyusun prinsip tatalaksana acute stabilization, withdrawal management, terapi jangka panjang, psikososial, dan harm reduction.
 - Membedakan terapi farmakologis yang memiliki bukti kuat untuk alcohol use disorder (AUD), opioid use disorder (OUD), dan keterbatasan terapi obat pada stimulant/cannabis use disorder.
 
-## High-Yield Core: Jangan Mulai dari “Zat Apa?” Saja {highyield}
-
-Gangguan penggunaan zat bukan sekadar “pernah memakai” atau “memakai setiap hari”. Diagnosis klinis berfokus pada pola penggunaan yang menyebabkan gangguan kontrol, meningkatnya prioritas penggunaan dibanding aktivitas lain, konsekuensi berbahaya, dan/atau adaptasi fisiologis seperti toleransi dan withdrawal.
-
-Kunci ujian:
-
-- INTOXICATION = efek akut zat saat kadar/efek farmakologis masih dominan.
-- WITHDRAWAL = gejala setelah penggunaan berat/berulang dihentikan atau diturunkan.
-- TOLERANCE = membutuhkan paparan lebih besar untuk efek yang sama atau efek menurun pada dosis yang sama.
-- CRAVING = dorongan kuat untuk menggunakan zat.
-- PHYSICAL DEPENDENCE ≠ selalu ADDICTION. Adaptasi fisiologis dapat terjadi pada penggunaan terapi yang sah; gangguan penggunaan zat memerlukan pola perilaku/konsekuensi klinis yang lebih luas.
-- MULTIPLE SUBSTANCE USE sangat umum; jangan berhenti setelah menemukan satu zat.
-- Setiap pasien dengan perubahan mental akut harus dievaluasi untuk hipoglikemia, hipoksia, trauma, infeksi, gangguan metabolik, dan penyebab organik lain—jangan otomatis menganggap “karena narkoba”.
-
 ## Spektrum Diagnosis: dari Use Sampai Dependence
 
 ICD-11 menempatkan disorders due to substance use sebagai kelompok gangguan yang muncul akibat penggunaan tunggal atau berulang zat psikoaktif, termasuk beberapa obat. Secara klinis, pikirkan spektrum berikut:
@@ -174,6 +160,10 @@ Prinsip tatalaksana:
 
 **Wernicke encephalopathy**: pikirkan confusion/altered mental state, gait/ataxia, dan ocular abnormalities, tetapi triad lengkap tidak selalu ada. Treat early bila dicurigai karena keterlambatan dapat menyebabkan defisit menetap/Korsakoff syndrome.
 
+```visual
+{"jenis":"alur","judul":"Putus alkohol","langkah":[{"t":"Tremor, gelisah, berkeringat","d":"Beberapa jam","nada":"info"},{"t":"Halusinasi","nada":"warn"},{"t":"Kejang","d":"Sekitar 1–2 hari","nada":"bad"},{"t":"Delirium tremens","d":"Sekitar 2–4 hari, mengancam nyawa","nada":"bad"}]}
+```
+
 ## Alcohol Use Disorder — Long-Term Management
 
 Terapi terbaik biasanya multimodal:
@@ -216,6 +206,9 @@ Setelah respons awal:
 - nilai co-ingestion, aspiration, pulmonary edema, trauma, hypoglycemia;
 - berikan overdose education dan akses naloxone take-home bila tersedia.
 
+> [!warning] Overdosis opioid
+> - Dukung napas lebih dulu dan berikan nalokson; pantau karena efek nalokson lebih pendek daripada banyak opioid
+
 ## Opioid Withdrawal vs Overdose
 
 ### Opioid Overdose
@@ -224,6 +217,10 @@ Setelah respons awal:
 - Respiratory depression.
 - Miosis sering ada.
 - Risiko kematian terutama karena hipoventilasi/hipoksia.
+
+```visual
+{"jenis":"pasangan","judul":"Intoksikasi dan putus zat","pasangan":[{"a":"Intoksikasi opioid","b":"Pupil kecil dan napas lambat"},{"a":"Putus opioid","b":"Diare, merinding, pupil melebar"},{"a":"Intoksikasi stimulan","b":"Takikardia, hipertensi, gelisah"},{"a":"Putus alkohol berat","b":"Kejang dan delirium"}]}
+```
 
 ## Opioid Withdrawal
 
@@ -392,48 +389,6 @@ Urine drug screen memiliki keterbatasan: detection window, false positive/negati
 - Pregnancy dengan intoxication/withdrawal berat.
 - Suicidal intent/attempt atau severe psychosis.
 
-## Jebakan Soal & Clinical Pearls {highyield}
-
-1. “Pasien opioid overdose sangat mengantuk dan RR 5/menit.”
-
-- → Ventilation/oxygenation + naloxone; jangan fokus hanya pada GCS.
-
-1. “Pasien OUD selesai detox, lalu dipulangkan tanpa terapi lanjutan.”
-
-- → Risiko relapse/overdose tinggi; withdrawal management saja bukan definitive treatment.
-
-1. “Pasien alkoholik bingung, ataxia, nystagmus.”
-
-- → Curiga Wernicke encephalopathy; berikan thiamine segera.
-
-1. “Pasien alkohol withdrawal tremor + tachycardia lalu kejang.”
-
-- → Severe withdrawal; benzodiazepine-based treatment dan monitored setting.
-
-1. “Methamphetamine intoxication, agitasi, hipertermia.”
-
-- → De-escalation + benzodiazepine/GABAergic therapy sesuai setting + aggressive cooling/complication management.
-
-1. “Pengguna benzodiazepin lama mau berhenti hari ini.”
-
-- → Jangan abrupt stop bila physical dependence mungkin; gradual individualized taper.
-
-1. “Urine amphetamine positif berarti gejala pasien pasti karena amphetamine saat ini.”
-
-- → Salah. Toxicology screen harus diinterpretasi bersama klinis dan timing.
-
-1. “Harm reduction membuat pasien terus memakai.”
-
-- → Salah. Tujuannya menurunkan kematian/komplikasi dan menghubungkan pasien ke care.
-
-1. “Toleransi + withdrawal otomatis berarti addiction.”
-
-- → Salah. Keduanya dapat terjadi sebagai adaptasi fisiologis tanpa pola compulsive/problematic use.
-
-1. “Psychotherapy wajib dulu sebelum buprenorphine/methadone.”
-
-- → Salah. Psychosocial care bermanfaat, tetapi tidak boleh menjadi barrier terhadap evidence-based OUD medication.
-
 ## Algoritme Rapid Review
 
 ### Pasien dengan Dugaan Penggunaan Zat
@@ -493,34 +448,69 @@ Relapse prevention + follow-up + harm reduction + family/social support
 - Urine drug screen tidak sama dengan diagnosis intoxication.
 - Harm reduction + long-term treatment + komorbid psychiatric care adalah bagian satu continuum.
 
+## High-Yield Core: Jangan Mulai dari “Zat Apa?” Saja {highyield}
+
+Gangguan penggunaan zat bukan sekadar “pernah memakai” atau “memakai setiap hari”. Diagnosis klinis berfokus pada pola penggunaan yang menyebabkan gangguan kontrol, meningkatnya prioritas penggunaan dibanding aktivitas lain, konsekuensi berbahaya, dan/atau adaptasi fisiologis seperti toleransi dan withdrawal.
+
+Kunci ujian:
+
+- INTOXICATION = efek akut zat saat kadar/efek farmakologis masih dominan.
+- WITHDRAWAL = gejala setelah penggunaan berat/berulang dihentikan atau diturunkan.
+- TOLERANCE = membutuhkan paparan lebih besar untuk efek yang sama atau efek menurun pada dosis yang sama.
+- CRAVING = dorongan kuat untuk menggunakan zat.
+- PHYSICAL DEPENDENCE ≠ selalu ADDICTION. Adaptasi fisiologis dapat terjadi pada penggunaan terapi yang sah; gangguan penggunaan zat memerlukan pola perilaku/konsekuensi klinis yang lebih luas.
+- MULTIPLE SUBSTANCE USE sangat umum; jangan berhenti setelah menemukan satu zat.
+- Setiap pasien dengan perubahan mental akut harus dievaluasi untuk hipoglikemia, hipoksia, trauma, infeksi, gangguan metabolik, dan penyebab organik lain—jangan otomatis menganggap “karena narkoba”.
+
+## Jebakan Soal & Clinical Pearls {highyield}
+
+1. “Pasien opioid overdose sangat mengantuk dan RR 5/menit.”
+
+- → Ventilation/oxygenation + naloxone; jangan fokus hanya pada GCS.
+
+1. “Pasien OUD selesai detox, lalu dipulangkan tanpa terapi lanjutan.”
+
+- → Risiko relapse/overdose tinggi; withdrawal management saja bukan definitive treatment.
+
+1. “Pasien alkoholik bingung, ataxia, nystagmus.”
+
+- → Curiga Wernicke encephalopathy; berikan thiamine segera.
+
+1. “Pasien alkohol withdrawal tremor + tachycardia lalu kejang.”
+
+- → Severe withdrawal; benzodiazepine-based treatment dan monitored setting.
+
+1. “Methamphetamine intoxication, agitasi, hipertermia.”
+
+- → De-escalation + benzodiazepine/GABAergic therapy sesuai setting + aggressive cooling/complication management.
+
+1. “Pengguna benzodiazepin lama mau berhenti hari ini.”
+
+- → Jangan abrupt stop bila physical dependence mungkin; gradual individualized taper.
+
+1. “Urine amphetamine positif berarti gejala pasien pasti karena amphetamine saat ini.”
+
+- → Salah. Toxicology screen harus diinterpretasi bersama klinis dan timing.
+
+1. “Harm reduction membuat pasien terus memakai.”
+
+- → Salah. Tujuannya menurunkan kematian/komplikasi dan menghubungkan pasien ke care.
+
+1. “Toleransi + withdrawal otomatis berarti addiction.”
+
+- → Salah. Keduanya dapat terjadi sebagai adaptasi fisiologis tanpa pola compulsive/problematic use.
+
+1. “Psychotherapy wajib dulu sebelum buprenorphine/methadone.”
+
+- → Salah. Psychosocial care bermanfaat, tetapi tidak boleh menjadi barrier terhadap evidence-based OUD medication.
+
 ## Flashcard {kartu}
 
-- [Alcohol Withdrawal — Wajib Kenal Timeline dan Red Flags] Apa yang dimaksud dengan Wernicke encephalopathy pada Alcohol Withdrawal — Wajib Kenal Timeline dan Red Flags? :: Pikirkan confusion/altered mental state, gait/ataxia, dan ocular abnormalities, tetapi triad lengkap tidak selalu ada. Treat early bila dicurigai karena keterlambatan dapat menyebabkan defisit menetap/Korsakoff syndrome.
-- [↓] Jelaskan Cari emergency toxidrome dalam konteks ↓ (Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol)). :: RESPIRATORY DEPRESSION • SEIZURE • DELIRIUM • HYPERTHERMIA • ARRHYTHMIA • CHEST PAIN • SEVERE AGITATION
-- [↓] Apa yang dimaksud dengan Long-term treatment pada ↓ (Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol))? :: AUD → behavioral ± naltrexone/acamprosate/disulfiram sesuai pasien
-- [Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol)] Apa yang dimaksud dengan INTOXICATION pada Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol)? :: Efek akut zat saat kadar/efek farmakologis masih dominan
-- [Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol)] Apa yang dimaksud dengan WITHDRAWAL pada Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol)? :: Gejala setelah penggunaan berat/berulang dihentikan atau diturunkan
-- [Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol)] Apa yang dimaksud dengan TOLERANCE pada Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol)? :: Membutuhkan paparan lebih besar untuk efek yang sama atau efek menurun pada dosis yang sama
-- [Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol)] Apa yang dimaksud dengan CRAVING pada Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol)? :: Dorongan kuat untuk menggunakan zat
-- [Substance dependence] Sebutkan pola penggunaan yang menetap/berulang dengan kombinasi inti pada Substance dependence (Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol)). :: • Impaired control atas penggunaan
-  • Increasing precedence atau prioritas zat dibanding aktivitas/kewajiban lain
-  • Physiological features seperti tolerance dan withdrawal
-- [Alcohol Withdrawal — Wajib Kenal Timeline dan Red Flags] Sebutkan prinsip tatalaksana pada Alcohol Withdrawal — Wajib Kenal Timeline dan Red Flags. :: • ABC dan koreksi cairan/elektrolit sesuai kebutuhan
-  • Benzodiazepin merupakan terapi utama withdrawal alkohol moderat–berat; regimen symptom-triggered atau fixed-dose dipilih sesuai setting dan kemampuan monitoring
-  • Thiamine untuk pencegahan/tatalaksana Wernicke pada pasien berisiko
-  • Koreksi magnesium, fosfat, glukosa, nutrisi bila abnormal
-  • Jangan mengobati hanya “angka skor”; nilai kondisi klinis keseluruhan dan komorbid
-- [Opioid — Intoxication/Overdose] Sebutkan hal-hal penting tentang Classic opioid toxidrome pada Opioid — Intoxication/Overdose. :: • Depressed level of consciousness
-  • Respiratory depression
-  • Miosis (dapat tidak konsisten pada beberapa situasi)
-  • Bradypnea/apnea
-  • Hypoxia
-  • Hypotension/bradycardia pada kasus berat
-- [Stimulant — Cocaine / Amphetamine / Methamphetamine] Sebutkan hal-hal penting tentang Acute management pada Stimulant — Cocaine / Amphetamine / Methamphetamine (Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol)). :: • ABC, temperature, glucose, ECG dan evaluasi komplikasi sesuai klinis
-  • De-escalation dan low-stimulation environment
-  • Benzodiazepines/GABAergic agents sering menjadi first-line untuk stimulant-induced agitation/hyperadrenergic state sesuai guideline dan setting
-  • Treat hyperthermia aggressively
-  • Chest pain/ischemia dan hypertensive emergency memerlukan tatalaksana emergensi yang spesifik
-- [Withdrawal] Apa poin high-yield (pearl) tentang Withdrawal (Gangguan Penggunaan Zat Psikoaktif (NAPZA, Alkohol))? :: Severity, risiko, dan kebutuhan tatalaksana tidak ditentukan hanya oleh jumlah zat. Frekuensi, pola binge, route of administration, komorbid, kehamilan, usia, fungsi hati/ginjal, dan penggunaan zat lain sangat memengaruhi risiko.
-- [Opioid Use Disorder — Jangan “Detox Saja”] Apa korelasi klinis dari Opioid Use Disorder — Jangan “Detox Saja”? :: “pasien harus benar-benar bersih dulu baru boleh terapi agonis” adalah konsep yang salah. Evidence-based OUD treatment justru menurunkan mortality.
-- [Benzodiazepine/Sedative — Risiko Withdrawal Berat] Apa poin high-yield (pearl) tentang Benzodiazepine/Sedative — Risiko Withdrawal Berat? :: Physical dependence akibat penggunaan benzodiazepin resep jangka panjang tidak identik dengan benzodiazepine use disorder.
+- [Konsep] Apa beda intoksikasi dengan keadaan putus zat (withdrawal)? :: Intoksikasi efek zat; putus zat setelah dihentikan.
+- [Konsep] Apa arti toleransi pada seorang pemakai suatu zat? :: Butuh dosis lebih besar untuk efek sama.
+- [Konsep] Sebutkan ciri utama pada gangguan penggunaan suatu zat. :: Hilang kendali, diprioritaskan, tetap walau merugikan.
+- [Kegawatan] Apa antidotum pada intoksikasi opioid dengan depresi napas? :: Nalokson.
+- [Kegawatan] Bagaimana tanda khas intoksikasi opioid pada seorang pasien? :: Pupil pinpoint, napas lambat, kesadaran turun.
+- [Kegawatan] Obat apa pilihan utama pada putus alkohol yang berat? :: Benzodiazepin.
+- [Kegawatan] Vitamin apa diberikan sebelum glukosa pada peminum alkohol? :: Tiamin (vitamin B1).
+- [Kegawatan] Sebutkan gambaran khas pada keadaan delirium tremens pasien. :: Delirium, tremor, hiperaktivitas otonom, halusinasi.

@@ -16,6 +16,10 @@ Pada disfungsi sistolik, ventrikel gagal menghasilkan SV memadai karena kontrakt
 
 ![DUA RADIOGRAFI TORAKS manusia: siluet jantung membesar pada kardiomiopati dilatasi dibandingkan dengan radiograf referensi normal. Perhatikan cardiothoracic silhouette; ukuran jantung pada foto tidak secara langsung mengukur ejection fraction.](https://lh3.googleusercontent.com/d/1MUUXCj9DQV6JoI7fxMvRl_7x0zsjjPLQ "MBq (CC0). Wikimedia Commons")
 
+```visual
+{"jenis":"kalkulator","judul":"Curah jantung dan fraksi ejeksi","input":[{"k":"e","l":"Volume akhir diastolik","v":130,"u":"mL"},{"k":"s","l":"Volume akhir sistolik","v":60,"u":"mL"},{"k":"h","l":"Denyut jantung","v":75,"u":"x/menit"}],"langkah":[{"k":"sv","l":"Stroke volume","f":"e-s","u":"mL"},{"k":"ef","l":"Fraksi ejeksi","f":"sv/e*100","u":"%"}],"hasil":{"l":"Curah jantung","f":"sv*h/1000","u":"L/menit","catatan":"Fraksi ejeksi normal tidak menyingkirkan gagal jantung."},"contoh":[{"nama":"Jantung melebar dan lemah","nilai":{"e":220,"s":165,"h":100}},{"nama":"Dinding kaku","nilai":{"e":90,"s":35,"h":80}}]}
+```
+
 ## Patofisiologi kongesti paru dan kongesti sistemik
 
 Ventrikel kiri yang bertekanan pengisian tinggi meningkatkan tekanan atrium kiri dan vena pulmonalis. Gradien tekanan hidrostatik kapiler paru dapat menggeser cairan ke interstisium, membuat paru lebih kaku, memperbesar kerja napas dan mengaktifkan reseptor J; ketika cairan masuk alveoli, pertukaran gas memburuk dan muncul edema paru akut. Secara klinis dapat timbul ortopnea, PND, hipoksemia, krepitasi, B-lines pada USG paru, dan opasitas alveolar pada foto toraks. Kongesti paru tidak selalu menandakan kenaikan berat badan besar: redistribusi cepat darah ke sirkulasi pulmonalis pada hipertensi juga dapat mencetuskan edema paru [1,5].
@@ -68,18 +72,6 @@ Pada pasien dispnea tanpa kondisi emergensi, pertimbangkan diagnosis banding COP
 
 ![EKOKARDIOGRAFI pasien kardiomiopati dilatasi dengan regurgitasi mitral berat. Amati ukuran rongga ventrikel dan jet aliran regurgitan pada pencitraan Doppler; diagnosis fenotipe HF membutuhkan nilai EF dan pemeriksaan keseluruhan, bukan citra diam saja.](https://lh3.googleusercontent.com/d/14Tm-zjfBp5p8Rtcu9KNjl36NBqNxPDhC "CardioNetworks ECHOpedia. Wikimedia Commons.jpg)")
 
-## BNP/NT-proBNP: angka, interpretasi dan jebakan {highyield}
-
-Natriuretic peptides meningkat sebagai respons terhadap wall stress jantung. Untuk dugaan HF kronis yang tidak akut, nilai rendah BNP <35 pg/mL atau NT-proBNP <125 pg/mL lazim digunakan untuk membantu menyingkirkan HF dalam algoritme klasik; ESC 2026 menekankan interpretasi yang disesuaikan dengan usia dan konteks. Pada pasien akut/decompensated HF, ambang rule-out umum adalah NT-proBNP <300 pg/mL atau BNP <100 pg/mL. ESC 2026 memberi nilai NT-proBNP rule-in 'HF likely' menurut usia: >450 pg/mL bila <50 tahun, >900 pg/mL umur 50–74, dan >1800 pg/mL bila >74; semua ini merupakan indikator probabilitas, bukan diagnosis terpisah dari klinis/echo [1].
-
-Nilai dapat meningkat pada gagal ginjal, AF, usia lanjut, hipertensi pulmonal, sepsis dan PE; obesitas dapat menurunkan natriuretic peptide sehingga HFpEF pada pasien obesitas dapat 'terlihat normal' secara relatif. BNP dan NT-proBNP memiliki nilai serta farmakokinetik berbeda; ketika memakai sacubitril/valsartan, BNP dapat terpengaruh hambatan neprilisin sedangkan NT-proBNP lebih sering dipakai untuk tren. Satu angka rendah pada pasien sangat dicurigai tidak boleh mengalahkan bukti klinis/echo [1,4].
-
-### Ekokardiografi: apa saja yang harus dibaca selain EF?
-
-TTE menilai LVEF (secara umum Simpson biplane jika layak), LV end-diastolic/systolic volumes, wall thickness, regional wall motion, tekanan pengisian dan diastolic parameters (mitral inflow E/A, e′ tissue Doppler, E/e′), left atrial volume index (LAVI), ukuran/fungsi RV (misalnya TAPSE), tekanan sistolik arteri pulmonalis, penyakit katup serta efusi perikard. EF normal tetapi LA membesar, LVH, E/e′ tinggi dan tanda hipertensi pulmonal dapat mendukung HFpEF bila konsisten dengan gejala. Temuan tidak boleh dipilih satu-satu tanpa konteks ritme, usia, penyakit katup dan kualitas citra [1,4].
-
-Cardiac MRI (CMR) dengan late gadolinium enhancement berguna bila etiologi miokarditis, infiltratif, fibrosis, kardiomiopati noniskemik atau scar pasca infark belum jelas. CT/angiografi/stress imaging dipilih bila CAD dicurigai. Pada amiloidosis jantung, skrining dapat meliputi immunofixation serum/urine dan free light chains serta bone scintigraphy PYP/DPD/HMDP sesuai protokol dan urutan pemeriksaan; jangan langsung menetapkan ATTR hanya dari hipertrofi [1].
-
 ## HFpEF: sindrom nyata, bukan gagal jantung 'ringan'
 
 HFpEF sering berkaitan dengan hipertensi, obesitas, DM, CKD, AF dan penuaan, dengan disfungsi relaksasi, peningkatan stiffness ventrikel, inflamasi mikrovaskular, hipertensi pulmonal dan kadang gangguan kronotropik. Pada istirahat EF tetap ≥50%, tetapi saat aktivitas LV filling pressure naik sehingga timbul sesak. Diagnosis ESC 2026 mensyaratkan gejala/tanda + EF ≥50% yang tidak sebelumnya <50% + bukti objektif kelainan struktur/fungsi konsisten dengan disfungsi diastolik/tekanan pengisian tinggi, didukung biomarker [1].
@@ -95,6 +87,10 @@ Ada dua tujuan terapi yang harus dipisahkan: (1) memperbaiki gejala/kongesti (lo
 HFrEF menurut ESC 2026 (LVEF <50%): (A) RAAS modulator berupa ACE inhibitor atau ARNI (angiotensin receptor–neprilysin inhibitor), dengan ARB bila ACEi/ARNI tidak ditoleransi; (B) beta-blocker yang terbukti untuk HF (mis. bisoprolol, carvedilol atau metoprolol succinate lepas lambat); (C) mineralocorticoid receptor antagonist (MRA steroidal, mis. spironolactone/eplerenone); dan (D) SGLT2 inhibitor (dapagliflozin/empagliflozin). Data pengurangan mortalitas untuk sejumlah kelas paling kokoh pada EF ≤40%; ESC 2026 mengelompokkan EF 41–49 ke HFrEF karena karakteristik dan respons biologis lebih mirip EF rendah, dengan tingkat kekuatan bukti yang harus dipahami [1,3,4].
 
 Strategi terapi modern menekankan memulai berbagai fondasi sedini mungkin pada pasien stabil serta meningkatkan dosis bertahap menurut toleransi, tidak harus menunggu satu kelas mencapai dosis maksimal sebelum memulai lainnya. ACC 2024 menyarankan pendekatan 4 pilar dan up-titration dini dalam sekitar tiga bulan; ESC 2026 mendukung evaluasi peningkatan FMT setiap 1–2 minggu berdasarkan BP, gejala, eGFR, K+ dan status volume. Keputusan dapat berbeda pada pasien rapuh, hipotensi, disfungsi ginjal akut atau syok [1,3].
+
+```visual
+{"jenis":"pasangan","judul":"Fondasi obat gagal jantung EF rendah","pasangan":[{"a":"ARNI atau ACE inhibitor","b":"Menghambat sistem renin angiotensin"},{"a":"Beta-blocker","b":"Meredam katekolamin kronik"},{"a":"MRA","b":"Memblok reseptor mineralokortikoid"},{"a":"SGLT2 inhibitor","b":"Manfaat walau tanpa diabetes"}]}
+```
 
 ## ACEi/ARB/ARNI: mekanisme, transisi dan kewaspadaan
 
@@ -142,6 +138,10 @@ ESC 2026 lebih menggunakan istilah 'decompensated heart failure' (DHF) ketimbang
 
 WARM berarti perfusi perifer relatif adekuat; COLD berarti tanda hipoperfusi (akral dingin, oliguria, hipotensi/mental berubah/laktat tinggi). WET berarti kongesti; DRY berarti tidak ditemukan kongesti jelas. Warm–wet paling sering pada dekompensasi dan umumnya memerlukan decongestion dengan diuretik. Cold–wet menandakan kongesti plus perfusi rendah, sering perlu penanganan intensif, identifikasi syok serta vasoaktif/revaskularisasi bila sesuai. Cold–dry memerlukan penilaian apakah benar kekurangan preload atau justru low output akibat pompa berat; tidak boleh memberi bolus cairan besar tanpa penilaian. Warm–dry biasanya menunjukkan kondisi lebih stabil untuk optimasi terapi [1,5,6].
 
+```visual
+{"jenis":"banding","judul":"Profil hemodinamik gagal jantung akut","panel":[{"judul":"Warm dry","nilai":["Cukup","Tidak","Optimalkan obat oral"],"nada":"good"},{"judul":"Warm wet","nilai":["Cukup","Ya","Diuretik intravena, vasodilator bila tekanan memungkinkan"],"sub":"tersering","nada":"warn"},{"judul":"Cold dry","nilai":["Kurang","Tidak","Nilai volume, hati-hati cairan"],"nada":"info"},{"judul":"Cold wet","nilai":["Kurang","Ya","Inotropik atau vasopresor, rawat intensif"],"nada":"bad"}],"baris":["Perfusi","Kongesti","Arah terapi"]}
+```
+
 ## Tatalaksana 10–30 menit pertama pasien sesak akut
 
 Pasien dengan distress napas, penurunan kesadaran, sianosis, syok, aritmia tidak stabil atau nyeri dada akut: lakukan ABCDE, panggil tim emergensi, monitor EKG/SpO2/BP, akses IV, pemeriksaan gula darah bila sesuai, pemeriksaan tanda kongesti/hipoperfusi, dan identifikasi ACS/PE/diseksi/infection. Oksigen bila hipoksemia; NIV berupa CPAP/BiPAP dapat mengurangi kerja napas pada edema paru kardiogenik dengan distress respirasi dan tanpa kontraindikasi, sedangkan intubasi dipertimbangkan bila ventilasi/oksigenasi gagal, kesadaran buruk atau tidak mampu melindungi jalan napas. Jangan memakai NIV pada pasien yang tidak bisa mempertahankan airway atau hemodinamik sangat tidak stabil tanpa dukungan tenaga ahli [1,5].
@@ -184,29 +184,29 @@ Pada fase awal, kontrol diperlukan dekat sesuai tingkat risiko dan hasil lab; ES
 
 Rujuk ke pusat HF/kardiologi lanjut pada rawat inap berulang, gejala NYHA III–IV menetap, ketidakmampuan mentoleransi FMT akibat hipotensi/renal dysfunction, aritmia ventrikel berat, kebutuhan inotropik atau syok, penurunan berat badan/cachexia dan perburukan fungsi organ. Kaji kelayakan ICD, CRT, perbaikan katup, revaskularisasi, LVAD, transplant dan terapi paliatif sesuai tujuan pasien. Paliatif berarti manajemen gejala dan kualitas hidup yang dapat diberikan bersama terapi aktif, bukan hanya ketika terapi lain dihentikan [1,3].
 
+## BNP/NT-proBNP: angka, interpretasi dan jebakan {highyield}
+
+Natriuretic peptides meningkat sebagai respons terhadap wall stress jantung. Untuk dugaan HF kronis yang tidak akut, nilai rendah BNP <35 pg/mL atau NT-proBNP <125 pg/mL lazim digunakan untuk membantu menyingkirkan HF dalam algoritme klasik; ESC 2026 menekankan interpretasi yang disesuaikan dengan usia dan konteks. Pada pasien akut/decompensated HF, ambang rule-out umum adalah NT-proBNP <300 pg/mL atau BNP <100 pg/mL. ESC 2026 memberi nilai NT-proBNP rule-in 'HF likely' menurut usia: >450 pg/mL bila <50 tahun, >900 pg/mL umur 50–74, dan >1800 pg/mL bila >74; semua ini merupakan indikator probabilitas, bukan diagnosis terpisah dari klinis/echo [1].
+
+Nilai dapat meningkat pada gagal ginjal, AF, usia lanjut, hipertensi pulmonal, sepsis dan PE; obesitas dapat menurunkan natriuretic peptide sehingga HFpEF pada pasien obesitas dapat 'terlihat normal' secara relatif. BNP dan NT-proBNP memiliki nilai serta farmakokinetik berbeda; ketika memakai sacubitril/valsartan, BNP dapat terpengaruh hambatan neprilisin sedangkan NT-proBNP lebih sering dipakai untuk tren. Satu angka rendah pada pasien sangat dicurigai tidak boleh mengalahkan bukti klinis/echo [1,4].
+
+### Ekokardiografi: apa saja yang harus dibaca selain EF?
+
+TTE menilai LVEF (secara umum Simpson biplane jika layak), LV end-diastolic/systolic volumes, wall thickness, regional wall motion, tekanan pengisian dan diastolic parameters (mitral inflow E/A, e′ tissue Doppler, E/e′), left atrial volume index (LAVI), ukuran/fungsi RV (misalnya TAPSE), tekanan sistolik arteri pulmonalis, penyakit katup serta efusi perikard. EF normal tetapi LA membesar, LVH, E/e′ tinggi dan tanda hipertensi pulmonal dapat mendukung HFpEF bila konsisten dengan gejala. Temuan tidak boleh dipilih satu-satu tanpa konteks ritme, usia, penyakit katup dan kualitas citra [1,4].
+
+Cardiac MRI (CMR) dengan late gadolinium enhancement berguna bila etiologi miokarditis, infiltratif, fibrosis, kardiomiopati noniskemik atau scar pasca infark belum jelas. CT/angiografi/stress imaging dipilih bila CAD dicurigai. Pada amiloidosis jantung, skrining dapat meliputi immunofixation serum/urine dan free light chains serta bone scintigraphy PYP/DPD/HMDP sesuai protokol dan urutan pemeriksaan; jangan langsung menetapkan ATTR hanya dari hipertrofi [1].
+
 ## Ringkasan high-yield dan kesalahan yang sering muncul {highyield}
 
 1. HF ialah sindrom klinis akibat kelainan fungsi/struktur jantung, bukan diagnosis tunggal berdasarkan kaki bengkak. 2. Ortopnea/PND lebih khas kongesti paru; edema perifer dan JVP tinggi menunjukkan kongesti sistemik. 3. EF adalah ukuran fungsi sistolik, bukan angka tunggal untuk menilai tekanan pengisian. 4. ESC 2026: HFrEF <50%, HFpEF ≥50% dengan bukti kelainan objektif; HFmrEF ditiadakan. 5. AHA/ACC 2022/PERKI 2023 masih memakai HFrEF ≤40%, HFmrEF 41–49%, HFpEF ≥50%. 6. Stage A–D ≠ NYHA I–IV. 7. BNP/NT-proBNP rendah membantu menyingkirkan tetapi obesity/AF/CKD/usia memengaruhi interpretasi. 8. Echo untuk etiologi, EF, katup, fungsi RV dan tekanan pengisian. 9. ESC 2026 FMT HFrEF: RAAS modulator, beta-blocker, MRA, SGLT2i; HFpEF: MRA + SGLT2i. 10. Loop diuretic meredakan kongesti, bukan pengganti obat prognostik. 11. Decompensated HF: tentukan wet/dry dan warm/cold; syok memerlukan dukungan perfusi. 12. Setelah pulang, pantau gejala, volume, elektrolit/kreatinin serta titrasi regimen.
 
 ## Flashcard {kartu}
 
-- Jelaskan definisi modern gagal jantung (Gagal Jantung Akut & Kronik). :: Gagal jantung (heart failure/HF) ialah sindrom klinis akibat kelainan struktural dan/atau fungsional jantung, yang menyebabkan gejala/tanda akibat penurunan kemampuan mengalirkan darah sesuai kebutuhan atau akibat peningkatan tekanan intrakardiak/pengisian.
-- Jelaskan fisiologi CO, stroke volume, preload, afterload dan kontraktilitas. :: Cardiac output (CO) = heart rate (HR) × stroke volume (SV). Stroke volume dipengaruhi preload, afterload dan kontraktilitas.
-- Jelaskan patofisiologi kongesti paru dan kongesti sistemik. :: Ventrikel kiri yang bertekanan pengisian tinggi meningkatkan tekanan atrium kiri dan vena pulmonalis.
-- Jelaskan etiologi: kelompok penyebab yang harus bisa dibedakan. :: PJK/iskemik: infark atau chronic ischemic cardiomyopathy dapat mengurangi massa miokard yang berkontraksi.
-- Jelaskan PEMBARUAN UTAMA: ESC 2026 mengubah klasifikasi EF. :: ESC 2026 menghapus kategori HFmrEF: HFrEF sekarang berarti LVEF <50% dengan gejala/tanda gagal jantung; HFpEF berarti LVEF ≥50% dengan gejala/tanda plus bukti objektif kelainan struktur/fungsi yang konsisten dengan disfungsi diastolik/peningkatan LV filling pressure, biasanya ditunjang natriuretic peptides.
-- Jelaskan stage A–D berbeda dari NYHA I–IV. :: Stage A (at risk): hipertensi, diabetes, obesitas atau faktor risiko lain TANPA gejala maupun kelainan struktural/biomarker jantung.
-- Jelaskan gejala utama: urutan timbul dan mekanismenya. :: Dyspnea on exertion terjadi akibat tekanan pulmonal meningkat dan rendahnya kapasitas meningkatkan CO saat beraktivitas.
-- Jelaskan pemeriksaan fisik: tanda kongesti vs hipoperfusi. :: KONGESTI: JVP tinggi, hepatojugular reflux positif, krepitasi paru, edema pitting, asites, hepatomegali kongestif, peningkatan berat badan cepat dibanding baseline.
-- Jelaskan diagnosis gagal jantung kronik: langkah awal. :: Mulai dengan anamnesis gejala khas, riwayat PJK/HT/katup, obat, komorbid dan pemeriksaan fisik.
-- Jelaskan HFpEF: sindrom nyata, bukan gagal jantung 'ringan'. :: HFpEF sering berkaitan dengan hipertensi, obesitas, DM, CKD, AF dan penuaan, dengan disfungsi relaksasi, peningkatan stiffness ventrikel, inflamasi mikrovaskular, hipertensi pulmonal dan kadang gangguan kronotropik.
-- Jelaskan MRA: spironolactone, eplerenone dan finerenone (Gagal Jantung Akut & Kronik). :: MRA memblok reseptor mineralokortikoid sehingga mengurangi retensi natrium, fibrosis serta remodeling.
-- Jelaskan SGLT2 inhibitor: bukan hanya obat diabetes. :: Dapagliflozin dan empagliflozin menekan reabsorpsi glukosa/natrium di tubulus proksimal, dengan efek kardiorenal yang melampaui penurunan glukosa.
-- Jelaskan diuretik: kunci decongestion, bukan pengganti FMT. :: Loop diuretic seperti furosemide bekerja pada NKCC2 di thick ascending limb lengkung Henle dan meningkatkan ekskresi NaCl/air.
-- Jelaskan gagal jantung akut dalam terminology terbaru: decompensated HF. :: ESC 2026 lebih menggunakan istilah 'decompensated heart failure' (DHF) ketimbang 'acute heart failure'. DHF mencakup perburukan akut/subakut HF kronik dan presentasi HF baru yang membutuhkan evaluasi/pengobatan segera.
-- Jelaskan profil warm/dry vs warm/wet vs cold/dry vs cold/wet. :: WARM berarti perfusi perifer relatif adekuat; COLD berarti tanda hipoperfusi (akral dingin, oliguria, hipotensi/mental berubah/laktat tinggi). WET berarti kongesti; DRY berarti tidak ditemukan kongesti jelas.
-- Jelaskan tatalaksana 10–30 menit pertama pasien sesak akut. :: Pasien dengan distress napas, penurunan kesadaran, sianosis, syok, aritmia tidak stabil atau nyeri dada akut: lakukan ABCDE, panggil tim emergensi, monitor EKG/SpO2/BP, akses IV, pemeriksaan gula darah bila sesuai, pemeriksaan tanda kongesti/hipoperfusi, dan identifikasi ACS/PE/diseksi/infection.
-- Jelaskan kelebihan cairan, status ginjal, cardiorenal syndrome. :: Pada cardiorenal syndrome, renal dysfunction timbul karena interaksi perfusi rendah, kongesti vena ginjal, neurohormonal activation dan penyakit ginjal yang sudah ada.
-- Jelaskan monitoring DHF dan kriteria kesiapan pulang. :: Pantau frekuensi napas, SpO2 dan kebutuhan oksigen, BP, denyut/ritme, gejala sesak, perfusi akral, mental, output urin, berat badan harian dan natrium/kalium/kreatinin sesuai tingkat keparahan.
-- Jelaskan pencegahan dan perawatan jangka panjang (Gagal Jantung Akut & Kronik). :: Kontrol hipertensi, diabetes, dislipidemia, obesitas, atrial fibrillation, penyakit katup dan CAD sesuai guideline.
-- Jelaskan follow-up dan titrasi terapi setelah rawat. :: Pada fase awal, kontrol diperlukan dekat sesuai tingkat risiko dan hasil lab; ESC 2026 mendorong uptitration FMT tiap 1–2 minggu saat memungkinkan dan terpantau.
+- [Diagnosis] Biomarker apa membantu menyingkirkan diagnosis gagal jantung pasien? :: BNP atau NT-proBNP.
+- [Diagnosis] Berapa ambang NT-proBNP untuk menyingkirkan gagal jantung akut? :: Kurang dari 300 pg/mL.
+- [Diagnosis] Pemeriksaan apa utama untuk menilai fraksi ejeksi jantung? :: Ekokardiografi.
+- [Diagnosis] Sebutkan gejala khas gagal jantung kiri pada pasien. :: Sesak saat aktivitas, ortopnea, PND.
+- [Diagnosis] Sebutkan tanda khas gagal jantung kanan pada pasien. :: JVP meningkat, hepatomegali, edema tungkai.
+- [Terapi] Obat apa meredakan kongesti pada keadaan gagal jantung? :: Diuretik loop (furosemid).
+- [Terapi] Sebutkan empat pilar terapi gagal jantung dengan EF rendah. :: ARNI/ACE-I/ARB, beta-blocker, MRA, SGLT2i.
+- [Terapi] Obat apa dihindari pada gagal jantung dengan EF rendah? :: Verapamil, diltiazem, dan NSAID.

@@ -211,6 +211,10 @@ Jadi probability bahwa unaffected sibling adalah carrier = 2/3.
 > [!highyield] High-yield
 > “Unaffected sibling of an affected child from two carrier parents” → carrier risk 2/3, bukan 1/2.
 
+```visual
+{"jenis":"kalkulator","judul":"Peluang beberapa anak","input":[{"k":"p","l":"Peluang satu anak terkena","v":0.25},{"k":"n","l":"Jumlah anak","v":3}],"langkah":[{"k":"s","l":"Peluang semua tidak terkena","f":"Math.pow(1-p, n)"}],"hasil":{"l":"Peluang minimal satu anak terkena","f":"1-s","catatan":"Tiap kehamilan berdiri sendiri. Angka 1 berarti 100%."},"contoh":[{"nama":"Dominan, 2 anak","nilai":{"p":0.5,"n":2}},{"nama":"Resesif, 4 anak","nilai":{"p":0.25,"n":4}}]}
+```
+
 ## Dihybrid Cross dan Product Rule
 
 Jika dua locus independen, probability genotype gabungan dapat dihitung per locus.
@@ -326,6 +330,10 @@ Dalam penyakit genetik, satu variant dapat menimbulkan manifestasi pada skeleton
 > [!highyield] High-yield
 > - Satu phenotype ← banyak gen = locus heterogeneity.
 > - Satu gen ← banyak variant patogenik = allelic heterogeneity.
+
+```visual
+{"jenis":"pasangan","judul":"Cocokkan istilah","pasangan":[{"a":"Penetrance","b":"Proporsi pembawa genotipe yang menampakkan penyakit"},{"a":"Variable expressivity","b":"Berat gejala berbeda antar penderita"},{"a":"Pleiotropy","b":"Satu gen memengaruhi banyak organ"},{"a":"Locus heterogeneity","b":"Gen berbeda menghasilkan penyakit serupa"},{"a":"Phenocopy","b":"Lingkungan meniru penyakit genetik"}]}
+```
 
 ## Phenocopy
 
@@ -447,26 +455,6 @@ Contoh mekanisme yang akan dipelajari lebih lanjut atau dikenali sebagai pengecu
 
 Namun prinsip allele segregation dan chromosome behavior tetap menjadi fondasi untuk memahami sebagian besar mekanisme tersebut.
 
-## Jebakan Soal High-Yield {highyield}
-
-1. Dominant ≠ common.
-2. Recessive ≠ mild.
-3. Genotype ratio Aa × Aa = 1:2:1.
-4. Phenotype ratio Aa × Aa hanya 3:1 jika complete dominance.
-5. Carrier risk pada unaffected sibling dari carrier × carrier = 2/3.
-6. Setiap pregnancy adalah event independen.
-7. Independent assortment dapat gagal untuk linked genes.
-8. 1% recombination ≈ 1 cM.
-9. Penetrance = apakah phenotype muncul.
-10. Expressivity = seberapa besar/beragam phenotype.
-11. Codominance ≠ incomplete dominance.
-12. AB blood group menunjukkan codominance IA dan IB.
-13. Satu phenotype karena banyak gen = locus heterogeneity.
-14. Banyak variant pada satu gen = allelic heterogeneity.
-15. Proband bukan berarti individu pertama yang sakit dalam silsilah.
-16. De novo dominant disease dapat muncul tanpa family history.
-17. Germline mosaicism membuat recurrence risk tidak selalu nol walaupun parental blood test negatif.
-
 ## Algoritme Cepat Soal Mendel
 
 Langkah 1 — Tentukan mode inheritance yang dicurigai.
@@ -482,6 +470,10 @@ Langkah 5 — Gunakan multiplication rule untuk event yang harus terjadi bersama
 Langkah 6 — Gunakan addition rule untuk outcome alternatif yang mutually exclusive.
 
 Langkah 7 — Koreksi probability dengan penetrance atau informasi phenotype jika disebutkan.
+
+```visual
+{"jenis":"pohon","judul":"Menebak pola pewarisan dari silsilah","simpul":{"g":{"tanya":"Penyakit muncul di setiap generasi?","opsi":[{"t":"Ya","ke":"d"},{"t":"Tidak, melompat","ke":"r"}]},"d":{"tanya":"Ada penurunan dari ayah ke anak laki-laki?","opsi":[{"t":"Ya","ke":"ad"},{"t":"Tidak pernah, dan semua anak perempuan ayah sakit terkena","ke":"xd"}]},"r":{"tanya":"Terutama laki-laki?","opsi":[{"t":"Ya","ke":"xr"},{"t":"Sama banyak","ke":"ar"}]},"ad":{"hasil":"Autosomal dominan","alasan":"Risiko tiap anak 50%","nada":"warn"},"xd":{"hasil":"Terkait X dominan","nada":"warn"},"xr":{"hasil":"Terkait X resesif","alasan":"Diturunkan lewat ibu pembawa","nada":"info"},"ar":{"hasil":"Autosomal resesif","alasan":"Risiko tiap anak dari dua pembawa 25%","nada":"info"}},"labelHasil":"Pola paling mungkin","mulai":"g"}
+```
 
 ## Contoh Cepat 1 — Autosomal Recessive
 
@@ -563,6 +555,26 @@ affected siblings dari unaffected parents → pikir recessive.
 
 expressivity = derajat.
 
+## Jebakan Soal High-Yield {highyield}
+
+1. Dominant ≠ common.
+2. Recessive ≠ mild.
+3. Genotype ratio Aa × Aa = 1:2:1.
+4. Phenotype ratio Aa × Aa hanya 3:1 jika complete dominance.
+5. Carrier risk pada unaffected sibling dari carrier × carrier = 2/3.
+6. Setiap pregnancy adalah event independen.
+7. Independent assortment dapat gagal untuk linked genes.
+8. 1% recombination ≈ 1 cM.
+9. Penetrance = apakah phenotype muncul.
+10. Expressivity = seberapa besar/beragam phenotype.
+11. Codominance ≠ incomplete dominance.
+12. AB blood group menunjukkan codominance IA dan IB.
+13. Satu phenotype karena banyak gen = locus heterogeneity.
+14. Banyak variant pada satu gen = allelic heterogeneity.
+15. Proband bukan berarti individu pertama yang sakit dalam silsilah.
+16. De novo dominant disease dapat muncul tanpa family history.
+17. Germline mosaicism membuat recurrence risk tidak selalu nol walaupun parental blood test negatif.
+
 ## Ringkasan 30 Detik {highyield}
 
 - Mendel menjelaskan pewarisan alel melalui segregation dan independent assortment.
@@ -578,56 +590,21 @@ expressivity = derajat.
 
 ## Flashcard {kartu}
 
-- [Punnett Square] Jelaskan Contoh Aa × Aa dalam konteks Punnett Square (Prinsip Hereditas Mendel). :: Parent 1 gametes = A, a
-- [Addition rule — OR] Jelaskan Contoh Aa × Aa dalam konteks Addition rule — OR. :: Probabilitas offspring tidak terkena penyakit resesif = AA atau Aa
-- [Conditional probability] Apa yang dimaksud dengan Contoh klasik pada Conditional probability (Prinsip Hereditas Mendel)? :: Pada Aa × Aa, jika offspring diketahui TIDAK terkena penyakit resesif, genotype yang mungkin hanya AA atau Aa.
-- [Complete dominance] Apa yang dimaksud dengan Contoh konsep pada Complete dominance (Prinsip Hereditas Mendel)? :: AA dan Aa tampak sama.
-- [Codominance] Apa yang dimaksud dengan Contoh klasik pada Codominance (Prinsip Hereditas Mendel)? :: Alel IA dan IB pada ABO blood group → phenotype AB.
-- [Penetrance] Jelaskan Complete penetrance (Prinsip Hereditas Mendel). :: 100% individu dengan genotype patogenik menunjukkan phenotype.
-- [Penetrance] Jelaskan Incomplete/reduced penetrance (Prinsip Hereditas Mendel). :: Sebagian carrier genotype patogenik tidak menunjukkan phenotype.
-- [Penetrance] Apa yang dimaksud dengan Contoh konsep pada Penetrance (Prinsip Hereditas Mendel)? :: Jika penetrance suatu dominant pathogenic variant 80%, maka tidak semua orang dengan variant tersebut akan tampak sakit.
-- [Locus Heterogeneity dan Allelic Heterogeneity] Jelaskan Locus heterogeneity pada Locus Heterogeneity dan Allelic Heterogeneity (Prinsip Hereditas Mendel). :: Variant pada gen yang berbeda dapat menghasilkan phenotype klinis yang mirip.
-- [Locus Heterogeneity dan Allelic Heterogeneity] Jelaskan Allelic heterogeneity pada Locus Heterogeneity dan Allelic Heterogeneity (Prinsip Hereditas Mendel). :: Variant berbeda pada gen yang sama dapat menghasilkan penyakit yang sama atau spektrum penyakit terkait.
-- [Contoh Cepat 1 — Autosomal Recessive] Apa yang dimaksud dengan Pertanyaan pada Contoh Cepat 1 — Autosomal Recessive? :: Berapa risiko anak terkena?
-- [Memory Map] Apa yang dimaksud dengan Meiosis pada Prinsip Hereditas Mendel? :: Homolog segregation → Mendel first law.
-- [Memory Map] Jelaskan Monohybrid Aa × Aa dalam konteks Prinsip Hereditas Mendel. :: 1 AA : 2 Aa : 1 aa → complete dominance = 3 : 1 phenotype.
-- [Memory Map] Jelaskan Dihybrid AaBb × AaBb dalam konteks Prinsip Hereditas Mendel. :: 9 : 3 : 3 : 1 jika independent + complete dominance.
-- [Memory Map] Apa yang dimaksud dengan Pedigree pada Prinsip Hereditas Mendel? :: Vertical pattern → pikir dominant.
-- [Memory Map] Apa yang dimaksud dengan Modifiers pada Prinsip Hereditas Mendel? :: Penetrance = muncul/tidak.
-- [Prinsip Hereditas Mendel] Apa yang dimaksud dengan Setiap pregnancy pada Prinsip Hereditas Mendel? :: Event independen
-- [Prinsip Hereditas Mendel] Apa yang dimaksud dengan Penetrance pada Prinsip Hereditas Mendel? :: Apakah phenotype muncul
-- [Prinsip Hereditas Mendel] Apa yang dimaksud dengan Expressivity pada Prinsip Hereditas Mendel? :: Seberapa besar/beragam phenotype
-- [Prinsip Hereditas Mendel] Apa yang dimaksud dengan Satu phenotype karena banyak gen pada Prinsip Hereditas Mendel? :: Locus heterogeneity
-- [Prinsip Hereditas Mendel] Apa yang dimaksud dengan Banyak variant pada satu gen pada Prinsip Hereditas Mendel? :: Allelic heterogeneity
-- [Prinsip Hereditas Mendel] Apa yang perlu diingat tentang Aa × Aa pada Prinsip Hereditas Mendel? :: Genotype 1:2:1; phenotype 3:1 jika complete dominance
-- [Hukum Segregasi — Mendel's First Law] Sebutkan hal-hal penting tentang Genotype offspring pada Hukum Segregasi — Mendel's First Law (Prinsip Hereditas Mendel). :: • 1/4 AA
-  • 1/2 Aa
-  • 1/4 aa
-- [Hubungan Mendel dengan Meiosis] Sebutkan hal-hal penting tentang Metaphase I pada Hubungan Mendel dengan Meiosis (Prinsip Hereditas Mendel). :: • Orientasi setiap pasangan homolog relatif independen
-  • Ini menjadi dasar chromosomal independent assortment
-- [Pengenalan Pola Autosomal Dominant] Sebutkan karakteristik umum pada Pengenalan Pola Autosomal Dominant. :: • Sering tampak vertical transmission dari generasi ke generasi
-  • Laki-laki dan perempuan dapat terkena
-  • Male-to-male transmission dapat terjadi
-  • Individu affected heterozygous dengan pasangan unaffected sering memberikan risiko sekitar 50% per pregnancy jika penetrance penuh
-- [Pengenalan Pola Autosomal Recessive] Sebutkan karakteristik umum pada Pengenalan Pola Autosomal Recessive. :: • Sering affected siblings dengan orang tua clinically unaffected
-  • Laki-laki dan perempuan terkena dengan frekuensi serupa
-  • Consanguinity dapat meningkatkan kemungkinan kedua orang tua membawa alel langka yang sama
-- [Pengenalan Pola Autosomal Recessive] Sebutkan hal-hal penting tentang Carrier × carrier pada Pengenalan Pola Autosomal Recessive. :: • 25% affected
-  • 50% carrier
-  • 25% non-carrier unaffected
-- [De Novo Variant] Sebutkan hal-hal penting tentang Implikasi Mendelian pada De Novo Variant (Prinsip Hereditas Mendel). :: • Penyakit dominant dapat muncul pada anak tanpa family history sebelumnya
-  • Recurrence risk untuk saudara berikutnya sering lebih rendah daripada 50%, tetapi tidak selalu nol karena kemungkinan germline mosaicism
-- [Mosaicism — Pengantar] Sebutkan hal-hal penting tentang Somatic mosaicism pada Mosaicism — Pengantar (Prinsip Hereditas Mendel). :: • Variant terjadi setelah fertilisasi pada sel somatik
-  • Phenotype tergantung jaringan dan proporsi sel yang membawa variant
-- [Mosaicism — Pengantar] Sebutkan hal-hal penting tentang Germline/gonadal mosaicism pada Mosaicism — Pengantar (Prinsip Hereditas Mendel). :: • Sebagian gamet membawa variant meskipun darah parental dapat negatif
-  • Menjelaskan mengapa pasangan yang tampak tidak membawa variant dapat memiliki lebih dari satu anak dengan kondisi de novo yang sama
-- [Istilah Dasar Genetika] Apa jebakan yang sering muncul pada soal tentang Istilah Dasar Genetika? :: Genotype tidak selalu sama dengan phenotype. Fenotipe dapat dipengaruhi penetrance, expressivity, modifier genes, epigenetic regulation, dan lingkungan.
-- [Dominan dan Resesif] Apa jebakan yang sering muncul pada soal tentang Dominan dan Resesif? :: Dominan TIDAK berarti lebih sering, lebih kuat, lebih sehat, atau lebih berat. Resesif TIDAK berarti langka atau lemah. Dominance hanya menjelaskan hubungan fenotip antara dua alel pada heterozygote.
-- [Hukum Segregasi — Mendel's First Law] Apa poin high-yield (pearl) tentang Hukum Segregasi — Mendel's First Law? :: Rasio 3:1 adalah rasio FENOTIPE pada heterozygote × heterozygote dengan complete dominance. Rasio GENOTIPE tetap 1:2:1.
-- [Hukum Independent Assortment — Mendel's Second Law] Apa jebakan yang sering muncul pada soal tentang Hukum Independent Assortment — Mendel's Second Law? :: Independent assortment terutama berlaku untuk gen pada kromosom berbeda atau gen yang sangat berjauhan pada kromosom yang sama. Gen yang berdekatan pada kromosom yang sama dapat mengalami linkage dan tidak assort independently.
-- [Hubungan Mendel dengan Meiosis] Apa jebakan yang sering muncul pada soal tentang Hubungan Mendel dengan Meiosis? :: Crossing-over terjadi pada prophase I dan menghasilkan recombination antara kromosom homolog.
-- [Conditional probability] Apa poin high-yield (pearl) tentang Conditional probability (Prinsip Hereditas Mendel)? :: “Unaffected sibling of an affected child from two carrier parents” → carrier risk 2/3, bukan 1/2.
-- [Codominance] Apa jebakan yang sering muncul pada soal tentang Codominance (Prinsip Hereditas Mendel)? :: Incomplete dominance ≠ codominance. Incomplete dominance = phenotype intermediate. Codominance = kedua produk alel tampak bersama.
-- [Multiple Alleles dan ABO Blood Group] Apa jebakan yang sering muncul pada soal tentang Multiple Alleles dan ABO Blood Group? :: Multiple alleles menggambarkan variasi pada tingkat POPULASI; individu tetap hanya memiliki dua alel autosomal per locus.
-- [Pleiotropy] Apa jebakan yang sering muncul pada soal tentang Pleiotropy (Prinsip Hereditas Mendel)? :: Pleiotropy bukan berarti banyak gen menyebabkan satu penyakit; itu justru konsep berbeda.
-- [Locus Heterogeneity dan Allelic Heterogeneity] Apa poin high-yield (pearl) tentang Locus Heterogeneity dan Allelic Heterogeneity? :: Satu phenotype ← banyak gen = locus heterogeneity. Satu gen ← banyak variant patogenik = allelic heterogeneity.
+- [Istilah dasar] Apa perbedaan antara genotipe dengan fenotipe seseorang? :: Genotipe susunan alel; fenotipe sifat yang tampak.
+- [Istilah dasar] Apa bunyi hukum segregasi menurut Mendel itu? :: Dua alel berpisah saat pembentukan gamet.
+- [Istilah dasar] Kapan alel pada kromosom homolog saling berpisah? :: Saat meiosis I.
+- [Istilah dasar] Apa bunyi hukum asortasi bebas menurut Mendel? :: Alel lokus berbeda diwariskan secara independen.
+- [Istilah dasar] Kapan hukum asortasi bebas tidak lagi berlaku? :: Saat dua lokus terpaut pada satu kromosom.
+- [Perhitungan] Berapa rasio genotipe hasil persilangan Aa dengan Aa? :: 1 AA : 2 Aa : 1 aa.
+- [Perhitungan] Berapa peluang saudara sehat menjadi pembawa resesif? :: Dua per tiga (orang tua sama-sama pembawa).
+- [Perhitungan] Berapa jenis gamet yang dibentuk individu AaBb? :: Empat jenis, masing-masing seperempat (tidak terpaut).
+- [Perhitungan] Apa arti satu persen frekuensi rekombinasi itu? :: Jarak sekitar satu sentiMorgan.
+- [Perhitungan] Apa tujuan dilakukannya test cross pada genetika? :: Menentukan genotipe individu berfenotipe dominan.
+- [Ekspresi gen] Apa yang dimaksud dengan penetransi suatu gen? :: Proporsi pembawa genotipe yang menunjukkan fenotipe.
+- [Ekspresi gen] Apa yang dimaksud dengan ekspresivitas yang bervariasi? :: Berat dan ragam gejala berbeda antarindividu.
+- [Ekspresi gen] Apa yang dimaksud dengan sifat pleiotropi gen? :: Satu gen memengaruhi banyak sifat.
+- [Ekspresi gen] Apa beda heterogenitas lokus dengan heterogenitas alelik? :: Lokus: banyak gen; alelik: banyak varian satu gen.
+- [Ekspresi gen] Golongan darah apa contoh sifat kodominan itu? :: AB (alel IA dan IB).
+- [Pedigree] Apa yang dimaksud proband dalam suatu silsilah? :: Individu yang membawa keluarga ke perhatian klinis.
+- [Pedigree] Mengapa penyakit dominan bisa muncul tanpa riwayat? :: Karena mutasi baru (de novo).
+- [Pedigree] Mengapa risiko kambuh mosaik germline tidak nol? :: Sebagian sel gamet orang tua membawa varian.

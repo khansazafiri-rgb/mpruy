@@ -59,6 +59,8 @@ Stomach hampir seluruhnya intraperitoneal. Lesser omentum menghubungkan lesser c
 
 Posterior terhadap stomach terdapat lesser sac. Struktur yang membentuk ‘stomach bed’ secara umum mencakup diaphragm, spleen, left kidney dan suprarenal region, pancreas, splenic artery, serta transverse mesocolon/colon. Hubungan posterior ini penting karena posterior gastric processes dapat melibatkan pancreas atau lesser sac.
 
+![Organ di belakang lambung (stomach bed): duodenum, pankreas, lien, ginjal.](https://upload.wikimedia.org/wikipedia/commons/0/06/Gray1098.png "Gray1098, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Arterial supply
 
 Arterial supply stomach membentuk anastomotic network yang kaya. Lesser curvature disuplai left gastric artery dari celiac trunk dan right gastric artery yang biasanya berasal dari hepatic system. Greater curvature disuplai left gastro-omental artery dari splenic artery dan right gastro-omental artery dari gastroduodenal artery. Fundus terutama menerima short gastric arteries dari splenic artery.
@@ -100,6 +102,8 @@ Jejunum vs ileum — high-yield
 
 ![Small intestine dan mesentery; gunakan pola arcades–vasa recta untuk membantu membedakan jejunum dan ileum.](https://lh3.googleusercontent.com/d/1rDNEiTW5-9lla3dpfPIDLieSuk79Ew7I "“Arterial arcades.JPG”, Anatomist90 via Wikimedia Commons, CC BY-SA 3.0")
 
+![Lengkung usus halus dengan arkade arteri dan vasa recta.](https://upload.wikimedia.org/wikipedia/commons/e/e1/Gray1069.png "Gray1069, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Vascular supply
 
 Jejunal dan ileal branches berasal dari SMA. Dalam mesentery, cabang-cabang membentuk arterial arcades yang memberi vasa recta ke bowel wall. Venous drainage mengikuti pola yang sama menuju SMV. Lymphatics melewati juxtaintestinal, mesenteric, dan superior mesenteric nodes; lacteals di mukosa membawa lipid ke lymphatic system.
@@ -111,6 +115,8 @@ Parasympathetic fibers berasal dari vagus melalui superior mesenteric plexus. Sy
 ## Cecum dan Appendix Vermiformis
 
 Cecum adalah blind pouch di right lower quadrant pada pertemuan ileum dan large intestine. Ileocecal junction mengatur hubungan ileum–cecum. Appendix vermiformis muncul dari posteromedial cecum; base-nya relatif konstan pada titik konvergensi tiga taeniae coli, sedangkan tip-nya sangat bervariasi.
+
+![Sekum dan appendix beserta a. ileocolica dan a. appendicularis.](https://upload.wikimedia.org/wikipedia/commons/2/20/Gray1073.png "Gray1073, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Appendix positions
 
@@ -137,8 +143,6 @@ Descending colon turun dari left colic flexure dan biasanya secondarily retroper
 ### Arterial supply dan marginal artery
 
 Midgut-derived proximal colon terutama mendapat SMA branches: ileocolic, right colic, dan middle colic. Hindgut-derived distal colon mendapat IMA branches: left colic dan sigmoid arteries, lalu superior rectal artery. Cabang-cabang colic beranastomosis di sepanjang mesenteric border membentuk marginal artery. Perbatasan vascular territories penting pada area watershed, terutama sekitar splenic flexure dan rectosigmoid region.
-
-![Arterial supply colon dan marginal artery sebagai hubungan antara SMA dan IMA territories.](https://lh3.googleusercontent.com/d/1_nCNTLuiSOmitaKEdcPeJO_Zmxd6H_II "“Colonic blood supply.svg”, Filip em via Wikimedia Commons, CC BY 3.0")
 
 ## Rectum dan Anal Canal
 
@@ -178,6 +182,16 @@ IMA muncul lebih inferior, klasik sekitar L3, dan memberi left colic, sigmoid ar
 
 ![Celiac trunk dan cabang foregut; peta SMA–IMA dibaca bersama asal embryologic dan anastomosis colic.](https://lh3.googleusercontent.com/d/13XV8VuBDnTmlP5LQJCach6q1xogRux2- "“Celiac Trunk and Branches.jpg”, Dennis M. DePace via Wikimedia Commons, CC BY-SA 4.0")
 
+![Trunkus celiacus dan cabangnya dengan hepar diangkat; tampak a. sistika dan omentum.](https://upload.wikimedia.org/wikipedia/commons/6/65/Gray532.png "Gray532, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![A. mesenterica superior dan cabang-cabangnya.](https://upload.wikimedia.org/wikipedia/commons/6/62/Gray534.png "Gray534, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![A. mesenterica inferior dan cabang-cabangnya.](https://upload.wikimedia.org/wikipedia/commons/c/cb/Gray537.png "Gray537, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+```visual
+{"jenis":"pasangan","judul":"Tiga cabang utama aorta abdominalis untuk usus","pasangan":[{"a":"Trunkus seliaka","b":"Lambung, hati, limpa"},{"a":"Arteri mesenterika superior","b":"Usus halus sampai dua pertiga kolon transversum"},{"a":"Arteri mesenterika inferior","b":"Kolon kiri sampai rektum atas"}]}
+```
+
 ## Venous Drainage, Portal System, dan Portosystemic Anastomoses
 
 Hepatic portal system mengumpulkan venous blood dari gastrointestinal tract, spleen, pancreas, dan gallbladder menuju liver sebelum darah kembali ke systemic circulation. Portal vein umumnya terbentuk posterior terhadap neck of pancreas dari gabungan SMV dan splenic vein; IMV paling sering bermuara ke splenic vein, walaupun variasi terjadi.
@@ -203,6 +217,8 @@ Liver adalah organ besar di right upper abdomen di bawah diaphragm, dengan perlu
 
 Secara anatomi permukaan, liver mempunyai right dan left lobes yang dipisahkan falciform ligament pada diaphragmatic surface, serta caudate dan quadrate lobes pada visceral surface. Falciform ligament mengandung ligamentum teres hepatis pada free edge. Coronary ligaments membatasi bare area dan berlanjut menjadi right/left triangular ligaments. Ligamentum venosum adalah fibrous remnant dari fetal ductus venosus.
 
+![Hepar dari atas: lobus kanan, kiri, caudatus, dan ligamentum triangulare.](https://upload.wikimedia.org/wikipedia/commons/b/ba/Gray1085.png "Gray1085, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Porta hepatis dan bare area
 
 Porta hepatis adalah transverse fissure pada visceral surface tempat portal triad structures dan lymphatics/nerves masuk-keluar: branches hepatic artery proper, portal vein, dan hepatic ducts. Bare area adalah area posterior-superior liver tanpa peritoneal covering yang berhubungan langsung dengan diaphragm melalui connective tissue.
@@ -225,6 +241,8 @@ Liver menghasilkan volume lymph yang besar. Superficial dan deep lymphatics meng
 
 Gallbladder terletak pada fossa di visceral surface liver dan terdiri dari fundus, body, dan neck. Fundus dapat menonjol dari inferior liver border; neck berlanjut menjadi cystic duct dan dapat memiliki infundibular/Hartmann pouch.
 
+![Kandung empedu (fundus, corpus, collum) dan saluran empedu.](https://upload.wikimedia.org/wikipedia/commons/d/de/2425_Gallbladder.jpg "2425 Gallbladder, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ### Biliary pathway
 
 Right dan left hepatic ducts bergabung menjadi common hepatic duct. Common hepatic duct bergabung dengan cystic duct membentuk common bile duct (CBD). CBD turun dalam free edge lesser omentum, kemudian berhubungan dengan posterior first part of duodenum dan head of pancreas. Distal CBD biasanya bergabung dengan main pancreatic duct membentuk hepatopancreatic ampulla (Vater) yang membuka pada major duodenal papilla; sphincter complex (Oddi) mengatur outlet.
@@ -237,9 +255,15 @@ Hepatocystic/Calot region penting untuk surgical orientation. Batas modern yang 
 
 Sympathetic dan parasympathetic fibers mencapai gallbladder melalui celiac/hepatic plexuses dan vagal pathways. Irritation pada diaphragmatic peritoneum di sekitar gallbladder/liver dapat menimbulkan referred pain ke shoulder melalui phrenic nerve, sedangkan visceral pain dari biliary tract mengikuti autonomic afferents.
 
+```visual
+{"jenis":"alur","judul":"Jalur empedu","langkah":[{"t":"Duktus hepatikus kanan dan kiri","nada":"info"},{"t":"Duktus hepatikus komunis","nada":"info"},{"t":"Bergabung dengan duktus sistikus: duktus koledokus","d":"Kandung empedu menyimpan","nada":"warn"},{"t":"Bermuara di duodenum lewat ampula Vater","nada":"good"}]}
+```
+
 ## Pancreas
 
 Pancreas adalah elongated gland yang melintang pada posterior abdominal wall, sebagian besar secondarily retroperitoneal. Tail merupakan pengecualian penting karena mencapai splenic hilum di dalam splenorenal ligament.
+
+![Pankreas dan duodenum dibuka: ductus pancreaticus utama dan aksesorius.](https://upload.wikimedia.org/wikipedia/commons/1/15/Gray1100.png "Gray1100, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Parts dan relations
 
@@ -266,6 +290,8 @@ Massa pada pancreatic head dapat mengompresi distal CBD dan menyebabkan obstruct
 ## Lien (Spleen)
 
 Spleen adalah organ lymphoid intraperitoneal di left upper quadrant, bukan organ pencernaan yang menghasilkan digestive secretion, tetapi K19 membahasnya bersama accessory upper-abdominal organs karena hubungan vascular/peritonealnya erat dengan stomach, pancreas, dan portal system.
+
+![Permukaan viseral lien dengan pembuluh di hilum.](https://upload.wikimedia.org/wikipedia/commons/a/a2/Gray1188.png "Gray1188, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Surfaces, borders, dan relations
 
@@ -338,6 +364,37 @@ Karena pancreas predominantly retroperitoneal dan berhubungan dekat dengan celia
 
 Spleen sangat vascular dan berdekatan dengan lower left ribs. Trauma dapat menghasilkan intraperitoneal hemorrhage. Irritation diaphragmatic peritoneum oleh blood dapat memberi referred shoulder pain melalui phrenic pathways.
 
+## Detail Organ yang Sering Ditanyakan
+
+### Gaster dan duodenum
+
+- **Lapisan otot gaster**: longitudinal, sirkular, dan **oblik (terdalam)** yang membantu mengaduk makanan. **Sfingter pylorus** adalah penebalan lapisan sirkular.
+- **Ampulla duodeni** (awal pars superior) relatif bebas dan intraperitoneal.
+- **Ligamentum suspensorium duodeni (Treitz)** menggantung flexura duodenojejunalis.
+- **Ulkus dinding belakang corpus gaster** dapat mengenai **a. lienalis**; ulkus belakang bulbus duodeni mengenai **a. gastroduodenalis**.
+- Nyeri viseral gaster dibawa aferen yang menyertai saraf simpatis ke **T6–T9**.
+
+### Usus
+
+- **Flexura coli sinistra** adalah daerah batas suplai SMA dan IMA yang rawan iskemia.
+- **Arteri marginalis coli** menghubungkan cabang SMA dan IMA di sepanjang tepi kolon.
+- Batas midgut–hindgut ada di sekitar **2/3 proksimal colon transversum**. Nyeri viseral hindgut terasa di **hipogastrium**.
+
+### Hepar dan empedu
+
+- **Fisura ligamentum teres**: sisa v. umbilicalis kiri. **Ligamentum venosum**: sisa ductus venosus.
+- **Lobus caudatus** berada di belakang porta hepatis, dipisahkan dari lobus kiri oleh fisura ligamentum venosum.
+- **Lobus quadratus** berada di antara fisura ligamentum teres dan fossa vesica fellea.
+- **Omentum minus** melekat di porta hepatis dan fisura ligamentum venosum.
+- **Fundus kandung empedu** diproyeksikan di ujung kartilago kosta IX kanan.
+- Saat sfingter Oddi menutup, empedu berbalik lewat ductus cysticus untuk disimpan dan dipekatkan.
+
+### Pankreas dan lien
+
+- **Corpus pankreas** melintang di depan aorta dan vertebra lumbal, sehingga rentan pada trauma tumpul.
+- **Trombosis v. lienalis** (misalnya pankreatitis kronis) membuat **vv. gastricae breves** melebar.
+- Cabang a. lienalis di dalam lien hampir tidak beranastomosis, sehingga terbentuk **segmen vaskular** yang memungkinkan reseksi parsial.
+
 ## High-Yield & Exam Traps {highyield}
 
 - Foregut → celiac; midgut → SMA; hindgut → IMA.
@@ -366,38 +423,29 @@ Spleen sangat vascular dan berdekatan dengan lower left ribs. Trauma dapat mengh
 
 ## Flashcard {kartu}
 
-- [Parts dan external landmarks] Apa yang dimaksud dengan Cardia pada Parts dan external landmarks? :: Regio di sekitar gastroesophageal opening.
-- [Parts dan external landmarks] Apa yang dimaksud dengan Fundus pada Parts dan external landmarks? :: Dome superior-lateral terhadap cardia, sering berhubungan dengan left dome diaphragm.
-- [Parts dan external landmarks] Apa yang dimaksud dengan Body pada Parts dan external landmarks? :: Bagian terbesar antara fundus dan pyloric part.
-- [Parts dan external landmarks] Apa yang dimaksud dengan Pyloric part pada Parts dan external landmarks? :: Terdiri atas pyloric antrum, pyloric canal, dan pylorus yang berlanjut ke duodenum.
-- [Parts dan external landmarks] Apa yang dimaksud dengan Lesser curvature pada Parts dan external landmarks? :: Batas kanan/medial yang cekung; menjadi attachment lesser omentum.
-- [Parts dan external landmarks] Apa yang dimaksud dengan Greater curvature pada Parts dan external landmarks? :: Batas kiri/inferior yang konveks; memberi attachment gastrosplenic dan gastrocolic components.
-- [Parts dan external landmarks] Apa yang dimaksud dengan Rugae pada Parts dan external landmarks? :: Lipatan mukosa yang menonjol ketika stomach relatif kosong.
-- [Empat bagian] Apa yang dimaksud dengan Superior/first part pada Empat bagian (Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien))? :: Mulai dari pylorus dan berjalan posterolateral; proximal segment sering disebut duodenal cap/bulb.
-- [Empat bagian] Apa yang dimaksud dengan Descending/second part pada Empat bagian (Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien))? :: Turun di sisi kanan vertebral column dan menerima common bile duct serta main pancreatic duct pada major duodenal papilla melalui hepatopancreatic ampulla. Accessory pancreatic duct, bila paten, dapat membuka di minor papilla.
-- [Empat bagian] Apa yang dimaksud dengan Horizontal/third part pada Empat bagian (Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien))? :: Melintas dari kanan ke kiri; secara klasik berada anterior terhadap aorta/IVC dan posterior terhadap SMA/SMV.
-- [Empat bagian] Apa yang dimaksud dengan Ascending/fourth part pada Empat bagian (Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien))? :: Naik ke kiri menuju duodenojejunal flexure, yang ditopang suspensory muscle/ligament of Treitz.
-- [Jejunum dan Ileum] Jelaskan Jejunum pada Jejunum dan Ileum (Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)). :: Diameter lebih besar, wall lebih tebal, warna lebih merah, plicae circulares lebih tinggi/rapat.
-- [Jejunum dan Ileum] Jelaskan Ileum pada Jejunum dan Ileum (Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)). :: Diameter relatif lebih kecil, wall lebih tipis, plicae berkurang ke distal, dan aggregated lymphoid nodules/Peyer patches lebih menonjol.
-- [Jejunum dan Ileum] Apa yang dimaksud dengan Jejunal mesentery pada Jejunum dan Ileum? :: Lebih sedikit arterial arcades dan vasa recta lebih panjang.
-- [Jejunum dan Ileum] Apa yang dimaksud dengan Ileal mesentery pada Jejunum dan Ileum? :: Lebih banyak arterial arcades, vasa recta lebih pendek, dan fat lebih banyak mendekati bowel wall.
-- [Pectinate line] Jelaskan: Lymphatic drainage juga berubah pada Pectinate line (Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)). :: Rectum mengalir ke pararectal/inferior mesenteric dan internal iliac pathways sesuai level; anal canal di bawah pectinate line terutama menuju superficial inguinal nodes.
-- [Portosystemic anastomoses] Apa yang dimaksud dengan Lower esophagus pada Portosystemic anastomoses (Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien))? :: Left gastric vein (portal) ↔ esophageal/azygos veins (systemic). Dilatasi dapat membentuk esophageal varices.
-- [Portosystemic anastomoses] Apa yang dimaksud dengan Paraumbilical region pada Portosystemic anastomoses (Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien))? :: Paraumbilical veins (portal) ↔ superficial epigastric/systemic veins. Dilatasi dapat menghasilkan pola caput medusae.
-- [Portosystemic anastomoses] Apa yang dimaksud dengan Rectal region pada Portosystemic anastomoses (Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien))? :: Superior rectal vein (portal via IMV) ↔ middle/inferior rectal veins (systemic). Portal hypertension dapat menyebabkan rectal varices.
-- [Parts dan relations] Apa yang dimaksud dengan Head pada Parts dan relations? :: Berada dalam C-loop duodenum.
-- [Parts dan relations] Apa yang dimaksud dengan Uncinate process pada Parts dan relations? :: Menonjol dari inferior head dan berhubungan posterior terhadap superior mesenteric vessels.
-- [Parts dan relations] Apa yang dimaksud dengan Neck pada Parts dan relations? :: Pendek; portal vein umumnya terbentuk posterior terhadap neck dari SMV + splenic vein.
-- [Parts dan relations] Apa yang dimaksud dengan Body pada Parts dan relations? :: Melintas ke kiri di depan aorta dan struktur posterior wall; splenic artery berjalan sepanjang superior border.
-- [Parts dan relations] Apa yang dimaksud dengan Tail pada Parts dan relations? :: Mencapai splenic hilum dalam splenorenal ligament dan berdekatan dengan splenic vessels.
-- [Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)] Apa yang perlu diketahui tentang SMA branches high-yield pada Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)? :: Inferior pancreaticoduodenal, jejunal/ileal, ileocolic, right colic, middle colic
-- [Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)] Apa yang perlu diingat tentang Posterior duodenal ulcer pada Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)? :: Pikirkan gastroduodenal artery
-- [Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)] Apa yang perlu diketahui tentang Large intestine pada Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)? :: Taeniae coli + haustra + appendices epiploicae
-- [Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)] Apa yang perlu diingat tentang IMV paling sering pada Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)? :: Splenic vein, tetapi variasi ada
-- [Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)] Apa yang perlu diingat tentang Hepatic veins pada Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)? :: IVC langsung; bukan melalui porta hepatis
-- [Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)] Apa yang perlu diingat tentang Gallbladder: fundus–body–neck pada Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)? :: Cystic duct
-- [Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Cystic duct + common hepatic duct pada Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)? :: Common bile duct
-- [Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)] Apa jawaban atau kesimpulan untuk petunjuk berikut: CBD + main pancreatic duct pada Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)? :: Hepatopancreatic ampulla/major papilla pada pola klasik
-- [Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)] Apa yang perlu diketahui tentang Gastrosplenic ligament pada Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)? :: Short gastric + left gastro-omental vessels
-- [Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Splenic vein + SMV pada Anatomi Sistem Digestif (Gaster–Kolon, Hepar, Pankreas, Lien)? :: Portal vein
-- [Vascular dan lymphatic supply] Apa korelasi klinis dari Vascular dan lymphatic supply? :: Splenic trauma dapat menyebabkan major intraperitoneal bleeding karena organ sangat vascular. Fraktur lower left ribs dapat berhubungan dengan splenic injury; diagnosis dan management membutuhkan penilaian trauma, bukan anatomi saja.
+- [Wilayah pembuluh] Arteri apa untuk foregut, midgut, dan hindgut? :: Truncus celiacus, SMA, IMA.
+- [Wilayah pembuluh] Apa tiga cabang utama dari truncus celiacus? :: A. gastrica sinistra, a. lienalis, a. hepatica communis.
+- [Wilayah pembuluh] Arteri apa yang memasok kolon bagian desendens? :: A. colica sinistra (dari IMA).
+- [Wilayah pembuluh] Daerah kolon yang rawan iskemia? :: Flexura coli sinistra.
+- [Gaster dan duodenum] Arteri apa yang memasok curvatura minor gaster? :: Aa. gastrica sinistra dan dextra.
+- [Gaster dan duodenum] Ulkus posterior bulbus duodeni mengenai arteri apa? :: A. gastroduodenalis.
+- [Gaster dan duodenum] Ulkus dinding belakang corpus gaster mengenai apa? :: A. lienalis.
+- [Gaster dan duodenum] Apa lapisan otot gaster yang paling dalam? :: Serabut oblik.
+- [Gaster dan duodenum] Bagian duodenum tempat papilla mayor? :: Pars descendens.
+- [Gaster dan duodenum] Bagian duodenum yang dilintasi pembuluh mesenterica superior? :: Pars horizontalis.
+- [Usus] Jejunum vs ileum pada arkade dan vasa recta? :: Jejunum: arkade sedikit, vasa recta panjang. Ileum: arkade banyak, vasa recta pendek, lemak banyak.
+- [Usus] Apa ciri khas luar yang membedakan kolon? :: Taeniae coli, haustra, appendices epiploicae.
+- [Usus] Bagaimana cara menemukan pangkal appendix saat operasi? :: Ikuti pertemuan tiga taeniae coli.
+- [Usus] Batas apa saja yang ditandai linea pectinata? :: Batas sensasi viseral-somatik, vena porta-sistemik, dan aliran limfe.
+- [Porta] Pembentuk vena porta dan lokasinya? :: SMV + v. lienalis, di belakang leher pankreas.
+- [Porta] V. mesenterica inferior paling sering bermuara ke? :: V. lienalis.
+- [Porta] Di mana tiga anastomosis portosistemik yang utama? :: Esofagus bawah, sekitar pusar, rektum.
+- [Porta] Apakah vv. hepaticae lewat porta hepatis? :: Tidak, langsung ke v. cava inferior.
+- [Hepar, empedu, pankreas, lien] Sisa v. umbilikalis dan ductus venosus? :: Lig. teres hepatis; lig. venosum.
+- [Hepar, empedu, pankreas, lien] Apa dasar pembagian segmen hepar menurut Couinaud? :: Cabang v. porta, a. hepatica, dan duktus biliaris.
+- [Hepar, empedu, pankreas, lien] Apa saja isi dari ligamentum hepatoduodenale? :: V. porta, a. hepatica propria, ductus choledochus.
+- [Hepar, empedu, pankreas, lien] Apa saja struktur pembatas segitiga hepatosistik? :: Ductus cysticus, ductus hepaticus communis, permukaan bawah hepar.
+- [Hepar, empedu, pankreas, lien] Obstruksi ductus cysticus vs distal choledochus? :: Cysticus: kandung empedu membesar. Choledochus distal: ikterus.
+- [Hepar, empedu, pankreas, lien] Bagian pankreas mana yang letaknya intraperitoneal? :: Cauda, dalam ligamentum splenorenale.
+- [Hepar, empedu, pankreas, lien] Kenapa tumor caput pankreas menimbulkan ikterus? :: Menekan bagian distal ductus choledochus.
+- [Hepar, empedu, pankreas, lien] Ligamentum lien yang berisi vasa gastrica breves? :: Gastrosplenicum.

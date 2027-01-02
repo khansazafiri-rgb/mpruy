@@ -12,6 +12,10 @@
 //   > [!klinis] Judul kotak           kotak sorot: klinis | warning | highyield | tip | info
 //   > isi kotak (paragraf / butir)
 //
+//   ```visual                           visual interaktif (spesifikasi JSON, sama dengan Catatan FK):
+//   {"jenis":"alur","judul":"...",...}    alur | banding | tahap | kurva | pohon | hierarki | zona |
+//   ```                                   pasangan | kalkulator | simulasi | skema
+//
 //   ## Flashcard {kartu}                bagian khusus flashcard (tidak tampil di bacaan):
 //   - [Konteks] Depan :: Belakang       satu kartu per butir; "[Konteks] " opsional
 //
@@ -37,9 +41,12 @@ const RE_FIGURE = /^!\[(.*)\]\((\S+?)(?:\s+"(.*)")?\)\s*$/;
 const RE_LIST = /^(?:-|\d{1,3}\.)\s+(\S.*)$/;
 const RE_ORDERED = /^\d{1,3}\.\s/;
 const RE_CALLOUT = /^\[!(\w+)\]\s*(.*)$/;
+const RE_VISUAL = /^```visual\s*$/;
+const RE_FENCE_END = /^```\s*$/;
+export const VISUAL_KINDS = ['alur', 'banding', 'tahap', 'kurva', 'pohon', 'hierarki', 'zona', 'pasangan', 'kalkulator', 'simulasi', 'skema'];
 
 const isBlank = (l) => !l.trim();
-const isBlockStart = (l) => /^(#{1,3}\s|!\[|>)/.test(l) || RE_LIST.test(l);
+const isBlockStart = (l) => /^(#{1,3}\s|!\[|>)/.test(l) || RE_LIST.test(l) || RE_VISUAL.test(l);
 
 /** Teks polos (tanpa penanda) untuk menghitung kata dan membuat id. */
 export function stripMarks(s) {
@@ -153,6 +160,17 @@ export function parseNotes(text) {
       doc.items.push(part);
       section = null;
       i++;
+      continue;
+    }
+    if (RE_VISUAL.test(line)) {
+      const body = [];
+      i++;
+      while (i < lines.length && !RE_FENCE_END.test(lines[i])) { body.push(lines[i]); i++; }
+      i++;
+      // Spesifikasi rusak atau jenis tak dikenal dilewati, bacaan tetap tampil.
+      let spec = null;
+      try { spec = JSON.parse(body.join('\n')); } catch { /* JSON tidak sah */ }
+      if (spec && VISUAL_KINDS.includes(spec.jenis)) ensure().blocks.push({ type: 'visual', spec });
       continue;
     }
     if ((m = line.match(RE_FIGURE))) {

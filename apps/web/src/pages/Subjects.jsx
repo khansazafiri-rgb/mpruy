@@ -9,8 +9,9 @@ import { Alert, EmptyState, PageLoader, ProgressBar } from '@/components/ui';
 import { toneClass } from '@/lib/tone';
 import { useApi } from '@/lib/useApi';
 import { useAuth } from '@/context/AuthContext';
-import { facultyOfUser, subjectsFor } from '@/features/app/faculties';
-import { isApp } from '@/lib/native';
+import Mascot from '@/components/Mascot';
+import { FACULTIES, facultyOf, facultyOfUser, hasOwnSubjects, subjectsFor } from '@/features/app/faculties';
+import '@/styles/faculty-switch.css';
 
 const CLINIC = ['ilmu-bedah', 'ilmu-bedah-ortopedi', 'ilmu-kesehatan-anak', 'ilmu-penyakit-dalam', 'kehamilan-persalinan', 'ginekologi-payudara', 'psikiatri-kesehatan-jiwa', 'multisistem-kegawatdaruratan'];
 const groupOf = (s) => (s.slug?.startsWith('sistem-') ? 'sistem' : CLINIC.includes(s.slug) ? 'klinik' : 'dasar');
@@ -23,15 +24,19 @@ export default function Subjects() {
   const [params, setParams] = useSearchParams();
   const onlyReady = params.get('soal') === '1'; // disimpan di alamat supaya tetap ada saat kembali dari BAB
   const setOnlyReady = (on) => setParams((p) => { const n = new URLSearchParams(p); if (on) n.set('soal', '1'); else n.delete('soal'); return n; }, { replace: true });
-  // Aplikasi: mata kuliah fakultasnya dulu, sisanya tetap bisa dibuka lewat satu tombol.
+  // Bawaan mengikuti fakultas akun; materi fakultas lain tetap bisa dibuka kapan saja.
   const { me } = useAuth();
-  const [every, setEvery] = useState(false);
-  const faculty = isApp ? facultyOfUser(me) : null;
+  const own = facultyOfUser(me);
+  const faculty = facultyOf(params.get('fakultas')) || own || FACULTIES[0];
   const full = useMemo(() => data?.items || [], [data]);
-  const all = useMemo(() => (every ? full : full.filter((s) => s.studying || subjectsFor(faculty, [s]).length)), [full, every, faculty]);
-  const counts = useMemo(() => all.reduce((c, s) => ({ ...c, [groupOf(s)]: (c[groupOf(s)] || 0) + 1 }), { semua: all.length }), [all]);
+  const all = useMemo(() => subjectsFor(faculty, full), [full, faculty]);
+  const pickFaculty = (key) => { setGroup('semua'); setParams((p) => { const n = new URLSearchParams(p); n.set('fakultas', key); return n; }, { replace: true }); };
+  const borrowed = faculty.slugs && !hasOwnSubjects(faculty, full);
+  const ownGroups = useMemo(() => [...new Set(all.map((s) => s.groupName).filter(Boolean))], [all]);
+  const groups = ownGroups.length ? [['semua', 'Semua'], ...ownGroups.map((g) => [g, g])] : GROUPS;
+  const counts = useMemo(() => all.reduce((c, s) => ({ ...c, [s.groupName || groupOf(s)]: (c[s.groupName || groupOf(s)] || 0) + 1 }), { semua: all.length }), [all]);
   const { language } = useLanguage();
-  const items = useMemo(() => all.filter((s) => (!onlyReady || s.questionCount > 0) && (group === 'semua' || groupOf(s) === group) && `${s.name} ${translate(s.name, language)}`.toLowerCase().includes(q.trim().toLowerCase())), [all, q, group, onlyReady, language]);
+  const items = useMemo(() => all.filter((s) => (!onlyReady || s.questionCount > 0) && (group === 'semua' || (s.groupName || groupOf(s)) === group) && `${s.name} ${translate(s.name, language)}`.toLowerCase().includes(q.trim().toLowerCase())), [all, q, group, onlyReady, language]);
   const total = all.length;
   const filtered = !!q.trim() || group !== 'semua' || onlyReady;
   return (
@@ -40,7 +45,7 @@ export default function Subjects() {
         <div className="min-w-0">
           <p className="eyebrow mb-3">Ruang belajarmu</p>
           <h1 className="page-title">Mata kuliah</h1>
-          <p className="mt-3 max-w-lg text-[17px] leading-relaxed text-ink-muted">{total ? `${total} mata kuliah${counts.klinik ? ', dari ilmu dasar sampai klinis' : ''}.` : 'Dari ilmu dasar sampai klinis.'} Pilih satu, lalu kerjakan per BAB.</p>
+          <p className="mt-3 max-w-lg text-[17px] leading-relaxed text-ink-muted">{total ? `${total} mata kuliah ${faculty.label}.` : 'Dari ilmu dasar sampai klinis.'} Pilih satu, lalu kerjakan per BAB.</p>
         </div>
         <label className="subject-search">
           <Search size={18} className="text-ink-muted" aria-hidden />
@@ -49,16 +54,21 @@ export default function Subjects() {
       </header>
       <Alert>{error?.message}</Alert>
       <CampusMaterials />
-      {faculty?.slugs && full.length > 0 && (
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <p className="min-w-0 flex-1 text-[15px] text-ink-muted">{every ? 'Semua mata kuliah ditampilkan.' : `Ilmu dasar untuk ${faculty.label}. Mata kuliah khusus ${faculty.label} belum tersedia.`}</p>
-          <button type="button" className="btn-secondary btn-sm" onClick={() => { setEvery(!every); setGroup('semua'); }}>{every ? `Hanya ${faculty.label}` : `Lihat semua ${full.length}`}</button>
+      {full.length > 0 && (
+        <div className="faculty-switch" role="radiogroup" aria-label="Materi fakultas">
+          {FACULTIES.map((f) => (
+            <button key={f.key} type="button" role="radio" aria-checked={faculty.key === f.key} onClick={() => pickFaculty(f.key)}>
+              <Mascot name={f.mascot} size={52} still={faculty.key !== f.key} label="" />
+              <span><b>{f.label}</b><small>{own?.key === f.key ? 'Fakultasmu' : 'Boleh diintip juga'}</small></span>
+            </button>
+          ))}
         </div>
       )}
+      {borrowed && full.length > 0 && <p className="text-[15px] text-ink-muted">Mata kuliah khusus {faculty.label} sedang disiapkan. Sementara ini tampil ilmu dasarnya.</p>}
       {loading ? <PageLoader /> : <>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="filter-pills" role="group" aria-label="Kelompok mata kuliah">
-            {GROUPS.filter(([k]) => !faculty?.slugs || counts[k]).map(([k, label]) => (
+            {groups.filter(([k]) => k === 'semua' || counts[k]).map(([k, label]) => (
               <button key={k} type="button" aria-pressed={group === k} onClick={() => setGroup(k)}>{label}<span>{counts[k] || 0}</span></button>
             ))}
             <button type="button" aria-pressed={onlyReady} onClick={() => setOnlyReady(!onlyReady)}>Ada latihan soal<span>{all.filter((s) => s.questionCount > 0).length}</span></button>
