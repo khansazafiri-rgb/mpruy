@@ -1,0 +1,3485 @@
+[
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-biologi-sel-dan-molekuler",
+  "name": "Biologi Sel dan Molekuler",
+  "group": "Ilmu biomedik dasar",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Struktur dan fungsi sel",
+    "file": "fkg-biologi-sel-dan-molekuler/bab-01-struktur-dan-fungsi-sel.md"
+   },
+   {
+    "title": "Siklus sel, pembelahan, dan apoptosis",
+    "file": "fkg-biologi-sel-dan-molekuler/bab-02-siklus-sel-pembelahan-dan-apoptosis.md"
+   },
+   {
+    "title": "Komunikasi antarsel dan reseptor",
+    "file": "fkg-biologi-sel-dan-molekuler/bab-03-komunikasi-antarsel-dan-reseptor.md"
+   },
+   {
+    "title": "DNA, gen, dan sintesis protein",
+    "file": "fkg-biologi-sel-dan-molekuler/bab-04-dna-gen-dan-sintesis-protein.md"
+   },
+   {
+    "title": "Genetika dan pola pewarisan",
+    "file": "fkg-biologi-sel-dan-molekuler/bab-05-genetika-dan-pola-pewarisan.md"
+   },
+   {
+    "title": "Kelainan genetik kraniofasial",
+    "file": "fkg-biologi-sel-dan-molekuler/bab-06-kelainan-genetik-kraniofasial.md"
+   },
+   {
+    "title": "Sel punca dan regenerasi",
+    "file": "fkg-biologi-sel-dan-molekuler/bab-07-sel-punca-dan-regenerasi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-biokimia",
+  "name": "Biokimia",
+  "group": "Ilmu biomedik dasar",
+  "description": "8 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Protein dan enzim",
+    "file": "fkg-biokimia/bab-01-protein-dan-enzim.md"
+   },
+   {
+    "title": "Karbohidrat dan metabolismenya",
+    "file": "fkg-biokimia/bab-02-karbohidrat-dan-metabolismenya.md"
+   },
+   {
+    "title": "Lipid dan metabolismenya",
+    "file": "fkg-biokimia/bab-03-lipid-dan-metabolismenya.md"
+   },
+   {
+    "title": "Asam amino dan metabolisme protein",
+    "file": "fkg-biokimia/bab-04-asam-amino-dan-metabolisme-protein.md"
+   },
+   {
+    "title": "Kolagen dan matriks ekstraseluler",
+    "file": "fkg-biokimia/bab-05-kolagen-dan-matriks-ekstraseluler.md"
+   },
+   {
+    "title": "Kalsium, fosfat, dan mineralisasi",
+    "file": "fkg-biokimia/bab-06-kalsium-fosfat-dan-mineralisasi.md"
+   },
+   {
+    "title": "Vitamin D, hormon paratiroid, dan tulang",
+    "file": "fkg-biokimia/bab-07-vitamin-d-hormon-paratiroid-dan-tulang.md"
+   },
+   {
+    "title": "Biokimia saliva dan plak",
+    "file": "fkg-biokimia/bab-08-biokimia-saliva-dan-plak.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-ilmu-gizi",
+  "name": "Ilmu Gizi",
+  "group": "Ilmu biomedik dasar",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Zat gizi makro dan mikro",
+    "file": "fkg-ilmu-gizi/bab-01-zat-gizi-makro-dan-mikro.md"
+   },
+   {
+    "title": "Diet, gula, dan kesehatan mulut",
+    "file": "fkg-ilmu-gizi/bab-02-diet-gula-dan-kesehatan-mulut.md"
+   },
+   {
+    "title": "Defisiensi gizi dan tandanya di mulut",
+    "file": "fkg-ilmu-gizi/bab-03-defisiensi-gizi-dan-tandanya-di-mulut.md"
+   },
+   {
+    "title": "Penilaian status gizi dan konseling diet",
+    "file": "fkg-ilmu-gizi/bab-04-penilaian-status-gizi-dan-konseling-diet.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-anatomi-umum",
+  "name": "Anatomi Umum",
+  "group": "Ilmu biomedik dasar",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Terminologi dan bidang tubuh",
+    "file": "fkg-anatomi-umum/bab-01-terminologi-dan-bidang-tubuh.md"
+   },
+   {
+    "title": "Muskuloskeletal badan dan anggota gerak",
+    "file": "fkg-anatomi-umum/bab-02-muskuloskeletal-badan-dan-anggota-gerak.md"
+   },
+   {
+    "title": "Jantung dan pembuluh darah",
+    "file": "fkg-anatomi-umum/bab-03-jantung-dan-pembuluh-darah.md"
+   },
+   {
+    "title": "Sistem napas dan cerna",
+    "file": "fkg-anatomi-umum/bab-04-sistem-napas-dan-cerna.md"
+   },
+   {
+    "title": "Susunan saraf pusat",
+    "file": "fkg-anatomi-umum/bab-05-susunan-saraf-pusat.md"
+   },
+   {
+    "title": "Saraf otonom",
+    "file": "fkg-anatomi-umum/bab-06-saraf-otonom.md"
+   },
+   {
+    "title": "Ginjal, endokrin, dan limfatik",
+    "file": "fkg-anatomi-umum/bab-07-ginjal-endokrin-dan-limfatik.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-anatomi-kepala-dan-leher",
+  "name": "Anatomi Kepala dan Leher",
+  "group": "Ilmu biomedik dasar",
+  "description": "15 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Neurokranium dan basis kranii",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-01-neurokranium-dan-basis-kranii.md"
+   },
+   {
+    "title": "Maksila dan palatum",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-02-maksila-dan-palatum.md"
+   },
+   {
+    "title": "Mandibula",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-03-mandibula.md"
+   },
+   {
+    "title": "Sinus paranasal",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-04-sinus-paranasal.md"
+   },
+   {
+    "title": "Otot mastikasi",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-05-otot-mastikasi.md"
+   },
+   {
+    "title": "Otot wajah, supra, dan infrahyoid",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-06-otot-wajah-supra-dan-infrahyoid.md"
+   },
+   {
+    "title": "Lidah dan dasar mulut",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-07-lidah-dan-dasar-mulut.md"
+   },
+   {
+    "title": "Sendi temporomandibula",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-08-sendi-temporomandibula.md"
+   },
+   {
+    "title": "Saraf trigeminus",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-09-saraf-trigeminus.md"
+   },
+   {
+    "title": "Saraf fasialis dan saraf kranial lain",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-10-saraf-fasialis-dan-saraf-kranial-lain.md"
+   },
+   {
+    "title": "Arteri, vena, dan sinus dural",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-11-arteri-vena-dan-sinus-dural.md"
+   },
+   {
+    "title": "Limfonodi kepala dan leher",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-12-limfonodi-kepala-dan-leher.md"
+   },
+   {
+    "title": "Kelenjar saliva mayor",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-13-kelenjar-saliva-mayor.md"
+   },
+   {
+    "title": "Faring dan laring",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-14-faring-dan-laring.md"
+   },
+   {
+    "title": "Ruang fasia",
+    "file": "fkg-anatomi-kepala-dan-leher/bab-15-ruang-fasia.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-histologi-umum",
+  "name": "Histologi Umum",
+  "group": "Ilmu biomedik dasar",
+  "description": "5 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Epitel dan jaringan ikat",
+    "file": "fkg-histologi-umum/bab-01-epitel-dan-jaringan-ikat.md"
+   },
+   {
+    "title": "Tulang rawan dan tulang",
+    "file": "fkg-histologi-umum/bab-02-tulang-rawan-dan-tulang.md"
+   },
+   {
+    "title": "Otot dan saraf",
+    "file": "fkg-histologi-umum/bab-03-otot-dan-saraf.md"
+   },
+   {
+    "title": "Darah, pembuluh, dan jaringan limfoid",
+    "file": "fkg-histologi-umum/bab-04-darah-pembuluh-dan-jaringan-limfoid.md"
+   },
+   {
+    "title": "Organ cerna, napas, dan endokrin",
+    "file": "fkg-histologi-umum/bab-05-organ-cerna-napas-dan-endokrin.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-embriologi-dan-tumbuh-kembang-dentokraniofasial",
+  "name": "Embriologi dan Tumbuh Kembang Dentokraniofasial",
+  "group": "Ilmu biomedik dasar",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Embriologi umum",
+    "file": "fkg-embriologi-dan-tumbuh-kembang-dentokraniofasial/bab-01-embriologi-umum.md"
+   },
+   {
+    "title": "Lengkung faring",
+    "file": "fkg-embriologi-dan-tumbuh-kembang-dentokraniofasial/bab-02-lengkung-faring.md"
+   },
+   {
+    "title": "Perkembangan wajah dan palatum",
+    "file": "fkg-embriologi-dan-tumbuh-kembang-dentokraniofasial/bab-03-perkembangan-wajah-dan-palatum.md"
+   },
+   {
+    "title": "Celah bibir dan langit-langit",
+    "file": "fkg-embriologi-dan-tumbuh-kembang-dentokraniofasial/bab-04-celah-bibir-dan-langit-langit.md"
+   },
+   {
+    "title": "Perkembangan lidah dan kelenjar saliva",
+    "file": "fkg-embriologi-dan-tumbuh-kembang-dentokraniofasial/bab-05-perkembangan-lidah-dan-kelenjar-saliva.md"
+   },
+   {
+    "title": "Pertumbuhan tulang kraniofasial",
+    "file": "fkg-embriologi-dan-tumbuh-kembang-dentokraniofasial/bab-06-pertumbuhan-tulang-kraniofasial.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-histologi-mulut-dan-gigi",
+  "name": "Histologi Mulut dan Gigi",
+  "group": "Ilmu biomedik dasar",
+  "description": "9 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Tahap bud, cap, dan bell",
+    "file": "fkg-histologi-mulut-dan-gigi/bab-01-tahap-bud-cap-dan-bell.md"
+   },
+   {
+    "title": "Pembentukan mahkota dan akar",
+    "file": "fkg-histologi-mulut-dan-gigi/bab-02-pembentukan-mahkota-dan-akar.md"
+   },
+   {
+    "title": "Amelogenesis dan email",
+    "file": "fkg-histologi-mulut-dan-gigi/bab-03-amelogenesis-dan-email.md"
+   },
+   {
+    "title": "Dentinogenesis dan dentin",
+    "file": "fkg-histologi-mulut-dan-gigi/bab-04-dentinogenesis-dan-dentin.md"
+   },
+   {
+    "title": "Pulpa",
+    "file": "fkg-histologi-mulut-dan-gigi/bab-05-pulpa.md"
+   },
+   {
+    "title": "Sementum, ligamen periodontal, dan tulang alveolar",
+    "file": "fkg-histologi-mulut-dan-gigi/bab-06-sementum-ligamen-periodontal-dan-tulang-alveolar.md"
+   },
+   {
+    "title": "Mukosa mulut",
+    "file": "fkg-histologi-mulut-dan-gigi/bab-07-mukosa-mulut.md"
+   },
+   {
+    "title": "Histologi kelenjar saliva",
+    "file": "fkg-histologi-mulut-dan-gigi/bab-08-histologi-kelenjar-saliva.md"
+   },
+   {
+    "title": "Erupsi dan eksfoliasi",
+    "file": "fkg-histologi-mulut-dan-gigi/bab-09-erupsi-dan-eksfoliasi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-fisiologi-umum",
+  "name": "Fisiologi Umum",
+  "group": "Ilmu biomedik dasar",
+  "description": "9 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Homeostasis dan membran sel",
+    "file": "fkg-fisiologi-umum/bab-01-homeostasis-dan-membran-sel.md"
+   },
+   {
+    "title": "Saraf, sinaps, dan otot",
+    "file": "fkg-fisiologi-umum/bab-02-saraf-sinaps-dan-otot.md"
+   },
+   {
+    "title": "Kardiovaskular",
+    "file": "fkg-fisiologi-umum/bab-03-kardiovaskular.md"
+   },
+   {
+    "title": "Darah dan hemostasis",
+    "file": "fkg-fisiologi-umum/bab-04-darah-dan-hemostasis.md"
+   },
+   {
+    "title": "Respirasi",
+    "file": "fkg-fisiologi-umum/bab-05-respirasi.md"
+   },
+   {
+    "title": "Ginjal, cairan, dan asam basa",
+    "file": "fkg-fisiologi-umum/bab-06-ginjal-cairan-dan-asam-basa.md"
+   },
+   {
+    "title": "Pencernaan",
+    "file": "fkg-fisiologi-umum/bab-07-pencernaan.md"
+   },
+   {
+    "title": "Endokrin dan hormon",
+    "file": "fkg-fisiologi-umum/bab-08-endokrin-dan-hormon.md"
+   },
+   {
+    "title": "Reproduksi dan kehamilan",
+    "file": "fkg-fisiologi-umum/bab-09-reproduksi-dan-kehamilan.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-biologi-oral",
+  "name": "Biologi Oral",
+  "group": "Biologi oral",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Komposisi dan fungsi saliva",
+    "file": "fkg-biologi-oral/bab-01-komposisi-dan-fungsi-saliva.md"
+   },
+   {
+    "title": "Regulasi sekresi saliva",
+    "file": "fkg-biologi-oral/bab-02-regulasi-sekresi-saliva.md"
+   },
+   {
+    "title": "Pelikel dan cairan krevikular",
+    "file": "fkg-biologi-oral/bab-03-pelikel-dan-cairan-krevikular.md"
+   },
+   {
+    "title": "Perubahan rongga mulut karena usia",
+    "file": "fkg-biologi-oral/bab-04-perubahan-rongga-mulut-karena-usia.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-fisiologi-stomatognatik",
+  "name": "Fisiologi Stomatognatik",
+  "group": "Biologi oral",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Mastikasi dan refleks rahang",
+    "file": "fkg-fisiologi-stomatognatik/bab-01-mastikasi-dan-refleks-rahang.md"
+   },
+   {
+    "title": "Penelanan",
+    "file": "fkg-fisiologi-stomatognatik/bab-02-penelanan.md"
+   },
+   {
+    "title": "Fonetik",
+    "file": "fkg-fisiologi-stomatognatik/bab-03-fonetik.md"
+   },
+   {
+    "title": "Pengecapan dan penciuman",
+    "file": "fkg-fisiologi-stomatognatik/bab-04-pengecapan-dan-penciuman.md"
+   },
+   {
+    "title": "Sensasi dan propriosepsi oral",
+    "file": "fkg-fisiologi-stomatognatik/bab-05-sensasi-dan-propriosepsi-oral.md"
+   },
+   {
+    "title": "Fisiologi nyeri orofasial",
+    "file": "fkg-fisiologi-stomatognatik/bab-06-fisiologi-nyeri-orofasial.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-anatomi-gigi-morfologi",
+  "name": "Anatomi Gigi (Morfologi)",
+  "group": "Biologi oral",
+  "description": "12 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Istilah, bidang, dan penomoran gigi",
+    "file": "fkg-anatomi-gigi-morfologi/bab-01-istilah-bidang-dan-penomoran-gigi.md"
+   },
+   {
+    "title": "Insisivus",
+    "file": "fkg-anatomi-gigi-morfologi/bab-02-insisivus.md"
+   },
+   {
+    "title": "Kaninus",
+    "file": "fkg-anatomi-gigi-morfologi/bab-03-kaninus.md"
+   },
+   {
+    "title": "Premolar",
+    "file": "fkg-anatomi-gigi-morfologi/bab-04-premolar.md"
+   },
+   {
+    "title": "Molar atas",
+    "file": "fkg-anatomi-gigi-morfologi/bab-05-molar-atas.md"
+   },
+   {
+    "title": "Molar bawah",
+    "file": "fkg-anatomi-gigi-morfologi/bab-06-molar-bawah.md"
+   },
+   {
+    "title": "Molar ketiga dan variasi",
+    "file": "fkg-anatomi-gigi-morfologi/bab-07-molar-ketiga-dan-variasi.md"
+   },
+   {
+    "title": "Anatomi akar",
+    "file": "fkg-anatomi-gigi-morfologi/bab-08-anatomi-akar.md"
+   },
+   {
+    "title": "Gigi sulung",
+    "file": "fkg-anatomi-gigi-morfologi/bab-09-gigi-sulung.md"
+   },
+   {
+    "title": "Kronologi erupsi",
+    "file": "fkg-anatomi-gigi-morfologi/bab-10-kronologi-erupsi.md"
+   },
+   {
+    "title": "Identifikasi gigi lepas",
+    "file": "fkg-anatomi-gigi-morfologi/bab-11-identifikasi-gigi-lepas.md"
+   },
+   {
+    "title": "Carving dan wax-up",
+    "file": "fkg-anatomi-gigi-morfologi/bab-12-carving-dan-wax-up.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-oklusi",
+  "name": "Oklusi",
+  "group": "Biologi oral",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Perkembangan oklusi",
+    "file": "fkg-oklusi/bab-01-perkembangan-oklusi.md"
+   },
+   {
+    "title": "Susunan gigi dan kurva oklusal",
+    "file": "fkg-oklusi/bab-02-susunan-gigi-dan-kurva-oklusal.md"
+   },
+   {
+    "title": "Hubungan rahang dan dimensi vertikal",
+    "file": "fkg-oklusi/bab-03-hubungan-rahang-dan-dimensi-vertikal.md"
+   },
+   {
+    "title": "Oklusi statis",
+    "file": "fkg-oklusi/bab-04-oklusi-statis.md"
+   },
+   {
+    "title": "Oklusi dinamis dan gerak batas",
+    "file": "fkg-oklusi/bab-05-oklusi-dinamis-dan-gerak-batas.md"
+   },
+   {
+    "title": "Artikulator dan facebow",
+    "file": "fkg-oklusi/bab-06-artikulator-dan-facebow.md"
+   },
+   {
+    "title": "Trauma oklusi dan penyesuaian",
+    "file": "fkg-oklusi/bab-07-trauma-oklusi-dan-penyesuaian.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-mikrobiologi-umum-dan-parasitologi",
+  "name": "Mikrobiologi Umum dan Parasitologi",
+  "group": "Mikrobiologi, patologi, dan farmakologi",
+  "description": "5 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Bakteri",
+    "file": "fkg-mikrobiologi-umum-dan-parasitologi/bab-01-bakteri.md"
+   },
+   {
+    "title": "Virus",
+    "file": "fkg-mikrobiologi-umum-dan-parasitologi/bab-02-virus.md"
+   },
+   {
+    "title": "Jamur",
+    "file": "fkg-mikrobiologi-umum-dan-parasitologi/bab-03-jamur.md"
+   },
+   {
+    "title": "Parasit yang relevan",
+    "file": "fkg-mikrobiologi-umum-dan-parasitologi/bab-04-parasit-yang-relevan.md"
+   },
+   {
+    "title": "Antimikroba dan uji kepekaan",
+    "file": "fkg-mikrobiologi-umum-dan-parasitologi/bab-05-antimikroba-dan-uji-kepekaan.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-mikrobiologi-oral",
+  "name": "Mikrobiologi Oral",
+  "group": "Mikrobiologi, patologi, dan farmakologi",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Ekologi mikroba mulut",
+    "file": "fkg-mikrobiologi-oral/bab-01-ekologi-mikroba-mulut.md"
+   },
+   {
+    "title": "Biofilm gigi",
+    "file": "fkg-mikrobiologi-oral/bab-02-biofilm-gigi.md"
+   },
+   {
+    "title": "Mikrobiologi karies",
+    "file": "fkg-mikrobiologi-oral/bab-03-mikrobiologi-karies.md"
+   },
+   {
+    "title": "Mikrobiologi periodontal",
+    "file": "fkg-mikrobiologi-oral/bab-04-mikrobiologi-periodontal.md"
+   },
+   {
+    "title": "Mikrobiologi endodontik",
+    "file": "fkg-mikrobiologi-oral/bab-05-mikrobiologi-endodontik.md"
+   },
+   {
+    "title": "Infeksi fokal",
+    "file": "fkg-mikrobiologi-oral/bab-06-infeksi-fokal.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-imunologi",
+  "name": "Imunologi",
+  "group": "Mikrobiologi, patologi, dan farmakologi",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Imunitas bawaan",
+    "file": "fkg-imunologi/bab-01-imunitas-bawaan.md"
+   },
+   {
+    "title": "Imunitas adaptif",
+    "file": "fkg-imunologi/bab-02-imunitas-adaptif.md"
+   },
+   {
+    "title": "Imunologi mukosa dan saliva",
+    "file": "fkg-imunologi/bab-03-imunologi-mukosa-dan-saliva.md"
+   },
+   {
+    "title": "Hipersensitivitas",
+    "file": "fkg-imunologi/bab-04-hipersensitivitas.md"
+   },
+   {
+    "title": "Autoimun dan imunodefisiensi",
+    "file": "fkg-imunologi/bab-05-autoimun-dan-imunodefisiensi.md"
+   },
+   {
+    "title": "Vaksin dan imunisasi",
+    "file": "fkg-imunologi/bab-06-vaksin-dan-imunisasi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-patologi-umum",
+  "name": "Patologi Umum",
+  "group": "Mikrobiologi, patologi, dan farmakologi",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Adaptasi, jejas, dan kematian sel",
+    "file": "fkg-patologi-umum/bab-01-adaptasi-jejas-dan-kematian-sel.md"
+   },
+   {
+    "title": "Radang akut",
+    "file": "fkg-patologi-umum/bab-02-radang-akut.md"
+   },
+   {
+    "title": "Radang kronis",
+    "file": "fkg-patologi-umum/bab-03-radang-kronis.md"
+   },
+   {
+    "title": "Penyembuhan luka",
+    "file": "fkg-patologi-umum/bab-04-penyembuhan-luka.md"
+   },
+   {
+    "title": "Penyembuhan tulang dan soket",
+    "file": "fkg-patologi-umum/bab-05-penyembuhan-tulang-dan-soket.md"
+   },
+   {
+    "title": "Gangguan sirkulasi dan syok",
+    "file": "fkg-patologi-umum/bab-06-gangguan-sirkulasi-dan-syok.md"
+   },
+   {
+    "title": "Neoplasia dan karsinogenesis",
+    "file": "fkg-patologi-umum/bab-07-neoplasia-dan-karsinogenesis.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-patologi-klinik",
+  "name": "Patologi Klinik (FKG)",
+  "group": "Mikrobiologi, patologi, dan farmakologi",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Darah lengkap",
+    "file": "fkg-patologi-klinik/bab-01-darah-lengkap.md"
+   },
+   {
+    "title": "Gula darah, hati, dan ginjal",
+    "file": "fkg-patologi-klinik/bab-02-gula-darah-hati-dan-ginjal.md"
+   },
+   {
+    "title": "Faal hemostasis",
+    "file": "fkg-patologi-klinik/bab-03-faal-hemostasis.md"
+   },
+   {
+    "title": "Serologi infeksi",
+    "file": "fkg-patologi-klinik/bab-04-serologi-infeksi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-farmakologi-kedokteran-gigi",
+  "name": "Farmakologi Kedokteran Gigi",
+  "group": "Mikrobiologi, patologi, dan farmakologi",
+  "description": "14 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Farmakokinetik",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-01-farmakokinetik.md"
+   },
+   {
+    "title": "Farmakodinamik",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-02-farmakodinamik.md"
+   },
+   {
+    "title": "Analgesik non-opioid dan NSAID",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-03-analgesik-non-opioid-dan-nsaid.md"
+   },
+   {
+    "title": "Opioid",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-04-opioid.md"
+   },
+   {
+    "title": "Kortikosteroid",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-05-kortikosteroid.md"
+   },
+   {
+    "title": "Antibiotik dan resistensi",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-06-antibiotik-dan-resistensi.md"
+   },
+   {
+    "title": "Profilaksis antibiotik",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-07-profilaksis-antibiotik.md"
+   },
+   {
+    "title": "Antijamur dan antivirus",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-08-antijamur-dan-antivirus.md"
+   },
+   {
+    "title": "Antiseptik dan obat kumur",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-09-antiseptik-dan-obat-kumur.md"
+   },
+   {
+    "title": "Sedatif dan ansiolitik",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-10-sedatif-dan-ansiolitik.md"
+   },
+   {
+    "title": "Hemostatik dan antikoagulan",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-11-hemostatik-dan-antikoagulan.md"
+   },
+   {
+    "title": "Obat pada ibu hamil, anak, dan lansia",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-12-obat-pada-ibu-hamil-anak-dan-lansia.md"
+   },
+   {
+    "title": "Penulisan resep",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-13-penulisan-resep.md"
+   },
+   {
+    "title": "Interaksi dan efek samping di mulut",
+    "file": "fkg-farmakologi-kedokteran-gigi/bab-14-interaksi-dan-efek-samping-di-mulut.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-material-kedokteran-gigi",
+  "name": "Material Kedokteran Gigi",
+  "group": "Material, teknologi, dan radiologi",
+  "description": "13 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Sifat fisik, mekanik, dan biokompatibilitas",
+    "file": "fkg-material-kedokteran-gigi/bab-01-sifat-fisik-mekanik-dan-biokompatibilitas.md"
+   },
+   {
+    "title": "Gipsum",
+    "file": "fkg-material-kedokteran-gigi/bab-02-gipsum.md"
+   },
+   {
+    "title": "Bahan cetak",
+    "file": "fkg-material-kedokteran-gigi/bab-03-bahan-cetak.md"
+   },
+   {
+    "title": "Malam dan bahan tanam",
+    "file": "fkg-material-kedokteran-gigi/bab-04-malam-dan-bahan-tanam.md"
+   },
+   {
+    "title": "Resin komposit dan adhesif",
+    "file": "fkg-material-kedokteran-gigi/bab-05-resin-komposit-dan-adhesif.md"
+   },
+   {
+    "title": "Semen ionomer kaca, luting, dan basis",
+    "file": "fkg-material-kedokteran-gigi/bab-06-semen-ionomer-kaca-luting-dan-basis.md"
+   },
+   {
+    "title": "Amalgam",
+    "file": "fkg-material-kedokteran-gigi/bab-07-amalgam.md"
+   },
+   {
+    "title": "Logam dan aloi cor",
+    "file": "fkg-material-kedokteran-gigi/bab-08-logam-dan-aloi-cor.md"
+   },
+   {
+    "title": "Keramik dan zirkonia",
+    "file": "fkg-material-kedokteran-gigi/bab-09-keramik-dan-zirkonia.md"
+   },
+   {
+    "title": "Resin akrilik",
+    "file": "fkg-material-kedokteran-gigi/bab-10-resin-akrilik.md"
+   },
+   {
+    "title": "Material endodontik dan bioaktif",
+    "file": "fkg-material-kedokteran-gigi/bab-11-material-endodontik-dan-bioaktif.md"
+   },
+   {
+    "title": "Material implan dan graft",
+    "file": "fkg-material-kedokteran-gigi/bab-12-material-implan-dan-graft.md"
+   },
+   {
+    "title": "Abrasif dan poles",
+    "file": "fkg-material-kedokteran-gigi/bab-13-abrasif-dan-poles.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-teknologi-kedokteran-gigi-dan-digital",
+  "name": "Teknologi Kedokteran Gigi dan Digital",
+  "group": "Material, teknologi, dan radiologi",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Alur kerja laboratorium gigi",
+    "file": "fkg-teknologi-kedokteran-gigi-dan-digital/bab-01-alur-kerja-laboratorium-gigi.md"
+   },
+   {
+    "title": "Pengecoran dan penyolderan",
+    "file": "fkg-teknologi-kedokteran-gigi-dan-digital/bab-02-pengecoran-dan-penyolderan.md"
+   },
+   {
+    "title": "Pemrosesan akrilik",
+    "file": "fkg-teknologi-kedokteran-gigi-dan-digital/bab-03-pemrosesan-akrilik.md"
+   },
+   {
+    "title": "CAD/CAM dan cetak 3D",
+    "file": "fkg-teknologi-kedokteran-gigi-dan-digital/bab-04-cad-cam-dan-cetak-3d.md"
+   },
+   {
+    "title": "Pemindai intraoral dan desain digital",
+    "file": "fkg-teknologi-kedokteran-gigi-dan-digital/bab-05-pemindai-intraoral-dan-desain-digital.md"
+   },
+   {
+    "title": "Fotografi kedokteran gigi",
+    "file": "fkg-teknologi-kedokteran-gigi-dan-digital/bab-06-fotografi-kedokteran-gigi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-radiologi-dasar-dan-teknik",
+  "name": "Radiologi: Dasar dan Teknik",
+  "group": "Material, teknologi, dan radiologi",
+  "description": "9 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Fisika sinar-X",
+    "file": "fkg-radiologi-dasar-dan-teknik/bab-01-fisika-sinar-x.md"
+   },
+   {
+    "title": "Biologi radiasi",
+    "file": "fkg-radiologi-dasar-dan-teknik/bab-02-biologi-radiasi.md"
+   },
+   {
+    "title": "Proteksi dan regulasi",
+    "file": "fkg-radiologi-dasar-dan-teknik/bab-03-proteksi-dan-regulasi.md"
+   },
+   {
+    "title": "Reseptor dan pencitraan digital",
+    "file": "fkg-radiologi-dasar-dan-teknik/bab-04-reseptor-dan-pencitraan-digital.md"
+   },
+   {
+    "title": "Periapikal",
+    "file": "fkg-radiologi-dasar-dan-teknik/bab-05-periapikal.md"
+   },
+   {
+    "title": "Bitewing dan oklusal",
+    "file": "fkg-radiologi-dasar-dan-teknik/bab-06-bitewing-dan-oklusal.md"
+   },
+   {
+    "title": "Panoramik",
+    "file": "fkg-radiologi-dasar-dan-teknik/bab-07-panoramik.md"
+   },
+   {
+    "title": "Sefalometri",
+    "file": "fkg-radiologi-dasar-dan-teknik/bab-08-sefalometri.md"
+   },
+   {
+    "title": "CBCT, CT, MRI, dan USG",
+    "file": "fkg-radiologi-dasar-dan-teknik/bab-09-cbct-ct-mri-dan-usg.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-radiologi-interpretasi",
+  "name": "Radiologi: Interpretasi",
+  "group": "Material, teknologi, dan radiologi",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Anatomi radiografis normal",
+    "file": "fkg-radiologi-interpretasi/bab-01-anatomi-radiografis-normal.md"
+   },
+   {
+    "title": "Kesalahan dan artefak",
+    "file": "fkg-radiologi-interpretasi/bab-02-kesalahan-dan-artefak.md"
+   },
+   {
+    "title": "Karies dan periodontal",
+    "file": "fkg-radiologi-interpretasi/bab-03-karies-dan-periodontal.md"
+   },
+   {
+    "title": "Kelainan periapikal",
+    "file": "fkg-radiologi-interpretasi/bab-04-kelainan-periapikal.md"
+   },
+   {
+    "title": "Lesi radiolusen rahang",
+    "file": "fkg-radiologi-interpretasi/bab-05-lesi-radiolusen-rahang.md"
+   },
+   {
+    "title": "Lesi radiopak dan campuran",
+    "file": "fkg-radiologi-interpretasi/bab-06-lesi-radiopak-dan-campuran.md"
+   },
+   {
+    "title": "Trauma dan sinus",
+    "file": "fkg-radiologi-interpretasi/bab-07-trauma-dan-sinus.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-ilmu-penyakit-dalam",
+  "name": "Ilmu Penyakit Dalam",
+  "group": "Ilmu kedokteran klinik",
+  "description": "13 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Hipertensi",
+    "file": "fkg-ilmu-penyakit-dalam/bab-01-hipertensi.md"
+   },
+   {
+    "title": "Jantung koroner dan gagal jantung",
+    "file": "fkg-ilmu-penyakit-dalam/bab-02-jantung-koroner-dan-gagal-jantung.md"
+   },
+   {
+    "title": "Endokarditis infektif",
+    "file": "fkg-ilmu-penyakit-dalam/bab-03-endokarditis-infektif.md"
+   },
+   {
+    "title": "Diabetes melitus",
+    "file": "fkg-ilmu-penyakit-dalam/bab-04-diabetes-melitus.md"
+   },
+   {
+    "title": "Tiroid dan adrenal",
+    "file": "fkg-ilmu-penyakit-dalam/bab-05-tiroid-dan-adrenal.md"
+   },
+   {
+    "title": "Gangguan perdarahan dan antikoagulan",
+    "file": "fkg-ilmu-penyakit-dalam/bab-06-gangguan-perdarahan-dan-antikoagulan.md"
+   },
+   {
+    "title": "Anemia dan keganasan darah",
+    "file": "fkg-ilmu-penyakit-dalam/bab-07-anemia-dan-keganasan-darah.md"
+   },
+   {
+    "title": "Asma dan PPOK",
+    "file": "fkg-ilmu-penyakit-dalam/bab-08-asma-dan-ppok.md"
+   },
+   {
+    "title": "Tuberkulosis",
+    "file": "fkg-ilmu-penyakit-dalam/bab-09-tuberkulosis.md"
+   },
+   {
+    "title": "Hati dan hepatitis",
+    "file": "fkg-ilmu-penyakit-dalam/bab-10-hati-dan-hepatitis.md"
+   },
+   {
+    "title": "Ginjal",
+    "file": "fkg-ilmu-penyakit-dalam/bab-11-ginjal.md"
+   },
+   {
+    "title": "HIV/AIDS",
+    "file": "fkg-ilmu-penyakit-dalam/bab-12-hiv-aids.md"
+   },
+   {
+    "title": "Alergi",
+    "file": "fkg-ilmu-penyakit-dalam/bab-13-alergi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-ilmu-kesehatan-anak",
+  "name": "Ilmu Kesehatan Anak",
+  "group": "Ilmu kedokteran klinik",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Pertumbuhan dan perkembangan anak",
+    "file": "fkg-ilmu-kesehatan-anak/bab-01-pertumbuhan-dan-perkembangan-anak.md"
+   },
+   {
+    "title": "Imunisasi",
+    "file": "fkg-ilmu-kesehatan-anak/bab-02-imunisasi.md"
+   },
+   {
+    "title": "Penyakit infeksi anak dengan tanda di mulut",
+    "file": "fkg-ilmu-kesehatan-anak/bab-03-penyakit-infeksi-anak-dengan-tanda-di-mulut.md"
+   },
+   {
+    "title": "Penyakit kronis anak yang memengaruhi perawatan gigi",
+    "file": "fkg-ilmu-kesehatan-anak/bab-04-penyakit-kronis-anak-yang-memengaruhi-perawatan-gigi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-neurologi-dan-psikiatri",
+  "name": "Neurologi dan Psikiatri",
+  "group": "Ilmu kedokteran klinik",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Epilepsi dan stroke",
+    "file": "fkg-neurologi-dan-psikiatri/bab-01-epilepsi-dan-stroke.md"
+   },
+   {
+    "title": "Nyeri kepala dan neuropati kranial",
+    "file": "fkg-neurologi-dan-psikiatri/bab-02-nyeri-kepala-dan-neuropati-kranial.md"
+   },
+   {
+    "title": "Cemas, depresi, dan fobia dental",
+    "file": "fkg-neurologi-dan-psikiatri/bab-03-cemas-depresi-dan-fobia-dental.md"
+   },
+   {
+    "title": "Gangguan makan, zat, dan kejiwaan lain",
+    "file": "fkg-neurologi-dan-psikiatri/bab-04-gangguan-makan-zat-dan-kejiwaan-lain.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-tht-mata-dan-kulit",
+  "name": "THT, Mata, dan Kulit",
+  "group": "Ilmu kedokteran klinik",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Penyakit hidung dan sinus",
+    "file": "fkg-tht-mata-dan-kulit/bab-01-penyakit-hidung-dan-sinus.md"
+   },
+   {
+    "title": "Penyakit faring, laring, dan telinga",
+    "file": "fkg-tht-mata-dan-kulit/bab-02-penyakit-faring-laring-dan-telinga.md"
+   },
+   {
+    "title": "Mata dan trauma orbita",
+    "file": "fkg-tht-mata-dan-kulit/bab-03-mata-dan-trauma-orbita.md"
+   },
+   {
+    "title": "Penyakit kulit dengan tanda di mulut",
+    "file": "fkg-tht-mata-dan-kulit/bab-04-penyakit-kulit-dengan-tanda-di-mulut.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-bedah-umum-dan-anestesiologi",
+  "name": "Bedah Umum dan Anestesiologi",
+  "group": "Ilmu kedokteran klinik",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Luka, infeksi bedah, dan asepsis",
+    "file": "fkg-bedah-umum-dan-anestesiologi/bab-01-luka-infeksi-bedah-dan-asepsis.md"
+   },
+   {
+    "title": "Cairan, syok, dan transfusi",
+    "file": "fkg-bedah-umum-dan-anestesiologi/bab-02-cairan-syok-dan-transfusi.md"
+   },
+   {
+    "title": "Penilaian jalan napas dan praanestesi",
+    "file": "fkg-bedah-umum-dan-anestesiologi/bab-03-penilaian-jalan-napas-dan-praanestesi.md"
+   },
+   {
+    "title": "Anestesi umum dan sedasi",
+    "file": "fkg-bedah-umum-dan-anestesiologi/bab-04-anestesi-umum-dan-sedasi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-kehamilan-dan-onkologi-klinik",
+  "name": "Kehamilan dan Onkologi Klinik",
+  "group": "Ilmu kedokteran klinik",
+  "description": "2 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Kehamilan dan menyusui",
+    "file": "fkg-kehamilan-dan-onkologi-klinik/bab-01-kehamilan-dan-menyusui.md"
+   },
+   {
+    "title": "Kemoterapi, radioterapi, dan bisfosfonat",
+    "file": "fkg-kehamilan-dan-onkologi-klinik/bab-02-kemoterapi-radioterapi-dan-bisfosfonat.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-keterampilan-klinik-dasar",
+  "name": "Keterampilan Klinik Dasar",
+  "group": "Diagnosis, keselamatan, dan kegawatdaruratan",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Posisi kerja, ergonomi, dan instrumen dasar",
+    "file": "fkg-keterampilan-klinik-dasar/bab-01-posisi-kerja-ergonomi-dan-instrumen-dasar.md"
+   },
+   {
+    "title": "Isolasi daerah kerja",
+    "file": "fkg-keterampilan-klinik-dasar/bab-02-isolasi-daerah-kerja.md"
+   },
+   {
+    "title": "Penjahitan, injeksi, dan akses vena",
+    "file": "fkg-keterampilan-klinik-dasar/bab-03-penjahitan-injeksi-dan-akses-vena.md"
+   },
+   {
+    "title": "Mencetak rahang dan membuat model",
+    "file": "fkg-keterampilan-klinik-dasar/bab-04-mencetak-rahang-dan-membuat-model.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-kontrol-infeksi-dan-keselamatan-pasien",
+  "name": "Kontrol Infeksi dan Keselamatan Pasien",
+  "group": "Diagnosis, keselamatan, dan kegawatdaruratan",
+  "description": "9 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Rantai infeksi dan kebersihan tangan",
+    "file": "fkg-kontrol-infeksi-dan-keselamatan-pasien/bab-01-rantai-infeksi-dan-kebersihan-tangan.md"
+   },
+   {
+    "title": "Alat pelindung diri",
+    "file": "fkg-kontrol-infeksi-dan-keselamatan-pasien/bab-02-alat-pelindung-diri.md"
+   },
+   {
+    "title": "Spaulding dan sterilisasi",
+    "file": "fkg-kontrol-infeksi-dan-keselamatan-pasien/bab-03-spaulding-dan-sterilisasi.md"
+   },
+   {
+    "title": "Disinfeksi, water line, dan aerosol",
+    "file": "fkg-kontrol-infeksi-dan-keselamatan-pasien/bab-04-disinfeksi-water-line-dan-aerosol.md"
+   },
+   {
+    "title": "Vaksinasi dan pajanan tajam",
+    "file": "fkg-kontrol-infeksi-dan-keselamatan-pasien/bab-05-vaksinasi-dan-pajanan-tajam.md"
+   },
+   {
+    "title": "Limbah medis",
+    "file": "fkg-kontrol-infeksi-dan-keselamatan-pasien/bab-06-limbah-medis.md"
+   },
+   {
+    "title": "Insiden dan analisis akar masalah",
+    "file": "fkg-kontrol-infeksi-dan-keselamatan-pasien/bab-07-insiden-dan-analisis-akar-masalah.md"
+   },
+   {
+    "title": "Komunikasi SBAR",
+    "file": "fkg-kontrol-infeksi-dan-keselamatan-pasien/bab-08-komunikasi-sbar.md"
+   },
+   {
+    "title": "Ergonomi dan K3",
+    "file": "fkg-kontrol-infeksi-dan-keselamatan-pasien/bab-09-ergonomi-dan-k3.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-diagnosis-oral-dan-rencana-perawatan",
+  "name": "Diagnosis Oral dan Rencana Perawatan",
+  "group": "Diagnosis, keselamatan, dan kegawatdaruratan",
+  "description": "8 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Anamnesis dan riwayat medis",
+    "file": "fkg-diagnosis-oral-dan-rencana-perawatan/bab-01-anamnesis-dan-riwayat-medis.md"
+   },
+   {
+    "title": "Tanda vital dan klasifikasi ASA",
+    "file": "fkg-diagnosis-oral-dan-rencana-perawatan/bab-02-tanda-vital-dan-klasifikasi-asa.md"
+   },
+   {
+    "title": "Pemeriksaan ekstraoral dan jaringan lunak",
+    "file": "fkg-diagnosis-oral-dan-rencana-perawatan/bab-03-pemeriksaan-ekstraoral-dan-jaringan-lunak.md"
+   },
+   {
+    "title": "Pemeriksaan gigi, odontogram, dan indeks",
+    "file": "fkg-diagnosis-oral-dan-rencana-perawatan/bab-04-pemeriksaan-gigi-odontogram-dan-indeks.md"
+   },
+   {
+    "title": "Tes pulpa, perkusi, dan penunjang",
+    "file": "fkg-diagnosis-oral-dan-rencana-perawatan/bab-05-tes-pulpa-perkusi-dan-penunjang.md"
+   },
+   {
+    "title": "Skrining kanker mulut",
+    "file": "fkg-diagnosis-oral-dan-rencana-perawatan/bab-06-skrining-kanker-mulut.md"
+   },
+   {
+    "title": "Diagnosis banding dan rencana perawatan",
+    "file": "fkg-diagnosis-oral-dan-rencana-perawatan/bab-07-diagnosis-banding-dan-rencana-perawatan.md"
+   },
+   {
+    "title": "Rekam medis dan rujukan",
+    "file": "fkg-diagnosis-oral-dan-rencana-perawatan/bab-08-rekam-medis-dan-rujukan.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-kegawatdaruratan-medik-dental",
+  "name": "Kegawatdaruratan Medik Dental",
+  "group": "Diagnosis, keselamatan, dan kegawatdaruratan",
+  "description": "8 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Persiapan dan emergency kit",
+    "file": "fkg-kegawatdaruratan-medik-dental/bab-01-persiapan-dan-emergency-kit.md"
+   },
+   {
+    "title": "Sinkop dan hipoglikemia",
+    "file": "fkg-kegawatdaruratan-medik-dental/bab-02-sinkop-dan-hipoglikemia.md"
+   },
+   {
+    "title": "Anafilaksis dan asma",
+    "file": "fkg-kegawatdaruratan-medik-dental/bab-03-anafilaksis-dan-asma.md"
+   },
+   {
+    "title": "Nyeri dada dan henti jantung",
+    "file": "fkg-kegawatdaruratan-medik-dental/bab-04-nyeri-dada-dan-henti-jantung.md"
+   },
+   {
+    "title": "Kejang dan krisis hipertensi",
+    "file": "fkg-kegawatdaruratan-medik-dental/bab-05-kejang-dan-krisis-hipertensi.md"
+   },
+   {
+    "title": "Aspirasi dan sumbatan jalan napas",
+    "file": "fkg-kegawatdaruratan-medik-dental/bab-06-aspirasi-dan-sumbatan-jalan-napas.md"
+   },
+   {
+    "title": "Toksisitas anestetik lokal",
+    "file": "fkg-kegawatdaruratan-medik-dental/bab-07-toksisitas-anestetik-lokal.md"
+   },
+   {
+    "title": "Bantuan hidup dasar",
+    "file": "fkg-kegawatdaruratan-medik-dental/bab-08-bantuan-hidup-dasar.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-kariologi",
+  "name": "Kariologi",
+  "group": "Konservasi gigi",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Teori karies, demineralisasi, dan remineralisasi",
+    "file": "fkg-kariologi/bab-01-teori-karies-demineralisasi-dan-remineralisasi.md"
+   },
+   {
+    "title": "Diet dan saliva",
+    "file": "fkg-kariologi/bab-02-diet-dan-saliva.md"
+   },
+   {
+    "title": "Histopatologi karies",
+    "file": "fkg-kariologi/bab-03-histopatologi-karies.md"
+   },
+   {
+    "title": "Klasifikasi, deteksi, dan aktivitas lesi",
+    "file": "fkg-kariologi/bab-04-klasifikasi-deteksi-dan-aktivitas-lesi.md"
+   },
+   {
+    "title": "Penilaian risiko",
+    "file": "fkg-kariologi/bab-05-penilaian-risiko.md"
+   },
+   {
+    "title": "Fluor dan agen remineralisasi",
+    "file": "fkg-kariologi/bab-06-fluor-dan-agen-remineralisasi.md"
+   },
+   {
+    "title": "Sealant, infiltrasi, dan intervensi minimal",
+    "file": "fkg-kariologi/bab-07-sealant-infiltrasi-dan-intervensi-minimal.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-konservasi-operatif",
+  "name": "Konservasi Operatif",
+  "group": "Konservasi gigi",
+  "description": "12 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Instrumen dan isolasi rubber dam",
+    "file": "fkg-konservasi-operatif/bab-01-instrumen-dan-isolasi-rubber-dam.md"
+   },
+   {
+    "title": "Prinsip preparasi dan klasifikasi",
+    "file": "fkg-konservasi-operatif/bab-02-prinsip-preparasi-dan-klasifikasi.md"
+   },
+   {
+    "title": "Adhesi email dan dentin",
+    "file": "fkg-konservasi-operatif/bab-03-adhesi-email-dan-dentin.md"
+   },
+   {
+    "title": "Komposit posterior",
+    "file": "fkg-konservasi-operatif/bab-04-komposit-posterior.md"
+   },
+   {
+    "title": "Komposit anterior",
+    "file": "fkg-konservasi-operatif/bab-05-komposit-anterior.md"
+   },
+   {
+    "title": "Ionomer kaca, ART, dan amalgam",
+    "file": "fkg-konservasi-operatif/bab-06-ionomer-kaca-art-dan-amalgam.md"
+   },
+   {
+    "title": "Karies dalam dan proteksi pulpa",
+    "file": "fkg-konservasi-operatif/bab-07-karies-dalam-dan-proteksi-pulpa.md"
+   },
+   {
+    "title": "Lesi non-karies dan hipersensitivitas",
+    "file": "fkg-konservasi-operatif/bab-08-lesi-non-karies-dan-hipersensitivitas.md"
+   },
+   {
+    "title": "Gigi retak",
+    "file": "fkg-konservasi-operatif/bab-09-gigi-retak.md"
+   },
+   {
+    "title": "Inlay dan onlay",
+    "file": "fkg-konservasi-operatif/bab-10-inlay-dan-onlay.md"
+   },
+   {
+    "title": "Veneer dan bleaching",
+    "file": "fkg-konservasi-operatif/bab-11-veneer-dan-bleaching.md"
+   },
+   {
+    "title": "Evaluasi dan perbaikan restorasi",
+    "file": "fkg-konservasi-operatif/bab-12-evaluasi-dan-perbaikan-restorasi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-endodontik",
+  "name": "Endodontik",
+  "group": "Konservasi gigi",
+  "description": "14 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Biologi pulpa dan periapikal",
+    "file": "fkg-endodontik/bab-01-biologi-pulpa-dan-periapikal.md"
+   },
+   {
+    "title": "Diagnosis pulpa dan periapikal",
+    "file": "fkg-endodontik/bab-02-diagnosis-pulpa-dan-periapikal.md"
+   },
+   {
+    "title": "Seleksi kasus, anestesi, dan isolasi",
+    "file": "fkg-endodontik/bab-03-seleksi-kasus-anestesi-dan-isolasi.md"
+   },
+   {
+    "title": "Anatomi saluran akar dan akses",
+    "file": "fkg-endodontik/bab-04-anatomi-saluran-akar-dan-akses.md"
+   },
+   {
+    "title": "Panjang kerja",
+    "file": "fkg-endodontik/bab-05-panjang-kerja.md"
+   },
+   {
+    "title": "Instrumentasi manual dan rotary",
+    "file": "fkg-endodontik/bab-06-instrumentasi-manual-dan-rotary.md"
+   },
+   {
+    "title": "Irigasi dan medikamen",
+    "file": "fkg-endodontik/bab-07-irigasi-dan-medikamen.md"
+   },
+   {
+    "title": "Obturasi",
+    "file": "fkg-endodontik/bab-08-obturasi.md"
+   },
+   {
+    "title": "Terapi pulpa vital",
+    "file": "fkg-endodontik/bab-09-terapi-pulpa-vital.md"
+   },
+   {
+    "title": "Apeksifikasi dan regeneratif",
+    "file": "fkg-endodontik/bab-10-apeksifikasi-dan-regeneratif.md"
+   },
+   {
+    "title": "Kegawatan endodontik",
+    "file": "fkg-endodontik/bab-11-kegawatan-endodontik.md"
+   },
+   {
+    "title": "Kesalahan prosedur dan perawatan ulang",
+    "file": "fkg-endodontik/bab-12-kesalahan-prosedur-dan-perawatan-ulang.md"
+   },
+   {
+    "title": "Bedah endodontik",
+    "file": "fkg-endodontik/bab-13-bedah-endodontik.md"
+   },
+   {
+    "title": "Lesi endo-perio dan resorpsi",
+    "file": "fkg-endodontik/bab-14-lesi-endo-perio-dan-resorpsi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-periodonsia-dasar-dan-diagnosis",
+  "name": "Periodonsia: Dasar dan Diagnosis",
+  "group": "Periodonsia",
+  "description": "9 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Periodonsium sehat",
+    "file": "fkg-periodonsia-dasar-dan-diagnosis/bab-01-periodonsium-sehat.md"
+   },
+   {
+    "title": "Plak, kalkulus, dan patogenesis",
+    "file": "fkg-periodonsia-dasar-dan-diagnosis/bab-02-plak-kalkulus-dan-patogenesis.md"
+   },
+   {
+    "title": "Faktor risiko sistemik",
+    "file": "fkg-periodonsia-dasar-dan-diagnosis/bab-03-faktor-risiko-sistemik.md"
+   },
+   {
+    "title": "Klasifikasi penyakit periodontal",
+    "file": "fkg-periodonsia-dasar-dan-diagnosis/bab-04-klasifikasi-penyakit-periodontal.md"
+   },
+   {
+    "title": "Pemeriksaan dan probing",
+    "file": "fkg-periodonsia-dasar-dan-diagnosis/bab-05-pemeriksaan-dan-probing.md"
+   },
+   {
+    "title": "Gingivitis dan pembesaran gingiva",
+    "file": "fkg-periodonsia-dasar-dan-diagnosis/bab-06-gingivitis-dan-pembesaran-gingiva.md"
+   },
+   {
+    "title": "Periodontitis",
+    "file": "fkg-periodonsia-dasar-dan-diagnosis/bab-07-periodontitis.md"
+   },
+   {
+    "title": "Abses dan penyakit nekrotik",
+    "file": "fkg-periodonsia-dasar-dan-diagnosis/bab-08-abses-dan-penyakit-nekrotik.md"
+   },
+   {
+    "title": "Resesi dan furkasi",
+    "file": "fkg-periodonsia-dasar-dan-diagnosis/bab-09-resesi-dan-furkasi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-periodonsia-perawatan",
+  "name": "Periodonsia: Perawatan",
+  "group": "Periodonsia",
+  "description": "8 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Kontrol plak",
+    "file": "fkg-periodonsia-perawatan/bab-01-kontrol-plak.md"
+   },
+   {
+    "title": "Scaling, root planing, dan instrumen",
+    "file": "fkg-periodonsia-perawatan/bab-02-scaling-root-planing-dan-instrumen.md"
+   },
+   {
+    "title": "Terapi antimikroba",
+    "file": "fkg-periodonsia-perawatan/bab-03-terapi-antimikroba.md"
+   },
+   {
+    "title": "Gingivektomi dan bedah flap",
+    "file": "fkg-periodonsia-perawatan/bab-04-gingivektomi-dan-bedah-flap.md"
+   },
+   {
+    "title": "Bedah regeneratif dan mukogingiva",
+    "file": "fkg-periodonsia-perawatan/bab-05-bedah-regeneratif-dan-mukogingiva.md"
+   },
+   {
+    "title": "Splinting",
+    "file": "fkg-periodonsia-perawatan/bab-06-splinting.md"
+   },
+   {
+    "title": "Hubungan periodontal dan sistemik",
+    "file": "fkg-periodonsia-perawatan/bab-07-hubungan-periodontal-dan-sistemik.md"
+   },
+   {
+    "title": "Terapi pemeliharaan",
+    "file": "fkg-periodonsia-perawatan/bab-08-terapi-pemeliharaan.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-anestesi-lokal",
+  "name": "Anestesi Lokal",
+  "group": "Bedah mulut dan maksilofasial",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Farmakologi anestetik lokal dan vasokonstriktor",
+    "file": "fkg-anestesi-lokal/bab-01-farmakologi-anestetik-lokal-dan-vasokonstriktor.md"
+   },
+   {
+    "title": "Alat dan bahan",
+    "file": "fkg-anestesi-lokal/bab-02-alat-dan-bahan.md"
+   },
+   {
+    "title": "Infiltrasi",
+    "file": "fkg-anestesi-lokal/bab-03-infiltrasi.md"
+   },
+   {
+    "title": "Blok maksila",
+    "file": "fkg-anestesi-lokal/bab-04-blok-maksila.md"
+   },
+   {
+    "title": "Blok mandibula",
+    "file": "fkg-anestesi-lokal/bab-05-blok-mandibula.md"
+   },
+   {
+    "title": "Komplikasi lokal dan sistemik",
+    "file": "fkg-anestesi-lokal/bab-06-komplikasi-lokal-dan-sistemik.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-eksodonsia",
+  "name": "Eksodonsia",
+  "group": "Bedah mulut dan maksilofasial",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Indikasi, kontraindikasi, dan penilaian praoperatif",
+    "file": "fkg-eksodonsia/bab-01-indikasi-kontraindikasi-dan-penilaian-praoperatif.md"
+   },
+   {
+    "title": "Tang dan elevator",
+    "file": "fkg-eksodonsia/bab-02-tang-dan-elevator.md"
+   },
+   {
+    "title": "Pencabutan sederhana",
+    "file": "fkg-eksodonsia/bab-03-pencabutan-sederhana.md"
+   },
+   {
+    "title": "Instruksi pascaoperasi",
+    "file": "fkg-eksodonsia/bab-04-instruksi-pascaoperasi.md"
+   },
+   {
+    "title": "Dry socket, perdarahan, dan komplikasi",
+    "file": "fkg-eksodonsia/bab-05-dry-socket-perdarahan-dan-komplikasi.md"
+   },
+   {
+    "title": "Pencabutan dengan pembedahan",
+    "file": "fkg-eksodonsia/bab-06-pencabutan-dengan-pembedahan.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-bedah-dentoalveolar",
+  "name": "Bedah Dentoalveolar",
+  "group": "Bedah mulut dan maksilofasial",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Asepsis, flap, dan jahitan",
+    "file": "fkg-bedah-dentoalveolar/bab-01-asepsis-flap-dan-jahitan.md"
+   },
+   {
+    "title": "Impaksi molar ketiga",
+    "file": "fkg-bedah-dentoalveolar/bab-02-impaksi-molar-ketiga.md"
+   },
+   {
+    "title": "Impaksi kaninus",
+    "file": "fkg-bedah-dentoalveolar/bab-03-impaksi-kaninus.md"
+   },
+   {
+    "title": "Bedah preprostetik",
+    "file": "fkg-bedah-dentoalveolar/bab-04-bedah-preprostetik.md"
+   },
+   {
+    "title": "Biopsi dan enukleasi kista",
+    "file": "fkg-bedah-dentoalveolar/bab-05-biopsi-dan-enukleasi-kista.md"
+   },
+   {
+    "title": "Komplikasi sinus maksilaris",
+    "file": "fkg-bedah-dentoalveolar/bab-06-komplikasi-sinus-maksilaris.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-bedah-maksilofasial",
+  "name": "Bedah Maksilofasial",
+  "group": "Bedah mulut dan maksilofasial",
+  "description": "9 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Infeksi odontogenik",
+    "file": "fkg-bedah-maksilofasial/bab-01-infeksi-odontogenik.md"
+   },
+   {
+    "title": "Infeksi ruang fasia dan angina Ludwig",
+    "file": "fkg-bedah-maksilofasial/bab-02-infeksi-ruang-fasia-dan-angina-ludwig.md"
+   },
+   {
+    "title": "Osteomielitis dan osteonekrosis",
+    "file": "fkg-bedah-maksilofasial/bab-03-osteomielitis-dan-osteonekrosis.md"
+   },
+   {
+    "title": "Trauma dentoalveolar",
+    "file": "fkg-bedah-maksilofasial/bab-04-trauma-dentoalveolar.md"
+   },
+   {
+    "title": "Fraktur mandibula",
+    "file": "fkg-bedah-maksilofasial/bab-05-fraktur-mandibula.md"
+   },
+   {
+    "title": "Fraktur sepertiga tengah wajah",
+    "file": "fkg-bedah-maksilofasial/bab-06-fraktur-sepertiga-tengah-wajah.md"
+   },
+   {
+    "title": "Kelainan dentofasial dan ortognatik",
+    "file": "fkg-bedah-maksilofasial/bab-07-kelainan-dentofasial-dan-ortognatik.md"
+   },
+   {
+    "title": "Celah bibir dan langit-langit",
+    "file": "fkg-bedah-maksilofasial/bab-08-celah-bibir-dan-langit-langit.md"
+   },
+   {
+    "title": "Kelainan kelenjar saliva secara bedah",
+    "file": "fkg-bedah-maksilofasial/bab-09-kelainan-kelenjar-saliva-secara-bedah.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-tmd-dan-nyeri-orofasial",
+  "name": "TMD dan Nyeri Orofasial",
+  "group": "Bedah mulut dan maksilofasial",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Biomekanika sendi temporomandibula",
+    "file": "fkg-tmd-dan-nyeri-orofasial/bab-01-biomekanika-sendi-temporomandibula.md"
+   },
+   {
+    "title": "Etiologi dan pemeriksaan TMD",
+    "file": "fkg-tmd-dan-nyeri-orofasial/bab-02-etiologi-dan-pemeriksaan-tmd.md"
+   },
+   {
+    "title": "Gangguan otot dan diskus",
+    "file": "fkg-tmd-dan-nyeri-orofasial/bab-03-gangguan-otot-dan-diskus.md"
+   },
+   {
+    "title": "Penyakit sendi degeneratif",
+    "file": "fkg-tmd-dan-nyeri-orofasial/bab-04-penyakit-sendi-degeneratif.md"
+   },
+   {
+    "title": "Bruksisme dan splint oklusal",
+    "file": "fkg-tmd-dan-nyeri-orofasial/bab-05-bruksisme-dan-splint-oklusal.md"
+   },
+   {
+    "title": "Nyeri neuropatik dan nyeri alih",
+    "file": "fkg-tmd-dan-nyeri-orofasial/bab-06-nyeri-neuropatik-dan-nyeri-alih.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-penyakit-mulut",
+  "name": "Penyakit Mulut",
+  "group": "Penyakit dan patologi mulut",
+  "description": "12 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Lesi dasar dan variasi normal",
+    "file": "fkg-penyakit-mulut/bab-01-lesi-dasar-dan-variasi-normal.md"
+   },
+   {
+    "title": "Stomatitis aftosa dan ulkus lain",
+    "file": "fkg-penyakit-mulut/bab-02-stomatitis-aftosa-dan-ulkus-lain.md"
+   },
+   {
+    "title": "Infeksi virus",
+    "file": "fkg-penyakit-mulut/bab-03-infeksi-virus.md"
+   },
+   {
+    "title": "Kandidiasis dan infeksi bakteri",
+    "file": "fkg-penyakit-mulut/bab-04-kandidiasis-dan-infeksi-bakteri.md"
+   },
+   {
+    "title": "Lichen planus",
+    "file": "fkg-penyakit-mulut/bab-05-lichen-planus.md"
+   },
+   {
+    "title": "Pemfigus, pemfigoid, eritema multiforme",
+    "file": "fkg-penyakit-mulut/bab-06-pemfigus-pemfigoid-eritema-multiforme.md"
+   },
+   {
+    "title": "Lesi putih dan merah",
+    "file": "fkg-penyakit-mulut/bab-07-lesi-putih-dan-merah.md"
+   },
+   {
+    "title": "Pigmentasi",
+    "file": "fkg-penyakit-mulut/bab-08-pigmentasi.md"
+   },
+   {
+    "title": "Kelainan lidah dan bibir",
+    "file": "fkg-penyakit-mulut/bab-09-kelainan-lidah-dan-bibir.md"
+   },
+   {
+    "title": "Xerostomia, kelenjar saliva, dan halitosis",
+    "file": "fkg-penyakit-mulut/bab-10-xerostomia-kelenjar-saliva-dan-halitosis.md"
+   },
+   {
+    "title": "Manifestasi penyakit sistemik",
+    "file": "fkg-penyakit-mulut/bab-11-manifestasi-penyakit-sistemik.md"
+   },
+   {
+    "title": "Gangguan berpotensi ganas dan kanker mulut",
+    "file": "fkg-penyakit-mulut/bab-12-gangguan-berpotensi-ganas-dan-kanker-mulut.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-patologi-mulut-dan-maksilofasial",
+  "name": "Patologi Mulut dan Maksilofasial",
+  "group": "Penyakit dan patologi mulut",
+  "description": "9 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Kelainan jumlah, ukuran, dan bentuk gigi",
+    "file": "fkg-patologi-mulut-dan-maksilofasial/bab-01-kelainan-jumlah-ukuran-dan-bentuk-gigi.md"
+   },
+   {
+    "title": "Kelainan struktur email dan dentin",
+    "file": "fkg-patologi-mulut-dan-maksilofasial/bab-02-kelainan-struktur-email-dan-dentin.md"
+   },
+   {
+    "title": "Kista odontogenik dan non-odontogenik",
+    "file": "fkg-patologi-mulut-dan-maksilofasial/bab-03-kista-odontogenik-dan-non-odontogenik.md"
+   },
+   {
+    "title": "Tumor odontogenik",
+    "file": "fkg-patologi-mulut-dan-maksilofasial/bab-04-tumor-odontogenik.md"
+   },
+   {
+    "title": "Lesi fibro-osseus, sel raksasa, dan tulang",
+    "file": "fkg-patologi-mulut-dan-maksilofasial/bab-05-lesi-fibro-osseus-sel-raksasa-dan-tulang.md"
+   },
+   {
+    "title": "Tumor jaringan lunak",
+    "file": "fkg-patologi-mulut-dan-maksilofasial/bab-06-tumor-jaringan-lunak.md"
+   },
+   {
+    "title": "Neoplasma kelenjar saliva",
+    "file": "fkg-patologi-mulut-dan-maksilofasial/bab-07-neoplasma-kelenjar-saliva.md"
+   },
+   {
+    "title": "Karsinoma sel skuamosa",
+    "file": "fkg-patologi-mulut-dan-maksilofasial/bab-08-karsinoma-sel-skuamosa.md"
+   },
+   {
+    "title": "Spesimen dan laporan patologi",
+    "file": "fkg-patologi-mulut-dan-maksilofasial/bab-09-spesimen-dan-laporan-patologi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-gigi-tiruan-sebagian-lepasan",
+  "name": "Gigi Tiruan Sebagian Lepasan",
+  "group": "Prostodonsia",
+  "description": "8 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Akibat kehilangan gigi dan klasifikasi Kennedy",
+    "file": "fkg-gigi-tiruan-sebagian-lepasan/bab-01-akibat-kehilangan-gigi-dan-klasifikasi-kennedy.md"
+   },
+   {
+    "title": "Komponen dan konektor",
+    "file": "fkg-gigi-tiruan-sebagian-lepasan/bab-02-komponen-dan-konektor.md"
+   },
+   {
+    "title": "Cangkolan dan rest",
+    "file": "fkg-gigi-tiruan-sebagian-lepasan/bab-03-cangkolan-dan-rest.md"
+   },
+   {
+    "title": "Surveying",
+    "file": "fkg-gigi-tiruan-sebagian-lepasan/bab-04-surveying.md"
+   },
+   {
+    "title": "Desain dan biomekanika",
+    "file": "fkg-gigi-tiruan-sebagian-lepasan/bab-05-desain-dan-biomekanika.md"
+   },
+   {
+    "title": "Preparasi mulut, cetakan, dan hubungan rahang",
+    "file": "fkg-gigi-tiruan-sebagian-lepasan/bab-06-preparasi-mulut-cetakan-dan-hubungan-rahang.md"
+   },
+   {
+    "title": "Try-in, insersi, dan kontrol",
+    "file": "fkg-gigi-tiruan-sebagian-lepasan/bab-07-try-in-insersi-dan-kontrol.md"
+   },
+   {
+    "title": "Akrilik dan fleksibel",
+    "file": "fkg-gigi-tiruan-sebagian-lepasan/bab-08-akrilik-dan-fleksibel.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-gigi-tiruan-penuh",
+  "name": "Gigi Tiruan Penuh",
+  "group": "Prostodonsia",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Diagnosis dan anatomi pendukung",
+    "file": "fkg-gigi-tiruan-penuh/bab-01-diagnosis-dan-anatomi-pendukung.md"
+   },
+   {
+    "title": "Cetakan dan border molding",
+    "file": "fkg-gigi-tiruan-penuh/bab-02-cetakan-dan-border-molding.md"
+   },
+   {
+    "title": "Galangan gigit, dimensi vertikal, dan relasi sentrik",
+    "file": "fkg-gigi-tiruan-penuh/bab-03-galangan-gigit-dimensi-vertikal-dan-relasi-sentrik.md"
+   },
+   {
+    "title": "Penyusunan gigi dan try-in",
+    "file": "fkg-gigi-tiruan-penuh/bab-04-penyusunan-gigi-dan-try-in.md"
+   },
+   {
+    "title": "Processing, remounting, dan insersi",
+    "file": "fkg-gigi-tiruan-penuh/bab-05-processing-remounting-dan-insersi.md"
+   },
+   {
+    "title": "Imediat dan overdenture",
+    "file": "fkg-gigi-tiruan-penuh/bab-06-imediat-dan-overdenture.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-gigi-tiruan-cekat",
+  "name": "Gigi Tiruan Cekat",
+  "group": "Prostodonsia",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Seleksi kasus dan komponen jembatan",
+    "file": "fkg-gigi-tiruan-cekat/bab-01-seleksi-kasus-dan-komponen-jembatan.md"
+   },
+   {
+    "title": "Biomekanika dan pontik",
+    "file": "fkg-gigi-tiruan-cekat/bab-02-biomekanika-dan-pontik.md"
+   },
+   {
+    "title": "Preparasi mahkota",
+    "file": "fkg-gigi-tiruan-cekat/bab-03-preparasi-mahkota.md"
+   },
+   {
+    "title": "Pasak dan inti",
+    "file": "fkg-gigi-tiruan-cekat/bab-04-pasak-dan-inti.md"
+   },
+   {
+    "title": "Retraksi gingiva, cetakan, dan restorasi sementara",
+    "file": "fkg-gigi-tiruan-cekat/bab-05-retraksi-gingiva-cetakan-dan-restorasi-sementara.md"
+   },
+   {
+    "title": "Warna, try-in, dan sementasi",
+    "file": "fkg-gigi-tiruan-cekat/bab-06-warna-try-in-dan-sementasi.md"
+   },
+   {
+    "title": "Kegagalan dan pemeliharaan",
+    "file": "fkg-gigi-tiruan-cekat/bab-07-kegagalan-dan-pemeliharaan.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-implan-gigi",
+  "name": "Implan Gigi",
+  "group": "Prostodonsia",
+  "description": "5 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Osseointegrasi dan seleksi pasien",
+    "file": "fkg-implan-gigi/bab-01-osseointegrasi-dan-seleksi-pasien.md"
+   },
+   {
+    "title": "Perencanaan 3D dan tahap bedah",
+    "file": "fkg-implan-gigi/bab-02-perencanaan-3d-dan-tahap-bedah.md"
+   },
+   {
+    "title": "Augmentasi tulang dan sinus lift",
+    "file": "fkg-implan-gigi/bab-03-augmentasi-tulang-dan-sinus-lift.md"
+   },
+   {
+    "title": "Restorasi implan",
+    "file": "fkg-implan-gigi/bab-04-restorasi-implan.md"
+   },
+   {
+    "title": "Peri-implantitis dan komplikasi",
+    "file": "fkg-implan-gigi/bab-05-peri-implantitis-dan-komplikasi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-prostodonsia-maksilofasial",
+  "name": "Prostodonsia Maksilofasial",
+  "group": "Prostodonsia",
+  "description": "3 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Obturator",
+    "file": "fkg-prostodonsia-maksilofasial/bab-01-obturator.md"
+   },
+   {
+    "title": "Protesa wajah dan mata",
+    "file": "fkg-prostodonsia-maksilofasial/bab-02-protesa-wajah-dan-mata.md"
+   },
+   {
+    "title": "Rehabilitasi pascareseksi",
+    "file": "fkg-prostodonsia-maksilofasial/bab-03-rehabilitasi-pascareseksi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-ortodonsia-diagnosis",
+  "name": "Ortodonsia: Diagnosis",
+  "group": "Ortodonsia",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Perkembangan oklusi dan etiologi maloklusi",
+    "file": "fkg-ortodonsia-diagnosis/bab-01-perkembangan-oklusi-dan-etiologi-maloklusi.md"
+   },
+   {
+    "title": "Klasifikasi maloklusi",
+    "file": "fkg-ortodonsia-diagnosis/bab-02-klasifikasi-maloklusi.md"
+   },
+   {
+    "title": "Pemeriksaan dan analisis model",
+    "file": "fkg-ortodonsia-diagnosis/bab-03-pemeriksaan-dan-analisis-model.md"
+   },
+   {
+    "title": "Analisis ruang",
+    "file": "fkg-ortodonsia-diagnosis/bab-04-analisis-ruang.md"
+   },
+   {
+    "title": "Sefalometri",
+    "file": "fkg-ortodonsia-diagnosis/bab-05-sefalometri.md"
+   },
+   {
+    "title": "Indeks kebutuhan perawatan",
+    "file": "fkg-ortodonsia-diagnosis/bab-06-indeks-kebutuhan-perawatan.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-ortodonsia-perawatan",
+  "name": "Ortodonsia: Perawatan",
+  "group": "Ortodonsia",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Biologi pergerakan gigi",
+    "file": "fkg-ortodonsia-perawatan/bab-01-biologi-pergerakan-gigi.md"
+   },
+   {
+    "title": "Biomekanika dan penjangkaran",
+    "file": "fkg-ortodonsia-perawatan/bab-02-biomekanika-dan-penjangkaran.md"
+   },
+   {
+    "title": "Alat lepasan dan fungsional",
+    "file": "fkg-ortodonsia-perawatan/bab-03-alat-lepasan-dan-fungsional.md"
+   },
+   {
+    "title": "Alat cekat dan aligner",
+    "file": "fkg-ortodonsia-perawatan/bab-04-alat-cekat-dan-aligner.md"
+   },
+   {
+    "title": "Perawatan interseptif dan kebiasaan buruk",
+    "file": "fkg-ortodonsia-perawatan/bab-05-perawatan-interseptif-dan-kebiasaan-buruk.md"
+   },
+   {
+    "title": "Retensi dan relaps",
+    "file": "fkg-ortodonsia-perawatan/bab-06-retensi-dan-relaps.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-kedokteran-gigi-anak",
+  "name": "Kedokteran Gigi Anak",
+  "group": "Kedokteran gigi anak dan kelompok khusus",
+  "description": "11 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Pemeriksaan dan tumbuh kembang",
+    "file": "fkg-kedokteran-gigi-anak/bab-01-pemeriksaan-dan-tumbuh-kembang.md"
+   },
+   {
+    "title": "Manajemen perilaku",
+    "file": "fkg-kedokteran-gigi-anak/bab-02-manajemen-perilaku.md"
+   },
+   {
+    "title": "Sedasi, anestesi umum, dan anestesi lokal",
+    "file": "fkg-kedokteran-gigi-anak/bab-03-sedasi-anestesi-umum-dan-anestesi-lokal.md"
+   },
+   {
+    "title": "Early childhood caries dan pencegahan",
+    "file": "fkg-kedokteran-gigi-anak/bab-04-early-childhood-caries-dan-pencegahan.md"
+   },
+   {
+    "title": "Restorasi dan stainless steel crown",
+    "file": "fkg-kedokteran-gigi-anak/bab-05-restorasi-dan-stainless-steel-crown.md"
+   },
+   {
+    "title": "Pulpotomi dan pulpektomi sulung",
+    "file": "fkg-kedokteran-gigi-anak/bab-06-pulpotomi-dan-pulpektomi-sulung.md"
+   },
+   {
+    "title": "Gigi tetap muda",
+    "file": "fkg-kedokteran-gigi-anak/bab-07-gigi-tetap-muda.md"
+   },
+   {
+    "title": "Trauma gigi anak",
+    "file": "fkg-kedokteran-gigi-anak/bab-08-trauma-gigi-anak.md"
+   },
+   {
+    "title": "Pencabutan dan space maintainer",
+    "file": "fkg-kedokteran-gigi-anak/bab-09-pencabutan-dan-space-maintainer.md"
+   },
+   {
+    "title": "Penyakit periodontal dan mukosa anak",
+    "file": "fkg-kedokteran-gigi-anak/bab-10-penyakit-periodontal-dan-mukosa-anak.md"
+   },
+   {
+    "title": "Kekerasan pada anak",
+    "file": "fkg-kedokteran-gigi-anak/bab-11-kekerasan-pada-anak.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-kedokteran-gigi-berkebutuhan-khusus",
+  "name": "Kedokteran Gigi Berkebutuhan Khusus",
+  "group": "Kedokteran gigi anak dan kelompok khusus",
+  "description": "3 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Anak berkebutuhan khusus",
+    "file": "fkg-kedokteran-gigi-berkebutuhan-khusus/bab-01-anak-berkebutuhan-khusus.md"
+   },
+   {
+    "title": "Disabilitas intelektual dan fisik",
+    "file": "fkg-kedokteran-gigi-berkebutuhan-khusus/bab-02-disabilitas-intelektual-dan-fisik.md"
+   },
+   {
+    "title": "Spektrum autisme",
+    "file": "fkg-kedokteran-gigi-berkebutuhan-khusus/bab-03-spektrum-autisme.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-odontologi-geriatri",
+  "name": "Odontologi Geriatri",
+  "group": "Kedokteran gigi anak dan kelompok khusus",
+  "description": "5 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Proses menua rongga mulut",
+    "file": "fkg-odontologi-geriatri/bab-01-proses-menua-rongga-mulut.md"
+   },
+   {
+    "title": "Karies akar",
+    "file": "fkg-odontologi-geriatri/bab-02-karies-akar.md"
+   },
+   {
+    "title": "Polifarmasi dan xerostomia",
+    "file": "fkg-odontologi-geriatri/bab-03-polifarmasi-dan-xerostomia.md"
+   },
+   {
+    "title": "Demensia dan frailty",
+    "file": "fkg-odontologi-geriatri/bab-04-demensia-dan-frailty.md"
+   },
+   {
+    "title": "Perawatan domisili dan paliatif",
+    "file": "fkg-odontologi-geriatri/bab-05-perawatan-domisili-dan-paliatif.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-ilmu-kesehatan-gigi-masyarakat",
+  "name": "Ilmu Kesehatan Gigi Masyarakat",
+  "group": "Kesehatan gigi masyarakat dan penelitian",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Determinan dan tingkat pencegahan",
+    "file": "fkg-ilmu-kesehatan-gigi-masyarakat/bab-01-determinan-dan-tingkat-pencegahan.md"
+   },
+   {
+    "title": "Promosi dan pendidikan kesehatan",
+    "file": "fkg-ilmu-kesehatan-gigi-masyarakat/bab-02-promosi-dan-pendidikan-kesehatan.md"
+   },
+   {
+    "title": "Fluoridasi komunitas",
+    "file": "fkg-ilmu-kesehatan-gigi-masyarakat/bab-03-fluoridasi-komunitas.md"
+   },
+   {
+    "title": "UKGS dan UKGM",
+    "file": "fkg-ilmu-kesehatan-gigi-masyarakat/bab-04-ukgs-dan-ukgm.md"
+   },
+   {
+    "title": "Perencanaan dan evaluasi program",
+    "file": "fkg-ilmu-kesehatan-gigi-masyarakat/bab-05-perencanaan-dan-evaluasi-program.md"
+   },
+   {
+    "title": "Puskesmas, rujukan, dan JKN",
+    "file": "fkg-ilmu-kesehatan-gigi-masyarakat/bab-06-puskesmas-rujukan-dan-jkn.md"
+   },
+   {
+    "title": "Kebijakan nasional",
+    "file": "fkg-ilmu-kesehatan-gigi-masyarakat/bab-07-kebijakan-nasional.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-epidemiologi-gigi",
+  "name": "Epidemiologi Gigi",
+  "group": "Kesehatan gigi masyarakat dan penelitian",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Ukuran dan desain epidemiologi",
+    "file": "fkg-epidemiologi-gigi/bab-01-ukuran-dan-desain-epidemiologi.md"
+   },
+   {
+    "title": "Indeks karies",
+    "file": "fkg-epidemiologi-gigi/bab-02-indeks-karies.md"
+   },
+   {
+    "title": "Indeks kebersihan dan periodontal",
+    "file": "fkg-epidemiologi-gigi/bab-03-indeks-kebersihan-dan-periodontal.md"
+   },
+   {
+    "title": "Survei kesehatan gigi",
+    "file": "fkg-epidemiologi-gigi/bab-04-survei-kesehatan-gigi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-ilmu-perilaku-sosial-dan-psikologi",
+  "name": "Ilmu Perilaku, Sosial, dan Psikologi",
+  "group": "Kesehatan gigi masyarakat dan penelitian",
+  "description": "3 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Perilaku kesehatan dan perubahannya",
+    "file": "fkg-ilmu-perilaku-sosial-dan-psikologi/bab-01-perilaku-kesehatan-dan-perubahannya.md"
+   },
+   {
+    "title": "Psikologi pasien gigi",
+    "file": "fkg-ilmu-perilaku-sosial-dan-psikologi/bab-02-psikologi-pasien-gigi.md"
+   },
+   {
+    "title": "Antropologi dan sosiologi kesehatan",
+    "file": "fkg-ilmu-perilaku-sosial-dan-psikologi/bab-03-antropologi-dan-sosiologi-kesehatan.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-biostatistik",
+  "name": "Biostatistik",
+  "group": "Kesehatan gigi masyarakat dan penelitian",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Statistik deskriptif",
+    "file": "fkg-biostatistik/bab-01-statistik-deskriptif.md"
+   },
+   {
+    "title": "Sampling dan besar sampel",
+    "file": "fkg-biostatistik/bab-02-sampling-dan-besar-sampel.md"
+   },
+   {
+    "title": "Uji hipotesis",
+    "file": "fkg-biostatistik/bab-03-uji-hipotesis.md"
+   },
+   {
+    "title": "Uji diagnostik",
+    "file": "fkg-biostatistik/bab-04-uji-diagnostik.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-metodologi-penelitian-dan-ebd",
+  "name": "Metodologi Penelitian dan EBD",
+  "group": "Kesehatan gigi masyarakat dan penelitian",
+  "description": "8 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Pertanyaan penelitian dan PICO",
+    "file": "fkg-metodologi-penelitian-dan-ebd/bab-01-pertanyaan-penelitian-dan-pico.md"
+   },
+   {
+    "title": "Studi observasional",
+    "file": "fkg-metodologi-penelitian-dan-ebd/bab-02-studi-observasional.md"
+   },
+   {
+    "title": "Uji klinis",
+    "file": "fkg-metodologi-penelitian-dan-ebd/bab-03-uji-klinis.md"
+   },
+   {
+    "title": "Penelitian laboratorium",
+    "file": "fkg-metodologi-penelitian-dan-ebd/bab-04-penelitian-laboratorium.md"
+   },
+   {
+    "title": "Validitas dan reliabilitas",
+    "file": "fkg-metodologi-penelitian-dan-ebd/bab-05-validitas-dan-reliabilitas.md"
+   },
+   {
+    "title": "Telaah kritis dan meta-analisis",
+    "file": "fkg-metodologi-penelitian-dan-ebd/bab-06-telaah-kritis-dan-meta-analisis.md"
+   },
+   {
+    "title": "Etika penelitian",
+    "file": "fkg-metodologi-penelitian-dan-ebd/bab-07-etika-penelitian.md"
+   },
+   {
+    "title": "Penulisan ilmiah dan skripsi",
+    "file": "fkg-metodologi-penelitian-dan-ebd/bab-08-penulisan-ilmiah-dan-skripsi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-kedokteran-gigi-kebencanaan",
+  "name": "Kedokteran Gigi Kebencanaan",
+  "group": "Kesehatan gigi masyarakat dan penelitian",
+  "description": "3 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Manajemen bencana dan triase",
+    "file": "fkg-kedokteran-gigi-kebencanaan/bab-01-manajemen-bencana-dan-triase.md"
+   },
+   {
+    "title": "Pelayanan gigi di daerah bencana",
+    "file": "fkg-kedokteran-gigi-kebencanaan/bab-02-pelayanan-gigi-di-daerah-bencana.md"
+   },
+   {
+    "title": "Peran dokter gigi dalam identifikasi korban",
+    "file": "fkg-kedokteran-gigi-kebencanaan/bab-03-peran-dokter-gigi-dalam-identifikasi-korban.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-etika-dan-hukum-kedokteran-gigi",
+  "name": "Etika dan Hukum Kedokteran Gigi",
+  "group": "Profesionalisme dan forensik",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Bioetika dan kode etik",
+    "file": "fkg-etika-dan-hukum-kedokteran-gigi/bab-01-bioetika-dan-kode-etik.md"
+   },
+   {
+    "title": "Informed consent dan rahasia medis",
+    "file": "fkg-etika-dan-hukum-kedokteran-gigi/bab-02-informed-consent-dan-rahasia-medis.md"
+   },
+   {
+    "title": "Disiplin dan malapraktik",
+    "file": "fkg-etika-dan-hukum-kedokteran-gigi/bab-03-disiplin-dan-malapraktik.md"
+   },
+   {
+    "title": "Regulasi praktik",
+    "file": "fkg-etika-dan-hukum-kedokteran-gigi/bab-04-regulasi-praktik.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-komunikasi",
+  "name": "Komunikasi",
+  "group": "Profesionalisme dan forensik",
+  "description": "3 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Komunikasi terapeutik",
+    "file": "fkg-komunikasi/bab-01-komunikasi-terapeutik.md"
+   },
+   {
+    "title": "Kabar buruk dan konflik",
+    "file": "fkg-komunikasi/bab-02-kabar-buruk-dan-konflik.md"
+   },
+   {
+    "title": "Kolaborasi antarprofesi",
+    "file": "fkg-komunikasi/bab-03-kolaborasi-antarprofesi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-manajemen-praktik-dan-kepemimpinan",
+  "name": "Manajemen Praktik dan Kepemimpinan",
+  "group": "Profesionalisme dan forensik",
+  "description": "5 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Manajemen praktik",
+    "file": "fkg-manajemen-praktik-dan-kepemimpinan/bab-01-manajemen-praktik.md"
+   },
+   {
+    "title": "Pembiayaan dan logistik",
+    "file": "fkg-manajemen-praktik-dan-kepemimpinan/bab-02-pembiayaan-dan-logistik.md"
+   },
+   {
+    "title": "Mutu layanan",
+    "file": "fkg-manajemen-praktik-dan-kepemimpinan/bab-03-mutu-layanan.md"
+   },
+   {
+    "title": "Teledentistry dan rekam medis elektronik",
+    "file": "fkg-manajemen-praktik-dan-kepemimpinan/bab-04-teledentistry-dan-rekam-medis-elektronik.md"
+   },
+   {
+    "title": "Kepemimpinan dan kewirausahaan",
+    "file": "fkg-manajemen-praktik-dan-kepemimpinan/bab-05-kepemimpinan-dan-kewirausahaan.md"
+   }
+  ]
+ },
+ {
+  "faculty": "kedokteran-gigi",
+  "slug": "fkg-odontologi-forensik",
+  "name": "Odontologi Forensik",
+  "group": "Profesionalisme dan forensik",
+  "description": "5 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Identifikasi antemortem dan postmortem",
+    "file": "fkg-odontologi-forensik/bab-01-identifikasi-antemortem-dan-postmortem.md"
+   },
+   {
+    "title": "Estimasi usia, jenis kelamin, dan ras",
+    "file": "fkg-odontologi-forensik/bab-02-estimasi-usia-jenis-kelamin-dan-ras.md"
+   },
+   {
+    "title": "Bite mark, rugoskopi, dan keiloskopi",
+    "file": "fkg-odontologi-forensik/bab-03-bite-mark-rugoskopi-dan-keiloskopi.md"
+   },
+   {
+    "title": "Identifikasi korban bencana",
+    "file": "fkg-odontologi-forensik/bab-04-identifikasi-korban-bencana.md"
+   },
+   {
+    "title": "Visum dan aspek hukum",
+    "file": "fkg-odontologi-forensik/bab-05-visum-dan-aspek-hukum.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-anatomi-dan-fisiologi-manusia",
+  "name": "Anatomi dan Fisiologi Manusia",
+  "group": "Ilmu dasar",
+  "description": "10 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Sel dan jaringan",
+    "file": "farmasi-anatomi-dan-fisiologi-manusia/bab-01-sel-dan-jaringan.md"
+   },
+   {
+    "title": "Saraf",
+    "file": "farmasi-anatomi-dan-fisiologi-manusia/bab-02-saraf.md"
+   },
+   {
+    "title": "Endokrin",
+    "file": "farmasi-anatomi-dan-fisiologi-manusia/bab-03-endokrin.md"
+   },
+   {
+    "title": "Kardiovaskular dan darah",
+    "file": "farmasi-anatomi-dan-fisiologi-manusia/bab-04-kardiovaskular-dan-darah.md"
+   },
+   {
+    "title": "Respirasi",
+    "file": "farmasi-anatomi-dan-fisiologi-manusia/bab-05-respirasi.md"
+   },
+   {
+    "title": "Pencernaan",
+    "file": "farmasi-anatomi-dan-fisiologi-manusia/bab-06-pencernaan.md"
+   },
+   {
+    "title": "Ginjal dan cairan",
+    "file": "farmasi-anatomi-dan-fisiologi-manusia/bab-07-ginjal-dan-cairan.md"
+   },
+   {
+    "title": "Muskuloskeletal dan kulit",
+    "file": "farmasi-anatomi-dan-fisiologi-manusia/bab-08-muskuloskeletal-dan-kulit.md"
+   },
+   {
+    "title": "Reproduksi",
+    "file": "farmasi-anatomi-dan-fisiologi-manusia/bab-09-reproduksi.md"
+   },
+   {
+    "title": "Imun dan limfatik",
+    "file": "farmasi-anatomi-dan-fisiologi-manusia/bab-10-imun-dan-limfatik.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-biokimia",
+  "name": "Biokimia (Farmasi)",
+  "group": "Ilmu dasar",
+  "description": "8 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Air, pH, dan dapar",
+    "file": "farmasi-biokimia/bab-01-air-ph-dan-dapar.md"
+   },
+   {
+    "title": "Protein dan asam amino",
+    "file": "farmasi-biokimia/bab-02-protein-dan-asam-amino.md"
+   },
+   {
+    "title": "Enzim",
+    "file": "farmasi-biokimia/bab-03-enzim.md"
+   },
+   {
+    "title": "Karbohidrat dan metabolismenya",
+    "file": "farmasi-biokimia/bab-04-karbohidrat-dan-metabolismenya.md"
+   },
+   {
+    "title": "Lipid dan metabolismenya",
+    "file": "farmasi-biokimia/bab-05-lipid-dan-metabolismenya.md"
+   },
+   {
+    "title": "Asam nukleat dan sintesis protein",
+    "file": "farmasi-biokimia/bab-06-asam-nukleat-dan-sintesis-protein.md"
+   },
+   {
+    "title": "Vitamin dan koenzim",
+    "file": "farmasi-biokimia/bab-07-vitamin-dan-koenzim.md"
+   },
+   {
+    "title": "Integrasi metabolisme",
+    "file": "farmasi-biokimia/bab-08-integrasi-metabolisme.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-mikrobiologi-farmasi",
+  "name": "Mikrobiologi Farmasi",
+  "group": "Ilmu dasar",
+  "description": "8 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Dasar bakteri, virus, jamur",
+    "file": "farmasi-mikrobiologi-farmasi/bab-01-dasar-bakteri-virus-jamur.md"
+   },
+   {
+    "title": "Pertumbuhan dan media",
+    "file": "farmasi-mikrobiologi-farmasi/bab-02-pertumbuhan-dan-media.md"
+   },
+   {
+    "title": "Identifikasi mikroba",
+    "file": "farmasi-mikrobiologi-farmasi/bab-03-identifikasi-mikroba.md"
+   },
+   {
+    "title": "Antimikroba dan uji kepekaan",
+    "file": "farmasi-mikrobiologi-farmasi/bab-04-antimikroba-dan-uji-kepekaan.md"
+   },
+   {
+    "title": "Potensi antibiotik",
+    "file": "farmasi-mikrobiologi-farmasi/bab-05-potensi-antibiotik.md"
+   },
+   {
+    "title": "Sterilisasi dan desinfeksi",
+    "file": "farmasi-mikrobiologi-farmasi/bab-06-sterilisasi-dan-desinfeksi.md"
+   },
+   {
+    "title": "Uji batas mikroba dan sterilitas",
+    "file": "farmasi-mikrobiologi-farmasi/bab-07-uji-batas-mikroba-dan-sterilitas.md"
+   },
+   {
+    "title": "Mikroba dalam industri",
+    "file": "farmasi-mikrobiologi-farmasi/bab-08-mikroba-dalam-industri.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-imunologi",
+  "name": "Imunologi (Farmasi)",
+  "group": "Ilmu dasar",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Imunitas bawaan",
+    "file": "farmasi-imunologi/bab-01-imunitas-bawaan.md"
+   },
+   {
+    "title": "Imunitas adaptif",
+    "file": "farmasi-imunologi/bab-02-imunitas-adaptif.md"
+   },
+   {
+    "title": "Antibodi dan antigen",
+    "file": "farmasi-imunologi/bab-03-antibodi-dan-antigen.md"
+   },
+   {
+    "title": "Hipersensitivitas",
+    "file": "farmasi-imunologi/bab-04-hipersensitivitas.md"
+   },
+   {
+    "title": "Autoimun dan imunodefisiensi",
+    "file": "farmasi-imunologi/bab-05-autoimun-dan-imunodefisiensi.md"
+   },
+   {
+    "title": "Vaksin",
+    "file": "farmasi-imunologi/bab-06-vaksin.md"
+   },
+   {
+    "title": "Imunodiagnostik",
+    "file": "farmasi-imunologi/bab-07-imunodiagnostik.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-patofisiologi",
+  "name": "Patofisiologi",
+  "group": "Ilmu dasar",
+  "description": "10 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Cedera sel dan radang",
+    "file": "farmasi-patofisiologi/bab-01-cedera-sel-dan-radang.md"
+   },
+   {
+    "title": "Cairan dan elektrolit",
+    "file": "farmasi-patofisiologi/bab-02-cairan-dan-elektrolit.md"
+   },
+   {
+    "title": "Kardiovaskular",
+    "file": "farmasi-patofisiologi/bab-03-kardiovaskular.md"
+   },
+   {
+    "title": "Respirasi",
+    "file": "farmasi-patofisiologi/bab-04-respirasi.md"
+   },
+   {
+    "title": "Pencernaan dan hati",
+    "file": "farmasi-patofisiologi/bab-05-pencernaan-dan-hati.md"
+   },
+   {
+    "title": "Ginjal",
+    "file": "farmasi-patofisiologi/bab-06-ginjal.md"
+   },
+   {
+    "title": "Endokrin",
+    "file": "farmasi-patofisiologi/bab-07-endokrin.md"
+   },
+   {
+    "title": "Saraf dan jiwa",
+    "file": "farmasi-patofisiologi/bab-08-saraf-dan-jiwa.md"
+   },
+   {
+    "title": "Darah dan keganasan",
+    "file": "farmasi-patofisiologi/bab-09-darah-dan-keganasan.md"
+   },
+   {
+    "title": "Infeksi",
+    "file": "farmasi-patofisiologi/bab-10-infeksi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-kimia-dasar-dan-organik",
+  "name": "Kimia Dasar dan Organik",
+  "group": "Kimia farmasi",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Struktur dan ikatan",
+    "file": "farmasi-kimia-dasar-dan-organik/bab-01-struktur-dan-ikatan.md"
+   },
+   {
+    "title": "Stoikiometri dan larutan",
+    "file": "farmasi-kimia-dasar-dan-organik/bab-02-stoikiometri-dan-larutan.md"
+   },
+   {
+    "title": "Asam basa dan redoks",
+    "file": "farmasi-kimia-dasar-dan-organik/bab-03-asam-basa-dan-redoks.md"
+   },
+   {
+    "title": "Gugus fungsi",
+    "file": "farmasi-kimia-dasar-dan-organik/bab-04-gugus-fungsi.md"
+   },
+   {
+    "title": "Stereokimia",
+    "file": "farmasi-kimia-dasar-dan-organik/bab-05-stereokimia.md"
+   },
+   {
+    "title": "Reaksi organik utama",
+    "file": "farmasi-kimia-dasar-dan-organik/bab-06-reaksi-organik-utama.md"
+   },
+   {
+    "title": "Heterosiklik",
+    "file": "farmasi-kimia-dasar-dan-organik/bab-07-heterosiklik.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-kimia-analisis-farmasi",
+  "name": "Kimia Analisis Farmasi",
+  "group": "Kimia farmasi",
+  "description": "10 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Statistik dan galat analisis",
+    "file": "farmasi-kimia-analisis-farmasi/bab-01-statistik-dan-galat-analisis.md"
+   },
+   {
+    "title": "Gravimetri dan volumetri",
+    "file": "farmasi-kimia-analisis-farmasi/bab-02-gravimetri-dan-volumetri.md"
+   },
+   {
+    "title": "Titrasi khusus",
+    "file": "farmasi-kimia-analisis-farmasi/bab-03-titrasi-khusus.md"
+   },
+   {
+    "title": "Spektrofotometri UV-Vis",
+    "file": "farmasi-kimia-analisis-farmasi/bab-04-spektrofotometri-uv-vis.md"
+   },
+   {
+    "title": "Spektrofotometri IR, serapan atom, dan massa",
+    "file": "farmasi-kimia-analisis-farmasi/bab-05-spektrofotometri-ir-serapan-atom-dan-massa.md"
+   },
+   {
+    "title": "Kromatografi lapis tipis dan kolom",
+    "file": "farmasi-kimia-analisis-farmasi/bab-06-kromatografi-lapis-tipis-dan-kolom.md"
+   },
+   {
+    "title": "HPLC dan GC",
+    "file": "farmasi-kimia-analisis-farmasi/bab-07-hplc-dan-gc.md"
+   },
+   {
+    "title": "Validasi metode",
+    "file": "farmasi-kimia-analisis-farmasi/bab-08-validasi-metode.md"
+   },
+   {
+    "title": "Analisis sediaan",
+    "file": "farmasi-kimia-analisis-farmasi/bab-09-analisis-sediaan.md"
+   },
+   {
+    "title": "Analisis makanan, kosmetik, dan toksikan",
+    "file": "farmasi-kimia-analisis-farmasi/bab-10-analisis-makanan-kosmetik-dan-toksikan.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-kimia-medisinal",
+  "name": "Kimia Medisinal",
+  "group": "Kimia farmasi",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Sifat fisikokimia dan aktivitas",
+    "file": "farmasi-kimia-medisinal/bab-01-sifat-fisikokimia-dan-aktivitas.md"
+   },
+   {
+    "title": "Hubungan struktur dan aktivitas",
+    "file": "farmasi-kimia-medisinal/bab-02-hubungan-struktur-dan-aktivitas.md"
+   },
+   {
+    "title": "Ikatan obat dan reseptor",
+    "file": "farmasi-kimia-medisinal/bab-03-ikatan-obat-dan-reseptor.md"
+   },
+   {
+    "title": "Metabolisme dan prodrug",
+    "file": "farmasi-kimia-medisinal/bab-04-metabolisme-dan-prodrug.md"
+   },
+   {
+    "title": "Desain obat dan QSAR",
+    "file": "farmasi-kimia-medisinal/bab-05-desain-obat-dan-qsar.md"
+   },
+   {
+    "title": "Penambatan molekul",
+    "file": "farmasi-kimia-medisinal/bab-06-penambatan-molekul.md"
+   },
+   {
+    "title": "Studi kasus golongan obat",
+    "file": "farmasi-kimia-medisinal/bab-07-studi-kasus-golongan-obat.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-farmakognosi",
+  "name": "Farmakognosi",
+  "group": "Bahan alam",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Simplisia dan pascapanen",
+    "file": "farmasi-farmakognosi/bab-01-simplisia-dan-pascapanen.md"
+   },
+   {
+    "title": "Identifikasi makroskopik dan mikroskopik",
+    "file": "farmasi-farmakognosi/bab-02-identifikasi-makroskopik-dan-mikroskopik.md"
+   },
+   {
+    "title": "Glikosida",
+    "file": "farmasi-farmakognosi/bab-03-glikosida.md"
+   },
+   {
+    "title": "Alkaloid",
+    "file": "farmasi-farmakognosi/bab-04-alkaloid.md"
+   },
+   {
+    "title": "Terpenoid dan minyak atsiri",
+    "file": "farmasi-farmakognosi/bab-05-terpenoid-dan-minyak-atsiri.md"
+   },
+   {
+    "title": "Fenolik dan tanin",
+    "file": "farmasi-farmakognosi/bab-06-fenolik-dan-tanin.md"
+   },
+   {
+    "title": "Obat dari hewan, mineral, dan laut",
+    "file": "farmasi-farmakognosi/bab-07-obat-dari-hewan-mineral-dan-laut.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-fitokimia",
+  "name": "Fitokimia",
+  "group": "Bahan alam",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Biosintesis metabolit",
+    "file": "farmasi-fitokimia/bab-01-biosintesis-metabolit.md"
+   },
+   {
+    "title": "Ekstraksi",
+    "file": "farmasi-fitokimia/bab-02-ekstraksi.md"
+   },
+   {
+    "title": "Skrining fitokimia",
+    "file": "farmasi-fitokimia/bab-03-skrining-fitokimia.md"
+   },
+   {
+    "title": "Fraksinasi dan kromatografi",
+    "file": "farmasi-fitokimia/bab-04-fraksinasi-dan-kromatografi.md"
+   },
+   {
+    "title": "Isolasi",
+    "file": "farmasi-fitokimia/bab-05-isolasi.md"
+   },
+   {
+    "title": "Elusidasi struktur",
+    "file": "farmasi-fitokimia/bab-06-elusidasi-struktur.md"
+   },
+   {
+    "title": "Standardisasi ekstrak",
+    "file": "farmasi-fitokimia/bab-07-standardisasi-ekstrak.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-fitoterapi",
+  "name": "Fitoterapi",
+  "group": "Bahan alam",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Prinsip, regulasi, dan bahan alam",
+    "file": "farmasi-fitoterapi/bab-01-prinsip-regulasi-dan-bahan-alam.md"
+   },
+   {
+    "title": "Saluran cerna dan hati",
+    "file": "farmasi-fitoterapi/bab-02-saluran-cerna-dan-hati.md"
+   },
+   {
+    "title": "Metabolik dan kardiovaskular",
+    "file": "farmasi-fitoterapi/bab-03-metabolik-dan-kardiovaskular.md"
+   },
+   {
+    "title": "Respirasi dan imun",
+    "file": "farmasi-fitoterapi/bab-04-respirasi-dan-imun.md"
+   },
+   {
+    "title": "Saraf, nyeri, dan sendi",
+    "file": "farmasi-fitoterapi/bab-05-saraf-nyeri-dan-sendi.md"
+   },
+   {
+    "title": "Kulit, kemih, dan reproduksi",
+    "file": "farmasi-fitoterapi/bab-06-kulit-kemih-dan-reproduksi.md"
+   },
+   {
+    "title": "Interaksi herbal dan keamanan",
+    "file": "farmasi-fitoterapi/bab-07-interaksi-herbal-dan-keamanan.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-farmasetika-dasar",
+  "name": "Farmasetika Dasar",
+  "group": "Sediaan dan industri",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Perhitungan farmasi dasar",
+    "file": "farmasi-farmasetika-dasar/bab-01-perhitungan-farmasi-dasar.md"
+   },
+   {
+    "title": "Resep, etiket, dan dosis maksimum",
+    "file": "farmasi-farmasetika-dasar/bab-02-resep-etiket-dan-dosis-maksimum.md"
+   },
+   {
+    "title": "Serbuk, pulveres, dan kapsul",
+    "file": "farmasi-farmasetika-dasar/bab-03-serbuk-pulveres-dan-kapsul.md"
+   },
+   {
+    "title": "Peracikan di apotek",
+    "file": "farmasi-farmasetika-dasar/bab-04-peracikan-di-apotek.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-farmasi-fisika",
+  "name": "Farmasi Fisika",
+  "group": "Sediaan dan industri",
+  "description": "5 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Preformulasi dan sifat fisikokimia",
+    "file": "farmasi-farmasi-fisika/bab-01-preformulasi-dan-sifat-fisikokimia.md"
+   },
+   {
+    "title": "Kelarutan, pelarutan, dan dapar",
+    "file": "farmasi-farmasi-fisika/bab-02-kelarutan-pelarutan-dan-dapar.md"
+   },
+   {
+    "title": "Antarmuka, koloid, dan reologi",
+    "file": "farmasi-farmasi-fisika/bab-03-antarmuka-koloid-dan-reologi.md"
+   },
+   {
+    "title": "Stabilitas dan beyond use date",
+    "file": "farmasi-farmasi-fisika/bab-04-stabilitas-dan-beyond-use-date.md"
+   },
+   {
+    "title": "Mikromeritika",
+    "file": "farmasi-farmasi-fisika/bab-05-mikromeritika.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-teknologi-sediaan-solid",
+  "name": "Teknologi Sediaan Solid",
+  "group": "Sediaan dan industri",
+  "description": "5 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Operasi dasar dan teknologi serbuk",
+    "file": "farmasi-teknologi-sediaan-solid/bab-01-operasi-dasar-dan-teknologi-serbuk.md"
+   },
+   {
+    "title": "Tablet: eksipien dan pembuatan",
+    "file": "farmasi-teknologi-sediaan-solid/bab-02-tablet-eksipien-dan-pembuatan.md"
+   },
+   {
+    "title": "Tablet: salut dan evaluasi",
+    "file": "farmasi-teknologi-sediaan-solid/bab-03-tablet-salut-dan-evaluasi.md"
+   },
+   {
+    "title": "Kapsul dan granul industri",
+    "file": "farmasi-teknologi-sediaan-solid/bab-04-kapsul-dan-granul-industri.md"
+   },
+   {
+    "title": "Sediaan lepas termodifikasi",
+    "file": "farmasi-teknologi-sediaan-solid/bab-05-sediaan-lepas-termodifikasi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-teknologi-sediaan-likuid-dan-semisolid",
+  "name": "Teknologi Sediaan Likuid dan Semisolid",
+  "group": "Sediaan dan industri",
+  "description": "5 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Larutan, sirup, dan eliksir",
+    "file": "farmasi-teknologi-sediaan-likuid-dan-semisolid/bab-01-larutan-sirup-dan-eliksir.md"
+   },
+   {
+    "title": "Suspensi",
+    "file": "farmasi-teknologi-sediaan-likuid-dan-semisolid/bab-02-suspensi.md"
+   },
+   {
+    "title": "Emulsi",
+    "file": "farmasi-teknologi-sediaan-likuid-dan-semisolid/bab-03-emulsi.md"
+   },
+   {
+    "title": "Semipadat",
+    "file": "farmasi-teknologi-sediaan-likuid-dan-semisolid/bab-04-semipadat.md"
+   },
+   {
+    "title": "Supositoria dan ovula",
+    "file": "farmasi-teknologi-sediaan-likuid-dan-semisolid/bab-05-supositoria-dan-ovula.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-teknologi-sediaan-steril",
+  "name": "Teknologi Sediaan Steril",
+  "group": "Sediaan dan industri",
+  "description": "4 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Sterilisasi dan teknik aseptis",
+    "file": "farmasi-teknologi-sediaan-steril/bab-01-sterilisasi-dan-teknik-aseptis.md"
+   },
+   {
+    "title": "Parenteral dan isotonisitas",
+    "file": "farmasi-teknologi-sediaan-steril/bab-02-parenteral-dan-isotonisitas.md"
+   },
+   {
+    "title": "Sediaan mata, hidung, telinga, inhalasi",
+    "file": "farmasi-teknologi-sediaan-steril/bab-03-sediaan-mata-hidung-telinga-inhalasi.md"
+   },
+   {
+    "title": "Evaluasi sediaan steril",
+    "file": "farmasi-teknologi-sediaan-steril/bab-04-evaluasi-sediaan-steril.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-biofarmasetika",
+  "name": "Biofarmasetika",
+  "group": "Sediaan dan industri",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Biofarmasetika dan sistem BCS",
+    "file": "farmasi-biofarmasetika/bab-01-biofarmasetika-dan-sistem-bcs.md"
+   },
+   {
+    "title": "Absorpsi lintas membran",
+    "file": "farmasi-biofarmasetika/bab-02-absorpsi-lintas-membran.md"
+   },
+   {
+    "title": "Disolusi dan korelasi in vitro-in vivo",
+    "file": "farmasi-biofarmasetika/bab-03-disolusi-dan-korelasi-in-vitro-in-vivo.md"
+   },
+   {
+    "title": "Bioavailabilitas",
+    "file": "farmasi-biofarmasetika/bab-04-bioavailabilitas.md"
+   },
+   {
+    "title": "Bioekivalensi",
+    "file": "farmasi-biofarmasetika/bab-05-bioekivalensi.md"
+   },
+   {
+    "title": "Rute nonoral",
+    "file": "farmasi-biofarmasetika/bab-06-rute-nonoral.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-farmasi-industri-dan-penjaminan-mutu",
+  "name": "Farmasi Industri dan Penjaminan Mutu",
+  "group": "Sediaan dan industri",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "CPOB dan sistem mutu",
+    "file": "farmasi-farmasi-industri-dan-penjaminan-mutu/bab-01-cpob-dan-sistem-mutu.md"
+   },
+   {
+    "title": "Validasi dan kualifikasi",
+    "file": "farmasi-farmasi-industri-dan-penjaminan-mutu/bab-02-validasi-dan-kualifikasi.md"
+   },
+   {
+    "title": "Pengawasan mutu",
+    "file": "farmasi-farmasi-industri-dan-penjaminan-mutu/bab-03-pengawasan-mutu.md"
+   },
+   {
+    "title": "Pengemasan, penandaan, dan registrasi",
+    "file": "farmasi-farmasi-industri-dan-penjaminan-mutu/bab-04-pengemasan-penandaan-dan-registrasi.md"
+   },
+   {
+    "title": "Produksi dan perencanaan",
+    "file": "farmasi-farmasi-industri-dan-penjaminan-mutu/bab-05-produksi-dan-perencanaan.md"
+   },
+   {
+    "title": "Penanganan keluhan dan recall",
+    "file": "farmasi-farmasi-industri-dan-penjaminan-mutu/bab-06-penanganan-keluhan-dan-recall.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-kosmetika",
+  "name": "Kosmetika",
+  "group": "Sediaan dan industri",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Kulit, rambut, dan regulasi",
+    "file": "farmasi-kosmetika/bab-01-kulit-rambut-dan-regulasi.md"
+   },
+   {
+    "title": "Pelembap dan pembersih",
+    "file": "farmasi-kosmetika/bab-02-pelembap-dan-pembersih.md"
+   },
+   {
+    "title": "Tabir surya",
+    "file": "farmasi-kosmetika/bab-03-tabir-surya.md"
+   },
+   {
+    "title": "Kosmetik dekoratif",
+    "file": "farmasi-kosmetika/bab-04-kosmetik-dekoratif.md"
+   },
+   {
+    "title": "Perawatan rambut dan mulut",
+    "file": "farmasi-kosmetika/bab-05-perawatan-rambut-dan-mulut.md"
+   },
+   {
+    "title": "Keamanan dan uji",
+    "file": "farmasi-kosmetika/bab-06-keamanan-dan-uji.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-bioteknologi-farmasi",
+  "name": "Bioteknologi Farmasi",
+  "group": "Sediaan dan industri",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "DNA rekombinan",
+    "file": "farmasi-bioteknologi-farmasi/bab-01-dna-rekombinan.md"
+   },
+   {
+    "title": "Kultur sel dan fermentasi",
+    "file": "farmasi-bioteknologi-farmasi/bab-02-kultur-sel-dan-fermentasi.md"
+   },
+   {
+    "title": "Protein terapeutik",
+    "file": "farmasi-bioteknologi-farmasi/bab-03-protein-terapeutik.md"
+   },
+   {
+    "title": "Antibodi monoklonal",
+    "file": "farmasi-bioteknologi-farmasi/bab-04-antibodi-monoklonal.md"
+   },
+   {
+    "title": "Vaksin modern",
+    "file": "farmasi-bioteknologi-farmasi/bab-05-vaksin-modern.md"
+   },
+   {
+    "title": "Terapi gen dan sel",
+    "file": "farmasi-bioteknologi-farmasi/bab-06-terapi-gen-dan-sel.md"
+   },
+   {
+    "title": "Formulasi produk biologi",
+    "file": "farmasi-bioteknologi-farmasi/bab-07-formulasi-produk-biologi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-farmakologi",
+  "name": "Farmakologi (Farmasi)",
+  "group": "Farmakologi dan klinik",
+  "description": "8 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Pengantar obat",
+    "file": "farmasi-farmakologi/bab-01-pengantar-obat.md"
+   },
+   {
+    "title": "Farmakodinamik",
+    "file": "farmasi-farmakologi/bab-02-farmakodinamik.md"
+   },
+   {
+    "title": "Saraf otonom",
+    "file": "farmasi-farmakologi/bab-03-saraf-otonom.md"
+   },
+   {
+    "title": "Autakoid dan antiradang",
+    "file": "farmasi-farmakologi/bab-04-autakoid-dan-antiradang.md"
+   },
+   {
+    "title": "Saraf pusat",
+    "file": "farmasi-farmakologi/bab-05-saraf-pusat.md"
+   },
+   {
+    "title": "Kardiovaskular dan ginjal",
+    "file": "farmasi-farmakologi/bab-06-kardiovaskular-dan-ginjal.md"
+   },
+   {
+    "title": "Endokrin",
+    "file": "farmasi-farmakologi/bab-07-endokrin.md"
+   },
+   {
+    "title": "Kemoterapi dan antimikroba",
+    "file": "farmasi-farmakologi/bab-08-kemoterapi-dan-antimikroba.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-farmakokinetika",
+  "name": "Farmakokinetika",
+  "group": "Farmakologi dan klinik",
+  "description": "8 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Konsep dasar ADME",
+    "file": "farmasi-farmakokinetika/bab-01-konsep-dasar-adme.md"
+   },
+   {
+    "title": "Model satu kompartemen intravena",
+    "file": "farmasi-farmakokinetika/bab-02-model-satu-kompartemen-intravena.md"
+   },
+   {
+    "title": "Pemberian oral dan absorpsi",
+    "file": "farmasi-farmakokinetika/bab-03-pemberian-oral-dan-absorpsi.md"
+   },
+   {
+    "title": "Infus dan dosis berulang",
+    "file": "farmasi-farmakokinetika/bab-04-infus-dan-dosis-berulang.md"
+   },
+   {
+    "title": "Model multikompartemen",
+    "file": "farmasi-farmakokinetika/bab-05-model-multikompartemen.md"
+   },
+   {
+    "title": "Farmakokinetik nonlinear",
+    "file": "farmasi-farmakokinetika/bab-06-farmakokinetik-nonlinear.md"
+   },
+   {
+    "title": "Analisis nonkompartemen",
+    "file": "farmasi-farmakokinetika/bab-07-analisis-nonkompartemen.md"
+   },
+   {
+    "title": "Hitung dosis dan TDM klinik",
+    "file": "farmasi-farmakokinetika/bab-08-hitung-dosis-dan-tdm-klinik.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-farmakoterapi",
+  "name": "Farmakoterapi",
+  "group": "Farmakologi dan klinik",
+  "description": "16 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Saraf dan nyeri",
+    "file": "farmasi-farmakoterapi/bab-01-saraf-dan-nyeri.md"
+   },
+   {
+    "title": "Psikiatri",
+    "file": "farmasi-farmakoterapi/bab-02-psikiatri.md"
+   },
+   {
+    "title": "Hipertensi dan dislipidemia",
+    "file": "farmasi-farmakoterapi/bab-03-hipertensi-dan-dislipidemia.md"
+   },
+   {
+    "title": "Jantung",
+    "file": "farmasi-farmakoterapi/bab-04-jantung.md"
+   },
+   {
+    "title": "Darah dan stroke",
+    "file": "farmasi-farmakoterapi/bab-05-darah-dan-stroke.md"
+   },
+   {
+    "title": "Respirasi",
+    "file": "farmasi-farmakoterapi/bab-06-respirasi.md"
+   },
+   {
+    "title": "Cerna dan hati",
+    "file": "farmasi-farmakoterapi/bab-07-cerna-dan-hati.md"
+   },
+   {
+    "title": "Diabetes dan obesitas",
+    "file": "farmasi-farmakoterapi/bab-08-diabetes-dan-obesitas.md"
+   },
+   {
+    "title": "Endokrin lain",
+    "file": "farmasi-farmakoterapi/bab-09-endokrin-lain.md"
+   },
+   {
+    "title": "Ginjal dan reproduksi",
+    "file": "farmasi-farmakoterapi/bab-10-ginjal-dan-reproduksi.md"
+   },
+   {
+    "title": "Antibakteri",
+    "file": "farmasi-farmakoterapi/bab-11-antibakteri.md"
+   },
+   {
+    "title": "TB, jamur, parasit",
+    "file": "farmasi-farmakoterapi/bab-12-tb-jamur-parasit.md"
+   },
+   {
+    "title": "Virus dan vaksin",
+    "file": "farmasi-farmakoterapi/bab-13-virus-dan-vaksin.md"
+   },
+   {
+    "title": "Onkologi dan imun",
+    "file": "farmasi-farmakoterapi/bab-14-onkologi-dan-imun.md"
+   },
+   {
+    "title": "Kulit, mata, THT",
+    "file": "farmasi-farmakoterapi/bab-15-kulit-mata-tht.md"
+   },
+   {
+    "title": "Terapi nutrisi",
+    "file": "farmasi-farmakoterapi/bab-16-terapi-nutrisi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-toksikologi",
+  "name": "Toksikologi",
+  "group": "Farmakologi dan klinik",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Toksikologi klinik dan antidot",
+    "file": "farmasi-toksikologi/bab-01-toksikologi-klinik-dan-antidot.md"
+   },
+   {
+    "title": "Prinsip dosis-respons",
+    "file": "farmasi-toksikologi/bab-02-prinsip-dosis-respons.md"
+   },
+   {
+    "title": "Toksikokinetik dan mekanisme",
+    "file": "farmasi-toksikologi/bab-03-toksikokinetik-dan-mekanisme.md"
+   },
+   {
+    "title": "Toksisitas organ",
+    "file": "farmasi-toksikologi/bab-04-toksisitas-organ.md"
+   },
+   {
+    "title": "Uji toksisitas praklinik",
+    "file": "farmasi-toksikologi/bab-05-uji-toksisitas-praklinik.md"
+   },
+   {
+    "title": "Toksikologi lingkungan, industri, dan pangan",
+    "file": "farmasi-toksikologi/bab-06-toksikologi-lingkungan-industri-dan-pangan.md"
+   },
+   {
+    "title": "Analisis toksikologi dan forensik",
+    "file": "farmasi-toksikologi/bab-07-analisis-toksikologi-dan-forensik.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-pelayanan-kefarmasian-dan-farmasi-klinik",
+  "name": "Pelayanan Kefarmasian dan Farmasi Klinik",
+  "group": "Praktik dan sosial",
+  "description": "7 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Resep dan dispensing",
+    "file": "farmasi-pelayanan-kefarmasian-dan-farmasi-klinik/bab-01-resep-dan-dispensing.md"
+   },
+   {
+    "title": "Interaksi, efek samping, farmakovigilans",
+    "file": "farmasi-pelayanan-kefarmasian-dan-farmasi-klinik/bab-02-interaksi-efek-samping-farmakovigilans.md"
+   },
+   {
+    "title": "Swamedikasi",
+    "file": "farmasi-pelayanan-kefarmasian-dan-farmasi-klinik/bab-03-swamedikasi.md"
+   },
+   {
+    "title": "Rekonsiliasi, PTO, dan SOAP",
+    "file": "farmasi-pelayanan-kefarmasian-dan-farmasi-klinik/bab-04-rekonsiliasi-pto-dan-soap.md"
+   },
+   {
+    "title": "Pelayanan rumah sakit",
+    "file": "farmasi-pelayanan-kefarmasian-dan-farmasi-klinik/bab-05-pelayanan-rumah-sakit.md"
+   },
+   {
+    "title": "Pelayanan komunitas",
+    "file": "farmasi-pelayanan-kefarmasian-dan-farmasi-klinik/bab-06-pelayanan-komunitas.md"
+   },
+   {
+    "title": "Interpretasi data klinik",
+    "file": "farmasi-pelayanan-kefarmasian-dan-farmasi-klinik/bab-07-interpretasi-data-klinik.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-komunikasi-dan-konseling",
+  "name": "Komunikasi dan Konseling",
+  "group": "Praktik dan sosial",
+  "description": "5 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Dasar komunikasi",
+    "file": "farmasi-komunikasi-dan-konseling/bab-01-dasar-komunikasi.md"
+   },
+   {
+    "title": "Konseling obat",
+    "file": "farmasi-komunikasi-dan-konseling/bab-02-konseling-obat.md"
+   },
+   {
+    "title": "Sediaan dengan alat khusus",
+    "file": "farmasi-komunikasi-dan-konseling/bab-03-sediaan-dengan-alat-khusus.md"
+   },
+   {
+    "title": "Pasien sulit dan populasi khusus",
+    "file": "farmasi-komunikasi-dan-konseling/bab-04-pasien-sulit-dan-populasi-khusus.md"
+   },
+   {
+    "title": "Komunikasi antarprofesi",
+    "file": "farmasi-komunikasi-dan-konseling/bab-05-komunikasi-antarprofesi.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-farmakoekonomi-dan-farmakoepidemiologi",
+  "name": "Farmakoekonomi dan Farmakoepidemiologi",
+  "group": "Praktik dan sosial",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Dasar farmakoekonomi dan epidemiologi obat",
+    "file": "farmasi-farmakoekonomi-dan-farmakoepidemiologi/bab-01-dasar-farmakoekonomi-dan-epidemiologi-obat.md"
+   },
+   {
+    "title": "Analisis biaya dan jenis evaluasi",
+    "file": "farmasi-farmakoekonomi-dan-farmakoepidemiologi/bab-02-analisis-biaya-dan-jenis-evaluasi.md"
+   },
+   {
+    "title": "Model keputusan dan QALY",
+    "file": "farmasi-farmakoekonomi-dan-farmakoepidemiologi/bab-03-model-keputusan-dan-qaly.md"
+   },
+   {
+    "title": "Desain studi farmakoepidemiologi",
+    "file": "farmasi-farmakoekonomi-dan-farmakoepidemiologi/bab-04-desain-studi-farmakoepidemiologi.md"
+   },
+   {
+    "title": "Ukuran risiko dan bias",
+    "file": "farmasi-farmakoekonomi-dan-farmakoepidemiologi/bab-05-ukuran-risiko-dan-bias.md"
+   },
+   {
+    "title": "Evaluasi penggunaan obat",
+    "file": "farmasi-farmakoekonomi-dan-farmakoepidemiologi/bab-06-evaluasi-penggunaan-obat.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-manajemen-farmasi",
+  "name": "Manajemen Farmasi",
+  "group": "Praktik dan sosial",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Perencanaan dan pengadaan",
+    "file": "farmasi-manajemen-farmasi/bab-01-perencanaan-dan-pengadaan.md"
+   },
+   {
+    "title": "Penyimpanan dan distribusi",
+    "file": "farmasi-manajemen-farmasi/bab-02-penyimpanan-dan-distribusi.md"
+   },
+   {
+    "title": "Pengendalian persediaan",
+    "file": "farmasi-manajemen-farmasi/bab-03-pengendalian-persediaan.md"
+   },
+   {
+    "title": "Keuangan apotek",
+    "file": "farmasi-manajemen-farmasi/bab-04-keuangan-apotek.md"
+   },
+   {
+    "title": "SDM dan kewirausahaan",
+    "file": "farmasi-manajemen-farmasi/bab-05-sdm-dan-kewirausahaan.md"
+   },
+   {
+    "title": "Pemasaran",
+    "file": "farmasi-manajemen-farmasi/bab-06-pemasaran.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-hukum-dan-etika-farmasi",
+  "name": "Hukum dan Etika Farmasi",
+  "group": "Praktik dan sosial",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Undang-undang kesehatan",
+    "file": "farmasi-hukum-dan-etika-farmasi/bab-01-undang-undang-kesehatan.md"
+   },
+   {
+    "title": "Narkotika dan psikotropika",
+    "file": "farmasi-hukum-dan-etika-farmasi/bab-02-narkotika-dan-psikotropika.md"
+   },
+   {
+    "title": "Izin praktik dan sarana",
+    "file": "farmasi-hukum-dan-etika-farmasi/bab-03-izin-praktik-dan-sarana.md"
+   },
+   {
+    "title": "Registrasi dan peredaran",
+    "file": "farmasi-hukum-dan-etika-farmasi/bab-04-registrasi-dan-peredaran.md"
+   },
+   {
+    "title": "Kode etik",
+    "file": "farmasi-hukum-dan-etika-farmasi/bab-05-kode-etik.md"
+   },
+   {
+    "title": "Kasus etik",
+    "file": "farmasi-hukum-dan-etika-farmasi/bab-06-kasus-etik.md"
+   }
+  ]
+ },
+ {
+  "faculty": "farmasi",
+  "slug": "farmasi-statistika-dan-metodologi-penelitian",
+  "name": "Statistika dan Metodologi Penelitian",
+  "group": "Praktik dan sosial",
+  "description": "6 BAB catatan dan flashcard",
+  "chapters": [
+   {
+    "title": "Statistika deskriptif",
+    "file": "farmasi-statistika-dan-metodologi-penelitian/bab-01-statistika-deskriptif.md"
+   },
+   {
+    "title": "Peluang dan distribusi",
+    "file": "farmasi-statistika-dan-metodologi-penelitian/bab-02-peluang-dan-distribusi.md"
+   },
+   {
+    "title": "Uji hipotesis",
+    "file": "farmasi-statistika-dan-metodologi-penelitian/bab-03-uji-hipotesis.md"
+   },
+   {
+    "title": "Regresi dan korelasi",
+    "file": "farmasi-statistika-dan-metodologi-penelitian/bab-04-regresi-dan-korelasi.md"
+   },
+   {
+    "title": "Desain penelitian",
+    "file": "farmasi-statistika-dan-metodologi-penelitian/bab-05-desain-penelitian.md"
+   },
+   {
+    "title": "Sampel dan etik penelitian",
+    "file": "farmasi-statistika-dan-metodologi-penelitian/bab-06-sampel-dan-etik-penelitian.md"
+   }
+  ]
+ }
+]
