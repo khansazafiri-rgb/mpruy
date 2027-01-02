@@ -96,7 +96,9 @@ Iga tipikal, terutama iga 3–9, mempunyai:
 
 Costal groove melindungi bagian utama intercostal neurovascular bundle. Karena itu, “tepi inferior iga” bukan area yang dianggap bebas dari struktur neurovaskular.
 
-![Anatomi iga tipikal: head, neck, tubercle, angle, shaft, articular facets, dan costal groove.](https://lh3.googleusercontent.com/d/1nnaHF1K3BmQ7wZm1f4uO6flKzmywTx1Q "“Rib anatomy.png”, Wikimedia Commons, CC0 1.0")
+![Sangkar toraks: true ribs (1–7), false ribs (8–10), dan floating ribs (11–12).](https://lh3.googleusercontent.com/d/1nnaHF1K3BmQ7wZm1f4uO6flKzmywTx1Q "“Rib anatomy.png”, Wikimedia Commons, CC0 1.0")
+
+![Iga tipikal: caput dengan dua demifacet, collum, tuberculum, angulus, dan sulcus costae.](https://upload.wikimedia.org/wikipedia/commons/6/62/Gray123.png "Gray123, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Atypical ribs
 
@@ -109,6 +111,8 @@ Vertebra torakal dikenali dari costal facets pada corpus dan—pada sebagian bes
 ### Gerak thoracic cage
 
 Pada inspirasi, elevasi iga memperbesar diameter rongga toraks. Gerak upper ribs sering digambarkan sebagai “pump-handle” karena meningkatkan diameter anteroposterior; lower ribs lebih menyerupai “bucket-handle” karena meningkatkan diameter transverse. Model ini berguna untuk memahami arah gerak, tetapi gerak iga nyata merupakan kombinasi rotasi dan translasi yang dipengaruhi level iga, sendi, dan diafragma.
+
+![Gerak dinding toraks dan diafragma saat inspirasi dan ekspirasi.](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2316_Inspiration_and_Expiration.jpg/960px-2316_Inspiration_and_Expiration.jpg "2316 Inspiration and Expiration, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Otot Dinding Toraks
 
@@ -146,6 +150,10 @@ Selain bundle utama, terdapat collateral branches yang berjalan lebih dekat ke t
 
 ![Intercostal vessels dan nerve pada costal groove. Ingat urutan superior-ke-inferior: vein–artery–nerve (VAN), dengan collateral branches lebih inferior di ruang interkostal.](https://lh3.googleusercontent.com/d/1D7B5UsTIThGIIsZOJBjfJm8EkXDaClIP "“Gray530.png”, Gray’s Anatomy plate, Wikimedia Commons, public domain")
 
+```visual
+{"jenis":"zona","judul":"Berkas neurovaskular sela iga (atas ke bawah)","zona":[{"t":"Vena","butir":["Di dalam alur iga"],"sub":"paling atas","bobot":1,"nada":"info"},{"t":"Arteri","butir":["Di bawah vena"],"sub":"tengah","bobot":1,"nada":"bad"},{"t":"Nervus","butir":["Paling rentan; tusukan dilakukan di tepi atas iga bawah"],"sub":"paling bawah","bobot":1,"nada":"warn"}]}
+```
+
 ## Suplai Arteri Dinding Toraks
 
 Setiap intercostal space mendapat suplai dari posterior dan anterior yang saling beranastomosis.
@@ -173,7 +181,6 @@ Drainase vena posterior thorax banyak bermuara ke azygos system. Sistem ini pent
 
 Azygos vein berjalan di sisi kanan columna vertebralis dan melengkung anterior di atas root of right lung untuk bermuara ke superior vena cava. Di sisi kiri, hemiazygos dan accessory hemiazygos menerima vena interkostal lalu menyeberangi garis tengah menuju azygos pada level yang dapat bervariasi.
 
-![Drainase vena dinding toraks melalui azygos, hemiazygos, dan accessory hemiazygos.](https://lh3.googleusercontent.com/d/1tg-_qOHu0XhxvZXBnJAAaYpVXpJJC63A "“Azygos vein az.PNG”, Gray’s Anatomy plate via Wikimedia Commons, public domain")
 
 Secara sederhana:
 
@@ -183,6 +190,10 @@ Secara sederhana:
 - anterior intercostal veins → internal thoracic veins → brachiocephalic veins.
 
 Jangan menghafal level persilangan hemiazygos sebagai angka yang selalu absolut; anatomi sistem azygos memiliki variasi yang cukup sering.
+
+![Vena azygos (diberi label) di dinding posterior toraks dan abdomen.](https://upload.wikimedia.org/wikipedia/commons/b/b4/Azygos_vein.png "Azygos vein, User:Mikael Häggström, via Wikimedia Commons, Public domain")
+
+![Skema sistem azygos, hemiazygos, dan accessory hemiazygos.](https://upload.wikimedia.org/wikipedia/commons/3/3e/Gray480.png "Gray480, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Intercostal Nerves, Dermatomes, dan Sympathetic Connections
 
@@ -198,6 +209,8 @@ Typical intercostal nerve memberi:
 - koneksi ke sympathetic trunk melalui rami communicantes.
 
 T7–T11 meninggalkan costal margin dan berlanjut ke anterior abdominal wall sebagai thoracoabdominal nerves. Karena itu, saraf torakal bawah bukan “berhenti” di thoracic wall.
+
+![Perjalanan saraf interkostal dan cabang-cabangnya (potongan melintang).](https://upload.wikimedia.org/wikipedia/commons/b/b1/Gray819.png "Gray819, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ### Dermatomes
 
@@ -218,6 +231,8 @@ Thoracic duct adalah saluran limfatik terbesar tubuh. Secara klasik ia berlanjut
 ![Drainase limfatik dinding toraks dan thoracic duct.](https://lh3.googleusercontent.com/d/1kmCxK5SdFDISNIS8bL-UKBE7SmzTqTRk "“Anatomy of the lymphatic system.jpg”, Wikimedia Commons, CC BY-SA 4.0")
 
 Right lymphatic duct, bila terbentuk sebagai trunk pendek yang terpisah, mengalirkan sebagian kuadran kanan atas tubuh ke right venous angle. Pola terminal lymphatic ducts dapat bervariasi; yang paling penting untuk retrieval dasar adalah thoracic duct → left venous angle.
+
+![Ductus thoracicus dari cisterna chyli sampai angulus venosus kiri.](https://upload.wikimedia.org/wikipedia/commons/7/75/Gray599.png "Gray599, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Mediastinum: Peta Kompartemen Tengah Toraks
 
@@ -289,6 +304,8 @@ Trachea berada anterior terhadap esophagus. Pada level sternal angle/T4–T5, tr
 
 Arch of aorta berada di superior mediastinum. Tiga branches klasik dari proximal ke distal adalah brachiocephalic trunk, left common carotid artery, dan left subclavian artery. Arch melintas superior terhadap left main bronchus. Left recurrent laryngeal nerve berhubungan dengan inferior aspect arch/ligamentum arteriosum—hubungan yang menjelaskan mengapa proses patologis di regio ini dapat memengaruhi suara.
 
+![Arkus aorta, cabangnya, vena besar, n. phrenicus, n. vagus, dan n. laryngeus recurrens.](https://upload.wikimedia.org/wikipedia/commons/3/3c/Gray505.png "Gray505, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Phrenic vs vagus
 
 > [!tip] Mnemonic relasional yang berguna
@@ -307,7 +324,6 @@ Di posterior mediastinum, thoracic duct secara umum berjalan di antara azygos ve
 
 Sternal angle digunakan untuk menemukan costa II. Dari sana, iga dan intercostal spaces dapat dihitung. Ini menjadi dasar orientasi auskultasi, pencitraan, dan prosedur. Selalu bedakan nomor iga dari nomor intercostal space: fifth intercostal space terletak di bawah costa V, bukan “pada iga kelima”.
 
-![Cara menghitung iga dari sternal angle/costa II.](https://lh3.googleusercontent.com/d/1EHc-nEsBkNDJJ42azuH40aFqMRqFmZ24 "“RightSideOfChest.png”, Gray’s Anatomy via Wikimedia Commons, public domain; digunakan sebagai orientasi permukaan untuk rib counting")
 
 ### Intercostal access
 
@@ -324,6 +340,57 @@ Karena azygos system berkomunikasi dengan vena thoracic/abdominal dan SVC, ia da
 ### Mediastinal widening
 
 Mediastinum yang tampak melebar pada radiografi bukan diagnosis tunggal. Penyebab dapat berasal dari pembuluh, massa, perdarahan, teknik foto, atau variasi. Dari sudut anatomi, pembagian mediastinal compartments membantu mempersempit struktur asal kelainan, tetapi diagnosis memerlukan konteks klinis dan imaging yang sesuai.
+
+## Urutan Mediastinum Superior
+
+Dari depan ke belakang: **timus → vena besar → arteri besar → trakea → esofagus**. V. brachiocephalica sinistra berjalan **miring dari kiri ke kanan** di belakang manubrium, sedangkan cabang arkus aorta dari kanan ke kiri adalah truncus brachiocephalicus, a. carotis communis sinistra, dan a. subclavia sinistra.
+
+Esofagus melewati lebih dari satu kompartemen (superior lalu posterior).
+
+## Lubang Diafragma
+
+- **Foramen vena cava (T8)**: v. cava inferior.
+- **Hiatus esofagus (T10)**: esofagus dan nervi vagi.
+- **Hiatus aorta (T12)**: aorta, ductus thoracicus, v. azygos.
+
+**Ductus thoracicus** naik di antara aorta descendens dan v. azygos, lalu menyilang ke kiri sekitar **T5**. Ia mengalirkan limfe seluruh tubuh kecuali kuadran kanan atas. **V. hemiazygos** menyilang ke kanan sekitar **T8–T9**. **N. splanchnicus major** berasal dari ganglion simpatis **T5–T9**.
+
+![Diafragma dari bawah dengan foramen vena cava, hiatus esofagus, dan hiatus aorta.](https://upload.wikimedia.org/wikipedia/commons/4/4d/Gray391.png "Gray391, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+```visual
+{"jenis":"pasangan","judul":"Lubang diafragma","pasangan":[{"a":"T8","b":"Vena kava inferior"},{"a":"T10","b":"Esofagus dan saraf vagus"},{"a":"T12","b":"Aorta, duktus torasikus, vena azygos"}]}
+```
+
+## Pleura dan Hilum yang Sering Ditanyakan
+
+Pembahasan lengkap ada di bab Paru; bagian ini yang sering keluar bersama soal toraks.
+
+- **Pleura viseralis** melapisi paru dan masuk ke fisura; tidak peka nyeri.
+- **Pleura parietalis** punya persarafan somatik: bagian kostal dan tepi diafragma oleh **nn. intercostales**, bagian mediastinal dan tengah diafragma oleh **n. phrenicus** (nyeri alih ke bahu).
+- Keduanya bersambung di **hilum**; di bawah radix membentuk **ligamentum pulmonale**.
+- **Cupula pleura** naik 2–3 cm di atas sepertiga medial klavikula.
+- **Recessus costodiaphragmaticus** paling dalam. Cairan berkumpul di sini saat tegak; sudut kostofrenikus menjadi tumpul di foto.
+- **Radix pulmonis** berisi bronkus, a. pulmonalis, dan vv. pulmonales. N. phrenicus **bukan** isinya.
+- **RALS**: a. pulmonalis **kanan di anterior** bronkus, **kiri di superior** bronkus. Di hilum kanan, yang paling atas adalah bronkus lobus superior.
+- Bronkus utama kanan lebih lebar, pendek, dan tegak, sehingga benda asing lebih sering masuk ke sana.
+
+> [!klinis] Torakosentesis
+> Jarum umumnya masuk di ruang interkostal **VII–IX** garis midaksilaris, **tepat di atas tepi atas iga bawah**, untuk menghindari bundel neurovaskular.
+
+> [!klinis] Efusi atau tension yang besar
+> Tekanan di satu sisi mendorong **trakea dan mediastinum ke sisi berlawanan**.
+
+![Pleura parietalis, pleura viseralis, dan rongga pleura.](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2313_The_Lung_Pleurea.jpg/960px-2313_The_Lung_Pleurea.jpg "2313 The Lung Pleurea, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+![Batas bawah paru (ungu) dan pleura (biru) di dinding dada.](https://upload.wikimedia.org/wikipedia/commons/a/ab/Gray965.png "Gray965, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+## Perikardium Singkat
+
+- **Fibrosum**: menahan posisi jantung dan membatasi pelebaran mendadak.
+- **Serosum viseral** (epikardium) melekat pada jantung; lapisan parietal melapisi fibrosum.
+- **Sinus transversus**: di belakang aorta ascendens dan truncus pulmonalis.
+- **N. phrenicus** berjalan bersama **vasa pericardiacophrenica** dan membawa nyeri perikardium parietal ke bahu.
+- **Perikardiosentesis subxiphoid**: jarum masuk di kiri processus xiphoideus, ke atas-belakang, menghindari paru.
 
 ## High-Yield & Exam Traps {highyield}
 
@@ -350,23 +417,27 @@ Mediastinum yang tampak melebar pada radiografi bukan diagnosis tunggal. Penyeba
 
 ## Flashcard {kartu}
 
-- [Iga: true, false, dan floating] Jelaskan True ribs/vertebrosternal ribs dalam konteks Iga: true, false, dan floating. :: Costa I–VII, masing-masing mempunyai hubungan langsung ke sternum melalui kartilago kostalisnya.
-- [Iga: true, false, dan floating] Apa yang dimaksud dengan False ribs pada Iga: true, false, dan floating? :: Costa VIII–XII secara umum tidak mempunyai hubungan langsung independen ke sternum.
-- [Iga: true, false, dan floating] Apa yang dimaksud dengan Vertebrochondral ribs pada Iga: true, false, dan floating? :: Costa VIII–X biasanya bergabung ke kartilago iga di atasnya sehingga berkontribusi pada costal margin.
-- [Iga: true, false, dan floating] Apa yang dimaksud dengan Floating/free ribs pada Iga: true, false, dan floating? :: Costa XI–XII tidak mempunyai perlekatan anterior ke sternum atau costal margin.
-- [High-yield hubungan] Jelaskan posterior intercostal supply dalam konteks High-yield hubungan (Anatomi Toraks (Dinding Toraks, Mediastinum)). :: Thoracic aorta + supreme intercostal artery untuk upper spaces
-- [High-yield hubungan] Jelaskan anterior intercostal supply dalam konteks High-yield hubungan (Anatomi Toraks (Dinding Toraks, Mediastinum)). :: Internal thoracic/musculophrenic
-- [Anatomi Toraks (Dinding Toraks, Mediastinum)] Apa yang dimaksud dengan Thoracic cage pada Anatomi Toraks (Dinding Toraks, Mediastinum)? :: Sternum + 12 pasang ribs/cartilages + 12 thoracic vertebrae
-- [Anatomi Toraks (Dinding Toraks, Mediastinum)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Superior vs inferior mediastinum dipisahkan oleh plane sternal angle pada Anatomi Toraks (Dinding Toraks, Mediastinum)? :: T4–T5 disc
-- [Anatomi Toraks (Dinding Toraks, Mediastinum)] Apa yang dimaksud dengan Urutan bundle dari superior ke inferior pada Anatomi Toraks (Dinding Toraks, Mediastinum)? :: Vein–Artery–Nerve
-- [Anatomi Toraks (Dinding Toraks, Mediastinum)] Apa yang perlu diketahui tentang Posterior mediastinum pada Anatomi Toraks (Dinding Toraks, Mediastinum)? :: Ingat esophagus, descending aorta, azygos system, thoracic duct, vagal/autonomic structures
-- [Sternum] Sebutkan hal-hal penting tentang Sternum (Anatomi Toraks (Dinding Toraks, Mediastinum)). :: • Manubrium
-  • Corpus sterni
-  • Processus xiphoideus
-- [Intercostal Nerves, Dermatomes, dan Sympathetic Connections] Sebutkan hal-hal penting tentang Typical intercostal nerve memberi pada Intercostal Nerves, Dermatomes, dan Sympathetic Connections. :: • Muscular branches
-  • Collateral branch
-  • Lateral cutaneous branch, yang kemudian membelah anterior dan posterior
-  • Anterior cutaneous branch dekat sternum
-  • Sensory fibers ke kulit serta struktur parietal
-  • Koneksi ke sympathetic trunk melalui rami communicantes
-- [Phrenic vs vagus] Mnemonic relasional yang berguna: apa isi atau ringkasannya pada Phrenic vs vagus? :: Phrenic nerve → anterior to root of lung; vagus nerve → posterior to root of lung.
+- [Rangka dan penanda] Apa yang ditandai angulus sterni? :: Kartilago iga II, bidang T4-T5, bifurkasio trakea, awal-akhir arkus aorta.
+- [Rangka dan penanda] Bagaimana pembagian iga sejati, palsu, dan melayang? :: True I-VII, vertebrochondral VIII-X, floating XI-XII.
+- [Rangka dan penanda] Kenapa iga XI-XII tidak punya sendi kostotransversa? :: Tidak punya tuberkulum.
+- [Rangka dan penanda] Caput iga tipikal bersendi dengan apa? :: Dua korpus vertebra berdekatan dan diskusnya.
+- [Otot, pembuluh, saraf] Urutan bundel di sulcus costae dari atas? :: Vena, arteri, nervus.
+- [Otot, pembuluh, saraf] Bundel interkostal berjalan di antara otot apa? :: Interkostalis internus dan intimus.
+- [Otot, pembuluh, saraf] Otot interkostalis eksternus dan internus (interoseus)? :: Eksternus: inspirasi. Internus: ekspirasi paksa.
+- [Otot, pembuluh, saraf] Diameter toraks mana yang bertambah oleh gerak pump-handle? :: Anteroposterior. Bucket-handle: transversal.
+- [Otot, pembuluh, saraf] Asal a. interkostalis posterior dan anterior? :: Posterior: aorta torakalis (dua teratas: suprema). Anterior: thoracica interna dan musculophrenica.
+- [Otot, pembuluh, saraf] T12 ramus anterior disebut apa? :: N. subcostalis.
+- [Mediastinum] Urutan mediastinum superior dari depan ke belakang? :: Timus, vena, arteri, trakea, esofagus.
+- [Mediastinum] Organ apa yang mengisi mediastinum bagian medius? :: Jantung dalam perikardium.
+- [Mediastinum] Apa saja isi dari mediastinum posterior toraks? :: Aorta descendens, esofagus, ductus thoracicus, sistem azygos, saraf otonom.
+- [Mediastinum] N. phrenicus vs n. vagus terhadap radix paru? :: Phrenicus di depan, vagus di belakang.
+- [Mediastinum] N. laryngeus recurrens kiri berputar di mana? :: Bawah arkus aorta dekat ligamentum arteriosum.
+- [Mediastinum] V. azygos bermuara ke mana? :: V. cava superior, melengkung di atas radix paru kanan.
+- [Mediastinum] Ductus thoracicus bermuara ke mana? :: Angulus venosus kiri.
+- [Diafragma dan pleura] Tingkat lubang vena cava, esofagus, aorta? :: T8, T10, T12.
+- [Diafragma dan pleura] Struktur apa yang melewati hiatus aorta diafragma? :: Aorta, ductus thoracicus, v. azygos.
+- [Diafragma dan pleura] Pleura mana yang dipersarafi phrenicus? :: Mediastinal dan bagian tengah diafragmatika.
+- [Diafragma dan pleura] Tempat terkumpulnya cairan pleura saat tegak? :: Recessus costodiaphragmaticus.
+- [Diafragma dan pleura] Di mana tempat tusukan jarum torakosentesis terhadap iga? :: Tepat di atas tepi atas iga bawah.
+- [Diafragma dan pleura] Letak a. pulmonalis terhadap bronkus (RALS)? :: Kanan di anterior, kiri di superior.
+- [Diafragma dan pleura] Di mana letak sinus transversus pada perikardium? :: Posterior aorta ascendens dan truncus pulmonalis.

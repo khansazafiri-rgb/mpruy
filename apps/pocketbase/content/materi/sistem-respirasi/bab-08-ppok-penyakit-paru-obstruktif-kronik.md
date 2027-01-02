@@ -104,6 +104,10 @@ GOLD CLINICAL GROUP A/B/E adalah klasifikasi awal untuk membantu menentukan tera
 
 **Contoh**: pasien FEV1 38% predicted, mMRC 1, CAAT 7, TANPA eksaserbasi selama setahun adalah GOLD grade 3, group A. Pasien lain FEV1 72%, CAAT 8 dan satu eksaserbasi sedang tahun lalu adalah GOLD grade 2, group E menurut 2026. Klasifikasi tidak identik dengan stadium kanker maupun asma.
 
+```visual
+{"jenis":"zona","judul":"Derajat obstruksi GOLD menurut FEV1","zona":[{"t":"GOLD 1","butir":["Ringan"],"sub":"80% atau lebih","bobot":2,"nada":"good"},{"t":"GOLD 2","butir":["Sedang"],"sub":"50–79%","bobot":3,"nada":"info"},{"t":"GOLD 3","butir":["Berat"],"sub":"30–49%","bobot":2,"nada":"warn"},{"t":"GOLD 4","butir":["Sangat berat"],"sub":"di bawah 30%","bobot":3,"nada":"bad"}]}
+```
+
 ## CAAT dan mMRC: Mengukur Beban Gejala
 
 CAAT (Chronic Airways Assessment Test; sebelumnya dikenal sebagai CAT/COPD Assessment Test) merupakan kuesioner gejala dan dampak penyakit. Skor CAAT ≥10 menunjukkan beban gejala bermakna dalam pembagian ABE; nilai <10 menunjukkan beban lebih rendah. mMRC adalah skala tingkat sesak berdasarkan aktivitas, dari 0 (hanya saat olahraga berat) sampai 4 (terlalu sesak untuk meninggalkan rumah atau sesak saat berpakaian).
@@ -129,6 +133,10 @@ Eksaserbasi ringan yang hanya membutuhkan peningkatan bronkodilator tanpa kriter
 **Mulai dari bagian kiri**: tanyakan apakah dalam 12 bulan terakhir ada ≥1 eksaserbasi sedang atau berat. Jika YA, klasifikasi GROUP E bahkan bila pasien merasa sesak ringan saat ini. Jika TIDAK, baru arahkan ke panel kanan: CAAT <10 dan mMRC 0–1 → A; CAAT ≥10 atau mMRC ≥2 → B.
 
 Ini BAGAN PENENTUAN TERAPI AWAL; pasien yang telah menjalani terapi maintenance dan datang untuk evaluasi respons mengikuti algoritme FOLLOW-UP berdasarkan masalah utama (sesak atau eksaserbasi), bukan memulai ulang semua obat semata berdasarkan label A/B/E.
+
+```visual
+{"jenis":"pohon","judul":"Kelompok A, B, atau E","simpul":{"e":{"tanya":"Ada eksaserbasi yang membuat risiko tinggi?","opsi":[{"t":"Ya","ke":"ge"},{"t":"Tidak","ke":"s"}]},"s":{"tanya":"Gejala berat (mMRC 2 ke atas atau CAT 10 ke atas)?","opsi":[{"t":"Ya","ke":"gb"},{"t":"Tidak","ke":"ga"}]},"ge":{"hasil":"Group E","alasan":"Umumnya LABA dan LAMA; ICS bila eosinofil tinggi","nada":"bad"},"gb":{"hasil":"Group B","alasan":"LABA dan LAMA","nada":"warn"},"ga":{"hasil":"Group A","alasan":"Satu bronkodilator","nada":"good"}},"labelHasil":"Kelompok","mulai":"e"}
+```
 
 ## Eksaserbasi Ringan, Sedang, Berat dan Pendekatan Rome
 
@@ -274,6 +282,9 @@ Mengapa tidak otomatis target 100%? Pada PPOK dengan risiko gagal napas hiperkap
 
 Gunakan Venturi mask atau metode lain yang memungkinkan FiO2 terkontrol sesuai fasilitas; ulang ABG jika dicurigai retensi CO2 dan setelah intervensi. Jangan hanya memantau SpO2 karena pulse oximeter tidak mengukur PaCO2 atau pH.
 
+> [!warning] Oksigen pada eksaserbasi
+> - Target saturasi 88–92% dan periksa gas darah: oksigen berlebih dapat menaikkan CO2
+
 ## Bronkodilator dan Kortikosteroid pada Eksaserbasi
 
 **GOLD 2026**: SABA inhalasi dengan atau tanpa SAMA merupakan bronkodilator awal pada eksaserbasi sedang/berat. Pilih pMDI/spacer atau nebulizer sesuai tingkat distress, koordinasi pasien dan protokol. Pantau takikardia, tremor dan efek samping.
@@ -399,29 +410,11 @@ PPOK merupakan gangguan paru heterogen dengan hambatan aliran udara persisten ak
 
 ## Flashcard {kartu}
 
-- [Gejala PPOK dan Variasi Presentasi] Pada Gejala PPOK dan Variasi Presentasi, apa gejala utamanya? :: Dyspnea progresif terutama saat aktivitas, batuk kronik, sputum menetap, mengi, rasa berat dada, dan eksaserbasi. Tidak semua pasien batuk produktif; emphysema-predominant dapat terutama ditandai sesak tanpa banyak sputum.
-- [Gejala PPOK dan Variasi Presentasi] Pada Gejala PPOK dan Variasi Presentasi, apa tanda klinisnya? :: Ekspirasi memanjang, penggunaan otot bantu, wheeze, suara napas menurun, hiperinflasi dada pada sebagian pasien, berkurangnya berat badan/otot perifer pada stadium lanjut, dan pursed-lip breathing untuk mempertahankan tekanan jalan napas saat ekspirasi. Temuan normal tidak mengeksklusi PPOK awal.
-- [Interpretasi Spirometri: Perhitungan dan Quality Control] Apa yang dimaksud dengan Kasus A pada Interpretasi Spirometri: Perhitungan dan Quality Control? :: FEV1 pasca-bronkodilator 1,62 L; FVC 3,20 L; FEV1/FVC = 1,62/3,20 = 0,506 atau 50,6%. Jika pasien mempunyai faktor pajanan dan gejala khas, hasil mendukung PPOK. Bila FEV1 58% predicted, derajat obstruksi GOLD 2.
-- [Interpretasi Spirometri: Perhitungan dan Quality Control] Apa yang dimaksud dengan Kasus B pada Interpretasi Spirometri: Perhitungan dan Quality Control? :: Pasien sesak, FEV1 1,60 L, FVC 2,00 L; rasio = 0,80. Kriteria GOLD post-BD <0,70 TIDAK terpenuhi; masih dapat ada restriksi, PRISm, obesitas, gagal jantung, atau masalah teknik. Jangan mendiagnosis PPOK hanya dari FEV1 yang rendah.
-- [Interpretasi Spirometri: Perhitungan dan Quality Control] Jelaskan Quality control pada Interpretasi Spirometri: Perhitungan dan Quality Control (PPOK (Penyakit Paru Obstruktif Kronik)). :: Inhalasi maksimal, ekspirasi kuat hingga selesai, sedikitnya beberapa manuver yang dapat diterima, reprodusibilitas, serta dokumentasi penggunaan bronkodilator. Tes berkualitas buruk dapat menyebabkan pseudo-obstruction atau rasio yang menyesatkan.
-- [Gold 2026: Definisi Group A, B, E] Jelaskan PEMBARUAN PALING PENTING dalam konteks Gold 2026: Definisi Group A, B, E. :: 2026 menurunkan ambang risiko yang menempatkan pasien ke group E. Untuk pasien belum memulai pengobatan maintenance, satu atau lebih eksaserbasi SEDANG ATAU BERAT selama 12 bulan sebelumnya → GROUP E tanpa memandang CAAT/mMRC. Tidak lagi harus menunggu dua eksaserbasi sedang sebagaimana algoritme lama.
-- [Gold 2026: Definisi Group A, B, E] Jelaskan GROUP A pada Gold 2026: Definisi Group A, B, E (PPOK (Penyakit Paru Obstruktif Kronik)). :: CAAT <10 DAN mMRC 0–1 (gejala relatif sedikit).
-- [Gold 2026: Definisi Group A, B, E] Apa yang dimaksud dengan GROUP B pada Gold 2026: Definisi Group A, B, E? :: CAAT ≥10 ATAU mMRC ≥2 (gejala lebih bermakna).
-- [Gold 2026: Definisi Group A, B, E] Apa yang dimaksud dengan GROUP E pada Gold 2026: Definisi Group A, B, E? :: ≥1 eksaserbasi sedang atau berat pada 12 bulan sebelumnya, berapapun skor gejala.
-- [Gold 2026: Definisi Group A, B, E] Jelaskan: Mulai dari bagian kiri pada Gold 2026: Definisi Group A, B, E (PPOK (Penyakit Paru Obstruktif Kronik)). :: Tanyakan apakah dalam 12 bulan terakhir ada ≥1 eksaserbasi sedang atau berat. Jika YA, klasifikasi GROUP E bahkan bila pasien merasa sesak ringan saat ini. Jika TIDAK, baru arahkan ke panel kanan: CAAT <10 dan mMRC 0–1 → A; CAAT ≥10 atau mMRC ≥2 → B.
-- [Terapi Awal Gold 2026: Group A, Group B, Group E] Jelaskan GROUP A pada Terapi Awal Gold 2026: Group A, Group B, Group E (PPOK (Penyakit Paru Obstruktif Kronik)). :: Tawarkan satu bronkodilator, pendek atau panjang; bila tersedia, terjangkau dan ada gejala berulang, long-acting umumnya disukai, kecuali sesak sangat jarang. Lanjutkan bila ada perbaikan yang nyata.
-- [Terapi Awal Gold 2026: Group A, Group B, Group E] Jelaskan GROUP B pada Terapi Awal Gold 2026: Group A, Group B, Group E (PPOK (Penyakit Paru Obstruktif Kronik)). :: Dianjurkan LABA+LAMA sejak awal karena beban gejala lebih tinggi, sepanjang tersedia dan tidak ada kendala biaya, efek samping atau kontraindikasi. Evaluasi komorbid yang dapat menambah dispnea.
-- [Terapi Awal Gold 2026: Group A, Group B, Group E] Jelaskan GROUP E pada Terapi Awal Gold 2026: Group A, Group B, Group E (PPOK (Penyakit Paru Obstruktif Kronik)). :: Dianjurkan LABA+LAMA sejak awal, dan PERTIMBANGKAN LABA+LAMA+ICS jika eosinofil darah ≥300 sel/µL, dalam konteks riwayat eksaserbasi dan risiko pneumonia. Jangan menambahkan ICS otomatis pada seluruh pasien group E dengan eosinofil rendah.
-- [Triase Eksaserbasi: ABC, Oximetry, Gas Darah dan Red Flags] Pada Triase Eksaserbasi: ABC, Oximetry, Gas Darah dan Red Flags, apa pemeriksaannya? :: RR, HR, BP, suhu, SpO2, auskultasi, status mental, cairan dan EKG bila indikasi. ABG ketika gagal napas/dugaan hiperkapnia, terutama sebelum/selama NIV. Asidosis respiratori (pH <7,35 dengan PaCO2 >45 mmHg atau meningkat dari baseline) menjadi penanda penting kebutuhan ventilasi bila sesuai kondisi.
-- [Bronkodilator dan Kortikosteroid pada Eksaserbasi] Apa yang dimaksud dengan GOLD 2026 pada Bronkodilator dan Kortikosteroid pada Eksaserbasi? :: SABA inhalasi dengan atau tanpa SAMA merupakan bronkodilator awal pada eksaserbasi sedang/berat. Pilih pMDI/spacer atau nebulizer sesuai tingkat distress, koordinasi pasien dan protokol. Pantau takikardia, tremor dan efek samping.
-- [Komplikasi PPOK: Pulmonary Hypertension, Cor Pulmonale, Cachexia] Jelaskan Evaluasi komorbid harus sistematis dalam konteks Komplikasi PPOK: Pulmonary Hypertension, Cor Pulmonale, Cachexia. :: Penyakit jantung iskemik, gagal jantung, hipertensi, osteoporosis, ansietas/depresi, OSA, GERD dan anemia. Tidak setiap keluhan sesak yang menetap walau inhaler optimal disebabkan bronkospasme.
-- [Anamnesis dan Pemeriksaan OSCE PPOK Stabil] Pada Anamnesis dan Pemeriksaan OSCE PPOK Stabil, apa pemeriksaan fisiknya? :: Tanda vital termasuk SpO2 sesuai keadaan, BMI/status otot, bentuk toraks/ekspirasi memanjang, wheeze atau suara napas menurun, edema dan tanda gagal jantung, serta clubbing—yang sebaiknya menimbulkan pencarian diagnosis lain seperti kanker/bronkiektasis.
-- [PPOK (Penyakit Paru Obstruktif Kronik)] Apa yang perlu diketahui tentang GOLD 2026 GROUP E pada PPOK (Penyakit Paru Obstruktif Kronik)? :: ≥1 eksaserbasi sedang atau berat dalam 12 bulan, bukan menunggu dua eksaserbasi
-- [PPOK (Penyakit Paru Obstruktif Kronik)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Obstruksi jalan napas kecil + hilang elastic recoil pada PPOK (Penyakit Paru Obstruktif Kronik)? :: Air trapping, dynamic hyperinflation, sesak saat aktivitas
-- [PPOK (Penyakit Paru Obstruktif Kronik)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Eosinofil ≥300 sel/µL pada E pada PPOK (Penyakit Paru Obstruktif Kronik)? :: Pertimbangkan triple; manfaat ICS untuk eksaserbasi umumnya naik bila eosinofil lebih tinggi
-- [PPOK (Penyakit Paru Obstruktif Kronik)] Apa yang perlu diketahui tentang Sesak persisten pada PPOK (Penyakit Paru Obstruktif Kronik)? :: Evaluasi teknik inhaler, adherensi, rehabilitasi dan penyakit lain sebelum eskalasi tanpa tujuan
-- [PPOK (Penyakit Paru Obstruktif Kronik)] Apa yang perlu diketahui tentang Follow-up eksaserbasi pada PPOK (Penyakit Paru Obstruktif Kronik)? :: Pertimbangkan triple bila eos ≥100 pada pasien LABA+LAMA yang masih kambuh
-- [PPOK (Penyakit Paru Obstruktif Kronik)] Apa yang perlu diketahui tentang AECOPD menurut GOLD 2026 pada PPOK (Penyakit Paru Obstruktif Kronik)? :: Gejala memburuk dalam ≤14 hari, dan singkirkan pneumonia/PE/gagal jantung
-- [PPOK (Penyakit Paru Obstruktif Kronik)] Apa yang perlu diketahui tentang Eksaserbasi dengan hipoksemia pada PPOK (Penyakit Paru Obstruktif Kronik)? :: Target O2 88–92% pada pasien berisiko retensi CO2, pantau ABG
-- [PPOK (Penyakit Paru Obstruktif Kronik)] Apa yang perlu diingat tentang Asidosis hiperkapnik pada PPOK (Penyakit Paru Obstruktif Kronik)? :: Pertimbangkan NIV bila pasien layak dan tidak ada kontraindikasi
-- [PPOK (Penyakit Paru Obstruktif Kronik)] Apa yang perlu diketahui tentang Merokok bukan satu-satunya penyebab pada PPOK (Penyakit Paru Obstruktif Kronik)? :: Biomassa, pekerjaan, pertumbuhan paru, pasca-infeksi dan defisiensi AAT penting
+- [Diagnosis] Bagaimana kriteria spirometri untuk diagnosis penyakit paru obstruktif? :: FEV1/FVC pascabronkodilator kurang 0,70.
+- [Diagnosis] Apa yang dinilai oleh derajat GOLD satu sampai empat? :: Persen FEV1 prediksi.
+- [Diagnosis] Apakah foto toraks saja cukup mendiagnosis penyakit PPOK? :: Tidak cukup.
+- [Diagnosis] Sebutkan faktor risiko utama terjadinya penyakit PPOK itu. :: Rokok dan paparan polutan.
+- [Patofisiologi] Apa akibat hilangnya daya lenting paru pada PPOK? :: Udara terperangkap dan hiperinflasi.
+- [Tata laksana] Apa intervensi terpenting untuk memperlambat perjalanan penyakit PPOK? :: Berhenti merokok.
+- [Tata laksana] Obat apa menjadi dasar terapi pemeliharaan penyakit PPOK? :: Bronkodilator kerja panjang.
+- [Tata laksana] Berapa target saturasi oksigen pada eksaserbasi dengan hiperkapnia? :: Sekitar 88–92%.

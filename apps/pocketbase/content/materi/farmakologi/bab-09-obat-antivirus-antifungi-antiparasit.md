@@ -213,6 +213,38 @@ Antiparasit dibagi menjadi tiga kelompok besar:
 2. antiprotozoa, termasuk antimalaria dan antiprotozoa lain;
 3. anti-ectoparasite untuk kondisi seperti scabies dan pediculosis.
 
+## Antimalaria
+
+Terapi malaria berbasis derivat artemisinin. Regimen yang digunakan adalah fixed-dose combination dihydroartemisinin + piperaquine (DHP), disertai primaquine sesuai spesies dan konteks terapi.
+
+Poin high-yield:
+
+- P. vivax dan P. ovale dapat memiliki hypnozoite dorman di hati yang menyebabkan relapse;
+- primaquine digunakan untuk radical cure terhadap fase hipnozoite pada konteks tersebut;
+- primaquine kontraindikasi pada kehamilan dan defisiensi G6PD;
+- pada anak, pantau warna urine; bila menjadi hitam, primaquine dihentikan dan pasien dibawa ke fasilitas kesehatan;
+- relapse dibedakan dari recrudescence: relapse akibat hypnozoite pada vivax/ovale sedangkan recrudescence akibat parasit darah yang tidak tereradikasi pada falciparum/malariae.
+
+## Antiektoparasit: Scabies
+
+**Pola soal scabies**: kunikulus, papul, dan gatal khas. Terapinya adalah permethrin 5% topikal, dengan pengulangan setelah 7 hari.
+
+![Ilustrasi pendukung: Antiektoparasit: Scabies](https://lh3.googleusercontent.com/d/19PZnUYLgy5jGdlYi5IFNNa6bnWd-NLhU)
+
+## Cara Membaca Soal bab ini
+
+Gunakan urutan berikut:
+
+1. Tentukan jenis patogen: virus, jamur, helminth, protozoa, atau ektoparasit.
+2. Tentukan target biologis: DNA polymerase, neuraminidase, reverse transcriptase, ergosterol, β-glucan, mikrotubulus, atau sistem neuromuskular parasit.
+3. Cari toksisitas khas: ginjal, sumsum tulang, elektrolit, atau efek lokal.
+4. Cari clue organisme: HSV/VZV, CMV, influenza, HIV/HBV/HCV, Candida/Aspergillus/Cryptococcus, helminth tertentu, malaria, atau scabies.
+5. Cocokkan mekanisme dengan obat; jangan hanya mengandalkan akhiran nama obat.
+
+```visual
+{"jenis":"pasangan","judul":"Antimikroba dan sasarannya","pasangan":[{"a":"Asiklovir","b":"Herpes simpleks dan varisela"},{"a":"Oseltamivir","b":"Neuraminidase influenza"},{"a":"Flukonazol","b":"Sintesis ergosterol"},{"a":"Albendazol","b":"Cacing usus"},{"a":"Artemisinin kombinasi","b":"Malaria"}]}
+```
+
 ## Antihelminthik High-Yield {highyield}
 
 Mekanisme Antihelminth:
@@ -241,34 +273,6 @@ Pola pemilihan obat:
 - cysticercosis → albendazole, dengan praziquantel sebagai alternatif;
 - schistosomiasis → praziquantel;
 - fascioliasis → triclabendazole.
-
-## Antimalaria
-
-Terapi malaria berbasis derivat artemisinin. Regimen yang digunakan adalah fixed-dose combination dihydroartemisinin + piperaquine (DHP), disertai primaquine sesuai spesies dan konteks terapi.
-
-Poin high-yield:
-
-- P. vivax dan P. ovale dapat memiliki hypnozoite dorman di hati yang menyebabkan relapse;
-- primaquine digunakan untuk radical cure terhadap fase hipnozoite pada konteks tersebut;
-- primaquine kontraindikasi pada kehamilan dan defisiensi G6PD;
-- pada anak, pantau warna urine; bila menjadi hitam, primaquine dihentikan dan pasien dibawa ke fasilitas kesehatan;
-- relapse dibedakan dari recrudescence: relapse akibat hypnozoite pada vivax/ovale sedangkan recrudescence akibat parasit darah yang tidak tereradikasi pada falciparum/malariae.
-
-## Antiektoparasit: Scabies
-
-**Pola soal scabies**: kunikulus, papul, dan gatal khas. Terapinya adalah permethrin 5% topikal, dengan pengulangan setelah 7 hari.
-
-![Ilustrasi pendukung: Antiektoparasit: Scabies](https://lh3.googleusercontent.com/d/19PZnUYLgy5jGdlYi5IFNNa6bnWd-NLhU)
-
-## Cara Membaca Soal bab ini
-
-Gunakan urutan berikut:
-
-1. Tentukan jenis patogen: virus, jamur, helminth, protozoa, atau ektoparasit.
-2. Tentukan target biologis: DNA polymerase, neuraminidase, reverse transcriptase, ergosterol, β-glucan, mikrotubulus, atau sistem neuromuskular parasit.
-3. Cari toksisitas khas: ginjal, sumsum tulang, elektrolit, atau efek lokal.
-4. Cari clue organisme: HSV/VZV, CMV, influenza, HIV/HBV/HCV, Candida/Aspergillus/Cryptococcus, helminth tertentu, malaria, atau scabies.
-5. Cocokkan mekanisme dengan obat; jangan hanya mengandalkan akhiran nama obat.
 
 ## Pola Kasus High-Yield {highyield}
 
@@ -330,61 +334,13 @@ Antivirus menarget tahap spesifik siklus hidup virus. Acyclovir/valacyclovir men
 
 ## Flashcard {kartu}
 
-- [Virus dan Target Terapi Antivirus] Jelaskan Urutan siklus hidup virus dalam konteks Virus dan Target Terapi Antivirus. :: Recognition → attachment → penetration → uncoating → transcription → protein synthesis → replication → assembly → lysis/release.
-- [Acyclovir dan Valacyclovir] Pada Acyclovir dan Valacyclovir, apa mekanismenya (Obat Antivirus, Antifungi, Antiparasit)? :: Acyclovir mengalami fosforilasi menjadi bentuk triphosphate aktif → berkompetisi dengan dGTP → menghambat DNA polymerase virus dan sintesis DNA virus.
-- [Cidofovir, Famciclovir, dan Penciclovir] Pada Cidofovir, Famciclovir, dan Penciclovir, apa mekanisme cidofovirnya? :: Fosforilasi oleh enzim seluler → cidofovir diphosphate → berkompetisi dengan dCTP → menghambat sintesis DNA virus.
-- [Anti-Influenza] Pada Anti-Influenza, apa mekanismenya (Obat Antivirus, Antifungi, Antiparasit)? :: Inhibisi neuraminidase → virion baru gagal dilepaskan secara efektif dari permukaan sel → virus beragregasi pada permukaan sel dan penyebaran di traktus respiratorius berkurang.
-- [Anti-Influenza] Pada Anti-Influenza, apa indikasinya (Obat Antivirus, Antifungi, Antiparasit)? :: Influenza A dan B.
-- [Echinocandin] Pada Echinocandin, apa mekanismenya (Obat Antivirus, Antifungi, Antiparasit)? :: Menghambat β-(1,3)-D-glucan synthase → pembentukan β-glucan dinding sel menurun → dinding sel menjadi rapuh. Efek fungisidal terhadap Candida, fungistatik terhadap Aspergillus, dan tidak efektif terhadap Cryptococcus.
-- [Antiektoparasit: Scabies] Jelaskan Pola soal scabies dalam konteks Antiektoparasit: Scabies (Obat Antivirus, Antifungi, Antiparasit). :: Kunikulus, papul, dan gatal khas. Terapinya adalah permethrin 5% topikal, dengan pengulangan setelah 7 hari.
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang perlu diingat tentang Ivermectin pada Obat Antivirus, Antifungi, Antiparasit? :: Paralisis parasit melalui mekanisme GABA-mediated
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang perlu diingat tentang Piperazine pada Obat Antivirus, Antifungi, Antiparasit? :: Flaccid paralysis melalui blokade ACh
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang perlu diingat tentang Praziquantel pada Obat Antivirus, Antifungi, Antiparasit? :: Meningkatkan permeabilitas membran parasit terhadap Ca²⁺
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang perlu diingat tentang Benzimidazole seperti albendazole/mebendazole pada Obat Antivirus, Antifungi, Antiparasit? :: Menghambat sintesis mikrotubulus secara selektif
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang perlu diingat tentang Niclosamide pada Obat Antivirus, Antifungi, Antiparasit? :: Menghambat oxidative phosphorylation atau meningkatkan aktivitas ATPase
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang perlu diingat tentang enterobiasis pada Obat Antivirus, Antifungi, Antiparasit? :: Mebendazole, pyrantel, atau albendazole
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang perlu diingat tentang taeniasis pada Obat Antivirus, Antifungi, Antiparasit? :: Praziquantel
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang perlu diingat tentang schistosomiasis pada Obat Antivirus, Antifungi, Antiparasit? :: Praziquantel
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang perlu diingat tentang fascioliasis pada Obat Antivirus, Antifungi, Antiparasit? :: Triclabendazole
-- [Obat Antivirus, Antifungi, Antiparasit] Apa jawaban atau kesimpulan untuk petunjuk berikut: Butuh versi oral dengan absorpsi lebih baik dari acyclovir pada Obat Antivirus, Antifungi, Antiparasit? :: Valacyclovir
-- [Obat Antivirus, Antifungi, Antiparasit] Apa jawaban atau kesimpulan untuk petunjuk berikut: CMV + supresi sumsum tulang/neutropenia pada Obat Antivirus, Antifungi, Antiparasit? :: Ganciclovir menjadi pola penting
-- [Obat Antivirus, Antifungi, Antiparasit] Apa jawaban atau kesimpulan untuk petunjuk berikut: Analog pirofosfat + nefrotoksisitas + hipokalsemia/hipomagnesemia pada Obat Antivirus, Antifungi, Antiparasit? :: Foscarnet
-- [Obat Antivirus, Antifungi, Antiparasit] Apa jawaban atau kesimpulan untuk petunjuk berikut: Influenza A/B + hambat neuraminidase pada Obat Antivirus, Antifungi, Antiparasit? :: Oseltamivir/zanamivir/peramivir
-- [Obat Antivirus, Antifungi, Antiparasit] Apa jawaban atau kesimpulan untuk petunjuk berikut: HIV entry + target CCR5 pada Obat Antivirus, Antifungi, Antiparasit? :: Maraviroc
-- [Obat Antivirus, Antifungi, Antiparasit] Apa jawaban atau kesimpulan untuk petunjuk berikut: Antifungi + hambat β-(1,3)-D-glucan synthase pada Obat Antivirus, Antifungi, Antiparasit? :: Echinocandin
-- [Obat Antivirus, Antifungi, Antiparasit] Apa jawaban atau kesimpulan untuk petunjuk berikut: Antifungi + ikat ergosterol dan membentuk pori pada Obat Antivirus, Antifungi, Antiparasit? :: Amphotericin B
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang perlu diingat tentang Strongyloidiasis/onchocerciasis pada Obat Antivirus, Antifungi, Antiparasit? :: Ivermectin Antihelminth
-- [Obat Antivirus, Antifungi, Antiparasit] Apa jawaban atau kesimpulan untuk petunjuk berikut: Vivax/ovale + kebutuhan radical cure hypnozoite pada Obat Antivirus, Antifungi, Antiparasit? :: Primaquine; cek kontraindikasi G6PD/kehamilan
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang dimaksud dengan Virus pada Obat Antivirus, Antifungi, Antiparasit? :: Parasit intraseluler obligat
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang dimaksud dengan Acyclovir pada Obat Antivirus, Antifungi, Antiparasit? :: Analog guanosin yang menghambat viral DNA polymerase
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang dimaksud dengan Foscarnet pada Obat Antivirus, Antifungi, Antiparasit? :: Analog pirofosfat yang langsung menghambat polymerase/RT
-- [Obat Antivirus, Antifungi, Antiparasit] Apa yang perlu diketahui tentang Kelas anti-HIV pada Obat Antivirus, Antifungi, Antiparasit? :: RT inhibitor, protease inhibitor, fusion inhibitor, integrase inhibitor
-- [Acyclovir dan Valacyclovir] Sebutkan efek samping pada Acyclovir dan Valacyclovir. :: • Topikal → iritasi lokal
-  • Oral → pusing dan keluhan gastrointestinal
-  • Parenteral → gangguan fungsi ginjal sementara, terutama pada kondisi dehidrasi
-  • Thrombotic thrombocytopenic purpura juga dilaporkan pada penggunaan valacyclovir dosis tinggi dalam konteks pasien AIDS
-- [Cidofovir, Famciclovir, dan Penciclovir] Sebutkan hal-hal penting tentang Farmakokinetik dan toksisitas pada Cidofovir, Famciclovir, dan Penciclovir. :: • Bioavailabilitas oral sangat rendah
-  • Tidak dimetabolisme secara bermakna
-  • Eliminasi ginjal melalui filtrasi dan sekresi tubular
-  • Nefrotoksisitas bersifat dose-dependent
-  • Probenecid diberikan bersama cidofovir untuk menurunkan paparan/toksisitas renal
-- [Ganciclovir, Valganciclovir, dan Foscarnet] Sebutkan hal-hal penting tentang Poin foscarnet pada Ganciclovir, Valganciclovir, dan Foscarnet (Obat Antivirus, Antifungi, Antiparasit). :: • Absorpsi oral buruk
-  • Dieliminasi melalui ginjal dalam bentuk tidak berubah
-  • Dapat digunakan pada konteks herpesvirus dan HIV tertentu
-  • Efek samping utama: nefrotoksisitas, hipokalsemia, hipomagnesemia, toksisitas SSP, serta iritasi/ulkus lokal
-  • Dosis perlu disesuaikan bila fungsi ginjal menurun
-- [Anti-Influenza] Sebutkan kelompok yang paling jelas dibahas adalah neuraminidase inhibitor pada Anti-Influenza (Obat Antivirus, Antifungi, Antiparasit). :: • Oseltamivir
-  • Zanamivir
-  • Peramivir
-- [Anti-Influenza] Sebutkan efek samping pada Anti-Influenza (Obat Antivirus, Antifungi, Antiparasit). :: • Oseltamivir → mual/muntah atau keluhan GI; dapat berkurang bila diminum bersama makanan
-  • Zanamivir → iritasi saluran napas
-  • Peramivir → diare dan reaksi hipersensitivitas
-- [Anti-HIV dan Hepatitis Virus: Peta Kelas] Sebutkan hal-hal penting tentang Target masuk HIV pada Anti-HIV dan Hepatitis Virus: Peta Kelas. :: • Gp120 berikatan dengan CD4 lalu koreseptor CCR5/CXCR4
-  • Gp41 memediasi fusi membran
-  • Maraviroc bekerja pada CCR5
-  • Enfuvirtide menarget gp41
-- [Virus dan Target Terapi Antivirus] Apa poin high-yield (pearl) tentang Virus dan Target Terapi Antivirus? :: Jika soal menanyakan “di tahap mana obat bekerja”, jangan langsung menghafal nama virus. Tentukan dulu proses yang diblok: masuk sel, uncoating, sintesis genom/protein, integrasi, pematangan, atau release.
-- [Acyclovir dan Valacyclovir] Apa poin high-yield (pearl) tentang Acyclovir dan Valacyclovir? :: Acyclovir + dehidrasi + pemberian parenteral → pikirkan risiko gangguan ginjal. Valacyclovir = prodrug dengan absorpsi oral lebih baik.
-- [Ganciclovir, Valganciclovir, dan Foscarnet] Pola banding cepat anti-herpes: apa isi atau ringkasannya pada Ganciclovir, Valganciclovir, dan Foscarnet? :: Acyclovir/Valacyclovir → HSV/VZV; DNA polymerase; ginjal penting. Ganciclovir/Valganciclovir → CMV; pikirkan supresi sumsum tulang. Cidofovir → aktivasi oleh enzim seluler; nefrotoksik; probenecid. Foscarnet → langsung menghambat polymerase/RT; nefrotoksik + gangguan elektrolit.
-- [Anti-Influenza] Apa poin high-yield (pearl) tentang Anti-Influenza (Obat Antivirus, Antifungi, Antiparasit)? :: Oseltamivir/zanamivir/peramivir → neuraminidase → release virus ↓. Zanamivir = rute inhalasi karena absorpsi oral buruk.
-- [Griseofulvin] Apa poin high-yield (pearl) tentang Griseofulvin (Obat Antivirus, Antifungi, Antiparasit)? :: Cara hafal target antifungi: membran/ergosterol langsung → amphotericin B; sintesis ergosterol → azole; dinding β-glucan → echinocandin; DNA/RNA → flucytosine; mikrotubulus → griseofulvin.
+- [Antihelmintik] Bagaimana mekanisme kerja albendazol dan mebendazol itu? :: Menghambat sintesis mikrotubulus cacing.
+- [Antihelmintik] Bagaimana cara kerja prazikuantel terhadap tubuh parasit? :: Meningkatkan permeabilitas terhadap kalsium.
+- [Antihelmintik] Apa efek pirantel pamoat terhadap otot cacing? :: Paralisis spastik.
+- [Antihelmintik] Apa efek piperazin terhadap otot cacing parasit? :: Paralisis flaksid.
+- [Antihelmintik] Kapan albendazol diminum bersama makanan berlemak itu? :: Bila target di jaringan.
+- [Antivirus dan antijamur] Bagaimana kerja asiklovir pada infeksi virus herpes? :: Menghambat DNA polimerase virus.
+- [Antivirus dan antijamur] Apa sasaran obat antijamur golongan azol itu? :: Sintesis ergosterol.
+- [Antivirus dan antijamur] Apa sasaran obat antijamur amfoterisin B tersebut? :: Ergosterol membran (membentuk pori).
+- [Antivirus dan antijamur] Apa efek samping utama dari obat amfoterisin B? :: Nefrotoksisitas.
+- [Antivirus dan antijamur] Bagaimana mekanisme kerja oseltamivir pada virus influenza? :: Menghambat neuraminidase.

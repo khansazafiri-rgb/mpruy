@@ -423,6 +423,23 @@ Gunakan urutan cepat:
 7. Jika cerebrum, cari cortical gray matter di luar dan white matter di dalam.
 8. Jika choroid plexus, cari vascular papillary folds dilapisi cuboidal cells.
 
+## Tambahan: Neuron, Transport, dan Cedera
+
+- **Transport aksonal**: anterograd (soma → terminal) oleh **kinesin**; retrograd oleh **dinein** (jalur sebagian patogen). Relnya **mikrotubulus**.
+- **Nodus Ranvier** kaya kanal Na+ bergerbang voltase. Akson besar bermielin tebal menghantar lebih cepat.
+- **Neurilema**: lapisan sitoplasma dan inti sel Schwann di luar mielin.
+- **Kromatolisis**: setelah akson rusak, soma membengkak dan badan Nissl menyebar ke tepi.
+- **Dendritic spine** memperluas permukaan penerimaan sinaps. **Sinaps listrik** = gap junction.
+- **Astrosit** menyerap K+ ekstrasel berlebih; mikroglia teraktivasi menjadi bentuk ameboid.
+
+```visual
+{"jenis":"pasangan","judul":"Sel glia dan tugasnya","pasangan":[{"a":"Astrosit","b":"Penyokong dan sawar darah otak"},{"a":"Oligodendrosit","b":"Mielin di sistem saraf pusat"},{"a":"Sel Schwann","b":"Mielin di saraf tepi"},{"a":"Mikroglia","b":"Fagosit"},{"a":"Sel ependim","b":"Melapisi ventrikel"}]}
+```
+
+```visual
+{"jenis":"hierarki","judul":"Selubung saraf tepi","akar":{"t":"Saraf tepi","d":"dari luar ke dalam","anak":[{"t":"Epineurium","d":"seluruh saraf","nada":"warn"},{"t":"Perineurium","d":"fasikulus","nada":"info"},{"t":"Endoneurium","d":"tiap akson","nada":"good"}]}}
+```
+
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
 - neuron soma dan prominent nucleolus;
@@ -482,68 +499,22 @@ Myelin:
 
 ## Flashcard {kartu}
 
-- [Peta Besar Jaringan Saraf] Jelaskan central nervous system (CNS) dalam konteks Jaringan Dasar: Saraf. :: Cerebrum, cerebellum, brainstem, dan spinal cord
-- [Peta Besar Jaringan Saraf] Jelaskan peripheral nervous system (PNS) dalam konteks Jaringan Dasar: Saraf. :: Peripheral nerves, ganglia, dan sensory/motor nerve endings.
-- [Oligodendrocytes] Apa yang dimaksud dengan PNS pada Oligodendrocytes (Jaringan Dasar: Saraf)? :: Satu Schwann cell → satu internode pada satu axon
-- [Oligodendrocytes] Apa yang dimaksud dengan CNS pada Oligodendrocytes (Jaringan Dasar: Saraf)? :: Satu oligodendrocyte → beberapa internodes pada beberapa axons.
-- [Autonomic Ganglion] Apa yang dimaksud dengan Perbandingan cepat pada Autonomic Ganglion (Jaringan Dasar: Saraf)? :: Sensory ganglion = pseudounipolar + central nuclei + satellite ring rapi + no synapse.
-- [Gray Matter dan White Matter] Apa yang dimaksud dengan spinal cord pada Gray Matter dan White Matter? :: Gray matter di pusat, white matter di perifer
-- [Gray Matter dan White Matter] Apa yang dimaksud dengan cerebrum/cerebellum pada Gray Matter dan White Matter? :: Gray matter terutama membentuk cortex di luar, white matter lebih dalam.
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan soma pada Jaringan Dasar: Saraf? :: Nucleus besar euchromatic + nucleolus prominent
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan Nissl pada Jaringan Dasar: Saraf? :: RER/ribosomes di soma dan dendrite
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan astrocyte pada Jaringan Dasar: Saraf? :: Support/homeostasis/BBB support
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan oligodendrocyte pada Jaringan Dasar: Saraf? :: CNS myelin
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan microglia pada Jaringan Dasar: Saraf? :: Resident macrophage
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan ependymal pada Jaringan Dasar: Saraf? :: Ventricles/central canal
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan Schwann pada Jaringan Dasar: Saraf? :: PNS myelin + regeneration
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan satellite pada Jaringan Dasar: Saraf? :: Mengelilingi ganglion neurons
-- [Jaringan Dasar: Saraf] Apa yang perlu diingat tentang Schwann: one cell pada Jaringan Dasar: Saraf? :: One internode of one axon
-- [Jaringan Dasar: Saraf] Apa yang perlu diingat tentang oligodendrocyte: one cell pada Jaringan Dasar: Saraf? :: Multiple internodes/axons
-- [Jaringan Dasar: Saraf] Apa yang perlu diketahui tentang Peripheral nerve CT pada Jaringan Dasar: Saraf? :: Endo = fiber; peri = fascicle; epi = whole nerve
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan autonomic pada Jaringan Dasar: Saraf? :: Multipolar + nuclei lebih eccentric + satellite cells lebih loose + synapses
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan cerebrum/cerebellum pada Jaringan Dasar: Saraf? :: Cortex gray outside, white inside
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan cerebellum pada Jaringan Dasar: Saraf? :: Molecular → Purkinje → granular
-- [Jaringan Dasar: Saraf] Apa yang dimaksud dengan BBB pada Jaringan Dasar: Saraf? :: Endothelial tight junctions + basal lamina/pericytes + astrocyte support
-- [Neuron: Soma, Dendrit, dan Akson] Sebutkan ciri histologisnya pada Neuron: Soma, Dendrit, dan Akson. :: • Ukuran relatif besar
-  • Nucleus besar, bulat, dan euchromatic
-  • Nucleolus menonjol
-  • Cytoplasm mengandung Nissl substance
-- [Peripheral Nerve: Organisasi Umum] Sebutkan hal-hal penting tentang Connective tissue sheaths pada Peripheral Nerve: Organisasi Umum. :: • Endoneurium → mengelilingi individual nerve fiber
-  • Perineurium → membungkus satu fascicle
-  • Epineurium → membungkus seluruh peripheral nerve dan mengandung larger blood vessels
-- [Sensory Ganglion] Sebutkan ciri praktikum pada Sensory Ganglion (Jaringan Dasar: Saraf). :: • Neuronal soma besar dan bulat
-  • Nucleus biasanya central dengan prominent nucleolus
-  • Satellite cells membentuk ring rapat dan teratur
-  • Neuron cenderung berkumpul di bagian peripheral ganglion
-  • Axonal bundles melewati ganglion
-  • Tidak terdapat synapses di dorsal root ganglion
-- [Synapse: Struktur Histologis Dasar] Sebutkan hal-hal penting tentang Chemical synapse pada Synapse: Struktur Histologis Dasar (Jaringan Dasar: Saraf). :: • Presynaptic terminal/bouton berisi synaptic vesicles
-  • Synaptic cleft
-  • Postsynaptic membrane dengan receptors
-- [Synapse: Struktur Histologis Dasar] Sebutkan klasifikasi hubungan pada Synapse: Struktur Histologis Dasar. :: • Axodendritic
-  • Axosomatic
-  • Axoaxonic
-- [Gray Matter dan White Matter] Sebutkan gray matter kaya pada Gray Matter dan White Matter. :: • Neuronal cell bodies
-  • Dendrites
-  • Synapses
-  • Unmyelinated portions
-  • Glia
-- [Gray Matter dan White Matter] Sebutkan distribusinya berbeda pada Gray Matter dan White Matter. :: • Spinal cord: gray matter di pusat, white matter di perifer
-  • Cerebrum/cerebellum: gray matter terutama membentuk cortex di luar, white matter lebih dalam
-- [Spinal Cord Histology] Sebutkan komponen penting pada Spinal Cord Histology. :: • Dorsal/posterior horn: lebih ramping, terkait sensory processing
-  • Ventral/anterior horn: lebih besar dan berisi large multipolar motor neurons
-  • Lateral horn tampak jelas terutama pada level thoracic tertentu
-  • Central canal dilapisi ependymal cells
-  • White matter mengelilingi gray matter
-- [Regenerasi Peripheral Nerve] Sebutkan hal-hal penting tentang Regenerasi lebih baik jika pada Regenerasi Peripheral Nerve. :: • Neuronal soma tetap hidup
-  • Connective tissue pathway masih sejajar
-  • Jarak injury tidak terlalu besar
-- [Perkembangan Singkat Jaringan Saraf] Apa poin high-yield (pearl) tentang Perkembangan Singkat Jaringan Saraf? :: Neural tube → CNS; neural crest → banyak komponen PNS.
-- [Klasifikasi Neuron Berdasarkan Jumlah Prosesus] Apa clue praktikum untuk Klasifikasi Neuron Berdasarkan Jumlah Prosesus? :: Bentuk process sering tidak utuh pada routine section, sehingga identifikasi tipe neuron harus dibantu konteks organ.
-- [Neuroglia: Peta Besar] Bagaimana cara mengingat Neuroglia: Peta Besar (Jaringan Dasar: Saraf)? :: AO-ME di CNS; Schwann + Satellite di PNS.
-- [Peripheral Nerve: Organisasi Umum] Bagaimana cara mengingat Peripheral Nerve: Organisasi Umum? :: Endo = one fiber; peri = one fascicle; epi = entire nerve.
-- [Peripheral Nerve pada Longitudinal Section] Apa jebakan yang sering muncul pada soal tentang Peripheral Nerve pada Longitudinal Section? :: Peripheral nerve longitudinal dapat mirip dense regular connective tissue. Nerve mempunyai Schwann nuclei, axonal profiles, serta fascicular organization; tendon didominasi parallel collagen dengan fibroblast nuclei tipis.
-- [Sensory Ganglion] Apa poin high-yield (pearl) tentang Sensory Ganglion (Jaringan Dasar: Saraf)? :: Ring satellite cells yang sangat rapi = sensory ganglion clue.
-- [Spinal Cord Histology] Apa clue praktikum untuk Spinal Cord Histology? :: Large multipolar neurons dengan prominent Nissl substance di ventral horn merupakan clue kuat.
-- [Cerebellar Cortex] Bagaimana cara mengingat Cerebellar Cortex (Jaringan Dasar: Saraf)? :: Pale → Purkinje row → purple-packed granules.
-- [Blood–Brain Barrier] Apa jebakan yang sering muncul pada soal tentang Blood–Brain Barrier (Jaringan Dasar: Saraf)? :: Astrocytes mendukung dan menginduksi karakter BBB, tetapi physical diffusion barrier utamanya adalah tight junctions antar endothelial cells.
+- [Neuron] Di bagian neuron mana badan Nissl tidak ditemukan? :: Akson hillock dan akson.
+- [Neuron] Apa sebenarnya badan Nissl pada soma neuron? :: Retikulum endoplasma kasar dan ribosom bebas.
+- [Neuron] Neuron jenis apa yang ada di ganglion dorsalis? :: Pseudounipolar.
+- [Neuron] Di mana neuron bipolar khas dapat ditemukan? :: Retina dan ganglion vestibulokoklear.
+- [Neuron] Protein motor apa yang membawa muatan ke terminal? :: Kinesin (anterograd).
+- [Neuron] Protein motor apa untuk transport aksonal retrograd? :: Dinein.
+- [Glia] Sel apa pembentuk mielin di sistem saraf pusat? :: Oligodendrosit.
+- [Glia] Sel apa pembentuk mielin di sistem saraf tepi? :: Sel Schwann.
+- [Glia] Sel glia mana yang berperan sebagai fagosit? :: Mikroglia.
+- [Glia] Sel apa yang melapisi ventrikel dan kanalis sentralis? :: Sel ependim.
+- [Glia] Apa fungsi penting astrosit bagi neuron sekitarnya? :: Menjaga ion dan neurotransmiter, mendukung sawar darah-otak.
+- [Saraf tepi dan ganglion] Jaringan ikat apa yang membungkus satu fasikulus saraf? :: Perineurium.
+- [Saraf tepi dan ganglion] Bagaimana membedakan ganglion sensorik dari ganglion otonom? :: Sensorik: inti sentral, satelit rapat, tanpa sinaps.
+- [Saraf tepi dan ganglion] Apa yang dimaksud dengan degenerasi Wallerian saraf? :: Degenerasi akson bagian distal dari cedera.
+- [Saraf tepi dan ganglion] Mengapa regenerasi saraf tepi lebih baik dari pusat? :: Sel Schwann membentuk jalur penuntun akson.
+- [Susunan saraf pusat] Sebutkan tiga lapisan korteks serebelum dari luar! :: Molekuler, Purkinje, granular.
+- [Susunan saraf pusat] Bagaimana letak substansia grisea pada medula spinalis? :: Di tengah, dikelilingi substansia alba.
+- [Susunan saraf pusat] Apa struktur utama pembentuk sawar darah-otak? :: Tight junction antar endotel kapiler.
+- [Susunan saraf pusat] Struktur apa penghasil sebagian besar cairan serebrospinal? :: Pleksus koroideus.

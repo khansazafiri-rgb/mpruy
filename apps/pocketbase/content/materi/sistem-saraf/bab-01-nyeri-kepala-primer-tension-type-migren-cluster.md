@@ -268,6 +268,10 @@ Pertimbangkan evaluasi lebih lanjut pula pada new-onset headache dengan imunosup
 
 ![Red Flags pada Nyeri Kepala](https://lh3.googleusercontent.com/d/1_b1Gt1Vp8nqIAE0QlHB4JNiZTqXlUrjM)
 
+```visual
+{"jenis":"banding","judul":"Tiga nyeri kepala primer","panel":[{"judul":"Tension type","nilai":["Dua sisi","Menekan, seperti diikat","Hampir tidak ada","30 menit sampai hari"],"nada":"good"},{"judul":"Migren","nilai":["Sering satu sisi","Berdenyut, berat saat aktivitas","Mual, fotofobia, fonofobia","4–72 jam"],"nada":"warn"},{"judul":"Cluster","nilai":["Sekitar satu mata","Sangat hebat, pasien gelisah","Mata merah, berair, hidung tersumbat","15–180 menit"],"nada":"bad"}],"baris":["Letak","Sifat","Penyerta","Lama"]}
+```
+
 ## Medication-Overuse Headache (MOH)
 
 Pasien dengan primary headache dapat memperburuk pola sakit kepala karena terlalu sering menggunakan obat akut. Riwayat “minum obat nyeri hampir setiap hari”, frekuensi sakit kepala meningkat, atau sakit kepala menjadi persisten harus memicu kecurigaan medication-overuse headache.
@@ -277,6 +281,9 @@ Pasien dengan primary headache dapat memperburuk pola sakit kepala karena terlal
 > - MOH dapat coexist dengan migren atau TTH;
 > - headache diary membantu mengidentifikasi pola penggunaan obat;
 > - jangan sekadar menaikkan dosis obat akut tanpa menilai overuse.
+
+> [!warning] Obat berlebihan
+> - Nyeri kepala yang makin sering pada pengguna analgesik rutin: pikirkan medication-overuse headache
 
 ## Cara Membaca Soal — Pattern Recognition
 
@@ -365,66 +372,11 @@ Pola 8 — Red Flag
 
 ## Flashcard {kartu}
 
-- [Pendekatan Klinis Cepat pada Pasien Nyeri Kepala] Apa yang dimaksud dengan TTH pada Pendekatan Klinis Cepat pada Pasien Nyeri Kepala? :: 30 menit sampai 7 hari
-- [Pendekatan Klinis Cepat pada Pasien Nyeri Kepala] Apa yang dimaksud dengan migren pada Pendekatan Klinis Cepat pada Pasien Nyeri Kepala? :: 4–72 jam pada dewasa
-- [Klasifikasi Frekuensi ICHD-3] Jelaskan Infrequent episodic TTH dalam konteks Tension-Type Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster)). :: <1 hari/bulan secara rata-rata (<12 hari/tahun).
-- [Klasifikasi Frekuensi ICHD-3] Jelaskan Frequent episodic TTH dalam konteks Tension-Type Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster)). :: 1–14 hari/bulan selama >3 bulan.
-- [Klasifikasi Frekuensi ICHD-3] Apa yang dimaksud dengan Chronic TTH pada Tension-Type Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: ≥15 hari/bulan selama >3 bulan.
-- [Migren dengan Aura] Apa yang dimaksud dengan visual pada Migren dengan Aura? :: Kilatan, garis zig-zag, scintillating scotoma, atau area hilang penglihatan
-- [Migren dengan Aura] Apa yang dimaksud dengan sensorik pada Migren dengan Aura? :: Kesemutan yang dapat diikuti rasa baal
-- [Tension-Type Headache] Apa yang dimaksud dengan Kualitas pada Tension-Type Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: Pressing/tightening.
-- [Tension-Type Headache] Apa yang dimaksud dengan Photo/phonophobia pada Tension-Type Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: Maksimal salah satu.
-- [Tension-Type Headache] Apa yang dimaksud dengan Perilaku pada Tension-Type Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: Masih dapat melanjutkan aktivitas.
-- [Migren] Pada Migren, apa lokasinya (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: Sering unilateral, tetapi dapat bilateral.
-- [Migren] Apa yang dimaksud dengan Aktivitas pada Migren (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: Memperberat atau dihindari.
-- [Migren] Pada Migren, apa durasinya (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: 4–72 jam pada dewasa.
-- [Migren] Apa yang dimaksud dengan Perilaku pada Migren (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: Cenderung istirahat/ruangan gelap.
-- [Cluster Headache] Pada Cluster Headache, apa lokasinya (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: Strictly unilateral orbital/supraorbital/temporal.
-- [Cluster Headache] Apa yang dimaksud dengan Aktivitas pada Cluster Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: Pasien sering restless/agitated.
-- [Cluster Headache] Apa yang dimaksud dengan Autonomic signs pada Cluster Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: Ipsilateral tearing, red eye, nasal symptoms, ptosis/miosis.
-- [Cluster Headache] Pada Cluster Headache, apa polanya (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: Berulang beberapa kali sehari dalam cluster bout.
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan TTH pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: Bilateral + pressing/tightening + mild–moderate
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang perlu diketahui tentang TTH pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: Maksimal salah satu photophobia atau phonophobia
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan Frequent episodic TTH pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: 1–14 hari/bulan >3 bulan
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan Chronic TTH pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: ≥15 hari/bulan >3 bulan
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan Migren tanpa aura pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: 4–72 jam pada dewasa
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang perlu diketahui tentang Migren pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: Unilateral/pulsating/moderate–severe/aktivitas memperberat
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan Aura tipikal pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: Fully reversible, gradual, biasanya 5–60 menit
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan Chronic migraine pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: ≥15 hari/bulan, ≥8 hari berciri migren, >3 bulan
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan Cluster pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: Strictly unilateral orbital/supraorbital/temporal
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan Acute cluster pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: High-flow oxygen dan/atau SC/nasal triptan
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan Perubahan pola sakit kepala pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: Red flag
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan New focal neurological deficit pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: Red flag
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan Sudden maximal-intensity headache pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: Red flag
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang dimaksud dengan Primary headache pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: Diagnosis klinis; imaging bukan syarat rutin bila pola jelas dan tanpa red flags
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang perlu diketahui tentang Cluster pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: 15–180 menit, strictly unilateral orbital/temporal, sangat berat, autonomic signs ipsilateral, pasien gelisah
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang perlu diketahui tentang Chronic migraine pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: ≥15 hari/bulan, ≥8 hari dengan fitur migren, >3 bulan
-- [Nyeri Kepala Primer (Tension Type, Migren, Cluster)] Apa yang perlu diketahui tentang Cluster akut pada Nyeri Kepala Primer (Tension Type, Migren, Cluster)? :: Oxygen high-flow dan/atau SC/nasal triptan
-- [Gambaran Klinis] Sebutkan TTH merupakan pola nyeri kepala yang umumnya pada Tension-Type Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster)). :: • Bilateral
-  • Terasa menekan atau mengikat, non-pulsating
-  • Intensitas ringan sampai sedang
-  • Tidak diperberat aktivitas fisik rutin
-  • Tidak disertai mual atau muntah
-  • Dapat disertai photophobia ATAU phonophobia, tetapi biasanya bukan keduanya sekaligus
-- [Kriteria Karakteristik] Sebutkan syarat penyerta pada Tension-Type Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster)). :: • Tidak ada nausea/vomiting
-  • Tidak lebih dari satu antara photophobia atau phonophobia
-- [Migren dengan Aura] Sebutkan gejala tipikal pada Migren dengan Aura. :: • Visual: kilatan, garis zig-zag, scintillating scotoma, atau area hilang penglihatan
-  • Sensorik: kesemutan yang dapat diikuti rasa baal
-  • Gangguan bicara
-- [Trigger dan Headache Diary] Sebutkan hal-hal penting tentang Headache diary berguna untuk mencatat pada Trigger dan Headache Diary. :: • Frekuensi
-  • Durasi
-  • Intensitas
-  • Gejala penyerta
-  • Obat akut yang digunakan
-  • Kemungkinan pencetus
-  • Hubungan dengan menstruasi
-- [Gambaran Klinis] Sebutkan gejala otonom ipsilateral pada Cluster Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster)). :: • Conjunctival injection
-  • Lacrimation
-  • Nasal congestion
-  • Rhinorrhoea
-  • Eyelid oedema
-  • Forehead/facial sweating
-  • Miosis
-  • Ptosis
-- [Migren dengan Aura] Apa poin high-yield (pearl) tentang Migren dengan Aura? :: “Visual zig-zag 20–30 menit lalu nyeri berdenyut dengan nausea dan photophobia” sangat khas untuk migren dengan aura.
-- [Medication-Overuse Headache (MOH)] Apa poin high-yield (pearl) tentang Medication-Overuse Headache (Nyeri Kepala Primer (Tension Type, Migren, Cluster))? :: Selalu tanyakan frekuensi analgesik/triptan; MOH dapat coexist dengan migren atau TTH; headache diary membantu mengidentifikasi pola penggunaan obat; jangan sekadar menaikkan dosis obat akut tanpa menilai overuse.
+- [Ciri] Bagaimana sifat nyeri pada nyeri kepala tipe tegang? :: Bilateral, seperti diikat, ringan-sedang.
+- [Ciri] Sebutkan ciri khas sebuah serangan migren pada pasien. :: Berdenyut, mual, fotofobia dan fonofobia.
+- [Ciri] Apa ciri pembeda nyeri kepala klaster dari migren? :: Tanda otonom sesisi, singkat, berulang.
+- [Ciri] Berapa lama biasanya satu serangan klaster itu berlangsung? :: 15–180 menit.
+- [Terapi] Apa terapi akut yang khas untuk nyeri klaster? :: Oksigen 100% atau sumatriptan.
+- [Terapi] Obat golongan apa untuk serangan migren sedang berat? :: Triptan.
+- [Terapi] Apa bahaya memakai obat nyeri kepala terlalu sering? :: Nyeri kepala akibat penggunaan obat berlebih.
+- [Terapi] Apakah nyeri kepala primer tipikal perlu pemeriksaan CT? :: Tidak, bila tanpa tanda bahaya.

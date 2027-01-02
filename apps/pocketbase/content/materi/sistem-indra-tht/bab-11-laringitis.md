@@ -4,14 +4,6 @@
 
 Setelah menyelesaikan bab ini, mahasiswa mampu: (1) menjelaskan cartilage, folds dan intrinsic laryngeal muscles serta innervasi CN X; (2) membedakan dysphonia, aphonia, stridor dan dysphagia; (3) menyusun diagnosis kerja acute viral laryngitis berdasarkan anamnesis tanpa antibiotik rutin; (4) mengenali dysphonia kronik dan batas evaluasi laringoskopi maksimal 4 minggu; (5) membedakan inflamasi umum dari nodul, polip, edema Reinke, paralisis pita suara, neoplasma, dan LPRD; (6) memahami peran vocal hygiene dan voice therapy; (7) mengidentifikasi croup, supraglottitis, bacterial tracheitis serta ancaman airway; (8) menjawab soal vignette klinis berbasis pedoman.
 
-## High-Yield Core — Suara Serak Adalah Gejala, Bukan Diagnosis {highyield}
-
-Laringitis adalah inflamasi laring yang dapat menyebabkan dysphonia/hoarseness, batuk, nyeri tenggorok, rasa kering, throat clearing dan kadang aphonia. Dysphonia berarti kelainan kualitas, pitch, loudness atau usaha menghasilkan suara yang mengganggu komunikasi; tidak selalu akibat laringitis karena dapat timbul pada lesi struktural, gangguan neurogenik, dan functional voice disorder.
-
-Sebagian besar acute uncomplicated laryngitis berkaitan dengan viral upper respiratory infection atau phonotrauma, bersifat self-limiting; antibiotic serta systemic corticosteroid tidak diberikan secara rutin. WHO/AAO-HNS menekankan evaluasi penyebab sebelum terapi empiris tidak tepat.
-
-**RED FLAGS**: stridor atau napas berat, drooling/tidak dapat menelan, hemoptysis, leher bengkak, dysphagia/odynophagia progresif, penurunan berat badan tanpa sebab, suara serak setelah operasi kepala-leher/dada/intubasi, perokok berat, atau perubahan suara menetap tanpa perbaikan setelah 4 minggu. Kondisi serius boleh membutuhkan laringoskopi jauh lebih cepat. [AAO-HNSF 2018]
-
 ## Anatomi Laring: Cartilage dan Kompartemen
 
 Laring terletak kira-kira setinggi C3–C6 pada dewasa, menghubungkan faring dengan trakea serta berfungsi untuk airway protection, respirasi dan fonasi. Kartilago utama: thyroid (membentuk laryngeal prominence), cricoid (cincin kartilago lengkap), epiglottis (elastik), serta pasangan arytenoid, corniculate dan cuneiform.
@@ -184,6 +176,10 @@ Jika usia <6 bulan, sangat toksik, drooling, suara sangat lemah, onset mendadak 
 
 Tabel 11.2. Perbandingan pola barking cough, stridor, drooling, toxic appearance, usia serta langkah aman menilai airway. Kunci keputusan adalah risiko obstruksi, bukan memastikan patogen secara langsung.
 
+```visual
+{"jenis":"banding","judul":"Croup, epiglotitis, trakeitis bakterial","panel":[{"judul":"Croup","nilai":["Bertahap setelah pilek","Menggonggong","Umumnya tidak toksik"],"nada":"good"},{"judul":"Epiglotitis","nilai":["Sangat cepat","Jarang","Toksik, liur menetes"],"nada":"bad"},{"judul":"Trakeitis bakterial","nilai":["Memburuk setelah croup","Ada","Toksik, demam tinggi"],"nada":"warn"}],"baris":["Onset","Batuk","Penampilan"]}
+```
+
 ## Penilaian Keparahan Croup & Terapi Emergensi
 
 RCH pediatric croup 2024 menekankan minimal handling: anak ditenangkan bersama pengasuh, tetap di posisi nyaman, hindari pemeriksaan yang membuat distress. Mild croup dengan barking cough saja tanpa riwayat stridor bisa ditangani suportif tanpa steroid; pertimbangkan dexamethasone oral jika stridor atau faktor risiko. Moderate croup memakai steroid; worsening/persistent stridor dapat membutuhkan nebulized adrenaline. Severe croup memerlukan senior clinical support, nebulized adrenaline dan dexamethasone; life-threatening memerlukan resuscitation/advanced airway team.
@@ -217,6 +213,9 @@ Perubahan suara menetap/progresif, terutama >4 minggu, pada perokok dengan risik
 **Urgency**: lakukan laryngoscopy lebih dini daripada 4 minggu pada red flags; lesi mencurigakan memerlukan targeted biopsy oleh THT, imaging/staging sesuai temuan dan rujukan head-neck oncology. Larynx infection/dysphonia yang tidak membaik setelah obat empiris tidak menjadi alasan terus mengulang antibiotik.
 
 Klinisi perlu menghindari anchoring pada 'gastritis/reflux' karena dapat menunda diagnosis kanker. [AAO-HNSF Dysphonia 2018]
+
+> [!warning] Serak menetap
+> - Serak lebih dari 3–4 minggu, terutama pada perokok: laringoskopi
 
 ## Tabel 11.3 — Terapi Berdasarkan Diagnosis
 
@@ -256,6 +255,18 @@ Tabel 11.3. Intervensi untuk viral laryngitis, vocal strain, LPS/LPRD yang terko
 
 **KASUS 9**: Anak 4 tahun demam tinggi, drooling, tripod, stridor dan suaranya tertahan. Curiga epiglottitis; jangan memaksakan tongue depressor; emergency airway team.
 
+## 30-Second Summary
+
+Laringitis akut adalah inflamasi laring, sering karena virus, dengan suara serak setelah URI dan biasanya self-limited. Tata laksana: hidrasi, relative voice rest, hindari merokok/phonotrauma, analgesik jika perlu; JANGAN rutin antibiotik/steroid/PPI. Disfonia yang tidak membaik dalam 4 minggu perlu laringoskopi, sedangkan stridor, dysphagia berat, neck mass, post-intubation/operation dan smoking-related red flags memerlukan evaluasi lebih awal. Anatomically: external superior laryngeal nerve → cricothyroid; recurrent laryngeal nerve → intrinsic muscles lain. Chronic hoarseness: nodul/polip, Reinke edema, palsi kord, muscle tension, reflux yang dibuktikan, hingga kanker. Croup anak: barking cough + stridor + hoarseness, dapat memerlukan dexamethasone dan nebulized adrenaline menurut derajat berat; drooling/toxic/airway threat perlu penanganan emergensi. Voice therapy dianjurkan setelah laryngeal visualization.
+
+## High-Yield Core — Suara Serak Adalah Gejala, Bukan Diagnosis {highyield}
+
+Laringitis adalah inflamasi laring yang dapat menyebabkan dysphonia/hoarseness, batuk, nyeri tenggorok, rasa kering, throat clearing dan kadang aphonia. Dysphonia berarti kelainan kualitas, pitch, loudness atau usaha menghasilkan suara yang mengganggu komunikasi; tidak selalu akibat laringitis karena dapat timbul pada lesi struktural, gangguan neurogenik, dan functional voice disorder.
+
+Sebagian besar acute uncomplicated laryngitis berkaitan dengan viral upper respiratory infection atau phonotrauma, bersifat self-limiting; antibiotic serta systemic corticosteroid tidak diberikan secara rutin. WHO/AAO-HNS menekankan evaluasi penyebab sebelum terapi empiris tidak tepat.
+
+**RED FLAGS**: stridor atau napas berat, drooling/tidak dapat menelan, hemoptysis, leher bengkak, dysphagia/odynophagia progresif, penurunan berat badan tanpa sebab, suara serak setelah operasi kepala-leher/dada/intubasi, perokok berat, atau perubahan suara menetap tanpa perbaikan setelah 4 minggu. Kondisi serius boleh membutuhkan laringoskopi jauh lebih cepat. [AAO-HNSF 2018]
+
 ## High-Yield PEARLS & Exam Traps {highyield}
 
 - Laringitis ≠ semua disfonia; dysphonia dapat terjadi karena tumor, paresis, nodul, polip, reflux, dan muscle tension.
@@ -275,33 +286,13 @@ Tabel 11.3. Intervensi untuk viral laryngitis, vocal strain, LPS/LPRD yang terko
 - Chronic hoarseness perokok dan otalgia/neck mass → rule out laryngeal malignancy.
 - Reflux symptoms dan laryngoscopic redness alone tidak mendiagnosis LPRD menurut San Diego Consensus.
 
-## 30-Second Summary
-
-Laringitis akut adalah inflamasi laring, sering karena virus, dengan suara serak setelah URI dan biasanya self-limited. Tata laksana: hidrasi, relative voice rest, hindari merokok/phonotrauma, analgesik jika perlu; JANGAN rutin antibiotik/steroid/PPI. Disfonia yang tidak membaik dalam 4 minggu perlu laringoskopi, sedangkan stridor, dysphagia berat, neck mass, post-intubation/operation dan smoking-related red flags memerlukan evaluasi lebih awal. Anatomically: external superior laryngeal nerve → cricothyroid; recurrent laryngeal nerve → intrinsic muscles lain. Chronic hoarseness: nodul/polip, Reinke edema, palsi kord, muscle tension, reflux yang dibuktikan, hingga kanker. Croup anak: barking cough + stridor + hoarseness, dapat memerlukan dexamethasone dan nebulized adrenaline menurut derajat berat; drooling/toxic/airway threat perlu penanganan emergensi. Voice therapy dianjurkan setelah laryngeal visualization.
-
 ## Flashcard {kartu}
 
-- [Anatomi Laring: Cartilage dan Kompartemen] Apa yang dimaksud dengan Poin CBT pada Anatomi Laring: Cartilage dan Kompartemen? :: True folds untuk fonasi; false/vestibular folds terletak lebih superior. Ruang Reinke merupakan lapisan superficial lamina propria, bukan tendon terpisah.
-- [Persarafan Laring: CN X dan Nervus Recurrens] Apa yang dimaksud dengan CBT pada Persarafan Laring: CN X dan Nervus Recurrens? :: Thyroid surgery → cedera RLN → breathy hoarseness dan vocal cord immobility; bilateral RLN injury → risiko stridor. External superior laryngeal nerve injury → kesulitan mencapai high-pitched sounds/voice fatigue, sering penting bagi penyanyi. [AAO-HNSF 2018]
-- [Etiologi Laringitis: Infeksi, Iritasi, dan Mekanik] Apa yang dimaksud dengan Akut pada Etiologi Laringitis: Infeksi, Iritasi, dan Mekanik? :: Virus merupakan penyebab terbanyak (rhinovirus, influenza/parainfluenza, adenovirus, coronavirus dan respiratory viruses lain); sering berkaitan dengan acute nasopharyngitis. Bacterial laryngitis primer pada immunocompetent relatif jarang; eksudat/sekret saja tidak cukup menentukan bakteri.
-- [Etiologi Laringitis: Infeksi, Iritasi, dan Mekanik] Pada Etiologi Laringitis: Infeksi, Iritasi, dan Mekanik, apa TANYA secara eksplisitnya? :: Penggunaan suara profesional, merokok/vaping, pajanan kerja, riwayat intubasi/operasi, steroid inhalasi, penurunan berat badan, hemoptisis dan symptom duration. [Merck Manual Laryngitis; AAO-HNSF 2018]
-- [Akut Viral Laryngitis — Presentasi Khas] Pada Akut Viral Laryngitis — Presentasi Khas, apa polanya? :: Voice suddenly becomes hoarse/rough after URI, batuk, sore throat ringan, rhinorrhea atau rasa kering, terkadang low-grade fever. Pasien dapat mengalami vocal fatigue dan temporary aphonia; laringitis tanpa upper-airway obstruction tidak sama dengan croup berat.
-- [Akut Viral Laryngitis — Presentasi Khas] Apa yang dimaksud dengan Evaluasi clinical pada Akut Viral Laryngitis — Presentasi Khas? :: Onset, gejala URI, penggunaan suara sebelum onset, swallowing/breathing, fever, obat, risiko imunosupresi. Jika pasien stabil, tidak ada red flags dan gejala membaik sesuai perjalanan infeksi virus, diagnosis sering klinis tanpa laringoskopi/antibiotik rutin.
-- [Pemeriksaan Fisik & Voice Assessment] Apa yang dimaksud dengan Penilaian subjektif pada Pemeriksaan Fisik & Voice Assessment? :: Voice Handicap Index (VHI/VHI-10) membantu dampak pada kualitas hidup; GRBAS (Grade, Roughness, Breathiness, Asthenia, Strain) dan CAPE-V digunakan dalam asesmen voice specialty. Penilaian tidak menegakkan penyebab dengan sendirinya.
-- [Flexible Laryngoscopy: Indikasi & Temuan] Apa yang dimaksud dengan AAO-HNSF pada Flexible Laryngoscopy: Indikasi & Temuan? :: Laryngoscopy dapat dilakukan kapan pun diperlukan, wajib diupayakan ketika dysphonia gagal membaik/resolusi dalam 4 minggu, atau lebih awal jika ada suspicion serious cause. Jangan pesan CT/MRI hanya karena suara serak SEBELUM visualisasi laring pada primary voice complaint tanpa alasan lain yang mengharuskan imaging.
-- [Antibiotik pada Akut Laryngitis: Cochrane] Apa yang dimaksud dengan Clinical trap pada Antibiotik pada Akut Laryngitis: Cochrane? :: Tonsillar exudate (bab Faringitis dan Tonsilitis) bukan bukti laryngitis bakteri; lokasi, gejala dan etiologi harus dibedakan. [Reveiz & Cardona, Cochrane 2015; AAO-HNSF 2018]
-- [Red Flags: Epiglottitis, Bacterial Tracheitis & Foreign Body] Apa yang dimaksud dengan SUPRAGLOTTITIS/EPIGLOTTITIS pada Red Flags: Epiglottitis, Bacterial Tracheitis & Foreign Body? :: Severe sore throat, odynophagia, drooling, muffled voice, stridor, posisi tripod, fever/toxic appearance, kadang orofaring tampak relatif normal. Pada anak dengan potensi airway compromise, jangan paksa pemeriksaan dengan tongue depressor; panggil senior anestesi/THT/IGD segera.
-- [Red Flags: Epiglottitis, Bacterial Tracheitis & Foreign Body] Jelaskan BACTERIAL TRACHEITIS pada Red Flags: Epiglottitis, Bacterial Tracheitis & Foreign Body (Laringitis). :: High fever, toxic appearance, worsening stridor, purulent tracheal secretions, sering respons buruk terhadap nebulized adrenaline; butuh airway-focused management dan antibiotik IV sesuai klinisi.
-- [Red Flags: Epiglottitis, Bacterial Tracheitis & Foreign Body] Jelaskan FOREIGN BODY airway dalam konteks Red Flags: Epiglottitis, Bacterial Tracheitis & Foreign Body. :: Onset mendadak setelah tersedak, batuk akut, perubahan suara/stridor tanpa viral prodrome, unilateral chest findings pada sebagian kasus; butuh evaluasi airway/bronchoscopy sesuai risiko.
-- [Red Flags: Epiglottitis, Bacterial Tracheitis & Foreign Body] Apa yang dimaksud dengan Anaphylaxis/angioedema pada Red Flags: Epiglottitis, Bacterial Tracheitis & Foreign Body? :: Onset cepat setelah trigger, swelling lidah/bibir, wheeze/urticaria atau hipotensi; adrenalin IM dan emergency protocol sesuai klinisi. Jangan diberi label “laringitis” semata. [RCH 2024]
-- [Laryngeal Malignancy: Kapan Harus Curiga] Apa yang dimaksud dengan Urgency pada Laryngeal Malignancy: Kapan Harus Curiga? :: Lakukan laryngoscopy lebih dini daripada 4 minggu pada red flags; lesi mencurigakan memerlukan targeted biopsy oleh THT, imaging/staging sesuai temuan dan rujukan head-neck oncology. Larynx infection/dysphonia yang tidak membaik setelah obat empiris tidak menjadi alasan terus mengulang antibiotik.
-- [Laringitis] Apa yang dimaksud dengan Laringitis pada Laringitis? :: Inflamasi laring yang dapat menyebabkan dysphonia/hoarseness, batuk, nyeri tenggorok, rasa kering, throat clearing dan kadang aphonia. Dysphonia berarti kelainan kualitas, pitch, loudness atau usaha menghasilkan suara yang mengganggu komunikasi; tidak selalu akibat laringitis karena dapat timbul pada lesi struktural, gangguan neurogenik, dan functional voice disorder
-- [Laringitis] Apa yang perlu diketahui tentang RED FLAGS pada Laringitis? :: Stridor atau napas berat, drooling/tidak dapat menelan, hemoptysis, leher bengkak, dysphagia/odynophagia progresif, penurunan berat badan tanpa sebab, suara serak setelah operasi kepala-leher/dada/intubasi, perokok berat, atau perubahan suara menetap tanpa perbaikan setelah 4 minggu. Kondisi serius boleh membutuhkan laringoskopi jauh lebih cepat. [AAO-HNSF 2018]
-- [Laringitis] Apa jawaban atau kesimpulan untuk petunjuk berikut: Suara serak yang belum membaik dalam 4 MINGGU pada Laringitis? :: Laryngoscopy; jika red flag, jauh lebih cepat
-- [Laringitis] Jelaskan: “Beri PPI untuk semua serak” SALAH pada Laringitis. :: Isolated dysphonia tanpa evidence of reflux memerlukan evaluasi penyebab
-- [Laringitis] Apa yang perlu diketahui tentang Intrinsic laryngeal muscles pada Laringitis? :: Semua via recurrent laryngeal nerve KECUALI cricothyroid via external superior laryngeal nerve
-- [Laringitis] Apa yang dimaksud dengan Posterior cricoarytenoid pada Laringitis? :: Abductor utama vocal folds
-- [Laringitis] Apa yang perlu diketahui tentang Reinke edema pada Laringitis? :: Suara rendah serak, terkait smoking/irritation; asal dari superficial lamina propria
-- [Laringitis] Apa yang dimaksud dengan Croup pada Laringitis? :: Barking cough + hoarseness + inspiratory stridor; biasanya umur 6 bulan–6 tahun
-- [Laringitis] Apa jawaban atau kesimpulan untuk petunjuk berikut: Drooling, toxic appearance, tripod + stridor pada Laringitis? :: Epiglottitis/upper-airway emergency
-- [Laringitis] Apa jawaban atau kesimpulan untuk petunjuk berikut: Chronic hoarseness perokok dan otalgia/neck mass pada Laringitis? :: Rule out laryngeal malignancy
+- [Dasar] Apa arti istilah disfonia pada keluhan suara pasien? :: Gangguan kualitas, nada, atau kekuatan suara.
+- [Dasar] Apa penyebab tersering pada penyakit laringitis akut itu? :: Infeksi virus atau pemakaian suara berlebihan.
+- [Tata laksana] Apa terapi utama laringitis akut tanpa komplikasi itu? :: Istirahat suara, hidrasi, suportif.
+- [Tata laksana] Apakah antibiotik rutin diberikan pada laringitis akut biasa? :: Tidak rutin.
+- [Tata laksana] Berapa lama suara serak perlu dirujuk untuk laringoskopi? :: Menetap lebih dari sekitar 3–4 minggu.
+- [Tata laksana] Sebutkan tanda bahaya pada keluhan suara serak pasien. :: Stridor, sesak, hemoptisis, massa leher.
+- [Tata laksana] Faktor apa meningkatkan kecurigaan keganasan pada suara serak? :: Merokok dan alkohol.
+- [Tata laksana] Apa nama suara napas akibat sumbatan saluran atas? :: Stridor inspirasi.

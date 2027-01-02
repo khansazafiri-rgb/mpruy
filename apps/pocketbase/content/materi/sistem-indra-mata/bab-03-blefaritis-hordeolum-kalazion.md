@@ -12,16 +12,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - membedakan hordeolum/chalazion dari preseptal cellulitis, orbital cellulitis, dan keganasan kelopak;
 - mengingat red flags serta exam traps yang sering muncul pada soal.
 
-## High-Yield Core: Blepharitis = Inflamasi Margin Kelopak, Bukan Sekadar “Mata Kotor” {highyield}
-
-- Blepharitis adalah inflamasi kronik atau berulang pada eyelid margin. Penyakit ini sering bilateral, fluktuatif, dan berhubungan erat dengan ocular-surface disease serta dry eye.
-
-Dua pola besar:
-
-- anterior blepharitis → terutama mengenai lash line dan kulit di sekitar bulu mata;
-- posterior blepharitis → terutama melibatkan meibomian glands dan sering identik secara klinis dengan meibomian gland dysfunction (MGD).
-- Pasien dapat mempunyai kedua pola sekaligus. Tujuan terapi bukan sekadar menghilangkan kerak, tetapi memperbaiki eyelid-margin inflammation, tear-film stability, dan faktor penyebab yang mendasari.
-
 ## Gejala Blepharitis
 
 Keluhan umum:
@@ -262,6 +252,10 @@ Dua jenis:
 
 Hordeolum sering disebut “stye”.
 
+```visual
+{"jenis":"banding","judul":"Hordeolum atau kalazion","panel":[{"judul":"Hordeolum","nilai":["Infeksi akut kelenjar","Nyeri, merah","Kompres hangat"],"nada":"warn"},{"judul":"Kalazion","nilai":["Radang granulomatosa kronik","Umumnya tidak nyeri","Kompres, injeksi steroid, atau insisi"],"nada":"info"}],"baris":["Proses","Nyeri","Penanganan awal"]}
+```
+
 ## Hordeolum Externum
 
 Clues:
@@ -411,6 +405,9 @@ Recurrent chalazion, terutama:
 harus memicu pertimbangan sebaceous carcinoma atau eyelid malignancy lain.
 
 Biopsy/histopathology diperlukan bila ada kecurigaan.
+
+> [!warning] Kalazion berulang
+> - Di tempat sama pada orang tua: biopsi untuk menyingkirkan karsinoma sebasea
 
 ## Sebaceous Carcinoma: Masquerader Penting
 
@@ -601,57 +598,24 @@ Cosmetic products dapat memperburuk lid-margin inflammation atau contact dermati
 
 Blepharitis adalah chronic inflammatory eyelid-margin disease. Anterior disease mengenai lash line, posterior disease terutama meibomian glands dan berhubungan dengan MGD/evaporative dry eye. Collarettes di base of eyelashes sangat sugestif untuk Demodex. Lid hygiene dan warm compress adalah terapi dasar; terapi tambahan dipilih berdasarkan penyebab dan severity. Hordeolum adalah acute tender gland infection/inflammation—external pada Zeis/Moll, internal pada meibomian gland. Chalazion adalah chronic, biasanya painless lipogranulomatous meibomian lesion dan tidak rutin membutuhkan antibiotik. Persistent chalazion dapat memerlukan I&C atau intralesional steroid; recurrent same-site lesion, terutama pada pasien lebih tua, harus memicu kecurigaan sebaceous carcinoma. Proptosis, pain with eye movement, ophthalmoplegia, atau decreased vision menunjukkan kemungkinan orbital cellulitis dan merupakan emergency.
 
+## High-Yield Core: Blepharitis = Inflamasi Margin Kelopak, Bukan Sekadar “Mata Kotor” {highyield}
+
+- Blepharitis adalah inflamasi kronik atau berulang pada eyelid margin. Penyakit ini sering bilateral, fluktuatif, dan berhubungan erat dengan ocular-surface disease serta dry eye.
+
+Dua pola besar:
+
+- anterior blepharitis → terutama mengenai lash line dan kulit di sekitar bulu mata;
+- posterior blepharitis → terutama melibatkan meibomian glands dan sering identik secara klinis dengan meibomian gland dysfunction (MGD).
+- Pasien dapat mempunyai kedua pola sekaligus. Tujuan terapi bukan sekadar menghilangkan kerak, tetapi memperbaiki eyelid-margin inflammation, tear-film stability, dan faktor penyebab yang mendasari.
+
 ## Flashcard {kartu}
 
-- [Blefaritis & Hordeolum/Kalazion] Apa yang dimaksud dengan Blepharitis pada Blefaritis & Hordeolum/Kalazion? :: Inflamasi kronik atau berulang pada eyelid margin. Penyakit ini sering bilateral, fluktuatif, dan berhubungan erat dengan ocular-surface disease serta dry eye
-- [Blefaritis & Hordeolum/Kalazion] Apa yang perlu diingat tentang anterior blepharitis pada Blefaritis & Hordeolum/Kalazion? :: Terutama mengenai lash line dan kulit di sekitar bulu mata
-- [Blefaritis & Hordeolum/Kalazion] Apa yang perlu diingat tentang posterior blepharitis pada Blefaritis & Hordeolum/Kalazion? :: Terutama melibatkan meibomian glands dan sering identik secara klinis dengan meibomian gland dysfunction (MGD)
-- [Anterior Blepharitis] Sebutkan pola klasik pada Anterior Blepharitis (Blefaritis & Hordeolum/Kalazion). :: • Staphylococcal blepharitis
-  • Seborrheic blepharitis
-  • Demodex-associated anterior blepharitis
-- [Anterior Blepharitis] Sebutkan temuan pada Anterior Blepharitis (Blefaritis & Hordeolum/Kalazion). :: • Crusts/scales
-  • Collarettes
-  • Erythematous lid margin
-  • Eyelash loss/madarosis
-  • Trichiasis
-  • Ulceration pada kasus berat
-  • Conjunctival irritation
-- [Collarettes: Exam Pearl] Sebutkan hal-hal penting tentang Jangan menyamakan pada Collarettes: Exam Pearl (Blefaritis & Hordeolum/Kalazion). :: • Diffuse greasy scale → lebih mendukung seborrheic disease
-  • Hard crusts → dapat mendukung staphylococcal disease
-  • Cylindrical collarettes di lash base → pikirkan Demodex
-- [Terapi Dasar Blepharitis: Lid Hygiene] Sebutkan hal-hal penting tentang Fondasi terapi pada Terapi Dasar Blepharitis: Lid Hygiene (Blefaritis & Hordeolum/Kalazion). :: • Warm compress
-  • Gentle lid massage
-  • Eyelid-margin cleansing
-  • Artificial tears bila dry-eye symptoms
-  • Edukasi bahwa penyakit sering kronik dan membutuhkan maintenance
-- [Blepharitis = Chronic Disease] Sebutkan tujuan jangka panjang pada Blepharitis = Chronic Disease. :: • Mengurangi symptoms
-  • Menstabilkan tear film
-  • Mengurangi recurrent hordeolum/chalazion
-  • Mencegah corneal complications
-  • Mempertahankan toleransi contact lens bila memungkinkan
-- [Kapan Hordeolum Perlu Incision & Drainage?] Sebutkan hal-hal penting tentang Pertimbangkan ophthalmic procedure bila pada Kapan Hordeolum Perlu Incision & Drainage?. :: • Lesi persisten dan tidak membaik dengan konservatif
-  • Abscess terlokalisasi
-  • Ukuran besar
-  • Significant discomfort
-  • Recurrent lesion
-  • Diagnostic uncertainty
-- [Management Chalazion] Sebutkan hal-hal penting tentang Initial treatment pada Management Chalazion (Blefaritis & Hordeolum/Kalazion). :: • Warm compress
-  • Lid massage
-  • Lid hygiene
-  • Observasi
-- [Recurrent Chalazion: Jangan Langsung Dianggap Benign] Sebutkan hal-hal penting tentang Recurrent chalazion, terutama pada Recurrent Chalazion: Jangan Langsung Dianggap Benign. :: • Berulang pada lokasi yang sama
-  • Unilateral persisten
-  • Atypical appearance
-  • Disertai madarosis
-  • Ulceration
-  • Thickening/distortion lid margin
-  • Pasien usia lebih tua
-- [Hordeolum/Chalazion vs Preseptal Cellulitis] Sebutkan hal-hal penting tentang Preseptal cellulitis pada Hordeolum/Chalazion vs Preseptal Cellulitis (Blefaritis & Hordeolum/Kalazion). :: • Diffuse eyelid erythema/swelling
-  • Tenderness
-  • Dapat berasal dari hordeolum, trauma, sinus/skin infection
-  • Visual acuity biasanya preserved
-  • Tidak ada proptosis
-  • Tidak ada pain with extraocular movements
-  • Ocular motility normal
-- [Chalazion: Definisi] Apa poin high-yield (pearl) tentang Chalazion: Definisi (Blefaritis & Hordeolum/Kalazion)? :: Biasanya nontender; lebih kronik; nodul firm pada tarsal plate; bukan primary bacterial abscess.
-- [Antibiotik pada Chalazion?] Apa jebakan yang sering muncul pada soal tentang Antibiotik pada Chalazion? :: “chalazion = kasih antibiotic” adalah simplifikasi yang salah.
+- [Blefaritis] Apa beda blefaritis anterior dengan blefaritis posterior? :: Anterior: pangkal bulu mata; posterior: kelenjar Meibom.
+- [Blefaritis] Apa terapi dasar yang utama pada kasus blefaritis? :: Kompres hangat dan kebersihan tepi kelopak.
+- [Blefaritis] Mengapa blefaritis posterior menimbulkan keluhan mata kering? :: Film air mata menjadi tidak stabil.
+- [Hordeolum dan kalazion] Apa beda hordeolum dengan kalazion pada kelopak? :: Hordeolum infeksi akut nyeri; kalazion granuloma tidak nyeri.
+- [Hordeolum dan kalazion] Bakteri apa penyebab tersering hordeolum pada kelopak? :: Staphylococcus aureus.
+- [Hordeolum dan kalazion] Kelenjar apa terlibat pada kejadian hordeolum internum? :: Kelenjar Meibom.
+- [Hordeolum dan kalazion] Kapan hordeolum memerlukan antibiotik sistemik pada pasien? :: Bila menyebar menjadi selulitis palpebra.
+- [Hordeolum dan kalazion] Mengapa kalazion besar pada anak perlu diperhatikan? :: Menimbulkan astigmatisme dan risiko ambliopia.
+- [Hordeolum dan kalazion] Apa yang dipikirkan pada kalazion yang sering kambuh? :: Karsinoma kelenjar Meibom; biopsi.

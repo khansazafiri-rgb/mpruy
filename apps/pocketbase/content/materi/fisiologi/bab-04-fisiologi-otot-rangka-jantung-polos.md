@@ -81,6 +81,8 @@ Struktur:
 - H zone hanya thick filament;
 - M line di pusat.
 
+![Serat otot, miofibril, dan sarkomer.](https://upload.wikimedia.org/wikipedia/commons/9/9c/1022_Muscle_Fibers_%28small%29.jpg "1022 Muscle Fibers (small), OpenStax, via Wikimedia Commons, CC BY 4.0")
+
 ## Apa yang Berubah saat Sarcomere Memendek?
 
 Saat contraction:
@@ -125,12 +127,18 @@ T-tubule membawa depolarization dari surface membrane menuju bagian dalam muscle
 
 SR menyimpan Ca2+ yang dibutuhkan untuk contraction.
 
+![Sarkolema, tubulus T, dan retikulum sarkoplasma.](https://upload.wikimedia.org/wikipedia/commons/9/94/1023_T-tubule.jpg "1023 T-tubule, OpenStax, via Wikimedia Commons, CC BY 4.0")
+
 ## Excitation–Contraction Coupling pada Skeletal Muscle
 
 **Urutan**: muscle AP → T-tubule depolarization → DHP receptor/CaV1.1 berubah konformasi → RyR1 pada SR terbuka → Ca2+ dilepas dari SR → cytosolic Ca2+ meningkat → Ca2+ binds TnC → cross-bridge cycling.
 
 > [!highyield] High-yield
 > Pada skeletal muscle, DHP receptor terutama bertindak sebagai voltage sensor yang berkopel mekanis dengan RyR1. Trigger utama Ca2+ contraction berasal dari SR, berbeda dari cardiac muscle yang sangat bergantung pada Ca2+-induced Ca2+ release.
+
+```visual
+{"jenis":"alur","judul":"Dari saraf ke kontraksi","langkah":[{"t":"Potensial aksi di sarkolema dan tubulus T","nada":"info"},{"t":"Reseptor DHP memicu reseptor rianodin","nada":"warn"},{"t":"Kalsium keluar dari retikulum sarkoplasma","nada":"warn"},{"t":"Kalsium mengikat troponin C","d":"Tropomiosin bergeser","nada":"good"},{"t":"Jembatan silang berputar","nada":"good"},{"t":"SERCA memompa kalsium kembali: relaksasi","nada":"info"}]}
+```
 
 ## Ca2+ dan Troponin C
 
@@ -150,6 +158,8 @@ Urutan sederhana:
 6. ATP dihidrolisis → head kembali cocked.
 
 Cycle berulang selama Ca2+ tinggi dan ATP tersedia.
+
+![Siklus jembatan silang aktin-miosin.](https://upload.wikimedia.org/wikipedia/commons/2/24/1008_Skeletal_Muscle_Contraction.jpg "1008 Skeletal Muscle Contraction, OpenStax, via Wikimedia Commons, CC BY 4.0")
 
 ## Peran ATP pada Kontraksi dan Relaksasi
 
@@ -239,6 +249,8 @@ Pada panjang optimal, jumlah cross-bridges yang dapat terbentuk maksimal.
 **Terlalu panjang**: overlap actin–myosin berkurang sehingga active force turun.
 
 Passive tension meningkat saat muscle diregangkan karena elastic components seperti titin dan connective tissue.
+
+![Hubungan panjang sarkomer dengan tegangan.](https://upload.wikimedia.org/wikipedia/commons/d/d8/1011_Muscle_Length_and_Tension.jpg "1011 Muscle Length and Tension, OpenStax, via Wikimedia Commons, CC BY 4.0")
 
 ## Force–Velocity Relationship
 
@@ -379,6 +391,10 @@ Smooth:
 - gap junctions sering penting pada single-unit type;
 - contraction lambat dan hemat energi.
 
+```visual
+{"jenis":"banding","judul":"Tiga otot","panel":[{"judul":"Rangka","nilai":["Retikulum sarkoplasma","Troponin","Bisa"],"nada":"info"},{"judul":"Jantung","nilai":["Ekstrasel memicu retikulum","Troponin","Tidak bisa"],"nada":"bad"},{"judul":"Polos","nilai":["Ekstrasel dan retikulum","Kalmodulin","Dapat mempertahankan tonus"],"nada":"good"}],"baris":["Sumber kalsium","Pengikat kalsium","Tetani"]}
+```
+
 ## Common Exam Traps
 
 - RMP terutama dipengaruhi K+ permeability, bukan karena Na+/K+ pump “langsung membuat −90 mV”.
@@ -403,6 +419,37 @@ Motor neuron AP → presynaptic Ca2+ influx → ACh release → Nm receptor → 
 ## Master Flow Contraction
 
 T-tubule depolarization → DHP/CaV1.1 voltage sensor → RyR1 opens → SR Ca2+ release → Ca2+–troponin C → tropomyosin moves → actin–myosin cross-bridge cycle → force/shortening → SERCA returns Ca2+ to SR → relaxation.
+
+## Detail Otot Jantung
+
+- Tiap denyut diawali **potensial aksi spontan nodus sinus (SA)** di dinding lateral superior atrium kanan dekat muara vena cava. Rentang dari awal satu denyut ke awal denyut berikutnya disebut **siklus jantung**.
+- **Diskus interkalaris**: **gap junction** menyebarkan arus, **desmosom** menahan sel agar tidak terlepas saat berkontraksi. Karena itu miokard bekerja sebagai **sinsitium fungsional** dan tidak bisa merekrut motor unit.
+- **Tubulus T** jantung besar dan membawa Ca2+ ekstrasel ke dalam sel.
+- **Plateau** terjadi karena Ca2+ masuk lewat kanal **tipe L**, memicu **calcium-induced calcium release** lewat reseptor ryanodine. Di akhir plateau, Ca2+ masuk berhenti dan Ca2+ sitosol cepat dipompa keluar atau kembali ke SR.
+- Rangsang prematur tidak menghasilkan penjumlahan kontraksi (periode refrakter panjang).
+
+## Bergantung pada Kalsium Ekstrasel atau Tidak
+
+- **Otot rangka**: hampir tidak terpengaruh perubahan Ca2+ ekstrasel; Ca2+ berasal dari retikulum sarkoplasma.
+- **Otot jantung**: sangat bergantung; tanpa Ca2+ di luar sel, preparat jantung berhenti berkontraksi.
+- **Otot polos**: sangat bergantung; bila Ca2+ ekstrasel turun menjadi sekitar 1/3–1/10 normal, kontraksi biasanya tidak terjadi.
+
+## Menambah dan Mengurangi Kekuatan Pompa
+
+- **Preload** naik (dalam batas fisiologis) → gaya kontraksi naik (Frank-Starling).
+- **Afterload** naik mendadak → stroke volume turun bila kontraktilitas tetap.
+- **Inotropik positif**: kontraktilitas naik pada preload yang sama. Simpatis beta-1 menaikkan masuknya Ca2+; **digitalis** menghambat Na+/K+-ATPase sehingga Ca2+ intrasel naik.
+- Penyekat kanal Ca2+ tipe L menurunkan kontraktilitas. Parasimpatis terutama menurunkan frekuensi nodus SA.
+
+## Detail Otot Polos dan Otot Rangka
+
+- **Kaveola**: lekukan membran otot polos dekat retikulum sarkoplasma, mirip tubulus T.
+- Neurotransmiter otonom dilepas dari **varikositas** serabut saraf.
+- Otot polos bisa berkontraksi karena regangan, hormon, neurotransmiter, atau aktivitas listrik, bahkan tanpa potensial aksi (Ca2+ naik atau peningkatan sensitivitas Ca2+). Otot visceral punya *slow wave* / aktivitas pacemaker.
+- **Single-unit** (usus, uterus) terhubung gap junction; **multiunit** misalnya otot iris.
+- **Distrofin** menghubungkan sitoskeleton aktin ke sarkolema (hilang pada distrofi muskular Duchenne).
+- **Mioglobin** menyimpan O2 dan memberi warna merah pada serat tipe I.
+- **Miosin ATPase** yang lebih cepat berarti kontraksi lebih cepat.
 
 ## Ringkasan Super High-Yield {highyield}
 
@@ -440,56 +487,29 @@ T-tubule depolarization → DHP/CaV1.1 voltage sensor → RyR1 opens → SR Ca2+
 
 ## Flashcard {kartu}
 
-- [Clinical Correlation NMJ] Apa yang dimaksud dengan Myasthenia gravis pada Clinical Correlation NMJ? :: Gangguan postsynaptic nicotinic ACh receptor/associated proteins → safety factor turun → fatigable weakness.
-- [Clinical Correlation NMJ] Jelaskan Lambert–Eaton myasthenic syndrome dalam konteks Clinical Correlation NMJ. :: Gangguan presynaptic voltage-gated Ca2+ channels → ACh release menurun.
-- [Clinical Correlation NMJ] Apa yang dimaksud dengan Botulinum toxin pada Clinical Correlation NMJ? :: Menghambat vesicular ACh release → flaccid paralysis.
-- [Clinical Correlation NMJ] Jelaskan Nondepolarizing neuromuscular blockers dalam konteks Clinical Correlation NMJ. :: Menghambat nicotinic Nm receptor secara kompetitif.
-- [Organisasi Skeletal Muscle] Apa yang dimaksud dengan Hierarki pada Organisasi Skeletal Muscle? :: Whole muscle → fascicle → muscle fiber → myofibril → sarcomere → myofilaments.
-- [Motor Unit] Jelaskan Small motor units (Fisiologi Otot Rangka, Jantung, Polos). :: Kontrol halus, misalnya otot mata/tangan.
-- [Motor Unit] Jelaskan Large motor units (Fisiologi Otot Rangka, Jantung, Polos). :: Menghasilkan force besar, kontrol lebih kasar.
-- [Motor-Unit Recruitment dan Size Principle] Jelaskan Size principle pada Motor-Unit Recruitment dan Size Principle (Fisiologi Otot Rangka, Jantung, Polos). :: Motor units kecil, low-threshold, fatigue-resistant direkrut terlebih dahulu; unit lebih besar direkrut ketika kebutuhan force meningkat.
-- [Length–Tension Relationship] Apa yang dimaksud dengan Terlalu pendek pada Length–Tension Relationship (Fisiologi Otot Rangka, Jantung, Polos)? :: Thin filaments saling overlap berlebihan dan geometry menjadi tidak optimal.
-- [Length–Tension Relationship] Apa yang dimaksud dengan Terlalu panjang pada Length–Tension Relationship (Fisiologi Otot Rangka, Jantung, Polos)? :: Overlap actin–myosin berkurang sehingga active force turun.
-- [Isometric vs Isotonic Contraction] Jelaskan Isometric pada Isometric vs Isotonic Contraction (Fisiologi Otot Rangka, Jantung, Polos). :: Muscle length relatif tetap sementara tension berubah.
-- [Isometric vs Isotonic Contraction] Jelaskan Isotonic pada Isometric vs Isotonic Contraction (Fisiologi Otot Rangka, Jantung, Polos). :: Muscle length berubah terhadap load yang relatif konstan dalam model sederhana.
-- [Isometric vs Isotonic Contraction] Apa yang dimaksud dengan Eccentric pada Isometric vs Isotonic Contraction? :: Muscle aktif sambil memanjang.
-- [Phosphocreatine System] Jelaskan Creatine kinase memfasilitasi dalam konteks Phosphocreatine System (Fisiologi Otot Rangka, Jantung, Polos). :: Phosphocreatine + ADP + H+ ⇌ creatine + ATP.
-- [Fisiologi Otot Rangka, Jantung, Polos] Apa yang perlu diketahui tentang Action potential pada Fisiologi Otot Rangka, Jantung, Polos? :: Threshold, all-or-none, regenerative, nondecremental
-- [Fisiologi Otot Rangka, Jantung, Polos] Apa yang perlu diketahui tentang NMJ pada Fisiologi Otot Rangka, Jantung, Polos? :: AP nerve → Ca2+ presynaptic → ACh → Nm → EPP → muscle AP
-- [Fisiologi Otot Rangka, Jantung, Polos] Apa yang perlu diketahui tentang Skeletal EC coupling pada Fisiologi Otot Rangka, Jantung, Polos? :: T-tubule → DHP/CaV1.1 → RyR1 → SR Ca2+ → TnC
-- [Fisiologi Otot Rangka, Jantung, Polos] Apa jawaban atau kesimpulan untuk petunjuk berikut: Cardiac: L-type Ca2+ influx pada Fisiologi Otot Rangka, Jantung, Polos? :: CICR dari SR
-- [Fisiologi Otot Rangka, Jantung, Polos] Apa yang perlu diketahui tentang ATP pada Fisiologi Otot Rangka, Jantung, Polos? :: Detach myosin, recock head, SERCA, maintain gradients
-- [Fisiologi Otot Rangka, Jantung, Polos] Apa yang perlu diketahui tentang Whole-muscle force pada Fisiologi Otot Rangka, Jantung, Polos? :: Frequency summation + motor-unit recruitment
-- [Fisiologi Otot Rangka, Jantung, Polos] Apa yang dimaksud dengan Type I pada Fisiologi Otot Rangka, Jantung, Polos? :: Endurance
-- [Fisiologi Otot Rangka, Jantung, Polos] Apa yang dimaksud dengan Type IIx pada Fisiologi Otot Rangka, Jantung, Polos? :: Power/fast fatigue
-- [Urutan Transmisi di NMJ] Sebutkan urutan atau langkah pada Urutan Transmisi di NMJ? :: • Motor-neuron action potential tiba di terminal
-  • Voltage-gated Ca2+ channels terbuka
-  • Ca2+ masuk terminal presynaptic
-  • Vesikel ACh berfusi dan ACh dilepas
-  • ACh berikatan dengan nicotinic Nm receptors
-  • Ligand-gated cation channels terbuka
-  • Net Na+ influx menghasilkan end-plate potential
-  • Jika threshold tercapai, muscle action potential terbentuk
-  • Action potential menyebar di sarcolemma dan T-tubules
-- [Organisasi Skeletal Muscle] Sebutkan hal-hal penting tentang Connective tissue pada Organisasi Skeletal Muscle (Fisiologi Otot Rangka, Jantung, Polos). :: • Epimysium: seluruh muscle
-  • Perimysium: fascicle
-  • Endomysium: individual fiber
-- [Cross-Bridge Cycle] Sebutkan urutan atau langkah pada Cross-Bridge Cycle (Fisiologi Otot Rangka, Jantung, Polos)? :: • Myosin head “cocked” dengan ADP + Pi
-  • Myosin binds exposed actin site
-  • Pi release memperkuat binding dan memicu power stroke
-  • ADP dilepas
-  • ATP binds myosin → myosin lepas dari actin
-  • ATP dihidrolisis → head kembali cocked
-- [Muscle Fatigue] Sebutkan penyebab multifaktorial pada Muscle Fatigue (Fisiologi Otot Rangka, Jantung, Polos). :: • Perubahan metabolit
-  • Keterbatasan substrate/energy
-  • Perubahan ion gradients
-  • Gangguan excitation–contraction coupling
-  • Central fatigue
-- [Cardiac Muscle: Perbedaan Utama] Sebutkan hal-hal penting tentang Cardiac muscle pada Cardiac Muscle: Perbedaan Utama (Fisiologi Otot Rangka, Jantung, Polos). :: • Striated
-  • Sel bercabang, biasanya satu nucleus
-  • Intercalated discs
-  • Gap junctions menghasilkan electrical coupling
-  • Memiliki long refractory period
-  • Ca2+ dari ECF melalui L-type channels penting sebagai trigger untuk Ca2+-induced Ca2+ release dari SR
-- [Excitation–Contraction Coupling pada Skeletal Muscle] Apa poin high-yield (pearl) tentang Excitation–Contraction Coupling pada Skeletal Muscle? :: Pada skeletal muscle, DHP receptor terutama bertindak sebagai voltage sensor yang berkopel mekanis dengan RyR1. Trigger utama Ca2+ contraction berasal dari SR, berbeda dari cardiac muscle yang sangat bergantung pada Ca2+-induced Ca2+ release.
-- [Isometric vs Isotonic Contraction] Apa poin high-yield (pearl) tentang Isometric vs Isotonic Contraction? :: Isometric contraction tetap melibatkan cross-bridge cycling; “tidak memendek” bukan berarti “tidak berkontraksi”.
+- [Sambungan neuromuskular] Ion apa yang masuk terminal saraf memicu pelepasan ACh? :: Ca2+ melalui kanal berpintu tegangan.
+- [Sambungan neuromuskular] Apa gangguan dasar pada penyakit miastenia gravis? :: Antibodi mengganggu reseptor nikotinik pascasinaps sehingga lemah mudah lelah.
+- [Sambungan neuromuskular] Apa gangguan dasar pada sindrom Lambert-Eaton? :: Kanal Ca2+ presinaps terganggu sehingga pelepasan ACh turun.
+- [Sarkomer dan kontraksi] Apa unit kontraktil terkecil pada otot rangka? :: Sarkomer, dari garis Z ke garis Z.
+- [Sarkomer dan kontraksi] Pita apa yang tetap panjangnya saat kontraksi? :: Pita A.
+- [Sarkomer dan kontraksi] Apa yang terjadi pada pita I dan zona H? :: Keduanya memendek; garis Z saling mendekat.
+- [Sarkomer dan kontraksi] Apa fungsi tropomiosin saat otot sedang relaksasi? :: Menutupi situs ikat miosin pada aktin.
+- [Sarkomer dan kontraksi] Apa fungsi masing-masing troponin C, I, dan T? :: C mengikat Ca2+; I menghambat; T melekat ke tropomiosin.
+- [Sarkomer dan kontraksi] Reseptor apa yang menghubungkan tubulus T ke SR? :: Reseptor dihidropiridin yang berkopel mekanik dengan ryanodine.
+- [Sarkomer dan kontraksi] Untuk apa ATP dibutuhkan selama siklus kontraksi? :: Melepas miosin, mengokang kepala, dan menjalankan SERCA.
+- [Sarkomer dan kontraksi] Mengapa terjadi rigor mortis setelah kematian? :: ATP habis sehingga jembatan silang tidak bisa lepas.
+- [Sarkomer dan kontraksi] Apa akibat SERCA dihambat pada otot rangka? :: Relaksasi melambat.
+- [Mekanika] Bagaimana cara menambah gaya seluruh otot rangka? :: Rekrutmen motor unit dan peningkatan frekuensi rangsang.
+- [Mekanika] Apa yang dimaksud dengan kontraksi isometrik? :: Tegangan timbul tanpa perubahan panjang otot.
+- [Mekanika] Bagaimana hubungan beban dengan kecepatan pemendekan otot? :: Makin berat beban, makin lambat pemendekan.
+- [Mekanika] Sumber energi apa tercepat di awal kontraksi maksimal? :: Fosfokreatin (dengan enzim kreatin kinase).
+- [Mekanika] Apa ciri serat otot rangka tipe I? :: Oksidatif lambat, kaya mioglobin, tahan lelah.
+- [Jantung] Mengapa otot jantung tidak dapat mengalami tetanus? :: Periode refrakternya panjang karena plateau.
+- [Jantung] Apa penyebab fase plateau potensial aksi ventrikel? :: Masuknya Ca2+ lewat kanal tipe L.
+- [Jantung] Apa arti calcium-induced calcium release pada miokard? :: Ca2+ yang masuk memicu pelepasan Ca2+ dari SR.
+- [Jantung] Apa fungsi desmosom dan gap junction miokard? :: Desmosom mengikat sel; gap junction menyebarkan arus.
+- [Jantung] Bagaimana digitalis menaikkan kontraktilitas otot jantung? :: Menghambat pompa Na+/K+ sehingga Ca2+ intrasel naik.
+- [Otot polos] Protein apa yang mengikat kalsium pada otot polos? :: Kalmodulin, yang lalu mengaktifkan MLCK.
+- [Otot polos] Enzim apa yang menyebabkan relaksasi otot polos? :: Myosin light-chain phosphatase.
+- [Otot polos] Apa keuntungan latch state pada otot polos? :: Mempertahankan tegangan lama dengan sedikit ATP.
+- [Otot polos] Otot mana bergantung pada kalsium cairan ekstrasel? :: Otot jantung dan otot polos.

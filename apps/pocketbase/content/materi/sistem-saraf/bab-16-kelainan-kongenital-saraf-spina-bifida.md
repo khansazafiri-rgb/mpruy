@@ -45,6 +45,10 @@ Spina bifida adalah spektrum spinal dysraphism akibat gangguan pembentukan struk
 
 ![Ilustrasi pendukung: 3. Myelomeningocele](https://lh3.googleusercontent.com/d/1Xvse5AlrOYM02IqBYitL3PADe50eDF6Q)
 
+```visual
+{"jenis":"zona","judul":"Spektrum spina bifida","zona":[{"t":"Okulta","butir":["Arkus vertebra tidak menyatu; tanda di kulit"],"sub":"tersembunyi","bobot":1,"nada":"good"},{"t":"Meningokel","butir":["Hanya meninges dan cairan"],"sub":"kantong selaput","bobot":1,"nada":"warn"},{"t":"Mielomeningokel","butir":["Defisit neurologis, sering Chiari II dan hidrosefalus"],"sub":"berisi saraf","bobot":2,"nada":"bad"}]}
+```
+
 ## Ringkas Cepat
 
 Occulta = tulang/arkus vertebra, tertutup kulit.
@@ -299,6 +303,10 @@ Curiga shunt infection bila terdapat:
 
 ![Ilustrasi pendukung: VP Shunt Malfunction dan Infection: Red Flags](https://lh3.googleusercontent.com/d/1JSZkZOOBLT0ZMnyurqfumlXkHkpW8wlA)
 
+```visual
+{"jenis":"alur","judul":"Dugaan VP shunt bermasalah","langkah":[{"t":"Nyeri kepala, muntah, mengantuk, atau demam","nada":"warn"},{"t":"Anggap malfungsi atau infeksi shunt","nada":"bad"},{"t":"Pencitraan dan konsultasi bedah saraf segera","nada":"bad"}]}
+```
+
 ## Safety Pearl
 
 Pasien dengan VP shunt + gejala raised intracranial pressure harus dianggap mengalami shunt failure sampai evaluasi membuktikan penyebab lain.
@@ -320,6 +328,57 @@ Open myelomeningocele → proteksi neural placode → pemeriksaan neurologis + e
 ## Postoperative/Follow-Up
 
 Pantau hydrocephalus dan Chiari II → bila perlu shunt/ETV → surveillance urology, orthopedics, neurosurgery, rehabilitation, skin, bowel, perkembangan, dan fungsi belajar jangka panjang.
+
+## Exam Traps
+
+1. “Spina bifida” bukan satu bentuk penyakit; bedakan occulta, meningocele, dan myelomeningocele.
+2. Meningocele berisi meninges; myelomeningocele melibatkan neural tissue.
+3. Spina bifida occulta tertutup kulit dan dapat tidak menaikkan AFP.
+4. Occulta tidak selalu harmless; occult dysraphism dapat berhubungan dengan tethered cord.
+5. Myelomeningocele secara klasik berasosiasi dengan Chiari II, bukan Chiari I.
+6. Hidrosefalus pada bayi dapat menyebabkan macrocephaly karena sutura belum menyatu; anak besar tidak harus mengalami pembesaran kepala.
+7. Sun-setting eyes adalah clue hidrosefalus/raised ICP pada bayi, bukan diagnosis etiologi.
+8. Communicating vs noncommunicating ditentukan oleh lokasi gangguan aliran CSF, bukan sekadar ukuran ventrikel.
+9. Aqueductal stenosis adalah penyebab obstructive/noncommunicating hydrocephalus.
+10. Cranial US sangat berguna bila fontanel masih terbuka; MRI memberi detail anatomi, sedangkan CT sering dipilih saat kecepatan dibutuhkan.
+11. VP shunt bukan “terapi sekali selesai”; malfunction dan infection dapat terjadi kapan pun.
+12. Folic acid paling efektif sebagai pencegahan bila sudah dikonsumsi sebelum konsepsi.
+13. Valproate meningkatkan risiko NTD, tetapi penghentian mendadak tanpa pengawasan juga berbahaya.
+14. Fetal surgery bukan terapi rutin untuk seluruh myelomeningocele.
+15. Ventriculomegaly pada imaging tidak selalu berarti pasien membutuhkan shunt segera.
+
+### 30 High-Yield Points
+
+1. Neural tube berasal dari ektoderm melalui proses neurulation.
+2. Kegagalan penutupan neural tube menyebabkan neural tube defect.
+3. NTD terbentuk sangat dini pada embriogenesis.
+4. Folic acid harus tersedia sebelum konsepsi untuk pencegahan optimal.
+5. Valproate merupakan faktor risiko penting NTD.
+6. Spina bifida utama: occulta, meningocele, dan myelomeningocele.
+7. Spina bifida occulta adalah defek vertebral yang tertutup kulit.
+8. Meningocele berisi meninges tanpa protrusi utama neural tissue.
+9. Myelomeningocele melibatkan meninges dan neural tissue.
+10. Level lesi myelomeningocele berkorelasi dengan pola fungsi motorik/sensorik.
+11. Neurogenic bladder adalah komplikasi penting spina bifida.
+12. Gangguan bowel dan deformitas ortopedi sering memerlukan follow-up jangka panjang.
+13. Chiari II berasosiasi kuat dengan myelomeningocele.
+14. Hidrosefalus sering menyertai myelomeningocele/Chiari II.
+15. Maternal serum AFP terutama berguna sebagai clue open NTD.
+16. Prenatal USG merupakan pemeriksaan struktural utama untuk spina bifida.
+17. Fetal MRI dapat menjadi pemeriksaan tambahan untuk anatomi kompleks.
+18. Exposed myelomeningocele harus dilindungi dari trauma, desiccation, dan contamination.
+19. Penutupan bedah myelomeningocele dilakukan dini sesuai kondisi dan protokol pusat.
+20. Aliran CSF melewati cerebral aqueduct dari third ke fourth ventricle.
+21. Aqueductal stenosis menyebabkan obstructive hydrocephalus.
+22. Communicating hydrocephalus dapat terjadi akibat gangguan absorpsi setelah meningitis atau perdarahan.
+23. Pada bayi, serial head circumference merupakan alat screening klinis penting.
+24. Bulging fontanel dan sun-setting eyes merupakan tanda klasik hidrosefalus bayi.
+25. Pada anak lebih besar, headache, vomiting, papilledema, dan diplopia menunjukkan raised ICP.
+26. Cranial US berguna untuk menilai ventrikel bila fontanel masih terbuka.
+27. VP shunt merupakan terapi CSF diversion yang umum.
+28. ETV merupakan alternatif pada pasien dengan anatomi/etiologi yang sesuai.
+29. Muntah, headache, lethargy, atau recurrent raised ICP pada pasien shunt harus memicu evaluasi shunt malfunction.
+30. Spina bifida adalah kondisi multidisiplin seumur hidup: neurosurgery, urology, orthopedics, rehabilitation, skin, bowel, dan perkembangan sama pentingnya.
 
 ## Pattern Recognition — Vignette High-Yield {highyield}
 
@@ -383,57 +442,6 @@ Pantau hydrocephalus dan Chiari II → bila perlu shunt/ETV → surveillance uro
 
 - → Fetal repair dapat dipertimbangkan hanya pada pasien terpilih di pusat berpengalaman setelah diskusi manfaat dan maternal-fetal risks.
 
-## Exam Traps
-
-1. “Spina bifida” bukan satu bentuk penyakit; bedakan occulta, meningocele, dan myelomeningocele.
-2. Meningocele berisi meninges; myelomeningocele melibatkan neural tissue.
-3. Spina bifida occulta tertutup kulit dan dapat tidak menaikkan AFP.
-4. Occulta tidak selalu harmless; occult dysraphism dapat berhubungan dengan tethered cord.
-5. Myelomeningocele secara klasik berasosiasi dengan Chiari II, bukan Chiari I.
-6. Hidrosefalus pada bayi dapat menyebabkan macrocephaly karena sutura belum menyatu; anak besar tidak harus mengalami pembesaran kepala.
-7. Sun-setting eyes adalah clue hidrosefalus/raised ICP pada bayi, bukan diagnosis etiologi.
-8. Communicating vs noncommunicating ditentukan oleh lokasi gangguan aliran CSF, bukan sekadar ukuran ventrikel.
-9. Aqueductal stenosis adalah penyebab obstructive/noncommunicating hydrocephalus.
-10. Cranial US sangat berguna bila fontanel masih terbuka; MRI memberi detail anatomi, sedangkan CT sering dipilih saat kecepatan dibutuhkan.
-11. VP shunt bukan “terapi sekali selesai”; malfunction dan infection dapat terjadi kapan pun.
-12. Folic acid paling efektif sebagai pencegahan bila sudah dikonsumsi sebelum konsepsi.
-13. Valproate meningkatkan risiko NTD, tetapi penghentian mendadak tanpa pengawasan juga berbahaya.
-14. Fetal surgery bukan terapi rutin untuk seluruh myelomeningocele.
-15. Ventriculomegaly pada imaging tidak selalu berarti pasien membutuhkan shunt segera.
-
-### 30 High-Yield Points
-
-1. Neural tube berasal dari ektoderm melalui proses neurulation.
-2. Kegagalan penutupan neural tube menyebabkan neural tube defect.
-3. NTD terbentuk sangat dini pada embriogenesis.
-4. Folic acid harus tersedia sebelum konsepsi untuk pencegahan optimal.
-5. Valproate merupakan faktor risiko penting NTD.
-6. Spina bifida utama: occulta, meningocele, dan myelomeningocele.
-7. Spina bifida occulta adalah defek vertebral yang tertutup kulit.
-8. Meningocele berisi meninges tanpa protrusi utama neural tissue.
-9. Myelomeningocele melibatkan meninges dan neural tissue.
-10. Level lesi myelomeningocele berkorelasi dengan pola fungsi motorik/sensorik.
-11. Neurogenic bladder adalah komplikasi penting spina bifida.
-12. Gangguan bowel dan deformitas ortopedi sering memerlukan follow-up jangka panjang.
-13. Chiari II berasosiasi kuat dengan myelomeningocele.
-14. Hidrosefalus sering menyertai myelomeningocele/Chiari II.
-15. Maternal serum AFP terutama berguna sebagai clue open NTD.
-16. Prenatal USG merupakan pemeriksaan struktural utama untuk spina bifida.
-17. Fetal MRI dapat menjadi pemeriksaan tambahan untuk anatomi kompleks.
-18. Exposed myelomeningocele harus dilindungi dari trauma, desiccation, dan contamination.
-19. Penutupan bedah myelomeningocele dilakukan dini sesuai kondisi dan protokol pusat.
-20. Aliran CSF melewati cerebral aqueduct dari third ke fourth ventricle.
-21. Aqueductal stenosis menyebabkan obstructive hydrocephalus.
-22. Communicating hydrocephalus dapat terjadi akibat gangguan absorpsi setelah meningitis atau perdarahan.
-23. Pada bayi, serial head circumference merupakan alat screening klinis penting.
-24. Bulging fontanel dan sun-setting eyes merupakan tanda klasik hidrosefalus bayi.
-25. Pada anak lebih besar, headache, vomiting, papilledema, dan diplopia menunjukkan raised ICP.
-26. Cranial US berguna untuk menilai ventrikel bila fontanel masih terbuka.
-27. VP shunt merupakan terapi CSF diversion yang umum.
-28. ETV merupakan alternatif pada pasien dengan anatomi/etiologi yang sesuai.
-29. Muntah, headache, lethargy, atau recurrent raised ICP pada pasien shunt harus memicu evaluasi shunt malfunction.
-30. Spina bifida adalah kondisi multidisiplin seumur hidup: neurosurgery, urology, orthopedics, rehabilitation, skin, bowel, dan perkembangan sama pentingnya.
-
 ## Ringkasan 30 Detik — bab ini {highyield}
 
 - Spina bifida merupakan spektrum NTD akibat gangguan penutupan neural tube.
@@ -448,45 +456,11 @@ Pantau hydrocephalus dan Chiari II → bila perlu shunt/ETV → surveillance uro
 
 ## Flashcard {kartu}
 
-- [Diagnosis Prenatal Neural Tube Defect] Jelaskan Maternal serum alpha-fetoprotein (AFP) dalam konteks Diagnosis Prenatal Neural Tube Defect. :: Dapat meningkat terutama pada open NTD karena kontak jaringan fetal dengan cairan amnion.
-- [Diagnosis Prenatal Neural Tube Defect] Apa yang dimaksud dengan Ultrasonography (USG) pada Diagnosis Prenatal Neural Tube Defect? :: Pemeriksaan struktural utama untuk mendeteksi spinal defect dan kelainan kranial penyerta.
-- [Diagnosis Prenatal Neural Tube Defect] Apa yang dimaksud dengan Fetal MRI pada Diagnosis Prenatal Neural Tube Defect? :: Pemeriksaan tambahan untuk memperjelas anatomi pada kasus tertentu.
-- [Diagnosis Prenatal Neural Tube Defect] Jelaskan: Amniotic fluid AFP dan acetylcholinesterase (AChE) pada Diagnosis Prenatal Neural Tube Defect. :: Dapat mendukung diagnosis open NTD bila pemeriksaan invasif memang dilakukan atas indikasi yang sesuai.
-- [Kelainan Kongenital Saraf (Spina Bifida, Hidrosefalus)] Apa pencegahan pada Kelainan Kongenital Saraf (Spina Bifida, Hidrosefalus)? :: Folic acid sebelum konsepsi; CDC 2026 memakai 400 mcg/hari sebagai pencegahan primer dan 4,000 mcg/hari pada riwayat kehamilan terdampak NTD
-- [Kelainan Kongenital Saraf (Spina Bifida, Hidrosefalus)] Apa yang dimaksud dengan VP shunt + gejala raised ICP pada Kelainan Kongenital Saraf (Spina Bifida, Hidrosefalus)? :: Curiga shunt malfunction sampai terbukti sebaliknya
-- [Manifestasi Klinis Spina Bifida] Sebutkan manifestasi yang perlu dicari pada Manifestasi Klinis Spina Bifida. :: • Kelemahan atau paralisis ekstremitas bawah
-  • Penurunan atau hilangnya sensasi di bawah level lesi
-  • Neurogenic bladder dengan retensi, inkontinensia, recurrent UTI, atau risiko kerusakan traktus urinarius
-  • Neurogenic bowel berupa konstipasi dan/atau inkontinensia
-  • Deformitas ortopedi: hip dislocation, clubfoot, contracture, scoliosis, dan gangguan ambulasi
-  • Gangguan kulit akibat area anestesi dan tekanan berulang
-- [Faktor Risiko dan Pencegahan NTD] Sebutkan dua faktor risiko yang sangat penting pada Faktor Risiko dan Pencegahan NTD. :: • Defisiensi folat
-  • Paparan valproate selama kehamilan
-- [Tata Laksana Myelomeningocele] Sebutkan prinsip awal pada Tata Laksana Myelomeningocele. :: • Hindari tekanan langsung pada placode
-  • Gunakan dressing steril/nonadherent yang lembap sesuai protokol pusat
-  • Posisi prone atau posisi lain yang mencegah penekanan lesi
-  • Nilai kebocoran CSF, tanda infeksi, fungsi neurologis, dan kelainan lain
-  • Libatkan neurosurgery dan tim multidisiplin sejak awal
-  • Penutupan bedah dilakukan dini sesuai kondisi bayi dan protokol pusat
-- [Communicating hydrocephalus] Sebutkan etiologi penting pada anak pada Communicating hydrocephalus (Kelainan Kongenital Saraf (Spina Bifida, Hidrosefalus)). :: • Aqueductal stenosis
-  • Chiari II/myelomeningocele
-  • Malformasi posterior fossa, termasuk Dandy-Walker spectrum
-  • Posthemorrhagic hydrocephalus, terutama setelah intraventricular hemorrhage pada prematur
-  • Postinfectious hydrocephalus
-  • Tumor atau lesi yang menghambat aliran CSF
-- [Manifestasi Hidrosefalus Menurut Usia] Sebutkan hal-hal penting tentang Anak lebih besar pada Manifestasi Hidrosefalus Menurut Usia. :: • Headache, sering lebih berat pagi hari
-  • Nausea/vomiting
-  • Papilledema
-  • Diplopia akibat CN VI palsy
-  • Gangguan gait/koordinasi
-  • Perubahan perilaku, prestasi sekolah, atau kognisi
-  • Somnolence atau penurunan kesadaran pada dekompensasi
-- [VP Shunt Malfunction dan Infection: Red Flags] Sebutkan hal-hal penting tentang Curiga shunt infection bila terdapat pada VP Shunt Malfunction dan Infection: Red Flags. :: • Fever tanpa fokus yang jelas
-  • Erythema, tenderness, swelling, atau discharge sepanjang jalur shunt/wound
-  • Meningeal signs atau systemic illness
-  • Abdominal pain/peritonism pada sistem VP tertentu
-  • Irritability, feeding difficulty, atau deterioration tanpa sebab jelas pada bayi
-- [Neurulation dan Neural Tube Defect] Apa poin high-yield (pearl) tentang Neurulation dan Neural Tube Defect? :: NTD terbentuk sangat dini, sering kali sebelum seseorang menyadari dirinya hamil. Karena itu, pencegahan dengan folic acid harus dimulai sebelum konsepsi, bukan menunggu kehamilan terkonfirmasi.
-- [Myelomeningocele, Chiari II, dan Hidrosefalus] Apa poin high-yield (pearl) tentang Myelomeningocele, Chiari II, dan Hidrosefalus? :: Myelomeningocele + hidrosefalus + hindbrain herniation = pikirkan Chiari II, bukan Chiari I.
-- [Communicating hydrocephalus] Apa poin high-yield (pearl) tentang Communicating hydrocephalus (Kelainan Kongenital Saraf (Spina Bifida, Hidrosefalus))? :: Jika aqueduct tersumbat, lateral ventricles dan third ventricle membesar, sedangkan fourth ventricle relatif tidak membesar.
-- [Manifestasi Hidrosefalus Menurut Usia] Apa poin high-yield (pearl) tentang Manifestasi Hidrosefalus Menurut Usia? :: Pada bayi, tren head circumference jauh lebih informatif daripada satu pengukuran tunggal.
+- [Spina bifida] Apa isi kantong pada kelainan jenis mielomeningokel itu? :: Meningen dan jaringan saraf.
+- [Spina bifida] Apa isi kantong pada kelainan jenis meningokel tersebut? :: Meningen tanpa jaringan saraf.
+- [Spina bifida] Apa tanda kulit yang mengarah pada spina bifida okulta? :: Rambut atau lesung di lumbosakral.
+- [Spina bifida] Suplemen apa mencegah terjadinya cacat tabung saraf janin? :: Asam folat sebelum dan awal hamil.
+- [Spina bifida] Penanda serum ibu apa meningkat pada cacat terbuka? :: Alfa-fetoprotein.
+- [Hidrosefalus] Sebutkan tanda hidrosefalus pada seorang bayi usia muda. :: Lingkar kepala cepat membesar, fontanel tegang.
+- [Hidrosefalus] Apa terapi bedah yang umum pada penyakit hidrosefalus? :: Pirau ventrikuloperitoneal.
+- [Hidrosefalus] Apa komplikasi yang harus diwaspadai pada pemasangan pirau? :: Sumbatan dan infeksi.

@@ -244,6 +244,10 @@ Lokasi:
 > [!warning] Trap ujian
 > Articular hyaline cartilage tidak memiliki perichondrium; fibrocartilage juga tidak memiliki perichondrium tetapi matrix-nya berbeda jelas.
 
+```visual
+{"jenis":"banding","judul":"Tiga tulang rawan","panel":[{"judul":"Hialin","nilai":["Kolagen tipe II halus","Ada, kecuali permukaan sendi","Trakea, sendi, iga"],"nada":"info"},{"judul":"Elastis","nilai":["Elastin dan tipe II","Ada","Aurikula, epiglotis"],"nada":"warn"},{"judul":"Fibrokartilago","nilai":["Kolagen tipe I tebal","Tidak ada","Diskus, meniskus, simfisis"],"nada":"bad"}],"baris":["Serabut","Perikondrium","Lokasi"]}
+```
+
 ## Bone: Prinsip Umum
 
 Bone adalah connective tissue termineralisasi yang vascular dan terus mengalami remodeling.
@@ -271,6 +275,10 @@ Osteoclast adalah multinucleated giant cell keturunan monocyte/macrophage lineag
 
 > [!highyield] High-yield
 > Osteoblast builds; osteocyte maintains; osteoclast resorbs.
+
+```visual
+{"jenis":"pasangan","judul":"Sel tulang","pasangan":[{"a":"Osteoprogenitor","b":"Sel induk"},{"a":"Osteoblas","b":"Membentuk matriks"},{"a":"Osteosit","b":"Terkurung di lakuna"},{"a":"Osteoklas","b":"Sel besar berinti banyak yang meresorpsi"}]}
+```
 
 ## Compact Bone dan Osteon
 
@@ -413,6 +421,14 @@ Jika growth plate:
 1. cari perubahan bentuk chondrocyte dari kecil → columns → hypertrophy;
 2. ikuti arah ke calcification dan ossification.
 
+## Tambahan: Matriks, Lemak, dan Tulang
+
+- **Matriks teritorial**: matriks basofilik tepat di sekitar lakuna kondrosit.
+- **Lemak cokelat**: **UCP-1** mitokondria menghasilkan panas, bukan ATP.
+- Makrofag dapat berfusi menjadi **sel raksasa benda asing**.
+- Osteoblas aktif kaya **alkali fosfatase**. **Hormon paratiroid** meningkatkan resorpsi secara tidak langsung: bekerja pada osteoblas yang lalu mengaktifkan osteoklas.
+- Ruang antar trabekula tulang spongiosa berisi sumsum merah atau kuning; trabekula mengikuti arah beban.
+
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
 - collagen vs elastic vs reticular fibers;
@@ -475,86 +491,25 @@ Ossification:
 
 ## Flashcard {kartu}
 
-- [Perbandingan Tiga Cartilage] Apa yang dimaksud dengan Hyaline pada Perbandingan Tiga Cartilage? :: Glassy matrix, collagen II, perichondrium umumnya ada.
-- [Perbandingan Tiga Cartilage] Apa yang dimaksud dengan Elastic pada Perbandingan Tiga Cartilage? :: Collagen II + elastic fibers, paling fleksibel, perichondrium ada.
-- [Perbandingan Tiga Cartilage] Apa yang dimaksud dengan Fibrocartilage pada Perbandingan Tiga Cartilage? :: Collagen I dominan, rows of chondrocytes, paling tahan tensile/compressive stress, tanpa perichondrium.
-- [Intramembranous Ossification] Pada Intramembranous Ossification, apa urutan konsepnya (Jaringan Dasar: Ikat, Tulang Rawan, Tulang)? :: Mesenchymal condensation → osteoblast differentiation → osteoid secretion → mineralization → trabecular woven bone → remodeling menjadi lamellar bone.
-- [Endochondral Ossification] Pada Endochondral Ossification, apa urutan besarnya (Jaringan Dasar: Ikat, Tulang Rawan, Tulang)? :: Cartilage model → bone collar di diafisis → chondrocyte hypertrophy dan matrix calcification → vascular invasion → primary ossification center di diafisis → medullary cavity → secondary ossification centers di epiphyses.
-- [Pewarnaan dan Clue Praktikum] Apa yang dimaksud dengan Elastic fibers pada Pewarnaan dan Clue Praktikum? :: Lebih jelas dengan orcein atau VVG.
-- [Pewarnaan dan Clue Praktikum] Apa yang dimaksud dengan Reticular fibers pada Pewarnaan dan Clue Praktikum? :: Silver impregnation menunjukkan network hitam.
-- [Pewarnaan dan Clue Praktikum] Apa yang dimaksud dengan Cartilage matrix pada Pewarnaan dan Clue Praktikum? :: Sering basophilic karena sulfated GAG; toluidine blue dapat menunjukkan metachromasia.
-- [Pewarnaan dan Clue Praktikum] Jelaskan Bone matrix yang terdecalcification dalam konteks Pewarnaan dan Clue Praktikum. :: Eosinophilic; osteoid tampak sebagai seam lebih pucat yang belum termineralisasi.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Scurvy pada Clinical Correlations High-Yield? :: Hydroxylation collagen terganggu akibat deficiency vitamin C sehingga connective tissue rapuh.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Ehlers–Danlos syndrome pada Clinical Correlations High-Yield? :: Kelompok penyakit akibat kelainan collagen synthesis/structure dengan manifestasi seperti skin hyperextensibility, joint hypermobility, dan tissue fragility.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Marfan syndrome pada Clinical Correlations High-Yield? :: Kelainan fibrillin-1 memengaruhi elastic tissue dan memiliki konsekuensi penting pada aorta serta struktur lain.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Osteoporosis pada Clinical Correlations High-Yield? :: Bone mass menurun, tetapi matrix yang tersisa masih termineralisasi normal; berbeda dari osteomalacia yang terutama merupakan gangguan mineralisasi osteoid.
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan Connective tissue pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Cells + fibers + ground substance
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan collagen I pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Tensile strength
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan collagen II pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Cartilage
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan collagen III pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Reticular fibers
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan collagen IV pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Basal lamina
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan elastic fibers pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Stretch/recoil
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan loose pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: More cells/ground substance, fibers longgar
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan dense regular pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Parallel collagen
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan dense irregular pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Collagen multidirectional
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan hyaline pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Collagen II + glassy matrix
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan elastic pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Collagen II + elastic fibers
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan fibrocartilage pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Collagen I dominan + rows of chondrocytes + no perichondrium
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan Compact bone pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Osteons
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan Spongy bone pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Trabeculae + marrow spaces
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan intramembranous pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Mesenchyme → bone
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang dimaksud dengan endochondral pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Cartilage model → bone
-- [Jaringan Dasar: Ikat, Tulang Rawan, Tulang] Apa yang perlu diketahui tentang Growth plate pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang? :: Reserve → proliferation → hypertrophy → calcification → ossification
-- [Peta Besar Jaringan Ikat] Sebutkan komponen utama connective tissue pada Jaringan Dasar: Ikat, Tulang Rawan, Tulang. :: • Cells
-  • Fibers
-  • Ground substance
-- [Elastic dan Reticular Fibers] Sebutkan lokasi penting pada Elastic dan Reticular Fibers. :: • Dinding arteri elastik
-  • Ligament elastik
-  • Elastic cartilage
-  • Paru
-- [Loose Connective Tissue] Sebutkan lokasi umum pada Loose Connective Tissue. :: • Lamina propria di bawah epitel
-  • Sekitar pembuluh darah dan saraf kecil
-  • Stroma banyak organ
-- [Loose Connective Tissue] Sebutkan ciri preparat pada Loose Connective Tissue. :: • Banyak ruang/ground substance
-  • Collagen fibers relatif tipis dan tersebar
-  • Lebih banyak variasi sel
-  • Sering mengandung kapiler
-- [Dense Irregular Connective Tissue] Sebutkan contoh utama pada Dense Irregular Connective Tissue. :: • Reticular dermis
-  • Capsule organ
-  • Submucosa beberapa organ
-- [Cartilage: Prinsip Umum] Sebutkan komponen utama pada Cartilage: Prinsip Umum. :: • Chondrogenic cells
-  • Chondroblasts
-  • Chondrocytes
-  • Matrix kaya collagen dan proteoglycans
-  • Perichondrium pada sebagian besar cartilage
-- [Hyaline Cartilage] Sebutkan lokasi penting pada Hyaline Cartilage (Jaringan Dasar: Ikat, Tulang Rawan, Tulang). :: • Tracheal rings
-  • Nasal cartilage
-  • Costal cartilage
-  • Articular surfaces
-  • Epiphyseal growth plate
-  • Fetal skeleton sebelum endochondral ossification
-- [Elastic Cartilage] Sebutkan lokasi klasik pada Elastic Cartilage (Jaringan Dasar: Ikat, Tulang Rawan, Tulang). :: • Auricle
-  • Epiglottis
-  • External auditory canal
-  • Auditory tube
-- [Bone: Prinsip Umum] Sebutkan hal-hal penting tentang Matrix bone pada Bone: Prinsip Umum (Jaringan Dasar: Ikat, Tulang Rawan, Tulang). :: • Organic component terutama collagen type I dan ground substance proteins
-  • Inorganic component terutama hydroxyapatite crystals
-- [Compact Bone dan Osteon] Sebutkan komponen osteon pada Compact Bone dan Osteon. :: • Central/Haversian canal berisi pembuluh darah dan saraf
-  • Concentric lamellae
-  • Osteocyte lacunae
-  • Canaliculi yang menghubungkan lacunae
-  • Cement line di batas osteon
-- [Bone Remodeling] Sebutkan hal-hal penting tentang Remodeling berfungsi pada Bone Remodeling (Jaringan Dasar: Ikat, Tulang Rawan, Tulang). :: • Memperbaiki microdamage
-  • Menyesuaikan struktur terhadap mechanical load
-  • Berperan dalam calcium/phosphate homeostasis
-  • Mengganti woven bone dengan lamellar bone
-- [Extracellular Matrix: Prinsip Dasar] Apa poin high-yield (pearl) tentang Extracellular Matrix: Prinsip Dasar? :: Collagen terutama menahan tarikan; proteoglycan/GAG terutama menahan kompresi karena mengikat air.
-- [Collagen Fibers] Apa korelasi klinis dari Collagen Fibers (Jaringan Dasar: Ikat, Tulang Rawan, Tulang)? :: Vitamin C diperlukan untuk hydroxylation residu proline dan lysine selama sintesis collagen. Kekurangan vitamin C melemahkan collagen dan menimbulkan scurvy. Kelainan sintesis/struktur collagen juga menjadi dasar sejumlah tipe Ehlers–Danlos syndrome.
-- [Dense Regular Connective Tissue] Apa clue praktikum untuk Dense Regular Connective Tissue? :: Pola paralel seragam + sedikit inti pipih merupakan clue utama tendon.
-- [Adipose Tissue] Apa clue praktikum untuk Adipose Tissue (Jaringan Dasar: Ikat, Tulang Rawan, Tulang)? :: White adipocyte = satu vakuola lipid besar; brown adipocyte = banyak droplet kecil, inti lebih sentral, jaringan lebih eosinophilic.
-- [Hyaline Cartilage] Apa clue praktikum untuk Hyaline Cartilage (Jaringan Dasar: Ikat, Tulang Rawan, Tulang)? :: Matrix glassy/homogen, chondrocytes dalam lacunae, sering terdapat isogenous groups.
-- [Elastic Cartilage] Apa clue praktikum untuk Elastic Cartilage (Jaringan Dasar: Ikat, Tulang Rawan, Tulang)? :: Jika chondrocytes dalam lacunae jelas tetapi matrix tampak penuh serabut gelap seperti “benang kusut”, pikirkan elastic cartilage.
-- [Perbandingan Tiga Cartilage] Apa jebakan yang sering muncul pada soal tentang Perbandingan Tiga Cartilage? :: Articular hyaline cartilage tidak memiliki perichondrium; fibrocartilage juga tidak memiliki perichondrium tetapi matrix-nya berbeda jelas.
-- [Sel Bone] Apa poin high-yield (pearl) tentang Sel Bone (Jaringan Dasar: Ikat, Tulang Rawan, Tulang)? :: Osteoblast builds; osteocyte maintains; osteoclast resorbs.
-- [Intramembranous Ossification] Apa poin high-yield (pearl) tentang Intramembranous Ossification (Jaringan Dasar: Ikat, Tulang Rawan, Tulang)? :: Intramembranous = mesenchyme langsung menjadi bone.
-- [Endochondral Ossification] Apa poin high-yield (pearl) tentang Endochondral Ossification (Jaringan Dasar: Ikat, Tulang Rawan, Tulang)? :: Endochondral = bone menggantikan cartilage model.
+- [Matriks dan serat] Apa saja tiga komponen utama penyusun jaringan ikat? :: Sel, serat, dan substansi dasar.
+- [Matriks dan serat] Mengapa substansi dasar mampu menahan beban tekanan? :: GAG bermuatan negatif mengikat banyak air.
+- [Matriks dan serat] Kolagen tipe apa yang dominan pada tendon dan tulang? :: Kolagen tipe I.
+- [Matriks dan serat] Kolagen tipe apa yang dominan pada tulang rawan? :: Kolagen tipe II.
+- [Matriks dan serat] Kolagen tipe apa yang menyusun serat retikuler? :: Kolagen tipe III.
+- [Matriks dan serat] Pewarnaan apa yang dipakai untuk melihat serat retikuler? :: Impregnasi perak.
+- [Sel] Sel apa pembentuk utama matriks jaringan ikat? :: Fibroblas.
+- [Sel] Bagaimana ciri inti sel plasma pada preparat? :: Eksentrik dengan kromatin pola roda pedati.
+- [Sel] Apa isi penting granula sel mast jaringan? :: Histamin dan heparin.
+- [Sel] Apa beda lemak putih dengan lemak cokelat? :: Putih satu vakuola; cokelat banyak vakuola dan mitokondria.
+- [Jaringan ikat] Jaringan ikat apa yang menyusun tendon manusia? :: Jaringan ikat padat teratur.
+- [Jaringan ikat] Jaringan ikat apa pada dermis retikuler kulit? :: Jaringan ikat padat tidak teratur.
+- [Tulang rawan] Apa beda pertumbuhan interstisial dengan pertumbuhan aposisional? :: Interstisial dari dalam; aposisional dari perikondrium.
+- [Tulang rawan] Bagaimana tulang rawan memperoleh pasokan nutrisinya sehari-hari? :: Difusi melalui matriks karena avaskular.
+- [Tulang rawan] Di mana tulang rawan elastis dapat ditemukan? :: Daun telinga, epiglotis, tuba auditiva.
+- [Tulang rawan] Tulang rawan mana yang tidak memiliki perikondrium? :: Fibrokartilago dan kartilago artikular.
+- [Tulang] Apa fungsi osteoblas, osteosit, dan osteoklas tulang? :: Membentuk, memelihara, dan meresorpsi.
+- [Tulang] Apa yang dimaksud dengan osteoid pada tulang? :: Matriks organik yang belum termineralisasi.
+- [Tulang] Apa beda kanal Havers dengan kanal Volkmann? :: Havers di pusat osteon; Volkmann melintang menghubungkannya.
+- [Tulang] Apa mineral utama yang membuat tulang keras? :: Hidroksiapatit.
+- [Tulang] Apa beda osifikasi intramembranosa dengan osifikasi endokondral? :: Intramembranosa langsung; endokondral memakai model kartilago.
+- [Tulang] Sebutkan urutan zona lempeng epifisis dari epifisis! :: Cadangan, proliferasi, hipertrofi, kalsifikasi, osifikasi.

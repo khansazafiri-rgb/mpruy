@@ -70,6 +70,10 @@ Contoh:
 
 **Prinsip terapi**: hentikan seizure DAN koreksi etiologi. Tidak setiap acute symptomatic seizure berarti pasien memiliki epilepsy.
 
+```visual
+{"jenis":"pohon","judul":"Kejang: diprovokasi atau tidak","simpul":{"p":{"tanya":"Ada penyebab akut (gula, natrium, infeksi, trauma, obat)?","opsi":[{"t":"Ya","ke":"a"},{"t":"Tidak","ke":"u"}]},"u":{"tanya":"Sudah dua kali atau lebih, atau risiko ulang tinggi?","opsi":[{"t":"Ya","ke":"e"},{"t":"Tidak","ke":"s"}]},"a":{"hasil":"Kejang simtomatik akut","alasan":"Obati penyebabnya","nada":"warn"},"e":{"hasil":"Epilepsi","alasan":"Pertimbangkan obat antikejang","nada":"bad"},"s":{"hasil":"Kejang tanpa provokasi pertama","alasan":"Evaluasi EEG dan pencitraan","nada":"info"}},"labelHasil":"Arti","mulai":"p"}
+```
+
 ## Unprovoked Seizure
 
 Tidak terdapat pencetus akut yang menjelaskan kejadian. Penyebab dapat bersifat genetik/fungsional atau berhubungan dengan lesi struktural kronik seperti ensefalomalasia, tumor, atau sequela stroke.
@@ -192,27 +196,6 @@ Urutan praktis:
 
 Current NICE juga menekankan individualisasi berdasarkan usia, jenis kelamin, seizure type, epilepsy syndrome, komorbid, reproductive safety, dan preferensi pasien.
 
-## Mekanisme ASM dan Pilihan High-Yield {highyield}
-
-### Mekanisme Kerja
-
-- **Voltage-gated Na+ channel**: phenytoin, carbamazepine, lamotrigine.
-- **Voltage-gated Ca2+ channel**: ethosuximide; gabapentin/pregabalin juga termasuk target Ca-related.
-- **SV2A**: levetiracetam.
-- **AMPA**: topiramate, perampanel.
-- **NMDA**: felbamate.
-- **GAT-1**: tiagabine.
-- **GABA transaminase**: vigabatrin.
-- **GABA-A**: benzodiazepine, barbiturate.
-- Update NICE 2025 — Pola Ujian
-- **Focal seizure**: lamotrigine atau levetiracetam sebagai first-line monotherapy.
-- **Generalized tonic-clonic**: lamotrigine, levetiracetam, atau sodium valproate; penggunaan valproate harus mengikuti pembatasan keselamatan reproduksi.
-- **Pure absence seizure**: ethosuximide first-line.
-- Beberapa sodium-channel agents seperti carbamazepine atau phenytoin dapat memperburuk absence/myoclonic seizure tertentu.
-- Jangan memilih ASM hanya berdasarkan “obat kejang apa saja”; pilih berdasarkan SEIZURE TYPE.
-
-![Pilihan Antiseizure Medication: Peta Cepat](https://lh3.googleusercontent.com/d/1J53w8GIfKSkDiX98SavRHPmtmduIUozg)
-
 ## Adverse Effects, Monitoring, dan Kapan Menghentikan ASM
 
 Adverse effects dapat muncul sejak hari sampai berbulan-bulan, termasuk:
@@ -255,6 +238,10 @@ Status epilepticus adalah emergency neurologis. Poin penting:
 - semakin lama seizure berlangsung, semakin sulit dihentikan;
 - tujuan terapi: stop seizure, cari etiologi, dan cegah komplikasi;
 - intervensi dimulai sejak sekitar menit ke-5.
+
+```visual
+{"jenis":"alur","judul":"Status epileptikus","langkah":[{"t":"Lima menit: mulai tangani","d":"ABC, oksigen, gula darah","nada":"bad"},{"t":"Benzodiazepin dosis penuh","nada":"warn"},{"t":"Ulangi sekali bila masih kejang","nada":"warn"},{"t":"Obat lini kedua intravena","d":"Levetiracetam, fenitoin, atau valproat","nada":"bad"},{"t":"Refrakter: anestesi dan ICU","nada":"bad"}]}
+```
 
 ## Update NICE NG217 — Convulsive Status Epilepticus
 
@@ -317,6 +304,10 @@ Jika seizure masih berlangsung ≥5 menit, perlakukan sebagai prolonged convulsi
 
 ![Kejang Demam: Simple vs Complex](https://lh3.googleusercontent.com/d/1IeA6jm5OtKbzjYIauhdVcmMaeUu5X3DE)
 
+```visual
+{"jenis":"banding","judul":"Kejang demam sederhana atau kompleks","panel":[{"judul":"Sederhana","nilai":["Umum","Kurang dari 15 menit","Tidak"],"nada":"good"},{"judul":"Kompleks","nilai":["Fokal","15 menit atau lebih","Ya"],"nada":"warn"}],"baris":["Bentuk","Lama","Berulang dalam 24 jam"]}
+```
+
 ## Cara Membaca Soal — Pattern Recognition
 
 Pola 1 — Provoked Seizure
@@ -358,6 +349,27 @@ Pola 9 — Complex Febrile Seizure
 Pola 10 — EEG Normal
 
 “Riwayat klinis sangat khas epilepsy tetapi interictal EEG normal.” → EEG normal tidak menyingkirkan epilepsy.
+
+## Mekanisme ASM dan Pilihan High-Yield {highyield}
+
+### Mekanisme Kerja
+
+- **Voltage-gated Na+ channel**: phenytoin, carbamazepine, lamotrigine.
+- **Voltage-gated Ca2+ channel**: ethosuximide; gabapentin/pregabalin juga termasuk target Ca-related.
+- **SV2A**: levetiracetam.
+- **AMPA**: topiramate, perampanel.
+- **NMDA**: felbamate.
+- **GAT-1**: tiagabine.
+- **GABA transaminase**: vigabatrin.
+- **GABA-A**: benzodiazepine, barbiturate.
+- Update NICE 2025 — Pola Ujian
+- **Focal seizure**: lamotrigine atau levetiracetam sebagai first-line monotherapy.
+- **Generalized tonic-clonic**: lamotrigine, levetiracetam, atau sodium valproate; penggunaan valproate harus mengikuti pembatasan keselamatan reproduksi.
+- **Pure absence seizure**: ethosuximide first-line.
+- Beberapa sodium-channel agents seperti carbamazepine atau phenytoin dapat memperburuk absence/myoclonic seizure tertentu.
+- Jangan memilih ASM hanya berdasarkan “obat kejang apa saja”; pilih berdasarkan SEIZURE TYPE.
+
+![Pilihan Antiseizure Medication: Peta Cepat](https://lh3.googleusercontent.com/d/1J53w8GIfKSkDiX98SavRHPmtmduIUozg)
 
 ## Jebakan Ujian yang Sering Terjadi {highyield}
 
@@ -424,73 +436,11 @@ Pola 10 — EEG Normal
 
 ## Flashcard {kartu}
 
-- [Provoked / Acute Symptomatic Seizure] Apa yang dimaksud dengan Prinsip terapi pada Provoked / Acute Symptomatic Seizure? :: Hentikan seizure DAN koreksi etiologi. Tidak setiap acute symptomatic seizure berarti pasien memiliki epilepsy.
-- [Kerangka ILAE 2017] Apa yang dimaksud dengan Generalized tonic-clonic pada Kerangka ILAE 2017? :: Kehilangan consciousness → fase tonik → fase klonik simetris → hipotonus/postictal sleep. Dapat disertai tongue biting, hypersalivation, dan urinary incontinence.
-- [Kerangka ILAE 2017] Apa yang dimaksud dengan Myoclonic seizure pada Kerangka ILAE 2017? :: Jerk sangat singkat; consciousness tidak selalu terganggu.
-- [Kerangka ILAE 2017] Apa yang dimaksud dengan Atonic seizure pada Kerangka ILAE 2017? :: Kehilangan tonus mendadak → drop attack atau kepala mendadak menunduk.
-- [Kerangka ILAE 2017] Apa yang dimaksud dengan Typical absence pada Kerangka ILAE 2017? :: Onset mendadak, staring/behavioral arrest, spike-wave sekitar 3 Hz. Atypical absence cenderung lebih gradual dan EEG lebih lambat/ireguler.
-- [Adverse Effects, Monitoring, dan Kapan Menghentikan ASM] Jelaskan Update NICE NG217 dalam konteks Adverse Effects, Monitoring, dan Kapan Menghentikan ASM. :: Setelah pasien seizure-free selama 2 tahun, lakukan PENILAIAN INDIVIDUAL terhadap risiko recurrence sebelum memutuskan penghentian. Bila diputuskan stop, kebanyakan ASM diturunkan bertahap selama setidaknya 3 bulan; benzodiazepine/barbiturate biasanya lebih lambat.
-- [Kejang Demam] Pada Kejang Demam, apa definisi standarnya (Epilepsi & Kejang (termasuk Kejang Demam))? :: Febrile seizure adalah seizure pada anak usia sekitar 6–60 bulan dengan demam ≥38°C tanpa bukti infeksi SSP, gangguan metabolik akut yang menjelaskan seizure, atau riwayat afebrile seizure/epilepsy.
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang perlu diketahui tentang Voltage-gated Ca2+ channel pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Ethosuximide; gabapentin/pregabalin juga termasuk target Ca-related
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang perlu diketahui tentang Focal seizure pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Lamotrigine atau levetiracetam sebagai first-line monotherapy
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang perlu diketahui tentang Generalized tonic-clonic pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Lamotrigine, levetiracetam, atau sodium valproate; penggunaan valproate harus mengikuti pembatasan keselamatan reproduksi
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang dimaksud dengan Aura pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Bagian dari focal seizure, bukan sekadar “gejala sebelum kejang” yang terpisah
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang dimaksud dengan Seizure ≥5 menit pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Emergency; jangan menunggu definisi historis 30 menit
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang dimaksud dengan Seizure pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Gejala sesaat akibat aktivitas neuronal abnormal berlebihan
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang dimaksud dengan Convulsion pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Manifestasi motorik; tidak semua seizure convulsive
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang perlu diingat tentang Provoked seizure pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Koreksi etiologi akut
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang perlu diingat tentang Unprovoked seizure berulang pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Pikirkan epilepsy
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang perlu diketahui tentang Typical absence pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Behavioral arrest singkat + 3-Hz spike-wave klasik
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang dimaksud dengan Myoclonic seizure pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Brief shock-like jerk
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang perlu diketahui tentang ILAE 2025 pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Focal, generalized, unknown, unclassified
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang dimaksud dengan Convulsive seizure ≥5 menit pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Status pathway/emergency treatment
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang dimaksud dengan Benzodiazepine pada Epilepsi & Kejang (termasuk Kejang Demam)? :: First-line convulsive status epilepticus
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Gagal 2 dosis benzodiazepine pada Epilepsi & Kejang (termasuk Kejang Demam)? :: IV levetiracetam/phenytoin/valproate sebagai second-line menurut NICE
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang dimaksud dengan Simple febrile seizure pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Generalized, <15 menit, sekali/24 jam, usia tipikal 6–60 bulan
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang dimaksud dengan Complex febrile seizure pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Focal ATAU ≥15 menit ATAU recurrent within 24 h
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Provoked seizure: ada pencetus akut pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Hentikan seizure + koreksi penyebab
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Apa yang perlu diketahui tentang Epilepsy pada Epilepsi & Kejang (termasuk Kejang Demam)? :: Predisposisi unprovoked seizure; ≥2 unprovoked >24 jam adalah pola operasional klasik
-- [Epilepsi & Kejang (termasuk Kejang Demam)] Jelaskan: Klasifikasi ILAE 2017 diperbarui pada 2025 menjadi empat kelas pada Epilepsi & Kejang (termasuk Kejang Demam). :: Focal, generalized, unknown, unclassified
-- [Epilepsy] Sebutkan definisi operasional pada Epilepsy (Epilepsi & Kejang (termasuk Kejang Demam)). :: • ≥2 unprovoked seizures dengan jarak >24 jam; ATAU
-  • 1 unprovoked seizure dengan risiko kekambuhan tinggi, sekitar ≥60% dalam 10 tahun
-- [Dasar Neurofisiologi Kejang] Sebutkan hal-hal penting tentang Keseimbangan antara sistem eksitatorik dan inhibitorik pada Dasar Neurofisiologi Kejang. :: • Glutamat = neurotransmitter eksitatorik utama, bekerja antara lain melalui reseptor NMDA dan non-NMDA
-  • GABA = neurotransmitter inhibitorik utama, termasuk melalui reseptor GABA-A dan GABA-B
-  • Elektrolit penting untuk eksitabilitas neuron mencakup Na+, Ca2+, K+, Mg2+, dan Cl−
-- [Unprovoked Seizure] Sebutkan hal-hal penting tentang Risiko recurrence lebih tinggi bila terdapat pada Unprovoked Seizure (Epilepsi & Kejang (termasuk Kejang Demam)). :: • Defisit neurologis
-  • MRI abnormal
-  • EEG dengan epileptiform activity
-- [Update ILAE 2025] Sebutkan ILAE 2025 mempertahankan empat kelas utama pada Update ILAE 2025. :: • Focal
-  • Generalized
-  • Unknown — whether focal or generalized
-  • Unclassified
-- [Update ILAE 2025] Sebutkan perubahan high-yield dari 2017 pada Update ILAE 2025. :: • Kata “onset” dihapus dari nama empat kelas utama
-  • “consciousness” menggantikan “awareness” sebagai classifier
-  • Motor vs non-motor diganti menjadi observable vs non-observable manifestations
-  • Semiologi dapat dideskripsikan secara kronologis
-  • Epileptic negative myoclonus diakui sebagai seizure type
-- [EEG, Imaging, dan Evaluasi Pasien] Sebutkan hal-hal penting tentang EEG membantu pada EEG, Imaging, dan Evaluasi Pasien (Epilepsi & Kejang (termasuk Kejang Demam)). :: • Mendeteksi epileptiform activity
-  • Menentukan pola focal atau generalized
-  • Membantu klasifikasi epilepsy/syndrome
-  • Mendukung pemilihan terapi
-- [Prinsip “Start Low — Go Slow”] Sebutkan urutan atau langkah pada Prinsip “Start Low — Go Slow”? :: • Usahakan monotherapy
-  • Bila first-line monotherapy gagal, review diagnosis, adherence, seizure type, dan dosis
-  • Lakukan substitusi ke monotherapy lain secara bertahap
-  • Bila monotherapy tetap gagal, pertimbangkan add-on therapy
-  • Hindari menghentikan ASM mendadak karena dapat memicu seizure/status
-- [Adverse Effects, Monitoring, dan Kapan Menghentikan ASM] Sebutkan hal-hal penting tentang Monitoring pada Adverse Effects, Monitoring, dan Kapan Menghentikan ASM (Epilepsi & Kejang (termasuk Kejang Demam)). :: • Adherence
-  • Anamnesis dan pemeriksaan fisik sesuai adverse effects
-  • Pemeriksaan laboratorium bila relevan
-  • Evaluasi seizure control
-  • EEG pada indikasi tertentu
-- [Status Epilepticus] Sebutkan poin penting pada Status Epilepticus (Epilepsi & Kejang (termasuk Kejang Demam)). :: • Semakin lama seizure berlangsung, semakin sulit dihentikan
-  • Tujuan terapi: stop seizure, cari etiologi, dan cegah komplikasi
-  • Intervensi dimulai sejak sekitar menit ke-5
-- [Update NICE NG217 — Convulsive Status Epilepticus] Sebutkan urutan atau langkah pada Update NICE NG217 — Convulsive Status Epilepticus? :: • ABC
-  • Monitor oxygenation dan hemodynamics
-  • Cek glukosa dan koreksi hipoglikemia
-  • Identifikasi penyebab khusus seperti eclampsia atau alcohol withdrawal
-  • Cek adherence ASM pada pasien epilepsy
-- [Unprovoked Seizure] Apa poin high-yield (pearl) tentang Unprovoked Seizure (Epilepsi & Kejang (termasuk Kejang Demam))? :: “Hipoglikemia berat lalu generalized convulsion” → pikirkan provoked seizure dan koreksi glukosa. “Dua seizure tanpa pencetus, terpisah 3 bulan” → memenuhi pola operasional epilepsy.
-- [Kerangka ILAE 2017] Apa poin high-yield (pearl) tentang Kerangka ILAE 2017? :: Focal seizure; generalized tonic-clonic seizure; tonic seizure; clonic seizure; myoclonic seizure; atonic seizure; typical absence; atypical absence.
-- [EEG, Imaging, dan Evaluasi Pasien] Apa poin high-yield (pearl) tentang EEG, Imaging, dan Evaluasi Pasien? :: EEG NORMAL TIDAK MENYINGKIRKAN EPILEPSY.
-- [Terapi Nonfarmakologis dan Drug-Resistant Epilepsy] Apa poin high-yield (pearl) tentang Terapi Nonfarmakologis dan Drug-Resistant Epilepsy? :: Epilepsy surgery — terutama pada focal drug-resistant epilepsy tertentu seperti mesial temporal lobe epilepsy; vagus nerve stimulation; ketogenic diet, terutama pada epilepsy anak yang sulit dikontrol.
+- [Obat] Obat antiepilepsi apa yang bekerja pada protein SV2A? :: Levetirasetam.
+- [Obat] Sebutkan obat yang bekerja pada kanal natrium neuron. :: Fenitoin, karbamazepin, lamotrigin.
+- [Obat] Obat apa yang khas untuk kejang jenis absans? :: Etosuksimid atau valproat.
+- [Obat] Obat apa lini pertama menghentikan kejang yang berlangsung? :: Benzodiazepin.
+- [Obat] Mengapa valproat dihindari pada perempuan usia subur itu? :: Teratogenik.
+- [Klinis] Berapa lama kejang disebut sebagai status epileptikus? :: Lima menit atau lebih.
+- [Klinis] Sebutkan ciri dari kejang demam yang tergolong sederhana. :: Umum, kurang dari 15 menit, sekali sehari.
+- [Klinis] Apa definisi dasar penyakit epilepsi pada seorang pasien? :: Kecenderungan bangkitan berulang tanpa provokasi.

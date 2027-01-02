@@ -511,34 +511,6 @@ Manifestasi klasik tanpa terapi:
 > [!warning] Jebakan soal
 > BH4 juga dibutuhkan pada beberapa reaksi hydroxylase lain.
 
-## Tyrosine Metabolism — High-Yield Disorders {highyield}
-
-Tyrosine merupakan prekursor untuk:
-
-- catecholamines;
-- melanin;
-- thyroid hormones.
-
-### 1. Alkaptonuria
-
-- Defek: homogentisate oxidase.
-- Akibat homogentisic acid menumpuk.
-
-Ciri:
-
-- urine menghitam setelah berdiri/teroksidasi;
-- ochronosis;
-- arthritis degeneratif.
-
-### 2. Albinism
-
-- Gangguan sintesis melanin, klasiknya dapat melibatkan tyrosinase.
-
-### 3. Tyrosinemia type I
-
-- Defek: fumarylacetoacetate hydrolase.
-- Dapat menyebabkan severe liver disease dan renal tubular dysfunction.
-
 ## Homocystinuria
 
 Salah satu bentuk klasik disebabkan defisiensi cystathionine β-synthase.
@@ -631,6 +603,56 @@ Namun:
 - ALT/AST adalah marker injury, bukan ukuran langsung fungsi sintetik hati;
 - albumin dan PT/INR lebih berkaitan dengan fungsi sintetik hati.
 
+## Alur yang Harus Dihafal
+
+**Nitrogen disposal**: Amino acid → transaminasi → glutamate → NH4+ → CPS I → carbamoyl phosphate → citrulline → argininosuccinate → arginine → urea + ornithine.
+
+Urea cycle enzymes:
+
+1. CPS I
+2. OTC
+3. Argininosuccinate synthetase
+4. Argininosuccinate lyase
+5. Arginase
+
+**Carbon flow**: Amino acid carbon skeleton → pyruvate / acetyl-CoA / TCA intermediates → ATP, glucose, ketone bodies, atau lipid sesuai jalur dan keadaan metabolik.
+
+```visual
+{"jenis":"alur","judul":"Siklus urea","langkah":[{"t":"NH3 dan CO2 menjadi karbamoil fosfat","d":"Di mitokondria, CPS I","nada":"bad"},{"t":"Bergabung dengan ornitin: sitrulin","nada":"info"},{"t":"Sitrulin dan aspartat: argininosuksinat","nada":"info"},{"t":"Menjadi arginin dan fumarat","nada":"warn"},{"t":"Arginin dipecah: urea dan ornitin","nada":"good"}]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Kelainan metabolisme asam amino","pasangan":[{"a":"Fenilketonuria","b":"Fenilalanin hidroksilase"},{"a":"Maple syrup urine disease","b":"Asam amino rantai cabang"},{"a":"Alkaptonuria","b":"Homogentisat oksidase"},{"a":"Homosistinuria","b":"Sistationin beta sintase"}]}
+```
+
+## Tyrosine Metabolism — High-Yield Disorders {highyield}
+
+Tyrosine merupakan prekursor untuk:
+
+- catecholamines;
+- melanin;
+- thyroid hormones.
+
+### 1. Alkaptonuria
+
+- Defek: homogentisate oxidase.
+- Akibat homogentisic acid menumpuk.
+
+Ciri:
+
+- urine menghitam setelah berdiri/teroksidasi;
+- ochronosis;
+- arthritis degeneratif.
+
+### 2. Albinism
+
+- Gangguan sintesis melanin, klasiknya dapat melibatkan tyrosinase.
+
+### 3. Tyrosinemia type I
+
+- Defek: fumarylacetoacetate hydrolase.
+- Dapat menyebabkan severe liver disease dan renal tubular dysfunction.
+
 ## High-Yield & Jebakan Soal {highyield}
 
 - Transaminase memakai vitamin B6 / PLP.
@@ -654,20 +676,6 @@ Namun:
 - Alkaptonuria = homogentisate oxidase deficiency.
 - Tryptophan dapat menjadi niacin.
 
-## Alur yang Harus Dihafal
-
-**Nitrogen disposal**: Amino acid → transaminasi → glutamate → NH4+ → CPS I → carbamoyl phosphate → citrulline → argininosuccinate → arginine → urea + ornithine.
-
-Urea cycle enzymes:
-
-1. CPS I
-2. OTC
-3. Argininosuccinate synthetase
-4. Argininosuccinate lyase
-5. Arginase
-
-**Carbon flow**: Amino acid carbon skeleton → pyruvate / acetyl-CoA / TCA intermediates → ATP, glucose, ketone bodies, atau lipid sesuai jalur dan keadaan metabolik.
-
 ## Ringkasan 30 Detik {highyield}
 
 Asam amino tidak mempunyai tempat penyimpanan khusus. Nitrogennya dikumpulkan terutama pada glutamate melalui transaminasi yang memerlukan PLP/B6. Glutamate dapat melepaskan NH4+ melalui glutamate dehydrogenase, sedangkan glutamine dan alanine mengangkut nitrogen secara lebih aman.
@@ -678,91 +686,12 @@ OTC deficiency menyebabkan hyperammonemia dengan ↑ orotic acid. Leucine dan ly
 
 ## Flashcard {kartu}
 
-- [Gambaran Besar] Pada Metabolisme Asam Amino & Siklus Urea, apa konsep intinya? :: Asam amino → nitrogen + carbon skeleton.
-- [Transaminasi] Pada Transaminasi, apa reaksi umumnya (Metabolisme Asam Amino & Siklus Urea)? :: Amino acid + α-ketoglutarate ↔ α-keto acid + glutamate
-- [Transaminasi] Pada Transaminasi, apa enzimnya (Metabolisme Asam Amino & Siklus Urea)? :: Aminotransferase / transaminase.
-- [Transaminasi] Pada Transaminasi, apa kofaktor pentingnya (Metabolisme Asam Amino & Siklus Urea)? :: Pyridoxal phosphate (PLP), turunan vitamin B6.
-- [Oxidative Deamination] Pada Oxidative Deamination, apa lokasi utamanya (Metabolisme Asam Amino & Siklus Urea)? :: Mitochondrial matrix, terutama di hati.
-- [Oxidative Deamination] Pada Oxidative Deamination, apa enzimnya (Metabolisme Asam Amino & Siklus Urea)? :: Glutamate dehydrogenase.
-- [Glutamine sebagai Pembawa Nitrogen] Apa yang dimaksud dengan Glutamine synthetase pada Glutamine sebagai Pembawa Nitrogen? :: Glutamate + NH4+ + ATP → glutamine
-- [Langkah 1 — Pembentukan Carbamoyl Phosphate] Pada Langkah 1 — Pembentukan Carbamoyl Phosphate, apa enzimnya? :: Carbamoyl phosphate synthetase I / CPS I.
-- [Langkah 1 — Pembentukan Carbamoyl Phosphate] Pada Langkah 1 — Pembentukan Carbamoyl Phosphate, apa lokasinya? :: Mitochondrial matrix.
-- [Langkah 1 — Pembentukan Carbamoyl Phosphate] Apa yang dimaksud dengan Aktivator wajib pada Langkah 1 — Pembentukan Carbamoyl Phosphate? :: N-acetylglutamate / NAG.
-- [N-Acetylglutamate / NAG] Apa yang dimaksud dengan Makna fisiologis pada N-Acetylglutamate / NAG? :: Saat breakdown asam amino meningkat, arginine meningkat → NAG meningkat → CPS I aktif → urea cycle meningkat.
-- [Langkah 2 — Ornithine → Citrulline] Pada Langkah 2 — Ornithine → Citrulline, apa enzimnya? :: Ornithine transcarbamylase / OTC.
-- [Langkah 3 — Citrulline → Argininosuccinate] Pada Langkah 3 — Citrulline → Argininosuccinate, apa enzimnya? :: Argininosuccinate synthetase.
-- [Langkah 5 — Arginine → Ornithine + Urea] Pada Langkah 5 — Arginine → Ornithine + Urea, apa lokasinya? :: Cytosol hepatocyte.
-- [OTC Deficiency] Pada OTC Deficiency, apa pewarisannya (Metabolisme Asam Amino & Siklus Urea)? :: X-linked recessive.
-- [CPS I Deficiency] Apa yang dimaksud dengan Perbandingan cepat pada CPS I Deficiency? :: OTC deficiency → ↑ orotic acid.
-- [Citrullinemia] Apa yang dimaksud dengan Defek pada Citrullinemia (Metabolisme Asam Amino & Siklus Urea)? :: Argininosuccinate synthetase. → citrulline meningkat.
-- [Argininosuccinic aciduria] Apa yang dimaksud dengan Defek pada Argininosuccinic aciduria (Metabolisme Asam Amino & Siklus Urea)? :: Argininosuccinate lyase. → argininosuccinate meningkat.
-- [Argininemia] Apa yang dimaksud dengan Defek pada Argininemia (Metabolisme Asam Amino & Siklus Urea)? :: Arginase. → arginine meningkat.
-- [Maple Syrup Urine Disease / MSUD] Apa yang dimaksud dengan Defek pada Maple Syrup Urine Disease / MSUD? :: Branched-chain α-ketoacid dehydrogenase.
-- [Phenylketonuria / PKU] Apa yang dimaksud dengan Normal pada Phenylketonuria / PKU? :: Phenylalanine → tyrosine
-- [Phenylketonuria / PKU] Pada Phenylketonuria / PKU, apa enzimnya (Metabolisme Asam Amino & Siklus Urea)? :: Phenylalanine hydroxylase.
-- [Phenylketonuria / PKU] Pada Phenylketonuria / PKU, apa kofaktornya (Metabolisme Asam Amino & Siklus Urea)? :: Tetrahydrobiopterin / BH4.
-- [Homocystinuria] Jelaskan Banding dengan Marfan dalam konteks Homocystinuria (Metabolisme Asam Amino & Siklus Urea). :: Homocystinuria → thrombosis + intellectual disability dapat menonjol.
-- [Aspartate dalam Urea Cycle] Jelaskan Aspartate dibentuk melalui transaminasi dalam konteks Aspartate dalam Urea Cycle. :: Oxaloacetate + glutamate ↔ aspartate + α-ketoglutarate
-- [Alur yang Harus Dihafal] Apa yang dimaksud dengan Nitrogen disposal pada Alur yang Harus Dihafal? :: Amino acid → transaminasi → glutamate → NH4+ → CPS I → carbamoyl phosphate → citrulline → argininosuccinate → arginine → urea + ornithine.
-- [Metabolisme Asam Amino & Siklus Urea] Apa yang dimaksud dengan Glutamate pada Metabolisme Asam Amino & Siklus Urea? :: Collector utama gugus amino
-- [Metabolisme Asam Amino & Siklus Urea] Apa yang dimaksud dengan Glutamine dan alanine pada Metabolisme Asam Amino & Siklus Urea? :: Bentuk penting transport nitrogen
-- [Metabolisme Asam Amino & Siklus Urea] Apa yang dimaksud dengan CPS I pada Metabolisme Asam Amino & Siklus Urea? :: Rate-limiting enzyme urea cycle
-- [Metabolisme Asam Amino & Siklus Urea] Apa yang dimaksud dengan OTC deficiency pada Metabolisme Asam Amino & Siklus Urea? :: X-linked + hyperammonemia + ↑ orotic acid
-- [Metabolisme Asam Amino & Siklus Urea] Apa yang dimaksud dengan CPS I deficiency pada Metabolisme Asam Amino & Siklus Urea? :: Hyperammonemia tanpa peningkatan orotic acid bermakna
-- [Metabolisme Asam Amino & Siklus Urea] Apa yang dimaksud dengan Leucine dan lysine pada Metabolisme Asam Amino & Siklus Urea? :: Only ketogenic amino acids
-- [Metabolisme Asam Amino & Siklus Urea] Apa yang dimaksud dengan BCAA pada Metabolisme Asam Amino & Siklus Urea? :: Leucine, isoleucine, valine
-- [Metabolisme Asam Amino & Siklus Urea] Apa yang dimaksud dengan MSUD pada Metabolisme Asam Amino & Siklus Urea? :: BCKD deficiency
-- [Metabolisme Asam Amino & Siklus Urea] Apa yang dimaksud dengan PKU pada Metabolisme Asam Amino & Siklus Urea? :: Phenylalanine hydroxylase/BH4 pathway; tyrosine menjadi conditionally essential
-- [Metabolisme Asam Amino & Siklus Urea] Apa yang dimaksud dengan Homocystinuria klasik pada Metabolisme Asam Amino & Siklus Urea? :: Cystathionine β-synthase deficiency; thrombosis high-yield
-- [Metabolisme Asam Amino & Siklus Urea] Apa yang dimaksud dengan Alkaptonuria pada Metabolisme Asam Amino & Siklus Urea? :: Homogentisate oxidase deficiency
-- [Asam Amino Esensial dan Non-Esensial] Sebutkan asam amino esensial klasik pada Asam Amino Esensial dan Non-Esensial. :: • Histidine
-  • Isoleucine
-  • Leucine
-  • Lysine
-  • Methionine
-  • Phenylalanine
-  • Threonine
-  • Tryptophan
-  • Valine
-- [Oxidative Deamination] Sebutkan regulasi umum pada Oxidative Deamination (Metabolisme Asam Amino & Siklus Urea). :: • ADP/GDP mengaktifkan → sinyal energi rendah
-  • ATP/GTP menghambat → sinyal energi tinggi
-- [Transdeamination] Sebutkan banyak asam amino membuang nitrogen melalui kombinasi dua langkah pada Transdeamination (Metabolisme Asam Amino & Siklus Urea). :: • Transaminasi → glutamate
-  • Oxidative deamination glutamate → NH4+
-- [Glutamine sebagai Pembawa Nitrogen] Sebutkan fungsi penting glutamine pada Glutamine sebagai Pembawa Nitrogen. :: • Transport nitrogen yang relatif aman
-  • Bahan bakar penting bagi enterocyte dan beberapa sel imun
-  • Sumber nitrogen untuk sintesis nukleotida
-  • Pada ginjal membantu pembuangan NH4+ dalam regulasi asam-basa
-- [Glucose–Alanine Cycle] Sebutkan fungsi glucose–alanine cycle (Metabolisme Asam Amino & Siklus Urea). :: • Mengangkut nitrogen dari otot ke hati
-  • Membawa carbon skeleton dalam bentuk alanine
-  • Membantu mempertahankan glucose selama puasa atau aktivitas
-- [Glucogenic vs Ketogenic Amino Acids] Sebutkan hal-hal penting tentang Glucogenic sekaligus ketogenic pada Glucogenic vs Ketogenic Amino Acids. :: • Isoleucine
-  • Phenylalanine
-  • Threonine
-  • Tryptophan
-  • Tyrosine
-- [Regulasi Urea Cycle] Sebutkan regulasi jangka lebih lama pada Regulasi Urea Cycle. :: • Aktivitas/ekspresi enzim urea cycle meningkat saat diet tinggi protein
-  • Meningkat pada keadaan katabolik atau puasa berkepanjangan karena breakdown asam amino bertambah
-- [OTC Deficiency] Sebutkan temuan klasik pada OTC Deficiency (Metabolisme Asam Amino & Siklus Urea). :: • Hyperammonemia
-  • Orotic acid urine meningkat
-  • BUN rendah
-  • Tidak ada megaloblastic anemia akibat masalah ini
-- [Branched-Chain Amino Acids] Sebutkan hal-hal penting tentang Branched-chain amino acids / BCAA. :: • Leucine
-  • Isoleucine
-  • Valine
-- [Branched-Chain Amino Acids] Sebutkan urutan atau langkah pada Branched-Chain Amino Acids? :: • Transaminasi
-  • Oxidative decarboxylation oleh branched-chain α-ketoacid dehydrogenase / BCKD
-- [Maple Syrup Urine Disease / MSUD] Sebutkan gambaran klasik pada Maple Syrup Urine Disease / MSUD. :: • Poor feeding
-  • Vomiting
-  • Neurologic deterioration
-  • Urine berbau manis seperti maple syrup/burnt sugar
-- [Phenylketonuria / PKU] Sebutkan manifestasi klasik tanpa terapi pada Phenylketonuria / PKU. :: • Developmental delay/intellectual disability
-  • Seizures
-  • Musty/mousy odor
-  • Hypopigmentation akibat berkurangnya precursor tyrosine untuk melanin
-- [Amino Acid Pool] Apa jebakan yang sering muncul pada soal tentang Amino Acid Pool? :: Tidak ada “gudang asam amino” khusus seperti glycogen atau triglyceride.
-- [Transaminasi] Apa poin high-yield (pearl) tentang Transaminasi (Metabolisme Asam Amino & Siklus Urea)? :: Vitamin B6 sangat penting pada reaksi transaminasi.
-- [AST / aspartate aminotransferase] Apa jebakan yang sering muncul pada soal tentang AST / aspartate aminotransferase? :: ALT dan AST membutuhkan PLP / vitamin B6.
-- [Glucogenic vs Ketogenic Amino Acids] Apa jebakan yang sering muncul pada soal tentang Glucogenic vs Ketogenic Amino Acids? :: Leucine dan lysine adalah dua asam amino yang ONLY ketogenic.
-- [OTC Deficiency] Apa jebakan yang sering muncul pada soal tentang OTC Deficiency (Metabolisme Asam Amino & Siklus Urea)? :: OTC deficiency = hyperammonemia + ↑ orotic acid.
-- [Maple Syrup Urine Disease / MSUD] Apa jebakan yang sering muncul pada soal tentang Maple Syrup Urine Disease / MSUD? :: MSUD terkait BCAA: leucine, isoleucine, valine.
-- [Phenylketonuria / PKU] Apa jebakan yang sering muncul pada soal tentang Phenylketonuria / PKU? :: BH4 juga dibutuhkan pada beberapa reaksi hydroxylase lain.
+- [Nitrogen dan urea] Di organ mana siklus urea terutama berlangsung itu? :: Hati.
+- [Nitrogen dan urea] Enzim apa pengatur utama di awal siklus urea? :: Karbamoil fosfat sintetase I.
+- [Nitrogen dan urea] Senyawa apa yang menumpuk bila siklus urea terganggu? :: Amonia.
+- [Nitrogen dan urea] Reaksi apa memindahkan gugus amino antar asam amino? :: Transaminasi (perlu vitamin B6).
+- [Gangguan bawaan] Enzim apa yang kurang pada penyakit fenilketonuria klasik? :: Fenilalanin hidroksilase.
+- [Gangguan bawaan] Enzim apa yang kurang pada penyakit alkaptonuria itu? :: Homogentisat oksidase.
+- [Gangguan bawaan] Sebutkan ciri khas yang ditemukan pada pasien alkaptonuria. :: Urine menghitam, okronosis, artritis.
+- [Gangguan bawaan] Enzim apa kurang pada tirosinemia tipe satu itu? :: Fumarilasetoasetat hidrolase.
+- [Gangguan bawaan] Gangguan sintesis pigmen apa terjadi pada penyakit albinisme? :: Melanin, terkait tirosinase.

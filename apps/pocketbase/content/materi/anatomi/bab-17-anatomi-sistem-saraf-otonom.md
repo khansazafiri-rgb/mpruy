@@ -27,6 +27,8 @@ Berbeda dengan motor somatik yang biasanya menggunakan satu neuron dari CNS ke s
 
 **Sympathetic division bersifat thoracolumbar**: preganglionic cell bodies terutama berada di intermediolateral cell column T1–L2. Parasympathetic division bersifat craniosacral: preganglionic fibers berasal dari brainstem melalui CN III, VII, IX, X dan dari sacral spinal cord S2–S4.
 
+![Truncus sympathicus dan pleksus otonom dari kepala sampai pelvis.](https://upload.wikimedia.org/wikipedia/commons/7/77/Gray838.png "Gray838, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Sympathetic Division: Thoracolumbar Outflow
 
 ![Sympathetic chain, preganglionic/postganglionic fibers, dan distribution ke target.](https://lh3.googleusercontent.com/d/1zlXCI7doFgNV3gbKyyogdqrQwMKbvKFW "OpenStax College, CC BY 3.0, via Wikimedia Commons")
@@ -54,7 +56,12 @@ Sympathetic trunk memungkinkan thoracolumbar outflow mendistribusikan serabut ke
 > [!klinis] Clinical anchor
 > Gangguan sympathetic pathway ke kepala dapat menyebabkan Horner syndrome: ptosis ringan, miosis, dan anhidrosis ipsilateral; enophthalmos tampak semu dapat menyertai.
 
+![Truncus sympathicus abdomen, ganglion prevertebral, dan nervi splanchnici.](https://upload.wikimedia.org/wikipedia/commons/2/2d/Gray847.png "Gray847, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## White dan Gray Rami Communicantes
+
+![Pembentukan spinal nerve dari dorsal dan ventral roots serta pembagian rami.](https://lh3.googleusercontent.com/d/1uvGRMhzgoKCt-BRHyLbQw75DP5fLqm7_ "Mysid/Tristanb, CC BY-SA 3.0 via Wikimedia Commons")
+
 
 White ramus membawa myelinated preganglionic sympathetic fibers dari spinal nerve ke sympathetic trunk. Ia juga dapat membawa visceral afferent fibers yang kembali menuju spinal cord.
 
@@ -149,6 +156,8 @@ Superior mesenteric plexus mengikuti SMA dan menyuplai midgut. Inferior mesenter
 
 Renal plexus menerima sympathetic fibers dari thoracic/lumbar splanchnics dan parasympathetic contribution melalui vagal pathways.
 
+![Pleksus coeliacus dan cabangnya.](https://upload.wikimedia.org/wikipedia/commons/6/63/Gray848.png "Gray848, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Superior dan Inferior Hypogastric Plexuses
 
 Superior hypogastric plexus terletak anterior terhadap lower lumbar vertebrae dan sacral promontory, inferior to aortic bifurcation. Ia terutama membawa sympathetic fibers dan visceral afferents menuju pelvis melalui right dan left hypogastric nerves.
@@ -156,6 +165,8 @@ Superior hypogastric plexus terletak anterior terhadap lower lumbar vertebrae da
 Hypogastric nerves turun ke pelvis dan bergabung dengan pelvic splanchnic nerves serta sacral sympathetic contributions membentuk inferior hypogastric plexuses.
 
 Inferior hypogastric plexus kemudian mendistribusikan fibers ke organ-specific plexuses seperti vesical, rectal, prostatic, uterovaginal, dan cavernous plexuses.
+
+![Truncus sympathicus lumbal dan pleksus menuju pelvis.](https://upload.wikimedia.org/wikipedia/commons/3/3e/Gray849.png "Gray849, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Enteric Nervous System
 
@@ -208,6 +219,8 @@ Horner syndrome terjadi bila sympathetic pathway ini terputus pada level central
 
 Pupillary pathways sering menjadi contoh paling mudah untuk memahami perbedaan sympathetic dan parasympathetic anatomy.
 
+![Saraf di orbita, termasuk ganglion ciliare.](https://upload.wikimedia.org/wikipedia/commons/6/69/Gray776.png "Gray776, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Autonomic Supply pada Bladder
 
 Parasympathetic pelvic splanchnic fibers S2–S4 merangsang detrusor contraction dan membantu relaxation internal urethral sphincter region saat voiding.
@@ -250,6 +263,41 @@ Refleks otonom melibatkan:
 **Contoh**: baroreceptor reflex, pupillary light reflex, micturition reflex, dan gastrointestinal reflexes.
 
 Untuk anatomi, fokuskan pada lokasi receptor, afferent nerve, central level, efferent division, dan ganglion/plexus terkait.
+
+## Neurotransmiter dan Reseptor Otonom
+
+- **Semua neuron preganglionik** (simpatis dan parasimpatis) melepaskan **asetilkolin** ke reseptor **nikotinik** di ganglion.
+- **Postganglionik parasimpatis**: asetilkolin ke reseptor **muskarinik** organ.
+- **Postganglionik simpatis**: umumnya **norepinefrin** ke reseptor adrenergik.
+- Pengecualian utama: **kelenjar keringat ekrin**, dipersarafi simpatis tetapi memakai **asetilkolin** (reseptor muskarinik).
+
+```visual
+{"jenis":"pasangan","judul":"Neurotransmiter dan reseptor","pasangan":[{"a":"Preganglion semua","b":"Asetilkolin pada reseptor nikotinik"},{"a":"Postganglion parasimpatis","b":"Asetilkolin pada reseptor muskarinik"},{"a":"Postganglion simpatis umumnya","b":"Norepinefrin pada reseptor adrenergik"},{"a":"Kelenjar keringat","b":"Asetilkolin walau serabutnya simpatis"}]}
+```
+
+## Efek Simpatis dan Parasimpatis per Organ
+
+- **Pupil**: simpatis midriasis (dilator pupillae); parasimpatis miosis (sphincter pupillae).
+- **M. ciliaris**: kontraksi (parasimpatis) untuk melihat dekat; relaksasi untuk melihat jauh.
+- **Jantung**: simpatis menaikkan frekuensi dan kontraktilitas; vagus menurunkan frekuensi.
+- **Bronkus**: simpatis bronkodilatasi; parasimpatis bronkokonstriksi dan sekresi naik.
+- **Saluran cerna**: parasimpatis menaikkan peristaltik dan sekresi; simpatis menurunkannya, termasuk sekresi pankreas.
+- **Kandung kemih**: parasimpatis mengontraksikan detrusor; simpatis merelaksasi detrusor dan mengencangkan sphincter interna.
+- **Kulit**: simpatis vasokonstriksi, berkeringat, merinding (arrector pili).
+- **Metabolisme**: simpatis memobilisasi energi.
+
+```visual
+{"jenis":"banding","judul":"Simpatis dan parasimpatis","panel":[{"judul":"Simpatis","nilai":["Melebar","Lebih cepat","Melebar","Melambat","Menahan"],"sub":"torakolumbal","nada":"bad"},{"judul":"Parasimpatis","nilai":["Mengecil","Lebih lambat","Menyempit","Aktif","Berkontraksi"],"sub":"kraniosakral","nada":"good"}],"baris":["Pupil","Jantung","Bronkus","Usus","Kandung kemih"]}
+```
+
+## Detail Jalur yang Sering Ditanyakan
+
+- **Ganglion kepala**: ciliare (III), pterygopalatinum (VII, untuk air mata), submandibulare (VII lewat **chorda tympani**), oticum (IX; serabut postganglionik menumpang **n. auriculotemporalis** ke parotis).
+- **Nuklei**: salivatorius **superior** (VII), salivatorius **inferior** (IX).
+- **Ganglion prevertebral**: coeliacum (foregut), mesentericum superius (midgut), mesentericum inferius (hindgut).
+- **Ganglion terminal atau intramural**: ganglion parasimpatis di dekat atau di dalam dinding organ.
+- **Panjang serabut**: simpatis preganglionik pendek, postganglionik panjang; parasimpatis kebalikannya.
+- Serabut **aferen viseral** ikut menumpang saraf splanchnicus, tetapi secara definisi bukan bagian eferen otonom. Nyeri organ abdomen di atas pertengahan kolon sigmoid mengikuti jalur **simpatis** ke ganglion sensorik torakolumbal.
 
 ## Clinical Localization High-Yield {highyield}
 
@@ -308,38 +356,23 @@ Jika melihat parasympathetic pathway:
 
 ## Flashcard {kartu}
 
-- [Peta Besar Sistem Saraf Otonom] Apa yang dimaksud dengan Preganglionic neuron pada Anatomi Sistem Saraf Otonom? :: Cell body di CNS; axon menuju autonomic ganglion.
-- [Peta Besar Sistem Saraf Otonom] Apa yang dimaksud dengan Postganglionic neuron pada Anatomi Sistem Saraf Otonom? :: Cell body di ganglion; axon menuju organ efektor.
-- [Peta Besar Sistem Saraf Otonom] Jelaskan Sympathetic division bersifat thoracolumbar dalam konteks Anatomi Sistem Saraf Otonom. :: Preganglionic cell bodies terutama berada di intermediolateral cell column T1–L2. Parasympathetic division bersifat craniosacral: preganglionic fibers berasal dari brainstem melalui CN III, VII, IX, X dan dari sacral spinal cord S2–S4.
-- [Thoracic Splanchnic Nerves dan Prevertebral Ganglia] Jelaskan Greater splanchnic nerve dalam konteks Thoracic Splanchnic Nerves dan Prevertebral Ganglia. :: Terutama T5–T9 → dominan menuju celiac ganglia.
-- [Thoracic Splanchnic Nerves dan Prevertebral Ganglia] Jelaskan Lesser splanchnic nerve dalam konteks Thoracic Splanchnic Nerves dan Prevertebral Ganglia. :: Terutama T10–T11 → aorticorenal/superior mesenteric region.
-- [Thoracic Splanchnic Nerves dan Prevertebral Ganglia] Jelaskan Least splanchnic nerve dalam konteks Thoracic Splanchnic Nerves dan Prevertebral Ganglia. :: Terutama T12 → renal plexus.
-- [Autonomic Plexuses di Thorax] Apa yang dimaksud dengan Cardiac plexus pada Autonomic Plexuses di Thorax? :: Sympathetic + vagal fibers menuju heart.
-- [Autonomic Plexuses di Thorax] Apa yang dimaksud dengan Pulmonary plexus pada Autonomic Plexuses di Thorax? :: Anterior/posterior to lung root; mengatur bronchial smooth muscle, glands, dan vessels.
-- [Autonomic Plexuses di Thorax] Apa yang dimaksud dengan Esophageal plexus pada Autonomic Plexuses di Thorax? :: Terutama vagal dengan kontribusi sympathetic.
-- [Enteric Nervous System] Jelaskan Myenteric (Auerbach) plexus dalam konteks Enteric Nervous System. :: Di antara circular dan longitudinal muscle layers; dominan mengatur motility.
-- [Enteric Nervous System] Jelaskan Submucosal (Meissner) plexus dalam konteks Enteric Nervous System. :: Di submucosa; dominan terkait secretion dan local blood flow.
-- [Autonomic Supply pada Mata] Apa yang dimaksud dengan Parasympathetic pada Autonomic Supply pada Mata? :: Edinger–Westphal nucleus → CN III → ciliary ganglion → short ciliary nerves → sphincter pupillae dan ciliary muscle.
-- [Autonomic Supply pada Mata] Pada Autonomic Supply pada Mata, apa efek anatomis/fungsionalnya? :: Miosis dan accommodation.
-- [Autonomic Supply pada Mata] Apa yang dimaksud dengan Sympathetic pada Autonomic Supply pada Mata? :: Upper thoracic spinal cord → sympathetic trunk → superior cervical ganglion → internal carotid plexus → long/short ciliary pathways → dilator pupillae.
-- [Anatomi Sistem Saraf Otonom] Apa yang perlu diketahui tentang Autonomic neuropathy pada Anatomi Sistem Saraf Otonom? :: Dapat menyebabkan orthostatic hypotension, abnormal sweating, gastrointestinal dysmotility, bladder dysfunction, atau sexual dysfunction tergantung fiber yang terkena
-- [Anatomi Sistem Saraf Otonom] Apa yang perlu diketahui tentang Pelvic plexus injury pada Anatomi Sistem Saraf Otonom? :: Dapat terjadi pada operasi pelvis dan menyebabkan gangguan bladder, bowel, erection/ejaculation
-- [Anatomi Sistem Saraf Otonom] Apa yang perlu diketahui tentang Vagus injury pada Anatomi Sistem Saraf Otonom? :: Manifestasi bergantung level; dapat memengaruhi laryngeal, cardiac, pulmonary, atau gastrointestinal function karena luasnya distribusi vagus
-- [Anatomi Sistem Saraf Otonom] Apa yang dimaksud dengan Horner syndrome pada Anatomi Sistem Saraf Otonom? :: Gangguan sympathetic pathway ke head
-- [Anatomi Sistem Saraf Otonom] Apa yang dimaksud dengan Adrenal medulla pada Anatomi Sistem Saraf Otonom? :: Modified sympathetic ganglion
-- [Peta Besar Sistem Saraf Otonom] Sebutkan ciri paling khas jalur eferen otonom adalah rantai dua-neuron pada Anatomi Sistem Saraf Otonom. :: • Preganglionic neuron: cell body di CNS; axon menuju autonomic ganglion
-  • Postganglionic neuron: cell body di ganglion; axon menuju organ efektor
-- [Thoracic Splanchnic Nerves dan Prevertebral Ganglia] Sebutkan tiga kelompok utama pada Thoracic Splanchnic Nerves dan Prevertebral Ganglia. :: • Greater splanchnic nerve: terutama T5–T9 → dominan menuju celiac ganglia
-  • Lesser splanchnic nerve: terutama T10–T11 → aorticorenal/superior mesenteric region
-  • Least splanchnic nerve: terutama T12 → renal plexus
-- [Parasympathetic Division: Craniosacral Outflow] Sebutkan hal-hal penting tentang Cranial parasympathetic pathways pada Parasympathetic Division: Craniosacral Outflow. :: • CN III → ciliary ganglion → sphincter pupillae dan ciliary muscle
-  • CN VII → pterygopalatine ganglion dan submandibular ganglion → lacrimal, nasal, palatal, submandibular, dan sublingual glands
-  • CN IX → otic ganglion → parotid gland
-  • CN X → thoracic dan sebagian besar abdominal viscera sampai kira-kira proximal two-thirds transverse colon
-- [Visceral Afferents dan Referred Pain] Sebutkan contoh high-yield pada Visceral Afferents dan Referred Pain. :: • Heart → T1–T5 → nyeri dapat dirasakan di chest dan medial upper limb
-  • Diaphragmatic irritation → phrenic afferents C3–C5 → referred pain ke shoulder
-  • Appendix awal → T10 → periumbilical pain; setelah parietal peritoneum terlibat, nyeri menjadi lebih terlokalisasi di right lower quadrant
-- [Sympathetic Trunk dan Paravertebral Ganglia] Apa korelasi klinis dari Sympathetic Trunk dan Paravertebral Ganglia? :: Gangguan sympathetic pathway ke kepala dapat menyebabkan Horner syndrome: ptosis ringan, miosis, dan anhidrosis ipsilateral; enophthalmos tampak semu dapat menyertai.
-- [White dan Gray Rami Communicantes] Apa poin high-yield (pearl) tentang White dan Gray Rami Communicantes? :: White ramus = preganglionic → menuju trunk → hanya T1–L2. Gray ramus = postganglionic → kembali ke spinal nerve → semua level.
-- [Pelvic Splanchnic Nerves dan Inferior Hypogastric Plexus] Apa korelasi klinis dari Pelvic Splanchnic Nerves dan Inferior Hypogastric Plexus? :: Kerusakan pelvic autonomic plexus dapat menyebabkan bladder dysfunction, bowel dysfunction, dan sexual dysfunction.
-- [Autonomic Supply dan Sexual Function] Mnemonic konseptual yang sering dipakai: apa isi atau ringkasannya pada Autonomic Supply dan Sexual Function? :: “point = parasympathetic, shoot = sympathetic,” tetapi pemahaman anatomi plexus dan jalur serabut tetap lebih penting daripada mnemonic.
+- [Organisasi] Dari segmen mana aliran keluar simpatis? :: T1-L2 (torakolumbal).
+- [Organisasi] Dari mana aliran keluar parasimpatis? :: Saraf kranial III, VII, IX, X dan S2-S4.
+- [Organisasi] Apa beda ramus communicans albus dan griseus? :: Albus: preganglionik, hanya T1-L2. Griseus: postganglionik, semua tingkat.
+- [Organisasi] Di mana ganglion simpatis prevertebral berada? :: Di pangkal cabang besar aorta abdominalis.
+- [Organisasi] Saraf splanchnicus mayor berasal dari segmen mana? :: T5-T9, menuju ganglion coeliacum.
+- [Organisasi] Apa beda splanchnicus sakral dan pelvik? :: Sakral simpatis; pelvik parasimpatis S2-S4.
+- [Organisasi] Sampai mana persarafan vagus pada kolon? :: Dua pertiga proksimal kolon transversum.
+- [Neurotransmiter] Neurotransmiter apa di semua ganglion otonom? :: Asetilkolin pada reseptor nikotinik.
+- [Neurotransmiter] Neurotransmiter apa pada ujung parasimpatis? :: Asetilkolin pada reseptor muskarinik.
+- [Neurotransmiter] Neurotransmiter apa pada kelenjar keringat ekrin? :: Asetilkolin, walaupun sarafnya simpatis.
+- [Neurotransmiter] Organ mana yang menerima preganglionik simpatis langsung? :: Medula adrenal.
+- [Kepala] Ganglion apa untuk kelenjar parotis? :: Ganglion oticum (n. glossopharyngeus).
+- [Kepala] Ganglion apa untuk kelenjar lakrimal? :: Ganglion pterygopalatinum (n. facialis).
+- [Kepala] Ganglion apa sumber simpatis untuk kepala? :: Ganglion cervicale superius.
+- [Kepala] Apa trias utama sindrom Horner? :: Miosis, ptosis ringan, dan anhidrosis.
+- [Organ] Apa efek parasimpatis pada kandung kemih? :: Detrusor berkontraksi untuk miksi.
+- [Organ] Saraf apa untuk ereksi dan untuk emisi? :: Ereksi parasimpatis; emisi simpatis.
+- [Organ] Saraf apa mengendalikan sphincter urethrae eksternus? :: N. pudendus (somatik).
+- [Organ] Di mana letak pleksus mienterikus dan submukosa? :: Mienterikus di antara dua lapis otot; submukosa di submukosa.
+- [Organ] Kenapa iritasi diafragma nyeri di bahu? :: N. phrenicus berasal dari C3-C5, sama dengan dermatom bahu.

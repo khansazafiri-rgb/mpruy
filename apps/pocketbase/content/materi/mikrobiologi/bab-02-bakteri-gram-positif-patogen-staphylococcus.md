@@ -240,17 +240,6 @@ Clue klinis:
 - Necrotizing soft-tissue infection.
 - Streptococcal toxic shock syndrome.
 
-## Virulensi S. pyogenes — High-Yield {highyield}
-
-Poin yang ditekankan:
-
-- M protein → antifagositosis; dikaitkan dengan molecular mimicry pada demam reumatik.
-- Kapsul hyaluronic acid.
-- Streptolysin O dan Streptolysin S.
-- Streptokinase.
-- Hyaluronidase sebagai spreading factor.
-- Pyrogenic exotoxin/Spe → berkaitan dengan manifestasi toksigenik seperti scarlet fever.
-
 ## Komplikasi Pasca Streptococcus Group A
 
 Dua komplikasi non-supuratif utama:
@@ -436,6 +425,21 @@ Catalase (+) → Staphylococcus → coagulase → S. aureus (+) → CoNS (−) �
 
 Catalase (−) → Streptococcus/Enterococcus → blood agar hemolysis → beta: GAS/GBS → alpha: pneumococcus/viridans → gamma: Enterococcus/Group D non-enterococcus → gunakan bacitracin, CAMP, optochin, bile solubility, bile esculin, 6.5% NaCl.
 
+```visual
+{"jenis":"pohon","judul":"Identifikasi kokus Gram positif","simpul":{"k":{"tanya":"Tes katalase?","opsi":[{"t":"Positif","ke":"s"},{"t":"Negatif","ke":"t"}]},"s":{"tanya":"Tes koagulase?","opsi":[{"t":"Positif","ke":"a"},{"t":"Negatif","ke":"e"}]},"t":{"tanya":"Hemolisis pada agar darah?","opsi":[{"t":"Beta","ke":"b"},{"t":"Alfa","ke":"p"},{"t":"Tidak atau lainnya","ke":"en"}]},"a":{"hasil":"Staphylococcus aureus","nada":"bad"},"e":{"hasil":"Stafilokokus koagulase negatif","alasan":"Misalnya S. epidermidis","nada":"info"},"b":{"hasil":"Streptokokus beta hemolitik","alasan":"Grup A atau B","nada":"warn"},"p":{"hasil":"S. pneumoniae atau viridans","alasan":"Bedakan dengan optokin","nada":"info"},"en":{"hasil":"Enterokokus dan lainnya","nada":"neu"}},"labelHasil":"Kuman","mulai":"k"}
+```
+
+## Virulensi S. pyogenes — High-Yield {highyield}
+
+Poin yang ditekankan:
+
+- M protein → antifagositosis; dikaitkan dengan molecular mimicry pada demam reumatik.
+- Kapsul hyaluronic acid.
+- Streptolysin O dan Streptolysin S.
+- Streptokinase.
+- Hyaluronidase sebagai spreading factor.
+- Pyrogenic exotoxin/Spe → berkaitan dengan manifestasi toksigenik seperti scarlet fever.
+
 ## Ringkasan 30 Detik {highyield}
 
 - Kokus Gram positif: mulai dari catalase.
@@ -452,63 +456,17 @@ Catalase (−) → Streptococcus/Enterococcus → blood agar hemolysis → beta:
 
 ## Flashcard {kartu}
 
-- [Group D Non-Enterococcus] Apa yang dimaksud dengan Perbandingan cepat pada Group D Non-Enterococcus? :: Enterococcus → bile esculin (+) + 6.5% NaCl (+).
-- [Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)] Apa yang perlu diingat tentang M protein pada Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)? :: Antifagositosis; dikaitkan dengan molecular mimicry pada demam reumatik
-- [Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)] Apa yang perlu diingat tentang Pyrogenic exotoxin/Spe pada Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)? :: Berkaitan dengan manifestasi toksigenik seperti scarlet fever
-- [Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)] Apa yang dimaksud dengan Staph pada Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)? :: Catalase +, cluster
-- [Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)] Apa yang dimaksud dengan Strep/Enterococcus pada Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)? :: Catalase −, chain/pair
-- [Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)] Apa yang perlu diketahui tentang CoNS pada Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)? :: Epidermidis = novobiocin sensitive; saprophyticus = resistant
-- [Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)] Apa yang dimaksud dengan Pneumococcus pada Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)? :: Alpha hemolysis, optochin sensitive, bile soluble
-- [Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)] Apa yang dimaksud dengan Viridans pada Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)? :: Alpha hemolysis, optochin resistant, bile insoluble; caries/endocarditis
-- [Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)] Apa yang dimaksud dengan Enterococcus pada Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)? :: Bile esculin + dan tumbuh 6.5% NaCl
-- [Big Picture: Algoritme Kokus Gram Positif] Sebutkan urutan atau langkah pada Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)? :: • Lihat susunan: cluster vs chain/pair
-  • Uji katalase
-  • Jika katalase positif → pikirkan Staphylococcus
-  • Jika katalase negatif → pikirkan Streptococcus/Enterococcus
-  • Staphylococcus → lanjut koagulase, novobiocin, dan/atau mannitol salt agar
-  • Streptococcus → lihat hemolisis alpha/beta/gamma, lalu bacitracin, CAMP, optochin, bile solubility, bile esculin, dan pertumbuhan 6.5% NaCl sesuai konteks
-- [Uji Katalase] Sebutkan interpretasi high-yield pada Uji Katalase (Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)). :: • Staphylococcus → katalase positif
-  • Streptococcus → katalase negatif
-  • Enterococcus → katalase negatif
-- [Penyakit S. aureus] Sebutkan hal-hal penting tentang Poin pada Penyakit S. aureus (Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)). :: • Abses kulit
-  • Infeksi kulit/jaringan lunak
-  • Pneumonia
-  • Bakteremia
-  • Endokarditis
-  • Penyakit yang dimediasi toksin
-  • MRSA perlu dipertimbangkan pada konteks klinis/laboratorium yang sesuai
-- [Toksin S. aureus — Wajib Hafal] Sebutkan pasangan toksin dan manifestasinya pada Toksin S. aureus — Wajib Hafal. :: • Enterotoxin → food poisoning; onset dan recovery relatif cepat dalam beberapa jam
-  • TSST-1 → toxic shock syndrome: fever, rash, desquamation, vomiting, diarrhea
-  • Exfoliative toxin → scalded skin syndrome, terutama pada bayi
-  • Leukocidin → membunuh leukosit/WBC
-  • Alpha, beta, gamma, delta hemolysin → hemolisis
-- [Streptococcus — Gambaran Umum] Sebutkan tiga pola hemolisis pada Streptococcus — Gambaran Umum. :: • Alpha hemolysis = incomplete/partial hemolysis, menghasilkan warna kehijauan
-  • Beta hemolysis = complete hemolysis, zona clearing
-  • Gamma = non-hemolytic
-- [Hemolisis: Peta Wajib] Sebutkan hal-hal penting tentang Gamma / non-hemolitik pada algoritme dasar pada Hemolisis: Peta Wajib. :: • Enterococcus Group D
-  • Group D non-enterococcus seperti S. bovis/S. equinus
-- [Komplikasi Pasca Streptococcus Group A] Sebutkan dua komplikasi non-supuratif utama pada Komplikasi Pasca Streptococcus Group A. :: • Acute rheumatic fever
-  • Post-streptococcal acute glomerulonephritis
-- [Komplikasi Pasca Streptococcus Group A] Sebutkan hal-hal penting tentang Rheumatic fever — pattern recall pada Komplikasi Pasca Streptococcus Group A. :: • Arthritis
-  • Carditis
-  • Chorea
-  • Erythema marginatum
-  • Subcutaneous nodules
-- [S. pneumoniae vs Viridans — Jangan Ketuker] Sebutkan hal-hal penting tentang Viridans streptococci pada S. pneumoniae vs Viridans — Jangan Ketuker (Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)). :: • Biasanya chain
-  • Optochin resistant
-  • Bile solubility negative
-  • Flora mulut
-- [Viridans Streptococci] Sebutkan kelompok yang termasuk pada Viridans Streptococci (Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus)). :: • S. mitis
-  • S. mutans
-  • S. salivarius
-  • S. sanguis/sanguinis
-- [Uji Katalase] Apa jebakan yang sering muncul pada soal tentang Uji Katalase (Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus))? :: Jangan menilai “gumpalan”; yang dicari pada uji katalase adalah BUBBLE karena terbentuk O2.
-- [Toksin S. aureus — Wajib Hafal] Bagaimana cara mengingat Toksin S. aureus — Wajib Hafal? :: FOOD → enterotoxin. SHOCK → TSST-1. SKIN PEELING → exfoliative toxin. WBC DAMAGE → leukocidin.
-- [Invasive/pyogenic disease] Apa poin high-yield (pearl) tentang Invasive/pyogenic disease (Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus))? :: Kalau gejala muncul sangat cepat setelah makanan dan dominan muntah/keluhan GI, pikirkan preformed enterotoxin, bukan invasi bakteri ke jaringan usus.
-- [Staphylococcus Lugdunensis] Apa jebakan yang sering muncul pada soal tentang Staphylococcus Lugdunensis (Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus))? :: Jangan menganggap semua CoNS otomatis “tidak berbahaya”.
-- [Komplikasi Pasca Streptococcus Group A] Apa jebakan yang sering muncul pada soal tentang Komplikasi Pasca Streptococcus Group A? :: Kalau soal menyebut komplikasi muncul beberapa minggu setelah infeksi streptokokus dan mekanismenya imunologis, pikirkan rheumatic fever atau PSGN, bukan toksin langsung.
-- [Streptococcus agalactiae — Group B Strep (GBS)] Apa clue praktikum untuk Streptococcus agalactiae — Group B Strep? :: Beta-hemolitik. Group B. Bacitracin resistant pada algoritme klasik. CAMP positive.
-- [Viridans Streptococci] Apa clue praktikum untuk Viridans Streptococci (Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus))? :: Alpha-hemolitik. Optochin resistant. Bile solubility negative. Flora normal mulut.
-- [Viridans Streptococci] Apa korelasi klinis dari Viridans Streptococci (Bakteri Gram Positif Patogen (Staphylococcus, Streptococcus))? :: Dental caries, terutama S. mutans. Subacute endocarditis, terutama dalam konteks bakteremia dari rongga mulut seperti setelah prosedur gigi.
-- [Enterococcus — Kerabat Pembeda Penting] Apa clue praktikum untuk Enterococcus — Kerabat Pembeda Penting? :: Group D klasik. Gamma/non-hemolytic pada algoritme dasar. Bile esculin positif. Tumbuh pada 6.5% NaCl. Dapat PYR positif.
-- [Enterococcus — Kerabat Pembeda Penting] Apa korelasi klinis dari Enterococcus — Kerabat Pembeda Penting? :: UTI. Infeksi intraabdominal. Endokarditis. Resistensi antimikroba penting secara klinis.
+- [Staphylococcus] Uji apa membedakan Staphylococcus dengan kelompok Streptococcus? :: Uji katalase.
+- [Staphylococcus] Enzim apa yang membedakan Staphylococcus aureus dari lainnya? :: Koagulase.
+- [Staphylococcus] Toksin apa penyebab toxic shock syndrome stafilokokus? :: TSST-1.
+- [Staphylococcus] Apa efek toksin Panton-Valentine leukocidin pada tubuh? :: Melisiskan leukosit, terutama neutrofil.
+- [Staphylococcus] Apa mekanisme resistensi pada bakteri MRSA tersebut? :: PBP2a dari gen mecA.
+- [Streptococcus] Apa fungsi protein M pada Streptococcus pyogenes? :: Antifagositosis; terkait demam reumatik.
+- [Streptococcus] Terbuat dari apa kapsul Streptococcus grup A? :: Asam hialuronat.
+- [Streptococcus] Bagaimana bentuk Streptococcus pneumoniae pada pewarnaan Gram? :: Diplokokus Gram positif berbentuk lanset.
+- [Streptococcus] Apa mekanisme resistensi penisilin pada bakteri pneumokokus? :: Perubahan penicillin-binding protein.
+- [Batang Gram positif] Apa mekanisme toksin difteri dalam merusak sel? :: ADP-ribosilasi EF-2, menghentikan sintesis protein.
+- [Batang Gram positif] Dari mana Corynebacterium diphtheriae mendapat gen toksinnya? :: Bakteriofag (konversi lisogenik).
+- [Batang Gram positif] Lesi kulit apa yang khas pada antraks kutaneus? :: Eschar hitam dengan edema luas.
+- [Batang Gram positif] Bakteri apa penyebab muntah cepat setelah makan nasi? :: Bacillus cereus tipe emetik.
+- [Batang Gram positif] Bakteri apa penyebab gas gangren pada luka? :: Clostridium perfringens.

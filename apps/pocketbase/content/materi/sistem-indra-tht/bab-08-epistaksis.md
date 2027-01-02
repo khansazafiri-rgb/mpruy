@@ -4,14 +4,6 @@
 
 Setelah mempelajari bab ini, mahasiswa mampu: (1) menunjukkan plexus Kiesselbach di Little's area dan memahami vaskularisasi dari sistem karotis interna/eksterna; (2) membedakan petunjuk anterior vs posterior epistaxis; (3) melakukan edukasi first aid posisi duduk menunduk dan kompresi bagian lunak hidung; (4) menilai airway, circulation, status hemodinamik serta faktor risiko perdarahan; (5) menjelaskan indikasi anterior rhinoscopy, nasal endoscopy, kauter dan packing; (6) memahami penanganan khusus pengguna antikoagulan, anak, dan hereditary hemorrhagic telangiectasia; (7) mengenali epistaksis yang perlu rujukan emergensi atau tindakan ligasi/embolisasi; (8) menjawab vignette CBT berbasis algoritme.
 
-## High-Yield Core — Epistaksis Bukan Sekadar 'Pendarahan dari Hidung' {highyield}
-
-Epistaksis (nosebleed) adalah perdarahan yang berasal dari mukosa rongga hidung. Mayoritas berasal dari kavum nasi anterior, khususnya septum anteroinferior (Little's area/Kiesselbach plexus). Sebagian kecil berasal dari lokasi lebih posterior, sering lebih sulit terlihat, lebih berat, dan memerlukan penilaian THT.
-
-**Urutan prioritas**: identifikasi hemodynamic instability atau airway compromise lebih dulu → lakukan compression tepat → evaluasi sumber bila aman → pilih intervensi sesuai lokasi dan risiko. Riwayat obat pengencer darah penting, tetapi bukan alasan otomatis untuk menghentikannya sebelum hemostasis lokal pada perdarahan non-life-threatening.
-
-**TIGA JEBakan ujian**: (1) mendongakkan kepala tidak menghentikan sumber perdarahan dan meningkatkan darah tertelan; (2) menekan tulang hidung, bukan bagian lunak, adalah salah teknik; (3) tidak semua epistaksis perlu CT, pemeriksaan koagulasi luas, antibiotik, atau packing. [AAO-HNSF 2020]
-
 ## Anatomi Vaskular Nasal: Sumber Internal & External Carotid
 
 Suplai rongga hidung berasal dari dua sirkulasi utama. INTERNAL CAROTID melalui ophthalmic artery → anterior ethmoidal dan posterior ethmoidal arteries. EXTERNAL CAROTID melalui maxillary artery → sphenopalatine artery serta greater palatine artery; melalui facial artery → superior labial artery. Cabang-cabang tersebut beranastomosis pada septum, konka dan lateral nasal wall.
@@ -32,6 +24,10 @@ Sphenopalatine artery adalah cabang terminal penting dari maxillary artery, meny
 **POSTERIOR**: curiga bila perdarahan deras terus mengalir ke orofaring meski kompresi hidung depan sudah tepat, tidak tampak sumber anterior, darah berasal dari kedua nares, atau pasien menunjukkan hemodynamic instability. Bisa berasal dari cabang posterior/lateral termasuk sphenopalatine artery dan memerlukan penanganan khusus.
 
 Pembagian anterior/posterior adalah lokalisasi klinis, bukan klasifikasi pasti hanya berdasarkan umur atau banyaknya darah. Darah dalam orofaring juga dapat muncul pada anterior epistaxis yang mengalir ke belakang; perlu evaluasi sumber oleh pemeriksa. [AAO-HNSF 2020; Merck Manual, 2025]
+
+```visual
+{"jenis":"banding","judul":"Epistaksis anterior atau posterior","panel":[{"judul":"Anterior","nilai":["Pleksus Kiesselbach","Anak dan dewasa muda","Tekan, kauter, tampon anterior"],"sub":"tersering","nada":"good"},{"judul":"Posterior","nilai":["Cabang sfenopalatina","Lansia, hipertensi","Tampon posterior atau balon, rawat inap"],"nada":"bad"}],"baris":["Sumber","Usia khas","Penanganan"]}
+```
 
 ## Etiologi Lokal: Trauma, Mukosa Rapuh, Infeksi, dan Massa
 
@@ -219,6 +215,10 @@ STEP 6 — Refractory/recurrent setelah cautery/packing → nasal endoscopy dan 
 
 STEP 7 — Evaluasi penyebab sesuai pola: anak dan mukosa rapuh, coagulopathy/HHT, JNA pada adolescent male, antikoagulan, unilateral mass atau trauma. Edukasi pencegahan dan safety net sebelum pulang. [AAO-HNSF 2020]
 
+```visual
+{"jenis":"alur","judul":"Pasien mimisan","langkah":[{"t":"Nilai jalan napas dan sirkulasi","nada":"bad"},{"t":"Duduk condong ke depan, tekan cuping hidung 10–15 menit","nada":"warn"},{"t":"Vasokonstriktor dan cari titik perdarahan","nada":"info"},{"t":"Kauter atau tampon anterior","nada":"warn"},{"t":"Tampon posterior, ligasi, atau embolisasi","nada":"bad"}]}
+```
+
 ## Mini Vignette CBT — Kasus Berpola
 
 **KASUS 1**: Anak 7 tahun mimisan setelah mengorek hidung, darah sedikit dari nares kanan, stabil. Penanganan pertama: duduk menunduk, tekan soft lower third of nose 10 menit kontinu; jangan mendongak atau memasukkan kapas terlalu dalam.
@@ -259,32 +259,21 @@ STEP 7 — Evaluasi penyebab sesuai pola: anak dan mukosa rapuh, coagulopathy/HH
 
 Epistaksis = perdarahan rongga hidung. ANTERIOR paling sering dari Kiesselbach plexus di Little's area, terutama karena trauma minor/kekeringan. Pertolongan pertama: DUDUK TEGAK + HEAD FORWARD + PINCH SOFT NOSE 10–15 MENIT. Nilai ABC jika banyak darah. Jika bleeding point terlihat → cautery terarah; tidak terlihat/terus mengalir → nasal packing; posterior/refractory → THT, balloon/ligasi/embolisasi. Jangan otomatis hentikan antikoagulan tanpa alasan life-threatening; kontrol perdarahan lokal dahulu. Anak: cek riwayat mudah memar; mimisan <2 tahun perlu evaluasi. Recurrent bilateral + telangiectasia = HHT. Laki-laki remaja dengan epistaksis unilateral + obstruction = pertimbangkan JNA. TXA topical dapat menjadi adjunct, namun tidak menggantikan standar hemostasis dan bukti masih beragam.
 
+## High-Yield Core — Epistaksis Bukan Sekadar 'Pendarahan dari Hidung' {highyield}
+
+Epistaksis (nosebleed) adalah perdarahan yang berasal dari mukosa rongga hidung. Mayoritas berasal dari kavum nasi anterior, khususnya septum anteroinferior (Little's area/Kiesselbach plexus). Sebagian kecil berasal dari lokasi lebih posterior, sering lebih sulit terlihat, lebih berat, dan memerlukan penilaian THT.
+
+**Urutan prioritas**: identifikasi hemodynamic instability atau airway compromise lebih dulu → lakukan compression tepat → evaluasi sumber bila aman → pilih intervensi sesuai lokasi dan risiko. Riwayat obat pengencer darah penting, tetapi bukan alasan otomatis untuk menghentikannya sebelum hemostasis lokal pada perdarahan non-life-threatening.
+
+**TIGA JEBakan ujian**: (1) mendongakkan kepala tidak menghentikan sumber perdarahan dan meningkatkan darah tertelan; (2) menekan tulang hidung, bukan bagian lunak, adalah salah teknik; (3) tidak semua epistaksis perlu CT, pemeriksaan koagulasi luas, antibiotik, atau packing. [AAO-HNSF 2020]
+
 ## Flashcard {kartu}
 
-- [Anterior Epistaxis vs Posterior Epistaxis] Apa struktur atau batas POSTERIOR pada Anterior Epistaxis vs Posterior Epistaxis? :: Curiga bila perdarahan deras terus mengalir ke orofaring meski kompresi hidung depan sudah tepat, tidak tampak sumber anterior, darah berasal dari kedua nares, atau pasien menunjukkan hemodynamic instability. Bisa berasal dari cabang posterior/lateral termasuk sphenopalatine artery dan memerlukan penanganan khusus.
-- [First Aid yang Benar: Duduk, Condongkan ke Depan, Tekan Bagian Lunak] Jelaskan KESALAHAN dalam konteks First Aid yang Benar: Duduk, Condongkan ke Depan, Tekan Bagian Lunak. :: Mendongakkan kepala, menekan tulang nasal bridge saja, memasukkan kapas terlalu dalam tanpa kontrol, atau sering melepas tekanan untuk melihat. [AAO-HNSF 2020; RCH]
-- [Epistaksis Remaja Laki-Laki: Juvenile Nasopharyngeal Angiofibroma] Jelaskan CBT PEARL dalam konteks Epistaksis Remaja Laki-Laki: Juvenile Nasopharyngeal Angiofibroma. :: Laki-laki 16 tahun + epistaksis unilateral rekuren + sumbatan progresif = curiga JNA, rujuk THT dengan pertimbangan imaging, bukan asal kauterisasi satu kali. [AAO-HNSF 2020 – exclusion/diagnostic evaluation principles; Merck Manual JNA]
-- [Epistaksis] Apa yang dimaksud dengan Epistaksis (nosebleed) pada Epistaksis? :: Perdarahan yang berasal dari mukosa rongga hidung. Mayoritas berasal dari kavum nasi anterior, khususnya septum anteroinferior (Little's area/Kiesselbach plexus). Sebagian kecil berasal dari lokasi lebih posterior, sering lebih sulit terlihat, lebih berat, dan memerlukan penilaian THT
-- [Epistaksis] Apa urutan prioritas pada Epistaksis? :: Identifikasi hemodynamic instability atau airway compromise lebih dulu → lakukan compression tepat → evaluasi sumber bila aman → pilih intervensi sesuai lokasi dan risiko. Riwayat obat pengencer darah penting, tetapi bukan alasan otomatis untuk menghentikannya sebelum hemostasis lokal pada perdarahan non-life-threatening
-- [Epistaksis] Apa yang perlu diketahui tentang TIGA JEBakan ujian pada Epistaksis? :: (1) mendongakkan kepala tidak menghentikan sumber perdarahan dan meningkatkan darah tertelan; (2) menekan tulang hidung, bukan bagian lunak, adalah salah teknik; (3) tidak semua epistaksis perlu CT, pemeriksaan koagulasi luas, antibiotik, atau packing. [AAO-HNSF 2020]
-- [Anatomi Vaskular Nasal: Sumber Internal & External Carotid] Apa poin high-yield (pearl) tentang Anatomi Vaskular Nasal: Sumber Internal & External Carotid? :: Anterior septum → Kiesselbach/Little's area → sumber mimisan yang paling umum.
-- Jelaskan anatomi Vaskular Nasal: Sumber Internal & External Carotid. :: Suplai rongga hidung berasal dari dua sirkulasi utama.
-- Jelaskan anterior Epistaxis vs Posterior Epistaxis (Epistaksis). :: ANTERIOR: darah biasanya keluar dari satu lubang hidung, perdarahan dapat terlihat di septum anterior, sering mengalir perlahan atau sedang, dan lebih sering responsif terhadap direct pressure, topical vasoconstrictor atau focal cautery.
-- Jelaskan etiologi Lokal: Trauma, Mukosa Rapuh, Infeksi, dan Massa. :: Penyebab lokal sering: digital trauma/nose picking, mengusap hidung berlebihan, meniup hidung kuat, mukosa kering akibat cuaca/AC, inflamasi karena rhinitis alergi atau infeksi saluran napas atas, dan penggunaan nasal spray yang mengenai septum.
-- Jelaskan etiologi Sistemik & Obat (Epistaksis). :: Tanyakan antiplatelet (aspirin, clopidogrel), anticoagulants (warfarin, apixaban, rivaroxaban, dabigatran), NSAID, antitrombotik kombinasi, dan obat intranasal; pajanan alkohol berlebihan, penyakit hati, uremia, serta gangguan hemostasis dapat meningkatkan keparahan.
-- Jelaskan first Aid yang Benar: Duduk, Condongkan ke Depan, Tekan Bagian Lunak. :: LANGKAH 1: dudukkan pasien tegak dan sedikit condongkan kepala ke DEPAN, bukan mendongak, supaya darah tidak tertelan/menyebabkan aspirasi atau mual.
-- Jelaskan anamnesis Terstruktur & Pemeriksaan Nasal (Epistaksis). :: Tanyakan onset, jumlah episode sebelumnya, durasi, sisi, perdarahan spontan vs akibat trauma, volume perkiraan, respons kompresi, riwayat operasi/septoplasty, kebiasaan mengorek hidung, penggunaan INCS/dekongestan/narkoba intranasal, serta obat antikoagulasi.
-- Jelaskan kapan Diperlukan Pemeriksaan Laboratorium? (Epistaksis). :: Episode tunggal ringan dan cepat berhenti pada pasien sehat biasanya tidak memerlukan pemeriksaan laboratorium rutin.
-- Jelaskan pemeriksaan Lokasi: Anterior Rhinoscopy & Nasal Endoscopy. :: Anterior rhinoscopy setelah pengeluaran bekuan yang menghalangi visualisasi penting untuk melihat apakah terdapat titik perdarahan septum anterior. Bila teridentifikasi, lakukan tindakan pada titik tersebut: topical vasoconstrictor, cautery lokal, atau moisturizing/lubricating agents sesuai situasi.
-- Jelaskan topical Vasoconstrictor: Adjunct Setelah Kompresi (Epistaksis). :: Topical vasoconstrictor seperti oxymetazoline atau phenylephrine dapat membantu menurunkan aliran darah dari mukosa agar lokasi perdarahan lebih mudah dinilai.
-- Jelaskan chemical & Electrocautery — Indikasi dan Risiko. :: Cautery sesuai bila sumber anterior yang tampak jelas dan perdarahan terus terjadi atau berulang meski tindakan konservatif. Silver nitrate chemical cautery menimbulkan koagulasi lokal; electrocautery/bipolar cautery dapat digunakan oleh THT dalam situasi tertentu.
-- Jelaskan posterior Packing / Balloon: Tingkat Kesulitan Lebih Tinggi. :: Posterior epistaxis yang tidak responsif terhadap compression/vasoconstrictor memerlukan konsultasi THT atau IGD, sering perlu posterior balloon tamponade atau packing dan pemantauan.
-- Jelaskan tranexamic Acid (TXA): Apa Kata Bukti 2023–2026?. :: Topical tranexamic acid (TXA) adalah antifibrinolytic yang menghambat degradasi fibrin dan dapat digunakan sebagai adjunct pada anterior epistaxis dalam setting klinis tertentu.
-- Jelaskan antibiotic Prophylaxis Setelah Nasal Packing (Epistaksis). :: Antibiotik profilaksis sistemik TIDAK otomatis diperlukan pada setiap anterior nasal packing; evidence untuk pencegahan infeksi/toksik shock syndrome dengan antibiotik rutin masih terbatas, sedangkan efek samping dan resistensi perlu diperhitungkan.
-- Jelaskan Persistent/Recurrent Epistaxis: Ligation & Embolization (Epistaksis). :: Jika perdarahan berulang atau persisten meskipun nasal packing/cautery, pedoman merekomendasikan penilaian kelayakan surgical arterial ligation (misalnya endoscopic sphenopalatine artery ligation) atau endovascular embolization.
-- Jelaskan epistaksis pada Pengguna Antikoagulan / Antiplatelet. :: Gali nama obat, dosis terakhir, indikasi (AF, mechanical valve, VTE, CAD/stent), fungsi ginjal, kemungkinan interaksi dan gejala major bleeding.
-- Jelaskan epistaksis Remaja Laki-Laki: Juvenile Nasopharyngeal Angiofibroma. :: Juvenile nasopharyngeal angiofibroma (JNA) adalah tumor vaskular jinak secara histologi tetapi dapat agresif lokal, khas pada laki-laki remaja. Gejala penting adalah recurrent unilateral profuse epistaxis, progressive unilateral nasal obstruction, kadang facial swelling atau gangguan telinga akibat keterlibatan nasofaring.
-- Jelaskan pencegahan Epistaksis Berulang & Post-Procedure Care. :: Setelah perdarahan berhenti: hindari nose picking, mengorek kerak, menghembuskan hidung kuat, dan mengejan berat sementara; bersin dengan mulut terbuka dan kurangi trauma nasal.
-- Jelaskan tabel Diagnosis Banding dan Petunjuk Klinis. :: Tabel 8.1. Perbandingan sumber/etiologi epistaksis: anterior lokal, posterior, gangguan hemostasis, HHT, JNA, dan kondisi khusus. Tabel adalah alat pattern recognition; konfirmasi memerlukan pemeriksaan klinis.
-- Jelaskan tabel Intervensi Bertahap untuk Epistaksis. :: Tabel 8.2. Pilihan terapi berurutan: compression, vasokonstriktor, cautery, anterior/posterior packing, dan definitive vascular control. Jenis prosedur dan setting ditentukan kompetensi operator dan kondisi pasien.
-- Jelaskan algoritme Cepat: Pasien Datang dengan Mimisan. :: STEP 1 — Evaluasi ABC, vital sign, perfusi, trauma, hemodynamic instability, aspirin/DOAC/warfarin, dan risiko perdarahan sistemik. Bila shock/airway compromise → resusitasi + bantuan emergensi/THT.
+- [Sumber] Dari mana asal tersering perdarahan pada kasus epistaksis? :: Pleksus Kiesselbach (septum anterior).
+- [Sumber] Mengapa epistaksis posterior lebih berbahaya daripada yang anterior? :: Lebih deras dan sulit terlihat.
+- [Penanganan] Apa prioritas pertama pada pasien epistaksis yang berat? :: Nilai hemodinamik dan jalan napas.
+- [Penanganan] Bagaimana cara menekan hidung yang benar saat mimisan? :: Pencet bagian lunak hidung, kepala menunduk.
+- [Penanganan] Berapa lama hidung sebaiknya ditekan saat terjadi mimisan? :: Sekitar 10–15 menit.
+- [Penanganan] Apa pilihan bila penekanan hidung gagal menghentikan perdarahan? :: Kauterisasi atau tampon.
+- [Penanganan] Riwayat obat apa penting ditanyakan pada pasien mimisan? :: Antikoagulan dan antiplatelet.
+- [Penanganan] Apa yang dicurigai pada mimisan unilateral berulang remaja laki-laki? :: Angiofibroma nasofaring.

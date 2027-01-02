@@ -11,18 +11,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - Melakukan wawancara yang empatik tanpa memperkuat atau mengonfrontasi waham secara langsung.
 - Memahami prinsip antipsychotic treatment, psychotherapy, risk assessment, serta keterbatasan evidence pada delusional disorder.
 
-## High-Yield Core: Waham ≠ Sekadar “Keyakinan yang Salah” {highyield}
-
-Waham adalah keyakinan yang dipegang dengan keyakinan tinggi, tidak mudah dikoreksi oleh bukti yang berlawanan, dan tidak dapat dijelaskan hanya oleh norma budaya, agama, atau subkultur pasien. Penilaian harus mempertimbangkan konteks budaya dan pengalaman individu.
-
-Kunci ujian:
-
-- DELUSION = fixed belief + conviction tinggi + sulit dikoreksi oleh counter-evidence.
-- OBSESSION = pikiran/impuls intrusif, biasanya dirasakan berasal dari pikiran sendiri dan sering diakui sebagai tidak masuk akal atau berlebihan; insight dapat bervariasi.
-- OVERVALUED IDEA = keyakinan sangat dominan dan emosional, tetapi biasanya masih lebih dapat diperdebatkan daripada waham.
-- CULTURALLY SANCTIONED BELIEF bukan waham hanya karena terdengar asing bagi pemeriksa.
-- Diagnosis tidak ditentukan oleh “isi keyakinannya” saja, tetapi juga struktur psikopatologi, conviction, implikasi fungsi, konteks, dan adanya gejala lain.
-
 ## Apa Itu Delusional Disorder?
 
 Delusional disorder adalah primary psychotic disorder yang terutama ditandai oleh satu atau lebih waham menetap, sedangkan gejala inti skizofrenia lain relatif minimal atau tidak dominan. Functioning di luar konsekuensi langsung waham dapat relatif terjaga.
@@ -70,6 +58,10 @@ Lebih dari satu tema dapat muncul bersamaan. Tema waham membantu mendeskripsikan
 
 ![Contoh beberapa tema waham yang dapat muncul pada gangguan psikotik. Tema isi waham membantu deskripsi klinis, tetapi diagnosis tetap ditentukan oleh keseluruhan sindrom, durasi, fungsi, dan gejala penyerta.](https://lh3.googleusercontent.com/d/1Mb06a1seBDyLjz30TTo6TnGr24Tv1G61 "Wikimedia Commons, “Schizophrenia Delusion Types.png” (CC BY-SA 4.0)")
 
+```visual
+{"jenis":"pasangan","judul":"Tema waham","pasangan":[{"a":"Erotomania","b":"Yakin dicintai seseorang"},{"a":"Kebesaran","b":"Yakin punya kuasa atau bakat luar biasa"},{"a":"Cemburu","b":"Yakin pasangan berselingkuh"},{"a":"Kejar","b":"Yakin diawasi atau disakiti"},{"a":"Somatik","b":"Yakin ada yang salah pada tubuh"}]}
+```
+
 ## Waham Primer, Sekunder, dan Struktur Pengalaman
 
 Dalam psikopatologi klasik, primary delusion muncul sebagai perubahan makna/penilaian realitas yang tidak mudah ditelusuri dari proses psikologis biasa, sedangkan secondary delusion lebih dapat dipahami sebagai konsekuensi mood, pengalaman sensorik, gangguan neurologis, atau konteks lain.
@@ -111,6 +103,10 @@ Nilai secara sistematis:
 - Hallucination biasanya tidak prominent.
 - Fungsi di luar area yang terkena waham dapat relatif terjaga.
 - Kepribadian dan interaksi dapat tampak cukup normal bila topik waham tidak dibahas.
+
+```visual
+{"jenis":"banding","judul":"Gangguan waham atau skizofrenia","panel":[{"judul":"Gangguan waham","nilai":["Waham menetap, sering sistematis","Tidak menonjol","Relatif terjaga di luar waham"],"nada":"info"},{"judul":"Skizofrenia","nilai":["Waham sering aneh dan beragam","Sering menonjol","Menurun jelas"],"nada":"warn"}],"baris":["Isi pikir","Halusinasi","Fungsi"]}
+```
 
 ## Skizofrenia
 
@@ -305,48 +301,6 @@ Faktor yang dapat mempersulit terapi:
 
 Therapeutic alliance dan follow-up longitudinal sangat penting karena diagnosis dapat berubah seiring munculnya gejala baru.
 
-## Jebakan Soal & Clinical Pearls {highyield}
-
-1. “Pasien yakin tetangga memasang kamera rahasia, tetapi bicara linear, bekerja masih baik, tidak ada hallucination menonjol atau negative symptoms.”
-
-- → Delusional disorder mungkin; tetap evaluasi secondary causes.
-
-1. “Pasien yakin pasangan selingkuh dan mulai memasang tracker.”
-
-- → Jealous delusion; selain diagnosis, lakukan violence risk assessment.
-
-1. “Pasien lansia yakin anaknya telah diganti orang yang mirip.”
-
-- → Capgras; cari dementia/neurologic disease, jangan otomatis label delusional disorder primer.
-
-1. “Pasien yakin ada cacing di kulit, membawa serpihan kulit, pemeriksaan berulang negatif.”
-
-- → Delusional infestation mungkin; singkirkan penyebab dermatologis, substance, dan medical causes.
-
-1. “Pasien merasa pikiran tentang kontaminasi tidak masuk akal tetapi tidak bisa berhenti mencuci tangan.”
-
-- → Lebih sesuai obsession/compulsion daripada waham klasik.
-
-1. “Pasien waham grandiose + tidur 2 jam, pressured speech, increased activity.”
-
-- → Pikirkan mania with psychotic features.
-
-1. “Pasien waham baru + inattention + fluktuasi kesadaran.”
-
-- → Delirium sampai terbukti lain.
-
-1. “Pasien waham = langsung konfrontasi keras agar sadar.”
-
-- → Salah. Confrontation sering merusak alliance dan meningkatkan defensiveness.
-
-1. “Waham bizarre otomatis berarti schizophrenia.”
-
-- → Salah. Diagnosis berdasarkan keseluruhan sindrom; perbedaan DSM-5-TR dan ICD-11 juga perlu diingat.
-
-1. “Imaging wajib untuk semua delusional disorder.”
-
-- → Salah. Imaging berdasarkan usia onset, neurologic signs, atypical course, dan red flags.
-
 ## Algoritme Rapid Review
 
 ### Pasien dengan Keyakinan Fixed / Suspected Delusion
@@ -404,33 +358,67 @@ Monitor adherence, adverse effects, fungsi, dan diagnostic evolution
 - Antipsychotic dapat digunakan, tetapi evidence khusus delusional disorder lebih terbatas daripada schizophrenia.
 - Jealous/persecutory/erotomanic delusion → selalu lakukan risk assessment.
 
+## High-Yield Core: Waham ≠ Sekadar “Keyakinan yang Salah” {highyield}
+
+Waham adalah keyakinan yang dipegang dengan keyakinan tinggi, tidak mudah dikoreksi oleh bukti yang berlawanan, dan tidak dapat dijelaskan hanya oleh norma budaya, agama, atau subkultur pasien. Penilaian harus mempertimbangkan konteks budaya dan pengalaman individu.
+
+Kunci ujian:
+
+- DELUSION = fixed belief + conviction tinggi + sulit dikoreksi oleh counter-evidence.
+- OBSESSION = pikiran/impuls intrusif, biasanya dirasakan berasal dari pikiran sendiri dan sering diakui sebagai tidak masuk akal atau berlebihan; insight dapat bervariasi.
+- OVERVALUED IDEA = keyakinan sangat dominan dan emosional, tetapi biasanya masih lebih dapat diperdebatkan daripada waham.
+- CULTURALLY SANCTIONED BELIEF bukan waham hanya karena terdengar asing bagi pemeriksa.
+- Diagnosis tidak ditentukan oleh “isi keyakinannya” saja, tetapi juga struktur psikopatologi, conviction, implikasi fungsi, konteks, dan adanya gejala lain.
+
+## Jebakan Soal & Clinical Pearls {highyield}
+
+1. “Pasien yakin tetangga memasang kamera rahasia, tetapi bicara linear, bekerja masih baik, tidak ada hallucination menonjol atau negative symptoms.”
+
+- → Delusional disorder mungkin; tetap evaluasi secondary causes.
+
+1. “Pasien yakin pasangan selingkuh dan mulai memasang tracker.”
+
+- → Jealous delusion; selain diagnosis, lakukan violence risk assessment.
+
+1. “Pasien lansia yakin anaknya telah diganti orang yang mirip.”
+
+- → Capgras; cari dementia/neurologic disease, jangan otomatis label delusional disorder primer.
+
+1. “Pasien yakin ada cacing di kulit, membawa serpihan kulit, pemeriksaan berulang negatif.”
+
+- → Delusional infestation mungkin; singkirkan penyebab dermatologis, substance, dan medical causes.
+
+1. “Pasien merasa pikiran tentang kontaminasi tidak masuk akal tetapi tidak bisa berhenti mencuci tangan.”
+
+- → Lebih sesuai obsession/compulsion daripada waham klasik.
+
+1. “Pasien waham grandiose + tidur 2 jam, pressured speech, increased activity.”
+
+- → Pikirkan mania with psychotic features.
+
+1. “Pasien waham baru + inattention + fluktuasi kesadaran.”
+
+- → Delirium sampai terbukti lain.
+
+1. “Pasien waham = langsung konfrontasi keras agar sadar.”
+
+- → Salah. Confrontation sering merusak alliance dan meningkatkan defensiveness.
+
+1. “Waham bizarre otomatis berarti schizophrenia.”
+
+- → Salah. Diagnosis berdasarkan keseluruhan sindrom; perbedaan DSM-5-TR dan ICD-11 juga perlu diingat.
+
+1. “Imaging wajib untuk semua delusional disorder.”
+
+- → Salah. Imaging berdasarkan usia onset, neurologic signs, atypical course, dan red flags.
+
 ## Flashcard {kartu}
 
-- [Mental Status Examination pada Pasien dengan Waham] Jelaskan Appearance dan behavior dalam konteks Mental Status Examination pada Pasien dengan Waham. :: Tenang, guarded, suspicious, agitated, atau cooperative?
-- [Mental Status Examination pada Pasien dengan Waham] Apa yang dimaksud dengan Speech pada Mental Status Examination pada Pasien dengan Waham? :: Normal, pressured, poverty of speech, atau disorganized?
-- [Mental Status Examination pada Pasien dengan Waham] Jelaskan Mood dan affect dalam konteks Mental Status Examination pada Pasien dengan Waham. :: Depresi, mania, iritabilitas, anxiety, congruent/incongruent?
-- [Mental Status Examination pada Pasien dengan Waham] Apa yang dimaksud dengan Thought form pada Mental Status Examination pada Pasien dengan Waham? :: Linear dan goal-directed atau derailment/incoherence?
-- [Mental Status Examination pada Pasien dengan Waham] Apa yang dimaksud dengan Thought content pada Mental Status Examination pada Pasien dengan Waham? :: Tema waham, conviction, preoccupation, impact, referential ideas, suicidality/homicidality.
-- [Mental Status Examination pada Pasien dengan Waham] Apa yang dimaksud dengan Perception pada Mental Status Examination pada Pasien dengan Waham? :: Hallucinations? modalitas? terkait tema waham atau tidak?
-- [Mental Status Examination pada Pasien dengan Waham] Apa yang dimaksud dengan Cognition pada Mental Status Examination pada Pasien dengan Waham? :: Orientation, attention, memory—penting untuk menyingkirkan delirium/neurocognitive disorder.
-- [Mental Status Examination pada Pasien dengan Waham] Apa yang dimaksud dengan Insight pada Mental Status Examination pada Pasien dengan Waham? :: Apakah pasien mengakui kemungkinan penjelasan lain?
-- [Mental Status Examination pada Pasien dengan Waham] Apa yang dimaksud dengan Judgment pada Mental Status Examination pada Pasien dengan Waham? :: Apakah keyakinan mendorong perilaku berbahaya?
-- [↓] Jelaskan Cari secondary causes dalam konteks ↓ (Gangguan Waham). :: Substance • medication • dementia • seizure • endocrine/metabolic • structural/autoimmune CNS disease
-- [↓] Apa yang dimaksud dengan Risk assessment pada ↓ (Gangguan Waham)? :: Suicide • violence • stalking • self-neglect • self-injury
-- [Gangguan Waham] Apa yang dimaksud dengan Waham pada Gangguan Waham? :: Keyakinan yang dipegang dengan keyakinan tinggi, tidak mudah dikoreksi oleh bukti yang berlawanan, dan tidak dapat dijelaskan hanya oleh norma budaya, agama, atau subkultur pasien. Penilaian harus mempertimbangkan konteks budaya dan pengalaman individu
-- [Gangguan Waham] Apa yang dimaksud dengan DELUSION pada Gangguan Waham? :: Fixed belief + conviction tinggi + sulit dikoreksi oleh counter-evidence
-- [Gangguan Waham] Apa yang dimaksud dengan OBSESSION pada Gangguan Waham? :: Pikiran/impuls intrusif, biasanya dirasakan berasal dari pikiran sendiri dan sering diakui sebagai tidak masuk akal atau berlebihan; insight dapat bervariasi
-- [Gangguan Waham] Apa yang dimaksud dengan OVERVALUED IDEA pada Gangguan Waham? :: Keyakinan sangat dominan dan emosional, tetapi biasanya masih lebih dapat diperdebatkan daripada waham
-- [Gangguan Waham] Apa yang dimaksud dengan “Pasien waham pada Gangguan Waham? :: Langsung konfrontasi keras agar sadar.”
-- [Risk Assessment — Bagian Wajib] Sebutkan hal-hal penting tentang Tanyakan secara langsung tetapi tenang pada Risk Assessment — Bagian Wajib. :: • Apakah pasien merasa perlu melindungi diri?
-  • Apakah memiliki senjata/akses ke alat berbahaya?
-  • Apakah pernah mengikuti, mengawasi, mengancam, atau menyerang orang yang dianggap terkait?
-  • Ada suicidal ideation karena merasa tidak ada jalan keluar?
-  • Ada homicidal ideation?
-  • Ada anak/pasangan yang ikut terancam?
-- [Risk Assessment — Bagian Wajib] Sebutkan hal-hal penting tentang Tema dengan perhatian khusus pada Risk Assessment — Bagian Wajib. :: • Persecutory → defensive violence risk
-  • Jealous → intimate partner violence risk
-  • Erotomanic → stalking/boundary risk
-  • Somatic → self-injury akibat “mengeluarkan penyakit/parasite”
-- [Waham Primer, Sekunder, dan Struktur Pengalaman] Apa poin high-yield (pearl) tentang Waham Primer, Sekunder, dan Struktur Pengalaman? :: Isi waham yang aneh tidak otomatis = skizofrenia. Lihat seluruh sindrom.
-- [Skizofrenia] Apa korelasi klinis dari Skizofrenia (Gangguan Waham)? :: Pasien dengan waham persecutory yang sangat systematized, bicara linear, tanpa prominent hallucination/negative symptoms/disorganization, dan fungsi relatif utuh di luar waham → pikirkan delusional disorder, tetapi secondary causes tetap harus dievaluasi.
+- [Konsep] Apa yang dimaksud dengan waham pada seorang pasien? :: Keyakinan salah yang menetap, tak bisa dikoreksi.
+- [Konsep] Apa beda waham dengan pikiran obsesi pada pasien? :: Obsesi disadari mengganggu dan sering dianggap berlebihan.
+- [Jenis] Apa isi keyakinan pada waham jenis erotomanik itu? :: Merasa dicintai seseorang.
+- [Jenis] Apa isi keyakinan pada waham jenis cemburu itu? :: Pasangan dianggap tidak setia.
+- [Jenis] Apa isi keyakinan pada waham jenis kejar (persekutorik)? :: Merasa diancam atau dicelakai.
+- [Jenis] Bagaimana fungsi sehari-hari pada gangguan waham secara umum? :: Relatif terjaga di luar isi waham.
+- [Jenis] Apa obat yang dipakai pada kasus gangguan waham? :: Antipsikotik.
+- [Jenis] Apa hal penting dinilai pada pasien waham cemburu? :: Risiko kekerasan terhadap pasangan.

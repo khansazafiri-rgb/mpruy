@@ -101,6 +101,10 @@ Secara permukaan, lower lobes menempati bagian posterior paru yang luas. Karena 
 
 Fissures dapat tidak lengkap atau memiliki accessory fissures sebagai variasi anatomi. Pada imaging dan operasi, variasi fissure dapat memengaruhi interpretasi lobar boundary dan penyebaran proses penyakit.
 
+```visual
+{"jenis":"banding","judul":"Paru kanan dan kiri","panel":[{"judul":"Kanan","nilai":["Tiga","Oblik dan horizontal","Bronkus lebih tegak, lebar, pendek"],"nada":"info"},{"judul":"Kiri","nilai":["Dua","Oblik","Lingula dan impresi jantung"],"nada":"warn"}],"baris":["Lobus","Fisura","Khas"]}
+```
+
 ## Root, Hilum, dan Pulmonary Ligament
 
 Hilum adalah area pada mediastinal surface lung tempat struktur masuk dan keluar. Root of lung adalah kumpulan struktur tersebut beserta sleeve pleura yang menghubungkan lung dengan mediastinum. Jadi hilum adalah “pintu pada permukaan paru”, sedangkan root adalah “bundle yang melewati pintu”.
@@ -117,6 +121,10 @@ Isi root secara umum:
 
 Pleural reflection di sekitar root memanjang inferior sebagai pulmonary ligament. Fold ini membantu memberi kelonggaran untuk pergerakan root selama respirasi dan menghubungkan mediastinal dengan visceral pleura.
 
+![Permukaan mediastinal paru kanan: hilum, bronkus eparterial, arteri dan vena pulmonalis.](https://upload.wikimedia.org/wikipedia/commons/3/32/Gray972.png "Gray972, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Permukaan mediastinal paru kiri: arteri pulmonalis di atas bronkus, dan incisura cardiaca.](https://upload.wikimedia.org/wikipedia/commons/d/dd/Gray973.png "Gray973, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ### Relasi high-yield
 
 Phrenic nerve berjalan anterior terhadap root of lung bersama pericardiacophrenic vessels. Vagus nerve berjalan posterior terhadap root. Mnemonic: phrenic in front, vagus behind.
@@ -128,8 +136,6 @@ Hubungan pulmonary artery dengan bronchus sering diingat dengan RALS:
 
 Pada sisi kanan, superior lobar bronchus dapat berada superior terhadap pulmonary artery dan dikenal sebagai eparterial bronchus. Pulmonary veins cenderung menempati bagian lebih anterior/inferior dari hilum. Susunan tepat memiliki variasi dan harus dipahami tiga dimensi, bukan hanya sebagai satu urutan linear.
 
-![Hilum paru kanan dan kiri untuk orientasi bronchus, pulmonary artery, dan pulmonary veins.](https://lh3.googleusercontent.com/d/1IlCDahsOkZ4Vce_bX2zf0-ecOTihWrVa "“Birika hiloa.png”, Gray’s Anatomy/Henry Vandyke Carter via Wikimedia Commons, CC0 1.0; digunakan hanya sebagai orientasi hilum")
-
 ## Trachea, Carina, dan Main Bronchi
 
 Trachea dimulai di inferior border cricoid cartilage sekitar level C6 dan turun ke thorax. Bifurcatio tracheae/carina secara klasik berada sekitar sternal angle dan T4–T5 plane pada orang dewasa, tetapi posisinya berubah dengan respirasi dan postur.
@@ -140,6 +146,8 @@ Right main bronchus lebih pendek, lebih lebar, dan lebih vertikal daripada left 
 
 Carina sangat sensitif terhadap iritasi dan merupakan landmark penting pada bronchoscopy. Dari main bronchi, airway bercabang menjadi lobar bronchi sesuai jumlah lobes, lalu segmental bronchi sesuai bronchopulmonary segments.
 
+![Laring, trakea, bronkus, dan gambaran dinding trakea.](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2308_The_Trachea.jpg/960px-2308_The_Trachea.jpg "2308 The Trachea, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Bronchial Tree dan Peralihan ke Respiratory Zone
 
 **Urutan besar airway**: Trachea → main/primary bronchi → lobar/secondary bronchi → segmental/tertiary bronchi → smaller bronchi → bronchioles → terminal bronchioles → respiratory bronchioles → alveolar ducts → alveolar sacs/alveoli.
@@ -147,6 +155,12 @@ Carina sangat sensitif terhadap iritasi dan merupakan landmark penting pada bron
 Bronchi mempunyai cartilage dalam dindingnya. Semakin distal, cartilage berubah dari rings/plates menjadi lebih kecil dan akhirnya tidak ada pada bronchioles. Bronchioles memiliki proporsi smooth muscle yang relatif penting terhadap diameter lumen. Terminal bronchiole adalah ujung conducting zone; respiratory bronchiole merupakan awal respiratory zone karena dindingnya mulai memiliki alveoli.
 
 ![Bronchial–alveolar anatomy: terminal/respiratory bronchioles, alveolar ducts, alveoli, pulmonary vessels, dan autonomic nerve. Patrick J. Lynch/Yale via Wikimedia Commons, CC BY 2.5.](https://lh3.googleusercontent.com/d/1Q536fSnYpWEDe0eTeaHHMzx7t1qr8xVH "“Bronchial anatomy.jpg”, Patrick J. Lynch/Yale via Wikimedia Commons, CC BY 2.5")
+
+![Dari bronkiolus terminalis sampai alveolus: awal zona respiratorik.](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2309_The_Respiratory_Zone.jpg/960px-2309_The_Respiratory_Zone.jpg "2309 The Respiratory Zone, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+```visual
+{"jenis":"alur","judul":"Percabangan jalan napas","langkah":[{"t":"Trakea","nada":"info"},{"t":"Bronkus utama, lobaris, segmentalis","d":"Zona konduksi","nada":"info"},{"t":"Bronkiolus terminalis","d":"Akhir zona konduksi","nada":"warn"},{"t":"Bronkiolus respiratorius","nada":"good"},{"t":"Duktus dan sakus alveolaris","d":"Pertukaran gas","nada":"good"}]}
+```
 
 ## Bronchopulmonary Segments
 
@@ -193,7 +207,7 @@ Inferior lobe:
 
 Buku dapat menuliskan 8, 9, atau 10 segment pada left lung tergantung apakah segment yang menyatu dihitung terpisah. Untuk belajar, simpan dua hal sekaligus: pola konseptual “10 segmental territories” dan fakta bahwa left lung sering menunjukkan fusion S1+2 serta S7+8.
 
-![Peta bronchopulmonary segments kanan dan kiri.](https://lh3.googleusercontent.com/d/1yiWvqWaVyFxm4qAS3_wV_lr7gzgWpqLh "“Bronchopulmonary segments.png”, Wikimedia Commons, public domain")
+![Skema segmen bronkopulmoner kanan dan kiri. AP apikal, P posterior, AN anterior, L lateral, M medial, SL/IL lingula superior/inferior, S superior, AB/LB/PB/MB basal anterior/lateral/posterior/medial, APP apikoposterior, AMB anteromedial basal.](https://lh3.googleusercontent.com/d/1yiWvqWaVyFxm4qAS3_wV_lr7gzgWpqLh "“Bronchopulmonary segments.png”, Wikimedia Commons, public domain")
 
 ## Mekanika Respirasi dalam Perspektif Anatomi
 
@@ -237,6 +251,8 @@ Paru mempunyai dua jaringan lymphatic utama:
 
 Lymphatic drainage tidak selalu tetap ipsilateral. Sebagian lymph—terutama dari lower lobes—dapat menyeberang melalui tracheobronchial pathways. Ini penting saat memahami pola penyebaran lung malignancy, tetapi precise staging memerlukan nomenklatur nodal klinis dan imaging khusus.
 
+![Kelenjar getah bening trakeobronkial dan paratrakeal.](https://upload.wikimedia.org/wikipedia/commons/7/76/Gray622.png "Gray622, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Autonomic Innervation of the Lungs
 
 Anterior dan posterior pulmonary plexuses terbentuk dari parasympathetic fibers n. vagus dan sympathetic fibers dari sympathetic trunks, disertai visceral afferents. Serabut mengikuti bronchial tree dan vessels ke dalam lung.
@@ -268,11 +284,15 @@ Lateral chest memperlihatkan kontribusi upper, middle/lingular, dan lower lobes 
 
 Hubungan surface border yang high-yield tetap: lung 6–8–10 dan pleura 8–10–12 pada garis landmark klasik. Inferior lung turun pada deep inspiration sehingga posisi saat pemeriksaan dapat berbeda dari quiet-respiratory projection.
 
+![Foto toraks PA normal.](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Chest_Xray_PA_3-8-2010.png/960px-Chest_Xray_PA_3-8-2010.png "Chest Xray PA 3-8-2010, Stillwaterising, via Wikimedia Commons, CC0")
+
 ## Clinical Correlations {klinis}
 
 ### Pneumothorax
 
 Pneumothorax adalah udara dalam pleural cavity yang memutus sebagian coupling pleura dan dapat menyebabkan lung collapse. “Tension” pneumothorax melibatkan peningkatan tekanan intrapleural yang dapat menggeser mediastinal structures dan mengganggu venous return; ini adalah keadaan klinis emergensi. Bab anatomi menekankan ruang dan mekanismenya, bukan algoritme terapi.
+
+![Pneumotoraks kiri (sisi kanan gambar): paru kolaps ke hilum, sisanya hitam tanpa corakan paru.](https://upload.wikimedia.org/wikipedia/commons/2/2f/Pneumothorax_CXR.jpg "Pneumothorax CXR, Photographed by User Clinical Cases 00:42, 7 November 2006, via Wikimedia Commons, CC BY-SA 2.5")
 
 ### Pleural effusion, hemothorax, dan empyema
 
@@ -302,6 +322,28 @@ Nyeri tajam yang berubah dengan respirasi lebih mudah terlokalisasi bila parieta
 
 K14 menampilkan percussion sebagai clinical correlation. Perkusi membandingkan resonance jaringan di bawah chest wall; udara normal paru menghasilkan karakter resonan, sedangkan cairan atau jaringan padat dapat mengubah karakter bunyi. Interpretasi harus dikombinasikan dengan inspeksi, palpasi, auskultasi, dan imaging sesuai konteks.
 
+## Aspirasi: Ke Mana Benda Asing Jatuh?
+
+Bronkus utama kanan lebih **pendek, lebar, dan vertikal**. Tujuan akhirnya bergantung posisi badan:
+
+- **Berbaring telentang**: segmen **superior lobus inferior kanan**.
+- **Duduk atau berdiri tegak**: segmen **basal posterior lobus inferior kanan**.
+
+## Detail yang Sering Ditanyakan
+
+- **Trakea** mulai setinggi **C6** di bawah kartilago krikoid. Dinding belakangnya (**pars membranacea**) berisi m. trachealis; kontraksinya **menyempitkan lumen** sehingga udara batuk mengalir lebih cepat. Bagian belakang yang lunak memberi ruang esofagus mengembang.
+- **Carina** sangat peka; rangsangan memicu **batuk**.
+- **Bronkus utama kiri** lewat di bawah arkus aorta.
+- Di hilum, dari depan ke belakang: **vena pulmonalis → arteri pulmonalis → bronkus**.
+- **V. bronchialis** kanan bermuara ke v. azygos, kiri ke v. hemiazygos aksesoria.
+- Batas bawah di garis paravertebral: paru sekitar **T10**, pleura sekitar **T12**.
+
+> [!klinis] Suara serak dari dalam toraks
+> Pembesaran kelenjar getah bening di jendela aortopulmonal atau tumor hilum kiri dapat menekan **n. laryngeus recurrens kiri**.
+
+> [!klinis] Segitiga aman untuk selang dada
+> Dibatasi tepi depan **latissimus dorsi**, tepi lateral **pectoralis major**, dan garis setinggi ruang interkostal V, dengan puncak di ketiak. Selang masuk lewat dinding toraks lateral, tetap di atas tepi atas iga.
+
 ## High-Yield & Exam Traps {highyield}
 
 - Pleura visceralis melekat pada lung dan masuk fissures; pleura parietalis melapisi thoracic wall, diaphragm, dan mediastinum.
@@ -328,50 +370,27 @@ K14 menampilkan percussion sebagai clinical correlation. Perkusi membandingkan r
 
 ## Flashcard {kartu}
 
-- [Bagian pleura parietalis] Apa yang dimaksud dengan Costal pleura pada Pleura dan Pleural Cavity? :: Melapisi permukaan internal ribs, intercostal spaces, dan lateral thoracic wall.
-- [Bagian pleura parietalis] Apa yang dimaksud dengan Mediastinal pleura pada Pleura dan Pleural Cavity? :: Melapisi sisi lateral mediastinum dan berlanjut ke visceral pleura di root.
-- [Bagian pleura parietalis] Apa yang dimaksud dengan Diaphragmatic pleura pada Pleura dan Pleural Cavity? :: Menutupi superior surface diaphragm.
-- [Bagian pleura parietalis] Apa yang dimaksud dengan Cervical pleura/cupula pada Pleura dan Pleural Cavity? :: Memanjang ke root of neck di atas costa I; bagian ini diperkuat oleh suprapleural membrane/Sibson fascia.
-- [Bronchial Tree dan Peralihan ke Respiratory Zone] Jelaskan Urutan besar airway dalam konteks Bronchial Tree dan Peralihan ke Respiratory Zone. :: Trachea → main/primary bronchi → lobar/secondary bronchi → segmental/tertiary bronchi → smaller bronchi → bronchioles → terminal bronchioles → respiratory bronchioles → alveolar ducts → alveolar sacs/alveoli.
-- [Pulmonary Circulation] Pada Pulmonary Circulation, apa alur utamanya (Anatomi Paru & Saluran Napas)? :: Right ventricle → pulmonary trunk → right/left pulmonary arteries → lobar/segmental arterial branches → alveolar capillary networks → pulmonary venules → superior/inferior pulmonary veins → left atrium.
-- [Lymphatic Drainage] Jelaskan Aliran secara sederhana dalam konteks Lymphatic Drainage (Anatomi Paru & Saluran Napas). :: Pulmonary/intrapulmonary nodes → bronchopulmonary (hilar) nodes → inferior dan superior tracheobronchial nodes → paratracheal nodes → bronchomediastinal trunks → venous angles atau lymphatic ducts sesuai sisi dan variasi.
-- [Anatomi Paru & Saluran Napas] Apa yang dimaksud dengan Pleural cavity pada Anatomi Paru & Saluran Napas? :: Potential space dengan sedikit fluid, bukan rongga normal berisi udara
-- [Anatomi Paru & Saluran Napas] Apa yang perlu diketahui tentang Inferior border pada Anatomi Paru & Saluran Napas? :: Lung 6–8–10; pleura 8–10–12 pada landmark klasik
-- [Anatomi Paru & Saluran Napas] Apa yang dimaksud dengan Lingula pada Anatomi Paru & Saluran Napas? :: Bagian superior lobe kiri, bukan lobe ketiga
-- [Anatomi Paru & Saluran Napas] Apa yang perlu diketahui tentang RALS pada Anatomi Paru & Saluran Napas? :: Right pulmonary artery anterior to bronchus; left pulmonary artery superior to bronchus
-- [Anatomi Paru & Saluran Napas] Apa jawaban atau kesimpulan untuk petunjuk berikut: Right main bronchus lebih pendek, lebar, dan vertikal pada Anatomi Paru & Saluran Napas? :: Aspiration lebih sering ke kanan
-- [Batas permukaan klasik] Sebutkan batas inferior lung pada quiet respiration secara klasik diproyeksikan kira-kira pada Batas permukaan klasik. :: • Rib VI pada midclavicular line
-  • Rib VIII pada midaxillary line
-  • Rib X dekat scapular/paravertebral line
-- [Root, Hilum, dan Pulmonary Ligament] Sebutkan isi root secara umum pada Root, Hilum, dan Pulmonary Ligament. :: • Main/lobar bronchus
-  • Pulmonary artery
-  • Superior dan inferior pulmonary veins
-  • Bronchial arteries dan veins
-  • Lymphatics dan bronchopulmonary nodes
-  • Autonomic nerves dari pulmonary plexus
-  • Connective tissue
-- [Right lung] Sebutkan hal-hal penting tentang Superior lobe pada Right lung (Anatomi Paru & Saluran Napas). :: • S1 apical
-  • S2 posterior
-  • S3 anterior
-- [Right lung] Sebutkan hal-hal penting tentang Middle lobe pada Right lung (Anatomi Paru & Saluran Napas). :: • S4 lateral
-  • S5 medial
-- [Right lung] Sebutkan hal-hal penting tentang Inferior lobe pada Right lung (Anatomi Paru & Saluran Napas). :: • S6 superior
-  • S7 medial basal
-  • S8 anterior basal
-  • S9 lateral basal
-  • S10 posterior basal
-- [Left lung] Sebutkan hal-hal penting tentang Superior lobe pada Left lung (Anatomi Paru & Saluran Napas). :: • S1+2 apicoposterior—sering merupakan gabungan apical dan posterior
-  • S3 anterior
-  • S4 superior lingular
-  • S5 inferior lingular
-- [Left lung] Sebutkan hal-hal penting tentang Inferior lobe pada Left lung (Anatomi Paru & Saluran Napas). :: • S6 superior
-  • S7+8 anteromedial basal sering bergabung, walaupun S7 medial basal dan S8 anterior basal dapat dipisahkan pada beberapa klasifikasi/individu
-  • S9 lateral basal
-  • S10 posterior basal
-- [Surface Anatomy dan Auscultation] Sebutkan hal-hal penting tentang Anterior chest pada Surface Anatomy dan Auscultation (Anatomi Paru & Saluran Napas). :: • Upper lobes mendominasi
-  • Right middle lobe dinilai terutama di right anterolateral chest
-  • Lingula dinilai di left anterolateral chest
-- [Surface Anatomy dan Auscultation] Sebutkan hal-hal penting tentang Posterior chest pada Surface Anatomy dan Auscultation (Anatomi Paru & Saluran Napas). :: • Lower lobes menempati area besar di bawah level scapular spine
-  • Upper lobes hanya menempati area superior yang relatif lebih kecil
-- [Batas permukaan klasik] Bagaimana cara mengingat Batas permukaan klasik (Anatomi Paru & Saluran Napas)? :: Lung 6–8–10, pleura 8–10–12. Angka ini adalah landmark anatomi klasik, bukan batas absolut; posisi berubah dengan fase respirasi, postur, habitus, dan variasi individual.
-- [Pulmonary Circulation] Apa jebakan yang sering muncul pada soal tentang Pulmonary Circulation (Anatomi Paru & Saluran Napas)? :: “artery” dan “vein” ditentukan arah aliran relatif terhadap heart, bukan oxygen content. Pulmonary artery membawa deoxygenated blood; pulmonary vein membawa oxygenated blood.
+- [Pleura] Pleura mana yang peka nyeri? :: Parietalis (persarafan somatik).
+- [Pleura] Persarafan pleura kostal dan mediastinal? :: Kostal: nn. intercostales. Mediastinal: n. phrenicus.
+- [Pleura] Batas bawah paru dan pleura (midklavikula, midaksila, paravertebral)? :: Paru 6-8-10, pleura 8-10-12.
+- [Pleura] Apa nama resesus pleura yang paling besar? :: Costodiaphragmaticus.
+- [Pleura] Kenapa resesus costomediastinal kiri lebih nyata? :: Ada incisura cardiaca paru kiri.
+- [Pleura] Apa fungsi ligamentum pulmonale pada radix paru? :: Memberi ruang gerak radix paru saat bernapas.
+- [Paru dan bronkus] Lobus dan fisura paru kanan dan kiri? :: Kanan: 3 lobus, fisura obliqua dan horizontalis. Kiri: 2 lobus, fisura obliqua.
+- [Paru dan bronkus] Padanan lobus medius di paru kiri? :: Lingula.
+- [Paru dan bronkus] Bronkus mana yang termasuk bronkus eparterial? :: Bronkus lobaris superior kanan.
+- [Paru dan bronkus] Posisi a. pulmonalis terhadap bronkus? :: Kanan di anterior, kiri di superior.
+- [Paru dan bronkus] Akhir zona konduksi dan awal zona respiratorik? :: Bronkiolus terminalis; bronkiolus respiratorius.
+- [Paru dan bronkus] Apa beda struktur bronkiolus dengan bronkus paru? :: Bronkiolus tidak punya kartilago.
+- [Segmen dan pembuluh] Yang membentuk satu segmen bronkopulmoner? :: Bronkus segmental dan cabang a. pulmonalisnya.
+- [Segmen dan pembuluh] Penanda batas antar segmen saat operasi? :: V. pulmonalis intersegmental.
+- [Segmen dan pembuluh] Apa beda sirkulasi pulmonal dan bronkial paru? :: Pulmonal untuk pertukaran gas; bronkial memberi nutrisi jaringan paru.
+- [Segmen dan pembuluh] Dari pembuluh mana arteri bronkialis terutama berasal? :: Terutama aorta torakalis.
+- [Segmen dan pembuluh] Kenapa ada sedikit darah kurang oksigen di atrium kiri? :: Sebagian darah bronkial bermuara ke vena pulmonalis.
+- [Segmen dan pembuluh] Aliran limfe paru pertama kali ke mana? :: Nodi pulmonales dan bronchopulmonales.
+- [Klinis] Aspirasi saat telentang ke segmen mana? :: Superior lobus inferior kanan.
+- [Klinis] Aspirasi saat tegak ke segmen mana? :: Basal posterior lobus inferior kanan.
+- [Klinis] Refleks apa yang muncul bila carina teriritasi? :: Batuk.
+- [Klinis] Tusukan torakosentesis di mana terhadap iga? :: Tepat di atas tepi superior iga bawah.
+- [Klinis] Nyeri alih pleura diafragma bagian tengah? :: Bahu sisi yang sama.
+- [Klinis] Efek simpatis dan parasimpatis pada bronkus? :: Simpatis: dilatasi. Parasimpatis: konstriksi dan sekresi.

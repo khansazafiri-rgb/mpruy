@@ -758,6 +758,14 @@ Pikirkan staghorn calculus bila sesuai imaging.
 19. Mengabaikan waktu penyimpanan specimen.
 20. Mengobati asymptomatic bacteriuria hanya berdasarkan urinalysis tanpa mempertimbangkan indikasi klinis.
 
+```visual
+{"jenis":"pasangan","judul":"Temuan urine dan artinya","pasangan":[{"a":"Silinder eritrosit","b":"Kerusakan glomerulus"},{"a":"Silinder leukosit","b":"Pielonefritis atau nefritis interstisial"},{"a":"Nitrit positif","b":"Bakteri pereduksi nitrat"},{"a":"Protein banyak dengan oval fat body","b":"Sindrom nefrotik"},{"a":"Keton","b":"Puasa atau ketoasidosis"}]}
+```
+
+```visual
+{"jenis":"alur","judul":"Membaca urinalisis","langkah":[{"t":"Periksa cara pengambilan sampel","d":"Pancaran tengah","nada":"info"},{"t":"Makroskopis: warna dan kejernihan","nada":"info"},{"t":"Carik celup","nada":"warn"},{"t":"Sedimen mikroskopik","nada":"warn"},{"t":"Cocokkan dengan klinis","nada":"good"}]}
+```
+
 ## High-Yield Exam Pearls — Interpretasi Analisis Urin {highyield}
 
 1. Urinalysis = physical + dipstick + microscopy.
@@ -817,64 +825,19 @@ Pikirkan staghorn calculus bila sesuai imaging.
 
 ## Flashcard {kartu}
 
-- [Warna Urine — Clue, Bukan Diagnosis] Apa yang dimaksud dengan Normal pada Warna Urine — Clue, Bukan Diagnosis? :: Kuning pucat sampai amber akibat urochrome.
-- [Calcium Oxalate Crystals] Pada Calcium Oxalate Crystals, apa ethylene glycol cluenya? :: High anion gap metabolic acidosis + AKI + calcium oxalate crystals.
-- [Pola Kasus: Cystitis] Pada Interpretasi Analisis Urin, apa gejalanya? :: Dysuria, frequency, urgency.
-- [Pola Kasus: Glomerulonephritis] Apa interpretasinya pada Interpretasi Analisis Urin? :: Active nephritic sediment.
-- [Interpretasi Analisis Urin] Apa yang dimaksud dengan Urinalysis pada Interpretasi Analisis Urin? :: Physical + dipstick + microscopy
-- [Interpretasi Analisis Urin] Apa yang dimaksud dengan Blood positif + banyak RBC pada Interpretasi Analisis Urin? :: Hematuria
-- [Interpretasi Analisis Urin] Apa yang dimaksud dengan Blood positif + no RBC pada Interpretasi Analisis Urin? :: Myoglobinuria/hemoglobinuria
-- [Interpretasi Analisis Urin] Apa yang dimaksud dengan RBC cast pada Interpretasi Analisis Urin? :: Glomerulonephritis sampai terbukti bukan
-- [Interpretasi Analisis Urin] Apa yang dimaksud dengan WBC cast pada Interpretasi Analisis Urin? :: Pyelonephritis atau interstitial nephritis
-- [Interpretasi Analisis Urin] Apa yang dimaksud dengan Muddy brown granular cast pada Interpretasi Analisis Urin? :: Acute tubular injury
-- [Interpretasi Analisis Urin] Apa yang dimaksud dengan Fatty cast/oval fat body pada Interpretasi Analisis Urin? :: Nephrotic syndrome
-- [Interpretasi Analisis Urin] Apa yang dimaksud dengan Broad waxy cast pada Interpretasi Analisis Urin? :: Advanced CKD
-- [Interpretasi Analisis Urin] Apa yang dimaksud dengan Squamous epithelial cells banyak pada Interpretasi Analisis Urin? :: Kualitas clean-catch buruk
-- [Interpretasi Analisis Urin] Apa yang dimaksud dengan Struvite pada Interpretasi Analisis Urin? :: Coffin-lid + alkaline urine + urease-positive organism
-- [Interpretasi Analisis Urin] Apa yang dimaksud dengan Cystine pada Interpretasi Analisis Urin? :: Hexagonal crystal
-- [Interpretasi Analisis Urin] Apa yang perlu diingat tentang Glucosuria dengan normoglycemia pada Interpretasi Analisis Urin? :: Proximal tubular defect/SGLT2 effect
-- [Tiga Komponen Urinalysis] Sebutkan hal-hal penting tentang Urinalysis rutin pada Tiga Komponen Urinalysis (Interpretasi Analisis Urin). :: • Pemeriksaan fisik: warna, kejernihan, specific gravity
-  • Pemeriksaan kimia dengan dipstick: pH, protein, blood/heme, glucose, ketone, bilirubin, urobilinogen, nitrite, leukocyte esterase
-  • Pemeriksaan mikroskopis: RBC, WBC, epithelial cells, casts, crystals, bacteria, yeast, dan unsur lain
-- [Warna Urine — Clue, Bukan Diagnosis] Sebutkan perubahan warna high-yield pada Warna Urine — Clue, Bukan Diagnosis. :: • Merah/pink → RBC, hemoglobin, myoglobin, beetroot, obat tertentu
-  • Coklat/tea/cola → glomerular hematuria, hemoglobin/myoglobin, bilirubin
-  • Orange → bilirubin, obat tertentu
-  • Keruh → WBC, RBC, crystals, bacteria, semen, kontaminasi
-  • Sangat pucat → dilute urine
-- [Albuminuria — UACR] Sebutkan kategori umum pada Albuminuria — UACR. :: • A1 <30 mg/g
-  • A2 30–300 mg/g
-  • A3 >300 mg/g
-- [Hematuria Glomerular vs Nonglomerular] Sebutkan hal-hal penting tentang Glomerular hematuria pada Hematuria Glomerular vs Nonglomerular (Interpretasi Analisis Urin). :: • Dysmorphic RBC
-  • Acanthocytes
-  • RBC casts
-  • Proteinuria dapat menyertai
-  • Urine dapat tampak tea/cola-colored
-- [Hematuria Glomerular vs Nonglomerular] Sebutkan hal-hal penting tentang Nonglomerular hematuria pada Hematuria Glomerular vs Nonglomerular (Interpretasi Analisis Urin). :: • RBC lebih isomorphic
-  • Clots dapat muncul
-  • Sumber dapat berupa stone, tumor, infection, trauma, prostate, bladder, ureter
-- [Nitrite] Sebutkan hal-hal penting tentang Nitrite negatif TIDAK menyingkirkan UTI karena (Interpretasi Analisis Urin). :: • Tidak semua organisme menghasilkan nitrite
-  • Urine terlalu singkat berada di bladder
-  • Diet nitrate rendah
-  • Bacterial load rendah
-- [Epithelial Cells] Sebutkan hal-hal penting tentang Squamous epithelial cells (Interpretasi Analisis Urin). :: • Biasanya dari distal urethra/genital tract
-  • Jumlah banyak → contamination clue
-- [Epithelial Cells] Sebutkan hal-hal penting tentang Transitional/urothelial cells pada Epithelial Cells (Interpretasi Analisis Urin). :: • Berasal dari renal pelvis, ureter, bladder
-  • Dapat meningkat setelah instrumentation atau inflammation
-- [Epithelial Cells] Sebutkan hal-hal penting tentang Renal tubular epithelial cells (Interpretasi Analisis Urin). :: • Mengarah ke tubular injury bila banyak
-  • Dapat muncul bersama epithelial cell casts
-- [Crystals — Prinsip Besar] Sebutkan hal-hal penting tentang Crystals dipengaruhi pada Crystals — Prinsip Besar (Interpretasi Analisis Urin). :: • Urine pH
-  • Solute concentration
-  • Temperature
-  • Obat
-  • Metabolic abnormalities
-- [Uric Acid Crystals] Sebutkan morfologi bervariasi pada Uric Acid Crystals. :: • Rhomboid
-  • Diamond
-  • Rosette
-- [Drug Crystals] Sebutkan contoh yang sering dibahas pada Drug Crystals (Interpretasi Analisis Urin). :: • Sulfonamides
-  • Acyclovir
-  • Indinavir
-  • Methotrexate
-- [Isosthenuria] Apa poin high-yield (pearl) tentang Isosthenuria (Interpretasi Analisis Urin)? :: SG “fixed” sekitar 1.010 pada pasien CKD berat = pikirkan isosthenuria.
-- [RBC Cast] Apa poin high-yield (pearl) tentang RBC Cast (Interpretasi Analisis Urin)? :: Hematuria + proteinuria + RBC casts = nephritic glomerular process sampai terbukti bukan.
-- [Granular / Muddy Brown Cast] Apa poin high-yield (pearl) tentang Granular / Muddy Brown Cast? :: Muddy brown cast = acute tubular injury sampai terbukti sebaliknya.
-- [Cystine Crystals] Apa poin high-yield (pearl) tentang Cystine Crystals (Interpretasi Analisis Urin)? :: Hexagonal crystal = cystine sampai terbukti sebaliknya.
+- [Fisik dan dipstick] Apa arti berat jenis urine menetap sekitar 1,010? :: Isostenuria: gangguan memekatkan dan mengencerkan urine.
+- [Fisik dan dipstick] Mengapa urine bisa sangat alkali dan berbau amonia? :: Bakteri pemecah urea.
+- [Fisik dan dipstick] Protein apa yang terutama terdeteksi oleh dipstick urine? :: Albumin.
+- [Fisik dan dipstick] Apa arti darah dipstick positif tanpa eritrosit? :: Mioglobinuria atau hemoglobinuria.
+- [Fisik dan dipstick] Mengapa nitrit negatif tidak menyingkirkan infeksi kemih? :: Tidak semua bakteri mereduksi nitrat.
+- [Fisik dan dipstick] Apa arti glukosuria dengan kadar gula darah normal? :: Glukosuria renal (ambang ginjal rendah).
+- [Albuminuria] Berapa rentang ACR pada albuminuria kategori A2? :: 30–300 mg/g.
+- [Albuminuria] Berapa proteinuria harian yang tergolong kisaran nefrotik? :: 3,5 gram atau lebih (dewasa).
+- [Albuminuria] Apa ciri proteinuria transien pada orang sehat? :: Hilang pada pemeriksaan ulang setelah pemicu reda.
+- [Sedimen] Apa arti eritrosit dismorfik dalam pemeriksaan sedimen urine? :: Perdarahan berasal dari glomerulus.
+- [Sedimen] Silinder apa yang khas pada keadaan glomerulonefritis? :: Silinder eritrosit.
+- [Sedimen] Silinder apa yang khas pada penyakit pielonefritis? :: Silinder leukosit.
+- [Sedimen] Temuan sedimen apa yang khas pada sindrom nefrotik? :: Silinder lemak dan oval fat body.
+- [Sedimen] Apa arti banyak sel epitel skuamosa dalam urine? :: Sampel terkontaminasi.
+- [Sedimen] Sebutkan penyebab piuria steril yang perlu dipikirkan dokter. :: IMS, TB, nefritis interstisial, batu.
+- [Sedimen] Mengapa sampel urine harus segera diperiksa di laboratorium? :: Bakteri tumbuh dan pH berubah.

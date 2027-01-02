@@ -134,6 +134,10 @@ PaO₂ adalah tekanan parsial oksigen darah arteri (mmHg) dari arterial blood ga
 
 Nilai P/F dipengaruhi FiO₂, PEEP, waktu sejak perubahan ventilasi, posisi pasien dan hemodinamik. Jangan langsung menyatakan ARDS hanya dari satu nilai P/F tanpa kriteria lain.
 
+```visual
+{"jenis":"kalkulator","judul":"Rasio P/F dan derajat","input":[{"k":"p","l":"PaO2","v":80,"u":"mmHg"},{"k":"f","l":"FiO2","v":60,"u":"%"}],"langkah":[{"k":"r","l":"P/F","f":"p/(f/100)","u":"mmHg"}],"hasil":{"l":"Derajat Berlin","f":"r <= 100 ? 'Berat' : (r <= 200 ? 'Sedang' : (r <= 300 ? 'Ringan' : 'Di atas batas ARDS'))","catatan":"Dinilai dengan PEEP atau CPAP minimal 5 cmH2O."},"contoh":[{"nama":"Berat","nilai":{"p":60,"f":100}},{"nama":"Ringan","nilai":{"p":100,"f":40}}]}
+```
+
 ## Perbedaan Rasio P/F dengan SpO₂/FiO₂ (S/F)
 
 S/F = saturasi pulse oximetry (%) dibagi FiO₂ dalam bentuk pecahan. Pada definisi Global, S/F ≤315 dapat digunakan sebagai alternatif P/F untuk mendeteksi hipoksemia dengan syarat SpO₂ ≤97% dan pengukuran valid.
@@ -232,6 +236,10 @@ Di bagian atas terdapat rumus PBW laki-laki/perempuan. Kartu tengah mengingatkan
 
 **Kunci berpikir**: berat aktual tidak boleh digunakan langsung untuk Vt ARDS, khususnya pasien obesitas. Bagan tidak menunjukkan satu angka PEEP 'wajib' bagi semua pasien karena recruitability serta hemodinamik berbeda.
 
+```visual
+{"jenis":"kalkulator","judul":"Volume tidal protektif","input":[{"k":"t","l":"Tinggi badan","v":165,"u":"cm"},{"k":"s","l":"Jenis kelamin (1 laki-laki, 0 perempuan)","v":1}],"langkah":[{"k":"w","l":"Berat badan prediksi","f":"(s == 1 ? 50 : 45.5) + 0.91*(t-152.4)","u":"kg"}],"hasil":{"l":"Volume tidal 6 mL/kg","f":"w*6","u":"mL","catatan":"Dipakai berat prediksi, bukan berat badan aktual."},"contoh":[{"nama":"Perempuan 155 cm","nilai":{"t":155,"s":0}},{"nama":"Laki-laki 180 cm","nilai":{"t":180,"s":1}}]}
+```
+
 ## Plateau Pressure, PEEP dan Driving Pressure
 
 PLATEAU PRESSURE (Pplat) adalah tekanan yang diukur saat inspiratory hold tanpa aliran pada ventilasi pasif; merefleksikan tekanan elastik sistem respirasi dan digunakan untuk membatasi risiko overdistension. ATS menganjurkan Pplat <30 cmH₂O. Nilai harus diukur dalam keadaan yang sesuai, bukan menyamakan Ppeak dengan Pplat ketika ada resistensi jalan napas.
@@ -263,6 +271,10 @@ Prone pada pasien intubasi membutuhkan tim terlatih, perlindungan tabung endotra
 Pada panel supine, bagian dorsal paru dapat lebih terkompresi oleh jantung/struktur toraks serta edema dependen. Panel prone menunjukkan distribusi aerasi yang lebih homogen pada bagian dorsal dan pembagian strain yang lebih seimbang pada bagian ventral-dorsal.
 
 Gambar tidak menunjukkan bahwa seluruh area dorsal pasti pulih 100% setelah prone; respons berbeda antarpasien. Bukti dewasa untuk prone pada moderate–severe ARDS kuat pada setting intubasi yang memenuhi kriteria, sedangkan penelitian anak PROSpect 2026 memberi hasil berbeda (lihat subbab pediatrik).
+
+```visual
+{"jenis":"alur","judul":"Tangga bantuan pada ARDS","langkah":[{"t":"Ventilasi volume tidal rendah","nada":"good"},{"t":"PEEP sesuai dan strategi cairan konservatif","nada":"info"},{"t":"Posisi tengkurap pada ARDS sedang-berat","nada":"warn"},{"t":"Penyekat neuromuskular pada kasus terpilih","nada":"warn"},{"t":"VV-ECMO bila tetap refrakter","nada":"bad"}]}
+```
 
 ## Corticosteroid pada Ards: Apa Kata Ats dan Sccm 2024?
 
@@ -455,34 +467,11 @@ ARDS = cedera paru inflamasi akut dengan sawar alveolo-kapiler bocor, edema kaya
 
 ## Flashcard {kartu}
 
-- [Penyebab Ards: Direct vs INDIRECT Lung Injury] Jelaskan CEDERA LANGSUNG (pulmonary ARDS) dalam konteks Penyebab Ards: Direct vs INDIRECT Lung Injury. :: Pneumonia bakterial berat, viral pneumonia seperti influenza/COVID, aspirasi isi lambung, inhalasi toksik atau asap, kontusio paru dan cedera inhalasi. Insult mula-mula mengenai epitel alveolar kemudian meluas ke unit alveolo-kapiler.
-- [Fase Histopatologis: Eksudatif, PROLIFERATIF, FIBROTIK] Jelaskan FASE EKSUDATIF (awal) dalam konteks Fase Histopatologis: Eksudatif, PROLIFERATIF, FIBROTIK. :: Kebocoran cairan/protein, kongesti kapiler, eksudat fibrin, neutrofil dan pembentukan membran hialin dapat terjadi. Berat hipoksemia dan penurunan compliance sering berkembang cepat.
-- [Fase Histopatologis: Eksudatif, PROLIFERATIF, FIBROTIK] Jelaskan FASE PROLIFERATIF (hari berikutnya) dalam konteks Fase Histopatologis: Eksudatif, PROLIFERATIF, FIBROTIK. :: Proliferasi pneumosit tipe II, aktivasi fibroblas dan proses reparasi; makrofag membersihkan debris, tetapi beberapa area masih memiliki kolaps serta penebalan interstitium. Organisasi dapat pulih atau menjadi fibrosis.
-- [Definisi Berlin 2012: Empat Komponen] Jelaskan Definisi Berlin 2012 memerlukan dalam konteks Definisi Berlin 2012: Empat Komponen. :: (1) WAKTU: onset dalam 1 minggu setelah insult klinis diketahui atau gejala respiratori baru/memburuk.
-- [Definisi Berlin 2012: Empat Komponen] Apa yang dimaksud dengan (2) PENCITRAAN pada Definisi Berlin 2012: Empat Komponen? :: Opasitas bilateral pada foto toraks atau CT, tidak sepenuhnya dijelaskan efusi, kolaps lobar/paru atau nodul.
-- [Definisi Berlin 2012: Empat Komponen] Jelaskan (3) ASAL EDEMA dalam konteks Definisi Berlin 2012: Empat Komponen. :: Gagal napas tidak dapat dijelaskan sepenuhnya oleh gagal jantung/overload. Jika tidak ada faktor risiko jelas, evaluasi objektif untuk mengeksklusi edema hidrostatik.
-- [Definisi Berlin 2012: Empat Komponen] Apa yang dimaksud dengan (4) OKSIGENASI pada Definisi Berlin 2012: Empat Komponen? :: PaO₂/FiO₂ ≤300 mmHg pada dukungan PEEP/CPAP yang ditentukan (umumnya ≥5 cmH₂O).
-- [Global Definition 2024: Perluasan untuk HFNO, S/F, USG] Apa yang dimaksud dengan OXYGENATION pada Global Definition 2024: Perluasan untuk HFNO, S/F, USG? :: PaO₂/FiO₂ ≤300 ATAU SpO₂/FiO₂ ≤315 jika SpO₂ ≤97% (sat tinggi dapat menyulitkan interpretasi rasio).
-- [Global Definition 2024: Perluasan untuk HFNO, S/F, USG] Apa yang dimaksud dengan PENCITRAAN pada Global Definition 2024: Perluasan untuk HFNO, S/F, USG? :: Selain X-ray/CT, USG paru oleh operator terlatih dapat menunjukkan kehilangan aerasi bilateral berupa B-lines multipel/konsolidasi.
-- [Global Definition 2024: Perluasan untuk HFNO, S/F, USG] Apa yang dimaksud dengan NON-INTUBATED ARDS pada Global Definition 2024: Perluasan untuk HFNO, S/F, USG? :: Dapat didiagnosis pada pasien HFNO dengan flow ≥30 L/menit bila kriteria lain terpenuhi; NIV/CPAP dipertimbangkan menurut ketentuan dukungan.
-- [Global Definition 2024: Perluasan untuk HFNO, S/F, USG] Apa yang dimaksud dengan RESOURCE-LIMITED pada Global Definition 2024: Perluasan untuk HFNO, S/F, USG? :: Disediakan kategori yang tidak memerlukan ABG, PEEP/flow tertentu atau peralatan dukungan yang tidak tersedia, agar penyakit tidak terlewat di layanan dengan sumber daya terbatas.
-- [Menghitung PaO₂/FiO₂ dengan Benar] Pada Menghitung PaO₂/FiO₂ dengan Benar, apa RUMUSnya? :: P/F = PaO₂ (mmHg) ÷ FiO₂ (fraksi).
-- [Analisis Gas Darah: pH, PaCO₂, HCO₃ dan Laktat] Apa yang dimaksud dengan CONTOH ABG pada Analisis Gas Darah: pH, PaCO₂, HCO₃ dan Laktat? :: PH 7,29; PaCO₂ 50 mmHg; PaO₂ 60 pada FiO₂ 0,75; HCO₃ 23. P/F=80 (severe bila kriteria lain). Ada asidemia dengan kontribusi respiratori, tetapi penilaian sepsis, perfusi dan laktat tetap diperlukan untuk mendeteksi komponen metabolik.
-- [Pemeriksaan Awal ICU: Apa yang Perlu Dinilai Sebelum Menset Ventilator?] Jelaskan Laboratorium sesuai indikasi pada Pemeriksaan Awal ICU: Apa yang Perlu Dinilai Sebelum Menset Ventilator? (ARDS (Acute Respiratory Distress Syndrome)). :: CBC, fungsi ginjal/hati, elektrolit, laktat, kultur sebelum antibiotik jika tidak menunda penanganan infeksi, PCR virus ketika relevan, dan penanda penyakit penyerta. Imaging paru dan evaluasi jantung dilakukan untuk membedakan mekanisme edema.
-- [Predicted Body Weight (PBW): Rumus dan Contoh Hitung] Apa yang dimaksud dengan Kunci berpikir pada Predicted Body Weight (PBW): Rumus dan Contoh Hitung? :: Berat aktual tidak boleh digunakan langsung untuk Vt ARDS, khususnya pasien obesitas. Bagan tidak menunjukkan satu angka PEEP 'wajib' bagi semua pasien karena recruitability serta hemodinamik berbeda.
-- [Plateau Pressure, PEEP dan Driving Pressure] Jelaskan DRIVING PRESSURE pada Plateau Pressure, PEEP dan Driving Pressure (ARDS (Acute Respiratory Distress Syndrome)). :: ΔP = Pplat − PEEP total pada pasien yang pasif dan pengukuran valid. CONTOH: Pplat 27, PEEP total 12 → ΔP=15 cmH₂O. Banyak studi mengasosiasikan ΔP lebih tinggi dengan luaran buruk; nilai sekitar 15 sering dipakai sebagai orientasi risiko, tetapi bukan target tunggal yang mutlak menggantikan semua parameter klinis.
-- [VV-ECMO untuk Ards Berat Refrakter] Jelaskan ECMO mempunyai komplikasi serius dalam konteks VV-ECMO untuk Ards Berat Refrakter. :: Perdarahan, trombosis, infeksi, hemolisis, gangguan neurologis dan kebutuhan antikoagulasi. Pusat rujukan berpengalaman perlu menilai indikasi, kontraindikasi, prognosis, akses, dan diskusi keluarga. ECMO bukan pengganti terapi infeksi penyebab.
-- [Ards Anak (PARDS): Berbeda dari Rekomendasi Dewasa] Pada Ards Anak (PARDS): Berbeda dari Rekomendasi Dewasa, apa INTERPRETASInya? :: Trial ini tidak mendukung routine FIRST-LINE prone atau HFOV pada pasien PARDS dalam populasi penelitian, tetapi TIDAK membatalkan rekomendasi proning untuk ARDS DEWASA terintubasi yang memenuhi kriteria. Jangan menggabungkan bukti anak dan dewasa seolah identik.
-- [Perbandingan Ards vs Edema Kardiogenik vs Pneumonia] Pada Perbandingan Ards vs Edema Kardiogenik vs Pneumonia, apa mekanismenya? :: ARDS — cedera permeabilitas alveolo-kapiler; Edema kardiogenik — tekanan hidrostatik akibat gagal jantung/overload; Pneumonia tanpa ards — infeksi parenkim, bisa lokal/multilobar.
-- [Perbandingan Ards vs Edema Kardiogenik vs Pneumonia] Apa yang dimaksud dengan Waktu pada Perbandingan Ards vs Edema Kardiogenik vs Pneumonia? :: ARDS — biasanya ≤1 minggu dari insult; Edema kardiogenik — bisa akut sesuai gagal jantung; Pneumonia tanpa ards — bervariasi menurut patogen.
-- [Perbandingan Ards vs Edema Kardiogenik vs Pneumonia] Apa yang dimaksud dengan Oksigenasi pada Perbandingan Ards vs Edema Kardiogenik vs Pneumonia? :: ARDS — P/F ≤300 atau S/F Global bila syarat; Edema kardiogenik — bisa hipoksemia berat, tetapi tidak otomatis ARDS; Pneumonia tanpa ards — dapat normal hingga berat, ARDS jika semua syarat terpenuhi.
-- [Perbandingan Ards vs Edema Kardiogenik vs Pneumonia] Apa yang dimaksud dengan Echo/BNP pada Perbandingan Ards vs Edema Kardiogenik vs Pneumonia? :: ARDS — membantu menilai sebab, tidak absolut; Edema kardiogenik — sering mendukung disfungsi jantung; Pneumonia tanpa ards — bergantung penyakit penyerta.
-- [Perbandingan Ards vs Edema Kardiogenik vs Pneumonia] Pada Perbandingan Ards vs Edema Kardiogenik vs Pneumonia, apa terapi pokoknya? :: ARDS — penyebab + proteksi paru + support ICU; Edema kardiogenik — dekonjesi dan terapi jantung; Pneumonia tanpa ards — terapi antimikroba sesuai etiologi, oksigen/ICU jika indikasi.
-- [Latihan Hitungan Tambahan — Cbt Numerik] Jelaskan SOAL A (P/F) dalam konteks Latihan Hitungan Tambahan — Cbt Numerik. :: Pasien PaO₂=84 mmHg, FiO₂=70%, PEEP=8 cmH₂O. Ubah 70%→0,70. P/F=84÷0,70=120. Jika onset sesuai, imaging bilateral dan bukan hidrostatik dominan → ARDS MODERATE.
-- [Latihan Hitungan Tambahan — Cbt Numerik] Jelaskan SOAL B (S/F) dalam konteks Latihan Hitungan Tambahan — Cbt Numerik. :: SpO₂=94%, FiO₂=50%→0,50, menggunakan HFNO 45 L/menit. S/F=94÷0,50=188; melewati ambang Global ≤315, bila semua domain lain cocok. BUKAN klasifikasi Berlin otomatis karena tidak ada PaO₂.
-- [Latihan Hitungan Tambahan — Cbt Numerik] Jelaskan SOAL C (PBW wanita) dalam konteks Latihan Hitungan Tambahan — Cbt Numerik. :: Tinggi 155 cm, BB aktual 80 kg. PBW=45,5+0,91×(155−152,4)=45,5+2,366=47,866 kg. VT 6×47,866=287,2 mL. Jangan 6×80=480 mL.
-- [ARDS (Acute Respiratory Distress Syndrome)] Apa yang dimaksud dengan ARDS pada ARDS (Acute Respiratory Distress Syndrome)? :: Edema paru inflamasi akibat PERMEABILITAS meningkat, bukan semata gagal jantung
-- [ARDS (Acute Respiratory Distress Syndrome)] Apa yang perlu diketahui tentang Berlin pada ARDS (Acute Respiratory Distress Syndrome)? :: P/F≤300 dengan dukungan positif sesuai; mild 200<P/F≤300, moderate 100<P/F≤200, severe≤100
-- [ARDS (Acute Respiratory Distress Syndrome)] Apa yang dimaksud dengan PBW pria pada ARDS (Acute Respiratory Distress Syndrome)? :: 50+0,91×(TB−152,4), wanita =45,5+0,91×(TB−152,4)
-- [ARDS (Acute Respiratory Distress Syndrome)] Apa yang perlu diketahui tentang ATS 2024 pada ARDS (Acute Respiratory Distress Syndrome)? :: Higher PEEP tanpa prolonged RM pada moderate/severe dipertimbangkan secara kondisional; prolonged high-pressure RM TIDAK dianjurkan
-- [ARDS (Acute Respiratory Distress Syndrome)] Apa yang perlu diketahui tentang APRV 2026 pada ARDS (Acute Respiratory Distress Syndrome)? :: Perbaikan rasio P/F tidak membuktikan pengurangan mortalitas
+- [Definisi] Apa mekanisme dasar edema paru pada keadaan ARDS? :: Permeabilitas kapiler alveolus meningkat.
+- [Definisi] Berapa batas waktu timbulnya ARDS setelah faktor pencetus? :: Satu minggu atau kurang.
+- [Definisi] Sebutkan penyebab yang paling sering mencetuskan keadaan ARDS. :: Pneumonia, sepsis, aspirasi.
+- [Definisi] Berapa rasio P/F pada ARDS derajat ringan itu? :: Lebih 200 sampai 300.
+- [Definisi] Berapa rasio P/F pada ARDS derajat berat itu? :: 100 atau kurang.
+- [Tata laksana] Berapa volume tidal pada ventilasi protektif paru ARDS? :: Sekitar 6 mL/kg berat ideal.
+- [Tata laksana] Posisi apa membantu oksigenasi pada ARDS derajat berat? :: Posisi tengkurap (prone).
+- [Tata laksana] Bagaimana cara menulis FiO2 dalam menghitung rasio P/F? :: Dalam desimal, misalnya 0,60.

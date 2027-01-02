@@ -32,6 +32,8 @@ Menjelang ovulasi, primary oocyte menyelesaikan meiosis I menjadi secondary oocy
 
 Ovulasi melepaskan secondary oocyte yang masih dikelilingi zona pellucida dan corona radiata. Fimbriae tuba uterina membantu mengarahkan kompleks oocyte ke infundibulum.
 
+![Spermatogenesis: mitosis, meiosis I, meiosis II, lalu spermiogenesis.](https://upload.wikimedia.org/wikipedia/commons/b/b1/Figure_28_01_04.jpg "Figure 28 01 04, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Fertilisasi
 
 Lokasi fertilisasi paling sering adalah ampulla tuba uterina.
@@ -56,6 +58,8 @@ Konsekuensi fertilisasi:
 
 > [!klinis] Clinical anchor
 > Fertilisasi normal terjadi di tuba, sedangkan implantasi normal terjadi di endometrium uterus. Implantasi di tuba merupakan ectopic pregnancy.
+
+![Urutan sperma menembus corona radiata dan zona pellucida.](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2901_Sperm_Fertilization.jpg/960px-2901_Sperm_Fertilization.jpg "2901 Sperm Fertilization, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Cleavage, Morula, dan Blastocyst
 
@@ -91,6 +95,8 @@ hCG diproduksi terutama oleh syncytiotrophoblast untuk mempertahankan corpus lut
 > [!klinis] Clinical anchor
 > Trophoblast adalah komponen fetal placenta; endometrium maternal yang berhubungan dengan placenta terutama menjadi decidua basalis.
 
+![Blastokista tertanam di endometrium, paling sering dinding posterior.](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2905_Implantation.jpg/960px-2905_Implantation.jpg "2905 Implantation, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Minggu Kedua: Bilaminar Embryonic Disc
 
 Embryoblast berdiferensiasi menjadi dua lapisan:
@@ -110,6 +116,10 @@ Struktur penting minggu ke-2:
 - chorion yang tersusun dari trophoblast dan extraembryonic somatic mesoderm.
 
 Prechordal plate menandai cranial end dan membantu menentukan orientasi embryo.
+
+```visual
+{"jenis":"tahap","judul":"Garis waktu awal","tahap":[{"label":"1","judul":"Cleavage sampai blastokista","butir":["Menuju rahim"],"nada":"info"},{"label":"2","judul":"Implantasi, diskus bilaminar","butir":["Epiblas dan hipoblas"],"nada":"warn"},{"label":"3","judul":"Gastrulasi","butir":["Tiga lapisan germinal"],"nada":"bad"},{"label":"4–8","judul":"Organogenesis","butir":["Masa paling rawan teratogen"],"nada":"bad"},{"label":"9+","judul":"Masa janin","butir":["Pertumbuhan dan pematangan"],"nada":"good"}]}
+```
 
 ## Gastrulation: Pembentukan Trilaminar Disc
 
@@ -213,6 +223,151 @@ Hasil utama folding:
 
 Folding mengubah hubungan spasial banyak struktur. Karena itu banyak congenital wall defects lebih mudah dipahami sebagai kegagalan proses folding/closure daripada sekadar daftar kelainan.
 
+## Minggu 4–8: Organogenesis
+
+Pada minggu 4–8, primordial organ systems menjadi semakin jelas dan bentuk luar embryo berubah cepat.
+
+Peristiwa umum high-yield:
+
+- neural tube dan brain vesicles berkembang cepat;
+- pharyngeal arches tampak di head/neck region;
+- heart prominence menonjol dan jantung mulai berfungsi sangat dini;
+- limb buds muncul dan memanjang;
+- facial prominences berkembang dan menyatu;
+- physiologic midgut herniation terjadi sementara;
+- digits berkembang melalui pembentukan digital rays dan apoptosis jaringan interdigital.
+
+Pada akhir minggu ke-8, sebagian besar major organ systems telah memiliki primordia dasar. Setelah itu disebut fetus dan fokus perkembangan bergeser ke pertumbuhan serta maturasi.
+
+![Embrio awal dengan arkus faring, jantung, dan tangkai tubuh.](https://upload.wikimedia.org/wikipedia/commons/2/2d/Gray40.png "Gray40, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Dasar faring: arkus faring dan bakal lidah.](https://upload.wikimedia.org/wikipedia/commons/4/4d/Gray42.png "Gray42, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+## Placenta dan Uteroplacental Circulation
+
+Placenta memiliki komponen fetal dan maternal.
+
+Komponen fetal terutama chorion frondosum; komponen maternal terutama decidua basalis.
+
+Chorionic villi berkembang bertahap:
+
+- **primary villus**: cytotrophoblast yang diselubungi syncytiotrophoblast;
+- **secondary villus**: extraembryonic mesoderm masuk ke core;
+- **tertiary villus**: fetal capillaries terbentuk di core.
+
+Maternal blood berada di intervillous spaces, sedangkan fetal blood tetap berada di fetal capillaries. Normalnya keduanya tidak bercampur secara bebas; pertukaran terjadi melintasi placental barrier.
+
+Umbilical vessels:
+
+- dua umbilical arteries membawa darah relatif deoxygenated dari fetus ke placenta;
+- satu umbilical vein membawa darah relatively oxygenated dari placenta ke fetus.
+
+Ini kebalikan dari pola penamaan arteri/vena berdasarkan kandungan oksigen: nama ditentukan oleh arah aliran terhadap jantung fetus.
+
+![Plasenta, selaput janin, dan tali pusat.](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2910_The_Placenta-02.jpg/960px-2910_The_Placenta-02.jpg "2910 The Placenta-02, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+![Potongan plasenta: vili korionik di ruang intervilus.](https://upload.wikimedia.org/wikipedia/commons/e/e6/Gray39.png "Gray39, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+## Fetal Membranes dan Umbilical Cord
+
+Amnion membentuk amniotic sac dan berisi amniotic fluid. Chorion membentuk bagian penting fetal placenta. Yolk sac berperan dalam early nutrient transfer, awal hematopoiesis, dan asal primordial germ cells sebelum regresi.
+
+Allantois tumbuh ke connecting stalk dan berkaitan dengan perkembangan urachus. Urachus normalnya menjadi median umbilical ligament setelah lahir.
+
+Umbilical cord berisi dua arteries dan satu vein yang tertanam dalam Wharton’s jelly.
+
+> [!klinis] Clinical anchor
+> - patent urachus dapat menyebabkan urine keluar melalui umbilicus;
+> - vitelline duct persistence dapat menghasilkan Meckel diverticulum atau fistula terkait umbilicus.
+
+## Twinning
+
+Dizygotic twins berasal dari dua oocytes yang dibuahi dua spermatozoa berbeda. Secara genetik setara sibling biasa dan selalu dichorionic diamniotic, walau placenta dapat tampak menyatu.
+
+Monozygotic twins berasal dari satu zygote yang membelah. Chorionicity dan amnionicity bergantung timing separation:
+
+- sangat dini, sebelum blastocyst differentiation → dichorionic diamniotic;
+- sekitar inner cell mass stage → monochorionic diamniotic;
+- lebih lambat setelah amnion terbentuk → monochorionic monoamniotic;
+- separation sangat terlambat dan tidak lengkap → conjoined twins.
+
+> [!klinis] Clinical anchor
+> Chorionicity lebih penting daripada zygosity untuk banyak risiko obstetri pada twin pregnancy.
+
+![Waktu pembelahan menentukan jumlah korion dan amnion.](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Placentation.svg/960px-Placentation.svg.png "Placentation, Kevin Dufendach, via Wikimedia Commons, CC BY 3.0")
+
+```visual
+{"jenis":"pasangan","judul":"Waktu pembelahan kembar monozigot","pasangan":[{"a":"Hari 1–3","b":"Dua korion, dua amnion"},{"a":"Hari 4–8","b":"Satu korion, dua amnion"},{"a":"Hari 8–13","b":"Satu korion, satu amnion"},{"a":"Setelah hari 13","b":"Kembar siam"}]}
+```
+
+## Teratology dan Critical Periods
+
+Teratogen adalah faktor yang dapat mengganggu perkembangan prenatal dan menyebabkan kelainan struktural atau fungsional.
+
+Prinsip timing:
+
+- awal sekali sebelum implantation sering mengikuti konsep “all-or-none”: embryo mati atau bertahan tanpa major structural defect;
+- **minggu 3–8**: risiko tertinggi major structural anomalies karena organogenesis;
+- **fetal period**: gangguan lebih sering memengaruhi growth dan functional maturation, walau organ tertentu tetap rentan.
+
+Dampak teratogen dipengaruhi dosis, durasi, waktu paparan, genotype ibu/embrio, serta organ yang sedang berada pada critical window.
+
+**Contoh faktor**: alkohol, retinoic acid, beberapa obat, infeksi maternal tertentu, radiasi dosis tinggi, dan penyakit maternal yang tidak terkontrol.
+
+## Clinical Correlations High-Yield {klinis}
+
+**Ectopic pregnancy**: implantation di luar endometrium uterus, tersering di tuba uterina.
+
+**Placenta previa**: placenta menutupi atau mendekati internal cervical os karena implantation site rendah.
+
+**Neural tube defect**: kegagalan neurulation/neuropore closure, contoh anencephaly dan spina bifida spectrum.
+
+**Sacrococcygeal teratoma**: berkaitan dengan sisa primitive streak pluripotent cells.
+
+**Meckel diverticulum**: persistence bagian vitelline duct; secara klasik berada di ileum.
+
+**Omphalocele**: herniasi viscera melalui umbilical ring dan diselubungi membran.
+
+**Gastroschisis**: bowel herniates melalui defect ventral body wall, biasanya paraumbilical dan tidak diselubungi membran yang sama seperti omphalocele.
+
+**Congenital diaphragmatic hernia**: abnormal closure diaphragmatic components dapat memungkinkan abdominal viscera masuk thorax dan mengganggu perkembangan lung.
+
+**Conotruncal cardiac defects**: dapat berkaitan dengan gangguan neural crest migration.
+
+## Detail Embriologi yang Sering Ditanyakan
+
+### Gamet dan pembuahan
+
+- **Meiosis I** spermatogenesis menghasilkan dua spermatosit sekunder haploid. **Spermiogenesis** mengubah spermatid menjadi spermatozoa matang; **akrosom** berasal dari aparatus Golgi.
+- **Nondisjunction** meningkat seiring usia ibu; contohnya trisomi 21 (sindrom Down).
+- **Reaksi akrosom** untuk menembus lapisan pembungkus oosit; **reaksi kortikal** mengubah zona pellucida agar tidak ada polispermia.
+
+### Membran dan rongga
+
+- **Chorion laeve**: bagian korion yang vilinya menghilang (halus); **chorion frondosum** tetap berjonjot.
+- Lapisan vili yang bersentuhan langsung dengan darah ibu adalah **sinsitiotrofoblas**.
+- **Connecting stalk** (tangkai penghubung) dari mesoderm ekstraembrional; **allantois** muncul sebagai kantong dari yolk sac.
+- **Pita amnion** dapat menjerat bagian tubuh janin.
+- Mesoderm lateral **splanknik**: jantung dan otot polos usus. Lapisan **somatik**: dinding tubuh dan jaringan ikat ekstremitas.
+- Organ yang menonjol ke rongga peritoneum mendapat **peritoneum viseral**; ginjal tetap retroperitoneal.
+- **Primitive streak** menyusut pada akhir minggu ke-4.
+
+### Kelainan dan asal kejadiannya
+
+- **Agenesis**: tidak terbentuk karena jaringan primordium tidak ada. Organ vital: janin tidak bisa hidup; organ tidak vital: bisa hidup dan diperbaiki.
+- **Bibir sumbing**: prominensia maksilaris gagal menyatu dengan prominensia nasalis medialis.
+- **Hernia diafragma kongenital**: paling sering di regio **lumbokostal kiri**.
+- **Omfalokel**: usus tengah gagal kembali dari herniasi fisiologis.
+- **Hirschsprung**: neural crest tidak sampai ke usus distal.
+- **Atresia duodenum**: lumen gagal direkanalisasi.
+- **Atresia esofagus dengan fistula**: septum trakeoesofageal tidak terbentuk sempurna.
+- **Ureter bifid**: tunas ureter membelah tidak lengkap.
+- **Teratogen dan penyakit ibu**: rubella (sindrom rubella kongenital), isotretinoin (teratogen kuat), diabetes tak terkontrol (caudal regression).
+
+### Tengkorak wajah
+
+**Viscerocranium** (tulang sekitar mata, hidung, mulut) berasal dari mesenkim **arkus faring**: tiga tulang tunggal (mandibula, etmoid, vomer) dan enam pasang tulang.
+
 ## Germ Layer Derivatives: Peta High-Yield {highyield}
 
 ### Ectoderm
@@ -253,103 +408,6 @@ Neuroectoderm neural tube:
 
 > [!tip] Mnemonic reasoning
 > Ectoderm banyak berhubungan dengan “outside + nervous system”, mesoderm dengan “support/movement/circulation”, endoderm dengan “internal tube and its glands”.
-
-## Minggu 4–8: Organogenesis
-
-Pada minggu 4–8, primordial organ systems menjadi semakin jelas dan bentuk luar embryo berubah cepat.
-
-Peristiwa umum high-yield:
-
-- neural tube dan brain vesicles berkembang cepat;
-- pharyngeal arches tampak di head/neck region;
-- heart prominence menonjol dan jantung mulai berfungsi sangat dini;
-- limb buds muncul dan memanjang;
-- facial prominences berkembang dan menyatu;
-- physiologic midgut herniation terjadi sementara;
-- digits berkembang melalui pembentukan digital rays dan apoptosis jaringan interdigital.
-
-Pada akhir minggu ke-8, sebagian besar major organ systems telah memiliki primordia dasar. Setelah itu disebut fetus dan fokus perkembangan bergeser ke pertumbuhan serta maturasi.
-
-## Placenta dan Uteroplacental Circulation
-
-Placenta memiliki komponen fetal dan maternal.
-
-Komponen fetal terutama chorion frondosum; komponen maternal terutama decidua basalis.
-
-Chorionic villi berkembang bertahap:
-
-- **primary villus**: cytotrophoblast yang diselubungi syncytiotrophoblast;
-- **secondary villus**: extraembryonic mesoderm masuk ke core;
-- **tertiary villus**: fetal capillaries terbentuk di core.
-
-Maternal blood berada di intervillous spaces, sedangkan fetal blood tetap berada di fetal capillaries. Normalnya keduanya tidak bercampur secara bebas; pertukaran terjadi melintasi placental barrier.
-
-Umbilical vessels:
-
-- dua umbilical arteries membawa darah relatif deoxygenated dari fetus ke placenta;
-- satu umbilical vein membawa darah relatively oxygenated dari placenta ke fetus.
-
-Ini kebalikan dari pola penamaan arteri/vena berdasarkan kandungan oksigen: nama ditentukan oleh arah aliran terhadap jantung fetus.
-
-## Fetal Membranes dan Umbilical Cord
-
-Amnion membentuk amniotic sac dan berisi amniotic fluid. Chorion membentuk bagian penting fetal placenta. Yolk sac berperan dalam early nutrient transfer, awal hematopoiesis, dan asal primordial germ cells sebelum regresi.
-
-Allantois tumbuh ke connecting stalk dan berkaitan dengan perkembangan urachus. Urachus normalnya menjadi median umbilical ligament setelah lahir.
-
-Umbilical cord berisi dua arteries dan satu vein yang tertanam dalam Wharton’s jelly.
-
-> [!klinis] Clinical anchor
-> - patent urachus dapat menyebabkan urine keluar melalui umbilicus;
-> - vitelline duct persistence dapat menghasilkan Meckel diverticulum atau fistula terkait umbilicus.
-
-## Twinning
-
-Dizygotic twins berasal dari dua oocytes yang dibuahi dua spermatozoa berbeda. Secara genetik setara sibling biasa dan selalu dichorionic diamniotic, walau placenta dapat tampak menyatu.
-
-Monozygotic twins berasal dari satu zygote yang membelah. Chorionicity dan amnionicity bergantung timing separation:
-
-- sangat dini, sebelum blastocyst differentiation → dichorionic diamniotic;
-- sekitar inner cell mass stage → monochorionic diamniotic;
-- lebih lambat setelah amnion terbentuk → monochorionic monoamniotic;
-- separation sangat terlambat dan tidak lengkap → conjoined twins.
-
-> [!klinis] Clinical anchor
-> Chorionicity lebih penting daripada zygosity untuk banyak risiko obstetri pada twin pregnancy.
-
-## Teratology dan Critical Periods
-
-Teratogen adalah faktor yang dapat mengganggu perkembangan prenatal dan menyebabkan kelainan struktural atau fungsional.
-
-Prinsip timing:
-
-- awal sekali sebelum implantation sering mengikuti konsep “all-or-none”: embryo mati atau bertahan tanpa major structural defect;
-- **minggu 3–8**: risiko tertinggi major structural anomalies karena organogenesis;
-- **fetal period**: gangguan lebih sering memengaruhi growth dan functional maturation, walau organ tertentu tetap rentan.
-
-Dampak teratogen dipengaruhi dosis, durasi, waktu paparan, genotype ibu/embrio, serta organ yang sedang berada pada critical window.
-
-**Contoh faktor**: alkohol, retinoic acid, beberapa obat, infeksi maternal tertentu, radiasi dosis tinggi, dan penyakit maternal yang tidak terkontrol.
-
-## Clinical Correlations High-Yield {klinis}
-
-**Ectopic pregnancy**: implantation di luar endometrium uterus, tersering di tuba uterina.
-
-**Placenta previa**: placenta menutupi atau mendekati internal cervical os karena implantation site rendah.
-
-**Neural tube defect**: kegagalan neurulation/neuropore closure, contoh anencephaly dan spina bifida spectrum.
-
-**Sacrococcygeal teratoma**: berkaitan dengan sisa primitive streak pluripotent cells.
-
-**Meckel diverticulum**: persistence bagian vitelline duct; secara klasik berada di ileum.
-
-**Omphalocele**: herniasi viscera melalui umbilical ring dan diselubungi membran.
-
-**Gastroschisis**: bowel herniates melalui defect ventral body wall, biasanya paraumbilical dan tidak diselubungi membran yang sama seperti omphalocele.
-
-**Congenital diaphragmatic hernia**: abnormal closure diaphragmatic components dapat memungkinkan abdominal viscera masuk thorax dan mengganggu perkembangan lung.
-
-**Conotruncal cardiac defects**: dapat berkaitan dengan gangguan neural crest migration.
 
 ## Timeline Super High-Yield {highyield}
 
@@ -398,95 +456,26 @@ Bila diberi diagram tahap awal perkembangan:
 
 ## Flashcard {kartu}
 
-- [Peta Besar Perkembangan Prenatal] Apa yang dimaksud dengan pre-embryonic/germinal period pada Anatomi Perkembangan (Embriologi Dasar)? :: Fertilisasi sampai sekitar akhir minggu ke-2
-- [Peta Besar Perkembangan Prenatal] Apa yang dimaksud dengan embryonic period pada Anatomi Perkembangan (Embriologi Dasar)? :: Minggu ke-3 sampai ke-8, saat body plan dan sebagian besar organ primordia terbentuk
-- [Peta Besar Perkembangan Prenatal] Apa yang dimaksud dengan fetal period pada Anatomi Perkembangan (Embriologi Dasar)? :: Mulai minggu ke-9 sampai lahir, dominan berupa pertumbuhan dan maturasi organ.
-- [Cleavage, Morula, dan Blastocyst] Pada Cleavage, Morula, dan Blastocyst, apa urutan konseptualnya? :: Zygote → 2-cell → 4-cell → 8-cell → compaction → morula → blastocyst.
-- [Cleavage, Morula, dan Blastocyst] Apa yang dimaksud dengan trophoblast pada Cleavage, Morula, dan Blastocyst? :: Lapisan luar, berperan besar dalam implantasi dan fetal component placenta
-- [Cleavage, Morula, dan Blastocyst] Jelaskan embryoblast/inner cell mass dalam konteks Cleavage, Morula, dan Blastocyst. :: Membentuk embryo proper
-- [Implantation dan Diferensiasi Trophoblast] Apa yang dimaksud dengan cytotrophoblast pada Implantation dan Diferensiasi Trophoblast? :: Lapisan sel mononuklear dengan batas sel jelas dan kemampuan mitosis
-- [Implantation dan Diferensiasi Trophoblast] Apa yang dimaksud dengan syncytiotrophoblast pada Implantation dan Diferensiasi Trophoblast? :: Massa multinuklear invasif tanpa batas sel individual yang jelas.
-- [Placenta dan Uteroplacental Circulation] Apa yang dimaksud dengan primary villus pada Placenta dan Uteroplacental Circulation? :: Cytotrophoblast yang diselubungi syncytiotrophoblast
-- [Placenta dan Uteroplacental Circulation] Apa yang dimaksud dengan secondary villus pada Placenta dan Uteroplacental Circulation? :: Extraembryonic mesoderm masuk ke core
-- [Placenta dan Uteroplacental Circulation] Apa yang dimaksud dengan tertiary villus pada Placenta dan Uteroplacental Circulation? :: Fetal capillaries terbentuk di core.
-- [Teratology dan Critical Periods] Apa yang dimaksud dengan minggu 3–8 pada Teratology dan Critical Periods? :: Risiko tertinggi major structural anomalies karena organogenesis
-- [Teratology dan Critical Periods] Apa yang dimaksud dengan fetal period pada Teratology dan Critical Periods? :: Gangguan lebih sering memengaruhi growth dan functional maturation, walau organ tertentu tetap rentan.
-- [Teratology dan Critical Periods] Apa yang dimaksud dengan Contoh faktor pada Teratology dan Critical Periods? :: Alkohol, retinoic acid, beberapa obat, infeksi maternal tertentu, radiasi dosis tinggi, dan penyakit maternal yang tidak terkontrol.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Ectopic pregnancy pada Clinical Correlations High-Yield? :: Implantation di luar endometrium uterus, tersering di tuba uterina.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Placenta previa pada Clinical Correlations High-Yield? :: Placenta menutupi atau mendekati internal cervical os karena implantation site rendah.
-- [Clinical Correlations High-Yield] Jelaskan Neural tube defect dalam konteks Clinical Correlations High-Yield. :: Kegagalan neurulation/neuropore closure, contoh anencephaly dan spina bifida spectrum.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Sacrococcygeal teratoma pada Clinical Correlations High-Yield? :: Berkaitan dengan sisa primitive streak pluripotent cells.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Meckel diverticulum pada Clinical Correlations High-Yield? :: Persistence bagian vitelline duct; secara klasik berada di ileum.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Omphalocele pada Clinical Correlations High-Yield? :: Herniasi viscera melalui umbilical ring dan diselubungi membran.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Gastroschisis pada Clinical Correlations High-Yield? :: Bowel herniates melalui defect ventral body wall, biasanya paraumbilical dan tidak diselubungi membran yang sama seperti omphalocele.
-- [Clinical Correlations High-Yield] Jelaskan Congenital diaphragmatic hernia dalam konteks Clinical Correlations High-Yield. :: Abnormal closure diaphragmatic components dapat memungkinkan abdominal viscera masuk thorax dan mengganggu perkembangan lung.
-- [Clinical Correlations High-Yield] Jelaskan Conotruncal cardiac defects dalam konteks Clinical Correlations High-Yield. :: Dapat berkaitan dengan gangguan neural crest migration.
-- [Anatomi Perkembangan (Embriologi Dasar)] Apa yang perlu diketahui tentang Neural crest pada Anatomi Perkembangan (Embriologi Dasar)? :: Lihat bagian neurulation; prinsipnya banyak struktur PNS, pigment cells, craniofacial mesenchyme, dan adrenal medulla
-- [Anatomi Perkembangan (Embriologi Dasar)] Apa yang perlu diketahui tentang Minggu 2 pada Anatomi Perkembangan (Embriologi Dasar)? :: Bilaminar disc, amnion, yolk sac, chorionic cavity
-- [Anatomi Perkembangan (Embriologi Dasar)] Apa yang perlu diketahui tentang Minggu 3 pada Anatomi Perkembangan (Embriologi Dasar)? :: Gastrulation, trilaminar disc, primitive streak, notochord, awal neurulation dan somites
-- [Anatomi Perkembangan (Embriologi Dasar)] Apa yang perlu diketahui tentang Minggu 4 pada Anatomi Perkembangan (Embriologi Dasar)? :: Folding jelas, neural tube closure berlangsung/selesai, pharyngeal arches dan limb buds mulai tampak
-- [Anatomi Perkembangan (Embriologi Dasar)] Apa yang perlu diketahui tentang Somite pada Anatomi Perkembangan (Embriologi Dasar)? :: Sclerotome = vertebra/rib, myotome = skeletal muscle, dermatome = dermis
-- [Anatomi Perkembangan (Embriologi Dasar)] Apa yang perlu diketahui tentang Placenta pada Anatomi Perkembangan (Embriologi Dasar)? :: Chorion frondosum fetal + decidua basalis maternal
-- [Anatomi Perkembangan (Embriologi Dasar)] Jelaskan: Test pertanyaan embriologi dengan tiga hal pada Anatomi Perkembangan (Embriologi Dasar). :: Kapan terjadi, berasal dari germ layer apa, dan struktur dewasa apa yang dihasilkan
-- [Fertilisasi] Sebutkan urutan atau langkah pada Fertilisasi (Anatomi Perkembangan (Embriologi Dasar))? :: • Sperm capacitation di traktus reproduksi wanita
-  • Penetrasi corona radiata
-  • Binding ke zona pellucida dan acrosome reaction
-  • Penetrasi zona pellucida
-  • Fusi membran sperm–oocyte
-  • Cortical/zona reaction yang mencegah polyspermy
-  • Secondary oocyte menyelesaikan meiosis II
-  • Male dan female pronuclei terbentuk lalu menyatu membentuk zygote diploid
-- [Fertilisasi] Sebutkan konsekuensi fertilisasi (Anatomi Perkembangan (Embriologi Dasar)). :: • Mengembalikan jumlah kromosom diploid
-  • Menentukan genetic sex berdasarkan kromosom X atau Y spermatozoon
-  • Memulai cleavage
-  • Menghasilkan kombinasi genetik baru
-- [Minggu Kedua: Bilaminar Embryonic Disc] Sebutkan struktur penting minggu ke-2 pada Minggu Kedua: Bilaminar Embryonic Disc. :: • Amniotic cavity di sisi epiblast
-  • Primary lalu secondary yolk sac di sisi hypoblast
-  • Extraembryonic mesoderm
-  • Extraembryonic coelom/chorionic cavity
-  • Connecting stalk yang kelak berkontribusi pada umbilical cord
-  • Chorion yang tersusun dari trophoblast dan extraembryonic somatic mesoderm
-- [Gastrulation: Pembentukan Trilaminar Disc] Sebutkan urutan atau langkah pada Gastrulation: Pembentukan Trilaminar Disc? :: • Gelombang pertama menggantikan hypoblast → definitive endoderm
-  • Gelombang berikutnya berada di antara epiblast dan endoderm → intraembryonic mesoderm
-  • Sel epiblast yang tersisa → ectoderm
-- [Neurulation dan Neural Crest] Sebutkan derivatif high-yield neural crest pada Neurulation dan Neural Crest. :: • Dorsal root ganglia dan banyak ganglia PNS
-  • Autonomic ganglia
-  • Schwann cells
-  • Melanocytes
-  • Adrenal medulla chromaffin cells
-  • Sebagian craniofacial cartilage/bone dan connective tissue
-  • Odontoblasts
-  • Pia dan arachnoid mater
-  • Conotruncal/aorticopulmonary septal components
-- [Mesoderm dan Somites] Sebutkan hal-hal penting tentang Intraembryonic mesoderm secara regional pada Mesoderm dan Somites. :: • Paraxial mesoderm
-  • Intermediate mesoderm
-  • Lateral plate mesoderm
-- [Embryonic Folding] Sebutkan hasil utama folding pada Embryonic Folding (Anatomi Perkembangan (Embriologi Dasar)). :: • Bentuk tubuh berubah menjadi lebih silindris
-  • Sebagian yolk sac terinkorporasi menjadi primitive gut tube
-  • Endoderm membentuk foregut, midgut, dan hindgut
-  • Ventral body wall mendekat dan menutup
-  • Connecting stalk dan yolk sac connection terdorong ke region ventral yang kelak menjadi umbilical ring
-- [Minggu 4–8: Organogenesis] Sebutkan peristiwa umum high-yield pada Minggu 4–8: Organogenesis. :: • Neural tube dan brain vesicles berkembang cepat
-  • Pharyngeal arches tampak di head/neck region
-  • Heart prominence menonjol dan jantung mulai berfungsi sangat dini
-  • Limb buds muncul dan memanjang
-  • Facial prominences berkembang dan menyatu
-  • Physiologic midgut herniation terjadi sementara
-  • Digits berkembang melalui pembentukan digital rays dan apoptosis jaringan interdigital
-- [Placenta dan Uteroplacental Circulation] Sebutkan hal-hal penting tentang Chorionic villi berkembang bertahap pada Placenta dan Uteroplacental Circulation. :: • Primary villus: cytotrophoblast yang diselubungi syncytiotrophoblast
-  • Secondary villus: extraembryonic mesoderm masuk ke core
-  • Tertiary villus: fetal capillaries terbentuk di core
-- [Placenta dan Uteroplacental Circulation] Sebutkan hal-hal penting tentang Umbilical vessels pada Placenta dan Uteroplacental Circulation (Anatomi Perkembangan (Embriologi Dasar)). :: • Dua umbilical arteries membawa darah relatif deoxygenated dari fetus ke placenta
-  • Satu umbilical vein membawa darah relatively oxygenated dari placenta ke fetus
-- [Teratology dan Critical Periods] Sebutkan prinsip timing pada Teratology dan Critical Periods. :: • Awal sekali sebelum implantation sering mengikuti konsep “all-or-none”: embryo mati atau bertahan tanpa major structural defect
-  • Minggu 3–8: risiko tertinggi major structural anomalies karena organogenesis
-  • Fetal period: gangguan lebih sering memengaruhi growth dan functional maturation, walau organ tertentu tetap rentan
-- [Peta Besar Perkembangan Prenatal] Apa korelasi klinis dari Anatomi Perkembangan (Embriologi Dasar)? :: Periode minggu 3–8 adalah fase paling kritis untuk major structural malformations karena organogenesis sedang berlangsung aktif.
-- [Fertilisasi] Apa korelasi klinis dari Fertilisasi (Anatomi Perkembangan (Embriologi Dasar))? :: Fertilisasi normal terjadi di tuba, sedangkan implantasi normal terjadi di endometrium uterus. Implantasi di tuba merupakan ectopic pregnancy.
-- [Implantation dan Diferensiasi Trophoblast] Apa korelasi klinis dari Implantation dan Diferensiasi Trophoblast? :: Trophoblast adalah komponen fetal placenta; endometrium maternal yang berhubungan dengan placenta terutama menjadi decidua basalis.
-- [Gastrulation: Pembentukan Trilaminar Disc] Apa korelasi klinis dari Gastrulation: Pembentukan Trilaminar Disc? :: Persistence primitive streak dapat berkaitan dengan sacrococcygeal teratoma karena sisa sel pluripotent di regio kaudal.
-- [Notochord dan Axial Organization] Apa korelasi klinis dari Notochord dan Axial Organization? :: Chordoma dapat berasal dari sisa notochord, sering di region sacrococcygeal atau clivus.
-- [Neurulation dan Neural Crest] Apa korelasi klinis dari Neurulation dan Neural Crest? :: Neural tube defects berkaitan dengan kegagalan closure neuropore; folate yang adekuat menurunkan risikonya.
-- [Endoderm] Bagaimana cara mengingat Endoderm (Anatomi Perkembangan (Embriologi Dasar))? :: Ectoderm banyak berhubungan dengan “outside + nervous system”, mesoderm dengan “support/movement/circulation”, endoderm dengan “internal tube and its glands”.
-- [Fetal Membranes dan Umbilical Cord] Apa korelasi klinis dari Fetal Membranes dan Umbilical Cord? :: Patent urachus dapat menyebabkan urine keluar melalui umbilicus; vitelline duct persistence dapat menghasilkan Meckel diverticulum atau fistula terkait umbilicus.
-- [Twinning] Apa korelasi klinis dari Twinning (Anatomi Perkembangan (Embriologi Dasar))? :: Chorionicity lebih penting daripada zygosity untuk banyak risiko obstetri pada twin pregnancy.
+- [Awal perkembangan] Pada tahap apa oosit primer berhenti sejak lahir? :: Profase meiosis I.
+- [Awal perkembangan] Kapan oosit sekunder menyelesaikan meiosis II? :: Saat ditembus spermatozoa.
+- [Awal perkembangan] Di mana lokasi tersering terjadinya fertilisasi? :: Ampulla tuba uterina.
+- [Awal perkembangan] Hari ke berapa implantasi mulai terjadi? :: Sekitar hari ke-6 sampai ke-7.
+- [Awal perkembangan] Apa beda sitotrofoblas dan sinsitiotrofoblas? :: Sito: sel tunggal yang bermitosis. Sinsitio: multinuklear, invasif, menghasilkan hCG.
+- [Awal perkembangan] Apa fungsi hormon hCG awal kehamilan? :: Mempertahankan korpus luteum penghasil progesteron.
+- [Awal perkembangan] Apa dua lapisan pada diskus bilaminar? :: Epiblas dan hipoblas.
+- [Lapisan germinal] Struktur apa yang menandai dimulainya gastrulasi? :: Primitive streak, pada minggu ke-3.
+- [Lapisan germinal] Dari lapisan apa ketiga lapisan germinal berasal? :: Seluruhnya dari epiblas.
+- [Lapisan germinal] Apa turunan utama ektoderm bagi tubuh? :: Sistem saraf, epidermis, lensa, dan email gigi.
+- [Lapisan germinal] Apa turunan sklerotom, miotom, dan dermatom? :: Vertebra dan iga; otot rangka; dermis.
+- [Lapisan germinal] Mesoderm intermediet berkembang menjadi sistem apa? :: Sistem urogenital.
+- [Lapisan germinal] Sebutkan contoh turunan sel neural crest. :: Ganglion perifer, melanosit, sel Schwann, medula adrenal.
+- [Lapisan germinal] Apa sisa notochord pada orang dewasa? :: Nucleus pulposus diskus intervertebralis.
+- [Kelainan] Kapan periode paling rentan terhadap teratogen? :: Minggu ke-3 sampai ke-8.
+- [Kelainan] Apa akibat neuroporus kranial gagal menutup? :: Anensefali.
+- [Kelainan] Zat gizi apa pencegah defek tabung saraf? :: Asam folat.
+- [Kelainan] Divertikulum Meckel merupakan sisa dari apa? :: Ductus vitellinus.
+- [Kelainan] Teratoma sakrokoksigeal berasal dari sisa apa? :: Primitive streak.
+- [Kelainan] Apa beda omfalokel dengan gastroskisis? :: Omfalokel berselaput di umbilikus; gastroskisis tanpa selaput di sampingnya.
+- [Plasenta dan kembar] Apa isi normal pembuluh tali pusat? :: Dua arteri dan satu vena umbilikalis.
+- [Plasenta dan kembar] Apa komponen janin dan ibu pada plasenta? :: Janin: chorion frondosum. Ibu: desidua basalis.
+- [Plasenta dan kembar] Kembar apa bila zigot membelah hari 4-8? :: Monokorion diamnion.

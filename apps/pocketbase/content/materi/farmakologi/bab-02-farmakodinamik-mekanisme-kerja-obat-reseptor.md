@@ -98,6 +98,14 @@ Farmakokinetik dan farmakodinamik tidak berdiri sendiri.
 
 Karena itu, perubahan farmakokinetik seperti penurunan klirens dapat meningkatkan konsentrasi obat, dan peningkatan konsentrasi tersebut kemudian dapat meningkatkan efek farmakodinamik atau toksisitas.
 
+```visual
+{"jenis":"kurva","judul":"Kurva dosis dan respons","seri":[{"nama":"Agonis penuh","nada":"good","titik":[[0,2],[2,10],[4,35],[5,55],[6,75],[8,95],[10,99]]},{"nama":"Agonis parsial","nada":"warn","titik":[[0,1],[2,5],[4,18],[5,28],[6,38],[8,48],[10,50]]},{"nama":"Dengan antagonis kompetitif","nada":"bad","titik":[[0,0],[2,2],[4,8],[5,18],[6,35],[8,80],[10,97]]}],"x":{"label":"Log dosis","min":0,"max":10,"tanda":[{"x":0,"t":"rendah"},{"x":5,"t":"sedang"},{"x":10,"t":"tinggi"}]},"y":{"label":"Efek (%)","min":0,"max":100,"tanda":[{"y":0,"t":"0"},{"y":50,"t":"50"},{"y":100,"t":"100"}]},"kualitatif":true}
+```
+
+```visual
+{"jenis":"banding","judul":"Antagonis kompetitif atau nonkompetitif","panel":[{"judul":"Kompetitif","nilai":["Bergeser ke kanan","Tetap","Bisa"],"nada":"info"},{"judul":"Nonkompetitif","nilai":["Puncak turun","Berkurang","Tidak"],"nada":"warn"}],"baris":["Kurva","Efek maksimal","Diatasi dosis agonis"]}
+```
+
 ## Pola Kasus High-Yield bab ini {highyield}
 
 1. Dua obat mencapai Emax sama, tetapi obat A memiliki EC50 lebih kecil → obat A lebih poten, efikasi sama.
@@ -112,18 +120,12 @@ Farmakodinamik = efek obat terhadap tubuh. Target dapat berupa reseptor, enzim, 
 
 ## Flashcard {kartu}
 
-- [Menghubungkan Farmakokinetik dengan Farmakodinamik] Pada Menghubungkan Farmakokinetik dengan Farmakodinamik, apa alur konseptualnya? :: Dosis diberikan → obat mengalami ADME → terbentuk konsentrasi di tempat aksi → obat berinteraksi dengan target/reseptor → timbul respons terapeutik dan/atau toksik.
-- [Farmakodinamik: Mekanisme Kerja Obat & Reseptor] Apa jawaban atau kesimpulan untuk petunjuk berikut: Obat dengan TI sempit pada pasien gagal ginjal pada Farmakodinamik: Mekanisme Kerja Obat & Reseptor? :: Risiko toksisitas meningkat bila eliminasi menurun
-- [Farmakodinamik: Mekanisme Kerja Obat & Reseptor] Apa jawaban atau kesimpulan untuk petunjuk berikut: Efek obat steroid muncul lambat tetapi bertahan lama pada Farmakodinamik: Mekanisme Kerja Obat & Reseptor? :: Konsisten dengan reseptor intraseluler dan regulasi transkripsi gen
-- [Farmakodinamik: Mekanisme Kerja Obat & Reseptor] Apa jawaban atau kesimpulan untuk petunjuk berikut: Efek sangat cepat setelah ikatan ligan pada Farmakodinamik: Mekanisme Kerja Obat & Reseptor? :: Pikirkan ligand-gated ion channel
-- [Konsep Dasar Farmakodinamik] Sebutkan hal-hal penting tentang Dua istilah dasar pada Konsep Dasar Farmakodinamik. :: • Afinitas — kekuatan kecenderungan obat berikatan dengan reseptor
-  • Spesifisitas/selektivitas — kecenderungan obat atau reseptor berinteraksi lebih kuat pada target tertentu dibanding target lain
-- [Reseptor intraseluler] Apa poin high-yield (pearl) tentang Empat Famili Utama Reseptor? :: Urutan kecepatan konseptual: kanal ion paling cepat → GPCR → enzyme-linked → reseptor intraseluler paling lambat.
-- [Hubungan Dosis–Respons] Apa poin high-yield (pearl) tentang Hubungan Dosis–Respons (Farmakodinamik: Mekanisme Kerja Obat & Reseptor)? :: Kurva bergeser ke kiri = lebih poten jika Emax tetap. Kurva lebih tinggi = efikasi lebih besar. Jangan menyamakan potency dengan efficacy.
-- Jelaskan konsep Dasar Farmakodinamik (Farmakodinamik: Mekanisme Kerja Obat & Reseptor). :: Farmakodinamik menjawab pertanyaan “apa yang dilakukan obat terhadap tubuh?”. Fokusnya adalah mekanisme kerja obat, target molekuler, interaksi dengan reseptor, dan hubungan antara konsentrasi/dosis dengan respons biologis.
-- Jelaskan empat Famili Utama Reseptor (Farmakodinamik: Mekanisme Kerja Obat & Reseptor). :: Reseptor obat dibagi menjadi empat kelompok besar.
-- Jelaskan agonis dan Antagonis (Farmakodinamik: Mekanisme Kerja Obat & Reseptor). :: Agonis berikatan dengan reseptor dan mengaktifkannya sehingga menghasilkan respons. Agonis penuh dapat menghasilkan respons maksimal sistem, sedangkan agonis parsial memiliki efek maksimal yang lebih rendah walaupun seluruh reseptor telah banyak terikat.
-- Jelaskan hubungan Dosis–Respons (Farmakodinamik: Mekanisme Kerja Obat & Reseptor). :: Semakin tinggi dosis atau konsentrasi obat, respons umumnya meningkat hingga mencapai plateau ketika respons maksimal telah tercapai.
-- Jelaskan indeks Terapeutik dan Margin Keamanan (Farmakodinamik: Mekanisme Kerja Obat & Reseptor). :: Indeks terapeutik menggambarkan margin keamanan obat dengan membandingkan dosis yang menimbulkan toksisitas dengan dosis yang menghasilkan efek terapeutik.
-- Jelaskan variasi Respons Obat Antarindividu (Farmakodinamik: Mekanisme Kerja Obat & Reseptor). :: Respons obat tidak selalu sama pada setiap pasien. Variasi dapat muncul karena perbedaan usia, komposisi tubuh, fungsi hati dan ginjal, faktor genetik, penyakit penyerta, interaksi obat, toleransi, serta perbedaan sensitivitas target.
-- Jelaskan menghubungkan Farmakokinetik dengan Farmakodinamik (Farmakodinamik: Mekanisme Kerja Obat & Reseptor). :: Farmakokinetik dan farmakodinamik tidak berdiri sendiri.
+- [Dosis dan respons] Apa arti EC50 yang lebih kecil pada obat? :: Obat lebih poten.
+- [Dosis dan respons] Parameter apa yang menggambarkan efikasi suatu obat tertentu? :: Emax (efek maksimum).
+- [Dosis dan respons] Bagaimana efek antagonis kompetitif pada kurva dosis-respons? :: Bergeser ke kanan, Emax tetap.
+- [Dosis dan respons] Bagaimana efek antagonis nonkompetitif pada kurva dosis-respons? :: Emax menurun.
+- [Dosis dan respons] Apa yang dimaksud dengan obat agonis parsial? :: Efek maksimalnya lebih rendah dari agonis penuh.
+- [Dosis dan respons] Apa arti indeks terapi obat yang sempit? :: Jarak dosis efektif dan toksik kecil.
+- [Reseptor] Jenis reseptor apa yang memberi efek paling cepat? :: Kanal ion berpintu ligan.
+- [Reseptor] Mengapa efek hormon steroid muncul lambat namun lama? :: Reseptor intrasel mengubah transkripsi gen.
+- [Reseptor] Apa yang terjadi pada reseptor bila terus dirangsang? :: Desensitisasi atau down-regulation.

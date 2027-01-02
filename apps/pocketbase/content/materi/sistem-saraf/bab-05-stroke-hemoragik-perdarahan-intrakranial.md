@@ -134,6 +134,10 @@ Pada anticoagulant-associated ICH:
 
 ![Reversal Antikoagulan pada ICH](https://lh3.googleusercontent.com/d/1_LiRnheQi6WC52DmUOlcYZVAYiGvyfpu)
 
+```visual
+{"jenis":"pasangan","judul":"Antikoagulan dan penawarnya","pasangan":[{"a":"Warfarin","b":"Konsentrat protrombin kompleks dan vitamin K"},{"a":"Dabigatran","b":"Idarucizumab"},{"a":"Penghambat faktor Xa","b":"Andexanet atau konsentrat protrombin kompleks"},{"a":"Heparin tak terfraksi","b":"Protamin"}]}
+```
+
 ## Antiplatelet dan Kejang pada ICH
 
 Update Guideline — Antiplatelet
@@ -301,6 +305,10 @@ Update Guideline — AHA/ASA 2023
 
 ![Pola Ujian: Iskemik vs ICH vs SAH](https://lh3.googleusercontent.com/d/1vvEXtdtRohxskBnq5bh9yGIpLjw5qeId)
 
+```visual
+{"jenis":"banding","judul":"Iskemik, ICH, atau SAH","panel":[{"judul":"Iskemik","nilai":["Mendadak, defisit fokal","Bisa tampak normal","Reperfusi"],"nada":"info"},{"judul":"Intraserebral","nilai":["Defisit dengan nyeri kepala, muntah","Hiperdens di parenkim","Kontrol tekanan, balikkan antikoagulan"],"nada":"warn"},{"judul":"Subaraknoid","nilai":["Nyeri kepala petir","Darah di sisterna","Amankan aneurisma, nimodipin"],"nada":"bad"}],"baris":["Onset","CT awal","Fokus terapi"]}
+```
+
 ## Cara Membaca Soal — Pattern Recognition
 
 Pola 1 — Deep Hypertensive ICH
@@ -407,46 +415,11 @@ Pola 10 — Aspirin-Associated ICH Tanpa Operasi
 
 ## Flashcard {kartu}
 
-- [ICH] Apa yang dimaksud dengan CT pada ICH (Stroke Hemoragik & Perdarahan Intrakranial)? :: Darah hiperdens intraparenkim
-- [ICH] Pada ICH, apa tujuan akutnya (Stroke Hemoragik & Perdarahan Intrakranial)? :: BP control, reversal coagulopathy, ICP/hydrocephalus management, surgery sesuai indikasi.
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa yang dimaksud dengan ICH pada Stroke Hemoragik & Perdarahan Intrakranial? :: Darah masuk ke parenkim otak
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa yang dimaksud dengan SAH pada Stroke Hemoragik & Perdarahan Intrakranial? :: Darah masuk ke ruang subaraknoid
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa yang dimaksud dengan CT kepala tanpa kontras pada Stroke Hemoragik & Perdarahan Intrakranial? :: Pemeriksaan awal utama untuk mendeteksi perdarahan akut
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa yang dimaksud dengan SAH klasik pada Stroke Hemoragik & Perdarahan Intrakranial? :: Thunderclap atau worst headache of life
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa yang perlu diingat tentang Warfarin-associated ICH pada Stroke Hemoragik & Perdarahan Intrakranial? :: 4F-PCC
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa yang perlu diingat tentang Dabigatran-associated ICH pada Stroke Hemoragik & Perdarahan Intrakranial? :: Idarucizumab
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa jawaban atau kesimpulan untuk petunjuk berikut: Factor Xa inhibitor-associated ICH pada Stroke Hemoragik & Perdarahan Intrakranial? :: Andexanet alfa
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa yang perlu diingat tentang UFH-associated ICH pada Stroke Hemoragik & Perdarahan Intrakranial? :: Protamine
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa jawaban atau kesimpulan untuk petunjuk berikut: Aspirin + emergency neurosurgery pada Stroke Hemoragik & Perdarahan Intrakranial? :: Platelet transfusion dapat dipertimbangkan
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa yang dimaksud dengan CT tanpa kontras pada Stroke Hemoragik & Perdarahan Intrakranial? :: First-line imaging akut
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa yang perlu diketahui tentang ICH mild–moderate dengan SBP 150–220 pada Stroke Hemoragik & Perdarahan Intrakranial? :: Target sekitar 140, maintain 130–150; hindari <130
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa yang perlu diketahui tentang Reverse anticoagulation segera pada Stroke Hemoragik & Perdarahan Intrakranial? :: Warfarin → 4F-PCC + IV vitamin K; dabigatran → idarucizumab; factor Xa inhibitor → andexanet
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa jawaban atau kesimpulan untuk petunjuk berikut: Hydrocephalus dengan ↓ consciousness pada Stroke Hemoragik & Perdarahan Intrakranial? :: Pikirkan EVD
-- [Stroke Hemoragik & Perdarahan Intrakranial] Apa yang perlu diketahui tentang aSAH pada Stroke Hemoragik & Perdarahan Intrakranial? :: Secure aneurysm secepat mungkin, idealnya ≤24 jam
-- [Pola Lokasi] Sebutkan gambaran klinis pada Intracerebral Hemorrhage (Stroke Hemoragik & Perdarahan Intrakranial). :: • Hemiparesis atau hemisensory loss mendadak
-  • Afasia, neglect, atau field defect sesuai lokasi
-  • Headache dan vomiting
-  • Penurunan kesadaran
-  • Kejang, terutama pada perdarahan kortikal/lobar
-  • Tanda peningkatan tekanan intrakranial pada hematoma besar
-- [Tata Laksana Akut ICH] Sebutkan hal-hal penting tentang Pendekatan awal pada Tata Laksana Akut ICH (Stroke Hemoragik & Perdarahan Intrakranial). :: • Stabilkan airway, breathing, circulation
-  • Nilai GCS dan pemeriksaan neurologis serial
-  • Lakukan CT kepala tanpa kontras segera
-  • Identifikasi penggunaan antikoagulan/antiplatelet
-  • Kendalikan tekanan darah secara smooth dan hindari fluktuasi besar
-  • Tangani peningkatan ICP/hidrocephalus bila ada
-  • Konsultasikan neurosurgery/neurocritical care sesuai lokasi dan berat perdarahan
-- [Subarachnoid Hemorrhage (SAH)] Sebutkan pola klinis high-yield pada Subarachnoid Hemorrhage (Stroke Hemoragik & Perdarahan Intrakranial). :: • Thunderclap headache
-  • “worst headache of life”
-  • Mencapai puncak intensitas dalam detik–menit
-  • Vomiting
-  • Photophobia
-  • Neck stiffness/meningismus
-  • Sinkop atau penurunan kesadaran
-  • Defisit fokal dapat ada tetapi tidak wajib
-- [Diagnosis & Imaging SAH] Sebutkan urutan atau langkah pada Diagnosis & Imaging SAH? :: • CT kepala tanpa kontras segera pada thunderclap headache yang mencurigakan
-  • Bila SAH terkonfirmasi, vascular imaging seperti CTA digunakan untuk mencari aneurisma atau sumber vaskular
-  • Bila CT awal tidak menunjukkan perdarahan tetapi clinical suspicion tetap tinggi, evaluasi tambahan ditentukan berdasarkan timing, protokol lokal, dan penilaian ahli; dapat mencakup lumbar puncture dan/atau vascular imaging
-- [Pola Lokasi] Apa poin high-yield (pearl) tentang Intracerebral Hemorrhage (Stroke Hemoragik & Perdarahan Intrakranial)? :: Defisit fokal mendadak + muntah + penurunan kesadaran + CT menunjukkan koleksi hiperdens intraparenkim → pikirkan ICH, bukan stroke iskemik.
-- [LMWH] Apa poin high-yield (pearl) tentang LMWH (Stroke Hemoragik & Perdarahan Intrakranial)? :: “Warfarin + ICH” → 4F-PCC + vitamin K IV. “Dabigatran + ICH” → idarucizumab. “Apixaban/rivaroxaban + ICH” → andexanet alfa; PCC/aPCC dapat menjadi alternatif sesuai konteks.
-- [Supratentorial ICH] Apa poin high-yield (pearl) tentang Supratentorial ICH (Stroke Hemoragik & Perdarahan Intrakranial)? :: Cerebellar hematoma + deteriorating consciousness + hydrocephalus/brainstem compression bukan kasus “observasi saja” → pikirkan emergent neurosurgical intervention.
+- [Jenis] Sebutkan dua bentuk utama dari kejadian stroke hemoragik. :: Perdarahan intraserebral dan subaraknoid.
+- [Jenis] Apa penyebab tersering perdarahan intraserebral pada orang dewasa? :: Hipertensi.
+- [Jenis] Apa penyebab tersering perdarahan subaraknoid nontraumatik itu? :: Pecahnya aneurisma sakular.
+- [Tata laksana] Apa yang dilakukan bila CT normal tetapi curiga SAH? :: Pungsi lumbal mencari xantokromia.
+- [Tata laksana] Obat apa mencegah vasospasme setelah perdarahan subaraknoid itu? :: Nimodipin.
+- [Tata laksana] Apa tindakan awal pada pasien pemakai antikoagulan berdarah? :: Balikkan efek antikoagulan.
+- [Tata laksana] Perdarahan epidural khas akibat robeknya pembuluh apa? :: Arteri meningea media.
+- [Tata laksana] Perdarahan subdural khas akibat robeknya pembuluh apa? :: Bridging vein.

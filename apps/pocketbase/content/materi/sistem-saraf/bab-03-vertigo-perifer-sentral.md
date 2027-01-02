@@ -81,6 +81,10 @@ Labirinitis adalah vertigo spontan akibat inflamasi labirin. Mual/muntah, tinnit
 
 **Pembeda penting**: vertigo akut + gejala pendengaran membuat labirinitis atau gangguan kokleovestibular lain lebih sesuai dibanding pure vestibular neuritis.
 
+```visual
+{"jenis":"pasangan","judul":"Empat penyebab vertigo perifer","pasangan":[{"a":"BPPV","b":"Detik, dipicu perubahan posisi"},{"a":"Meniere","b":"Menit sampai jam, tinitus dan tuli naik turun"},{"a":"Neuritis vestibular","b":"Berhari-hari tanpa gangguan dengar"},{"a":"Labirinitis","b":"Berhari-hari dengan gangguan dengar"}]}
+```
+
 ## Vestibular Neuritis
 
 Vestibular neuritis adalah vertigo perifer akut akibat inflamasi nervus vestibularis. Pola tipikal:
@@ -114,6 +118,10 @@ Red flags sentral:
 Acute vertigo dengan tanda cerebellar, direction-changing nystagmus, vertical nystagmus, atau defisit neurologis dianggap sentral sampai terbukti sebaliknya.
 
 Tumor cerebellopontine angle perlu diingat bila ada unilateral sensorineural hearing loss, tinnitus, vertigo, gait ataxia, dan defisit neurologis progresif; MRI adalah pemeriksaan penting.
+
+```visual
+{"jenis":"banding","judul":"Vertigo perifer atau sentral","panel":[{"judul":"Perifer","nilai":["Satu arah, terhambat oleh fiksasi","Abnormal pada sisi lesi","Tidak ada","Goyah tetapi bisa"],"nada":"good"},{"judul":"Sentral","nilai":["Bisa berubah arah atau vertikal","Sering normal","Diplopia, disartria, kelemahan","Sering tidak bisa"],"nada":"bad"}],"baris":["Nistagmus","Head impulse","Gejala saraf","Berjalan"]}
+```
 
 ## Nistagmus, Head Impulse, dan HINTS
 
@@ -230,44 +238,11 @@ Pola 8 — Central Nystagmus
 
 ## Flashcard {kartu}
 
-- [Anatomi Singkat & Lokalisasi Lesi] Bagaimana alur vestibular dapat diringkas pada Anatomi Singkat & Lokalisasi Lesi (Vertigo Perifer & Sentral)? :: Labirin → nervus vestibularis → nuklei vestibularis → koneksi ke traktus vestibulospinal, cerebellum flocculonodular, nukleus okulomotor melalui medial longitudinal fasciculus, formatio reticularis, dan korteks.
-- [Anatomi Singkat & Lokalisasi Lesi] Apa yang dimaksud dengan Vertigo perifer pada Anatomi Singkat & Lokalisasi Lesi? :: Lesi labirin dan/atau nervus vestibularis.
-- [Anatomi Singkat & Lokalisasi Lesi] Apa yang dimaksud dengan Vertigo sentral pada Anatomi Singkat & Lokalisasi Lesi? :: Lesi mulai nukleus vestibularis hingga jalur sentral/korteks.
-- [Anatomi Singkat & Lokalisasi Lesi] Jelaskan Penyebab perifer utama dalam konteks Anatomi Singkat & Lokalisasi Lesi. :: BPPV, Ménière, labirinitis, dan neuritis vestibular. Penyebab sentral: stroke vertebrobasilar/posterior circulation, tumor fossa posterior, trauma fossa posterior, dan lesi sentral lain.
-- [Benign Paroxysmal Positional Vertigo (BPPV)] Pada Benign Paroxysmal Positional Vertigo, apa tata laksananya? :: Canalith repositioning, terutama Epley maneuver. Manuver lain: Semont, Yocovino, Lampert, dan latihan Brandt–Daroff sesuai kanal/konteks.
-- [Labirinitis] Apa yang dimaksud dengan Pembeda penting pada Labirinitis (Vertigo Perifer & Sentral)? :: Vertigo akut + gejala pendengaran membuat labirinitis atau gangguan kokleovestibular lain lebih sesuai dibanding pure vestibular neuritis.
-- [Vertigo Sentral & Red Flags] Jelaskan Penyebab sentral penting dalam konteks Vertigo Sentral & Red Flags. :: Stroke posterior/vertebrobasilar, tumor fossa posterior, trauma, multiple sclerosis, dan lesi sentral lain.
-- [Nistagmus, Head Impulse, dan HINTS] Apa yang dimaksud dengan Kerangka bedside pada Nistagmus, Head Impulse, dan HINTS? :: PERIFER — head impulse abnormal dengan catch-up saccade, nistagmus umumnya unidirectional, dan tidak ada tanda sentral lain.
-- [Nistagmus, Head Impulse, dan HINTS] Apa yang dimaksud dengan SAFETY UPDATE pada Nistagmus, Head Impulse, dan HINTS? :: GRACE-3 menyarankan HINTS pada acute vestibular syndrome dengan nistagmus hanya bila dilakukan oleh klinisi yang terlatih. HINTS bukan tes untuk semua pasien dizziness dan bukan pengganti Dix–Hallpike pada brief triggered positional vertigo. HINTS sentral atau equivocal → MRI/MRA.
-- [Prinsip Imaging] Apa yang dimaksud dengan Jangan terjebak pada Prinsip Imaging (Vertigo Perifer & Sentral)? :: CT kepala normal tidak otomatis menyingkirkan stroke posterior pada acute vestibular syndrome yang mencurigakan.
-- [Vertigo Perifer & Sentral] Apa yang dimaksud dengan Vertigo pada Vertigo Perifer & Sentral? :: Persepsi gerakan yang salah
-- [Vertigo Perifer & Sentral] Apa yang dimaksud dengan BPPV pada Vertigo Perifer & Sentral? :: Vertigo singkat dipicu perubahan posisi kepala
-- [Vertigo Perifer & Sentral] Apa yang dimaksud dengan Epley pada Vertigo Perifer & Sentral? :: Reposisi utama posterior BPPV
-- [Vertigo Perifer & Sentral] Apa yang dimaksud dengan Ménière pada Vertigo Perifer & Sentral? :: Vertigo berulang 20 menit–12 jam
-- [Vertigo Perifer & Sentral] Apa yang dimaksud dengan Labirinitis pada Vertigo Perifer & Sentral? :: Acute vertigo + auditory symptoms dapat menyertai
-- [Vertigo Perifer & Sentral] Apa yang dimaksud dengan Vestibular neuritis pada Vertigo Perifer & Sentral? :: Acute continuous vertigo
-- [Vertigo Perifer & Sentral] Apa yang dimaksud dengan Severe gait/truncal ataxia pada Vertigo Perifer & Sentral? :: Red flag sentral
-- [Vertigo Perifer & Sentral] Apa yang perlu diingat tentang Diplopia/disartria/focal deficit pada Vertigo Perifer & Sentral? :: Pikirkan sentral
-- [Vertigo Perifer & Sentral] Apa yang perlu diingat tentang HINTS sentral/equivocal pada Vertigo Perifer & Sentral? :: MRI/MRA
-- [Vertigo Perifer & Sentral] Apa yang perlu diketahui tentang Empat diagnosis perifer utama pada Vertigo Perifer & Sentral? :: BPPV, Ménière, labirinitis, vestibular neuritis
-- [Vertigo Perifer & Sentral] Apa yang perlu diketahui tentang BPPV pada Vertigo Perifer & Sentral? :: Detik–menit, positional, Dix–Hallpike, terapi Epley
-- [Vertigo Perifer & Sentral] Apa yang perlu diketahui tentang Ménière pada Vertigo Perifer & Sentral? :: 20 menit–12 jam + tinnitus/fullness + hearing loss fluktuatif
-- [Vertigo Perifer & Sentral] Apa yang perlu diketahui tentang Vestibular neuritis pada Vertigo Perifer & Sentral? :: Acute continuous vertigo + hearing normal + abnormal head impulse perifer
-- [Vertigo Perifer & Sentral] Apa yang perlu diketahui tentang Sentral pada Vertigo Perifer & Sentral? :: Diplopia/disartria/defisit fokal, severe ataxia, vertical atau direction-changing nystagmus
-- [Penyakit Ménière] Sebutkan kriteria definite pada Penyakit Ménière (Vertigo Perifer & Sentral). :: • ≥2 episode vertigo 20 menit–12 jam
-  • Low-to-mid-frequency hearing loss pada audiometri
-  • Gejala aural fluktuatif seperti tinnitus, fullness, atau hearing loss
-  • Tidak lebih baik dijelaskan gangguan vestibular lain
-- [Vestibular Neuritis] Sebutkan pola tipikal pada Vestibular Neuritis (Vertigo Perifer & Sentral). :: • Onset akut
-  • Vertigo kontinu selama berhari-hari
-  • Mual/muntah dan gait imbalance
-  • Hearing tetap normal pada pola tipikal
-- [Vertigo Sentral & Red Flags] Sebutkan hal-hal penting tentang Red flags sentral pada Vertigo Sentral & Red Flags. :: • Diplopia
-  • Disartria
-  • Defisit saraf kranial/fokal
-  • Limb dysmetria
-  • Severe gait atau truncal ataxia
-  • Nistagmus vertikal murni
-  • Direction-changing gaze-evoked nystagmus
-  • Head impulse normal pada acute vestibular syndrome dapat meningkatkan kecurigaan sentral
-- [Penyakit Ménière] Apa poin high-yield (pearl) tentang Penyakit Ménière (Vertigo Perifer & Sentral)? :: Vertigo 1–2 jam berulang + tinnitus + telinga penuh + hearing loss fluktuatif → pikirkan Ménière.
+- [Perifer dan sentral] Sebutkan ciri nistagmus yang mengarah pada vertigo sentral. :: Vertikal atau berubah arah.
+- [Perifer dan sentral] Apa arti head impulse normal pada vertigo akut? :: Tanda bahaya penyebab sentral.
+- [Perifer dan sentral] Apa komponen pemeriksaan HINTS pada pasien vertigo akut? :: Head impulse, nystagmus, test of skew.
+- [Perifer dan sentral] Penyakit mana vertigo disertai dengan gangguan pendengaran? :: Labirinitis atau penyakit Meniere.
+- [Terapi] Apa manuver diagnosis untuk BPPV pada kanal posterior? :: Dix-Hallpike.
+- [Terapi] Apa manuver terapi untuk BPPV pada kanal posterior? :: Epley.
+- [Terapi] Mengapa obat penekan vestibular tidak dipakai jangka panjang? :: Menghambat kompensasi sentral.
+- [Terapi] Sebutkan gejala penyerta yang mengarah pada stroke posterior. :: Diplopia, disartria, ataksia, disfagia.

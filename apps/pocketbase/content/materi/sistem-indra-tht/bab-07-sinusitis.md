@@ -4,14 +4,6 @@
 
 Setelah menyelesaikan bab ini, mahasiswa mampu: (1) menjelaskan hubungan sinus maksilaris, frontal, etmoidalis dan sfenoidalis dengan ostia drainase; (2) mengenali gejala khas ARS dan mengapa sekret hijau saja tidak membuktikan infeksi bakteri; (3) menggunakan batas durasi dan pola double-worsening untuk mengidentifikasi ABRS; (4) membedakan ARS, recurrent acute rhinosinusitis (RARS), dan CRS; (5) mengetahui kapan CT dan endoskopi diperlukan; (6) menjelaskan terapi suportif, watchful waiting, antibiotik lini pertama, serta indikasi evaluasi ulang; (7) mengenali komplikasi mata/neurologis dan risiko khusus pada anak, pasien imunokompromais, dan penyakit sinus odontogenik.
 
-## High-Yield Core: Sinusitis Tidak Otomatis Memerlukan Antibiotik {highyield}
-
-Rhinosinusitis (RS) adalah inflamasi mukosa rongga hidung dan sinus paranasal; istilah “rhinosinusitis” lebih representatif daripada “sinusitis” karena keduanya hampir selalu terlibat bersama. Mayoritas acute rhinosinusitis setelah common cold disebabkan virus dan membaik tanpa antibiotik.
-
-Menurut pedoman AAO-HNSF 2025, dugaan acute bacterial rhinosinusitis (ABRS) pada dewasa terutama bila terdapat PURULENT nasal drainage disertai nasal obstruction atau facial pain/pressure/fullness (atau keduanya), dengan gejala tidak membaik ≥10 hari sejak onset URI ATAU memburuk setelah awalnya membaik dalam ≤10 hari (double-worsening). Nyeri muka TANPA purulent nasal drainage tidak cukup untuk menetapkan ARS menurut definisi pedoman ini.
-
-- Jika tidak ada komplikasi, dewasa dengan ABRS dapat ditawari watchful waiting dengan follow-up terjamin. Antibiotik yang diputuskan perlu digunakan, bukan diberikan otomatis saat lendir berwarna kuning/hijau. [Payne et al., 2025]
-
 ## Anatomi Sinus Paranasal dan Ostiomeatal Complex
 
 **Empat kelompok sinus paranasal**: (1) maksilaris, di sekitar pipi dan dekat akar gigi posterior atas; (2) frontal, di regio dahi; (3) etmoidalis, sejumlah ethmoid air cells di antara kedua orbita; (4) sfenoidalis, di dalam korpus os sphenoidale dekat struktur neurovaskular penting.
@@ -31,6 +23,10 @@ Infeksi virus saluran napas atas memicu edema epitel nasal, peningkatan produksi
 Pada pasien dengan faktor predisposisi (alergi, polip nasi, deviasi septum yang bermakna, disfungsi silia, defisiensi imun, penyakit gigi), pemulihan drainase bisa lebih sulit. CRS dipahami sebagai penyakit inflamasi kronik dengan fenotipe/endotipe beragam, bukan sekadar “infeksi bakteri yang terlalu lama”.
 
 **Penting**: mukus menjadi kental/kuning/hijau akibat sel inflamasi dan tidak otomatis menandakan bakteri. Demikian pula mukosal thickening minimal pada CT dapat ditemukan sebagai temuan insidental setelah URI. [AAO-HNSF 2025; EPOS 2020]
+
+```visual
+{"jenis":"alur","judul":"Terbentuknya sinusitis","langkah":[{"t":"Pilek membengkakkan mukosa","nada":"info"},{"t":"Ostium sinus tersumbat","nada":"warn"},{"t":"Lendir tertahan dan silia terganggu","nada":"warn"},{"t":"Bakteri tumbuh","d":"Sebagian kecil kasus","nada":"bad"}]}
+```
 
 ## Klasifikasi Berdasarkan Durasi dan Pola
 
@@ -120,6 +116,10 @@ Pasien diberi edukasi gejala yang harus dipantau dan jalur kembali bila memburuk
 
 Antibiotik bukan penghargaan untuk sekret berwarna, dan peresepan “just in case” tanpa follow-up yang jelas bukan watchful waiting yang baik. [Payne et al., 2025, KAS 4]
 
+```visual
+{"jenis":"pohon","judul":"Kapan mencurigai bakteri","simpul":{"d":{"tanya":"Gejala 10 hari atau lebih tanpa membaik, berat sejak awal, atau memburuk setelah membaik?","opsi":[{"t":"Ya","ke":"b"},{"t":"Tidak","ke":"v"}]},"b":{"hasil":"Curigai sinusitis bakterial akut","alasan":"Antibiotik atau tunggu terpantau","nada":"warn"},"v":{"hasil":"Kemungkinan virus","alasan":"Terapi simtomatik","nada":"good"}},"labelHasil":"Sikap","mulai":"d"}
+```
+
 ## Pilihan Antibiotik & Lama Pengobatan Dewasa
 
 Bila antibiotik diputuskan sesuai penilaian klinis untuk uncomplicated ABRS dewasa, AAO-HNSF 2025 merekomendasikan AMOXICILLIN dengan atau tanpa CLAVULANATE sebagai pilihan pertama, umumnya 5–7 HARI. Pemilihan amoxicillin-clavulanate dibanding amoxicillin saja dipertimbangkan sesuai faktor risiko patogen resisten dan konteks pasien; cek panduan lokal, fungsi ginjal, riwayat alergi dan paparan antibiotik.
@@ -175,6 +175,9 @@ Sinusitis etmoid terutama dapat menyebar ke struktur orbit melalui lamina papyra
 **ORBITAL cellulitis**: nyeri gerak mata, ophthalmoplegia/restricted EOM, proptosis, penurunan visus atau RAPD; EMERGENSI karena risiko kehilangan penglihatan, abses, dan penyebaran intrakranial.
 
 Perlu konsultasi emergensi THT dan oftalmologi, imaging kontras dan antibiotik IV sesuai kecurigaan serta tindakan drainase jika perlu. Jangan menilai semua bengkak kelopak sebagai alergi bila demam, nyeri, atau fungsi mata berubah. [EPOS 2020]
+
+> [!warning] Komplikasi orbita
+> - Kelopak bengkak, mata menonjol, gerak mata nyeri, atau visus turun: rujuk segera
 
 ## Komplikasi Intrakranial dan Red Flags Lain
 
@@ -258,23 +261,21 @@ LANGKAH 7 — edukasi penggunaan saline yang aman dan tanda kembali; review bila
 
 Rhinosinusitis = inflamasi hidung dan sinus. Sering viral. ABRS dewasa: purulent nasal drainage + obstruction atau facial pain dengan ≥10 hari tidak membaik ATAU double-worsening. Watchful waiting dapat ditawarkan pada uncomplicated ABRS dewasa jika follow-up terjamin. Bila antibiotik diperlukan, amoxicillin ± clavulanate 5–7 hari untuk sebagian besar dewasa menurut AAO-HNS 2025. CRS ≥12 minggu perlu bukti objektif; saline dan INCS adalah terapi inti, bukan antibiotik berulang. Imaging tidak rutin pada ARS sederhana. Waspadai orbital cellulitis (proptosis, nyeri gerak mata, diplopia, visus turun) dan komplikasi intrakranial (sakit kepala berat, neurologic changes, frontal swelling), khususnya anak atau pasien imunokompromais.
 
+## High-Yield Core: Sinusitis Tidak Otomatis Memerlukan Antibiotik {highyield}
+
+Rhinosinusitis (RS) adalah inflamasi mukosa rongga hidung dan sinus paranasal; istilah “rhinosinusitis” lebih representatif daripada “sinusitis” karena keduanya hampir selalu terlibat bersama. Mayoritas acute rhinosinusitis setelah common cold disebabkan virus dan membaik tanpa antibiotik.
+
+Menurut pedoman AAO-HNSF 2025, dugaan acute bacterial rhinosinusitis (ABRS) pada dewasa terutama bila terdapat PURULENT nasal drainage disertai nasal obstruction atau facial pain/pressure/fullness (atau keduanya), dengan gejala tidak membaik ≥10 hari sejak onset URI ATAU memburuk setelah awalnya membaik dalam ≤10 hari (double-worsening). Nyeri muka TANPA purulent nasal drainage tidak cukup untuk menetapkan ARS menurut definisi pedoman ini.
+
+- Jika tidak ada komplikasi, dewasa dengan ABRS dapat ditawari watchful waiting dengan follow-up terjamin. Antibiotik yang diputuskan perlu digunakan, bukan diberikan otomatis saat lendir berwarna kuning/hijau. [Payne et al., 2025]
+
 ## Flashcard {kartu}
 
-- [Anatomi Sinus Paranasal dan Ostiomeatal Complex] Jelaskan Empat kelompok sinus paranasal dalam konteks Anatomi Sinus Paranasal dan Ostiomeatal Complex. :: (1) maksilaris, di sekitar pipi dan dekat akar gigi posterior atas; (2) frontal, di regio dahi; (3) etmoidalis, sejumlah ethmoid air cells di antara kedua orbita; (4) sfenoidalis, di dalam korpus os sphenoidale dekat struktur neurovaskular penting.
-- [Klasifikasi Berdasarkan Durasi dan Pola] Jelaskan ACUTE RHINOSINUSITIS (ARS) dalam konteks Klasifikasi Berdasarkan Durasi dan Pola. :: Menurut AAO-HNSF 2025 gejala sampai sekitar 4 minggu; beberapa guideline Eropa menggunakan batas acute <12 minggu dengan pemulihan penuh, sehingga sebutkan sistem klasifikasi yang dipakai.
-- [Klasifikasi Berdasarkan Durasi dan Pola] Jelaskan VIRAL RHINOSINUSITIS (VRS) dalam konteks Klasifikasi Berdasarkan Durasi dan Pola. :: Gejala ARS <10 hari dan tidak memburuk; lebih sesuai common cold.
-- [Klasifikasi Berdasarkan Durasi dan Pola] Jelaskan ACUTE BACTERIAL RHINOSINUSITIS (ABRS) dalam konteks Klasifikasi Berdasarkan Durasi dan Pola. :: Memenuhi sindrom ARS dengan pola persisten ≥10 hari tanpa perbaikan atau double-worsening sebagaimana definisi AAO-HNSF dewasa.
-- [Klasifikasi Berdasarkan Durasi dan Pola] Jelaskan RECURRENT ACUTE RHINOSINUSITIS (RARS) dalam konteks Klasifikasi Berdasarkan Durasi dan Pola. :: Sekitar ≥4 episode terpisah dalam satu tahun, dengan resolusi lengkap di antaranya; episode berulang tidak sama dengan gejala kontinu selama 12 minggu.
-- [Klasifikasi Berdasarkan Durasi dan Pola] Jelaskan CHRONIC RHINOSINUSITIS (CRS) dalam konteks Klasifikasi Berdasarkan Durasi dan Pola. :: Gejala ≥12 minggu ditambah BUKTI OBJEKTIF inflamasi sinonasal (rhinoscopy, nasal endoscopy, atau CT yang sesuai); bisa with nasal polyps (CRSwNP) atau without nasal polyps (CRSsNP).
-- [Anamnesis Terarah dan Gejala Utama] Jelaskan Screen tanda bahaya dalam konteks Anamnesis Terarah dan Gejala Utama. :: Nyeri/bengkak sekitar mata, proptosis, diplopia, penurunan tajam penglihatan, ophthalmoplegia, sakit kepala frontal berat/progresif, tanda rangsang meningeal, penurunan kesadaran, defisit neurologis fokal, dan pembengkakan dahi. [EPOS 2020; AAO-HNSF 2025]
-- [Acute Bacterial Rhinosinusitis (ABRS) — Kriteria Dewasa 2025] Pada Acute Bacterial Rhinosinusitis (ABRS) — Kriteria Dewasa 2025, apa POLA PERSISTENTnya? :: Gejala tidak membaik selama ≥10 hari sejak awal URI.
-- [Acute Bacterial Rhinosinusitis (ABRS) — Kriteria Dewasa 2025] Pada Acute Bacterial Rhinosinusitis (ABRS) — Kriteria Dewasa 2025, apa POLA DOUBLE-WORSENINGnya? :: Gejala URI membaik lebih dahulu, kemudian kambuh/memburuk lagi dalam 10 hari sejak onset—misalnya demam, sekret dan obstruksi meningkat kembali.
-- [Peran Pencitraan: Kapan CT Diperlukan?] Jelaskan Uncomplicated ARS/ABRS pada dewasa dalam konteks Peran Pencitraan: Kapan CT Diperlukan?. :: Jangan rutin meminta foto polos sinus, CT atau MRI hanya untuk membuktikan infeksi. Banyak gambaran mucosal thickening ditemukan pada viral URI dan tidak dapat memisahkan bakteri dari virus.
-- [Sinusitis Akut pada Anak (Aap): Bedakan dari Dewasa] Jelaskan Red flag anak dalam konteks Sinusitis Akut pada Anak (Aap): Bedakan dari Dewasa. :: Edema palpebra/periorbita, nyeri gerak mata, demam toksik, diplopia, perubahan visus, sakit kepala berat. Komplikasi orbital lebih sering terkait etmoid karena anatominya. Tidak ada CT rutin untuk anak uncomplicated. [AAP Pediatrics 2013; pertimbangkan pembaruan lokal jika tersedia]
-- [Chronic Rhinosinusitis (CRS): Bukan Sekadar Pilek 12 Minggu] Apa yang dimaksud dengan CRSwNP pada Chronic Rhinosinusitis (CRS): Bukan Sekadar Pilek 12 Minggu? :: CRS dengan polip nasi; sering hilang penciuman, obstruksi bilateral, serta terkait type-2/eosinophilic inflammation, asma dan AERD. CRSsNP: CRS tanpa polip; endotype bervariasi, tidak selalu akibat bakteri aktif. Polip unilateral harus dievaluasi untuk alternatif termasuk neoplasma.
-- [Komplikasi Orbital Rhinosinusitis] Apa yang dimaksud dengan PRESEPTAL cellulitis pada Komplikasi Orbital Rhinosinusitis? :: Kemerahan/edema kelopak dengan ocular motility dan visus relatif normal; tetap memerlukan pemeriksaan.
-- [Komplikasi Orbital Rhinosinusitis] Apa yang dimaksud dengan ORBITAL cellulitis pada Komplikasi Orbital Rhinosinusitis? :: Nyeri gerak mata, ophthalmoplegia/restricted EOM, proptosis, penurunan visus atau RAPD; EMERGENSI karena risiko kehilangan penglihatan, abses, dan penyebaran intrakranial.
-- [Fungal Rhinosinusitis — Noninvasive vs Invasive] Apa yang dimaksud dengan FUNGAL BALL pada Fungal Rhinosinusitis — Noninvasive vs Invasive? :: Massa fungal noninvasif, umumnya unilateral (sering maksilaris), tanpa invasi jaringan; dapat ditemukan secara insidental pada CT dan dipertimbangkan terapi bedah pada kasus tertentu.
-- [Fungal Rhinosinusitis — Noninvasive vs Invasive] Jelaskan ALLERGIC FUNGAL RHINOSINUSITIS dalam konteks Fungal Rhinosinusitis — Noninvasive vs Invasive. :: Tipe noninvasif terkait hipersensitivitas dan mucin eosinofilik, sering polip dan sinus meluas; perlu evaluasi THT, terapi inflamasi dan tindakan bedah terpilih.
-- [Rhinitis Alergi vs Sinusitis vs Sakit Kepala Primer] Apa yang dimaksud dengan Allergic rhinitis pada Rhinitis Alergi vs Sinusitis vs Sakit Kepala Primer? :: Sneezing, itching, watery discharge, gejala mata dan trigger paparan yang jelas; tidak memenuhi ABRS hanya karena sumbatan. Dapat berkomorbid dengan CRS tetapi tidak identik.
-- [Sinusitis] Apa yang dimaksud dengan Rhinosinusitis (RS) pada Sinusitis? :: Inflamasi mukosa rongga hidung dan sinus paranasal; istilah “rhinosinusitis” lebih representatif daripada “sinusitis” karena keduanya hampir selalu terlibat bersama. Mayoritas acute rhinosinusitis setelah common cold disebabkan virus dan membaik tanpa antibiotik
+- [Diagnosis] Apa penyebab tersering rinosinusitis akut setelah batuk pilek? :: Virus.
+- [Diagnosis] Gejala wajib apa pada dugaan rinosinusitis bakteri akut? :: Ingus purulen disertai tersumbat atau nyeri wajah.
+- [Diagnosis] Berapa hari gejala tak membaik mengarah ke bakteri? :: Sepuluh hari atau lebih.
+- [Diagnosis] Apa arti gejala yang memburuk lagi setelah membaik? :: Mengarah infeksi bakteri sekunder.
+- [Tata laksana] Apa terapi suportif utama pada rinosinusitis akibat virus? :: Cuci hidung salin dan analgesik.
+- [Tata laksana] Sebutkan tanda bahaya komplikasi rinosinusitis yang perlu dirujuk. :: Bengkak orbita, diplopia, sakit kepala berat.
+- [Tata laksana] Berapa lama keluhan disebut rinosinusitis kronik pada pasien? :: Dua belas minggu atau lebih.
+- [Tata laksana] Apakah semua rinosinusitis memerlukan pemberian obat antibiotik? :: Tidak semua.

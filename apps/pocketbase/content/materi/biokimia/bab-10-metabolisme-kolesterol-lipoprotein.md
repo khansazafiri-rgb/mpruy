@@ -386,45 +386,6 @@ Jika aktivitas PCSK9 meningkat:
 
 Sebaliknya, inhibisi PCSK9 meningkatkan jumlah LDL receptor di permukaan hepatosit.
 
-## Fredrickson Hyperlipoproteinemia — High-Yield {highyield}
-
-Type I:
-
-- defisiensi LPL atau ApoC-II;
-- chylomicron meningkat;
-- trigliserida sangat tinggi;
-- risiko pancreatitis;
-- eruptive xanthoma;
-- atherosclerosis bukan gambaran utama.
-
-Type IIa:
-
-- klasik familial hypercholesterolemia;
-- LDL meningkat;
-- total cholesterol tinggi;
-- premature atherosclerosis dan tendon xanthoma.
-
-Type IIb:
-
-- LDL + VLDL meningkat.
-
-Type III:
-
-- kelainan ApoE, klasik ApoE2 homozygous;
-- remnant/IDL meningkat;
-- dapat muncul palmar xanthoma;
-- premature atherosclerosis.
-
-Type IV:
-
-- VLDL meningkat;
-- trigliserida meningkat.
-
-Type V:
-
-- chylomicron + VLDL meningkat;
-- trigliserida sangat tinggi.
-
 ## Abetalipoproteinemia
 
 Abetalipoproteinemia disebabkan kelainan microsomal triglyceride transfer protein / MTP.
@@ -541,6 +502,63 @@ HDL:
 - **Apo utama**: A-I;
 - **fungsi**: reverse cholesterol transport.
 
+## Alur yang Harus Dihafal
+
+**Sintesis cholesterol**: Acetyl-CoA → HMG-CoA → mevalonate → isoprenoid units → squalene → lanosterol → cholesterol.
+
+**Eksogen**: Intestine → chylomicron (B-48) → +C-II/E dari HDL → LPL → remnant (E) → liver.
+
+**Endogen**: Liver → VLDL (B-100) → LPL → IDL → LDL → LDL receptor.
+
+**Reverse transport**: Peripheral cholesterol → HDL (A-I) → LCAT → liver.
+
+```visual
+{"jenis":"pasangan","judul":"Lipoprotein dan tugasnya","pasangan":[{"a":"Kilomikron","b":"Membawa lemak makanan"},{"a":"VLDL","b":"Membawa trigliserida buatan hati"},{"a":"LDL","b":"Mengantar kolesterol ke jaringan"},{"a":"HDL","b":"Mengembalikan kolesterol ke hati"}]}
+```
+
+```visual
+{"jenis":"kalkulator","judul":"LDL dengan rumus Friedewald","input":[{"k":"t","l":"Kolesterol total","v":220,"u":"mg/dL"},{"k":"h","l":"HDL","v":45,"u":"mg/dL"},{"k":"g","l":"Trigliserida","v":150,"u":"mg/dL"}],"langkah":[{"k":"v","l":"Perkiraan VLDL","f":"g/5","u":"mg/dL"}],"hasil":{"l":"LDL","f":"t > 0 ? t-h-g/5 : 0","u":"mg/dL","catatan":"Tidak berlaku bila trigliserida 400 mg/dL atau lebih."},"contoh":[{"nama":"Sehat","nilai":{"t":170,"h":55,"g":100}},{"nama":"Tinggi","nilai":{"t":280,"h":38,"g":220}}]}
+```
+
+## Fredrickson Hyperlipoproteinemia — High-Yield {highyield}
+
+Type I:
+
+- defisiensi LPL atau ApoC-II;
+- chylomicron meningkat;
+- trigliserida sangat tinggi;
+- risiko pancreatitis;
+- eruptive xanthoma;
+- atherosclerosis bukan gambaran utama.
+
+Type IIa:
+
+- klasik familial hypercholesterolemia;
+- LDL meningkat;
+- total cholesterol tinggi;
+- premature atherosclerosis dan tendon xanthoma.
+
+Type IIb:
+
+- LDL + VLDL meningkat.
+
+Type III:
+
+- kelainan ApoE, klasik ApoE2 homozygous;
+- remnant/IDL meningkat;
+- dapat muncul palmar xanthoma;
+- premature atherosclerosis.
+
+Type IV:
+
+- VLDL meningkat;
+- trigliserida meningkat.
+
+Type V:
+
+- chylomicron + VLDL meningkat;
+- trigliserida sangat tinggi.
+
 ## High-Yield & Jebakan Soal {highyield}
 
 - Rate-limiting cholesterol synthesis = HMG-CoA reductase.
@@ -566,78 +584,17 @@ HDL:
 - ABCA1 defect → Tangier disease → HDL sangat rendah.
 - MTP defect → abetalipoproteinemia.
 
-## Alur yang Harus Dihafal
-
-**Sintesis cholesterol**: Acetyl-CoA → HMG-CoA → mevalonate → isoprenoid units → squalene → lanosterol → cholesterol.
-
-**Eksogen**: Intestine → chylomicron (B-48) → +C-II/E dari HDL → LPL → remnant (E) → liver.
-
-**Endogen**: Liver → VLDL (B-100) → LPL → IDL → LDL → LDL receptor.
-
-**Reverse transport**: Peripheral cholesterol → HDL (A-I) → LCAT → liver.
-
 ## Ringkasan 30 Detik {highyield}
 
 Kolesterol dibuat dari acetyl-CoA melalui HMG-CoA reductase, enzim rate-limiting yang dihambat statin. Chylomicron membawa dietary TG dari usus memakai ApoB-48, VLDL membawa endogenous TG dari hati memakai ApoB-100, dan LDL mengantar cholesterol ke jaringan melalui LDL receptor. ApoC-II mengaktifkan LPL, ApoE membantu uptake remnant, ApoA-I mengaktifkan LCAT, dan HDL melakukan reverse cholesterol transport. ACAT mengesterifikasi cholesterol di dalam sel, sedangkan LCAT bekerja pada HDL di plasma. Familial hypercholesterolemia paling klasik disebabkan gangguan LDL receptor.
 
 ## Flashcard {kartu}
 
-- [Struktur Dasar Lipoprotein] Jelaskan Urutan kandungan trigliserida terbesar dalam konteks Struktur Dasar Lipoprotein. :: Chylomicron > VLDL > IDL > LDL > HDL
-- [Sintesis Kolesterol] Pada Sintesis Kolesterol, apa alur sederhananya (Metabolisme Kolesterol & Lipoprotein)? :: Acetyl-CoA → acetoacetyl-CoA → HMG-CoA → mevalonate → isopentenyl pyrophosphate → farnesyl pyrophosphate → squalene → lanosterol → cholesterol.
-- [HMG-CoA Reductase: Rate-Limiting Enzyme] Pada HMG-CoA Reductase: Rate-Limiting Enzyme, apa enzimnya? :: HMG-CoA reductase.
-- [Chylomicron: Exogenous Pathway] Jelaskan LPL menghidrolisis trigliserida dalam konteks Chylomicron: Exogenous Pathway. :: TG → free fatty acids + glycerol
-- [Rangkaian Besar Metabolisme Lipoprotein] Apa yang dimaksud dengan Exogenous pathway pada Rangkaian Besar Metabolisme Lipoprotein? :: Dietary lipid → intestine → chylomicron → LPL → chylomicron remnant → liver.
-- [Rangkaian Besar Metabolisme Lipoprotein] Apa yang dimaksud dengan Endogenous pathway pada Rangkaian Besar Metabolisme Lipoprotein? :: Liver → VLDL → LPL → IDL → LDL → peripheral tissue/liver.
-- [Rangkaian Besar Metabolisme Lipoprotein] Jelaskan Reverse cholesterol transport dalam konteks Rangkaian Besar Metabolisme Lipoprotein. :: Peripheral cholesterol → HDL → liver.
-- [Perbandingan Chylomicron, VLDL, LDL, HDL] Apa yang dimaksud dengan sumber pada Perbandingan Chylomicron, VLDL, LDL, HDL? :: Metabolisme VLDL/IDL
-- [Alur yang Harus Dihafal] Apa yang dimaksud dengan Sintesis cholesterol pada Alur yang Harus Dihafal? :: Acetyl-CoA → HMG-CoA → mevalonate → isoprenoid units → squalene → lanosterol → cholesterol.
-- [Alur yang Harus Dihafal] Apa yang dimaksud dengan Eksogen pada Alur yang Harus Dihafal? :: Intestine → chylomicron (B-48) → +C-II/E dari HDL → LPL → remnant (E) → liver.
-- [Alur yang Harus Dihafal] Apa yang dimaksud dengan Endogen pada Alur yang Harus Dihafal? :: Liver → VLDL (B-100) → LPL → IDL → LDL → LDL receptor.
-- [Alur yang Harus Dihafal] Apa yang dimaksud dengan Reverse transport pada Alur yang Harus Dihafal? :: Peripheral cholesterol → HDL (A-I) → LCAT → liver.
-- [Metabolisme Kolesterol & Lipoprotein] Apa yang dimaksud dengan Rate-limiting cholesterol synthesis pada Metabolisme Kolesterol & Lipoprotein? :: HMG-CoA reductase
-- [Metabolisme Kolesterol & Lipoprotein] Apa yang dimaksud dengan Cholesterol 7-alpha-hydroxylase pada Metabolisme Kolesterol & Lipoprotein? :: Rate-limiting bile acid synthesis
-- [Metabolisme Kolesterol & Lipoprotein] Apa yang dimaksud dengan Type I hyperlipoproteinemia pada Metabolisme Kolesterol & Lipoprotein? :: LPL/ApoC-II defect
-- [Metabolisme Kolesterol & Lipoprotein] Apa yang dimaksud dengan Type IIa pada Metabolisme Kolesterol & Lipoprotein? :: LDL tinggi, familial hypercholesterolemia
-- [Metabolisme Kolesterol & Lipoprotein] Apa yang dimaksud dengan Type III pada Metabolisme Kolesterol & Lipoprotein? :: ApoE/remnant disease
-- [Metabolisme Kolesterol & Lipoprotein] Apa yang dimaksud dengan Familial hypercholesterolemia klasik pada Metabolisme Kolesterol & Lipoprotein? :: LDL receptor defect
-- [Metabolisme Kolesterol & Lipoprotein] Apa yang perlu diingat tentang MTP defect pada Metabolisme Kolesterol & Lipoprotein? :: Abetalipoproteinemia
-- [Gambaran Besar] Sebutkan tubuh memperoleh kolesterol dari dua sumber utama pada Metabolisme Kolesterol & Lipoprotein. :: • Eksogen → berasal dari makanan dan diserap di usus
-  • Endogen → disintesis sendiri, terutama di hati, tetapi juga dapat dibuat oleh banyak sel berinti
-- [HMG-CoA Reductase: Rate-Limiting Enzyme] Sebutkan regulasi HMG-CoA reductase pada HMG-CoA Reductase: Rate-Limiting Enzyme. :: • Insulin → meningkatkan aktivitas sintesis kolesterol
-  • Glucagon → menurunkan aktivitas
-  • AMPK phosphorylation → menginaktivasi HMG-CoA reductase
-  • Dephosphorylation → mengaktifkan enzim
-  • Kadar kolesterol intrasel tinggi → menekan sintesis dan meningkatkan degradasi enzim
-  • Kadar kolesterol rendah → meningkatkan ekspresi melalui SREBP
-- [HMG-CoA Reductase: Rate-Limiting Enzyme] Sebutkan hal-hal penting tentang Konsekuensi penurunan kolesterol hepatosit oleh statin pada HMG-CoA Reductase: Rate-Limiting Enzyme. :: • Hepatosit meningkatkan LDL receptor
-  • Uptake LDL dari plasma meningkat
-  • Kadar LDL plasma turun
-- [Pembentukan Asam Empedu] Sebutkan fungsi bile salts pada Pembentukan Asam Empedu. :: • Emulsifikasi lipid
-  • Membantu pembentukan micelle
-  • Mempermudah absorpsi lipid dan vitamin larut lemak
-- [Chylomicron: Exogenous Pathway] Sebutkan komponen penting pada Chylomicron: Exogenous Pathway. :: • Kaya trigliserida
-  • Mengandung ApoB-48
-- [Chylomicron: Exogenous Pathway] Sebutkan hal-hal penting tentang Chylomicron remnant pada Chylomicron: Exogenous Pathway (Metabolisme Kolesterol & Lipoprotein). :: • Relatif kaya kolesterol
-  • Membawa ApoE
-  • Diambil oleh hati melalui receptor yang mengenali ApoE
-- [LDL: Pengangkut Kolesterol ke Jaringan] Sebutkan hal-hal penting tentang LDL kemudian masuk lysosome pada LDL: Pengangkut Kolesterol ke Jaringan. :: • ApoB-100 dipecah menjadi amino acids
-  • Cholesteryl ester dihidrolisis menjadi free cholesterol
-- [LDL: Pengangkut Kolesterol ke Jaringan] Sebutkan peningkatan kolesterol intrasel menimbulkan tiga efek penting pada LDL: Pengangkut Kolesterol ke Jaringan. :: • Menekan HMG-CoA reductase → sintesis kolesterol turun
-  • Menurunkan sintesis LDL receptor → uptake LDL berkurang
-  • Meningkatkan ACAT → esterifikasi dan penyimpanan kolesterol meningkat
-- [LPL vs Hormone-Sensitive Lipase] Sebutkan hal-hal penting tentang Lipoprotein lipase / LPL pada LPL vs Hormone-Sensitive Lipase. :: • Berada pada permukaan luminal endotel kapiler
-  • Bekerja pada trigliserida dalam chylomicron dan VLDL
-  • Diaktifkan ApoC-II
-  • Menghasilkan fatty acids untuk jaringan
-- [LPL vs Hormone-Sensitive Lipase] Sebutkan hal-hal penting tentang Hormone-sensitive lipase / HSL pada LPL vs Hormone-Sensitive Lipase. :: • Berada di dalam adipocyte
-  • Memobilisasi trigliserida yang tersimpan dalam adiposa
-  • Diaktifkan keadaan puasa/catecholamine
-  • Dihambat insulin
-- [Apoc-II Deficiency] Sebutkan hal-hal penting tentang Defisiensi ApoC-II menyerupai defisiensi LPL pada Apoc-II Deficiency (Metabolisme Kolesterol & Lipoprotein). :: • Chylomicron tinggi
-  • Severe hypertriglyceridemia
-  • Pancreatitis dapat terjadi
-- [HMG-CoA Reductase: Rate-Limiting Enzyme] Apa jebakan yang sering muncul pada soal tentang HMG-CoA Reductase: Rate-Limiting Enzyme? :: HMG-CoA reductase menggunakan NADPH dan berada pada membran endoplasmic reticulum.
-- [ACAT vs LCAT] Apa jebakan yang sering muncul pada soal tentang ACAT vs LCAT? :: ACAT = intracellular cholesterol esterification. LCAT = plasma/HDL cholesterol esterification.
-- [LPL vs Hormone-Sensitive Lipase] Apa jebakan yang sering muncul pada soal tentang LPL vs Hormone-Sensitive Lipase? :: LPL = lipid dalam darah. HSL = lipid tersimpan di adipocyte.
-- [Aterosklerosis dan Modified LDL] Apa poin high-yield (pearl) tentang Aterosklerosis dan Modified LDL? :: LDL receptor uptake ≠ scavenger receptor uptake.
-- [Tangier Disease] Apa poin high-yield (pearl) tentang Tangier Disease (Metabolisme Kolesterol & Lipoprotein)? :: ABCA1 penting untuk pembentukan HDL nascent dan reverse cholesterol transport.
+- [Kolesterol] Enzim apa langkah penentu laju dalam sintesis kolesterol? :: HMG-KoA reduktase.
+- [Kolesterol] Golongan obat apa yang menghambat HMG-KoA reduktase itu? :: Statin.
+- [Lipoprotein] Lipoprotein apa yang membawa trigliserida dari usus itu? :: Kilomikron.
+- [Lipoprotein] Lipoprotein apa membawa trigliserida yang dibuat hati? :: VLDL.
+- [Lipoprotein] Lipoprotein apa membawa kolesterol kembali menuju hati? :: Lipoprotein HDL.
+- [Lipoprotein] Apa yang meningkat pada hiperlipoproteinemia tipe I itu? :: Kilomikron, akibat defisiensi LPL atau apoC-II.
+- [Lipoprotein] Apa kelainan pada hiperkolesterolemia familial (tipe IIa)? :: Reseptor LDL cacat, LDL tinggi.
+- [Lipoprotein] Apolipoprotein apa bermasalah pada hiperlipoproteinemia tipe III? :: ApoE.

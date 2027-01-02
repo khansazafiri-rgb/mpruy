@@ -8,7 +8,7 @@ import {
   AlertTriangle, BookMarked, Check, ChevronDown, ChevronLeft, ChevronRight, ExternalLink, ImageOff, Info, Lightbulb, ListChecks,
   ListTree, Microscope, RotateCcw, Star, Stethoscope, Target, ZoomIn,
 } from 'lucide-react';
-import { createContext, memo, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import { createContext, lazy, memo, Suspense, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import MascotTip from '@/components/MascotTip';
 import RichContent, { Html } from '@/components/RichContent';
 import { Modal } from '@/components/ui';
@@ -17,6 +17,9 @@ import { isNotesV2, parseNotes, tocOf } from '@/lib/notesMarkup';
 import '@/styles/notes.css';
 
 export { isNotesV2, parseNotes };
+
+// Dimuat hanya bila catatan punya visual.
+const NotesVisual = lazy(() => import('@/components/NotesVisual'));
 
 const reduceMotion = () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
@@ -158,6 +161,7 @@ function Blocks({ blocks, scope, checkable }) {
       case 'list': return <ListBlock key={i} block={b} scope={`${scope}.${i}`} checkable={checkable} />;
       case 'figure': return <Figure key={i} fig={b} />;
       case 'callout': return <Callout key={i} block={b} scope={`${scope}.${i}`} />;
+      case 'visual': return <Suspense key={i} fallback={<p className="meta">Memuat skema...</p>}><NotesVisual spec={b.spec} /></Suspense>;
       default: return null;
     }
   });
@@ -358,10 +362,13 @@ export function NotesView({ doc, chapterKey, className }) {
   // Tempat maskot menyapa di sela bacaan.
   const numbered = doc.sections.filter((s) => s.number != null);
   const midSec = numbered.length >= 8 ? numbered[Math.floor(numbered.length / 2) - 1] : null;
+  const lastSec = [...doc.sections].reverse().find((s) => s.kind !== 'sumber');
   const firstHy = doc.sections.find((s) => s.kind === 'highyield');
   const firstLab = doc.sections.find((s) => s.kind === 'praktikum');
   const after = (s) => {
     if (s.kind === 'tujuan') return <MascotTip mascot="kori" mood="wave" size={64} className="notes-mascot">Baca tujuan belajar ini dulu. Selesai membaca, kembali ke sini dan cek: apa kamu sudah bisa semuanya?</MascotTip>;
+    if (/^kasus pembuka/i.test(s.title || '')) return <MascotTip mascot="nilo" mood="think" size={64} className="notes-mascot">Tebak dulu jawabannya sebelum lanjut. Nanti cek lagi setelah selesai membaca.</MascotTip>;
+    if (s.id === lastSec?.id) return <MascotTip mascot="kori" mood="happy" size={72} className="notes-mascot">Selesai! Lanjut ke flashcard selagi masih segar, ya.</MascotTip>;
     if (midSec && s.id === midSec.id) return <MascotTip mascot="nilo" mood="idle" size={64} className="notes-mascot">{MID}</MascotTip>;
     return null;
   };

@@ -86,6 +86,10 @@ Wet/neovascular AMD:
 - Metamorphopsia pada Amsler grid merupakan keluhan penting.
 - Tata laksana utama memakai intravitreal anti-VEGF sesuai evaluasi retina.
 
+```visual
+{"jenis":"banding","judul":"AMD kering atau basah","panel":[{"judul":"Kering","nilai":["Drusen dan atrofi","Lambat","Kendali risiko, suplemen pada kasus terpilih"],"nada":"info"},{"judul":"Basah","nilai":["Neovaskular, cairan atau darah","Cepat, metamorfopsia","Anti-VEGF"],"nada":"bad"}],"baris":["Ciri","Perjalanan","Terapi"]}
+```
+
 ## Central retinal artery occlusion (CRAO) vs central retinal vein occlusion (CRVO)
 
 CRAO:
@@ -100,6 +104,10 @@ CRVO:
 - Funduskopi klasik: blood-and-thunder appearance — perdarahan retina difus, vena dilatasi/tortuous, edema diskus.
 
 **CBT PEARL**: cherry-red spot → pikirkan CRAO; blood-and-thunder → pikirkan CRVO.
+
+```visual
+{"jenis":"pasangan","judul":"Mendadak buta tanpa nyeri","pasangan":[{"a":"Oklusi arteri retina sentral","b":"Retina pucat dengan cherry red spot"},{"a":"Oklusi vena retina sentral","b":"Perdarahan luas seperti badai darah"},{"a":"Ablasio retina","b":"Kilatan, floaters, tirai menutup"},{"a":"Perdarahan vitreus","b":"Refleks fundus gelap"}]}
+```
 
 ## Ringkasan red flags posterior segment
 
@@ -120,36 +128,23 @@ Evaluasi segera diperlukan bila terdapat:
 - CRAO = cherry-red spot; CRVO = blood-and-thunder.
 - Curtain-like visual field loss adalah retinal detachment sampai terbukti sebaliknya.
 
+## Tambahan: Ringkasan Penyakit yang Sering Ditanyakan
+
+- **Uveitis anterior**: nyeri, fotofobia, injeksi siliar, sel dan flare di bilik depan, pupil bisa kecil atau tidak teratur (sinekia). Terapi: steroid topikal dan sikloplegik; rujuk. Cari penyakit dasar bila berulang (HLA-B27, sarkoidosis, TB, sifilis).
+- **Ablasio retina**: kilatan, floaters mendadak, bayangan seperti tirai. **Rujuk segera**; robekan tanpa ablasio ditutup dengan laser.
+- **Oklusi arteri retina**: visus hilang mendadak tanpa nyeri, retina pucat dengan *cherry-red spot*. Kegawatan; evaluasi risiko stroke.
+- **Oklusi vena retina**: visus turun tanpa nyeri, perdarahan retina luas sesuai daerah vena. Kontrol hipertensi, diabetes, dan TIO.
+- **Perdarahan vitreus**: penglihatan mendadak berkabut dan refleks merah berkurang; cari sebab (retinopati proliferatif, robekan retina, trauma).
+- **Korioretinopati serosa sentral**: visus kabur sentral pada dewasa muda, terkait stres dan steroid; sering membaik sendiri.
+
 ## Flashcard {kartu}
 
-- [Keratokonus] Apa yang dimaksud dengan CBT PEARL pada Keratokonus (Kelainan Segmen Anterior & Posterior Lain)? :: Keratokonus → astigmatisme ireguler progresif + corneal thinning + cone; jangan tertukar dengan katarak yang terutama menyebabkan kekeruhan lensa.
-- [Kelainan vitreus: Posterior Vitreous Detachment (PVD)] Apa yang dimaksud dengan CBT PEARL pada Kelainan vitreus: Posterior Vitreous Detachment? :: Weiss ring merupakan temuan klasik PVD komplet di sekitar diskus optikus.
-- [Central retinal artery occlusion (CRAO) vs central retinal vein occlusion (CRVO)] Jelaskan CBT PEARL pada Central retinal artery occlusion (CRAO) vs central retinal vein occlusion (Kelainan Segmen Anterior & Posterior Lain). :: Cherry-red spot → pikirkan CRAO; blood-and-thunder → pikirkan CRVO.
-- [Keratokonus] Sebutkan keluhan utama pada Keratokonus (Kelainan Segmen Anterior & Posterior Lain). :: • Pandangan kabur atau terdistorsi secara progresif
-  • Sering berganti ukuran kacamata karena astigmatisme berubah
-  • Glare, fotofobia, dan penurunan kualitas penglihatan malam
-- [Keratokonus] Sebutkan temuan khas pada Keratokonus (Kelainan Segmen Anterior & Posterior Lain). :: • Penipisan kornea sentral/parasantral
-  • Fleischer ring = deposit besi di sekitar dasar cone
-  • Vogt striae = garis stres vertikal pada stroma posterior
-  • Munson sign = kelopak bawah berbentuk V saat pasien melihat ke bawah
-  • Scissoring reflex pada retinoskopi
-- [Exudative/serous retinal detachment] Sebutkan gejala red flag pada Exudative/serous retinal detachment. :: • Flashes mendadak
-  • Peningkatan floaters secara tiba-tiba
-  • Bayangan seperti tirai/curtain turun atau naik pada lapang pandang
-  • Defek lapang pandang perifer hingga penurunan visus bila makula ikut terlepas
-- [Age-related macular degeneration (AMD) — konsep inti] Sebutkan hal-hal penting tentang Dry/non-neovascular AMD pada Age-related macular degeneration (AMD) — konsep inti (Kelainan Segmen Anterior & Posterior Lain). :: • Drusen dan perubahan retinal pigment epithelium
-  • Progresi biasanya lebih lambat
-  • Dapat berkembang menjadi geographic atrophy
-- [Age-related macular degeneration (AMD) — konsep inti] Sebutkan hal-hal penting tentang Wet/neovascular AMD pada Age-related macular degeneration (AMD) — konsep inti (Kelainan Segmen Anterior & Posterior Lain). :: • Choroidal neovascularization dengan kebocoran/hemoragi
-  • Penurunan visus sentral dapat lebih cepat
-  • Metamorphopsia pada Amsler grid merupakan keluhan penting
-  • Tata laksana utama memakai intravitreal anti-VEGF sesuai evaluasi retina
-- [Ringkasan red flags posterior segment] Sebutkan hal-hal penting tentang Evaluasi segera diperlukan bila terdapat pada Kelainan Segmen Anterior & Posterior Lain. :: • Flashes + floaters baru dengan curtain-like field defect
-  • Penurunan visus monokular mendadak tanpa nyeri
-  • Metamorphopsia baru dengan kecurigaan neovascular macular disease
-  • Trauma dengan penurunan visus atau dugaan retinal tear/detachment
-- Apa yang dimaksud dengan Keratokonus (Kelainan Segmen Anterior & Posterior Lain)? :: Keratokonus adalah ektasia kornea bilateral yang biasanya asimetris, progresif, dan noninflamasi. Kornea menipis dan menonjol membentuk konfigurasi konik sehingga muncul miopia dan astigmatisme ireguler.
-- Jelaskan katarak — pengingat diferensial segmen anterior. :: Katarak adalah kekeruhan lensa yang menyebabkan penurunan tajam penglihatan secara perlahan, painless, dan biasanya tanpa mata merah.
-- Jelaskan kelainan vitreus: Posterior Vitreous Detachment (PVD). :: PVD terjadi ketika korteks vitreus posterior terlepas dari retina. Kejadiannya meningkat dengan usia dan miopia. Gejala klasik berupa floaters baru dan photopsia/flashes, terutama di perifer.
-- Jelaskan lattice degeneration (Kelainan Segmen Anterior & Posterior Lain). :: Lattice degeneration adalah penipisan retina perifer berbentuk linear/fusiform yang berkaitan dengan vitreoretinal adhesion dan meningkatkan risiko retinal tear.
-- Jelaskan age-related macular degeneration (AMD) — konsep inti. :: AMD terutama mengenai makula pada usia lanjut dan menyebabkan gangguan penglihatan sentral.
+- [Uveitis] Apa terapi dasar pada uveitis anterior yang noninfeksius? :: Steroid topikal dan sikloplegik.
+- [Uveitis] Penyakit sistemik apa terkait uveitis anterior HLA-B27? :: Spondilitis ankilosa.
+- [Uveitis] Apa arti oftalmia simpatika setelah satu mata trauma? :: Uveitis pada mata sehat.
+- [Uveitis] Infeksi retina apa khas pada pasien AIDS berat? :: Retinitis sitomegalovirus.
+- [Retina] Apa tindakan pada robekan retina yang belum lepas? :: Fotokoagulasi laser di sekitar robekan.
+- [Retina] Sebutkan gejala yang mengarah pada kejadian ablasio retina. :: Kilatan, floaters mendadak, tirai menutup.
+- [Retina] Bagaimana gambaran klinis oklusi arteri retina sentral itu? :: Visus hilang mendadak tanpa nyeri, cherry-red spot.
+- [Retina] Mengapa oklusi pembuluh retina harus segera dirujuk? :: Kegawatan vaskular; cari risiko stroke.
+- [Retina] Penyakit apa dicurigai pada ablasio serosa makula muda? :: Korioretinopati serosa sentral.

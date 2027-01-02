@@ -112,6 +112,10 @@ Pola dominan demielinisasi:
 
 ![Ilustrasi pendukung: Aksonal vs Demielinating — Kunci NCS/EMG](https://lh3.googleusercontent.com/d/19kFsL6TSfcanoG86XXnYcjy0Rl-AH8MI)
 
+```visual
+{"jenis":"banding","judul":"Aksonal atau demielinisasi","panel":[{"judul":"Aksonal","nilai":["Amplitudo turun","Diabetes, toksin"],"nada":"warn"},{"judul":"Demielinisasi","nilai":["Kecepatan lambat, latensi panjang","GBS, CIDP"],"nada":"info"}],"baris":["Hantaran saraf","Contoh"]}
+```
+
 ## Pendekatan Diagnostik Step-by-Step
 
 LANGKAH 1 — Pastikan memang neuropati perifer
@@ -170,6 +174,10 @@ Red flags:
 - Tanda CNS bersamaan.
 
 ![Ilustrasi pendukung: Pendekatan Diagnostik Step-by-Step](https://lh3.googleusercontent.com/d/1vsDMBfeR26zED5UuAAv2lwpDYOy-yrjT)
+
+```visual
+{"jenis":"pohon","judul":"Menyusun diagnosis neuropati","simpul":{"d":{"tanya":"Sebarannya?","opsi":[{"t":"Simetris dari ujung kaki","ke":"a"},{"t":"Satu saraf","ke":"b"},{"t":"Beberapa saraf terpisah","ke":"c"},{"t":"Proksimal dan distal, progresif","ke":"e"}]},"a":{"hasil":"Polineuropati, misalnya diabetik atau defisiensi B12","nada":"info"},"b":{"hasil":"Mononeuropati jepitan, misalnya carpal tunnel","nada":"good"},"c":{"hasil":"Mononeuritis multipleks","alasan":"Pikirkan vaskulitis, kusta","nada":"bad"},"e":{"hasil":"CIDP","alasan":"Demielinisasi kronik yang bisa diobati","nada":"warn"}},"labelHasil":"Pikirkan","mulai":"d"}
+```
 
 ## Diabetic Distal Symmetric Polyneuropathy (DSPN)
 
@@ -344,16 +352,6 @@ Manifestasi:
 
 Pada diabetes, ADA 2026 menganjurkan penilaian gejala dan tanda autonomic neuropathy mulai saat diagnosis T2DM dan 5 tahun setelah diagnosis T1DM, kemudian minimal tahunan.
 
-## NCS/EMG — Interpretasi High-Yield {highyield}
-
-1. SNAP abnormal → mendukung lesi post-ganglionic/peripheral sensory nerve.
-2. SNAP preserved pada pola dermatomal → pertimbangkan radiculopathy karena lesi proksimal terhadap dorsal root ganglion.
-3. CMAP amplitude rendah → pikir kehilangan akson motor atau conduction failure sesuai konteks.
-4. Marked slowing, prolonged latency, conduction block, temporal dispersion → pikir demyelination.
-5. Fibrillation potentials/positive sharp waves pada needle EMG → denervation aktif.
-6. Chronic reinnervation menghasilkan motor unit potentials yang lebih besar/berdurasi panjang dengan recruitment berkurang.
-7. NCS normal tidak menyingkirkan small-fiber neuropathy.
-
 ## Clinical Vignettes — Pattern Recognition
 
 ### Vignette 1
@@ -454,6 +452,16 @@ TRAP 8 — “Neuropathic pain treatment memperbaiki saraf.”
 
 SALAH. Obat nyeri terutama mengurangi gejala; etiologi dasar tetap harus ditangani.
 
+## NCS/EMG — Interpretasi High-Yield {highyield}
+
+1. SNAP abnormal → mendukung lesi post-ganglionic/peripheral sensory nerve.
+2. SNAP preserved pada pola dermatomal → pertimbangkan radiculopathy karena lesi proksimal terhadap dorsal root ganglion.
+3. CMAP amplitude rendah → pikir kehilangan akson motor atau conduction failure sesuai konteks.
+4. Marked slowing, prolonged latency, conduction block, temporal dispersion → pikir demyelination.
+5. Fibrillation potentials/positive sharp waves pada needle EMG → denervation aktif.
+6. Chronic reinnervation menghasilkan motor unit potentials yang lebih besar/berdurasi panjang dengan recruitment berkurang.
+7. NCS normal tidak menyingkirkan small-fiber neuropathy.
+
 ## 35 High-Yield Points Wajib Nempel {highyield}
 
 1. Neuropati perifer = gangguan saraf di luar otak dan medula spinalis.
@@ -507,90 +515,11 @@ SALAH. Obat nyeri terutama mengurangi gejala; etiologi dasar tetap harus ditanga
 
 ## Flashcard {kartu}
 
-- [Definisi & Kerangka Lokalisasi] Jelaskan Kelemahan lower motor neuron dalam konteks Definisi & Kerangka Lokalisasi. :: Flaksid, atrofi, fasciculation pada kasus tertentu.
-- [Definisi & Kerangka Lokalisasi] Apa yang dimaksud dengan Nyeri neuropatik pada Definisi & Kerangka Lokalisasi? :: Burning, electric-shock, shooting, allodynia, hyperalgesia.
-- [Pendekatan Diagnostik Step-by-Step] Apa yang dimaksud dengan Jam–hari pada Pendekatan Diagnostik Step-by-Step? :: Vascular, toxic, metabolic emergency, inflammatory acute neuropathy.
-- [Pendekatan Diagnostik Step-by-Step] Apa yang dimaksud dengan Hari–4 minggu pada Pendekatan Diagnostik Step-by-Step? :: Pikirkan GBS dan penyebab akut/subakut lain.
-- [Pendekatan Diagnostik Step-by-Step] Apa yang dimaksud dengan >8 minggu pada Pendekatan Diagnostik Step-by-Step? :: Bila disertai demyelinating pattern, CIDP menjadi diagnosis penting.
-- [Pendekatan Diagnostik Step-by-Step] Apa yang dimaksud dengan Bulan–tahun pada Pendekatan Diagnostik Step-by-Step? :: Diabetes/metabolik, toksik, nutrisi, herediter, paraproteinemia, dan lain-lain.
-- [Diabetic Distal Symmetric Polyneuropathy (DSPN)] Apa yang dimaksud dengan T2DM pada Diabetic Distal Symmetric Polyneuropathy? :: Skrining DPN mulai saat diagnosis.
-- [Diabetic Distal Symmetric Polyneuropathy (DSPN)] Apa yang dimaksud dengan T1DM pada Diabetic Distal Symmetric Polyneuropathy? :: Mulai 5 tahun setelah diagnosis.
-- [Diabetic Distal Symmetric Polyneuropathy (DSPN)] Apa yang dimaksud dengan Small-fiber function pada Diabetic Distal Symmetric Polyneuropathy? :: Pinprick atau temperature.
-- [Diabetic Distal Symmetric Polyneuropathy (DSPN)] Apa yang dimaksud dengan Large-fiber function pada Diabetic Distal Symmetric Polyneuropathy? :: Vibrasi dengan tuning fork 128 Hz, refleks, propriosepsi.
-- [Mononeuropathy Multiplex] Pada Mononeuropathy Multiplex, apa definisi praktisnya (Neuropati Perifer)? :: Neuropati multifokal asimetris yang mengenai saraf berbeda pada waktu berbeda.
-- [Neuropati Perifer] Apa yang perlu diingat tentang SNAP abnormal pada Neuropati Perifer? :: Mendukung lesi post-ganglionic/peripheral sensory nerve
-- [Neuropati Perifer] Apa jawaban atau kesimpulan untuk petunjuk berikut: SNAP preserved pada pola dermatomal pada Neuropati Perifer? :: Pertimbangkan radiculopathy karena lesi proksimal terhadap dorsal root ganglion
-- [Neuropati Perifer] Apa yang perlu diingat tentang CMAP amplitude rendah pada Neuropati Perifer? :: Pikir kehilangan akson motor atau conduction failure sesuai konteks
-- [Neuropati Perifer] Apa jawaban atau kesimpulan untuk petunjuk berikut: Fibrillation potentials/positive sharp waves pada needle EMG pada Neuropati Perifer? :: Denervation aktif
-- [Neuropati Perifer] Apa yang dimaksud dengan Neuropati perifer pada Neuropati Perifer? :: Gangguan saraf di luar otak dan medula spinalis
-- [Neuropati Perifer] Apa yang dimaksud dengan Mononeuropathy pada Neuropati Perifer? :: Satu saraf
-- [Neuropati Perifer] Apa yang dimaksud dengan Polyneuropathy pada Neuropati Perifer? :: Banyak saraf, sering simetris
-- [Neuropati Perifer] Apa yang dimaksud dengan Mononeuropathy multiplex pada Neuropati Perifer? :: Multifokal + asimetris + sering nyeri
-- [Neuropati Perifer] Apa yang dimaksud dengan Stocking–glove pada Neuropati Perifer? :: Pola, bukan diagnosis etiologi
-- [Neuropati Perifer] Apa yang perlu diketahui tentang T1DM pada Neuropati Perifer? :: Skrining DPN mulai 5 tahun setelah diagnosis
-- [Neuropati Perifer] Apa yang dimaksud dengan Carpal tunnel pada Neuropati Perifer? :: Median nerve
-- [Neuropati Perifer] Apa yang perlu diingat tentang Ulnar neuropathy pada Neuropati Perifer? :: Jari 4–5 + intrinsic hand weakness
-- [Neuropati Perifer] Apa yang perlu diingat tentang Radial neuropathy klasik pada Neuropati Perifer? :: Wrist drop
-- [Neuropati Perifer] Apa jawaban atau kesimpulan untuk petunjuk berikut: Common peroneal neuropathy klasik pada Neuropati Perifer? :: Foot drop
-- [Neuropati Perifer] Apa yang perlu diketahui tentang CIDP typical pada Neuropati Perifer? :: Proximal + distal weakness, sensory loss, hyporeflexia/areflexia
-- [Neuropati Perifer] Apa yang perlu diingat tentang Stocking–glove pada Neuropati Perifer? :: Length-dependent polyneuropathy; diabetes adalah penyebab penting tetapi bukan satu-satunya
-- [Neuropati Perifer] Apa jawaban atau kesimpulan untuk petunjuk berikut: Burning pain + normal NCS pada Neuropati Perifer? :: Pikir small-fiber neuropathy
-- [Neuropati Perifer] Apa yang dimaksud dengan CIDP pada Neuropati Perifer? :: >8 minggu, proximal + distal weakness, sensory loss, areflexia, demyelinating NCS
-- [Neuropati Perifer] Apa yang dimaksud dengan GBS pada Neuropati Perifer? :: Akut/subakut, nadir ≤4 minggu; jangan tertukar dengan CIDP
-- [Neuropati Perifer] Apa yang perlu diketahui tentang Red flags pada Neuropati Perifer? :: Rapid progression, marked asymmetry, motor-dominant, bulbar/respiratory, atau severe autonomic involvement
-- [Definisi & Kerangka Lokalisasi] Sebutkan tanda yang mendukung lokalisasi PNS pada Definisi & Kerangka Lokalisasi. :: • Kelemahan lower motor neuron: flaksid, atrofi, fasciculation pada kasus tertentu
-  • Refleks tendon menurun atau hilang
-  • Gangguan sensorik mengikuti saraf tertentu atau pola length-dependent
-  • Nyeri neuropatik: burning, electric-shock, shooting, allodynia, hyperalgesia
-- [Definisi & Kerangka Lokalisasi] Sebutkan tanda yang harus membuat kita berpikir ulang dan mempertimbangkan CNS pada Definisi & Kerangka Lokalisasi. :: • Spastisitas
-  • Hiperrefleksia difus
-  • Babinski positif
-  • Sensory level pada batang tubuh
-  • Gangguan sfingter dengan tanda medula
-  • Defisit kortikal, misalnya afasia atau neglect
-- [Serabut Saraf: Small Fiber vs Large Fiber] Sebutkan hal-hal penting tentang Small fibers (A-delta dan C fibers) pada Serabut Saraf: Small Fiber vs Large Fiber. :: • Membawa nyeri dan temperatur
-  • Berperan dalam fungsi autonomik
-  • Keluhan: burning pain, tingling, allodynia, nyeri tusuk, gangguan suhu, perubahan keringat
-  • Kekuatan dan refleks dapat tetap normal pada small-fiber neuropathy murni
-  • Routine NCS dapat normal karena NCS terutama menilai serabut bermielin besar
-- [Serabut Saraf: Small Fiber vs Large Fiber] Sebutkan hal-hal penting tentang Large fibers pada Serabut Saraf: Small Fiber vs Large Fiber (Neuropati Perifer). :: • Membawa vibrasi dan propriosepsi
-  • Menyokong refleks tendon
-  • Gangguan menimbulkan numbness, hilangnya vibrasi, sensory ataxia, positive Romberg, dan refleks menurun
-- [Aksonal vs Demielinating — Kunci NCS/EMG] Sebutkan pola dominan aksonal pada Aksonal vs Demielinating — Kunci NCS/EMG. :: • Amplitudo CMAP dan/atau SNAP menurun karena jumlah akson fungsional berkurang
-  • Kecepatan konduksi dapat sedikit melambat, tetapi tidak seberat proses demielinisasi primer
-  • Needle EMG dapat menunjukkan denervation aktif dan kemudian tanda reinnervation kronik
-- [Aksonal vs Demielinating — Kunci NCS/EMG] Sebutkan pola dominan demielinisasi pada Aksonal vs Demielinating — Kunci NCS/EMG. :: • Conduction velocity melambat bermakna
-  • Distal motor latency memanjang
-  • F-wave latency memanjang atau F-wave dapat hilang
-  • Dapat terjadi conduction block
-  • Dapat terjadi temporal dispersion
-- [Diabetic Distal Symmetric Polyneuropathy (DSPN)] Sebutkan ada 2026 — screening high-yield pada Diabetic Distal Symmetric Polyneuropathy. :: • T2DM: skrining DPN mulai saat diagnosis
-  • T1DM: mulai 5 tahun setelah diagnosis
-  • Setelah itu: minimal setiap tahun
-  • Small-fiber function: pinprick atau temperature
-  • Large-fiber function: vibrasi dengan tuning fork 128 Hz, refleks, propriosepsi
-  • 10-g monofilament: minimal tahunan untuk menilai kaki berisiko ulkus/amputasi
-  • Monofilament tidak boleh menjadi satu-satunya tes untuk mendeteksi DPN dini
-- [Mononeuropathy Multiplex] Sebutkan etiologi penting pada Mononeuropathy Multiplex (Neuropati Perifer). :: • Vasculitis sistemik
-  • Diabetes
-  • Amyloidosis
-  • Infeksi tertentu
-  • Sarcoidosis atau penyakit inflamasi lainnya sesuai konteks
-- [CIDP — Chronic Inflammatory Demyelinating Polyradiculoneuropathy] Sebutkan hal-hal penting tentang Klinis typical CIDP pada CIDP — Chronic Inflammatory Demyelinating Polyradiculoneuropathy. :: • Progresif atau relapsing
-  • Durasi >8 minggu
-  • Kelemahan proksimal DAN distal
-  • Gangguan sensorik
-  • Arefleksia/hyporeflexia
-- [Toxic, Nutritional, Metabolic, & Infectious Neuropathy] Sebutkan penyebab yang wajib dipikirkan pada Toxic, Nutritional, Metabolic, & Infectious Neuropathy. :: • Alkohol kronik
-  • Kemoterapi dan obat neurotoksik
-  • Vitamin B12 deficiency
-  • Penyakit ginjal kronik/uremia
-  • Hipotiroid
-  • HIV, hepatitis C, lepra, atau infeksi lain sesuai epidemiologi dan fenotipe
-  • Paparan toksin tertentu
-  • Defisiensi tembaga pada konteks tertentu
-- [Aksonal vs Demielinating — Kunci NCS/EMG] Apa jebakan yang sering muncul pada soal tentang Aksonal vs Demielinating — Kunci NCS/EMG? :: Amplitude rendah tidak selalu berarti “pure axonal”, dan velocity lambat tidak otomatis berarti “primary demyelinating”. Hasil harus dibaca sebagai pola beberapa saraf, dikaitkan dengan klinis, suhu ekstremitas, dan kualitas teknik pemeriksaan.
-- [Diabetic Distal Symmetric Polyneuropathy (DSPN)] Apa jebakan yang sering muncul pada soal tentang Diabetic Distal Symmetric Polyneuropathy? :: Neuropati pada pasien diabetes tetap diagnosis of exclusion. Bila onset cepat, sangat asimetris, motor-dominant, non-length-dependent, atau atipikal, cari etiologi lain.
-- [Small-Fiber Neuropathy] Apa clue praktikum untuk Small-Fiber Neuropathy (Neuropati Perifer)? :: Burning feet. Nyeri tajam atau electric sensation. Allodynia. Hilang sensasi temperatur/pinprick. Gejala autonomik dapat menyertai. Strength, proprioception, vibration, dan reflex dapat relatif normal pada tahap awal.
-- [Small-Fiber Neuropathy] Apa jebakan yang sering muncul pada soal tentang Small-Fiber Neuropathy (Neuropati Perifer)? :: Normal NCS ≠ “tidak ada neuropati” bila fenotipe sangat konsisten dengan small-fiber neuropathy.
-- [Hereditary Neuropathy — Charcot–Marie–Tooth (CMT)] Apa clue praktikum untuk Hereditary Neuropathy — Charcot–Marie–Tooth? :: Onset perlahan sejak usia muda atau dewasa muda. Distal weakness dan wasting, terutama tungkai bawah. Pes cavus/hammer toes. Refleks menurun. Gangguan sensorik distal. Riwayat keluarga dapat mendukung, tetapi de novo mutation atau family history yang tidak jelas tetap mungkin.
+- [Elektrodiagnostik] Apa arti SNAP yang abnormal pada pemeriksaan NCS? :: Lesi saraf sensorik perifer (pascaganglion).
+- [Elektrodiagnostik] Apa arti SNAP normal pada keluhan pola dermatom? :: Mengarah radikulopati.
+- [Elektrodiagnostik] Apa arti amplitudo CMAP yang rendah pada pemeriksaan? :: Kehilangan akson motorik.
+- [Elektrodiagnostik] Apa arti perlambatan hantaran saraf yang sangat nyata? :: Proses demielinisasi.
+- [Klinis] Apa penyebab tersering polineuropati pada praktik sehari-hari? :: Diabetes melitus.
+- [Klinis] Bagaimana pola sensorik khas pada suatu neuropati diabetik? :: Sarung tangan dan kaus kaki.
+- [Klinis] Saraf apa terjepit pada sindrom terowongan karpal itu? :: Saraf medianus.
+- [Klinis] Vitamin apa bila kurang menimbulkan neuropati dan anemia? :: Vitamin B12.

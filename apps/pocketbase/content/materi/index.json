@@ -744,6 +744,13 @@
   {
     "subject": "mikrobiologi",
     "subjectName": "Mikrobiologi",
+    "chapter": "Virus Eksantematous (Campak, Rubella, Varicella)",
+    "file": "mikrobiologi/bab-10-virus-eksantematous-campak-rubella-varicella.md",
+    "docBab": 10
+  },
+  {
+    "subject": "mikrobiologi",
+    "subjectName": "Mikrobiologi",
     "chapter": "Mikologi: Jamur Superfisial & Sistemik",
     "file": "mikrobiologi/bab-11-mikologi-jamur-superfisial-sistemik.md",
     "docBab": 11
@@ -1482,5 +1489,1202 @@
     "chapter": "Kedaruratan Psikiatri (Risiko Bunuh Diri, Agitasi)",
     "file": "psikiatri-kesehatan-jiwa/bab-14-kedaruratan-psikiatri-risiko-bunuh-diri-agitasi.md",
     "docBab": 14
+  },
+  {
+    "subject": "anestesiologi-dasar",
+    "subjectName": "Anestesiologi Dasar",
+    "chapter": "Prinsip Anestesi Umum & Lokal",
+    "file": "anestesiologi-dasar/bab-01-prinsip-anestesi-umum-lokal.md",
+    "docBab": 1
+  },
+  {
+    "subject": "anestesiologi-dasar",
+    "subjectName": "Anestesiologi Dasar",
+    "chapter": "Manajemen Jalan Napas",
+    "file": "anestesiologi-dasar/bab-02-manajemen-jalan-napas.md",
+    "docBab": 2
+  },
+  {
+    "subject": "anestesiologi-dasar",
+    "subjectName": "Anestesiologi Dasar",
+    "chapter": "Manajemen Nyeri",
+    "file": "anestesiologi-dasar/bab-03-manajemen-nyeri.md",
+    "docBab": 3
+  },
+  {
+    "subject": "embriologi",
+    "subjectName": "Embriologi",
+    "chapter": "Gametogenesis & Fertilisasi",
+    "file": "embriologi/bab-01-gametogenesis-fertilisasi.md",
+    "docBab": 1
+  },
+  {
+    "subject": "embriologi",
+    "subjectName": "Embriologi",
+    "chapter": "Pembentukan Blastula & Gastrulasi",
+    "file": "embriologi/bab-02-blastula-gastrulasi.md",
+    "docBab": 2
+  },
+  {
+    "subject": "embriologi",
+    "subjectName": "Embriologi",
+    "chapter": "Perkembangan Sistem Saraf (Neurulasi)",
+    "file": "embriologi/bab-03-neurulasi.md",
+    "docBab": 3
+  },
+  {
+    "subject": "embriologi",
+    "subjectName": "Embriologi",
+    "chapter": "Perkembangan Jantung & Sistem Kardiovaskular",
+    "file": "embriologi/bab-04-jantung-kardiovaskular.md",
+    "docBab": 4
+  },
+  {
+    "subject": "embriologi",
+    "subjectName": "Embriologi",
+    "chapter": "Perkembangan Wajah & Palatum",
+    "file": "embriologi/bab-05-wajah-palatum.md",
+    "docBab": 5
+  },
+  {
+    "subject": "embriologi",
+    "subjectName": "Embriologi",
+    "chapter": "Perkembangan Sistem Digestif",
+    "file": "embriologi/bab-06-sistem-digestif.md",
+    "docBab": 6
+  },
+  {
+    "subject": "embriologi",
+    "subjectName": "Embriologi",
+    "chapter": "Perkembangan Sistem Urogenital",
+    "file": "embriologi/bab-07-sistem-urogenital.md",
+    "docBab": 7
+  },
+  {
+    "subject": "embriologi",
+    "subjectName": "Embriologi",
+    "chapter": "Kelainan Kongenital Umum (Spina Bifida, dll)",
+    "file": "embriologi/bab-08-kelainan-kongenital.md",
+    "docBab": 8
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Gangguan Siklus Menstruasi",
+    "file": "ginekologi-payudara/bab-01-gangguan-siklus-menstruasi.md",
+    "docBab": 1
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Infeksi Menular Seksual (Sifilis, Gonore, Herpes Genital)",
+    "file": "ginekologi-payudara/bab-02-infeksi-menular-seksual.md",
+    "docBab": 2
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Vulvitis, Vaginitis, Servisitis",
+    "file": "ginekologi-payudara/bab-03-vulvitis-vaginitis-servisitis.md",
+    "docBab": 3
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Penyakit Radang Panggul (PID)",
+    "file": "ginekologi-payudara/bab-04-radang-panggul.md",
+    "docBab": 4
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Mioma Uteri",
+    "file": "ginekologi-payudara/bab-05-mioma-uteri.md",
+    "docBab": 5
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Endometriosis",
+    "file": "ginekologi-payudara/bab-06-endometriosis.md",
+    "docBab": 6
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Sindrom Ovarium Polikistik (PCOS)",
+    "file": "ginekologi-payudara/bab-07-pcos.md",
+    "docBab": 7
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Kista & Tumor Ovarium",
+    "file": "ginekologi-payudara/bab-08-kista-tumor-ovarium.md",
+    "docBab": 8
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Karsinoma Serviks",
+    "file": "ginekologi-payudara/bab-09-karsinoma-serviks.md",
+    "docBab": 9
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Kontrasepsi & Keluarga Berencana",
+    "file": "ginekologi-payudara/bab-10-kontrasepsi-kb.md",
+    "docBab": 10
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Infertilitas",
+    "file": "ginekologi-payudara/bab-11-infertilitas.md",
+    "docBab": 11
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Mastitis",
+    "file": "ginekologi-payudara/bab-12-mastitis.md",
+    "docBab": 12
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Fibroadenoma Mammae",
+    "file": "ginekologi-payudara/bab-13-fibroadenoma-mammae.md",
+    "docBab": 13
+  },
+  {
+    "subject": "ginekologi-payudara",
+    "subjectName": "Ginekologi & Payudara",
+    "chapter": "Karsinoma Payudara Dasar",
+    "file": "ginekologi-payudara/bab-14-karsinoma-payudara.md",
+    "docBab": 14
+  },
+  {
+    "subject": "ilmu-bedah",
+    "subjectName": "Ilmu Bedah",
+    "chapter": "Prinsip Dasar Bedah & Perioperatif",
+    "file": "ilmu-bedah/bab-01-prinsip-dasar-perioperatif.md",
+    "docBab": 1
+  },
+  {
+    "subject": "ilmu-bedah",
+    "subjectName": "Ilmu Bedah",
+    "chapter": "Luka & Penyembuhan Luka",
+    "file": "ilmu-bedah/bab-02-luka-penyembuhan-luka.md",
+    "docBab": 2
+  },
+  {
+    "subject": "ilmu-bedah",
+    "subjectName": "Ilmu Bedah",
+    "chapter": "Infeksi Bedah (Abses, Selulitis Berat)",
+    "file": "ilmu-bedah/bab-03-infeksi-bedah.md",
+    "docBab": 3
+  },
+  {
+    "subject": "ilmu-bedah",
+    "subjectName": "Ilmu Bedah",
+    "chapter": "Bedah Digestif (Apendisitis, Hernia, Ileus)",
+    "file": "ilmu-bedah/bab-04-bedah-digestif.md",
+    "docBab": 4
+  },
+  {
+    "subject": "ilmu-bedah",
+    "subjectName": "Ilmu Bedah",
+    "chapter": "Bedah Onkologi Dasar",
+    "file": "ilmu-bedah/bab-05-bedah-onkologi-dasar.md",
+    "docBab": 5
+  },
+  {
+    "subject": "ilmu-bedah",
+    "subjectName": "Ilmu Bedah",
+    "chapter": "Bedah Trauma & Kegawatdaruratan Bedah",
+    "file": "ilmu-bedah/bab-06-bedah-trauma.md",
+    "docBab": 6
+  },
+  {
+    "subject": "ilmu-bedah",
+    "subjectName": "Ilmu Bedah",
+    "chapter": "Bedah Urologi",
+    "file": "ilmu-bedah/bab-07-bedah-urologi.md",
+    "docBab": 7
+  },
+  {
+    "subject": "ilmu-bedah",
+    "subjectName": "Ilmu Bedah",
+    "chapter": "Bedah Anak Dasar",
+    "file": "ilmu-bedah/bab-08-bedah-anak-dasar.md",
+    "docBab": 8
+  },
+  {
+    "subject": "ilmu-bedah",
+    "subjectName": "Ilmu Bedah",
+    "chapter": "Bedah Saraf Dasar",
+    "file": "ilmu-bedah/bab-09-bedah-saraf-dasar.md",
+    "docBab": 9
+  },
+  {
+    "subject": "ilmu-bedah",
+    "subjectName": "Ilmu Bedah",
+    "chapter": "Bedah Plastik & Luka Bakar Dasar",
+    "file": "ilmu-bedah/bab-10-bedah-plastik-luka-bakar.md",
+    "docBab": 10
+  },
+  {
+    "subject": "ilmu-bedah",
+    "subjectName": "Ilmu Bedah",
+    "chapter": "Anestesi & Manajemen Nyeri Perioperatif",
+    "file": "ilmu-bedah/bab-11-anestesi-nyeri-perioperatif.md",
+    "docBab": 11
+  },
+  {
+    "subject": "ilmu-bedah-ortopedi",
+    "subjectName": "Ilmu Bedah Ortopedi",
+    "chapter": "Prinsip Reduksi & Fiksasi Fraktur",
+    "file": "ilmu-bedah-ortopedi/bab-01-reduksi-fiksasi-fraktur.md",
+    "docBab": 1
+  },
+  {
+    "subject": "ilmu-bedah-ortopedi",
+    "subjectName": "Ilmu Bedah Ortopedi",
+    "chapter": "Cedera Olahraga",
+    "file": "ilmu-bedah-ortopedi/bab-02-cedera-olahraga.md",
+    "docBab": 2
+  },
+  {
+    "subject": "ilmu-bedah-ortopedi",
+    "subjectName": "Ilmu Bedah Ortopedi",
+    "chapter": "Kelainan Kongenital Ortopedi",
+    "file": "ilmu-bedah-ortopedi/bab-03-kelainan-kongenital-ortopedi.md",
+    "docBab": 3
+  },
+  {
+    "subject": "ilmu-kesehatan-anak",
+    "subjectName": "Ilmu Kesehatan Anak (IKA)",
+    "chapter": "Tumbuh Kembang Anak & Skrining",
+    "file": "ilmu-kesehatan-anak/bab-01-tumbuh-kembang-skrining.md",
+    "docBab": 1
+  },
+  {
+    "subject": "ilmu-kesehatan-anak",
+    "subjectName": "Ilmu Kesehatan Anak (IKA)",
+    "chapter": "Nutrisi & ASI Eksklusif",
+    "file": "ilmu-kesehatan-anak/bab-02-nutrisi-asi-eksklusif.md",
+    "docBab": 2
+  },
+  {
+    "subject": "ilmu-kesehatan-anak",
+    "subjectName": "Ilmu Kesehatan Anak (IKA)",
+    "chapter": "Imunisasi Dasar & Lanjutan",
+    "file": "ilmu-kesehatan-anak/bab-03-imunisasi.md",
+    "docBab": 3
+  },
+  {
+    "subject": "ilmu-kesehatan-anak",
+    "subjectName": "Ilmu Kesehatan Anak (IKA)",
+    "chapter": "Neonatologi: Asfiksia, BBLR, Ikterus Neonatorum",
+    "file": "ilmu-kesehatan-anak/bab-04-neonatologi.md",
+    "docBab": 4
+  },
+  {
+    "subject": "ilmu-kesehatan-anak",
+    "subjectName": "Ilmu Kesehatan Anak (IKA)",
+    "chapter": "Infeksi pada Anak (Diare, ISPA, Demam Tifoid Anak)",
+    "file": "ilmu-kesehatan-anak/bab-05-infeksi-pada-anak.md",
+    "docBab": 5
+  },
+  {
+    "subject": "ilmu-kesehatan-anak",
+    "subjectName": "Ilmu Kesehatan Anak (IKA)",
+    "chapter": "Kejang Demam & Epilepsi Anak",
+    "file": "ilmu-kesehatan-anak/bab-06-kejang-demam-epilepsi.md",
+    "docBab": 6
+  },
+  {
+    "subject": "ilmu-kesehatan-anak",
+    "subjectName": "Ilmu Kesehatan Anak (IKA)",
+    "chapter": "Penyakit Jantung Bawaan",
+    "file": "ilmu-kesehatan-anak/bab-07-penyakit-jantung-bawaan.md",
+    "docBab": 7
+  },
+  {
+    "subject": "ilmu-kesehatan-anak",
+    "subjectName": "Ilmu Kesehatan Anak (IKA)",
+    "chapter": "Malnutrisi & Stunting",
+    "file": "ilmu-kesehatan-anak/bab-08-malnutrisi-stunting.md",
+    "docBab": 8
+  },
+  {
+    "subject": "ilmu-kesehatan-anak",
+    "subjectName": "Ilmu Kesehatan Anak (IKA)",
+    "chapter": "Kegawatdaruratan Pediatri",
+    "file": "ilmu-kesehatan-anak/bab-09-kegawatdaruratan-pediatri.md",
+    "docBab": 9
+  },
+  {
+    "subject": "ilmu-kesehatan-anak",
+    "subjectName": "Ilmu Kesehatan Anak (IKA)",
+    "chapter": "Penyakit Genetik & Kongenital pada Anak",
+    "file": "ilmu-kesehatan-anak/bab-10-genetik-kongenital.md",
+    "docBab": 10
+  },
+  {
+    "subject": "ilmu-penyakit-dalam",
+    "subjectName": "Ilmu Penyakit Dalam (IPD)",
+    "chapter": "Pendekatan Klinis Pasien Dewasa Multi-Komorbid",
+    "file": "ilmu-penyakit-dalam/bab-01-pasien-multikomorbid.md",
+    "docBab": 1
+  },
+  {
+    "subject": "ilmu-penyakit-dalam",
+    "subjectName": "Ilmu Penyakit Dalam (IPD)",
+    "chapter": "Geriatri: Sindrom Geriatri & Polifarmasi",
+    "file": "ilmu-penyakit-dalam/bab-02-geriatri-polifarmasi.md",
+    "docBab": 2
+  },
+  {
+    "subject": "ilmu-penyakit-dalam",
+    "subjectName": "Ilmu Penyakit Dalam (IPD)",
+    "chapter": "Penyakit Tropis & Infeksi pada Dewasa",
+    "file": "ilmu-penyakit-dalam/bab-03-penyakit-tropis-infeksi.md",
+    "docBab": 3
+  },
+  {
+    "subject": "ilmu-penyakit-dalam",
+    "subjectName": "Ilmu Penyakit Dalam (IPD)",
+    "chapter": "Perawatan Paliatif Dasar",
+    "file": "ilmu-penyakit-dalam/bab-04-perawatan-paliatif.md",
+    "docBab": 4
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Fisiologi & Diagnosis Kehamilan",
+    "file": "kehamilan-persalinan/bab-01-fisiologi-diagnosis-kehamilan.md",
+    "docBab": 1
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Antenatal Care & Skrining Kehamilan",
+    "file": "kehamilan-persalinan/bab-02-antenatal-care-skrining.md",
+    "docBab": 2
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Hiperemesis Gravidarum",
+    "file": "kehamilan-persalinan/bab-03-hiperemesis-gravidarum.md",
+    "docBab": 3
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Anemia dalam Kehamilan",
+    "file": "kehamilan-persalinan/bab-04-anemia-dalam-kehamilan.md",
+    "docBab": 4
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Preeklampsia & Eklampsia",
+    "file": "kehamilan-persalinan/bab-05-preeklampsia-eklampsia.md",
+    "docBab": 5
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Diabetes Melitus Gestasional",
+    "file": "kehamilan-persalinan/bab-06-diabetes-gestasional.md",
+    "docBab": 6
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Plasenta Previa",
+    "file": "kehamilan-persalinan/bab-07-plasenta-previa.md",
+    "docBab": 7
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Solusio Plasenta (Abrupsio Plasenta)",
+    "file": "kehamilan-persalinan/bab-08-solusio-plasenta.md",
+    "docBab": 8
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Ketuban Pecah Dini",
+    "file": "kehamilan-persalinan/bab-09-ketuban-pecah-dini.md",
+    "docBab": 9
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Persalinan Normal (Mekanisme & Kala Persalinan)",
+    "file": "kehamilan-persalinan/bab-10-persalinan-normal.md",
+    "docBab": 10
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Distosia & Persalinan Patologis",
+    "file": "kehamilan-persalinan/bab-11-distosia-persalinan-patologis.md",
+    "docBab": 11
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Perdarahan Postpartum",
+    "file": "kehamilan-persalinan/bab-12-perdarahan-postpartum.md",
+    "docBab": 12
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Ruptur Uteri",
+    "file": "kehamilan-persalinan/bab-13-ruptur-uteri.md",
+    "docBab": 13
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Infeksi Nifas (Endometritis)",
+    "file": "kehamilan-persalinan/bab-14-infeksi-nifas.md",
+    "docBab": 14
+  },
+  {
+    "subject": "kehamilan-persalinan",
+    "subjectName": "Kehamilan & Persalinan",
+    "chapter": "Kehamilan Ektopik",
+    "file": "kehamilan-persalinan/bab-15-kehamilan-ektopik.md",
+    "docBab": 15
+  },
+  {
+    "subject": "multisistem-kegawatdaruratan",
+    "subjectName": "Multisistem & Kegawatdaruratan",
+    "chapter": "Syok (Semua Jenis) & Resusitasi",
+    "file": "multisistem-kegawatdaruratan/bab-01-syok-resusitasi.md",
+    "docBab": 1
+  },
+  {
+    "subject": "multisistem-kegawatdaruratan",
+    "subjectName": "Multisistem & Kegawatdaruratan",
+    "chapter": "Sepsis & Systemic Inflammatory Response Syndrome",
+    "file": "multisistem-kegawatdaruratan/bab-02-sepsis-sirs.md",
+    "docBab": 2
+  },
+  {
+    "subject": "multisistem-kegawatdaruratan",
+    "subjectName": "Multisistem & Kegawatdaruratan",
+    "chapter": "Keracunan & Overdosis Obat",
+    "file": "multisistem-kegawatdaruratan/bab-03-keracunan-overdosis.md",
+    "docBab": 3
+  },
+  {
+    "subject": "multisistem-kegawatdaruratan",
+    "subjectName": "Multisistem & Kegawatdaruratan",
+    "chapter": "Gigitan/Sengatan Hewan Berbisa",
+    "file": "multisistem-kegawatdaruratan/bab-04-gigitan-sengatan.md",
+    "docBab": 4
+  },
+  {
+    "subject": "multisistem-kegawatdaruratan",
+    "subjectName": "Multisistem & Kegawatdaruratan",
+    "chapter": "Tenggelam & Asfiksia",
+    "file": "multisistem-kegawatdaruratan/bab-05-tenggelam-asfiksia.md",
+    "docBab": 5
+  },
+  {
+    "subject": "multisistem-kegawatdaruratan",
+    "subjectName": "Multisistem & Kegawatdaruratan",
+    "chapter": "Trauma Multipel (Politrauma)",
+    "file": "multisistem-kegawatdaruratan/bab-06-politrauma.md",
+    "docBab": 6
+  },
+  {
+    "subject": "multisistem-kegawatdaruratan",
+    "subjectName": "Multisistem & Kegawatdaruratan",
+    "chapter": "Kegawatdaruratan pada Anak",
+    "file": "multisistem-kegawatdaruratan/bab-07-kegawatdaruratan-anak.md",
+    "docBab": 7
+  },
+  {
+    "subject": "multisistem-kegawatdaruratan",
+    "subjectName": "Multisistem & Kegawatdaruratan",
+    "chapter": "Kegawatdaruratan pada Kehamilan",
+    "file": "multisistem-kegawatdaruratan/bab-08-kegawatdaruratan-kehamilan.md",
+    "docBab": 8
+  },
+  {
+    "subject": "multisistem-kegawatdaruratan",
+    "subjectName": "Multisistem & Kegawatdaruratan",
+    "chapter": "Resusitasi Jantung Paru (BHD/BHL)",
+    "file": "multisistem-kegawatdaruratan/bab-09-resusitasi-jantung-paru.md",
+    "docBab": 9
+  },
+  {
+    "subject": "multisistem-kegawatdaruratan",
+    "subjectName": "Multisistem & Kegawatdaruratan",
+    "chapter": "Gangguan Elektrolit & Asam-Basa Berat",
+    "file": "multisistem-kegawatdaruratan/bab-10-elektrolit-asam-basa.md",
+    "docBab": 10
+  },
+  {
+    "subject": "radiologi-dasar",
+    "subjectName": "Radiologi Dasar",
+    "chapter": "Prinsip Dasar Pencitraan (X-Ray, USG, CT, MRI)",
+    "file": "radiologi-dasar/bab-01-prinsip-dasar-pencitraan.md",
+    "docBab": 1
+  },
+  {
+    "subject": "radiologi-dasar",
+    "subjectName": "Radiologi Dasar",
+    "chapter": "Interpretasi Foto Toraks",
+    "file": "radiologi-dasar/bab-02-foto-toraks.md",
+    "docBab": 2
+  },
+  {
+    "subject": "radiologi-dasar",
+    "subjectName": "Radiologi Dasar",
+    "chapter": "Interpretasi Foto Abdomen",
+    "file": "radiologi-dasar/bab-03-foto-abdomen.md",
+    "docBab": 3
+  },
+  {
+    "subject": "radiologi-dasar",
+    "subjectName": "Radiologi Dasar",
+    "chapter": "Interpretasi Foto Tulang/Fraktur",
+    "file": "radiologi-dasar/bab-04-foto-tulang-fraktur.md",
+    "docBab": 4
+  },
+  {
+    "subject": "radiologi-dasar",
+    "subjectName": "Radiologi Dasar",
+    "chapter": "USG Dasar (Abdomen, Obstetri)",
+    "file": "radiologi-dasar/bab-05-usg-dasar.md",
+    "docBab": 5
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Diabetes Melitus Tipe 1",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-01-diabetes-melitus-tipe-1.md",
+    "docBab": 1
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Diabetes Melitus Tipe 2",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-02-diabetes-melitus-tipe-2.md",
+    "docBab": 2
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Komplikasi Akut Diabetes (Hipoglikemia, KAD, HHS)",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-03-komplikasi-akut-diabetes.md",
+    "docBab": 3
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Komplikasi Kronik Diabetes",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-04-komplikasi-kronik-diabetes.md",
+    "docBab": 4
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Hipertiroid & Krisis Tiroid",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-05-hipertiroid-krisis-tiroid.md",
+    "docBab": 5
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Hipotiroid",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-06-hipotiroid.md",
+    "docBab": 6
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Tiroiditis & Goiter",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-07-tiroiditis-goiter.md",
+    "docBab": 7
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Penyakit Cushing & Hiperkortisolisme",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-08-cushing-hiperkortisolisme.md",
+    "docBab": 8
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Penyakit Addison & Insufisiensi Adrenal",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-09-addison-insufisiensi-adrenal.md",
+    "docBab": 9
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Gangguan Kelenjar Paratiroid & Kalsium",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-10-paratiroid-kalsium.md",
+    "docBab": 10
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Obesitas & Sindrom Metabolik",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-11-obesitas-sindrom-metabolik.md",
+    "docBab": 11
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Dislipidemia",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-12-dislipidemia.md",
+    "docBab": 12
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Hiperurisemia & Gout",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-13-hiperurisemia-gout.md",
+    "docBab": 13
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Malnutrisi Energi-Protein",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-14-malnutrisi-energi-protein.md",
+    "docBab": 14
+  },
+  {
+    "subject": "sistem-endokrin-metabolik-nutrisi",
+    "subjectName": "Sistem Endokrin, Metabolik & Nutrisi",
+    "chapter": "Defisiensi Vitamin & Mineral",
+    "file": "sistem-endokrin-metabolik-nutrisi/bab-15-defisiensi-vitamin-mineral.md",
+    "docBab": 15
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Kelainan Rongga Mulut (Stomatitis, Kandidiasis Oral)",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-01-kelainan-rongga-mulut.md",
+    "docBab": 1
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Kelainan Kelenjar Liur (Parotitis)",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-02-kelainan-kelenjar-liur.md",
+    "docBab": 2
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Akalasia & Gangguan Motilitas Esofagus",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-03-akalasia-motilitas-esofagus.md",
+    "docBab": 3
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "GERD (Gastroesophageal Reflux Disease)",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-04-gerd.md",
+    "docBab": 4
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Varises Esofagus",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-05-varises-esofagus.md",
+    "docBab": 5
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Gastritis",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-06-gastritis.md",
+    "docBab": 6
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Ulkus Peptikum",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-07-ulkus-peptikum.md",
+    "docBab": 7
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Gastroenteritis & Diare Akut",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-08-gastroenteritis-diare-akut.md",
+    "docBab": 8
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Diare Kronik & Malabsorpsi",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-09-diare-kronik-malabsorpsi.md",
+    "docBab": 9
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Demam Tifoid",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-10-demam-tifoid.md",
+    "docBab": 10
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Apendisitis",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-11-apendisitis.md",
+    "docBab": 11
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Infestasi Cacing (Askariasis, Taeniasis, Cacing Tambang)",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-12-infestasi-cacing.md",
+    "docBab": 12
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Hepatitis Virus (A, B, C)",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-13-hepatitis-virus.md",
+    "docBab": 13
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Sirosis Hepatis",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-14-sirosis-hepatis.md",
+    "docBab": 14
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Gagal Hati Akut & Kronik",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-15-gagal-hati.md",
+    "docBab": 15
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Kolelitiasis & Kolesistitis",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-16-kolelitiasis-kolesistitis.md",
+    "docBab": 16
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Pankreatitis Akut & Kronik",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-17-pankreatitis.md",
+    "docBab": 17
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Divertikulitis",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-18-divertikulitis.md",
+    "docBab": 18
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Kolitis (Ulseratif, Infeksius)",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-19-kolitis.md",
+    "docBab": 19
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Hemoroid & Fistula Ani",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-20-hemoroid-fistula-ani.md",
+    "docBab": 20
+  },
+  {
+    "subject": "sistem-gastrointestinal-hepatobilier-pankreas",
+    "subjectName": "Sistem Gastrointestinal, Hepatobilier, Pankreas",
+    "chapter": "Tumor/Karsinoma Saluran Cerna Dasar",
+    "file": "sistem-gastrointestinal-hepatobilier-pankreas/bab-21-tumor-saluran-cerna.md",
+    "docBab": 21
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Infeksi Saluran Kemih (Sistitis, Pielonefritis)",
+    "file": "sistem-ginjal-saluran-kemih/bab-01-infeksi-saluran-kemih.md",
+    "docBab": 1
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Glomerulonefritis Akut & Kronik",
+    "file": "sistem-ginjal-saluran-kemih/bab-02-glomerulonefritis.md",
+    "docBab": 2
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Sindrom Nefrotik",
+    "file": "sistem-ginjal-saluran-kemih/bab-03-sindrom-nefrotik.md",
+    "docBab": 3
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Penyakit Ginjal Kronik & Gagal Ginjal",
+    "file": "sistem-ginjal-saluran-kemih/bab-04-penyakit-ginjal-kronik.md",
+    "docBab": 4
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Batu Saluran Kemih (Urolitiasis)",
+    "file": "sistem-ginjal-saluran-kemih/bab-05-batu-saluran-kemih.md",
+    "docBab": 5
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Hipospadia & Epispadia",
+    "file": "sistem-ginjal-saluran-kemih/bab-06-hipospadia-epispadia.md",
+    "docBab": 6
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Kriptorkidismus",
+    "file": "sistem-ginjal-saluran-kemih/bab-07-kriptorkidismus.md",
+    "docBab": 7
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Varikokel & Hidrokel",
+    "file": "sistem-ginjal-saluran-kemih/bab-08-varikokel-hidrokel.md",
+    "docBab": 8
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Fimosis & Parafimosis",
+    "file": "sistem-ginjal-saluran-kemih/bab-09-fimosis-parafimosis.md",
+    "docBab": 9
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Prostatitis",
+    "file": "sistem-ginjal-saluran-kemih/bab-10-prostatitis.md",
+    "docBab": 10
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Hiperplasia Prostat Jinak (BPH)",
+    "file": "sistem-ginjal-saluran-kemih/bab-11-bph.md",
+    "docBab": 11
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Karsinoma Prostat Dasar",
+    "file": "sistem-ginjal-saluran-kemih/bab-12-karsinoma-prostat.md",
+    "docBab": 12
+  },
+  {
+    "subject": "sistem-ginjal-saluran-kemih",
+    "subjectName": "Sistem Ginjal & Saluran Kemih",
+    "chapter": "Kegawatan Uro-genital (Retensio Urin, Trauma Genitourinaria)",
+    "file": "sistem-ginjal-saluran-kemih/bab-13-kegawatan-urogenital.md",
+    "docBab": 13
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Anemia Defisiensi Besi",
+    "file": "sistem-hematologi-imunologi/bab-01-anemia-defisiensi-besi.md",
+    "docBab": 1
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Anemia Hemolitik",
+    "file": "sistem-hematologi-imunologi/bab-02-anemia-hemolitik.md",
+    "docBab": 2
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Anemia Megaloblastik",
+    "file": "sistem-hematologi-imunologi/bab-03-anemia-megaloblastik.md",
+    "docBab": 3
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Anemia Aplastik & Anemia pada Penyakit Kronik",
+    "file": "sistem-hematologi-imunologi/bab-04-anemia-aplastik-penyakit-kronik.md",
+    "docBab": 4
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Gangguan Pembekuan Darah (Hemofilia, ITP)",
+    "file": "sistem-hematologi-imunologi/bab-05-gangguan-pembekuan-darah.md",
+    "docBab": 5
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Leukemia",
+    "file": "sistem-hematologi-imunologi/bab-06-leukemia.md",
+    "docBab": 6
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Limfoma",
+    "file": "sistem-hematologi-imunologi/bab-07-limfoma.md",
+    "docBab": 7
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Demam Berdarah Dengue",
+    "file": "sistem-hematologi-imunologi/bab-08-demam-berdarah-dengue.md",
+    "docBab": 8
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Malaria",
+    "file": "sistem-hematologi-imunologi/bab-09-malaria.md",
+    "docBab": 9
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Leptospirosis",
+    "file": "sistem-hematologi-imunologi/bab-10-leptospirosis.md",
+    "docBab": 10
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Sepsis",
+    "file": "sistem-hematologi-imunologi/bab-11-sepsis.md",
+    "docBab": 11
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Lupus Eritematosus Sistemik",
+    "file": "sistem-hematologi-imunologi/bab-12-lupus-eritematosus-sistemik.md",
+    "docBab": 12
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Artritis Reumatoid",
+    "file": "sistem-hematologi-imunologi/bab-13-artritis-reumatoid.md",
+    "docBab": 13
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Reaksi Alergi & Anafilaksis",
+    "file": "sistem-hematologi-imunologi/bab-14-reaksi-alergi-anafilaksis.md",
+    "docBab": 14
+  },
+  {
+    "subject": "sistem-hematologi-imunologi",
+    "subjectName": "Sistem Hematologi & Imunologi",
+    "chapter": "Imunodefisiensi (termasuk HIV/AIDS)",
+    "file": "sistem-hematologi-imunologi/bab-15-imunodefisiensi-hiv.md",
+    "docBab": 15
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Infeksi Bakteri Kulit (Impetigo, Selulitis, Erisipelas)",
+    "file": "sistem-integumen-kulit-kelamin/bab-01-infeksi-bakteri-kulit.md",
+    "docBab": 1
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Infeksi Jamur Kulit (Tinea, Kandidiasis Kutan)",
+    "file": "sistem-integumen-kulit-kelamin/bab-02-infeksi-jamur-kulit.md",
+    "docBab": 2
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Infeksi Virus Kulit (Herpes, Varicella, Veruka)",
+    "file": "sistem-integumen-kulit-kelamin/bab-03-infeksi-virus-kulit.md",
+    "docBab": 3
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Skabies & Infestasi Kulit",
+    "file": "sistem-integumen-kulit-kelamin/bab-04-skabies-infestasi.md",
+    "docBab": 4
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Dermatitis Atopik & Kontak",
+    "file": "sistem-integumen-kulit-kelamin/bab-05-dermatitis.md",
+    "docBab": 5
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Psoriasis",
+    "file": "sistem-integumen-kulit-kelamin/bab-06-psoriasis.md",
+    "docBab": 6
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Urtikaria",
+    "file": "sistem-integumen-kulit-kelamin/bab-07-urtikaria.md",
+    "docBab": 7
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Akne Vulgaris",
+    "file": "sistem-integumen-kulit-kelamin/bab-08-akne-vulgaris.md",
+    "docBab": 8
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Kelainan Pigmentasi (Vitiligo, Melasma)",
+    "file": "sistem-integumen-kulit-kelamin/bab-09-kelainan-pigmentasi.md",
+    "docBab": 9
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Tumor Kulit Jinak & Ganas Dasar",
+    "file": "sistem-integumen-kulit-kelamin/bab-10-tumor-kulit.md",
+    "docBab": 10
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Luka Bakar",
+    "file": "sistem-integumen-kulit-kelamin/bab-11-luka-bakar.md",
+    "docBab": 11
+  },
+  {
+    "subject": "sistem-integumen-kulit-kelamin",
+    "subjectName": "Sistem Integumen (Kulit & Kelamin)",
+    "chapter": "Penyakit Menular Seksual dengan Manifestasi Kulit",
+    "file": "sistem-integumen-kulit-kelamin/bab-12-pms-manifestasi-kulit.md",
+    "docBab": 12
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Osteoartritis",
+    "file": "sistem-muskuloskeletal/bab-01-osteoartritis.md",
+    "docBab": 1
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Artritis Reumatoid (Perspektif Ortopedi)",
+    "file": "sistem-muskuloskeletal/bab-02-artritis-reumatoid-ortopedi.md",
+    "docBab": 2
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Fraktur: Klasifikasi & Prinsip Tatalaksana",
+    "file": "sistem-muskuloskeletal/bab-03-fraktur-prinsip.md",
+    "docBab": 3
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Fraktur Ekstremitas Atas",
+    "file": "sistem-muskuloskeletal/bab-04-fraktur-ekstremitas-atas.md",
+    "docBab": 4
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Fraktur Ekstremitas Bawah",
+    "file": "sistem-muskuloskeletal/bab-05-fraktur-ekstremitas-bawah.md",
+    "docBab": 5
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Dislokasi Sendi",
+    "file": "sistem-muskuloskeletal/bab-06-dislokasi-sendi.md",
+    "docBab": 6
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Osteoporosis",
+    "file": "sistem-muskuloskeletal/bab-07-osteoporosis.md",
+    "docBab": 7
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Skoliosis & Kifosis",
+    "file": "sistem-muskuloskeletal/bab-08-skoliosis-kifosis.md",
+    "docBab": 8
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Tenosinovitis & Cedera Jaringan Lunak",
+    "file": "sistem-muskuloskeletal/bab-09-tenosinovitis-jaringan-lunak.md",
+    "docBab": 9
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Osteomielitis",
+    "file": "sistem-muskuloskeletal/bab-10-osteomielitis.md",
+    "docBab": 10
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Tumor Tulang Primer & Sekunder",
+    "file": "sistem-muskuloskeletal/bab-11-tumor-tulang.md",
+    "docBab": 11
+  },
+  {
+    "subject": "sistem-muskuloskeletal",
+    "subjectName": "Sistem Muskuloskeletal",
+    "chapter": "Low Back Pain & Hernia Nukleus Pulposus",
+    "file": "sistem-muskuloskeletal/bab-12-low-back-pain-hnp.md",
+    "docBab": 12
   }
 ]

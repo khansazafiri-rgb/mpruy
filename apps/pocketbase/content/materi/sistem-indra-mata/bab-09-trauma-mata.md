@@ -74,6 +74,10 @@ Jangan:
 - mencoba mengembalikan jaringan yang prolaps;
 - mencabut benda yang tertancap pada bola mata.
 
+```visual
+{"jenis":"banding","judul":"Dugaan bola mata terbuka","panel":[{"judul":"Aman","nilai":["Pelindung kaku tanpa menekan, antiemetik, puasa, rujuk","Menjaga pasien tenang"],"nada":"good"},{"judul":"Berbahaya","nilai":["Menekan atau mengukur tekanan bola mata","Mencabut benda tertancap, memberi salep"],"nada":"bad"}],"baris":["Lakukan","Jangan"]}
+```
+
 ## Abrasi Kornea dan Benda Asing Superfisial
 
 **Gambaran khas**: nyeri, lakrimasi, fotofobia, blefarospasme, dan sensasi benda asing. Defek epitel tampak dengan fluorescein.
@@ -131,6 +135,10 @@ Jangan menunda irigasi untuk anamnesis panjang, pemeriksaan visus lengkap, atau 
 
 **Clue CBT**: pada soal “mata terkena bahan kimia”, jawaban tindakan pertama hampir selalu IRIGASI, bukan pemeriksaan slit-lamp atau pemberian antibiotik.
 
+```visual
+{"jenis":"alur","judul":"Trauma kimia mata","langkah":[{"t":"Irigasi segera dan lama","d":"Sebelum anamnesis lengkap","nada":"bad"},{"t":"Cek pH sampai netral","nada":"warn"},{"t":"Buang partikel di forniks","nada":"warn"},{"t":"Obati dan rujuk","d":"Basa lebih merusak daripada asam","nada":"bad"}]}
+```
+
 ## Orbital Compartment Syndrome
 
 Orbital compartment syndrome (OCS) terjadi akibat peningkatan tekanan akut dalam orbita yang dapat menyebabkan iskemia nervus optikus dan kehilangan penglihatan permanen.
@@ -176,16 +184,20 @@ Hifema → elevasi kepala, shield, hindari NSAID, monitor TIO dan rebleeding.
 
 Pada trauma mata, kesalahan pemeriksaan dapat memperburuk cedera. Prioritaskan visual acuity bila aman, kenali open globe sebelum melakukan tonometri, lakukan irigasi tanpa penundaan pada trauma kimia, dan anggap orbital compartment syndrome sebagai diagnosis klinis yang memerlukan dekompresi segera.
 
+## Tambahan: Prioritas pada Trauma Mata
+
+- **Trauma kimia** (terutama basa): **irigasi segera dan banyak** sebelum pemeriksaan lain.
+- Curiga **ruptur atau perforasi bola mata**: jangan ditekan, jangan diberi salep, pasang pelindung kaku, puasakan, rujuk.
+- **Hifema**: istirahat dengan kepala elevasi; waspadai **perdarahan ulang** dan kenaikan TIO.
+- **Fraktur blow-out**: diplopia, enoftalmos, baal daerah pipi.
+
 ## Flashcard {kartu}
 
-- [Closed globe] Apa yang dimaksud dengan Kontusio pada Closed globe (Klasifikasi Trauma Mata (BETT))? :: Cedera akibat gaya tumpul tanpa luka full-thickness.
-- [Closed globe] Apa yang dimaksud dengan Lamellar laceration pada Closed globe (Klasifikasi Trauma Mata (BETT))? :: Luka partial-thickness pada kornea atau sklera.
-- [Open globe] Apa yang dimaksud dengan Rupture pada Open globe (Klasifikasi Trauma Mata (BETT))? :: Robekan full-thickness akibat trauma tumpul; tekanan intraokular meningkat mendadak dan bola mata pecah pada titik terlemah.
-- [Open globe] Apa yang dimaksud dengan Laceration pada Open globe (Klasifikasi Trauma Mata (BETT))? :: Luka full-thickness akibat benda tajam dari luar ke dalam; Penetrating injury: hanya terdapat luka masuk; Perforating injury: terdapat luka masuk dan luka keluar; Intraocular foreign body (IOFB): benda asing tertinggal di dalam bola mata.
-- [Abrasi Kornea dan Benda Asing Superfisial] Pada Abrasi Kornea dan Benda Asing Superfisial, apa gambaran khasnya? :: Nyeri, lakrimasi, fotofobia, blefarospasme, dan sensasi benda asing. Defek epitel tampak dengan fluorescein.
-- Jelaskan klasifikasi Trauma Mata (BETT). :: Trauma mekanik bola mata dibagi menjadi closed globe dan open globe berdasarkan apakah terdapat luka full-thickness pada dinding bola mata (kornea dan/atau sklera).
-- Jelaskan pendekatan Awal pada Trauma Mata. :: Prinsip utama: stabilisasi pasien, identifikasi mekanisme trauma, dokumentasikan tajam penglihatan sedini mungkin, lalu cari tanda cedera yang membutuhkan tindakan segera.
-- Jelaskan abrasi Kornea dan Benda Asing Superfisial. :: Gambaran khas: nyeri, lakrimasi, fotofobia, blefarospasme, dan sensasi benda asing. Defek epitel tampak dengan fluorescein.
-- Jelaskan trauma Kimia (Trauma Mata). :: Trauma kimia adalah kegawatdaruratan mata. Basa umumnya lebih berbahaya karena dapat menembus jaringan lebih cepat melalui saponifikasi lipid.
-- Jelaskan orbital Compartment Syndrome (Trauma Mata). :: Orbital compartment syndrome (OCS) terjadi akibat peningkatan tekanan akut dalam orbita yang dapat menyebabkan iskemia nervus optikus dan kehilangan penglihatan permanen.
-- Jelaskan CBT Pearls — Hafalkan Ini (Trauma Mata). :: Pada trauma mata, kesalahan pemeriksaan dapat memperburuk cedera. Prioritaskan visual acuity bila aman, kenali open globe sebelum melakukan tonometri, lakukan irigasi tanpa penundaan pada trauma kimia, dan anggap orbital compartment syndrome sebagai diagnosis klinis yang memerlukan dekompresi segera.
+- [Kegawatan] Apa tindakan pertama pada trauma kimia pada mata? :: Irigasi segera dengan air atau salin banyak.
+- [Kegawatan] Mengapa trauma basa lebih berbahaya daripada trauma asam? :: Basa menembus lebih dalam.
+- [Kegawatan] Apa yang dilakukan pada kecurigaan perforasi bola mata? :: Pelindung kaku, jangan ditekan, rujuk segera.
+- [Cedera tumpul dan tajam] Apa risiko yang perlu diawasi pada kasus hifema? :: Perdarahan ulang dan tekanan intraokular naik.
+- [Cedera tumpul dan tajam] Apa tanda khas fraktur blow-out pada dasar orbita? :: Diplopia, enoftalmos, baal pipi.
+- [Cedera tumpul dan tajam] Apa arti iridodialisis setelah mata terkena trauma tumpul? :: Iris terlepas dari pangkalnya.
+- [Cedera tumpul dan tajam] Bentuk katarak apa yang khas akibat trauma tumpul? :: Kekeruhan lensa berbentuk roset.
+- [Cedera tumpul dan tajam] Bagaimana cara mencegah cedera mata di tempat kerja? :: Memakai alat pelindung mata.

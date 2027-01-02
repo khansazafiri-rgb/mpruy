@@ -4,14 +4,6 @@
 
 Setelah bab ini mahasiswa diharapkan mampu: (1) membedakan pharyngitis, tonsillitis dan tonsillopharyngitis; (2) menunjukkan anatomi palatine tonsils dan Waldeyer ring; (3) menjelaskan pola viral versus GAS dan menghindari antibiotik berlebih; (4) menghitung Centor/McIsaac serta mengenali batas penggunaannya; (5) menentukan kapan RADT/kultur perlu dilakukan dan interpretasinya; (6) memahami prinsip terapi dan alternatif pada alergi penisilin; (7) mendeteksi EBV, difteri, epiglotitis dan abses peritonsil; (8) menyebutkan komplikasi suppuratif/nonsuppuratif; (9) memahami indikasi tonsilektomi recurrent infection versus oSDB/OSA beserta risiko perdarahan pascaoperasi.
 
-## High-Yield Core: Nyeri Tenggorok Tidak Selalu Strep Throat {highyield}
-
-Pharyngitis adalah inflamasi faring yang menyebabkan sore throat/odynophagia; tonsillitis adalah inflamasi tonsil palatina yang dapat terjadi bersama pharyngitis (tonsillopharyngitis). Gejala umum meliputi nyeri menelan, demam, kemerahan faring, tonsil membesar, eksudat, pembesaran kelenjar leher dan gangguan makan/minum.
-
-Mayoritas faringitis akut disebabkan virus. GAS (S. pyogenes) merupakan penyebab bakteri tersering yang penting dikenali: CDC memperkirakan sekitar 5–15% episode faringitis dewasa dan 20–30% pada anak. RADT/kultur yang positif dalam konteks klinis tepat mendukung GAS; antibiotik bukan terapi untuk seluruh sakit tenggorok. [CDC 2025; IDSA 2025]
-
-**RED FLAGS**: stridor, sulit bernapas, drooling, tidak mampu menelan saliva, trismus berat, suara hot-potato, asimetri tonsil dengan deviasi uvula, neck swelling yang progresif, toksik/sepsis, atau dehidrasi berat. Pada kasus tersebut prioritaskan airway/rujukan emergensi, bukan menghitung Centor terlebih dahulu.
-
 ## Anatomi Faring dan Cincin Limfoid Waldeyer
 
 Faring terdiri atas nasofaring, orofaring dan hipofaring (laringofaring). Tonsil palatina terletak di tonsillar fossa, di antara palatoglossal arch (pilar anterior) dan palatopharyngeal arch (pilar posterior). Tonsil lingual berada di dasar lidah; tonsil faringeal/adenoid di atap nasofaring; tonsil tubarius mengelilingi ostium tuba auditorius. Struktur ini membentuk Waldeyer’s lymphatic ring, komponen mucosa-associated lymphoid tissue (MALT).
@@ -80,6 +72,10 @@ NICE NG84 menggunakan FeverPAIN 0–1 atau Centor 0–2 untuk kelompok yang umum
 ## Tabel 10.1 — Viral, GAS, EBV, PTA, Difteri
 
 Tabel 10.1. Perbandingan onset, gejala kunci, pemeriksaan konfirmasi dan arah tatalaksana. Overlap klinis sering terjadi; tes dan red flags tetap menentukan.
+
+```visual
+{"jenis":"pasangan","judul":"Petunjuk penyebab nyeri tenggorok","pasangan":[{"a":"Virus","b":"Pilek, batuk, serak"},{"a":"Streptokokus","b":"Demam, eksudat, nodus nyeri, tanpa batuk"},{"a":"Mononukleosis","b":"Limfadenopati posterior dan splenomegali"},{"a":"Difteri","b":"Membran keabuan melekat, mudah berdarah"},{"a":"Abses peritonsil","b":"Trismus dan uvula terdorong"}]}
+```
 
 ## Rapid Antigen Detection Test (RADT): Siapa Perlu Tes?
 
@@ -170,6 +166,9 @@ Epiglottitis/supraglottitis perlu dicurigai bila nyeri tenggorok berat tidak seb
 Jangan menahan anak yang sedang distress untuk memaksa visualisasi orofaring dengan tongue depressor di poliklinik karena risiko precipitating airway collapse. Prioritaskan lingkungan tenang, bantuan anestesi–THT–ICU, airway control di fasilitas yang mampu, lalu antibiotik parenteral sesuai penilaian.
 
 EBV tonsillar hypertrophy, PTA yang besar dan angioedema juga dapat mengganggu airway; selalu gunakan pemeriksaan ABC dan red flags, bukan hanya skor etiologi GAS. [RCH sore throat; clinical airway guidance]
+
+> [!warning] Jalan napas
+> - Stridor, liur menetes, atau posisi tripod: jangan periksa paksa, panggil bantuan jalan napas
 
 ## Komplikasi Suppuratif dan Nonsuppuratif GAS
 
@@ -282,22 +281,21 @@ LANGKAH 7 — Recurrent documented infection → diskusikan kriteria tonsilektom
 
 Faringitis/tonsilitis akut paling sering virus. GAS dicurigai dengan sudden fever + sore throat + exudate + tender anterior nodes tanpa batuk; konfirmasi RADT/kultur sesuai risiko, IDSA 2025 dan CDC 2025. Pada anak ≥3 tahun RADT negatif butuh back-up culture; dewasa umumnya tidak. GAS confirmed → penicillin atau amoxicillin sesuai guideline, umumnya 10 hari pada CDC. Exudative tonsils juga terjadi pada EBV (posterior nodes, fatigue, splenomegaly). Unilateral trismus/hot-potato voice/uvula deviation = abses peritonsil. Drooling/stridor = airway emergency. Tonsilektomi anak: dokumentasi 7 episode/1 tahun, 5 per tahun/2 tahun, atau 3 per tahun/3 tahun dengan kriteria episode; OSA adalah indikasi terpisah. Risiko pasca operasi: bleeding dan dehidrasi. Antibiotik tidak diberikan otomatis hanya karena tonsil tampak putih.
 
+## High-Yield Core: Nyeri Tenggorok Tidak Selalu Strep Throat {highyield}
+
+Pharyngitis adalah inflamasi faring yang menyebabkan sore throat/odynophagia; tonsillitis adalah inflamasi tonsil palatina yang dapat terjadi bersama pharyngitis (tonsillopharyngitis). Gejala umum meliputi nyeri menelan, demam, kemerahan faring, tonsil membesar, eksudat, pembesaran kelenjar leher dan gangguan makan/minum.
+
+Mayoritas faringitis akut disebabkan virus. GAS (S. pyogenes) merupakan penyebab bakteri tersering yang penting dikenali: CDC memperkirakan sekitar 5–15% episode faringitis dewasa dan 20–30% pada anak. RADT/kultur yang positif dalam konteks klinis tepat mendukung GAS; antibiotik bukan terapi untuk seluruh sakit tenggorok. [CDC 2025; IDSA 2025]
+
+**RED FLAGS**: stridor, sulit bernapas, drooling, tidak mampu menelan saliva, trismus berat, suara hot-potato, asimetri tonsil dengan deviasi uvula, neck swelling yang progresif, toksik/sepsis, atau dehidrasi berat. Pada kasus tersebut prioritaskan airway/rujukan emergensi, bukan menghitung Centor terlebih dahulu.
+
 ## Flashcard {kartu}
 
-- [Anatomi Faring dan Cincin Limfoid Waldeyer] Apa yang dimaksud dengan Kaitan klinis pada Anatomi Faring dan Cincin Limfoid Waldeyer? :: Permukaan medial tonsil terlihat saat pemeriksaan; peritonsillar space di lateral kapsul tonsil menjadi lokasi peritonsillar abscess. Tonsillectomy melibatkan tonsillar bed dekat otot konstriktor serta pembuluh darah, sehingga nyeri dan postoperative hemorrhage adalah risiko penting.
-- [Anatomi Faring dan Cincin Limfoid Waldeyer] Pada Anatomi Faring dan Cincin Limfoid Waldeyer, apa interpretasinya? :: Perhatikan tonsil di antara pilar anterior–posterior. Saat tonsil akut meradang, pembengkakan dan hiperemia sering terlihat di fossa tonsilaris; deviasi uvula disertai bulging unilateral soft palate mengarahkan evaluasi abses peritonsil, bukan sekadar tonsilitis bilateral.
-- [Epidemiologi dan Faktor Risiko] Jelaskan Faktor predisposisi recurrent tonsillitis dalam konteks Epidemiologi dan Faktor Risiko. :: Paparan berulang, kondisi lingkungan, baseline tonsillar hypertrophy, komorbid tertentu, dan kemungkinan carriage GAS; jangan menganggap semua hasil RADT positif ulang sebagai infeksi baru aktif tanpa menilai gejala. [CDC 2025; IDSA 2025]
-- [Antibiotic Stewardship & Terapi Suportif] Jelaskan Nyeri tenggorok viral dalam konteks Antibiotic Stewardship & Terapi Suportif. :: Analgesik/antipiretik yang sesuai umur dan komorbid (contoh paracetamol/ibuprofen pada pasien terpilih), hidrasi, minuman hangat/dingin sesuai toleransi, istirahat, dan edukasi safety net. Tidak perlu antibiotik karena manfaat tidak ada pada virus sementara ada risiko diare, ruam, alergi dan resistensi.
-- [Gonococcal Pharyngitis, Acute HIV, dan Differential Lain] Pada Gonococcal Pharyngitis, Acute HIV, dan Differential Lain, apa penyebab noninfeksinya? :: Postnasal drip pada rhinitis, refluks laringofaring pada pasien tertentu, iritan asap, trauma mukosa, aphthous ulcers, dan malignancy pada sore throat/odynophagia unilateral menetap dengan red flags. [CDC STI guidance; Lemierre review]
-- [Peritonsillar Abscess (PTA/Quinsy): Red Flags] Pada Peritonsillar Abscess (PTA/Quinsy): Red Flags, apa interpretasinya? :: Bandingkan tinggi, lateralisasi dan asimetri pilar anterior–posterior, posisi uvula, serta ada-tidaknya trismus pada pasien nyata. Foto statis tidak dapat menilai obstruksi jalan napas dan tidak selalu menunjukkan semua tanda diagnosis.
-- [Lemierre Syndrome: Jangan Lewatkan Remaja dengan Sepsis] Apa yang dimaksud dengan CBT PEARL pada Lemierre Syndrome: Jangan Lewatkan Remaja dengan Sepsis? :: Sore throat + sepsis + tender swollen neck + pulmonary nodules/septic emboli → ingat Lemierre syndrome.
-- [Mini Vignette CBT (8 Kasus)] Apa yang dimaksud dengan KASUS A pada Mini Vignette CBT? :: Pria 22 tahun sore throat, batuk, pilek, suara serak, tanpa tanda bahaya. Etiologi viral paling mungkin; terapi suportif tanpa RADT/antibiotik rutin.
-- [Mini Vignette CBT (8 Kasus)] Apa yang dimaksud dengan KASUS B pada Mini Vignette CBT? :: Anak 10 tahun demam 38,7°C, odynophagia, tender anterior cervical nodes, tonsillar exudate, tanpa batuk. Risiko GAS meningkat; lakukan RADT; bila negatif lakukan back-up throat culture sebelum memutuskan antibiotik menurut CDC.
-- [Mini Vignette CBT (8 Kasus)] Apa yang dimaksud dengan KASUS C pada Mini Vignette CBT? :: Wanita 29 tahun RADT positif GAS, tidak ada alergi penisilin. Penicillin V/amoxicillin adalah terapi pilihan dengan durasi sesuai panduan CDC (10 hari), bukan macrolide otomatis.
-- [Mini Vignette CBT (8 Kasus)] Apa yang dimaksud dengan KASUS D pada Mini Vignette CBT? :: Remaja 19 tahun sore throat eksudatif, extreme fatigue, posterior cervical nodes, splenomegaly. Pertimbangkan EBV infectious mononucleosis; antibiotic empiric aminopenicillin tanpa indikasi berisiko ruam.
-- [Mini Vignette CBT (8 Kasus)] Apa yang dimaksud dengan KASUS E pada Mini Vignette CBT? :: Pria 25 tahun nyeri tenggorok kiri hebat, trismus, hot-potato voice, uvula deviasi ke kanan. Curiga left peritonsillar abscess: evaluasi airway, hidrasi, antibiotic coverage yang sesuai, dan drainage oleh klinisi kompeten.
-- [Mini Vignette CBT (8 Kasus)] Apa yang dimaksud dengan KASUS F pada Mini Vignette CBT? :: Anak 6 tahun demam, drooling, stridor, duduk tripod, tampak toksik. Curiga epiglottitis/supraglottic emergency; jangan memaksa pemeriksaan orofaring, panggil tim airway/IGD.
-- [Mini Vignette CBT (8 Kasus)] Apa yang dimaksud dengan KASUS G pada Mini Vignette CBT? :: Anak 9 tahun 7 episode sakit tenggorok tahun lalu tetapi hanya dua didokumentasikan tanpa data objektif lainnya. Belum otomatis memenuhi syarat dokumentasi untuk tonsilektomi recurrent infection, lakukan evaluasi dan follow-up.
-- [Mini Vignette CBT (8 Kasus)] Apa yang dimaksud dengan KASUS H pada Mini Vignette CBT? :: Dewasa 23 tahun recurrent disabling tonsillitis terkonfirmasi dan sering absen kuliah, mempertimbangkan operasi. Jelaskan RCT NATTINA: keuntungan hari sakit tenggorok lebih sedikit vs risiko nyeri dan postoperative bleeding; shared decision-making.
-- [Faringitis & Tonsilitis] Apa yang perlu diketahui tentang RED FLAGS pada Faringitis & Tonsilitis? :: Stridor, sulit bernapas, drooling, tidak mampu menelan saliva, trismus berat, suara hot-potato, asimetri tonsil dengan deviasi uvula, neck swelling yang progresif, toksik/sepsis, atau dehidrasi berat. Pada kasus tersebut prioritaskan airway/rujukan emergensi, bukan menghitung Centor terlebih dahulu
-- [Feverpain Score dan Algoritme Nice] Apa korelasi klinis dari Feverpain Score dan Algoritme Nice? :: Skor untuk STRATIFIKASI, bukan hasil “positif GAS”. Pada abses/epiglotitis, clinical red flags mengalahkan skor. [NICE NG84; IDSA 2025]
+- [Penyebab] Apa penyebab tersering faringitis akut pada orang dewasa? :: Virus.
+- [Penyebab] Bakteri apa penyebab faringitis yang paling penting dikenali? :: Streptococcus pyogenes (grup A).
+- [Penyebab] Gejala apa lebih mengarah ke faringitis akibat virus? :: Batuk, pilek, suara serak.
+- [Diagnosis dan terapi] Pemeriksaan apa untuk memastikan faringitis akibat Streptococcus grup A? :: Tes antigen cepat atau kultur.
+- [Diagnosis dan terapi] Antibiotik apa pilihan untuk faringitis Streptococcus grup A? :: Penisilin atau amoksisilin.
+- [Diagnosis dan terapi] Mengapa faringitis streptokokus perlu diobati sampai tuntas? :: Mencegah demam rematik.
+- [Diagnosis dan terapi] Apa komplikasi tonsilitis dengan trismus dan uvula terdorong? :: Abses peritonsil.
+- [Diagnosis dan terapi] Apa arti suara seperti kentang panas pada pasien? :: Curiga abses peritonsil.

@@ -150,6 +150,10 @@ Selain kelompok di atas, secondary headache juga dapat terjadi akibat:
 
 **Catatan**: daftar ini merupakan kerangka belajar, bukan daftar etiologi lengkap seluruh secondary headache menurut ICHD-3.
 
+```visual
+{"jenis":"pasangan","judul":"Tanda bahaya dan dugaan penyebab","pasangan":[{"a":"Mendadak paling hebat","b":"Perdarahan subaraknoid"},{"a":"Demam dan kaku kuduk","b":"Meningitis"},{"a":"Usia di atas 50 dengan nyeri pelipis","b":"Arteritis sel raksasa"},{"a":"Mata merah dengan pupil mid-dilatasi","b":"Glaukoma sudut tertutup akut"},{"a":"Memburuk saat berdiri","b":"Tekanan cairan otak rendah"}]}
+```
+
 ## Prinsip Pemilihan Pemeriksaan
 
 Langkah 1 — Cari red flag.
@@ -177,6 +181,10 @@ Langkah 3 — Pilih pemeriksaan yang menjawab dugaan klinis.
 **ACR**: Pada headache dengan red flags seperti peningkatan frekuensi/berat, fever/neurologic deficit, cancer/immunocompromise, onset usia >50 tahun, atau pascatrauma, ACR menilai MRI kepala tanpa dan dengan kontras, MRI tanpa kontras, atau CT kepala tanpa kontras dapat menjadi initial imaging yang appropriate tergantung skenario klinis.
 
 ![Imaging: Kapan dan Apa yang Dipikirkan?](https://lh3.googleusercontent.com/d/10W0sKKPxkyDcsD3YTFCBS0qJlzKJsrLF)
+
+```visual
+{"jenis":"pohon","judul":"Nyeri kepala mendadak sangat hebat","simpul":{"c":{"tanya":"CT kepala tanpa kontras menunjukkan darah?","opsi":[{"t":"Ya","ke":"s"},{"t":"Tidak","ke":"l"}]},"l":{"tanya":"Kecurigaan masih tinggi?","opsi":[{"t":"Ya","ke":"p"},{"t":"Tidak","ke":"x"}]},"s":{"hasil":"Perdarahan subaraknoid","alasan":"Cari aneurisma, rujuk bedah saraf","nada":"bad"},"p":{"hasil":"Lakukan pungsi lumbal atau angiografi","alasan":"Cari xantokromia","nada":"warn"},"x":{"hasil":"Evaluasi penyebab lain","nada":"info"}},"labelHasil":"Langkah","mulai":"c"}
+```
 
 ## Cara Membaca Soal — Pattern Recognition
 
@@ -274,28 +282,11 @@ Pola 8 — Change of Pattern
 
 ## Flashcard {kartu}
 
-- [Konsep Dasar: Apa Itu Nyeri Kepala Sekunder?] Apa yang dimaksud dengan Prinsip ujian pada Nyeri Kepala Sekunder & Red Flags? :: Jika vignette memuat red flag, jangan buru-buru memilih TTH, migren, atau cluster hanya karena sebagian karakter nyerinya mirip.
-- [Thunderclap Headache & Perdarahan Subaraknoid] Apa yang dimaksud dengan Imaging pada Thunderclap Headache & Perdarahan Subaraknoid? :: ACR Appropriateness Criteria Headache (revised 2022) menilai CT kepala tanpa kontras sebagai initial imaging yang biasanya appropriate pada sudden severe headache yang mencapai maksimal dalam ≤1 jam. CTA kepala dapat dipertimbangkan pada konteks tertentu.
-- [Peningkatan Tekanan Intrakranial & Papiledema] Apa yang dimaksud dengan Safety pearl pada Peningkatan Tekanan Intrakranial & Papiledema? :: Pada pasien dengan headache progresif + muntah + papiledema, pungsi lumbal tidak boleh dilakukan sembarangan sebelum mengevaluasi kemungkinan mass effect/peningkatan tekanan intrakranial yang berbahaya.
-- [Nyeri Kepala Sekunder & Red Flags] Apa yang dimaksud dengan Secondary headache pada Nyeri Kepala Sekunder & Red Flags? :: Headache akibat kondisi lain
-- [Nyeri Kepala Sekunder & Red Flags] Apa yang dimaksud dengan Thunderclap headache pada Nyeri Kepala Sekunder & Red Flags? :: Evaluasi emergensi
-- [Nyeri Kepala Sekunder & Red Flags] Apa jawaban atau kesimpulan untuk petunjuk berikut: Fever + neck stiffness pada Nyeri Kepala Sekunder & Red Flags? :: Pikirkan meningitis
-- [Nyeri Kepala Sekunder & Red Flags] Apa jawaban atau kesimpulan untuk petunjuk berikut: Imunosupresi + headache baru pada Nyeri Kepala Sekunder & Red Flags? :: Red flag kuat
-- [Nyeri Kepala Sekunder & Red Flags] Apa jawaban atau kesimpulan untuk petunjuk berikut: Perubahan pola headache lama pada Nyeri Kepala Sekunder & Red Flags? :: Red flag
-- [Nyeri Kepala Sekunder & Red Flags] Apa yang perlu diingat tentang Papiledema pada Nyeri Kepala Sekunder & Red Flags? :: Pikirkan peningkatan tekanan intrakranial
-- [Nyeri Kepala Sekunder & Red Flags] Apa jawaban atau kesimpulan untuk petunjuk berikut: Valsalva-provoked headache + visual symptoms pada Nyeri Kepala Sekunder & Red Flags? :: Evaluasi papiledema/TIK
-- [Nyeri Kepala Sekunder & Red Flags] Apa jawaban atau kesimpulan untuk petunjuk berikut: Postpartum + headache + seizure pada Nyeri Kepala Sekunder & Red Flags? :: Pikirkan CVT
-- [Nyeri Kepala Sekunder & Red Flags] Apa jawaban atau kesimpulan untuk petunjuk berikut: Mata merah + penurunan visus tajam + mid-dilated pupil pada Nyeri Kepala Sekunder & Red Flags? :: Acute angle-closure glaucoma
-- [Nyeri Kepala Sekunder & Red Flags] Apa yang dimaksud dengan New cognitive dysfunction atau personality change pada Nyeri Kepala Sekunder & Red Flags? :: Red flag
-- [Nyeri Kepala Sekunder & Red Flags] Apa yang dimaksud dengan Impaired consciousness pada Nyeri Kepala Sekunder & Red Flags? :: Red flag
-- [Nyeri Kepala Sekunder & Red Flags] Apa yang perlu diingat tentang Thunderclap pada Nyeri Kepala Sekunder & Red Flags? :: Pikirkan SAH/penyebab vaskular sampai terbukti sebaliknya
-- [Nyeri Kepala Sekunder & Red Flags] Apa jawaban atau kesimpulan untuk petunjuk berikut: Postpartum + kejang + papiledema pada Nyeri Kepala Sekunder & Red Flags? :: Pikirkan CVT
-- [Nyeri Kepala Sekunder & Red Flags] Apa jawaban atau kesimpulan untuk petunjuk berikut: Red eye + acute visual loss + mid-dilated pupil pada Nyeri Kepala Sekunder & Red Flags? :: Acute angle-closure glaucoma
-- [Nyeri Kepala Sekunder & Red Flags] Apa yang perlu diingat tentang Orthostatic headache pada Nyeri Kepala Sekunder & Red Flags? :: Pikirkan gangguan tekanan CSF
-- [Thunderclap Headache & Perdarahan Subaraknoid] Sebutkan poin high-yield pada Thunderclap Headache & Perdarahan Subaraknoid. :: • SAH dapat muncul tanpa defisit neurologis fokal pada pemeriksaan awal
-  • Perbaikan nyeri setelah beberapa jam tidak menyingkirkan SAH atau penyebab vaskular serius
-  • Aktivitas berat atau aktivitas seksual yang memicu first-ever thunderclap headache tetap membutuhkan evaluasi emergensi
-  • “Sentinel headache” dapat mendahului ruptur aneurisma yang lebih berat
-  • Meningismus/kaku kuduk dapat menyertai SAH
-- [Infeksi SSP: Meningitis sebagai Penyebab Nyeri Kepala Sekunder] Apa poin high-yield (pearl) tentang Infeksi SSP: Meningitis sebagai Penyebab Nyeri Kepala Sekunder? :: Riwayat migren tidak “melindungi” pasien dari secondary headache. Pasien dengan migren lama yang tiba-tiba mengalami pola baru disertai demam dan kaku kuduk tetap harus dinilai sebagai kemungkinan meningitis.
-- [Giant-Cell Arteritis / Temporal Arteritis] Apa poin high-yield (pearl) tentang Giant-Cell Arteritis / Temporal Arteritis? :: “Usia lanjut + sakit kepala baru + sakit saat mengunyah + scalp tenderness” → pikirkan giant-cell arteritis, bukan migren baru.
+- [Tanda bahaya] Apa arti nyeri kepala petir (thunderclap) pada pasien? :: Curiga perdarahan subaraknoid.
+- [Tanda bahaya] Sebutkan tanda bahaya utama pada keluhan nyeri kepala. :: Onset mendadak, demam, defisit, usia tua, papiledema.
+- [Tanda bahaya] Apa arti papiledema pada pasien dengan nyeri kepala? :: Tekanan intrakranial meningkat.
+- [Tanda bahaya] Mengapa pungsi lumbal ditunda pada dugaan massa intrakranial? :: Risiko herniasi.
+- [Diagnosis] Apa yang dipikirkan pada nyeri kepala pascapersalinan menetap? :: Trombosis sinus vena dan penyebab vaskular.
+- [Diagnosis] Apa yang dicurigai pada nyeri pelipis orang lanjut? :: Arteritis temporalis.
+- [Diagnosis] Penyakit mata apa menyerupai nyeri kepala klaster itu? :: Glaukoma akut.
+- [Diagnosis] Apakah pemeriksaan neurologis normal menyingkirkan perdarahan subaraknoid? :: Tidak.

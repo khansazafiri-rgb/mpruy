@@ -178,14 +178,6 @@ Onset akut dengan:
 
 Gejala sistemik kuat pada influenza banyak berasal dari immune response/cytokine, bukan semata-mata kerusakan lokal.
 
-## Komplikasi Influenza — Tambahan High-Yield {highyield}
-
-Komplikasi yang perlu diingat:
-
-- Primary viral pneumonia.
-- Secondary bacterial pneumonia, terutama dikaitkan dengan S. pneumoniae dan S. aureus.
-- Reye syndrome pada anak yang diberi aspirin setelah infeksi virus merupakan jebakan klasik.
-
 ## Diagnosis Influenza
 
 Poin diagnosis:
@@ -221,17 +213,6 @@ Perbedaan utama:
 - HCoV manusia musiman seperti 229E, NL63, OC43, HKU1 → umumnya common cold/infeksi lokal.
 - SARS-CoV, MERS-CoV, dan SARS-CoV-2 → kelompok yang dapat menimbulkan severe respiratory disease.
 - Kelelawar adalah reservoir alami utama coronavirus zoonotik tersebut.
-
-## Reseptor Coronavirus — High-Yield {highyield}
-
-- SARS-CoV → ACE2.
-- SARS-CoV-2 → ACE2.
-- MERS-CoV → DPP4/CD26.
-- TMPRSS2 membantu processing/priming spike pada SARS-CoV-2, tetapi BUKAN receptor.
-
-> [!warning] Jebakan soal
-> - ACE2 = receptor.
-> - TMPRSS2 = protease host, bukan receptor.
 
 ## SARS-CoV vs SARS-CoV-2 vs MERS-CoV — Perbandingan
 
@@ -294,14 +275,6 @@ Target antivirus:
 - Karena coronavirus adalah RNA virus, opsi yang menyebut target “plasmid DNA” merupakan jebakan yang tidak sesuai.
 
 **Catatan**: Daftar obat ini mencerminkan konteks saat materi dibuat; gunakan bagian ini terutama untuk memahami target molekuler, bukan sebagai guideline terapi terkini.
-
-## Masker & Pencegahan — Jebakan Soal {highyield}
-
-Fungsi masker:
-
-- mengurangi paparan/dosis virus yang masuk ke saluran napas;
-- TIDAK “membunuh” virus secara langsung;
-- TIDAK berarti probabilitas transmisi menjadi nol mutlak.
 
 ## RSV — Ciri Kasus Klasik
 
@@ -394,40 +367,9 @@ Rhinovirus melengkapi peta virus respiratorik pada bab ini.
 - RSV membentuk syncytia; influenza dan rhinovirus bukan jawaban klasik untuk giant cell.
 - Adenovirus adalah pembeda dsDNA pada kelompok respiratory virus di soal.
 
-## High-Yield Exam Traps {highyield}
-
-- “Shift = point mutation” → SALAH; itu drift.
-- “Drift = reassortment” → SALAH; itu shift.
-- Pandemic potential paling klasik → Influenza A.
-- HA = attachment; NA = release.
-- Oseltamivir target → neuraminidase.
-- H5N1 receptor → α-2,3 sialic acid.
-- Human influenza receptor dominan → α-2,6 sialic acid.
-- Coronavirus = (+)ssRNA enveloped.
-- SARS-CoV/SARS-CoV-2 receptor → ACE2.
-- MERS receptor → DPP4.
-- TMPRSS2 bukan receptor.
-- Bayi + bronchiolitis + wheezing + multinucleated giant cell → RSV.
-- RSV “syncytial” = fusion of infected cells.
-- Rhinovirus = common cold, naked (+)RNA, optimum sekitar 33°C.
-
 ## Master Differential Flow
 
 Respiratory virus case → bayi + wheezing + syncytia? → RSV → demam tinggi akut + myalgia + seasonal outbreak? → influenza → epidemiologic coronavirus exposure + pneumonia? → coronavirus → mild common cold dominan URTI? → rhinovirus → virus respiratorik tetapi dsDNA? → adenovirus.
-
-## Ringkasan 30 Detik {highyield}
-
-- Influenza = Orthomyxoviridae, enveloped (−)ssRNA, 8 segmen.
-- HA menempel ke sialic acid; NA melepas virion.
-- Drift = point mutation kecil → seasonal epidemic; shift = reassortment besar → subtype baru/pandemi, high-yield influenza A.
-- Babi = mixing vessel karena mempunyai receptor α-2,3 dan α-2,6.
-- H5N1 → α-2,3; human influenza → α-2,6.
-- Influenza replication memiliki tahap penting di nucleus.
-- Coronavirus = enveloped (+)ssRNA, protein S/N/M/E, genome RNA besar.
-- SARS-CoV & SARS-CoV-2 → ACE2; MERS-CoV → DPP4; TMPRSS2 bukan receptor.
-- RT-PCR adalah metode molekuler utama untuk konfirmasi influenza/coronavirus.
-- RSV = bayi + bronchiolitis + wheezing + syncytia/multinucleated giant cells.
-- Rhinovirus = naked (+)RNA, common cold, optimum sekitar 33°C.
 
 ## Respiratory Syncytial Virus (RSV)
 
@@ -563,6 +505,72 @@ Respiratory virus case → bayi + wheezing + syncytia? → RSV → demam tinggi 
 - Pencegahan menjadi sangat penting pada kelompok rentan melalui strategi imunisasi sesuai rekomendasi terbaru.
 - Tidak ada alasan memberi antibiotik hanya karena penyebab bronkiolitis diduga RSV.
 
+```visual
+{"jenis":"banding","judul":"Drift dan shift influenza","panel":[{"judul":"Antigenic drift","nilai":["Mutasi titik bertahap","Wabah musiman"],"nada":"info"},{"judul":"Antigenic shift","nilai":["Pertukaran segmen gen","Pandemi"],"sub":"hanya A","nada":"bad"}],"baris":["Perubahan","Dampak"]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Virus napas dan ciri","pasangan":[{"a":"RSV","b":"Bronkiolitis pada bayi"},{"a":"Parainfluenza","b":"Croup"},{"a":"Rhinovirus","b":"Pilek"},{"a":"SARS-CoV-2","b":"Masuk lewat reseptor ACE2"}]}
+```
+
+## Komplikasi Influenza — Tambahan High-Yield {highyield}
+
+Komplikasi yang perlu diingat:
+
+- Primary viral pneumonia.
+- Secondary bacterial pneumonia, terutama dikaitkan dengan S. pneumoniae dan S. aureus.
+- Reye syndrome pada anak yang diberi aspirin setelah infeksi virus merupakan jebakan klasik.
+
+## Reseptor Coronavirus — High-Yield {highyield}
+
+- SARS-CoV → ACE2.
+- SARS-CoV-2 → ACE2.
+- MERS-CoV → DPP4/CD26.
+- TMPRSS2 membantu processing/priming spike pada SARS-CoV-2, tetapi BUKAN receptor.
+
+> [!warning] Jebakan soal
+> - ACE2 = receptor.
+> - TMPRSS2 = protease host, bukan receptor.
+
+## Masker & Pencegahan — Jebakan Soal {highyield}
+
+Fungsi masker:
+
+- mengurangi paparan/dosis virus yang masuk ke saluran napas;
+- TIDAK “membunuh” virus secara langsung;
+- TIDAK berarti probabilitas transmisi menjadi nol mutlak.
+
+## High-Yield Exam Traps {highyield}
+
+- “Shift = point mutation” → SALAH; itu drift.
+- “Drift = reassortment” → SALAH; itu shift.
+- Pandemic potential paling klasik → Influenza A.
+- HA = attachment; NA = release.
+- Oseltamivir target → neuraminidase.
+- H5N1 receptor → α-2,3 sialic acid.
+- Human influenza receptor dominan → α-2,6 sialic acid.
+- Coronavirus = (+)ssRNA enveloped.
+- SARS-CoV/SARS-CoV-2 receptor → ACE2.
+- MERS receptor → DPP4.
+- TMPRSS2 bukan receptor.
+- Bayi + bronchiolitis + wheezing + multinucleated giant cell → RSV.
+- RSV “syncytial” = fusion of infected cells.
+- Rhinovirus = common cold, naked (+)RNA, optimum sekitar 33°C.
+
+## Ringkasan 30 Detik {highyield}
+
+- Influenza = Orthomyxoviridae, enveloped (−)ssRNA, 8 segmen.
+- HA menempel ke sialic acid; NA melepas virion.
+- Drift = point mutation kecil → seasonal epidemic; shift = reassortment besar → subtype baru/pandemi, high-yield influenza A.
+- Babi = mixing vessel karena mempunyai receptor α-2,3 dan α-2,6.
+- H5N1 → α-2,3; human influenza → α-2,6.
+- Influenza replication memiliki tahap penting di nucleus.
+- Coronavirus = enveloped (+)ssRNA, protein S/N/M/E, genome RNA besar.
+- SARS-CoV & SARS-CoV-2 → ACE2; MERS-CoV → DPP4; TMPRSS2 bukan receptor.
+- RT-PCR adalah metode molekuler utama untuk konfirmasi influenza/coronavirus.
+- RSV = bayi + bronchiolitis + wheezing + syncytia/multinucleated giant cells.
+- Rhinovirus = naked (+)RNA, common cold, optimum sekitar 33°C.
+
 ## High-Yield Exam Pearls — Virus Respirasi {highyield}
 
 1. Influenza = Orthomyxovirus, segmented negative-sense ssRNA.
@@ -588,94 +596,15 @@ Respiratory virus case → bayi + wheezing + syncytia? → RSV → demam tinggi 
 
 ## Flashcard {kartu}
 
-- [Big Picture: Cara Membedakan Virus Respirasi] Apa yang dimaksud dengan Influenza virus pada Virus Respirasi (Influenza, Corona, RSV)? :: Orthomyxoviridae, enveloped, (−)ssRNA, genome segmented; high-yield pada HA/NA, antigenic drift vs shift, dan influenza A sebagai tipe yang dapat mengalami shift.
-- [Big Picture: Cara Membedakan Virus Respirasi] Apa yang dimaksud dengan Coronavirus pada Virus Respirasi (Influenza, Corona, RSV)? :: Enveloped (+)ssRNA dengan genome RNA besar; spike protein menentukan attachment dan receptor tropism.
-- [Big Picture: Cara Membedakan Virus Respirasi] Jelaskan RSV pada Virus Respirasi (Influenza, Corona, RSV). :: Virus RNA ber-envelope yang sangat khas pada bayi dengan bronchiolitis, wheezing, dan pembentukan syncytia/multinucleated giant cells.
-- [Influenza — Identitas Dasar] Apa yang dimaksud dengan Genome pada Influenza — Identitas Dasar? :: Negative-sense single-stranded RNA, segmented.
-- [Influenza — Identitas Dasar] Apa yang dimaksud dengan Komponen penting pada Influenza — Identitas Dasar? :: Hemagglutinin (HA), neuraminidase (NA), M2 ion channel, M1 matrix, nucleoprotein (NP), dan RNA-dependent RNA polymerase complex.
-- [Influenza — Identitas Dasar] Pada Influenza — Identitas Dasar, apa transmisinya? :: Droplet, aerosol, dan fomite.
-- [Virus Respiratorik — Peta Genome Cepat] Apa yang dimaksud dengan Influenza pada Virus Respiratorik — Peta Genome Cepat? :: (−)ssRNA, segmented, enveloped.
-- [Virus Respiratorik — Peta Genome Cepat] Apa yang dimaksud dengan Coronavirus pada Virus Respiratorik — Peta Genome Cepat? :: (+)ssRNA, enveloped.
-- [Virus Respiratorik — Peta Genome Cepat] Apa yang dimaksud dengan RSV pada Virus Respiratorik — Peta Genome Cepat? :: (−)ssRNA, enveloped.
-- [Virus Respiratorik — Peta Genome Cepat] Apa yang dimaksud dengan Adenovirus pada Virus Respiratorik — Peta Genome Cepat? :: DsDNA, naked — pembeda virus respiratorik bergenom DNA.
-- [Influenza] Apa yang dimaksud dengan Genom pada Influenza (Virus Respirasi (Influenza, Corona, RSV))? :: Segmented negative-sense ssRNA.
-- [Influenza] Apa yang dimaksud dengan Replikasi pada Influenza (Virus Respirasi (Influenza, Corona, RSV))? :: Unik di antara banyak virus RNA karena sebagian proses replikasi berlangsung di nukleus.
-- [Influenza] Pada Influenza, apa gambaran klinis khasnya (Virus Respirasi (Influenza, Corona, RSV))? :: Onset mendadak, demam, menggigil, sakit kepala, myalgia, malaise, dan batuk.
-- [Influenza] Pada Influenza, apa diagnosisnya (Virus Respirasi (Influenza, Corona, RSV))? :: NAAT/PCR paling sensitif; rapid antigen lebih cepat tetapi sensitivitas lebih rendah.
-- [Influenza] Pada Influenza, apa terapi spesifiknya (Virus Respirasi (Influenza, Corona, RSV))? :: Neuraminidase inhibitor seperti oseltamivir, zanamivir, atau peramivir; baloxavir menghambat cap-dependent endonuclease pada pasien yang sesuai.
-- [Influenza] Pada Influenza, apa pencegahannya (Virus Respirasi (Influenza, Corona, RSV))? :: Vaksin influenza tahunan dan pengendalian transmisi droplet/respiratory secretion.
-- [SARS-CoV-2] Apa yang dimaksud dengan Protein penting pada SARS-CoV-2 (Virus Respirasi (Influenza, Corona, RSV))? :: Spike (S) berikatan dengan ACE2 dan memfasilitasi entry virus.
-- [SARS-CoV-2] Pada SARS-CoV-2, apa gambaran klinisnya (Virus Respirasi (Influenza, Corona, RSV))? :: Sangat bervariasi, dari asimtomatik dan infeksi saluran napas atas hingga pneumonia berat dan gagal napas.
-- [SARS-CoV-2] Pada SARS-CoV-2, apa diagnosisnya (Virus Respirasi (Influenza, Corona, RSV))? :: NAAT/PCR atau antigen sesuai konteks klinis dan waktu penyakit.
-- [SARS-CoV-2] Pada SARS-CoV-2, apa pencegahannya (Virus Respirasi (Influenza, Corona, RSV))? :: Vaksinasi terkini, ventilasi baik, kebersihan tangan, dan tindakan pengendalian transmisi sesuai tingkat risiko.
-- [RSV] Apa yang dimaksud dengan Genom pada RSV (Virus Respirasi (Influenza, Corona, RSV))? :: Nonsegmented negative-sense ssRNA.
-- [RSV] Pada RSV, apa gambaran klinis khasnya (Virus Respirasi (Influenza, Corona, RSV))? :: Bronkiolitis pada bayi; dapat pula menyebabkan pneumonia pada bayi, lansia, dan imunokompromais.
-- [RSV] Pada RSV, apa diagnosisnya (Virus Respirasi (Influenza, Corona, RSV))? :: Klinis pada banyak kasus; NAAT/PCR bila diperlukan.
-- [RSV] Pada RSV, apa terapinya (Virus Respirasi (Influenza, Corona, RSV))? :: Terutama suportif.
-- [RSV] Pada RSV, apa pencegahannya (Virus Respirasi (Influenza, Corona, RSV))? :: Strategi imunisasi maternal, antibodi monoklonal untuk bayi, dan vaksin RSV pada kelompok dewasa yang sesuai.
-- [Superinfeksi Bakteri setelah Influenza] Jelaskan: Patogen klasik yang perlu diingat pada Superinfeksi Bakteri setelah Influenza (Virus Respirasi (Influenza, Corona, RSV)). :: Staphylococcus aureus, Streptococcus pneumoniae, dan Haemophilus influenzae.
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang perlu diingat tentang MERS-CoV pada Virus Respirasi (Influenza, Corona, RSV)? :: DPP4/CD26
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang dimaksud dengan “Shift pada Virus Respirasi (Influenza, Corona, RSV)? :: Point mutation” → SALAH; itu drift
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang dimaksud dengan “Drift pada Virus Respirasi (Influenza, Corona, RSV)? :: Reassortment” → SALAH; itu shift
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Pandemic potential paling klasik pada Virus Respirasi (Influenza, Corona, RSV)? :: Influenza A
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang perlu diingat tentang H5N1 receptor pada Virus Respirasi (Influenza, Corona, RSV)? :: Α-2,3 sialic acid
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Human influenza receptor dominan pada Virus Respirasi (Influenza, Corona, RSV)? :: Α-2,6 sialic acid
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang dimaksud dengan Rhinovirus pada Virus Respirasi (Influenza, Corona, RSV)? :: Common cold, naked (+)RNA, optimum sekitar 33°C
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang dimaksud dengan Influenza pada Virus Respirasi (Influenza, Corona, RSV)? :: Orthomyxoviridae, enveloped (−)ssRNA, 8 segmen
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang dimaksud dengan Babi pada Virus Respirasi (Influenza, Corona, RSV)? :: Mixing vessel karena mempunyai receptor α-2,3 dan α-2,6
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang dimaksud dengan RT-PCR pada Virus Respirasi (Influenza, Corona, RSV)? :: Metode molekuler utama untuk konfirmasi influenza/coronavirus
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang dimaksud dengan RSV pada Virus Respirasi (Influenza, Corona, RSV)? :: Bayi + bronchiolitis + wheezing + syncytia/multinucleated giant cells
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang dimaksud dengan Antigenic drift pada Virus Respirasi (Influenza, Corona, RSV)? :: Akumulasi mutasi kecil → epidemi musiman dan kebutuhan pembaruan vaksin
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang dimaksud dengan Antigenic shift pada Virus Respirasi (Influenza, Corona, RSV)? :: Reassortment segmen genom → perubahan besar antigenik; terutama relevan pada influenza A dan berpotensi memicu pandemi
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Bayi + bronkiolitis + wheezing pada Virus Respirasi (Influenza, Corona, RSV)? :: RSV adalah diagnosis penting
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Influenza berat/rawat inap/risiko tinggi pada Virus Respirasi (Influenza, Corona, RSV)? :: Antiviral sesegera mungkin; jangan menjadikan batas 48 jam sebagai alasan untuk tidak mengobati pasien yang memang membutuhkan terapi
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Bronkiolitis RSV tanpa komplikasi pada Virus Respirasi (Influenza, Corona, RSV)? :: Suportif; antibiotik, steroid, dan bronkodilator bukan terapi rutin
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa jawaban atau kesimpulan untuk petunjuk berikut: “HA Hugs, NA lets it Navigate away.” pada Virus Respirasi (Influenza, Corona, RSV)? :: HA menempel, NA membantu virion lepas
-- [Virus Respirasi (Influenza, Corona, RSV)] Apa yang dimaksud dengan “RSV F pada Virus Respirasi (Influenza, Corona, RSV)? :: Fusion.”
-- [Hemagglutinin (HA)] Sebutkan fungsi utama HA pada Hemagglutinin (Virus Respirasi (Influenza, Corona, RSV)). :: • Mengikat receptor sialic acid pada permukaan sel host
-  • Memediasi attachment
-  • Berperan dalam fusion membrane setelah virus masuk melalui endocytosis
-  • Menjadi antigen permukaan utama yang memicu neutralizing antibody
-  • Menjadi komponen penting pada nomenklatur subtype influenza A, misalnya H1N1 atau H5N1
-- [Influenza A, B, C, D] Sebutkan empat tipe antigen pada Influenza A, B, C, D. :: • Influenza A virus (IAV)
-  • Influenza B virus (IBV)
-  • Influenza C virus (ICV)
-  • Influenza D virus (IDV)
-- [Babi sebagai “Mixing Vessel”] Sebutkan urutan atau langkah pada Babi sebagai “Mixing Vessel”? :: • Virus influenza manusia dan avian dapat sama-sama menginfeksi babi
-  • Epitel saluran napas babi memiliki receptor sialic acid α-2,3 dan α-2,6
-  • Bila dua strain berbeda menginfeksi sel yang sama, segmen RNA dapat mengalami reassortment
-  • Hasilnya dapat berupa subtype baru dengan antigenic shift
-- [Patogenesis Influenza] Sebutkan urutan atau langkah pada Patogenesis Influenza (Virus Respirasi (Influenza, Corona, RSV))? :: • Virus terhirup melalui droplet/aerosol
-  • HA menempel ke sialic acid
-  • Virus masuk melalui endocytosis
-  • Replikasi terutama mengenai epitel trakeobronkial
-  • Kerusakan epitel bersilia + mukus mengganggu mucociliary clearance
-  • Respons interferon dan cytokine menghasilkan demam, malaise, mialgia, sakit kepala
-  • Kerusakan epitel meningkatkan risiko secondary bacterial infection
-- [Replication Cycle Influenza] Sebutkan urutan yang perlu dipahami pada Replication Cycle Influenza. :: • HA attachment → receptor-mediated endocytosis
-  • Acidification endosome + M2 membantu uncoating
-  • Viral RNP masuk ke nucleus
-  • Viral polymerase melakukan transcription dan replication
-  • Viral mRNA diterjemahkan di cytoplasm
-  • HA/NA/M2 diproses melalui ER–Golgi dan menuju membran
-  • Viral genome + protein assembled
-  • Virion budding
-  • NA memotong sialic acid → release virion baru
-- [Diagnosis Influenza] Sebutkan hal-hal penting tentang Poin diagnosis pada Diagnosis Influenza (Virus Respirasi (Influenza, Corona, RSV)). :: • Diagnosis dapat bersifat klinis
-  • Metode molekuler RT-PCR adalah metode pilihan untuk konfirmasi dan typing/strain differentiation
-  • Spesimen saluran napas: nasopharyngeal/throat swab; pada pneumonia berat dapat digunakan aspirat trakea/BAL
-  • Kultur dapat menunjukkan hemadsorption/hemagglutination sebelum cytopathic effect, tetapi sifatnya tidak spesifik
-- [Coronavirus Manusia Musiman vs Zoonotik] Sebutkan perbedaan utama pada Coronavirus Manusia Musiman vs Zoonotik. :: • HCoV manusia musiman seperti 229E, NL63, OC43, HKU1 → umumnya common cold/infeksi lokal
-  • SARS-CoV, MERS-CoV, dan SARS-CoV-2 → kelompok yang dapat menimbulkan severe respiratory disease
-  • Kelelawar adalah reservoir alami utama coronavirus zoonotik tersebut
-- [Target Antivirus Coronavirus — Konsep] Sebutkan target antivirus pada Target Antivirus Coronavirus — Konsep. :: • RNA-dependent RNA polymerase/RdRp sebagai target antivirus
-  • Contoh historis: remdesivir/favipiravir
-  • Karena coronavirus adalah RNA virus, opsi yang menyebut target “plasmid DNA” merupakan jebakan yang tidak sesuai
-- [Hemagglutinin (HA)] Apa poin high-yield (pearl) tentang Hemagglutinin (Virus Respirasi (Influenza, Corona, RSV))? :: HA = “Hold/Attach” → menempel ke sialic acid.
-- [Neuraminidase (NA)] Apa poin high-yield (pearl) tentang Neuraminidase (Virus Respirasi (Influenza, Corona, RSV))? :: NA = “New virion Away” → membantu pelepasan virion.
-- [M1, M2, NP, dan Polymerase] Apa jebakan yang sering muncul pada soal tentang M1, M2, NP, dan Polymerase? :: Influenza adalah salah satu virus RNA yang replikasinya memiliki tahap penting di NUCLEUS, bukan seluruhnya di sitoplasma.
-- [Babi sebagai “Mixing Vessel”] Apa poin high-yield (pearl) tentang Babi sebagai “Mixing Vessel”? :: Babi = mixing vessel karena mendukung kedua pola receptor sialic acid dan memungkinkan reassortment.
-- [Reseptor Sialic Acid] Apa jebakan yang sering muncul pada soal tentang Reseptor Sialic Acid? :: CCR5, CXCR4, dan CD4 adalah konsep HIV, BUKAN receptor influenza.
-- [Replication Cycle Influenza] Apa jebakan yang sering muncul pada soal tentang Replication Cycle Influenza? :: Influenza = RNA virus tetapi memiliki fase nuclear replication.
-- [Reseptor Coronavirus — High-Yield] Apa jebakan yang sering muncul pada soal tentang Reseptor Coronavirus — High-Yield? :: ACE2 = receptor. TMPRSS2 = protease host, bukan receptor.
-- [RSV — Pathogenesis] Apa poin high-yield (pearl) tentang RSV — Pathogenesis? :: Bayi + wheezing + multinucleated giant cells = RSV sampai terbukti sebaliknya.
+- [Influenza] Apa beda antigenic drift dengan antigenic shift? :: Drift mutasi kecil; shift reassortment besar.
+- [Influenza] Perubahan antigen apa yang dapat menimbulkan pandemi influenza? :: Antigenic shift.
+- [Influenza] Apa fungsi hemaglutinin pada virus influenza tersebut? :: Perlekatan dan masuk sel.
+- [Influenza] Apa fungsi neuraminidase pada virus influenza tersebut? :: Melepaskan virion dari asam sialat.
+- [Influenza] Mengapa anak dengan influenza tidak diberi aspirin? :: Risiko sindrom Reye.
+- [Virus lain] Reseptor apa yang dipakai SARS-CoV-2 untuk masuk? :: ACE2.
+- [Virus lain] Protein RSV apa yang menjadi sasaran antibodi pencegahan? :: Protein F (fusi).
+- [Virus lain] Siapa kelompok berisiko tinggi terkena RSV yang berat? :: Bayi prematur.
+- [Penyakit dengan ruam] Apa tanda enantem yang khas pada penyakit campak? :: Bercak Koplik di mukosa bukal.
+- [Penyakit dengan ruam] Kelenjar mana yang khas membesar pada penyakit rubella? :: Postaurikular.
+- [Penyakit dengan ruam] Vaksin apa yang mencegah campak dan rubella bersamaan? :: Vaksin MR/MMR.
+- [Penyakit dengan ruam] Bagaimana pola ruam khas pada herpes zoster itu? :: Vesikel unilateral mengikuti dermatom.

@@ -385,6 +385,10 @@ D. Pasien dengan parasit ekstraseluler dalam darah/limfe dan gangguan tidur: -> 
 
 - Demam lama + massive splenomegaly + pancytopenia -> visceral leishmaniasis.
 
+```visual
+{"jenis":"banding","judul":"Tiga hemoflagelata","panel":[{"judul":"T. brucei","nilai":["Lalat tsetse","Penyakit tidur","Trypomastigot di darah"],"nada":"info"},{"judul":"T. cruzi","nilai":["Kutu triatoma","Chagas","Amastigot di otot jantung"],"nada":"warn"},{"judul":"Leishmania","nilai":["Lalat pasir","Kulit, mukosa, atau visera","Amastigot di makrofag"],"nada":"bad"}],"baris":["Vektor","Penyakit","Bentuk di jaringan"]}
+```
+
 ## High-Yield Exam Pearls - Trypanosoma & Leishmania {highyield}
 
 1. Semua African trypanosomes pada mammalian host berada ekstraseluler.
@@ -409,37 +413,19 @@ Trypanosoma brucei ditularkan tsetse fly dan hidup sebagai trypomastigote ekstra
 
 ## Flashcard {kartu}
 
-- [Konsep Besar Hemoflagellata] Apa yang dimaksud dengan Peta cepat pada Trypanosoma & Leishmania? :: - Trypanosoma brucei: tsetse fly (Glossina) -> trypomastigote ekstraseluler -> African sleeping sickness.
-- [Konsep Besar Hemoflagellata] Apa yang dimaksud dengan Trypanosoma cruzi pada Trypanosoma & Leishmania? :: Triatomine/kissing bug -> trypomastigote dalam darah + amastigote intraseluler jaringan -> Chagas disease.
-- [Bentuk Morfologi Utama] Apa yang dimaksud dengan Promastigote pada Bentuk Morfologi Utama? :: Memanjang, kinetoplast di anterior, satu flagelum bebas, tanpa undulating membrane.
-- [Bentuk Morfologi Utama] Apa yang dimaksud dengan Epimastigote pada Bentuk Morfologi Utama? :: Kinetoplast berada anterior terhadap nukleus; undulating membrane pendek.
-- [Bentuk Morfologi Utama] Apa yang dimaksud dengan Trypomastigote pada Bentuk Morfologi Utama? :: Kinetoplast posterior terhadap nukleus; undulating membrane nyata dan flagelum memanjang.
-- [Bentuk Morfologi Utama] Apa yang dimaksud dengan Leishmania pada Bentuk Morfologi Utama? :: Amastigote intraseluler di makrofag.
-- [Siklus Hidup T. brucei] Jelaskan Poin paling penting dalam konteks Siklus Hidup T. brucei. :: Seluruh bentuk T. brucei pada mammalian host adalah ekstraseluler; tidak ada fase amastigote jaringan seperti T. cruzi.
-- [Dua Stadium Human African Trypanosomiasis] Jelaskan Stadium 2 - meningoencephalitic dalam konteks Dua Stadium Human African Trypanosomiasis. :: Parasit melewati blood-brain barrier dan melibatkan CNS, menyebabkan perubahan perilaku, gangguan konsentrasi, tremor, gangguan neurologis, dan perubahan pola tidur yang akhirnya memberi nama "sleeping sickness".
-- [Chagas Kronik] Jelaskan Pattern ujian klasik dalam konteks Chagas Kronik (Trypanosoma & Leishmania). :: Pasien dari Amerika Latin + sinkop/aritmia atau dilated cardiomyopathy + riwayat kissing bug -> pikirkan T. cruzi.
-- [Diagnosis Chagas] Apa yang dimaksud dengan Fase akut pada Diagnosis Chagas (Trypanosoma & Leishmania)? :: - direct microscopy dapat menemukan bloodstream trypomastigotes
-- [Diagnosis Chagas] Apa yang dimaksud dengan Fase kronik pada Diagnosis Chagas (Trypanosoma & Leishmania)? :: Parasitemia rendah sehingga mikroskop sering negatif. Diagnosis terutama menggunakan serologi, dan umumnya memerlukan dua pemeriksaan serologis dengan prinsip/antigen berbeda untuk konfirmasi.
-- [Leishmania - Konsep Dasar] Apa yang dimaksud dengan Old World pada Leishmania - Konsep Dasar? :: Terutama Phlebotomus.
-- [Cutaneous Leishmaniasis] Pada Cutaneous Leishmaniasis, apa ciri klasiknya (Trypanosoma & Leishmania)? :: - papule/nodule berkembang menjadi ulcer
-- [Mucocutaneous Leishmaniasis] Apa yang dimaksud dengan Pattern ujian pada Mucocutaneous Leishmaniasis (Trypanosoma & Leishmania)? :: Riwayat ulkus kulit di Amerika Latin kemudian destruksi naso-orofaring -> mucocutaneous leishmaniasis.
-- [Diagnosis Leishmaniasis] Apa yang dimaksud dengan Metode utama pada Diagnosis Leishmaniasis (Trypanosoma & Leishmania)? :: - mikroskopi jaringan/aspirat/biopsi untuk melihat amastigotes
-- [Diagnosis Leishmaniasis] Jelaskan Spesimen bergantung bentuk klinis dalam konteks Diagnosis Leishmaniasis (Trypanosoma & Leishmania). :: - cutaneous: scraping/aspirate/biopsy lesi
-- [Diagnosis Leishmaniasis] Apa yang dimaksud dengan visceral pada Diagnosis Leishmaniasis (Trypanosoma & Leishmania)? :: Bone marrow, splenic aspirate pada setting berpengalaman, atau jaringan reticuloendothelial lain.
-- [Perbandingan Cepat - T. brucei vs T. cruzi vs Leishmania] Pada Perbandingan Cepat - T. brucei vs T. cruzi vs Leishmania, apa transmisinya? :: Diinokulasikan saat gigitan.
-- [Perbandingan Cepat - T. brucei vs T. cruzi vs Leishmania] Pada Perbandingan Cepat - T. brucei vs T. cruzi vs Leishmania, apa bentuk manusianya? :: Trypomastigote ekstraseluler.
-- [Perbandingan Cepat - T. brucei vs T. cruzi vs Leishmania] Apa yang dimaksud dengan Penyakit pada Perbandingan Cepat - T. brucei vs T. cruzi vs Leishmania? :: African sleeping sickness.
-- [Perbandingan Cepat - T. brucei vs T. cruzi vs Leishmania] Jelaskan Leishmania pada Perbandingan Cepat - T. brucei vs T. cruzi vs Leishmania (Trypanosoma & Leishmania). :: - Vector: female sandfly.
-- [Trypanosoma & Leishmania] Apa yang dimaksud dengan Winterbottom sign pada Trypanosoma & Leishmania? :: Posterior cervical lymphadenopathy
-- [Trypanosoma & Leishmania] Apa yang dimaksud dengan Stadium 2 HAT pada Trypanosoma & Leishmania? :: CNS involvement; terapi harus menembus BBB
-- [Trypanosoma & Leishmania] Apa yang dimaksud dengan Romana sign pada Trypanosoma & Leishmania? :: Unilateral periorbital edema pada acute Chagas
-- [Trypanosoma & Leishmania] Apa yang dimaksud dengan Chronic Chagas pada Trypanosoma & Leishmania? :: Cardiomyopathy + megaesophagus/megacolon
-- [Trypanosoma & Leishmania] Apa yang perlu diketahui tentang Leishmania pada Trypanosoma & Leishmania? :: Promastigote pada sandfly, amastigote pada macrophage manusia
-- [Trypanosoma & Leishmania] Apa yang perlu diketahui tentang Mucocutaneous pada Trypanosoma & Leishmania? :: Destruksi mukosa, klasik New World/Viannia
-- [Trypanosoma & Leishmania] Apa yang perlu diketahui tentang Visceral leishmaniasis pada Trypanosoma & Leishmania? :: Fever + weight loss + massive splenomegaly + pancytopenia
-- [Trypanosoma & Leishmania] Apa yang dimaksud dengan Leishman-Donovan bodies pada Trypanosoma & Leishmania? :: Amastigotes dalam macrophage
-- [Trypanosoma & Leishmania] Apa yang perlu diketahui tentang Vector triad wajib hafal pada Trypanosoma & Leishmania? :: Glossina - T. brucei; triatomine - T. cruzi; sandfly - Leishmania
-- [Konsep Besar Hemoflagellata] Apa poin high-yield (pearl) tentang Trypanosoma & Leishmania? :: Kalau vignette menanyakan "kinetoplast + undulating membrane + flagellum", pikirkan hemoflagellata.
-- [Antigenic Variation] Apa poin high-yield (pearl) tentang Antigenic Variation (Trypanosoma & Leishmania)? :: Demam yang naik-turun berulang pada sleeping sickness berhubungan dengan antigenic variation VSG.
-- [Leishmania - Konsep Dasar] Bagaimana cara mengingat Leishmania - Konsep Dasar? :: "PROMA in fly, AMA in macrophage."
-- [Morfologi Leishmania Amastigote] Apa poin high-yield (pearl) tentang Morfologi Leishmania Amastigote? :: "macrophage penuh badan kecil dengan nucleus + kinetoplast" sangat mengarah ke Leishmania.
+- [Trypanosoma] Vektor apa yang menularkan penyakit tidur Afrika? :: Lalat tsetse (Glossina).
+- [Trypanosoma] Mengapa parasitemia Trypanosoma brucei muncul bergelombang itu? :: Variasi antigen glikoprotein permukaan (VSG).
+- [Trypanosoma] Apa arti tanda Winterbottom pada penyakit tidur? :: Pembesaran kelenjar servikal posterior.
+- [Trypanosoma] Apa beda klinis gambiense dengan rhodesiense itu? :: Gambiense kronis; rhodesiense akut.
+- [Trypanosoma] Bagaimana Trypanosoma cruzi ditularkan kepada manusia itu? :: Feses kissing bug masuk luka atau mukosa.
+- [Trypanosoma] Apa tanda Romana pada penyakit Chagas akut? :: Edema periorbital satu sisi.
+- [Trypanosoma] Sebutkan komplikasi kronis penyakit Chagas yang khas. :: Kardiomiopati, megaesofagus, megakolon.
+- [Leishmania] Vektor apa yang menularkan Leishmania kepada manusia? :: Lalat pasir (sandfly).
+- [Leishmania] Apa bentuk Leishmania di dalam makrofag manusia? :: Amastigot.
+- [Leishmania] Apa bentuk Leishmania di dalam tubuh vektor? :: Promastigot.
+- [Leishmania] Spesies apa penyebab utama leishmaniasis viseral (kala-azar)? :: Leishmania donovani.
+- [Leishmania] Sebutkan gambaran klinis khas pada penyakit kala-azar. :: Demam, kurus, splenomegali besar, pansitopenia.
+- [Leishmania] Apa ciri ulkus pada leishmaniasis kutan itu? :: Ulkus dengan tepi meninggi.
+- [Leishmania] Apa kerusakan khas pada leishmaniasis mukokutan itu? :: Destruksi mukosa hidung dan orofaring.
+- [Perbandingan] Struktur apa yang menyatukan Trypanosoma dan Leishmania? :: Keduanya hemoflagelata dengan kinetoplas.
+- [Perbandingan] Di mana posisi kinetoplas pada bentuk trypomastigot? :: Posterior terhadap inti.

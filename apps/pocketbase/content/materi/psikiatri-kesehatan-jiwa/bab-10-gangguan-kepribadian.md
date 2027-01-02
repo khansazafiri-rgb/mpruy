@@ -14,21 +14,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - Menjelaskan peran utama psychotherapy serta keterbatasan pharmacotherapy.
 - Mengenali red flags, exam traps, dan prinsip komunikasi klinis yang tidak stigmatis.
 
-## High-Yield Core — Personality Disorder ≠ “Kepribadian yang Tidak Disukai” {highyield}
-
-Personality adalah pola relatif stabil dalam cara seseorang memahami diri, berhubungan dengan orang lain, merasakan emosi, dan bertindak. Personality disorder (PD) bukan sekadar sifat yang “sulit”, “keras”, introvert, perfeksionis, atau emosional.
-
-Diagnosis memerlukan pola yang:
-
-- menetap dan relatif konsisten dari waktu ke waktu,
-- muncul di berbagai konteks, bukan hanya satu situasi,
-- menyebabkan gangguan bermakna pada fungsi diri dan/atau interpersonal,
-- menimbulkan distress atau impairment yang relevan,
-- tidak lebih baik dijelaskan oleh episode mood, psychosis, substance use, kondisi neurologis/medis, atau konteks perkembangan dan budaya.
-
-> [!klinis] Clinical pearl
-> Pikirkan “trait-like and pervasive”, bukan “state-like and episodic”.
-
 ## ICD-11: Model Dimensional, Bukan Daftar 10 Label sebagai Titik Awal
 
 ICD-11 mengubah pendekatan gangguan kepribadian secara fundamental. Fokus pertama bukan “tipe mana?”, tetapi:
@@ -111,6 +96,10 @@ Kerangka klasik DSM mengelompokkan 10 personality disorders menjadi:
 
 > [!highyield] Exam pearl
 > Cluster membantu mengingat prototipe, tetapi pasien nyata sering memiliki overlap dan mixed traits. ICD-11 sengaja beralih ke severity + trait dimensions karena categorical overlap tinggi.
+
+```visual
+{"jenis":"hierarki","judul":"Kluster kepribadian DSM","akar":{"t":"Gangguan kepribadian","d":"pembagian untuk belajar","anak":[{"t":"Kluster A","d":"aneh atau eksentrik","nada":"info","anak":[{"t":"Paranoid, skizoid, skizotipal"}]},{"t":"Kluster B","d":"dramatis atau impulsif","nada":"bad","anak":[{"t":"Antisosial, ambang, histrionik, narsistik"}]},{"t":"Kluster C","d":"cemas","nada":"warn","anak":[{"t":"Menghindar, dependen, obsesif kompulsif"}]}]}}
+```
 
 ## Paranoid Personality Pattern
 
@@ -210,6 +199,10 @@ Bipolar:
 - durasi episode mengikuti kriteria mood disorder.
 
 Keduanya dapat coexist. Jangan mendiagnosis bipolar hanya karena “mood berubah-ubah”.
+
+```visual
+{"jenis":"banding","judul":"Ambang atau bipolar","panel":[{"judul":"Ambang","nilai":["Jam sampai hari","Sering dipicu hubungan"],"nada":"warn"},{"judul":"Bipolar","nilai":["Berhari-hari sampai minggu","Bisa tanpa pemicu"],"nada":"info"}],"baris":["Lama perubahan suasana hati","Pemicu"]}
+```
 
 ## Borderline vs PTSD/CPTSD
 
@@ -544,88 +537,28 @@ Ya → Apakah ada impairment pada self dan/atau interpersonal functioning? → T
 
 Personality disorder adalah pola enduring, pervasive, dan maladaptive yang mengganggu fungsi diri dan interpersonal. ICD-11 menggunakan model dimensional: tentukan severity, lalu trait qualifiers Negative affectivity, Detachment, Dissociality, Disinhibition, dan Anankastia; borderline pattern dapat ditambahkan. Cluster A/B/C tetap berguna sebagai mnemonic DSM, tetapi bukan kerangka utama ICD-11. BPD harus dibedakan dari bipolar berdasarkan pola longitudinal dan adanya discrete mood episodes. OCPD bukan OCD. Psychotherapy adalah terapi utama; medication tidak menargetkan core personality pathology dan bila digunakan sebaiknya specific, time-limited, serta adjunctive. Selalu nilai suicide, self-harm, substance use, dan aggression risk tanpa stigma.
 
+## High-Yield Core — Personality Disorder ≠ “Kepribadian yang Tidak Disukai” {highyield}
+
+Personality adalah pola relatif stabil dalam cara seseorang memahami diri, berhubungan dengan orang lain, merasakan emosi, dan bertindak. Personality disorder (PD) bukan sekadar sifat yang “sulit”, “keras”, introvert, perfeksionis, atau emosional.
+
+Diagnosis memerlukan pola yang:
+
+- menetap dan relatif konsisten dari waktu ke waktu,
+- muncul di berbagai konteks, bukan hanya satu situasi,
+- menyebabkan gangguan bermakna pada fungsi diri dan/atau interpersonal,
+- menimbulkan distress atau impairment yang relevan,
+- tidak lebih baik dijelaskan oleh episode mood, psychosis, substance use, kondisi neurologis/medis, atau konteks perkembangan dan budaya.
+
+> [!klinis] Clinical pearl
+> Pikirkan “trait-like and pervasive”, bukan “state-like and episodic”.
+
 ## Flashcard {kartu}
 
-- [DSM Cluster A, B, C — Masih Berguna untuk Belajar, Bukan Model Utama ICD-11] Jelaskan Cluster A — odd/eccentric pada DSM Cluster A, B, C — Masih Berguna untuk Belajar, Bukan Model Utama ICD-11 (Gangguan Kepribadian). :: Paranoid, schizoid, schizotypal.
-- [DSM Cluster A, B, C — Masih Berguna untuk Belajar, Bukan Model Utama ICD-11] Jelaskan Cluster B — dramatic/emotional/erratic pada DSM Cluster A, B, C — Masih Berguna untuk Belajar, Bukan Model Utama ICD-11 (Gangguan Kepribadian). :: Antisocial, borderline, histrionic, narcissistic.
-- [DSM Cluster A, B, C — Masih Berguna untuk Belajar, Bukan Model Utama ICD-11] Jelaskan Cluster C — anxious/fearful pada DSM Cluster A, B, C — Masih Berguna untuk Belajar, Bukan Model Utama ICD-11 (Gangguan Kepribadian). :: Avoidant, dependent, obsessive-compulsive personality disorder.
-- [Differential Diagnosis Utama] Jelaskan Rule of thumb dalam konteks Differential Diagnosis Utama. :: Personality disorder = enduring pattern across time/context.
-- [Gangguan Kepribadian] Apa yang dimaksud dengan Personality pada Gangguan Kepribadian? :: Pola relatif stabil dalam cara seseorang memahami diri, berhubungan dengan orang lain, merasakan emosi, dan bertindak. Personality disorder (PD) bukan sekadar sifat yang “sulit”, “keras”, introvert, perfeksionis, atau emosional
-- [ICD-11: Model Dimensional, Bukan Daftar 10 Label sebagai Titik Awal] Sebutkan hal-hal penting tentang Derajat severity pada ICD-11: Model Dimensional, Bukan Daftar 10 Label sebagai Titik Awal (Gangguan Kepribadian). :: • Personality difficulty — terdapat karakteristik bermasalah tetapi belum mencapai threshold personality disorder
-  • Mild personality disorder
-  • Moderate personality disorder
-  • Severe personality disorder
-- [Self-Functioning dan Interpersonal Functioning] Sebutkan hal-hal penting tentang Self-functioning mencakup pada Self-Functioning dan Interpersonal Functioning (Gangguan Kepribadian). :: • Identity dan sense of self
-  • Self-worth
-  • Kemampuan memahami kekuatan dan keterbatasan diri
-  • Self-direction
-  • Kemampuan menetapkan dan mengejar tujuan yang realistis
-- [Self-Functioning dan Interpersonal Functioning] Sebutkan hal-hal penting tentang Interpersonal functioning pada Self-Functioning dan Interpersonal Functioning (Gangguan Kepribadian). :: • Kemampuan membentuk dan mempertahankan hubungan dekat yang saling memuaskan
-  • Memahami perspektif orang lain
-  • Empati
-  • Kemampuan mengelola konflik
-  • Kemampuan bekerja sama dan mempertahankan batas interpersonal
-- [Paranoid Personality Pattern] Sebutkan gambaran utama pada Paranoid Personality Pattern. :: • Pervasive distrust dan suspiciousness
-  • Motives orang lain sering ditafsirkan sebagai hostile atau harmful
-  • Reluctant to confide
-  • Mudah menangkap makna tersembunyi yang merendahkan/mengancam
-  • Menyimpan grudges
-  • Sensitif terhadap kritik
-  • Dapat mencurigai fidelity pasangan tanpa dasar cukup
-- [Schizotypal — Catatan Klasifikasi Penting] Sebutkan ciri prototipe pada Schizotypal — Catatan Klasifikasi Penting. :: • Interpersonal deficits
-  • Cognitive/perceptual distortions
-  • Odd beliefs atau magical thinking
-  • Unusual perceptual experiences
-  • Odd speech/behavior
-  • Suspiciousness
-  • Constricted/inappropriate affect
-- [Borderline Personality Disorder / Borderline Pattern — Deep Dive] Sebutkan hal-hal penting tentang Tema sentral pada Borderline Personality Disorder / Borderline Pattern — Deep Dive (Gangguan Kepribadian). :: • Instability
-  • Hypersensitivity terhadap rejection/abandonment
-  • Emotion dysregulation
-  • Unstable self-image
-  • Impulsivity
-  • Recurrent crisis
-  • Self-harm/suicidality pada sebagian pasien
-- [Borderline vs PTSD/CPTSD] Sebutkan hal-hal penting tentang Overlap pada Borderline vs PTSD/CPTSD (Gangguan Kepribadian). :: • Affect dysregulation
-  • Interpersonal difficulty
-  • Dissociation
-  • Self-harm
-  • Negative self-concept
-- [Histrionic Personality Pattern] Sebutkan gambaran klasik pada Histrionic Personality Pattern. :: • Excessive emotionality
-  • Strong need for attention
-  • Rapidly shifting atau shallow expression of emotion
-  • Impressionistic style of speech
-  • Theatricality
-  • May perceive relationships as more intimate than they are
-- [OCPD / Anankastic Pattern vs OCD] Sebutkan hal-hal penting tentang Obsessive-compulsive personality disorder (OCPD) pada OCPD / Anankastic Pattern vs OCD. :: • Perfectionism
-  • Preoccupation with order, rules, lists, schedules
-  • Excessive devotion to productivity
-  • Rigidity/stubbornness
-  • Difficulty delegating
-  • Control-oriented style
-- [Developmental, Cultural, dan Contextual Assessment] Sebutkan hal-hal penting tentang Assessment harus mempertimbangkan pada Developmental, Cultural, dan Contextual Assessment. :: • Developmental history
-  • Attachment dan family environment
-  • Trauma/adversity
-  • Neurodevelopmental conditions
-  • Cultural norms
-  • Social context
-  • Substance use
-  • Medical/neurological illness
-- [Pharmacotherapy — Bukan Terapi Inti Personality Pathology] Sebutkan hal-hal penting tentang APA guideline 2024 untuk BPD menekankan pada Pharmacotherapy — Bukan Terapi Inti Personality Pathology. :: • Sebelum memulai obat, tinjau comorbidities, treatment sebelumnya, dan current medications
-  • Psychotropic medication sebaiknya time-limited
-  • Menargetkan specific measurable symptom
-  • Bersifat adjunctive to psychotherapy
-  • Medication regimen perlu direview berkala
-- [Therapeutic Alliance dan Boundaries] Sebutkan prinsip penting pada Therapeutic Alliance dan Boundaries. :: • Validasi distress tanpa menguatkan maladaptive behavior
-  • Jelas dan konsisten tentang batas
-  • Hindari punitive responses
-  • Hindari splitting antar anggota tim dengan komunikasi tim yang baik
-  • Gunakan collaborative treatment plan
-  • Pertahankan continuity of care
-  • Bahas diagnosis secara person-centered dan non-stigmatizing
-- [High-Yield Core — Personality Disorder ≠ “Kepribadian yang Tidak Disukai”] Apa korelasi klinis dari High-Yield Core — Personality Disorder ≠ “Kepribadian yang Tidak Disukai”? :: Pikirkan “trait-like and pervasive”, bukan “state-like and episodic”.
-- [DSM Cluster A, B, C — Masih Berguna untuk Belajar, Bukan Model Utama ICD-11] Apa poin high-yield (pearl) tentang DSM Cluster A, B, C — Masih Berguna untuk Belajar, Bukan Model Utama ICD-11? :: Cluster membantu mengingat prototipe, tetapi pasien nyata sering memiliki overlap dan mixed traits. ICD-11 sengaja beralih ke severity + trait dimensions karena categorical overlap tinggi.
-- [Schizotypal — Catatan Klasifikasi Penting] Apa jebakan yang sering muncul pada soal tentang Schizotypal — Catatan Klasifikasi Penting? :: Jangan otomatis menganggap schizotypal selalu “personality disorder” bila soal secara eksplisit meminta klasifikasi ICD-11.
-- [Antisocial Personality Pattern] Apa korelasi klinis dari Antisocial Personality Pattern? :: Kriminalitas saja tidak sama dengan personality disorder; diagnosis memerlukan pola kepribadian dan dysfunction yang lebih luas.
-- [OCPD / Anankastic Pattern vs OCD] Apa poin high-yield (pearl) tentang OCPD / Anankastic Pattern vs OCD? :: OCPD = personality style/pattern. OCD = obsession-compulsion syndrome. Keduanya dapat coexist.
-- [DBT — Kenapa Sering Diuji] Apa poin high-yield (pearl) tentang DBT — Kenapa Sering Diuji? :: DBT bukan sekadar “mindfulness”. Ini adalah treatment program terstruktur dengan behavioral principles dan skills training.
+- [Klaster] Sebutkan gangguan kepribadian yang termasuk dalam klaster A. :: Paranoid, skizoid, skizotipal.
+- [Klaster] Sebutkan gangguan kepribadian yang termasuk dalam klaster B. :: Antisosial, ambang, histrionik, narsistik.
+- [Klaster] Sebutkan gangguan kepribadian yang termasuk dalam klaster C. :: Menghindar, dependen, obsesif-kompulsif.
+- [Ciri] Apa ciri khas pada gangguan kepribadian ambang (borderline)? :: Emosi dan relasi tak stabil, melukai diri.
+- [Ciri] Apa ciri khas pada gangguan kepribadian antisosial itu? :: Melanggar hak orang lain, tanpa rasa bersalah.
+- [Ciri] Apa beda kepribadian skizoid dengan yang menghindar? :: Skizoid tak ingin relasi; menghindar takut ditolak.
+- [Ciri] Apa terapi utama pada kebanyakan gangguan kepribadian? :: Psikoterapi.
+- [Ciri] Psikoterapi apa khusus untuk kepribadian jenis ambang? :: Dialectical behavior therapy (DBT).

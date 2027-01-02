@@ -33,6 +33,10 @@ Untuk klasifikasi epidemiologis dewasa, WHO memakai pure-tone average (PTA4) pad
 
 **Interpretasi penting**: dB HL yang lebih tinggi berarti intensitas minimum suara agar terdengar semakin besar, sehingga sensitivitas pendengaran semakin buruk. Skema WHO ini tidak boleh digunakan sendirian untuk menilai disabilitas fungsi komunikasi atau kelayakan alat bantu; kemampuan memahami percakapan di lingkungan bising juga penting. Sistem klasifikasi dari organisasi berbeda dapat memakai batas rentang lain—jangan mencampur dua skema saat menjawab soal.
 
+```visual
+{"jenis":"zona","judul":"Derajat gangguan dengar WHO","zona":[{"t":"Normal","butir":["Tidak ada atau hampir tidak ada masalah"],"sub":"di bawah 20 dB","bobot":4,"nada":"good"},{"t":"Ringan","butir":["Sulit di tempat bising"],"sub":"20–34 dB","bobot":3,"nada":"info"},{"t":"Sedang","butir":["Sulit percakapan biasa"],"sub":"35–49 dB","bobot":3,"nada":"warn"},{"t":"Berat ke atas","butir":["Butuh alat bantu; sangat berat mendekati tuli total"],"sub":"50 dB atau lebih","bobot":6,"nada":"bad"}]}
+```
+
 ## Etiologi Penting dan Petunjuk Klinis
 
 **Tuli konduktif**: serumen (otoskopi tampak sumbatan), OME (air-fluid level/tipe B), otitis media supuratif kronik (otorrhea melalui perforasi), otosklerosis (tuli konduktif progresif dengan otoskopi kerap normal), perforasi TM, dan diskontinuitas rantai osikula setelah trauma.
@@ -76,6 +80,10 @@ Contoh telinga KANAN:
 **CBT trap**: “Rinne positif” TIDAK otomatis berarti telinga normal. Pada SNHL unilateral yang sangat berat, Rinne false negative dapat terjadi karena suara BC didengar koklea sisi seberang (cross-hearing); konfirmasi dengan audiometri dan masking bila perlu.
 
 ![Ilustrasi pendukung: Tes Garpu Tala — Rinne dan Weber](https://lh3.googleusercontent.com/d/1AeP-NOlE9v-j4Ej4Ja6USkkIXZrZ6lqj)
+
+```visual
+{"jenis":"pohon","judul":"Membaca tes garpu tala","simpul":{"w":{"tanya":"Weber lateralisasi ke telinga yang sakit atau sehat?","opsi":[{"t":"Sakit","ke":"a"},{"t":"Sehat","ke":"b"}]},"a":{"tanya":"Rinne telinga sakit?","opsi":[{"t":"Negatif (tulang lebih keras)","ke":"k"},{"t":"Positif","ke":"c"}]},"b":{"tanya":"Rinne telinga sakit?","opsi":[{"t":"Positif","ke":"s"},{"t":"Negatif","ke":"c"}]},"k":{"hasil":"Konduktif","nada":"info"},"s":{"hasil":"Sensorineural","nada":"warn"},"c":{"hasil":"Hasil tidak selaras, lakukan audiometri","nada":"neu"}},"labelHasil":"Jenis tuli","mulai":"w"}
+```
 
 ## Pure-Tone Audiometry (PTA) dan Interpretasi Audiogram
 
@@ -136,6 +144,9 @@ Kecurigaan keterlambatan bicara, respons terhadap nama buruk, atau nilai akademi
 Kortikosteroid sistemik dapat ditawarkan sebagai terapi awal dalam 2 minggu pertama setelah onset dengan mempertimbangkan risiko-manfaat dan kontraindikasi. Intratympanic corticosteroid salvage perlu ditawarkan/direferensikan jika pemulihan belum lengkap pada 2–6 minggu. HBOT dapat dipertimbangkan bersama steroid pada kondisi dan jendela waktu tertentu, bukan terapi wajib. Antiviral, trombolitik, vasodilator, dan vasoactive agents tidak direkomendasikan rutin.
 
 Lakukan follow-up audiometri setelah terapi dan dalam 6 bulan. Penting: jangan menunggu 14 hari untuk merujuk; 14 hari adalah batas anjuran konfirmasi audiometri, bukan izin untuk menunda penanganan.
+
+> [!warning] Tuli mendadak
+> - Penurunan dengar mendadak adalah kegawatan: rujuk hari itu untuk audiometri dan steroid
 
 ## Penyakit Spesifik yang Sering Ditanyakan pada CBT
 
@@ -211,46 +222,11 @@ Habilitasi/rehabilitasi meliputi latihan komunikasi, terapi bicara dan bahasa se
 
 ## Flashcard {kartu}
 
-- [Klasifikasi Berdasarkan Lokasi Lesi] Pada Klasifikasi Berdasarkan Lokasi Lesi, apa klasifikasi lainnya? :: Unilateral/bilateral; simetris/asimetris; kongenital/didapat; mendadak/progresif/fluktuatif; dan permanen/sementara. Klasifikasi ini menentukan pemeriksaan lanjutan dan urgensi rujukan.
-- [Derajat Gangguan Pendengaran — WHO 2021] Apa yang dimaksud dengan Mild pada Derajat Gangguan Pendengaran — WHO 2021? :: 20 sampai <35 dB HL.
-- [Derajat Gangguan Pendengaran — WHO 2021] Apa yang dimaksud dengan Moderately severe pada Derajat Gangguan Pendengaran — WHO 2021? :: 50 sampai <65 dB HL.
-- [Derajat Gangguan Pendengaran — WHO 2021] Apa yang dimaksud dengan Severe pada Derajat Gangguan Pendengaran — WHO 2021? :: 65 sampai <80 dB HL.
-- [Etiologi Penting dan Petunjuk Klinis] Apa yang dimaksud dengan Tuli konduktif pada Etiologi Penting dan Petunjuk Klinis? :: Serumen (otoskopi tampak sumbatan), OME (air-fluid level/tipe B), otitis media supuratif kronik (otorrhea melalui perforasi), otosklerosis (tuli konduktif progresif dengan otoskopi kerap normal), perforasi TM, dan diskontinuitas rantai osikula setelah trauma.
-- [Etiologi Penting dan Petunjuk Klinis] Jelaskan Presbikusis (age-related hearing loss) dalam konteks Etiologi Penting dan Petunjuk Klinis. :: Biasanya bilateral, perlahan, relatif simetris, sering dominan frekuensi tinggi; pasien sulit memahami percakapan ketika ada bising.
-- [Etiologi Penting dan Petunjuk Klinis] Apa yang dimaksud dengan Ototoksisitas pada Etiologi Penting dan Petunjuk Klinis? :: Misalnya aminoglikosida, cisplatin, dan obat tertentu lainnya. Pantau sesuai risiko, dosis kumulatif, fungsi ginjal, dan indikasi terapi; jangan menghentikan obat penting tanpa penilaian klinis.
-- [Etiologi Penting dan Petunjuk Klinis] Pada Etiologi Penting dan Petunjuk Klinis, apa penyebab kongenital/genetiknya? :: Dapat berupa nonsindromik atau sindromik; riwayat keluarga negatif tidak menyingkirkan etiologi genetik.
-- [Etiologi Penting dan Petunjuk Klinis] Apa yang dimaksud dengan Vestibular schwannoma pada Etiologi Penting dan Petunjuk Klinis? :: Progressive asymmetric SNHL, tinnitus unilateral, kadang imbalance; pertimbangkan evaluasi retrokochlear bila asimetri menetap dan tidak terjelaskan.
-- [Etiologi Penting dan Petunjuk Klinis] Jelaskan Sudden sensorineural hearing loss dalam konteks Etiologi Penting dan Petunjuk Klinis. :: Onset akut dalam ≤72 jam, sering unilateral, dapat disertai tinnitus/fullness; merupakan prioritas rujukan.
-- [Anamnesis, Pemeriksaan Awal, dan Red Flags] Apa yang dimaksud dengan Otoskopi pada Anamnesis, Pemeriksaan Awal, dan Red Flags? :: Nilai serumen, edema EAC, status membran timpani, perforasi, efusi, retraksi, dan tanda kolesteatoma. Pemeriksaan umum dapat mencakup saraf kranialis, nistagmus, dan status neurologis bila ada gejala yang mencurigakan.
-- [Anamnesis, Pemeriksaan Awal, dan Red Flags] Jelaskan Red flags pada Anamnesis, Pemeriksaan Awal, dan Red Flags (Gangguan Pendengaran & Tuli). :: Sudden hearing loss; tuli unilateral/asimetris yang tidak jelas; SNHL disertai defisit neurologis, diplopia, ataksia, facial weakness; otorrhea/otalgia berat pada imunokompromais; trauma kepala; hearing loss pada bayi/anak dengan keterlambatan bicara.
-- [Tes Garpu Tala — Rinne dan Weber] Jelaskan Weber pada Tes Garpu Tala — Rinne dan Weber (Gangguan Pendengaran & Tuli). :: Letakkan garpu tala bergetar di garis tengah dahi/vertex. Normal atau tuli simetris dapat terdengar di tengah. Pada CHL unilateral, bunyi melateralisasi ke telinga yang mengalami gangguan konduktif. Pada SNHL unilateral, bunyi melateralisasi ke telinga yang pendengarannya lebih baik.
-- [Pure-Tone Audiometry (PTA) dan Interpretasi Audiogram] Apa yang dimaksud dengan SNHL pada Pure-Tone Audiometry (PTA) dan Interpretasi Audiogram? :: AC dan BC turun bersama tanpa ABG bermakna.
-- [Pure-Tone Audiometry (PTA) dan Interpretasi Audiogram] Apa yang dimaksud dengan Mixed pada Pure-Tone Audiometry (PTA) dan Interpretasi Audiogram? :: BC memburuk, dan AC lebih buruk daripada BC → SNHL + ABG.
-- [Pure-Tone Audiometry (PTA) dan Interpretasi Audiogram] Apa yang dimaksud dengan Pajanan bising pada Pure-Tone Audiometry (PTA) dan Interpretasi Audiogram? :: Notch 3–6 kHz bisa tampak, terutama sekitar 4 kHz.
-- [Pure-Tone Audiometry (PTA) dan Interpretasi Audiogram] Apa yang dimaksud dengan Otosklerosis pada Pure-Tone Audiometry (PTA) dan Interpretasi Audiogram? :: CHL progresif, kadang Carhart notch sekitar 2 kHz pada BC; temuan ini tidak patognomonik.
-- [Pemeriksaan Lain: Timpanometri, OAE, dan ABR] Pada Pemeriksaan Lain: Timpanometri, OAE, dan ABR, apa tipe Asnya? :: Compliance berkurang/stiff; dapat terkait otosklerosis atau timpanosklerosis.
-- [Pemeriksaan Lain: Timpanometri, OAE, dan ABR] Pada Pemeriksaan Lain: Timpanometri, OAE, dan ABR, apa tipe Adnya? :: Compliance sangat tinggi; pikirkan hipermobilitas TM atau diskontinuitas osikular.
-- [Pemeriksaan Lain: Timpanometri, OAE, dan ABR] Pada Pemeriksaan Lain: Timpanometri, OAE, dan ABR, apa tipe Cnya? :: Puncak pada tekanan negatif; mendukung disfungsi tuba Eustachius, tetapi tidak sama dengan diagnosis AOM.
-- [Sudden Sensorineural Hearing Loss (SSNHL) — Emergency] Jelaskan Definisi klasik idiopathic SSNHL dalam konteks Sudden Sensorineural Hearing Loss (SSNHL) — Emergency. :: Penurunan ambang ≥30 dB pada sedikitnya tiga frekuensi berurutan dalam ≤72 jam. Namun pasien dengan kecurigaan klinis tidak boleh ditunda rujukannya hanya karena hasil audiogram belum tersedia atau belum diketahui memenuhi kriteria klasik.
-- [Penyakit Spesifik yang Sering Ditanyakan pada CBT] Apa yang dimaksud dengan Presbikusis pada Penyakit Spesifik yang Sering Ditanyakan pada CBT? :: Penurunan pendengaran usia lanjut yang umumnya bilateral simetris, lambat, high-frequency dominant; keluhan khas sulit mengerti percakapan dalam kebisingan. Audiometri dan komunikasi fungsional harus dinilai.
-- [Penyakit Spesifik yang Sering Ditanyakan pada CBT] Jelaskan Noise-induced hearing loss dalam konteks Penyakit Spesifik yang Sering Ditanyakan pada CBT. :: Pencegahan dengan kontrol pajanan bising dan hearing protection. Gambaran notch 4 kHz mendukung, tetapi bukan bukti tunggal etiologi.
-- [Penyakit Spesifik yang Sering Ditanyakan pada CBT] Apa yang dimaksud dengan Menière pada Penyakit Spesifik yang Sering Ditanyakan pada CBT? :: Episode vertigo spontan berulang, tinnitus/fullness, dan fluktuasi SNHL; jangan mendiagnosis dari tinnitus saja.
-- [Penyakit Spesifik yang Sering Ditanyakan pada CBT] Jelaskan Auditory neuropathy spectrum disorder dalam konteks Penyakit Spesifik yang Sering Ditanyakan pada CBT. :: Gangguan transmisi neural; OAE dapat tetap terdeteksi sedangkan ABR abnormal. Pola diagnostik butuh pemeriksaan spesialis.
-- [Tatalaksana, Pencegahan, dan Rehabilitasi] Apa pencegahannya pada Tatalaksana, Pencegahan, dan Rehabilitasi (Gangguan Pendengaran & Tuli)? :: Imunisasi sesuai program, pengobatan penyakit telinga, perlindungan dari bising, pemantauan pajanan obat ototoksik, serta akses skrining dan rehabilitasi yang berkelanjutan.
-- [Gangguan Pendengaran & Tuli] Apa yang dimaksud dengan Tuli konduktif pada Gangguan Pendengaran & Tuli? :: Masalah telinga luar/tengah; audiometri AC lebih buruk daripada BC → ABG
-- [Gangguan Pendengaran & Tuli] Apa yang dimaksud dengan Tuli sensorineural pada Gangguan Pendengaran & Tuli? :: Masalah koklea/neural; AC dan BC memburuk bersama, biasanya tanpa ABG
-- [Gangguan Pendengaran & Tuli] Apa yang dimaksud dengan Tuli mixed pada Gangguan Pendengaran & Tuli? :: BC abnormal + AC lebih buruk → ABG masih ada
-- [Gangguan Pendengaran & Tuli] Apa jawaban atau kesimpulan untuk petunjuk berikut: Rinne negatif: BC ≥ AC pada Gangguan Pendengaran & Tuli? :: Mendukung CHL; waspada false negative pada unilateral profound SNHL
-- [Gangguan Pendengaran & Tuli] Apa yang perlu diingat tentang Timpanometri C pada Gangguan Pendengaran & Tuli? :: Tekanan negatif/disfungsi tuba, bukan otomatis AOM
-- [Gangguan Pendengaran & Tuli] Apa yang dimaksud dengan Newborn hearing screening JCIH pada Gangguan Pendengaran & Tuli? :: 1–3–6 (skrining–diagnosis–intervensi, dalam bulan)
-- [Gangguan Pendengaran & Tuli] Apa yang dimaksud dengan Otosklerosis pada Gangguan Pendengaran & Tuli? :: Stapes fixation + progressive CHL ± Carhart notch 2 kHz; notch tidak patognomonik
-- [Gangguan Pendengaran & Tuli] Apa yang dimaksud dengan Presbikusis pada Gangguan Pendengaran & Tuli? :: Progressive bilateral high-frequency SNHL yang sering mengganggu pemahaman bicara saat bising
-- [Gangguan Pendengaran & Tuli] Apa yang dimaksud dengan Noise-induced hearing loss pada Gangguan Pendengaran & Tuli? :: Notch sekitar 4 kHz dapat ditemukan
-- [Gangguan Pendengaran & Tuli] Apa yang dimaksud dengan SSNHL klasik pada Gangguan Pendengaran & Tuli? :: ≥30 dB pada ≥3 frekuensi berurutan dalam ≤72 jam; jangan menunggu audiogram untuk merujuk bila curiga
-- [Gangguan Pendengaran & Tuli] Apa jawaban atau kesimpulan untuk petunjuk berikut: Sudden unexplained hearing loss dalam 30 hari terakhir pada Gangguan Pendengaran & Tuli? :: Rujukan penilaian spesialis dalam 24 jam menurut NICE
-- [Gangguan Pendengaran & Tuli] Apa jawaban atau kesimpulan untuk petunjuk berikut: Tuli asimetris/tinnitus unilateral persisten pada Gangguan Pendengaran & Tuli? :: Pertimbangkan evaluasi retrokochlear
-- [Gangguan Pendengaran & Tuli] Apa jawaban atau kesimpulan untuk petunjuk berikut: Audiologi yang buruk meski hearing aid adekuat pada Gangguan Pendengaran & Tuli? :: Pertimbangkan evaluasi cochlear implant dan rehabilitasi
-- [Tes Garpu Tala — Rinne dan Weber] Sebutkan contoh telinga KANAN pada Tes Garpu Tala — Rinne dan Weber. :: • CHL kanan → Rinne kanan negatif; Weber ke kanan
-  • SNHL kanan → Rinne kanan biasanya tetap positif; Weber ke kiri
-  • Pendengaran normal simetris → Rinne bilateral positif; Weber di tengah
-- [Sudden Sensorineural Hearing Loss (SSNHL) — Emergency] Apa clue praktikum untuk Sudden Sensorineural Hearing Loss (SSNHL) — Emergency? :: Tuli mendadak biasanya unilateral, dapat terjadi saat bangun tidur, disertai tinnitus atau fullness tanpa nyeri/temuan otoskopi yang menjelaskan keluhan. Langkah pertama adalah membedakan SNHL vs conductive loss, termasuk pemeriksaan serumen/TM dan bedside Rinne–Weber bila tersedia.
+- [Jenis tuli] Di bagian mana kelainan pada tuli jenis konduktif? :: Telinga luar atau tengah.
+- [Jenis tuli] Di bagian mana kelainan pada tuli jenis sensorineural? :: Koklea atau saraf pendengaran.
+- [Jenis tuli] Bagaimana gambaran audiogram tuli konduktif pada seorang pasien? :: AC lebih buruk daripada BC (ada gap).
+- [Jenis tuli] Bagaimana gambaran audiogram tuli sensorineural pada seorang pasien? :: AC dan BC turun bersama tanpa gap.
+- [Garpu tala] Apa arti hasil tes Rinne negatif pada telinga? :: Hantaran tulang lebih baik; tuli konduktif.
+- [Garpu tala] Ke mana lateralisasi Weber pada tuli konduktif unilateral? :: Ke telinga yang sakit.
+- [Garpu tala] Ke mana lateralisasi Weber pada tuli sensorineural unilateral? :: Ke telinga yang sehat.
+- [Garpu tala] Pemeriksaan apa untuk menilai fungsi telinga bagian tengah? :: Timpanometri.

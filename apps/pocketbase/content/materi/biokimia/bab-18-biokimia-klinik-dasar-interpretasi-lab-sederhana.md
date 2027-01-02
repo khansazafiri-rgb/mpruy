@@ -37,13 +37,6 @@
 - Random plasma glucose ≥200 mg/dL (11,1 mmol/L) disertai gejala klasik hiperglikemia atau hyperglycemic crisis.
 - Bila tidak ada hiperglikemia yang jelas, hasil abnormal umumnya memerlukan konfirmasi dengan pemeriksaan kedua.
 
-## Prediabetes — High-Yield {highyield}
-
-- HbA1c 5,7–6,4%.
-- FPG 100–125 mg/dL.
-- 2-hour PG 140–199 mg/dL saat OGTT 75 g.
-- Jebakan soal: ketiga tes mengukur aspek glukosa yang berbeda sehingga tidak selalu memberikan klasifikasi identik pada pasien yang sama.
-
 ## HbA1c
 
 - HbA1c adalah hemoglobin yang mengalami glycation nonenzimatik akibat paparan glukosa.
@@ -188,12 +181,6 @@
 - Non-HDL cholesterol = total cholesterol − HDL-C; mencakup cholesterol pada semua partikel atherogenic yang mengandung ApoB.
 - ApoB merefleksikan jumlah partikel atherogenic lebih langsung, walaupun tidak selalu termasuk panel rutin dasar.
 
-## LDL-C Calculation — Jebakan {highyield}
-
-- Formula Friedewald klasik: LDL-C ≈ total cholesterol − HDL-C − triglyceride/5 dalam mg/dL.
-- Formula ini kurang akurat pada triglyceride sangat tinggi dan pada beberapa kondisi nonfasting.
-- Banyak laboratorium modern memakai metode/perhitungan lain, sehingga selalu lihat bagaimana LDL dilaporkan.
-
 ## Total Protein dan A/G Ratio
 
 - Total protein terutama terdiri dari albumin + globulins.
@@ -274,14 +261,6 @@ Anion gap = Na+ − (Cl− + HCO3−).
 - Normal-anion-gap metabolic acidosis sering disebut hyperchloremic acidosis dan dapat terjadi pada diarrhea atau renal tubular acidosis.
 - Albumin adalah unmeasured anion utama; hypoalbuminemia dapat menurunkan anion gap sehingga nilai “normal” dapat menyamarkan akumulasi asam.
 
-## Winter Formula — High-Yield {highyield}
-
-- Pada metabolic acidosis, expected respiratory compensation dapat diperkirakan:
-- expected pCO2 ≈ 1,5 × [HCO3−] + 8 ± 2.
-- pCO2 aktual lebih tinggi dari expected → ada tambahan respiratory acidosis.
-- pCO2 aktual lebih rendah dari expected → ada tambahan respiratory alkalosis.
-- Gunakan ini sebagai alat identifikasi mixed disorder, bukan sebagai pengganti interpretasi klinis.
-
 ## Lactate
 
 - Lactate terbentuk dari pyruvate melalui lactate dehydrogenase.
@@ -325,6 +304,35 @@ Anion gap = Na+ − (Cl− + HCO3−).
 - Anemia of inflammation: serum iron ↓ tetapi ferritin normal/↑ dan transferrin/TIBC cenderung ↓.
 - Hemochromatosis: transferrin saturation ↑ dan ferritin sering ↑.
 
+```visual
+{"jenis":"pasangan","judul":"Penanda laboratorium dan organnya","pasangan":[{"a":"ALT","b":"Sel hati"},{"a":"Kreatinin","b":"Fungsi filtrasi ginjal"},{"a":"Troponin","b":"Cedera otot jantung"},{"a":"Amilase dan lipase","b":"Pankreas"},{"a":"HbA1c","b":"Rata-rata gula darah 2–3 bulan"}]}
+```
+
+```visual
+{"jenis":"pohon","judul":"Bilirubin naik: jenis mana?","simpul":{"t":{"tanya":"Yang dominan naik?","opsi":[{"t":"Indirek","ke":"i"},{"t":"Direk","ke":"d"}]},"i":{"tanya":"Ada tanda hemolisis?","opsi":[{"t":"Ya","ke":"h"},{"t":"Tidak","ke":"g"}]},"d":{"tanya":"ALP dan GGT sangat tinggi?","opsi":[{"t":"Ya","ke":"o"},{"t":"Tidak","ke":"p"}]},"h":{"hasil":"Prahepatik: hemolisis","nada":"info"},"g":{"hasil":"Gangguan konjugasi, misalnya sindrom Gilbert","nada":"good"},"o":{"hasil":"Kolestasis atau sumbatan empedu","nada":"bad"},"p":{"hasil":"Kerusakan sel hati","alasan":"Lihat ALT dan AST","nada":"warn"}},"labelHasil":"Arah","mulai":"t"}
+```
+
+## Prediabetes — High-Yield {highyield}
+
+- HbA1c 5,7–6,4%.
+- FPG 100–125 mg/dL.
+- 2-hour PG 140–199 mg/dL saat OGTT 75 g.
+- Jebakan soal: ketiga tes mengukur aspek glukosa yang berbeda sehingga tidak selalu memberikan klasifikasi identik pada pasien yang sama.
+
+## LDL-C Calculation — Jebakan {highyield}
+
+- Formula Friedewald klasik: LDL-C ≈ total cholesterol − HDL-C − triglyceride/5 dalam mg/dL.
+- Formula ini kurang akurat pada triglyceride sangat tinggi dan pada beberapa kondisi nonfasting.
+- Banyak laboratorium modern memakai metode/perhitungan lain, sehingga selalu lihat bagaimana LDL dilaporkan.
+
+## Winter Formula — High-Yield {highyield}
+
+- Pada metabolic acidosis, expected respiratory compensation dapat diperkirakan:
+- expected pCO2 ≈ 1,5 × [HCO3−] + 8 ± 2.
+- pCO2 aktual lebih tinggi dari expected → ada tambahan respiratory acidosis.
+- pCO2 aktual lebih rendah dari expected → ada tambahan respiratory alkalosis.
+- Gunakan ini sebagai alat identifikasi mixed disorder, bukan sebagai pengganti interpretasi klinis.
+
 ## Pembacaan Lab secara Pola — Contoh High-Yield {highyield}
 
 - Glucose ↑ + HbA1c ↑ → chronic hyperglycemia lebih mungkin.
@@ -363,25 +371,11 @@ Anion gap = Na+ − (Cl− + HCO3−).
 
 ## Flashcard {kartu}
 
-- [Gambaran Besar] Apa yang dimaksud dengan Prinsip high-yield pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Tentukan dulu apakah hasil abnormal menunjukkan peningkatan produksi, penurunan eliminasi, kebocoran sel, gangguan sintesis, atau pergeseran distribusi cairan/elektrolit.
-- [Pola Lab Hepatocellular vs Cholestatic] Apa yang dimaksud dengan Hepatocellular pattern pada Pola Lab Hepatocellular vs Cholestatic? :: AST/ALT jauh lebih dominan dibanding ALP.
-- [Pola Lab Hepatocellular vs Cholestatic] Apa yang dimaksud dengan Cholestatic pattern pada Pola Lab Hepatocellular vs Cholestatic? :: ALP lebih dominan; bilirubin dapat meningkat, terutama bila aliran bile terganggu.
-- [Pola Lab Hepatocellular vs Cholestatic] Apa yang dimaksud dengan Mixed pattern pada Pola Lab Hepatocellular vs Cholestatic? :: AST/ALT dan ALP keduanya meningkat tanpa dominasi jelas.
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa yang perlu diketahui tentang Formula Friedewald klasik pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: LDL-C ≈ total cholesterol − HDL-C − triglyceride/5 dalam mg/dL
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa jawaban atau kesimpulan untuk petunjuk berikut: pCO2 aktual lebih tinggi dari expected pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Ada tambahan respiratory acidosis
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa jawaban atau kesimpulan untuk petunjuk berikut: pCO2 aktual lebih rendah dari expected pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Ada tambahan respiratory alkalosis
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Glucose ↑ + HbA1c ↑ pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Chronic hyperglycemia lebih mungkin
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Glucose ↑ + HbA1c normal/relatif rendah pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Pertimbangkan onset akut, stress hyperglycemia, atau masalah HbA1c
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Creatinine ↑ + eGFR ↓ pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Reduced filtration, tetapi tetap lihat baseline dan perubahan akut/kronik
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa yang perlu diingat tentang AST/ALT dominan ↑ pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Hepatocellular injury pattern
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa jawaban atau kesimpulan untuk petunjuk berikut: ALP + GGT dominan ↑ pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Cholestatic/hepatobiliary pattern
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Unconjugated bilirubin dominan ↑ pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Hemolysis atau impaired conjugation/uptake
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Conjugated bilirubin dominan ↑ pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Impaired excretion/cholestasis
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Albumin ↓ + PT/INR memanjang dalam konteks liver disease pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Synthetic dysfunction lebih mengkhawatirkan daripada aminotransferase tinggi saja
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa yang perlu diingat tentang Na−Cl−HCO3 pattern abnormal pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Pikirkan water balance dan acid–base, bukan hanya satu elektrolit
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa yang dimaksud dengan Troponin tinggi pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Myocardial injury, bukan otomatis MI
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa yang dimaksud dengan Glucose/HbA1c pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Acute vs chronic glycemia; diagnosis diabetes memakai kriteria standar
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa yang perlu diketahui tentang Kidney pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: Creatinine + eGFR + albuminuria dibaca bersama; creatinine dipengaruhi massa otot
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa yang perlu diketahui tentang Liver pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: AST/ALT = injury; ALP/GGT = cholestasis; albumin/PT-INR = synthetic function; bilirubin = production-conjugation-excretion
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa yang perlu diketahui tentang Lipid panel pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: LDL/non-HDL/ApoB menggambarkan atherogenic burden; TG dipengaruhi kondisi metabolik/postprandial
-- [Biokimia Klinik Dasar (Interpretasi Lab Sederhana)] Apa yang perlu diketahui tentang Acid–base pada Biokimia Klinik Dasar (Interpretasi Lab Sederhana)? :: HCO3− = metabolic, pCO2 = respiratory; gunakan anion gap dan compensation untuk mengenali mixed disorder
+- [Gula darah] Berapa rentang HbA1c pada keadaan prediabetes orang dewasa? :: 5,7–6,4%.
+- [Gula darah] Berapa rentang gula darah puasa pada keadaan prediabetes? :: 100–125 mg/dL.
+- [Gula darah] Berapa rentang glukosa dua jam TTGO pada prediabetes? :: 140–199 mg/dL.
+- [Gula darah] Berapa gram glukosa yang dipakai pada tes TTGO? :: 75 gram.
+- [Gula darah] Mengapa tiga tes glukosa bisa memberi hasil berbeda? :: Mengukur aspek glikemia yang berbeda.
+- [Interpretasi lain] Enzim apa yang lebih spesifik untuk kerusakan sel hati? :: ALT (SGPT).
+- [Interpretasi lain] Penanda apa paling spesifik untuk cedera otot jantung? :: Troponin.
+- [Interpretasi lain] Pemeriksaan apa dipakai untuk menilai fungsi filtrasi ginjal? :: Kreatinin dan eGFR.

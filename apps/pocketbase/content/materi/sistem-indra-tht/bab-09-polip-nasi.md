@@ -6,14 +6,6 @@ Bab ini berfokus pada identifikasi polip nasi, CRSwNP vs CRSsNP, patofisiologi i
 
 Setelah bab ini, mahasiswa mampu: (1) mendefinisikan nasal polyp dan menghubungkannya dengan chronic rhinosinusitis with nasal polyps (CRSwNP); (2) mengenali lesi polipoid khas pada anterior rhinoscopy/endoscopy dan membedakannya dari inferior turbinate; (3) menjelaskan epithelial barrier dysfunction, type-2 inflammation, IL-4/IL-13/IL-5, eosinofil dan pembentukan polip; (4) menggunakan ≥12 minggu + gejala khas + bukti objektif untuk CRS; (5) membedakan bilateral polyposis dari unilateral mass/antrochoanal polyp dan tumor; (6) menguraikan terapi saline, INCS, limited systemic corticosteroids, ESS, dan biologik pada pasien terpilih; (7) mengenali asthma/AERD, cystic fibrosis serta red flags.
 
-## High-Yield Core — Nasal Polyp ≠ Semua Benjolan Hidung {highyield}
-
-Polip nasi merupakan pertumbuhan mukosa sinonasal yang menonjol, biasanya lunak, relatif pucat/keabu-abuan, licin dan cenderung tidak nyeri ketika disentuh. Polip inflamasi sering berasal dari area middle meatus/ethmoid dan dapat terlihat bilateral dalam chronic rhinosinusitis with nasal polyps (CRSwNP).
-
-Polip nasi BUKAN neoplasma ganas dalam pengertian polip inflamasi biasa; namun lesi unilateral, berdarah, keras, irregular atau berkembang cepat dapat merupakan neoplasma/lesi lain dan harus ditindaklanjuti. Jangan menyimpulkan bahwa semua massa intranasal adalah polip jinak.
-
-CRSwNP = sindrom inflamasi KRONIK yang melibatkan rongga hidung/sinus dengan polip. Berbeda dengan acute bacterial sinusitis, masalah utamanya sering inflamasi yang menetap, bukan bakteri yang harus diobati antibiotik jangka panjang. [EPOS 2020; AAO-HNSF 2025]
-
 ## Anatomi: dari Ostiomeatal Complex Hingga Middle Meatus
 
 Cavum nasi dibagi oleh septum nasi. Inferior, middle dan superior turbinate/concha membentuk jalur aliran udara dan meatus di antaranya. Middle meatus menampung drainase sinus frontal, maksila, dan ethmoid anterior melalui ostiomeatal complex; area tersebut berperan penting pada mukosal edema dan penonjolan polip.
@@ -126,6 +118,10 @@ Unilateral polypoid mass pada anak juga memerlukan pertimbangan congenital lesio
 
 Tabel 9.1. Nasal polyp inflamasi, turbinate hypertrophy, antrochoanal polyp, inverted papilloma, JNA, dan neoplasma: ciri, lateralisasi, serta tindakan awal. Pembacaan tabel tidak menggantikan endoscopy/histology.
 
+```visual
+{"jenis":"banding","judul":"Massa di hidung","panel":[{"judul":"Polip","nilai":["Pucat, lunak, tidak nyeri","Umumnya dua sisi","Asma dan alergi aspirin"],"nada":"good"},{"judul":"Konka hipertrofi","nilai":["Merah muda, nyeri bila disentuh","Bisa dua sisi","Mengecil dengan dekongestan"],"nada":"info"},{"judul":"Tumor","nilai":["Rapuh, mudah berdarah","Satu sisi","Biopsi"],"nada":"bad"}],"baris":["Rupa","Sisi","Perlu waspada"]}
+```
+
 ## Komorbiditas Asma dan AERD / N-ERD
 
 Aspirin-exacerbated respiratory disease (AERD), juga dikenal sebagai NSAID-exacerbated respiratory disease (N-ERD), klasik terdiri dari asthma, CRSwNP, dan reaksi respiratorik setelah aspirin/COX-1 inhibiting NSAIDs. AERD berbeda dari 'alergi aspirin' tipe IgE tunggal: mekanismenya terkait abnormal arachidonic-acid/eicosanoid signaling dan gangguan leukotriene/prostaglandin.
@@ -202,6 +198,10 @@ Outcome terapi yang baik tidak selalu berarti semua polip hilang sepenuhnya. Sko
 
 Tabel 9.2. Perbandingan saline, intranasal steroid, steroid sistemik singkat, ESS, dan biologik—indikasi, manfaat, dan hal yang perlu diwaspadai. Semua tindakan/prosedur ditentukan dokter dan kondisi pasien.
 
+```visual
+{"jenis":"alur","judul":"Terapi bertahap polip","langkah":[{"t":"Cuci hidung salin dan steroid intranasal","nada":"good"},{"t":"Steroid oral jangka pendek pada kasus terpilih","nada":"warn"},{"t":"Bedah sinus endoskopik","nada":"warn"},{"t":"Biologik pada kasus berat berulang","nada":"info"}]}
+```
+
 ## Kasus Unilateral Khusus: Antrochoanal Polyp
 
 Antrochoanal polyp merupakan polip jinak yang berasal dari sinus maksilaris, kemudian memanjang ke nasal cavity/choana hingga nasofaring; lebih sering unilateral dan dapat terlihat pada anak/remaja. Gejala: sumbatan salah satu sisi, mouth breathing, snoring, kadang gangguan telinga; bila cukup besar dapat menyebabkan obstruction posterior.
@@ -269,27 +269,21 @@ LANGKAH 8 — Tetap lakukan maintenance topikal dan monitoring, karena recurrenc
 
 Polip nasi adalah pertumbuhan mukosa inflamasi, sering terlihat sebagai massa pucat-lunak dari middle meatus dan merupakan ciri khas CRSwNP bila bilateral. Diagnosa CRS: ≥12 minggu gejala khas + bukti objektif inflamasi; bukan sekadar pilek lama. CRSwNP berkaitan dengan type-2 eosinophilic inflammation pada banyak pasien, smell loss, asma dan AERD. Bedakan dengan turbinate hypertrophy dan antrochoanal polyp atau tumor unilateral. Terapi inti: saline + INCS; short oral steroid hanya terpilih, ESS bila refractory. Biologik (dupilumab, omalizumab, mepolizumab, tezepelumab yang telah FDA-approved AS pada 2025) adalah opsi spesialis untuk severe uncontrolled CRSwNP; pilih dengan kriteria EPOS/EUFOREA 2023 dan regulasi setempat. Antibiotik tidak rutin pada CRS stabil. Red flags unilateral mass/epistaksis dan gangguan orbital/neurologis harus segera dinilai.
 
+## High-Yield Core — Nasal Polyp ≠ Semua Benjolan Hidung {highyield}
+
+Polip nasi merupakan pertumbuhan mukosa sinonasal yang menonjol, biasanya lunak, relatif pucat/keabu-abuan, licin dan cenderung tidak nyeri ketika disentuh. Polip inflamasi sering berasal dari area middle meatus/ethmoid dan dapat terlihat bilateral dalam chronic rhinosinusitis with nasal polyps (CRSwNP).
+
+Polip nasi BUKAN neoplasma ganas dalam pengertian polip inflamasi biasa; namun lesi unilateral, berdarah, keras, irregular atau berkembang cepat dapat merupakan neoplasma/lesi lain dan harus ditindaklanjuti. Jangan menyimpulkan bahwa semua massa intranasal adalah polip jinak.
+
+CRSwNP = sindrom inflamasi KRONIK yang melibatkan rongga hidung/sinus dengan polip. Berbeda dengan acute bacterial sinusitis, masalah utamanya sering inflamasi yang menetap, bukan bakteri yang harus diobati antibiotik jangka panjang. [EPOS 2020; AAO-HNSF 2025]
+
 ## Flashcard {kartu}
 
-- [Fenotipe & Endotipe: CRSwNP, CRSsNP, Type 2 & Non-Type 2] Jelaskan Pola visual high-yield dalam konteks Fenotipe & Endotipe: CRSwNP, CRSsNP, Type 2 & Non-Type 2. :: Massa licin, pucat-abu, lunak, tidak terlalu sensitif; tetap konfirmasi dengan endoscopy karena inferior turbinate yang bengkak bisa disalahartikan sebagai polip.
-- [Gejala Klinis: Obstruksi, Anosmia dan Kualitas Hidup] Jelaskan Keluhan paling khas dalam konteks Gejala Klinis: Obstruksi, Anosmia dan Kualitas Hidup. :: Nasal obstruction/persistent blocked nose, nasal discharge dan postnasal drip, hyposmia atau anosmia, gangguan rasa sekunder akibat gangguan smell, sleep disturbance, snoring, serta rasa penuh di wajah. Gejala dapat bilateral dan menetap; kadang pasien menganggapnya pilek berbulan-bulan.
-- [Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan?] Jelaskan INFERIOR TURBINATE HYPERTROPHY dalam konteks Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan?. :: Mukosa vaskular dan struktur anatomis lateral dengan dasar jelas, sering rhinitis alergi/nonalergi; dapat mengecil setelah topical decongestion.
-- [Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan?] Apa yang dimaksud dengan ANTROCHOANAL POLYP pada Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan? :: Biasanya unilateral, berasal dari sinus maksilaris lalu memanjang melalui ostium ke choana; kerap pada anak/remaja/dewasa muda.
-- [Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan?] Apa yang dimaksud dengan INVERTED PAPILLOMA pada Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan? :: Neoplasma sinonasal jinak tetapi locally aggressive dan berpotensi rekuren/transformasi ganas; sering unilateral, perlu imaging dan histopatologi.
-- [Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan?] Jelaskan JUVENILE NASOPHARYNGEAL ANGIOFIBROMA dalam konteks Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan?. :: Remaja laki-laki + unilateral obstruction + mimisan berulang; sangat vaskular, JANGAN biopsi sembarangan.
-- [Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan?] Apa yang dimaksud dengan ENCEPHALOCELE pada Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan? :: Massa berhubungan skull base (bisa disertai CSF leak); manipulasi berisiko meningitis/CSF leak.
-- [Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan?] Apa yang dimaksud dengan MALIGNANCY pada Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan? :: Massa unilateral, progressive, bloody discharge, facial numbness, orbital complaints, neck node; rujukan cepat.
-- [Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan?] Apa yang dimaksud dengan FOREIGN BODY pada Diagnosis Banding Massa Nasal: Kapan Curiga Keganasan? :: Unilateral foul discharge pada anak. [EPOS 2020; ENT differential]
-- [Komorbiditas Asma dan AERD / N-ERD] Jelaskan Konsep united airway dalam konteks Komorbiditas Asma dan AERD / N-ERD. :: Uncontrolled lower-airway disease dan sinonasal type-2 inflammation dapat saling memengaruhi sehingga koordinasi THT, alergi/imunologi dan pulmonologi penting. [EPOS 2020; AAO-HNSF 2025]
-- [Polip Nasi pada Anak: CF, PCD, Immunodeficiency] Jelaskan Primary ciliary dyskinesia (PCD) dalam konteks Polip Nasi pada Anak: CF, PCD, Immunodeficiency. :: Chronic wet cough sejak dini, recurrent otitis media, rhinosinusitis, mungkin situs inversus; diagnosis perlu pemeriksaan spesialis. Immunodeficiency dipertimbangkan bila infeksi berulang berat atau pertumbuhan buruk.
-- [Terapi Dasar CRSwNP: Saline Irrigation dan INCS] Apa yang dimaksud dengan Contoh INCS pada Terapi Dasar CRSwNP: Saline Irrigation dan INCS? :: Mometasone, fluticasone, budesonide, dan produk lain sesuai regulasi dan usia. Banyak pasien perlu terapi maintenance jangka panjang karena penyakit kronik dapat kambuh. Review adherence, pemakaian yang benar, komorbid dan pencetus.
-- [Pengukuran Outcome: SNOT-22, NPS, dan Penciuman] Jelaskan Sino-Nasal Outcome Test-22 (SNOT-22) dalam konteks Pengukuran Outcome: SNOT-22, NPS, dan Penciuman. :: Patient-reported outcome 22 pertanyaan terkait nasal, sleep, ear/facial dan emotional burden; skor meningkat berarti kualitas hidup lebih terganggu. Nasal Polyp Score (NPS): skor endoskopik luas polip (sering total 0–8) yang dapat dipakai sebagai baseline dan monitoring.
-- [Mini Vignette CBT — Case-Based Learning] Apa yang dimaksud dengan KASUS A pada Mini Vignette CBT — Case-Based Learning? :: Pria 43 tahun hidung tersumbat dua sisi >4 bulan, anosmia, endoskopi polip pucat bilateral middle meatus. Diagnosis: CRSwNP; mulai optimasi saline/INCS dan nilai disease burden, asthma.
-- [Mini Vignette CBT — Case-Based Learning] Apa yang dimaksud dengan KASUS B pada Mini Vignette CBT — Case-Based Learning? :: Pasien 17 tahun laki-laki, sumbatan unilateral progresif dan mimisan berulang deras. Curiga JNA, bukan inflammatory polyp biasa; perlu imaging sebelum biopsi.
-- [Mini Vignette CBT — Case-Based Learning] Apa yang dimaksud dengan KASUS C pada Mini Vignette CBT — Case-Based Learning? :: Wanita 37 tahun asma, polip bilateral, wheezing setelah aspirin/ibuprofen. Curiga AERD/N-ERD; hindari provokasi aspirin tanpa pengawasan ahli dan lakukan koordinasi THT-alergi-pulmonologi.
-- [Mini Vignette CBT — Case-Based Learning] Apa yang dimaksud dengan KASUS D pada Mini Vignette CBT — Case-Based Learning? :: Anak 9 tahun dengan polip bilateral, batuk basah sejak kecil dan infeksi paru berulang. Evaluasi cystic fibrosis/PCD dan penyakit mukosiliar.
-- [Mini Vignette CBT — Case-Based Learning] Apa yang dimaksud dengan KASUS E pada Mini Vignette CBT — Case-Based Learning? :: Laki-laki 34 tahun unilateral polyp memanjang dari sinus maksilaris ke choana. Curiga antrochoanal polyp; tindakan definitif sering ESS, bukan biologik sebagai terapi pertama.
-- [Mini Vignette CBT — Case-Based Learning] Apa yang dimaksud dengan KASUS F pada Mini Vignette CBT — Case-Based Learning? :: Wanita 52 tahun CRSwNP bilateral rekuren setelah ESS, SNOT-22 58, anosmia berat, asthma dan 3 courses steroid oral tahun ini. Kandidat untuk evaluasi biologik menurut kriteria tertentu; tidak otomatis semua biologik tersedia lokal.
-- [Mini Vignette CBT — Case-Based Learning] Apa yang dimaksud dengan KASUS G pada Mini Vignette CBT — Case-Based Learning? :: Pria 48 tahun 5 bulan nasal obstruction, keluhan berkurang setelah terapi rhinitis, endoscopy tanpa polip, CT tidak menunjukkan sinonasal inflammation berarti. Jangan menetapkan CRSwNP hanya karena durasi.
-- [Mini Vignette CBT — Case-Based Learning] Apa yang dimaksud dengan KASUS H pada Mini Vignette CBT — Case-Based Learning? :: Pasien polip unilateral berdarah, paresthesia pipi dan penurunan visus. Red flags lesi neoplastik/orbital; evaluasi emergensi THT/oftalmologi serta imaging.
-- [Polip Nasi] Apa yang dimaksud dengan CRSwNP pada Polip Nasi? :: Sindrom inflamasi KRONIK yang melibatkan rongga hidung/sinus dengan polip. Berbeda dengan acute bacterial sinusitis, masalah utamanya sering inflamasi yang menetap, bukan bakteri yang harus diobati antibiotik jangka panjang. [EPOS 2020; AAO-HNSF 2025]
+- [Gambaran] Bagaimana tampilan khas sebuah polip hidung saat diperiksa? :: Lunak, pucat, licin, tidak nyeri.
+- [Gambaran] Dari daerah mana polip inflamasi sering kali berasal? :: Meatus media atau etmoid.
+- [Gambaran] Penyakit apa sering mendasari polip hidung yang bilateral? :: Rinosinusitis kronik.
+- [Tata laksana] Apa obat utama untuk mengecilkan polip pada hidung? :: Kortikosteroid (intranasal).
+- [Tata laksana] Kapan polip hidung perlu dipertimbangkan untuk dioperasi? :: Gagal terapi obat atau sumbatan berat.
+- [Tata laksana] Ciri apa pada massa hidung yang perlu diwaspadai? :: Unilateral, mudah berdarah, keras, cepat membesar.
+- [Tata laksana] Apa yang dicurigai bila anak memiliki polip hidung? :: Fibrosis kistik.
+- [Tata laksana] Sebutkan tiga komponen trias aspirin pada penyakit pernapasan. :: Asma, polip hidung, intoleransi aspirin.

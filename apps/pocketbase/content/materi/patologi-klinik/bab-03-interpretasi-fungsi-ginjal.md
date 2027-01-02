@@ -608,33 +608,6 @@ Waxy casts dan broad casts dapat terlihat pada advanced CKD dengan low-flow dila
 
 Broad casts kadang disebut “renal failure casts”.
 
-## Crystals — Kenali yang High-Yield {highyield}
-
-Calcium oxalate:
-
-- envelope/dumbbell shape
-- ethylene glycol poisoning dapat menyebabkan banyak calcium oxalate crystals.
-
-Uric acid:
-
-- rhomboid/rosette
-- acidic urine
-- tumor lysis/high uric acid states.
-
-Struvite:
-
-- coffin-lid appearance
-- alkaline urine
-- urease-positive infection.
-
-Cystine:
-
-- hexagonal crystals
-- cystinuria.
-
-![](https://lh3.googleusercontent.com/d/1sk5Q0wu_Ibgjm6YYu_hfbE3rK20nY7dH)
-![Urine Sediment & Crystal Pattern Map](https://lh3.googleusercontent.com/d/1lfeKCX2GbcJYEylmoZXMYd58keGpvCad)
-
 ## Nephritic vs Nephrotic Lab Pattern
 
 Nephritic pattern:
@@ -958,6 +931,41 @@ Ketiadaan eosinophilia tidak menyingkirkan AIN.
 19. Tidak menghubungkan glucosuria normoglycemic dengan proximal tubular dysfunction.
 20. Menilai kidney disease tanpa melihat tren.
 
+```visual
+{"jenis":"kalkulator","judul":"Klirens kreatinin Cockcroft-Gault","input":[{"k":"u","l":"Usia","v":60,"u":"tahun"},{"k":"b","l":"Berat badan","v":60,"u":"kg"},{"k":"k","l":"Kreatinin serum","v":1.5,"u":"mg/dL"},{"k":"s","l":"Jenis kelamin (1 laki-laki, 0 perempuan)","v":1}],"langkah":[{"k":"c","l":"Hitungan dasar","f":"(140-u)*b/(72*k)","u":"mL/menit"}],"hasil":{"l":"Perkiraan klirens","f":"s == 1 ? c : c*0.85","u":"mL/menit","catatan":"Untuk penyesuaian dosis; tidak akurat bila fungsi ginjal berubah cepat."},"contoh":[{"nama":"Muda normal","nilai":{"u":25,"k":0.9}},{"nama":"Lansia perempuan","nilai":{"u":80,"b":45,"s":0,"k":1.2}}]}
+```
+
+```visual
+{"jenis":"banding","judul":"Prerenal atau renal intrinsik","panel":[{"judul":"Prerenal","nilai":["Cenderung di atas 20","Rendah","Pekat"],"nada":"info"},{"judul":"Intrinsik (ATN)","nilai":["Cenderung 10–15","Tinggi","Encer, silinder granular"],"nada":"bad"}],"baris":["BUN/kreatinin","Natrium urine","Urine"]}
+```
+
+## Crystals — Kenali yang High-Yield {highyield}
+
+Calcium oxalate:
+
+- envelope/dumbbell shape
+- ethylene glycol poisoning dapat menyebabkan banyak calcium oxalate crystals.
+
+Uric acid:
+
+- rhomboid/rosette
+- acidic urine
+- tumor lysis/high uric acid states.
+
+Struvite:
+
+- coffin-lid appearance
+- alkaline urine
+- urease-positive infection.
+
+Cystine:
+
+- hexagonal crystals
+- cystinuria.
+
+![](https://lh3.googleusercontent.com/d/1sk5Q0wu_Ibgjm6YYu_hfbE3rK20nY7dH)
+![Urine Sediment & Crystal Pattern Map](https://lh3.googleusercontent.com/d/1lfeKCX2GbcJYEylmoZXMYd58keGpvCad)
+
 ## High-Yield Exam Pearls — Interpretasi Fungsi Ginjal {highyield}
 
 1. Creatinine terutama merefleksikan filtrasi tetapi dipengaruhi massa otot.
@@ -1017,77 +1025,19 @@ Baca fungsi ginjal dengan urutan: creatinine dibanding baseline → eGFR → uri
 
 ## Flashcard {kartu}
 
-- [Albuminuria — UACR] Apa yang dimaksud dengan Kategori albuminuria pada Albuminuria — UACR? :: A1: <30 mg/g — normal sampai mildly increased
-- [Albuminuria — UACR] Apa yang dimaksud dengan A2 pada Albuminuria — UACR? :: 30–300 mg/g — moderately increased
-- [Albuminuria — UACR] Apa yang dimaksud dengan A3 pada Albuminuria — UACR? :: >300 mg/g — severely increased
-- [Intrinsic renal AKI] Apa jawaban atau kesimpulan untuk petunjuk berikut: → kerusakan parenkim ginjal pada Intrinsic renal AKI? :: Glomerulus, tubulus, interstitium, atau vaskular.
-- [Urine Anion Gap] Apa yang dimaksud dengan UAG negatif pada Urine Anion Gap? :: → NH4+ excretion meningkat, mendukung extrarenal bicarbonate loss seperti diarrhea.
-- [Urine Anion Gap] Jelaskan: UAG positif/tidak negatif pada Urine Anion Gap (Interpretasi Fungsi Ginjal). :: → impaired renal acid excretion, mendukung RTA tertentu.
-- [Interpretasi Fungsi Ginjal] Apa yang perlu diketahui tentang AKI pada Interpretasi Fungsi Ginjal? :: Creatinine ↑ ≥0.3 mg/dL/48 h atau ≥1.5× baseline/7 hari atau oliguria
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan Prerenal AKI pada Interpretasi Fungsi Ginjal? :: Perfusi rendah tanpa structural injury awal
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan Muddy brown granular casts pada Interpretasi Fungsi Ginjal? :: Acute tubular injury
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan RBC casts pada Interpretasi Fungsi Ginjal? :: Glomerulonephritis sampai terbukti bukan
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan WBC casts pada Interpretasi Fungsi Ginjal? :: Pyelonephritis/interstitial nephritis
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan Fatty casts/oval fat bodies pada Interpretasi Fungsi Ginjal? :: Nephrotic syndrome
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan Broad waxy casts pada Interpretasi Fungsi Ginjal? :: Advanced CKD
-- [Interpretasi Fungsi Ginjal] Apa jawaban atau kesimpulan untuk petunjuk berikut: Dipstick blood + no RBC pada Interpretasi Fungsi Ginjal? :: Myoglobinuria/hemoglobinuria
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan Struvite crystal pada Interpretasi Fungsi Ginjal? :: Coffin-lid + urease-positive infection
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan Cystine crystal pada Interpretasi Fungsi Ginjal? :: Hexagonal
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan Hyperkalemia pada Interpretasi Fungsi Ginjal? :: Komplikasi penting AKI/advanced CKD
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan Type 4 RTA pada Interpretasi Fungsi Ginjal? :: Hyperkalemia + normal-anion-gap metabolic acidosis
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan Fanconi syndrome pada Interpretasi Fungsi Ginjal? :: Generalized proximal tubular dysfunction
-- [Interpretasi Fungsi Ginjal] Apa yang perlu diingat tentang Glucosuria dengan normoglycemia pada Interpretasi Fungsi Ginjal? :: Pikirkan proximal tubular dysfunction
-- [Interpretasi Fungsi Ginjal] Apa yang dimaksud dengan Uremia pada Interpretasi Fungsi Ginjal? :: Sindrom klinis, bukan sekadar BUN tinggi
-- [Interpretasi Fungsi Ginjal] Apa yang perlu diketahui tentang Baca fungsi ginjal dengan urutan pada Interpretasi Fungsi Ginjal? :: Creatinine dibanding baseline → eGFR → urine output → tentukan AKI/CKD → cek elektrolit dan HCO3− → urinalysis → UACR/UPCR → urine sediment → klasifikasikan prerenal/intrinsic/postrenal. Creatinine memiliki banyak keterbatasan dan eGFR tidak boleh dibaca mentah pada AKI non-steady-state. RBC casts menunjuk glomerulonephritis, WBC casts menunjuk pyelonephritis/AIN, muddy brown casts menunjuk acute tubular injury, dan fatty casts menunjuk nephrotic syndrome. CKD memerlukan abnormalitas persisten >3 bulan dan diklasifikasikan dengan Cause–GFR–Albuminuria
-- [Bun:creatinine Ratio] Sebutkan pola klasik pada Bun:creatinine Ratio (Interpretasi Fungsi Ginjal). :: • BUN:Cr >20:1 → mendukung prerenal state
-  • Rasio lebih rendah → dapat terlihat pada intrinsic renal injury
-- [Azotemia vs Uremia] Sebutkan uremia = sindrom klinis akibat advanced kidney failure dengan manifestasi seperti pada Azotemia vs Uremia. :: • Encephalopathy
-  • Pericarditis
-  • Nausea/vomiting
-  • Pruritus
-  • Platelet dysfunction / bleeding tendency
-  • Neuropathy
-- [Oliguria dan Anuria] Sebutkan penyebab anuria penting pada Oliguria dan Anuria. :: • Complete urinary obstruction
-  • Severe shock
-  • Bilateral renal vascular occlusion
-  • Severe intrinsic renal failure tertentu
-- [Urine Sodium dan Urine Osmolality] Sebutkan prerenal physiology klasik pada Urine Sodium dan Urine Osmolality. :: • Urine Na rendah
-  • Urine lebih terkonsentrasi
-  • FeNa rendah
-- [Acute Tubular Injury / Atn] Sebutkan penyebab umum pada Acute Tubular Injury / Atn. :: • Ischemia
-  • Sepsis
-  • Nephrotoxins
-  • Pigment nephropathy
-  • Obat tertentu
-- [Postrenal AKI] Sebutkan pemeriksaan penting pada Postrenal AKI (Interpretasi Fungsi Ginjal). :: • Bladder scan
-  • Renal ultrasound untuk hydronephrosis
-- [AKI vs CKD — Petunjuk Praktis] Sebutkan hal-hal penting tentang Mendukung CKD pada AKI vs CKD — Petunjuk Praktis (Interpretasi Fungsi Ginjal). :: • Abnormalitas ≥3 bulan
-  • Anemia normocytic terkait EPO deficiency
-  • CKD-mineral bone disorder
-  • Kidney kecil/echogenic pada beberapa etiologi
-  • Longstanding albuminuria
-  • Riwayat CKD sebelumnya
-- [Urine Microscopy — RBC] Sebutkan hal-hal penting tentang Glomerular hematuria pada Urine Microscopy — RBC (Interpretasi Fungsi Ginjal). :: • Dysmorphic RBC
-  • Acanthocytes
-  • RBC casts
-  • Sering disertai proteinuria
-- [Nephritic vs Nephrotic Lab Pattern] Sebutkan hal-hal penting tentang Nephritic pattern pada Nephritic vs Nephrotic Lab Pattern (Interpretasi Fungsi Ginjal). :: • Hematuria
-  • Dysmorphic RBC / RBC casts
-  • Proteinuria biasanya subnephrotic
-  • Reduced GFR
-  • Hypertension
-  • Edema
-- [Diabetic Kidney Disease — Lab Clues] Sebutkan temuan penting pada Diabetic Kidney Disease — Lab Clues. :: • Persistent albuminuria
-  • Declining eGFR
-  • Hypertension
-- [Renal Tubular Acidosis — Konsep Dasar] Sebutkan hal-hal penting tentang Type 1 distal RTA pada Renal Tubular Acidosis — Konsep Dasar. :: • Gangguan sekresi H+
-  • Urine pH sering >5.5 saat systemic acidosis
-  • Hypokalemia
-  • Nephrolithiasis/nephrocalcinosis risk
-- [Kapan Curiga Hasil Creatinine Tidak Sesuai?] Sebutkan hal-hal penting tentang Curiga bila pada Kapan Curiga Hasil Creatinine Tidak Sesuai? (Interpretasi Fungsi Ginjal). :: • Creatinine rendah pada pasien sangat cachectic meski klinis CKD
-  • Creatinine naik setelah obat yang menghambat tubular secretion tanpa perubahan klinis besar
-  • Creatinine berubah cepat pada AKI sehingga eGFR tampak menyesatkan
-  • Creatinine tidak sesuai dengan cystatin C atau marker klinis lain
-- [Serum Creatinine — Apa yang Sebenarnya Diukur?] Apa poin high-yield (pearl) tentang Serum Creatinine — Apa yang Sebenarnya Diukur? :: Creatinine “normal” tidak selalu berarti GFR normal, terutama pada pasien dengan massa otot rendah.
-- [Acute Tubular Injury / Atn] Apa poin high-yield (pearl) tentang Acute Tubular Injury / Atn? :: Muddy brown granular casts = acute tubular injury sampai terbukti sebaliknya.
-- [Glomerular AKI] Apa clue praktikum untuk Glomerular AKI (Interpretasi Fungsi Ginjal)? :: Hematuria glomerular dysmorphic RBC RBC casts proteinuria hypertension edema penurunan GFR
+- [Filtrasi] Berapa lama kelainan ginjal menetap untuk disebut CKD? :: Minimal tiga bulan.
+- [Filtrasi] Berapa rentang eGFR pada CKD kategori G3a? :: 45–59 mL/menit/1,73 m².
+- [Filtrasi] Berapa rentang eGFR pada CKD kategori G4? :: 15–29 mL/menit/1,73 m².
+- [Filtrasi] Mengapa kreatinin normal bisa menyamarkan GFR rendah? :: Massa otot kecil menghasilkan sedikit kreatinin.
+- [Filtrasi] Penanda apa yang kurang dipengaruhi oleh massa otot? :: Cystatin C.
+- [Filtrasi] Sebutkan variabel dalam rumus Cockcroft-Gault untuk klirens. :: Usia, berat badan, jenis kelamin, kreatinin serum.
+- [AKI] Apa gambaran laboratorium azotemia akibat hipoperfusi prerenal? :: BUN/kreatinin tinggi, urine pekat, FENa rendah.
+- [AKI] Sedimen apa yang khas pada nekrosis tubular akut? :: Silinder granular cokelat (muddy brown).
+- [AKI] Silinder apa yang menandakan adanya proses glomerulonefritis? :: Silinder eritrosit.
+- [AKI] Silinder apa yang mengarah pada infeksi parenkim ginjal? :: Silinder leukosit.
+- [AKI] Mengapa BUN naik pada perdarahan saluran cerna atas? :: Protein darah dicerna menjadi urea.
+- [Proteinuria dan komplikasi] Pemeriksaan apa untuk mendeteksi albuminuria dengan sampel sewaktu? :: Rasio albumin-kreatinin urine (ACR).
+- [Proteinuria dan komplikasi] Mengapa dipstick bisa meremehkan jumlah protein urine total? :: Terutama hanya mendeteksi albumin.
+- [Proteinuria dan komplikasi] Apa komplikasi gangguan ginjal yang paling mendesak ditangani? :: Hiperkalemia karena risiko aritmia.
+- [Proteinuria dan komplikasi] Apa gambaran EKG awal pada keadaan hiperkalemia? :: Gelombang T tinggi dan runcing.
+- [Proteinuria dan komplikasi] Kristal berbentuk amplop apa terkait keracunan etilen glikol? :: Kalsium oksalat.

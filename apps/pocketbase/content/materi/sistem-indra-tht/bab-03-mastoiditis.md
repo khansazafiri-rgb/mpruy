@@ -18,6 +18,10 @@ Alur patogenesis penting:
 
 ![Ilustrasi pendukung: Anatomi Mastoid & Patogenesis](https://lh3.googleusercontent.com/d/1_GgUBalLml7jJZ1dgYuLogu5mudmr_P0)
 
+```visual
+{"jenis":"alur","judul":"Dari telinga tengah ke mastoid","langkah":[{"t":"Otitis media akut","nada":"info"},{"t":"Radang menyebar ke sel udara mastoid","nada":"warn"},{"t":"Tulang sekat rusak","d":"Mastoiditis koalesen","nada":"bad"},{"t":"Abses subperiosteal","d":"Aurikula terdorong ke depan dan bawah","nada":"bad"}]}
+```
+
 ## Etiologi & Faktor Risiko
 
 Acute mastoiditis paling sering merupakan komplikasi acute otitis media. Organisme penyebab dipengaruhi usia, status imunisasi, paparan antibiotik sebelumnya, dan epidemiologi lokal.
@@ -176,6 +180,9 @@ Red flags neurologis:
 
 Gejala tersebut membutuhkan imaging dan koordinasi segera dengan ENT, pediatri/penyakit infeksi, radiologi, dan bila perlu neurologi/neurosurgery.
 
+> [!warning] Tanda komplikasi intrakranial
+> - Nyeri kepala hebat, penurunan kesadaran, kaku kuduk, atau parese wajah: rujuk gawat darurat
+
 ## Bezold Abscess
 
 Bezold abscess merupakan komplikasi ketika infeksi mastoid menembus bagian medial tip mastoid dan menyebar ke jaringan leher dalam, sering sepanjang otot sternocleidomastoid.
@@ -240,53 +247,11 @@ Anak 3 tahun dengan riwayat AOM datang dengan demam, nyeri telinga, eritema dan 
 
 ## Flashcard {kartu}
 
-- [Gambaran Klinis Klasik] Pada Gambaran Klinis Klasik, apa CBT cluenya? :: AOM + bengkak/merah postaurikular + aurikula terdorong ke depan/lateral = acute mastoiditis sampai terbukti bukan.
-- [Mastoiditis] Apa yang dimaksud dengan Mastoiditis pada Mastoiditis? :: Komplikasi infeksi telinga tengah yang melibatkan mastoid air cells
-- [Mastoiditis] Apa yang dimaksud dengan Coalescent mastoiditis pada Mastoiditis? :: Destruksi septa tulang mastoid akibat osteitis
-- [Mastoiditis] Apa yang dimaksud dengan IV antibiotics + ENT evaluation pada Mastoiditis? :: Dasar terapi acute mastoiditis
-- [Mastoiditis] Apa yang dimaksud dengan Subperiosteal abscess pada Mastoiditis? :: Pembengkakan/fluktuasi postaurikular akibat penetrasi korteks mastoid
-- [Mastoiditis] Apa yang dimaksud dengan Sigmoid sinus thrombosis dan brain abscess pada Mastoiditis? :: Komplikasi intrakranial penting
-- [Mastoiditis] Apa jawaban atau kesimpulan untuk petunjuk berikut: Mastoiditis + deep neck swelling/torticollis? :: Pikirkan Bezold abscess
-- [Anatomi Mastoid & Patogenesis] Sebutkan urutan atau langkah pada Anatomi Mastoid & Patogenesis? :: • AOM atau infeksi telinga tengah → inflamasi mukosa telinga tengah dan mastoid
-  • Sekret purulen terperangkap dalam mastoid air cells
-  • Tekanan meningkat dan aliran drainase memburuk
-  • Osteitis dapat menyebabkan erosi septa tulang → coalescent mastoiditis
-  • Infeksi kemudian dapat menembus korteks mastoid membentuk subperiosteal abscess atau menyebar ke struktur intratemporal dan intrakranial
-- [Prinsip Tatalaksana Awal] Sebutkan prinsip utama pada Prinsip Tatalaksana Awal. :: • IV antibiotics dengan cakupan patogen otitis media dan disesuaikan pola resistensi lokal
-  • Analgesia, hidrasi, dan supportive care
-  • Pemeriksaan telinga lengkap dan evaluasi komplikasi
-  • Drainase telinga tengah melalui myringotomy ± tympanostomy tube dapat dipertimbangkan untuk source control dan memperoleh kultur
-  • Evaluasi respons klinis dalam 24–48 jam
-- [Kapan Dibutuhkan Tindakan Bedah?] Sebutkan hal-hal penting tentang Mastoidectomy lebih kuat dipertimbangkan bila pada Kapan Dibutuhkan Tindakan Bedah?. :: • Terdapat komplikasi intrakranial atau destruksi tulang berat
-  • Abses tidak dapat dikendalikan dengan drainage sederhana
-  • Terdapat cholesteatoma atau chronic destructive ear disease
-  • Kondisi klinis memburuk atau tidak menunjukkan perbaikan bermakna setelah terapi IV dan source control awal
-  • Terdapat facial palsy, labyrinthine complication, atau komplikasi lain yang memerlukan eradikasi penyakit
-- [Komplikasi Intratemporal & Intrakranial] Sebutkan komplikasi intratemporal pada Komplikasi Intratemporal & Intrakranial. :: • Subperiosteal abscess
-  • Facial nerve palsy
-  • Labyrinthitis
-  • Labyrinthine fistula
-  • Petrositis
-- [Komplikasi Intratemporal & Intrakranial] Sebutkan komplikasi intrakranial pada Komplikasi Intratemporal & Intrakranial. :: • Meningitis
-  • Epidural abscess
-  • Subdural empyema
-  • Temporal lobe atau cerebellar abscess
-  • Sigmoid/lateral sinus thrombosis
-  • Otic hydrocephalus
-- [Komplikasi Intratemporal & Intrakranial] Sebutkan hal-hal penting tentang Red flags neurologis pada Komplikasi Intratemporal & Intrakranial. :: • Severe headache
-  • Meningismus
-  • Muntah berulang
-  • Altered mental status
-  • Focal neurologic deficit
-  • Diplopia
-  • Facial weakness
-  • Vertigo berat/nistagmus baru
-  • Papilledema atau tanda peningkatan tekanan intrakranial
-- [Diagnosis Banding] Sebutkan hal-hal penting tentang Otitis eksterna pada Diagnosis Banding (Mastoiditis). :: • Tragal/pinna tenderness dominan
-  • Edema external auditory canal
-  • Tidak khas menyebabkan aurikula terdorong karena inflamasi mastoid
-- [Diagnosis Banding] Sebutkan hal-hal penting tentang Postauricular cellulitis pada Diagnosis Banding (Mastoiditis). :: • Inflamasi kulit postaurikular tetapi tanpa temuan telinga tengah/mastoid khas
-  • Tetap harus hati-hati karena mastoiditis dapat menyerupai selulitis lokal
-- [Diagnosis Banding] Sebutkan hal-hal penting tentang Infected sebaceous cyst/abscess kulit pada Diagnosis Banding (Mastoiditis). :: • Lesi kulit superfisial terlokalisasi
-  • Tidak terkait AOM atau middle-ear findings
-- [Bezold Abscess] Apa clue praktikum untuk Bezold Abscess (Mastoiditis)? :: Mastoiditis disertai nyeri/bengkak leher; torticollis atau keterbatasan gerak leher; massa pada upper neck; dapat berkembang menjadi deep neck infection.
+- [Klinis] Penyakit apa paling sering mendahului mastoiditis akut itu? :: Otitis media akut.
+- [Klinis] Sebutkan tanda klinis klasik pada penyakit mastoiditis akut. :: Nyeri mastoid, bengkak, daun telinga terdorong.
+- [Klinis] Apa arti hilangnya sulkus retroaurikular pada anak demam? :: Mendukung mastoiditis.
+- [Klinis] Apa arti mastoiditis koalesen pada pemeriksaan CT scan? :: Septa tulang mastoid rusak.
+- [Klinis] Apakah opasifikasi mastoid di CT berarti mastoiditis klinis? :: Tidak otomatis.
+- [Tata laksana] Apa tata laksana awal pasien dengan mastoiditis akut? :: Antibiotik intravena dan rujuk THT.
+- [Tata laksana] Kapan CT atau MRI diperlukan pada kasus mastoiditis? :: Diagnosis ragu atau curiga komplikasi.
+- [Tata laksana] Sebutkan komplikasi intrakranial yang dapat muncul dari mastoiditis. :: Meningitis, abses otak, trombosis sinus.

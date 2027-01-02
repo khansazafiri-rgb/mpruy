@@ -380,6 +380,14 @@ Anaerob → Clostridium toxin syndromes → B. fragilis/Prevotella/Fusobacterium
 
 Spirochaeta → Treponema = syphilis → Borrelia = Lyme/relapsing fever → Leptospira = leptospirosis → bedakan dengan bentuk, epidemiologi, dan tes diagnostik.
 
+```visual
+{"jenis":"pasangan","judul":"Bakteri anaerob dan spiroketa","pasangan":[{"a":"Clostridium tetani","b":"Kaku dan spasme"},{"a":"Clostridium botulinum","b":"Lumpuh layu"},{"a":"Clostridium perfringens","b":"Gas gangren"},{"a":"Treponema pallidum","b":"Sifilis"},{"a":"Leptospira","b":"Demam setelah banjir, nyeri betis"}]}
+```
+
+```visual
+{"jenis":"tahap","judul":"Stadium sifilis","tahap":[{"label":"1","judul":"Primer","butir":["Chancre tak nyeri"],"nada":"info"},{"label":"2","judul":"Sekunder","butir":["Ruam sampai telapak"],"nada":"warn"},{"label":"3","judul":"Laten","butir":["Hanya serologi positif"],"nada":"neu"},{"label":"4","judul":"Tersier","butir":["Gumma, kardiovaskular, saraf"],"nada":"bad"}]}
+```
+
 ## Ringkasan 30 Detik {highyield}
 
 - Clostridium = anaerob + spore-forming Gram-positive rods.
@@ -397,46 +405,15 @@ Spirochaeta → Treponema = syphilis → Borrelia = Lyme/relapsing fever → Lep
 
 ## Flashcard {kartu}
 
-- [Big Picture] Jelaskan Bakteri anaerob pada Bakteri Anaerob & Spirochaeta. :: Terutama Clostridium, Bacteroides fragilis, Prevotella, dan Fusobacterium.
-- [Big Picture] Jelaskan Spirochaeta pada Bakteri Anaerob & Spirochaeta. :: Treponema pallidum, Leptospira interrogans, dan Borrelia.
-- [Big Picture] Jelaskan Cara belajar tercepat dalam konteks Bakteri Anaerob & Spirochaeta. :: Kenali morfologi → kebutuhan oksigen/pewarnaan → toksin atau faktor virulensi → penyakit khas → pemeriksaan laboratorium.
-- [Treponema pallidum] Apa yang dimaksud dengan Visualisasi pada Treponema pallidum (Bakteri Anaerob & Spirochaeta)? :: Dark-field/silver impregnation.
-- [Treponema pallidum] Apa yang dimaksud dengan Kultur rutin pada Treponema pallidum (Bakteri Anaerob & Spirochaeta)? :: Tidak bisa in vitro.
-- [Treponema pallidum] Apa yang dimaksud dengan Serologi pada Treponema pallidum (Bakteri Anaerob & Spirochaeta)? :: VDRL/RPR + treponemal tests.
-- [Borrelia] Apa yang dimaksud dengan Penyakit pada Borrelia (Bakteri Anaerob & Spirochaeta)? :: Lyme disease, relapsing fever.
-- [Borrelia] Pada Borrelia, apa morfologinya (Bakteri Anaerob & Spirochaeta)? :: Spiral lebih besar.
-- [Leptospira interrogans] Pada Leptospira interrogans, apa bentuknya (Bakteri Anaerob & Spirochaeta)? :: Thin spiral dengan hooked ends.
-- [Leptospira interrogans] Pada Leptospira interrogans, apa pemeriksaannya (Bakteri Anaerob & Spirochaeta)? :: Dark-field, MAT/serologi, PCR.
-- [Bakteri Anaerob & Spirochaeta] Apa yang dimaksud dengan Clostridium pada Bakteri Anaerob & Spirochaeta? :: Anaerob + spore-forming Gram-positive rods
-- [Bakteri Anaerob & Spirochaeta] Apa yang perlu diingat tentang B. fragilis pada Bakteri Anaerob & Spirochaeta? :: Gram-negative anaerobe, capsule, SOD, intraabdominal abscess
-- [Bakteri Anaerob & Spirochaeta] Apa yang perlu diingat tentang Prevotella pada Bakteri Anaerob & Spirochaeta? :: Periodontal/perioral abscess
-- [Bakteri Anaerob & Spirochaeta] Apa yang perlu diingat tentang Fusobacterium pada Bakteri Anaerob & Spirochaeta? :: Lemierre syndrome
-- [Bakteri Anaerob & Spirochaeta] Apa yang perlu diingat tentang T. pallidum pada Bakteri Anaerob & Spirochaeta? :: Syphilis; dark-field; tidak bisa kultur rutin in vitro
-- [Bakteri Anaerob & Spirochaeta] Apa yang perlu diingat tentang Borrelia pada Bakteri Anaerob & Spirochaeta? :: Lyme/relapsing fever
-- [Bakteri Anaerob & Spirochaeta] Apa yang perlu diingat tentang Leptospira pada Bakteri Anaerob & Spirochaeta? :: Hooked ends, urine rodent, masuk via kulit terabrasi; MAT/PCR
-- [Clostridium — Peta Besar] Sebutkan clostridium klasik pada Clostridium — Peta Besar. :: • Gram-positive bacilli
-  • Membentuk endospora
-  • Anaerob
-  • Penyakit terutama toxin-mediated
-- [Clostridium — Peta Besar] Sebutkan empat pasangan WAJIB HAFAL pada Clostridium — Peta Besar. :: • C. tetani → tetanospasmin → tetanus/spastic paralysis
-  • C. botulinum → botulinum neurotoxin → flaccid paralysis
-  • C. perfringens → alpha toxin/lecithinase → gas gangrene + food poisoning
-  • C. difficile → toxin A & B → antibiotic-associated diarrhea/pseudomembranous colitis
-- [Tetanospasmin — Mekanisme] Sebutkan manifestasi khas pada Tetanospasmin — Mekanisme. :: • Trismus/lockjaw
-  • Risus sardonicus
-  • Opisthotonus
-  • Spasme otot generalisata
-  • Kesadaran biasanya tetap baik
-- [Spirochaeta — Gambaran Umum] Sebutkan tiga genus high-yield pada Spirochaeta — Gambaran Umum. :: • Treponema
-  • Borrelia
-  • Leptospira
-- [Apa Itu Bakteri Anaerob?] HIGH-YIELD CLUE infeksi anaerob: apa isi atau ringkasannya pada Apa Itu Bakteri Anaerob?? :: Abses. Bau busuk/foul-smelling discharge. Gas di jaringan. Nekrosis jaringan. Infeksi dekat permukaan mukosa yang kaya flora anaerob. Gram stain menunjukkan bakteri tetapi kultur aerob negatif.
-- [Tetanospasmin — Mekanisme] Apa poin high-yield (pearl) tentang Tetanospasmin — Mekanisme? :: Tetanospasmin adalah neurotoxin. Toksin masuk ke nerve terminal lalu bergerak secara retrograde menuju CNS. Target utama adalah interneuron inhibitorik. Toksin menghambat pelepasan neurotransmiter inhibitorik GABA dan glycine. Akibatnya terjadi disinhibisi motor neuron → rigiditas dan spastic paralysis.
-- [Foodborne vs Infant Botulism] Apa jebakan yang sering muncul pada soal tentang Foodborne vs Infant Botulism? :: Tetanus → spastic. Botulism → flaccid.
-- [Clostridium difficile] Apa jebakan yang sering muncul pada soal tentang Clostridium difficile (Bakteri Anaerob & Spirochaeta)? :: “Pseudomembrane” juga muncul pada diphtheria, tetapi lokasinya berbeda. C. difficile → pseudomembrane di kolon. C. diphtheriae → pseudomembrane pada orofaring.
-- [Fusobacterium] Apa poin high-yield (pearl) tentang Fusobacterium (Bakteri Anaerob & Spirochaeta)? :: Anaerobic Gram-negative bacillus. Sering terkait infeksi periodontal. High-yield association: Lemierre syndrome.
-- [Sifilis Sekunder] Apa poin high-yield (pearl) tentang Sifilis Sekunder (Bakteri Anaerob & Spirochaeta)? :: Disseminated disease. Demam, malaise, generalized lymphadenopathy. Maculopapular rash dapat melibatkan palms dan soles. Condylomata lata dapat muncul. Mucous patches juga dapat ditemukan.
-- [Tes Non-Treponemal] Bagaimana cara mengingat Tes Non-Treponemal (Bakteri Anaerob & Spirochaeta)? :: RPR/VDRL → titer dapat turun setelah terapi berhasil, sehingga berguna untuk follow-up.
-- [Borrelia] Apa poin high-yield (pearl) tentang Borrelia (Bakteri Anaerob & Spirochaeta)? :: Spirochaeta yang dapat terlihat dengan pewarnaan seperti Giemsa lebih mudah daripada Treponema. Penyakit penting: Lyme disease dan relapsing fever.
-- [Borrelia & Relapsing Fever] Apa poin high-yield (pearl) tentang Borrelia & Relapsing Fever? :: Relapsing fever berkaitan dengan variasi antigen permukaan. Pergantian antigen memungkinkan organisme lolos dari antibodi → episode spirochetemia dan demam dapat berulang.
-- [Leptospirosis — Manifestasi] Apa poin high-yield (pearl) tentang Leptospirosis — Manifestasi? :: Fase awal dapat berupa demam akut, headache, myalgia; calf tenderness sering menjadi clue klasik. Conjunctival suffusion dapat membantu mengarahkan diagnosis. Bentuk berat/Weil disease dapat disertai jaundice, renal dysfunction, dan hemorrhagic manifestations.
+- [Clostridium] Toksin apa penyebab paralisis spastik pada tetanus? :: Tetanospasmin.
+- [Clostridium] Bagaimana toksin tetanus mencapai sistem saraf pusat? :: Transpor aksonal retrograd.
+- [Clostridium] Bagaimana pola kelumpuhan yang khas pada botulisme? :: Flaksid desendens.
+- [Clostridium] Apa mekanisme toksin alfa Clostridium perfringens itu? :: Lesitinase merusak fosfolipid membran.
+- [Clostridium] Kapan dicurigai infeksi Clostridioides difficile pada pasien? :: Diare setelah pemakaian antibiotik.
+- [Anaerob lain] Apa tanda klinis yang mengarahkan ke infeksi anaerob? :: Abses atau cairan berbau busuk.
+- [Anaerob lain] Apa prinsip terapi abses akibat bakteri anaerob? :: Drainase/debridemen dan antibiotik anaerob.
+- [Spiroketa] Bagaimana cara melihat Treponema pallidum secara langsung? :: Mikroskop lapang gelap.
+- [Spiroketa] Apa beda uji sifilis nontreponemal dengan treponemal? :: Nontreponemal (VDRL/RPR) untuk skrining dan pemantauan.
+- [Spiroketa] Bagaimana bakteri Leptospira dapat masuk ke tubuh? :: Lewat kulit luka terpapar urine tikus.
+- [Spiroketa] Apa nama leptospirosis berat dengan ikterus dan gagal ginjal? :: Penyakit Weil.
+- [Spiroketa] Bagaimana mencegah sifilis kongenital pada bayi baru lahir? :: Skrining dan terapi penisilin pada ibu.

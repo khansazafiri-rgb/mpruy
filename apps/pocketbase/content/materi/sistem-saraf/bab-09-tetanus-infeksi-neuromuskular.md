@@ -76,6 +76,10 @@ Secara klinis, tetanus dapat dibagi menjadi:
 
 **Clue yang sangat khas**: luka beberapa hari–minggu sebelumnya + rahang sulit dibuka + spasme yang dipicu suara/sentuhan → tetanus sampai terbukti lain.
 
+```visual
+{"jenis":"alur","judul":"Kerja toksin tetanus","langkah":[{"t":"Spora masuk luka kotor","nada":"info"},{"t":"Toksin naik lewat saraf ke medula spinalis","nada":"warn"},{"t":"Pelepasan GABA dan glisin diblok","nada":"bad"},{"t":"Trismus, risus sardonikus, opistotonus","nada":"bad"}]}
+```
+
 ## Komplikasi yang Harus Diingat
 
 Komplikasi bukan hanya spasme otot:
@@ -266,6 +270,10 @@ Guillain–Barré syndrome:
 
 **Catatan**: Guillain–Barré dibahas lebih lengkap pada bab Penyakit Demielinisasi: Multiple Sclerosis dan Guillain-Barré Syndrome.
 
+```visual
+{"jenis":"banding","judul":"Tetanus, botulisme, miastenia, GBS","panel":[{"judul":"Tetanus","nilai":["Kaku dan spasme","Sadar penuh, luka"],"nada":"bad"},{"judul":"Botulisme","nilai":["Lemas, turun dari kepala","Pupil lebar, makanan kaleng"],"nada":"warn"},{"judul":"Miastenia","nilai":["Lemah berfluktuasi","Memberat saat lelah"],"nada":"info"},{"judul":"Guillain-Barre","nilai":["Lemas, naik dari kaki","Arefleksia, setelah infeksi"],"nada":"warn"}],"baris":["Kelumpuhan","Petunjuk"]}
+```
+
 ## Pola Kasus High-Yield bab ini {highyield}
 
 1. Luka tusuk + trismus + spasme → tetanus.
@@ -330,68 +338,11 @@ Guillain–Barré syndrome:
 
 ## Flashcard {kartu}
 
-- [Diagnosis Tetanus] Apa yang dimaksud dengan CDC pada Diagnosis Tetanus (Tetanus & Infeksi Neuromuskular)? :: Tidak ada pemeriksaan laboratorium rutin yang dapat mengonfirmasi atau menyingkirkan tetanus secara definitif. Riwayat luka dan pola klinis lebih penting.
-- [Netralisasi toksin bebas] Apa yang dimaksud dengan CDC pada Netralisasi toksin bebas? :: Human tetanus immune globulin (TIG) diberikan untuk menetralkan toksin yang belum berikatan dengan ujung saraf. CDC menyebut dosis terapi 500 IU IM sebagai dosis yang direkomendasikan oleh ahli. TIG tidak dapat membalikkan toksin yang sudah terikat pada saraf.
-- [Hilangkan sumber toksin] Apa yang dimaksud dengan Contoh antibiotik pada Hilangkan sumber toksin? :: Penicillin, tetracycline, dan clindamycin. Pemilihan regimen klinis aktual mengikuti protokol setempat.
-- [Mengapa Pasien Tetanus Tetap Harus Divaksin?] Apa yang dimaksud dengan CDC pada Mengapa Pasien Tetanus Tetap Harus Divaksin? :: Vaksin tetanus toxoid-containing tetap dimulai atau dilanjutkan ketika kondisi pasien stabil.
-- [Tetanus & Infeksi Neuromuskular] Apa jawaban atau kesimpulan untuk petunjuk berikut: Luka tusuk + trismus + spasme pada Tetanus & Infeksi Neuromuskular? :: Tetanus
-- [Tetanus & Infeksi Neuromuskular] Apa yang perlu diingat tentang Risus sardonicus pada Tetanus & Infeksi Neuromuskular? :: Disinhibisi motorik akibat tetanospasmin
-- [Tetanus & Infeksi Neuromuskular] Apa yang perlu diingat tentang Opisthotonus setelah luka pada Tetanus & Infeksi Neuromuskular? :: Generalized tetanus
-- [Tetanus & Infeksi Neuromuskular] Apa jawaban atau kesimpulan untuk petunjuk berikut: Bayi dengan spasme setelah perawatan tali pusat tidak steril pada Tetanus & Infeksi Neuromuskular? :: Neonatal tetanus
-- [Tetanus & Infeksi Neuromuskular] Apa yang perlu diingat tentang Tetanus aktif pada Tetanus & Infeksi Neuromuskular? :: TIG digunakan untuk toksin bebas, bukan membalikkan toksin yang sudah terikat saraf
-- [Tetanus & Infeksi Neuromuskular] Apa jawaban atau kesimpulan untuk petunjuk berikut: Dirty wound + seri vaksin tidak lengkap pada Tetanus & Infeksi Neuromuskular? :: Vaksin + TIG profilaksis
-- [Tetanus & Infeksi Neuromuskular] Apa yang perlu diingat tentang Botulism dicurigai kuat pada Tetanus & Infeksi Neuromuskular? :: Antitoksin segera, jangan tunggu konfirmasi lab
-- [Tetanus & Infeksi Neuromuskular] Apa jawaban atau kesimpulan untuk petunjuk berikut: Botulism + respiratory weakness pada Tetanus & Infeksi Neuromuskular? :: Monitoring ventilasi dan airway adalah prioritas
-- [Tetanus & Infeksi Neuromuskular] Apa jawaban atau kesimpulan untuk petunjuk berikut: Antibiotik setelah luka hanya untuk “mencegah tetanus” pada Tetanus & Infeksi Neuromuskular? :: Bukan strategi profilaksis tetanus; vaksin/TIG + wound care yang menentukan
-- [Tetanus & Infeksi Neuromuskular] Apa jawaban atau kesimpulan untuk petunjuk berikut: Spora C. tetani terminal pada Tetanus & Infeksi Neuromuskular? :: Drumstick appearance
-- [Tetanus & Infeksi Neuromuskular] Apa yang dimaksud dengan Neurotoksin utama pada Tetanus & Infeksi Neuromuskular? :: Tetanospasmin
-- [Tetanus & Infeksi Neuromuskular] Apa yang dimaksud dengan Trismus pada Tetanus & Infeksi Neuromuskular? :: Lockjaw
-- [Tetanus & Infeksi Neuromuskular] Apa yang dimaksud dengan Risus sardonicus pada Tetanus & Infeksi Neuromuskular? :: Spasme otot wajah khas
-- [Tetanus & Infeksi Neuromuskular] Apa yang dimaksud dengan Opisthotonus pada Tetanus & Infeksi Neuromuskular? :: Hiperekstensi punggung akibat spasme berat
-- [Tetanus & Infeksi Neuromuskular] Apa yang dimaksud dengan Tetanus pada Tetanus & Infeksi Neuromuskular? :: Medical emergency
-- [Tetanus & Infeksi Neuromuskular] Apa jawaban atau kesimpulan untuk petunjuk berikut: Dirty/major wound + seri lengkap pada Tetanus & Infeksi Neuromuskular? :: Booster bila ≥5 tahun
-- [Tetanus & Infeksi Neuromuskular] Apa jawaban atau kesimpulan untuk petunjuk berikut: Dirty wound + riwayat vaksin tidak lengkap/tidak diketahui pada Tetanus & Infeksi Neuromuskular? :: Pertimbangkan TIG + vaksin
-- [Tetanus & Infeksi Neuromuskular] Apa yang dimaksud dengan Descending symmetric paralysis pada Tetanus & Infeksi Neuromuskular? :: Clue botulism
-- [Tetanus & Infeksi Neuromuskular] Apa yang perlu diingat tentang Suspected botulism pada Tetanus & Infeksi Neuromuskular? :: Antitoxin sesegera mungkin, jangan menunggu konfirmasi laboratorium
-- [Tetanus & Infeksi Neuromuskular] Apa yang dimaksud dengan Trismus, risus sardonicus, opisthotonus pada Tetanus & Infeksi Neuromuskular? :: Tanda klasik
-- [Tetanus & Infeksi Neuromuskular] Apa terapi pada Tetanus & Infeksi Neuromuskular? :: TIG + wound care/debridement + antibiotik + kontrol spasme + airway
-- [Tetanus & Infeksi Neuromuskular] Apa jawaban atau kesimpulan untuk petunjuk berikut: Penyakit tetanus tidak memberi imunitas pada Tetanus & Infeksi Neuromuskular? :: Pasien tetap perlu vaksin
-- [Faktor Risiko dan Jalan Masuk] Sebutkan hal-hal penting tentang Beberapa konteks yang perlu diketahui pada Faktor Risiko dan Jalan Masuk. :: • Luka tusuk, termasuk tertusuk benda tajam
-  • Luka bakar
-  • Luka operasi
-  • Luka traumatik
-  • Jaringan nekrotik
-  • Perawatan tali pusat yang tidak steril pada tetanus neonatorum
-  • Ibu yang tidak memiliki perlindungan imunisasi adekuat pada konteks tetanus neonatorum
-- [Manifestasi Klinis Tetanus] Sebutkan masa tunas dari beberapa hari hingga beberapa minggu; tanda klasik pada Manifestasi Klinis Tetanus. :: • Spasme otot di sekitar daerah yang terinfeksi
-  • Trismus / lockjaw
-  • Risus sardonicus
-  • Opisthotonus
-- [Profilaksis Tetanus pada Luka] Sebutkan urutan atau langkah pada Profilaksis Tetanus pada Luka? :: • Tentukan jenis luka: clean/minor atau dirty/major
-  • Tentukan apakah primary vaccination series sudah lengkap
-  • Hitung waktu sejak dosis terakhir
-  • Tentukan perlu booster atau tidak
-  • Tentukan apakah TIG profilaksis diperlukan
-- [Manifestasi Botulism] Sebutkan pola klasik pada Manifestasi Botulism (Tetanus & Infeksi Neuromuskular). :: • Diplopia
-  • Ptosis
-  • Blurred vision
-  • Dysarthria
-  • Dysphagia
-  • Dry mouth
-  • Kelemahan simetris
-  • Descending flaccid paralysis
-  • Gagal napas pada kasus berat
-- [Tata Laksana Botulism] Sebutkan prinsip utama pada Tata Laksana Botulism. :: • Airway dan monitoring respirasi
-  • Botulinum antitoxin sesegera mungkin pada suspected symptomatic botulism
-  • Jangan menunggu hasil laboratorium bila kecurigaan klinis sedang–tinggi
-  • Intubasi dan ventilasi mekanik bila fungsi respirasi menurun
-  • Pada wound botulism, sumber luka juga harus ditangani
-- [Tetanus vs Botulism vs Myasthenia vs Guillain–Barré] Sebutkan hal-hal penting tentang Myasthenia gravis pada Tetanus vs Botulism vs Myasthenia vs Guillain–Barré (Tetanus & Infeksi Neuromuskular). :: • Fatigable weakness
-  • Ocular/bulbar dominan
-  • Sensorik normal
-  • Tanpa demam dan tanpa riwayat toksin khas
-- [Tetanus vs Botulism vs Myasthenia vs Guillain–Barré] Sebutkan hal-hal penting tentang Guillain–Barré syndrome pada Tetanus vs Botulism vs Myasthenia vs Guillain–Barré (Tetanus & Infeksi Neuromuskular). :: • Ascending weakness lebih klasik
-  • Areflexia
-  • Dapat disertai gangguan otonom
-  • Tidak menyebabkan trismus atau risus sardonicus
-- [Faktor Risiko dan Jalan Masuk] Apa poin high-yield (pearl) tentang Faktor Risiko dan Jalan Masuk? :: “paku berkarat” bukan karena karatnya secara khusus menyebabkan tetanus. Risiko muncul karena luka tusuk dapat memasukkan spora ke jaringan dalam dengan kondisi anaerob.
+- [Tetanus] Toksin apa penyebab kekakuan otot pada penyakit tetanus? :: Tetanospasmin.
+- [Tetanus] Apa arti risus sardonicus pada seorang pasien tetanus? :: Spasme otot wajah seperti menyeringai.
+- [Tetanus] Apa fungsi tetanus immunoglobulin pada kasus yang aktif? :: Menetralkan toksin yang masih bebas.
+- [Tetanus] Mengapa penderita tetanus tetap harus diberikan vaksinasi? :: Penyakit tidak memberi kekebalan.
+- [Profilaksis] Apa profilaksis luka kotor dengan imunisasi tidak lengkap? :: Vaksin ditambah immunoglobulin tetanus.
+- [Profilaksis] Bagaimana mencegah penyakit tetanus pada bayi baru lahir? :: Imunisasi ibu dan perawatan tali pusat bersih.
+- [Profilaksis] Sebutkan tata laksana utama untuk seorang pasien tetanus. :: Rawat luka, antibiotik, TIG, atasi spasme.
+- [Profilaksis] Antibiotik apa pilihan yang dianjurkan pada penyakit tetanus? :: Metronidazol.

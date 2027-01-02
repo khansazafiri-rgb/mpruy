@@ -4,14 +4,6 @@
 
 **Mahasiswa diharapkan mampu**: (1) melokalisasi benda asing menurut riwayat dan gejala; (2) menerapkan ABC dan membedakan choking ringan vs obstruksi jalan napas berat; (3) menjelaskan pertolongan tersedak 2025 untuk bayi, anak dan dewasa; (4) memahami cara memilih instrumen otoskopi, nasal speculum dan suction/forceps oleh operator terlatih; (5) mengenali emergensi button battery, magnet multipel, benda tajam dan food bolus impaction; (6) memahami X-ray AP/lateral, CT, endoscopy/bronchoscopy dan keterbatasannya; (7) mengenali aspirasi yang tertunda meski pemeriksaan fisik dan X-ray normal; (8) menjelaskan risiko upaya pengambilan berulang; (9) menyelesaikan vignette klinis dan CBT.
 
-## High-Yield Core — Lokasi & Risiko Menentukan Penanganan {highyield}
-
-Corpus alienum THT berarti benda yang masuk dan tertahan di area telinga, hidung, orofaring-hipofaring atau saluran napas atas. Istilah “foreign body ingestion” mengacu pada benda yang tertelan ke saluran cerna/esofagus; “aspiration/inhalation” berarti masuk ke saluran napas. Dua jalur ini berbeda prioritas dan tata laksana meskipun awalnya sama-sama dilaporkan sebagai “tersedak”.
-
-MAYORITAS benda asing telinga/hidung pada anak adalah benda kecil seperti manik, fragmen mainan, biji, kapas atau serangga. Benda yang paling harus diprioritaskan: button/coin battery, magnet (terutama berpasangan), benda tajam, benda mengembang dalam air (water beads), dan objek yang menyebabkan airway compromise.
-
-**ATURAN EMERGENSI**: (1) airway/breathing selalu prioritas; (2) baterai kancing di hidung/telinga → ekstraksi sangat segera oleh klinisi kompeten; (3) baterai kancing di esofagus → endoscopic removal emergensi, target <2 jam; (4) tersedak dengan batuk tidak efektif/tidak bisa bicara → tindakan FBAO sesuai usia; (5) jangan mencoba 'mengorek' secara membuta. [RCH; AHA/AAP 2025; AAFP 2025]
-
 ## Anatomi Kunci — Telinga & Hidung
 
 External auditory canal (EAC) dibagi bagian lateral bertulang rawan dan medial bertulang; kanal relatif sempit di isthmus, dengan kulit yang rentan trauma. Tympanic membrane menutup ujung medial. Benda bulat, keras, licin dapat tersangkut dekat tympanic membrane; upaya forceps yang tidak tepat bisa justru mendorongnya semakin dalam, menimbulkan otalgia, perdarahan atau perforasi.
@@ -56,6 +48,10 @@ Serangga yang masih bergerak dapat menimbulkan ketidaknyamanan hebat, suara berd
 JANGAN gunakan cairan bila perforasi TM mungkin ada, riwayat operasi telinga tertentu, discharge/perdarahan yang mencurigakan atau jenis objek belum dipastikan. Bila pasien sangat nyeri, alat tidak memadai atau serangga dekat membran, konsultasi THT. Setelah pengambilan, periksa ulang kanal dan membrane timpani serta nilai sisa bagian tubuh serangga.
 
 **CBT**: “semua foreign body telinga boleh disiram air/minyak” SALAH; button battery dan organik mengembang adalah kontraindikasi khusus. [MSD External Ear, updated 2026]
+
+```visual
+{"jenis":"pohon","judul":"Benda asing di telinga atau hidung","simpul":{"b":{"tanya":"Baterai kancing atau magnet?","opsi":[{"t":"Ya","ke":"e"},{"t":"Tidak","ke":"s"}]},"s":{"tanya":"Serangga hidup?","opsi":[{"t":"Ya","ke":"i"},{"t":"Tidak","ke":"o"}]},"e":{"hasil":"Emergensi: rujuk segera","alasan":"Jangan irigasi","nada":"bad"},"i":{"hasil":"Matikan atau imobilkan dulu, lalu keluarkan","nada":"warn"},"o":{"hasil":"Keluarkan dengan alat sesuai bentuk; rujuk bila gagal sekali atau dua kali","alasan":"Biji-bijian jangan diirigasi","nada":"info"}},"labelHasil":"Tindakan","mulai":"b"}
+```
 
 ## Evaluasi Setelah Ekstraksi Telinga
 
@@ -176,6 +172,10 @@ Mild obstruction dengan batuk efektif: dorong batuk dan pantau, tidak langsung m
 
 Perlu menyesuaikan standar lokal, pelatihan BLS dan usia/ukuran pasien. [AHA 2025 Adult/Pediatric FBAO]
 
+```visual
+{"jenis":"alur","judul":"Tersedak berat pada anak 1 tahun ke atas dan dewasa","langkah":[{"t":"Bisa batuk kuat: dorong batuk","nada":"good"},{"t":"Tidak bisa bersuara: 5 tepukan punggung","nada":"warn"},{"t":"Lalu 5 hentakan perut","d":"Ulangi bergantian","nada":"warn"},{"t":"Tidak sadar: mulai RJP","nada":"bad"}]}
+```
+
 ## Tabel 12.2 — Algoritme FBAO Berdasarkan Usia
 
 Tabel 12.2. Intervensi mild vs severe FBAO pada bayi, anak dan dewasa sesuai AHA/AAP 2025, serta tindakan jika tidak sadar. Ini panduan edukasi BLS, bukan substitusi latihan praktik dan aktivasi ambulans.
@@ -240,21 +240,6 @@ LANGKAH 7 — Curiga aspirasi dengan gejala berlanjut walau X-ray normal → con
 
 LANGKAH 8 — Dokumentasikan hasil, nilai komplikasi dan instruksi pulang, serta edukasi prevention. [AAFP 2025; MSD 2025/2026; RCH 2026; AHA/AAP 2025]
 
-## Mini Vignette CBT — 10 Kasus High-Yield {highyield}
-
-- **KASUS 1**: Anak 5 tahun memasukkan manik halus ke liang telinga, benda terlihat dekat membran timpani. Orang tua telah mencoba forceps dua kali hingga berdarah. Hentikan upaya; rujuk THT karena risiko perforasi dan upaya berulang.
-- **KASUS 2**: Anak 4 tahun memasukkan kacang kering ke telinga. Ditanya apakah dapat disemprot air: tidak, karena bahan organik dapat mengembang dan memperburuk impaction.
-- **KASUS 3**: Perempuan 3 tahun ingus unilateral berbau busuk dua minggu, tanpa demam, sisi lain normal. Curiga nasal foreign body, periksa nasal cavity, bukan hanya treat allergic rhinitis.
-- **KASUS 4**: Anak 2 tahun hidung mengeluarkan cairan kemerahan; tampak baterai kancing. EMERGENSI ekstraksi THT segera, jangan irigasi dan jangan observasi 24 jam.
-- **KASUS 5**: Pria 35 tahun makan ikan, odynophagia focal menetap, tulang tak terlihat di orofaring, foto polos negatif. Masih mungkin fish bone radiolucent; evaluasi nasopharyngolaryngoscopy/CT atau endoskopi sesuai lokasi dan risiko.
-
-**KASUS 6**: Anak 18 bulan diduga menelan button battery satu jam lalu, masih dapat menelan. Rujuk IGD dan imaging segera; jika syarat National Capital Poison Center dipenuhi, 10 mL madu tiap 10 menit sampai 6 dosis saat menuju IGD tanpa menunda endoscopy. Jangan memberi madu pada bayi <12 bulan.
-
-- **KASUS 7**: Anak 4 tahun setelah bermain magnet ternyata menelan 3 magnet kuat. Ini high risk karena magnet dapat saling menarik melalui dinding usus; urgent GI/bedah bukan home observation.
-- **KASUS 8**: Anak 2 tahun tersedak kacang, kini tampak baik tetapi wheeze sebelah kiri selama seminggu dan X-ray tidak menunjukkan benda. Normal X-ray tidak menyingkirkan aspirasi; konsultasi bronchoscopy.
-- **KASUS 9**: Bayi 8 bulan tiba-tiba tidak mampu menangis, batuk tidak efektif, sianosis. Severe FBAO → 5 back blows dan 5 chest thrusts bergantian (AHA/AAP 2025); tidak abdominal thrust.
-- **KASUS 10**: Dewasa tersedak makanan, tidak bisa berbicara, masih sadar. Severe FBAO → 5 back blows + 5 abdominal thrusts bergantian sampai benda keluar atau tidak responsif; bila pingsan, mulai CPR. [AHA/AAP 2025]
-
 ## Clinical PEARLS & Exam Traps
 
 - “Benda asing di telinga selalu bisa dibilas air” SALAH: baterai, magnet, biji mengembang, dan perforasi TM merupakan pengecualian.
@@ -280,25 +265,36 @@ LANGKAH 8 — Dokumentasikan hasil, nilai komplikasi dan instruksi pulang, serta
 
 Corpus alienum THT dibagi menurut lokasi: telinga (otalgia/hearing loss, otoskopi, extraction terarah), hidung (unilateral foul discharge pada anak, rinoskopi), orofaring/hipofaring (odynophagia/foreign body sensation, scope THT), esofagus (drooling/dysphagia, imaging dan endoscopy), serta laryngotracheobronchial tree (choking/stridor/wheeze, airway + bronchoscopy). Identifikasi objek berbahaya: BUTTON BATTERY, MULTIPLE MAGNETS, SHARP OBJECTS dan WATER BEADS. Jangan irigasi telinga bila baterai/magnet/biji atau TM perforasi; jangan coba mengambil berulang. Baterai esofagus emergensi <2 jam. X-ray normal tidak mengeksklusi aspirasi. AHA/AAP 2025 severe FBAO infant = 5 back blows + 5 chest thrusts; ≥1 th/adult = 5 back blows + 5 abdominal thrusts; tidak responsif → CPR tanpa blind sweep. Semua tindakan endoskopik/ekstraksi invasif memerlukan operator kompeten.
 
+## High-Yield Core — Lokasi & Risiko Menentukan Penanganan {highyield}
+
+Corpus alienum THT berarti benda yang masuk dan tertahan di area telinga, hidung, orofaring-hipofaring atau saluran napas atas. Istilah “foreign body ingestion” mengacu pada benda yang tertelan ke saluran cerna/esofagus; “aspiration/inhalation” berarti masuk ke saluran napas. Dua jalur ini berbeda prioritas dan tata laksana meskipun awalnya sama-sama dilaporkan sebagai “tersedak”.
+
+MAYORITAS benda asing telinga/hidung pada anak adalah benda kecil seperti manik, fragmen mainan, biji, kapas atau serangga. Benda yang paling harus diprioritaskan: button/coin battery, magnet (terutama berpasangan), benda tajam, benda mengembang dalam air (water beads), dan objek yang menyebabkan airway compromise.
+
+**ATURAN EMERGENSI**: (1) airway/breathing selalu prioritas; (2) baterai kancing di hidung/telinga → ekstraksi sangat segera oleh klinisi kompeten; (3) baterai kancing di esofagus → endoscopic removal emergensi, target <2 jam; (4) tersedak dengan batuk tidak efektif/tidak bisa bicara → tindakan FBAO sesuai usia; (5) jangan mencoba 'mengorek' secara membuta. [RCH; AHA/AAP 2025; AAFP 2025]
+
+## Mini Vignette CBT — 10 Kasus High-Yield {highyield}
+
+- **KASUS 1**: Anak 5 tahun memasukkan manik halus ke liang telinga, benda terlihat dekat membran timpani. Orang tua telah mencoba forceps dua kali hingga berdarah. Hentikan upaya; rujuk THT karena risiko perforasi dan upaya berulang.
+- **KASUS 2**: Anak 4 tahun memasukkan kacang kering ke telinga. Ditanya apakah dapat disemprot air: tidak, karena bahan organik dapat mengembang dan memperburuk impaction.
+- **KASUS 3**: Perempuan 3 tahun ingus unilateral berbau busuk dua minggu, tanpa demam, sisi lain normal. Curiga nasal foreign body, periksa nasal cavity, bukan hanya treat allergic rhinitis.
+- **KASUS 4**: Anak 2 tahun hidung mengeluarkan cairan kemerahan; tampak baterai kancing. EMERGENSI ekstraksi THT segera, jangan irigasi dan jangan observasi 24 jam.
+- **KASUS 5**: Pria 35 tahun makan ikan, odynophagia focal menetap, tulang tak terlihat di orofaring, foto polos negatif. Masih mungkin fish bone radiolucent; evaluasi nasopharyngolaryngoscopy/CT atau endoskopi sesuai lokasi dan risiko.
+
+**KASUS 6**: Anak 18 bulan diduga menelan button battery satu jam lalu, masih dapat menelan. Rujuk IGD dan imaging segera; jika syarat National Capital Poison Center dipenuhi, 10 mL madu tiap 10 menit sampai 6 dosis saat menuju IGD tanpa menunda endoscopy. Jangan memberi madu pada bayi <12 bulan.
+
+- **KASUS 7**: Anak 4 tahun setelah bermain magnet ternyata menelan 3 magnet kuat. Ini high risk karena magnet dapat saling menarik melalui dinding usus; urgent GI/bedah bukan home observation.
+- **KASUS 8**: Anak 2 tahun tersedak kacang, kini tampak baik tetapi wheeze sebelah kiri selama seminggu dan X-ray tidak menunjukkan benda. Normal X-ray tidak menyingkirkan aspirasi; konsultasi bronchoscopy.
+- **KASUS 9**: Bayi 8 bulan tiba-tiba tidak mampu menangis, batuk tidak efektif, sianosis. Severe FBAO → 5 back blows dan 5 chest thrusts bergantian (AHA/AAP 2025); tidak abdominal thrust.
+- **KASUS 10**: Dewasa tersedak makanan, tidak bisa berbicara, masih sadar. Severe FBAO → 5 back blows + 5 abdominal thrusts bergantian sampai benda keluar atau tidak responsif; bila pingsan, mulai CPR. [AHA/AAP 2025]
+
 ## Flashcard {kartu}
 
-- [Corpus Alienum Telinga: Manifestasi Klinis] Pada Corpus Alienum Telinga: Manifestasi Klinis, apa gejalanya? :: Nyeri/tidak nyaman, rasa penuh, hearing loss konduktif sementara, tinnitus, iritasi, perdarahan, otorrhea berbau atau sensasi bergerak bila serangga hidup. Anak bisa mengusap/menarik telinga tanpa memberi riwayat jelas.
-- [Corpus Alienum Telinga: Manifestasi Klinis] Apa yang dimaksud dengan Otoskopi pada Corpus Alienum Telinga: Manifestasi Klinis? :: Nilai objek, ukuran, bentuk, jarak dari membrane timpani, apakah permukaan dapat dicengkeram, kondisi liang, otitis externa, dan integritas membran bila terlihat. Ketiadaan visualisasi membran akibat benda menutup kanal meningkatkan ketidakpastian tentang perforasi.
-- [Corpus Alienum Telinga: Manifestasi Klinis] Apa yang dimaksud dengan Diferensial pada Corpus Alienum Telinga: Manifestasi Klinis? :: Impacted cerumen, otitis externa, otomycosis, furunkel, polip kanal, dan kolesteatoma; bila 'benda' berdarah saat dimanipulasi, hentikan karena mungkin jaringan patologis. [MSD External Ear 2026]
-- [Button Battery di Esofagus: 2 Jam Bisa Berakibat Fatal] Pada Button Battery di Esofagus: 2 Jam Bisa Berakibat Fatal, apa interpretasinya? :: Lokasi benda pada X-ray sangat menentukan tingkat emergensi; setelah melewati esofagus, penanganan bergantung usia, ukuran baterai, gejala, waktu tertelan dan penilaian spesialis. Jangan menerapkan aturan 'semua baterai di lambung observasi' tanpa mengevaluasi risiko/cedera yang telah terjadi.
-- [FBAO (Foreign Body Airway Obstruction): Ringan vs Berat] Jelaskan MILD PARTIAL OBSTRUCTION dalam konteks FBAO (Foreign Body Airway Obstruction): Ringan vs Berat. :: Pasien masih bisa batuk efektif, bernapas dan/atau berbicara/menangis. Tindakan: anjurkan batuk, observasi ketat dan siapkan bantuan karena dapat memburuk. Jangan langsung melakukan dorongan perut/chest thrust bila masih batuk efektif.
-- [FBAO (Foreign Body Airway Obstruction): Ringan vs Berat] Apa yang dimaksud dengan SEVERE OBSTRUCTION pada FBAO (Foreign Body Airway Obstruction): Ringan vs Berat? :: Batuk lemah/tidak efektif atau tidak bersuara, tidak bisa bicara/menangis, sianosis, peningkatan distress, perubahan mental atau apnea. Aktifkan pertolongan darurat, lakukan FBAO rescue sesuai usia. Obstruksi total dapat berlanjut menjadi henti jantung dalam hitungan menit.
-- [Algoritme Tersedak Bayi <1 Tahun: AHA/Aap 2025] Apa yang dimaksud dengan Pembedaan high-yield pada Algoritme Tersedak Bayi <1 Tahun: AHA/Aap 2025? :: Chest THRUST untuk bayi tersedak SADAR berbeda dari chest COMPRESSIONS pada CPR bayi henti jantung. Posisi dan frekuensi keduanya berbeda; gunakan materi latihan resusitasi terstandar. [AHA/AAP Pediatric BLS, October 2025]
-- [Pemeriksaan & Endoskopi: Kapan ke THT, GI, Pulmonologi, atau Bedah?] Jelaskan TELINGA dalam konteks Pemeriksaan & Endoskopi: Kapan ke THT, GI, Pulmonologi, atau Bedah?. :: Otoskopi; dokter THT bila objek sulit, baterai/magnet, trauma, TM tidak dapat dinilai, pasien tidak kooperatif atau gagal upaya pertama.
-- [Pemeriksaan & Endoskopi: Kapan ke THT, GI, Pulmonologi, atau Bedah?] Jelaskan HIDUNG dalam konteks Pemeriksaan & Endoskopi: Kapan ke THT, GI, Pulmonologi, atau Bedah?. :: Inspeksi anterior/nasal endoscopy; THT segera untuk baterai/magnet, objek posterior/impacted, epistaksis berat atau kegagalan ekstraksi.
-- [Pemeriksaan & Endoskopi: Kapan ke THT, GI, Pulmonologi, atau Bedah?] Jelaskan OROFARING/HIPOFARING dalam konteks Pemeriksaan & Endoskopi: Kapan ke THT, GI, Pulmonologi, atau Bedah?. :: Visualisasi langsung, flexible nasopharyngolaryngoscopy; benda tajam/terjepit membutuhkan THT, dan ingested foreign body di inlet esofagus mungkin perlu THT/GI.
-- [Pemeriksaan & Endoskopi: Kapan ke THT, GI, Pulmonologi, atau Bedah?] Jelaskan ESOFAGUS dalam konteks Pemeriksaan & Endoskopi: Kapan ke THT, GI, Pulmonologi, atau Bedah?. :: Neck-chest-abdomen imaging sesuai objek, upper GI endoscopy untuk impaction/baterai; GI/bedah kolaborasi dengan THT/anestesi bila lokasi proksimal atau airway terancam.
-- [Pemeriksaan & Endoskopi: Kapan ke THT, GI, Pulmonologi, atau Bedah?] Jelaskan LARING–TRACHEA–BRONCHUS dalam konteks Pemeriksaan & Endoskopi: Kapan ke THT, GI, Pulmonologi, atau Bedah?. :: ABC/resuscitation, advanced airway/bronchoscopy oleh THT, pulmonolog/anaesthetist terlatih. Anak dengan severe FBAO tidak boleh diangkut sendirian tanpa emergency response. [AAFP 2025; RCH; MSD]
-- [Komplikasi Benda Asing THT] Apa yang dimaksud dengan TELINGA pada Komplikasi Benda Asing THT? :: Abrasi kanal, otitis externa, tympanic membrane perforation, conductive hearing loss, cedera ossicles bila trauma dalam; battery menyebabkan chemical/electrical necrosis.
-- [Komplikasi Benda Asing THT] Apa yang dimaksud dengan HIDUNG pada Komplikasi Benda Asing THT? :: Unilateral bacterial infection, necrosis septum, perforasi, synechiae, epistaksis, aspiration saat benda bergeser posterior; rhinolith dapat terbentuk pada kasus lama.
-- [Komplikasi Benda Asing THT] Apa yang dimaksud dengan FARING/ESOFAGUS pada Komplikasi Benda Asing THT? :: Abses, mucosal laceration, perforasi, mediastinitis, TE fistula atau perdarahan vaskular pada baterai; benda tajam paling berisiko perforation. Komplikasi esofagus dapat tertunda setelah removal button battery.
-- [Komplikasi Benda Asing THT] Apa yang dimaksud dengan SALURAN NAPAS pada Komplikasi Benda Asing THT? :: Asfiksia akut, hypoxemia, atelectasis, pneumonitis/pneumonia, bronchiectasis, granulation tissue, recurrent infection, atau trauma airway pada prosedur. Edukasi follow-up sesuai lokasi dan temuan; jangan meyakini 'objek sudah keluar maka pasti tidak ada cedera'. [RCH; Poison Control; AAFP]
-- [Instruksi Setelah Pengambilan & Keamanan Anak] Pada Instruksi Setelah Pengambilan & Keamanan Anak, apa pencegahan rumahnya? :: Simpan baterai kancing, magnet kuat, water beads, kacang/biji, manik, bagian mainan kecil dan benda tajam di luar jangkauan balita; kunci kompartemen baterai; pengawasan makan pada anak, hindari memberi makanan berisiko tersedak sesuai usia. [AAO-HNS Position 2024; RCH Battery Safety]
-- [Corpus Alienum THT] Apa yang dimaksud dengan MAYORITAS benda asing telinga/hidung pada anak pada Corpus Alienum THT? :: Benda kecil seperti manik, fragmen mainan, biji, kapas atau serangga. Benda yang paling harus diprioritaskan: button/coin battery, magnet (terutama berpasangan), benda tajam, benda mengembang dalam air (water beads), dan objek yang menyebabkan airway compromise
-- [Anatomi Kunci — Telinga & Hidung] Apa poin high-yield (pearl) tentang Anatomi Kunci — Telinga & Hidung? :: Ujung medial kanal dekat tympanic membrane tidak aman untuk ditarik asal-asalan. Pemeriksaan otoskopi dan visualisasi adekuat didahulukan.
-- [Aspirasi Benda Asing: Kapan Curiga?] Apa korelasi klinis dari Aspirasi Benda Asing: Kapan Curiga? :: Kacang tidak harus tampak sebagai objek radiopak; tanda sekunder berupa unilateral hyperinflation/air trapping mendukung obstruksi bronkus, tetapi X-ray normal juga tidak menyingkirkan aspirasi.
+- [Prioritas] Benda asing apa paling gawat dan harus segera dikeluarkan? :: Baterai kancing.
+- [Prioritas] Mengapa baterai kancing di hidung sangat berbahaya itu? :: Cepat menimbulkan luka bakar jaringan.
+- [Prioritas] Apa beda benda asing tertelan dengan yang teraspirasi? :: Aspirasi masuk saluran napas.
+- [Klinis] Apa yang dicurigai pada anak dengan pilek berbau satu sisi? :: Benda asing di hidung.
+- [Klinis] Apa yang dilakukan pada serangga hidup di telinga? :: Matikan dahulu dengan minyak, baru keluarkan.
+- [Klinis] Kapan irigasi telinga tidak boleh dilakukan pada pasien? :: Baterai, benda organik, atau membran perforasi.
+- [Klinis] Apa gejala khas tersedak benda asing di saluran napas? :: Batuk mendadak, mengi, sesak.
+- [Klinis] Apa tindakan pada sumbatan napas total orang dewasa sadar? :: Manuver Heimlich.

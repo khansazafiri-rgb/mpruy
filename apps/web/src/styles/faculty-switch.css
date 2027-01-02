@@ -1,0 +1,13 @@
+/* Pemilih materi fakultas di halaman Mata kuliah. */
+.faculty-switch { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.faculty-switch button { display: flex; align-items: center; gap: 12px; min-width: 0; min-height: 76px; padding: 10px 16px; text-align: left; border: 2px solid rgb(var(--line)); border-radius: 20px; background: rgb(var(--surface)); transition: border-color .15s, transform .15s; }
+.faculty-switch button:hover { transform: translateY(-2px); }
+.faculty-switch button:focus-visible { outline: 3px solid rgb(var(--brand)); outline-offset: 2px; }
+.faculty-switch button[aria-checked='true'] { border-color: rgb(var(--brand)); background: rgb(var(--brand-soft)); }
+.faculty-switch b { display: block; font-size: 16px; line-height: 1.25; }
+.faculty-switch small { display: block; font-size: 13px; color: rgb(var(--ink-muted)); }
+@media (max-width: 640px) {
+  .faculty-switch button { flex-direction: column; justify-content: center; gap: 4px; padding: 10px 6px; text-align: center; }
+  .faculty-switch b { font-size: 14px; }
+  .faculty-switch small { display: none; }
+}

@@ -4,13 +4,6 @@
 
 Setelah mempelajari bab ini, mahasiswa diharapkan mampu mengenali ADHD dan autism spectrum disorder (ASD) sebagai neurodevelopmental disorders, membedakan variasi perkembangan normal dari gejala yang menyebabkan impairment, melakukan assessment berbasis developmental history dan multi-informant collateral, menyusun differential diagnosis dan komorbiditas penting, serta memahami prinsip intervensi psikososial, edukasional, dan farmakologis yang evidence-based.
 
-## High-Yield Core: Neurodevelopmental ≠ “Anak Nakal” atau “Kurang Dididik” {highyield}
-
-ADHD dan ASD adalah gangguan neurodevelopmental. Gejalanya muncul dalam periode perkembangan dan memengaruhi fungsi personal, sosial, akademik, atau aktivitas sehari-hari. Anak yang aktif, pemalu, memiliki minat tertentu, terlambat bicara, atau sulit diatur tidak otomatis memiliki ADHD atau ASD. Diagnosis membutuhkan pola gejala yang persisten, tidak sesuai dengan tahap perkembangan, menimbulkan impairment, dan tidak lebih baik dijelaskan oleh kondisi lain.
-
-> [!highyield] EXAM PEARL
-> Pertanyaan utama bukan “apakah perilaku ini ada?”, tetapi “apakah perilaku ini berlebihan untuk usia perkembangan, persisten, terjadi dalam konteks yang relevan, dan mengganggu fungsi?”
-
 ## Developmental Approach: Nilai Anak Sesuai Usia Perkembangan
 
 Assessment psikiatri anak harus selalu memakai lensa perkembangan. Nilai usia kronologis dan developmental level, onset serta trajectory gejala, milestone bahasa-motor-sosial, riwayat prenatal/perinatal, pola bermain, hubungan dengan caregiver dan teman sebaya, kemampuan akademik, perilaku di rumah dan sekolah, serta perubahan fungsi dari waktu ke waktu.
@@ -139,6 +132,10 @@ Red flags meliputi berkurangnya joint attention atau social reciprocity, kurang 
 
 Regression memerlukan evaluasi luas. Kehilangan bahasa atau kemampuan motorik yang cepat/progresif tidak boleh otomatis diberi label “autism regression”; pikirkan epilepsy, neurodegenerative/metabolic disease, hearing loss, catatonia, dan kondisi neurologis lain sesuai konteks.
 
+```visual
+{"jenis":"pasangan","judul":"Tanda waspada perkembangan","pasangan":[{"a":"12 bulan","b":"Tidak mengoceh atau menunjuk"},{"a":"16 bulan","b":"Belum ada satu kata"},{"a":"24 bulan","b":"Belum ada frasa dua kata"},{"a":"Usia berapa pun","b":"Kehilangan kemampuan yang sudah ada"}]}
+```
+
 ## Screening ≠ Diagnosis
 
 Developmental dan autism screening tools membantu mengidentifikasi anak yang perlu evaluasi lebih lanjut. Positive screen bukan diagnosis, dan negative screen tidak menyingkirkan ASD bila concern klinis tetap kuat. Hasil harus diintegrasikan dengan developmental history, direct observation, informasi keluarga-sekolah, serta penilaian bahasa, kognitif, dan adaptive functioning.
@@ -202,6 +199,10 @@ Monitoring meliputi weight/BMI, appetite, metabolic parameters sesuai konteks, s
 
 Co-occurrence ADHD dan ASD cukup sering. Anak dengan ASD yang juga memenuhi kriteria ADHD dapat memperoleh manfaat dari ADHD pharmacotherapy, tetapi tolerability dan target fungsi perlu dipantau hati-hati. Inattention pada ASD juga dapat muncul akibat sensory overload, anxiety, poor sleep, language demands, atau task mismatch; jangan langsung menyebut semua distractibility sebagai ADHD.
 
+```visual
+{"jenis":"banding","judul":"ADHD atau spektrum autisme","panel":[{"judul":"ADHD","nilai":["Kurang perhatian, hiperaktif, impulsif","Muncul di lebih dari satu tempat"],"nada":"warn"},{"judul":"Autisme","nilai":["Gangguan komunikasi sosial dan perilaku berulang terbatas","Sejak masa perkembangan dini"],"nada":"info"}],"baris":["Inti","Syarat"]}
+```
+
 ## Red Flags / Urgent Referral
 
 Perlu evaluasi segera bila terdapat regression akut/progresif, new-onset seizure, focal neurological deficit, severe self-injury, suicidal ideation, dangerous aggression, malnutrition/dehydration akibat feeding restriction, suspected abuse/neglect, psychosis, catatonia, atau perubahan perilaku akut yang menimbulkan kecurigaan kondisi medis serius.
@@ -245,31 +246,20 @@ ADHD adalah pola persisten inattention dan/atau hyperactivity-impulsivity yang t
 
 ASD ditandai oleh persistent difficulties dalam social communication/reciprocal interaction serta restricted/repetitive/inflexible patterns. Assessment bersifat developmental dan multidimensional; screening bukan diagnosis. Intervensi ditujukan pada komunikasi, adaptive function, participation, dan quality of life. Obat tidak mengobati core ASD; risperidone/aripiprazole terutama dipertimbangkan untuk severe irritability pada kasus terpilih.
 
+## High-Yield Core: Neurodevelopmental ≠ “Anak Nakal” atau “Kurang Dididik” {highyield}
+
+ADHD dan ASD adalah gangguan neurodevelopmental. Gejalanya muncul dalam periode perkembangan dan memengaruhi fungsi personal, sosial, akademik, atau aktivitas sehari-hari. Anak yang aktif, pemalu, memiliki minat tertentu, terlambat bicara, atau sulit diatur tidak otomatis memiliki ADHD atau ASD. Diagnosis membutuhkan pola gejala yang persisten, tidak sesuai dengan tahap perkembangan, menimbulkan impairment, dan tidak lebih baik dijelaskan oleh kondisi lain.
+
+> [!highyield] EXAM PEARL
+> Pertanyaan utama bukan “apakah perilaku ini ada?”, tetapi “apakah perilaku ini berlebihan untuk usia perkembangan, persisten, terjadi dalam konteks yang relevan, dan mengganggu fungsi?”
+
 ## Flashcard {kartu}
 
-- [Cross-Setting dan Collateral History] Apa yang dimaksud dengan Pertanyaan praktis pada Cross-Setting dan Collateral History? :: Kapan gejala paling berat? Pada tugas apa? Siapa yang melihatnya? Apa konsekuensinya? Adakah setting di mana anak berfungsi sangat baik, dan mengapa?
-- [Gangguan Perkembangan Anak (ADHD, Autisme)] Apa yang dimaksud dengan ADHD dan ASD pada Gangguan Perkembangan Anak (ADHD, Autisme)? :: Gangguan neurodevelopmental. Gejalanya muncul dalam periode perkembangan dan memengaruhi fungsi personal, sosial, akademik, atau aktivitas sehari-hari. Anak yang aktif, pemalu, memiliki minat tertentu, terlambat bicara, atau sulit diatur tidak otomatis memiliki ADHD atau ASD. Diagnosis membutuhkan pola gejala yang persisten, tidak sesuai dengan tahap perkembangan, menimbulkan impairment, dan tidak lebih baik dijelaskan oleh kondisi lain
-- [High-Yield Core: Neurodevelopmental ≠ “Anak Nakal” atau “Kurang Dididik”] Apa poin high-yield (pearl) tentang High-Yield Core: Neurodevelopmental ≠ “Anak Nakal” atau “Kurang Dididik”? :: Pertanyaan utama bukan “apakah perilaku ini ada?”, tetapi “apakah perilaku ini berlebihan untuk usia perkembangan, persisten, terjadi dalam konteks yang relevan, dan mengganggu fungsi?”
-- [Inattention: Apa yang Dicari?] Apa jebakan yang sering muncul pada soal tentang Inattention: Apa yang Dicari? :: “tidak fokus saat matematika” saja tidak cukup. Bisa terdapat learning disorder, anxiety terkait performa, gangguan tidur, kebosanan, atau mismatch dengan metode pembelajaran.
-- [Domain 1 ASD: Social Communication & Interaction] Apa jebakan yang sering muncul pada soal tentang Domain 1 ASD: Social Communication & Interaction? :: Poor eye contact bukan sinonim autism. Sebaliknya, eye contact yang tampak baik pada interview singkat juga tidak menyingkirkan ASD.
-- [Komorbiditas ASD] Apa korelasi klinis dari Komorbiditas ASD (Gangguan Perkembangan Anak (ADHD, Autisme))? :: Perubahan perilaku mendadak pada anak dengan ASD harus memicu pencarian penyebab medis dan lingkungan—misalnya pain, constipation, dental problem, infection, sleep deprivation, adverse drug effect, bullying, atau communication frustration—sebelum menambah psychotropic medication.
-- Jelaskan developmental Approach: Nilai Anak Sesuai Usia Perkembangan. :: Assessment psikiatri anak harus selalu memakai lensa perkembangan.
-- Jelaskan adhd: Definisi Klinis (Gangguan Perkembangan Anak (ADHD, Autisme)). :: Attention-deficit/hyperactivity disorder (ADHD) ditandai oleh pola persisten inattention dan/atau hyperactivity-impulsivity yang tidak sesuai dengan level perkembangan dan secara nyata mengganggu fungsi.
-- Jelaskan inattention: Apa yang Dicari? (Gangguan Perkembangan Anak (ADHD, Autisme)). :: Manifestasi yang sering ditemukan meliputi sulit mempertahankan perhatian, tampak tidak mendengarkan, gagal menyelesaikan tugas, kesulitan mengorganisasi aktivitas, sering kehilangan barang, mudah terdistraksi, pelupa, dan menghindari tugas yang membutuhkan sustained mental effort.
-- Apa yang dimaksud dengan Hyperactivity-Impulsivity (Gangguan Perkembangan Anak (ADHD, Autisme))? :: Hyperactivity dapat berupa sering meninggalkan tempat duduk, berlari atau memanjat pada situasi yang tidak sesuai, sulit melakukan aktivitas dengan tenang, tampak selalu “on the go”, atau berbicara berlebihan.
-- Jelaskan Cross-Setting dan Collateral History (Gangguan Perkembangan Anak (ADHD, Autisme)). :: Informasi dari anak, orang tua/caregiver, dan guru sangat penting. Tidak adanya kesesuaian sempurna antar-informan bukan berarti salah satu pihak “bohong”; anak dapat berfungsi berbeda tergantung struktur lingkungan, tuntutan, novelty, reinforcement, dan hubungan interpersonal.
-- Jelaskan differential Diagnosis Adhd (Gangguan Perkembangan Anak (ADHD, Autisme)). :: Pertimbangkan insufficient sleep atau obstructive sleep apnea, anxiety disorder, depressive disorder, trauma/PTSD, specific learning disorder, intellectual developmental disorder, ASD, bipolar disorder, tic disorders, epilepsy, hearing/visual impairment, efek obat atau zat, dan lingkungan yang tidak stabil.
-- Jelaskan komorbiditas Adhd (Gangguan Perkembangan Anak (ADHD, Autisme)). :: Komorbiditas sering berupa learning disorder, oppositional defiant disorder/conduct problems, anxiety, depression, tic disorder, ASD, dan sleep disorder. Pada remaja, evaluasi substance use, driving risk, perilaku seksual berisiko, self-harm, masalah disiplin, dan school dropout.
-- Jelaskan management Adhd: Target = Function, Bukan “Membuat Anak Diam”. :: Target terapi adalah perbaikan fungsi, keselamatan, kemampuan belajar, hubungan interpersonal, self-esteem, dan kualitas hidup. Rencana terapi mempertimbangkan usia, beratnya impairment, komorbiditas, preferensi anak-keluarga, tuntutan sekolah, dan akses terhadap intervensi.
-- Jelaskan stimulants: Pilar Farmakoterapi Adhd (Gangguan Perkembangan Anak (ADHD, Autisme)). :: Methylphenidate dan amphetamine-class stimulants memiliki evidence kuat untuk penurunan gejala ADHD jangka pendek. Pemilihan sediaan immediate- vs extended-release disesuaikan dengan durasi kebutuhan, adherence, efek samping, risiko diversion, serta jadwal sekolah.
-- Apa yang dimaksud dengan Non-Stimulants (Gangguan Perkembangan Anak (ADHD, Autisme))? :: Atomoxetine dan alpha-2 adrenergic agonists seperti guanfacine atau clonidine merupakan pilihan penting ketika stimulant tidak efektif, tidak ditoleransi, terdapat kekhawatiran misuse/diversion, atau profil komorbiditas tertentu mendukung penggunaannya.
-- Jelaskan adverse Effects dan Exam Traps Adhd. :: Stimulants dapat menyebabkan appetite suppression, weight loss, insomnia, headache, abdominal discomfort, serta peningkatan kecil HR/BP. Tics yang muncul saat terapi tidak otomatis berarti stimulant harus dihentikan; nilai hubungan temporal, severity, dan alternative explanations.
-- Jelaskan domain 1 ASD: Social Communication & Interaction. :: Nilai social-emotional reciprocity, penggunaan dan pemahaman komunikasi verbal-nonverbal, serta kemampuan membangun dan mempertahankan hubungan sesuai usia perkembangan.
-- Jelaskan domain 2 ASD: Restricted/Repetitive & Inflexible Patterns. :: Manifestasi dapat meliputi repetitive motor movements atau speech, insistence on sameness, rigid routines, distress saat perubahan, highly focused interests, serta hyper- atau hyporeactivity terhadap sensory input. Satu kebiasaan repetitif saja tidak cukup; nilai keseluruhan pola, onset perkembangan, dan impairment.
-- Jelaskan screening ≠ Diagnosis (Gangguan Perkembangan Anak (ADHD, Autisme)). :: Developmental dan autism screening tools membantu mengidentifikasi anak yang perlu evaluasi lebih lanjut.
-- Jelaskan asd Specifiers: Jangan Pakai Label “High/Low Functioning” Secara Serampangan. :: Istilah “high-functioning” atau “low-functioning” dapat menutupi kebutuhan dukungan yang sebenarnya. Lebih informatif mendeskripsikan kemampuan bahasa fungsional, intellectual functioning, adaptive skills, sensory profile, motor skills, behavioral regulation, dan support needs pada konteks tertentu.
-- Jelaskan differential Diagnosis ASD (Gangguan Perkembangan Anak (ADHD, Autisme)). :: Pertimbangkan developmental language disorder, social communication disorder, intellectual developmental disorder, hearing impairment, severe anxiety/selective mutism, ADHD, trauma-related conditions, attachment-related problems, OCD, stereotypic movement disorder, serta neurogenetic conditions.
-- Jelaskan intervensi ASD: Prinsip Utama (Gangguan Perkembangan Anak (ADHD, Autisme)). :: Tidak ada satu terapi yang cocok untuk semua individu. Target intervensi adalah meningkatkan communication, adaptive skills, participation, learning, emotional regulation, safety, dan quality of life sesuai kebutuhan individu dan keluarga. Intervensi juga harus mempertimbangkan lingkungan sekolah dan dukungan caregiver.
-- Jelaskan communication dan Sensory Support (Gangguan Perkembangan Anak (ADHD, Autisme)). :: Gunakan komunikasi yang jelas dan konkret, predictable routines, visual schedules, adequate processing time, dan modifikasi lingkungan bila sensory overload memicu distress.
-- Jelaskan medication in ASD: Treat Target Symptoms, Not “Autism Itself”. :: Saat ini farmakoterapi tidak digunakan untuk “menyembuhkan autism” atau menghapus core social-communication differences.
-- Jelaskan adhd + Asd: Overlap Yang Sering. :: Co-occurrence ADHD dan ASD cukup sering.
+- [ADHD] Sebutkan tiga gejala inti pada gangguan ADHD anak. :: Inatensi, hiperaktivitas, impulsivitas.
+- [ADHD] Di berapa lingkungan gejala ADHD minimal harus tampak? :: Dua lingkungan atau lebih.
+- [ADHD] Sebelum usia berapa gejala ADHD harus sudah muncul? :: Sebelum 12 tahun.
+- [ADHD] Obat golongan apa lini pertama pada gangguan ADHD? :: Stimulan (metilfenidat).
+- [ADHD] Apa yang perlu dipantau pada anak pemakai metilfenidat? :: Tinggi, berat badan, tidur, nadi, tekanan darah.
+- [Autisme] Sebutkan dua kelompok gejala utama spektrum autisme (ASD). :: Gangguan komunikasi sosial dan perilaku repetitif.
+- [Autisme] Apa tata laksana utama pada anak dengan autisme? :: Intervensi perilaku dan pendidikan dini.
+- [Autisme] Apa tanda dini yang patut dicurigai sebagai autisme? :: Kontak mata kurang, tak menoleh dipanggil.

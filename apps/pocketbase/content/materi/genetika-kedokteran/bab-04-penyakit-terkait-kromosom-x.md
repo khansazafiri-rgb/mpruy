@@ -53,6 +53,10 @@ Perempuan dapat menunjukkan fenotipe XLR bila:
 > [!highyield] High-yield
 > Carrier perempuan bukan selalu “100% sehat”. Karena X-inactivation, sebagian carrier dapat memiliki gejala ringan sampai bermakna.
 
+```visual
+{"jenis":"pohon","judul":"Kapan perempuan bisa terkena penyakit X resesif","simpul":{"a":{"tanya":"Keadaan perempuan itu?","opsi":[{"t":"Ayah sakit dan ibu pembawa","ke":"h"},{"t":"Kromosom X sehat banyak dinonaktifkan","ke":"l"},{"t":"Hanya punya satu X","ke":"t"}]},"h":{"hasil":"Homozigot","alasan":"Kedua X membawa varian","nada":"bad"},"l":{"hasil":"Lyonisasi tidak seimbang","alasan":"Pembawa bisa bergejala","nada":"warn"},"t":{"hasil":"Sindrom Turner","alasan":"Varian pada satu-satunya X langsung tampak","nada":"warn"}},"labelHasil":"Penjelasan","mulai":"a"}
+```
+
 ## X-Inactivation / Lyonization
 
 - Pada awal perkembangan embrio perempuan, salah satu kromosom X pada tiap sel somatik diinaktivasi secara epigenetik.
@@ -205,6 +209,10 @@ Temuan:
 - bite cells.
 
 **Jebakan laboratorium**: Pada fase hemolisis akut, hasil assay G6PD dapat tampak relatif normal karena eritrosit tua yang paling defisien telah mengalami hemolisis dan sirkulasi dipenuhi retikulosit yang memiliki aktivitas G6PD lebih tinggi.
+
+```visual
+{"jenis":"pasangan","judul":"Cocokkan penyakit terkait X","pasangan":[{"a":"Hemofilia A","b":"Faktor VIII"},{"a":"Duchenne","b":"Distrofin hilang"},{"a":"Defisiensi G6PD","b":"Hemolisis setelah stres oksidan"},{"a":"Fragile X","b":"Pengulangan CGG"},{"a":"Lesch-Nyhan","b":"Enzim HGPRT"}]}
+```
 
 ## Red–Green Color Vision Deficiency
 
@@ -429,6 +437,9 @@ Autosomal recessive:
 
 - Setiap anak, laki-laki maupun perempuan, memiliki 50% peluang mewarisi alel mutan.
 
+> [!highyield] Tidak ada ayah ke anak laki-laki
+> - Ayah memberikan kromosom Y kepada anak laki-lakinya, jadi penularan ayah ke anak laki-laki menyingkirkan terkait X
+
 ## Diagnosis Molekuler — Pilih Tes Berdasarkan Penyakit
 
 - Single nucleotide/small variant → sequencing.
@@ -438,6 +449,28 @@ Autosomal recessive:
 
 > [!warning] Penting
 > Tes “genetik” bukan satu tes tunggal. Metode harus disesuaikan dengan tipe mutasi yang dicurigai.
+
+## Pola Kasus Klinis yang Sering Keluar
+
+**Pattern 1**: Anak laki-laki, recurrent hemarthrosis, aPTT memanjang, maternal uncle dengan keluhan sama. → Hemophilia A/B; pikirkan X-linked recessive.
+
+**Pattern 2**: Anak laki-laki usia dini dengan proximal weakness, Gowers sign, calf pseudohypertrophy, CK sangat tinggi. → Duchenne muscular dystrophy.
+
+**Pattern 3**: Pria mengalami hemolysis setelah primaquine/fava beans, ditemukan bite cells. → G6PD deficiency.
+
+**Pattern 4**: Anak laki-laki dengan intellectual disability, large ears, long face, macroorchidism. → Fragile X syndrome.
+
+**Pattern 5**: Pedigree menunjukkan ayah affected dan seluruh anak perempuan affected tanpa anak laki-laki affected. → X-linked dominant.
+
+**Pattern 6**: Laki-laki infant dengan hyperammonemia dan urinary orotic acid tinggi. → OTC deficiency.
+
+## Tambahan: Detail yang Muncul di Soal
+
+- **Hemofilia A berat**: inversi pada gen **F8** merusak susunan gen sehingga faktor VIII fungsional tidak terbentuk. Hasil lab: PT normal, **aPTT memanjang**.
+- **DMD**: delesi atau duplikasi ekson dicari dengan **MLPA**. Perempuan pembawa tetap perlu evaluasi jantung berkala.
+- **Buta warna merah-hijau**: gen opsin berderet berdekatan sehingga mudah terjadi **rekombinasi tidak seimbang**.
+- **Mosaik germinal** pada ibu: risiko berulang tetap ada walaupun tes darah ibu negatif.
+- Perempuan bisa terkena resesif terkait-X bila: inaktivasi X menyimpang, kariotipe 45,X, atau kedua X membawa varian.
 
 ## High-Yield Traps {highyield}
 
@@ -454,20 +487,6 @@ Autosomal recessive:
 11. OTC deficiency = X-linked + hyperammonemia + ↑urinary orotic acid.
 12. Pseudoautosomal genes dapat melanggar aturan “no father-to-son”.
 
-## Pola Kasus Klinis yang Sering Keluar
-
-**Pattern 1**: Anak laki-laki, recurrent hemarthrosis, aPTT memanjang, maternal uncle dengan keluhan sama. → Hemophilia A/B; pikirkan X-linked recessive.
-
-**Pattern 2**: Anak laki-laki usia dini dengan proximal weakness, Gowers sign, calf pseudohypertrophy, CK sangat tinggi. → Duchenne muscular dystrophy.
-
-**Pattern 3**: Pria mengalami hemolysis setelah primaquine/fava beans, ditemukan bite cells. → G6PD deficiency.
-
-**Pattern 4**: Anak laki-laki dengan intellectual disability, large ears, long face, macroorchidism. → Fragile X syndrome.
-
-**Pattern 5**: Pedigree menunjukkan ayah affected dan seluruh anak perempuan affected tanpa anak laki-laki affected. → X-linked dominant.
-
-**Pattern 6**: Laki-laki infant dengan hyperammonemia dan urinary orotic acid tinggi. → OTC deficiency.
-
 ## Ringkasan 30 Detik {highyield}
 
 - X-linked klasik → TIDAK ada father-to-son transmission.
@@ -483,87 +502,19 @@ Autosomal recessive:
 
 ## Flashcard {kartu}
 
-- [X-Linked Recessive (XLR)] Jelaskan Setiap anak laki-laki dalam konteks X-Linked Recessive (Penyakit Terkait Kromosom X). :: 50% affected, 50% normal.
-- [X-Linked Recessive (XLR)] Jelaskan Setiap anak perempuan dalam konteks X-Linked Recessive (Penyakit Terkait Kromosom X). :: 50% carrier, 50% non-carrier.
-- [X-Inactivation / Lyonization] Jelaskan Rumus Barr body dalam konteks X-Inactivation / Lyonization. :: Jumlah Barr body ≈ jumlah kromosom X − 1.
-- [Fragile X Syndrome] Pada Fragile X Syndrome, apa mekanismenya (Penyakit Terkait Kromosom X)? :: Normal repeat → premutation → full mutation.
-- [Fragile X Syndrome] Apa yang dimaksud dengan Anticipation pada Fragile X Syndrome? :: Repeat dapat bertambah antar generasi sehingga risiko/keparahan dapat meningkat pada keturunan berikutnya.
-- [X-Linked Hypophosphatemic Rickets] Pada X-Linked Hypophosphatemic Rickets, apa pedigree cluenya? :: Affected father → seluruh daughters affected, tidak ada sons affected melalui ayah.
-- [Pola Kasus Klinis yang Sering Keluar] Apa yang dimaksud dengan Pattern 1 pada Penyakit Terkait Kromosom X? :: Anak laki-laki, recurrent hemarthrosis, aPTT memanjang, maternal uncle dengan keluhan sama. → Hemophilia A/B; pikirkan X-linked recessive.
-- [Pola Kasus Klinis yang Sering Keluar] Apa yang dimaksud dengan Pattern 2 pada Penyakit Terkait Kromosom X? :: Anak laki-laki usia dini dengan proximal weakness, Gowers sign, calf pseudohypertrophy, CK sangat tinggi. → Duchenne muscular dystrophy.
-- [Pola Kasus Klinis yang Sering Keluar] Apa yang dimaksud dengan Pattern 3 pada Penyakit Terkait Kromosom X? :: Pria mengalami hemolysis setelah primaquine/fava beans, ditemukan bite cells. → G6PD deficiency.
-- [Pola Kasus Klinis yang Sering Keluar] Apa yang dimaksud dengan Pattern 4 pada Penyakit Terkait Kromosom X? :: Anak laki-laki dengan intellectual disability, large ears, long face, macroorchidism. → Fragile X syndrome.
-- [Pola Kasus Klinis yang Sering Keluar] Apa yang dimaksud dengan Pattern 5 pada Penyakit Terkait Kromosom X? :: Pedigree menunjukkan ayah affected dan seluruh anak perempuan affected tanpa anak laki-laki affected. → X-linked dominant.
-- [Pola Kasus Klinis yang Sering Keluar] Apa yang dimaksud dengan Pattern 6 pada Penyakit Terkait Kromosom X? :: Laki-laki infant dengan hyperammonemia dan urinary orotic acid tinggi. → OTC deficiency.
-- [Penyakit Terkait Kromosom X] Apa yang perlu diingat tentang Affected father XLD pada Penyakit Terkait Kromosom X? :: Semua daughters affected
-- [Penyakit Terkait Kromosom X] Apa jawaban atau kesimpulan untuk petunjuk berikut: Affected father XLR + normal mother pada Penyakit Terkait Kromosom X? :: Semua daughters carrier, sons normal terhadap alel ayah
-- [Penyakit Terkait Kromosom X] Apa yang perlu diingat tentang Carrier XLR mother pada Penyakit Terkait Kromosom X? :: 50% sons affected
-- [Penyakit Terkait Kromosom X] Apa yang dimaksud dengan Barr body pada Penyakit Terkait Kromosom X? :: Jumlah X − 1
-- [Penyakit Terkait Kromosom X] Apa yang dimaksud dengan DMD pada Penyakit Terkait Kromosom X? :: Dystrophin, biasanya out-of-frame; Becker biasanya in-frame
-- [Penyakit Terkait Kromosom X] Apa yang perlu diingat tentang G6PD deficiency pada Penyakit Terkait Kromosom X? :: Oxidative hemolysis, Heinz bodies, bite cells
-- [Penyakit Terkait Kromosom X] Apa yang dimaksud dengan Fragile X pada Penyakit Terkait Kromosom X? :: FMR1 CGG repeat + methylation/silencing
-- [Penyakit Terkait Kromosom X] Apa yang dimaksud dengan OTC deficiency pada Penyakit Terkait Kromosom X? :: X-linked + hyperammonemia + ↑urinary orotic acid
-- [Penyakit Terkait Kromosom X] Apa yang perlu diingat tentang X-linked klasik pada Penyakit Terkait Kromosom X? :: TIDAK ada father-to-son transmission
-- [Penyakit Terkait Kromosom X] Apa yang perlu diingat tentang XLD: affected father pada Penyakit Terkait Kromosom X? :: Seluruh daughters affected, sons tidak
-- [Penyakit Terkait Kromosom X] Apa yang dimaksud dengan G6PD pada Penyakit Terkait Kromosom X? :: Oxidative hemolysis, Heinz bodies, bite cells
-- [Penyakit Terkait Kromosom X] Apa yang dimaksud dengan OTC pada Penyakit Terkait Kromosom X? :: Hyperammonemia + orotic acid ↑
-- [X-Linked Recessive (XLR)] Sebutkan karakteristik pedigree pada X-Linked Recessive (Penyakit Terkait Kromosom X). :: • Lebih sering mengenai laki-laki
-  • Dapat melewati satu atau beberapa generasi melalui perempuan carrier
-  • Tidak ada transmisi ayah → anak laki-laki
-  • Anak laki-laki affected biasanya mendapat alel mutan dari ibu carrier
-  • Perempuan affected jauh lebih jarang
-- [X-Linked Dominant (XLD)] Sebutkan pola pedigree pada X-Linked Dominant (Penyakit Terkait Kromosom X). :: • Dapat mengenai laki-laki dan perempuan
-  • Sering tampak vertikal antar generasi
-  • Tidak ada father-to-son transmission
-- [Hemophilia A & B] Sebutkan hal-hal penting tentang Hemophilia B pada Hemophilia A & B (Penyakit Terkait Kromosom X). :: • Gen: F9
-  • Kekurangan factor IX
-  • Juga X-linked recessive
-- [Hemophilia A & B] Sebutkan pola laboratorium klasik pada Hemophilia A & B. :: • APTT memanjang
-  • PT umumnya normal
-  • Platelet count normal
-  • Bleeding time/primary hemostasis umumnya normal
-- [Hemophilia A & B] Sebutkan hal-hal penting tentang Clinical genetics pada Hemophilia A & B (Penyakit Terkait Kromosom X). :: • Family history dapat membantu tetapi mutasi de novo tetap mungkin
-  • Carrier perempuan dapat memiliki factor level rendah karena lyonization dan dapat mengalami bleeding tendency
-- [Duchenne & Becker Muscular Dystrophy] Sebutkan hal-hal penting tentang Duchenne muscular dystrophy (DMD) pada Duchenne & Becker Muscular Dystrophy. :: • X-linked recessive
-  • Biasanya akibat mutasi yang menyebabkan out-of-frame transcript → dystrophin sangat sedikit/absen
-  • Onset usia dini
-  • Progressive proximal muscle weakness
-  • Gowers sign
-  • Calf pseudohypertrophy
-  • Serum CK sangat tinggi
-  • Cardiomyopathy dan respiratory muscle weakness dapat terjadi
-- [Duchenne & Becker Muscular Dystrophy] Sebutkan pemeriksaan genetik pada Duchenne & Becker Muscular Dystrophy. :: • Deletion/duplication analysis seperti MLPA berguna karena banyak kasus melibatkan copy-number change
-  • Sequencing digunakan untuk varian kecil bila deletion/duplication tidak ditemukan
-- [Lesch–Nyhan Syndrome] Sebutkan hal-hal penting tentang Clinical clues pada Lesch–Nyhan Syndrome (Penyakit Terkait Kromosom X). :: • Hyperuricemia
-  • Neurologic dysfunction/dystonia
-  • Self-injurious behavior
-- [Fabry Disease] Sebutkan manifestasi klasik pada Fabry Disease (Penyakit Terkait Kromosom X). :: • Acroparesthesia
-  • Angiokeratoma
-  • Hypohidrosis
-  • Corneal verticillata
-  • Progressive kidney disease
-  • Cardiomyopathy
-  • Cerebrovascular complications
-- [Rett Syndrome] Sebutkan clinical course klasik pada Rett Syndrome (Penyakit Terkait Kromosom X). :: • Awal perkembangan tampak relatif normal
-  • Kemudian developmental regression
-  • Loss of purposeful hand use
-  • Stereotypic hand movements
-  • Impaired language
-  • Gait abnormalities
-  • Dapat disertai seizures
-- [Cara Membedakan XLR, XLD, AD, AR dari Pedigree] Sebutkan hal-hal penting tentang X-linked recessive pada Cara Membedakan XLR, XLD, AD, AR dari Pedigree (Penyakit Terkait Kromosom X). :: • Lebih banyak laki-laki affected
-  • Dapat skip generation
-  • Tidak ada father-to-son
-  • Affected father → semua daughters minimal menerima alel mutan
-- [Cara Membedakan XLR, XLD, AD, AR dari Pedigree] Sebutkan hal-hal penting tentang Autosomal dominant pada Cara Membedakan XLR, XLD, AD, AR dari Pedigree (Penyakit Terkait Kromosom X). :: • Vertical transmission
-  • Laki-laki dan perempuan sama
-  • Father-to-son BISA terjadi
-- [Big Picture: Kenapa Penyakit X-Linked Punya Pola Khas?] Apa jebakan yang sering muncul pada soal tentang Penyakit Terkait Kromosom X? :: Pada penyakit X-linked klasik, TIDAK ada transmisi ayah → anak laki-laki karena ayah memberikan kromosom Y kepada anak laki-lakinya. Ayah selalu memberikan kromosom X kepada seluruh anak perempuannya. Pernyataan “tidak ada male-to-male transmission” adalah petunjuk pedigree yang sangat kuat untuk sifat X-linked.
-- [X-Linked Recessive (XLR)] Apa jebakan yang sering muncul pada soal tentang X-Linked Recessive (Penyakit Terkait Kromosom X)? :: “Seorang ayah hemofilia memiliki anak laki-laki hemofilia.” → Penyakit anak laki-laki TIDAK diwariskan dari ayah. Cari carrier status ibu atau mutasi de novo.
-- [Kapan Perempuan Bisa Terkena Penyakit X-Linked Recessive?] Apa poin high-yield (pearl) tentang Kapan Perempuan Bisa Terkena Penyakit X-Linked Recessive? :: Carrier perempuan bukan selalu “100% sehat”. Karena X-inactivation, sebagian carrier dapat memiliki gejala ringan sampai bermakna.
-- [Lesch–Nyhan Syndrome] Apa jebakan yang sering muncul pada soal tentang Lesch–Nyhan Syndrome (Penyakit Terkait Kromosom X)? :: Lesch–Nyhan adalah contoh hubungan langsung antara X-linked inheritance dan metabolisme purin.
-- [Fabry Disease] Apa jebakan yang sering muncul pada soal tentang Fabry Disease (Penyakit Terkait Kromosom X)? :: Perempuan heterozygous dapat memiliki manifestasi signifikan karena random/skewed X-inactivation. Jadi jangan menganggap semua perempuan heterozygous hanya “carrier tanpa gejala”.
-- [Ornithine Transcarbamylase (OTC) Deficiency] Apa jebakan yang sering muncul pada soal tentang Ornithine Transcarbamylase (OTC) Deficiency? :: OTC deficiency → hyperammonemia + ↑orotic acid. CPS I deficiency → hyperammonemia tetapi orotic acid tidak meningkat seperti OTC.
-- [Incontinentia Pigmenti] Apa poin high-yield (pearl) tentang Incontinentia Pigmenti (Penyakit Terkait Kromosom X)? :: Pola kulit mosaic pada perempuan sangat ilustratif untuk efek lyonization.
-- [Pseudoautosomal Regions — Pengecualian Penting] Apa jebakan yang sering muncul pada soal tentang Pseudoautosomal Regions — Pengecualian Penting? :: “Semua gen kromosom X tidak bisa ditransmisikan ayah ke anak laki-laki” → SALAH untuk gen di pseudoautosomal region.
-- [Diagnosis Molekuler — Pilih Tes Berdasarkan Penyakit] Apa jebakan yang sering muncul pada soal tentang Diagnosis Molekuler — Pilih Tes Berdasarkan Penyakit? :: Tes “genetik” bukan satu tes tunggal. Metode harus disesuaikan dengan tipe mutasi yang dicurigai.
+- [Pola pewarisan] Mengapa penyakit resesif terkait-X dominan pada laki-laki? :: Laki-laki hemizigot, hanya punya satu X.
+- [Pola pewarisan] Mengapa tidak ada penularan ayah ke anak laki-laki? :: Anak laki-laki menerima Y dari ayah.
+- [Pola pewarisan] Berapa peluang anak laki-laki sakit dari ibu pembawa? :: 50% pada tiap kehamilan.
+- [Pola pewarisan] Bagaimana anak perempuan dari ayah penderita resesif-X? :: Semuanya pembawa (bila ibu normal).
+- [Pola pewarisan] Bagaimana anak dari ayah penderita dominan-X itu? :: Semua anak perempuan terkena, anak laki-laki tidak.
+- [Pola pewarisan] Mengapa perempuan pembawa resesif-X bisa bergejala? :: Inaktivasi kromosom X yang menyimpang.
+- [Penyakit] Faktor apa yang kurang pada penyakit hemofilia A? :: Faktor VIII.
+- [Penyakit] Faktor apa yang kurang pada penyakit hemofilia B? :: Faktor IX.
+- [Penyakit] Pemeriksaan koagulasi apa yang memanjang pada hemofilia? :: aPTT, sedangkan PT normal.
+- [Penyakit] Apa beda mutasi Duchenne dengan Becker umumnya? :: Duchenne menggeser kerangka baca; Becker tidak.
+- [Penyakit] Protein apa yang hilang pada distrofi otot Duchenne? :: Distrofin.
+- [Penyakit] Apa temuan apusan darah khas pada defisiensi G6PD? :: Bite cell dan Heinz body.
+- [Penyakit] Pengulangan apa penyebab sindrom Fragile X itu? :: CGG pada gen FMR1.
+- [Penyakit] Temuan apa yang khas pada defisiensi OTC? :: Hiperamonemia dan asam orotat urine naik.
+- [Penyakit] Gen apa yang terkait rakhitis hipofosfatemik dominan-X? :: PHEX.
+- [Penyakit] Mengapa incontinentia pigmenti jarang pada laki-laki? :: Umumnya letal pada laki-laki hemizigot.

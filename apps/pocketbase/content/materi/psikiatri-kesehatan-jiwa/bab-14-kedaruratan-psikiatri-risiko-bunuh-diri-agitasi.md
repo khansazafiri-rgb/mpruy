@@ -12,12 +12,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - Menerapkan verbal de-escalation sebagai first-line bila situasi memungkinkan.
 - Memahami prinsip farmakologis rapid calming/rapid tranquilization, monitoring pascasedasi, dan penggunaan restraint/seclusion sebagai last resort.
 
-## High-Yield Core: Psychiatric Emergency = Safety First, Diagnosis Second {highyield}
-
-Kedaruratan psikiatri adalah keadaan ketika gangguan perilaku, pikiran, emosi, atau kesadaran menimbulkan risiko segera terhadap keselamatan pasien atau orang lain, atau menandakan kondisi medis yang mengancam nyawa. Dua presentasi yang sangat sering diuji adalah risiko bunuh diri dan agitasi berat.
-
-**Prinsip utama**: stabilisasi dan keselamatan tidak boleh menunggu diagnosis psikiatrik final. Pasien agitasi dapat mengalami delirium, hipoglikemia, hipoksia, intoksikasi, withdrawal, trauma kepala, infeksi, gangguan metabolik, atau gangguan psikiatrik primer. Demikian juga, suicidal behavior dapat muncul pada depresi, bipolar, psikosis, substance use disorder, gangguan kepribadian, trauma, nyeri kronis, penyakit medis berat, atau krisis psikososial.
-
 ## Definisi Penting pada Suicidality
 
 Suicidal ideation = pikiran tentang kematian atau bunuh diri, mulai dari passive death wish hingga active suicidal thoughts.
@@ -132,6 +126,10 @@ Meminta pasien sekadar berjanji atau menandatangani “saya tidak akan bunuh dir
 > [!warning] EXAM TRAP
 > “pasien sudah kontrak tidak bunuh diri” bukan alasan untuk menurunkan level kewaspadaan bila risk factors dan warning signs tetap berat.
 
+```visual
+{"jenis":"alur","judul":"Rencana keselamatan","langkah":[{"t":"Kenali tanda peringatan diri","nada":"warn"},{"t":"Cara menenangkan diri","nada":"good"},{"t":"Orang dan tempat yang mengalihkan","nada":"good"},{"t":"Orang yang bisa dimintai bantuan","nada":"info"},{"t":"Layanan darurat","nada":"bad"},{"t":"Amankan alat yang berbahaya","nada":"bad"}]}
+```
+
 ## Lethal Means Safety Counseling
 
 Salah satu komponen inti risk mitigation adalah mengurangi akses terhadap sarana yang dapat menyebabkan kematian selama periode krisis. Pendekatan harus spesifik, kolaboratif, tidak menghakimi, dan melibatkan keluarga/caregiver bila sesuai serta dengan memperhatikan hukum dan konteks lokal.
@@ -239,6 +237,10 @@ Bila pasien tidak dapat diwawancarai panjang, fokus pada data yang mengubah tind
 - risiko violence/self-harm;
 - ECG/laboratory/imaging secara targeted berdasarkan differential, bukan panel rutin tanpa indikasi.
 
+```visual
+{"jenis":"alur","judul":"Pasien agitasi","langkah":[{"t":"Amankan diri dan lingkungan","nada":"bad"},{"t":"Cari penyebab organik: gula, oksigen, zat","nada":"warn"},{"t":"De-eskalasi verbal","nada":"good"},{"t":"Tawarkan obat oral","nada":"info"},{"t":"Obat suntik bila perlu; fiksasi pilihan terakhir","d":"Pantau ketat","nada":"bad"}]}
+```
+
 ## Oral Medication Lebih Disukai Bila Pasien Kooperatif
 
 Bila pasien bersedia dan situasi aman, pilihan oral/sublingual dapat mengurangi kebutuhan restrain dan injeksi. Shared decision making sederhana seperti “Anda lebih nyaman obat minum atau bentuk lain?” dapat meningkatkan cooperation.
@@ -256,14 +258,6 @@ Secara umum:
 - **stimulant intoxication dengan hyperadrenergic state**: benzodiazepine sering digunakan;
 - **delirium**: treat underlying cause; antipsychotic dapat dipertimbangkan untuk dangerous agitation tertentu, tetapi bukan terapi delirium itu sendiri;
 - **severe undifferentiated agitation**: pilihan parenteral mengikuti protokol ED dan guideline setempat.
-
-## Antipsychotic, Benzodiazepine, dan Ketamine — High-Yield {highyield}
-
-ACEP 2024 mendukung beberapa pilihan parenteral untuk severe adult agitation di ED, termasuk kombinasi tertentu dan monoterapi antipsychotic tertentu. Ketamine dapat dipertimbangkan dalam situasi sangat berbahaya yang membutuhkan kontrol cepat.
-
-Namun, tidak ada satu regimen terbaik untuk semua pasien. Literature terbaru menekankan etiologi dan adverse-effect profile. Benzodiazepine lebih tepat pada withdrawal tertentu atau stimulant-related agitation, sementara antipsychotic sering lebih tepat bila agitation didominasi psychosis/mania.
-
-- Ketamine bukan first-line routine untuk pasien yang dapat dide-eskalasi; penggunaannya terutama pada severe dangerous agitation dengan kebutuhan kontrol cepat dan monitoring yang memadai.
 
 ## Special Caution: Respiratory Depression, QT, Hypotension, EPS
 
@@ -362,44 +356,27 @@ Pada psychiatric emergency, keselamatan didahulukan tanpa mengabaikan penyebab m
 
 Agitation adalah gejala, bukan diagnosis. Rule out delirium, metabolic, neurologic, toxicologic, dan medical causes. Verbal de-escalation adalah first-line bila aman, medication dipilih berdasarkan etiologi, dan targetnya calming—not deep sedation. Setelah rapid tranquilization, monitoring wajib. Restraint/seclusion hanya last resort dan harus sesingkat mungkin.
 
+## High-Yield Core: Psychiatric Emergency = Safety First, Diagnosis Second {highyield}
+
+Kedaruratan psikiatri adalah keadaan ketika gangguan perilaku, pikiran, emosi, atau kesadaran menimbulkan risiko segera terhadap keselamatan pasien atau orang lain, atau menandakan kondisi medis yang mengancam nyawa. Dua presentasi yang sangat sering diuji adalah risiko bunuh diri dan agitasi berat.
+
+**Prinsip utama**: stabilisasi dan keselamatan tidak boleh menunggu diagnosis psikiatrik final. Pasien agitasi dapat mengalami delirium, hipoglikemia, hipoksia, intoksikasi, withdrawal, trauma kepala, infeksi, gangguan metabolik, atau gangguan psikiatrik primer. Demikian juga, suicidal behavior dapat muncul pada depresi, bipolar, psikosis, substance use disorder, gangguan kepribadian, trauma, nyeri kronis, penyakit medis berat, atau krisis psikososial.
+
+## Antipsychotic, Benzodiazepine, dan Ketamine — High-Yield {highyield}
+
+ACEP 2024 mendukung beberapa pilihan parenteral untuk severe adult agitation di ED, termasuk kombinasi tertentu dan monoterapi antipsychotic tertentu. Ketamine dapat dipertimbangkan dalam situasi sangat berbahaya yang membutuhkan kontrol cepat.
+
+Namun, tidak ada satu regimen terbaik untuk semua pasien. Literature terbaru menekankan etiologi dan adverse-effect profile. Benzodiazepine lebih tepat pada withdrawal tertentu atau stimulant-related agitation, sementara antipsychotic sering lebih tepat bila agitation didominasi psychosis/mania.
+
+- Ketamine bukan first-line routine untuk pasien yang dapat dide-eskalasi; penggunaannya terutama pada severe dangerous agitation dengan kebutuhan kontrol cepat dan monitoring yang memadai.
+
 ## Flashcard {kartu}
 
-- [Agitasi: Gejala, Bukan Diagnosis] Apa yang dimaksud dengan medical/neurologic pada Agitasi: Gejala, Bukan Diagnosis? :: Delirium, hypoxia, hypoglycemia, sepsis, pain, seizure/postictal state, head injury, metabolic/endocrine disorders
-- [Agitasi: Gejala, Bukan Diagnosis] Apa yang dimaksud dengan substance-related pada Agitasi: Gejala, Bukan Diagnosis? :: Intoxication atau withdrawal
-- [Agitasi: Gejala, Bukan Diagnosis] Apa yang dimaksud dengan psychiatric pada Agitasi: Gejala, Bukan Diagnosis? :: Mania, psychosis, severe anxiety, personality-related crisis, trauma-related states
-- [Prinsip Pemilihan Obat pada Agitasi] Apa yang dimaksud dengan psychosis/mania pada Prinsip Pemilihan Obat pada Agitasi? :: Antipsychotic sering relevan
-- [Prinsip Pemilihan Obat pada Agitasi] Apa yang dimaksud dengan alcohol/sedative withdrawal pada Prinsip Pemilihan Obat pada Agitasi? :: Benzodiazepine biasanya lebih sesuai
-- [Prinsip Pemilihan Obat pada Agitasi] Jelaskan: stimulant intoxication dengan hyperadrenergic state pada Prinsip Pemilihan Obat pada Agitasi (Kedaruratan Psikiatri (Risiko Bunuh Diri, Agitasi)). :: Benzodiazepine sering digunakan
-- [Prinsip Pemilihan Obat pada Agitasi] Apa yang dimaksud dengan delirium pada Prinsip Pemilihan Obat pada Agitasi? :: Treat underlying cause; antipsychotic dapat dipertimbangkan untuk dangerous agitation tertentu, tetapi bukan terapi delirium itu sendiri
-- [Prinsip Pemilihan Obat pada Agitasi] Jelaskan severe undifferentiated agitation dalam konteks Prinsip Pemilihan Obat pada Agitasi. :: Pilihan parenteral mengikuti protokol ED dan guideline setempat.
-- [Kedaruratan Psikiatri (Risiko Bunuh Diri, Agitasi)] Apa yang perlu diketahui tentang Prinsip utama pada Kedaruratan Psikiatri (Risiko Bunuh Diri, Agitasi)? :: Stabilisasi dan keselamatan tidak boleh menunggu diagnosis psikiatrik final. Pasien agitasi dapat mengalami delirium, hipoglikemia, hipoksia, intoksikasi, withdrawal, trauma kepala, infeksi, gangguan metabolik, atau gangguan psikiatrik primer. Demikian juga, suicidal behavior dapat muncul pada depresi, bipolar, psikosis, substance use disorder, gangguan kepribadian, trauma, nyeri kronis, penyakit medis berat, atau krisis psikososial
-- [Menanyakan Suicide secara Langsung Tidak “Menanamkan Ide”] Sebutkan urutan atau langkah pada Menanyakan Suicide secara Langsung Tidak “Menanamkan Ide”? :: • Apakah akhir-akhir ini Anda merasa hidup tidak layak dijalani atau berharap tidak bangun lagi?
-  • Apakah pernah muncul pikiran untuk mengakhiri hidup?
-  • Apakah saat ini ada niat untuk bertindak?
-  • Apakah ada rencana atau persiapan?
-  • Apakah pernah melakukan percobaan sebelumnya?
-  • Apa yang selama ini membuat Anda tetap bertahan?
-- [Follow-Up Setelah Krisis] Sebutkan hal-hal penting tentang Rencana harus pada Follow-Up Setelah Krisis (Kedaruratan Psikiatri (Risiko Bunuh Diri, Agitasi)). :: • Follow-up yang jelas dan sedini mungkin sesuai tingkat risiko
-  • Treatment untuk gangguan yang mendasari
-  • Safety plan yang dapat diakses
-  • Keterlibatan support person bila sesuai
-  • Edukasi kapan harus kembali ke IGD
-  • Continuity of care dan handoff yang jelas
-- [First Steps pada Pasien Agitasi] Sebutkan hal-hal penting tentang Prioritas awal pada First Steps pada Pasien Agitasi (Kedaruratan Psikiatri (Risiko Bunuh Diri, Agitasi)). :: • Keselamatan pasien, staf, dan orang sekitar
-  • Rapid medical assessment tanpa memprovokasi pasien
-  • Identifikasi kemungkinan etiologi
-  • Kurangi stimulasi lingkungan
-  • Verbal de-escalation bila memungkinkan
-  • Tawarkan terapi oral bila pasien kooperatif
-  • Gunakan medication parenteral hanya bila diperlukan untuk keselamatan atau assessment/treatment medis
-  • Monitoring pascasedasi
-- [Rapid Tranquilization: Setelah Pasien Tenang, Pekerjaan Belum Selesai] Sebutkan hal-hal penting tentang Sesudah sedation/calming pada Rapid Tranquilization: Setelah Pasien Tenang, Pekerjaan Belum Selesai (Kedaruratan Psikiatri (Risiko Bunuh Diri, Agitasi)). :: • Reassess ABC dan vital signs
-  • Continuous/serial monitoring sesuai agent dan severity
-  • Periksa penyebab medis yang sebelumnya sulit dinilai
-  • Evaluasi trauma selama episode agitasi/restraint
-  • Dokumentasikan agent, route, response, adverse effect, dan rationale
-  • Reassess kebutuhan ongoing restraint
-  • Lakukan definitive psychiatric/medical assessment setelah pasien cukup tenang
-- [Screening Tool ≠ Diagnosis ≠ Prediction Machine] Apa poin high-yield (pearl) tentang Screening Tool ≠ Diagnosis ≠ Prediction Machine? :: Skor “rendah” tidak membatalkan red flags klinis. Sebaliknya, skor tinggi juga tidak otomatis menentukan satu disposition tanpa clinical formulation.
-- [“No-Suicide Contract” Bukan Safety Plan] Apa jebakan yang sering muncul pada soal tentang “No-Suicide Contract” Bukan Safety Plan? :: “pasien sudah kontrak tidak bunuh diri” bukan alasan untuk menurunkan level kewaspadaan bila risk factors dan warning signs tetap berat.
-- [Red Flag Agitation: Pikirkan Organik Dulu] Apa poin high-yield (pearl) tentang Red Flag Agitation: Pikirkan Organik Dulu? :: Delirium + agitation = medical emergency sampai terbukti sebaliknya.
+- [Prinsip] Apa prioritas utama pada sebuah kedaruratan psikiatri pasien? :: Keselamatan dan stabilisasi.
+- [Prinsip] Sebutkan penyebab medis agitasi yang harus disingkirkan dahulu. :: Hipoglikemia, hipoksia, intoksikasi, infeksi, trauma.
+- [Bunuh diri] Apakah bertanya tentang bunuh diri dapat memicu tindakannya? :: Tidak; bertanya justru penting.
+- [Bunuh diri] Sebutkan faktor risiko kuat untuk terjadinya bunuh diri. :: Percobaan sebelumnya, rencana jelas, akses alat.
+- [Bunuh diri] Apa tindakan pada pasien dengan risiko bunuh diri tinggi? :: Jangan ditinggal, singkirkan alat, rujuk rawat.
+- [Agitasi] Apa langkah pertama menenangkan pasien yang sedang agitasi? :: Deeskalasi verbal.
+- [Agitasi] Kapan pengikatan fisik boleh dilakukan pada pasien agitasi? :: Upaya lain gagal dan ada bahaya.
+- [Agitasi] Sebutkan pemantauan setelah pasien diberikan obat penenang suntik. :: Kesadaran, napas, tekanan darah, nadi, EKG.

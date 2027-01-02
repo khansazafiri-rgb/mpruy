@@ -305,11 +305,6 @@ t(X;18) menghasilkan SS18-SSX fusion.
 
 Biphasic form menunjukkan komponen epithelial gland-like dan spindle-cell component; monophasic form terutama spindle cells.
 
-## GIST sebagai Soft-Tissue Tumor High-Yield {highyield}
-
-- Gastrointestinal stromal tumor (GIST) berasal dari interstitial cells of Cajal dan paling sering ditemukan di stomach atau small bowel.
-- Banyak GIST memiliki KIT atau PDGFRA mutation. IHC sering positif KIT (CD117) dan DOG1.
-
 ## Peripheral Nerve Sheath Tumors
 
 Schwannoma:
@@ -400,6 +395,15 @@ Nyeri sendi first MTP mendadak + needle crystals negative birefringence → gout
 9. Synovial sarcoma tidak harus berasal dari synovium.
 10. Desmoid fibromatosis dapat agresif lokal tetapi tidak metastasis.
 
+```visual
+{"jenis":"banding","judul":"Tumor tulang","panel":[{"judul":"Osteosarkoma","nilai":["Remaja","Sunburst, segitiga Codman"],"nada":"bad"},{"judul":"Sarkoma Ewing","nilai":["Anak dan remaja","Kulit bawang"],"nada":"bad"},{"judul":"Tumor sel raksasa","nilai":["Dewasa muda","Gelembung sabun di epifisis"],"nada":"warn"},{"judul":"Osteokondroma","nilai":["Remaja","Tonjolan bertudung tulang rawan"],"nada":"good"}],"baris":["Usia khas","Gambaran khas"]}
+```
+
+## GIST sebagai Soft-Tissue Tumor High-Yield {highyield}
+
+- Gastrointestinal stromal tumor (GIST) berasal dari interstitial cells of Cajal dan paling sering ditemukan di stomach atau small bowel.
+- Banyak GIST memiliki KIT atau PDGFRA mutation. IHC sering positif KIT (CD117) dan DOG1.
+
 ## High-Yield Exam Pearls — Muskuloskeletal {highyield}
 
 - Osteoporosis = low bone mass dengan normal mineralization.
@@ -447,71 +451,11 @@ Nyeri sendi first MTP mendadak + needle crystals negative birefringence → gout
 
 ## Flashcard {kartu}
 
-- [Osteomalasia & Rickets] Pada Osteomalasia & Rickets, apa penyebab klasiknya? :: Defisiensi vitamin D, gangguan absorpsi, penyakit ginjal kronik, atau gangguan metabolisme fosfat.
-- [Giant Cell Tumor of Bone] Apa yang dimaksud dengan Radiologi klasik pada Giant Cell Tumor of Bone? :: Expansile “soap-bubble” lesion.
-- [Osteosarcoma] Apa yang dimaksud dengan Sekitar lutut pada Osteosarcoma (Patologi Muskuloskeletal)? :: Distal femur/proximal tibia.
-- [Osteosarcoma] Pada Osteosarcoma, apa histologinya (Patologi Muskuloskeletal)? :: Malignant osteoid.
-- [Ewing Sarcoma] Pada Ewing Sarcoma, apa histologinya (Patologi Muskuloskeletal)? :: Uniform small round blue cells dengan glycogen-rich cytoplasm.
-- [Ewing Sarcoma] Apa yang dimaksud dengan Radiologi pada Ewing Sarcoma (Patologi Muskuloskeletal)? :: Onion-skin periosteal reaction.
-- [Praktikum: Pattern Recognition Cepat] Apa yang dimaksud dengan OA pada Praktikum: Pattern Recognition Cepat? :: Cartilage loss + subchondral sclerosis + osteophytes.
-- [Praktikum: Pattern Recognition Cepat] Jelaskan RA pada Praktikum: Pattern Recognition Cepat (Patologi Muskuloskeletal). :: Proliferative synovitis + pannus + chronic inflammation.
-- [Praktikum: Pattern Recognition Cepat] Apa yang dimaksud dengan Gout pada Praktikum: Pattern Recognition Cepat? :: Needle-shaped urate crystals/tophi + giant-cell reaction.
-- [Praktikum: Pattern Recognition Cepat] Apa yang dimaksud dengan Paget pada Praktikum: Pattern Recognition Cepat? :: Mosaic lamellar bone.
-- [Praktikum: Pattern Recognition Cepat] Apa yang dimaksud dengan Osteomyelitis pada Praktikum: Pattern Recognition Cepat? :: Necrotic bone + neutrophils pada fase akut; sequestrum/involucrum pada kronik.
-- [Praktikum: Pattern Recognition Cepat] Apa yang dimaksud dengan Osteosarcoma pada Praktikum: Pattern Recognition Cepat? :: Malignant cells directly producing osteoid.
-- [Praktikum: Pattern Recognition Cepat] Apa yang dimaksud dengan Chondrosarcoma pada Praktikum: Pattern Recognition Cepat? :: Atypical chondrocytes in lacunae producing malignant cartilage.
-- [Praktikum: Pattern Recognition Cepat] Apa yang dimaksud dengan Ewing pada Praktikum: Pattern Recognition Cepat? :: Sheets of small round blue cells.
-- [Praktikum: Pattern Recognition Cepat] Jelaskan Giant cell tumor dalam konteks Praktikum: Pattern Recognition Cepat. :: Numerous evenly distributed osteoclast-type giant cells.
-- [Praktikum: Pattern Recognition Cepat] Apa yang dimaksud dengan Schwannoma pada Praktikum: Pattern Recognition Cepat? :: Antoni A/B + Verocay bodies.
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Osteoporosis pada Patologi Muskuloskeletal? :: Low bone mass dengan normal mineralization
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Osteomalacia pada Patologi Muskuloskeletal? :: Defective mineralization pada dewasa
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Rickets pada Patologi Muskuloskeletal? :: Defective mineralization pada anak + growth plate abnormality
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Paget disease pada Patologi Muskuloskeletal? :: Mosaic lamellar bone
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Salmonella pada Patologi Muskuloskeletal? :: High-yield osteomyelitis pada sickle cell disease
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Rheumatoid nodule pada Patologi Muskuloskeletal? :: Fibrinoid necrosis + palisading histiocytes
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan CPPD pada Patologi Muskuloskeletal? :: Rhomboid, weak positive birefringence
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Osteochondroma pada Patologi Muskuloskeletal? :: Cartilage-capped exostosis
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Osteoid osteoma pada Patologi Muskuloskeletal? :: Nocturnal pain relieved by NSAIDs
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Giant cell tumor pada Patologi Muskuloskeletal? :: Epiphysis + soap bubble
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Osteosarcoma pada Patologi Muskuloskeletal? :: Metaphysis + malignant osteoid
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Ewing sarcoma pada Patologi Muskuloskeletal? :: Diaphysis + small round blue cells + t(11;22)
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Lipoma pada Patologi Muskuloskeletal? :: Mature adipocytes without atypia
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Rhabdomyosarcoma pada Patologi Muskuloskeletal? :: Malignant skeletal muscle differentiation
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Synovial sarcoma pada Patologi Muskuloskeletal? :: SS18-SSX fusion
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Schwannoma pada Patologi Muskuloskeletal? :: Antoni A/B + Verocay bodies
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Desmoid fibromatosis pada Patologi Muskuloskeletal? :: Locally aggressive, non-metastasizing
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Osteomyelitis pada Patologi Muskuloskeletal? :: S. aureus; Salmonella pada sickle cell
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Epifisis pada Patologi Muskuloskeletal? :: Giant cell tumor
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Metafisis remaja pada Patologi Muskuloskeletal? :: Osteosarcoma
-- [Patologi Muskuloskeletal] Apa yang dimaksud dengan Pelvis dewasa pada Patologi Muskuloskeletal? :: Chondrosarcoma
-- [Osteoporosis] Sebutkan pola klinis penting pada Osteoporosis (Patologi Muskuloskeletal). :: • Postmenopausal osteoporosis → terutama akibat peningkatan resorpsi tulang karena defisiensi estrogen
-  • Senile osteoporosis → penurunan aktivitas osteoblas dan faktor usia
-  • Secondary osteoporosis → misalnya glucocorticoid use, immobilization, hyperthyroidism, malabsorption
-- [Osteomalasia & Rickets] Sebutkan perbedaan utama pada Osteomalasia & Rickets. :: • Osteoporosis = bone quantity ↓, mineralisasi normal
-  • Osteomalacia/rickets = mineralisasi osteoid terganggu
-- [Osteomyelitis] Sebutkan pola penting pada Osteomyelitis (Patologi Muskuloskeletal). :: • Hematogenous osteomyelitis pada anak sering mengenai metafisis tulang panjang
-  • Pada dewasa dapat mengenai vertebra
-  • Salmonella sangat klasik pada pasien sickle cell disease
-- [Osteoarthritis] Sebutkan temuan morfologi pada Osteoarthritis (Patologi Muskuloskeletal). :: • Loss/fibrillation of articular cartilage
-  • Subchondral sclerosis
-  • Osteophytes
-  • Subchondral cysts
-  • “Joint mice” dari fragmen kartilago/tulang bebas
-- [Rheumatoid Arthritis] Sebutkan morfologi klasik pada Rheumatoid Arthritis (Patologi Muskuloskeletal). :: • Synovial hyperplasia
-  • Dense chronic inflammatory infiltrate
-  • Pannus formation
-  • Erosi kartilago dan tulang
-  • Fibrous lalu bony ankylosis pada penyakit lanjut
-- [Avascular Necrosis] Sebutkan faktor risiko penting pada Avascular Necrosis (Patologi Muskuloskeletal). :: • Trauma/fracture
-  • Glucocorticoids
-  • Alcohol
-  • Sickle cell disease
-  • Decompression sickness
-- [Osteosarcoma] Sebutkan poin klasik pada Osteosarcoma (Patologi Muskuloskeletal). :: • Umumnya remaja
-  • Metafisis tulang panjang
-  • Sekitar lutut: distal femur/proximal tibia
-  • Histologi: malignant osteoid
-- [Bone Metastasis] Sebutkan pola klasik pada Bone Metastasis (Patologi Muskuloskeletal). :: • Prostate carcinoma → osteoblastic metastases
-  • Breast carcinoma → dapat osteolytic, osteoblastic, atau mixed
-  • Renal cell, thyroid, lung → sering osteolytic
-- [Pseudogout] Apa poin high-yield (pearl) tentang Pseudogout (Patologi Muskuloskeletal)? :: Gout = needle + negative. Pseudogout = rhomboid + positive.
+- [GIST] Dari sel apa tumor GIST diduga berasal itu? :: Sel interstisial Cajal.
+- [GIST] Di organ mana GIST paling sering ditemukan dokter? :: Lambung atau usus halus.
+- [GIST] Sebutkan mutasi genetik yang umum ditemukan pada GIST. :: KIT atau PDGFRA.
+- [GIST] Sebutkan penanda imunohistokimia yang positif pada tumor GIST. :: CD117 (KIT) dan DOG1.
+- [Tulang dan sendi] Apa tumor tulang ganas primer tersering pada remaja? :: Osteosarkoma.
+- [Tulang dan sendi] Apa gambaran dasar pada penyakit sendi osteoartritis itu? :: Degenerasi tulang rawan dengan osteofit.
+- [Tulang dan sendi] Kristal apa yang menumpuk pada penyakit artritis gout? :: Monosodium urat.
+- [Tulang dan sendi] Apa beda osteoporosis dengan osteomalasia pada jaringan tulang? :: Osteoporosis: massa turun; osteomalasia: mineralisasi terganggu.

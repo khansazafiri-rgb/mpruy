@@ -12,165 +12,9 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - mengenali subconjunctival hemorrhage, conjunctivochalasis, nevus, primary acquired melanosis, melanoma, dan ocular surface squamous neoplasia;
 - mengenali red flags lesi konjungtiva yang membutuhkan biopsi atau rujukan cepat ke spesialis mata/ocular oncology.
 
-## High-Yield Core: Pterigium = Fibrovascular Growth Yang Menyeberangi Limbus Ke Kornea {highyield}
-
-- Pterigium adalah pertumbuhan jaringan fibrovascular berbentuk segitiga/wing-shaped dari konjungtiva bulbi yang melintasi limbus dan masuk ke kornea. Lokasi tersering adalah nasal pada area interpalpebral.
-
-Kunci diagnosis:
-
-- jaringan konjungtiva triangular/fleshy;
-- apex/head mengarah ke sentral kornea;
-- terdapat pembuluh darah pada body;
-- benar-benar melewati limbus ke kornea.
-
-> [!highyield] Exam pearl
-> Pinguecula berhenti di konjungtiva dan TIDAK melintasi limbus ke kornea. Pterigium melintasi limbus.
-
-### 2. Anatomi Relevan: Konjungtiva dan Limbus
-
-- Konjungtiva terdiri dari palpebral, fornix, dan bulbar conjunctiva. Limbus adalah zona transisi cornea–sclera/conjunctiva yang mengandung limbal epithelial stem cells.
-- Integritas limbus penting untuk mempertahankan epitel kornea. Paparan ultraviolet kronis dan perubahan mikroenvironment limbal berperan penting dalam patogenesis pterigium.
-
-### 3. Pterygium: Epidemiologi dan Faktor Risiko
-
-Faktor risiko paling konsisten adalah paparan ultraviolet, terutama UV-B. Risiko meningkat pada individu yang:
-
-- tinggal atau bekerja di daerah dengan paparan matahari tinggi;
-- sering beraktivitas outdoor;
-- terpapar debu, angin, dan lingkungan kering;
-- tinggal di wilayah tropis/subtropis atau dekat ekuator.
-- Evidence synthesis 2026 menegaskan paparan UV sebagai faktor risiko utama yang paling konsisten untuk pterigium.
-
-### 4. Patogenesis Pterigium
-
-Pterigium bukan sekadar “lipatan konjungtiva”. Prosesnya melibatkan kombinasi:
-
-- kerusakan UV pada limbal epithelial progenitor/stem-cell niche;
-- oxidative stress dan DNA damage;
-- inflamasi kronik;
-- aktivasi fibroblast dan extracellular-matrix remodeling;
-- angiogenesis;
-- proliferasi fibrovascular yang kemudian menginvasi permukaan kornea.
-- Temuan molekuler modern memperlihatkan jalur proinflammatory, profibrotic, dan proangiogenic berperan pada pertumbuhan dan recurrence.
-
-### 5. Morfologi: Head, Neck, dan Body
-
-Secara klinis pterigium dapat dipahami sebagai:
-
-- **head/apex**: ujung yang berada pada kornea;
-- **neck**: bagian yang melewati limbus;
-- **body**: bagian fibrovascular di konjungtiva.
-- Stocker line adalah deposit iron anterior terhadap head pada pterigium kronik dan bukan syarat diagnosis.
-
-### 6. Progressive vs Atrophic Pterygium
-
-- Progressive/fleshy pterygium cenderung lebih tebal, vascular, aktif, dan berpotensi bertumbuh lebih cepat. Atrophic pterygium lebih tipis dan relatif stabil.
-- Dokumentasi serial dengan slit-lamp photography membantu menilai progresi objektif.
-
-### 7. Gejala Pterigium
-
-Pterigium dapat asimtomatik. Bila simptomatik, keluhan dapat berupa:
-
-- foreign-body sensation;
-- dryness atau burning;
-- redness dan irritation;
-- cosmetic concern;
-- fluctuating vision;
-- blurred vision akibat astigmatisma atau invasi visual axis.
-
-### 8. Pterygium dan Astigmatisma
-
-- Pterigium dapat menarik dan mendistorsi kornea sehingga menyebabkan astigmatisma, sering kali with-the-rule atau irregular depending on lesion geometry.
-- Semakin besar lesion extension ke kornea, makin besar kemungkinan perubahan topografi kornea dan penurunan kualitas visual.
-- Pearl: visus dapat terganggu sebelum pterigium mencapai pupil karena perubahan curvature dan astigmatism.
-
-### 9. Pemeriksaan Pterigium
-
-Evaluasi dasar meliputi:
-
-- visual acuity;
-- refraction;
-- slit-lamp examination;
-- ukuran pterigium dari limbus ke apex;
-- vascularity/thickness;
-- keterlibatan visual axis;
-- corneal topography/tomography bila refractive distortion penting;
-- dokumentasi foto serial bila observasi.
-
-### 10. Differential Diagnosis Pterigium
-
-Pertimbangkan:
-
-- pinguecula;
-- pseudopterygium;
-- ocular surface squamous neoplasia (OSSN);
-- conjunctival papilloma;
-- conjunctival nevus atau melanocytic lesion;
-- limbal dermoid;
-- inflammatory/fibrotic conjunctival lesion.
-- Pseudopterygium dapat melekat ke kornea setelah trauma, chemical injury, atau inflamasi dan tidak mengikuti pola khas pterigium degeneratif terkait UV.
-
-### 11. Pinguecula
-
-- Pinguecula adalah degenerasi lokal conjunctiva berupa elevated yellow-white lesion, biasanya pada nasal atau temporal interpalpebral conjunctiva dekat limbus.
-
-**Perbedaan utama**: PINGUECULA → tidak menginvasi kornea.
-
-- PTERYGIUM → melewati limbus dan tumbuh ke kornea.
-- Pinguecula sering asimtomatik dan tidak perlu diangkat kecuali sangat simptomatik atau untuk alasan tertentu setelah evaluasi spesialis.
-
-### 12. Pingueculitis
-
-- Pinguecula dapat meradang sehingga menjadi pingueculitis dengan redness dan focal discomfort.
-
-Tatalaksana biasanya konservatif:
-
-- lubricating drops;
-- mengurangi environmental irritation;
-- UV protection;
-- anti-inflammatory topical therapy hanya bila dinilai perlu oleh dokter mata.
-
-### 13. UV Protection dan Prevention
-
-Intervensi sederhana tetapi penting:
-
-- sunglasses dengan UV protection;
-- broad-brimmed hat;
-- mengurangi paparan debu/angin bila memungkinkan;
-- ocular surface lubrication bila dry-eye symptoms menyertai.
-- UV protection tidak menghilangkan pterigium yang sudah ada, tetapi logis sebagai bagian dari strategi mengurangi paparan etiologis dan iritasi kronik.
-
-### 14. Tatalaksana Konservatif Pterigium
-
-- Pterigium kecil dan stabil tanpa functional impairment dapat diobservasi.
-
-Terapi simptomatik:
-
-- artificial tears/lubrication;
-- treatment of coexisting dry eye;
-- short-course topical anti-inflammatory dapat digunakan secara selektif oleh dokter mata bila inflamasi bermakna.
-- Tidak ada tetes mata rutin yang secara konsisten “melarutkan” pterigium matang.
-
-### 15. Indikasi Operasi Pterigium
-
-Pertimbangkan eksisi bila terdapat:
-
-- progressive growth menuju visual axis;
-- induced astigmatism atau visual impairment;
-- recurrent significant inflammation/irritation meski terapi konservatif;
-- limitation of ocular motility pada lesion besar/recurrent;
-- suspicious atypical features;
-- substantial cosmetic concern setelah informed discussion.
-- Indikasi tidak hanya berdasarkan ukuran absolut; function, progression, symptoms, dan morphology penting.
-
-![Ilustrasi pendukung: 15. Indikasi Operasi Pterigium](https://lh3.googleusercontent.com/d/1rGDD2kEEywPFenVWahfP_d7ZZ0EI5rf8)
-
-[Gambar 8.1. Pterigium besar berbentuk fibrovascular triangular yang meluas dari konjungtiva ke kornea dan mendekati/menutupi visual axis. Sumber: Jmvaras, Wikimedia Commons, “Large Pterygium.jpg” (CC BY-SA 4.0).](https://commons.wikimedia.org/wiki/File:Large_Pterygium.jpg)
-
-### 16. Prinsip Operasi: Excision + Ocular Surface Reconstruction
-
-- Tujuan operasi bukan hanya memotong jaringan, tetapi mengembalikan permukaan konjungtiva/limbus sambil menurunkan recurrence.
-- Teknik modern paling kuat evidencenya adalah excision diikuti conjunctival autograft. Pada selected cases, limbal-conjunctival autograft atau amniotic membrane dapat dipertimbangkan.
+```visual
+{"jenis":"banding","judul":"Pterigium atau pingekuela","panel":[{"judul":"Pterigium","nilai":["Ya, berbentuk segitiga","Iritasi, bisa mengganggu visus"],"nada":"warn"},{"judul":"Pingekuela","nilai":["Tidak","Umumnya hanya kosmetik atau iritasi ringan"],"nada":"good"}],"baris":["Meluas ke kornea","Keluhan"]}
+```
 
 ## Bare Sclera Technique: Kenapa Tidak Disukai?
 
@@ -255,6 +99,10 @@ Typical uncomplicated case:
 - visual acuity normal;
 - tidak ada photophobia;
 - biasanya self-limited dan terserap spontan.
+
+```visual
+{"jenis":"alur","judul":"Menangani pterigium","langkah":[{"t":"Lindungi dari sinar ultraviolet dan debu","nada":"good"},{"t":"Lubrikan saat iritasi","nada":"good"},{"t":"Operasi bila mengganggu visus atau mendekati sumbu","nada":"warn"},{"t":"Cangkok konjungtiva untuk mengurangi kekambuhan","nada":"info"}]}
+```
 
 ## Kapan Subconjunctival Hemorrhage Perlu Dicari Penyebab?
 
@@ -495,61 +343,173 @@ Follow-up untuk healing, inflammation, graft complication, dan recurrence.
 
 Pterigium adalah pertumbuhan fibrovascular triangular dari conjunctiva yang melintasi limbus ke kornea, sangat terkait paparan UV, dan dapat menyebabkan irritation, astigmatism, serta visual impairment. Pinguecula berbeda karena tetap berada di conjunctiva dan tidak menginvasi kornea. Pterigium kecil stabil dapat diobservasi dengan lubrication dan UV protection; bila progresif atau mengganggu fungsi, operasi dengan conjunctival autograft memiliki evidence paling kuat untuk menurunkan recurrence. Lesi conjunctiva lain harus dibedakan secara sistematis: subconjunctival hemorrhage biasanya painless dan self-limited; nevus sering stabil dan memiliki cysts; PAM memerlukan risk stratification; sedangkan enlarging, nodular, feeder-vessel, leukoplakic, gelatinous, atau atypical lesion harus menimbulkan kecurigaan melanoma atau OSSN.
 
+## High-Yield Core: Pterigium = Fibrovascular Growth Yang Menyeberangi Limbus Ke Kornea {highyield}
+
+- Pterigium adalah pertumbuhan jaringan fibrovascular berbentuk segitiga/wing-shaped dari konjungtiva bulbi yang melintasi limbus dan masuk ke kornea. Lokasi tersering adalah nasal pada area interpalpebral.
+
+Kunci diagnosis:
+
+- jaringan konjungtiva triangular/fleshy;
+- apex/head mengarah ke sentral kornea;
+- terdapat pembuluh darah pada body;
+- benar-benar melewati limbus ke kornea.
+
+> [!highyield] Exam pearl
+> Pinguecula berhenti di konjungtiva dan TIDAK melintasi limbus ke kornea. Pterigium melintasi limbus.
+
+### 2. Anatomi Relevan: Konjungtiva dan Limbus
+
+- Konjungtiva terdiri dari palpebral, fornix, dan bulbar conjunctiva. Limbus adalah zona transisi cornea–sclera/conjunctiva yang mengandung limbal epithelial stem cells.
+- Integritas limbus penting untuk mempertahankan epitel kornea. Paparan ultraviolet kronis dan perubahan mikroenvironment limbal berperan penting dalam patogenesis pterigium.
+
+### 3. Pterygium: Epidemiologi dan Faktor Risiko
+
+Faktor risiko paling konsisten adalah paparan ultraviolet, terutama UV-B. Risiko meningkat pada individu yang:
+
+- tinggal atau bekerja di daerah dengan paparan matahari tinggi;
+- sering beraktivitas outdoor;
+- terpapar debu, angin, dan lingkungan kering;
+- tinggal di wilayah tropis/subtropis atau dekat ekuator.
+- Evidence synthesis 2026 menegaskan paparan UV sebagai faktor risiko utama yang paling konsisten untuk pterigium.
+
+### 4. Patogenesis Pterigium
+
+Pterigium bukan sekadar “lipatan konjungtiva”. Prosesnya melibatkan kombinasi:
+
+- kerusakan UV pada limbal epithelial progenitor/stem-cell niche;
+- oxidative stress dan DNA damage;
+- inflamasi kronik;
+- aktivasi fibroblast dan extracellular-matrix remodeling;
+- angiogenesis;
+- proliferasi fibrovascular yang kemudian menginvasi permukaan kornea.
+- Temuan molekuler modern memperlihatkan jalur proinflammatory, profibrotic, dan proangiogenic berperan pada pertumbuhan dan recurrence.
+
+### 5. Morfologi: Head, Neck, dan Body
+
+Secara klinis pterigium dapat dipahami sebagai:
+
+- **head/apex**: ujung yang berada pada kornea;
+- **neck**: bagian yang melewati limbus;
+- **body**: bagian fibrovascular di konjungtiva.
+- Stocker line adalah deposit iron anterior terhadap head pada pterigium kronik dan bukan syarat diagnosis.
+
+### 6. Progressive vs Atrophic Pterygium
+
+- Progressive/fleshy pterygium cenderung lebih tebal, vascular, aktif, dan berpotensi bertumbuh lebih cepat. Atrophic pterygium lebih tipis dan relatif stabil.
+- Dokumentasi serial dengan slit-lamp photography membantu menilai progresi objektif.
+
+### 7. Gejala Pterigium
+
+Pterigium dapat asimtomatik. Bila simptomatik, keluhan dapat berupa:
+
+- foreign-body sensation;
+- dryness atau burning;
+- redness dan irritation;
+- cosmetic concern;
+- fluctuating vision;
+- blurred vision akibat astigmatisma atau invasi visual axis.
+
+### 8. Pterygium dan Astigmatisma
+
+- Pterigium dapat menarik dan mendistorsi kornea sehingga menyebabkan astigmatisma, sering kali with-the-rule atau irregular depending on lesion geometry.
+- Semakin besar lesion extension ke kornea, makin besar kemungkinan perubahan topografi kornea dan penurunan kualitas visual.
+- Pearl: visus dapat terganggu sebelum pterigium mencapai pupil karena perubahan curvature dan astigmatism.
+
+### 9. Pemeriksaan Pterigium
+
+Evaluasi dasar meliputi:
+
+- visual acuity;
+- refraction;
+- slit-lamp examination;
+- ukuran pterigium dari limbus ke apex;
+- vascularity/thickness;
+- keterlibatan visual axis;
+- corneal topography/tomography bila refractive distortion penting;
+- dokumentasi foto serial bila observasi.
+
+### 10. Differential Diagnosis Pterigium
+
+Pertimbangkan:
+
+- pinguecula;
+- pseudopterygium;
+- ocular surface squamous neoplasia (OSSN);
+- conjunctival papilloma;
+- conjunctival nevus atau melanocytic lesion;
+- limbal dermoid;
+- inflammatory/fibrotic conjunctival lesion.
+- Pseudopterygium dapat melekat ke kornea setelah trauma, chemical injury, atau inflamasi dan tidak mengikuti pola khas pterigium degeneratif terkait UV.
+
+### 11. Pinguecula
+
+- Pinguecula adalah degenerasi lokal conjunctiva berupa elevated yellow-white lesion, biasanya pada nasal atau temporal interpalpebral conjunctiva dekat limbus.
+
+**Perbedaan utama**: PINGUECULA → tidak menginvasi kornea.
+
+- PTERYGIUM → melewati limbus dan tumbuh ke kornea.
+- Pinguecula sering asimtomatik dan tidak perlu diangkat kecuali sangat simptomatik atau untuk alasan tertentu setelah evaluasi spesialis.
+
+### 12. Pingueculitis
+
+- Pinguecula dapat meradang sehingga menjadi pingueculitis dengan redness dan focal discomfort.
+
+Tatalaksana biasanya konservatif:
+
+- lubricating drops;
+- mengurangi environmental irritation;
+- UV protection;
+- anti-inflammatory topical therapy hanya bila dinilai perlu oleh dokter mata.
+
+### 13. UV Protection dan Prevention
+
+Intervensi sederhana tetapi penting:
+
+- sunglasses dengan UV protection;
+- broad-brimmed hat;
+- mengurangi paparan debu/angin bila memungkinkan;
+- ocular surface lubrication bila dry-eye symptoms menyertai.
+- UV protection tidak menghilangkan pterigium yang sudah ada, tetapi logis sebagai bagian dari strategi mengurangi paparan etiologis dan iritasi kronik.
+
+### 14. Tatalaksana Konservatif Pterigium
+
+- Pterigium kecil dan stabil tanpa functional impairment dapat diobservasi.
+
+Terapi simptomatik:
+
+- artificial tears/lubrication;
+- treatment of coexisting dry eye;
+- short-course topical anti-inflammatory dapat digunakan secara selektif oleh dokter mata bila inflamasi bermakna.
+- Tidak ada tetes mata rutin yang secara konsisten “melarutkan” pterigium matang.
+
+### 15. Indikasi Operasi Pterigium
+
+Pertimbangkan eksisi bila terdapat:
+
+- progressive growth menuju visual axis;
+- induced astigmatism atau visual impairment;
+- recurrent significant inflammation/irritation meski terapi konservatif;
+- limitation of ocular motility pada lesion besar/recurrent;
+- suspicious atypical features;
+- substantial cosmetic concern setelah informed discussion.
+- Indikasi tidak hanya berdasarkan ukuran absolut; function, progression, symptoms, dan morphology penting.
+
+![Ilustrasi pendukung: 15. Indikasi Operasi Pterigium](https://lh3.googleusercontent.com/d/1rGDD2kEEywPFenVWahfP_d7ZZ0EI5rf8)
+
+[Gambar 8.1. Pterigium besar berbentuk fibrovascular triangular yang meluas dari konjungtiva ke kornea dan mendekati/menutupi visual axis. Sumber: Jmvaras, Wikimedia Commons, “Large Pterygium.jpg” (CC BY-SA 4.0).](https://commons.wikimedia.org/wiki/File:Large_Pterygium.jpg)
+
+### 16. Prinsip Operasi: Excision + Ocular Surface Reconstruction
+
+- Tujuan operasi bukan hanya memotong jaringan, tetapi mengembalikan permukaan konjungtiva/limbus sambil menurunkan recurrence.
+- Teknik modern paling kuat evidencenya adalah excision diikuti conjunctival autograft. Pada selected cases, limbal-conjunctival autograft atau amniotic membrane dapat dipertimbangkan.
+
 ## Flashcard {kartu}
 
-- [Pterigium & Kelainan Konjungtiva Lain] Apa yang dimaksud dengan Faktor risiko paling konsisten pada Pterigium & Kelainan Konjungtiva Lain? :: Paparan ultraviolet, terutama UV-B. Risiko meningkat pada individu yang:
-- [Pterigium & Kelainan Konjungtiva Lain] Apa yang dimaksud dengan Stocker line pada Pterigium & Kelainan Konjungtiva Lain? :: Deposit iron anterior terhadap head pada pterigium kronik dan bukan syarat diagnosis
-- [Pterigium & Kelainan Konjungtiva Lain] Apa yang perlu diketahui tentang Pearl pada Pterigium & Kelainan Konjungtiva Lain? :: Visus dapat terganggu sebelum pterigium mencapai pupil karena perubahan curvature dan astigmatism
-- [Pterigium & Kelainan Konjungtiva Lain] Apa yang dimaksud dengan Pinguecula pada Pterigium & Kelainan Konjungtiva Lain? :: Degenerasi lokal conjunctiva berupa elevated yellow-white lesion, biasanya pada nasal atau temporal interpalpebral conjunctiva dekat limbus
-- [Pterigium & Kelainan Konjungtiva Lain] Apa yang perlu diingat tentang Perbedaan utama: PINGUECULA pada Pterigium & Kelainan Konjungtiva Lain? :: Tidak menginvasi kornea
-- [Pterigium & Kelainan Konjungtiva Lain] Apa yang perlu diingat tentang PTERYGIUM pada Pterigium & Kelainan Konjungtiva Lain? :: Melewati limbus dan tumbuh ke kornea
-- [Pterigium & Kelainan Konjungtiva Lain] Apa yang dimaksud dengan Teknik modern paling kuat evidencenya pada Pterigium & Kelainan Konjungtiva Lain? :: Excision diikuti conjunctival autograft. Pada selected cases, limbal-conjunctival autograft atau amniotic membrane dapat dipertimbangkan
-- [Mitomycin C] Sebutkan hal-hal penting tentang Risiko penggunaan yang terlalu agresif pada Mitomycin C (Pterigium & Kelainan Konjungtiva Lain). :: • Scleral thinning/melt
-  • Delayed epithelial healing
-  • Infection
-  • Keratopathy atau ocular-surface toxicity
-- [Subconjunctival Hemorrhage] Sebutkan hal-hal penting tentang Typical uncomplicated case pada Subconjunctival Hemorrhage (Pterigium & Kelainan Konjungtiva Lain). :: • Painless
-  • Tanpa discharge
-  • Visual acuity normal
-  • Tidak ada photophobia
-  • Biasanya self-limited dan terserap spontan
-- [Kapan Subconjunctival Hemorrhage Perlu Dicari Penyebab?] Sebutkan hal-hal penting tentang Evaluasi lebih lanjut bila pada Kapan Subconjunctival Hemorrhage Perlu Dicari Penyebab?. :: • Recurrent atau bilateral tanpa sebab jelas
-  • Trauma signifikan
-  • Penggunaan anticoagulant/antiplatelet dengan bleeding concern
-  • Mudah memar/perdarahan lain
-  • Severe hypertension
-  • Usia sangat muda dengan concern non-accidental injury
-  • Disertai pain, visual loss, proptosis, atau abnormal pupil
-- [Conjunctival Nevus] Sebutkan ciri yang mendukung nevus pada Conjunctival Nevus (Pterigium & Kelainan Konjungtiva Lain). :: • Well circumscribed
-  • Sering pada interpalpebral bulbar conjunctiva dekat limbus
-  • Dapat pigmented atau amelanotic
-  • Intralesional cysts merupakan clue penting yang mendukung benign nevus
-- [Red Flags pada Conjunctival Nevus/Pigmented Lesion] Sebutkan hal-hal penting tentang Butuh evaluasi lebih cepat bila terdapat pada Red Flags pada Conjunctival Nevus/Pigmented Lesion. :: • New lesion pada usia dewasa
-  • Documented growth
-  • Increasing thickness/nodularity
-  • Prominent feeder vessels
-  • Loss of typical cysts
-  • Involvement of palpebral conjunctiva, fornix, caruncle, atau plica
-  • Corneal extension
-  • Marked color/shape change
-- [Complexion-Associated Melanosis vs Primary Acquired Melanosis] Sebutkan hal-hal penting tentang Complexion-associated melanosis (CAM/racial melanosis) pada Complexion-Associated Melanosis vs Primary Acquired Melanosis. :: • Biasanya bilateral
-  • Flat
-  • Sering perilimbal
-  • Berhubungan dengan pigmentation phenotype dan umumnya benign
-- [Complexion-Associated Melanosis vs Primary Acquired Melanosis] Sebutkan hal-hal penting tentang Primary acquired melanosis (PAM) pada Complexion-Associated Melanosis vs Primary Acquired Melanosis. :: • Biasanya unilateral
-  • Acquired pada adulthood
-  • Flat, patchy pigmentation
-  • Risiko neoplastic progression ditentukan terutama oleh histologic atypia, bukan hanya warna klinis
-- [Ocular Surface Squamous Neoplasia (OSSN)] Sebutkan gambaran pada Ocular Surface Squamous Neoplasia. :: • Gelatinous, leukoplakic, papilliform, atau elevated limbal lesion
-  • Prominent feeder vessels
-  • Surface keratin
-  • Corneal epithelial extension
-  • Recurrent unilateral “conjunctivitis” yang tidak membaik
-- [Faktor Risiko OSSN] Sebutkan faktor yang sering dikaitkan pada Kapan Subconjunctival Hemorrhage Perlu Dicari Penyebab?. :: • Ultraviolet exposure
-  • Immunosuppression/HIV pada sebagian populasi
-  • Older age pada banyak setting
-  • Chronic ocular-surface disease
-  • HPV association dilaporkan pada subset, tetapi hubungan biologis bervariasi antarstudi
-- [High-Yield Core: Pterigium = Fibrovascular Growth Yang Menyeberangi Limbus Ke Kornea] Apa poin high-yield (pearl) tentang High-Yield Core: Pterigium = Fibrovascular Growth Yang Menyeberangi Limbus Ke Kornea? :: Pinguecula berhenti di konjungtiva dan TIDAK melintasi limbus ke kornea. Pterigium melintasi limbus.
-- [Bare Sclera Technique: Kenapa Tidak Disukai?] Apa poin high-yield (pearl) tentang Bare Sclera Technique: Kenapa Tidak Disukai? :: Bila ditanya teknik yang lebih efektif mengurangi recurrence pada primary pterygium, pilih conjunctival autograft dibanding bare sclera excision saja.
-- [Kapan Subconjunctival Hemorrhage Perlu Dicari Penyebab?] Apa jebakan yang sering muncul pada soal tentang Kapan Subconjunctival Hemorrhage Perlu Dicari Penyebab? :: Subconjunctival hemorrhage yang isolated dan painless ≠ acute angle-closure glaucoma.
+- [Pterigium] Apa ciri pterigium yang membedakannya dari pinguekula? :: Melewati limbus ke kornea.
+- [Pterigium] Di mana lokasi pterigium yang paling sering muncul? :: Sisi nasal area interpalpebra.
+- [Pterigium] Apa faktor risiko utama terbentuknya pterigium pada mata? :: Paparan sinar ultraviolet, debu, dan angin.
+- [Pterigium] Apa indikasi operasi pada pasien dengan pterigium itu? :: Mengganggu visus, sumbu penglihatan, atau sangat mengganggu.
+- [Pterigium] Teknik apa yang menurunkan angka kekambuhan pascaoperasi pterigium? :: Autograf konjungtiva.
+- [Kelainan lain] Apa penanganan pinguekula kecil tanpa tanda peradangan? :: Observasi dan perlindungan dari UV.
+- [Kelainan lain] Apa ciri khas penyakit konjungtivitis lignosa itu? :: Membran tebal seperti kayu.
+- [Kelainan lain] Apa arti pannus pada permukaan kornea seorang pasien? :: Pertumbuhan pembuluh darah ke kornea.

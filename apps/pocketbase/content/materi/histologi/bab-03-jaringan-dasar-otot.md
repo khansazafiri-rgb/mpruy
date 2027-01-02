@@ -72,6 +72,10 @@ Epimysium adalah dense connective tissue yang membungkus whole muscle dan berlan
 > [!tip] Mnemonic
 > Endo = one fiber; peri = one fascicle; epi = entire muscle.
 
+```visual
+{"jenis":"hierarki","judul":"Selubung otot rangka","akar":{"t":"Otot","d":"dari luar ke dalam","anak":[{"t":"Epimisium","d":"membungkus seluruh otot","nada":"warn"},{"t":"Perimisium","d":"membungkus fasikulus","nada":"info"},{"t":"Endomisium","d":"membungkus satu serat","nada":"good"}]}}
+```
+
 ## Sarcomere: Unit Kontraktil
 
 ![Organisasi sarcomere: Z line, I band, A band, H zone, dan M line.](https://lh3.googleusercontent.com/d/11riqkScRmaiVypRgUSIGVKanmIAP6_fW "SlothMcCarty, CC BY-SA 3.0, via Wikimedia Commons")
@@ -179,6 +183,10 @@ Ciri utama:
 
 > [!praktikum] Praktikum
 > Central nucleus + branching + intercalated disc adalah kombinasi paling kuat untuk cardiac muscle.
+
+```visual
+{"jenis":"banding","judul":"Membedakan tiga otot","panel":[{"judul":"Rangka","nilai":["Banyak, di tepi","Jelas","Serat panjang tidak bercabang"],"nada":"info"},{"judul":"Jantung","nilai":["Satu-dua, di tengah","Ada","Bercabang dengan diskus interkalatus"],"nada":"bad"},{"judul":"Polos","nilai":["Satu, di tengah","Tidak ada","Sel berbentuk kumparan"],"nada":"good"}],"baris":["Inti","Garis lintang","Ciri khas"]}
+```
 
 ## Intercalated Discs
 
@@ -310,13 +318,6 @@ Smooth muscle:
 - involuntary;
 - regeneration relatif baik.
 
-## High-Yield Cross-Section Traps {highyield}
-
-- **Skeletal muscle cross section**: fibers relatif besar, polygonal, nuclei perifer, endomysium jelas.
-- **Cardiac muscle cross section**: fibers lebih kecil/irregular, nuclei sentral lebih sering, banyak capillaries, branching tidak selalu tampak pada cross section.
-- **Smooth muscle cross section**: sangat bervariasi ukurannya, nuclei hanya pada sebagian profiles, tidak ada striation dan tidak ada polygonal large fibers seperti skeletal muscle.
-- **Dense connective tissue**: extracellular collagen dominan; cell nuclei sedikit, pipih, dan berada di antara collagen bundles.
-
 ## Clinical Correlations High-Yield {klinis}
 
 Muscular dystrophy secara umum melibatkan degeneration skeletal muscle fibers dengan replacement oleh fat dan connective tissue; pola spesifik bergantung penyakit.
@@ -344,6 +345,22 @@ Jika striated + banyak peripheral nuclei → skeletal.
 Jika striated + central nucleus + branching/intercalated disc → cardiac.
 
 Jika non-striated + spindle cell + central nucleus → smooth.
+
+## Tambahan: Mekanisme Kontraksi yang Sering Ditanyakan
+
+- **Titin** menghubungkan filamen tebal ke garis Z dan mengembalikan panjang sarkomer.
+- **Distrofin** menghubungkan sitoskeleton ke matriks ekstrasel; mutasinya menyebabkan distrofi otot.
+- Ca2+ berikatan dengan **troponin C** → tropomiosin bergeser dari situs aktin. ATP baru melepaskan kepala miosin; tanpa ATP terjadi **rigor mortis**.
+- Otot jantung punya **dyad** (bukan triad), SR kurang berkembang, dan perlu Ca2+ luar lewat kanal tipe L. Periode refrakter panjang mencegah tetani.
+- Otot polos: tanpa T-tubule tetapi punya **caveolae**; dapat bertahan berkontraksi hemat ATP (**latch state**). Tipe **unit tunggal** (viseral, banyak gap junction) dan **multiunit** (arrector pili, iris).
+- Latihan beban terutama menyebabkan **hipertrofi** serat. Uterus hamil: hipertrofi **dan** hiperplasia otot polos.
+
+## High-Yield Cross-Section Traps {highyield}
+
+- **Skeletal muscle cross section**: fibers relatif besar, polygonal, nuclei perifer, endomysium jelas.
+- **Cardiac muscle cross section**: fibers lebih kecil/irregular, nuclei sentral lebih sering, banyak capillaries, branching tidak selalu tampak pada cross section.
+- **Smooth muscle cross section**: sangat bervariasi ukurannya, nuclei hanya pada sebagian profiles, tidak ada striation dan tidak ada polygonal large fibers seperti skeletal muscle.
+- **Dense connective tissue**: extracellular collagen dominan; cell nuclei sedikit, pipih, dan berada di antara collagen bundles.
 
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
@@ -402,92 +419,21 @@ Smooth:
 
 ## Flashcard {kartu}
 
-- [Peta Besar Jaringan Otot] Apa yang dimaksud dengan skeletal muscle pada Jaringan Dasar: Otot? :: Striated, voluntary, multinucleated, nuclei perifer
-- [Peta Besar Jaringan Otot] Apa yang dimaksud dengan cardiac muscle pada Jaringan Dasar: Otot? :: Striated, involuntary, bercabang, 1–2 nuclei sentral, intercalated discs
-- [Peta Besar Jaringan Otot] Apa yang dimaksud dengan smooth muscle pada Jaringan Dasar: Otot? :: Non-striated pada light microscopy, involuntary, spindle-shaped, satu nucleus sentral.
-- [Sarcomere: Unit Kontraktil] Apa yang dimaksud dengan Z line pada Sarcomere: Unit Kontraktil? :: Batas sarcomere dan tempat anchoring thin filaments
-- [Sarcomere: Unit Kontraktil] Apa yang dimaksud dengan I band pada Sarcomere: Unit Kontraktil? :: Hanya thin filaments, tampak lebih terang
-- [Sarcomere: Unit Kontraktil] Apa yang dimaksud dengan A band pada Sarcomere: Unit Kontraktil? :: Sepanjang thick filament, tampak lebih gelap
-- [Sarcomere: Unit Kontraktil] Apa yang dimaksud dengan H zone pada Sarcomere: Unit Kontraktil? :: Bagian tengah A band yang hanya berisi thick filaments
-- [Sarcomere: Unit Kontraktil] Apa yang dimaksud dengan M line pada Sarcomere: Unit Kontraktil? :: Garis tengah sarcomere tempat organisasi thick filaments.
-- [Intercalated Discs] Apa yang dimaksud dengan fascia adherens pada Intercalated Discs (Jaringan Dasar: Otot)? :: Menambatkan actin filaments terminal
-- [Intercalated Discs] Apa yang dimaksud dengan desmosomes/macula adherens pada Intercalated Discs (Jaringan Dasar: Otot)? :: Memberi mechanical adhesion kuat
-- [Intercalated Discs] Apa yang dimaksud dengan gap junctions pada Intercalated Discs (Jaringan Dasar: Otot)? :: Memungkinkan electrical coupling antar sel.
-- [Jaringan Dasar: Otot] Apa yang perlu diketahui tentang Skeletal muscle cross section pada Jaringan Dasar: Otot? :: Fibers relatif besar, polygonal, nuclei perifer, endomysium jelas
-- [Jaringan Dasar: Otot] Apa yang perlu diketahui tentang Cardiac muscle cross section pada Jaringan Dasar: Otot? :: Fibers lebih kecil/irregular, nuclei sentral lebih sering, banyak capillaries, branching tidak selalu tampak pada cross section
-- [Jaringan Dasar: Otot] Apa yang perlu diketahui tentang Smooth muscle cross section pada Jaringan Dasar: Otot? :: Sangat bervariasi ukurannya, nuclei hanya pada sebagian profiles, tidak ada striation dan tidak ada polygonal large fibers seperti skeletal muscle
-- [Jaringan Dasar: Otot] Apa yang perlu diketahui tentang Dense connective tissue pada Jaringan Dasar: Otot? :: Extracellular collagen dominan; cell nuclei sedikit, pipih, dan berada di antara collagen bundles
-- [Jaringan Dasar: Otot] Apa yang dimaksud dengan endomysium pada Jaringan Dasar: Otot? :: Individual fiber
-- [Jaringan Dasar: Otot] Apa yang dimaksud dengan perimysium pada Jaringan Dasar: Otot? :: Fascicle
-- [Jaringan Dasar: Otot] Apa yang dimaksud dengan epimysium pada Jaringan Dasar: Otot? :: Whole muscle
-- [Jaringan Dasar: Otot] Apa yang dimaksud dengan satellite cells pada Jaringan Dasar: Otot? :: Antara sarcolemma dan basal lamina
-- [Jaringan Dasar: Otot] Apa yang dimaksud dengan NMJ pada Jaringan Dasar: Otot? :: Motor neuron → motor end plate
-- [Jaringan Dasar: Otot] Apa yang dimaksud dengan muscle spindle pada Jaringan Dasar: Otot? :: Sensory stretch receptor
-- [Jaringan Dasar: Otot] Apa yang dimaksud dengan intercalated disc pada Jaringan Dasar: Otot? :: Fascia adherens + desmosomes + gap junctions
-- [Jaringan Dasar: Otot] Apa yang dimaksud dengan Purkinje fibers pada Jaringan Dasar: Otot? :: Large pale glycogen-rich modified cardiomyocytes di subendocardium
-- [Peta Besar Jaringan Otot] Sebutkan tiga tipe utama pada Jaringan Dasar: Otot. :: • Skeletal muscle: striated, voluntary, multinucleated, nuclei perifer
-  • Cardiac muscle: striated, involuntary, bercabang, 1–2 nuclei sentral, intercalated discs
-  • Smooth muscle: non-striated pada light microscopy, involuntary, spindle-shaped, satu nucleus sentral
-- [Skeletal Muscle pada Longitudinal Section] Sebutkan ciri utama longitudinal section pada Skeletal Muscle pada Longitudinal Section. :: • Fiber panjang dan sejajar
-  • Striation transversal dapat tampak sebagai garis gelap–terang
-  • Banyak nuclei terletak di perifer tepat di bawah sarcolemma
-  • Setiap fiber tidak bercabang
-  • Endomysium tipis terdapat di antara fibers
-- [Sarcomere: Unit Kontraktil] Sebutkan komponen utama pada Sarcomere: Unit Kontraktil. :: • Z line: batas sarcomere dan tempat anchoring thin filaments
-  • I band: hanya thin filaments, tampak lebih terang
-  • A band: sepanjang thick filament, tampak lebih gelap
-  • H zone: bagian tengah A band yang hanya berisi thick filaments
-  • M line: garis tengah sarcomere tempat organisasi thick filaments
-- [Fiber Types pada Skeletal Muscle] Sebutkan hal-hal penting tentang Type I / slow oxidative fibers pada Fiber Types pada Skeletal Muscle. :: • Myoglobin tinggi
-  • Mitochondria banyak
-  • Capillary supply baik
-  • Diameter relatif lebih kecil
-  • Tahan lelah
-- [Intercalated Discs] Sebutkan komponen fungsional utama pada Intercalated Discs (Jaringan Dasar: Otot). :: • Fascia adherens: menambatkan actin filaments terminal
-  • Desmosomes/macula adherens: memberi mechanical adhesion kuat
-  • Gap junctions: memungkinkan electrical coupling antar sel
-- [Purkinje Fibers] Sebutkan ciri histologis pada Purkinje Fibers (Jaringan Dasar: Otot). :: • Ukuran lebih besar daripada working cardiomyocytes
-  • Sitoplasma lebih pucat karena banyak glycogen
-  • Myofibrils lebih sedikit dan terdorong ke perifer
-  • Nucleus sentral
-  • Tersusun dalam bundles di bawah endocardium
-- [Smooth Muscle: Ciri Histologis Utama] Sebutkan ciri penting pada Smooth Muscle: Ciri Histologis Utama. :: • Tidak ada striation pada light microscopy
-  • Satu nucleus sentral
-  • Cells lebih pendek daripada skeletal muscle fibers
-  • Tersusun dalam sheets, bundles, atau layers
-  • Dikontrol secara involuntary
-- [Smooth Muscle: Ciri Histologis Utama] Sebutkan lokasi umum pada Smooth Muscle: Ciri Histologis Utama. :: • Wall gastrointestinal tract
-  • Blood vessels
-  • Urinary tract
-  • Reproductive tract
-  • Respiratory tract
-  • Arrector pili
-  • Iris dan ciliary body
-- [Smooth Muscle pada Longitudinal dan Cross Section] Sebutkan hal-hal penting tentang Transverse section pada Smooth Muscle pada Longitudinal dan Cross Section (Jaringan Dasar: Otot). :: • Profil cells memiliki diameter bervariasi karena dipotong pada level berbeda
-  • Hanya sebagian profil menunjukkan nucleus karena nucleus tidak selalu ikut terpotong
-  • Tidak terdapat fascicular striation
-- [Perbandingan Tiga Tipe Muscle] Sebutkan hal-hal penting tentang Skeletal muscle pada Perbandingan Tiga Tipe Muscle (Jaringan Dasar: Otot). :: • Striated
-  • Long cylindrical unbranched fibers
-  • Many peripheral nuclei
-  • Voluntary
-  • Satellite cells ada
-  • Regeneration terbatas
-- [Perbandingan Tiga Tipe Muscle] Sebutkan hal-hal penting tentang Cardiac muscle pada Perbandingan Tiga Tipe Muscle (Jaringan Dasar: Otot). :: • Striated
-  • Branched cells
-  • 1–2 central nuclei
-  • Intercalated discs
-  • Involuntary
-  • Regeneration sangat minimal
-- [Perbandingan Tiga Tipe Muscle] Sebutkan hal-hal penting tentang Smooth muscle pada Perbandingan Tiga Tipe Muscle (Jaringan Dasar: Otot). :: • Non-striated
-  • Spindle-shaped cells
-  • One central nucleus
-  • Involuntary
-  • Regeneration relatif baik
-- [Skeletal Muscle pada Longitudinal Section] Apa clue praktikum untuk Skeletal Muscle pada Longitudinal Section? :: Nucleus perifer adalah clue sangat penting. Jangan tertukar dengan fibroblast nucleus pada endomysium yang juga tampak memanjang tetapi berada di luar muscle fiber.
-- [Skeletal Muscle pada Transverse Section] Apa poin high-yield (pearl) tentang Skeletal Muscle pada Transverse Section? :: Longitudinal = striation paling jelas; transverse = hubungan fiber–endomysium–fascicle paling jelas.
-- [Connective Tissue Sheaths: Endomysium, Perimysium, Epimysium] Bagaimana cara mengingat Connective Tissue Sheaths: Endomysium, Perimysium, Epimysium? :: Endo = one fiber; peri = one fascicle; epi = entire muscle.
-- [Sarcomere: Unit Kontraktil] Apa jebakan yang sering muncul pada soal tentang Sarcomere: Unit Kontraktil? :: A band TIDAK memendek selama contraction.
-- [Muscle Spindle] Apa clue praktikum untuk Muscle Spindle (Jaringan Dasar: Otot)? :: Cari struktur encapsulated yang berisi beberapa small muscle fibers dan nerve profiles di antara ordinary skeletal muscle fascicles.
-- [Cardiac Muscle: Ciri Histologis Utama] Apa clue praktikum untuk Cardiac Muscle: Ciri Histologis Utama? :: Central nucleus + branching + intercalated disc adalah kombinasi paling kuat untuk cardiac muscle.
-- [Purkinje Fibers] Apa jebakan yang sering muncul pada soal tentang Purkinje Fibers (Jaringan Dasar: Otot)? :: Purkinje fibers merupakan bagian jaringan konduksi ventrikel; jangan menyebut SA node atau AV node sebagai “Purkinje fibers”.
-- [Smooth Muscle pada Longitudinal dan Cross Section] Apa jebakan yang sering muncul pada soal tentang Smooth Muscle pada Longitudinal dan Cross Section? :: Smooth muscle dapat mirip dense connective tissue. Smooth muscle memiliki cells lebih “penuh” dan eosinophilic dengan banyak central nuclei, sedangkan dense collagen lebih extracellular, wavy, dan nuclei fibroblast lebih tipis/gepeng.
+- [Ciri dasar] Apa ciri histologis khas dari otot rangka? :: Lurik, serat panjang tak bercabang, banyak inti perifer.
+- [Ciri dasar] Apa ciri histologis khas dari otot jantung? :: Lurik, bercabang, inti sentral, diskus interkalaris.
+- [Ciri dasar] Apa ciri histologis khas dari otot polos? :: Sel gelendong, satu inti sentral, tidak lurik.
+- [Ciri dasar] Jaringan ikat apa yang membungkus satu fasikulus? :: Perimisium.
+- [Ciri dasar] Jaringan ikat apa yang membungkus satu serat? :: Endomisium.
+- [Sarkomer dan kontraksi] Bagian sarkomer mana yang tetap panjang saat kontraksi? :: Pita A.
+- [Sarkomer dan kontraksi] Bagian sarkomer mana yang memendek saat kontraksi? :: Pita I dan zona H.
+- [Sarkomer dan kontraksi] Apa penyusun triad pada serat otot rangka? :: Satu tubulus T dan dua sisterna terminal.
+- [Sarkomer dan kontraksi] Protein apa yang mengikat kalsium pada otot lurik? :: Troponin C.
+- [Sarkomer dan kontraksi] Protein apa yang mengikat kalsium pada otot polos? :: Kalmodulin, lalu mengaktifkan MLCK.
+- [Sarkomer dan kontraksi] Mengapa otot polos tidak tampak bergaris lurik? :: Aktin-miosin tidak tersusun dalam sarkomer.
+- [Jantung] Apa tiga komponen penyusun diskus interkalaris jantung? :: Fasia adherens, desmosom, dan gap junction.
+- [Jantung] Apa ciri serat Purkinje dibanding kardiomiosit biasa? :: Lebih besar, pucat, kaya glikogen, miofibril sedikit.
+- [Jantung] Mengapa otot jantung sulit beregenerasi setelah infark? :: Proliferasi sangat terbatas; diganti jaringan parut.
+- [Regenerasi dan lainnya] Sel apa berperan pada regenerasi otot rangka? :: Sel satelit di bawah lamina basal.
+- [Regenerasi dan lainnya] Apa fungsi muscle spindle pada otot rangka? :: Reseptor regangan yang mendeteksi panjang otot.
+- [Regenerasi dan lainnya] Apa ciri serat otot rangka tipe satu? :: Banyak mioglobin dan mitokondria, tahan lelah.
+- [Regenerasi dan lainnya] Jaringan otot mana yang regenerasinya paling baik? :: Otot polos.

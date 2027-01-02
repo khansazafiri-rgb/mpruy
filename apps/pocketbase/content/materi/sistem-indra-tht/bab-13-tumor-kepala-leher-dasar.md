@@ -36,15 +36,6 @@ Rokok (termasuk tembakau tanpa asap) dan alkohol adalah faktor risiko besar SCC 
 
 **NPC**: faktor tambahan berupa keluarga, asal geografis, konsumsi makanan tertentu yang diawetkan/asin, serta rokok. Sinonasal malignancy: ingat pajanan debu kayu dan debu kulit pada adenokarsinoma sinonasal. Kelenjar ludah: radiasi sebelumnya dapat meningkatkan risiko pada sebagian pasien.
 
-## Tabel 13.1 — Pasangan Lokasi dan Faktor Risiko High-Yield {highyield}
-
-- Rongga mulut → tembakau + alkohol; lesi leukoplakia/eritroplakia yang mencurigakan.
-- Orofaring → HPV-16; dapat hadir sebagai nodus leher kistik tanpa tumor primer jelas.
-- Nasofaring → EBV; prevalensi relatif tinggi di sejumlah populasi Asia; kadang diawali keluhan telinga.
-- Laring/hipofaring → rokok + alkohol; serak, disfagia, odinofagia/otalgia alih.
-- Sinonasal → pajanan debu kayu/kulit pada subtipe adenokarsinoma tertentu.
-- Parotis → sebagian besar benjolan jinak, tetapi kelemahan wajah atau nyeri progresif adalah tanda bahaya. [NCI H&N; NCI NPC; NCI Salivary]
-
 ## Patogenesis: Karsinogenesis, HPV, dan EBV
 
 SCC akibat tembakau dan alkohol sering berkaitan dengan akumulasi perubahan genetik epitel mukosa akibat pajanan kronis. Konsep “field cancerization” menjelaskan mengapa lesi premaligna maupun tumor primer kedua dapat timbul di beberapa permukaan mukosa setelah pajanan yang sama.
@@ -131,18 +122,9 @@ Diagram ini menempatkan tumor primer nasofaring di posterior rongga hidung dan n
 
 **Baca diagram secara kausal**: massa nasofaring → obstruksi tuba → efusi telinga tengah/tuli konduktif; invasi posterior/superior → keterlibatan dasar tengkorak/saraf kranialis; penyebaran nodal → limfadenopati leher. [NCI Nasopharyngeal]
 
-## Karsinoma Nasofaring (NPC): High-Yield Klinis {highyield}
-
-- NPC berasal dari mukosa nasofaring, sering pada fossa Rosenmüller (lateral, dekat torus tubarius). Banyak kasus endemik merupakan non-keratinizing carcinoma terkait EBV.
-
-Manifestasi sering dipandang dalam empat kelompok:
-
-1. LEHER: pembesaran KGB servikal, sering posterior, dapat menjadi keluhan pertama.
-2. TELINGA: pendengaran menurun, rasa penuh telinga, tinitus, otitis media efusi unilateral dewasa karena disfungsi tuba.
-3. HIDUNG: sumbatan hidung, epistaksis ringan berulang, sekret berdarah.
-4. SARAF KRANIAL: nyeri kepala, diplopia (misalnya keterlibatan N. VI), baal wajah (N. V) bila ekstensi dasar tengkorak.
-
-**Pemeriksaan**: nasoendoskopi menilai lesi dan mengarahkan biopsi; patologi jaringan adalah dasar diagnosis, dapat ditambah EBER. MRI nasofaring/leher membantu evaluasi jaringan lunak dan dasar tengkorak; CT dapat melengkapi terutama tulang. Tata laksana terutama radioterapi, sering dengan kemoterapi sesuai stadium, karena lokasi anatomi dan radiosensitivitasnya; bukan default eksisi primer sederhana. [NCI NPC Professional/Patient]
+```visual
+{"jenis":"alur","judul":"Benjolan leher pada dewasa","langkah":[{"t":"Anamnesis lama dan faktor risiko","nada":"info"},{"t":"Periksa seluruh mukosa kepala leher","nada":"info"},{"t":"Pencitraan","nada":"warn"},{"t":"Aspirasi jarum halus atau core","d":"Jangan eksisi dulu","nada":"bad"}]}
+```
 
 ## Kanker Rongga Mulut: Lesi yang Perlu Dikenali
 
@@ -272,6 +254,10 @@ Demam/keringat malam/BB menurun + limfadenopati menyeluruh → LIMFOMA atau infe
 
 Massa garis tengah naik saat lidah dijulurkan → KISTA DUKTUS TIROGLOSUS (umumnya kongenital).
 
+```visual
+{"jenis":"pasangan","judul":"Gejala dan lokasi tumor","pasangan":[{"a":"Serak menetap","b":"Laring (glotis)"},{"a":"Otalgia dengan sulit menelan","b":"Hipofaring"},{"a":"Hidung tersumbat satu sisi dengan darah","b":"Kavum nasi dan sinus"},{"a":"Benjolan leher dan tuli satu sisi","b":"Nasofaring"},{"a":"Ulkus mulut yang tidak sembuh","b":"Rongga mulut"}]}
+```
+
 ## Algoritme Diagnosis Singkat — Lesi Mukosa vs Massa Leher
 
 A. LESI MUKOSA TERLIHAT → Catat lokasi/ukuran/indurasi/ulserasi + gejala → jika persisten/meragukan, rujuk THT-KL atau oral medicine untuk evaluasi dan biopsi terarah → imaging untuk luas penyakit bila kanker terkonfirmasi atau kuat dicurigai → staging → MDT.
@@ -304,6 +290,28 @@ KASUS 9. Tumor orofaring p16 positif; ditanya apakah status p16 berpengaruh pada
 
 KASUS 10. Pasien kanker laring mengalami stridor berat dan saturasi turun. Jawaban: prioritas airway/IGD sebelum staging atau biopsi elektif.
 
+## Tabel 13.1 — Pasangan Lokasi dan Faktor Risiko High-Yield {highyield}
+
+- Rongga mulut → tembakau + alkohol; lesi leukoplakia/eritroplakia yang mencurigakan.
+- Orofaring → HPV-16; dapat hadir sebagai nodus leher kistik tanpa tumor primer jelas.
+- Nasofaring → EBV; prevalensi relatif tinggi di sejumlah populasi Asia; kadang diawali keluhan telinga.
+- Laring/hipofaring → rokok + alkohol; serak, disfagia, odinofagia/otalgia alih.
+- Sinonasal → pajanan debu kayu/kulit pada subtipe adenokarsinoma tertentu.
+- Parotis → sebagian besar benjolan jinak, tetapi kelemahan wajah atau nyeri progresif adalah tanda bahaya. [NCI H&N; NCI NPC; NCI Salivary]
+
+## Karsinoma Nasofaring (NPC): High-Yield Klinis {highyield}
+
+- NPC berasal dari mukosa nasofaring, sering pada fossa Rosenmüller (lateral, dekat torus tubarius). Banyak kasus endemik merupakan non-keratinizing carcinoma terkait EBV.
+
+Manifestasi sering dipandang dalam empat kelompok:
+
+1. LEHER: pembesaran KGB servikal, sering posterior, dapat menjadi keluhan pertama.
+2. TELINGA: pendengaran menurun, rasa penuh telinga, tinitus, otitis media efusi unilateral dewasa karena disfungsi tuba.
+3. HIDUNG: sumbatan hidung, epistaksis ringan berulang, sekret berdarah.
+4. SARAF KRANIAL: nyeri kepala, diplopia (misalnya keterlibatan N. VI), baal wajah (N. V) bila ekstensi dasar tengkorak.
+
+**Pemeriksaan**: nasoendoskopi menilai lesi dan mengarahkan biopsi; patologi jaringan adalah dasar diagnosis, dapat ditambah EBER. MRI nasofaring/leher membantu evaluasi jaringan lunak dan dasar tengkorak; CT dapat melengkapi terutama tulang. Tata laksana terutama radioterapi, sering dengan kemoterapi sesuai stadium, karena lokasi anatomi dan radiosensitivitasnya; bukan default eksisi primer sederhana. [NCI NPC Professional/Patient]
+
 ## Clinical PEARLS dan Jebakan Ujian {highyield}
 
 - Benjolan leher pada dewasa bukan otomatis “radang kelenjar”.
@@ -328,43 +336,11 @@ Tumor kepala-leher dapat muncul sebagai ulkus mulut menetap, suara serak, ganggu
 
 ## Flashcard {kartu}
 
-- Apa yang dimaksud dengan Cakupan pada Tumor Kepala-Leher Dasar? :: Neoplasma rongga mulut, orofaring, nasofaring, hipofaring, laring, kavum nasi/sinus, kelenjar ludah, serta massa leher (dengan pengantar nodul tiroid dan limfoma sebagai diagnosis banding). Kanker kepala-leher tidak semuanya memiliki etiologi, pendekatan diagnosis, ataupun terapi yang sama.
-- Apa yang dimaksud dengan Prinsip emas pada Tumor Kepala-Leher Dasar? :: Massa leher menetap pada orang dewasa atau lesi mukosa yang tidak sembuh harus dibuktikan penyebabnya. Jangan menganggap massa kistik selalu jinak, dan jangan memberikan antibiotik empiris berulang tanpa tanda infeksi. [AAO-HNS 2017; NCI Head & Neck; NICE NG12]
-- [Learning Objectives dan Peta Kompetensi] Apa yang dimaksud dengan Clinical mindset pada Learning Objectives dan Peta Kompetensi? :: Tanyakan gejala nasofaring pada pasien dengan telinga terasa penuh unilateral, gejala laring pada suara serak menetap, dan kelainan orofaring pada massa kistik lateral leher orang dewasa.
-- [Epidemiologi dan Faktor Risiko Berdasarkan Lokasi] Apa yang dimaksud dengan NPC pada Epidemiologi dan Faktor Risiko Berdasarkan Lokasi? :: Faktor tambahan berupa keluarga, asal geografis, konsumsi makanan tertentu yang diawetkan/asin, serta rokok. Sinonasal malignancy: ingat pajanan debu kayu dan debu kulit pada adenokarsinoma sinonasal. Kelenjar ludah: radiasi sebelumnya dapat meningkatkan risiko pada sebagian pasien.
-- [Patogenesis: Karsinogenesis, HPV, dan EBV] Jelaskan HPV-associated oropharyngeal SCC dalam konteks Patogenesis: Karsinogenesis, HPV, dan EBV. :: Onkoprotein virus E6/E7 mengganggu jalur p53 dan pRb; ekspresi p16 meningkat dan dipakai sebagai biomarker SURROGATE pada pemeriksaan jaringan orofaring. Hasil p16 positif bukan otomatis berarti seluruh kanker kepala-leher disebabkan HPV; pemaknaannya bergantung lokasi dan protokol patologi.
-- [Spektrum Lesi Jinak, Premaligna, dan Ganas] Jelaskan: Lesi yang sering jinak pada Spektrum Lesi Jinak, Premaligna, dan Ganas (Tumor Kepala-Leher Dasar). :: Polip inflamasi, papilloma skuamosa, kista mukosa, pleomorphic adenoma parotis; namun diagnosis final dapat memerlukan patologi. “Tidak nyeri” bukan bukti jinak karena banyak kanker awal justru tidak nyeri.
-- [Clinical Red Flags — Jangan Ditunda] Apa yang dimaksud dengan KEGAWATDARURATAN pada Clinical Red Flags — Jangan Ditunda? :: Stridor progresif, sesak/obstruksi jalan napas, perdarahan aktif yang tak terkendali, aspirasi berat, tidak mampu menelan sekret, atau gangguan neurologis akut. Utamakan ABC, penilaian jalan napas oleh tenaga terlatih, dan rujukan IGD.
-- [Massa Leher: Pendekatan Berdasarkan Usia, Lokasi, dan Durasi] Apa yang dimaksud dengan Anak/remaja pada Massa Leher: Pendekatan Berdasarkan Usia, Lokasi, dan Durasi? :: Etiologi infeksi/reaktif dan kongenital lebih sering; pikirkan kista duktus tiroglosus (garis tengah, bergerak ketika menelan/menjulurkan lidah), kista branchial (lateral), dan limfadenitis. Dewasa: tetap ada sebab jinak, tetapi massa baru/persisten harus dinilai sebagai potensi keganasan sebelum terbukti bukan.
-- [Massa Leher: Pendekatan Berdasarkan Usia, Lokasi, dan Durasi] Pada Massa Leher: Pendekatan Berdasarkan Usia, Lokasi, dan Durasi, apa lokasi membantunya? :: Level II–III dapat berkaitan dengan metastasis SCC mukosa, NPC, atau limfoma; massa supraklavikula perlu evaluasi keganasan torakal/abdominal selain kepala-leher; massa anterior garis tengah dapat berasal dari tiroid atau kista duktus tiroglosus.
-- [Massa Leher: Pendekatan Berdasarkan Usia, Lokasi, dan Durasi] Apa yang dimaksud dengan Riwayat pada Massa Leher: Pendekatan Berdasarkan Usia, Lokasi, dan Durasi? :: Sejak kapan, nyeri, pembesaran, perbaikan/fluktuasi, demam, infeksi gigi/THT, paparan rokok-alkohol, riwayat kanker, penurunan BB, keringat malam, kontak TB, dan gejala pada telinga-hidung-tenggorok. Pemeriksaan: ukuran, konsistensi, mobilitas, kulit, lokasi dan level, nyeri, serta inspeksi mukosa dan tiroid.
-- [Algoritme Praktis Massa Leher Dewasa (Aao-HNS)] Jelaskan Baca diagram secara kausal dalam konteks Algoritme Praktis Massa Leher Dewasa. :: Massa nasofaring → obstruksi tuba → efusi telinga tengah/tuli konduktif; invasi posterior/superior → keterlibatan dasar tengkorak/saraf kranialis; penyebaran nodal → limfadenopati leher. [NCI Nasopharyngeal]
-- [Kanker Rongga Mulut: Lesi yang Perlu Dikenali] Apa yang dimaksud dengan Situs pada Kanker Rongga Mulut: Lesi yang Perlu Dikenali? :: Tepi lateral/ventral lidah, dasar mulut, mukosa bukal, gingiva, retromolar trigone, palatum durum, dan bibir bagian dalam. Keluhan: sariawan menetap, nyeri atau perdarahan lokal, plak merah-putih, indurasi, nyeri saat mengunyah, gigi goyah tanpa sebab dental jelas, atau keterbatasan gerak lidah.
-- [Orofaring: Kanker HPV-Associated vs Non-HPV] Pada Orofaring: Kanker HPV-Associated vs Non-HPV, apa gejalanya? :: Rasa mengganjal satu sisi, nyeri tenggorok unilateral menetap, disfagia, otalgia alih dengan telinga normal, asimetri tonsil disertai red flag, atau benjolan servikal. Diagnosis: pemeriksaan orofaring, flexible nasopharyngolaryngoscopy, biopsi jaringan, dan pengujian HPV/p16 sesuai lokasi/patologi.
-- [Hipofaring: Keluhan Menelan, Otalgia Alih, dan Stadium Lanjut] Pada Hipofaring: Keluhan Menelan, Otalgia Alih, dan Stadium Lanjut, apa gejala utamanya? :: Disfagia yang bertambah berat, odinofagia, rasa mengganjal, otalgia unilateral dengan pemeriksaan telinga normal, perubahan suara, aspirasi, dan penurunan berat badan. Pemeriksaan: endoskopi laringofaring, biopsy jaringan, CT/MRI untuk luas penyakit dan nodus.
-- [Laring: Hubungan Lokasi dengan Gejala dan Penyebaran] Apa yang dimaksud dengan NICE pada Laring: Hubungan Lokasi dengan Gejala dan Penyebaran? :: Pertimbangkan jalur rujukan kanker laring pada usia ≥45 tahun dengan serak menetap tidak jelas penyebabnya atau benjolan leher tanpa penjelasan. [NICE NG12; NCI Laryngeal]
-- [Kavum Nasi dan Sinus Paranasal: Kapan Harus Curiga] Apa yang dimaksud dengan Contoh penguji pada Kavum Nasi dan Sinus Paranasal: Kapan Harus Curiga? :: Remaja laki-laki dengan epistaksis berulang banyak dan massa nasofaring → pikirkan juvenile nasopharyngeal angiofibroma, tumor jinak tetapi sangat vaskular; JANGAN biopsi sembarangan tanpa evaluasi spesialis.
-- [Tumor Kelenjar Ludah: Parotis, Submandibula, Sublingual] Jelaskan Tanda bahaya malignansi dalam konteks Tumor Kelenjar Ludah: Parotis, Submandibula, Sublingual. :: Paresis/kelumpuhan N. VII, nyeri menetap/progresif, pertumbuhan cepat, fiksasi, ulserasi kulit, trismus, atau limfadenopati. Histologi ganas termasuk mucoepidermoid carcinoma dan adenoid cystic carcinoma (terkenal untuk perineural spread).
-- [Tumor Kelenjar Ludah: Parotis, Submandibula, Sublingual] Apa yang dimaksud dengan Evaluasi awal pada Tumor Kelenjar Ludah: Parotis, Submandibula, Sublingual? :: Pemeriksaan saraf wajah, USG ± FNA (terutama massa superfisial), MRI/CT bila dalam, besar, atau dicurigai invasi. Terapi pada keganasan sering operasi dengan atau tanpa radiasi sesuai tipe, grade, margin, dan stadium. Parotidectomy mempertimbangkan preservasi N. VII jika onkologis aman. [NCI Salivary]
-- [Pemeriksaan Fisik THT-KL Komprehensif] Apa yang dimaksud dengan OSCE TIP pada Pemeriksaan Fisik THT-KL Komprehensif? :: Sebelum palpasi massa, tanyakan nyeri dan jelaskan tindakan; jangan berulang kali menekan massa vaskular atau yang dicurigai aneurisma.
-- [Pemeriksaan Penunjang: Endoskopi, USG, CT, MRI, PET-CT] Apa yang dimaksud dengan Flexible nasopharyngolaryngoscopy pada Pemeriksaan Penunjang: Endoskopi, USG, CT, MRI, PET-CT? :: Memvisualisasi kavum nasi, nasofaring, orofaring bagian tertentu, hipofaring, laring, dan mobilitas pita suara. Jika tampak lesi, biopsi terarah untuk diagnosis.
-- [Pemeriksaan Penunjang: Endoskopi, USG, CT, MRI, PET-CT] Jelaskan PET-CT pada Pemeriksaan Penunjang: Endoskopi, USG, CT, MRI, PET-CT (Tumor Kepala-Leher Dasar). :: Digunakan selektif untuk staging penyakit lanjut, mencari primer yang belum ditemukan, atau penilaian respons sesuai tipe tumor/protokol; bukan pemeriksaan pertama untuk semua benjolan.
-- [Biopsi yang Benar: FNA vs Core vs Insisional] Apa yang dimaksud dengan FNA/FNAB pada Biopsi yang Benar: FNA vs Core vs Insisional? :: Aspirasi sitologi dengan jarum halus, relatif minim invasif, dipilih sebagai langkah awal untuk massa leher yang tidak jelas dan berisiko ganas; USG dapat meningkatkan kualitas sampel pada massa sulit atau kistik.
-- [Prinsip Terapi: Multidisiplin dan Fungsi Organ] Apa yang dimaksud dengan PER LOKASI pada Prinsip Terapi: Multidisiplin dan Fungsi Organ? :: NPC sering diutamakan radioterapi dengan kemoterapi pada stadium yang memerlukan; oral cavity sering berbasis pembedahan; kanker laring dipilih antara organ-preserving treatment dan operasi berdasarkan stadium, fungsi laring, dan preferensi pasien; kelenjar ludah lazim operasi dengan adjuvan sesuai risiko.
-- [Komplikasi Tumor dan Efek Samping Terapi] Jelaskan Komplikasi tumor lokal dalam konteks Komplikasi Tumor dan Efek Samping Terapi. :: Obstruksi napas/stridor, perdarahan, disfagia/aspirasi, malnutrisi, perubahan suara, nyeri, invasi saraf, metastasis nodus dan jauh.
-- [Komplikasi Tumor dan Efek Samping Terapi] Jelaskan Efek radiasi kepala-leher dalam konteks Komplikasi Tumor dan Efek Samping Terapi. :: Mukositis, odinofagia, xerostomia, perubahan pengecapan, karies dan komplikasi gigi, fibrosis/trismus, disfagia jangka panjang, kemungkinan hipotiroid, dan pada sebagian kasus osteoradionekrosis. Kemoterapi tertentu dapat memiliki efek mielosupresi, nefrotoksisitas, neuropati atau ototoksisitas.
-- [Tumor Kepala-Leher Dasar] Apa yang perlu diingat tentang Rongga mulut pada Tumor Kepala-Leher Dasar? :: Tembakau + alkohol; lesi leukoplakia/eritroplakia yang mencurigakan
-- [Tumor Kepala-Leher Dasar] Apa yang perlu diingat tentang Orofaring pada Tumor Kepala-Leher Dasar? :: HPV-16; dapat hadir sebagai nodus leher kistik tanpa tumor primer jelas
-- [Tumor Kepala-Leher Dasar] Apa yang perlu diingat tentang Nasofaring pada Tumor Kepala-Leher Dasar? :: EBV; prevalensi relatif tinggi di sejumlah populasi Asia; kadang diawali keluhan telinga
-- [Tumor Kepala-Leher Dasar] Apa yang perlu diingat tentang Laring/hipofaring pada Tumor Kepala-Leher Dasar? :: Rokok + alkohol; serak, disfagia, odinofagia/otalgia alih
-- [Tumor Kepala-Leher Dasar] Apa yang perlu diingat tentang Sinonasal pada Tumor Kepala-Leher Dasar? :: Pajanan debu kayu/kulit pada subtipe adenokarsinoma tertentu
-- [Tumor Kepala-Leher Dasar] Apa yang perlu diingat tentang Parotis pada Tumor Kepala-Leher Dasar? :: Sebagian besar benjolan jinak, tetapi kelemahan wajah atau nyeri progresif adalah tanda bahaya. [NCI H&N; NCI NPC; NCI Salivary]
-- [Tumor Kepala-Leher Dasar] Apa yang perlu diketahui tentang LEHER pada Tumor Kepala-Leher Dasar? :: Pembesaran KGB servikal, sering posterior, dapat menjadi keluhan pertama
-- [Tumor Kepala-Leher Dasar] Apa yang perlu diketahui tentang TELINGA pada Tumor Kepala-Leher Dasar? :: Pendengaran menurun, rasa penuh telinga, tinitus, otitis media efusi unilateral dewasa karena disfungsi tuba
-- [Tumor Kepala-Leher Dasar] Apa yang perlu diketahui tentang HIDUNG pada Tumor Kepala-Leher Dasar? :: Sumbatan hidung, epistaksis ringan berulang, sekret berdarah
-- [Tumor Kepala-Leher Dasar] Apa yang perlu diketahui tentang SARAF KRANIAL pada Tumor Kepala-Leher Dasar? :: Nyeri kepala, diplopia (misalnya keterlibatan N. VI), baal wajah (N. V) bila ekstensi dasar tengkorak
-- [Tumor Kepala-Leher Dasar] Apa pemeriksaan pada Tumor Kepala-Leher Dasar? :: Nasoendoskopi menilai lesi dan mengarahkan biopsi; patologi jaringan adalah dasar diagnosis, dapat ditambah EBER. MRI nasofaring/leher membantu evaluasi jaringan lunak dan dasar tengkorak; CT dapat melengkapi terutama tulang. Tata laksana terutama radioterapi, sering dengan kemoterapi sesuai stadium, karena lokasi anatomi dan radiosensitivitasnya; bukan default eksisi primer sederhana. [NCI NPC Professional/Patient]
-- [Tumor Kepala-Leher Dasar] Apa yang dimaksud dengan Gejala telinga unilateral dewasa + efusi pada Tumor Kepala-Leher Dasar? :: Harus pikirkan patologi nasofaring
-- [Tumor Kepala-Leher Dasar] Apa yang dimaksud dengan Leukoplakia pada Tumor Kepala-Leher Dasar? :: Diagnosis klinis lesi berpotensi ganas, bukan sinonim kanker invasif
-- [Tumor Kepala-Leher Dasar] Apa yang dimaksud dengan Pita suara sejati pada Tumor Kepala-Leher Dasar? :: Glotis; lesi glotis kecil mudah menyebabkan serak
-- [Tumor Kepala-Leher Dasar] Apa jawaban atau kesimpulan untuk petunjuk berikut: Otalgia dengan telinga normal pada Tumor Kepala-Leher Dasar? :: Cari nyeri alih dari faring/laring
+- [Faktor risiko] Sebutkan faktor risiko utama kanker pada rongga mulut. :: Tembakau dan alkohol.
+- [Faktor risiko] Virus apa terkait kanker orofaring yang cukup sering? :: HPV tipe 16.
+- [Faktor risiko] Virus apa yang terkait erat dengan karsinoma nasofaring? :: Virus Epstein-Barr.
+- [Faktor risiko] Pajanan apa terkait adenokarsinoma pada daerah sinonasal itu? :: Debu kayu atau kulit.
+- [Tanda] Keluhan telinga apa dapat menjadi awal kanker nasofaring? :: Telinga penuh atau tuli unilateral.
+- [Tanda] Apa tanda bahaya pada benjolan di kelenjar parotis? :: Kelumpuhan wajah atau nyeri progresif.
+- [Tanda] Apa yang dipikirkan pada benjolan leher orang dewasa menetap? :: Keganasan sampai terbukti bukan.
+- [Tanda] Sebutkan lesi mulut yang perlu dicurigai sebagai prakanker. :: Leukoplakia dan eritroplakia.

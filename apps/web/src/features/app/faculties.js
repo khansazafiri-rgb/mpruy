@@ -1,7 +1,7 @@
 // Fakultas yang ditampilkan di aplikasi. `program` = nama di koleksi `programs`.
 // `slugs`: mata kuliah di katalog yang juga dipelajari di fakultas itu (null = semua).
-// Katalog MEDCOEL saat ini berisi kurikulum kedokteran; mata kuliah khusus Kedokteran Gigi dan Farmasi belum ada,
-// jadi keduanya hanya menampilkan ilmu dasar yang sama. Tambahkan slug di sini begitu mata kuliahnya dibuat.
+// Mata kuliah punya kolom `faculty`: kosong = katalog kedokteran, selain itu = key fakultas di bawah.
+// Selama sebuah fakultas belum punya mata kuliah sendiri, yang tampil ilmu dasar kedokteran di `slugs`.
 export const FACULTIES = [
   { key: 'kedokteran', program: 'Kedokteran', label: 'Kedokteran', mascot: 'kori', slugs: null, spot: { to: '/catatan-dm/skdi', title: 'SKDI', text: 'Penyakit dan keterampilan yang harus dikuasai dokter, menurut tingkatnya' } },
   {
@@ -19,9 +19,17 @@ export const facultyByProgram = (name) => FACULTIES.find((f) => f.program === na
 
 /** Mata kuliah untuk satu fakultas. Fakultas lain (tidak dikenal) melihat semuanya. */
 export function subjectsFor(faculty, subjects) {
-  if (!faculty?.slugs) return subjects;
-  return subjects.filter((s) => faculty.slugs.includes(s.slug));
+  if (!faculty) return subjects;
+  const own = subjects.filter((s) => (s.faculty || '') === (faculty.key === 'kedokteran' ? '' : faculty.key));
+  if (own.length || !faculty.slugs) return own;
+  return subjects.filter((s) => !s.faculty && faculty.slugs.includes(s.slug));
 }
+
+/** Daftar untuk akun ini: mata kuliah fakultasnya (akun tanpa fakultas dikenal dianggap kedokteran). */
+export const ownSubjects = (me, subjects) => subjectsFor(facultyOfUser(me) || FACULTIES[0], subjects);
+
+/** true bila fakultas itu sudah punya mata kuliah sendiri di daftar ini. */
+export const hasOwnSubjects = (faculty, subjects) => subjects.some((s) => (s.faculty || '') === faculty.key);
 
 const KEY = 'medcoel_fakultas';
 const read = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch { return {}; } };

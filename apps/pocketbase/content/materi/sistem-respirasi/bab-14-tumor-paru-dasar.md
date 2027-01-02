@@ -62,6 +62,10 @@ Tumor paru jinak seperti hamartoma juga perlu dikenali. Lesi pleura seperti meso
 
 Dalam praktik bahan biopsi kecil, klasifikasi memakai morfologi dan IHK terarah untuk menghemat jaringan bagi biomarker, bukan memberi panel IHK sangat luas tanpa indikasi. [WHO Thoracic Tumours 2021; NCCN 2026]
 
+```visual
+{"jenis":"banding","judul":"NSCLC atau SCLC","panel":[{"judul":"NSCLC","nilai":["Adeno di perifer, skuamosa di sentral","Lebih lambat","Operasi pada stadium awal, target atau imunoterapi"],"sub":"adeno dan skuamosa","nada":"info"},{"judul":"SCLC","nilai":["Sentral","Sangat cepat menyebar","Kemoterapi dengan radioterapi atau imunoterapi"],"nada":"bad"}],"baris":["Letak khas","Perilaku","Terapi utama"]}
+```
+
 ## Adenokarsinoma Paru: Morfologi dan IHK
 
 Adenokarsinoma adalah kanker epitel dengan diferensiasi glandular dan/atau produksi musin. Dapat muncul pada perifer dan berkaitan dengan banyak pola histologi (lepidic, acinar, papillary, micropapillary, solid). Penilaian grading serta komponen high-grade penting pada reseksi; pada biopsi kecil pola dominan mungkin belum representatif seluruh tumor.
@@ -126,6 +130,10 @@ Superior vena cava (SVC) syndrome akibat obstruksi vena besar dapat menimbulkan 
 
 SIADH pada SCLC menyebabkan hiponatremia hipotonik euvolemik; ectopic ACTH dapat menyebabkan hiperkortisolisme; Lambert–Eaton menyebabkan kelemahan otot proksimal dan refleks menurun yang membaik sementara dengan aktivitas. Karsinoma skuamosa dapat menghasilkan PTHrP yang memicu hiperkalsemia.
 
+```visual
+{"jenis":"pasangan","judul":"Sindrom pada tumor paru","pasangan":[{"a":"Pancoast","b":"Nyeri bahu dan lengan"},{"a":"Horner","b":"Ptosis, miosis, anhidrosis"},{"a":"Vena kava superior","b":"Wajah dan leher bengkak"},{"a":"SIADH","b":"Hiponatremia"}]}
+```
+
 ## Diagnosis Banding di Indonesia: Tb, Jamur, Abses, Metastasis
 
 Massa/nodul dan kavitas tidak patognomonik kanker. TB paru aktif/pasca-TB, tuberkuloma, aspergilloma, infeksi jamur endemik, abses, pneumonia organisasi, granulomatosis dengan poliangiitis dan kondisi inflamasi lain dapat meniru tumor radiologis.
@@ -157,6 +165,9 @@ Berbeda dari skrining, interpretasi hasil nodul dan rencana interval follow-up m
 Bandingkan CT sekarang dengan imaging lama; NODUL YANG TUMBUH mempunyai risiko keganasan lebih tinggi, tetapi laju tumbuh bervariasi sesuai histologi. Solid nodule dengan spiculation, upper lobe predominance, ukuran besar, pleural retraction atau pembesaran node meningkatkan kecurigaan.
 
 Ground-glass nodule/subsolid dapat berkaitan dengan spektrum adenokarsinoma awal, tetapi juga infeksi/hemoragi sementara. Follow-up nodule mengikuti pedoman terpisah seperti Fleischner/Lung-RADS sesuai konteks, tidak dengan asumsi semua nodul harus langsung dioperasi.
+
+> [!highyield] Nodul yang harus diwaspadai
+> - Membesar, tepi berspikula, usia lanjut dan perokok: jangan hanya diobati sebagai infeksi
 
 ## Foto Toraks, CT Kontras, PET-CT dan MRI
 
@@ -406,34 +417,11 @@ Terapi NSCLC stadium dini berorientasi reseksi/SBRT kandidat; stadium III multim
 
 ## Flashcard {kartu}
 
-- [Small-Cell Lung Cancer: Neuroendokrin Berproliferasi Tinggi] Apa yang dimaksud dengan Panel adenokarsinoma pada Small-Cell Lung Cancer: Neuroendokrin Berproliferasi Tinggi? :: Pola struktur kelenjar dan marker TTF-1/Napsin A; panel skuamosa: keratinisasi dan p40/CK5/6; panel small-cell: sel kecil, banyak mitosis dan marker neuroendokrin INSM1/synaptophysin. Ini DIAGRAM ilustratif, bukan preparat H&E maupun hasil IHK pasien.
-- [Small-Cell Lung Cancer: Neuroendokrin Berproliferasi Tinggi] Apa yang dimaksud dengan Pengajaran penting pada Small-Cell Lung Cancer: Neuroendokrin Berproliferasi Tinggi? :: IHK hanya mendukung morfologi; satu antigen dapat hadir/absen di berbagai tumor sehingga pembacaan harus dilakukan patolog anatomi bersama klinis serta spesimen yang cukup. Penggunaan panel kecil yang tepat menghemat bahan untuk uji EGFR/ALK/NGS.
-- [Manifestasi Klinis Lokal dan Sistemik] Pada Manifestasi Klinis Lokal dan Sistemik, apa gejala lokalnya? :: Batuk baru yang menetap, hemoptisis, dyspnea, nyeri dada, suara serak akibat gangguan nervus rekurens laringeus, wheezing monofonik akibat obstruksi lokal, pneumonia berulang pada lokasi sama, atelektasis, efusi pleura atau stridor bila obstruksi sentral berat.
-- [Manifestasi Klinis Lokal dan Sistemik] Pada Manifestasi Klinis Lokal dan Sistemik, apa gejala sistemiknya? :: Penurunan berat badan yang tidak diinginkan, anoreksia, fatigue, demam tidak jelas, nyeri tulang akibat metastasis, sakit kepala/kejang/fokal neurologis akibat metastasis otak, serta gejala paraneoplastik.
-- [Manifestasi Klinis Lokal dan Sistemik] Jelaskan RED FLAGS DARURAT dalam konteks Manifestasi Klinis Lokal dan Sistemik. :: Hemoptisis masif, stridor, gejala sindrom vena cava superior berat dengan kompromi napas/neurologis, defisit neurologis baru, kompresi medula spinalis, atau hiperkalsemia berat.
-- [Manifestasi Klinis Lokal dan Sistemik] Jelaskan Enam panel menampilkan dalam konteks Manifestasi Klinis Lokal dan Sistemik. :: Hemoptisis/batuk dan pneumonia berulang; tumor apeks Pancoast dengan Horner; sindrom vena cava superior; metastasis otak; metastasis tulang serta efusi pleura; dan paraneoplastik SIADH/ACTH/PTHrP. Hubungkan masing-masing gejala dengan lokasi anatomi dan pilihan evaluasi lanjutan.
-- [Urutan Work-Up: Hindari Tindakan Ganda yang Tidak Perlu] Pada Urutan Work-Up: Hindari Tindakan Ganda yang Tidak Perlu, apa alurnya? :: Curiga klinis → CT toraks (biasanya kontras bila tidak kontraindikasi) → pilih tempat sampling yang paling aman serta informatif (bronkoskopi/EBUS untuk sentral/nodus, CT-guided untuk perifer, atau pleura/metastasis) → konfirmasi patologi dan biomarker → staging PET-CT/otak sesuai indikasi serta pembahasan MDT.
-- [Latihan Hitungan, Perbandingan dan Exam Traps] Apa yang dimaksud dengan HITUNG PACK-YEARS pada Latihan Hitungan, Perbandingan dan Exam Traps? :: 12 batang/hari selama 25 tahun →12/20×25 =15 pack-years; 20 batang/hari selama 20 tahun →20 pack-years. Angka membantu penilaian risiko, bukan patokan diagnosis histologi.
-- [Latihan Hitungan, Perbandingan dan Exam Traps] Jelaskan HITUNG KATEGORI T dalam konteks Latihan Hitungan, Perbandingan dan Exam Traps. :: Diameter 1,0 cm → T1a; 1,5 cm → T1b; 3,0 cm → T1c; 3,5 cm → T2a; 5,0 cm → T2b; 6,5 cm → T3; 8,0 cm → T4, bila tidak ada fitur lain yang meningkatkan T. Tidak boleh membulatkan 3,0 menjadi >3.
-- [Latihan Hitungan, Perbandingan dan Exam Traps] Apa yang dimaksud dengan N2a/N2b pada Latihan Hitungan, Perbandingan dan Exam Traps? :: Dua nodus positif pada station mediastinum yang sama masih N2a; satu nodus pada station 4R dan satu station 7 (tumor kanan) menjadi N2b. Perbedaan jumlah station lebih penting daripada jumlah nodus individual.
-- [Latihan Hitungan, Perbandingan dan Exam Traps] Jelaskan M1b vs M1c dalam konteks Latihan Hitungan, Perbandingan dan Exam Traps. :: Satu metastasis otak → M1b; tiga metastasis otak → M1c1; tiga metastasis otak + dua metastasis adrenal → M1c2. Semua M1 masuk stage IV, namun TNM-9 M1a/M1b IVA dan M1c1/M1c2 IVB.
-- Jelaskan istilah: Nodul, Massa, Neoplasma, Kanker Primer dan Metastasis. :: Nodul paru biasanya adalah opasitas intraparenkim bulat/oval dengan ukuran paling besar ≤3 cm dan dikelilingi jaringan paru; lesi >3 cm disebut MASSA paru dan memiliki kemungkinan ganas lebih tinggi, tetapi bukan kepastian. Nodul dapat jinak (granuloma TB lama, hamartoma), infeksi aktif, inflamasi, tumor primer atau metastasis.
-- Jelaskan anatomi Bronkus, Parenkim, Pleura, Mediastinum dan Jalur Penyebaran. :: Paru kanan memiliki lobus superior, medius dan inferior; kiri superior dan inferior.
-- Jelaskan klasifikasi Utama: NSCLC, SCLC dan Tumor Lain. :: NSCLC mencakup adenokarsinoma, karsinoma sel skuamosa, large-cell/undifferentiated carcinoma dan subtipe lain. NSCLC merupakan kategori klinis luas yang memengaruhi pemilihan obat, terutama rejimen yang mengandung pemetrexed serta pemeriksaan driver.
-- Jelaskan adenokarsinoma Paru: Morfologi dan IHK (Tumor Paru Dasar). :: Adenokarsinoma adalah kanker epitel dengan diferensiasi glandular dan/atau produksi musin.
-- Jelaskan Small-Cell Lung Cancer: Neuroendokrin Berproliferasi Tinggi. :: SCLC sering berupa massa sentral dengan pembesaran nodus mediastinum, pertumbuhan sangat cepat, nekrosis luas serta metastasis dini. Histologi klasik terdiri dari sel kecil dengan sitoplasma sedikit, chromatin halus ('salt and pepper'), nuclear molding, banyak mitosis dan apoptosis; artefak crush sering terjadi pada biopsi.
-- Jelaskan tumor Jinak dan Neuroendokrin Lain: Hamartoma, Carcinoid. :: Pulmonary hamartoma adalah neoplasma jinak yang dapat berisi kartilago, lemak dan jaringan lain; pada CT dapat menunjukkan densitas lemak dan popcorn-like calcification. Petunjuk imaging khas meningkatkan kemungkinan jinak, tetapi sebagian nodul tetap memerlukan follow-up atau biopsi sesuai ukuran/growth dan risiko.
-- Jelaskan sindrom Pancoast, Horner, SVC dan Paraneoplastik. :: Pancoast/superior sulcus tumor tumbuh di apeks paru dan bisa menginvasi pleksus brakialis serta rantai simpatis, menimbulkan nyeri bahu/lengan dan sindrom Horner (ptosis, miosis, anhidrosis). Gejala mirip masalah muskuloskeletal sehingga foto toraks/CT/MRI sesuai indikasi membantu menemukan massa apeks dan tingkat invasi.
-- Jelaskan diagnosis Banding di Indonesia: Tb, Jamur, Abses, Metastasis. :: Massa/nodul dan kavitas tidak patognomonik kanker. TB paru aktif/pasca-TB, tuberkuloma, aspergilloma, infeksi jamur endemik, abses, pneumonia organisasi, granulomatosis dengan poliangiitis dan kondisi inflamasi lain dapat meniru tumor radiologis.
-- Jelaskan evaluasi Awal Nodul / Massa: Riwayat, Risiko dan Pertumbuhan. :: Anamnesis: riwayat merokok/pack-years dan lamanya berhenti, pajanan kerja, riwayat kanker sebelumnya, TB, gejala hemoptisis, infeksi berulang, kehilangan berat badan, nyeri tulang, obat dan status fungsional.
-- Jelaskan foto Toraks, CT Kontras, PET-CT dan MRI. :: Foto toraks dapat menunjukkan massa, atelektasis, pneumonia obstruktif, mediastinal widening, efusi atau kavitas, tetapi tidak cukup untuk mendeteksi seluruh nodul kecil.
-- Jelaskan urutan Work-Up: Hindari Tindakan Ganda yang Tidak Perlu. :: Pertama nilai apakah ada kegawatan (airway/SVC/hemoptisis/defisit neurologis) dan stabilkan.
-- Jelaskan pemeriksaan Patologi Anatomi: IHK dan Quality Control. :: Diagnosis awal sebaiknya menjawab apakah lesi MALIGNA, asal histologi (NSCLC adenokarsinoma vs skuamosa vs small-cell/neuroendokrin), apakah lesi primer paru atau metastasis jika penting, dan apakah ada jaringan cukup bagi pemeriksaan molekuler.
-- Jelaskan TNM Edisi ke-9: DESKRIPTOR T (TUMOR). :: TNM-9 tetap memakai rentang ukuran utama: T1a ≤1 cm; T1b >1 sampai ≤2 cm; T1c >2 sampai ≤3 cm. T2a >3 sampai ≤4 cm; T2b >4 sampai ≤5 cm. T3 >5 sampai ≤7 cm; T4 >7 cm.
-- Jelaskan TNM Edisi ke-9: M1a, M1b, M1c1 dan M1c2. :: M0 = tidak ditemukan metastasis jauh pada pemeriksaan yang adekuat. M1a = nodul tumor di paru KONTRALATERAL atau nodul pleura/perikardium atau efusi pleura/perikardium MALIGNA yang terkait tumor. Efusi pleura kecil pada pasien kanker TIDAK otomatis M1a bila belum dinilai penyebabnya.
-- Jelaskan terapi NSCLC Stadium Awal: Operasi, Segmentektomi, SBRT. :: Pada NSCLC stadium I terpilih yang OPERABLE, operasi reseksi anatomi (sering lobectomy dengan evaluasi nodus regional) merupakan pilihan kuratif; pada tumor kecil perifer tertentu dengan fungsi paru yang perlu dipertahankan, segmentectomy anatomis dapat dipilih berdasarkan ukuran, lokasi, margin dan data uji.
-- Jelaskan terapi Stadium II dan Stadium III Resektabel: Multimodal. :: Pada stadium II dan sebagian stadium III resectable, terapi dapat melibatkan operasi bersama kemoterapi berbasis platinum pra-/pascaoperasi dan imunoterapi perioperatif pada kandidat yang sesuai tanpa driver tertentu; strategi disesuaikan staging mediastinal dan pembahasan MDT.
-- Jelaskan NSCLC Stadium IV dengan Driver: Precision Targeted Therapy. :: Penyakit stadium IV umumnya memerlukan terapi sistemik, dengan tujuan memperpanjang survival, mengontrol gejala dan mempertahankan kualitas hidup.
-- Jelaskan NSCLC Stadium IV Tanpa Driver: PD-L1 dan Immunochemotherapy. :: Bila molecular profiling tidak menunjukkan actionable driver, pilihan sistemik dipengaruhi histologi (nonsquamous vs squamous), PD-L1 TPS, ECOG, penyakit autoimun, risiko pneumonitis, fungsi organ dan preferensi.
-- Jelaskan kegawatdaruratan Onkologi, Paliatif dan Survivorship (Tumor Paru Dasar). :: Hemoptisis masif atau obstruksi airway sentral memerlukan resusitasi, penilaian proteksi airway dan intervensi pulmonologi/bedah/radiologi intervensional sesuai fasilitas.
-- Jelaskan mini Vignette Cbt — 25 Kasus dengan Jawaban dan Rasional. :: KASUS 1. Pria 64 tahun perokok berat, hemoptisis dan pneumonia lobus atas kanan berulang meski antibiotik; CT massa bronkus sentral. JAWAB: curiga tumor bronkial obstruktif, lakukan evaluasi bronkoskopi dan biopsi. RASIONAL: pneumonia berulang satu lokasi adalah red flag obstruksi tumor.
+- [Klasifikasi] Sebutkan dua kelompok besar kanker paru secara histologi. :: NSCLC dan SCLC.
+- [Klasifikasi] Apa faktor risiko utama terjadinya penyakit kanker paru? :: Merokok.
+- [Klasifikasi] Penanda imunohistokimia apa khas pada adenokarsinoma paru itu? :: TTF-1 dan Napsin A.
+- [Klasifikasi] Penanda imunohistokimia apa khas pada karsinoma sel skuamosa? :: p40 dan CK5/6.
+- [Klinis] Sebutkan gejala yang perlu dicurigai sebagai kanker paru. :: Batuk menetap, hemoptisis, berat badan turun.
+- [Klinis] Sindrom apa timbul akibat tumor di apeks paru? :: Sindrom Pancoast/Horner.
+- [Klinis] Apa tindakan diagnostik pasti pada dugaan kanker paru? :: Biopsi jaringan.
+- [Klinis] Sistem apa dipakai untuk menentukan stadium kanker paru? :: Sistem TNM.

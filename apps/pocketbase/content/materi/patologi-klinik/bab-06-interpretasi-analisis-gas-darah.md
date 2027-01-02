@@ -412,6 +412,14 @@ Venous PO₂ tidak dapat menggantikan PaO₂ untuk menilai arterial oxygenation.
 
 PaO₂ 90 pada room air berbeda maknanya dengan PaO₂ 90 pada FiO₂ 0.80.
 
+```visual
+{"jenis":"pohon","judul":"Gas darah dalam tiga langkah","simpul":{"p":{"tanya":"pH?","opsi":[{"t":"Di bawah 7,35","ke":"a"},{"t":"Di atas 7,45","ke":"b"}]},"a":{"tanya":"PaCO2 di atas 45?","opsi":[{"t":"Ya","ke":"ra"},{"t":"Tidak","ke":"ma"}]},"b":{"tanya":"PaCO2 di bawah 35?","opsi":[{"t":"Ya","ke":"rb"},{"t":"Tidak","ke":"mb"}]},"ra":{"hasil":"Asidosis respiratorik","alasan":"Cek HCO3 untuk kompensasi","nada":"warn"},"ma":{"hasil":"Asidosis metabolik","alasan":"Hitung anion gap dan Winter","nada":"bad"},"rb":{"hasil":"Alkalosis respiratorik","nada":"info"},"mb":{"hasil":"Alkalosis metabolik","nada":"info"}},"labelHasil":"Gangguan primer","mulai":"p"}
+```
+
+```visual
+{"jenis":"kalkulator","judul":"Winter dan anion gap","input":[{"k":"n","l":"Natrium","v":138,"u":"mEq/L"},{"k":"c","l":"Klorida","v":100,"u":"mEq/L"},{"k":"h","l":"HCO3","v":10,"u":"mEq/L"}],"langkah":[{"k":"a","l":"Anion gap","f":"n-c-h","u":"mEq/L"}],"hasil":{"l":"PaCO2 yang diharapkan","f":"1.5*h+8","u":"mmHg","catatan":"Rentang plus minus 2."},"contoh":[{"nama":"Ketoasidosis","nilai":{"n":132,"c":95,"h":8}},{"nama":"Diare","nilai":{"n":138,"c":114,"h":14}}]}
+```
+
 ## High-Yield Exam Pearls — Analisis Gas Darah {highyield}
 
 1. Mulai dari pH, tetapi pH normal tidak berarti ABG normal.
@@ -480,51 +488,20 @@ PaO₂ 90 pada room air berbeda maknanya dengan PaO₂ 90 pada FiO₂ 0.80.
 
 ## Flashcard {kartu}
 
-- [Parameter Utama pada ABG] Apa yang dimaksud dengan HCO₃⁻ pada Parameter Utama pada ABG? :: Sekitar 22–26 mEq/L.
-- [Parameter Utama pada ABG] Apa yang dimaksud dengan PaO₂ pada Parameter Utama pada ABG? :: Sangat dipengaruhi usia, FiO₂, ketinggian, dan kondisi paru.
-- [Parameter Utama pada ABG] Apa yang dimaksud dengan SaO₂ pada Parameter Utama pada ABG? :: Saturasi hemoglobin oleh oksigen.
-- [Parameter Utama pada ABG] Jelaskan Base excess/base deficit dalam konteks Parameter Utama pada ABG. :: Membantu menggambarkan komponen metabolik.
-- [Contoh Winter’s Formula] Apa yang dimaksud dengan ABG pada Contoh Winter’s Formula? :: PH 7.20, HCO₃⁻ 12 mEq/L, PaCO₂ 26 mmHg.
-- [Metabolic Acidosis — Anion Gap] Jelaskan Rumus tanpa kalium dalam konteks Metabolic Acidosis — Anion Gap. :: AG = Na⁺ − (Cl⁻ + HCO₃⁻).
-- [Penyebab HAGMA — GOLD MARK] Jelaskan G — Glycols dalam konteks Penyebab HAGMA — GOLD MARK. :: Ethylene glycol, propylene glycol
-- [Penyebab HAGMA — GOLD MARK] Jelaskan O — Oxoproline dalam konteks Penyebab HAGMA — GOLD MARK. :: 5-oxoproline/pyroglutamic acid
-- [Lactic Acidosis] Pada Lactic Acidosis, apa penyebab pentingnya (Interpretasi Analisis Gas Darah)? :: Shock/hypoperfusion, sepsis, hypoxemia berat, kejang, iskemia jaringan, dan beberapa obat/toksin. Interpretasi laktat harus mempertimbangkan perfusi, fungsi hati, obat, waktu pengambilan, dan tren.
-- [Penyebab NAGMA] Pada Penyebab NAGMA, apa penyebab pentingnya (Interpretasi Analisis Gas Darah)? :: Diare, renal tubular acidosis, large-volume normal saline, acetazolamide, diversi urin tertentu, dan fase tertentu gangguan ginjal.
-- [Metabolic Alkalosis — Penyebab Utama] Apa penyebabnya pada Metabolic Alkalosis — Penyebab Utama (Interpretasi Analisis Gas Darah)? :: Muntah/NG suction, diuretik, kontraksi volume, mineralocorticoid excess, hypokalemia, alkali load tertentu, dan post-hypercapnic alkalosis.
-- [Mixed Acid–Base Disorder] Apa yang dimaksud dengan Petunjuk pada Mixed Acid–Base Disorder? :: Kompensasi tidak sesuai rumus, pH normal tetapi PaCO₂/HCO₃⁻ sangat abnormal, delta ratio abnormal, atau konteks klinis mendukung lebih dari satu proses.
-- [Oxyhemoglobin Dissociation Curve] Apa yang dimaksud dengan Shift right pada Oxyhemoglobin Dissociation Curve? :: Acidosis, CO₂ tinggi, suhu tinggi, 2,3-BPG tinggi → Hb lebih mudah melepas O₂.
-- [Oxyhemoglobin Dissociation Curve] Apa yang dimaksud dengan Shift left pada Oxyhemoglobin Dissociation Curve? :: Alkalosis, CO₂ rendah, suhu rendah, fetal Hb, carbon monoxide → afinitas Hb meningkat.
-- [Metabolic Acidosis pada DKA] Apa yang dimaksud dengan DKA klasik pada Metabolic Acidosis pada DKA? :: HAGMA, HCO₃⁻ rendah, ketone/beta-hydroxybutyrate meningkat, glukosa biasanya meningkat. Setelah terapi saline, NAGMA hyperchloremic dapat muncul sementara.
-- [Interpretasi Analisis Gas Darah] Apa jawaban atau kesimpulan untuk petunjuk berikut: Acidemia + PaCO₂ ↑ pada Interpretasi Analisis Gas Darah? :: Respiratory acidosis
-- [Interpretasi Analisis Gas Darah] Apa jawaban atau kesimpulan untuk petunjuk berikut: Acidemia + HCO₃⁻ ↓ pada Interpretasi Analisis Gas Darah? :: Metabolic acidosis
-- [Interpretasi Analisis Gas Darah] Apa jawaban atau kesimpulan untuk petunjuk berikut: Alkalemia + PaCO₂ ↓ pada Interpretasi Analisis Gas Darah? :: Respiratory alkalosis
-- [Interpretasi Analisis Gas Darah] Apa jawaban atau kesimpulan untuk petunjuk berikut: Alkalemia + HCO₃⁻ ↑ pada Interpretasi Analisis Gas Darah? :: Metabolic alkalosis
-- [Interpretasi Analisis Gas Darah] Apa jawaban atau kesimpulan untuk petunjuk berikut: PaCO₂ di atas Winter expected pada Interpretasi Analisis Gas Darah? :: Additional respiratory acidosis
-- [Interpretasi Analisis Gas Darah] Apa jawaban atau kesimpulan untuk petunjuk berikut: PaCO₂ di bawah Winter expected pada Interpretasi Analisis Gas Darah? :: Additional respiratory alkalosis
-- [Interpretasi Analisis Gas Darah] Apa yang dimaksud dengan GOLD MARK pada Interpretasi Analisis Gas Darah? :: Penyebab penting HAGMA
-- [Interpretasi Analisis Gas Darah] Apa yang dimaksud dengan Lactic acidosis dan DKA pada Interpretasi Analisis Gas Darah? :: HAGMA penting
-- [Interpretasi Analisis Gas Darah] Apa yang dimaksud dengan RTA pada Interpretasi Analisis Gas Darah? :: Penyebab renal NAGMA
-- [Interpretasi Analisis Gas Darah] Apa yang perlu diingat tentang PE sering pada Interpretasi Analisis Gas Darah? :: Respiratory alkalosis + hypoxemia
-- [Interpretasi Analisis Gas Darah] Apa yang dimaksud dengan Severe asthma dengan PaCO₂ meningkat pada Interpretasi Analisis Gas Darah? :: Tanda berbahaya
-- [Interpretasi Analisis Gas Darah] Apa yang dimaksud dengan P/F ratio pada Interpretasi Analisis Gas Darah? :: PaO₂/FiO₂
-- [Interpretasi Analisis Gas Darah] Apa jawaban atau kesimpulan untuk petunjuk berikut: pH normal + PaCO₂/HCO₃⁻ abnormal pada Interpretasi Analisis Gas Darah? :: Pikirkan kompensasi atau mixed disorder
-- [Interpretasi Analisis Gas Darah] Apa yang dimaksud dengan Analisis acid–base dan oxygenation pada Interpretasi Analisis Gas Darah? :: Dua langkah berbeda
-- [Interpretasi Analisis Gas Darah] Apa yang perlu diingat tentang Jika metabolic acidosis pada Interpretasi Analisis Gas Darah? :: Hitung AG
-- [Interpretasi Analisis Gas Darah] Apa yang perlu diingat tentang Jika HAGMA pada Interpretasi Analisis Gas Darah? :: Pertimbangkan delta ratio
-- [Interpretasi Analisis Gas Darah] Apa yang perlu diketahui tentang Cari penyebab pada Interpretasi Analisis Gas Darah? :: Lactate, ketone, renal failure, toxin, GI/renal HCO₃ loss
-- [Tujuan Interpretasi Gas Darah] Sebutkan urutan atau langkah pada Tujuan Interpretasi Gas Darah? :: • Pastikan jenis sampel dan kualitas spesimen
-  • Nilai pH
-  • Tentukan proses primer dari PaCO₂ dan HCO₃⁻
-  • Hitung kompensasi yang diharapkan
-  • Bila ada asidosis metabolik, hitung anion gap
-  • Bila anion gap meningkat, pertimbangkan delta ratio
-  • Nilai PaO₂/oksigenasi secara terpisah
-  • Integrasikan dengan elektrolit, laktat, keton, fungsi ginjal, dan klinis
-- [Langkah 2 — Tentukan Gangguan Primer] Sebutkan hal-hal penting tentang Empat gangguan primer pada Langkah 2 — Tentukan Gangguan Primer. :: • Metabolic acidosis: pH ↓, HCO₃⁻ ↓
-  • Metabolic alkalosis: pH ↑, HCO₃⁻ ↑
-  • Respiratory acidosis: pH ↓, PaCO₂ ↑
-  • Respiratory alkalosis: pH ↑, PaCO₂ ↓
-- [Delta Gap / Delta Ratio] Sebutkan interpretasi kasar pada Delta Gap / Delta Ratio. :: • <0.4 → dominan NAGMA
-  • 0.4–0.8 → HAGMA + NAGMA
-  • 0.8–2.0 → relatif sesuai HAGMA
-  • >2 → pertimbangkan HAGMA + metabolic alkalosis atau keadaan dengan HCO₃⁻ baseline tinggi
+- [Langkah dasar] Parameter apa yang menggambarkan komponen respiratorik pada AGD? :: PaCO2.
+- [Langkah dasar] Parameter apa yang menggambarkan komponen metabolik pada AGD? :: Bikarbonat (HCO3).
+- [Langkah dasar] Apakah kompensasi biasanya membuat pH melewati normal? :: Tidak; curigai gangguan campuran.
+- [Langkah dasar] Bagaimana rumus Winter untuk perkiraan PaCO2 terkompensasi? :: 1,5 × HCO3 + 8 (±2).
+- [Langkah dasar] Apa arti PaCO2 lebih tinggi dari rumus Winter? :: Ada asidosis respiratorik tambahan.
+- [Langkah dasar] Berapa kenaikan HCO3 pada asidosis respiratorik akut? :: Sekitar 1 per kenaikan PaCO2 10.
+- [Langkah dasar] Berapa kenaikan HCO3 pada asidosis respiratorik kronik? :: Sekitar 3,5–4 per kenaikan PaCO2 10.
+- [Anion gap] Bagaimana rumus menghitung anion gap pada serum pasien? :: Na − (Cl + HCO3).
+- [Anion gap] Bagaimana koreksi anion gap pada pasien hipoalbuminemia? :: AG + 2,5 × (4 − albumin).
+- [Anion gap] Sebutkan contoh penyebab asidosis metabolik anion gap tinggi. :: Ketoasidosis, laktat, gagal ginjal, keracunan.
+- [Anion gap] Sebutkan penyebab asidosis metabolik dengan anion gap normal. :: Diare, RTA, salin berlebihan.
+- [Anion gap] Gangguan apa yang khas pada keracunan salisilat? :: Alkalosis respiratorik dengan asidosis anion gap tinggi.
+- [Oksigenasi dan praanalitik] Apa beda gagal napas tipe 1 dengan tipe 2? :: Tipe 2 disertai PaCO2 tinggi.
+- [Oksigenasi dan praanalitik] Apa dampak penundaan analisis sampel gas darah arteri? :: PaO2 turun, PaCO2 naik, pH turun.
+- [Oksigenasi dan praanalitik] Pemeriksaan apa untuk menilai keracunan gas karbon monoksida? :: Karboksihemoglobin dengan ko-oksimetri.
+- [Oksigenasi dan praanalitik] Apa keterbatasan utama pemeriksaan gas darah vena perifer? :: Tidak menilai oksigenasi arteri.
+- [Oksigenasi dan praanalitik] Apa penyebab tersering alkalosis metabolik yang responsif klorida? :: Muntah atau penyedotan lambung.

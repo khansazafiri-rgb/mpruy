@@ -190,31 +190,6 @@ Hepcidin menurun pada:
 
 **PENTING**: anemia of chronic inflammation → hepcidin tinggi → iron “terkunci” di enterocyte/macrophage walaupun total cadangan iron dapat cukup.
 
-## Pola Lab Iron — High-Yield {highyield}
-
-Iron deficiency anemia klasik:
-
-- serum iron ↓
-- ferritin ↓
-- TIBC/transferrin ↑
-- transferrin saturation ↓
-
-Anemia of chronic inflammation:
-
-- serum iron ↓
-- ferritin normal/↑
-- TIBC ↓ atau normal-rendah
-- transferrin saturation ↓
-- hepcidin ↑
-
-Iron overload/hemochromatosis:
-
-- serum iron ↑
-- ferritin ↑
-- transferrin saturation ↑
-- TIBC dapat rendah/normal
-- Jebakan soal: ferritin adalah acute-phase reactant; ferritin normal atau tinggi tidak selalu berarti cadangan iron optimal ketika ada inflamasi.
-
 ## Hereditary Hemochromatosis
 
 Hereditary hemochromatosis klasik sering berkaitan dengan gangguan HFE yang menyebabkan regulasi hepcidin tidak memadai → absorpsi iron berlebihan.
@@ -486,25 +461,6 @@ Vitamin D deficiency:
 
 Chronic kidney disease dapat menyebabkan phosphate retention dan penurunan calcitriol, yang memicu secondary hyperparathyroidism.
 
-## High-Yield Jebakan Soal {highyield}
-
-- Ionized calcium adalah bentuk biologis aktif.
-- Alkalosis menurunkan ionized Ca2+ karena ikatan ke albumin meningkat.
-- PTH menaikkan Ca2+ tetapi menurunkan phosphate serum melalui phosphaturia.
-- FGF23 menurunkan phosphate dan calcitriol.
-- Hypomagnesemia dapat menyebabkan refractory hypokalemia dan hypocalcemia.
-- Hepcidin menghambat ferroportin.
-- Inflammation → hepcidin ↑ → serum iron ↓.
-- Ferritin = storage protein + acute-phase reactant.
-- Transferrin membawa Fe3+ dalam plasma.
-- Ferroportin adalah iron exporter.
-- Zinc deficiency → poor wound healing + dysgeusia.
-- Excess zinc → copper deficiency.
-- Menkes = ATP7A; Wilson = ATP7B.
-- Iodide masuk thyrocyte melalui NIS; TPO melakukan oxidation, organification, dan coupling.
-- Selenium penting untuk glutathione peroxidase dan deiodinase.
-- Copper diperlukan untuk lysyl oxidase dan ceruloplasmin.
-
 ## Peta Besar 30 Detik
 
 **Ca/P**: low Ca2+ → PTH ↑ → kidney Ca reabsorption ↑ + phosphate excretion ↑ + calcitriol ↑ → intestinal Ca/P absorption ↑.
@@ -525,6 +481,58 @@ Cu = collagen + pigment + catecholamine + ETC.
 
 Se = antioxidant + thyroid conversion.
 
+```visual
+{"jenis":"pasangan","judul":"Mineral dan tanda kurang","pasangan":[{"a":"Besi","b":"Anemia mikrositik"},{"a":"Yodium","b":"Gondok"},{"a":"Seng","b":"Gangguan penyembuhan luka dan pengecapan"},{"a":"Tembaga","b":"Anemia dan gangguan saraf"},{"a":"Selenium","b":"Kardiomiopati"}]}
+```
+
+```visual
+{"jenis":"alur","judul":"Pengaturan besi","langkah":[{"t":"Diserap di duodenum","d":"Bentuk ferro","nada":"info"},{"t":"Dibawa transferin","nada":"info"},{"t":"Disimpan sebagai feritin","nada":"good"},{"t":"Hepsidin tinggi menutup jalan keluar besi","d":"Pada peradangan","nada":"bad"}]}
+```
+
+## Pola Lab Iron — High-Yield {highyield}
+
+Iron deficiency anemia klasik:
+
+- serum iron ↓
+- ferritin ↓
+- TIBC/transferrin ↑
+- transferrin saturation ↓
+
+Anemia of chronic inflammation:
+
+- serum iron ↓
+- ferritin normal/↑
+- TIBC ↓ atau normal-rendah
+- transferrin saturation ↓
+- hepcidin ↑
+
+Iron overload/hemochromatosis:
+
+- serum iron ↑
+- ferritin ↑
+- transferrin saturation ↑
+- TIBC dapat rendah/normal
+- Jebakan soal: ferritin adalah acute-phase reactant; ferritin normal atau tinggi tidak selalu berarti cadangan iron optimal ketika ada inflamasi.
+
+## High-Yield Jebakan Soal {highyield}
+
+- Ionized calcium adalah bentuk biologis aktif.
+- Alkalosis menurunkan ionized Ca2+ karena ikatan ke albumin meningkat.
+- PTH menaikkan Ca2+ tetapi menurunkan phosphate serum melalui phosphaturia.
+- FGF23 menurunkan phosphate dan calcitriol.
+- Hypomagnesemia dapat menyebabkan refractory hypokalemia dan hypocalcemia.
+- Hepcidin menghambat ferroportin.
+- Inflammation → hepcidin ↑ → serum iron ↓.
+- Ferritin = storage protein + acute-phase reactant.
+- Transferrin membawa Fe3+ dalam plasma.
+- Ferroportin adalah iron exporter.
+- Zinc deficiency → poor wound healing + dysgeusia.
+- Excess zinc → copper deficiency.
+- Menkes = ATP7A; Wilson = ATP7B.
+- Iodide masuk thyrocyte melalui NIS; TPO melakukan oxidation, organification, dan coupling.
+- Selenium penting untuk glutathione peroxidase dan deiodinase.
+- Copper diperlukan untuk lysyl oxidase dan ceruloplasmin.
+
 ## Ringkasan 30 Detik {highyield}
 
 - Calcium aktif = ionized Ca2+; PTH menaikkan Ca dan menurunkan phosphate.
@@ -540,75 +548,12 @@ Se = antioxidant + thyroid conversion.
 
 ## Flashcard {kartu}
 
-- [Homeostasis Calcium: PTH, Vitamin D, dan Calcitonin] Apa yang dimaksud dengan Tulang pada Homeostasis Calcium: PTH, Vitamin D, dan Calcitonin? :: Meningkatkan mobilisasi Ca2+ secara tidak langsung melalui signaling osteoblast/osteocyte yang meningkatkan RANKL → aktivitas osteoclast meningkat.
-- [Homeostasis Calcium: PTH, Vitamin D, dan Calcitonin] Apa yang dimaksud dengan Ginjal pada Homeostasis Calcium: PTH, Vitamin D, dan Calcitonin? :: Meningkatkan reabsorpsi Ca2+ terutama di distal nephron.
-- [Peta Besar 30 Detik] Apa yang dimaksud dengan Ca/P pada Mineral & Trace Elements? :: Low Ca2+ → PTH ↑ → kidney Ca reabsorption ↑ + phosphate excretion ↑ + calcitriol ↑ → intestinal Ca/P absorption ↑.
-- [Peta Besar 30 Detik] Apa yang dimaksud dengan Iron pada Mineral & Trace Elements? :: Dietary Fe → enterocyte → ferroportin → transferrin → tissues/bone marrow → RBC → macrophage recycling.
-- [Peta Besar 30 Detik] Apa yang dimaksud dengan Copper pada Mineral & Trace Elements? :: ATP7A → intestinal export/distribution.
-- [Peta Besar 30 Detik] Apa yang dimaksud dengan Thyroid pada Mineral & Trace Elements? :: I− via NIS → TPO organification/coupling → T3/T4.
-- [Peta Besar 30 Detik] Jelaskan Trace enzyme memory dalam konteks Mineral & Trace Elements. :: Zn = wound/taste/zinc finger.
-- [Mineral & Trace Elements] Apa yang dimaksud dengan Ionized calcium pada Mineral & Trace Elements? :: Bentuk biologis aktif
-- [Mineral & Trace Elements] Apa yang dimaksud dengan Ferritin pada Mineral & Trace Elements? :: Storage protein + acute-phase reactant
-- [Mineral & Trace Elements] Apa yang dimaksud dengan Ferroportin pada Mineral & Trace Elements? :: Iron exporter
-- [Mineral & Trace Elements] Apa yang perlu diingat tentang Zinc deficiency pada Mineral & Trace Elements? :: Poor wound healing + dysgeusia
-- [Mineral & Trace Elements] Apa yang perlu diingat tentang Excess zinc pada Mineral & Trace Elements? :: Copper deficiency
-- [Mineral & Trace Elements] Apa yang dimaksud dengan Calcium aktif pada Mineral & Trace Elements? :: Ionized Ca2+; PTH menaikkan Ca dan menurunkan phosphate
-- [Mineral & Trace Elements] Apa yang dimaksud dengan Hepcidin pada Mineral & Trace Elements? :: Master regulator iron dengan menghambat ferroportin
-- [Calcium — Fungsi Utama] Sebutkan fungsi utama Ca2+ pada Calcium — Fungsi Utama. :: • Mineralisasi tulang dan gigi
-  • Kontraksi otot
-  • Neurotransmitter release dan eksositosis
-  • Second messenger intraseluler
-  • Aktivasi berbagai enzim
-  • Koagulasi darah
-  • Stabilitas membran dan excitability neuromuskular
-- [Phosphate — Fungsi dan Regulasi] Sebutkan regulator utama phosphate pada Phosphate — Fungsi dan Regulasi. :: • PTH → menurunkan reabsorpsi phosphate proximal tubule → phosphate serum cenderung turun
-  • FGF23 dari osteocyte/osteoblast → meningkatkan phosphaturia dan menekan 1α-hydroxylase sehingga calcitriol turun
-  • Calcitriol → meningkatkan absorpsi intestinal phosphate
-- [Zinc] Sebutkan contoh fungsi pada Zinc (Mineral & Trace Elements). :: • Carbonic anhydrase
-  • Alcohol dehydrogenase
-  • Alkaline phosphatase
-  • DNA/RNA-binding proteins
-  • Zinc-finger transcription factors
-  • Wound healing
-  • Immune function
-  • Taste dan smell
-  • Pertumbuhan dan reproduksi
-- [Copper — Fungsi] Sebutkan copper merupakan kofaktor enzyme penting pada Copper — Fungsi. :: • Cytochrome c oxidase
-  • Lysyl oxidase — cross-link collagen/elastin
-  • Dopamine β-hydroxylase
-  • Tyrosinase — melanin synthesis
-  • Superoxide dismutase
-  • Ceruloplasmin/ferroxidase function
-- [Menkes Disease] Sebutkan hal-hal penting tentang Menkes disease (Mineral & Trace Elements). :: • X-linked
-  • Mutasi ATP7A
-  • Gangguan transport copper keluar dari enterocyte dan distribusi ke jaringan
-- [Wilson Disease] Sebutkan manifestasi klasik pada Wilson Disease (Mineral & Trace Elements). :: • Hepatitis/cirrhosis
-  • Neurologic/psychiatric symptoms
-  • Kayser–Fleischer rings
-  • Coombs-negative hemolytic anemia dapat terjadi
-- [Iodine] Sebutkan urutan atau langkah pada Iodine (Mineral & Trace Elements)? :: • I− masuk thyrocyte melalui sodium–iodide symporter (NIS) pada basolateral membrane
-  • I− menuju colloid
-  • Thyroid peroxidase (TPO) mengoksidasi iodide dan melakukan organification pada tyrosine thyroglobulin → MIT dan DIT
-- [Coupling] Sebutkan hal-hal penting tentang Defisiensi iodine pada Coupling (Mineral & Trace Elements). :: • Penurunan thyroid hormone
-  • Peningkatan TSH
-  • Goiter
-  • Pada kehamilan/masa perkembangan dapat mengganggu neurodevelopment janin/anak
-- [Manganese] Sebutkan hal-hal penting tentang Manganese merupakan kofaktor beberapa enzyme, termasuk (Mineral & Trace Elements). :: • Mitochondrial Mn-superoxide dismutase
-  • Arginase
-  • Pyruvate carboxylase
-- [Mineral sebagai Komponen Metalloenzyme] Sebutkan contoh pasangan HIGH-YIELD pada Mineral sebagai Komponen Metalloenzyme. :: • Fe → cytochromes, catalase, hemoglobin
-  • Cu → cytochrome c oxidase, lysyl oxidase, dopamine β-hydroxylase, tyrosinase
-  • Zn → carbonic anhydrase, alcohol dehydrogenase, zinc fingers
-  • Se → glutathione peroxidase, deiodinase
-  • Mn → Mn-SOD, arginase, pyruvate carboxylase
-  • Mo → xanthine oxidase, sulfite oxidase
-  • Mg → banyak kinase/ATP-dependent enzymes
-- [Clinical Pattern — Iron Deficiency vs Chronic Inflammation] Sebutkan hal-hal penting tentang Chronic inflammation pada Clinical Pattern — Iron Deficiency vs Chronic Inflammation (Mineral & Trace Elements). :: • Ferritin cenderung dipertahankan/meningkat
-  • TIBC turun
-  • Hepcidin meningkat
-- [Clinical Pattern — Calcium & Phosphate] Sebutkan primary hyperparathyroidism secara klasik pada Clinical Pattern — Calcium & Phosphate. :: • PTH ↑
-  • Ca2+ ↑
-  • Phosphate ↓
-- [Gambaran Besar] Apa poin high-yield (pearl) tentang Mineral & Trace Elements? :: “trace” tidak berarti tidak penting. Kekurangan sedikit trace element dapat mengganggu enzim atau hormon yang sangat fundamental.
-- [Zinc] Apa poin high-yield (pearl) tentang Zinc (Mineral & Trace Elements)? :: Konsumsi zinc berlebihan → pikirkan copper deficiency sekunder.
-- [Clinical Pattern — Menkes vs Wilson] Bagaimana cara mengingat Clinical Pattern — Menkes vs Wilson? :: Menkes = “can’t Move copper out of gut properly” Wilson = “copper Won’t leave liver into bile”
+- [Besi] Bagaimana pola feritin dan TIBC pada defisiensi besi? :: Feritin turun, TIBC naik.
+- [Besi] Bagaimana pola besi pada anemia akibat inflamasi kronis? :: Besi turun, TIBC turun, feritin naik/normal.
+- [Besi] Hormon apa meningkat pada anemia inflamasi kronis itu? :: Hepsidin.
+- [Besi] Bagaimana pola laboratorium pada kelebihan besi (hemokromatosis)? :: Besi, feritin, saturasi transferin naik.
+- [Besi] Mengapa feritin normal belum pasti cadangan besi cukup? :: Feritin adalah reaktan fase akut.
+- [Mineral lain] Mineral apa diperlukan untuk sintesis hormon tiroid tubuh? :: Iodium.
+- [Mineral lain] Mineral apa yang menjadi kofaktor enzim glutation peroksidase? :: Selenium.
+- [Mineral lain] Defisiensi mineral apa mengganggu penyembuhan luka dan pengecapan? :: Seng (zinc).
+- [Mineral lain] Mineral apa yang terganggu pada penyakit Wilson itu? :: Tembaga.

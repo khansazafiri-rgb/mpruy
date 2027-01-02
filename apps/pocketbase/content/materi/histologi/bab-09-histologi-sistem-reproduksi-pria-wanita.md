@@ -52,6 +52,8 @@ Spermatozoa tampak pada atau dekat lumen sebagai kepala kecil gelap dengan flage
 
 **High-yield urutan visual**: basal = spermatogonia; tengah = large primary spermatocytes; luminal = spermatids/spermatozoa.
 
+![Tahapan spermatogenesis dan penampang tubulus seminiferus.](https://upload.wikimedia.org/wikipedia/commons/b/b1/Figure_28_01_04.jpg "Figure 28 01 04, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Sertoli Cells
 
 Sertoli cells adalah supporting cells tinggi yang memanjang dari basal lamina menuju lumen, walaupun batas sitoplasmanya sering sulit dibedakan pada H&E.
@@ -137,6 +139,8 @@ Lumen sering penuh spermatozoa, terutama pada bagian lebih distal. Smooth muscle
 
 > [!praktikum] Practical clue
 > Banyak duct profiles + lumen besar berisi sperm + pseudostratified epithelium dengan stereocilia = epididymis.
+
+![Duktus epididimis: banyak profil saluran berlumen lebar.](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Epididymis_slide.jpg/960px-Epididymis_slide.jpg "Epididymis slide, علاء, via Wikimedia Commons, CC BY-SA 3.0")
 
 ## Ductus Deferens
 
@@ -320,6 +324,8 @@ Granulosa lutein cells terutama menghasilkan progesterone dan juga estrogen; the
 > [!praktikum] Practical clue
 > Large folded endocrine-looking mass + pale eosinophilic lutein cells + rich vascularity = corpus luteum.
 
+![Siklus folikel, korpus luteum, endometrium, dan hormon.](https://upload.wikimedia.org/wikipedia/commons/f/f3/Figure_28_02_07.jpg "Figure 28 02 07, OpenStax College, via Wikimedia Commons, CC BY 4.0")
+
 ## Corpus Albicans
 
 Jika tidak dipertahankan oleh kehamilan, corpus luteum mengalami involusi dan akhirnya digantikan collagenous scar yang disebut corpus albicans.
@@ -389,6 +395,8 @@ Ciri histologis:
 > [!praktikum] Shortcut praktikum
 > Straight tubular glands = proliferative phase.
 
+![Endometrium fase proliferasi: kelenjar lurus (G).](https://upload.wikimedia.org/wikipedia/commons/6/6f/Histology_of_proliferative_endometrium.jpg "Histology of proliferative endometrium, Douglas A. Gibson, Ioannis Simitsidellis, Frances Collins an, via Wikimedia Commons, CC BY 4.0")
+
 ## Secretory Endometrium
 
 Fase secretory terjadi setelah ovulation di bawah pengaruh progesterone.
@@ -401,6 +409,8 @@ Stroma menjadi lebih edematous. Menjelang akhir fase, predecidual changes muncul
 
 > [!praktikum] Shortcut praktikum
 > Tortuous/saw-tooth glands + stromal edema = secretory phase.
+
+![Endometrium fase sekresi: kelenjar berkelok (G).](https://upload.wikimedia.org/wikipedia/commons/f/fe/Histology_of_secretory_endometrium.jpg "Histology of secretory endometrium, Douglas A. Gibson, Ioannis Simitsidellis, Frances Collins an, via Wikimedia Commons, CC BY 4.0")
 
 ## Menstrual Endometrium
 
@@ -483,6 +493,8 @@ Pada placenta matur dapat terlihat syncytial knots berupa kumpulan nuclei syncyt
 > [!highyield] High-yield
 > Maternal blood berada di intervillous space; fetal blood tetap berada di fetal capillaries dalam villi.
 
+![Skema vili korionik terminal dan lapisan trofoblas.](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Chorionic_Terminal_Villus_%28NIH_BioArt_702%29.svg/960px-Chorionic_Terminal_Villus_%28NIH_BioArt_702%29.svg.png "Chorionic Terminal Villus (NIH BioArt 702), Courtesy of the Human Reference Atlas Rachel Bajema, via Wikimedia Commons, CC BY 4.0")
+
 ## Placental Barrier
 
 Komponen barrier berubah dan menipis selama kehamilan.
@@ -543,6 +555,20 @@ Jika preparat wanita:
 - **Cervix dianggap vagina**: cervix memiliki endocervical mucous epithelium/glands; vagina tidak memiliki glands.
 - **Maternal dan fetal blood pada placenta dianggap bercampur**: keduanya berada pada compartments berbeda.
 
+## Tambahan: Spermatozoa dan Vagina
+
+- **Akrosom** berisi enzim untuk menembus zona pelusida; bagian tengah (*middle piece*) kaya mitokondria untuk gerak flagela.
+- **Spermiogenesis**: spermatid menjadi spermatozoa. **Spermiasi**: pelepasan dari sel Sertoli ke lumen.
+- Glikogen epitel vagina (dipengaruhi estrogen) diubah flora menjadi **asam laktat**.
+
+```visual
+{"jenis":"alur","judul":"Spermatogenesis pada preparat (tepi ke lumen)","langkah":[{"t":"Spermatogonium di basal","nada":"info"},{"t":"Spermatosit primer","d":"Inti besar","nada":"warn"},{"t":"Spermatid","d":"Kecil dekat lumen","nada":"info"},{"t":"Spermatozoa di lumen","nada":"good"}]}
+```
+
+```visual
+{"jenis":"tahap","judul":"Folikel ovarium","tahap":[{"label":"1","judul":"Primordial","butir":["Satu lapis sel gepeng"],"nada":"neu"},{"label":"2","judul":"Primer","butir":["Sel kubus, zona pelusida"],"nada":"info"},{"label":"3","judul":"Sekunder","butir":["Antrum mulai terbentuk"],"nada":"warn"},{"label":"4","judul":"De Graaf","butir":["Antrum besar, kumulus ooforus"],"nada":"good"}]}
+```
+
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
 - seminiferous tubule;
@@ -600,87 +626,21 @@ Jika preparat wanita:
 
 ## Flashcard {kartu}
 
-- [Peta Besar Sistem Reproduksi] Jelaskan Pria pada Histologi Sistem Reproduksi Pria & Wanita. :: Testis → tubuli recti → rete testis → ductuli efferentes → epididymis → ductus deferens → ejaculatory duct → urethra.
-- [Peta Besar Sistem Reproduksi] Jelaskan Wanita pada Histologi Sistem Reproduksi Pria & Wanita. :: Ovarium → uterine tube → uterus → cervix → vagina.
-- [Tubulus Seminiferus dan Urutan Spermatogenesis] Jelaskan Urutan yang paling penting dalam konteks Tubulus Seminiferus dan Urutan Spermatogenesis. :: Spermatogonium → primary spermatocyte → secondary spermatocyte → spermatid → spermatozoon.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: Sertoli dan Leydig tertukar pada Practical Traps yang Sering Salah? :: Cek apakah sel berada di dalam atau di luar seminiferous tubule.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: Epididymis dianggap ductus deferens pada Practical Traps yang Sering Salah? :: Bandingkan jumlah duct profiles dan ketebalan muscularis.
-- [Practical Traps yang Sering Salah] Jelaskan Stereocilia disebut motile cilia dalam konteks Practical Traps yang Sering Salah. :: Stereocilia epididymis adalah long microvilli berbasis actin.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: Ductuli efferentes dianggap epididymis pada Practical Traps yang Sering Salah? :: Cari scalloped lumen akibat alternating tall dan short cells.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: Vesicula seminalis dianggap prostate pada Practical Traps yang Sering Salah? :: Seminal vesicle mempunyai satu lumen sangat folded; prostate mempunyai banyak glands terpisah.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: Primary follicle dianggap secondary follicle pada Practical Traps yang Sering Salah? :: True antrum adalah kunci antral/secondary follicle.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: Corpus luteum dianggap follicle pada Practical Traps yang Sering Salah? :: Corpus luteum tidak memiliki oocyte dan didominasi lutein cells.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: Uterine tube dianggap uterus pada Practical Traps yang Sering Salah? :: Tube punya highly folded mucosa tanpa endometrial glands; uterus punya glands dalam endometrial stroma dan myometrium tebal.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: Cervix dianggap vagina pada Practical Traps yang Sering Salah? :: Cervix memiliki endocervical mucous epithelium/glands; vagina tidak memiliki glands.
-- [Practical Traps yang Sering Salah] Bagaimana cara menghindari kesalahan berikut: Maternal dan fetal blood pada placenta dianggap bercampur pada Practical Traps yang Sering Salah? :: Keduanya berada pada compartments berbeda.
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Testis pada Histologi Sistem Reproduksi Pria & Wanita? :: Seminiferous tubules + spermatogenic series
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Sertoli pada Histologi Sistem Reproduksi Pria & Wanita? :: Inside tubule, pale nucleus, support + blood-testis barrier
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Leydig pada Histologi Sistem Reproduksi Pria & Wanita? :: Interstitial, eosinophilic endocrine cells, testosterone
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Ductuli efferentes pada Histologi Sistem Reproduksi Pria & Wanita? :: Scalloped lumen
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Epididymis pada Histologi Sistem Reproduksi Pria & Wanita? :: Pseudostratified + stereocilia + sperm-filled lumen
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Ductus deferens pada Histologi Sistem Reproduksi Pria & Wanita? :: Stellate lumen + massive muscularis
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Seminal vesicle pada Histologi Sistem Reproduksi Pria & Wanita? :: Extremely folded labyrinthine mucosa
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Prostate pada Histologi Sistem Reproduksi Pria & Wanita? :: Many glands + fibromuscular stroma + corpora amylacea
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Ovary pada Histologi Sistem Reproduksi Pria & Wanita? :: Follicles
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Primordial pada Histologi Sistem Reproduksi Pria & Wanita? :: Flattened follicular cells
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Primary pada Histologi Sistem Reproduksi Pria & Wanita? :: Cuboidal/multilayer granulosa, no true antrum
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Graafian pada Histologi Sistem Reproduksi Pria & Wanita? :: Huge antrum + cumulus oophorus/corona radiata
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Corpus luteum pada Histologi Sistem Reproduksi Pria & Wanita? :: Large pale lutein cells + rich vessels
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Corpus albicans pada Histologi Sistem Reproduksi Pria & Wanita? :: Collagenous scar
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Uterine tube pada Histologi Sistem Reproduksi Pria & Wanita? :: Highly folded ciliated simple columnar mucosa
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Uterus pada Histologi Sistem Reproduksi Pria & Wanita? :: Endometrial glands + thick myometrium
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Proliferative pada Histologi Sistem Reproduksi Pria & Wanita? :: Straight glands
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Secretory pada Histologi Sistem Reproduksi Pria & Wanita? :: Tortuous/saw-tooth glands
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Menstrual pada Histologi Sistem Reproduksi Pria & Wanita? :: Breakdown + hemorrhage
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Endocervix pada Histologi Sistem Reproduksi Pria & Wanita? :: Simple columnar mucous
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Ectocervix/vagina pada Histologi Sistem Reproduksi Pria & Wanita? :: Non-keratinized stratified squamous
-- [Histologi Sistem Reproduksi Pria & Wanita] Apa yang dimaksud dengan Vagina pada Histologi Sistem Reproduksi Pria & Wanita? :: No glands
-- [Sertoli Cells] Sebutkan ciri nucleus Sertoli pada Sertoli Cells (Histologi Sistem Reproduksi Pria & Wanita). :: • Relatif besar
-  • Pucat/euchromatic
-  • Berbentuk oval atau agak triangular
-  • Memiliki prominent nucleolus
-  • Berada dekat basal compartment tetapi tidak sebasal spermatogonia
-- [Sertoli Cells] Sebutkan fungsi penting pada Sertoli Cells (Histologi Sistem Reproduksi Pria & Wanita). :: • Menopang dan memberi nutrisi germ cells
-  • Membentuk blood-testis barrier
-  • Memfagosit residual bodies
-  • Mensekresi androgen-binding protein
-  • Menghasilkan inhibin B
-  • Pada perkembangan fetal menghasilkan anti-Müllerian hormone
-- [Epididymis] Sebutkan dua cell types utama pada Epididymis (Histologi Sistem Reproduksi Pria & Wanita). :: • Principal cells dengan stereocilia
-  • Basal cells dekat basal lamina
-- [Ductus Deferens] Sebutkan ciri paling mencolok adalah muscularis yang sangat tebal, secara klasik pada Ductus Deferens (Histologi Sistem Reproduksi Pria & Wanita). :: • Inner longitudinal
-  • Middle circular
-  • Outer longitudinal smooth muscle
-- [Epididymis versus Ductus Deferens] Sebutkan hal-hal penting tentang Ductus deferens pada Epididymis versus Ductus Deferens (Histologi Sistem Reproduksi Pria & Wanita). :: • Biasanya satu lumen utama
-  • Lumen lebih kecil/stellate
-  • Mucosa folded
-  • Muscularis sangat tebal
-- [Penis] Sebutkan hal-hal penting tentang Penis tersusun atas tiga erectile bodies (Histologi Sistem Reproduksi Pria & Wanita). :: • Dua corpora cavernosa
-  • Satu corpus spongiosum yang mengelilingi penile urethra
-- [Ovarium: Organisasi Umum] Sebutkan hal-hal penting tentang Parenkim pada Ovarium: Organisasi Umum (Histologi Sistem Reproduksi Pria & Wanita). :: • Cortex di perifer, mengandung ovarian follicles pada berbagai tahap, corpora lutea, dan corpora albicantia
-  • Medulla di pusat, berupa loose connective tissue kaya blood vessels, lymphatics, dan nerves
-- [Secondary / Antral Follicle] Sebutkan komponen penting pada Secondary / Antral Follicle. :: • Primary oocyte
-  • Zona pellucida
-  • Granulosa layer
-  • Antrum
-  • Theca interna
-  • Theca externa
-- [Uterine Tube] Sebutkan hal-hal penting tentang Region comparison pada Uterine Tube (Histologi Sistem Reproduksi Pria & Wanita). :: • Ampulla = lumen luas, mucosal folds paling kompleks
-  • Isthmus = lumen lebih sempit, folds lebih sederhana, muscular wall lebih tebal
-- [Uterus: Organisasi Dinding] Sebutkan hal-hal penting tentang Endometrium pada Uterus: Organisasi Dinding (Histologi Sistem Reproduksi Pria & Wanita). :: • Stratum functionalis, mengalami perubahan siklik dan luruh saat menstruasi
-  • Stratum basalis, dipertahankan dan menjadi sumber regenerasi functionalis
-- [Proliferative Endometrium] Sebutkan ciri histologis pada Proliferative Endometrium (Histologi Sistem Reproduksi Pria & Wanita). :: • Endometrium sedang menebal
-  • Glands relatif straight, tubular, dan sempit
-  • Glandular epithelium dapat menunjukkan mitoses
-  • Stroma padat dan cellular
-  • Spiral arteries memanjang tetapi belum sangat coiled
-- [Testis: Organisasi Umum] Apa clue praktikum untuk Testis: Organisasi Umum? :: Banyak circular/oval tubules dengan sel berlapis dari basal menuju lumen = testis.
-- [Blood-Testis Barrier] Apa jebakan yang sering muncul pada soal tentang Blood-Testis Barrier (Histologi Sistem Reproduksi Pria & Wanita)? :: Barrier bukan dibentuk oleh endothelium kapiler testis, melainkan terutama oleh Sertoli-Sertoli tight junctions.
-- [Epididymis] Apa clue praktikum untuk Epididymis (Histologi Sistem Reproduksi Pria & Wanita)? :: Banyak duct profiles + lumen besar berisi sperm + pseudostratified epithelium dengan stereocilia = epididymis.
-- [Vesicula Seminalis] Apa jebakan yang sering muncul pada soal tentang Vesicula Seminalis (Histologi Sistem Reproduksi Pria & Wanita)? :: Jangan keliru dengan prostate. Seminal vesicle didominasi satu sistem lumen sangat folded, sedangkan prostate terdiri atas banyak glandular acini terpisah dalam fibromuscular stroma.
-- [Ovarium: Organisasi Umum] Apa clue praktikum untuk Ovarium: Organisasi Umum? :: Oocyte-containing follicles di cortex = ovarium.
-- [Primary Follicle] Apa poin high-yield (pearl) tentang Primary Follicle (Histologi Sistem Reproduksi Pria & Wanita)? :: Primary follicle = cuboidal/multilayer granulosa tetapi belum memiliki true antrum.
-- [Ovulation dan Corpus Luteum] Apa clue praktikum untuk Ovulation dan Corpus Luteum? :: Large folded endocrine-looking mass + pale eosinophilic lutein cells + rich vascularity = corpus luteum.
-- [Proliferative Endometrium] Apa clue praktikum untuk Proliferative Endometrium (Histologi Sistem Reproduksi Pria & Wanita)? :: Straight tubular glands = proliferative phase.
-- [Cervix] Apa clue praktikum untuk Cervix (Histologi Sistem Reproduksi Pria & Wanita)? :: Abrupt/simple-columnar mucous epithelium versus thick non-keratinized stratified squamous epithelium = cervix/transformation region.
-- [Placenta dan Chorionic Villi] Apa poin high-yield (pearl) tentang Placenta dan Chorionic Villi? :: Maternal blood berada di intervillous space; fetal blood tetap berada di fetal capillaries dalam villi.
+- [Pria] Di mana letak sel Leydig pada testis? :: Di interstisium antar tubulus seminiferus.
+- [Pria] Apa fungsi penting sel Sertoli pada tubulus? :: Menopang sel germinal, sawar darah-testis, ABP, inhibin.
+- [Pria] Sel germinal apa terbesar pada epitel seminiferus? :: Spermatosit primer.
+- [Pria] Apa ciri histologis khas pada duktus epididimis? :: Epitel pseudostratified dengan stereosilia, lumen berisi sperma.
+- [Pria] Apa ciri histologis khas pada duktus deferens? :: Otot polos tiga lapis yang sangat tebal.
+- [Pria] Apa ciri histologis khas pada vesikula seminalis? :: Lipatan mukosa bercabang membentuk labirin.
+- [Pria] Apa ciri histologis khas pada kelenjar prostat? :: Stroma fibromuskular dan korpora amilasea.
+- [Ovarium] Apa ciri folikel primordial pada korteks ovarium? :: Oosit primer dengan satu lapis sel gepeng.
+- [Ovarium] Apa beda folikel primer dengan folikel antral? :: Folikel antral sudah memiliki antrum.
+- [Ovarium] Apa ciri khas folikel de Graaf itu? :: Antrum besar, oosit pada kumulus ooforus.
+- [Ovarium] Apa beda korpus luteum dengan korpus albikans? :: Luteum penghasil hormon; albikans jaringan parut.
+- [Saluran dan uterus] Di bagian tuba mana fertilisasi biasanya terjadi? :: Ampula.
+- [Saluran dan uterus] Bagaimana gambaran endometrium pada fase proliferasi itu? :: Kelenjar lurus sempit dengan banyak mitosis.
+- [Saluran dan uterus] Bagaimana gambaran endometrium pada fase sekresi itu? :: Kelenjar berkelok penuh sekret, stroma edema.
+- [Saluran dan uterus] Lapisan endometrium mana yang tidak ikut luruh? :: Stratum basalis.
+- [Saluran dan uterus] Epitel apa yang bertemu pada zona transformasi? :: Silindris endoserviks dan skuamosa ektoserviks.
+- [Saluran dan uterus] Apa ciri histologis khas pada dinding vagina? :: Skuamosa berlapis tak berkeratin tanpa kelenjar.
+- [Saluran dan uterus] Lapisan vili mana yang menghasilkan hormon hCG? :: Sinsitiotrofoblas.

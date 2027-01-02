@@ -177,6 +177,14 @@ Interpretasi harus membedakan colonization, contamination, dan true invasive dis
 - **Flucytosine**: diubah menjadi metabolit yang mengganggu sintesis DNA/RNA jamur. Risiko bone-marrow suppression dan hepatotoksisitas; resistensi cepat bila digunakan sendiri.
 - **Terbinafine**: menghambat squalene epoxidase; sangat penting untuk dermatofita/onychomycosis.
 
+```visual
+{"jenis":"banding","judul":"Ragi, kapang, dimorfik","panel":[{"judul":"Ragi","nilai":["Sel tunggal bertunas","Candida, Cryptococcus"],"nada":"info"},{"judul":"Kapang","nilai":["Hifa bercabang","Aspergillus, dermatofita"],"nada":"warn"},{"judul":"Dimorfik","nilai":["Kapang di lingkungan, ragi di tubuh","Histoplasma, Sporothrix"],"nada":"good"}],"baris":["Bentuk","Contoh"]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Pemeriksaan jamur","pasangan":[{"a":"KOH","b":"Hifa dan spora pada kerokan kulit"},{"a":"Tinta India","b":"Kapsul Cryptococcus"},{"a":"Lampu Wood","b":"Fluoresensi pada sebagian infeksi"},{"a":"Agar Sabouraud","b":"Biakan jamur"}]}
+```
+
 ## Perbandingan Morfologi High-Yield {highyield}
 
 - Candida albicans → budding yeast + pseudohyphae/true hyphae, germ tube positif.
@@ -205,75 +213,15 @@ Interpretasi harus membedakan colonization, contamination, dan true invasive dis
 
 ## Flashcard {kartu}
 
-- [Dasar Mikologi Medis] Apa yang dimaksud dengan Yeast pada Dasar Mikologi Medis? :: Uniseluler, membelah dengan budding. Contoh: Candida, Cryptococcus.
-- [Dasar Mikologi Medis] Apa yang dimaksud dengan Mold pada Dasar Mikologi Medis? :: Multiseluler, membentuk hifa dan miselium. Contoh: Aspergillus, Mucorales, dermatofita.
-- [Dasar Mikologi Medis] Apa yang dimaksud dengan Dimorfik pada Dasar Mikologi Medis? :: Bentuk mold di lingkungan dan berubah menjadi yeast atau bentuk jaringan khas di dalam tubuh. Prinsip klasik: “mold in the cold, yeast in the heat”, dengan pengecualian tertentu seperti Coccidioides yang membentuk sferul di jaringan.
-- [Klasifikasi Mikosis] Apa yang dimaksud dengan Superfisial pada Klasifikasi Mikosis (Mikologi: Jamur Superfisial & Sistemik)? :: Terbatas pada stratum korneum atau batang rambut.
-- [Klasifikasi Mikosis] Apa yang dimaksud dengan Kutaneus pada Klasifikasi Mikosis (Mikologi: Jamur Superfisial & Sistemik)? :: Mengenai jaringan keratin seperti kulit, rambut, kuku; terutama dermatofita.
-- [Klasifikasi Mikosis] Apa yang dimaksud dengan Subkutaneus pada Klasifikasi Mikosis (Mikologi: Jamur Superfisial & Sistemik)? :: Masuk melalui trauma, kemudian berkembang di dermis/subkutis.
-- [Klasifikasi Mikosis] Apa yang dimaksud dengan Sistemik/endemic mycoses pada Klasifikasi Mikosis (Mikologi: Jamur Superfisial & Sistemik)? :: Umumnya masuk lewat inhalasi dan dapat menyebar dari paru.
-- [Dermatofita] Pada Dermatofita, apa terapi high-yieldnya (Mikologi: Jamur Superfisial & Sistemik)? :: Infeksi lokal kulit dapat memakai azol atau allylamine topikal; tinea capitis dan onikomikosis umumnya membutuhkan terapi sistemik karena obat topikal sulit menembus folikel rambut atau nail plate.
-- [Candida] Apa yang dimaksud dengan Oral thrush pada Candida (Mikologi: Jamur Superfisial & Sistemik)? :: Plak putih yang dapat dikerok.
-- [Candida] Apa yang dimaksud dengan Vulvovaginal candidiasis pada Candida (Mikologi: Jamur Superfisial & Sistemik)? :: Pruritus, eritem, sekret putih kental; pH vagina biasanya tetap normal.
-- [Candida] Apa yang dimaksud dengan Esophageal candidiasis pada Candida (Mikologi: Jamur Superfisial & Sistemik)? :: Odinofagia/disfagia, terutama pada imunokompromais.
-- [Aspergillus] Jelaskan Allergic bronchopulmonary aspergillosis (ABPA) dalam konteks Aspergillus (Mikologi: Jamur Superfisial & Sistemik). :: Terutama pada asma/cystic fibrosis; mekanisme dominan hipersensitivitas.
-- [Aspergillus] Apa yang dimaksud dengan Aspergilloma pada Aspergillus (Mikologi: Jamur Superfisial & Sistemik)? :: Fungal ball dalam kavitas paru lama, misalnya bekas TB; dapat menyebabkan hemoptisis.
-- [Aspergillus] Jelaskan Chronic pulmonary aspergillosis dalam konteks Aspergillus (Mikologi: Jamur Superfisial & Sistemik). :: Penyakit paru kronik pada struktur paru abnormal.
-- [Aspergillus] Jelaskan Terapi invasive pulmonary aspergillosis dalam konteks Aspergillus (Mikologi: Jamur Superfisial & Sistemik). :: Voriconazole merupakan terapi utama klasik; isavuconazole atau liposomal amphotericin B dapat menjadi alternatif pada kondisi tertentu. Terapi perlu dimulai dini bila kecurigaan klinis kuat.
-- [Cryptococcus] Apa yang dimaksud dengan Penyakit penting pada Cryptococcus (Mikologi: Jamur Superfisial & Sistemik)? :: Meningitis/meningoencephalitis terutama pada gangguan imunitas sel T, termasuk HIV lanjut. Gejala dapat berupa sakit kepala subakut, demam, perubahan mental, serta tekanan intrakranial meningkat.
-- [Cryptococcus] Pada Cryptococcus, apa diagnosis utamanya (Mikologi: Jamur Superfisial & Sistemik)? :: CrAg serum/CSF dan pemeriksaan CSF; kultur tetap penting. Pada meningitis kriptokokus, pengukuran opening pressure sangat penting karena hipertensi intrakranial dapat membutuhkan pungsi lumbal terapeutik berulang.
-- [Cryptococcus] Pada Cryptococcus, apa konsep terapinya (Mikologi: Jamur Superfisial & Sistemik)? :: Fase induksi menggunakan regimen berbasis amphotericin B + flucytosine pada penyakit CNS berat, kemudian dilanjutkan fase konsolidasi dan maintenance dengan fluconazole sesuai populasi pasien dan pedoman klinis.
-- [Mucormycosis] Pada Mucormycosis, apa morfologinya (Mikologi: Jamur Superfisial & Sistemik)? :: Hifa lebar, ribbon-like, pauciseptate/aseptate, dengan branching lebar mendekati 90°.
-- [Mucormycosis] Jelaskan Rhino-orbital-cerebral mucormycosis (Mikologi: Jamur Superfisial & Sistemik). :: Nyeri wajah/sinus, edema, proptosis, gangguan penglihatan, hingga black necrotic eschar. Jamur bersifat angioinvasif sehingga menyebabkan trombosis dan nekrosis jaringan.
-- [Jamur Dimorfik Sistemik] Pada Jamur Dimorfik Sistemik, apa konsep umumnya? :: Banyak endemic fungi masuk melalui inhalasi, memulai infeksi paru, lalu dapat menyebar pada kondisi tertentu.
-- [Diagnosis Mikologis] Jelaskan Pilih spesimen sesuai lokasi dalam konteks Diagnosis Mikologis (Mikologi: Jamur Superfisial & Sistemik). :: Kerokan kulit/kuku, sputum/BAL, darah, jaringan biopsi, atau CSF.
-- [Obat Antijamur — Target & Toxicity] Apa yang dimaksud dengan Azoles pada Obat Antijamur — Target & Toxicity? :: Menghambat 14-alpha-demethylase → sintesis ergosterol terganggu. Contoh fluconazole, itraconazole, voriconazole, posaconazole, isavuconazole. Perhatikan hepatotoksisitas dan interaksi CYP; masing-masing obat memiliki spektrum berbeda.
-- [Obat Antijamur — Target & Toxicity] Apa yang dimaksud dengan Polyenes pada Obat Antijamur — Target & Toxicity? :: Amphotericin B berikatan dengan ergosterol dan membentuk pori membran. Efek samping klasik: nefrotoksisitas, gangguan elektrolit, dan infusion reactions; formulasi liposomal lebih rendah nefrotoksisitasnya dibanding deoxycholate.
-- [Obat Antijamur — Target & Toxicity] Apa yang dimaksud dengan Echinocandins pada Obat Antijamur — Target & Toxicity? :: Menghambat beta-(1,3)-D-glucan synthase → gangguan dinding sel. Sangat penting pada candidemia; aktivitas terhadap Aspergillus bersifat terbatas dan bukan monoterapi utama invasive aspergillosis.
-- [Obat Antijamur — Target & Toxicity] Apa yang dimaksud dengan Flucytosine pada Obat Antijamur — Target & Toxicity? :: Diubah menjadi metabolit yang mengganggu sintesis DNA/RNA jamur. Risiko bone-marrow suppression dan hepatotoksisitas; resistensi cepat bila digunakan sendiri.
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Candida albicans pada Mikologi: Jamur Superfisial & Sistemik? :: Budding yeast + pseudohyphae/true hyphae, germ tube positif
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Cryptococcus pada Mikologi: Jamur Superfisial & Sistemik? :: Encapsulated narrow-based budding yeast
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Aspergillus pada Mikologi: Jamur Superfisial & Sistemik? :: Septate hyphae, acute-angle branching sekitar 45°
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Mucorales pada Mikologi: Jamur Superfisial & Sistemik? :: Broad pauciseptate/aseptate hyphae, branching lebar sekitar 90°
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Blastomyces pada Mikologi: Jamur Superfisial & Sistemik? :: Broad-based budding yeast
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Histoplasma pada Mikologi: Jamur Superfisial & Sistemik? :: Small intracellular yeast dalam macrophage
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Coccidioides pada Mikologi: Jamur Superfisial & Sistemik? :: Spherules berisi endospora di jaringan
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Sporothrix pada Mikologi: Jamur Superfisial & Sistemik? :: Cigar-shaped yeast; nodular lymphangitis
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang dimaksud dengan Ergosterol pada Mikologi: Jamur Superfisial & Sistemik? :: Komponen khas membran jamur dan target banyak antijamur
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang dimaksud dengan Kitin/glukan pada Mikologi: Jamur Superfisial & Sistemik? :: Komponen penting dinding sel jamur
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Germ tube positif pada Mikologi: Jamur Superfisial & Sistemik? :: Pikirkan Candida albicans/C. dubliniensis, bukan seluruh spesies Candida
-- [Mikologi: Jamur Superfisial & Sistemik] Apa jawaban atau kesimpulan untuk petunjuk berikut: DKA + nyeri sinus/wajah + black eschar pada Mikologi: Jamur Superfisial & Sistemik? :: Mucormycosis sampai terbukti sebaliknya
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Voriconazole pada Mikologi: Jamur Superfisial & Sistemik? :: Aspergillus; bukan Mucorales
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Echinocandin pada Mikologi: Jamur Superfisial & Sistemik? :: Pilihan awal penting candidemia
-- [Mikologi: Jamur Superfisial & Sistemik] Apa yang perlu diingat tentang Dermatofita makan keratin pada Mikologi: Jamur Superfisial & Sistemik? :: Skin, hair, nails
-- [Dasar Mikologi Medis] Sebutkan bentuk utama pada Dasar Mikologi Medis. :: • Yeast: uniseluler, membelah dengan budding. Contoh: Candida, Cryptococcus
-  • Mold: multiseluler, membentuk hifa dan miselium. Contoh: Aspergillus, Mucorales, dermatofita
-  • Dimorfik: bentuk mold di lingkungan dan berubah menjadi yeast atau bentuk jaringan khas di dalam tubuh. Prinsip klasik: “mold in the cold, yeast in the heat”, dengan pengecualian tertentu seperti Coccidioides yang membentuk sferul di jaringan
-- [Dasar Mikologi Medis] Sebutkan hifa penting untuk ujian pada Dasar Mikologi Medis. :: • Septate, acute-angle branching sekitar 45° → Aspergillus
-  • Broad/ribbon-like, pauciseptate atau aseptate, branching lebar mendekati 90° → Mucorales
-- [Klasifikasi Mikosis] Sebutkan berdasarkan kedalaman jaringan pada Klasifikasi Mikosis (Mikologi: Jamur Superfisial & Sistemik). :: • Superfisial: terbatas pada stratum korneum atau batang rambut
-  • Kutaneus: mengenai jaringan keratin seperti kulit, rambut, kuku; terutama dermatofita
-  • Subkutaneus: masuk melalui trauma, kemudian berkembang di dermis/subkutis
-  • Sistemik/endemic mycoses: umumnya masuk lewat inhalasi dan dapat menyebar dari paru
-  • Oportunistik: terutama pada host imunokompromais, misalnya Candida, Aspergillus, Cryptococcus, dan Mucorales
-- [Candida] Sebutkan morfologi high-yield Candida albicans pada Candida (Mikologi: Jamur Superfisial & Sistemik). :: • Budding yeast
-  • Pseudohyphae dan true hyphae
-  • Germ tube positif
-  • Dapat membentuk chlamydospore
-- [Candida] Sebutkan diagnosis invasif pada Candida (Mikologi: Jamur Superfisial & Sistemik). :: • Blood culture penting tetapi sensitivitas tidak sempurna
-  • Beta-D-glucan dapat mendukung diagnosis tetapi tidak spesifik hanya untuk Candida
-- [Candida] Sebutkan terapi high-yield pada Candida (Mikologi: Jamur Superfisial & Sistemik). :: • Candidemia: echinocandin merupakan terapi awal utama pada banyak pasien; step-down ke fluconazole bila stabil, isolat sensitif, dan kultur darah sudah negatif
-  • Candida dari sekret respirasi biasanya mencerminkan kolonisasi, bukan pneumonia Candida, sehingga tidak otomatis membutuhkan antijamur
-- [Mucormycosis] Sebutkan faktor risiko klasik pada Mucormycosis (Mikologi: Jamur Superfisial & Sistemik). :: • Diabetic ketoacidosis
-  • Neutropenia atau keganasan hematologi
-  • Transplantasi/imunosupresi berat
-  • Iron overload/deferoxamine
-  • Trauma atau luka bakar pada bentuk kutaneus
-- [Jamur Dimorfik Sistemik] Sebutkan hal-hal penting tentang Histoplasma capsulatum pada Jamur Dimorfik Sistemik (Mikologi: Jamur Superfisial & Sistemik). :: • Terkait tanah yang terkontaminasi kotoran burung/kelelawar
-  • Yeast kecil intraseluler dalam makrofag
-  • Dapat menyerupai TB; disseminated histoplasmosis lebih berat pada imunokompromais
-- [Jamur Dimorfik Sistemik] Sebutkan hal-hal penting tentang Blastomyces dermatitidis pada Jamur Dimorfik Sistemik (Mikologi: Jamur Superfisial & Sistemik). :: • Broad-based budding yeast
-  • Dapat mengenai paru, kulit, dan tulang
-- [Jamur Dimorfik Sistemik] Sebutkan hal-hal penting tentang Sporothrix schenckii pada Jamur Dimorfik Sistemik (Mikologi: Jamur Superfisial & Sistemik). :: • Dimorfik, sering masuk melalui inokulasi kulit setelah trauma dengan tanaman/tanah
-  • Pola nodul mengikuti aliran limfatik → “sporotrichoid spread”
-  • Bentuk yeast klasik dapat digambarkan seperti cigar-shaped
+- [Morfologi] Bagaimana gambaran Candida albicans pada pemeriksaan mikroskop? :: Ragi bertunas dengan pseudohifa; germ tube positif.
+- [Morfologi] Bagaimana ciri hifa jamur Aspergillus pada jaringan? :: Bersepta, bercabang sudut lancip.
+- [Morfologi] Bagaimana ciri hifa kelompok Mucorales pada jaringan? :: Lebar, hampir tanpa septa, cabang tegak.
+- [Morfologi] Apa struktur khas Coccidioides di dalam jaringan itu? :: Sferul berisi endospora.
+- [Morfologi] Apa bentuk Histoplasma di dalam makrofag pasien? :: Ragi kecil intraseluler.
+- [Penyakit] Jamur apa penyebab penyakit pitiriasis versikolor tersebut? :: Malassezia furfur.
+- [Penyakit] Jamur apa penyebab tinea nigra pada telapak? :: Hortaea werneckii.
+- [Penyakit] Apa faktor virulensi utama jamur Cryptococcus itu? :: Kapsul polisakarida.
+- [Penyakit] Apa terapi lini pertama pneumonia Pneumocystis jirovecii? :: Trimetoprim-sulfametoksazol.
+- [Penyakit] Pemeriksaan apa mendukung diagnosis aspergilosis invasif dini? :: Antigen galaktomanan.
+- [Obat antijamur] Komponen apa yang menjadi sasaran obat amfoterisin B? :: Ergosterol.
+- [Obat antijamur] Apa sasaran kerja obat golongan ekinokandin itu? :: Sintesis β-1,3-D-glukan dinding sel.

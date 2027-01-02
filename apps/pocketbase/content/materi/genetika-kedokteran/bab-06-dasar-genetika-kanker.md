@@ -32,17 +32,6 @@
 - Secara klasik, satu alel yang teraktivasi sudah cukup memberi efek pro-proliferatif → sifat “dominant at the cellular level”.
 - Mekanisme aktivasi: point mutation, gene amplification, chromosomal translocation, atau overexpression.
 
-## Contoh Oncogene High-Yield {highyield}
-
-- **RAS**: small GTPase. Activating mutation membuat signaling proliferatif tetap aktif.
-- **MYC**: transcription factor yang mendorong pertumbuhan dan proliferasi. c-MYC terkait Burkitt lymphoma melalui t(8;14).
-- **HER2/ERBB2**: receptor tyrosine kinase; amplification dapat ditemukan pada sebagian kanker payudara dan kanker lain.
-- **BCR-ABL**: fusion tyrosine kinase dari t(9;22), Philadelphia chromosome, klasik pada CML.
-- **RET**: receptor tyrosine kinase; activating germline variants dapat menyebabkan MEN2.
-- **BRAF**: kinase pada MAPK pathway; activating mutation dapat ditemukan pada melanoma dan beberapa kanker lain.
-
-![Perbedaan dasar oncogene dan tumor suppressor gene](https://lh3.googleusercontent.com/d/14nwCPfznyfBSJyqylduMBC2ixUgUTNAQ "Wikimedia Commons — Oncogene and tumour suppressor gene")
-
 ## Tumor Suppressor Gene
 
 - Tumor suppressor gene normalnya membatasi proliferasi, mempertahankan checkpoint, memperbaiki kerusakan, atau memicu apoptosis.
@@ -112,6 +101,10 @@
 - Kehilangan fungsi homologous recombination menghasilkan genomic instability.
 - Konsep synthetic lethality menjelaskan sensitivitas sebagian tumor BRCA-deficient terhadap PARP inhibition: ketika jalur repair alternatif juga dihambat, sel tumor menjadi sangat sulit mempertahankan DNA integrity.
 
+```visual
+{"jenis":"pasangan","judul":"Cocokkan gen dengan sindrom kanker","pasangan":[{"a":"RB1","b":"Retinoblastoma"},{"a":"TP53","b":"Li-Fraumeni"},{"a":"APC","b":"Poliposis adenomatosa familial"},{"a":"Mismatch repair","b":"Sindrom Lynch"},{"a":"BRCA1 dan BRCA2","b":"Kanker payudara dan ovarium"}]}
+```
+
 ## Oncogene vs Tumor Suppressor — Cara Cepat Membedakan
 
 Oncogene:
@@ -127,6 +120,10 @@ Tumor suppressor:
 - sering perlu kehilangan kedua alel pada tingkat sel
 - “brake failure”
 - contoh: RB1, TP53, APC, PTEN
+
+```visual
+{"jenis":"banding","judul":"Onkogen atau gen penekan tumor","panel":[{"judul":"Proto-onkogen","nilai":["Gain of function","Satu","RAS, MYC, HER2"],"sub":"pedal gas","nada":"bad"},{"judul":"Penekan tumor","nilai":["Loss of function","Dua (two hit)","RB1, TP53, APC"],"sub":"rem","nada":"info"}],"baris":["Perubahan","Alel yang perlu terkena","Contoh"]}
+```
 
 ## Gatekeeper vs Caretaker
 
@@ -359,6 +356,10 @@ Hal yang dicatat:
 - Contoh colorectal tumorigenesis dapat melibatkan APC loss sebagai early event, diikuti perubahan pathway lain seperti RAS activation dan TP53 loss pada tahap lanjut tertentu.
 - Urutan persis dapat bervariasi antartumor; konsep utamanya adalah stepwise accumulation dan clonal selection.
 
+```visual
+{"jenis":"alur","judul":"Karsinogenesis bertahap","langkah":[{"t":"Sel memperoleh mutasi awal","nada":"info"},{"t":"Ekspansi klon","nada":"warn"},{"t":"Mutasi tambahan menumpuk","d":"Ketidakstabilan genom","nada":"warn"},{"t":"Invasi","d":"Menembus membran basal","nada":"bad"},{"t":"Metastasis","nada":"bad"}]}
+```
+
 ## Mutagen dan DNA Damage
 
 - UV radiation dapat menimbulkan pyrimidine dimers; bila repair gagal, mutation dapat menetap.
@@ -373,22 +374,6 @@ Hal yang dicatat:
 - EBV berkaitan dengan beberapa lymphoma dan carcinoma.
 - HBV/HCV meningkatkan risiko hepatocellular carcinoma melalui chronic injury/inflammation dan mekanisme virus-specific.
 - Viral infection meningkatkan risiko tetapi tidak berarti setiap individu terinfeksi pasti mengalami kanker.
-
-## Cell-Cycle Checkpoints — High-Yield {highyield}
-
-G1/S checkpoint:
-
-- mengevaluasi apakah sel layak masuk DNA synthesis.
-- RB–E2F dan p53–p21 sangat penting.
-
-G2/M checkpoint:
-
-- membantu memastikan DNA replication selesai dan damage ditangani sebelum mitosis.
-
-Spindle checkpoint:
-
-- memastikan chromosome attachment/segregation memadai sebelum anaphase.
-- Defect checkpoint meningkatkan genomic instability.
 
 ## Genomic Instability
 
@@ -407,22 +392,6 @@ Ini jebakan klasik:
 - Pada tingkat sel, satu alel normal yang tersisa sering masih memberi fungsi cukup.
 - Tumor muncul setelah second hit menghilangkan alel normal.
 - Jadi: inheritance of susceptibility = dominant; loss of suppressor function in cell = often recessive/two-hit.
-
-## High-Yield Jebakan Soal {highyield}
-
-- “Semua kanker genetik” ≠ “semua kanker herediter”.
-- Oncogene = gain-of-function; tumor suppressor = loss-of-function.
-- Oncogene umumnya satu activating allele cukup pada tingkat sel.
-- Tumor suppressor sering membutuhkan two hits pada tingkat sel.
-- DNA-repair defect meningkatkan mutation rate; tidak selalu langsung menyalakan proliferasi.
-- Hereditary cancer syndrome sering autosomal dominant sebagai predisposition.
-- No father-to-son rule hanya untuk X-linked disease, BUKAN untuk hereditary cancer autosomal.
-- VUS ≠ pathogenic variant.
-- Tumor sequencing result ≠ otomatis germline result.
-- Positive germline variant ≠ kepastian 100% kanker karena penetrance dapat incomplete.
-- Lynch syndrome ≠ FAP.
-- BCR-ABL berasal dari t(9;22); MYC/Burkitt klasik t(8;14).
-- HPV E6 → p53; HPV E7 → RB.
 
 ## Pattern Recognition Cepat
 
@@ -446,6 +415,61 @@ Cancer evolution → oncogene activation + tumor suppressor loss + repair defect
 
 Hereditary cancer → germline predisposition sejak lahir → additional somatic hits → tumor berkembang pada sel tertentu
 
+## Tambahan: Contoh yang Muncul di Soal
+
+- **HPV risiko tinggi**: E6 menginaktivasi **p53**, E7 menginaktivasi **pRB**.
+- **Synthetic lethality**: tumor defisien BRCA1/2 peka terhadap **penghambat PARP**.
+- **Sarkoma Ewing**: fusi **EWSR1-FLI1**. **Limfoma folikular**: t(14;18) → BCL2 naik. **Burkitt**: t(8;14) → MYC naik.
+- **Neuroblastoma**: amplifikasi **MYCN** berkaitan dengan perilaku lebih agresif.
+- **Imprinting**: hilangnya imprinting **IGF2** (11p15) pada sebagian tumor Wilms dan sindrom pertumbuhan berlebih.
+- **Field cancerization**: paparan karsinogen mengubah area mukosa luas sehingga muncul beberapa tumor primer.
+- **Inisiator** menimbulkan perubahan DNA; **promotor** mendorong proliferasi sel yang sudah terinisiasi.
+- **Xeroderma pigmentosum**: cacat *nucleotide excision repair*.
+- Varian yang ditemukan di tumor dipastikan germline atau somatik dengan memeriksa **jaringan non-tumor**.
+
+## Contoh Oncogene High-Yield {highyield}
+
+- **RAS**: small GTPase. Activating mutation membuat signaling proliferatif tetap aktif.
+- **MYC**: transcription factor yang mendorong pertumbuhan dan proliferasi. c-MYC terkait Burkitt lymphoma melalui t(8;14).
+- **HER2/ERBB2**: receptor tyrosine kinase; amplification dapat ditemukan pada sebagian kanker payudara dan kanker lain.
+- **BCR-ABL**: fusion tyrosine kinase dari t(9;22), Philadelphia chromosome, klasik pada CML.
+- **RET**: receptor tyrosine kinase; activating germline variants dapat menyebabkan MEN2.
+- **BRAF**: kinase pada MAPK pathway; activating mutation dapat ditemukan pada melanoma dan beberapa kanker lain.
+
+![Perbedaan dasar oncogene dan tumor suppressor gene](https://lh3.googleusercontent.com/d/14nwCPfznyfBSJyqylduMBC2ixUgUTNAQ "Wikimedia Commons — Oncogene and tumour suppressor gene")
+
+## Cell-Cycle Checkpoints — High-Yield {highyield}
+
+G1/S checkpoint:
+
+- mengevaluasi apakah sel layak masuk DNA synthesis.
+- RB–E2F dan p53–p21 sangat penting.
+
+G2/M checkpoint:
+
+- membantu memastikan DNA replication selesai dan damage ditangani sebelum mitosis.
+
+Spindle checkpoint:
+
+- memastikan chromosome attachment/segregation memadai sebelum anaphase.
+- Defect checkpoint meningkatkan genomic instability.
+
+## High-Yield Jebakan Soal {highyield}
+
+- “Semua kanker genetik” ≠ “semua kanker herediter”.
+- Oncogene = gain-of-function; tumor suppressor = loss-of-function.
+- Oncogene umumnya satu activating allele cukup pada tingkat sel.
+- Tumor suppressor sering membutuhkan two hits pada tingkat sel.
+- DNA-repair defect meningkatkan mutation rate; tidak selalu langsung menyalakan proliferasi.
+- Hereditary cancer syndrome sering autosomal dominant sebagai predisposition.
+- No father-to-son rule hanya untuk X-linked disease, BUKAN untuk hereditary cancer autosomal.
+- VUS ≠ pathogenic variant.
+- Tumor sequencing result ≠ otomatis germline result.
+- Positive germline variant ≠ kepastian 100% kanker karena penetrance dapat incomplete.
+- Lynch syndrome ≠ FAP.
+- BCR-ABL berasal dari t(9;22); MYC/Burkitt klasik t(8;14).
+- HPV E6 → p53; HPV E7 → RB.
+
 ## Ringkasan 30 Detik {highyield}
 
 - Kanker adalah penyakit genetik pada tingkat sel, tetapi tidak selalu herediter.
@@ -462,39 +486,20 @@ Hereditary cancer → germline predisposition sejak lahir → additional somatic
 
 ## Flashcard {kartu}
 
-- [Hereditary Retinoblastoma] Pada Hereditary Retinoblastoma, apa inheritance predispositionnya (Dasar Genetika Kanker)? :: Autosomal dominant.
-- [Hereditary Retinoblastoma] Apa yang dimaksud dengan Tumorigenesis pada Hereditary Retinoblastoma (Dasar Genetika Kanker)? :: Second somatic hit pada retinal cell.
-- [Li–Fraumeni Syndrome] Pada Li–Fraumeni Syndrome, apa inheritancenya (Dasar Genetika Kanker)? :: Autosomal dominant cancer predisposition.
-- [Li–Fraumeni Syndrome] Pada Li–Fraumeni Syndrome, apa konsep utamanya (Dasar Genetika Kanker)? :: Germline loss of one TP53 allele menurunkan threshold menuju tumorigenesis; additional somatic events mendorong kanker.
-- [Lynch Syndrome] Pada Lynch Syndrome, apa inheritancenya (Dasar Genetika Kanker)? :: Autosomal dominant predisposition.
-- [Lynch Syndrome] Jelaskan Berbeda dari FAP dalam konteks Lynch Syndrome (Dasar Genetika Kanker). :: Lynch tidak harus menghasilkan ribuan polip.
-- [Genomic Instability] Apa yang dimaksud dengan chromosomal instability pada Genomic Instability (Dasar Genetika Kanker)? :: Aneuploidy, gains/losses, structural rearrangements.
-- [Genomic Instability] Apa yang dimaksud dengan microsatellite instability pada Genomic Instability (Dasar Genetika Kanker)? :: Mismatch-repair deficiency.
-- [Dasar Genetika Kanker] Apa yang perlu diketahui tentang RAS pada Dasar Genetika Kanker? :: Small GTPase. Activating mutation membuat signaling proliferatif tetap aktif
-- [Dasar Genetika Kanker] Apa yang perlu diketahui tentang MYC pada Dasar Genetika Kanker? :: Transcription factor yang mendorong pertumbuhan dan proliferasi. c-MYC terkait Burkitt lymphoma melalui t(8;14)
-- [Dasar Genetika Kanker] Apa yang perlu diketahui tentang HER2/ERBB2 pada Dasar Genetika Kanker? :: Receptor tyrosine kinase; amplification dapat ditemukan pada sebagian kanker payudara dan kanker lain
-- [Dasar Genetika Kanker] Apa yang perlu diketahui tentang BCR-ABL pada Dasar Genetika Kanker? :: Fusion tyrosine kinase dari t(9;22), Philadelphia chromosome, klasik pada CML
-- [Dasar Genetika Kanker] Apa yang perlu diketahui tentang RET pada Dasar Genetika Kanker? :: Receptor tyrosine kinase; activating germline variants dapat menyebabkan MEN2
-- [Dasar Genetika Kanker] Apa yang perlu diketahui tentang BRAF pada Dasar Genetika Kanker? :: Kinase pada MAPK pathway; activating mutation dapat ditemukan pada melanoma dan beberapa kanker lain
-- [Dasar Genetika Kanker] Apa yang dimaksud dengan Kanker pada Dasar Genetika Kanker? :: Penyakit genetik pada tingkat sel, tetapi tidak selalu herediter
-- [Dasar Genetika Kanker] Apa yang perlu diingat tentang Proto-oncogene pada Dasar Genetika Kanker? :: Oncogene melalui gain-of-function
-- [Oncogene vs Tumor Suppressor — Cara Cepat Membedakan] Sebutkan hal-hal penting tentang Tumor suppressor pada Oncogene vs Tumor Suppressor — Cara Cepat Membedakan (Dasar Genetika Kanker). :: • Perubahan utama = loss-of-function
-  • Sering perlu kehilangan kedua alel pada tingkat sel
-  • “brake failure”
-  • Contoh: RB1, TP53, APC, PTEN
-- [Testing pada Genetika Kanker] Sebutkan hal-hal penting tentang Germline testing pada Testing pada Genetika Kanker (Dasar Genetika Kanker). :: • Digunakan ketika hereditary predisposition dicurigai
-  • Membutuhkan counseling mengenai hasil positive, negative, VUS, dan familial implications
-- [Pedigree dalam Hereditary Cancer] Sebutkan hal-hal penting tentang Hal yang dicatat pada Pedigree dalam Hereditary Cancer. :: • Jenis kanker
-  • Usia diagnosis
-  • Multiple primary cancers
-  • Bilateral tumors
-  • Lineage maternal vs paternal
-  • Usia sekarang/usia meninggal
-  • Ancestry bila relevan
-  • Hasil genetic testing sebelumnya
-  • Minimal beberapa generasi bila memungkinkan
-- [Genomic Instability] Sebutkan jenis besar pada Genomic Instability (Dasar Genetika Kanker). :: • Chromosomal instability: aneuploidy, gains/losses, structural rearrangements
-  • Microsatellite instability: mismatch-repair deficiency
-  • Mutation accumulation akibat repair deficiency lain
-  • Genomic instability mempercepat tumor evolution tetapi juga dapat menghasilkan vulnerabilities terapeutik tertentu
-- [Pedigree dalam Hereditary Cancer] Apa poin high-yield (pearl) tentang Pedigree dalam Hereditary Cancer? :: Paternal family history sama pentingnya dengan maternal family history untuk autosomal hereditary cancer syndromes.
+- [Dasar] Apa beda driver mutation dengan passenger mutation? :: Driver memberi keuntungan tumbuh; passenger tidak.
+- [Dasar] Berapa alel yang cukup diubah untuk mengaktifkan onkogen? :: Satu alel (gain-of-function).
+- [Dasar] Apa yang dimaksud hipotesis dua hit Knudson? :: Kedua alel penekan tumor harus kehilangan fungsi.
+- [Dasar] Sebutkan mekanisme pembungkaman gen tanpa perubahan urutan DNA. :: Hipermetilasi promotor (epigenetik).
+- [Gen penting] Apa fungsi utama protein p53 saat DNA rusak? :: Menghentikan siklus sel, perbaikan, atau apoptosis.
+- [Gen penting] Bagaimana protein pRB dilepaskan dari faktor E2F? :: Difosforilasi siklin D-CDK4/6.
+- [Gen penting] Gen apa yang rusak pada familial adenomatous polyposis? :: Gen penekan tumor APC.
+- [Gen penting] Perbaikan DNA apa yang cacat pada sindrom Lynch? :: Mismatch repair.
+- [Gen penting] Sindrom apa akibat varian germline pada TP53? :: Sindrom Li-Fraumeni.
+- [Gen penting] Perbaikan apa yang terganggu pada mutasi BRCA? :: Rekombinasi homolog.
+- [Translokasi dan virus] Translokasi apa yang khas pada leukemia mieloid kronik? :: t(9;22) menghasilkan BCR-ABL1.
+- [Translokasi dan virus] Translokasi apa yang khas pada limfoma Burkitt? :: t(8;14), melibatkan gen MYC.
+- [Translokasi dan virus] Gen apa yang meningkat pada translokasi t(14;18)? :: BCL2 (menghambat apoptosis).
+- [Translokasi dan virus] Protein apa yang dihambat oncoprotein E6 HPV? :: Protein p53.
+- [Translokasi dan virus] Protein apa yang dihambat oncoprotein E7 HPV? :: Protein retinoblastoma (pRB).
+- [Sifat kanker] Bagaimana sel kanker menghindari batas jumlah pembelahan? :: Mengaktifkan telomerase.
+- [Sifat kanker] Mengapa tumor bisa kambuh setelah terapi bertarget? :: Klon resisten terseleksi dan berkembang.

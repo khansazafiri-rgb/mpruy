@@ -12,7 +12,9 @@ export default function Illustration({ subject, className = '' }) {
   const candidate = subject?.illustrationKey || subject?.slug;
   const key = ILLUSTRATION_KEYS.includes(candidate) ? candidate : 'umum';
   const fallback = `/illustrations/${key}.webp`;
-  return <img src={subjectImageUrl(subject) || fallback} alt="" width={960} height={640} loading="lazy" decoding="async" className={`object-contain ${className}`} onError={(event) => {
+  // Mata kuliah FKG/Farmasi: sampulnya /illustrations/<slug>.webp; selama berkasnya belum ada, jatuh ke gambar umum.
+  const own = /^(fkg|farmasi)-/.test(subject?.slug || '') ? `/illustrations/${subject.slug}.webp` : fallback;
+  return <img src={subjectImageUrl(subject) || own} alt="" width={960} height={640} loading="lazy" decoding="async" className={`object-contain ${className}`} onError={(event) => {
     if (event.currentTarget.getAttribute('src') !== fallback) event.currentTarget.src = fallback;
   }} />;
 }

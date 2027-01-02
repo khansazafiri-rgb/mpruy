@@ -573,6 +573,14 @@ Hipertiroid/hipotiroid, hypercalcemia, episodic hypertension, hypoglycemia, acro
 - MEN1 = 3P; MEN2 = pikirkan medullary thyroid carcinoma + pheochromocytoma.
 - Type 1 DM → insulitis/beta-cell loss; type 2 DM → islet amyloid.
 
+```visual
+{"jenis":"banding","judul":"Graves atau Hashimoto","panel":[{"judul":"Graves","nilai":["Hiper","Merangsang reseptor TSH","Folikel hiperplastik"],"nada":"warn"},{"judul":"Hashimoto","nilai":["Cenderung hipo","Anti-TPO","Infiltrat limfosit dan sel Hurthle"],"nada":"info"}],"baris":["Fungsi","Antibodi","Histologi"]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Karsinoma tiroid","pasangan":[{"a":"Papiler","b":"Inti jernih dan badan psammoma"},{"a":"Folikuler","b":"Invasi kapsul atau pembuluh"},{"a":"Meduler","b":"Sel C, kalsitonin, amiloid"},{"a":"Anaplastik","b":"Sangat agresif pada lansia"}]}
+```
+
 ## High-Yield Exam Pearls — Patologi Sistem Endokrin {highyield}
 
 1. Graves = diffuse hyperplasia + tall crowded epithelium + scalloped colloid.
@@ -606,90 +614,12 @@ Hipertiroid/hipotiroid, hypercalcemia, episodic hypertension, hypoglycemia, acro
 
 ## Flashcard {kartu}
 
-- [Tiroid Normal — Landasan Histologi] Apa yang dimaksud dengan Kunci praktikum pada Tiroid Normal — Landasan Histologi? :: Folikel + colloid = identitas tiroid. Perubahan tinggi epitel, bentuk colloid, infiltrat limfoid, fibrosis, dan pola nukleus sangat membantu diagnosis.
-- [Hashimoto Thyroiditis] Pada Hashimoto Thyroiditis, apa hubungan klinisnya (Patologi Sistem Endokrin)? :: Anti-TPO dan anti-thyroglobulin sering ditemukan. Inflamasi limfoid kronik meningkatkan risiko primary thyroid lymphoma, terutama tipe B-cell.
-- [Riedel Thyroiditis] Apa yang dimaksud dengan Kunci pembeda pada Riedel Thyroiditis (Patologi Sistem Endokrin)? :: Hashimoto → fibrosis biasanya terbatas di dalam kelenjar.
-- [Thyroid Follicular Adenoma] Apa yang dimaksud dengan Kunci ujian pada Thyroid Follicular Adenoma? :: Adenoma vs follicular carcinoma ditentukan oleh invasi, bukan sekadar tampilan sitologi.
-- [Follicular Thyroid Carcinoma] Apa yang dimaksud dengan Capsular invasion pada Follicular Thyroid Carcinoma? :: Sel tumor menembus seluruh ketebalan kapsul.
-- [Follicular Thyroid Carcinoma] Apa yang dimaksud dengan Vascular invasion pada Follicular Thyroid Carcinoma? :: Tumor masuk ke pembuluh, terutama pada atau di luar kapsul.
-- [Follicular Thyroid Carcinoma] Apa yang dimaksud dengan Penyebaran pada Follicular Thyroid Carcinoma? :: Cenderung hematogenous ke tulang, paru, atau hati, berbeda dengan papillary carcinoma yang lebih sering menyebar melalui limfatik.
-- [Papillary Thyroid Carcinoma] Apa yang dimaksud dengan Penyebaran pada Papillary Thyroid Carcinoma? :: Terutama melalui lymphatics ke cervical lymph nodes. Metastasis nodal tidak selalu berarti prognosis buruk seperti pada banyak kanker lain.
-- [Anaplastic Thyroid Carcinoma] Apa yang dimaksud dengan Kunci ujian pada Anaplastic Thyroid Carcinoma? :: Older patient + rapidly enlarging neck mass + undifferentiated pleomorphic giant/spindle cells = anaplastic carcinoma.
-- [Parathyroid Hyperplasia] Apa yang dimaksud dengan Pembeda high-yield pada Parathyroid Hyperplasia (Patologi Sistem Endokrin)? :: Adenoma → biasanya single gland.
-- [Congenital Adrenal Hyperplasia] Pada Congenital Adrenal Hyperplasia, apa alur high-yieldnya? :: ↓ cortisol → hilangnya negative feedback → ↑ ACTH → bilateral adrenal cortical hyperplasia.
-- [Pheochromocytoma] Jelaskan Asosiasi herediter penting dalam konteks Pheochromocytoma (Patologi Sistem Endokrin). :: MEN2/RET, VHL, NF1, dan mutasi gen succinate dehydrogenase (SDH).
-- [Komplikasi Mikrovaskular Diabetes] Pada Komplikasi Mikrovaskular Diabetes, apa hubungan antar-babnya? :: Kimmelstiel–Wilson nodule yang dipelajari pada BAB 9 merupakan manifestasi mikroangiopati diabetes.
-- [Multiple Endocrine Neoplasia (MEN)] Apa yang dimaksud dengan Exam priority pada Multiple Endocrine Neoplasia? :: MEN2 hampir selalu harus mengingat medullary thyroid carcinoma + pheochromocytoma.
-- [Praktikum — Cara Membaca Slide Endokrin] Apa yang dimaksud dengan Paratiroid pada Praktikum — Cara Membaca Slide Endokrin? :: Chief cells + adipocytes.
-- [Praktikum — Cara Membaca Slide Endokrin] Apa yang dimaksud dengan Adrenal pada Praktikum — Cara Membaca Slide Endokrin? :: Cortex berlapis + medulla sentral.
-- [Praktikum — Cara Membaca Slide Endokrin] Apa yang dimaksud dengan Pituitari pada Praktikum — Cara Membaca Slide Endokrin? :: Sel endokrin padat, tanpa struktur folikular.
-- [Praktikum — Cara Membaca Slide Endokrin] Apa yang dimaksud dengan Pankreas pada Praktikum — Cara Membaca Slide Endokrin? :: Islets pucat di antara acini eksokrin.
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan Graves pada Patologi Sistem Endokrin? :: Diffuse hyperplasia + tall crowded epithelium + scalloped colloid
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan Hashimoto pada Patologi Sistem Endokrin? :: Lymphoid follicles/germinal centers + Hürthle cells
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan De Quervain pada Patologi Sistem Endokrin? :: Painful thyroid + granulomatous inflammation + giant cells around spilled colloid
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan Papillary thyroid carcinoma pada Patologi Sistem Endokrin? :: Orphan Annie nuclei + nuclear grooves + pseudoinclusions ± psammoma bodies
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan Medullary carcinoma pada Patologi Sistem Endokrin? :: C cell + calcitonin + amyloid; pikirkan RET/MEN2
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan Anaplastic carcinoma pada Patologi Sistem Endokrin? :: Usia lanjut + massa cepat tumbuh + pleomorphic giant/spindle cells
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan Brown tumor pada Patologi Sistem Endokrin? :: Lesi reaktif akibat PTH tinggi, bukan tumor sejati
-- [Patologi Sistem Endokrin] Apa jawaban atau kesimpulan untuk petunjuk berikut: Pituitary macro-lesion dapat menekan optic chiasm pada Patologi Sistem Endokrin? :: Bitemporal hemianopia
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan Cushing disease pada Patologi Sistem Endokrin? :: Pituitary ACTH-producing tumor
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan Adamantinomatous craniopharyngioma pada Patologi Sistem Endokrin? :: Child + wet keratin + calcification
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan Pheochromocytoma pada Patologi Sistem Endokrin? :: Zellballen + catecholamines
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan Neuroblastoma pada Patologi Sistem Endokrin? :: Child + small round blue cells + neuropil/Homer Wright rosette
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan PanNET pada Patologi Sistem Endokrin? :: Salt-and-pepper chromatin + neuroendocrine markers
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan MEN1 pada Patologi Sistem Endokrin? :: Parathyroid + Pancreatic NET + Pituitary
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan MEN2A pada Patologi Sistem Endokrin? :: Medullary thyroid + Pheo + Parathyroid
-- [Patologi Sistem Endokrin] Apa yang dimaksud dengan MEN2B pada Patologi Sistem Endokrin? :: Medullary thyroid + Pheo + Mucosal neuromas
-- [Konsep Besar Patologi Endokrin] Sebutkan pola pikir praktikum pada Patologi Sistem Endokrin. :: • Apakah lesi bersifat difus atau nodular?
-  • Apakah terdapat destruksi parenkim, infiltrat inflamasi, atau hiperplasia?
-  • Jika tumor: apakah terenkapsulasi, invasif, nekrotik, atau bermetastasis?
-  • Adakah pola histologi khas seperti scalloped colloid, Hürthle cell, Orphan Annie nuclei, amyloid, zellballen, rosette, atau salt-and-pepper chromatin?
-- [Graves Disease] Sebutkan morfologi khas pada Graves Disease (Patologi Sistem Endokrin). :: • Epitel folikel tinggi, crowded, dan dapat membentuk papillary infoldings ke lumen
-  • Colloid tampak pucat dengan scalloping pada tepi akibat resorpsi aktif
-  • Stroma dapat mengandung infiltrat limfosit dan germinal centers
-  • Tidak terdapat fibrovascular cores sejati seperti pada papillary thyroid carcinoma
-- [Hashimoto Thyroiditis] Sebutkan morfologi khas pada Hashimoto Thyroiditis (Patologi Sistem Endokrin). :: • Infiltrat limfosit padat dengan pembentukan germinal centers
-  • Atrofi dan destruksi folikel
-  • Hürthle cells: sel folikular metaplastik besar dengan sitoplasma eosinofilik granular akibat banyak mitokondria
-  • Fibrosis dapat ada, tetapi biasanya tidak meluas jauh ke jaringan leher seperti pada Riedel thyroiditis
-- [Papillary Thyroid Carcinoma] Sebutkan hal-hal penting tentang Signature morphology pada Papillary Thyroid Carcinoma (Patologi Sistem Endokrin). :: • Orphan Annie eye nuclei: nukleus tampak optically clear/ground-glass
-  • Nuclear grooves
-  • Intranuclear cytoplasmic pseudoinclusions
-  • Psammoma bodies dapat ditemukan
-  • Papila dengan fibrovascular cores pada varian klasik
-- [Pituitary Apoplexy] Sebutkan manifestasi pada Pituitary Apoplexy (Patologi Sistem Endokrin). :: • Sakit kepala sangat berat mendadak
-  • Gangguan penglihatan/ophthalmoplegia
-  • Penurunan kesadaran
-  • Acute adrenal insufficiency akibat defisiensi ACTH
-- [Craniopharyngioma] Sebutkan hal-hal penting tentang Adamantinomatous type pada Craniopharyngioma (Patologi Sistem Endokrin). :: • Lebih sering pada anak
-  • Epithelial islands dengan peripheral palisading
-  • “Wet keratin”
-  • Kalsifikasi sering
-  • Dapat berisi cairan kaya kolesterol
-- [Craniopharyngioma] Sebutkan hal-hal penting tentang Papillary type pada Craniopharyngioma (Patologi Sistem Endokrin). :: • Lebih sering dewasa
-  • Squamous epithelium matang
-  • Biasanya tanpa wet keratin khas
-- [Cushing Syndrome — Morfologi Adrenal] Sebutkan hal-hal penting tentang ACTH-independent adrenal tumor pada Cushing Syndrome — Morfologi Adrenal. :: • Cortisol-producing adenoma/carcinoma → tumor pada satu sisi
-  • Korteks adrenal non-neoplastik dan adrenal kontralateral dapat mengalami atrofi karena ACTH tersupresi
-- [Diabetes Mellitus — Patologi Pankreas] Sebutkan hal-hal penting tentang Type 1 diabetes mellitus pada Diabetes Mellitus — Patologi Pankreas. :: • Autoimmune beta-cell destruction
-  • Insulitis dapat terlihat terutama pada fase awal
-  • Jumlah dan ukuran islet berkurang seiring penyakit berlangsung
-- [Diabetes Mellitus — Patologi Pankreas] Sebutkan hal-hal penting tentang Type 2 diabetes mellitus pada Diabetes Mellitus — Patologi Pankreas. :: • Islets dapat menunjukkan deposition of amyloid derived from islet amyloid polypeptide (IAPP/amylin)
-  • Amyloid menjadi lebih nyata pada penyakit kronik
-- [Komplikasi Mikrovaskular Diabetes] Sebutkan lesi penting pada Komplikasi Mikrovaskular Diabetes. :: • Diabetic nephropathy: glomerular basement membrane thickening, mesangial expansion, dan nodular glomerulosclerosis (Kimmelstiel–Wilson lesions)
-  • Hyaline arteriolosclerosis mengenai arteriol aferen DAN eferen
-  • Diabetic retinopathy
-  • Peripheral neuropathy
-- [Pancreatic Neuroendocrine Tumor (PanNET)] Sebutkan histologi umum pada Pancreatic Neuroendocrine Tumor. :: • Sel relatif monoton dalam pola nested, trabecular, atau gland-like
-  • Chromatin halus granular klasik “salt-and-pepper”
-  • Neuroendocrine markers seperti synaptophysin dan chromogranin umumnya positif
-- [Goiter — Konsep Dasar] Apa poin high-yield (pearl) tentang Goiter — Konsep Dasar? :: Multinodular goiter sering tampak sangat heterogen secara makroskopik. Nodul yang dominan tetap perlu dievaluasi karena lesi neoplastik dapat muncul bersamaan.
-- [Hashimoto Thyroiditis] Apa clue praktikum untuk Hashimoto Thyroiditis (Patologi Sistem Endokrin)? :: “thyroid + germinal centers + Hürthle cells” → pikirkan Hashimoto.
-- [Papillary Thyroid Carcinoma] Apa jebakan yang sering muncul pada soal tentang Papillary Thyroid Carcinoma? :: Papillary infoldings pada Graves ≠ papillary carcinoma. Pada carcinoma, cari signature nuclear features.
-- [Perbandingan Tumor Tiroid — Ringkas] Bagaimana cara mengingat Perbandingan Tumor Tiroid — Ringkas? :: “P-F-M-A”: P = Papillary → Pale nuclei. F = Follicular → Finds vessels/capsule. M = Medullary → Makes calcitonin + amyloid. A = Anaplastic → Aggressive.
-- [Parathyroid Adenoma] Apa clue praktikum untuk Parathyroid Adenoma (Patologi Sistem Endokrin)? :: Hypercalcemia + elevated PTH + satu kelenjar membesar → adenoma.
-- [Corticotroph Tumor & Cushing Disease] Apa jebakan yang sering muncul pada soal tentang Corticotroph Tumor & Cushing Disease? :: Cushing disease = pituitary ACTH source. Cushing syndrome = fenotipe hiperkortisolisme dari berbagai etiologi.
-- [Craniopharyngioma] Apa clue praktikum untuk Craniopharyngioma (Patologi Sistem Endokrin)? :: Suprasellar mass pada anak + calcification + wet keratin = adamantinomatous craniopharyngioma.
-- [Primary Hyperaldosteronism / Conn Syndrome] Apa korelasi klinis dari Primary Hyperaldosteronism / Conn Syndrome? :: Hipertensi, hypokalemia, metabolic alkalosis, dan renin rendah.
-- [Neuroblastoma] Apa clue praktikum untuk Neuroblastoma (Patologi Sistem Endokrin)? :: Child + abdominal mass + small round blue cells + neuropil/Homer Wright rosettes = neuroblastoma.
-- [Diabetes Mellitus — Patologi Pankreas] Apa clue praktikum untuk Diabetes Mellitus — Patologi Pankreas? :: Islet amyloid pada pasien dewasa dengan DM → mendukung type 2 DM.
+- [Tiroid] Apa gambaran histologis khas pada penyakit Graves itu? :: Hiperplasia difus, koloid bergerigi (scalloping).
+- [Tiroid] Apa gambaran histologis khas pada tiroiditis Hashimoto itu? :: Folikel limfoid dan sel Hurthle.
+- [Tiroid] Apa ciri tiroiditis de Quervain secara klinis dan histologis? :: Nyeri; radang granulomatosa dengan sel raksasa.
+- [Tiroid] Apa syarat diagnosis karsinoma folikuler pada kelenjar tiroid? :: Invasi kapsul atau pembuluh darah.
+- [Tiroid] Mengapa FNA tidak bisa membedakan adenoma dan karsinoma folikuler? :: Invasi hanya dinilai pada jaringan.
+- [Tiroid] Sebutkan ciri inti sel pada karsinoma papiler tiroid. :: Orphan Annie, alur inti, pseudoinklusi.
+- [Tiroid] Melalui jalur apa karsinoma papiler tiroid terutama menyebar? :: Limfatik.
+- [Tiroid] Apa tumor medula adrenal yang menghasilkan hormon katekolamin? :: Feokromositoma.
+- [Tiroid] Apa dasar kerusakan sel beta pada diabetes tipe satu? :: Destruksi autoimun.

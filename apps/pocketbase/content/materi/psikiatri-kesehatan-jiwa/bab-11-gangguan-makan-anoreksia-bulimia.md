@@ -4,16 +4,6 @@
 
 Setelah mempelajari bab ini, mahasiswa diharapkan mampu: - membedakan anorexia nervosa (AN), bulimia nervosa (BN), binge-eating disorder (BED), dan ARFID; - mengenali binge eating, restrictive eating, purging, excessive exercise, serta overvaluation of weight/shape; - menilai medical instability, suicide risk, dan indikasi eskalasi perawatan; - memahami komplikasi malnutrisi, muntah/laksatif, dan refeeding syndrome; - menjelaskan prinsip nutritional rehabilitation, psychotherapy, dan pharmacotherapy berbasis bukti; - mengenali jebakan soal yang sering membedakan AN binge-purge type dari BN.
 
-## High-Yield Core — Eating Disorder Bukan Sekadar “Masalah Makan” {highyield}
-
-Eating disorders adalah gangguan psikiatri serius yang melibatkan pola makan, perilaku kontrol berat badan, body image, dan/atau hubungan terhadap makanan yang menyebabkan gangguan kesehatan fisik atau fungsi psikososial. Gangguan ini dapat terjadi pada semua jenis kelamin, ukuran tubuh, usia, dan latar sosial. Berat badan yang tampak “normal” tidak menyingkirkan eating disorder maupun medical instability.
-
-**Pola pikir ujian**: - AN = restriction/behaviour maintaining low weight + fear/overvaluation terkait berat atau bentuk tubuh, dengan berat badan rendah atau penurunan berat yang bermakna sesuai kerangka diagnostik.
-
-- - BN = recurrent binge eating + recurrent inappropriate compensatory behaviour, tanpa harus memiliki berat badan rendah.
-- - BED = recurrent binge eating tanpa compensatory behaviour rutin seperti pada BN.
-- - ARFID = restriction/avoidance karena sensory sensitivity, low interest, atau fear of aversive consequences; bukan karena drive for thinness/body-image disturbance.
-
 ## Klasifikasi Modern ICD-11
 
 ICD-11 menempatkan anorexia nervosa (6B80), bulimia nervosa (6B81), binge-eating disorder (6B82), dan avoidant-restrictive food intake disorder/ARFID (6B83) dalam kelompok Feeding or Eating Disorders. Untuk AN, ICD-11 juga membedakan status berat badan serta restricting versus binge-purge pattern.
@@ -32,6 +22,10 @@ Pada anak/remaja digunakan BMI-for-age percentile, bukan cut-off dewasa.
 
 > [!klinis] Clinical pearl
 > BMI adalah indikator penting tetapi bukan satu-satunya indikator risiko. Pasien dengan BMI lebih tinggi tetap dapat mengalami bradycardia, electrolyte disturbance, dehydration, syncope, atau rapid physiological deterioration.
+
+```visual
+{"jenis":"kalkulator","judul":"Indeks massa tubuh","input":[{"k":"b","l":"Berat badan","v":40,"u":"kg"},{"k":"t","l":"Tinggi badan","v":165,"u":"cm"}],"langkah":[{"k":"i","l":"IMT","f":"b/(t/100)/(t/100)","u":"kg/m2"}],"hasil":{"l":"Catatan","f":"i < 14 ? 'Sangat berbahaya' : (i < 18.5 ? 'Berat rendah' : 'Di atas batas berat rendah')","catatan":"Ambang ICD-11 untuk dewasa: di bawah 18,5 rendah, di bawah 14 sangat berbahaya. Kestabilan medis dinilai terpisah."},"contoh":[{"nama":"Sangat rendah","nilai":{"b":35,"t":165}},{"nama":"Normal","nilai":{"b":58,"t":165}}]}
+```
 
 ## Restricting Pattern vs Binge-Purge Pattern pada An
 
@@ -63,6 +57,10 @@ Binge eating bukan sekadar “makan banyak”. Elemen penting adalah loss of con
 **BN**: - recurrent binge + compensatory behaviour; - tidak sedang memenuhi full syndrome AN dengan low body weight khas AN.
 
 **Exam shortcut**: lihat weight status + keseluruhan syndrome, jangan hanya melihat adanya vomiting.
+
+```visual
+{"jenis":"banding","judul":"Anoreksia, bulimia, binge eating","panel":[{"judul":"Anoreksia","nilai":["Sangat rendah","Pembatasan, kadang purging"],"nada":"bad"},{"judul":"Bulimia","nilai":["Sering normal","Muntah, pencahar, olahraga berlebih"],"nada":"warn"},{"judul":"Binge eating","nilai":["Sering berlebih","Tidak ada"],"nada":"info"}],"baris":["Berat badan","Kompensasi"]}
+```
 
 ## Binge-Eating Disorder (BED)
 
@@ -123,6 +121,9 @@ Suicidal intent, severe self-harm risk, atau psychiatric deterioration juga dapa
 Refeeding syndrome adalah komplikasi metabolik serius saat nutrisi diberikan kembali pada pasien malnourished. Pergeseran insulin dan intracellular uptake dapat menyebabkan terutama hypophosphatemia, serta gangguan potassium, magnesium, thiamine, fluid balance, dan organ function.
 
 Pasien berisiko membutuhkan individualized nutritional plan, monitoring electrolytes dan fluid status, serta thiamine/micronutrient support sesuai protokol lokal. Refeeding bukan alasan untuk menunda nutritional rehabilitation, tetapi harus dilakukan secara terstruktur dan dimonitor.
+
+> [!warning] Refeeding syndrome
+> - Saat memberi makan kembali pantau fosfat, kalium, dan magnesium serta berikan tiamin
 
 ## Nutritional Rehabilitation: Core Treatment An
 
@@ -191,21 +192,6 @@ Eating disorders dapat memengaruhi fertility, menstrual function, pregnancy nutr
 
 Diagnosis eating disorder dapat coexist dengan penyakit medis; jangan membuat false dichotomy “psychiatric versus organic”.
 
-## Jebakan Soal & Clinical Pearls {highyield}
-
-- - Amenorrhea bukan syarat diagnosis AN.
-- - Normal BMI tidak menyingkirkan BN atau serious eating disorder.
-- - Vomiting tidak otomatis berarti BN; AN binge-purge type juga dapat muntah.
-- - Binge eating memerlukan sense of loss of control, bukan hanya porsi besar.
-- - BED tidak memiliki recurrent compensatory behaviours seperti BN.
-- - ARFID tidak didorong fear of weight gain/body-image disturbance.
-- - Normal electrolytes tidak menjamin medical stability.
-- - Refeeding syndrome paling dikenal dengan hypophosphatemia, tetapi juga melibatkan K, Mg, thiamine, dan fluid shifts.
-- - Bupropion dihindari pada AN/BN karena seizure risk.
-- - FBT adalah key first-line approach untuk banyak anak/remaja dengan AN.
-- - CBT eating-disorder-focused adalah core treatment BN dewasa.
-- - Fluoxetine adalah pharmacologic adjunct dengan evidence kuat pada BN, bukan pengganti psychotherapy.
-
 ## Rapid Review Algorithm
 
 1. Suspect eating disorder dari restriction, binge, purging, excessive exercise, weight/shape overvaluation, atau abnormal weight trajectory.
@@ -222,22 +208,38 @@ Diagnosis eating disorder dapat coexist dengan penyakit medis; jangan membuat fa
 
 AN = low weight/abnormal weight trajectory + persistent weight-lowering behaviours + fear/overvaluation/distortion. BN = recurrent binge dengan loss of control + recurrent compensatory behaviour, biasanya tanpa low-weight syndrome AN. BED = binge tanpa routine compensation. Amenorrhea bukan kriteria wajib. Medical risk tidak ditentukan BMI saja. AN membutuhkan nutritional rehabilitation dan psychotherapy; FBT adalah pilihan utama pada banyak anak/remaja. BN paling kuat ditangani dengan CBT-focused therapy dan fluoxetine dapat menjadi adjunct. Selalu pikirkan hypokalemia pada purging, refeeding syndrome pada malnutrition, dan suicide risk pada seluruh eating disorders.
 
+## High-Yield Core — Eating Disorder Bukan Sekadar “Masalah Makan” {highyield}
+
+Eating disorders adalah gangguan psikiatri serius yang melibatkan pola makan, perilaku kontrol berat badan, body image, dan/atau hubungan terhadap makanan yang menyebabkan gangguan kesehatan fisik atau fungsi psikososial. Gangguan ini dapat terjadi pada semua jenis kelamin, ukuran tubuh, usia, dan latar sosial. Berat badan yang tampak “normal” tidak menyingkirkan eating disorder maupun medical instability.
+
+**Pola pikir ujian**: - AN = restriction/behaviour maintaining low weight + fear/overvaluation terkait berat atau bentuk tubuh, dengan berat badan rendah atau penurunan berat yang bermakna sesuai kerangka diagnostik.
+
+- - BN = recurrent binge eating + recurrent inappropriate compensatory behaviour, tanpa harus memiliki berat badan rendah.
+- - BED = recurrent binge eating tanpa compensatory behaviour rutin seperti pada BN.
+- - ARFID = restriction/avoidance karena sensory sensitivity, low interest, atau fear of aversive consequences; bukan karena drive for thinness/body-image disturbance.
+
+## Jebakan Soal & Clinical Pearls {highyield}
+
+- - Amenorrhea bukan syarat diagnosis AN.
+- - Normal BMI tidak menyingkirkan BN atau serious eating disorder.
+- - Vomiting tidak otomatis berarti BN; AN binge-purge type juga dapat muntah.
+- - Binge eating memerlukan sense of loss of control, bukan hanya porsi besar.
+- - BED tidak memiliki recurrent compensatory behaviours seperti BN.
+- - ARFID tidak didorong fear of weight gain/body-image disturbance.
+- - Normal electrolytes tidak menjamin medical stability.
+- - Refeeding syndrome paling dikenal dengan hypophosphatemia, tetapi juga melibatkan K, Mg, thiamine, dan fluid shifts.
+- - Bupropion dihindari pada AN/BN karena seizure risk.
+- - FBT adalah key first-line approach untuk banyak anak/remaja dengan AN.
+- - CBT eating-disorder-focused adalah core treatment BN dewasa.
+- - Fluoxetine adalah pharmacologic adjunct dengan evidence kuat pada BN, bukan pengganti psychotherapy.
+
 ## Flashcard {kartu}
 
-- [Restricting Pattern vs Binge-Purge Pattern pada An] Jelaskan Kunci pembeda dengan BN dalam konteks Restricting Pattern vs Binge-Purge Pattern pada An. :: Bila pasien memenuhi full syndrome AN dengan low body weight dan pola AN, adanya binge/purge tidak otomatis menjadikannya BN.
-- [BN vs An Binge-Purge Type] Jelaskan AN binge-purge type pada BN vs An Binge-Purge Type (Gangguan Makan (Anoreksia, Bulimia)). :: - terdapat core syndrome AN dan low body weight/weight trajectory khas AN; - binge/purge terjadi dalam konteks anorexia nervosa.
-- [BN vs An Binge-Purge Type] Jelaskan BN pada BN vs An Binge-Purge Type (Gangguan Makan (Anoreksia, Bulimia)). :: - recurrent binge + compensatory behaviour; - tidak sedang memenuhi full syndrome AN dengan low body weight khas AN.
-- [Nutritional Rehabilitation: Core Treatment An] Jelaskan Pendekatan harus multidisciplinary dalam konteks Nutritional Rehabilitation: Core Treatment An. :: Medical monitoring + nutritional rehabilitation + eating-disorder-focused psychotherapy. Setting dipilih sesuai medical/psychiatric risk dan dukungan yang tersedia.
-- [Farmakoterapi pada Bulimia Nervosa] Jelaskan Important safety pearl dalam konteks Farmakoterapi pada Bulimia Nervosa. :: Bupropion dihindari pada pasien dengan AN atau BN karena increased seizure risk.
-- [Gangguan Makan (Anoreksia, Bulimia)] Apa yang dimaksud dengan Eating disorders pada Gangguan Makan (Anoreksia, Bulimia)? :: Gangguan psikiatri serius yang melibatkan pola makan, perilaku kontrol berat badan, body image, dan/atau hubungan terhadap makanan yang menyebabkan gangguan kesehatan fisik atau fungsi psikososial. Gangguan ini dapat terjadi pada semua jenis kelamin, ukuran tubuh, usia, dan latar sosial. Berat badan yang tampak “normal” tidak menyingkirkan eating disorder maupun medical instability
-- [Gangguan Makan (Anoreksia, Bulimia)] Apa yang dimaksud dengan - BN pada Gangguan Makan (Anoreksia, Bulimia)? :: Recurrent binge eating + recurrent inappropriate compensatory behaviour, tanpa harus memiliki berat badan rendah
-- [Gangguan Makan (Anoreksia, Bulimia)] Apa yang dimaksud dengan - BED pada Gangguan Makan (Anoreksia, Bulimia)? :: Recurrent binge eating tanpa compensatory behaviour rutin seperti pada BN
-- [Gangguan Makan (Anoreksia, Bulimia)] Apa yang dimaksud dengan - ARFID pada Gangguan Makan (Anoreksia, Bulimia)? :: Restriction/avoidance karena sensory sensitivity, low interest, atau fear of aversive consequences; bukan karena drive for thinness/body-image disturbance
-- [Gangguan Makan (Anoreksia, Bulimia)] Apa yang dimaksud dengan - FBT pada Gangguan Makan (Anoreksia, Bulimia)? :: Key first-line approach untuk banyak anak/remaja dengan AN
-- [Gangguan Makan (Anoreksia, Bulimia)] Apa yang dimaksud dengan - CBT eating-disorder-focused pada Gangguan Makan (Anoreksia, Bulimia)? :: Core treatment BN dewasa
-- [Gangguan Makan (Anoreksia, Bulimia)] Apa yang dimaksud dengan - Fluoxetine pada Gangguan Makan (Anoreksia, Bulimia)? :: Pharmacologic adjunct dengan evidence kuat pada BN, bukan pengganti psychotherapy
-- [ICD-11: Significantly Low vs Dangerously Low Body Weight] Apa korelasi klinis dari ICD-11: Significantly Low vs Dangerously Low Body Weight? :: BMI adalah indikator penting tetapi bukan satu-satunya indikator risiko. Pasien dengan BMI lebih tinggi tetap dapat mengalami bradycardia, electrolyte disturbance, dehydration, syncope, atau rapid physiological deterioration.
-- [Amenorrhea: Bukan Lagi Kriteria Wajib] Apa jebakan yang sering muncul pada soal tentang Amenorrhea: Bukan Lagi Kriteria Wajib? :: “masih menstruasi” tidak menyingkirkan anorexia nervosa.
-- [Neurobiologi — Jangan Direduksi Menjadi Satu Neurotransmitter] Apa korelasi klinis dari Neurobiologi — Jangan Direduksi Menjadi Satu Neurotransmitter? :: Sebagian “kepribadian anorektik” dapat memburuk karena malnutrisi dan membaik saat nutritional restoration.
-- [Laboratorium dan ECG] Apa poin high-yield (pearl) tentang Laboratorium dan ECG? :: Hasil laboratorium normal tidak berarti pasien medically safe.
-- [Farmakoterapi pada Anorexia Nervosa] Apa korelasi klinis dari Farmakoterapi pada Anorexia Nervosa? :: SSRIs bukan terapi utama untuk weight restoration pada AN yang underweight.
+- [Jenis] Apa ciri utama pada gangguan anoreksia nervosa itu? :: Membatasi makan, berat badan rendah, takut gemuk.
+- [Jenis] Apa ciri utama pada gangguan bulimia nervosa itu? :: Makan berlebih lalu perilaku kompensasi.
+- [Jenis] Apa beda binge eating dengan gangguan bulimia nervosa? :: Tanpa perilaku kompensasi rutin.
+- [Komplikasi] Apa tanda fisik khas akibat muntah paksa berulang? :: Erosi gigi, parotis bengkak, kalus jari.
+- [Komplikasi] Gangguan elektrolit apa berbahaya pada muntah yang berulang? :: Hipokalemia.
+- [Komplikasi] Apa bahaya pemberian makan cepat pada kasus malnutrisi? :: Sindrom refeeding (hipofosfatemia).
+- [Komplikasi] Kapan pasien anoreksia perlu dirawat di rumah sakit? :: Tidak stabil secara medis atau risiko bunuh diri.
+- [Komplikasi] Apakah berat badan normal menyingkirkan gangguan makan itu? :: Tidak.

@@ -452,6 +452,14 @@ Gunakan urutan berikut:
 4. Pasangkan dengan antidot atau terapi spesifik.
 5. Pertimbangkan dekontaminasi/eliminasi hanya bila sesuai indikasi.
 
+```visual
+{"jenis":"alur","judul":"Pasien keracunan","langkah":[{"t":"Jalan napas, napas, sirkulasi","nada":"bad"},{"t":"Gula darah dan tanda vital","nada":"warn"},{"t":"Kenali pola toksidrom","nada":"info"},{"t":"Dekontaminasi bila tepat","nada":"info"},{"t":"Antidotum dan observasi","nada":"good"}]}
+```
+
+```visual
+{"jenis":"banding","judul":"Toksidrom yang sering diuji","panel":[{"judul":"Kolinergik","nilai":["Kecil","Basah","Lendir banyak, bradikardia"],"sub":"organofosfat","nada":"bad"},{"judul":"Antikolinergik","nilai":["Lebar","Kering dan panas","Takikardia, retensi urine"],"nada":"warn"},{"judul":"Opioid","nilai":["Pinpoint","Normal atau dingin","Napas lambat"],"nada":"info"},{"judul":"Simpatomimetik","nilai":["Lebar","Berkeringat","Takikardia, hipertensi"],"nada":"warn"}],"baris":["Pupil","Kulit","Ciri lain"]}
+```
+
 ## Pola Kasus High-Yield {highyield}
 
 - Overdosis parasetamol + awalnya relatif asimtomatik → pikirkan hepatotoksisitas tertunda; antidot NAC.
@@ -508,102 +516,14 @@ Gunakan urutan berikut:
 
 ## Flashcard {kartu}
 
-- [Konsep Dasar Toksikologi] Apa yang dimaksud dengan Akut (acute) pada Konsep Dasar Toksikologi? :: Terjadi akibat satu kejadian atau satu episode pajanan.
-- [Konsep Dasar Toksikologi] Apa yang dimaksud dengan Subkronik (subchronic) pada Konsep Dasar Toksikologi? :: Pajanan berulang selama beberapa minggu hingga beberapa bulan.
-- [Konsep Dasar Toksikologi] Apa yang dimaksud dengan Kronik (chronic) pada Konsep Dasar Toksikologi? :: Pajanan berulang selama berbulan-bulan hingga bertahun-tahun.
-- [Konsep Dasar Toksikologi] Apa yang dimaksud dengan Occupational toxicology pada Konsep Dasar Toksikologi? :: Pajanan bahan kimia di lingkungan kerja.
-- [Konsep Dasar Toksikologi] Apa yang dimaksud dengan Environmental toxicology pada Konsep Dasar Toksikologi? :: Dampak zat toksik terhadap lingkungan dan manusia.
-- [Konsep Dasar Toksikologi] Apa yang dimaksud dengan Forensic toxicology pada Konsep Dasar Toksikologi? :: Digunakan dalam penyelidikan hukum, penyebab kematian, keracunan, narkotika, alkohol, dan sebagainya.
-- [Konsep Dasar Toksikologi] Apa yang dimaksud dengan Clinical toxicology pada Konsep Dasar Toksikologi? :: Diagnosis dan tata laksana pasien dengan keracunan.
-- [Acetaminophen / Parasetamol] Pada Acetaminophen / Parasetamol, apa antidotnya (Toksikologi Dasar & Keracunan Obat)? :: N-acetylcysteine (NAC). NAC mengikat metabolit toksik.
-- [Anticholinergic Agents] Pada Anticholinergic Agents, apa tata laksana agitasinya (Toksikologi Dasar & Keracunan Obat)? :: Sedasi dengan benzodiazepin atau antipsikotik, misalnya haloperidol atau olanzapine.
-- [Anticholinergic Agents] Pada Anticholinergic Agents, apa antidotnya (Toksikologi Dasar & Keracunan Obat)? :: Physostigmine 0,5–1 mg IV.
-- [Tricyclic Antidepressant (TCA) Toxicity] Pada Tricyclic Antidepressant (TCA) Toxicity, apa penatalaksanaannya? :: Natrium bikarbonat untuk memperbaiki gangguan konduksi jantung dan mengatasi asidosis.
-- [β-Blocker Overdose] Pada β-Blocker Overdose, apa antidotnya (Toksikologi Dasar & Keracunan Obat)? :: Glukagon 5–10 mg IV.
-- [β-Blocker Overdose] Pada β-Blocker Overdose, apa mekanismenya (Toksikologi Dasar & Keracunan Obat)? :: Meningkatkan denyut jantung dan tekanan darah.
-- [Cyanide] Pada Cyanide, apa penyebabnya (Toksikologi Dasar & Keracunan Obat)? :: Paparan asap kebakaran dan keracunan sianida.
-- [Cyanide] Pada Cyanide, apa mekanismenya (Toksikologi Dasar & Keracunan Obat)? :: Sianida menghambat cytochrome oxidase sehingga menghambat penggunaan oksigen oleh sel dan menyebabkan asidosis laktat.
-- [Digoxin] Pada Digoxin, apa tata laksananya (Toksikologi Dasar & Keracunan Obat)? :: Activated charcoal.
-- [Digoxin] Pada Digoxin, apa antidotnya (Toksikologi Dasar & Keracunan Obat)? :: Digoxin antibody fragments / Digoxin immune Fab.
-- [Ethanol & Sedative-Hypnotic Drugs] Pada Ethanol & Sedative-Hypnotic Drugs, apa tata laksananya? :: Jalan napas, ventilasi, dan pemantauan. Barbiturat, benzodiazepin, serta obat sedatif-hipnotik lain termasuk dalam kelompok ini.
-- [Ethylene Glycol & Methanol] Apa yang dimaksud dengan Prinsip terapi pada Ethylene Glycol & Methanol? :: Menghambat alcohol dehydrogenase.
-- [Ethylene Glycol & Methanol] Pada Ethylene Glycol & Methanol, apa antidotnya? :: Fomepizole atau etanol.
-- [Antidot] Pada Dekontaminasi dan Antidot, apa definisinya (Toksikologi Dasar & Keracunan Obat)? :: Penawar/obat untuk menetralkan efek racun.
-- [Antidot] Apa yang dimaksud dengan Chemical pada Dekontaminasi dan Antidot? :: Bereaksi secara kimia dengan racun sehingga terbentuk senyawa yang tidak berbahaya; contoh yang diberikan adalah chelators untuk logam berat.
-- [Antidot] Apa yang dimaksud dengan Mechanical pada Dekontaminasi dan Antidot? :: Mencegah absorpsi; contoh activated charcoal.
-- [Antidot] Apa yang dimaksud dengan Physiologic pada Dekontaminasi dan Antidot? :: Menghasilkan efek fisiologis yang berlawanan; contoh atropin pada keracunan organofosfat.
-- [Dialisis] Apa yang dimaksud dengan Peritoneal dialysis pada Dialisis (Toksikologi Dasar & Keracunan Obat)? :: Disebut kurang efisien.
-- [Dialisis] Jelaskan Hemodialisis (Toksikologi Dasar & Keracunan Obat). :: Lebih efisien; dapat mengoreksi ketidakseimbangan cairan dan elektrolit sekaligus meningkatkan pembuangan metabolit toksik.
-- [Toksikologi Dasar & Keracunan Obat] Apa jawaban atau kesimpulan untuk petunjuk berikut: Overdosis parasetamol + awalnya relatif asimtomatik pada Toksikologi Dasar & Keracunan Obat? :: Pikirkan hepatotoksisitas tertunda; antidot NAC
-- [Toksikologi Dasar & Keracunan Obat] Apa jawaban atau kesimpulan untuk petunjuk berikut: Miosis + hipersekresi bronkus + hipersalivasi + fasikulasi pada Toksikologi Dasar & Keracunan Obat? :: Cholinesterase inhibitor; atropin + pralidoksim
-- [Toksikologi Dasar & Keracunan Obat] Apa jawaban atau kesimpulan untuk petunjuk berikut: Kulit kering + midriasis + delirium + retensi urin pada Toksikologi Dasar & Keracunan Obat? :: Anticholinergic syndrome
-- [Toksikologi Dasar & Keracunan Obat] Apa jawaban atau kesimpulan untuk petunjuk berikut: TCA overdose + QRS >100 ms pada Toksikologi Dasar & Keracunan Obat? :: Natrium bikarbonat
-- [Toksikologi Dasar & Keracunan Obat] Apa jawaban atau kesimpulan untuk petunjuk berikut: Tinnitus + hiperventilasi + mixed acid-base disturbance pada Toksikologi Dasar & Keracunan Obat? :: Salicylate toxicity
-- [Toksikologi Dasar & Keracunan Obat] Apa jawaban atau kesimpulan untuk petunjuk berikut: Bradikardia + hipotensi setelah β-blocker overdose pada Toksikologi Dasar & Keracunan Obat? :: Glukagon
-- [Toksikologi Dasar & Keracunan Obat] Apa jawaban atau kesimpulan untuk petunjuk berikut: Bradikardia/hipotensi setelah CCB overdose pada Toksikologi Dasar & Keracunan Obat? :: High-dose insulin euglycemia therapy
-- [Toksikologi Dasar & Keracunan Obat] Apa jawaban atau kesimpulan untuk petunjuk berikut: Gangguan penglihatan + asidosis metabolik setelah toxic alcohol pada Toksikologi Dasar & Keracunan Obat? :: Metanol; inhibisi alcohol dehydrogenase dengan fomepizole/etanol
-- [Toksikologi Dasar & Keracunan Obat] Apa jawaban atau kesimpulan untuk petunjuk berikut: AKI + kristal kalsium oksalat + asidosis pada Toksikologi Dasar & Keracunan Obat? :: Ethylene glycol
-- [Toksikologi Dasar & Keracunan Obat] Apa jawaban atau kesimpulan untuk petunjuk berikut: Kebakaran + asidosis laktat berat + kolaps pada Toksikologi Dasar & Keracunan Obat? :: Pertimbangkan cyanide exposure
-- [Toksikologi Dasar & Keracunan Obat] Apa yang dimaksud dengan “The dose makes the poison” pada Toksikologi Dasar & Keracunan Obat? :: Prinsip dasar toksikologi
-- [Toksikologi Dasar & Keracunan Obat] Apa yang perlu diketahui tentang Anticholinergic syndrome pada Toksikologi Dasar & Keracunan Obat? :: Kering, panas, midriasis, delirium, retensi urin
-- [Toksikologi Dasar & Keracunan Obat] Apa yang perlu diketahui tentang TCA pada Toksikologi Dasar & Keracunan Obat? :: QRS >100 ms adalah clue penting; natrium bikarbonat digunakan
-- [Toksikologi Dasar & Keracunan Obat] Apa yang perlu diketahui tentang Salisilat pada Toksikologi Dasar & Keracunan Obat? :: Hiperventilasi, tinnitus, gangguan asam-basa; alkalinisasi dapat digunakan
-- [Toksikologi Dasar & Keracunan Obat] Apa yang perlu diketahui tentang Etilen glikol pada Toksikologi Dasar & Keracunan Obat? :: AKI + kristal kalsium oksalat + asidosis metabolik
-- [Toksikologi Dasar & Keracunan Obat] Apa yang perlu diketahui tentang Toxic alcohol pada Toksikologi Dasar & Keracunan Obat? :: Fomepizole/etanol menghambat alcohol dehydrogenase
-- [Toksikologi Dasar & Keracunan Obat] Apa antidot high-yield pada Toksikologi Dasar & Keracunan Obat? :: NAC–parasetamol; atropin/pralidoksim–organofosfat; glukagon–β-blocker; Digoxin immune Fab–digoksin; fomepizole/etanol–toxic alcohol; antidot sianida
-- [Toksikologi Dasar & Keracunan Obat] Apa yang perlu diketahui tentang Drug interaction pada Toksikologi Dasar & Keracunan Obat? :: Farmakokinetik = ADME; farmakodinamik = sinergis/antagonis
-- [Toksikologi Dasar & Keracunan Obat] Apa metabolisme pada Toksikologi Dasar & Keracunan Obat? :: Fase I dan Fase II; CYP450 penting pada banyak reaksi Fase I
-- [Konsep Dasar Toksikologi] Sebutkan jenis pajanan menurut frekuensi dan durasinya pada Konsep Dasar Toksikologi. :: • Akut (acute): terjadi akibat satu kejadian atau satu episode pajanan
-  • Subkronik (subchronic): pajanan berulang selama beberapa minggu hingga beberapa bulan
-  • Kronik (chronic): pajanan berulang selama berbulan-bulan hingga bertahun-tahun
-- [Konsep Dasar Toksikologi] Sebutkan cabang toksikologi pada Konsep Dasar Toksikologi. :: • Occupational toxicology: pajanan bahan kimia di lingkungan kerja
-  • Environmental toxicology: dampak zat toksik terhadap lingkungan dan manusia
-  • Forensic toxicology: digunakan dalam penyelidikan hukum, penyebab kematian, keracunan, narkotika, alkohol, dan sebagainya
-  • Clinical toxicology: diagnosis dan tata laksana pasien dengan keracunan
-- [Acetaminophen / Parasetamol] Sebutkan gambaran klinis pada Acetaminophen / Parasetamol. :: • Metabolit toksik diproduksi di hati
-  • Fase awal dapat asimtomatik atau disertai gejala gastrointestinal seperti mual dan muntah
-  • Setelah 24–36 jam dapat timbul liver injury, peningkatan aminotransferase (SGOT/SGPT), dan hipoprotrombinemia
-  • Keracunan berat dapat berkembang menjadi fulminant liver failure, hepatic encephalopathy, dan renal failure
-- [Anticholinergic Agents] Sebutkan gambaran klinis pada Anticholinergic Agents (Toksikologi Dasar & Keracunan Obat). :: • Flushed skin
-  • Hipertermia
-  • Mukosa kering dan tidak berkeringat
-  • Penglihatan kabur dan sikloplegia
-  • Confusion dan delirium
-  • Takikardia sinus
-  • Midriasis
-  • Muscle twitching
-  • Retensi urin
-- [Aspirin / Salicylate] Sebutkan manifestasi lain pada Aspirin / Salicylate. :: • Hipertermia dan berkeringat banyak
-  • Muntah
-  • Edema paru
-  • Penurunan kesadaran
-  • Nyeri ulu hati, gastritis, perdarahan GI, dan diare
-  • Tinnitus
-- [Digoxin] Sebutkan faktor risiko toksisitas pada Digoxin (Toksikologi Dasar & Keracunan Obat). :: • Overdosis akut
-  • Akumulasi digoksin pada pasien gagal ginjal
-- [Ethylene Glycol & Methanol] Sebutkan manifestasi SSP pada Ethylene Glycol & Methanol. :: • Ataksia
-  • Keadaan mirip mabuk
-  • Penurunan kesadaran
-- [Theophylline] Sebutkan manifestasi toksisitas pada Theophylline (Toksikologi Dasar & Keracunan Obat). :: • Mual dan muntah
-  • Tremor
-  • Takikardia dan aritmia
-  • Hipokalemia
-  • Kejang
-  • Hipertermia
-- [Initial Management Keracunan] Sebutkan hal-hal penting tentang Tujuan initial management pada Initial Management Keracunan. :: • Menyelamatkan nyawa
-  • Mencegah absorpsi toksin
-  • Mempercepat eliminasi toksin
-  • Memberikan antidot bila tersedia
-- [Initial Management Keracunan] Sebutkan anamnesis penting pada Initial Management Keracunan. :: • Jenis racun
-  • Dosis
-  • Waktu paparan
-  • Cara pajanan
-  • Riwayat penyakit
-  • Obat yang digunakan
-- [Antidot] Sebutkan tiga tipe antidot pada Dekontaminasi dan Antidot. :: • Chemical: bereaksi secara kimia dengan racun sehingga terbentuk senyawa yang tidak berbahaya; contoh yang diberikan adalah chelators untuk logam berat
-  • Mechanical: mencegah absorpsi; contoh activated charcoal
-  • Physiologic: menghasilkan efek fisiologis yang berlawanan; contoh atropin pada keracunan organofosfat
-- [Metabolisme] Sebutkan dua jenis reaksi utama pada Interaksi pada Distribusi, Metabolisme, dan Ekskresi. :: • Fase I: oksidasi, reduksi, atau hidrolisis
-  • Fase II: konjugasi dengan zat lain, misalnya glucuronidation
-- [Dekontaminasi Saluran Cerna] Apa catatan penting tentang Dekontaminasi Saluran Cerna? :: Penggunaan ipecac, gastric lavage, cathartics, maupun metode dekontaminasi lain dalam praktik klinis tidak boleh diasumsikan sebagai tindakan rutin untuk setiap keracunan; pemilihan tindakan bergantung indikasi, toksikan, waktu pajanan, risiko aspirasi, dan protokol klinis yang berlaku.
-- [Ekskresi] Apa poin high-yield (pearl) tentang Interaksi pada Distribusi, Metabolisme, dan Ekskresi? :: Interaksi farmakokinetik mengubah perjalanan/konsentrasi obat melalui ADME. Interaksi farmakodinamik mengubah efek obat di tingkat respons—dibagi menjadi sinergis dan antagonis.
+- [Antidotum] Apa antidotum untuk keracunan obat parasetamol itu? :: N-asetilsistein.
+- [Antidotum] Apa antidotum untuk keracunan insektisida golongan organofosfat? :: Atropin dan pralidoksim.
+- [Antidotum] Apa terapi keracunan trisiklik dengan QRS yang melebar? :: Natrium bikarbonat.
+- [Antidotum] Apa antidotum untuk keracunan obat beta blocker? :: Glukagon.
+- [Antidotum] Apa terapi keracunan penghambat kanal kalsium yang berat? :: Insulin dosis tinggi dengan glukosa.
+- [Antidotum] Apa antidotum untuk toksisitas digoksin yang berat? :: Antibodi Fab spesifik digoksin.
+- [Antidotum] Apa antidotum untuk keracunan metanol atau etilen glikol? :: Fomepizol atau etanol.
+- [Pola keracunan] Sebutkan gambaran klinis khas dari sindrom antikolinergik. :: Kulit kering, midriasis, delirium, retensi urine.
+- [Pola keracunan] Gejala apa yang khas pada keracunan obat salisilat? :: Tinitus dan hiperventilasi.
+- [Pola keracunan] Gejala apa khas pada keracunan alkohol jenis metanol? :: Gangguan penglihatan dan asidosis.
+- [Pola keracunan] Mengapa keracunan parasetamol awalnya tampak tanpa gejala? :: Kerusakan hati muncul tertunda.

@@ -94,6 +94,10 @@ Sirkulasi posterior:
 
 ![Lokalisasi Vaskular High-Yield](https://lh3.googleusercontent.com/d/1JcEvC6g8FQLHVdnFTyHdaOu34jGRzU5B)
 
+```visual
+{"jenis":"pasangan","judul":"Teritori pembuluh dan gejala","pasangan":[{"a":"Arteri serebri media","b":"Lengan dan wajah lebih lemah, afasia bila dominan"},{"a":"Arteri serebri anterior","b":"Tungkai lebih lemah"},{"a":"Arteri serebri posterior","b":"Gangguan lapang pandang"},{"a":"Sistem vertebrobasilar","b":"Diplopia, vertigo, ataksia"}]}
+```
+
 ## Imaging pada Stroke Iskemik Akut
 
 Tujuan imaging akut adalah menjawab beberapa pertanyaan:
@@ -125,6 +129,10 @@ Jika pasien memenuhi syarat untuk IV thrombolysis DAN thrombectomy, jangan menun
 
 ![Algoritme Akut Stroke Iskemik](https://lh3.googleusercontent.com/d/1zDMHSrmcoD_4bmpHHURxkMN4lKq0v8pV)
 
+```visual
+{"jenis":"alur","judul":"Jalur stroke akut","langkah":[{"t":"Kenali dan catat waktu terakhir normal","nada":"bad"},{"t":"ABC dan cek gula darah","d":"Singkirkan hipoglikemia","nada":"warn"},{"t":"CT kepala tanpa kontras","d":"Singkirkan perdarahan","nada":"bad"},{"t":"Trombolisis intravena bila memenuhi syarat","nada":"good"},{"t":"Nilai trombektomi untuk oklusi pembuluh besar","nada":"good"}]}
+```
+
 ## IV Thrombolysis — Update AHA/ASA 2026
 
 Pada pasien dewasa dengan acute ischemic stroke dan defisit DISABLING yang eligible, semakin cepat IV thrombolysis diberikan semakin baik outcome fungsional.
@@ -155,6 +163,9 @@ Setelah IV thrombolysis:
 - pertahankan tekanan darah <180/105 mmHg setidaknya selama 24 jam pertama.
 
 Jangan melakukan penurunan tekanan darah terlalu agresif tanpa indikasi. AHA/ASA 2026 tidak menganjurkan target SBP <140 mmHg secara intensif setelah IVT untuk memperbaiki outcome fungsional.
+
+> [!warning] Tekanan darah sebelum trombolisis
+> - Harus di bawah 185/110 sebelum diberikan dan dijaga di bawah 180/105 sesudahnya
 
 ## Wake-Up Stroke dan Extended Window IV Thrombolysis
 
@@ -347,44 +358,11 @@ Pola 10 — Minor Non-Disabling
 
 ## Flashcard {kartu}
 
-- [Imaging pada Stroke Iskemik Akut] Jelaskan Noncontrast CT kepala dalam konteks Imaging pada Stroke Iskemik Akut. :: Cepat dan terutama penting untuk menyingkirkan perdarahan.
-- [Imaging pada Stroke Iskemik Akut] Jelaskan CTA kepala/leher atau MRA dalam konteks Imaging pada Stroke Iskemik Akut. :: Menilai oklusi pembuluh besar dan anatomi vaskular.
-- [Imaging pada Stroke Iskemik Akut] Jelaskan CTP atau MR perfusion dalam konteks Imaging pada Stroke Iskemik Akut. :: Dapat membantu menilai core vs penumbra pada pasien terpilih.
-- [Imaging pada Stroke Iskemik Akut] Jelaskan MRI DWI–FLAIR mismatch dalam konteks Imaging pada Stroke Iskemik Akut. :: Dapat membantu seleksi pasien dengan wake-up stroke atau waktu onset tidak diketahui.
-- [IV Thrombolysis — Update AHA/ASA 2026] Apa yang dimaksud dengan Tenecteplase pada IV Thrombolysis — Update AHA/ASA 2026? :: 0,25 mg/kg IV bolus, maksimal 25 mg.
-- [IV Thrombolysis — Update AHA/ASA 2026] Apa yang dimaksud dengan Alteplase pada IV Thrombolysis — Update AHA/ASA 2026? :: 0,9 mg/kg, maksimal 90 mg; 10% sebagai bolus, sisanya infus selama 60 menit.
-- [Stroke Iskemik] Apa yang dimaksud dengan Stroke iskemik pada Stroke Iskemik? :: Oklusi arteri → hipoperfusi jaringan otak
-- [Stroke Iskemik] Apa yang dimaksud dengan NIHSS pada Stroke Iskemik? :: Alat utama penilaian derajat stroke akut
-- [Stroke Iskemik] Apa yang perlu diingat tentang MCA dominan pada Stroke Iskemik? :: Afasia + face/arm > leg weakness kontralateral
-- [Stroke Iskemik] Apa yang perlu diingat tentang MCA nondominan pada Stroke Iskemik? :: Neglect kontralateral
-- [Stroke Iskemik] Apa yang perlu diingat tentang ACA pada Stroke Iskemik? :: Leg > arm deficit
-- [Stroke Iskemik] Apa yang perlu diingat tentang PCA pada Stroke Iskemik? :: Hemianopia homonim kontralateral
-- [Stroke Iskemik] Apa jawaban atau kesimpulan untuk petunjuk berikut: Pure motor hemiparesis tanpa cortical signs pada Stroke Iskemik? :: Pikirkan lacunar stroke
-- [Stroke Iskemik] Apa jawaban atau kesimpulan untuk petunjuk berikut: Vertigo + diplopia + disartria + ataksia pada Stroke Iskemik? :: Pikirkan posterior circulation stroke
-- [Stroke Iskemik] Apa jawaban atau kesimpulan untuk petunjuk berikut: Defisit disabling yang eligible dalam ≤4,5 jam pada Stroke Iskemik? :: Reperfusi IV secepat mungkin
-- [Stroke Iskemik] Apa yang perlu diketahui tentang Alteplase pada Stroke Iskemik? :: 0,9 mg/kg, maksimum 90 mg; 10% bolus, sisanya infus 60 menit
-- [Stroke Iskemik] Apa yang perlu diingat tentang LVO yang eligible pada Stroke Iskemik? :: Evaluasi mechanical thrombectomy segera
-- [Stroke Iskemik] Apa yang perlu diketahui tentang AHA/ASA 2026 pada Stroke Iskemik? :: Tenecteplase 0,25 mg/kg maks 25 mg atau alteplase 0,9 mg/kg maks 90 mg
-- [Stroke Iskemik] Apa yang perlu diingat tentang LVO pada Stroke Iskemik? :: Mechanical thrombectomy; selected patients tetap eligible sampai 24 jam
-- [Lokalisasi Berdasarkan Teritori Vaskular] Sebutkan hal-hal penting tentang Stroke lakunar pada Lokalisasi Berdasarkan Teritori Vaskular (Stroke Iskemik). :: • Dapat menimbulkan pure motor hemiparesis atau sindrom lakunar lain
-  • Tidak terdapat cortical signs seperti afasia, neglect, atau hemianopia pada pure motor lacunar syndrome
-- [Lokalisasi Berdasarkan Teritori Vaskular] Sebutkan hal-hal penting tentang Sirkulasi posterior pada Lokalisasi Berdasarkan Teritori Vaskular (Stroke Iskemik). :: • Vertigo akut
-  • Diplopia
-  • Disartria
-  • Ataksia
-  • Crossed sensory findings
-  • Tanda saraf kranial atau batang otak
-  • Infark serebelum dapat menimbulkan muntah, vertigo, dismetria, dan ketidakmampuan duduk/berdiri stabil
-- [Reperfusi: Prinsip Besar] Sebutkan ada dua strategi utama pada Reperfusi: Prinsip Besar. :: • IV thrombolysis = fibrinolisis sistemik pada pasien yang memenuhi kriteria
-  • Endovascular thrombectomy (EVT) = pengambilan trombus secara mekanik pada LVO yang memenuhi kriteria
-- [IV Thrombolysis — Update AHA/ASA 2026] Sebutkan AHA/ASA 2026 mendukung dua agen utama pada IV Thrombolysis — Update AHA/ASA 2026. :: • Tenecteplase: 0,25 mg/kg IV bolus, maksimal 25 mg
-  • Alteplase: 0,9 mg/kg, maksimal 90 mg; 10% sebagai bolus, sisanya infus selama 60 menit
-- [Antiplatelet pada Stroke Iskemik] Sebutkan hal-hal penting tentang Update AHA/ASA 2026 pada Antiplatelet pada Stroke Iskemik. :: • Minor noncardioembolic AIS dengan NIHSS ≤3 atau high-risk TIA tertentu yang TIDAK menerima IVT dapat memperoleh short-term DAPT aspirin + clopidogrel
-  • Salah satu regimen yang direkomendasikan adalah 21 hari, kemudian dilanjutkan single antiplatelet therapy
-  • DAPT jangka panjang tidak diberikan rutin karena risiko perdarahan meningkat
-- [Glukosa, Suhu, dan Supportive Care] Sebutkan supportive care lain pada Glukosa, Suhu, dan Supportive Care. :: • Jaga airway, breathing, dan oxygenation
-  • Evaluasi demam dan penyebabnya
-  • Rawat pasien di stroke unit bila tersedia
-  • Lakukan pencegahan komplikasi imobilisasi
-  • Mulai rehabilitasi sesuai stabilitas klinis
-- [Wake-Up Stroke dan Extended Window IV Thrombolysis] Apa poin high-yield (pearl) tentang Wake-Up Stroke dan Extended Window IV Thrombolysis? :: Standard window 4,5 jam tetap harus diingat, tetapi late-window treatment kini lebih nuanced dan bergantung imaging serta kelayakan pasien.
+- [Akut] Pemeriksaan pencitraan apa pertama pada dugaan suatu stroke? :: CT kepala tanpa kontras.
+- [Akut] Apakah CT normal awal menyingkirkan suatu stroke iskemik? :: Tidak.
+- [Akut] Berapa jendela waktu trombolisis intravena yang standar itu? :: Sekitar 4,5 jam dari onset.
+- [Akut] Apa tindakan pada sumbatan pembuluh darah otak besar? :: Trombektomi mekanik.
+- [Akut] Gula darah mengapa harus diperiksa pada dugaan stroke? :: Hipoglikemia dapat menyerupai stroke.
+- [Pencegahan] Apa obat antiplatelet utama setelah suatu stroke iskemik? :: Aspirin atau klopidogrel.
+- [Pencegahan] Obat apa mencegah stroke pada pasien fibrilasi atrium? :: Antikoagulan.
+- [Pencegahan] Sebutkan singkatan pengenalan cepat gejala stroke di masyarakat. :: SeGeRa Ke RS (FAST).

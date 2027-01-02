@@ -108,6 +108,10 @@ Diagram mengarahkan pH → perubahan primer PaCO2/HCO3 → kompensasi yang sehar
 
 **Contoh**: pH 7,10, HCO3 12, PaCO2 40. Winter memprediksi 1,5×12 +8 =26 ±2. PaCO2 aktual 40 jauh lebih tinggi dari 24–28, sehingga selain asidosis metabolik ada ASIDOSIS RESPIRATORIK (kegagalan kompensasi/hipoventilasi). Ini gangguan campuran yang membutuhkan penilaian ventilasi.
 
+```visual
+{"jenis":"kalkulator","judul":"Rumus Winter","input":[{"k":"h","l":"HCO3","v":12,"u":"mEq/L"},{"k":"p","l":"PaCO2 terukur","v":40,"u":"mmHg"}],"langkah":[{"k":"e","l":"PaCO2 yang diharapkan","f":"1.5*h+8","u":"mmHg","tampil":"rentang plus minus 2"}],"hasil":{"l":"Tafsiran","f":"p > e+2 ? 'Ada asidosis respiratorik tambahan' : (p < e-2 ? 'Ada alkalosis respiratorik tambahan' : 'Kompensasi sesuai')","catatan":"Hanya untuk asidosis metabolik."},"contoh":[{"nama":"Kompensasi pas","nilai":{"h":12,"p":26}},{"nama":"Napas berlebihan","nilai":{"h":14,"p":18}}]}
+```
+
 ## Contoh AGD 1: Asidosis Respiratorik Akut dan Kronik
 
 **KASUS AKUT**: pria pascaobat sedatif, RR 8, pH 7,25, PaCO2 60 mmHg, HCO3 26 mmol/L. pH rendah → acidemia; PaCO2 tinggi → asidosis respiratorik. PaCO2 naik dari 40 ke 60 (Δ20), HCO3 harapan akut ≈24+2=26. Sesuai proses AKUT. Etiologi potensial hipoventilasi obat, perlu evaluasi airway/ventilasi dan antidot pada indikasi.
@@ -175,6 +179,10 @@ Memasang alat beraliran tinggi tidak otomatis mengatasi obstruksi airway, pneumo
 Diagram membandingkan perangkat oksigen konvensional, HFNC, CPAP dan NIV. Kanula/Venturi terutama menambah FiO2, HFNC menambah flow dan oksigenasi terarah, CPAP memberi tekanan kontinu, sedangkan bilevel NIV menambah dukungan inspirasi untuk menurunkan kerja napas serta membantu membuang CO2.
 
 Di dasar gambar tercantum target BTS 94–98% pada pasien akut umum dan 88–92% pada risiko hiperkapnia; sesuaikan penyebab seperti asma atau sepsis, status perfusi serta hasil gas darah.
+
+```visual
+{"jenis":"alur","judul":"Tangga oksigen","langkah":[{"t":"Kanula hidung","nada":"good"},{"t":"Masker Venturi bila perlu FiO2 terukur","nada":"info"},{"t":"Masker reservoir pada hipoksemia berat","nada":"warn"},{"t":"HFNC atau NIV sesuai indikasi","nada":"warn"},{"t":"Intubasi bila gagal atau jalan napas terancam","nada":"bad"}]}
+```
 
 ## NIV Bilevel vs CPAP: Fisiologi dan Indikasi
 
@@ -318,6 +326,10 @@ Keterampilan operator, pasien obesitas, lokasi pemeriksaan serta kualitas alat m
 - **Jebakan**: Tipe i hipoksemik — P/F rendah tidak otomatis ARDS; Tipe ii hiperkapnik — SpO2 normal tidak menyingkirkan hipoventilasi.
 - **Monitoring**: Tipe i hipoksemik — SpO2, RR, P/F, effort, hemodinamik; Tipe ii hiperkapnik — pH, PaCO2, RR, GCS, airway, hemodinamik.
 
+```visual
+{"jenis":"banding","judul":"Gagal napas tipe I dan II","panel":[{"judul":"Tipe I","nilai":["PaO2 rendah, PaCO2 normal atau rendah","Ketidakcocokan V/Q atau shunt","Pneumonia, edema, ARDS"],"sub":"hipoksemik","nada":"warn"},{"judul":"Tipe II","nilai":["PaCO2 tinggi","Ventilasi alveolar kurang","PPOK berat, opioid, kelemahan otot"],"sub":"hiperkapnik","nada":"bad"}],"baris":["Gas darah","Mekanisme","Contoh"]}
+```
+
 ## Tabel Mini: Parameter ABG dan Interpretasi
 
 - **pH**: Nilai / rumus — 7,35–7,45; MAKNA — asidemia vs alkalemia, bukan identifikasi penyebab tunggal.
@@ -442,29 +454,11 @@ G. Contoh SBAR: Situation 'Pria 67 tahun AECOPD, pH turun ke 7,19 setelah NIV'; 
 
 ## Flashcard {kartu}
 
-- Apa yang dimaksud dengan KESELAMATAN pada Kegawatdaruratan Respirasi (Gagal Napas)? :: Tindakan advanced airway, ventilasi bag-mask, intubasi, NIV dan ventilator invasif harus dikerjakan petugas terlatih sesuai protokol. Keterlambatan eskalasi dalam gagal napas progresif dapat berbahaya. Kasus dan angka laboratorium dalam bab ini adalah simulasi pendidikan.
-- [Etiologi Gagal Napas: Pulmonal dan Ekstrapulmonal] Jelaskan PENYAKIT PARU / PLEURA dalam konteks Etiologi Gagal Napas: Pulmonal dan Ekstrapulmonal. :: Pneumonia komunitas/nosokomial, ARDS, edema paru kardiogenik, eksaserbasi asma atau PPOK, pneumotoraks tension, efusi pleura masif, emboli paru, aspirasi dan perdarahan alveolar. Kebanyakan menimbulkan gangguan oksigenasi, tetapi obstruksi berat juga dapat memicu hipoventilasi dan retensi CO2.
-- [Etiologi Gagal Napas: Pulmonal dan Ekstrapulmonal] Jelaskan FAKTOR JALAN NAPAS ATAS dalam konteks Etiologi Gagal Napas: Pulmonal dan Ekstrapulmonal. :: Anafilaksis/edema laring, epiglotitis, benda asing, massa/obstruksi, gangguan kesadaran, muntah dan aspirasi. Pada konteks ini, menjaga patensi jalan napas bisa lebih penting daripada memilih alat oksigen berteknologi tinggi.
-- [Abcde: Evaluasi Sekaligus Terapi dan Reassessment] Jelaskan A — AIRWAY dalam konteks Abcde: Evaluasi Sekaligus Terapi dan Reassessment. :: Pastikan respons, kemampuan bicara dan patensi; dengar stridor/gurgling, nilai sekret/muntah, trauma dan ancaman aspirasi. Minta bantuan airway secara dini pada obstruksi atau penurunan kesadaran.
-- [Abcde: Evaluasi Sekaligus Terapi dan Reassessment] Jelaskan C — CIRCULATION dalam konteks Abcde: Evaluasi Sekaligus Terapi dan Reassessment. :: HR, BP, capillary refill/perfusi, EKG, akses IV serta tanda syok/PE/edema jantung/tension. Resusitasi cairan atau vasopresor tidak otomatis sama bagi semua etiologi.
-- [Abcde: Evaluasi Sekaligus Terapi dan Reassessment] Jelaskan E — EXPOSURE dalam konteks Abcde: Evaluasi Sekaligus Terapi dan Reassessment. :: Suhu, ruam anafilaksis, trauma, tanda DVT, toksin/obat, edema, infeksi serta pemeriksaan menyeluruh sambil mencegah hipotermia.
-- [Abcde: Evaluasi Sekaligus Terapi dan Reassessment] Jelaskan Prinsip Resuscitation Council UK dalam konteks Abcde: Evaluasi Sekaligus Terapi dan Reassessment. :: Lakukan intervensi untuk masalah yang mengancam nyawa sebelum pindah langkah, nilai ulang sesudah tindakan, panggil bantuan, manfaatkan tim paralel dan komunikasikan SBAR.
-- [Contoh AGD 1: Asidosis Respiratorik Akut dan Kronik] Apa yang dimaksud dengan KASUS AKUT pada Contoh AGD 1: Asidosis Respiratorik Akut dan Kronik? :: Pria pascaobat sedatif, RR 8, pH 7,25, PaCO2 60 mmHg, HCO3 26 mmol/L. pH rendah → acidemia; PaCO2 tinggi → asidosis respiratorik. PaCO2 naik dari 40 ke 60 (Δ20), HCO3 harapan akut ≈24+2=26. Sesuai proses AKUT. Etiologi potensial hipoventilasi obat, perlu evaluasi airway/ventilasi dan antidot pada indikasi.
-- [Contoh AGD 1: Asidosis Respiratorik Akut dan Kronik] Apa yang dimaksud dengan KASUS AKUT-ON-KRONIK pada Contoh AGD 1: Asidosis Respiratorik Akut dan Kronik? :: Pasien COPD kronik diketahui PaCO2 60 dan HCO3 32, sekarang pH 7,22, PaCO2 85, HCO3 34 saat infeksi. pH menurun dengan kenaikan CO2 yang tidak sepenuhnya dikompensasi → acute-on-chronic respiratory acidosis. Nilai perubahan dan kondisi klinis membantu memilih NIV atau intubasi.
-- [Contoh AGD 2: Asidosis Metabolik, Kompensasi dan Gangguan Campuran] Jelaskan KASUS B dalam konteks Contoh AGD 2: Asidosis Metabolik, Kompensasi dan Gangguan Campuran. :: Pasien syok dengan HCO3 12 dan PaCO2 40. Winter memprediksi 24–28, aktual 40 → TAMBAHAN asidosis respiratorik. Ini sangat mengkhawatirkan karena pasien seharusnya hiperventilasi untuk mengimbangi metabolik.
-- [Contoh AGD 2: Asidosis Metabolik, Kompensasi dan Gangguan Campuran] Jelaskan KASUS D dalam konteks Contoh AGD 2: Asidosis Metabolik, Kompensasi dan Gangguan Campuran. :: Pasien serangan panik, pH 7,52, PaCO2 26, HCO3 21. Alkalemia dengan PaCO2 rendah dan penurunan HCO3 ringan dapat mencerminkan alkalosis respiratorik akut; namun diagnosis panik adalah eksklusi setelah menilai emboli paru, sepsis, hipoksemia dan penyebab organik.
-- [Contoh AGD 2: Asidosis Metabolik, Kompensasi dan Gangguan Campuran] Jelaskan Pesan ujian dalam konteks Contoh AGD 2: Asidosis Metabolik, Kompensasi dan Gangguan Campuran. :: Kenaikan PaCO2 sama belum tentu mempunyai dampak pH sama, karena ginjal dapat mengkompensasi pada penyakit kronik. P/F memerlukan FiO2 dalam desimal, tidak bisa dihitung dari SpO2. Seluruh angka simulasi.
-- [Menilai Kegagalan Oksigenasi dari Mekanismenya] Apa yang dimaksud dengan SHUNT pada Menilai Kegagalan Oksigenasi dari Mekanismenya? :: Perfusi melewati alveoli tidak teraerasi (konsolidasi/kolaps/edema alveolar) sehingga respons terhadap oksigen tambahan dapat terbatas; PEEP dan rekrutmen terarah dapat membantu pada kondisi tertentu.
-- [Menilai Kegagalan Oksigenasi dari Mekanismenya] Jelaskan HIPO VENTILASI ALVEOLAR MURNI dalam konteks Menilai Kegagalan Oksigenasi dari Mekanismenya. :: Obat depresan napas, neuromuskular, dinding dada; menurunkan PaO2 bersamaan peningkatan PaCO2, tetapi terapi penyebab dan ventilasi sangat penting.
-- [ROX Index dan Pemantauan Pasien HFNC] Jelaskan Pemantauan serial HFNC dalam konteks ROX Index dan Pemantauan Pasien HFNC. :: RR, effort, hemodinamik, SpO2, FiO2 yang dibutuhkan, PaO2/PaCO2 bila indikasi, status mental dan penyebab. Bila pasien memburuk meski FiO2/aliran meningkat, segera diskusikan airway; eskalasi terlalu terlambat berhubungan dengan risiko.
-- [Tatalaksana Spesifik Penyebab 1: Asma, PPOK, Pneumonia / Sepsis] Jelaskan AECOPD dalam konteks Tatalaksana Spesifik Penyebab 1: Asma, PPOK, Pneumonia / Sepsis. :: Target SpO2 sering 88–92%, bronkodilator, steroid, antibiotik pada indikasi, AGD dan bilevel NIV jika asidosis hiperkapnik. Bila NIV gagal, eskalasi cepat. Pertimbangkan diagnosis alternatif seperti pneumotoraks, PE atau edema paru.
-- [Tatalaksana Spesifik Penyebab 2: Tension, Edema, PE, Ards] Apa yang dimaksud dengan TENSION PNEUMOTHORAX pada Tatalaksana Spesifik Penyebab 2: Tension, Edema, PE, Ards? :: Sesak mendadak, suara napas unilateral berkurang, perfusi buruk/syok. Pada pasien unstable, dekompresi emergensi oleh klinisi terlatih SEBELUM foto toraks, lalu drain definitif (bab Pneumotoraks). Oksigen atau NIV saja tidak memperbaiki mekanisme satu arah; tekanan positif dapat memperburuk tension.
-- [Tatalaksana Spesifik Penyebab 2: Tension, Edema, PE, Ards] Apa yang dimaksud dengan PULMONARY EMBOLISM pada Tatalaksana Spesifik Penyebab 2: Tension, Edema, PE, Ards? :: Sesak mendadak, nyeri pleuritik, takikardia, DVT risk; gunakan skor probabilitas dan pemeriksaan sesuai stabilitas. Bila PE masif dengan syok, resusitasi dan strategi reperfusi ditentukan tim emergensi; CT tidak menunda penyelamatan jika pasien terlalu tidak stabil untuk dipindah.
-- [Tabel Perbandingan Tipe I vs Tipe II dan Alat] Apa yang dimaksud dengan Masalah utama pada Tabel Perbandingan Tipe I vs Tipe II dan Alat? :: Tipe i hipoksemik — Gagal oksigenasi (low PaO2); Tipe ii hiperkapnik — Gagal ventilasi alveolar (PaCO2 tinggi).
-- [Tabel Perbandingan Tipe I vs Tipe II dan Alat] Pada Tabel Perbandingan Tipe I vs Tipe II dan Alat, apa mekanismenya? :: Tipe i hipoksemik — V/Q mismatch, shunt, gangguan difusi; Tipe ii hiperkapnik — Depresan napas, obstruksi berat, neuromuskular, dinding dada.
-- [Tabel Perbandingan Tipe I vs Tipe II dan Alat] Apa yang dimaksud dengan Monitoring pada Tabel Perbandingan Tipe I vs Tipe II dan Alat? :: Tipe i hipoksemik — SpO2, RR, P/F, effort, hemodinamik; Tipe ii hiperkapnik — pH, PaCO2, RR, GCS, airway, hemodinamik.
-- [Tabel Mini: Parameter ABG dan Interpretasi] Apa yang dimaksud dengan pH pada Tabel Mini: Parameter ABG dan Interpretasi? :: Nilai / rumus — 7,35–7,45; MAKNA — asidemia vs alkalemia, bukan identifikasi penyebab tunggal.
-- [Tabel Mini: Parameter ABG dan Interpretasi] Apa yang dimaksud dengan HCO3 pada Tabel Mini: Parameter ABG dan Interpretasi? :: Nilai / rumus — sekitar 22–26 mmol/L; MAKNA — proses metabolik/kompensasi renal.
-- [Tabel Mini: Parameter ABG dan Interpretasi] Apa yang dimaksud dengan P/F pada Tabel Mini: Parameter ABG dan Interpretasi? :: Nilai / rumus — PaO2 ÷ FiO2 desimal; MAKNA — keparahan gangguan oksigenasi; bukan diagnosis etiologi.
-- [Tabel Mini: Parameter ABG dan Interpretasi] Apa yang dimaksud dengan Winter pada Tabel Mini: Parameter ABG dan Interpretasi? :: Nilai / rumus — 1,5 × HCO3 +8 ±2; MAKNA — kompensasi asidosis metabolik.
-- [Tabel Mini: Parameter ABG dan Interpretasi] Apa yang dimaksud dengan ROX pada Tabel Mini: Parameter ABG dan Interpretasi? :: Nilai / rumus — (SpO2/FiO2) ÷ RR; MAKNA — dukungan pemantauan HFNC, bukan cutoff absolut.
+- [Gagal napas] Berapa batas PaO2 pada gagal napas tipe hipoksemik? :: Kurang dari 60 mmHg.
+- [Gagal napas] Berapa batas PaCO2 pada gagal napas tipe hiperkapnik? :: Lebih dari 50 mmHg.
+- [Gagal napas] Apa beda masalah oksigenasi dengan masalah ventilasi itu? :: Ventilasi dinilai dari PaCO2.
+- [Penanganan] Sebutkan urutan pendekatan awal pada kegawatan pernapasan pasien. :: ABCDE sambil terapi dan reevaluasi.
+- [Penanganan] Apakah tanda bahaya boleh menunggu hasil gas darah? :: Tidak boleh.
+- [Penanganan] Alat oksigen apa memberi konsentrasi yang paling terkontrol? :: Venturi mask.
+- [Penanganan] Apa risiko pemberian oksigen berlebihan pada pasien hiperkapnik? :: Retensi CO2 bertambah.
+- [Penanganan] Kapan ventilasi noninvasif tidak boleh dipakai pasien tersebut? :: Kesadaran turun berat atau tak mampu lindungi jalan napas.

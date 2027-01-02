@@ -388,6 +388,21 @@ Jika alveoli mulai memotong wall → respiratory bronchiole.
 
 Jika hampir seluruh wall = alveolar openings → alveolar duct.
 
+## Tambahan: Hal yang Sering Ditanyakan
+
+- **Neuron reseptor olfaktori** adalah neuron **bipolar**; sekret **kelenjar Bowman** melarutkan odorant.
+- Di permukaan alveolus terdapat lapisan cairan dengan **surfaktan** di atasnya. Urutan difusi: surfaktan → pneumosit I → lamina basal yang menyatu → endotel kapiler.
+- Makrofag alveolar dibersihkan lewat eskalator mukosilia atau limfe. Makrofag berisi **hemosiderin** (*heart failure cells*) muncul pada kongesti paru karena gagal jantung kiri.
+- **Pneumotoraks**: tekanan negatif rongga pleura hilang → paru kolaps. **Efusi pleura**: cairan berlebih di rongga pleura.
+
+```visual
+{"jenis":"zona","judul":"Perubahan dari trakea ke alveolus","zona":[{"t":"Trakea dan bronkus","butir":["Epitel bertingkat bersilia, goblet, tulang rawan"],"sub":"konduksi","bobot":3,"nada":"info"},{"t":"Bronkiolus","butir":["Otot polos menonjol, sel klub"],"sub":"tanpa tulang rawan","bobot":2,"nada":"warn"},{"t":"Alveolus","butir":["Epitel gepeng tipis"],"sub":"pertukaran gas","bobot":2,"nada":"good"}]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Sel alveolus","pasangan":[{"a":"Pneumosit tipe I","b":"Menutupi sebagian besar permukaan untuk difusi"},{"a":"Pneumosit tipe II","b":"Membuat surfaktan dan dapat meregenerasi"},{"a":"Makrofag alveolar","b":"Membersihkan debu dan kuman"}]}
+```
+
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
 - respiratory epithelium;
@@ -432,64 +447,19 @@ Alveolus:
 
 ## Flashcard {kartu}
 
-- [Respiratory Epithelium] Jelaskan ciliated columnar cells dalam konteks Respiratory Epithelium (Histologi Sistem Respirasi). :: Menggerakkan mucus menuju pharynx
-- [Respiratory Epithelium] Apa yang dimaksud dengan basal cells pada Respiratory Epithelium (Histologi Sistem Respirasi)? :: Stem/progenitor cells yang menempel basal lamina
-- [Respiratory Epithelium] Apa yang dimaksud dengan brush cells pada Respiratory Epithelium (Histologi Sistem Respirasi)? :: Memiliki microvilli dan berhubungan dengan sensory innervation
-- [Respiratory Epithelium] Jelaskan small granule/Kulchitsky cells dalam konteks Respiratory Epithelium (Histologi Sistem Respirasi). :: Neuroendocrine cells yang berada dekat basal lamina.
-- [Histologic Progression yang Harus Dihafal] Apa yang dimaksud dengan Trachea pada Histologic Progression yang Harus Dihafal? :: Respiratory epithelium + glands + C-shaped cartilage.
-- [Histologic Progression yang Harus Dihafal] Apa yang dimaksud dengan Intrapulmonary bronchus pada Histologic Progression yang Harus Dihafal? :: Respiratory epithelium + glands + cartilage plates + smooth muscle.
-- [Histologic Progression yang Harus Dihafal] Apa yang dimaksud dengan Bronchiole pada Histologic Progression yang Harus Dihafal? :: Simple columnar/cuboidal epithelium + smooth muscle + no cartilage + no glands.
-- [Histologic Progression yang Harus Dihafal] Apa yang dimaksud dengan Terminal bronchiole pada Histologic Progression yang Harus Dihafal? :: Simple cuboidal + club cells + no alveoli in wall.
-- [Histologic Progression yang Harus Dihafal] Apa yang dimaksud dengan Respiratory bronchiole pada Histologic Progression yang Harus Dihafal? :: Bronchiolar wall interrupted by alveoli.
-- [Histologic Progression yang Harus Dihafal] Apa yang dimaksud dengan Alveolar duct pada Histologic Progression yang Harus Dihafal? :: Wall almost entirely alveolar openings.
-- [Histologic Progression yang Harus Dihafal] Apa yang dimaksud dengan Alveoli pada Histologic Progression yang Harus Dihafal? :: Type I + type II pneumocytes + capillaries + thin septa.
-- [Histologi Sistem Respirasi] Apa yang dimaksud dengan Respiratory epithelium pada Histologi Sistem Respirasi? :: Pseudostratified ciliated columnar + goblet cells
-- [Histologi Sistem Respirasi] Apa yang dimaksud dengan Trachea pada Histologi Sistem Respirasi? :: C-shaped hyaline cartilage + submucosal glands
-- [Histologi Sistem Respirasi] Apa yang dimaksud dengan Bronchus pada Histologi Sistem Respirasi? :: Cartilage plates + glands
-- [Histologi Sistem Respirasi] Apa yang dimaksud dengan Bronchiole pada Histologi Sistem Respirasi? :: No cartilage + no glands + smooth muscle
-- [Histologi Sistem Respirasi] Apa yang dimaksud dengan Terminal bronchiole pada Histologi Sistem Respirasi? :: No alveoli in wall
-- [Histologi Sistem Respirasi] Apa yang dimaksud dengan Respiratory bronchiole pada Histologi Sistem Respirasi? :: Alveoli interrupt wall
-- [Histologi Sistem Respirasi] Apa yang dimaksud dengan Club cells pada Histologi Sistem Respirasi? :: Bronchiolar secretory/protective cells
-- [Histologi Sistem Respirasi] Apa yang dimaksud dengan type I pneumocyte pada Histologi Sistem Respirasi? :: Thin gas-exchange cell
-- [Histologi Sistem Respirasi] Apa yang dimaksud dengan type II pneumocyte pada Histologi Sistem Respirasi? :: Surfactant + regeneration
-- [Histologi Sistem Respirasi] Apa yang dimaksud dengan macrophage pada Histologi Sistem Respirasi? :: Phagocytosis
-- [Histologi Sistem Respirasi] Apa yang dimaksud dengan Blood-air barrier pada Histologi Sistem Respirasi? :: Type I pneumocyte + fused basal laminae + capillary endothelium
-- [Histologi Sistem Respirasi] Apa yang perlu diketahui tentang Progression distal pada Histologi Sistem Respirasi? :: Epithelium ↓ height, goblet ↓, glands disappear, cartilage disappears, alveoli appear
-- [Peta Besar Sistem Respirasi] Sebutkan prinsip progresi distal yang sangat high-yield pada Histologi Sistem Respirasi. :: • Epitel makin rendah
-  • Goblet cells dan glands makin berkurang lalu hilang
-  • Cartilage makin berkurang lalu hilang
-  • Smooth muscle relatif tetap penting sampai bronchioles
-  • Alveoli mulai muncul pada respiratory bronchiole
-- [Cavum Nasi: Vestibulum, Respiratory Region, dan Olfactory Region] Sebutkan sel olfactory epithelium pada Cavum Nasi: Vestibulum, Respiratory Region, dan Olfactory Region (Histologi Sistem Respirasi). :: • Olfactory receptor neurons
-  • Sustentacular/supporting cells
-  • Basal cells
-- [Bronchus Extrapulmonalis dan Intrapulmonalis] Sebutkan ciri intrapulmonary bronchus pada Bronchus Extrapulmonalis dan Intrapulmonalis. :: • Respiratory epithelium
-  • Continuous/circular smooth muscle layer di bawah mucosa
-  • Seromucous glands
-  • Cartilage berbentuk irregular plates, bukan C-shaped rings
-  • Pulmonary parenchyma/alveoli mengelilingi airway
-- [Perubahan Sepanjang Bronchial Tree] Sebutkan hal-hal penting tentang Semakin distal pada Perubahan Sepanjang Bronchial Tree (Histologi Sistem Respirasi). :: • Tinggi epitel menurun dari pseudostratified columnar menuju simple columnar/cuboidal
-  • Goblet cells berkurang
-  • Glands berkurang lalu hilang
-  • Cartilage plates mengecil lalu hilang
-  • Smooth muscle menjadi komponen dinding yang relatif menonjol
-- [Blood-Air Barrier] Sebutkan komponen dari udara ke darah pada Blood-Air Barrier (Histologi Sistem Respirasi). :: • Thin cytoplasm type I pneumocyte
-  • Fused/closely apposed basal laminae alveolar epithelium dan capillary endothelium
-  • Thin cytoplasm continuous capillary endothelial cell
-- [Strategi Identifikasi Preparat Respirasi] Sebutkan urutan atau langkah pada Strategi Identifikasi Preparat Respirasi? :: • Cari lumen airway atau alveolar spaces
-  • Tentukan tipe epitel
-  • Cari cartilage
-  • Cari submucosal glands
-  • Nilai smooth muscle
-  • Lihat apakah alveoli membuka langsung ke dinding
-  • Gunakan surrounding tissue sebagai context
-- [Respiratory Epithelium] Apa clue praktikum untuk Respiratory Epithelium (Histologi Sistem Respirasi)? :: Jika terlihat pseudostratified ciliated epithelium + goblet cells, pikirkan respiratory epithelium, tetapi gunakan struktur dinding untuk menentukan apakah preparat tersebut trachea atau bronchus.
-- [Cavum Nasi: Vestibulum, Respiratory Region, dan Olfactory Region] Apa poin high-yield (pearl) tentang Cavum Nasi: Vestibulum, Respiratory Region, dan Olfactory Region? :: Respiratory epithelium punya goblet cells; olfactory epithelium tidak, tetapi memiliki Bowman's glands dan olfactory nerve bundles.
-- [Pharynx] Apa clue praktikum untuk Pharynx (Histologi Sistem Respirasi)? :: Perubahan epitel mengikuti functional stress. Area dengan airflow dominan cenderung respiratory epithelium; area yang juga dilewati makanan cenderung stratified squamous.
-- [Larynx] Apa poin high-yield (pearl) tentang Larynx (Histologi Sistem Respirasi)? :: True vocal fold = stratified squamous + vocal ligament + skeletal muscle; false vocal fold = respiratory epithelium + glands.
-- [Tracheal Submucosa, Cartilage, dan Trachealis] Apa clue praktikum untuk Tracheal Submucosa, Cartilage, dan Trachealis? :: Kombinasi pseudostratified ciliated epithelium + abundant submucosal glands + large C-shaped hyaline cartilage merupakan pola klasik trachea.
-- [Bronchus Extrapulmonalis dan Intrapulmonalis] Apa poin high-yield (pearl) tentang Bronchus Extrapulmonalis dan Intrapulmonalis? :: Bronchus memiliki cartilage + glands; bronchiole tidak.
-- [Bronchioles] Apa clue praktikum untuk Bronchioles (Histologi Sistem Respirasi)? :: Airway kecil + no cartilage + no glands + prominent smooth muscle = bronchiole.
-- [Terminal Bronchiole] Apa jebakan yang sering muncul pada soal tentang Terminal Bronchiole (Histologi Sistem Respirasi)? :: Bila alveoli sudah muncul dari dinding airway, struktur tersebut bukan lagi terminal bronchiole.
-- [Respiratory Bronchiole] Apa poin high-yield (pearl) tentang Respiratory Bronchiole (Histologi Sistem Respirasi)? :: Terminal bronchiole = no alveoli in wall; respiratory bronchiole = alveoli begin interrupting wall.
-- [Alveolar Duct dan Alveolar Sac] Apa clue praktikum untuk Alveolar Duct dan Alveolar Sac? :: Jika dinding airway hampir seluruhnya terdiri atas alveoli dan tidak ada lagi continuous bronchiolar epithelium, pikirkan alveolar duct.
+- [Saluran konduksi] Apa jenis epitel respiratorik yang khas itu? :: Pseudostratified silindris bersilia dengan sel goblet.
+- [Saluran konduksi] Apa dua ciri epitel olfaktorius pembeda utamanya? :: Tanpa sel goblet; ada kelenjar Bowman.
+- [Saluran konduksi] Epitel apa yang melapisi pita suara asli? :: Skuamosa berlapis tidak berkeratin.
+- [Saluran konduksi] Jenis tulang rawan apa di dalam epiglotis? :: Kartilago elastik.
+- [Saluran konduksi] Bagaimana bentuk tulang rawan pada dinding trakea? :: Cincin hialin berbentuk huruf C.
+- [Saluran konduksi] Apa beda tulang rawan bronkus intrapulmonal dengan trakea? :: Berbentuk lempeng tidak teratur, bukan cincin C.
+- [Bronkiolus] Apa dua struktur yang hilang pada bronkiolus? :: Kartilago dan kelenjar submukosa.
+- [Bronkiolus] Apa fungsi penting sel club di bronkiolus? :: Sekresi protektif, detoksifikasi, progenitor epitel.
+- [Bronkiolus] Bagian mana ujung paling distal zona konduksi? :: Bronkiolus terminalis.
+- [Bronkiolus] Apa pembeda utama bronkiolus respiratorius dari terminalis? :: Dindingnya sudah diselingi alveoli.
+- [Alveolus] Apa fungsi pneumosit tipe I pada alveolus? :: Permukaan sangat tipis untuk difusi gas.
+- [Alveolus] Apa fungsi pneumosit tipe II pada alveolus? :: Menghasilkan surfaktan dan meregenerasi epitel.
+- [Alveolus] Organel apa tempat penyimpanan surfaktan paru itu? :: Badan lamelar.
+- [Alveolus] Sebutkan komponen sawar darah-udara pada alveolus! :: Pneumosit I, lamina basal menyatu, endotel kapiler.
+- [Alveolus] Apa yang dimaksud dengan sel debu paru? :: Makrofag alveolar berisi partikel karbon.
+- [Alveolus] Apa fungsi pori Kohn pada dinding alveolus? :: Menghubungkan alveoli berdekatan (ventilasi kolateral).

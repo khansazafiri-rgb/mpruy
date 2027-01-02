@@ -19,6 +19,10 @@ Bakteri yang sering terkait AOM meliputi Streptococcus pneumoniae, non-typeable 
 
 ![Ilustrasi pendukung: Anatomi Klinis & Patogenesis](https://lh3.googleusercontent.com/d/1XqdUzmCyftnNvmOQv3-ZTlL8VUuNUqOO)
 
+```visual
+{"jenis":"tahap","judul":"Stadium otitis media akut","tahap":[{"label":"1","judul":"Oklusi tuba","butir":["Membran retraksi"],"nada":"neu"},{"label":"2","judul":"Hiperemis","butir":["Membran merah"],"nada":"info"},{"label":"3","judul":"Supurasi","butir":["Menonjol, nyeri dan demam hebat"],"nada":"warn"},{"label":"4","judul":"Perforasi","butir":["Sekret keluar, nyeri berkurang"],"nada":"bad"},{"label":"5","judul":"Resolusi","butir":[],"nada":"good"}]}
+```
+
 ## Acute Otitis Media — Definisi & Diagnosis
 
 Acute otitis media (AOM) adalah infeksi/inflamasi akut telinga tengah yang disertai middle-ear effusion dan tanda inflamasi akut. Diagnosis AOM tidak boleh hanya berdasarkan keluhan nyeri telinga atau membran timpani yang tampak merah.
@@ -133,6 +137,10 @@ Antibiotik sistemik tidak otomatis diperlukan pada setiap CSOM; pertimbangkan bi
 
 Persistent perforation, gangguan pendengaran signifikan, recurrent discharge, atau kecurigaan cholesteatoma membutuhkan evaluasi THT untuk kemungkinan tindakan seperti tympanoplasty atau mastoid surgery.
 
+```visual
+{"jenis":"banding","judul":"AOM, OME, atau OMSK","panel":[{"judul":"AOM","nilai":["Nyeri dan demam akut","Menonjol, merah"],"nada":"warn"},{"judul":"OME","nilai":["Kurang dengar tanpa infeksi akut","Utuh, ada cairan"],"nada":"info"},{"judul":"OMSK","nilai":["Sekret lebih dari beberapa minggu","Perforasi"],"nada":"bad"}],"baris":["Gejala","Membran timpani"]}
+```
+
 ## Cholesteatoma
 
 Cholesteatoma adalah akumulasi epitel skuamosa berkeratin dan debris keratin di telinga tengah atau mastoid. Lesi ini bukan tumor ganas, tetapi bersifat expansile dan dapat mengerosi tulang di sekitarnya.
@@ -151,6 +159,9 @@ Clue CBT:
 ![Ilustrasi pendukung: Cholesteatoma](https://lh3.googleusercontent.com/d/14n5FsbLjB9JIXsYvypTwHC3z3tlUv8-y)
 
 Cholesteatoma dapat mengerosi ossicles, labyrinth, facial nerve canal, tegmen, dan struktur mastoid. Karena itu terapi definitif pada sebagian besar kasus adalah pembedahan untuk eradikasi penyakit dan pencegahan komplikasi. CT temporal bone dapat membantu menilai anatomi dan luas erosi; diffusion-weighted MRI berguna pada situasi tertentu, termasuk evaluasi residual/recurrent disease.
+
+> [!warning] Kolesteatoma
+> - Sekret berbau dengan perforasi atik atau marginal: tipe berbahaya, perlu operasi
 
 ## Komplikasi Otitis Media
 
@@ -243,60 +254,12 @@ Remaja dengan otorrhea unilateral berbau kronik dan gangguan pendengaran menunju
 
 ## Flashcard {kartu}
 
-- [Acute Otitis Media — Definisi & Diagnosis] Apa yang dimaksud dengan CBT trap pada Acute Otitis Media — Definisi & Diagnosis? :: Membran timpani merah saja tidak cukup untuk AOM. Eritema dapat terjadi karena demam, menangis, atau infeksi virus tanpa middle-ear effusion.
-- [Otitis Media Akut & Kronik] Apa yang dimaksud dengan AOM pada Otitis Media Akut & Kronik? :: Middle-ear effusion + acute inflammation
-- [Otitis Media Akut & Kronik] Apa yang dimaksud dengan Bulging tympanic membrane pada Otitis Media Akut & Kronik? :: Temuan otoskopi paling kuat untuk AOM
-- [Otitis Media Akut & Kronik] Apa yang dimaksud dengan Amoxicillin pada Otitis Media Akut & Kronik? :: Lini pertama umum; amoxicillin-clavulanate bila amoxicillin dalam 30 hari terakhir, purulent conjunctivitis, atau recurrent AOM yang tidak respons
-- [Otitis Media Akut & Kronik] Apa yang dimaksud dengan OME pada Otitis Media Akut & Kronik? :: Middle-ear fluid tanpa acute infection
-- [Otitis Media Akut & Kronik] Apa yang perlu diingat tentang OME non-at-risk pada Otitis Media Akut & Kronik? :: Watchful waiting ±3 bulan; jangan rutin beri antibiotik, steroid, antihistamin, atau dekongestan
-- [Otitis Media Akut & Kronik] Apa yang perlu diingat tentang OME ≥3 bulan pada Otitis Media Akut & Kronik? :: Hearing evaluation
-- [Otitis Media Akut & Kronik] Apa jawaban atau kesimpulan untuk petunjuk berikut: Recurrent AOM tanpa effusion saat assessment pada Otitis Media Akut & Kronik? :: Jangan langsung pasang tympanostomy tube
-- [Otitis Media Akut & Kronik] Apa yang dimaksud dengan CSOM pada Otitis Media Akut & Kronik? :: Chronic/recurrent otorrhea melalui perforasi TM + hearing loss; topical therapy dan aural toilet merupakan dasar terapi
-- [Otitis Media Akut & Kronik] Apa jawaban atau kesimpulan untuk petunjuk berikut: Chronic foul-smelling otorrhea + retraction pocket/keratin debris pada Otitis Media Akut & Kronik? :: Curiga cholesteatoma
-- [Otitis Media Akut & Kronik] Apa jawaban atau kesimpulan untuk petunjuk berikut: Cholesteatoma dapat mengerosi ossicles, labyrinth, dan facial canal pada Otitis Media Akut & Kronik? :: Terapi definitif umumnya surgical
-- [Anatomi Klinis & Patogenesis] Sebutkan patogenesis AOM yang klasik pada Anatomi Klinis & Patogenesis. :: • Infeksi virus saluran napas atas → edema mukosa nasofaring dan tuba Eustachius
-  • Ventilasi telinga tengah terganggu → tekanan negatif
-  • Terbentuk middle-ear effusion
-  • Bakteri/virus berkembang di cairan telinga tengah → inflamasi akut dan bulging membran timpani
-- [Acute Otitis Media — Definisi & Diagnosis] Sebutkan kriteria otoskopi high-yield pada Acute Otitis Media — Definisi & Diagnosis. :: • Moderate–severe bulging membran timpani; ATAU
-  • New-onset otorrhea yang bukan berasal dari acute otitis externa; ATAU
-  • Mild bulging membran timpani disertai onset otalgia <48 jam atau eritema membran timpani yang jelas
-- [Acute Otitis Media — Definisi & Diagnosis] Sebutkan temuan klinis yang sering pada Acute Otitis Media — Definisi & Diagnosis. :: • Otalgia akut
-  • Demam dapat ada tetapi tidak wajib
-  • Anak kecil dapat tampak rewel, menangis, sulit tidur, atau menarik telinga
-  • Hearing reduction sementara akibat gangguan konduksi
-  • Bulging, opaque/yellowish TM dengan landmark yang menghilang
-  • Mobilitas TM berkurang pada pneumatic otoscopy
-  • Perforasi spontan dapat menyebabkan otorrhea dan kadang nyeri berkurang setelah tekanan keluar
-- [AOM vs Otitis Eksterna] Sebutkan hal-hal penting tentang Otitis eksterna pada AOM vs Otitis Eksterna (Otitis Media Akut & Kronik). :: • Nyeri jelas saat tragus ditekan atau pinna ditarik
-  • Edema dan eritema external auditory canal dominan
-  • TM dapat normal bila terlihat
-- [Tatalaksana Acute Otitis Media] Sebutkan hal-hal penting tentang Antibiotik segera lebih kuat dipertimbangkan bila pada Tatalaksana Acute Otitis Media. :: • Gejala berat, seperti otalgia sedang–berat, otalgia ≥48 jam, atau suhu ≥39°C
-  • Terdapat otorrhea akibat AOM
-  • Anak usia 6–23 bulan dengan AOM bilateral meskipun non-severe
-  • Pasien sangat muda, memiliki komorbid berisiko, imunokompromais, kelainan kraniofasial, atau follow-up tidak dapat dijamin
-- [Tatalaksana Acute Otitis Media] Sebutkan pilihan antibiotik pada Tatalaksana Acute Otitis Media. :: • Amoxicillin tetap merupakan lini pertama pada sebagian besar anak yang belum menerima amoxicillin dalam 30 hari terakhir
-  • Amoxicillin-clavulanate dipertimbangkan bila pasien sudah menerima amoxicillin dalam 30 hari terakhir, terdapat purulent conjunctivitis, atau riwayat recurrent AOM yang tidak respons terhadap amoxicillin
-  • Pilihan pada alergi penisilin ditentukan berdasarkan tipe reaksi alergi dan pola resistensi lokal
-- [Chronic Suppurative Otitis Media — CSOM] Sebutkan manifestasi klasik pada Chronic Suppurative Otitis Media — CSOM. :: • Otorrhea persisten atau berulang melalui perforasi TM
-  • Hearing loss konduktif
-  • Nyeri biasanya tidak menonjol pada penyakit yang stabil, sehingga nyeri baru yang berat harus memicu evaluasi komplikasi
-  • Perforasi TM dapat sentral atau marginal tergantung penyakit
-  • Granulation tissue atau polip aural dapat ditemukan
-- [Komplikasi Otitis Media] Sebutkan komplikasi intratemporal pada Komplikasi Otitis Media. :: • Acute mastoiditis
-  • Subperiosteal abscess
-  • Facial nerve palsy
-  • Labyrinthitis atau labyrinthine fistula
-  • Petrositis
-  • Hearing loss konduktif atau sensorineural
-- [Komplikasi Otitis Media] Sebutkan komplikasi intrakranial pada Komplikasi Otitis Media. :: • Meningitis
-  • Epidural abscess
-  • Subdural empyema
-  • Brain abscess
-  • Lateral/sigmoid sinus thrombosis
-  • Otic hydrocephalus
-- [Pemeriksaan Penunjang] Sebutkan hal-hal penting tentang Pneumatic otoscopy pada Pemeriksaan Penunjang (Otitis Media Akut & Kronik). :: • Menilai mobilitas membran timpani
-  • Mobilitas menurun mendukung middle-ear effusion
-- [Pemeriksaan Penunjang] Sebutkan hal-hal penting tentang CT temporal bone pada Pemeriksaan Penunjang (Otitis Media Akut & Kronik). :: • Tidak rutin pada uncomplicated AOM
-  • Digunakan bila dicurigai mastoiditis kompleks, cholesteatoma, bone erosion, atau komplikasi
-- [Acute Otitis Media — Definisi & Diagnosis] Apa poin high-yield (pearl) tentang Acute Otitis Media — Definisi & Diagnosis? :: Jangan mendiagnosis AOM bila tidak ada middle-ear effusion. Pneumatic otoscopy dan/atau tympanometry dapat membantu menunjukkan berkurangnya mobilitas membran timpani atau adanya cairan telinga tengah.
+- [Otitis media akut] Temuan otoskopi apa paling kuat mendukung otitis media akut? :: Membran timpani menonjol (bulging).
+- [Otitis media akut] Apakah membran timpani merah saja berarti otitis media? :: Tidak.
+- [Otitis media akut] Antibiotik apa lini pertama pada otitis media akut? :: Amoksisilin.
+- [Otitis media akut] Kapan amoksisilin-klavulanat dipilih pada otitis media akut? :: Baru pakai amoksisilin atau tidak respons.
+- [Otitis media akut] Berapa lama observasi boleh dilakukan pada kasus ringan? :: 48–72 jam dengan kontrol terjamin.
+- [Otitis media akut] Anak seperti apa lebih perlu antibiotik segera itu? :: Berat, ada otore, atau bilateral usia muda.
+- [Jenis lain] Apa beda otitis media efusi dengan yang akut? :: Ada cairan tanpa infeksi akut.
+- [Jenis lain] Apa ciri utama otitis media supuratif kronik itu? :: Perforasi dengan otore kronik.
+- [Jenis lain] Jenis OMSK apa yang berbahaya karena dapat merusak tulang? :: Tipe dengan kolesteatoma.

@@ -257,27 +257,27 @@ Materi menghubungkan metabolisme karbohidrat dengan pembentukan ribosa dan deoks
 
 Makanan berkarbohidrat → mono/di/oligo/polisakarida → pemecahan enzimatik → monosakarida → absorpsi enterosit → SGLT-1 atau GLUT-5 → keluar via GLUT-2 → darah → energi / penyimpanan / prekursor biomolekul.
 
+```visual
+{"jenis":"pasangan","judul":"Disakarida dan penyusunnya","pasangan":[{"a":"Laktosa","b":"Glukosa dan galaktosa"},{"a":"Sukrosa","b":"Glukosa dan fruktosa"},{"a":"Maltosa","b":"Glukosa dan glukosa"}]}
+```
+
+```visual
+{"jenis":"banding","judul":"Polisakarida glukosa","panel":[{"judul":"Pati","nilai":["Alfa, sedikit cabang","Cadangan tumbuhan"],"nada":"good"},{"judul":"Glikogen","nilai":["Alfa, banyak cabang","Cadangan hewan"],"nada":"info"},{"judul":"Selulosa","nilai":["Beta","Serat, tidak dicerna manusia"],"nada":"warn"}],"baris":["Ikatan","Fungsi"]}
+```
+
 ## Ringkasan Super High-Yield {highyield}
 
 Karbohidrat dibagi menjadi monosakarida, disakarida, oligosakarida, dan polisakarida/karbohidrat kompleks. Monosakarida penting yang ditekankan adalah glukosa, ribosa, fruktosa, dan galaktosa. Sukrosa terdiri atas fruktosa + glukosa, laktosa terdiri atas galaktosa + glukosa, dan maltosa terdiri atas dua glukosa. Pada rantai karbohidrat kompleks, α1→4 memperpanjang rantai lurus dan α1→6 membentuk cabang. Pencernaan karbohidrat melibatkan α-amilase serta enzim usus hingga terbentuk monosakarida. Glukosa dan galaktosa masuk enterosit melalui SGLT-1 bersama Na+, fruktosa melalui GLUT-5, dan semua monosakarida keluar ke darah melalui GLUT-2. Glycemic index menggambarkan kecepatan karbohidrat menaikkan glukosa darah.
 
 ## Flashcard {kartu}
 
-- [Gugus Fungsi Monosakarida] Apa yang dimaksud dengan Aldehid pada Gugus Fungsi Monosakarida? :: Mengandung gugus -CHO.
-- [Gugus Fungsi Monosakarida] Apa yang dimaksud dengan Keton pada Gugus Fungsi Monosakarida? :: Mengandung gugus C=O.
-- [Karbohidrat Kompleks] Jelaskan Contoh penting dalam materi dalam konteks Karbohidrat Kompleks (Struktur & Fungsi Karbohidrat). :: Glikogen, amilosa, dan amilopektin.
-- [SGLT-1] Pada SGLT-1, apa mekanismenya (Struktur & Fungsi Karbohidrat)? :: Transport aktif sekunder bersama Na+.
-- [GLUT-5] Pada GLUT-5, apa mekanismenya (Struktur & Fungsi Karbohidrat)? :: Difusi terfasilitasi.
-- [GLUT-2] Pada GLUT-2, apa mekanismenya (Struktur & Fungsi Karbohidrat)? :: Difusi terfasilitasi.
-- [Master Flow Absorpsi Monosakarida] Apa yang dimaksud dengan Lumen usus pada Master Flow Absorpsi Monosakarida? :: Glukosa/Galaktosa → SGLT-1 + Na+ → enterosit.
-- [Monosakarida Penting] Sebutkan hal-hal penting tentang Empat monosakarida pada Monosakarida Penting (Struktur & Fungsi Karbohidrat). :: • Glukosa
-  • Ribosa
-  • Fruktosa
-  • Galaktosa
-- [Gugus Fungsi Monosakarida] Sebutkan materi membedakan monosakarida berdasarkan gugus fungsi utama pada Gugus Fungsi Monosakarida. :: • Aldehid: mengandung gugus -CHO
-  • Keton: mengandung gugus C=O
-- [Straight Chain vs Branch Point] Sebutkan cara cepat membaca struktur pada Straight Chain vs Branch Point. :: • Rantai lurus → pikirkan ikatan α1→4
-  • Titik cabang → pikirkan ikatan α1→6
-- [Sukrosa] Bagaimana cara mengingat Sukrosa (Struktur & Fungsi Karbohidrat)? :: “sukrosa mengandung buah” → fruktosa.
-- [Laktosa] Bagaimana cara mengingat Laktosa (Struktur & Fungsi Karbohidrat)? :: “laktosa = susu = Milky Way = galaksi” → galaktosa.
-- [Maltosa] Bagaimana cara mengingat Maltosa (Struktur & Fungsi Karbohidrat)? :: “Maltwins” → anak kembar → dua glukosa.
+- [Struktur] Sebutkan monosakarida penyusun molekul sukrosa dalam makanan. :: Glukosa dan fruktosa.
+- [Struktur] Sebutkan monosakarida penyusun molekul laktosa dalam susu. :: Galaktosa dan glukosa.
+- [Struktur] Sebutkan monosakarida penyusun molekul maltosa hasil pencernaan. :: Dua glukosa.
+- [Struktur] Ikatan apa membentuk rantai lurus pada glikogen? :: Alfa 1→4.
+- [Struktur] Ikatan apa membentuk percabangan pada rantai glikogen? :: Alfa 1→6.
+- [Pencernaan] Enzim apa memulai pencernaan pati di dalam mulut? :: Alfa-amilase.
+- [Pencernaan] Transporter apa membawa glukosa masuk ke dalam enterosit? :: SGLT-1 bersama natrium.
+- [Pencernaan] Transporter apa membawa fruktosa masuk ke dalam enterosit? :: GLUT-5.
+- [Pencernaan] Transporter apa mengeluarkan monosakarida dari enterosit ke darah? :: GLUT-2.
+- [Pencernaan] Apa yang digambarkan oleh indeks glikemik suatu makanan? :: Kecepatan menaikkan glukosa darah.

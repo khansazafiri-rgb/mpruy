@@ -86,6 +86,10 @@ Deficiency → bradikardia, cold intolerance, weight gain.
 > [!highyield] High-yield
 > Selalu identifikasi apakah masalah berada di kelenjar target atau di pusat pengatur.
 
+```visual
+{"jenis":"pohon","judul":"Menentukan letak gangguan tiroid","simpul":{"t":{"tanya":"TSH?","opsi":[{"t":"Tinggi","ke":"a"},{"t":"Rendah","ke":"b"}]},"a":{"tanya":"T4 bebas?","opsi":[{"t":"Rendah","ke":"pa"},{"t":"Tinggi","ke":"s1"}]},"b":{"tanya":"T4 bebas?","opsi":[{"t":"Tinggi","ke":"pb"},{"t":"Rendah","ke":"s2"}]},"pa":{"hasil":"Hipotiroid primer","nada":"warn"},"s1":{"hasil":"Sumber TSH di hipofisis","alasan":"Jarang","nada":"info"},"pb":{"hasil":"Hipertiroid primer","nada":"bad"},"s2":{"hasil":"Hipotiroid sentral","alasan":"Masalah hipofisis atau hipotalamus","nada":"info"}},"labelHasil":"Letak","mulai":"t"}
+```
+
 ## Kelenjar Adrenal: Zona dan Hormon
 
 Korteks adrenal:
@@ -104,6 +108,12 @@ Glomerulosa = mineralocorticoid.
 Fasciculata = glucocorticoid.
 
 Reticularis = androgen.
+
+![Zona korteks, medula, dan hormonnya.](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/1818_The_Adrenal_Glands.jpg/960px-1818_The_Adrenal_Glands.jpg "1818 The Adrenal Glands, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+```visual
+{"jenis":"zona","judul":"Zona korteks adrenal","zona":[{"t":"Glomerulosa","butir":["Aldosteron"],"sub":"luar","bobot":1,"nada":"info"},{"t":"Fasikulata","butir":["Kortisol"],"sub":"tengah","bobot":5,"nada":"warn"},{"t":"Retikularis","butir":["Androgen"],"sub":"dalam","bobot":2,"nada":"good"}]}
+```
 
 ## Aldosteron: Regulasi
 
@@ -208,6 +218,8 @@ PTH disekresikan chief cells parathyroid saat ionized Ca²⁺ plasma turun. Calc
 
 PTH menaikkan Ca²⁺ plasma melalui efek pada tulang, ginjal, dan secara tidak langsung usus melalui aktivasi vitamin D.
 
+![Homeostasis kalsium oleh PTH dan kalsitonin.](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/1817_The_Role_of_Parathyroid_Hormone_in_Maintaining_Blood_Calcium_Homeostasis.jpg/960px-1817_The_Role_of_Parathyroid_Hormone_in_Maintaining_Blood_Calcium_Homeostasis.jpg "1817 The Role of Parathyroid Hormone in Maintaining Blood Calcium Homeostasis, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## PTH di Ginjal
 
 PTH:
@@ -250,36 +262,49 @@ Ca²⁺ plasma ↓ → PTH ↑ → renal Ca²⁺ reabsorption ↑ + phosphate ex
 
 Ini adalah flow paling penting untuk menjawab soal PTH.
 
+## Detail Tiroid
+
+- **TSH** bekerja lewat reseptor berpasangan protein G: ATP → cAMP → protein kinase A, merangsang semua tahap sintesis.
+- **Efek Wolff–Chaikoff**: iodida dosis besar mendadak menekan sintesis hormon tiroid.
+- **Defisiensi iodium**: T4 turun → TSH naik → kelenjar membesar (gondok).
+- Hormon tiroid bekerja pada **reseptor nuklir** (faktor transkripsi), penting untuk maturasi tulang dan otak anak, serta menambah reseptor beta-adrenergik.
+
+## Paratiroid dan Kalsium
+
+- PTH meresorpsi tulang secara tidak langsung: osteoblas/stroma mengeluarkan **RANKL** yang mengaktifkan osteoklas.
+- Fosfat plasma turun karena buangan ginjal melebihi fosfat yang lepas dari tulang.
+- **Hiperparatiroidisme primer**: kalsium tinggi, fosfat rendah. **Hipoparatiroidisme**: kalsium rendah, fosfat tinggi.
+- **Hipokalsemia akut**: saraf-otot lebih mudah terangsang (kesemutan, tetani). **Hiperkalsemia**: eksitabilitas menurun.
+
+## Kortisol Eksogen
+
+Kortikosteroid lama menekan ACTH sehingga korteks adrenal **atrofi**; penghentian mendadak berisiko insufisiensi adrenal. Karena itu dosis diturunkan bertahap.
+
+## Ringkasan High-Yield {highyield}
+
+- Zona: glomerulosa (aldosteron), fasciculata (kortisol), reticularis (androgen).
+- Aldosteron diatur angiotensin II dan K+; kortisol diatur ACTH.
+- TPO untuk organifikasi dan coupling; MIT + DIT = T3, DIT + DIT = T4.
+- PTH menaikkan Ca2+ dan menurunkan fosfat.
+
 ## Flashcard {kartu}
 
-- [Hipertiroid vs Hipotiroid: Pola Sumbu] Apa yang dimaksud dengan Primary hyperthyroidism pada Hipertiroid vs Hipotiroid: Pola Sumbu? :: T3/T4 tinggi → TSH rendah.
-- [Hipertiroid vs Hipotiroid: Pola Sumbu] Apa yang dimaksud dengan Primary hypothyroidism pada Hipertiroid vs Hipotiroid: Pola Sumbu? :: T3/T4 rendah → TSH tinggi.
-- [Hipertiroid vs Hipotiroid: Pola Sumbu] Jelaskan Secondary hypothyroidism akibat hipofisis dalam konteks Hipertiroid vs Hipotiroid: Pola Sumbu. :: T3/T4 rendah dan TSH rendah/tidak adekuat.
-- [Aldosteron: Efek Ginjal] Jelaskan Konsekuensi excess aldosterone dalam konteks Aldosteron: Efek Ginjal. :: Hipertensi, hipokalemia, metabolic alkalosis.
-- [Aldosteron: Efek Ginjal] Apa yang dimaksud dengan Deficiency pada Aldosteron: Efek Ginjal? :: Hiperkalemia dan kecenderungan hypotension.
-- [Reseptor Adrenergik: Ringkasan] Apa yang dimaksud dengan α1 pada Reseptor Adrenergik: Ringkasan? :: Umumnya Gq → vasoconstriction.
-- [Reseptor Adrenergik: Ringkasan] Apa yang dimaksud dengan α2 pada Reseptor Adrenergik: Ringkasan? :: Umumnya Gi → ↓ cAMP, sering menghambat pelepasan neurotransmiter.
-- [Reseptor Adrenergik: Ringkasan] Apa yang dimaksud dengan β1 pada Reseptor Adrenergik: Ringkasan? :: Gs → ↑ heart rate/contractility dan ↑ renin.
-- [Reseptor Adrenergik: Ringkasan] Apa yang dimaksud dengan β2 pada Reseptor Adrenergik: Ringkasan? :: Gs → bronchodilation dan vasodilation pada vascular bed tertentu.
-- [Reseptor Adrenergik: Ringkasan] Apa yang dimaksud dengan β3 pada Reseptor Adrenergik: Ringkasan? :: Gs → lipolysis pada adipose tissue.
-- [Vitamin D / Calcitriol] Apa yang dimaksud dengan Aktivasi pada Vitamin D / Calcitriol? :: Kulit/diet → vitamin D → hati menjadi 25-OH vitamin D → ginjal menjadi 1,25-(OH)₂ vitamin D (calcitriol).
-- [Kelenjar Adrenal: Zona dan Hormon] Sebutkan hal-hal penting tentang Korteks adrenal pada Kelenjar Adrenal: Zona dan Hormon (Fisiologi Tiroid, Paratiroid, Adrenal). :: • Zona glomerulosa → aldosterone
-  • Zona fasciculata → cortisol
-  • Zona reticularis → adrenal androgens
-- [Aldosteron: Regulasi] Sebutkan regulator utama aldosterone pada Aldosteron: Regulasi (Fisiologi Tiroid, Paratiroid, Adrenal). :: • Angiotensin II
-  • Peningkatan K⁺ plasma
-- [Efek Metabolik Kortisol] Sebutkan hal-hal penting tentang Kortisol membantu mempertahankan ketersediaan bahan bakar pada Efek Metabolik Kortisol. :: • ↑ gluconeogenesis hati
-  • ↑ proteolysis perifer → amino acid substrate
-  • ↑ lipolysis
-  • Menurunkan penggunaan glukosa di beberapa jaringan dan dapat meningkatkan insulin resistance
-- [Cushing dan Addison: Konsep Fisiologis] Sebutkan hal-hal penting tentang Primary adrenal insufficiency/Addison pada Cushing dan Addison: Konsep Fisiologis. :: • Cortisol rendah
-  • Aldosterone dapat rendah
-  • ACTH tinggi karena hilangnya feedback
-  • Hyperpigmentation dapat muncul akibat peningkatan produk POMC
-- [Sintesis Hormon Tiroid: TPO, Organification, Coupling] Apa poin high-yield (pearl) tentang Sintesis Hormon Tiroid: TPO, Organification, Coupling? :: Gangguan TPO menghambat beberapa langkah sekaligus.
-- [Transport Hormon Tiroid] Apa jebakan yang sering muncul pada soal tentang Transport Hormon Tiroid? :: Perubahan TBG dapat mengubah total T4 tanpa harus mengubah free T4.
-- [Hipertiroid vs Hipotiroid: Pola Sumbu] Apa poin high-yield (pearl) tentang Hipertiroid vs Hipotiroid: Pola Sumbu? :: Selalu identifikasi apakah masalah berada di kelenjar target atau di pusat pengatur.
-- [Cushing dan Addison: Konsep Fisiologis] Apa jebakan yang sering muncul pada soal tentang Cushing dan Addison: Konsep Fisiologis? :: Hyperpigmentation lebih mendukung primary, bukan secondary adrenal insufficiency.
-- [Reseptor Adrenergik: Ringkasan] Apa poin high-yield (pearl) tentang Reseptor Adrenergik: Ringkasan? :: Efek katekolamin tergantung distribusi reseptor, bukan sekadar kadar hormon.
-- [PTH di Ginjal] Bagaimana cara mengingat PTH di Ginjal (Fisiologi Tiroid, Paratiroid, Adrenal)? :: PTH raises Ca²⁺, lowers phosphate plasma secara langsung melalui phosphaturia.
-- [Calcitonin] Apa jebakan yang sering muncul pada soal tentang Calcitonin (Fisiologi Tiroid, Paratiroid, Adrenal)? :: Jangan menempatkan calcitonin sebagai regulator utama tunggal kalsium plasma.
+- [Tiroid] Apa unit fungsional dari kelenjar tiroid manusia? :: Folikel berisi koloid tiroglobulin.
+- [Tiroid] Transporter apa memasukkan iodida ke sel folikel? :: Natrium-iodida simporter (NIS).
+- [Tiroid] Apa fungsi enzim thyroid peroxidase pada tiroid? :: Oksidasi iodida, organifikasi, dan penggabungan.
+- [Tiroid] Bagaimana pembentukan T3 dan T4 dari iodotirosin? :: MIT+DIT menjadi T3; DIT+DIT menjadi T4.
+- [Tiroid] Hormon tiroid mana yang paling banyak disekresikan? :: T4, diubah jadi T3 di jaringan.
+- [Tiroid] Mengapa defisiensi iodium menimbulkan pembesaran kelenjar tiroid? :: TSH tinggi terus merangsang kelenjar.
+- [Tiroid] Bagaimana pola laboratorium pada hipertiroidisme primer? :: T3/T4 tinggi dan TSH rendah.
+- [Tiroid] Apa yang dimaksud dengan efek Wolff-Chaikoff? :: Iodida dosis besar menekan sintesis hormon.
+- [Adrenal] Apa hasil tiap zona korteks kelenjar adrenal? :: Aldosteron, kortisol, dan androgen dari luar ke dalam.
+- [Adrenal] Apa dua pengatur utama sekresi hormon aldosteron? :: Angiotensin II dan K+ plasma.
+- [Adrenal] Apa efek metabolik utama kortisol saat puasa? :: Glukoneogenesis, pemecahan protein, dan lipolisis.
+- [Adrenal] Apa beda sindrom Cushing dan penyakit Cushing? :: Sindrom: sebab apa pun; penyakit: adenoma hipofisis.
+- [Adrenal] Mengapa penyakit Addison menimbulkan hiperpigmentasi kulit? :: ACTH/POMC tinggi karena umpan balik hilang.
+- [Kalsium] Kapan hormon paratiroid dilepaskan oleh kelenjarnya? :: Saat Ca2+ ion plasma turun.
+- [Kalsium] Apa efek PTH pada ginjal penderita? :: Menahan Ca2+, membuang fosfat, mengaktifkan vitamin D.
+- [Kalsium] Bagaimana PTH memicu resorpsi tulang secara tak langsung? :: Lewat RANKL dari osteoblas yang mengaktifkan osteoklas.
+- [Kalsium] Apa bentuk aktif vitamin D dalam tubuh? :: 1,25-dihidroksivitamin D (kalsitriol).
+- [Kalsium] Sel apa yang menghasilkan hormon kalsitonin tiroid? :: Sel C (parafolikular).
+- [Kalsium] Apa temuan khas hiperparatiroidisme primer di darah? :: Kalsium tinggi dan fosfat rendah.

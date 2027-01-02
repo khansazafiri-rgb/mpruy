@@ -179,8 +179,8 @@ routerAdd("POST", "/api/medcoel/announcements/{id}/dismiss", (e) => {
 
 // Daftar mata kuliah untuk langkah 3 pendaftaran (belum masuk). Hanya nama.
 routerAdd("GET", "/api/medcoel/public-subjects", (e) => {
-  const list = e.app.findRecordsByFilter("subjects", "hidden = false", "order,name", 200, 0);
+  const list = e.app.findRecordsByFilter("subjects", "hidden = false", "order,name", 500, 0);
   return e.json(200, {
-    items: list.map((s) => ({ id: s.id, name: s.getString("name"), slug: s.getString("slug"), illustrationKey: s.getString("illustrationKey") })).sort(require(`${__hooks}/lib/catalogOrder.js`).byName),
+    items: list.map((s) => ({ id: s.id, name: s.getString("name"), slug: s.getString("slug"), illustrationKey: s.getString("illustrationKey"), faculty: s.getString("faculty"), groupName: s.getString("groupName") })).sort(require(`${__hooks}/lib/catalogOrder.js`).byName),
   });
 });

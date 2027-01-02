@@ -68,6 +68,8 @@ Pada preparat low power, adenohypophysis tampak lebih cellular dan lebih gelap, 
 > [!praktikum] Practical clue
 > Dark densely cellular anterior lobe bersebelahan dengan pale neural posterior lobe = pituitary.
 
+![Sistem portal hipofisis dan adenohipofisis.](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/1808_The_Anterior_Pituitary_Complex.jpg/960px-1808_The_Anterior_Pituitary_Complex.jpg "1808 The Anterior Pituitary Complex, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Pars Distalis Adenohypophysis
 
 Pars distalis merupakan bagian terbesar adenohypophysis.
@@ -183,6 +185,8 @@ Hormone yang dilepas di neurohypophysis:
 
 **Penting**: hormone ini disintesis di hypothalamus, terutama nuclei supraoptic dan paraventricular, kemudian diangkut sepanjang axons ke pars nervosa untuk disimpan dan dilepas.
 
+![Jalur akson hipotalamus ke neurohipofisis.](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/1807_The_Posterior_Pituitary_Complex.jpg/960px-1807_The_Posterior_Pituitary_Complex.jpg "1807 The Posterior Pituitary Complex, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Pituicytes dan Herring Bodies
 
 Pituicytes adalah glial-like supporting cells neurohypophysis. Nucleus-nya kecil hingga oval dan lebih mudah terlihat daripada cytoplasm.
@@ -234,6 +238,8 @@ Di antara follicles terdapat delicate connective tissue dengan rich fenestrated 
 
 > [!praktikum] Practical clue
 > Many round follicles filled with homogeneous eosinophilic colloid = thyroid.
+
+![Letak tiroid dan gambaran folikel berkoloid.](https://upload.wikimedia.org/wikipedia/commons/d/d2/1811_The_Thyroid_Gland.jpg "1811 The Thyroid Gland, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Follicular Cells
 
@@ -379,6 +385,8 @@ fasciculata → glucocorticoids/cortisol;
 
 reticularis → adrenal androgens.
 
+![Zona korteks, medula, dan hormonnya.](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/1818_The_Adrenal_Glands.jpg/960px-1818_The_Adrenal_Glands.jpg "1818 The Adrenal Glands, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Zona Glomerulosa
 
 Zona glomerulosa adalah zona cortex paling luar tepat di bawah capsule.
@@ -463,6 +471,8 @@ Islet cells tersusun dalam cords/plates dekat fenestrated capillaries.
 > Pale island inside dark serous acinar tissue = pancreatic islet.
 
 Ini merupakan salah satu spot diagnosis termudah jika kontras exocrine-endocrine terlihat jelas.
+
+![Pulau Langerhans di antara asinus eksokrin.](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/1820_The_Pancreas.jpg/960px-1820_The_Pancreas.jpg "1820 The Pancreas, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Islet Cell Types
 
@@ -623,6 +633,21 @@ Setelah organ teridentifikasi, baru cari cell/region spesifik.
 - Alpha/beta cells dibedakan hanya dari posisi pada H&E; ini tidak reliable pada manusia.
 - Corpora arenacea dianggap pathologic calcification; pineal brain sand umum dan meningkat dengan usia.
 
+## Tambahan: Hal yang Sering Ditanyakan
+
+- **Sistem endokrin difus**: sel endokrin tersebar di organ lain, terutama saluran cerna dan napas. Sel enteroendokrin melepas hormon dari sisi **basal** ke kapiler.
+- Sel penghasil **steroid** (korteks adrenal): banyak SER, mitokondria berkrista tubular, tetes lipid.
+- Darah kaya **kortisol** dari korteks mencapai medula dan meningkatkan pembentukan **adrenalin**.
+- Zona glomerulosa diatur terutama oleh **renin-angiotensin dan K+**; fasikulata oleh **ACTH**.
+
+```visual
+{"jenis":"pasangan","judul":"Sel kelenjar endokrin","pasangan":[{"a":"Sel folikel tiroid","b":"T3 dan T4"},{"a":"Sel parafolikular","b":"Kalsitonin"},{"a":"Sel prinsipal paratiroid","b":"PTH"},{"a":"Sel beta pankreas","b":"Insulin"},{"a":"Sel kromafin medula adrenal","b":"Katekolamin"}]}
+```
+
+```visual
+{"jenis":"zona","judul":"Korteks adrenal","zona":[{"t":"Glomerulosa","butir":["Aldosteron"],"sub":"sel berkelompok","bobot":1,"nada":"info"},{"t":"Fasikulata","butir":["Kortisol"],"sub":"kolom sel jernih","bobot":5,"nada":"warn"},{"t":"Retikularis","butir":["Androgen"],"sub":"anyaman","bobot":2,"nada":"good"}]}
+```
+
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
 - pars distalis;
@@ -698,82 +723,22 @@ Setelah organ teridentifikasi, baru cari cell/region spesifik.
 
 ## Flashcard {kartu}
 
-- [Pola Histologis Kelenjar Endokrin] Apa yang dimaksud dengan Cord/cluster pattern pada Pola Histologis Kelenjar Endokrin? :: Sel endokrin tersusun dalam cords atau clusters yang berdekatan dengan capillaries. Pola ini terlihat pada pituitary, parathyroid, adrenal, dan islets pancreas.
-- [Pola Histologis Kelenjar Endokrin] Apa yang dimaksud dengan Follicular pattern pada Pola Histologis Kelenjar Endokrin? :: Sel membentuk follicle mengelilingi lumen berisi secretory material. Pola khas ini terdapat pada thyroid.
-- [Pola Histologis Kelenjar Endokrin] Apa yang dimaksud dengan Neuroendocrine pattern pada Pola Histologis Kelenjar Endokrin? :: Hormon dibuat oleh neuron atau sel yang berasal dari neural tissue. Neurohypophysis dan adrenal medulla merupakan contoh penting.
-- [Hypothalamo-Hypophyseal Portal System] Pada Hypothalamo-Hypophyseal Portal System, apa alur konsepnya? :: Superior hypophyseal arteries → primary capillary plexus di median eminence → hypophyseal portal veins → secondary capillary plexus di pars distalis.
-- [Prinsip Sintesis Hormon Thyroid] Jelaskan Konsep histologis terpenting dalam konteks Prinsip Sintesis Hormon Thyroid. :: Synthesis berlangsung di follicular cell dan apical interface, sedangkan precursor hormone disimpan extracellularly dalam colloid.
-- [Perbandingan Cepat Organ Endokrin] Apa yang dimaksud dengan Pituitary pada Perbandingan Cepat Organ Endokrin? :: Dua wilayah berbeda; anterior cellular, posterior pale neural.
-- [Perbandingan Cepat Organ Endokrin] Apa yang dimaksud dengan Thyroid pada Perbandingan Cepat Organ Endokrin? :: Round follicles + colloid.
-- [Perbandingan Cepat Organ Endokrin] Apa yang dimaksud dengan Parathyroid pada Perbandingan Cepat Organ Endokrin? :: Solid cellular cords + chief/oxyphil cells + adipocytes, tanpa follicles.
-- [Perbandingan Cepat Organ Endokrin] Apa yang dimaksud dengan Adrenal pada Perbandingan Cepat Organ Endokrin? :: Cortex dengan tiga zona + central medulla.
-- [Perbandingan Cepat Organ Endokrin] Apa yang dimaksud dengan Endocrine pancreas pada Perbandingan Cepat Organ Endokrin? :: Pale islets di antara dark exocrine acini.
-- [Perbandingan Cepat Organ Endokrin] Apa yang dimaksud dengan Pineal pada Perbandingan Cepat Organ Endokrin? :: Pinealocytes + corpora arenacea.
-- [Strategi Identifikasi Preparat Endokrin] Apa yang dimaksud dengan Pituitary pada Strategi Identifikasi Preparat Endokrin? :: Acidophil vs basophil vs chromophobe; pars nervosa; Herring bodies.
-- [Strategi Identifikasi Preparat Endokrin] Apa yang dimaksud dengan Thyroid pada Strategi Identifikasi Preparat Endokrin? :: Follicular cells, C cells, colloid, activity pattern.
-- [Strategi Identifikasi Preparat Endokrin] Apa yang dimaksud dengan Adrenal pada Strategi Identifikasi Preparat Endokrin? :: G → F → R → medulla.
-- [Histologi Sistem Endokrin] Apa yang dimaksud dengan Endocrine glands pada Histologi Sistem Endokrin? :: Ductless + rich capillary network
-- [Histologi Sistem Endokrin] Apa yang perlu diingat tentang acidophil pada Histologi Sistem Endokrin? :: GH, PRL
-- [Histologi Sistem Endokrin] Apa yang perlu diingat tentang basophil pada Histologi Sistem Endokrin? :: FSH, LH, ACTH, TSH
-- [Histologi Sistem Endokrin] Apa yang dimaksud dengan neurohypophysis pada Histologi Sistem Endokrin? :: Pale neural tissue + pituicytes + Herring bodies
-- [Histologi Sistem Endokrin] Apa yang perlu diingat tentang C cell pada Histologi Sistem Endokrin? :: Calcitonin
-- [Histologi Sistem Endokrin] Apa yang dimaksud dengan active pada Histologi Sistem Endokrin? :: Taller epithelium + scalloped/resorbing colloid
-- [Histologi Sistem Endokrin] Apa yang dimaksud dengan inactive pada Histologi Sistem Endokrin? :: Flatter epithelium + large colloid-rich follicles
-- [Histologi Sistem Endokrin] Apa yang dimaksud dengan oxyphil pada Histologi Sistem Endokrin? :: Large eosinophilic cell, bertambah dengan usia
-- [Histologi Sistem Endokrin] Apa yang dimaksud dengan medulla pada Histologi Sistem Endokrin? :: Chromaffin cells → catecholamines
-- [Histologi Sistem Endokrin] Apa yang perlu diingat tentang beta pada Histologi Sistem Endokrin? :: Insulin
-- [Histologi Sistem Endokrin] Apa yang perlu diingat tentang alpha pada Histologi Sistem Endokrin? :: Glucagon
-- [Histologi Sistem Endokrin] Apa yang perlu diingat tentang delta pada Histologi Sistem Endokrin? :: Somatostatin
-- [Histologi Sistem Endokrin] Apa yang perlu diingat tentang Pineal: pinealocytes pada Histologi Sistem Endokrin? :: Melatonin
-- [Acidophils] Sebutkan dua populasi fungsional utama pada Acidophils (Histologi Sistem Endokrin). :: • Somatotrophs → growth hormone/GH
-  • Lactotrophs atau mammotrophs → prolactin/PRL
-- [Basophils] Sebutkan kelompok utama pada Basophils (Histologi Sistem Endokrin). :: • Thyrotrophs → TSH
-  • Gonadotrophs → FSH dan LH
-  • Corticotrophs → ACTH
-- [Pars Nervosa Neurohypophysis] Sebutkan komponen utama pada Pars Nervosa Neurohypophysis. :: • Unmyelinated axons dari hypothalamic neurosecretory neurons
-  • Axon terminals
-  • Pituicytes
-  • Fenestrated capillaries
-  • Herring bodies
-- [Pars Nervosa Neurohypophysis] Sebutkan hal-hal penting tentang Hormone yang dilepas di neurohypophysis pada Pars Nervosa Neurohypophysis. :: • ADH/vasopressin
-  • Oxytocin
-- [Thyroid Gland: Signature Follicles] Sebutkan hal-hal penting tentang Setiap follicle pada Thyroid Gland: Signature Follicles (Histologi Sistem Endokrin). :: • Follicular epithelial cells
-  • Basement membrane
-  • Central lumen berisi colloid
-- [Follicular Cells] Sebutkan hal-hal penting tentang Bentuk epitel berubah sesuai activity pada Follicular Cells (Histologi Sistem Endokrin). :: • Relatively inactive gland → low cuboidal hingga flattened
-  • Moderately active → cuboidal
-  • Highly active → taller cuboidal/columnar
-- [Parafollicular / C Cells] Sebutkan hal-hal penting tentang Parafollicular cells atau C cells berada pada Parafollicular / C Cells. :: • Dalam follicular epithelium tetapi tidak mencapai lumen; atau
-  • Dalam small clusters di antara follicles
-- [Prinsip Sintesis Hormon Thyroid] Sebutkan urutan besar yang penting pada Prinsip Sintesis Hormon Thyroid. :: • Iodide trapping melalui Na+/I− symporter di basal membrane
-  • Transport iodide ke apical side
-  • Oxidation dan organification oleh thyroid peroxidase
-  • Iodination tyrosine residues pada thyroglobulin membentuk MIT dan DIT
-  • Coupling membentuk T3 dan T4
-  • Storage dalam colloid
-  • TSH-stimulated endocytosis colloid
-  • Lysosomal processing dan release T3/T4 ke darah
-- [Parathyroid Gland: Organisasi Umum] Sebutkan dua cell types klasik pada Parathyroid Gland: Organisasi Umum. :: • Chief/principal cells
-  • Oxyphil cells
-- [Islet Cell Types] Sebutkan cell types utama pada Islet Cell Types. :: • Beta cells → insulin
-  • Alpha cells → glucagon
-  • Delta cells → somatostatin
-  • PP/F cells → pancreatic polypeptide
-- [Pineal Gland: Organisasi Umum] Sebutkan dua komponen seluler utama pada Pineal Gland: Organisasi Umum. :: • Pinealocytes
-  • Interstitial glial cells
-- [Strategi Identifikasi Preparat Endokrin] Sebutkan urutan atau langkah pada Strategi Identifikasi Preparat Endokrin? :: • Ada follicles berisi colloid? → thyroid
-  • Ada cortex berlapis tiga + medulla? → adrenal
-  • Ada pale islands di tengah dark acini? → pancreas
-  • Ada dua lobe dengan cellularity sangat berbeda? → pituitary
-  • Solid endocrine cells + adipocytes + oxyphils tanpa follicles? → parathyroid
-  • Ada calcified brain sand? → pineal
-- [Pola Histologis Kelenjar Endokrin] Apa clue praktikum untuk Pola Histologis Kelenjar Endokrin? :: Jika suatu organ sangat vascular tetapi tidak memiliki duct, pikirkan endocrine tissue. Setelah itu cari signature structure: follicle, zonation, pale islet, atau neural appearance.
-- [Pituitary Gland: Organisasi Umum] Apa clue praktikum untuk Pituitary Gland: Organisasi Umum? :: Dark densely cellular anterior lobe bersebelahan dengan pale neural posterior lobe = pituitary.
-- [Acidophils] Apa clue praktikum untuk Acidophils (Histologi Sistem Endokrin)? :: Sel pars distalis yang cytoplasm-nya pink/red pada H&E termasuk kelompok acidophil, tetapi jangan mencoba membedakan somatotroph vs lactotroph hanya dari H&E biasa.
-- [Pars Intermedia] Apa clue praktikum untuk Pars Intermedia (Histologi Sistem Endokrin)? :: Small colloid-filled cystic spaces di boundary anterior-posterior pituitary mendukung pars intermedia.
-- [Thyroid Gland: Signature Follicles] Apa clue praktikum untuk Thyroid Gland: Signature Follicles? :: Many round follicles filled with homogeneous eosinophilic colloid = thyroid.
-- [Parafollicular / C Cells] Apa jebakan yang sering muncul pada soal tentang Parafollicular / C Cells? :: Jangan menganggap setiap pale interfollicular cell sebagai C cell tanpa konteks.
-- [Oxyphil Cells] Apa clue praktikum untuk Oxyphil Cells (Histologi Sistem Endokrin)? :: Large intensely pink cell cluster di antara small chief cells = oxyphil cells.
-- [Zona Glomerulosa] Apa clue praktikum untuk Zona Glomerulosa (Histologi Sistem Endokrin)? :: Thin outer cortical band with clustered cells immediately under capsule = zona glomerulosa.
-- [Adrenal Medulla] Apa clue praktikum untuk Adrenal Medulla (Histologi Sistem Endokrin)? :: Cortex berzona mengelilingi central medulla = adrenal gland.
-- [Endocrine Pancreas: Islets of Langerhans] Apa clue praktikum untuk Endocrine Pancreas: Islets of Langerhans? :: Pale island inside dark serous acinar tissue = pancreatic islet.
+- [Hipofisis] Hormon apa yang dihasilkan sel asidofil hipofisis? :: Growth hormone dan prolaktin.
+- [Hipofisis] Hormon apa yang dihasilkan sel basofil hipofisis? :: FSH, LH, ACTH, dan TSH.
+- [Hipofisis] Di mana hormon ADH dan oksitosin dibuat? :: Di hipotalamus, dilepas dari pars nervosa.
+- [Hipofisis] Apa yang dimaksud dengan badan Herring itu? :: Pelebaran akson berisi granula neurosekretori.
+- [Hipofisis] Sel penunjang apa yang khas pada neurohipofisis? :: Pituisit.
+- [Tiroid dan paratiroid] Apa ciri histologis khas pada kelenjar tiroid? :: Folikel bulat berisi koloid.
+- [Tiroid dan paratiroid] Bagaimana gambaran folikel tiroid yang sedang aktif? :: Epitel lebih tinggi, tepi koloid berlekuk.
+- [Tiroid dan paratiroid] Sel apa penghasil kalsitonin pada kelenjar tiroid? :: Sel parafolikular (sel C).
+- [Tiroid dan paratiroid] Sel apa penghasil hormon PTH paratiroid itu? :: Sel chief.
+- [Tiroid dan paratiroid] Apa ciri sel oksifil pada kelenjar paratiroid? :: Besar, sangat eosinofilik, kaya mitokondria.
+- [Adrenal] Sebutkan zona korteks adrenal dari luar ke dalam! :: Glomerulosa, fasikulata, retikularis.
+- [Adrenal] Hormon apa yang dihasilkan masing-masing zona adrenal? :: Aldosteron, kortisol, dan androgen.
+- [Adrenal] Mengapa sel zona fasikulata tampak pucat bervakuola? :: Banyak tetes lipid yang larut saat preparasi.
+- [Adrenal] Sel apa penghasil katekolamin pada medula adrenal? :: Sel kromafin.
+- [Adrenal] Dari jaringan apa medula adrenal berasal itu? :: Krista neural.
+- [Pankreas dan pineal] Sel pulau Langerhans apa yang menghasilkan insulin? :: Sel beta.
+- [Pankreas dan pineal] Apa hasil sel alfa dan sel delta? :: Alfa: glukagon; delta: somatostatin.
+- [Pankreas dan pineal] Apa struktur khas pada kelenjar pineal dewasa? :: Korpora arenasea (pasir otak).
+- [Pankreas dan pineal] Hormon apa yang dihasilkan sel pinealosit itu? :: Melatonin.

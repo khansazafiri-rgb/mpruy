@@ -35,6 +35,10 @@ Q ∝ r⁴.
 
 Artinya perubahan kecil radius arteriol dapat menyebabkan perubahan besar pada resistance dan blood flow.
 
+```visual
+{"jenis":"kalkulator","judul":"Pengaruh jari-jari pada aliran","input":[{"k":"r","l":"Jari-jari dibanding semula","v":0.5,"u":"kali"}],"langkah":[{"k":"f","l":"Aliran dibanding semula","f":"Math.pow(r,4)","u":"kali"}],"hasil":{"l":"Tahanan dibanding semula","f":"1/f","u":"kali","catatan":"Hukum Poiseuille: aliran sebanding pangkat empat jari-jari."},"contoh":[{"nama":"Menyempit separuh","nilai":{"r":0.5}},{"nama":"Melebar 20 persen","nilai":{"r":1.2}}]}
+```
+
 ## Radius adalah Faktor Hemodinamik yang Sangat Kuat
 
 Contoh pola soal dari sumber:
@@ -77,6 +81,10 @@ Untuk resting normal heart rate: MAP ≈ DBP + 1/3(Pulse Pressure).
 
 **Contoh sumber**: 124/82 mmHg → PP = 42 mmHg → MAP ≈ 82 + 14 = 96 mmHg.
 
+```visual
+{"jenis":"kalkulator","judul":"Tekanan arteri rata-rata","input":[{"k":"s","l":"Sistolik","v":120,"u":"mmHg"},{"k":"d","l":"Diastolik","v":80,"u":"mmHg"}],"langkah":[{"k":"p","l":"Tekanan nadi","f":"s-d","u":"mmHg"}],"hasil":{"l":"MAP","f":"d+p/3","u":"mmHg","catatan":"MAP juga sama dengan curah jantung dikali tahanan perifer total."},"contoh":[{"nama":"Syok","nilai":{"s":80,"d":50}},{"nama":"Hipertensi","nilai":{"s":180,"d":110}}]}
+```
+
 ## Total Peripheral Resistance
 
 TPR terutama ditentukan oleh arteriolar tone.
@@ -89,11 +97,15 @@ Arteriol adalah titik regulasi penting distribusi blood flow.
 
 Perubahan kecil diameter arteriol menghasilkan perubahan besar resistance karena hubungan r⁴.
 
+![Tekanan darah di berbagai bagian sirkulasi sistemik.](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2109_Systemic_Blood_Pressure.jpg/960px-2109_Systemic_Blood_Pressure.jpg "2109 Systemic Blood Pressure, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Capillary Exchange
 
 Dinding kapiler memisahkan plasma dan interstitial fluid.
 
 Perpindahan cairan dipengaruhi hydrostatic pressure dan colloid osmotic/oncotic pressure.
+
+![Gaya Starling di sepanjang kapiler.](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2108_Capillary_Exchange.jpg/960px-2108_Capillary_Exchange.jpg "2108 Capillary Exchange, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Starling Forces
 
@@ -175,6 +187,8 @@ Faktor penting:
 Kontraksi skeletal muscle menekan vena.
 
 **Dengan bantuan one-way valves**: darah terdorong menuju jantung dan backward flow diminimalkan.
+
+![Pompa otot rangka dan katup vena.](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2114_Skeletal_Muscle_Vein_Pump.jpg/960px-2114_Skeletal_Muscle_Vein_Pump.jpg "2114 Skeletal Muscle Vein Pump, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Venoconstriction
 
@@ -287,6 +301,47 @@ Resistance sangat dipengaruhi 1/r⁴.
 
 Standing → venous pooling → venous return ↓ → EDV ↓ → SV ↓ → CO ↓ → MAP/stretch ↓ → baroreceptor firing ↓ → sympathetic ↑ → HR + contractility + vasoconstriction + venoconstriction ↑ → MAP dan cerebral perfusion dipertahankan.
 
+```visual
+{"jenis":"alur","judul":"Saat berdiri mendadak","langkah":[{"t":"Darah berkumpul di tungkai","nada":"warn"},{"t":"Venous return dan curah jantung turun","nada":"bad"},{"t":"Baroreseptor mengurangi sinyal","nada":"info"},{"t":"Simpatis naik: denyut dan tahanan naik","nada":"good"},{"t":"Tekanan pulih","nada":"good"}]}
+```
+
+## Regulasi Jangka Pendek: Refleks Saraf
+
+Bekerja dalam hitungan detik lewat **baroreseptor**:
+
+- **Sinus karotis** → aferen **n. glossopharyngeus (IX)**.
+- **Arkus aorta** → aferen **n. vagus (X)**.
+
+Tekanan naik → firing naik → simpatis turun dan parasimpatis naik. Tekanan turun → sebaliknya: HR, kontraktilitas, vasokonstriksi arteriol (alfa-1), dan venokonstriksi naik. Pada percobaan hewan, denervasi baroreseptor arteri membuat tekanan arteri naik dan sangat berubah-ubah.
+
+**Reseptor tekanan rendah** di atrium dan arteri pulmonalis mendeteksi perubahan volume; reseptor ini tidak mendeteksi tekanan arteri sistemik.
+
+## Sistem Renin-Angiotensin-Aldosteron
+
+1. **Renin** dilepas sel **jukstaglomerular** saat perfusi ginjal turun, simpatis (beta-1) aktif, atau **makula densa** mendeteksi NaCl tubulus distal yang rendah.
+2. Renin memecah **angiotensinogen** (dari hati) menjadi **angiotensin I**.
+3. **ACE** (terutama di paru) mengubahnya menjadi **angiotensin II**.
+4. **Angiotensin II**: vasokonstriksi kuat, merangsang haus dan ADH, menahan Na+ di ginjal, dan memicu **aldosteron** (reabsorpsi Na+ di nefron distal).
+
+**ADH** menambah reabsorpsi air (penting saat hipovolemia). Aldosteron mulai naik dalam hitungan menit.
+
+**ANP** dilepas saat atrium teregang: natriuresis meningkat dan RAAS ditekan, melawan retensi volume.
+
+![Alur renin, angiotensin, dan aldosteron.](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2626_Renin_Aldosterone_Angiotensin.jpg/960px-2626_Renin_Aldosterone_Angiotensin.jpg "2626 Renin Aldosterone Angiotensin, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+## Regulasi Jangka Panjang: Ginjal dan Cairan Tubuh
+
+Penentu utama tekanan jangka panjang adalah **keseimbangan garam dan air oleh ginjal**, berlangsung beberapa jam sampai hari.
+
+- **Pressure natriuresis**: tekanan naik → ekskresi Na+ dan air naik → volume ECF turun → tekanan kembali turun.
+- Keseimbangan tercapai pada tekanan saat **keluaran garam dan air sama dengan asupan**.
+- Bila pengaturan angiotensin II normal, kurva natriuresis **curam**: asupan garam berubah banyak, tekanan hanya berubah sedikit.
+- Angiotensin II berlebih tidak membuat volume ECF membengkak besar, karena kenaikan tekanan menambah ekskresi Na+ (tekanan tetap tinggi).
+- Tekanan naik lama → baroreseptor menurunkan simpatis ginjal → ekskresi Na+ dan air naik → volume darah berkurang bertahap.
+
+> [!klinis] Hipertensi kronik
+> Gangguan kemampuan ginjal mengekskresikan garam menggeser titik tekanan ke angka lebih tinggi. Karena itu diuretik, penghambat ACE, dan ARB menjadi bagian terapi.
+
 ## Ringkasan Super High-Yield {highyield}
 
 **Dual pump**: right heart → pulmonary circulation; left heart → systemic circulation.
@@ -329,37 +384,24 @@ Standing → venous pooling → venous return ↓ → EDV ↓ → SV ↓ → CO 
 
 ## Flashcard {kartu}
 
-- [Flow, Pressure, dan Resistance] Pada Flow, Pressure, dan Resistance, apa konsep dasarnya? :: Flow (Q) = ΔP / R.
-- [Pulse Pressure] Pada Pulse Pressure, apa rumusnya (Fisiologi Tekanan Darah & Regulasinya)? :: Pulse Pressure = systolic pressure − diastolic pressure.
-- [Mean Arterial Pressure] Apa yang dimaksud dengan Contoh sumber pada Mean Arterial Pressure? :: 124/82 mmHg → PP = 42 mmHg → MAP ≈ 82 + 14 = 96 mmHg.
-- [Total Peripheral Resistance] Apa yang dimaksud dengan Vasoconstriction pada Total Peripheral Resistance? :: Radius ↓ → resistance ↑ → pada kondisi lain sama, pressure cenderung ↑ dan flow ke bed tersebut cenderung ↓.
-- [Contoh Hitung Net Filtration] Jelaskan Net outward force dalam konteks Contoh Hitung Net Filtration. :: (35 + 1) − (25 + 0) = 11 mmHg keluar kapiler.
-- [Shear Stress dan Endothelium] Apa yang dimaksud dengan Poin pada Shear Stress dan Endothelium? :: Shear stress dapat menyebabkan vasodilation melalui respons endothelium, termasuk pelepasan nitric oxide.
-- [Pulmonary vs Systemic Circulation] Pada Pulmonary vs Systemic Circulation, apa perbedaannya terutamanya? :: Pulmonary circuit beroperasi pada pressure/resistance lebih rendah dibanding systemic circuit.
-- [Respiratory Pump] Apa yang dimaksud dengan Poin pada Respiratory Pump (Fisiologi Tekanan Darah & Regulasinya)? :: Right atrial pressure menjadi lebih negatif → gradient dari peripheral veins menuju thorax meningkat → venous return meningkat.
-- [Venoconstriction] Pada Venoconstriction, apa efeknya (Fisiologi Tekanan Darah & Regulasinya)? :: Venous return dan preload dapat meningkat.
-- [Baroreceptor Reflex] Apa yang dimaksud dengan Respons pusat pada Baroreceptor Reflex (Fisiologi Tekanan Darah & Regulasinya)? :: Sympathetic ↑ dan parasympathetic ↓.
-- [Efek Parasimpatis] Pada Efek Parasimpatis, apa efek utamanya (Fisiologi Tekanan Darah & Regulasinya)? :: Heart rate ↓ dan AV nodal conduction ↓.
-- [Respons terhadap Kehilangan Volume] Apa yang dimaksud dengan Kompensasi cepat pada Respons terhadap Kehilangan Volume? :: Sympathetic ↑ → tachycardia + vasoconstriction + venoconstriction.
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang perlu diketahui tentang Dual pump pada Fisiologi Tekanan Darah & Regulasinya? :: Right heart → pulmonary circulation; left heart → systemic circulation
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang dimaksud dengan Vena pada Fisiologi Tekanan Darah & Regulasinya? :: High compliance reservoir
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang dimaksud dengan Arteriol pada Fisiologi Tekanan Darah & Regulasinya? :: Resistance vessels
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang perlu diketahui tentang Electrical pada Fisiologi Tekanan Darah & Regulasinya? :: SA → AV → His → bundle branches → Purkinje
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang dimaksud dengan SA node pada Fisiologi Tekanan Darah & Regulasinya? :: Automaticity/funny current
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang dimaksud dengan Phase 2 pada Fisiologi Tekanan Darah & Regulasinya? :: Ca2+ plateau
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang perlu diingat tentang Long refractory period pada Fisiologi Tekanan Darah & Regulasinya? :: No tetanus
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang perlu diingat tentang Preload ↑ pada Fisiologi Tekanan Darah & Regulasinya? :: SV cenderung ↑
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang perlu diingat tentang Afterload ↑ pada Fisiologi Tekanan Darah & Regulasinya? :: ESV ↑, SV ↓
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang perlu diingat tentang Contractility ↑ pada Fisiologi Tekanan Darah & Regulasinya? :: ESV ↓, SV ↑
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang perlu diketahui tentang Venous return pada Fisiologi Tekanan Darah & Regulasinya? :: Blood volume + venous tone + muscle pump + respiratory pump + valves
-- [Fisiologi Tekanan Darah & Regulasinya] Apa yang perlu diketahui tentang Exam anchor pada Fisiologi Tekanan Darah & Regulasinya? :: Electrical event comes first, then mechanical response
-- [Faktor yang Meningkatkan Venous Return] Sebutkan faktor penting pada Faktor yang Meningkatkan Venous Return. :: • Blood volume
-  • Venous tone
-  • Skeletal muscle pump
-  • Respiratory pump
-  • Pressure gradient menuju right atrium
-  • One-way venous valves
-- [Radius adalah Faktor Hemodinamik yang Sangat Kuat] Apa poin high-yield (pearl) tentang Radius adalah Faktor Hemodinamik yang Sangat Kuat? :: Arteriol adalah resistance vessels karena perubahan tonusnya sangat efektif mengubah resistance.
-- [Shear Stress dan Endothelium] Apa poin high-yield (pearl) tentang Shear Stress dan Endothelium? :: Bukan sekadar “dilatasi mekanis langsung” smooth muscle.
-- [Distribusi Cardiac Output saat Istirahat] Apa poin high-yield (pearl) tentang Distribusi Cardiac Output saat Istirahat? :: Organ dengan flow total tertinggi tidak selalu sama dengan organ dengan flow per gram jaringan tertinggi.
-- [Respons pada Orthostatic Stress] Apa jebakan yang sering muncul pada soal tentang Respons pada Orthostatic Stress? :: Yang turun paling awal adalah venous return; sympathetic activity justru meningkat sebagai kompensasi.
+- [Hemodinamik] Bagaimana rumus hubungan aliran, tekanan, dan resistensi? :: Aliran = beda tekanan / resistensi.
+- [Hemodinamik] Bagaimana pengaruh jari-jari pembuluh terhadap resistensi aliran? :: Resistensi berbanding terbalik dengan jari-jari pangkat empat.
+- [Hemodinamik] Bagaimana cara menghitung mean arterial pressure istirahat? :: Diastolik + 1/3 tekanan nadi.
+- [Hemodinamik] Pembuluh apa yang menjadi penentu utama resistensi perifer? :: Arteriol.
+- [Hemodinamik] Mengapa vena disebut pembuluh penampung darah? :: Compliance tinggi sehingga menampung banyak volume.
+- [Hemodinamik] Apa saja faktor yang meningkatkan venous return? :: Volume darah, tonus vena, pompa otot, pompa napas, dan katup.
+- [Refleks] Di mana letak baroreseptor arteri pada tubuh? :: Sinus karotis dan arkus aorta.
+- [Refleks] Saraf apa membawa sinyal dari arkus aorta? :: Nervus vagus.
+- [Refleks] Apa yang terjadi pada baroreseptor saat tekanan naik? :: Firing meningkat sehingga simpatis turun.
+- [Refleks] Apa perubahan pertama saat seseorang berdiri mendadak? :: Darah terkumpul di tungkai sehingga venous return turun.
+- [RAAS] Sel apa di ginjal yang melepaskan renin? :: Sel jukstaglomerular.
+- [RAAS] Apa yang dideteksi oleh makula densa ginjal? :: Kadar NaCl cairan tubulus distal.
+- [RAAS] Apa substrat enzim renin dalam darah? :: Angiotensinogen dari hati.
+- [RAAS] Apa fungsi enzim ACE dalam RAAS? :: Mengubah angiotensin I menjadi angiotensin II.
+- [RAAS] Sebutkan efek utama angiotensin II pada tubuh. :: Vasokonstriksi, haus, ADH, aldosteron, retensi Na+.
+- [RAAS] Apa efek aldosteron pada tubulus ginjal distal? :: Meningkatkan reabsorpsi Na+.
+- [RAAS] Apa efek ANP pada natrium dan RAAS? :: Meningkatkan natriuresis dan menekan RAAS.
+- [Jangka panjang] Organ apa penentu tekanan darah jangka panjang? :: Ginjal lewat keseimbangan garam dan air.
+- [Jangka panjang] Apa yang dimaksud dengan pressure natriuresis? :: Kenaikan tekanan arteri menambah ekskresi Na+ dan air.
+- [Jangka panjang] Mengapa angiotensin II berlebih tidak menimbun banyak cairan? :: Tekanan yang naik menambah ekskresi natrium oleh ginjal.
+- [Jangka panjang] Mana lebih cepat, refleks saraf atau mekanisme ginjal? :: Refleks saraf dalam detik; ginjal dalam jam sampai hari.

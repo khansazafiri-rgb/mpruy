@@ -76,6 +76,12 @@ Na+ masuk mengikuti electrochemical gradient sehingga membrane potential bergera
 
 **Proses bersifat regenerative**: depolarization → lebih banyak Na+ channels terbuka → lebih banyak Na+ influx.
 
+![Fase-fase potensial aksi, ambang, dan periode refrakter.](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Action_potential.svg/960px-Action_potential.svg.png "Action potential, Original by en:User:Chris 73 , updated by en:User:Diberri , , via Wikimedia Commons, CC BY-SA 3.0")
+
+```visual
+{"jenis":"kurva","judul":"Potensial aksi neuron","seri":[{"nama":"Vm","nada":"info","titik":[[0,-70],[0.6,-70],[1,-55],[1.4,30],[2,-20],[2.4,-75],[2.8,-80],[3.6,-70],[4,-70]]}],"x":{"label":"Waktu (ms)","min":0,"max":4,"tanda":[{"x":0,"t":"0"},{"x":1,"t":"1"},{"x":2,"t":"2"},{"x":3,"t":"3"},{"x":4,"t":"4"}]},"y":{"label":"Potensial membran (mV)","min":-90,"max":40,"tanda":[{"y":-90,"t":"-90"},{"y":-70,"t":"-70"},{"y":-55,"t":"-55"},{"y":0,"t":"0"},{"y":30,"t":"30"}]},"sorot":[{"x":1,"t":"Ambang"},{"x":1.4,"t":"Puncak"}],"kualitatif":true}
+```
+
 ## Voltage-Gated Na+ Channel: Activation dan Inactivation
 
 Voltage-gated Na+ channel memiliki gating behavior penting:
@@ -108,6 +114,10 @@ Fungsi:
 - membatasi maximal firing frequency;
 - membantu menjaga propagasi efektif satu arah di axon.
 
+```visual
+{"jenis":"banding","judul":"Periode refrakter","panel":[{"judul":"Absolut","nilai":["Terbuka atau inaktif","Tidak bisa"],"nada":"bad"},{"judul":"Relatif","nilai":["Sebagian sudah pulih, kalium masih keluar","Bisa, dengan rangsang lebih kuat"],"nada":"warn"}],"baris":["Kanal natrium","Bisa dipicu lagi"]}
+```
+
 ## Relative Refractory Period
 
 Pada relative refractory period, action potential masih dapat terjadi tetapi membutuhkan stimulus lebih kuat.
@@ -137,6 +147,8 @@ Pada myelinated axon, myelin:
 Action potential diregenerasi terutama di nodes of Ranvier sehingga impuls tampak “melompat” node ke node—saltatory conduction.
 
 **Hasilnya**: conduction lebih cepat dan hemat energi.
+
+![Perambatan potensial aksi pada akson bermielin.](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Propagation_of_action_potential_along_myelinated_nerve_fiber_en.svg/960px-Propagation_of_action_potential_along_myelinated_nerve_fiber_en.svg.png "Propagation of action potential along myelinated nerve fiber en, Helixitta, via Wikimedia Commons, CC BY-SA 4.0")
 
 ## Faktor yang Mempengaruhi Conduction Velocity
 
@@ -288,6 +300,12 @@ Terminasi neurotransmitter melalui:
 - enzymatic degradation;
 - diffusion.
 
+![Susunan sinaps kimiawi.](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/1225_Chemical_Synapse.jpg/960px-1225_Chemical_Synapse.jpg "1225 Chemical Synapse, Young, KA., Wise, JA., DeSaix, P., Kruse, DH., Poe, B., John, via Wikimedia Commons, CC BY 4.0")
+
+```visual
+{"jenis":"alur","judul":"Transmisi sinaps kimia","langkah":[{"t":"Potensial aksi tiba di terminal","nada":"info"},{"t":"Kalsium masuk","nada":"warn"},{"t":"Vesikel melepas neurotransmiter","nada":"warn"},{"t":"Terikat reseptor pascasinaps","nada":"good"},{"t":"Dihentikan: diurai, diserap kembali, atau berdifusi","nada":"info"}]}
+```
+
 ## Integrasi Postsinaptik: Temporal dan Spatial Summation
 
 **Temporal summation**: satu input presinaptik firing berulang dengan interval pendek sehingga postsynaptic potentials menumpuk.
@@ -394,6 +412,8 @@ Fungsi:
 
 > [!klinis] Contoh klinis
 > Patellar reflex.
+
+![Lengkung refleks patella.](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Patellar_tendon_reflex_arc.png/960px-Patellar_tendon_reflex_arc.png "Patellar tendon reflex arc, Amiya Sarkar, via Wikimedia Commons, CC BY-SA 4.0")
 
 ## Muscle Spindle
 
@@ -545,13 +565,6 @@ Heart rate, blood pressure, dan metabolic activity umumnya menurun.
 
 Siklus NREM–REM berulang sekitar 90 menit dengan REM makin panjang menjelang pagi.
 
-## EEG High-Yield {highyield}
-
-- **Awake relaxed eyes closed**: alpha rhythm.
-- **Alert/active thinking**: beta activity.
-- **NREM deep sleep**: delta waves dominan.
-- REM menunjukkan low-amplitude mixed-frequency EEG yang dapat menyerupai keadaan terjaga meski skeletal muscle mengalami atonia.
-
 ## Clinical Correlations High-Yield {klinis}
 
 **Multiple sclerosis**: CNS demyelination → conduction terganggu.
@@ -591,74 +604,90 @@ Parallel modulators:
 - ANS for visceral adaptation;
 - limbic/hypothalamic networks for emotional-autonomic integration.
 
+## Sambungan Neuromuskular (NMJ)
+
+1. Potensial aksi tiba di terminal saraf motorik.
+2. Kanal **Ca2+** berpintu tegangan terbuka, Ca2+ masuk.
+3. Vesikel berisi **asetilkolin** berfusi dan melepaskan isinya (eksositosis).
+4. ACh mengikat **reseptor nikotinik** di motor end plate; kanal kation terbuka.
+5. Muncul **end-plate potential** (graded, sebanding jumlah ACh) yang normalnya cukup untuk memicu potensial aksi otot.
+6. **Asetilkolinesterase** di celah sinaps memecah ACh menjadi asetat dan kolin; kolin diambil kembali secara aktif untuk membuat ACh baru.
+
+Seluruh urutan berlangsung sekitar 5–10 milidetik. Pelepasan terjadi dalam paket vesikel (**kuantal**); satu vesikel spontan menimbulkan *miniature end-plate potential*. Bila amplitudonya normal tetapi jumlahnya berkurang, gangguannya di presinaps. Membran vesikel didaur ulang lalu diisi ulang oleh protein pengangkut; cadangan di terminal cukup untuk beberapa ribu impuls.
+
+> [!klinis] Obat dan toksin
+> - **Botulinum**: menghambat pelepasan ACh → lumpuh flaksid.
+> - **Tetanus**: menghambat pelepasan GABA dan glisin dari interneuron → spasme.
+> - **Penyekat nikotinik kompetitif** (mis. pankuronium): end-plate potential mengecil.
+> - **Penghambat asetilkolinesterase**: kerja ACh memanjang.
+> - **Anestetik lokal**: memblok kanal Na+ berpintu tegangan sehingga potensial aksi tidak merambat.
+> - Toksin yang mencegah inaktivasi kanal Na+ membuat depolarisasi berkepanjangan.
+
+## Neurotransmiter dan Reseptor
+
+- **Glutamat**: eksitatorik utama SSP, termasuk banyak jaras sensorik ke korteks. Reseptor **NMDA** meloloskan Ca2+ saat membran cukup terdepolarisasi, penting untuk plastisitas (LTP).
+- **GABA**: inhibitorik utama otak. GABA-A membuka kanal Cl− (cepat); GABA-B lewat protein G (lambat).
+- **Glisin**: inhibitorik penting di medula spinalis.
+- **Asetilkolin**: NMJ dan sistem otonom.
+- **Dopamin**: gerakan, motivasi, reward. Berkurangnya jalur nigrostriatal → parkinsonisme.
+- **Norepinefrin**: kewaspadaan, perhatian, respons stres.
+- **Serotonin**: dari nukleus raphe median batang otak ke otak (termasuk hipotalamus) dan kornu dorsalis medula spinalis; mood, tidur, nyeri. **SSRI** menghambat reuptake-nya.
+
+**Sifat eksitatorik atau inhibitorik ditentukan reseptornya**, bukan semata-mata neurotransmiternya.
+
+- **Ionotropik**: reseptornya sendiri kanal ion, cepat (contoh nikotinik).
+- **Metabotropik**: lewat protein G dan second messenger, lebih lambat dan lama.
+
+## Plastisitas dan Modulasi di Sinaps
+
+- **Keterlambatan sinaptik**: waktu untuk melepas, mendifusikan, dan mengikat neurotransmiter.
+- **Fasilitasi**: sisa Ca2+ di terminal setelah rangsang beruntun memperbesar pelepasan berikutnya. Ca2+ ekstrasel tinggi menaikkan peluang fusi vesikel; Ca2+ rendah menurunkan pelepasan.
+- **Kelelahan sinaps**: cadangan vesikel siap lepas menipis; ini membatasi eksitasi berlebihan.
+- **Inhibisi presinaps**: Ca2+ yang masuk ke terminal berkurang (misalnya konduktansi K+ terminal naik).
+- **Shunting inhibition**: kanal Cl− terbuka, arus eksitatorik "bocor" sehingga EPSP gagal mencapai ambang. Paling efektif bila dekat axon hillock.
+
+## Mengapa Potensial Aksi Satu Arah
+
+Segmen yang baru dilewati masih **refrakter**. Bila akson dirangsang di tengah secara buatan, impuls merambat ke dua arah karena kedua sisinya belum refrakter.
+
+Mielin juga **menghemat energi**: pertukaran ion hanya di nodus Ranvier, sehingga pompa Na+/K+ bekerja lebih ringan. Suhu dingin memperlambat konduksi.
+
+## EEG High-Yield {highyield}
+
+- **Awake relaxed eyes closed**: alpha rhythm.
+- **Alert/active thinking**: beta activity.
+- **NREM deep sleep**: delta waves dominan.
+- REM menunjukkan low-amplitude mixed-frequency EEG yang dapat menyerupai keadaan terjaga meski skeletal muscle mengalami atonia.
+
 ## Flashcard {kartu}
 
-- [Depolarization, Repolarization, Hyperpolarization] Jelaskan Depolarization pada Depolarization, Repolarization, Hyperpolarization (Fisiologi Saraf: Potensial Aksi & Sinaps). :: Membrane potential menjadi kurang negatif / lebih positif.
-- [Depolarization, Repolarization, Hyperpolarization] Jelaskan Repolarization pada Depolarization, Repolarization, Hyperpolarization (Fisiologi Saraf: Potensial Aksi & Sinaps). :: Kembali menuju resting value setelah depolarization.
-- [Temporal dan Spatial Summation] Apa yang dimaksud dengan Temporal summation pada Temporal dan Spatial Summation? :: Stimulus berulang cepat dari input yang sama bertumpuk sebelum respons sebelumnya hilang.
-- [Fase Depolarisasi Action Potential] Jelaskan Proses bersifat regenerative dalam konteks Fase Depolarisasi Action Potential. :: Depolarization → lebih banyak Na+ channels terbuka → lebih banyak Na+ influx.
-- [Peta Besar Fisiologi Sensorimotor] Apa yang dimaksud dengan integration pada Fisiologi Saraf: Potensial Aksi & Sinaps? :: Memproses dan memilih respons
-- [Organisasi Sistem Saraf] Jelaskan Central nervous system (CNS) dalam konteks Organisasi Sistem Saraf. :: Otak dan medula spinalis.
-- [Tiga Tingkat Fungsional CNS] Jelaskan Lower brain level dalam konteks Tiga Tingkat Fungsional CNS. :: Medulla, pons, midbrain, hypothalamus, thalamus, cerebellum, basal ganglia.
-- [Neuron: Unit Fungsional] Pada Neuron: Unit Fungsional, apa klasifikasi strukturalnya? :: Multipolar, bipolar, pseudounipolar.
-- [Glial Cells] Apa yang dimaksud dengan Oligodendrocytes pada Glial Cells (Fisiologi Saraf: Potensial Aksi & Sinaps)? :: Membentuk myelin di CNS; satu sel dapat memielinisasi beberapa segmen akson.
-- [Glial Cells] Apa yang dimaksud dengan Microglia pada Glial Cells (Fisiologi Saraf: Potensial Aksi & Sinaps)? :: Sel imun/fagosit CNS.
-- [Cerebrospinal Fluid (CSF)] Pada Cerebrospinal Fluid, apa alur klasiknya (Fisiologi Saraf: Potensial Aksi & Sinaps)? :: Lateral ventricles → foramen Monro → third ventricle → aqueduct of Sylvius → fourth ventricle → foramina Luschka/Magendie → subarachnoid space → arachnoid granulations → dural venous sinuses.
-- [Integrasi Postsinaptik: Temporal dan Spatial Summation] Jelaskan Spatial summation pada Integrasi Postsinaptik: Temporal dan Spatial Summation (Fisiologi Saraf: Potensial Aksi & Sinaps). :: Beberapa input presinaptik aktif hampir bersamaan dan efeknya dijumlahkan.
-- [Presynaptic dan Postsynaptic Modulation] Apa yang dimaksud dengan Presynaptic facilitation pada Presynaptic dan Postsynaptic Modulation? :: Meningkatkan transmitter release.
-- [Sistem Motorik: Peta Besar] Apa yang dimaksud dengan cerebral cortex pada Sistem Motorik: Peta Besar? :: Voluntary command/planning
-- [Sistem Motorik: Peta Besar] Apa yang dimaksud dengan basal ganglia pada Sistem Motorik: Peta Besar? :: Selection/initiation dan suppression gerakan
-- [Sistem Motorik: Peta Besar] Apa yang dimaksud dengan brainstem pada Sistem Motorik: Peta Besar? :: Posture dan automatic motor patterns
-- [Sistem Motorik: Peta Besar] Jelaskan lower motor neuron dalam konteks Sistem Motorik: Peta Besar. :: Langsung menuju skeletal muscle.
-- [Upper vs Lower Motor Neuron] Apa yang dimaksud dengan LMN pada Upper vs Lower Motor Neuron? :: Anterior horn cell atau motor cranial nucleus → peripheral nerve → skeletal muscle.
-- [Corticospinal Tract] Jelaskan Anterior corticospinal tract (Fisiologi Saraf: Potensial Aksi & Sinaps). :: Lebih terkait axial/proximal muscles dan banyak memiliki bilateral influence.
-- [Brainstem / Extrapyramidal Motor Pathways] Apa yang dimaksud dengan Reticulospinal pada Brainstem / Extrapyramidal Motor Pathways? :: Posture, locomotion, muscle tone, autonomic-motor integration.
-- [Reciprocal Inhibition] Jelaskan Contoh stretch reflex dalam konteks Reciprocal Inhibition (Fisiologi Saraf: Potensial Aksi & Sinaps). :: Quadriceps excitation disertai inhibition hamstrings.
-- [Memory: Declarative vs Nondeclarative] Apa yang dimaksud dengan Nondeclarative/implicit memory pada Memory: Declarative vs Nondeclarative? :: Skills, habits, conditioning, procedural learning; melibatkan basal ganglia, cerebellum, dan sistem lain tergantung jenisnya.
-- [Short-Term vs Long-Term Memory] Jelaskan Long-term memory pada Short-Term vs Long-Term Memory (Fisiologi Saraf: Potensial Aksi & Sinaps). :: Memerlukan consolidation, perubahan synaptic strength, gene expression, dan structural remodeling.
-- [Sleep: NREM vs REM] Jelaskan REM pada Sleep: NREM vs REM (Fisiologi Saraf: Potensial Aksi & Sinaps). :: Rapid eye movements, vivid dreaming, cortical activity relatif tinggi, skeletal muscle atonia, autonomic variability.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Peripheral neuropathy pada Clinical Correlations High-Yield? :: Dapat memengaruhi sensory dan motor fibers.
-- [Clinical Correlations High-Yield] Apa yang dimaksud dengan Parkinson disease pada Clinical Correlations High-Yield? :: Dopamine nigrostriatal berkurang.
-- [Peta Besar Fisiologi Sensorimotor] Sebutkan tiga fungsi besar pada Fisiologi Saraf: Potensial Aksi & Sinaps. :: • Sensory input: mendeteksi perubahan internal dan eksternal
-  • Integration: memproses dan memilih respons
-  • Motor output: menghasilkan respons melalui otot atau kelenjar
-- [Organisasi Sistem Saraf] Sebutkan hal-hal penting tentang Eferen pada Organisasi Sistem Saraf (Fisiologi Saraf: Potensial Aksi & Sinaps). :: • Somatic motor → skeletal muscle
-  • Autonomic motor → smooth muscle, cardiac muscle, glands
-- [Tiga Tingkat Fungsional CNS] Sebutkan hal-hal penting tentang Spinal cord level pada Tiga Tingkat Fungsional CNS. :: • Jalur naik sensorik dan turun motorik
-  • Pusat banyak refleks cepat
-- [Electrical vs Chemical Synapse] Sebutkan hal-hal penting tentang Electrical synapse pada Electrical vs Chemical Synapse (Fisiologi Saraf: Potensial Aksi & Sinaps). :: • Melalui gap junction
-  • Delay minimal
-  • Sering bidirectional
-  • Baik untuk sinkronisasi
-- [Electrical vs Chemical Synapse] Sebutkan hal-hal penting tentang Chemical synapse pada Electrical vs Chemical Synapse (Fisiologi Saraf: Potensial Aksi & Sinaps). :: • Neurotransmitter melalui synaptic cleft
-  • Memiliki synaptic delay
-  • Secara fisiologis unidirectional dari presinaptik ke postsinaptik
-  • Jauh lebih mudah dimodulasi
-- [Tanda Lesi UMN] Sebutkan pola klasik setelah fase akut pada Tanda Lesi UMN. :: • Weakness
-  • Spasticity
-  • Hyperreflexia
-  • Increased tone
-  • Babinski positive
-  • Mild disuse atrophy
-- [Cerebellum] Sebutkan fungsi utama pada Cerebellum (Fisiologi Saraf: Potensial Aksi & Sinaps). :: • Koordinasi
-  • Timing
-  • Balance
-  • Error correction
-  • Motor learning
-- [Higher Brain Function] Sebutkan hal-hal penting tentang Korteks serebri mendukung pada Higher Brain Function. :: • Perception
-  • Planning
-  • Language
-  • Executive function
-  • Attention
-  • Consciousness
-  • Memory
-- [Limbic System dan Hypothalamus] Sebutkan limbic circuits terkait pada Limbic System dan Hypothalamus. :: • Emotion
-  • Motivation
-  • Reward
-  • Memory
-- [Master Flow Sensorimotor] Sebutkan hal-hal penting tentang Parallel modulators pada Master Flow Sensorimotor (Fisiologi Saraf: Potensial Aksi & Sinaps). :: • Spinal reflex circuits
-  • Cerebellum for error correction
-  • Basal ganglia for movement selection
-  • ANS for visceral adaptation
-  • Limbic/hypothalamic networks for emotional-autonomic integration
-- [Parkinsonism dan Basal Ganglia] Apa poin high-yield (pearl) tentang Parkinsonism dan Basal Ganglia? :: Basal ganglia tidak langsung mengirim LMN ke otot; efeknya dimediasi melalui thalamocortical dan brainstem motor circuits.
+- [Potensial] Apa beda graded potential dengan potensial aksi? :: Graded: amplitudo sesuai rangsang dan meluruh; aksi: all-or-none dan merambat tanpa meluruh.
+- [Potensial] Ion apa penyebab depolarisasi cepat potensial aksi? :: Na+ masuk lewat kanal berpintu tegangan.
+- [Potensial] Apa dua hal yang menyebabkan repolarisasi neuron? :: Inaktivasi kanal Na+ dan keluarnya K+.
+- [Potensial] Mengapa terjadi hiperpolarisasi setelah potensial aksi? :: Kanal K+ berpintu tegangan menutup lambat.
+- [Potensial] Apa penyebab periode refrakter absolut pada akson? :: Kanal Na+ masih dalam keadaan inaktif.
+- [Potensial] Bagaimana intensitas rangsang disandikan oleh saraf? :: Lewat frekuensi potensial aksi dan rekrutmen.
+- [Potensial] Di mana potensial aksi neuron biasanya dimulai? :: Axon hillock atau segmen awal akson.
+- [Potensial] Apa dua faktor yang mempercepat konduksi saraf? :: Diameter akson besar dan mielinisasi.
+- [Potensial] Apa fungsi mielin terhadap sifat listrik membran? :: Menaikkan resistensi dan menurunkan kapasitans membran.
+- [Potensial] Mengapa hiperkalemia berat justru menurunkan eksitabilitas? :: Depolarisasi menetap menginaktivasi kanal Na+.
+- [Sinaps] Apa pemicu langsung fusi vesikel neurotransmiter? :: Masuknya Ca2+ ke terminal presinaps.
+- [Sinaps] Apa keunggulan sinaps listrik lewat gap junction? :: Transmisi sangat cepat dan bisa dua arah.
+- [Sinaps] Bagaimana IPSP lewat reseptor GABA-A terjadi? :: Cl- masuk ke neuron postsinaps.
+- [Sinaps] Apa beda penjumlahan spasial dan temporal neuron? :: Spasial dari beberapa sinaps; temporal dari satu sinaps berulang cepat.
+- [Sinaps] Apa beda reseptor ionotropik dan metabotropik? :: Ionotropik berupa kanal (cepat); metabotropik lewat protein G (lambat).
+- [Sinaps] Apa yang menentukan efek eksitatorik suatu neurotransmiter? :: Jenis reseptor di membran postsinaps.
+- [Sinaps] Apa neurotransmiter eksitatorik utama di otak? :: Glutamat.
+- [NMJ] Reseptor apa yang ada di motor end plate? :: Reseptor nikotinik asetilkolin.
+- [NMJ] Enzim apa yang mengakhiri kerja asetilkolin di NMJ? :: Asetilkolinesterase (menjadi asetat dan kolin).
+- [NMJ] Bagaimana toksin botulinum menimbulkan kelemahan otot? :: Menghambat pelepasan asetilkolin presinaps.
+- [NMJ] Mengapa toksin tetanus menyebabkan spasme otot? :: Pelepasan GABA dan glisin terhambat sehingga motor neuron tidak diinhibisi.
+- [Motorik dan refleks] Apa beda muscle spindle dan Golgi tendon organ? :: Spindle mendeteksi panjang (Ia); GTO mendeteksi tegangan (Ib).
+- [Motorik dan refleks] Apa tujuan koaktivasi motor neuron alfa dan gamma? :: Menjaga spindle tetap peka saat otot memendek.
+- [Motorik dan refleks] Sebutkan tanda khas lesi upper motor neuron. :: Spastisitas, hiperrefleksia, dan Babinski positif.
+- [Motorik dan refleks] Sebutkan tanda khas lesi lower motor neuron. :: Flaksid, arefleksia, atrofi, dan fasikulasi.
+- [Motorik dan refleks] Apa akibat utama lesi pada serebelum? :: Ataksia, dismetria, dan tremor intensi tanpa kelumpuhan.
+- [Fungsi luhur dan tidur] Struktur apa penting untuk membentuk memori deklaratif? :: Hipokampus.
+- [Fungsi luhur dan tidur] Sel glia apa pembentuk mielin di SSP dan SST? :: Oligodendrosit di SSP; sel Schwann di saraf tepi.
+- [Fungsi luhur dan tidur] Apa gelombang EEG dominan pada tidur dalam? :: Gelombang delta (NREM N3).
+- [Fungsi luhur dan tidur] Apa ciri khas fase tidur REM? :: Mimpi jelas, mata bergerak cepat, atonia otot rangka.

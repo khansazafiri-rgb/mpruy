@@ -22,6 +22,10 @@ Sinoatrial (SA) node di atrium kanan merupakan pacemaker fisiologis; impuls meny
 
 **REGULER + QRS SEMPIT**: pertimbangkan sinus tachycardia, AVNRT, orthodromic AVRT, focal atrial tachycardia, flutter dengan blok AV tetap. IREGULER + QRS SEMPIT: AF, atrial flutter dengan konduksi variabel, multifocal atrial tachycardia (MAT), atau banyak premature atrial contractions. REGULER + QRS LEBAR: VT monomorfik sampai terbukti bukan, SVT dengan aberrancy/bundle branch block, antidromic AVRT, paced ventricular rhythm. IREGULER/POLIMORFIK + QRS LEBAR: pre-excited AF, polymorphic VT/torsades, irregular SVT dengan aberrancy, atau VF yang biasanya tanpa nadi. Jika diagnosis wide-complex tachycardia belum pasti, jangan menganggapnya aman untuk obat penghambat AV node [1,3].
 
+```visual
+{"jenis":"pohon","judul":"Membaca takikardia","simpul":{"q":{"tanya":"Kompleks QRS?","opsi":[{"t":"Sempit","ke":"a"},{"t":"Lebar","ke":"b"}]},"a":{"tanya":"Iramanya?","opsi":[{"t":"Teratur","ke":"r1"},{"t":"Tidak teratur","ke":"r2"}]},"b":{"tanya":"Iramanya?","opsi":[{"t":"Teratur","ke":"r3"},{"t":"Tidak teratur","ke":"r4"}]},"r1":{"hasil":"Sinus takikardia, AVNRT, AVRT, flutter","nada":"info"},"r2":{"hasil":"AF, flutter blok variabel, atau MAT","nada":"warn"},"r3":{"hasil":"Anggap VT sampai terbukti lain","nada":"bad"},"r4":{"hasil":"AF dengan aberansi, AF pre-eksitasi, atau VT polimorfik","nada":"bad"}},"labelHasil":"Pertimbangan","mulai":"q"}
+```
+
 ## Takikardia sinus: respons fisiologis atau manifestasi penyakit dasar
 
 Sinus tachycardia memiliki gelombang P sinus sebelum setiap QRS dengan hubungan PR konsisten dan percepatan HR; onset dan terminasi biasanya bertahap. Penyebab umum meliputi demam, infeksi, nyeri, ansietas, hipovolemia, anemia, hipoksia, emboli paru, hipertiroid, gagal jantung, syok dan stimulansia. Penanganan utamanya menemukan serta mengatasi penyebab, bukan otomatis memberi adenosine atau antiaritmia. Frekuensi nadi tinggi dapat menjadi kompensasi terhadap penurunan stroke volume; memblokir laju tanpa memperbaiki syok bisa memperburuk perfusi. Inappropriate sinus tachycardia merupakan diagnosis khusus setelah penyebab sekunder disingkirkan [2].
@@ -126,6 +130,10 @@ Dalam 2:1 AV block hanya satu dari dua P yang dihantarkan, sehingga belum tentu 
 
 ![EKG KLINIS complete (third-degree) atrioventricular block. Cari gelombang P yang berjalan sendiri tanpa hubungan tetap terhadap QRS serta escape rhythm ventrikel/junction; bedakan AV dissociation dari dropped beats Mobitz II.](https://lh3.googleusercontent.com/d/1cBpmIKfaWdoQBc7NtPDMOKgp068dks7s "James Heilman, MD. Wikimedia Commons")
 
+```visual
+{"jenis":"banding","judul":"Derajat blok AV","panel":[{"judul":"Derajat 1","nilai":["PR panjang, semua P diteruskan","Umumnya jinak"],"nada":"good"},{"judul":"Mobitz I","nilai":["PR makin panjang lalu satu QRS hilang","Sering jinak"],"nada":"info"},{"judul":"Mobitz II","nilai":["PR tetap, QRS tiba-tiba hilang","Bisa menjadi blok total"],"nada":"warn"},{"judul":"Total","nilai":["P dan QRS berjalan sendiri","Perlu pacu jantung"],"nada":"bad"}],"baris":["Pola","Risiko"]}
+```
+
 ## Etiologi AV block: reversible dan yang harus dirujuk
 
 Penyebab dapat meliputi degenerasi sistem His–Purkinje terkait usia, infark inferior (sering level AV node) atau anterior (dapat infranodal), miokarditis, penyakit infiltratif (sarcoid/amyloid), fibrosis, komplikasi prosedur katup/TAVR, serta obat (beta-blocker, verapamil/diltiazem, digoxin dan antiaritmia lain). Penyebab reversibel lain: hyperkalemia, hipoksia, hypothyroidism, Lyme carditis pada wilayah epidemiologi relevan, vagotonia dan sleep apnea. Koreksi sebab dapat mengembalikan konduksi pada beberapa pasien tetapi tidak meniadakan kebutuhan pacing emergensi bila hipoperfusi berat [4].
@@ -174,23 +182,11 @@ Dokumentasikan waktu onset dan durasi aritmia, kondisi hemodinamik, EKG saat epi
 
 ## Flashcard {kartu}
 
-- Jelaskan sistem konduksi dan elektrofisiologi yang harus dikuasai. :: Sinoatrial (SA) node di atrium kanan merupakan pacemaker fisiologis; impuls menyebar melalui atrium lalu mengalami perlambatan di AV node, diteruskan melalui His bundle, right/left bundle branches dan Purkinje.
-- Jelaskan peta diagnostik: sempit/lebar, reguler/ireguler (Aritmia: Takikardi & Bradikardi Lain). :: REGULER + QRS SEMPIT: pertimbangkan sinus tachycardia, AVNRT, orthodromic AVRT, focal atrial tachycardia, flutter dengan blok AV tetap.
-- Jelaskan takikardia sinus: respons fisiologis atau manifestasi penyakit dasar. :: Sinus tachycardia memiliki gelombang P sinus sebelum setiap QRS dengan hubungan PR konsisten dan percepatan HR; onset dan terminasi biasanya bertahap.
-- Jelaskan premature atrial contractions (PAC), premature ventricular contractions (PVC). :: PAC berasal dari fokus atrium yang menembak lebih dini dibanding sinus node; EKG menampakkan P prematur dengan morfologi berbeda, sering diikuti QRS sempit dan jeda nonkompensatorik.
-- Jelaskan AVNRT: sirkuit re-entry di sekitar AV node. :: AV nodal re-entrant tachycardia (AVNRT) menggunakan dual AV nodal pathways yang mempunyai konduksi dan refractory period berbeda.
-- Jelaskan AVRT, accessory pathway dan Wolff–Parkinson–White (Aritmia: Takikardi & Bradikardi Lain). :: AV re-entrant tachycardia (AVRT) adalah re-entry yang menggunakan AV node dan jalur aksesori atrioventrikular.
-- Jelaskan focal atrial tachycardia, atrial flutter dan MAT. :: Focal atrial tachycardia (AT) berasal dari satu fokus atrium selain sinus node, sering memberikan gelombang P non-sinus yang seragam dan long RP tachycardia; dapat bersifat otomatis, triggered, atau mikro-reentry.
-- Jelaskan penilaian awal takikardia dengan nadi menurut AHA ALS 2025. :: Pastikan pasien MEMILIKI NADI (pemeriksaan segera bila kolaps). Nilai ABCDE, tekanan darah, tingkat kesadaran, nyeri dada iskemik, tanda syok, edema paru/gagal jantung akut dan saturasi; aktifkan monitor ritme, akses IV serta EKG 12 lead bila tersedia.
-- Jelaskan modified Valsalva dan vagal maneuvers pada SVT reguler stabil. :: Pada pasien sadar, stabil, dan memiliki narrow-complex regular SVT yang kuat diduga AVNRT/AVRT, vagal maneuvers merupakan tindakan awal yang relatif aman di lingkungan terpantau.
-- Jelaskan VT: definisi, etiologi dan kenapa harus dianggap serius. :: Ventricular tachycardia biasanya adalah rangkaian ≥3 kompleks ventrikel dengan laju >100/min, walaupun ambang dan lama untuk klasifikasi episode bervariasi.
-- Jelaskan ciri ECG VT monomorfik dan pembeda dengan SVT dengan aberansi. :: Pada regular wide-complex tachycardia, VT diprioritaskan sebagai diagnosis kerja, terutama bila ada riwayat infark/kardiomiopati.
-- Jelaskan terapi VT monomorfik dengan nadi (Aritmia: Takikardi & Bradikardi Lain). :: Pada sustained monomorphic VT tidak stabil → synchronized cardioversion segera; bila alat gagal melakukan sync pada keadaan kritis, shock unsynchronized boleh digunakan agar tindakan tidak tertunda.
-- Jelaskan VF, pulseless VT dan henti jantung yang dapat di-shock. :: Ventricular fibrillation (VF) adalah aktivitas ventrikel kacau tanpa kontraksi terkoordinasi; pada pemeriksaan klinis tidak ada nadi efektif.
-- Jelaskan polymorphic VT, torsades de pointes dan interval QT. :: Polymorphic VT ialah ventricular tachycardia dengan perubahan bentuk/aksis QRS antar detak; pada torsades de pointes (TdP), polimorfik ini terkait QT panjang dan sering tampak amplitudo 'berputar' di sekitar baseline.
-- Jelaskan bradycardia: angka HR versus gejala (Aritmia: Takikardi & Bradikardi Lain). :: Bradycardia secara literal sering didefinisikan sebagai HR <60/min; dalam konteks sinus node dysfunction banyak pedoman menggunakan <50/min untuk evaluasi spesifik, tetapi tidak ada angka universal yang otomatis memerlukan pacemaker.
-- Jelaskan sinus bradycardia, sinus pauses dan sick sinus syndrome. :: Sinus bradycardia memperlihatkan gelombang P sinus yang normal mendahului QRS dengan laju lambat.
-- Jelaskan AV block derajat I, Mobitz I, Mobitz II, high-grade dan total. :: FIRST-DEGREE AV BLOCK: semua P dihantarkan ke QRS, tetapi PR >200 ms. Bukan 'ada P yang gagal' melainkan delay konduksi.
-- Jelaskan penanganan bradikardia simptomatik tidak stabil menurut AHA 2025. :: Bila bradikardia dengan nadi menyebabkan hipotensi/hipoperfusi, altered mental status, nyeri dada iskemik atau acute HF, lakukan ABCDE, monitor, akses IV, oksigen bila hipoksemia, ECG dan koreksi sebab.
-- Jelaskan indikasi permanent pacemaker: bedakan SND dengan high-grade AV block. :: Pada sinus node dysfunction, permanent pacemaker dapat dipertimbangkan bila gejala terbukti berhubungan dengan bradikardia/chronotropic incompetence dan tidak ada penyebab reversibel yang cukup.
-- Jelaskan perangkat: pacemaker, ICD, CRT dan conduction system pacing. :: Permanent pacemaker menjaga laju jantung pada SND/AV block; mode AAI/VVI/DDD dipilih berdasarkan kebutuhan sensing/pacing atrium–ventrikel, irama intrinsik, AF, dan keseluruhan fungsi jantung.
+- [Takikardia] Obat apa dipakai pada SVT stabil setelah manuver vagal? :: Adenosin.
+- [Takikardia] Berapa laju nadi khas pada flutter atrium 2:1? :: Sekitar 150 per menit.
+- [Takikardia] Berapa macam morfologi gelombang P pada takikardia multifokal? :: Tiga atau lebih.
+- [Takikardia] Bagaimana menyikapi takikardia QRS lebar pascainfark miokard jantung? :: Anggap VT sampai terbukti bukan.
+- [Takikardia] Obat apa dihindari pada fibrilasi atrium dengan preeksitasi? :: Obat penghambat nodus AV.
+- [Takikardia] Apa tindakan pada takikardia bernadi dengan kondisi tidak stabil? :: Kardioversi tersinkron.
+- [Bradikardia] Apa obat pertama pada bradikardia yang bergejala berat? :: Atropin.
+- [Bradikardia] Apa terapi definitif pada blok AV total simptomatik? :: Pacu jantung permanen.

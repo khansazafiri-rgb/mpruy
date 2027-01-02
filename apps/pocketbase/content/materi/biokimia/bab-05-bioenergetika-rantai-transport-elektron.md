@@ -510,43 +510,28 @@ Koenzim Q → Kompleks III → sitokrom c → Kompleks IV → O₂ → H₂O.
 
 Kompleks I + III + IV → H⁺ dipompa ke ruang antarmembran → terbentuk proton motive force → H⁺ kembali melalui ATP synthase → ADP + Pi → ATP.
 
+```visual
+{"jenis":"alur","judul":"Rantai transpor elektron","langkah":[{"t":"NADH menyerahkan elektron ke kompleks I","nada":"info"},{"t":"FADH2 masuk lewat kompleks II","d":"Tidak memompa proton","nada":"neu"},{"t":"Koenzim Q ke kompleks III lalu sitokrom c","nada":"warn"},{"t":"Kompleks IV memberi elektron ke oksigen","d":"Terbentuk air","nada":"bad"},{"t":"Gradien proton memutar ATP sintase","nada":"good"}]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Racun dan sasarannya","pasangan":[{"a":"Rotenon","b":"Kompleks I"},{"a":"Antimisin A","b":"Kompleks III"},{"a":"Sianida dan CO","b":"Kompleks IV"},{"a":"Oligomisin","b":"ATP sintase"},{"a":"2,4-dinitrofenol","b":"Pelepas gandengan"}]}
+```
+
 ## Ringkasan Super High-Yield {highyield}
 
 Bioenergetika mempelajari perubahan energi dalam reaksi biokimia. Reaksi eksergonik mempunyai ΔG negatif, sedangkan reaksi endergonik membutuhkan energi dan dapat didorong melalui coupling dengan ATP. Dalam reaksi redoks, NADH dan FADH₂ membawa elektron menuju rantai respirasi di membran dalam mitokondria. NADH masuk melalui Kompleks I, sedangkan elektron dari succinate/FADH₂ masuk melalui Kompleks II. Keduanya bertemu pada Koenzim Q, kemudian elektron diteruskan ke Kompleks III, sitokrom c, Kompleks IV, dan akhirnya O₂ membentuk H₂O. Kompleks I, III, dan IV memompa proton sehingga terbentuk proton motive force. ATP synthase memanfaatkan aliran kembali H⁺ untuk membentuk ATP. NADH menghasilkan sekitar 2,5 ATP, sedangkan FADH₂ sekitar 1,5 ATP. Rotenone menghambat Kompleks I, malonate Kompleks II, antimycin A Kompleks III, sianida/CO/H₂S Kompleks IV, dan oligomycin menghambat ATP synthase. Uncoupler seperti DNP dan thermogenin menghilangkan gradien proton sehingga energi dilepas sebagai panas, sementara SOD, catalase, dan glutathione peroxidase membantu melindungi sel dari ROS.
 
 ## Flashcard {kartu}
 
-- [Peta Besar Bab] Pada Bioenergetika & Rantai Transport Elektron, apa inti babnya? :: Energi kimia → redoks → electron transport chain → proton gradient → ATP synthase → ATP.
-- [Hukum Termodinamika I] Apa yang dimaksud dengan Contoh sederhana pada Hukum Termodinamika I? :: Energi kimia glukosa → ATP → kerja mekanik / transport ion / impuls listrik / panas.
-- [Coupling Reaction] Jelaskan Contoh paling penting dalam konteks Coupling Reaction (Bioenergetika & Rantai Transport Elektron). :: Hidrolisis ATP → energi dilepas → digunakan untuk sintesis biomolekul atau transport aktif.
-- [ATP sebagai Mata Uang Energi] Apa yang dimaksud dengan Hidrolisis pada ATP sebagai Mata Uang Energi? :: ATP + H₂O → ADP + Pi
-- [Dasar Reaksi Redoks] Jelaskan: Keduanya selalu terjadi berpasangan pada Dasar Reaksi Redoks (Bioenergetika & Rantai Transport Elektron). :: Jika satu molekul teroksidasi, molekul lain harus direduksi.
-- [Rantai Respirasi: Gambaran Umum] Pada Rantai Respirasi: Gambaran Umum, apa alur utamanya? :: NADH/FADH₂ → Kompleks I atau II → Koenzim Q → Kompleks III → sitokrom c → Kompleks IV → O₂ → H₂O.
-- [Glycerol-3-Phosphate Shuttle] Pada Glycerol-3-Phosphate Shuttle, apa konsekuensinya (Bioenergetika & Rantai Transport Elektron)? :: Hasil energinya setara dengan jalur FADH₂, sekitar 1,5 ATP per NADH sitosolik.
-- [Malate-Aspartate Shuttle] Pada Malate-Aspartate Shuttle, apa konsekuensinya (Bioenergetika & Rantai Transport Elektron)? :: Hasil energinya setara NADH mitokondrial, sekitar 2,5 ATP per NADH sitosolik.
-- [Enzim Oksidoreduktase] Sebutkan kelompok pada Enzim Oksidoreduktase (Bioenergetika & Rantai Transport Elektron). :: • Oxidases
-  • Dehydrogenases
-  • Hydroperoxidases
-  • Oxygenases
-- [Mitokondria sebagai Lokasi Fosforilasi Oksidatif] Sebutkan kompartemen penting pada Mitokondria sebagai Lokasi Fosforilasi Oksidatif. :: • Membran luar
-  • Ruang antarmembran
-  • Membran dalam dan cristae
-  • Matriks
-- [Kompleks yang Memompa Proton] Sebutkan hal-hal penting tentang Kompleks yang memompa H⁺ pada Kompleks yang Memompa Proton. :: • Kompleks I
-  • Kompleks III
-  • Kompleks IV
-- [Shuttle NADH Sitosolik] Sebutkan dua sistem utama pada Shuttle NADH Sitosolik. :: • Glycerol-3-phosphate shuttle
-  • Malate-aspartate shuttle
-- [Respiratory Control] Sebutkan faktor penting pada Respiratory Control (Bioenergetika & Rantai Transport Elektron). :: • Ketersediaan ADP dan Pi
-  • Ketersediaan NADH/FADH₂
-  • Ketersediaan O₂
-  • Integritas membran dalam
-  • Fungsi kompleks I–IV dan ATP synthase
-- [Inhibitor Kompleks I] Sebutkan contoh inhibitor pada Inhibitor Kompleks I. :: • Rotenone
-  • Amobarbital
-  • Piericidin A
-- [Uncoupler] Sebutkan contoh pada materi pada Uncoupler (Bioenergetika & Rantai Transport Elektron). :: • 2,4-dinitrophenol (DNP)
-  • Thermogenin/UCP1
-  • Dinitrocresol
-  • Pentachlorophenol
-- [Kompleks II] Apa poin high-yield (pearl) tentang Kompleks II (Bioenergetika & Rantai Transport Elektron)? :: Kompleks II tidak memompa proton.
+- [Energi] Apa arti nilai delta G negatif pada reaksi? :: Reaksi eksergonik, dapat spontan.
+- [Energi] Di mana rantai transpor elektron berada di dalam sel? :: Membran dalam mitokondria.
+- [Rantai elektron] Melalui kompleks mana elektron dari NADH masuk rantai? :: Kompleks I.
+- [Rantai elektron] Melalui kompleks mana elektron dari suksinat masuk rantai? :: Kompleks II.
+- [Rantai elektron] Sebutkan kompleks yang memompa proton keluar dari matriks. :: Kompleks I, III, dan IV.
+- [Rantai elektron] Molekul apa akseptor elektron terakhir pada rantai respirasi? :: Oksigen, membentuk air.
+- [Rantai elektron] Berapa perkiraan ATP yang dihasilkan satu molekul NADH? :: Sekitar 2,5 ATP.
+- [Rantai elektron] Berapa perkiraan ATP yang dihasilkan satu molekul FADH2? :: Sekitar 1,5 ATP.
+- [Rantai elektron] Apa yang menggerakkan enzim ATP sintase membentuk ATP? :: Aliran balik proton.
+- [Rantai elektron] Kompleks mana dihambat oleh racun sianida dan karbon monoksida? :: Kompleks IV.
+- [Rantai elektron] Kompleks mana yang dihambat oleh senyawa racun rotenon? :: Kompleks I.

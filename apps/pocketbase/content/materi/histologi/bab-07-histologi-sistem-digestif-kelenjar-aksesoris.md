@@ -468,6 +468,14 @@ Gunakan urutan:
 5. Cari special clue: Brunner glands, Peyer patches, taeniae, submucosal esophageal glands.
 6. Jika glandular, nilai serous/mucous pattern, duct system, islets, lobules, portal triads, atau sinusoids.
 
+```visual
+{"jenis":"zona","judul":"Empat lapisan saluran cerna","zona":[{"t":"Mukosa","butir":["Epitel, lamina propria, muskularis mukosa"],"sub":"paling dalam","bobot":3,"nada":"info"},{"t":"Submukosa","butir":["Pembuluh dan pleksus Meissner"],"bobot":2,"nada":"good"},{"t":"Muskularis eksterna","butir":["Sirkular dan longitudinal dengan pleksus Auerbach"],"bobot":2,"nada":"warn"},{"t":"Serosa atau adventisia","butir":["Pelapis luar"],"sub":"luar","bobot":1,"nada":"neu"}]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Penanda tiap bagian","pasangan":[{"a":"Esofagus","b":"Epitel berlapis gepeng"},{"a":"Lambung","b":"Sel parietal dan sel utama"},{"a":"Duodenum","b":"Kelenjar Brunner di submukosa"},{"a":"Ileum","b":"Plak Peyeri"},{"a":"Kolon","b":"Banyak sel goblet tanpa vili"}]}
+```
+
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
 - oral stratified squamous mucosa;
@@ -516,62 +524,23 @@ Gunakan urutan:
 
 ## Flashcard {kartu}
 
-- [Peta Besar Sistem Digestif] Apa yang dimaksud dengan Hollow tract pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Oral cavity → pharynx → esophagus → stomach → small intestine → large intestine → anal canal.
-- [Peta Besar Sistem Digestif] Jelaskan Accessory organs utama dalam konteks Histologi Sistem Digestif & Kelenjar Aksesoris. :: Salivary glands, pancreas, liver, dan gallbladder.
-- [Tongue dan Lingual Papillae] Pada Tongue dan Lingual Papillae, apa praktikum cluenya? :: Skeletal muscle multidirectional + papillae = tongue.
-- [Esophagus] Apa yang dimaksud dengan middle third pada Esophagus (Histologi Sistem Digestif & Kelenjar Aksesoris)? :: Mixed skeletal + smooth muscle
-- [Large Intestine / Colon] Apa yang dimaksud dengan Muscularis externa pada Large Intestine / Colon? :: Inner circular kontinu, outer longitudinal terkumpul menjadi taeniae coli pada sebagian besar colon.
-- [Salivary Glands: Organisasi Umum] Apa yang dimaksud dengan Duct system pada Salivary Glands: Organisasi Umum? :: Acinus → intercalated duct → striated duct → interlobular/excretory duct.
-- [Exocrine Pancreas] Apa yang dimaksud dengan Duct sequence pada Exocrine Pancreas (Histologi Sistem Digestif & Kelenjar Aksesoris)? :: Centroacinar/intercalated → intralobular → interlobular ducts.
-- [Arah Blood Flow versus Bile Flow] Jelaskan Blood flow pada Arah Blood Flow versus Bile Flow (Histologi Sistem Digestif & Kelenjar Aksesoris). :: Portal triad branches → sinusoids → central vein.
-- [Arah Blood Flow versus Bile Flow] Jelaskan Bile flow berlawanan arah dalam konteks Arah Blood Flow versus Bile Flow. :: Hepatocytes → bile canaliculi → canals of Hering → bile ductules/ducts di portal area.
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan GI wall pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Mucosa → submucosa → muscularis externa → serosa/adventitia
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Esophagus pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Stratified squamous + submucosal glands
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Stomach pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Simple columnar + pits/glands + no villi
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Fundus/body pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Parietal + chief cells
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Pylorus pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Deep pits + mucous glands
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Small intestine pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Villi + crypts
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Duodenum pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Brunner glands
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Jejunum pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Tall villi/prominent plicae, no defining Brunner/Peyer
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Ileum pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Peyer patches
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Colon pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: No villi + straight crypts + many goblet cells
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Appendix pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Colon-like mucosa + abundant lymphoid follicles
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang perlu diketahui tentang Salivary glands pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Parotid = serous; submandibular = mixed, serous dominant; sublingual = mixed, mucous dominant
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Pancreas pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Serous acini + centroacinar cells + pale islets + no striated ducts
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Liver pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Central vein + hepatocyte plates + sinusoids + portal tracts
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Portal vein branch pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Biggest thin-walled lumen
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Hepatic artery branch pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Smaller muscular wall
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Bile duct pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Cuboidal lining
-- [Histologi Sistem Digestif & Kelenjar Aksesoris] Apa yang dimaksud dengan Gallbladder pada Histologi Sistem Digestif & Kelenjar Aksesoris? :: Folded simple columnar mucosa + no muscularis mucosae + no submucosa
-- [Esophagus] Sebutkan hal-hal penting tentang Muscularis externa berubah sepanjang esophagus (Histologi Sistem Digestif & Kelenjar Aksesoris). :: • Upper third: skeletal muscle
-  • Middle third: mixed skeletal + smooth muscle
-  • Lower third: smooth muscle
-- [Fundus dan Body Stomach] Sebutkan cell types utama pada Fundus dan Body Stomach. :: • Surface mucous cells
-  • Mucous neck cells
-  • Parietal/oxyntic cells
-  • Chief/zymogenic cells
-  • Enteroendocrine cells
-  • Stem cells
-- [Islets of Langerhans] Sebutkan cell types utama secara fungsi pada Islets of Langerhans. :: • Beta cells → insulin
-  • Alpha cells → glucagon
-  • Delta cells → somatostatin
-  • PP cells → pancreatic polypeptide
-- [Portal Triad] Sebutkan portal area klasik berisi cabang pada Portal Triad (Histologi Sistem Digestif & Kelenjar Aksesoris). :: • Portal vein — lumen paling besar, dinding relatif tipis
-  • Hepatic artery — lebih kecil, dinding muscular lebih tebal
-  • Bile duct — dilapisi simple cuboidal epithelium
-- [Strategi Identifikasi Preparat Digestif] Sebutkan urutan atau langkah pada Strategi Identifikasi Preparat Digestif? :: • Tentukan apakah hollow organ atau solid glandular organ
-  • Jika hollow, cari mucosa–submucosa–muscularis externa
-  • Tentukan tipe epitel
-  • Cari villi, pits, crypts, glands, atau lymphoid tissue
-  • Cari special clue: Brunner glands, Peyer patches, taeniae, submucosal esophageal glands
-  • Jika glandular, nilai serous/mucous pattern, duct system, islets, lobules, portal triads, atau sinusoids
-- [Enteric Nervous System] Apa poin high-yield (pearl) tentang Enteric Nervous System? :: Meissner = submucosa; Auerbach = antara circular dan longitudinal muscularis externa.
-- [Gastroesophageal Junction] Apa korelasi klinis dari Gastroesophageal Junction (Histologi Sistem Digestif & Kelenjar Aksesoris)? :: Chronic gastroesophageal reflux dapat menyebabkan Barrett metaplasia, yaitu replacement epitel squamous distal esophagus oleh columnar epithelium dengan intestinal-type differentiation.
-- [Enterocytes dan Goblet Cells] Apa clue praktikum untuk Enterocytes dan Goblet Cells? :: Villus + simple columnar brush border + goblet cells = small intestine.
-- [Duodenum] Apa clue praktikum untuk Duodenum (Histologi Sistem Digestif & Kelenjar Aksesoris)? :: Villi + submucosal Brunner glands = duodenum.
-- [Ileum dan Peyer Patches] Apa clue praktikum untuk Ileum dan Peyer Patches? :: Villi + large lymphoid aggregates = ileum.
-- [Large Intestine / Colon] Apa clue praktikum untuk Large Intestine / Colon? :: No villi + straight packed crypts + many goblet cells = colon.
-- [Parotid Gland] Apa clue praktikum untuk Parotid Gland (Histologi Sistem Digestif & Kelenjar Aksesoris)? :: Pure serous + banyak ducts + adipose = parotid.
-- [Sublingual Gland] Apa clue praktikum untuk Sublingual Gland (Histologi Sistem Digestif & Kelenjar Aksesoris)? :: Predominantly pale mucous units = sublingual.
-- [Portal Triad] Apa poin high-yield (pearl) tentang Portal Triad (Histologi Sistem Digestif & Kelenjar Aksesoris)? :: Jangan cari tepat tiga struktur saja; “portal triad” adalah konsep, portal tract dapat memiliki lebih dari tiga profiles.
-- [Hepatic Acinus dan Zonation] Apa korelasi klinis dari Hepatic Acinus dan Zonation? :: Zone 3 lebih rentan terhadap ischemic injury dan sejumlah toxic injuries; zone 1 lebih awal terpapar substances dari portal circulation.
+- [Saluran cerna] Sebutkan empat lapisan dinding saluran cerna dari dalam! :: Mukosa, submukosa, muskularis eksterna, serosa/adventitia.
+- [Saluran cerna] Di mana letak pleksus Meissner dan pleksus Auerbach? :: Meissner di submukosa; Auerbach antar lapisan otot.
+- [Saluran cerna] Apa ciri histologis khas yang dimiliki esofagus? :: Skuamosa berlapis tak berkeratin, kelenjar submukosa.
+- [Saluran cerna] Bagaimana jenis otot esofagus dari atas ke bawah? :: Rangka, campuran, lalu polos.
+- [Lambung dan usus] Sel apa penghasil HCl dan faktor intrinsik? :: Sel parietal.
+- [Lambung dan usus] Sel apa penghasil pepsinogen di kelenjar lambung? :: Sel chief (zimogen).
+- [Lambung dan usus] Apa ciri histologis daerah pilorus pada lambung? :: Foveola dalam dengan kelenjar mukosa pucat.
+- [Lambung dan usus] Kelenjar apa yang menjadi ciri khas duodenum? :: Kelenjar Brunner di submukosa.
+- [Lambung dan usus] Struktur limfoid apa yang menjadi ciri ileum? :: Plak Peyer.
+- [Lambung dan usus] Sel apa di dasar kripta yang bergranula eosinofilik? :: Sel Paneth.
+- [Lambung dan usus] Apa ciri histologis khas pada dinding kolon? :: Tanpa vili, kripta lurus, banyak sel goblet.
+- [Kelenjar dan pankreas] Kelenjar ludah mana yang hampir seluruhnya serosa? :: Parotis.
+- [Kelenjar dan pankreas] Kelenjar ludah mana yang dominan terdiri mukosa? :: Sublingual.
+- [Kelenjar dan pankreas] Apa dua ciri pembeda pankreas dari parotis? :: Punya pulau Langerhans dan sel sentroasinar.
+- [Hati dan empedu] Sebutkan tiga komponen utama portal triad hati! :: Cabang v. porta, a. hepatika, duktus biliaris.
+- [Hati dan empedu] Di mana sel stelata (Ito) hati berada? :: Ruang Disse, menyimpan vitamin A.
+- [Hati dan empedu] Apa fungsi sel Kupffer pada sinusoid hati? :: Makrofag yang memfagosit debris dan eritrosit tua.
+- [Hati dan empedu] Zona asinus hati mana paling rentan iskemia? :: Zona 3, dekat vena sentralis.
+- [Hati dan empedu] Bagaimana arah aliran darah dan empedu hati? :: Berlawanan: darah ke sentral, empedu ke portal.
+- [Hati dan empedu] Lapisan apa yang tidak dimiliki kandung empedu? :: Muskularis mukosa dan submukosa.

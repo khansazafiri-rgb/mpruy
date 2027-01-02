@@ -30,39 +30,6 @@ Perbedaan konseptual penting:
 
 ![Ilustrasi pendukung: Konsep Dasar Meningitis](https://lh3.googleusercontent.com/d/1-gRAC19pvQXrmOoEQnby3AkUi_IYgha5)
 
-## Etiologi dan Kelompok Organisme High-Yield {highyield}
-
-- Etiologi dapat dibagi menjadi bakterial, viral, tuberkulosis, fungal, dan penyebab noninfeksi.
-
-### A. Acute bacterial meningitis
-
-Organisme yang wajib dikenali:
-
-- Streptococcus pneumoniae — penyebab penting community-acquired bacterial meningitis. Pneumococcus bersifat alpha-hemolytic, optochin-sensitive, dan bile-soluble.
-- Neisseria meningitidis — dapat menyebabkan meningitis dan meningococcemia; petechiae/purpura non-blanching adalah clue penting.
-- Haemophilus influenzae — relevansi dipengaruhi status vaksinasi dan kelompok usia.
-- Streptococcus agalactiae / Group B Streptococcus — clue klasik meningitis dan sepsis neonatus.
-- Escherichia coli K1 — clue klasik meningitis neonatus.
-- Listeria monocytogenes — penting pada kelompok berisiko tertentu.
-
-### Who 2025
-
-- Faktor risiko Listeria yang perlu dipikirkan mencakup usia >60 tahun, kehamilan, terapi imunosupresif, transplantasi organ, keganasan, advanced HIV, diabetes, end-stage kidney disease, sirosis, dan alcohol use disorder.
-
-### B. Viral / aseptic meningitis
-
-- Biasanya perjalanan lebih ringan dibanding bacterial meningitis, tetapi tetap harus dibedakan dari ensefalitis dan kondisi serius lain. Etiologi spesifik ditentukan oleh epidemiologi dan pemeriksaan mikrobiologis.
-
-### C. Tuberculous meningitis
-
-- Pikirkan pada perjalanan subakut, gejala sistemik TB, gangguan saraf kranialis, atau konteks epidemiologis yang sesuai. Diagnosis tidak boleh hanya mengandalkan satu parameter CSF.
-
-### D. Fungal meningitis
-
-- Pikirkan terutama pada pasien imunokompromais. Cryptococcus adalah ragi berkapsul yang dapat menyebabkan meningitis, terutama pada pasien HIV.
-
-![Ilustrasi pendukung: Fungal meningitis](https://lh3.googleusercontent.com/d/1mlL0t1t2nLAK-MDtNt4AcvB--3GOk74h)
-
 ## Patogenesis Ringkas
 
 **Secara sederhana**: kolonisasi / fokus infeksi → bakteremia atau penyebaran lokal → melewati blood–brain barrier → inflamasi ruang subaraknoid → pelepasan mediator inflamasi → edema serebri, gangguan autoregulasi, peningkatan tekanan intrakranial, gangguan perfusi, dan komplikasi neurologis.
@@ -189,6 +156,10 @@ Tunda LP sementara bila terdapat:
 
 ![Ilustrasi pendukung: LP Dulu atau CT Dulu?](https://lh3.googleusercontent.com/d/1lwYZLWzII4Va2Y-uaLN7iR6aMOtKOBYh)
 
+```visual
+{"jenis":"banding","judul":"Pola cairan serebrospinal","panel":[{"judul":"Bakterial","nilai":["Neutrofil dominan, banyak","Rendah","Tinggi"],"nada":"bad"},{"judul":"Virus","nilai":["Limfosit","Normal","Normal sampai sedikit naik"],"nada":"good"},{"judul":"TB atau jamur","nilai":["Limfosit","Rendah","Tinggi"],"nada":"warn"}],"baris":["Sel","Glukosa","Protein"]}
+```
+
 ## Tata Laksana Akut Suspected Bacterial Meningitis
 
 **Prinsip paling penting**: Jangan menunda antibiotik hanya karena menunggu LP atau imaging.
@@ -210,6 +181,13 @@ Empiric antibiotic principle:
 - setelah organisme dan susceptibility diketahui, terapi harus di-review dan dipersempit/dioptimalkan.
 
 ![Ilustrasi pendukung: WHO 2025 & NICE NG240](https://lh3.googleusercontent.com/d/1m1byA8JfWIq762mnrjM-Ehw49JUlh5PS)
+
+```visual
+{"jenis":"alur","judul":"Dugaan meningitis bakterial","langkah":[{"t":"Kultur darah segera","nada":"info"},{"t":"Deksametason bersama atau sebelum antibiotik","nada":"warn"},{"t":"Antibiotik empiris tanpa menunggu","nada":"bad"},{"t":"CT dulu bila ada tanda fokal atau kesadaran turun, lalu pungsi lumbal","nada":"info"}]}
+```
+
+> [!warning] Jangan tunda
+> - Pencitraan atau pungsi lumbal tidak boleh menunda antibiotik
 
 ## Dexamethasone
 
@@ -288,6 +266,39 @@ Cryptococcal meningitis:
 - raised intracranial pressure dapat menjadi masalah penting;
 - Cryptococcus: kapsul dan meningitis pada pasien HIV.
 
+## Etiologi dan Kelompok Organisme High-Yield {highyield}
+
+- Etiologi dapat dibagi menjadi bakterial, viral, tuberkulosis, fungal, dan penyebab noninfeksi.
+
+### A. Acute bacterial meningitis
+
+Organisme yang wajib dikenali:
+
+- Streptococcus pneumoniae — penyebab penting community-acquired bacterial meningitis. Pneumococcus bersifat alpha-hemolytic, optochin-sensitive, dan bile-soluble.
+- Neisseria meningitidis — dapat menyebabkan meningitis dan meningococcemia; petechiae/purpura non-blanching adalah clue penting.
+- Haemophilus influenzae — relevansi dipengaruhi status vaksinasi dan kelompok usia.
+- Streptococcus agalactiae / Group B Streptococcus — clue klasik meningitis dan sepsis neonatus.
+- Escherichia coli K1 — clue klasik meningitis neonatus.
+- Listeria monocytogenes — penting pada kelompok berisiko tertentu.
+
+### Who 2025
+
+- Faktor risiko Listeria yang perlu dipikirkan mencakup usia >60 tahun, kehamilan, terapi imunosupresif, transplantasi organ, keganasan, advanced HIV, diabetes, end-stage kidney disease, sirosis, dan alcohol use disorder.
+
+### B. Viral / aseptic meningitis
+
+- Biasanya perjalanan lebih ringan dibanding bacterial meningitis, tetapi tetap harus dibedakan dari ensefalitis dan kondisi serius lain. Etiologi spesifik ditentukan oleh epidemiologi dan pemeriksaan mikrobiologis.
+
+### C. Tuberculous meningitis
+
+- Pikirkan pada perjalanan subakut, gejala sistemik TB, gangguan saraf kranialis, atau konteks epidemiologis yang sesuai. Diagnosis tidak boleh hanya mengandalkan satu parameter CSF.
+
+### D. Fungal meningitis
+
+- Pikirkan terutama pada pasien imunokompromais. Cryptococcus adalah ragi berkapsul yang dapat menyebabkan meningitis, terutama pada pasien HIV.
+
+![Ilustrasi pendukung: Fungal meningitis](https://lh3.googleusercontent.com/d/1mlL0t1t2nLAK-MDtNt4AcvB--3GOk74h)
+
 ## Pola Kasus High-Yield bab ini {highyield}
 
 1. Demam + headache + neck stiffness → meningitis sampai terbukti lain.
@@ -342,96 +353,11 @@ Meningitis harus dipikirkan pada fever + headache + neck stiffness, tetapi triad
 
 ## Flashcard {kartu}
 
-- [Tata Laksana Akut Suspected Bacterial Meningitis] Jelaskan Prinsip paling penting dalam konteks Tata Laksana Akut Suspected Bacterial Meningitis. :: Jangan menunda antibiotik hanya karena menunggu LP atau imaging.
-- [Meningococcal Disease dan Profilaksis Kontak] Apa yang dimaksud dengan Pearl pada Meningococcal Disease dan Profilaksis Kontak? :: Ceftriaxone merupakan pilihan yang dapat digunakan pada kehamilan. Pemilihan ciprofloxacin harus mempertimbangkan resistensi lokal.
-- [Infeksi SSP: Meningitis] Apa jawaban atau kesimpulan untuk petunjuk berikut: Demam + headache + neck stiffness pada Infeksi SSP: Meningitis? :: Meningitis sampai terbukti lain
-- [Infeksi SSP: Meningitis] Apa jawaban atau kesimpulan untuk petunjuk berikut: Fever + petechiae/purpura non-blanching + meningismus pada Infeksi SSP: Meningitis? :: Meningococcal disease
-- [Infeksi SSP: Meningitis] Apa jawaban atau kesimpulan untuk petunjuk berikut: Suspected bacterial meningitis, neurologis stabil tanpa red flag ICP pada Infeksi SSP: Meningitis? :: LP segera bila tidak menunda antibiotik
-- [Infeksi SSP: Meningitis] Apa yang perlu diingat tentang Meningitis + shock pada Infeksi SSP: Meningitis? :: Stabilisasi dan antibiotik; LP ditunda sampai aman
-- [Infeksi SSP: Meningitis] Apa jawaban atau kesimpulan untuk petunjuk berikut: CSF neutrofil ↑ + protein ↑ + glucose ↓ pada Infeksi SSP: Meningitis? :: Bacterial meningitis
-- [Infeksi SSP: Meningitis] Apa jawaban atau kesimpulan untuk petunjuk berikut: CSF limfosit ↑ + glucose normal pada Infeksi SSP: Meningitis? :: Viral meningitis lebih mungkin
-- [Infeksi SSP: Meningitis] Apa yang perlu diingat tentang Neonatus + sepsis/meningitis pada Infeksi SSP: Meningitis? :: Ingat GBS dan E. coli K1
-- [Infeksi SSP: Meningitis] Apa jawaban atau kesimpulan untuk petunjuk berikut: Lansia/immunocompromised + bacterial meningitis pada Infeksi SSP: Meningitis? :: Ingat Listeria coverage
-- [Infeksi SSP: Meningitis] Apa yang perlu diingat tentang Meningitis pneumokokus pada Infeksi SSP: Meningitis? :: Ingat risiko neurologic/hearing sequelae dan adjunctive steroid timing
-- [Infeksi SSP: Meningitis] Apa jawaban atau kesimpulan untuk petunjuk berikut: Close contact meningococcal disease pada Infeksi SSP: Meningitis? :: Chemoprophylaxis, bukan menunggu gejala muncul
-- [Infeksi SSP: Meningitis] Apa yang dimaksud dengan Meningitis pada Infeksi SSP: Meningitis? :: Inflamasi meninges/ruang subaraknoid
-- [Infeksi SSP: Meningitis] Apa yang perlu diingat tentang Petechiae/purpura non-blanching pada Infeksi SSP: Meningitis? :: Pikirkan meningococcemia
-- [Infeksi SSP: Meningitis] Apa yang dimaksud dengan Bacterial meningitis pada Infeksi SSP: Meningitis? :: Medical emergency
-- [Infeksi SSP: Meningitis] Apa yang perlu diingat tentang GCS ≤9 pada Infeksi SSP: Meningitis? :: Jangan langsung LP
-- [Infeksi SSP: Meningitis] Apa yang perlu diingat tentang Shock pada Infeksi SSP: Meningitis? :: Stabilisasi dahulu sebelum LP
-- [Infeksi SSP: Meningitis] Apa yang perlu diingat tentang Uncontrolled seizure pada Infeksi SSP: Meningitis? :: LP ditunda sementara
-- [Infeksi SSP: Meningitis] Apa yang perlu diketahui tentang CSF viral pada Infeksi SSP: Meningitis? :: Limfosit dominan dan glucose biasanya normal
-- [Infeksi SSP: Meningitis] Apa yang dimaksud dengan Third-generation cephalosporin pada Infeksi SSP: Meningitis? :: Pilar empiric bacterial meningitis
-- [Infeksi SSP: Meningitis] Apa yang perlu diingat tentang N. meningitidis pada Infeksi SSP: Meningitis? :: Pikirkan profilaksis close contact
-- [Infeksi SSP: Meningitis] Apa yang perlu diingat tentang Cryptococcus pada Infeksi SSP: Meningitis? :: Meningitis pada imunokompromais, terutama HIV
-- [Konsep Dasar Meningitis] Sebutkan trias klasik meningitis pada Konsep Dasar Meningitis. :: • Demam
-  • Nyeri kepala
-  • Kaku kuduk
-- [Konsep Dasar Meningitis] Sebutkan perbedaan konseptual penting pada Konsep Dasar Meningitis. :: • MENINGITIS → inflamasi meninges; headache, meningismus, dan demam menonjol
-  • ENSEFALITIS → inflamasi parenkim otak; perubahan perilaku/kognitif, penurunan kesadaran, kejang, dan defisit neurologis lebih menonjol
-  • MENINGOENSEFALITIS → terdapat fitur keduanya
-- [Patogenesis Ringkas] Sebutkan konsekuensi klinis pada Patogenesis Ringkas (Infeksi SSP: Meningitis). :: • Altered mental status
-  • Kejang
-  • Focal neurologic deficit
-  • Hydrocephalus
-  • Gangguan saraf kranialis
-  • Hearing loss
-  • Cerebral infarction
-  • Peningkatan intracranial pressure
-- [Manifestasi Klinis dan Red Flags] Sebutkan gejala yang sering pada Manifestasi Klinis dan Red Flags. :: • Demam
-  • Headache
-  • Neck stiffness
-  • Nausea/vomiting
-  • Photophobia
-  • Lethargy atau confusion
-- [Manifestasi Klinis dan Red Flags] Sebutkan tanda yang menaikkan urgensi pada Manifestasi Klinis dan Red Flags. :: • Penurunan kesadaran
-  • Kejang baru
-  • Defisit neurologis fokal
-  • Abnormal pupillary response
-  • Shock
-  • Petechiae/purpura non-blanching
-  • Rapid clinical deterioration
-- [Lumbar Puncture: Pemeriksaan Inti] Sebutkan pemeriksaan CSF inti pada Lumbar Puncture: Pemeriksaan Inti. :: • Total WBC dan differential
-  • Protein
-  • Glucose
-  • Paired blood glucose untuk menghitung/menilai CSF:blood glucose ratio
-  • Gram stain
-  • Culture dan antimicrobial susceptibility bila relevan
-  • PCR / molecular testing sesuai fasilitas dan kecurigaan etiologi
-- [LP Dulu atau CT Dulu?] Sebutkan hal-hal penting tentang Imaging perlu diprioritaskan bila pada LP Dulu atau CT Dulu?. :: • Risiko evolving space-occupying lesion
-  • New focal neurological features, termasuk seizure/posturing
-  • Abnormal pupillary reactions
-  • GCS ≤9
-  • Penurunan tingkat kesadaran yang progresif, menetap, atau cepat
-- [LP Dulu atau CT Dulu?] Sebutkan hal-hal penting tentang Tunda LP sementara bila terdapat pada LP Dulu atau CT Dulu?. :: • Unprotected airway
-  • Respiratory compromise
-  • Shock
-  • Uncontrolled seizure
-  • Significant bleeding risk
-  • Infeksi di lokasi LP
-  • Extensive/rapidly spreading purpura
-  • Tanda raised ICP atau space-occupying lesion yang belum dievaluasi
-- [Meningococcal Disease dan Profilaksis Kontak] Sebutkan CDC mencantumkan pilihan profilaksis pada Meningococcal Disease dan Profilaksis Kontak. :: • Rifampin
-  • Ceftriaxone
-  • Ciprofloxacin bila pola resistensi lokal memungkinkan
-  • Azithromycin sebagai alternatif pada keadaan tertentu
-- [Komplikasi] Sebutkan komplikasi neurologis (Infeksi SSP: Meningitis). :: • Hearing loss
-  • Seizure
-  • Hydrocephalus
-  • Cerebral edema
-  • Raised ICP
-  • Cranial nerve palsy
-  • Stroke/infarction
-  • Cognitive impairment
-- [Komplikasi] Sebutkan komplikasi sistemik, terutama meningococcal disease (Infeksi SSP: Meningitis). :: • Septic shock
-  • DIC
-  • Purpura fulminans
-  • Multi-organ dysfunction
-- [Meningitis TB dan Cryptococcal Meningitis: Clue Pembeda] Sebutkan hal-hal penting tentang TB meningitis pada Meningitis TB dan Cryptococcal Meningitis: Clue Pembeda (Infeksi SSP: Meningitis). :: • Onset subakut
-  • Constitutional symptoms dapat ada
-  • CSF limfosit, protein tinggi, glucose rendah
-  • Cranial neuropathy atau basal meningeal involvement dapat muncul
-  • Diagnosis membutuhkan evaluasi mikrobiologi/molekuler dan konteks TB
-- [Pola CSF untuk Pattern Recognition] Apa jebakan yang sering muncul pada soal tentang Pola CSF untuk Pattern Recognition? :: Early infection, partially treated meningitis, dan status imun pasien dapat mengubah pola klasik.
-- [WHO 2025 / NICE NG240] Apa poin high-yield (pearl) tentang WHO 2025 / NICE NG240? :: “Berikan dexamethasone setelah antibiotik sudah berjalan lama” bukan pola ideal. Timing terbaik adalah dengan dosis antibiotik pertama atau sedini mungkin.
-- [Meningococcal Disease dan Profilaksis Kontak] Apa clue praktikum untuk Meningococcal Disease dan Profilaksis Kontak? :: Onset akut; fever; headache / meningismus; petechiae atau purpura non-blanching; septic shock dapat berkembang cepat.
+- [Etiologi] Bakteri apa penyebab meningitis disertai ruam purpura itu? :: Neisseria meningitidis.
+- [Etiologi] Bakteri apa penyebab penting meningitis bakterial komunitas dewasa? :: Streptococcus pneumoniae.
+- [Diagnosis] Bagaimana gambaran cairan serebrospinal pada meningitis bakterial itu? :: Neutrofil, protein tinggi, glukosa rendah.
+- [Diagnosis] Bagaimana gambaran cairan serebrospinal pada meningitis viral itu? :: Limfosit, glukosa normal.
+- [Diagnosis] Bagaimana gambaran cairan serebrospinal pada meningitis tuberkulosis? :: Limfosit, protein tinggi, glukosa rendah.
+- [Diagnosis] Sebutkan tanda rangsang meningeal yang umum diperiksa dokter. :: Kaku kuduk, Kernig, Brudzinski.
+- [Tata laksana] Apa prinsip waktu pemberian antibiotik pada meningitis bakterial? :: Segera, jangan tunggu pencitraan.
+- [Tata laksana] Obat apa diberikan bersama antibiotik pada meningitis bakteri? :: Deksametason.

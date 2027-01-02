@@ -336,17 +336,6 @@ Defisiensi → scurvy:
 
 Toksisitas dosis sangat tinggi dapat menyebabkan gangguan gastrointestinal dan meningkatkan beban oxalate/kecenderungan batu ginjal pada individu rentan.
 
-## Ringkasan Koenzim B-Complex High-Yield {highyield}
-
-- B1 thiamine → TPP → PDH, α-KGDH, BCKDH, transketolase.
-- B2 riboflavin → FAD/FMN → electron transfer.
-- B3 niacin → NAD/NADP → redox.
-- B5 pantothenate → CoA/ACP → acyl transfer.
-- B6 pyridoxine → PLP → amino acid metabolism, neurotransmitter, heme.
-- B7 biotin → carboxylation.
-- B9 folate → THF → one-carbon transfer/DNA synthesis.
-- B12 cobalamin → methionine synthase + methylmalonyl-CoA mutase.
-
 ## Fat-Soluble vs Water-Soluble — Perbandingan Cepat
 
 Fat-soluble:
@@ -374,6 +363,43 @@ Contoh konsekuensi:
 
 **PENTING**: pasien dengan cholestasis, pancreatic insufficiency, short bowel, atau penyakit usus tertentu dapat mengalami kombinasi defisiensi ini.
 
+## Clinical Pattern Recognition
+
+**Kasus 1**: alcoholic patient, confusion + ophthalmoplegia + ataxia → pikirkan B1 deficiency/Wernicke.
+
+**Kasus 2**: photosensitive dermatitis + diarrhea + dementia → B3 deficiency/pellagra.
+
+**Kasus 3**: TB treatment dengan isoniazid + neuropathy → B6 deficiency.
+
+**Kasus 4**: macrocytic anemia + loss of vibration/proprioception → B12 deficiency.
+
+**Kasus 5**: macrocytic anemia tanpa neurologic signs pada diet rendah folate → B9 deficiency.
+
+**Kasus 6**: bleeding gums + perifollicular hemorrhage + poor wound healing → vitamin C deficiency.
+
+**Kasus 7**: prolonged PT pada pasien fat malabsorption → vitamin K deficiency.
+
+**Kasus 8**: anak dengan bowing legs/growth plate abnormality → vitamin D deficiency/rickets.
+
+```visual
+{"jenis":"pasangan","judul":"Defisiensi vitamin","pasangan":[{"a":"Vitamin A","b":"Rabun senja"},{"a":"Vitamin D","b":"Rakitis dan osteomalasia"},{"a":"Vitamin K","b":"Gangguan pembekuan"},{"a":"Vitamin B1","b":"Beri-beri dan Wernicke"},{"a":"Vitamin C","b":"Skorbut"},{"a":"Vitamin B12","b":"Anemia megaloblastik dan gangguan saraf"}]}
+```
+
+```visual
+{"jenis":"banding","judul":"Larut lemak atau larut air","panel":[{"judul":"Larut lemak","nilai":["A, D, E, K","Besar","Lebih mungkin"],"nada":"warn"},{"judul":"Larut air","nilai":["B dan C","Kecil, kecuali B12","Jarang"],"nada":"info"}],"baris":["Vitamin","Simpanan","Toksisitas"]}
+```
+
+## Ringkasan Koenzim B-Complex High-Yield {highyield}
+
+- B1 thiamine → TPP → PDH, α-KGDH, BCKDH, transketolase.
+- B2 riboflavin → FAD/FMN → electron transfer.
+- B3 niacin → NAD/NADP → redox.
+- B5 pantothenate → CoA/ACP → acyl transfer.
+- B6 pyridoxine → PLP → amino acid metabolism, neurotransmitter, heme.
+- B7 biotin → carboxylation.
+- B9 folate → THF → one-carbon transfer/DNA synthesis.
+- B12 cobalamin → methionine synthase + methylmalonyl-CoA mutase.
+
 ## High-Yield Jebakan Soal {highyield}
 
 - **Vitamin A**: retinal untuk vision; retinoic acid untuk gene transcription.
@@ -393,24 +419,6 @@ Contoh konsekuensi:
 - **Vitamin C**: collagen hydroxylation; deficiency → scurvy.
 - Fat-soluble vitamin toxicity lebih mungkin karena penyimpanan tubuh lebih besar.
 
-## Clinical Pattern Recognition
-
-**Kasus 1**: alcoholic patient, confusion + ophthalmoplegia + ataxia → pikirkan B1 deficiency/Wernicke.
-
-**Kasus 2**: photosensitive dermatitis + diarrhea + dementia → B3 deficiency/pellagra.
-
-**Kasus 3**: TB treatment dengan isoniazid + neuropathy → B6 deficiency.
-
-**Kasus 4**: macrocytic anemia + loss of vibration/proprioception → B12 deficiency.
-
-**Kasus 5**: macrocytic anemia tanpa neurologic signs pada diet rendah folate → B9 deficiency.
-
-**Kasus 6**: bleeding gums + perifollicular hemorrhage + poor wound healing → vitamin C deficiency.
-
-**Kasus 7**: prolonged PT pada pasien fat malabsorption → vitamin K deficiency.
-
-**Kasus 8**: anak dengan bowing legs/growth plate abnormality → vitamin D deficiency/rickets.
-
 ## Ringkasan 30 Detik {highyield}
 
 - ADEK = fat-soluble; B dan C = water-soluble.
@@ -425,76 +433,14 @@ Contoh konsekuensi:
 
 ## Flashcard {kartu}
 
-- [Gambaran Besar] Jelaskan Vitamin larut lemak pada Vitamin Larut Lemak & Larut Air. :: Absorpsinya mengikuti absorpsi lemak, memerlukan empedu/misel, dapat disimpan lebih banyak, dan karena itu defisiensi cenderung muncul lebih lambat tetapi toksisitas lebih mungkin terjadi.
-- [Gambaran Besar] Jelaskan Vitamin larut air dalam konteks Vitamin Larut Lemak & Larut Air. :: Umumnya memiliki cadangan tubuh lebih terbatas dan kelebihan lebih mudah diekskresikan melalui urin. Pengecualian penting: vitamin B12 memiliki cadangan hati yang besar sehingga defisiensi dapat membutuhkan waktu bertahun-tahun.
-- [Vitamin A — Retinoid] Apa yang dimaksud dengan Retinol pada Vitamin A — Retinoid? :: Bentuk alkohol dan bentuk transport/storage penting.
-- [Vitamin A — Retinoid] Apa yang dimaksud dengan Retinal pada Vitamin A — Retinoid? :: Aldehida; 11-cis-retinal penting pada siklus visual.
-- [Vitamin A — Retinoid] Apa yang dimaksud dengan Retinoic acid pada Vitamin A — Retinoid? :: Regulator transkripsi melalui nuclear receptor; tidak dapat dikonversi kembali menjadi retinal untuk fungsi visual.
-- [Vitamin A — Retinoid] Apa yang dimaksud dengan β-carotene pada Vitamin A — Retinoid? :: Provitamin A dari tumbuhan.
-- [Vitamin D — Prohormone Steroid] Jelaskan Vitamin D3 (cholecalciferol) dalam konteks Vitamin D — Prohormone Steroid. :: Berasal dari kulit atau sumber hewani.
-- [Vitamin D — Prohormone Steroid] Jelaskan Vitamin D2 (ergocalciferol) dalam konteks Vitamin D — Prohormone Steroid. :: Berasal dari sumber tumbuhan/fungi.
-- [Vitamin D — Prohormone Steroid] Apa yang dimaksud dengan Kulit pada Vitamin D — Prohormone Steroid? :: 7-dehydrocholesterol —UVB→ previtamin D3 → vitamin D3.
-- [Vitamin D — Prohormone Steroid] Apa yang dimaksud dengan Hati pada Vitamin D — Prohormone Steroid? :: Vitamin D —25-hydroxylase, terutama CYP2R1→ 25-hydroxyvitamin D [25(OH)D, calcidiol].
-- [Vitamin D — Prohormone Steroid] Apa yang dimaksud dengan Ginjal pada Vitamin D — Prohormone Steroid? :: 25(OH)D —1α-hydroxylase/CYP27B1→ 1,25-dihydroxyvitamin D [1,25(OH)2D, calcitriol], bentuk hormonal aktif.
-- [Vitamin B1 — Thiamine] Pada Vitamin B1 — Thiamine, apa bentuk aktifnya? :: Thiamine pyrophosphate (TPP).
-- [Vitamin B6 — Pyridoxine] Pada Vitamin B6 — Pyridoxine, apa bentuk aktifnya? :: Pyridoxal phosphate (PLP).
-- [Vitamin B6 — Pyridoxine] Pada Vitamin B6 — Pyridoxine, apa penyebab klasiknya? :: Isoniazid, hydralazine, penicillamine, sebagian obat tertentu, dan malnutrisi.
-- [Vitamin Larut Lemak & Larut Air] Apa yang perlu diingat tentang B7 biotin pada Vitamin Larut Lemak & Larut Air? :: Carboxylation
-- [Vitamin Larut Lemak & Larut Air] Apa yang perlu diingat tentang B12 cobalamin pada Vitamin Larut Lemak & Larut Air? :: Methionine synthase + methylmalonyl-CoA mutase
-- [Vitamin Larut Lemak & Larut Air] Apa yang perlu diketahui tentang Vitamin A pada Vitamin Larut Lemak & Larut Air? :: Retinal untuk vision; retinoic acid untuk gene transcription
-- [Vitamin Larut Lemak & Larut Air] Apa yang perlu diketahui tentang Vitamin D pada Vitamin Larut Lemak & Larut Air? :: Liver membuat 25(OH)D; kidney membuat 1,25(OH)2D
-- [Vitamin Larut Lemak & Larut Air] Apa jawaban atau kesimpulan untuk petunjuk berikut: Vitamin E: antioksidan lipid membrane; deficiency pada Vitamin Larut Lemak & Larut Air? :: Neurologic + hemolysis
-- [Vitamin Larut Lemak & Larut Air] Apa yang perlu diketahui tentang Vitamin K pada Vitamin Larut Lemak & Larut Air? :: Γ-carboxylation faktor II, VII, IX, X, C, S
-- [Vitamin Larut Lemak & Larut Air] Apa yang perlu diketahui tentang B12 pada Vitamin Larut Lemak & Larut Air? :: Megaloblastic anemia + neurologic signs + ↑ homocysteine + ↑ MMA
-- [Vitamin Larut Lemak & Larut Air] Apa jawaban atau kesimpulan untuk petunjuk berikut: Vitamin C: collagen hydroxylation; deficiency pada Vitamin Larut Lemak & Larut Air? :: Scurvy
-- [Vitamin Larut Lemak & Larut Air] Apa jawaban atau kesimpulan untuk petunjuk berikut: E: antioksidan lipid; defisiensi pada Vitamin Larut Lemak & Larut Air? :: Neuropathy dan hemolysis
-- [Vitamin Larut Lemak & Larut Air] Apa yang perlu diketahui tentang B9 deficiency pada Vitamin Larut Lemak & Larut Air? :: ↑ homocysteine, MMA normal, tanpa neuro khas
-- [Vitamin Larut Lemak & Larut Air] Apa yang perlu diketahui tentang B12 deficiency pada Vitamin Larut Lemak & Larut Air? :: ↑ homocysteine + ↑ MMA + neurologic dysfunction
-- [Vitamin A — Retinoid] Sebutkan bentuk utama vitamin A pada Vitamin A — Retinoid. :: • Retinol: bentuk alkohol dan bentuk transport/storage penting
-  • Retinal: aldehida; 11-cis-retinal penting pada siklus visual
-  • Retinoic acid: regulator transkripsi melalui nuclear receptor; tidak dapat dikonversi kembali menjadi retinal untuk fungsi visual
-  • Β-carotene: provitamin A dari tumbuhan
-- [Warfarin dan Vitamin K Cycle] Sebutkan hal-hal penting tentang Defisiensi vitamin K pada Warfarin dan Vitamin K Cycle. :: • Neonatus: cadangan rendah dan flora usus belum berkembang → diberikan vitamin K profilaksis setelah lahir
-  • Malabsorpsi lemak atau terapi antibiotik spektrum luas dapat meningkatkan risiko defisiensi
-- [Vitamin B1 — Thiamine] Sebutkan hal-hal penting tentang Defisiensi B1 pada Vitamin B1 — Thiamine (Vitamin Larut Lemak & Larut Air). :: • Dry beriberi → peripheral neuropathy
-  • Wet beriberi → high-output heart failure, edema
-  • Wernicke encephalopathy → confusion, ophthalmoplegia/nystagmus, ataxia
-  • Korsakoff syndrome → memory impairment, confabulation
-- [Vitamin B2 — Riboflavin] Sebutkan bentuk aktif pada Vitamin B2 — Riboflavin. :: • FAD
-  • FMN
-- [Vitamin B2 — Riboflavin] Sebutkan hal-hal penting tentang Defisiensi riboflavin pada Vitamin B2 — Riboflavin (Vitamin Larut Lemak & Larut Air). :: • Angular cheilitis/cheilosis
-  • Stomatitis
-  • Glossitis
-  • Corneal vascularization dapat muncul
-- [Vitamin B3 — Niacin] Sebutkan bentuk aktif pada Vitamin B3 — Niacin. :: • NAD+
-  • NADP+
-- [Vitamin B6 — Pyridoxine] Sebutkan hal-hal penting tentang Defisiensi B6 pada Vitamin B6 — Pyridoxine (Vitamin Larut Lemak & Larut Air). :: • Sideroblastic/microcytic anemia karena gangguan heme synthesis
-  • Peripheral neuropathy
-  • Seizures/irritability karena gangguan neurotransmitter
-  • Cheilosis/glossitis
-- [Vitamin B7 — Biotin] Sebutkan enzim HIGH-YIELD pada Vitamin B7 — Biotin. :: • Pyruvate carboxylase
-  • Acetyl-CoA carboxylase
-  • Propionyl-CoA carboxylase
-  • Methylcrotonyl-CoA carboxylase
-- [Vitamin B9 — Folate] Sebutkan hal-hal penting tentang Defisiensi B9 pada Vitamin B9 — Folate (Vitamin Larut Lemak & Larut Air). :: • Megaloblastic macrocytic anemia
-  • Hypersegmented neutrophils
-  • ↑ homocysteine
-  • Methylmalonic acid NORMAL
-  • Neural tube defects pada janin bila maternal folate rendah
-- [Vitamin B9 — Folate] Sebutkan obat terkait pada Vitamin B9 — Folate. :: • Methotrexate menghambat human dihydrofolate reductase (DHFR)
-  • Trimethoprim menghambat bacterial DHFR
-  • Pyrimethamine menghambat protozoal DHFR
-- [Vitamin B12 — Cobalamin] Sebutkan hal-hal penting tentang Defisiensi B12 pada Vitamin B12 — Cobalamin (Vitamin Larut Lemak & Larut Air). :: • Megaloblastic anemia
-  • ↑ homocysteine
-  • ↑ methylmalonic acid
-  • Neurologic dysfunction, termasuk paresthesia, ataxia, dan posterior/lateral column involvement
-- [Vitamin C — Ascorbic Acid] Sebutkan fungsi penting pada Vitamin C — Ascorbic Acid. :: • Hydroxylation proline dan lysine pada collagen synthesis
-  • Membantu absorpsi besi dengan mempertahankan Fe dalam bentuk yang lebih mudah diserap
-  • Berperan pada sintesis catecholamine melalui dopamine β-hydroxylase
-  • Antioksidan larut air
-- [Vitamin A dan Siklus Visual] Apa poin high-yield (pearl) tentang Vitamin A dan Siklus Visual? :: Vitamin A deficiency → gangguan adaptasi gelap/night blindness. Defisiensi lebih berat → xerophthalmia, Bitot spots, keratomalacia. Retinoic acid bekerja terutama pada ekspresi gen, bukan sebagai chromophore visual.
-- [Vitamin E — Tocopherol] Apa poin high-yield (pearl) tentang Vitamin E — Tocopherol? :: Vitamin E melindungi membran RBC dan neuron dari oxidative damage.
-- [Vitamin K — γ-Carboxylation] Bagaimana cara mengingat Vitamin K — γ-Carboxylation? :: “1972” → 10, 9, 7, 2 + C dan S.
-- [Warfarin dan Vitamin K Cycle] Apa poin high-yield (pearl) tentang Warfarin dan Vitamin K Cycle? :: Factor VII memiliki half-life relatif pendek → PT/INR berubah lebih awal. Protein C juga memiliki half-life pendek → pada awal terapi warfarin dapat terjadi transient hypercoagulable state, sehingga pada pasien tertentu diperlukan bridging anticoagulation sesuai indikasi klinis.
-- [Vitamin B1 — Thiamine] Bagaimana cara mengingat Vitamin B1 — Thiamine? :: “TPP for oxidative DECARBOXYLATION + transketolase.”
-- [Vitamin B6 — Pyridoxine] Apa poin high-yield (pearl) tentang Vitamin B6 — Pyridoxine? :: Isoniazid dapat menyebabkan B6 deficiency → neuropathy; pyridoxine diberikan sebagai pencegahan pada pasien berisiko.
+- [Vitamin B] Apa bentuk koenzim aktif dari vitamin B1 (tiamin)? :: Tiamin pirofosfat (TPP).
+- [Vitamin B] Koenzim apa yang dibentuk dari vitamin B2 riboflavin? :: FAD dan FMN.
+- [Vitamin B] Koenzim apa yang dibentuk dari vitamin B3 niasin? :: NAD dan NADP.
+- [Vitamin B] Vitamin apa yang menjadi bagian dari koenzim A? :: Vitamin B5 (pantotenat).
+- [Vitamin B] Vitamin apa diperlukan pada reaksi transaminasi asam amino? :: Vitamin B6 (PLP).
+- [Vitamin B] Vitamin apa diperlukan untuk reaksi karboksilasi di tubuh? :: Biotin.
+- [Vitamin B] Vitamin apa dipakai pada transfer satu atom karbon? :: Folat (THF).
+- [Vitamin B] Sebutkan enzim yang memerlukan vitamin B12 pada manusia. :: Metionin sintase dan metilmalonil-KoA mutase.
+- [Vitamin lain] Sebutkan vitamin yang tergolong larut dalam lemak tubuh. :: Vitamin A, D, E, dan K.
+- [Vitamin lain] Vitamin apa diperlukan untuk hidroksilasi pada sintesis kolagen? :: Vitamin C.
+- [Vitamin lain] Vitamin apa diperlukan untuk aktivasi faktor pembekuan darah? :: Vitamin K.

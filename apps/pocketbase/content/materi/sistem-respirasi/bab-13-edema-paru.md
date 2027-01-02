@@ -26,22 +26,6 @@ Epithelial sodium channels (ENaC) dan Na+/K+-ATPase pada sel alveolar membantu m
 
 Saat edema bertambah, ketebalan lapisan difusi meningkat; lebih penting lagi, unit alveoli yang dipenuhi cairan tidak terventilasi dengan baik sehingga terjadi low V/Q dan shunt. Gejala yang dominan ialah sesak dan penurunan saturasi, terutama bila tekanan pengisian jantung atau permeabilitas meningkat mendadak.
 
-## Starling Forces: Rumus, Makna dan Jebakan {highyield}
-
-**Model sederhana filtrasi kapiler**: Jv = Kf × [(Pc − Pi) − σ(πc − πi)].
-
-- Jv = laju perpindahan cairan; Kf = koefisien filtrasi (luas dan permeabilitas); Pc = tekanan hidrostatik kapiler; Pi = hidrostatik interstisial; πc = tekanan onkotik plasma; πi = tekanan onkotik interstisial; σ = koefisien refleksi protein.
-
-Peningkatan Pc misalnya dari tekanan atrium kiri/vena pulmonalis naik → filtrasi ke interstisium meningkat (edema hidrostatik). Penurunan πc pada hipoalbuminemia berat dapat mempermudah filtrasi, tetapi jarang satu-satunya penyebab edema alveolar akut. Peningkatan Kf/penurunan σ akibat inflamasi → protein mudah keluar dan terjadi edema permeabilitas.
-
-- Model klasik membantu belajar, tetapi mikrosirkulasi modern juga dipengaruhi glikokaliks endotel, ruang subglikokaliks dan kapasitas limfatik; jangan menganggap edema selalu ditentukan satu angka tekanan wedge atau albumin.
-
-![Sawar alveolo-kapiler normal dibanding edema alveolar: akumulasi cairan mengganggu pertukaran gas (diagram orisinal).](https://lh3.googleusercontent.com/d/1FeodXM3tsTEu8u3NlD3FgQ_-mSEh13kd)
-
-Panel kiri menunjukkan rongga alveolus dominan udara dengan septum dan lapisan kapiler utuh; oksigen bergerak dari alveolus ke darah. Panel kanan menampilkan cairan yang menempati sebagian lumen sehingga luas ventilasi efektif dan efisiensi pertukaran gas menurun. Lingkaran merah melambangkan kapiler di sekitar alveolus, bukan warna anatomis nyata.
-
-**Pesan penting**: cairan edema paru berada di interstitium/alveolus, bukan di ruang pleura. Pada edema hidrostatik cairan awal cenderung lebih rendah protein; pada edema permeabilitas terjadi kebocoran protein dan cedera epitel/endotel, meski keduanya dapat berkoeksistensi.
-
 ## Edema Kardiogenik: Tekanan Atrium Kiri dan Kapiler Paru
 
 Gagal ventrikel kiri menyebabkan tekanan akhir diastolik ventrikel kiri dan atrium kiri meningkat. Tekanan diteruskan ke vena serta kapiler paru sehingga filtrasi cairan meningkat. Etiologi termasuk infark miokard, krisis hipertensi, aritmia cepat/lambat, gangguan fungsi sistolik atau diastolik, dan kelainan katup (terutama regurgitasi mitral akut atau stenosis aorta berat).
@@ -146,6 +130,10 @@ Jika pasien berisiko gagal napas hiperkapnik (misalnya PPOK bersamaan), target o
 
 Infeksi berat pada pasien gagal jantung dapat menimbulkan edema campuran. Adanya LVEF rendah tidak otomatis menghapus diagnosis ARDS, sedangkan P/F <100 bukan otomatis ARDS jika edema hidrostatik menjelaskan seluruh keadaan. [Global ARDS Definition 2024]
 
+```visual
+{"jenis":"banding","judul":"Edema paru: kardiogenik atau bukan","panel":[{"judul":"Kardiogenik","nilai":["Tinggi","Orthopnea, S3, kardiomegali","Diuretik, nitrat, NIV"],"nada":"info"},{"judul":"Nonkardiogenik (ARDS)","nilai":["Tidak dominan tinggi","Sepsis, aspirasi, trauma","Atasi penyebab, ventilasi protektif"],"nada":"warn"}],"baris":["Tekanan atrium kiri","Petunjuk","Arah terapi"]}
+```
+
 ## Penyebab Kardiogenik Khusus: Infark, Aritmia, Katup
 
 Infark miokard akut dapat menurunkan kontraktilitas ventrikel kiri dan menaikkan tekanan atrium kiri. Regurgitasi mitral AKUT akibat gangguan otot papilar atau chordae dapat menyebabkan edema flash yang berat meskipun siluet jantung belum membesar. Takikardia fibrilasi atrium dengan respons ventrikel cepat mengurangi waktu diastolik dan dapat mencetuskan edema pada ventrikel kaku.
@@ -230,6 +218,10 @@ Pada pasien COLD/HIPOTENSI/SYOK, jangan otomatis memberikan vasodilator atau diu
 
 Ini bukan alur yang melarang overlap: pasien dapat hipertensif sekaligus overloaded, atau syok setelah infark dengan kongesti parah. Keputusan obat/titrasi harus disesuaikan vital, komorbid, ekokardiografi, fungsi ginjal dan protokol rumah sakit.
 
+```visual
+{"jenis":"pohon","judul":"Tindakan menurut tekanan dan perfusi","simpul":{"s":{"tanya":"Perfusi buruk atau hipotensi?","opsi":[{"t":"Ya","ke":"a"},{"t":"Tidak","ke":"b"}]},"b":{"tanya":"Tekanan darah tinggi?","opsi":[{"t":"Ya","ke":"c"},{"t":"Tidak","ke":"d"}]},"a":{"hasil":"Syok kardiogenik: vasopresor atau inotropik, cari penyebab","alasan":"Nitrat dihindari","nada":"bad"},"c":{"hasil":"Nitrat vasodilator, diuretik, NIV","nada":"warn"},"d":{"hasil":"Diuretik intravena dan oksigen sesuai kebutuhan","nada":"info"}},"labelHasil":"Fokus","mulai":"s"}
+```
+
 ## Loop Diuretics: Furosemide dan Target Dekongesti
 
 ESC 2026 menegaskan loop diuretic IV sebagai landasan dekongesti bagi pasien decompensated HF yang datang dengan fluid overload. Pasien yang belum memakai diuretik sering merespons dosis awal furosemid IV sekitar 40 mg atau ekuivalen, sedangkan pasien yang sudah memakai loop diuretik oral mungkin memerlukan dosis IV sekitar 2 kali dosis oral harian ekuivalen. ANGKA INI CONTOH PEDOMAN UNTUK KLINISI, bukan resep otomatis.
@@ -293,16 +285,6 @@ Edema paru berat dapat menyebabkan acute hypoxemic respiratory failure, hiperkap
 Ventilasi tekanan positif dan penggunaan diuretik dapat menimbulkan komplikasi bila tidak dipantau: hipotensi, aspiration risk, gangguan ginjal/elektrolit, delirium atau kebutuhan intubasi. TRALI/TACO adalah kejadian keselamatan transfusi yang harus dilaporkan untuk mencegah kasus berikutnya.
 
 Perbaikan saturasi tidak cukup sebagai kriteria pulang bila faktor pemicu, tekanan darah, perfusi atau kebutuhan oksigen belum stabil. Tindak lanjut membutuhkan edukasi serta review regimen.
-
-## Tabel Perbandingan Diagnostik High-Yield {highyield}
-
-- **Pemicu**: Kardiogenik — infark, hipertensi, aritmia, gangguan katup, HF; Ards/nonkardiogenik — sepsis, pneumonia berat, aspirasi, inhalasi; TACO — transfusi + overload cairan; TRALI — transfusi + cedera permeabilitas
-- **Mekanisme**: Kardiogenik — tekanan kapiler paru ↑; Ards/nonkardiogenik — sawar alveolo-kapiler rusak; TACO — tekanan hidrostatik ↑; TRALI — inflamasi/neutrofil ↑
-- **Petunjuk**: Kardiogenik — orthopnea, JVP/edema, S3, BP dapat tinggi; Ards/nonkardiogenik — infeksi/syok, infiltrat heterogen, compliance rendah; TACO — cairan positif, hipertensi, BNP dapat naik; TRALI — selama/≤6 jam transfusi, hipoksemia, edema bilateral
-- **Foto toraks**: Kardiogenik — kongesti/perihilar, Kerley B, efusi; Ards/nonkardiogenik — opasitas bilateral ± konsolidasi; TACO — mirip edema kardiogenik; TRALI — edema bilateral nonhidrostatik
-- **USG**: Kardiogenik — B-lines difus bilateral, pleura sering halus; Ards/nonkardiogenik — B-lines patchy, pleura ireguler/konsolidasi; TACO — B-lines kongesti; TRALI — B-lines ± inflamasi
-- **Terapi inti**: Kardiogenik — NIV selektif + diuretik bila overload ± nitrate jika BP cukup; Ards/nonkardiogenik — terapi sebab, oksigenasi dan ventilasi protektif; TACO — stop transfusi, decongestion; TRALI — stop transfusi, support respirasi
-- **JEBAKAN**: Kardiogenik — EF normal tetap bisa HFpEF; Ards/nonkardiogenik — P/F rendah sendiri tidak memastikan ARDS; TACO — bukan infeksi transfusi; TRALI — diuretik rutin tidak tepat bila tidak overload.
 
 ## OSCE IGD: 12 Langkah Sindrom Edema Paru
 
@@ -385,6 +367,32 @@ KASUS 25. Pasien setelah stabil dari edema paru HFrEF bertanya pencegahan kekamb
 
 **SOAL F (waktu transfusi)**: hipoksemia 3 jam setelah transfusi dengan infiltrat bilateral. Jawab: TRALI maupun TACO masih masuk pertimbangan temporal; pembeda adalah bukti hydrostatic overload, cardiac filling pressure dan konteks, bukan waktu saja.
 
+## Starling Forces: Rumus, Makna dan Jebakan {highyield}
+
+**Model sederhana filtrasi kapiler**: Jv = Kf × [(Pc − Pi) − σ(πc − πi)].
+
+- Jv = laju perpindahan cairan; Kf = koefisien filtrasi (luas dan permeabilitas); Pc = tekanan hidrostatik kapiler; Pi = hidrostatik interstisial; πc = tekanan onkotik plasma; πi = tekanan onkotik interstisial; σ = koefisien refleksi protein.
+
+Peningkatan Pc misalnya dari tekanan atrium kiri/vena pulmonalis naik → filtrasi ke interstisium meningkat (edema hidrostatik). Penurunan πc pada hipoalbuminemia berat dapat mempermudah filtrasi, tetapi jarang satu-satunya penyebab edema alveolar akut. Peningkatan Kf/penurunan σ akibat inflamasi → protein mudah keluar dan terjadi edema permeabilitas.
+
+- Model klasik membantu belajar, tetapi mikrosirkulasi modern juga dipengaruhi glikokaliks endotel, ruang subglikokaliks dan kapasitas limfatik; jangan menganggap edema selalu ditentukan satu angka tekanan wedge atau albumin.
+
+![Sawar alveolo-kapiler normal dibanding edema alveolar: akumulasi cairan mengganggu pertukaran gas (diagram orisinal).](https://lh3.googleusercontent.com/d/1FeodXM3tsTEu8u3NlD3FgQ_-mSEh13kd)
+
+Panel kiri menunjukkan rongga alveolus dominan udara dengan septum dan lapisan kapiler utuh; oksigen bergerak dari alveolus ke darah. Panel kanan menampilkan cairan yang menempati sebagian lumen sehingga luas ventilasi efektif dan efisiensi pertukaran gas menurun. Lingkaran merah melambangkan kapiler di sekitar alveolus, bukan warna anatomis nyata.
+
+**Pesan penting**: cairan edema paru berada di interstitium/alveolus, bukan di ruang pleura. Pada edema hidrostatik cairan awal cenderung lebih rendah protein; pada edema permeabilitas terjadi kebocoran protein dan cedera epitel/endotel, meski keduanya dapat berkoeksistensi.
+
+## Tabel Perbandingan Diagnostik High-Yield {highyield}
+
+- **Pemicu**: Kardiogenik — infark, hipertensi, aritmia, gangguan katup, HF; Ards/nonkardiogenik — sepsis, pneumonia berat, aspirasi, inhalasi; TACO — transfusi + overload cairan; TRALI — transfusi + cedera permeabilitas
+- **Mekanisme**: Kardiogenik — tekanan kapiler paru ↑; Ards/nonkardiogenik — sawar alveolo-kapiler rusak; TACO — tekanan hidrostatik ↑; TRALI — inflamasi/neutrofil ↑
+- **Petunjuk**: Kardiogenik — orthopnea, JVP/edema, S3, BP dapat tinggi; Ards/nonkardiogenik — infeksi/syok, infiltrat heterogen, compliance rendah; TACO — cairan positif, hipertensi, BNP dapat naik; TRALI — selama/≤6 jam transfusi, hipoksemia, edema bilateral
+- **Foto toraks**: Kardiogenik — kongesti/perihilar, Kerley B, efusi; Ards/nonkardiogenik — opasitas bilateral ± konsolidasi; TACO — mirip edema kardiogenik; TRALI — edema bilateral nonhidrostatik
+- **USG**: Kardiogenik — B-lines difus bilateral, pleura sering halus; Ards/nonkardiogenik — B-lines patchy, pleura ireguler/konsolidasi; TACO — B-lines kongesti; TRALI — B-lines ± inflamasi
+- **Terapi inti**: Kardiogenik — NIV selektif + diuretik bila overload ± nitrate jika BP cukup; Ards/nonkardiogenik — terapi sebab, oksigenasi dan ventilasi protektif; TACO — stop transfusi, decongestion; TRALI — stop transfusi, support respirasi
+- **JEBAKAN**: Kardiogenik — EF normal tetap bisa HFpEF; Ards/nonkardiogenik — P/F rendah sendiri tidak memastikan ARDS; TACO — bukan infeksi transfusi; TRALI — diuretik rutin tidak tepat bila tidak overload.
+
 ## High-Yield Clinical Pearls dan Exam Traps {highyield}
 
 - Edema paru = cairan di interstitium/alveoli, EFUSI PLEURA = cairan di rongga pleura.
@@ -415,37 +423,11 @@ Edema paru adalah cairan abnormal di interstisium/alveoli yang menyebabkan low V
 
 ## Flashcard {kartu}
 
-- Apa yang dimaksud dengan KESELAMATAN pada Edema Paru? :: Konten ini untuk pendidikan kedokteran. Edema paru akut dengan distress respiratori memerlukan penilaian darurat oleh tenaga kesehatan. Obat intravena, NIV, intubasi dan terapi syok bukan tindakan mandiri tanpa evaluasi klinisi, fasilitas dan protokol.
-- [Edema Nonkardiogenik: Kerusakan Membran dan Shunt] Apa yang dimaksud dengan TACO berbeda pada Edema Nonkardiogenik: Kerusakan Membran dan Shunt? :: Transfusion-associated circulatory overload adalah edema hidrostatik setelah transfusi dan umumnya dimasukkan spektrum overload kardiogenik/volume-related, bukan edema permeabilitas seperti TRALI.
-- [Edema Nonkardiogenik: Kerusakan Membran dan Shunt] Pada Edema Nonkardiogenik: Kerusakan Membran dan Shunt, apa alur kirinya? :: Tekanan pengisian ventrikel kiri naik → tekanan vena/kapiler paru naik → filtrasi interstisial meningkat → edema alveolar. Alur kanan: infeksi/ARDS/aspirasi → cedera endotel dan epitel → Kf naik dan protein bocor → shunt serta hipoksemia.
-- [Edema Nonkardiogenik: Kerusakan Membran dan Shunt] Apa yang dimaksud dengan Implikasi klinis pada Edema Nonkardiogenik: Kerusakan Membran dan Shunt? :: Kedua pasien sama-sama dapat memiliki B-lines dan bayangan bilateral. Namun yang pertama perlu menilai kongesti/tekanan darah dan terapi gagal jantung, sedangkan yang kedua memerlukan pencarian pemicu, dukungan oksigenasi/ventilasi protektif dan pengendalian inflamasi serta infeksi. Penyebab campuran tetap mungkin.
-- [Gejala dan Tanda Fisik: Orthopnea, PND, Ronki] Pada Gejala dan Tanda Fisik: Orthopnea, PND, Ronki, apa tanda bahayanya? :: RR sangat tinggi, SpO₂ rendah, tidak mampu bicara, diaphoresis, penggunaan otot bantu, sianosis, hipotensi/syok, status mental menurun. Bunyi paru normal tidak selalu menyingkirkan kongesti dini atau edema pada kondisi tertentu.
-- [Foto Toraks: dari Kongesti Interstisial ke Bat-Wing] Jelaskan Gunakan urutan interpretasi dalam konteks Foto Toraks: dari Kongesti Interstisial ke Bat-Wing. :: Kualitas dan posisi pasien → siluet jantung → pembuluh → septum interlobular → opasitas alveolar → sudut kostofrenikus → diagnosis banding. Ilustrasi edukasi ini bukan foto toraks asli dan tidak dapat digunakan sebagai alat diagnostik pasien.
-- [Edema Kardiogenik vs Ards: Mengapa Keduanya Bisa Sama-Sama Bilateral?] Jelaskan Kardiogenik pada Edema Kardiogenik vs Ards: Mengapa Keduanya Bisa Sama-Sama Bilateral? (Edema Paru). :: Tekanan hidrostatik vena/kapiler paru meningkat; sering disertai orthopnea, kongesti sistemik, kelainan ekokardiografi dan natriuretic peptide meningkat. LUS sering multiple diffuse bilateral B-lines dengan pleura relatif reguler. Respons pada vasodilator/diuresis mendukung tetapi bukan bukti tunggal.
-- [Edema Kardiogenik vs Ards: Mengapa Keduanya Bisa Sama-Sama Bilateral?] Jelaskan ARDS pada Edema Kardiogenik vs Ards: Mengapa Keduanya Bisa Sama-Sama Bilateral? (Edema Paru). :: Faktor pemicu inflamasi akut (sepsis, pneumonia, aspirasi), peningkatan permeabilitas, opasitas bilateral dan hipoksemia berdasarkan Berlin/Global Definition, dengan edema tidak sepenuhnya akibat gagal jantung/overload. Pada imaging mungkin lebih heterogen dengan konsolidasi.
-- [Penyebab Kardiogenik Khusus: Infark, Aritmia, Katup] Apa yang dimaksud dengan Kunci CBT pada Penyebab Kardiogenik Khusus: Infark, Aritmia, Katup? :: Terapi etiologi (reperfusi ACS, mengendalikan aritmia, menangani penyakit katup, optimasi ginjal) sama pentingnya dengan menyingkirkan cairan dari paru.
-- [TACO: Transfusion-Associated Circulatory Overload] Apa yang dimaksud dengan Petunjuk TACO pada TACO: Transfusion-Associated Circulatory Overload? :: Hipertensi atau kenaikan BP, JVP meningkat, edema, kongesti kardiogenik, BNP/NT-proBNP tinggi pada konteks tepat, keseimbangan cairan positif dan perbaikan dengan diuresis. Tetapi satu ciri saja tidak spesifik dan keduanya dapat overlap/tidak dapat dibedakan pada kasus tertentu.
-- [Oksigen dan NIV/CPAP: SIAPA Memerlukan?] Pada Oksigen dan NIV/CPAP: SIAPA Memerlukan?, apa indikasi intubasinya? :: Penurunan kesadaran, gagal proteksi airway, perburukan gagal napas meskipun oksigen/NIV, instabilitas hemodinamik dan kelelahan berat. NIV memerlukan monitoring ketat. NICE CG187 lebih restriktif terhadap pemakaian NIV RUTIN dan menekankan severe dyspnea/acidaemia; bedakan pedoman, setting dan populasi.
-- [Tatalaksana Berdasarkan Tekanan Darah dan Perfusi] Apa yang dimaksud dengan Tiga panel pada Tatalaksana Berdasarkan Tekanan Darah dan Perfusi? :: HIPERTENSIF/SCAPE (redistribusi, gunakan dukungan napas dan pertimbangkan vasodilatasi); KONGESTI OVERLOAD (dekongesti loop diuretic dengan monitoring); dan SYOK/HIPOPERFUSI (prioritaskan perfusi, ICU dan terapi penyebab).
-- [Penatalaksanaan Edema Nonkardiogenik] Apa yang dimaksud dengan ARDS pada Penatalaksanaan Edema Nonkardiogenik? :: Utamakan terapi pemicu (sepsis, pneumonia, aspirasi) serta dukungan oksigenasi dan ventilasi protektif pada pasien terintubasi (lihat bab Ards). Manajemen cairan perlu menyeimbangkan resusitasi syok awal dan pendekatan konservatif setelah perfusi stabil, bukan furosemid berlebihan pada semua pasien.
-- [Penatalaksanaan Edema Nonkardiogenik] Apa yang dimaksud dengan HAPE pada Penatalaksanaan Edema Nonkardiogenik? :: Oksigen dan turun ke ketinggian lebih rendah merupakan terapi inti, dengan nifedipine hanya pada konteks tertentu saat opsi utama tidak tersedia. Edema neurogenik atau cedera inhalasi memerlukan penanganan penyebab serta perawatan intensif terarah.
-- [Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik] Jelaskan SOAL A (STARLING konseptual) dalam konteks Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik. :: Pc meningkat, sedangkan πc dan permeabilitas tetap, bagaimana Jv? Jawab: Jv meningkat sehingga cairan lebih mudah terdorong dari kapiler ke interstisium.
-- [Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik] Jelaskan SOAL B (P/F) dalam konteks Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik. :: PaO₂ 70 pada FiO₂ 70% =0,70 → 70/0,70=100 mmHg. Oksigenasi sangat terganggu; ARDS memerlukan syarat lain dan edema kardiogenik dapat mempunyai rasio serendah ini.
-- [Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik] Jelaskan SOAL C (NT-proBNP) dalam konteks Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik. :: Nilai 250 pg/mL saat sesak akut pada pasien nonobesitas, fungsi ginjal relatif baik, dan pemeriksaan jantung normal. Jawab: di bawah ambang rule-out 300, acute HF kurang mungkin, cari penyebab lain. Bukan eksklusi universal.
-- [Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik] Jelaskan SOAL D (urine Na) dalam konteks Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik. :: 2 jam setelah furosemid IV, urine Na 45 mEq/L, urine output enam jam 250 mL. Rerata 41,7 mL/jam (<100 mL/jam) dan natriuresis <70: dalam algoritme ESC respons diuretik awal kurang; perlu reassessment serta eskalasi sesuai klinis.
-- [Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik] Jelaskan SOAL E (hematokrit/volume) dalam konteks Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik. :: Pasien edema paru flash hipertensif tidak mengalami kenaikan berat badan. Jawab: tetap bisa mengalami redistribusi volume ke paru; ketiadaan edema tungkai tidak mengeksklusi.
-- [Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik] Jelaskan SOAL F (waktu transfusi) dalam konteks Latihan Hitungan Terarah: Starling, P/F, BNP dan Respon Diuretik. :: Hipoksemia 3 jam setelah transfusi dengan infiltrat bilateral. Jawab: TRALI maupun TACO masih masuk pertimbangan temporal; pembeda adalah bukti hydrostatic overload, cardiac filling pressure dan konteks, bukan waktu saja.
-- [Edema Paru] Apa yang perlu diketahui tentang Pesan penting pada Edema Paru? :: Cairan edema paru berada di interstitium/alveolus, bukan di ruang pleura. Pada edema hidrostatik cairan awal cenderung lebih rendah protein; pada edema permeabilitas terjadi kebocoran protein dan cedera epitel/endotel, meski keduanya dapat berkoeksistensi
-- [Edema Paru] Apa yang perlu diketahui tentang Pemicu pada Edema Paru? :: Kardiogenik — infark, hipertensi, aritmia, gangguan katup, HF; Ards/nonkardiogenik — sepsis, pneumonia berat, aspirasi, inhalasi; TACO — transfusi + overload cairan; TRALI — transfusi + cedera permeabilitas
-- [Edema Paru] Apa mekanisme pada Edema Paru? :: Kardiogenik — tekanan kapiler paru ↑; Ards/nonkardiogenik — sawar alveolo-kapiler rusak; TACO — tekanan hidrostatik ↑; TRALI — inflamasi/neutrofil ↑
-- [Edema Paru] Apa yang perlu diketahui tentang Petunjuk pada Edema Paru? :: Kardiogenik — orthopnea, JVP/edema, S3, BP dapat tinggi; Ards/nonkardiogenik — infeksi/syok, infiltrat heterogen, compliance rendah; TACO — cairan positif, hipertensi, BNP dapat naik; TRALI — selama/≤6 jam transfusi, hipoksemia, edema bilateral
-- [Edema Paru] Apa yang perlu diketahui tentang Foto toraks pada Edema Paru? :: Kardiogenik — kongesti/perihilar, Kerley B, efusi; Ards/nonkardiogenik — opasitas bilateral ± konsolidasi; TACO — mirip edema kardiogenik; TRALI — edema bilateral nonhidrostatik
-- [Edema Paru] Apa yang perlu diketahui tentang USG pada Edema Paru? :: Kardiogenik — B-lines difus bilateral, pleura sering halus; Ards/nonkardiogenik — B-lines patchy, pleura ireguler/konsolidasi; TACO — B-lines kongesti; TRALI — B-lines ± inflamasi
-- [Edema Paru] Apa terapi inti pada Edema Paru? :: Kardiogenik — NIV selektif + diuretik bila overload ± nitrate jika BP cukup; Ards/nonkardiogenik — terapi sebab, oksigenasi dan ventilasi protektif; TACO — stop transfusi, decongestion; TRALI — stop transfusi, support respirasi
-- [Edema Paru] Apa yang perlu diketahui tentang ESC 2026 pada Edema Paru? :: Flash pulmonary edema dapat berasal dari REDISTRIBUSI darah ke paru tanpa overload total yang sangat besar
-- [Edema Paru] Apa yang perlu diketahui tentang CXR klasik pada Edema Paru? :: Cephalization, Kerley B lines, bat-wing, efusi; foto dapat belum jelas pada onset awal
-- [Edema Paru] Apa yang perlu diketahui tentang LUS pada Edema Paru? :: MULTIPLE (>2 atau ≥3), DIFFUSE dan BILATERAL B-lines; pola dapat ditemukan pada ARDS juga
-- [Edema Paru] Apa jawaban atau kesimpulan untuk petunjuk berikut: SpO₂ <90% atau PaO₂ <60 pada Edema Paru? :: Oksigen menurut ESC 2026; hindari oksigen rutin bila tak hipoksemik
-- [Edema Paru] Apa yang perlu diingat tentang HAPE pada Edema Paru? :: Turun dari ketinggian dan oksigen; diuretik rutin bukan pilihan
-- [Edema Paru] Apa yang perlu diketahui tentang Monitoring diuretik pada Edema Paru? :: Urine Na sekitar 2 jam dan urine output, BP, elektrolit serta ginjal
-- [Edema Paru] Apa yang dimaksud dengan Edema paru pada Edema Paru? :: Cairan abnormal di interstisium/alveoli yang menyebabkan low V/Q, shunt, sesak dan hipoksemia. Mekanisme KARDIOGENIK terutama tekanan hidrostatik kapiler paru meningkat karena tekanan pengisian kiri, infark, hipertensi atau kelainan katup; mekanisme NONKARDIOGENIK terutama cedera sawar (ARDS, TRALI), tekanan negatif setelah obstruksi airway (NPPE), atau HAPE. CXR dapat menunjukkan Kerley B lines dan bat-wing, sedangkan USG multiple diffuse bilateral B-lines mendukung kongesti tanpa memastikan sebab. BNP/NT-proBNP dan echo membantu membedakan gagal jantung, tetapi ABC/oksigenasi jangan ditunda. ESC 2026: edema akut hipertensif dapat merupakan redistribusi tanpa overload total; NIV + vasodilator dipertimbangkan jika BP memadai, sedangkan overload nyata membutuhkan loop diuretik. Syok memerlukan dukungan perfusi; nonkardiogenik memerlukan terapi pemicu. TRALI dan TACO setelah transfusi harus dibedakan dan dilaporkan
+- [Mekanisme] Sebutkan dua kelompok besar penyebab terjadinya edema paru. :: Kardiogenik dan nonkardiogenik.
+- [Mekanisme] Tekanan apa meningkat pada edema paru jenis kardiogenik? :: Tekanan hidrostatik kapiler paru.
+- [Mekanisme] Apa dampak hipoalbuminemia berat terhadap tekanan onkotik plasma? :: Menurun, filtrasi cairan bertambah.
+- [Klinis] Sebutkan gejala khas pada pasien edema paru akut. :: Ortopnea, sesak, dahak merah muda berbusa.
+- [Klinis] Suara paru tambahan apa khas pada edema paru? :: Ronki basah halus di basal.
+- [Klinis] Gambaran foto apa mengarah pada edema paru kardiogenik? :: Kardiomegali, kongesti, garis Kerley B.
+- [Tata laksana] Sebutkan terapi awal pada edema paru akut kardiogenik. :: Posisi duduk, oksigen/NIV, diuretik, nitrat.
+- [Tata laksana] Kapan nitrat harus dihindari pada pasien edema paru? :: Saat hipotensi.

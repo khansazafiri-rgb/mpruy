@@ -73,6 +73,10 @@ GCS harus ditulis sebagai komponen, bukan hanya total, misalnya E2V3M5 = GCS 10.
 
 ![GCS & CT Head Red Flags](https://lh3.googleusercontent.com/d/1eSPxSkEKjgKgrHONA1xL46y4VY_6u3fP)
 
+```visual
+{"jenis":"kalkulator","judul":"Glasgow Coma Scale","input":[{"k":"e","l":"Buka mata (1-4)","v":3},{"k":"v","l":"Verbal (1-5)","v":4},{"k":"m","l":"Motorik (1-6)","v":5}],"langkah":[{"k":"t","l":"Total","f":"e+v+m"}],"hasil":{"l":"Derajat cedera kepala","f":"t <= 8 ? 'Berat: amankan jalan napas' : (t <= 12 ? 'Sedang' : 'Ringan')","catatan":"Laporkan juga komponen E, V, M."},"contoh":[{"nama":"Normal","nilai":{"e":4,"v":5,"m":6}},{"nama":"Koma","nilai":{"e":1,"v":2,"m":4}}]}
+```
+
 ## Indikasi CT Kepala pada Trauma
 
 Non-contrast CT kepala adalah pemeriksaan imaging utama pada fase akut untuk mendeteksi perdarahan, fraktur, mass effect, dan tanda herniasi.
@@ -123,6 +127,10 @@ Karakteristik:
 - juga dapat terjadi pada trauma akselerasi-deselerasi.
 
 **Clue ujian**: lansia setelah jatuh ringan lalu mengalami headache, confusion, atau penurunan kesadaran progresif beberapa hari–minggu → pikirkan chronic/subacute SDH.
+
+```visual
+{"jenis":"banding","judul":"Epidural atau subdural","panel":[{"judul":"Epidural","nilai":["Arteri meningea media","Bikonveks, tidak melewati sutura","Lucid interval"],"nada":"bad"},{"judul":"Subdural","nilai":["Vena jembatan","Bulan sabit, melewati sutura","Akut atau kronik pada lansia"],"nada":"warn"}],"baris":["Pembuluh","Bentuk di CT","Perjalanan"]}
+```
 
 ## Traumatic SAH, Cerebral Contusion, dan Diffuse Axonal Injury
 
@@ -195,6 +203,10 @@ Prinsip penting:
 Conus medullaris dan cauda equina juga perlu dibedakan pada lesi bawah: saddle anesthesia, gangguan sfingter, dan pola lower motor neuron mengarahkan pada keterlibatan conus/cauda.
 
 ![Spinal Cord Syndromes](https://lh3.googleusercontent.com/d/10aQKHS4wKzTFteOl0KYuHAOrxWWrr6MD)
+
+```visual
+{"jenis":"pasangan","judul":"Sindrom medula spinalis","pasangan":[{"a":"Sentral","b":"Lengan lebih lemah daripada tungkai"},{"a":"Anterior","b":"Motorik dan nyeri hilang, posisi masih ada"},{"a":"Brown-Sequard","b":"Motorik sisi sama, nyeri suhu sisi berlawanan"},{"a":"Posterior","b":"Getar dan posisi hilang"}]}
+```
 
 ## Spinal Shock vs Neurogenic Shock
 
@@ -300,32 +312,11 @@ NICE NG41:
 
 ## Flashcard {kartu}
 
-- [Glasgow Coma Scale (GCS)] Apa yang dimaksud dengan Pearl ujian pada Glasgow Coma Scale? :: GCS ≤8 menunjukkan severe TBI dan menimbulkan perhatian besar terhadap kemampuan pasien mempertahankan airway, tetapi keputusan airway tetap merupakan keputusan klinis berdasarkan kondisi keseluruhan.
-- [Indikasi CT Kepala pada Trauma] Apa yang dimaksud dengan Prinsip ujian pada Indikasi CT Kepala pada Trauma? :: Pasien dengan pola primary headache bukan konteks trauma. Setelah trauma, perubahan GCS, defisit fokal, seizure, muntah berulang, atau tanda fraktur dasar tengkorak adalah red flags imaging.
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang dimaksud dengan GCS pada Trauma Kepala & Cedera Medula Spinalis? :: Eye 4 + Verbal 5 + Motor 6
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang dimaksud dengan Non-contrast CT pada Trauma Kepala & Cedera Medula Spinalis? :: Imaging utama fase akut head injury
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang dimaksud dengan Lucid interval pada Trauma Kepala & Cedera Medula Spinalis? :: Clue klasik EDH tetapi tidak selalu hadir
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang dimaksud dengan Pupil ipsilateral melebar pada uncal herniation pada Trauma Kepala & Cedera Medula Spinalis? :: Red flag emergensi
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang dimaksud dengan Cushing response pada Trauma Kepala & Cedera Medula Spinalis? :: Tanda terlambat peningkatan ICP
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang perlu diketahui tentang Central cord pada Trauma Kepala & Cedera Medula Spinalis? :: Upper limb weakness > lower limb weakness
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang perlu diketahui tentang Anterior cord pada Trauma Kepala & Cedera Medula Spinalis? :: Motor + pain/temp hilang, dorsal column relatif terjaga
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang perlu diketahui tentang Brown-Séquard pada Trauma Kepala & Cedera Medula Spinalis? :: Ipsilateral motor/propriosepsi + contralateral pain/temp loss
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang perlu diketahui tentang Trauma kepala pada Trauma Kepala & Cedera Medula Spinalis? :: Cegah secondary injury—terutama hipoksia dan hipotensi
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang dimaksud dengan EDH pada Trauma Kepala & Cedera Medula Spinalis? :: Middle meningeal artery, bikonveks, lucid interval
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang dimaksud dengan SDH pada Trauma Kepala & Cedera Medula Spinalis? :: Bridging veins, crescent, sering pada lansia
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang dimaksud dengan DAI pada Trauma Kepala & Cedera Medula Spinalis? :: High-speed rotational shear + koma dengan CT yang dapat tampak relatif minimal
-- [Trauma Kepala & Cedera Medula Spinalis] Apa yang perlu diketahui tentang Acute traumatic SCI pada Trauma Kepala & Cedera Medula Spinalis? :: Proteksi spine, cegah hipoksia/hipotensi, evaluasi imaging & spesialis; methylprednisolone tidak digunakan rutin untuk neuroprotection menurut NICE
-- [Glasgow Coma Scale (GCS)] Sebutkan klasifikasi praktis pada Glasgow Coma Scale. :: • Mild TBI: GCS 13–15
-  • Moderate TBI: GCS 9–12
-  • Severe TBI: GCS ≤8
-- [Epidural Hematoma (EDH)] Sebutkan karakteristik high-yield pada Epidural Hematoma (Trauma Kepala & Cedera Medula Spinalis). :: • Lokasi darah di antara tulang tengkorak dan dura
-  • CT: koleksi hiperdens lentiform/bikonveks
-  • Umumnya tidak melintasi sutura karena dura melekat kuat pada sutura
-  • Temporal bone fracture dapat merobek a. meningea media
-  • Dapat memburuk cepat karena sumber arterial
-- [Intracranial Pressure (ICP) & Herniation] Sebutkan uncal herniation klasik pada Intracranial Pressure (ICP) & Herniation. :: • Penurunan kesadaran
-  • Pupil ipsilateral melebar dan kurang reaktif/fiks akibat kompresi n. III
-  • Dapat muncul hemiparesis kontralateral
-- [Cedera Medula Spinalis: Complete vs Incomplete] Sebutkan prinsip penting pada Cedera Medula Spinalis: Complete vs Incomplete. :: • “complete” adalah istilah neurologis, bukan berarti medula secara anatomis pasti terputus total
-  • Pemeriksaan serial penting karena spinal shock awal dapat menyamarkan fungsi
-  • Dokumentasi sistematis dapat menggunakan International Standards for Neurological Classification of Spinal Cord Injury (ISNCSCI/AIS)
+- [Cedera kepala] Sebutkan tiga komponen penilaian Glasgow Coma Scale pasien. :: Mata (4), verbal (5), motorik (6).
+- [Cedera kepala] Berapa skor GCS pada cedera kepala yang berat? :: Delapan atau kurang.
+- [Cedera kepala] Berapa skor GCS pada cedera kepala yang sedang? :: 9 sampai 12.
+- [Cedera kepala] Faktor apa yang memperburuk cedera otak sekunder pasien? :: Hipoksia dan hipotensi.
+- [Cedera kepala] Pencitraan apa utama pada fase akut trauma kepala? :: CT kepala tanpa kontras.
+- [Cedera kepala] Sebutkan tanda yang mengarah pada fraktur basis kranii. :: Racoon eyes, Battle sign, otorea likuor.
+- [Medula spinalis] Apa prinsip awal pada dugaan sebuah cedera servikal? :: Imobilisasi leher sambil ABCDE.
+- [Medula spinalis] Apa tanda khas syok neurogenik pada cedera spinal? :: Hipotensi disertai bradikardia.

@@ -13,6 +13,8 @@ Islets of Langerhans:
 
 Pankreas mengintegrasikan status fed vs fasting dan menjaga kadar glukosa agar cukup untuk jaringan yang sangat bergantung pada glukosa.
 
+![Pankreas, asinus, dan pulau Langerhans.](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/1820_The_Pancreas.jpg/960px-1820_The_Pancreas.jpg "1820 The Pancreas, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
 ## Sintesis Insulin
 
 **Insulin dibuat sebagai**: preproinsulin → proinsulin → insulin + C-peptide.
@@ -26,6 +28,10 @@ Insulin dan C-peptide dilepas dalam jumlah equimolar dari β cell.
 Glukosa masuk β cell → metabolisme meningkatkan ATP/ADP ratio → KATP channel menutup → depolarisasi membran → voltage-gated Ca²⁺ channel membuka → Ca²⁺ masuk → exocytosis insulin.
 
 **High-yield chain**: glucose ↑ → ATP ↑ → KATP close → depolarization → Ca²⁺ influx → insulin release.
+
+```visual
+{"jenis":"alur","judul":"Sekresi insulin","langkah":[{"t":"Glukosa masuk sel beta","nada":"info"},{"t":"ATP naik","nada":"info"},{"t":"Kanal kalium sensitif ATP menutup","d":"Tempat kerja sulfonilurea","nada":"warn"},{"t":"Depolarisasi, kalsium masuk","nada":"warn"},{"t":"Insulin dilepaskan","nada":"good"}]}
+```
 
 ## Faktor yang Meningkatkan Insulin
 
@@ -91,6 +97,12 @@ Fungsinya membantu meredam fluktuasi berlebihan dari sistem pankreas-endokrin.
 
 Tujuan utama transisi ini adalah menjaga pasokan energi dan mempertahankan glukosa darah untuk jaringan yang membutuhkan.
 
+![Pengaturan glukosa darah oleh insulin dan glukagon.](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/1822_The_Homostatic_Regulation_of_Blood_Glucose_Levels.jpg/960px-1822_The_Homostatic_Regulation_of_Blood_Glucose_Levels.jpg "1822 The Homostatic Regulation of Blood Glucose Levels, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+```visual
+{"jenis":"banding","judul":"Setelah makan atau puasa","panel":[{"judul":"Kenyang","nilai":["Insulin","Menyimpan glikogen","Menyimpan"],"nada":"good"},{"judul":"Puasa","nilai":["Glukagon","Glikogenolisis dan glukoneogenesis","Dipecah, keton"],"nada":"warn"}],"baris":["Hormon dominan","Hati","Lemak"]}
+```
+
 ## Counter-Regulatory Hormones
 
 Hormon yang melawan penurunan glukosa:
@@ -124,6 +136,31 @@ Kortisol dan GH lebih lambat dan penting dalam fasting/stress yang lebih panjang
 
 **Hypoglycemia**: glucagon + epinephrine bekerja cepat; cortisol + GH membantu respons lebih lambat.
 
+## Sel Beta sebagai Sensor Glukosa
+
+- Glukosa masuk lewat **GLUT2** (kapasitas besar, sebanding kadar darah), lalu difosforilasi **glukokinase**, sensor penentu laju.
+- ATP naik → **kanal KATP** menutup → depolarisasi → Ca2+ masuk → granula berfusi.
+- Sekresi **bifasik**: fase cepat (granula siap) lalu fase lambat (sintesis dan mobilisasi).
+- Proinsulin dipotong di Golgi/granula menjadi **insulin dan peptida C**.
+- Pengatur utama tetap **kadar glukosa darah**. Asam amino merangsang insulin **dan** glukagon.
+- **Sulfonilurea** menutup kanal KATP (insulin naik); **diazoksid** membukanya (insulin turun).
+- Insulin rekombinan manusia dipakai karena insulin hewan bisa memicu reaksi imun.
+
+## Kerja Insulin
+
+Insulin mengikat subunit alfa; subunit beta berautofosforilasi dan menjadi aktif sebagai tirosin kinase. Pada otot istirahat, transpor glukosa naik setidaknya 15 kali. Otak tidak bergantung pada insulin.
+
+## Diabetes Melitus
+
+- **Tipe 1**: sel beta dihancurkan → defisiensi absolut, mudah ketoasidosis.
+- **Tipe 2**: resistensi insulin, lalu defisiensi relatif yang progresif.
+- Tanpa insulin: glikogen dan lemak dipecah, asam lemak bebas naik, hati membentuk keton.
+
+> [!klinis] Ketoasidosis diabetik
+> Insulin sangat kurang dengan glukagon relatif tinggi. Napas cepat dan dalam (Kussmaul) berbau aseton mengarah ke koma diabetikum, bukan hipoglikemia.
+
+Gejala hipoglikemia: **adrenergik** (gemetar, berdebar) dari epinefrin, lalu **neuroglikopenik** karena otak bergantung pada glukosa.
+
 ## Ringkasan Super High-Yield {highyield}
 
 - β cell → insulin; α cell → glucagon; δ cell → somatostatin; PP/F cell → pancreatic polypeptide.
@@ -140,28 +177,20 @@ Kortisol dan GH lebih lambat dan penting dalam fasting/stress yang lebih panjang
 
 ## Flashcard {kartu}
 
-- [Sintesis Insulin] Pada Sintesis Insulin, apa clinical cluenya (Fisiologi Pankreas Endokrin & Regulasi Glukosa)? :: C-peptide membantu menilai endogenous insulin production karena insulin eksogen tidak mengandung C-peptide.
-- [Fed State vs Fasting State] Jelaskan Fed state pada Fed State vs Fasting State (Fisiologi Pankreas Endokrin & Regulasi Glukosa). :: Insulin dominan → uptake glukosa, glycogenesis, lipogenesis, protein synthesis.
-- [Fed State vs Fasting State] Jelaskan Fasting pada Fed State vs Fasting State (Fisiologi Pankreas Endokrin & Regulasi Glukosa). :: Insulin turun, glucagon naik → hepatic glycogenolysis, gluconeogenesis, lipolysis, dan kemudian ketogenesis.
-- [Master Flow: Glukosa] Apa yang dimaksud dengan Fed pada Master Flow: Glukosa? :: Glucose ↑ → insulin ↑ → storage + uptake ↑ → blood glucose turun.
-- [Master Flow: Glukosa] Apa yang dimaksud dengan Fasting pada Master Flow: Glukosa? :: Glucose ↓ → glucagon ↑ → hepatic glucose output ↑.
-- [Master Flow: Glukosa] Apa yang dimaksud dengan Hypoglycemia pada Master Flow: Glukosa? :: Glucagon + epinephrine bekerja cepat; cortisol + GH membantu respons lebih lambat.
-- [Pankreas Endokrin] Sebutkan hal-hal penting tentang Islets of Langerhans pada Pankreas Endokrin (Fisiologi Pankreas Endokrin & Regulasi Glukosa). :: • Β cell → insulin
-  • Α cell → glucagon
-  • Δ cell → somatostatin
-  • PP/F cell → pancreatic polypeptide
-- [Faktor yang Meningkatkan Insulin] Sebutkan hal-hal penting tentang Stimulus insulin pada Faktor yang Meningkatkan Insulin (Fisiologi Pankreas Endokrin & Regulasi Glukosa). :: • Peningkatan glukosa darah
-  • Amino acids tertentu
-  • Incretin GLP-1 dan GIP setelah makan
-  • Parasympathetic activity
-  • Beberapa hormon gastrointestinal
-- [Glukagon] Sebutkan efek utama di hati pada Glukagon (Fisiologi Pankreas Endokrin & Regulasi Glukosa). :: • ↑ glycogenolysis
-  • ↑ gluconeogenesis
-  • ↑ ketogenesis
-- [Counter-Regulatory Hormones] Sebutkan hal-hal penting tentang Hormon yang melawan penurunan glukosa pada Counter-Regulatory Hormones (Fisiologi Pankreas Endokrin & Regulasi Glukosa). :: • Glucagon
-  • Epinephrine
-  • Cortisol
-  • GH
-- [Efek Insulin pada Jaringan] Apa jebakan yang sering muncul pada soal tentang Efek Insulin pada Jaringan? :: Hepatocyte glucose uptake menggunakan GLUT2, bukan GLUT4.
-- [Glukagon] Apa poin high-yield (pearl) tentang Glukagon (Fisiologi Pankreas Endokrin & Regulasi Glukosa)? :: Skeletal muscle tidak menjadi target utama glukagon untuk glycogenolysis karena tidak memiliki respons glukagon yang bermakna seperti hati.
-- [Counter-Regulatory Hormones] Apa poin high-yield (pearl) tentang Counter-Regulatory Hormones (Fisiologi Pankreas Endokrin & Regulasi Glukosa)? :: Respons hipoglikemia adalah integrasi multi-hormon, bukan glukagon saja.
+- [Sel dan hormon] Apa hormon yang dihasilkan sel alfa dan beta? :: Alfa: glukagon; beta: insulin.
+- [Sel dan hormon] Apa hormon yang dihasilkan sel delta pankreas? :: Somatostatin, penghambat insulin dan glukagon.
+- [Sel dan hormon] Mengapa peptida C berguna diperiksa pada pasien? :: Menandai produksi insulin sendiri, bukan suntikan.
+- [Sekresi insulin] Sebutkan urutan sekresi insulin akibat glukosa naik. :: ATP naik, KATP menutup, depolarisasi, Ca2+ masuk, insulin keluar.
+- [Sekresi insulin] Enzim apa yang menjadi sensor glukosa sel beta? :: Glukokinase.
+- [Sekresi insulin] Mengapa glukosa oral memicu insulin lebih besar? :: Efek inkretin (GLP-1 dan GIP).
+- [Sekresi insulin] Bagaimana obat sulfonilurea meningkatkan sekresi insulin tubuh? :: Menutup kanal KATP sel beta.
+- [Kerja] Jaringan apa yang memakai GLUT4 bergantung insulin? :: Otot rangka dan jaringan adiposa.
+- [Kerja] Transporter glukosa apa yang dipakai sel hati? :: GLUT2.
+- [Kerja] Apa efek insulin pada jaringan lemak tubuh? :: Lipogenesis naik, lipolisis dihambat.
+- [Kerja] Organ apa target utama kerja glukagon langsung? :: Hati.
+- [Kerja] Jalur sinyal apa dipakai reseptor glukagon hati? :: Gs, adenilat siklase, cAMP.
+- [Kontra-regulasi dan penyakit] Sebutkan hormon yang melawan keadaan hipoglikemia. :: Glukagon, epinefrin, kortisol, dan GH.
+- [Kontra-regulasi dan penyakit] Hormon kontra-regulasi apa yang bekerja paling cepat? :: Glukagon dan epinefrin.
+- [Kontra-regulasi dan penyakit] Apa beda dasar diabetes tipe 1 dan 2? :: Tipe 1 defisiensi absolut; tipe 2 resistensi insulin.
+- [Kontra-regulasi dan penyakit] Mengapa kekurangan insulin meningkatkan asam lemak bebas? :: Lipolisis jaringan adiposa tidak lagi dihambat.
+- [Kontra-regulasi dan penyakit] Apa tanda napas khas pada ketoasidosis diabetik? :: Napas Kussmaul berbau aseton.

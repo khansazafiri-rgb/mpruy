@@ -20,6 +20,10 @@ Hilangnya atrial kick menurunkan pengisian ventrikel, khususnya ketika ventrikel
 
 AF meningkatkan risiko stroke iskemik akibat emboli dari atrium/LAA, emboli sistemik lain, dekompensasi gagal jantung, rawat inap, penurunan toleransi aktivitas dan gangguan kualitas hidup. Pada respons ventrikel cepat yang menetap, tachycardia-induced cardiomyopathy dapat menurunkan LVEF tetapi berpotensi membaik setelah laju/irama dikendalikan. Interaksi AF dengan gagal jantung bersifat dua arah: peningkatan tekanan pengisian atrium memicu AF, sementara AF memperburuk fungsi pompa. Pada AF kronis, penilaian kerentanan stroke lebih penting daripada frekuensi keluhan subjektif [1–4].
 
+```visual
+{"jenis":"alur","judul":"Mengapa AF menyebabkan stroke","langkah":[{"t":"Atrium tidak berkontraksi efektif","nada":"warn"},{"t":"Darah melambat, terutama di aurikel kiri","nada":"warn"},{"t":"Terbentuk trombus","nada":"bad"},{"t":"Emboli ke otak","d":"Stroke iskemik","nada":"bad"}]}
+```
+
 ## Faktor risiko dan pencetus yang dapat dimodifikasi
 
 **Faktor risiko menonjol**: usia, hipertensi, obesitas, diabetes, gagal jantung, CAD, penyakit katup, CKD, obstructive sleep apnea (OSA), konsumsi alkohol, merokok, kurang aktivitas, dan riwayat keluarga/kardiomiopati. Pencetus episode akut: infeksi, sepsis, operasi, hipertiroid, emboli paru, ACS, perubahan elektrolit K/Mg, dehidrasi atau overload cairan, serta obat/stimulan. 'Trigger-induced AF' tidak boleh otomatis dianggap tanpa risiko jangka panjang; kebutuhan OAC dipertimbangkan setelah evaluasi stroke, bleeding risk dan kemungkinan AF berulang. APHRS 2026 memberi penekanan kuat terhadap integrated care khusus populasi Asia–Pasifik [1,2,5].
@@ -66,11 +70,19 @@ Wearable PPG/smartwatch yang mendeteksi kemungkinan AF membantu skrining, tetapi
 
 Kontraksi atrium kiri yang tidak efektif memperlambat aliran darah, terutama di left atrial appendage, sehingga faktor Virchow (stasis, disfungsi endotel dan keadaan protrombotik) memicu trombogenesis. Trombus bisa lepas menjadi embolus ke arteri serebral atau sirkulasi sistemik. Pemulihan sinus rhythm tidak segera memulihkan fungsi mekanik atrium ('atrial stunning'), sehingga risiko emboli meningkat sementara setelah kardioversi. Sebab itu keputusan antikoagulasi bergantung risiko stroke dan periode perikardioversi, bukan anggapan 'irama sudah normal, obat pengencer darah boleh dihentikan' [2–4].
 
+```visual
+{"jenis":"alur","judul":"Kerangka AF-CARE","langkah":[{"t":"C: komorbid dan faktor risiko","nada":"info"},{"t":"A: cegah stroke dengan antikoagulan","nada":"bad"},{"t":"R: kendali laju dan irama","nada":"warn"},{"t":"E: evaluasi ulang berkala","nada":"good"}]}
+```
+
 ## Skor CHA₂DS₂-VA ESC 2024: komponennya
 
 ESC 2024 menggunakan CHA₂DS₂-VA (tanpa komponen jenis kelamin): C = clinical heart failure, 1 poin; H = hipertensi, 1; A₂ = usia ≥75 tahun, 2; D = diabetes, 1; S₂ = riwayat stroke/TIA/emboli sistemik, 2; V = vascular disease (mis. riwayat MI, PAD, aortic plaque sesuai definisi), 1; A = usia 65–74 tahun, 1. Usia tidak dijumlahkan dua kali: usia ≥75 mendapat 2 poin pada A₂, bukan ditambah 1 lagi dari A 65–74. Skor ini mempermudah pendekatan lintas jenis kelamin karena sex category bukan faktor risiko independen yang selalu menambah risiko pada setiap umur [3].
 
 **Interpretasi praktis ESC 2024**: CHA₂DS₂-VA = 0 umumnya risiko rendah dan OAC tidak rutin ditawarkan berdasarkan skor saja; skor 1 → antikoagulasi dipertimbangkan; skor ≥2 → antikoagulasi direkomendasikan pada pasien eligible. Selain skor, evaluasi keadaan risiko tinggi khusus, preferensi pasien dan risiko perdarahan. AF dengan hypertrophic cardiomyopathy atau cardiac amyloidosis merupakan keadaan khusus ketika OAC direkomendasikan terlepas dari skor sederhana. Angka skor bukan persentase risiko dan tidak boleh diterjemahkan langsung menjadi estimasi individual tanpa konteks populasi [3].
+
+```visual
+{"jenis":"kalkulator","judul":"Skor CHA2DS2-VA","input":[{"k":"c","l":"Gagal jantung (1 ada, 0 tidak)","v":0},{"k":"h","l":"Hipertensi (1/0)","v":1},{"k":"u","l":"Usia","v":68,"u":"tahun"},{"k":"d","l":"Diabetes (1/0)","v":0},{"k":"s","l":"Riwayat stroke, TIA, atau emboli (1/0)","v":0},{"k":"v","l":"Penyakit vaskular (1/0)","v":0}],"langkah":[{"k":"a","l":"Poin usia","f":"u >= 75 ? 2 : (u >= 65 ? 1 : 0)","tampil":"75 ke atas 2 poin, 65–74 1 poin"}],"hasil":{"l":"Skor total","f":"c+h+a+d+2*s+v","catatan":"0 umumnya tanpa antikoagulan, 1 dipertimbangkan, 2 ke atas dianjurkan."},"contoh":[{"nama":"Muda tanpa faktor","nilai":{"u":45,"h":0}},{"nama":"Lansia pasca stroke","nilai":{"u":78,"s":1,"d":1}}]}
+```
 
 ## Perbedaan CHA₂DS₂-VASc ACC/AHA 2023 dan konteks APHRS
 
@@ -126,6 +138,9 @@ Pre-excited AF melibatkan accessory pathway yang mampu menghantarkan banyak impu
 
 ![EKG KLINIS pola pre-excitation/Wolff–Parkinson–White SAAT IRAMA SINUS, bukan pre-excited AF. Cari PR pendek dan awal QRS terslurring (delta wave), terutama di lead yang dijelaskan sumber; pada AF dengan aksesori, R–R dapat sangat ireguler dan QRS lebar berubah-ubah.](https://lh3.googleusercontent.com/d/1Qja0MUET_KP4s8wB_bwJcdlhUnLHFrdd "CardioNetworks ECGpedia. Wikimedia Commons.jpg)")
 
+> [!warning] AF dengan WPW
+> - Irama ireguler sangat cepat dan lebar: hindari penyekat AV node; bila tidak stabil lakukan kardioversi
+
 ## AF pada gagal jantung dan penurunan LVEF
 
 Pada AF disertai HFrEF atau decompensated HF, pertimbangkan apakah aritmia penyebab utama penurunan fungsi LV atau sekadar akibat penyakit jantung struktural. Beta-blocker berindikasi setelah hemodinamik memadai, digoxin bisa menjadi opsi tambahan pada laju cepat terutama saat pilihan lain terbatas. Hindari verapamil/diltiazem bila LVEF ≤40% atau gagal jantung dekompensata yang signifikan karena efek inotropik negatif. Pada pasien instabil karena AF dan gagal jantung akut, strategi ritme/kardioversi dapat diperlukan segera. Setelah irama terkendali, ulangi echo setelah periode yang sesuai untuk menilai reversible tachycardia-induced cardiomyopathy [3,4,6].
@@ -156,24 +171,11 @@ Langkah 1 — Irama ireguler pada pemeriksaan → konfirmasi EKG 12 lead: tidak 
 
 ## Flashcard {kartu}
 
-- [Aritmia: Fibrilasi Atrial] Apa yang dimaksud dengan (1) AF pada Aritmia: Fibrilasi Atrial? :: Aktivasi atrium kacau dan kontraksi atrium tidak efektif. (2) EKG: tidak ada P konsisten, RR irregularly irregular. (3) AV node memfilter impuls atrium sehingga QRS sering sempit, kecuali aberansi/WPW. (4) Paroxysmal AF berakhir ≤7 hari, permanent AF merupakan keputusan strategi, bukan penyakit yang tak bisa dikonversi. (5) AF dapat tanpa gejala tetapi tetap berisiko stroke. (6) LAA adalah lokasi penting stasis/trombus. (7) AF-CARE (ESC 2024) dan ABC (APHRS 2026) menekankan integrated care. (8) ESC 2024 pakai CHA₂DS₂-VA; skor ≥2 → OAC dianjurkan. (9) ACC/AHA 2023 pakai CHA₂DS₂-VASc, umumnya ≥2 pria/≥3 perempuan → OAC dianjurkan. (10) DOAC lebih dipilih daripada warfarin KECUALI mechanical valve dan moderate–severe mitral stenosis; perhatikan renal dosing. (11) Aspirin bukan pengganti OAC. (12) Rate control dan rhythm control berbeda tujuan, dapat dikombinasikan. (13) AF menyebabkan syok/edema paru/iskemia → synchronized cardioversion segera. (14) Pre-excited AF/WPW → HINDARI AV nodal blockers. (15) Kardioversi elektif AF >24 jam/tidak diketahui: OAC ≥3 minggu atau imaging guided; OAC sesudahnya biasanya ≥4 minggu; OAC jangka panjang mengikuti risiko stroke
-- Jelaskan anatomi sistem konduksi: peran atrium, sinus node, dan AV node. :: Pada jantung normal, sinoatrial (SA) node di atrium kanan menghasilkan impuls yang menyebar melalui miokard atrium, kemudian melewati atrioventricular (AV) node, berkas His, cabang berkas dan serat Purkinje.
-- Jelaskan elektrofisiologi dan pemicu AF: vena pulmonalis, re-entry, remodeling. :: Pemicu AF sering berasal dari aktivitas ektopik pada sleeve miokardial di sekitar muara vena pulmonalis pada atrium kiri.
-- Jelaskan konsekuensi AF: stroke, gagal jantung, penurunan fungsi dan kardiomiopati. :: AF meningkatkan risiko stroke iskemik akibat emboli dari atrium/LAA, emboli sistemik lain, dekompensasi gagal jantung, rawat inap, penurunan toleransi aktivitas dan gangguan kualitas hidup.
-- Jelaskan faktor risiko dan pencetus yang dapat dimodifikasi. :: Faktor risiko menonjol: usia, hipertensi, obesitas, diabetes, gagal jantung, CAD, penyakit katup, CKD, obstructive sleep apnea (OSA), konsumsi alkohol, merokok, kurang aktivitas, dan riwayat keluarga/kardiomiopati.
-- Jelaskan irama cepat ireguler: hitung laju dengan benar. :: Pada EKG kecepatan 25 mm/detik, satu kotak besar = 0,2 detik dan satu kotak kecil = 0,04 detik.
-- Jelaskan klasifikasi temporal menurut ESC 2024 (Aritmia: Fibrilasi Atrial). :: FIRST DIAGNOSED: AF pertama kali dikenali tanpa memandang durasi atau gejala.
-- Jelaskan gejala, anamnesis terstruktur dan pemeriksaan fisik. :: Gejala dapat berupa palpitasi berdebar/irreguler, penurunan kapasitas aktivitas, dispnea, kelelahan, nyeri dada, pusing, presinkop atau sinkop; sebagian pasien asimtomatik.
-- Jelaskan pemeriksaan awal dan pencarian etiologi (Aritmia: Fibrilasi Atrial). :: Rekam EKG 12 sadapan; bila episode intermiten, gunakan Holter, patch monitor, event recorder atau implantable loop recorder sesuai frekuensi gejala dan indikasi.
-- Jelaskan perbedaan CHA₂DS₂-VASc ACC/AHA 2023 dan konteks APHRS. :: CHA₂DS₂-VASc mengandung komponen C, H, A₂, D, S₂, V, A dan tambahan Sc (female sex category) sebanyak 1 poin sebagai risk modifier.
-- Jelaskan risiko perdarahan: HAS-BLED bukan alasan tunggal menahan OAC. :: HAS-BLED = Hypertension, Abnormal renal/liver function, Stroke, Bleeding history/predisposition, Labile INR, Elderly (>65), Drugs/alcohol; tiap komponen memiliki aturan penilaian dan skor tinggi menunjukkan perlunya mitigasi faktor risiko dan monitoring lebih dekat.
-- Jelaskan memilih DOAC atau warfarin (VKA) (Aritmia: Fibrilasi Atrial). :: DOAC (apixaban, dabigatran, rivaroxaban, edoxaban) umumnya lebih disukai daripada vitamin K antagonist/warfarin pada AF nonvalvular dengan indikasi antikoagulasi, karena efikasi serta profil keamanan intracranial bleeding yang lebih menguntungkan pada kelompok yang diteliti.
-- Jelaskan antiplatelet bukan pengganti antikoagulan untuk stroke AF. :: Aspirin tunggal atau aspirin+clopidogrel tidak dianjurkan sebagai pengganti antikoagulan untuk mencegah stroke kardioemboli akibat AF. DAPT dan OAC menarget mekanisme trombosis yang berbeda, dengan peningkatan risiko perdarahan bila dikombinasikan.
-- Jelaskan rate control: tujuan, target, dan evaluasi. :: Rate control memperlambat penghantaran impuls atrium ke ventrikel tanpa harus mengembalikan irama sinus.
-- Jelaskan kardioversi listrik sinkron dan kardioversi farmakologis. :: Kardioversi listrik menggunakan synchronized biphasic shock pada kompleks R untuk menghindari kejutan saat gelombang T yang berisiko VF. Tindakan memerlukan monitor, kesiapan resusitasi, evaluasi sedasi dan analgesia, serta tenaga berwenang.
-- Jelaskan catheter ablation, pulmonary vein isolation, dan kegunaannya. :: Pulmonary vein isolation (PVI) merupakan tindakan kateter yang mengisolasi trigger listrik dari vena pulmonalis dengan energi thermal (radiofrequency/cryoablation) atau nonthermal seperti pulsed-field ablation (PFA). Tujuan utamanya mengurangi kekambuhan AF dan beban gejala.
-- Jelaskan pre-excited AF dengan WPW: keadaan berbahaya yang tidak boleh salah obat. :: Pre-excited AF melibatkan accessory pathway yang mampu menghantarkan banyak impuls atrial ke ventrikel tanpa 'filter' AV node.
-- Jelaskan AF pada gagal jantung dan penurunan LVEF. :: Pada AF disertai HFrEF atau decompensated HF, pertimbangkan apakah aritmia penyebab utama penurunan fungsi LV atau sekadar akibat penyakit jantung struktural.
-- Jelaskan AF pada ACS, PCI, penyakit katup, dan penyakit ginjal. :: Pada ACS, iskemia/nyeri/aktivasi simpatis dapat mencetus AF baru.
-- Jelaskan AF pada lansia, kehamilan, dan setelah operasi. :: Pada lansia, AF sering tanpa palpitasi jelas; jatuh, gangguan kognitif, polifarmasi dan gangguan ginjal memengaruhi keputusan obat.
-- Jelaskan faktor gaya hidup dan rehabilitasi (Aritmia: Fibrilasi Atrial). :: Pengurangan berat badan pada overweight/obesitas, aktivitas aerobik teratur sesuai kapasitas, koreksi hipertensi/DM, skrining dan terapi OSA yang memenuhi indikasi, berhenti merokok, pembatasan alkohol, dan kontrol gagal jantung/PJK dapat mengurangi beban AF dan meningkatkan keberhasilan strategi ritme.
+- [EKG dan mekanisme] Bagaimana gambaran EKG khas pada keadaan fibrilasi atrium? :: Tanpa gelombang P, RR tidak teratur.
+- [EKG dan mekanisme] Di mana trombus paling sering terbentuk pada fibrilasi atrium? :: Aurikel atrium kiri.
+- [EKG dan mekanisme] Apa arti fibrilasi atrium paroksismal pada seorang pasien? :: Berhenti dalam tujuh hari.
+- [EKG dan mekanisme] Apa komplikasi terpenting yang harus dicegah pada fibrilasi? :: Stroke kardioemboli.
+- [Tata laksana] Skor apa dipakai menilai risiko stroke fibrilasi atrium? :: CHA2DS2-VASc atau CHA2DS2-VA.
+- [Tata laksana] Obat apa mencegah stroke pada fibrilasi atrium berisiko? :: Antikoagulan oral.
+- [Tata laksana] Sebutkan obat kontrol laju yang lazim pada fibrilasi atrium. :: Beta-blocker, verapamil/diltiazem, digoksin.
+- [Tata laksana] Apa tindakan pada fibrilasi atrium dengan hemodinamik tidak stabil? :: Kardioversi listrik tersinkron.

@@ -454,16 +454,6 @@ Enterobius:
 > - THIN SHELL + MORULA = Hookworm.
 > - D-SHAPED = Enterobius.
 
-## Vignette Klinis High-Yield {highyield}
-
-**Vignette 1**: Anak dengan distensi abdomen dan gambaran obstruksi, kemudian ditemukan cacing besar di usus → Ascaris.
-
-**Vignette 2**: Anak dengan diare kronik, tenesmus, anemia, dan rectal prolapse → Trichuris berat.
-
-**Vignette 3**: Petani sering berjalan tanpa alas kaki, awalnya gatal di kaki, kemudian batuk sementara, akhirnya anemia mikrositik hipokrom → hookworm.
-
-**Vignette 4**: Anak sekolah mengalami pruritus ani malam hari dan sulit tidur → Enterobius; lakukan tape test pagi hari.
-
 ## Perbandingan Terapi Cepat
 
 **Ascaris**: Albendazole dosis tunggal sering cukup.
@@ -512,6 +502,24 @@ Jika melihat cacing dewasa:
 - anterior melengkung seperti hook + melekat mukosa → hookworm.
 - kecil putih seperti benang/pin → Enterobius.
 
+```visual
+{"jenis":"pasangan","judul":"Cacing usus dan cirinya","pasangan":[{"a":"Ascaris lumbricoides","b":"Telur berdinding tebal bergerigi"},{"a":"Trichuris trichiura","b":"Telur seperti tempayan dengan sumbat di dua ujung"},{"a":"Cacing tambang","b":"Larva menembus kulit, anemia"},{"a":"Enterobius vermicularis","b":"Gatal anus malam hari, tes selotip"}]}
+```
+
+```visual
+{"jenis":"alur","judul":"Perjalanan Ascaris","langkah":[{"t":"Telur matang tertelan","nada":"info"},{"t":"Larva menembus usus ke hati dan paru","d":"Sindrom Loeffler","nada":"warn"},{"t":"Naik ke faring lalu tertelan","nada":"info"},{"t":"Dewasa di usus halus, bertelur","nada":"bad"}]}
+```
+
+## Vignette Klinis High-Yield {highyield}
+
+**Vignette 1**: Anak dengan distensi abdomen dan gambaran obstruksi, kemudian ditemukan cacing besar di usus → Ascaris.
+
+**Vignette 2**: Anak dengan diare kronik, tenesmus, anemia, dan rectal prolapse → Trichuris berat.
+
+**Vignette 3**: Petani sering berjalan tanpa alas kaki, awalnya gatal di kaki, kemudian batuk sementara, akhirnya anemia mikrositik hipokrom → hookworm.
+
+**Vignette 4**: Anak sekolah mengalami pruritus ani malam hari dan sulit tidur → Enterobius; lakukan tape test pagi hari.
+
 ## High-Yield Exam Pearls — Nematoda Usus {highyield}
 
 1. Ascaris, Trichuris, dan hookworm = soil-transmitted helminths.
@@ -544,89 +552,19 @@ Jika melihat cacing dewasa:
 
 ## Flashcard {kartu}
 
-- [Trichuris — Manifestasi Klinis] Apa yang dimaksud dengan Cara mengingat pada Trichuris — Manifestasi Klinis? :: TRICHURIS → “TRI” = colon, chronic diarrhea, rectal prolapse.
-- [Hookworm — Ground Itch & Fase Paru] Jelaskan Pola klinis soal dalam konteks Hookworm — Ground Itch & Fase Paru. :: Berjalan tanpa alas kaki → lesi gatal di kaki → beberapa waktu kemudian batuk/eosinofilia → kemudian anemia = hookworm.
-- [Perbandingan Rute Transmisi] Apa yang dimaksud dengan Ascaris pada Perbandingan Rute Transmisi? :: Telur berembrio → tertelan → usus → hati → paru → tertelan kembali → usus.
-- [Perbandingan Rute Transmisi] Apa yang dimaksud dengan Trichuris pada Perbandingan Rute Transmisi? :: Telur berembrio → tertelan → berkembang terutama di kolon; tidak ada lung migration klasik.
-- [Perbandingan Rute Transmisi] Apa yang dimaksud dengan Hookworm pada Perbandingan Rute Transmisi? :: Larva filariform L3 → penetrasi kulit → paru → tertelan → usus.
-- [Perbandingan Rute Transmisi] Apa yang dimaksud dengan Enterobius pada Perbandingan Rute Transmisi? :: Telur → tertelan → kolon → betina keluar malam → telur perianal → autoinfeksi/kontak.
-- [Lung Migration — Siapa yang Lewat Paru?] Apa yang dimaksud dengan Hookworm pada Lung Migration — Siapa yang Lewat Paru? :: Larva MENEMBUS KULIT dulu.
-- [Perbandingan Terapi Cepat] Apa yang dimaksud dengan Ascaris pada Perbandingan Terapi Cepat? :: Albendazole dosis tunggal sering cukup.
-- [Perbandingan Terapi Cepat] Apa yang dimaksud dengan Trichuris pada Perbandingan Terapi Cepat? :: Albendazole atau mebendazole biasanya diberikan beberapa hari.
-- [Perbandingan Terapi Cepat] Apa yang dimaksud dengan Hookworm pada Perbandingan Terapi Cepat? :: Albendazole dosis tunggal atau regimen mebendazole; koreksi anemia jika ada.
-- [Perbandingan Terapi Cepat] Apa yang dimaksud dengan Enterobius pada Perbandingan Terapi Cepat? :: Obat diulang 2 minggu + kontrol reinfeksi rumah tangga.
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang dimaksud dengan Ascaris, Trichuris, dan hookworm pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Soil-transmitted helminths
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang dimaksud dengan Löffler syndrome pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Pulmonary eosinophilia saat migrasi larva; klasik pada Ascaris
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang dimaksud dengan Komplikasi mekanik khas Ascaris pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Intestinal obstruction dan migrasi bilier
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang dimaksud dengan Trichuris egg pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Lemon/barrel shaped + bipolar plugs
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang dimaksud dengan Hookworm stadium infektif pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Filariform larva L3
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Hookworm menyebabkan kehilangan darah kronik pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Iron deficiency anemia
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang dimaksud dengan Diagnosis Enterobius pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Tape test pagi sebelum mandi/BAB
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang dimaksud dengan Enterobius egg pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Planoconvex / D-shaped
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang perlu diketahui tentang Cara tercepat mengerjakan soal pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Identifikasi RUTE MASUK + MORFOLOGI TELUR + KOMPLIKASI KLASIK
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang dimaksud dengan ASCARIS pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Telan telur → paru → usus; Löffler; obstruksi/bilier; telur mamillated
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang dimaksud dengan TRICHURIS pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Telan telur → kolon; bipolar plugs; diare kronik + rectal prolapse
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang dimaksud dengan HOOKWORM pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: L3 menembus kulit → paru → usus; ground itch; anemia defisiensi besi; telur thin-shelled
-- [Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)] Apa yang dimaksud dengan ENTEROBIUS pada Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)? :: Telur tertelan → kolon → telur perianal malam hari; pruritus ani; tape test; terapi ulang 2 minggu
-- [Ascaris Lumbricoides — Morfologi] Sebutkan ciri dewasa pada Ascaris Lumbricoides — Morfologi. :: • Betina lebih besar daripada jantan
-  • Jantan memiliki ujung posterior melengkung
-  • Warna pucat putih-kekuningan
-  • Mulut memiliki tiga bibir
-- [Ascaris — Siklus Hidup] Sebutkan urutan yang wajib hafal pada Ascaris — Siklus Hidup. :: • Telur keluar bersama feses
-  • Di lingkungan, telur berkembang menjadi telur berembrio yang infektif
-  • Manusia menelan telur melalui makanan, air, atau tangan yang terkontaminasi
-  • Larva menetas di usus halus
-  • Larva menembus mukosa → sirkulasi portal → hati → jantung kanan → paru
-  • Larva menembus alveolus, lalu naik melalui bronkiolus, bronkus, dan trakea
-  • Larva tertelan kembali
-  • Di usus halus, larva berkembang menjadi cacing dewasa
-- [Ascaris — Terapi] Sebutkan hal-hal penting tentang Regimen rujukan CDC untuk ascariasis pada Ascaris — Terapi. :: • Albendazole 400 mg oral dosis tunggal
-  • Mebendazole 500 mg oral dosis tunggal ATAU 100 mg dua kali sehari selama 3 hari
-  • Ivermectin 150–200 mcg/kg oral dosis tunggal merupakan salah satu alternatif
-- [Trichuris Trichiura — Morfologi] Sebutkan ciri dewasa pada Trichuris Trichiura — Morfologi. :: • Bagian anterior panjang, sangat tipis, dan tertanam pada mukosa
-  • Bagian posterior lebih tebal
-  • Lokasi utama = sekum dan kolon asendens
-- [Trichuris — Diagnosis] Sebutkan hal-hal penting tentang Telur Trichuris pada Trichuris — Diagnosis (Nematoda Usus (Ascaris, Trichuris, Cacing Tambang)). :: • Simetris
-  • Barrel/lemon shaped
-  • Bipolar plugs
-  • Warna kuning-cokelat
-- [Trichuris — Terapi] Sebutkan hal-hal penting tentang Regimen rujukan CDC untuk whipworm/trichuriasis pada Trichuris — Terapi. :: • Albendazole 400 mg oral sekali sehari selama 3 hari
-  • Mebendazole 100 mg oral dua kali sehari selama 3 hari
-  • Ivermectin 200 mcg/kg/hari selama 3 hari merupakan salah satu alternatif
-- [Hookworm — Spesies Penting] Sebutkan perbedaan morfologi mulut pada Hookworm — Spesies Penting. :: • Ancylostoma duodenale → TEETH
-  • Necator americanus → CUTTING PLATES
-- [Hookworm — Siklus Hidup] Sebutkan urutan atau langkah pada Hookworm — Siklus Hidup? :: • Telur keluar bersama feses
-  • Telur menetas di tanah menjadi larva rhabditiform
-  • Larva berkembang menjadi filariform L3
-  • Larva filariform menembus kulit, biasanya kaki yang kontak dengan tanah
-  • Larva masuk sirkulasi → jantung → paru
-  • Larva masuk alveoli → naik trakea → tertelan
-  • Cacing dewasa berkembang di usus halus dan melekat pada mukosa
-  • Telur diproduksi dan keluar melalui feses
-- [Hookworm — Terapi] Sebutkan hal-hal penting tentang Regimen rujukan CDC pada Hookworm — Terapi. :: • Albendazole 400 mg oral dosis tunggal
-  • Mebendazole 500 mg oral dosis tunggal ATAU 100 mg dua kali sehari selama 3 hari
-  • Pyrantel pamoate 11 mg/kg/hari, maksimal 1 g, selama 3 hari merupakan alternatif
-- [Enterobius — Siklus Hidup] Sebutkan urutan atau langkah pada Enterobius — Siklus Hidup? :: • Telur infektif tertelan
-  • Larva menetas di usus
-  • Cacing dewasa hidup di kolon
-  • Betina gravid bermigrasi keluar anus pada malam hari
-  • Betina meletakkan telur di kulit perianal
-  • Telur menyebabkan pruritus → pasien menggaruk
-  • Telur menempel pada jari/kuku → kembali ke mulut atau menyebar ke benda sekitar
-- [Enterobius — Diagnosis: Tape Test] Sebutkan cara pengambilan pada Enterobius — Diagnosis: Tape Test. :: • Dilakukan PAGI HARI
-  • Sebelum mandi
-  • Sebelum buang air besar
-  • Sebelum membersihkan daerah perianal
-  • Tape ditempelkan pada kulit perianal lalu diperiksa secara mikroskopis
-- [Enterobius — Terapi & Pencegahan] Sebutkan pilihan regimen pada Enterobius — Terapi & Pencegahan. :: • Mebendazole 100 mg sekali, ulang 2 minggu
-  • Pyrantel pamoate 11 mg/kg sekali, maksimum 1 g, ulang 2 minggu
-  • Albendazole 400 mg sekali, ulang 2 minggu
-- [Ascaris — Siklus Hidup] Bagaimana cara mengingat Ascaris — Siklus Hidup? :: MOUTH → GUT → LIVER → LUNG → THROAT → GUT.
-- [Ascaris — Siklus Hidup] Apa poin high-yield (pearl) tentang Ascaris — Siklus Hidup? :: Fase paru terjadi saat LARVA bermigrasi, bukan karena cacing dewasa berada di paru.
-- [Ascaris — Fase Intestinal & Komplikasi] Apa poin high-yield (pearl) tentang Ascaris — Fase Intestinal & Komplikasi? :: Nematoda yang terkenal dapat menyebabkan “worm bolus” dan obstruksi usus = Ascaris.
-- [Trichuris — Siklus Hidup] Apa jebakan yang sering muncul pada soal tentang Trichuris — Siklus Hidup? :: “Telur lemon-shaped dengan bipolar plugs + tidak ada lung migration” = Trichuris.
-- [Trichuris — Terapi] Apa poin high-yield (pearl) tentang Trichuris — Terapi? :: Dibanding ascariasis, terapi Trichuris sering membutuhkan regimen beberapa hari, bukan sekadar satu dosis albendazole.
-- [Hookworm — Spesies Penting] Bagaimana cara mengingat Hookworm — Spesies Penting? :: Ancylostoma = “A has actual teeth”. Necator = “N has no teeth → cutting plates”.
-- [Hookworm — Anemia] Apa poin high-yield (pearl) tentang Hookworm — Anemia? :: Ascaris → obstruksi. Trichuris → rectal prolapse. Hookworm → iron deficiency anemia. Enterobius → nocturnal perianal pruritus.
-- [Enterobius — Diagnosis: Tape Test] Apa poin high-yield (pearl) tentang Enterobius — Diagnosis: Tape Test? :: “tape test” hampir selalu menunjuk Enterobius.
-- [Morfologi Telur — Pattern Recognition] Bagaimana cara mengingat Morfologi Telur — Pattern Recognition? :: MAMILLATED = Ascaris. PLUGS = Trichuris. THIN SHELL + MORULA = Hookworm. D-SHAPED = Enterobius.
+- [Ascaris] Apa stadium infektif Ascaris lumbricoides bagi manusia? :: Telur berembrio berisi larva.
+- [Ascaris] Apa nama sindrom paru akibat migrasi larva? :: Sindrom Loeffler.
+- [Ascaris] Sebutkan komplikasi usus berat pada askariasis anak. :: Obstruksi usus dan migrasi cacing.
+- [Trichuris] Di mana cacing dewasa Trichuris trichiura menetap? :: Kolon, terutama sekum.
+- [Trichuris] Apa komplikasi khas trikuriasis berat pada anak? :: Prolaps rektum.
+- [Trichuris] Apakah larva Trichuris bermigrasi melalui paru manusia? :: Tidak ada migrasi paru.
+- [Cacing tambang] Bagaimana cara cacing tambang masuk ke tubuh? :: Larva filariform menembus kulit.
+- [Cacing tambang] Apa sebab utama anemia pada infeksi cacing tambang? :: Pengisapan darah dan perdarahan mukosa.
+- [Cacing tambang] Jenis anemia apa yang khas pada cacing tambang? :: Defisiensi besi (mikrositik hipokrom).
+- [Cacing tambang] Sebutkan dua spesies utama cacing tambang pada manusia. :: Ancylostoma duodenale dan Necator americanus.
+- [Enterobius] Mengapa gatal anus pada enterobiasis memburuk malam? :: Betina bermigrasi ke perianal untuk bertelur.
+- [Enterobius] Pemeriksaan apa yang paling tepat untuk Enterobius vermicularis? :: Tes selotip perianal pagi hari.
+- [Enterobius] Mengapa satu keluarga kadang perlu diobati bersamaan? :: Mudah menular ulang antaranggota rumah.
+- [Perbandingan] Cacing usus mana yang larvanya melewati paru? :: Ascaris dan cacing tambang.
+- [Perbandingan] Apa pencegahan paling spesifik terhadap cacing tambang? :: Memakai alas kaki.
+- [Perbandingan] Mengapa telur Ascaris baru belum menular langsung? :: Perlu embrionasi di tanah.

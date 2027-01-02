@@ -149,14 +149,6 @@ Inhibitor menonaktifkan enzim secara permanen atau sangat kuat, sering melalui i
 
 ![Ilustrasi pendukung: Irreversible inhibition](https://lh3.googleusercontent.com/d/1rofA7gRvC7ZdfRoj35dRUjFGWiZZAxVc)
 
-## Tabel High-Yield Inhibisi {highyield}
-
-- Competitive       → Km ↑    | Vmax tetap | dapat dilawan dengan ↑ [S]
-- Pure noncompetitive → Km tetap | Vmax ↓   | tidak dipulihkan oleh ↑ [S]
-- Uncompetitive     → Km ↓    | Vmax ↓     | inhibitor mengikat ES
-- Mixed             → Km ↑/↓  | Vmax ↓     | afinitas E dan ES berbeda
-- Irreversible      → enzim aktif ↓ secara permanen/nyaris permanen
-
 ## Korelasi Farmakologi & Toksikologi
 
 - **Statin**: menghambat HMG-CoA reductase secara kompetitif dan menurunkan sintesis kolesterol.
@@ -237,6 +229,26 @@ Enzim plasma juga dapat meningkat akibat kerusakan sel atau obstruksi:
 
 **PENTING**: peningkatan aktivitas enzim dalam darah tidak selalu berarti enzim tersebut menyebabkan penyakit; sering kali enzim hanya menjadi marker adanya kerusakan atau perubahan jaringan.
 
+## Korelasi Klinis Singkat {klinis}
+
+Ketika menemukan obat atau toksin yang menargetkan enzim, tanyakan tiga hal: (1) di mana inhibitor mengikat, (2) apakah inhibisi reversible atau irreversible, dan (3) bagaimana efeknya terhadap Km dan Vmax. Kerangka ini membantu menghubungkan konsep biokimia dengan farmakologi dan toksikologi.
+
+```visual
+{"jenis":"kalkulator","judul":"Persamaan Michaelis-Menten","input":[{"k":"v","l":"Vmax","v":100,"u":"satuan"},{"k":"k","l":"Km","v":5,"u":"mM"},{"k":"s","l":"Kadar substrat","v":5,"u":"mM"}],"langkah":[{"k":"f","l":"Kejenuhan","f":"s/(k+s)*100","u":"%"}],"hasil":{"l":"Kecepatan","f":"v*s/(k+s)","u":"satuan","catatan":"Saat substrat sama dengan Km, kecepatan setengah Vmax."},"contoh":[{"nama":"Substrat rendah","nilai":{"s":1}},{"nama":"Substrat jenuh","nilai":{"s":500}}]}
+```
+
+```visual
+{"jenis":"banding","judul":"Jenis inhibitor","panel":[{"judul":"Kompetitif","nilai":["Tetap","Naik","Ya"],"nada":"info"},{"judul":"Nonkompetitif","nilai":["Turun","Tetap","Tidak"],"nada":"warn"},{"judul":"Tak kompetitif","nilai":["Turun","Turun","Tidak"],"nada":"bad"}],"baris":["Vmax","Km","Diatasi substrat"]}
+```
+
+## Tabel High-Yield Inhibisi {highyield}
+
+- Competitive       → Km ↑    | Vmax tetap | dapat dilawan dengan ↑ [S]
+- Pure noncompetitive → Km tetap | Vmax ↓   | tidak dipulihkan oleh ↑ [S]
+- Uncompetitive     → Km ↓    | Vmax ↓     | inhibitor mengikat ES
+- Mixed             → Km ↑/↓  | Vmax ↓     | afinitas E dan ES berbeda
+- Irreversible      → enzim aktif ↓ secara permanen/nyaris permanen
+
 ## Jebakan Konsep yang Sering Keluar di Ujian {highyield}
 
 - **Salah**: “Enzim membuat ΔG menjadi lebih negatif.”
@@ -276,47 +288,13 @@ Enzim plasma juga dapat meningkat akibat kerusakan sel atau obstruksi:
 - Feedback inhibition = produk akhir menghambat tahap awal.
 - Gene expression = lambat, tetapi efek lebih jangka panjang.
 
-## Korelasi Klinis Singkat {klinis}
-
-Ketika menemukan obat atau toksin yang menargetkan enzim, tanyakan tiga hal: (1) di mana inhibitor mengikat, (2) apakah inhibisi reversible atau irreversible, dan (3) bagaimana efeknya terhadap Km dan Vmax. Kerangka ini membantu menghubungkan konsep biokimia dengan farmakologi dan toksikologi.
-
 ## Flashcard {kartu}
 
-- [Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme] Jelaskan Apoenzyme pada Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme (Enzim: Kinetika & Regulasi). :: Bagian protein enzim yang belum aktif tanpa komponen tambahannya.
-- [Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme] Jelaskan Cofactor pada Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme (Enzim: Kinetika & Regulasi). :: Komponen nonprotein yang diperlukan untuk aktivitas enzim; dapat berupa ion logam atau molekul organik.
-- [Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme] Jelaskan Coenzyme pada Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme (Enzim: Kinetika & Regulasi). :: Cofactor organik, sering berasal dari vitamin.
-- [Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme] Apa yang dimaksud dengan Prosthetic group pada Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme? :: Cofactor yang terikat sangat kuat atau permanen pada enzim.
-- [Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme] Jelaskan Holoenzyme pada Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme (Enzim: Kinetika & Regulasi). :: Kompleks apoenzyme + cofactor yang aktif secara katalitik.
-- [Korelasi Farmakologi & Toksikologi] Apa yang dimaksud dengan Statin pada Korelasi Farmakologi & Toksikologi? :: Menghambat HMG-CoA reductase secara kompetitif dan menurunkan sintesis kolesterol.
-- [Korelasi Farmakologi & Toksikologi] Apa yang dimaksud dengan Methotrexate pada Korelasi Farmakologi & Toksikologi? :: Menghambat dihydrofolate reductase dan mengganggu regenerasi tetrahydrofolate yang diperlukan untuk sintesis nukleotida.
-- [Korelasi Farmakologi & Toksikologi] Apa yang dimaksud dengan Organofosfat pada Korelasi Farmakologi & Toksikologi? :: Menghambat acetylcholinesterase secara sangat kuat/irreversible melalui fosforilasi enzim, menyebabkan akumulasi asetilkolin.
-- [Korelasi Farmakologi & Toksikologi] Apa yang dimaksud dengan Aspirin pada Korelasi Farmakologi & Toksikologi? :: Mengasetilasi cyclooxygenase (COX) secara irreversible; pada trombosit efek berlangsung sepanjang umur trombosit karena trombosit tidak mampu mensintesis COX baru secara bermakna.
-- [Enzim Allosterik dan Kooperativitas] Jelaskan T (tense) state dalam konteks Enzim Allosterik dan Kooperativitas. :: Afinitas terhadap substrat lebih rendah.
-- [Enzim Allosterik dan Kooperativitas] Jelaskan R (relaxed) state dalam konteks Enzim Allosterik dan Kooperativitas. :: Afinitas terhadap substrat lebih tinggi.
-- [Covalent modification] Apa yang dimaksud dengan Contoh penting pada Covalent modification (Enzim: Kinetika & Regulasi)? :: Metabolisme glikogen menggunakan regulasi fosforilasi yang resiprokal. Fosforilasi cenderung mengaktifkan glycogen phosphorylase dan menghambat glycogen synthase, sehingga sintesis dan pemecahan glikogen tidak aktif maksimal secara bersamaan.
-- [Enzim: Kinetika & Regulasi] Apa yang perlu diingat tentang Competitive pada Enzim: Kinetika & Regulasi? :: Km ↑    | Vmax tetap | dapat dilawan dengan ↑ [S]
-- [Enzim: Kinetika & Regulasi] Apa yang perlu diingat tentang Pure noncompetitive pada Enzim: Kinetika & Regulasi? :: Km tetap | Vmax ↓   | tidak dipulihkan oleh ↑ [S]
-- [Enzim: Kinetika & Regulasi] Apa yang perlu diingat tentang Uncompetitive pada Enzim: Kinetika & Regulasi? :: Km ↓    | Vmax ↓     | inhibitor mengikat ES
-- [Enzim: Kinetika & Regulasi] Apa yang perlu diingat tentang Mixed pada Enzim: Kinetika & Regulasi? :: Km ↑/↓  | Vmax ↓     | afinitas E dan ES berbeda
-- [Enzim: Kinetika & Regulasi] Apa yang perlu diingat tentang Irreversible pada Enzim: Kinetika & Regulasi? :: Enzim aktif ↓ secara permanen/nyaris permanen
-- [Enzim: Kinetika & Regulasi] Apa yang perlu diketahui tentang Benar pada Enzim: Kinetika & Regulasi? :: Enzim menurunkan Ea dan tidak mengubah ΔG
-- [Enzim: Kinetika & Regulasi] Apa yang dimaksud dengan Vmax pada Enzim: Kinetika & Regulasi? :: Kapasitas maksimal sistem enzim pada kondisi tertentu
-- [Enzim: Kinetika & Regulasi] Apa yang dimaksud dengan kcat pada Enzim: Kinetika & Regulasi? :: Jumlah molekul substrat yang diubah per molekul enzim per satuan waktu saat saturasi
-- [Enzim: Kinetika & Regulasi] Apa yang dimaksud dengan kcat/Km pada Enzim: Kinetika & Regulasi? :: Ukuran efisiensi katalitik
-- [Enzim: Kinetika & Regulasi] Apa yang dimaksud dengan Allosteric pada Enzim: Kinetika & Regulasi? :: Cepat dan reversibel
-- [Enzim: Kinetika & Regulasi] Apa yang dimaksud dengan Phosphorylation pada Enzim: Kinetika & Regulasi? :: Sakelar kovalen yang dapat dibalik
-- [Enzim: Kinetika & Regulasi] Apa yang dimaksud dengan Zymogen pada Enzim: Kinetika & Regulasi? :: Aktivasi proteolitik, biasanya irreversible
-- [Enzim: Kinetika & Regulasi] Apa yang dimaksud dengan Feedback inhibition pada Enzim: Kinetika & Regulasi? :: Produk akhir menghambat tahap awal
-- [Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme] Sebutkan contoh coenzyme penting pada Apoenzyme, Cofactor, Coenzyme, dan Holoenzyme. :: • NAD⁺/NADH — berasal dari niasin (vitamin B3), berperan pada reaksi oksidasi-reduksi
-  • FAD/FADH₂ — berasal dari riboflavin (vitamin B2), membawa elektron/hidrogen
-  • Coenzyme A — berasal dari asam pantotenat (vitamin B5), membawa gugus asil
-  • TPP — berasal dari tiamin (vitamin B1), penting pada dekarboksilasi oksidatif
-  • PLP — berasal dari vitamin B6, penting pada metabolisme asam amino
-- [Kinetika Michaelis–Menten] Sebutkan interpretasi kurva pada Kinetika Michaelis–Menten (Enzim: Kinetika & Regulasi). :: • Saat [S] ≪ Km, penambahan substrat meningkatkan laju hampir secara linear; reaksi mendekati first-order terhadap substrat
-  • Saat [S] = Km, v = ½ Vmax
-  • Saat [S] ≫ Km, enzim mendekati saturasi; penambahan substrat hanya sedikit menaikkan laju dan reaksi mendekati zero-order terhadap substrat
-- [Kinetika Michaelis–Menten] Sebutkan pengaruh konsentrasi enzim pada Kinetika Michaelis–Menten (Enzim: Kinetika & Regulasi). :: • Jika jumlah enzim dinaikkan, Vmax meningkat secara proporsional selama substrat mencukupi
-  • Km pada prinsipnya tidak berubah hanya karena konsentrasi enzim dinaikkan
-- [Enzim Allosterik dan Kooperativitas] Sebutkan model konseptual T dan R pada Enzim Allosterik dan Kooperativitas. :: • T (tense) state: afinitas terhadap substrat lebih rendah
-  • R (relaxed) state: afinitas terhadap substrat lebih tinggi
-- [Konsep Dasar Enzim] Apa poin high-yield (pearl) tentang Konsep Dasar Enzim? :: Enzim menurunkan Ea, bukan ΔG. Enzim mempercepat reaksi maju dan balik. Enzim tidak mengubah Keq. Enzim tidak dikonsumsi secara permanen selama reaksi.
+- [Kinetika] Apa arti nilai Km yang kecil pada enzim? :: Afinitas terhadap substrat tinggi.
+- [Kinetika] Bagaimana pengaruh inhibitor kompetitif terhadap Km dan Vmax? :: Km naik, Vmax tetap.
+- [Kinetika] Bagaimana pengaruh inhibitor nonkompetitif murni terhadap Km, Vmax? :: Km tetap, Vmax turun.
+- [Kinetika] Bagaimana pengaruh inhibitor unkompetitif terhadap Km dan Vmax? :: Keduanya turun.
+- [Kinetika] Inhibitor jenis apa yang dapat diatasi penambahan substrat? :: Inhibitor kompetitif.
+- [Kinetika] Pada apa inhibitor unkompetitif berikatan saat reaksi berlangsung? :: Kompleks enzim-substrat.
+- [Regulasi] Apa yang dimaksud dengan regulasi alosterik pada enzim? :: Modulator berikatan di luar sisi aktif.
+- [Regulasi] Apa dampak inhibitor ireversibel terhadap jumlah enzim aktif? :: Berkurang secara permanen.

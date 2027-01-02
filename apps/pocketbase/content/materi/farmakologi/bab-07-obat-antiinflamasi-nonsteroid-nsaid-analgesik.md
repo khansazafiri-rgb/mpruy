@@ -240,6 +240,14 @@ Gunakan alur berikut:
 5. Jika ditanya klasifikasi obat, bedakan nonselektif vs selektif COX-2.
 6. Jika stem memuat tukak aktif, gagal ginjal berat, trimester III, perdarahan aktif, atau gagal jantung berat, ingat daftar kontraindikasi NSAID.
 
+```visual
+{"jenis":"alur","judul":"Kerja NSAID","langkah":[{"t":"Asam arakidonat dari membran","nada":"info"},{"t":"COX dihambat","nada":"warn"},{"t":"Prostaglandin berkurang","d":"Nyeri, demam, radang turun","nada":"good"},{"t":"Pelindung lambung dan aliran ginjal ikut berkurang","d":"Tukak dan cedera ginjal","nada":"bad"}]}
+```
+
+```visual
+{"jenis":"banding","judul":"COX nonselektif atau selektif COX-2","panel":[{"judul":"Nonselektif","nilai":["Risiko tukak lebih tinggi","Menghambat trombosit"],"nada":"warn"},{"judul":"Selektif COX-2","nilai":["Lebih ramah lambung","Risiko trombosis kardiovaskular"],"nada":"info"}],"baris":["Lambung","Trombosit dan jantung"]}
+```
+
 ## Pola Kasus High-Yield {highyield}
 
 1. Nyeri tanpa kehilangan kesadaran → konsep analgesia, bukan anestesi umum.
@@ -296,70 +304,12 @@ Analgesik mengurangi nyeri tanpa menghilangkan kesadaran. Mekanisme nyeri dibagi
 
 ## Flashcard {kartu}
 
-- [Mekanisme Terjadinya Nyeri] Pada Mekanisme Terjadinya Nyeri, apa urutan besarnya? :: Transduksi → transmisi → modulasi → persepsi.
-- [Transduksi] Pada Transduksi, apa lokasinya (Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik)? :: Free nerve ending pada jaringan perifer.
-- [Transmisi] Pada Mekanisme Terjadinya Nyeri, apa jalurnya (Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik)? :: Nosiseptor → serabut Aδ/C → ganglion radiks dorsalis → kornu dorsalis medula spinalis → traktus spinotalamikus → talamus → korteks serebri.
-- [Farmakokinetik Ringkas NSAID] Pada Farmakokinetik Ringkas NSAID, apa distribusinya (Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik)? :: Sekitar 95% terikat protein plasma
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa jawaban atau kesimpulan untuk petunjuk berikut: Nyeri tanpa kehilangan kesadaran pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Konsep analgesia, bukan anestesi umum
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa jawaban atau kesimpulan untuk petunjuk berikut: Cedera jaringan + mediator inflamasi + sensitisasi nosiseptor pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Fase transduksi
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa jawaban atau kesimpulan untuk petunjuk berikut: Nyeri tajam, cepat, terlokalisasi pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Serabut Aδ
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa jawaban atau kesimpulan untuk petunjuk berikut: Nyeri tumpul, lambat, difus pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Serabut C
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa jawaban atau kesimpulan untuk petunjuk berikut: Obat menghambat kanal Na⁺ sehingga impuls nyeri tidak dihantarkan pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Target pada transmisi; contohnya lidokain
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang perlu diingat tentang Celecoxib atau etoricoxib pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Selektif COX-2
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang perlu diingat tentang Aspirin pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Efek antiplatelet melalui TXA₂
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang perlu diingat tentang Tukak lambung aktif pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Termasuk kontraindikasi NSAID
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang perlu diingat tentang Gagal ginjal berat pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Termasuk kontraindikasi NSAID
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang perlu diingat tentang Trimester III kehamilan pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Termasuk kontraindikasi NSAID
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa jawaban atau kesimpulan untuk petunjuk berikut: OA, RA, dismenore, nyeri gigi, nyeri muskuloskeletal, atau demam pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Termasuk indikasi
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang perlu diketahui tentang Tahap nyeri pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Transduksi → transmisi → modulasi → persepsi
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang dimaksud dengan NSAID pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Analgesik + antipiretik + antiinflamasi
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang dimaksud dengan Mekanisme utama NSAID pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Inhibisi COX → prostaglandin menurun
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang perlu diketahui tentang Nonselektif pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Aspirin, ibuprofen, naproxen, diclofenac, ketorolac, indometasin, piroxicam
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang perlu diketahui tentang Ringkasan PK NSAID pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Absorpsi oral baik, ikatan protein tinggi, metabolisme hati, ekskresi ginjal
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang dimaksud dengan Tukak lambung aktif pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Kontraindikasi
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang dimaksud dengan Gagal ginjal berat pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Kontraindikasi
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang dimaksud dengan Trimester III kehamilan pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Kontraindikasi
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang dimaksud dengan Perdarahan aktif pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Kontraindikasi
-- [Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik] Apa yang dimaksud dengan Gagal jantung berat pada Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik? :: Kontraindikasi
-- [Definisi Analgesik dan Nyeri] Sebutkan karakteristik analgesik pada Definisi Analgesik dan Nyeri. :: • Mengurangi persepsi nyeri
-  • Tidak menyebabkan anestesi umum
-  • Tidak menghilangkan kesadaran
-  • Dapat bekerja pada sistem saraf perifer maupun sistem saraf pusat
-- [Transduksi] Sebutkan target farmakologi pada Transduksi (Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik). :: • NSAID → menghambat COX sehingga produksi prostaglandin menurun
-  • Kortikosteroid → menghambat fosfolipase A₂ sehingga pembentukan mediator asam arakidonat berkurang
-- [Transmisi] Sebutkan perbedaan serabut pada Mekanisme Terjadinya Nyeri. :: • Aδ: bermielin, cepat, nyeri tajam dan terlokalisasi
-  • C: tidak bermielin, lambat, nyeri tumpul dan difus
-- [Transmisi] Sebutkan target farmakologi pada Mekanisme Terjadinya Nyeri. :: • Anestesi lokal seperti lidokain → blok kanal Na⁺ sehingga impuls tidak dihantarkan
-  • Opioid → menghambat pelepasan neurotransmiter nyeri di medula spinalis
-- [Klasifikasi Analgesik] Sebutkan hal-hal penting tentang Analgesik non-opioid pada Klasifikasi Analgesik (Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik). :: • Parasetamol
-  • Ibuprofen
-  • Diklofenak
-  • Aspirin
-  • Naproxen
-- [Klasifikasi Analgesik] Sebutkan hal-hal penting tentang Analgesik opioid pada Klasifikasi Analgesik (Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik). :: • Morfin
-  • Fentanil
-  • Tramadol
-  • Oksikodon
-  • Kodein
-- [COX-1 vs COX-2] Sebutkan fungsi COX-1 pada COX-1 vs COX-2. :: • Proteksi mukosa lambung
-  • Mempertahankan perfusi ginjal
-  • Berperan pada agregasi platelet
-- [COX-1 vs COX-2] Sebutkan fungsi COX-2 pada COX-1 vs COX-2. :: • Menghasilkan prostaglandin yang berkaitan dengan nyeri
-  • Inflamasi
-  • Demam
-- [Klasifikasi NSAID] Sebutkan hal-hal penting tentang NSAID nonselektif pada Klasifikasi NSAID (Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik). :: • Aspirin
-  • Ibuprofen
-  • Naproxen
-  • Diclofenac
-  • Ketorolac
-  • Indometasin
-  • Piroxicam
-- [Klasifikasi NSAID] Sebutkan hal-hal penting tentang NSAID selektif COX-2 pada Klasifikasi NSAID (Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik). :: • Celecoxib
-  • Etoricoxib
-- [Farmakokinetik Ringkas NSAID] Sebutkan hal-hal penting tentang Ringkasan pada Farmakokinetik Ringkas NSAID (Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik). :: • Absorpsi: baik secara oral
-  • Distribusi: sekitar 95% terikat protein plasma
-  • Metabolisme: hati
-  • Ekskresi: ginjal
-- [Definisi Analgesik dan Nyeri] Apa poin high-yield (pearl) tentang Definisi Analgesik dan Nyeri? :: Analgesia ≠ anestesi umum. Analgesik mengurangi nyeri tanpa menghilangkan kesadaran.
-- [Jalur Asam Arakidonat] Apa poin high-yield (pearl) tentang Jalur Asam Arakidonat? :: NSAID bekerja pada COX. Kortikosteroid ditempatkan lebih hulu dengan menghambat fosfolipase A₂.
-- [Klasifikasi NSAID] Apa poin high-yield (pearl) tentang Klasifikasi NSAID (Obat Antiinflamasi Nonsteroid (NSAID) & Analgesik)? :: Jika soal meminta klasifikasi: celecoxib/etoricoxib → selektif COX-2; aspirin/ibuprofen/naproxen/diclofenac/ketorolac/indometasin/piroxicam → nonselektif.
+- [Nyeri] Serabut saraf apa yang menghantar nyeri cepat terlokalisasi? :: Serabut A-delta.
+- [Nyeri] Serabut saraf apa yang menghantar nyeri tumpul lambat? :: Serabut C.
+- [Nyeri] Pada fase nyeri apa lidokain bekerja memblok? :: Transmisi (blok kanal natrium).
+- [NSAID] Bagaimana mekanisme kerja utama obat golongan NSAID? :: Menghambat COX sehingga prostaglandin turun.
+- [NSAID] Fungsi fisiologis apa yang terutama dijalankan COX-1? :: Proteksi lambung, perfusi ginjal, agregasi trombosit.
+- [NSAID] Sebutkan contoh obat NSAID selektif terhadap enzim COX-2. :: Celecoxib dan etoricoxib.
+- [NSAID] Bagaimana aspirin menghasilkan efek antiplateletnya pada tubuh? :: Menghambat tromboksan A2 secara ireversibel.
+- [NSAID] Sebutkan kontraindikasi penting dari pemberian obat NSAID. :: Tukak aktif, gagal ginjal berat, trimester III.
+- [NSAID] Mengapa parasetamol kurang memberi efek antiinflamasi perifer? :: Kerja terutama sentral.

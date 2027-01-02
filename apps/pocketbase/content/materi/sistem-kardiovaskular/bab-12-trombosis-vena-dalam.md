@@ -10,6 +10,10 @@ Sistem VENA DALAM tungkai mencakup deep veins of calf (posterior tibial, peronea
 
 Virchow’s triad terdiri dari tiga mekanisme utama yang sering bekerja bersamaan. STASIS: tirah baring lama, immobilization gips, penerbangan lama pada individu rentan, paresis, postoperative immobility, venous obstruction/pelvic mass. ENDOTHELIAL INJURY: trauma vena, operasi terutama orthopedic, central venous catheter/PICC, inflamasi lokal, proses endovascular dan mekanisme pascabedah. HYPERCOAGULABILITY: malignancy, estrogen/combined oral contraceptives, kehamilan/nifas, kondisi inflamasi, antiphospholipid syndrome, inherited thrombophilia seperti factor V Leiden atau prothrombin mutation. Ketiga faktor menghasilkan aktivasi koagulasi, fibrin dan trapped RBC sehingga terbentuk venous thrombus. Mekanisme ini berbeda dari trombosis arteri akibat plaque rupture yang didominasi platelet; karena itu terapi DVT terutama antikoagulan, bukan aspirin sebagai pengganti [1–4].
 
+```visual
+{"jenis":"hierarki","judul":"Triad Virchow","akar":{"t":"Trombosis vena","d":"tiga pendorong","anak":[{"t":"Stasis","d":"darah diam","nada":"info","anak":[{"t":"Tirah baring, gips, penerbangan lama"}]},{"t":"Cedera endotel","d":"dinding rusak","nada":"warn","anak":[{"t":"Trauma, operasi, kateter vena"}]},{"t":"Hiperkoagulabilitas","d":"darah mudah beku","nada":"bad","anak":[{"t":"Kanker, estrogen, kehamilan"}]}]}}
+```
+
 ## Faktor risiko sementara, menetap, dan idiopathic/unprovoked DVT
 
 DVT PROVOKED BY MAJOR TRANSIENT FACTOR: operasi mayor, fraktur, trauma besar, immobilization signifikan atau rawat inap akut. DVT PROVOKED BY MINOR TRANSIENT FACTOR: estrogen, perjalanan lama pada individu rentan, cedera minor dengan mobilitas berkurang, kehamilan/nifas, faktor terkait infeksi ringan sesuai konteks. PERSISTENT risk factor: active cancer, chronic inflammatory disease, antiphospholipid syndrome tertentu, permanent neurologic immobility, dan penyakit lain yang berlanjut. UNPROVOKED DVT berarti tidak ada faktor pemicu mayor yang teridentifikasi. Kategori memengaruhi risiko DVT berulang serta keputusan apakah antikoagulasi selesai setelah 3 bulan atau diperpanjang; 'unprovoked' bukan berarti trombus muncul tanpa mekanisme biologis. Riwayat VTE sebelumnya dan keluarga penting dalam stratifikasi [1–4].
@@ -39,6 +43,10 @@ D-dimer merupakan produk degradasi fibrin silang yang meningkat bila terdapat pe
 ## Algoritme NICE DVT likely: USG dalam 4 jam atau terapi sementara
 
 Jika skor Wells ≥2 (DVT LIKELY), NICE menyarankan PROXIMAL LEG VEIN ULTRASOUND dengan hasil dalam 4 jam bila memungkinkan. Bila scan tidak tersedia dalam 4 jam: lakukan D-dimer, mulai INTERIM THERAPEUTIC ANTICOAGULATION jika aman setelah mempertimbangkan kontraindikasi/perdarahan, lalu upayakan USG dalam 24 jam. Jika proximal USG POSITIF → DVT terdiagnosis dan lanjutkan anticoagulation atau alternatif bila kontraindikasi. Jika USG NEGATIF → nilai D-dimer jika belum dikerjakan. Bila D-dimer POSITIF disertai negative proximal scan, NICE menganjurkan repeat proximal leg ultrasound 6–8 hari kemudian; pada cabang ini interim anticoagulation dihentikan sementara sesuai aturan dan pengecualian untuk antikoagulan dengan indikasi lain. Bila kedua tes negatif, DVT dapat dikesampingkan dan cari diagnosis lain. Penting: keputusan interim anticoagulation harus mencakup baseline darah (CBC, renal/hepatic, PT/aPTT) tetapi jangan menunggu seluruh hasil jika therapy dibutuhkan segera dan risiko klinis mendesak [1].
+
+```visual
+{"jenis":"pohon","judul":"Alur Wells pada dugaan DVT","simpul":{"w":{"tanya":"Skor Wells 2 atau lebih (DVT likely)?","opsi":[{"t":"Ya","ke":"u"},{"t":"Tidak","ke":"d"}]},"u":{"tanya":"USG vena proksimal?","opsi":[{"t":"Positif","ke":"a"},{"t":"Negatif","ke":"b"}]},"d":{"tanya":"D-dimer?","opsi":[{"t":"Positif","ke":"u"},{"t":"Negatif","ke":"c"}]},"a":{"hasil":"DVT: beri antikoagulan","nada":"bad"},"b":{"hasil":"Cek D-dimer dan ulang USG sesuai hasil","nada":"warn"},"c":{"hasil":"DVT tidak mungkin, cari sebab lain","nada":"good"}},"labelHasil":"Langkah","mulai":"w"}
+```
 
 ## Algoritme NICE DVT unlikely: D-dimer sebelum USG
 
@@ -105,6 +113,9 @@ Isolated calf DVT perlu stratifikasi: gejala ringan dan tidak ada risiko proxima
 ## Komplikasi akut: pulmonary embolism (PE)
 
 Emboli paru terjadi ketika fragmen trombus dari vena dalam (sering tungkai/panggul) memasuki inferior vena cava → right atrium → right ventricle → pulmonary artery. Obstruksi arteri pulmonalis meningkatkan afterload RV dan menyebabkan ventilation–perfusion mismatch sehingga muncul dyspnea, tachypnea, pleuritic chest pain, tachycardia, hemoptysis atau hypoxemia; PE massive/high-risk dapat menimbulkan hypotension, syncope, obstructive shock dan cardiac arrest. Pasien dengan DVT tidak selalu mengeluh sesak sebelum PE. Tanda bahaya ini mengharuskan evaluasi emergensi; pada pasien hemodynamically unstable, prioritas ABCDE, oxygenation, bedside echo jika tersedia, penilaian reperfusion/anticoagulation sesuai tim PE, bukan menunggu D-dimer. Pada pasien stabil suspected PE, gunakan pretest probability PE dan CTPA/VQ imaging sesuai indikasi, bukan memakai DVT Wells score untuk mendiagnosis PE [1–3].
+
+> [!warning] Waspada emboli paru
+> - Sesak mendadak, nyeri pleuritik, atau sinkop pada pasien DVT adalah kegawatan
 
 ## Phlegmasia cerulea dolens dan iliofemoral DVT yang mengancam tungkai
 
@@ -176,23 +187,11 @@ LANGKAH 1 — Nilai emergensi: ABC, hipoksemia/nyeri dada/syncope atau limb cyan
 
 ## Flashcard {kartu}
 
-- Jelaskan triad Virchow: stasis, cedera endotel dan hiperkoagulabilitas. :: Virchow’s triad terdiri dari tiga mekanisme utama yang sering bekerja bersamaan.
-- Jelaskan faktor risiko sementara, menetap, dan idiopathic/unprovoked DVT. :: DVT PROVOKED BY MAJOR TRANSIENT FACTOR: operasi mayor, fraktur, trauma besar, immobilization signifikan atau rawat inap akut.
-- Jelaskan patofisiologi pembentukan dan perjalanan thrombus (Trombosis Vena Dalam). :: Thrombus vena sering terbentuk pada daerah aliran lambat di valve pockets atau calf sinuses.
-- Jelaskan proximal DVT versus isolated distal DVT: implikasi terapi. :: PROXIMAL DVT (popliteal atau lebih atas) memiliki risiko PE dan rekurensi lebih besar sehingga umumnya mendapatkan therapeutic anticoagulation minimal 3 bulan jika tidak ada kontraindikasi.
-- Jelaskan interpretasi D-dimer: sensitivitas tinggi namun spesifisitas rendah. :: D-dimer merupakan produk degradasi fibrin silang yang meningkat bila terdapat pembentukan dan pemecahan thrombus, tetapi juga meningkat pada infeksi, peradangan, kehamilan, trauma, operasi, keganasan dan usia lanjut.
-- Jelaskan algoritme NICE DVT unlikely: D-dimer sebelum USG. :: Jika skor Wells ≤1 (DVT UNLIKELY), lakukan D-dimer dengan hasil ideal dalam 4 jam.
-- Jelaskan compression ultrasound (CUS): tanda paling penting adalah vena gagal terkompresi. :: USG vena 2D/B-mode secara normal menunjukkan lumen vena mengempis hampir sempurna saat probe memberi tekanan ringan–cukup pada area yang aman, sedangkan arteri didekatnya mempertahankan bentuk relatif.
-- Jelaskan whole-leg ultrasound vs proximal-only scan dan repeat imaging. :: PROXIMAL-only scan memeriksa common femoral sampai popliteal, dengan kelebihan cepat untuk proksimal DVT tetapi calf DVT dapat tidak terdeteksi dan perlu pengulangan bila kecurigaan tetap ada.
-- Jelaskan distal calf DVT pada vena fibularis: membaca USG axial dan longitudinal. :: Peroneal/fibular veins terletak dalam kompartemen betis dekat tulang fibula dan berpasangan dengan arteri fibularis.
-- Jelaskan DOAC yang dipilih pada pasien dewasa nonhamil tanpa kontraindikasi. :: NICE dan ASH mendukung DOAC sebagai pilihan utama untuk banyak pasien DVT/PE yang stabil tanpa kehamilan, katup mekanik, triple-positive antiphospholipid syndrome (APS), severe renal/hepatic impairment tertentu atau interaksi obat serius.
-- Jelaskan berapa lama DVT harus diberi antikoagulan? 3 bulan vs diperpanjang. :: Untuk confirmed proximal DVT, baseline treatment duration minimal 3 bulan pada kebanyakan orang dewasa.
-- Jelaskan komplikasi akut: pulmonary embolism (PE) (Trombosis Vena Dalam). :: Emboli paru terjadi ketika fragmen trombus dari vena dalam (sering tungkai/panggul) memasuki inferior vena cava → right atrium → right ventricle → pulmonary artery.
-- Jelaskan inferior vena cava (IVC) filter: indikasi sempit dan rencana melepasnya. :: IVC filter menghalangi embolus besar dari vena inferior agar tidak mencapai pulmonary arteries, tetapi tidak mengobati thrombus tungkai dan dapat menyebabkan IVC thrombosis, DVT baru atau komplikasi alat.
-- Jelaskan post-thrombotic syndrome (PTS): mekanisme venous hypertension kronik. :: PTS merupakan spektrum gejala setelah DVT akibat residual obstruction dan kerusakan katup vena yang menyebabkan ambulatory venous hypertension: rasa berat/nyeri, edema yang memburuk saat berdiri, venous claudication, hiperpigmentasi, eksem stasis dan pada stadium berat ulkus vena.
-- Jelaskan cancer-associated thrombosis (CAT) dan pilihan antikoagulasi. :: Malignancy meningkatkan VTE melalui ekspresi tissue factor, inflamasi, terapi sistemik, imobilisasi dan central venous catheters.
-- Jelaskan antiphospholipid syndrome (APS), thrombophilia herediter dan kapan diperiksa. :: APS adalah trombofilia akuisita berkaitan persistent antiphospholipid antibodies: lupus anticoagulant, anticardiolipin atau anti-β2-glycoprotein I dengan manifestasi thrombosis/obstetric tertentu.
-- Jelaskan DVT setelah operasi ortopedi, rawat inap dan imobilisasi. :: Hip/knee arthroplasty, pelvic fractures, trauma femur, spinal cord injury, stroke dengan paresis dan prolonged hospitalization meningkatkan risiko DVT karena trauma endotel/stasis/hypercoagulability.
-- Jelaskan perjalanan jauh, kontrasepsi estrogen dan modifikasi risiko. :: Imobilisasi lama pada perjalanan darat/udara, dehidrasi relatif, obesitas, kehamilan/nifas dan estrogen oral dapat meningkatkan risiko VTE, terutama bila ada personal/family history.
-- Jelaskan tindak lanjut DVT: evaluasi gejala, risiko kambuh dan efek obat. :: Pada follow-up awal (hari hingga minggu), cek berkurangnya edema/nyeri, apakah muncul sesak/nyeri dada, kepatuhan regimen fase awal DOAC, obat lain seperti NSAID/antiplatelet, hemoglobin/platelet/renal function serta risiko perdarahan.
-- Jelaskan risiko diferensial: selulitis, kista Baker, insufisiensi vena dan varises. :: SELULITIS: kemerahan, hangat, nyeri dengan demam atau luka pintu masuk; dapat menyerupai DVT dan kadang keduanya ada bersamaan.
+- [Dasar] Sebutkan tiga unsur trias Virchow penyebab trombosis vena. :: Stasis, cedera endotel, hiperkoagulabilitas.
+- [Dasar] Apa bahaya terbesar dari trombosis vena dalam tungkai? :: Emboli paru.
+- [Dasar] Apakah vena femoralis superfisialis termasuk golongan vena dalam? :: Ya, vena dalam.
+- [Diagnosis] Skor apa dipakai memperkirakan peluang trombosis vena dalam? :: Skor Wells.
+- [Diagnosis] Apa arti hasil D-dimer negatif pada risiko rendah? :: Membantu menyingkirkan diagnosis.
+- [Diagnosis] Apakah D-dimer positif sudah membuktikan adanya trombosis vena? :: Tidak.
+- [Diagnosis] Pemeriksaan apa utama untuk memastikan trombosis vena dalam? :: USG Doppler kompresi.
+- [Diagnosis] Apa terapi utama pada trombosis vena dalam proksimal? :: Antikoagulan.

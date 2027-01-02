@@ -161,14 +161,6 @@ Kenapa?
 - Gram positif memiliki peptidoglycan tebal yang mempertahankan kompleks crystal violet–iodine.
 - Gram negatif memiliki peptidoglycan tipis + outer membrane yang terganggu oleh decolorizer sehingga primary stain keluar, lalu safranin masuk.
 
-## Jebakan Gram Stain {highyield}
-
-- Over-decolorization dapat membuat Gram positif tampak Gram negatif.
-- Under-decolorization dapat membuat Gram negatif tampak terlalu ungu.
-- Kultur terlalu tua dapat memberi hasil Gram-variable.
-- Mycobacterium tidak dinilai optimal dengan Gram karena cell wall kaya mycolic acid; gunakan acid-fast staining.
-- Mycoplasma tidak memiliki cell wall klasik → tidak dapat diklasifikasikan dengan Gram berdasarkan peptidoglycan seperti bakteri biasa.
-
 ## Acid-Fast Stain — Pengantar
 
 Walaupun Mycobacterium dibahas lebih dalam pada bab Mycobacterium dan Tuberkulosis, fondasinya perlu tahu:
@@ -338,6 +330,22 @@ Saat diberi soal mikrobiologi, gunakan urutan:
 
 Bakteri → prokariot → bentuk & susunan → struktur sel → cell envelope → Gram positif vs Gram negatif → staining → capsule / pili / flagella / spore → kebutuhan oksigen → pertumbuhan & colony morphology → culture / biochemical identification → klasifikasi molekuler.
 
+```visual
+{"jenis":"banding","judul":"Gram positif atau negatif","panel":[{"judul":"Gram positif","nilai":["Tebal","Tidak ada","Ungu"],"nada":"info"},{"judul":"Gram negatif","nilai":["Tipis","Ada, dengan LPS (endotoksin)","Merah muda"],"nada":"bad"}],"baris":["Peptidoglikan","Membran luar","Warna"]}
+```
+
+```visual
+{"jenis":"tahap","judul":"Kurva pertumbuhan bakteri","tahap":[{"label":"1","judul":"Lag","butir":["Adaptasi"],"nada":"neu"},{"label":"2","judul":"Log","butir":["Membelah cepat, paling peka antibiotik"],"nada":"good"},{"label":"3","judul":"Stasioner","butir":["Nutrisi menipis"],"nada":"warn"},{"label":"4","judul":"Kematian","butir":[],"nada":"bad"}]}
+```
+
+## Jebakan Gram Stain {highyield}
+
+- Over-decolorization dapat membuat Gram positif tampak Gram negatif.
+- Under-decolorization dapat membuat Gram negatif tampak terlalu ungu.
+- Kultur terlalu tua dapat memberi hasil Gram-variable.
+- Mycobacterium tidak dinilai optimal dengan Gram karena cell wall kaya mycolic acid; gunakan acid-fast staining.
+- Mycoplasma tidak memiliki cell wall klasik → tidak dapat diklasifikasikan dengan Gram berdasarkan peptidoglycan seperti bakteri biasa.
+
 ## Ringkasan 30 Detik {highyield}
 
 - Bakteri adalah prokariot dengan nucleoid, 70S ribosome, cell membrane, dan umumnya peptidoglycan cell wall.
@@ -353,61 +361,15 @@ Bakteri → prokariot → bentuk & susunan → struktur sel → cell envelope �
 
 ## Flashcard {kartu}
 
-- [Dasar Klasifikasi Bakteri] Pada Dasar Klasifikasi Bakteri, apa morfologinya (Bakteriologi Umum: Struktur & Klasifikasi Bakteri)? :: Kokus, basil, coccobacillus, vibrio, spiral/spirochete.
-- [Dasar Klasifikasi Bakteri] Apa yang dimaksud dengan Susunan pada Dasar Klasifikasi Bakteri? :: Pasangan, rantai, cluster, tetrad, palisade, dll.
-- [Dasar Klasifikasi Bakteri] Apa yang dimaksud dengan Pewarnaan pada Dasar Klasifikasi Bakteri? :: Gram positif, Gram negatif, acid-fast, atau kelompok yang tidak mudah dinilai dengan Gram biasa.
-- [Dasar Klasifikasi Bakteri] Apa yang dimaksud dengan Kebutuhan oksigen pada Dasar Klasifikasi Bakteri? :: Aerob, anaerob, facultative, microaerophilic, aerotolerant.
-- [Kebutuhan Oksigen] Apa yang dimaksud dengan Obligate aerobe pada Kebutuhan Oksigen (Bakteriologi Umum: Struktur & Klasifikasi Bakteri)? :: Membutuhkan O₂ untuk pertumbuhan.
-- [Kebutuhan Oksigen] Apa yang dimaksud dengan Obligate anaerobe pada Kebutuhan Oksigen (Bakteriologi Umum: Struktur & Klasifikasi Bakteri)? :: O₂ bersifat toksik atau menghambat pertumbuhan.
-- [Kebutuhan Oksigen] Apa yang dimaksud dengan Facultative anaerobe pada Kebutuhan Oksigen (Bakteriologi Umum: Struktur & Klasifikasi Bakteri)? :: Dapat tumbuh dengan atau tanpa O₂; biasanya lebih efisien bila O₂ tersedia.
-- [Kebutuhan Oksigen] Apa yang dimaksud dengan Microaerophile pada Kebutuhan Oksigen (Bakteriologi Umum: Struktur & Klasifikasi Bakteri)? :: Membutuhkan kadar O₂ lebih rendah daripada atmosfer.
-- [Kebutuhan Oksigen] Apa yang dimaksud dengan Aerotolerant anaerobe pada Kebutuhan Oksigen (Bakteriologi Umum: Struktur & Klasifikasi Bakteri)? :: Tidak menggunakan O₂ tetapi dapat mentoleransinya.
-- [Media Kultur — Peta Dasar] Apa yang dimaksud dengan General-purpose media pada Media Kultur — Peta Dasar? :: Mendukung banyak bakteri nonfastidious.
-- [Media Kultur — Peta Dasar] Apa yang dimaksud dengan Enriched media pada Media Kultur — Peta Dasar? :: Media dasar + nutrien tambahan, misalnya blood agar atau chocolate agar.
-- [Media Kultur — Peta Dasar] Apa yang dimaksud dengan Selective media pada Media Kultur — Peta Dasar? :: Menghambat kelompok tertentu dan memilih kelompok lain.
-- [Media Kultur — Peta Dasar] Apa yang dimaksud dengan Differential media pada Media Kultur — Peta Dasar? :: Membedakan organisme berdasarkan reaksi biokimia/visual.
-- [Bakteriologi Umum: Struktur & Klasifikasi Bakteri] Apa jawaban atau kesimpulan untuk petunjuk berikut: Mycoplasma tidak memiliki cell wall klasik pada Bakteriologi Umum: Struktur & Klasifikasi Bakteri? :: Tidak dapat diklasifikasikan dengan Gram berdasarkan peptidoglycan seperti bakteri biasa
-- [Bakteriologi Umum: Struktur & Klasifikasi Bakteri] Apa yang dimaksud dengan Bakteri pada Bakteriologi Umum: Struktur & Klasifikasi Bakteri? :: Prokariot dengan nucleoid, 70S ribosome, cell membrane, dan umumnya peptidoglycan cell wall
-- [Bakteriologi Umum: Struktur & Klasifikasi Bakteri] Apa yang perlu diketahui tentang Gram positif pada Bakteriologi Umum: Struktur & Klasifikasi Bakteri? :: Peptidoglycan tebal + teichoic acid, ungu
-- [Bakteriologi Umum: Struktur & Klasifikasi Bakteri] Apa yang perlu diketahui tentang Gram negatif pada Bakteriologi Umum: Struktur & Klasifikasi Bakteri? :: Peptidoglycan tipis + outer membrane + LPS/porin, merah muda
-- [Bakteriologi Umum: Struktur & Klasifikasi Bakteri] Apa yang dimaksud dengan Lipid A pada Bakteriologi Umum: Struktur & Klasifikasi Bakteri? :: Endotoxin
-- [Bakteriologi Umum: Struktur & Klasifikasi Bakteri] Apa yang dimaksud dengan Endospora pada Bakteriologi Umum: Struktur & Klasifikasi Bakteri? :: Bentuk dorman resisten pada Bacillus/Clostridium, bukan alat reproduksi
-- [Bakteriologi Umum: Struktur & Klasifikasi Bakteri] Apa yang perlu diketahui tentang Gram stain pada Bakteriologi Umum: Struktur & Klasifikasi Bakteri? :: Crystal violet → iodine → decolorizer → safranin
-- [Bakteriologi Umum: Struktur & Klasifikasi Bakteri] Jelaskan: Identifikasi bakteri paling cepat dimulai dari pada Bakteriologi Umum: Struktur & Klasifikasi Bakteri. :: Bentuk → susunan → Gram → oxygen → biochemical test/media
-- [Bakteri = Prokariot] Sebutkan ciri utama sel prokariot pada Bakteri = Prokariot. :: • Tidak memiliki membran inti sejati
-  • DNA utama berada di nucleoid
-  • Tidak memiliki mitokondria, retikulum endoplasma, atau Golgi
-  • Ribosom bakteri adalah 70S, tersusun dari subunit 50S + 30S
-  • Respirasi dan electron transport berlangsung pada membran sitoplasma, bukan mitokondria
-  • Umumnya bereproduksi melalui binary fission
-- [Membran Sitoplasma] Sebutkan fungsi utama pada Membran Sitoplasma (Bakteriologi Umum: Struktur & Klasifikasi Bakteri). :: • Permeability barrier selektif
-  • Transport zat masuk dan keluar sel
-  • Lokasi sistem respirasi dan pembentukan ATP
-  • Berperan dalam biosintesis komponen dinding sel
-  • Menjadi tempat berbagai protein transport dan sensor
-- [Gram Positif] Sebutkan karakteristik utama pada Gram Positif (Bakteriologi Umum: Struktur & Klasifikasi Bakteri). :: • Peptidoglycan tebal
-  • Tidak memiliki outer membrane
-  • Memiliki teichoic acid dan lipoteichoic acid
-  • Menahan kompleks crystal violet–iodine setelah dekolorisasi → tampak ungu
-  • Umumnya lebih mudah ditembus beberapa molekul dibanding Gram negatif karena tidak ada outer membrane, walaupun sensitivitas antibiotik tetap bergantung pada spesies dan mekanisme resistensi
-- [Gram Negatif] Sebutkan karakteristik utama pada Gram Negatif (Bakteriologi Umum: Struktur & Klasifikasi Bakteri). :: • Peptidoglycan tipis
-  • Memiliki outer membrane
-  • Memiliki periplasmic space
-  • Outer membrane mengandung LPS dan porin
-  • LPS terdiri dari lipid A, core polysaccharide, dan O antigen
-  • Lipid A = bagian endotoxin yang memicu respons inflamasi kuat
-  • Setelah dekolorisasi, crystal violet hilang dan sel mengambil counterstain safranin → merah muda/merah
-- [Ribosom 70S] Sebutkan contoh target pada Ribosom 70S (Bakteriologi Umum: Struktur & Klasifikasi Bakteri). :: • 30S: aminoglycoside, tetracycline
-  • 50S: macrolide, clindamycin, chloramphenicol, linezolid
-- [Media Kultur — Peta Dasar] Sebutkan contoh high-yield pada Media Kultur — Peta Dasar. :: • Blood agar → melihat hemolysis
-  • MacConkey → selective untuk banyak Gram-negative enteric rods dan differential berdasarkan lactose fermentation
-  • Mannitol salt agar → kadar garam tinggi memilih Staphylococcus; mannitol fermentation memberi perubahan warna
-  • Thayer–Martin → selective untuk Neisseria
-  • Lowenstein–Jensen → media klasik Mycobacterium
-- [Bakteri = Prokariot] Apa jebakan yang sering muncul pada soal tentang Bakteri = Prokariot? :: “Tidak punya inti” berarti tidak punya nucleus bermembran; bakteri tetap memiliki DNA. “Tidak punya mitokondria” bukan berarti bakteri tidak dapat menghasilkan ATP.
-- [Klasifikasi Molekuler & 16S rRNA] Apa poin high-yield (pearl) tentang Klasifikasi Molekuler & 16S rRNA? :: Three-domain classification secara klasik dikaitkan dengan perbandingan small-subunit rRNA; untuk bakteri, 16S rRNA adalah marker utama.
-- [Susunan Kokus] Apa jebakan yang sering muncul pada soal tentang Susunan Kokus (Bakteriologi Umum: Struktur & Klasifikasi Bakteri)? :: “Staphylococcus” menggambarkan pola cluster dan genus; jangan menganggap semua kokus cluster otomatis S. aureus tanpa uji lanjutan.
-- [Membran Sitoplasma] Apa jebakan yang sering muncul pada soal tentang Membran Sitoplasma (Bakteriologi Umum: Struktur & Klasifikasi Bakteri)? :: Bakteri tidak memiliki mitokondria → oxidative phosphorylation berlangsung pada membran sitoplasma.
-- [Pili & Fimbriae] Apa jebakan yang sering muncul pada soal tentang Pili & Fimbriae? :: Pili ≠ alat gerak utama. Motilitas terutama berkaitan dengan flagella.
-- [Endospora] Apa poin high-yield (pearl) tentang Endospora (Bakteriologi Umum: Struktur & Klasifikasi Bakteri)? :: Endospora ≠ “anak bakteri”. Satu sel vegetatif membentuk satu spora dan satu spora kembali menjadi satu sel vegetatif.
-- [Binary Fission & Pertumbuhan] Apa jebakan yang sering muncul pada soal tentang Binary Fission & Pertumbuhan? :: Banyak antibiotik yang menargetkan sintesis dinding lebih efektif pada bakteri yang aktif membelah.
+- [Dinding sel] Komponen apa yang khas pada dinding Gram positif? :: Peptidoglikan tebal dan asam teikoat.
+- [Dinding sel] Mengapa bakteri Gram positif tetap ungu setelah alkohol? :: Peptidoglikan tebal menahan kompleks kristal violet.
+- [Dinding sel] Bagaimana alkohol mendekolorisasi bakteri Gram negatif itu? :: Melarutkan lipid membran luar.
+- [Dinding sel] Ikatan apa yang diputus enzim lisozim bakteri? :: Beta-1,4 antara NAG dan NAM.
+- [Dinding sel] Mengapa Mycoplasma resisten intrinsik terhadap golongan beta-laktam? :: Tidak memiliki dinding sel.
+- [Dinding sel] Pewarnaan apa yang tepat untuk bakteri Mycobacterium? :: Tahan asam (Ziehl-Neelsen).
+- [Struktur dan fisiologi] Di mana kromosom bakteri berada di dalam sel? :: Nukleoid, tanpa membran inti.
+- [Struktur dan fisiologi] Struktur apa yang berperan pada adhesi awal bakteri? :: Fimbria atau adhesin.
+- [Struktur dan fisiologi] Organel apa yang membuat spiroketa dapat bergerak? :: Endoflagela di ruang periplasma.
+- [Struktur dan fisiologi] Apa arti susunan flagela peritrik pada bakteri? :: Flagela tersebar di seluruh permukaan.
+- [Struktur dan fisiologi] Bagaimana bakteri menjaga fluiditas membran pada suhu rendah? :: Menambah asam lemak tak jenuh.
+- [Struktur dan fisiologi] Apa beda respirasi anaerob dengan proses fermentasi? :: Respirasi anaerob memakai rantai transpor elektron.

@@ -276,6 +276,14 @@ Pola cepat:
 - hipertensi + gagal jantung/pasca-MI/angina → beta-blocker menjadi lebih relevan;
 - kehamilan + ACE-I/ARB → kontraindikasi.
 
+```visual
+{"jenis":"pasangan","judul":"Antihipertensi dan efek samping khasnya","pasangan":[{"a":"ACE inhibitor","b":"Batuk kering"},{"a":"Amlodipin","b":"Edema pergelangan kaki"},{"a":"Tiazid","b":"Hipokalemia dan asam urat naik"},{"a":"Beta-blocker","b":"Bradikardia"},{"a":"Spironolakton","b":"Hiperkalemia dan ginekomastia"}]}
+```
+
+```visual
+{"jenis":"banding","judul":"ACE inhibitor atau ARB","panel":[{"judul":"ACE inhibitor","nilai":["Menghambat pembentukan angiotensin II","Sering","Dilarang"],"nada":"info"},{"judul":"ARB","nilai":["Memblok reseptor AT1","Jarang","Dilarang"],"nada":"good"}],"baris":["Kerja","Batuk","Kehamilan"]}
+```
+
 ## Poin High-Yield untuk Ujian {highyield}
 
 1. Hipertensi didefinisikan dengan ambang ≥140/90 mmHg berdasarkan rata-rata pemeriksaan terpisah.
@@ -311,47 +319,13 @@ Hipertensi dijelaskan melalui peningkatan cardiac output dan/atau TPR dengan per
 
 ## Flashcard {kartu}
 
-- [DHP] Pada DHP (Calcium Channel Blocker (CCB)), apa efek utamanya? :: Vasodilatasi perifer kuat.
-- [DHP] Pada DHP (Calcium Channel Blocker (CCB)), apa indikasinya? :: Hipertensi dan angina stabil.
-- [DHP] Pada DHP (Calcium Channel Blocker (CCB)), apa efek sampingnya? :: Edema perifer, flushing, takikardia refleks.
-- [Non-DHP] Pada Non-DHP (Calcium Channel Blocker (CCB)), apa efek utamanya? :: Menurunkan heart rate dan kontraktilitas.
-- [Non-DHP] Pada Non-DHP (Calcium Channel Blocker (CCB)), apa indikasinya? :: Angina dan aritmia seperti atrial fibrillation.
-- [Non-DHP] Pada Non-DHP (Calcium Channel Blocker (CCB)), apa kontraindikasinya? :: HFrEF serta AV block derajat 2 atau 3.
-- [Non-DHP] Pada Non-DHP (Calcium Channel Blocker (CCB)), apa efek sampingnya? :: Bradikardia dan konstipasi, terutama verapamil.
-- [Obat Kardiovaskular: Antihipertensi] Apa yang dimaksud dengan SNS dan RAAS pada Obat Kardiovaskular: Antihipertensi? :: Dua sistem penting pada patofisiologi
-- [Obat Kardiovaskular: Antihipertensi] Apa yang perlu diingat tentang Amlodipin/nifedipin pada Obat Kardiovaskular: Antihipertensi? :: Vasodilatasi perifer
-- [Kelas Lini Pertama dan Algoritma Terapi] Sebutkan empat kelas lini pertama pada Kelas Lini Pertama dan Algoritma Terapi. :: • ACE inhibitor (ACE-I)
-  • Angiotensin receptor blocker (ARB)
-  • Calcium channel blocker (CCB)
-  • Diuretik thiazide
-- [Kelas Lini Pertama dan Algoritma Terapi] Sebutkan urutan atau langkah pada Kelas Lini Pertama dan Algoritma Terapi? :: • Stage 1 → inisiasi satu obat lini pertama, kecuali ada compelling indication tertentu seperti diabetes atau CKD yang diarahkan ke ACE-I/ARB
-  • Stage 2 → inisiasi kombinasi dua obat dari kelas berbeda, misalnya ACE-I + CCB atau ARB + thiazide
-  • Jangan mengombinasikan ACE-I dan ARB bersamaan
-- [ACE Inhibitor (ACE-I)] Sebutkan contoh obat pada ACE Inhibitor (Obat Kardiovaskular: Antihipertensi). :: • Captopril
-  • Lisinopril
-  • Ramipril
-  • Enalapril
-- [Mekanisme] Sebutkan efek samping utama pada ACE Inhibitor (Obat Kardiovaskular: Antihipertensi). :: • Batuk kering akibat akumulasi bradikinin
-  • Hiperkalemia
-  • Hipotensi ortostatik
-  • Angioedema
-- [Indikasi] Sebutkan efek samping pada Angiotensin Receptor Blocker. :: • Hiperkalemia
-  • Pusing
-  • Gangguan fungsi ginjal
-  • Batuk/angioedema disebut jauh lebih jarang dibanding ACE-I
-- [Mekanisme] Sebutkan efek samping pada Diuretik Thiazide (Obat Kardiovaskular: Antihipertensi). :: • Hipokalemia
-  • Hiponatremia
-  • Hiperurisemia
-  • Hiperglikemia
-- [Posisi terapi] Sebutkan efek samping pada Beta-Blocker dalam Hipertensi. :: • Bradikardia
-  • Bronkospasme
-  • Fatigue
-  • Dapat menyamarkan gejala hipoglikemia pada diabetes, kecuali berkeringat
-- [Cara Membaca Soal Antihipertensi] Sebutkan urutan atau langkah pada Obat Kardiovaskular: Antihipertensi? :: • Identifikasi apakah pasien hipertensi tanpa komplikasi atau memiliki compelling indication
-  • Tentukan kelas obat yang sedang ditanyakan dari mekanisme atau efek sampingnya
-  • Cari petunjuk spesifik: batuk kering, edema perifer, hipokalemia, bradikardia, gout, kehamilan, atau gangguan ginjal
-  • Cocokkan dengan monitoring yang tepat
-  • Periksa kombinasi obat; ACE-I + ARB adalah kombinasi yang secara eksplisit dilarang
-- [Definisi dan Patofisiologi Hipertensi] Apa poin high-yield (pearl) tentang Definisi dan Patofisiologi Hipertensi? :: Kalau stem meminta “mekanisme dasar hipertensi”, pikirkan dua jalur besar: peningkatan cardiac output dan/atau peningkatan TPR, dengan peran SNS dan RAAS.
-- [Mekanisme] Apa korelasi klinis dari ACE Inhibitor (Obat Kardiovaskular: Antihipertensi)? :: Captopril disebut sebaiknya diminum saat perut kosong, sekitar satu jam sebelum makan. Bila pasien mengalami batuk kering berat, disarankan mengganti ke golongan ARB.
-- [Clinical pearl] Apa poin high-yield (pearl) tentang Clinical pearl (Angiotensin Receptor Blocker (ARB))? :: ACE-I + batuk kering → pikirkan akumulasi bradikinin. Jika pertanyaan meminta alternatif dengan efek batuk lebih minimal, jawabannya adalah ARB.
+- [Dasar] Sebutkan empat golongan antihipertensi lini pertama itu. :: ACE-I, ARB, CCB, tiazid.
+- [Dasar] Kombinasi antihipertensi apa yang tidak boleh diberikan? :: ACE-I bersama ARB.
+- [ACE inhibitor dan ARB] Mengapa obat ACE inhibitor menyebabkan batuk kering? :: Penumpukan bradikinin.
+- [ACE inhibitor dan ARB] Sebutkan efek samping penting dari obat ACE inhibitor. :: Batuk, hiperkalemia, angioedema.
+- [ACE inhibitor dan ARB] Pada keadaan apa ACE inhibitor dikontraindikasikan itu? :: Kehamilan dan stenosis arteri renalis bilateral.
+- [ACE inhibitor dan ARB] Apa pilihan bila pasien tidak tahan batuk captopril? :: Ganti ke golongan ARB.
+- [CCB dan lain-lain] Apa efek samping khas amlodipin pada seorang pasien? :: Edema perifer, flushing, takikardia refleks.
+- [CCB dan lain-lain] Apa efek utama verapamil dan diltiazem pada jantung? :: Menurunkan denyut dan kontraktilitas.
+- [CCB dan lain-lain] Apa efek samping khas dari pemberian obat verapamil? :: Konstipasi.
+- [CCB dan lain-lain] Antihipertensi apa yang aman dipilih saat hamil? :: Metildopa, nifedipin, atau labetalol.

@@ -14,14 +14,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - membedakan retinopati diabetik dan hipertensi pada vignette klinis;
 - mengenali red flags yang memerlukan rujukan oftalmologi atau penanganan sistemik segera.
 
-## High-Yield Core: Retina Adalah “Jendela” Mikrovaskular {highyield}
-
-- Retinopati diabetik merupakan komplikasi neurovaskular diabetes. Hiperglikemia kronik menyebabkan kerusakan kapiler retina, breakdown blood-retinal barrier, leakage, capillary nonperfusion, ischemia, dan akhirnya neovascularization.
-
-Retinopati hipertensi mencerminkan respons pembuluh retina terhadap tekanan darah tinggi: vasokonstriksi arteriolar, perubahan sklerotik kronik, breakdown autoregulation pada hipertensi berat, ischemia, hemorrhage, exudation, dan pada keadaan berat optic-disc swelling.
-
-- Pearl: kedua kondisi dapat coexist. Pada pasien diabetes + hipertensi, jangan memaksa semua lesi fundus masuk satu diagnosis.
-
 ## Anatomi Mikrovaskular Retina yang Relevan
 
 Retina memiliki kebutuhan metabolik tinggi. Inner retina diperdarahi oleh retinal circulation, sedangkan outer retina terutama mendapat suplai dari choroid.
@@ -45,6 +37,10 @@ Hasil akhirnya adalah dua proses besar:
 
 1. leakage → edema/exudates;
 2. ischemia → VEGF → neovascularization.
+
+```visual
+{"jenis":"pasangan","judul":"Cocokkan lesi dengan artinya","pasangan":[{"a":"Mikroaneurisma","b":"Lesi paling awal"},{"a":"Eksudat keras","b":"Endapan lipid dari kebocoran"},{"a":"Cotton wool spot","b":"Infark lapisan serabut saraf"},{"a":"Neovaskularisasi","b":"Tanda retinopati proliferatif"}]}
+```
 
 ## Microaneurysm: Lesi Paling Awal yang Klasik
 
@@ -123,6 +119,10 @@ Severe NPDR:
 Very severe NPDR:
 
 - memenuhi ≥2 komponen 4-2-1; risiko progresi ke PDR lebih tinggi.
+
+```visual
+{"jenis":"zona","judul":"Derajat retinopati diabetik","zona":[{"t":"Ringan","butir":["Hanya mikroaneurisma"],"sub":"NPDR","bobot":1,"nada":"good"},{"t":"Sedang","butir":["Perdarahan dan eksudat, belum berat"],"sub":"NPDR","bobot":1,"nada":"info"},{"t":"Berat","butir":["Aturan 4-2-1"],"sub":"NPDR","bobot":1,"nada":"warn"},{"t":"Proliferatif","butir":["Pembuluh baru, perdarahan vitreus, ablasio"],"sub":"PDR","bobot":1,"nada":"bad"}]}
+```
 
 ## 4-2-1 Rule: Wajib Hafal
 
@@ -434,6 +434,10 @@ Klasifikasi klasik:
 
 **Pearl modern**: grading klasik berguna untuk ujian, tetapi assessment klinis kini lebih menekankan severity retinal findings dan bukti hypertension-mediated organ damage.
 
+```visual
+{"jenis":"pasangan","judul":"Derajat retinopati hipertensi KWB","pasangan":[{"a":"Derajat 1","b":"Penyempitan arteriol ringan"},{"a":"Derajat 2","b":"Penyempitan lebih jelas dan AV nicking"},{"a":"Derajat 3","b":"Perdarahan, eksudat, cotton wool spot"},{"a":"Derajat 4","b":"Ditambah edema papil"}]}
+```
+
 ## Hypertensive Choroidopathy
 
 Severe acute hypertension dapat merusak choroidal circulation dan RPE.
@@ -595,62 +599,22 @@ arteriolar narrowing / AV nicking / wiring → systemic cardiovascular risk opti
 
 Diabetic retinopathy adalah komplikasi neurovaskular diabetes yang berkembang dari microaneurysms dan hemorrhages menuju capillary ischemia, venous beading, IRMA, dan akhirnya neovascularization pada PDR. Severe NPDR dikenali dengan 4-2-1 rule. DME dapat terjadi pada tahap apa pun dan CI-DME dengan penurunan visus umumnya ditangani dengan anti-VEGF. PDR dapat diterapi dengan PRP dan/atau anti-VEGF; vitreous hemorrhage dan tractional retinal detachment dapat memerlukan vitrectomy. Hypertensive retinopathy lebih menonjolkan arteriolar narrowing, AV nicking, copper/silver wiring, flame hemorrhages, CWS, exudates, dan pada penyakit sangat berat optic-disc edema. Severe hypertensive fundus findings adalah marker systemic target-organ injury dan dapat menandakan hypertensive emergency.
 
+## High-Yield Core: Retina Adalah “Jendela” Mikrovaskular {highyield}
+
+- Retinopati diabetik merupakan komplikasi neurovaskular diabetes. Hiperglikemia kronik menyebabkan kerusakan kapiler retina, breakdown blood-retinal barrier, leakage, capillary nonperfusion, ischemia, dan akhirnya neovascularization.
+
+Retinopati hipertensi mencerminkan respons pembuluh retina terhadap tekanan darah tinggi: vasokonstriksi arteriolar, perubahan sklerotik kronik, breakdown autoregulation pada hipertensi berat, ischemia, hemorrhage, exudation, dan pada keadaan berat optic-disc swelling.
+
+- Pearl: kedua kondisi dapat coexist. Pada pasien diabetes + hipertensi, jangan memaksa semua lesi fundus masuk satu diagnosis.
+
 ## Flashcard {kartu}
 
-- [Keith-Wagener-Barker Classification] Apa yang dimaksud dengan Grade I pada Keith-Wagener-Barker Classification (Retinopati (Diabetik, Hipertensi))? :: Mild generalized arteriolar narrowing
-- [Keith-Wagener-Barker Classification] Apa yang dimaksud dengan Grade II pada Keith-Wagener-Barker Classification (Retinopati (Diabetik, Hipertensi))? :: Lebih jelas + AV nicking
-- [Keith-Wagener-Barker Classification] Apa yang dimaksud dengan Grade III pada Keith-Wagener-Barker Classification (Retinopati (Diabetik, Hipertensi))? :: Hemorrhages, exudates, cotton-wool spots
-- [Keith-Wagener-Barker Classification] Apa yang dimaksud dengan Grade IV pada Keith-Wagener-Barker Classification (Retinopati (Diabetik, Hipertensi))? :: Grade III + optic-disc swelling.
-- [Keith-Wagener-Barker Classification] Apa yang dimaksud dengan Pearl modern pada Keith-Wagener-Barker Classification (Retinopati (Diabetik, Hipertensi))? :: Grading klasik berguna untuk ujian, tetapi assessment klinis kini lebih menekankan severity retinal findings dan bukti hypertension-mediated organ damage.
-- [Diabetic vs Hypertensive Retinopathy] Apa yang dimaksud dengan Overlap pada Diabetic vs Hypertensive Retinopathy? :: Hard exudates, hemorrhages, CWS dapat ditemukan pada keduanya.
-- [Retinopati (Diabetik, Hipertensi)] Apa yang perlu diketahui tentang Pearl pada Retinopati (Diabetik, Hipertensi)? :: Kedua kondisi dapat coexist. Pada pasien diabetes + hipertensi, jangan memaksa semua lesi fundus masuk satu diagnosis
-- [Patogenesis Retinopati Diabetik] Sebutkan mekanisme utama pada Patogenesis Retinopati Diabetik. :: • Chronic hyperglycemia
-  • Oxidative stress dan advanced glycation end products
-  • Pericyte loss
-  • Basement-membrane thickening
-  • Endothelial dysfunction
-  • Capillary closure/nonperfusion
-  • Increased vascular permeability
-  • VEGF upregulation sebagai respons terhadap ischemia
-- [Patogenesis Retinopati Diabetik] Sebutkan hal-hal penting tentang Hasil akhirnya adalah dua proses besar pada Patogenesis Retinopati Diabetik. :: • Leakage → edema/exudates
-  • Ischemia → VEGF → neovascularization
-- [Dot-Blot vs Flame-Shaped Hemorrhage] Sebutkan hal-hal penting tentang Dot-blot hemorrhage pada Dot-Blot vs Flame-Shaped Hemorrhage (Retinopati (Diabetik, Hipertensi)). :: • Berasal dari lapisan retina yang lebih dalam
-  • Tampak bulat/bercak
-  • Sangat umum pada diabetic retinopathy
-- [4-2-1 Rule: Wajib Hafal] Sebutkan hal-hal penting tentang Severe NPDR bila terdapat salah satu pada 4-2-1 Rule: Wajib Hafal. :: • 4: intraretinal hemorrhages/microaneurysms berat pada keempat kuadran
-  • 2: definite venous beading pada ≥2 kuadran
-  • 1: prominent IRMA pada ≥1 kuadran
-- [Proliferative Diabetic Retinopathy (PDR)] Sebutkan hal-hal penting tentang PDR ditandai neovascularization pada Proliferative Diabetic Retinopathy. :: • NVD = neovascularization of the disc
-  • NVE = neovascularization elsewhere
-- [Screening: Type 1 Diabetes] Sebutkan hal-hal penting tentang Menurut ADA Standards of Care 2026 pada Screening: Type 1 Diabetes. :: • Orang dewasa dengan type 1 diabetes → initial dilated comprehensive eye examination sekitar 5 tahun setelah onset diabetes
-  • Bila DR ada → follow-up setidaknya tahunan atau lebih sering sesuai severity
-- [Treatment Overview Diabetic Retinopathy] Sebutkan hal-hal penting tentang Tiga pilar ocular treatment pada Treatment Overview Diabetic Retinopathy. :: • Intravitreal anti-VEGF
-  • Retinal laser photocoagulation
-  • Vitreoretinal surgery
-- [Panretinal Photocoagulation (PRP)] Sebutkan indikasi utama pada Panretinal Photocoagulation (Retinopati (Diabetik, Hipertensi)). :: • PDR, terutama high-risk PDR
-  • Severe NPDR tertentu dengan risiko tinggi/problema follow-up
-- [Anti-VEGF vs PRP pada PDR] Sebutkan hal-hal penting tentang Keuntungan anti-VEGF pada Anti-VEGF vs PRP pada PDR (Retinopati (Diabetik, Hipertensi)). :: • Regression of neovascularization
-  • Dapat membantu DME bersamaan
-  • Lebih sedikit visual-field loss dibanding PRP
-- [Keith-Wagener-Barker Classification] Sebutkan klasifikasi klasik pada Keith-Wagener-Barker Classification (Retinopati (Diabetik, Hipertensi)). :: • Grade I: mild generalized arteriolar narrowing
-  • Grade II: lebih jelas + AV nicking
-  • Grade III: hemorrhages, exudates, cotton-wool spots
-  • Grade IV: Grade III + optic-disc swelling
-- [Diabetic vs Hypertensive Retinopathy] Sebutkan hal-hal penting tentang Lebih menunjang diabetic retinopathy pada Diabetic vs Hypertensive Retinopathy. :: • Microaneurysms
-  • Dot-blot hemorrhages
-  • Venous beading
-  • IRMA
-  • Neovascularization
-  • DME
-- [Diabetic vs Hypertensive Retinopathy] Sebutkan hal-hal penting tentang Lebih menunjang hypertensive retinopathy pada Diabetic vs Hypertensive Retinopathy. :: • Generalized/focal arteriolar narrowing
-  • AV nicking
-  • Copper/silver wiring
-  • Flame hemorrhages
-  • CWS
-  • Macular star
-  • Optic-disc edema pada severe disease
-- [Microaneurysm: Lesi Paling Awal yang Klasik] Apa jebakan yang sering muncul pada soal tentang Microaneurysm: Lesi Paling Awal yang Klasik? :: Microaneurysm ≠ neovascularization. Microaneurysm adalah lesi intraretinal kecil; neovascularization adalah pembuluh baru abnormal pada PDR.
-- [Venous Beading dan IRMA] Apa poin high-yield (pearl) tentang Venous Beading dan IRMA? :: Venous beading + IRMA → pikirkan severe NPDR; IRMA tetap intraretinal; neovascularization tumbuh melewati internal limiting membrane ke permukaan retina/vitreous interface.
-- [4-2-1 Rule: Wajib Hafal] Bagaimana cara mengingat 4-2-1 Rule: Wajib Hafal? :: “4 hemorrhage — 2 venous beading — 1 IRMA.”
-- [Proliferative Diabetic Retinopathy (PDR)] Apa poin high-yield (pearl) tentang Proliferative Diabetic Retinopathy? :: Istilah “proliferative” merujuk pada proliferasi pembuluh baru, bukan sekadar jumlah hemorrhage yang banyak.
-- [CI-DME dengan Visus Masih Baik] Apa jebakan yang sering muncul pada soal tentang CI-DME dengan Visus Masih Baik? :: “ada edema pada OCT” tidak selalu berarti “langsung suntik semua pasien.”
+- [Diabetik] Apa tanda retinopati diabetik nonproliferatif tahap paling awal? :: Mikroaneurisma.
+- [Diabetik] Apa yang menandai retinopati diabetik jenis proliferatif? :: Neovaskularisasi.
+- [Diabetik] Apa penyebab tersering visus turun pada retinopati diabetik? :: Edema makula.
+- [Diabetik] Sebutkan komplikasi berat dari retinopati diabetik tipe proliferatif. :: Perdarahan vitreus dan ablasio retina traksional.
+- [Diabetik] Kapan pasien diabetes tipe 2 mulai skrining retina? :: Sejak saat terdiagnosis.
+- [Diabetik] Apa terapi utama pada retinopati proliferatif yang aktif? :: Fotokoagulasi panretinal atau anti-VEGF.
+- [Hipertensif] Apa arti tanda silang arteriovenosa (AV nicking) itu? :: Perubahan sklerotik akibat hipertensi kronik.
+- [Hipertensif] Apa arti edema diskus pada pasien dengan hipertensi? :: Hipertensi maligna; kegawatan.
+- [Hipertensif] Apa prinsip utama pencegahan progresi kedua jenis retinopati? :: Kontrol gula darah, tekanan darah, lipid.

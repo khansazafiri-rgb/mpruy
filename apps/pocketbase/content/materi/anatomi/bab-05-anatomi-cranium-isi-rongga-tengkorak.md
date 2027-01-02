@@ -27,11 +27,19 @@ Neurocranium dibagi menjadi calvaria (atap dan sisi atas) serta basis cranii (da
 
 Tampak superior memperlihatkan sutura coronalis, sagittalis, dan lambdoidea. Bregma ialah titik pertemuan coronalis-sagittalis; lambda ialah pertemuan sagittalis-lambdoidea. Pada neonatus, fonticulus anterior berada di sekitar bregma dan fonticulus posterior di sekitar lambda; keduanya menutup seiring pertumbuhan dengan waktu yang bervariasi. Tampak posterior memperlihatkan os occipitale, protuberantia occipitalis externa (inion), linea nuchae superior/inferior, dan sutura lambdoidea.
 
+![Tengkorak bayi dari atas: fontanel anterior (frontal) dan posterior (oksipital).](https://upload.wikimedia.org/wikipedia/commons/b/b3/Gray197.png "Gray197, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![Tengkorak bayi dari samping: fontanel sphenoidal dan mastoid.](https://upload.wikimedia.org/wikipedia/commons/a/a0/Gray198.png "Gray198, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
 ## Tulang kunci dan basis cranii eksternal
 
 Os sphenoidale menjadi tulang sentral basis cranii. Corpusnya menampung sella turcica: tuberculum sellae, fossa hypophysialis, dan dorsum sellae. Ala minor dan ala major membatasi celah dan foramen penting; processus pterygoideus turun ke fossa infratemporalis. Os ethmoidale memiliki lamina cribrosa, crista galli, dan lamina perpendicularis; serabut n. olfactorius melewati foramina cribrosa.
 
 Os temporale terdiri dari bagian squamosa, tympanica, dan petrosa/mastoidea. Bagian petrosa menampung struktur telinga dalam dan membentuk bagian dasar fossa cranii media dan posterior. Os occipitale memiliki foramen magnum, condyli occipitales yang bersendi dengan atlas, clivus di permukaan dalam, serta canalis hypoglossi. Dari bawah, palatum durum bagian anterior dibentuk processus palatinus maxillae dan bagian posterior oleh lamina horizontalis ossis palatini; di belakangnya terlihat prosesus pterygoidei, foramen ovale/spinosum, canalis caroticus, foramen jugulare, dan foramen magnum.
+
+![Os sphenoidale: tampak superior dan posterior.](https://upload.wikimedia.org/wikipedia/commons/6/6c/709_Sphenoid_Bone.jpg "709 Sphenoid Bone, OpenStax College, via Wikimedia Commons, CC BY 3.0")
+
+![Os ethmoidale: crista galli, lamina cribrosa, dan konka.](https://upload.wikimedia.org/wikipedia/commons/1/12/710_Ethmoid_Bone.jpg "710 Ethmoid Bone, OpenStax College, via Wikimedia Commons, CC BY 3.0")
 
 ## Cavitas cranii dan tiga fossa
 
@@ -59,6 +67,10 @@ IX glossopharyngeus membawa pengecapan/sensasi sepertiga posterior lidah, motor 
 
 ![Posisi akar dua belas pasang saraf kranial pada dasar otak.](https://lh3.googleusercontent.com/d/1uSrQse2om8jEwLc86aq6v8lCh3m_iGbw "OpenStax A&P 2e, Gbr. 13.23 (CC BY 4.0)")
 
+```visual
+{"jenis":"pasangan","judul":"Saraf kranial dan fungsi utamanya","pasangan":[{"a":"I olfaktorius","b":"Penghidu"},{"a":"III okulomotor","b":"Sebagian besar gerak bola mata dan konstriksi pupil"},{"a":"V trigeminus","b":"Sensasi wajah dan mengunyah"},{"a":"VII fasialis","b":"Ekspresi wajah"},{"a":"X vagus","b":"Parasimpatis toraks dan abdomen"},{"a":"XII hipoglosus","b":"Gerak lidah"}]}
+```
+
 ## Meninges dan ruang antar lapisan
 
 Dura mater cranialis memiliki lapisan periosteal yang melekat pada tulang serta lapisan meningeal yang lebih dalam. Keduanya terpisah pada lokasi tertentu untuk membentuk sinus vena dural. Lipatan lapisan meningeal membentuk falx cerebri di antara hemisfer cerebri, tentorium cerebelli di antara cerebrum dan cerebellum, falx cerebelli di antara hemisfer cerebelli, dan diaphragma sellae di atas fossa hypophysialis. Arachnoid mater adalah selaput tipis di bawah dura; pia mater mengikuti permukaan otak hingga sulci.
@@ -70,6 +82,12 @@ Ruang subarachnoid adalah ruang nyata berisi CSS, arteri, vena, dan trabekula ar
 
 ![Dura, arachnoid, pia, dan hubungan dengan sinus sagittalis superior.](https://lh3.googleusercontent.com/d/1gIX1jkVUMYdGtNrC_FKytq1UdYqKWTBb "OpenStax A&P 2e, Gbr. 13.17 (CC BY 4.0)")
 
+![Lapisan dari kulit kepala sampai otak: SCALP, tulang, dura, arachnoid, pia.](https://upload.wikimedia.org/wikipedia/commons/e/ef/Gray1196.png "Gray1196, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
+
+![CT hematoma epidural: bentuk bikonveks (panah).](https://upload.wikimedia.org/wikipedia/commons/f/f9/EpiduralHematoma.jpg "EpiduralHematoma, James Heilman, MD, via Wikimedia Commons, CC BY-SA 4.0")
+
+![CT hematoma subdural: bentuk bulan sabit mengikuti permukaan otak (panah).](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Trauma_subdural_arrow.jpg/960px-Trauma_subdural_arrow.jpg "Trauma subdural arrow, Glitzy queen00 at English Wikipedia, via Wikimedia Commons, Public domain")
+
 ## Sinus vena dural dan drainase
 
 Sinus sagittalis superior berjalan di tepi atas falx cerebri dan menerima vena-vena corticalis serta granulationes arachnoideae. Sinus sagittalis inferior di tepi bawah falx bergabung dengan v. cerebri magna untuk membentuk sinus rectus. Aliran menuju confluens sinuum, kemudian ke sinus transversus, sinus sigmoideus, dan v. jugularis interna. Pola aliran kanan-kiri dapat asimetris.
@@ -79,6 +97,8 @@ Sinus cavernosus berada di kedua sisi sella turcica. A. carotis interna dan n. a
 Vena emissaria menghubungkan vena ekstrakranial dan sinus dural melalui tulang; vena diploicae berada dalam diploe calvaria. Sinus dural tidak sama dengan sinus paranasal: yang pertama adalah saluran vena dalam dura, yang kedua adalah rongga berisi udara di tulang wajah.
 
 ![Aliran sinus vena dural menuju vena jugularis interna.](https://lh3.googleusercontent.com/d/1xWJcwygIIdDD8LHzU4OmPCm4HR5ze_oR "OpenStax A&P 2e, Gbr. 13.16 (CC BY 4.0)")
+
+![Potongan sinus cavernosus: VI di dalam sinus, III, IV, V1, V2 di dinding lateral.](https://upload.wikimedia.org/wikipedia/commons/b/bf/Gray571.png "Gray571, Henry Vandyke Carter, via Wikimedia Commons, Public domain")
 
 ## Suplai arteri intracranial dan hubungan meningeal
 
@@ -96,6 +116,43 @@ Ventrikel lateral kanan-kiri berhubungan dengan ventrikel III melalui foramina i
 
 ![Ventrikel dan jalur sirkulasi cairan serebrospinal.](https://lh3.googleusercontent.com/d/1j1Ckw36uxvIceuwYnXkDuHQnkJzwpy7a "OpenStax A&P 2e, Gbr. 13.18 (CC BY 4.0)")
 
+```visual
+{"jenis":"alur","judul":"Aliran cairan serebrospinal","langkah":[{"t":"Ventrikel lateral","d":"Pleksus koroid","nada":"info"},{"t":"Foramen Monro ke ventrikel III","nada":"info"},{"t":"Akuaduktus serebri ke ventrikel IV","nada":"info"},{"t":"Foramen Luschka dan Magendie ke ruang subaraknoid","nada":"warn"},{"t":"Diserap granulasi araknoid ke sinus dura","nada":"good"}]}
+```
+
+## Penanda Kecil yang Sering Muncul di Soal
+
+### Permukaan dalam tengkorak
+
+- **Sulci arteriosi**: alur bekas percabangan a. meningea media.
+- **Foveolae granulares**: lekukan akibat tekanan granulationes arachnoidales.
+- **Protuberantia occipitalis interna**: tonjolan di bagian dalam os occipitale, dekat pertemuan sinus (confluens sinuum).
+- **Clivus**: permukaan miring dari sphenoid dan occipital, di depan pons dan medulla oblongata.
+- **Cavum trigeminale**: kantong dura di apeks pars petrosa, tempat ganglion trigeminale.
+
+### Titik dan lubang tambahan
+
+- **Asterion**: pertemuan parietal, occipital, dan bagian mastoid temporal (sutura lambdoidea, parietomastoidea, occipitomastoidea). Sutura coronalis tidak ikut.
+- **Foramen caecum**: di antara frontale dan ethmoidale; dapat dilalui vena emisaria dari rongga hidung ke sinus sagittalis superior.
+- **Foramina emissaria**: lubang kecil yang sangat bervariasi, tempat vena menghubungkan vena kulit kepala dengan sinus dura. Lewat jalur ini infeksi kulit kepala bisa masuk ke dalam.
+- **Foramen spinosum**: a. meningea media dan cabang meningeal V3 (**nervus spinosus**).
+- **N. petrosus minor** (parasimpatis menuju ganglion oticum) dapat keluar lewat foramen ovale.
+
+### Ruang dan aliran
+
+- **Incisura tentorii**: celah tentorium yang dilalui batang otak (mesencephalon).
+- **Cisterna magna (cerebellomedullaris)**: ruang subarachnoid lebar antara cerebellum dan medulla.
+- **Sinus petrosus superior**: dari sinus cavernosus ke sinus transversus. **Sinus petrosus inferior**: ke bulbus v. jugularis interna.
+
+> [!klinis] Aneurisma dan n. oculomotorius
+> Serabut parasimpatis berjalan di **permukaan luar** n. III. Aneurisma a. communicans posterior yang menekan saraf ini membuat **pupil melebar** disertai ptosis dan diplopia.
+
+> [!info] Sumber nyeri kepala
+> Jaringan otak sendiri tidak merasakan nyeri. Yang peka adalah **dura mater**, pembuluh besar di dasar otak, dan vena yang menuju sinus. Tarikan pada struktur ini menimbulkan nyeri kepala.
+
+> [!klinis] Sindrom foramen jugulare
+> Yang terganggu IX, X, dan XI. **XII tidak**, karena keluar lewat canalis hypoglossi.
+
 ## Ringkasan integratif untuk belajar {highyield}
 
 - Neurocranium = 8 tulang; viscerocranium = 14 tulang. Calvaria ialah atap/sisi atas, basis cranii ialah dasar.
@@ -108,17 +165,29 @@ Ventrikel lateral kanan-kiri berhubungan dengan ventrikel III melalui foramina i
 
 ## Flashcard {kartu}
 
-- [Cavitas cranii dan tiga fossa] Jelaskan Batas antarfossa membantu orientasi dalam konteks Cavitas cranii dan tiga fossa. :: Tepi posterior ala minor sphenoid memisahkan anterior dari media; tepi superior pars petrosa temporal dan dorsum sellae memisahkan media dari posterior. Saat melihat gambar, cari sella di tengah, foramen magnum di posterior, dan lamina cribrosa di anterior sebelum menghafal lubang lain.
-- [Anatomi Cranium & Isi Rongga Tengkorak] Apa urutan lapisan pada Anatomi Cranium & Isi Rongga Tengkorak? :: Tulang → dura → arachnoid → ruang subarachnoid → pia → otak
-- [Anatomi Cranium & Isi Rongga Tengkorak] Apa jalur CSS pada Anatomi Cranium & Isi Rongga Tengkorak? :: Lateral → III → IV → subarachnoid → resorpsi; tanda panah Monro dan aqueductus harus tepat
-- [Meninges dan ruang antar lapisan] Bagaimana cara mengingat Meninges dan ruang antar lapisan? :: Kulit kepala dapat diingat sebagai SCALP: Skin, dense Connective tissue, Aponeurosis, Loose connective tissue, Pericranium. Lapisan jaringan ikat longgar memungkinkan pergeseran kulit kepala dan menjadi jalur penyebaran cairan atau infeksi.
-- Jelaskan peta besar cranium (Anatomi Cranium & Isi Rongga Tengkorak). :: Cranium melindungi encephalon, memberi rangka wajah, dan membentuk orbit, rongga hidung, serta rongga mulut bagian atas.
-- Jelaskan cranium tampak anterior, lateral, superior, dan posterior. :: Tampak anterior: os frontale membentuk dahi dan margo supraorbitalis; glabella berada di antara arcus superciliares.
-- Jelaskan tulang kunci dan basis cranii eksternal. :: Os sphenoidale menjadi tulang sentral basis cranii.
-- Jelaskan cavitas cranii dan tiga fossa (Anatomi Cranium & Isi Rongga Tengkorak). :: Fossa cranii anterior paling dangkal; dasar utamanya os frontale, ethmoidale, dan ala minor sphenoidale.
-- Jelaskan foramen dan fissura: isi yang harus dikenali. :: Fossa anterior: foramina lamina cribrosa dilalui filamen n. olfactorius (I); canalis opticus di perbatasan anterior-media dilalui n. opticus (II) dan a. ophthalmica.
-- Jelaskan dua belas pasang saraf kranial: fungsi dan jalur keluar. :: I olfactorius—penciuman; II opticus—penglihatan.
-- Jelaskan meninges dan ruang antar lapisan (Anatomi Cranium & Isi Rongga Tengkorak). :: Dura mater cranialis memiliki lapisan periosteal yang melekat pada tulang serta lapisan meningeal yang lebih dalam.
-- Jelaskan sinus vena dural dan drainase (Anatomi Cranium & Isi Rongga Tengkorak). :: Sinus sagittalis superior berjalan di tepi atas falx cerebri dan menerima vena-vena corticalis serta granulationes arachnoideae.
-- Jelaskan suplai arteri intracranial dan hubungan meningeal. :: Aliran ke otak berasal dari pasangan a. carotis interna dan aa. vertebrales.
-- Jelaskan ventrikel dan sirkulasi cairan serebrospinal (Anatomi Cranium & Isi Rongga Tengkorak). :: Ventrikel lateral kanan-kiri berhubungan dengan ventrikel III melalui foramina interventricularia (Monro). Ventrikel III berhubungan dengan ventrikel IV melalui aqueductus cerebri di mesencephalon.
+- [Tulang dan penanda] Neurocranium terdiri dari tulang apa saja? :: Frontale, occipitale, sphenoidale, ethmoidale, 2 parietale, 2 temporale.
+- [Tulang dan penanda] Tulang apa yang menjadi kunci basis cranii? :: Os sphenoidale.
+- [Tulang dan penanda] Apa beda titik bregma dan lambda? :: Bregma: pertemuan sutura coronalis-sagittalis. Lambda: sagittalis-lambdoidea.
+- [Tulang dan penanda] Tulang apa saja yang membentuk titik pterion? :: Frontale, parietale, sphenoid (ala major), temporale.
+- [Tulang dan penanda] Tulang apa saja yang bertemu di asterion? :: Parietale, occipitale, temporale (mastoid).
+- [Tulang dan penanda] Organ apa yang ditampung oleh sella turcica? :: Hipofisis.
+- [Tulang dan penanda] Batas posterior fossa cranii anterior? :: Ala minor os sphenoidale.
+- [Tulang dan penanda] Bagian otak apa yang mengisi fossa cranii posterior? :: Cerebellum, pons, medulla oblongata.
+- [Foramen] Apa saja yang melewati fissura orbitalis superior? :: III, IV, V1, VI, dan v. ophthalmica superior.
+- [Foramen] Struktur apa yang melewati foramen spinosum? :: A. meningea media dan nervus spinosus.
+- [Foramen] VII dan VIII masuk pars petrosa lewat mana? :: Meatus acusticus internus.
+- [Foramen] Saraf yang tidak terganggu pada sindrom foramen jugulare? :: XII (lewat canalis hypoglossi).
+- [Foramen] A. carotis interna masuk tengkorak lewat mana? :: Canalis caroticus.
+- [Foramen] Apa saja yang melewati foramen magnum tengkorak? :: Medulla oblongata, a. vertebralis, akar spinal XI, meninges.
+- [Meninges dan perdarahan] Urutan lapisan dari tulang ke otak? :: Dura, arachnoid, ruang subarachnoid, pia.
+- [Meninges dan perdarahan] Apa dua lapisan penyusun dura mater otak? :: Periosteal dan meningeal.
+- [Meninges dan perdarahan] Hematoma epidural: pembuluh dan bentuk CT? :: A. meningea media; bikonveks.
+- [Meninges dan perdarahan] Hematoma subdural: pembuluh dan bentuk CT? :: Bridging veins; bulan sabit.
+- [Meninges dan perdarahan] Lipatan dura yang memisahkan cerebellum dari lobus occipitalis? :: Tentorium cerebelli.
+- [Sinus dan CSS] Aliran sinus sagittalis superior sampai jugularis? :: Confluens, transversus, sigmoideus, v. jugularis interna.
+- [Sinus dan CSS] Sinus sagittalis inferior bermuara ke mana? :: Sinus rectus.
+- [Sinus dan CSS] Saraf di dalam sinus cavernosus? :: N. abducens (bersama a. carotis interna).
+- [Sinus dan CSS] Bagaimana urutan aliran cairan serebrospinal di otak? :: Ventrikel lateral, Monro, ventrikel III, aqueductus, ventrikel IV, Magendie/Luschka, subarachnoid.
+- [Sinus dan CSS] Tempat produksi dan reabsorpsi CSS? :: Produksi: plexus choroideus. Reabsorpsi: granulationes arachnoidales.
+- [Saraf dan klinis] Pupil melebar pada aneurisma a. communicans posterior, kenapa? :: Serabut parasimpatis di permukaan n. III tertekan.
+- [Saraf dan klinis] Struktur intrakranial yang peka nyeri? :: Dura mater dan pembuluh besar; jaringan otak tidak.

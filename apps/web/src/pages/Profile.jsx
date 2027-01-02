@@ -13,6 +13,7 @@ import { fmtDate } from '@/lib/time';
 import PageHead from '@/components/PageHead';
 import { openTutorialChooser } from '@/features/onboarding/state';
 import { isApp } from '@/lib/native';
+import { ownSubjects } from '@/features/app/faculties';
 import { tutorialStatus } from '@/lib/tutorial';
 
 const TUT_LABEL = { done: 'Selesai', skipped: 'Dilewati', '': 'Belum dicoba' };
@@ -54,6 +55,7 @@ function ProfileForm() {
   const [errors, setErrors] = useState({});
   const [f, setF] = useState({ name: me.name, whatsapp: me.whatsapp ? `0${me.whatsapp.replace(/^62/, '')}` : '', semester: me.semester || '', leaderboardAnonymous: me.leaderboardAnonymous });
   const [subjects, setSubjects] = useState([]);
+  const [everyFaculty, setEveryFaculty] = useState(false);
   const [picked, setPicked] = useState(new Set(me.studyingSubjects || []));
   const [msg, setMsg] = useState('');
   const [error, setError] = useState('');
@@ -105,7 +107,7 @@ function ProfileForm() {
       <div>
         <p className="label">Mata kuliah yang sedang dipelajari</p>
         <div className="selection-summary mb-3" role="status">{picked.size} mata kuliah dipilih</div><div className="grid gap-3 sm:grid-cols-2">
-          {subjects.map((s) => {
+          {(everyFaculty ? subjects : subjects.filter((x) => picked.has(x.id) || ownSubjects(me, subjects).includes(x))).map((s) => {
             const on = picked.has(s.id);
             return (
               <button key={s.id} type="button" onClick={() => toggle(s.id)} aria-pressed={on} className="subject-picker">
@@ -116,6 +118,9 @@ function ProfileForm() {
             );
           })}
         </div>
+        {ownSubjects(me, subjects).length < subjects.length && (
+          <button type="button" className="btn-secondary btn-sm mt-3" onClick={() => setEveryFaculty(!everyFaculty)}>{everyFaculty ? 'Hanya fakultasku' : 'Tampilkan mata kuliah fakultas lain'}</button>
+        )}
       </div>
       <Alert kind="success">{msg}</Alert>
       <Alert>{error}</Alert>

@@ -293,16 +293,6 @@ Namun sebelum DEC, penting mempertimbangkan paparan terhadap onchocerciasis atau
 
 Elephantiasis kronik → fokus morbidity management, bukan mengandalkan DEC untuk membalikkan kerusakan.
 
-## DEC — Poin High-Yield {highyield}
-
-DEC:
-
-- microfilaricidal,
-- juga memiliki aktivitas terhadap adult filaria,
-- digunakan untuk W. bancrofti, B. malayi, dan B. timori.
-- Efek samping seperti demam, headache, mialgia, atau reaksi inflamasi dapat terjadi saat mikrofilaria mati.
-- DEC tidak boleh dipakai sembarangan jika ada kemungkinan onchocerciasis atau high-level Loa loa microfilaremia karena risiko reaksi serius.
-
 ## Lymphedema Management
 
 Manajemen morbiditas merupakan bagian utama tata laksana:
@@ -391,6 +381,33 @@ Nematoda usus:
 > [!highyield] Exam pearl
 > “microfilaria dalam darah” langsung pindahkan differential ke filaria, bukan Ascaris/Trichuris/hookworm.
 
+## Tambahan: Program di Indonesia
+
+- Indonesia memiliki tiga spesies filaria limfatik: **W. bancrofti, B. malayi, B. timori** (B. timori terutama di Nusa Tenggara Timur).
+- Eliminasi memakai **pemberian obat pencegahan massal** setahun sekali, umumnya **DEC + albendazol** (sebagian daerah ditambah ivermektin), minimal 5 tahun.
+- Limfedema kronis dirawat: **cuci dan rawat kulit**, latihan anggota gerak, elevasi, dan atasi infeksi sekunder.
+
+```visual
+{"jenis":"banding","judul":"Mikrofilaria yang penting","panel":[{"judul":"W. bancrofti","nilai":["Ada","Tidak ada"],"nada":"info"},{"judul":"Brugia malayi","nilai":["Ada","Dua inti terpisah"],"nada":"warn"}],"baris":["Selubung","Inti di ujung ekor"]}
+```
+
+```visual
+{"jenis":"alur","judul":"Filariasis limfatik","langkah":[{"t":"Nyamuk memasukkan larva L3","d":"Stadium infektif","nada":"info"},{"t":"Cacing dewasa hidup di saluran limfe","nada":"warn"},{"t":"Mikrofilaria di darah, sering malam hari","d":"Stadium diagnostik","nada":"info"},{"t":"Limfedema, hidrokel, elefantiasis","d":"Kronik","nada":"bad"}]}
+```
+
+> [!highyield] Waktu ambil darah
+> - Untuk mikrofilaria periodik nokturna ambil darah pada malam hari
+
+## DEC — Poin High-Yield {highyield}
+
+DEC:
+
+- microfilaricidal,
+- juga memiliki aktivitas terhadap adult filaria,
+- digunakan untuk W. bancrofti, B. malayi, dan B. timori.
+- Efek samping seperti demam, headache, mialgia, atau reaksi inflamasi dapat terjadi saat mikrofilaria mati.
+- DEC tidak boleh dipakai sembarangan jika ada kemungkinan onchocerciasis atau high-level Loa loa microfilaremia karena risiko reaksi serius.
+
 ## High-Yield Exam Pearls — Filariasis Limfatik {highyield}
 
 1. Penyebab utama LF = W. bancrofti, B. malayi, B. timori.
@@ -423,72 +440,19 @@ Nematoda usus:
 
 ## Flashcard {kartu}
 
-- [Perbandingan Praktikum Mikrofilaria] Pada Perbandingan Praktikum Mikrofilaria, apa pola tercepatnya? :: EMPTY TIP = Wuchereria.
-- [Hydrocele & Genital Disease] Pada Hydrocele & Genital Disease, apa mekanismenya? :: Obstruksi/dysfunction limfatik skrotal → akumulasi cairan pada tunica vaginalis → pembesaran skrotum.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan Kasus A pada Pattern Recognition Praktikum? :: Microfilaria sheathed, tail tip tanpa nuclei → W. bancrofti.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan Kasus B pada Pattern Recognition Praktikum? :: Microfilaria sheathed, lebih pendek, dua terminal nuclei terpisah → B. malayi.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan Kasus C pada Pattern Recognition Praktikum? :: Microfilaria panjang dari pasien Indonesia timur, cephalic space panjang, banyak nuclei menuju tail → B. timori.
-- [Pattern Recognition Praktikum] Apa yang dimaksud dengan Kasus D pada Pattern Recognition Praktikum? :: Elephantiasis + hydrocele + microfilaria nokturnal → bancroftian filariasis sangat mungkin.
-- [Nematoda Jaringan (Filaria)] Apa yang dimaksud dengan Penyebab utama LF pada Nematoda Jaringan (Filaria)? :: W. bancrofti, B. malayi, B. timori
-- [Nematoda Jaringan (Filaria)] Apa yang dimaksud dengan Vektor pada Nematoda Jaringan (Filaria)? :: Mosquito
-- [Nematoda Jaringan (Filaria)] Apa yang dimaksud dengan TPE pada Nematoda Jaringan (Filaria)? :: Pulmonary symptoms + marked eosinophilia
-- [Nematoda Jaringan (Filaria)] Apa yang dimaksud dengan DEC pada Nematoda Jaringan (Filaria)? :: Drug of choice untuk individual LF pada pasien yang sesuai
-- [Nematoda Jaringan (Filaria)] Apa yang dimaksud dengan WUCHERERIA pada Nematoda Jaringan (Filaria)? :: Mosquito → L3 → adult di limfe → microfilaria di darah; tail tip kosong dari nuclei; hydrocele khas
-- [Nematoda Jaringan (Filaria)] Apa yang dimaksud dengan BRUGIA MALAYI pada Nematoda Jaringan (Filaria)? :: Asia Tenggara; dua terminal nuclei; lymphedema distal
-- [Nematoda Jaringan (Filaria)] Apa yang dimaksud dengan BRUGIA TIMORI pada Nematoda Jaringan (Filaria)? :: Indonesia timur/Lesser Sunda; microfilaria lebih panjang
-- [Nematoda Jaringan (Filaria)] Apa jawaban atau kesimpulan untuk petunjuk berikut: Semua dapat menyebabkan lymphatic dysfunction pada Nematoda Jaringan (Filaria)? :: Lymphedema/elephantiasis. Diagnosis klasik = blood smear sesuai periodicity. Terapi individu utama = DEC pada pasien yang sesuai; chronic lymphedema memerlukan morbidity management
-- [Nocturnal Periodicity] Sebutkan konsekuensi diagnostik pada Nocturnal Periodicity (Nematoda Jaringan (Filaria)). :: • Pengambilan darah sebaiknya disesuaikan dengan periodicity lokal
-  • Pada strain nokturnal, blood smear malam meningkatkan sensitivitas
-- [Wuchereria bancrofti — Morfologi Mikrofilaria] Sebutkan ciri high-yield pada Wuchereria bancrofti — Morfologi Mikrofilaria. :: • Sheathed
-  • Panjang kira-kira 240–300 µm pada blood smear
-  • Tubuh melengkung lembut
-  • Nuclear column relatif longgar
-  • Nuklei TIDAK mencapai ujung ekor
-  • Ujung ekor meruncing dan tampak kosong dari nuklei
-- [Brugia malayi — Morfologi Mikrofilaria] Sebutkan ciri high-yield pada Brugia malayi — Morfologi Mikrofilaria. :: • Sheathed
-  • Lebih pendek, sekitar 175–230 µm pada stained blood smear
-  • Ekor meruncing
-  • Terdapat gap jelas antara subterminal nucleus dan terminal nucleus
-  • Secara klasik tampak dua nuclei terminal yang terpisah dari nuclear column utama
-- [Brugia timori — Morfologi Mikrofilaria] Sebutkan ciri penting pada Brugia timori — Morfologi Mikrofilaria. :: • Sheathed
-  • Lebih panjang daripada B. malayi, rata-rata sekitar 310 µm pada stained smear
-  • Cephalic space lebih panjang
-  • Sheath tidak terwarnai dengan Giemsa
-  • Lebih banyak nuclei tersusun single-file menuju bagian ekor
-- [Spektrum Klinis] Sebutkan hal-hal penting tentang Filariasis limfatik pada Spektrum Klinis (Nematoda Jaringan (Filaria)). :: • Asimtomatik/subklinis
-  • Manifestasi akut
-  • Manifestasi kronik
-  • Tropical pulmonary eosinophilia (TPE) pada sebagian pasien
-- [W. bancrofti vs Brugia — Pola Klinis] Sebutkan hal-hal penting tentang Brugian filariasis pada W. bancrofti vs Brugia — Pola Klinis (Nematoda Jaringan (Filaria)). :: • Lymphedema lebih sering mengenai ekstremitas distal
-  • Genital involvement umumnya lebih jarang
-- [Diagnosis — Mikroskopi Darah] Sebutkan pemeriksaan klasik pada Diagnosis — Mikroskopi Darah. :: • Thick blood smear → sensitivitas lebih tinggi untuk mendeteksi mikrofilaria
-  • Thin blood smear → membantu menilai morfologi spesies
-- [Lymphedema Management] Sebutkan manajemen morbiditas merupakan bagian utama tata laksana pada Lymphedema Management (Nematoda Jaringan (Filaria)). :: • Kebersihan kulit dan kaki
-  • Menjaga kulit tetap kering dan mencegah luka
-  • Exercise untuk membantu lymph flow
-  • Elevasi ekstremitas
-  • Tata laksana luka dan infeksi sekunder
-  • Alas kaki yang sesuai
-- [Filariasis di Indonesia] Sebutkan hal-hal penting tentang Spesies yang relevan pada Filariasis di Indonesia. :: • W. bancrofti
-  • B. malayi
-  • B. timori
-- [Vector Control & Prevention] Sebutkan pencegahan pada Vector Control & Prevention. :: • Mosquito bite prevention
-  • Penggunaan kelambu/repellent sesuai setting
-  • Vector control
-  • Partisipasi MDA pada daerah endemik
-  • Surveilans setelah MDA dihentikan
-- [Pembeda dengan Nematoda Usus] Sebutkan hal-hal penting tentang Filariasis limfatik pada Pembeda dengan Nematoda Usus (Nematoda Jaringan (Filaria)). :: • Ditularkan nyamuk
-  • Stadium infektif L3
-  • Cacing dewasa di jaringan/limfatik
-  • Microfilaria di darah
-- [Pembeda dengan Nematoda Usus] Sebutkan hal-hal penting tentang Nematoda usus pada Pembeda dengan Nematoda Usus (Nematoda Jaringan (Filaria)). :: • Banyak yang ditularkan telur atau larva dari tanah
-  • Cacing dewasa dominan di lumen usus
-  • Diagnosis sering dari telur/larva di feses
-- [Konsep Besar Filariasis Limfatik] Apa poin high-yield (pearl) tentang Nematoda Jaringan (Filaria)? :: Filaria limfatik = ADULT di LIMFE, MICROFILARIA di DARAH.
-- [Vektor dan Distribusi] Apa poin high-yield (pearl) tentang Vektor dan Distribusi? :: Jangan menghafal “satu nyamuk = satu filaria” untuk W. bancrofti karena vektornya sangat bergantung daerah.
-- [Wuchereria bancrofti — Morfologi Mikrofilaria] Bagaimana cara mengingat Wuchereria bancrofti — Morfologi Mikrofilaria? :: BAN-crofti = “Blank tail” → tail tip tanpa nuclei.
-- [Brugia malayi — Morfologi Mikrofilaria] Bagaimana cara mengingat Brugia malayi — Morfologi Mikrofilaria? :: MALAYI = “2 nuclei at the tail”.
-- [Pathogenesis — Mengapa Terjadi Limfedema?] Apa poin high-yield (pearl) tentang Pathogenesis — Mengapa Terjadi Limfedema? :: Beratnya penyakit kronik tidak hanya ditentukan jumlah mikrofilaria dalam darah; kerusakan limfatik dapat menetap walaupun parasit aktif sudah berkurang.
-- [Manifestasi Kronik — Lymphedema & Elephantiasis] Apa poin high-yield (pearl) tentang Manifestasi Kronik — Lymphedema & Elephantiasis? :: Obat antiparasit tidak otomatis membalikkan elephantiasis kronik yang sudah terbentuk.
-- [Hydrocele Management] Apa poin high-yield (pearl) tentang Hydrocele Management (Nematoda Jaringan (Filaria))? :: DEC mengatasi infeksi aktif, tetapi hydrocele yang established sering tidak mengecil hanya dengan antiparasit.
-- [Pembeda dengan Nematoda Usus] Apa poin high-yield (pearl) tentang Pembeda dengan Nematoda Usus? :: “microfilaria dalam darah” langsung pindahkan differential ke filaria, bukan Ascaris/Trichuris/hookworm.
+- [Siklus hidup] Apa stadium filaria yang infektif bagi manusia? :: Larva stadium tiga (L3).
+- [Siklus hidup] Di mana cacing dewasa filaria limfatik itu hidup? :: Pembuluh dan kelenjar limfe.
+- [Siklus hidup] Siapa yang menghasilkan mikrofilaria di dalam tubuh? :: Cacing betina dewasa.
+- [Siklus hidup] Di bagian nyamuk mana larva filaria berkembang? :: Otot toraks.
+- [Diagnosis] Mengapa darah filariasis diambil pada malam hari? :: Periodisitas nokturnal mikrofilaria.
+- [Diagnosis] Tes apa yang berguna untuk infeksi Wuchereria bancrofti? :: Antigen filaria dalam sirkulasi.
+- [Diagnosis] Mengapa pemeriksaan mikrofilaria bisa tetap negatif itu? :: Amikrofilaremik atau waktu pengambilan tidak tepat.
+- [Klinis] Manifestasi genital apa yang khas pada filariasis bancrofti? :: Hidrokel.
+- [Klinis] Bagaimana pola limfedema pada filariasis akibat Brugia? :: Ekstremitas bagian distal.
+- [Klinis] Apa mekanisme utama limfedema kronis pada filariasis? :: Kerusakan dan sumbatan drainase limfe.
+- [Klinis] Sebutkan gambaran khas tropical pulmonary eosinophilia tersebut. :: Batuk malam, mengi, eosinofilia tinggi.
+- [Klinis] Mengapa infeksi bakteri sekunder memperburuk limfedema itu? :: Memicu adenolimfangitis berulang.
+- [Pengendalian] Apa obat pencegahan massal filariasis di Indonesia? :: DEC ditambah albendazol.
+- [Pengendalian] Mengapa DEC berbahaya pada onkoserkiasis atau loiasis? :: Kematian mikrofilaria memicu reaksi berat.
+- [Pengendalian] Spesies filaria mana yang khas di Nusa Tenggara? :: Brugia timori.
+- [Pengendalian] Vektor apa yang terkait rawa dan tanaman air? :: Nyamuk Mansonia.

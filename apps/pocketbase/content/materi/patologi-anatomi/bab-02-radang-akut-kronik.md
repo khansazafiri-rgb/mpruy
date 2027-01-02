@@ -751,6 +751,14 @@ H. Foreign-body giant cell → nuclei tersebar tidak teratur.
 - TB dengan caseating granuloma → type of chronic granulomatous inflammation.
 - Sarcoidosis dengan noncaseating granuloma → granulomatous inflammation tanpa central caseation.
 
+```visual
+{"jenis":"alur","judul":"Perjalanan neutrofil ke jaringan","langkah":[{"t":"Marginasi","nada":"info"},{"t":"Rolling","d":"Selektin","nada":"info"},{"t":"Adhesi kuat","d":"Integrin","nada":"warn"},{"t":"Transmigrasi","nada":"warn"},{"t":"Kemotaksis lalu fagositosis","nada":"good"}]}
+```
+
+```visual
+{"jenis":"banding","judul":"Radang akut atau kronik","panel":[{"judul":"Akut","nilai":["Menit sampai hari","Neutrofil","Edema dan eksudat"],"nada":"warn"},{"judul":"Kronik","nilai":["Minggu sampai tahun","Makrofag, limfosit, sel plasma","Kerusakan bersama perbaikan"],"nada":"info"}],"baris":["Waktu","Sel utama","Ciri"]}
+```
+
 ## High-Yield Exam Pearls — Radang Akut & Kronik {highyield}
 
 1. Acute inflammation = neutrophils + edema/exudate.
@@ -799,82 +807,13 @@ H. Foreign-body giant cell → nuclei tersebar tidak teratur.
 
 ## Flashcard {kartu}
 
-- [Tanda Kardinal Inflamasi] Pada Tanda Kardinal Inflamasi, apa dasarnya (Radang Akut & Kronik)? :: Vasodilation → rubor + calor.
-- [Killing of Microbes — ROS] Apa yang dimaksud dengan NADPH oxidase pada Killing of Microbes — ROS? :: O₂ → superoxide → H₂O₂.
-- [Killing of Microbes — ROS] Jelaskan Chronic granulomatous disease (CGD) dalam konteks Killing of Microbes — ROS. :: Defect NADPH oxidase → impaired respiratory burst → recurrent infections terutama catalase-positive organisms.
-- [Morfologi Acute Inflammation] Apa yang dimaksud dengan Serous pada Morfologi Acute Inflammation? :: Cairan tipis, relatif sedikit sel; contoh blister.
-- [Morfologi Acute Inflammation] Apa yang dimaksud dengan Fibrinous pada Morfologi Acute Inflammation? :: Permeability tinggi → fibrinogen keluar → fibrin deposition; contoh fibrinous pericarditis.
-- [Morfologi Acute Inflammation] Apa yang dimaksud dengan Suppurative pada Morfologi Acute Inflammation? :: Pus kaya neutrophils + necrotic debris; abscess adalah localized collection of pus.
-- [Morfologi Acute Inflammation] Apa yang dimaksud dengan Ulcer pada Morfologi Acute Inflammation? :: Defek lokal pada permukaan epitel akibat sloughing jaringan nekrotik/inflamasi.
-- [Eosinophils] Jelaskan Granule protein penting dalam konteks Eosinophils (Radang Akut & Kronik). :: Major basic protein (MBP), yang toksik bagi parasit tetapi juga dapat merusak epitel host.
-- [TB Granuloma — Pattern Recognition] Apa yang dimaksud dengan Pattern klasik pada TB Granuloma — Pattern Recognition? :: Central caseous necrosis → epithelioid macrophages → Langhans-type giant cells → surrounding lymphocytes → fibrosis pada lesi lama.
-- [Radang Akut & Kronik] Apa yang dimaksud dengan Acute inflammation pada Radang Akut & Kronik? :: Neutrophils + edema/exudate
-- [Radang Akut & Kronik] Apa yang dimaksud dengan Chronic inflammation pada Radang Akut & Kronik? :: Macrophages/lymphocytes + tissue destruction + fibrosis
-- [Radang Akut & Kronik] Apa yang perlu diingat tentang Stasis pada Radang Akut & Kronik? :: Margination leukocytes
-- [Radang Akut & Kronik] Apa yang dimaksud dengan Selectins pada Radang Akut & Kronik? :: Rolling
-- [Radang Akut & Kronik] Apa yang dimaksud dengan Integrins pada Radang Akut & Kronik? :: Firm adhesion
-- [Radang Akut & Kronik] Apa yang dimaksud dengan C5a, LTB4, IL-8 pada Radang Akut & Kronik? :: Chemotaxis
-- [Radang Akut & Kronik] Apa yang dimaksud dengan IgG dan C3b pada Radang Akut & Kronik? :: Opsonins
-- [Radang Akut & Kronik] Apa yang perlu diingat tentang NADPH oxidase pada Radang Akut & Kronik? :: Respiratory burst
-- [Radang Akut & Kronik] Apa yang dimaksud dengan CGD pada Radang Akut & Kronik? :: Defective NADPH oxidase
-- [Radang Akut & Kronik] Apa yang dimaksud dengan LTB4 pada Radang Akut & Kronik? :: Chemotaxis
-- [Radang Akut & Kronik] Apa yang dimaksud dengan LTC4/D4/E4 pada Radang Akut & Kronik? :: Bronchoconstriction + permeability
-- [Radang Akut & Kronik] Apa yang dimaksud dengan C3a/C5a pada Radang Akut & Kronik? :: Anaphylatoxins
-- [Radang Akut & Kronik] Apa yang dimaksud dengan C3b pada Radang Akut & Kronik? :: Opsonin
-- [Radang Akut & Kronik] Apa yang dimaksud dengan Bradykinin pada Radang Akut & Kronik? :: Pain + vasodilation + permeability
-- [Radang Akut & Kronik] Apa yang perlu diingat tentang IL-6 pada Radang Akut & Kronik? :: Hepatic acute-phase proteins
-- [Radang Akut & Kronik] Apa yang dimaksud dengan Abscess pada Radang Akut & Kronik? :: Localized collection of pus
-- [Radang Akut & Kronik] Apa yang dimaksud dengan Granuloma pada Radang Akut & Kronik? :: Epithelioid macrophages ± giant cells
-- [Radang Akut & Kronik] Apa yang dimaksud dengan Langhans giant cell pada Radang Akut & Kronik? :: Peripheral horseshoe nuclei
-- [Radang Akut & Kronik] Apa yang dimaksud dengan ESR/CRP pada Radang Akut & Kronik? :: Inflammatory markers tetapi nonspecific
-- [Radang Akut & Kronik] Apa yang perlu diketahui tentang Cara tercepat mengerjakan soal pada Radang Akut & Kronik? :: Identifikasi CELL DOMINAN + MEDIATOR + MORFOLOGI + DURASI
-- [Radang Akut & Kronik] Apa yang dimaksud dengan ACUTE pada Radang Akut & Kronik? :: Vasodilation + permeability → exudate/stasis → neutrophil recruitment
-- [Radang Akut & Kronik] Apa yang dimaksud dengan CHRONIC pada Radang Akut & Kronik? :: Macrophage + lymphocyte + tissue destruction + repair/fibrosis
-- [Konsep Besar Inflamasi] Sebutkan dua pola utama pada Radang Akut & Kronik. :: • Acute inflammation → onset cepat, durasi relatif singkat, eksudasi cairan/protein dan dominasi neutrophil
-  • Chronic inflammation → berlangsung lebih lama, dominasi macrophage, lymphocyte, plasma cell, disertai tissue destruction dan repair/fibrosis secara bersamaan
-- [PAMP, DAMP, dan PRR] Sebutkan PRR penting pada PAMP, DAMP, dan PRR. :: • Toll-like receptors (TLR)
-  • NOD-like receptors
-  • Inflammasome-associated sensors
-- [Increased Vascular Permeability] Sebutkan mekanisme penting pada Increased Vascular Permeability. :: • Endothelial contraction pada venules → immediate transient response; klasik dimediasi histamine, bradykinin, leukotrienes
-  • Direct endothelial injury → leakage lebih lama
-  • Leukocyte-mediated endothelial injury
-  • Increased transcytosis
-  • Leakage dari pembuluh baru saat angiogenesis
-- [Chemotaxis] Sebutkan chemoattractants penting pada Chemotaxis (Radang Akut & Kronik). :: • Bacterial products
-  • C5a
-  • Leukotriene B4 (LTB4)
-  • Chemokines seperti IL-8/CXCL8
-- [Phagocytosis — Tiga Langkah] Sebutkan opsonin penting pada Phagocytosis — Tiga Langkah. :: • IgG
-  • C3b
-  • Collectins seperti mannose-binding lectin
-- [Arachidonic Acid Metabolites] Sebutkan hal-hal penting tentang Cyclooxygenase pathway pada Arachidonic Acid Metabolites (Radang Akut & Kronik). :: • Prostaglandins
-  • Thromboxane
-- [Complement System] Sebutkan komponen high-yield pada Complement System (Radang Akut & Kronik). :: • C3a → anaphylatoxin
-  • C5a → anaphylatoxin + chemotaxis + leukocyte activation
-  • C3b → opsonization
-  • C5b-9 → membrane attack complex (MAC)
-- [Morfologi Acute Inflammation] Sebutkan pola morfologi utama pada Morfologi Acute Inflammation. :: • Serous inflammation
-  • Fibrinous inflammation
-  • Suppurative/purulent inflammation
-  • Ulcer
-- [Chronic Inflammation — Definisi] Sebutkan sel dominan pada Chronic Inflammation — Definisi. :: • Macrophages
-  • Lymphocytes
-  • Plasma cells
-- [Immune vs Foreign-Body Granuloma] Sebutkan hal-hal penting tentang Immune granuloma pada Immune vs Foreign-Body Granuloma (Radang Akut & Kronik). :: • Dipicu agen persisten yang menginduksi T-cell response
-  • Macrophage activation melalui cytokines seperti IFN-γ
-  • Contoh klasik: tuberculosis
-- [Caseating vs Noncaseating Granuloma] Sebutkan hal-hal penting tentang Caseating granuloma pada Caseating vs Noncaseating Granuloma (Radang Akut & Kronik). :: • Central caseous necrosis
-  • Klasik pada tuberculosis
-  • Dapat juga terlihat pada sebagian fungal infections
-- [Giant Cells] Sebutkan hal-hal penting tentang Langhans giant cell pada Giant Cells (Radang Akut & Kronik). :: • Nuclei tersusun perifer seperti horseshoe/arc
-  • Sering dikaitkan dengan granulomatous inflammation seperti TB
-- [Transudate vs Exudate] Apa poin high-yield (pearl) tentang Transudate vs Exudate? :: HEART FAILURE → transudate. BACTERIAL PNEUMONIA → exudate.
-- [Leukocyte Recruitment — Urutan] Bagaimana cara mengingat Leukocyte Recruitment — Urutan? :: ROLL = selectins. STICK = integrins.
-- [Firm Adhesion — Integrins] Apa poin high-yield (pearl) tentang Firm Adhesion — Integrins? :: INTEGRINS = firm adhesion. Leukocyte adhesion deficiency tipe 1 berkaitan dengan defect integrin CD18 → impaired adhesion dan recurrent bacterial infection.
-- [Transmigration / Diapedesis] Apa poin high-yield (pearl) tentang Transmigration / Diapedesis? :: PECAM-1 = leukocyte diapedesis.
-- [Chemotaxis] Bagaimana cara mengingat Chemotaxis (Radang Akut & Kronik)? :: C5a + LTB4 + IL-8 = panggil neutrophil ke lokasi radang.
-- [Phagocytosis — Tiga Langkah] Apa poin high-yield (pearl) tentang Phagocytosis — Tiga Langkah? :: IgG + C3b = dua opsonin klasik.
-- [Arachidonic Acid Metabolites] Apa poin high-yield (pearl) tentang Arachidonic Acid Metabolites? :: PGE2 → pain + fever. PGI2 → vasodilation + inhibits platelet aggregation. TXA2 → vasoconstriction + platelet aggregation. LTB4 → chemotaxis. LTC4/LTD4/LTE4 → bronchoconstriction + increased vascular permeability. Lipoxins → inhibit neutrophil recruitment; pro-resolution.
-- [Complement System] Bagaimana cara mengingat Complement System (Radang Akut & Kronik)? :: C3b = Binds bacteria → opsonin. C5a = Attracts cells → chemotaxis. C5b-9 = punches membrane.
-- [Bradykinin] Apa poin high-yield (pearl) tentang Bradykinin (Radang Akut & Kronik)? :: Pain pada inflamasi terutama berkaitan dengan bradykinin dan PGE2.
-- [Eosinophils] Apa clue praktikum untuk Eosinophils (Radang Akut & Kronik)? :: Asthma/allergy atau helminth infection + eosinophil-rich infiltrate.
+- [Radang akut] Sel apa yang dominan pada peradangan akut jaringan? :: Neutrofil.
+- [Radang akut] Molekul apa memperantarai proses rolling pada leukosit darah? :: Selektin.
+- [Radang akut] Molekul apa memperantarai adhesi kuat leukosit ke endotel? :: Integrin.
+- [Radang akut] Molekul apa berperan dalam transmigrasi leukosit keluar pembuluh? :: PECAM-1 (CD31).
+- [Radang akut] Sebutkan zat kemotaktik utama bagi sel neutrofil darah. :: C5a, LTB4, IL-8.
+- [Radang akut] Apa beda eksudat dengan transudat pada cairan radang? :: Eksudat kaya protein.
+- [Radang akut] Mediator apa penyebab demam dan nyeri pada radang? :: Prostaglandin E2.
+- [Radang akut] Apa kelainan dasar pada penyakit granulomatosa kronik (CGD)? :: Defek NADPH oksidase.
+- [Radang kronik] Sel apa yang khas pada peradangan jenis kronik? :: Makrofag dan limfosit.
+- [Radang kronik] Sebutkan akibat khas peradangan kronik terhadap suatu jaringan. :: Kerusakan jaringan dan fibrosis.

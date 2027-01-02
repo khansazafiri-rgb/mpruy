@@ -18,6 +18,7 @@ import pb from '@/lib/pb';
 import { daysUntil, fmtDateTime, relative } from '@/lib/time';
 import AppHome from '@/features/app/AppHome';
 import { isApp } from '@/lib/native';
+import { ownSubjects } from '@/features/app/faculties';
 import { fmtMinutes } from '@/features/study/studyLib';
 import { toneClass } from '@/lib/tone';
 import { pendingTutorials } from '@/lib/tutorial';
@@ -105,7 +106,7 @@ export default function Home() {
     return (x.reminderDays || [7, 3, 1]).some((r) => d !== null && d <= r && d >= 0);
   });
   const studying = subjects.filter((s) => s.studying);
-  const shown = [...studying, ...subjects.filter((x) => !x.studying)].slice(0, 12);
+  const shown = [...studying, ...ownSubjects(me, subjects).filter((x) => !x.studying)].slice(0, 12);
 
   const today = new Intl.DateTimeFormat(getLanguage() === 'en' ? 'en-GB' : 'id-ID', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Jakarta' }).format(new Date());
   const week = (progress?.daily || []).slice(-7);

@@ -12,17 +12,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - mengenali komplikasi dan red flags yang menunjukkan bahwa penurunan visus bukan sekadar refractive error;
 - membedakan myopia correction dari myopia control/myopia management, terutama pada anak.
 
-## High-Yield Core: Refractive Error = Fokus Tidak Tepat Di Retina {highyield}
-
-Pada mata emetrop, cahaya sejajar dari objek jauh difokuskan tepat pada retina saat akomodasi relaks. Refractive error terjadi ketika hubungan antara kekuatan optik kornea/lensa dan panjang aksial bola mata tidak menghasilkan fokus tepat di retina.
-
-Tiga pola utama:
-
-- **Miopia**: fokus jatuh di depan retina → terutama penglihatan jauh kabur → koreksi lensa minus/concave/diverging.
-- **Hipermetropia (hyperopia)**: fokus teoritis jatuh di belakang retina → mata muda dapat mengompensasi dengan akomodasi → koreksi lensa plus/convex/converging.
-- **Astigmatisma**: kekuatan refraksi berbeda menurut meridian → tidak ada satu titik fokus tunggal → koreksi dengan lensa silinder/toric sesuai axis.
-- **Pearl ujian**: kelainan refraksi biasanya memberi blur yang membaik dengan pinhole dan koreksi optik. Jika penurunan visus tidak membaik dengan pinhole, pikirkan penyebab media, retina, saraf optik, atau kelainan lain.
-
 ## Optik Dasar: Kornea, Lensa, dan Panjang Aksial
 
 Kekuatan refraksi mata terutama berasal dari kornea dan lensa kristalin. Kornea menyumbang sebagian besar kekuatan refraksi statis; lensa berperan penting pada fine focusing dan akomodasi.
@@ -58,6 +47,10 @@ Emmetropia adalah keadaan saat cahaya sejajar difokuskan pada retina tanpa akomo
 
 Pada anak, refraksi harus dinilai sesuai usia. Sedikit hipermetropia dapat fisiologis pada anak kecil, sedangkan berkurangnya “hyperopic reserve” dapat menjadi penanda risiko perkembangan miopia pada populasi tertentu.
 
+```visual
+{"jenis":"kalkulator","judul":"Titik jauh miopia","input":[{"k":"d","l":"Kekuatan miopia (angka positif)","v":2,"u":"D"}],"langkah":[{"k":"m","l":"Jarak titik jauh","f":"100/d","u":"cm"}],"hasil":{"l":"Benda masih tajam sampai sekitar","f":"m","u":"cm","catatan":"Fokus dalam meter sama dengan satu dibagi dioptri."},"contoh":[{"nama":"Miopia ringan","nilai":{"d":1}},{"nama":"Miopia tinggi","nilai":{"d":8}}]}
+```
+
 ## Akomodasi: Mengapa Hipermetropia Bisa Tersembunyi?
 
 Akomodasi meningkatkan kekuatan lensa untuk melihat dekat. Pada hipermetropia, akomodasi juga dapat dipakai untuk mengompensasi defisit refraksi bahkan saat melihat jauh.
@@ -80,6 +73,10 @@ Manifestasi klasik:
 - pada anak dapat duduk terlalu dekat dengan papan/TV atau mendekatkan objek.
 
 **Koreksi**: lensa sferis minus (concave/diverging) memindahkan fokus ke posterior agar jatuh di retina.
+
+```visual
+{"jenis":"banding","judul":"Miopia, hipermetropia, astigmatisma","panel":[{"judul":"Miopia","nilai":["Di depan retina","Jauh kabur","Lensa minus"],"nada":"info"},{"judul":"Hipermetropia","nilai":["Di belakang retina","Cepat lelah, dekat kabur","Lensa plus"],"nada":"warn"},{"judul":"Astigmatisma","nilai":["Tidak pada satu titik fokus","Bayangan berbayang atau miring","Lensa silinder"],"nada":"neu"}],"baris":["Bayangan jatuh","Keluhan","Koreksi"]}
+```
 
 ## Klasifikasi Miopia yang Perlu Diingat
 
@@ -557,83 +554,25 @@ Jangan hanya terus meningkatkan cylinder tanpa menilai kornea bila pola klinis m
 
 Refractive error terjadi ketika sistem optik mata tidak memfokuskan cahaya tepat di retina. Miopia memfokuskan cahaya di depan retina dan dikoreksi lensa minus; hipermetropia memfokuskan cahaya di belakang retina dan dikoreksi lensa plus; astigmatisma memiliki kekuatan berbeda antar-meridian dan dikoreksi cylinder dengan axis. Pinhole yang memperbaiki visus mendukung refractive blur. Pada anak, cycloplegic refraction penting karena akomodasi dapat menyembunyikan hyperopia atau menimbulkan pseudomyopia. High myopia meningkatkan risiko retinal detachment, glaucoma, dan myopic maculopathy. Myopia correction hanya memperjelas penglihatan, sedangkan myopia control bertujuan memperlambat progresi dan axial elongation.
 
+## High-Yield Core: Refractive Error = Fokus Tidak Tepat Di Retina {highyield}
+
+Pada mata emetrop, cahaya sejajar dari objek jauh difokuskan tepat pada retina saat akomodasi relaks. Refractive error terjadi ketika hubungan antara kekuatan optik kornea/lensa dan panjang aksial bola mata tidak menghasilkan fokus tepat di retina.
+
+Tiga pola utama:
+
+- **Miopia**: fokus jatuh di depan retina → terutama penglihatan jauh kabur → koreksi lensa minus/concave/diverging.
+- **Hipermetropia (hyperopia)**: fokus teoritis jatuh di belakang retina → mata muda dapat mengompensasi dengan akomodasi → koreksi lensa plus/convex/converging.
+- **Astigmatisma**: kekuatan refraksi berbeda menurut meridian → tidak ada satu titik fokus tunggal → koreksi dengan lensa silinder/toric sesuai axis.
+- **Pearl ujian**: kelainan refraksi biasanya memberi blur yang membaik dengan pinhole dan koreksi optik. Jika penurunan visus tidak membaik dengan pinhole, pikirkan penyebab media, retina, saraf optik, atau kelainan lain.
+
 ## Flashcard {kartu}
 
-- [Optik Dasar: Kornea, Lensa, dan Panjang Aksial] Apa yang dimaksud dengan axial error pada Optik Dasar: Kornea, Lensa, dan Panjang Aksial? :: Panjang aksial terlalu panjang atau pendek
-- [Optik Dasar: Kornea, Lensa, dan Panjang Aksial] Apa yang dimaksud dengan curvature error pada Optik Dasar: Kornea, Lensa, dan Panjang Aksial? :: Kelengkungan kornea/lensa terlalu curam atau datar
-- [Optik Dasar: Kornea, Lensa, dan Panjang Aksial] Apa yang dimaksud dengan index error pada Optik Dasar: Kornea, Lensa, dan Panjang Aksial? :: Perubahan indeks refraksi media optik
-- [Optik Dasar: Kornea, Lensa, dan Panjang Aksial] Apa yang dimaksud dengan positional error pada Optik Dasar: Kornea, Lensa, dan Panjang Aksial? :: Perubahan posisi elemen optik.
-- [Miopia: Mekanisme] Apa yang dimaksud dengan Koreksi pada Miopia: Mekanisme (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma))? :: Lensa sferis minus (concave/diverging) memindahkan fokus ke posterior agar jatuh di retina.
-- [Klasifikasi Miopia yang Perlu Diingat] Apa yang dimaksud dengan pathologic myopia pada Klasifikasi Miopia yang Perlu Diingat? :: Miopia dengan perubahan struktural posterior segment yang menyebabkan morbiditas visual, bukan sekadar angka minus tinggi
-- [Klasifikasi Miopia yang Perlu Diingat] Apa yang dimaksud dengan pseudomyopia pada Klasifikasi Miopia yang Perlu Diingat? :: Peningkatan tonus akomodasi menyebabkan gambaran refraksi lebih myopic dan perlu dibedakan dengan cycloplegic refraction.
-- [Hipermetropia: Mekanisme] Apa yang dimaksud dengan Koreksi pada Hipermetropia: Mekanisme (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma))? :: Lensa sferis plus (convex/converging).
-- [Regular vs Irregular Astigmatism] Apa yang dimaksud dengan Pearl pada Regular vs Irregular Astigmatism? :: Astigmatisma yang progresif, tinggi, atau tidak terkoreksi baik harus memicu evaluasi keratoconus, terutama pada pasien muda.
-- [With-the-Rule, Against-the-Rule, dan Oblique] Apa yang dimaksud dengan with-the-rule (WTR) pada With-the-Rule, Against-the-Rule, dan Oblique? :: Meridian vertikal lebih curam
-- [With-the-Rule, Against-the-Rule, dan Oblique] Apa yang dimaksud dengan against-the-rule (ATR) pada With-the-Rule, Against-the-Rule, dan Oblique? :: Meridian horizontal lebih curam
-- [With-the-Rule, Against-the-Rule, dan Oblique] Jelaskan oblique pada With-the-Rule, Against-the-Rule, dan Oblique (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: Meridian utama berada pada axis oblique.
-- [Simple, Compound, dan Mixed Astigmatism] Jelaskan simple myopic astigmatism dalam konteks Simple, Compound, dan Mixed Astigmatism. :: Satu meridian emetropik, satu myopic
-- [Simple, Compound, dan Mixed Astigmatism] Jelaskan compound myopic astigmatism dalam konteks Simple, Compound, dan Mixed Astigmatism. :: Kedua meridian myopic dengan derajat berbeda
-- [Simple, Compound, dan Mixed Astigmatism] Jelaskan simple hyperopic astigmatism dalam konteks Simple, Compound, dan Mixed Astigmatism. :: Satu emetropik, satu hyperopic
-- [Simple, Compound, dan Mixed Astigmatism] Jelaskan compound hyperopic astigmatism dalam konteks Simple, Compound, dan Mixed Astigmatism. :: Kedua meridian hyperopic
-- [Simple, Compound, dan Mixed Astigmatism] Jelaskan mixed astigmatism pada Simple, Compound, dan Mixed Astigmatism (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: Satu meridian myopic dan satu hyperopic.
-- [Subjective Refraction] Apa yang dimaksud dengan myopia pada Subjective Refraction (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma))? :: Pilih minus minimum yang memberikan best visual acuity untuk menghindari over-minus
-- [Subjective Refraction] Apa yang dimaksud dengan hyperopia pada Subjective Refraction (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma))? :: Berikan plus yang sesuai kebutuhan visual dan toleransi, dengan pertimbangan usia/akomodasi
-- [Subjective Refraction] Apa yang dimaksud dengan astigmatism pada Subjective Refraction (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma))? :: Tentukan cylinder power dan axis secara akurat.
-- [OS +1,50 DS −1,00 DC × 90] Apa yang dimaksud dengan OD pada OS +1,50 DS −1,00 DC × 90? :: Miopia 3 D tanpa cylinder
-- [OS +1,50 DS −1,00 DC × 90] Jelaskan OS pada OS +1,50 DS −1,00 DC × 90 (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: Komponen sphere hyperopic +1,50 D dengan astigmatism −1,00 D pada axis 90°.
-- [Contact Lens] Apa yang dimaksud dengan Pearl pada Contact Lens (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma))? :: Sleeping in lenses/overnight wear dan hygiene buruk meningkatkan risiko infeksi. Edukasi lens hygiene adalah bagian dari terapi.
-- [Myopia Correction ≠ Myopia Control] Jelaskan Myopia correction pada Myopia Correction ≠ Myopia Control (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: Tujuannya membuat gambar fokus di retina sehingga penglihatan jelas.
-- [Myopia Correction ≠ Myopia Control] Jelaskan Myopia control pada Myopia Correction ≠ Myopia Control (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: Tujuannya memperlambat progresi refraksi dan terutama axial elongation.
-- [Myopia Correction ≠ Myopia Control] Apa yang dimaksud dengan Myopia management pada Myopia Correction ≠ Myopia Control? :: Konsep yang lebih luas, termasuk koreksi, monitoring, edukasi, pencegahan onset/progresi, dan pemilihan intervensi berdasarkan risiko.
-- [Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)] Apa yang perlu diketahui tentang Miopia pada Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)? :: Fokus jatuh di depan retina → terutama penglihatan jauh kabur → koreksi lensa minus/concave/diverging
-- [Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)] Apa yang perlu diketahui tentang Hipermetropia (hyperopia) pada Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)? :: Fokus teoritis jatuh di belakang retina → mata muda dapat mengompensasi dengan akomodasi → koreksi lensa plus/convex/converging
-- [Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)] Apa yang perlu diketahui tentang Astigmatisma pada Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)? :: Kekuatan refraksi berbeda menurut meridian → tidak ada satu titik fokus tunggal → koreksi dengan lensa silinder/toric sesuai axis
-- [Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)] Apa yang perlu diketahui tentang Pearl ujian pada Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)? :: Kelainan refraksi biasanya memberi blur yang membaik dengan pinhole dan koreksi optik. Jika penurunan visus tidak membaik dengan pinhole, pikirkan penyebab media, retina, saraf optik, atau kelainan lain
-- [Miopia: Mekanisme] Sebutkan manifestasi klasik pada Miopia: Mekanisme (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: • Melihat jauh kabur
-  • Melihat dekat relatif lebih jelas
-  • Sering menyipitkan mata
-  • Pada anak dapat duduk terlalu dekat dengan papan/TV atau mendekatkan objek
-- [Regular vs Irregular Astigmatism] Sebutkan hal-hal penting tentang Regular astigmatism pada Regular vs Irregular Astigmatism (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: • Meridian utama tegak lurus satu sama lain
-  • Biasanya dapat dikoreksi dengan lensa silinder
-- [Regular vs Irregular Astigmatism] Sebutkan hal-hal penting tentang Irregular astigmatism pada Regular vs Irregular Astigmatism (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: • Variasi kelengkungan tidak mengikuti dua meridian utama yang rapi
-  • Dapat terjadi pada keratoconus, scar kornea, pascatrauma, atau kondisi kornea lain
-  • Koreksi kacamata sering kurang optimal; rigid/scleral contact lens dan evaluasi kornea dapat diperlukan
-- [With-the-Rule, Against-the-Rule, dan Oblique] Sebutkan klasifikasi axis pada regular astigmatism pada With-the-Rule, Against-the-Rule, dan Oblique. :: • With-the-rule (WTR): meridian vertikal lebih curam
-  • Against-the-rule (ATR): meridian horizontal lebih curam
-  • Oblique: meridian utama berada pada axis oblique
-- [Cycloplegic Refraction] Sebutkan indikasi penting pada Cycloplegic Refraction (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: • Anak
-  • Dugaan latent hyperopia
-  • Accommodative esotropia
-  • Hasil refraksi yang tidak konsisten
-  • Dugaan pseudomyopia/accommodative spasm
-  • Ketidaksesuaian antara gejala, visus, dan manifest refraction
-- [Subjective Refraction] Sebutkan prinsip umum pada Subjective Refraction (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: • Myopia: pilih minus minimum yang memberikan best visual acuity untuk menghindari over-minus
-  • Hyperopia: berikan plus yang sesuai kebutuhan visual dan toleransi, dengan pertimbangan usia/akomodasi
-  • Astigmatism: tentukan cylinder power dan axis secara akurat
-- [Contact Lens] Sebutkan risiko penting pada Contact Lens (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: • Microbial keratitis
-  • Hypoxia
-  • Corneal abrasion
-  • Infiltrative events
-- [Pencegahan/Delay Onset: Outdoor Time] Sebutkan hal-hal penting tentang Pesan klinis pada Pencegahan/Delay Onset: Outdoor Time (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: • Dorong aktivitas outdoor secara konsisten
-  • Kurangi pola near work berkepanjangan tanpa jeda
-  • Jangan membuat klaim bahwa screen time sendiri adalah satu-satunya penyebab miopia
-  • Faktor genetik, lingkungan, pendidikan, near work, dan paparan outdoor berinteraksi
-- [Farmacological Myopia Control: Atropine] Sebutkan efek samping yang mungkin pada Farmacological Myopia Control: Atropine. :: • Photophobia
-  • Pupil dilation
-  • Near blur/accommodative difficulty
-  • Efek antimuskarinik sistemik jarang pada dosis rendah namun tetap perlu dipertimbangkan
-- [Optical Myopia Control] Sebutkan hal-hal penting tentang Pemilihan mempertimbangkan pada Optical Myopia Control (Kelainan Refraksi (Miopia, Hipermetropia, Astigmatisma)). :: • Usia
-  • Baseline refractive error
-  • Kecepatan progresi
-  • Axial length bila tersedia
-  • Kemampuan adherence
-  • Hygiene
-  • Biaya dan ketersediaan
-  • Preferensi keluarga
-- [Astigmatism dan Keratoconus] Sebutkan hal-hal penting tentang Curigai keratoconus bila pada Astigmatism dan Keratoconus. :: • Astigmatism makin tinggi/progresif
-  • Irregular astigmatism
-  • Best-corrected visual acuity menurun
-  • Frequent prescription changes
-  • Scissoring reflex pada retinoscopy
-  • Corneal signs/topography abnormal
-- [Red Flags Penurunan Visus] Apa jebakan yang sering muncul pada soal tentang Red Flags Penurunan Visus? :: “pasien pakai minus tinggi” tidak boleh membuat dokter mengabaikan retinal detachment atau acute glaucoma.
+- [Refraksi] Di mana bayangan jatuh pada mata dengan miopia? :: Di depan retina.
+- [Refraksi] Lensa apa yang dipakai untuk mengoreksi mata miopia? :: Lensa sferis konkaf (minus).
+- [Refraksi] Lensa apa yang dipakai untuk mengoreksi mata hipermetropia? :: Lensa sferis konveks (plus).
+- [Refraksi] Mengapa anak perlu sikloplegia saat diperiksa refraksinya? :: Menghilangkan akomodasi agar hiperopia terukur.
+- [Refraksi] Bagaimana dua garis fokus pada astigmatisme campuran itu? :: Satu di depan dan satu di belakang retina.
+- [Akomodasi dan komplikasi] Apa penyebab presbiopia yang muncul pada usia lanjut? :: Kemampuan akomodasi lensa menurun.
+- [Akomodasi dan komplikasi] Apa risiko ambliopia bila dua mata beda refraksi? :: Mata yang bayangannya lebih kabur jadi ambliopia.
+- [Akomodasi dan komplikasi] Apa arti aniseikonia pada koreksi anisometropia tinggi? :: Ukuran bayangan kedua retina berbeda.
+- [Akomodasi dan komplikasi] Mengapa miopia dengan kilatan cahaya perlu cek fundus? :: Curiga robekan atau ablasio retina.

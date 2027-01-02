@@ -11,21 +11,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - mengenali gonococcal conjunctivitis, contact-lens–related keratitis, herpetic eye disease, dan neonatal conjunctivitis sebagai situasi yang membutuhkan kewaspadaan tinggi;
 - memahami prinsip hygiene, transmission control, follow-up, serta indikasi rujukan ophthalmology.
 
-## High-Yield Core: “Red Eye” Bukan Otomatis Konjungtivitis {highyield}
-
-Konjungtivitis adalah inflamasi conjunctiva bulbar dan/atau palpebral yang menimbulkan conjunctival injection, discharge, foreign-body sensation, burning, atau itching. Sebagian besar kasus akut tidak mengancam penglihatan, tetapi diagnosis “konjungtivitis” tidak boleh diberikan hanya karena mata merah.
-
-Pertanyaan keselamatan pertama:
-
-- Apakah ada penurunan visual acuity yang nyata?
-- Apakah ada pain sedang–berat, photophobia, atau corneal opacity?
-- Apakah pasien memakai contact lens?
-- Apakah ada trauma/chemical exposure?
-- Apakah pupil abnormal atau tekanan intraokular meningkat?
-- Apakah discharge sangat purulen dan muncul cepat?
-- Apakah pasien neonatus atau immunocompromised?
-- Jika salah satu poin tersebut positif, evaluasi harus lebih agresif karena keratitis, uveitis, acute angle-closure glaucoma, trauma, atau infeksi gonokokal dapat menyerupai “pink eye”.
-
 ## Anatomi Singkat Conjunctiva
 
 Conjunctiva adalah membran mukosa transparan yang melapisi:
@@ -49,6 +34,10 @@ Penyebab utama:
 - immune-mediated/cicatrizing disease.
 
 Pada dewasa, penyebab akut paling sering adalah viral. Pada anak, bacterial conjunctivitis relatif lebih sering daripada pada dewasa, tetapi tidak ada satu tanda tunggal yang dapat membedakan etiologi dengan akurasi sempurna.
+
+```visual
+{"jenis":"banding","judul":"Konjungtivitis: virus, bakteri, alergi","panel":[{"judul":"Virus","nilai":["Berair","Mengganjal, menular","Folikel, KGB preaurikular"],"nada":"info"},{"judul":"Bakteri","nilai":["Purulen, kelopak lengket","Merah dan kotor","Papila"],"nada":"warn"},{"judul":"Alergi","nilai":["Berair atau mukoid","Gatal","Dua mata, riwayat atopi"],"nada":"good"}],"baris":["Sekret","Keluhan utama","Penyerta"]}
+```
 
 ## Anamnesis Red Eye yang Wajib
 
@@ -483,6 +472,9 @@ Risiko:
 
 Steroid memiliki peran pada penyakit tertentu, tetapi setelah diagnosis yang benar dan dengan ophthalmic monitoring.
 
+> [!warning] Steroid tetes
+> - Jangan diberikan tanpa pemeriksaan kornea: keratitis herpes dan jamur bisa memburuk
+
 ## Hygiene dan Transmission Control
 
 Adenoviral conjunctivitis sangat menular.
@@ -603,67 +595,38 @@ Jika YA → urgent ocular evaluation.
 
 1. Reassess bila memburuk, tidak membaik, atau visus turun.
 
+```visual
+{"jenis":"pohon","judul":"Mata merah: apakah berbahaya?","simpul":{"v":{"tanya":"Ada nyeri hebat, visus turun, fotofobia, atau kornea keruh?","opsi":[{"t":"Tidak","ke":"k"},{"t":"Ya","ke":"b"}]},"k":{"hasil":"Kemungkinan konjungtivitis","alasan":"Kebersihan dan terapi sesuai penyebab","nada":"good"},"b":{"hasil":"Curigai keratitis, uveitis, glaukoma akut, atau skleritis","alasan":"Rujuk segera","nada":"bad"}},"labelHasil":"Sikap","mulai":"v"}
+```
+
 ## 30-Second Summary
 
 Konjungtivitis menyebabkan conjunctival injection dan discharge, tetapi setiap red eye harus melalui safety screen. Viral conjunctivitis—terutama adenovirus—paling umum pada dewasa, biasanya watery, sangat menular, dan ditangani suportif; antibiotic tidak membantu. Bacterial conjunctivitis cenderung mucopurulent dan mild disease dapat self-limited. Gonococcal conjunctivitis adalah hyperacute vision-threatening emergency yang memerlukan systemic ceftriaxone dan urgent specialist care. Chlamydial conjunctivitis cenderung chronic follicular dan membutuhkan systemic STI treatment. Allergic conjunctivitis ditandai itching dominan. Pain, photophobia, decreased vision, corneal infiltrate, atau contact-lens–related red eye harus memicu evaluasi keratitis/uveitis/glaucoma, bukan dianggap simple conjunctivitis.
 
+## High-Yield Core: “Red Eye” Bukan Otomatis Konjungtivitis {highyield}
+
+Konjungtivitis adalah inflamasi conjunctiva bulbar dan/atau palpebral yang menimbulkan conjunctival injection, discharge, foreign-body sensation, burning, atau itching. Sebagian besar kasus akut tidak mengancam penglihatan, tetapi diagnosis “konjungtivitis” tidak boleh diberikan hanya karena mata merah.
+
+Pertanyaan keselamatan pertama:
+
+- Apakah ada penurunan visual acuity yang nyata?
+- Apakah ada pain sedang–berat, photophobia, atau corneal opacity?
+- Apakah pasien memakai contact lens?
+- Apakah ada trauma/chemical exposure?
+- Apakah pupil abnormal atau tekanan intraokular meningkat?
+- Apakah discharge sangat purulen dan muncul cepat?
+- Apakah pasien neonatus atau immunocompromised?
+- Jika salah satu poin tersebut positif, evaluasi harus lebih agresif karena keratitis, uveitis, acute angle-closure glaucoma, trauma, atau infeksi gonokokal dapat menyerupai “pink eye”.
+
 ## Flashcard {kartu}
 
-- [Adenoviral Syndromes] Apa yang dimaksud dengan pharyngoconjunctival fever pada Adenoviral Syndromes (Konjungtivitis & Infeksi Permukaan Mata)? :: Conjunctivitis + pharyngitis + demam
-- [Adenoviral Syndromes] Jelaskan epidemic keratoconjunctivitis (EKC) dalam konteks Adenoviral Syndromes (Konjungtivitis & Infeksi Permukaan Mata). :: Conjunctivitis lebih berat dengan keterlibatan kornea
-- [Konjungtivitis & Infeksi Permukaan Mata] Apa yang dimaksud dengan Konjungtivitis pada Konjungtivitis & Infeksi Permukaan Mata? :: Inflamasi conjunctiva bulbar dan/atau palpebral yang menimbulkan conjunctival injection, discharge, foreign-body sensation, burning, atau itching. Sebagian besar kasus akut tidak mengancam penglihatan, tetapi diagnosis “konjungtivitis” tidak boleh diberikan hanya karena mata merah
-- [Klasifikasi Praktis] Sebutkan penyebab utama pada Klasifikasi Praktis (Konjungtivitis & Infeksi Permukaan Mata). :: • Infectious: viral, bacterial, chlamydial, gonococcal
-  • Allergic: seasonal/perennial allergic conjunctivitis, vernal keratoconjunctivitis, atopic keratoconjunctivitis
-  • Toxic/medicamentosa
-  • Mechanical/irritative
-  • Immune-mediated/cicatrizing disease
-- [Discharge: Petunjuk, Bukan Diagnosis Mutlak] Sebutkan pola klasik pada Discharge: Petunjuk, Bukan Diagnosis Mutlak. :: • Watery/serous → viral atau allergic
-  • Stringy/mucoid → allergic
-  • Mucopurulent → bacterial
-  • Copious hyperpurulent → gonococcal sampai terbukti sebaliknya
-- [Viral Conjunctivitis — Gambaran Umum] Sebutkan gambaran khas pada Viral Conjunctivitis — Gambaran Umum. :: • Watery discharge
-  • Burning/gritty sensation
-  • Conjunctival injection
-  • Sering mulai unilateral lalu menjadi bilateral
-  • Preauricular lymphadenopathy dapat muncul
-  • Recent URI atau sick contact
-  • Sangat menular
-- [Adenoviral Syndromes] Sebutkan spektrum pada Adenoviral Syndromes (Konjungtivitis & Infeksi Permukaan Mata). :: • Pharyngoconjunctival fever: conjunctivitis + pharyngitis + demam
-  • Epidemic keratoconjunctivitis (EKC): conjunctivitis lebih berat dengan keterlibatan kornea
-  • Nonspecific follicular conjunctivitis
-- [Management Viral Conjunctivitis] Sebutkan hal-hal penting tentang Mayoritas adenoviral conjunctivitis pada Management Viral Conjunctivitis. :: • Cold compress
-  • Preservative-free artificial tears
-  • Topical antihistamine bila itching mengganggu
-  • Analgesic oral bila perlu
-  • Stop contact lens selama aktif
-  • Hygiene ketat
-- [Bacterial Conjunctivitis] Sebutkan hal-hal penting tentang Gambaran yang mendukung pada Bacterial Conjunctivitis (Konjungtivitis & Infeksi Permukaan Mata). :: • Mucopurulent/purulent discharge
-  • Eyelids “matted shut”, terutama pagi hari
-  • Conjunctival injection
-  • Burning/gritty sensation
-  • Biasanya tanpa photophobia berat atau penurunan visus bermakna
-- [Kapan Perlu Swab/Culture/PCR?] Sebutkan hal-hal penting tentang Pertimbangkan testing bila pada Kapan Perlu Swab/Culture/PCR?. :: • Hyperpurulent severe infection
-  • Dugaan gonococcus/chlamydia
-  • Neonatal conjunctivitis
-  • Recurrent atau chronic conjunctivitis
-  • Immunocompromised
-  • Severe disease
-  • Failure of empiric treatment
-  • Outbreak investigation
-  • Atypical presentation
-- [Fluorescein: Pemisah “Conjunctivitis” vs Corneal Disease] Sebutkan hal-hal penting tentang Fluorescein staining membantu mendeteksi pada Fluorescein: Pemisah “Conjunctivitis” vs Corneal Disease. :: • Corneal abrasion
-  • Epithelial defect
-  • Dendritic lesion
-  • Punctate epithelial keratitis
-  • Ulcer-associated epithelial loss
-- [Anterior Uveitis vs Conjunctivitis] Sebutkan hal-hal penting tentang Anterior uveitis clues pada Anterior Uveitis vs Conjunctivitis. :: • Deep aching pain
-  • Consensual photophobia
-  • Ciliary flush
-  • Small/irregular pupil
-  • Cells/flare di anterior chamber
-  • Biasanya tidak ada purulent discharge
-- [Follow-Up dan Rujukan] Sebutkan hal-hal penting tentang Refer non-urgent tetapi terencana bila pada Follow-Up dan Rujukan. :: • Recurrent/chronic conjunctivitis
-  • Treatment failure
-  • Severe allergic disease/VKC/AKC
-  • Diagnostic uncertainty
-  • Suspected cicatrizing disease
+- [Bahaya] Apa tanda bahaya pada keluhan mata merah pasien? :: Visus turun, nyeri berat, fotofobia, kornea keruh.
+- [Bahaya] Bagaimana menangani konjungtivitis hiperakut akibat gonokokus tersebut? :: Irigasi, Gram/kultur, antibiotik sistemik, rujuk segera.
+- [Jenis] Bagaimana ciri sekret pada konjungtivitis bakteri akut? :: Mukopurulen.
+- [Jenis] Bagaimana penularan konjungtivitis viral pada satu lingkungan? :: Cepat lewat tangan dan benda (fomites).
+- [Jenis] Apa keluhan utama yang khas konjungtivitis alergi? :: Gatal.
+- [Jenis] Apa prinsip terapi utama pada konjungtivitis alergi? :: Hindari alergen dan obat antialergi topikal.
+- [Jenis] Mengapa steroid topikal pada mata harus dibatasi? :: Risiko glaukoma, katarak, dan infeksi.
+- [Jenis] Apa komplikasi keratokonjungtivitis atopik yang kronik itu? :: Parut kornea.
+- [Jenis] Apa penanganan konjungtivitis toksik akibat obat tetes? :: Hentikan agen penyebab, terapi suportif.
+- [Jenis] Apa yang dicari pada konjungtivitis unilateral berulang anak? :: Sumbatan saluran air mata (dakriosistitis).

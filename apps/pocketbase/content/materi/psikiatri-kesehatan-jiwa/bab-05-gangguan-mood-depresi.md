@@ -11,225 +11,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - Memilih prinsip psikoterapi, farmakoterapi, lifestyle intervention, neuromodulation, dan maintenance sesuai severity dan profil pasien.
 - Mengenali treatment-resistant depression (TRD), psychotic depression, catatonia, perinatal considerations, dan red flags penting.
 
-## High-Yield Core: Depresi ≠ Sekadar “Sedih” {highyield}
-
-Depressive disorder adalah sindrom yang mencakup perubahan mood, minat/pleasure, kognisi, fungsi vegetatif, dan fungsi sehari-hari. Sedih normal dapat terjadi setelah stresor, tetapi depressive episode ditandai pola gejala yang menetap, mengganggu fungsi, dan tidak lebih baik dijelaskan oleh kondisi lain.
-
-Kunci ujian:
-
-- Dua gejala inti yang paling penting: depressed mood dan loss of interest/pleasure (anhedonia).
-- Durasi tipikal depressive episode ≥2 minggu.
-- Diagnosis tidak dibuat dari skor kuesioner saja.
-- Selalu tanyakan riwayat MANIA/HYPOMANIA sebelum menyebut “unipolar depression”.
-- Setiap depresi harus dinilai SUICIDE RISK.
-- Psychotic depression, catatonia, severe self-neglect, dehydration, atau imminent suicide risk dapat menjadi psychiatric emergency.
-
-### 2. Gejala Depresi — Pikirkan 4 Domain
-
-### Mood/affective
-
-- depressed mood, sadness, emptiness, hopelessness;
-- irritability dapat menonjol, terutama pada usia muda;
-- loss of interest/pleasure.
-
-### Cognitive
-
-- concentration menurun dan indecisiveness;
-- guilt atau worthlessness;
-- hopelessness;
-- recurrent thoughts of death/suicide;
-- negative cognitive bias dan rumination.
-
-### Neurovegetative/somatic
-
-- insomnia atau hypersomnia;
-- appetite/weight change;
-- fatigue/reduced energy;
-- psychomotor agitation atau retardation;
-- libido menurun;
-- keluhan fisik dapat mendominasi pada sebagian pasien.
-
-### Functional
-
-- penurunan akademik/kerja;
-- social withdrawal;
-- self-care menurun;
-- hubungan interpersonal terganggu.
-
-> [!klinis] Clinical pearl
-> Pada pasien lansia, depresi dapat tampak terutama sebagai keluhan kognitif, somatik, atau apati. Jangan langsung menyebut “demensia” tanpa menilai mood, dan sebaliknya jangan menutup evaluasi neurocognitive disorder hanya karena pasien depresi.
-
-### 3. Diagnosis — ICD-11 dan Kerangka Praktis
-
-ICD-11 membedakan single episode depressive disorder dan recurrent depressive disorder. Depressive episode ditandai depressed mood atau diminished interest/pleasure hampir setiap hari selama sekurang-kurangnya 2 minggu, disertai gejala tambahan seperti gangguan konsentrasi, low self-worth/guilt, hopelessness, suicidal thoughts, gangguan tidur, perubahan appetite/weight, psychomotor change, dan fatigue.
-
-Severity dinilai dari:
-
-- jumlah dan intensitas gejala;
-- derajat distress;
-- functional impairment;
-- adanya psychotic symptoms;
-- suicide risk dan medical compromise.
-
-> [!highyield] Poin penting
-> - Mild, moderate, severe bukan hanya berdasarkan “berapa gejala”, tetapi juga dampak fungsi.
-> - Psychotic symptoms pada depressive episode dapat berupa mood-congruent delusion (mis. guilt, nihilistic, poverty) atau lebih jarang mood-incongruent.
-> - Riwayat episode sebelumnya menentukan apakah pola single episode atau recurrent.
-
-### 4. Screening — PHQ-2/PHQ-9 Membantu, Bukan Diagnosis
-
-- PHQ-2 dapat digunakan sebagai initial screen. Jika positif, lanjutkan evaluasi klinis dan dapat memakai PHQ-9 untuk mengukur symptom burden dan monitoring.
-
-Interpretasi harus mempertimbangkan:
-
-- kondisi medis;
-- penggunaan zat/obat;
-- grief/stressor;
-- bipolar spectrum;
-- cultural expression;
-- baseline function.
-- Item suicidal ideation pada screening tidak boleh diperlakukan sebagai angka semata. Positive response memerlukan clinical suicide assessment langsung.
-
-### 5. Selalu Screen Bipolar Sebelum Antidepressant
-
-Bipolar depression sering pertama kali datang sebagai “depresi”. Petunjuk yang meningkatkan kecurigaan bipolarity:
-
-- riwayat episode elevated/irritable mood dengan increased energy;
-- decreased need for sleep tanpa lelah;
-- pressured speech;
-- racing thoughts;
-- grandiosity;
-- increased goal-directed activity;
-- impulsive/risky behavior;
-- antidepressant-induced activation/mania;
-- onset depresi usia muda;
-- recurrent episodes yang banyak;
-- family history bipolar disorder;
-- mixed features.
-- Jebakan soal: “pasien depresi → langsung SSRI” belum tentu benar. Bila terdapat riwayat mania/hypomania, diagnosis dan strategi terapi berubah; antidepressant monotherapy dapat berisiko pada bipolar disorder.
-
-### 6. Differential Diagnosis Depresi
-
-### Bipolar depression
-
-- Bedakan berdasarkan riwayat lifetime mania/hypomania, mixed symptoms, family history, dan pola episode.
-
-### Adjustment disorder
-
-- Gejala berkaitan erat dengan identifiable stressor dan tidak memenuhi gambaran depressive disorder yang lebih tepat.
-
-### Grief/bereavement
-
-- Duka adalah respons normal terhadap kehilangan. Namun bereavement tidak “melindungi” pasien dari MDD; evaluasi severity, pervasive anhedonia/hopelessness, guilt patologis, functional collapse, dan suicidality.
-
-### Substance/medication-induced depressive disorder
-
-- Alkohol, sedatif, stimulant withdrawal, corticosteroid-related mood changes, interferon dan obat lain dapat berkontribusi sesuai konteks.
-
-### Medical causes/contributors
-
-- hypothyroidism;
-- anemia;
-- sleep apnea;
-- chronic pain;
-- neurodegenerative disease;
-- stroke;
-- endocrine/metabolic disease;
-- malignancy;
-- inflammatory illness;
-- vitamin deficiency tertentu sesuai konteks.
-
-### Anxiety/PTSD/OCD
-
-- Comorbidity sangat umum dan dapat memperberat prognosis.
-
-### Negative symptoms schizophrenia
-
-- Avolition/anhedonia dapat menyerupai depresi, tetapi depressed mood, guilt, hopelessness, dan suicidal cognition membantu diferensiasi.
-
-### 7. Mental Status Examination pada Depresi
-
-Nilai:
-
-- **appearance**: grooming, posture, eye contact;
-- **behavior**: psychomotor slowing/agitation;
-- **speech**: volume, latency, rate;
-- **mood**: subjective;
-- **affect**: range, reactivity, congruence;
-- **thought form**: biasanya linear, tetapi dapat slowed;
-- **thought content**: guilt, hopelessness, worthlessness, nihilism, psychosis, suicide/homicide;
-- **perception**: hallucination bila psychotic depression;
-- **cognition**: attention, memory, executive function;
-- insight dan judgment.
-
-Classic clue severe melancholic picture:
-
-- marked anhedonia;
-- non-reactive mood;
-- early morning awakening;
-- diurnal variation;
-- psychomotor change;
-- excessive guilt;
-- appetite/weight loss.
-
-### 8. Suicide Risk Assessment — Wajib, Bukan “Checklist Sekali”
-
-Tanyakan secara langsung:
-
-- “Apakah pernah merasa hidup tidak layak dijalani?”
-- “Apakah terpikir untuk mati atau menyakiti diri?”
-- “Apakah ada rencana?”
-- “Apakah ada niat untuk menjalankan rencana?”
-- “Apakah sudah menyiapkan alat/tempat/waktu?”
-- “Apakah pernah mencoba sebelumnya?”
-- “Apa yang membuat Anda tetap bertahan?”
-
-Risk factors penting:
-
-- prior suicide attempt;
-- current plan + intent + access to lethal means;
-- severe hopelessness;
-- agitation/insomnia;
-- psychosis/command hallucination;
-- substance use;
-- recent major loss;
-- recent discharge;
-- social isolation;
-- severe pain/medical illness;
-- family history suicide.
-- Protective factors dapat menurunkan risiko tetapi tidak “membatalkan” red flags.
-
-Immediate escalation bila:
-
-- imminent intent/plan;
-- recent serious attempt;
-- inability to maintain safety;
-- severe psychosis/catatonia;
-- severe self-neglect/dehydration;
-- intoxication dengan high-risk behavior.
-
-> [!highyield] Poin penting
-> Alat prediksi risiko tidak boleh menggantikan clinical formulation dan safety planning.
-
-### 9. Neurobiologi Depresi — Bukan “Serotonin Rendah Saja”
-
-MDD merupakan gangguan heterogen yang melibatkan interaksi:
-
-- genetic vulnerability dan epigenetics;
-- stress-response/HPA-axis dysregulation;
-- monoaminergic systems (serotonin, norepinephrine, dopamine);
-- glutamate/GABA;
-- neuroplasticity dan BDNF-related pathways;
-- reward circuitry;
-- inflammatory/immune signaling pada subset pasien;
-- sleep/circadian regulation;
-- social adversity dan psychological learning.
-- Monoamine hypothesis membantu menjelaskan sebagian mekanisme obat, tetapi tidak cukup menjelaskan etiologi MDD. Efek klinis antidepressant juga melibatkan downstream neuroplastic changes yang membutuhkan waktu.
-
-![Ilustrasi pendukung: 9. Neurobiologi Depresi — Bukan “Serotonin Rendah Saja”](https://lh3.googleusercontent.com/d/1Y1LEigCj1iA7yPz82Fa9F_Yt0WND6Fqk)
-
-[Gambar 5.1. Faktor biologis yang terlibat dalam patogenesis depresi, menggambarkan bahwa depresi bersifat multifaktorial dan tidak dapat direduksi menjadi satu neurotransmiter. Sumber: Sameem Arif, Wikimedia Commons, “Depression biological factors.jpg” (CC BY-SA 4.0).](https://commons.wikimedia.org/wiki/File:Depression_biological_factors.jpg)
-
 ## Prinsip Tatalaksana — Sesuai Severity dan Preferensi
 
 Tujuan terapi:
@@ -335,6 +116,10 @@ Terminologi:
 - remission = gejala minimal/nyaris hilang + fungsi membaik;
 - relapse = episode kembali sebelum recovery penuh;
 - recurrence = episode baru setelah recovery.
+
+```visual
+{"jenis":"alur","judul":"Menilai respons antidepresan","langkah":[{"t":"Mulai dosis dan jelaskan efek awal","nada":"info"},{"t":"Pantau dini, terutama risiko bunuh diri","nada":"warn"},{"t":"Nilai respons setelah beberapa minggu","nada":"info"},{"t":"Kurang respons: cek kepatuhan dan diagnosis, lalu ubah","nada":"warn"},{"t":"Lanjutkan beberapa bulan setelah remisi","nada":"good"}]}
+```
 
 ## Inadequate Response & Treatment-Resistant Depression
 
@@ -582,58 +367,236 @@ REMISSION → maintenance + relapse prevention
 - Psychotic depression dan catatonia adalah red flags specialist care.
 - Setelah remission, lanjutkan maintenance dan relapse prevention—jangan stop mendadak.
 
+```visual
+{"jenis":"pohon","judul":"Pasien dengan suasana hati turun","simpul":{"r":{"tanya":"Ada ide bunuh diri atau psikotik?","opsi":[{"t":"Ya","ke":"d"},{"t":"Tidak","ke":"m"}]},"m":{"tanya":"Pernah ada episode manik atau hipomanik?","opsi":[{"t":"Ya","ke":"b"},{"t":"Tidak","ke":"o"}]},"o":{"tanya":"Ada penyebab medis atau zat?","opsi":[{"t":"Ya","ke":"z"},{"t":"Tidak","ke":"u"}]},"d":{"hasil":"Nilai risiko dan amankan, rujuk segera","nada":"bad"},"b":{"hasil":"Pikirkan depresi bipolar","alasan":"Hati-hati antidepresan tunggal","nada":"warn"},"z":{"hasil":"Atasi penyebabnya","nada":"info"},"u":{"hasil":"Depresi unipolar, terapi sesuai berat","nada":"good"}},"labelHasil":"Arah","mulai":"r"}
+```
+
+## High-Yield Core: Depresi ≠ Sekadar “Sedih” {highyield}
+
+Depressive disorder adalah sindrom yang mencakup perubahan mood, minat/pleasure, kognisi, fungsi vegetatif, dan fungsi sehari-hari. Sedih normal dapat terjadi setelah stresor, tetapi depressive episode ditandai pola gejala yang menetap, mengganggu fungsi, dan tidak lebih baik dijelaskan oleh kondisi lain.
+
+Kunci ujian:
+
+- Dua gejala inti yang paling penting: depressed mood dan loss of interest/pleasure (anhedonia).
+- Durasi tipikal depressive episode ≥2 minggu.
+- Diagnosis tidak dibuat dari skor kuesioner saja.
+- Selalu tanyakan riwayat MANIA/HYPOMANIA sebelum menyebut “unipolar depression”.
+- Setiap depresi harus dinilai SUICIDE RISK.
+- Psychotic depression, catatonia, severe self-neglect, dehydration, atau imminent suicide risk dapat menjadi psychiatric emergency.
+
+### 2. Gejala Depresi — Pikirkan 4 Domain
+
+### Mood/affective
+
+- depressed mood, sadness, emptiness, hopelessness;
+- irritability dapat menonjol, terutama pada usia muda;
+- loss of interest/pleasure.
+
+### Cognitive
+
+- concentration menurun dan indecisiveness;
+- guilt atau worthlessness;
+- hopelessness;
+- recurrent thoughts of death/suicide;
+- negative cognitive bias dan rumination.
+
+### Neurovegetative/somatic
+
+- insomnia atau hypersomnia;
+- appetite/weight change;
+- fatigue/reduced energy;
+- psychomotor agitation atau retardation;
+- libido menurun;
+- keluhan fisik dapat mendominasi pada sebagian pasien.
+
+### Functional
+
+- penurunan akademik/kerja;
+- social withdrawal;
+- self-care menurun;
+- hubungan interpersonal terganggu.
+
+> [!klinis] Clinical pearl
+> Pada pasien lansia, depresi dapat tampak terutama sebagai keluhan kognitif, somatik, atau apati. Jangan langsung menyebut “demensia” tanpa menilai mood, dan sebaliknya jangan menutup evaluasi neurocognitive disorder hanya karena pasien depresi.
+
+### 3. Diagnosis — ICD-11 dan Kerangka Praktis
+
+ICD-11 membedakan single episode depressive disorder dan recurrent depressive disorder. Depressive episode ditandai depressed mood atau diminished interest/pleasure hampir setiap hari selama sekurang-kurangnya 2 minggu, disertai gejala tambahan seperti gangguan konsentrasi, low self-worth/guilt, hopelessness, suicidal thoughts, gangguan tidur, perubahan appetite/weight, psychomotor change, dan fatigue.
+
+Severity dinilai dari:
+
+- jumlah dan intensitas gejala;
+- derajat distress;
+- functional impairment;
+- adanya psychotic symptoms;
+- suicide risk dan medical compromise.
+
+> [!highyield] Poin penting
+> - Mild, moderate, severe bukan hanya berdasarkan “berapa gejala”, tetapi juga dampak fungsi.
+> - Psychotic symptoms pada depressive episode dapat berupa mood-congruent delusion (mis. guilt, nihilistic, poverty) atau lebih jarang mood-incongruent.
+> - Riwayat episode sebelumnya menentukan apakah pola single episode atau recurrent.
+
+### 4. Screening — PHQ-2/PHQ-9 Membantu, Bukan Diagnosis
+
+- PHQ-2 dapat digunakan sebagai initial screen. Jika positif, lanjutkan evaluasi klinis dan dapat memakai PHQ-9 untuk mengukur symptom burden dan monitoring.
+
+Interpretasi harus mempertimbangkan:
+
+- kondisi medis;
+- penggunaan zat/obat;
+- grief/stressor;
+- bipolar spectrum;
+- cultural expression;
+- baseline function.
+- Item suicidal ideation pada screening tidak boleh diperlakukan sebagai angka semata. Positive response memerlukan clinical suicide assessment langsung.
+
+### 5. Selalu Screen Bipolar Sebelum Antidepressant
+
+Bipolar depression sering pertama kali datang sebagai “depresi”. Petunjuk yang meningkatkan kecurigaan bipolarity:
+
+- riwayat episode elevated/irritable mood dengan increased energy;
+- decreased need for sleep tanpa lelah;
+- pressured speech;
+- racing thoughts;
+- grandiosity;
+- increased goal-directed activity;
+- impulsive/risky behavior;
+- antidepressant-induced activation/mania;
+- onset depresi usia muda;
+- recurrent episodes yang banyak;
+- family history bipolar disorder;
+- mixed features.
+- Jebakan soal: “pasien depresi → langsung SSRI” belum tentu benar. Bila terdapat riwayat mania/hypomania, diagnosis dan strategi terapi berubah; antidepressant monotherapy dapat berisiko pada bipolar disorder.
+
+### 6. Differential Diagnosis Depresi
+
+### Bipolar depression
+
+- Bedakan berdasarkan riwayat lifetime mania/hypomania, mixed symptoms, family history, dan pola episode.
+
+### Adjustment disorder
+
+- Gejala berkaitan erat dengan identifiable stressor dan tidak memenuhi gambaran depressive disorder yang lebih tepat.
+
+### Grief/bereavement
+
+- Duka adalah respons normal terhadap kehilangan. Namun bereavement tidak “melindungi” pasien dari MDD; evaluasi severity, pervasive anhedonia/hopelessness, guilt patologis, functional collapse, dan suicidality.
+
+### Substance/medication-induced depressive disorder
+
+- Alkohol, sedatif, stimulant withdrawal, corticosteroid-related mood changes, interferon dan obat lain dapat berkontribusi sesuai konteks.
+
+### Medical causes/contributors
+
+- hypothyroidism;
+- anemia;
+- sleep apnea;
+- chronic pain;
+- neurodegenerative disease;
+- stroke;
+- endocrine/metabolic disease;
+- malignancy;
+- inflammatory illness;
+- vitamin deficiency tertentu sesuai konteks.
+
+### Anxiety/PTSD/OCD
+
+- Comorbidity sangat umum dan dapat memperberat prognosis.
+
+### Negative symptoms schizophrenia
+
+- Avolition/anhedonia dapat menyerupai depresi, tetapi depressed mood, guilt, hopelessness, dan suicidal cognition membantu diferensiasi.
+
+### 7. Mental Status Examination pada Depresi
+
+Nilai:
+
+- **appearance**: grooming, posture, eye contact;
+- **behavior**: psychomotor slowing/agitation;
+- **speech**: volume, latency, rate;
+- **mood**: subjective;
+- **affect**: range, reactivity, congruence;
+- **thought form**: biasanya linear, tetapi dapat slowed;
+- **thought content**: guilt, hopelessness, worthlessness, nihilism, psychosis, suicide/homicide;
+- **perception**: hallucination bila psychotic depression;
+- **cognition**: attention, memory, executive function;
+- insight dan judgment.
+
+Classic clue severe melancholic picture:
+
+- marked anhedonia;
+- non-reactive mood;
+- early morning awakening;
+- diurnal variation;
+- psychomotor change;
+- excessive guilt;
+- appetite/weight loss.
+
+### 8. Suicide Risk Assessment — Wajib, Bukan “Checklist Sekali”
+
+Tanyakan secara langsung:
+
+- “Apakah pernah merasa hidup tidak layak dijalani?”
+- “Apakah terpikir untuk mati atau menyakiti diri?”
+- “Apakah ada rencana?”
+- “Apakah ada niat untuk menjalankan rencana?”
+- “Apakah sudah menyiapkan alat/tempat/waktu?”
+- “Apakah pernah mencoba sebelumnya?”
+- “Apa yang membuat Anda tetap bertahan?”
+
+Risk factors penting:
+
+- prior suicide attempt;
+- current plan + intent + access to lethal means;
+- severe hopelessness;
+- agitation/insomnia;
+- psychosis/command hallucination;
+- substance use;
+- recent major loss;
+- recent discharge;
+- social isolation;
+- severe pain/medical illness;
+- family history suicide.
+- Protective factors dapat menurunkan risiko tetapi tidak “membatalkan” red flags.
+
+Immediate escalation bila:
+
+- imminent intent/plan;
+- recent serious attempt;
+- inability to maintain safety;
+- severe psychosis/catatonia;
+- severe self-neglect/dehydration;
+- intoxication dengan high-risk behavior.
+
+> [!highyield] Poin penting
+> Alat prediksi risiko tidak boleh menggantikan clinical formulation dan safety planning.
+
+### 9. Neurobiologi Depresi — Bukan “Serotonin Rendah Saja”
+
+MDD merupakan gangguan heterogen yang melibatkan interaksi:
+
+- genetic vulnerability dan epigenetics;
+- stress-response/HPA-axis dysregulation;
+- monoaminergic systems (serotonin, norepinephrine, dopamine);
+- glutamate/GABA;
+- neuroplasticity dan BDNF-related pathways;
+- reward circuitry;
+- inflammatory/immune signaling pada subset pasien;
+- sleep/circadian regulation;
+- social adversity dan psychological learning.
+- Monoamine hypothesis membantu menjelaskan sebagian mekanisme obat, tetapi tidak cukup menjelaskan etiologi MDD. Efek klinis antidepressant juga melibatkan downstream neuroplastic changes yang membutuhkan waktu.
+
+![Ilustrasi pendukung: 9. Neurobiologi Depresi — Bukan “Serotonin Rendah Saja”](https://lh3.googleusercontent.com/d/1Y1LEigCj1iA7yPz82Fa9F_Yt0WND6Fqk)
+
+[Gambar 5.1. Faktor biologis yang terlibat dalam patogenesis depresi, menggambarkan bahwa depresi bersifat multifaktorial dan tidak dapat direduksi menjadi satu neurotransmiter. Sumber: Sameem Arif, Wikimedia Commons, “Depression biological factors.jpg” (CC BY-SA 4.0).](https://commons.wikimedia.org/wiki/File:Depression_biological_factors.jpg)
+
 ## Flashcard {kartu}
 
-- [Gangguan Mood: Depresi] Apa yang dimaksud dengan Depressive disorder pada Gangguan Mood: Depresi? :: Sindrom yang mencakup perubahan mood, minat/pleasure, kognisi, fungsi vegetatif, dan fungsi sehari-hari. Sedih normal dapat terjadi setelah stresor, tetapi depressive episode ditandai pola gejala yang menetap, mengganggu fungsi, dan tidak lebih baik dijelaskan oleh kondisi lain
-- [Gangguan Mood: Depresi] Jelaskan: Dua gejala inti yang paling penting pada Gangguan Mood: Depresi. :: Depressed mood dan loss of interest/pleasure (anhedonia)
-- [Gangguan Mood: Depresi] Apa jawaban atau kesimpulan untuk petunjuk berikut: Jebakan soal: “pasien depresi pada Gangguan Mood: Depresi? :: Langsung SSRI” belum tentu benar. Bila terdapat riwayat mania/hypomania, diagnosis dan strategi terapi berubah; antidepressant monotherapy dapat berisiko pada bipolar disorder
-- [Gangguan Mood: Depresi] Apa yang dimaksud dengan Duka pada Gangguan Mood: Depresi? :: Respons normal terhadap kehilangan. Namun bereavement tidak “melindungi” pasien dari MDD; evaluasi severity, pervasive anhedonia/hopelessness, guilt patologis, functional collapse, dan suicidality
-- [Gangguan Mood: Depresi] Apa yang perlu diketahui tentang thought content pada Gangguan Mood: Depresi? :: Guilt, hopelessness, worthlessness, nihilism, psychosis, suicide/homicide
-- [Prinsip Tatalaksana — Sesuai Severity dan Preferensi] Sebutkan tujuan terapi pada Prinsip Tatalaksana — Sesuai Severity dan Preferensi. :: • Remission gejala
-  • Pemulihan fungsi
-  • Mencegah suicide/self-harm
-  • Recovery kualitas hidup
-  • Mencegah relapse/recurrence
-- [Prinsip Tatalaksana — Sesuai Severity dan Preferensi] Sebutkan hal-hal penting tentang Semua pasien pada Prinsip Tatalaksana — Sesuai Severity dan Preferensi (Gangguan Mood: Depresi). :: • Psychoeducation
-  • Shared decision-making
-  • Sleep, physical activity, substance use, nutrition
-  • Treatment comorbidities
-  • Social support
-  • Safety plan bila ada suicide risk
-- [Prinsip Tatalaksana — Sesuai Severity dan Preferensi] Sebutkan hal-hal penting tentang Mild/less severe depression pada Prinsip Tatalaksana — Sesuai Severity dan Preferensi. :: • Guided self-help, behavioral activation, CBT, interpersonal therapy, exercise, atau intervensi psikologis lain dapat menjadi pilihan awal
-  • Obat tidak selalu wajib sebagai first step
-- [Prinsip Tatalaksana — Sesuai Severity dan Preferensi] Sebutkan hal-hal penting tentang Moderate–severe depression pada Prinsip Tatalaksana — Sesuai Severity dan Preferensi (Gangguan Mood: Depresi). :: • Antidepressant dan/atau evidence-based psychotherapy
-  • Combination treatment sering dipilih pada gejala lebih berat, recurrent, atau functional impairment besar
-- [Antidepressant — Pilih Berdasarkan Profil Pasien] Sebutkan hal-hal penting tentang Common first-line options dalam guideline modern pada Antidepressant — Pilih Berdasarkan Profil Pasien. :: • SSRIs
-  • SNRIs
-  • Bupropion
-  • Mirtazapine
-  • Vortioxetine dan agen lain sesuai negara/availability
-- [Inadequate Response & Treatment-Resistant Depression] Sebutkan hal-hal penting tentang Strategi setelah inadequate response pada Inadequate Response & Treatment-Resistant Depression. :: • Optimize dose/duration
-  • Switch antidepressant
-  • Combine antidepressants pada kasus terpilih
-  • Add psychotherapy
-  • Augmentation dengan second-generation antipsychotic tertentu
-  • Lithium atau thyroid augmentation pada kondisi terpilih
-  • Ketamine/esketamine pada TRD di specialist setting
-  • RTMS
-  • ECT
-- [Maintenance & Relapse Prevention] Sebutkan hal-hal penting tentang Pertimbangkan durasi lebih panjang bila pada Maintenance & Relapse Prevention. :: • Recurrent episodes
-  • Severe episode
-  • Psychotic features
-  • Residual symptoms
-  • Prior relapse setelah stop
-  • Persistent psychosocial stress
-  • Comorbid psychiatric disorder
-  • Suicide risk history
-- [Maintenance & Relapse Prevention] Sebutkan hal-hal penting tentang Relapse prevention pada Maintenance & Relapse Prevention (Gangguan Mood: Depresi). :: • Continue effective treatment
-  • Gradual taper jika penghentian diputuskan
-  • Monitor early warning signs
-  • Maintain sleep/activity structure
-  • Treat substance use
-  • Psychotherapy/MBCT pada pasien terpilih
-  • Family/support system
-- [Functional] Apa korelasi klinis dari Functional (Gangguan Mood: Depresi)? :: Pada pasien lansia, depresi dapat tampak terutama sebagai keluhan kognitif, somatik, atau apati. Jangan langsung menyebut “demensia” tanpa menilai mood, dan sebaliknya jangan menutup evaluasi neurocognitive disorder hanya karena pasien depresi.
-- [Suicide Risk Assessment — Wajib, Bukan “Checklist Sekali”] Apa poin high-yield (pearl) tentang Suicide Risk Assessment — Wajib, Bukan “Checklist Sekali”? :: Alat prediksi risiko tidak boleh menggantikan clinical formulation dan safety planning.
-- [ECT, rTMS, Ketamine/Esketamine] Apa korelasi klinis dari ECT, rTMS, Ketamine/Esketamine? :: “ECT = terapi terakhir yang berbahaya” adalah stigma, bukan prinsip evidence-based. Pada severe psychotic/catatonic/suicidal depression, ECT dapat menjadi pilihan yang sangat tepat.
-- [Depresi dengan Catatonia] Apa clue praktikum untuk Depresi dengan Catatonia? :: Stupor; mutism; negativism; posturing; waxy flexibility; refusal to eat/drink; echolalia/echopraxia; unexplained excitement.
+- [Diagnosis] Sebutkan dua gejala inti pada suatu episode depresi. :: Mood depresif dan hilang minat (anhedonia).
+- [Diagnosis] Berapa lama durasi minimal sebuah episode depresi itu? :: Dua minggu.
+- [Diagnosis] Apa yang wajib ditanyakan sebelum mendiagnosis depresi unipolar? :: Riwayat mania atau hipomania.
+- [Diagnosis] Apa yang wajib dinilai pada setiap pasien depresi? :: Risiko bunuh diri.
+- [Tata laksana] Golongan antidepresan apa pilihan awal pada depresi itu? :: SSRI.
+- [Tata laksana] Berapa lama efek antidepresan baru mulai terasa pasien? :: Sekitar 2–4 minggu.
+- [Tata laksana] Terapi apa dipertimbangkan pada depresi berat yang mengancam? :: Terapi elektrokonvulsif (ECT).
+- [Tata laksana] Penyakit fisik apa perlu disingkirkan pada gejala depresi? :: Hipotiroidisme.

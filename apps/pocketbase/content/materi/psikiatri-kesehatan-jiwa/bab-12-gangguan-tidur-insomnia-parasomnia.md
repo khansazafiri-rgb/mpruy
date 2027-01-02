@@ -12,17 +12,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - Membedakan NREM disorders of arousal, REM sleep behavior disorder, nightmare disorder, dan recurrent isolated sleep paralysis.
 - Menilai risiko cedera, suicide risk, serta kebutuhan rujukan ke sleep specialist.
 
-## High-Yield Core — Insomnia Bukan Sekadar “Tidur Sedikit” {highyield}
-
-Insomnia disorder ditandai kesulitan memulai tidur, mempertahankan tidur, atau bangun terlalu dini yang terjadi walaupun pasien memiliki kesempatan dan kondisi yang memadai untuk tidur, disertai distress atau gangguan fungsi pada siang hari. Durasi tidur yang pendek saja tidak cukup untuk diagnosis. Ada orang yang secara alami membutuhkan tidur lebih sedikit tetapi tidak mengalami distress atau impairment.
-
-Bedakan:
-
-- **Insomnia disorder**: ingin tidur tetapi sulit tidur dan ada konsekuensi siang hari.
-- **Insufficient sleep syndrome/kurang tidur**: waktu tidur sengaja atau karena tuntutan hidup tidak mencukupi; pasien biasanya dapat tidur bila diberi kesempatan.
-- **Circadian rhythm sleep-wake disorder**: waktu tidur tidak sinkron dengan waktu tidur yang diinginkan atau tuntutan sosial.
-- **Sleep deprivation akut**: keadaan sementara akibat kurang tidur, bukan otomatis insomnia disorder.
-
 ## Arsitektur Tidur: NREM dan REM
 
 Tidur normal berulang dalam siklus NREM–REM sepanjang malam. NREM terdiri dari N1, N2, dan N3; N3 adalah slow-wave/deep sleep. N3 relatif lebih dominan pada bagian awal malam, sedangkan episode REM cenderung memanjang pada paruh akhir malam.
@@ -89,6 +78,10 @@ Model 3P membantu memahami transisi insomnia akut menjadi kronik:
 
 > [!klinis] Clinical pearl
 > Pencetus dapat sudah hilang, tetapi perpetuating factors tetap mempertahankan insomnia.
+
+```visual
+{"jenis":"alur","judul":"Model 3P insomnia","langkah":[{"t":"Predisposisi: mudah terjaga, cemas","nada":"info"},{"t":"Pencetus: stres atau sakit","nada":"warn"},{"t":"Pemelihara: tidur siang panjang, lama di kasur, khawatir tidur","nada":"bad"},{"t":"CBT-I menyasar faktor pemelihara","nada":"good"}]}
+```
 
 ## Assessment Insomnia
 
@@ -266,16 +259,6 @@ Pada penggunaan benzodiazepine/Z-drug kronik:
 
 Tujuannya bukan “merebut obat”, tetapi mengurangi harm sambil memberi strategi tidur jangka panjang.
 
-## Parasomnia: High-Yield Core {highyield}
-
-- Parasomnias adalah perilaku, pengalaman, atau fenomena tidak diinginkan yang muncul saat masuk tidur, selama tidur, atau ketika terbangun.
-
-Kelompok klinis utama:
-
-- **NREM disorders of arousal**: confusional arousals, sleepwalking, sleep terrors.
-- **REM-related**: REM sleep behavior disorder, nightmare disorder, recurrent isolated sleep paralysis.
-- Fenomena lain termasuk sleep-related eating disorder dan sexsomnia pada spektrum NREM tertentu.
-
 ## NREM Disorders of Arousal
 
 Ciri khas:
@@ -332,6 +315,10 @@ Ciri:
 - risiko cedera pasien dan bed partner.
 
 Diagnosis RBD umumnya memerlukan video-polysomnography yang menunjukkan REM sleep without atonia dan membantu menyingkirkan mimics.
+
+```visual
+{"jenis":"banding","judul":"Parasomnia NREM atau RBD","panel":[{"judul":"NREM","nilai":["Sepertiga awal malam","Sedikit atau tidak ingat","Sering pada anak"],"sub":"tidur berjalan, teror malam","nada":"info"},{"judul":"REM behavior disorder","nilai":["Menjelang pagi","Ingat mimpinya","Dapat mendahului penyakit neurodegeneratif"],"nada":"warn"}],"baris":["Waktu","Ingatan","Kaitan"]}
+```
 
 ## RBD dan Neurodegenerasi
 
@@ -415,21 +402,6 @@ Pada parasomnia dengan risiko cedera:
 - hindari alcohol dan sleep deprivation,
 - evaluasi apakah pasien aman untuk mengemudi bila mengalami severe daytime sleepiness.
 
-## Jebakan Soal & Clinical Pearls {highyield}
-
-- “Tidur <6 jam” ≠ otomatis insomnia.
-- Insomnia = difficulty sleeping despite adequate opportunity + daytime impact.
-- Mania = decreased need for sleep; insomnia = wants sleep but cannot sleep.
-- PSG bukan pemeriksaan rutin untuk insomnia.
-- CBT-I = first-line chronic insomnia.
-- Sleep hygiene alone ≠ CBT-I.
-- NREM parasomnia: awal malam, N3, confused, amnesia.
-- Nightmare: REM, akhir malam, dream recall jelas.
-- RBD: dream enactment + REM without atonia; pikirkan synucleinopathy pada onset dewasa/lansia.
-- Sleep paralysis ≠ psychosis.
-- Violent nocturnal behavior atau suspected seizure = specialist evaluation.
-- Safety intervention adalah bagian terapi, bukan tambahan opsional.
-
 ## Rapid Review Algorithm
 
 Pasien mengeluh “susah tidur” →
@@ -451,82 +423,49 @@ Insomnia disorder bukan sekadar jumlah jam tidur, tetapi kesulitan tidur meski a
 
 NREM parasomnias muncul terutama dari N3 pada awal malam dengan confusion dan amnesia. Nightmare berasal dari REM dan biasanya diingat jelas. RBD menyebabkan dream enactment akibat hilangnya REM atonia, berisiko cedera, dan pada onset dewasa/lansia berkaitan kuat dengan alpha-synucleinopathy. Safety counseling selalu penting.
 
+## High-Yield Core — Insomnia Bukan Sekadar “Tidur Sedikit” {highyield}
+
+Insomnia disorder ditandai kesulitan memulai tidur, mempertahankan tidur, atau bangun terlalu dini yang terjadi walaupun pasien memiliki kesempatan dan kondisi yang memadai untuk tidur, disertai distress atau gangguan fungsi pada siang hari. Durasi tidur yang pendek saja tidak cukup untuk diagnosis. Ada orang yang secara alami membutuhkan tidur lebih sedikit tetapi tidak mengalami distress atau impairment.
+
+Bedakan:
+
+- **Insomnia disorder**: ingin tidur tetapi sulit tidur dan ada konsekuensi siang hari.
+- **Insufficient sleep syndrome/kurang tidur**: waktu tidur sengaja atau karena tuntutan hidup tidak mencukupi; pasien biasanya dapat tidur bila diberi kesempatan.
+- **Circadian rhythm sleep-wake disorder**: waktu tidur tidak sinkron dengan waktu tidur yang diinginkan atau tuntutan sosial.
+- **Sleep deprivation akut**: keadaan sementara akibat kurang tidur, bukan otomatis insomnia disorder.
+
+## Parasomnia: High-Yield Core {highyield}
+
+- Parasomnias adalah perilaku, pengalaman, atau fenomena tidak diinginkan yang muncul saat masuk tidur, selama tidur, atau ketika terbangun.
+
+Kelompok klinis utama:
+
+- **NREM disorders of arousal**: confusional arousals, sleepwalking, sleep terrors.
+- **REM-related**: REM sleep behavior disorder, nightmare disorder, recurrent isolated sleep paralysis.
+- Fenomena lain termasuk sleep-related eating disorder dan sexsomnia pada spektrum NREM tertentu.
+
+## Jebakan Soal & Clinical Pearls {highyield}
+
+- “Tidur <6 jam” ≠ otomatis insomnia.
+- Insomnia = difficulty sleeping despite adequate opportunity + daytime impact.
+- Mania = decreased need for sleep; insomnia = wants sleep but cannot sleep.
+- PSG bukan pemeriksaan rutin untuk insomnia.
+- CBT-I = first-line chronic insomnia.
+- Sleep hygiene alone ≠ CBT-I.
+- NREM parasomnia: awal malam, N3, confused, amnesia.
+- Nightmare: REM, akhir malam, dream recall jelas.
+- RBD: dream enactment + REM without atonia; pikirkan synucleinopathy pada onset dewasa/lansia.
+- Sleep paralysis ≠ psychosis.
+- Violent nocturnal behavior atau suspected seizure = specialist evaluation.
+- Safety intervention adalah bagian terapi, bukan tambahan opsional.
+
 ## Flashcard {kartu}
 
-- [Regulasi Tidur: Homeostatic Drive dan Circadian Rhythm] Jelaskan Process S/homeostatic sleep pressure dalam konteks Regulasi Tidur: Homeostatic Drive dan Circadian Rhythm. :: Tekanan tidur meningkat semakin lama seseorang terjaga dan menurun selama tidur.
-- [Regulasi Tidur: Homeostatic Drive dan Circadian Rhythm] Jelaskan Process C/circadian rhythm dalam konteks Regulasi Tidur: Homeostatic Drive dan Circadian Rhythm. :: Ritme biologis sekitar 24 jam yang dipengaruhi suprachiasmatic nucleus, cahaya, melatonin, aktivitas, dan jadwal sosial.
-- [Insomnia Disorder: Gambaran Klinis] Apa yang dimaksud dengan sleep-onset insomnia pada Insomnia Disorder: Gambaran Klinis? :: Sulit memulai tidur
-- [Insomnia Disorder: Gambaran Klinis] Apa yang dimaksud dengan sleep-maintenance insomnia pada Insomnia Disorder: Gambaran Klinis? :: Sering terbangun atau sulit tidur kembali
-- [Insomnia Disorder: Gambaran Klinis] Apa yang dimaksud dengan early-morning awakening pada Insomnia Disorder: Gambaran Klinis? :: Bangun terlalu dini dan tidak dapat tidur kembali.
-- [Model 3P: Predisposing, Precipitating, Perpetuating] Jelaskan Predisposing pada Model 3P: Predisposing, Precipitating, Perpetuating (Gangguan Tidur (Insomnia, Parasomnia)). :: Vulnerability biologis/psikologis, hyperarousal, trait anxiety, riwayat keluarga.
-- [Model 3P: Predisposing, Precipitating, Perpetuating] Jelaskan Precipitating pada Model 3P: Predisposing, Precipitating, Perpetuating (Gangguan Tidur (Insomnia, Parasomnia)). :: Stress, kehilangan, sakit, shift schedule, konflik, ujian.
-- [Model 3P: Predisposing, Precipitating, Perpetuating] Jelaskan Perpetuating pada Model 3P: Predisposing, Precipitating, Perpetuating (Gangguan Tidur (Insomnia, Parasomnia)). :: Tidur terlalu lama di tempat tidur, bangun siang, nap berlebihan, clock-watching, caffeine malam, worry tentang tidur, dan penggunaan tempat tidur untuk aktivitas non-tidur.
-- [CBT-I: Terapi Lini Pertama] Apa yang dimaksud dengan Keunggulan CBT-I pada CBT-I: Terapi Lini Pertama? :: Manfaat dapat menetap setelah terapi selesai dan tidak menimbulkan tolerance atau physical dependence seperti beberapa hypnotic drugs.
-- [Sleep Restriction / Time-in-Bed Restriction] Apa yang dimaksud dengan Safety pada Sleep Restriction / Time-in-Bed Restriction? :: Pendekatan ini perlu dimodifikasi atau dilakukan hati-hati pada pasien dengan risiko jatuh, excessive daytime sleepiness, epilepsi tidak terkontrol, bipolar disorder tertentu, atau pekerjaan yang membutuhkan kewaspadaan tinggi.
-- [Management RBD] Apa yang dimaksud dengan Good-practice priority pada Management RBD (Gangguan Tidur (Insomnia, Parasomnia))? :: Buat lingkungan tidur aman untuk mencegah cedera.
-- [Nightmare Disorder] Jelaskan Nightmare pada Nightmare Disorder (Gangguan Tidur (Insomnia, Parasomnia)). :: Lebih sering paruh akhir malam, dream recall jelas, pasien cepat fully alert.
-- [Nightmare Disorder] Apa yang dimaksud dengan Sleep terror pada Nightmare Disorder (Gangguan Tidur (Insomnia, Parasomnia))? :: Awal malam/N3, autonomic arousal berat, sulit dibangunkan, recall minimal.
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang perlu diketahui tentang Insomnia disorder pada Gangguan Tidur (Insomnia, Parasomnia)? :: Ingin tidur tetapi sulit tidur dan ada konsekuensi siang hari
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang perlu diketahui tentang Insufficient sleep syndrome/kurang tidur pada Gangguan Tidur (Insomnia, Parasomnia)? :: Waktu tidur sengaja atau karena tuntutan hidup tidak mencukupi; pasien biasanya dapat tidur bila diberi kesempatan
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang perlu diketahui tentang Circadian rhythm sleep-wake disorder pada Gangguan Tidur (Insomnia, Parasomnia)? :: Waktu tidur tidak sinkron dengan waktu tidur yang diinginkan atau tuntutan sosial
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang perlu diketahui tentang Sleep deprivation akut pada Gangguan Tidur (Insomnia, Parasomnia)? :: Keadaan sementara akibat kurang tidur, bukan otomatis insomnia disorder
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang dimaksud dengan Parasomnias pada Gangguan Tidur (Insomnia, Parasomnia)? :: Perilaku, pengalaman, atau fenomena tidak diinginkan yang muncul saat masuk tidur, selama tidur, atau ketika terbangun
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang perlu diketahui tentang NREM disorders of arousal pada Gangguan Tidur (Insomnia, Parasomnia)? :: Confusional arousals, sleepwalking, sleep terrors
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang perlu diketahui tentang REM-related pada Gangguan Tidur (Insomnia, Parasomnia)? :: REM sleep behavior disorder, nightmare disorder, recurrent isolated sleep paralysis
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang dimaksud dengan Insomnia pada Gangguan Tidur (Insomnia, Parasomnia)? :: Difficulty sleeping despite adequate opportunity + daytime impact
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang dimaksud dengan CBT-I pada Gangguan Tidur (Insomnia, Parasomnia)? :: First-line chronic insomnia
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang perlu diketahui tentang RBD pada Gangguan Tidur (Insomnia, Parasomnia)? :: Dream enactment + REM without atonia; pikirkan synucleinopathy pada onset dewasa/lansia
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang dimaksud dengan Violent nocturnal behavior atau suspected seizure pada Gangguan Tidur (Insomnia, Parasomnia)? :: Specialist evaluation
-- [Gangguan Tidur (Insomnia, Parasomnia)] Apa yang dimaksud dengan Safety intervention pada Gangguan Tidur (Insomnia, Parasomnia)? :: Bagian terapi, bukan tambahan opsional
-- [Arsitektur Tidur: NREM dan REM] Sebutkan hal-hal penting tentang Implikasi klinis pada Arsitektur Tidur: NREM dan REM (Gangguan Tidur (Insomnia, Parasomnia)). :: • Sleepwalking, sleep terror, dan confusional arousal paling sering muncul dari N3 pada sepertiga awal malam
-  • Nightmare disorder dan REM sleep behavior disorder (RBD) lebih berkaitan dengan REM dan cenderung lebih menonjol pada paruh akhir malam
-  • Waktu episode adalah petunjuk diagnostik penting
-- [Regulasi Tidur: Homeostatic Drive dan Circadian Rhythm] Sebutkan hal-hal penting tentang Tidur dipengaruhi dua proses besar pada Regulasi Tidur: Homeostatic Drive dan Circadian Rhythm. :: • Process S/homeostatic sleep pressure: tekanan tidur meningkat semakin lama seseorang terjaga dan menurun selama tidur
-  • Process C/circadian rhythm: ritme biologis sekitar 24 jam yang dipengaruhi suprachiasmatic nucleus, cahaya, melatonin, aktivitas, dan jadwal sosial
-- [Klasifikasi Modern Sleep-Wake Disorders] Sebutkan ICD-11 menempatkan sleep-wake disorders sebagai kelompok tersendiri, termasuk pada Klasifikasi Modern Sleep-Wake Disorders. :: • Insomnia disorders
-  • Hypersomnolence disorders
-  • Sleep-related breathing disorders
-  • Circadian rhythm sleep-wake disorders
-  • Sleep-related movement disorders
-  • Parasomnia disorders
-  • Dan specified sleep disorders lainnya
-- [Insomnia Disorder: Gambaran Klinis] Sebutkan keluhan utama pada Insomnia Disorder: Gambaran Klinis. :: • Sleep-onset insomnia: sulit memulai tidur
-  • Sleep-maintenance insomnia: sering terbangun atau sulit tidur kembali
-  • Early-morning awakening: bangun terlalu dini dan tidak dapat tidur kembali
-- [Pemeriksaan Penunjang] Sebutkan hal-hal penting tentang PSG dipertimbangkan bila pada Pemeriksaan Penunjang (Gangguan Tidur (Insomnia, Parasomnia)). :: • Dicurigai OSA atau sleep-related breathing disorder
-  • Dicurigai periodic limb movement disorder
-  • Ada violent/atypical parasomnia
-  • Perlu membedakan parasomnia dari nocturnal epilepsy
-  • Insomnia resisten dengan diagnosis meragukan
-  • Atau evaluasi RBD
-- [CBT-I: Terapi Lini Pertama] Sebutkan komponen utama pada CBT-I: Terapi Lini Pertama. :: • Stimulus control
-  • Sleep restriction/time-in-bed restriction
-  • Cognitive restructuring
-  • Relaxation
-  • Sleep hygiene sebagai komponen pendukung
-  • Monitoring dengan sleep diary
-- [Triggers NREM Parasomnia] Sebutkan faktor pemicu/precipitant pada Triggers NREM Parasomnia. :: • Sleep deprivation
-  • Irregular sleep schedule
-  • Stress
-  • Fever pada anak
-  • Alcohol
-  • Beberapa obat
-  • OSA atau kondisi lain yang meningkatkan arousals
-  • Lingkungan baru
-- [Management NREM Parasomnia] Sebutkan hal-hal penting tentang Prioritas pertama adalah safety pada Management NREM Parasomnia. :: • Amankan jendela/pintu
-  • Jauhkan benda tajam
-  • Pertimbangkan tidur di lantai rendah bila risiko jatuh
-  • Hindari deprivation dan alcohol
-  • Tangani OSA atau trigger lain
-  • Edukasi keluarga agar tidak melakukan konfrontasi kasar saat episode
-- [Parasomnia vs Nocturnal Seizure] Sebutkan hal-hal penting tentang Curiga nocturnal epilepsy bila pada Parasomnia vs Nocturnal Seizure. :: • Episode sangat stereotyped
-  • Durasi sangat singkat
-  • Frekuensi tinggi dalam satu malam
-  • Gerakan tonic/dystonic yang konsisten
-  • Muncul pada berbagai fase malam
-  • Postictal features atau daytime seizure history
-- [Insomnia Disorder: Gambaran Klinis] Apa poin high-yield (pearl) tentang Insomnia Disorder: Gambaran Klinis? :: Insomnia disorder adalah diagnosis klinis berbasis keluhan malam + konsekuensi siang hari + kesempatan tidur yang memadai.
-- [Model 3P: Predisposing, Precipitating, Perpetuating] Apa korelasi klinis dari Model 3P: Predisposing, Precipitating, Perpetuating? :: Pencetus dapat sudah hilang, tetapi perpetuating factors tetap mempertahankan insomnia.
-- [Differential Diagnosis: Jangan Label Semua “Insomnia”] Apa jebakan yang sering muncul pada soal tentang Differential Diagnosis: Jangan Label Semua “Insomnia”? :: Pada mania, pasien sering merasa tidak membutuhkan tidur dan tetap bertenaga; pada insomnia, pasien ingin tidur tetapi tidak bisa dan biasanya merasa terganggu.
-- [Cognitive Therapy, Relaxation, dan Sleep Hygiene] Apa poin high-yield (pearl) tentang Cognitive Therapy, Relaxation, dan Sleep Hygiene? :: Sleep hygiene penting, tetapi sleep hygiene education ALONE bukan terapi first-line yang cukup untuk chronic insomnia.
-- [RBD dan Neurodegenerasi] Apa korelasi klinis dari RBD dan Neurodegenerasi? :: RBD baru pada orang dewasa/lansia bukan sekadar “mimpi aktif”. Evaluasi neurologis dan follow-up jangka panjang dapat diperlukan.
+- [Insomnia] Apa syarat utama diagnosis insomnia pada seorang pasien? :: Sulit tidur walau ada kesempatan, mengganggu siang.
+- [Insomnia] Apa terapi lini pertama pada gangguan insomnia kronik? :: Terapi kognitif perilaku untuk insomnia (CBT-I).
+- [Insomnia] Sebutkan contoh edukasi higiene tidur yang baik. :: Jam tetap, hindari kafein dan gawai.
+- [Gangguan lain] Pada fase tidur apa sleepwalking paling sering terjadi? :: NREM tidur dalam (N3).
+- [Gangguan lain] Apa beda night terror dengan mimpi buruk (nightmare)? :: Night terror tak diingat, fase NREM.
+- [Gangguan lain] Sebutkan gejala khas pada penyakit narkolepsi seorang pasien. :: Kantuk berlebih, katapleksi, halusinasi, sleep paralysis.
+- [Gangguan lain] Apa gejala yang mengarah pada sleep apnea obstruktif? :: Mendengkur, henti napas, kantuk siang.
+- [Gangguan lain] Apa pemeriksaan baku untuk menilai gangguan tidur pasien? :: Polisomnografi.

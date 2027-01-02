@@ -75,6 +75,10 @@ Hemidesmosome tidak menghubungkan dua sel, melainkan menambatkan basal surface s
 > [!highyield] High-yield
 > Tight = seal; adherens/desmosome = anchor antarsel; gap = communication; hemidesmosome = anchor ke basement membrane.
 
+```visual
+{"jenis":"pasangan","judul":"Taut antarsel","pasangan":[{"a":"Tight junction","b":"Menyegel celah"},{"a":"Zonula adherens","b":"Sabuk perlekatan aktin"},{"a":"Desmosom","b":"Titik kuat pada filamen intermediat"},{"a":"Gap junction","b":"Saluran komunikasi"},{"a":"Hemidesmosom","b":"Melekatkan sel ke membran basal"}]}
+```
+
 ## Prinsip Klasifikasi Epitel
 
 ![Klasifikasi epitel berdasarkan jumlah lapisan dan bentuk sel.](https://lh3.googleusercontent.com/d/1wKrqe_YHdlIF6eJRy-18AMwQMqudq5lQ "OpenStax College, CC BY 3.0 via Wikimedia Commons")
@@ -99,6 +103,10 @@ Bentuk sel:
 - columnar = lebih tinggi daripada lebar.
 
 Pada stratified epithelium, penamaan mengikuti bentuk sel paling superfisial, bukan bentuk sel basal.
+
+```visual
+{"jenis":"pohon","judul":"Menentukan jenis epitel","simpul":{"l":{"tanya":"Berapa lapis sel?","opsi":[{"t":"Satu","ke":"a"},{"t":"Lebih dari satu","ke":"b"}]},"a":{"tanya":"Bentuk sel?","opsi":[{"t":"Gepeng","ke":"s1"},{"t":"Kubus","ke":"s2"},{"t":"Silindris","ke":"s3"}]},"b":{"tanya":"Sel permukaan?","opsi":[{"t":"Gepeng","ke":"t1"},{"t":"Kubah, bisa meregang","ke":"t2"}]},"s1":{"hasil":"Selapis gepeng","alasan":"Alveolus, endotel","nada":"info"},"s2":{"hasil":"Selapis kubus","alasan":"Tubulus ginjal","nada":"info"},"s3":{"hasil":"Selapis silindris","alasan":"Usus","nada":"info"},"t1":{"hasil":"Berlapis gepeng","alasan":"Kulit, esofagus","nada":"warn"},"t2":{"hasil":"Transisional","alasan":"Kandung kemih","nada":"good"}},"labelHasil":"Jenis epitel","mulai":"l"}
+```
 
 ## Simple Epithelium
 
@@ -331,6 +339,15 @@ Epithelial malignancy disebut carcinoma. Kemampuan sel menembus basement membran
 
 Gangguan cell junctions juga dapat menghasilkan blistering disease pada kulit, tetapi mekanisme imunologinya dipelajari lebih lanjut pada blok terkait.
 
+## Tambahan: Kelenjar dan Perlekatan Sel
+
+- **Kelenjar endokrin** tanpa duktus, tersusun sebagai korda atau kelompok di antara kapiler **fenestrata** (contoh: adrenal). **Tiroid** unik karena hormonnya disimpan di luar sel, dalam lumen folikel.
+- Sel penghasil **steroid**: banyak SER, mitokondria tubular, tetes lipid. Sel penghasil **peptida**: banyak RER dan granula sekretori.
+- **Sel mioepitel** berada di antara sel sekretori dan lamina basal; kontraksinya mendorong sekret.
+- **Parotis** serosa; **submandibula** campuran dominan serosa; **kelenjar Brunner** (submukosa duodenum) mukosa alkalis.
+- Membrana basalis paling mudah terlihat dengan **PAS**.
+- Autoantibodi **desmoglein** menyerang desmosom; kerusakan **hemidesmosom** melepaskan epitel dari membrana basalis.
+
 ## Checklist Identifikasi Cepat untuk Praktikum {praktikum}
 
 Saat melihat slide epitel, cek:
@@ -396,78 +413,27 @@ Gland:
 
 ## Flashcard {kartu}
 
-- [Mekanisme Pelepasan Sekret] Apa yang dimaksud dengan Merocrine pada Mekanisme Pelepasan Sekret? :: Produk dilepas melalui exocytosis tanpa kehilangan bagian sel. Contoh: salivary glands, exocrine pancreas, eccrine sweat glands.
-- [Mekanisme Pelepasan Sekret] Apa yang dimaksud dengan Apocrine pada Mekanisme Pelepasan Sekret? :: Bagian apikal sel ikut terlepas bersama produk sekret. Contoh klasik: lipid secretion pada mammary gland.
-- [Mekanisme Pelepasan Sekret] Apa yang dimaksud dengan Holocrine pada Mekanisme Pelepasan Sekret? :: Seluruh sel menjadi bagian dari sekret dan mati. Contoh: sebaceous gland.
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan Epitel pada Jaringan Dasar: Epitel? :: Rapat, polarized, avascular, melekat pada basement membrane, regeneratif
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan simple pada Jaringan Dasar: Epitel? :: Satu lapis
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan stratified pada Jaringan Dasar: Epitel? :: ≥2 lapis
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan pseudostratified pada Jaringan Dasar: Epitel? :: Satu lapis yang tampak berlapis
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan transitional/urothelium pada Jaringan Dasar: Epitel? :: Epitel urinary tract dengan umbrella cells
-- [Jaringan Dasar: Epitel] Apa bentuk sel pada Jaringan Dasar: Epitel? :: Squamous, cuboidal, columnar
-- [Jaringan Dasar: Epitel] Apa yang perlu diingat tentang Simple squamous pada Jaringan Dasar: Epitel? :: Difusi/filtrasi
-- [Jaringan Dasar: Epitel] Apa yang perlu diingat tentang Simple cuboidal pada Jaringan Dasar: Epitel? :: Sekresi/absorpsi
-- [Jaringan Dasar: Epitel] Apa yang perlu diingat tentang Simple columnar pada Jaringan Dasar: Epitel? :: Absorpsi/sekresi
-- [Jaringan Dasar: Epitel] Apa yang perlu diingat tentang Stratified squamous pada Jaringan Dasar: Epitel? :: Proteksi abrasi
-- [Jaringan Dasar: Epitel] Apa yang perlu diingat tentang Pseudostratified ciliated pada Jaringan Dasar: Epitel? :: Respiratory tract
-- [Jaringan Dasar: Epitel] Apa yang perlu diingat tentang Urothelium pada Jaringan Dasar: Epitel? :: Distensi + barrier urin
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan adherens/desmosome pada Jaringan Dasar: Epitel? :: Anchor
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan gap pada Jaringan Dasar: Epitel? :: Communication
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan hemidesmosome pada Jaringan Dasar: Epitel? :: Basement membrane
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan microvilli pada Jaringan Dasar: Epitel? :: Actin, absorpsi
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan stereocilia pada Jaringan Dasar: Epitel? :: Long actin-based microvilli
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan motile cilia pada Jaringan Dasar: Epitel? :: Microtubules, gerak
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan endocrine pada Jaringan Dasar: Epitel? :: Tanpa duct
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan merocrine pada Jaringan Dasar: Epitel? :: Exocytosis
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan apocrine pada Jaringan Dasar: Epitel? :: Apical part lepas
-- [Jaringan Dasar: Epitel] Apa yang dimaksud dengan holocrine pada Jaringan Dasar: Epitel? :: Whole cell lepas
-- [Peta Besar Jaringan Epitel] Sebutkan ciri kunci yang hampir selalu dicari saat melihat preparat pada Jaringan Dasar: Epitel. :: • Sel tersusun rapat
-  • Mempunyai free/apical surface
-  • Melekat pada basement membrane
-  • Avaskular, sehingga nutrisi diperoleh melalui difusi dari jaringan ikat di bawahnya
-  • Umumnya memiliki kemampuan regenerasi tinggi
-  • Menunjukkan polaritas struktural dan fungsional
-- [Basement Membrane dan Basal Lamina] Sebutkan fungsi utama basement membrane pada Basement Membrane dan Basal Lamina. :: • Memberi mechanical support
-  • Mempertahankan polaritas dan organisasi jaringan
-  • Menjadi filter selektif pada lokasi tertentu
-  • Menjadi scaffold untuk regenerasi
-  • Membatasi dan mengarahkan migrasi sel
-- [Simple Squamous Epithelium] Sebutkan contoh lokasi pada Simple Squamous Epithelium. :: • Alveoli paru
-  • Endothelium pembuluh darah dan limfatik
-  • Mesothelium rongga serosa
-  • Parietal layer Bowman capsule
-- [Simple Columnar Epithelium] Sebutkan lokasi umum pada Simple Columnar Epithelium. :: • Lambung
-  • Usus
-  • Gallbladder
-  • Sebagian tractus genitalis wanita
-- [Transitional Epithelium / Urothelium] Sebutkan ciri penting pada Transitional Epithelium / Urothelium. :: • Basal cells kecil
-  • Intermediate cells berbentuk polyhedral
-  • Superficial umbrella cells besar dan dapat tampak dome-shaped saat relaksasi
-  • Saat organ teregang, epitel menjadi lebih tipis dan umbrella cells tampak lebih pipih
-  • Apical membrane mengandung uroplakin yang membantu membentuk barrier terhadap urin
-- [Stereocilia] Sebutkan contoh klasik pada Stereocilia (Jaringan Dasar: Epitel). :: • Epididymis
-  • Sensory hair cells telinga dalam, meskipun fungsi dan organisasinya berbeda
-- [Simple versus Compound Glands] Sebutkan contoh pola yang sering ditanya pada Simple versus Compound Glands. :: • Intestinal gland = simple tubular
-  • Eccrine sweat gland = simple coiled tubular
-  • Sebaceous gland = simple branched acinar/alveolar
-  • Salivary glands dan exocrine pancreas = compound glands
-- [Strategi Identifikasi Preparat Epitel] Sebutkan urutan atau langkah pada Strategi Identifikasi Preparat Epitel? :: • Temukan lumen/free surface
-  • Tentukan simple, stratified, pseudostratified, atau transitional
-  • Jika stratified, lihat bentuk sel paling superfisial
-  • Cari specializations: cilia, brush border, keratin, umbrella cells
-  • Cari goblet cells atau pola secretory units bila ada
-  • Cocokkan dengan organ context
-- [Strategi Identifikasi Preparat Epitel] Sebutkan contoh cepat pada Strategi Identifikasi Preparat Epitel. :: • Alveolus → simple squamous
-  • Renal tubule → simple cuboidal
-  • Small intestine → simple columnar + brush border/goblet cells
-  • Trachea → pseudostratified ciliated columnar + goblet cells
-  • Esophagus → non-keratinized stratified squamous
-  • Skin → keratinized stratified squamous
-  • Urinary bladder → transitional/urothelium
-- [Basement Membrane dan Basal Lamina] Apa korelasi klinis dari Basement Membrane dan Basal Lamina? :: Invasi carcinoma menembus basement membrane. Karena itu, konsep “belum menembus” versus “sudah menembus” basement membrane penting secara klinis walaupun detail staging dipelajari lebih lanjut di patologi.
-- [Cell Junctions] Apa poin high-yield (pearl) tentang Cell Junctions (Jaringan Dasar: Epitel)? :: Tight = seal; adherens/desmosome = anchor antarsel; gap = communication; hemidesmosome = anchor ke basement membrane.
-- [Simple Squamous Epithelium] Apa clue praktikum untuk Simple Squamous Epithelium? :: Jangan menilai ketebalan sitoplasma saja. Cari inti pipih yang sejajar dengan permukaan dan hanya satu lapis.
-- [Pseudostratified Columnar Epithelium] Apa jebakan yang sering muncul pada soal tentang Pseudostratified Columnar Epithelium? :: “tampak banyak lapis” tidak otomatis berarti stratified. Tanyakan apakah semua sel menyentuh basal lamina.
-- [Transitional Epithelium / Urothelium] Apa clue praktikum untuk Transitional Epithelium / Urothelium? :: Umbrella cells merupakan clue terkuat. Jangan menilai urothelium hanya dari jumlah lapisan karena ketebalannya berubah sesuai distensi.
-- [Motile Cilia] Apa poin high-yield (pearl) tentang Motile Cilia (Jaringan Dasar: Epitel)? :: Microvilli/stereocilia berbasis actin; motile cilia berbasis microtubules.
-- [Mekanisme Pelepasan Sekret] Bagaimana cara mengingat Mekanisme Pelepasan Sekret (Jaringan Dasar: Epitel)? :: Mero = membrane fusion/exocytosis; apo = apical portion ikut lepas; holo = whole cell lepas.
+- [Sifat dan klasifikasi] Apa saja ciri utama dari jaringan epitel? :: Sel rapat, matriks minimal, polar, avaskular, di atas membrana basalis.
+- [Sifat dan klasifikasi] Dari mana epitel memperoleh nutrisi bila avaskular? :: Difusi dari kapiler jaringan ikat di bawahnya.
+- [Sifat dan klasifikasi] Bagaimana epitel berlapis diberi nama menurut bentuk selnya? :: Dari bentuk sel lapisan paling superfisial.
+- [Sifat dan klasifikasi] Mengapa epitel pseudostratified bukan termasuk epitel berlapis? :: Semua selnya menyentuh lamina basal.
+- [Sifat dan klasifikasi] Di mana saja epitel skuamosa simpleks dapat ditemukan? :: Alveoli, endotel, mesotel, lapisan parietal Bowman.
+- [Sifat dan klasifikasi] Epitel apa yang melapisi bagian dalam trakea? :: Pseudostratified silindris bersilia dengan sel goblet.
+- [Sifat dan klasifikasi] Epitel apa yang melapisi esofagus pada manusia? :: Skuamosa berlapis tidak berkeratin.
+- [Sifat dan klasifikasi] Apa tanda khas urotelium pada preparat kandung kemih? :: Sel payung (umbrella cell) di permukaan.
+- [Polaritas dan taut] Apa dua komponen utama penyusun lamina basal? :: Kolagen tipe IV dan laminin.
+- [Polaritas dan taut] Taut apa yang menutup celah antar sel epitel? :: Tight junction (zonula occludens).
+- [Polaritas dan taut] Taut apa yang kuat dan mengikat filamen intermediat? :: Desmosom (macula adherens).
+- [Polaritas dan taut] Taut apa yang menghubungkan filamen aktin antar sel? :: Zonula adherens.
+- [Polaritas dan taut] Taut apa yang memungkinkan ion berpindah antar sel? :: Gap junction.
+- [Polaritas dan taut] Struktur apa yang mengikat sel epitel ke lamina basal? :: Hemidesmosom melalui integrin.
+- [Spesialisasi apikal] Apa beda mikrovili dengan silia motil pada epitel? :: Mikrovili berinti aktin; silia berinti mikrotubulus 9+2.
+- [Spesialisasi apikal] Apa yang dimaksud dengan stereosilia pada epididimis? :: Mikrovili sangat panjang, tidak motil, berbasis aktin.
+- [Spesialisasi apikal] Protein apa yang membuat silia motil dapat bergerak? :: Dinein.
+- [Kelenjar] Apa beda kelenjar eksokrin dengan kelenjar endokrin? :: Eksokrin lewat duktus; endokrin ke darah tanpa duktus.
+- [Kelenjar] Bagaimana cara sekresi merokrin melepaskan produknya keluar? :: Eksositosis tanpa kehilangan bagian sel.
+- [Kelenjar] Apa yang terjadi pada sel saat sekresi apokrin? :: Bagian apikal sel ikut terlepas.
+- [Kelenjar] Kelenjar apa contoh khas sekresi tipe holokrin? :: Kelenjar sebasea.
+- [Kelenjar] Bagaimana gambaran sel mukosa pada pewarnaan HE? :: Sitoplasma pucat, inti gepeng terdorong ke basal.
+- [Kelenjar] Bagaimana gambaran sel serosa pada preparat histologi? :: Inti bulat basal, granula sekretori di apikal.
+- [Kelenjar] Apa yang dimaksud dengan metaplasia pada epitel? :: Perubahan reversibel satu jenis sel matang ke jenis lain.

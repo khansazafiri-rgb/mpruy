@@ -385,18 +385,6 @@ Retrovirus secara umum:
 
 HIV adalah lentivirus, yaitu subgroup retrovirus dengan perjalanan penyakit kronik dan fase klinis yang panjang.
 
-## High-Yield Comparison {highyield}
-
-- **Attachment**: gp120.
-- **Fusion**: gp41.
-- **Receptor**: CD4.
-- **Coreceptor**: CCR5/CXCR4.
-- **Capsid**: p24.
-- **Matrix**: p17.
-- **Reverse transcription**: reverse transcriptase.
-- **Integration**: integrase.
-- **Maturation**: protease.
-
 ## Common Exam Traps
 
 - HIV bukan DNA virus; genomnya ssRNA (+), tetapi memiliki DNA intermediate.
@@ -423,6 +411,26 @@ Exposure → attachment gp120–CD4 + CCR5/CXCR4 → gp41 fusion → uncoating �
 
 Acute infection → viral load sangat tinggi, CD4 turun sementara → clinical latency bertahun-tahun tetapi virus tetap bereplikasi → CD4 terus menurun → AIDS → opportunistic infections + malignancy.
 
+```visual
+{"jenis":"alur","judul":"Siklus hidup HIV","langkah":[{"t":"Menempel pada CD4 dan koreseptor","nada":"info"},{"t":"Fusi","nada":"info"},{"t":"Transkripsi balik RNA menjadi DNA","d":"Sasaran NRTI dan NNRTI","nada":"warn"},{"t":"Integrasi ke genom sel","d":"Sasaran penghambat integrase","nada":"warn"},{"t":"Pematangan virion","d":"Sasaran penghambat protease","nada":"good"}]}
+```
+
+```visual
+{"jenis":"zona","judul":"Perjalanan infeksi HIV tanpa terapi","zona":[{"t":"Akut","butir":["Demam, ruam, viral load tinggi"],"sub":"minggu","bobot":1,"nada":"warn"},{"t":"Kronik","butir":["Sedikit gejala, CD4 turun perlahan"],"sub":"bertahun-tahun","bobot":8,"nada":"info"},{"t":"AIDS","butir":["Infeksi oportunistik"],"sub":"CD4 di bawah 200","bobot":2,"nada":"bad"}]}
+```
+
+## High-Yield Comparison {highyield}
+
+- **Attachment**: gp120.
+- **Fusion**: gp41.
+- **Receptor**: CD4.
+- **Coreceptor**: CCR5/CXCR4.
+- **Capsid**: p24.
+- **Matrix**: p17.
+- **Reverse transcription**: reverse transcriptase.
+- **Integration**: integrase.
+- **Maturation**: protease.
+
 ## Ringkasan 30 Detik {highyield}
 
 - HIV = Lentivirus, Retroviridae, enveloped +ssRNA virus dengan RT, integrase, protease.
@@ -440,73 +448,15 @@ Acute infection → viral load sangat tinggi, CD4 turun sementara → clinical l
 
 ## Flashcard {kartu}
 
-- [Big Picture] Apa yang dimaksud dengan Peta cepat pada HIV & Retrovirus? :: HIV masuk → gp120 bind CD4 + CCR5/CXCR4 → gp41 fusion → RNA dilepas → reverse transcription → DNA virus → integration → provirus → transkripsi/translasi → assembly → budding → protease-mediated maturation.
-- [Klasifikasi & Genom HIV] Jelaskan Genom pada Klasifikasi & Genom HIV (HIV & Retrovirus). :: Dua salinan ssRNA (+) yang identik/diploid.
-- [Klasifikasi & Genom HIV] Apa yang dimaksud dengan Baltimore group pada Klasifikasi & Genom HIV? :: Group VI, +ssRNA-RT.
-- [Urutan Marker Dini] Apa yang dimaksud dengan Hafalan pada Urutan Marker Dini? :: RNA → p24 → antibody.
-- [HIV & Retrovirus] Apa yang dimaksud dengan HIV pada HIV & Retrovirus? :: Lentivirus, Retroviridae, enveloped +ssRNA virus dengan RT, integrase, protease
-- [HIV & Retrovirus] Apa jawaban atau kesimpulan untuk petunjuk berikut: RT tidak punya proofreading baik pada HIV & Retrovirus? :: Mutasi tinggi; HIV juga berekombinasi, tetapi tidak reassortment
-- [HIV & Retrovirus] Apa yang perlu diketahui tentang Acute HIV pada HIV & Retrovirus? :: Viremia tinggi, flu-like, sangat infeksius
-- [HIV & Retrovirus] Apa yang perlu diketahui tentang Clinical latency pada HIV & Retrovirus? :: Asimtomatik tetapi virus tetap bereplikasi dan CD4 turun perlahan
-- [HIV & Retrovirus] Apa diagnosis dini pada HIV & Retrovirus? :: HIV RNA paling awal, lalu p24, lalu antibody
-- [HIV & Retrovirus] Apa yang dimaksud dengan PrEP, PEP, PMTCT, VCT/PITC, dan prevention behavior pada HIV & Retrovirus? :: Strategi pencegahan utama
-- [Gen Utama HIV] Sebutkan tiga gen utama pada Gen Utama HIV. :: • Gag → structural proteins, termasuk p17 dan p24
-  • Pol → reverse transcriptase, integrase, protease
-  • Env → gp120 dan gp41
-- [Gen Utama HIV] Sebutkan gen regulator/accessory pada Gen Utama HIV. :: • Tat → meningkatkan aktivitas promoter/transkripsi virus
-  • Rev → membantu regulasi ekspresi RNA viral
-  • Nef → accessory protein yang mendukung persistensi/virulensi virus
-- [Reseptor & Koreseptor] Sebutkan urutan atau langkah pada Reseptor & Koreseptor? :: • Gp120 berikatan dengan CD4
-  • Konformasi gp120 berubah sehingga dapat berinteraksi dengan CCR5 atau CXCR4
-  • Gp41 memediasi fusion
-  • Viral core masuk ke sitoplasma
-- [Reseptor & Koreseptor] Sebutkan sel target utama pada Reseptor & Koreseptor. :: • CD4+ T lymphocyte
-  • Macrophage
-  • Dendritic cell
-- [Life Cycle HIV] Sebutkan urutan atau langkah pada Life Cycle HIV? :: • Attachment
-  • Fusion/entry
-  • Uncoating
-  • Reverse transcription
-  • Integration
-  • Transcription & translation
-  • Assembly
-  • Budding
-  • Protease-mediated maturation
-- [Diagnosis — Kerangka Sumber] Sebutkan hal-hal penting tentang Poin pada Diagnosis — Kerangka Sumber (HIV & Retrovirus). :: • Tes antibodi/ELISA sebagai screening serologis
-  • Western blot sebagai konfirmasi klasik
-  • Antigen p24 membantu memperpendek window period
-  • HIV RNA PCR dapat terdeteksi paling awal pada acute infection
-  • CD4 dan viral load digunakan untuk menilai status imun, prognosis, dan respons terapi, bukan sebagai satu-satunya tes diagnosis awal
-- [Urutan Marker Dini] Sebutkan urutan atau langkah pada Urutan Marker Dini? :: • HIV RNA muncul paling awal, sekitar fase sangat awal setelah pajanan
-  • Antigen p24 muncul setelahnya
-  • Antibodi muncul lebih lambat
-- [NRTI] Sebutkan hal-hal penting tentang Nucleoside/nucleotide reverse transcriptase inhibitor pada NRTI (HIV & Retrovirus). :: • Menghambat reverse transcriptase
-  • Menyebabkan chain termination
-- [Resistensi Antiretroviral] Sebutkan contoh high-yield pada Resistensi Antiretroviral (HIV & Retrovirus). :: • M184V → resistensi tinggi terhadap lamivudine/emtricitabine
-  • K65R → resistensi/penurunan sensitivitas terhadap tenofovir
-  • L74V → terkait didanosine/abacavir
-  • Y181C → terkait NNRTI
-  • Q151M → multi-NRTI resistance
-- [Prevention] Sebutkan hal-hal penting tentang Strategi pencegahan pada Prevention (HIV & Retrovirus). :: • ABCDE: abstinence, be faithful, condom, drug/avoid needle sharing, education
-  • PMTCT = prevention of mother-to-child transmission
-  • VCT/PITC
-  • PrEP = pre-exposure prophylaxis
-  • PEP = post-exposure prophylaxis
-  • Alat steril untuk jarum/tato/tindik
-- [Target 95–95–95] Sebutkan target 95–95–95 (HIV & Retrovirus). :: • 95% orang dengan HIV mengetahui statusnya
-  • 95% dari yang mengetahui status mendapat ART
-  • 95% dari yang mendapat ART mencapai viral suppression
-- [HIV vs Retrovirus — Konsep Dasar] Sebutkan retrovirus secara umum pada HIV vs Retrovirus — Konsep Dasar. :: • Memiliki RNA genome
-  • Menggunakan reverse transcriptase
-  • Membentuk DNA intermediate
-  • Mengintegrasikan DNA ke genom host
-- [Klasifikasi & Genom HIV] Apa poin high-yield (pearl) tentang Klasifikasi & Genom HIV? :: HIV adalah RNA virus tetapi memiliki DNA intermediate.
-- [Fungsi Protein Struktural] Apa jebakan yang sering muncul pada soal tentang Fungsi Protein Struktural? :: Gp120 = attachment, bukan fusion. gp41 = fusion, bukan reseptor. CD4 = reseptor utama; CCR5/CXCR4 = koreseptor.
-- [Gen Utama HIV] Apa jebakan yang sering muncul pada soal tentang Gen Utama HIV? :: Mutasi resistensi obat sering terjadi pada gen pol karena gen ini mengode target utama banyak antiretroviral.
-- [Reverse Transcription] Apa jebakan yang sering muncul pada soal tentang Reverse Transcription (HIV & Retrovirus)? :: HIV tidak mengalami reassortment karena genomnya tidak segmented.
-- [Assembly, Budding, Maturation] Apa jebakan yang sering muncul pada soal tentang Assembly, Budding, Maturation? :: Protease inhibitor tidak mencegah integration; ia mengganggu maturation.
-- [Transmisi HIV] Apa jebakan yang sering muncul pada soal tentang Transmisi HIV (HIV & Retrovirus)? :: Pasien asimtomatik tetap dapat menularkan HIV.
-- [Clinical Latency] Apa poin high-yield (pearl) tentang Clinical Latency (HIV & Retrovirus)? :: Clinical latency ≠ virus tidur total.
-- [Diagnosis — Kerangka Sumber] Apa jebakan yang sering muncul pada soal tentang Diagnosis — Kerangka Sumber? :: Dalam fase sangat dini, antibodi dapat belum terbentuk sehingga antibody-only test dapat negatif.
-- [NRTI] Apa jebakan yang sering muncul pada soal tentang NRTI (HIV & Retrovirus)? :: Lamivudine dan tenofovir aktif terhadap HIV dan HBV.
-- [Resistensi Antiretroviral] Apa jebakan yang sering muncul pada soal tentang Resistensi Antiretroviral (HIV & Retrovirus)? :: Monotherapy mempermudah seleksi strain resisten.
+- [Struktur dan siklus] Protein apa pada HIV yang berikatan dengan CD4? :: gp120.
+- [Struktur dan siklus] Protein apa memperantarai fusi selubung virus HIV? :: gp41.
+- [Struktur dan siklus] Sebutkan koreseptor utama yang dipakai HIV untuk masuk. :: CCR5 dan CXCR4.
+- [Struktur dan siklus] Enzim apa memasukkan DNA provirus ke genom sel? :: Integrase.
+- [Struktur dan siklus] Enzim apa diperlukan untuk pematangan virion HIV? :: Protease.
+- [Struktur dan siklus] Apa dampak mutasi CCR5 delta32 homozigot pada orang? :: Relatif kebal terhadap HIV tropik R5.
+- [Klinis] Berapa CD4 yang menandai keadaan AIDS itu? :: Kurang dari 200 sel/µL.
+- [Klinis] Apa yang dideteksi tes skrining HIV generasi keempat? :: Antigen p24 dan antibodi HIV.
+- [Klinis] Pemeriksaan apa untuk memantau keberhasilan terapi antiretroviral? :: Viral load dan CD4.
+- [Klinis] Apa arti konsep U=U pada infeksi HIV? :: Tidak terdeteksi berarti tidak menularkan seksual.
+- [Klinis] Mengapa terapi antiretroviral harus diminum dengan patuh? :: Mencegah resistensi dan menjaga supresi.
+- [Klinis] Bagaimana mencegah penularan HIV dari ibu ke bayi? :: ART pada ibu dan profilaksis bayi.

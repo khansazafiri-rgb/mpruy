@@ -12,18 +12,6 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 - Mengenali profil utama lithium, valproate, lamotrigine, dan antipsikotik atipikal.
 - Mengenali kondisi emergensi dan jebakan soal yang sering muncul.
 
-## High-Yield Core: Bipolar ≠ “Mood Swing Biasa” {highyield}
-
-Gangguan bipolar adalah gangguan episodik yang ditandai perubahan patologis pada mood, energi, aktivitas, dan fungsi. Intinya bukan sekadar suasana hati yang naik-turun dalam hitungan menit karena situasi sehari-hari. Diagnosis dibangun dari adanya episode mood yang jelas, perubahan dari baseline, derajat gangguan fungsi, durasi, serta hubungan dengan zat, obat, atau kondisi medis.
-
-Pada praktik klinis, pertanyaan paling penting bukan hanya “apakah pasien sedang depresi?”, tetapi juga:
-
-- Apakah pernah ada periode mood sangat meningkat atau sangat iritabel?
-- Apakah saat itu kebutuhan tidur turun tanpa merasa lelah?
-- Apakah aktivitas, bicara, ide, impulsivitas, atau perilaku berisiko meningkat?
-- Apakah episode tersebut menyebabkan gangguan fungsi berat, rawat inap, atau psikosis?
-- Apakah gejala muncul setelah penggunaan zat/obat tertentu?
-
 ## Spektrum Episode Mood
 
 ### MANIA
@@ -47,6 +35,10 @@ Gejala dari kutub berlawanan muncul bersamaan atau berdekatan dalam episode yang
 ### Bipolar I
 
 Riwayat mania sudah cukup untuk menempatkan pasien dalam spektrum bipolar I. Episode depresi sering terjadi tetapi bukan syarat bahwa pasien harus selalu pernah mengalami major depressive episode.
+
+```visual
+{"jenis":"pasangan","judul":"Spektrum bipolar","pasangan":[{"a":"Bipolar I","b":"Pernah ada episode manik"},{"a":"Bipolar II","b":"Hipomania dan depresi mayor"},{"a":"Siklotimia","b":"Gejala naik turun ringan dan lama"}]}
+```
 
 ## Bipolar II
 
@@ -84,6 +76,10 @@ Perbedaan utama:
 
 > [!klinis] CLINICAL PEARL
 > Jangan menilai hanya dari “pasien masih bisa kerja”. Tanyakan kualitas keputusan, konflik interpersonal, keuangan, risky behavior, dan apakah orang terdekat melihat perubahan besar dari baseline.
+
+```visual
+{"jenis":"banding","judul":"Mania atau hipomania","panel":[{"judul":"Mania","nilai":["Sedikitnya 1 minggu","Berat","Bisa ada"],"nada":"bad"},{"judul":"Hipomania","nilai":["Sedikitnya 4 hari","Tidak berat","Tidak ada"],"nada":"info"}],"baris":["Lama","Gangguan fungsi","Psikotik atau rawat inap"]}
+```
 
 ## Bipolar Depression — Kapan Harus Curiga “Bukan Unipolar”?
 
@@ -207,24 +203,6 @@ Tujuan maintenance:
 
 Lithium tetap memiliki posisi penting. Selain itu, maintenance dapat melibatkan valproate/divalproex, lamotrigine, quetiapine, aripiprazole, olanzapine, atau antipsikotik/LAI tertentu sesuai pola episode, tolerabilitas, dan evidence.
 
-## Lithium — High-Yield Drug {highyield}
-
-Kelebihan:
-
-- Efektif untuk mania dan maintenance pada pasien yang sesuai.
-- Memiliki bukti penting terkait pencegahan relapse.
-- Data observasional modern tetap menunjukkan asosiasi dengan penurunan suicide-related outcomes, walaupun efektivitas anti-suicidal harus dipahami dalam konteks keseluruhan bukti.
-
-Monitoring penting:
-
-- Renal function.
-- Thyroid function.
-- Calcium/parathyroid-related issues bila relevan.
-- Serum lithium sesuai fase terapi dan kondisi klinis.
-- Interaksi obat dan perubahan status hidrasi.
-
-Toksisitas dapat dipicu oleh dehidrasi atau interaksi tertentu. Gejala toksisitas dapat melibatkan tremor kasar, ataksia, gangguan gastrointestinal, confusion, dysarthria, hingga severe neurologic toxicity. Curiga toksisitas → evaluasi segera, jangan hanya menyesuaikan dosis secara empiris.
-
 ## Valproate / Divalproex
 
 Dapat efektif terutama pada acute mania dan maintenance pada pasien terpilih.
@@ -302,6 +280,9 @@ Poin high-yield:
 - Periode postpartum adalah waktu risiko relapse yang tinggi, termasuk postpartum mania/psychosis pada pasien rentan.
 - Sleep protection dan written postpartum relapse plan sangat penting.
 
+> [!warning] Valproat dan kehamilan
+> - Valproat bersifat teratogenik: hindari pada perempuan yang dapat hamil bila ada pilihan lain
+
 ## Suicide Risk — Jangan Hanya Tanya “Ada Pikiran Bunuh Diri?”
 
 Bipolar disorder memiliki risiko suicide-related behavior yang bermakna, terutama pada fase depresi dan mixed states.
@@ -348,22 +329,6 @@ Physical health bukan isu sekunder; metabolic dan cardiovascular risk merupakan 
 - Severe agitation yang tidak dapat dikelola aman di setting biasa.
 - Postpartum mania/psychosis.
 - Manic symptoms akibat intoxication/withdrawal atau kondisi medis akut.
-
-## Jebakan Soal & Clinical Pearls {highyield}
-
-1. Bipolar II bukan “bipolar ringan”.
-2. Riwayat mania → pikirkan bipolar I meskipun pasien datang saat depresi.
-3. Psychosis pada episode elevated mood menandakan severity; jangan menyebutnya hypomania biasa.
-4. “Mood swing” beberapa jam karena konflik interpersonal tidak otomatis bipolar.
-5. Decreased need for sleep berbeda dari insomnia: pada mania pasien tidur sedikit tetapi tidak merasa perlu lebih banyak tidur.
-6. ADHD biasanya kronik sejak awal perkembangan; bipolar episodik.
-7. Steroid/stimulant dapat meniru mania.
-8. Antidepressant monotherapy pada bipolar I bukan strategi rutin.
-9. Lamotrigine kuat di depressive/maintenance side, bukan acute severe mania.
-10. Lithium membutuhkan renal/thyroid monitoring dan perhatian pada interaksi serta hidrasi.
-11. Valproate sangat bermasalah pada pregnancy potential.
-12. Mixed depression + activation dapat memiliki suicide risk tinggi.
-13. Family/collateral history sering menentukan diagnosis ketika pasien tidak menganggap hypomania sebagai masalah.
 
 ## Algoritme Rapid Review
 
@@ -419,31 +384,59 @@ Pantau relapse signs, sleep/circadian rhythm, adherence, metabolic health
 - Lamotrigine terutama relevan untuk bipolar depression/maintenance dan harus dititrasi perlahan.
 - Postpartum period, mixed states, psychosis, dan suicidality adalah red flags penting.
 
+## High-Yield Core: Bipolar ≠ “Mood Swing Biasa” {highyield}
+
+Gangguan bipolar adalah gangguan episodik yang ditandai perubahan patologis pada mood, energi, aktivitas, dan fungsi. Intinya bukan sekadar suasana hati yang naik-turun dalam hitungan menit karena situasi sehari-hari. Diagnosis dibangun dari adanya episode mood yang jelas, perubahan dari baseline, derajat gangguan fungsi, durasi, serta hubungan dengan zat, obat, atau kondisi medis.
+
+Pada praktik klinis, pertanyaan paling penting bukan hanya “apakah pasien sedang depresi?”, tetapi juga:
+
+- Apakah pernah ada periode mood sangat meningkat atau sangat iritabel?
+- Apakah saat itu kebutuhan tidur turun tanpa merasa lelah?
+- Apakah aktivitas, bicara, ide, impulsivitas, atau perilaku berisiko meningkat?
+- Apakah episode tersebut menyebabkan gangguan fungsi berat, rawat inap, atau psikosis?
+- Apakah gejala muncul setelah penggunaan zat/obat tertentu?
+
+## Lithium — High-Yield Drug {highyield}
+
+Kelebihan:
+
+- Efektif untuk mania dan maintenance pada pasien yang sesuai.
+- Memiliki bukti penting terkait pencegahan relapse.
+- Data observasional modern tetap menunjukkan asosiasi dengan penurunan suicide-related outcomes, walaupun efektivitas anti-suicidal harus dipahami dalam konteks keseluruhan bukti.
+
+Monitoring penting:
+
+- Renal function.
+- Thyroid function.
+- Calcium/parathyroid-related issues bila relevan.
+- Serum lithium sesuai fase terapi dan kondisi klinis.
+- Interaksi obat dan perubahan status hidrasi.
+
+Toksisitas dapat dipicu oleh dehidrasi atau interaksi tertentu. Gejala toksisitas dapat melibatkan tremor kasar, ataksia, gangguan gastrointestinal, confusion, dysarthria, hingga severe neurologic toxicity. Curiga toksisitas → evaluasi segera, jangan hanya menyesuaikan dosis secara empiris.
+
+## Jebakan Soal & Clinical Pearls {highyield}
+
+1. Bipolar II bukan “bipolar ringan”.
+2. Riwayat mania → pikirkan bipolar I meskipun pasien datang saat depresi.
+3. Psychosis pada episode elevated mood menandakan severity; jangan menyebutnya hypomania biasa.
+4. “Mood swing” beberapa jam karena konflik interpersonal tidak otomatis bipolar.
+5. Decreased need for sleep berbeda dari insomnia: pada mania pasien tidur sedikit tetapi tidak merasa perlu lebih banyak tidur.
+6. ADHD biasanya kronik sejak awal perkembangan; bipolar episodik.
+7. Steroid/stimulant dapat meniru mania.
+8. Antidepressant monotherapy pada bipolar I bukan strategi rutin.
+9. Lamotrigine kuat di depressive/maintenance side, bukan acute severe mania.
+10. Lithium membutuhkan renal/thyroid monitoring dan perhatian pada interaksi serta hidrasi.
+11. Valproate sangat bermasalah pada pregnancy potential.
+12. Mixed depression + activation dapat memiliki suicide risk tinggi.
+13. Family/collateral history sering menentukan diagnosis ketika pasien tidak menganggap hypomania sebagai masalah.
+
 ## Flashcard {kartu}
 
-- [Hypomania vs Mania — Titik Pembeda Ujian] Apa yang dimaksud dengan Kemiripan pada Hypomania vs Mania — Titik Pembeda Ujian? :: Pola gejalanya sama-sama melibatkan peningkatan mood/energi dan perubahan nyata dari baseline.
-- [↓] Apa yang dimaksud dengan Tentukan pada ↓ (Gangguan Mood: Bipolar)? :: Ada episode mood yang jelas dan perubahan dari baseline?
-- [↓] Apa yang dimaksud dengan Klasifikasikan fase pada ↓ (Gangguan Mood: Bipolar)? :: MANIA / HYPOMANIA / BIPOLAR DEPRESSION / MIXED
-- [Gangguan Mood: Bipolar] Apa yang dimaksud dengan Gangguan bipolar pada Gangguan Mood: Bipolar? :: Gangguan episodik yang ditandai perubahan patologis pada mood, energi, aktivitas, dan fungsi. Intinya bukan sekadar suasana hati yang naik-turun dalam hitungan menit karena situasi sehari-hari. Diagnosis dibangun dari adanya episode mood yang jelas, perubahan dari baseline, derajat gangguan fungsi, durasi, serta hubungan dengan zat, obat, atau kondisi medis
-- [Gangguan Mood: Bipolar] Apa yang perlu diingat tentang Riwayat mania pada Gangguan Mood: Bipolar? :: Pikirkan bipolar I meskipun pasien datang saat depresi
-- [Gangguan Mood: Bipolar] Jelaskan: Decreased need for sleep berbeda dari insomnia pada Gangguan Mood: Bipolar. :: Pada mania pasien tidur sedikit tetapi tidak merasa perlu lebih banyak tidur
-- [Hypomania vs Mania — Titik Pembeda Ujian] Sebutkan perbedaan utama pada Hypomania vs Mania — Titik Pembeda Ujian. :: • Mania → impairment berat, dapat membutuhkan rawat inap, dan dapat disertai psikosis
-  • Hypomania → perubahan jelas dan dapat diamati orang lain, tetapi fungsi tidak terganggu seberat mania dan tidak disertai psikosis
-- [Antidepressant pada Bipolar — Bagian yang Sering Menjebak] Sebutkan prinsip aman pada Antidepressant pada Bipolar — Bagian yang Sering Menjebak. :: • Antidepressant monotherapy bukan pilihan rutin untuk bipolar I depression
-  • Sebelum meresepkan antidepresan pada “depresi”, cari riwayat mania/hypomania
-  • Waspadai mixed features, rapid cycling, dan riwayat antidepressant-induced switch
-  • Jika antidepresan dipakai, penggunaannya bersifat selektif dan biasanya dalam konteks strategi mood-stabilizing yang sesuai
-- [Maintenance — Tujuan Bukan Sekadar “Tidak Mania”] Sebutkan tujuan maintenance pada Maintenance — Tujuan Bukan Sekadar “Tidak Mania”. :: • Mencegah mania/hypomania
-  • Mencegah bipolar depression
-  • Menurunkan risiko bunuh diri
-  • Mempertahankan fungsi sosial, akademik, dan pekerjaan
-  • Mengurangi hospitalisasi
-  • Meminimalkan adverse effects jangka panjang
-  • Menjaga sleep-wake rhythm dan adherence
-- [Valproate / Divalproex] Sebutkan hal penting pada Valproate / Divalproex. :: • Monitor liver function, hematologic parameters, weight/metabolic effects, dan adverse effects sesuai konteks
-  • Sangat penting mempertimbangkan reproductive safety
-  • Valproate memiliki risiko teratogenik dan neurodevelopmental yang bermakna; pada perempuan dengan childbearing potential, penggunaannya harus dihindari atau sangat dibatasi sesuai guideline/regulasi lokal dan memerlukan risk discussion yang ketat
-- [Lamotrigine] Sebutkan karakteristik high-yield pada Lamotrigine (Gangguan Mood: Bipolar). :: • Lebih menonjol perannya pada bipolar depression/maintenance dibanding kontrol acute mania
-  • Titrasi harus perlahan karena risiko rash serius termasuk Stevens–Johnson syndrome
-  • Jika muncul rash baru, terutama disertai mucosal involvement atau systemic symptoms, perlu evaluasi medis segera
-- [Hypomania vs Mania — Titik Pembeda Ujian] Apa korelasi klinis dari Hypomania vs Mania — Titik Pembeda Ujian? :: Jangan menilai hanya dari “pasien masih bisa kerja”. Tanyakan kualitas keputusan, konflik interpersonal, keuangan, risky behavior, dan apakah orang terdekat melihat perubahan besar dari baseline.
+- [Episode] Apa beda episode mania dengan hipomania pada pasien? :: Mania lebih berat, mengganggu fungsi, bisa psikotik.
+- [Episode] Berapa lama minimal durasi sebuah episode manik itu? :: Satu minggu (atau dirawat).
+- [Episode] Sebutkan gejala khas pada sebuah episode mania pasien. :: Kurang butuh tidur, bicara cepat, impulsif.
+- [Tipe dan terapi] Apa yang menandai gangguan bipolar tipe I itu? :: Pernah mengalami episode manik.
+- [Tipe dan terapi] Apa yang menandai gangguan bipolar tipe II itu? :: Hipomania dan depresi berat, tanpa mania.
+- [Tipe dan terapi] Sebutkan obat penstabil mood utama pada gangguan bipolar. :: Litium, valproat, karbamazepin, lamotrigin.
+- [Tipe dan terapi] Mengapa antidepresan tunggal berisiko pada pasien bipolar? :: Dapat memicu mania.
+- [Tipe dan terapi] Apa yang harus dipantau pada pengobatan dengan litium? :: Kadar obat, ginjal, dan tiroid.

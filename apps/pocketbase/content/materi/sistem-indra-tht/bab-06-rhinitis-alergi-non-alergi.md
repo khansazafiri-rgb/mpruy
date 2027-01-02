@@ -6,14 +6,6 @@
 
 Setelah mempelajari bab ini, mahasiswa mampu: (1) menjelaskan anatomi concha dan fungsi mukosa hidung; (2) membedakan allergic rhinitis (AR), nonallergic rhinitis (NAR), dan rhinitis infeksi; (3) menguraikan hipersensitivitas tipe I IgE–mast cell dan early/late phase; (4) menerapkan klasifikasi ARIA intermittent/persistent dan mild/moderate–severe; (5) memilih pemeriksaan SPT atau serum-specific IgE sesuai indikasi; (6) menyusun terapi bertahap dengan intranasal corticosteroid, antihistamin dan tindakan nonfarmakologis; (7) mengenali rhinitis medicamentosa, gustatory rhinitis, dan indikasi rujukan THT/alergi.
 
-## High-Yield Core — Pilek Kronis ≠ Selalu Alergi {highyield}
-
-Rhinitis adalah inflamasi dan/atau disfungsi mukosa hidung yang menyebabkan kombinasi nasal obstruction, rhinorrhea, sneezing, nasal itching, dan postnasal drip. ALLERGIC rhinitis (AR) disebabkan respons imun IgE-mediated terhadap alergen yang relevan; NONALLERGIC rhinitis (NAR) adalah kelompok heterogen dengan mekanisme dominan non-IgE sistemik dan trigger seperti perubahan suhu, aroma tajam atau makanan. Pasien dapat mempunyai mixed rhinitis.
-
-**Empat gejala klasik AR**: bersin berulang, gatal hidung, rinore encer, dan hidung tersumbat; itching dan gejala mata (gatal/berair) lebih menunjang AR, meski tidak patognomonik. NAR sering didominasi kongesti atau rhinorrhea dengan trigger iritan, tanpa pola gatal mata/bersin khas. Interpretasi harus mempertimbangkan riwayat, pemeriksaan, serta bukti sensitisasi yang sesuai gejala.
-
-**RED FLAGS**: obstruksi unilateral menetap, epistaksis berulang/unilateral, nyeri wajah berat/neurologis, discharge unilateral berbau pada anak, atau rinore jernih unilateral setelah trauma kepala → jangan langsung menegakkan 'rhinitis alergi'. [ICAR-AR 2023; AAAAI/ACAAI Rhinitis 2020]
-
 ## Anatomi Nasal — Concha, Septum & Mukosa
 
 Rongga hidung dipisahkan septum nasi dan mempunyai superior, middle, serta inferior turbinate (concha). Turbinate meningkatkan luas permukaan mukosa untuk warming, humidification, filtration, dan mengatur aliran udara. Mukosa respiratorik mengandung epitel pseudostratified ciliated columnar dengan goblet cells, kelenjar submukosa, sistem mukosiliar dan pleksus vaskular; olfactory mucosa terletak lebih superior di dekat cribriform plate.
@@ -39,6 +31,10 @@ Histamin H1 menjelaskan manfaat antihistamin terutama pada sneezing/itching/rhin
 
 **Ingat**: pembengkakan mukosa tidak otomatis membedakan alergi dari nonalergi; riwayat trigger dan bukti sensitization membantu bila hasilnya akan mengubah terapi.
 
+```visual
+{"jenis":"alur","judul":"Reaksi alergi hidung","langkah":[{"t":"Sensitisasi: terbentuk IgE","nada":"info"},{"t":"Paparan ulang: sel mast degranulasi","nada":"warn"},{"t":"Fase cepat: bersin, gatal, ingus","d":"Menit","nada":"warn"},{"t":"Fase lambat: sumbatan hidung","d":"Beberapa jam","nada":"bad"}]}
+```
+
 ## Faktor Risiko dan Trigger
 
 Allergic rhinitis dapat dipicu aeroallergens seperti house dust mites (Dermatophagoides), animal dander, cockroach, mold spores, dan pollens; distribusinya dipengaruhi lingkungan dan iklim. Perennial AR dapat bertahan sepanjang tahun, sedangkan seasonal AR lebih terkait pola paparan musiman pada lokasi tertentu. Urban pollution dan tobacco smoke dapat memperburuk keluhan tetapi bukan bukti mekanisme IgE tunggal.
@@ -56,6 +52,10 @@ ARIA membagi allergic rhinitis menurut pola gejala: INTERMITTENT: gejala kurang 
 **Menurut impact**: MILD bila tanpa gangguan tidur, aktivitas sehari-hari/olahraga, sekolah/pekerjaan, dan gejala yang mengganggu; MODERATE–SEVERE bila salah satu dampak tersebut ada.
 
 Klasifikasi ini membantu menilai kebutuhan terapi, follow-up dan kualitas hidup, tetapi pengobatan juga harus mempertimbangkan intensitas kongesti, preferensi pasien dan respons obat. Seasonal/perennial menggambarkan paparan lingkungan, sedangkan intermittent/persistent menggambarkan frekuensi dan lama gejala—keduanya BUKAN sinonim. [ARIA; ICAR-AR 2023]
+
+```visual
+{"jenis":"zona","judul":"Klasifikasi ARIA menurut lama","zona":[{"t":"Intermiten","butir":["Atau kurang dari 4 minggu"],"sub":"kurang dari 4 hari per minggu","bobot":1,"nada":"good"},{"t":"Persisten","butir":["Dan lebih dari 4 minggu"],"sub":"4 hari atau lebih per minggu","bobot":2,"nada":"warn"}]}
+```
 
 ## Anamnesis Rhinitis Sistematis
 
@@ -178,6 +178,9 @@ Oxymetazoline/xylometazoline topikal memberi dekongesti cepat dengan vasokonstri
 
 ARIA–EAACI Part I menyarankan tidak rutin menambah dekongestan intranasal pada INCS terutama untuk terapi >5 hari. [ARIA–EAACI Part I 2026; Rhinitis 2020]
 
+> [!warning] Dekongestan tetes
+> - Dipakai berhari-hari menyebabkan sumbatan balik (rinitis medikamentosa)
+
 ## Ipratropium, MONTELUKAST dan Obat Lain
 
 **INTRANASAL IPRATROPIUM**: antikolinergik yang mengurangi watery rhinorrhea melalui penghambatan sekresi kelenjar, sangat berguna pada gustatory rhinitis dan senile rhinorrhea. Tidak efektif secara utama untuk nasal obstruction atau sneezing.
@@ -278,32 +281,21 @@ Tabel 6.2. Terapi pilihan berdasarkan dominant symptom, efek utama, dan clinical
 
 ALLERGIC RHINITIS = IgE-mediated, sneezing + itching + watery rhinorrhea + nasal obstruction ± itchy eyes. Klasifikasi ARIA = intermittent/persistent dan mild/moderate–severe. Pemeriksaan SPT atau serum-specific IgE hanya bila relevan; hasil harus sesuai paparan. Terapi: avoidance tepat sasaran, saline, INCS untuk kontrol inflamasi dan kongesti, INAH dengan onset cepat, kombinasi INCS+INAH bila perlu; generasi kedua oral antihistamin lebih aman daripada generasi pertama. NONALLERGIC RHINITIS: trigger bau/suhu/makanan, mixed phenotype; gustatory rhinorrhea → intranasal ipratropium. Decongestant topikal jangka lama → rhinitis medicamentosa. Alarm sign unilateral/fetid/bloody discharge atau kemungkinan CSF leak → periksa/rujuk segera.
 
+## High-Yield Core — Pilek Kronis ≠ Selalu Alergi {highyield}
+
+Rhinitis adalah inflamasi dan/atau disfungsi mukosa hidung yang menyebabkan kombinasi nasal obstruction, rhinorrhea, sneezing, nasal itching, dan postnasal drip. ALLERGIC rhinitis (AR) disebabkan respons imun IgE-mediated terhadap alergen yang relevan; NONALLERGIC rhinitis (NAR) adalah kelompok heterogen dengan mekanisme dominan non-IgE sistemik dan trigger seperti perubahan suhu, aroma tajam atau makanan. Pasien dapat mempunyai mixed rhinitis.
+
+**Empat gejala klasik AR**: bersin berulang, gatal hidung, rinore encer, dan hidung tersumbat; itching dan gejala mata (gatal/berair) lebih menunjang AR, meski tidak patognomonik. NAR sering didominasi kongesti atau rhinorrhea dengan trigger iritan, tanpa pola gatal mata/bersin khas. Interpretasi harus mempertimbangkan riwayat, pemeriksaan, serta bukti sensitisasi yang sesuai gejala.
+
+**RED FLAGS**: obstruksi unilateral menetap, epistaksis berulang/unilateral, nyeri wajah berat/neurologis, discharge unilateral berbau pada anak, atau rinore jernih unilateral setelah trauma kepala → jangan langsung menegakkan 'rhinitis alergi'. [ICAR-AR 2023; AAAAI/ACAAI Rhinitis 2020]
+
 ## Flashcard {kartu}
 
-- [Patofisiologi Allergic Rhinitis: Type I Hypersensitivity] Jelaskan EARLY PHASE (menit) dalam konteks Patofisiologi Allergic Rhinitis: Type I Hypersensitivity. :: Histamin menyebabkan bersin, nasal itching, rinore encer dan vasodilatasi/kongesti. LATE PHASE (beberapa jam): rekrutmen eosinofil, Th2 lymphocytes dan mediator inflamasi memperpanjang obstruction, hyperresponsiveness serta gejala kronik.
-- [Faktor Risiko dan Trigger] Jelaskan Gali atopy pribadi/keluarga dalam konteks Faktor Risiko dan Trigger. :: Asthma, atopic dermatitis, allergic conjunctivitis. Konsep 'united airway' menekankan keterkaitan AR dengan asma; pasien AR persisten/severe perlu ditanya wheezing, batuk malam atau sesak.
-- [Faktor Risiko dan Trigger] Apa yang dimaksud dengan Nonallergic triggers pada Faktor Risiko dan Trigger? :: Bau parfum tajam, asap, udara dingin, perubahan kelembapan, makanan panas/pedas, alkohol, obat tertentu dan pajanan kerja. Trigger harus dinilai kontekstual; mencium bau parfum lalu bersin bukan bukti otomatis 'alergi parfum' yang dimediasi IgE.
-- [Klasifikasi ARIA: Intermittent vs Persistent] Jelaskan PERSISTENT pada Klasifikasi ARIA: Intermittent vs Persistent (Rhinitis Alergi & Non-Alergi). :: Gejala ≥4 hari per minggu DAN ≥4 minggu berturut-turut.
-- [Klasifikasi ARIA: Intermittent vs Persistent] Apa yang dimaksud dengan Menurut impact pada Klasifikasi ARIA: Intermittent vs Persistent? :: MILD bila tanpa gangguan tidur, aktivitas sehari-hari/olahraga, sekolah/pekerjaan, dan gejala yang mengganggu; MODERATE–SEVERE bila salah satu dampak tersebut ada.
-- [Subtipe Nonallergic Rhinitis: Penting untuk CBT] Apa yang dimaksud dengan GUSTATORY RHINITIS pada Subtipe Nonallergic Rhinitis: Penting untuk CBT? :: Watery rhinorrhea saat atau setelah makan terutama makanan panas/pedas; refleks kolinergik dominan → intranasal ipratropium merupakan terapi gejala yang relevan.
-- [Subtipe Nonallergic Rhinitis: Penting untuk CBT] Apa yang dimaksud dengan RHINITIS MEDICAMENTOSA pada Subtipe Nonallergic Rhinitis: Penting untuk CBT? :: Rebound congestion akibat pemakaian dekongestan topikal berulang/berlebihan; terapi termasuk menghentikan penggunaan berlebih dan menangani inflamasi kongesti dengan terapi alternatif yang tepat.
-- [Subtipe Nonallergic Rhinitis: Penting untuk CBT] Apa yang dimaksud dengan HORMONAL RHINITIS pada Subtipe Nonallergic Rhinitis: Penting untuk CBT? :: Berkaitan dengan perubahan hormonal misalnya kehamilan pada sebagian pasien; evaluasi penyebab lain diperlukan.
-- [Subtipe Nonallergic Rhinitis: Penting untuk CBT] Apa yang dimaksud dengan ATROPHIC RHINITIS pada Subtipe Nonallergic Rhinitis: Penting untuk CBT? :: Mukosa atrofi, nasal crusting, rasa sumbatan meski rongga lebar, kadang bau; memerlukan evaluasi THT, terutama bila terkait operasi sebelumnya.
-- [Subtipe Nonallergic Rhinitis: Penting untuk CBT] Apa yang dimaksud dengan SENILE RHINITIS pada Subtipe Nonallergic Rhinitis: Penting untuk CBT? :: Pada lansia, sering watery rhinorrhea dengan dominasi autonomic dysregulation.
-- [Subtipe Nonallergic Rhinitis: Penting untuk CBT] Apa yang dimaksud dengan OCCUPATIONAL RHINITIS pada Subtipe Nonallergic Rhinitis: Penting untuk CBT? :: Terkait pajanan tempat kerja, dapat disebabkan mekanisme alergi atau nonalergi. [Sur & Plesa 2018; AAAAI/ACAAI 2020]
-- [Diagnosis Banding: Rhinosinusitis, Polip, Struktural, CSF Leak] Jelaskan ACUTE VIRAL RHINITIS dalam konteks Diagnosis Banding: Rhinosinusitis, Polip, Struktural, CSF Leak. :: Gejala infeksi saluran napas atas beberapa hari, disertai malaise/sakit tenggorok/demam pada sebagian pasien; common cold tidak diobati dengan antibiotik rutin.
-- [Diagnosis Banding: Rhinosinusitis, Polip, Struktural, CSF Leak] Jelaskan ACUTE BACTERIAL RHINOSINUSITIS dalam konteks Diagnosis Banding: Rhinosinusitis, Polip, Struktural, CSF Leak. :: Dicurigai bila simptom sinonasal tidak membaik ≥10 hari, ada double-worsening setelah perbaikan awal, atau onset berat menurut kriteria pedoman. Sekret kuning/hijau SENDIRIAN tidak membuktikan infeksi bakteri. Rinciannya pada bab Sinusitis THT (Sinusitis).
-- [Diagnosis Banding: Rhinosinusitis, Polip, Struktural, CSF Leak] Jelaskan STRUCTURAL dalam konteks Diagnosis Banding: Rhinosinusitis, Polip, Struktural, CSF Leak. :: Deviasi septum, hipertrofi turbinate, adenoid hypertrophy, nasal valve collapse, massa, foreign body. Pikirkan bila unilateral/persisten atau pengobatan tidak efektif.
-- [Diagnosis Banding: Rhinosinusitis, Polip, Struktural, CSF Leak] Jelaskan CSF RHINORRHEA dalam konteks Diagnosis Banding: Rhinosinusitis, Polip, Struktural, CSF Leak. :: Cairan sangat jernih satu sisi, mungkin meningkat saat membungkuk atau setelah trauma/operasi dasar tengkorak; memerlukan evaluasi spesialis. Jangan menilai cairan 'jernih' sebagai alergi otomatis.
-- [Intranasal Corticosteroid (INCS) — Terapi Antiinflamasi Utama] Pada Intranasal Corticosteroid (INCS) — Terapi Antiinflamasi Utama, apa efek lokalnya? :: Iritasi, dryness, rasa tidak enak, epistaksis terutama bila nozzle diarahkan ke septum. Absorpsi sistemik umumnya rendah pada dosis intranasal yang tepat, tetapi perhatikan pertumbuhan anak pada penggunaan lama dan kondisi/obat yang dapat meningkatkan risiko; prinsipnya lowest effective dose dengan monitoring klinis.
-- [Oral H1-Antihistamine & Terapi Gejala Mata] Jelaskan Contoh generasi kedua dalam konteks Oral H1-Antihistamine & Terapi Gejala Mata. :: Loratadine, cetirizine, fexofenadine, desloratadine, bilastine (sesuaikan ketersediaan dan izin usia). Efektif terutama untuk bersin, gatal, rinore dan gejala konjungtiva, tetapi sering lebih lemah daripada INCS untuk nasal obstruction.
-- [Ipratropium, MONTELUKAST dan Obat Lain] Apa yang dimaksud dengan INTRANASAL IPRATROPIUM pada Ipratropium, MONTELUKAST dan Obat Lain? :: Antikolinergik yang mengurangi watery rhinorrhea melalui penghambatan sekresi kelenjar, sangat berguna pada gustatory rhinitis dan senile rhinorrhea. Tidak efektif secara utama untuk nasal obstruction atau sneezing.
-- [Ipratropium, MONTELUKAST dan Obat Lain] Apa yang dimaksud dengan CROMOLYN INTRANASAL pada Ipratropium, MONTELUKAST dan Obat Lain? :: Mast-cell stabilizer dengan profil keamanan baik, tetapi mungkin membutuhkan dosis lebih sering dan biasanya kurang efektif daripada obat intranasal utama.
-- [Ipratropium, MONTELUKAST dan Obat Lain] Apa yang dimaksud dengan SYSTEMIC CORTICOSTEROID pada Ipratropium, MONTELUKAST dan Obat Lain? :: Bukan terapi rutin AR karena risiko sistemik, termasuk hiperglikemia, hipertensi, gangguan tidur dan dampak penggunaan berulang. Depot steroid injections tidak dianjurkan. [Rhinitis 2020; ICAR-AR 2023; ARIA–EAACI Part II 2026]
-- [Rhinitis pada Anak, Kehamilan, dan Lansia] Jelaskan ANAK pada Rhinitis pada Anak, Kehamilan, dan Lansia (Rhinitis Alergi & Non-Alergi). :: Tanyakan pengaruh terhadap tidur, konsentrasi, pembelajaran, mouth breathing dan gejala asma; dosis/produk sesuai usia. Hindari antihistamin sedatif rutin bila ada alternatif yang lebih aman, perhatikan pertumbuhan pada INCS jangka panjang sesuai rekomendasi produk.
-- [Rhinitis pada Anak, Kehamilan, dan Lansia] Jelaskan LANSIA pada Rhinitis pada Anak, Kehamilan, dan Lansia (Rhinitis Alergi & Non-Alergi). :: Pertimbangkan senile/gustatory rhinitis, komorbid kardiovaskular, polypharmacy, efek sedasi serta antikolinergik obat generasi pertama. Nasal dryness dan epistaksis dapat membatasi beberapa terapi. [Rhinitis 2020; ARIA–EAACI 2026]
-- [Indikasi Rujukan & Red Flags] Apa yang dimaksud dengan URGENSI TINGGI pada Indikasi Rujukan & Red Flags? :: Rinore satu sisi jernih setelah trauma kepala atau operasi, perdarahan banyak, pembengkakan periorbita/kelainan gerak mata, penurunan visus, severe headache/neurologic symptoms, dan kecurigaan massa ganas.
-- [Rhinitis Alergi & Non-Alergi] Apa yang perlu diketahui tentang Empat gejala klasik AR pada Rhinitis Alergi & Non-Alergi? :: Bersin berulang, gatal hidung, rinore encer, dan hidung tersumbat; itching dan gejala mata (gatal/berair) lebih menunjang AR, meski tidak patognomonik. NAR sering didominasi kongesti atau rhinorrhea dengan trigger iritan, tanpa pola gatal mata/bersin khas. Interpretasi harus mempertimbangkan riwayat, pemeriksaan, serta bukti sensitisasi yang sesuai gejala
-- [Rhinitis Alergi & Non-Alergi] Apa yang perlu diketahui tentang RED FLAGS pada Rhinitis Alergi & Non-Alergi? :: Obstruksi unilateral menetap, epistaksis berulang/unilateral, nyeri wajah berat/neurologis, discharge unilateral berbau pada anak, atau rinore jernih unilateral setelah trauma kepala → jangan langsung menegakkan 'rhinitis alergi'. [ICAR-AR 2023; AAAAI/ACAAI Rhinitis 2020]
-- [Anatomi Nasal — Concha, Septum & Mukosa] Apa korelasi klinis dari Anatomi Nasal — Concha, Septum & Mukosa? :: Rasa hidung 'tertutup' pada rhinitis sering terkait edema mukosa turbinate inferior; keluhan obstruksi unilateral progresif tetap memerlukan inspeksi penyebab struktural atau massa.
-- [Teknik Nasal Spray yang Benar] Bagaimana cara mengingat Teknik Nasal Spray yang Benar? :: 'aim away from septum' → mengurangi trauma septum/epistaksis dan mengoptimalkan deposisi obat. Terapi gagal karena teknik buruk dapat menyerupai 'resisten obat'.
+- [Rinitis alergi] Antibodi apa yang memperantarai reaksi rinitis alergi itu? :: Imunoglobulin E (IgE).
+- [Rinitis alergi] Sebutkan empat gejala klasik pada penyakit rinitis alergi. :: Bersin, hidung gatal, rinore encer, tersumbat.
+- [Rinitis alergi] Gejala apa lebih mengarah ke alergi daripada nonalergi? :: Gatal dan keluhan mata.
+- [Rinitis alergi] Obat apa paling efektif untuk rinitis alergi menetap? :: Kortikosteroid intranasal.
+- [Lain-lain] Apa pemicu khas pada penyakit rinitis nonalergi seseorang? :: Perubahan suhu, bau tajam, makanan.
+- [Lain-lain] Mengapa dekongestan topikal tidak boleh dipakai lama? :: Menimbulkan rinitis medikamentosa.
+- [Lain-lain] Apa tindakan pencegahan dasar pada penderita rinitis alergi? :: Menghindari alergen pemicu.
+- [Lain-lain] Bagaimana tampilan mukosa hidung yang khas pada alergi? :: Pucat, edema, dan basah.

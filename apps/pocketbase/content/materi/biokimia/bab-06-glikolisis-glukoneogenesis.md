@@ -578,63 +578,26 @@ Glukoneogenesis:
 
 Keduanya diregulasi secara resiprokal agar tidak membentuk futile cycle.
 
+```visual
+{"jenis":"alur","judul":"Glikolisis: tahap pengatur","langkah":[{"t":"Glukosa menjadi glukosa 6-fosfat","d":"Heksokinase atau glukokinase","nada":"info"},{"t":"Fruktosa 6-fosfat menjadi 1,6-bisfosfat","d":"PFK-1, pengatur utama","nada":"bad"},{"t":"Pecah menjadi dua triosa","nada":"info"},{"t":"Fosfoenolpiruvat menjadi piruvat","d":"Piruvat kinase","nada":"warn"},{"t":"Hasil bersih: 2 ATP, 2 NADH, 2 piruvat","nada":"good"}]}
+```
+
+```visual
+{"jenis":"pasangan","judul":"Enzim pintas glukoneogenesis","pasangan":[{"a":"Piruvat kinase","b":"Dilewati piruvat karboksilase dan PEPCK"},{"a":"PFK-1","b":"Dilewati fruktosa 1,6-bisfosfatase"},{"a":"Heksokinase","b":"Dilewati glukosa 6-fosfatase"}]}
+```
+
 ## Ringkasan Super High-Yield {highyield}
 
 Glikolisis berlangsung di sitosol dan mengubah satu glukosa menjadi dua piruvat dengan hasil bersih 2 ATP dan 2 NADH. Tiga langkah irreversibelnya dikatalisis oleh hexokinase/glucokinase, PFK-1, dan pyruvate kinase. PFK-1 merupakan titik regulasi penting dan diaktifkan oleh AMP serta F2,6BP, sedangkan ATP dan citrate menghambatnya. Pada kondisi anaerob, LDH mengubah piruvat menjadi laktat sambil meregenerasi NAD⁺; karena itu hasil bersih tetap 2 ATP tetapi tidak ada NADH bersih. Glukoneogenesis terutama berlangsung di hati dan ginjal menggunakan laktat, alanin/asam amino glukogenik, dan gliserol. Tiga bypass utamanya adalah pyruvate carboxylase + PEPCK, FBPase-1, dan glucose-6-phosphatase. Pembentukan satu glukosa dari dua piruvat membutuhkan 4 ATP, 2 GTP, dan 2 NADH. F2,6BP mengaktifkan glikolisis sekaligus menghambat glukoneogenesis. Insulin mendukung glikolisis setelah makan, sedangkan glukagon mendukung glukoneogenesis saat puasa. Siklus Cori mendaur ulang laktat dari jaringan perifer menjadi glukosa di hati, sementara NADH berlebih akibat metabolisme etanol dapat menghambat glukoneogenesis dan memicu hipoglikemia pada keadaan puasa.
 
 ## Flashcard {kartu}
 
-- [Peta Besar Bab] Pada Glikolisis & Glukoneogenesis, apa inti babnya? :: Glikolisis menghasilkan energi dari glukosa, sedangkan glukoneogenesis menggunakan energi untuk membentuk kembali glukosa.
-- [Dua Fase Glikolisis] Apa yang dimaksud dengan fase payoff/ATP-generating pada Dua Fase Glikolisis? :: Menghasilkan 4 ATP dan 2 NADH.
-- [Gambaran Jalur Glikolisis] Pada Gambaran Jalur Glikolisis, apa urutan utamanya? :: Glukosa → Glucose-6-phosphate → Fructose-6-phosphate → Fructose-1,6-bisphosphate → Glyceraldehyde-3-phosphate → 1,3-Bisphosphoglycerate → 3-Phosphoglycerate → 2-Phosphoglycerate → Phosphoenolpyruvate → Piruvat.
-- [Reaksi 1 — Glukosa → Glucose-6-Phosphate] Jelaskan Reaksi memakai 1 ATP dalam konteks Reaksi 1 — Glukosa → Glucose-6-Phosphate. :: Glukosa + ATP → Glucose-6-phosphate + ADP.
-- [Reaksi 2 — G6P → Fructose-6-Phosphate] Pada Reaksi 2 — G6P → Fructose-6-Phosphate, apa enzimnya? :: Phosphoglucose isomerase.
-- [Reaksi 3 — F6P → Fructose-1,6-Bisphosphate] Pada Reaksi 3 — F6P → Fructose-1,6-Bisphosphate, apa enzimnya? :: Phosphofructokinase-1 (PFK-1).
-- [Reaksi 5 — DHAP → G3P] Pada Reaksi 5 — DHAP → G3P, apa enzimnya? :: Triose phosphate isomerase.
-- [Reaksi 6 — Oksidasi G3P] Pada Reaksi 6 — Oksidasi G3P, apa enzimnya? :: Glyceraldehyde-3-phosphate dehydrogenase.
-- [Reaksi 7 — ATP Pertama pada Payoff Phase] Pada Reaksi 7 — ATP Pertama pada Payoff Phase, apa enzimnya? :: Phosphoglycerate kinase.
-- [Reaksi 7 — ATP Pertama pada Payoff Phase] Jelaskan Ini adalah substrate-level phosphorylation dalam konteks Reaksi 7 — ATP Pertama pada Payoff Phase. :: ATP dibuat langsung dengan memindahkan gugus fosfat berenergi tinggi ke ADP.
-- [Reaksi 8 — 3-PG → 2-PG] Pada Reaksi 8 — 3-PG → 2-PG, apa enzimnya? :: Phosphoglycerate mutase.
-- [Nasib Piruvat pada Kondisi Anaerob] Pada Nasib Piruvat pada Kondisi Anaerob, apa enzimnya? :: Lactate dehydrogenase (LDH).
-- [2,3-Bisphosphoglycerate Shunt] Apa yang dimaksud dengan Trade-off pada 2,3-Bisphosphoglycerate Shunt (Glikolisis & Glukoneogenesis)? :: Jalur ini melewati langkah pembentukan ATP oleh phosphoglycerate kinase.
-- [Bypass 1A — Pyruvate → Oxaloacetate] Pada Bypass 1A — Pyruvate → Oxaloacetate, apa enzimnya? :: Pyruvate carboxylase.
-- [Bypass 1A — Pyruvate → Oxaloacetate] Pada Bypass 1A — Pyruvate → Oxaloacetate, apa lokasinya? :: Matriks mitokondria.
-- [Bypass 1A — Pyruvate → Oxaloacetate] Pada Bypass 1A — Pyruvate → Oxaloacetate, apa reaksinya? :: Piruvat + CO₂ + ATP → Oxaloacetate + ADP + Pi.
-- [Bypass 1B — Oxaloacetate → PEP] Pada Bypass 1B — Oxaloacetate → PEP, apa enzimnya? :: Phosphoenolpyruvate carboxykinase (PEPCK).
-- [Bypass 1B — Oxaloacetate → PEP] Pada Bypass 1B — Oxaloacetate → PEP, apa reaksinya? :: Oxaloacetate + GTP → PEP + GDP + CO₂.
-- [Bypass 2 — F1,6BP → F6P] Pada Bypass 2 — F1,6BP → F6P, apa enzimnya? :: Fructose-1,6-bisphosphatase (FBPase-1).
-- [Bypass 3 — G6P → Glukosa] Pada Bypass 3 — G6P → Glukosa, apa enzimnya? :: Glucose-6-phosphatase.
-- [Gambar Besar Glukoneogenesis] Jelaskan Alur utama dari piruvat dalam konteks Gambar Besar Glukoneogenesis. :: Piruvat → Oxaloacetate → PEP → reaksi reversibel glikolisis → Fructose-1,6-bisphosphate → Fructose-6-phosphate → Glucose-6-phosphate → Glukosa.
-- [Glucose–Alanine Cycle] Jelaskan Alanin dibawa ke hati dalam konteks Glucose–Alanine Cycle (Glikolisis & Glukoneogenesis). :: Alanin → piruvat → glukoneogenesis → glukosa.
-- [Master Flow Glikolisis] Apa yang dimaksud dengan Net pada Master Flow Glikolisis? :: 2 ATP + 2 NADH + 2 piruvat per glukosa.
-- [Dua Fase Glikolisis] Sebutkan hal-hal penting tentang Glikolisis pada Dua Fase Glikolisis (Glikolisis & Glukoneogenesis). :: • Fase investasi/preparatif: memakai 2 ATP
-  • Fase payoff/ATP-generating: menghasilkan 4 ATP dan 2 NADH
-- [Dua Fase Glikolisis] Sebutkan hal-hal penting tentang Hasil bersih per glukosa pada Dua Fase Glikolisis. :: • 2 ATP
-  • 2 NADH
-  • 2 piruvat
-- [Hexokinase] Sebutkan karakteristik high-yield pada Hexokinase (Glikolisis & Glukoneogenesis). :: • Km rendah
-  • Terdapat pada banyak jaringan
-  • Vmax relatif lebih rendah
-  • Dihambat oleh produk glucose-6-phosphate
-- [Glucokinase] Sebutkan karakteristik high-yield pada Glucokinase (Glikolisis & Glukoneogenesis). :: • Km lebih tinggi daripada hexokinase
-  • Vmax lebih tinggi
-  • Terutama di hati dan sel β pankreas
-  • Tidak dihambat langsung oleh glucose-6-phosphate
-- [PFK-1: Enzim Regulasi Utama] Sebutkan aktivator penting pada PFK-1: Enzim Regulasi Utama. :: • AMP
-  • Fructose-2,6-bisphosphate
-- [PFK-1: Enzim Regulasi Utama] Sebutkan inhibitor penting pada PFK-1: Enzim Regulasi Utama. :: • ATP
-  • Citrate
-- [Regulasi Pyruvate Kinase] Sebutkan inhibitor penting pada Regulasi Pyruvate Kinase. :: • ATP
-  • Alanin, terutama pada hati
-- [Lokasi Glukoneogenesis] Sebutkan organ utama pada Lokasi Glukoneogenesis (Glikolisis & Glukoneogenesis). :: • Hati
-  • Korteks ginjal, terutama makin penting pada puasa berkepanjangan
-- [Substrat Glukoneogenesis] Sebutkan substrat penting pada Substrat Glukoneogenesis (Glikolisis & Glukoneogenesis). :: • Laktat
-  • Alanin dan asam amino glukogenik lain
-  • Gliserol
-  • Propionat dari oksidasi asam lemak rantai ganjil, dalam kontribusi yang lebih kecil pada manusia
-- [Bypass 2 — F1,6BP → F6P] Sebutkan regulasi penting pada Bypass 2 — F1,6BP → F6P. :: • Dihambat AMP
-  • Dihambat F2,6BP
-  • Dapat didukung oleh status energi tinggi
-- [Alkohol dan Hipoglikemia Puasa] Sebutkan hal-hal penting tentang NADH tinggi mendorong pada Alkohol dan Hipoglikemia Puasa. :: • Piruvat → laktat
-  • Oxaloacetate → malate
-- [Pyruvate Kinase Deficiency] Apa korelasi klinis dari Pyruvate Kinase Deficiency? :: Enzim glikolisis terganggu → ATP eritrosit turun → hemolytic anemia.
+- [Glikolisis] Di mana proses glikolisis berlangsung di dalam sel? :: Sitosol.
+- [Glikolisis] Berapa hasil bersih ATP glikolisis dari satu glukosa? :: Dua ATP.
+- [Glikolisis] Sebutkan tiga enzim langkah ireversibel pada jalur glikolisis. :: Heksokinase/glukokinase, PFK-1, piruvat kinase.
+- [Glikolisis] Apa aktivator kuat enzim PFK-1 di hati kita? :: Fruktosa 2,6-bisfosfat dan AMP.
+- [Glikolisis] Mengapa piruvat diubah menjadi laktat saat keadaan anaerob? :: Meregenerasi NAD+.
+- [Glukoneogenesis] Organ apa tempat utama berlangsungnya proses glukoneogenesis itu? :: Hati dan ginjal.
+- [Glukoneogenesis] Sebutkan bahan baku utama dari proses glukoneogenesis tubuh. :: Laktat, asam amino glukogenik, gliserol.
+- [Glukoneogenesis] Sebutkan enzim pelompat khas pada jalur glukoneogenesis itu. :: Piruvat karboksilase, PEPCK, FBPase-1, glukosa-6-fosfatase.
+- [Glukoneogenesis] Berapa ATP setara untuk membentuk satu molekul glukosa? :: Sekitar enam (4 ATP dan 2 GTP).

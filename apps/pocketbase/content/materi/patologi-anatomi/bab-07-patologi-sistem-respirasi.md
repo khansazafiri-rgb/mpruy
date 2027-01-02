@@ -102,24 +102,6 @@ Pathogenesis melibatkan:
 - leukotrienes,
 - airway remodeling pada penyakit kronik.
 
-## Asthma — Morfologi High-Yield {highyield}
-
-Temuan histologis:
-
-- thickened basement membrane,
-- smooth muscle hypertrophy,
-- goblet cell/metaplastic mucous gland hyperplasia,
-- eosinophilic inflammation,
-- mucus plugs.
-
-Sputum dapat menunjukkan:
-
-- Curschmann spirals = whorled mucus plugs,
-- Charcot–Leyden crystals = kristal dari eosinophil-derived proteins.
-
-> [!highyield] Exam pearl
-> Spirals + eosinophils + episodic wheeze = asthma.
-
 ## Bronchiectasis
 
 Bronchiectasis adalah permanent dilation bronchi dan bronchioles akibat destruksi dinding oleh chronic necrotizing infection atau obstruction.
@@ -611,6 +593,32 @@ Jika nuclear molding + tiny hyperchromatic cells → small cell carcinoma.
 - Central small blue cell tumor + SIADH → small cell carcinoma.
 - Peripheral gland-forming lung tumor → adenocarcinoma.
 
+```visual
+{"jenis":"banding","judul":"Obstruktif atau restriktif","panel":[{"judul":"Obstruktif","nilai":["Turun","Udara sulit keluar","Asma, PPOK"],"nada":"warn"},{"judul":"Restriktif","nilai":["Normal atau naik","Paru sulit mengembang","Fibrosis paru"],"nada":"info"}],"baris":["FEV1/FVC","Masalah","Contoh"]}
+```
+
+```visual
+{"jenis":"tahap","judul":"Pneumonia lobaris","tahap":[{"label":"1","judul":"Kongesti","butir":["Hari 1–2"],"nada":"info"},{"label":"2","judul":"Hepatisasi merah","butir":["Eritrosit, neutrofil, fibrin"],"nada":"bad"},{"label":"3","judul":"Hepatisasi kelabu","butir":["Eritrosit lisis, fibrin menetap"],"nada":"warn"},{"label":"4","judul":"Resolusi","butir":[],"nada":"good"}]}
+```
+
+## Asthma — Morfologi High-Yield {highyield}
+
+Temuan histologis:
+
+- thickened basement membrane,
+- smooth muscle hypertrophy,
+- goblet cell/metaplastic mucous gland hyperplasia,
+- eosinophilic inflammation,
+- mucus plugs.
+
+Sputum dapat menunjukkan:
+
+- Curschmann spirals = whorled mucus plugs,
+- Charcot–Leyden crystals = kristal dari eosinophil-derived proteins.
+
+> [!highyield] Exam pearl
+> Spirals + eosinophils + episodic wheeze = asthma.
+
 ## High-Yield Exam Pearls — Patologi Sistem Respirasi {highyield}
 
 1. Emphysema = enlarged distal airspaces + septal destruction without prominent fibrosis.
@@ -654,72 +662,12 @@ Jika nuclear molding + tiny hyperchromatic cells → small cell carcinoma.
 
 ## Flashcard {kartu}
 
-- [Emphysema — Definisi] Pada Emphysema — Definisi, apa mekanisme utamanya? :: Protease–antiprotease imbalance + oxidant injury → destruksi elastin dan septa alveolus → hilangnya elastic recoil → air trapping.
-- [ARDS — Diffuse Alveolar Damage] Pada ARDS — Diffuse Alveolar Damage, apa mekanismenya? :: Injury alveolar epithelium + capillary endothelium → increased permeability → protein-rich edema → severe hypoxemia.
-- [Superior Sulcus / Pancoast Tumor] Apa yang dimaksud dengan Horner syndrome pada Superior Sulcus / Pancoast Tumor? :: Ptosis + miosis + anhidrosis.
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Curschmann spirals pada Patologi Sistem Respirasi? :: Whorled mucus plugs,
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Charcot–Leyden crystals pada Patologi Sistem Respirasi? :: Kristal dari eosinophil-derived proteins
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Emphysema pada Patologi Sistem Respirasi? :: Enlarged distal airspaces + septal destruction without prominent fibrosis
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Centriacinar emphysema pada Patologi Sistem Respirasi? :: Smokers, upper lobes
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Chronic bronchitis pada Patologi Sistem Respirasi? :: Productive cough ≥3 months/year for ≥2 consecutive years
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Asthma pada Patologi Sistem Respirasi? :: Reversible bronchoconstriction + eosinophilic inflammation
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Curschmann spirals dan Charcot–Leyden crystals pada Patologi Sistem Respirasi? :: Asthma
-- [Patologi Sistem Respirasi] Apa yang perlu diketahui tentang Lobar pneumonia pada Patologi Sistem Respirasi? :: Congestion → red hepatization → gray hepatization → resolution
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Ghon complex pada Patologi Sistem Respirasi? :: Primary lung focus + hilar nodes
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan TB granuloma klasik pada Patologi Sistem Respirasi? :: Caseating granuloma + Langhans giant cells
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Silicosis pada Patologi Sistem Respirasi? :: Upper lobes + eggshell calcification + increased TB risk
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Asbestosis pada Patologi Sistem Respirasi? :: Lower-lobe fibrosis + ferruginous bodies + pleural plaques
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Sarcoidosis pada Patologi Sistem Respirasi? :: Noncaseating granulomas + bilateral hilar lymphadenopathy
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Neonatal RDS pada Patologi Sistem Respirasi? :: Surfactant deficiency
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Heart failure cells pada Patologi Sistem Respirasi? :: Hemosiderin-laden macrophages pada chronic pulmonary congestion
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Adenocarcinoma pada Patologi Sistem Respirasi? :: Peripheral, gland/mucin, juga sering pada nonsmokers
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Small cell carcinoma pada Patologi Sistem Respirasi? :: Central, neuroendocrine, nuclear molding, ACTH/ADH
-- [Patologi Sistem Respirasi] Apa yang perlu diingat tentang Pancoast tumor pada Patologi Sistem Respirasi? :: Brachial plexus pain + Horner syndrome
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan Honeycomb lung pada Patologi Sistem Respirasi? :: End-stage fibrotic pattern, bukan diagnosis tunggal
-- [Patologi Sistem Respirasi] Apa yang perlu diketahui tentang COPD pada Patologi Sistem Respirasi? :: Emphysema = destruction; chronic bronchitis = mucus gland hyperplasia; asthma = eosinophils + reversible bronchospasm; bronchiectasis = permanent dilated airways
-- [Patologi Sistem Respirasi] Apa yang perlu diketahui tentang ILD pada Patologi Sistem Respirasi? :: UIP/IPF = patchy fibrosis + honeycomb; silica = upper lobe + TB; asbestos = lower lobe + ferruginous bodies
-- [Patologi Sistem Respirasi] Apa yang dimaksud dengan ARDS pada Patologi Sistem Respirasi? :: Diffuse alveolar damage + hyaline membranes
-- [Obstructive vs Restrictive Lung Disease] Sebutkan hal-hal penting tentang Obstructive disease pada Obstructive vs Restrictive Lung Disease (Patologi Sistem Respirasi). :: • Emphysema
-  • Chronic bronchitis
-  • Asthma
-  • Bronchiectasis
-- [Chronic Bronchitis — Morfologi] Sebutkan temuan utama pada Chronic Bronchitis — Morfologi. :: • Mucous gland enlargement
-  • Goblet cell hyperplasia
-  • Mucus plugging
-  • Chronic inflammation
-  • Bronchiolar fibrosis pada disease progression
-- [Pneumonia — Konsep Umum] Sebutkan dua pola morfologi klasik pada Pneumonia — Konsep Umum. :: • Lobar pneumonia
-  • Bronchopneumonia
-- [Pneumonia — Komplikasi] Sebutkan komplikasi pada Pneumonia — Komplikasi (Patologi Sistem Respirasi). :: • Abscess formation
-  • Empyema
-  • Organization of intra-alveolar exudate
-  • Bacteremia/sepsis dengan metastatic infection
-- [Lung Abscess] Sebutkan penyebab penting pada Lung Abscess (Patologi Sistem Respirasi). :: • Aspiration
-  • Pneumonia berat
-  • Bronchial obstruction
-  • Septic emboli
-- [Interstitial Lung Disease — Konsep] Sebutkan manifestasi umum pada Interstitial Lung Disease — Konsep. :: • Progressive dyspnea
-  • Nonproductive cough
-  • Inspiratory crackles
-  • Hypoxemia
-- [Sarcoidosis] Sebutkan organ tersering pada Sarcoidosis (Patologi Sistem Respirasi). :: • Lungs
-  • Hilar lymph nodes
-- [Hypersensitivity Pneumonitis] Sebutkan contoh klasik pada Hypersensitivity Pneumonitis (Patologi Sistem Respirasi). :: • Farmer’s lung
-  • Bird fancier’s lung
-- [Lung Cancer — Klasifikasi Besar] Sebutkan hal-hal penting tentang Primary lung cancers secara praktis pada Lung Cancer — Klasifikasi Besar. :: • Non-small cell lung carcinoma (NSCLC)
-  • Small cell lung carcinoma (SCLC)
-- [Lung Cancer — Klasifikasi Besar] Sebutkan NSCLC utama pada Lung Cancer — Klasifikasi Besar. :: • Adenocarcinoma
-  • Squamous cell carcinoma
-  • Large cell carcinoma
-- [Small Cell Lung Carcinoma] Sebutkan hal-hal penting tentang Paraneoplastic association pada Small Cell Lung Carcinoma (Patologi Sistem Respirasi). :: • ACTH
-  • ADH/SIADH
-- [Pleural Effusion] Sebutkan hal-hal penting tentang Pleural effusion (Patologi Sistem Respirasi). :: • Transudate — heart failure, hypoalbuminemia
-  • Exudate — infection, malignancy, inflammation
-  • Hemothorax — blood
-  • Chylothorax — lymph/chyle akibat thoracic duct disruption
-- [Panacinar Emphysema] Bagaimana cara mengingat Panacinar Emphysema (Patologi Sistem Respirasi)? :: PAN = seluruh acinus. A1AT = lower lobes.
-- [Alpha-1 Antitrypsin Deficiency] Apa poin high-yield (pearl) tentang Alpha-1 Antitrypsin Deficiency? :: Young nonsmoker + basal panacinar emphysema + liver disease → pikirkan A1AT deficiency.
-- [Asthma — Morfologi High-Yield] Apa poin high-yield (pearl) tentang Asthma — Morfologi High-Yield? :: Spirals + eosinophils + episodic wheeze = asthma.
-- [Lobar Pneumonia — Empat Tahap Klasik] Bagaimana cara mengingat Lobar Pneumonia — Empat Tahap Klasik? :: CONGEST → RED → GRAY → RESOLVE.
-- [Asbestosis] Apa poin high-yield (pearl) tentang Asbestosis (Patologi Sistem Respirasi)? :: Smoking + asbestos → risiko bronchogenic carcinoma meningkat sinergistik. Smoking tidak memperkuat risiko mesothelioma secara serupa.
-- [Sarcoidosis] Apa clue praktikum untuk Sarcoidosis (Patologi Sistem Respirasi)? :: Bilateral hilar lymphadenopathy, noncaseating granulomas, dapat disertai hypercalcemia karena macrophage 1-alpha hydroxylase activity.
+- [Asma] Sebutkan perubahan histologis khas saluran napas pada asma. :: Membran basal tebal, otot polos membesar, sel goblet.
+- [Asma] Apa nama gulungan lendir pada sputum penderita asma? :: Spiral Curschmann.
+- [Asma] Kristal apa berasal dari protein eosinofil pada asma? :: Charcot-Leyden.
+- [Lain-lain] Apa gambaran dasar kerusakan paru pada penyakit emfisema? :: Destruksi dinding alveolus.
+- [Lain-lain] Apa definisi klinis dari penyakit bronkitis kronik itu? :: Batuk produktif 3 bulan, 2 tahun berturut-turut.
+- [Lain-lain] Sebutkan stadium pneumonia lobaris secara urut dari awal. :: Kongesti, hepatisasi merah, hepatisasi kelabu, resolusi.
+- [Lain-lain] Apa lesi khas tuberkulosis pada jaringan paru penderita? :: Granuloma dengan nekrosis kaseosa.
+- [Lain-lain] Jenis kanker paru apa paling terkait erat kebiasaan merokok? :: Karsinoma sel skuamosa dan sel kecil.
+- [Lain-lain] Jenis kanker paru apa sering ditemukan pada bukan perokok? :: Adenokarsinoma.

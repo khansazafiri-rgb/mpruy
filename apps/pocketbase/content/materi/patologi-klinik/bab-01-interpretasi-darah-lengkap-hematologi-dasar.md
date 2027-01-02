@@ -439,36 +439,6 @@ Evaluasi smear meliputi:
 - platelet clumping
 - parasit darah bila ada.
 
-## Morfologi Eritrosit High-Yield {highyield}
-
-- Microcyte → eritrosit lebih kecil dari normal; sering pada IDA dan thalassemia.
-- Macro-ovalocyte → khas pada megaloblastic anemia.
-- Spherocyte → bulat tanpa central pallor; dapat terlihat pada hereditary spherocytosis atau autoimmune hemolytic anemia.
-- Schistocyte → fragmen eritrosit; pikirkan microangiopathic hemolytic anemia, DIC, TTP/HUS, mechanical destruction.
-- Target cell → bull’s-eye appearance; dapat muncul pada thalassemia, liver disease, hemoglobinopathy, post-splenectomy.
-- Sickle cell → bentuk sabit pada sickling disorders.
-- Teardrop cell / dacrocyte → dapat muncul pada marrow fibrosis/infiltration dan severe dyserythropoiesis.
-- Bite cell → terkait oxidative damage setelah splenic removal of Heinz body.
-- Elliptocyte → dapat terlihat pada hereditary elliptocytosis dan beberapa anemia.
-- Rouleaux → eritrosit tersusun seperti tumpukan koin akibat peningkatan protein plasma, klasik pada paraproteinemia tetapi tidak spesifik.
-- Agglutination → clumping tidak beraturan, misalnya cold agglutinin.
-
-## Inklusi Eritrosit High-Yield {highyield}
-
-- Howell–Jolly body → nuclear remnant; terlihat pada hyposplenism/asplenia atau setelah splenectomy.
-- Basophilic stippling → agregat ribosomal RNA; dapat terlihat pada lead toxicity, thalassemia, dan kondisi lain.
-- Pappenheimer bodies → iron-containing granules.
-- Heinz bodies → denatured Hb; biasanya memerlukan supravital stain dan berkaitan dengan oxidative injury seperti G6PD deficiency.
-
-## Morfologi Leukosit High-Yield {highyield}
-
-- Hypersegmented neutrophil → megaloblastic anemia.
-- Toxic granulation → reactive neutrophil change pada severe infection/inflammation.
-- Döhle body → agregat rough ER berwarna biru pucat pada neutrofil; dapat muncul pada infeksi berat/inflamasi.
-- Auer rod → crystalline azurophilic inclusion pada myeloid blast; sangat mendukung myeloid lineage.
-- Smudge cells → rapuhnya limfosit pada preparasi; klasik diasosiasikan dengan CLL tetapi bukan diagnosis tunggal.
-- Atypical/reactive lymphocyte → sitoplasma luas dan reaktif, sering pada infeksi virus.
-
 ## Morfologi Trombosit
 
 Giant platelets dapat muncul pada peningkatan turnover perifer atau kelainan trombosit bawaan tertentu.
@@ -699,6 +669,44 @@ Unexplained cytopenia multiple lines → smear + reticulocyte + nutritional/infe
 9. Mengabaikan smear saat analyzer memberi abnormal flag.
 10. Menentukan diagnosis hanya dari satu parameter laboratorium.
 
+```visual
+{"jenis":"kalkulator","judul":"Indeks eritrosit","input":[{"k":"h","l":"Hemoglobin","v":9,"u":"g/dL"},{"k":"t","l":"Hematokrit","v":29,"u":"%"},{"k":"e","l":"Eritrosit","v":4.2,"u":"juta/uL"}],"langkah":[{"k":"m","l":"MCV","f":"t*10/e","u":"fL"},{"k":"c","l":"MCH","f":"h*10/e","u":"pg"}],"hasil":{"l":"MCHC","f":"h*100/t","u":"g/dL","catatan":"MCV di bawah 80 mikrositik, di atas 100 makrositik."},"contoh":[{"nama":"Mikrositik","nilai":{"h":8,"t":28,"e":4.5}},{"nama":"Makrositik","nilai":{"h":9,"t":27,"e":2.4}}]}
+```
+
+```visual
+{"jenis":"pohon","judul":"Mendekati anemia dari MCV","simpul":{"m":{"tanya":"MCV?","opsi":[{"t":"Rendah","ke":"a"},{"t":"Normal","ke":"b"},{"t":"Tinggi","ke":"c"}]},"a":{"tanya":"Feritin rendah?","opsi":[{"t":"Ya","ke":"fe"},{"t":"Tidak","ke":"tl"}]},"b":{"tanya":"Retikulosit naik?","opsi":[{"t":"Ya","ke":"h"},{"t":"Tidak","ke":"k"}]},"fe":{"hasil":"Defisiensi besi","nada":"info"},"tl":{"hasil":"Talasemia atau anemia penyakit kronik","nada":"warn"},"h":{"hasil":"Perdarahan atau hemolisis","nada":"bad"},"k":{"hasil":"Penyakit kronik, ginjal, atau sumsum","nada":"warn"},"c":{"hasil":"Defisiensi B12 atau folat, alkohol, hati","nada":"info"}},"labelHasil":"Pikirkan","mulai":"m"}
+```
+
+## Morfologi Eritrosit High-Yield {highyield}
+
+- Microcyte → eritrosit lebih kecil dari normal; sering pada IDA dan thalassemia.
+- Macro-ovalocyte → khas pada megaloblastic anemia.
+- Spherocyte → bulat tanpa central pallor; dapat terlihat pada hereditary spherocytosis atau autoimmune hemolytic anemia.
+- Schistocyte → fragmen eritrosit; pikirkan microangiopathic hemolytic anemia, DIC, TTP/HUS, mechanical destruction.
+- Target cell → bull’s-eye appearance; dapat muncul pada thalassemia, liver disease, hemoglobinopathy, post-splenectomy.
+- Sickle cell → bentuk sabit pada sickling disorders.
+- Teardrop cell / dacrocyte → dapat muncul pada marrow fibrosis/infiltration dan severe dyserythropoiesis.
+- Bite cell → terkait oxidative damage setelah splenic removal of Heinz body.
+- Elliptocyte → dapat terlihat pada hereditary elliptocytosis dan beberapa anemia.
+- Rouleaux → eritrosit tersusun seperti tumpukan koin akibat peningkatan protein plasma, klasik pada paraproteinemia tetapi tidak spesifik.
+- Agglutination → clumping tidak beraturan, misalnya cold agglutinin.
+
+## Inklusi Eritrosit High-Yield {highyield}
+
+- Howell–Jolly body → nuclear remnant; terlihat pada hyposplenism/asplenia atau setelah splenectomy.
+- Basophilic stippling → agregat ribosomal RNA; dapat terlihat pada lead toxicity, thalassemia, dan kondisi lain.
+- Pappenheimer bodies → iron-containing granules.
+- Heinz bodies → denatured Hb; biasanya memerlukan supravital stain dan berkaitan dengan oxidative injury seperti G6PD deficiency.
+
+## Morfologi Leukosit High-Yield {highyield}
+
+- Hypersegmented neutrophil → megaloblastic anemia.
+- Toxic granulation → reactive neutrophil change pada severe infection/inflammation.
+- Döhle body → agregat rough ER berwarna biru pucat pada neutrofil; dapat muncul pada infeksi berat/inflamasi.
+- Auer rod → crystalline azurophilic inclusion pada myeloid blast; sangat mendukung myeloid lineage.
+- Smudge cells → rapuhnya limfosit pada preparasi; klasik diasosiasikan dengan CLL tetapi bukan diagnosis tunggal.
+- Atypical/reactive lymphocyte → sitoplasma luas dan reaktif, sering pada infeksi virus.
+
 ## High-Yield Exam Pearls — Hematologi Dasar {highyield}
 
 1. Hb adalah parameter utama untuk menentukan anemia.
@@ -748,91 +756,21 @@ Unexplained cytopenia multiple lines → smear + reticulocyte + nutritional/infe
 
 ## Flashcard {kartu}
 
-- [Indeks Eritrosit] Jelaskan Iron deficiency anemia dalam konteks Indeks Eritrosit (Interpretasi Darah Lengkap (Hematologi Dasar)). :: MCV ↓, MCH/MCHC ↓, RDW sering ↑.
-- [Indeks Eritrosit] Apa yang dimaksud dengan Thalassemia trait pada Indeks Eritrosit (Interpretasi Darah Lengkap (Hematologi Dasar))? :: MCV sangat ↓ tetapi RDW dapat normal atau hanya sedikit ↑; RBC count relatif tinggi.
-- [Indeks Eritrosit] Jelaskan Anemia penyakit kronik dalam konteks Indeks Eritrosit (Interpretasi Darah Lengkap (Hematologi Dasar)). :: Sering normocytic, kadang microcytic ringan.
-- [Indeks Eritrosit] Apa yang dimaksud dengan Megaloblastic anemia pada Indeks Eritrosit (Interpretasi Darah Lengkap (Hematologi Dasar))? :: MCV ↑ dan RDW sering ↑.
-- [Macrocytic Anemia] Apa yang dimaksud dengan Megaloblastic anemia pada Macrocytic Anemia (Interpretasi Darah Lengkap (Hematologi Dasar))? :: Penyebab klasik → vitamin B12 deficiency dan folate deficiency.
-- [Erythrocytosis / Polycythemia] Apa yang dimaksud dengan Relative erythrocytosis pada Erythrocytosis / Polycythemia? :: Volume plasma menurun, misalnya dehidrasi.
-- [Erythrocytosis / Polycythemia] Apa yang dimaksud dengan Kerangka pikir pada Erythrocytosis / Polycythemia? :: Hb/Hct tinggi → nilai status hidrasi → cek saturasi oksigen/konteks hipoksia → nilai EPO → evaluasi kemungkinan myeloproliferative neoplasm bila sesuai.
-- [Pancytopenia] Apa yang dimaksud dengan Kerangka diagnosis pada Pancytopenia (Interpretasi Darah Lengkap (Hematologi Dasar))? :: A. Produksi sumsum gagal/tertekan
-- [Peripheral sequestration/destruction] Pada Peripheral sequestration/destruction, apa langkah pentingnya (Interpretasi Darah Lengkap (Hematologi Dasar))? :: Reticulocyte count, smear, review obat, pemeriksaan nutrisi, dan bila diperlukan bone marrow evaluation.
-- [Pola Kasus: Iron Deficiency Anemia] Apa yang dimaksud dengan CBC pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Hb ↓, MCV ↓, MCHC ↓, RDW ↑.
-- [Pola Kasus: Iron Deficiency Anemia] Apa yang dimaksud dengan Smear pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Microcytic hypochromic RBC, anisopoikilocytosis, pencil cells.
-- [Pola Kasus: Iron Deficiency Anemia] Apa yang dimaksud dengan Tes berikut pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Ferritin terlebih dahulu pada banyak situasi klinis, lalu integrasikan serum iron/TIBC/transferrin saturation bila diperlukan.
-- [Pola Kasus: Acute Hemolysis] Apa yang dimaksud dengan Biokimia pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: LDH ↑, indirect bilirubin ↑, haptoglobin ↓.
-- [Pola Kasus: Suspected Acute Leukemia] Jelaskan Kesalahan klasik ujian dalam konteks Interpretasi Darah Lengkap (Hematologi Dasar). :: Menganggap leukemia akut harus selalu menyebabkan leukositosis tinggi. Tidak benar.
-- [Pola Kasus: TTP / Microangiopathic Hemolytic Anemia] Apa yang dimaksud dengan Hemolysis labs pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: LDH ↑, indirect bilirubin ↑, haptoglobin ↓.
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Microcyte pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Eritrosit lebih kecil dari normal; sering pada IDA dan thalassemia
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Macro-ovalocyte pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Khas pada megaloblastic anemia
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Spherocyte pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Bulat tanpa central pallor; dapat terlihat pada hereditary spherocytosis atau autoimmune hemolytic anemia
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Target cell pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Bull’s-eye appearance; dapat muncul pada thalassemia, liver disease, hemoglobinopathy, post-splenectomy
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Sickle cell pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Bentuk sabit pada sickling disorders
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Bite cell pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Terkait oxidative damage setelah splenic removal of Heinz body
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Elliptocyte pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Dapat terlihat pada hereditary elliptocytosis dan beberapa anemia
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Agglutination pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Clumping tidak beraturan, misalnya cold agglutinin
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Howell–Jolly body pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Nuclear remnant; terlihat pada hyposplenism/asplenia atau setelah splenectomy
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Pappenheimer bodies pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Iron-containing granules
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Heinz bodies pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Denatured Hb; biasanya memerlukan supravital stain dan berkaitan dengan oxidative injury seperti G6PD deficiency
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Toxic granulation pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Reactive neutrophil change pada severe infection/inflammation
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Döhle body pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Agregat rough ER berwarna biru pucat pada neutrofil; dapat muncul pada infeksi berat/inflamasi
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Auer rod pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Crystalline azurophilic inclusion pada myeloid blast; sangat mendukung myeloid lineage
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diingat tentang Atypical/reactive lymphocyte pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Sitoplasma luas dan reaktif, sering pada infeksi virus
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang dimaksud dengan RDW tinggi pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Anisocytosis meningkat
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang dimaksud dengan Ferritin pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Acute-phase reactant sehingga dapat meningkat saat inflamasi
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang perlu diketahui tentang Hemolysis pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: LDH ↑, indirect bilirubin ↑, haptoglobin ↓, reticulocyte ↑
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang dimaksud dengan Macro-ovalocyte + hypersegmented neutrophil pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Megaloblastic anemia
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang dimaksud dengan ANC <0.5 ×10^9/L pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Severe neutropenia
-- [Interpretasi Darah Lengkap (Hematologi Dasar)] Apa yang dimaksud dengan Trombositopenia + schistocyte pada Interpretasi Darah Lengkap (Hematologi Dasar)? :: Pola kegawatan microangiopathic hemolysis
-- [Indeks Eritrosit] Sebutkan pola high-yield pada Indeks Eritrosit (Interpretasi Darah Lengkap (Hematologi Dasar)). :: • Iron deficiency anemia: MCV ↓, MCH/MCHC ↓, RDW sering ↑
-  • Thalassemia trait: MCV sangat ↓ tetapi RDW dapat normal atau hanya sedikit ↑; RBC count relatif tinggi
-  • Anemia penyakit kronik: sering normocytic, kadang microcytic ringan
-  • Megaloblastic anemia: MCV ↑ dan RDW sering ↑
-- [Algoritme Pertama pada Anemia] Sebutkan klasifikasi morfologis pada Algoritme Pertama pada Anemia. :: • Microcytic anemia → pikirkan iron deficiency, thalassemia, anemia of chronic inflammation, sideroblastic anemia, lead toxicity
-  • Normocytic anemia → pikirkan perdarahan akut, hemolisis, penyakit kronik, gangguan ginjal, gangguan sumsum tulang
-  • Macrocytic anemia → pisahkan megaloblastic vs non-megaloblastic
-- [Microcytic Anemia — Peta Diagnosis] Sebutkan hal-hal penting tentang Iron deficiency anemia (IDA) pada Microcytic Anemia — Peta Diagnosis. :: • Ferritin ↓
-  • Serum iron ↓
-  • TIBC/transferrin ↑
-  • Transferrin saturation ↓
-  • RDW sering ↑
-  • Smear: microcytosis, hypochromia, anisopoikilocytosis; pencil cells dapat terlihat
-- [Microcytic Anemia — Peta Diagnosis] Sebutkan hal-hal penting tentang Thalassemia trait pada Microcytic Anemia — Peta Diagnosis (Interpretasi Darah Lengkap (Hematologi Dasar)). :: • MCV dapat sangat rendah dibanding derajat anemia
-  • RBC count sering relatif tinggi
-  • Target cells dapat terlihat
-  • Ferritin tidak harus rendah
-  • Konfirmasi bergantung tipe thalassemia dan dapat memerlukan hemoglobin analysis atau pemeriksaan molekuler
-- [Normocytic Anemia] Sebutkan hal-hal penting tentang Hemolysis pattern pada Normocytic Anemia (Interpretasi Darah Lengkap (Hematologi Dasar)). :: • Reticulocyte ↑
-  • LDH ↑
-  • Indirect bilirubin ↑
-  • Haptoglobin ↓ terutama pada intravascular hemolysis
-  • Smear dapat memberi petunjuk etiologi
-- [Erythrocytosis / Polycythemia] Sebutkan hal-hal penting tentang Absolute erythrocytosis pada Erythrocytosis / Polycythemia (Interpretasi Darah Lengkap (Hematologi Dasar)). :: • Primary → proliferasi eritroid intrinsik, klasik pada polycythemia vera
-  • Secondary → peningkatan erythropoietin karena hipoksia atau produksi EPO patologis
-- [Leukosit Total dan Differential Count] Sebutkan hal-hal penting tentang Differential count kasar pada dewasa pada Leukosit Total dan Differential Count. :: • Neutrofil ±40–70%
-  • Limfosit ±20–40%
-  • Monosit ±2–8%
-  • Eosinofil ±1–4%
-  • Basofil ±0–1%
-- [Absolute Neutrophil Count (ANC)] Sebutkan interpretasi umum pada Absolute Neutrophil Count. :: • ANC ≥1.5 ×10^9/L → umumnya normal
-  • 1.0–1.5 → mild neutropenia
-  • 0.5–1.0 → moderate neutropenia
-  • <0.5 → severe neutropenia; risiko infeksi meningkat nyata
-- [Lymphocytosis dan Lymphopenia] Sebutkan hal-hal penting tentang Reactive lymphocytosis pada Lymphocytosis dan Lymphopenia (Interpretasi Darah Lengkap (Hematologi Dasar)). :: • Sering pada infeksi virus
-  • Atypical/reactive lymphocytes dapat terlihat, misalnya pada infectious mononucleosis
-- [Trombositopenia — Baca Bersama Garis Sel Lain] Sebutkan hal-hal penting tentang Thrombocytopenia + anemia hemolitik mikroangiopatik pada Trombositopenia — Baca Bersama Garis Sel Lain. :: • Cari schistocytes
-  • Pikirkan TTP/HUS/DIC sesuai konteks
-- [Peripheral Blood Smear — Kenapa Masih Penting?] Sebutkan hal-hal penting tentang Evaluasi smear pada Peripheral Blood Smear — Kenapa Masih Penting? (Interpretasi Darah Lengkap (Hematologi Dasar)). :: • Ukuran RBC
-  • Warna/central pallor
-  • Variasi ukuran dan bentuk
-  • Inklusi eritrosit
-  • Morfologi leukosit
-  • Keberadaan blast/immature cells
-  • Jumlah dan ukuran trombosit
-  • Platelet clumping
-  • Parasit darah bila ada
-- [Pola Kasus: ITP vs Marrow Failure] Sebutkan hal-hal penting tentang Marrow failure pada Interpretasi Darah Lengkap (Hematologi Dasar). :: • Lebih sering melibatkan multiple cell lines
-  • Reticulocyte cenderung rendah bila eritropoiesis terganggu
-- [Pre-Analitik — Jangan Salah Menafsirkan Artefak] Apa poin high-yield (pearl) tentang Pre-Analitik — Jangan Salah Menafsirkan Artefak? :: Trombosit sangat rendah tanpa manifestasi perdarahan, tetapi analyzer memberi flag platelet clumps → pikirkan pseudothrombocytopenia sebelum mendiagnosis ITP.
-- [Macrocytic Anemia] Apa poin high-yield (pearl) tentang Macrocytic Anemia (Interpretasi Darah Lengkap (Hematologi Dasar))? :: Macrocytosis + hypersegmented neutrophils = pikirkan gangguan sintesis DNA terlebih dahulu.
-- [Pola Kasus: Megaloblastic Anemia] Apa clue praktikum untuk Interpretasi Darah Lengkap (Hematologi Dasar)? :: Macrocytosis + neurologic symptoms → vitamin B12 deficiency harus dipikirkan.
+- [Indeks dan anemia] Bagaimana rumus MCV bila dihitung secara manual? :: Hematokrit × 10 dibagi jumlah eritrosit.
+- [Indeks dan anemia] Bagaimana rumus MCH pada pemeriksaan darah lengkap? :: Hemoglobin × 10 dibagi jumlah eritrosit.
+- [Indeks dan anemia] Parameter apa yang diperiksa pertama untuk klasifikasi anemia? :: MCV, lalu respons retikulosit.
+- [Indeks dan anemia] Mengapa MCV bisa normal padahal RDW sangat tinggi? :: Campuran sel kecil dan besar saling menutupi.
+- [Indeks dan anemia] Apa pembeda talasemia trait dengan defisiensi besi? :: Talasemia: eritrosit banyak, RDW relatif normal.
+- [Indeks dan anemia] Mengapa Hb awal tetap normal pada perdarahan akut? :: Hemodilusi belum sempat terjadi.
+- [Indeks dan anemia] Apa yang dicari pada anemia defisiensi besi dewasa? :: Sumber perdarahan kronik, terutama saluran cerna.
+- [Apusan darah] Apa temuan apus khas pada anemia megaloblastik? :: Makro-ovalosit dan neutrofil hipersegmentasi.
+- [Apusan darah] Sel apa yang menandai anemia hemolitik mikroangiopati? :: Skistosit.
+- [Apusan darah] Sel apa yang muncul pada hemolisis akibat oksidan? :: Bite cell.
+- [Apusan darah] Sel apa yang khas pada fibrosis sumsum tulang? :: Sel tetes air mata (dakrosit).
+- [Apusan darah] Pemeriksaan apa untuk hemolisis autoimun dengan sferosit? :: Direct Coombs test.
+- [Leukosit dan trombosit] Bagaimana rumus hitung neutrofil absolut (ANC) pasien? :: Leukosit × (persen segmen + band).
+- [Leukosit dan trombosit] Berapa batas ANC untuk menyebut neutropenia berat? :: Kurang dari 500/µL.
+- [Leukosit dan trombosit] Apa arti shift to the left pada hitung jenis? :: Neutrofil muda (band dan lebih muda) meningkat.
+- [Leukosit dan trombosit] Apa yang harus dipikirkan bila ditemukan blast perifer? :: Leukemia akut; rujuk segera.
+- [Leukosit dan trombosit] Apa penyebab trombosit rendah palsu pada sampel EDTA? :: Penggumpalan trombosit (pseudotrombositopenia).
+- [Leukosit dan trombosit] Apa pola laboratorium yang khas pada DIC? :: Trombosit turun, PT/aPTT panjang, D-dimer tinggi.

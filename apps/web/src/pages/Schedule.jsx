@@ -14,6 +14,7 @@ import { api, errorText } from '@/lib/api';
 import pb from '@/lib/pb';
 import { daysUntil, fmtDateTime, fromLocal, guessTz, toLocalParts } from '@/lib/time';
 import PageHead from '@/components/PageHead';
+import { ownSubjects } from '@/features/app/faculties';
 
 const PRESET = [14, 7, 3, 1, 0];
 
@@ -89,7 +90,7 @@ function Form({ initial, subjects, onClose, onSaved, defaults }) {
 }
 
 export default function Schedule() {
-  const { settings } = useAuth();
+  const { me, settings } = useAuth();
   const [items, setItems] = useState(null);
   const [overview, setOverview] = useState(null); // study planner data (null when the server does not have it yet)
   const [subjects, setSubjects] = useState([]);
@@ -103,7 +104,8 @@ export default function Schedule() {
   };
   useEffect(() => {
     load();
-    api('subjects').then((d) => setSubjects(d.items)).catch(() => {});
+    // Mata kuliah fakultas sendiri di urutan atas; yang lain tetap bisa dipilih.
+    api('subjects').then((d) => { const own = ownSubjects(me, d.items); setSubjects([...own, ...d.items.filter((s) => !own.includes(s))]); }).catch(() => {});
   }, []);
 
   const remove = async (x) => {
